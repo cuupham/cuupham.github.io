@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Góc giải trí và những ý tưởng của Cửu Phạm.">
+  <title>Cửu Phạm</title>
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/home.css">
+  <script type="module" src="src/pages/home.js"></script>
+  <noscript><style>#library[hidden] { display: block !important; }</style></noscript>
+</head>
+<body>
+  <main class="home-content">
+    <section class="welcome" id="welcome" aria-labelledby="welcome-title" hidden>
+      <div class="welcome-art">
+        <img class="gift-backdrop" src="assets/images/welcome/background.webp" alt="">
+        <div class="welcome-scene">
+          <div class="welcome-visual" aria-hidden="true">
+            <img class="welcome-poster" src="assets/images/welcome/gift/poster.webp" alt="" fetchpriority="high">
+          </div>
+          <button class="gift-target" type="button" aria-label="Mở hộp quà" tabindex="-1" data-enter></button>
+        </div>
+      </div>
+      <div class="welcome-copy">
+        <span class="rule" aria-hidden="true"></span>
+        <h1 id="welcome-title">Chào<br> bạn<span>.</span></h1>
+        <button class="button" type="button" data-enter>Mở hộp quà</button>
+      </div>
+    </section>
+
+    <section class="library" id="library" aria-labelledby="library-title" hidden>
+      <header class="site-header shell">
+        <a class="wordmark" href="./"><span class="monogram" aria-hidden="true">CP</span>Cửu Phạm</a>
+      </header>
+      <div class="library-content shell">
+        <span class="rule" aria-hidden="true"></span>
+        <h1 id="library-title" tabindex="-1">Góc giải trí<span>.</span></h1>
+        <ul class="activity-grid">
+          <li><a class="activity" href="snake.html">
+            <div class="game-cover" aria-hidden="true">
+              <div class="cover-grid"><span class="cover-tail"></span><span class="cover-head"></span><span class="cover-food"></span></div>
+            </div>
+            <span class="activity-title">Chơi rắn săn mồi</span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
