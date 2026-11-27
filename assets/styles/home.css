@@ -1,0 +1,159 @@
+.rule { display: block; width: var(--space-5); height: .25rem; background: var(--accent); }
+
+.home-content { display: grid; min-height: 100vh; min-height: 100dvh; }
+.home-content > section { grid-area: 1 / 1; min-width: 0; }
+
+.welcome {
+  position: relative;
+  display: grid;
+  align-items: center;
+  isolation: isolate;
+  background: var(--sky);
+}
+
+.welcome-art {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--sky);
+  container-type: size;
+}
+
+.welcome-scene {
+  --scene-center: 73%;
+  --scene-height: 100cqh;
+  position: absolute;
+  top: 0;
+  left: var(--scene-center);
+  width: calc(var(--scene-height) * var(--scene-aspect));
+  height: var(--scene-height);
+  translate: -74% 0;
+}
+
+.welcome-visual, .welcome-poster, .gift-backdrop, .gift-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.gift-canvas { right: auto; }
+.gift-backdrop { object-fit: cover; }
+.welcome-visual:has(> .gift-canvas) > .welcome-poster { visibility: hidden; }
+
+.gift-target {
+  position: absolute;
+  z-index: 1;
+  padding: 0;
+  border: 0;
+  border-radius: var(--panel-radius);
+  background: transparent;
+  cursor: pointer;
+}
+
+.gift-target:disabled { cursor: default; }
+
+.welcome-copy {
+  position: relative;
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  width: fit-content;
+  margin-left: clamp(var(--space-4), 7vw, 7rem);
+  pointer-events: none;
+}
+
+.welcome-copy h1 { font-size: clamp(4.25rem, 8.25vw, 8rem); }
+.welcome-copy .button { pointer-events: auto; }
+.welcome.is-opening .welcome-copy { opacity: 0; transition: opacity 140ms ease-out; }
+
+.library-content { padding-block: clamp(var(--space-4), 8vw, 7rem); }
+.library.is-revealing {
+  z-index: 1;
+  background: var(--paper);
+  clip-path: circle(0);
+}
+.library h1 { margin-block: var(--space-3) var(--space-5); font-size: clamp(3rem, 7vw, 6.5rem); }
+.library h1:focus { outline: none; }
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activity {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.activity:hover { border-color: var(--accent); }
+.activity:active { background: var(--line); }
+.activity:hover .activity-title { text-decoration: underline; text-underline-offset: .25em; }
+.activity-title { padding: var(--space-2) var(--space-3); font-size: 1.125rem; font-weight: 750; }
+
+.game-cover {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: var(--arcade);
+}
+
+.cover-grid {
+  display: grid;
+  position: relative;
+  grid-template: repeat(6, 1fr) / repeat(10, 1fr);
+  width: 75%;
+  aspect-ratio: 10 / 6;
+  border: 1px solid var(--arcade-grid);
+  background-image:
+    linear-gradient(to right, var(--arcade-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--arcade-grid) 1px, transparent 1px);
+  background-size: 10% 100%, 100% calc(100% / 6);
+}
+
+.cover-tail {
+  grid-area: 3 / 2 / 6 / 7;
+  background: var(--arcade-snake);
+  clip-path: polygon(0 0, 40% 0, 40% 33.33%, 20% 33.33%, 20% 66.66%, 100% 66.66%, 100% 100%, 0 100%);
+}
+
+.cover-head { grid-area: 5 / 7; background: var(--arcade-head); }
+.cover-food { grid-area: 5 / 9; background: var(--arcade-food); margin: 15%; }
+
+@media (max-width: 47.99rem), (max-aspect-ratio: 1/1) {
+  .welcome { align-items: end; }
+  .welcome-scene {
+    --scene-center: 50%;
+    --scene-height: min(190cqw, calc(100cqh - clamp(7rem, 19cqh, 10.5rem)));
+  }
+  .welcome-visual { mask-image: linear-gradient(var(--ink) 92%, transparent); }
+  .welcome-art::after {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    content: "";
+    background: linear-gradient(transparent 58%, color-mix(in srgb, var(--ink) 88%, transparent));
+  }
+  .welcome-copy {
+    width: auto;
+    margin: 0;
+    padding: var(--space-3) var(--gutter) max(var(--space-4), env(safe-area-inset-bottom));
+    gap: var(--space-2);
+  }
+  .welcome-copy h1 { color: var(--surface); font-size: clamp(2.75rem, 10vw, 4.5rem); }
+  .welcome-copy h1 span { color: inherit; }
+  .welcome-copy br { display: none; }
+  .welcome-copy .rule { display: none; }
+  .library h1 { margin-bottom: var(--space-4); }
+}

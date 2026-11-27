@@ -1,0 +1,11 @@
+{
+  "name": "welcome-animation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render:gift-poster": "node render-gift-poster.js"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}
