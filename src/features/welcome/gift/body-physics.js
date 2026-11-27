@@ -5,6 +5,7 @@ const stepMs = 1000 / 120;
 const catchUpMs = 250;
 export const anatomy = {
   pelvis: { x: 1146, y: 733 },
+  chest: { x: 1156, y: 376 },
   neck: { x: 1157, y: 255 },
   head: { x: 1132, y: 151 },
   leftLeg: { root: { x: 1063, y: 754 }, joint: { x: 1025, y: 1008 }, end: { x: 1035, y: 1276 } },
@@ -12,6 +13,7 @@ export const anatomy = {
 };
 
 const dt = stepMs / 1000;
+const chestLoadResponse = 1 - Math.exp(-dt * 20);
 const legs = [new TwoLinkChain(anatomy.leftLeg, 50, 177), new TwoLinkChain(anatomy.rightLeg, 50, 177)];
 
 // A motor supplies a target angle or position. The spring carries velocity through pose changes.
@@ -45,7 +47,8 @@ export class BodyPhysics {
   #spine = new Spring(3.7, 0.85, -0.15, 0.10);
   #neck = new Spring(3.0, 0.77, -0.12, 0.12);
   #head = new Spring(3.3, 0.81, -0.11, 0.11);
-  #chest = new Spring(3.1, 0.44, -1.28, 1.28);
+  #chest = new Spring(2.10, 0.72, -1.12, 1.12);
+  #chestLoad = 0;
   #hairRoot = new Spring(2.6, 0.53, -8, 8);
   #hairTips = new Spring(1.7, 0.46, -10, 10);
   #cloth = new Spring(5.1, 0.70, -0.67, 0.67);
@@ -75,11 +78,16 @@ export class BodyPhysics {
 
     const forwardAcceleration = this.#pelvisX.acceleration + 390 * this.#spine.acceleration;
     const headAcceleration = forwardAcceleration + 115 * (this.#neck.acceleration + this.#head.acceleration);
-    const frameLoad = this.#pelvisY.acceleration + forwardAcceleration * 0.24;
-    this.#chest.step(pose.inhale * 0.22, -frameLoad * 2.05);
+    const torsoAngle = this.#hipAngle.value + this.#spine.value;
+    const torsoVelocity = this.#hipAngle.velocity + this.#spine.velocity;
+    const torsoAcceleration = this.#hipAngle.acceleration + this.#spine.acceleration;
+    const chest = rotation(anatomy.pelvis, { x: 0, y: 0 }, torsoAngle)(anatomy.chest);
+    const chestAcceleration = this.#pelvisY.acceleration + chest.x * torsoAcceleration - chest.y * torsoVelocity ** 2;
+    this.#chestLoad += (chestAcceleration - this.#chestLoad) * chestLoadResponse;
+    this.#chest.step(pose.inhale * 0.22, -this.#chestLoad * 1.55);
     this.#hairRoot.step(0, -headAcceleration * 0.65);
     this.#hairTips.step(this.#hairRoot.value * 0.91, -headAcceleration * 0.95);
-    this.#cloth.step(0, -(frameLoad + this.#hipAngle.acceleration * 69) * 1.05);
+    this.#cloth.step(0, -(this.#chestLoad + this.#hipAngle.acceleration * 69) * 1.05);
     this.#lid.step(pose.lid);
   }
 
