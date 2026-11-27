@@ -1,0 +1,47 @@
+# GitHub Pages / Jekyll (local preview or build artifacts)
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Local Dev & Static Tooling
+node_modules/
+.cache/
+.parcel-cache/
+.vite/
+playwright-report/
+test-results/
+.lighthouseci/
+tmp/
+temp/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~

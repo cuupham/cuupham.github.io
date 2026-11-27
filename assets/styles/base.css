@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  --paper: #f5f7fb;
+  --surface: #ffffff;
+  --ink: #10213f;
+  --muted: #455773;
+  --line: #dce4ef;
+  --accent: #173d82;
+  --accent-hover: #102d65;
+  --accent-active: #0b224f;
+  --focus: #205bc7;
+  --sky: #84b7eb;
+  --arcade: #102340;
+  --arcade-shade: #102340d9;
+  --arcade-grid: #294462;
+  --arcade-snake: #53b8a5;
+  --arcade-head: #9be3ce;
+  --arcade-food: #ffc17b;
+  --font: system-ui, sans-serif;
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --touch: 2.75rem;
+  --gutter: clamp(var(--space-2), 4vw, var(--space-4));
+  --shell: 86rem;
+  --control-radius: .375rem;
+  --panel-radius: .75rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  line-height: 1.5;
+}
+
+button { font: inherit; cursor: pointer; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.shell { width: min(100% - 2 * var(--gutter), var(--shell)); margin-inline: auto; }
+
+.site-header {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-weight: 750;
+  min-height: var(--touch);
+  text-decoration: none;
+}
+
+.monogram {
+  display: grid;
+  place-items: center;
+  width: var(--space-4);
+  aspect-ratio: 1;
+  background: var(--ink);
+  color: var(--surface);
+  border-radius: var(--control-radius);
+  font-size: .75rem;
+  font-weight: 800;
+}
+
+.header-label { color: var(--muted); font-size: .875rem; font-weight: 600; }
+a.header-label { display: inline-flex; align-items: center; min-height: var(--touch); text-underline-offset: .25em; }
+
+h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
+h1 span { color: var(--accent); }
+
+.button {
+  min-height: calc(var(--touch) + var(--space-1));
+  width: fit-content;
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--control-radius);
+  background: var(--accent);
+  color: var(--surface);
+  font-weight: 700;
+}
+
+.button:hover { background: var(--accent-hover); }
+.button:active { background: var(--accent-active); }
+
+@media (max-width: 47.99rem) {
+  .site-header { min-height: 3.75rem; }
+}

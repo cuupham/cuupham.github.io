@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rắn săn mồi | Cửu Phạm</title>
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/snake.css">
+  <script type="module" src="src/pages/snake.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="./"><span class="monogram" aria-hidden="true">CP</span>Cửu Phạm</a>
+    <a class="header-label" href="./">Về trang chủ</a>
+  </header>
+  <main class="shell game-page">
+    <section class="game" aria-labelledby="game-title" tabindex="-1">
+      <div class="game-heading">
+        <h1 id="game-title">Rắn săn mồi<span>.</span></h1>
+        <p>Điểm <output id="score">0</output></p>
+      </div>
+      <div class="play-area">
+        <canvas id="board" aria-label="Bàn chơi rắn săn mồi"></canvas>
+        <div class="game-overlay" id="game-overlay">
+          <p id="game-status" role="status"></p>
+          <button class="button" id="start" type="button" aria-describedby="game-status">Bắt đầu</button>
+        </div>
+      </div>
+      <p class="game-hint">Dùng phím mũi tên hoặc WASD để đổi hướng.</p>
+      <fieldset class="direction-pad" aria-label="Điều khiển hướng" disabled>
+        <button type="button" data-direction="up" aria-label="Lên">↑</button>
+        <button type="button" data-direction="left" aria-label="Trái">←</button>
+        <button type="button" data-direction="down" aria-label="Xuống">↓</button>
+        <button type="button" data-direction="right" aria-label="Phải">→</button>
+      </fieldset>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+</body>
+</html>
