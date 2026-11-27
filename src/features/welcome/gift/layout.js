@@ -28,8 +28,8 @@ export const supportingArm = {
   wrist: { x: 933, y: 623 },
 };
 const idleCycle = 4200;
-export const openingDuration = 1370;
-export const revealAt = 790;
+export const openingDuration = 1680;
+export const revealAt = openingDuration * 0.62;
 
 export function ease(from, to, value) {
   const t = Math.max(0, Math.min(1, (value - from) / (to - from)));
@@ -63,24 +63,26 @@ export function idlePose(time) {
 }
 
 export function openPose(from, time) {
-  const pull = ease(150, 940, time);
-  const settle = ease(940, openingDuration, time);
-  const lock = ease(0, 125, time);
+  const progress = time / openingDuration;
+  const cue = (start, end) => ease(start, end, progress);
+  const pull = cue(0.11, 0.72);
+  const settle = cue(0.72, 1);
+  const lock = cue(0, 0.10);
   const next = {
-    inhale: 0.48 * ease(20, 255, time) * (1 - ease(285, 635, time)) + 0.40 * settle,
-    soft: 0.72 * ease(125, 435, time) * (1 - ease(470, 687, time)) + 0.38 * ease(890, openingDuration, time),
+    inhale: 0.48 * cue(0.02, 0.19) * (1 - cue(0.21, 0.46)) + 0.40 * settle,
+    soft: 0.72 * cue(0.09, 0.32) * (1 - cue(0.34, 0.50)) + 0.38 * cue(0.65, 1),
     shift: -9 * pull + 4 * settle,
     rise: 9 * pull - 4 * settle,
-    bend: 0.091 * ease(30, 430, time) - 0.062 * ease(570, openingDuration, time),
-    weight: 0.78 * ease(20, 400, time) - 0.51 * settle,
+    bend: 0.091 * cue(0.02, 0.32) - 0.062 * cue(0.42, 1),
+    weight: 0.78 * cue(0.02, 0.29) - 0.51 * settle,
     tilt: -0.038 * pull + 0.015 * settle,
-    head: 0.06 * ease(60, 350, time) - 0.07 * settle,
+    head: 0.06 * cue(0.04, 0.26) - 0.07 * settle,
     eyes: 0,
-    gaze: ease(0, 140, time) * (1 - ease(680, 980, time)),
-    mouthOpen: -0.70 * ease(65, 300, time) * (1 - ease(415, 695, time)) + 0.29 * ease(570, 770, time),
-    smile: ease(515, 835, time),
+    gaze: cue(0, 0.10) * (1 - cue(0.50, 0.72)),
+    mouthOpen: -0.70 * cue(0.05, 0.22) * (1 - cue(0.30, 0.51)) + 0.29 * cue(0.42, 0.56),
+    smile: cue(0.37, 0.61),
     lid: pull,
-    light: ease(450, 900, time) * (1 - ease(940, openingDuration, time)),
+    light: cue(0.36, 0.70) * (1 - cue(0.74, 1)),
   };
   return Object.fromEntries(Object.keys(next).map(key => [key, from[key] + (next[key] - from[key]) * lock]));
 }
