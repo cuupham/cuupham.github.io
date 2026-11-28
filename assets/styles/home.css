@@ -39,9 +39,14 @@
   height: 100%;
 }
 
-.gift-canvas { right: auto; }
+.welcome-poster,
+.gift-canvas {
+  left: var(--figure-left);
+  right: auto;
+  width: var(--figure-width);
+}
 .gift-backdrop { object-fit: cover; }
-.welcome-visual:has(> .gift-canvas) > .welcome-poster { visibility: hidden; }
+.welcome-visual:has(> .gift-canvas:not([hidden])) > .welcome-poster { visibility: hidden; }
 
 .gift-target {
   position: absolute;

@@ -1,0 +1,7 @@
+name: characters
+main: Lisa
+output:
+  dir: ../../assets/rig-lab
+push:
+  projectId: 2075869
+  fileId: 2758900

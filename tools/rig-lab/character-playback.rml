@@ -1,0 +1,10 @@
+<Rive version="1" kind="fragment">
+    <ViewModel defaultInstanceId="0:202" name="CharacterPlayback" id="0:201">
+        <ViewModelPropertyBoolean name="active" id="0:203"/>
+        <ViewModelPropertyNumber name="revealProgress" id="0:390"/>
+        <ViewModelInstance exports="true" name="Default" id="0:202">
+            <ViewModelInstanceBoolean viewModelPropertyId="0:203" id="0:204"/>
+            <ViewModelInstanceNumber viewModelPropertyId="0:390" id="0:406"/>
+        </ViewModelInstance>
+    </ViewModel>
+</Rive>

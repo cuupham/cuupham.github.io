@@ -1,4 +1,4 @@
-import { artSize, giftBox } from './gift/layout.js';
+import { artSize, figureBounds, giftBox } from './gift/layout.js';
 
 const loadGracePeriod = 1200;
 
@@ -11,6 +11,8 @@ export class WelcomeScene {
     this.visual = root.querySelector('.welcome-visual');
     this.motion = matchMedia('(prefers-reduced-motion: reduce)');
     root.style.setProperty('--scene-aspect', artSize.width / artSize.height);
+    this.visual.style.setProperty('--figure-left', `${figureBounds.x / artSize.width * 100}%`);
+    this.visual.style.setProperty('--figure-width', `${figureBounds.width / artSize.width * 100}%`);
     const target = root.querySelector('.gift-target');
     Object.entries({
       left: giftBox.x / artSize.width,
@@ -53,7 +55,7 @@ export class WelcomeScene {
     return !this.motion.matches && this.#live?.available;
   }
 
-  open(reveal) { return this.#live.open(reveal); }
+  open(reveal) { return this.#live?.open(reveal); }
 
   stop() {
     this.#visit?.abort();

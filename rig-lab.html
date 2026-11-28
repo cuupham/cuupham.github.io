@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thử nghiệm rig 2D · Tobirift</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/rig-lab.css">
+  <script type="module" src="src/pages/rig-lab.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+  </header>
+  <main class="rig-lab shell">
+    <h1>Thử nghiệm rig 2D</h1>
+    <section class="rig-panel" data-artboard="Lisa" aria-labelledby="lisa-title">
+      <h2 id="lisa-title">Lisa</h2>
+      <div class="rig-stage">
+        <img src="assets/rig-lab/lisa-idle.webp" data-action-src="assets/rig-lab/lisa-action.webp" alt="Lisa cầm hộp quà" width="695" height="1024">
+        <canvas aria-hidden="true" hidden></canvas>
+      </div>
+      <div class="rig-controls">
+        <button class="button" type="button" aria-label="Mở hộp quà" aria-pressed="false" disabled>Mở hộp</button>
+        <span role="status"></span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
