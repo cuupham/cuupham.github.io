@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <path id="gate" d="M18 111V65C18 40 36 23 67 9C99 20 112 39 112 64V94L86 112H65L78 95L95 83V65C95 49 86 37 67 29C47 40 35 52 35 69V94H61L51 111Z"/>
+    <linearGradient id="gate-light" x2="1" y2="1">
+      <stop stop-color="#75eed7"/>
+      <stop offset=".48" stop-color="#b5a0fa"/>
+      <stop offset="1" stop-color="#fa98ad"/>
+    </linearGradient>
+    <linearGradient id="rift-light" x2=".8" y2="1">
+      <stop stop-color="#ffcb7e"/>
+      <stop offset="1" stop-color="#fa98ad"/>
+    </linearGradient>
+    <filter id="shadow" x="-.5" y="-.5" width="2" height="2">
+      <feDropShadow dx="3" dy="6" stdDeviation="3" flood-color="#080c19" flood-opacity=".8"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#gate" fill="#473f7c" transform="translate(3 4)"/>
+    <use href="#gate" fill="url(#gate-light)"/>
+    <path fill="#75eed7" opacity=".7" d="M18 66C18 40 36 23 67 9V15C42 28 24 44 22 69V106H18Z"/>
+    <path fill="#473f7c" opacity=".8" d="M95 83L78 95L65 112H70L82 99L99 87V65C99 49 88 35 67 26V29C86 37 95 49 95 65Z"/>
+    <path fill="url(#rift-light)" d="M70 44L79 60L73 69L79 74L65 91L56 73L60 64L55 58Z"/>
+    <path fill="#ffcb7e" opacity=".54" d="M70 44L63 62L65 91L56 73L60 64L55 58Z"/>
+  </g>
+</svg>
