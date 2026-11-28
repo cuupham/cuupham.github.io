@@ -57,22 +57,15 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: var(--space-1);
-  font-weight: 750;
+  font-family: Georgia, serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -.04em;
   min-height: var(--touch);
   text-decoration: none;
 }
 
-.monogram {
-  display: grid;
-  place-items: center;
-  width: var(--space-4);
-  aspect-ratio: 1;
-  background: var(--ink);
-  color: var(--surface);
-  border-radius: var(--control-radius);
-  font-size: .75rem;
-  font-weight: 800;
-}
+.wordmark img { display: block; flex-shrink: 0; }
 
 .header-label { color: var(--muted); font-size: .875rem; font-weight: 600; }
 a.header-label { display: inline-flex; align-items: center; min-height: var(--touch); text-underline-offset: .25em; }
