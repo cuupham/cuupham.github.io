@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/stories.css">
+  <link rel="stylesheet" href="assets/styles/characters.css">
   <script>
     try {
       var tobiriftTheme = localStorage.getItem('tobirift-theme');
@@ -39,6 +40,7 @@
       <a href="./">Trang chủ</a>
       <a href="stories.html" aria-current="page">Truyện</a>
       <a href="games.html">Game</a>
+      <a href="bai-viet.html">Bài viết</a>
       <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
     </nav>
   </header>
@@ -47,6 +49,7 @@
       <a class="back-link" id="back-to-story" href="#">← Về truyện</a>
       <div class="page-head">
         <h1 id="characters-title">Nhân vật</h1>
+        <p class="characters-story"><span id="characters-story-title"></span><span class="genre-chip" id="characters-genre"></span></p>
       </div>
       <section class="section-block" aria-labelledby="nhan-vat-heading">
         <h2 id="nhan-vat-heading">Nhân vật</h2>
@@ -54,11 +57,7 @@
       </section>
       <section class="section-block" aria-labelledby="timeline-heading">
         <h2 id="timeline-heading">Dòng thời gian</h2>
-        <ul class="timeline-list" id="timeline-list"></ul>
-      </section>
-      <section class="section-block" aria-labelledby="quan-he-heading">
-        <h2 id="quan-he-heading">Sơ đồ quan hệ</h2>
-        <ul class="relation-list" id="relation-list"></ul>
+        <ul class="timeline-list timeline-rail" id="timeline-list"></ul>
       </section>
     </div>
     <div id="characters-not-found" hidden>
