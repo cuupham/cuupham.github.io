@@ -31,6 +31,7 @@
   --radius-pill: 999px;
   --radius-round: 50%;
   --quiet-padding: .375rem .75rem;
+  --chip-padding: .25rem .625rem;
   --quiet-hover: color-mix(in srgb, var(--accent) 7%, transparent);
   --nav-fade: linear-gradient(to right, #000 0, #000 calc(100% - 1rem), transparent);
   --space-xs: .25rem;
@@ -295,6 +296,57 @@ h1 span { color: var(--accent); }
 
 @media (max-width: 47.99rem) {
   .site-header { min-height: 3.75rem; }
+}
+
+/* Card nền dùng chung; .activity, .game-card và .story-card sẽ chuyển sang dùng ở bước merge sau. */
+.card {
+  display: grid;
+  overflow: hidden;
+  border: var(--border-width) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease), background-color 180ms var(--ease);
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(calc(var(--border-width) * -2));
+    border-color: var(--accent);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+}
+
+/* Chip thống kê dùng chung cho trang chủ, HUD game và thông tin truyện. */
+.stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--chip-padding);
+  border: var(--border-width) solid var(--line);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--font-xs);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.stat-chip--accent {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.stat-chip--soft {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
 }
 
 @media (max-width: 48rem) {
