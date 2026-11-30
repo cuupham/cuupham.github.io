@@ -44,20 +44,24 @@
   </header>
   <main class="page shell">
     <div id="story-content">
-      <a class="back-link" href="stories.html">← Kho truyện</a>
-      <div class="page-head">
-        <span class="rule" aria-hidden="true"></span>
-        <h1 id="story-title">Đang tải…</h1>
-        <p><span class="badge" id="story-status"></span></p>
+      <div class="story-hero" id="story-hero">
+        <div class="story-hero-body">
+          <a class="back-link quiet-link" href="stories.html">← Kho truyện</a>
+          <div class="page-head">
+            <h1 id="story-title">Đang tải…</h1>
+            <p class="story-hero-meta"><span class="badge" id="story-status"></span><span class="genre-chip" id="story-genre"></span></p>
+          </div>
+          <div class="story-intro" id="story-intro"></div>
+          <div class="story-actions">
+            <a class="button" id="link-doc-dau" hidden>Đọc chương 1 →</a>
+            <a class="quiet-link" id="link-nhan-vat" href="#">Nhân vật</a>
+          </div>
+        </div>
       </div>
       <div class="resume-banner" id="resume-banner" hidden>
         <p id="resume-text"></p>
         <a class="button" id="resume-tiep" href="#">Đọc tiếp</a>
         <button class="button button-ghost" id="resume-dau" type="button">Đọc từ đầu</button>
-      </div>
-      <div class="story-intro" id="story-intro"></div>
-      <div class="story-actions">
-        <a class="button button-ghost" id="link-nhan-vat" href="#">Nhân vật</a>
       </div>
       <section class="section-block" aria-labelledby="tap-heading">
         <h2 id="tap-heading">Danh sách tập</h2>
@@ -65,7 +69,6 @@
       </section>
     </div>
     <div id="story-not-found" hidden>
-      <span class="rule" aria-hidden="true"></span>
       <h1>Không tìm thấy truyện.</h1>
       <p><a href="stories.html">Về kho truyện</a></p>
     </div>

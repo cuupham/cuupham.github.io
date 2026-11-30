@@ -26,6 +26,20 @@
   --touch: 2.75rem;
   --gutter: clamp(var(--space-2), 4vw, var(--space-4));
   --shell: 86rem;
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+  --quiet-padding: .375rem .75rem;
+  --quiet-hover: color-mix(in srgb, var(--accent) 7%, transparent);
+  --nav-fade: linear-gradient(to right, #000 0, #000 calc(100% - 1rem), transparent);
+  --space-xs: .25rem;
+  --border-width: 1px;
+  --font-xs: .8125rem;
+  --eyebrow-tracking: .08em;
+  --search-basis: 16rem;
+  --search-icon-size: 1.25rem;
+  --search-stroke: 2;
   --control-radius: .375rem;
   --panel-radius: .75rem;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
@@ -35,6 +49,8 @@
   --font-sm: .875rem;
   /* Bóng dùng chung cho card và khung game. */
   --shadow-card: 0 .5rem 1.5rem color-mix(in srgb, var(--ink) 12%, transparent);
+  --shadow-soft: 0 .25rem 1rem color-mix(in srgb, var(--ink) 8%, transparent);
+  --header-shadow: 0 .25rem .75rem color-mix(in srgb, var(--ink) 10%, transparent);
   --shadow-game: 0 0.5rem 1.5rem rgba(23, 61, 130, 0.12);
   /* Nút sáng trên nền overlay tối: giữ nguyên cả hai theme. */
   --overlay-btn-bg: #e8eef7;
@@ -50,7 +66,7 @@
      và màu gradient fallback theo từng truyện. Mọi mã màu của bìa chỉ
      nằm ở đây, CSS component chỉ dùng var(--...). */
   --cover-aspect: 2 / 3;
-  --cover-thumb-width: 9rem;
+  --cover-thumb-width: 10rem;
   --cover-thumb-width-narrow: 7rem;
   --cover-detail-max-width: 18rem;
   --cover-letter-font: Georgia, serif;
@@ -143,8 +159,9 @@ a { color: inherit; }
   background: color-mix(in srgb, var(--paper) 88%, transparent);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--line);
 }
+
+.site-header.is-scrolled { box-shadow: var(--header-shadow); }
 
 .site-nav {
   display: flex;
@@ -152,46 +169,59 @@ a { color: inherit; }
   gap: var(--space-1);
   min-width: 0;
   overflow-x: auto;
-  scrollbar-width: thin;
+  scrollbar-width: none;
 }
 
-.site-nav a {
+.site-nav a,
+a.header-label,
+.quiet-link {
   display: inline-flex;
   align-items: center;
   min-height: var(--touch);
-  padding-inline: var(--space-1);
+  padding: var(--quiet-padding);
+  border-radius: var(--radius-pill);
   color: var(--muted);
   font-size: .9375rem;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
-  text-underline-offset: .25em;
 }
 
-.site-nav a:hover { color: var(--ink); text-decoration: underline; }
-.site-nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+.site-nav::-webkit-scrollbar { display: none; }
+.site-nav a:hover, a.header-label:hover, .quiet-link:hover {
+  color: var(--accent);
+  background: var(--quiet-hover);
+  text-decoration: none;
+}
+.site-nav a[aria-current] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  padding: var(--quiet-padding);
+  text-decoration: none;
+}
+
+.site-nav a[aria-current]:hover { background: var(--quiet-hover); }
 
 .theme-toggle {
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: var(--touch);
-  min-height: var(--touch);
-  padding: 0 var(--space-1);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  background: var(--surface);
-  color: var(--ink);
+  width: var(--touch);
+  height: var(--touch);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-round);
+  background: var(--accent-soft);
+  color: var(--accent);
   font-size: 1.125rem;
   line-height: 1;
 }
 
-.theme-toggle:hover { border-color: var(--accent); }
+.theme-toggle:hover { background: var(--quiet-hover); }
 .theme-toggle-icon { display: block; font-style: normal; }
-
-/* Vạch ngang trang trí dùng chung trước tiêu đề trang. */
-.rule { display: block; width: var(--space-5); height: .25rem; background: var(--accent); }
 
 /* Khoảng cách dùng chung giữa các section trong trang. */
 .library-section { margin-top: var(--space-5); }
@@ -244,7 +274,7 @@ a { color: inherit; }
 .wordmark img { display: block; flex-shrink: 0; }
 
 .header-label { color: var(--muted); font-size: var(--font-sm); font-weight: 600; }
-a.header-label { display: inline-flex; align-items: center; min-height: var(--touch); text-underline-offset: .25em; }
+a.header-label { text-decoration: none; }
 
 h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
 h1 span { color: var(--accent); }
@@ -265,4 +295,17 @@ h1 span { color: var(--accent); }
 
 @media (max-width: 47.99rem) {
   .site-header { min-height: 3.75rem; }
+}
+
+@media (max-width: 48rem) {
+  .header-label, a.header-label { display: none; }
+  .site-nav {
+    gap: var(--space-xs);
+    padding: var(--space-1);
+    mask-image: var(--nav-fade);
+    -webkit-mask-image: var(--nav-fade);
+  }
+  .site-nav > * { flex-shrink: 0; }
+  .site-nav a[href="#ve"] { display: none; }
+  .site-footer .site-nav { flex-wrap: nowrap; overflow-x: auto; }
 }

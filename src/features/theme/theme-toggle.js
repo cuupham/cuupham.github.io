@@ -21,6 +21,15 @@ export function initThemeToggle() {
     element.textContent = String(new Date().getFullYear());
   });
 
+  const headers = [...document.querySelectorAll('.site-header')];
+  function syncHeader() {
+    headers.forEach(header => header.classList.toggle('is-scrolled', window.scrollY > 0));
+  }
+  if (headers.length > 0) {
+    window.addEventListener('scroll', syncHeader, { passive: true });
+    syncHeader();
+  }
+
   if (buttons.length === 0) return;
 
   function sync() {

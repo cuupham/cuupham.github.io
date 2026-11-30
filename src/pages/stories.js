@@ -28,7 +28,9 @@ function taoCard(truyen, soChuong) {
   const li = document.createElement('li');
   li.className = 'story-card';
 
-  const cover = taoBiaTruyen(truyen);
+  const cover = document.createElement('div');
+  cover.className = 'story-card-cover';
+  cover.append(taoBiaTruyen(truyen));
 
   const body = document.createElement('div');
   body.className = 'story-card-body';
@@ -39,6 +41,10 @@ function taoCard(truyen, soChuong) {
 
   const title = document.createElement('h2');
   title.textContent = truyen.tieuDe;
+
+  const genre = document.createElement('span');
+  genre.className = 'genre-chip';
+  genre.textContent = truyen.theLoai;
 
   const tomTat = document.createElement('p');
   tomTat.className = 'tom-tat';
@@ -55,7 +61,8 @@ function taoCard(truyen, soChuong) {
   link.href = urlTruyen(truyen.id);
   link.textContent = 'Xem chi tiết';
 
-  body.append(badge, title, tomTat, meta, link);
+  cover.append(badge);
+  body.append(title, genre, tomTat, meta, link);
   li.append(cover, body);
   return li;
 }
