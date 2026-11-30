@@ -51,6 +51,35 @@ const settingsBtn = document.querySelector('#settings-toggle');
 const settingsPanel = document.querySelector('#reader-settings');
 const navBottomInner = document.querySelector('#chapter-nav-bottom-inner');
 
+const settings = loadSettings();
+function apDungCaiDat() {
+  document.documentElement.dataset.readerTheme = settings.theme;
+  applySettings(readerEl, settings);
+}
+// Chưa từng lưu cài đặt đọc: theo giao diện chung (đang tối → nền đọc đen).
+let daLuuCaiDat = false;
+try {
+  const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY));
+  daLuuCaiDat = READER_THEMES.includes(saved?.theme);
+} catch {
+  // Bỏ qua.
+}
+if (!daLuuCaiDat && document.documentElement.dataset.theme === 'dark') {
+  settings.theme = 'den';
+}
+apDungCaiDat();
+
+// Theo giao diện chung cho tới khi người đọc tự lưu nền riêng.
+new MutationObserver(() => {
+  if (!daLuuCaiDat) {
+    settings.theme = document.documentElement.dataset.theme === 'dark' ? 'den' : 'trang';
+    apDungCaiDat();
+    settingsPanel.querySelectorAll('[data-reader-theme-option]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === settings.theme));
+    });
+  }
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
 const story = STORIES.find((s) => s.id === storyId);
 let thongTinTruyen = null;
 let tap = null;
@@ -142,6 +171,8 @@ if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length
 } else {
   hienKhungTrong();
 }
+
+document.querySelector('.reader-content').setAttribute('aria-busy', 'false');
 
 // ---------- Mục lục (drawer) ----------
 const daDoc = story ? new Set(getReadChapters(story.id)) : new Set();
@@ -244,23 +275,9 @@ function renderNav(container) {
   }
 }
 renderNav(navBottomInner);
-if (!truoc && !sau) {
-  document.querySelector('#chapter-nav-bottom').hidden = true;
-}
+document.querySelector('#chapter-nav-bottom').hidden = !truoc && !sau;
 
 // ---------- Cài đặt đọc (Aa) ----------
-const settings = loadSettings();
-// Chưa từng lưu cài đặt đọc: theo giao diện chung (đang tối → nền đọc đen).
-let daLuuCaiDat = false;
-try {
-  daLuuCaiDat = localStorage.getItem(SETTINGS_KEY) !== null;
-} catch {
-  // Bỏ qua.
-}
-if (!daLuuCaiDat && document.documentElement.dataset.theme === 'dark') {
-  settings.theme = 'den';
-}
-applySettings(readerEl, settings);
 
 function taoNhomTuyChon(nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
   const group = document.createElement('div');
@@ -272,6 +289,7 @@ function taoNhomTuyChon(nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
   for (const giaTri of cacGiaTri) {
     const btn = document.createElement('button');
     btn.type = 'button';
+    if (READER_THEMES.includes(giaTri)) btn.dataset.readerThemeOption = giaTri;
     btn.textContent = dinhDang ? dinhDang(giaTri) : String(giaTri);
     btn.setAttribute('aria-pressed', String(giaTri === giaTriHienTai));
     btn.addEventListener('click', () => {
@@ -287,8 +305,9 @@ function taoNhomTuyChon(nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
 
 function capNhatCaiDat(patch) {
   Object.assign(settings, patch);
+  daLuuCaiDat = true;
   saveSettings(settings);
-  applySettings(readerEl, settings);
+  apDungCaiDat();
 }
 
 settingsPanel.append(
