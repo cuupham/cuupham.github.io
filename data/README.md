@@ -13,9 +13,7 @@ Từ 30/11/2026, chủ site đổi ý: kho truyện được lấp đầy bằng
 - Truyện **"Tại sao thật tệ khi đổi chồng"** (`data/doi-chong`) là truyện
   thật của chủ site, gắn với dự án video GNURT — KHÔNG sinh chương cho nó,
   không đụng vào dữ liệu của nó, giữ nguyên 0 chương.
-- Truyện mới do AI viết phải ghi rõ trong `tomTat`:
-  "Truyện do AI (Codex) viết." + thể loại, để độc giả không nhầm là truyện
-  chủ site tự viết. Mỗi truyện AI có story bible (nhân vật, thế giới,
+- Mỗi truyện AI có story bible (nhân vật, thế giới,
   timeline, dàn ý arc) rồi mới sinh từng chương theo bible để giữ nhất
   quán tên gọi/logic.
 - Quy tắc "không bịa" ở các mục dưới vẫn áp dụng đầy đủ cho truyện
