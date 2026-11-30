@@ -29,7 +29,6 @@ export const STORIES = [
     theLoai: 'Đời thường',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
-      'Ý tưởng và cốt truyện gốc của chủ site (dự án phim ngắn thật). ' +
       'Ba tháng sau ly hôn, Hân ngồi trong phòng trọ ẩm thấp và thấy trên điện thoại ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. ' +
       'Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại từ đầu.',
     // Ngày đăng các chương Tập 1.
