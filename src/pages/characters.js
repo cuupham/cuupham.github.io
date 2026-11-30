@@ -23,6 +23,26 @@ if (!story) {
   contentEl.hidden = true;
   notFoundEl.hidden = false;
   document.title = 'Không tìm thấy truyện — Tobirift';
+  // Không có ?story=: mời chọn truyện ngay trên trang thay vì để trang trống.
+  if (!storyId) {
+    document.querySelector('#characters-not-found-title').textContent = 'Chọn truyện để xem nhân vật';
+    document.title = 'Nhân vật — Tobirift';
+  }
+  const pickerEl = document.querySelector('#characters-story-picker');
+  for (const item of STORIES) {
+    const li = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = `characters.html?story=${item.id}`;
+    const title = document.createElement('span');
+    title.className = 'chapter-title';
+    title.textContent = item.tieuDe;
+    const genre = document.createElement('span');
+    genre.className = 'chapter-number';
+    genre.textContent = item.theLoai;
+    link.append(title, genre);
+    li.append(link);
+    pickerEl.append(li);
+  }
 } else {
   document.title = `Nhân vật — ${story.tieuDe} — Tobirift`;
   storyTitleEl.textContent = story.tieuDe;

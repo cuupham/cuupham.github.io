@@ -17,7 +17,7 @@ PROJECT = Path(__file__).resolve().parent
 CACHE = ROOT / "tmp" / "rive-sync"
 ASSETS = ROOT / "assets" / "rig-lab"
 RUNTIME_FILE = "characters.riv"
-POSTERS = {"idle": "lisa-idle.webp", "open": "lisa-action.webp"}
+POSTERS = {"idle": "lisa-idle.webp"}
 OPEN_POSE_TIME = "8s"
 
 
