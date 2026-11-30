@@ -24,7 +24,7 @@ Từ 30/11/2026, chủ site đổi ý: kho truyện được lấp đầy bằng
   trọ ẩm thấp, thấy ảnh cưới Tuấn–Mi); vai trò của Hùng do Codex đặt là
   "Đồng nghiệp cũ của Hân" và giữ nhất quán xuyên suốt. Ý tưởng/cốt
   truyện gốc vẫn là của chủ site — `tomTat` của truyện ghi rõ phân biệt
-  này, khác với nhãn "Truyện do AI (Codex) viết." của 5 truyện AI mới.
+  này.
 
 ## 1. Fact thật đã dùng
 
