@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.">
+  <title>Đọc truyện — Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/read.css">
+  <script>
+    try {
+      var tobiriftTheme = localStorage.getItem('tobirift-theme');
+      if (tobiriftTheme) {
+        document.documentElement.dataset.theme = tobiriftTheme;
+      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (e) {}
+  </script>
+  <script type="module" src="src/pages/read.js"></script>
+</head>
+<body>
+  <div class="reader" id="reader" data-reader-theme="trang" data-reader-font="sans">
+    <header class="reader-bar">
+      <div class="reader-bar-inner shell">
+        <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+        <span class="reader-bar-title" id="reader-bar-title">Tobirift</span>
+        <button class="reader-tool" type="button" id="toc-open" aria-expanded="false" aria-controls="toc-sheet">Mục lục</button>
+        <button class="reader-tool" type="button" id="settings-toggle" aria-expanded="false" aria-controls="reader-settings">Aa</button>
+      </div>
+      <div class="reader-settings" id="reader-settings" hidden>
+        <h2>Cài đặt đọc</h2>
+      </div>
+    </header>
+    <main class="reader-main">
+      <nav class="chapter-nav" id="chapter-nav-top" aria-label="Chuyển chương"></nav>
+      <article class="reader-content">
+        <a class="reader-back" id="ve-muc-luc" href="stories.html">← Về mục lục</a>
+        <h1 id="chapter-title">Đang tải…</h1>
+        <p class="chapter-sub" id="chapter-sub"></p>
+        <div id="chapter-body"></div>
+      </article>
+      <nav class="chapter-nav bottom" id="chapter-nav-bottom" aria-label="Chuyển chương">
+        <div class="chapter-nav-inner" id="chapter-nav-bottom-inner"></div>
+      </nav>
+    </main>
+    <div class="toc-overlay" id="toc-overlay" hidden></div>
+    <aside class="toc-sheet" id="toc-sheet" hidden aria-label="Mục lục truyện">
+      <div class="toc-head">
+        <h2>Mục lục</h2>
+        <button class="toc-close" type="button" id="toc-close">Đóng</button>
+      </div>
+      <div id="toc-list"></div>
+    </aside>
+  </div>
+</body>
+</html>

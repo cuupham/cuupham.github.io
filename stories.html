@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.">
+  <title>Kho truyện — Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/stories.css">
+  <script>
+    try {
+      var tobiriftTheme = localStorage.getItem('tobirift-theme');
+      if (tobiriftTheme) {
+        document.documentElement.dataset.theme = tobiriftTheme;
+      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (e) {}
+  </script>
+  <script type="module" src="src/pages/stories.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav aria-label="Điều hướng chính">
+      <a href="./">Trang chủ</a>
+      <a href="./#truyen" aria-current="page">Truyện</a>
+      <a href="./#game">Game</a>
+      <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+    </nav>
+  </header>
+  <main class="page shell">
+    <div class="page-head">
+      <span class="rule" aria-hidden="true"></span>
+      <h1>Kho truyện<span>.</span></h1>
+      <p class="lede">Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
+    </div>
+    <div class="filters">
+      <label class="search-field">Tìm theo tên
+        <input id="tim-ten" type="search" placeholder="Nhập tên truyện…" autocomplete="off">
+      </label>
+      <label>Lọc theo trạng thái
+        <select id="loc-trang-thai">
+          <option value="tat-ca">Tất cả trạng thái</option>
+          <option value="sap-co">Sắp có chương</option>
+          <option value="dang-ra">Đang ra</option>
+          <option value="hoan-thanh">Hoàn thành</option>
+        </select>
+      </label>
+    </div>
+    <ul class="story-grid" id="story-grid"></ul>
+    <div class="empty-note" id="no-result" hidden>
+      <p>Không tìm thấy truyện nào khớp với bộ lọc.</p>
+    </div>
+  </main>
+  <footer class="site-footer shell">
+    <p>Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
