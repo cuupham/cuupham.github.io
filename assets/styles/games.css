@@ -20,22 +20,7 @@
   .game-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
-.game-card {
-  display: grid;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: var(--panel-radius);
-  background: var(--surface);
-  color: var(--ink);
-  text-decoration: none;
-  transition: transform 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease);
-}
 @media (hover: hover) {
-  .game-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--accent);
-    box-shadow: var(--shadow-card);
-  }
   .game-card:hover .game-card-title { text-decoration: underline; text-underline-offset: .25em; }
 }
 /* Thumbnail dùng chung: ảnh phủ kín khung, art CSS bên dưới làm fallback. */
@@ -194,10 +179,6 @@
 
 @media (pointer: coarse) {
   .game-hint { display: none; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .game-card { transition: none; }
 }
 
 /* Cover vẽ bằng CSS cho card Tetris (dùng chung index + games). */

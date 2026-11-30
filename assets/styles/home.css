@@ -237,17 +237,6 @@
 .article-details summary:hover,
 .article-details summary:focus-visible { text-decoration: underline; }
 
-.activity {
-  display: grid;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: var(--panel-radius);
-  background: var(--surface);
-  color: var(--ink);
-  text-decoration: none;
-  transition: transform 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease), background-color 180ms var(--ease);
-}
-
 .activity:active { background: var(--line); }
 .activity-title { display: block; font-size: 1.125rem; font-weight: 750; }
 .activity-body { display: grid; gap: .25rem; padding: var(--space-2) var(--space-3) var(--space-3); }
@@ -265,16 +254,7 @@
 .facts li + li { margin-top: var(--space-1); }
 
 @media (hover: hover) {
-  .activity:hover {
-    transform: translateY(-2px);
-    border-color: var(--accent);
-    box-shadow: var(--shadow-card);
-  }
   .activity:hover .activity-title { text-decoration: underline; text-underline-offset: .25em; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .activity { transition: none; }
 }
 
 @media (max-width: 35rem), (max-aspect-ratio: 1/1) {

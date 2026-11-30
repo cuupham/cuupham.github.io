@@ -26,7 +26,7 @@ function dinhDangNgay(iso) {
 
 function taoCard(truyen, soChuong) {
   const li = document.createElement('li');
-  li.className = 'story-card';
+  li.className = 'card story-card';
 
   const cover = document.createElement('div');
   cover.className = 'story-card-cover';
