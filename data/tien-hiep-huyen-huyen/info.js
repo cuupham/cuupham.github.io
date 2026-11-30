@@ -1,0 +1,41 @@
+// Thông tin truyện "Tàn Chung Vấn Đạo" (slug: tien-hiep-huyen-huyen).
+//
+// Truyện do AI (Codex) viết theo story bible đã định sẵn.
+// Thể loại: Huyền huyễn, tiên hiệp. Tập 1 gồm 5 chương.
+
+export const STORY_INFO = {
+  id: 'tien-hiep-huyen-huyen',
+  tieuDe: 'Tàn Chung Vấn Đạo',
+  trangThai: 'dang-ra',
+  nhanVat: [
+    { id: 'lam-hoai', ten: 'Lâm Hoài', vaiTro: 'Nhân vật chính — tạp dịch Thanh Huyền Tông, mang mảnh chuông đồng của cha' },
+    { id: 'lam-an', ten: 'Lâm An', vaiTro: 'Em trai Lâm Hoài, mất tích trong trận lũ Bến Lau' },
+    { id: 'do-thanh-van', ten: 'Đỗ Thanh Vân', vaiTro: 'Sư tỷ ngoại môn phụ trách cấp thuốc cho tạp dịch' },
+    { id: 'trinh-kieu', ten: 'Trịnh Kiêu', vaiTro: 'Đệ tử ngoại môn, đối thủ của Lâm Hoài' },
+    { id: 'pham-vo-tran', ten: 'Phạm Vô Trần', vaiTro: 'Trưởng lão trông coi chuông và giếng cổ' },
+  ],
+  timeline: [
+    { moc: 'Mười năm trước Tập 1', suKien: 'Làng Bến Lau bị một trận lũ trái mùa xóa sổ; cha Lâm Hoài đặt mảnh chuông đồng vào ngực con trước khi mất tích cùng em trai Lâm An' },
+    { moc: 'Hai năm trước Tập 1', suKien: 'Lâm Hoài vào Thanh Huyền Tông làm tạp dịch, bí mật tìm dấu ấn tông môn từng thấy trên thuyền trong đêm lũ' },
+    { moc: 'Ngày thứ nhất đến ngày thứ ba Tập 1', suKien: 'Bị vu lấy thuốc, Lâm Hoài phải vét giếng cổ; mảnh chuông thức tỉnh, đưa hắn từ Cảm Khí bước vào Dẫn Khí' },
+    { moc: 'Ngày thứ tư đến đêm thứ năm Tập 1', suKien: 'Lâm Hoài dự khảo hạch nhờ Phạm Vô Trần bảo chứng; linh triều đến sớm, phong ấn dưới giếng nứt vỡ' },
+  ],
+  quanHe: [
+    'Lâm Hoài — Lâm An: anh em ruột, Lâm An mất tích trong trận lũ Bến Lau',
+    'Lâm Hoài — Đỗ Thanh Vân: đồng minh điều tra, nàng giúp hắn che giấu bí mật mảnh chuông',
+    'Lâm Hoài — Trịnh Kiêu: đối thủ trong tông môn, Trịnh Kiêu nghi hắn tu tà pháp',
+    'Lâm Hoài — Phạm Vô Trần: trưởng lão bảo chứng cho hắn dự khảo hạch, âm thầm thử thách hắn',
+  ],
+  tap1: {
+    id: 'tap-1',
+    tenTap: 'Tập 1',
+    trangThai: 'dang-ra',
+    cacChuong: [
+      { id: 'chuong-1', soChuong: 1, tieuDe: "Kẻ Gánh Nước Không Có Linh Mạch" },
+      { id: 'chuong-2', soChuong: 2, tieuDe: "Giá Của Một Tiếng Chuông" },
+      { id: 'chuong-3', soChuong: 3, tieuDe: "Người Bảo Chứng" },
+      { id: 'chuong-4', soChuong: 4, tieuDe: "Oán Khí Trên Đài Khảo Hạch" },
+      { id: 'chuong-5', soChuong: 5, tieuDe: "Dưới Giếng Là Quê Nhà" },
+    ],
+  },
+};

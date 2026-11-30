@@ -1,0 +1,12 @@
+  {
+    id: 'tien-hiep-huyen-huyen',
+    tieuDe: 'Tàn Chung Vấn Đạo',
+    trangThai: 'dang-ra',
+    tomTat:
+      'Truyện do AI (Codex) viết. Thể loại: Huyền huyễn, tiên hiệp. ' +
+      'Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang trong ngực mảnh chuông đồng của cha — vật duy nhất luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. ' +
+      'Từ giếng cổ cấm địa đến đài khảo hạch, hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau mười năm trước, càng tiến gần sự thật càng phải trả giá bằng chính những gì mình muốn giữ nhất. ' +
+      'Dưới giếng cổ, người em trai tưởng đã chết vẫn mang hình hài đứa trẻ năm xưa — và gọi hắn là vật tế cuối cùng.',
+    capNhat: '2026-11-30',
+    cacTap: ['tap-1'],
+  },
