@@ -187,11 +187,19 @@
 #game > h2 span,
 #game .section-more a { color: var(--cover-letter-color); }
 [data-theme="dark"] #game {
-  background: color-mix(in srgb, var(--arcade) 30%, var(--surface));
+  background: var(--arcade-grid);
+}
+[data-theme="dark"] #game .section-more a:hover,
+[data-theme="dark"] #game .section-more a:focus-visible {
+  background: color-mix(in srgb, var(--cover-letter-color) 14%, transparent);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) #game {
-    background: color-mix(in srgb, var(--arcade) 30%, var(--surface));
+    background: var(--arcade-grid);
+  }
+  :root:not([data-theme="light"]) #game .section-more a:hover,
+  :root:not([data-theme="light"]) #game .section-more a:focus-visible {
+    background: color-mix(in srgb, var(--cover-letter-color) 14%, transparent);
   }
 }
 .section-more { margin: var(--space-3) 0 0; }
