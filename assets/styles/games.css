@@ -7,7 +7,7 @@
 
 .game-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-3);
   margin: 0;
   padding: 0;
@@ -17,7 +17,7 @@
   .game-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 80rem) {
-  .game-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .game-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 .game-card {
@@ -56,7 +56,7 @@
   display: block;
 }
 @media (min-width: 48rem) {
-  .game-thumb--featured { aspect-ratio: var(--game-thumb-featured-aspect); }
+  .game-thumb--featured { aspect-ratio: var(--game-thumb-aspect); }
 }
 .game-card-body { display: grid; gap: .25rem; padding: var(--space-2) var(--space-3) var(--space-3); }
 .game-card-title { display: block; font-size: 1.125rem; font-weight: 750; }
