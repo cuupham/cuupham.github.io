@@ -29,6 +29,41 @@
   --control-radius: .375rem;
   --panel-radius: .75rem;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Bìa truyện (component chung): tỉ lệ, kích thước, chữ cái fallback
+     và màu gradient fallback theo từng truyện. Mọi mã màu của bìa chỉ
+     nằm ở đây, CSS component chỉ dùng var(--...). */
+  --cover-aspect: 2 / 3;
+  --cover-thumb-width: 9rem;
+  --cover-thumb-width-narrow: 7rem;
+  --cover-detail-max-width: 18rem;
+  --cover-letter-font: Georgia, serif;
+  --cover-letter-size: 3rem;
+  --cover-letter-color: #fff;
+  --cover-letter-shadow: 0 .125rem .75rem rgba(16, 35, 64, .45);
+  --cover-pattern-dot: rgba(255, 255, 255, .16);
+  --cover-pattern-dot-size: 1.5px;
+  --cover-pattern-dot-edge: 1.6px;
+  --cover-pattern-size: 1.25rem;
+  --cover-pattern: radial-gradient(var(--cover-pattern-dot) var(--cover-pattern-dot-size), transparent var(--cover-pattern-dot-edge));
+  --cover-doi-chong-from: #102340;
+  --cover-doi-chong-via: #1d4e9e;
+  --cover-doi-chong-to: #f2b7d0;
+  --cover-chuyen-sinh-di-gioi-from: #0f2a3d;
+  --cover-chuyen-sinh-di-gioi-via: #1f7a6d;
+  --cover-chuyen-sinh-di-gioi-to: #b7e8d9;
+  --cover-sieu-nang-hoc-duong-from: #241a4d;
+  --cover-sieu-nang-hoc-duong-via: #7b5cd6;
+  --cover-sieu-nang-hoc-duong-to: #f2b7d0;
+  --cover-tien-hiep-huyen-huyen-from: #3d1a10;
+  --cover-tien-hiep-huyen-huyen-via: #8a5a1d;
+  --cover-tien-hiep-huyen-huyen-to: #f2c98a;
+  --cover-do-thi-hien-dai-from: #0f2a4a;
+  --cover-do-thi-hien-dai-via: #2f6fb2;
+  --cover-do-thi-hien-dai-to: #9fd4e8;
+  --cover-trinh-tham-bi-an-from: #101820;
+  --cover-trinh-tham-bi-an-via: #33565a;
+  --cover-trinh-tham-bi-an-to: #9fc3b4;
 }
 
 [data-theme="dark"] {
