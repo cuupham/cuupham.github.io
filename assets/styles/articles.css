@@ -1,0 +1,45 @@
+/* Trang danh sách bài viết và trang bài viết riêng. */
+
+/* --- Trang danh sách bài viết --- */
+.articles-page { padding-block: var(--space-3) var(--space-5); }
+.articles-page h1 { font-size: clamp(1.875rem, 5vw, 3rem); margin-bottom: var(--space-1); }
+.articles-intro { margin: 0 0 var(--space-3); color: var(--muted); font-size: clamp(1.0625rem, 2vw, 1.25rem); line-height: 1.6; }
+
+.article-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 48rem) {
+  .article-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.article-card-body { display: grid; gap: var(--space-1); padding: var(--space-2) var(--space-3) var(--space-3); }
+.article-card-title { display: block; font-size: 1.125rem; font-weight: 750; }
+.article-card-meta { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
+.article-card-excerpt {
+  margin: 0;
+  color: var(--muted);
+  font-size: .9375rem;
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+@media (hover: hover) {
+  .article-card:hover .article-card-title { text-decoration: underline; text-underline-offset: .25em; }
+}
+
+/* --- Trang bài viết riêng --- */
+.article-page { padding-block: var(--space-3) var(--space-5); }
+.article-page .back-link { display: inline-block; margin-bottom: var(--space-2); }
+.article-head h1 { font-size: clamp(1.875rem, 5vw, 3rem); margin-bottom: var(--space-1); }
+.article-meta { margin: 0; color: var(--muted); font-size: .9375rem; line-height: 1.55; }
+.article-body { max-width: var(--measure); margin-top: var(--space-3); line-height: 1.7; }
+.article-body p { margin: 0 0 var(--space-2); }
+.article-body p:last-child { margin-bottom: 0; }

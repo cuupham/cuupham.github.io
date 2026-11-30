@@ -142,6 +142,10 @@
   .library-gateways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+@media (min-width: 64rem) {
+  .library-gateways { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 .library.is-revealing {
   position: absolute;
   inset: 0;
