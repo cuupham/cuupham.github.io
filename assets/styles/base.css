@@ -33,7 +33,6 @@
   --quiet-padding: .375rem .75rem;
   --chip-padding: .25rem .625rem;
   --quiet-hover: color-mix(in srgb, var(--accent) 7%, transparent);
-  --nav-fade: linear-gradient(to right, #000 0, #000 calc(100% - 1rem), transparent);
   --space-xs: .25rem;
   --border-width: 1px;
   --font-xs: .8125rem;
@@ -250,6 +249,24 @@ a.header-label,
 .site-footer p { margin: 0; color: var(--muted); font-size: var(--font-sm); }
 .site-footer .footer-tagline { color: var(--ink); font-weight: 600; }
 
+/* Footer trang đọc: giữ vẻ lặng, ăn theo theme đọc (--reader-*)
+   thay vì theme site, để không vỡ nền trang/sepia/đen của reader. */
+.reader .site-footer {
+  margin-top: 0;
+  padding-block: var(--space-3) var(--space-4);
+  border-top: 1px solid color-mix(in srgb, var(--reader-ink, var(--ink)) 12%, transparent);
+  background: var(--reader-bg, var(--surface));
+  color: var(--reader-ink, var(--ink));
+}
+.reader .site-footer p { color: var(--reader-muted, var(--muted)); }
+.reader .site-footer .footer-tagline { color: var(--reader-ink, var(--ink)); font-weight: 600; }
+.reader .site-footer .site-nav a { color: var(--reader-muted, var(--muted)); }
+.reader .site-footer .site-nav a:hover,
+.reader .site-footer .site-nav a[aria-current] {
+  color: var(--reader-ink, var(--ink));
+  background: color-mix(in srgb, var(--reader-ink, var(--ink)) 12%, transparent);
+}
+
 /* Hiệu ứng hiện dần khi cuộn; class .reveal chỉ được thêm bằng JS
    nên khi không có JS nội dung vẫn hiện bình thường. */
 .reveal {
@@ -384,6 +401,20 @@ h1 span { color: var(--accent); }
     scroll-padding-inline: var(--space-1);
   }
   .site-nav > * { flex-shrink: 0; }
-  .site-nav a[href="#ve"] { display: none; }
-  .site-footer .site-nav { flex-wrap: nowrap; overflow-x: auto; }
+  .site-header .site-nav a[href="#ve"] { display: none; }
+}
+
+/* Màn hẹp ≤390px: header trang con đang tràn (4 link + toggle vượt
+   viewport, nav phải cuộn ngang mà không có dấu hiệu cuộn được).
+   Ẩn link "Trang chủ" (logo đã về trang chủ) và thu padding/cỡ chữ
+   để Truyện + Game + Bài viết + toggle vừa khung, không cần cuộn. */
+@media (max-width: 24.375rem) {
+  .site-header { gap: var(--space-xs); }
+  .site-header .site-nav a[href="./"] { display: none; }
+  .site-nav { padding: var(--space-1) var(--space-xs); }
+  .site-nav a,
+  .site-nav a[aria-current] { padding: .375rem .5rem; font-size: .875rem; }
+  .wordmark { font-size: 1.125rem; gap: .375rem; }
+  .wordmark img { width: 28px; height: 28px; }
+  .site-footer .site-nav { padding-inline: var(--space-xs); }
 }
