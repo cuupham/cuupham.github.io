@@ -1,0 +1,124 @@
+import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
+import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { initReveal } from '../features/reveal/reveal.js';
+import { getResume, clearProgress, isChapterRead } from '../features/novel/progress.js';
+
+initThemeToggle();
+initReveal();
+
+const params = new URLSearchParams(location.search);
+const storyId = params.get('id') || '';
+
+const titleEl = document.querySelector('#story-title');
+const statusEl = document.querySelector('#story-status');
+const introEl = document.querySelector('#story-intro');
+const tapListEl = document.querySelector('#tap-list');
+const notFoundEl = document.querySelector('#story-not-found');
+const contentEl = document.querySelector('#story-content');
+const resumeEl = document.querySelector('#resume-banner');
+const charactersLink = document.querySelector('#link-nhan-vat');
+
+const story = STORIES.find((s) => s.id === storyId);
+
+if (!story) {
+  contentEl.hidden = true;
+  notFoundEl.hidden = false;
+  document.title = 'Không tìm thấy truyện — Tobirift';
+} else {
+  document.title = `${story.tieuDe} — Tobirift`;
+  titleEl.textContent = story.tieuDe;
+  statusEl.textContent = TRANG_THAI_LABEL[story.trangThai] || story.trangThai;
+  statusEl.classList.add(`badge-${story.trangThai}`);
+
+  const tomTat = document.createElement('p');
+  tomTat.textContent = story.tomTat;
+  const choDien = document.createElement('p');
+  choDien.className = 'cho-dien';
+  choDien.textContent = 'Nội dung chương đang chờ chủ site điền.';
+  introEl.append(tomTat, choDien);
+
+  charactersLink.href = `characters.html?story=${encodeURIComponent(story.id)}`;
+
+  // Banner "Đọc tiếp" nếu đã từng đọc truyện này.
+  const resume = getResume(story.id);
+  if (resume) {
+    const tapLabel = resume.tap.replace('tap-', 'Tập ');
+    const chuongLabel = resume.chuong.replace('chuong-', 'Chương ');
+    resumeEl.querySelector('#resume-text').textContent =
+      `Bạn đang đọc dở ${tapLabel} — ${chuongLabel}.`;
+    const tiepLink = resumeEl.querySelector('#resume-tiep');
+    tiepLink.href =
+      `read.html?story=${encodeURIComponent(story.id)}&tap=${encodeURIComponent(resume.tap)}&chuong=${encodeURIComponent(resume.chuong)}`;
+    tiepLink.textContent = `Đọc tiếp ${tapLabel} — ${chuongLabel}`;
+    resumeEl.querySelector('#resume-dau').addEventListener('click', () => {
+      clearProgress(story.id);
+      resumeEl.hidden = true;
+    });
+    resumeEl.hidden = false;
+  }
+
+  // Danh sách tập từ info.js (chỉ tập có thật trong data).
+  let info = null;
+  try {
+    ({ STORY_INFO: info } = await import(`../../data/${story.id}/info.js`));
+  } catch {
+    info = null;
+  }
+
+  const cacTap = info
+    ? Object.values(info).filter((v) => v && Array.isArray(v.cacChuong))
+    : [];
+
+  if (cacTap.length === 0) {
+    const li = document.createElement('li');
+    li.className = 'empty-note';
+    const p = document.createElement('p');
+    p.textContent = 'Chưa có tập nào — chờ chủ site điền nội dung thật.';
+    li.append(p);
+    tapListEl.append(li);
+  }
+
+  for (const tap of cacTap) {
+    const li = document.createElement('li');
+    const details = document.createElement('details');
+    details.className = 'tap';
+    details.open = true;
+
+    const summary = document.createElement('summary');
+    summary.textContent = tap.tenTap;
+    const badge = document.createElement('span');
+    badge.className = `badge badge-${tap.trangThai}`;
+    badge.textContent = TRANG_THAI_LABEL[tap.trangThai] || tap.trangThai;
+    summary.append(badge);
+
+    const chapterList = document.createElement('ul');
+    chapterList.className = 'chapter-list';
+
+    if (tap.cacChuong.length === 0) {
+      const emptyLi = document.createElement('li');
+      emptyLi.className = 'chapter-empty';
+      emptyLi.textContent = 'Chưa có chương nào — chờ chủ site điền nội dung thật.';
+      chapterList.append(emptyLi);
+    }
+
+    for (const chuong of tap.cacChuong) {
+      const chuongLi = document.createElement('li');
+      const link = document.createElement('a');
+      link.href =
+        `read.html?story=${encodeURIComponent(story.id)}&tap=${encodeURIComponent(tap.id)}&chuong=${encodeURIComponent(chuong.id)}`;
+      link.textContent = `Chương ${chuong.soChuong}: ${chuong.tieuDe}`;
+      chuongLi.append(link);
+      if (isChapterRead(story.id, tap.id, chuong.id)) {
+        const mark = document.createElement('span');
+        mark.className = 'da-doc';
+        mark.textContent = ' ✓';
+        chuongLi.append(mark);
+      }
+      chapterList.append(chuongLi);
+    }
+
+    details.append(summary, chapterList);
+    li.append(details);
+    tapListEl.append(li);
+  }
+}
