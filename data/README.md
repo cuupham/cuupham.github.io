@@ -13,7 +13,7 @@ hiển thị khung trống / "Chưa xác định" — không bịa thêm.
 | --- | --- |
 | "Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm." | Mô tả repo / `index.html` |
 | Có 1 game Rắn săn mồi | `snake.html` |
-| Có 1 thử nghiệm Rig 2D Lisa; nhân vật Lisa cầm hộp quà | `rig-lab.html`, trang chào mừng |
+| Nhân vật Lisa cầm hộp quà | Trang chào mừng |
 
 ### Từ dự án drama thật của chủ site
 
