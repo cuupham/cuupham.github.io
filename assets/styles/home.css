@@ -1,5 +1,3 @@
-.rule { display: block; width: var(--space-5); height: .25rem; background: var(--accent); }
-
 .home-content { position: relative; display: grid; min-height: 100vh; min-height: 100dvh; }
 .home-content > section { grid-area: 1 / 1; min-width: 0; }
 
@@ -113,7 +111,7 @@
   border-radius: 999px;
   background: var(--surface);
   color: var(--muted);
-  font-size: .875rem;
+  font-size: var(--font-sm);
   font-weight: 600;
 }
 .library.is-revealing {
@@ -151,23 +149,24 @@
   .activity--wide .activity-cover, .activity--featured .game-cover { aspect-ratio: 21 / 9; }
 }
 
-/* Cover gradient cho card Kho truyện: navy → hồng pastel, pattern chấm CSS. */
+/* Cover gradient cho card Kho truyện: dùng token bìa doi-chong của base.css,
+   cùng gradient với .story-cover (chỉ khác tỉ lệ 16/9). */
 .activity-cover {
   display: grid;
   place-items: center;
   overflow: hidden;
   aspect-ratio: 16 / 9;
-  background-color: #102340;
+  background-color: var(--cover-doi-chong-from);
   background-image:
-    radial-gradient(rgba(255, 255, 255, .16) 1.5px, transparent 1.6px),
-    linear-gradient(135deg, #102340 0%, #1d4e9e 58%, #f2b7d0 115%);
-  background-size: 1.25rem 1.25rem, 100% 100%;
-  color: #fff;
+    var(--cover-pattern),
+    linear-gradient(135deg, var(--cover-doi-chong-from) 0%, var(--cover-doi-chong-via) 58%, var(--cover-doi-chong-to) 115%);
+  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
+  color: var(--cover-letter-color);
 }
 .activity-cover span {
-  font-size: 3rem;
+  font-size: var(--cover-letter-size);
   font-weight: 800;
-  text-shadow: 0 .125rem .75rem rgba(16, 35, 64, .45);
+  text-shadow: var(--cover-letter-shadow);
 }
 
 /* Cover vẽ bằng CSS cho card Tetris: chồng khối xếp hình trên nền arcade. */
@@ -204,7 +203,7 @@
   .activity:hover {
     transform: translateY(-2px);
     border-color: var(--accent);
-    box-shadow: 0 .5rem 1.5rem color-mix(in srgb, var(--ink) 12%, transparent);
+    box-shadow: var(--shadow-card);
   }
   .activity:hover .activity-title { text-decoration: underline; text-underline-offset: .25em; }
 }
@@ -220,28 +219,6 @@
   aspect-ratio: 16 / 9;
   background: var(--arcade);
 }
-
-.cover-grid {
-  display: grid;
-  position: relative;
-  grid-template: repeat(6, 1fr) / repeat(10, 1fr);
-  width: 75%;
-  aspect-ratio: 10 / 6;
-  border: 1px solid var(--arcade-grid);
-  background-image:
-    linear-gradient(to right, var(--arcade-grid) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--arcade-grid) 1px, transparent 1px);
-  background-size: 10% 100%, 100% calc(100% / 6);
-}
-
-.cover-tail {
-  grid-area: 3 / 2 / 6 / 7;
-  background: var(--arcade-snake);
-  clip-path: polygon(0 0, 40% 0, 40% 33.33%, 20% 33.33%, 20% 66.66%, 100% 66.66%, 100% 100%, 0 100%);
-}
-
-.cover-head { grid-area: 5 / 7; background: var(--arcade-head); }
-.cover-food { grid-area: 5 / 9; background: var(--arcade-food); margin: 15%; }
 
 @media (max-width: 35rem), (max-aspect-ratio: 1/1) {
   .welcome {

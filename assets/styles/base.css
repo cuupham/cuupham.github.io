@@ -29,6 +29,18 @@
   --control-radius: .375rem;
   --panel-radius: .75rem;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Độ rộng đo tối đa cho khối văn bản. */
+  --measure: 65ch;
+  /* Cỡ chữ nhỏ dùng chung (chú thích, meta, nhãn). */
+  --font-sm: .875rem;
+  /* Bóng dùng chung cho card và khung game. */
+  --shadow-card: 0 .5rem 1.5rem color-mix(in srgb, var(--ink) 12%, transparent);
+  --shadow-game: 0 0.5rem 1.5rem rgba(23, 61, 130, 0.12);
+  /* Nút sáng trên nền overlay tối: giữ nguyên cả hai theme. */
+  --overlay-btn-bg: #e8eef7;
+  --overlay-btn-bg-hover: #ffffff;
+  --overlay-btn-bg-active: #c2d8fb;
+  --overlay-btn-ink: #10213f;
 
   /* Bìa truyện (component chung): tỉ lệ, kích thước, chữ cái fallback
      và màu gradient fallback theo từng truyện. Mọi mã màu của bìa chỉ
@@ -174,6 +186,9 @@ a { color: inherit; }
 .theme-toggle:hover { border-color: var(--accent); }
 .theme-toggle-icon { display: block; font-style: normal; }
 
+/* Vạch ngang trang trí dùng chung trước tiêu đề trang. */
+.rule { display: block; width: var(--space-5); height: .25rem; background: var(--accent); }
+
 /* Khoảng cách dùng chung giữa các section trong trang. */
 .library-section { margin-top: var(--space-5); }
 .library-section > h2 {
@@ -194,7 +209,7 @@ a { color: inherit; }
 }
 
 .site-footer .site-nav { flex-wrap: wrap; overflow-x: visible; }
-.site-footer p { margin: 0; color: var(--muted); font-size: .875rem; }
+.site-footer p { margin: 0; color: var(--muted); font-size: var(--font-sm); }
 .site-footer .footer-tagline { color: var(--ink); font-weight: 600; }
 
 /* Hiệu ứng hiện dần khi cuộn; class .reveal chỉ được thêm bằng JS
@@ -224,7 +239,7 @@ a { color: inherit; }
 
 .wordmark img { display: block; flex-shrink: 0; }
 
-.header-label { color: var(--muted); font-size: .875rem; font-weight: 600; }
+.header-label { color: var(--muted); font-size: var(--font-sm); font-weight: 600; }
 a.header-label { display: inline-flex; align-items: center; min-height: var(--touch); text-underline-offset: .25em; }
 
 h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }

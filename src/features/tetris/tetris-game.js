@@ -3,6 +3,7 @@
  * Bàn chơi 10 cột × 20 hàng, mỗi ô là null hoặc ký tự loại khối
  * ('I', 'O', 'T', 'S', 'Z', 'J', 'L').
  */
+import { shuffle } from '../shared/shuffle.js';
 
 export const COLS = 10;
 export const ROWS = 20;
@@ -57,19 +58,26 @@ export const LINE_POINTS = [0, 100, 300, 500, 800];
 export const SOFT_DROP_POINTS = 1;
 export const HARD_DROP_POINTS = 2;
 
+// Tốc độ rơi: cấp 1 là 800ms/ô, mỗi cấp nhanh thêm 70ms, tối thiểu 100ms.
+const BASE_DROP_MS = 800;
+const MIN_DROP_MS = 100;
+const DROP_STEP_MS = 70;
+// Cấp độ tăng sau mỗi 10 hàng đã xóa.
+const LINES_PER_LEVEL = 10;
+
 export function pointsForLines(count, level = 1) {
-  if (count < 1 || count > 4) return 0;
+  if (count < 1 || count > LINE_POINTS.length - 1) return 0;
   return LINE_POINTS[count] * level;
 }
 
 /** Tốc độ rơi (ms mỗi ô) theo cấp: cấp 1 là 800ms, nhanh dần, tối thiểu 100ms. */
 export function dropInterval(level = 1) {
-  return Math.max(100, 800 - (level - 1) * 70);
+  return Math.max(MIN_DROP_MS, BASE_DROP_MS - (level - 1) * DROP_STEP_MS);
 }
 
 /** Cấp độ tăng sau mỗi 10 hàng đã xóa. */
 export function levelForLines(lines) {
-  return Math.floor(lines / 10) + 1;
+  return Math.floor(lines / LINES_PER_LEVEL) + 1;
 }
 
 export function emptyBoard() {
@@ -112,11 +120,7 @@ export function dropDistance(state) {
 /** Rút khối tiếp theo từ túi 7 khối (xáo trộn, đủ 7 loại rồi mới xáo túi mới). */
 function drawFromBag(state) {
   if (state.bag.length === 0) {
-    state.bag = TYPES.slice();
-    for (let i = state.bag.length - 1; i > 0; i--) {
-      const j = Math.floor(state.random() * (i + 1));
-      [state.bag[i], state.bag[j]] = [state.bag[j], state.bag[i]];
-    }
+    state.bag = shuffle(TYPES.slice(), state.random);
   }
   return state.bag.pop();
 }
@@ -179,19 +183,20 @@ export function move(state, dx) {
  * thử giữ nguyên vị trí, rồi dịch sang 1 ô trái/phải, 2 ô trái/phải,
  * cuối cùng đẩy lên 1 ô khi xoay bị kẹt.
  */
+const WALL_KICK_OFFSETS = [
+  [0, 0],
+  [-1, 0],
+  [1, 0],
+  [-2, 0],
+  [2, 0],
+  [0, -1],
+];
+
 export function rotate(state) {
   const { current } = state;
   if (state.over || !current) return false;
   const rotated = rotateMatrix(current.shape);
-  const kicks = [
-    [0, 0],
-    [-1, 0],
-    [1, 0],
-    [-2, 0],
-    [2, 0],
-    [0, -1],
-  ];
-  for (const [dx, dy] of kicks) {
+  for (const [dx, dy] of WALL_KICK_OFFSETS) {
     if (canPlace(state.board, rotated, current.x + dx, current.y + dy)) {
       current.shape = rotated;
       current.x += dx;
@@ -237,32 +242,30 @@ export function lockPiece(state) {
   return cleared;
 }
 
-/**
- * Rơi một ô theo trọng lực (một nhịp). Trả về 'moved' khi khối còn rơi,
- * 'locked' khi khối vừa chạm đáy và đã cố định, 'over' khi ván kết thúc.
- */
-export function tick(state) {
+/** Rơi một ô theo trọng lực; `pointsPerCell` là điểm cộng mỗi ô rơi được. */
+function stepDown(state, pointsPerCell = 0) {
   const { current } = state;
   if (state.over || !current) return state.over ? 'over' : 'idle';
   if (canPlace(state.board, current.shape, current.x, current.y + 1)) {
     current.y += 1;
+    state.score += pointsPerCell;
     return 'moved';
   }
   lockPiece(state);
   return state.over ? 'over' : 'locked';
 }
 
+/**
+ * Rơi một ô theo trọng lực (một nhịp). Trả về 'moved' khi khối còn rơi,
+ * 'locked' khi khối vừa chạm đáy và đã cố định, 'over' khi ván kết thúc.
+ */
+export function tick(state) {
+  return stepDown(state);
+}
+
 /** Rơi nhanh một ô, +1 điểm mỗi ô rơi được. Kết quả như tick(). */
 export function softDrop(state) {
-  const { current } = state;
-  if (state.over || !current) return state.over ? 'over' : 'idle';
-  if (canPlace(state.board, current.shape, current.x, current.y + 1)) {
-    current.y += 1;
-    state.score += SOFT_DROP_POINTS;
-    return 'moved';
-  }
-  lockPiece(state);
-  return state.over ? 'over' : 'locked';
+  return stepDown(state, SOFT_DROP_POINTS);
 }
 
 /**

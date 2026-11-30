@@ -1,11 +1,10 @@
 import { anatomy, liftingChain, supportingChain } from './body-physics.js';
 import { artSize, boxOrigin, closedMouthOrigin, ease, figureBounds, giftOpening, lidFrame, liftingArm, supportingArm, supportHandOrigin } from './layout.js';
-import { rotation } from './kinematics.js';
-import { createSkeleton, face } from './skeleton.js';
+import { mix, rotation } from './kinematics.js';
+import { createSkeleton, face, SKIN_GROUP } from './skeleton.js';
 import { grid, WebGLStage } from './webgl-stage.js';
 
 const { grip } = liftingArm;
-const mix = (a, b, t) => a + (b - a) * t;
 const blend = (a, b, t) => ({ x: mix(a.x, b.x, t), y: mix(a.y, b.y, t) });
 const offset = (point, origin) => ({ x: point.x + origin.x, y: point.y + origin.y });
 
@@ -29,12 +28,12 @@ function range(from, to, steps) {
   return Array.from({ length: steps + 1 }, (_, index) => mix(from, to, index / steps));
 }
 
-function localGrid({ x, y, w, h }) {
-  return grid(range(x - w / 2, x + w / 2, 12), range(y - h / 2, y + h / 2, 12));
+function localGrid({ x, y, width, height }) {
+  return grid(range(x - width / 2, x + width / 2, 12), range(y - height / 2, y + height / 2, 12));
 }
 
-function mouthGrid({ x, y, w, above, below, slope }) {
-  return range(-above, below, 14).map(lipY => range(-w / 2, w / 2, 16).map(lipX => ({
+function mouthGrid({ x, y, width, above, below, slope }) {
+  return range(-above, below, 14).map(lipY => range(-width / 2, width / 2, 16).map(lipX => ({
     x: x + lipX,
     y: y + lipX * slope + lipY,
     lipX,
@@ -61,6 +60,10 @@ function heldGift(pose) {
   return point => offset(point, delta);
 }
 
+// Ranh giới vùng cơ thể theo tọa độ y trong artwork.
+const HEAD_REGION_Y = 330;
+const TORSO_REGION_Y = 766;
+
 function bodyPose(body) {
   const pelvis = rotation(anatomy.pelvis, body.pelvis.position, body.pelvis.angle);
   const torso = rotation(anatomy.pelvis, body.torso.position, body.torso.angle);
@@ -70,13 +73,13 @@ function bodyPose(body) {
     rotation(leg.root, body.legs[index].root, body.legs[index].upperAngle));
   return point => {
     const { x, y } = point;
-    if (y < 330) {
+    if (y < HEAD_REGION_Y) {
       const skull = blend(head(point), neck(point), ease(183, 257, y));
-      return blend(skull, torso(point), ease(251, 330, y));
+      return blend(skull, torso(point), ease(251, HEAD_REGION_Y, y));
     }
-    if (y < 766) return blend(torso(point), pelvis(point), ease(568, 766, y));
+    if (y < TORSO_REGION_Y) return blend(torso(point), pelvis(point), ease(568, TORSO_REGION_Y, y));
     const legs = blend(thigh[0](point), thigh[1](point), ease(1120, 1180, x));
-    return blend(pelvis(point), legs, ease(766, 895, y));
+    return blend(pelvis(point), legs, ease(TORSO_REGION_Y, 895, y));
   };
 }
 
@@ -86,18 +89,18 @@ function supportArmWeight({ x, y }) {
 }
 
 function facePose(point, feature, strength, drop) {
-  const { x, y, w, h } = feature;
-  const edges = (1 - ease(w * 0.32, w * 0.5, Math.abs(point.x - x))) * (1 - ease(h * 0.27, h * 0.5, Math.abs(point.y - y)));
+  const { x, y, width, height } = feature;
+  const edges = (1 - ease(width * 0.32, width * 0.5, Math.abs(point.x - x))) * (1 - ease(height * 0.27, height * 0.5, Math.abs(point.y - y)));
   return { x: point.x, y: point.y + (-(point.y - y) * strength + drop) * edges };
 }
 
 function mouthPose(point, skinned, pose) {
-  const { w, above, below } = face.mouth;
+  const { width, above, below } = face.mouth;
   const { lipX, lipY } = point;
   const band = lipY < 0 ? above : below;
-  const edgeWeight = (1 - ease(w * 0.37, w / 2, Math.abs(lipX)))
+  const edgeWeight = (1 - ease(width * 0.37, width / 2, Math.abs(lipX)))
     * (1 - ease(band * 0.58, band, Math.abs(lipY)));
-  const corner = ease(5, w * 0.34, Math.abs(lipX));
+  const corner = ease(5, width * 0.34, Math.abs(lipX));
   const lipTravel = lipY < 0 ? 0.22 : 1;
   return {
     x: point.x + (skinned.x - point.x + lipX * pose.smile * 0.13) * edgeWeight,
@@ -105,11 +108,14 @@ function mouthPose(point, skinned, pose) {
   };
 }
 
+const LIGHT_TEXTURE_SIZE = 128;
+
 function lightTexture() {
   const canvas = document.createElement('canvas');
-  canvas.width = canvas.height = 128;
+  canvas.width = canvas.height = LIGHT_TEXTURE_SIZE;
   const c = canvas.getContext('2d');
-  const gradient = c.createRadialGradient(64, 68, 0, 64, 68, 59);
+  const center = LIGHT_TEXTURE_SIZE / 2;
+  const gradient = c.createRadialGradient(center, 68, 0, center, 68, 59);
   gradient.addColorStop(0, 'rgba(255, 248, 213, 0.93)');
   gradient.addColorStop(0.26, 'rgba(255, 219, 144, 0.72)');
   gradient.addColorStop(0.73, 'rgba(255, 188, 105, 0.24)');
@@ -126,26 +132,26 @@ export class GiftRig {
     this.skeleton = createSkeleton();
     const surface = (group, texture, mesh) => this.stage.surface(texture, mesh.map(row => row.map(point => this.skeleton.bind(group, point))));
     const bodyMesh = grid(range(842, 1402, 36), range(0, height, 52));
-    this.body = surface('body', assets.body, bodyMesh.map(row => row.map(bindChestSkin)));
-    this.arm = surface('arm', assets.arm, grid(range(1055, 1390, 40), range(288, 596, 36)));
-    this.eyes = face.eyes.map((feature, i) => surface(`eye-${i}`, assets.body, localGrid(feature)));
-    this.mouth = surface('mouth', assets.body, mouthGrid(face.mouth));
+    this.body = surface(SKIN_GROUP.BODY, assets.body, bodyMesh.map(row => row.map(bindChestSkin)));
+    this.arm = surface(SKIN_GROUP.ARM, assets.arm, grid(range(1055, 1390, 40), range(288, 596, 36)));
+    this.eyes = face.eyes.map((feature, i) => surface(SKIN_GROUP.eye(i), assets.body, localGrid(feature)));
+    this.mouth = surface(SKIN_GROUP.MOUTH, assets.body, mouthGrid(face.mouth));
     this.closedMouth = this.stage.surface(assets.mouthClosed,
       grid(range(0, assets.mouthClosed.width, 10), range(0, assets.mouthClosed.height, 8)));
     this.box = this.stage.surface(assets.box, grid([0, assets.box.width], [0, assets.box.height]));
     const supportMesh = grid(range(0, assets.supportHand.width, 14), range(0, assets.supportHand.height, 8));
     this.supportHand = this.stage.surface(assets.supportHand, supportMesh.map(row => row.map(point => ({
       ...point,
-      world: this.skeleton.bind('body', offset(point, supportHandOrigin)),
+      world: this.skeleton.bind(SKIN_GROUP.BODY, offset(point, supportHandOrigin)),
     }))));
     this.lidWidth = assets.lid.width;
     this.lidHeight = assets.lid.height;
-    this.lid = surface('lid', assets.lid, grid(range(0, assets.lid.width, 26), range(0, assets.lid.height, 16)));
+    this.lid = surface(SKIN_GROUP.LID, assets.lid, grid(range(0, assets.lid.width, 26), range(0, assets.lid.height, 16)));
     const light = lightTexture();
     this.light = this.stage.surface(light, grid([0, light.width], [0, light.height]));
   }
 
-  get boneCount() { return this.skeleton.size; }
+  get jointCount() { return this.skeleton.size; }
 
   draw(pose) {
     this.skeleton.pose(pose);
@@ -178,7 +184,7 @@ export class GiftRig {
     const opening = moveBox(giftOpening);
     this.box(point => moveBox(offset(point, boxOrigin)));
     this.supportHand(({ world }) => moveSupport(skin(world)));
-    this.light(({ x, y }) => ({ x: opening.x + (x - 64) * 2.65, y: opening.y + (y - 70) * 2.3 }), pose.light);
+    this.light(({ x, y }) => ({ x: opening.x + (x - LIGHT_TEXTURE_SIZE / 2) * 2.65, y: opening.y + (y - 70) * 2.3 }), pose.light);
     this.lid(point => moveLid(registration(skin(point))));
     this.arm(point => moveArm(skin(point)));
     return opening;

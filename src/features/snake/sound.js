@@ -1,12 +1,18 @@
 // Âm thanh nhẹ bằng WebAudio, không file ngoài. AudioContext chỉ được tạo /
 // resume sau khi người chơi tương tác (đúng chính sách autoplay).
+const SOUND_KEY = 'tobirift-snake-sound';
+// Mức gain gần như im lặng — exponentialRamp không nhận 0 nên dùng 0.0001.
+const SILENT_GAIN = 0.0001;
+const ATTACK_SECONDS = 0.01;
+const TAIL_SECONDS = 0.02;
+
 export class SnakeSounds {
   #context = null;
   #enabled = true;
 
   constructor() {
     try {
-      this.#enabled = localStorage.getItem('tobirift-snake-sound') !== 'off';
+      this.#enabled = localStorage.getItem(SOUND_KEY) !== 'off';
     } catch (error) {
       // localStorage không dùng được thì giữ mặc định bật.
     }
@@ -19,7 +25,7 @@ export class SnakeSounds {
   setEnabled(enabled) {
     this.#enabled = enabled;
     try {
-      localStorage.setItem('tobirift-snake-sound', enabled ? 'on' : 'off');
+      localStorage.setItem(SOUND_KEY, enabled ? 'on' : 'off');
     } catch (error) {
       // Bỏ qua: trạng thái chỉ giữ trong phiên.
     }
@@ -78,11 +84,11 @@ export class SnakeSounds {
     const gain = context.createGain();
     oscillator.type = type;
     oscillator.frequency.setValueAtTime(frequency, start);
-    gain.gain.setValueAtTime(0.0001, start);
-    gain.gain.exponentialRampToValueAtTime(volume, start + 0.01);
-    gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+    gain.gain.setValueAtTime(SILENT_GAIN, start);
+    gain.gain.exponentialRampToValueAtTime(volume, start + ATTACK_SECONDS);
+    gain.gain.exponentialRampToValueAtTime(SILENT_GAIN, start + duration);
     oscillator.connect(gain).connect(context.destination);
     oscillator.start(start);
-    oscillator.stop(start + duration + 0.02);
+    oscillator.stop(start + duration + TAIL_SECONDS);
   }
 }

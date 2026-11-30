@@ -6,14 +6,27 @@
 // - Truyện mới do AI (Codex) viết được thêm từ 30/11/2026 theo lệnh của
 //   chủ site; mỗi truyện ghi rõ "Truyện do AI (Codex) viết." trong tomTat.
 
+// Trạng thái truyện — chỉ định nghĩa ở đây; các mục dùng TRANG_THAI.*
+// thay vì ghi lại chuỗi 'dang-ra' ở từng mục.
+export const TRANG_THAI = {
+  SAP_CO: 'sap-co',
+  DANG_RA: 'dang-ra',
+  HOAN_THANH: 'hoan-thanh',
+};
+
+// Đường dẫn bìa suy từ id truyện — chỉ hàm này biết quy ước thư mục bìa.
+export function duongDanBia(id) {
+  return `assets/images/covers/${id}.webp`;
+}
+
 export const STORIES = [
   {
     id: 'doi-chong',
-    bia: 'assets/images/covers/doi-chong.webp',
+    bia: duongDanBia('doi-chong'),
     tieuDe: 'Tại sao thật tệ khi đổi chồng',
     // Ý tưởng/cốt truyện gốc của chủ site; các chương Tập 1 do AI viết tiếp
     // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Ý tưởng và cốt truyện gốc của chủ site (dự án phim ngắn thật). Các chương Tập 1 do AI (Codex) viết tiếp. ' +
       'Ba tháng sau ly hôn, Hân ngồi trong phòng trọ ẩm thấp và thấy trên điện thoại ảnh cưới của Tuấn, chồng cũ của cô, bên cạnh Mi, người bạn thân nhất của cô. ' +
@@ -26,9 +39,9 @@ export const STORIES = [
   },
   {
     id: 'chuyen-sinh-di-gioi',
-    bia: 'assets/images/covers/chuyen-sinh-di-gioi.webp',
+    bia: duongDanBia('chuyen-sinh-di-gioi'),
     tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Chuyển sinh. ' +
       'An, kỹ sư thoát nước 28 tuổi, chết khi mở đường thoát cho người mắc kẹt trong đường hầm ngập nước rồi tái sinh thành con trai của Mai, thợ gốm góa chồng ở làng Bến Tro thuộc Vân Giới. ' +
@@ -39,9 +52,9 @@ export const STORIES = [
   },
   {
     id: 'sieu-nang-hoc-duong',
-    bia: 'assets/images/covers/sieu-nang-hoc-duong.webp',
+    bia: duongDanBia('sieu-nang-hoc-duong'),
     tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Học đường, siêu năng lực (phong cách manga). ' +
       'Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi, nhưng mỗi lần dùng năng lực cậu lại mất vĩnh viễn một ký ức. ' +
@@ -53,9 +66,9 @@ export const STORIES = [
   },
   {
     id: 'tien-hiep-huyen-huyen',
-    bia: 'assets/images/covers/tien-hiep-huyen-huyen.webp',
+    bia: duongDanBia('tien-hiep-huyen-huyen'),
     tieuDe: 'Tàn Chung Vấn Đạo',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Huyền huyễn, tiên hiệp. ' +
       'Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang trong ngực mảnh chuông đồng của cha — vật duy nhất luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. ' +
@@ -66,9 +79,9 @@ export const STORIES = [
   },
   {
     id: 'do-thi-hien-dai',
-    bia: 'assets/images/covers/do-thi-hien-dai.webp',
+    bia: duongDanBia('do-thi-hien-dai'),
     tieuDe: 'Thành Phố Còn Một Người Đợi',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Đô thị hiện đại, tình cảm. ' +
       'Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án chiến dịch cho chuỗi cà phê với hy vọng được lên trưởng nhóm để phụ mẹ trả nợ sửa nhà. ' +
@@ -80,9 +93,9 @@ export const STORIES = [
   },
   {
     id: 'trinh-tham-bi-an',
-    bia: 'assets/images/covers/trinh-tham-bi-an.webp',
+    bia: duongDanBia('trinh-tham-bi-an'),
     tieuDe: "Khoản Chi Cho Người Chết",
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Trinh thám, bí ẩn. ' +
       'Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang trong đêm mưa, ban đầu tưởng là tai nạn trượt ngã. ' +
@@ -95,7 +108,7 @@ export const STORIES = [
 
 // Nhãn trạng thái hiển thị (không phải data bịa thêm).
 export const TRANG_THAI_LABEL = {
-  'sap-co': 'Sắp có chương',
-  'dang-ra': 'Đang ra',
-  'hoan-thanh': 'Hoàn thành',
+  [TRANG_THAI.SAP_CO]: 'Sắp có chương',
+  [TRANG_THAI.DANG_RA]: 'Đang ra',
+  [TRANG_THAI.HOAN_THANH]: 'Hoàn thành',
 };

@@ -1,5 +1,7 @@
 const radians = degrees => degrees * Math.PI / 180;
 export const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+// Nội suy tuyến tính a → b theo t. Hàm duy nhất dùng chung cho rig/skeleton.
+export const mix = (a, b, t) => a + (b - a) * t;
 export const distance = (a, b) => Math.hypot(b.x - a.x, b.y - a.y);
 export const angle = (a, b) => Math.atan2(b.y - a.y, b.x - a.x);
 

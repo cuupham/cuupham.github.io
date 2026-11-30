@@ -3,7 +3,7 @@ import { artSize, figureBounds, giftBox } from './gift/layout.js';
 const loadGracePeriod = 1200;
 
 export class WelcomeScene {
-  #visit = null;
+  #visitController = null;
   #live = null;
   #loading = null;
 
@@ -28,8 +28,8 @@ export class WelcomeScene {
   play() {
     this.stop();
     if (this.motion.matches) return;
-    this.#visit = new AbortController();
-    this.#loading = this.#mount(this.#visit.signal);
+    this.#visitController = new AbortController();
+    this.#loading = this.#mount(this.#visitController.signal);
   }
 
   async #mount(signal) {
@@ -58,8 +58,8 @@ export class WelcomeScene {
   open(reveal) { return this.#live?.open(reveal); }
 
   stop() {
-    this.#visit?.abort();
-    this.#visit = null;
+    this.#visitController?.abort();
+    this.#visitController = null;
     this.#live = null;
     this.#loading = null;
   }

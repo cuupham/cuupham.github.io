@@ -13,12 +13,23 @@ export const anatomy = {
 };
 
 const dt = stepMs / 1000;
+// Hệ số đổi trọng lượng cơ thể (pose.weight) thành góc hông (radian):
+// nhân khi đưa vào lò xo hông, chia khi đọc ngược ra pose.weight.
+const WEIGHT_TO_HIP_ANGLE = 0.034;
+// Gain liên kết giữa các bộ phận trong #step (xem chú thích từng dòng).
+const SPINE_TO_FORWARD_GAIN = 390;
+const NECK_HEAD_TO_HEAD_GAIN = 115;
+const CHEST_LOAD_FORCE = 1.55;
+const HAIR_ROOT_FORCE = 0.65;
+const HAIR_TIPS_FORCE = 0.95;
+const CLOTH_FORCE = 1.05;
+const HIP_TO_CLOTH_GAIN = 69;
 const chestLoadResponse = 1 - Math.exp(-dt * 20);
 const legs = [new TwoLinkChain(anatomy.leftLeg, 50, 177), new TwoLinkChain(anatomy.rightLeg, 50, 177)];
 
 // A motor supplies a target angle or position. The spring carries velocity through pose changes.
 class Spring {
-  constructor(frequency, damping, min, max) {
+  constructor({ frequency, damping, min, max }) {
     const omega = Math.PI * 2 * frequency;
     this.stiffness = omega * omega;
     this.drag = 2 * omega * damping;
@@ -41,18 +52,18 @@ class Spring {
 export class BodyPhysics {
   #drive = idlePose;
   #time = 0;
-  #pelvisX = new Spring(3.0, 0.92, -13, 13);
-  #pelvisY = new Spring(3.4, 0.96, -2, 12);
-  #hipAngle = new Spring(3.1, 0.88, -0.06, 0.06);
-  #spine = new Spring(3.7, 0.85, -0.15, 0.10);
-  #neck = new Spring(3.0, 0.77, -0.12, 0.12);
-  #head = new Spring(3.3, 0.81, -0.11, 0.11);
-  #chest = new Spring(2.10, 0.72, -1.12, 1.12);
+  #pelvisX = new Spring({ frequency: 3.0, damping: 0.92, min: -13, max: 13 });
+  #pelvisY = new Spring({ frequency: 3.4, damping: 0.96, min: -2, max: 12 });
+  #hipAngle = new Spring({ frequency: 3.1, damping: 0.88, min: -0.06, max: 0.06 });
+  #spine = new Spring({ frequency: 3.7, damping: 0.85, min: -0.15, max: 0.10 });
+  #neck = new Spring({ frequency: 3.0, damping: 0.77, min: -0.12, max: 0.12 });
+  #head = new Spring({ frequency: 3.3, damping: 0.81, min: -0.11, max: 0.11 });
+  #chest = new Spring({ frequency: 2.10, damping: 0.72, min: -1.12, max: 1.12 });
   #chestLoad = 0;
-  #hairRoot = new Spring(2.6, 0.53, -8, 8);
-  #hairTips = new Spring(1.7, 0.46, -10, 10);
-  #cloth = new Spring(5.1, 0.70, -0.67, 0.67);
-  #lid = new Spring(5.2, 0.93, 0, 1);
+  #hairRoot = new Spring({ frequency: 2.6, damping: 0.53, min: -8, max: 8 });
+  #hairTips = new Spring({ frequency: 1.7, damping: 0.46, min: -10, max: 10 });
+  #cloth = new Spring({ frequency: 5.1, damping: 0.70, min: -0.67, max: 0.67 });
+  #lid = new Spring({ frequency: 5.2, damping: 0.93, min: 0, max: 1 });
 
   begin(drive) {
     this.#drive = drive;
@@ -71,23 +82,23 @@ export class BodyPhysics {
   #step(pose) {
     this.#pelvisX.step(pose.shift * 0.34 + pose.weight * 4);
     this.#pelvisY.step(pose.bend * 76 - pose.rise * 0.36);
-    this.#hipAngle.step(pose.weight * 0.034 + pose.tilt * 0.21);
+    this.#hipAngle.step(pose.weight * WEIGHT_TO_HIP_ANGLE + pose.tilt * 0.21);
     this.#spine.step(pose.tilt - pose.bend * 0.82, -this.#pelvisX.acceleration * 0.085);
-    this.#neck.step(pose.head * 0.50 - pose.bend * 0.20, -this.#spine.acceleration * 0.34);
-    this.#head.step(pose.head * 0.45 - pose.bend * 0.38, -this.#neck.acceleration * 0.27);
+    this.#neck.step(pose.headTilt * 0.50 - pose.bend * 0.20, -this.#spine.acceleration * 0.34);
+    this.#head.step(pose.headTilt * 0.45 - pose.bend * 0.38, -this.#neck.acceleration * 0.27);
 
-    const forwardAcceleration = this.#pelvisX.acceleration + 390 * this.#spine.acceleration;
-    const headAcceleration = forwardAcceleration + 115 * (this.#neck.acceleration + this.#head.acceleration);
+    const forwardAcceleration = this.#pelvisX.acceleration + SPINE_TO_FORWARD_GAIN * this.#spine.acceleration;
+    const headAcceleration = forwardAcceleration + NECK_HEAD_TO_HEAD_GAIN * (this.#neck.acceleration + this.#head.acceleration);
     const torsoAngle = this.#hipAngle.value + this.#spine.value;
     const torsoVelocity = this.#hipAngle.velocity + this.#spine.velocity;
     const torsoAcceleration = this.#hipAngle.acceleration + this.#spine.acceleration;
     const chest = rotation(anatomy.pelvis, { x: 0, y: 0 }, torsoAngle)(anatomy.chest);
     const chestAcceleration = this.#pelvisY.acceleration + chest.x * torsoAcceleration - chest.y * torsoVelocity ** 2;
     this.#chestLoad += (chestAcceleration - this.#chestLoad) * chestLoadResponse;
-    this.#chest.step(pose.inhale * 0.22, -this.#chestLoad * 1.55);
-    this.#hairRoot.step(0, -headAcceleration * 0.65);
-    this.#hairTips.step(this.#hairRoot.value * 0.91, -headAcceleration * 0.95);
-    this.#cloth.step(0, -(this.#chestLoad + this.#hipAngle.acceleration * 69) * 1.05);
+    this.#chest.step(pose.inhale * 0.22, -this.#chestLoad * CHEST_LOAD_FORCE);
+    this.#hairRoot.step(0, -headAcceleration * HAIR_ROOT_FORCE);
+    this.#hairTips.step(this.#hairRoot.value * 0.91, -headAcceleration * HAIR_TIPS_FORCE);
+    this.#cloth.step(0, -(this.#chestLoad + this.#hipAngle.acceleration * HIP_TO_CLOTH_GAIN) * CLOTH_FORCE);
     this.#lid.step(pose.lid);
   }
 
@@ -104,7 +115,7 @@ export class BodyPhysics {
     const headPosition = rotation(neck, neckPosition, neckAngle)(head);
     return {
       ...pose,
-      weight: this.#hipAngle.value / 0.034,
+      weight: this.#hipAngle.value / WEIGHT_TO_HIP_ANGLE,
       chestBounce: this.#chest.value,
       hair: this.#hairRoot.value,
       hairSweep: this.#hairTips.value,

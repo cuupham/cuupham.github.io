@@ -3,44 +3,17 @@
 .page { padding-block: var(--space-4) var(--space-5); }
 .page-head { margin-bottom: var(--space-4); }
 .page-head h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: var(--space-2); }
-.page-head .lede { margin: 0; color: var(--muted); max-width: 65ch; }
-.rule { display: block; width: var(--space-5); height: .25rem; background: var(--accent); margin-bottom: var(--space-3); }
+.page-head .lede { margin: 0; color: var(--muted); max-width: var(--measure); }
+.rule { margin-bottom: var(--space-3); }
 
-/* Header nav (theo cấu trúc .site-header / .wordmark của base.css) */
-.site-header nav { display: flex; align-items: center; gap: var(--space-1); flex-wrap: wrap; }
-.site-header nav a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--touch);
-  padding-inline: var(--space-1);
-  color: var(--muted);
-  font-size: .875rem;
-  font-weight: 600;
-  text-decoration: none;
-  text-underline-offset: .25em;
-}
-.site-header nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
-.site-header nav a:hover { color: var(--ink); }
-
-.theme-toggle {
-  min-width: var(--touch);
-  min-height: var(--touch);
-  padding: 0 var(--space-1);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  background: var(--surface);
-  color: var(--ink);
-  font-size: 1rem;
-  line-height: 1;
-}
-
+/* Footer trang truyện giữ padding riêng (không lấy margin-top/grid của base). */
 .site-footer {
   padding-block: var(--space-4);
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: .875rem;
+  font-size: var(--font-sm);
 }
-.site-footer p { margin: 0; max-width: 65ch; }
+.site-footer p { margin: 0; max-width: var(--measure); }
 
 /* Bộ lọc + tìm kiếm */
 .filters {
@@ -53,7 +26,7 @@
   display: grid;
   gap: .25rem;
   color: var(--muted);
-  font-size: .875rem;
+  font-size: var(--font-sm);
   font-weight: 600;
 }
 .filters input,
@@ -96,8 +69,17 @@
   place-items: center;
   align-self: start;
   aspect-ratio: var(--cover-aspect);
-  background: var(--accent);
-  color: var(--surface);
+  /* Màu gradient theo từng truyện: class --<id> chỉ gán 3 biến dưới đây,
+     mặc định là gradient của truyện Đổi chồng khi chưa có class id. */
+  --cover-from: var(--cover-doi-chong-from);
+  --cover-via: var(--cover-doi-chong-via);
+  --cover-to: var(--cover-doi-chong-to);
+  background-color: var(--cover-from);
+  background-image:
+    var(--cover-pattern),
+    linear-gradient(135deg, var(--cover-from) 0%, var(--cover-via) 58%, var(--cover-to) 115%);
+  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
+  color: var(--cover-letter-color);
   font-family: var(--cover-letter-font);
   font-size: var(--cover-letter-size);
   font-weight: 700;
@@ -118,58 +100,40 @@
   object-fit: cover;
   display: block;
 }
-@media (max-width: 47.999rem) {
+@media (max-width: 47.99rem) {
   .story-card { grid-template-columns: var(--cover-thumb-width-narrow) minmax(0, 1fr); }
 }
-/* Cover riêng theo id truyện: gradient navy → hồng pastel + pattern chấm CSS, không dùng ảnh ngoài. */
+/* Bìa riêng theo id truyện: mỗi truyện chỉ gán 3 biến màu (token đã có ở
+   base.css); gradient navy → pastel + pattern chấm render chung ở .story-cover. */
 .story-cover--doi-chong {
-  background-color: var(--cover-doi-chong-from);
-  background-image:
-    var(--cover-pattern),
-    linear-gradient(135deg, var(--cover-doi-chong-from) 0%, var(--cover-doi-chong-via) 58%, var(--cover-doi-chong-to) 115%);
-  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
-  color: var(--cover-letter-color);
+  --cover-from: var(--cover-doi-chong-from);
+  --cover-via: var(--cover-doi-chong-via);
+  --cover-to: var(--cover-doi-chong-to);
 }
-/* Cover truyện do AI viết (từ 30/11/2026): mỗi truyện một gradient riêng, cùng họ màu navy → pastel. */
 .story-cover--chuyen-sinh-di-gioi {
-  background-color: var(--cover-chuyen-sinh-di-gioi-from);
-  background-image:
-    var(--cover-pattern),
-    linear-gradient(135deg, var(--cover-chuyen-sinh-di-gioi-from) 0%, var(--cover-chuyen-sinh-di-gioi-via) 58%, var(--cover-chuyen-sinh-di-gioi-to) 115%);
-  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
-  color: var(--cover-letter-color);
+  --cover-from: var(--cover-chuyen-sinh-di-gioi-from);
+  --cover-via: var(--cover-chuyen-sinh-di-gioi-via);
+  --cover-to: var(--cover-chuyen-sinh-di-gioi-to);
 }
 .story-cover--sieu-nang-hoc-duong {
-  background-color: var(--cover-sieu-nang-hoc-duong-from);
-  background-image:
-    var(--cover-pattern),
-    linear-gradient(135deg, var(--cover-sieu-nang-hoc-duong-from) 0%, var(--cover-sieu-nang-hoc-duong-via) 58%, var(--cover-sieu-nang-hoc-duong-to) 115%);
-  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
-  color: var(--cover-letter-color);
+  --cover-from: var(--cover-sieu-nang-hoc-duong-from);
+  --cover-via: var(--cover-sieu-nang-hoc-duong-via);
+  --cover-to: var(--cover-sieu-nang-hoc-duong-to);
 }
 .story-cover--tien-hiep-huyen-huyen {
-  background-color: var(--cover-tien-hiep-huyen-huyen-from);
-  background-image:
-    var(--cover-pattern),
-    linear-gradient(135deg, var(--cover-tien-hiep-huyen-huyen-from) 0%, var(--cover-tien-hiep-huyen-huyen-via) 58%, var(--cover-tien-hiep-huyen-huyen-to) 115%);
-  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
-  color: var(--cover-letter-color);
+  --cover-from: var(--cover-tien-hiep-huyen-huyen-from);
+  --cover-via: var(--cover-tien-hiep-huyen-huyen-via);
+  --cover-to: var(--cover-tien-hiep-huyen-huyen-to);
 }
 .story-cover--do-thi-hien-dai {
-  background-color: var(--cover-do-thi-hien-dai-from);
-  background-image:
-    var(--cover-pattern),
-    linear-gradient(135deg, var(--cover-do-thi-hien-dai-from) 0%, var(--cover-do-thi-hien-dai-via) 58%, var(--cover-do-thi-hien-dai-to) 115%);
-  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
-  color: var(--cover-letter-color);
+  --cover-from: var(--cover-do-thi-hien-dai-from);
+  --cover-via: var(--cover-do-thi-hien-dai-via);
+  --cover-to: var(--cover-do-thi-hien-dai-to);
 }
 .story-cover--trinh-tham-bi-an {
-  background-color: var(--cover-trinh-tham-bi-an-from);
-  background-image:
-    var(--cover-pattern),
-    linear-gradient(135deg, var(--cover-trinh-tham-bi-an-from) 0%, var(--cover-trinh-tham-bi-an-via) 58%, var(--cover-trinh-tham-bi-an-to) 115%);
-  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
-  color: var(--cover-letter-color);
+  --cover-from: var(--cover-trinh-tham-bi-an-from);
+  --cover-via: var(--cover-trinh-tham-bi-an-via);
+  --cover-to: var(--cover-trinh-tham-bi-an-to);
 }
 .story-card-body {
   display: grid;
@@ -178,7 +142,7 @@
 }
 .story-card-body h2 { margin: 0; font-size: 1.25rem; line-height: 1.25; }
 .story-card-body .tom-tat { margin: 0; color: var(--muted); }
-.story-meta { margin: 0; color: var(--muted); font-size: .875rem; }
+.story-meta { margin: 0; color: var(--muted); font-size: var(--font-sm); }
 .story-card-body .button { text-decoration: none; justify-self: start; }
 
 .badge {
@@ -226,7 +190,7 @@
 .button-ghost:hover { background: var(--paper); }
 
 /* Trang chi tiết truyện */
-.story-intro { max-width: 65ch; }
+.story-intro { max-width: var(--measure); }
 .story-intro p { margin: 0 0 var(--space-2); }
 .story-intro .cho-dien { color: var(--muted); }
 .story-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-block: var(--space-3); }

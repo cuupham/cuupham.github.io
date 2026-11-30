@@ -1,5 +1,8 @@
+const OPENING_CLASS = 'is-opening';
+const REVEALING_CLASS = 'is-revealing';
+
 export class WelcomeGate {
-  #visit = 0;
+  #visitId = 0;
   #entering = false;
 
   constructor(welcome, library, scene) {
@@ -13,7 +16,7 @@ export class WelcomeGate {
   }
 
   show() {
-    this.#visit += 1;
+    this.#visitId += 1;
     this.#entering = false;
     this.library.hidden = true;
     this.#resetReveal();
@@ -24,18 +27,18 @@ export class WelcomeGate {
   async #enter() {
     if (this.#entering) return;
     this.#entering = true;
-    const visit = this.#visit;
+    const visit = this.#visitId;
     this.controls.forEach(control => { control.disabled = true; });
     const canOpen = await this.scene.prepare();
-    if (visit !== this.#visit) return;
+    if (visit !== this.#visitId) return;
 
     if (canOpen) {
-      this.welcome.classList.add('is-opening');
+      this.welcome.classList.add(OPENING_CLASS);
       this.library.inert = true;
-      this.library.classList.add('is-revealing');
+      this.library.classList.add(REVEALING_CLASS);
       this.library.hidden = false;
       await this.scene.open((progress, origin) => this.#reveal(progress, origin));
-      if (visit !== this.#visit) return;
+      if (visit !== this.#visitId) return;
     }
 
     this.scene.stop();
@@ -55,9 +58,9 @@ export class WelcomeGate {
 
   #resetReveal() {
     this.controls.forEach(control => { control.disabled = false; });
-    this.welcome.classList.remove('is-opening');
+    this.welcome.classList.remove(OPENING_CLASS);
     this.library.inert = false;
-    this.library.classList.remove('is-revealing');
+    this.library.classList.remove(REVEALING_CLASS);
     this.library.style.removeProperty('clip-path');
   }
 }
