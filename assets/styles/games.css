@@ -101,7 +101,6 @@
 .game:focus { outline: none; }
 .game-heading { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-1); margin-bottom: var(--space-2); }
 .game-heading h1 { font-size: clamp(1.875rem, 5vw, 3rem); }
-/* Phase 2: promote .stat-chip lên base.css để trang chủ dùng chung. */
 .hud {
   display: flex;
   flex-wrap: wrap;
@@ -113,27 +112,6 @@
   border-radius: var(--panel-radius);
   background: var(--surface);
 }
-.stat-chip { display: grid; gap: var(--space-1); min-width: 0; margin: 0; }
-.stat-chip > span {
-  color: var(--muted);
-  font-size: var(--font-sm);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: .08em;
-}
-.stat-chip output {
-  color: var(--ink);
-  font-size: 1.5rem;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere;
-}
-.stat-chip.hud-best output { color: var(--muted); font-weight: 700; }
-
-/* Promote --overlay-shade lên base.css :root khi Phase 1 xong;
-   đậm hơn --arcade-shade để số phía sau không làm nhiễu chữ overlay. */
-:root { --overlay-shade: #102340e6; }
-
 .play-area { position: relative; display: grid; isolation: isolate; overflow: hidden; border-radius: var(--panel-radius); }
 
 .game-overlay {
@@ -146,7 +124,7 @@
   gap: var(--space-2);
   padding: var(--space-2);
   background: var(--overlay-shade);
-  color: var(--surface);
+  color: var(--cover-letter-color);
   text-align: center;
 }
 .game-overlay[hidden] { display: none; }
@@ -158,7 +136,7 @@
   border: 1px solid var(--arcade-grid);
   border-radius: var(--panel-radius);
   background: var(--arcade);
-  color: var(--surface);
+  color: var(--cover-letter-color);
 }
 .game-overlay p { margin: 0; font-size: 1.25rem; font-weight: 750; }
 .game-overlay p:empty { display: none; }

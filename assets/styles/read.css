@@ -1,12 +1,6 @@
 /* Trang đọc: chỉ dùng token var() của base.css cho khung chung.
    Nền đọc đêm (Trắng/Sepia/Đen) định nghĩa dạng class scoped trong
    .reader, không đụng global. */
-:root {
-  /* Token tạm ở read.css; promote lên base.css :root khi Phase 1 merge xong.
-     base.css hiện do Phase 1 giữ nên không sửa tại đây. */
-  --reader-progress: var(--accent);
-  --reader-progress-height: 3px;
-}
 
 .reader { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 
@@ -47,6 +41,8 @@
   font-weight: 700;
 }
 .reader-tool {
+  flex-shrink: 0;
+  white-space: nowrap;
   min-width: var(--touch);
   min-height: var(--touch);
   padding: 0 var(--space-1);
@@ -226,3 +222,7 @@
 
 /* Link về mục lục trong trang trống */
 .reader-back { display: inline-block; margin-bottom: var(--space-3); font-weight: 600; text-underline-offset: .25em; }
+
+@media (max-width: 48rem) {
+  .reader-articles { display: none; }
+}
