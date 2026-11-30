@@ -57,6 +57,19 @@ export const STORIES = [
     capNhat: '2026-11-30',
     cacTap: ['tap-1'],
   },
+  {
+    id: 'do-thi-hien-dai',
+    tieuDe: 'Thành Phố Còn Một Người Đợi',
+    trangThai: 'dang-ra',
+    tomTat:
+      'Truyện do AI (Codex) viết. Thể loại: Đô thị hiện đại, tình cảm. ' +
+      'Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án chiến dịch cho chuỗi cà phê với hy vọng được lên trưởng nhóm để phụ mẹ trả nợ sửa nhà. ' +
+      'Làm việc cùng Minh Khang, người phụ trách vận hành điềm đạm và kỹ tính, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực từ cấp trên. ' +
+      'Giữa những buổi tăng ca, bữa tối muộn và đợt chạy thử đầy rủi ro, tình cảm của hai người lớn dần cùng sự nghiệp. ' +
+      'Tối thứ bảy này, liệu cô có dám gặp anh mà không mang theo laptop?',
+    capNhat: '2026-11-30',
+    cacTap: ['tap-1'],
+  },
 ];
 
 // Nhãn trạng thái hiển thị (không phải data bịa thêm).
