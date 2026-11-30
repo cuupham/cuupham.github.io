@@ -70,6 +70,18 @@ export const STORIES = [
     capNhat: '2026-11-30',
     cacTap: ['tap-1'],
   },
+  {
+    id: 'trinh-tham-bi-an',
+    tieuDe: "Khoản Chi Cho Người Chết",
+    trangThai: 'dang-ra',
+    tomTat:
+      'Truyện do AI (Codex) viết. Thể loại: Trinh thám, bí ẩn. ' +
+      'Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang trong đêm mưa, ban đầu tưởng là tai nạn trượt ngã. ' +
+      'Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo nhật ký cửa kho, dòng tiền sửa chữa khống và một vật chặn sách dính máu để bóc trần bí mật trong tòa nhà. ' +
+      'Ai đã giết Nguyễn Thanh Mai, và vì sao bộ chứng từ cô định nộp lại biến mất cùng chiếc túi của cô?',
+    capNhat: '2026-11-30',
+    cacTap: ['tap-1'],
+  },
 ];
 
 // Nhãn trạng thái hiển thị (không phải data bịa thêm).
