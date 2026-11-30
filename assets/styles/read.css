@@ -1,13 +1,20 @@
-/* Trang đọc: chỉ dùng token var() của base.css cho khung chung.
-   Nền đọc đêm (Trắng/Sepia/Đen) định nghĩa dạng class scoped trong
-   .reader, không đụng global. */
+/* Khung chung dùng token base.css; nền đọc được chọn sớm trên html. */
 
 .reader { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 
-/* Theme đọc — scoped trong .reader */
-.reader[data-reader-theme="trang"] { --reader-bg: #ffffff; --reader-ink: #10213f; --reader-muted: #455773; }
-.reader[data-reader-theme="sepia"] { --reader-bg: #f6efdd; --reader-ink: #433422; --reader-muted: #6b5b3e; }
-.reader[data-reader-theme="den"] { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; }
+/* Nền đầu tiên được chọn trong head, trước khi module/dữ liệu tải xong. */
+:root { --reader-bg: #fff; --reader-ink: #10213f; --reader-muted: #455773; }
+:root[data-theme="dark"] { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; }
+}
+:root[data-reader-theme="trang"] { --reader-bg: #fff; --reader-ink: #10213f; --reader-muted: #455773; }
+:root[data-reader-theme="sepia"] { --reader-bg: #f6efdd; --reader-ink: #433422; --reader-muted: #6b5b3e; }
+:root[data-reader-theme="den"] { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; }
+html, body { background: var(--reader-bg) !important; }
+.reader { background: var(--reader-bg); }
+.reader-content[aria-busy="true"] > :not(.reader-back) { visibility: hidden; }
+.reader-content[aria-busy="true"] { min-height: 60vh; }
 
 .reader-bar {
   position: sticky;
@@ -31,7 +38,7 @@
   width: 0;
   background: var(--reader-progress, var(--accent));
 }
-.reader-bar .wordmark { font-size: 1.125rem; }
+.reader-bar .wordmark { flex-shrink: 0; font-size: 1.125rem; }
 .reader-bar-title {
   flex: 1 1 auto;
   min-width: 0;
@@ -175,7 +182,7 @@
   background: var(--surface);
   box-shadow: 0 -.5rem 1.5rem rgba(16, 33, 63, .2);
 }
-.toc-sheet h2 { margin: 0 0 var(--space-2); font-size: 1.25rem; }
+.toc-sheet h2 { margin: 0; font-size: 1.25rem; }
 .toc-sheet .toc-close {
   min-height: var(--touch);
   padding: .25rem var(--space-1);
@@ -188,7 +195,8 @@
 .toc-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
 .toc-tap { margin: 0 0 var(--space-2); font-weight: 700; }
 .toc-chapters { margin: 0 0 var(--space-3); padding: 0; list-style: none; }
-.toc-chapters li { border-top: 1px solid var(--line); }
+.toc-chapters li { display: flex; align-items: center; gap: var(--space-1); border-top: 1px solid var(--line); }
+.toc-chapters li > a { flex: 1; min-width: 0; }
 .toc-chapters a {
   display: flex;
   align-items: center;
@@ -225,4 +233,12 @@
 
 @media (max-width: 48rem) {
   .reader-articles { display: none; }
+}
+
+.toc-head { margin-bottom: var(--space-2); }
+.reader-back { color: var(--reader-ink); }
+@media (max-width: 30rem) {
+  .reader-bar-title { display: none; }
+  .reader-bar .wordmark { margin-right: auto; }
+  .chapter-nav .button { padding-inline: var(--space-1); font-size: var(--font-sm); }
 }
