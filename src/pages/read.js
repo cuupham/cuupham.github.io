@@ -14,6 +14,9 @@ import {
   markChapterRead,
   getReadChapters,
 } from '../features/novel/progress.js';
+import { initThemeToggle } from '../features/theme/theme-toggle.js';
+
+initThemeToggle();
 
 const params = new URLSearchParams(location.search);
 const storyId = params.get('story') || '';
@@ -66,31 +69,45 @@ if (info) {
   }
 }
 
-const tapLabel = tap ? tap.tenTap : tapId.replace('tap-', 'Tập ');
-const chuongSo = chuongMeta ? chuongMeta.soChuong : chuongId.replace('chuong-', '');
+const tapLabel = tap ? tap.tenTap : tapId ? tapId.replace('tap-', 'Tập ') : '';
+const chuongSo = chuongMeta ? chuongMeta.soChuong : chuongId ? chuongId.replace('chuong-', '') : '';
 
 // ---------- Tiêu đề ----------
 if (story) {
   document.title = chuongMeta
     ? `${story.tieuDe} — ${tapLabel} — Chương ${chuongSo}: ${chuongMeta.tieuDe} — Tobirift`
-    : `${story.tieuDe} — ${tapLabel} — Chương ${chuongSo} — Tobirift`;
+    : tap
+      ? `${story.tieuDe} — ${tapLabel} — Tobirift`
+      : `${story.tieuDe} — Đọc truyện — Tobirift`;
   barTitleEl.textContent = story.tieuDe;
   document.querySelector('#ve-muc-luc').href = `story.html?id=${encodeURIComponent(story.id)}`;
 } else {
   document.title = 'Đọc truyện — Tobirift';
-  barTitleEl.textContent = 'Tobirift';
+  barTitleEl.textContent = 'Đọc truyện';
 }
 
 // ---------- Nội dung ----------
 function hienKhungTrong() {
-  titleEl.textContent = story
-    ? `${story.tieuDe} — ${tapLabel} — Chương ${chuongSo}`
-    : 'Chương chưa có nội dung';
-  subEl.textContent = chuongMeta ? `Chương ${chuongMeta.soChuong}: ${chuongMeta.tieuDe}` : '';
+  if (!story) {
+    titleEl.textContent = 'Chương chưa có nội dung';
+    subEl.textContent = '';
+  } else if (chuongMeta) {
+    titleEl.textContent = `${story.tieuDe} — ${tapLabel} — Chương ${chuongSo}`;
+    subEl.textContent = `Chương ${chuongMeta.soChuong}: ${chuongMeta.tieuDe}`;
+  } else if (tap) {
+    titleEl.textContent = `${story.tieuDe} — ${tapLabel}`;
+    subEl.textContent = 'Tập này chưa có chương nào.';
+  } else {
+    titleEl.textContent = story.tieuDe;
+    subEl.textContent = 'Chưa chọn chương — mở mục lục để chọn chương.';
+  }
   const empty = document.createElement('div');
   empty.className = 'empty-chapter';
   const p = document.createElement('p');
-  p.textContent = 'Chương chưa có nội dung thật — chờ chủ site điền.';
+  p.textContent =
+    story && !chuongMeta && !tap
+      ? 'Chưa chọn chương — mở mục lục để chọn chương.'
+      : 'Chương chưa có nội dung thật — chờ chủ site điền.';
   empty.append(p);
   if (story) {
     const back = document.createElement('a');
@@ -225,6 +242,16 @@ if (!truoc && !sau) {
 
 // ---------- Cài đặt đọc (Aa) ----------
 const settings = loadSettings();
+// Chưa từng lưu cài đặt đọc: theo giao diện chung (đang tối → nền đọc đen).
+let daLuuCaiDat = false;
+try {
+  daLuuCaiDat = localStorage.getItem('tobirift:settings') !== null;
+} catch {
+  // Bỏ qua.
+}
+if (!daLuuCaiDat && document.documentElement.dataset.theme === 'dark') {
+  settings.theme = 'den';
+}
 applySettings(readerEl, settings);
 
 function taoNhomTuyChon(nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {

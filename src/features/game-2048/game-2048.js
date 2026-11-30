@@ -8,7 +8,7 @@ export const SIZE = 4;
 let nextId = 1;
 
 export function createTile(value) {
-  return { id: nextId, value };
+  return { id: nextId++, value };
 }
 
 export function emptyBoard() {
