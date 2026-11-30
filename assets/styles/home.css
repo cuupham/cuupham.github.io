@@ -146,7 +146,7 @@
    Dưới 768px lưới chỉ có 1 cột nên span không áp dụng, không vỡ ở 390px. */
 @media (min-width: 48rem) {
   .activity--wide, .activity--featured { grid-column: span 2; }
-  .activity--wide .activity-cover, .activity--featured .game-cover { aspect-ratio: 21 / 9; }
+  .activity--wide .activity-cover { aspect-ratio: 21 / 9; }
 }
 
 /* Cover gradient cho card Kho truyện: dùng token bìa doi-chong của base.css,
@@ -210,14 +210,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .activity { transition: none; }
-}
-
-.game-cover {
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  aspect-ratio: 16 / 9;
-  background: var(--arcade);
 }
 
 @media (max-width: 35rem), (max-aspect-ratio: 1/1) {

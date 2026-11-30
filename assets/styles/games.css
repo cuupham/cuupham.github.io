@@ -38,7 +38,26 @@
   }
   .game-card:hover .game-card-title { text-decoration: underline; text-underline-offset: .25em; }
 }
-.game-card-cover { display: grid; place-items: center; overflow: hidden; aspect-ratio: 16 / 9; background: var(--arcade); }
+/* Thumbnail dùng chung: ảnh phủ kín khung, art CSS bên dưới làm fallback. */
+.game-thumb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  aspect-ratio: var(--game-thumb-aspect);
+  background: var(--arcade);
+}
+.game-thumb-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (min-width: 48rem) {
+  .game-thumb--featured { aspect-ratio: var(--game-thumb-featured-aspect); }
+}
 .game-card-body { display: grid; gap: .25rem; padding: var(--space-2) var(--space-3) var(--space-3); }
 .game-card-title { display: block; font-size: 1.125rem; font-weight: 750; }
 .game-card-desc { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
@@ -53,7 +72,7 @@
 }
 .game-card-meta .game-card-status { border-color: var(--accent); color: var(--accent); }
 
-/* Cover vẽ bằng CSS cho card Memory và 2048 (không dùng ảnh). */
+/* Art CSS fallback cho thumbnail Snake, Memory và 2048. */
 .cover-grid {
   display: grid;
   position: relative;
