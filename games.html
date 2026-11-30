@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thư viện game của Tobirift: Rắn săn mồi, Lật thẻ nhớ và 2048 — chơi trực tiếp trên trình duyệt.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Thư viện game | Tobirift">
+  <meta property="og:description" content="Thư viện game của Tobirift: Rắn săn mồi, Lật thẻ nhớ và 2048 — chơi trực tiếp trên trình duyệt.">
+  <title>Thư viện game | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
+  <script>
+    try {
+      var tobiriftTheme = localStorage.getItem('tobirift-theme');
+      if (tobiriftTheme) {
+        document.documentElement.dataset.theme = tobiriftTheme;
+      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/games.css">
+  <script type="module" src="src/pages/games.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="./">Trang chủ</a>
+      <a href="stories.html">Truyện</a>
+      <a href="games.html" aria-current="page">Game</a>
+      <a href="rig-lab.html">Thử nghiệm rig 2D</a>
+    </nav>
+    <a class="header-label" href="./">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell games-page" data-reveal>
+    <h1>Thư viện game<span>.</span></h1>
+    <p class="games-intro">Các trò chơi nhỏ chơi trực tiếp trên trình duyệt, không cần cài đặt.</p>
+    <ul class="game-list">
+      <li><a class="game-card" href="snake.html">
+        <span class="game-card-cover" aria-hidden="true">
+          <span class="cover-grid"><span class="cover-tail"></span><span class="cover-head"></span><span class="cover-food"></span></span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Rắn săn mồi</span>
+          <span class="game-card-desc">Điều khiển rắn ăn mồi để dài ra, càng ăn nhiều điểm càng cao — đừng cắn phải chính mình.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+        </span>
+      </a></li>
+      <li><a class="game-card" href="memory.html">
+        <span class="game-card-cover" aria-hidden="true">
+          <span class="memory-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Lật thẻ nhớ</span>
+          <span class="game-card-desc">Lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.</span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chơi được</span></span>
+        </span>
+      </a></li>
+      <li><a class="game-card" href="2048.html">
+        <span class="game-card-cover" aria-hidden="true">
+          <span class="tile-cover"><i>2</i><i>4</i><i>8</i><i>16</i></span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">2048</span>
+          <span class="game-card-desc">Trượt các ô số để ghép hai số giống nhau thành số lớn hơn, chạm mốc 2048 để thắng.</span>
+          <span class="game-card-meta"><span>Xếp số</span><span class="game-card-status">Chơi được</span></span>
+        </span>
+      </a></li>
+    </ul>
+  </main>
+  <footer class="site-footer shell" data-reveal>
+    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="./">Trang chủ</a>
+      <a href="stories.html">Truyện</a>
+      <a href="games.html" aria-current="page">Game</a>
+      <a href="rig-lab.html">Thử nghiệm rig 2D</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
