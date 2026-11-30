@@ -61,7 +61,7 @@
         <h1 id="welcome-title">Chào bạn<span>.</span></h1>
         <div class="welcome-action">
           <button class="button" type="button" aria-describedby="welcome-note" data-enter>Mở hộp quà</button>
-          <a class="welcome-skip" href="#truyen" data-enter>Vào thẳng kho truyện →</a>
+          <a class="welcome-skip" href="#library" data-enter>Vào thẳng kho truyện →</a>
           <p id="welcome-note">Bên trong là kho sáng tác.</p>
         </div>
       </div>
@@ -71,8 +71,8 @@
       <header class="site-header shell">
         <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
         <nav class="site-nav" aria-label="Điều hướng chính">
-          <a href="#truyen">Truyện</a>
-          <a href="#game">Game</a>
+          <a href="stories.html">Truyện</a>
+          <a href="games.html">Game</a>
           <a href="#bai-viet">Bài viết</a>
           <a href="#ve">Về Tobirift</a>
         </nav>
@@ -81,72 +81,25 @@
       <div class="library-content shell">
         <h1 id="library-title" tabindex="-1">Kho sáng tác<span>.</span></h1>
         <p class="library-intro">Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
-        <ul class="stats" aria-label="Nội dung đang có">
-          <li class="stat-chip">6 truyện</li>
-          <li class="stat-chip">30 chương</li>
-          <li class="stat-chip">4 game</li>
-          <li class="stat-chip">Nhân vật: Lisa</li>
-        </ul>
-
-        <section class="library-section" id="truyen" aria-labelledby="truyen-title" data-reveal>
-          <h2 id="truyen-title">Truyện<span>.</span></h2>
-          <ul class="activity-grid">
-            <li class="activity--wide"><a class="card activity" href="stories.html">
-              <span class="activity-body">
-                <span class="activity-title">Kho truyện</span>
-                <span class="activity-desc">Kho truyện hiện có 6 truyện, mỗi truyện 1 tập với 5 chương có nội dung.</span>
-                <span class="activity-cta">Xem kho truyện →</span>
-              </span>
-              <img class="activity-portrait" src="assets/images/covers/doi-chong.webp" alt="">
-            </a></li>
-          </ul>
-        </section>
-
-        <section class="library-section" id="game" aria-labelledby="game-title" data-reveal>
-          <h2 id="game-title">Game<span>.</span></h2>
-          <ul class="activity-grid">
-            <li class="activity--featured"><a class="card activity" href="snake.html">
-              <div class="game-thumb game-thumb--featured" aria-hidden="true">
-                <div class="cover-grid"><span class="cover-tail"></span><span class="cover-head"></span><span class="cover-food"></span></div>
-                <img class="game-thumb-img" src="assets/images/games/snake.webp" alt="" loading="eager" onerror="this.remove()">
-              </div>
-              <span class="activity-body">
-                <span class="activity-title">Chơi rắn săn mồi</span>
-                <span class="activity-desc">Dùng phím mũi tên hoặc WASD để đổi hướng.</span>
-              </span>
-            </a></li>
-            <li><a class="card activity" href="memory.html">
-              <div class="game-thumb" aria-hidden="true">
-                <div class="memory-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <img class="game-thumb-img" src="assets/images/games/memory.webp" alt="" loading="lazy" onerror="this.remove()">
-              </div>
-              <span class="activity-body">
-                <span class="activity-title">Lật thẻ nhớ</span>
-                <span class="activity-desc">Tìm 8 cặp thẻ giống nhau, càng ít lượt và càng nhanh càng tốt.</span>
-              </span>
-            </a></li>
-            <li><a class="card activity" href="2048.html">
-              <div class="game-thumb" aria-hidden="true">
-                <div class="tile-cover"><i>2</i><i>4</i><i>8</i><i>16</i></div>
-                <img class="game-thumb-img" src="assets/images/games/2048.webp" alt="" loading="lazy" onerror="this.remove()">
-              </div>
-              <span class="activity-body">
-                <span class="activity-title">2048</span>
-                <span class="activity-desc">Trượt các ô số để ghép hai số giống nhau, chạm mốc 2048 để thắng.</span>
-              </span>
-            </a></li>
-            <li><a class="card activity" href="tetris.html">
-              <div class="game-thumb" aria-hidden="true">
-                <div class="tetris-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <img class="game-thumb-img" src="assets/images/games/tetris.webp" alt="" loading="lazy" onerror="this.remove()">
-              </div>
-              <span class="activity-body">
-                <span class="activity-title">Tetris</span>
-                <span class="activity-desc">Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.</span>
-              </span>
-            </a></li>
-          </ul>
-          <p class="section-more"><a href="games.html">Xem tất cả game →</a></p>
+        <section class="library-gateways" aria-label="Khám phá kho sáng tác">
+          <a class="card gateway-card" href="stories.html">
+            <img class="gateway-image" src="assets/images/covers/doi-chong.webp" alt="">
+            <div class="gateway-body">
+              <h2 class="gateway-title">Truyện</h2>
+              <span class="stat-chip">6 truyện · 30 chương</span>
+              <span class="gateway-desc">Sáu truyện, mỗi truyện một tập với năm chương có nội dung.</span>
+              <span class="gateway-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+          <a class="card gateway-card" href="games.html">
+            <img class="gateway-image" src="assets/images/games/snake.webp" alt="">
+            <div class="gateway-body">
+              <h2 class="gateway-title">Game</h2>
+              <span class="stat-chip">4 trò chơi</span>
+              <span class="gateway-desc">Bốn trò chơi nhỏ, chơi ngay trên trình duyệt, không cần cài đặt.</span>
+              <span class="gateway-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
         </section>
 
         <section class="library-section" id="bai-viet" aria-labelledby="bai-viet-title" data-reveal>
@@ -170,19 +123,14 @@
 
         <section class="library-section" id="ve" aria-labelledby="ve-title" data-reveal>
           <h2 id="ve-title">Về Tobirift<span>.</span></h2>
-          <ul class="facts">
-            <li>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm.</li>
-            <li>Nhân vật Lisa xuất hiện trong hộp quà chào mừng.</li>
-            <li>Hiện có game Rắn săn mồi, Lật thẻ nhớ, 2048 và <a href="tetris.html">Tetris</a>.</li>
-          </ul>
           <p>Tobirift là nơi chủ site gom lại những gì mình làm ra: sáu truyện đã có chương để đọc, vài game nhỏ chơi ngay trên trình duyệt, cùng các bài viết và ý tưởng thử nghiệm sẽ dần xuất hiện thêm. Mã nguồn và các dự án khác của chủ site có thể xem công khai trên <a href="https://github.com/cuupham">GitHub</a>.</p>
         </section>
       </div>
       <footer class="site-footer shell" data-reveal>
         <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
         <nav class="site-nav" aria-label="Điều hướng cuối trang">
-          <a href="#truyen">Truyện</a>
-          <a href="#game">Game</a>
+          <a href="stories.html">Truyện</a>
+          <a href="games.html">Game</a>
           <a href="#bai-viet">Bài viết</a>
           <a href="#ve">Về Tobirift</a>
         </nav>

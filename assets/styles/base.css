@@ -3,7 +3,7 @@
   --paper: #f5f7fb;
   --surface: #ffffff;
   --ink: #10213f;
-  --muted: #455773;
+  --muted: #394b66;
   --line: #dce4ef;
   --accent: #173d82;
   --accent-hover: #102d65;
@@ -235,7 +235,7 @@ a.header-label,
 .library-section > h2 span { color: var(--accent); }
 
 .site-footer {
-  margin-top: var(--space-5);
+  margin-top: var(--space-2);
   padding-block: var(--space-4) var(--space-5);
   border-top: 1px solid var(--line);
   display: grid;
