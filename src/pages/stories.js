@@ -62,7 +62,6 @@ function taoCard(truyen, soChuong) {
   link.className = 'button';
   link.href = `story.html?id=${encodeURIComponent(truyen.id)}`;
   link.textContent = 'Xem chi tiết';
-  // Chưa có chương nào có nội dung nên không có nút "Đọc từ đầu".
 
   body.append(badge, title, tomTat, meta, link);
   li.append(cover, body);

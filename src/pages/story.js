@@ -32,10 +32,7 @@ if (!story) {
 
   const tomTat = document.createElement('p');
   tomTat.textContent = story.tomTat;
-  const choDien = document.createElement('p');
-  choDien.className = 'cho-dien';
-  choDien.textContent = 'Nội dung chương đang chờ chủ site điền.';
-  introEl.append(tomTat, choDien);
+  introEl.append(tomTat);
 
   charactersLink.href = `characters.html?story=${encodeURIComponent(story.id)}`;
 
@@ -68,6 +65,15 @@ if (!story) {
   const cacTap = info
     ? Object.values(info).filter((v) => v && Array.isArray(v.cacChuong))
     : [];
+
+  // Chỉ hiện dòng "chờ chủ site điền" khi truyện thật sự chưa có chương nào.
+  const tongChuong = cacTap.reduce((sum, tap) => sum + tap.cacChuong.length, 0);
+  if (tongChuong === 0) {
+    const choDien = document.createElement('p');
+    choDien.className = 'cho-dien';
+    choDien.textContent = 'Nội dung chương đang chờ chủ site điền.';
+    introEl.append(choDien);
+  }
 
   if (cacTap.length === 0) {
     const li = document.createElement('li');
