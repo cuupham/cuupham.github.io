@@ -52,21 +52,23 @@
         <h1 id="game-title">Lật thẻ nhớ<span>.</span></h1>
       </div>
       <div class="hud" aria-label="Thông tin ván chơi">
-        <p>Lượt lật <output id="moves">0</output></p>
-        <p>Thời gian <output id="time">0:00</output></p>
-        <p class="hud-best">Kỷ lục <output id="best">chưa có</output></p>
+        <p class="stat-chip"><span>Lượt lật</span><output id="moves">0</output></p>
+        <p class="stat-chip"><span>Thời gian</span><output id="time">0:00</output></p>
+        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">chưa có</output></p>
       </div>
       <div class="play-area">
         <div class="memory-board" id="memory-board" role="group" aria-label="Bàn thẻ nhớ 4 nhân 4"></div>
         <div class="game-overlay" id="game-overlay" hidden>
-          <p id="overlay-title" role="status"></p>
-          <p class="overlay-sub" id="overlay-sub"></p>
-          <button class="button" id="overlay-action" type="button">Bắt đầu</button>
+          <div class="overlay-panel">
+            <p id="overlay-title" role="status"></p>
+            <p class="overlay-sub" id="overlay-sub"></p>
+            <button class="button" id="overlay-action" type="button">Bắt đầu</button>
+          </div>
         </div>
       </div>
       <p class="game-hint">Nhấn vào một thẻ để lật. Lật hai thẻ giống nhau để giữ lại; lật sai sẽ úp lại sau một lúc. Tìm đủ 8 cặp để thắng.</p>
       <div class="game-actions">
-        <button class="button" id="restart" type="button">Chơi lại</button>
+        <button class="button" id="restart" type="button" hidden>Chơi lại</button>
       </div>
       <p id="game-status" role="status"></p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
