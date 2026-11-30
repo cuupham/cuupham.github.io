@@ -3,23 +3,39 @@
 /* Màu riêng của Memory: token scoped của file này (theo mẫu snake.css/tetris.css). */
 :root {
   --memory-matched-bg: #e6f7f2;
-  --symbol-star: #d97706;
+  --symbol-star: #b45309;
   --symbol-flower: #db2777;
   --symbol-moon: #7c3aed;
   --symbol-heart: #dc2626;
-  --symbol-sun: #ea580c;
+  --symbol-sun: #c2410c;
   --symbol-diamond: #0284c7;
-  --symbol-clover: #16a34a;
-  --symbol-bolt: #ca8a04;
+  --symbol-clover: #15803d;
+  --symbol-bolt: #a16207;
 }
 
 [data-theme="dark"] {
   --memory-matched-bg: #173a33;
+  --symbol-star: #fbbf24;
+  --symbol-flower: #f472b6;
+  --symbol-moon: #c4b5fd;
+  --symbol-heart: #f87171;
+  --symbol-sun: #fb923c;
+  --symbol-diamond: #38bdf8;
+  --symbol-clover: #4ade80;
+  --symbol-bolt: #facc15;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --memory-matched-bg: #173a33;
+    --symbol-star: #fbbf24;
+    --symbol-flower: #f472b6;
+    --symbol-moon: #c4b5fd;
+    --symbol-heart: #f87171;
+    --symbol-sun: #fb923c;
+    --symbol-diamond: #38bdf8;
+    --symbol-clover: #4ade80;
+    --symbol-bolt: #facc15;
   }
 }
 

@@ -51,17 +51,14 @@
 }
 
 .game:focus { outline: none; }
-/* Khung .game-page/.game/.game-heading dùng chung ở games.css;
-   trang rắn chỉ thu hẹp khoảng cách dưới tiêu đề. */
-.game-heading { margin-bottom: var(--space-1); }
 
 .sound-toggle {
   min-height: var(--touch);
   padding: 0 var(--space-2);
-  margin-inline-start: auto;
-  border: 1px solid transparent;
+  margin: 0;
+  border: 1px solid var(--line);
   border-radius: var(--control-radius);
-  background: transparent;
+  background: var(--surface);
   color: var(--muted);
   font-size: var(--font-sm);
   font-weight: 700;
@@ -94,11 +91,6 @@
 }
 
 .game-overlay p.is-countdown { font-size: 3rem; font-weight: 800; color: var(--cover-letter-color); }
-.game-overlay .button { background: var(--accent); color: var(--surface); }
-.game-overlay .button:hover { background: var(--accent-hover); }
-.game-overlay .button:active { background: var(--accent-active); }
-.game-overlay .button:focus-visible { outline: 2px solid var(--surface); outline-offset: 2px; }
-
 @media (prefers-reduced-motion: no-preference) {
   .game-overlay p { animation: overlay-pop .35s var(--ease); }
   @keyframes overlay-pop {
