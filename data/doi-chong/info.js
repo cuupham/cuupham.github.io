@@ -10,7 +10,7 @@
 export const STORY_INFO = {
   id: 'doi-chong',
   tieuDe: 'Tại sao thật tệ khi đổi chồng',
-  trangThai: 'sap-co',
+  trangThai: 'dang-ra',
   nhanVat: [
     {
       id: 'han',
@@ -19,7 +19,7 @@ export const STORY_INFO = {
     },
     { id: 'tuan', ten: 'Tuấn', vaiTro: 'Chồng cũ của Hân' },
     { id: 'mi', ten: 'Mi', vaiTro: 'Bạn thân của Hân' },
-    { id: 'hung', ten: 'Hùng', vaiTro: 'Chưa xác định — chủ site điền' },
+    { id: 'hung', ten: 'Hùng', vaiTro: 'Đồng nghiệp cũ của Hân' },
     { id: 'nguoi-ke', ten: 'Người kể', vaiTro: 'Giọng kể của truyện' },
   ],
   timeline: [
@@ -37,12 +37,18 @@ export const STORY_INFO = {
     'Hân — Tuấn: đã ly hôn',
     'Hân — Mi: bạn thân',
     'Tuấn — Mi: xuất hiện cùng trong ảnh cưới',
+    'Hân — Hùng: đồng nghiệp cũ',
   ],
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'sap-co',
-    // Chưa có chương nào có nội dung thật.
-    cacChuong: [],
+    trangThai: 'dang-ra',
+    cacChuong: [
+      { id: 'chuong-1', soChuong: 1, tieuDe: 'Người đứng cạnh anh' },
+      { id: 'chuong-2', soChuong: 2, tieuDe: 'Những điều không được kể' },
+      { id: 'chuong-3', soChuong: 3, tieuDe: 'Một việc có thể làm' },
+      { id: 'chuong-4', soChuong: 4, tieuDe: 'Anh không thể nói thay em' },
+      { id: 'chuong-5', soChuong: 5, tieuDe: 'Khoản tiền đầu tiên' },
+    ],
   },
 };

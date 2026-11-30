@@ -10,13 +10,16 @@ export const STORIES = [
   {
     id: 'doi-chong',
     tieuDe: 'Tại sao thật tệ khi đổi chồng',
-    // Chưa có chương nào có nội dung thật nên trạng thái là "sap-co".
-    trangThai: 'sap-co',
-    // Chỉ đúng 2 câu thật: tên truyện + cảnh mở đầu đã cho.
+    // Ý tưởng/cốt truyện gốc của chủ site; các chương Tập 1 do AI viết tiếp
+    // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
+    trangThai: 'dang-ra',
     tomTat:
-      'Tại sao thật tệ khi đổi chồng mở đầu bằng cảnh Hân ngồi trong phòng trọ ẩm thấp. ' +
-      'Trên điện thoại, Hân thấy ảnh cưới của chồng cũ với bạn thân.',
-    // Ngày tạo khung trang truyện, KHÔNG phải ngày đăng chương.
+      'Ý tưởng và cốt truyện gốc của chủ site (dự án phim ngắn thật). Các chương Tập 1 do AI (Codex) viết tiếp. ' +
+      'Ba tháng sau ly hôn, Hân ngồi trong phòng trọ ẩm thấp và thấy trên điện thoại ảnh cưới của Tuấn, chồng cũ của cô, bên cạnh Mi, người bạn thân nhất của cô. ' +
+      'Trong năm chương của Tập 1, Hân đối diện với sự giấu giếm của Mi, đặt giới hạn với Tuấn, rồi nhờ đồng nghiệp cũ Hùng giới thiệu một việc biên tập ngắn hạn mà từng bước tự đứng vững bằng chính sức mình. ' +
+      'Một câu chuyện đời thường về tổn thương, tình bạn rạn nứt và cách một người phụ nữ bắt đầu lại từ khoản tiền công đầu tiên. ' +
+      'Liệu lời nhắn cuối cùng của Mi có khiến Hân nhìn lại những năm tháng cô đơn trong cuộc hôn nhân đã qua?',
+    // Ngày đăng các chương Tập 1 (AI viết tiếp).
     capNhat: '2026-11-30',
     cacTap: ['tap-1'],
   },
