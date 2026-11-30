@@ -144,6 +144,33 @@
   .activity-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+/* Bento: card Kho truyện và card game đầu tiên span 2 cột từ 768px trở lên.
+   Dưới 768px lưới chỉ có 1 cột nên span không áp dụng, không vỡ ở 390px. */
+@media (min-width: 48rem) {
+  .activity--wide, .activity--featured { grid-column: span 2; }
+  .activity--wide .activity-cover, .activity--featured .game-cover { aspect-ratio: 21 / 9; }
+}
+
+/* Cover gradient cho card Kho truyện: navy → hồng pastel, pattern chấm CSS. */
+.activity-cover {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background-color: #102340;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, .16) 1.5px, transparent 1.6px),
+    linear-gradient(135deg, #102340 0%, #1d4e9e 58%, #f2b7d0 115%);
+  background-size: 1.25rem 1.25rem, 100% 100%;
+  color: #fff;
+}
+.activity-cover span {
+  font-size: 3rem;
+  font-weight: 800;
+  text-shadow: 0 .125rem .75rem rgba(16, 35, 64, .45);
+}
+
+/* Cover vẽ bằng CSS cho card Tetris: chồng khối xếp hình trên nền arcade. */
 .activity {
   display: grid;
   overflow: hidden;

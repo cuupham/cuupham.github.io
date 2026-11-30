@@ -146,3 +146,11 @@
 @media (prefers-reduced-motion: reduce) {
   .game-card { transition: none; }
 }
+
+/* Cover vẽ bằng CSS cho card Tetris (dùng chung index + games). */
+.tetris-cover { display: grid; grid-template-columns: repeat(5, 1fr); gap: .375rem; width: 52%; }
+.tetris-cover i { display: block; aspect-ratio: 1; border-radius: .25rem; background: var(--arcade-grid); opacity: .35; }
+.tetris-cover i:nth-child(2) { background: var(--arcade-food); opacity: 1; }
+.tetris-cover i:nth-child(6), .tetris-cover i:nth-child(7), .tetris-cover i:nth-child(8) { background: var(--arcade-snake); opacity: 1; }
+.tetris-cover i:nth-child(12), .tetris-cover i:nth-child(13), .tetris-cover i:nth-child(14) { background: var(--sky); opacity: 1; }
+.tetris-cover i:nth-child(16), .tetris-cover i:nth-child(17), .tetris-cover i:nth-child(18), .tetris-cover i:nth-child(19), .tetris-cover i:nth-child(20) { background: var(--arcade-head); opacity: 1; }
