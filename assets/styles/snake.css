@@ -93,7 +93,7 @@
   background: linear-gradient(135deg, var(--snake-overlay-1), var(--snake-overlay-2));
   -webkit-backdrop-filter: blur(3px);
   backdrop-filter: blur(3px);
-  color: var(--surface);
+  color: var(--cover-letter-color);
   text-align: center;
 }
 
