@@ -1,0 +1,42 @@
+// Truyện do AI (Codex) viết. Thể loại: Học đường, siêu năng lực (phong cách manga).
+// Story bible + 5 chương Tập 1 được sinh bằng Codex CLI ngày 2026-11-30.
+
+export const STORY_INFO = {
+  id: 'sieu-nang-hoc-duong',
+  tieuDe: "Sân Trường Thiếu Một Nhịp Tim",
+  trangThai: 'dang-ra',
+  nhanVat: [
+    { id: 'vu-hoai-an', ten: 'Vũ Hoài An', vaiTro: 'Nhân vật chính — học sinh lớp 10A3, năng lực Lùi Nhịp' },
+    { id: 'tran-khanh-linh', ten: 'Trần Khánh Linh', vaiTro: 'Lớp phó 10A3, năng lực Lưu Âm' },
+    { id: 'do-gia-bach', ten: 'Đỗ Gia Bách', vaiTro: 'Đội trưởng đội kỷ luật học sinh, năng lực Đóng Đinh' },
+    { id: 'nguyen-dieu-van', ten: 'Nguyễn Diệu Vân', vaiTro: 'Giáo viên vật lý, người vận hành khu trường bị phong tỏa' },
+  ],
+  timeline: [
+    { moc: 'Chín năm trước', suKien: 'Thí nghiệm cộng hưởng tại trường Vọng Khê thất bại, tạo ra Khoảng Trống; em gái Diệu Vân cùng nhiều người bị mắc kẹt, dãy nhà C bị đóng cửa' },
+    { moc: 'Một năm trước', suKien: 'Gia Bách làm theo hướng dẫn của Diệu Vân trong một lần thử thiết bị; bạn cậu bị kéo vào Khoảng Trống, từ đó cậu bí mật canh giữ chiếc trống' },
+    { moc: 'Ba tháng trước', suKien: 'Anh trai Khánh Linh phát hiện hồ sơ tai nạn rồi mất tích khi trực trường; Khánh Linh thức tỉnh và là người duy nhất trong gia đình còn nhớ anh' },
+    { moc: 'Một ngày trước Tập 1', suKien: 'Một nữ sinh lớp 10A3 bị kéo vào Khoảng Trống; Hoài An chưa thức tỉnh nên quên cô, nhưng ảnh chụp chung vẫn nằm trong điện thoại' },
+    { moc: 'Ngày thứ nhất', suKien: 'Hoài An thức tỉnh khi cứu Khánh Linh khỏi cửa kính đổ; hai người phát hiện chỗ ngồi không có chủ trong lớp' },
+    { moc: 'Ngày thứ hai', suKien: 'Họ kiểm chứng năng lực, đối đầu Gia Bách và tìm được hồ sơ những người mất tích' },
+    { moc: 'Ngày thứ ba', suKien: 'Diệu Vân lợi dụng lễ kỷ niệm thành lập trường để mở cửa trước toàn thể học sinh; cuộc đối đầu chính của Tập 1 diễn ra trong buổi chiều này' },
+  ],
+  quanHe: [
+    'Hoài An — Khánh Linh: bạn cùng lớp, cùng lần theo dấu vết những người mất tích',
+    'Hoài An — Gia Bách: từ đối đầu thành đồng minh bất đắc dĩ',
+    'Khánh Linh — Anh trai: anh mất tích, cô là người duy nhất còn nhớ anh',
+    'Gia Bách — Diệu Vân: từng tin tưởng bà, giờ đối đầu vì cách bà mở cửa Khoảng Trống',
+    'Diệu Vân — Em gái: em gái bà mắc kẹt trong Khoảng Trống chín năm trước',
+  ],
+  tap1: {
+    id: 'tap-1',
+    tenTap: 'Tập 1',
+    trangThai: 'dang-ra',
+    cacChuong: [
+      { id: 'chuong-1', soChuong: 1, tieuDe: "Chiếc bàn mà cả lớp không nhìn thấy" },
+      { id: 'chuong-2', soChuong: 2, tieuDe: "Đừng thử thêm lần nữa" },
+      { id: 'chuong-3', soChuong: 3, tieuDe: "Người canh cửa từng mở cửa" },
+      { id: 'chuong-4', soChuong: 4, tieuDe: "Mười hai tiếng trống" },
+      { id: 'chuong-5', soChuong: 5, tieuDe: "Người trở về không có nhịp tim" },
+    ],
+  },
+};
