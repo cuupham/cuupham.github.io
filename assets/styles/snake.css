@@ -89,11 +89,11 @@
 
 .overlay-panel {
   background: linear-gradient(135deg, var(--snake-overlay-1), var(--snake-overlay-2));
-  color: var(--ink);
+  color: var(--cover-letter-color);
   border-color: transparent;
 }
 
-.game-overlay p.is-countdown { font-size: 3rem; font-weight: 800; color: var(--accent); }
+.game-overlay p.is-countdown { font-size: 3rem; font-weight: 800; color: var(--cover-letter-color); }
 .game-overlay .button { background: var(--accent); color: var(--surface); }
 .game-overlay .button:hover { background: var(--accent-hover); }
 .game-overlay .button:active { background: var(--accent-active); }
