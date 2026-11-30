@@ -12,8 +12,8 @@
   --snake-food-2: #ffc93c;
   --snake-decor: #ff9ec7;
   --snake-cloud: rgba(255, 255, 255, 0.65);
-  --snake-overlay-1: rgba(255, 233, 243, 0.93);
-  --snake-overlay-2: rgba(217, 236, 255, 0.93);
+  --snake-overlay-1: rgba(38, 32, 74, 0.94);
+  --snake-overlay-2: rgba(29, 37, 71, 0.94);
 }
 
 [data-theme="dark"] {
