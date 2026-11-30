@@ -1,0 +1,86 @@
+/* Trang Tetris: bàn chơi navy, khối pastel, đồng bộ 2 theme Tobirift.
+   Token màu dùng chung lấy từ base.css; chỉ token riêng của Tetris đặt ở đây. */
+:root {
+  --tetris-board: #102340;
+  --tetris-grid: #294462;
+  --tetris-ghost: rgba(232, 238, 247, 0.35);
+}
+
+[data-theme="dark"] {
+  --tetris-board: #0b1526;
+  --tetris-grid: #22344f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --tetris-board: #0b1526;
+    --tetris-grid: #22344f;
+  }
+}
+
+/* Bàn 10×20 hẹp hơn các game khác nên thu khung game lại cho cân đối. */
+.game { width: min(100%, 24rem); }
+
+.tetris-play-area {
+  justify-items: center;
+  background: var(--tetris-board);
+  box-shadow: 0 0.5rem 1.5rem rgba(23, 61, 130, 0.12);
+}
+
+#board-tetris {
+  display: block;
+  width: min(100%, 19rem);
+  aspect-ratio: 1 / 2;
+  touch-action: none;
+}
+
+.game-overlay { background: var(--arcade-shade); }
+
+.direction-pad {
+  display: grid;
+  grid-template: repeat(2, var(--touch)) / repeat(3, var(--touch));
+  justify-content: center;
+  gap: var(--space-1);
+  min-width: 0;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.direction-pad button {
+  min-width: var(--touch);
+  min-height: var(--touch);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 750;
+}
+
+.direction-pad button:enabled:hover { border-color: var(--accent); }
+.direction-pad button:enabled:active { background: var(--line); }
+.direction-pad button:disabled { color: var(--muted); cursor: default; }
+.direction-pad button:first-child { grid-column: 2; }
+.direction-pad button:nth-child(2) { grid-column: 1; }
+
+@media (min-width: 48rem) and (pointer: fine) {
+  .direction-pad { display: none; }
+}
+
+@media (pointer: coarse) {
+  .game-hint { display: none; }
+}
+
+/* Nút "Rơi ngay" phụ, nhẹ hơn nút chính "Chơi lại". */
+#hard-drop {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+#hard-drop:hover { border-color: var(--accent); }
+#hard-drop:active { background: var(--line); }
+
+@media (prefers-reduced-motion: reduce) {
+  .game-overlay { transition: none; }
+}
