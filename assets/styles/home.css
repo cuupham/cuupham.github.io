@@ -104,7 +104,7 @@
   .welcome-copy .button { transition: background-color var(--welcome-response-duration) ease-out; }
 }
 
-.library-content { padding-block: clamp(var(--space-4), 8vw, 7rem) var(--space-5); }
+.library-content { padding-block: clamp(var(--space-4), 4vw, var(--space-5)) var(--space-2); }
 .library-intro {
   max-width: 42rem;
   margin: 0 0 var(--space-2);
@@ -113,14 +113,35 @@
   line-height: 1.6;
 }
 
-.stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-1);
-  margin: 0 0 var(--space-3);
-  padding: 0;
-  list-style: none;
+.library-gateways {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  margin-top: var(--space-4);
 }
+
+.gateway-card {
+  grid-template-columns: minmax(0, var(--cover-thumb-width-narrow)) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+.gateway-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--panel-radius);
+  box-shadow: var(--shadow-soft);
+}
+.gateway-body { display: grid; justify-items: start; gap: var(--space-2); }
+.gateway-title { margin: 0; font-size: var(--space-4); }
+.gateway-desc { color: var(--muted); font-size: var(--font-sm); }
+.gateway-arrow { color: var(--accent); font-size: var(--space-4); }
+
+@media (min-width: 48rem) {
+  .library-gateways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .library.is-revealing {
   position: absolute;
   inset: 0;
@@ -129,96 +150,10 @@
   background: var(--paper);
   clip-path: circle(0);
 }
-.library h1 { margin-block: var(--space-3) var(--space-5); font-size: clamp(3rem, 7vw, 6.5rem); }
+.library h1 { margin-block: var(--space-3); font-size: clamp(3rem, 7vw, 6.5rem); }
 .library h1:focus { outline: none; }
-
-.activity-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
-  gap: var(--space-3);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-/* 360px: 1 cột · 768px: 2 cột · 1024px: 2 cột · 1440px: 3 cột trong shell 86rem. */
-@media (min-width: 48rem) {
-  .activity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (min-width: 80rem) {
-  .activity-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-
-/* Bento: card Kho truyện và card game đầu tiên span 2 cột từ 768px trở lên.
-   Dưới 768px lưới chỉ có 1 cột nên span không áp dụng, không vỡ ở 390px. */
-@media (min-width: 48rem) {
-  .activity--wide, .activity--featured { grid-column: span 2; }
-  .activity--wide .activity { grid-template-columns: minmax(0, 1fr) minmax(0, .6fr); }
-}
-
-/* Kho truyện: nội dung bên trái, bìa dọc nguyên vẹn bên phải. */
-.activity--wide .activity {
-  align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-3);
-  background: color-mix(in srgb, var(--surface) 90%, var(--accent-soft));
-}
-.activity--wide .activity-body { padding: 0; gap: var(--space-2); }
-.activity-cta { color: var(--accent); font-weight: 700; }
-.activity-portrait {
-  display: block;
-  width: 100%;
-  max-width: calc(var(--space-5) * 5);
-  height: auto;
-  aspect-ratio: 2 / 3;
-  object-fit: contain;
-  justify-self: center;
-  border-radius: var(--panel-radius);
-  box-shadow: var(--shadow-soft);
-}
-
-#game {
-  padding: var(--space-3);
-  border-radius: var(--radius-lg);
-  background: var(--arcade);
-  box-shadow: var(--shadow-soft);
-}
-#game > h2,
-#game > h2 span,
-#game .section-more a { color: var(--cover-letter-color); }
-[data-theme="dark"] #game {
-  background: var(--arcade-grid);
-}
-[data-theme="dark"] #game .section-more a:hover,
-[data-theme="dark"] #game .section-more a:focus-visible {
-  background: color-mix(in srgb, var(--cover-letter-color) 14%, transparent);
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) #game {
-    background: var(--arcade-grid);
-  }
-  :root:not([data-theme="light"]) #game .section-more a:hover,
-  :root:not([data-theme="light"]) #game .section-more a:focus-visible {
-    background: color-mix(in srgb, var(--cover-letter-color) 14%, transparent);
-  }
-}
-.section-more { margin: var(--space-3) 0 0; }
-.section-more a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--touch);
-  border-radius: var(--panel-radius);
-  padding-inline: var(--space-1);
-  font-size: var(--font-sm);
-  font-weight: 600;
-  text-decoration: none;
-}
-#game .section-more a:hover,
-#game .section-more a:focus-visible {
-  background: var(--arcade-grid);
-  text-decoration: underline;
-}
-#game .section-more a:focus-visible { outline-color: var(--cover-letter-color); }
+.library .library-section { margin-top: var(--space-4); }
+.library .library-section + .library-section { margin-top: calc(var(--space-4) + var(--space-1)); }
 
 .article-excerpt {
   display: -webkit-box;
@@ -250,9 +185,6 @@
   color: var(--muted);
 }
 
-.facts { margin: 0 0 var(--space-2); padding-left: 1.25rem; line-height: 1.65; }
-.facts li + li { margin-top: var(--space-1); }
-
 @media (hover: hover) {
   .activity:hover .activity-title { text-decoration: underline; text-underline-offset: .25em; }
 }
@@ -276,8 +208,4 @@
   }
   .welcome-copy h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); }
   .welcome-action p { color: var(--muted); }
-}
-
-@media (max-width: 47.99rem), (max-aspect-ratio: 1/1) {
-  .library h1 { margin-bottom: var(--space-4); }
 }
