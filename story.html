@@ -13,23 +13,27 @@
   <meta property="og:image:height" content="1024">
   <meta property="og:url" content="https://cuupham.github.io/story.html">
   <title>Chi tiết truyện — Tobirift</title>
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/stories.css">
-  <script>
-    try {
-      var tobiriftTheme = localStorage.getItem('tobirift-theme');
-      if (tobiriftTheme) {
-        document.documentElement.dataset.theme = tobiriftTheme;
-      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.documentElement.dataset.theme = 'dark';
-      }
-    } catch (e) {}
-  </script>
   <script type="module" src="src/pages/story.js"></script>
 </head>
 <body>

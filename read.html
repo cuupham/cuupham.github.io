@@ -13,27 +13,37 @@
   <meta property="og:image:height" content="1024">
   <meta property="og:url" content="https://cuupham.github.io/read.html">
   <title>Đọc truyện — Tobirift</title>
-  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/styles/base.css">
-  <link rel="stylesheet" href="assets/styles/read.css">
   <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     try {
-      var tobiriftTheme = localStorage.getItem('tobirift-theme');
-      if (tobiriftTheme) {
-        document.documentElement.dataset.theme = tobiriftTheme;
-      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.documentElement.dataset.theme = 'dark';
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    try {
+      var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+      if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+        document.documentElement.dataset.readerTheme = readerTheme;
       }
     } catch (e) {}
   </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #fff; color-scheme: light; }
+    html[data-theme="dark"] { background: #121212; color-scheme: dark; }
+    html[data-reader-theme="trang"] { background: #fff; }
+    html[data-reader-theme="sepia"] { background: #f6efdd; }
+    html[data-reader-theme="den"] { background: #121212; }
+  </style>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/read.css">
   <script type="module" src="src/pages/read.js"></script>
 </head>
 <body>
-  <div class="reader" id="reader" data-reader-theme="trang" data-reader-font="sans">
+  <div class="reader" id="reader" data-reader-font="sans">
     <header class="reader-bar">
       <div class="reader-bar-inner shell">
         <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
@@ -49,14 +59,14 @@
       <div class="reader-progress" id="reader-progress" aria-hidden="true"></div>
     </header>
     <main class="reader-main">
-      <article class="reader-content">
+      <article class="reader-content" aria-busy="true">
         <a class="reader-back" id="ve-muc-luc" href="stories.html">← Về mục lục</a>
         <p class="chapter-eyebrow" id="chapter-eyebrow"></p>
-        <h1 id="chapter-title">Đang tải…</h1>
+        <h1 id="chapter-title"></h1>
         <p class="chapter-sub" id="chapter-sub"></p>
         <div id="chapter-body"></div>
       </article>
-      <nav class="chapter-nav bottom" id="chapter-nav-bottom" aria-label="Chuyển chương">
+      <nav class="chapter-nav bottom" id="chapter-nav-bottom" aria-label="Chuyển chương" hidden>
         <div class="chapter-nav-inner" id="chapter-nav-bottom-inner"></div>
       </nav>
     </main>
