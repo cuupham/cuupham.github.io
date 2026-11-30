@@ -1,62 +1,55 @@
-import { artSize, ease, giftOpening } from './layout.js';
-import { mountLisa } from './lisa-player.js';
+import { artSize, ease, giftOpening, openingDuration } from './layout.js';
 
-const missingProgressTimeout = 8000;
-const ADVANCE_EVENT = 'advance';
-
+// The exported Lisa rig renders incomplete artwork. Keep lisa-idle.webp visible
+// and drive the gate's circular reveal independently of Rive and WebGL.
 export class GiftScene {
-  static async mount(root, signal) {
-    const canvas = document.createElement('canvas');
-    canvas.className = 'gift-canvas';
-    canvas.setAttribute('aria-hidden', 'true');
-    canvas.hidden = true;
-    root.append(canvas);
-    const removeCanvas = () => canvas.remove();
-    signal.addEventListener('abort', removeCanvas, { once: true });
-    try {
-      const player = await mountLisa(canvas, signal);
-      return new GiftScene(root, canvas, player, signal);
-    } catch (error) {
-      signal.removeEventListener('abort', removeCanvas);
-      removeCanvas();
-      throw error;
-    }
-  }
-
-  constructor(root, canvas, player, signal) {
+  constructor(root, signal) {
     this.root = root;
-    this.canvas = canvas;
-    this.player = player;
     this.signal = signal;
+    this.frame = 0;
+    this.resolveOpen = null;
+    this.onAbort = () => this.stop();
+    signal.addEventListener('abort', this.onAbort, { once: true });
   }
 
-  get available() { return this.canvas.isConnected; }
+  get available() { return !this.signal.aborted && this.root.isConnected; }
 
   open(reveal) {
-    if (this.signal.aborted) return;
-    const { animation, active, revealProgress } = this.player;
+    if (!this.available) return Promise.resolve();
+    this.stop();
     return new Promise(resolve => {
-      const finish = () => {
-        clearTimeout(timeout);
-        this.signal.removeEventListener('abort', finish);
-        if (!this.signal.aborted) animation.off(ADVANCE_EVENT, update);
-        resolve();
+      this.resolveOpen = resolve;
+      const start = performance.now();
+      const update = progress => {
+        const rect = this.root.getBoundingClientRect();
+        reveal(ease(0, 1, progress), {
+          x: rect.left + rect.width * giftOpening.x / artSize.width,
+          y: rect.top + rect.height * giftOpening.y / artSize.height,
+        });
       };
-      const update = () => {
-        const progress = revealProgress.value;
-        if (progress > 0) {
-          const rect = this.root.getBoundingClientRect();
-          reveal(ease(0, 1, progress), {
-            x: rect.left + rect.width * giftOpening.x / artSize.width,
-            y: rect.top + rect.height * giftOpening.y / artSize.height,
-          });
+      const tick = now => {
+        this.frame = 0;
+        const progress = Math.min((now - start) / openingDuration, 1);
+        update(progress);
+        if (progress >= 1) {
+          this.stop();
+          return;
         }
-        if (progress >= 1) finish();
+        this.frame = requestAnimationFrame(tick);
       };
-      const timeout = setTimeout(finish, missingProgressTimeout);
-      this.signal.addEventListener('abort', finish, { once: true });
-      animation.on(ADVANCE_EVENT, update);
-      active.value = true;
+      // Clip before the first paint so the library cannot flash over the poster.
+      update(0);
+      this.frame = requestAnimationFrame(tick);
     });
+  }
+
+  stop() {
+    if (this.frame) {
+      cancelAnimationFrame(this.frame);
+      this.frame = 0;
+    }
+    const resolve = this.resolveOpen;
+    this.resolveOpen = null;
+    resolve?.();
   }
 }
