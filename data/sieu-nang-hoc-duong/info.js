@@ -1,5 +1,5 @@
-// Truyện do AI (Codex) viết. Thể loại: Học đường, siêu năng lực (phong cách manga).
-// Story bible + 5 chương Tập 1 được sinh bằng Codex CLI ngày 2026-11-30.
+// Thể loại: Học đường, siêu năng lực (phong cách manga).
+// Story bible + 5 chương Tập 1 ngày 2026-11-30.
 
 export const STORY_INFO = {
   id: 'sieu-nang-hoc-duong',

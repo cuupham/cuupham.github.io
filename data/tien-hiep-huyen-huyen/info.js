@@ -1,6 +1,6 @@
 // Thông tin truyện "Tàn Chung Vấn Đạo" (slug: tien-hiep-huyen-huyen).
 //
-// Truyện do AI (Codex) viết theo story bible đã định sẵn.
+// Theo story bible đã định sẵn.
 // Thể loại: Huyền huyễn, tiên hiệp. Tập 1 gồm 5 chương.
 
 export const STORY_INFO = {

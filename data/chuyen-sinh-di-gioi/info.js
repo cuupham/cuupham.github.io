@@ -1,4 +1,4 @@
-// Truyện do AI (Codex) viết — xem data/chuyen-sinh-di-gioi/stories-entry.txt.
+// Xem data/chuyen-sinh-di-gioi/stories-entry.txt.
 export const STORY_INFO = {
   id: 'chuyen-sinh-di-gioi',
   tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
