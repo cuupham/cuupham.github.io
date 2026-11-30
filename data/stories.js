@@ -1,8 +1,10 @@
 // Danh sách truyện của Tobirift.
 //
-// QUY TẮC DATA THẬT: chỉ ghi truyện đã có thật từ dự án của chủ site.
-// Không tạo truyện mẫu, không bịa thêm truyện nào khác.
-// Xem chi tiết trong data/README.md.
+// QUY TẮC DATA:
+// - Truyện "Tại sao thật tệ khi đổi chồng" là truyện thật của chủ site —
+//   không bịa thêm nội dung cho nó (xem data/README.md).
+// - Truyện mới do AI (Codex) viết được thêm từ 30/11/2026 theo lệnh của
+//   chủ site; mỗi truyện ghi rõ "Truyện do AI (Codex) viết." trong tomTat.
 
 export const STORIES = [
   {
@@ -15,6 +17,18 @@ export const STORIES = [
       'Tại sao thật tệ khi đổi chồng mở đầu bằng cảnh Hân ngồi trong phòng trọ ẩm thấp. ' +
       'Trên điện thoại, Hân thấy ảnh cưới của chồng cũ với bạn thân.',
     // Ngày tạo khung trang truyện, KHÔNG phải ngày đăng chương.
+    capNhat: '2026-11-30',
+    cacTap: ['tap-1'],
+  },
+  {
+    id: 'chuyen-sinh-di-gioi',
+    tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
+    trangThai: 'dang-ra',
+    tomTat:
+      'Truyện do AI (Codex) viết. Thể loại: Chuyển sinh. ' +
+      'An, kỹ sư thoát nước 28 tuổi, chết khi mở đường thoát cho người mắc kẹt trong đường hầm ngập nước rồi tái sinh thành con trai của Mai, thợ gốm góa chồng ở làng Bến Tro thuộc Vân Giới. ' +
+      'Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán và mạng dẫn nước cổ đang tích áp, đối mặt với bí mật của người giữ giếng Quế và cái giá của mỗi lần thử nghiệm. ' +
+      'Giữa những mảnh phù văn trôi ra từ đường dẫn cổ, An tìm thấy một tấm thẻ nhựa in đúng tên công ty mình từng làm ở kiếp trước.',
     capNhat: '2026-11-30',
     cacTap: ['tap-1'],
   },
