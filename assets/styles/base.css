@@ -42,6 +42,10 @@
   --overlay-btn-bg-active: #c2d8fb;
   --overlay-btn-ink: #10213f;
 
+  /* Thumbnail game dùng chung cho thư viện và trang chủ. */
+  --game-thumb-aspect: 16 / 9;
+  --game-thumb-featured-aspect: 21 / 9;
+
   /* Bìa truyện (component chung): tỉ lệ, kích thước, chữ cái fallback
      và màu gradient fallback theo từng truyện. Mọi mã màu của bìa chỉ
      nằm ở đây, CSS component chỉ dùng var(--...). */
