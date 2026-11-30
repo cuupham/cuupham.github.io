@@ -1,0 +1,13 @@
+  {
+    id: 'sieu-nang-hoc-duong',
+    tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
+    trangThai: 'dang-ra',
+    tomTat:
+      'Truyện do AI (Codex) viết. Thể loại: Học đường, siêu năng lực (phong cách manga). ' +
+      'Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi, nhưng mỗi lần dùng năng lực cậu lại mất vĩnh viễn một ký ức. ' +
+      'Cùng lớp phó Trần Khánh Linh và đội trưởng kỷ luật Đỗ Gia Bách, cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường, dẫn tới chiếc trống cũ và Khoảng Trống dưới sân trường. ' +
+      'Giáo viên vật lý Nguyễn Diệu Vân đang chuẩn bị đánh tiếng trống thứ mười ba trong lễ kỷ niệm thành lập trường. ' +
+      'Khi cánh cửa mở ra, người bước ra lại mang khuôn mặt của chính Hoài An.',
+    capNhat: '2026-11-30',
+    cacTap: ['tap-1'],
+  },
