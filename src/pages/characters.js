@@ -9,12 +9,12 @@ initReveal();
 const params = new URLSearchParams(location.search);
 const storyId = params.get('story') || '';
 
-const titleEl = document.querySelector('#characters-title');
+const storyTitleEl = document.querySelector('#characters-story-title');
+const genreEl = document.querySelector('#characters-genre');
 const notFoundEl = document.querySelector('#characters-not-found');
 const contentEl = document.querySelector('#characters-content');
 const gridEl = document.querySelector('#character-grid');
 const timelineEl = document.querySelector('#timeline-list');
-const relationEl = document.querySelector('#relation-list');
 const backLink = document.querySelector('#back-to-story');
 
 const story = STORIES.find((s) => s.id === storyId);
@@ -25,7 +25,8 @@ if (!story) {
   document.title = 'Không tìm thấy truyện — Tobirift';
 } else {
   document.title = `Nhân vật — ${story.tieuDe} — Tobirift`;
-  titleEl.textContent = `Nhân vật — ${story.tieuDe}`;
+  storyTitleEl.textContent = story.tieuDe;
+  genreEl.textContent = story.theLoai;
   backLink.href = urlTruyen(story.id);
 
   const thongTinTruyen = await loadStoryInfo(storyId);
@@ -33,21 +34,57 @@ if (!story) {
   if (!thongTinTruyen) {
     gridEl.parentElement.hidden = true;
     timelineEl.parentElement.hidden = true;
-    relationEl.parentElement.hidden = true;
   } else {
-    // Hồ sơ nhân vật: chỉ tên + vai trò thật trong info.js.
+    const findCharacter = (name) =>
+      thongTinTruyen.nhanVat.find((character) => character.ten === name) ||
+      thongTinTruyen.nhanVat.find((character) => character.ten.endsWith(' ' + name));
+    const relations = thongTinTruyen.quanHe.map((relation) => {
+      const [left, right] = relation.split(' — ');
+      const labelIndex = right.indexOf(': ');
+      const rightName = labelIndex === -1 ? right : right.slice(0, labelIndex);
+      return {
+        left,
+        right: rightName,
+        label: labelIndex === -1 ? '' : right.slice(labelIndex + 2),
+        leftCharacter: findCharacter(left),
+        rightCharacter: findCharacter(rightName),
+      };
+    });
+
+    // Hồ sơ và chip quan hệ chỉ lấy nội dung thật trong info.js.
     for (const nhanVat of thongTinTruyen.nhanVat) {
       const li = document.createElement('li');
       li.className = 'character-card';
-      const name = document.createElement('h2');
+      const avatar = document.createElement('span');
+      avatar.className = `character-avatar story-cover--${story.id}`;
+      avatar.textContent = nhanVat.ten.charAt(0);
+      avatar.setAttribute('aria-hidden', 'true');
+      const text = document.createElement('div');
+      const name = document.createElement('h3');
       name.textContent = nhanVat.ten;
       const role = document.createElement('p');
       role.textContent = nhanVat.vaiTro;
-      li.append(name, role);
+      text.append(name, role);
+      li.append(avatar, text);
+
+      const chips = document.createElement('ul');
+      chips.className = 'relation-chips';
+      for (const relation of relations) {
+        const others = [];
+        if (relation.leftCharacter === nhanVat) others.push(relation.right);
+        if (relation.rightCharacter === nhanVat) others.push(relation.left);
+        for (const other of others) {
+          const chip = document.createElement('li');
+          chip.className = 'relation-chip';
+          chip.textContent = relation.label ? other + ' — ' + relation.label : other;
+          chips.append(chip);
+        }
+      }
+      if (chips.childElementCount) li.append(chips);
       gridEl.append(li);
     }
 
-    // Timeline: chỉ 2 mốc thật.
+    // Giữ nguyên các mốc và sự kiện trong dữ liệu.
     for (const diemMoc of thongTinTruyen.timeline) {
       const li = document.createElement('li');
       const mocEl = document.createElement('span');
@@ -58,13 +95,6 @@ if (!story) {
       suKien.textContent = diemMoc.suKien;
       li.append(mocEl, suKien);
       timelineEl.append(li);
-    }
-
-    // Sơ đồ quan hệ dạng text: chỉ 3 quan hệ đã cho.
-    for (const quanHe of thongTinTruyen.quanHe) {
-      const li = document.createElement('li');
-      li.textContent = quanHe;
-      relationEl.append(li);
     }
   }
 }
