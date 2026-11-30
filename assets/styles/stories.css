@@ -97,6 +97,16 @@
   font-family: Georgia, serif;
   font-size: 3rem;
   font-weight: 700;
+  text-shadow: 0 .125rem .75rem rgba(16, 35, 64, .45);
+}
+/* Cover riêng theo id truyện: gradient navy → hồng pastel + pattern chấm CSS, không dùng ảnh ngoài. */
+.story-cover--doi-chong {
+  background-color: #102340;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, .16) 1.5px, transparent 1.6px),
+    linear-gradient(135deg, #102340 0%, #1d4e9e 58%, #f2b7d0 115%);
+  background-size: 1.25rem 1.25rem, 100% 100%;
+  color: #fff;
 }
 .story-card-body {
   display: grid;

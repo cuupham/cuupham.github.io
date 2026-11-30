@@ -34,6 +34,7 @@ function taoCard(truyen, soChuong) {
 
   const cover = document.createElement('div');
   cover.className = 'story-cover';
+  cover.classList.add(`story-cover--${truyen.id}`);
   cover.setAttribute('aria-hidden', 'true');
   cover.textContent = truyen.tieuDe.charAt(0);
 
