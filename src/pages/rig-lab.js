@@ -1,4 +1,9 @@
 import { mountLisa, watchLocalLisa } from '../features/welcome/gift/lisa-player.js';
+import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { initReveal } from '../features/reveal/reveal.js';
+
+initThemeToggle();
+initReveal();
 
 const panel = document.querySelector('.rig-panel');
 const canvas = panel.querySelector('canvas');

@@ -4,8 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.">
-  <title>Tobirift</title>
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Tobirift — Kho sáng tác.">
+  <meta property="og:description" content="Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.">
+  <title>Tobirift — Kho sáng tác.</title>
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
+  <script>
+    try {
+      var tobiriftTheme = localStorage.getItem('tobirift-theme');
+      if (tobiriftTheme) {
+        document.documentElement.dataset.theme = tobiriftTheme;
+      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (e) {}
+  </script>
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/home.css">
   <script type="module" src="src/pages/home.js"></script>
@@ -36,19 +52,86 @@
     <section class="library" id="library" aria-labelledby="library-title" hidden>
       <header class="site-header shell">
         <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+        <nav class="site-nav" aria-label="Điều hướng chính">
+          <a href="#truyen">Truyện</a>
+          <a href="#game">Game</a>
+          <a href="#bai-viet">Bài viết</a>
+          <a href="#ve">Về Tobirift</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
       </header>
       <div class="library-content shell">
         <span class="rule" aria-hidden="true"></span>
         <h1 id="library-title" tabindex="-1">Kho sáng tác<span>.</span></h1>
-        <ul class="activity-grid">
-          <li><a class="activity" href="snake.html">
-            <div class="game-cover" aria-hidden="true">
-              <div class="cover-grid"><span class="cover-tail"></span><span class="cover-head"></span><span class="cover-food"></span></div>
-            </div>
-            <span class="activity-title">Chơi rắn săn mồi</span>
-          </a></li>
+        <p class="library-intro">Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
+        <ul class="chips" aria-label="Nội dung đang có">
+          <li>Trò chơi: Rắn săn mồi</li>
+          <li>Thử nghiệm: Rig 2D Lisa</li>
+          <li>Nhân vật: Lisa</li>
         </ul>
+
+        <section class="library-section" id="truyen" aria-labelledby="truyen-title" data-reveal>
+          <h2 id="truyen-title">Truyện<span>.</span></h2>
+          <ul class="activity-grid">
+            <li><a class="activity" href="stories.html">
+              <span class="activity-body">
+                <span class="activity-title">Kho truyện</span>
+                <span class="activity-desc">Kho truyện “Tại sao thật tệ khi đổi chồng” đang chờ nội dung chương.</span>
+              </span>
+            </a></li>
+          </ul>
+        </section>
+
+        <section class="library-section" id="game" aria-labelledby="game-title" data-reveal>
+          <h2 id="game-title">Game<span>.</span></h2>
+          <ul class="activity-grid">
+            <li><a class="activity" href="snake.html">
+              <div class="game-cover" aria-hidden="true">
+                <div class="cover-grid"><span class="cover-tail"></span><span class="cover-head"></span><span class="cover-food"></span></div>
+              </div>
+              <span class="activity-body">
+                <span class="activity-title">Chơi rắn săn mồi</span>
+                <span class="activity-desc">Dùng phím mũi tên hoặc WASD để đổi hướng.</span>
+              </span>
+            </a></li>
+            <li><a class="activity" href="rig-lab.html">
+              <div class="rig-cover">
+                <img src="assets/rig-lab/lisa-idle.webp" alt="Lisa cầm hộp quà" width="695" height="1024" loading="lazy">
+              </div>
+              <span class="activity-body">
+                <span class="activity-title">Thử nghiệm rig 2D</span>
+                <span class="activity-desc">Lisa — nhân vật thử nghiệm rig 2D với file Rive characters.riv. Nhấn Mở hộp để xem Lisa mở hộp quà.</span>
+              </span>
+            </a></li>
+          </ul>
+        </section>
+
+        <section class="library-section" id="bai-viet" aria-labelledby="bai-viet-title" data-reveal>
+          <h2 id="bai-viet-title">Bài viết<span>.</span></h2>
+          <p class="empty-state">Sắp có — Chưa có bài viết nào được đăng.</p>
+        </section>
+
+        <section class="library-section" id="ve" aria-labelledby="ve-title" data-reveal>
+          <h2 id="ve-title">Về Tobirift<span>.</span></h2>
+          <ul class="facts">
+            <li>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm.</li>
+            <li>Nhân vật Lisa xuất hiện trong hộp quà chào mừng và trong phòng thử nghiệm rig 2D.</li>
+            <li>Hiện có game Rắn săn mồi và phòng thử nghiệm rig 2D Lisa.</li>
+          </ul>
+          <p class="empty-state">Giới thiệu chi tiết — Sắp cập nhật (chờ chủ site điền).</p>
+        </section>
       </div>
+      <footer class="site-footer shell" data-reveal>
+        <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+        <nav class="site-nav" aria-label="Điều hướng cuối trang">
+          <a href="#truyen">Truyện</a>
+          <a href="#game">Game</a>
+          <a href="#bai-viet">Bài viết</a>
+          <a href="#ve">Về Tobirift</a>
+        </nav>
+        <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+        <p>© <span data-year>2026</span> Tobirift</p>
+      </footer>
     </section>
   </main>
 </body>
