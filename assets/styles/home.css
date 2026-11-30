@@ -79,7 +79,23 @@
 
 .welcome-action { display: grid; justify-items: start; gap: var(--space-1); }
 .welcome-action p { margin: 0; }
-.welcome-copy .button { pointer-events: auto; }
+.welcome-copy .button {
+  pointer-events: auto;
+  min-height: calc(var(--touch) + var(--space-2));
+  padding: var(--space-2) var(--space-4);
+  font-size: calc(var(--font-sm) + var(--space-1) / 2);
+}
+.welcome-skip {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+  color: var(--muted);
+  font-size: var(--font-sm);
+  text-decoration: none;
+}
+.welcome-skip:hover,
+.welcome-skip:focus-visible { text-decoration: underline; }
 .welcome-copy .button:focus-visible { outline-color: var(--ink); }
 .welcome:has(.gift-target:enabled:hover) .welcome-copy .button:enabled { background: var(--accent-hover); }
 .welcome-copy .button:disabled { background: var(--accent-active); cursor: wait; }
@@ -97,22 +113,13 @@
   line-height: 1.6;
 }
 
-.chips {
+.stats {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-1);
   margin: 0 0 var(--space-3);
   padding: 0;
   list-style: none;
-}
-.chips li {
-  padding: .375rem .75rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--muted);
-  font-size: var(--font-sm);
-  font-weight: 600;
 }
 .library.is-revealing {
   position: absolute;
@@ -146,30 +153,90 @@
    Dưới 768px lưới chỉ có 1 cột nên span không áp dụng, không vỡ ở 390px. */
 @media (min-width: 48rem) {
   .activity--wide, .activity--featured { grid-column: span 2; }
-  .activity--wide .activity-cover { aspect-ratio: 21 / 9; }
+  .activity--wide .activity { grid-template-columns: minmax(0, 1fr) minmax(0, .6fr); }
 }
 
-/* Cover gradient cho card Kho truyện: dùng token bìa doi-chong của base.css,
-   cùng gradient với .story-cover (chỉ khác tỉ lệ 16/9). */
-.activity-cover {
-  display: grid;
-  place-items: center;
+/* Kho truyện: nội dung bên trái, bìa dọc nguyên vẹn bên phải. */
+.activity--wide .activity {
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background: color-mix(in srgb, var(--surface) 90%, var(--accent-soft));
+}
+.activity--wide .activity-body { padding: 0; gap: var(--space-2); }
+.activity-cta { color: var(--accent); font-weight: 700; }
+.activity-portrait {
+  display: block;
+  width: 100%;
+  max-width: calc(var(--space-5) * 5);
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: contain;
+  justify-self: center;
+  border-radius: var(--panel-radius);
+  box-shadow: var(--shadow-soft);
+}
+
+#game {
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  background: var(--arcade);
+  box-shadow: var(--shadow-soft);
+}
+#game > h2,
+#game > h2 span,
+#game .section-more a { color: var(--cover-letter-color); }
+[data-theme="dark"] #game {
+  background: var(--arcade-grid);
+}
+[data-theme="dark"] #game .section-more a:hover,
+[data-theme="dark"] #game .section-more a:focus-visible {
+  background: color-mix(in srgb, var(--cover-letter-color) 14%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) #game {
+    background: var(--arcade-grid);
+  }
+  :root:not([data-theme="light"]) #game .section-more a:hover,
+  :root:not([data-theme="light"]) #game .section-more a:focus-visible {
+    background: color-mix(in srgb, var(--cover-letter-color) 14%, transparent);
+  }
+}
+.section-more { margin: var(--space-3) 0 0; }
+.section-more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+  border-radius: var(--panel-radius);
+  padding-inline: var(--space-1);
+  font-size: var(--font-sm);
+  font-weight: 600;
+  text-decoration: none;
+}
+#game .section-more a:hover,
+#game .section-more a:focus-visible {
+  background: var(--arcade-grid);
+  text-decoration: underline;
+}
+#game .section-more a:focus-visible { outline-color: var(--cover-letter-color); }
+
+.article-excerpt {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
   overflow: hidden;
-  aspect-ratio: 16 / 9;
-  background-color: var(--cover-doi-chong-from);
-  background-image:
-    var(--cover-pattern),
-    linear-gradient(135deg, var(--cover-doi-chong-from) 0%, var(--cover-doi-chong-via) 58%, var(--cover-doi-chong-to) 115%);
-  background-size: var(--cover-pattern-size) var(--cover-pattern-size), 100% 100%;
-  color: var(--cover-letter-color);
 }
-.activity-cover span {
-  font-size: var(--cover-letter-size);
-  font-weight: 800;
-  text-shadow: var(--cover-letter-shadow);
+.article-details summary {
+  width: fit-content;
+  min-height: var(--touch);
+  padding-block: var(--space-1);
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
 }
+.article-details summary:hover,
+.article-details summary:focus-visible { text-decoration: underline; }
 
-/* Cover vẽ bằng CSS cho card Tetris: chồng khối xếp hình trên nền arcade. */
 .activity {
   display: grid;
   overflow: hidden;
@@ -185,8 +252,6 @@
 .activity-title { display: block; font-size: 1.125rem; font-weight: 750; }
 .activity-body { display: grid; gap: .25rem; padding: var(--space-2) var(--space-3) var(--space-3); }
 .activity-desc { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
-
-/* Cover ảnh cho card Rig Lab: ảnh dọc nên cắt vừa khung 16/9. */
 
 .empty-state {
   margin: 0;
