@@ -1,6 +1,7 @@
 import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { taoBiaTruyen } from '../features/cover/cover.js';
 
 initThemeToggle();
 initReveal();
@@ -32,11 +33,7 @@ function taoCard(truyen, soChuong) {
   const li = document.createElement('li');
   li.className = 'story-card';
 
-  const cover = document.createElement('div');
-  cover.className = 'story-cover';
-  cover.classList.add(`story-cover--${truyen.id}`);
-  cover.setAttribute('aria-hidden', 'true');
-  cover.textContent = truyen.tieuDe.charAt(0);
+  const cover = taoBiaTruyen(truyen);
 
   const body = document.createElement('div');
   body.className = 'story-card-body';

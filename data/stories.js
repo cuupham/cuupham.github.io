@@ -9,6 +9,7 @@
 export const STORIES = [
   {
     id: 'doi-chong',
+    bia: 'assets/images/covers/doi-chong.webp',
     tieuDe: 'Tại sao thật tệ khi đổi chồng',
     // Ý tưởng/cốt truyện gốc của chủ site; các chương Tập 1 do AI viết tiếp
     // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
@@ -25,6 +26,7 @@ export const STORIES = [
   },
   {
     id: 'chuyen-sinh-di-gioi',
+    bia: 'assets/images/covers/chuyen-sinh-di-gioi.webp',
     tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
     trangThai: 'dang-ra',
     tomTat:
@@ -37,6 +39,7 @@ export const STORIES = [
   },
   {
     id: 'sieu-nang-hoc-duong',
+    bia: 'assets/images/covers/sieu-nang-hoc-duong.webp',
     tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
     trangThai: 'dang-ra',
     tomTat:
@@ -50,6 +53,7 @@ export const STORIES = [
   },
   {
     id: 'tien-hiep-huyen-huyen',
+    bia: 'assets/images/covers/tien-hiep-huyen-huyen.webp',
     tieuDe: 'Tàn Chung Vấn Đạo',
     trangThai: 'dang-ra',
     tomTat:
@@ -62,6 +66,7 @@ export const STORIES = [
   },
   {
     id: 'do-thi-hien-dai',
+    bia: 'assets/images/covers/do-thi-hien-dai.webp',
     tieuDe: 'Thành Phố Còn Một Người Đợi',
     trangThai: 'dang-ra',
     tomTat:
@@ -75,6 +80,7 @@ export const STORIES = [
   },
   {
     id: 'trinh-tham-bi-an',
+    bia: 'assets/images/covers/trinh-tham-bi-an.webp',
     tieuDe: "Khoản Chi Cho Người Chết",
     trangThai: 'dang-ra',
     tomTat:

@@ -1,6 +1,7 @@
 import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { taoBiaTruyen } from '../features/cover/cover.js';
 import { getResume, clearProgress, isChapterRead } from '../features/novel/progress.js';
 
 initThemeToggle();
@@ -25,6 +26,8 @@ if (!story) {
   notFoundEl.hidden = false;
   document.title = 'Không tìm thấy truyện — Tobirift';
 } else {
+  contentEl.prepend(taoBiaTruyen(story, { lon: true }));
+
   document.title = `${story.tieuDe} — Tobirift`;
   titleEl.textContent = story.tieuDe;
   statusEl.textContent = TRANG_THAI_LABEL[story.trangThai] || story.trangThai;
