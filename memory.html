@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lật thẻ nhớ: lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Lật thẻ nhớ | Tobirift">
+  <meta property="og:description" content="Lật thẻ nhớ: lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.">
+  <title>Lật thẻ nhớ | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
+  <script>
+    try {
+      var tobiriftTheme = localStorage.getItem('tobirift-theme');
+      if (tobiriftTheme) {
+        document.documentElement.dataset.theme = tobiriftTheme;
+      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/games.css">
+  <link rel="stylesheet" href="assets/styles/memory.css">
+  <script type="module" src="src/pages/memory.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="./">Trang chủ</a>
+      <a href="stories.html">Truyện</a>
+      <a href="games.html">Game</a>
+      <a href="memory.html" aria-current="page">Lật thẻ nhớ</a>
+      <a href="rig-lab.html">Thử nghiệm rig 2D</a>
+    </nav>
+    <a class="header-label" href="./">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game" aria-labelledby="game-title" tabindex="-1">
+      <div class="game-heading">
+        <h1 id="game-title">Lật thẻ nhớ<span>.</span></h1>
+      </div>
+      <div class="hud" aria-label="Thông tin ván chơi">
+        <p>Lượt lật <output id="moves">0</output></p>
+        <p>Thời gian <output id="time">0:00</output></p>
+        <p class="hud-best">Kỷ lục <output id="best">chưa có</output></p>
+      </div>
+      <div class="play-area">
+        <div class="memory-board" id="memory-board" role="group" aria-label="Bàn thẻ nhớ 4 nhân 4"></div>
+        <div class="game-overlay" id="game-overlay" hidden>
+          <p id="overlay-title" role="status"></p>
+          <p class="overlay-sub" id="overlay-sub"></p>
+          <button class="button" id="overlay-action" type="button">Bắt đầu</button>
+        </div>
+      </div>
+      <p class="game-hint">Nhấn vào một thẻ để lật. Lật hai thẻ giống nhau để giữ lại; lật sai sẽ úp lại sau một lúc. Tìm đủ 8 cặp để thắng.</p>
+      <div class="game-actions">
+        <button class="button" id="restart" type="button">Chơi lại</button>
+      </div>
+      <p id="game-status" role="status"></p>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell" data-reveal>
+    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="./">Trang chủ</a>
+      <a href="stories.html">Truyện</a>
+      <a href="games.html">Game</a>
+      <a href="memory.html" aria-current="page">Lật thẻ nhớ</a>
+      <a href="rig-lab.html">Thử nghiệm rig 2D</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* 2048: lưới 4x4, ô trượt bằng transform, màu theo giá trị. */
+
+.board-2048 {
+  position: relative;
+  aspect-ratio: 1;
+  background: var(--arcade);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.board-2048-grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+}
+.board-2048-grid i { display: block; margin: calc(var(--space-1) / 2); border-radius: var(--control-radius); background: var(--arcade-grid); }
+
+.board-2048-tiles { position: absolute; inset: 0; }
+
+.tile-2048 {
+  position: absolute;
+  width: 25%;
+  height: 25%;
+  transition: transform 120ms ease-in-out;
+  will-change: transform;
+}
+.tile-2048-inner {
+  display: grid;
+  place-items: center;
+  margin: calc(var(--space-1) / 2);
+  width: calc(100% - var(--space-1));
+  height: calc(100% - var(--space-1));
+  border-radius: var(--control-radius);
+  background: #eee4da;
+  color: #776e65;
+  font-size: clamp(1.25rem, 7vw, 2rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.tile-2048.is-new .tile-2048-inner { animation: tile-appear 160ms ease-in-out; }
+.tile-2048.is-merged .tile-2048-inner { animation: tile-pop 180ms ease-in-out; }
+
+.tile-2048[data-value="4"] .tile-2048-inner { background: #ede0c8; }
+.tile-2048[data-value="8"] .tile-2048-inner { background: #f2b179; color: #f9f6f2; }
+.tile-2048[data-value="16"] .tile-2048-inner { background: #f59563; color: #f9f6f2; }
+.tile-2048[data-value="32"] .tile-2048-inner { background: #f67c5f; color: #f9f6f2; }
+.tile-2048[data-value="64"] .tile-2048-inner { background: #f65e3b; color: #f9f6f2; }
+.tile-2048[data-value="128"] .tile-2048-inner { background: #edcf72; color: #f9f6f2; font-size: clamp(1.125rem, 6vw, 1.75rem); }
+.tile-2048[data-value="256"] .tile-2048-inner { background: #edcc61; color: #f9f6f2; font-size: clamp(1.125rem, 6vw, 1.75rem); }
+.tile-2048[data-value="512"] .tile-2048-inner { background: #edc850; color: #f9f6f2; font-size: clamp(1.125rem, 6vw, 1.75rem); }
+.tile-2048[data-value="1024"] .tile-2048-inner { background: #edc53f; color: #f9f6f2; font-size: clamp(1rem, 5vw, 1.5rem); }
+.tile-2048[data-value="2048"] .tile-2048-inner { background: #edc22e; color: #f9f6f2; font-size: clamp(1rem, 5vw, 1.5rem); }
+
+@keyframes tile-appear {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+@keyframes tile-pop {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile-2048 { transition: none; }
+  .tile-2048.is-new .tile-2048-inner,
+  .tile-2048.is-merged .tile-2048-inner { animation: none; }
+}
