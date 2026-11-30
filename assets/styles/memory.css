@@ -10,6 +10,7 @@
 }
 
 .memory-card {
+  position: relative;
   min-width: 0;
   min-height: var(--touch);
   aspect-ratio: 1;
@@ -20,10 +21,11 @@
 }
 .memory-card:disabled { cursor: default; }
 
+/* Con trực tiếp của <button> không ăn width/height 100% trên Chrome
+   (co về 0×0, chỉ còn viền) nên inner phải bám bằng inset tuyệt đối. */
 .memory-card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  inset: 0;
   transform-style: preserve-3d;
   transition: transform 450ms var(--ease);
 }
