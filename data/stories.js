@@ -26,6 +26,7 @@ export const STORIES = [
     tieuDe: 'Tại sao thật tệ khi đổi chồng',
     // Ý tưởng/cốt truyện gốc của chủ site; các chương Tập 1 do AI viết tiếp
     // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
+    theLoai: 'Đời thường',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Ý tưởng và cốt truyện gốc của chủ site (dự án phim ngắn thật). Các chương Tập 1 do AI (Codex) viết tiếp. ' +
@@ -39,6 +40,7 @@ export const STORIES = [
     id: 'chuyen-sinh-di-gioi',
     bia: duongDanBia('chuyen-sinh-di-gioi'),
     tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
+    theLoai: 'Chuyển sinh',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Chuyển sinh. ' +
@@ -51,6 +53,7 @@ export const STORIES = [
     id: 'sieu-nang-hoc-duong',
     bia: duongDanBia('sieu-nang-hoc-duong'),
     tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
+    theLoai: 'Manga học đường',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Học đường, siêu năng lực (phong cách manga). ' +
@@ -63,6 +66,7 @@ export const STORIES = [
     id: 'tien-hiep-huyen-huyen',
     bia: duongDanBia('tien-hiep-huyen-huyen'),
     tieuDe: 'Tàn Chung Vấn Đạo',
+    theLoai: 'Tiên hiệp',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Huyền huyễn, tiên hiệp. ' +
@@ -75,6 +79,7 @@ export const STORIES = [
     id: 'do-thi-hien-dai',
     bia: duongDanBia('do-thi-hien-dai'),
     tieuDe: 'Thành Phố Còn Một Người Đợi',
+    theLoai: 'Đô thị',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Đô thị hiện đại, tình cảm. ' +
@@ -87,6 +92,7 @@ export const STORIES = [
     id: 'trinh-tham-bi-an',
     bia: duongDanBia('trinh-tham-bi-an'),
     tieuDe: "Khoản Chi Cho Người Chết",
+    theLoai: 'Trinh thám',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
       'Truyện do AI (Codex) viết. Thể loại: Trinh thám, bí ẩn. ' +

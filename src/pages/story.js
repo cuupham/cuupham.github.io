@@ -27,7 +27,8 @@ if (!story) {
   notFoundEl.hidden = false;
   document.title = 'Không tìm thấy truyện — Tobirift';
 } else {
-  contentEl.prepend(taoBiaTruyen(story, { chiTiet: true }));
+  document.querySelector('#story-hero').prepend(taoBiaTruyen(story, { chiTiet: true }));
+  document.querySelector('#story-genre').textContent = story.theLoai;
 
   document.title = `${story.tieuDe} — Tobirift`;
   titleEl.textContent = story.tieuDe;
@@ -60,6 +61,13 @@ if (!story) {
   // Danh sách tập từ info.js (chỉ tập có thật trong data).
   const thongTinTruyen = await loadStoryInfo(story.id);
   const cacTap = layCacTap(thongTinTruyen);
+
+  const tapDau = cacTap.find((tap) => tap.cacChuong.length > 0);
+  if (tapDau) {
+    const docDau = document.querySelector('#link-doc-dau');
+    docDau.href = urlDocChuong(story.id, tapDau.id, tapDau.cacChuong[0].id);
+    docDau.hidden = false;
+  }
 
   // Chỉ hiện dòng "chờ chủ site điền" khi truyện thật sự chưa có chương nào.
   const tongChuong = cacTap.reduce((sum, tap) => sum + tap.cacChuong.length, 0);
@@ -106,13 +114,19 @@ if (!story) {
       const chuongLi = document.createElement('li');
       const link = document.createElement('a');
       link.href = urlDocChuong(story.id, tap.id, chuong.id);
-      link.textContent = `Chương ${chuong.soChuong}: ${chuong.tieuDe}`;
+      const number = document.createElement('span');
+      number.className = 'chapter-number';
+      number.textContent = `Chương ${chuong.soChuong}`;
+      const title = document.createElement('span');
+      title.className = 'chapter-title';
+      title.textContent = chuong.tieuDe;
+      link.append(number, title);
       chuongLi.append(link);
       if (isChapterRead(story.id, tap.id, chuong.id)) {
         const mark = document.createElement('span');
         mark.className = 'da-doc';
-        mark.textContent = ' ✓';
-        chuongLi.append(mark);
+        mark.textContent = '✓ Đã đọc';
+        link.append(mark);
       }
       chapterList.append(chuongLi);
     }

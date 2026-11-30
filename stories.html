@@ -44,15 +44,17 @@
   </header>
   <main class="page shell">
     <div class="page-head">
-      <span class="rule" aria-hidden="true"></span>
       <h1>Kho truyện<span>.</span></h1>
       <p class="lede">Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
     </div>
     <div class="filters">
-      <label class="search-field">Tìm theo tên
-        <input id="tim-ten" type="search" placeholder="Nhập tên truyện…" autocomplete="off">
+      <label class="search-field"><span class="filter-label">Tìm theo tên</span>
+        <span class="search-control">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <input id="tim-ten" type="search" placeholder="Nhập tên truyện…" autocomplete="off">
+        </span>
       </label>
-      <label>Lọc theo trạng thái
+      <label><span class="filter-label">Lọc theo trạng thái</span>
         <select id="loc-trang-thai">
           <option value="tat-ca">Tất cả trạng thái</option>
           <option value="sap-co">Sắp có chương</option>
