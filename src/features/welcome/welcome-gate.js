@@ -1,4 +1,3 @@
-const OPENING_CLASS = 'is-opening';
 const REVEALING_CLASS = 'is-revealing';
 
 export class WelcomeGate {
@@ -11,7 +10,10 @@ export class WelcomeGate {
     this.scene = scene;
     this.controls = this.welcome.querySelectorAll('[data-enter]');
     this.controls.forEach(control => {
-      control.addEventListener('click', () => this.#enter());
+      control.addEventListener('click', (event) => {
+        event.preventDefault();
+        this.#enter();
+      });
     });
   }
 
@@ -33,7 +35,6 @@ export class WelcomeGate {
     if (visit !== this.#visitId) return;
 
     if (canOpen) {
-      this.welcome.classList.add(OPENING_CLASS);
       this.library.inert = true;
       this.library.classList.add(REVEALING_CLASS);
       this.library.hidden = false;
@@ -58,7 +59,6 @@ export class WelcomeGate {
 
   #resetReveal() {
     this.controls.forEach(control => { control.disabled = false; });
-    this.welcome.classList.remove(OPENING_CLASS);
     this.library.inert = false;
     this.library.classList.remove(REVEALING_CLASS);
     this.library.style.removeProperty('clip-path');

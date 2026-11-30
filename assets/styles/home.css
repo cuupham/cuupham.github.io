@@ -20,7 +20,7 @@
 
 .welcome-scene {
   --scene-center: 70%;
-  --scene-height: 100cqh;
+  --scene-height: calc(100cqh - 1rem);
   position: absolute;
   top: var(--space-2);
   left: var(--scene-center);
@@ -64,7 +64,8 @@
   justify-items: start;
   gap: var(--space-2);
   width: fit-content;
-  margin-inline-start: clamp(var(--gutter), 13vw, 13rem);
+  margin-inline-start: clamp(2rem, 8vw, 7.5rem);
+  margin-top: 1rem;
   pointer-events: none;
 }
 
@@ -77,8 +78,8 @@
   text-wrap: balance;
 }
 
-.welcome-action { display: grid; justify-items: start; gap: var(--space-1); }
-.welcome-action p { margin: 0; }
+.welcome-action { display: grid; justify-items: start; gap: 12px; }
+.welcome-action p { margin: -4px 0 0; }
 .welcome-copy .button {
   pointer-events: auto;
   min-height: calc(var(--touch) + var(--space-2));
@@ -90,15 +91,55 @@
   display: inline-flex;
   align-items: center;
   min-height: var(--touch);
-  color: var(--muted);
-  font-size: var(--font-sm);
-  text-decoration: none;
+  color: var(--ink);
+  font-size: .9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
 }
 .welcome-skip:hover,
-.welcome-skip:focus-visible { text-decoration: underline; }
+.welcome-skip:focus-visible { text-decoration-thickness: 2px; }
 .welcome-copy .button:focus-visible { outline-color: var(--ink); }
 .welcome:has(.gift-target:enabled:hover) .welcome-copy .button:enabled { background: var(--accent-hover); }
 .welcome-copy .button:disabled { background: var(--accent-active); cursor: wait; }
+
+/* Dark gate colors and scrim also follow the system theme unless light is explicit. */
+[data-theme="dark"] .welcome {
+  --welcome-scrim: linear-gradient(90deg, rgba(8,15,28,.92) 0%, rgba(8,15,28,.85) 40%, rgba(8,15,28,.35) 55%, rgba(8,15,28,0) 68%);
+  --welcome-ink: #e8eef7;
+  --welcome-heading: #f5f7fb;
+  --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
+  --welcome-button-shadow: 0 0 0 1px rgba(255,255,255,.45), 0 8px 24px rgba(6,12,24,.35);
+  background: #0e1626;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .welcome {
+    --welcome-scrim: linear-gradient(90deg, rgba(8,15,28,.92) 0%, rgba(8,15,28,.85) 40%, rgba(8,15,28,.35) 55%, rgba(8,15,28,0) 68%);
+    --welcome-ink: #e8eef7;
+    --welcome-heading: #f5f7fb;
+    --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
+    --welcome-button-shadow: 0 0 0 1px rgba(255,255,255,.45), 0 8px 24px rgba(6,12,24,.35);
+    background: #0e1626;
+  }
+}
+.welcome-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: var(--welcome-scrim, none);
+}
+.welcome-copy { z-index: 1; }
+.welcome-copy .welcome-wordmark,
+.welcome-copy .welcome-skip,
+.welcome-copy #welcome-note { color: var(--welcome-ink, var(--ink)); }
+.welcome-copy h1 {
+  color: var(--welcome-heading, var(--ink));
+  text-shadow: var(--welcome-heading-shadow, none);
+}
+.welcome-copy .button { box-shadow: var(--welcome-button-shadow, none); }
 
 @media (prefers-reduced-motion: no-preference) {
   .welcome-copy .button { transition: background-color var(--welcome-response-duration) ease-out; }
@@ -201,15 +242,40 @@
   .welcome-art { position: relative; }
   .welcome-scene {
     --scene-center: 50%;
-    --scene-height: min(168cqw, 112cqh);
-    top: max(var(--space-1), calc(100cqh - var(--scene-height)));
+    /* Frame the face and entire gift, ending at the waist instead of the thighs. */
+    --scene-height: 145cqh;
+    top: .5rem;
+    left: 0;
+    width: 100%;
+    translate: none;
+  }
+  .welcome-art::after { background: none; }
+  .welcome-visual { left: 0; width: 100%; }
+  .welcome-poster {
+    left: 0;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+  }
+  /* Match the live rig and gift hit area to the poster's centered cover crop.
+     Ratios come from figureBounds / giftBox in welcome/gift/layout.js.
+     The hit area overrides the inline geometry set for the desktop artboard. */
+  .gift-canvas {
+    width: calc(var(--scene-height) * 695 / 1024);
+    left: calc(50% - var(--scene-height) * 695 / 2048);
+  }
+  .welcome-scene .gift-target {
+    left: calc(50% - var(--scene-height) * 389 / 2048) !important;
+    top: calc(var(--scene-height) * 483 / 1024) !important;
+    width: calc(var(--scene-height) * 230 / 1024) !important;
+    height: calc(var(--scene-height) * 166 / 1024) !important;
   }
   .welcome-copy {
     width: auto;
     margin: 0;
-    padding: var(--space-3) var(--gutter) max(var(--space-3), env(safe-area-inset-bottom));
+    padding: var(--space-3) 24px max(var(--space-3), env(safe-area-inset-bottom));
     background: var(--paper);
   }
   .welcome-copy h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); }
-  .welcome-action p { color: var(--muted); }
+  .welcome-copy #welcome-note { color: var(--welcome-ink, #394b66); }
 }
