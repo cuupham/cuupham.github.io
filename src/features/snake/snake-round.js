@@ -12,6 +12,11 @@ function sameCell(first, second) {
 export class SnakeRound {
   static size = 20;
 
+  // Tốc độ tăng dần theo điểm: bắt đầu 135ms/ô, nhanh dần tới 70ms/ô.
+  get tickMs() {
+    return Math.max(70, 135 - this.points * 4);
+  }
+
   constructor() {
     const center = Math.floor(SnakeRound.size / 2);
     this.snake = Array.from({ length: 3 }, (_, index) => ({ x: center - index, y: center }));
