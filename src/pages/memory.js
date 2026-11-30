@@ -54,6 +54,10 @@ function renderBest() {
   bestEl.textContent = parts.length > 0 ? parts.join(' · ') : 'chưa có';
 }
 
+function renderRestart() {
+  restartButton.hidden = !started;
+}
+
 function renderHud() {
   movesEl.textContent = String(moves);
   timeEl.textContent = formatTime(seconds);
@@ -103,6 +107,7 @@ function newGame() {
   seconds = 0;
   lock = false;
   started = false;
+  renderRestart();
   renderHud();
   renderBest();
   buildBoard();
@@ -117,6 +122,7 @@ function flip(index) {
 
   if (!started) {
     started = true;
+    renderRestart();
     startTimer();
     statusEl.textContent = 'Tìm hai thẻ giống nhau.';
   }

@@ -37,6 +37,8 @@ const hopLe = (v) => /^[a-z0-9-]+$/.test(v);
 
 const readerEl = document.querySelector('#reader');
 const titleEl = document.querySelector('#chapter-title');
+const eyebrowEl = document.querySelector('#chapter-eyebrow');
+const progressEl = document.querySelector('#reader-progress');
 const subEl = document.querySelector('#chapter-sub');
 const bodyEl = document.querySelector('#chapter-body');
 const barTitleEl = document.querySelector('#reader-bar-title');
@@ -47,7 +49,6 @@ const tocOpenBtn = document.querySelector('#toc-open');
 const tocCloseBtn = document.querySelector('#toc-close');
 const settingsBtn = document.querySelector('#settings-toggle');
 const settingsPanel = document.querySelector('#reader-settings');
-const navTop = document.querySelector('#chapter-nav-top');
 const navBottomInner = document.querySelector('#chapter-nav-bottom-inner');
 
 const story = STORIES.find((s) => s.id === storyId);
@@ -78,7 +79,13 @@ const tapLabel = tap ? tap.tenTap : tapId ? nhanTap(tapId) : '';
 const chuongSo = chuongMeta ? chuongMeta.soChuong : chuongId ? soChuongTuId(chuongId) : '';
 
 // ---------- Tiêu đề ----------
+eyebrowEl.hidden = !story;
 if (story) {
+  const storyLink = document.createElement('a');
+  storyLink.href = urlTruyen(story.id);
+  storyLink.textContent = story.tieuDe;
+  eyebrowEl.append(storyLink);
+  if (tapLabel) eyebrowEl.append(` · ${tapLabel}`);
   document.title = chuongMeta
     ? `${story.tieuDe} — ${tapLabel} — Chương ${chuongSo}: ${chuongMeta.tieuDe} — Tobirift`
     : tap
@@ -97,8 +104,8 @@ function hienKhungTrong() {
     titleEl.textContent = 'Chương chưa có nội dung';
     subEl.textContent = '';
   } else if (chuongMeta) {
-    titleEl.textContent = `${story.tieuDe} — ${tapLabel} — Chương ${chuongSo}`;
-    subEl.textContent = `Chương ${chuongMeta.soChuong}: ${chuongMeta.tieuDe}`;
+    titleEl.textContent = `Chương ${chuongMeta.soChuong}: ${chuongMeta.tieuDe}`;
+    subEl.textContent = tapLabel;
   } else if (tap) {
     titleEl.textContent = `${story.tieuDe} — ${tapLabel}`;
     subEl.textContent = 'Tập này chưa có chương nào.';
@@ -125,7 +132,7 @@ function hienKhungTrong() {
 }
 
 if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length > 0) {
-  titleEl.textContent = `${story.tieuDe} — ${tapLabel} — Chương ${chuongData.soChuong}: ${chuongData.tieuDe}`;
+  titleEl.textContent = `Chương ${chuongData.soChuong}: ${chuongData.tieuDe}`;
   subEl.textContent = `${tapLabel} · Chương ${chuongData.soChuong}`;
   for (const doan of chuongData.noiDung) {
     const p = document.createElement('p');
@@ -236,10 +243,8 @@ function renderNav(container) {
     container.append(nut);
   }
 }
-renderNav(navTop);
 renderNav(navBottomInner);
 if (!truoc && !sau) {
-  navTop.hidden = true;
   document.querySelector('#chapter-nav-bottom').hidden = true;
 }
 
@@ -307,12 +312,19 @@ document.addEventListener('click', (e) => {
 
 // ---------- Tiến độ: lưu vị trí cuộn, đánh dấu đã đọc khi đọc tới cuối ----------
 if (story && chuongData) {
+  const capNhatTienDo = () => {
+    const scrollRange = document.body.scrollHeight - window.innerHeight;
+    const pct = scrollRange > 0 ? Math.max(0, Math.min(100, window.scrollY / scrollRange * 100)) : 0;
+    progressEl.style.width = pct + '%';
+  };
+  capNhatTienDo();
   let saveTimer = null;
   let daDanhDau = false;
   const luu = () => {
     saveProgress(story.id, { tap: tapId, chuong: chuongId, scrollY: window.scrollY });
   };
   window.addEventListener('scroll', () => {
+    capNhatTienDo();
     clearTimeout(saveTimer);
     saveTimer = setTimeout(luu, PROGRESS_SAVE_DELAY_MS);
     const ganCuoi = window.innerHeight + window.scrollY >= document.body.scrollHeight - READ_END_THRESHOLD_PX;
@@ -325,7 +337,10 @@ if (story && chuongData) {
   // Mở lại: tự cuộn tới vị trí đã lưu.
   const saved = getProgress(story.id);
   if (saved && saved.tap === tapId && saved.chuong === chuongId && saved.scrollY > 0) {
-    requestAnimationFrame(() => window.scrollTo(0, saved.scrollY));
+    requestAnimationFrame(() => {
+      window.scrollTo(0, saved.scrollY);
+      capNhatTienDo();
+    });
   }
   window.addEventListener('pagehide', luu);
 }
