@@ -20,6 +20,13 @@ Từ 30/11/2026, chủ site đổi ý: kho truyện được lấp đầy bằng
   quán tên gọi/logic.
 - Quy tắc "không bịa" ở các mục dưới vẫn áp dụng đầy đủ cho truyện
   Đổi chồng và mọi data thật khác.
+- **Đổi ý 30/11/2026 (tối):** chủ site ra lệnh "xử lí hết đi" — sinh luôn
+  chương cho truyện Đổi chồng bằng Codex. Các chương Tập 1 (5 chương,
+  đăng 30/11/2026) do AI viết tiếp từ cảnh mở đầu thật (Hân trong phòng
+  trọ ẩm thấp, thấy ảnh cưới Tuấn–Mi); vai trò của Hùng do Codex đặt là
+  "Đồng nghiệp cũ của Hân" và giữ nhất quán xuyên suốt. Ý tưởng/cốt
+  truyện gốc vẫn là của chủ site — `tomTat` của truyện ghi rõ phân biệt
+  này, khác với nhãn "Truyện do AI (Codex) viết." của 5 truyện AI mới.
 
 ## 1. Fact thật đã dùng
 
@@ -48,9 +55,9 @@ Chưa có chương nào được đăng nên chưa có ngày đăng thật.
 
 ## 2. Chỗ đang trống (chưa có data thật)
 
-- **Toàn bộ text chương** của Tập 1 (và mọi tập sau): chưa có đoạn văn nào.
+- **Toàn bộ text chương** của Tập 1 (và mọi tập sau): ~~chưa có đoạn văn nào~~ — đã có 5 chương Tập 1 do AI viết tiếp từ 30/11/2026 (xem mục 0). Các tập sau vẫn trống.
 - **Tag / thể loại chi tiết, rating, số độc giả, ngày đăng chương**: không bịa.
-- **Vai trò của Hùng**: ghi "Chưa xác định — chủ site điền".
+- **Vai trò của Hùng**: ~~ghi "Chưa xác định — chủ site điền"~~ — từ 30/11/2026 là "Đồng nghiệp cũ của Hân" (Codex đặt theo lệnh chủ site, giữ nhất quán xuyên suốt Tập 1).
 - **Tóm tắt dài, tính cách, nghề nghiệp, tuổi, mục tiêu, nỗi sợ** của bất kỳ
   nhân vật nào: không có, không bịa thêm.
 - **Truyện thứ hai trở đi**: chưa có truyện thật nào khác, nên danh sách
