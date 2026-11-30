@@ -7,6 +7,7 @@ initReveal();
 
 const grid = document.querySelector('#story-grid');
 const empty = document.querySelector('#no-result');
+const loading = document.querySelector('#story-loading');
 const filterTrangThai = document.querySelector('#loc-trang-thai');
 const searchInput = document.querySelector('#tim-ten');
 
@@ -73,6 +74,7 @@ for (const truyen of STORIES) {
 }
 
 function render() {
+  loading.hidden = true;
   const tuKhoa = searchInput.value.trim().toLowerCase();
   const trangThai = filterTrangThai.value;
   const ketQua = STORIES.filter((truyen) => {
