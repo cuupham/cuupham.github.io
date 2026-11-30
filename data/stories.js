@@ -43,7 +43,6 @@ export const STORIES = [
     theLoai: 'Chuyển sinh',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
-      'Thể loại: Chuyển sinh. ' +
       'An, kỹ sư thoát nước 28 tuổi, chết khi mở đường thoát cho người mắc kẹt trong đường hầm ngập nước rồi tái sinh thành con trai của Mai, thợ gốm góa chồng ở làng Bến Tro thuộc Vân Giới. ' +
       'Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán và mạng dẫn nước cổ đang tích áp.',
     capNhat: '2026-11-30',
@@ -56,7 +55,6 @@ export const STORIES = [
     theLoai: 'Manga học đường',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
-      'Thể loại: Học đường, siêu năng lực (phong cách manga). ' +
       'Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi, nhưng mỗi lần dùng năng lực cậu lại mất vĩnh viễn một ký ức. ' +
       'Cùng bạn bè, cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.',
     capNhat: '2026-11-30',
@@ -69,7 +67,6 @@ export const STORIES = [
     theLoai: 'Tiên hiệp',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
-      'Thể loại: Huyền huyễn, tiên hiệp. ' +
       'Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang trong ngực mảnh chuông đồng của cha — vật duy nhất luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. ' +
       'Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau mười năm trước.',
     capNhat: '2026-11-30',
@@ -82,7 +79,6 @@ export const STORIES = [
     theLoai: 'Đô thị',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
-      'Thể loại: Đô thị hiện đại, tình cảm. ' +
       'Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án chiến dịch cho chuỗi cà phê với hy vọng được lên trưởng nhóm để phụ mẹ trả nợ sửa nhà. ' +
       'Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực từ cấp trên.',
     capNhat: '2026-11-30',
@@ -95,7 +91,6 @@ export const STORIES = [
     theLoai: 'Trinh thám',
     trangThai: TRANG_THAI.DANG_RA,
     tomTat:
-      'Thể loại: Trinh thám, bí ẩn. ' +
       'Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang trong đêm mưa, ban đầu tưởng là tai nạn trượt ngã. ' +
       'Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống để bóc trần bí mật trong tòa nhà.',
     capNhat: '2026-11-30',
