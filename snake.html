@@ -44,14 +44,18 @@
         <h1 id="game-title">Rắn săn mồi<span>.</span></h1>
         <p>Điểm <output id="score">0</output></p>
       </div>
+      <div class="game-meta">
+        <p>Kỷ lục: <output id="best-score">0</output></p>
+        <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Tắt âm thanh">♪ Âm thanh: Bật</button>
+      </div>
       <div class="play-area">
         <canvas id="board" aria-label="Bàn chơi rắn săn mồi"></canvas>
         <div class="game-overlay" id="game-overlay">
-          <p id="game-status" role="status"></p>
+          <p id="game-status" role="status">Sẵn sàng săn mồi nào!</p>
           <button class="button" id="start" type="button" aria-describedby="game-status">Bắt đầu</button>
         </div>
       </div>
-      <p class="game-hint">Dùng phím mũi tên hoặc WASD để đổi hướng.</p>
+      <p class="game-hint">Dùng phím mũi tên hoặc WASD để đổi hướng, hoặc vuốt trên bàn chơi.</p>
       <fieldset class="direction-pad" aria-label="Điều khiển hướng" disabled>
         <button type="button" data-direction="up" aria-label="Lên">↑</button>
         <button type="button" data-direction="left" aria-label="Trái">←</button>
