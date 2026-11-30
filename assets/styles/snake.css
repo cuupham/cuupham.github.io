@@ -24,6 +24,17 @@
 .game-overlay .button { background: var(--surface); color: var(--ink); }
 .game-overlay .button:hover { background: var(--line); }
 .game-overlay .button:active { background: var(--sky); }
+
+/* Ở dark theme --surface tối nên nút trắng mặc định sẽ chìm trên nền
+   arcade tối: dùng mặt sáng cố định cho nút overlay. */
+[data-theme="dark"] .game-overlay .button { background: #e8eef7; color: #10213f; }
+[data-theme="dark"] .game-overlay .button:hover { background: #ffffff; }
+[data-theme="dark"] .game-overlay .button:active { background: #c2d8fb; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .game-overlay .button { background: #e8eef7; color: #10213f; }
+  :root:not([data-theme="light"]) .game-overlay .button:hover { background: #ffffff; }
+  :root:not([data-theme="light"]) .game-overlay .button:active { background: #c2d8fb; }
+}
 .game-overlay .button:focus-visible { outline-color: var(--surface); }
 .game-hint { color: var(--muted); font-size: .875rem; }
 

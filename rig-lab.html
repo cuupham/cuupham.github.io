@@ -3,8 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thử nghiệm rig 2D Lisa: nhân vật Lisa với file Rive characters.riv, nhấn Mở hộp để xem Lisa mở hộp quà.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Thử nghiệm rig 2D · Tobirift">
+  <meta property="og:description" content="Thử nghiệm rig 2D Lisa: nhân vật Lisa với file Rive characters.riv, nhấn Mở hộp để xem Lisa mở hộp quà.">
   <title>Thử nghiệm rig 2D · Tobirift</title>
   <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+  <script>
+    try {
+      var tobiriftTheme = localStorage.getItem('tobirift-theme');
+      if (tobiriftTheme) {
+        document.documentElement.dataset.theme = tobiriftTheme;
+      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (e) {}
+  </script>
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/rig-lab.css">
   <script type="module" src="src/pages/rig-lab.js"></script>
@@ -12,8 +29,15 @@
 <body>
   <header class="site-header shell">
     <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="./">Trang chủ</a>
+      <a href="stories.html">Truyện</a>
+      <a href="snake.html">Rắn săn mồi</a>
+      <a href="rig-lab.html" aria-current="page">Thử nghiệm rig 2D</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="rig-lab shell">
+  <main class="rig-lab shell" data-reveal>
     <h1>Thử nghiệm rig 2D</h1>
     <section class="rig-panel" data-artboard="Lisa" aria-labelledby="lisa-title">
       <h2 id="lisa-title">Lisa</h2>
@@ -27,5 +51,16 @@
       </div>
     </section>
   </main>
+  <footer class="site-footer shell" data-reveal>
+    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="./">Trang chủ</a>
+      <a href="stories.html">Truyện</a>
+      <a href="snake.html">Rắn săn mồi</a>
+      <a href="rig-lab.html" aria-current="page">Thử nghiệm rig 2D</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
 </body>
 </html>
