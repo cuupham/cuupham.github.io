@@ -2,6 +2,7 @@ import { artSize, ease, giftOpening } from './layout.js';
 import { mountLisa } from './lisa-player.js';
 
 const missingProgressTimeout = 8000;
+const ADVANCE_EVENT = 'advance';
 
 export class GiftScene {
   static async mount(root, signal) {
@@ -38,7 +39,7 @@ export class GiftScene {
       const finish = () => {
         clearTimeout(timeout);
         this.signal.removeEventListener('abort', finish);
-        if (!this.signal.aborted) animation.off('advance', update);
+        if (!this.signal.aborted) animation.off(ADVANCE_EVENT, update);
         resolve();
       };
       const update = () => {
@@ -54,7 +55,7 @@ export class GiftScene {
       };
       const timeout = setTimeout(finish, missingProgressTimeout);
       this.signal.addEventListener('abort', finish, { once: true });
-      animation.on('advance', update);
+      animation.on(ADVANCE_EVENT, update);
       active.value = true;
     });
   }

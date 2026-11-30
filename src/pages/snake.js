@@ -6,11 +6,11 @@ import { initReveal } from '../features/reveal/reveal.js';
 initThemeToggle();
 initReveal();
 
-const game = document.querySelector('.game');
+const gameEl = document.querySelector('.game');
 const inputs = [
-  new KeyboardDirections(game),
-  new ButtonDirections(game.querySelectorAll('[data-direction]')),
-  new SwipeDirections(game.querySelector('#board')),
+  new KeyboardDirections(gameEl),
+  new ButtonDirections(gameEl.querySelectorAll('[data-direction]')),
+  new SwipeDirections(gameEl.querySelector('#board')),
 ];
 
-new SnakeGame(game, inputs);
+new SnakeGame(gameEl, inputs);

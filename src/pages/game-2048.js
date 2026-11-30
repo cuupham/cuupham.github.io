@@ -1,12 +1,15 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { newGame as createBoard, slide, spawnTile, hasTileValue, canMove, SIZE } from '../features/game-2048/game-2048.js';
+import { newGame as createBoard, slide, spawnTile, hasTileAtLeast, canMove, SIZE } from '../features/game-2048/game-2048.js';
+import { SWIPE_MIN_PX, bestKey } from '../features/shared/game-common.js';
+import { taoGameOverlay } from '../features/overlay/game-overlay.js';
 
 initThemeToggle();
 initReveal();
 
-const BEST_KEY = 'tobirift-2048-best';
-const SWIPE_MIN_PX = 24;
+const BEST_KEY = bestKey('2048');
+// Ô cần đạt để thắng.
+const WIN_TILE_VALUE = 2048;
 
 const tilesLayer = document.getElementById('tiles-2048');
 const statusEl = document.getElementById('game-status');
@@ -50,19 +53,7 @@ function saveBest() {
   }
 }
 
-function showOverlay(title, sub, buttonLabel, secondaryLabel) {
-  overlayTitle.textContent = title;
-  overlaySub.textContent = sub;
-  overlayButton.textContent = buttonLabel;
-  overlaySecondary.hidden = !secondaryLabel;
-  if (secondaryLabel) overlaySecondary.textContent = secondaryLabel;
-  overlay.hidden = false;
-  overlayButton.focus();
-}
-
-function hideOverlay() {
-  overlay.hidden = true;
-}
+const gameOverlay = taoGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton, secondary: overlaySecondary });
 
 /** Vẽ lại các ô: mỗi ô giữ nguyên phần tử DOM theo id để trượt mượt. */
 function render(newIds = new Set(), mergedIds = new Set()) {
@@ -106,7 +97,7 @@ function newGame() {
   scoreEl.textContent = '0';
   renderBest();
   render();
-  hideOverlay();
+  gameOverlay.hide();
   statusEl.textContent = 'Nhấn Bắt đầu, rồi dùng phím mũi tên hoặc vuốt để trượt các ô.';
 }
 
@@ -123,27 +114,27 @@ function move(direction) {
     new Set(spawned ? [spawned.tile.id] : []),
     new Set(result.merged),
   );
-  if (!won && hasTileValue(board, 2048)) {
+  if (!won && hasTileAtLeast(board, WIN_TILE_VALUE)) {
     won = true;
-    statusEl.textContent = 'Bạn đã đạt 2048!';
-    showOverlay('Bạn thắng!', `Bạn đã ghép được ô 2048 với ${score} điểm.`, 'Chơi lại', 'Chơi tiếp');
+    statusEl.textContent = `Bạn đã đạt ${WIN_TILE_VALUE}!`;
+    gameOverlay.show('Bạn thắng!', `Bạn đã ghép được ô ${WIN_TILE_VALUE} với ${score} điểm.`, 'Chơi lại', 'Chơi tiếp');
     return;
   }
   if (!canMove(board)) {
     over = true;
     statusEl.textContent = `Hết nước đi. Điểm của bạn: ${score}.`;
-    showOverlay('Hết nước đi!', `Điểm của bạn: ${score}.`, 'Chơi lại');
+    gameOverlay.show('Hết nước đi!', `Điểm của bạn: ${score}.`, 'Chơi lại');
   }
 }
 
+// Key đã thường hóa: tra cứu bằng event.key.toLowerCase().
 const KEY_DIRECTIONS = {
-  ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down',
+  arrowleft: 'left', arrowright: 'right', arrowup: 'up', arrowdown: 'down',
   a: 'left', d: 'right', w: 'up', s: 'down',
-  A: 'left', D: 'right', W: 'up', S: 'down',
 };
 
 document.addEventListener('keydown', event => {
-  const direction = KEY_DIRECTIONS[event.key];
+  const direction = KEY_DIRECTIONS[event.key.toLowerCase()];
   if (!direction) return;
   if (!started || over) return;
   event.preventDefault();
@@ -170,7 +161,7 @@ overlayButton.addEventListener('click', () => {
 });
 
 overlaySecondary.addEventListener('click', () => {
-  hideOverlay();
+  gameOverlay.hide();
   statusEl.textContent = 'Chơi tiếp — ghép lên cao hơn nữa.';
 });
 
@@ -185,4 +176,4 @@ function startPlaying() {
 }
 
 newGame();
-showOverlay('2048', 'Trượt các ô để ghép hai số giống nhau thành số lớn hơn. Đạt 2048 để thắng.', 'Bắt đầu');
+gameOverlay.show('2048', `Trượt các ô để ghép hai số giống nhau thành số lớn hơn. Đạt ${WIN_TILE_VALUE} để thắng.`, 'Bắt đầu');

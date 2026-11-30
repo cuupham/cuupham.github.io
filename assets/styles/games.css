@@ -34,7 +34,7 @@
   .game-card:hover {
     transform: translateY(-2px);
     border-color: var(--accent);
-    box-shadow: 0 .5rem 1.5rem color-mix(in srgb, var(--ink) 12%, transparent);
+    box-shadow: var(--shadow-card);
   }
   .game-card:hover .game-card-title { text-decoration: underline; text-underline-offset: .25em; }
 }
@@ -91,7 +91,7 @@
   font-style: normal;
 }
 .tile-cover i:first-child { background: var(--arcade-head); }
-.tile-cover i:nth-child(3) { background: var(--arcade-snake); color: #fff; }
+.tile-cover i:nth-child(3) { background: var(--arcade-snake); color: var(--cover-letter-color); }
 .tile-cover i:last-child { background: var(--sky); }
 
 /* --- Khung dùng chung cho trang game riêng --- */
@@ -130,18 +130,52 @@
 .game-overlay .button { background: var(--surface); color: var(--ink); }
 .game-overlay .button:hover { background: var(--line); }
 .game-overlay .button:active { background: var(--sky); }
-[data-theme="dark"] .game-overlay .button { background: #e8eef7; color: #10213f; }
-[data-theme="dark"] .game-overlay .button:hover { background: #ffffff; }
-[data-theme="dark"] .game-overlay .button:active { background: #c2d8fb; }
+[data-theme="dark"] .game-overlay .button { background: var(--overlay-btn-bg); color: var(--overlay-btn-ink); }
+[data-theme="dark"] .game-overlay .button:hover { background: var(--overlay-btn-bg-hover); }
+[data-theme="dark"] .game-overlay .button:active { background: var(--overlay-btn-bg-active); }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .game-overlay .button { background: #e8eef7; color: #10213f; }
-  :root:not([data-theme="light"]) .game-overlay .button:hover { background: #ffffff; }
-  :root:not([data-theme="light"]) .game-overlay .button:active { background: #c2d8fb; }
+  :root:not([data-theme="light"]) .game-overlay .button { background: var(--overlay-btn-bg); color: var(--overlay-btn-ink); }
+  :root:not([data-theme="light"]) .game-overlay .button:hover { background: var(--overlay-btn-bg-hover); }
+  :root:not([data-theme="light"]) .game-overlay .button:active { background: var(--overlay-btn-bg-active); }
 }
 .game-overlay .button:focus-visible { outline-color: var(--surface); }
 
 .game-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-2); }
-.game-hint { color: var(--muted); font-size: .875rem; }
+.game-hint { color: var(--muted); font-size: var(--font-sm); }
+
+/* Bàn phím hướng trên màn hình cảm ứng (dùng chung Snake + Tetris). */
+.direction-pad {
+  display: grid;
+  grid-template: repeat(2, var(--touch)) / repeat(3, var(--touch));
+  justify-content: center;
+  gap: var(--space-1);
+  min-width: 0;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.direction-pad button {
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 750;
+}
+
+.direction-pad button:enabled:hover { border-color: var(--accent); }
+.direction-pad button:enabled:active { background: var(--line); }
+.direction-pad button:disabled { color: var(--muted); cursor: default; }
+.direction-pad button:first-child { grid-column: 2; }
+.direction-pad button:nth-child(2) { grid-column: 1; }
+
+@media (min-width: 48rem) and (pointer: fine) {
+  .direction-pad { display: none; }
+}
+
+@media (pointer: coarse) {
+  .game-hint { display: none; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .game-card { transition: none; }

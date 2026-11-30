@@ -1,6 +1,13 @@
 const lisaFile = new URL('../../../../assets/rig-lab/characters.riv', import.meta.url);
 const runtimeSource = 'https://cdn.jsdelivr.net/npm/@rive-app/canvas-lite@2.40.1/rive.js';
-let runtime;
+// Cấu hình Rive của Lisa — một chỗ duy nhất biết tên artboard/state machine/thuộc tính.
+const LISA_CONFIG = {
+  artboard: 'Lisa',
+  stateMachine: 'Rig',
+  activeProperty: 'active',
+  progressProperty: 'revealProgress',
+};
+let runtimePromise;
 let loadedVersion;
 
 function assetVersion(response) {
@@ -13,7 +20,7 @@ function assetVersion(response) {
 }
 
 function loadRuntime() {
-  runtime ??= new Promise((resolve, reject) => {
+  runtimePromise ??= new Promise((resolve, reject) => {
     const script = document.createElement('script');
     script.src = runtimeSource;
     script.onload = () => window.rive?.Rive ? resolve(window.rive) : reject(new Error('Rive runtime unavailable'));
@@ -23,10 +30,10 @@ function loadRuntime() {
     };
     document.head.append(script);
   }).catch(error => {
-    runtime = undefined;
+    runtimePromise = undefined;
     throw error;
   });
-  return runtime;
+  return runtimePromise;
 }
 
 export async function mountLisa(canvas, signal) {
@@ -51,14 +58,14 @@ export async function mountLisa(canvas, signal) {
     const animation = new runtime.Rive({
       buffer,
       canvas,
-      artboard: 'Lisa',
-      stateMachines: 'Rig',
+      artboard: LISA_CONFIG.artboard,
+      stateMachines: LISA_CONFIG.stateMachine,
       autoplay: true,
       autoBind: true,
       onLoad: () => {
         const model = animation.viewModelInstance;
-        const active = model?.boolean('active');
-        const revealProgress = model?.number('revealProgress');
+        const active = model?.boolean(LISA_CONFIG.activeProperty);
+        const revealProgress = model?.number(LISA_CONFIG.progressProperty);
         if (!active || !revealProgress) {
           fail(new Error('Lisa playback properties are unavailable'));
           return;
@@ -79,7 +86,7 @@ export function watchLocalLisa() {
   const localPollInterval = 3000;
   let lastVersion;
   let timer;
-  let visit;
+  let visitController;
 
   async function check(signal) {
     try {
@@ -99,12 +106,12 @@ export function watchLocalLisa() {
   }
 
   function start() {
-    visit = new AbortController();
-    check(visit.signal);
+    visitController = new AbortController();
+    check(visitController.signal);
   }
 
   window.addEventListener('pagehide', () => {
-    visit.abort();
+    visitController.abort();
     clearTimeout(timer);
   });
   window.addEventListener('pageshow', event => {

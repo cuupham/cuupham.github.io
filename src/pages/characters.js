@@ -1,6 +1,7 @@
 import { STORIES } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { loadStoryInfo, urlTruyen } from '../features/novel/story-data.js';
 
 initThemeToggle();
 initReveal();
@@ -25,49 +26,44 @@ if (!story) {
 } else {
   document.title = `Nhân vật — ${story.tieuDe} — Tobirift`;
   titleEl.textContent = `Nhân vật — ${story.tieuDe}`;
-  backLink.href = `story.html?id=${encodeURIComponent(story.id)}`;
+  backLink.href = urlTruyen(story.id);
 
-  let info = null;
-  try {
-    ({ STORY_INFO: info } = await import(`../../data/${storyId}/info.js`));
-  } catch {
-    info = null;
-  }
+  const thongTinTruyen = await loadStoryInfo(storyId);
 
-  if (!info) {
+  if (!thongTinTruyen) {
     gridEl.parentElement.hidden = true;
     timelineEl.parentElement.hidden = true;
     relationEl.parentElement.hidden = true;
   } else {
     // Hồ sơ nhân vật: chỉ tên + vai trò thật trong info.js.
-    for (const nv of info.nhanVat) {
+    for (const nhanVat of thongTinTruyen.nhanVat) {
       const li = document.createElement('li');
       li.className = 'character-card';
       const name = document.createElement('h2');
-      name.textContent = nv.ten;
+      name.textContent = nhanVat.ten;
       const role = document.createElement('p');
-      role.textContent = nv.vaiTro;
+      role.textContent = nhanVat.vaiTro;
       li.append(name, role);
       gridEl.append(li);
     }
 
     // Timeline: chỉ 2 mốc thật.
-    for (const moc of info.timeline) {
+    for (const diemMoc of thongTinTruyen.timeline) {
       const li = document.createElement('li');
       const mocEl = document.createElement('span');
       mocEl.className = 'moc';
-      mocEl.textContent = moc.moc;
+      mocEl.textContent = diemMoc.moc;
       const suKien = document.createElement('span');
       suKien.className = 'su-kien';
-      suKien.textContent = moc.suKien;
+      suKien.textContent = diemMoc.suKien;
       li.append(mocEl, suKien);
       timelineEl.append(li);
     }
 
     // Sơ đồ quan hệ dạng text: chỉ 3 quan hệ đã cho.
-    for (const qh of info.quanHe) {
+    for (const quanHe of thongTinTruyen.quanHe) {
       const li = document.createElement('li');
-      li.textContent = qh;
+      li.textContent = quanHe;
       relationEl.append(li);
     }
   }

@@ -1,3 +1,7 @@
+// Vị trí attribute trong shader — phải khớp layout(location) ở trên.
+const POSITION_LOCATION = 0;
+const TEXCOORD_LOCATION = 1;
+
 const vertexSource = `#version 300 es
   layout(location = 0) in vec2 position;
   layout(location = 1) in vec2 texCoord;
@@ -74,8 +78,8 @@ export class WebGLStage {
 
     const vao = gl.createVertexArray();
     gl.bindVertexArray(vao);
-    const vertexBuffer = attribute(gl, 0, positions, gl.DYNAMIC_DRAW);
-    const uvBuffer = attribute(gl, 1, uv, gl.STATIC_DRAW);
+    const vertexBuffer = attribute(gl, POSITION_LOCATION, positions, gl.DYNAMIC_DRAW);
+    const uvBuffer = attribute(gl, TEXCOORD_LOCATION, uv, gl.STATIC_DRAW);
     const elements = gl.createBuffer();
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, elements);
     gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(indices), gl.STATIC_DRAW);

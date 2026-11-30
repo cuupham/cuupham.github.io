@@ -1,5 +1,12 @@
 const STORAGE_KEY = 'tobirift-theme';
 
+// Bảng giao diện: mỗi chủ đề gom chủ đề kế tiếp + nhãn + icon ở một chỗ,
+// thay vì ba phép ba ngôi rải rác theo `dark`.
+const THEMES = {
+  dark: { next: 'light', label: 'Chuyển sang giao diện sáng', icon: '☀' },
+  light: { next: 'dark', label: 'Chuyển sang giao diện tối', icon: '☾' },
+};
+
 /**
  * Gắn nút chuyển giao diện sáng/tối (.theme-toggle) và điền năm hiện tại
  * vào các <span data-year> trong footer.
@@ -17,18 +24,19 @@ export function initThemeToggle() {
   if (buttons.length === 0) return;
 
   function sync() {
+    const theme = THEMES[root.dataset.theme] || THEMES.light;
     const dark = root.dataset.theme === 'dark';
     buttons.forEach(button => {
-      button.setAttribute('aria-label', dark ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối');
+      button.setAttribute('aria-label', theme.label);
       button.setAttribute('aria-pressed', String(dark));
       const icon = button.querySelector('.theme-toggle-icon');
-      if (icon) icon.textContent = dark ? '☀' : '☾';
+      if (icon) icon.textContent = theme.icon;
     });
   }
 
   buttons.forEach(button => {
     button.addEventListener('click', () => {
-      const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      const next = (THEMES[root.dataset.theme] || THEMES.light).next;
       root.dataset.theme = next;
       try {
         localStorage.setItem(STORAGE_KEY, next);

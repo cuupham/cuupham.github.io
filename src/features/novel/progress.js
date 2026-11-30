@@ -1,9 +1,16 @@
 // Tiến độ đọc truyện — lưu localStorage.
-// Key: tobifrift:progress:{truyenId} và tobifrift:read:{truyenId}
-// (đúng key theo thiết kế; "tobifrift" là tên kho đã chốt).
+// Key: tobirift:progress:{truyenId} và tobirift:read:{truyenId}.
+// Lưu ý: key runtime là "tobirift" (không đổi — đổi sẽ làm mất tiến độ
+// đã lưu của người đọc); đừng sửa thành tên khác.
 
 const PROGRESS_PREFIX = 'tobirift:progress:';
 const READ_PREFIX = 'tobirift:read:';
+
+// Mã chương dạng "tap/chuong" — định dạng lưu trong danh sách đã đọc.
+// Chỉ hàm này biết cách ghép; mọi chỗ khác dùng hàm này.
+export function maChuong(tap, chuong) {
+  return `${tap}/${chuong}`;
+}
 
 function readJson(key, fallback) {
   try {
@@ -52,7 +59,7 @@ export function getResume(truyenId) {
 
 /** Đánh dấu một chương đã đọc xong. */
 export function markChapterRead(truyenId, tap, chuong) {
-  const key = `${tap}/${chuong}`;
+  const key = maChuong(tap, chuong);
   const list = readJson(READ_PREFIX + truyenId, []);
   if (!Array.isArray(list)) return;
   if (!list.includes(key)) {
@@ -69,7 +76,7 @@ export function getReadChapters(truyenId) {
 
 /** Chương này đã đọc chưa. */
 export function isChapterRead(truyenId, tap, chuong) {
-  return getReadChapters(truyenId).includes(`${tap}/${chuong}`);
+  return getReadChapters(truyenId).includes(maChuong(tap, chuong));
 }
 
 /** Xóa tiến độ (nút "Đọc từ đầu"). */

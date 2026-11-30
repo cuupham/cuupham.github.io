@@ -5,6 +5,12 @@
 
 export const SIZE = 4;
 
+// Phân phối ô sinh ra: 90% ô 2, 10% ô 4. Ván mới bắt đầu với 2 ô.
+const SPAWN_TILE_TWO = 2;
+const SPAWN_TILE_FOUR = 4;
+const SPAWN_FOUR_PROBABILITY = 0.1;
+const INITIAL_TILE_COUNT = 2;
+
 let nextId = 1;
 
 export function createTile(value) {
@@ -30,7 +36,7 @@ function randomEmptyCell(board) {
 export function spawnTile(board, forcedValue) {
   const cell = randomEmptyCell(board);
   if (!cell) return null;
-  const value = forcedValue ?? (Math.random() < 0.9 ? 2 : 4);
+  const value = forcedValue ?? (Math.random() < SPAWN_FOUR_PROBABILITY ? SPAWN_TILE_FOUR : SPAWN_TILE_TWO);
   const tile = createTile(value);
   board[cell[0]][cell[1]] = tile;
   return { row: cell[0], col: cell[1], tile };
@@ -38,8 +44,7 @@ export function spawnTile(board, forcedValue) {
 
 export function newGame() {
   const board = emptyBoard();
-  spawnTile(board);
-  spawnTile(board);
+  for (let i = 0; i < INITIAL_TILE_COUNT; i++) spawnTile(board);
   return board;
 }
 
@@ -69,11 +74,13 @@ export function slideLine(line) {
   return { line: out, gained, merged };
 }
 
+// Bảng hướng: `horizontal` = trượt theo hàng, `reversed` = dồn về cuối hàng/cột.
+// slide() chỉ đọc hai cờ này — thêm hướng mới không cần thêm nhánh if.
 const DIRECTIONS = {
-  left: { dr: 0, dc: -1 },
-  right: { dr: 0, dc: 1 },
-  up: { dr: -1, dc: 0 },
-  down: { dr: 1, dc: 0 },
+  left: { dr: 0, dc: -1, horizontal: true, reversed: false },
+  right: { dr: 0, dc: 1, horizontal: true, reversed: true },
+  up: { dr: -1, dc: 0, horizontal: false, reversed: false },
+  down: { dr: 1, dc: 0, horizontal: false, reversed: true },
 };
 
 /**
@@ -81,7 +88,8 @@ const DIRECTIONS = {
  * Không spawn ô mới ở đây — trang game tự spawn sau khi nước đi hợp lệ.
  */
 export function slide(board, direction) {
-  if (!DIRECTIONS[direction]) throw new Error(`Hướng không hợp lệ: ${direction}`);
+  const config = DIRECTIONS[direction];
+  if (!config) throw new Error(`Hướng không hợp lệ: ${direction}`);
   const next = emptyBoard();
   let moved = false;
   let gained = 0;
@@ -89,19 +97,19 @@ export function slide(board, direction) {
 
   for (let i = 0; i < SIZE; i++) {
     let line;
-    if (direction === 'left' || direction === 'right') {
+    if (config.horizontal) {
       line = board[i].slice();
     } else {
       line = board.map(row => row[i]);
     }
-    if (direction === 'right' || direction === 'down') line.reverse();
+    if (config.reversed) line.reverse();
     const result = slideLine(line);
-    if (direction === 'right' || direction === 'down') result.line.reverse();
+    if (config.reversed) result.line.reverse();
     gained += result.gained;
     merged.push(...result.merged);
     for (let j = 0; j < SIZE; j++) {
-      const row = direction === 'left' || direction === 'right' ? i : j;
-      const col = direction === 'left' || direction === 'right' ? j : i;
+      const row = config.horizontal ? i : j;
+      const col = config.horizontal ? j : i;
       next[row][col] = result.line[j];
       if (board[row][col] !== result.line[j]) moved = true;
     }
@@ -109,7 +117,9 @@ export function slide(board, direction) {
   return { board: next, moved, gained, merged };
 }
 
-export function hasTileValue(board, value) {
+// Tên cũ `hasTileValue` gây hiểu lầm là kiểm tra bằng nhau; thực tế hàm
+// kiểm tra "có ô đạt ít nhất giá trị này" (dùng cho mốc thắng 2048).
+export function hasTileAtLeast(board, value) {
   return board.some(row => row.some(tile => tile && tile.value >= value));
 }
 

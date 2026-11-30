@@ -1,3 +1,5 @@
+import { clamp } from './kinematics.js';
+
 export const artSize = { width: 1536, height: 1024 };
 export const figureBounds = { x: 780, y: 0, width: 695, height: artSize.height };
 const artDirectory = new URL('../../../../assets/images/welcome/gift/', import.meta.url);
@@ -32,7 +34,7 @@ export const openingDuration = 1680;
 export const revealAt = openingDuration * 0.62;
 
 export function ease(from, to, value) {
-  const t = Math.max(0, Math.min(1, (value - from) / (to - from)));
+  const t = clamp((value - from) / (to - from), 0, 1);
   return t * t * (3 - 2 * t);
 }
 
@@ -52,7 +54,7 @@ export function idlePose(time) {
     bend: breath * 0.007,
     weight: Math.sin(phase) * 0.11,
     tilt: Math.sin(phase) * 0.013,
-    head: Math.sin(phase - 0.4) * breath * 0.023,
+    headTilt: Math.sin(phase - 0.4) * breath * 0.023,
     eyes: Math.max(blink(t, 490), blink(t, 2720)),
     gaze: 0,
     mouthOpen: -0.72 * ease(630, 1160, t) * (1 - ease(1510, 2240, t)) + breath * 0.14,
@@ -76,7 +78,7 @@ export function openPose(from, time) {
     bend: 0.091 * cue(0.02, 0.32) - 0.062 * cue(0.42, 1),
     weight: 0.78 * cue(0.02, 0.29) - 0.51 * settle,
     tilt: -0.038 * pull + 0.015 * settle,
-    head: 0.06 * cue(0.04, 0.26) - 0.07 * settle,
+    headTilt: 0.06 * cue(0.04, 0.26) - 0.07 * settle,
     eyes: 0,
     gaze: cue(0, 0.10) * (1 - cue(0.50, 0.72)),
     mouthOpen: -0.70 * cue(0.05, 0.22) * (1 - cue(0.30, 0.51)) + 0.29 * cue(0.42, 0.56),

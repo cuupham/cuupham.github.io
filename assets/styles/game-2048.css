@@ -1,5 +1,24 @@
 /* 2048: lưới 4x4, ô trượt bằng transform, màu theo giá trị. */
 
+/* Màu ô theo giá trị: token scoped của file này (theo mẫu snake.css/tetris.css). */
+:root {
+  --tile-2048-bg: #eee4da;
+  --tile-2048-ink: #776e65;
+  --tile-2048-ink-light: #f9f6f2;
+  --tile-2048-4: #ede0c8;
+  --tile-2048-8: #f2b179;
+  --tile-2048-16: #f59563;
+  --tile-2048-32: #f67c5f;
+  --tile-2048-64: #f65e3b;
+  --tile-2048-128: #edcf72;
+  --tile-2048-256: #edcc61;
+  --tile-2048-512: #edc850;
+  --tile-2048-1024: #edc53f;
+  --tile-2048-2048: #edc22e;
+  --tile-2048-font-md: clamp(1.125rem, 6vw, 1.75rem);
+  --tile-2048-font-sm: clamp(1rem, 5vw, 1.5rem);
+}
+
 .board-2048 {
   position: relative;
   aspect-ratio: 1;
@@ -34,8 +53,8 @@
   width: calc(100% - var(--space-1));
   height: calc(100% - var(--space-1));
   border-radius: var(--control-radius);
-  background: #eee4da;
-  color: #776e65;
+  background: var(--tile-2048-bg);
+  color: var(--tile-2048-ink);
   font-size: clamp(1.25rem, 7vw, 2rem);
   font-weight: 800;
   font-variant-numeric: tabular-nums;
@@ -43,16 +62,16 @@
 .tile-2048.is-new .tile-2048-inner { animation: tile-appear 160ms ease-in-out; }
 .tile-2048.is-merged .tile-2048-inner { animation: tile-pop 180ms ease-in-out; }
 
-.tile-2048[data-value="4"] .tile-2048-inner { background: #ede0c8; }
-.tile-2048[data-value="8"] .tile-2048-inner { background: #f2b179; color: #f9f6f2; }
-.tile-2048[data-value="16"] .tile-2048-inner { background: #f59563; color: #f9f6f2; }
-.tile-2048[data-value="32"] .tile-2048-inner { background: #f67c5f; color: #f9f6f2; }
-.tile-2048[data-value="64"] .tile-2048-inner { background: #f65e3b; color: #f9f6f2; }
-.tile-2048[data-value="128"] .tile-2048-inner { background: #edcf72; color: #f9f6f2; font-size: clamp(1.125rem, 6vw, 1.75rem); }
-.tile-2048[data-value="256"] .tile-2048-inner { background: #edcc61; color: #f9f6f2; font-size: clamp(1.125rem, 6vw, 1.75rem); }
-.tile-2048[data-value="512"] .tile-2048-inner { background: #edc850; color: #f9f6f2; font-size: clamp(1.125rem, 6vw, 1.75rem); }
-.tile-2048[data-value="1024"] .tile-2048-inner { background: #edc53f; color: #f9f6f2; font-size: clamp(1rem, 5vw, 1.5rem); }
-.tile-2048[data-value="2048"] .tile-2048-inner { background: #edc22e; color: #f9f6f2; font-size: clamp(1rem, 5vw, 1.5rem); }
+.tile-2048[data-value="4"] .tile-2048-inner { background: var(--tile-2048-4); }
+.tile-2048[data-value="8"] .tile-2048-inner { background: var(--tile-2048-8); color: var(--tile-2048-ink-light); }
+.tile-2048[data-value="16"] .tile-2048-inner { background: var(--tile-2048-16); color: var(--tile-2048-ink-light); }
+.tile-2048[data-value="32"] .tile-2048-inner { background: var(--tile-2048-32); color: var(--tile-2048-ink-light); }
+.tile-2048[data-value="64"] .tile-2048-inner { background: var(--tile-2048-64); color: var(--tile-2048-ink-light); }
+.tile-2048[data-value="128"] .tile-2048-inner { background: var(--tile-2048-128); color: var(--tile-2048-ink-light); font-size: var(--tile-2048-font-md); }
+.tile-2048[data-value="256"] .tile-2048-inner { background: var(--tile-2048-256); color: var(--tile-2048-ink-light); font-size: var(--tile-2048-font-md); }
+.tile-2048[data-value="512"] .tile-2048-inner { background: var(--tile-2048-512); color: var(--tile-2048-ink-light); font-size: var(--tile-2048-font-md); }
+.tile-2048[data-value="1024"] .tile-2048-inner { background: var(--tile-2048-1024); color: var(--tile-2048-ink-light); font-size: var(--tile-2048-font-sm); }
+.tile-2048[data-value="2048"] .tile-2048-inner { background: var(--tile-2048-2048); color: var(--tile-2048-ink-light); font-size: var(--tile-2048-font-sm); }
 
 @keyframes tile-appear {
   0% { transform: scale(0); }

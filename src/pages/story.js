@@ -3,6 +3,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoBiaTruyen } from '../features/cover/cover.js';
 import { getResume, clearProgress, isChapterRead } from '../features/novel/progress.js';
+import { loadStoryInfo, layCacTap, urlNhanVat, urlDocChuong, nhanTap, nhanChuong } from '../features/novel/story-data.js';
 
 initThemeToggle();
 initReveal();
@@ -26,7 +27,7 @@ if (!story) {
   notFoundEl.hidden = false;
   document.title = 'Không tìm thấy truyện — Tobirift';
 } else {
-  contentEl.prepend(taoBiaTruyen(story, { lon: true }));
+  contentEl.prepend(taoBiaTruyen(story, { chiTiet: true }));
 
   document.title = `${story.tieuDe} — Tobirift`;
   titleEl.textContent = story.tieuDe;
@@ -37,18 +38,17 @@ if (!story) {
   tomTat.textContent = story.tomTat;
   introEl.append(tomTat);
 
-  charactersLink.href = `characters.html?story=${encodeURIComponent(story.id)}`;
+  charactersLink.href = urlNhanVat(story.id);
 
   // Banner "Đọc tiếp" nếu đã từng đọc truyện này.
   const resume = getResume(story.id);
   if (resume) {
-    const tapLabel = resume.tap.replace('tap-', 'Tập ');
-    const chuongLabel = resume.chuong.replace('chuong-', 'Chương ');
+    const tapLabel = nhanTap(resume.tap);
+    const chuongLabel = nhanChuong(resume.chuong);
     resumeEl.querySelector('#resume-text').textContent =
       `Bạn đang đọc dở ${tapLabel} — ${chuongLabel}.`;
     const tiepLink = resumeEl.querySelector('#resume-tiep');
-    tiepLink.href =
-      `read.html?story=${encodeURIComponent(story.id)}&tap=${encodeURIComponent(resume.tap)}&chuong=${encodeURIComponent(resume.chuong)}`;
+    tiepLink.href = urlDocChuong(story.id, resume.tap, resume.chuong);
     tiepLink.textContent = `Đọc tiếp ${tapLabel} — ${chuongLabel}`;
     resumeEl.querySelector('#resume-dau').addEventListener('click', () => {
       clearProgress(story.id);
@@ -58,16 +58,8 @@ if (!story) {
   }
 
   // Danh sách tập từ info.js (chỉ tập có thật trong data).
-  let info = null;
-  try {
-    ({ STORY_INFO: info } = await import(`../../data/${story.id}/info.js`));
-  } catch {
-    info = null;
-  }
-
-  const cacTap = info
-    ? Object.values(info).filter((v) => v && Array.isArray(v.cacChuong))
-    : [];
+  const thongTinTruyen = await loadStoryInfo(story.id);
+  const cacTap = layCacTap(thongTinTruyen);
 
   // Chỉ hiện dòng "chờ chủ site điền" khi truyện thật sự chưa có chương nào.
   const tongChuong = cacTap.reduce((sum, tap) => sum + tap.cacChuong.length, 0);
@@ -113,8 +105,7 @@ if (!story) {
     for (const chuong of tap.cacChuong) {
       const chuongLi = document.createElement('li');
       const link = document.createElement('a');
-      link.href =
-        `read.html?story=${encodeURIComponent(story.id)}&tap=${encodeURIComponent(tap.id)}&chuong=${encodeURIComponent(chuong.id)}`;
+      link.href = urlDocChuong(story.id, tap.id, chuong.id);
       link.textContent = `Chương ${chuong.soChuong}: ${chuong.tieuDe}`;
       chuongLi.append(link);
       if (isChapterRead(story.id, tap.id, chuong.id)) {

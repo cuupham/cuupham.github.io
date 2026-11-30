@@ -1,3 +1,5 @@
+import { SWIPE_MIN_PX } from '../shared/game-common.js';
+
 export class KeyboardDirections {
   static keys = new Map([
     ['arrowup', 'up'], ['w', 'up'], ['arrowdown', 'down'], ['s', 'down'],
@@ -29,9 +31,9 @@ export class ButtonDirections {
   }
 }
 
-// Vuốt trên bàn chơi: kéo đủ xa (>24px) theo trục nào thì đổi hướng đó.
+// Vuốt trên bàn chơi: kéo đủ xa theo trục nào thì đổi hướng đó.
 export class SwipeDirections {
-  static #minDistance = 24;
+  static #minDistance = SWIPE_MIN_PX;
 
   constructor(element) {
     this.element = element;

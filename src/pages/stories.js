@@ -2,6 +2,7 @@ import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoBiaTruyen } from '../features/cover/cover.js';
+import { loadStoryInfo, layCacTap, urlTruyen } from '../features/novel/story-data.js';
 
 initThemeToggle();
 initReveal();
@@ -12,16 +13,10 @@ const loading = document.querySelector('#story-loading');
 const filterTrangThai = document.querySelector('#loc-trang-thai');
 const searchInput = document.querySelector('#tim-ten');
 
-// Đếm số chương có nội dung thật từ info.js của từng truyện.
-async function demChuong(truyen) {
-  try {
-    const { STORY_INFO } = await import(`../../data/${truyen.id}/info.js`);
-    return Object.values(STORY_INFO)
-      .filter((v) => v && Array.isArray(v.cacChuong))
-      .reduce((sum, tap) => sum + tap.cacChuong.length, 0);
-  } catch {
-    return 0;
-  }
+// Đếm số chương trong mục lục (metadata) của từng truyện.
+async function demChuongTrongMucLuc(truyen) {
+  const thongTinTruyen = await loadStoryInfo(truyen.id);
+  return layCacTap(thongTinTruyen).reduce((sum, tap) => sum + tap.cacChuong.length, 0);
 }
 
 function dinhDangNgay(iso) {
@@ -57,7 +52,7 @@ function taoCard(truyen, soChuong) {
 
   const link = document.createElement('a');
   link.className = 'button';
-  link.href = `story.html?id=${encodeURIComponent(truyen.id)}`;
+  link.href = urlTruyen(truyen.id);
   link.textContent = 'Xem chi tiết';
 
   body.append(badge, title, tomTat, meta, link);
@@ -65,9 +60,9 @@ function taoCard(truyen, soChuong) {
   return li;
 }
 
-const counts = new Map();
+const soChuongTheoTruyen = new Map();
 for (const truyen of STORIES) {
-  counts.set(truyen.id, await demChuong(truyen));
+  soChuongTheoTruyen.set(truyen.id, await demChuongTrongMucLuc(truyen));
 }
 
 function render() {
@@ -80,7 +75,7 @@ function render() {
     return hopTrangThai && hopTen;
   });
 
-  grid.replaceChildren(...ketQua.map((truyen) => taoCard(truyen, counts.get(truyen.id) || 0)));
+  grid.replaceChildren(...ketQua.map((truyen) => taoCard(truyen, soChuongTheoTruyen.get(truyen.id) || 0)));
   empty.hidden = ketQua.length > 0;
 }
 

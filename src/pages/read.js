@@ -1,5 +1,6 @@
 import { STORIES } from '../../data/stories.js';
 import {
+  SETTINGS_KEY,
   loadSettings,
   saveSettings,
   applySettings,
@@ -7,16 +8,24 @@ import {
   LINE_HEIGHTS,
   FONT_FAMILIES,
   READER_THEMES,
+  FONT_FAMILY_LABELS,
+  READER_THEME_LABELS,
 } from '../features/novel/reader-settings.js';
 import {
   saveProgress,
   getProgress,
   markChapterRead,
   getReadChapters,
+  maChuong,
 } from '../features/novel/progress.js';
+import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlDocChuong, nhanTap, soChuongTuId } from '../features/novel/story-data.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 
 initThemeToggle();
+
+// Trì hoãn lưu vị trí cuộn sau mỗi lần cuộn; ngưỡng coi là "đọc tới cuối".
+const PROGRESS_SAVE_DELAY_MS = 500;
+const READ_END_THRESHOLD_PX = 120;
 
 const params = new URLSearchParams(location.search);
 const storyId = params.get('story') || '';
@@ -42,21 +51,17 @@ const navTop = document.querySelector('#chapter-nav-top');
 const navBottomInner = document.querySelector('#chapter-nav-bottom-inner');
 
 const story = STORIES.find((s) => s.id === storyId);
-let info = null;
+let thongTinTruyen = null;
 let tap = null;
 let chuongMeta = null; // { id, soChuong, tieuDe } trong info.js
 let chuongData = null; // CHUONG từ file chương, nếu có
 
 if (story && hopLe(storyId) && hopLe(tapId) && hopLe(chuongId)) {
-  try {
-    ({ STORY_INFO: info } = await import(`../../data/${storyId}/info.js`));
-  } catch {
-    info = null;
-  }
+  thongTinTruyen = await loadStoryInfo(storyId);
 }
 
-if (info) {
-  tap = Object.values(info).find((v) => v && v.id === tapId && Array.isArray(v.cacChuong)) || null;
+if (thongTinTruyen) {
+  tap = timTap(thongTinTruyen, tapId);
   chuongMeta = tap ? tap.cacChuong.find((c) => c.id === chuongId) : null;
   if (chuongMeta) {
     try {
@@ -69,8 +74,8 @@ if (info) {
   }
 }
 
-const tapLabel = tap ? tap.tenTap : tapId ? tapId.replace('tap-', 'Tập ') : '';
-const chuongSo = chuongMeta ? chuongMeta.soChuong : chuongId ? chuongId.replace('chuong-', '') : '';
+const tapLabel = tap ? tap.tenTap : tapId ? nhanTap(tapId) : '';
+const chuongSo = chuongMeta ? chuongMeta.soChuong : chuongId ? soChuongTuId(chuongId) : '';
 
 // ---------- Tiêu đề ----------
 if (story) {
@@ -80,7 +85,7 @@ if (story) {
       ? `${story.tieuDe} — ${tapLabel} — Tobirift`
       : `${story.tieuDe} — Đọc truyện — Tobirift`;
   barTitleEl.textContent = story.tieuDe;
-  document.querySelector('#ve-muc-luc').href = `story.html?id=${encodeURIComponent(story.id)}`;
+  document.querySelector('#ve-muc-luc').href = urlTruyen(story.id);
 } else {
   document.title = 'Đọc truyện — Tobirift';
   barTitleEl.textContent = 'Đọc truyện';
@@ -112,7 +117,7 @@ function hienKhungTrong() {
   if (story) {
     const back = document.createElement('a');
     back.className = 'button';
-    back.href = `story.html?id=${encodeURIComponent(story.id)}`;
+    back.href = urlTruyen(story.id);
     back.textContent = 'Về mục lục truyện';
     empty.append(back);
   }
@@ -135,45 +140,44 @@ if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length
 const daDoc = story ? new Set(getReadChapters(story.id)) : new Set();
 
 function flattenChapters() {
-  if (!info) return [];
+  if (!thongTinTruyen) return [];
   const list = [];
-  for (const t of Object.values(info).filter((v) => v && Array.isArray(v.cacChuong))) {
-    for (const c of t.cacChuong) list.push({ tap: t, chuong: c });
+  for (const tapMuc of layCacTap(thongTinTruyen)) {
+    for (const chuongMuc of tapMuc.cacChuong) list.push({ tap: tapMuc, chuong: chuongMuc });
   }
   return list;
 }
 
-if (info) {
-  const cacTap = Object.values(info).filter((v) => v && Array.isArray(v.cacChuong));
+if (thongTinTruyen) {
+  const cacTap = layCacTap(thongTinTruyen);
   if (cacTap.length === 0) {
     const p = document.createElement('p');
     p.className = 'toc-empty';
     p.textContent = 'Chưa có chương nào — chờ chủ site điền nội dung thật.';
     tocListEl.append(p);
   }
-  for (const t of cacTap) {
+  for (const tapMuc of cacTap) {
     const tapP = document.createElement('p');
     tapP.className = 'toc-tap';
-    tapP.textContent = t.tenTap;
+    tapP.textContent = tapMuc.tenTap;
     tocListEl.append(tapP);
 
     const ul = document.createElement('ul');
     ul.className = 'toc-chapters';
-    if (t.cacChuong.length === 0) {
+    if (tapMuc.cacChuong.length === 0) {
       const li = document.createElement('li');
       li.className = 'toc-empty';
       li.textContent = 'Chưa có chương nào.';
       ul.append(li);
     }
-    for (const c of t.cacChuong) {
+    for (const chuongMuc of tapMuc.cacChuong) {
       const li = document.createElement('li');
       const a = document.createElement('a');
-      a.href =
-        `read.html?story=${encodeURIComponent(story.id)}&tap=${encodeURIComponent(t.id)}&chuong=${encodeURIComponent(c.id)}`;
-      a.textContent = `Chương ${c.soChuong}: ${c.tieuDe}`;
-      if (t.id === tapId && c.id === chuongId) a.setAttribute('aria-current', 'true');
+      a.href = urlDocChuong(story.id, tapMuc.id, chuongMuc.id);
+      a.textContent = `Chương ${chuongMuc.soChuong}: ${chuongMuc.tieuDe}`;
+      if (tapMuc.id === tapId && chuongMuc.id === chuongId) a.setAttribute('aria-current', 'true');
       li.append(a);
-      if (daDoc.has(`${t.id}/${c.id}`)) {
+      if (daDoc.has(maChuong(tapMuc.id, chuongMuc.id))) {
         const mark = document.createElement('span');
         mark.className = 'da-doc';
         mark.textContent = '✓';
@@ -215,16 +219,15 @@ const viTri = flat.findIndex((x) => x.tap.id === tapId && x.chuong.id === chuong
 const truoc = viTri > 0 ? flat[viTri - 1] : null;
 const sau = viTri >= 0 && viTri < flat.length - 1 ? flat[viTri + 1] : null;
 
-function taoNutChuong(item, nhan) {
+function taoNutChuong(chuongKe, nhan) {
   const a = document.createElement('a');
   a.className = 'button';
-  a.href =
-    `read.html?story=${encodeURIComponent(story.id)}&tap=${encodeURIComponent(item.tap.id)}&chuong=${encodeURIComponent(item.chuong.id)}`;
-  a.textContent = `${nhan} Chương ${item.chuong.soChuong}`;
+  a.href = urlDocChuong(story.id, chuongKe.tap.id, chuongKe.chuong.id);
+  a.textContent = `${nhan} Chương ${chuongKe.chuong.soChuong}`;
   return a;
 }
 
-function renderNav(container, isBottom) {
+function renderNav(container) {
   if (!truoc && !sau) return;
   if (truoc) container.append(taoNutChuong(truoc, '← Trước:'));
   if (sau) {
@@ -233,8 +236,8 @@ function renderNav(container, isBottom) {
     container.append(nut);
   }
 }
-renderNav(navTop, false);
-renderNav(navBottomInner, true);
+renderNav(navTop);
+renderNav(navBottomInner);
 if (!truoc && !sau) {
   navTop.hidden = true;
   document.querySelector('#chapter-nav-bottom').hidden = true;
@@ -245,7 +248,7 @@ const settings = loadSettings();
 // Chưa từng lưu cài đặt đọc: theo giao diện chung (đang tối → nền đọc đen).
 let daLuuCaiDat = false;
 try {
-  daLuuCaiDat = localStorage.getItem('tobirift:settings') !== null;
+  daLuuCaiDat = localStorage.getItem(SETTINGS_KEY) !== null;
 } catch {
   // Bỏ qua.
 }
@@ -286,8 +289,8 @@ function capNhatCaiDat(patch) {
 settingsPanel.append(
   taoNhomTuyChon('Cỡ chữ', FONT_SIZES, settings.fontSize, (v) => capNhatCaiDat({ fontSize: v }), (v) => `${v}px`),
   taoNhomTuyChon('Giãn dòng', LINE_HEIGHTS, settings.lineHeight, (v) => capNhatCaiDat({ lineHeight: v })),
-  taoNhomTuyChon('Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => (v === 'serif' ? 'Serif' : 'Sans')),
-  taoNhomTuyChon('Nền đọc', READER_THEMES, settings.theme, (v) => capNhatCaiDat({ theme: v }), (v) => ({ trang: 'Trắng', sepia: 'Sepia', den: 'Đen' })[v]),
+  taoNhomTuyChon('Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
+  taoNhomTuyChon('Nền đọc', READER_THEMES, settings.theme, (v) => capNhatCaiDat({ theme: v }), (v) => READER_THEME_LABELS[v]),
 );
 
 settingsBtn.addEventListener('click', () => {
@@ -311,8 +314,8 @@ if (story && chuongData) {
   };
   window.addEventListener('scroll', () => {
     clearTimeout(saveTimer);
-    saveTimer = setTimeout(luu, 500);
-    const ganCuoi = window.innerHeight + window.scrollY >= document.body.scrollHeight - 120;
+    saveTimer = setTimeout(luu, PROGRESS_SAVE_DELAY_MS);
+    const ganCuoi = window.innerHeight + window.scrollY >= document.body.scrollHeight - READ_END_THRESHOLD_PX;
     if (ganCuoi && !daDanhDau) {
       daDanhDau = true;
       markChapterRead(story.id, tapId, chuongId);
