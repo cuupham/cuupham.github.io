@@ -16,7 +16,8 @@
   --arcade-snake: #53b8a5;
   --arcade-head: #9be3ce;
   --arcade-food: #ffc17b;
-  --font: system-ui, sans-serif;
+  --font-display: "Be Vietnam Pro", system-ui, sans-serif;
+  --font: var(--font-display);
   --space-1: .5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
