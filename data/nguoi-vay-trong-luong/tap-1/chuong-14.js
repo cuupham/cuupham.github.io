@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha ngồi ôm túi cát, nghe tiếng người đánh xe cảm ơn. Cậu biết mình vừa giúp được một người. Cậu cũng biết nếu đã thử chuyển sang thùng nước, chính cậu sẽ thành người cần kéo khỏi khe ván. Câu cảnh báo trong mảnh giấy đã có nghĩa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Xe cát khựng trên nhịp cầu trong gió đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

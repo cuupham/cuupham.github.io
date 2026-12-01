@@ -12,3 +12,18 @@ export const CHUONG = {
     "Du ghi đến gần sáng. Lương tự ký, xin giữ một bản. Khi ông ra về, Kha đứng lên đưa đèn. Ngoài trời, mây thấp ép sát chân cầu. Lương nhìn hướng gió, nói tối mai sẽ có bão. Những quả neo thiếu ruột có thể không đợi đủ bảy ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa khăn cho người gác vừa tới trong mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

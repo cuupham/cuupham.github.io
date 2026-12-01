@@ -12,3 +12,18 @@ export const CHUONG = {
     "Vương Tế gửi người mang tiền trả khoản vật tư cũ cho bác Sen, kèm lời nhắn rút đơn thì coi như xong. Bác đặt tiền vào hộp, niêm lại nhờ Du chứng kiến. Kha đã định trả ra ngay. Bác bảo chứng cứ đôi khi tự tìm đến cửa; đừng vì giận mà đuổi nó đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha mang sổ đo tới một căn nhà ở Bãi Vành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cậu dùng hai màu than đánh dấu phần chắc và phần chưa biết. Miên nhìn bản đồ loang lổ, bảo cuối cùng nó trông giống hòn đảo thật: có chỗ đứng được, có chỗ phải dò chân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và bác Sen xem sơ đồ đường neo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

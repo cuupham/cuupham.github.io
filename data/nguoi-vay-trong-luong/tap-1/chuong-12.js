@@ -12,3 +12,18 @@ export const CHUONG = {
     "Câu ấy khiến Kha ngừng nghĩ đến việc bắt ai. Bác Sen lấy quả chuẩn nhà mình, cho bà mượn. Chứng minh cái sai chưa đủ. Trong lúc chờ kết luận, người sống trên đảo vẫn cần mua một cân gạo thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du kiểm tra hai quả chuẩn trên bàn cân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
