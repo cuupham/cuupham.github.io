@@ -1215,6 +1215,36 @@ export const STORY_INFO = {
         "soChuong": 175,
         "tieuDe": "Cờ về trước người nhận",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Phạm vi một dấu thu hồi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Người coi kho nhận lại bản gốc",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Chiếc ghế bên ngoài vùng phấn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Hàng thứ ba trên bảng tuyển",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Phần việc còn lại sau tiếng vỗ",
+        "arc": "arc-06"
       }
     ]
   }
