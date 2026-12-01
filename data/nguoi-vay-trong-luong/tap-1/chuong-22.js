@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Kha đem bữa sang trạm. Du ngồi bên ngoài cánh cửa từng thuộc quyền mình. Hai người ăn không nói. Đến lúc gấp bát, Du chỉ đường tới cửa thông gió sau phòng sổ. Dấu sáp trên khung còn một vệt chỉ đỏ, cùng màu dây buộc hàng kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du xem tờ giấy mới trong hộp hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

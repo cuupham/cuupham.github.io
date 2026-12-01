@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm đó, trong sổ tịch thu có một khoản chuyển lên Thượng khố trước ngày thay neo. Người nhận ký bằng biểu tượng ba vòng lồng nhau. Du chép nó vào thư gửi cấp trên. Kha nhìn dấu ấy, hiểu cái kho vừa khép cửa chỉ là tầng thấp nhất của một nơi còn rất xa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chờ ngoài phòng làm việc của kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

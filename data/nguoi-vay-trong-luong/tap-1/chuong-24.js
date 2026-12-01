@@ -12,3 +12,18 @@ export const CHUONG = {
     "Họ lên mặt đất lúc hoàng hôn. Kha không tìm thấy phương án thần kỳ dưới đá. Cậu tìm thấy đủ việc cần rất nhiều người làm, và chỉ còn hai ngày trước khi lệnh hoãn hết hiệu lực."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dẫn Kha xuống lối hẹp tới trụ neo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
