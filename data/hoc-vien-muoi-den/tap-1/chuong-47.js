@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Lệ viết cho mẹ về chiếc xe, không kể nó thành phát minh cứu cảng. Cô thích nghĩ bữa thay băng ngày mai sẽ ấm hơn một chút, và người đưa cá vẫn được trả công đúng giờ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ kiểm chỉ báo tại bàn nhận nhà bệnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

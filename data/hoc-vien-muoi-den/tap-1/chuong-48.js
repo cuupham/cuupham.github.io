@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tầm thêm trên nhãn: màu mặt không thay phép đo dung lượng. Chữ vừa đủ lớn, hình bình rỗng nằm cạnh nó. Lệ treo tờ ở bàn nhận, nơi một bàn tay khác có thể đọc trước khi mở niêm lần tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc bình được đặt riêng tại bàn nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

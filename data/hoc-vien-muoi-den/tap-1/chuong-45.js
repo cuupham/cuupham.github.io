@@ -12,3 +12,18 @@ export const CHUONG = {
     "Buổi tối, ba người vá dây quai túi. Ngạn làm tuột nút, Tầm gỡ cho xem lại. Ngoài những cuộc tranh luận lớn, cậu còn phải học cách giữ dụng cụ thường không rơi xuống bến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn thử cây bút thường của trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cô viết thêm thư riêng cho Đo, chỉ một đoạn về lần trao bút khi tay lạnh. Cô chưa hết bực, nhưng muốn bà biết nhóm đang dùng đúng điều đã được dạy ở phòng thực hành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm đọc thư cô Đo dưới đèn trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
