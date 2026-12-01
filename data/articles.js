@@ -2,6 +2,22 @@
 // The Playwright suite checks the static cards against this article content registry.
 export const ARTICLES = [
   {
+    "id": "san-truong-thieu-mot-nhip-tim",
+    "title": "Sân Trường Thiếu Một Nhịp Tim: siêu năng học đường và cái giá của ký ức",
+    "date": "2026-12-01",
+    "category": "Giới thiệu truyện",
+    "excerpt": "Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi, nhưng mỗi lần dùng cậu mất vĩnh viễn một ký ức.",
+    "slug": "bai-viet-san-truong-thieu-mot-nhip-tim",
+    "href": "/bai-viet/bai-viet.html?bai=san-truong-thieu-mot-nhip-tim",
+    "body": [
+      "<p><strong>Truyện.</strong> <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> là truyện Manga học đường về Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê. Mô-típ trường học kết hợp siêu năng lực đã quen thuộc trong manga và manhwa, còn việc mất ký ức làm cái giá của năng lực là một điểm nhấn quen thuộc của thể loại.</p>",
+      "<p><strong>Năng lực Lùi Nhịp.</strong> Hoài An thức tỉnh năng lực Lùi Nhịp khi cứu Trần Khánh Linh khỏi tấm kính rơi — nhưng mỗi lần dùng năng lực, cậu mất vĩnh viễn một ký ức.</p>",
+      "<p><strong>Những người biến mất.</strong> Hoài An lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường, để lại một chỗ ngồi không có chủ trong lớp. Trần Khánh Linh, lớp phó 10A3 với năng lực Lưu Âm, là người duy nhất trong gia đình còn nhớ anh trai đã mất tích; Đỗ Gia Bách, đội trưởng đội kỷ luật học sinh, mang năng lực Đóng Đinh; còn Nguyễn Diệu Vân, giáo viên vật lý, gắn với Khoảng Trống hình thành từ thí nghiệm cộng hưởng thất bại chín năm trước.</p>",
+      "<p><strong>Tiến độ.</strong> Truyện đang ra và hiện có 1 tập. Tập 1 có 5 chương, cập nhật ngày 30/11/2026, mở đầu bằng chương “Chiếc bàn mà cả lớp không nhìn thấy”.</p>",
+      "<p><strong>Đọc thêm.</strong> Bạn có thể ghé <a href=\"/truyen/\">kho truyện Tobirift</a>, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">giới thiệu các truyện đang ra</a> hoặc quay lại <a href=\"/bai-viet/\">danh sách bài viết</a>.</p>"
+    ]
+  },
+  {
     "id": "kiep-nay-ta-dung-lai-binh-minh",
     "title": "Kiếp Này Ta Dựng Lại Bình Minh: chuyển sinh và ký ức kiếp trước",
     "date": "2026-12-01",
