@@ -12,3 +12,18 @@ export const CHUONG = {
     "Sứ đọc dòng ấy, lần đầu không mỉm cười. Ông nhận lại giấy, đóng dấu đã nhận. Ngày thử được ấn định sau hai hôm. Lệ bước ra sân, thấy Tầm và Ngạn đang tập cách đọc số thay phiên để không ai phải đứng một mình trước hội đồng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ cầm bút trước tờ đơn thử đối chứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

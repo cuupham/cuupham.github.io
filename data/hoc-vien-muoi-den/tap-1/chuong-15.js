@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đo kiểm kết quả, viết giấy xin tiếp cận công trình. Bà không ký thay học trò ở phần người đo. Khi ra khỏi phòng, Ngạn lặng lẽ xé trang đặt tên phép phối hợp, giữ lại trang có cách chia việc. Lệ giả vờ không thấy để cậu được tự sửa điều ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô Đo hướng dẫn ba phép đo độc lập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

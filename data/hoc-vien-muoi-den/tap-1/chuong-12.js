@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, họ để một hộp trên giá, một hộp kê bằng bát sứ, cùng đo vào giờ chuông. Hộp trên sứ giữ đủ nhiệt. Sự chia sẻ ở Hải Đăng đi theo nơi người ta đặt chiếc giường, không đi theo điều đã đồng ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ và Tầm đối chiếu hai hộp trữ nhiệt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

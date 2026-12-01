@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ra ngoài, Lệ run không phải vì phép. Cô Đo đưa áo khoác dự phòng, nói không thể hứa mọi người sẽ xử đúng nhanh. Lệ khoác áo, tự hỏi việc học có phải cũng gồm những ngày không ai cho mình chạm vào bàn học."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đứng giữa Tầm và Ngạn trong phòng kỷ luật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

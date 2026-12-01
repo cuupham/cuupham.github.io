@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cả ba đến phòng thực hành, đặt bản chép trước mặt cô giáo. Đo nhìn sơ đồ rất lâu. Bà tháo găng tay, để những vết bỏng nằm trên bàn cùng giấy. “Ngày mai, tôi sẽ chỉ các em phần tôi đã ký sai.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba học sinh tới phòng lưu luận thức.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

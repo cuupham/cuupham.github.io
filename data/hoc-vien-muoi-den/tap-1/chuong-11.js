@@ -12,3 +12,18 @@ export const CHUONG = {
     "Trên đường lên lớp, cô đặt mẫu muối đen cạnh mẩu cặn lấy ở khe sàn. Hai thứ ánh xanh giống nhau. Cô Đo nhìn, yêu cầu ghi vị trí và cất mẫu riêng. Bà đã từng thấy màu ấy, nhưng chưa nói ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ, Tầm và Ngạn chuẩn bị bồn giặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
