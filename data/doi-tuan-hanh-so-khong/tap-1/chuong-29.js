@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, cả đội ăn phần cơm mua bằng tiền thật đầu tiên. Họ không nhắc bảng xếp hạng suốt bữa, đến lúc Rào chỉ tấm thư mới kẹp ở cửa mới nhớ có một giải khác đang đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội dừng sửa chốt xe trên tuyến hộ tống đầu tiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

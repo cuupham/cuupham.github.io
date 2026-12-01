@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực ngồi xuống sân, thở đến đau sườn. Khiết đưa tay, cậu ra dấu xin chạm rồi mới nắm. Đối thủ nói lần sau sẽ kéo vật giả nhanh hơn. Dực cười. Cả hai đã học được điều gì đó, và không ai cần hứa mình sẽ thắng mọi lần sau để giữ ý nghĩa của trận này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực giữ lối hẹp trong trận với Hổ Phách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

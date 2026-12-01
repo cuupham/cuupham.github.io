@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực đưa cờ lại sau khi bạn bình tĩnh. Cậu không nói từ nay Yên là đội trưởng mãi. Cậu nói hôm nay phần quyết định ấy làm tốt, ngày mai cùng xem ai phù hợp. Rào gật, buộc ba dây của họ chung trên cán, không có dây nào cao hơn hẳn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yên trình bày đường đi trong buổi họp đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
