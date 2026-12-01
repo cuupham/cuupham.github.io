@@ -294,7 +294,13 @@ export const STORY_INFO = {
         "soChuong": 30,
         "tieuDe": "Tấm giấy đi xa",
         "arc": "arc-01"
-      },
+      }
+    ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Đường thư trên gió",
+    "cacChuong": [
       {
         "id": "chuong-31",
         "soChuong": 31,
@@ -478,5 +484,3 @@ export const STORY_INFO = {
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
