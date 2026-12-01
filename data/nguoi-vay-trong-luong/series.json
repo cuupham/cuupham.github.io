@@ -3,7 +3,7 @@
   "tieuDe": "Người Vay Trọng Lượng",
   "genre": "Chuyển sinh",
   "summary": "Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi hòn đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.",
-  "target": 240,
+  "target": 300,
   "nhanVat": [
     {
       "id": "kha",
@@ -110,6 +110,22 @@
       "denChuong": 240,
       "suKien": "Đưa đảo hạ dần lên nền đá; phản công chủ Thượng khố; hệ cân mở; kết đời Kha ở thế giới mới.",
       "tienTrien": "Không thần hóa; chia tải hạ cánh, tàn tật tay trái vĩnh viễn."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Những người giữ nền",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Sau cuộc hạ đảo và đời Kha khép lại, Miên cùng các hội địa phương giải quyết tranh chấp đất định cư, bảo trì hệ cân mở và quyền của những người chưa thể rời bến treo.",
+      "tienTrien": "Di sản phép được kiểm bằng sổ công khai; không hồi sinh Kha, không xóa tổn thương hay nghĩa vụ bảo trì."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Đường đi của người ở lại",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Thế hệ học nghề mới nhận các trạm cân; Miên hoàn tất bàn giao đường cứu hộ, dân đảo tự quyết quy chế nền chung và giữ lối về cho cộng đồng sống trên cao.",
+      "tienTrien": "Truyền nghề và trách nhiệm hữu hạn; chấp thuận từng cộng đồng, không quyền năng thay thế lựa chọn con người."
     }
   ]
 }
