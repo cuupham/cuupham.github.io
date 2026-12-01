@@ -50,3 +50,10 @@ published: same3serials,ch31-60arc02; cumulative60each/180serialchapters; allsit
 append-parser: JSONDecoder.raw_decode first CHUONG object; tolerates trailing CHUONG.minhHoa metadata in oldmodules, neveroverwritesexistingchapter
 verify: node tools/story-batch/verify.mjs defaults60 (STORY_EXPECTED_CHAPTERS override); browser-verify.mjs NODE_MODULES EVIDENCE_DIR ownsserver, TOBIRIFT_QA_ROOT optionalstaticstagingroot; coversall60each×4variants +30/31/60 boundarya11y
 checkpoint: eachBIBLE.md checkpoint-ch60+next-ch61; originalch1-30+allartassetsunchanged; nochapter31+artmetadata, renderertextfallbacknormal/noemptyillustrationframes
+
+## Serial continuation (2026-12-01 batch-5; text phase)
+base: stories/2026-12-01-batch-4@0a959b6 | localbranch stories/2026-12-01-batch-5; mergeAFTERbatch4; keepbothtext+imagechangesifregistryconflicts
+published: same3serials,ch91-120arc04; cumulative120each/360serialchapters; allsite390chaptermodules;240target/8arcsunchanged
+registry-chain: stories.js STORIES.cacTap=['tap-1'] -> data/<id>/info.js tap1.cacChuong=120each; no duplicated lists in stories.js; TRANG_THAI.DANG_RA+capNhat2026-12-01 retained
+checkpoint: eachBIBLE.md batch5-readthrough+next-ch121; ch1-90byte-identicaltobase; noartgeneration/noassetsmodified; existingtextfallback
+verify: STORY_EXPECTED_CHAPTERS=120 STORY_NEW_FIRST=91 node tools/story-batch/verify.mjs; sameenvforbrowser-verify.mjs NODE_MODULES EVIDENCE_DIR; report docs/story-batch-5-2026-12-01/REPORT.md
