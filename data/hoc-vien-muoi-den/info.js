@@ -540,6 +540,66 @@ export const STORY_INFO = {
         "soChuong": 70,
         "tieuDe": "Buổi đứng ngoài rào",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Chìa khóa của bàn tập",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Hai vệt sáng đầu tiên",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Nhánh thứ hai chờ lâu hơn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Lượng còn lại dưới vạch đỏ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Cách một nơi nhận từ chối",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Những bình không cùng một suất",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Hai vòng trong tấm thẻ mới",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Trước lượt đối đáp",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Lượt thua dưới đồng hồ cát",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Bữa sáng sau bảng điểm",
+        "arc": "arc-03"
       }
     ]
   }
