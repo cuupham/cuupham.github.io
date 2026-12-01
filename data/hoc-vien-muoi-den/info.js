@@ -1276,6 +1276,36 @@ export const STORY_INFO = {
         "soChuong": 185,
         "tieuDe": "Một chỗ trên tàu được để trống",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Nhiệt còn lại khi mở niêm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Lối đi không tan hết",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Tên người ở dòng chuyển tiếp",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Lời chứng không thay con dấu",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Một bếp sáng ở đầu tuyến",
+        "arc": "arc-07"
       }
     ]
   }
