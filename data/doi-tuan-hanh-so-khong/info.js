@@ -1341,6 +1341,36 @@ export const STORY_INFO = {
         "soChuong": 195,
         "tieuDe": "Người nhận lại chiếc bảng",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Lượt thử có người đến muộn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Dấu được cấp trong một khung nhỏ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Mỗi cửa giữ một phần đường",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Cái bóng sau mái quan sát",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Đường còn sáng ở đầu kia",
+        "arc": "arc-07"
       }
     ]
   }
