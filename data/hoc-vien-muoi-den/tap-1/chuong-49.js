@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, Lệ đếm lại số viên nguồn đã dùng. Bức thư mang dấu lớn không rút thêm nhiệt khỏi hộp, chỉ lấy của cô khá nhiều giờ ngủ. Cô gấp nó, tắt đèn theo lịch, để ngày mai còn đủ tay giữ bút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn viết lại bản trả lời bên bàn số liệu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

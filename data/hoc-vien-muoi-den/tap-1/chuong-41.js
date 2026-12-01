@@ -12,3 +12,18 @@ export const CHUONG = {
     "Khi họ đi, bảng hướng dẫn có ít chữ hơn và nhiều điều kiện hơn. Lệ nhìn bản báo cáo đẹp còn nằm chờ ở phòng hợp đồng, rồi đem tấm mới xuống bến để thử với chiếc kệ vừa được dựng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ca sáng góp ý cho bảng nhãn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

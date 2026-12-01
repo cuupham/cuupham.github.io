@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm về, chân cô mỏi hơn tay. Tầm gỡ đôi găng cứng muối phơi riêng, Ngạn đánh dấu khoản nhiên liệu phải mua sáng sau. Bến ngoài cửa vẫn làm việc; bài thực địa không khép theo giờ chuông trường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm chỉnh nhãn trên chiếc kệ ca tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

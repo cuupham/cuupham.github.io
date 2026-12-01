@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Lệ tự gạch câu tất cả lô Thiều Hội trong bản nháp. Cô để vết gạch ở lịch sử sửa, rồi mang chiếc bình thứ bảy về giá đối chứng. Nó không đứng về phía ai, chỉ giữ nhiệt đúng lượng đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ kiểm lại chiếc bình trên giá đối chứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, Đằm tới lấy bản của mình, gấp theo chiều không đè lên dòng tên. Lệ cầm tờ còn lại, nhận ra chuyện công bố không chỉ là người ngoài có được thấy số; còn là ai được nhìn thấy mình trong cách số ấy ra đời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đằm gấp bản giấy vừa nhận ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
