@@ -37,8 +37,38 @@ if (!article) {
   date.textContent = article.date.split('-').reverse().join('/');
 
   const body = document.querySelector('.article-body');
-  // Paragraph HTML is authored in the article registry.
+  // Block HTML is authored in the article registry (ARTICLE-STANDARD.md:
+  // lede paragraph, image slots, h2 sections, lists, one callout max).
   body.innerHTML = article.body.join('\n');
+
+  // Auto table of contents from H2s (ARTICLE-STANDARD.md §2): shown when
+  // an article has 2+ sections; heading ids are slugified for anchors.
+  const headings = Array.from(body.querySelectorAll('h2'));
+  if (headings.length >= 2) {
+    const slugify = text => text.normalize('NFD').replace(/[̀-ͯ]/g, '')
+      .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+    const nav = document.createElement('nav');
+    nav.className = 'article-toc';
+    nav.setAttribute('aria-label', 'Mục lục bài viết');
+    const tocTitle = document.createElement('p');
+    tocTitle.className = 'article-toc-title';
+    tocTitle.textContent = 'Trong bài này';
+    nav.append(tocTitle);
+    const list = document.createElement('ul');
+    headings.forEach(heading => {
+      if (!heading.id) heading.id = slugify(heading.textContent);
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = `#${heading.id}`;
+      link.textContent = heading.textContent;
+      item.append(link);
+      list.append(item);
+    });
+    nav.append(list);
+    body.before(nav);
+  }
+
   if (body.firstElementChild?.textContent !== article.excerpt) {
     const excerpt = document.querySelector('#article-excerpt');
     excerpt.textContent = article.excerpt;
