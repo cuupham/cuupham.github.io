@@ -179,3 +179,18 @@ export const CHUONG = {
     "“Nếu quên tớ, hãy mở ngăn bàn.”",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hoài An và Khánh Linh trên hành lang trường Vọng Khê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
