@@ -786,6 +786,66 @@ export const STORY_INFO = {
         "soChuong": 110,
         "tieuDe": "Hóa đơn cho một mùa lạnh",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Những giường ở nơi khác",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Một buổi không gọi là lớp",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Mẻ than mang hai số",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Một bể không làm ấm cả thành",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Tên gọi mùa đông nhân tạo",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Bản nhận có một dòng giới hạn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Lá thư từ ruộng còn muối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Ngăn sách không có trang gốc",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Số tiền không phủ kín trang",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Để lại hai vòng sáng nhỏ",
+        "arc": "arc-04"
       }
     ]
   }
