@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "doc-moi-ngay-20-phut",
+    "title": "Đọc mỗi ngày 20 phút: bắt đầu từ đâu",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Gắn 20 phút đọc với một việc bạn làm mỗi ngày. Chọn cuốn bạn thích và quay lại vào hôm sau nếu lỡ một buổi.",
+    "slug": "bai-viet-doc-moi-ngay-20-phut",
+    "href": "/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut",
+    "body": [
+      "<p>Để đọc đều mỗi ngày, hãy dành 20 phút ngay sau một việc bạn vốn làm hằng ngày. Đặt sẵn cuốn bạn muốn đọc ở chỗ định ngồi để đến giờ có thể mở sách ngay. Nếu mới đọc lại sau một thời gian nghỉ, bắt đầu với 5–10 phút rồi tăng dần.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Cuốn sách giấy mở trên bàn cạnh ghế, một thẻ đánh dấu trang và đồng hồ hẹn giờ hiển thị 20:00 dưới đèn bàn\"><figcaption>Một góc đọc với sách đặt sẵn trong tầm tay.</figcaption></figure>",
+      "<h2>Gắn giờ đọc với nếp sẵn có</h2>",
+      "<p>Chọn một việc có điểm kết thúc rõ ràng, chẳng hạn ăn tối hoặc đánh răng. Viết kế hoạch thành một câu cụ thể. Ví dụ, nếu đã dọn bàn sau bữa tối, mình sẽ ngồi ở ghế cạnh đèn và mở cuốn sách để sẵn ở đó.</p>",
+      "<h2>Chọn cuốn bạn muốn mở</h2>",
+      "<p>Chọn theo điều bạn đang tò mò, kể cả khi cuốn đó mỏng hơn cuốn bạn từng định đọc. Một cuốn dưới 200 trang là điểm bắt đầu vừa sức. Nếu đã thử khoảng 50 trang mà vẫn chẳng muốn đọc tiếp, cứ đổi cuốn.</p>",
+      "<p>Khi sắp đọc hết, chọn sẵn cuốn kế tiếp để giữ nhịp đọc. Nếu thường phải chờ xe, bỏ sách vào túi để có thể đọc vài trang trong lúc đợi.</p>",
+      "<h2>Đọc theo đồng hồ</h2>",
+      "<p>Dùng số phút làm mục tiêu cho mỗi buổi. Đến giờ đã chọn, làm theo ba bước sau để dễ tập trung và biết lần tới mở sách ở đâu.</p>",
+      "<ol><li>Bật chế độ Không làm phiền trên điện thoại trước khi mở sách.</li><li>Hẹn giờ 20 phút và dừng khi chuông reo, kể cả khi đang đọc dở chương.</li><li>Đánh dấu trang đang đọc để lần sau mở đúng chỗ.</li></ol>",
+      "<h2>Ghi lại số phút đã đọc</h2>",
+      "<p>Ghi số phút đã đọc vào một bảng theo từng ngày trong tuần. Cuối tuần, nhìn lại xem khung giờ đã chọn có hợp với lịch của bạn không. Nếu muốn nhớ điều vừa đọc, ghi thêm một dòng về chi tiết còn đọng lại.</p>",
+      "<p>Nếu lỡ một buổi, cứ mở sách vào khung giờ quen thuộc hôm sau. Khi ngày quá bận, phiên đọc 5–10 phút vẫn giúp bạn quay lại với cuốn đang đọc.</p>",
+      "<h2>Bắt đầu buổi đọc hôm nay</h2>",
+      "<p>Chọn giờ đọc hôm nay và để sẵn cuốn bạn muốn mở. Nếu muốn đọc trên màn hình, hãy chọn một bộ trong <a href=\"/truyen/\">kho truyện Tobirift</a> hoặc xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn chỉnh trang đọc</a> để chỉnh cỡ chữ cho vừa mắt.</p>"
+    ]
+  },
+  {
     "id": "choi-ran-san-moi",
     "title": "Chơi Rắn săn mồi giỏi hơn: mẹo cơ bản cho người mới",
     "date": "2026-12-02",
