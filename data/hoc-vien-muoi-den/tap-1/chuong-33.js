@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệ rửa bút trong chậu riêng, ngón tay đau nhẹ dưới băng. Cô dừng đúng lịch, để Tầm ghi dòng cuối. Đã phân biệt được hai bình không có nghĩa cô được phép biến bàn tay mình thành nguồn thứ ba."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai chiếc bình trên bàn đo ở bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

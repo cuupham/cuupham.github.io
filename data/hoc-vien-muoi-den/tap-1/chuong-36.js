@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tầm tới sau với nhãn gỗ đã chịu trọn đêm sương. Một mũi khoan làm thủng mất chữ ở tấm đầu; cậu bảo phải dời lỗ. Cả ba có một lỗi nhỏ để cùng sửa trước khi trở lại chuyện khó hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ mang bánh ra cầu bến cho Ngạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

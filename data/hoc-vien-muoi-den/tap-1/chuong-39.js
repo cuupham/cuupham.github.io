@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, lò ngừng đúng giờ. Hảo mang nước ra cho nhóm, bảo tay Lệ trông lạnh. Cô cất bút ngay, xin Tầm đọc lại trang cuối. Mẻ nhỏ đã xong; bàn tay không được đem ra làm mẻ bù."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Giá cơ được chuẩn bị cho mẻ thử nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

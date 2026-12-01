@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tới đêm, bốn tấm gỗ treo trên giá thử. Chưa đủ cho cả bến, đủ để sáng mai họ biết nhãn còn đọc được hay không. Lệ đi ngủ trước, không đợi kết quả bằng một đêm thức nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm thử nhãn gỗ trong sương biển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
