@@ -320,9 +320,6 @@
 .story-actions .button, .resume-banner .button { display: inline-flex; align-items: center; }
 .story-hero .back-link { padding-inline: 0; }
 @media (max-width: 47.99rem) {
-  .site-header { flex-wrap: wrap; gap: 0; padding-top: var(--space-1); }
-  .site-header .site-nav { width: 100%; justify-content: space-between; padding-inline: 0; }
-  .site-header .site-nav a { padding-inline: var(--space-1); }
   .filters > label { width: 100%; }
   .story-cover--lon { justify-self: center; }
   .chapter-list a { align-items: start; }

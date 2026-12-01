@@ -1,5 +1,7 @@
 /* Khung chung dùng token base.css; nền đọc được chọn sớm trên html. */
 
+[data-reader] .site-header { position: relative; }
+
 .reader { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 
 /* Nền đầu tiên được chọn trong head, trước khi module/dữ liệu tải xong. */
@@ -37,7 +39,6 @@ html, body { background: var(--reader-bg) !important; }
   width: 0;
   background: var(--reader-progress, var(--accent));
 }
-.reader-bar .wordmark { flex-shrink: 0; font-size: 1.125rem; }
 .reader-bar-title {
   flex: 1 1 auto;
   min-width: 0;
@@ -233,14 +234,8 @@ html, body { background: var(--reader-bg) !important; }
 /* Link về mục lục trong trang trống */
 .reader-back { display: inline-block; margin-bottom: var(--space-3); font-weight: 600; text-underline-offset: .25em; }
 
-@media (max-width: 48rem) {
-  .reader-articles { display: none; }
-}
-
 .toc-head { margin-bottom: var(--space-2); }
 .reader-back { color: var(--reader-ink); }
 @media (max-width: 30rem) {
-  .reader-bar-title { display: none; }
-  .reader-bar .wordmark { margin-right: auto; }
   .chapter-nav .button { padding-inline: var(--space-1); font-size: var(--font-sm); }
 }

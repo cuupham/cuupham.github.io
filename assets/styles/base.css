@@ -318,7 +318,7 @@ h1 span { color: var(--accent); }
   .site-header { min-height: 3.75rem; }
 }
 
-/* Card nền dùng chung; .activity, .game-card và .story-card sẽ chuyển sang dùng ở bước merge sau. */
+/* Shared card styles. */
 .card {
   display: grid;
   overflow: hidden;
