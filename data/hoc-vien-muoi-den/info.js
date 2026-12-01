@@ -868,7 +868,13 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Để lại hai vòng sáng nhỏ",
         "arc": "arc-04"
-      },
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Thư viện đáy triều",
+    "cacChuong": [
       {
         "id": "chuong-121",
         "soChuong": 121,
