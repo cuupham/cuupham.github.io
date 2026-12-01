@@ -299,6 +299,66 @@ export const STORY_INFO = {
         "soChuong": 30,
         "tieuDe": "Những đường ở ngoài bản đồ",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Người đi cùng chưa biết dấu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Chặng nửa ngày dài nhất",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Đá không truyền qua khe",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Cái chuông làm bầy quay đầu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Hai đội, một lối rút",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Cờ trắng cạnh bãi ăn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Ba cú vào cọc thấp",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Thùng cứu hiệu ở Lưng Đèo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Đường rẽ có lưng giáp",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Tin từ chiếc chân đang nghỉ",
+        "arc": "arc-02"
       }
     ]
   }
