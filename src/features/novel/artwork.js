@@ -16,7 +16,7 @@ export function taoMinhHoa(art, { visible = false, lcp = false, sizes = '(max-wi
   img.decoding = 'async';
   if (lcp) img.fetchPriority = 'high';
   if (art.variants?.length) {
-    img.srcset = [...art.variants, {path: art.path, width: art.width}].map(v => `${v.path} ${v.width}w`).join(', ');
+    img.srcset = [...art.variants, {path: art.path, width: art.width}].map(v => `/${v.path} ${v.width}w`).join(', ');
     img.sizes = sizes;
   }
   img.addEventListener('error', () => {
@@ -26,6 +26,6 @@ export function taoMinhHoa(art, { visible = false, lcp = false, sizes = '(max-wi
     fallback.setAttribute('aria-label', art.alt);
   });
   frame.append(fallback, img);
-  img.src = art.path;
+  img.src = `/${art.path}`;
   return frame;
 }

@@ -27,7 +27,7 @@ export function taoBiaTruyen(truyen, { chiTiet = false } = {}) {
       // Full cover remains the fallback and the crawler/OG source.
       const variants = truyen.biaMeta.variants.filter(v => v.width <= (chiTiet ? 512 : 256));
       if (chiTiet && !variants.some(v => v.width === 512)) variants.push({path: truyen.bia, width: image.width});
-      image.srcset = variants.map(v => `${v.path} ${v.width}w`).join(', ');
+      image.srcset = variants.map(v => `/${v.path} ${v.width}w`).join(', ');
       image.sizes = chiTiet ? '288px' : '(max-width: 767px) 112px, 160px';
     }
     image.addEventListener('error', () => {
@@ -36,7 +36,7 @@ export function taoBiaTruyen(truyen, { chiTiet = false } = {}) {
       fallback.setAttribute('role', 'img');
       fallback.setAttribute('aria-label', image.alt);
     });
-    image.src = truyen.bia;
+    image.src = `/${truyen.bia}`;
     cover.append(image);
   }
 

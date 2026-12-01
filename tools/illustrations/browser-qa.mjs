@@ -21,7 +21,7 @@ try{
   const context=await browser.newContext({viewport:{width,height:900},deviceScaleFactor:Number(process.env.ART_DPR || 1),colorScheme:width===390?'dark':'light'});const page=await context.newPage();
   page.on('pageerror',e=>evidence.errors.push(e.message));page.on('response',r=>{if(r.status()>=400)evidence.badResponses.push({url:r.url(),status:r.status()});});
   for(const story of ids){
-   await page.goto(base+urlTruyen(story.id));await page.waitForSelector('.chapter-list li:nth-child(30)');await page.evaluate(()=>document.fonts.ready);
+   await page.goto(new URL(urlTruyen(story.id),base).href);await page.waitForSelector('.chapter-list li:nth-child(30)');await page.evaluate(()=>document.fonts.ready);
    assert.equal(await page.title(),story.tieuDe+' — Tobirift');
    const meta=await page.content();assert(meta.includes('rel="canonical"'));assert(meta.includes(story.bia));
    if(story.anhDauTrang){await page.waitForFunction(()=>document.querySelector('.novel-artwork img')?.naturalWidth>0);evidence.headers++;}
@@ -33,14 +33,14 @@ try{
    for(const tap of layCacTap(info))for(const meta of tap.cacChuong){
     const {CHUONG:c}=await import(`../../data/${story.id}/${tap.id}/${meta.id}.js`);
     if(!c.minhHoa || process.env.ART_QA_PAGE_ONLY) continue;
-    await page.goto(base+urlDocChuong(story.id,tap.id,c.id));await page.waitForSelector('#chapter-body p');
+    await page.goto(new URL(urlDocChuong(story.id,tap.id,c.id),base).href);await page.waitForSelector('#chapter-body p');
     assert.deepEqual(await page.locator('#chapter-body > p').allTextContents(),c.noiDung);evidence.pages++;
     if(c.minhHoa){const frame=page.locator('#chapter-body .novel-artwork');assert.equal(await frame.count(),1);await frame.scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('#chapter-body .novel-artwork img')?.naturalWidth>0);const im=frame.locator('img');assert.equal(await im.getAttribute('alt'),c.minhHoa.alt);assert(await im.getAttribute('srcset'));assert.equal(await im.getAttribute('width'),String(c.minhHoa.width));evidence.illustrations++;}
     assert(await page.locator('#ve-muc-luc').getAttribute('href')===urlTruyen(story.id));
     const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1);assert(!overflow,'mobile overflow');
    }
   }
-  await page.goto(base+'stories.html');await page.waitForSelector('.story-card:nth-child(9)');let bytes=0;
+  await page.goto(base+'truyen/');await page.waitForSelector('.story-card:nth-child(9)');let bytes=0;
   for(const im of await page.locator('.story-cover img').all()){await im.scrollIntoViewIfNeeded();await im.evaluate(i=>i.decode());const src=await im.evaluate(i=>i.currentSrc);bytes+=(await stat(path.join(root,new URL(src).pathname))).size;}
   assert(bytes<=300000,'nine small covers budget');evidence.budgets.push({listingWidth:width,bytes});
   await context.close();
@@ -51,7 +51,7 @@ try{
   await context.addInitScript(()=>localStorage.setItem('tobirift:progress:nguoi-vay-trong-luong',JSON.stringify({tap:'tap-1',chuong:'chuong-1',scrollY:300})));
   const page=await context.newPage();let release;const gate=new Promise(r=>release=r);
   await page.route('**/assets/images/illustrations/**',async route=>{await gate;mode==='failure'?await route.abort():await route.continue();});
-  await page.goto(base+urlDocChuong('nguoi-vay-trong-luong','tap-1','chuong-1'),{waitUntil:'domcontentloaded'});await page.waitForSelector('.novel-artwork');await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
+  await page.goto(new URL(urlDocChuong('nguoi-vay-trong-luong','tap-1','chuong-1'),base).href,{waitUntil:'domcontentloaded'});await page.waitForSelector('.novel-artwork');await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
   const before=await page.locator('.novel-artwork').boundingBox();const y0=await page.evaluate(()=>scrollY);release();
   if(mode==='failure')await page.waitForSelector('.novel-artwork-fallback:not([hidden])');else await page.waitForFunction(()=>document.querySelector('.novel-artwork img').naturalWidth>0);
   const after=await page.locator('.novel-artwork').boundingBox();const y1=await page.evaluate(()=>scrollY);
@@ -67,7 +67,7 @@ try{
    await context.addInitScript(({theme})=>localStorage.setItem('tobirift:settings',JSON.stringify({theme,fontSize:22,lineHeight:1.9,fontFamily:'serif'})),{theme});
    const page=await context.newPage();
    await page.route('**/assets/images/illustrations/**',async route=>{await new Promise(r=>setTimeout(r,200));await route.continue();});
-   await page.goto(base+urlDocChuong(story.id,'tap-1','chuong-15'));await page.evaluate(()=>document.fonts.ready);
+   await page.goto(new URL(urlDocChuong(story.id,'tap-1','chuong-15'),base).href);await page.evaluate(()=>document.fonts.ready);
    await page.waitForSelector('.novel-artwork');
    assert.equal(await page.locator('#reader').getAttribute('data-reader-theme'),theme);
    assert.equal(await page.locator('#reader').evaluate(e=>getComputedStyle(e).getPropertyValue('--reader-font-size').trim()),'22px');
@@ -81,7 +81,7 @@ try{
    await page.locator('#toc-open').click();assert.equal(await page.locator('#toc-list .toc-chapters a').count(),30);await page.locator('#toc-close').click();
    const nav=page.locator('#chapter-nav-bottom a');const hrefs=await nav.evaluateAll(as=>as.map(a=>a.getAttribute('href')));
    assert(hrefs.some(h=>h.includes('chuong-14'))&&hrefs.some(h=>h.includes('chuong-16')));
-   await page.goto(base+urlTruyen(story.id));await page.waitForSelector('#resume-tiep');assert((await page.locator('#resume-tiep').getAttribute('href')).includes('chuong-15'));
+   await page.goto(new URL(urlTruyen(story.id),base).href);await page.waitForSelector('#resume-tiep');assert((await page.locator('#resume-tiep').getAttribute('href')).includes('chuong-15'));
    const chapterRequests=[];page.on('request',r=>{if(r.url().includes('/illustrations/'))chapterRequests.push(r.url());});await page.reload();assert.equal(chapterRequests.length,0,'story index must not request chapter images');
    await context.close();
   }
@@ -89,7 +89,7 @@ try{
   for(const story of ids){
    const context=await browser.newContext({viewport:{width:390,height:900}});const page=await context.newPage();let release;const gate=new Promise(r=>release=r);
    await page.route(/\/assets\/images\/(covers|headers)\//,async route=>{await gate;await route.abort();});
-   await page.goto(base+urlTruyen(story.id),{waitUntil:'domcontentloaded'});await page.waitForSelector('.novel-artwork');await page.evaluate(()=>document.fonts.ready);
+   await page.goto(new URL(urlTruyen(story.id),base).href,{waitUntil:'domcontentloaded'});await page.waitForSelector('.novel-artwork');await page.evaluate(()=>document.fonts.ready);
    const before=await page.locator('.novel-artwork').boundingBox();release();await page.waitForSelector('.novel-artwork-fallback:not([hidden])');await page.waitForSelector('.story-cover [role="img"]');
    const after=await page.locator('.novel-artwork').boundingBox();assert(Math.abs(before.height-after.height)<1);assert(await page.locator('.story-cover').evaluate(e=>e.getBoundingClientRect().height)>0);
    evidence.failedStoryArtwork.push({story:story.id,headerBefore:before.height,headerAfter:after.height,coverFallback:true});await context.close();

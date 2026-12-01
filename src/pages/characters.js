@@ -1,13 +1,13 @@
 import { STORIES } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { loadStoryInfo, urlTruyen } from '../features/novel/story-data.js';
+import { loadStoryInfo, urlTruyen, urlNhanVat, storySearchParams } from '../features/novel/story-data.js';
 import { parseRelation } from '../features/novel/relations.js';
 
 initThemeToggle();
 initReveal();
 
-const params = new URLSearchParams(location.search);
+const params = storySearchParams('/characters.html');
 const storyId = params.get('story') || '';
 
 const storyTitleEl = document.querySelector('#characters-story-title');
@@ -33,7 +33,7 @@ if (!story) {
   for (const item of STORIES) {
     const li = document.createElement('li');
     const link = document.createElement('a');
-    link.href = `characters.html?story=${item.id}`;
+    link.href = urlNhanVat(item.id);
     const title = document.createElement('span');
     title.className = 'chapter-title';
     title.textContent = item.tieuDe;
