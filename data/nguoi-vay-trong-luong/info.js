@@ -466,7 +466,7 @@ export const STORY_INFO = {
       {
         "id": "chuong-59",
         "soChuong": 59,
-        "tieuDe": "Bảy mươi ngày phía sau",
+        "tieuDe": "Sáu mươi sáu ngày ở nhà",
         "arc": "arc-02"
       },
       {

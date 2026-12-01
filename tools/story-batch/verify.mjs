@@ -6,6 +6,7 @@ import path from 'node:path';
 import { STORIES, TRANG_THAI } from '../../data/stories.js';
 import { layCacTap, urlTruyen, urlNhanVat, urlDocChuong } from '../../src/features/novel/story-data.js';
 const root = fileURLToPath(new URL('../../', import.meta.url));
+const expectedChapters = Number(process.env.STORY_EXPECTED_CHAPTERS || 60);
 const newIds = ['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const seen = new Set(), paragraphs = new Set(), rows = [], links = [];
 assert.equal(STORIES.length, 9);
@@ -18,6 +19,7 @@ for (const story of STORIES) {
   const episodes = layCacTap(info);
   assert.deepEqual(episodes.map(t=>t.id), story.cacTap);
   links.push(urlTruyen(story.id), urlNhanVat(story.id));
+  let addedWords = 0, addedCount = 0;
   let words = 0, count = 0, smallest = Infinity, largest = 0;
   for (const episode of episodes) {
     for (const [index, meta] of episode.cacChuong.entries()) {
@@ -27,9 +29,9 @@ for (const story of STORIES) {
       assert(c.noiDung.length > 0 && c.noiDung.every(p=>typeof p==='string' && p.trim()));
       links.push(urlDocChuong(story.id, episode.id, meta.id));
       const wc = c.noiDung.join(' ').trim().split(/\s+/u).length;
-      words += wc; count++; smallest=Math.min(smallest,wc);largest=Math.max(largest,wc);
+      words += wc; count++; if(c.soChuong>=31){addedWords+=wc;addedCount++;} smallest=Math.min(smallest,wc);largest=Math.max(largest,wc);
       if(newIds.includes(story.id)) {
-        assert(c.noiDung.length >= 5); assert.equal(c.arc, meta.arc); assert.equal(c.arc,'arc-01');
+        assert(c.noiDung.length >= 5); assert.equal(c.arc, meta.arc); assert.equal(c.arc,`arc-${String(Math.floor((c.soChuong-1)/30)+1).padStart(2,'0')}`);
         for(const p of c.noiDung){assert(!paragraphs.has(p),'duplicate paragraph');paragraphs.add(p);}
         assert(!/(?:TODO|TBD|PLACEHOLDER|Codex|ChatGPT|AI-generated)/i.test(c.noiDung.join(' ')));
       }
@@ -38,14 +40,14 @@ for (const story of STORIES) {
     assert.equal(disk.length, episode.cacChuong.length);
   }
   if(newIds.includes(story.id)) {
-    assert.equal(count,30);assert.equal(info.mucTieuChuong,240);
+    assert.equal(count,expectedChapters);assert.equal(info.mucTieuChuong,240);
     assert.equal(info.cacArc.length,8);
     for(const [i,a] of info.cacArc.entries()) {
       assert.equal(a.tuChuong,i*30+1);assert.equal(a.denChuong,(i+1)*30);
       assert(a.suKien && a.tienTrien);
     }
     await access(path.join(root,'data',story.id,'BIBLE.md'));
-    rows.push({id:story.id,title:story.tieuDe,chapters:count,words,chapterMin:smallest,chapterMax:largest,cover:story.bia,target:240});
+    rows.push({id:story.id,title:story.tieuDe,chapters:count,words,addedChapters:addedCount,addedWords,chapterMin:smallest,chapterMax:largest,cover:story.bia,target:240});
   }
 }
 let staticRefs = 0;

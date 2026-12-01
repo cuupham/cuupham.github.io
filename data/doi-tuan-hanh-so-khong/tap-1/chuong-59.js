@@ -8,7 +8,7 @@ export const CHUONG = {
     "Rào gửi bản sơ đồ điểm nhìn tới trạm quê để người giữ sân có thể dùng. Yên viết cho em trai, kể đã hỏi người đánh xe trước khi kéo và đã xin buông lúc bị ôm bất ngờ. Cậu giấu phần thư riêng dưới tay, không phải điều gì đồng đội cũng cần thấy.",
     "Tiền công hộ tống được trả sau đối chiếu chặng, có phần hụt vì những ngày cổng đóng không nhận nhiệm vụ. Họ không chia theo cú nào nổi bật. Khoản quỹ giày, băng và gậy được giữ, phần riêng gửi hoặc để ăn do mỗi người chọn.",
     "Dực nhận tin dì Thoan bán hết bánh ở hội trấn, gửi lời hỏi Bãi có chịu nghỉ chân không. Ông cười, đưa lịch y tế để Dực chép đúng. Vết viêm chưa trở lại mức cũ, vẫn phải kiểm, không có câu đã khỏi hoàn toàn cho bức thư nhẹ hơn.",
-    "Chiều, Ngạn là một cái tên trên tờ tin giải luận thức cạnh quầy bưu, Dực không biết người ấy là ai và đi qua. Thành có nhiều người với việc riêng; câu chuyện của đội không cần kéo mọi người họ nghe tới vào chung một đường.",
+    "Chiều, một đội từ miền xa tranh luận đường tới sân tập cạnh quầy bưu. Dực chỉ lối trên sơ đồ trạm rồi đi tiếp, không hỏi họ đã thắng bao nhiêu trận. Thành có nhiều đội với việc riêng; có người hôm nay chỉ cần tìm được chỗ gửi thư về nhà.",
     "Cậu gửi thư, về phòng thử ba bước theo chỉ định rồi nghỉ. Ngoài sân trọ, Hổ Phách cũng đang phơi băng tay. Không có cú đánh đẹp nào trong ngày ấy, chỉ những người còn đủ tay để tự buộc thư và đủ thời gian chờ nó tới nhà."
   ]
 };

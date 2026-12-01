@@ -1,16 +1,22 @@
 // Agent-only browser QA. Args: external node_modules directory, evidence directory.
 // Requires playwright + @axe-core/playwright installed outside the static site.
 import assert from 'node:assert/strict';
-import {mkdir,writeFile} from 'node:fs/promises';
+import {mkdir,writeFile,readFile} from 'node:fs/promises';
+import {createServer} from 'node:http';
 import path from 'node:path';
-import {pathToFileURL} from 'node:url';
+import {pathToFileURL,fileURLToPath} from 'node:url';
 import {STORIES} from '../../data/stories.js';
 import {urlTruyen} from '../../src/features/novel/story-data.js';
 const [modules,out] = process.argv.slice(2);
 assert(modules&&out,'node browser-verify.mjs NODE_MODULES EVIDENCE_DIR');
 const {chromium}=await import(pathToFileURL(path.join(modules,'playwright/index.mjs')));
 const {default:AxeBuilder}=await import(pathToFileURL(path.join(modules,'@axe-core/playwright/dist/index.mjs')));
-const base=process.env.TOBIRIFT_QA_URL||'http://127.0.0.1:8765/';
+const root=process.env.TOBIRIFT_QA_ROOT||fileURLToPath(new URL('../../',import.meta.url));
+const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf'};
+const server=createServer(async(req,res)=>{try{let name=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(name.endsWith('/'))name+='index.html';const p=path.resolve(root,'.'+name);assert(p.startsWith(root+path.sep));res.setHeader('Content-Type',mime[path.extname(p)]||'application/octet-stream');res.end(await readFile(p));}catch{res.writeHead(404);res.end('Not found');}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const base=`http://127.0.0.1:${server.address().port}/`;
+const expected=Number(process.env.STORY_EXPECTED_CHAPTERS||60);
 const ids=['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 await mkdir(out,{recursive:true});
@@ -21,16 +27,16 @@ async function ready(page){await page.evaluate(()=>document.fonts.ready);await p
 try {
  await Promise.all(['light','dark'].flatMap(theme=>[390,1440].map(async width=>{
   const context=await browser.newContext({viewport:{width,height:900},colorScheme:theme,reducedMotion:'reduce'});
-  await context.addInitScript(t=>localStorage.setItem('tobirift-theme',t),theme);
+  await context.addInitScript(t=>{localStorage.setItem('tobirift-theme',t);localStorage.setItem('tobirift:settings',JSON.stringify({theme:t==='dark'?'den':'trang',fontSize:18,lineHeight:1.8,fontFamily:'sans'}));},theme);
   const page=await context.newPage();
   page.on('pageerror',e=>result.pageErrors.push({theme,width,url:page.url(),error:e.message}));
   page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)result.badResponses.push({url:r.url(),status:r.status()});});
   const variants={theme,width,chapters:0,axePages:0,violations:[],screenshots:[],overflow:[]};
-  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',`story.html?id=${id}`],[id+'-read',`read.html?story=${id}&tap=tap-1&chuong=chuong-1`]])];
+  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-1&chuong=chuong-31`]])];
   for(const [label,url] of shots){
    await page.goto(base+url,{waitUntil:'networkidle'});
    if(label==='stories')await page.waitForSelector('.story-card:nth-child(9)');
-   else if(label.endsWith('-story'))await page.waitForSelector('.chapter-list li:nth-child(30)');
+   else if(label.endsWith('-story'))await page.waitForSelector(`.chapter-list li:nth-child(${expected})`);
    else await page.waitForSelector('#chapter-body p');
    await ready(page);await collect(page);
    assert.equal(await page.locator('footer nav a[aria-current="page"]').textContent(),'Truyện');
@@ -52,7 +58,7 @@ try {
    const {STORY_INFO:info}=await import(new URL(`../../data/${id}/info.js`,import.meta.url));
    await page.goto(`${base}characters.html?story=${id}`,{waitUntil:'networkidle'});await collect(page);
    assert((await page.textContent('body')).includes(info.nhanVat[0].ten));
-   for(let n=1;n<=30;n++){
+   for(let n=1;n<=expected;n++){
     await page.goto(`${base}read.html?story=${id}&tap=tap-1&chuong=chuong-${n}`,{waitUntil:'load'});
     await page.waitForFunction(()=>document.querySelector('#chapter-body p'));
     const {CHUONG:c}=await import(new URL(`../../data/${id}/tap-1/chuong-${n}.js`,import.meta.url));
@@ -60,14 +66,23 @@ try {
     assert.deepEqual(await page.locator('#chapter-body p').allTextContents(),c.noiDung);
     const bottom=await page.locator('#chapter-nav-bottom a').evaluateAll(as=>as.map(a=>a.href));
     if(n>1)assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n-1}`));
-    if(n<30)assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n+1}`));
-    assert(!bottom.some(u=>new URL(u).searchParams.get('chuong')==='chuong-31'));
+    if(n<expected)assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n+1}`));
+    assert(!bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${expected+1}`));
+    if(n===30||n===31||n===expected){
+     assert.equal(await page.locator('footer nav a[aria-current="page"]').textContent(),'Truyện');
+     assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1)));
+     const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();
+     variants.axePages++;variants.violations.push(...a.violations.map(v=>({url:page.url(),id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})));
+     const filename=`${id}-ch${n}-${width}-${theme}.png`;
+     await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+     await page.screenshot({path:path.join(out,filename)});variants.screenshots.push(filename);
+    }
     await collect(page);variants.chapters++;
    }
   }
   // TOC at end of serial and return to index.
   await page.locator('#toc-open').click();await page.waitForSelector('#toc-sheet:not([hidden])');
-  assert.equal(await page.locator('#toc-list a').count(),30);
+  assert.equal(await page.locator('#toc-list .toc-chapters a').count(),expected);
   await page.locator('#toc-close').click();
   const toc=await page.locator('#ve-muc-luc').getAttribute('href');assert.equal(toc,urlTruyen(ids.at(-1)));
   result.variants.push(variants);console.log(`variant ${width}/${theme}: ${variants.chapters} chapters, ${variants.violations.length} axe issues, ${variants.overflow.length} overflow`);
@@ -82,4 +97,4 @@ try {
  result.status=result.variants.every(v=>v.violations.length===0)?'OK':'AXE_REVIEW_REQUIRED';
  await writeFile(path.join(out,'browser-verification.json'),JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify({status:result.status,variants:result.variants.length,chapters:result.variants.reduce((s,v)=>s+v.chapters,0),axePages:result.variants.reduce((s,v)=>s+v.axePages,0),links:result.linksChecked,errors:result.pageErrors.length,badResponses:result.badResponses.length}));
-}finally{await browser.close();}
+}finally{await browser.close();await new Promise(r=>server.close(r));}
