@@ -18,18 +18,30 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
   <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     try {
-      var tobiriftTheme = localStorage.getItem('tobirift-theme');
-      if (tobiriftTheme) {
-        document.documentElement.dataset.theme = tobiriftTheme;
-      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.documentElement.dataset.theme = 'dark';
-      }
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
     } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/articles.css">
   <script type="module" src="src/pages/articles.js"></script>
@@ -50,6 +62,34 @@
     <h1>Bài viết<span>.</span></h1>
     <p class="articles-intro">Các bài viết của Tobirift: hướng dẫn dùng web và những ghi chép khác sẽ dần xuất hiện thêm.</p>
     <ul class="article-list">
+      <li><a class="card article-card" href="bai-viet-tobirift-duoc-lam-nhu-the-nao.html">
+        <span class="article-card-body">
+          <span class="article-card-title">Tobirift được làm như thế nào?</span>
+          <span class="article-card-meta"><time datetime="2026-12-01">01/12/2026</time> · Ghi chép</span>
+          <span class="article-card-excerpt">Tobirift là một web tĩnh: truyện lấy từ một danh sách chung, trang đọc tự nhớ cài đặt và tiến độ, giao diện tối/sáng dùng chung toàn web, còn bài viết là những trang riêng theo cùng một mẫu.</span>
+        </span>
+      </a></li>
+      <li><a class="card article-card" href="bai-viet-choi-game-tren-tobirift.html">
+        <span class="article-card-body">
+          <span class="article-card-title">Chơi game ngay trên Tobirift</span>
+          <span class="article-card-meta"><time datetime="2026-12-01">01/12/2026</time> · Bài hướng dẫn dùng web</span>
+          <span class="article-card-excerpt">Tobirift có 4 game chơi ngay trên trình duyệt, không cần cài đặt: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Bài viết này nói rõ cách chơi từng game.</span>
+        </span>
+      </a></li>
+      <li><a class="card article-card" href="bai-viet-9-truyen-tren-tobirift.html">
+        <span class="article-card-body">
+          <span class="article-card-title">9 truyện đang ra trên Tobirift</span>
+          <span class="article-card-meta"><time datetime="2026-12-01">01/12/2026</time> · Giới thiệu truyện</span>
+          <span class="article-card-excerpt">Kho truyện Tobirift hiện có 9 truyện đang ra, mỗi truyện 1 tập: đời thường, chuyển sinh, manga học đường, tiên hiệp, đô thị, trinh thám, phép thuật và hành động — mỗi truyện một câu chuyện riêng.</span>
+        </span>
+      </a></li>
+      <li><a class="card article-card" href="bai-viet-huong-dan-doc-truyen.html">
+        <span class="article-card-body">
+          <span class="article-card-title">Đọc truyện trên Tobirift như thế nào?</span>
+          <span class="article-card-meta"><time datetime="2026-12-01">01/12/2026</time> · Bài hướng dẫn dùng web</span>
+          <span class="article-card-excerpt">Cách chọn truyện trong kho truyện, mở trang đọc, chỉnh cỡ chữ, giãn dòng, font chữ và nền đọc, cùng cách Tobirift tự lưu vị trí đọc để lần sau bạn đọc tiếp đúng chỗ.</span>
+        </span>
+      </a></li>
       <li><a class="card article-card" href="bai-viet-tobirift-co-gi.html">
         <span class="article-card-body">
           <span class="article-card-title">Tobirift có gì?</span>
@@ -59,7 +99,7 @@
       </a></li>
     </ul>
   </main>
-  <footer class="site-footer shell" data-reveal>
+  <footer class="site-footer shell">
     <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
     <nav class="site-nav" aria-label="Điều hướng cuối trang">
       <a href="stories.html">Truyện</a>
