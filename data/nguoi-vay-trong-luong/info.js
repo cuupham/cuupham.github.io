@@ -1114,6 +1114,66 @@ export const STORY_INFO = {
         "soChuong": 160,
         "tieuDe": "Một vạch mảnh ở đầu kim",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Bài học không có tiếng người xưa",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Nét vẽ của một cây cầu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Bà thợ vẽ không sửa ký ức",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Câu cuối không nói về đường về",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Một cái tên không được đem cân",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Cái mái cũng có phần không biết",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Những chiếc hộp đi bằng đường vòng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Bản giữ hộ không phải quyền sở hữu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Tiếng chuông không nằm trong rãnh",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Người không nhận bữa hẹn",
+        "arc": "arc-06"
       }
     ]
   }
