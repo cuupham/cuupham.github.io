@@ -12,3 +12,18 @@ export const CHUONG = {
     "Người y tế bọc chân Sứ. Cô Đo ký báo cáo sự cố, thêm cả phần mình đã để nhiệt hồi kéo lâu hơn dự kiến. Lệ đưa bà bút, lần này không nhìn tránh vết sẹo. Cả hai cùng ở trên bậc an toàn, còn nhiều việc phải trả lời khi hết lạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ làm ấm chốt cửa, Ngạn theo dõi nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

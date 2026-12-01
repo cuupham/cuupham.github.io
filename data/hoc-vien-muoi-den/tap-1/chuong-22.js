@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cuộc kiểm tra trở thành sự cố cần sơ tán. Cả nhóm ra sân, đứng dưới nắng mà vẫn lạnh. Lệ nhận ra nhiệt bị giấu không nằm yên như tiền trong hòm. Một người ghi sai có thể khiến nó tìm đường qua cả cơ thể người đang đứng cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ quan sát phòng trữ muối từ ngoài rào an toàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

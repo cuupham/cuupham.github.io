@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệ đặt thư dưới hộp mẫu. Cô chưa biết ai đã chuyển đề nghị ấy, Sứ hay người khác. Cô không viết vào kết luận điều mình không biết. Cô chỉ gửi lại lời cảm ơn đến trạm, rồi tiếp tục tính phần nhiệt đã đi mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô Đo cùng Lệ đối chiếu hai bộ số liệu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

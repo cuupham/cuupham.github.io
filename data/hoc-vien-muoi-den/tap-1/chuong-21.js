@@ -12,3 +12,18 @@ export const CHUONG = {
     "Từ ghế cạnh cửa, Lệ nhìn viên trữ niêm sáp đã nguội. Lần đầu chứng cứ của họ có người ngoài trường cùng giữ. Cô húp canh nóng, nghe tiếng khóa nhà kính được gọi mang tới, và chờ bàn tay đủ ấm để cầm bút lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba học sinh kiểm tra nguồn thử được niêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
