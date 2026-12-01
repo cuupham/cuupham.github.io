@@ -239,6 +239,66 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Một quyền được đọc lại",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Ba cổng thấp",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Khúc cua im lặng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Cờ ở tay Yên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Ghế trống của người huấn luyện",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Lượt thắng được mời sẵn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Bộ cờ không nổi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Hổ Phách không lùi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Tên người ký trên thùng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Quyền hộ tống đầu tiên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Những đường ở ngoài bản đồ",
+        "arc": "arc-01"
       }
     ]
   }
