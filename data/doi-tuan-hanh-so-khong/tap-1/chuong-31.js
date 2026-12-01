@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lá cờ hai đội đi cùng màu nắng chiều, vẫn buộc ở hai cán riêng. Dực bước sau Rào một khoảng đủ để cô quay lại thấy mặt. Tích đi giữa hàng xe, lần này cờ xác nhận luôn ra trước bánh đầu chuyển."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai đội thử vị trí cờ trước khi nhận đoàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

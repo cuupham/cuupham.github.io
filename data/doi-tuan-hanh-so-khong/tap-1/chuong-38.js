@@ -12,3 +12,18 @@ export const CHUONG = {
     "Rào khâu số bộ đạt lên túi ngoài để lúc tối không nhận nhầm. Cô đưa Dực kim giữ dây, sửa phần cậu kéo quá căng. Đồ cứu người cần còn dùng được ở cuối đường, không chỉ vượt một lần thử trong bể sạch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Các bộ cứu hiệu được thử tại bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

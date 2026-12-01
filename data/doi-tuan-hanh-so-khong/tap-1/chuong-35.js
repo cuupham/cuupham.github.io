@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, họ ký sơ đồ vào sổ hai đội. Dực gửi một bản về Bãi, thêm ghi chú cổ chân còn căng sau dốc. Chuyện rút lui không giành tiếng reo nào, nhưng cậu muốn bác biết cả đoàn đã học làm nó trước khi cần thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yên đánh dấu lối đứng giữa các xe tập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

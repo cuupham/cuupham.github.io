@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cậu gửi trả lời Bãi bằng bản mới và lịch đau cổ chân. Hành Lang thứ hai còn trước mặt, giải liên khu còn hơn bốn tuần. Dực không viết sẽ tới chắc chắn; cậu viết chặng mai đã có nước, người giám sát và hai nơi truyền cờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào thêm điểm dự phòng vào sơ đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

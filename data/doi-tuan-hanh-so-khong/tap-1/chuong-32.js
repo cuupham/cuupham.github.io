@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, người cha mang bát trả, nói một câu cảm ơn khàn. Dực nhận, không nhắc lúc bị quát. Yên đã ngủ ngồi bên thùng nước; Rào kéo cờ xuống tầm mắt rồi ra dấu ngày mai đừng nhận chặng sớm nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đoàn nghỉ dưới bóng mát giữa chặng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
