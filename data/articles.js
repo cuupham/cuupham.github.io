@@ -2,6 +2,15 @@
 // The Playwright suite checks this registry against those static cards.
 export const ARTICLES = [
   {
+    "id": "kiep-nay-ta-dung-lai-binh-minh",
+    "title": "Kiếp Này Ta Dựng Lại Bình Minh: chuyển sinh và ký ức kiếp trước",
+    "date": "2026-12-01",
+    "category": "Giới thiệu truyện",
+    "excerpt": "An, một kỹ sư thoát nước, tái sinh thành con trai của người thợ gốm ở làng Bến Tro. Cậu dùng ký ức kiếp trước và phù văn khắc trên gốm để tìm cách cứu quê nhà khỏi hạn hán.",
+    "slug": "bai-viet-kiep-nay-ta-dung-lai-binh-minh",
+    "href": "bai-viet-kiep-nay-ta-dung-lai-binh-minh.html"
+  },
+  {
     "id": "tan-chung-van-dao",
     "title": "Tàn Chung Vấn Đạo: tiên hiệp bắt đầu từ một tạp dịch bị coi là phế vật",
     "date": "2026-12-01",
