@@ -1119,6 +1119,66 @@ export const STORY_INFO = {
         "soChuong": 160,
         "tieuDe": "Mở lượt từ đầu lần nữa",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Bốn cái tên trong hai vùng phấn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Số dập dưới lớp sơn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Cáng rỗng qua cổng hẹp",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Quãng đường không đi qua sân đấu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Trang nối trở về từ xưởng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Người giữ đồng hồ ở cổng cuối",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Buổi thử không có khán đài",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Cái chốt bật sau khi đèn tắt",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Chỗ lạnh không còn rõ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Một bàn tay để trên bàn",
+        "arc": "arc-06"
       }
     ]
   }
