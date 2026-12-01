@@ -2,6 +2,15 @@
 // The Playwright suite checks this registry against those static cards.
 export const ARTICLES = [
   {
+    "id": "tan-chung-van-dao",
+    "title": "Tàn Chung Vấn Đạo: tiên hiệp bắt đầu từ một tạp dịch bị coi là phế vật",
+    "date": "2026-12-01",
+    "category": "Giới thiệu truyện",
+    "excerpt": "Lâm Hoài là tạp dịch bị coi là phế vật ở Thanh Huyền Tông. Mảnh chuông đồng của cha mà anh mang trong ngực có thể luyện oán khí thành linh lực, nhưng mỗi lần dùng, anh mất đi một ký ức.",
+    "slug": "bai-viet-tan-chung-van-dao",
+    "href": "bai-viet-tan-chung-van-dao.html"
+  },
+  {
     "id": "tobirift-duoc-lam-nhu-the-nao",
     "title": "Tobirift được làm như thế nào?",
     "date": "2026-12-01",
