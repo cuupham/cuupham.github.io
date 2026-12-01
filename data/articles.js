@@ -235,7 +235,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 580 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, hai truyện có 6 tập, một truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 590 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, một truyện có 6 tập, hai truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, hai truyện 6 tập, một truyện 7 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
@@ -288,7 +288,7 @@ export const ARTICLES = [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Truyện</h2>",
-      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 580 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
+      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 590 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
       "<p>Bạn đọc ngay trong trang truyện; trang đọc cho chỉnh cỡ chữ, giãn dòng và nền đọc, đồng thời tự lưu tiến độ để lần sau đọc tiếp.</p>",
       "<h2>Game</h2>",
       "<p>Cả bốn game đều chơi trực tiếp trên trình duyệt, không cần cài đặt:</p>",
