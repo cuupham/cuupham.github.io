@@ -170,7 +170,7 @@ if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length
     const p = document.createElement('p');
     p.textContent = doan;
     bodyEl.append(p);
-    if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art, { visible: art.sauDoan <= 1 }));
+    if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art));
   }
 } else {
   hienKhungTrong();

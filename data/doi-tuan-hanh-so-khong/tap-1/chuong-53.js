@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, họ gửi báo cáo có chữ ký người nuôi và nơi quan sát. Dực ngủ sớm, không rủ ai ra tập thêm vì ngày chờ đã làm cậu ngứa tay. Chặng sắp mở cần chân khỏe hơn một lần thắng cọc đệm trong sân tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào quan sát buổi kiểm trong trại kín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

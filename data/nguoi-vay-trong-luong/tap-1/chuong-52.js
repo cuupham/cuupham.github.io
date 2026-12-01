@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, xe Mộc mang đồng về Bãi Vành rời bến. Kha trả phần nợ cuối trong sân vắng, nghe bánh xe nhỏ dần. Cậu chưa trở về cùng hàng, nhưng cuối cùng có thứ thật đang đi đúng hướng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kê bàn cân trên sân kiểm công cộng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

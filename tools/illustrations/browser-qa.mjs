@@ -40,6 +40,14 @@ try{
     assert.deepEqual(await page.locator('#chapter-body > p').allTextContents(),c.noiDung);evidence.pages++;
     if(c.minhHoa){const frame=page.locator('#chapter-body .novel-artwork');assert.equal(await frame.count(),1);await frame.scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('#chapter-body .novel-artwork img')?.naturalWidth>0);const im=frame.locator('img');assert.equal(await im.getAttribute('alt'),c.minhHoa.alt);assert(await im.getAttribute('srcset'));assert.equal(await im.getAttribute('width'),String(c.minhHoa.width));evidence.illustrations++;}
     assert(await page.locator('#ve-muc-luc').getAttribute('href')===urlTruyen(story.id));
+    if(c.minhHoa?.sauDoan>0){
+     assert.equal(await page.locator('#chapter-body .novel-artwork').evaluate(el=>el.previousElementSibling?.textContent),c.noiDung[c.minhHoa.sauDoan-1],'scene placement anchor');
+    }
+    const links=await page.locator('#chapter-nav-bottom a').evaluateAll(as=>as.map(a=>a.getAttribute('href')));
+    const ordered=layCacTap(info).flatMap(t=>t.cacChuong.map(ch=>({tap:t.id,id:ch.id})));
+    const at=ordered.findIndex(ch=>ch.tap===tap.id&&ch.id===c.id);
+    const expectedNav=[ordered[at-1],ordered[at+1]].filter(Boolean).map(ch=>urlDocChuong(story.id,ch.tap,ch.id));
+    assert.deepEqual(links,expectedNav,'previous/next chapter boundaries');
     const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1);assert(!overflow,'mobile overflow');
    }
   }
@@ -47,6 +55,14 @@ try{
   for(const im of await page.locator('.story-cover img').all()){await im.scrollIntoViewIfNeeded();await im.evaluate(i=>i.decode());const src=await im.evaluate(i=>i.currentSrc);bytes+=(await stat(path.join(root,new URL(src).pathname))).size;}
   assert(bytes<=300000,'nine small covers budget');evidence.budgets.push({listingWidth:width,bytes});
   await context.close();
+ }
+ evidence.loading=[];
+ for(const story of ids)for(const height of [300,1400]){
+  const context=await browser.newContext({viewport:{width:390,height}});const page=await context.newPage();
+  await page.goto(base+urlDocChuong(story.id,'tap-1',`chuong-${firstArtChapter}`));
+  const state=await page.locator('#chapter-body .novel-artwork').evaluate(el=>({top:el.getBoundingClientRect().top,loading:el.querySelector('img').loading}));
+  assert.equal(state.loading,state.top<height?'eager':'lazy','initial viewport loading policy');
+  evidence.loading.push({story:story.id,height,...state});await context.close();
  }
  // Delayed and failed image requests must reserve identical layout and resume position.
  for(const mode of ['delayed','failure']){

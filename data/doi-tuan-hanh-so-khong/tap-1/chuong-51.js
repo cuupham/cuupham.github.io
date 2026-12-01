@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực nhận cơm, xem lại lịch: phần ngày chờ không có điểm giải, có sổ công hỗ trợ để trả đúng người. Cậu ghi cổ chân ít sưng hơn sau ngày đứng đường bằng, tự thấy lần nghỉ bị ép đã làm được thứ chạy vội không làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cả đội chia việc tại kho nước trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

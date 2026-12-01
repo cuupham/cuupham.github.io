@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, gió làm nhà trú rít ở khe cửa. Kha kê vải khô như cách Miên dạy từ những ngày ở nhà, nhìn la bàn đứng yên trong lòng bàn tay. Đường về vẫn còn, dù đêm nay nó chưa mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ra hiệu dừng bên máng dây ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
