@@ -296,7 +296,194 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Học kỳ ngoài tường",
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Bàn học lên xuống theo sóng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Nghề mang hơi ấm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Hai bình cùng ấm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Tờ giấy gặp sương biển",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Phần rét không nằm trong sổ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Chữ nhà ở mặt sau thùng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Đường về ruộng muối",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Cánh cửa lò bị kẹt",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Mẻ thử không có người đứng chịu rét",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Báo cáo bị giữ ở bến",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-41",
+        "soChuong": 41,
+        "tieuDe": "Những người đọc trước quan khách",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-42",
+        "soChuong": 42,
+        "tieuDe": "Kệ gỗ của ca tối",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-43",
+        "soChuong": 43,
+        "tieuDe": "Thư của người đã từng ký sai",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-44",
+        "soChuong": 44,
+        "tieuDe": "Bình thứ bảy không lỗi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-45",
+        "soChuong": 45,
+        "tieuDe": "Một bữa ăn thiếu dụng cụ mới",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Tên người phu ở cuối bảng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Nhà bệnh cuối bến",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Con số trên bình rỗng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Bức thư có dấu hội chủ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Một khoảng trống dưới tên đề tài",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Chuyến giao cuối trước gió bấc",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Nguồn cạn ở giữa phép",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Ghế cho người ca đêm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Quyền sửa khác quyền che",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Chiếc kệ đặt trên bàn hội đồng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Tờ công bố mang số phiên",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Lượt thử của người khác",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Tiền công của những giờ đợi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Hai vòng chưa được nối",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Hành lý cho một bài luận",
+        "arc": "arc-02"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;

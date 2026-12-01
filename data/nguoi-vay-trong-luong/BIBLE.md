@@ -14,3 +14,14 @@ arc1-resolution: fraud exposed locally, Tế detained, island stabilized tempora
 continuation: numbering global chuong-31 onward in tap1 until editorial volume boundary; arc tags fixed 30ch per arc; capNhat actual date; never reset rank/debt/injuries
 checkpoint-ch30: BãiVành neo tạm90days; Tế detained, Thượngkhố link unresolved; Du returning report, own discipline pending; Miên travels for anchor copper+brother; Kha temporary6monthChuyểnTải license12cân6breaths, no repeats same day; zero outstanding debt before departure, residualleft-handtremor; Sen stays home; companion journey starts ch31; pastlife name TrầnBách remembered openly toMiên, Sen aware dreams; no portal/cure unlocked
 ch31-hooks: censored Thượngkhố payment letter; mail convoy; Miên brother exwarehouse employee; license examination due6months; island deadline90days constrains travel
+
+batch3-readthrough: ch1-30+bible+series arcs read before ch31; ch31-60=arc02; target240 unchanged
+secondary-cast-ch31-60: Nhạn=Miên olderbrother/exwarehouse worker, bentleftlittlefinger, signedunopenedneo/count+keptpartfathercompensation, admits+repayspart; Mộc=mailcartdriver; Oánh=licenseexaminer; Trực=independenttestgrader; Sậy=contractcopyist+mother, contestedledgercopyrights
+units-ch31-60: thước in calibratedtrạm wire tests=1m; permittedconductor4thước=4m; notunlimitedremote
+checkpoint-ch60: mailoriginals deliveredtrạm/ch40; licenseassessment complete/ch44, stableChuyểnTải4m drycontinuouswire stationaryobjects, tested1cân2breaths at4m; 12cân6breaths oldconfiguration remains separate, no12cânat4m inference/no12repeatday; noKếtNeo; residuallefttremor persists; debtzeroch59departure
+homeclock: neo trialch29=t0; departure=t2; ch59=t24=departureday22 ->66daysremaining; ch45Senletter76days atwriting, deliverylag2days; partialcopper deliveredMộcch59, Senorganizesinstallation; permanentfootings funding conditionalindependentguildreview; notallrepaircomplete
+Du: refusedarresthandoverSậy toprivatecounterch50; surrenderedbadge, suspension/proceduralreviewpending; civilrulingch58 revokesprivatecustodypart, notallallegations; permittedtravelwithreportedaddress+returnobligation; travelsascopyist/witness, nopolicypowers
+Nhạn: duplicate17monthrights disputed, calluptemporarilyhalted; stayscentraltrạm/daypaidrepairwork; originaldebtunresolved; ownlettertomother+partialrepayment, reconciliationgradual
+Sậy: copiesretained+originalcivilcustody; separatecopyallegationsstillpending; movedwithchildtorentedroom/daywage; volunteer2eveningschosen; namesnotallpublic
+arrival-ch60: Kha+Miên+Du atundersidecity/guild; ordinarygravity+structuralhangingfloors, notinvertedgravitywalking; submittedSậycopies+footingdrawings; appointmentnextmorning; openstandardscontestnoticedbutnotentered; Nghiêuindirectonly, noidentityproofordefeat
+next-ch61: guildreview+standardscontest+coerceddebtlabor perarc03; KếtNeo onlythroughnewtraining/calibration/audit, neverretroactive; permanenthomeanchorclockcontinues
