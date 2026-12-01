@@ -2,88 +2,11 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tobirift có 4 game chơi ngay trên trình duyệt, không cần cài đặt: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Bài viết này nói rõ cách chơi từng game.">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
-  <meta property="og:type" content="article">
-  <meta property="article:published_time" content="2026-12-01">
-  <meta property="og:site_name" content="Tobirift">
-  <meta property="og:title" content="Chơi game ngay trên Tobirift — Tobirift">
-  <meta property="og:description" content="Tobirift có 4 game chơi ngay trên trình duyệt, không cần cài đặt: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Bài viết này nói rõ cách chơi từng game.">
-  <meta property="og:image" content="https://cuupham.github.io/assets/rig-lab/lisa-idle.webp">
-  <meta property="og:image:width" content="695">
-  <meta property="og:image:height" content="1024">
-  <meta property="og:url" content="https://cuupham.github.io/bai-viet-choi-game-tren-tobirift.html">
-  <title>Chơi game ngay trên Tobirift — Tobirift</title>
-  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
-  <script>
-    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    try {
-      var savedTheme = localStorage.getItem('tobirift-theme');
-      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
-    } catch (e) {}
-    document.documentElement.dataset.theme = tobiriftTheme;
-    if (document.documentElement.hasAttribute('data-reader')) {
-      try {
-        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
-        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
-          document.documentElement.dataset.readerTheme = readerTheme;
-        }
-      } catch (e) {}
-    }
-  </script>
-  <meta name="color-scheme" content="light dark">
-  <style>
-    html { background: #f5f7fb; color-scheme: light; }
-    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
-    @media (prefers-color-scheme: dark) {
-      html:not([data-theme="light"]) { background: #0e1626; }
-    }
-  </style>
-  <link rel="stylesheet" href="assets/styles/novel-fonts.css">
-  <link rel="stylesheet" href="assets/styles/base.css">
-  <link rel="stylesheet" href="assets/styles/articles.css">
-  <script type="module" src="src/pages/articles.js"></script>
+  <meta http-equiv="refresh" content="0; url=/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift">
+  <link rel="canonical" href="https://cuupham.github.io/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift">
+  <title>Trang đã chuyển — Tobirift</title>
 </head>
 <body>
-  <header class="site-header shell">
-    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
-    <nav class="site-nav" aria-label="Điều hướng chính">
-      <a href="./">Trang chủ</a>
-      <a href="stories.html">Truyện</a>
-      <a href="games.html">Game</a>
-      <a href="bai-viet.html" aria-current="page">Bài viết</a>
-    </nav>
-    <a class="header-label" href="./">Về trang chủ</a>
-    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
-  </header>
-  <main class="shell article-page" data-reveal>
-    <a class="back-link quiet-link" href="bai-viet.html">← Bài viết</a>
-    <div class="article-head">
-      <h1>Chơi game ngay trên Tobirift</h1>
-      <p class="article-meta"><time datetime="2026-12-01">01/12/2026</time> · Bài hướng dẫn dùng web</p>
-    </div>
-    <div class="article-body">
-      <p>Tobirift có 4 game nhỏ, tất cả đều chơi trực tiếp trên trình duyệt, không cần cài đặt — chỉ cần bật JavaScript là chơi được. Bốn game nằm chung trong <a href="games.html">thư viện game</a>: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Cách chơi từng game như sau.</p>
-      <p><strong><a href="snake.html">Rắn săn mồi</a> — phản xạ.</strong> Bấm “Bắt đầu”, rồi dùng phím mũi tên hoặc WASD để đổi hướng; trên điện thoại thì vuốt trên bàn chơi hoặc bấm các nút mũi tên trên màn hình. Ăn mồi để rắn dài ra và ghi điểm, và đừng cắn phải chính mình. Màn hình hiện điểm và kỷ lục, kèm nút bật/tắt âm thanh.</p>
-      <p><strong><a href="memory.html">Lật thẻ nhớ</a> — trí nhớ.</strong> Bàn chơi có 16 thẻ úp thành lưới 4 nhân 4, gồm 8 cặp hình giống nhau. Nhấn vào một thẻ để lật; lật hai thẻ giống nhau thì giữ lại, lật sai thì hai thẻ úp lại sau một lúc. Tìm đủ 8 cặp để thắng — càng ít lượt lật và càng nhanh càng tốt. Số lượt, thời gian và kỷ lục hiện ngay trên màn hình, chơi xong bấm “Chơi lại” để xáo ván mới.</p>
-      <p><strong><a href="2048.html">2048</a> — xếp số.</strong> Bàn chơi 4 nhân 4. Dùng phím mũi tên hoặc WASD để trượt các ô; trên điện thoại thì vuốt. Hai ô giống nhau chạm nhau sẽ gộp thành một ô gấp đôi, và mỗi nước đi hợp lệ lại xuất hiện thêm một ô 2 hoặc 4. Chạm mốc 2048 là thắng — thắng rồi vẫn có thể bấm “Chơi tiếp”, hoặc bấm “Chơi lại” để bắt đầu ván mới.</p>
-      <p><strong><a href="tetris.html">Tetris</a> — xếp hình.</strong> Các khối rơi trên bàn 10 cột nhân 20 hàng; xếp chúng thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc. Phím trái/phải hoặc A/D để di chuyển, phím xuống hoặc S để rơi nhanh, phím lên hoặc X để xoay, Space để rơi ngay, P để tạm dừng. Trên điện thoại thì vuốt, dùng nút bấm bên dưới, hoặc chạm vào bàn chơi để xoay. Màn hình hiện điểm, kỷ lục, số hàng đã xóa và cấp độ.</p>
-      <p>Mỗi game đều hiện điểm và kỷ lục ngay trên màn hình chơi. Mở <a href="games.html">thư viện game</a> và chọn một game để chơi ngay — hoặc quay lại <a href="stories.html">Kho truyện</a> khi đã chơi chán.</p>
-    </div>
-  </main>
-  <footer class="site-footer shell">
-    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
-    <nav class="site-nav" aria-label="Điều hướng cuối trang">
-      <a href="stories.html">Truyện</a>
-      <a href="games.html">Game</a>
-      <a href="bai-viet.html" aria-current="page">Bài viết</a>
-      <a href="index.html#ve">Về Tobirift</a>
-    </nav>
-    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
-    <p>© <span data-year>2026</span> Tobirift</p>
-  </footer>
+  <p>Trang đã chuyển. <a href="/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift">Đến trang mới</a>.</p>
 </body>
 </html>
