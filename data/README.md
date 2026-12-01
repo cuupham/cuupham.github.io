@@ -24,3 +24,11 @@ publication-date: capNhat from actual content update; no stale zero-chapter assu
 reader: src/features/novel/ | schema changes require consumer audit
 storage: preserve existing localStorage keys; authoritative literals in consumers | no key renaming; saved progress continuity
 local-verification: all chapter modules+cover assets exist; static imports resolve | no deployment in cleanup
+
+## Serial continuation (2026-12-01 batch-2)
+series-source: data/{nguoi-vay-trong-luong,hoc-vien-muoi-den,doi-tuan-hanh-so-khong}/series.json + BIBLE.md
+series-plan: each240chapters,8arcs×30 | published30each in tap1 | arc-01 tags on metadata+CHUONG
+append: tools/story-batch/append-chapters.py STORY_ID FIRST < manuscript | sections '=== title', blank-line paragraphs | refuses existingfiles | regenerates info.js preserving registry status constants
+continuation: nextnumber31; nextarc02; don't reset numbering when adding chapters; publishonly existingmodules, never future outline aschapterlinks
+checkpoint: BIBLE.md checkpoint-ch30+ch31-hooks | schema extras target/arcs/arc backwardcompatible, layCacTap only sees cacChuong arrays
+snapshot-2026-12-01-batch2:9stories,120chaptermodules,9covers | previous snapshot historical
