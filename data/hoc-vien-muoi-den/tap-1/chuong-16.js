@@ -12,3 +12,18 @@ export const CHUONG = {
     "Sứ nhìn chữ ký, gật rất khẽ. Gió ngoài vườn lạnh hẳn. Lệ nhận ra từ lúc đứng trước nhà kính, cả ba không ai còn nghĩ đây chỉ là chuyện những chiếc hộp nhiệt tự hao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ kiểm tra nhà kính dưới ánh đèn đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

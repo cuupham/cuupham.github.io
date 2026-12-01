@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệ cất phiếu mà không dùng ngay. Trong phòng, Tầm đang dán giấy bọc tay cho người bạn ho chưa khỏi hẳn. Cô rót nửa phiếu vào tấm trữ chung, ghi phần còn lại. Ranh giới quỹ không buộc cô phải thôi nhìn người nằm cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ nhặt hạt cát từ nếp thư mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

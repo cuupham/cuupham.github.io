@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cô Đo triệu cả ba trước giờ chiều. Hội kỷ luật đã nhận đơn tố họ sử dụng phép vượt quyền trong nhà kính. Lệ cất tờ lót vào hộp. Lần này giấy của họ không được phép có một chỗ nào dễ bị nước ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm xem tờ giấy đo bị nước làm loang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

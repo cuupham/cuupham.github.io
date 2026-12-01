@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệ không thấy thầy mình nhỏ đi vì chữ ký cũ. Cô thấy người lớn cũng có thể để sai số sống nhiều năm nếu chỉ sửa một phần. Cô nhận hộp giấy, quyết định lời cảm ơn sẽ đợi đến sau buổi thử thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô Đo chỉ mô hình hệ sưởi bằng gốm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
