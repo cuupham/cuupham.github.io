@@ -484,3 +484,6 @@ export const STORY_INFO = {
     ]
   }
 };
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;

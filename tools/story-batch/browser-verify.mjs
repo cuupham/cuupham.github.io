@@ -32,11 +32,11 @@ try {
   page.on('pageerror',e=>result.pageErrors.push({theme,width,url:page.url(),error:e.message}));
   page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)result.badResponses.push({url:r.url(),status:r.status()});});
   const variants={theme,width,chapters:0,axePages:0,violations:[],screenshots:[],overflow:[]};
-  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-1&chuong=chuong-31`]])];
+  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-${Math.ceil(31/30)}&chuong=chuong-31`]])];
   for(const [label,url] of shots){
    await page.goto(base+url,{waitUntil:'networkidle'});
    if(label==='stories')await page.waitForSelector('.story-card:nth-child(9)');
-   else if(label.endsWith('-story'))await page.waitForSelector(`.chapter-list li:nth-child(${expected})`);
+   else if(label.endsWith('-story'))await page.waitForFunction(n=>document.querySelectorAll('.chapter-list li').length===n,expected);
    else await page.waitForSelector('#chapter-body p');
    await ready(page);await collect(page);
    assert.equal(await page.locator('footer nav a[aria-current="page"]').textContent(),'Truyện');
@@ -59,9 +59,9 @@ try {
    await page.goto(`${base}characters.html?story=${id}`,{waitUntil:'networkidle'});await collect(page);
    assert((await page.textContent('body')).includes(info.nhanVat[0].ten));
    for(let n=1;n<=expected;n++){
-    await page.goto(`${base}read.html?story=${id}&tap=tap-1&chuong=chuong-${n}`,{waitUntil:'load'});
+    await page.goto(`${base}read.html?story=${id}&tap=tap-${Math.ceil((n)/30)}&chuong=chuong-${n}`,{waitUntil:'load'});
     await page.waitForFunction(()=>document.querySelector('#chapter-body p'));
-    const {CHUONG:c}=await import(new URL(`../../data/${id}/tap-1/chuong-${n}.js`,import.meta.url));
+    const {CHUONG:c}=await import(new URL(`../../data/${id}/tap-${Math.ceil(n/30)}/chuong-${n}.js`,import.meta.url));
     assert.equal(await page.locator('#chapter-title').textContent(),`Chương ${n}: ${c.tieuDe}`);
     assert.deepEqual(await page.locator('#chapter-body p').allTextContents(),c.noiDung);
     const bottom=await page.locator('#chapter-nav-bottom a').evaluateAll(as=>as.map(a=>a.href));
