@@ -14,6 +14,9 @@ const server=createServer(async(req,res)=>{try{let name=decodeURIComponent(new U
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const base=`http://127.0.0.1:${server.address().port}/`;
 const {chromium}=await import(pathToFileURL(path.join(modules,'playwright/index.mjs')));
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+const expectedChapters=Number(process.env.STORY_EXPECTED_CHAPTERS || 30);
+const firstArtChapter=Number(process.env.ART_FIRST_CHAPTER || 1);
+const resumeChapter=Number(process.env.ART_RESUME_CHAPTER || 15);
 const ids=STORIES.filter(s=>s.trangChiTiet && (!process.env.ART_STORY_FILTER || s.id===process.env.ART_STORY_FILTER));const evidence={format:'agent-only',pages:0,illustrations:0,headers:0,errors:[],badResponses:[],budgets:[],fallback:[],scrollResume:[]};
 await mkdir(out,{recursive:true});
 try{
@@ -21,7 +24,7 @@ try{
   const context=await browser.newContext({viewport:{width,height:900},deviceScaleFactor:Number(process.env.ART_DPR || 1),colorScheme:width===390?'dark':'light'});const page=await context.newPage();
   page.on('pageerror',e=>evidence.errors.push(e.message));page.on('response',r=>{if(r.status()>=400)evidence.badResponses.push({url:r.url(),status:r.status()});});
   for(const story of ids){
-   await page.goto(base+urlTruyen(story.id));await page.waitForSelector('.chapter-list li:nth-child(30)');await page.evaluate(()=>document.fonts.ready);
+   await page.goto(base+urlTruyen(story.id));await page.waitForSelector(`.chapter-list li:nth-child(${expectedChapters})`);await page.evaluate(()=>document.fonts.ready);
    assert.equal(await page.title(),story.tieuDe+' — Tobirift');
    const meta=await page.content();assert(meta.includes('rel="canonical"'));assert(meta.includes(story.bia));
    if(story.anhDauTrang){await page.waitForFunction(()=>document.querySelector('.novel-artwork img')?.naturalWidth>0);evidence.headers++;}
@@ -32,7 +35,7 @@ try{
    const {STORY_INFO:info}=await import(`../../data/${story.id}/info.js`);
    for(const tap of layCacTap(info))for(const meta of tap.cacChuong){
     const {CHUONG:c}=await import(`../../data/${story.id}/${tap.id}/${meta.id}.js`);
-    if(!c.minhHoa || process.env.ART_QA_PAGE_ONLY) continue;
+    if(!c.minhHoa || c.soChuong<firstArtChapter || process.env.ART_QA_PAGE_ONLY) continue;
     await page.goto(base+urlDocChuong(story.id,tap.id,c.id));await page.waitForSelector('#chapter-body p');
     assert.deepEqual(await page.locator('#chapter-body > p').allTextContents(),c.noiDung);evidence.pages++;
     if(c.minhHoa){const frame=page.locator('#chapter-body .novel-artwork');assert.equal(await frame.count(),1);await frame.scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('#chapter-body .novel-artwork img')?.naturalWidth>0);const im=frame.locator('img');assert.equal(await im.getAttribute('alt'),c.minhHoa.alt);assert(await im.getAttribute('srcset'));assert.equal(await im.getAttribute('width'),String(c.minhHoa.width));evidence.illustrations++;}
@@ -48,10 +51,10 @@ try{
  // Delayed and failed image requests must reserve identical layout and resume position.
  for(const mode of ['delayed','failure']){
   const context=await browser.newContext({viewport:{width:390,height:900}});
-  await context.addInitScript(()=>localStorage.setItem('tobirift:progress:nguoi-vay-trong-luong',JSON.stringify({tap:'tap-1',chuong:'chuong-1',scrollY:300})));
+  await context.addInitScript(n=>localStorage.setItem('tobirift:progress:nguoi-vay-trong-luong',JSON.stringify({tap:'tap-1',chuong:`chuong-${n}`,scrollY:300})),firstArtChapter);
   const page=await context.newPage();let release;const gate=new Promise(r=>release=r);
   await page.route('**/assets/images/illustrations/**',async route=>{await gate;mode==='failure'?await route.abort():await route.continue();});
-  await page.goto(base+urlDocChuong('nguoi-vay-trong-luong','tap-1','chuong-1'),{waitUntil:'domcontentloaded'});await page.waitForSelector('.novel-artwork');await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
+  await page.goto(base+urlDocChuong('nguoi-vay-trong-luong','tap-1',`chuong-${firstArtChapter}`),{waitUntil:'domcontentloaded'});await page.waitForSelector('.novel-artwork');await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
   const before=await page.locator('.novel-artwork').boundingBox();const y0=await page.evaluate(()=>scrollY);release();
   if(mode==='failure')await page.waitForSelector('.novel-artwork-fallback:not([hidden])');else await page.waitForFunction(()=>document.querySelector('.novel-artwork img').naturalWidth>0);
   const after=await page.locator('.novel-artwork').boundingBox();const y1=await page.evaluate(()=>scrollY);
@@ -67,7 +70,7 @@ try{
    await context.addInitScript(({theme})=>localStorage.setItem('tobirift:settings',JSON.stringify({theme,fontSize:22,lineHeight:1.9,fontFamily:'serif'})),{theme});
    const page=await context.newPage();
    await page.route('**/assets/images/illustrations/**',async route=>{await new Promise(r=>setTimeout(r,200));await route.continue();});
-   await page.goto(base+urlDocChuong(story.id,'tap-1','chuong-15'));await page.evaluate(()=>document.fonts.ready);
+   await page.goto(base+urlDocChuong(story.id,'tap-1',`chuong-${resumeChapter}`));await page.evaluate(()=>document.fonts.ready);
    await page.waitForSelector('.novel-artwork');
    assert.equal(await page.locator('#reader').getAttribute('data-reader-theme'),theme);
    assert.equal(await page.locator('#reader').evaluate(e=>getComputedStyle(e).getPropertyValue('--reader-font-size').trim()),'22px');
@@ -78,10 +81,10 @@ try{
     const y1=await page.evaluate(()=>scrollY);assert(Math.abs(y1-y0)<2,`${story.id}/${theme}/${position} resume ${y0}->${y1}`);
     evidence.extended.push({story:story.id,theme,font:22,position,before:y0,after:y1});
    }
-   await page.locator('#toc-open').click();assert.equal(await page.locator('#toc-list .toc-chapters a').count(),30);await page.locator('#toc-close').click();
+   await page.locator('#toc-open').click();assert.equal(await page.locator('#toc-list .toc-chapters a').count(),expectedChapters);await page.locator('#toc-close').click();
    const nav=page.locator('#chapter-nav-bottom a');const hrefs=await nav.evaluateAll(as=>as.map(a=>a.getAttribute('href')));
-   assert(hrefs.some(h=>h.includes('chuong-14'))&&hrefs.some(h=>h.includes('chuong-16')));
-   await page.goto(base+urlTruyen(story.id));await page.waitForSelector('#resume-tiep');assert((await page.locator('#resume-tiep').getAttribute('href')).includes('chuong-15'));
+   assert(hrefs.some(h=>h.includes(`chuong-${resumeChapter-1}`))&&hrefs.some(h=>h.includes(`chuong-${resumeChapter+1}`)));
+   await page.goto(base+urlTruyen(story.id));await page.waitForSelector('#resume-tiep');assert((await page.locator('#resume-tiep').getAttribute('href')).includes(`chuong-${resumeChapter}`));
    const chapterRequests=[];page.on('request',r=>{if(r.url().includes('/illustrations/'))chapterRequests.push(r.url());});await page.reload();assert.equal(chapterRequests.length,0,'story index must not request chapter images');
    await context.close();
   }

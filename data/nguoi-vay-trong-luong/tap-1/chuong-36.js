@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm xuống, hòm khô nằm trên kệ kê cao. Kha thay áo còn vết chữ ngược, đem hong cách lửa. Cậu không đọc được câu trên vải nữa. Trên trang mới, nó đã có bản sao và chữ ký người chứng kiến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du thấm khô trang giấy sau cơn mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

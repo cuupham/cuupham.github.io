@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, Kha tập hai thước với tải một cân, kê dây qua hai rãnh khô. Lượt thử dừng đúng hai hơi. Trong sổ cậu, chỗ khoảng cách đã thêm một con số. Chỗ tên người ra lệnh vẫn để trống; hôm nay cả hai điều ấy đều cần giữ đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha tập với đoạn dây trên kê khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

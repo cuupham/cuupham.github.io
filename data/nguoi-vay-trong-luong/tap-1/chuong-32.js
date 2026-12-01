@@ -12,3 +12,18 @@ export const CHUONG = {
     "Miên đặt chiếc đinh gỉ cạnh phiếu bảo trì. Nó chẳng có dấu Thượng khố nào. Kha đã chờ một nguyên nhân lớn cho mọi chỗ nguy hiểm. Hôm nay một cái đinh bị bỏ quên cũng đủ làm thư không đến nơi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nghỉ bên túi cát tại bến thư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
