@@ -1185,6 +1185,36 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Một bàn tay để trên bàn",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Phần lực không nằm trên mặt đèn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Câu hỏi ở cuối tấm bảng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Những dòng bị khóa sau giá tiền",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Không dùng bàn tay để trả nợ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Cờ về trước người nhận",
+        "arc": "arc-06"
       }
     ]
   }
