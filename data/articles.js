@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chup-anh-dien-thoai",
+    "title": "Chụp ảnh bằng điện thoại đẹp hơn trong 5 phút",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Dành 5 phút để tìm ánh sáng dịu, chọn khung hình và chụp một tấm ảnh bằng điện thoại. Sau đó, chỉnh nhẹ để chủ thể nổi bật hơn.",
+    "slug": "bai-viet-chup-anh-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=chup-anh-dien-thoai",
+    "body": [
+      "<p>Muốn chụp ảnh bằng điện thoại đẹp hơn trong 5 phút, hãy bắt đầu bằng ánh sáng dịu và một khung hình gọn. Thử chụp một người cạnh cửa sổ, rồi chỉnh nhẹ để gương mặt rõ hơn và hậu cảnh bớt rối.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa màn hình máy ảnh điện thoại đang chụp chân dung ngang tầm mắt, ánh sáng cửa sổ chiếu xiên lên mặt, mắt người mẫu gần giao điểm lưới phía trên bên trái, hậu cảnh gọn\"><figcaption>Ánh sáng cửa sổ chiếu xiên, mắt người mẫu nằm gần một giao điểm của lưới.</figcaption></figure>",
+      "<h2>Phút 1 — Tìm ánh sáng</h2>",
+      "<p>Lau ống kính bằng khăn sợi nhỏ trước khi mở máy ảnh. Dành vài giây nhìn gương mặt trên màn hình để xem ánh sáng đang chiếu từ đâu. Ưu tiên ánh sáng tự nhiên dịu thay cho đèn chớp.</p>",
+      "<p>Trong nhà, mời người được chụp đứng cạnh cửa sổ và xoay nhẹ mặt về phía sáng. Ngoài trời, thử đứng trong bóng râm nếu nắng gắt. Xoay thêm một chút để ánh sáng chiếu xiên qua mặt, rồi nhìn lại vùng sáng và bóng trên màn hình.</p>",
+      "<h2>Phút 2 — Xếp khung hình</h2>",
+      "<p>Bật lưới và thử đặt mắt người được chụp gần một giao điểm phía trên. Giữ điện thoại ngang tầm mắt để ngắm chân dung. Trước khi bấm máy, nhìn quanh mép khung và dời những vật dễ làm người xem mất tập trung.</p>",
+      "<ul><li>Tránh dùng ống kính góc siêu rộng khi chụp chân dung ở cự ly gần.</li><li>Đổi vị trí đứng để lấy khung hình vừa ý mà không cần thu phóng kỹ thuật số.</li><li>Nếu chụp cả người, chừa chỗ ở mép ảnh để khung hình không cắt ngang khớp gối.</li></ul>",
+      "<h2>Phút 3–4 — Lấy nét, chụp</h2>",
+      "<p>Chạm vào gương mặt trên màn hình để lấy nét. Nếu máy có thanh chỉnh sáng, kéo nhẹ rồi quan sát gương mặt trước khi bấm. Khi chụp cùng một khung nhiều lần, thử khóa lấy nét nếu điện thoại hỗ trợ.</p>",
+      "<p>Cầm điện thoại bằng hai tay và giữ yên khi bấm chụp. Nếu cảnh thiếu sáng và bạn dùng chế độ Ban đêm, hãy giữ máy yên trong lúc chụp hoặc đặt lên chân máy. Mở ảnh vừa chụp để xem gương mặt đã rõ chưa.</p>",
+      "<h2>Phút 5 — Chỉnh nhẹ ảnh</h2>",
+      "<p>Chọn tấm có gương mặt rõ nhất để chỉnh. Khi xem lại, để ý mép khung và độ sáng trên mặt. Sau mỗi lần chỉnh, so với ảnh gốc để xem thay đổi đó có giúp gương mặt nổi bật hơn không.</p>",
+      "<ul><li>Cắt bớt phần rìa nếu còn vật gây rối.</li><li>Giảm vùng sáng hoặc nâng vùng tối nếu gương mặt khó nhìn.</li><li>Chỉnh cân bằng trắng nếu màu da ngả vàng hoặc xanh hơn so với lúc chụp.</li></ul>",
+      "<h2>Thử lại với cùng một cảnh</h2>",
+      "<p>Chụp lại cùng một cảnh với hướng sáng khác rồi đặt hai tấm cạnh nhau để xem tấm nào làm gương mặt dễ nhìn hơn. Sau khi thử, bạn có thể tìm thêm hướng dẫn trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "lat-the-nho",
     "title": "Lật thẻ nhớ: rèn trí nhớ ngắn hạn trong vài phút",
     "date": "2026-12-02",
@@ -365,7 +392,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 630 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 640 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, ba truyện 7 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
@@ -418,7 +445,7 @@ export const ARTICLES = [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Truyện</h2>",
-      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 630 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
+      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 640 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
       "<p>Bạn đọc ngay trong trang truyện; trang đọc cho chỉnh cỡ chữ, giãn dòng và nền đọc, đồng thời tự lưu tiến độ để lần sau đọc tiếp.</p>",
       "<h2>Game</h2>",
       "<p>Cả bốn game đều chơi trực tiếp trên trình duyệt, không cần cài đặt:</p>",
