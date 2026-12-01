@@ -72,7 +72,7 @@ try {
    await navigate(page,`${base}characters.html?story=${id}`,{waitUntil:'networkidle'});await collect(page);
    assert((await page.textContent('body')).includes(info.nhanVat[0].ten));
    for(let n=1;n<=expected;n++){
-    await navigate(page,`${base}read.html?story=${id}&tap=tap-1&chuong=chuong-${n}`,{waitUntil:'load'});
+    await navigate(page,`${base}read.html?story=${id}&tap=tap-${Math.ceil((n)/30)}&chuong=chuong-${n}`,{waitUntil:'load'});
     await page.waitForFunction(()=>document.querySelector('#chapter-body p'));
     const {CHUONG:c}=await import(new URL(`../../data/${id}/tap-${Math.ceil(n/30)}/chuong-${n}.js`,import.meta.url));
     assert.equal(await page.locator('#chapter-title').textContent(),`Chương ${n}: ${c.tieuDe}`);
