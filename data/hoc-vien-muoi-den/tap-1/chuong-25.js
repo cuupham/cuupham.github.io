@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối đó nhà ăn đông, tiếng nói chuyện trở lại quanh bàn đo. Lệ ăn bát cơm nguội, thấy mình không còn nhớ ai đã tránh ghế ngày trước. Cô nhớ một điều khác hữu dụng hơn: người ấy nhập số rất đều và luôn kiểm lại dòng cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ ghi kết quả kiểm hộp nhiệt ở nhà ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

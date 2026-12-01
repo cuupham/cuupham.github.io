@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ra khỏi phòng, Lệ không thấy chiến thắng như ngày đậu. Cô mệt vì đã nhìn nhiều người thành tên trong biên bản. Ngoài sân, người ký túc đem bộ giá hộp cũ tháo xuống. Việc thay bằng giá sứ bắt đầu ngay tối ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ trình phương pháp ở phiên điều trần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

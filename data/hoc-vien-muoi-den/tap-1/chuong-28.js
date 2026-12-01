@@ -12,3 +12,18 @@ export const CHUONG = {
     "Buổi tối, cô khâu lại viền áo choàng, phát hiện dưới gấu có tên người chủ trước: Nhã. Cô hỏi quản kho, biết Nhã vẫn làm ở bếp trường. Ngày mai cô sẽ tới trả lời cảm ơn vì chiếc áo, một chuyện nhỏ đã bị những việc lớn chen mất quá lâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm Lệ xem bản đính chính cùng thư ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

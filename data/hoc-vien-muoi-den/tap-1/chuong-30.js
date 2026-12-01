@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm cuối trước chuyến đi, căn phòng ký túc ấm vừa đủ. Tầm kiểm giấy chống ẩm, Ngạn học cách vá quai túi. Lệ viết thư báo ngày thuyền cập bến, lần đầu không phải đếm còn bao nhiêu đồng để trở về. Cô đã có một chỗ học, và biển ngoài cổng bắt đầu thành một phần của lớp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ trò chuyện với Nhã ở bếp trường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

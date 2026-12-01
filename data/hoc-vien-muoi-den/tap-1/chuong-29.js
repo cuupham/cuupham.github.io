@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệ gửi bản sao chứng nhận về mẹ, kèm bài tập làm ấm bát nước không dùng phép. Bà có thể làm theo bằng nồi và khăn, không cần con gái về giải cứu mỗi đợt lạnh. Ngoài cửa sổ, trận gió bấc đầu thổi tới, làm cờ cảng căng như cánh buồm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đo dung lượng nguồn trong kỳ kiểm Chấp Bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

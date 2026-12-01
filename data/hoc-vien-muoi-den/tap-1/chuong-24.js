@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm đó Ngạn chuyển vài món đồ khỏi phòng trên xuống phòng dự khuyết. Không phải tuyên bố cắt đứt gia đình; cậu chưa biết sống thiếu họ thế nào. Cậu chỉ muốn hộp nhiệt của mình nằm trên cùng loại giá với người đang cùng ký tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ, Tầm và Ngạn qua cổng nhà tài trợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
