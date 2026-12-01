@@ -1,4 +1,4 @@
-format: agent-only | SSOT: series.json=240ch arcs+cast; BIBLE.md=rules; chapter modules=events
+format: agent-only | SSOT: series.json=300ch arcs+cast; BIBLE.md=rules; chapter modules=events
 identity: original magic academy; world=Đới Triều; harbor city Cửa Mặn; school=Hải Đăng; academy admits aptitude independent surname but tools expensive; harbor heating supports fish drying+clinic
 lead: Lệ=16, salt-worker's daughter from Xóm Rạn; mother Hảo lives, injured hands; no rebirth/chosen bloodline; black salt=overheated storage crystal contamination, no sentient demon
 power: phép văn thermal work via conductive salt ink; energy source recorded heat reservoirs; written closure+declared source+sink+measured difference compulsory; no creation ex nihilo; no reading minds/time/revival
@@ -41,3 +41,5 @@ power-ch120: trioKếtVăn2loopsONEfinite-source≤18vạch/configurationlimits;
 tuition-ch120: Ngạn2paidlibraryshifts/weekmaintainedduringcrisis;119two-weekdecision=PARTIALcivilgrant+instalments; nexttermfamilyfundingstillwithdrawn/currenttermpaidnotclawedback; shiftsinsufficientfullbalance; bookfundroleallocated/commonpurchaseonly; privatefamilycontactcontinues
 home-ports: Hảo117partialhandimprovement/noextendedbrinework+weavingnetincome; slowchargingpriceonebuyeragrees/otherspending; privatelettersnotpublic; Vạipasslotdeliveriescontinue+olderwaitclaimsunfinished
 next-ch121: arc05Thưviệnđáytriều;118missingannex=legitimatearchivetransferindex,NOTprovenpagecut; sourcecontractoriginalatbottomtidalarchive; officialaccessrequestaccepted120/appointmentonly,NOTtraveled/notarchaeologyyet; protectclinicalprivacy+sealedcoreannex; Do suspension/Ngạnremainingtuition/KếtVănlimitscontinue; noLậpTrậnbeforetraining
+
+outline-extension-batch6: target300/arcs09-10 appended after originalarc08postsettlement; arcs01-08 byte-equivalentJSONfields; previous240target/8arcnotes historical; arcs06-10unspent; batch6chapterauthoringNOTstartedforTHISserial; chapter1-120readthroughNOTclaimed; next-ch121aboveCONTROLLING; next-ch151pointermustwaituntil150actuallyauthored

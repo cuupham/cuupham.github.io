@@ -1,0 +1,3362 @@
+{
+  "format": "agent-only",
+  "base": "5fad7b97ddf9e12871249cca12046d8d4e20c8c4",
+  "frozenChapterCount": 360,
+  "chapters": [
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-1.js",
+      "sha256": "fe9cb4fd6552cb3557984e2eb4980f22d7fdcd5a8858cc28a0f28beee3fcb1b4",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-2.js",
+      "sha256": "58c99df4ef444d2eb21b0e5729b3959cf9ee80ca258b44d26118357585aef84e",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-3.js",
+      "sha256": "6a1d2ad3ecf1286bc0a135600a456eb8dfd6f83fcb2edc9fa6d0fe3529f38711",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-4.js",
+      "sha256": "ebfc8872b0177ab0a0aa5cc53b89939f479651e9cbc110f4ea81241c3c151e54",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-5.js",
+      "sha256": "b7e379274fa0d5a32b8e4152bc7342d52592ca07c84c723e8fa52bb5c3a495ff",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-6.js",
+      "sha256": "e7226da1fa33d7d2a7a55ab5f1c9c549edaf7ad82a2d35bb802c75a93bae373a",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-7.js",
+      "sha256": "3ce5e67bc4b76e2fba45f218b1170e0aa057e5f334cd9b19a5eb65d9d221011d",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-8.js",
+      "sha256": "24e9e9d4d1360a2677b8f383b20f7cdee57fbc58563ae055fe7233ae6763b194",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-9.js",
+      "sha256": "66ec6610eb64257459c65a62adc8000060f0f45ec6df4b8106036369ba4e1424",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-10.js",
+      "sha256": "c72992505c4f8b3f1d306734893602cbbe98a3cb7b40eb82c341e62c0de32204",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-11.js",
+      "sha256": "e4ac85319056eaaf8404b59c5213e4cc2405db4d2a1007abbf1964f5ded4e589",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-12.js",
+      "sha256": "d168491dbf745c6fa052aa13f97792a2d17a27b4cb1ef46b1da90d88779a852d",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-13.js",
+      "sha256": "92df5089ed5cbadc2b68d1e578d8f374c1ef60d1c282c41ce86fc34c0efc40b6",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-14.js",
+      "sha256": "cc98063429dded55a9afbca2004402c3b5c803902029f60e2ca0232ce4240443",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-15.js",
+      "sha256": "28a96b6b66aab6329ebfb52ee0788664dba2d49ee2c923e304c83878d8de0bc4",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-16.js",
+      "sha256": "712199e6bcf802cf7a08c1024a7982faefdde4fe5f2d10d2f5f2ea31f6e9ff9b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-17.js",
+      "sha256": "954a2fd4aff672deb02ea91c69a9c46ba1af7fbac19d21c40d8493dfc721b080",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-18.js",
+      "sha256": "45a573cf79ff63aa92ac11f5d57ee4e6af40c678d112878340a6d3d2a27608a8",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-19.js",
+      "sha256": "09e195bcb9df3eddc3872548d6b4190ae985e8912f98947cc706a63a953d953e",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-20.js",
+      "sha256": "635b05a0aa2f30c11d0d8e54eb62f26afdc02add85ce6e33907fa3efa0242e45",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-21.js",
+      "sha256": "da63621f8fd9dc295048c34a54b4299cfe832f772eba47eed086067f52d47e93",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-22.js",
+      "sha256": "365c251c5c13319ae38869a50f7cf8365d475e520a711f3b1ada5176ba0e5964",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-23.js",
+      "sha256": "75a2c70e2af82fe2b9d747962fd5a03fc533d4c7549b38d2937f666242f48d67",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-24.js",
+      "sha256": "76ceb074f554d6d6398020b93e327b9d0b82c9549bab374f83cb02cca3a3e5ff",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-25.js",
+      "sha256": "2ac199080fc9fe6cc3227a06b2a0b8457ff2b5158c55947d7bdc093e9ece380c",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-26.js",
+      "sha256": "1b8ce469898114ce4f894ed2b8d0b7ce2d0c79b056e601620047ee5eaa429795",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-27.js",
+      "sha256": "a5331fda720bec58401d1907ff138e35894e3e650a22c7249fa0fa22fde01a22",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-28.js",
+      "sha256": "79a8f1f1b17a39cc4c9a37ad3a4d2bcddbfdc2d021cffbc780d353f82671e94e",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-29.js",
+      "sha256": "998c8a3c12c203de61c52f1ff6a2baa24300f346efbea3932b59a91443d7c72b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-30.js",
+      "sha256": "fa96e34d4884d12dafe96fb1c2da4f466bbbbcc14decda7c3c51ba79a7e72519",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-31.js",
+      "sha256": "3c5460f0d2437545f764251fdeb53ac1a84d31a28b4053cc10d9dd842529b25c",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-32.js",
+      "sha256": "5668d8a2eafd5e19ab4b9f182e257ff6d09d44aaa66fba0ff6f9594f82d1a2f8",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-33.js",
+      "sha256": "eca8c3e17505cf03f14fb9f844ebde7e7a17dc82a5b8cf389a0551799680f18b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-34.js",
+      "sha256": "f7f13c01224ef6195e6093c678617a09487e691241dc13c4648b503f80270ef4",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-35.js",
+      "sha256": "559286dbf073d3a1480c7389fda143f72be5d978b94c6090ebc7c5825257a2fd",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-36.js",
+      "sha256": "1031f532fd456705ccddde412ee75682e27d4dce36581dc3fea78a4dcab33c3b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-37.js",
+      "sha256": "dda980e67073e37de427906397548503dd0d3ce84deeaa9e1136cbd959f212b6",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-38.js",
+      "sha256": "450f1c35d82a53ccf5b7725200649428b0582fbf0760e3e455b24ef34816461b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-39.js",
+      "sha256": "ca98ebda74fcade451cd55adc8c521196a10f46e51c682bd0d0d92b077a95073",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-40.js",
+      "sha256": "010da4a517e73648f6225ff1d7a7783fef664895f76cca4d1f814941becef3e3",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-41.js",
+      "sha256": "9a28e97b35677b9e1c4a55ee3255905c11908cee25824ee2172565ab659498e1",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-42.js",
+      "sha256": "3c985d5b7b39991b616278d781e0b5397d93edd3aa2707bdf75a87170b004639",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-43.js",
+      "sha256": "68b19a240076219b7b6b17cd72f710f3d766e0d9ebd351009fffa1016461179a",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-44.js",
+      "sha256": "c763c6aee2eb55d311a7271b13cbd2b28801bddbaac20a5ea0da1a15b693ebe2",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-45.js",
+      "sha256": "a6e3816819723ad42e6abc19e7fda364211c3c14657bb6c1b9999b985c35be11",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-46.js",
+      "sha256": "4297fcf84b48ffd29971820358569cd5eeba2a9ac25bdc9bff057f695d2620d8",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-47.js",
+      "sha256": "c850dbf04bc02a41883b7861332b4c8f559922700357ff9c8293b69e6728a22a",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-48.js",
+      "sha256": "96f17c3e57fc9fbf1caa24a970f296d477e97ba4bb2e254e39df6d63527fb652",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-49.js",
+      "sha256": "7f1a3f8ca26c2c474ac24d59f5743ab0b93b12224763b6c7ab564d08b2373de6",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-50.js",
+      "sha256": "bed87fb2b87102af41a168bd38f55d7421825366076c9edd58d4a7190872795c",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-51.js",
+      "sha256": "693447dea7c474adb00a02efca7ac7ab91f80df11c6da2e877603ba71b545833",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-52.js",
+      "sha256": "6c0d8cb46e6f8f816536efb26a6ab2be6dd309c70a824dfd2be2d69f77742951",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-53.js",
+      "sha256": "0d3004c01d971d45b9fcf6f8135e4a73bfd9cab9f3a52916157119dfb680c2ad",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-54.js",
+      "sha256": "0048e8fb815729779698c7152227f7ddde7ed156eb9657c0cb51920be793f54b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-55.js",
+      "sha256": "5364a9bbe84eb85e79aa0b8f983e5020e8fa76b616af142e47d28c0943f426d3",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-56.js",
+      "sha256": "a10951f78312b219720f788613d068494ca3024865c3a0158efc80d9adbe27ae",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-57.js",
+      "sha256": "7593c48886b4031031ce003f87cfa113c516839c9f5567ea2ff01fc7919e3d77",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-58.js",
+      "sha256": "b8e16b43adfed79047f8989b3edc621ac8a20e1170e3f9beecb9de5c454e545f",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-59.js",
+      "sha256": "803e8f86466f117b36ad357e35085c952190f478dbaca21e91a4e7dcfc95cea3",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-60.js",
+      "sha256": "257920434b5f7d01f69efe0c268448c83ce2ed36900fd3c977d60416dcb9d4c6",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-61.js",
+      "sha256": "7af7d5c095167a5f6b8f0bcae14d1300b7bd11d1c90a70640a2139c259eb0911",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-62.js",
+      "sha256": "4ec83161c640081e6dd8ca789c87556101af4b05c5e6f0ea3bebf8573aa2bdc1",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-63.js",
+      "sha256": "248acfa7fd287272f39b0956a54bc1dcceb4b247b96faf6f3612ab45fa481e64",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-64.js",
+      "sha256": "7136cea7b73235cd3e9e056f45cbab6cc586d294f1cb14b760527c1a28a36e54",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-65.js",
+      "sha256": "c13dffff8a293544be049a9c7cf4b1466171457746a47ca6b5a07ddeb0f2d789",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-66.js",
+      "sha256": "131b6bb4a212b9ab2c477327071310fb00db7ec5efd09882424a8f7196d80959",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-67.js",
+      "sha256": "44e9e7af09d62d05df20be62855d9a28624d61dc5fac4bfffa06b47850c8df7a",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-68.js",
+      "sha256": "889707837cac80293db2d55805da71cd0b8b0e590981869901b048cf202d27d4",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-69.js",
+      "sha256": "8acc3c97c80163e07b9e73bc4a0372da1709726d5ed15bd414d8c67ec236d337",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-70.js",
+      "sha256": "023e7ce24aeb458bcd7842a53cfaccff6c9fa980c34f606513cfffdc27110c43",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-71.js",
+      "sha256": "b583906eebd245261983a5b07a4718500a4534062450a1667a794887bd1dcd92",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-72.js",
+      "sha256": "dcbee5a08ca10ef78e8f47acabe0ae8d759a43076a93bc3ad2981bd0be2b4098",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-73.js",
+      "sha256": "bfc97436694d89eecd9796d329ec60fd6886308c57a7b9702dc243e3df418c8e",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-74.js",
+      "sha256": "09b8d3e512d88e73c6f4f9ab7221aa922ca10a163601b77fd900ce9e0ce9cb40",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-75.js",
+      "sha256": "7f3c38e98d0f14648c6351d1f423cf757dd8eef72eca59619baedf7baa27e7f3",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-76.js",
+      "sha256": "8a30425231a36f57d9f7ddfa1ee9ca7b64a41cf0c898f78826ace660af2070f4",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-77.js",
+      "sha256": "8e8cbe2367c2a3c7264a5e98819dc7d49a4096d563d3c9566d82014ed8873163",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-78.js",
+      "sha256": "c70db0da37da2e5679d719307223a73f4d3e9c6f246d520b5df1661bbac06a53",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-79.js",
+      "sha256": "ae3f61020e863bd3e2841806d9935b9b66475360d1d27a9e4113848253fe5454",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-80.js",
+      "sha256": "0d83443843d079cdb0637f2931ce4126a3af9dce791f6befb13d210fb021d5c7",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-81.js",
+      "sha256": "dc2a0db7d122757c63f53b3a11bbce2ee8a20f0cdac0ab783f2669a418ca3e2a",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-82.js",
+      "sha256": "7f8f2b3f18a604a05436c31d42b926cbb50e5804fe2f9aaae064586140456326",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-83.js",
+      "sha256": "2928ff64a181cc6807fda01740a25e8849067ff53dd63287538c5107576764e5",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-84.js",
+      "sha256": "4c0109403daba32df778be92bfd1c7d673b3c9a4f9e94d1acb4f081c951a292b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-85.js",
+      "sha256": "8d73f5ada5ab3fe169ab5b48624a7586aaac7b6b72f66cca38d06beb6c6d3b1d",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-86.js",
+      "sha256": "0329e381a028538c6e5698473b0e3ef70eb2c158d585a11d406acdb227ea4a2d",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-87.js",
+      "sha256": "bf675e80a47a83f596d7884da02560c7fb299ebd8463493426bb51e0a0016432",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-88.js",
+      "sha256": "9f4c03137fd4b3c9553a13049679080d3704328a58b1e65c58ec494d8ada589e",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-89.js",
+      "sha256": "3c057a1bd9e2b9203a50eb23ab6cbdd914a90d134090bb32ee5b663fcdecce67",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-90.js",
+      "sha256": "510cee98f647b21ec02fde41bb482d1371853ebd5cddf8f985cff48d0e97644f",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-91.js",
+      "sha256": "eb4ba85b9df06000e56c2f12ca6710b49efb373d774a8b5ad7e6d40d929a5fa5",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-92.js",
+      "sha256": "4a0881368e47b357e420bb60620987a52a689d36bd9acaa0cfdf27f0c484c34c",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-93.js",
+      "sha256": "4969f54c6133d3a8709f5dee9996f3f6b817030937d018cf40cd96ed87e21ac1",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-94.js",
+      "sha256": "0d91cf407f7c787bbc87ff5ad54b90dd998aa204961b1b505f2fe3e99c766dd4",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-95.js",
+      "sha256": "ccf99d287673b5b280ea68eb44ace471a4784701c6a23c4abfbefd244f866466",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-96.js",
+      "sha256": "6ff85b68310326a980c929fb4301e1177fcf7d71226aa556707c2b47d30ea7f1",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-97.js",
+      "sha256": "a0602b17a445f95b8d40c47fb6a3caf95b39832d8451c396ea45324ae59ecee2",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-98.js",
+      "sha256": "2c7248a40f2937c630b2cfc245d09035b570458221676d46aeddeefaa13e065f",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-99.js",
+      "sha256": "1506d1ff6cf411acef4cbc7b5b3ee2fac3107befa380903352a1f417daeb9a70",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-100.js",
+      "sha256": "c8f8b1417a2345c452753831b2356ee3836850a24e3bf2d5361284a7d1c8f47b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-101.js",
+      "sha256": "aa9f226f23532b6a0ba16cae6ee81d2a5c8458e1f245396dbd02f38864bd675d",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-102.js",
+      "sha256": "75bd55b0302715fb176953e94a0bda185c62de13522fc9678337ce337f70015b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-103.js",
+      "sha256": "ea597c9ec7b8ef39fc20a5e04e09161a55986787988e96afaa51d1b55fd02fb3",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-104.js",
+      "sha256": "73f970d6973380bb9c25080de2bfbbd992d13d2957b5f62f3afdba9fcf9a66b8",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-105.js",
+      "sha256": "bbba8a2d9d45af649f9bc9a983f4980e31585014fac49d988221a525b53c02ad",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-106.js",
+      "sha256": "6e5236e462259babae77f3415df19b8ebbbbd49894b5d4026dfe8be69bc6ae54",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-107.js",
+      "sha256": "c6a365449857a0e0cf915dc7668bd28d9d9a5e4e7890b44251ec4d402d03bb90",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-108.js",
+      "sha256": "2a313f52ddd73120eb25aa164991f17f03fc95eb016313ba1640d377dc40112f",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-109.js",
+      "sha256": "7163204b2acd2aeee55996308753ed9ff09362a207de576ddc80e0267276cd0b",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-110.js",
+      "sha256": "1fc095bf131567ba6cc8acaee79b4bf783f5eb0ebdfd1d9c84f0df57fa38a69e",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-111.js",
+      "sha256": "98c72b698e9078dc50380a2eb256af551069c46a63d2462f6b6cca5b83baf5ad",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-112.js",
+      "sha256": "de7bdfe34239818877c88c08fa786972f2ceeb152fa022370ce2083510df19b1",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-113.js",
+      "sha256": "88ab11d4a268218537ea13271cb85813d3efcd7baf616aae6ff3d14d52fcd3ee",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-114.js",
+      "sha256": "be68cd898463d904d45cb00af6ba664d2edfaef768a1ad1743cb4c2fc84d9806",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-115.js",
+      "sha256": "ccd0096d9ed75398c6b30de9dbaa424443336aee82abf2aa10f66464bba19f53",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-116.js",
+      "sha256": "250d7a811445241f5274602fb39defc67a6b640cc317b5fc62fdd8e9a1b45cc2",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-117.js",
+      "sha256": "eab81a386047d6287a79c654aae913447ab87e3ffccae6820b4e03ca3873be25",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-118.js",
+      "sha256": "77999220f639166d83e0136860eeb233acab75bff3bbfd79596a40dfefef1403",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-119.js",
+      "sha256": "1fbf3f801be50829aaef3ebd3687ad388b6f06f153a79bc9ae98dad06c9f45dd",
+      "equal": true
+    },
+    {
+      "path": "data/nguoi-vay-trong-luong/tap-1/chuong-120.js",
+      "sha256": "219ddeb2b2cd02e7cea392404ae74466d3fb24b6bbba1a605331e2eed13de577",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-1.js",
+      "sha256": "3454efa7703dfc74567e5e96daa79be4bb49c227cbed0287aceb42a51a328c2d",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-2.js",
+      "sha256": "0244bd1ec963a4838dd7dc8892459aeaf2ce4f3c3436b89df354174b798c3ad5",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-3.js",
+      "sha256": "3511a0b6e9957578656ab8b3b60291fd71048c7643005a44ae461e3b660dd720",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-4.js",
+      "sha256": "1f963d4ccb48ae8f12d078775d990ef9a1a74c14717a5882bb5319d4f79728c8",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-5.js",
+      "sha256": "983d8fdf1b9fbe61144824ca884fc42d50c0e382e4b4712a6c970ce7603a1ad2",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-6.js",
+      "sha256": "e10df3450763eb54e4472f44cb4afc5abf0d87a6aaf83605fe3e0d788945ece5",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-7.js",
+      "sha256": "44d72750826b97cdf41b561b575395ed7ce1d95403bed67b8ab194a16eb8c206",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-8.js",
+      "sha256": "3927be063cb80159f94deb256e8654698a022e8e0444dd6b833eb64eed42acbd",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-9.js",
+      "sha256": "5778efca449eea91644697e8306d7f971545d0135c879dd36990b533ce0b97ad",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-10.js",
+      "sha256": "c6b5c45d06808cb3f159bc8b2a0a566ab1d9f90c2542da066db8a83fc34d0c4e",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-11.js",
+      "sha256": "bfbfc26f3425f9a62eb2d7d572ff9e1b96af99294a75f3483d6f75753ca41f11",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-12.js",
+      "sha256": "8aea9c7879a1e45814134e2c292594c5bffa4dc4852b6e8c86c5f9094ff045e6",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-13.js",
+      "sha256": "46a476928e35bcaf06bb8d8a0f96a32675b6d2964bc90ea79c1dfa8afe4dab1a",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-14.js",
+      "sha256": "744653d3d22fbeb15b6617ee48c20e467d36d75e243ed693ddb2ee79452841b8",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-15.js",
+      "sha256": "a432da914d4e3292343507a188c29a86b53ae75f2ab3034b2844df90a643a7fc",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-16.js",
+      "sha256": "53ead354fd8c1fbbbc781758650b0298031b17d8292bba51ca1f88edc70392c8",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-17.js",
+      "sha256": "5d6daa7a1f78c75bbd7698442e03a2b5e794a505ee6bc538bd7ac7562692929d",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-18.js",
+      "sha256": "9131e18440b7261497009f040efaa1f9ea36361548910b3ff011c42daed07200",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-19.js",
+      "sha256": "a6ee99e8d504742d67eed6537307767c9cd36dc57b2e23800012b82708870e4e",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-20.js",
+      "sha256": "06e138fce3789db1aafaba5fb26c558c9a02ecac7b48e08487e084d7d724eace",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-21.js",
+      "sha256": "c468a65a291caff95add5f7949ee010dbab4929c3c2b3bd7db49195e2a315955",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-22.js",
+      "sha256": "418bc8cbb4014759a053b5f15b3323a141ccc893fbbc3e1eda0ebbc03e57dbd2",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-23.js",
+      "sha256": "2d040f072dee55442cb77f8292b8cba0e6ac58a44f8046bcaa047f74aa899995",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-24.js",
+      "sha256": "7a47f729107ddd1ef4849d04be934bc6143efeeeae5eff60f425723ef347b1f3",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-25.js",
+      "sha256": "2dac3f27fe428fd186a5a01979d014b806c0c0ee3d4fff60e2124c32b99dac64",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-26.js",
+      "sha256": "ef9d2721e175c2d04d9cdee3913f252227b13579a3ee452ead6ad00fcb737a0b",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-27.js",
+      "sha256": "cdb21fc4bcc5600af74a22226f2e15cfd9b3e4a891458d795c939271758cdfde",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-28.js",
+      "sha256": "cbc8b10f4dffad0c4bf5d75dc9aadd25159cea8ab0f81faa64b71d8b87ec43eb",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-29.js",
+      "sha256": "e02b5e3eeacbd3a35491ad793b9c2df3f78b966f027297653b5918ccca6ca364",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-30.js",
+      "sha256": "d4f4b34180c0b4b39bda28314f3804de25733e462797e359cd60f357950146ad",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-31.js",
+      "sha256": "fd6e570f2b88fede3e0f843179d4c8cc2be77022580350255ff52927fc735341",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-32.js",
+      "sha256": "37be0d2a53299260f45a2a8e8ce04363a98acf47ae03d77f62d41831421e1ff1",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-33.js",
+      "sha256": "1df3ae840f4512e8d4fbee4706040cf1685a56ec35d3736d73ee224ef87fc3b8",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-34.js",
+      "sha256": "f5cbed3f7886f81159a18f8f2b2f7095ea904be2fba8dbaedadc61129baa06b0",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-35.js",
+      "sha256": "a98cd77589147973d6ba5c2a45ca88990323f4d341d8ff4d50c98f9e44bde955",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-36.js",
+      "sha256": "f4be13cd436729481e6a8ea5ccc55ef20130db1f1cca2538bfbcf8e7b63731d6",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-37.js",
+      "sha256": "cb30e81e059f1b2d8fab3978e30308413fc3013b2ad8017cee973b8c22e3d35e",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-38.js",
+      "sha256": "72c7da6db5d9a15f8f4a2c529f18c6deed13dbd1576bafdd8512b41f7b43b834",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-39.js",
+      "sha256": "e23b841d050d0f8cc891943fe205745a6d401e36bc6f30f53ee3bd878f7a3d33",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-40.js",
+      "sha256": "00791f50880c6d357dff50e2db3a1d163ccdb8466f78018ece503344df7f2a8c",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-41.js",
+      "sha256": "50006beb97ec4f21cf613e9d36a1dc14680e4b391d9ba79dcb28ddfdabdd2123",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-42.js",
+      "sha256": "2f08c9a46ca411930f37c7341ac54c6dcea1c8cde6c046b60f7b9c90ad661513",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-43.js",
+      "sha256": "e2deb6bdd65cb4a388b62d3ccd7ea6327b4bc457a16d540ac1bec661371f1ec9",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-44.js",
+      "sha256": "b24501181691fbc021d62557bb5bc5e00ab7d1a77f11aba65060464afd227cab",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-45.js",
+      "sha256": "b2933d3859423de336e3d51c7acf247a9ca943b1b680e189130c24e786176359",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-46.js",
+      "sha256": "3e42cac18e88c9c1512d2ca2602e2a72c4859b7db51c8f32ba6f0789fa6414e5",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-47.js",
+      "sha256": "5811dbc1825284d42f3479a9f5890c8837b39b9f7ed12135d01e215287c3e4ac",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-48.js",
+      "sha256": "f215c7085b486e385870c7e39b407b859374413cc3c505c446fb0e677a1d2480",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-49.js",
+      "sha256": "9d04c28d13708474e1554a118a8f9ada5797cc85953c02d261c42fb1510c35f3",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-50.js",
+      "sha256": "03cc66a4d0bcd0ad3cb0538b30684c9a0a1c4e722114844470220dec378969ab",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-51.js",
+      "sha256": "1f34395c22245cabb4ebd9613568558723c1141911f2dcafb9cdbdc1e6c2a139",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-52.js",
+      "sha256": "3af78ce1514829c41e7410eac0285bc2ba678d98d04aec9c5aecac94f8dd6cd1",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-53.js",
+      "sha256": "2ff32eff71b0f856f64586dd0cd22a20836ac8a56ed08e3713d269b9805e47f9",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-54.js",
+      "sha256": "9944f690f7a0adf2645c2341d9f0b928ab2e1b930cc47d24184e502e174aba86",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-55.js",
+      "sha256": "024c3b886df4ec02da87bf50a9b9ca458c496a9ffac2d8d173f3211ddfdb6c57",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-56.js",
+      "sha256": "f4d0c82303a82c3154843f56060e6989511b4e2c30ded4aee6a5bdd21a124894",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-57.js",
+      "sha256": "de7aad1837f4b230eec217907f175799dccd22ab4220d4f80e0c8a5ef14190b7",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-58.js",
+      "sha256": "6db2ddf1adabf99364ca5e2871b07c37fb58bffa43aa55a733ec092b0c0e908d",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-59.js",
+      "sha256": "d9c19f9ed7c3036ed66b09267265a53d9071a92800e88cd92fe9abe2223aab0c",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-60.js",
+      "sha256": "2250166306e63b56362f13ba5b40a9a7f11ee6c13edbd8843c41b27420bc10e9",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-61.js",
+      "sha256": "10710f65a75bd5604ad185663c18b8ed50ec56fbd6ededca96d3179a33f43093",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-62.js",
+      "sha256": "a263c43733cec1992d746b12696595603055280cb2de034b2adcb70c0cca9c9b",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-63.js",
+      "sha256": "1fb415a559a8eb76fd47d13a1b28b230934e9592e8cdb81ec384b1e80b74e754",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-64.js",
+      "sha256": "92846dba488ff477b12843c2b4b2cb9c636b673c40942291161577b81b9f47c7",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-65.js",
+      "sha256": "79832090efae47cdf752918c41843a3f5118e4fc6c9f0a5d1b4fffa9c4b1d93d",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-66.js",
+      "sha256": "134f4ae7374e1dd5e31c56795a0455b53c295a59ea63010433ff5a6889ec527f",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-67.js",
+      "sha256": "91df2cce65f976169387b1d76036ce95ec9264cd8e63004dd8dd2d93064d2aab",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-68.js",
+      "sha256": "00ef36574a213de21e5fc52c02610dfd2eff759f8f768c49194b55f4037397b6",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-69.js",
+      "sha256": "a3071dbabe643d8f48b9e7383516b6159dfc96cf3427e705caaffe5295f4a1f4",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-70.js",
+      "sha256": "4eaf5e6129722b19e05b409d9a41cb59d77da93b0a43ae8d98c87df01dd054b4",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-71.js",
+      "sha256": "7539e31c33ef915e836ed19063d04ab913c381676a9459b3a186d2597fb8a85c",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-72.js",
+      "sha256": "0ba169d140efbbe38af6a096596cbadee255101f42b563974d4dd0d19583675b",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-73.js",
+      "sha256": "2d05bc3fd9dc9d95f5b2acd95fad1c450142716e103031f5c66187064addd35c",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-74.js",
+      "sha256": "df6f30d55215ce7380608ff68a46ef544f2cd1721e684ab4dce5fd931dba162d",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-75.js",
+      "sha256": "91cb59d037d713a24b7ca525bc00b881d567a44375de42fad0afda195325c218",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-76.js",
+      "sha256": "1e32bdfc1e76d285e0ac6b98d05c00fe7d28a20cab8b54096ac167c749b4df38",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-77.js",
+      "sha256": "ae3c9624547cf1211893522b68cb07186935573d5e7ea52ed12d88f8a7cb583b",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-78.js",
+      "sha256": "42f6883226210a17e1736c9e577d36dc0f4afa5765e9bf08820ad781bc0f48bd",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-79.js",
+      "sha256": "b64b131b035bcd1cb67e9392fa7862402beacee049b63f6c3811f21003ec4fbd",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-80.js",
+      "sha256": "c68666246a4365e0a43e57e6c4049eb9356f323614b38fe58ddcada6a668c1f3",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-81.js",
+      "sha256": "24d0f8004b9b4a0b4ad82e214938a3b3e4b9a13c17be2c82d17fd26e47033980",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-82.js",
+      "sha256": "0420d5aaffb699907b9485ca70fa76229881702f99e0981fd92b6e5ddc52d8a3",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-83.js",
+      "sha256": "ec5216275e299e04678a03a98e8b3e0875bb011d959a267aa204b209a3ed9def",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-84.js",
+      "sha256": "8bff0b7791a707631fbe6c0736f7298ebc1b5c4efaba556497e69eff36fa3b85",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-85.js",
+      "sha256": "f99e9f787772dbd89445d5c9befa94a6648bd848bb138156dcb63a0370ed8a4c",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-86.js",
+      "sha256": "64c3137547e682837e8cd690fd8e7628b3ed8f5374499ec436d93b80c5f099ac",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-87.js",
+      "sha256": "521fd2b0d1a22a7c608f4e765145b3012ba8df13236ee53169e2565c1cf4b5bc",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-88.js",
+      "sha256": "6d1af23e296535c61da065689531dfe29dca391190461163e3262c707f7f1030",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-89.js",
+      "sha256": "04d50fa4869d5fad794cfcb0824c1ba0ab699f6eb87f8e387962bcea57e6a396",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-90.js",
+      "sha256": "a7ff2c9b5731100606add5847b57ccbc34ba19b9e06d0d8d160826a8d39ad87d",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-91.js",
+      "sha256": "88708a65787d8142ce1d2f465b8a77810945c0585ccf5d78d385aed4a39d019f",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-92.js",
+      "sha256": "afbab8e78d5c45a4144fbb94b6ff7d4b89c7f4a29927d616a77dbbb9eabf2e9a",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-93.js",
+      "sha256": "0838172f364162607cce8475d6afe7b2f9bb9314af7d6cf8450ca3525d1ca232",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-94.js",
+      "sha256": "ff9aa82c7e8822d4fc85d9049c2c07f475b9828a402971d49aaab07e9d7b15fc",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-95.js",
+      "sha256": "b8b003a7d904494712cd1f6bb7c35e906952c6a58d7fcbc5f0fde417cbf516ea",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-96.js",
+      "sha256": "56bd49ae55d9ae93d84771dd65ad83ba046dba575ca122dff6a59b38d11b7b7a",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-97.js",
+      "sha256": "ed72a4a10b70c51f4a2e5dddd20dbc0c215f3e23db83f1aa2414e31672643e04",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-98.js",
+      "sha256": "97ace5e27139befedbaab49db52217a2254410df35ab155f4b02b167660195e2",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-99.js",
+      "sha256": "6134841d5f9093450dc0eaade4773f9b63df69f4cd4b1e0dac873eea5a23a7b0",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-100.js",
+      "sha256": "da563dfb3cc0902cc16b420dc304ea378a2f5d3c0709802ffd29033422a052c4",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-101.js",
+      "sha256": "183c9a2ca4905a371ddd3990a197b5437fcf406c2c70ba38b16d8a2df10a6bd2",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-102.js",
+      "sha256": "af2e2eb5aeaf45165cae53163cf209d62a214d635233fd313f7ffa20ae020cbe",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-103.js",
+      "sha256": "e4f628d24e6e6e40d37685a715e7041663157a3afa2c4bfb251f4d4b273cc7e9",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-104.js",
+      "sha256": "19dbd732edb2ce6efe0935d7ea3c173d66ce986752a67d23226c65bc5eea3d91",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-105.js",
+      "sha256": "43a5409d5d4ae0d801bb216270a9a1a15c1d3f4eb1db1ae5ea2facf1c66b1040",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-106.js",
+      "sha256": "cada493e1747cf1ed91c10d4583cc5e3cfac9c2cdb8b0a1bfa9986b1eb1d2f4b",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-107.js",
+      "sha256": "3fde416c04f08a0c764a17f8e3fa7bf6c2173b3dc97f8c94b7b0cf03e9533211",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-108.js",
+      "sha256": "afd03686979c66ef828ba8d8ef07d63d869f04f5531dd8f62a45d596c8572a93",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-109.js",
+      "sha256": "e0e7afdd9667de02362645b84df8cac068e198a79dd052f948559486db27746f",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-110.js",
+      "sha256": "cf986ad3c3a37aa7414e368788f0e40e5a27078ff50441b29fd7869d90dde44e",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-111.js",
+      "sha256": "c51b314649ce569b853e73f89e09abae2023d3a0d5b595b9704ea129c5609561",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-112.js",
+      "sha256": "a88e92156b48ee9e7f58c6eea912ca4ca001e12b99297ab3054b774487b8b4eb",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-113.js",
+      "sha256": "09045de62a671a741389396c99dcd042a0e00fce00174bcc1fd130d4dd953beb",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-114.js",
+      "sha256": "21c6f5dcf5722fd4cec67262129b1bbe1cf8bf8871d72fbaa67511eddf5886ed",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-115.js",
+      "sha256": "63e93c71da48d81b9f3cebcf37429774887232307eaae42297df5f8865627ee4",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-116.js",
+      "sha256": "b332c107995d0228d814ce0629b610902b306f442bf6bf796b2c859a6e3f3552",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-117.js",
+      "sha256": "d6c600d1a797c41767e9d790d65310858341f80362c6b880bff16374a2e91c35",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-118.js",
+      "sha256": "5a6dad48baa4bf2a49d470ed7029b8328aa9ef3a4d976b482411d1df0b775b0b",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-119.js",
+      "sha256": "b0434493d21b236ebf64b128a10cb779eeb21207e30320f44e42f59e0e732006",
+      "equal": true
+    },
+    {
+      "path": "data/hoc-vien-muoi-den/tap-1/chuong-120.js",
+      "sha256": "e5f02b5c665d646740928d682490f3ee3afaaf4fd87275e24826f5ce94cbdff8",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-1.js",
+      "sha256": "8dbd07234e04e9f30badd4cf750f43987a4a0b3a6487abf42fb5169dba981de3",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-2.js",
+      "sha256": "2ba518db506c51cf4cacabfa3e1826373d8105c4f4cd83396cc855d087b29afc",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-3.js",
+      "sha256": "c4d3f086d971ddcb515cf62b815c71408bef9c31eb384e791f116d0eba0d21fc",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-4.js",
+      "sha256": "0c8833dafe446191dbdd9ee358c8414f594eb84cf40e1c6464665a03e101e62e",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-5.js",
+      "sha256": "436663f85012010ee86d124a0ae0ad91df2b932ebe507ff2a9843cab9a1e2ea4",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-6.js",
+      "sha256": "1f4a1b1f92ea82cf4d55feaba865afbde3e0a66e84f6db526f6c2ea594d50c5d",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-7.js",
+      "sha256": "09826e9d9a97e45cb57a5a7eaf95730c9c2cb70439f50773cd82066484ec1854",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-8.js",
+      "sha256": "4faa7557568809c20f58538052ab5de09a70697f8a6d066a9075e4bf15466d93",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-9.js",
+      "sha256": "662dfae188e27d3ed1b57a8c1b0ebec3a63e8bbcc6c86c2ceab4ae64967f4ebb",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-10.js",
+      "sha256": "1ffc748c244331d2033529e4e59a8b1c770fe5be5e9cf15af8d694524b3b1fd1",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-11.js",
+      "sha256": "f049f36950b4c92723c9b0c2ff01f032d72178b3a697cb32444a156b735ae1c6",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-12.js",
+      "sha256": "23d32227a6303199eadb94d94347afce813b7035277d8916eed2802207afeb61",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-13.js",
+      "sha256": "50e950847bc665b4974ea539a03a1ae08b75da842e4dc5e4e4df218a1d771a43",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-14.js",
+      "sha256": "c6647a4de82fbdfcd9904ac82a171baef05f8a1894d3b889153c265ced232a6c",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-15.js",
+      "sha256": "aa06eb6e95e9c71aba9e330f6d61799a95710944ebefb2279740dc9a032b8094",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-16.js",
+      "sha256": "eb1a88dff1c00c8dc1831a93dc81c0236bf74262366dc89c9cd93fa8ce331d6f",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-17.js",
+      "sha256": "c0046bf9c60812c1115bffedf16c2462be5e97e6e0740387f4079b5ecfe47a10",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-18.js",
+      "sha256": "ba230b42ecf837aec87a6a5c919eed2854627b358aa1e8e06fb40078b2242f41",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-19.js",
+      "sha256": "e2e950933538e997462d6178dea6627458a6364286cb4b4c593a0f31f3660c25",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-20.js",
+      "sha256": "a106d97cb27ef95d571aabd25c96df19336283d1d60f1c655e9773edbe0eb594",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-21.js",
+      "sha256": "f074195502edc23277edd4a807c199183fd86df6233d965abb79b5720b4372bc",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-22.js",
+      "sha256": "0c81fea1974e3e859a30b627fd8f5c440d7d5d66d8fbde472ce83f8336546319",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-23.js",
+      "sha256": "93c56eb7814051f1082495eb85660c13cc12593a1d05855e870b8555184b2688",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-24.js",
+      "sha256": "6ed862172ff1b4bfa9ac10490f1c397006b15c7d185e48304b11c98f471dc23f",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-25.js",
+      "sha256": "3db520acdc2088c8c747e39107dcd3b794d1d8adf70f8c342624e92a989dfd7d",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-26.js",
+      "sha256": "0899f0f45982a21475f66b28ee08bdc9e6170b1828a2ccb7b2c2b74845839dab",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-27.js",
+      "sha256": "015146b22d2ec972f8bdf5fab2e68c897b209a238e7bb496e7ea2644d73d2881",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-28.js",
+      "sha256": "5eaff7cdfcee4684b56a2b8a5da4a471b3410e05935b2014a530dfe37be8acef",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-29.js",
+      "sha256": "090e05ec6de4650946fe6d1c54bb6e5bd2cee58491f54bfe3f984b4434e1a735",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-30.js",
+      "sha256": "803fd6f9c54d72768b42039bfcc96e6114f9faa92573b4e63b709824042a2d97",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-31.js",
+      "sha256": "faa067220e0221048bc2a53ecc1f0f7066d0938e92b24e4bef8910c8c1497f8b",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-32.js",
+      "sha256": "a06fca82f5b878c407444e5391e0107ac763ab65de4488476a35e8b071323ded",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-33.js",
+      "sha256": "9c661f4358ab0b2292ba9261af2942fabd795e25b7a8e20f5fc79724ae349645",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-34.js",
+      "sha256": "7aa39a1b0302b1ccb3354db23f29bf848c33f8140a44d0977af72c9b094d03ad",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-35.js",
+      "sha256": "b98f14c7e37536eda002bb526da548090974181cf4ee140957c1b77f5fd0cdb1",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-36.js",
+      "sha256": "829ccc6ff5e621286f983739010e5751a35909125a74d33f1b25eb1c15614424",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-37.js",
+      "sha256": "e491083eb7c75deb6c9097e1e248ce44c17c274b534bc742dc704b6ca55b8d60",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-38.js",
+      "sha256": "1b6336519c6d257eb369d5b72a072597efd19e9a6eaf30b29e5546ed2ec5291a",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-39.js",
+      "sha256": "a9e3d0bcc65bff8d93ff0a7b237f1f936a53c157f7b5fdf8e3618fdb5acdd964",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-40.js",
+      "sha256": "bb753ebed5b3699d4a81cf628753d4fb0ae72b49dbee926a4c98d39de8282594",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-41.js",
+      "sha256": "6ee7269c581a0d47d3b4b744df656776c0019775cae45d2236b70e496a16a024",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-42.js",
+      "sha256": "4dac173a6ad425b077702a808658b3b5ed8f5195600a6b7e447c2a406cbfbfaf",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-43.js",
+      "sha256": "19404170231d89b2bbb0a4e607e09d8e8231cdb1955a3a14011f3f3d76f97b6b",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-44.js",
+      "sha256": "3952e328d48963e600252aa21bc4e79234066e455f9f6301022abafb4a288747",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-45.js",
+      "sha256": "69ca285dc18bb9f3f0aac9c8726754f1471921fd3d3bf951bf8bac7f9d881645",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-46.js",
+      "sha256": "5c09b2753f210651918b498541dd3df283a8b551a88de8ad0e74bd3983be3c22",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-47.js",
+      "sha256": "7d7dd1a3f9825dc1c98747a3c845f23ba6b14b0f69f2912e4381eefb930c783f",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-48.js",
+      "sha256": "c5b82c22981954e5fbc5ff73b84dfb4d1e8d413d05168e8225ee0ae660b12b46",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-49.js",
+      "sha256": "61f1665f52b85c46813301009ca9c79d033f3f680319512e21551f15c512c01d",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-50.js",
+      "sha256": "c7d4ab0ed9e989adf772ff3e812f867ada152cad971c8443e0af4632628b7253",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-51.js",
+      "sha256": "7304d128e997ed88dd6d97f4b11b52b72e71ccb755980cb7ca5a5be46e98dcf4",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-52.js",
+      "sha256": "ac066573131453edfaace5182abeba49c99ee4a585bf82c76819199e498d9ef3",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-53.js",
+      "sha256": "efbd653224abd4acc7b5089eee85c9510b13575740d8642b20f011e3602306c4",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-54.js",
+      "sha256": "7ea6df5aaeea7c2d7782df3e241b6485f345b82a69d510ec1b45c8140e660903",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-55.js",
+      "sha256": "a5eb70709365568f2ff0143ac2b5bd00be1a01bbe3d3d0f0cc6fd89ba91a15d7",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-56.js",
+      "sha256": "6f53c23b3198ccfb8f6651304c72bbc62b4a27b75e21cbccd66919e5ce9b0954",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-57.js",
+      "sha256": "5a320b8d971017f6369297f4eec4d9838c5084701cc65a9c87bbb1b30cca511d",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-58.js",
+      "sha256": "fa5ee265b0b8454a8f13f44841416f2e2e17c4cb6bdbebaab907ac22861057a0",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-59.js",
+      "sha256": "323ae0f3886d94c9a4357cddc1168fee5cdac0b8e673eb9bbd4b8ef086edc9c9",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-60.js",
+      "sha256": "0b2b4c9ece764113aadf1482ef3601551888e675d54c125e76be1ed46fb1e404",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-61.js",
+      "sha256": "02b4e708610bbad6acd8fe9f16e36031e516e81a37ade99de03c233b46b551b8",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-62.js",
+      "sha256": "5aa028638ccd2f7cfdeb6dd0c5c1d11413cd98a83f278b2f8798c6934d3d0498",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-63.js",
+      "sha256": "4e54e5fc3559fa792ee5543dba96c5f5005e39681d1b46c92ab129bbde18923d",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-64.js",
+      "sha256": "240b022c0fece3de47de6d9ef38be9dedcd1f3eada4ca5445d2b280d8e3a2dd7",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-65.js",
+      "sha256": "33a1e5a84a0c05387235901b1bb7923a9fa30d0588617c937bf72aab3f1d716b",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-66.js",
+      "sha256": "9ac86a80164d63482c7fec683c74e2295f5c382610206cf4e28e73a96d61a717",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-67.js",
+      "sha256": "53e360424703341615563b5ba7b9760c2986d1346ecc6e9c9f6dbfefc48a567f",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-68.js",
+      "sha256": "e5b0148ddd21852839eb2085c05eb60822d64ecadc49dc34eb35a8d3f974f354",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-69.js",
+      "sha256": "8dc23f38fba8a927757ea9b94e31546550c3a7913bcf5bd710e04642645600ba",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-70.js",
+      "sha256": "13812d504c984ec48c587f6b91b2bf54f24aa4b90472a250dc45d92e2d209fc6",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-71.js",
+      "sha256": "ec8ff771e2252899940be6c768453ae38669c1f52fc6cc163616548a5a775f44",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-72.js",
+      "sha256": "81da541b75cec6154e95dcccc9b59eed2ddab80e09cf34d497c2fc6aad296d38",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-73.js",
+      "sha256": "65541e0dc884e405a3234569090e05b86eb7f937189ffbeb14bf2e39f05e8322",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-74.js",
+      "sha256": "3f50983ead749b96c01f074c099ff7900fe5833b43ba6e7c2365e97eef667e5c",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-75.js",
+      "sha256": "08493ee59350e7e109745c31228c0e87d8d60fa15fae1297e5687805e06c8d0d",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-76.js",
+      "sha256": "68656cbd0c676cbf19b15fb0bb4e2f4ea2ebac5d4ad2fee7535dc2af88710b4c",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-77.js",
+      "sha256": "fe6609dfe9fc50cca8b703a029a4ec25ec0a91e816c5f8257e266ebc8209cb51",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-78.js",
+      "sha256": "70b1d2c829eada47d616632478eeb3f6b4738adaafca12b488badce05e1c17fe",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-79.js",
+      "sha256": "a35a18966153e850304a9f1bbe09c73b8ba5ec2a5423df0de8917cf036911d59",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-80.js",
+      "sha256": "3015e9bde0d86ba5a30d7910fe8062e3a790e01977c65a66592e4e61767a11f2",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-81.js",
+      "sha256": "0686187605386bf98bd6785043efe3d198f65510ad45b9d225444737d2ea2460",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-82.js",
+      "sha256": "852436cf8dd2f2401e22d84f44344c7d8454f3a8a3e29ebe3d6bd2489d5c0f4e",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-83.js",
+      "sha256": "1042d3e3aad2f8f0ffd228df85ec623ff2105aaf4e7a9e3f43bb696c167d4a29",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-84.js",
+      "sha256": "c8e6a297dcfd6f81073c962122c00012bcd8c88a1c7f2a3ae78cc878d0732046",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-85.js",
+      "sha256": "4a4b6a5a212bd8416b347f88936f85dbfc7497aaae4de72b3938dd649651d9bd",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-86.js",
+      "sha256": "436a8852e5e611dc66f017c5a1814dd546a24b2ae5ff4acadc54c66aedf53974",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-87.js",
+      "sha256": "8cdf98a50429058f9da11032409b88f31cfc81ecbd693c222565900638521e65",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-88.js",
+      "sha256": "663c05f13887be9aa8fe24899d4730bc22a17c563440ada86fadd1095b63bf41",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-89.js",
+      "sha256": "2824334728e2f88014f869bf038e55ad4df964cf38152378bcb30b09b41746ec",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-90.js",
+      "sha256": "9db1ae63ab7520e238b838bbf31fb51670b02c99a6697471f6817f30cd835197",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-91.js",
+      "sha256": "70a240c59fae55a44d692c4098718384ebceafdc8599a6bac5cf4c47ac88f350",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-92.js",
+      "sha256": "7709330a0a531f330c2138d3cb207e43ca8d3f0947fb1cdea36e533b8dc9cf61",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-93.js",
+      "sha256": "96eb28bcfcf108a4be4a026e788ac99a96f469ada11f1616210d002edba26ff1",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-94.js",
+      "sha256": "aab6f4aa168c18c1556b83b9c967356936865c6f914f5c0e0229826d4381f7e3",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-95.js",
+      "sha256": "58a80772e611aed22b8d2b18e77729b53b4cf9c18dede7169cb6913ea47ce4f5",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-96.js",
+      "sha256": "875022ca17dd2fb07f408543564956f45b008d87cae43d5265f0f96bba9f5345",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-97.js",
+      "sha256": "6b4c4c27647252917db1cff5684f1b3edb50bf3951c54d7a75542914ebd345f9",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-98.js",
+      "sha256": "930e80667dbe96685033580a45da6ccf191ac9ec3feb5690c35ab75c1765d585",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-99.js",
+      "sha256": "23ded6c641affd6a65b7608bab99c9b174589462888698a3a45159f4a3d1e30b",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-100.js",
+      "sha256": "5248a63f420cf9b6162897eba90707860bab1aa347889a7e3d2b093335acaea9",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-101.js",
+      "sha256": "f63dbe78ec362a3c23e0c1f0187e4a310b87892d9e40cb46cbd41db0ba2d49de",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-102.js",
+      "sha256": "38cd223aa036996a7f0aa07468ff48a3c0fdf64eb14b4b86b0937fdacaf43e23",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-103.js",
+      "sha256": "5dda555a79591c6173193af39dd919ce1f58eb52435c34c7d9ba1c00ac0920aa",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-104.js",
+      "sha256": "e931932cb3dac250ece8b75df03b0741e84a4d6354b1ccb1ed027e2fef68169f",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-105.js",
+      "sha256": "82ceaf1aec9ad3656888cdab66d9ac6b2de5fb9b0c3eacd66d3af316b00a4a4c",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-106.js",
+      "sha256": "3f6bf5f6059b31f242d7261460db394df3a6f96cf7bb5e36fbaa6a900fc3e42c",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-107.js",
+      "sha256": "d333739ff875781edd8093789095ed6de87fbc315364f17eb5aaedff0a00d93b",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-108.js",
+      "sha256": "c0ca54a0913f1586424cd456698e91e0cf1143ac743a40cea23d91a35b22a87e",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-109.js",
+      "sha256": "efc81234b1bb2a8a309eebd8e3367452ad798eb559d1b90944f1f8daecc255e3",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-110.js",
+      "sha256": "35a9e38340f007abdf17de1937ba549fb834feafe115dff47bbb65c8ac0e8f1e",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-111.js",
+      "sha256": "7bf6ff3429680443bf5187dca704ddd7f625865f611cd7ebf5f0c7405a13cd42",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-112.js",
+      "sha256": "8568c401cbdaae08d74aaf285be6fd2d3233320ffa47b55ed25fc4298568209c",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-113.js",
+      "sha256": "4bf542db20e45a2ed2cfae84b176e4f13cac8ef3e6c4d5d9e1bab9b7117a9e15",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-114.js",
+      "sha256": "92923d2e53bf02c7f62712ce427dd6c16aa5ba2a0b06139f2631c1d09595d665",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-115.js",
+      "sha256": "f4136bf0cd1c728743a40185289d601f3f3e4a9c8d5220b87332e91326569550",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-116.js",
+      "sha256": "c14591759fad1765ac130b22f9aa34c0557756f84d4fa5314edd8a0dd0a16635",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-117.js",
+      "sha256": "de8c7dcdbb2d27d946c7cdb2cffc5c659c12c638947f2df60a082653c3165f56",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-118.js",
+      "sha256": "4691ed6beba58ff6f0427b9418d9f313b1c95206f2866c04326bcdb7fa0d6428",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-119.js",
+      "sha256": "bb7305eb78cead4c11ee5e491e04a3efbfeedd51090ca851224d164808f69ba1",
+      "equal": true
+    },
+    {
+      "path": "data/doi-tuan-hanh-so-khong/tap-1/chuong-120.js",
+      "sha256": "5ee8be4832176584ea48ada7e31c9ad2cc1b159b63c81fa48242cf858223ea60",
+      "equal": true
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/fonts/OFL-BeVietnamPro.txt",
+      "sha256": "6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85"
+    },
+    {
+      "path": "assets/fonts/QdVMSTAyLFyeg_IDWvOJmVES_HSMIF8y.ttf",
+      "sha256": "aef76cd15b8c9faa1ff21951bb71963a774aa381526c557e5a52f38d430c4650"
+    },
+    {
+      "path": "assets/fonts/QdVMSTAyLFyeg_IDWvOJmVES_HSQI18y.ttf",
+      "sha256": "116124d76142998ec6b49b76b0024314d5f0ef910e8898fa75a5dc38f6f03c6a"
+    },
+    {
+      "path": "assets/fonts/QdVMSTAyLFyeg_IDWvOJmVES_HToIV8y.ttf",
+      "sha256": "cbf437bf71c8536a7aaed632dce2583ea5ec97c07efffc625c31991d1027ba3b"
+    },
+    {
+      "path": "assets/fonts/QdVPSTAyLFyeg_IDWvOJmVES_Eww.ttf",
+      "sha256": "4ad53eac036092be79a34b5fa0aa32d0ebb3c7e5df4bc058764f5614fbf148a0"
+    },
+    {
+      "path": "assets/images/brand/apple-touch-icon.png",
+      "sha256": "7606e15709a7f0f02e694cfbf0ccd9215d8d65b530987d6835b01514e9f1a406"
+    },
+    {
+      "path": "assets/images/brand/favicon.svg",
+      "sha256": "a181d8eaeac7108bf59c4a6e8f7048a76c14721f73ca9addc38bbbd98229d246"
+    },
+    {
+      "path": "assets/images/brand/tobirift.svg",
+      "sha256": "4f7dc96bad850b97466eb4936a5b0e9b5d94dbdce7be7d072fe9609544cf6565"
+    },
+    {
+      "path": "assets/images/characters/lisa/lisa.webp",
+      "sha256": "567c74e52f087078c15a70929b566ac207e4c5daeaab512ea5b180da17e8f256"
+    },
+    {
+      "path": "assets/images/covers/chuyen-sinh-di-gioi-256.webp",
+      "sha256": "c4661845ab060b405f543ed56729af316b827e7cb4162fbe73118a3252feca8b"
+    },
+    {
+      "path": "assets/images/covers/chuyen-sinh-di-gioi.webp",
+      "sha256": "bcba8d574872110196854c3fb12dee796b61d05b5fa7a7bd2d2e401bf95f6046"
+    },
+    {
+      "path": "assets/images/covers/do-thi-hien-dai-256.webp",
+      "sha256": "bb50a43208340d8df12ead8a63a28184549fe2ea3d91639d0fab54bccee4be22"
+    },
+    {
+      "path": "assets/images/covers/do-thi-hien-dai.webp",
+      "sha256": "06464fd8d2fcf4fa5ccc067f4eabb15dfefdfcda6cc11010ab0e99e7b924875c"
+    },
+    {
+      "path": "assets/images/covers/doi-chong-256.webp",
+      "sha256": "9fb56cd511afeaffac184b16d9194b82d158f08ad4e0aa57c7ae1f84e294689d"
+    },
+    {
+      "path": "assets/images/covers/doi-chong.webp",
+      "sha256": "bcf988abb89a45d1228d446bf9daa586b376ae400dfbf823dade14b6a723e9b2"
+    },
+    {
+      "path": "assets/images/covers/doi-tuan-hanh-so-khong-256.webp",
+      "sha256": "6e47522d5ae488ad1dd68df2b3af8bf635cefa5f0ba0a712d01b8a84f8d16ab2"
+    },
+    {
+      "path": "assets/images/covers/doi-tuan-hanh-so-khong-512.webp",
+      "sha256": "534a7f889e3efb07e80f7eff8519b7f593fb53a040ec99c49498303b7be7a30c"
+    },
+    {
+      "path": "assets/images/covers/doi-tuan-hanh-so-khong.webp",
+      "sha256": "1efc29f193639e0df7422845dee72e5daa98761da2dc0c148c6bf90ae8159e34"
+    },
+    {
+      "path": "assets/images/covers/hoc-vien-muoi-den-256.webp",
+      "sha256": "69318b8fa26c3ca7660fa040e76cf88b3de49dfadcb08330f59153a1ea545263"
+    },
+    {
+      "path": "assets/images/covers/hoc-vien-muoi-den-512.webp",
+      "sha256": "2129dee6777cd2b44f467ce51cfaffe4f75bec742b946bcdb0a57a80be130097"
+    },
+    {
+      "path": "assets/images/covers/hoc-vien-muoi-den.webp",
+      "sha256": "c249c72f6c40d70d6623f2e0ef50d75b2768a058b2598612a0f8b5ff46b72890"
+    },
+    {
+      "path": "assets/images/covers/nguoi-vay-trong-luong-256.webp",
+      "sha256": "a882887a6637fc4327bbf6ba01e74fa540a993237a83357e5ede19e3fd6e6471"
+    },
+    {
+      "path": "assets/images/covers/nguoi-vay-trong-luong-512.webp",
+      "sha256": "9a0cc621cf2b8641f8d3a9f7e00cb61024735f4785badc2e0706fa1655dc60c3"
+    },
+    {
+      "path": "assets/images/covers/nguoi-vay-trong-luong.webp",
+      "sha256": "41614b796bde3e94ffba45ca8bbd335d20ccbd507078d1c1938fa39062674abf"
+    },
+    {
+      "path": "assets/images/covers/sieu-nang-hoc-duong-256.webp",
+      "sha256": "7d71467290bce347dce70cb2c1b323ed1b49872e0ec5f6e151099c17f7791828"
+    },
+    {
+      "path": "assets/images/covers/sieu-nang-hoc-duong.webp",
+      "sha256": "7a9c60ce3d66e14006a220953612982614c0bc30ccdb2c68c99f89b106ed4c8c"
+    },
+    {
+      "path": "assets/images/covers/tien-hiep-huyen-huyen-256.webp",
+      "sha256": "df4483a636f281b5915b9d6e0cc0e509f8ea6bd09b9312569b6ed1b91f48b8d1"
+    },
+    {
+      "path": "assets/images/covers/tien-hiep-huyen-huyen.webp",
+      "sha256": "d6623b48f49c124efb6ad6878371aa61babec36002600ea72bcf91714967ee4a"
+    },
+    {
+      "path": "assets/images/covers/trinh-tham-bi-an-256.webp",
+      "sha256": "ac5f5f7148c215798de4acd669aa48ecde32c0f3f14afa377fea5cfc835090da"
+    },
+    {
+      "path": "assets/images/covers/trinh-tham-bi-an.webp",
+      "sha256": "c166354a716cec7f47cccc9ae0af43405a61631a073944db1d9757ff698aa173"
+    },
+    {
+      "path": "assets/images/games/2048.webp",
+      "sha256": "23cf85af01951f4d0585b27551924708a453e305e9ed3e96b29fb4f28907b072"
+    },
+    {
+      "path": "assets/images/games/memory.webp",
+      "sha256": "c923bb9748c7e58f649c0fdf66ae1fb874b4bbcb68481e015c1b0df312f61fb4"
+    },
+    {
+      "path": "assets/images/games/snake.webp",
+      "sha256": "089bb26a2aead4e17ec492be9cf3d1b93e0358c7fe9de3cd914d55610f9797ac"
+    },
+    {
+      "path": "assets/images/games/tetris.webp",
+      "sha256": "78813f8406965fc162128d062f9d8d503087e45266e7bac39b284f07f4cb4632"
+    },
+    {
+      "path": "assets/images/gateway/bai-viet.webp",
+      "sha256": "8e8b2ecc822ea60704a389c7f9b30396ac855c46f63b51ed8f5354946d54f102"
+    },
+    {
+      "path": "assets/images/gateway/game.webp",
+      "sha256": "1ce986a6fce1804c99d7625aa28c71dda0c57fc9d7a36e6706d423051e8f14fd"
+    },
+    {
+      "path": "assets/images/gateway/truyen.webp",
+      "sha256": "38f2ed00cf085c63ddb181d8d0665268b24650529c49e214a661c1bc1b0a9de4"
+    },
+    {
+      "path": "assets/images/headers/doi-tuan-hanh-so-khong-640.webp",
+      "sha256": "bcbb93112a84a3fefb66d113dded6e342189b2248a5e68a2320f192116916646"
+    },
+    {
+      "path": "assets/images/headers/doi-tuan-hanh-so-khong.webp",
+      "sha256": "664c675b924d540b8293ef63d981031eed2223ee9d8c4fd4d967159fcca121a0"
+    },
+    {
+      "path": "assets/images/headers/hoc-vien-muoi-den-640.webp",
+      "sha256": "8ef42b6bd3c58b758c462cf8fd87273374adcd6dd943a81c4098a8ba75de1f3f"
+    },
+    {
+      "path": "assets/images/headers/hoc-vien-muoi-den.webp",
+      "sha256": "4d4a3f2442c24a0d24c958c3c3009389ae9cfc3d34fafb6b2fbad5f438dc3ae7"
+    },
+    {
+      "path": "assets/images/headers/nguoi-vay-trong-luong-640.webp",
+      "sha256": "44606b2abd6ba77c35ff3ab04518dff46f5a1edc8b3f2f9af5302961b72b2cbd"
+    },
+    {
+      "path": "assets/images/headers/nguoi-vay-trong-luong.webp",
+      "sha256": "111cc1beb682d2f48e40530c472d4be1d1c0a72cbbe390f68d445c74f6c88988"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch001-640.webp",
+      "sha256": "50ff5713e4207664d456e38e5b6a2822ce9d6acc939ce4ad6a39db6d15b9d106"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch001.webp",
+      "sha256": "5e163e9b891eefe9f0b29eae6a064f7fb92c1fa4e16a82eda40da65f4b667c1f"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch002-640.webp",
+      "sha256": "b228800f5b57098e739acba8f3752ce1187329403b37e8a9563554740e7fd631"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch002.webp",
+      "sha256": "943c37ceaf4c87d024bd6bd4971667cb2109c4a24c5f4c7b77012b815bf61c4f"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch003-640.webp",
+      "sha256": "bb02c58cd8e270b62fbfaf659b799bbb28fd7e40b96065ed3cafae88a5c568d1"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch003.webp",
+      "sha256": "6e89c03ef7475de97aaa0f75b4b495e5956c2637337a3930c01752a6ce3b7c1c"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch004-640.webp",
+      "sha256": "85c48f5feebbc2a143f3d83187b2a171d9e2d91d8ec3cdc515c1afb506a89708"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch004.webp",
+      "sha256": "0b68947f5f81207b9c6926b953322101f61ad8459aa1211ff4eaea24db74eb26"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch005-640.webp",
+      "sha256": "9fbf68f06f98b50f5721c7b36d0c68b49e9be08e56ea1401568f19eec66fbb86"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch005.webp",
+      "sha256": "cf6e0feb14c729b368603fd6b68befe18cef5045afbd1ad9cd1248ac13ed5bb8"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch006-640.webp",
+      "sha256": "a2da843a78448f2f6b767c382155703977e67ea81985c1836beadf267de5f46a"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch006.webp",
+      "sha256": "d872484266099cf57ecb4df888c2cd01c6c5dce415391e330b1141e35a44ddf2"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch007-640.webp",
+      "sha256": "4055bc9e32d05127d06511c0157f9c5d99d98e346467b549aba927a7b25a72ed"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch007.webp",
+      "sha256": "62e2bd9dba889c9649a1de5234699b6b297573985982fa1e1d7186023f5ed050"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch008-640.webp",
+      "sha256": "aabf821c5a94a42b2ba8507230f9fbb9d0aa2aba6198e3a0872a1c5c674275f3"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch008.webp",
+      "sha256": "51cdc06eb0f4f234e5cc4c2d999bf73e95eea2b6a15460c3bdbc72ef2f4a5cb0"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch009-640.webp",
+      "sha256": "17e52f9580da0fdef218d1d9955a6a540da13e56dd363f4051510d881acb87ea"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch009.webp",
+      "sha256": "a3f97ffbdc529398a9bd980030c656719185b3e519ac7a41b3057991645d7eac"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch010-640.webp",
+      "sha256": "6dcb725134fab69b29d057a38f83b7d55f5bad9f2d1e7a78c99ed84299909be9"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch010.webp",
+      "sha256": "8201c0821ec81c6b811d69f654b8e2d207564aef6068217edf44b1fac17813bd"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch011-640.webp",
+      "sha256": "ea83127d3b89bedb3594e00c1a930097199c8cfd2a786acddce9b5ca4680f48a"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch011.webp",
+      "sha256": "b9a2ebd7f96840340f737b235188127a3f48f2af9d152cd560ea882275df7358"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch012-640.webp",
+      "sha256": "512aae0f772cbaa3ad23dcc106654efb9f3668f94bbb524ba4986a3dd6d68ebe"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch012.webp",
+      "sha256": "a41b606be45c023172e080494009ea1140ca3cd9838af8c7e5487a7dab9759f7"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch013-640.webp",
+      "sha256": "4aa51bbbbcc399b7038266cb56cfeae76f06f57885c6fd3d0c75040d419a2218"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch013.webp",
+      "sha256": "f3dc0d8ec526a47b754e1876d006fa538eb011c6f920bdfa28777d2c14910fa5"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch014-640.webp",
+      "sha256": "c2d363e13e32984b375c7e53ff866ed8fb0659417f20674cc5fe611ca5d102be"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch014.webp",
+      "sha256": "a582d68d1680619564b262a2a3e84dbd2ef4a2aa7a1677a9b71901127a223db5"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch015-640.webp",
+      "sha256": "f27e57b9ef191b4935c7b53dd15a97ddbadf42ee776e6ea2e229ab495fcbe3ee"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch015.webp",
+      "sha256": "067e771baab97c9a16431980cadbdcdff1e8872b2f241eaf87d1ec5da40a34cd"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch016-640.webp",
+      "sha256": "42756606324bab48d8e95f93e719814c11dcbc546e7a89c839597acf6f0edf3d"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch016.webp",
+      "sha256": "ece406937dc757475fa8b170b940fe3992b18ea680bda010be3cebab6196baef"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch017-640.webp",
+      "sha256": "e6ae135016a10f24272d00b2beee2e5ecd6a5250c0588e684f2e7d94505bf0e2"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch017.webp",
+      "sha256": "1f31aef82092307244ee8667417ca1eeb1e14745dddb0860c83c95dd03c35a02"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch018-640.webp",
+      "sha256": "8c2d8ac99a9bd7bf115da51ff21721ddd4931e85803c542fe61cd1bc56246952"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch018.webp",
+      "sha256": "991afa63afcf9ed82e56070c44e24612017f6034d7a2ea0f0ee0a5f73ebab7cd"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch019-640.webp",
+      "sha256": "8a59698bd9860c2593ec58de5f1b3719bf25586b419f3f72f4119cee57d45eb9"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch019.webp",
+      "sha256": "3d9d6a92538850b4d46eaaf8a6078c9ffe81bb14a1418fe8e963aa3d4afda5a8"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch020-640.webp",
+      "sha256": "519e2c80e350f79f1b88ddc19d5c22bca085dc52cce285fa69ebe92c05aeab15"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch020.webp",
+      "sha256": "7e0a680749a595ef26419e0b2e4713e020accdeb4dfb6fd5b3bac4817f9ab0fd"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch021-640.webp",
+      "sha256": "4086e1be4af90fd33a55a3d95f21d272ad6df111c8a57780befbc350b6dba2ab"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch021.webp",
+      "sha256": "67641486d3a61fa2f99261e860a467fb99a3a4574dc17c491813eb4ce1ba3ec1"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch022-640.webp",
+      "sha256": "efadc89a8c5642f43c6bea83ca50cf0079fc3b80521a1df39508d4389ce9ca6d"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch022.webp",
+      "sha256": "9f0e3d71a2bbb019e1f8741e95811b6954417888dfcd6add28750f288bb0d8ab"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch023-640.webp",
+      "sha256": "025201076b02c21485ba6fddbd0177e621013e47afc20e08b79c76d83e22c4ad"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch023.webp",
+      "sha256": "9e291fc531d9d168f73386e62fd3e751fc68538da7e5c2a9967d56048a118e23"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch024-640.webp",
+      "sha256": "157476498eed6d4de28a2b77fc03bb0ccc8d4e214327afd4f5b6c00bb22de7e8"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch024.webp",
+      "sha256": "81bdcd9fdf8e1ec55556086dd0e17aecb40f300a61afd22692934473c7be8421"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch025-640.webp",
+      "sha256": "a47511b9324d805e0462ecbd6bc86363bf5e0ca606d5e4a1c316535d5031a52e"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch025.webp",
+      "sha256": "8990fea58994fea3e47ee964785527c1df5e37e155abd875db93fe71dc144e30"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch026-640.webp",
+      "sha256": "95f59f3e28c3e562e93c8d76115aef06a00d7e819803d15a877fb530dda44d84"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch026.webp",
+      "sha256": "37f11f26f662d34573de488440fb0c6d12664dd2149bba28f26399ecb009825b"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch027-640.webp",
+      "sha256": "9e16e8dce41d95136ad7e1d2a76c262c63842717f6af9ba6b883c10945d2a6b2"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch027.webp",
+      "sha256": "58b4e98cbd7b9a8909712c19dea50e47ef29bf466b188c6577605fbaeb98dfe2"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch028-640.webp",
+      "sha256": "164121362d90ef5de87cbc3adbd9e91ceaa04fb7d4b31adb2ea2fbd8d9a1be78"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch028.webp",
+      "sha256": "9cf35d5c2d7006d1f0d71813dcf6964449ed91927d9abda506e2eee1ece9da3d"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch029-640.webp",
+      "sha256": "892aab348b4a3ef4d6360a55ba542f0f30fbc13d8512c968d7aacb518979a6d1"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch029.webp",
+      "sha256": "96b2612d0307ffbac6ff5150bd6476a930df2857e02804dc243bb16210d12283"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch030-640.webp",
+      "sha256": "b7aa893dab30e7f9171b7938281db3758f282cf25b80dd85c26148b59397b1e2"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch030.webp",
+      "sha256": "f5ef5c336fd2ddc76db7e65e7eefa60fa45a0bc5b734ca9c387d40f759ca2801"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch031-640.webp",
+      "sha256": "35a7e1ed523aac0aa6096606cee89e92699710f9771e6ef11ce724f62bef9799"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch031.webp",
+      "sha256": "b535afae51e50f050d899242564a0cf72f1d464d965f47965f05817b85323e94"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch032-640.webp",
+      "sha256": "2a44d9c48768582f33a15dbbf41ab5300fdb2cc219730f2f4cb8f846325c2bfe"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch032.webp",
+      "sha256": "66f8d3a952940e3fab123b35298289f8882965d9d7ab9c03ca494869576179d9"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch033-640.webp",
+      "sha256": "8559977894667e36def41e481c8f31816a037ccef3977e325563308015679830"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch033.webp",
+      "sha256": "ed10bc3e1fce318476bf318ed485657f2ce33e14074c3240ad4af7880aed2baf"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch034-640.webp",
+      "sha256": "1314663404062c790f039e5f8a9d3a3f6853ef8c025536c744fc456d5ca225d0"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch034.webp",
+      "sha256": "e36fa491301305816fff2e04afee69088bee7d3e072e7b537fbbdc5ae44278b6"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch035-640.webp",
+      "sha256": "bb06ed8c3d00fb3594ce036db0219225803626c88b31f47c8df587986c689b14"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch035.webp",
+      "sha256": "88df38e7ac10ef912e76724f8d4075e4eb3f9e6e993c272f0253b584239259ae"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch036-640.webp",
+      "sha256": "a00fe915c62f1b7a8abf23afc0d784c23662627fe6e2a1e7f1d4992fe2a61669"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch036.webp",
+      "sha256": "d4b64d944ff5c124ca92e9ecf38b69db7c67b38ec8abc31762cdb9fef4e7deb5"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch037-640.webp",
+      "sha256": "80a2a8b0c554bb337dc4471842d13b214c4f8999348b8dc039deb26d4c6c7c6f"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch037.webp",
+      "sha256": "218795340258bf34a2f72b76c41e9f9e63bc89720f93fbeefa2ea89ca1c81d61"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch038-640.webp",
+      "sha256": "0e34eb25c2e7a57d3eb60dc7eb11dffe2ce8a938dcd7e552d0f83b29e8115048"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch038.webp",
+      "sha256": "c26042a242d3fd5501e0057896991ce592e9c4ee8d434a6fbed509cade1b4968"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch039-640.webp",
+      "sha256": "3843bb73d081fca4a230d8104a39e813e4081c88dc1aa39762084bff40c8281b"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch039.webp",
+      "sha256": "245ec1e1ca0ea7b1ad624f07ca2fdb8d36749532cffd38daa4fbcb6c94c4acc7"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch040-640.webp",
+      "sha256": "fc8a89b01adb66f9140bcdb27737a8dcc9e8cecabfe6742846c8142bad2ff9da"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch040.webp",
+      "sha256": "82cc600e4fac4667bd74baa45c96c687c2aa829f5b570b6715876b1647c17d54"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch041-640.webp",
+      "sha256": "5b9999580f9c648374b83d8e6030d1490279e5632a894f8dc896b0de575bdcf0"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch041.webp",
+      "sha256": "144a2c10d4ef0d175c6938d577a3dd78a48605f6a49496bfc137872b9bf0a658"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch042-640.webp",
+      "sha256": "4de3d158ffcc2b2eb1864b5edc728e1acc5aa565761102f2621913903933bfb5"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch042.webp",
+      "sha256": "6b0cca8f0b60f24439ff355fecc98cbbbc882732cfb2e004cd88ef7acfa37016"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch043-640.webp",
+      "sha256": "24636a1905820875c0b023b470619057cfdb1978ed1a5efb605459e877706006"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch043.webp",
+      "sha256": "1d04687485f227fb8aa4367e000d8b81461699cb8ac6c17bf547649b314b2805"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch044-640.webp",
+      "sha256": "a7f215633bd9ea51865ed154641d71e5969ecea75d72e7c95066d6a384f8737b"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch044.webp",
+      "sha256": "de7041bca716d6378d081b281c071800be9d9dc38401c42116ee6344f873ca9e"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch045-640.webp",
+      "sha256": "bba0327bdfae24f82c48a3b261a667bbcaf2556717b3efb9709364ae6333ce28"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch045.webp",
+      "sha256": "03df20aaa239e758b1d68b22d221db61a878e2e09f480019788359054b53e29b"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch046-640.webp",
+      "sha256": "b027fdfaf269cf3b23e55b891a254dc97e107526e0aca0906d1a8b1301a67eff"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch046.webp",
+      "sha256": "3472ca276467faf91651a5256d9452db1eb3b3eb0e29e664487e4c717013da02"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch047-640.webp",
+      "sha256": "6e58d6ad6a0207f9b6ae589908e86aeeb6cdfdb1aebf20de370191582f38e47b"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch047.webp",
+      "sha256": "6211a5c134ee38f1d35f2e0c846b00d7154859646c441546b8105f07939905ac"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch048-640.webp",
+      "sha256": "af1a0334629d82a8478326ff68cc51aae109c4e2d52b25ba4e326a6fcf24a357"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch048.webp",
+      "sha256": "dc1ea2fd434fadcbc7e76cf1319fb5313df0204fb895b1be5af194ccd2369290"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch049-640.webp",
+      "sha256": "75bd5aeae358c008b1354be710a985f32797cb952407ef960b52eefc71189c2c"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch049.webp",
+      "sha256": "74ccd6e79d2c585b603f8f6002e5c0216fbc6873be0fd7dcc2d1406c62bba140"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch050-640.webp",
+      "sha256": "ca23306924c0e343f790ea89b5f18117b575a52102d7bdacc6882a48e7767fb5"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch050.webp",
+      "sha256": "5cedf21ecdd62a24a1720b94db064737e3ccb01dadcdfba9eb473c2a68098be6"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch051-640.webp",
+      "sha256": "df718a310a7161ab3fc59ba6c213ab0ed70c71f69eeb5cb43fc3e9886de43674"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch051.webp",
+      "sha256": "1c94d312fb79c88c715fdaf33954b94abb1881c4b6809cbe4faad3eb55dbe58f"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch052-640.webp",
+      "sha256": "8a3324a9944059cb1f853cfed83c1e83e4d77ad9e4d8055f3a45ea9d77f6f4c7"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch052.webp",
+      "sha256": "56a577208f390e3e3f14d1e1c5e04e06d403fcc5a870e9ca810d2b7e24b15eec"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch053-640.webp",
+      "sha256": "4d2ed1a06e8085a079b85b463f47ffbdba606a76905f6308097d5c17516531ea"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch053.webp",
+      "sha256": "5710e7c756c03ebc1d55430aba66987873cebd84f0fe751359c4a432d60a5704"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch055-640.webp",
+      "sha256": "6c5774c30b2957ff94725e4cb4713976e2b3c13c911bd2540a04ab445b3b4d8c"
+    },
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch055.webp",
+      "sha256": "0a2fc05ecd3a36b3a64c4a70ef50e840a8478b6cf1b789f8d0e71778e90d04d5"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch001-640.webp",
+      "sha256": "1ea35dd40ee84540d00b708c0b52ad15975bd6e9fd7a9f3d1e5a9c45dd60c8a7"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch001.webp",
+      "sha256": "3b442c61f0715e0e3470e4f0f36c695df604e2e3c0775bbed3118293c8332824"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch002-640.webp",
+      "sha256": "14eda16832a1f4b54a9a42e16edb9271a768d461abd346667969727ec893ce42"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch002.webp",
+      "sha256": "1a0c32eee4561ee89e513a19d38db3fe5cd955da90f0bcc700df08a4dca2582c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch003-640.webp",
+      "sha256": "5c88174986b65ad0018e1999b9b8637e3dc2b7a2548212c77561c6a133ce6da7"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch003.webp",
+      "sha256": "6a56b61601f4ed80eb242546e3a0f6d75e64064e4d42ef70ab634b155c6696a3"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch004-640.webp",
+      "sha256": "8c1c78c26ba125ab8ef0ec237ca9749604d46ba9399f624eba47ef0296f2713a"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch004.webp",
+      "sha256": "7c36348cc378623f70077312198167a7f1b4e9730d0feda40eefa0c48949318f"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch005-640.webp",
+      "sha256": "36d2e347eede406cb20587bbaaf0bb448534fcc6144414d3e9749f1fceae6e6c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch005.webp",
+      "sha256": "fe5528e35284ac06e8b3d5199beb6cd1d663d44bdb1a02d98faac44a4725a4cd"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch006-640.webp",
+      "sha256": "388e5a3eb1238c15bd73ba78f3c3a0bb9a5bf7eae33241936f578c5d9c8eb32c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch006.webp",
+      "sha256": "15c3b83a5b96847fa6dabb0cbbf651e512b8b40c481b14fdcb0354cc85a4ad21"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch007-640.webp",
+      "sha256": "13e337b945d01d8a4418856c9cfb0e0d6c237c7d0eabdc50807f047970b8a53a"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch007.webp",
+      "sha256": "e27fd5b57dd6402ca381ece7d7d390478f1061b56a061d2baa0114cc2700fb85"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch008-640.webp",
+      "sha256": "755a022191d804cc9a7f54ba7509c7a8b35afce335961a445a1041b35830364a"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch008.webp",
+      "sha256": "23835494709d562db64e15a36c4d2b01aeecc8d07b041338020d3e1beb789106"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch009-640.webp",
+      "sha256": "5a25d02b24fc481ac083db024c877e4b4a10488bcd263c945dcaa7d4f92bc60d"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch009.webp",
+      "sha256": "a72a821f2f90f96eb3f18760f452a3a0aff70a0d60f488a573140c3b0e0f9251"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch010-640.webp",
+      "sha256": "0b20b21091d2d37575b70e3075fd0328b96ebed1597280ded6cb71b26f1c8422"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch010.webp",
+      "sha256": "1229e946bb6abeb0f793e96aa486e4df101f3e32a4bf1a0e94d51ffbe373fa67"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch011-640.webp",
+      "sha256": "cd1590b1da6eecfb3efe757ca9541743660ac23e9451722ab68cec4a4a3379c2"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch011.webp",
+      "sha256": "d5184c7d6011826c2fd640708c62794d6c60155c9df17d7a99c8c5063285b220"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch012-640.webp",
+      "sha256": "ecbb89465af7d099c3b15fa536c989919a1bebb590ab07906ba921762f2adabd"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch012.webp",
+      "sha256": "1269401e75af78616d38d7f2e9f091fab271aa91bea7baedd70fb50d33ec1a75"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch013-640.webp",
+      "sha256": "836aad7b755dffc61045f0f414cbfac10c94815b466265729094af07dc2148fe"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch013.webp",
+      "sha256": "f9e02419cbadc188cd26acd4ea36556d9e69da16b87958a72df4a7098abe7e6d"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch014-640.webp",
+      "sha256": "2bd9ae721cfb576d03bfb71c77833bdf6cd05dc150b1dc88de87d061e071fd94"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch014.webp",
+      "sha256": "7ce336b9896b1a4a32d8df8c92dbc5a96bfd8327da52496a4f1e7a577642ec84"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch015-640.webp",
+      "sha256": "1c2febbe66ece0f5e470f367e48a3ad527365537fc349282d127d7a037a38fcd"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch015.webp",
+      "sha256": "6bbc29f7f3e286174538a69e2b6904ddb99b59683653df9d5739c8f739cc9ef6"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch016-640.webp",
+      "sha256": "13fccaefb5eeeb977ec9194c2fdf5726a14a85875439cba5b9268fd66a63e612"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch016.webp",
+      "sha256": "7836bbbdf23c77acf87c59f1697114b3d5a625e3416ca032d474e1669e9631e4"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch017-640.webp",
+      "sha256": "30871a82b558f42c6847db278bde2c46f52f40841830c8b11caccffdde09c927"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch017.webp",
+      "sha256": "1812c97d664f2753cb185fbd411545493231655365edf3f1f70bf141055e62c9"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch018-640.webp",
+      "sha256": "3723cfc762ab15486d7b4c66bfd17c83a0e02f1a6c2a041dac658bfe9309c745"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch018.webp",
+      "sha256": "c3b766ab52abe4adc23081a210b23db860bed7f41f34bb130f673f9b03a2649e"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch019-640.webp",
+      "sha256": "b18942c9eb8cb3170313334abe3cd621ae70d4bf3d9539122695a6f023cdac55"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch019.webp",
+      "sha256": "19a588b1eca0187119b73a7ab76b891f68c15914bb17ba077d183848c679f32f"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch020-640.webp",
+      "sha256": "58a4d22bc8347eb7bf7ceb4395ddcf6fa730eb059bc8ec7c4b7456b76d4d6d8b"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch020.webp",
+      "sha256": "4a287a53cfd12673c008f5c15ec7114513e658f94ef1f4d7f05a1ff32be315c9"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch021-640.webp",
+      "sha256": "13cb5a5be5ca03e9a7818b796e451ea658b8c6456ae70e84e76d542647aa6dd2"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch021.webp",
+      "sha256": "5887a5557625cf85a5db45d6dc53b89a899bab4af07c5d66e94e558232a43032"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch022-640.webp",
+      "sha256": "e36fe55aaa4dadfcd8e0cde2ecd3b91f22e15b871140c0f7077e8b4ca5155a2c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch022.webp",
+      "sha256": "d6e9e0c9a5a0f5af0fb92d25d7ec086d8f022ac258fb209070fec8f13cf48b0d"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch023-640.webp",
+      "sha256": "6fa0d6e6e3d9216b516127ed086cec725f919000633f33057fc457b522fa734d"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch023.webp",
+      "sha256": "8cfe04a80b7b0ea6481d46945e2a876eadbc5f0217b36782c07ed9d176f7f188"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch024-640.webp",
+      "sha256": "0d23db5594d889c72b3d030a5804409edaa9b79c9b78cd1d6919f486f3214222"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch024.webp",
+      "sha256": "8bb0f77e2d9a073e9ae673062c1c81fa1d370cb37b775e8976b0d960f6a7d7b8"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch025-640.webp",
+      "sha256": "6742405f4cd843dd63d80c07012d25becace0ccbac1cf619f029c2dd7b0d90fe"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch025.webp",
+      "sha256": "2dd8c259b00ea91226f477a684756f07bdfab405011bbbd3d8433ae1ab8c7a09"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch026-640.webp",
+      "sha256": "00b3a6c14dc74e30e6f31df284e2d07637bc5edd6e5881ad166a8d9784bb1ba0"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch026.webp",
+      "sha256": "a9d21758f858c9ef8f24725b49a1f8a66083637b28163db96d9b91202fadff1d"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch027-640.webp",
+      "sha256": "0382e8309b388ce36e4c5fb3042b09f3b87603f810c38d45c9ace4fbabb1e346"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch027.webp",
+      "sha256": "b04cce5c2b790746598e6f21f49a56a4013f5014f1bb200fd56119b3fa545f7c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch028-640.webp",
+      "sha256": "ae5f3095c9e3f4bbddf19864ba9fab37dca9ae6ae601bfc26bbcfbfc2bbb789a"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch028.webp",
+      "sha256": "6e26b771e9673ec5aa20f09a00e3f3858574ed3c817c3adb548a2e357d2cbcc6"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch029-640.webp",
+      "sha256": "d1e132cbc3a3047b337b8e79ee9a3d911e916a6c4e3b53ba85c37e631e540107"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch029.webp",
+      "sha256": "d09c940480aac8890e15335760d11f70151394973c55cdc5d826dca2a75edb39"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch030-640.webp",
+      "sha256": "f0054edfbf17e404f0693f9a1ee5b63ec82f7499b6d2d6f6c6a3e4830d0d55c7"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch030.webp",
+      "sha256": "cf79ea8031f6b4f51bf3684615d745a85561e0186c333db6bf860ae0a642a463"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch031-640.webp",
+      "sha256": "80d40d62308cde0fb1c2447081c85e6a63de26c6022c61f2050825c7ee295d6c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch031.webp",
+      "sha256": "1a5f4092328410e7d4e13753f94e74c5d4011d35f2e714408d06bebe31ff8258"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch032-640.webp",
+      "sha256": "6ed2cab83874875e62e1bd2cfd110e434ab19048c36c3315d4b45a0ac1a0a0d3"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch032.webp",
+      "sha256": "bbea4aafd668eaaeddb281e79c7b40191487c91a5c179d17c42e004ddcb3bc0e"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch033-640.webp",
+      "sha256": "d29c40d7929d9c4a6e5f61abef60d82c2af9f5f0d3732a36b445b7840c957ce6"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch033.webp",
+      "sha256": "3485f8555f30ee5ed11053ed2810d37520e02417fce073a9847c9f560b38fb07"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch034-640.webp",
+      "sha256": "4b81d3d47c561021966dd778239fac861133eb713e39aa18ceb96295c629e180"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch034.webp",
+      "sha256": "ba93ef58757741f0c821b5c3336689190e1ec92368633fda102c0f4f3969fb51"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch035-640.webp",
+      "sha256": "27407b95a673ffa0d73f00c9a62acfae4d4a41d4b74544b432bc456bde226fcd"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch035.webp",
+      "sha256": "6a80cacd01b6bec90824a12bb558ca5fde1c3b56ad8b809ab277c71b5acd9922"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch036-640.webp",
+      "sha256": "4c43d8adb2ae14249138293c89c7e2ac1f6b89206f2aded02fdaf850186552ea"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch036.webp",
+      "sha256": "7a304f515b538f67d85d2eb4b63b6dfdb1fb3491c2bf3a4c5d0bd9dcd020e6fd"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch037-640.webp",
+      "sha256": "9c23f5dfa9947f5402b0a57b2d86ca1050a48198c783acf5e7087e2f2b79baa8"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch037.webp",
+      "sha256": "889bbeb224a1d678fc4f718d74ccc38d7a81c4c964c0360cee9edcb52b7de2fa"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch038-640.webp",
+      "sha256": "ee7092b922061614b668e2b4bd3ba510c41696a1a92d823cd851492898d13a1b"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch038.webp",
+      "sha256": "e1828a4dbbb1e749aa6cd4d8b342867ae7af761356ef9796acc9e42006ac01f1"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch039-640.webp",
+      "sha256": "3bdf9ec11767f3ebdcbd30cd0ff5faaa649e51fa539ec78fb7ab75e9294702bd"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch039.webp",
+      "sha256": "124e281d3450dd68ae6850064b2a6d08109aa18d25e2856ef4f9b7a669994a90"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch040-640.webp",
+      "sha256": "93df88afceb1e64892d1b2007ee11cbea9827327e8201a63b8253449295d1268"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch040.webp",
+      "sha256": "e932b7571430daf47a52073effef080e18957b5c034f3b2f9fab388ea5459bb9"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch041-640.webp",
+      "sha256": "5dfed3e7a4cd0159d11a92b9ad2d10d9c5ca32694e50f31f15cb275e42bc0c7c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch041.webp",
+      "sha256": "dcc5c6f536ed3b9d7f68fd5437140d7ff60945526f4006870b92b2791b75ed19"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch042-640.webp",
+      "sha256": "6d0467b7db00420aebd3b657509922485285884e991e44874c9dadd621750e7e"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch042.webp",
+      "sha256": "8f4092504323cb225b51e4eb921e339567607a0bfb973e39fabb749e322f67fe"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch043-640.webp",
+      "sha256": "3a6448b8dfa74a0ee5645ebb27bd85646a8590dbc91ef96419350a83c220cbeb"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch043.webp",
+      "sha256": "86f13069911c496680b371bc3e802c4a795ae023674124daa0ce7277aa339ece"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch044-640.webp",
+      "sha256": "5a7a7d13892a5850ccda3d8c1d5ff5c378a95ea4966ade52bf594168e13cf033"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch044.webp",
+      "sha256": "67a210cda024e2188f385b611579b4bea26f1178462e35d3c70765e25c136a3f"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch045-640.webp",
+      "sha256": "2af9dc2377d4b08121efe7c9f701df04974a98eefd75642bef4b26f7a93fb273"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch045.webp",
+      "sha256": "c0ca6b701068c2616bd90935fd37db02b69ba743dd948a34ee11b7ca6ccafa3c"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch046-640.webp",
+      "sha256": "39eb4e650370c1d2a9b50e431fbfde9051759cd9385cfb1a1434a573db305189"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch046.webp",
+      "sha256": "7736c292a54b3bac37586854af6a75d677f836e3a13b315e0848438e6f7207d9"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch047-640.webp",
+      "sha256": "d4891b3d04c1f615df32be4573b0175f48dcbe1b08549201280ddd28ba046d5e"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch047.webp",
+      "sha256": "d05f0c9581d6448136fa40ce0e0da7517277cc81af99e39a04e3a1b307ef2a44"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch048-640.webp",
+      "sha256": "669f9ef0324a2c93fd13320e68eaa2ddbedaff3cd6ff719b725884f50656de77"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch048.webp",
+      "sha256": "7ac22820f8ae8c2ac5b1e36c224bac32bb1fc7feefce02447fc5e36fbb8b8ce8"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch049-640.webp",
+      "sha256": "61511f89324769fff79e00c1f0012b3187fd1d2339b722f79f04e04cd909e68e"
+    },
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch049.webp",
+      "sha256": "10bc4ab72129ee5ae49d091c4112330b55f634e82d150e8f7211c27c2c1a5403"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch001-640.webp",
+      "sha256": "59b313d32f78b4a724a32cbb681e9846ef81993df93db23ddf84b37285e1fa07"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch001.webp",
+      "sha256": "a362d47cd994917f835f46a272c6ba1b7405a5a8aed8179bc08909054147b102"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch002-640.webp",
+      "sha256": "891b78c78a5b6b03aa46ba76577ccde1fc93e69e859c3450f206e3e61ba6369b"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch002.webp",
+      "sha256": "78e0a6503626c820a290df4a8c11593bb3497902f27e103fcc5c3c7ec3a3f3ac"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch003-640.webp",
+      "sha256": "967887574031329e646f3a0568ea58a15b424e315656038241fc964ce70641c0"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch003.webp",
+      "sha256": "1c92495aa7163bccf33e18454c84f357cb3148e5e19fdd297798f814504133e4"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch004-640.webp",
+      "sha256": "cbf2bc95ec0896ae4395886a830e030173ce54722971da45d158b5cf0f326134"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch004.webp",
+      "sha256": "58a49c1200bafa190f4bec75b58ec124a08919362313c16fda5c583b21485e9d"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch005-640.webp",
+      "sha256": "df1604a5a259059f1535052cda31df1d783bd8f8c758edeb1374b9190f9c5846"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch005.webp",
+      "sha256": "860f5c89f6caee0a9b0723d1c38685645bb9aad0470a13278e63a46587833e6e"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch006-640.webp",
+      "sha256": "7d4500f476c09917b48fef3fd503287b999d9dcb34c3661d60a119d080443e46"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch006.webp",
+      "sha256": "01a385ac5aff54b3fd5d29dcb875ebcb4eb10bbbc8d09ec2a5dcc37847ee5241"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch007-640.webp",
+      "sha256": "15920a91c35ffe5bd233e94b6a8afb612a202784b030bb1f4118745f2e232565"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch007.webp",
+      "sha256": "372c7721af9ba61f895a9f5ace98ea020bee31bf92a05dc695784ece1c51bd7d"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch008-640.webp",
+      "sha256": "df10976714c2c2632663bca82f24a3f7d0856067b27d03ef81d5afdcfbaa6b16"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch008.webp",
+      "sha256": "9ed56b3cde44348e1cd8e433620187591acf82552a06e104810c54f4a799f020"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch009-640.webp",
+      "sha256": "635fc5ebaad7fae07b11543fa9c1e36f9d149157e91b4498bbd4efa41e936ee7"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch009.webp",
+      "sha256": "91075be48eb0dd0a91de55d097d163dd4ac821044b3114e95726d658ecacb8f5"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch010-640.webp",
+      "sha256": "796899ef1d18afd7c1270012c982058156b70e05db01f468183a5a2986765e8b"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch010.webp",
+      "sha256": "fb9638f8c938fb80c95815c60685636d80b7941905dd45efef7295a5b152d852"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch011-640.webp",
+      "sha256": "d13b25d53f49b0204368546b386a0a72bfa09b1f5708151dab698a3c5a3e345b"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch011.webp",
+      "sha256": "9d8e81145ef9c7c72e255bca95c13691bdc6d1e12a08aaf1e0d03c9f5ccb9fe2"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch012-640.webp",
+      "sha256": "be933b1a1a36ded909c03fe99fc78cf84437c90d30cb68beafc7768a3cd73b1a"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch012.webp",
+      "sha256": "b47b2cf9812736ad74d339ff3c5d12435b4778e92705fc1a814ae257218e0c87"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch013-640.webp",
+      "sha256": "77539ee16c68e14b97158213baf43d170bab076ff04118dd1e3728c183de2cf3"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch013.webp",
+      "sha256": "380783d836946a257542514789792502533a4584e755ca60a5c18f48c045fff8"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch014-640.webp",
+      "sha256": "70c5f03533bd29c720451ba9bef6d4d69a52605dcabdb8223f42b0bba5065da9"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch014.webp",
+      "sha256": "595a195ea030a024fcf9b2f3a374e5ef9ad9103ad2c332b1166dbf8f1dcb4a14"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch015-640.webp",
+      "sha256": "71f1fc343ef339f87ad25897d798aa8ffdd899641bf6acf3653ee3391ebf4137"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch015.webp",
+      "sha256": "d0cf53c0482095a51ad19d79637966b75e75d617331a0a3b8446036114295257"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch016-640.webp",
+      "sha256": "34d96f870475500297275ecd1ccd6e46f68c0ee35e18694fbab3a3c2b5ad3d39"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch016.webp",
+      "sha256": "b154584cb78d407bdd808563ed9127113cd65b50e8c32b5e522f6a72750aaea7"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch017-640.webp",
+      "sha256": "1cef69e2e7d1eaa78c35127ed966f60a4cf311f8ba335168037c3d05ed3005aa"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch017.webp",
+      "sha256": "795359567c7f54c04ef4387b96d75bd6a22ee640e0b0bd481abb92d89832707f"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch018-640.webp",
+      "sha256": "aac923ea7823ae45d0abd819bf8517660e928a255208d188871b95cd77acc286"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch018.webp",
+      "sha256": "9ea49b87b7326612270d22e8aed56b452977b62c00d7cdd4aec5621a8ed17458"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch019-640.webp",
+      "sha256": "acdeacdb802718ffa51f46c0ff67afc3dfbea7c7c8289c44d1e11c18df942070"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch019.webp",
+      "sha256": "8959b0c40dea83ece5af5a1c38ecf12bd0cde3ed4f0530a68e3821258cb2a266"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch020-640.webp",
+      "sha256": "31bbb681e3ad05c876209db5042ceec2484cf2a17181ff67b10021fe18d8f8a7"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch020.webp",
+      "sha256": "af255345fde140291fe6e3e8557f26ff9b1fa0d94106d45ca228bf08d1e5cbd4"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch021-640.webp",
+      "sha256": "50fff6ea13852cbd34e7fde18b8a454451aa0b916ebac628ac9f833612ace537"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch021.webp",
+      "sha256": "9121cb898f6daae26ade27bba88e7445be23bb177a6986589c253fa05b534932"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch022-640.webp",
+      "sha256": "6cd11035f8c2d8dd8cce41882308bb5f42a420b6e7d4dfa27dae5a18f13c67f5"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch022.webp",
+      "sha256": "3a9905af6add037c4188b4cc7db78ea95de0e87857608bfc946f9dcdb5679cd8"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch023-640.webp",
+      "sha256": "1d0be433114d5f7af2f0ce162cee286c4141c8138fbfe61b303a4be4d14fa597"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch023.webp",
+      "sha256": "e8af7dc9e206af951f18d34e0881de15ac89e4281f3b0cdbabfe23fccc2b9400"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch024-640.webp",
+      "sha256": "c6b6c690809d6e176e14aaad7758143db7b9cef28b24bd6836b764aa95d6315b"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch024.webp",
+      "sha256": "84a7984a588242002bfaa6b48d7cae219850b84d50ce3a932de16e6824e663c6"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch025-640.webp",
+      "sha256": "19f40f53ecbac587a0b20c6a801b09a97f83cdf2942fdf2e57c35f271b760e54"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch025.webp",
+      "sha256": "f1e94db2bd4f5618510f6ccc9e336d72e7ae8ad99edf2b68ff8025c2a084da8a"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch026-640.webp",
+      "sha256": "cea11ae1c3c7837484818c3d68a014a08774ab287b76b86b2b17219fc63dfe5c"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch026.webp",
+      "sha256": "1957da2199f90880c8aef34e8dfc52381eff50254e888c4d22d2de414c02ebb5"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch027-640.webp",
+      "sha256": "2a0985766c749c007b0ed85102caf5a9322912be4c3689c20d76a9caf0812e6e"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch027.webp",
+      "sha256": "3ab0cf5d6c06313e4aa7f3fcbec814e394a9aef841641e198274aa64720c0c0d"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch028-640.webp",
+      "sha256": "a6d00d896bd9af4ab759ba391171650699c95ea882a47530bf9ab5add5ea6284"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch028.webp",
+      "sha256": "03b88fec0f7b678d1886006ab7c1495ed56f80cc3d8d9e6d31a20630c7647454"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch029-640.webp",
+      "sha256": "d4ba1077aafb7837e2f57bbd98ec1daaa0440182345f5970f515cf3349c64c9d"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch029.webp",
+      "sha256": "bb6711cfd8be39a4d8cd5bacf4e9f645134675179d07a0a3b54c392882c93511"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch030-640.webp",
+      "sha256": "ce7c3c9ac8ddc69ff6449b47fbd030724015366edd492ad9451d40cd5adf6330"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch030.webp",
+      "sha256": "41788cf0bbe99c33959d1690ee1e46a091fd37f68fd0ac4f47a3133c8d773b7e"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch031-640.webp",
+      "sha256": "ec8ce6d6f285fa4932d61be451fb2ff6d7e7157ac292f49a4287841b2fca6022"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch031.webp",
+      "sha256": "7cb2611f69b3b7d0b3d3dd5226c986c537c80ff78e0747975d6f2ad9daee142c"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch032-640.webp",
+      "sha256": "b987ead9edc225a8041c30cdbf261b45efddb6404587e3921eb533cbc9f2f253"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch032.webp",
+      "sha256": "fdadb2fcadd9af29a188439ffdd90e958c9a87e873458d8c6e1442d9391acbaa"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch033-640.webp",
+      "sha256": "2eaa42023679e2abe8287fbbf6f4dda9087e42eee693fca023a904c665633aef"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch033.webp",
+      "sha256": "d2c704a7a7c920ad8d4b65f0e17eb74369363e28b2d4019b4fcd268943128835"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch034-640.webp",
+      "sha256": "cdf4a5945958dfe299131e615f902046535d8e0d06307dc162a28cd7d1bff90b"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch034.webp",
+      "sha256": "2f4cccc0fadaec8920d80977f5ced916178c79570092b435c133aa4a6b657960"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch035-640.webp",
+      "sha256": "c5150b3d51e47bf3239796fb74d0bdf5c55def7023f8b494e1459e2450b33c87"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch035.webp",
+      "sha256": "1c80078964e59a3102ad1d79296581faa79773f8ea018651ba3856c114ae914a"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch036-640.webp",
+      "sha256": "00217db34e875fc267bf9603b93d1cdb550aa1cd06bf565ca1650d01c6d4709a"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch036.webp",
+      "sha256": "7e74c63c7881ea0ed5b17c0a0aa4a63b3ca93fe50234467550c53e1cf636d1d8"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch037-640.webp",
+      "sha256": "3cc49e06891a29df6527bd21a1456d46579b27beeda94d8968269f304377915a"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch037.webp",
+      "sha256": "fda3a10e9e285fef70c8e9112cac1399c5ca18ddb09e79455d07b454bd8b0bdd"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch038-640.webp",
+      "sha256": "002a4462e6c8dbc436b244a44bdbfccc58ad03a338073da02272323f9261f04a"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch038.webp",
+      "sha256": "017d4080b7b4fb3b7e0a0de1f64743aa0eeb0cd59d47fa76e33d5ceca9589158"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch039-640.webp",
+      "sha256": "51560156913308a3a35b26c0585f00bc62d5f3981bd52f7eebddc4b462ced119"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch039.webp",
+      "sha256": "ce2284e543fe2a81aad73ff76124379946c4ff79357b77d2794c4946aa9c9083"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch040-640.webp",
+      "sha256": "2363f0bfab022275838a31134c0c14596a0b447c3083f174dfdee2bd7b1a619f"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch040.webp",
+      "sha256": "5a6624a56e5491308511c2258f56701db2966daf6ead4788fe867689e2ece77f"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch041-640.webp",
+      "sha256": "7dec7831c7c407282bb4bd7e11418c89ff97ed3035ec34ff1822914751093950"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch041.webp",
+      "sha256": "2b8eaf7e370815af0bf50f1d99c0e9bbbcf55383c248e5227891a19dbb67dcdb"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch042-640.webp",
+      "sha256": "a249bb89566f3dac641ab9b5d0c8d0ce5e79b2ecb77bbcd469f0a4ef911afa5e"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch042.webp",
+      "sha256": "f257ab3c00f2ed73202be7388cb5a6c1885564cc085d113576997907ddea738f"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch043-640.webp",
+      "sha256": "1b87188c732b8a4141cbd1a8326115cb68bbf3b502d6934f7a5b38d173e892aa"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch043.webp",
+      "sha256": "53dbb652976036f01da2a7d6a832e2121f31055be061aec57b9b226303f91778"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch044-640.webp",
+      "sha256": "361afbf5b41e4a8eeab8f2fb8879f25efb66661a932d02acf73af506ddf3c001"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch044.webp",
+      "sha256": "641988f0d041e5777d724695b9bd0cc61cce7e11a2af50f62a05c0e55f0b4dbd"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch045-640.webp",
+      "sha256": "f410cd74ae0c55c55acc11ece32bc67e04afd3f2e612ebc5d1fd410afe209a29"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch045.webp",
+      "sha256": "295b8dc0e9d870714db2b3595b3e332adc0da3ab94dd3ea2bb549ccbdf35884f"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch046-640.webp",
+      "sha256": "e9a392c9abc9f09533df33ce4fd59ccad1cb83afdba39ad7767795da84f745ef"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch046.webp",
+      "sha256": "e8cdd3f1341ca6aa6636007cd83c32ad354a266517571feb467fe3755b2b0980"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch047-640.webp",
+      "sha256": "dc0ea6a0e9f6183f98b2f2229ce1656b7985be40a740bc0eff90e3e7414ef6b9"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch047.webp",
+      "sha256": "3cea01932c0bcadacaf7ce1ebae1ae25f741eebe7e681d82e781b919de281fde"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch048-640.webp",
+      "sha256": "944d5197c5ffdaab07e9bc9222f02665470995dd3e78dff9d175f85f04fc75c7"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch048.webp",
+      "sha256": "196d19834788a36729bd0d431bbe7a2c961135ba3d65f08dddbda208d765b57f"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch049-640.webp",
+      "sha256": "02507198b2a1057aad158855a3f9bb7cd8bd2094722238cb1282bb01850ea61a"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch049.webp",
+      "sha256": "332df9e9a6dc56c56987f75033fe2b3d2c7aa3ed083ef36be0385e02fbe5e4fa"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch050-640.webp",
+      "sha256": "4b085dc86c6e6ef662da8f63fb6de7c1f14dbd9a393fd6dd8c690531e5210e68"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch050.webp",
+      "sha256": "5820ebfef3a570352e3d8bd7bf77143082fda3c9a38852e9d0d8b1d2bc3d2730"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch052-640.webp",
+      "sha256": "8aa8534565a443fc9f878bedf33f5d1e4678f51a95270f45e583c6e2f157c764"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch052.webp",
+      "sha256": "d7c831ec2c9ef7a78a9191ed9518f6569ed65742057ffe0622ec719062a4bf53"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch053-640.webp",
+      "sha256": "8fc7f61fafcdd57d6310ec66b9b935caadcb705da30d3817c73a3657a066496e"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch053.webp",
+      "sha256": "9b841e50f420f4c1d0fe67b35c6746878c39752308b7729eb9a2a5485113ee23"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch054-640.webp",
+      "sha256": "7bb4aeaff894308cd5e6f578fe67b6a543b461bd99cc4a24678591fd7b375978"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch054.webp",
+      "sha256": "9976320d9ecd7be33d43c5d5f56d8a71fdcf5dd63ebb9eca429719eabd26b44d"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch057-640.webp",
+      "sha256": "419b656ea3ce8f75def16794467a5cafe6615afbe2a3a69b5febc2b12c3e7a3d"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch057.webp",
+      "sha256": "e2445ab58595f3cd03976c197487d2642e183c3c6de995b20d1ecc1a74e536b3"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch058-640.webp",
+      "sha256": "0556f47bba6ad3b31c1f0a3eb0d393ccd79290bc9ab290b453d6465ee80cf77e"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch058.webp",
+      "sha256": "67ba6012ab2efe217d403fa8d7ab0a84c55fe12a205a6b2567feda52d6bea58c"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch059-640.webp",
+      "sha256": "8c8dd6e11183ee0b64224a05adb19a5a387a855407fa152c867e9d23e8046e7e"
+    },
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch059.webp",
+      "sha256": "9c37bd349f95422f203ac45b1ad4c8b391fa6dd56bb83bedb25a8f4e566fd697"
+    },
+    {
+      "path": "assets/images/welcome/background.webp",
+      "sha256": "90672d924d2c8e331d5dc5eb8f2cc8b200b5e2b66b2d133474391a5d4611a97d"
+    },
+    {
+      "path": "assets/images/welcome/gift/arm.webp",
+      "sha256": "ccf838e151e4edf618391f398accdbc5f01b9be6e9af4e2dee5bda2e3d697d2e"
+    },
+    {
+      "path": "assets/images/welcome/gift/body.webp",
+      "sha256": "329ea75401da53ece98ee1d701f7526a936978d112e65c04fb12ea675544d83c"
+    },
+    {
+      "path": "assets/images/welcome/gift/box.webp",
+      "sha256": "fd02933973c0f68863d12ad397a78ef0e1f22a6995ad8b602c2a41a9610f8fe6"
+    },
+    {
+      "path": "assets/images/welcome/gift/eyes-closed.webp",
+      "sha256": "0cff08493f8300d361be38c2dd6ad3607a887b40e4e24f641321a10eec234a2e"
+    },
+    {
+      "path": "assets/images/welcome/gift/lid.webp",
+      "sha256": "e2a58517d27502def6d7717959b5e22c3bf2daee2166c202ca9ededa0014e9f2"
+    },
+    {
+      "path": "assets/images/welcome/gift/mouth-closed.webp",
+      "sha256": "f288ee5d21dfe34d07dc849839323126f8d44f607a04401e588b22e7f02ce716"
+    },
+    {
+      "path": "assets/images/welcome/gift/support-hand.webp",
+      "sha256": "a4e089e76007c0265bb6cf853ce9d358b282e0389957cc220f36cde4e06f0875"
+    },
+    {
+      "path": "assets/rig-lab/characters.riv",
+      "sha256": "73eb0a655030202022db149c5af4e66aec6cfa64ce8be850b6667d38331ba0fc"
+    },
+    {
+      "path": "assets/rig-lab/lisa-idle.webp",
+      "sha256": "32bd1a9f2d594bd1618334a01872ad6b46049179b127ccc44265c2abaa7cc12f"
+    },
+    {
+      "path": "assets/styles/articles.css",
+      "sha256": "65ea26d0cb09349128c31ff8cdf1b90fbf77e5cf97ce7ef244758a0a0313973a"
+    },
+    {
+      "path": "assets/styles/base.css",
+      "sha256": "d6bb3c9fed9bc517b09719d8bfa700bc4bcf81695776ba6e4cf08b2629b822e5"
+    },
+    {
+      "path": "assets/styles/characters.css",
+      "sha256": "db4da12fa6237592bc4faa809465a01c63be7a142445cf240499b462024fc554"
+    },
+    {
+      "path": "assets/styles/game-2048.css",
+      "sha256": "34e22bd895a45e3bcaa62477d3190d872ff0640b2fc1983e9c6ccf709e6c5ccc"
+    },
+    {
+      "path": "assets/styles/games.css",
+      "sha256": "08b549c07bbcd37e545090dd1f837e49313d86f5e07edfb29110140559310c36"
+    },
+    {
+      "path": "assets/styles/home.css",
+      "sha256": "1f019fd8d4dab1dd4f5eed34ea622093566e632b0e2dbdd510151d336702a934"
+    },
+    {
+      "path": "assets/styles/memory.css",
+      "sha256": "0814c566f23f7445465ef2b7328bc9df339e49e57007977847a83a77118095b6"
+    },
+    {
+      "path": "assets/styles/novel-fonts.css",
+      "sha256": "ec974d6d2afd873bcc3ba51576558f5ae405e1ad6157cc28e4ad4efa187bcc89"
+    },
+    {
+      "path": "assets/styles/read.css",
+      "sha256": "9b63cb4ea4aab0eecc5dcf3fb41f9df24f8f3b0f02967336143caf5c13574987"
+    },
+    {
+      "path": "assets/styles/snake.css",
+      "sha256": "457314c7b034bb70b1843cfb741bf75331cb9ea8a76e951467677e0cdff5d0d8"
+    },
+    {
+      "path": "assets/styles/stories.css",
+      "sha256": "14f68968d32aa3a62d10ad7cae83f9a476f74b5a8e3d32dc664fe3df3c223b50"
+    },
+    {
+      "path": "assets/styles/tetris.css",
+      "sha256": "cc384e8c328911ab8f46d0e842933c15b14a75f3441c7661a79ea91c9170b5bf"
+    }
+  ],
+  "outline": [
+    {
+      "story": "nguoi-vay-trong-luong",
+      "target": 300,
+      "arcs": 10,
+      "original8Unchanged": true
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "target": 300,
+      "arcs": 10,
+      "original8Unchanged": true
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "target": 300,
+      "arcs": 10,
+      "original8Unchanged": true
+    }
+  ],
+  "status": "OK"
+}

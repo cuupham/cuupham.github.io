@@ -1,0 +1,10 @@
+{
+  "format": "agent-only",
+  "status": "OK",
+  "exitCode": 0,
+  "command": "/home/hatch/workspace/tobirift-qa-tools/node_modules/.bin/esbuild src/pages/*.js --bundle --format=esm --splitting --platform=browser --target=es2022 --log-level=warning --outdir=/home/hatch/workspace/tobirift-batch-6-text/build/src/pages",
+  "logBytes": 0,
+  "staging": "/home/hatch/workspace/tobirift-batch-6-text/build",
+  "appManifest": "none/staticESM",
+  "externalTooling": "/home/hatch/workspace/tobirift-qa-tools/node_modules"
+}

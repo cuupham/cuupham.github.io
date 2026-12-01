@@ -44,7 +44,7 @@ export const STORY_INFO = {
     "Lệ — Ngạn: đối thủ học thuật",
     "Lệ — cô Đo: học trò và giảng viên"
   ],
-  "mucTieuChuong": 240,
+  "mucTieuChuong": 300,
   "cacArc": [
     {
       "id": "arc-01",
@@ -109,6 +109,22 @@ export const STORY_INFO = {
       "denChuong": 240,
       "suKien": "Mở học viện cộng đồng; xét xử hội tài trợ; phá độc quyền đo; tốt nghiệp và nghề nghiệp.",
       "tienTrien": "Chủ Ấn; thiết kế tái sử dụng nhiệt, không hồi sinh hay đảo thời gian."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Những lớp học ngoài bến",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Sau khi học viện cộng đồng mở và độc quyền đo bị phá, Lệ nhận việc đào tạo ở các bến nhỏ; nhóm xử lý chênh lệch dụng cụ, quyền kiểm định và hậu quả của những hợp đồng tài trợ cũ.",
+      "tienTrien": "Chủ Ấn chịu trách nhiệm với phương pháp được người khác lặp lại; nguồn hữu hạn, hao nhiệt và quyền dừng vẫn bắt buộc."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Người giữ mùa ấm",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Các lớp địa phương cùng xây lịch trữ nhiệt dài hạn; Tầm bàn giao xưởng in, Ngạn chọn nghĩa vụ nghề nghiệp và Lệ đưa quyền đo về những cộng đồng tự vận hành.",
+      "tienTrien": "Truyền nghề, kiểm chéo và kế nhiệm; không nguồn vô tận, không chữa mọi di chứng bằng phép."
     }
   ],
   "tap1": {

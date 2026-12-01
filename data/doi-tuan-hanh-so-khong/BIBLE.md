@@ -1,4 +1,4 @@
-format: agent-only | SSOT: series.json=cast+240ch arcs; BIBLE.md=mechanics; modules=chronology
+format: agent-only | SSOT: series.json=cast+300ch arcs; BIBLE.md=mechanics; modules=chronology
 world: Mười Hai Hành Lang, towns linked by stone roads; armored herd beasts migrate on magnetic faults; road corps squads3-5; tournament allocation determines which teams may escort and earn funds; corrupt incentives, civilians not villains
 lead: Dực=17, courier orphan raised aunt Thoan; failed selection due control not secret royal destiny; team0 provisional safety category, not strongest hidden squad
 mechanic: xung=impulse stored by trained fascia under external impact; no energy from air; user braces feet, sees strike, absorbs with limb; directed release only through contact; stored decay1minute; limit3safehits, fourth tears tendons; no matching enemy infinitely, impacts above capacity bypass guard
@@ -42,3 +42,5 @@ mechanics-ch120: DệtNhịpvisibleconfirmedwindows/dropsonLOSinterruption107;10
 accounting: unique23peoplevsserviceworkledgerpilot113in2regionsONLY/notallcorpsreform; siteafterrainhazardliabilityunderreview115,Tíchmustanswerownauthorization; Trạm/Lẫminvestigationseparate; galleryfailureNOTprovenlinked; semiloss/championCầuBắcunchanged; Khiếtrival+ally/ownmissions
 home-ch120: dìThoanquầy bánhhome; Yênbrotherarmhealed/weavingbasketshome; Bãiprostheticsocketrestpersists; Ràogótrested; Yênanxietycontinues
 next-ch121: arc05Biêngiớikhôngcờ;119/120proposalescortopposing-regionciviliansONLY/NOacceptanceyet; authorizations+qualifiedsupervision+medicalfitnessrequired; Dựckneerestrictionmustpersist; Ràoprivatekinquirycontactonly/NOidentifiedbrotherorconfirmedreunion; noDựngThếuntilnewtraining; Bãicommandbar+legalcasecontinue; keepunique-personaccounting+consentbeforetouch
+
+outline-extension-batch6: target300/arcs09-10 appended after originalarc08postsettlement; arcs01-08 byte-equivalentJSONfields; previous240target/8arcnotes historical; arcs06-10unspent; batch6chapterauthoringNOTstartedforTHISserial; chapter1-120readthroughNOTclaimed; next-ch121aboveCONTROLLING; next-ch151pointermustwaituntil150actuallyauthored

@@ -58,3 +58,12 @@ registry-chain: stories.js STORIES.cacTap=['tap-1'] -> data/<id>/info.js tap1.ca
 checkpoint: eachBIBLE.md batch5-readthrough+next-ch121; ch1-90byte-identicaltobase; noartgeneration/noassetsmodified; existingtextfallback
 verify: STORY_EXPECTED_CHAPTERS=120 STORY_NEW_FIRST=91 node tools/story-batch/verify.mjs; sameenvforbrowser-verify.mjs NODE_MODULES EVIDENCE_DIR; report docs/story-batch-5-2026-12-01/REPORT.md
 browser-qa-navigation: Chromiumrapidnavigationmayreturnnet::ERR_ABORTED; harnessretriesONLYthaterror≤3attempts/100ms; logs retries; allrenderedtext/nav/HTTP/pageerror/assertionsstillmandatory; othererrorsfailimmediately
+
+## Serial continuation (2026-12-01 batch-6; partial text checkpoint)
+current-plan: series.json/info.js each300target/10arcs; arcs01-08 unchanged; arcs09-10 postsettlement duties; prior240/8 notes historical
+current-published: nguoi-vay-trong-luong150; hoc-vien-muoi-den120; doi-tuan-hanh-so-khong120; serial390/allsite420; batch6added30of90required; remaining60NOTauthored
+current-continuity: weightBIBLE batch6-readthrough1-120+next-ch151; salt/squad next-ch121 remain controlling/noch121/no1-120readthroughclaimforthisbatch; doNOTskiprequiredreadbeforeauthoring
+registry: STORIES.cacTap indirection unchanged; chapterlists only info.js.tap1.cacChuong; TRANG_THAI.DANG_RA+actualcapNhat2026-12-01 retained
+verify-defaults:150chapters/300target/10arcs/newfirst121; configurable STORY_EXPECTED_CHAPTERS/STORY_EXPECTED_TARGET/STORY_EXPECTED_ARCS/STORY_NEW_FIRST; STORY_CHAPTER_COUNTS explicit JSON per-id counts for partialcheckpointaudit ONLY/defaultfullbatchstillstrict
+partial-qa: STORY_CHAPTER_COUNTS='{"nguoi-vay-trong-luong":150,"hoc-vien-muoi-den":120,"doi-tuan-hanh-so-khong":120}' node tools/story-batch/verify.mjs; samecountmap+TOBIRIFT_QA_ROOT for browser-verify.mjs; passingpartialmapdoesNOTmean150eachcomplete
+handoff: docs/story-batch-6-2026-12-01/REPORT.md; external /home/hatch/workspace/tobirift-batch-6-text/; localonly/nopush/nomerge; mergebatch6AFTERbatch5/retainbothregistryimageupdatesifconflicts

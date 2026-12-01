@@ -1,0 +1,28 @@
+format: agent-only | task: Tobirift batch-6 TEXT | date: 2026-12-01 | status: PARTIAL/30of90
+branch: stories/2026-12-01-batch-6 | base: 5fad7b97ddf9e12871249cca12046d8d4e20c8c4/batch5HEAD
+routing: singleCodexexecutor/noagents/noothercodex; coordinatorfetch-first+branchcreationpreexisting; localonly/nopush/nomerge/mainuntouched
+completion: nguoi-vay-trong-luong ch121-150 COMPLETE/30 | hoc-vien-muoi-den ch121-150 NOTAUTHORED/0 | doi-tuan-hanh-so-khong ch121-150 NOTAUTHORED/0
+current-counts: 150/120/120=390serial; allsite420; required150/150/150=450serial NOTMET; remaining60chapters
+execution-boundary: boundedcontext/outputpartialhandoff; nocompletionclaimforfullbatch; nofictitiousreadthrough/chapters/next-ch151forthesalt+squadserials; continuationrequired
+words: noiDungonly/Unicodewhitespacetokens/Vietnamesesyllables; added22166/min706/max761/mean738.87; everynewchapter700-800; exactperchapter=wordcounts.json
+readthrough: weightall1-120fullnoiDung+titles/6boundeduntruncated20chapterchunks+BIBLE+arcsBEFOREauthoring121; salt+squadBIBLE+arcsreadforoutlineONLY/full1-120stillREQUIREDbefore121; BIBLErecordsdistinguishtruthfully
+text-commits: a09318e/ch121-130;43c8e95/ch131-140;d69a2d3/ch141-150; eachonlyone-story10modules+info+outline/bibleasapplicable; finalverificationcommitcontainsremainingoutline+records/tools
+weight-continuity: NhaCânroute/collectiondivision; Miêndisplacedresidentleaderwithchosenhandoffs+paidwork; Kha136explicitrefusalunconsentingotherislander-guarantees; consequences+partialrefunds149/noThượngkhốfinaldefeat; Senvisit141+return144-145; homeold90daydeadlinehistorical/currentpermanentanchor93
+weight-medical: nooperation108→139; meaningfulweeksrehab/stagedMạch+Thoaassessment; old1cânKếtNeoretest139/debtselfpaid; LậpTrườngtheory138/dry140/3m2heartbeats142/intermediate4.5mthen6m6heartbeats145/independentLân6m8heartbeats148; total0.25cânONLY/preparedfixedsource+receivers/drycontinuouscopper/stops/readers/selfpaiddebt+aftercare; NOsitework150; lungsnotcured/lefttremorunchanged/debtzero;next-ch151specificBIBLEpointer
+outlines: all3target240→300/arcs09-10appended/10arcs; exactid-ten-tuChuong-denChuong-suKien-tienTrien schema; original01-08fieldsunchanged; future06-10unspent; weightpostarc08legacyfollowscommunity/Miên/nounstatedresurrection
+registry: stories.jsUNCHANGED/TRANG_THAI.DANG_RA+capNhat2026-12-01retained; STORIES.cacTap→info.tap1.cacChuongindirection; nochapterlistduplication; infoeachregeneratedpreservingschema/status
+freeze: all360priorserialchaptermodulesBYTEIDENTICALINCLUDINGartmetadataagainstbase; all383trackedassetfilesBYTEIDENTICAL; SHA256perfile=continuity-verification.json; noimages/art/covers/assetschanged/generated
+build: OK/exit0/emptywarninglog; staticESM/noapplicationnpmmanifest; externalesbuild+fullcommand=build-verification.json; externalstaging=/home/hatch/workspace/tobirift-batch-6-text/build
+syntax: OK/475files/JS+MJS; gitdiff--checkOK
+registry-data: OK/currentcounts150-120-120explicitlyasserted/all420chapterlinks+modulesresolve/9coversaccessible/384staticrefs; noinvalidtitles/arcparity/duplicateparagraphs/placeholders/authorshiplabels
+verify-tooling: defaults150chapters/target300/arccount10/newfirst121; STORY_EXPECTED_TARGET/STORY_EXPECTED_ARCSconfigurable; STORY_CHAPTER_COUNTSexplicitJSONpartialmap; noauto-inferredcounts; partialpassDOESNOTclaimstrict150eachpass
+browser: OK/159.0.8154.6;1560chapterrenders=390×390px+1440px×light+dark;all30newpages×4exactparagraphmatches+prev-next;alloldserialpagesregression;TOC150/120/120+characters+gateway/navTruyện;410uniquelocalURLsHTTPchecked;runtimeerrors0/HTTPerrors0/overflow0;retries0
+AA: axeWCAG2A+2AA+2.1AA/48pagevariants/0violations; colorcontrastbody4.5:1+large3:1ruleincluded; 56screenshots/viewports+fullpages;8representativeimagesvisuallyinspected/screenshot-review.json
+artifacts: files-changed.txt; progress.json; wordcounts.json; continuity-verification.json; data-verification.json; syntax-verification.json; build-verification.json; browser-verification.json; screenshot-review.json
+external-evidence: /home/hatch/workspace/tobirift-batch-6-text/ | manuscript3tenchapterfiles;freeze+wordcounts+build+browserlogs;browser/screenshots;coordinator-ownedexistingrecordsleftintact
+reproduce-partial-data: STORY_CHAPTER_COUNTS='{"nguoi-vay-trong-luong":150,"hoc-vien-muoi-den":120,"doi-tuan-hanh-so-khong":120}' node tools/story-batch/verify.mjs
+reproduce-partial-browser: sameSTORY_CHAPTER_COUNTS+TOBIRIFT_QA_ROOT=/home/hatch/workspace/tobirift-batch-6-text/build node tools/story-batch/browser-verify.mjs /home/hatch/workspace/tobirift-qa-tools/node_modules EXTERNAL_EVIDENCE_DIR
+continuation-order: keepbranch/currentcommits; saltfullread1-120+BIBLE+all10arcs→author121-150/3tenchaptercommits; squadfullread1-120+BIBLE+all10arcs→author121-150/3tenchaptercommits; addtruthfulreadthrough+next151each; rerunstrictdefault150eachdata+updatedbuild/browser; updatepartialrecordswithoutclaimingmissingworkcomplete
+remaining-canon: saltappointmentNOTtravel/missingannexlegittransfer/Đosuspendedteaching+consultation/Ngạnpartialgrant+remainingtuition+2paidshifts/KếtVăn≤18shared/coldstop/authorizedarchaeology+LậpTrậntrainingbeforeuse/manuscriptlossrescue; squadopposingcivilians/orderconflict/RàobrotherNOTidentifiedyet/evidence+consent/deafunchanged/Dựcknee+anklerehabbeforeweightbearingorimpulse/Bãicommandbar+legalcase/qualifiedhalfdayhandoffs/DựngThếtrainedpreparedfootareaONLY
+merge-policy: batch6AFTERbatch5; noexecutorpush/merge; retainBOTHlaterregistryimageupdates+textmetadataifconflict
+unfinished:60newchapters+2fullreadthroughs+2next-ch151continuityrecords+6textcommits+strict450serial/fullbatchverification; publishingexcluded

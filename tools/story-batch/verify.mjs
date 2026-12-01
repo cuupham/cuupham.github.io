@@ -6,8 +6,13 @@ import path from 'node:path';
 import { STORIES, TRANG_THAI } from '../../data/stories.js';
 import { layCacTap, urlTruyen, urlNhanVat, urlDocChuong } from '../../src/features/novel/story-data.js';
 const root = fileURLToPath(new URL('../../', import.meta.url));
-const expectedChapters = Number(process.env.STORY_EXPECTED_CHAPTERS || 60);
-const firstNewChapter = Number(process.env.STORY_NEW_FIRST || 31);
+const expectedChapters = Number(process.env.STORY_EXPECTED_CHAPTERS || 150);
+const firstNewChapter = Number(process.env.STORY_NEW_FIRST || 121);
+const expectedTarget = Number(process.env.STORY_EXPECTED_TARGET || 300);
+const expectedArcs = Number(process.env.STORY_EXPECTED_ARCS || expectedTarget / 30);
+// Explicit partial-progress audit; omitted mapping keeps strict full-batch defaults.
+const chapterCounts = JSON.parse(process.env.STORY_CHAPTER_COUNTS || '{}');
+const chapterWordCounts = [];
 const newIds = ['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const seen = new Set(), paragraphs = new Set(), rows = [], links = [];
 assert.equal(STORIES.length, 9);
@@ -30,7 +35,7 @@ for (const story of STORIES) {
       assert(c.noiDung.length > 0 && c.noiDung.every(p=>typeof p==='string' && p.trim()));
       links.push(urlDocChuong(story.id, episode.id, meta.id));
       const wc = c.noiDung.join(' ').trim().split(/\s+/u).length;
-      words += wc; count++; if(c.soChuong>=firstNewChapter){addedWords+=wc;addedCount++;} smallest=Math.min(smallest,wc);largest=Math.max(largest,wc);
+      words += wc; count++; if(c.soChuong>=firstNewChapter){addedWords+=wc;addedCount++;if(newIds.includes(story.id)){assert(wc>=700 && wc<=800,`${story.id}/${c.id}: ${wc} words`);chapterWordCounts.push({story:story.id,chapter:c.soChuong,words:wc});}} smallest=Math.min(smallest,wc);largest=Math.max(largest,wc);
       if(newIds.includes(story.id)) {
         assert(c.noiDung.length >= 5); assert.equal(c.arc, meta.arc); assert.equal(c.arc,`arc-${String(Math.floor((c.soChuong-1)/30)+1).padStart(2,'0')}`);
         for(const p of c.noiDung){assert(!paragraphs.has(p),'duplicate paragraph');paragraphs.add(p);}
@@ -41,14 +46,14 @@ for (const story of STORIES) {
     assert.equal(disk.length, episode.cacChuong.length);
   }
   if(newIds.includes(story.id)) {
-    assert.equal(count,expectedChapters);assert.equal(info.mucTieuChuong,240);
-    assert.equal(info.cacArc.length,8);
+    assert.equal(count,chapterCounts[story.id] ?? expectedChapters);assert.equal(info.mucTieuChuong,expectedTarget);
+    assert.equal(info.cacArc.length,expectedArcs);
     for(const [i,a] of info.cacArc.entries()) {
       assert.equal(a.tuChuong,i*30+1);assert.equal(a.denChuong,(i+1)*30);
       assert(a.suKien && a.tienTrien);
     }
     await access(path.join(root,'data',story.id,'BIBLE.md'));
-    rows.push({id:story.id,title:story.tieuDe,chapters:count,words,addedChapters:addedCount,addedWords,chapterMin:smallest,chapterMax:largest,cover:story.bia,target:240});
+    rows.push({id:story.id,title:story.tieuDe,chapters:count,words,addedChapters:addedCount,addedWords,chapterMin:smallest,chapterMax:largest,cover:story.bia,target:expectedTarget});
   }
 }
 let staticRefs = 0;
@@ -68,4 +73,4 @@ async function walk(dir){
  }
 }
 await walk(root);
-console.log(JSON.stringify({format:'agent-only',wordCountMethod:'noiDung only; Unicode whitespace-separated tokens (Vietnamese syllabic word count)',stories:rows,registryStories:STORIES.length,registryChapterLinks:links.filter(u=>u.startsWith('read')).length,staticRefs,status:'OK'},null,2));
+console.log(JSON.stringify({format:'agent-only',wordCountMethod:'noiDung only; Unicode whitespace-separated tokens (Vietnamese syllabic word count)',stories:rows,newChapterWordCounts:chapterWordCounts,registryStories:STORIES.length,registryChapterLinks:links.filter(u=>u.startsWith('read')).length,staticRefs,status:'OK'},null,2));

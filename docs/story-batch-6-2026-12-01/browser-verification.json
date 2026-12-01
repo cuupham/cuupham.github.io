@@ -1,0 +1,100 @@
+{
+  "format": "agent-only",
+  "browser": "159.0.8154.6",
+  "variants": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "chapters": 390,
+      "axePages": 12,
+      "violations": [],
+      "screenshots": [
+        "stories-1440-light.png",
+        "nguoi-vay-trong-luong-story-1440-light.png",
+        "nguoi-vay-trong-luong-read-1440-light.png",
+        "hoc-vien-muoi-den-story-1440-light.png",
+        "hoc-vien-muoi-den-read-1440-light.png",
+        "doi-tuan-hanh-so-khong-story-1440-light.png",
+        "doi-tuan-hanh-so-khong-read-1440-light.png",
+        "nguoi-vay-trong-luong-ch120-1440-light.png",
+        "nguoi-vay-trong-luong-ch121-1440-light.png",
+        "nguoi-vay-trong-luong-ch150-1440-light.png",
+        "hoc-vien-muoi-den-ch120-1440-light.png",
+        "doi-tuan-hanh-so-khong-ch120-1440-light.png"
+      ],
+      "overflow": []
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "chapters": 390,
+      "axePages": 12,
+      "violations": [],
+      "screenshots": [
+        "stories-390-light.png",
+        "nguoi-vay-trong-luong-story-390-light.png",
+        "nguoi-vay-trong-luong-read-390-light.png",
+        "hoc-vien-muoi-den-story-390-light.png",
+        "hoc-vien-muoi-den-read-390-light.png",
+        "doi-tuan-hanh-so-khong-story-390-light.png",
+        "doi-tuan-hanh-so-khong-read-390-light.png",
+        "nguoi-vay-trong-luong-ch120-390-light.png",
+        "nguoi-vay-trong-luong-ch121-390-light.png",
+        "nguoi-vay-trong-luong-ch150-390-light.png",
+        "hoc-vien-muoi-den-ch120-390-light.png",
+        "doi-tuan-hanh-so-khong-ch120-390-light.png"
+      ],
+      "overflow": []
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "chapters": 390,
+      "axePages": 12,
+      "violations": [],
+      "screenshots": [
+        "stories-390-dark.png",
+        "nguoi-vay-trong-luong-story-390-dark.png",
+        "nguoi-vay-trong-luong-read-390-dark.png",
+        "hoc-vien-muoi-den-story-390-dark.png",
+        "hoc-vien-muoi-den-read-390-dark.png",
+        "doi-tuan-hanh-so-khong-story-390-dark.png",
+        "doi-tuan-hanh-so-khong-read-390-dark.png",
+        "nguoi-vay-trong-luong-ch120-390-dark.png",
+        "nguoi-vay-trong-luong-ch121-390-dark.png",
+        "nguoi-vay-trong-luong-ch150-390-dark.png",
+        "hoc-vien-muoi-den-ch120-390-dark.png",
+        "doi-tuan-hanh-so-khong-ch120-390-dark.png"
+      ],
+      "overflow": []
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "chapters": 390,
+      "axePages": 12,
+      "violations": [],
+      "screenshots": [
+        "stories-1440-dark.png",
+        "nguoi-vay-trong-luong-story-1440-dark.png",
+        "nguoi-vay-trong-luong-read-1440-dark.png",
+        "hoc-vien-muoi-den-story-1440-dark.png",
+        "hoc-vien-muoi-den-read-1440-dark.png",
+        "doi-tuan-hanh-so-khong-story-1440-dark.png",
+        "doi-tuan-hanh-so-khong-read-1440-dark.png",
+        "nguoi-vay-trong-luong-ch120-1440-dark.png",
+        "nguoi-vay-trong-luong-ch121-1440-dark.png",
+        "nguoi-vay-trong-luong-ch150-1440-dark.png",
+        "hoc-vien-muoi-den-ch120-1440-dark.png",
+        "doi-tuan-hanh-so-khong-ch120-1440-dark.png"
+      ],
+      "overflow": []
+    }
+  ],
+  "runtime": [],
+  "pageErrors": [],
+  "badResponses": [],
+  "linksChecked": 410,
+  "navigationRetries": [],
+  "status": "OK"
+}

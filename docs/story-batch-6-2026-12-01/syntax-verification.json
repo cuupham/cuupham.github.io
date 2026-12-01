@@ -1,0 +1,11 @@
+{
+  "status": "OK",
+  "checked": 471,
+  "additionalMjs": [
+    "tools/illustrations/audit.mjs",
+    "tools/illustrations/browser-qa.mjs",
+    "tools/illustrations/freeze.mjs",
+    "tools/illustrations/render-story-pages.mjs"
+  ],
+  "totalChecked": 475
+}
