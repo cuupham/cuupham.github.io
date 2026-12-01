@@ -111,3 +111,18 @@ export const CHUONG = {
     "Dưới đáy giếng khô, An nghe thấy tiếng nước gầm sau một bức vách đang rung.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An và Lộc chỉnh máng tre giữa hai chum lọc nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 43
+};
