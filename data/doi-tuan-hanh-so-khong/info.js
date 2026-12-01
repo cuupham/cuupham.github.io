@@ -873,6 +873,66 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Đủ người không hết đường",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Hai chỗ ký còn trắng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Chỗ ngồi bên cửa sổ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Bà thợ giữ chiếc kéo",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Sợi dây ở đầu đoàn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Mệnh lệnh dưới đáy khay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Nước qua hai bờ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Hai lời khai không chung bàn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Người thợ đứng sau tấm phên",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Lá thư có vết dầu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Căn buồng chưa đủ chỗ",
+        "arc": "arc-05"
       }
     ]
   }
