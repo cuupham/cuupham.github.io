@@ -868,6 +868,66 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Để lại hai vòng sáng nhỏ",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Chiếc ghế dành cho người xin đọc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Những người sẽ giữ cầu cắt",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Con thuyền không chở mẫu muối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Bụi trắng dưới chân tường",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Ngón tay rời sợi dây",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Bữa ăn ghi trong khế ước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Một tên bị chép thành chức",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Bài tập có người đến muộn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Người chấm không biết lời hứa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Ba chữ ký trên một khay",
+        "arc": "arc-05"
       }
     ]
   }
