@@ -5,6 +5,34 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chuyen-the-thanh-phim",
+    "title": "Vì sao truyện chuyển thể thành phim hay gây tranh cãi",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Vì sao độc giả dễ hụt hẫng khi phim chuyển thể đổi vai chính hoặc cắt đoạn kết? Một lựa chọn trên màn ảnh có thể đổi cách người xem hiểu cả câu chuyện.",
+    "slug": "bai-viet-chuyen-the-thanh-phim",
+    "href": "/bai-viet/bai-viet.html?bai=chuyen-the-thanh-phim",
+    "body": [
+      "<p>Phim chuyển thể dễ gây tranh cãi khi sửa đúng chi tiết khiến độc giả gắn bó với nguyên tác. Một vai chính bị đẩy lùi hay một đoạn kết bị cắt có thể khiến câu chuyện quen thuộc mang ý nghĩa khác hẳn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa một cuốn tiểu thuyết mở cạnh dải phim, với hai nhân vật đổi vị trí tiền cảnh và hậu cảnh giữa trang sách và khung hình\"><figcaption>Từ trang sách lên màn ảnh, trọng tâm câu chuyện có thể đổi.</figcaption></figure>",
+      "<h2>Đổi nhân vật trung tâm</h2>",
+      "<p>Trong tiểu thuyết <em>Lưỡng Kinh Thập Ngũ Nhật</em> của Mã Bá Dung, bổ khoái Ngô Định Duyên dẫn dắt câu chuyện. Bản truyền hình đặt thái tử Chu Chiêm Cơ vào trung tâm, còn Ngô Định Duyên chủ yếu đồng hành và bảo vệ thái tử.</p>",
+      "<p>Khi quyền dẫn dắt chuyển từ một người xuất thân bình dân sang thái tử, khán giả theo dõi biến cố từ một vị thế khác. Độc giả từng dõi theo Định Duyên có thể hụt hẫng khi quyết định của anh ít ảnh hưởng đến diễn biến trên phim.</p>",
+      "<p>Phản ứng với phim Hoa ngữ chuyển thể cũng cho thấy khán giả có thể vướng ở những chỗ rất khác nhau. Các nhận xét về ba bộ phim sau nói đến cả cách xây dựng tình tiết lẫn việc sửa nguyên tác.</p>",
+      "<ul><li><em>Kiều Sở</em> bị chê vì tình tiết thiếu logic.</li><li><em>Mùa Hè Nồng Nhiệt</em> khiến người hâm mộ thất vọng vì những thay đổi so với truyện.</li><li><em>Vân Tú Hành</em> chuyển trọng tâm từ chí hướng làm quan của nữ chính sang chuyện tình cảm.</li></ul>",
+      "<h2>Chọn diễn viên khác mô tả</h2>",
+      "<p>Việc Jacob Elordi đóng Heathcliff trong <em>Wuthering Heights</em> của Emerald Fennell gây phản ứng vì nguyên tác có những mô tả gợi rằng Heathcliff không phải người da trắng. Với những độc giả chú ý đến các dấu hiệu ấy, ngoại hình góp phần định hình cách họ hiểu vị trí của nhân vật trong câu chuyện.</p>",
+      "<h2>Cắt nhân vật và đoạn kết</h2>",
+      "<p><em>Wuthering Heights</em> lược bỏ cả nhân vật lẫn phần kết của tiểu thuyết. Những phần bị cắt cho thấy một bộ phim có thể thu hẹp phạm vi câu chuyện ngay cả khi vẫn giữ cặp nhân vật Catherine và Heathcliff.</p>",
+      "<ul><li>Hindley không xuất hiện trong phim.</li><li>Lockwood cũng bị lược bỏ.</li><li>Nửa sau tiểu thuyết, nơi câu chuyện tiếp tục với thế hệ con cái, vắng mặt trong phim.</li></ul>",
+      "<p>Cắt một cảnh có thể giúp phim đi nhanh hơn. Cắt cả phần kể về thế hệ sau làm thay đổi những gì khán giả được thấy về hậu quả của các lựa chọn trước đó. Vì vậy, hai phiên bản có thể để lại những câu hỏi khác nhau khi kết thúc.</p>",
+      "<h2>Diễn giải lại và kỳ vọng</h2>",
+      "<p>Phần giới thiệu <em>Wuthering Heights</em> gọi phim là một cách diễn giải mới. Cách giới thiệu ấy báo trước rằng đạo diễn sẽ chọn trọng tâm riêng. Độc giả vẫn có thể hỏi liệu lựa chọn mới có thuyết phục khi một phần họ coi là thiết yếu đã bị bỏ đi.</p>",
+      "<h2>Chi tiết nào đáng giữ?</h2>",
+      "<p>Khi đọc một bộ trong <a href=\"/truyen/\">kho truyện Tobirift</a>, hãy thử chọn một chi tiết bạn muốn giữ nếu truyện lên phim. Lý do bạn chọn chi tiết ấy cũng có thể giải thích vì sao một bản chuyển thể làm bạn hụt hẫng.</p>"
+    ]
+  },
+  {
     "id": "choi-tetris",
     "title": "Chơi Tetris trên Tobirift: xếp khối sao cho bền",
     "date": "2026-12-02",
