@@ -1174,6 +1174,66 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Người không nhận bữa hẹn",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Chỗ ngồi của người ở lại",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Những con số không giữ nổi một người",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Trang giấy chưa có chữ ký cuối",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Tám nhịp không phải một lời hứa",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Phần mái không được gạch khỏi bản vẽ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Không phải ai cũng nhớ cùng một bầu trời",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Ba tháng của một chiếc tủ khô",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Giọng của bà Vừng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Những địa chỉ chưa nhận lời",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Một chỗ khô cho những người đã đến",
+        "arc": "arc-06"
       }
     ]
   }
