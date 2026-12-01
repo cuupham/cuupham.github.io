@@ -1,0 +1,182 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "hoc-vien-muoi-den",
+  "tieuDe": "Học Viện Muối Đen",
+  "nhanVat": [
+    {
+      "id": "le",
+      "ten": "Lệ",
+      "vaiTro": "Tân sinh học bổng, giỏi quan sát nhiệt"
+    },
+    {
+      "id": "tam",
+      "ten": "Tầm",
+      "vaiTro": "Bạn phòng, thợ in con dấu"
+    },
+    {
+      "id": "ngan",
+      "ten": "Ngạn",
+      "vaiTro": "Đối thủ học thuật, con nhà tài trợ"
+    },
+    {
+      "id": "co-do",
+      "ten": "Cô Đo",
+      "vaiTro": "Giảng viên định lượng, tay bỏng cũ"
+    },
+    {
+      "id": "giam-vien-su",
+      "ten": "Giám viện Sứ",
+      "vaiTro": "Quản lý học bổng, thao túng chứng từ năng lượng"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Trước kỳ nhập học",
+      "suKien": "Lệ làm ở ruộng muối Xóm Rạn, gom tiền dự tuyển"
+    },
+    {
+      "moc": "Đầu mùa gió bấc",
+      "suKien": "Lệ đến học viện Hải Đăng với mẫu muối đen"
+    }
+  ],
+  "quanHe": [
+    "Lệ — Tầm: bạn phòng và cộng sự",
+    "Lệ — Ngạn: đối thủ học thuật",
+    "Lệ — cô Đo: học trò và giảng viên"
+  ],
+  "mucTieuChuong": 240,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Kỳ nhập học lạnh",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "Thi tuyển bằng muối; lập nhóm ba; khám phá chuyển nhiệt trái phép; buộc mở kiểm toán bể trữ.",
+      "tienTrien": "Tập Tự → Chấp Bút; ba nét, 18 đơn vị nhiệt."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Học kỳ ngoài tường",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "suKien": "Thực địa cảng; nghề phu trữ nhiệt; tranh quyền công bố kết quả.",
+      "tienTrien": "Chấp Bút, giới hạn vật liệu và cân đo."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Giải luận thức",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "suKien": "Thi luận pháp liên viện; Ngạn thua có giá; mạng thương hội lộ.",
+      "tienTrien": "Kết Văn, hai phép đồng thời nhưng dùng chung nhiệt."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Mùa đông nhân tạo",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "suKien": "Bệnh viện cạn năng lượng; sơ tán; cô Đo bị đình chỉ.",
+      "tienTrien": "Kết Văn bền, cấm lấy nhiệt cơ thể người khác."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Thư viện đáy triều",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "suKien": "Khảo cổ; lịch sử khế ước học viện; mất bản thảo cứu bạn.",
+      "tienTrien": "Lập Trận, mạng kín ba người."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Bảy viện bỏ phiếu",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "suKien": "Hội đồng cải cách; đấu bằng chứng thay quyền huyết thống; Tầm đối mặt gia đình.",
+      "tienTrien": "Lập Trận có kiểm chứng chéo."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Đường băng trên biển",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "suKien": "Khủng hoảng xuyên cảng; tranh chuẩn nguồn nhiệt; Sứ trở lại làm nhân chứng.",
+      "tienTrien": "Chủ Ấn: chứng nhận phương pháp, không vô hạn năng lượng."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Mùa muối mới",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "suKien": "Mở học viện cộng đồng; xét xử hội tài trợ; phá độc quyền đo; tốt nghiệp và nghề nghiệp.",
+      "tienTrien": "Chủ Ấn; thiết kế tái sử dụng nhiệt, không hồi sinh hay đảo thời gian."
+    }
+  ],
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Kỳ nhập học lạnh",
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Túi muối lên thành phố",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Cánh cửa không cần sức mạnh",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Nhiệt phải đi đâu",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Chiếc giường sát cửa sổ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Nét khép thứ ba",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Móng tay xanh",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Người đứng đầu bảng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Tờ báo trượt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Thử lại trước mặt mọi người",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Áo choàng mùi kho cũ",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
