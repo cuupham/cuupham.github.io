@@ -1,0 +1,182 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "nguoi-vay-trong-luong",
+  "tieuDe": "Người Vay Trọng Lượng",
+  "nhanVat": [
+    {
+      "id": "kha",
+      "ten": "Kha",
+      "vaiTro": "Thiếu niên chuyển sinh, học việc cân đá"
+    },
+    {
+      "id": "mien",
+      "ten": "Miên",
+      "vaiTro": "Thợ dây neo, bạn đồng hành"
+    },
+    {
+      "id": "bac-sen",
+      "ten": "Bác Sen",
+      "vaiTro": "Người nuôi Kha, thợ cân bị thương tay"
+    },
+    {
+      "id": "du",
+      "ten": "Du",
+      "vaiTro": "Thanh tra tập sự của Nha Cân"
+    },
+    {
+      "id": "vuong-te",
+      "ten": "Vương Tế",
+      "vaiTro": "Chủ kho neo, đối thủ tại Bãi Vành"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Mười bảy năm trước",
+      "suKien": "Kha sinh tại Bãi Vành; Sen nhận nuôi sau tai nạn đường neo"
+    },
+    {
+      "moc": "Ngày cân đầu mùa",
+      "suKien": "Ký ức đời trước trỗi dậy; đảo bắt đầu nghiêng"
+    }
+  ],
+  "quanHe": [
+    "Kha — Sen: cháu nuôi và người dạy nghề",
+    "Kha — Miên: bạn nghề dây neo",
+    "Kha — Du: đối tượng kiểm tra và thanh tra tập sự"
+  ],
+  "mucTieuChuong": 240,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Bãi Vành nghiêng",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "Tỉnh lại sau tai nạn; học vay tải; chứng minh kho neo gian lận; giữ đảo bằng phương án neo tạm.",
+      "tienTrien": "Cảm Tải → Chuyển Tải, tối đa 12 cân; nợ chưa xóa."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Đường thư trên gió",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "suKien": "Hộ tống hồ sơ; thi giấy phép; Du chọn bỏ lệnh bắt; phát hiện chợ mua năm sống.",
+      "tienTrien": "Chuyển Tải ổn định; dây dẫn 4m."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Thành phố treo ngược",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "suKien": "Hội thợ cân; đấu định chuẩn; giải cứu thợ bị ép gánh nợ.",
+      "tienTrien": "Kết Neo, ba điểm cố định."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Biển không đáy",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "suKien": "Đoàn khảo sát; đảo chìm dưới mây; tìm nguồn cước trọng lượng.",
+      "tienTrien": "Kết Neo theo nhóm; phổi tổn thương."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Chiến tranh sổ nợ",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "suKien": "Nha Cân chia rẽ; Miên dẫn dân tị nạn; Kha từ chối xóa nợ bằng dân đảo khác.",
+      "tienTrien": "Lập Trường cục bộ 6m, thời hạn 8 nhịp."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Những người đến trước",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "suKien": "Dấu người chuyển sinh; máy lưu ký ức chỉ là hồ sơ, không cổng về; mất đồng minh.",
+      "tienTrien": "Lập Trường chính xác, không tăng sức chứa."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Trọng lượng của một nước",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "suKien": "Liên minh đảo; phơi bày Thượng khố; Du xét xử cha; tách quyền cân khỏi quyền thu nợ.",
+      "tienTrien": "Đồng Trường, cần chấp thuận của mọi người."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Mặt đất dưới trời",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "suKien": "Đưa đảo hạ dần lên nền đá; phản công chủ Thượng khố; hệ cân mở; kết đời Kha ở thế giới mới.",
+      "tienTrien": "Không thần hóa; chia tải hạ cánh, tàn tật tay trái vĩnh viễn."
+    }
+  ],
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Bãi Vành nghiêng",
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Bầu trời ở dưới chân",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Người đàn ông trong giấc ngủ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Chiếc cân không có số",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Ba cân đá",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Phần nợ không ai gánh hộ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Người vá dây",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Mười lần như nhau",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Kho có cửa sau",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Thanh tra mang giày mới",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Buổi kiểm tra thất bại",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
