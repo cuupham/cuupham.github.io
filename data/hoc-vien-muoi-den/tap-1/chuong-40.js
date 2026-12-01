@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, ba thẻ Chấp Bút nằm cạnh đèn nhà trạm. Ngoài cảng, bình nhiệt vẫn lên tàu như thường. Lệ mở thư gửi cô Đo, viết từ dòng họ có quyền đo tới dòng họ đang bị hỏi ai có quyền cho người khác đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm giữ lại hai bản báo cáo ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

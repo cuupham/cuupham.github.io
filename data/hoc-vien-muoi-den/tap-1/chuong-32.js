@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Lệ thêm cột giờ chờ cạnh nhiệt nguồn. Một vạch không đi đâu vẫn có thể lấy khỏi người khác một bữa ăn. Cô chưa biết đưa điều ấy vào công thức thế nào, nhưng không muốn bỏ nó khỏi trang giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đằm đặt bình lên kệ trước khi tháo đai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

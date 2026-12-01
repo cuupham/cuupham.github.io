@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Lệ ngồi cạnh mẹ ở bậc. Cô chưa cứu được cả nghề ruộng muối bằng việc trở về. Hảo bóp nhẹ vai con bằng tay lành, bảo ngày mai đi thăm người bỏng rồi mới lo giấy số."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đo miếng chốt sau tấm chắn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

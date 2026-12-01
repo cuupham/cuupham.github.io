@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, cô ngủ ở giường cũ. Gió ruộng mặn vào tóc như trước, chỉ bàn tay đã biết thêm nhiều cách bị lạnh. Hảo kéo chăn cho con rồi tắt đèn, để cô được về nhà trọn một giấc trước buổi đo sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ cùng mẹ bên bữa cơm quê nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

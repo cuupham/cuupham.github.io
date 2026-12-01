@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Đằm về được sau khi có người đi cùng. Chị trả bát sạch, nói súp ngon hơn phần ghi công. Lệ cười rồi chép lại giờ chị mất vì chờ khám. Trang số thêm một dòng, còn tên chị vẫn ở đúng chỗ đã hứa giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bát súp nghỉ ca bên kho bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

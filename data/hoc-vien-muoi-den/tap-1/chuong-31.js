@@ -12,3 +12,18 @@ export const CHUONG = {
     "Từ cửa sổ, cô nhìn người phu kéo các viên trữ đỏ niêm qua bến. Trường đã ở sau lưng. Ngày mai những con số họ đọc sẽ có người chờ mang đi thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba người chia bánh trên thuyền thực địa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
