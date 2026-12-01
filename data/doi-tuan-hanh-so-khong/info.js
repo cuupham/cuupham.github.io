@@ -299,7 +299,13 @@ export const STORY_INFO = {
         "soChuong": 30,
         "tieuDe": "Những đường ở ngoài bản đồ",
         "arc": "arc-01"
-      },
+      }
+    ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Hành lang thú giáp",
+    "cacChuong": [
       {
         "id": "chuong-31",
         "soChuong": 31,
@@ -483,5 +489,3 @@ export const STORY_INFO = {
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
