@@ -1054,6 +1054,66 @@ export const STORY_INFO = {
         "soChuong": 150,
         "tieuDe": "Phần còn lại để mang đi",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Phong bì có giờ kết thúc",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Bản in trong ngăn riêng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Người đọc phần không đồng ý",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Bảy phiếu, một bàn dài",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Sáu vạch chưa được cấp",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Tấm biển được lật lên",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Họ của người kiểm định",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Mùi dầu trên tay áo",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Bàn thử không có người nhà",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Hai người đọc khác một số",
+        "arc": "arc-06"
       }
     ]
   }
