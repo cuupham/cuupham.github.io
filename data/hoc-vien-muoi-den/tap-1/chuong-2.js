@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lần này dải cửa chuyển đủ ba ô màu, chốt bật. Bên kia không phải hội trường vinh danh mà là phòng ghi điểm chật, có sẵn ghế và khăn khô. Trên phiếu của Lệ, cô Đo viết: biết nghi nguồn. Cột năng lực vẫn để trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ thử nét mực muối trước cửa phía đông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -328,3 +328,4 @@
   .chapter-list a { align-items: start; }
   .chapter-number { flex-basis: 100%; }
 }
+.story-cover-img[hidden] { display: none; }

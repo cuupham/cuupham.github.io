@@ -18,6 +18,7 @@ export const STORIES = [
   {
     id: 'doi-chong',
     bia: duongDanBia('doi-chong'),
+    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/doi-chong-256.webp', width: 256, height: 384 }] },
     tieuDe: 'Tại sao thật tệ khi đổi chồng',
     // Ý tưởng/cốt truyện gốc của chủ site
     // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
@@ -33,6 +34,7 @@ export const STORIES = [
   {
     id: 'chuyen-sinh-di-gioi',
     bia: duongDanBia('chuyen-sinh-di-gioi'),
+    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/chuyen-sinh-di-gioi-256.webp', width: 256, height: 384 }] },
     tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
     theLoai: 'Chuyển sinh',
     trangThai: TRANG_THAI.DANG_RA,
@@ -45,6 +47,7 @@ export const STORIES = [
   {
     id: 'sieu-nang-hoc-duong',
     bia: duongDanBia('sieu-nang-hoc-duong'),
+    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/sieu-nang-hoc-duong-256.webp', width: 256, height: 384 }] },
     tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
     theLoai: 'Manga học đường',
     trangThai: TRANG_THAI.DANG_RA,
@@ -57,6 +60,7 @@ export const STORIES = [
   {
     id: 'tien-hiep-huyen-huyen',
     bia: duongDanBia('tien-hiep-huyen-huyen'),
+    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/tien-hiep-huyen-huyen-256.webp', width: 256, height: 384 }] },
     tieuDe: 'Tàn Chung Vấn Đạo',
     theLoai: 'Tiên hiệp',
     trangThai: TRANG_THAI.DANG_RA,
@@ -69,6 +73,7 @@ export const STORIES = [
   {
     id: 'do-thi-hien-dai',
     bia: duongDanBia('do-thi-hien-dai'),
+    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/do-thi-hien-dai-256.webp', width: 256, height: 384 }] },
     tieuDe: 'Thành Phố Còn Một Người Đợi',
     theLoai: 'Đô thị',
     trangThai: TRANG_THAI.DANG_RA,
@@ -81,6 +86,7 @@ export const STORIES = [
   {
     id: 'trinh-tham-bi-an',
     bia: duongDanBia('trinh-tham-bi-an'),
+    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/trinh-tham-bi-an-256.webp', width: 256, height: 384 }] },
     tieuDe: "Khoản Chi Cho Người Chết",
     theLoai: 'Trinh thám',
     trangThai: TRANG_THAI.DANG_RA,
@@ -93,6 +99,24 @@ export const STORIES = [
   {
     id: 'nguoi-vay-trong-luong',
     bia: duongDanBia('nguoi-vay-trong-luong'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/nguoi-vay-trong-luong-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/nguoi-vay-trong-luong-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-nguoi-vay-trong-luong.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/nguoi-vay-trong-luong.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Bãi Vành và cầu dây trên những tầng mây.",
+      "variants": [
+        {
+          "path": "assets/images/headers/nguoi-vay-trong-luong-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: "Người Vay Trọng Lượng",
     theLoai: "Chuyển sinh",
     trangThai: TRANG_THAI.DANG_RA,
@@ -103,6 +127,24 @@ export const STORIES = [
   {
     id: 'hoc-vien-muoi-den',
     bia: duongDanBia('hoc-vien-muoi-den'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/hoc-vien-muoi-den-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/hoc-vien-muoi-den-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-hoc-vien-muoi-den.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/hoc-vien-muoi-den.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Cảng Cửa Mặn dưới ánh đèn học viện Hải Đăng.",
+      "variants": [
+        {
+          "path": "assets/images/headers/hoc-vien-muoi-den-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: "Học Viện Muối Đen",
     theLoai: "Phép thuật",
     trangThai: TRANG_THAI.DANG_RA,
@@ -113,6 +155,24 @@ export const STORIES = [
   {
     id: 'doi-tuan-hanh-so-khong',
     bia: duongDanBia('doi-tuan-hanh-so-khong'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/doi-tuan-hanh-so-khong-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/doi-tuan-hanh-so-khong-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-doi-tuan-hanh-so-khong.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/doi-tuan-hanh-so-khong.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Con đường đá dẫn qua trạm đèo và sân tập.",
+      "variants": [
+        {
+          "path": "assets/images/headers/doi-tuan-hanh-so-khong-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: "Đội Tuần Hành Số Không",
     theLoai: "Hành động",
     trangThai: TRANG_THAI.DANG_RA,

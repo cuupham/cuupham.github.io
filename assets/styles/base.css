@@ -418,3 +418,11 @@ h1 span { color: var(--accent); }
   .wordmark img { width: 28px; height: 28px; }
   .site-footer .site-nav { padding-inline: var(--space-xs); }
 }
+
+/* Intrinsic artwork space is retained on slow networks and failures. */
+.novel-artwork { position: relative; display: block; width: 100%; max-width: 100%; margin: 1.5rem 0; overflow: hidden; background: #d8dce1; border-radius: .75rem; }
+.novel-artwork img { position: absolute; inset: 0; display: block; width: 100%; max-width: 100%; height: auto; }
+.novel-artwork img[hidden], .novel-artwork-fallback[hidden] { display: none; }
+.novel-artwork-fallback { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; color: #273443; font: 400 1rem/1.5 sans-serif; text-align: center; }
+[data-theme="dark"] .novel-artwork { background: #273443; }
+[data-theme="dark"] .novel-artwork-fallback { color: #edf0f4; }

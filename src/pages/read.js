@@ -1,3 +1,4 @@
+import { taoMinhHoa } from '../features/novel/artwork.js';
 import { STORIES } from '../../data/stories.js';
 import {
   SETTINGS_KEY,
@@ -163,13 +164,21 @@ function hienKhungTrong() {
 if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length > 0) {
   titleEl.textContent = `Chương ${chuongData.soChuong}: ${chuongData.tieuDe}`;
   subEl.textContent = `${tapLabel} · Chương ${chuongData.soChuong}`;
-  for (const doan of chuongData.noiDung) {
+  const art = chuongData.minhHoa;
+  if (art && art.sauDoan === 0) bodyEl.append(taoMinhHoa(art, { visible: true, lcp: true }));
+  for (const [index, doan] of chuongData.noiDung.entries()) {
     const p = document.createElement('p');
     p.textContent = doan;
     bodyEl.append(p);
+    if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art, { visible: art.sauDoan <= 1 }));
   }
 } else {
   hienKhungTrong();
+}
+
+// Promote only images visible in the initial viewport; later scenes remain lazy.
+for (const frame of bodyEl.querySelectorAll('.novel-artwork')) {
+  if (frame.getBoundingClientRect().top < window.innerHeight) frame.querySelector('img').loading = 'eager';
 }
 
 document.querySelector('.reader-content').setAttribute('aria-busy', 'false');
@@ -356,10 +365,10 @@ if (story && chuongData) {
   // Mở lại: tự cuộn tới vị trí đã lưu.
   const saved = getProgress(story.id);
   if (saved && saved.tap === tapId && saved.chuong === chuongId && saved.scrollY > 0) {
-    requestAnimationFrame(() => {
-      window.scrollTo(0, saved.scrollY);
+    document.fonts.ready.then(() => requestAnimationFrame(() => {
+      window.scrollTo({ top: saved.scrollY, left: 0, behavior: 'instant' });
       capNhatTienDo();
-    });
+    }));
   }
   window.addEventListener('pagehide', luu);
 }

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dì Thoan đọc thông báo cùng cậu. Bà không khuyên bỏ. Bà cuộn vải, đặt lên bàn tay lành. “Kiếm người chịu đi với cháu, đừng chỉ kiếm người chịu đòn hộ.” Dực nhìn sân đã vắng, lần đầu nghĩ mình có thể trượt vì chưa từng hỏi người đứng sau chiếc đệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực ngồi bên cổng sân tập với khăn và thẻ thi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

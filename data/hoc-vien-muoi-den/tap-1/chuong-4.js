@@ -12,3 +12,18 @@ export const CHUONG = {
     "Gần sáng Tầm hỏi cô có sợ trượt không. Lệ nói sợ phải về bảo mẹ rằng túi muối hỏng đã lấy mất tiền thuyền. Tầm lặng lẽ dỡ một tờ chắn gió, đưa phần giấy sạch cho cô tập nét cuối trước kỳ thi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm phơi giấy chắn gió bên giường ký túc của Lệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
