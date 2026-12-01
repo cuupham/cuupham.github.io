@@ -933,6 +933,66 @@ export const STORY_INFO = {
         "soChuong": 130,
         "tieuDe": "Căn buồng chưa đủ chỗ",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Bốn người chọn ở lại",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Sân được vét từng viên sỏi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Cái đệm không giữ hộ bàn chân",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Người nhận ở giữa đường",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Bước đầu tiên có người đỡ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Vùng chân có cửa ra",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Dấu giày sau một tuần",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Xe cuối rời Bến Lau",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Con chim trên mái tôn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Sáu tuần và một bậc cửa",
+        "arc": "arc-05"
       }
     ]
   }
