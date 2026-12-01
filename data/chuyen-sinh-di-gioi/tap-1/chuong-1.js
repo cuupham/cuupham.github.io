@@ -120,3 +120,18 @@ export const CHUONG = {
     "Trong vòng tay mẹ, An nhìn thấy nước trong chiếc bình đất chảy ngược lên miệng bình.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai làm gốm bên chiếc nôi tre của An.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 74
+};
