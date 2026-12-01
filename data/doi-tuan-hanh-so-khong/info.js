@@ -1311,6 +1311,36 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Bản đồ cần thêm một ca",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Cái tên trong ô thay ca",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Lá cờ đến sau lệnh dừng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Một buổi chiều không nhận việc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Mưa trên cửa sổ phía bắc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Người nhận lại chiếc bảng",
+        "arc": "arc-07"
       }
     ]
   }
