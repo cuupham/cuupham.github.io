@@ -11,12 +11,13 @@ const [modules,out] = process.argv.slice(2);
 assert(modules&&out,'node browser-verify.mjs NODE_MODULES EVIDENCE_DIR');
 const {chromium}=await import(pathToFileURL(path.join(modules,'playwright/index.mjs')));
 const {default:AxeBuilder}=await import(pathToFileURL(path.join(modules,'@axe-core/playwright/dist/index.mjs')));
-const root=process.env.TOBIRIFT_QA_ROOT||fileURLToPath(new URL('../../',import.meta.url));
+const root=(process.env.TOBIRIFT_QA_ROOT||fileURLToPath(new URL('../../',import.meta.url))).replace(/[/\\]$/,'');
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf'};
 const server=createServer(async(req,res)=>{try{let name=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(name.endsWith('/'))name+='index.html';const p=path.resolve(root,'.'+name);assert(p.startsWith(root+path.sep));res.setHeader('Content-Type',mime[path.extname(p)]||'application/octet-stream');res.end(await readFile(p));}catch{res.writeHead(404);res.end('Not found');}});
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const base=`http://127.0.0.1:${server.address().port}/`;
 const expected=Number(process.env.STORY_EXPECTED_CHAPTERS||60);
+const firstNew=Number(process.env.STORY_NEW_FIRST||31);
 const ids=['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 await mkdir(out,{recursive:true});
@@ -32,7 +33,7 @@ try {
   page.on('pageerror',e=>result.pageErrors.push({theme,width,url:page.url(),error:e.message}));
   page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)result.badResponses.push({url:r.url(),status:r.status()});});
   const variants={theme,width,chapters:0,axePages:0,violations:[],screenshots:[],overflow:[]};
-  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-${Math.ceil(31/30)}&chuong=chuong-31`]])];
+  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-1&chuong=chuong-${firstNew}`]])];
   for(const [label,url] of shots){
    await page.goto(base+url,{waitUntil:'networkidle'});
    if(label==='stories')await page.waitForSelector('.story-card:nth-child(9)');
@@ -68,7 +69,7 @@ try {
     if(n>1)assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n-1}`));
     if(n<expected)assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n+1}`));
     assert(!bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${expected+1}`));
-    if(n===30||n===31||n===expected){
+    if(n===firstNew-1||n===firstNew||n===expected){
      assert.equal(await page.locator('footer nav a[aria-current="page"]').textContent(),'Truyện');
      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1)));
      const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();

@@ -7,6 +7,7 @@ import { STORIES, TRANG_THAI } from '../../data/stories.js';
 import { layCacTap, urlTruyen, urlNhanVat, urlDocChuong } from '../../src/features/novel/story-data.js';
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const expectedChapters = Number(process.env.STORY_EXPECTED_CHAPTERS || 60);
+const firstNewChapter = Number(process.env.STORY_NEW_FIRST || 31);
 const newIds = ['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const seen = new Set(), paragraphs = new Set(), rows = [], links = [];
 assert.equal(STORIES.length, 9);
@@ -29,7 +30,7 @@ for (const story of STORIES) {
       assert(c.noiDung.length > 0 && c.noiDung.every(p=>typeof p==='string' && p.trim()));
       links.push(urlDocChuong(story.id, episode.id, meta.id));
       const wc = c.noiDung.join(' ').trim().split(/\s+/u).length;
-      words += wc; count++; if(c.soChuong>=31){addedWords+=wc;addedCount++;} smallest=Math.min(smallest,wc);largest=Math.max(largest,wc);
+      words += wc; count++; if(c.soChuong>=firstNewChapter){addedWords+=wc;addedCount++;} smallest=Math.min(smallest,wc);largest=Math.max(largest,wc);
       if(newIds.includes(story.id)) {
         assert(c.noiDung.length >= 5); assert.equal(c.arc, meta.arc); assert.equal(c.arc,`arc-${String(Math.floor((c.soChuong-1)/30)+1).padStart(2,'0')}`);
         for(const p of c.noiDung){assert(!paragraphs.has(p),'duplicate paragraph');paragraphs.add(p);}
