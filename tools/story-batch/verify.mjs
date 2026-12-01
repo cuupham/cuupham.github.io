@@ -25,7 +25,7 @@ for (const story of STORIES) {
     for (const [index, meta] of episode.cacChuong.entries()) {
       const { CHUONG: c } = await import(pathToFileURL(path.join(root, 'data', story.id, episode.id, `chuong-${meta.soChuong}.js`)));
       for (const key of ['id','soChuong','tieuDe']) assert.equal(c[key], meta[key]);
-      assert.equal(c.soChuong, index + 1);
+      assert.equal(c.soChuong, count + 1);
       assert(c.noiDung.length > 0 && c.noiDung.every(p=>typeof p==='string' && p.trim()));
       links.push(urlDocChuong(story.id, episode.id, meta.id));
       const wc = c.noiDung.join(' ').trim().split(/\s+/u).length;
