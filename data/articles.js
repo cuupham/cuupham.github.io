@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "lam-viec-tap-trung",
+    "title": "Làm việc tập trung trong thời đại thông báo",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Dành một khung giờ cho việc cần tập trung, lọc thông báo và hẹn giờ xem tin nhắn. Nếu phải dừng giữa chừng, hãy ghi lại bước tiếp theo để dễ làm tiếp.",
+    "slug": "bai-viet-lam-viec-tap-trung",
+    "href": "/bai-viet/bai-viet.html?bai=lam-viec-tap-trung",
+    "body": [
+      "<p>Để làm việc tập trung, hãy dành một khung giờ cho một việc cụ thể và tạm ẩn thông báo có thể chờ. Hẹn trước lúc mở lại hộp thư để bạn biết khi nào mình sẽ xem và trả lời tin nhắn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn làm việc nhìn từ trên xuống, máy tính mở một bản thảo, điện thoại hiện biểu tượng Không làm phiền, cạnh đó là cuốn sổ có dòng ghi bước tiếp theo\"><figcaption>Một bản thảo đang mở, điện thoại ở chế độ Không làm phiền và cuốn sổ để ghi bước tiếp theo.</figcaption></figure>",
+      "<h2>Thông báo nào cần giữ?</h2>",
+      "<p>Trong thí nghiệm của Cary Stothart và cộng sự, thông báo cuộc gọi ảnh hưởng đến kết quả bài kiểm tra chú ý. Điều này xảy ra ngay cả khi người tham gia không xem điện thoại. Trước khi bắt đầu, hãy quyết định ai cần liên lạc được với bạn ngay.</p>",
+      "<p>Nếu điện thoại hỗ trợ bộ lọc của chế độ Không làm phiền, hãy giữ cuộc gọi từ người bạn cần nghe máy. Chẳng hạn, nếu đang đợi trường của con gọi, hãy giữ số liên lạc đó và tạm ẩn thông báo từ nhóm trò chuyện.</p>",
+      "<h2>Khung giờ cho một việc</h2>",
+      "<p>Cal Newport gợi ý chia ngày thành các khung giờ và giao cho mỗi khung một việc cụ thể. Bạn có thể thử cách này với một khoảng trống giữa hai cuộc hẹn. Chọn phần việc vừa với khoảng trống đó.</p>",
+      "<ol><li>Ghi kết quả muốn có, chẳng hạn viết xong phần mở đầu của báo cáo.</li><li>Đặt giờ bắt đầu và kết thúc trên lịch.</li><li>Dành một khung riêng sau đó để xem và trả lời tin nhắn.</li></ol>",
+      "<p>Nếu công việc đòi hỏi phản hồi nhanh, hãy chọn khung ngắn và thống nhất với đồng nghiệp cách báo việc gấp. Bạn có thể nhờ họ gọi khi cần quyết định ngay và hẹn xem các tin còn lại sau khung giờ đó.</p>",
+      "<h2>Ghi chỗ dừng khi bị ngắt</h2>",
+      "<p>Nếu có việc gấp chen vào, hãy ghi mình đang làm đến đâu và sẽ bắt đầu lại từ bước nào. Sophie Leroy và Theresa Glomb đã thử cách này với người tham gia dự kiến sẽ phải làm tiếp trong thời gian eo hẹp. Việc lên kế hoạch quay lại giúp họ tập trung hơn vào việc vừa chen ngang.</p>",
+      "<p>Ví dụ, nếu đang viết báo cáo, hãy ghi hai dòng ngay trong bản thảo. Dòng đầu ghi phần mở đầu đã xong. Dòng sau nhắc bạn đối chiếu số liệu tháng trước ngay khi mở lại bản thảo.</p>",
+      "<h2>Thử trong buổi làm tới</h2>",
+      "<p>Chọn một việc đang dang dở và dành cho nó khoảng trống gần nhất trên lịch. Nếu muốn thử cách dành thời gian tương tự cho việc đọc, xem <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">hướng dẫn đọc mỗi ngày 20 phút</a> trên Tobirift.</p>"
+    ]
+  },
+  {
     "id": "chup-anh-dien-thoai",
     "title": "Chụp ảnh bằng điện thoại đẹp hơn trong 5 phút",
     "date": "2026-12-02",
