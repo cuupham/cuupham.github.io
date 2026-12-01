@@ -90,6 +90,36 @@ export const STORIES = [
     capNhat: '2026-11-30',
     cacTap: ['tap-1'],
   },
+  {
+    id: 'nguoi-vay-trong-luong',
+    bia: duongDanBia('nguoi-vay-trong-luong'),
+    tieuDe: "Người Vay Trọng Lượng",
+    theLoai: "Chuyển sinh",
+    trangThai: TRANG_THAI.DANG_RA,
+    tomTat: "Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi hòn đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.",
+    capNhat: '2026-12-01',
+    cacTap: ['tap-1'],
+  },
+  {
+    id: 'hoc-vien-muoi-den',
+    bia: duongDanBia('hoc-vien-muoi-den'),
+    tieuDe: "Học Viện Muối Đen",
+    theLoai: "Phép thuật",
+    trangThai: TRANG_THAI.DANG_RA,
+    tomTat: "Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.",
+    capNhat: '2026-12-01',
+    cacTap: ['tap-1'],
+  },
+  {
+    id: 'doi-tuan-hanh-so-khong',
+    bia: duongDanBia('doi-tuan-hanh-so-khong'),
+    tieuDe: "Đội Tuần Hành Số Không",
+    theLoai: "Hành động",
+    trangThai: TRANG_THAI.DANG_RA,
+    tomTat: "Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.",
+    capNhat: '2026-12-01',
+    cacTap: ['tap-1'],
+  },
 ];
 
 // Nhãn trạng thái hiển thị (không phải data bịa thêm).
