@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, Dực ngồi bên cờ Số Không đã sờn. Ba Hành Lang chưa qua hết, giấy mời nằm trong túi không mở được cổng. Cậu đếm đủ người ngủ rồi mới nằm xuống, đặt lịch hỏi tin sáng mai ở trên lịch muốn tới sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bãi xem bản đồ trong những ngày chờ cổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

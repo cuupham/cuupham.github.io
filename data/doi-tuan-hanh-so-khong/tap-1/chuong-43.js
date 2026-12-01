@@ -12,3 +12,18 @@ export const CHUONG = {
     "Khiết nhìn bản sửa, nói trên sân sửa chiến thuật chỉ cần đội mình biết. Dực buộc thư lên túi công, đáp ngoài này người không gặp họ cũng phải biết. Hai người cùng đứng đợi đến khi người giao ký nhận chứ không quay đi ngay lúc nói xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đoàn quan sát bãi ăn từ khoảng cách xa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

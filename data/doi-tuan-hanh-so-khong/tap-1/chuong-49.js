@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cậu viết thư dì kể hôm nay nhìn ánh sáng mà không chạy trước. Nghe như chuyện chẳng có gì cho tới khi cậu nhớ đêm ở bến cũ. Cậu gấp thư, đem ra túi gửi rồi quay về kiểm chân trước buổi ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm giữ vị trí trước ánh xanh đầu đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cả đội cùng đọc lịch liên khu. Còn gần bốn tuần, đủ để đi tiếp nếu chia chặng đúng. Yên đề nghị ôn luật sân mới trước khi ngủ; Rào chọn bản có sơ đồ cờ, Dực lấy bút để ghi chỗ chưa hiểu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bãi đặt đồng hồ cát giữa bài tập nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cậu ghi giới hạn mới vào sổ trước lúc Bãi nhắc. Giải còn đủ tuần để hồi phục nếu không kéo dài vết đau hôm nay. Dực không thích chữ nếu, nhưng đã bớt dùng nó làm lý do thử thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực sửa dây dép cho em nhỏ ở điểm chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

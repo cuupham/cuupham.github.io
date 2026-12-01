@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực nằm xuống với cổ chân được kê, thấy đường không đòi họ đỡ một đòn lớn mỗi ngày. Nó cứ đưa tới một lỗi nhỏ có thể kéo nhiều người ngã. Cậu muốn tới sân giải hơn bao giờ hết, nhưng chưa muốn bỏ buổi khâu để chạy trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai đội khâu lại những tấm cờ sau mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

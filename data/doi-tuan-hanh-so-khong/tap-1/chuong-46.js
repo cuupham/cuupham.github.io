@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, Khiết hỏi cậu có còn muốn đuổi xe không. Dực chỉ sổ tuyến đang mở, lắc. Họ còn cả đoàn phải đưa qua Hành Lang thứ ba, và tiền công chính đáng không đến từ việc chạy theo mọi hòm mang dấu khiến mình giận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bát nước dành cho người chở hàng ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

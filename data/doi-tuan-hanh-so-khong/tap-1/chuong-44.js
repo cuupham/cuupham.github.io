@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Dực phụ lấy chân giả đặt đúng giá theo chỉ dẫn, không tự tháo. Ông ngủ sớm sau đường xóc. Ba người ngồi ngoài mái, nói nhỏ nhưng không giấu những chuyện đã làm; họ vui vì được kể, không phải vì từ giờ có thể thôi tự nhìn đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bãi cùng học trò dùng bữa ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
