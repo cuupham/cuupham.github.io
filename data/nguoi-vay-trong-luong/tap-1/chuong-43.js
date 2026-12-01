@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm đó Kha chép bên cạnh sơ đồ hợp đồng: không phải nợ phép. Không ai gánh được vòng nợ của cậu hộ cậu; ở chợ này người ta kiếm tiền bằng cách giả vờ hai thứ ấy là một."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba mẩu gỗ bên những trang đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

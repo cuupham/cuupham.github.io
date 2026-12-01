@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Du báo cấp trên không chấp nhận câu hỏi về nơi nhận Sậy. Họ gửi lại lệnh bắt, lần này có thời hạn sáng mai. Cơm trên bàn còn nóng, nhưng không ai cầm thìa ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Các kiện đồng được chia nhỏ và cân lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

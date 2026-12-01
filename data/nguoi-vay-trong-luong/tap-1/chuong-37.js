@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha phụ kê hàng bằng đòn gỗ, không dùng phép. Trước khi xe đi, Nhạn lấy bút ghi tên mình lên thùng dụng cụ. Đó là món duy nhất trên biên kê anh không phải hỏi người quản xem còn được mang theo không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Các kiện thư được kê lại bằng đòn gỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

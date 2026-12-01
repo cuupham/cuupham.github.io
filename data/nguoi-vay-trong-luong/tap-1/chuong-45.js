@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha viết thư xin hội thợ ở nhà xét mua từng phần theo tiến độ, kèm giấy phép mới và giá ba nơi. Cậu còn muốn tự mang cả lời giải trở về. Trước mắt, cậu gửi được những con số đủ để người ở nhà cùng chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lá thư nhà bên bữa cơm nóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
