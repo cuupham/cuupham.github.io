@@ -174,6 +174,66 @@ export const STORY_INFO = {
         "soChuong": 10,
         "tieuDe": "Buổi kiểm tra thất bại",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Bản đồ dưới nền bếp",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Hai quả cân cùng tên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Dấu giày sau kho",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Khi đường đồng đứt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Tay phải của bác Sen",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Đơn có mười bảy tên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Người gác đến muộn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Gió trước cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Sáu hơi thở",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Cái ruột rỗng",
+        "arc": "arc-01"
       }
     ]
   }
