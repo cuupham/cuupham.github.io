@@ -120,3 +120,18 @@ export const CHUONG = {
     "Lâm Hoài quỳ sụp xuống cạnh chậu. Đó là tên em trai hắn, đứa trẻ hắn vẫn tưởng đã bị dòng lũ Bến Lau cuốn đi mười năm trước, vừa được Đỗ Thanh Vân tìm thấy trên một tấm thẻ gỗ vùi trong bùn giếng.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thanh Vân chăm sóc cánh tay bị thương của Lâm Hoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 42
+};
