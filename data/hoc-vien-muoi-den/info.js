@@ -1054,7 +1054,13 @@ export const STORY_INFO = {
         "soChuong": 150,
         "tieuDe": "Phần còn lại để mang đi",
         "arc": "arc-05"
-      },
+      }
+    ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Bảy viện bỏ phiếu",
+    "cacChuong": [
       {
         "id": "chuong-151",
         "soChuong": 151,
