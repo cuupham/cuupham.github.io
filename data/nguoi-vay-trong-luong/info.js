@@ -480,7 +480,13 @@ export const STORY_INFO = {
         "soChuong": 60,
         "tieuDe": "Cửa thành ở phía dưới",
         "arc": "arc-02"
-      },
+      }
+    ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Thành phố treo ngược",
+    "cacChuong": [
       {
         "id": "chuong-61",
         "soChuong": 61,
