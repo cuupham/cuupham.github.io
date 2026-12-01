@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lần đầu tiên từ hôm tỉnh lại, cậu không mở sổ ký ức cũ. Cậu lấy tờ giấy trắng, cùng Miên đánh dấu những nơi người thường có thể đặt chân tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du đối chiếu cuộn dây trong kho mở cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

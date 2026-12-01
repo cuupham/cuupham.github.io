@@ -13,3 +13,18 @@ export const CHUONG = {
     "Cậu hỏi muốn đo độ nghiêng cần gì. Du mở hộp lấy một quả dọi, đặt vào tay cậu. Đôi giày mới của anh đã phủ bụi đến mắt cá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du xem mẫu dây và sổ thử trong xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Bác Sen gói mẫu vào hộp. Ông viết tên mình dưới số đo, nét chữ xiêu vì cổ tay. Đây sẽ là lần nộp đơn thứ tư. Kha xin được đứng tên cạnh bác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ghi chép bên mẫu dây dưới cầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
