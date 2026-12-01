@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha bước ra, vừa mừng vừa bực vì chưa ai bị kết tội. Bác Sen ngồi ở bậc thềm chờ. Ông hỏi hôm nay cậu có nói điều nào mình không biết không. Kha lắc. “Vậy ngày mai họ còn dùng được lời cháu.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chỉnh ghế trước phiên xét ở nhà cộng đồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

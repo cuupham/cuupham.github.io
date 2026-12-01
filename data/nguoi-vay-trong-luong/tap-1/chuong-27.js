@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều đó bản giấy đầu tiên treo tại bến. Miên dùng khung kính cũ che mưa. Kha đứng bên cạnh cho đến khi một người qua đường tự dừng, đọc được cách thử và hỏi mượn cân. Cậu đưa sổ hướng dẫn, không cần giải thích mình từng là ai ở đời trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cùng người dân đối chiếu quả chuẩn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

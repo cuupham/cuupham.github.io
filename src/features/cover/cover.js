@@ -23,7 +23,11 @@ export function taoBiaTruyen(truyen, { chiTiet = false } = {}) {
     image.width = truyen.biaMeta?.width || 1024;
     image.height = truyen.biaMeta?.height || 1536;
     if (truyen.biaMeta?.variants) {
-      image.srcset = [...truyen.biaMeta.variants, {path: truyen.bia, width: image.width}].map(v => `${v.path} ${v.width}w`).join(', ');
+      // Bound discovery/detail downloads independently of screen density.
+      // Full cover remains the fallback and the crawler/OG source.
+      const variants = truyen.biaMeta.variants.filter(v => v.width <= (chiTiet ? 512 : 256));
+      if (chiTiet && !variants.some(v => v.width === 512)) variants.push({path: truyen.bia, width: image.width});
+      image.srcset = variants.map(v => `${v.path} ${v.width}w`).join(', ');
       image.sizes = chiTiet ? '288px' : '(max-width: 767px) 112px, 160px';
     }
     image.addEventListener('error', () => {

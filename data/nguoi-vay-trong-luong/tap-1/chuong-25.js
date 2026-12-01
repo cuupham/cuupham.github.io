@@ -12,3 +12,18 @@ export const CHUONG = {
     "Miên đứng cạnh, mồ hôi đọng trên cổ áo. “Đo để đưa họ về,” cô nói. Cậu kéo đường đỏ cuối cùng qua cổng, chừa lối đủ rộng cho cả người quay lại. Buổi chiều, đội lắp giàn được phép xuống trụ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha buộc dép cho em nhỏ ở bến sơ tán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha cài la bàn vào áo, chạm tay lên tay vịn vừa sửa. Phía dưới vẫn là trời. Lần này cậu bước qua cầu bằng chân mình, biết đường đang đi được giữ bởi những người ở cả hai đầu dây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bác Sen trao la bàn cho Kha bên bàn gỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

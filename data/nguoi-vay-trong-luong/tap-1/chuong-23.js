@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ra sân, Kha hỏi tại sao anh làm vậy. Du nhìn hạt đỗ vẫn dồn bên chân bàn. “Nếu đưa cậu đi rồi đảo rơi, tôi có lệnh đúng cũng không còn ai để trình.” Cậu trả túi đồ cho Miên, xin thêm một cuộn dây khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đọc giấy lệnh cạnh Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

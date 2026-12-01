@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệnh hoãn còn một đêm. Cậu đeo túi cát chậm chạp trong sân, những người vừa giữ dây thay nhau mang nước tới. Không ai gánh được khoản nợ phép hộ cậu. Họ có thể giữ cho cậu không phải vừa trả nợ vừa kiếm một chỗ ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm thợ giữ dây bên chốt giàn dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

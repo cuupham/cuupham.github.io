@@ -12,3 +12,18 @@ export const CHUONG = {
     "Buổi tối, ba người ăn dưới cửa sổ. Miên ngủ gục trên chén canh. Kha kéo ghế đỡ cô khỏi ngã, một việc chẳng cần phép. Ngoài kia tiếng cầu vẫn cót két, nhưng không còn tiếng chuông sai nhịp từ bụng đảo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha theo dõi thử neo tạm từ ngoài khu điều khiển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
