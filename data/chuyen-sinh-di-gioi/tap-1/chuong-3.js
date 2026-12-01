@@ -165,3 +165,18 @@ export const CHUONG = {
     "Bản đồ Quế cất giữ cho thấy khi van nguồn đóng, áp lực sẽ dồn thẳng về nền làng Bến Tro.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quế và An bên vách giếng cổ dưới ánh đèn dầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
