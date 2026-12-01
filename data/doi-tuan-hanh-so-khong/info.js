@@ -485,7 +485,13 @@ export const STORY_INFO = {
         "soChuong": 60,
         "tieuDe": "Sân giải ở bên kia cửa",
         "arc": "arc-02"
-      },
+      }
+    ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Giải liên khu",
+    "cacChuong": [
       {
         "id": "chuong-61",
         "soChuong": 61,
