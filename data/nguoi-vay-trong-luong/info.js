@@ -234,6 +234,66 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Cái ruột rỗng",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Ghế của người làm chứng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Bản sao đến trước bình minh",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Lệnh đưa Kha đi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Trụ đá có tiếng rỗng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Đảo nhẹ đi vì người rời nhà",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Vạch thứ ba",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Quả chuẩn giữa sân",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Tiền đi theo con dấu",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Chín mươi ngày đứng yên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Tấm giấy đi xa",
+        "arc": "arc-01"
       }
     ]
   }
