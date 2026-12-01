@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, cậu giặt khăn ở vòi, nhìn lá cờ phơi giữa hai tấm áo cũ. Số không chưa giúp họ hơn ai. Nó đủ để ngày mai ba cái tên được nộp cùng một hồ sơ, và đủ để một người bị hỏi không còn phải đứng trả lời cho cả nhóm một mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cả đội dùng bữa dưới ánh đèn giữa bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

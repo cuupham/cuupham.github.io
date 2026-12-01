@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực nhìn chỗ đứng trống trước cú húc chưa xảy ra. Cậu đã tưởng ra một màn chắn đẹp, rồi nhận ra sau màn ấy có thể không còn cánh tay. Bãi nhặt cờ, giao cậu cầm cho tới trạm. Hôm nay cậu làm việc cần thiết nhất bằng cách giữ cho người sau không bước vào một trận không thể thắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thú giáp trưởng thành đứng chắn đường cạnh con non.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

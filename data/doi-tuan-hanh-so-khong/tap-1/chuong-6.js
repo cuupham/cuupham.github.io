@@ -12,3 +12,18 @@ export const CHUONG = {
     "Yên cầm chìa, Rào cất dây giật. Khi sân đóng, Dực vẫn nghe túi cát đung đưa trong đầu. Nhưng về tới quầy bánh, cậu giúp dì nhào bột bằng tay lành, để cánh tay còn lại được nghỉ đúng một buổi như đã ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực chuẩn bị bài tập bên giàn túi cát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
