@@ -1,11 +1,5 @@
-// Thông tin thật duy nhất về truyện "Tại sao thật tệ khi đổi chồng".
-//
-// Nguồn: dự án drama thật của chủ site. Chỉ có:
-// - Tên truyện, danh sách nhân vật (Hân, Tuấn, Mi, Hùng, Người kể).
-// - Cảnh mở đầu Tập 1: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại
-//   ảnh cưới của chồng cũ với bạn thân.
-// Mọi thứ khác (nội dung chương, vai trò của Hùng, tóm tắt dài...) đang trống
-// và chờ chủ site điền. Xem data/README.md.
+// Provenance/policy: data/README.md.
+// Owner opening/cast + authorized Tap 1 continuation; Hung = Han former colleague.
 
 export const STORY_INFO = {
   id: 'doi-chong',
