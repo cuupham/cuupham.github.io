@@ -1,0 +1,187 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "doi-tuan-hanh-so-khong",
+  "tieuDe": "Đội Tuần Hành Số Không",
+  "nhanVat": [
+    {
+      "id": "duc",
+      "ten": "Dực",
+      "vaiTro": "Tiền phong bị loại, năng lực giữ xung va chạm"
+    },
+    {
+      "id": "rao",
+      "ten": "Rào",
+      "vaiTro": "Trinh sát khiếm thính, đọc rung động qua giày"
+    },
+    {
+      "id": "yen",
+      "ten": "Yên",
+      "vaiTro": "Võ sinh phòng thủ, sợ gây thương tích"
+    },
+    {
+      "id": "doi-truong-bai",
+      "ten": "Đội trưởng Bãi",
+      "vaiTro": "Huấn luyện đội dự bị, chân giả"
+    },
+    {
+      "id": "khiet",
+      "ten": "Khiết",
+      "vaiTro": "Đội trưởng đội Hổ Phách, đối thủ có nguyên tắc"
+    },
+    {
+      "id": "tram",
+      "ten": "Trạm",
+      "vaiTro": "Điều phối giải, sửa lịch để tư lợi"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Trước giải sơ hạng",
+      "suKien": "Dực bị loại vì không kiểm soát được lực trả"
+    },
+    {
+      "moc": "Đầu mùa tuần hành",
+      "suKien": "Đội Số Không thành lập dưới sự hướng dẫn của Bãi"
+    }
+  ],
+  "quanHe": [
+    "Dực — Rào — Yên: đồng đội",
+    "Bãi — Đội Số Không: huấn luyện viên và đội dự bị",
+    "Dực — Khiết: đối thủ trong giải xếp hạng"
+  ],
+  "mucTieuChuong": 240,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Cờ trắng ở vòng loại",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "Lập đội dự bị; cứu trạm đèo; thi sơ hạng; bắt đường dây đánh tráo cứu hiệu; được vào liên khu.",
+      "tienTrien": "Mở Mạch → Giữ Xung, sức chứa 3 va chạm; không đánh với người ngoài sàn."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Hành lang thú giáp",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "suKien": "Hộ tống đầu tiên; thú học tín hiệu; đội Hổ Phách buộc hợp tác.",
+      "tienTrien": "Giữ Xung êm, trả lực có hướng."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Giải liên khu",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "suKien": "Đấu đội; Yên làm đội trưởng tạm; thua bán kết vì chọn cứu khán giả.",
+      "tienTrien": "Dệt Nhịp, ba thành viên chia cửa sổ hành động."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Đội mười ba mất tích",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "suKien": "Tìm đoàn cứu hộ; các khu dùng dân làm điểm số; Bãi bị xét tội cũ.",
+      "tienTrien": "Dệt Nhịp bền; chấn thương gối Dực."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Biên giới không cờ",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "suKien": "Hộ tống dân đối phương; xung đột mệnh lệnh; Rào tìm lại anh.",
+      "tienTrien": "Dựng Thế, phạm vi bằng chân đứng, không bay."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Trận đấu của các đội trưởng",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "suKien": "Giải tuyển chỉ huy; Khiết thay đổi thước đo thắng; phơi bày công ty cứu hiệu.",
+      "tienTrien": "Dựng Thế liên đội; Yên mất một phần cảm giác tay."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Mùa bầy lớn",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "suKien": "Thú giáp di cư; bỏ giải để mở đường; đội phân tán tự chỉ huy.",
+      "tienTrien": "Hợp Lộ: phối hợp, cần tầm nhìn/tín hiệu."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Những con đường được giữ",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "suKien": "Cứu thành phố; thay hệ xếp hạng; kết các đối thủ thành mạng tuần hành; mỗi người chọn một đường.",
+      "tienTrien": "Hợp Lộ nhiều đội; không tăng vô hạn, nghỉ và thay ca là thiết yếu."
+    }
+  ],
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Cờ trắng ở vòng loại",
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Một bước ra ngoài vòng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Người không quay đầu khi có còi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Đôi tay giữ quá chặt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Chân giả dưới bàn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Dấu dừng phải được nhìn thấy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Cú thứ tư không tồn tại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Tuyến đường không có điểm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Lưng giáp quay lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Người nằm dưới mái",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Dấu mực số không",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
