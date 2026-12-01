@@ -1371,6 +1371,36 @@ export const STORY_INFO = {
         "soChuong": 200,
         "tieuDe": "Đường còn sáng ở đầu kia",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-201",
+        "soChuong": 201,
+        "tieuDe": "Vệt nắng phải đi hết tấm bảng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-202",
+        "soChuong": 202,
+        "tieuDe": "Mười hai người dưới mái kho",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-203",
+        "soChuong": 203,
+        "tieuDe": "Bình nước không ở hai nơi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-204",
+        "soChuong": 204,
+        "tieuDe": "Bảy dấu đi qua một khoảng bụi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-205",
+        "soChuong": 205,
+        "tieuDe": "Năm chiếc bát ở lại qua đêm",
+        "arc": "arc-07"
       }
     ]
   }
