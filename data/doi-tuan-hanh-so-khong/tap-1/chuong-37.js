@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Dực ghi hai cú, một lần dừng, không thử tối đa. Dòng ấy khó đem khoe hơn ba cú hoàn chỉnh. Cậu vẫn để ở đầu thư gửi Bãi, cạnh bản sơ đồ mà bác có thể sửa từ xa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực sửa thế chân trong sân trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

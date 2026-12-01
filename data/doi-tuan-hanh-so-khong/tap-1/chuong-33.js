@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cuối chặng, Tích tự thêm sơ đồ cầu vào sổ tuyến. Dực nhìn trang ghi không truyền rung, thấy một khoảng trống đã được vẽ đúng. Đi xa hơn nhà không cho họ thêm giác quan, chỉ cho thêm nhiều chỗ phải hỏi lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào kiểm khe giữa những tấm cầu đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

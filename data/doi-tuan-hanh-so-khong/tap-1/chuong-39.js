@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cả đoàn tới nơi bằng đường vòng sau bàn giao giữa chặng. Xe nồi còn ở trạm trước, tài sản chưa về đủ. Người chủ giữ phiếu, Dực giữ bản ghi giờ; một chuyến đi được bảo toàn không nhất thiết là mọi bánh xe tới cùng lúc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai đội chia lại những giỏ nồi đất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

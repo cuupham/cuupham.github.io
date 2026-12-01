@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Rào đề xuất tín hiệu hình cho lúc nghi có âm thu hút thú, để mình được biết vì sao đoàn dừng. Tích học thêm dấu ấy dưới đèn. Cô sửa góc tay ông hai lần rồi mới gật cho cả đội nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đoàn dừng để đổi cách báo xe sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

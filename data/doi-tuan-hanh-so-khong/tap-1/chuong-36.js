@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cảnh báo có hình được treo ở trạm và gửi theo xe thư. Rào đọc thử, bỏ câu khẳng định thú nghe được mọi tín hiệu. Cô chỉ hình chuông bị gạch rồi hình cỏ còn nguyên, để không ai hiểu đổi cờ là đã hết nguy hiểm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm chuẩn bị dấu nhìn trong trại kín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
