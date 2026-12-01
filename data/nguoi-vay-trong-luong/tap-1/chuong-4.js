@@ -13,3 +13,18 @@ export const CHUONG = {
     "Miên đưa cậu khăn. “Mai học cách ngừng trước khi bị gõ bàn.” Kha định cười, rồi thấy bàn tay bác Sen run khi nhấc ấm. Chiếc nẹp đồng che đúng vùng cổ tay cậu vừa nóng. Lần đầu cậu hiểu bác không dạy bằng sách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chuẩn bị bài thử tải với dây đồng và hai viên đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

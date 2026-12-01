@@ -9,15 +9,29 @@ export function taoBiaTruyen(truyen, { chiTiet = false } = {}) {
   if (chiTiet) {
     cover.classList.add('story-cover--lon');
   }
-  cover.setAttribute('aria-hidden', 'true');
-  cover.textContent = truyen.tieuDe.charAt(0);
+  const fallback = document.createElement('span');
+  fallback.setAttribute('aria-hidden', 'true');
+  fallback.textContent = truyen.tieuDe.charAt(0);
+  cover.append(fallback);
 
   if (truyen.bia) {
     const image = document.createElement('img');
     image.className = 'story-cover-img';
     image.alt = 'Bìa truyện ' + truyen.tieuDe;
     image.loading = chiTiet ? 'eager' : 'lazy';
-    image.addEventListener('error', () => image.remove());
+    image.decoding = 'async';
+    image.width = truyen.biaMeta?.width || 1024;
+    image.height = truyen.biaMeta?.height || 1536;
+    if (truyen.biaMeta?.variants) {
+      image.srcset = [...truyen.biaMeta.variants, {path: truyen.bia, width: image.width}].map(v => `${v.path} ${v.width}w`).join(', ');
+      image.sizes = chiTiet ? '288px' : '(max-width: 767px) 112px, 160px';
+    }
+    image.addEventListener('error', () => {
+      image.hidden = true;
+      fallback.removeAttribute('aria-hidden');
+      fallback.setAttribute('role', 'img');
+      fallback.setAttribute('aria-label', image.alt);
+    });
     image.src = truyen.bia;
     cover.append(image);
   }

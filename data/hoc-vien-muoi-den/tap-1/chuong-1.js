@@ -12,3 +12,18 @@ export const CHUONG = {
     "Người phụ nữ ghi tên Lệ lên thẻ. “Tôi là Đo. Ngày mai mang nguyên mẫu này tới cửa phía đông.” Lệ ôm túi, đi qua cổng giữa mùi mưa và giấy mới. Lần đầu có người ở thành phố muốn nhìn thứ quê cô bị trả lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đọc thư dự tuyển bên bến Cửa Mặn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

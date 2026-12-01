@@ -1,3 +1,4 @@
+import { taoMinhHoa } from '../features/novel/artwork.js';
 import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
@@ -9,7 +10,7 @@ initThemeToggle();
 initReveal();
 
 const params = new URLSearchParams(location.search);
-const storyId = params.get('id') || '';
+const storyId = params.get('id') || document.body.dataset.storyId || '';
 
 const titleEl = document.querySelector('#story-title');
 const statusEl = document.querySelector('#story-status');
@@ -27,6 +28,10 @@ if (!story) {
   notFoundEl.hidden = false;
   document.title = 'Không tìm thấy truyện — Tobirift';
 } else {
+  if (story.anhDauTrang) {
+    const header = taoMinhHoa(story.anhDauTrang, { visible: true, lcp: true, sizes: '(max-width: 1100px) 100vw, 1040px' });
+    document.querySelector('#story-content').prepend(header);
+  }
   document.querySelector('#story-hero').prepend(taoBiaTruyen(story, { chiTiet: true }));
   document.querySelector('#story-genre').textContent = story.theLoai;
 

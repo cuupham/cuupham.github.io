@@ -12,3 +12,18 @@ export const CHUONG = {
     "Trước khi về, cô viết điều kiện: đội phải tập tín hiệu trước, không lôi kéo vai cô giữa trận nếu chưa báo. Dực gật rồi làm dấu đồng ý vừa học. Rào sửa góc ngón tay, sau đó lấy dải cờ trắng trong túi cậu, thắt một nút để giữ chỗ thành viên đầu tiên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào dạy Dực tín hiệu tay trong sân tập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

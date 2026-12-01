@@ -1,3 +1,4 @@
+import { STORIES } from '../../../data/stories.js';
 // Dữ liệu + liên kết dùng chung cho các trang truyện (stories, story,
 // characters, read). Cấu trúc lưu trữ (`data/<id>/info.js`, export
 // STORY_INFO) và công thức URL chỉ được quyết định ở đây, không nối
@@ -24,7 +25,7 @@ export function timTap(thongTinTruyen, tapId) {
 }
 
 export function urlTruyen(storyId) {
-  return `story.html?id=${encodeURIComponent(storyId)}`;
+  return STORIES.find(story => story.id === storyId)?.trangChiTiet || `story.html?id=${encodeURIComponent(storyId)}`;
 }
 
 export function urlNhanVat(storyId) {

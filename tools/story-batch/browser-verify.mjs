@@ -5,6 +5,7 @@ import {mkdir,writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {STORIES} from '../../data/stories.js';
+import {urlTruyen} from '../../src/features/novel/story-data.js';
 const [modules,out] = process.argv.slice(2);
 assert(modules&&out,'node browser-verify.mjs NODE_MODULES EVIDENCE_DIR');
 const {chromium}=await import(pathToFileURL(path.join(modules,'playwright/index.mjs')));
@@ -68,7 +69,7 @@ try {
   await page.locator('#toc-open').click();await page.waitForSelector('#toc-sheet:not([hidden])');
   assert.equal(await page.locator('#toc-list a').count(),30);
   await page.locator('#toc-close').click();
-  const toc=await page.locator('#ve-muc-luc').getAttribute('href');assert(toc.includes('story.html?id='));
+  const toc=await page.locator('#ve-muc-luc').getAttribute('href');assert.equal(toc,urlTruyen(ids.at(-1)));
   result.variants.push(variants);console.log(`variant ${width}/${theme}: ${variants.chapters} chapters, ${variants.violations.length} axe issues, ${variants.overflow.length} overflow`);
   await context.close();
  })));

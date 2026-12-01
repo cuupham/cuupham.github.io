@@ -12,3 +12,18 @@ export const CHUONG = {
     "Trên đường về, Bãi không chấm điểm. Ông hỏi Rào có đói, hỏi Yên vai chịu được không, rồi hỏi Dực còn cần tên mình trên bảng đến mức nào. Cậu không đáp ngay. Buổi tối thấy người trạm cho một con la bị thương uống thuốc vừa giao, cậu mới hiểu tuyến không có điểm vẫn có người chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào dẫn đường, Yên mang thùng thuốc và Dực theo sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

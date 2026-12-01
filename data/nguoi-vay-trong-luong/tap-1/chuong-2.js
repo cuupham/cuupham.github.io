@@ -13,3 +13,18 @@ export const CHUONG = {
     "Kha nhìn cổ tay bọc đồng. Cậu nhớ đèn báo an toàn đã sáng đến tận lúc Bách chết. Lần này, trước khi tin một cái đèn hay một con dấu, cậu muốn tự đo thứ đang đỡ chân mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha tỉnh giấc trong căn phòng có đèn dầu xanh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

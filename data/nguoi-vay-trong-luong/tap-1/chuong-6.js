@@ -13,3 +13,18 @@ export const CHUONG = {
     "Họ ghi vị trí khoen vào sổ. Miên nhận giữ mẫu dây thứ hai. Trước lúc đi, cô lấy than vẽ một dấu nhỏ dưới phấn trắng. “Mưa xóa phấn. Nếu có người bảo chưa từng thấy vết nứt, còn cái này.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kiểm tra khoen neo, Kha giữ thang bên dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

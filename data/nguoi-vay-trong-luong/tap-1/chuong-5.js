@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha đeo túi cát đi vòng cuối, lần này giữ đúng nhịp thở. Khi vạch tắt hẳn, cậu chép ngày giờ xuống dưới ba cột. Không có phép nào xóa được nợ trong người. Có lẽ cũng không nên bắt đầu bằng việc xóa những con số mình chưa hiểu trên sổ kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nghỉ bên bát kê trong nhà bác Sen.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

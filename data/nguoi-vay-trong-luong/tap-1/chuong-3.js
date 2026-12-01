@@ -13,3 +13,18 @@ export const CHUONG = {
     "Kha muốn mang ngay tới Nha Cân. Bác Sen giữ lại một đoạn, dặn chia mẫu làm hai. “Một mẫu có thể bị mất. Hai người cùng nhìn thấy sẽ khó bị bảo là nhớ nhầm.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha tập cảm nhận tải bên chiếc cân đồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

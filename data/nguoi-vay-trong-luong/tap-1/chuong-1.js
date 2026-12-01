@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trong túi áo Kha, chiếc quả cân nhỏ nóng lên. Vạch khắc trên mặt đồng lệch khỏi đường ngang. Bác Sen nhìn nó, bàn tay trên vai cậu siết lại. “Về nhà. Trước khi người ở kho neo nhìn thấy.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Miên trên nhịp cầu treo giữa mây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
