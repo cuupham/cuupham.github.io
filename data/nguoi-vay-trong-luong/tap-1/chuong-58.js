@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha rời phòng xét với ít giấy hơn lúc vào. Những phần chưa xử vẫn dày, nhưng chỗ đặt chân tiếp theo đã rõ: hội thợ thành treo giữ bản đối chiếu lớn nhất, còn đường chuyển tiền đi qua nơi ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du gấp lại tờ giấy ở cuối phòng xét.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha trả nốt tiền phòng của mình, xác nhận không còn nợ phép và cất vòng đúng chỗ. Cậu mang theo bốn thước đồng đã đánh dấu, không một thước nào dài thêm nhờ buổi chia tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chào anh trước chuyến xe mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

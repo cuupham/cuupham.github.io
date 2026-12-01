@@ -12,3 +12,18 @@ export const CHUONG = {
     "Yên ngồi thở cạnh Dực, cười vì suốt chuyện không phải vật ai xuống. Rào sửa lại hình lối thoát trên bảng. Bầy có thể học tiếng người, còn họ phải học cách đừng đóng hết đường rồi trách nó quay lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm mở lại lối ra cạnh hàng rào kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

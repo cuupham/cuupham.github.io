@@ -12,3 +12,18 @@ export const CHUONG = {
     "Khiết đưa nước, hỏi chân đau không trước khi nói tốt. Rào ghi cờ bị che và điểm dự phòng đã hoạt động. Ngoài rãnh, bụi chậm lắng; trong đoàn, từng người được đếm lại bằng tên trước khi có ai mở miệng bàn chuyện tới giải."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào chuyển dấu khi bóng giáp che cờ đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

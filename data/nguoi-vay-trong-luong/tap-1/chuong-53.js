@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, Kha đeo cát ngoài lò bánh, chia thời gian nghỉ với người coi nhà. Du ngồi đọc nhịp. Ký ức cũ đã làm cậu sợ tới mức muốn chạy vào; người đang sống cùng cậu đã giữ chân cậu ở đúng phần việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kiểm chân giá trong kho bột.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
