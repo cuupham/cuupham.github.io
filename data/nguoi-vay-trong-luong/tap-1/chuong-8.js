@@ -13,3 +13,18 @@ export const CHUONG = {
     "“Anh tao đã thắt nút ấy,” cô bảo. “Trước khi họ bảo anh cân sai rồi đuổi đi.” Cậu đặt phiếu lên bàn, thôi nghĩ đây chỉ là cách chứng minh mình đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Miên chờ đổi khoen ở kho neo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
