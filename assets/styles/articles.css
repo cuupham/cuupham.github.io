@@ -44,3 +44,42 @@
 .article-body { max-width: var(--measure); margin-top: var(--space-3); line-height: 1.7; }
 .article-body p { margin: 0 0 var(--space-2); }
 .article-body p:last-child { margin-bottom: 0; }
+
+/* Article standard (ARTICLE-STANDARD.md): H2 sections, H3 subsections,
+   lists for 3+ items, one callout max, image slots, auto table of contents. */
+.article-body h2 { margin: var(--space-3) 0 var(--space-1); font-size: 1.5rem; line-height: 1.35; scroll-margin-top: var(--space-3); }
+.article-body h3 { margin: var(--space-2) 0 var(--space-1); font-size: 1.1875rem; line-height: 1.4; scroll-margin-top: var(--space-3); }
+.article-body ul, .article-body ol { margin: 0 0 var(--space-2); padding-left: 1.5rem; line-height: 1.7; }
+.article-body li { margin-bottom: .5rem; }
+.article-body li:last-child { margin-bottom: 0; }
+.article-body .callout {
+  margin: 0 0 var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-left: .25rem solid var(--accent);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  background: var(--accent-soft);
+  line-height: 1.6;
+}
+.article-body .image-slot {
+  margin: 0 0 var(--space-2);
+  padding: var(--space-3);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.55;
+}
+.article-body .image-slot figcaption { font-size: .9375rem; }
+.article-toc {
+  max-width: var(--measure);
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.article-toc-title { margin: 0 0 var(--space-1); font-weight: 750; }
+.article-toc ul { margin: 0; padding-left: 1.25rem; line-height: 1.7; }
+.article-toc li { margin-bottom: .25rem; }
+.article-toc li:last-child { margin-bottom: 0; }
