@@ -1,24 +1,21 @@
 {
   "format": "agent-only",
-  "state": "PARTIAL",
+  "state": "COMPLETE_TEXT",
   "base": "5fad7b97ddf9e12871249cca12046d8d4e20c8c4",
   "branch": "stories/2026-12-01-batch-6",
   "requiredNewChapters": 90,
-  "completedNewChapters": 30,
-  "remainingNewChapters": 60,
+  "completedNewChapters": 90,
+  "remainingNewChapters": 0,
   "counts": {
     "nguoi-vay-trong-luong": 150,
-    "hoc-vien-muoi-den": 120,
-    "doi-tuan-hanh-so-khong": 120
+    "hoc-vien-muoi-den": 150,
+    "doi-tuan-hanh-so-khong": 150
   },
   "completedRange": {
     "nguoi-vay-trong-luong": [
       121,
       150
-    ]
-  },
-  "completedWords": 22166,
-  "remaining": {
+    ],
     "hoc-vien-muoi-den": [
       121,
       150
@@ -28,12 +25,15 @@
       150
     ]
   },
+  "completedWords": 68710,
+  "remaining": {},
   "readBefore121": {
-    "nguoi-vay-trong-luong": "all1-120+BIBLE+arcs/read before121",
-    "hoc-vien-muoi-den": "NOT STARTED; BIBLE+arcs read for outline only; full1-120 still required",
-    "doi-tuan-hanh-so-khong": "NOT STARTED; BIBLE+arcs read for outline only; full1-120 still required"
+    "nguoi-vay-trong-luong": "full1-120+BIBLE+seriesarcs/before121/evidence=readthrough-verification.json",
+    "hoc-vien-muoi-den": "full1-120+BIBLE+seriesarcs/before121/evidence=readthrough-verification.json",
+    "doi-tuan-hanh-so-khong": "full1-120+BIBLE+seriesarcs/before121/evidence=readthrough-verification.json"
   },
-  "nextWork": "Read salt1-120 in bounded untruncated chunks; BIBLE next-ch121 controls; author121-150/700-800 words with 10-chapter commits; then squad same; replace partial QA countmap with strict150each and rerun full required checks.",
-  "outline": "all3target300/10arcs; original01-08 unchanged;09-10 appended;06-10 unspent",
-  "gitPolicy": "local only; no push/no merge; main untouched; merge after batch5; retain both registry image/text changes if conflicts"
+  "outline": "all3target300/10arcs; original01-08unchanged;09-10appended;06-10unspent",
+  "gitPolicy": "localonly/no push/no merge/no maincommits; merge AFTER batch5; retain both image+text changes if conflicts",
+  "mainRefObserved": "e9c6950c2e1a54661c3319123ef88e44601aa72c",
+  "mainObservation": "external fix/lisa-gingham-top merge observed in main reflog; task branch unaffected; no batch6 commits reachable from main"
 }
