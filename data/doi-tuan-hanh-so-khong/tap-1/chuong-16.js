@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, một xe chở hòm cứu hiệu rời kho giải, đi về bến phụ thay vì các trạm đăng ký. Yên nhận ra số lô vừa giữ. Cậu không đuổi theo; cậu gọi cả đội tới nhìn, rồi ghi giờ. Bài học về vị trí sau lưng bắt đầu có ích ngoài sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào so màu cờ cứu hộ với nền núi chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

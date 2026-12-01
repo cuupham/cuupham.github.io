@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Rào lấy lại dải phản quang khỏi ghế. Cô chưa viết tha lỗi hay hòa giải. Cô làm dấu mai cùng tập, đủ để Dực đặt bút xuống sau khi chép nguyên câu: đã thấy dấu nhưng không làm. Lần sau, lỗi ấy không còn được đổ cho chưa hiểu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bãi cùng Dực dựng lại đường đi trên sơ đồ sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

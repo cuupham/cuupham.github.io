@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đến sáng, họ giao đủ số người, bàn giao dụng cụ rồi mới chạy về. Tại cổng sân, tấm bảng kiểm thể lực đã khép. Dực đứng thở, áo còn mùi bùn, nhìn dòng tên đội bị gạch vì đến muộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cả đội thống nhất đi hỗ trợ cứu nạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
