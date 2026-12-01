@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ra sân, Miên không ôm hay reo. Cô đo lại cuộn dây, cắt thẻ đánh dấu giới hạn rồi đưa đầu còn lại cho Kha. Họ cùng cuộn về, đủ chậm để đồng không gập ở chỗ đã nối cả buổi sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Miên cuộn lại đoạn dây đồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

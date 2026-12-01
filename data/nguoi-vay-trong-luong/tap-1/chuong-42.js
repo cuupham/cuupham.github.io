@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha mang phiếu về, lần đầu thấy ba thước là một căn phòng có người đứng trong, không phải con số trên dây. Du vẫn chưa ra khỏi phòng xét. Cậu gửi bản tiến độ cho anh qua quầy, không kèm lời xin anh mau được tha."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha dừng trước cấu hình bị khuất tầm nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

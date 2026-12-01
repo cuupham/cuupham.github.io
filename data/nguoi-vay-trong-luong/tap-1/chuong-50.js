@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha nhặt chiếc chén Du bỏ quên từ bữa sáng, đổ nước đã lạnh. Chuyến thư đã hoàn thành, giấy phép đã thi xong; con đường vừa mở lại giữ một người bạn ở phía sau. Cậu mang chén về, nấu thêm phần cơm cho người chưa biết đêm nay sẽ ngủ ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nấu thêm phần cơm ở bếp trọ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

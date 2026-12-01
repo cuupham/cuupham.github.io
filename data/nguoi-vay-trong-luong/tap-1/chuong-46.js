@@ -12,3 +12,18 @@ export const CHUONG = {
     "Bà chưa trả lời ngay. Kha không đứng chờ một cái gật cho yên lòng. Cậu mua thêm bát cháo, đặt ở chỗ bà vừa hỏi giá, rồi cùng hai anh em ra cổng mang theo tờ mẫu trắng nhẹ như không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sân chợ và những bàn ghi công.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

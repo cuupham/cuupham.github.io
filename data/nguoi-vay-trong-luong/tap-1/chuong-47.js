@@ -12,3 +12,18 @@ export const CHUONG = {
     "Du gấp lệnh, để ngoài chồng giấy của mình. Anh hỏi Nhạn biết chị ở đâu, có ai tới giữ chưa. Kha chưa từng thấy anh ngồi trước một lệnh hợp lệ mà không đưa tay ngay về phía túi niêm phong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du dùng bữa sau những ngày ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

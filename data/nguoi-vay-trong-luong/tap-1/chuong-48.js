@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ra cầu, Du bảo Kha đừng gọi đây là đã cứu được ai. Anh mới kéo dài thời gian cho một câu hỏi. Miên đặt cơm trước cửa Sậy rồi quay xuống tìm nơi có thể giữ con chị qua đêm; thời gian kéo dài cũng cần người sống qua nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm chờ trước căn phòng dưới cầu gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

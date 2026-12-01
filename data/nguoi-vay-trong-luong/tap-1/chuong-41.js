@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cô đọc phần yêu cầu rồi lấy hai miếng gỗ từ túi. Cả hai ngồi sửa hõm kê tới tối. Phía bên kia sân, những người đã đậu cũng đang chờ trả nợ; không ai ra khỏi kỳ kiểm bằng đôi tay hoàn toàn nhẹ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kiểm tra mối nối trước bài thi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
