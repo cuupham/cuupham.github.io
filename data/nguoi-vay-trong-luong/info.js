@@ -480,6 +480,66 @@ export const STORY_INFO = {
         "soChuong": 60,
         "tieuDe": "Cửa thành ở phía dưới",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Cái bàn nhìn xuống mây",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Đai cát ngoài giờ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Hạng thi không dùng phép",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Ba chỗ phải đứng yên",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Người kiểm mang đôi giày cũ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Cát của người khác",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Quả chuẩn mất tên",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Lá đơn không mượn tên anh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Một cân qua ba điểm",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Cửa xưởng mở ra phía nào",
+        "arc": "arc-03"
       }
     ]
   }
