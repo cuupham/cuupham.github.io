@@ -14,7 +14,6 @@
 html, body { background: var(--reader-bg) !important; }
 .reader { background: var(--reader-bg); }
 .reader-content[aria-busy="true"] > :not(.reader-back) { visibility: hidden; }
-.reader-content[aria-busy="true"] { min-height: 60vh; }
 
 .reader-bar {
   position: sticky;
@@ -96,6 +95,9 @@ html, body { background: var(--reader-bg) !important; }
 /* Nội dung chương */
 .reader-main { flex: 1; background: var(--reader-bg, var(--surface)); color: var(--reader-ink, var(--ink)); }
 .reader-content {
+  /* Keep the footer below the first viewport before and after async loading. */
+  min-height: 100vh;
+  min-height: 100svh;
   width: min(100% - 2 * var(--gutter), 680px);
   max-width: var(--measure);
   margin-inline: auto;
