@@ -726,6 +726,66 @@ export const STORY_INFO = {
         "soChuong": 100,
         "tieuDe": "Tiếng gõ dưới bậc gãy",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Người mang chìa khóa sắt",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Chiếc cân không thu tiền",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Dây riêng của từng người",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Hai lượt giữa tiếng chuông",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Trạm không có người ngủ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Bến cao nhận gì",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Mười tám ngày từ lúc chờ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Mái che bật khóa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Một hơi không đủ câu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Đo ở ngoài cửa",
+        "arc": "arc-04"
       }
     ]
   }
