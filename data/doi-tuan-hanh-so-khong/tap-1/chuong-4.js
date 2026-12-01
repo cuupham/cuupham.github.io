@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ông ký vào ô bảo trợ, để ô tên đội trống. Cả ba nhìn lá cờ trắng. Dực viết Số Không. Bãi cười, bảo số không cũng có hình tròn: giữ người bên trong trước khi nghĩ vượt người bên ngoài. Buổi tập đầu ấn định lúc sân còn chưa có khán giả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bãi kiểm tra chốt chân trong buổi tập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

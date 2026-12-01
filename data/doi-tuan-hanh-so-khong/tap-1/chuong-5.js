@@ -12,3 +12,18 @@ export const CHUONG = {
     "Trước khi về, Rào dạy thêm dấu hỏi: có đau không. Dực tưởng mình làm đúng, cô lắc đầu vì cậu dùng động tác gần giống hỏi đã ăn chưa. Cả ba bật cười, Rào nhìn mặt họ rồi cười theo. Họ học lại cho tới khi không thể nhầm hai điều cần hỏi ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào cùng đồng đội tập dấu tay dưới ba dải cờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

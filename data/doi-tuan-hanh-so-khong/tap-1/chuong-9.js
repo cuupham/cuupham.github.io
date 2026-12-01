@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lúc ra về, người ấy kéo tay áo cậu, lắp bắp cảm ơn. Không phải vì hết lo khoản tiền, chỉ vì đã kịp nghĩ đến chuyện suýt chết. Dực nắm nhẹ tay lành của ông, lần này không biết và không cần biết mình được mấy điểm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội kê nêm dưới phần mái trạm đèo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

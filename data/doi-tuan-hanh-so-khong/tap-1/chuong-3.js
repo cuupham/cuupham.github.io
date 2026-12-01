@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực đồng ý, dù biết đội vẫn chưa đủ chữ ký lâu dài. Khi họ rời bãi, Yên lặng lẽ đi phía ngoài đoạn đường trơn, đưa gậy ngang cho người gánh hàng vịn. Cậu đã giữ lối cho người khác từ lâu, chỉ chưa có ai gọi việc ấy là một vị trí trong đội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực và Rào gặp Yên ở trạm bốc hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
