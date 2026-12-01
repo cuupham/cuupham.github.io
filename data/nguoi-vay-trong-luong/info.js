@@ -1054,7 +1054,13 @@ export const STORY_INFO = {
         "soChuong": 150,
         "tieuDe": "Cuốn sổ không đổi chủ",
         "arc": "arc-05"
-      },
+      }
+    ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Những người đến trước",
+    "cacChuong": [
       {
         "id": "chuong-151",
         "soChuong": 151,

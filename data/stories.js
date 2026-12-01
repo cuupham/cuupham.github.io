@@ -122,7 +122,7 @@ export const STORIES = [
     trangThai: TRANG_THAI.DANG_RA,
     tomTat: "Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi hòn đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.",
     capNhat: '2026-12-01',
-    cacTap: ['tap-1', 'tap-2', 'tap-3', 'tap-4', 'tap-5'],
+    cacTap: ['tap-1', 'tap-2', 'tap-3', 'tap-4', 'tap-5', 'tap-6'],
   },
   {
     id: 'hoc-vien-muoi-den',
