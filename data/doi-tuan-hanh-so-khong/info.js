@@ -1059,6 +1059,66 @@ export const STORY_INFO = {
         "soChuong": 150,
         "tieuDe": "Lá cờ gấp cùng địa chỉ",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Buổi hẹn sau phòng phục hồi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Người được đứng ở bàn lệnh",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Một người và ba lần phát cờ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Đường thẳng của đội trưởng khác",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Chiếc hộp cần thêm một khoản phí",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Hai vùng chân, một khoảng trống",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Dấu nhận ở phía ngược nắng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Bài chưa đủ để đóng dấu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Điểm bị bỏ trên bảng thử",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Mở lượt từ đầu lần nữa",
+        "arc": "arc-06"
       }
     ]
   }
