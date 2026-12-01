@@ -1,0 +1,28 @@
+{
+  "format": "agent-only",
+  "scope": "PARTIAL30of90",
+  "status": "OK",
+  "method": "actualPNGinspectionviaimageview",
+  "evidenceRoot": "/home/hatch/workspace/tobirift-batch-7-text/partial-browser-ready",
+  "inspected": [
+    "nguoi-vay-trong-luong-read-390-light.png",
+    "nguoi-vay-trong-luong-read-390-dark.png",
+    "nguoi-vay-trong-luong-read-1440-light.png",
+    "nguoi-vay-trong-luong-read-1440-dark.png",
+    "nguoi-vay-trong-luong-story-390-light.png",
+    "nguoi-vay-trong-luong-story-1440-dark.png",
+    "nguoi-vay-trong-luong-ch180-390-dark.png",
+    "nguoi-vay-trong-luong-ch180-1440-light.png"
+  ],
+  "findings": [
+    "readableVietnamese/titlewrapping",
+    "nohorizontaloverflow",
+    "textfallback/noemptyartframes",
+    "existingcoversload",
+    "prev150-next152on151;prev179-onlyon180",
+    "compactparagraphspacing/mobilebottomnav/desktopreadmeasure"
+  ],
+  "automatedContrast": "contrast-verification.json",
+  "firstBrowserAttempt": "invaliddependencyordering/buildnotconfirmedcomplete;selectorTimeout;rerunafterbuildcomplete",
+  "completedBrowserArtifact": "browser-verification.json/statusOK/132renders/48axe/500links;wrapperexit143afterfinalsuccessoutput;noincompleteassertionsclaimed"
+}

@@ -1,0 +1,49 @@
+{
+  "format": "agent-only",
+  "status": "PARTIAL",
+  "branch": "stories/2026-12-01-batch-7",
+  "base": "5aed462b0e6e4f04bdfabfc8094d3e8d21c0d8da",
+  "completed": [
+    {
+      "story": "nguoi-vay-trong-luong",
+      "first": 151,
+      "last": 180,
+      "added": 30,
+      "cumulative": 180,
+      "words": 21231,
+      "min": 700,
+      "max": 736,
+      "commits": [
+        "10a86f6",
+        "13fc6c9",
+        "e98817e"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "story": "hoc-vien-muoi-den",
+      "first": 151,
+      "last": 180,
+      "added": 0,
+      "cumulative": 150,
+      "readthroughBefore151Required": true,
+      "bibleNext181Required": true
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "first": 151,
+      "last": 180,
+      "added": 0,
+      "cumulative": 150,
+      "readthroughBefore151Required": true,
+      "bibleNext181Required": true
+    }
+  ],
+  "fullBatchAcceptanceMet": false,
+  "pendingChapters": 60,
+  "fiveHourQuotaWallObserved": false,
+  "push": false,
+  "merge": false,
+  "imageGeneration": false
+}
