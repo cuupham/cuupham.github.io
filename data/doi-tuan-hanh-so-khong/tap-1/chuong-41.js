@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, hai đội nghỉ ở điểm chưa tới kế hoạch. Dực lau bùn khỏi cọc nêm, tay hơi rát chứ không đầy sức kỳ lạ sau tai nạn. Yên giữ vòng dây đã được xin phép dùng, phơi trên cành thấp cho chặng sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực nhận va chạm chuẩn bên vị trí chèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

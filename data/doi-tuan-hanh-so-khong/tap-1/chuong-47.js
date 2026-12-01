@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Yên ngồi rất lâu nhìn bàn tay. Cậu đã đỡ một người đau mà không bóp quá chặt, vẫn sợ ở nhịp đá rơi. Rào ra dấu đã thấy cậu dừng đúng, Dực gật theo. Không ai nói từ nay cậu sẽ hết sợ, chỉ rót thêm nước cho buổi sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Các đội đưa cáng qua đoạn khe hẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
