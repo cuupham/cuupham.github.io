@@ -868,7 +868,13 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Nguồn cước ở phía sau lưng",
         "arc": "arc-04"
-      },
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Chiến tranh sổ nợ",
+    "cacChuong": [
       {
         "id": "chuong-121",
         "soChuong": 121,
