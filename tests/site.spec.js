@@ -13,6 +13,7 @@ const articles = [
   '/bai-viet-9-truyen-tren-tobirift.html',
   '/bai-viet-choi-game-tren-tobirift.html',
   '/bai-viet-tobirift-duoc-lam-nhu-the-nao.html',
+  '/bai-viet-tan-chung-van-dao.html',
 ];
 const navigationPages = ['/index.html', '/stories.html', '/games.html', '/bai-viet.html', ...articles];
 const overflowTolerance = 1;
@@ -217,7 +218,7 @@ test('/index.html theme toggle switches both ways and persists', async ({ page }
   await expect(rootElement, page.url()).toHaveAttribute('data-theme', startingTheme);
 });
 
-test('/bai-viet.html lists links to all five articles', async ({ page, request, baseURL }) => {
+test('/bai-viet.html lists links to all six articles', async ({ page, request, baseURL }) => {
   await openPage(page, '/bai-viet.html');
   const hrefs = await page.locator('.article-list a[href]').evaluateAll(links => links.map(link => link.href));
   const urls = hrefs.map(href => toLocalURL(href, page.url(), baseURL)).filter(Boolean);
@@ -252,7 +253,7 @@ test.describe('the static article list', () => {
         category: link.querySelector('.article-card-meta').textContent.split(' · ')[1].trim(),
         excerpt: link.querySelector('.article-card-excerpt').textContent.trim(),
       })));
-    expect(cards).toHaveLength(5);
+    expect(cards).toHaveLength(6);
     expect(cards).toEqual(ARTICLES.map(({ href, title, date, category, excerpt }) =>
       ({ href, title, date, category, excerpt })));
   });
