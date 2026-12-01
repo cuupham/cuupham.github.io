@@ -35,11 +35,11 @@ for rec in records:
  if kind=='chapter':
   art['sauDoan']=rec['after_paragraph'];p=R/'data'/story/'tap-1'/f'chuong-{num}.js';s=p.read_text();assert 'CHUONG.minhHoa' not in s
   p.write_text(s+'\nCHUONG.minhHoa = '+json.dumps(art,ensure_ascii=False,indent=2)+';\n')
-  rec['wired_page_url']=f'https://cuupham.github.io/read.html?story={story}&tap=tap-1&chuong=chuong-{num}'
+  rec['wired_page_url']=f'https://cuupham.github.io/truyen/read.html?story={story}&tap=tap-1&chuong=chuong-{num}'
  else:
-  p=R/'data/stories.js';s=p.read_text();needle=f"    trangChiTiet: 'truyen-{story}.html',";assert s.count(needle)==1
+  p=R/'data/stories.js';s=p.read_text();needle=f"    trangChiTiet: 'truyen/{story}.html',";assert s.count(needle)==1
   s=s.replace(needle,needle+'\n    anhDauTrang: '+json.dumps(art,ensure_ascii=False,indent=2).replace('\n','\n    ')+',');p.write_text(s)
-  rec['wired_page_url']=f'https://cuupham.github.io/truyen-{story}.html'
+  rec['wired_page_url']=f'https://cuupham.github.io/truyen/{story}.html'
  rec.update(exported=True,master=str(master),master_sha256=sha(master.read_bytes()),derivatives=out,supersedes=None)
 (O/'accepted.json').write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n')
 print('exported',sum(r.get('exported',False) for r in records),'artworks')

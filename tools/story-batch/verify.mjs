@@ -65,4 +65,4 @@ async function walk(dir){
  }
 }
 await walk(root);
-console.log(JSON.stringify({format:'agent-only',wordCountMethod:'noiDung only; Unicode whitespace-separated tokens (Vietnamese syllabic word count)',stories:rows,registryStories:STORIES.length,registryChapterLinks:links.filter(u=>u.startsWith('read')).length,staticRefs,status:'OK'},null,2));
+console.log(JSON.stringify({format:'agent-only',wordCountMethod:'noiDung only; Unicode whitespace-separated tokens (Vietnamese syllabic word count)',stories:rows,registryStories:STORIES.length,registryChapterLinks:links.filter(u=>u.startsWith('/truyen/read.html?')).length,staticRefs,status:'OK'},null,2));

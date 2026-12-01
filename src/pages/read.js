@@ -19,7 +19,7 @@ import {
   getReadChapters,
   maChuong,
 } from '../features/novel/progress.js';
-import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlDocChuong, nhanTap, soChuongTuId } from '../features/novel/story-data.js';
+import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlDocChuong, storySearchParams, nhanTap, soChuongTuId } from '../features/novel/story-data.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 
 initThemeToggle();
@@ -28,7 +28,7 @@ initThemeToggle();
 const PROGRESS_SAVE_DELAY_MS = 500;
 const READ_END_THRESHOLD_PX = 120;
 
-const params = new URLSearchParams(location.search);
+const params = storySearchParams('/read.html');
 const storyId = params.get('story') || '';
 const tapId = params.get('tap') || '';
 const chuongId = params.get('chuong') || '';

@@ -2,7 +2,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { STORIES } from '../../data/stories.js';
 const escape = s => s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-const shell = await readFile(new URL('../../story.html', import.meta.url), 'utf8');
+const shell = await readFile(new URL('../../truyen/story.html', import.meta.url), 'utf8');
 for (const s of STORIES.filter(s=>s.trangChiTiet)) {
  const url = `https://cuupham.github.io/${s.trangChiTiet}`;
  let html=shell.replace('<body>',`<body data-story-id="${escape(s.id)}">`)

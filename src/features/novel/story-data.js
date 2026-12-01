@@ -25,15 +25,30 @@ export function timTap(thongTinTruyen, tapId) {
 }
 
 export function urlTruyen(storyId) {
-  return STORIES.find(story => story.id === storyId)?.trangChiTiet || `story.html?id=${encodeURIComponent(storyId)}`;
+  const detail = STORIES.find(story => story.id === storyId)?.trangChiTiet;
+  return detail ? `/${detail}` : `/truyen/story.html?id=${encodeURIComponent(storyId)}`;
 }
 
 export function urlNhanVat(storyId) {
-  return `characters.html?story=${encodeURIComponent(storyId)}`;
+  return `/truyen/characters.html?story=${encodeURIComponent(storyId)}`;
 }
 
 export function urlDocChuong(storyId, tapId, chuongId) {
-  return `read.html?story=${encodeURIComponent(storyId)}&tap=${encodeURIComponent(tapId)}&chuong=${encodeURIComponent(chuongId)}`;
+  return `/truyen/read.html?story=${encodeURIComponent(storyId)}&tap=${encodeURIComponent(tapId)}&chuong=${encodeURIComponent(chuongId)}`;
+}
+
+export function storySearchParams(legacyPath) {
+  // Static refresh pages have fixed targets. Recover a legacy bookmark's
+  // query from its same-origin referrer when the browser supplies it.
+  const current = new URL(location.href);
+  if (!current.search && document.referrer) {
+    const previous = new URL(document.referrer);
+    if (previous.origin === current.origin && previous.pathname === legacyPath && previous.search) {
+      current.search = previous.search;
+      history.replaceState(history.state, '', current);
+    }
+  }
+  return current.searchParams;
 }
 
 // Nhãn hiển thị suy từ id — chỉ hai hàm này biết quy ước `tap-N`/`chuong-N`.
