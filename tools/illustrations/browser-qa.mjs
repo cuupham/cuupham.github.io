@@ -60,6 +60,41 @@ try{
   evidence.fallback.push({mode,heightBefore:before.height,heightAfter:after.height,imageLayoutShift:0});evidence.scrollResume.push({mode,before:y0,after:y1});
   await page.screenshot({path:path.join(out,`${mode}-mobile.png`)});await context.close();
  }
+ if(process.env.ART_QA_EXTENDED){
+  evidence.extended=[];
+  for(const story of ids)for(const theme of ['trang','sepia','den']){
+   const context=await browser.newContext({viewport:{width:390,height:900},deviceScaleFactor:3});
+   await context.addInitScript(({theme})=>localStorage.setItem('tobirift:settings',JSON.stringify({theme,fontSize:22,lineHeight:1.9,fontFamily:'serif'})),{theme});
+   const page=await context.newPage();
+   await page.route('**/assets/images/illustrations/**',async route=>{await new Promise(r=>setTimeout(r,200));await route.continue();});
+   await page.goto(base+urlDocChuong(story.id,'tap-1','chuong-15'));await page.evaluate(()=>document.fonts.ready);
+   await page.waitForSelector('.novel-artwork');
+   assert.equal(await page.locator('#reader').getAttribute('data-reader-theme'),theme);
+   assert.equal(await page.locator('#reader').evaluate(e=>getComputedStyle(e).getPropertyValue('--reader-font-size').trim()),'22px');
+   const max=await page.evaluate(()=>document.documentElement.scrollHeight-innerHeight);
+   for(const [position,target] of [['start',0],['middle',Math.round(max/2)],['end',max-5]]){
+    await page.evaluate(y=>scrollTo({top:y,behavior:'instant'}),target);await page.waitForTimeout(450);
+    const y0=await page.evaluate(()=>scrollY);await page.reload({waitUntil:'domcontentloaded'});await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(300);
+    const y1=await page.evaluate(()=>scrollY);assert(Math.abs(y1-y0)<2,`${story.id}/${theme}/${position} resume ${y0}->${y1}`);
+    evidence.extended.push({story:story.id,theme,font:22,position,before:y0,after:y1});
+   }
+   await page.locator('#toc-open').click();assert.equal(await page.locator('#toc-list .toc-chapters a').count(),30);await page.locator('#toc-close').click();
+   const nav=page.locator('#chapter-nav-bottom a');const hrefs=await nav.evaluateAll(as=>as.map(a=>a.getAttribute('href')));
+   assert(hrefs.some(h=>h.includes('chuong-14'))&&hrefs.some(h=>h.includes('chuong-16')));
+   await page.goto(base+urlTruyen(story.id));await page.waitForSelector('#resume-tiep');assert((await page.locator('#resume-tiep').getAttribute('href')).includes('chuong-15'));
+   const chapterRequests=[];page.on('request',r=>{if(r.url().includes('/illustrations/'))chapterRequests.push(r.url());});await page.reload();assert.equal(chapterRequests.length,0,'story index must not request chapter images');
+   await context.close();
+  }
+  evidence.failedStoryArtwork=[];
+  for(const story of ids){
+   const context=await browser.newContext({viewport:{width:390,height:900}});const page=await context.newPage();let release;const gate=new Promise(r=>release=r);
+   await page.route(/\/assets\/images\/(covers|headers)\//,async route=>{await gate;await route.abort();});
+   await page.goto(base+urlTruyen(story.id),{waitUntil:'domcontentloaded'});await page.waitForSelector('.novel-artwork');await page.evaluate(()=>document.fonts.ready);
+   const before=await page.locator('.novel-artwork').boundingBox();release();await page.waitForSelector('.novel-artwork-fallback:not([hidden])');await page.waitForSelector('.story-cover [role="img"]');
+   const after=await page.locator('.novel-artwork').boundingBox();assert(Math.abs(before.height-after.height)<1);assert(await page.locator('.story-cover').evaluate(e=>e.getBoundingClientRect().height)>0);
+   evidence.failedStoryArtwork.push({story:story.id,headerBefore:before.height,headerAfter:after.height,coverFallback:true});await context.close();
+  }
+ }
  assert.equal(evidence.errors.length,0);assert.equal(evidence.badResponses.length,0);evidence.status='OK';
  await writeFile(path.join(out,'browser-qa.json'),JSON.stringify(evidence,null,2));console.log(JSON.stringify(evidence));
 }finally{await browser.close();await new Promise(r=>server.close(r));}
