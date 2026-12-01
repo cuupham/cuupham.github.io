@@ -1,0 +1,55 @@
+{
+  "format": "agent-only",
+  "wordCountMethod": "noiDung only; Unicode whitespace-separated tokens (Vietnamese syllabic word count)",
+  "stories": [
+    {
+      "id": "nguoi-vay-trong-luong",
+      "title": "Người Vay Trọng Lượng",
+      "chapters": 120,
+      "words": 36580,
+      "addedChapters": 30,
+      "addedWords": 9268,
+      "chapterMin": 274,
+      "chapterMax": 359,
+      "cover": "assets/images/covers/nguoi-vay-trong-luong.webp",
+      "target": 240,
+      "addedChapterMin": 290,
+      "addedChapterMax": 341,
+      "addedChapterMean": 308.93
+    },
+    {
+      "id": "hoc-vien-muoi-den",
+      "title": "Học Viện Muối Đen",
+      "chapters": 120,
+      "words": 36835,
+      "addedChapters": 30,
+      "addedWords": 9562,
+      "chapterMin": 273,
+      "chapterMax": 347,
+      "cover": "assets/images/covers/hoc-vien-muoi-den.webp",
+      "target": 240,
+      "addedChapterMin": 304,
+      "addedChapterMax": 347,
+      "addedChapterMean": 318.73
+    },
+    {
+      "id": "doi-tuan-hanh-so-khong",
+      "title": "Đội Tuần Hành Số Không",
+      "chapters": 120,
+      "words": 36699,
+      "addedChapters": 30,
+      "addedWords": 9619,
+      "chapterMin": 269,
+      "chapterMax": 338,
+      "cover": "assets/images/covers/doi-tuan-hanh-so-khong.webp",
+      "target": 240,
+      "addedChapterMin": 305,
+      "addedChapterMax": 338,
+      "addedChapterMean": 320.63
+    }
+  ],
+  "registryStories": 9,
+  "registryChapterLinks": 390,
+  "staticRefs": 384,
+  "status": "OK"
+}

@@ -21,10 +21,22 @@ const firstNew=Number(process.env.STORY_NEW_FIRST||31);
 const ids=['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 await mkdir(out,{recursive:true});
-const result={format:'agent-only',browser:browser.version(),variants:[],runtime:[],pageErrors:[],badResponses:[],linksChecked:0};
+const result={format:'agent-only',browser:browser.version(),variants:[],runtime:[],pageErrors:[],badResponses:[],linksChecked:0,navigationRetries:[]};
 const localLinks=new Set();
 async function collect(page){for(const u of await page.locator('a[href]').evaluateAll(as=>as.map(a=>a.href))){if(u.startsWith(base))localLinks.add(u);}}
 async function ready(page){await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(70);}
+// Rapid navigation may be cancelled by Chromium while the previous document settles.
+// Retry only ERR_ABORTED; preserve all final URL/content/HTTP/runtime assertions.
+async function navigate(page,url,options){
+ for(let attempt=0;attempt<3;attempt++){
+  try{return await page.goto(url,options);}
+  catch(error){
+   if(!String(error).includes('net::ERR_ABORTED')||attempt===2)throw error;
+   result.navigationRetries.push({url,attempt:attempt+1,error:'net::ERR_ABORTED'});
+   await page.waitForTimeout(100);
+  }
+ }
+}
 try {
  await Promise.all(['light','dark'].flatMap(theme=>[390,1440].map(async width=>{
   const context=await browser.newContext({viewport:{width,height:900},colorScheme:theme,reducedMotion:'reduce'});
@@ -35,7 +47,7 @@ try {
   const variants={theme,width,chapters:0,axePages:0,violations:[],screenshots:[],overflow:[]};
   const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-${Math.ceil((firstNew)/30)}&chuong=chuong-${firstNew}`]])];
   for(const [label,url] of shots){
-   await page.goto(base+url,{waitUntil:'networkidle'});
+   await navigate(page,base+url,{waitUntil:'networkidle'});
    if(label==='stories')await page.waitForSelector('.story-card:nth-child(9)');
    else if(label.endsWith('-story'))await page.waitForFunction(n=>document.querySelectorAll('.chapter-list li').length===n,expected);
    else await page.waitForSelector('#chapter-body p');
@@ -57,10 +69,10 @@ try {
   }
   for(const id of ids){
    const {STORY_INFO:info}=await import(new URL(`../../data/${id}/info.js`,import.meta.url));
-   await page.goto(`${base}characters.html?story=${id}`,{waitUntil:'networkidle'});await collect(page);
+   await navigate(page,`${base}characters.html?story=${id}`,{waitUntil:'networkidle'});await collect(page);
    assert((await page.textContent('body')).includes(info.nhanVat[0].ten));
    for(let n=1;n<=expected;n++){
-    await page.goto(`${base}read.html?story=${id}&tap=tap-${Math.ceil((n)/30)}&chuong=chuong-${n}`,{waitUntil:'load'});
+    await navigate(page,`${base}read.html?story=${id}&tap=tap-1&chuong=chuong-${n}`,{waitUntil:'load'});
     await page.waitForFunction(()=>document.querySelector('#chapter-body p'));
     const {CHUONG:c}=await import(new URL(`../../data/${id}/tap-${Math.ceil(n/30)}/chuong-${n}.js`,import.meta.url));
     assert.equal(await page.locator('#chapter-title').textContent(),`Chương ${n}: ${c.tieuDe}`);

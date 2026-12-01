@@ -57,3 +57,4 @@ published: same3serials,ch91-120arc04; cumulative120each/360serialchapters; alls
 registry-chain: stories.js STORIES.cacTap=['tap-1'] -> data/<id>/info.js tap1.cacChuong=120each; no duplicated lists in stories.js; TRANG_THAI.DANG_RA+capNhat2026-12-01 retained
 checkpoint: eachBIBLE.md batch5-readthrough+next-ch121; ch1-90byte-identicaltobase; noartgeneration/noassetsmodified; existingtextfallback
 verify: STORY_EXPECTED_CHAPTERS=120 STORY_NEW_FIRST=91 node tools/story-batch/verify.mjs; sameenvforbrowser-verify.mjs NODE_MODULES EVIDENCE_DIR; report docs/story-batch-5-2026-12-01/REPORT.md
+browser-qa-navigation: Chromiumrapidnavigationmayreturnnet::ERR_ABORTED; harnessretriesONLYthaterror≤3attempts/100ms; logs retries; allrenderedtext/nav/HTTP/pageerror/assertionsstillmandatory; othererrorsfailimmediately
