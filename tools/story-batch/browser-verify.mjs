@@ -33,7 +33,7 @@ try {
   page.on('pageerror',e=>result.pageErrors.push({theme,width,url:page.url(),error:e.message}));
   page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)result.badResponses.push({url:r.url(),status:r.status()});});
   const variants={theme,width,chapters:0,axePages:0,violations:[],screenshots:[],overflow:[]};
-  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-1&chuong=chuong-${firstNew}`]])];
+  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-${Math.ceil((firstNew)/30)}&chuong=chuong-${firstNew}`]])];
   for(const [label,url] of shots){
    await page.goto(base+url,{waitUntil:'networkidle'});
    if(label==='stories')await page.waitForSelector('.story-card:nth-child(9)');
