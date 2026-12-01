@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lúc kiểm xong, Khiết gửi giờ trận cùng sơ đồ sân có đủ góc khuất. Đội Hổ Phách cũng vừa trả một bộ cứu hiệu lỗi. Đối thủ ngày mai đang chờ, và nỗi giận hôm nay không được phép quyết định cú đánh vào người không làm mình giận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm quan sát thử túi nổi trong chậu nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

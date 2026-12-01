@@ -12,3 +12,18 @@ export const CHUONG = {
     "Sáng lên đường, Bãi đi cùng đến cột mốc, chưa theo xa vì chân cần nghỉ. Dực quay nhìn dì Thoan, lá cờ, hai người bạn đang chờ. Cậu bước qua mốc từng phải dừng trước nó, không chạy vượt lên. Đường đủ dài để cả ba cùng đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cả đội đánh dấu đường đi trên bản đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

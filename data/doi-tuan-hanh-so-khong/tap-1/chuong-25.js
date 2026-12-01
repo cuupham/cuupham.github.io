@@ -12,3 +12,18 @@ export const CHUONG = {
     "Bãi nghe chuyện, yêu cầu ghi lời đề nghị ngay khi còn nhớ, không thêm động cơ mình đoán. Tờ trình được nộp cùng đơn rút của đối thủ. Lần đầu Trạm không kiểm soát được hai tờ giấy đi cùng nhau. Cửa vào vòng sau mở, nhưng họ bước qua với một câu hỏi còn nguyên ngoài sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực rời phòng điều phối sau lời đề nghị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, Bãi ngủ sớm, cờ trắng đặt cạnh giường chứ không trên sân. Cả ba rời phòng nhẹ chân. Dực đi cuối, lần đầu tự tắt giàn cát, khóa cửa và đọc lại lịch ngày mai trước khi có người nhắc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực chờ ngoài phòng y tế của Bãi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

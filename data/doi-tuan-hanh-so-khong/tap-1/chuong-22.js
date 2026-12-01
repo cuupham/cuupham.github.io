@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực ký tên dưới xác nhận ấy. Trở về, cậu học cách băng cổ chân từ người y tế, không để Bãi làm hộ. Họ chưa có phép biết điều sau tường. Họ có thể giữ một dấu không biết khỏi bị hiểu thành an toàn, và bắt đầu trận sau từ sự thật đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào ra dấu chưa biết ở góc tường chắn tầm nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

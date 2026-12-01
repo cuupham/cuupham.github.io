@@ -12,3 +12,18 @@ export const CHUONG = {
     "Bãi chỉ vào bảng thắng, hỏi họ có nhớ người nào còn đau không. Yên báo vai mỏi, Rào báo giày trái lỏng, Dực báo cánh tay dùng hai xung còn ổn. Ông gật, cho họ vui đúng một vòng sân trước khi vào kiểm y tế. Chiến thắng đầu không cần phải lấy mất lượt ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yên giữ cờ, Rào bên trái và Dực bên phải trước hiệu lệnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

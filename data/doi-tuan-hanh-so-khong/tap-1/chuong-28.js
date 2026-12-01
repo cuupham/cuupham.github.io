@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực cất bản phong bì gốc vào hồ sơ đã có số nhận. Lá cờ trắng trên tường vẫn hơi bẩn. Cậu tháo xuống giặt cùng khăn tập, cẩn thận phần vải sờn, thấy những việc nhỏ sau chiến thắng cũng cần tay còn lành như trước nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yên đọc thư em trai bên hai đồng đội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
