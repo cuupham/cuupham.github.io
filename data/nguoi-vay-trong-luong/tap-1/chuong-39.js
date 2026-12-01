@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha nhớ bà già đếm tiền bằng đầu ngón tay. Cậu không biết làm sao giữ người ta khỏi một lựa chọn đang nuôi họ. Sáng mai cậu vẫn phải tới kỳ kiểm, học làm đúng một việc nhỏ trước khi có quyền nhận thêm việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ra hiệu cho bến nhận dưới giàn quay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

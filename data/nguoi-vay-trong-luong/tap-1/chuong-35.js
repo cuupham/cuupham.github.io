@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm ấy, trả xong nợ và ăn bữa nóng, Kha viết thư đầu tiên về Sen. Cậu kể mình mới đi thêm được một thước. Viết ra câu ấy khó hơn viết đã tới bến lớn, nhưng đó là phần bác có thể dùng để tính việc ở nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Miên chuẩn bị dây trong sân kiểm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

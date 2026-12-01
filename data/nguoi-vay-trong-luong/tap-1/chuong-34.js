@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, bản hợp đồng chưa lấy được nhưng đơn bảo toàn đã có số. Nhạn đặt túi tiền vào tay em, cô đẩy lại một nửa. Đồng mua chân neo không thể đến từ việc anh hết tiền ăn trên đường làm chứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bát nước nghỉ chân bên quầy trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

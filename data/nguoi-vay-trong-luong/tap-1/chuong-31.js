@@ -12,3 +12,18 @@ export const CHUONG = {
     "Khi xe lại chuyển bánh, Kha thấy Bãi Vành chỉ còn là vệt tối. Cậu chạm la bàn trong áo rồi nắm thanh vịn. Túi thư đi chậm hơn gió, nhưng giờ mỗi chỗ nó dừng đều có một người phải ghi tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Miên trên xe thư rời Bãi Vành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

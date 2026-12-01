@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, Nhạn đồng ý tới trạm lấy lời khai vào sáng sau. Kha không ghi rằng hai anh em đã làm lành. Cậu nghe họ chia nhau sửa một chiếc móc, mỗi người giữ một đầu, tiếng búa ngập ngừng rồi đều hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cùng anh sửa chiếc móc ở bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

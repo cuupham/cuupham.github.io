@@ -12,3 +12,18 @@ export const CHUONG = {
     "Oánh chờ bên bàn có bốn thước dây thẳng. Bà yêu cầu cậu đọc số niêm trước khi chạm nguồn. Hòm thư đã đến nơi, nhưng bài học về thứ được giao vào tay vẫn chưa kết thúc ở cánh cổng trạm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hòm thư được đối chiếu ở trạm trung tâm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
