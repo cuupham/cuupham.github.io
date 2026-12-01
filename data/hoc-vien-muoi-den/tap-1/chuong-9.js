@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ra sân, Lệ tựa lưng vào tường, đầu gối mềm. Ngạn đưa lọ mực cũ cho cô, bảo giữ để so. Tầm đứng chờ với ba cái bánh nguội. Cả ba ăn dưới bảng danh sách đang được sửa, không ai có sức nghĩ tới việc ngày mai bắt đầu môn học thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đứng trước bàn thử trong phòng mở cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

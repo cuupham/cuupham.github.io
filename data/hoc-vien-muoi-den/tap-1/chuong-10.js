@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cô treo áo choàng bên giường, chạm vào vết cháy ở gấu. Người mặc trước từng sống ở căn phòng này, dùng cùng hộp trữ, có lẽ cũng biết ơn tấm phiếu sưởi. Cô chưa biết tên họ. Trong sổ trực kho, tên ấy bị phủ bằng một nét mực đen."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ khâu viền chiếc áo học bổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

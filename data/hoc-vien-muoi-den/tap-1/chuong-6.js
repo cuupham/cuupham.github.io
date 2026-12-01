@@ -12,3 +12,18 @@ export const CHUONG = {
     "Buổi chiều, cô Đo cho mượn tài liệu về tổn hao điều khiển. Lệ đọc đến đoạn cơ thể phải bù công duy trì nét, ngồi ngẩn một lúc. Cô đã nghĩ chỉ cần có nguồn ngoài thì mình không phải trả. Cô chép quy tắc ngắt vào đầu sổ, phía dưới ghi: tò mò cũng phải có người đứng cạnh. Khi trời tối, cô mới hoàn thành bức thư, kể thật cả đôi tay lạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm đặt đôi găng vải bên bàn của Lệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
