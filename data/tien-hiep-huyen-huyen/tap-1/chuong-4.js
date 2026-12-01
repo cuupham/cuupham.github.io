@@ -116,3 +116,18 @@ export const CHUONG = {
     "Tiếng hô vừa bật khỏi miệng gã, đại trận hộ sơn quay ngược. Linh lực của toàn bộ người trên đài bị giật khỏi kinh mạch, cuốn thành những dòng sáng xuyên qua nền đá, đổ thẳng xuống giếng cổ.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lâm Hoài được kiểm tra trước khi bước vào khảo hạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
