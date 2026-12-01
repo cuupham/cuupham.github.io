@@ -1247,6 +1247,72 @@ export const STORY_INFO = {
         "arc": "arc-06"
       }
     ]
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Mùa bầy lớn",
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Hai dấu chân ở hai trạm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Người đứng sau cửa sổ trạm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Suất thi được để trống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Lối vòng chưa mở",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Cờ dừng bên ruộng thấp",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Bánh xe ở ngoài hàng rào",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Khoảng trắng giữa hai lá cờ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Bình nước có người mang",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Hai người cuối ở mái chờ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Bản đồ cần thêm một ca",
+        "arc": "arc-07"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1256,3 +1322,4 @@ STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
