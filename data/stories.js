@@ -178,7 +178,7 @@ export const STORIES = [
     trangThai: TRANG_THAI.DANG_RA,
     tomTat: "Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.",
     capNhat: '2026-12-01',
-    cacTap: ['tap-1', 'tap-2', 'tap-3'],
+    cacTap: ['tap-1', 'tap-2', 'tap-3', 'tap-4'],
   },
 ];
 

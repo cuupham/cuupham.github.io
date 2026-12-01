@@ -671,7 +671,13 @@ export const STORY_INFO = {
         "soChuong": 90,
         "tieuDe": "Đường ở sau tấm bảng",
         "arc": "arc-03"
-      },
+      }
+    ]
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Đội mười ba mất tích",
+    "cacChuong": [
       {
         "id": "chuong-91",
         "soChuong": 91,
