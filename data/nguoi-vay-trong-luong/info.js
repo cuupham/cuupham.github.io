@@ -294,6 +294,66 @@ export const STORY_INFO = {
         "soChuong": 30,
         "tieuDe": "Tấm giấy đi xa",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Túi thư có hai đáy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Một nhịp cầu trả tải",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Người đứng ngoài cửa kho",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Giá của một mùa làm thuê",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Bốn thước chưa được nối",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Cơn mưa trong túi áo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Xe không chở người mắc nợ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Lời khai có một chỗ trống",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Bưu trạm dưới mạn đảo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Dấu nhận ở trạm lớn",
+        "arc": "arc-02"
       }
     ]
   }

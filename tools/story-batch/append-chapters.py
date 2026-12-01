@@ -19,7 +19,7 @@ for n, part in enumerate(parts, start):
 meta = json.loads((folder / 'series.json').read_text())
 chapters = []
 for p in sorted((folder / 'tap-1').glob('chuong-*.js'), key=lambda p:int(p.stem.split('-')[1])):
-    c = json.loads(p.read_text().removeprefix('export const CHUONG = ').rstrip(';\n'))
+    c, _ = json.JSONDecoder().raw_decode(p.read_text().split('export const CHUONG = ', 1)[1])
     chapters.append({k:c[k] for k in ['id','soChuong','tieuDe','arc']})
 info = {k:meta[k] for k in ['id','tieuDe','nhanVat','timeline','quanHe']}
 info['mucTieuChuong'] = meta['target']
