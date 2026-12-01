@@ -666,6 +666,66 @@ export const STORY_INFO = {
         "soChuong": 90,
         "tieuDe": "Hai vòng trở về bàn cũ",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Cổng nhà bệnh mở sớm",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Bốn đêm trong kho",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Lịch giao bị giữ lại",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Chữ dự phòng trên van kín",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Hai phòng không cùng nhu cầu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Xe than đi qua cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Gian kho có mùi muối ẩm",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Kho chạm mức giữ cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Bản danh sách có dấu chờ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Nguồn không nằm trong da",
+        "arc": "arc-04"
       }
     ]
   }
