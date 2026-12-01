@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lúc ra khỏi phòng, Tầm đưa cô mẩu giấy ghi cách ngắt an toàn. Lệ hỏi vì sao giúp khi có thể bị loại. Cậu cười, để lộ răng mẻ. “Nhà tôi in hướng dẫn. Ghét nhất người ta đọc xong vẫn bỏng.” Cô gấp giấy vào thư mẹ, quyết định nếu cùng đậu sẽ trả cậu một bữa nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ chuẩn bị bài thử với viên trữ nhiệt và chén đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

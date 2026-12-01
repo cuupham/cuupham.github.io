@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cô Đo ký nhận đơn, không ký cho đậu. Lệ trở về ký túc, mở lại chăn. Tầm dỡ những tờ chắn gió đã xếp vào túi, treo lên chỗ cũ. Đêm ấy hai người không tập phép, chỉ đọc quy trình, từng dòng một."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ xếp chăn và hai túi muối trong phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

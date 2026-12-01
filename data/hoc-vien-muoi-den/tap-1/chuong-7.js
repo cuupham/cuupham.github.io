@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối đó Ngạn trở lại cùng bản đo sạch sẽ, có cả lần thử thất bại. Lệ nhìn tên cậu trên đầu bảng từ xa, thôi cho rằng một người đứng đầu chỉ cần giữ nguyên những gì đã biết. Cậu cũng muốn hỏi một câu chưa được dạy đáp án."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn đưa lọ mực cho Lệ bên vòi nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

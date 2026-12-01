@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệ ra ngoài với tay lạnh và chút hy vọng dè dặt. Cô dùng đồng cuối mua súp, ăn nửa, mang nửa cho người bạn đang ho ở ký túc. Trên đường về, gạch lát dưới hành lang ấm bất thường. Cô đứng lại, đặt bàn tay cách mặt gạch một gang. Học viện thừa nhiệt ở một nơi không có ai ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ tập khép vòng ba nét trên giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
