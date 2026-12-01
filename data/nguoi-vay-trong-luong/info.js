@@ -1306,6 +1306,36 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Những bến ký trong phạm vi của mình",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Những cột còn ở bên kia trang",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Lời giải thích có người chép",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Cái chuông dưới mặt bàn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Tiền dành cho một lần hỏi lại",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Dấu nhận trước ngày đổi biểu",
+        "arc": "arc-07"
       }
     ]
   }
