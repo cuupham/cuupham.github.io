@@ -480,6 +480,66 @@ export const STORY_INFO = {
         "soChuong": 60,
         "tieuDe": "Hành lý cho một bài luận",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Ô nguồn ở đầu đơn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Người hỏi từ viện bên kia",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Hai bát cùng chờ một ấm",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Chữ nhỏ ở mặt sau",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Cán bút nặng hơn hôm qua",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Mười tám không thành ba mươi sáu",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Bài luận phải chịu hỏi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Đường mực gặp hơi bếp",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Người cấp nguồn ở cổng sau",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Buổi đứng ngoài rào",
+        "arc": "arc-03"
       }
     ]
   }
