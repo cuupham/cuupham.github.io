@@ -726,6 +726,66 @@ export const STORY_INFO = {
         "soChuong": 100,
         "tieuDe": "Nguồn không nằm trong da",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Thẻ hướng ra cổng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Buồng giặt nguội trước",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Đêm dành cho lượng cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Chỗ ký còn vết sẹo",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Con dấu rời tay cô giáo",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Xe tới sau cửa đóng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Một người chưa có tên đến",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Thử trong phòng không người",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Cửa sau mở cho chuyến cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Hóa đơn cho một mùa lạnh",
+        "arc": "arc-04"
       }
     ]
   }
