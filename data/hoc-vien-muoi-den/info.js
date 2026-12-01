@@ -1336,6 +1336,36 @@ export const STORY_INFO = {
         "soChuong": 195,
         "tieuDe": "Mẫu chung chưa phải nguồn chung",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Bài học về chỗ phải dừng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Người đọc ở bên kia bàn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Mép giấy đã bị cắt",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Lượng nhận sau giờ nước đổi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Chỗ trống dành cho người kiểm",
+        "arc": "arc-07"
       }
     ]
   }
