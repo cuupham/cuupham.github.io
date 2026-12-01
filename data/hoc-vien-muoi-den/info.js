@@ -294,6 +294,66 @@ export const STORY_INFO = {
         "soChuong": 30,
         "tieuDe": "Học kỳ có biển",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Bàn học lên xuống theo sóng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Nghề mang hơi ấm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Hai bình cùng ấm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Tờ giấy gặp sương biển",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Phần rét không nằm trong sổ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Chữ nhà ở mặt sau thùng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Đường về ruộng muối",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Cánh cửa lò bị kẹt",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Mẻ thử không có người đứng chịu rét",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Báo cáo bị giữ ở bến",
+        "arc": "arc-02"
       }
     ]
   }
