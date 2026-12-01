@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "lat-the-nho",
+    "title": "Lật thẻ nhớ: rèn trí nhớ ngắn hạn trong vài phút",
+    "date": "2026-12-02",
+    "category": "Hướng dẫn chơi game",
+    "excerpt": "Học cách nhớ vị trí thẻ, lật theo từng hàng và dùng mục Kỷ lục để theo dõi tiến bộ trong Lật thẻ nhớ trên Tobirift.",
+    "slug": "bai-viet-lat-the-nho",
+    "href": "/bai-viet/bai-viet.html?bai=lat-the-nho",
+    "body": [
+      "<p>Lật thẻ nhớ trên Tobirift giúp bạn luyện trí nhớ ngắn hạn và sự tập trung bằng cách tìm các cặp thẻ giống nhau. Hãy tập nhớ mỗi biểu tượng cùng vị trí của nó để lần sau có thể lật đúng ô.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Lật thẻ nhớ 4×4 nhìn từ trên xuống, một cặp Ngôi sao đã ghép đang ngửa và 14 thẻ còn lại đang úp\"><figcaption>Bàn 4×4 với một cặp Ngôi sao đã ghép. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Luật lật và ghép thẻ</h2>",
+      "<p>Chọn “Bắt đầu” để mở bàn 4×4 gồm 16 thẻ, chia thành 8 cặp. Bấm hoặc chạm vào từng thẻ để lật, mỗi lượt hai thẻ. Đồng hồ bắt đầu đếm giây từ lần lật đầu tiên và ván chơi không có giới hạn thời gian.</p>",
+      "<p>Mỗi lần lật đủ hai thẻ được tính là một lượt, dù hai hình có giống nhau hay không. Hai thẻ giống nhau sẽ nằm ngửa và không thể bấm lại. Nếu hai hình khác nhau, cả hai thẻ sẽ úp lại sau 700 mili giây.</p>",
+      "<h2>Nhớ vị trí theo hàng</h2>",
+      "<p>Hãy gắn hình trên thẻ với một vị trí cụ thể ngay khi lật. Ví dụ, nếu thấy Trái tim ở hàng hai, cột ba, hãy nhẩm cả hình lẫn vị trí. Khi gặp Trái tim lần nữa, bạn có một ô cụ thể để quay lại.</p>",
+      "<ol><li>Khi cần mở thẻ chưa xem, đi theo từng hàng, từ trái sang phải, để dễ nhớ mình đã xem đến đâu.</li><li>Khi hai thẻ khác hình, nhẩm lại vị trí của từng hình trước khi chúng úp xuống.</li><li>Khi gặp hình từng thấy và còn nhớ ô cũ, hãy lật ô đó để ghép cặp ngay.</li></ol>",
+      "<p>Tám lượt là mức thấp nhất về lý thuyết vì mỗi lượt chỉ ghép được một cặp. Khi mới tập, hãy chú ý những lượt bạn phải lật lại một thẻ chỉ để xem hình. Đó là những lượt bạn có thể bớt đi nếu nhớ được ô đã xem.</p>",
+      "<h2>Kỷ lục để theo dõi tiến bộ</h2>",
+      "<p>Khi ghép đủ 8 cặp, màn hình hiện “Bạn thắng!” Dòng “Hoàn thành sau X lượt, M:SS” cho biết số lượt và thời gian theo phút và giây. Trình duyệt lưu riêng số lượt ít nhất và thời gian nhanh nhất để hiển thị trong mục “Kỷ lục”.</p>",
+      "<p>Chọn “Chơi lại” để thử giảm số lượt bằng cách giữ nguyên thứ tự lật các ô chưa xem. Khi đã quen cách nhớ vị trí, hãy thử rút ngắn thời gian. Màn hình báo “Kỷ lục mới!” khi bạn cải thiện một trong hai mốc.</p>",
+      "<h2>Chơi ngay một ván</h2>",
+      "<p>Mở <a href=\"/games/memory.html\">Lật thẻ nhớ trên Tobirift</a> và thử nhẩm vị trí của từng hình mới gặp. Sau khi hoàn thành, xem số lượt của ván đó để có mốc so sánh khi chơi lại.</p>"
+    ]
+  },
+  {
     "id": "chuyen-the-thanh-phim",
     "title": "Vì sao truyện chuyển thể thành phim hay gây tranh cãi",
     "date": "2026-12-02",
@@ -340,7 +365,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 620 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 630 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, ba truyện 7 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
@@ -393,7 +418,7 @@ export const ARTICLES = [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Truyện</h2>",
-      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 620 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
+      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 630 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
       "<p>Bạn đọc ngay trong trang truyện; trang đọc cho chỉnh cỡ chữ, giãn dòng và nền đọc, đồng thời tự lưu tiến độ để lần sau đọc tiếp.</p>",
       "<h2>Game</h2>",
       "<p>Cả bốn game đều chơi trực tiếp trên trình duyệt, không cần cài đặt:</p>",
