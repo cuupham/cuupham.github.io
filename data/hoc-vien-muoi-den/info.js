@@ -668,9 +668,196 @@ export const STORY_INFO = {
         "arc": "arc-03"
       }
     ]
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Mùa đông nhân tạo",
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Cổng nhà bệnh mở sớm",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Bốn đêm trong kho",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Lịch giao bị giữ lại",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Chữ dự phòng trên van kín",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Hai phòng không cùng nhu cầu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Xe than đi qua cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Gian kho có mùi muối ẩm",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Kho chạm mức giữ cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Bản danh sách có dấu chờ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Nguồn không nằm trong da",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Thẻ hướng ra cổng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Buồng giặt nguội trước",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Đêm dành cho lượng cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Chỗ ký còn vết sẹo",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Con dấu rời tay cô giáo",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Xe tới sau cửa đóng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Một người chưa có tên đến",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Thử trong phòng không người",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Cửa sau mở cho chuyến cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Hóa đơn cho một mùa lạnh",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Những giường ở nơi khác",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Một buổi không gọi là lớp",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Mẻ than mang hai số",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Một bể không làm ấm cả thành",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Tên gọi mùa đông nhân tạo",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Bản nhận có một dòng giới hạn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Lá thư từ ruộng còn muối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Ngăn sách không có trang gốc",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Số tiền không phủ kín trang",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Để lại hai vòng sáng nhỏ",
+        "arc": "arc-04"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
