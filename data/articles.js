@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "choi-2048-giu-goc",
+    "title": "Chơi 2048: chiến thuật giữ góc và chuỗi số",
+    "date": "2026-12-01",
+    "category": "Hướng dẫn chơi game",
+    "excerpt": "Giữ ô lớn nhất ở một góc, xếp chuỗi số giảm dần và biết khi nào nên đổi hướng để tiến tới ô 2048 trên Tobirift.",
+    "slug": "bai-viet-choi-2048-giu-goc",
+    "href": "/bai-viet/bai-viet.html?bai=choi-2048-giu-goc",
+    "body": [
+      "<p>Để tiến tới ô 2048, hãy chọn một góc cho ô lớn nhất và xếp các ô nhỏ dần dọc theo cạnh bàn. Nếu chọn góc dưới bên trái, ưu tiên trượt xuống và sang trái để giữ ô lớn ở đúng chỗ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Bàn 2048 với ô lớn nhất ở góc dưới bên trái và chuỗi số giảm dần uốn qua hai hàng\"><figcaption>Ảnh minh họa bàn 2048 với chuỗi số dồn về một góc. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Giữ một góc cố định</h2>",
+      "<p>Trên bàn 4 × 4, trượt để hai ô cùng số chạm nhau và ghép thành một ô có giá trị gấp đôi. Dùng phím mũi tên hoặc WASD trên máy tính. Trên điện thoại, vuốt theo hướng muốn trượt.</p>",
+      "<p>Đầu ván, đưa ô lớn nhất về góc dưới bên trái và dùng hàng dưới để chứa các ô lớn tiếp theo. Trước mỗi nước đi, nhìn hàng dưới và cột trái để xem ô ở góc sẽ nằm đâu. Khi ghép được ô lớn hơn ngay tại góc, tiếp tục xây chuỗi từ đó.</p>",
+      "<h2>Xây chuỗi số giảm dần</h2>",
+      "<p>Thử xếp hàng dưới theo chuỗi <code>256 → 128 → 64 → 32</code> từ trái sang phải. Sang hàng ngay phía trên, nối chuỗi từ phải sang trái, bắt đầu bằng ô 16 ngay trên ô 32. Nếu có thêm một ô 16 ở hàng trên, ghép cặp về bên phải rồi đưa ô 32 mới xuống để nối chuỗi.</p>",
+      "<p>Mỗi ô chỉ ghép một lần trong mỗi nước đi. Khi hai ô 32 ghép thành 64 ở cuối hàng dưới, cần thêm một nước sang trái để ghép với ô 64 bên cạnh. Hãy nhìn trước cặp ô bằng nhau tiếp theo để chọn hướng trượt.</p>",
+      "<h2>Ưu tiên xuống và trái</h2>",
+      "<p>Trượt xuống để đưa ô nhỏ về hàng dưới, rồi trượt trái khi có cặp ghép được. Nếu cả hai hướng đều bị chặn, thử tính nước sang phải khi hàng dưới kín và không có cặp sát nhau bằng số. Khi đó cả hàng dưới giữ nguyên, kể cả ô ở góc.</p>",
+      "<p>Sau mỗi nước hợp lệ, bàn sinh một ô mới với 90% khả năng là ô 2 và 10% là ô 4. Hãy nhìn ô mới trước khi đi tiếp, nhất là khi nó xuất hiện giữa hai ô bạn định ghép.</p>",
+      "<h2>Khi nào phá góc</h2>",
+      "<p>Chỉ trượt lên khi các hướng giữ được góc đã cạn và nước đó giúp mở chỗ hoặc ghép một cặp. Nếu ô lớn rời góc, kiểm tra ô mới trong cột trái rồi đưa ô lớn xuống lại khi đường trống. Nếu góc bị chặn, ghép các ô nhỏ quanh đó để mở đường về.</p>",
+      "<p>Khi bàn hết nước đi, Tobirift hiện “Hết nước đi!” và bạn có thể bấm “Chơi lại”. Bàn hiển thị Điểm và lưu Kỷ lục qua các ván. Khi ghép được ô 2048, màn hình “Bạn thắng!” có nút “Chơi tiếp” để bạn ghép lên cao hơn.</p>",
+      "<h2>Bắt đầu ở đâu</h2>",
+      "<p>Mở <a href=\"/games/2048.html\">2048 trên Tobirift</a> và thử giữ góc dưới bên trái trong một ván. Bạn có thể xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi trên Tobirift</a> hoặc chọn trò khác trong <a href=\"/games/\">danh sách game</a>.</p>"
+    ]
+  },
+  {
     "id": "ai-doi-cach-doc-va-viet",
     "title": "AI đang đổi cách chúng ta đọc và viết",
     "date": "2026-12-01",
@@ -178,9 +205,9 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 390 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 4 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 570 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 6 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, ba truyện 4 tập.</aside>",
+      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, ba truyện 6 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
       "<p>Chín truyện, tám thể loại — mỗi truyện một câu chuyện riêng.</p>",
       "<ul><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
@@ -200,7 +227,7 @@ export const ARTICLES = [
       "<p>Đọc truyện trên Tobirift không cần cài thêm gì: mọi thứ diễn ra ngay trên trình duyệt, từ chọn truyện tới chỉnh trang đọc. Bài viết này đi theo đúng trình tự đó, để lần đầu bạn mở truyện cũng không phải mò mẫm.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"E-reader page on a phone at night, comfortable reading settings, bookmark\"><figcaption>Ảnh minh họa: trang đọc trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Chọn truyện</h2>",
-      "<p>Mở <a href=\"/truyen/\">Kho truyện</a>, nơi liệt kê cả 9 truyện đang ra. Bạn có thể gõ tên truyện vào ô tìm kiếm, hoặc lọc theo trạng thái — hiện mọi truyện đều đang ra, mỗi truyện có 1–4 tập.</p>",
+      "<p>Mở <a href=\"/truyen/\">Kho truyện</a>, nơi liệt kê cả 9 truyện đang ra. Bạn có thể gõ tên truyện vào ô tìm kiếm, hoặc lọc theo trạng thái — hiện mọi truyện đều đang ra, mỗi truyện có 1–6 tập.</p>",
       "<p>Mỗi truyện có trang riêng với tóm tắt, thể loại và danh sách tập; chọn một chương trong đó để bắt đầu đọc.</p>",
       "<h2>Chuyển chương</h2>",
       "<p>Trong trang đọc, nút “Mục lục” ở thanh trên cùng mở bảng liệt kê mọi chương của truyện, để bạn nhảy tới bất cứ chương nào. Cuối mỗi chương có nút sang chương trước hoặc chương sau, khi có chương kề trước hay kề sau.</p>",
@@ -231,7 +258,7 @@ export const ARTICLES = [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Truyện</h2>",
-      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 390 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
+      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 570 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
       "<p>Bạn đọc ngay trong trang truyện; trang đọc cho chỉnh cỡ chữ, giãn dòng và nền đọc, đồng thời tự lưu tiến độ để lần sau đọc tiếp.</p>",
       "<h2>Game</h2>",
       "<p>Cả bốn game đều chơi trực tiếp trên trình duyệt, không cần cài đặt:</p>",
