@@ -1,0 +1,198 @@
+{
+  "format": "agent-only",
+  "wordCountMethod": "noiDung only; Unicode whitespace-separated tokens (Vietnamese syllabic word count)",
+  "stories": [
+    {
+      "id": "nguoi-vay-trong-luong",
+      "title": "Người Vay Trọng Lượng",
+      "chapters": 180,
+      "words": 79977,
+      "addedChapters": 30,
+      "addedWords": 21231,
+      "chapterMin": 274,
+      "chapterMax": 761,
+      "cover": "assets/images/covers/nguoi-vay-trong-luong.webp",
+      "target": 300
+    },
+    {
+      "id": "hoc-vien-muoi-den",
+      "title": "Học Viện Muối Đen",
+      "chapters": 150,
+      "words": 60304,
+      "addedChapters": 0,
+      "addedWords": 0,
+      "chapterMin": 273,
+      "chapterMax": 800,
+      "cover": "assets/images/covers/hoc-vien-muoi-den.webp",
+      "target": 300
+    },
+    {
+      "id": "doi-tuan-hanh-so-khong",
+      "title": "Đội Tuần Hành Số Không",
+      "chapters": 150,
+      "words": 59774,
+      "addedChapters": 0,
+      "addedWords": 0,
+      "chapterMin": 269,
+      "chapterMax": 797,
+      "cover": "assets/images/covers/doi-tuan-hanh-so-khong.webp",
+      "target": 300
+    }
+  ],
+  "newChapterWordCounts": [
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 151,
+      "words": 701
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 152,
+      "words": 701
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 153,
+      "words": 703
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 154,
+      "words": 715
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 155,
+      "words": 702
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 156,
+      "words": 700
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 157,
+      "words": 702
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 158,
+      "words": 703
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 159,
+      "words": 702
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 160,
+      "words": 701
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 161,
+      "words": 709
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 162,
+      "words": 704
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 163,
+      "words": 715
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 164,
+      "words": 704
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 165,
+      "words": 710
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 166,
+      "words": 709
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 167,
+      "words": 706
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 168,
+      "words": 704
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 169,
+      "words": 717
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 170,
+      "words": 702
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 171,
+      "words": 701
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 172,
+      "words": 701
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 173,
+      "words": 707
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 174,
+      "words": 709
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 175,
+      "words": 716
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 176,
+      "words": 713
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 177,
+      "words": 713
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 178,
+      "words": 702
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 179,
+      "words": 723
+    },
+    {
+      "story": "nguoi-vay-trong-luong",
+      "chapter": 180,
+      "words": 736
+    }
+  ],
+  "registryStories": 9,
+  "registryChapterLinks": 510,
+  "staticRefs": 384,
+  "status": "OK"
+}

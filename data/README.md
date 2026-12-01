@@ -69,3 +69,13 @@ verify-defaults:150chapters/target300/10arcs/newfirst121; node tools/story-batch
 browser: STORY_RENDER_FIRST=120+TOBIRIFT_QA_ROOT=EXTERNAL_BUILD node tools/story-batch/browser-verify.mjs EXTERNAL_NODE_MODULES EXTERNAL_EVIDENCE; 90new+3oldboundary×4variants; TOC150+gateway+prev-next+navTruyện;64axeAA/14manualscreenshots
 partial-audit: STORY_CHAPTER_COUNTS explicitJSONmap onlyforunfinishedcheckpoints; defaultstrict150each; neverinferacceptancefromactualcounts; checkpoint30historicalevidenceexternalonly
 handoff: docs/story-batch-6-2026-12-01/REPORT.md; external /home/hatch/workspace/tobirift-batch-6-text/; localonly/nopush/nomerge; mergebatch6AFTERbatch5/retainbothlaterregistryimageupdates+textmetadataifconflicts
+
+
+## Serial continuation (2026-12-01 batch-7; PARTIAL text checkpoint)
+base: stories/2026-12-01-batch-6@5aed462b0e6e4f04bdfabfc8094d3e8d21c0d8da; branch stories/2026-12-01-batch-7; localonly/nopush/nomerge; mergeAFTERbatch6/retainbothlaterimageupdates+textmetadata
+current-published: nguoi-vay-trong-luong180/hoc-vien-muoi-den150/doi-tuan-hanh-so-khong150; batch7ADDED30of90ONLY; academy151-180+squad151-180PENDING; full180/180/180acceptanceNOTmet
+completed-scope: nguoi-vay-trong-luong151-180arc06/21231words/700-736UnicodeWSwords; BIBLEbatch7-readthrough+next-ch181; local10chaptercommits10a86f6/13fc6c9/e98817e
+registry: stories.jscacTapindirectionunchanged; chaptersONLYinfo.js.tap1.cacChuong; TRANG_THAI.DANG_RA+capNhat2026-12-01retained; nofuturechapterlinks
+freeze: all3x150priorchaptermodulesBYTEEQUALtobatch6includingartmetadata; allseries.jsonBYTEEQUAL/target300/arcs01-10; noassetsmodified/noimagegeneration
+verification: explicitSTORY_CHAPTER_COUNTS={nguoi-vay-trong-luong:180,hoc-vien-muoi-den:150,doi-tuan-hanh-so-khong:150}; STORY_NEW_FIRST=151; partialauditONLY/notfullbatchacceptance; report docs/story-batch-7-2026-12-01/REPORT.md
+resume: preserveexistinglocalbranch/HEAD/30chapters; readacademy1-150+bible+allarcsBEFOREacademy151; readsquad1-150+bible+allarcsBEFOREsquad151; finish60pending/6contentcommits+biblepointers+aggregate180eachQA; neverduplicatenguoi151-180; no5hquotawallobservedinthischeckpoint
