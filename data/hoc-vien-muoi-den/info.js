@@ -1306,6 +1306,36 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Một bếp sáng ở đầu tuyến",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Phiếu đầy của kho phía đông",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Vạch thưa trên mặt kính",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Chuyến về có chỗ nghỉ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Tờ phụ lục có hai lần đóng dấu",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Mẫu chung chưa phải nguồn chung",
+        "arc": "arc-07"
       }
     ]
   }
