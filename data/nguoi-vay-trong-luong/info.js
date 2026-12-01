@@ -1336,6 +1336,36 @@ export const STORY_INFO = {
         "soChuong": 195,
         "tieuDe": "Dấu nhận trước ngày đổi biểu",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Tờ giấy cho phép nhìn phần cuối",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Một tuần không được tính gộp",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Một phần tám trên hai khay",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Trang được giữ lại sau tổng tiền",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Hai người giữ quyền dừng",
+        "arc": "arc-07"
       }
     ]
   }
