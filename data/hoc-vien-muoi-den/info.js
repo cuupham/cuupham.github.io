@@ -666,7 +666,13 @@ export const STORY_INFO = {
         "soChuong": 90,
         "tieuDe": "Hai vòng trở về bàn cũ",
         "arc": "arc-03"
-      },
+      }
+    ]
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Mùa đông nhân tạo",
+    "cacChuong": [
       {
         "id": "chuong-91",
         "soChuong": 91,
