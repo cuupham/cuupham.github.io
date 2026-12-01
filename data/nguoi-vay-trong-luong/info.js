@@ -600,6 +600,66 @@ export const STORY_INFO = {
         "soChuong": 80,
         "tieuDe": "Dấu ba vòng trên phiếu vận",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Khoản công đi đường khác",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Mặt sàn dưới phố chợ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Thư của người ở lại trạm",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Người giữ dấu cũng phải chờ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Một chữ hết ở giữa trang",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Chân neo không đi một mình",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Tin về giữa buổi trả",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Bàn trả thẻ còn mở",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Giá của chuyến đi tiếp",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Bốn mươi tám ngày còn lại",
+        "arc": "arc-03"
       }
     ]
   }
