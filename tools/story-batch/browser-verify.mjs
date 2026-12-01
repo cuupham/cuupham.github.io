@@ -18,12 +18,14 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const base=`http://127.0.0.1:${server.address().port}/`;
 const expected=Number(process.env.STORY_EXPECTED_CHAPTERS||150);
 const firstNew=Number(process.env.STORY_NEW_FIRST||121);
+const firstRendered=Number(process.env.STORY_RENDER_FIRST||1);
+assert(Number.isInteger(firstRendered)&&firstRendered>=1&&firstRendered<=firstNew);
 const chapterCounts=JSON.parse(process.env.STORY_CHAPTER_COUNTS||'{}');
 const countFor=id=>chapterCounts[id]??expected;
 const ids=['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 await mkdir(out,{recursive:true});
-const result={format:'agent-only',browser:browser.version(),variants:[],runtime:[],pageErrors:[],badResponses:[],linksChecked:0,navigationRetries:[]};
+const result={format:'agent-only',browser:browser.version(),firstRenderedChapter:firstRendered,variants:[],runtime:[],pageErrors:[],badResponses:[],linksChecked:0,navigationRetries:[]};
 const localLinks=new Set();
 async function collect(page){for(const u of await page.locator('a[href]').evaluateAll(as=>as.map(a=>a.href))){if(u.startsWith(base))localLinks.add(u);}}
 async function ready(page){await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(70);}
@@ -73,7 +75,7 @@ try {
    const {STORY_INFO:info}=await import(new URL(`../../data/${id}/info.js`,import.meta.url));
    await navigate(page,`${base}characters.html?story=${id}`,{waitUntil:'networkidle'});await collect(page);
    assert((await page.textContent('body')).includes(info.nhanVat[0].ten));
-   for(let n=1;n<=countFor(id);n++){
+   for(let n=firstRendered;n<=countFor(id);n++){
     await navigate(page,`${base}read.html?story=${id}&tap=tap-1&chuong=chuong-${n}`,{waitUntil:'load'});
     await page.waitForFunction(()=>document.querySelector('#chapter-body p'));
     const {CHUONG:c}=await import(new URL(`../../data/${id}/tap-${Math.ceil(n/30)}/chuong-${n}.js`,import.meta.url));
