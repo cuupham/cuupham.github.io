@@ -49,7 +49,7 @@ export const STORY_INFO = {
     "Bãi — Đội Số Không: huấn luyện viên và đội dự bị",
     "Dực — Khiết: đối thủ trong giải xếp hạng"
   ],
-  "mucTieuChuong": 240,
+  "mucTieuChuong": 300,
   "cacArc": [
     {
       "id": "arc-01",
@@ -114,6 +114,22 @@ export const STORY_INFO = {
       "denChuong": 240,
       "suKien": "Cứu thành phố; thay hệ xếp hạng; kết các đối thủ thành mạng tuần hành; mỗi người chọn một đường.",
       "tienTrien": "Hợp Lộ nhiều đội; không tăng vô hạn, nghỉ và thay ca là thiết yếu."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Ca trực sau ngày thắng",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Sau khi mạng tuần hành thay hệ xếp hạng, các đội nhận những tuyến ít được chú ý; tranh chấp kinh phí, bảo dưỡng cứu hiệu và trách nhiệm sau cứu hộ thử thách những người vừa chọn đường riêng.",
+      "tienTrien": "Hợp Lộ giữ giới hạn thân thể, tín hiệu nhìn thấy và người thay ca; không mở sức chứa vô hạn."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Những người nhận cờ mới",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Đội cũ đào tạo lớp hộ tống kế tiếp, bàn giao từng chặng cho cộng đồng và giải quyết các nghĩa vụ còn lại để đường dân sự tiếp tục mở qua nhiều mùa di cư.",
+      "tienTrien": "Kế nhiệm có chứng nhận, quyền từ chối và giám sát phù hợp; thương tích, khiếm thính và cái giá nghỉ dưỡng còn nguyên."
     }
   ],
   "tap1": {

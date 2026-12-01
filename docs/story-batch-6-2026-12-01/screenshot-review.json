@@ -1,0 +1,22 @@
+{
+  "format": "agent-only",
+  "status": "OK",
+  "inspected": [
+    "nguoi-vay-trong-luong-read-390-light.png",
+    "nguoi-vay-trong-luong-read-390-dark.png",
+    "nguoi-vay-trong-luong-read-1440-light.png",
+    "nguoi-vay-trong-luong-read-1440-dark.png",
+    "nguoi-vay-trong-luong-story-390-dark.png",
+    "nguoi-vay-trong-luong-story-1440-light.png",
+    "nguoi-vay-trong-luong-ch150-390-light.png",
+    "nguoi-vay-trong-luong-ch150-1440-dark.png"
+  ],
+  "observations": [
+    "Readable Vietnamese body/title; consistent line spacing; no clipping or blank artwork frame on new text chapter.",
+    "390px fixed previous/next controls visible; paragraphs continue below viewport normally.",
+    "1440px reader column centered; readable light/dark styles.",
+    "Existing cover and header images load on mobile and desktop detail gateways.",
+    "Chapter150 last-page mobile navigation exposes previous149 only; title/body readable on inspected mobile-light and desktop-dark screenshots."
+  ],
+  "accessibility": "Automated axe wcag2aa color-contrast rule evaluates 4.5:1 normal text and 3:1 large text; final run result in browser-verification.json."
+}

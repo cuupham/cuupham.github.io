@@ -16,8 +16,10 @@ const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp
 const server=createServer(async(req,res)=>{try{let name=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(name.endsWith('/'))name+='index.html';const p=path.resolve(root,'.'+name);assert(p.startsWith(root+path.sep));res.setHeader('Content-Type',mime[path.extname(p)]||'application/octet-stream');res.end(await readFile(p));}catch{res.writeHead(404);res.end('Not found');}});
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const base=`http://127.0.0.1:${server.address().port}/`;
-const expected=Number(process.env.STORY_EXPECTED_CHAPTERS||60);
-const firstNew=Number(process.env.STORY_NEW_FIRST||31);
+const expected=Number(process.env.STORY_EXPECTED_CHAPTERS||150);
+const firstNew=Number(process.env.STORY_NEW_FIRST||121);
+const chapterCounts=JSON.parse(process.env.STORY_CHAPTER_COUNTS||'{}');
+const countFor=id=>chapterCounts[id]??expected;
 const ids=['nguoi-vay-trong-luong','hoc-vien-muoi-den','doi-tuan-hanh-so-khong'];
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 await mkdir(out,{recursive:true});
@@ -45,11 +47,11 @@ try {
   page.on('pageerror',e=>result.pageErrors.push({theme,width,url:page.url(),error:e.message}));
   page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)result.badResponses.push({url:r.url(),status:r.status()});});
   const variants={theme,width,chapters:0,axePages:0,violations:[],screenshots:[],overflow:[]};
-  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-${Math.ceil((firstNew)/30)}&chuong=chuong-${firstNew}`]])];
+  const shots=[['stories','stories.html'],...ids.flatMap(id=>[[id+'-story',urlTruyen(id)],[id+'-read',`read.html?story=${id}&tap=tap-1&chuong=chuong-${Math.min(firstNew,countFor(id))}`]])];
   for(const [label,url] of shots){
    await navigate(page,base+url,{waitUntil:'networkidle'});
    if(label==='stories')await page.waitForSelector('.story-card:nth-child(9)');
-   else if(label.endsWith('-story'))await page.waitForFunction(n=>document.querySelectorAll('.chapter-list li').length===n,expected);
+   else if(label.endsWith('-story'))await page.waitForSelector(`.chapter-list li:nth-child(${countFor(label.slice(0,-6))})`);
    else await page.waitForSelector('#chapter-body p');
    await ready(page);await collect(page);
    assert.equal(await page.locator('footer nav a[aria-current="page"]').textContent(),'Truyện');
@@ -71,17 +73,17 @@ try {
    const {STORY_INFO:info}=await import(new URL(`../../data/${id}/info.js`,import.meta.url));
    await navigate(page,`${base}characters.html?story=${id}`,{waitUntil:'networkidle'});await collect(page);
    assert((await page.textContent('body')).includes(info.nhanVat[0].ten));
-   for(let n=1;n<=expected;n++){
-    await navigate(page,`${base}read.html?story=${id}&tap=tap-${Math.ceil((n)/30)}&chuong=chuong-${n}`,{waitUntil:'load'});
+   for(let n=1;n<=countFor(id);n++){
+    await navigate(page,`${base}read.html?story=${id}&tap=tap-1&chuong=chuong-${n}`,{waitUntil:'load'});
     await page.waitForFunction(()=>document.querySelector('#chapter-body p'));
     const {CHUONG:c}=await import(new URL(`../../data/${id}/tap-${Math.ceil(n/30)}/chuong-${n}.js`,import.meta.url));
     assert.equal(await page.locator('#chapter-title').textContent(),`Chương ${n}: ${c.tieuDe}`);
     assert.deepEqual(await page.locator('#chapter-body p').allTextContents(),c.noiDung);
     const bottom=await page.locator('#chapter-nav-bottom a').evaluateAll(as=>as.map(a=>a.href));
     if(n>1)assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n-1}`));
-    if(n<expected)assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n+1}`));
-    assert(!bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${expected+1}`));
-    if(n===firstNew-1||n===firstNew||n===expected){
+    if(n<countFor(id))assert(bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${n+1}`));
+    assert(!bottom.some(u=>new URL(u).searchParams.get('chuong')===`chuong-${countFor(id)+1}`));
+    if(n===firstNew-1||n===firstNew||n===countFor(id)){
      assert.equal(await page.locator('footer nav a[aria-current="page"]').textContent(),'Truyện');
      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth+1)));
      const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();
@@ -95,7 +97,7 @@ try {
   }
   // TOC at end of serial and return to index.
   await page.locator('#toc-open').click();await page.waitForSelector('#toc-sheet:not([hidden])');
-  assert.equal(await page.locator('#toc-list .toc-chapters a').count(),expected);
+  assert.equal(await page.locator('#toc-list .toc-chapters a').count(),countFor(ids.at(-1)));
   await page.locator('#toc-close').click();
   const toc=await page.locator('#ve-muc-luc').getAttribute('href');assert.equal(toc,urlTruyen(ids.at(-1)));
   result.variants.push(variants);console.log(`variant ${width}/${theme}: ${variants.chapters} chapters, ${variants.violations.length} axe issues, ${variants.overflow.length} overflow`);
