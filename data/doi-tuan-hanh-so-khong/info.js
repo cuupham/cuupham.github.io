@@ -1281,6 +1281,36 @@ export const STORY_INFO = {
         "soChuong": 185,
         "tieuDe": "Cờ dừng bên ruộng thấp",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Bánh xe ở ngoài hàng rào",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Khoảng trắng giữa hai lá cờ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Bình nước có người mang",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Hai người cuối ở mái chờ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Bản đồ cần thêm một ca",
+        "arc": "arc-07"
       }
     ]
   }
