@@ -1,10 +1,5 @@
-// Danh sách truyện của Tobirift.
-//
-// QUY TẮC DATA:
-// - Truyện "Tại sao thật tệ khi đổi chồng" là truyện thật của chủ site —
-//   không bịa thêm nội dung cho nó (xem data/README.md).
-// - Truyện mới được thêm từ 30/11/2026 theo lệnh của
-//   chủ site.
+// Data-policy SSOT: data/README.md.
+// Stories: owner-authorized generated continuations; preserve registry/schema.
 
 // Trạng thái truyện — chỉ định nghĩa ở đây; các mục dùng TRANG_THAI.*
 // thay vì ghi lại chuỗi 'dang-ra' ở từng mục.
