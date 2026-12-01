@@ -43,3 +43,10 @@ image-build: node tools/illustrations/render-story-pages.mjs | registry trangChi
 image-audit: node tools/illustrations/audit.mjs [EXTERNAL_REPORT]; node tools/illustrations/browser-qa.mjs EXTERNAL_NODE_MODULES EXTERNAL_EVIDENCE_DIR
 scroll-resume: reserve artwork aspect ratio before restore; await document.fonts.ready; restore behavior=instant (global smooth scrolling otherwise changes y after delayed image test)
 preview-server: browser-qa owns same-process HTTP server; long separate Python server was terminated during legacy browser sweep; use self-contained harness
+
+## Serial continuation (2026-12-01 batch-3)
+registry-chain: stories.js STORIES.cacTap=['tap-1'] -> data/<id>/info.js tap1.cacChuong=60 each | chapter lists live in info.js, not duplicated in stories.js | TRANG_THAI.DANG_RA unchanged; capNhat=2026-12-01
+published: same3serials,ch31-60arc02; cumulative60each/180serialchapters; allsite210chaptermodules;240target/8arcs unchanged
+append-parser: JSONDecoder.raw_decode first CHUONG object; tolerates trailing CHUONG.minhHoa metadata in oldmodules, neveroverwritesexistingchapter
+verify: node tools/story-batch/verify.mjs defaults60 (STORY_EXPECTED_CHAPTERS override); browser-verify.mjs NODE_MODULES EVIDENCE_DIR ownsserver, TOBIRIFT_QA_ROOT optionalstaticstagingroot; coversall60each×4variants +30/31/60 boundarya11y
+checkpoint: eachBIBLE.md checkpoint-ch60+next-ch61; originalch1-30+allartassetsunchanged; nochapter31+artmetadata, renderertextfallbacknormal/noemptyillustrationframes
