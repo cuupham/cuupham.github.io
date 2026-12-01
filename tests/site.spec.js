@@ -1,22 +1,23 @@
-const { readdirSync } = require('node:fs');
+const { readdirSync, readFileSync } = require('node:fs');
 const { resolve } = require('node:path');
 const { test: base, expect } = require('@playwright/test');
+const originalArticles = require('./fixtures/articles-original.json');
 
 const root = resolve(__dirname, '..');
-const pages = readdirSync(root, { withFileTypes: true })
-  .filter(entry => entry.isFile() && entry.name.endsWith('.html'))
-  .map(entry => '/' + entry.name)
-  .sort();
-const articles = [
-  '/bai-viet-tobirift-co-gi.html',
-  '/bai-viet-huong-dan-doc-truyen.html',
-  '/bai-viet-9-truyen-tren-tobirift.html',
-  '/bai-viet-choi-game-tren-tobirift.html',
-  '/bai-viet-tobirift-duoc-lam-nhu-the-nao.html',
-  '/bai-viet-tan-chung-van-dao.html',
-  '/bai-viet-kiep-nay-ta-dung-lai-binh-minh.html',
-];
-const navigationPages = ['/index.html', '/stories.html', '/games.html', '/bai-viet.html', ...articles];
+const htmlPages = ['', 'truyen', 'bai-viet', 'games'].flatMap(folder =>
+  readdirSync(resolve(root, folder), { withFileTypes: true })
+    .filter(entry => entry.isFile() && entry.name.endsWith('.html'))
+    .filter(entry => !/<meta\b[^>]*http-equiv="refresh"/i.test(readFileSync(resolve(root, folder, entry.name), 'utf8')))
+    .map(entry => {
+      if (!folder) return '/' + entry.name;
+      return `/${folder}/${entry.name === 'index.html' ? '' : entry.name}`;
+    }),
+).sort();
+const articleTemplate = '/bai-viet/bai-viet.html';
+const articleURL = id => `${articleTemplate}?bai=${id}`;
+const articles = originalArticles.map(({ id }) => articleURL(id));
+const pages = htmlPages.flatMap(pathname => pathname === articleTemplate ? articles : pathname);
+const navigationPages = ['/index.html', '/truyen/', '/games/', '/bai-viet/', ...articles];
 const overflowTolerance = 1;
 const productionOrigin = 'https://cuupham.github.io';
 const assetSelector = [
@@ -58,9 +59,9 @@ async function openPage(page, pathname) {
   expect(response?.status(), `GET ${page.url()}`).toBe(200);
 
   // These pages render data after an asynchronous module import.
-  if (pathname === '/stories.html') {
+  if (pathname === '/truyen/') {
     await expect.soft(page.locator('#story-loading'), page.url()).toBeHidden();
-  } else if (pathname.startsWith('/truyen-')) {
+  } else if (pathname.startsWith('/truyen/') && !['/truyen/', '/truyen/story.html', '/truyen/read.html', '/truyen/characters.html'].includes(pathname)) {
     await expect.soft(page.locator('#tap-list > li').first(), page.url()).toBeVisible();
   }
 }
@@ -94,7 +95,7 @@ test('the welcome gate remembers entry, supports replay, and honors the about li
   await page.evaluate(() => { location.hash = '#ve'; });
   await expect(gate).toBeHidden();
   await expect(about).toBeInViewport();
-  await page.goto('/bai-viet-tobirift-co-gi.html');
+  await page.goto(articleURL('tobirift-co-gi'));
   await page.getByRole('link', { name: 'Mục Về', exact: true }).click();
   await expect(gate).toBeHidden();
   await expect(about).toBeInViewport();
@@ -219,8 +220,8 @@ test('/index.html theme toggle switches both ways and persists', async ({ page }
   await expect(rootElement, page.url()).toHaveAttribute('data-theme', startingTheme);
 });
 
-test('/bai-viet.html lists links to all seven articles', async ({ page, request, baseURL }) => {
-  await openPage(page, '/bai-viet.html');
+test('/bai-viet/ lists links to all seven articles', async ({ page, request, baseURL }) => {
+  await openPage(page, '/bai-viet/');
   const hrefs = await page.locator('.article-list a[href]').evaluateAll(links => links.map(link => link.href));
   const urls = hrefs.map(href => toLocalURL(href, page.url(), baseURL)).filter(Boolean);
   const expected = articles.map(pathname => new URL(pathname, baseURL).href);
@@ -228,15 +229,15 @@ test('/bai-viet.html lists links to all seven articles', async ({ page, request,
   await expectLocalFiles(request, expected, page.url());
 });
 
-test('legacy story URLs advertise the same canonical pages and covers as the registry', async ({ page }) => {
+test('story query URLs advertise the same canonical pages and covers as the registry', async ({ page }) => {
   const { STORIES } = await import('../data/stories.js');
   for (const story of STORIES) {
-    await openPage(page, `/story.html?id=${story.id}`);
+    await openPage(page, `/truyen/story.html?id=${story.id}`);
     await expect(page.locator('#story-title')).toHaveText(story.tieuDe);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${productionOrigin}/${story.trangChiTiet}`);
     await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', `${productionOrigin}/${story.bia}`);
     const srcset = await page.locator('#story-hero .story-cover-img').getAttribute('srcset');
-    expect(srcset).toContain(`assets/images/covers/${story.id}-512.webp 512w`);
+    expect(srcset).toContain(`/assets/images/covers/${story.id}-512.webp 512w`);
   }
 });
 
@@ -245,7 +246,7 @@ test.describe('the static article list', () => {
 
   test('matches the registry in display order without JavaScript', async ({ page }) => {
     const { ARTICLES } = await import('../data/articles.js');
-    await openPage(page, '/bai-viet.html');
+    await openPage(page, '/bai-viet/');
     const cards = await page.locator('.article-list .article-card').evaluateAll(links =>
       links.map(link => ({
         href: link.getAttribute('href'),
@@ -258,4 +259,91 @@ test.describe('the static article list', () => {
     expect(cards).toEqual(ARTICLES.map(({ href, title, date, category, excerpt }) =>
       ({ href, title, date, category, excerpt })));
   });
+});
+
+const redirects = {
+  '/stories.html': '/truyen/',
+  '/story.html': '/truyen/story.html',
+  '/read.html': '/truyen/read.html',
+  '/characters.html': '/truyen/characters.html',
+  '/bai-viet.html': '/bai-viet/',
+  '/games.html': '/games/',
+  ...Object.fromEntries(['snake', 'memory', '2048', 'tetris'].map(id =>
+    [`/${id}.html`, `/games/${id}.html`],
+  )),
+  ...Object.fromEntries([
+    'chuyen-sinh-di-gioi', 'do-thi-hien-dai', 'doi-chong', 'doi-tuan-hanh-so-khong',
+    'hoc-vien-muoi-den', 'nguoi-vay-trong-luong', 'sieu-nang-hoc-duong',
+    'tien-hiep-huyen-huyen', 'trinh-tham-bi-an',
+  ].map(id => [`/truyen-${id}.html`, `/truyen/${id}.html`])),
+  ...Object.fromEntries(originalArticles.map(({ id }) =>
+    [`/bai-viet-${id}.html`, articleURL(id)],
+  )),
+};
+
+for (const [oldPath, target] of Object.entries(redirects)) {
+  test(`${oldPath} redirects to ${target}`, async ({ page, request }) => {
+    const response = await request.get(oldPath, { maxRedirects: 0 });
+    expect(response.status()).toBe(200);
+    const stub = await page.evaluate(source => {
+      const html = new DOMParser().parseFromString(source, 'text/html');
+      return {
+        refresh: html.querySelector('meta[http-equiv="refresh"]')?.content,
+        canonical: html.querySelector('link[rel="canonical"]')?.getAttribute('href'),
+        manualLink: html.querySelector('body a')?.getAttribute('href'),
+        message: html.body.textContent.trim(),
+      };
+    }, await response.text());
+    expect(stub).toEqual({
+      refresh: `0; url=${target}`,
+      canonical: new URL(target, productionOrigin).href,
+      manualLink: target,
+      message: 'Trang đã chuyển. Đến trang mới.',
+    });
+    expect((await request.get(target, { maxRedirects: 0 })).status()).toBe(200);
+  });
+}
+
+for (const article of originalArticles) {
+  test(`the article template preserves ${article.id}`, async ({ page }) => {
+    const pathname = articleURL(article.id);
+    await openPage(page, pathname);
+    const title = `${article.title} — Tobirift`;
+    const canonical = new URL(pathname, productionOrigin).href;
+
+    await expect(page.locator('#article-title')).toHaveText(article.title);
+    await expect(page.locator('#article-date')).toHaveAttribute('datetime', article.date);
+    await expect(page.locator('#article-date')).toHaveText(article.date.split('-').reverse().join('/'));
+    await expect(page.locator('#article-category')).toHaveText(article.category);
+    await expect(page.locator('main').getByText(article.excerpt, { exact: true })).toBeVisible();
+    await expect(page.locator('.article-body > p')).toHaveCount(article.paragraphCount);
+    await expect(page.locator('.article-body > p').first()).toHaveText(article.firstParagraph);
+
+    await expect(page).toHaveTitle(title);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', article.excerpt);
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', title);
+    await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', article.excerpt);
+    await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute('content', article.date);
+    await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', canonical);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical);
+  });
+}
+
+test('an unknown article id shows the Vietnamese not-found state', async ({ page }) => {
+  await openPage(page, articleURL('khong-ton-tai'));
+  await expect(page.getByRole('heading', { name: 'Không tìm thấy bài viết.' })).toBeVisible();
+  await expect(page.locator('main a')).toHaveAttribute('href', '/bai-viet/');
+  await expect(page).toHaveTitle('Không tìm thấy bài viết — Tobirift');
+});
+
+test('legacy story, character, and chapter bookmarks retain their query parameters', async ({ page, baseURL }) => {
+  for (const [path, selector, title] of [
+    ['/story.html?id=doi-chong', '#story-title', /đổi chồng/i],
+    ['/characters.html?story=doi-chong', '#characters-story-title', /đổi chồng/i],
+    ['/read.html?story=doi-chong&tap=tap-1&chuong=chuong-2', '#chapter-title', /^Chương 2:/],
+  ]) {
+    await page.goto(path, { waitUntil: 'commit' });
+    await expect(page).toHaveURL(new URL('/truyen' + path, baseURL).href);
+    await expect(page.locator(selector)).toHaveText(title);
+  }
 });

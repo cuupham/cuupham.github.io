@@ -39,8 +39,8 @@ createServer(async (request, response) => {
     return;
   }
 
-  // Serve the root document and explicit file paths, with no catch-all fallback.
-  const file = resolve(root, '.' + (pathname === '/' ? '/index.html' : pathname));
+  // Serve a directory's index for trailing-slash URLs, as GitHub Pages does.
+  const file = resolve(root, '.' + (pathname.endsWith('/') ? pathname + 'index.html' : pathname));
   if (!file.startsWith(root + sep) || pathname.split('/').some(part => part.startsWith('.'))) {
     response.writeHead(404).end();
     return;
@@ -64,4 +64,4 @@ createServer(async (request, response) => {
   await pipeline(createReadStream(file), response).catch(error => {
     if (!request.destroyed) console.error(error);
   });
-}).listen(4173, '127.0.0.1');
+}).listen(Number(process.env.TOBIRIFT_TEST_PORT ?? 4173), '127.0.0.1');

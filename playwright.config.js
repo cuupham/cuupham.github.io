@@ -1,6 +1,7 @@
 const { defineConfig } = require('@playwright/test');
 
-const baseURL = 'http://127.0.0.1:4173';
+const port = process.env.TOBIRIFT_TEST_PORT ?? '4173';
+const baseURL = `http://127.0.0.1:${port}`;
 
 module.exports = defineConfig({
   testDir: 'tests',
