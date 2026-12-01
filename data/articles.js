@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "choi-ran-san-moi",
+    "title": "Chơi Rắn săn mồi giỏi hơn: mẹo cơ bản cho người mới",
+    "date": "2026-12-02",
+    "category": "Hướng dẫn chơi game",
+    "excerpt": "Tập rẽ sớm, quét bàn theo từng hàng và bám theo đuôi khi đường tới mồi bị chắn trong Rắn săn mồi trên Tobirift.",
+    "slug": "bai-viet-choi-ran-san-moi",
+    "href": "/bai-viet/bai-viet.html?bai=choi-ran-san-moi",
+    "body": [
+      "<p>Muốn chơi Rắn săn mồi giỏi hơn, hãy nhìn đường rẽ trước khi lao tới mồi. Khi rắn đã dài, đi qua lại theo từng hàng để chừa đường cho đầu rắn. Nếu thân chắn lối tới mồi, hãy men theo đuôi và chờ đường mở.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Bàn Rắn săn mồi nhìn từ trên xuống, có mũi tên chỉ đường đi qua lại theo các hàng song song từ mép bàn\"><figcaption>Đường đi qua lại theo từng hàng khi rắn đã dài.</figcaption></figure>",
+      "<h2>Điều khiển và chọn hướng rẽ</h2>",
+      "<p>Rắn dài 3 ô, xuất phát ở giữa bàn 20 × 20 và đi sang phải. Trong lúc đếm ngược 3–2–1, hãy nhìn khoảng trống phía trước đầu rắn để chọn chỗ rẽ. Rắn chỉ rẽ vuông góc với hướng đang đi, nên khi đi sang phải, hãy chọn lên hoặc xuống.</p>",
+      "<ul><li>Dùng phím mũi tên hoặc WASD trên máy tính.</li><li>Vuốt trực tiếp trên bàn theo hướng muốn rẽ.</li><li>Bấm nút chỉ hướng trên màn hình.</li></ul>",
+      "<h2>Tốc độ tăng theo điểm</h2>",
+      "<p>Mỗi mồi cho 1 điểm. Ban đầu rắn mất 135 mili giây để đi một ô, rồi thời gian này giảm 4 mili giây mỗi điểm, tới mức thấp nhất là 70 mili giây. Hãy chọn chỗ rẽ từ xa hơn khi rắn chạy nhanh, nhất là lúc đến gần tường.</p>",
+      "<h2>Quét bàn theo từng hàng</h2>",
+      "<p>Khi rắn dài, hãy bắt đầu từ một mép bàn và đi dọc theo một hàng trống. Gần đầu hàng, rẽ sang hàng kế bên rồi đi ngược lại. Cứ đi qua lại theo các hàng song song để thân rắn ít cắt ngang lối đầu rắn sắp đi.</p>",
+      "<p>Đầu rắn chạm tường hoặc đâm vào thân sẽ làm ván chơi kết thúc. Trước khi đổi hàng, nhìn ô sẽ rẽ vào và đoạn đường phía sau ô đó. Nếu thấy mồi ở giữa bàn, chỉ cắt qua khi còn lối thoát sau khi ăn.</p>",
+      "<h2>Bám đuôi khi đường bị chắn</h2>",
+      "<p>Ở bước không ăn mồi, đuôi rời ô đang chiếm nên đầu rắn có thể đi vào chính ô đó. Khi đường tới mồi bị thân chắn, hãy men theo đuôi cho đến khi có lối khác. Trước khi rẽ vào ô đuôi, nhìn tiếp ô kế bên để biết đầu rắn sẽ đi đâu sau đó.</p>",
+      "<h2>Tập rẽ sớm trong ván tới</h2>",
+      "<p>Mở <a href=\"/games/snake.html\">Rắn săn mồi trên Tobirift</a> và tập chọn chỗ rẽ khi đầu rắn còn cách mép bàn một đoạn. Sau vài ván tập rẽ ở các mép bàn khác nhau, xem mục Kỷ lục để biết điểm cao nhất đã lưu trong trình duyệt.</p>"
+    ]
+  },
+  {
     "id": "thoi-trang-toi-gian",
     "title": "Thời trang tối giản: ít đồ, mặc đẹp hơn",
     "date": "2026-12-01",
@@ -237,7 +262,7 @@ export const ARTICLES = [
     "body": [
       "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 590 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, một truyện có 6 tập, hai truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, hai truyện 6 tập, một truyện 7 tập.</aside>",
+      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, một truyện 6 tập, hai truyện 7 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
       "<p>Chín truyện, tám thể loại — mỗi truyện một câu chuyện riêng.</p>",
       "<ul><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
