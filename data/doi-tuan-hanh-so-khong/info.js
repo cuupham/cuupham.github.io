@@ -873,7 +873,13 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Đủ người không hết đường",
         "arc": "arc-04"
-      },
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Biên giới không cờ",
+    "cacChuong": [
       {
         "id": "chuong-121",
         "soChuong": 121,
