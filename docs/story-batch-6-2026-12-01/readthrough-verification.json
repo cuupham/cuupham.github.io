@@ -1,0 +1,222 @@
+{
+  "format": "agent-only",
+  "status": "OK",
+  "stories": {
+    "nguoi-vay-trong-luong": {
+      "coveredChapters": 120,
+      "fullTextChunks": [
+        {
+          "from": 1,
+          "through": 20,
+          "event": "item_4",
+          "logLine": 11,
+          "outputCharacters": 27770
+        },
+        {
+          "from": 21,
+          "through": 40,
+          "event": "item_5",
+          "logLine": 13,
+          "outputCharacters": 27733
+        },
+        {
+          "from": 41,
+          "through": 60,
+          "event": "item_6",
+          "logLine": 15,
+          "outputCharacters": 27916
+        },
+        {
+          "from": 61,
+          "through": 80,
+          "event": "item_7",
+          "logLine": 17,
+          "outputCharacters": 27698
+        },
+        {
+          "from": 81,
+          "through": 100,
+          "event": "item_9",
+          "logLine": 20,
+          "outputCharacters": 27747
+        },
+        {
+          "from": 101,
+          "through": 120,
+          "event": "item_10",
+          "logLine": 22,
+          "outputCharacters": 28758
+        }
+      ],
+      "eventLog": "/home/hatch/workspace/tobirift-batch-6-text/executor-events.jsonl",
+      "bibleReadthroughAndNext151": true,
+      "firstManuscriptEventLine": 25,
+      "readBeforeFirstManuscript": true
+    },
+    "hoc-vien-muoi-den": {
+      "coveredChapters": 120,
+      "fullTextChunks": [
+        {
+          "from": 1,
+          "through": 10,
+          "event": "item_4",
+          "logLine": 11,
+          "outputCharacters": 14536
+        },
+        {
+          "from": 11,
+          "through": 25,
+          "event": "item_5",
+          "logLine": 13,
+          "outputCharacters": 19863
+        },
+        {
+          "from": 26,
+          "through": 40,
+          "event": "item_6",
+          "logLine": 15,
+          "outputCharacters": 20865
+        },
+        {
+          "from": 41,
+          "through": 55,
+          "event": "item_7",
+          "logLine": 17,
+          "outputCharacters": 21389
+        },
+        {
+          "from": 56,
+          "through": 70,
+          "event": "item_9",
+          "logLine": 20,
+          "outputCharacters": 21081
+        },
+        {
+          "from": 71,
+          "through": 85,
+          "event": "item_10",
+          "logLine": 22,
+          "outputCharacters": 21445
+        },
+        {
+          "from": 86,
+          "through": 100,
+          "event": "item_11",
+          "logLine": 24,
+          "outputCharacters": 21831
+        },
+        {
+          "from": 101,
+          "through": 110,
+          "event": "item_12",
+          "logLine": 26,
+          "outputCharacters": 14761
+        },
+        {
+          "from": 111,
+          "through": 120,
+          "event": "item_13",
+          "logLine": 28,
+          "outputCharacters": 14837
+        }
+      ],
+      "eventLog": "/home/hatch/workspace/tobirift-batch-6-text/academy-events.jsonl",
+      "bibleReadthroughAndNext151": true,
+      "firstManuscriptEventLine": 30,
+      "readBeforeFirstManuscript": true
+    },
+    "doi-tuan-hanh-so-khong": {
+      "coveredChapters": 120,
+      "fullTextChunks": [
+        {
+          "from": 1,
+          "through": 10,
+          "event": "item_4",
+          "logLine": 11,
+          "outputCharacters": 12846
+        },
+        {
+          "from": 11,
+          "through": 20,
+          "event": "item_5",
+          "logLine": 13,
+          "outputCharacters": 13015
+        },
+        {
+          "from": 21,
+          "through": 30,
+          "event": "item_6",
+          "logLine": 15,
+          "outputCharacters": 13402
+        },
+        {
+          "from": 31,
+          "through": 40,
+          "event": "item_7",
+          "logLine": 17,
+          "outputCharacters": 13994
+        },
+        {
+          "from": 41,
+          "through": 50,
+          "event": "item_8",
+          "logLine": 19,
+          "outputCharacters": 14009
+        },
+        {
+          "from": 51,
+          "through": 60,
+          "event": "item_10",
+          "logLine": 22,
+          "outputCharacters": 14348
+        },
+        {
+          "from": 61,
+          "through": 70,
+          "event": "item_11",
+          "logLine": 24,
+          "outputCharacters": 14125
+        },
+        {
+          "from": 71,
+          "through": 80,
+          "event": "item_12",
+          "logLine": 26,
+          "outputCharacters": 14415
+        },
+        {
+          "from": 81,
+          "through": 90,
+          "event": "item_13",
+          "logLine": 28,
+          "outputCharacters": 14595
+        },
+        {
+          "from": 91,
+          "through": 100,
+          "event": "item_14",
+          "logLine": 30,
+          "outputCharacters": 14356
+        },
+        {
+          "from": 101,
+          "through": 110,
+          "event": "item_15",
+          "logLine": 32,
+          "outputCharacters": 14803
+        },
+        {
+          "from": 111,
+          "through": 120,
+          "event": "item_16",
+          "logLine": 34,
+          "outputCharacters": 15204
+        }
+      ],
+      "eventLog": "/home/hatch/workspace/tobirift-batch-6-text/squad-events.jsonl",
+      "bibleReadthroughAndNext151": true,
+      "firstManuscriptEventLine": 36,
+      "readBeforeFirstManuscript": true
+    }
+  }
+}

@@ -59,11 +59,13 @@ checkpoint: eachBIBLE.md batch5-readthrough+next-ch121; ch1-90byte-identicaltoba
 verify: STORY_EXPECTED_CHAPTERS=120 STORY_NEW_FIRST=91 node tools/story-batch/verify.mjs; sameenvforbrowser-verify.mjs NODE_MODULES EVIDENCE_DIR; report docs/story-batch-5-2026-12-01/REPORT.md
 browser-qa-navigation: Chromiumrapidnavigationmayreturnnet::ERR_ABORTED; harnessretriesONLYthaterror≤3attempts/100ms; logs retries; allrenderedtext/nav/HTTP/pageerror/assertionsstillmandatory; othererrorsfailimmediately
 
-## Serial continuation (2026-12-01 batch-6; partial text checkpoint)
-current-plan: series.json/info.js each300target/10arcs; arcs01-08 unchanged; arcs09-10 postsettlement duties; prior240/8 notes historical
-current-published: nguoi-vay-trong-luong150; hoc-vien-muoi-den120; doi-tuan-hanh-so-khong120; serial390/allsite420; batch6added30of90required; remaining60NOTauthored
-current-continuity: weightBIBLE batch6-readthrough1-120+next-ch151; salt/squad next-ch121 remain controlling/noch121/no1-120readthroughclaimforthisbatch; doNOTskiprequiredreadbeforeauthoring
-registry: STORIES.cacTap indirection unchanged; chapterlists only info.js.tap1.cacChuong; TRANG_THAI.DANG_RA+actualcapNhat2026-12-01 retained
-verify-defaults:150chapters/300target/10arcs/newfirst121; configurable STORY_EXPECTED_CHAPTERS/STORY_EXPECTED_TARGET/STORY_EXPECTED_ARCS/STORY_NEW_FIRST; STORY_CHAPTER_COUNTS explicit JSON per-id counts for partialcheckpointaudit ONLY/defaultfullbatchstillstrict
-partial-qa: STORY_CHAPTER_COUNTS='{"nguoi-vay-trong-luong":150,"hoc-vien-muoi-den":120,"doi-tuan-hanh-so-khong":120}' node tools/story-batch/verify.mjs; samecountmap+TOBIRIFT_QA_ROOT for browser-verify.mjs; passingpartialmapdoesNOTmean150eachcomplete
-handoff: docs/story-batch-6-2026-12-01/REPORT.md; external /home/hatch/workspace/tobirift-batch-6-text/; localonly/nopush/nomerge; mergebatch6AFTERbatch5/retainbothregistryimageupdatesifconflicts
+## Serial continuation (2026-12-01 batch-6; text phase)
+current-plan: all3series.json/info.js target300/10arcs; arcs01-08unchanged;09-10postsettlementduties;previous240/8notes historical
+current-published: same3serials/ch121-150arc05/30newEACH; cumulative150/150/150=450serial+30legacy=480allsite; no futureoutlinechapterlinks
+length-policy: ch121+700-800noiDungUnicodeWSwords/~750Vietnamesesyllabicwords; ch1-120retainoriginal~300length/BYTEIDENTICALINCLUDINGartmetadata; no rewriteforlength
+continuity: all3BIBLE batch6-readthrough(full1-120+bible+arcsbefore121)+next-ch151; rank/debt/injury/authority/handoffledgerspersist; no instantmedicalrecovery/no imagegeneration
+registry: STORIES.cacTap indirection unchanged; chapterlists only info.js.tap1.cacChuong; TRANG_THAI.DANG_RA+actualcapNhat2026-12-01retained
+verify-defaults:150chapters/target300/10arcs/newfirst121; node tools/story-batch/verify.mjs; exact90wordcounts+360chapter/383assetfreeze+old8arcs checks in docs/story-batch-6-2026-12-01/
+browser: STORY_RENDER_FIRST=120+TOBIRIFT_QA_ROOT=EXTERNAL_BUILD node tools/story-batch/browser-verify.mjs EXTERNAL_NODE_MODULES EXTERNAL_EVIDENCE; 90new+3oldboundary×4variants; TOC150+gateway+prev-next+navTruyện;64axeAA/14manualscreenshots
+partial-audit: STORY_CHAPTER_COUNTS explicitJSONmap onlyforunfinishedcheckpoints; defaultstrict150each; neverinferacceptancefromactualcounts; checkpoint30historicalevidenceexternalonly
+handoff: docs/story-batch-6-2026-12-01/REPORT.md; external /home/hatch/workspace/tobirift-batch-6-text/; localonly/nopush/nomerge; mergebatch6AFTERbatch5/retainbothlaterregistryimageupdates+textmetadataifconflicts

@@ -17,24 +17,24 @@
     {
       "id": "hoc-vien-muoi-den",
       "title": "Học Viện Muối Đen",
-      "chapters": 120,
-      "words": 36835,
-      "addedChapters": 0,
-      "addedWords": 0,
+      "chapters": 150,
+      "words": 60304,
+      "addedChapters": 30,
+      "addedWords": 23469,
       "chapterMin": 273,
-      "chapterMax": 347,
+      "chapterMax": 800,
       "cover": "assets/images/covers/hoc-vien-muoi-den.webp",
       "target": 300
     },
     {
       "id": "doi-tuan-hanh-so-khong",
       "title": "Đội Tuần Hành Số Không",
-      "chapters": 120,
-      "words": 36699,
-      "addedChapters": 0,
-      "addedWords": 0,
+      "chapters": 150,
+      "words": 59774,
+      "addedChapters": 30,
+      "addedWords": 23075,
       "chapterMin": 269,
-      "chapterMax": 338,
+      "chapterMax": 797,
       "cover": "assets/images/covers/doi-tuan-hanh-so-khong.webp",
       "target": 300
     }
@@ -189,10 +189,310 @@
       "story": "nguoi-vay-trong-luong",
       "chapter": 150,
       "words": 706
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 121,
+      "words": 742
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 122,
+      "words": 744
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 123,
+      "words": 752
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 124,
+      "words": 759
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 125,
+      "words": 765
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 126,
+      "words": 795
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 127,
+      "words": 788
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 128,
+      "words": 794
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 129,
+      "words": 794
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 130,
+      "words": 795
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 131,
+      "words": 799
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 132,
+      "words": 773
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 133,
+      "words": 796
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 134,
+      "words": 765
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 135,
+      "words": 784
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 136,
+      "words": 795
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 137,
+      "words": 787
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 138,
+      "words": 797
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 139,
+      "words": 796
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 140,
+      "words": 800
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 141,
+      "words": 785
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 142,
+      "words": 773
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 143,
+      "words": 784
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 144,
+      "words": 798
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 145,
+      "words": 787
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 146,
+      "words": 774
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 147,
+      "words": 781
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 148,
+      "words": 799
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 149,
+      "words": 790
+    },
+    {
+      "story": "hoc-vien-muoi-den",
+      "chapter": 150,
+      "words": 778
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 121,
+      "words": 762
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 122,
+      "words": 765
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 123,
+      "words": 772
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 124,
+      "words": 754
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 125,
+      "words": 768
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 126,
+      "words": 756
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 127,
+      "words": 758
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 128,
+      "words": 745
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 129,
+      "words": 756
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 130,
+      "words": 773
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 131,
+      "words": 768
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 132,
+      "words": 767
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 133,
+      "words": 760
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 134,
+      "words": 767
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 135,
+      "words": 765
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 136,
+      "words": 762
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 137,
+      "words": 775
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 138,
+      "words": 770
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 139,
+      "words": 758
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 140,
+      "words": 768
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 141,
+      "words": 778
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 142,
+      "words": 766
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 143,
+      "words": 766
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 144,
+      "words": 782
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 145,
+      "words": 794
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 146,
+      "words": 769
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 147,
+      "words": 785
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 148,
+      "words": 794
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 149,
+      "words": 775
+    },
+    {
+      "story": "doi-tuan-hanh-so-khong",
+      "chapter": 150,
+      "words": 797
     }
   ],
   "registryStories": 9,
-  "registryChapterLinks": 420,
+  "registryChapterLinks": 480,
   "staticRefs": 384,
   "status": "OK"
 }

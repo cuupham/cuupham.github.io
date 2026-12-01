@@ -2,7 +2,7 @@
   "format": "agent-only",
   "status": "OK",
   "exitCode": 0,
-  "command": "/home/hatch/workspace/tobirift-qa-tools/node_modules/.bin/esbuild src/pages/*.js --bundle --format=esm --splitting --platform=browser --target=es2022 --log-level=warning --outdir=/home/hatch/workspace/tobirift-batch-6-text/build/src/pages",
+  "command": "/home/hatch/workspace/tobirift-qa-tools/node_modules/.bin/esbuild src/pages/articles.js src/pages/characters.js src/pages/game-2048.js src/pages/games.js src/pages/home.js src/pages/memory.js src/pages/read.js src/pages/snake.js src/pages/stories.js src/pages/story.js src/pages/tetris.js --bundle --format=esm --splitting --platform=browser --target=es2022 --log-level=warning --outdir=/home/hatch/workspace/tobirift-batch-6-text/build/src/pages",
   "logBytes": 0,
   "staging": "/home/hatch/workspace/tobirift-batch-6-text/build",
   "appManifest": "none/staticESM",
