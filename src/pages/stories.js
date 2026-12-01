@@ -67,10 +67,9 @@ function taoCard(truyen, soChuong) {
   return li;
 }
 
-const soChuongTheoTruyen = new Map();
-for (const truyen of STORIES) {
-  soChuongTheoTruyen.set(truyen.id, await demChuongTrongMucLuc(truyen));
-}
+const soChuongTheoTruyen = new Map(await Promise.all(
+  STORIES.map(async (truyen) => [truyen.id, await demChuongTrongMucLuc(truyen)]),
+));
 
 function render() {
   loading.hidden = true;

@@ -18,18 +18,30 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
   <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     try {
-      var tobiriftTheme = localStorage.getItem('tobirift-theme');
-      if (tobiriftTheme) {
-        document.documentElement.dataset.theme = tobiriftTheme;
-      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.documentElement.dataset.theme = 'dark';
-      }
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
     } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/games.css">
   <link rel="stylesheet" href="assets/styles/snake.css">
@@ -76,7 +88,7 @@
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
   </main>
-  <footer class="site-footer shell" data-reveal>
+  <footer class="site-footer shell">
     <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
     <nav class="site-nav" aria-label="Điều hướng cuối trang">
       <a href="stories.html">Truyện</a>

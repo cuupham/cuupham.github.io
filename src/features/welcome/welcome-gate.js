@@ -1,4 +1,5 @@
 const REVEALING_CLASS = 'is-revealing';
+const SEEN_KEY = 'tobirift:welcome-seen';
 
 export class WelcomeGate {
   #visitId = 0;
@@ -15,6 +16,23 @@ export class WelcomeGate {
         this.#enter();
       });
     });
+    this.welcome.querySelector('.welcome-skip').addEventListener('click', () => this.#markSeen());
+  }
+
+  get seen() {
+    try {
+      return localStorage.getItem(SEEN_KEY) === 'true';
+    } catch {
+      return false;
+    }
+  }
+
+  replay() {
+    try {
+      localStorage.removeItem(SEEN_KEY);
+    } catch {}
+    this.show();
+    this.welcome.querySelector('.welcome-action [data-enter]').focus();
   }
 
   show() {
@@ -42,11 +60,24 @@ export class WelcomeGate {
       if (visit !== this.#visitId) return;
     }
 
+    this.#markSeen();
+    this.dismiss();
+    this.library.querySelector('h1').focus();
+  }
+
+  dismiss() {
+    this.#visitId += 1;
+    this.#entering = false;
     this.scene.stop();
     this.welcome.hidden = true;
     this.library.hidden = false;
     this.#resetReveal();
-    this.library.querySelector('h1').focus();
+  }
+
+  #markSeen() {
+    try {
+      localStorage.setItem(SEEN_KEY, 'true');
+    } catch {}
   }
 
   #reveal(progress, origin) {

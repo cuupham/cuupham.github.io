@@ -4,13 +4,14 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoBiaTruyen } from '../features/cover/cover.js';
 import { getResume, clearProgress, isChapterRead } from '../features/novel/progress.js';
-import { loadStoryInfo, layCacTap, urlNhanVat, urlDocChuong, nhanTap, nhanChuong } from '../features/novel/story-data.js';
+import { loadStoryInfo, layCacTap, urlTruyen, urlNhanVat, urlDocChuong, nhanTap, nhanChuong } from '../features/novel/story-data.js';
 
 initThemeToggle();
 initReveal();
 
 const params = new URLSearchParams(location.search);
-const storyId = params.get('id') || document.body.dataset.storyId || '';
+const staticStoryId = document.body.dataset.storyId;
+const storyId = staticStoryId || params.get('id') || '';
 
 const titleEl = document.querySelector('#story-title');
 const statusEl = document.querySelector('#story-status');
@@ -36,6 +37,28 @@ if (!story) {
   document.querySelector('#story-genre').textContent = story.theLoai;
 
   document.title = `${story.tieuDe} — Tobirift`;
+  if (!staticStoryId) {
+    // Generated story pages supply crawler metadata. Legacy query URLs keep working
+    // and declare their corresponding static page as canonical.
+    const ogURL = document.querySelector('meta[property="og:url"]');
+    const canonical = document.createElement('link');
+    canonical.rel = 'canonical';
+    canonical.href = new URL(urlTruyen(story.id), ogURL.content).href;
+    document.head.append(canonical);
+
+    const metadata = {
+      'og:url': canonical.href,
+      'og:title': document.title,
+      'og:description': story.tomTat,
+      'og:image': new URL(story.bia, canonical.href).href,
+      'og:image:width': story.biaMeta.width,
+      'og:image:height': story.biaMeta.height,
+    };
+    for (const [property, content] of Object.entries(metadata)) {
+      document.querySelector(`meta[property="${property}"]`).content = content;
+    }
+    document.querySelector('meta[name="description"]').content = story.tomTat;
+  }
   titleEl.textContent = story.tieuDe;
   statusEl.textContent = TRANG_THAI_LABEL[story.trangThai] || story.trangThai;
   statusEl.classList.add(`badge-${story.trangThai}`);

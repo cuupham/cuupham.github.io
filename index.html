@@ -18,21 +18,32 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
   <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     try {
-      var tobiriftTheme = localStorage.getItem('tobirift-theme');
-      if (tobiriftTheme) {
-        document.documentElement.dataset.theme = tobiriftTheme;
-      } else if (matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.documentElement.dataset.theme = 'dark';
-      }
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
     } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/home.css">
-  <link rel="stylesheet" href="assets/styles/games.css">
   <script type="module" src="src/pages/home.js"></script>
   <noscript><style>#library[hidden] { display: block !important; }</style></noscript>
   <script type="application/ld+json">
@@ -71,11 +82,12 @@
       <header class="site-header shell">
         <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
         <nav class="site-nav" aria-label="Điều hướng chính">
+          <a href="./" aria-current="page">Trang chủ</a>
           <a href="stories.html">Truyện</a>
           <a href="games.html">Game</a>
           <a href="bai-viet.html">Bài viết</a>
-          <a href="#ve">Về Tobirift</a>
         </nav>
+        <a class="header-label" href="./">Về trang chủ</a>
         <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
       </header>
       <div class="library-content shell">
@@ -86,8 +98,8 @@
             <img class="gateway-image" src="assets/images/gateway/truyen.webp" alt="">
             <div class="gateway-body">
               <h2 class="gateway-title">Truyện</h2>
-              <span class="stat-chip">6 truyện · 30 chương</span>
-              <span class="gateway-desc">Sáu truyện, mỗi truyện một tập với năm chương có nội dung.</span>
+              <span class="stat-chip">9 truyện · 120 chương</span>
+              <span class="gateway-desc">Chọn truyện theo tên, thể loại hoặc trạng thái.</span>
               <span class="gateway-arrow" aria-hidden="true">→</span>
             </div>
           </a>
@@ -104,7 +116,7 @@
             <img class="gateway-image" src="assets/images/gateway/bai-viet.webp" alt="">
             <div class="gateway-body">
               <h2 class="gateway-title">Bài viết</h2>
-              <span class="stat-chip">1 bài viết</span>
+              <span class="stat-chip">5 bài viết</span>
               <span class="gateway-desc">Bài viết về Tobirift và hướng dẫn dùng web.</span>
               <span class="gateway-arrow" aria-hidden="true">→</span>
             </div>
@@ -113,16 +125,17 @@
 
         <section class="library-section" id="ve" aria-labelledby="ve-title" data-reveal>
           <h2 id="ve-title">Về Tobirift<span>.</span></h2>
-          <p>Tobirift là nơi chủ site gom lại những gì mình làm ra: sáu truyện đã có chương để đọc, vài game nhỏ chơi ngay trên trình duyệt, cùng các bài viết và ý tưởng thử nghiệm sẽ dần xuất hiện thêm. Mã nguồn và các dự án khác của chủ site có thể xem công khai trên <a href="https://github.com/cuupham">GitHub</a>.</p>
+          <p>Tobirift là nơi chủ site gom lại những gì mình làm ra: 9 truyện với 120 chương để đọc, vài game nhỏ chơi ngay trên trình duyệt, cùng các bài viết và ý tưởng thử nghiệm sẽ dần xuất hiện thêm. Mã nguồn và các dự án khác của chủ site có thể xem công khai trên <a href="https://github.com/cuupham">GitHub</a>.</p>
         </section>
+        <button class="quiet-link" id="welcome-replay" type="button" hidden>Xem lại lời chào</button>
       </div>
-      <footer class="site-footer shell" data-reveal>
+      <footer class="site-footer shell">
         <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
         <nav class="site-nav" aria-label="Điều hướng cuối trang">
           <a href="stories.html">Truyện</a>
           <a href="games.html">Game</a>
           <a href="bai-viet.html">Bài viết</a>
-          <a href="#ve">Về Tobirift</a>
+          <a href="index.html#ve">Về Tobirift</a>
         </nav>
         <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
         <p>© <span data-year>2026</span> Tobirift</p>

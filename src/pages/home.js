@@ -8,11 +8,35 @@ const welcome = document.querySelector('#welcome');
 const library = document.querySelector('#library');
 const scene = new WelcomeScene(welcome.querySelector('.welcome-scene'));
 const gate = new WelcomeGate(welcome, library, scene);
+const about = document.querySelector('#ve');
+const replay = document.querySelector('#welcome-replay');
 
-gate.show();
+function showAbout() {
+  if (location.hash !== '#ve') return false;
+  gate.dismiss();
+  about.scrollIntoView();
+  return true;
+}
+
+if (!showAbout()) {
+  if (gate.seen) gate.dismiss();
+  else gate.show();
+}
+
+replay.hidden = false;
+replay.addEventListener('click', () => {
+  if (location.hash === '#ve') {
+    const url = new URL(location.href);
+    url.hash = '';
+    history.replaceState(history.state, '', url);
+  }
+  gate.replay();
+});
+window.addEventListener('hashchange', showAbout);
+
 initThemeToggle();
 initReveal();
 watchLocalLisa();
 window.addEventListener('pageshow', event => {
-  if (event.persisted) gate.show();
+  if (event.persisted && !welcome.hidden && !showAbout() && gate.seen) gate.dismiss();
 });
