@@ -1210,6 +1210,36 @@ export const STORY_INFO = {
         "soChuong": 175,
         "tieuDe": "Một nguồn đặt giữa ba người",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Lượt kiểm sau chiếc khăn phủ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Phiếu thứ sáu không đổi phiếu cũ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Người đầu tiên không mang gia phả",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Tiền công trên tờ giấy của cha",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Bảy tấm biển được cất xuống",
+        "arc": "arc-06"
       }
     ]
   }
