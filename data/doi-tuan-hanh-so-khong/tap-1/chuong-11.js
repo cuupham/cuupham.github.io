@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cậu xin lỗi vì suýt giật giấy. Rào gấp phụ lục vào túi áo, làm dấu ngày mai tập sớm. Chuyện không kết thúc bằng một bài diễn văn; họ còn phải học cách nhìn cờ mới ở đúng nơi giữa sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rào nêu yêu cầu tín hiệu ở bàn đăng ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

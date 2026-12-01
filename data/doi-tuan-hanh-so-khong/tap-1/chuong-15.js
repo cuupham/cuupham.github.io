@@ -12,3 +12,18 @@ export const CHUONG = {
     "Bãi khóa giàn trước khi trời tối. Cả ba đồng ý nghỉ dù lượt cuối vừa tốt. Ông bảo buổi tập nên kết thúc khi còn nhớ mình làm đúng ra sao, không nhất thiết lúc kiệt sức đến mức quên hết đường về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực tập chọn đỡ hoặc tránh túi đệm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

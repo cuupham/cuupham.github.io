@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều đó họ đi hết bài mà chén không đổ, chậm hơn Hổ Phách rất nhiều. Khiết giơ ngón cái từ sân bên kia, không cười lớn. Dực đáp bằng dấu cảm ơn Rào dạy. Cậu chưa thích Khiết. Cậu bắt đầu tin đối thủ có thể khiến mình tiến bộ mà không cần biến thành kẻ xấu trong câu chuyện của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khiết hỏi Dực về chiếc đệm tập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

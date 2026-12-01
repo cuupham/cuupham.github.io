@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, lá cờ trắng lên lại trước căn chòi của Bãi. Một nếp gấp bùn chưa giặt sạch chạy ngang số không. Dực định chà, rồi để nó khô thêm vì vải đã sờn. Ngày mai họ sẽ bước vào sân với cờ còn dùng được, không cần cờ hoàn hảo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba thành viên trình hồ sơ ở phòng ban giải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

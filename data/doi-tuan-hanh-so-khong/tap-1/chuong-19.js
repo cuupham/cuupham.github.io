@@ -12,3 +12,18 @@ export const CHUONG = {
     "Sáng sau Bãi mang cháo cùng biên bản đủ dấu. Không có lời khen công trạng. Có chỉ định nghỉ thêm nửa ngày và giờ nộp đơn khiếu nại. Dực ăn hết, thấy mình vẫn muốn đấu, nhưng không còn muốn dùng những người vừa cứu làm lý do để được đánh khi tay chưa hết run."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực kê ghế cho đồng đội nghỉ ở phòng y tế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

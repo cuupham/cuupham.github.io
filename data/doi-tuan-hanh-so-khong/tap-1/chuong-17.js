@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đêm, một tín hiệu cứu màu xanh lóe lên ở trạm bến ngoài. Nếu Rào không đứng đúng góc nhìn, họ đã không thấy. Dực quay sang Bãi, chờ lệnh. Lần đầu cậu không chạy trước, dù trong ngực đã căng như dây giật giàn cát."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội kiểm tra ba bộ cứu hiệu trong hòm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

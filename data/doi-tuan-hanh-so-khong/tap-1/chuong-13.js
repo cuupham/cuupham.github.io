@@ -12,3 +12,18 @@ export const CHUONG = {
     "Bãi cho cả ba ăn rồi mới họp. Ông nhắc đây là vòng chia bảng, họ còn lượt sau; không ai cần thắng lại trận đã hết bằng tranh cãi. Dực gác tay lên túi đá, lần đầu thấy đầy sức trong người cũng có thể là cách rõ nhất chứng minh mình đã làm sai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội Số Không chuẩn bị vào sân ba cổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
