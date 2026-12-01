@@ -234,6 +234,66 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Đề nghị có giá một học bổng",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Viên trữ được niêm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Căn phòng giữ mùa đông",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Người ở phía bên kia cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Bữa tối nhà tài trợ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Bảng số ở nhà ăn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Phần mất phải mang tên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Người hỏi và người trả lời",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Lời sửa ở cuối trang",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Chấp Bút không có pháo sáng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Học kỳ có biển",
+        "arc": "arc-01"
       }
     ]
   }
