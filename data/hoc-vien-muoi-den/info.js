@@ -480,7 +480,13 @@ export const STORY_INFO = {
         "soChuong": 60,
         "tieuDe": "Hành lý cho một bài luận",
         "arc": "arc-02"
-      },
+      }
+    ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Giải luận thức",
+    "cacChuong": [
       {
         "id": "chuong-61",
         "soChuong": 61,
