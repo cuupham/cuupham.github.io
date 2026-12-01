@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lật thẻ nhớ: lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Lật thẻ nhớ | Tobirift">
+  <meta property="og:description" content="Lật thẻ nhớ: lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.">
+  <meta property="og:image" content="https://cuupham.github.io/assets/rig-lab/lisa-idle.webp">
+  <meta property="og:image:width" content="695">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:url" content="https://cuupham.github.io/games/memory.html">
+  <title>Lật thẻ nhớ | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/memory.css">
+  <script type="module" src="/src/pages/memory.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game" aria-labelledby="game-title" tabindex="-1">
+      <div class="game-heading">
+        <h1 id="game-title">Lật thẻ nhớ<span>.</span></h1>
+      </div>
+      <div class="hud hud--memory" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Lượt lật</span><output id="moves">0</output></p>
+        <p class="stat-chip"><span>Thời gian</span><output id="time">0:00</output></p>
+        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">chưa có</output></p>
+      </div>
+      <div class="play-area">
+        <div class="memory-board" id="memory-board" role="group" aria-label="Bàn thẻ nhớ 4 nhân 4"></div>
+        <div class="game-overlay" id="game-overlay" hidden>
+          <div class="overlay-panel">
+            <p id="overlay-title" role="status"></p>
+            <p class="overlay-sub" id="overlay-sub"></p>
+            <button class="button" id="overlay-action" type="button">Bắt đầu</button>
+          </div>
+        </div>
+      </div>
+      <p class="game-hint">Nhấn vào một thẻ để lật. Lật hai thẻ giống nhau để giữ lại; lật sai sẽ úp lại sau một lúc. Tìm đủ 8 cặp để thắng.</p>
+      <div class="game-actions">
+        <button class="button" id="restart" type="button" hidden>Chơi lại</button>
+      </div>
+      <p id="game-status" role="status"></p>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>

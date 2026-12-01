@@ -2,109 +2,11 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tetris: xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Tobirift">
-  <meta property="og:title" content="Tetris | Tobirift">
-  <meta property="og:description" content="Tetris: xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.">
-  <meta property="og:image" content="https://cuupham.github.io/assets/rig-lab/lisa-idle.webp">
-  <meta property="og:image:width" content="695">
-  <meta property="og:image:height" content="1024">
-  <meta property="og:url" content="https://cuupham.github.io/tetris.html">
-  <title>Tetris | Tobirift</title>
-  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
-  <script>
-    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    try {
-      var savedTheme = localStorage.getItem('tobirift-theme');
-      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
-    } catch (e) {}
-    document.documentElement.dataset.theme = tobiriftTheme;
-    if (document.documentElement.hasAttribute('data-reader')) {
-      try {
-        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
-        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
-          document.documentElement.dataset.readerTheme = readerTheme;
-        }
-      } catch (e) {}
-    }
-  </script>
-  <meta name="color-scheme" content="light dark">
-  <style>
-    html { background: #f5f7fb; color-scheme: light; }
-    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
-    @media (prefers-color-scheme: dark) {
-      html:not([data-theme="light"]) { background: #0e1626; }
-    }
-  </style>
-  <link rel="stylesheet" href="assets/styles/novel-fonts.css">
-  <link rel="stylesheet" href="assets/styles/base.css">
-  <link rel="stylesheet" href="assets/styles/games.css">
-  <link rel="stylesheet" href="assets/styles/tetris.css">
-  <script type="module" src="src/pages/tetris.js"></script>
+  <meta http-equiv="refresh" content="0; url=/games/tetris.html">
+  <link rel="canonical" href="https://cuupham.github.io/games/tetris.html">
+  <title>Trang đã chuyển — Tobirift</title>
 </head>
 <body>
-  <header class="site-header shell">
-    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
-    <nav class="site-nav" aria-label="Điều hướng chính">
-      <a href="./">Trang chủ</a>
-      <a href="stories.html">Truyện</a>
-      <a href="games.html" aria-current="page">Game</a>
-      <a href="bai-viet.html">Bài viết</a>
-    </nav>
-    <a class="header-label" href="./">Về trang chủ</a>
-    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
-  </header>
-  <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1">
-      <div class="game-heading">
-        <h1 id="game-title">Tetris<span>.</span></h1>
-      </div>
-      <div class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
-        <p class="stat-chip"><span>Hàng đã xóa</span><output id="lines">0</output></p>
-        <p class="stat-chip"><span>Cấp</span><output id="level">1</output></p>
-      </div>
-      <div class="play-area tetris-play-area">
-        <canvas id="board-tetris" aria-label="Bàn chơi Tetris, 10 cột nhân 20 hàng"></canvas>
-        <div class="game-overlay" id="game-overlay" hidden>
-          <div class="overlay-panel">
-            <p id="overlay-title" role="status"></p>
-            <p class="overlay-sub" id="overlay-sub"></p>
-            <button class="button" id="overlay-action" type="button">Bắt đầu</button>
-          </div>
-        </div>
-      </div>
-      <p class="game-hint">Mũi tên trái/phải hoặc A/D để di chuyển, mũi tên xuống hoặc S để rơi nhanh, mũi tên lên hoặc X để xoay, Space để rơi ngay, P để tạm dừng. Trên điện thoại thì vuốt hoặc dùng nút bấm bên dưới, chạm vào bàn chơi để xoay.</p>
-      <fieldset class="direction-pad" id="direction-pad" aria-label="Điều khiển Tetris" disabled>
-        <button type="button" data-action="rotate" aria-label="Xoay khối">↻</button>
-        <button type="button" data-action="left" aria-label="Sang trái">←</button>
-        <button type="button" data-action="down" aria-label="Rơi nhanh">↓</button>
-        <button type="button" data-action="right" aria-label="Sang phải">→</button>
-      </fieldset>
-      <div class="game-actions">
-        <button class="button" id="hard-drop" type="button">Rơi ngay</button>
-        <button class="button" id="restart" type="button">Chơi lại</button>
-      </div>
-      <p id="game-status" role="status"></p>
-      <noscript>Cần bật JavaScript để chơi.</noscript>
-    </section>
-  </main>
-  <footer class="site-footer shell">
-    <a class="wordmark" href="./"><img src="assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
-    <nav class="site-nav" aria-label="Điều hướng cuối trang">
-      <a href="stories.html">Truyện</a>
-      <a href="games.html" aria-current="page">Game</a>
-      <a href="bai-viet.html">Bài viết</a>
-      <a href="index.html#ve">Về Tobirift</a>
-    </nav>
-    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
-    <p>© <span data-year>2026</span> Tobirift</p>
-  </footer>
+  <p>Trang đã chuyển. <a href="/games/tetris.html">Đến trang mới</a>.</p>
 </body>
 </html>
