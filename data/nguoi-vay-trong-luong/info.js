@@ -44,7 +44,7 @@ export const STORY_INFO = {
     "Kha — Miên: bạn nghề dây neo",
     "Kha — Du: đối tượng kiểm tra và thanh tra tập sự"
   ],
-  "mucTieuChuong": 240,
+  "mucTieuChuong": 300,
   "cacArc": [
     {
       "id": "arc-01",
@@ -109,6 +109,22 @@ export const STORY_INFO = {
       "denChuong": 240,
       "suKien": "Đưa đảo hạ dần lên nền đá; phản công chủ Thượng khố; hệ cân mở; kết đời Kha ở thế giới mới.",
       "tienTrien": "Không thần hóa; chia tải hạ cánh, tàn tật tay trái vĩnh viễn."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Những người giữ nền",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Sau cuộc hạ đảo và đời Kha khép lại, Miên cùng các hội địa phương giải quyết tranh chấp đất định cư, bảo trì hệ cân mở và quyền của những người chưa thể rời bến treo.",
+      "tienTrien": "Di sản phép được kiểm bằng sổ công khai; không hồi sinh Kha, không xóa tổn thương hay nghĩa vụ bảo trì."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Đường đi của người ở lại",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Thế hệ học nghề mới nhận các trạm cân; Miên hoàn tất bàn giao đường cứu hộ, dân đảo tự quyết quy chế nền chung và giữ lối về cho cộng đồng sống trên cao.",
+      "tienTrien": "Truyền nghề và trách nhiệm hữu hạn; chấp thuận từng cộng đồng, không quyền năng thay thế lựa chọn con người."
     }
   ],
   "tap1": {
@@ -852,6 +868,66 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Nguồn cước ở phía sau lưng",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Đêm thứ ba không có giường",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Cầu thang chỉ đủ một vai",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Mặt bàn bên giường bệnh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Khóa trên cửa nhà trú",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Một bao kê đi lạc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Lá thư không mang phù hiệu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Những ô chưa có tên đảo",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Chuyến xe tới phòng khám",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Người giữ đường cũng cần được chọn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Hai con dấu trên một chìa khóa",
+        "arc": "arc-05"
       }
     ]
   }
