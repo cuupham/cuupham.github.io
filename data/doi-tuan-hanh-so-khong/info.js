@@ -1401,6 +1401,36 @@ export const STORY_INFO = {
         "soChuong": 205,
         "tieuDe": "Năm chiếc bát ở lại qua đêm",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-206",
+        "soChuong": 206,
+        "tieuDe": "Buổi sáng bắt đầu bằng ca nghỉ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-207",
+        "soChuong": 207,
+        "tieuDe": "Cánh cửa không được mở bằng tiếng gọi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-208",
+        "soChuong": 208,
+        "tieuDe": "Mười hai người, hai giờ đến",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-209",
+        "soChuong": 209,
+        "tieuDe": "Những lá cờ tự giữ phần đường",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-210",
+        "soChuong": 210,
+        "tieuDe": "Một khoảng nghỉ có đầu bên kia",
+        "arc": "arc-07"
       }
     ]
   }
