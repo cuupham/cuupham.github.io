@@ -1,0 +1,40 @@
+{
+  "format": "agent-only",
+  "wordCountMethod": "noiDung only; Unicode whitespace-separated tokens (Vietnamese syllabic word count)",
+  "stories": [
+    {
+      "id": "nguoi-vay-trong-luong",
+      "title": "Người Vay Trọng Lượng",
+      "chapters": 30,
+      "words": 9011,
+      "chapterMin": 274,
+      "chapterMax": 359,
+      "cover": "assets/images/covers/nguoi-vay-trong-luong.webp",
+      "target": 240
+    },
+    {
+      "id": "hoc-vien-muoi-den",
+      "title": "Học Viện Muối Đen",
+      "chapters": 30,
+      "words": 8744,
+      "chapterMin": 273,
+      "chapterMax": 320,
+      "cover": "assets/images/covers/hoc-vien-muoi-den.webp",
+      "target": 240
+    },
+    {
+      "id": "doi-tuan-hanh-so-khong",
+      "title": "Đội Tuần Hành Số Không",
+      "chapters": 30,
+      "words": 8516,
+      "chapterMin": 269,
+      "chapterMax": 304,
+      "cover": "assets/images/covers/doi-tuan-hanh-so-khong.webp",
+      "target": 240
+    }
+  ],
+  "registryStories": 9,
+  "registryChapterLinks": 120,
+  "staticRefs": 321,
+  "status": "OK"
+}
