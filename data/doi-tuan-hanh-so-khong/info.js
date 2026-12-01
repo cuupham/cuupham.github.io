@@ -485,6 +485,66 @@ export const STORY_INFO = {
         "soChuong": 60,
         "tieuDe": "Sân giải ở bên kia cửa",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Chỗ ký của người cầm cờ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Cửa sổ có người đứng trong",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Trận đấu bằng chiếc khăn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Thư từ quầy bánh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Khiết chọn đường riêng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Cú chạm có giờ sinh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Người ở phía sau vách",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Bản đồ có ghế khán giả",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Lần đội trưởng xin nghỉ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Cờ lên trước ngày đấu",
+        "arc": "arc-03"
       }
     ]
   }
