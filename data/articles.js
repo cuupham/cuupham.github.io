@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "choi-tetris",
+    "title": "Chơi Tetris trên Tobirift: xếp khối sao cho bền",
+    "date": "2026-12-02",
+    "category": "Hướng dẫn chơi game",
+    "excerpt": "Giữ mặt khối tương đối phẳng, xóa hàng khi có thể và chọn chỗ đặt sớm để trụ lâu hơn trong Tetris trên Tobirift.",
+    "slug": "bai-viet-choi-tetris",
+    "href": "/bai-viet/bai-viet.html?bai=choi-tetris",
+    "body": [
+      "<p>Muốn trụ lâu trong Tetris, hãy giữ mặt khối tương đối phẳng và xóa hàng khi có thể. Trước khi thả, chọn chỗ đặt vừa khít để khối tiếp theo còn chỗ đáp.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Tetris 10 cột và 20 hàng, các khối xếp thấp, mặt khối tương đối phẳng, một khối O đang rơi trên chỗ lõm rộng hai ô\"><figcaption>Mặt khối thấp với chỗ trống vừa khối vuông. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Mặt khối phẳng dễ xếp tiếp</h2>",
+      "<p>Bậc cao từ hai hàng trở lên thường khó lấp bằng các khối kế tiếp. Khi có hai chỗ cùng vừa, hãy chọn chỗ san bớt bậc cao. Nhìn cả phần mặt khối còn lại sau khi đặt.</p>",
+      "<ol><li>Nhìn dọc mặt khối để tìm chỗ lõm còn trống.</li><li>Xoay khối đang rơi để tìm tư thế vừa chỗ lõm.</li><li>Kiểm tra xem đáy khối có che ô trống nào trước khi thả.</li></ol>",
+      "<h2>Xóa hàng khi có thể</h2>",
+      "<p>Một hàng ngang đầy sẽ biến mất, giúp mặt khối hạ xuống và chừa thêm khoảng trống phía trên. Khi khối đang rơi có thể lấp nốt một hàng, hãy ưu tiên đặt vào đó. Chừa một khe sâu để đợi khối I dễ khiến phần còn lại cao dần.</p>",
+      "<h2>Điều khiển khối trên Tobirift</h2>",
+      "<p>Bàn Tetris trên Tobirift rộng 10 cột và cao 20 hàng. Trên điện thoại, bạn có thể vuốt hoặc dùng các nút trên màn hình. Chạm vào bàn để xoay khối.</p>",
+      "<ul><li>Mũi tên trái và phải hoặc A và D để dịch khối.</li><li>Mũi tên xuống hoặc S để thả mềm.</li><li>Mũi tên lên hoặc X để xoay khối.</li><li>Phím cách để thả khối ngay.</li><li>P để tạm dừng.</li></ul>",
+      "<h2>Tốc độ rơi theo cấp</h2>",
+      "<p>Trên Tobirift, mỗi lần xóa đủ thêm 10 hàng, bạn lên một cấp. Ở cấp 1, khối tự rơi một ô mỗi 800 mili giây. Qua mỗi cấp, khoảng thời gian đó giảm 70 mili giây, xuống thấp nhất là 100 mili giây.</p>",
+      "<p>Khi khối rơi nhanh hơn, hãy chọn cột và xoay khối sớm để còn thời gian chỉnh vị trí. Chỉ thả ngay khi đã chắc khối sẽ đáp đúng chỗ.</p>",
+      "<h2>Tập xếp trong ván tới</h2>",
+      "<p>Mở <a href=\"/games/tetris.html\">Tetris trên Tobirift</a> và thử giữ mặt khối thấp trong một ván. Bạn cũng có thể xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi game trên Tobirift</a> hoặc chọn trò khác trong <a href=\"/games/\">danh sách game Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "doc-moi-ngay-20-phut",
     "title": "Đọc mỗi ngày 20 phút: bắt đầu từ đâu",
     "date": "2026-12-02",
@@ -286,7 +312,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 600 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 610 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 7 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, ba truyện 7 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
@@ -339,7 +365,7 @@ export const ARTICLES = [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Truyện</h2>",
-      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 600 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
+      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 610 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
       "<p>Bạn đọc ngay trong trang truyện; trang đọc cho chỉnh cỡ chữ, giãn dòng và nền đọc, đồng thời tự lưu tiến độ để lần sau đọc tiếp.</p>",
       "<h2>Game</h2>",
       "<p>Cả bốn game đều chơi trực tiếp trên trình duyệt, không cần cài đặt:</p>",
