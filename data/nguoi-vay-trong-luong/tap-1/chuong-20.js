@@ -12,3 +12,18 @@ export const CHUONG = {
     "Bác Sen đứng tựa gậy ở bậc cuối. “Giờ mới đến phần khó.” Ông đặt bản đồ khô xuống trên chiếc thùng. Du dùng hộp niêm phong chặn một góc, Kha dùng túi cát chặn góc kia. Họ bắt đầu tính trước khi trời sáng hẳn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du trình lệnh kiểm tra ở cửa kho lúc gần sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Bác Sen đọc lệnh rồi trao lại. “Vậy kiểm trong khi cứu.” Ông đưa Kha vòng đo đã thay dây mới, nhưng giữ chìa khóa mở nẹp. “Cháu chỉ làm phần người khác không làm được. Đừng ôm luôn phần dây thừng làm được.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Miên kiểm tra trụ neo trong mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

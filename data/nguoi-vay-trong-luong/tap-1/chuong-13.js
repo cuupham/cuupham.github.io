@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều muộn, một hòn đá bọc giấy được đặt trước cửa. Trong giấy chỉ có giờ đổi ca và ba chữ: đừng cắt dây. Kha nhìn phần đồng chui vào hốc trên bản vẽ, cảm giác lạnh chạy dọc cánh tay vừa hết tê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Miên tới bến dưới để kiểm dây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

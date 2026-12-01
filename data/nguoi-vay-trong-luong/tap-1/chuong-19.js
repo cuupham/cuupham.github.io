@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha ngồi giữa mưa, thất vọng vì chưa nâng được sáu cân. Người thợ chân trần đưa cho cậu chiếc giày còn lại để kê tay khỏi nền lạnh. “Cậu mở đủ rồi.” Câu nói giản dị khiến cậu nhìn lại khoảng tối không còn ai bên trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tảng đá chắn lối vào trạm neo giữa mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối đó Kha trả đủ nợ rồi mới chạm vào dụng cụ. Cậu ghi giới hạn ba cân lên mép bàn. Phía dưới, cậu viết thêm: còn nợ thì trừ trước khi thử. Bác Sen đọc, lặng lẽ đưa cho cậu cây bút đỡ run tay hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bác Sen thay thuốc cho cổ tay phải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
