@@ -49,7 +49,7 @@ export const STORY_INFO = {
     "Bãi — Đội Số Không: huấn luyện viên và đội dự bị",
     "Dực — Khiết: đối thủ trong giải xếp hạng"
   ],
-  "mucTieuChuong": 240,
+  "mucTieuChuong": 300,
   "cacArc": [
     {
       "id": "arc-01",
@@ -114,6 +114,22 @@ export const STORY_INFO = {
       "denChuong": 240,
       "suKien": "Cứu thành phố; thay hệ xếp hạng; kết các đối thủ thành mạng tuần hành; mỗi người chọn một đường.",
       "tienTrien": "Hợp Lộ nhiều đội; không tăng vô hạn, nghỉ và thay ca là thiết yếu."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Ca trực sau ngày thắng",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Sau khi mạng tuần hành thay hệ xếp hạng, các đội nhận những tuyến ít được chú ý; tranh chấp kinh phí, bảo dưỡng cứu hiệu và trách nhiệm sau cứu hộ thử thách những người vừa chọn đường riêng.",
+      "tienTrien": "Hợp Lộ giữ giới hạn thân thể, tín hiệu nhìn thấy và người thay ca; không mở sức chứa vô hạn."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Những người nhận cờ mới",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Đội cũ đào tạo lớp hộ tống kế tiếp, bàn giao từng chặng cho cộng đồng và giải quyết các nghĩa vụ còn lại để đường dân sự tiếp tục mở qua nhiều mùa di cư.",
+      "tienTrien": "Kế nhiệm có chứng nhận, quyền từ chối và giám sát phù hợp; thương tích, khiếm thính và cái giá nghỉ dưỡng còn nguyên."
     }
   ],
   "tap1": {
@@ -859,6 +875,192 @@ export const STORY_INFO = {
         "arc": "arc-04"
       }
     ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Biên giới không cờ",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Hai chỗ ký còn trắng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Chỗ ngồi bên cửa sổ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Bà thợ giữ chiếc kéo",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Sợi dây ở đầu đoàn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Mệnh lệnh dưới đáy khay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Nước qua hai bờ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Hai lời khai không chung bàn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Người thợ đứng sau tấm phên",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Lá thư có vết dầu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Căn buồng chưa đủ chỗ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Bốn người chọn ở lại",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Sân được vét từng viên sỏi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Cái đệm không giữ hộ bàn chân",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Người nhận ở giữa đường",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Bước đầu tiên có người đỡ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Vùng chân có cửa ra",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Dấu giày sau một tuần",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Xe cuối rời Bến Lau",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Con chim trên mái tôn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Sáu tuần và một bậc cửa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Bản hỏi không phải lệnh đi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Mặt đường được đánh số",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Một chốt giữa sân rộng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Cửa nhận đóng từ bên trong",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Bầy đi sau làn khói",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Mười ba chiếc bát ở Mái Sậy",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Tờ giấy chưa có chữ trở lại",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Nhà có hai chiếc chìa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Tiền công không mua câu cảm ơn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Lá cờ gấp cùng địa chỉ",
+        "arc": "arc-05"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -866,3 +1068,4 @@ STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;

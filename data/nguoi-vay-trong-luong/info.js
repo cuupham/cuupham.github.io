@@ -44,7 +44,7 @@ export const STORY_INFO = {
     "Kha — Miên: bạn nghề dây neo",
     "Kha — Du: đối tượng kiểm tra và thanh tra tập sự"
   ],
-  "mucTieuChuong": 240,
+  "mucTieuChuong": 300,
   "cacArc": [
     {
       "id": "arc-01",
@@ -109,6 +109,22 @@ export const STORY_INFO = {
       "denChuong": 240,
       "suKien": "Đưa đảo hạ dần lên nền đá; phản công chủ Thượng khố; hệ cân mở; kết đời Kha ở thế giới mới.",
       "tienTrien": "Không thần hóa; chia tải hạ cánh, tàn tật tay trái vĩnh viễn."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Những người giữ nền",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Sau cuộc hạ đảo và đời Kha khép lại, Miên cùng các hội địa phương giải quyết tranh chấp đất định cư, bảo trì hệ cân mở và quyền của những người chưa thể rời bến treo.",
+      "tienTrien": "Di sản phép được kiểm bằng sổ công khai; không hồi sinh Kha, không xóa tổn thương hay nghĩa vụ bảo trì."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Đường đi của người ở lại",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Thế hệ học nghề mới nhận các trạm cân; Miên hoàn tất bàn giao đường cứu hộ, dân đảo tự quyết quy chế nền chung và giữ lối về cho cộng đồng sống trên cao.",
+      "tienTrien": "Truyền nghề và trách nhiệm hữu hạn; chấp thuận từng cộng đồng, không quyền năng thay thế lựa chọn con người."
     }
   ],
   "tap1": {
@@ -854,6 +870,192 @@ export const STORY_INFO = {
         "arc": "arc-04"
       }
     ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Chiến tranh sổ nợ",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Đêm thứ ba không có giường",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Cầu thang chỉ đủ một vai",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Mặt bàn bên giường bệnh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Khóa trên cửa nhà trú",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Một bao kê đi lạc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Lá thư không mang phù hiệu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Những ô chưa có tên đảo",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Chuyến xe tới phòng khám",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Người giữ đường cũng cần được chọn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Hai con dấu trên một chìa khóa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Tên đảo trong ô dự phòng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Người mang túi men đen",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Chỗ nước ngừng chảy",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Buổi họp mất tiền công",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Chuyến hàng bị giữ ở cổng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Phần chữ ký để trắng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Hai tuần có thêm một mép giấy",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Bài học bằng những chốt không tải",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Một cân phải được trả trước bữa tối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Vòng phấn chưa khép",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Cánh tay còn lại của bác Sen",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Một khoảng ngắn giữa hai nhịp",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Lời đồng ý có người phản đối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Buổi nghỉ có một việc chưa xong",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Sáu thước không phải cả căn sân",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Đám đông ở chân giàn hàng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Đường dành cho người đến sau",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Bản kiểm của người không dạy",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Giá của việc giữ nguyên tải",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Cuốn sổ không đổi chủ",
+        "arc": "arc-05"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -861,3 +1063,4 @@ STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
