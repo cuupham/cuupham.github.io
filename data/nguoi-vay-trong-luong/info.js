@@ -1242,6 +1242,72 @@ export const STORY_INFO = {
         "arc": "arc-06"
       }
     ]
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Trọng lượng của một nước",
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Ghế dành cho người chưa đồng ý",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Hai lần qua cùng một vạch",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Con dấu ở mặt sau",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Người ngồi ngoài quỹ chung",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Số tiền không nằm trên dây đồng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Một người có thể xin ngắt",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Cuốn sổ được xin giữ lại",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Bên ngoài tên người cha",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Ngày không nối dây",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Những bến ký trong phạm vi của mình",
+        "arc": "arc-07"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1251,3 +1317,4 @@ STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
