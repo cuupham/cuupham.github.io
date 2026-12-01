@@ -37,7 +37,7 @@ snapshot-2026-12-01-batch2:9stories,120chaptermodules,9covers | previous snapsho
 image-runtime-SSOT: registry STORIES.bia+biaMeta/anhDauTrang; CHUONG.minhHoa | no duplicate image metadata in info.js
 image-schema: path/alt/width/height/variants[{path,width,height}] | chapter sauDoan=0 hero,1..N after corresponding paragraph | text via textContent unchanged
 image-freeze: tools/illustrations/freeze.mjs EXTERNAL_ART_DIR | hashes chapter core fields+paragraph anchors; metadata append excluded; changed text => stale assertion, re-review required
-image-provenance: external /home/hatch/workspace/tobirift-batch-2-art/{manifest,text-freeze,accepted}.json; references/8docs perstory; masters/; QA/contact sheets | never publish internal sources
+image-provenance: external EXTERNAL_ART_DIR/{manifest,text-freeze,accepted}.json; references/8docs perstory; masters/; QA/contact sheets | never publish internal sources
 image-export: tools/illustrations/publish.py EXTERNAL_ART_DIR; explicit reviewed records only; WebP1280/640, aspect-preserving resize; no silent overwrite
 image-build: node tools/illustrations/render-story-pages.mjs | registry trangChiTiet -> static root HTML with title/description/OG/canonical | query-string legacy detail still works
 image-audit: node tools/illustrations/audit.mjs [EXTERNAL_REPORT]; node tools/illustrations/browser-qa.mjs EXTERNAL_NODE_MODULES EXTERNAL_EVIDENCE_DIR

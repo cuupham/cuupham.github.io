@@ -18,7 +18,11 @@ export const STORIES = [
   {
     id: 'doi-chong',
     bia: duongDanBia('doi-chong'),
-    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/doi-chong-256.webp', width: 256, height: 384 }] },
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/doi-chong-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/doi-chong-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-doi-chong.html',
     tieuDe: 'Tại sao thật tệ khi đổi chồng',
     // Ý tưởng/cốt truyện gốc của chủ site
     // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
@@ -34,7 +38,11 @@ export const STORIES = [
   {
     id: 'chuyen-sinh-di-gioi',
     bia: duongDanBia('chuyen-sinh-di-gioi'),
-    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/chuyen-sinh-di-gioi-256.webp', width: 256, height: 384 }] },
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/chuyen-sinh-di-gioi-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/chuyen-sinh-di-gioi-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-chuyen-sinh-di-gioi.html',
     tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
     theLoai: 'Chuyển sinh',
     trangThai: TRANG_THAI.DANG_RA,
@@ -47,7 +55,11 @@ export const STORIES = [
   {
     id: 'sieu-nang-hoc-duong',
     bia: duongDanBia('sieu-nang-hoc-duong'),
-    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/sieu-nang-hoc-duong-256.webp', width: 256, height: 384 }] },
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/sieu-nang-hoc-duong-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/sieu-nang-hoc-duong-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-sieu-nang-hoc-duong.html',
     tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
     theLoai: 'Manga học đường',
     trangThai: TRANG_THAI.DANG_RA,
@@ -60,7 +72,11 @@ export const STORIES = [
   {
     id: 'tien-hiep-huyen-huyen',
     bia: duongDanBia('tien-hiep-huyen-huyen'),
-    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/tien-hiep-huyen-huyen-256.webp', width: 256, height: 384 }] },
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/tien-hiep-huyen-huyen-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/tien-hiep-huyen-huyen-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-tien-hiep-huyen-huyen.html',
     tieuDe: 'Tàn Chung Vấn Đạo',
     theLoai: 'Tiên hiệp',
     trangThai: TRANG_THAI.DANG_RA,
@@ -73,7 +89,11 @@ export const STORIES = [
   {
     id: 'do-thi-hien-dai',
     bia: duongDanBia('do-thi-hien-dai'),
-    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/do-thi-hien-dai-256.webp', width: 256, height: 384 }] },
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/do-thi-hien-dai-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/do-thi-hien-dai-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-do-thi-hien-dai.html',
     tieuDe: 'Thành Phố Còn Một Người Đợi',
     theLoai: 'Đô thị',
     trangThai: TRANG_THAI.DANG_RA,
@@ -86,7 +106,11 @@ export const STORIES = [
   {
     id: 'trinh-tham-bi-an',
     bia: duongDanBia('trinh-tham-bi-an'),
-    biaMeta: { width: 1024, height: 1536, variants: [{ path: 'assets/images/covers/trinh-tham-bi-an-256.webp', width: 256, height: 384 }] },
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/trinh-tham-bi-an-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/trinh-tham-bi-an-512.webp', width: 512, height: 768 },
+    ] },
+    trangChiTiet: 'truyen-trinh-tham-bi-an.html',
     tieuDe: "Khoản Chi Cho Người Chết",
     theLoai: 'Trinh thám',
     trangThai: TRANG_THAI.DANG_RA,

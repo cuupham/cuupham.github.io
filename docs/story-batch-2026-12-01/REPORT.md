@@ -19,7 +19,7 @@ data: OK | node tools/story-batch/verify.mjs | newcounts30/30/30; registry9stori
 browser: OK | Chromium159 | 360chapterloads=90×(390+1440width)×(light+dark); every paragraph matches module; prev/next/TOC30/gatewaycharacters/backlinks correct; 110unique local HTTP links OK; JSerrors0; HTTPerrors0; horizontaloverflow0
 AA: OK | axe WCAG2A/2AA/2.1AA28pagevariants,0violations incl contrast body4.5/large3 checks; rendered detail+reader+list screenshots manually inspected; nav current=Truyện; no UI/template modifications
 filters: search each3newtitles→1card; status completed→empty; OK | additional8screenshots
-visual-evidence: /home/hatch/workspace/tobirift-story-batch-2026-12-01-evidence/ | initial28viewport+8fullpage+8additional screenshots | newcovers readable on Bento cards; no text clipping/extra layout gaps observed
+visual-evidence: external screenshots, with browser results in docs/story-batch-2026-12-01/browser-verification.json | initial28viewport+8fullpage+8additional screenshots | newcovers readable on Bento cards; no text clipping/extra layout gaps observed
 cover-generation: builtin image_gen__imagegen; promptset+sourcefiles=docs/story-batch-2026-12-01/COVERS.md; finalassets committed under assets/images/covers/
-reproduction: external QA deps /tmp/tobirift-batch-tools/node_modules={playwright,@axe-core/playwright,esbuild}; server127.0.0.1:8765 rawstatic; browsercmd=node tools/story-batch/browser-verify.mjs NODE_MODULES EVIDENCE_DIR; data/browser JSON alongside report
+reproduction: external QA deps NODE_MODULES={playwright,@axe-core/playwright,esbuild}; server127.0.0.1:8765 rawstatic; browsercmd=node tools/story-batch/browser-verify.mjs NODE_MODULES EVIDENCE_DIR; data/browser JSON alongside report
 unfinished-batch: none | chapters31-240futurecontinuation by design | deployment intentionally excluded by owner no-push/no-merge directive

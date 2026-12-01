@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi hòn đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tobirift">
   <meta property="og:title" content="Người Vay Trọng Lượng — Tobirift">
@@ -13,6 +15,8 @@
   <meta property="og:image:height" content="1536">
   <meta property="og:url" content="https://cuupham.github.io/truyen-nguoi-vay-trong-luong.html">
   <title>Người Vay Trọng Lượng — Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
   <script>
     var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     try {
@@ -20,6 +24,14 @@
       if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
     } catch (e) {}
     document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
   </script>
   <meta name="color-scheme" content="light dark">
   <style>
@@ -29,8 +41,6 @@
       html:not([data-theme="light"]) { background: #0e1626; }
     }
   </style>
-  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/brand/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="assets/styles/base.css">
   <link rel="stylesheet" href="assets/styles/stories.css">
@@ -45,8 +55,9 @@
       <a href="stories.html" aria-current="page">Truyện</a>
       <a href="games.html">Game</a>
       <a href="bai-viet.html">Bài viết</a>
-      <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
     </nav>
+    <a class="header-label" href="./">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="page shell">
     <div id="story-content">
@@ -87,7 +98,7 @@
       <a href="bai-viet.html">Bài viết</a>
       <a href="index.html#ve">Về Tobirift</a>
     </nav>
-    <p>Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
     <p>© <span data-year>2026</span> Tobirift</p>
   </footer>
 </body>
