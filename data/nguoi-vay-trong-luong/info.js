@@ -1054,6 +1054,66 @@ export const STORY_INFO = {
         "soChuong": 150,
         "tieuDe": "Cuốn sổ không đổi chủ",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Giờ hẹn sau bữa thuốc",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Khoảng vạch không có tên",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Người sinh ở ngõ Lò",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Chữ của người kể lại",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Người giữ những tiếng đã tắt",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Chiếc phễu nói lại một câu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Phần lời không đem ra chợ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Người con được chọn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Giá giấy và giá một tiếng nói",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Một vạch mảnh ở đầu kim",
+        "arc": "arc-06"
       }
     ]
   }
