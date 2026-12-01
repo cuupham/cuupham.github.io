@@ -117,3 +117,18 @@ export const CHUONG = {
     "“A Hoài.”",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lâm Hoài tới sân chuông gặp người trông giếng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 84
+};
