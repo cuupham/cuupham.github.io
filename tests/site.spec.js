@@ -255,7 +255,7 @@ test.describe('the static article list', () => {
         category: link.querySelector('.article-card-meta').textContent.split(' · ')[1].trim(),
         excerpt: link.querySelector('.article-card-excerpt').textContent.trim(),
       })));
-    expect(cards).toHaveLength(72);
+    expect(cards).toHaveLength(73);
     expect(cards).toEqual(ARTICLES.map(({ href, title, date, category, excerpt }) =>
       ({ href, title, date, category, excerpt })));
   });
