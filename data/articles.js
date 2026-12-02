@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-den-ban-hoc",
+    "title": "Chọn đèn bàn học: sáng đủ mà không chói",
+    "date": "2026-12-03",
+    "category": "Công nghệ",
+    "excerpt": "Xem cách chọn độ rọi trên trang sách, màu ánh sáng và đèn ít gây chói. Bài viết cũng hướng dẫn chỉnh đèn khi học buổi tối hoặc dùng màn hình.",
+    "slug": "bai-viet-chon-den-ban-hoc",
+    "href": "/bai-viet/bai-viet.html?bai=chon-den-ban-hoc",
+    "body": [
+      "<p>Hãy chọn đèn bàn chỉnh được độ sáng, chiếu rõ trang sách và có đầu đèn xoay được để tránh chói. Không có đèn nào chữa hay ngăn cận thị. Một chiếc đèn phù hợp chỉ giúp mắt đỡ mỏi khi học.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp đèn bàn tỏa ánh sáng trắng ấm lên sách mở và vở trên bàn gỗ vào buổi tối, nhìn từ bên cạnh, không chữ và không logo\"><figcaption>Đèn bàn chiếu sáng sách và vở.</figcaption></figure>",
+      "<h2>Độ rọi trên trang sách</h2>",
+      "<p>Hãy xem độ rọi ngay trên trang sách hoặc vở, tính bằng lux. Nếu có máy đo, hãy đặt máy ngay trên bề mặt bạn dùng để học. Số lumen trên hộp cho biết tổng lượng ánh sáng đèn phát ra.</p>",
+      "<p>Các khoảng độ rọi tham khảo thay đổi theo mục đích sử dụng. Khi chỉnh đèn, hãy nhìn trang giấy ở vị trí ngồi học để xem chữ có rõ và ánh sáng phản chiếu có làm bạn chói mắt không.</p>",
+      "<ul><li>Khoảng 300–500 lux là dải tham khảo từ lớp học ban ngày đến đọc, viết hoặc học buổi tối.</li><li>Khoảng 450–500 lux là một gợi ý cho việc đọc kéo dài.</li><li>Khoảng 500–750 lux cũng được gợi ý khi đo ngay trên trang sách.</li></ul>",
+      "<h2>Màu ánh sáng theo giờ học</h2>",
+      "<p>Khoảng 3000–4000 K cho ánh sáng từ ấm đến trung tính, phù hợp khi học buổi tối. Nếu thích ánh sáng trắng hơn vào ban ngày, bạn có thể thử khoảng 4000–5000 K. Đèn chỉnh được nhiệt độ màu giúp bạn đổi giữa hai khoảng này.</p>",
+      "<p>Vào buổi tối, hãy tránh ánh sáng trắng lạnh trên 5000 K. Ánh sáng này ức chế melatonin và có thể làm xáo trộn giấc ngủ. Nếu đọc lâu vào buổi tối, bạn có thể chuyển đèn sang màu ấm hơn.</p>",
+      "<h2>Thông số cần xem trên hộp</h2>",
+      "<ul><li>Chỉ số hoàn màu (CRI) từ 80 trở lên là mức tham khảo. Nếu có lựa chọn, ưu tiên CRI từ 90 trở lên.</li><li>Ưu tiên đèn LED dùng dòng điện một chiều và có thông tin xác nhận đèn không nhấp nháy.</li><li>Chọn đèn chỉnh được độ sáng để tăng hoặc giảm độ rọi theo chỗ bạn đang đọc hay viết.</li></ul>",
+      "<h2>Vị trí đèn để giảm chói</h2>",
+      "<p>Khi đọc hoặc viết, xoay đầu đèn để ánh sáng phủ đều vùng đặt sách và vở. Khi dùng máy tính, chỉnh đầu đèn hoặc tay đèn cho đến khi bạn không thấy ánh đèn phản chiếu trên màn hình.</p>",
+      "<h2>Bắt đầu với trang đang đọc</h2>",
+      "<p>Hãy mở sách ở chỗ bạn thường học, chỉnh độ sáng rồi xoay đầu đèn nếu thấy chói trên giấy. Nếu cũng đọc trên điện thoại vào buổi tối, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=che-do-toi-dien-thoai\">dùng chế độ tối trên điện thoại để đỡ mỏi mắt</a>.</p>"
+    ]
+  },
+  {
     "id": "cham-soc-giay-da",
     "title": "Chăm sóc giày da: sạch và bền",
     "date": "2026-12-03",
