@@ -5,6 +5,34 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "mua-laptop-cu",
+    "title": "Mua laptop cũ: kiểm tra gì trước khi trả tiền?",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Thử pin, màn hình, bàn phím và cổng kết nối ngay trên chiếc laptop cũ định mua. Kiểm tra máy sau khi đặt lại và hỏi rõ điều kiện bảo hành trước khi trả tiền.",
+    "slug": "bai-viet-mua-laptop-cu",
+    "href": "/bai-viet/bai-viet.html?bai=mua-laptop-cu",
+    "body": [
+      "<p>Trước khi trả tiền, hãy dùng thử chính chiếc laptop cũ bạn định mua và kiểm tra pin khi rút sạc. Nhờ người bán đặt lại máy rồi thử thiết lập qua Wi-Fi. Nếu máy dùng được như mong đợi, chốt điều kiện bảo hành bằng văn bản.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, laptop mở màn hình trắng trên bàn, một tay thử bàn phím, cạnh máy là bộ sạc và USB, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thử bàn phím và kiểm tra màn hình laptop cũ.</figcaption></figure>",
+      "<h2>Pin còn dùng được bao lâu?</h2>",
+      "<p>Trên Windows 11, mở Command Prompt với quyền quản trị và chạy <code>powercfg /batteryreport</code>. Mở tệp HTML theo đường dẫn hiện ra và vào mục <em>Installed batteries</em>. So dung lượng sạc đầy với dung lượng thiết kế để ước lượng độ chai, rồi ghi lại số chu kỳ nếu báo cáo có hiện.</p>",
+      "<p>Trên MacBook, giữ phím Option khi mở menu Apple, chọn <em>System Information</em> rồi vào mục <em>Power</em> để xem <em>Cycle Count</em>. Đối chiếu với giới hạn chu kỳ của đúng mẫu máy theo Apple. Sau đó rút sạc và làm việc vài phút để xem pin có tụt nhanh hoặc máy có tắt đột ngột không.</p>",
+      "<h2>Màn hình, phím và cổng</h2>",
+      "<p>Thử máy bằng những việc bạn sẽ làm hằng ngày. Nếu thường dùng màn hình rời, mang theo bộ chuyển của bạn và nhờ người bán chuẩn bị màn hình để thử. Cắm thử cả bộ sạc đi kèm để xem máy có báo đang sạc.</p>",
+      "<ul><li>Mở nền trắng rồi nền đen toàn màn hình để tìm điểm đen, điểm sáng hoặc sọc.</li><li>Gõ lần lượt từng phím trong trình soạn thảo, rồi thử bấm, kéo và cuộn trên bàn rê.</li><li>Cắm USB vào từng cổng phù hợp và mở một tệp. Thử xuất hình ở cổng bạn sẽ dùng.</li><li>Mở nắp chậm để xem bản lề có lỏng và hình ảnh có chớp khi đổi góc hay không.</li></ul>",
+      "<h2>SSD, quạt và nhiệt</h2>",
+      "<p>Nhờ người bán mở công cụ chẩn đoán của hãng máy hoặc hãng ổ SSD để xem tình trạng ổ. Nếu có dữ liệu SMART, chú ý cảnh báo lỗi và mức hao mòn. Hỏi chi phí thay ổ nếu công cụ báo cần thay.</p>",
+      "<p>Chạy thử một tác vụ quen thuộc, chẳng hạn mở cuộc gọi video vài phút nếu bạn mua máy để họp. Để ý xem quạt có tiếng cọ, máy có nóng bất thường hoặc bị treo hay không. Ghi lại tác vụ đang chạy nếu gặp lỗi.</p>",
+      "<h2>Đặt lại máy và chốt bảo hành</h2>",
+      "<p>Thỏa thuận trước để người bán có thời gian sao lưu và xóa dữ liệu sau khi bạn thử phần cứng. Trên Windows, nhờ họ chọn <em>Remove everything</em> trong phần đặt lại máy. Trên Mac hỗ trợ tính năng này, nhờ họ dùng <em>Erase All Content and Settings</em>.</p>",
+      "<p>Khi màn hình thiết lập hiện lên, kết nối Wi-Fi và đi tiếp qua bước kích hoạt nếu có. Tạm dừng giao dịch nếu máy đòi tài khoản chủ cũ hoặc yêu cầu đăng nhập vào hệ thống quản lý của cơ quan. Nhờ người bán xử lý rồi kiểm tra lại trước khi trả tiền.</p>",
+      "<ul><li>Ghi số sê-ri của máy và các lỗi đã biết trên giấy mua bán hoặc trong tin nhắn.</li><li>Hỏi ai bảo hành, trong bao lâu và pin hay bộ sạc có được bảo hành không.</li><li>Chốt thời hạn đổi trả và cách xử lý nếu lỗi bạn chưa phát hiện xuất hiện sau khi mang máy về.</li></ul>",
+      "<h2>Quyết định sau khi thử máy</h2>",
+      "<p>Tính cả chi phí thay pin hoặc sửa lỗi đã thấy trước khi đồng ý với giá bán. Nếu bạn cũng đang tìm điện thoại đã qua sử dụng, lưu thêm <a href=\"/bai-viet/bai-viet.html?bai=mua-dien-thoai-cu\">các bước kiểm tra điện thoại cũ</a> trước buổi hẹn.</p>"
+    ]
+  },
+  {
     "id": "nghe-sach-noi-khi-lai-xe",
     "title": "Nghe sách nói khi lái xe: chọn sách và lúc nên tắt",
     "date": "2026-12-02",
