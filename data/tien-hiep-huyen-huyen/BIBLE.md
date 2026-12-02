@@ -9,3 +9,12 @@
 - relationships: Hoài/Thanh Vân trust conditional+mutual aid; Hoài/Vô Trần anger unresolved; Kiêu hostile with possible testimony requiring earned change.
 - resolution constraints: no recovered lost memories; no resurrection by illusion; no sacrifice to replace old victim; An alive adult distinct from child recording confirmed only through evidence; father fate established16-20; responsibility exposed21-30; actual closure30 no sequel hook.
 - outline: series.json arcs+outline SSOT; planned events ≠ published canon. Update ledger after batches.
+
+## checkpoint-ch10
+- published6-10; ch6 loss=route home->pier, permanent; no new shard activation6-10; meal lossch4 unresolved.
+- child=looped projection/no wet footprints; adult hand+freshblood+responsive knocks behind iron east door; fish-in-mortar answer supports An identity, not visual confirmation. Bonefish needle Đông; cloth-knot map; sixrings fiveblack+one red/name Hoài unfinished currentyear; do not close name.
+- night5->dawn6: roof pulley escape; Từ Nghiêm exam supervisor, three copper struts temporarily hold gate, airgap left for prisoner; all3 rescued, upper patients stabilized except1 unconscious; no confirmed exam deaths.
+- Hoài shoulder+finger splinted; Vân cut fingers; Kiêu wrist resentment injury; Vô Trần burned palms+bleeding; no fast healing.
+- evidence: dualcopies by Vân/Từ; Vô Trần signed admission eastclosure, copies gate+outerarchive; Kiêu admitted pill theft+knowing false accusation, signedleft; threechutekeys duty/uncle/sealedbackup; Kiêu delivered sealedpowder eveexam.
+- retained: shard/chest; Anwoodtag/redthread separated; burntboattoken; bone needle+freshblood sealed; powderbox under crock roofhouse2 guarded. Difference6cân=unresolved; warehouse fire report atdawn6.
+- next11-15: resolve sixcân+ledger arson+eastairpath; visualadult confirmation reserved16; no father's finalfate confirmation before18.
