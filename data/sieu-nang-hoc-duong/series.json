@@ -1,0 +1,326 @@
+{
+  "id": "sieu-nang-hoc-duong",
+  "tieuDe": "Sân Trường Thiếu Một Nhịp Tim",
+  "target": 30,
+  "bootstrap": true,
+  "nhanVat": [
+    {
+      "ten": "Vũ Hoài An",
+      "vaiTro": "10A3; Lùi Nhịp"
+    },
+    {
+      "ten": "Trần Khánh Linh",
+      "vaiTro": "10A3; Lưu Âm"
+    },
+    {
+      "ten": "Đỗ Gia Bách",
+      "vaiTro": "đội trưởng kỷ luật; Đóng Đinh"
+    },
+    {
+      "ten": "Nguyễn Diệu Vân",
+      "vaiTro": "giáo viên vật lý; vào Khoảng Trống ch5"
+    },
+    {
+      "ten": "Mẹ Hoài An",
+      "vaiTro": "chưa đặt tên canon"
+    },
+    {
+      "ten": "Người giống An",
+      "vaiTro": "không mạch/nhịp thở ch5; lời nói chưa được xác thực"
+    },
+    {
+      "ten": "Lê Mai Chi",
+      "vaiTro": "nữ sinh bị quên, sổnâu/dâyđỏ"
+    },
+    {
+      "ten": "Trần Khánh Duy",
+      "vaiTro": "anh Linh, tiếng gõ3+2"
+    },
+    {
+      "ten": "Phạm Minh Quân",
+      "vaiTro": "bạn Bách mất1năm"
+    },
+    {
+      "ten": "Thầy Hòa",
+      "vaiTro": "phó hiệu trưởng cơ sở vật chất"
+    },
+    {
+      "ten": "Anh Phúc",
+      "vaiTro": "kiểm tra điện/cơ sở vật chất"
+    },
+    {
+      "ten": "Nguyễn Diệu Hạ",
+      "vaiTro": "em Vân, tên xác minh hồsơ11; giọng14 nghi làHạ chưachắc"
+    },
+    {
+      "ten": "Nhịp",
+      "vaiTro": "ngườigiốngAn chọn tên12; khôngmạch; mảnhthôngtin nhiều nguồn giảthuyết chưa kếtluận"
+    },
+    {
+      "ten": "Mẹ Khánh Linh",
+      "vaiTro": "đọc hồsơDuy, chưa nhớ; cùng thamgia12+"
+    },
+    {
+      "ten": "Bác Tấn",
+      "vaiTro": "bảotrì; rút khỏi giá13"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Chín năm trước",
+      "suKien": "Tai nạn cộng hưởng dãy C; em Vân mắc kẹt"
+    },
+    {
+      "moc": "Một năm trước",
+      "suKien": "Bách đánh13nhịp theo Vân; bạn bị hút vào"
+    },
+    {
+      "moc": "Ba tháng trước",
+      "suKien": "Anh Linh mất tích; Linh nhớ"
+    },
+    {
+      "moc": "Ngày0",
+      "suKien": "Nữ sinh10A3 mất; ảnh/sổ còn"
+    },
+    {
+      "moc": "Ngày1–2",
+      "suKien": "An thức tỉnh; mất ký ức mẹ; tìm hồ sơ"
+    },
+    {
+      "moc": "Ngày3 chiều",
+      "suKien": "Lễ; chuyển nguồn vềC; Vân vào; người giống An ra"
+    },
+    {
+      "moc": "Ch6–10 | ngày3 tối→ngày4 chiều",
+      "suKien": "Mẹ làm chứng visit9năm; tên Chi/Duy/Quân xác minh hồ sơ; quan sát có giám sát, Linh phát kính/mất10phút; tìm tờ3 tuyến hồi tiếp, chưa mở cửa"
+    },
+    {
+      "moc": "Ch11 | ngày5",
+      "suKien": "Bảo toàn sổ điểm danh/thẻmượn; trống côlập; xác minh tên NguyễnDiệuHạ; Linh nhắn mẹ hồsơDuy"
+    },
+    {
+      "moc": "Ch12 | ngày6",
+      "suKien": "MẹLinh thamgia; quan sát riêng Duy/Chi, khônggate; double tựchọn tênNhịp; nắpkho rung"
+    },
+    {
+      "moc": "Ch13 | ngày7",
+      "suKien": "Gym rung, sơtán; Bách giữ giá<=10sec, người lớn rút bácTấn; Bách đau tay; phát hiện nối tắt"
+    },
+    {
+      "moc": "Ch14 | ngày8",
+      "suKien": "Giọng tựxưngVân nhận nối tắt+biếtnguycơ; Linh lưu/phát/mất10min; lời chịđừngbắtai nghegiánđoạn, chưa xác minhHạ; cấmđổingười"
+    },
+    {
+      "moc": "Ch15 | ngày9",
+      "suKien": "Kếhoạch tách đườngngoài; không dùngNhịp làmvật dò; ảnhqua tuyến cho thấy tường/bảngphấn3+2; chưaaiđượcgiảicứu/chưa vào"
+    }
+  ],
+  "quanHe": [
+    "An–Linh: đồng đội, không romance established",
+    "Bách–Vân: đã ngừng phục tùng",
+    "Vân–em gái: chờ9năm; không cho phép hy sinh học sinh"
+  ],
+  "arcs": [
+    {
+      "id": "arc-01",
+      "tuChuong": 1,
+      "denChuong": 10,
+      "suKien": "Tai nạn; bản sao; nguồn gốc lối về"
+    },
+    {
+      "id": "arc-02",
+      "tuChuong": 11,
+      "denChuong": 20,
+      "suKien": "Nhân chứng; trách nhiệm; thiết kế cứu từng người"
+    },
+    {
+      "id": "arc-03",
+      "tuChuong": 21,
+      "denChuong": 30,
+      "suKien": "Cứu người; đóng cửa; chấp nhận ký ức không hồi phục; kết thật"
+    }
+  ],
+  "outline": [
+    {
+      "soChuong": 1,
+      "tieuDe": "Chiếc bàn mà cả lớp không nhìn thấy",
+      "canon": true,
+      "keHoach": "Canon immutable"
+    },
+    {
+      "soChuong": 2,
+      "tieuDe": "Đừng thử thêm lần nữa",
+      "canon": true,
+      "keHoach": "Canon immutable"
+    },
+    {
+      "soChuong": 3,
+      "tieuDe": "Người canh cửa từng mở cửa",
+      "canon": true,
+      "keHoach": "Canon immutable"
+    },
+    {
+      "soChuong": 4,
+      "tieuDe": "Mười hai tiếng trống",
+      "canon": true,
+      "keHoach": "Canon immutable"
+    },
+    {
+      "soChuong": 5,
+      "tieuDe": "Người trở về không có nhịp tim",
+      "canon": true,
+      "keHoach": "Canon immutable"
+    },
+    {
+      "soChuong": 6,
+      "tieuDe": "Hai người dưới một mái hiên",
+      "canon": true,
+      "keHoach": "Immediate ch5; isolate double with consent; Linh hearing returns after full10min; mother summoned; no new reversal."
+    },
+    {
+      "soChuong": 7,
+      "tieuDe": "Điều mẹ chưa từng kể",
+      "canon": true,
+      "keHoach": "Mother separates fact from double claim; once saw sleeping An beside a cold outline after school equipment visit9years ago; records establish incomplete early echo, no confirmed twin."
+    },
+    {
+      "soChuong": 8,
+      "tieuDe": "Tên ở mặt sau tấm ảnh",
+      "canon": true,
+      "keHoach": "Use archived photo reverse to identify erased classmate Lê Mai Chi; Bách names friend Phạm Minh Quân; Linh names brother Trần Khánh Duy; retain no spontaneous memory restoration."
+    },
+    {
+      "soChuong": 9,
+      "tieuDe": "Mười phút không có tiếng gọi",
+      "canon": true,
+      "keHoach": "Glass captures independent tapping at sealed threshold; Linh pays10min deafness; friends use written signals and adult supervision; message is evidence not trusted identity."
+    },
+    {
+      "soChuong": 10,
+      "tieuDe": "Bản vẽ thiếu đường về",
+      "canon": true,
+      "keHoach": "Compare plans with mother visit record; identify inward observation line omitted from working plan; recovery requires individual response not mass crowd source; no opening yet."
+    },
+    {
+      "soChuong": 11,
+      "tieuDe": "Người giữ sổ điểm danh",
+      "canon": true,
+      "keHoach": "Bring librarian and deputy head into evidence chain; adults accept physical records despite forgotten people; secure drum and restrict dãyC."
+    },
+    {
+      "soChuong": 12,
+      "tieuDe": "Một cái tên được gọi hai lần",
+      "canon": true,
+      "keHoach": "Read two names with low-power existing indicator only; double reports involuntary received fragments; classify echo memory vs person, name double Nhịp by choice."
+    },
+    {
+      "soChuong": 13,
+      "tieuDe": "Vết nứt dưới nhà thể chất",
+      "canon": true,
+      "keHoach": "Infrastructure resonance threatens gym; evacuate ordinary students through adult chain; Bách uses10sec hold once and accepts help; trace original return wire."
+    },
+    {
+      "soChuong": 14,
+      "tieuDe": "Lời khai của người mở cửa",
+      "canon": true,
+      "keHoach": "Diệu Vân sends limited testimony on existing glass/receiver route; admits coercion; younger sister Nguyễn Diệu Hạ refuses replacement; not rescued yet."
+    },
+    {
+      "soChuong": 15,
+      "tieuDe": "Không ai đứng làm vật đổi",
+      "canon": true,
+      "keHoach": "Team and adults agree no human exchange; identify double as incomplete borrowed-memory carrier, personal worth retained; planned controlled rescue with return path unresolved."
+    },
+    {
+      "soChuong": 16,
+      "tieuDe": "Bên kia vạch phấn",
+      "canon": false,
+      "keHoach": "Build isolated low-energy observation access with adults; enter only tethered pairs; no power expansion."
+    },
+    {
+      "soChuong": 17,
+      "tieuDe": "Người chờ trong phòng trực",
+      "canon": false,
+      "keHoach": "Find Duy at relay room; he has kept victims oriented using knocks; oldest victims unreachable without registry."
+    },
+    {
+      "soChuong": 18,
+      "tieuDe": "Hai bàn tay cùng một vết mực",
+      "canon": false,
+      "keHoach": "An/Nhịp jointly examine lost-memory origin; mother past visit involved safety evacuation; no born secret twin."
+    },
+    {
+      "soChuong": 19,
+      "tieuDe": "Những người chưa được gọi tên",
+      "canon": false,
+      "keHoach": "Locate original attendance+victim registry, separate copied replies from living responders."
+    },
+    {
+      "soChuong": 20,
+      "tieuDe": "Nhịp trống phải bỏ lại",
+      "canon": false,
+      "keHoach": "Dismantle mass-input plan, preserve one return channel; Vân chooses confess rather than restart drum."
+    },
+    {
+      "soChuong": 21,
+      "tieuDe": "Một lối ra cho từng người",
+      "canon": false,
+      "keHoach": "Begin individual extraction with consent and one physical return cord; no exchange of hostages."
+    },
+    {
+      "soChuong": 22,
+      "tieuDe": "Tên bạn trên băng đội trưởng",
+      "canon": false,
+      "keHoach": "Bách helps Minh Quân cross without freezing own rescue; admit responsibility, receive no instant absolution."
+    },
+    {
+      "soChuong": 23,
+      "tieuDe": "Ba tiếng gõ rồi hai tiếng",
+      "canon": false,
+      "keHoach": "Linh verifies Duy through reciprocal new choices+physical tether, not familiar voice; rescue him."
+    },
+    {
+      "soChuong": 24,
+      "tieuDe": "Chị không được chọn thay em",
+      "canon": false,
+      "keHoach": "Hạ and Vân confront nine-year coercion; Hạ exits freely, Vân accepts adult custody/accountability."
+    },
+    {
+      "soChuong": 25,
+      "tieuDe": "Chiếc bàn trở về lớp cũ",
+      "canon": false,
+      "keHoach": "Mai Chi rescued with notebook; An meets her without recovered friendship memories, chooses to know her anew."
+    },
+    {
+      "soChuong": 26,
+      "tieuDe": "Người mẹ đứng ngoài vòng sáng",
+      "canon": false,
+      "keHoach": "Mother maintains outside anchor; Nhịp allowed informed choice, no command to erase him."
+    },
+    {
+      "soChuong": 27,
+      "tieuDe": "Ba giây cuối cùng",
+      "canon": false,
+      "keHoach": "Final limited Lùi Nhịp3sec/3m after60sec cooldown saves mechanical return latch; An loses one more memory permanently; no reset."
+    },
+    {
+      "soChuong": 28,
+      "tieuDe": "Cánh cửa không cần người giữ",
+      "canon": false,
+      "keHoach": "Nhịp releases borrowed traces into written/recorded testimony and ceases coherent body voluntarily; no hidden survival bait; close apparatus physically."
+    },
+    {
+      "soChuong": 29,
+      "tieuDe": "Buổi điểm danh đủ tên",
+      "canon": false,
+      "keHoach": "Account victims+returnees; remembrance gradual, records retained; Vân investigation and institutional responsibility; injuries rehabilitate."
+    },
+    {
+      "soChuong": 30,
+      "tieuDe": "Tiếng trống của ngày mai",
+      "canon": false,
+      "keHoach": "Actual end: class attendance includes Chi, Duy/Quân home, family rebuilds shared moments without restoring lost memories; ordinary school drum disconnected from apparatus; no next portal/extension."
+    }
+  ],
+  "resolution": "Actual end: class attendance includes Chi, Duy/Quân home, family rebuilds shared moments without restoring lost memories; ordinary school drum disconnected from apparatus; no next portal/extension."
+}

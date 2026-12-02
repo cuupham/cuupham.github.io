@@ -66,7 +66,7 @@ export const STORIES = [
     tomTat:
       'Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi, nhưng mỗi lần dùng năng lực cậu lại mất vĩnh viễn một ký ức. ' +
       'Cùng bạn bè, cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.',
-    capNhat: '2026-11-30',
+    capNhat: '2026-12-02',
     cacTap: ['tap-1'],
   },
   {
