@@ -50,6 +50,11 @@ export const STORY_INFO = {
       {"id":"chuong-8","soChuong":8,"tieuDe":"Bản chào việc"},
       {"id":"chuong-9","soChuong":9,"tieuDe":"Một câu hỏi ngoài công việc"},
       {"id":"chuong-10","soChuong":10,"tieuDe":"Giới hạn của một lần giúp"},
+      {"id":"chuong-11","soChuong":11,"tieuDe":"Ngày nhận phản hồi"},
+      {"id":"chuong-12","soChuong":12,"tieuDe":"Những chiếc cốc khác nhau"},
+      {"id":"chuong-13","soChuong":13,"tieuDe":"Điều Hân thực sự đã nói"},
+      {"id":"chuong-14","soChuong":14,"tieuDe":"Buổi hẹn có giờ kết thúc"},
+      {"id":"chuong-15","soChuong":15,"tieuDe":"Tên mình ở cuối thư"},
     ],
   },
 };
