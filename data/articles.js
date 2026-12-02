@@ -5,6 +5,30 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nhac-lofi-tap-trung",
+    "title": "Nhạc lofi có thật sự giúp tập trung?",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.",
+    "slug": "bai-viet-nhac-lofi-tap-trung",
+    "href": "/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung",
+    "body": [
+      "<p>Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Overhead illustration of a desk with headphones, an open notebook, and a phone showing a low volume slider for instrumental lofi music\"><figcaption>Tai nghe bên cuốn sổ đang mở. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Nhạc nền tùy việc</h2>",
+      "<p>Kämpfe và cộng sự tổng hợp 97 nghiên cứu về nhạc nền. Kết quả cho thấy lợi ích nhỏ với việc đơn giản hoặc lặp lại và tác động bất lợi nhỏ với việc phức tạp. Bạn có thể thử bật nhạc khi đổi tên tệp theo mẫu và thử tắt khi viết một đoạn lập luận.</p>",
+      "<p>Theo giả thuyết của Thompson và cộng sự, lợi ích có thể đến từ việc nhạc giúp bạn tỉnh táo hơn hoặc cải thiện tâm trạng. Cách giải thích này áp dụng cho nhạc nền nói chung. Tác dụng riêng của lofi vẫn là câu hỏi mở.</p>",
+      "<h2>Lời hát dễ làm xao nhãng</h2>",
+      "<p>Khi bạn đọc hoặc viết, lời hát khiến bạn phải xử lý thêm câu chữ cùng lúc. Sự cạnh tranh đó phù hợp với hiệu ứng lời nói không liên quan mà Salamé và Baddeley nghiên cứu. Nếu cứ phải quay lại đầu câu, hãy thử tắt nhạc để xem bạn có đọc liền mạch hơn không.</p>",
+      "<h2>Thử lofi trên việc đang làm</h2>",
+      "<p>Nếu muốn thử, hãy chọn một việc bạn làm thường xuyên và chia thành hai phần có độ khó tương đương. Làm một phần trong yên lặng và một phần có nhạc, với cùng khoảng thời gian.</p>",
+      "<ul><li>Chọn bản không lời để tránh phải nghe thêm câu chữ khi làm việc.</li><li>Chọn bản đều và dễ đoán, ít đoạn đổi đột ngột.</li><li>Để âm lượng thấp, vừa đủ nghe.</li></ul>",
+      "<p>Sau mỗi lượt, ghi lại phần đã làm xong và chỗ phải sửa hoặc đọc lại. Bạn có thể thấy bật nhạc dễ chịu hơn mà vẫn bỏ sót nhiều lỗi hơn. Thử lại với một việc khác trước khi chọn lúc bật nhạc.</p>",
+      "<h2>Chọn lúc bật nhạc</h2>",
+      "<p>Hãy giữ lofi cho việc bạn làm trôi chảy hơn khi nghe. Để dành một khoảng yên tĩnh, thử cách trong bài <a href=\"/bai-viet/bai-viet.html?bai=lam-viec-tap-trung\">Làm việc tập trung trong thời đại thông báo</a>. Bạn cũng có thể bắt đầu với hướng dẫn <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút</a>.</p>"
+    ]
+  },
+  {
     "id": "man-hinh-dien-thoai-gon-gang",
     "title": "Màn hình điện thoại gọn gàng, bớt xao nhãng",
     "date": "2026-12-02",
