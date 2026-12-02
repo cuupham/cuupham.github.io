@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "choi-game-khong-ton-buoi-toi",
+    "title": "Chơi game trên Tobirift mà không tốn cả buổi tối",
+    "date": "2026-12-02",
+    "category": "Hướng dẫn dùng web",
+    "excerpt": "Chọn một trò trên Tobirift, hẹn giờ trước khi chơi và đóng trang khi chuông reo. Thử dành 10 phút sau bữa tối để vẫn còn thời gian cho việc khác.",
+    "slug": "bai-viet-choi-game-khong-ton-buoi-toi",
+    "href": "/bai-viet/bai-viet.html?bai=choi-game-khong-ton-buoi-toi",
+    "body": [
+      "<p>Chọn một trò trên Tobirift, hẹn giờ trước khi chơi và đóng trang khi chuông reo. Thử dành 10 phút sau bữa tối để vẫn còn thời gian cho việc khác.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Máy tính mở thư viện game Tobirift cạnh điện thoại đặt hẹn giờ 10 phút trên bàn buổi tối\"><figcaption>Đặt hẹn giờ trước khi mở ván đầu.</figcaption></figure>",
+      "<h2>Chốt giờ trước khi chơi</h2>",
+      "<p>Gắn giờ chơi với một việc bạn vốn làm mỗi tối, chẳng hạn dọn bàn sau bữa ăn. Nếu tối nay bạn chỉ rảnh năm phút, hãy chọn năm phút. Hôm nào thong thả, bạn có thể dành 20 phút và định trước giờ kết thúc.</p>",
+      "<p>Nếu đang làm dở việc gì, hãy ghi một dòng về bước sẽ làm khi quay lại. Ví dụ, ghi «viết nốt đoạn kết» rồi đặt chuông. Bạn có thể dành một khung giờ riêng để xem tin nhắn sau khi chơi.</p>",
+      "<p>Cuộc gọi đến có thể làm bạn mất tập trung ngay cả khi bạn để máy yên. Trên Android, hãy thử hẹn giờ cho chế độ Không làm phiền. Tùy máy, bạn có thể cho phép thông báo từ người hoặc ứng dụng cần thiết.</p>",
+      "<h2>Chọn một trò cho phiên ngắn</h2>",
+      "<p>Chọn trò theo nhịp bạn muốn trong vài phút tới. Dùng chuông hẹn giờ riêng để biết lúc nào nên dừng, kể cả khi ván đang diễn ra.</p>",
+      "<ul><li>Rắn săn mồi hợp lúc muốn chơi theo phản xạ. Hết ván sát giờ thì rời trang ngay.</li><li>2048 hợp lúc muốn tự chọn nhịp đi. Khi chuông reo, cứ để lại nước đi còn đang tính.</li><li>Tetris hợp lúc muốn theo nhịp khối rơi. Nếu cần ngắt giữa ván trên máy tính, bấm P để tạm dừng.</li><li>Lật thẻ nhớ hợp lúc muốn thử trí nhớ. Đồng hồ trên bàn đo thời gian của ván, còn chuông riêng báo hết giờ chơi.</li></ul>",
+      "<p>Rắn săn mồi, 2048 và Tetris lưu điểm cao nhất trên trình duyệt. Khi bạn hoàn thành một ván, Lật thẻ nhớ lưu riêng kỷ lục ít lượt nhất và nhanh nhất. Cứ để kỷ lục làm mốc cho dịp khác.</p>",
+      "<h2>Đóng trang khi chuông reo</h2>",
+      "<p>Nếu chuông reo, hãy đóng trang và đứng dậy làm việc bạn đã chọn sẵn. Nếu vẫn muốn chơi thêm, hãy hẹn một buổi khác. Cuối buổi, chỉ cần tự hỏi mình đã dừng đúng phút dự định chưa.</p>",
+      "<h2>Thử một phiên tối nay</h2>",
+      "<p>Đặt chuông 10 phút rồi chọn một trò trong <a href=\"/games/\">thư viện game Tobirift</a>. Trước khi mở ván đầu, quyết định xem bạn sẽ làm gì ngay sau khi đóng trang.</p>"
+    ]
+  },
+  {
     "id": "nhac-nen-khi-doc-truyen",
     "title": "Nhạc nền khi đọc truyện: chọn sao cho không xao nhãng",
     "date": "2026-12-02",
@@ -815,7 +840,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 840 chương. Cả 9 truyện đều đang ra: 6 truyện có 1 tập, 2 truyện có 9 tập, 1 truyện có 10 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 840 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, hai truyện có 9 tập, một truyện có 10 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">Cả 9 truyện đều đang ra — 6 truyện 1 tập, 2 truyện 9 tập, 1 truyện 10 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
