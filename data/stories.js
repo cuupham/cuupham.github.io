@@ -79,7 +79,7 @@ export const STORIES = [
     trangChiTiet: 'truyen/tien-hiep-huyen-huyen.html',
     tieuDe: 'Tàn Chung Vấn Đạo',
     theLoai: 'Tiên hiệp',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     tomTat:
       'Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang trong ngực mảnh chuông đồng của cha — vật duy nhất luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. ' +
       'Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau mười năm trước.',
