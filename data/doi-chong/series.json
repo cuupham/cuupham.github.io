@@ -35,7 +35,7 @@
     {
       "id": "van",
       "ten": "Vân",
-      "vaiTro": "Khách hàng cửa hàng nhỏ; bài thử trả250k đã duyệt/chi thứ Sáu ch13; hai bài mới chưa chốt ch15"
+      "vaiTro": "Khách hàng; thử250k paid ch13; ch16 confirms2articles700k/month, unpaid ch20; article1 revisionMon pending, article2duefollowingThu"
     },
     {
       "id": "lien",
@@ -50,7 +50,7 @@
     {
       "id": "me-han",
       "ten": "Mẹ Hân",
-      "vaiTro": "Nghe tin Tuấn/Mi ch9; tôn trọng yêu cầu không gọi ai; chưa biết mọi chi tiết"
+      "vaiTro": "Mẹ Hân; ch17 hears false rumor, sourceunknown; ch18 listens/accepts boundaries; no calls to others"
     }
   ],
   "timeline": [
@@ -69,6 +69,10 @@
     {
       "moc": "Ch11–15 | Wed→Sun",
       "suKien": "Trial approved Wed; Thu Liên drinks; Fri250k paid+Phương correction; Sat Hân initiates45min Mi meeting; Sun landlord inspection/two-article quote pending/dinner Liên"
+    },
+    {
+      "moc": "Ch16–20 | Mon→Sat",
+      "suKien": "2articles700k confirmedMon; Tue rumor/mother; Wed frame+fan repair, motherlistens; Thu article1submission+Tuấn ownapology; Fri feedback/article2sources; Sat lobbybelongingspickup+sparekeyreturned. No newpayment/noMi reconciliation."
     }
   ],
   "quanHe": [
@@ -76,7 +80,7 @@
     "Hân — Mi: bạn thân",
     "Tuấn — Mi: xuất hiện cùng trong ảnh cưới",
     "Hân — Hùng: đồng nghiệp cũ",
-    "Hân — Vân: khách hàng tự tìm, bài thử đã trả, chưa có việc tháng",
+    "Hân — Vân: khách hàng tự tìm; hai bài tháng đầu đã chốt, chưa thanh toán ch20",
     "Hân — Liên: hàng xóm hỗ trợ thường ngày",
     "Hân — Mi sau ch14: đã gặp theo chủ động Hân, chưa nối liên lạc"
   ],
@@ -186,27 +190,32 @@
     {
       "soChuong": 16,
       "tieuDe": "Một tháng có lịch",
-      "keHoach": "Thống nhất việc tháng đầu có giới hạn sửa và lịch thu."
+      "keHoach": "Thống nhất việc tháng đầu có giới hạn sửa và lịch thu.",
+      "canon": true
     },
     {
       "soChuong": 17,
       "tieuDe": "Chuyện kể qua người khác",
-      "keHoach": "Lời đồn ly hôn lan tới mẹ; Hân kể phần mình muốn kể."
+      "keHoach": "Lời đồn ly hôn lan tới mẹ; Hân kể phần mình muốn kể.",
+      "canon": true
     },
     {
       "soChuong": 18,
       "tieuDe": "Không cần người xác nhận",
-      "keHoach": "Mẹ lắng nghe; Hân ngừng tìm bằng chứng cho nỗi đau."
+      "keHoach": "Mẹ lắng nghe; Hân ngừng tìm bằng chứng cho nỗi đau.",
+      "canon": true
     },
     {
       "soChuong": 19,
       "tieuDe": "Phần việc của Tuấn",
-      "keHoach": "Tuấn tự chịu trách nhiệm chuyện cũ; không nhờ Hân xoa dịu Mi."
+      "keHoach": "Tuấn tự chịu trách nhiệm chuyện cũ; không nhờ Hân xoa dịu Mi.",
+      "canon": true
     },
     {
       "soChuong": 20,
       "tieuDe": "Chiếc chìa khóa còn lại",
-      "keHoach": "Dọn đồ hôn nhân còn lại theo hẹn, chìa khóa không thành cớ tái hợp."
+      "keHoach": "Dọn đồ hôn nhân còn lại theo hẹn, chìa khóa không thành cớ tái hợp.",
+      "canon": true
     },
     {
       "soChuong": 21,
