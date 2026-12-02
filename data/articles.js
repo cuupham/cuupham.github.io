@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nghe-radio-buoi-sang",
+    "title": "Nghe radio buổi sáng: chọn kênh sao cho tỉnh táo",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn bản tin ngắn để nắm tin đầu ngày, kênh nhạc khi chuẩn bị ra cửa và kênh địa phương nếu cần nghe tình hình giao thông.",
+    "slug": "bai-viet-nghe-radio-buoi-sang",
+    "href": "/bai-viet/bai-viet.html?bai=nghe-radio-buoi-sang",
+    "body": [
+      "<p>Nghe bản tin ngắn nếu bạn cần nắm tin đầu ngày, hoặc mở kênh thiên về nhạc khi chuẩn bị ra khỏi nhà. Nếu sắp đi làm, hãy dò thử kênh có tin giao thông đúng khu vực. Chọn một khung giờ vừa với việc bạn đang làm và tắt khi thấy mình bị phân tâm.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, radio để bàn có núm dò kênh đặt cạnh cốc cà phê và chìa khóa trên bàn bếp, ánh nắng sớm chiếu qua cửa sổ, không chữ và không logo\"><figcaption>Radio để bàn cạnh cốc cà phê buổi sáng.</figcaption></figure>",
+      "<h2>Chọn kênh theo nhu cầu</h2>",
+      "<p>Với radio trực tiếp, đài chọn sẵn nội dung và phát theo lịch. Bạn chỉ cần mở đúng kênh, qua sóng FM hoặc luồng phát trực tuyến của đài. Hãy nghe thử đúng giờ bạn thường dậy để biết chương trình có hợp với buổi sáng của mình.</p>",
+      "<ul><li>Bản tin: chọn một lượt tin ngắn nếu bạn chỉ cần nắm những việc chính trước khi ra cửa.</li><li>Kênh nhạc: thử một khung giờ ít lời dẫn nếu bạn muốn nghe nhạc trong lúc pha cà phê.</li><li>Chương trình trò chuyện: chọn người dẫn bạn thích nếu muốn nghe một giọng quen lúc ăn sáng.</li></ul>",
+      "<h2>Dò đài theo khu vực</h2>",
+      "<p>Bản tin toàn quốc hợp khi bạn muốn nắm thời sự chung. Với chuyến đi làm, hãy tìm đài địa phương hoặc luồng giao thông dành cho khu vực bạn đi qua. Xem lịch phát để biết bản tin có lên sóng trước giờ bạn rời nhà hay không.</p>",
+      "<h2>Gắn giờ nghe với bữa sáng</h2>",
+      "<p>Gắn giờ nghe với lúc pha cà phê để có một mốc dễ nhớ. Nếu thiết bị có chế độ báo thức bằng radio, thử cài kênh đã lưu và kiểm tra âm lượng từ tối hôm trước. Dùng lúc dọn xong bàn ăn làm mốc tắt đài.</p>",
+      "<p>Ở nhà, thử mở nhỏ khi gấp quần áo và để ý xem tiếng radio có làm việc đó dễ chịu hơn không. Nếu phải đọc lại lịch hẹn vì mải nghe người dẫn, hãy tắt đài đến khi xem xong.</p>",
+      "<h2>Chỉnh kênh trước khi lái</h2>",
+      "<p>Chọn kênh và chỉnh âm lượng trước khi xe lăn bánh. Nếu cần tìm kênh khác hoặc chỉnh ứng dụng trên điện thoại, hãy đợi đến khi đã đỗ xe an toàn. Khi cần dồn sự chú ý cho đường đông, hãy giảm âm lượng hoặc tắt radio nếu thao tác được an toàn.</p>",
+      "<h2>Thử vào sáng mai</h2>",
+      "<p>Lưu một kênh tối nay và nghe thử trong lúc ăn sáng mai. Khi muốn tự chọn nội dung trước khi nghe, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=nghe-podcast-khi-di-bo\">chọn podcast khi đi bộ</a> hoặc <a href=\"/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec\">chọn nhạc lofi khi làm việc</a> theo sở thích.</p>"
+    ]
+  },
+  {
     "id": "chon-that-lung-di-lam",
     "title": "Chọn thắt lưng đi làm sao cho vừa eo, hợp giày",
     "date": "2026-12-02",
