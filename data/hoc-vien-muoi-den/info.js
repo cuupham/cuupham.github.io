@@ -2222,6 +2222,36 @@ export const STORY_INFO = {
         "soChuong": 335,
         "tieuDe": "Khoảng trắng trước phép so",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Lô hàng đứng trước ô còn trống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Phần nhận không xóa phần thiếu",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Bản sửa tới sau giờ người nhận chọn",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Người tiếp không cần mượn tên người trước",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Sổ mở mà kho vẫn riêng",
+        "arc": "arc-12"
       }
     ]
   }
