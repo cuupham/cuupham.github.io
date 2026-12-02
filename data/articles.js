@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-ao-khoac-da",
+    "title": "Chọn áo khoác dạ vừa vai, đủ ấm mà không nặng",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "So sánh định lượng vải và thành phần sợi, rồi thử áo khoác dạ với lớp áo bạn hay mặc. Chọn chiều dài dễ di chuyển và chăm áo theo nhãn.",
+    "slug": "bai-viet-chon-ao-khoac-da",
+    "href": "/bai-viet/bai-viet.html?bai=chon-ao-khoac-da",
+    "body": [
+      "<p>Để mặc ấm mà vẫn gọn, hãy chọn áo khoác dạ nhẹ vai và đủ chỗ cho một lớp len mỏng. Khi thử, hãy cài khuy, đưa tay ra trước rồi ngồi xuống để biết lưng áo có căng và vạt áo có vướng không.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một người mặc áo khoác dạ màu nâu dài trên gối bên ngoài áo len mỏng màu kem, hai tay đưa nhẹ ra trước để thử độ rộng vai, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thử cử động vai khi mặc áo dạ ngoài lớp len mỏng.</figcaption></figure>",
+      "<h2>Định lượng vải và thành phần</h2>",
+      "<p>Nếu cửa hàng ghi g/m², con số đó cho biết một mét vuông vải nặng bao nhiêu. Khi hai mẫu dùng cùng đơn vị, bạn có thể so độ nặng của vải. Kiểu dệt ảnh hưởng đến độ ấm, còn lớp lót và chiều dài vạt góp phần vào trọng lượng cả áo.</p>",
+      "<p>Đọc tỷ lệ từng sợi ở mục thành phần vải ngoài trên nhãn áo. Sau đó, sờ mặt vải để so độ mềm và mặc thử để xem vạt áo rủ theo người hay giữ dáng đứng như bạn muốn.</p>",
+      "<ul><li>Dạ len nguyên chất là lựa chọn đáng thử nếu bạn thích dáng đứng, nhất là với vải dệt dày.</li><li>Len pha cashmere thường mềm và rủ hơn. Cashmere nguyên chất cho cảm giác nhẹ, mềm nhưng cần chú ý chỗ hay cọ xát.</li><li>Dạ pha polyester có thể giữ dáng tốt. Hãy thử từng mẫu vì tỷ lệ sợi pha và cấu trúc vải thay đổi theo áo.</li></ul>",
+      "<h2>Vai vừa khi mặc thêm lớp</h2>",
+      "<p>Mang theo chiếc áo len mỏng hoặc áo vest bạn mặc nhiều nhất để thử cùng. Với áo dạ có đường ráp vai rõ, đường may nên nằm gần mép vai. Khi cài khuy, thử đưa tay ra trước như lúc với tay lấy đồ để xem lưng áo có bị căng.</p>",
+      "<p>Nếu chỉ mặc thêm một lớp, hãy thử áo len dệt mỏng để tay áo ít bị dồn vải. Gập khuỷu tay vài lần và kiểm tra xem tay áo bên trong có bị kéo lên không. Nếu vẫn chật, thử phom rộng hơn quanh vai và bắp tay.</p>",
+      "<h2>Chiều dài theo cách di chuyển</h2>",
+      "<p>Vạt đến giữa đùi hoặc trên gối là điểm bắt đầu nếu bạn hay ngồi xe. Vạt qua gối che thêm phần chân và đáng thử nếu bạn đi bộ ngoài trời nhiều. Với cả hai dáng, hãy cài khuy rồi bước dài và ngồi xuống để xem gấu áo có vướng không.</p>",
+      "<h2>Chăm áo theo nhãn</h2>",
+      "<p>Xem nhãn chăm sóc trước khi làm sạch áo, nhất là nếu bạn muốn tự giặt ở nhà. Một số áo dạ cho phép giặt nước, còn mẫu ghi chỉ giặt khô cần được mang đến tiệm. Giữa các lần làm sạch, bạn có thể chăm áo như sau.</p>",
+      "<ul><li>Chải nhẹ áo dạ dệt thoi bằng bàn chải mềm theo chiều dọc thân áo để lấy bụi trên mặt vải.</li><li>Treo áo dệt thoi trên móc có đệm hoặc móc bản rộng ôm theo dáng vai.</li><li>Cuối mùa, cất áo sạch và khô hẳn vào túi kín để hạn chế sâu bướm ăn len.</li></ul>",
+      "<h2>Mặc thử trước khi chọn</h2>",
+      "<p>Khi phân vân giữa hai chiếc, hãy mặc lại từng chiếc với bộ đồ bạn dùng nhiều nhất và chọn chiếc dễ cử động hơn. Nếu muốn giữ ấm thêm ở cổ, xem <a href=\"/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh\">cách chọn khăn quàng cổ mùa lạnh</a>.</p>"
+    ]
+  },
+  {
     "id": "rua-rau-cu-dung-cach",
     "title": "Rửa rau củ đúng cách: sạch đất mà không dập lá",
     "date": "2026-12-02",
