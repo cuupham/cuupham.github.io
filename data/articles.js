@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sap-xep-ban-an-gon-gang",
+    "title": "Sắp xếp bàn ăn gọn gàng trong 5 phút sau bữa",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Dành 5 phút sau bữa để thu bát đĩa, lau mặt bàn và chừa chỗ cho bữa kế tiếp. Đặt sẵn đồ dùng vừa đủ để dọn bàn nhanh hơn.",
+    "slug": "bai-viet-sap-xep-ban-an-gon-gang",
+    "href": "/bai-viet/bai-viet.html?bai=sap-xep-ban-an-gon-gang",
+    "body": [
+      "<p>Sau bữa ăn, hãy dành 5 phút để thu đồ đã dùng, lau mặt bàn và chuẩn bị chỗ cho bữa kế tiếp. Bắt đầu ngay khi đứng dậy để vụn thức ăn và bát đĩa bẩn không còn nằm trên bàn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một bàn ăn gia đình bằng gỗ với bàn tay đang lau mặt bàn bằng khăn mềm, hai tấm lót sạch ở mép bàn và khoảng giữa bàn còn trống, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Lau mặt bàn và chừa chỗ cho món ăn chung.</figcaption></figure>",
+      "<h2>Dọn bàn theo nhịp 5 phút</h2>",
+      "<p>Chia 5 phút thành ba lượt ngắn để dễ bắt đầu sau mỗi bữa. Nếu cả nhà cùng dọn, mỗi người mang bát đĩa của mình vào bếp khi đứng lên. Người lau bàn có thể bắt đầu ngay khi mặt bàn đã trống.</p>",
+      "<ol><li>Hai phút đầu, chuyển bát đĩa đã dùng vào bếp và nhấc tấm lót bẩn khỏi bàn.</li><li>Hai phút tiếp theo, gom vụn thức ăn rồi lau sạch vết nước và nước sốt.</li><li>Phút cuối, kiểm tra xem mặt bàn đã khô rồi xếp lại chỗ ngồi cho bữa sau.</li></ol>",
+      "<p>Nếu bàn ăn cũng là chỗ làm bài, hãy để một giỏ cạnh bàn cho sách vở đang dùng. Trước giờ ăn, gom sách vở vào giỏ để dễ lấy lại sau. Cuối ngày, trả sách vở về kệ để giỏ sẵn chỗ cho ngày mai.</p>",
+      "<h2>Lau theo chất liệu mặt bàn</h2>",
+      "<p>Thấm ngay nước đổ bằng khăn mềm, kể cả khi mọi người còn đang ăn. Sau bữa, gom vụn thức ăn vào đĩa trước khi mang đĩa vào bếp. Gấp khăn lại để đổi sang mặt sạch khi lau vùng khác.</p>",
+      "<p>Với mặt gỗ, xem hướng dẫn của nhà sản xuất trước khi dùng khăn ẩm hoặc chất tẩy. Nếu được lau ẩm, hãy vắt kỹ khăn mềm rồi dùng khăn khô lau lại ngay. Chờ cả mặt bàn lẫn tấm lót khô trước khi đặt tấm lót trở lại.</p>",
+      "<h2>Chừa chỗ cho bữa sau</h2>",
+      "<p>Bày vừa đủ theo số người ăn và món sẽ dọn. Chẳng hạn, bữa cơm chỉ cần bát và đũa ở từng chỗ, còn món canh dùng một muôi chung. Nếu dùng tấm lót, chọn loại dễ lau và cất cùng chỗ với đồ dùng hằng ngày.</p>",
+      "<p>Giữ khoảng giữa bàn đủ rộng cho đĩa thức ăn chung để mọi người dễ gắp. Nếu muốn trang trí, một đĩa trái cây thấp sẽ giữ tầm nhìn giữa những người ngồi đối diện. Với bàn nhỏ, dời đĩa trái cây sang kệ trước khi mang thức ăn ra.</p>",
+      "<h2>Thử ngay sau bữa tới</h2>",
+      "<p>Thử dọn theo nhịp này sau bữa tối, khi mọi người vừa rời bàn. Bạn có thể xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=sap-xep-ban-lam-viec\">sắp xếp bàn làm việc</a> nếu giấy tờ thường tràn sang bàn ăn.</p>"
+    ]
+  },
+  {
     "id": "kiem-tra-pin-laptop",
     "title": "Kiểm tra pin laptop: biết khi nào cần thay",
     "date": "2026-12-02",
