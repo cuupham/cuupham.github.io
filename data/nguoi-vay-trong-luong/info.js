@@ -2222,6 +2222,36 @@ export const STORY_INFO = {
         "soChuong": 335,
         "tieuDe": "Cái bát để lại trên kệ",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Phần chờ cũng có giá",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Một kỳ học vừa sức",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Ca mới bên tấm bảng cũ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Vạch mốc đầu giờ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Đường về ghi ở mặt sau",
+        "arc": "arc-12"
       }
     ]
   }
