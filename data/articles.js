@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sap-xep-tu-do-theo-mua",
+    "title": "Sắp xếp tủ đồ theo mùa: nên cất gì, treo gì?",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Đổi một ngăn tủ theo mùa trong 30 phút. Biết món nào nên treo hay gấp, khi nào dùng túi hút chân không và cách phòng mọt quần áo.",
+    "slug": "bai-viet-sap-xep-tu-do-theo-mua",
+    "href": "/bai-viet/bai-viet.html?bai=sap-xep-tu-do-theo-mua",
+    "body": [
+      "<p>Để đồ hợp thời tiết ở chỗ dễ lấy và chuyển đồ trái mùa lên kệ cao hoặc vào hộp. Gấp áo len để giữ dáng vai và treo áo khoác có phom cứng. Khi đồ đã sạch và khô hẳn, bạn có thể dành 30 phút để đổi một ngăn tủ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, tủ quần áo mở với áo khoác trên móc vai rộng, áo len gấp trên kệ và hộp đựng đồ trái mùa ở ngăn trên, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Áo khoác treo, áo len gấp và đồ trái mùa cất trên kệ.</figcaption></figure>",
+      "<h2>Chọn đồ cất theo thời tiết</h2>",
+      "<p>Nhìn thời tiết sắp tới ở nơi bạn sống rồi chọn đồ cho những ngày đi làm hoặc đi học. Khi trời ấm lên, cất áo len dày nhưng giữ một áo khoác mỏng gần cửa tủ để mặc hôm trở gió. Đồ dùng quanh năm có thể giữ nguyên chỗ.</p>",
+      "<h2>Gấp áo len, treo áo khoác</h2>",
+      "<p>Gấp áo len dệt kim và đặt nằm trên kệ để vai áo giữ dáng. Với áo vest hoặc áo khoác đứng dáng, chọn móc bản rộng vừa vai áo. Chừa một chút khoảng trống giữa các móc để lấy áo ra dễ hơn và hạn chế nếp nhăn.</p>",
+      "<p>Túi hút chân không giúp tiết kiệm chỗ khi cất ngắn hạn đồ bền như quần jeans. Kiểm tra khóa và van nếu túi phồng trở lại sau khi hút. Với áo phao lông vũ, chừa chỗ treo để áo giữ độ phồng khi cất qua mùa.</p>",
+      "<h2>Phòng mọt bằng hộp kín</h2>",
+      "<p>Giặt hoặc làm sạch theo nhãn rồi để đồ khô hẳn trước khi cất. Hút bụi các góc tủ và cho áo len sạch vào hộp có nắp kín để ngăn mọt quần áo. Nếu thích mùi gỗ tuyết tùng hoặc oải hương, hãy xem chúng là cách tạo hương cho tủ.</p>",
+      "<h2>Đổi một ngăn trong 30 phút</h2>",
+      "<p>Chọn một ngăn vừa sức và đặt hộp đựng cạnh tủ trước khi bấm giờ. Dành nửa giờ cho việc đổi chỗ đồ đã sạch và khô. Món cần giặt có thể để riêng trong giỏ và cất sau khi khô.</p>",
+      "<ol><li>5 phút đầu, chọn đồ sắp mặc và gom riêng đồ trái mùa.</li><li>10 phút tiếp, hút bụi ngăn tủ rồi gấp hoặc treo đồ của mùa mới.</li><li>10 phút sau, đóng gói đồ trái mùa và ghi nhãn theo nhóm, ví dụ “Áo len dày”.</li><li>5 phút cuối, cất hộp lên kệ khô và đưa món hay mặc nhất ra phía trước.</li></ol>",
+      "<h2>Bắt đầu với ngăn hay dùng</h2>",
+      "<p>Hãy thử đổi ngăn bạn mở mỗi sáng để đồ cần mặc trong tuần nằm ngay trong tầm tay. Nếu áo phao còn chờ làm sạch, xem <a href=\"/bai-viet/bai-viet.html?bai=giat-ao-khoac-phao\">cách giặt áo khoác phao</a> và để áo khô hẳn trước khi cất qua mùa.</p>"
+    ]
+  },
+  {
     "id": "don-email-cu",
     "title": "Dọn email cũ: nên xóa gì cho nhẹ hộp thư?",
     "date": "2026-12-02",
