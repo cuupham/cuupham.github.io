@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sao-luu-danh-ba-dien-thoai",
+    "title": "Sao lưu danh bạ điện thoại: đổi máy không mất số",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Đồng bộ danh bạ với Google hoặc iCloud, lưu thêm tệp vCard và kiểm tra số liên hệ trên máy mới trước khi xóa máy cũ.",
+    "slug": "bai-viet-sao-luu-danh-ba-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=sao-luu-danh-ba-dien-thoai",
+    "body": [
+      "<p>Trước khi đổi điện thoại, hãy đồng bộ danh bạ với tài khoản bạn sẽ dùng trên máy mới. Xuất thêm một tệp vCard để có bản sao riêng. Chỉ xóa máy cũ sau khi đã mở vài liên hệ quan trọng trên máy mới và đối chiếu số.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, hai điện thoại đặt cạnh nhau hiện các thẻ liên hệ cách điệu, một biểu tượng đám mây và một biểu tượng tệp nằm giữa hai máy, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Đồng bộ danh bạ giữa hai điện thoại.</figcaption></figure>",
+      "<h2>Đồng bộ danh bạ theo tài khoản</h2>",
+      "<p>Danh bạ trên máy cũ có thể nằm rải rác trong tài khoản, bộ nhớ máy hoặc SIM. Khi đăng nhập trên máy mới, bạn sẽ thấy các số đã lưu trong tài khoản sau khi bật đồng bộ. Với số chỉ có trên SIM hoặc trong máy, hãy sao chép chúng sang tài khoản trước.</p>",
+      "<ul><li>Android: tìm mục đồng bộ Danh bạ Google trong Cài đặt. Chọn tài khoản rồi bật tự động sao lưu danh bạ trên máy và SIM nếu có.</li><li>SIM: nếu máy Android thiếu tùy chọn tự động, mở Danh bạ Google, vào mục Quản lý SIM rồi nhập số vào tài khoản Google.</li><li>iPhone: vào Cài đặt, chạm tên bạn, chọn iCloud rồi bật Danh bạ trong danh sách ứng dụng lưu vào iCloud.</li></ul>",
+      "<h2>Xuất danh bạ thành tệp vCard</h2>",
+      "<p>Tệp vCard (.vcf) giữ một bản sao danh bạ tại thời điểm xuất. Trên Android, mở Danh bạ Google, chọn xuất ra tệp rồi chọn các tài khoản cần sao lưu. Với danh bạ iCloud, mở mục Danh bạ trên iCloud.com, chọn tất cả liên hệ rồi xuất vCard.</p>",
+      "<p>Lưu tệp ở nơi bạn mở được bằng thiết bị khác, chẳng hạn thư mục riêng trên máy tính. Nếu vừa thêm số quan trọng, hãy xuất lại trước khi đổi máy. Đặt ngày trong tên tệp để dễ nhận ra bản mới nhất.</p>",
+      "<h2>Chuyển danh bạ sang máy mới</h2>",
+      "<p>Khi đã biết danh bạ nằm ở đâu, hãy chọn cách chuyển theo tài khoản đang giữ các số. Nếu cùng một nhóm liên hệ đã hiện đủ nhờ đồng bộ, hãy giữ tệp vCard làm bản dự phòng để tránh nhập thêm bản trùng.</p>",
+      "<ul><li>Đổi máy cùng hệ: dùng lại tài khoản Google hoặc tài khoản Apple đang giữ danh bạ, rồi bật đồng bộ trên máy mới.</li><li>Android sang iPhone: thêm tài khoản Google trong cài đặt Danh bạ và bật Danh bạ. Nếu muốn chuyển hẳn sang iCloud, nhập vCard trên iCloud.com.</li><li>iPhone sang Android: với danh bạ iCloud, xuất vCard rồi dùng mục Nhập từ tệp trong Danh bạ Google. Chọn đúng tài khoản nhận.</li></ul>",
+      "<h2>Kiểm tra số thiếu và số trùng</h2>",
+      "<p>Trên máy mới, mở danh bạ theo từng tài khoản và tìm vài số bạn hay gọi. So cả số điện thoại trong từng thẻ, nhất là liên hệ có nhiều số. Nếu thiếu một nhóm, quay lại máy cũ xem nhóm đó nằm trên SIM hay trong tài khoản khác.</p>",
+      "<p>Nếu thấy hai thẻ cùng tên, đối chiếu số trước khi gộp vì có thể đó là hai người khác nhau. Khi cùng một người xuất hiện ở hai tài khoản, hãy kiểm tra nguồn hiển thị trước. Giữ máy cũ đến khi bạn đã kiểm tra xong.</p>",
+      "<h2>Sao lưu trước khi bàn giao máy</h2>",
+      "<p>Hãy giữ tệp vCard mới nhất ở nơi bạn có thể mở lại sau khi bàn giao máy. Nếu đang chuẩn bị chuyển cả dữ liệu khác, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai\">cách sao lưu ảnh điện thoại</a> và <a href=\"/bai-viet/bai-viet.html?bai=quan-ly-mat-khau\">cách quản lý mật khẩu</a>.</p>"
+    ]
+  },
+  {
     "id": "doc-truyen-ngan-truoc-khi-ngu",
     "title": "Đọc truyện ngắn trước khi ngủ: chọn tập nào vừa đủ",
     "date": "2026-12-02",
