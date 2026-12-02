@@ -91,3 +91,18 @@ export const CHUONG = {
     "Hồ sơ điện tử đủ vạch ra khoản tiền bị rút ruột, nhưng bộ chứng từ gốc Mai định nộp sáng hôm sau đã biến mất cùng chiếc túi của cô.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quân soi đèn kiểm tra máng cáp ở tầng hầm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
