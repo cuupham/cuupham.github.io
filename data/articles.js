@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tui-xach-di-lam",
+    "title": "Túi xách đi làm: chọn sao cho vừa đồ cả ngày",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Đo thân laptop và thử xếp đồ bạn mang mỗi ngày trước khi chọn túi đi làm. Xem cách kiểm tra ngăn, quai đeo, khóa kéo và chăm túi theo chất liệu.",
+    "slug": "bai-viet-tui-xach-di-lam",
+    "href": "/bai-viet/bai-viet.html?bai=tui-xach-di-lam",
+    "body": [
+      "<p>Chọn túi đi làm vừa thân laptop và bìa hồ sơ lớn nhất bạn thường mang. Thử xếp thêm đồ của một ngày rồi đeo túi vài phút. Túi vừa đồ khi khóa kéo đóng nhẹ tay và quai vẫn dễ chịu lúc đi bộ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, túi đi làm mở khóa trên bàn với laptop trong ngăn đệm, bìa hồ sơ A4 và túi đựng sạc bên cạnh, bình nước có nắp trong ngăn ngoài, không chữ và không logo\"><figcaption>Laptop, hồ sơ và bình nước trong túi đi làm.</figcaption></figure>",
+      "<h2>Kích thước ngăn và miệng túi</h2>",
+      "<p>Nhãn 14 inch nói về đường chéo màn hình nên hai máy cùng cỡ vẫn có thể khác kích thước thân. Đo chiều ngang, chiều sâu và độ dày của máy khi gập, tính cả ốp nếu có. So số đo với lòng ngăn laptop và thử đưa máy qua miệng ngăn.</p>",
+      "<p>Bìa hồ sơ A4 cần lọt qua miệng túi và nằm phẳng khi khóa đã đóng. Hãy thử bằng bìa bạn hay dùng vì mép bìa có thể rộng hơn tờ giấy. Ưu tiên ngăn laptop có đệm và đáy ngăn cách đáy túi một khoảng.</p>",
+      "<h2>Ngăn túi cho ngày đi làm</h2>",
+      "<p>Hãy thử xếp đồ như lúc chuẩn bị đi làm. Chừa chỗ cho hộp cơm nếu bạn mang theo thường xuyên. Khi túi đã đầy, thử lấy riêng bìa hồ sơ ra và cất lại để xem có phải chuyển đồ qua lại không.</p>",
+      "<ul><li>Đặt laptop vào ngăn đệm, để bìa hồ sơ hoặc sổ trong ngăn chính.</li><li>Gom bộ sạc và chuột vào một ngăn riêng để chúng khỏi tì vào máy.</li><li>Vặn kín nắp bình nước và đặt bình đứng trong ngăn tách khỏi laptop.</li><li>Cất thẻ ra vào và chìa khóa trong ngăn nhỏ dễ với tới.</li></ul>",
+      "<h2>Quai đeo theo quãng đường</h2>",
+      "<p>Thử quai với lượng đồ bạn thực sự mang. Đi vài bước để xem quai có trượt hoặc cấn vai và thử nhấc túi bằng quai xách. Với quai đeo vai, ưu tiên bản rộng có đệm và chỉnh được độ dài.</p>",
+      "<ul><li>Túi tote dễ lấy hồ sơ trên quãng ngắn. Chọn mẫu có ngăn đệm nếu mang laptop.</li><li>Túi đeo chéo dễ kéo ra trước để lấy đồ. Khi đeo, sức nặng vẫn dồn lên một vai.</li><li>Ba lô chia tải lên hai vai, hợp khi đi bộ xa hoặc mang nặng. Chỉnh cả hai quai để túi ôm sát lưng.</li></ul>",
+      "<h2>Khóa kéo và cách chăm túi</h2>",
+      "<p>Kéo khóa vài lần khi túi có đồ để xem khóa chạy đều và có mắc lớp lót không. Nếu hay gặp mưa, kiểm tra mô tả kháng nước của cả vải và khóa. Xem đường may và các khe hở quanh miệng túi vì nước có thể lọt qua đó.</p>",
+      "<p>Với túi da, thấm nước bằng khăn mềm khô rồi để túi khô tự nhiên ở chỗ thoáng. Với nylon hoặc canvas, lau vết bẩn nhỏ bằng khăn ẩm nếu nhãn chăm sóc cho phép. Để túi khô hẳn trước khi cất.</p>",
+      "<h2>Thử túi trước khi chọn</h2>",
+      "<p>Khi đi thử túi, mang theo laptop và bìa hồ sơ bạn dùng nhiều nhất. Đeo thử với chiếc áo khoác bạn thường mặc để kiểm tra độ dài quai. Nếu đang chuẩn bị trang phục cho cả tuần, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">cách phối đồ đi làm trong 5 phút</a>.</p>"
+    ]
+  },
+  {
     "id": "uong-du-nuoc-moi-ngay",
     "title": "Uống đủ nước mỗi ngày: cách nhắc mình đơn giản",
     "date": "2026-12-02",
