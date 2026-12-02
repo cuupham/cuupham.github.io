@@ -1,0 +1,84 @@
+.flappy .play-area {
+  background: var(--arcade);
+  box-shadow: var(--shadow-game);
+}
+
+.flappy #board {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+.flappy .game-hint { display: block; }
+
+.flappy .sound-toggle {
+  min-height: var(--touch);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--font-sm);
+  font-weight: 700;
+}
+
+.flappy .sound-toggle[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.flappy-cover {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: linear-gradient(#192e52, #457a8c 94%, #8ac690 94%);
+}
+
+.flappy-cover i { position: absolute; display: block; }
+
+.flappy-cover i:nth-child(-n+2) {
+  left: 64%;
+  width: 15%;
+  border-inline: 2px solid #133e38;
+  background: linear-gradient(90deg, #7be2a1, #379b78);
+}
+
+.flappy-cover i:nth-child(-n+2)::after {
+  content: "";
+  position: absolute;
+  inset-inline: -14%;
+  height: .6rem;
+  border: 2px solid #133e38;
+  border-radius: .2rem;
+  background: #7be2a1;
+}
+
+.flappy-cover i:nth-child(1) { top: 0; height: 29%; }
+.flappy-cover i:nth-child(1)::after { bottom: 0; }
+.flappy-cover i:nth-child(2) { bottom: 6%; height: 32%; }
+.flappy-cover i:nth-child(2)::after { top: 0; }
+
+.flappy-cover i:nth-child(3) {
+  top: 45%;
+  left: 33%;
+  width: 13%;
+  aspect-ratio: 1.25;
+  border: 2px solid #513022;
+  border-radius: 50%;
+  background: radial-gradient(circle at 68% 33%, #192e52 9%, #fff8e7 11% 19%, transparent 21%), #ffd36d;
+  box-shadow: inset .45rem -.25rem #eea34d;
+  transform: rotate(-12deg);
+}
+
+.flappy-cover i:nth-child(3)::after {
+  content: "";
+  position: absolute;
+  top: 48%;
+  left: 87%;
+  width: 36%;
+  height: 29%;
+  border: 1px solid #513022;
+  border-radius: 30% 65% 65% 30%;
+  background: #ff9b78;
+}
