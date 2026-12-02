@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "giay-di-mua",
+    "title": "Giày đi mưa: chọn sao cho đỡ trơn, ít bị ướt?",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn rãnh đế theo mặt đường bạn thường đi. Dùng giày kháng nước khi gặp mưa nhẹ và cân nhắc ủng chống thấm khi thường xuyên gặp vũng nước.",
+    "slug": "bai-viet-giay-di-mua",
+    "href": "/bai-viet/bai-viet.html?bai=giay-di-mua",
+    "body": [
+      "<p>Chọn giày đi mưa có rãnh đế phù hợp với mặt đường bạn thường đi để giảm nguy cơ trượt. Giày kháng nước thường đủ cho quãng ngắn dưới mưa nhẹ. Nếu phải đi lâu dưới mưa hoặc thường gặp vũng nước, hãy cân nhắc ủng chống thấm.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một đôi giày thấp cổ và một đôi ủng cao su cạnh thềm gạch ướt, mỗi đôi nghiêng một chiếc để thấy rãnh đế, không chữ và không logo\"><figcaption>Rãnh đế trên giày thấp cổ và ủng đi mưa.</figcaption></figure>",
+      "<h2>Đế bám theo mặt đường</h2>",
+      "<p>Hãy lật giày lên xem rãnh đế và nghĩ đến chỗ bạn thường bước qua khi trời mưa. Theo cơ quan an toàn lao động Anh HSE, độ bám phụ thuộc vào cả vật liệu đế lẫn kiểu rãnh. Nếu thông tin sản phẩm ghi có thử độ bám, hãy xem họ thử trên bề mặt nào.</p>",
+      "<ul><li>Với sàn gạch nhẵn ướt, ưu tiên đế mềm hơn, có các rãnh rõ và xếp sít nhau.</li><li>Với đường đất lầy, chọn gờ cách nhau rộng hơn để bùn dễ thoát khỏi rãnh.</li><li>Với đôi đang dùng, gỡ đất trong rãnh và kiểm tra xem đế có chỗ nào đã mòn nhẵn.</li></ul>",
+      "<h2>Giày kháng nước hay ủng?</h2>",
+      "<p>Giày kháng nước, thường ghi “water-resistant”, hợp với quãng đi bộ ngắn dưới mưa nhẹ. Nếu phải ở ngoài lâu, hãy tìm loại ghi “waterproof” và xem phần mô tả cấu tạo. Lớp màng chống thấm hoặc đường ráp được làm kín là những chi tiết đáng kiểm tra.</p>",
+      "<p>Ủng chống thấm hợp khi bạn thường xuyên phải đi qua vũng nông hoặc bùn ướt. Cổ ngang mắt cá che được phần thấp của chân, còn ủng cao hơn che thêm bắp chân khi nước bắn. Nước vẫn có thể tràn qua miệng ủng, nên hãy đi vòng qua chỗ nước sâu.</p>",
+      "<h2>Thử ủng với tất thường mang</h2>",
+      "<p>Mang theo đôi tất bạn hay dùng để thử ủng. Đi vài bước rồi kiểm tra xem gót có bị nhấc nhiều và các ngón có đủ chỗ cử động không. Với ủng cao, thử gập gối để xem miệng ủng có cọ bắp chân không.</p>",
+      "<h2>Hong khô giày sau mưa</h2>",
+      "<p>Khi về nhà, xử lý cả phần đế dính bùn lẫn lòng giày ẩm. Với giày da, đợi giày khô hẳn rồi thử sản phẩm chăm sóc đúng loại da trên một chỗ khuất trước khi dùng cho cả đôi.</p>",
+      "<ol><li>Gỡ bùn ở rãnh đế và mở dây giày. Lấy miếng lót ra nếu tháo được.</li><li>Nhét lỏng giấy báo để hút ẩm và thay giấy khi đã ướt.</li><li>Hong ở chỗ thoáng, ở nhiệt độ phòng. Tránh dùng máy sấy tóc hoặc đặt sát nguồn nhiệt.</li></ol>",
+      "<h2>Chuẩn bị cho chuyến đi mưa</h2>",
+      "<p>Trước khi ra cửa, chọn đôi có đế phù hợp với đoạn đường dễ trơn nhất. Bạn có thể xem thêm <a href=\"/bai-viet/bai-viet.html?bai=ao-khoac-di-mua\">cách chọn áo khoác đi mưa</a> hoặc <a href=\"/bai-viet/bai-viet.html?bai=giay-trang-sach-va-ben\">cách vệ sinh giày trắng theo chất liệu</a>.</p>"
+    ]
+  },
+  {
     "id": "an-toi-nhe-truoc-khi-ngu",
     "title": "Ăn tối nhẹ trước khi ngủ: chọn món sao cho dễ tiêu",
     "date": "2026-12-02",
