@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-tat-di-giay-the-thao",
+    "title": "Chọn tất đi giày thể thao: dày hay mỏng thì vừa?",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn tất mỏng nếu giày đã ôm chân, hoặc thử tất có đệm ở gót và dưới phần trước bàn chân nếu giày còn chỗ. Xem cách chọn cổ tất, chất liệu và cỡ tất cho từng buổi tập.",
+    "slug": "bai-viet-chon-tat-di-giay-the-thao",
+    "href": "/bai-viet/bai-viet.html?bai=chon-tat-di-giay-the-thao",
+    "body": [
+      "<p>Chọn tất mỏng nếu giày thể thao đã ôm chân hoặc ngón chân dễ bị ép. Nếu giày còn chỗ và bạn muốn bước êm hơn, hãy thử tất có đệm ở gót và dưới phần trước bàn chân. Mang thử cả tất lẫn giày để biết lớp đệm có làm mũi giày chật thêm không.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một đôi giày chạy thấp cổ cạnh ba đôi tất thể thao cổ ẩn, qua mắt cá và giữa bắp chân, xếp cạnh nhau để thấy chiều cao cổ tất và vùng đệm gót, không chữ và không logo\"><figcaption>Ba kiểu cổ tất thể thao cạnh giày chạy thấp cổ.</figcaption></figure>",
+      "<h2>Độ dày tùy độ ôm giày</h2>",
+      "<p>Thử tất với đúng đôi giày bạn sẽ mang đi bộ hay chạy. Nếu muốn có đệm mà vẫn giữ chỗ cho mu bàn chân, tìm loại chỉ dày ở gót và dưới phần trước bàn chân. Khi đứng và bước thử, các ngón vẫn phải cử động thoải mái.</p>",
+      "<ul><li>Đi hằng ngày với giày ôm chân, bắt đầu bằng tất mỏng, ít đệm.</li><li>Đi bộ lâu, thử đệm vừa ở gót và dưới phần trước bàn chân nếu giày còn chỗ.</li><li>Chạy dài, thử đệm dày hơn nếu bạn thích cảm giác êm và mũi giày vẫn thoải mái.</li></ul>",
+      "<h2>Cổ tất che mép giày</h2>",
+      "<p>Chọn chiều cao cổ tất theo chỗ mép giày chạm vào chân. Nếu mép sau hay cọ gót, hãy chọn cổ tất hoặc miếng vải nhô ở gót đủ cao để che điểm đó. Khi mua online, xem ảnh đôi tất khi mang để biết cổ tất lên tới đâu.</p>",
+      "<ul><li>Cổ ẩn (no-show) hợp giày thấp cổ khi bạn muốn giấu tất. Chọn loại có miếng vải nhô đủ cao ở gót.</li><li>Cổ qua mắt cá (quarter) che mắt cá, tiện khi đi bộ hoặc chạy với giày có mép chạm vùng này.</li><li>Cổ giữa bắp chân (crew) che được phần da trên cổ giày cao, hợp khi đi đường mòn hoặc trời mát.</li></ul>",
+      "<h2>Chất liệu theo buổi tập</h2>",
+      "<p>Sợi tổng hợp như polyester thoát ẩm và nhanh khô, tiện cho buổi tập ra nhiều mồ hôi. Tất pha len merino cũng giúp quản lý độ ẩm và giữ chân dễ chịu khi trời mát. Tất 100% cotton hút mồ hôi rồi lâu khô, dễ ẩm lâu trong giày khi chạy.</p>",
+      "<h2>Độ vừa giúp hạn chế phồng rộp</h2>",
+      "<p>Đối chiếu chiều dài bàn chân với bảng cỡ của hãng, rồi kiểm tra phần gót tất có ôm đúng gót chân. Chọn đường may mũi phẳng nếu đường may cộm hay cọ ngón. Đi thử một đoạn ngắn để xem tất có tụt gót hoặc dồn vải ở mũi không.</p>",
+      "<p>Tất hai lớp cho hai lớp vải trượt lên nhau. Các thử nghiệm trên tân binh cho kết quả khác nhau tùy cách phối lớp, nên xem đây là một lựa chọn để thử. Chỉ thử hai lớp khi giày còn đủ chỗ cho ngón chân cử động.</p>",
+      "<p>Giặt tất theo nhãn và phơi khô hẳn trước khi mang lại. Nếu nhãn cho phép, dùng nước lạnh và phơi tự nhiên để giữ dáng tất. Đổi đôi khác khi cổ tất đã dão và tất thường xuyên tụt xuống trong giày.</p>",
+      "<h2>Thử tất cùng đôi giày</h2>",
+      "<p>Trước một buổi chạy dài, mang đôi tất mới trong một buổi ngắn với đúng đôi giày định dùng. Nếu bạn thường mang sneaker trắng, xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=giay-trang-sach-va-ben\">giữ giày trắng sạch và bền</a>.</p>"
+    ]
+  },
+  {
     "id": "don-tu-lanh-cuoi-tuan",
     "title": "Dọn tủ lạnh cuối tuần: bỏ gì, giữ gì, xếp ở đâu?",
     "date": "2026-12-02",
