@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "doc-truyen-ngan-truoc-khi-ngu",
+    "title": "Đọc truyện ngắn trước khi ngủ: chọn tập nào vừa đủ",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn tập truyện ngắn theo tâm trạng, ước lượng độ dài qua mục lục và thử đọc mỗi tối một truyện để thư giãn trước giờ ngủ.",
+    "slug": "bai-viet-doc-truyen-ngan-truoc-khi-ngu",
+    "href": "/bai-viet/bai-viet.html?bai=doc-truyen-ngan-truoc-khi-ngu",
+    "body": [
+      "<p>Để thư giãn trước giờ ngủ, hãy chọn một tập có nhiều truyện độc lập và đọc mỗi tối một truyện. Mở mục lục để tìm truyện vừa với thời gian còn lại, rồi đọc thử đoạn đầu xem giọng kể có hợp tâm trạng tối nay không.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một tập truyện ngắn mở trên bàn gỗ cạnh đèn đọc sách ánh vàng, một thẻ giấy kẹp ở đầu truyện, góc phòng yên tĩnh buổi tối, không chữ và không logo\"><figcaption>Tập truyện mở sẵn bên đèn đọc sách.</figcaption></figure>",
+      "<h2>Chọn tập theo tâm trạng</h2>",
+      "<p>Nếu mới đọc truyện ngắn, hãy bắt đầu bằng một tình huống bạn muốn theo dõi ngay từ đoạn mở đầu. Ba tập kinh điển dưới đây cho bạn ba điểm vào khác nhau, từ chuyện quà Giáng sinh đến một buổi chiều ngoài công viên.</p>",
+      "<ul><li>Muốn chút ấm áp, thử <em>The Gift of the Magi</em> trong <em>The Four Million</em> của O. Henry, chuyện vợ chồng mua quà Giáng sinh.</li><li>Thích hài đen, thử <em>Tobermory</em> trong <em>The Chronicles of Clovis</em> của Saki. Một con mèo biết nói làm khách lúng túng.</li><li>Muốn đọc chậm, thử <em>Miss Brill</em> trong <em>The Garden Party and Other Stories</em> của Katherine Mansfield, về một buổi chiều trong công viên.</li></ul>",
+      "<p>Hãy xem đây là gợi ý cho từng truyện. Một tập có thể đổi giọng từ truyện này sang truyện khác. Nếu tối nay bạn dễ bị ám ảnh bởi một cái kết buồn, thử đọc lại truyện quen mà bạn nhớ là để lại dư vị dễ chịu.</p>",
+      "<h2>Ước lượng độ dài qua mục lục</h2>",
+      "<p>Xem trang bắt đầu của truyện bạn chọn và trang bắt đầu của truyện kế tiếp để ước lượng số trang. Sau đó đọc thử một trang để xem mình theo kịp nhịp kể không. Nếu phải đọc lại nhiều lần mới nắm được tình huống, hãy chọn truyện dễ theo dõi hơn.</p>",
+      "<p>Khi mượn sách hoặc xem bản đọc thử, hãy để ý xem bạn tìm được vài truyện vừa sức trong cùng một tập không. Một tập có nhiều truyện bạn muốn mở ngay sẽ tiện hơn cho những tối còn ít thời gian đọc.</p>",
+      "<h2>Đọc một truyện rồi nghỉ</h2>",
+      "<p>NHS gợi ý đọc thứ mình thích để thư giãn trước giờ ngủ và giảm dùng điện thoại hay máy tính bảng. Nếu có sách giấy, đặt sẵn cuốn sách ở chỗ đọc để dễ mở sách khi bạn muốn cất điện thoại.</p>",
+      "<p>Khi hết truyện, kẹp dấu vào mục lục để tối mai chọn tiếp. Nếu mắt đã díp trước đoạn kết, cứ đánh dấu ngay trang đang đọc. Một buổi đọc trước giờ ngủ có thể dừng ở đó, kể cả khi bạn mới đọc được vài trang.</p>",
+      "<h2>Bắt đầu tối nay</h2>",
+      "<p>Mở tập truyện đang có và chọn một truyện vừa với khoảng thời gian trước giờ ngủ. Nếu muốn đổi nhịp đọc vào tối khác, thử <a href=\"/bai-viet/bai-viet.html?bai=doc-tho-truoc-khi-ngu\">đọc thơ trước khi ngủ</a> hoặc xem thêm <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">cách giữ nếp ngủ đủ giấc</a>.</p>"
+    ]
+  },
+  {
     "id": "chon-khan-quang-co-mua-lanh",
     "title": "Chọn khăn quàng cổ mùa lạnh: ấm mà không cộm",
     "date": "2026-12-02",
