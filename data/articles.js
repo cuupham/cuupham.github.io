@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "man-hinh-dien-thoai-nut",
+    "title": "Màn hình điện thoại bị nứt: nên sửa hay thay máy?",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Nên sửa nếu máy chỉ hỏng màn hình và chi phí hợp lý. Hãy kiểm tra bản sao lưu, hỏi báo giá trọn gói và thử màn hình trước khi nhận máy.",
+    "slug": "bai-viet-man-hinh-dien-thoai-nut",
+    "href": "/bai-viet/bai-viet.html?bai=man-hinh-dien-thoai-nut",
+    "body": [
+      "<p>Nên sửa nếu máy chỉ hỏng màn hình và tổng tiền sửa thấp hơn rõ rệt so với giá một máy thay thế phù hợp. Nếu cú rơi làm hỏng thêm pin hoặc khung, hãy lấy báo giá cho toàn bộ phần hư hỏng rồi mới quyết định.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại có vết nứt ở góc màn hình đặt cạnh một màn hình thay thế và phiếu báo giá úp trên bàn, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Điện thoại nứt kính cạnh màn hình thay thế.</figcaption></figure>",
+      "<h2>An toàn và sao lưu</h2>",
+      "<p>Nếu kính máy đã vỡ, hãy ngừng dùng để tránh mảnh sắc làm đứt tay. Nếu vết nứt có vẻ chỉ nằm trên miếng dán, hãy nhờ kiểm tra kính bên dưới. Nếu thân máy phồng hoặc nóng bất thường, dừng sử dụng và đừng cắm sạc. Hỏi kỹ thuật viên cách kiểm tra pin an toàn.</p>",
+      "<p>Trước khi giao máy, kiểm tra bản sao lưu gần nhất và thử mở vài ảnh hoặc tệp quan trọng từ thiết bị khác. Nếu máy vẫn dùng được an toàn, hãy sao lưu phần còn thiếu. Nếu cảm ứng liệt hoặc nghi pin hỏng, hỏi về khả năng giữ dữ liệu trước khi đồng ý sửa hoặc đặt lại máy.</p>",
+      "<h2>Báo giá cần ghi rõ gì?</h2>",
+      "<p>Đốm đen hoặc sọc màu mới xuất hiện sau cú rơi có thể báo hiệu tấm hiển thị bị hỏng. Hãy hỏi kỹ thuật viên lỗi nằm ở kính ngoài hay phần hiển thị bên dưới. Nếu khung bị móp, phạm vi sửa có thể rộng hơn.</p>",
+      "<ul><li>Hạng mục sửa: hỏi máy có thể sửa riêng phần hỏng hay phải thay cả cụm màn hình kèm khung.</li><li>Loại linh kiện: khi so giá tại hãng và bên thứ ba, hỏi đúng mã máy, tấm nền LCD hay OLED, nguồn gốc linh kiện.</li><li>Tổng tiền: yêu cầu ghi rõ công sửa, linh kiện và khoản phát sinh nếu phát hiện thêm hư hỏng.</li></ul>",
+      "<p>Kiểm tra điều khoản trước khi duyệt báo giá. Chẳng hạn, bảo hành giới hạn của Apple loại trừ hư hỏng do tai nạn. Nếu đã mua gói bảo vệ rơi vỡ, hỏi vết nứt có thuộc phạm vi chi trả và bạn phải trả thêm bao nhiêu.</p>",
+      "<h2>Khi nào nên thay máy?</h2>",
+      "<p>Chọn sửa nếu màn hình là hạng mục duy nhất cần làm và máy vẫn đáp ứng nhu cầu hằng ngày. Nghiêng về thay máy nếu tổng tiền sửa đã gần bằng giá một máy khác đáp ứng cùng nhu cầu. Tính cả chi phí thay pin nếu pin cũ đã yếu và bạn định dùng máy lâu hơn.</p>",
+      "<h2>Kiểm tra khi nhận máy</h2>",
+      "<p>Thử máy ngay tại quầy để có thể chỉ rõ lỗi còn sót. Nhờ kỹ thuật viên xác nhận tình trạng pin nếu cú rơi làm thân máy biến dạng. Giữ phiếu sửa với thời hạn bảo hành và các lỗi màn hình được bảo hành.</p>",
+      "<ul><li>Cảm ứng: kéo một biểu tượng qua các góc và gõ thử trên bàn phím để phát hiện vùng không nhận chạm.</li><li>Hiển thị: mở nền sáng rồi nền tối, đổi độ sáng và tìm sọc, đốm hoặc hiện tượng nhấp nháy.</li><li>Mở khóa: thử lại vân tay dưới màn hình hoặc nhận diện khuôn mặt nếu máy có tính năng đó.</li></ul>",
+      "<h2>Chốt phương án</h2>",
+      "<p>Hãy xác nhận dữ liệu đã có bản sao trước khi giao máy và dùng báo giá trọn gói để quyết định. Bạn có thể xem <a href=\"/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai\">cách sao lưu ảnh điện thoại</a> nếu cần kiểm tra lại, hoặc đọc <a href=\"/bai-viet/bai-viet.html?bai=mua-dien-thoai-cu\">hướng dẫn kiểm tra điện thoại cũ</a> nếu chọn đổi máy.</p>"
+    ]
+  },
+  {
     "id": "xem-phim-tai-lieu",
     "title": "Xem phim tài liệu: bắt đầu từ chủ đề nào?",
     "date": "2026-12-02",
