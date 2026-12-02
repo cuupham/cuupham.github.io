@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "giay-trang-sach-va-ben",
+    "title": "Giày trắng sạch và bền: cách giặt và phối đồ",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn khăn hay bàn chải theo chất liệu giày, rồi xử lý vết bẩn ngay khi thấy. Thử phối lại đôi giày trắng với những món bạn đã có trong tủ.",
+    "slug": "bai-viet-giay-trang-sach-va-ben",
+    "href": "/bai-viet/bai-viet.html?bai=giay-trang-sach-va-ben",
+    "body": [
+      "<p>Giày vải bạt và vải lưới nên làm sạch nhẹ bằng tay, còn da trơn chỉ cần lau bằng khăn ẩm. Phơi giày ở chỗ thoáng, tránh nắng trực tiếp. Khi giày khô, thử phối với quần bò và áo thun trơn cho một bộ mặc hằng ngày.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, giày trắng bằng vải bạt, da trơn và vải lưới đặt cạnh bàn chải lông mềm, khăn trắng và quần bò xanh gấp gọn\"><figcaption>Ba chất liệu giày trắng và đồ vệ sinh.</figcaption></figure>",
+      "<h2>Làm sạch theo chất liệu</h2>",
+      "<p>Xem hướng dẫn chăm sóc của đôi giày trước khi làm ướt. Tháo dây, phủi bụi khô rồi thử dung dịch làm sạch ở một góc khuất. Với vết bẩn ở viền đế cao su, dùng khăn ẩm lau riêng để khỏi kéo bùn lên thân giày. <a href=\"https://www.clarks.com/en-us/editorial/how-to-keep-white-shoes-clean\">Hướng dẫn vệ sinh giày trắng của Clarks</a>.</p>",
+      "<ul><li>Với vải bạt, chấm nước giặt dịu pha loãng lên vết bẩn, chải bằng bàn chải mềm rồi lau bọt bằng khăn ẩm.</li><li>Với da trơn, lau bằng khăn mềm vắt kỹ. Nếu cần, thêm chút xà phòng dịu rồi lau lại bằng khăn sạch.</li><li>Với vải lưới, chấm bàn chải mềm vào nước xà phòng loãng, chải nhẹ theo chiều sợi rồi thấm bọt bằng khăn sạch.</li></ul>",
+      "<p>Với giày lưới, chải nhẹ nhiều lượt nếu vết bẩn còn rõ. Đổi chiều chải khi hướng sợi thay đổi ở từng mảng. Nếu thấy sợi vướng vào bàn chải, dừng lại và dùng khăn thấm phần dung dịch còn trên mặt giày. <a href=\"https://www.nike.com/a/how-to-clean-flyknit-mesh\">Hướng dẫn vệ sinh giày lưới của Nike</a>.</p>",
+      "<h2>Phơi khô, xử lý vết mới</h2>",
+      "<p>Phơi giày và dây riêng ở nơi thoáng, tránh nắng trực tiếp. Tránh máy sấy và chờ cả mặt ngoài lẫn lớp lót khô hẳn rồi mới xỏ dây để mang. Có thể kiểm tra bằng cách chạm tay vào lớp lót ở mũi giày. <a href=\"https://www.adidas.com/us/blog/417793/how-to-clean-shoes\">Hướng dẫn phơi giày của Adidas</a>.</p>",
+      "<p>Sau khi mang, phủi bụi và lau vết mới ngay khi thấy để hạn chế vết bẩn bám lâu. Nếu đường nhiều bùn, đổi sang đôi khác. Cất giày đã khô ở nơi khô ráo để lần sau có thể lấy ra mang ngay.</p>",
+      "<h2>Phối giày với đồ sẵn có</h2>",
+      "<p>Bắt đầu với chiếc quần bạn hay mặc nhất và thử đôi giày trước gương. Áo trơn dễ ghép với quần bò, còn áo khoác dáng đứng hợp với quần tây khi nơi làm việc cho phép mang giày thể thao. <a href=\"https://www.whowhatwear.com/best-white-sneakers\">Gợi ý phối giày trắng của Who What Wear</a>.</p>",
+      "<ul><li>Mặc quần bò ống đứng và áo thun trắng cho những ngày bình thường.</li><li>Phối quần tây xám với áo khoác dáng đứng khi đi làm.</li><li>Khi đi chơi, thử quần màu kem và áo sáng màu để bộ đồ cùng tông với giày.</li></ul>",
+      "<h2>Chọn bộ cho ngày mai</h2>",
+      "<p>Chọn sẵn một bộ trong lúc chờ giày khô để sáng mai có thể mặc ngay. Thử ghép đôi giày với các món trong bài <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">thời trang tối giản</a>. Nếu cần chuẩn bị nhanh, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">cách phối đồ đi làm trong 5 phút</a>.</p>"
+    ]
+  },
+  {
     "id": "quan-ly-mat-khau",
     "title": "Quản lý mật khẩu: nhớ một mật khẩu chính là đủ",
     "date": "2026-12-02",
