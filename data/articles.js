@@ -5,6 +5,34 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tri-nho-va-cau-chuyen",
+    "title": "Trí nhớ và câu chuyện: vì sao chúng ta hay quên",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Ta dễ quên chi tiết nhưng vẫn giữ được mạch truyện và cảm giác khi đọc. Kể lại bằng lời mình là một cách để nhớ lâu hơn.",
+    "slug": "bai-viet-tri-nho-va-cau-chuyen",
+    "href": "/bai-viet/bai-viet.html?bai=tri-nho-va-cau-chuyen",
+    "body": [
+      "<p>Ta thường quên chi tiết rất nhanh nhưng vẫn nhớ câu chuyện nói về điều gì. Mạch nguyên nhân và kết quả giúp các sự kiện gợi nhớ lẫn nhau. Cảm xúc khi đọc cũng có thể ở lại lâu hơn câu chữ đã khơi lên cảm xúc ấy.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa cuốn sách mở bên đèn bàn, các dòng chữ nhạt dần ở mép trang và một sợi chỉ đỏ nối những đoạn còn rõ\"><figcaption>Chi tiết mờ dần, mạch truyện còn lại.</figcaption></figure>",
+      "<h2>Lãng quên diễn ra thế nào?</h2>",
+      "<p>Năm 1885, Hermann Ebbinghaus tự học các dãy âm tiết vô nghĩa rồi học lại sau những khoảng nghỉ khác nhau. Ông là người duy nhất tham gia thí nghiệm. Các tỷ lệ dưới đây cho biết ông bớt được bao nhiêu công sức khi học lại cùng một dãy.</p>",
+      "<ul><li>Sau 20 phút: tiết kiệm 58%.</li><li>Sau 1 giờ: tiết kiệm 44%.</li><li>Sau 9 giờ: tiết kiệm 36%.</li><li>Sau 1 ngày: tiết kiệm 33,7%, xấp xỉ 34%.</li><li>Sau 2 ngày: tiết kiệm 28%.</li><li>Sau 6 ngày: tiết kiệm 25%.</li><li>Sau 31 ngày: tiết kiệm 21%.</li></ul>",
+      "<p>Mức tiết kiệm giảm nhanh lúc đầu rồi chậm lại. Đường cong này mô tả việc học lại trong thí nghiệm của Ebbinghaus. Một câu chuyện có ý nghĩa hoặc gợi cảm xúc thường dễ nhớ hơn các âm tiết rời rạc.</p>",
+      "<h2>Trí nhớ hụt vì đâu?</h2>",
+      "<p>Quên giúp ta bớt phải giữ những chi tiết vụn vặt trong đầu khi suy nghĩ. Có chi tiết đã phai hẳn, có chi tiết chỉ nhất thời chưa gọi ra được. Đôi khi một câu thoại quen đủ để cả cảnh hiện lại trong đầu.</p>",
+      "<ul><li>Ghi nhận chưa đủ: lúc đọc, bạn lơ đãng nên chi tiết chưa kịp in vào trí nhớ.</li><li>Phai theo thời gian: dấu vết ký ức có thể yếu dần.</li><li>Nhiễu: điều đã biết cản việc nhớ thông tin mới, hoặc thông tin mới làm lẫn điều đã biết.</li><li>Khó gợi lại: ký ức vẫn còn nhưng lúc cần, bạn thiếu một manh mối để nhớ ra.</li><li>Quên do né tránh: bạn có thể ít nhớ đến một ký ức khi thường gạt nó khỏi suy nghĩ.</li></ul>",
+      "<h2>Câu chuyện bám vào đâu?</h2>",
+      "<p>Ý nghĩa của một cảnh thường nằm ở điều nó làm thay đổi trong câu chuyện. Khi nhớ vì sao nhân vật đổi ý, bạn có thể lần ra cảnh dẫn tới quyết định ấy. Cảm xúc cũng khiến một cảnh nổi bật giữa nhiều đoạn đã đọc.</p>",
+      "<p>Chi tiết quan trọng vẫn dễ mờ nếu chẳng có gì gợi lại. Một đoạn hồi tưởng có thể khiến ta hiểu khác về một việc đã xảy ra. Chi tiết báo trước cũng dễ nhớ hơn khi cảnh sau cho thấy vì sao nó đáng chú ý.</p>",
+      "<h2>Nhớ lâu bằng cách tự kể</h2>",
+      "<p>Thử gấp sách và kể lại đoạn vừa đọc bằng lời mình. Trong nghiên cứu của Roediger và Karpicke năm 2006, nhóm đã làm bài kiểm tra nhớ lại giữ được 56% nội dung đoạn văn sau một tuần. Nhóm đọc lại đạt 42% trong phép so sánh đó.</p>",
+      "<ul><li>Tự hỏi vì sao một sự kiện xảy ra rồi mở sách đối chiếu phần còn thiếu.</li><li>Thử kể lại sau một ngày, ba ngày, một tuần và một tháng để giãn các lần ôn thay vì dồn vào một buổi.</li><li>Giữ giờ đi ngủ sau buổi đọc tối vì giấc ngủ giúp củng cố ký ức.</li></ul>",
+      "<h2>Buổi đọc tiếp theo</h2>",
+      "<p>Cuối buổi đọc tới, dành một phút kể lại đoạn đọng lại nhất và vì sao bạn còn nhớ nó. Nếu muốn dành một khoảng cố định cho việc đọc, hãy thử cách trong bài <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút: bắt đầu từ đâu</a>.</p>"
+    ]
+  },
+  {
     "id": "phoi-do-di-lam-5-phut",
     "title": "Phối đồ đi làm trong 5 phút mỗi sáng",
     "date": "2026-12-02",
