@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nghe-sach-noi-khi-lai-xe",
+    "title": "Nghe sách nói khi lái xe: chọn sách và lúc nên tắt",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn sách nói có giọng rõ, chương dễ ngắt và tải sẵn trước khi lái xe. Tắt sách khi đường cần tập trung và dừng ở nơi an toàn nếu thấy buồn ngủ.",
+    "slug": "bai-viet-nghe-sach-noi-khi-lai-xe",
+    "href": "/bai-viet/bai-viet.html?bai=nghe-sach-noi-khi-lai-xe",
+    "body": [
+      "<p>Khi đang tỉnh táo, hãy chọn sách nói có giọng đọc rõ và chương dễ ngắt để chuyến đi bớt đơn điệu. Tắt sách khi đường đòi hỏi tập trung hoặc khi bạn mải theo chuyện. Nếu thấy buồn ngủ, tìm chỗ dừng an toàn để nghỉ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, nhìn từ ghế phụ vào bảng điều khiển của ô tô đang đỗ, màn hình phát sách nói hiện biểu tượng cuốn sách, thanh tiến độ và nút phát, phía trước là bãi đỗ, không chữ và không logo\"><figcaption>Sách nói được mở sẵn khi xe còn đỗ.</figcaption></figure>",
+      "<h2>Giọng đọc rõ, nhịp vừa</h2>",
+      "<p>Nghe thử một đoạn khi xe còn đỗ để xem bạn có bắt được lời ngay ở âm lượng vừa phải. Ưu tiên giọng có ngắt nghỉ tự nhiên và đủ biểu cảm để phân biệt lời kể với lời thoại. Nếu cứ muốn tua lại để hiểu, thử bản đọc khác.</p>",
+      "<p>Chọn nội dung mà bạn có thể bỏ lỡ vài câu rồi vẫn bắt lại được mạch. Thử một tập tản văn có từng bài độc lập hoặc một cuốn truyện bạn đã đọc. Để dành sách nhiều tuyến nhân vật cho lúc bạn có thể nghe liền mạch.</p>",
+      "<h2>Chương ngắn, dễ ngắt</h2>",
+      "<p>Xem độ dài từng chương để chọn một đoạn vừa với quãng đi thường ngày. Chẳng hạn, với chuyến đi 20 phút, bạn có thể chọn chương khoảng 15 phút để khỏi phải chờ nghe hết khi đến nơi. Sách dài vẫn hợp nếu có nhiều chỗ ngắt dễ nhớ.</p>",
+      "<h2>Tải sách trước khi đi</h2>",
+      "<p>Tải sách qua Wi-Fi để nghe cả khi qua đoạn mất sóng. Google Play Books trên Android, chẳng hạn, có tùy chọn chỉ tải qua Wi-Fi. Sau khi tải xong, thử phát qua loa ô tô lúc xe còn đỗ.</p>",
+      "<ol><li>Ngắt Wi-Fi và dữ liệu di động, rồi phát thử để kiểm tra sách đã tải.</li><li>Chọn sẵn chương, tốc độ đọc và âm lượng trước khi xe lăn bánh.</li><li>Đợi đến khi đỗ an toàn mới tìm chương khác hoặc đánh dấu chỗ nghe dở.</li></ol>",
+      "<h2>Tắt sách khi cần tập trung</h2>",
+      "<p>Trong một nghiên cứu mô phỏng, người lái nghe sách nói phản ứng phanh nhanh hơn trên đường đơn giản và chậm hơn trên đường phức tạp. Kết quả này chỉ phản ánh cách họ phản ứng trước tình huống bất ngờ trong mô phỏng.</p>",
+      "<ul><li>Tạm dừng trước đoạn nhập làn, giao lộ đông hoặc đường lạ cần nhìn biển chỉ dẫn.</li><li>Tắt sách nếu bạn mải theo tình tiết đến mức bỏ sót biển báo hoặc lối rẽ.</li><li>Nếu mí mắt nặng hoặc xe chệch làn vì buồn ngủ, dừng ở nơi an toàn để nghỉ.</li></ul>",
+      "<p>Cơ quan An toàn Giao thông Đường cao tốc Hoa Kỳ (NHTSA) khuyên ngủ đủ trước chuyến đi dài. Nếu vẫn buồn ngủ sau khi nghỉ, hãy hoãn phần đường còn lại hoặc đổi cho người đủ tỉnh táo cầm lái.</p>",
+      "<h2>Bắt đầu với một chương</h2>",
+      "<p>Chọn một chương dễ theo dõi, tải sẵn và thử trong chuyến đi quen khi bạn tỉnh táo. Nếu muốn đổi sang nội dung theo từng tập cho lúc đi bộ, xem cách <a href=\"/bai-viet/bai-viet.html?bai=nghe-podcast-khi-di-bo\">chọn podcast khi đi bộ</a>.</p>"
+    ]
+  },
+  {
     "id": "chon-tat-di-giay-the-thao",
     "title": "Chọn tất đi giày thể thao: dày hay mỏng thì vừa?",
     "date": "2026-12-02",
