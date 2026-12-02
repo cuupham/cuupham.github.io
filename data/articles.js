@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "lang-nghe-gom-viet",
+    "title": "Làng nghề gốm Việt: bàn tay giữ lửa",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Khám phá nét riêng của các làng gốm Việt, từ men da lươn Phù Lãng đến cách nặn tay của người Chăm ở Bàu Trúc. Mỗi làng có một cách giữ nghề.",
+    "slug": "bai-viet-lang-nghe-gom-viet",
+    "href": "/bai-viet/bai-viet.html?bai=lang-nghe-gom-viet",
+    "body": [
+      "<p>Nhìn một chiếc bình gốm, bạn có thể bắt đầu từ nét cọ trên thân bình hoặc vệt lửa trên mặt đất nung. Những dấu ấy kể cách mỗi làng gốm Việt làm gốm và truyền nghề qua nhiều đời.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Warm editorial illustration of a Vietnamese potter's clay-covered hands shaping a jar on a pottery wheel, with drying vessels and a brick kiln in the background\"><figcaption>Đôi tay người thợ vuốt đất trên bàn xoay. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Bát Tràng và Chu Đậu</h2>",
+      "<p>Bát Tràng đã được sử liệu thế kỷ XV ghi nhận là làng gốm nổi tiếng. Người thợ chuốt đất trên bàn xoay để tạo dáng, rồi sửa miệng và chân cho cân. Tro trấu là nguyên liệu để pha men tro, một loại men quen thuộc của làng.</p>",
+      "<p>Trên bình hoa lam Chu Đậu, nét cọ xanh nổi bật trên nền sáng. Gốm tìm thấy trong xác tàu đắm ngoài khơi Cù Lao Chàm đã góp phần khơi lại mối quan tâm đến nghề. Khi làm gốm trở lại, thợ làng dựa vào mẫu cũ để tạo những dáng bình hợp thị hiếu mới.</p>",
+      "<h2>Phù Lãng và Bàu Trúc</h2>",
+      "<p>Phù Lãng nổi tiếng với men da lươn, có sắc từ vàng nâu đến nâu sẫm. Màu men ấy thường gặp trên chum, vại dùng để chứa đồ. Thợ Phù Lãng còn đắp hoa văn nổi trên thân bình, tạo đường nét có thể cảm nhận bằng đầu ngón tay.</p>",
+      "<p>Ở Bàu Trúc, người thợ Chăm đi vòng quanh khối đất đặt cố định và dùng tay vuốt thành bình. Gốm truyền thống để mộc, nung ngoài trời, nên bề mặt có thể loang từ đỏ hồng đến xám sẫm. Năm 2022, UNESCO ghi danh nghệ thuật làm gốm của người Chăm vào danh sách di sản cần bảo vệ khẩn cấp.</p>",
+      "<h2>Nghề gốm sống bằng gì?</h2>",
+      "<p>Thanh Hà từng làm nồi đất và lu bằng đất sét lấy dọc sông Thu Bồn. Đồ dùng bằng kim loại và nhựa khiến thị trường gốm gia dụng thu hẹp. Nhiều cơ sở chuyển sang làm đồ lưu niệm và trình diễn nghề cho khách.</p>",
+      "<ul><li>Bát Tràng dùng lò ga hoặc lò điện để đáp ứng nhu cầu sản xuất.</li><li>Thợ trẻ Phù Lãng đưa kỹ thuật của làng vào tranh gốm và đồ trang trí.</li><li>Ở Bàu Trúc, các bà mẹ dạy con gái cách làm gốm bằng tay.</li></ul>",
+      "<p>Mẫu mã mới giúp người thợ tìm thêm người mua. Việc truyền nghề trong gia đình giữ lại những thao tác phải học bằng tay, như lực vuốt đủ nhẹ để thành bình đang mềm vẫn đứng vững.</p>",
+      "<h2>Dấu tay trên đồ gốm</h2>",
+      "<p>Lần tới khi cầm một chiếc bình, hãy nhìn kỹ chỗ người thợ sửa miệng hoặc nơi màu nung đổi sắc. Bạn có thể tìm thêm những ghi chép văn hóa trong <a href=\"/bai-viet/\">kho bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "ngu-du-giac",
     "title": "Ngủ đủ giấc: cách đơn giản để ngày mai tỉnh táo hơn",
     "date": "2026-12-02",
@@ -121,7 +146,7 @@ export const ARTICLES = [
       "<p>Học Viện Muối Đen có đợt cập nhật mới nhất trên Tobirift vào ngày 02/12/2026, với chương 221–230 trong tập 8. Để theo dõi truyện mình đọc, hãy mở kho truyện và xem dòng “Cập nhật khung” trên thẻ truyện.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa trang Kho truyện Tobirift với bộ lọc Đang ra và thẻ Học Viện Muối Đen có dòng Cập nhật khung ngày 02/12/2026\"><figcaption>Ngày cập nhật nằm ngay trên thẻ truyện trong Kho truyện.</figcaption></figure>",
       "<h2>Cập nhật mới nhất trên Tobirift</h2>",
-      "<p>Kho truyện hiện có 9 truyện với tổng cộng 700 chương. Cả 9 đều có trạng thái “Đang ra”. Các ngày dưới đây là ngày hiển thị trên thẻ của ba truyện được cập nhật gần nhất.</p>",
+      "<p>Kho truyện hiện có 9 truyện với tổng cộng 710 chương. Cả 9 đều có trạng thái “Đang ra”. Các ngày dưới đây là ngày hiển thị trên thẻ của ba truyện được cập nhật gần nhất.</p>",
       "<ul><li><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> (Phép thuật), 02/12/2026. Truyện có 8 tập, 230 chương. Chương 221–230 nằm trong tập 8.</li><li><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> (Hành động), 02/12/2026. Truyện có 8 tập, 220 chương. Chương 211–220 nằm trong tập 8.</li><li><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> (Chuyển sinh), 02/12/2026. Truyện có 8 tập, 220 chương. Chương 211–220 nằm trong tập 8.</li></ul>",
       "<p>Sáu truyện còn lại có ngày cập nhật 30/11/2026 và mỗi truyện hiện có 5 chương trong tập 1. Nếu muốn thử một truyện có ít chương hơn, bạn có thể dựa vào số chương trên thẻ để chọn.</p>",
       "<h2>Ngày cập nhật nằm ở đâu?</h2>",
@@ -548,7 +573,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 700 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 8 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 710 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 8 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, ba truyện 8 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
@@ -601,7 +626,7 @@ export const ARTICLES = [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Truyện</h2>",
-      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 700 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
+      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 710 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
       "<p>Bạn đọc ngay trong trang truyện; trang đọc cho chỉnh cỡ chữ, giãn dòng và nền đọc, đồng thời tự lưu tiến độ để lần sau đọc tiếp.</p>",
       "<h2>Game</h2>",
       "<p>Cả bốn game đều chơi trực tiếp trên trình duyệt, không cần cài đặt:</p>",
