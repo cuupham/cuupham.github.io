@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-gang-tay-mua-lanh",
+    "title": "Chọn găng tay mùa lạnh: ấm mà vẫn bấm điện thoại được",
+    "date": "2026-12-03",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn găng tay theo độ ấm, độ vừa ở đầu ngón và thao tác bạn hay dùng trên điện thoại. Nếu có thể, hãy thử găng ngay trên máy của mình.",
+    "slug": "bai-viet-chon-gang-tay-mua-lanh",
+    "href": "/bai-viet/bai-viet.html?bai=chon-gang-tay-mua-lanh",
+    "body": [
+      "<p>Khi chọn găng tay mùa lạnh, hãy cân nhắc cả độ ấm lẫn độ nhạy khi chạm màn hình. Một đôi vừa ở đầu ngón và có lớp ngoài cản gió giúp bạn giữ tay ấm mà vẫn thao tác được trên điện thoại.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang về đôi tay đeo găng mùa lạnh, một tay cầm điện thoại và ngón trỏ tay kia chạm màn hình, tay áo khoác phủ cổ găng, hậu cảnh ngoài trời mùa đông, không chữ và không logo\"><figcaption>Đầu ngón găng chạm màn hình điện thoại.</figcaption></figure>",
+      "<h2>Cảm ứng ở ngón nào?</h2>",
+      "<p>Màn hình điện dung nhận ra thay đổi nhỏ trong điện trường khi đầu ngón tay chạm kính. Vải găng thường cách điện, nên găng cảm ứng dùng sợi hoặc miếng dẫn điện ở chỗ tiếp xúc.</p>",
+      "<p>Hãy xem vùng dẫn điện có nằm đúng chỗ bạn thường chạm màn hình. Phạm vi này khác nhau tùy mẫu găng.</p>",
+      "<ul><li>Ngón cái và ngón trỏ đủ cho thao tác chạm và cuộn cơ bản.</li><li>Thêm ngón giữa nếu bạn hay dùng ngón này để thu phóng ảnh.</li><li>Chọn loại cảm ứng ở mọi đầu ngón nếu bạn thường đổi ngón khi thao tác.</li></ul>",
+      "<h2>Độ vừa ở đầu ngón</h2>",
+      "<p>Dùng thước dây mềm đo vòng bàn tay ngang các khớp gốc ngón, chừa ngón cái ra ngoài. Đối chiếu số đo với bảng cỡ của hãng. Khi đeo thử, đầu ngón tay cần chạm tới đầu găng để phần vải thừa khỏi vướng lúc bấm.</p>",
+      "<p>Găng mỏng thường cho thao tác chính xác hơn, còn găng dày giữ ấm tốt hơn nhưng khó bấm hơn. Nếu có thể, hãy dùng chính điện thoại của bạn để thử cuộn và gõ vài chữ. Hiện chưa có tiêu chuẩn chấm mức tương thích cảm ứng.</p>",
+      "<h2>Giữ ấm khi có gió</h2>",
+      "<p>Lớp lót giữ ấm nhờ giữ một lớp không khí ít xáo động quanh tay. Gió làm mất lớp khí này, còn nước lọt vào khiến tay mất nhiệt nhanh hơn. Hãy chọn lớp ngoài cản gió và ưu tiên mẫu chống thấm nếu tay dễ bị ướt.</p>",
+      "<p>Chọn găng vừa sát đầu ngón nhưng vẫn đủ chỗ để lớp lót giữ độ phồng. Luồn cổ găng vào trong tay áo khoác hoặc phủ ra ngoài để hạn chế gió lùa.</p>",
+      "<h2>Giặt nhẹ để giữ cảm ứng</h2>",
+      "<p>Khi cần giặt găng có sợi dẫn điện, hãy dùng nước lạnh và chất giặt dịu nhẹ. Tránh thuốc tẩy, nước xả vải và vắt xoắn. Trải phẳng găng cho khô tự nhiên.</p>",
+      "<h2>Bắt đầu ở đâu</h2>",
+      "<p>Hãy thử đôi găng vừa tay bằng thao tác bạn dùng nhiều nhất trên điện thoại. Để mặc ấm khi ra ngoài, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh\">cách chọn khăn quàng cổ mùa lạnh</a> và <a href=\"/bai-viet/bai-viet.html?bai=chon-mu-len-mua-lanh\">cách chọn mũ len mùa lạnh</a>.</p>"
+    ]
+  },
+  {
     "id": "chon-chan-ga-goi-mua-lanh",
     "title": "Chọn chăn ga gối mùa lạnh: ấm mà không bí",
     "date": "2026-12-03",
