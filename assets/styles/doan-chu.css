@@ -1,0 +1,167 @@
+.doan-chu,
+.doan-chu-cover {
+  --guess-correct: #246744;
+  --guess-present: #f5cb68;
+  --guess-absent: #4d5867;
+}
+
+.doan-chu .hud {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.doan-chu .hud .stat-chip {
+  padding-inline: var(--space-1);
+}
+
+.doan-chu-board {
+  display: grid;
+  justify-items: center;
+  gap: .3125rem;
+  padding: .75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  outline-offset: -3px;
+}
+
+.doan-chu-row {
+  display: grid;
+  width: min(100%, 16rem);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .3125rem;
+}
+
+.doan-chu-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: .375rem;
+  background: var(--paper);
+  font-size: clamp(1.125rem, 5vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.doan-chu-tile:not(:empty) {
+  border-color: var(--muted);
+}
+
+.doan-chu-keyboard {
+  display: grid;
+  gap: .3125rem;
+  margin-top: var(--space-2);
+}
+
+.doan-chu-key-row {
+  display: flex;
+  justify-content: center;
+  gap: clamp(.125rem, 1vw, .3125rem);
+}
+
+.doan-chu-key-row button {
+  flex: 0 1 9.5%;
+  min-width: 0;
+  min-height: var(--touch);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: .375rem;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: clamp(.75rem, 3.5vw, 1rem);
+  font-weight: 750;
+  touch-action: manipulation;
+}
+
+.doan-chu-key-row button:is([data-key="Enter"], [data-key="Backspace"]) {
+  flex-basis: 14%;
+}
+
+.doan-chu-key-row button:enabled:hover {
+  border-color: var(--accent);
+}
+
+.doan-chu-key-row button:disabled {
+  opacity: .6;
+  cursor: default;
+}
+
+.doan-chu [data-mark="correct"], .doan-chu-cover i:nth-child(n+6) {
+  border-color: transparent;
+  background: var(--guess-correct);
+  color: white;
+}
+
+.doan-chu [data-mark="present"], .doan-chu-cover i:nth-child(-n+3) {
+  border-color: transparent;
+  background: var(--guess-present);
+  color: #272012;
+}
+
+.doan-chu [data-mark="absent"] {
+  border-color: transparent;
+  background: var(--guess-absent);
+  color: white;
+}
+
+.doan-chu-tile[data-mark]::after {
+  position: absolute;
+  right: .15rem;
+  bottom: .125rem;
+  font-size: .65rem;
+}
+
+.doan-chu-tile[data-mark="correct"]::after { content: '✓' / ''; }
+.doan-chu-tile[data-mark="present"]::after { content: '↔' / ''; }
+.doan-chu-tile[data-mark="absent"]::after { content: '–' / ''; }
+
+.doan-chu .game-hint {
+  display: block;
+}
+
+.doan-chu-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .375rem var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--font-xs);
+}
+
+.doan-chu-legend li {
+  display: flex;
+  align-items: center;
+  gap: .375rem;
+}
+
+.doan-chu-legend span {
+  display: grid;
+  place-items: center;
+  width: 1.375rem;
+  aspect-ratio: 1;
+  border-radius: .25rem;
+  font-weight: 800;
+}
+
+.doan-chu-cover {
+  display: grid;
+  width: 66%;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .25rem;
+  transform: rotate(-5deg);
+}
+
+.doan-chu-cover i {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: .375rem;
+  background: var(--guess-absent);
+  color: white;
+  font-size: clamp(.875rem, 3vw, 1.5rem);
+  font-style: normal;
+  font-weight: 800;
+  line-height: 1;
+}
