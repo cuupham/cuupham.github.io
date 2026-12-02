@@ -1582,6 +1582,36 @@ export const STORY_INFO = {
         "soChuong": 235,
         "tieuDe": "Tờ lịch sau ngày khóa sổ",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Phần ấm còn đủ cho việc sau",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Một dòng phải sửa trước lễ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Công việc có giờ trở về",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Giấy nhận bên chiếc ghế thấp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Mùa muối có người giữ sổ",
+        "arc": "arc-08"
       }
     ]
   }
