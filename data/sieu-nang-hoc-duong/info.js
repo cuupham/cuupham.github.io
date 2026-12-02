@@ -1,10 +1,12 @@
+import { TRANG_THAI } from '../stories.js';
+
 // Thể loại: Học đường, siêu năng lực (phong cách manga).
 // Story bible + 5 chương Tập 1 ngày 2026-11-30.
 
 export const STORY_INFO = {
   id: 'sieu-nang-hoc-duong',
   tieuDe: "Sân Trường Thiếu Một Nhịp Tim",
-  trangThai: 'dang-ra',
+  trangThai: TRANG_THAI.DANG_RA,
   nhanVat: [
     { id: 'vu-hoai-an', ten: 'Vũ Hoài An', vaiTro: 'Nhân vật chính — học sinh lớp 10A3, năng lực Lùi Nhịp' },
     { id: 'tran-khanh-linh', ten: 'Trần Khánh Linh', vaiTro: 'Lớp phó 10A3, năng lực Lưu Âm' },
@@ -30,13 +32,18 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: "Chiếc bàn mà cả lớp không nhìn thấy" },
       { id: 'chuong-2', soChuong: 2, tieuDe: "Đừng thử thêm lần nữa" },
       { id: 'chuong-3', soChuong: 3, tieuDe: "Người canh cửa từng mở cửa" },
       { id: 'chuong-4', soChuong: 4, tieuDe: "Mười hai tiếng trống" },
       { id: 'chuong-5', soChuong: 5, tieuDe: "Người trở về không có nhịp tim" },
+      { id: 'chuong-6', soChuong: 6, tieuDe: "Hai người dưới một mái hiên" },
+      { id: 'chuong-7', soChuong: 7, tieuDe: "Điều mẹ chưa từng kể" },
+      { id: 'chuong-8', soChuong: 8, tieuDe: "Tên ở mặt sau tấm ảnh" },
+      { id: 'chuong-9', soChuong: 9, tieuDe: "Mười phút không có tiếng gọi" },
+      { id: 'chuong-10', soChuong: 10, tieuDe: "Bản vẽ thiếu đường về" },
     ],
   },
 };
