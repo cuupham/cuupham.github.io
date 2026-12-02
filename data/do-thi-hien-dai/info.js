@@ -1,7 +1,8 @@
+import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
   id: 'do-thi-hien-dai',
   tieuDe: 'Thành Phố Còn Một Người Đợi',
-  trangThai: 'dang-ra',
+  trangThai: TRANG_THAI.DANG_RA,
   nhanVat: [
     { id: 'mai-anh', ten: 'Mai Anh', vaiTro: 'Nhân viên phụ trách khách hàng tại công ty truyền thông' },
     { id: 'minh-khang', ten: 'Minh Khang', vaiTro: 'Phụ trách vận hành chuỗi cà phê' },
@@ -21,16 +22,22 @@ export const STORY_INFO = {
     'Mai Anh — Quang Huy: nhân viên và quản lý trực tiếp trong bộ phận khách hàng',
     'Minh Khang — Quang Huy: hai đầu mối của chuỗi cà phê và công ty truyền thông trong cùng chiến dịch',
   ],
+  mucTieuChuong: 30,
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: 'Ly Cà Phê Chưa Kịp Uống' },
       { id: 'chuong-2', soChuong: 2, tieuDe: 'Những Con Số Sau Quầy' },
       { id: 'chuong-3', soChuong: 3, tieuDe: 'Bữa Tối Lúc Chín Giờ' },
       { id: 'chuong-4', soChuong: 4, tieuDe: 'Một Lần Nói Rõ' },
       { id: 'chuong-5', soChuong: 5, tieuDe: 'Tan Ca Vẫn Còn Mưa' },
+      { id: 'chuong-6', soChuong: 6, tieuDe: "Một Cuộc Hẹn Có Giờ Kết Thúc" },
+      { id: 'chuong-7', soChuong: 7, tieuDe: "Tờ Giấy Chiều Thứ Năm" },
+      { id: 'chuong-8', soChuong: 8, tieuDe: "Bàn Ăn Không Có Máy Tính" },
+      { id: 'chuong-9', soChuong: 9, tieuDe: "Ca Làm Ở Một Nơi Khác" },
+      { id: 'chuong-10', soChuong: 10, tieuDe: "Dòng Cuối Của Báo Cáo" },
     ],
   },
 };
