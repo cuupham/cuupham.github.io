@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-mu-len-mua-lanh",
+    "title": "Chọn mũ len mùa lạnh: che kín tai, giữ mũ ít xù",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn mũ len che kín tai, thử độ êm của len cừu và acrylic, rồi giặt theo nhãn để giữ dáng và hạn chế xù.",
+    "slug": "bai-viet-chon-mu-len-mua-lanh",
+    "href": "/bai-viet/bai-viet.html?bai=chon-mu-len-mua-lanh",
+    "body": [
+      "<p>Muốn ấm tai, hãy chọn mũ len có vành đủ sâu để che kín tai và ôm vừa đầu. Thử chất sợi ở trán trước khi mua, rồi giặt theo nhãn để mũ giữ dáng và ít xù hơn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, góc nhìn nghiêng một người đội mũ len vành gập che kín tai, bên cạnh là mũ len dáng chùng đặt trên bàn, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Vành gập đủ sâu để che kín tai.</figcaption></figure>",
+      "<h2>Vành mũ phải che kín tai</h2>",
+      "<p>Mũ vành gập có hai lớp vải ở mép và bạn có thể chỉnh nếp gập để vành xuống thấp hơn. Mũ dáng chùng có phần đỉnh rủ về sau. Khi thử dáng chùng, hãy kéo vành xuống vị trí bạn sẽ đội ngoài trời. Nếu mua qua mạng, xem số đo vòng đầu và chiều dài mũ khi mở vành.</p>",
+      "<ul><li>Đứng trước gương, nhìn từ bên cạnh để xem vành đã che hết tai chưa.</li><li>Cúi đầu rồi quay sang hai bên để xem mũ có tuột hoặc vành có xô lên không.</li><li>Đội thử thêm mũ trùm của áo khoác nếu bạn hay mặc cùng, rồi kiểm tra xem trán có bị ép không.</li></ul>",
+      "<h2>Len cừu hay acrylic?</h2>",
+      "<p>Len cừu giữ ấm tốt, nhưng sợi thô có thể gây ngứa khi chạm trán. Nếu thích len cừu, hãy thử merino vì sợi này mảnh và mềm hơn. Đội thử đến khi vành chạm cả trán lẫn tai để biết mũ có cọ ngứa ở đâu.</p>",
+      "<p>Acrylic là sợi tổng hợp giữ ấm và thường dễ giặt hơn len cừu. Mũ acrylic vẫn có thể xù nếu đội thường xuyên. Với mũ pha len cừu và acrylic, hãy đọc cả tỷ lệ sợi lẫn nhãn giặt.</p>",
+      "<h2>Giảm cọ xát để bớt xù</h2>",
+      "<p>Ma sát làm sợi trên bề mặt cuộn lại thành những hạt xù. Kiểm tra mép vành và gáy trước, nhất là chỗ mũ thường cọ vào mũ trùm áo khoác. Nếu chỉ có vài hạt, dùng lược gỡ xù thật nhẹ khi mũ đã khô.</p>",
+      "<h2>Giặt nhẹ, phơi nằm ngang</h2>",
+      "<p>Xem nhãn để biết mũ có giặt máy được không và nên dùng nhiệt độ nước nào. Với mũ len cừu được phép giặt tay, dùng chất giặt dịu dành cho len. Nếu nhãn cho giặt máy, chọn chế độ theo nhãn.</p>",
+      "<ol><li>Lộn trái mũ trước khi giặt để giảm cọ xát ở mặt ngoài.</li><li>Với mũ len cừu, bỏ qua nước xả vải để hạn chế xù.</li><li>Sửa lại nếp vành rồi đặt mũ nằm ngang trên khăn sạch cho khô.</li></ol>",
+      "<h2>Giữ ấm cả tai và cổ</h2>",
+      "<p>Thử mũ cùng chiếc áo khoác bạn hay mặc trước khi quyết định mua. Nếu cổ áo vẫn hở, xem cách <a href=\"/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh\">chọn khăn quàng cổ mùa lạnh</a> để che phần cổ.</p>"
+    ]
+  },
+  {
     "id": "sap-xep-ban-an-gon-gang",
     "title": "Sắp xếp bàn ăn gọn gàng trong 5 phút sau bữa",
     "date": "2026-12-02",
