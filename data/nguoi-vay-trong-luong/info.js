@@ -2066,6 +2066,36 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Sau khi nước rút khỏi thước",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Khoảng lối chưa thành đường",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Tiền cho người đứng ca sau",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Giờ luyện ở bàn bên cửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Chiếc hộp tới sau gió",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Tên người ở cuối tờ chép",
+        "arc": "arc-11"
       }
     ]
   }
