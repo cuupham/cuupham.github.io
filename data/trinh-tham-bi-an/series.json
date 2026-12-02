@@ -54,6 +54,10 @@
     {
       "moc": "18–21/10/2025",
       "suKien": "Ch6–10: xác minh công nợ Sơn 2023 đã chốt; yêu cầu 86,4 triệu chưa chuyển tiền, thiếu trang đối chiếu, dùng mã giao hồ sơ 2025."
+    },
+    {
+      "moc": "Sau 21/10/2025, ch11–15",
+      "suKien": "Hà nhận đã bỏ trang/nhập lại; nguồn tin, bản gốc và thư xác nhận chứng minh Kiệt chỉ đạo dùng số dư nhà cung cấp 86,4 triệu trả hộ công nợ Sơn không có căn cứ. Chưa chuyển; tài khoản đích và người hưởng cuối chưa xác minh."
     }
   ],
   "quanHe": [
@@ -159,31 +163,31 @@
       "chuong": 11,
       "tieuDe": "Ngày trên trang giấy",
       "suKien": "Tách ngày ghi sổ và ngày nhập; nguồn tài khoản dùng chung không chỉ người gõ.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 12,
       "tieuDe": "Người giữ chiếc chìa khóa",
       "suKien": "Hà thừa nhận tự bỏ trang theo chỉ đạo; giữ tin nhắn gốc, chưa đủ buộc Kiệt.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 13,
       "tieuDe": "Hai lần qua cổng",
       "suKien": "Kiểm tra đường giao hồ sơ; hai lượt xe khác nhau, không gán nhầm Tài.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 14,
       "tieuDe": "Lệnh chi không có hàng",
       "suKien": "Hồ sơ đối ứng xác nhận chuyển tín dụng nhà cung cấp sang yêu cầu giả.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 15,
       "tieuDe": "Chữ ký ở mặt sau",
       "suKien": "Chỉ đạo Kiệt được độc lập đối chiếu bằng bản gốc và thư; bước đầu chứng minh tái mở giả.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 16,
@@ -276,5 +280,16 @@
       "trangThai": "planned"
     }
   ],
-  "ending": "Ch30 kết sau xét xử, thu hồi trong giới hạn thực tế, sửa chữa thật, phục hồi danh dự Quân/Sơn, tưởng nhớ Mai; không gia hạn."
+  "ending": "Ch30 kết sau xét xử, thu hồi trong giới hạn thực tế, sửa chữa thật, phục hồi danh dự Quân/Sơn, tưởng nhớ Mai; không gia hạn.",
+  "current_state": {
+    "lastChapter": 15,
+    "nextChapter": 16,
+    "pending": [
+      "chủ tài khoản nhận hộ, người giới thiệu, quyền kiểm soát tiền",
+      "giao dịch liên quan khác phải tách khoản 86,4 triệu chưa chi",
+      "trách nhiệm cá nhân theo chứng cứ",
+      "xét xử, phục hồi danh dự, sửa chữa thật, actual ending ch30"
+    ],
+    "money": "86.4m remains supplier credit; blocked original sham repair order remains blocked; 2023 Sơn 14.4m paid"
+  }
 }
