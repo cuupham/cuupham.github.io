@@ -6,6 +6,7 @@ const aliases = {
 };
 
 const plainLabels = {
+  'chuyen-sinh-di-gioi': new Set(['người làng', 'trạm']),
   'doi-tuan-hanh-so-khong': new Set(['đội số không']),
   'sieu-nang-hoc-duong': new Set(['anh trai', 'em gái']),
 };
