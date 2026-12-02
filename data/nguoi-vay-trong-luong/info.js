@@ -44,7 +44,7 @@ export const STORY_INFO = {
     "Kha — Miên: bạn nghề dây neo",
     "Kha — Du: đối tượng kiểm tra và thanh tra tập sự"
   ],
-  "mucTieuChuong": 300,
+  "mucTieuChuong": 360,
   "cacArc": [
     {
       "id": "arc-01",
@@ -125,6 +125,22 @@ export const STORY_INFO = {
       "denChuong": 300,
       "suKien": "Thế hệ học nghề mới nhận các trạm cân; Miên hoàn tất bàn giao đường cứu hộ, dân đảo tự quyết quy chế nền chung và giữ lối về cho cộng đồng sống trên cao.",
       "tienTrien": "Truyền nghề và trách nhiệm hữu hạn; chấp thuận từng cộng đồng, không quyền năng thay thế lựa chọn con người."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Những mùa nước khác",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "suKien": "Các cộng đồng dưới nền khảo sát mùa nước mới, xét lại đường thoát và kinh phí bảo trì qua những lựa chọn riêng; thế hệ học nghề tiếp nhận dữ liệu tại các trạm theo năng lực đã được kiểm.",
+      "tienTrien": "Quan sát theo mùa và thử nghiệm có giới hạn; không suy chứng nhận mùa khô thành bảo đảm mọi mùa, không tăng quyền phép hay hồi sinh người đã mất."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Những bến còn xa",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "suKien": "Những cộng đồng còn sống trên cao cùng các nhóm dưới nền thương lượng kỳ dịch vụ và đường trở về; người học nghề tiến từng bước qua đánh giá riêng, Miên tự chọn phần công việc và đời sống của mình.",
+      "tienTrien": "Ủy nhiệm từng cộng đồng, nguồn tiền có hạn và quyền rút khỏi đề nghị; phép vẫn bảo toàn tải, nợ cơ thể không chuyển, không ép hạ đảo hay thay lựa chọn bằng quyền năng."
     }
   ],
   "tap1": {
@@ -1953,6 +1969,36 @@ export const STORY_INFO = {
         "id": "chuong-295",
         "soChuong": 295,
         "tieuDe": "Ngày mưa không gọi người cũ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Bài học không có người chờ cứu",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Khoảng hiên ở đầu trên",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Sọt hàng có người nhận đúng giờ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Mũi chỉ ở chỗ nối",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Đường về vẫn có buổi mai",
         "arc": "arc-10"
       }
     ]
