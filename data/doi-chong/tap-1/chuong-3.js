@@ -73,3 +73,18 @@ export const CHUONG = {
     "Tuấn nhắn: “Anh muốn gặp em để nói chuyện về đám cưới. Em đừng trách Mi, được không?”"
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân và Hùng chuẩn bị trao đổi công việc tại quán cà phê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
