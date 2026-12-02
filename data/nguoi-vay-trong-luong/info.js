@@ -1522,6 +1522,36 @@ export const STORY_INFO = {
         "soChuong": 225,
         "tieuDe": "Giá tiền của một bậc dừng",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Khi người thay kéo chuông",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Buổi tập không giữ hòn đảo",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Con dấu trước giờ giao máy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Sáu bữa cơm trước khi rời neo",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Bậc thấp hơn một cửa sổ",
+        "arc": "arc-08"
       }
     ]
   }
