@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "uong-tra-buoi-toi",
+    "title": "Uống trà buổi tối: chọn loại nào để dễ ngủ hơn?",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Chọn trà hoa cúc hoặc rooibos nguyên chất nếu muốn uống trà buổi tối. Xem khi nào nên ngừng trà đen, trà xanh và bằng chứng về trà thảo mộc.",
+    "slug": "bai-viet-uong-tra-buoi-toi",
+    "href": "/bai-viet/bai-viet.html?bai=uong-tra-buoi-toi",
+    "body": [
+      "<p>Nếu muốn uống trà buổi tối mà tránh caffeine, hãy chọn hoa cúc hoặc rooibos nguyên chất. Dành trà đen và trà xanh cho ban ngày vì cả hai đều chứa caffeine. Một tách trà thảo mộc có thể là lúc để thư giãn trước giờ ngủ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, tách trà thảo mộc trên bàn dưới đèn vàng, cạnh hai đĩa nhỏ đựng hoa cúc khô và rooibos, một cuốn sách đang mở, không chữ và không logo\"><figcaption>Trà hoa cúc và rooibos cho buổi tối.</figcaption></figure>",
+      "<h2>Trà thảo mộc không caffeine</h2>",
+      "<p>Khi mua trà túi lọc, hãy xem danh sách thành phần trên hộp. Một hỗn hợp ghi hoa cúc hoặc rooibos ở mặt trước vẫn có thể pha thêm trà xanh hay trà đen. Nếu muốn tránh caffeine, chọn gói chỉ có loại thảo mộc bạn định uống.</p>",
+      "<ul><li>Hoa cúc (chamomile) nguyên chất là lựa chọn không caffeine. Nếu từng dị ứng với cây họ cúc, hãy chọn loại khác.</li><li>Rooibos nguyên chất vốn không chứa caffeine và có thể thay cho tách trà đen quen thuộc.</li><li>Rễ nữ lang (valerian) có kết quả nghiên cứu về giấc ngủ thiếu nhất quán.</li><li>Lạc tiên (passionflower, loài <em>Passiflora incarnata</em>) có dữ liệu hạn chế, trong đó có thử nghiệm dùng chiết xuất.</li></ul>",
+      "<p>Bằng chứng về tác dụng của hoa cúc đối với mất ngủ còn hạn chế. Hướng dẫn lâm sàng của Bộ Cựu chiến binh và Bộ Quốc phòng Hoa Kỳ xem xét cả nữ lang và lạc tiên. Hướng dẫn này khuyên tránh dùng ba loại thảo mộc đó để điều trị mất ngủ mạn tính.</p>",
+      "<h2>Trà đen, trà xanh uống sớm</h2>",
+      "<p>Trà xanh và trà đen đều có caffeine, kể cả khi uống lạnh. Theo FDA Hoa Kỳ, lượng caffeine thay đổi tùy sản phẩm. Trà ghi <em>decaf</em> đã được giảm caffeine và vẫn có thể còn một lượng nhỏ.</p>",
+      "<p>NHS khuyên tránh trà có caffeine trong ít nhất 6 giờ trước khi lên giường. Nếu thường đi ngủ lúc 22 giờ, hãy uống tách trà xanh hoặc trà đen cuối cùng chậm nhất lúc 16 giờ. Nếu bạn nhạy với caffeine, thử chuyển tách đó sang sớm hơn.</p>",
+      "<h2>Giờ uống trà thảo mộc</h2>",
+      "<p>Nếu thích một tách trà ấm, bạn có thể pha khi bắt đầu thư giãn, khoảng một giờ trước khi lên giường. Chọn giờ thuận tiện để dễ giữ thói quen này. Nếu hay thức dậy để đi vệ sinh, thử uống sớm hơn hoặc rót ít hơn.</p>",
+      "<ol><li>Pha một tách nhỏ theo hướng dẫn trên gói.</li><li>Cất điện thoại và đọc vài trang sách trong lúc nhâm nhi.</li><li>Lên giường khi thấy buồn ngủ.</li></ol>",
+      "<h2>Khi khó ngủ kéo dài</h2>",
+      "<p>Nếu khó ngủ kéo dài hoặc ảnh hưởng đến sinh hoạt ban ngày, hãy trao đổi với bác sĩ. Bạn có thể tham khảo thêm <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">cách giữ giờ ngủ và giờ thức đều đặn</a>.</p>"
+    ]
+  },
+  {
     "id": "mua-laptop-cu",
     "title": "Mua laptop cũ: kiểm tra gì trước khi trả tiền?",
     "date": "2026-12-02",
