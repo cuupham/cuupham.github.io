@@ -2066,6 +2066,36 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Van đóng ở cuối khoảng chờ",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Những giờ không được nhập làm một",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Mối ghép được tháo dưới tay thợ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Vạch thấp còn giữ khoảng rộng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Một khoản không trả được hai lần",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Ngày thử có người nhận đến cuối",
+        "arc": "arc-11"
       }
     ]
   }
