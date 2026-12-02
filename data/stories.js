@@ -32,7 +32,7 @@ export const STORIES = [
       'Ba tháng sau ly hôn, Hân ngồi trong phòng trọ ẩm thấp và thấy trên điện thoại ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. ' +
       'Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại từ đầu.',
     // Ngày đăng các chương Tập 1.
-    capNhat: '2026-11-30',
+    capNhat: '2026-12-02',
     cacTap: ['tap-1'],
   },
   {
