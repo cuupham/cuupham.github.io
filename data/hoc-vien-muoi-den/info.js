@@ -1428,6 +1428,72 @@ export const STORY_INFO = {
         "arc": "arc-07"
       }
     ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Mùa muối mới",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Lời mời có chỗ cho người nghỉ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Gian buồm sau cơn mưa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Tên người học ở mặt trong",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Phần nhận đã đầy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Giá của một lần được đo",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Chiếc phiếu đặt ngược",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Trang giấy không nói hộ người",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Hơi ấm đi qua hai lần",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Người giữ hộp chưa giữ van",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Bốn buổi trước một tấm biển",
+        "arc": "arc-08"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1438,3 +1504,4 @@ STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
