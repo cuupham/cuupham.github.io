@@ -3,7 +3,7 @@
   "tieuDe": "Đội Tuần Hành Số Không",
   "genre": "Hành động",
   "summary": "Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.",
-  "target": 360,
+  "target": 420,
   "nhanVat": [
     {
       "id": "duc",
@@ -147,6 +147,22 @@
       "denChuong": "360",
       "suKien": "Từ lịch nhỏ đã giữ được, hai trạm xét nối chặng dân sự qua một nơi nghỉ chung; mùa di cư đổi hướng và nguồn nước hữu hạn thử thách việc chia trách nhiệm khi khách chọn ở lại giữa đường.",
       "tienTrien": "Bàn giao từng chặng có người nhận và chăm lúc chờ; phối hợp không tăng sức chứa, xóa thương tích hay thay quyền lựa chọn bằng lệnh đi tiếp."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Mùa nước đến muộn",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Sau thỏa thuận hai chặng giới hạn, hai trạm chuẩn bị kỳ nước giao muộn và bảo dưỡng nơi nghỉ; cộng đồng phải giữ chăm hiện hữu, quyền chọn nơi ở và giờ công khi nguồn mới chưa tới, không lấy dự trữ sinh hoạt bù lời hứa trên giấy.",
+      "tienTrien": "Kiểm nguồn tại nơi nhận, giảm lịch trước hạn và kế nhiệm đúng phạm vi; phối hợp nhìn thấy không tăng sức chứa hay xóa thương tích."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Người giữ lịch mùa sau",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Các đầu tuyến xét chuyển giao phần lập lịch và kiểm công cho người đủ điều kiện sau đào tạo riêng; người từ chối vẫn có đường riêng, việc chăm đêm và quyết định tuyến giữ đúng thẩm quyền, các nghĩa vụ mùa trước có người tiếp nhận thực.",
+      "tienTrien": "Kế nhiệm qua thử sai, nghỉ và đánh giá độc lập; quyền mới chỉ hiệu lực sau kiểm điều kiện và bàn giao thật, không thành quyền chỉ huy vô hạn."
     }
   ]
 }
