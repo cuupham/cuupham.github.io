@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "xem-phim-bo-cuoi-tuan",
+    "title": "Xem phim bộ cuối tuần: chọn sao cho không bỏ dở",
+    "date": "2026-12-03",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn phim bộ cuối tuần theo tâm trạng và số giờ bạn thực sự có. Tính tổng thời lượng rồi đặt giờ dừng để dễ theo phim đến cuối.",
+    "slug": "bai-viet-xem-phim-bo-cuoi-tuan",
+    "href": "/bai-viet/bai-viet.html?bai=xem-phim-bo-cuoi-tuan",
+    "body": [
+      "<p>Muốn xem phim bộ cuối tuần mà ít bỏ dở, hãy chọn phim hợp tâm trạng rồi tính xem cả bộ có vừa với thời gian rảnh. Nếu muốn xem trọn câu chuyện trong hai ngày, ưu tiên bộ ngắn đã phát đủ tập.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang về phòng khách ấm áp buổi tối, một người cầm điều khiển chọn phim bộ trên tivi, sổ tay mở trên bàn cạnh ghế, ánh đèn vàng dịu, không chữ và không logo\"><figcaption>Chọn phim cho một buổi tối cuối tuần.</figcaption></figure>",
+      "<h2>Tâm trạng quyết định thể loại</h2>",
+      "<p>Chọn thể loại theo tâm trạng của bạn lúc mở phim. Cùng một tối cuối tuần, bạn có thể muốn nghỉ ngơi sau một tuần bận rộn hoặc muốn tập trung theo dõi một câu chuyện có nhiều nút thắt.</p>",
+      "<ul><li>Khi muốn thư giãn, thử phim hài, phim tình cảm hoặc phim đời thường.</li><li>Khi muốn theo dõi các nút thắt, thử phim trinh thám, hành động hoặc bí ẩn.</li></ul>",
+      "<p>Giữ một danh sách khoảng 5 đến 10 bộ để mỗi buổi tối có sẵn vài lựa chọn. Khi đọc phần giới thiệu hoặc đánh giá, chỉ lướt thông tin về thể loại và diễn viên để tránh biết trước diễn biến.</p>",
+      "<h2>Thời lượng phải vừa lịch</h2>",
+      "<p>Trước khi bấm xem, hãy kiểm tra các thông tin dưới đây để biết phim có vừa lịch cuối tuần. Nếu định xem qua nhiều tuần, hãy đối chiếu tổng thời lượng với số giờ bạn thực sự có mỗi tuần.</p>",
+      "<ul><li>Số tập của cả bộ, kể cả các tập chưa phát nếu đã có lịch.</li><li>Thời lượng trung bình mỗi tập, nhân với số tập, cho biết tổng thời gian xem.</li><li>Tình trạng phát hành cho biết bạn có thể xem liền đến cuối hay phải chờ tập mới.</li></ul>",
+      "<p>Một bộ 10 tập, mỗi tập 50 phút, cần hơn 8 giờ xem. Hãy chừa thêm khoảng thời gian bằng một tập để tính cả những lúc tạm dừng giữa buổi. Nếu phim đang chiếu, tính riêng thời lượng các tập đã phát.</p>",
+      "<h2>Giờ dừng cho mỗi buổi</h2>",
+      "<p>Đặt giờ dừng trước khi bật tập đầu và xem giờ còn đủ cho tập tiếp theo hay không. Nếu buổi tối chỉ có khoảng một giờ, phim hài dài nửa giờ mỗi tập thuận tiện để dừng sau một hoặc hai tập.</p>",
+      "<p>Nếu tập đầu chưa cuốn nhưng bạn vẫn tò mò, hãy thử đến tập thứ ba rồi quyết định có xem tiếp không. Bạn có thể chia ba tập ra nhiều buổi để giữ giờ dừng đã chọn cho mỗi tối.</p>",
+      "<h2>Bắt đầu ở đâu</h2>",
+      "<p>Chọn một bộ vừa lịch rồi đặt giờ dừng cho buổi xem đầu tiên. Nếu muốn xem một câu chuyện gọn trong một buổi, thử <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">phim ngắn xem nhanh</a>. Nếu muốn đổi thể loại, tham khảo <a href=\"/bai-viet/bai-viet.html?bai=xem-phim-tai-lieu\">cách chọn phim tài liệu</a>.</p>"
+    ]
+  },
+  {
     "id": "chon-gang-tay-mua-lanh",
     "title": "Chọn găng tay mùa lạnh: ấm mà vẫn bấm điện thoại được",
     "date": "2026-12-03",
