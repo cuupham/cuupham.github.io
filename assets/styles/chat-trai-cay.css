@@ -1,0 +1,126 @@
+.chat-trai-cay-game { width: min(100%, 40rem); }
+.chat-trai-cay-game .game-hint { display: block; }
+
+.chat-trai-cay-board canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 13rem;
+  background: #153633;
+}
+
+.chat-trai-cay-board[data-phase="playing"] canvas {
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.chat-trai-cay-board canvas:focus-visible {
+  outline: 2px solid #ffde82;
+  outline-offset: -3px;
+}
+
+.chat-trai-cay-feedback {
+  position: absolute;
+  inset: .75rem auto auto 50%;
+  translate: -50% 0;
+  max-width: calc(100% - 1.5rem);
+  margin: 0;
+  padding: .25rem .75rem;
+  border: 1px solid #ffde8266;
+  border-radius: 2rem;
+  background: #112c27;
+  color: #fff0bd;
+  font-size: var(--font-sm);
+  font-weight: 750;
+  text-align: center;
+  pointer-events: none;
+}
+
+.chat-trai-cay-feedback:empty { display: none; }
+
+.chat-trai-cay-keys {
+  margin: var(--space-1) 0 0;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.game-thumb:has(.chat-trai-cay-cover) {
+  background: radial-gradient(ellipse at 54% 78%, #356653, #133431 74%);
+}
+
+.chat-trai-cay-cover {
+  position: relative;
+  display: block;
+  width: 77%;
+  height: 77%;
+}
+
+.chat-trai-cay-cover i {
+  --fruit-light: #ffbd7a;
+  --fruit-color: #f15652;
+  --fruit-shadow: #912e43;
+  position: absolute;
+  top: 23%;
+  left: 17%;
+  width: 26%;
+  aspect-ratio: 1;
+  border-radius: 48% 45% 50% 48%;
+  background: radial-gradient(circle at 34% 28%, var(--fruit-light), var(--fruit-color) 40%, var(--fruit-shadow) 90%);
+  box-shadow: .15rem .3rem .6rem #0b242499;
+  rotate: -23deg;
+}
+
+.chat-trai-cay-cover i:nth-child(2) {
+  --fruit-light: #ffeb9d;
+  --fruit-color: #ffa232;
+  --fruit-shadow: #b05029;
+  top: 12%;
+  left: 54%;
+  width: 32%;
+  border-radius: 50%;
+  rotate: 19deg;
+}
+
+.chat-trai-cay-cover i:nth-child(3) {
+  --fruit-light: #e6f894;
+  --fruit-color: #9ebf48;
+  --fruit-shadow: #476b37;
+  top: 55%;
+  left: 40%;
+  width: 30%;
+  aspect-ratio: 1.2;
+  rotate: -15deg;
+}
+
+.chat-trai-cay-cover i::before {
+  position: absolute;
+  bottom: 91%;
+  left: 53%;
+  width: 40%;
+  height: 27%;
+  border-radius: 95% 0;
+  background: #b2dc6d;
+  rotate: -21deg;
+  content: "";
+}
+
+.chat-trai-cay-cover::after {
+  position: absolute;
+  top: 49%;
+  left: 5%;
+  width: 92%;
+  height: 6%;
+  border-radius: 100%;
+  background: linear-gradient(90deg, transparent, #fff3c5 61%, #fffdf2);
+  box-shadow: 0 0 .65rem #ffd77d88;
+  rotate: -20deg;
+  content: "";
+}
+
+@media (min-width: 38rem) {
+  .chat-trai-cay-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (pointer: coarse) {
+  .chat-trai-cay-keys { display: none; }
+}
