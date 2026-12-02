@@ -49,6 +49,11 @@ export const STORY_INFO = {
       { id: 'chuong-13', soChuong: 13, tieuDe: "Vết nứt dưới nhà thể chất" },
       { id: 'chuong-14', soChuong: 14, tieuDe: "Lời khai của người mở cửa" },
       { id: 'chuong-15', soChuong: 15, tieuDe: "Không ai đứng làm vật đổi" },
+      { id: 'chuong-16', soChuong: 16, tieuDe: "Bên kia vạch phấn" },
+      { id: 'chuong-17', soChuong: 17, tieuDe: "Người chờ trong phòng trực" },
+      { id: 'chuong-18', soChuong: 18, tieuDe: "Hai bàn tay cùng một vết mực" },
+      { id: 'chuong-19', soChuong: 19, tieuDe: "Những người chưa được gọi tên" },
+      { id: 'chuong-20', soChuong: 20, tieuDe: "Nhịp trống phải bỏ lại" },
     ],
   },
 };
