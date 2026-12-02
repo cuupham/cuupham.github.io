@@ -96,7 +96,7 @@ export const STORIES = [
     trangChiTiet: 'truyen/do-thi-hien-dai.html',
     tieuDe: 'Thành Phố Còn Một Người Đợi',
     theLoai: 'Đô thị',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     tomTat:
       'Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án chiến dịch cho chuỗi cà phê với hy vọng được lên trưởng nhóm để phụ mẹ trả nợ sửa nhà. ' +
       'Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực từ cấp trên.',

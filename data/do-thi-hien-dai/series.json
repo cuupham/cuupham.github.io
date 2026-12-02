@@ -80,6 +80,14 @@
     {
       "moc": "Chương 19–20",
       "suKien": "trialweek5Mon Fridayleaveapproved; WedVyinterview/resultpending; Fri..SunMaiAnhvisitsmotheralone+returns; waterproofunfinished/noextra; nextMonweek6; finalreviewch22."
+    },
+    {
+      "moc": "Chương 21–25",
+      "suKien": "week6 finalassessment22=permanentteamlead/writtensalary+scope; receivedreconciledpay24/debtschedule+reserve; fathermeal25/apology+futurewalk."
+    },
+    {
+      "moc": "Chương 26–30",
+      "suKien": "Vyaccepts+handover+startsnewjob26/courseongoing; mutualpartners27; waterproofaccepted+paidwithinbudget28/debtongoing+machinedeferred; protectedSaturday29; dinner30+consensualfirstkiss+reciprocalpresence; actualend."
     }
   ],
   "quanHe": [
@@ -87,12 +95,12 @@
     "Mai Anh — Thảo Vy: bạn cùng phòng ở Phú Nhuận, thân thiết và thẳng thắn với nhau",
     "Mai Anh — Quang Huy: nhân viên và quản lý trực tiếp trong bộ phận khách hàng",
     "Minh Khang — Quang Huy: hai đầu mối của chuỗi cà phê và công ty truyền thông trong cùng chiến dịch",
-    "Mai Anh—Hà: trialrole6weeks; allowance+scope+reviewdate; permanentdecisionpending.",
+    "Mai Anh—Hà: trialrole6weeks; allowance+scope+reviewdate; permanentteamleadconfirmed22; receivedreconciledpay24.",
     "Mai Anh—Linh: delegation+sharedbrief; supervisor admits missingconfirmation.",
     "Minh Khang—Dung: delegatedshiftoperations; supportwithinagreedauthority.",
     "Mai Anh—Minh Khang ch15: mutualexclusiveexploration; earlydelaynotice; noengagement/cohabit.",
-    "Khang—father ch16: firstcallaboutdailywalk; mealdateunconfirmed; payoffch25.",
-    "Vy ch19: application+interviewdone; coursestillongoing; resultpending/noresignation/nooffer."
+    "Khang—father ch16: firstcallaboutdailywalk; mealdateunconfirmed; meal25completed+apology; walkconfirmed30.",
+    "Vy ch19: application+interviewdone; coursestillongoing; writtenoffer24; accepted+handover+newjob26; courseongoing."
   ],
   "arcs": [
     {
@@ -101,7 +109,7 @@
       "tuChuong": 1,
       "denChuong": 30,
       "suKien": "workscope/payclarity; reciprocalpresence; familydebt+fatherabsence; actualend30",
-      "tienTrien": "published1..25; targetfixed30; ending26..30reserved"
+      "tienTrien": "complete1..30; targetfixed30; actualending30; noextension"
     }
   ],
   "outline": [
@@ -233,28 +241,29 @@
     {
       "soChuong": 26,
       "tieuDe": "Người Bạn Cùng Phòng",
-      "keHoach": "Vy nhận việc phù hợp, thống nhất tiền phòng và lịch sống mới; không cắt tình bạn."
+      "keHoach": "canon; immutable; source tap-1/chuong-26.js"
     },
     {
       "soChuong": 27,
       "tieuDe": "Một Lời Hẹn Rõ Ràng",
-      "keHoach": "Hai người chọn tiếp tục yêu với thời gian gặp và quyền nói bận rõ ràng, không cầu hôn giải cứu."
+      "keHoach": "canon; immutable; source tap-1/chuong-27.js"
     },
     {
       "soChuong": 28,
       "tieuDe": "Mái Nhà Qua Mùa Mưa",
-      "keHoach": "Phần chống thấm hoàn tất trong ngân sách, mẹ báo mưa không dột; khoản nợ còn có lịch."
+      "keHoach": "canon; immutable; source tap-1/chuong-28.js"
     },
     {
       "soChuong": 29,
       "tieuDe": "Chiều Thứ Bảy Được Giữ Lại",
-      "keHoach": "Khóa dự án giai đoạn, chốt trách nhiệm tuần sau; giữ thứ bảy trống đã hẹn, không thêm nút thắt."
+      "keHoach": "canon; immutable; source tap-1/chuong-29.js"
     },
     {
       "soChuong": 30,
       "tieuDe": "Thành Phố Còn Một Người Đợi",
-      "keHoach": "Kết thực: Mai Anh có chức danh trả công rõ, mẹ an toàn và lịch trả nợ, Vy việc mới, Khang biết giao ca và hiện diện cùng gia đình; hai người ăn tối tự nguyện không laptop, người đợi có lời hẹn và được báo giờ; không mở serial mới."
+      "keHoach": "canon; immutable; source tap-1/chuong-30.js"
     }
   ],
-  "resolution": "Kết thực: Mai Anh có chức danh trả công rõ, mẹ an toàn và lịch trả nợ, Vy việc mới, Khang biết giao ca và hiện diện cùng gia đình; hai người ăn tối tự nguyện không laptop, người đợi có lời hẹn và được báo giờ; không mở serial mới."
+  "resolution": "Kết thực: Mai Anh có chức danh trả công rõ, mẹ an toàn và lịch trả nợ, Vy việc mới, Khang biết giao ca và hiện diện cùng gia đình; hai người ăn tối tự nguyện không laptop, người đợi có lời hẹn và được báo giờ; không mở serial mới.",
+  "trangThai": "hoan-thanh"
 }
