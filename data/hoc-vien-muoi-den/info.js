@@ -2096,6 +2096,36 @@ export const STORY_INFO = {
         "soChuong": 315,
         "tieuDe": "Ngày thử có người nhận đến cuối",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Nguồn mới dưới lớp bọc đã sửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Phần đủ nằm trước mép đêm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Lần lặp không dùng phần còn hôm trước",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Những ô phải bỏ khỏi tờ lịch",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Người giữ khoảng chờ sau chữ ký",
+        "arc": "arc-11"
       }
     ]
   }
