@@ -2193,6 +2193,72 @@ export const STORY_INFO = {
         "arc": "arc-11"
       }
     ]
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Chỗ nghỉ giữa hai chặng",
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Cái ghế không nằm trên mũi tên",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Cửa sau nhà giếng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Một chum nước có hai lời hẹn",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Người giữ chìa lúc tối",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Lớp học không mượn người đang chờ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Tờ nhận chỉ có nửa dòng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Khoảng nghỉ trước lần sửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Số mới trên bảng giả",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Bậc đá phải kiểm lại sau mưa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Lịch mới chưa phải bước chân",
+        "arc": "arc-12"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2208,3 +2274,5 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
+
+STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
