@@ -1,0 +1,145 @@
+.tim-chu-game { width: min(100%, 48rem); }
+.tim-chu-game .game-hint { display: block; }
+
+.tim-chu-layout {
+  display: grid;
+  align-items: start;
+  gap: var(--space-2);
+}
+
+.tim-chu-grid {
+  display: grid;
+  grid-template: repeat(8, minmax(0, 1fr)) / repeat(8, minmax(0, 1fr));
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: inherit;
+  overflow: hidden;
+  background: var(--line);
+  gap: 1px;
+  touch-action: none;
+  user-select: none;
+}
+
+.tim-chu-cell {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: clamp(1rem, 4.5vw, 1.5rem);
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.tim-chu-cell.is-found {
+  background: #16645c;
+  color: #fff;
+}
+
+.tim-chu-cell.is-preview {
+  background: #f7d478;
+  color: #322404;
+}
+
+.tim-chu-cell:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+.tim-chu-words {
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+}
+
+.tim-chu-words h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.tim-chu-topic {
+  margin: var(--space-xs) 0 var(--space-1);
+  color: var(--muted);
+}
+.tim-chu-topic:empty,
+.tim-chu-words ul:empty,
+.tim-chu-words [role="status"]:empty,
+.tim-chu-words .button[hidden] { display: none; }
+
+.tim-chu-words ul {
+  display: grid;
+  gap: var(--space-xs) var(--space-1);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tim-chu-words li {
+  padding: var(--space-xs) var(--space-1);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  font-weight: 650;
+}
+
+.tim-chu-words li.is-found {
+  background: #16645c;
+  color: #fff;
+  text-decoration: line-through;
+}
+
+.tim-chu-words [role="status"] {
+  min-height: 3em;
+  margin: var(--space-1) 0;
+  color: var(--muted);
+  font-size: var(--font-sm);
+  line-height: 1.5;
+}
+
+@media (min-width: 23rem) {
+  .tim-chu-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tim-chu-game .hud .stat-chip { padding-inline: var(--space-xs); }
+}
+
+@media (min-width: 42rem) {
+  .tim-chu-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); }
+}
+
+.tim-chu-cover {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  background: radial-gradient(ellipse at top, #255a56, #102f39 85%);
+}
+
+.tim-chu-cover i {
+  padding: .13em .5em .13em .8em;
+  color: #d2e9e4;
+  text-align: center;
+  font: 700 clamp(1rem, 3vw, 1.35rem)/1.35 ui-monospace, monospace;
+  letter-spacing: .27em;
+  white-space: pre;
+}
+
+.tim-chu-cover i:first-child::before { content: "N  Ữ  A  G  Ơ"; }
+.tim-chu-cover i:nth-child(2)::before { content: "T  Ì  M  Ê  O"; }
+.tim-chu-cover i:last-child::before { content: "P  Ỏ  C  H  Ữ"; }
+
+.tim-chu-cover i:nth-child(2) {
+  border-radius: var(--control-radius);
+  background: linear-gradient(90deg, #f7d478 0 56%, transparent 56%);
+  color: #fff0ca;
+}
+
+.tim-chu-cover i:nth-child(2)::before {
+  background: linear-gradient(90deg, #322404 0 56%, #fff0ca 56%);
+  background-clip: text;
+  color: transparent;
+}
