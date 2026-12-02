@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "dong-bo-anh-dien-thoai",
+    "title": "Đồng bộ ảnh điện thoại: sao lưu sao cho không mất",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Bật đồng bộ ảnh, giữ thêm bản gốc trên ổ rời và thử tải ảnh từ thiết bị khác trước khi xóa bản trên điện thoại.",
+    "slug": "bai-viet-dong-bo-anh-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=dong-bo-anh-dien-thoai",
+    "body": [
+      "<p>Bật đồng bộ ảnh lên đám mây và giữ thêm một bản gốc ngoài thư viện đồng bộ. Trước khi xóa ảnh trên điện thoại, hãy thử tải ảnh từ tài khoản trên thiết bị khác và mở tệp đã chép vào ổ rời.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại hiển thị lưới ảnh gia đình đặt cạnh laptop và ổ cứng rời nối bằng cáp USB, biểu tượng đám mây nhỏ, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Ảnh điện thoại có thể lưu trên đám mây và ổ rời.</figcaption></figure>",
+      "<h2>Đồng bộ đúng thư viện</h2>",
+      "<p>Trên Android, mở phần Sao lưu trong cài đặt Google Photos và kiểm tra tài khoản nhận ảnh. Trong mục sao lưu thư mục trên thiết bị, bật những thư mục bạn cần giữ. Hai thư mục dễ bỏ sót là ảnh chụp màn hình và ảnh lưu từ ứng dụng nhắn tin.</p>",
+      "<p>Trên iPhone, vào Cài đặt, chạm tên bạn rồi mở mục Ảnh trong iCloud. Bật đồng bộ thiết bị và chờ thư viện tải lên. Khi bạn xóa một ảnh trong thư viện đã đồng bộ, iCloud và các thiết bị dùng Ảnh iCloud cũng xóa ảnh đó.</p>",
+      "<h2>Chọn dung lượng và chất lượng</h2>",
+      "<p>Google Photos dùng chung dung lượng tài khoản Google với Gmail và Drive. Bản tải lên mới ở cả chế độ Chất lượng gốc và Tiết kiệm bộ nhớ đều tính vào dung lượng theo chính sách chung. Chế độ tiết kiệm nén tệp và có thể giảm độ phân giải.</p>",
+      "<p>Ảnh iCloud dùng dung lượng iCloud để giữ bản gốc ở độ phân giải đầy đủ. Tùy chọn tối ưu hóa dung lượng trên iPhone chỉ giảm phần chiếm chỗ trên máy. Nếu kho đám mây gần đầy, cân nhắc gói dung lượng lớn hơn hoặc lưu riêng video nặng.</p>",
+      "<h2>Giữ bản sao trên ổ rời</h2>",
+      "<p>Với Android và máy Windows, cắm cáp USB có truyền dữ liệu rồi chọn Truyền tệp trên điện thoại. Chép các thư mục ảnh cần giữ vào máy tính. Với Ảnh iCloud, có thể tải bản gốc về máy tính rồi chép tiếp sang ổ rời.</p>",
+      "<p>Áp dụng quy tắc 3-2-1 cho ảnh quan trọng khi cần giữ lâu dài. Giữ ba bản trên ít nhất hai loại phương tiện lưu trữ, với một bản ở ngoài nhà. Ví dụ, chép thư mục ảnh từ máy tính sang ổ rời rồi lưu thêm một bản gốc trên đám mây.</p>",
+      "<h2>Thử khôi phục trước khi xóa</h2>",
+      "<p>Kiểm tra trạng thái tải lên trong ứng dụng, rồi đối chiếu từng tệp trong nhóm định xóa với bản sao. Nếu thiếu tệp, trước hết xem lại tài khoản. Trong cài đặt sao lưu, kiểm tra thư mục đã chọn và dung lượng còn trống. Giữ ảnh trên điện thoại cho tới khi chép hoặc tải lên đủ.</p>",
+      "<ol><li>Đăng nhập bằng trình duyệt trên máy khác và tìm ảnh mới nhất cùng ảnh cũ nhất trong nhóm định xóa.</li><li>Tải thử một ảnh và một video về máy đó. Mở ảnh ở kích thước đầy đủ và phát video đến cuối.</li><li>Mở trực tiếp vài tệp trên ổ rời khi ngắt mạng. Với ảnh cần in, đối chiếu độ phân giải với bản gốc.</li></ol>",
+      "<h2>Lên lịch chép ảnh mới</h2>",
+      "<p>Đặt lịch chép ảnh mới sang ổ rời mỗi tháng và kiểm tra lại sau khi đổi điện thoại. Khi đã mở được các bản sao cần giữ, bạn có thể làm theo <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai\">hướng dẫn dọn bộ nhớ điện thoại</a>.</p>"
+    ]
+  },
+  {
     "id": "xem-trien-lam-lan-dau",
     "title": "Xem triển lãm lần đầu: đi sao cho không ngợp",
     "date": "2026-12-02",
