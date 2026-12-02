@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nghe-nhac-lofi-khi-lam-viec",
+    "title": "Nghe nhạc lofi khi làm việc: chọn sao cho tập trung",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn lofi không lời, nhịp đều, mở nhỏ khi làm việc lặp lại. Thử cùng một loại việc có nhạc và trong yên lặng để biết lúc nào nên tắt.",
+    "slug": "bai-viet-nghe-nhac-lofi-khi-lam-viec",
+    "href": "/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec",
+    "body": [
+      "<p>Khi làm việc lặp lại như nhập dữ liệu theo mẫu, hãy thử mở nhỏ một danh sách lofi không lời, có nhịp đều. Khi chuyển sang đọc tài liệu khó hoặc viết đoạn cần cân nhắc từng câu, hãy bắt đầu trong yên lặng.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, bàn làm việc nhìn từ trên xuống, điện thoại hiện danh sách nhạc với thanh âm lượng ở mức thấp, bên cạnh là tai nghe và sổ ghi chép, ánh sáng cửa sổ, không chữ và không logo\"><figcaption>Danh sách lofi mở nhỏ trên bàn làm việc.</figcaption></figure>",
+      "<h2>Chọn nhịp đều, mở nhỏ</h2>",
+      "<p>Nghe thử vài đoạn giữa bản và một chỗ chuyển bài trước khi lưu danh sách. Nếu tiếng trống dồn khiến bạn ngẩng lên, hãy thử bản có nhịp đều hơn. Nếu bài sau đột ngột to hơn bài trước, hãy bỏ bài đó khỏi danh sách.</p>",
+      "<ul><li>Lưu sẵn một danh sách đủ dài cho phiên làm việc để khỏi phải chọn bài giữa chừng.</li><li>Bỏ các bản xen lời thoại hoặc giọng hát rõ, kể cả khi chúng được xếp chung với nhạc không lời.</li><li>Bắt đầu ở mức vừa đủ nghe và giảm thêm nếu bạn vẫn hay để ý đến giai điệu.</li></ul>",
+      "<h2>Tắt nhạc khi cần đọc kỹ</h2>",
+      "<p>Lời hát dễ chen vào lúc bạn đang tìm từ để viết hoặc đang theo dõi một đoạn khó. Nếu đang soạn thư và thấy mình dừng giữa câu để nghe lời bài hát, hãy chuyển sang nhạc không lời ở lần thử sau.</p>",
+      "<p>Ngay cả bản không lời cũng có thể khiến bạn đọc lại cùng một dòng. Hãy tạm dừng nhạc khi chuyển từ nhập số liệu sang dò xem vì sao hai con số lệch nhau. Bật lại khi quay về phần thao tác quen tay nếu bạn thấy dễ làm hơn.</p>",
+      "<h2>Thử trên việc bạn thường làm</h2>",
+      "<p>Chọn một việc có nhiều phần tương đương, chẳng hạn kiểm tra hai nhóm mục trong cùng một bảng. Quyết định trước bạn sẽ ghi gì sau mỗi lượt. Với bảng dữ liệu, hãy đếm số mục đã kiểm và số lỗi phát hiện khi rà lại.</p>",
+      "<ol><li>Làm một lượt trong yên lặng và một lượt với danh sách đã chọn, mỗi lượt cùng thời lượng.</li><li>Đổi thứ tự ở lần thử sau để xem kết quả có lặp lại khi bạn nghe nhạc trước không.</li><li>So số mục hoàn thành, số lỗi phải sửa và mức dễ chịu bạn ghi lại sau mỗi lượt.</li></ol>",
+      "<p>Nếu thấy dễ chịu hơn khi nghe nhưng phải sửa nhiều lỗi hơn, hãy làm việc đó trong yên lặng. Nếu kết quả hai lượt gần nhau, chọn cách bạn thấy thoải mái hơn và thử lại khi đổi loại việc.</p>",
+      "<h2>Giữ danh sách hợp việc</h2>",
+      "<p>Lưu danh sách bạn muốn dùng lại cùng tên việc đã thử. Để hiểu thêm về nhạc nền và sự chú ý, đọc <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a> hoặc xem các hướng dẫn trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "chon-ao-so-mi-trang",
     "title": "Chọn áo sơ mi trắng: mặc sao cho bớt cứng nhắc",
     "date": "2026-12-02",
