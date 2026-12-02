@@ -2188,6 +2188,72 @@ export const STORY_INFO = {
         "arc": "arc-11"
       }
     ]
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Những bến còn xa",
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Tên bến trong lá thư",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Giá của buổi ngồi nghe",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Chỗ ngồi trước chuyến gió",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Những nhà chưa muốn ký",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Cái bát để lại trên kệ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Phần chờ cũng có giá",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Một kỳ học vừa sức",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Ca mới bên tấm bảng cũ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Vạch mốc đầu giờ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Đường về ghi ở mặt sau",
+        "arc": "arc-12"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2202,3 +2268,4 @@ STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
