@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "doc-truyen-tranh-dai-ky",
+    "title": "Đọc truyện tranh dài kỳ: theo dõi sao cho không lạc mạch",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Ghi chương đã đọc và một chi tiết gợi nhớ cho mỗi bộ truyện. Khi có chương hoặc tập mới, đọc lại vài chương gần mốc cũ để nối mạch mà vẫn tránh lộ tình tiết.",
+    "slug": "bai-viet-doc-truyen-tranh-dai-ky",
+    "href": "/bai-viet/bai-viet.html?bai=doc-truyen-tranh-dai-ky",
+    "body": [
+      "<p>Muốn đọc tiếp truyện tranh dài kỳ mà vẫn nhớ mạch, hãy ghi chương cuối đã đọc xong và một chi tiết gợi nhớ. Khi có chương hoặc tập mới, mở lại vài chương ngay trước chỗ đọc tiếp. Đọc lại trên trang truyện cũng giúp bạn tránh gặp tình tiết mới trong các bài tóm tắt.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một cuốn truyện tranh mở có thẻ đánh dấu trang, bên cạnh là sổ nhỏ và bút chì trên bàn gỗ, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thẻ đánh dấu trang và sổ ghi mốc đọc.</figcaption></figure>",
+      "<h2>Ghi mốc cho từng bộ</h2>",
+      "<p>Giữ một danh sách chung cho các bộ đang đọc. Bạn có thể dùng ứng dụng ghi chú hoặc dùng AniList để lưu trạng thái đọc, số chương và số tập đã đọc. Cập nhật mốc ngay khi dừng để lần sau mở đúng chỗ.</p>",
+      "<ul><li>Ghi tên bộ và bản đang đọc để tìm lại đúng ấn bản.</li><li>Ghi rõ chương cuối đã đọc xong, chẳng hạn “xong chương 38”.</li><li>Nếu dừng giữa chương, ghi cả số trang hoặc cảnh đang đọc dở.</li></ul>",
+      "<p>Khi chuyển từ chương lẻ sang bản đóng tập, hãy đối chiếu mục lục với cảnh cuối bạn nhớ. Kodansha lưu ý rằng chương đăng trên K MANGA có thể khác chương tương ứng trong bản đóng tập. Nếu mục lục chỉ ghi số, thử lật đến một trang bạn đã đánh dấu ở bản cũ rồi đối chiếu cảnh.</p>",
+      "<h2>Tóm tắt bằng một câu</h2>",
+      "<p>Trước khi gấp truyện, viết một câu về việc nhân vật đang làm hoặc câu hỏi còn bỏ ngỏ. Chẳng hạn, bạn có thể ghi “Nhóm đã tới bến tàu và đang chờ người đưa đường”. Khi mở lại, câu đó giúp bạn nhớ cảnh đang dở và biết mình cần đọc lại đoạn nào.</p>",
+      "<h2>Đọc lại vài chương gần nhất</h2>",
+      "<p>Trước khi mở tập mới, đọc lại hai hoặc ba chương đã đọc gần nhất. Nếu vừa dừng hôm qua, vài trang cuối có thể đã đủ. Nếu vẫn quên vì sao hai nhân vật đi cùng nhau, lùi đến cảnh họ gặp nhau rồi quay về mốc đã ghi.</p>",
+      "<h2>Tránh lộ tình tiết khi đọc bù</h2>",
+      "<p>Khi cần xem tóm tắt, chọn bài ghi rõ phạm vi và dừng ở chương mình đã đọc xong. Nếu bài bàn cả tập mới, hãy quay lại ghi chú của mình. Hãy chờ đọc bù xong rồi mới mở phần bình luận hoặc trang hồ sơ nhân vật.</p>",
+      "<h2>Đánh dấu ở lần đọc tới</h2>",
+      "<p>Chọn một bộ bạn đang theo dõi và ghi chương vừa đọc vào danh sách trước khi cất truyện. Nếu thường bỏ dở vì bận, hãy chọn một giờ dễ giữ theo gợi ý trong bài <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút</a>.</p>"
+    ]
+  },
+  {
     "id": "ao-len-mua-lanh",
     "title": "Áo len mùa lạnh: chọn sao cho mặc không ngứa?",
     "date": "2026-12-02",
