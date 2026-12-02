@@ -44,6 +44,14 @@
     {
       "ten": "Lê Đức Tài",
       "vaiTro": "người giao hồ sơ"
+    },
+    {
+      "ten": "Trịnh Văn Đạt",
+      "vaiTro": "account holder/operator, receipt-and-forward fees; actual knowledge individually assessed"
+    },
+    {
+      "ten": "Lưu Văn Bảo",
+      "vaiTro": "intermediary for Kiệt, directions and fee retention; no invented immunity"
     }
   ],
   "timeline": [
@@ -58,13 +66,18 @@
     {
       "moc": "Sau 21/10/2025, ch11–15",
       "suKien": "Hà nhận đã bỏ trang/nhập lại; nguồn tin, bản gốc và thư xác nhận chứng minh Kiệt chỉ đạo dùng số dư nhà cung cấp 86,4 triệu trả hộ công nợ Sơn không có căn cứ. Chưa chuyển; tài khoản đích và người hưởng cuối chưa xác minh."
+    },
+    {
+      "moc": "ch16–20; after ch15, Oct 2025",
+      "suKien": "86.4m supplier credit returned directly to company; separate 36m flow proved; 0.6m+2.4m+9m=12m lodged, not yet recipient restitution; 24m purchase furniture preserved, no cash recovery claimed; scoped asset measures; reconstruction next."
     }
   ],
   "quanHe": [
     "Huy–Mai: hung thủ–nạn nhân; không đổi kết luận.",
     "Quân–Mai: người phát hiện thi thể; chữ ký bị sao.",
     "Sơn–Liên: anh em; công nợ 2023 thật đã tất toán.",
-    "Kiệt–Hà: chỉ đạo lập hồ sơ tái mở giả sau khi Huy bị bắt."
+    "Kiệt–Hà: chỉ đạo lập hồ sơ tái mở giả sau khi Huy bị bắt.",
+    "Kiệt–Bảo–Đạt: payment instructions chain, each knowledge/liability separately assessed; 10 Oct paid flow distinct from later blocked 86.4m."
   ],
   "arcs": [
     {
@@ -192,32 +205,32 @@
     {
       "chuong": 16,
       "tieuDe": "Tài khoản nhận hộ",
-      "suKien": "Làm rõ chủ tài khoản đích và giấy thuê nhận tiền.",
-      "trangThai": "planned"
+      "suKien": "Đạt account owner/operator; Bảo intermediary; fee messages and prior receipts preserved; 86.4m still unpaid.",
+      "trangThai": "published"
     },
     {
       "chuong": 17,
       "tieuDe": "Khoản tiền tách làm ba",
-      "suKien": "Đối chiếu khoản đã chuyển khác với lệnh 86,4 triệu còn bị giữ.",
-      "trangThai": "planned"
+      "suKien": "10 Oct separate 36m false moving-cost payment: Đạt→24m furniture Kiệt home; 11.4m Bảo→9m Kiệt, retains 2.4m; Đạt 0.6m. Real 6m movers paid separately; no final loss assessment.",
+      "trangThai": "published"
     },
     {
       "chuong": 18,
       "tieuDe": "Người được trả công im lặng",
-      "suKien": "Nhân chứng chịu trách nhiệm phần mình; không trao miễn trừ giả.",
-      "trangThai": "planned"
+      "suKien": "Bảo retracts loan story; source messages corroborate directions/fees; Đạt admits suspicion; no immunity exchange; restitution only through documented channel.",
+      "trangThai": "published"
     },
     {
       "chuong": 19,
       "tieuDe": "Giới hạn của lời nhận",
-      "suKien": "Kiệt giải trình; kiểm tra cả giả thuyết gỡ tội.",
-      "trangThai": "planned"
+      "suKien": "Authority, company-furniture and personal-loan defenses checked; Kiệt admits sham closed debt and personal benefit; source corroboration, no murder accomplice; intended full 86.4m destinations unspecified.",
+      "trangThai": "published"
     },
     {
       "chuong": 20,
       "tieuDe": "Những gì còn giữ được",
-      "suKien": "Chứng cứ dòng tiền khép kín; biện pháp bảo toàn đúng phạm vi.",
-      "trangThai": "planned"
+      "suKien": "86.4m supplier credit returned directly to company; separate 36m flow proved; 0.6m+2.4m+9m=12m lodged, not yet recipient restitution; 24m purchase furniture preserved, no cash recovery claimed; scoped asset measures; reconstruction next.",
+      "trangThai": "published"
     },
     {
       "chuong": 21,
@@ -282,14 +295,14 @@
   ],
   "ending": "Ch30 kết sau xét xử, thu hồi trong giới hạn thực tế, sửa chữa thật, phục hồi danh dự Quân/Sơn, tưởng nhớ Mai; không gia hạn.",
   "current_state": {
-    "lastChapter": 15,
-    "nextChapter": 16,
+    "lastChapter": 20,
+    "nextChapter": 21,
     "pending": [
-      "chủ tài khoản nhận hộ, người giới thiệu, quyền kiểm soát tiền",
-      "giao dịch liên quan khác phải tách khoản 86,4 triệu chưa chi",
-      "trách nhiệm cá nhân theo chứng cứ",
-      "xét xử, phục hồi danh dự, sửa chữa thật, actual ending ch30"
+      "reconstruct murder vs separate financial scheme",
+      "individual liability Hà/Bảo/Đạt, Huy knowledge of 10 Oct not assumed",
+      "independent financial assessment; 12m lodged destination processing; furniture disposal/recovery unresolved",
+      "Quân/Sơn reputation; Mai family; adjudication time skip; actual ending ch30"
     ],
-    "money": "86.4m remains supplier credit; blocked original sham repair order remains blocked; 2023 Sơn 14.4m paid"
+    "money": "86.4m returned supplier→company (never paid Đạt); separate 36m spent 10 Oct: 24m furniture asset, 12m lodged (Kiệt 9+Bảo 2.4+Đạt .6), not full cash recovery; real mover 6m paid separately; Sơn 14.4m paid 2023; original sham repair remains blocked"
   }
 }
