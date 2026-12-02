@@ -44,7 +44,7 @@ export const STORY_INFO = {
     "Lệ — Ngạn: đối thủ học thuật",
     "Lệ — cô Đo: học trò và giảng viên"
   ],
-  "mucTieuChuong": 300,
+  "mucTieuChuong": 360,
   "cacArc": [
     {
       "id": "arc-01",
@@ -125,6 +125,22 @@ export const STORY_INFO = {
       "denChuong": 300,
       "suKien": "Các lớp địa phương cùng xây lịch trữ nhiệt dài hạn; Tầm bàn giao xưởng in, Ngạn chọn nghĩa vụ nghề nghiệp và Lệ đưa quyền đo về những cộng đồng tự vận hành.",
       "tienTrien": "Truyền nghề, kiểm chéo và kế nhiệm; không nguồn vô tận, không chữa mọi di chứng bằng phép."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Những ngày tàu chưa tới",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "suKien": "Các bến xin khảo sát lịch dự phòng khi chuyến nhiên liệu chậm; Lệ cùng người địa phương đối chiếu khoảng đo, kinh phí bảo dưỡng và quyền ưu tiên, phân biệt dự báo với phần nhiệt thực còn trước khi nhận cam kết mới.",
+      "tienTrien": "Chủ Ấn trong phạm vi được xét; lịch dài cần phép so lặp lại, nguồn và nơi nhận hữu hạn, người vận hành đủ nghề cùng quyền dừng."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Sổ chung không chung nguồn",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "suKien": "Những nơi đã tự giữ lịch thương lượng cách trao dữ liệu và xét sai lệch giữa các bến; Tầm giữ ranh giới nghề in, Ngạn kiểm nghĩa vụ sổ và Lệ giúp xây đường kế nhiệm không phụ thuộc một người giữ dấu.",
+      "tienTrien": "Chứng nhận từng phương pháp và cấu hình qua kiểm độc lập; chia sẻ dữ liệu không cộng thành nguồn chung, không xóa hao nhiệt, di chứng hay trách nhiệm cũ."
     }
   ],
   "tap1": {
@@ -1953,6 +1969,36 @@ export const STORY_INFO = {
         "id": "chuong-295",
         "soChuong": 295,
         "tieuDe": "Chữ ký dưới phần chưa đủ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Lượng còn sau tiếng chuông thứ hai",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Buổi dùng nhỏ trên lịch mới",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Phần lương không trả hết một mùa",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Buổi kiểm không gọi người giữ dấu",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Mùa ấm ở nhiều bàn tay",
         "arc": "arc-10"
       }
     ]
