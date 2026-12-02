@@ -38,7 +38,8 @@ test('the home page and overview articles show the current totals', async ({ pag
     await expect(content).toBeVisible();
     await expect(content).toContainText(/\b9 truyện\b/);
     await expect(content).toContainText(new RegExp(`\\b${total} chương\\b`));
-    await expect(content).not.toContainText(/\b(?:6 truyện|30 chương)\b/i);
+    // A volume breakdown may correctly mention 6 stories; reject stale overall totals only.
+    await expect(content).not.toContainText(/(?:hiện có|tổng cộng)\s+(?:6 truyện|30 chương)\b/i);
   }
   await page.goto('/index.html#ve');
   await expect(page.locator('.gateway-card[href="/bai-viet/"] .stat-chip')).toHaveText('32 bài viết');
