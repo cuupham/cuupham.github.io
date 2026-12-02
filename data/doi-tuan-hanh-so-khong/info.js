@@ -1743,6 +1743,36 @@ export const STORY_INFO = {
         "soChuong": 260,
         "tieuDe": "Chìa khóa của bộ đã sửa",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-261",
+        "soChuong": 261,
+        "tieuDe": "Người nhận ở sau giờ nước tới",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-262",
+        "soChuong": 262,
+        "tieuDe": "Tiền công của một khoảng chờ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-263",
+        "soChuong": 263,
+        "tieuDe": "Bậc đá có một đường vòng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-264",
+        "soChuong": 264,
+        "tieuDe": "Cái kệ trống được ghi đúng tên",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-265",
+        "soChuong": 265,
+        "tieuDe": "Một buổi chưa được gọi là mở đường",
+        "arc": "arc-09"
       }
     ]
   }
