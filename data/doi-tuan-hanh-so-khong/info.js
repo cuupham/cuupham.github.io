@@ -1557,8 +1557,7 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Năm bảng và một chỗ được về",
         "arc": "arc-08"
-      }
-,
+      },
       {
         "id": "chuong-231",
         "soChuong": 231,
@@ -1587,6 +1586,36 @@ export const STORY_INFO = {
         "id": "chuong-235",
         "soChuong": 235,
         "tieuDe": "Cửa mở sau người thay cuối",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Bảng giải không còn giữ chìa khóa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Những đối thủ ký cùng một lịch",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Bốn người không chọn cùng một lối",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Những dòng còn mở sau ngày yên",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Người nhận cờ lúc không còn khán giả",
         "arc": "arc-08"
       }
     ]
