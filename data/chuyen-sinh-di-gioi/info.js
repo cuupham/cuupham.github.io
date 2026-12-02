@@ -190,6 +190,31 @@ export const STORY_INFO = {
         "id": "chuong-20",
         "soChuong": 20,
         "tieuDe": "Chiếc Thẻ Không Phải Chìa Khóa"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Khoảng Trống Dưới Thềm"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Người Đứng Ngoài Đường Hầm"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Những Ngả Nước Trong Mưa"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Phần Đất Phải Mở"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Sợi Dây Được Giữ Lại"
       }
     ]
   },
