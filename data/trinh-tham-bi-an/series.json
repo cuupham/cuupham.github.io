@@ -236,31 +236,31 @@
       "chuong": 21,
       "tieuDe": "Bản dựng cuối cùng",
       "suKien": "Tách vụ giết Mai do Huy đơn độc và gian lận Kiệt; không gộp động cơ.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 22,
       "tieuDe": "Tên Quân trên tờ giấy sạch",
       "suKien": "Đính chính sao chữ ký và quy trình báo cáo an toàn.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 23,
       "tieuDe": "Chiếc túi trả về",
       "suKien": "Sau nhu cầu chứng cứ; gia đình nhận di vật theo thủ tục, Mai không thánh hóa.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 24,
       "tieuDe": "Phần thiệt hại có thật",
       "suKien": "Giám định tài chính trừ phần thi công thật; công nợ và bồi thường rõ.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 25,
       "tieuDe": "Trước giờ mở cửa",
       "suKien": "Chuyển hồ sơ đầy đủ, nhân chứng chuẩn bị đối chất không học thuộc.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 26,
@@ -295,13 +295,10 @@
   ],
   "ending": "Ch30 kết sau xét xử, thu hồi trong giới hạn thực tế, sửa chữa thật, phục hồi danh dự Quân/Sơn, tưởng nhớ Mai; không gia hạn.",
   "current_state": {
-    "lastChapter": 20,
-    "nextChapter": 21,
+    "lastChapter": 25,
+    "nextChapter": 26,
     "pending": [
-      "reconstruct murder vs separate financial scheme",
-      "individual liability Hà/Bảo/Đạt, Huy knowledge of 10 Oct not assumed",
-      "independent financial assessment; 12m lodged destination processing; furniture disposal/recovery unresolved",
-      "Quân/Sơn reputation; Mai family; adjudication time skip; actual ending ch30"
+      "adjudication; individual liability; final recoveries; actual ending ch30"
     ],
     "money": "86.4m returned supplier→company (never paid Đạt); separate 36m spent 10 Oct: 24m furniture asset, 12m lodged (Kiệt 9+Bảo 2.4+Đạt .6), not full cash recovery; real mover 6m paid separately; Sơn 14.4m paid 2023; original sham repair remains blocked"
   }
