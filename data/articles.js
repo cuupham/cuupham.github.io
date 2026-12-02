@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tim-truyen-theo-the-loai",
+    "title": "Tìm truyện theo thể loại trên Tobirift",
+    "date": "2026-12-02",
+    "category": "Hướng dẫn dùng web",
+    "excerpt": "Kho truyện Tobirift có ô tìm theo tên và bộ lọc trạng thái. Muốn tìm theo thể loại, hãy xem nhãn dưới tên truyện hoặc tra danh sách trong bài.",
+    "slug": "bai-viet-tim-truyen-theo-the-loai",
+    "href": "/bai-viet/bai-viet.html?bai=tim-truyen-theo-the-loai",
+    "body": [
+      "<p>Hai công cụ trong kho truyện Tobirift là ô “Tìm theo tên” và bộ lọc “Lọc theo trạng thái”. Trang không có bộ lọc thể loại, nên hãy đọc nhãn ngay dưới tên trên từng thẻ truyện. Dòng bên dưới phần tóm tắt cho biết truyện có bao nhiêu tập và chương để đọc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa kho truyện Tobirift với ô Tìm theo tên, bộ lọc Lọc theo trạng thái và thẻ Tàn Chung Vấn Đạo có nhãn Tiên hiệp dưới tên, làm nổi bật vị trí nhãn thể loại\"><figcaption>Nhãn thể loại nằm ngay dưới tên truyện.</figcaption></figure>",
+      "<h2>Dùng ô tìm và bộ lọc</h2>",
+      "<p>Ô “Tìm theo tên” cập nhật danh sách ngay khi bạn gõ một phần tên truyện. Ô này chỉ tìm trong tên, bỏ qua nhãn thể loại và phần tóm tắt. Gõ “tiên hiệp” sẽ không ra truyện nào nếu cụm đó không xuất hiện trong tên truyện.</p>",
+      "<p>“Lọc theo trạng thái” chỉ xét trạng thái của truyện và có bốn lựa chọn bên dưới. Cả 9 truyện hiện đều “Đang ra”, nên hai lựa chọn “Tất cả trạng thái” và “Đang ra” cho cùng kết quả nếu giữ nguyên từ khóa.</p>",
+      "<ul><li>Tất cả trạng thái</li><li>Sắp có chương</li><li>Đang ra</li><li>Hoàn thành</li></ul>",
+      "<h2>Tìm nhãn thể loại</h2>",
+      "<p>Để xem đủ các thẻ, hãy xóa từ khóa trong ô tìm và chọn “Tất cả trạng thái”. Khi lướt danh sách, nhìn ngay dưới tên trên mỗi thẻ để tìm nhãn bạn muốn. Nếu đang tìm truyện tiên hiệp, hãy dò nhãn “Tiên hiệp” ở vị trí đó.</p>",
+      "<h2>Đọc dòng thông tin trên thẻ</h2>",
+      "<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi 1 tập với 5 chương có nội dung. Sau cụm “Cập nhật khung” là ngày 30/11/2026 trên thẻ này.</p>",
+      "<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có 5 và 300 chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>",
+      "<h2>Tra truyện theo thể loại</h2>",
+      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 960 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
+      "<ul><li>Đời thường — <a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> · 10 tập, 300 chương</li><li>Manga học đường — <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> · 1 tập, 5 chương</li><li>Tiên hiệp — <a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> · 1 tập, 5 chương</li><li>Đô thị — <a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> · 1 tập, 5 chương</li><li>Trinh thám — <a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> · 1 tập, 5 chương</li><li>Phép thuật — <a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> · 11 tập, 310 chương</li><li>Hành động — <a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> · 11 tập, 320 chương</li></ul>",
+      "<h2>Mở kho truyện</h2>",
+      "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">9 truyện đang ra trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
+    ]
+  },
+  {
     "id": "an-sang-nhanh-du-chat",
     "title": "Ăn sáng nhanh mà vẫn đủ chất cho buổi đi làm",
     "date": "2026-12-02",
