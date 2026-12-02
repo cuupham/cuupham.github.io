@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "di-bo-30-phut-moi-ngay",
+    "title": "Đi bộ 30 phút mỗi ngày: bắt đầu từ đâu khi bận?",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Bắt đầu với 5–10 phút đi bộ, ghép vào giờ nghỉ và tăng dần. Dùng lịch giấy để theo dõi và chọn chỗ đi trong nhà khi trời mưa.",
+    "slug": "bai-viet-di-bo-30-phut-moi-ngay",
+    "href": "/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay",
+    "body": [
+      "<p>Bắt đầu với 5–10 phút đi bộ sau giờ ăn trưa hoặc sau khi tan làm. Khi đã đi đều và thấy thoải mái, hãy kéo dài buổi đi thêm vài phút. Mốc 30 phút sẽ dễ xếp vào lịch hơn nếu bạn chia thành những lượt ngắn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một người đi giày thể thao trên lối đi bộ cạnh hàng cây gần văn phòng vào giờ nghỉ trưa, không chữ và không logo\"><figcaption>Một vòng đi bộ gần chỗ làm vào giờ nghỉ trưa.</figcaption></figure>",
+      "<h2>Nhịp đi và thời lượng</h2>",
+      "<p>Đi thong thả lúc mới bắt đầu, rồi thử tăng nhịp trên một đoạn đường bằng. Theo NHS, đi nhanh là khi bạn vẫn nói chuyện được nhưng khó hát thành lời. Nếu hụt hơi đến mức khó nói, hãy chậm lại.</p>",
+      "<p>NHS khuyến nghị người từ 19 đến 64 tuổi vận động mức vừa ít nhất 150 phút mỗi tuần. Đi nhanh 30 phút trong 5 ngày là một cách đạt mốc đó. Những lượt đi nhanh ngắn hơn cũng được tính vào tổng tuần.</p>",
+      "<h2>Lịch đi ngày bận, ngày mưa</h2>",
+      "<p>Gắn buổi đi với một việc đã có giờ, chẳng hạn lúc rời bàn ăn trưa. Hiệp hội Tim mạch Hoa Kỳ gợi ý đặt lịch đi bộ vào giờ nghỉ và chia buổi đi thành nhiều lượt. Hãy chọn một phương án dự phòng để khỏi phải tìm đường đúng lúc lịch đổi.</p>",
+      "<ul><li>Ngày làm việc bình thường, đi một vòng quanh chỗ làm sau bữa trưa.</li><li>Ngày kín lịch, chia thành lượt 10 phút. Nếu chỉ còn một khoảng ngắn, đi một lượt rồi trở lại lịch thường hôm sau.</li><li>Ngày mưa, giữ khung giờ quen và đi trong hành lang khô ráo hoặc một nơi có mái che.</li></ul>",
+      "<h2>Giày vừa chân, âm lượng thấp</h2>",
+      "<p>Thử trước đôi giày sẵn có trên một vòng ngắn. Chọn đôi ôm gót vừa phải, có chỗ cho ngón chân cử động và đi vài phút vẫn dễ chịu. Nếu gót bị cọ hoặc mũi giày ép ngón, hãy đổi đôi khác trước khi đi lâu hơn.</p>",
+      "<p>Nếu thích nghe nhạc hay podcast, hãy mở sẵn rồi cất điện thoại vào túi. Giữ âm lượng đủ nhỏ để nghe tiếng xe xung quanh. Khi qua đường, hãy tạm dừng nội dung đang nghe và nhìn cả hai phía.</p>",
+      "<h2>Ghi số phút trên lịch</h2>",
+      "<p>Nhìn đồng hồ lúc đi và lúc về, rồi ghi số phút lên lịch giấy. Cuối tuần, xem hôm nào dễ đi nhất và khung giờ nào hay bị lỡ. Dùng ghi chép đó để chọn giờ cho tuần tới.</p>",
+      "<p>Phân tích của Ding và cộng sự năm 2025 ghi nhận mối liên hệ giữa 7.000 bước mỗi ngày và nguy cơ mắc bệnh tim mạch thấp hơn. Nhóm so sánh đi 2.000 bước mỗi ngày. Đây là kết quả quan sát ở người trưởng thành, nên số bước phù hợp có thể khác nhau giữa mỗi người.</p>",
+      "<h2>Chọn giờ đi hôm nay</h2>",
+      "<p>Chọn một khung giờ hôm nay và thử đi một vòng ngắn trên tuyến đường quen gần nhà hoặc chỗ làm. Nếu cũng muốn dành một khoảng cố định cho việc đọc, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">cách đọc mỗi ngày 20 phút</a>.</p>"
+    ]
+  },
+  {
     "id": "sach-giay-hay-sach-dien-tu",
     "title": "Đọc sách giấy hay sách điện tử cho hợp thói quen?",
     "date": "2026-12-02",
@@ -103,7 +130,7 @@ export const ARTICLES = [
       "<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi 1 tập với 5 chương có nội dung. Sau cụm “Cập nhật khung” là ngày 30/11/2026 trên thẻ này.</p>",
       "<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có 5 và 310 chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>",
       "<h2>Tra truyện theo thể loại</h2>",
-      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1000 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
+      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1010 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
       "<ul><li>Đời thường — <a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> · 11 tập, 310 chương</li><li>Manga học đường — <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> · 1 tập, 5 chương</li><li>Tiên hiệp — <a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> · 1 tập, 5 chương</li><li>Đô thị — <a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> · 1 tập, 5 chương</li><li>Trinh thám — <a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> · 1 tập, 5 chương</li><li>Phép thuật — <a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> · 11 tập, 330 chương</li><li>Hành động — <a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> · 12 tập, 340 chương</li></ul>",
       "<h2>Mở kho truyện</h2>",
       "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">9 truyện đang ra trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
