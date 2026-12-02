@@ -1462,6 +1462,36 @@ export const STORY_INFO = {
         "soChuong": 215,
         "tieuDe": "Khoản tiền kèm một chiếc khóa",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Bóng mái trên sống đá",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Hàm hãm không giữ lời hộ ai",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Chỗ ở không nằm trong phiếu cân",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Dấu giữ ở cửa kho",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Một sàn trống chạm xuống",
+        "arc": "arc-08"
       }
     ]
   }
