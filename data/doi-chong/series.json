@@ -73,6 +73,10 @@
     {
       "moc": "Ch16–20 | Mon→Sat",
       "suKien": "2articles700k confirmedMon; Tue rumor/mother; Wed frame+fan repair, motherlistens; Thu article1submission+Tuấn ownapology; Fri feedback/article2sources; Sat lobbybelongingspickup+sparekeyreturned. No newpayment/noMi reconciliation."
+    },
+    {
+      "moc": "Ch21–25 | Sun→following Fri/Sat",
+      "suKien": "Hâninitiates bounded email; Mi specificapology; Hân ends closefriendship. Article1 revisedMon/approvedTue/paidThu; article2 deliveredThu/revised+approvedfollowingWed/paidFri. SeparateThảo2shortedits600k paidThu; reserve200k. Frameimproved/basewalldamp; roomviewSatpending. Mi+Tuấn ownhouseholdcommunication, noHânintermediary."
     }
   ],
   "quanHe": [
@@ -82,7 +86,8 @@
     "Hân — Hùng: đồng nghiệp cũ",
     "Hân — Vân: khách hàng tự tìm; hai bài tháng đầu đã chốt, chưa thanh toán ch20",
     "Hân — Liên: hàng xóm hỗ trợ thường ngày",
-    "Hân — Mi sau ch14: đã gặp theo chủ động Hân, chưa nối liên lạc"
+    "Hân — Mi sau ch14: đã gặp theo chủ động Hân, chưa nối liên lạc",
+    "Hân — Mi sau ch22: kết thúc tình bạn thân; chỉ chào lịch sự nếu tình cờ gặp; không trao đổi riêng/chuyển lời"
   ],
   "target": 30,
   "arcs": [
@@ -220,27 +225,32 @@
     {
       "soChuong": 21,
       "tieuDe": "Một lời xin lỗi đủ rõ",
-      "keHoach": "Mi xin lỗi cụ thể vì im lặng và phán xét, không xin Hân chứng thực hôn nhân mới."
+      "keHoach": "Mi xin lỗi cụ thể vì im lặng và phán xét, không xin Hân chứng thực hôn nhân mới.",
+      "canon": true
     },
     {
       "soChuong": 22,
       "tieuDe": "Không quay về chỗ cũ",
-      "keHoach": "Hân quyết định không khôi phục tình bạn thân; giữ khả năng cư xử lịch sự."
+      "keHoach": "Hân quyết định không khôi phục tình bạn thân; giữ khả năng cư xử lịch sự.",
+      "canon": true
     },
     {
       "soChuong": 23,
       "tieuDe": "Buổi duyệt cuối tháng",
-      "keHoach": "Đợt việc tháng đầu gặp lỗi; Hân sửa thuộc trách nhiệm, không tự hạ giá."
+      "keHoach": "Đợt việc tháng đầu gặp lỗi; Hân sửa thuộc trách nhiệm, không tự hạ giá.",
+      "canon": true
     },
     {
       "soChuong": 24,
       "tieuDe": "Khoản dự phòng đầu tiên",
-      "keHoach": "Dành khoản dự phòng nhỏ thực tế, chưa giàu lên bất ngờ."
+      "keHoach": "Dành khoản dự phòng nhỏ thực tế, chưa giàu lên bất ngờ.",
+      "canon": true
     },
     {
       "soChuong": 25,
       "tieuDe": "Mi tự trả lời",
-      "keHoach": "Mi tự đối thoại với Tuấn về nhu cầu hiện tại; không trút sang Hân, không kết luận báo ứng."
+      "keHoach": "Mi tự đối thoại với Tuấn về nhu cầu hiện tại; không trút sang Hân, không kết luận báo ứng.",
+      "canon": true
     },
     {
       "soChuong": 26,
