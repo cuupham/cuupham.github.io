@@ -2317,6 +2317,36 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Bàn giao ở đầu mũi tên sau",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Tờ lịch sau chiếc ghế trống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Nước ở đúng bên cửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Người nhận đêm nói giờ về",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Hai lời chọn ở đầu trạm",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Bụi qua mũi tên thứ hai",
+        "arc": "arc-12"
       }
     ]
   }
