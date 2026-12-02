@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "an-sang-nhanh-du-chat",
+    "title": "Ăn sáng nhanh mà vẫn đủ chất cho buổi đi làm",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Ghép món giàu đạm với ngũ cốc nguyên hạt và rau hoặc trái cây để có bữa sáng nhanh. Chọn một món làm tối hôm trước nếu sáng mai phải ra cửa sớm.",
+    "slug": "bai-viet-an-sang-nhanh-du-chat",
+    "href": "/bai-viet/bai-viet.html?bai=an-sang-nhanh-du-chat",
+    "body": [
+      "<p>Bánh mì nguyên cám kẹp trứng và rau xanh là một bữa sáng gọn cho ngày đi làm. Nếu sáng mai phải ra cửa sớm, tối nay trộn yến mạch với sữa chua và hạt chia, rồi để trong tủ lạnh qua đêm.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, lọ yến mạch ngâm với sữa chua, hạt chia và chuối thái lát đặt cạnh bánh mì nguyên cám kẹp trứng và rau xanh trên bàn bếp\"><figcaption>Yến mạch ngâm qua đêm và bánh mì kẹp trứng cho buổi sáng đi làm.</figcaption></figure>",
+      "<h2>Ghép đủ ba nhóm</h2>",
+      "<p>Khi mở tủ lạnh buổi sáng, chọn món giàu đạm trước rồi xem còn rau hay trái cây nào để ăn kèm. Dùng danh sách dưới đây để ghép nốt phần còn thiếu từ những món bạn đã có sẵn. <a href=\"https://kingfoodmart.com/bai-viet/mua-do-an-sang-nhanh\">Gợi ý ghép ba nhóm thực phẩm của Kingfoodmart</a>.</p>",
+      "<ul><li>Tinh bột phức hợp từ yến mạch hoặc bánh mì nguyên cám.</li><li>Chất đạm từ trứng hoặc sữa chua Hy Lạp.</li><li>Chất xơ và vitamin từ rau xanh hoặc trái cây.</li></ul>",
+      "<p>Nếu mua đồ ăn sáng đóng gói, hãy xem khẩu phần ghi trên nhãn trước khi so hai món. Một mốc tham khảo là dưới 5 g đường và ít nhất 5 g đạm mỗi khẩu phần. Nếu một gói có nhiều khẩu phần, hãy tính theo phần bạn định ăn.</p>",
+      "<h2>Món ghép nhanh buổi sáng</h2>",
+      "<p>Nếu ăn ở nhà, một tô sữa chua Hy Lạp trộn trái cây và granola có thể chuẩn bị trong khoảng 5 phút. Nếu ăn ở chỗ làm, để granola riêng rồi rắc lên khi ăn. <a href=\"https://silklife.com/high-protein-breakfast-ideas/\">Cách làm tô sữa chua Hy Lạp của Silk</a> và <a href=\"https://www.pharmacity.vn/bua-sang-nhanh-gon-du-chat-tam-quan-trong-va-nhung-loi-ich.htm\">gợi ý món ăn sáng nhanh của Pharmacity</a> có thêm cách phối nguyên liệu.</p>",
+      "<ul><li>Kẹp trứng và rau xanh vào bánh mì nguyên cám nếu bạn thích ăn mặn.</li><li>Phết bơ đậu phộng lên bánh mì dẹt nguyên cám, thêm chuối rồi cuộn lại để mang đi.</li><li>Xay sữa chua Hy Lạp với trái cây nếu bạn muốn mang bữa sáng trong bình.</li></ul>",
+      "<p>Món cuộn hợp với buổi sáng cần xếp đồ ăn vào túi trước khi ra cửa. Nếu đã có trứng và rau, bạn có thể đổi nhân chuối sang trứng và rau để thay vị. <a href=\"https://clickup.com/vi/blog/249809/breakfast-ideas-for-work\">Gợi ý bữa sáng mang đi làm của ClickUp</a>.</p>",
+      "<h2>Chuẩn bị từ tối hôm trước</h2>",
+      "<p>Với yến mạch ngâm qua đêm, trộn yến mạch với sữa chua và hạt chia trong lọ có nắp rồi cất lạnh. Sáng hôm sau, thêm trái cây trước khi ăn hoặc đậy nắp mang đi. Cách này giúp bạn bỏ qua bước nấu vào buổi sáng.</p>",
+      "<p>Nếu thích món mặn, luộc trứng từ tối để sáng chỉ cần bóc vỏ và kẹp bánh mì. Khi có thời gian chuẩn bị trước, bạn cũng có thể nướng trứng trong khuôn muffin. <a href=\"https://www.nutrister.com/guides/healthy-breakfast-ideas/\">Gợi ý chuẩn bị bữa sáng từ trước của Nutrister</a>.</p>",
+      "<h2>Chọn bữa sáng cho ngày mai</h2>",
+      "<p>Tối nay, chọn một món theo nguyên liệu đang có và chuẩn bị phần mất thời gian nhất. Nếu khâu chọn quần áo cũng làm bạn chậm ra cửa, thử <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">cách phối đồ đi làm trong 5 phút</a> để chọn sẵn một bộ.</p>"
+    ]
+  },
+  {
     "id": "giay-trang-sach-va-ben",
     "title": "Giày trắng sạch và bền: cách giặt và phối đồ",
     "date": "2026-12-02",
