@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "don-tu-do-cuoi-nam",
+    "title": "Dọn tủ đồ cuối năm: giữ gì, cho đi gì",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Giữ đồ vừa người và sửa món bạn sẽ mặc lại. Xếp riêng đồ còn tốt để cho đi và dùng hộp 30 ngày cho món còn phân vân.",
+    "slug": "bai-viet-don-tu-do-cuoi-nam",
+    "href": "/bai-viet/bai-viet.html?bai=don-tu-do-cuoi-nam",
+    "body": [
+      "<p>Dọn tủ cuối năm, hãy giữ những món vừa người và có dịp mặc. Đem sửa món bạn sẽ mặc lại, rồi cho đi đồ còn tốt mà bạn ít dùng. Với món còn phân vân, cất riêng 30 ngày rồi quyết.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Tủ quần áo mở với đồ thường mặc treo ngang tầm mắt, cạnh túi đồ gấp để cho và một chiếc áo chờ khâu cúc\"><figcaption>Đồ giữ lại, đồ cho đi và áo chờ sửa.</figcaption></figure>",
+      "<h2>Chia tủ thành bốn nhóm</h2>",
+      "<p>Bắt đầu từ một ngăn để có thể dọn xong trong một buổi. Thử lại những món lâu chưa mặc và tự hỏi lần tới mình sẽ mặc chúng vào dịp nào. Nếu có món tương tự, để ý chiếc bạn hay lấy trước.</p>",
+      "<ul><li>Thích và hay mặc: giữ ở chỗ dễ lấy.</li><li>Thích nhưng ít mặc: tìm một dịp mặc cụ thể hoặc cất vào hộp chờ.</li><li>Không thích hoặc không vừa: để riêng đồ còn tốt để cho đi.</li><li>Cần sửa: ghi rõ chỗ hỏng và để riêng đến lúc xử lý.</li></ul>",
+      "<h2>Giữ đồ theo dịp mặc</h2>",
+      "<p>Một chiếc áo khoác ít dùng vẫn đáng giữ nếu bạn cần nó vào những sáng gió lạnh. Thử khoác lên bộ đồ bạn thường mặc và xem tay áo có đủ chỗ để co duỗi thoải mái không.</p>",
+      "<p>Nếu muốn gom một nhóm đồ dễ phối, khoảng 15–40 món là mốc tham khảo. Chọn từ đồ đang có và ưu tiên món bền, vừa vặn. Số món nên theo lịch sinh hoạt và nhịp giặt của bạn.</p>",
+      "<h2>Sửa món bạn sẽ mặc lại</h2>",
+      "<p>Thử nghĩ đến lần mặc đầu tiên sau khi sửa. Nếu bạn sẵn lòng mặc chiếc quần vừa người ngay khi khâu lại gấu, hãy hẹn ngày sửa. Với khóa kéo hỏng, hỏi giá trước rồi cân nhắc số lần bạn sẽ dùng món đó.</p>",
+      "<h2>Cho đi đồ còn tốt</h2>",
+      "<p>Giặt sạch và phơi khô đồ trước khi gấp vào túi. Hỏi người nhận hoặc điểm tiếp nhận xem họ đang cần loại đồ nào. Để riêng đồ rách nặng để tìm chỗ thu gom vải nếu nơi bạn sống có nhận.</p>",
+      "<aside class=\"callout\"><p>Cất món còn phân vân vào hộp, ghi ngày mở lại sau 30 ngày rồi đặt ngoài tầm mắt. Khi mở hộp, xem bạn có từng cần đến món đó hoặc có dịp mặc sắp tới không.</p></aside>",
+      "<h2>Xếp lại tủ sau khi dọn</h2>",
+      "<p>Treo sẵn một bộ từ đồ vừa giữ lại để mặc ngày mai. Dùng nguyên tắc «1 vào – 1 ra» khi thêm món cùng công dụng. Nếu đang thử lại áo khoác, xem <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">cách phối lớp cho tủ đồ mùa lạnh</a>.</p>"
+    ]
+  },
+  {
     "id": "choi-game-khong-ton-buoi-toi",
     "title": "Chơi game trên Tobirift mà không tốn cả buổi tối",
     "date": "2026-12-02",
@@ -840,7 +866,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 860 chương. Cả 9 truyện đều đang ra: 6 truyện có 1 tập, 1 truyện có 9 tập, 2 truyện có 10 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 860 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, một truyện có 9 tập, hai truyện có 10 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">Cả 9 truyện đều đang ra — 6 truyện 1 tập, 1 truyện 9 tập, 2 truyện 10 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
