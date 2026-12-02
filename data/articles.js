@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "giat-ao-khoac-phao",
+    "title": "Giặt áo khoác phao: giữ ấm, tránh vón lông tơ",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Đọc nhãn trước khi giặt áo khoác phao lông vũ. Xem cách giặt nhẹ, sấy nhiệt thấp với bóng sấy và khi nào nên mang áo ra tiệm.",
+    "slug": "bai-viet-giat-ao-khoac-phao",
+    "href": "/bai-viet/bai-viet.html?bai=giat-ao-khoac-phao",
+    "body": [
+      "<p>Hãy đọc nhãn chăm sóc trước khi giặt áo khoác phao lông vũ. Nếu nhãn cho phép giặt máy, chọn chế độ nhẹ và nước giặt chuyên dụng cho lông vũ. Nếu được sấy máy, dùng nhiệt thấp và bóng sấy để lông khô đều, tơi trở lại.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, áo khoác phao lông vũ với các ngăn phồng đều đặt cạnh hai quả bóng sấy và cửa máy sấy mở, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Áo khoác phao lông vũ và hai quả bóng sấy.</figcaption></figure>",
+      "<h2>Nhãn áo quyết định cách giặt</h2>",
+      "<p>Xem mục thành phần để biết áo nhồi lông vũ hay sợi tổng hợp. Với áo lông vũ, xem tiếp nhãn có cho giặt máy và sấy lồng hay không. Nhiệt độ nước và cách làm khô có thể khác giữa các mẫu, kể cả cùng hãng.</p>",
+      "<h2>Giặt máy ở chế độ nhẹ</h2>",
+      "<p>Nếu nhãn cho phép, ưu tiên máy cửa trước và giặt riêng áo. Chọn nước mát trong giới hạn ghi trên nhãn để giặt nhẹ nhàng. Dùng đúng liều nước giặt cho lông vũ ghi trên chai để dễ xả sạch.</p>",
+      "<ol><li>Lấy hết đồ trong túi, kéo khóa và lộn trái áo.</li><li>Làm sạch ngăn chứa nước giặt và bỏ qua nước xả vải.</li><li>Chạy chế độ giặt nhẹ, rồi xả thêm nếu còn bọt.</li><li>Đỡ cả thân áo khi lấy ra. Nếu áo còn sũng, ép nhẹ bằng khăn để hút bớt nước.</li></ol>",
+      "<h2>Sấy nhiệt thấp cho lông tơi</h2>",
+      "<p>Cho áo vào máy sấy ở mức nhiệt thấp nếu nhãn cho phép. Thêm hai quả bóng sấy hoặc bóng tennis sạch để giúp tách các cụm lông. Sấy có thể cần nhiều lượt, vì vậy hãy tránh tăng nhiệt để rút ngắn thời gian.</p>",
+      "<p>Giữa các lượt sấy, lấy áo ra và dùng tay tách nhẹ những cục lông còn vón trong từng ngăn. Vỏ áo có thể khô trước lớp lông bên trong. Chỉ cất áo khi các ngăn đã khô hẳn và phồng đều.</p>",
+      "<p>Nếu nhãn cho phép hong ngang, trải áo trên khăn sạch ở nơi khô thoáng. Tránh treo áo còn sũng lên móc để hong. Thỉnh thoảng lật áo và tách nhẹ các cụm lông để chúng khô đều hơn.</p>",
+      "<h2>Khi nên mang áo ra tiệm</h2>",
+      "<p>Chọn tiệm có kinh nghiệm xử lý lông vũ nếu nhãn yêu cầu làm sạch chuyên nghiệp hoặc bạn thiếu thiết bị phù hợp. Đưa nhãn cho tiệm xem và hỏi họ sẽ giặt bằng nước hay giặt khô. Canada Goose hướng dẫn giặt khô cho dòng parka lông vũ, còn Patagonia khuyên tránh giặt khô sản phẩm của hãng.</p>",
+      "<h2>Cất áo khi đã khô hẳn</h2>",
+      "<p>Cất áo ở nơi khô ráo và chừa chỗ để áo giữ độ phồng. Nếu đang dọn tủ đồ mùa lạnh, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=ao-len-mua-lanh\">cách chăm áo len mùa lạnh</a> hoặc mở <a href=\"/bai-viet/\">danh sách bài viết</a>.</p>"
+    ]
+  },
+  {
     "id": "uong-tra-buoi-toi",
     "title": "Uống trà buổi tối: chọn loại nào để dễ ngủ hơn?",
     "date": "2026-12-02",
