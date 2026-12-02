@@ -2459,6 +2459,66 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Giữ một chỗ trước mùa tiếp",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Chỗ đặt vò trong ngày tháo giá",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Thanh gỗ không vừa bản cũ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Vệt nước trở về đúng rãnh",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Chiếc vò thay tới sau tờ nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tiền công tới trước lần mở cổng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Thùng dây tới chỗ nghỉ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Đầu bên kia chưa nhận buổi chiều",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Người nhận đêm có giờ bàn giao",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Khoảng nhận mới không dùng lời cũ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Ngày công có cả một đêm đứng yên",
+        "arc": "arc-13"
       }
     ]
   }
