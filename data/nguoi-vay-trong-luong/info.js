@@ -1708,6 +1708,36 @@ export const STORY_INFO = {
         "soChuong": 255,
         "tieuDe": "Tờ giấy tới sau người bán",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Phụ lục nằm trong hộp khác",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Người nhận ca giữa buổi tập",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Dòng cước được gạch đúng chỗ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Mặt sân trả về từng người",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Ca mai có người đang học",
+        "arc": "arc-09"
       }
     ]
   }
