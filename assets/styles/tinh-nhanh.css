@@ -1,0 +1,147 @@
+.tinh-nhanh .hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: var(--space-1);
+}
+
+.tinh-nhanh .hud .stat-chip {
+  padding-inline: var(--space-1);
+}
+
+.tinh-nhanh-play {
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.tinh-nhanh-board {
+  display: grid;
+  gap: var(--space-2);
+  padding: clamp(var(--space-2), 4vw, var(--space-3));
+}
+
+.tinh-nhanh-board[inert] {
+  visibility: hidden;
+}
+
+.tinh-nhanh-timer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-xs);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tinh-nhanh-timer progress {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: .75rem;
+  accent-color: var(--accent);
+}
+
+.tinh-nhanh-timer[data-urgent] progress {
+  accent-color: #bf465b;
+}
+
+.tinh-nhanh-question {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: clamp(2.25rem, 9vw, 4rem);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.tinh-nhanh-entry {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.tinh-nhanh-entry input,
+.tinh-nhanh-pad button:not(.button) {
+  min-height: var(--touch);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 750;
+}
+
+.tinh-nhanh-entry input {
+  padding-inline: var(--space-1);
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.tinh-nhanh-pad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+
+.tinh-nhanh-pad button {
+  touch-action: manipulation;
+}
+
+.tinh-nhanh-pad .button {
+  width: 100%;
+  padding-inline: var(--space-1);
+}
+
+.tinh-nhanh-pad button:not(.button):hover {
+  border-color: var(--accent);
+}
+
+.tinh-nhanh-feedback {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.tinh-nhanh .game-hint {
+  display: block;
+}
+
+.tinh-nhanh-cover {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .375rem;
+  width: min(65%, 10rem);
+  transform: rotate(-7deg);
+}
+
+.tinh-nhanh-cover i {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: .375rem;
+  background: var(--arcade-grid);
+  color: var(--cover-letter-color);
+  font-style: normal;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.tinh-nhanh-cover i:first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: auto;
+  padding: .5rem;
+  border: 1px solid var(--arcade-head);
+  color: var(--arcade-head);
+  font-size: clamp(1rem, 3vw, 1.875rem);
+}
+
+.tinh-nhanh-cover i:first-child::before { content: "7 × 8 = ?"; }
+.tinh-nhanh-cover i:nth-child(2)::before { content: "+"; }
+.tinh-nhanh-cover i:nth-child(3)::before { content: "−"; }
+.tinh-nhanh-cover i:nth-child(4)::before { content: "×"; }
+.tinh-nhanh-cover i:last-child::before { content: "="; }
+
+.tinh-nhanh-cover i:last-child {
+  background: var(--arcade-head);
+  color: var(--arcade);
+}
