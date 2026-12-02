@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "lau-kinh-cua-so",
+    "title": "Lau kính cửa sổ: cách gạt sạch không để lại vệt",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Lau kính lúc trời râm, gạt nước trước khi kính tự khô và thấm khô mép bằng khăn microfiber. Xem cách chọn dung dịch và lau cửa sổ cao an toàn.",
+    "slug": "bai-viet-lau-kinh-cua-so",
+    "href": "/bai-viet/bai-viet.html?bai=lau-kinh-cua-so",
+    "body": [
+      "<p>Lau kính khi trời râm và gạt nước ngay khi mặt kính còn ướt để hạn chế vệt. Dùng khăn microfiber sạch để thấm nước ở mép và góc kính. Với cửa sổ trên cao, chỉ lau phần kính có thể tiếp cận từ chỗ đứng an toàn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một bàn tay kéo cây gạt lưỡi cao su từ trên xuống trên kính cửa sổ, thấy rõ ranh giới giữa phần còn ướt và phần đã gạt, khăn microfiber trên bậu, ánh sáng trời râm, không chữ và không logo\"><figcaption>Cây gạt cao su kéo nước xuống mép kính.</figcaption></figure>",
+      "<h2>Dụng cụ và dung dịch</h2>",
+      "<p>Chọn giấm trắng pha loãng nếu hướng dẫn của nhà sản xuất cửa sổ cho phép dùng giấm. Nếu dùng nước lau kính bán sẵn, hãy chọn loại phù hợp với bề mặt kính và dùng theo hướng dẫn trên nhãn. Dùng quá nhiều dung dịch có thể để lại lớp màng trên kính.</p>",
+      "<ul><li>Khăn microfiber sạch để lau ướt mặt kính và khăn khô riêng để thấm nước ở viền.</li><li>Cây gạt kính có lưỡi cao su để kéo nước khỏi mặt kính.</li><li>Khăn thấm đặt trên bậu hoặc bên dưới cửa sổ để hứng nước chảy xuống.</li></ul>",
+      "<h2>Gạt nước khi kính còn ướt</h2>",
+      "<p>Chọn ngày khô ráo, nhiều mây hoặc chờ đến khi nắng thôi chiếu trực tiếp vào cửa sổ. Nắng làm dung dịch khô nhanh và dễ để lại vệt trước khi bạn kịp gạt. Làm xong từng ô kính rồi mới làm ướt ô kế tiếp.</p>",
+      "<ol><li>Lau bụi rời trên khung, bậu và mặt kính trước khi dùng dung dịch.</li><li>Dùng khăn mềm thoa dung dịch đều lên kính, bắt đầu từ phần trên cùng.</li><li>Kéo cây gạt từ trên xuống khi kính còn ướt. Lau khô lưỡi cao su sau mỗi lượt.</li><li>Thấm nước đọng ở mép dưới và các góc bằng khăn microfiber khô.</li></ol>",
+      "<p>Nếu còn vệt, lau lại vùng đó bằng khăn sạch thấm nước rồi lau khô. Khi vệt kéo dài theo đường gạt, hãy kiểm tra xem lưỡi cao su có bám bụi hay không. Dùng phần khăn sạch để lau lưỡi trước khi gạt lại.</p>",
+      "<h2>Cửa sổ cao lau từ đâu?</h2>",
+      "<p>Ưu tiên lau từ trong nhà nếu thiết kế cửa cho phép tiếp cận mặt kính an toàn. Với ô kính ngoài tầm tay, chỉ dùng cây gạt cán nối nếu bạn có thể đứng vững trên mặt đất và điều khiển được cán. Tránh dùng cán nối gần đường dây điện.</p>",
+      "<p>Giữ người bên trong cửa sổ và tuyệt đối tránh trèo lên bậu hoặc nhoài người ra ngoài. Nếu mặt ngoài nằm ngoài tầm với an toàn, hãy để phần đó cho dịch vụ vệ sinh kính có thiết bị phù hợp. Bạn có thể hỏi ban quản lý tòa nhà về cách vệ sinh mặt ngoài.</p>",
+      "<h2>Bắt đầu từ ô dễ với tới</h2>",
+      "<p>Thử lau một ô kính vừa tầm để quen tay với cây gạt và xem còn nước ở góc nào. Nếu cửa sổ ở cạnh chỗ làm việc, bạn có thể dành thêm vài phút để <a href=\"/bai-viet/bai-viet.html?bai=sap-xep-ban-lam-viec\">sắp xếp bàn làm việc</a>.</p>"
+    ]
+  },
+  {
     "id": "doi-mat-khau-dinh-ky",
     "title": "Đổi mật khẩu định kỳ: đổi khi nào, nhớ thế nào?",
     "date": "2026-12-02",
