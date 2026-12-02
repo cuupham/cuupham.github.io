@@ -2161,6 +2161,36 @@ export const STORY_INFO = {
         "soChuong": 325,
         "tieuDe": "Khoảng bàn không kéo dài theo nắng",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-326",
+        "soChuong": 326,
+        "tieuDe": "Giờ nghỉ nằm trong sổ công",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-327",
+        "soChuong": 327,
+        "tieuDe": "Mái vải hạ giữa một lượt đi",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-328",
+        "soChuong": 328,
+        "tieuDe": "Tin nhà không kèm ngày về",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-329",
+        "soChuong": 329,
+        "tieuDe": "Bản đề nghị có hai đầu trạm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-330",
+        "soChuong": 330,
+        "tieuDe": "Những ô trắng được giữ đến cuối kỳ",
+        "arc": "arc-11"
       }
     ]
   }
