@@ -1959,6 +1959,36 @@ export const STORY_INFO = {
         "soChuong": 295,
         "tieuDe": "Tiền công qua hết một vòng lịch",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Chỗ trống dành cho một câu trả lời",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Những việc có người giữ lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Một chặng qua ngày gió đổi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Bữa gặp không có bảng ca",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Lá cờ ở đầu một ngày thường",
+        "arc": "arc-10"
       }
     ]
   }
