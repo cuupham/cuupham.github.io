@@ -6,7 +6,7 @@ export const STORY_INFO = {
   id: 'doi-chong',
   mucTieuChuong: 30,
   tieuDe: 'Tại sao thật tệ khi đổi chồng',
-  trangThai: TRANG_THAI.DANG_RA,
+  trangThai: TRANG_THAI.HOAN_THANH,
   nhanVat: [
     {
       id: 'han',
@@ -38,7 +38,7 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: 'Người đứng cạnh anh' },
       { id: 'chuong-2', soChuong: 2, tieuDe: 'Những điều không được kể' },
@@ -60,6 +60,16 @@ export const STORY_INFO = {
       {"id":"chuong-18","soChuong":18,"tieuDe":"Không cần người xác nhận"},
       {"id":"chuong-19","soChuong":19,"tieuDe":"Phần việc của Tuấn"},
       {"id":"chuong-20","soChuong":20,"tieuDe":"Chiếc chìa khóa còn lại"},
+      {"id": "chuong-21", "soChuong": 21, "tieuDe": "Một lời xin lỗi đủ rõ"},
+      {"id": "chuong-22", "soChuong": 22, "tieuDe": "Không quay về chỗ cũ"},
+      {"id": "chuong-23", "soChuong": 23, "tieuDe": "Buổi duyệt cuối tháng"},
+      {"id": "chuong-24", "soChuong": 24, "tieuDe": "Khoản dự phòng đầu tiên"},
+      {"id": "chuong-25", "soChuong": 25, "tieuDe": "Mi tự trả lời"},
+      {"id": "chuong-26", "soChuong": 26, "tieuDe": "Chuyến chuyển phòng"},
+      {"id": "chuong-27", "soChuong": 27, "tieuDe": "Bữa cơm không chờ"},
+      {"id": "chuong-28", "soChuong": 28, "tieuDe": "Một cuộc gặp tự nguyện"},
+      {"id": "chuong-29", "soChuong": 29, "tieuDe": "Người được giữ lại"},
+      {"id": "chuong-30", "soChuong": 30, "tieuDe": "Cửa sổ mở buổi sáng"},
     ],
   },
 };
