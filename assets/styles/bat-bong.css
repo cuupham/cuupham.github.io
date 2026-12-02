@@ -1,0 +1,84 @@
+.bat-bong #board {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  cursor: ew-resize;
+}
+
+.bat-bong .hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.bat-bong .hud .stat-chip {
+  padding-inline: var(--space-1);
+}
+
+.bat-bong .game-hint { display: block; }
+
+@media (max-width: 24rem) {
+  .bat-bong .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.bat-bong-cover {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 16.4%, #a9ede522 16.4% 16.7%),
+    linear-gradient(#112b42, #225e69 83%, #173a49 83%);
+}
+
+.bat-bong-cover i {
+  position: absolute;
+  display: block;
+  width: 12%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.bat-bong-cover i:first-child {
+  top: 35%;
+  left: 22%;
+  background: radial-gradient(circle at 34% 30%, #d4fff3, #49cab5 65%, #289790);
+  box-shadow: 0 -.65rem 0 -.2rem #49cab53b;
+}
+
+.bat-bong-cover i:nth-child(2) {
+  top: 17%;
+  left: 45%;
+  background: radial-gradient(circle at 34% 30%, #fff3b6, #ffca62 65%, #d48a32);
+  box-shadow: 0 -.65rem 0 -.2rem #ffca623b;
+}
+
+.bat-bong-cover i:nth-child(3) {
+  top: 42%;
+  left: 69%;
+  border: 1px solid #b6bded;
+  background: radial-gradient(circle at 34% 30%, #5b638b, #202338 70%);
+}
+
+.bat-bong-cover i:nth-child(3)::after {
+  position: absolute;
+  top: -27%;
+  left: 63%;
+  width: 37%;
+  height: 41%;
+  border-top: .18rem solid #ff9768;
+  border-right: .15rem solid #f4b27a;
+  border-radius: 0 60% 0 0;
+  content: '';
+  transform: rotate(-45deg);
+}
+
+.bat-bong-cover i:last-child {
+  bottom: 13%;
+  left: 35%;
+  width: 32%;
+  height: 23%;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background:
+    linear-gradient(#ffe0a4 0 24%, transparent 24%),
+    repeating-linear-gradient(110deg, #ffb07a 0 10%, #d47b62 10% 16%);
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 15% 100%);
+}
