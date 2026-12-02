@@ -1,0 +1,149 @@
+.o-an-quan-game { width: min(100%, 44rem); }
+.o-an-quan-game .game-hint { display: block; }
+.o-an-quan-game .hud-best output { font-size: 1rem; line-height: 1.5; }
+.o-an-quan-game #turn { font-size: 1rem; }
+
+.o-an-quan-table {
+  display: grid;
+  align-content: center;
+  gap: .65rem;
+  min-height: 17rem;
+  padding: clamp(.6rem, 3vw, 1.25rem);
+  background: repeating-linear-gradient(172deg, #ffffff08 0 1px, transparent 1px 9px),
+              linear-gradient(120deg, #603f31, #82513a 55%, #4d332b);
+  color: #fff2d4;
+}
+
+.o-an-quan-row {
+  margin: 0;
+  font-size: var(--font-sm);
+  font-weight: 700;
+}
+
+.o-an-quan-board,
+.o-an-quan-cover {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(.24rem, 1vw, .65rem);
+}
+
+.o-an-quan-pit,
+.o-an-quan-cover i {
+  border: 1px solid #b3805a;
+  border-radius: 38%;
+  background: #3d2926;
+  box-shadow: inset 0 .22rem .4rem #211716a6, 0 1px #efbc804d;
+}
+
+.o-an-quan-pit {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .15rem;
+  min-width: 0;
+  min-height: clamp(3rem, 11vw, 5.4rem);
+  padding: .15rem 0;
+  color: #fff2d4;
+  line-height: 1.1;
+  touch-action: manipulation;
+}
+
+.o-an-quan-pit strong { font-size: clamp(1rem, 3.7vw, 1.55rem); }
+.o-an-quan-pit:disabled { opacity: 1; }
+.o-an-quan-pit:enabled { cursor: pointer; border-color: #e6b887; }
+.o-an-quan-pit:enabled:hover { background-color: #624431; }
+.o-an-quan-pit:focus-visible { outline: 2px solid #fff2d4; outline-offset: 2px; }
+
+.o-an-quan-pit[aria-pressed="true"],
+.o-an-quan-pit[data-active] {
+  border-color: #ffe091;
+  background-color: #795131;
+  box-shadow: inset 0 0 0 1px #ffe091;
+}
+
+.o-an-quan-pit[data-active="capture"] { background-color: #466055; }
+.o-an-quan-pit[data-empty] .o-an-quan-seeds { visibility: hidden; }
+
+.o-an-quan-royal,
+.o-an-quan-cover i:is(:nth-child(6), :nth-child(7)) {
+  border-radius: 50%;
+  border-color: #e7a75d;
+  background-color: #69402c;
+}
+
+.o-an-quan-royal > span { font-size: clamp(.625rem, 2.8vw, .85rem); }
+
+.o-an-quan-seeds {
+  width: clamp(1.15rem, 4.6vw, 2rem);
+  aspect-ratio: 2;
+}
+
+.o-an-quan-seeds,
+.o-an-quan-cover i {
+  background-image:
+    radial-gradient(ellipse at 29% 45%, #ffdb9b 0 11%, transparent 14%),
+    radial-gradient(ellipse at 52% 25%, #f9bd78 0 11%, transparent 14%),
+    radial-gradient(ellipse at 72% 62%, #e99756 0 11%, transparent 14%),
+    radial-gradient(ellipse at 45% 80%, #e8a76c 0 9%, transparent 12%);
+}
+
+.o-an-quan-feedback {
+  min-height: 2.8em;
+  margin: 0;
+  color: #fff2d4;
+  font-size: var(--font-sm);
+  text-align: center;
+}
+
+.o-an-quan-directions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.o-an-quan-directions .button { flex: 1; justify-content: center; }
+.o-an-quan-game .button { touch-action: manipulation; }
+
+.o-an-quan-rules {
+  width: min(calc(100% - 2rem), 32rem);
+  max-height: calc(100% - 2rem);
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.o-an-quan-rules::backdrop { background: var(--overlay-shade); }
+.o-an-quan-rules ol { padding-inline-start: 1.4rem; }
+.o-an-quan-rules li + li { margin-top: var(--space-1); }
+
+.o-an-quan-cover {
+  width: 86%;
+  gap: 4%;
+  aspect-ratio: 2.2;
+  padding: 5%;
+  border: 1px solid #c68b59;
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, #9c6648, #704633);
+  box-shadow: 0 .35rem .85rem #21171691;
+}
+
+.game-thumb:has(.o-an-quan-cover) {
+  background: radial-gradient(ellipse at 45% 40%, #5e4939, #2f2424 88%);
+}
+
+.o-an-quan-cover i {
+  background-size: 75% 75%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.o-an-quan-cover i:is(:nth-child(6), :nth-child(7)) {
+  background-image: radial-gradient(ellipse at 50% 48%, #ffe0a4 0 25%, #c78148 27% 34%, transparent 36%);
+}
+
+@media (min-width: 40rem) {
+  .o-an-quan-game .hud { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.35fr); }
+}
