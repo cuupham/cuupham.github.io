@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "xem-phim-tai-lieu",
+    "title": "Xem phim tài liệu: bắt đầu từ chủ đề nào?",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn phim tài liệu theo sở thích và thời lượng bạn có. Tìm bản chiếu chính thức rồi xem vài phút đầu để biết phim có đáng xem tiếp không.",
+    "slug": "bai-viet-xem-phim-tai-lieu",
+    "href": "/bai-viet/bai-viet.html?bai=xem-phim-tai-lieu",
+    "body": [
+      "<p>Hãy chọn phim tài liệu về một điều bạn vốn tò mò, rồi tìm bản chiếu chính thức có thời lượng vừa với buổi xem. Trong vài phút đầu, xem phim có cho bạn một câu hỏi đáng theo dõi và cho biết thông tin đến từ đâu không.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, người xem ngồi trước màn hình chiếu cảnh voi đi qua đồng cỏ, cạnh điều khiển và sổ tay mở, ánh sáng dịu, không chữ và không logo\"><figcaption>Một buổi xem phim tài liệu về thiên nhiên.</figcaption></figure>",
+      "<h2>Chủ đề bạn muốn khám phá</h2>",
+      "<p>Nếu muốn thư giãn, thử một phim quan sát đời sống động vật và đọc tóm tắt để biết phim có cảnh săn mồi không. Nếu đang muốn hiểu một sự kiện, hãy chọn phim theo chân một nhân vật có liên quan để dễ theo dõi bối cảnh.</p>",
+      "<ul><li>Thích thiên nhiên? Tập <em>Frozen Worlds</em> của <em>Our Planet</em> đưa bạn đến vùng cực, nơi có gấu trắng và hải mã.</li><li>Thích lịch sử môi trường? <em>Rachel Carson</em> của PBS kể về nhà khoa học có cuốn sách khơi lên tranh luận về thuốc trừ sâu.</li><li>Thích khoa học? Trong loạt <em>NOVA</em> của PBS, chọn một tập xoay quanh hiện tượng bạn muốn hiểu.</li><li>Thích âm nhạc? <em>The Last Repair Shop</em> kể chuyện những người sửa nhạc cụ cho học sinh ở Los Angeles.</li></ul>",
+      "<h2>Thời lượng vừa buổi xem</h2>",
+      "<p>Đọc thời lượng trên trang phim và chọn theo khoảng rảnh của bạn. Nếu có 20 phút, hãy tìm một phim ngắn kể trọn một câu chuyện. Với một giờ, bạn có thể xem tập <em>Frozen Worlds</em> dài 54 phút hoặc <em>The Last Repair Shop</em> dài gần 40 phút.</p>",
+      "<h2>Nơi xem bản chính thức</h2>",
+      "<p>Tìm tên phim trên dịch vụ bạn đang dùng hoặc trên trang của đơn vị phát hành. Netflix có trang <em>Our Planet</em> dành cho Việt Nam, còn <em>The Last Repair Shop</em> có trang chiếu của Los Angeles Times. Hãy mở trình phát để kiểm tra quyền xem và ngôn ngữ phụ đề.</p>",
+      "<p>Nếu chưa có tựa nào, hãy xem danh sách đề cử trên trang chính thức của Oscar. Đọc tóm tắt để tìm phim cùng chủ đề bạn thích. Chẳng hạn, <em>The Last Repair Shop</em> thắng hạng mục phim tài liệu ngắn tại Oscar 2024.</p>",
+      "<h2>Vài phút đầu nên xem gì?</h2>",
+      "<p>Thử xem khoảng năm phút và tự hỏi bạn đang theo chân ai hoặc chờ phim giải đáp điều gì. Nếu phim nêu một nhận định ngay đoạn mở, hãy để ý nó cho bạn căn cứ nào để hiểu nhận định đó.</p>",
+      "<ul><li>Với tư liệu lưu trữ, để ý chú thích về thời gian và nơi ghi hình.</li><li>Trong đoạn phỏng vấn, xem người nói được giới thiệu ra sao và họ biết chuyện qua đâu.</li><li>Khi bối cảnh thay đổi, xem phim có ghi rõ đâu là cảnh tái hiện không.</li></ul>",
+      "<p>Nếu một chi tiết khiến bạn muốn biết chuyện gì xảy ra tiếp theo, hãy cho phim thêm thời gian. Khi phim sớm đưa ra kết luận lớn, hãy ghi lại điều cần kiểm tra và tìm xem phần sau giải thích ra sao.</p>",
+      "<h2>Chọn phim cho tối nay</h2>",
+      "<p>Chọn một câu hỏi bạn muốn tìm lời giải và lưu một tựa vừa thời gian rảnh. Nếu chỉ còn một khoảng nghỉ ngắn, thử <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">cách chọn phim ngắn để xem nhanh</a>.</p>"
+    ]
+  },
+  {
     "id": "giay-di-mua",
     "title": "Giày đi mưa: chọn sao cho đỡ trơn, ít bị ướt?",
     "date": "2026-12-02",
