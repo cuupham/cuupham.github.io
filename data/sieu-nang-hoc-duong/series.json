@@ -133,6 +133,10 @@
     {
       "moc": "Ch16–20 | ngày10→15",
       "suKien": "Adult-only outside survey; reciprocal Duy/Vân/Hạ/Quân/Chi/Hạnh/Sơn/Đức/Lộc responses; nine known responders, possible undiscovered retained; outside crowd-feed removed, low return retained and dummy tested; no rescue/human entry; consent before21."
+    },
+    {
+      "moc": "Ch21–25 | ngày16→22",
+      "suKien": "Consent+tether+continuous image;21 Sơn/Đức/Lộc/Hạnh returned individually;22 Quân returns, refuses Bách meeting;23 Duy returns, mother still lacks memory;24 Hạ then Vân return, separate lodging/accountability;25 Chi returns day20, brief class visit day22. Nine accounted, outside camera survey pending; Nhịp closure unresolved."
     }
   ],
   "quanHe": [
@@ -284,31 +288,31 @@
     {
       "soChuong": 21,
       "tieuDe": "Một lối ra cho từng người",
-      "canon": false,
+      "canon": true,
       "keHoach": "Begin individual extraction with consent, continuous physical return tether and medical receiving; prioritize four year0 helpers Hạnh/Sơn/Đức/Lộc by assessed need and choice; all four must return and be accounted for within21..25 alongside Quân22/Duy23/Hạ+Vân24/Chi25; no hostage exchange, no unexplained additional survivors."
     },
     {
       "soChuong": 22,
       "tieuDe": "Tên bạn trên băng đội trưởng",
-      "canon": false,
+      "canon": true,
       "keHoach": "Bách helps Minh Quân cross without freezing own rescue; admit responsibility, receive no instant absolution."
     },
     {
       "soChuong": 23,
       "tieuDe": "Ba tiếng gõ rồi hai tiếng",
-      "canon": false,
+      "canon": true,
       "keHoach": "Linh verifies Duy through reciprocal new choices+physical tether, not familiar voice; rescue him."
     },
     {
       "soChuong": 24,
       "tieuDe": "Chị không được chọn thay em",
-      "canon": false,
+      "canon": true,
       "keHoach": "Hạ and Vân confront nine-year coercion; Hạ exits freely, Vân accepts adult custody/accountability."
     },
     {
       "soChuong": 25,
       "tieuDe": "Chiếc bàn trở về lớp cũ",
-      "canon": false,
+      "canon": true,
       "keHoach": "Mai Chi rescued with notebook; An meets her without recovered friendship memories, chooses to know her anew."
     },
     {

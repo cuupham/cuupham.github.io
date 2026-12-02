@@ -54,6 +54,11 @@ export const STORY_INFO = {
       { id: 'chuong-18', soChuong: 18, tieuDe: "Hai bàn tay cùng một vết mực" },
       { id: 'chuong-19', soChuong: 19, tieuDe: "Những người chưa được gọi tên" },
       { id: 'chuong-20', soChuong: 20, tieuDe: "Nhịp trống phải bỏ lại" },
+      { id: 'chuong-21', soChuong: 21, tieuDe: "Một lối ra cho từng người" },
+      { id: 'chuong-22', soChuong: 22, tieuDe: "Tên bạn trên băng đội trưởng" },
+      { id: 'chuong-23', soChuong: 23, tieuDe: "Ba tiếng gõ rồi hai tiếng" },
+      { id: 'chuong-24', soChuong: 24, tieuDe: "Chị không được chọn thay em" },
+      { id: 'chuong-25', soChuong: 25, tieuDe: "Chiếc bàn trở về lớp cũ" },
     ],
   },
 };
