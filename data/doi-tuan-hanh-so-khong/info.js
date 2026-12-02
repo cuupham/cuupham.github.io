@@ -2071,6 +2071,36 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Đầu tuần còn những ô để trắng",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Giờ chờ nằm ngoài ô mở cửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Một khoản dự phòng có hai lời hứa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Dấu nhận ở mặt sau tờ giờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Tiền tới tay người đã chờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Cánh cổng chỉ mở cho buổi kiểm",
+        "arc": "arc-11"
       }
     ]
   }
