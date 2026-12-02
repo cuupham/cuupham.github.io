@@ -44,7 +44,7 @@ export const STORY_INFO = {
     "Kha — Miên: bạn nghề dây neo",
     "Kha — Du: đối tượng kiểm tra và thanh tra tập sự"
   ],
-  "mucTieuChuong": 360,
+  "mucTieuChuong": 420,
   "cacArc": [
     {
       "id": "arc-01",
@@ -141,6 +141,22 @@ export const STORY_INFO = {
       "denChuong": 360,
       "suKien": "Những cộng đồng còn sống trên cao cùng các nhóm dưới nền thương lượng kỳ dịch vụ và đường trở về; người học nghề tiến từng bước qua đánh giá riêng, Miên tự chọn phần công việc và đời sống của mình.",
       "tienTrien": "Ủy nhiệm từng cộng đồng, nguồn tiền có hạn và quyền rút khỏi đề nghị; phép vẫn bảo toàn tải, nợ cơ thể không chuyển, không ép hạ đảo hay thay lựa chọn bằng quyền năng."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Mùa học dưới mái thấp",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Rêu theo nhóm môn đầu của chương trình dài, đối diện những sai số và giới hạn nghề trong khi các trạm xét kinh phí kỳ mới; Miên chăm đời sống riêng và tự chọn những công việc hữu hạn.",
+      "tienTrien": "Học qua thực hành và đánh giá độc lập từng phạm vi; không tự có quyền đọc tải, ký kỹ thuật hay vận hành phép từ giấy đầu vào; không hồi sinh người đã mất."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Những chuyến thư qua mùa",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Các bến cao và cộng đồng dưới nền điều chỉnh lịch trao đổi khi mùa đổi, giữ dịch vụ thiết yếu cùng quyền từ chối hàng thêm; những cuộc thăm và việc truyền nghề đi qua lựa chọn riêng, nguồn thực và thời tiết.",
+      "tienTrien": "Kiểm hiện trạng, bảo trì và ủy nhiệm riêng từng nơi; không ép hạ đảo, không bảo đảm mọi mùa, không chuyển nợ cơ thể hay biến di sản thành quyền phép mới."
     }
   ],
   "tap1": {
@@ -2341,6 +2357,36 @@ export const STORY_INFO = {
         "id": "chuong-355",
         "soChuong": 355,
         "tieuDe": "Ca mở cửa trở lại",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Mặt sau tờ thông báo",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Buổi thi sau mùa luyện",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Người ở bến cao",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Chỗ trong một kỳ học",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Những ngọn đèn khác giờ",
         "arc": "arc-12"
       }
     ]
