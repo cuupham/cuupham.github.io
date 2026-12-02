@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "don-bo-nho-dien-thoai",
+    "title": "Dọn bộ nhớ điện thoại: xóa gì cho nhẹ máy?",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Xem mục nào chiếm nhiều dung lượng, dọn tệp tải xuống và giải phóng chỗ cho ảnh trên iPhone hoặc Android. Hãy sao lưu dữ liệu quan trọng trước khi xóa.",
+    "slug": "bai-viet-don-bo-nho-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai",
+    "body": [
+      "<p>Mở mục dung lượng để xem thứ gì chiếm nhiều chỗ nhất, rồi bắt đầu với các tệp lớn có thể tải lại. Hãy sao lưu dữ liệu quan trọng và mở thử bản sao trước khi xóa, nhất là ảnh và video.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại trên bàn đang hiển thị thanh dung lượng chia theo nhóm, cạnh các biểu tượng ảnh, tệp tải xuống và đám mây, không chữ và không logo\"><figcaption>Xem nhóm nào chiếm nhiều dung lượng trên điện thoại.</figcaption></figure>",
+      "<h2>Dung lượng nằm ở đâu?</h2>",
+      "<p>Trên iPhone, vào Cài đặt → Cài đặt chung → Dung lượng iPhone để xem các nhóm nội dung và dung lượng từng ứng dụng. Trên Android, tìm mục Bộ nhớ trong Cài đặt rồi mở nhóm chiếm nhiều nhất. Tên mục có thể khác tùy máy.</p>",
+      "<h2>Tệp tải xuống và đính kèm</h2>",
+      "<p>Bắt đầu với tệp lớn mà bạn biết có thể tải lại. Mở thử tệp có tên khó nhận ra, nhất là giấy tờ đã tải về. Nếu cần dùng một tệp khi mất mạng, giữ bản trên máy cho đến khi dùng xong.</p>",
+      "<ul><li>Trong Tệp hoặc trình quản lý tệp, mở mục Tải xuống và rà lại các tệp PDF cũ.</li><li>Trong ứng dụng nghe hoặc xem, gỡ bản tải ngoại tuyến của các tập đã nghe hoặc xem xong.</li><li>Trong ứng dụng nhắn tin, rà video đính kèm dung lượng lớn và chỉ xóa tệp bạn đã xác định có thể bỏ.</li></ul>",
+      "<h2>Ứng dụng ít dùng và bộ đệm</h2>",
+      "<p>Trên iPhone, chọn một ứng dụng ít dùng trong Dung lượng iPhone rồi chạm Gỡ bỏ ứng dụng để giữ tài liệu và dữ liệu. Lựa chọn Xóa ứng dụng sẽ xóa cả dữ liệu đi kèm. Trước khi chọn xóa, kiểm tra xem ứng dụng còn bản nháp hay tài liệu nào bạn cần giữ.</p>",
+      "<p>Trên Android, mở thông tin của ứng dụng chiếm nhiều chỗ rồi tìm tùy chọn Xóa bộ nhớ đệm trong phần lưu trữ. Thao tác này chỉ dọn dữ liệu tạm, nên ứng dụng có thể mở chậm hơn ở lần kế tiếp. Nút Xóa dữ liệu sẽ xóa dữ liệu của ứng dụng.</p>",
+      "<h2>Ảnh và video trên đám mây</h2>",
+      "<p>Nếu dùng Ảnh iCloud, bật Tối ưu hóa dung lượng iPhone trong phần cài đặt Ảnh iCloud. Khi cần chỗ trống, iPhone có thể giữ bản nhẹ hơn trên máy, còn bản gốc nằm trong iCloud. Xóa ảnh trong thư viện đang đồng bộ có thể làm ảnh biến mất trên các thiết bị khác.</p>",
+      "<p>Trên Android, sau khi kiểm tra bản sao, mở Google Photos, chạm ảnh hồ sơ rồi chọn Giải phóng dung lượng trên thiết bị. Tính năng này gỡ các bản trên máy đã được sao lưu. Bạn vẫn xem được ảnh đã gỡ trong Google Photos khi có mạng và đăng nhập đúng tài khoản.</p>",
+      "<h2>Kiểm tra lại sau khi dọn</h2>",
+      "<p>Quay lại mục dung lượng để xem đã đủ chỗ chưa. Nếu cần dọn tiếp ảnh quan trọng, làm theo <a href=\"/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai\">hướng dẫn sao lưu ảnh và dữ liệu</a> và mở thử bản sao trên thiết bị khác trước khi xóa.</p>"
+    ]
+  },
+  {
     "id": "nghe-podcast-khi-di-bo",
     "title": "Nghe podcast khi đi bộ: chọn sao cho không chán",
     "date": "2026-12-02",
