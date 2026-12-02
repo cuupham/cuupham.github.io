@@ -5,6 +5,34 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "choi-sudoku-tren-tobirift",
+    "title": "Chơi Sudoku trên Tobirift: mẹo cho người mới",
+    "date": "2026-12-03",
+    "category": "Hướng dẫn dùng web",
+    "excerpt": "Bắt đầu chơi Sudoku trên Tobirift ở mức Dễ. Học cách dò từng số, tìm ô chỉ còn một lựa chọn và dùng Ghi chú khi phân vân.",
+    "slug": "bai-viet-choi-sudoku-tren-tobirift",
+    "href": "/bai-viet/bai-viet.html?bai=choi-sudoku-tren-tobirift",
+    "body": [
+      "<p>Hãy bắt đầu Sudoku trên Tobirift ở mức Dễ và dò từng số để tìm những ô có thể điền chắc chắn. Khi một ô còn nhiều lựa chọn, dùng Ghi chú để giữ lại các số có thể điền rồi tiếp tục suy luận.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp điện thoại hiện lưới Sudoku 9×9 chia rõ các khối 3×3, vài ô đã có chữ số, cạnh bút chì và tách trà dưới ánh sáng buổi sáng, không chữ và không logo\"><figcaption>Lưới Sudoku trên màn hình điện thoại.</figcaption></figure>",
+      "<h2>Luật Sudoku trên lưới 9×9</h2>",
+      "<p>Sudoku là trò suy luận trên lưới 81 ô, chia thành chín khối 3×3. Điền các ô trống sao cho mỗi chữ số từ 1 đến 9 xuất hiện đúng một lần trong mỗi hàng, mỗi cột và mỗi khối.</p>",
+      "<p>Nếu một hàng đã có tám số, hãy tìm số còn thiếu rồi điền vào ô trống duy nhất. Cách này cũng áp dụng cho cột hoặc khối 3×3 khi chỉ còn một ô trống. Hãy tìm những chỗ như vậy trước khi dò từng số.</p>",
+      "<h2>Cách chơi trên Tobirift</h2>",
+      "<p>Chạm vào ô muốn điền hoặc dùng phím mũi tên để di chuyển giữa các ô. Khi đã chọn đúng ô, bấm số cần điền trên bàn phím số từ 1 đến 9. Dùng nút Xóa khi muốn xóa số đã điền.</p>",
+      "<p>Mỗi ván có hai lượt gợi ý. Bộ đếm lỗi bắt đầu ở 0/3 và bạn thua khi sai lần thứ ba. Đồng hồ chạy trong lúc chơi, còn thời gian tốt nhất ở mỗi mức được lưu trong trình duyệt. Bấm Ván mới khi muốn chơi ván khác.</p>",
+      "<ul><li>Dễ có 45 số cho sẵn.</li><li>Vừa có 36 số cho sẵn.</li><li>Khó có 28 số cho sẵn.</li></ul>",
+      "<h2>Dò số để tìm ô chắc chắn</h2>",
+      "<p>Mỗi số còn có thể điền vào một ô gọi là một ứng viên. Hãy dùng nút Ghi chú để ghi lại các ứng viên ngay trong ô. Khi điền được thêm số, quay lại bỏ những ứng viên đã bị loại.</p>",
+      "<ul><li>Dò từng số. Chọn một số rồi gạch khỏi danh sách vị trí mọi ô cùng hàng, cột hoặc khối với số đó đã điền.</li><li>Tìm ô chỉ còn một ứng viên. Điền ngay số đó vì mọi số khác đều đã bị loại.</li><li>Tìm số chỉ điền được vào một ô trong hàng, cột hoặc khối, dù ô đó vẫn có các ứng viên khác.</li></ul>",
+      "<h2>Ghi chú để loại theo cặp</h2>",
+      "<p>Nếu hai ô trong cùng một hàng, cột hoặc khối có đúng hai ứng viên giống nhau, cặp số ấy phải nằm trong hai ô đó. Bạn có thể bỏ cả hai số khỏi ghi chú của mọi ô khác trong cùng hàng, cột hoặc khối ấy.</p>",
+      "<aside class=\"callout\"><p>Khi bí, hãy tạm bỏ qua ô đang xét và thử tìm một số chỉ còn một chỗ trong khối. Ưu tiên điền những số bạn suy ra được, vì một phỏng đoán sai có thể làm lệch các bước sau.</p></aside>",
+      "<h2>Bắt đầu với mức Dễ</h2>",
+      "<p>Hãy <a href=\"/games/sudoku.html\">chơi Sudoku trên Tobirift</a> ở mức Dễ và chỉ chuyển lên Vừa khi bạn đã quen giải các ván Dễ. Nếu muốn đổi trò, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=choi-2048-giu-goc\">chiến thuật giữ góc khi chơi 2048</a> hoặc đọc cách <a href=\"/bai-viet/bai-viet.html?bai=choi-tetris\">xếp khối Tetris sao cho bền</a>.</p>"
+    ]
+  },
+  {
     "id": "ui-quan-ao-nhanh",
     "title": "Ủi quần áo nhanh: phẳng mà không tốn thời gian",
     "date": "2026-12-03",
