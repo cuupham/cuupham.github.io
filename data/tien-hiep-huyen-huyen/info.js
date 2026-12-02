@@ -1,7 +1,7 @@
 // Thông tin truyện "Tàn Chung Vấn Đạo" (slug: tien-hiep-huyen-huyen).
 //
 // Theo story bible đã định sẵn.
-// Thể loại: Huyền huyễn, tiên hiệp. Tập 1 gồm 5 chương.
+// Thể loại: Huyền huyễn, tiên hiệp. Tập 1 đang tiếp tục.
 
 export const STORY_INFO = {
   id: 'tien-hiep-huyen-huyen',
@@ -13,12 +13,17 @@ export const STORY_INFO = {
     { id: 'do-thanh-van', ten: 'Đỗ Thanh Vân', vaiTro: 'Sư tỷ ngoại môn phụ trách cấp thuốc cho tạp dịch' },
     { id: 'trinh-kieu', ten: 'Trịnh Kiêu', vaiTro: 'Đệ tử ngoại môn, đối thủ của Lâm Hoài' },
     { id: 'pham-vo-tran', ten: 'Phạm Vô Trần', vaiTro: 'Trưởng lão trông coi chuông và giếng cổ' },
+    {"id": "tu-nghiem", "ten": "Từ Nghiêm", "vaiTro": "Người giám sát khảo hạch, giữ chứng cứ và tổ chức cứu người"},
+    {"id": "ngo-than", "ten": "Ngô Thận", "vaiTro": "Người coi văn thư ngoại môn, phục hồi sổ kho cháy và đối chiếu tên người"},
+    {"id": "tong-giu-can", "ten": "Bà Tống", "vaiTro": "Người giữ cân trong kho thuốc, nhân chứng về quả cân sai và các trang sổ bị xé"},
+    {"id": "ha-lao", "ten": "Hà lão", "vaiTro": "Người coi trạm đông, hạ nước và kê xuống đường tiếp tế"},
   ],
   timeline: [
     { moc: 'Mười năm trước Tập 1', suKien: 'Làng Bến Lau bị một trận lũ trái mùa xóa sổ; cha Lâm Hoài đặt mảnh chuông đồng vào ngực con trước khi mất tích cùng em trai Lâm An' },
     { moc: 'Hai năm trước Tập 1', suKien: 'Lâm Hoài vào Thanh Huyền Tông làm tạp dịch, bí mật tìm dấu ấn tông môn từng thấy trên thuyền trong đêm lũ' },
     { moc: 'Ngày thứ nhất đến ngày thứ ba Tập 1', suKien: 'Bị vu lấy thuốc, Lâm Hoài phải vét giếng cổ; mảnh chuông thức tỉnh, đưa hắn từ Cảm Khí bước vào Dẫn Khí' },
     { moc: 'Ngày thứ tư đến đêm thứ năm Tập 1', suKien: 'Lâm Hoài dự khảo hạch nhờ Phạm Vô Trần bảo chứng; linh triều đến sớm, phong ấn dưới giếng nứt vỡ' },
+    { moc: 'Ngày thứ sáu Tập 1', suKien: 'Cứu người khỏi kho cháy, phục hồi sổ tiếp tế, mở khe xả cửa đông; người sau vách tự xưng Lâm An và được xác nhận có mạch, chưa nhìn thấy mặt' },
   ],
   quanHe: [
     'Lâm Hoài — Lâm An: anh em ruột, Lâm An mất tích trong trận lũ Bến Lau',
@@ -36,6 +41,16 @@ export const STORY_INFO = {
       { id: 'chuong-3', soChuong: 3, tieuDe: "Người Bảo Chứng" },
       { id: 'chuong-4', soChuong: 4, tieuDe: "Oán Khí Trên Đài Khảo Hạch" },
       { id: 'chuong-5', soChuong: 5, tieuDe: "Dưới Giếng Là Quê Nhà" },
+      { id: 'chuong-6', soChuong: 6, tieuDe: "Dấu Chân Không Mang Nước" },
+      { id: 'chuong-7', soChuong: 7, tieuDe: "Một Tên Hai Bóng" },
+      { id: 'chuong-8', soChuong: 8, tieuDe: "Đường Dây Qua Mái Làng" },
+      { id: 'chuong-9', soChuong: 9, tieuDe: "Người Ở Lại Giữ Đèn" },
+      { id: 'chuong-10', soChuong: 10, tieuDe: "Lời Khai Trên Mặt Đá" },
+      { id: 'chuong-11', soChuong: 11, tieuDe: "Sáu Cân Thuốc Thiếu" },
+      { id: 'chuong-12', soChuong: 12, tieuDe: "Chữ Viết Dưới Lớp Tro" },
+      { id: 'chuong-13', soChuong: 13, tieuDe: "Cửa Thoát Phía Đông" },
+      { id: 'chuong-14', soChuong: 14, tieuDe: "Người Gõ Từ Bên Kia" },
+      { id: 'chuong-15', soChuong: 15, tieuDe: "Sổ Tên Người Sống" },
     ],
   },
 };

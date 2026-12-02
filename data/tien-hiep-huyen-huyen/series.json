@@ -1,0 +1,141 @@
+{
+  "id": "tien-hiep-huyen-huyen",
+  "tieuDe": "Tàn Chung Vấn Đạo",
+  "target": 30,
+  "bootstrap": true,
+  "nhanVat": [
+    {
+      "id": "lam-hoai",
+      "ten": "Lâm Hoài",
+      "vaiTro": "Nhân vật chính — tạp dịch Thanh Huyền Tông, mang mảnh chuông đồng của cha"
+    },
+    {
+      "id": "lam-an",
+      "ten": "Lâm An",
+      "vaiTro": "Em trai Lâm Hoài, mất tích trong trận lũ Bến Lau"
+    },
+    {
+      "id": "do-thanh-van",
+      "ten": "Đỗ Thanh Vân",
+      "vaiTro": "Sư tỷ ngoại môn phụ trách cấp thuốc cho tạp dịch"
+    },
+    {
+      "id": "trinh-kieu",
+      "ten": "Trịnh Kiêu",
+      "vaiTro": "Đệ tử ngoại môn, đối thủ của Lâm Hoài"
+    },
+    {
+      "id": "pham-vo-tran",
+      "ten": "Phạm Vô Trần",
+      "vaiTro": "Trưởng lão trông coi chuông và giếng cổ"
+    },
+    {
+      "id": "tu-nghiem",
+      "ten": "Từ Nghiêm",
+      "vaiTro": "Người giám sát khảo hạch, giữ chứng cứ và tổ chức cứu người"
+    },
+    {
+      "id": "ngo-than",
+      "ten": "Ngô Thận",
+      "vaiTro": "Người coi văn thư ngoại môn, phục hồi sổ kho cháy và đối chiếu tên người"
+    },
+    {
+      "id": "tong-giu-can",
+      "ten": "Bà Tống",
+      "vaiTro": "Người giữ cân trong kho thuốc, nhân chứng về quả cân sai và các trang sổ bị xé"
+    },
+    {
+      "id": "ha-lao",
+      "ten": "Hà lão",
+      "vaiTro": "Người coi trạm đông, hạ nước và kê xuống đường tiếp tế"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Mười năm trước Tập 1",
+      "suKien": "Làng Bến Lau bị một trận lũ trái mùa xóa sổ; cha Lâm Hoài đặt mảnh chuông đồng vào ngực con trước khi mất tích cùng em trai Lâm An"
+    },
+    {
+      "moc": "Hai năm trước Tập 1",
+      "suKien": "Lâm Hoài vào Thanh Huyền Tông làm tạp dịch, bí mật tìm dấu ấn tông môn từng thấy trên thuyền trong đêm lũ"
+    },
+    {
+      "moc": "Ngày thứ nhất đến ngày thứ ba Tập 1",
+      "suKien": "Bị vu lấy thuốc, Lâm Hoài phải vét giếng cổ; mảnh chuông thức tỉnh, đưa hắn từ Cảm Khí bước vào Dẫn Khí"
+    },
+    {
+      "moc": "Ngày thứ tư đến đêm thứ năm Tập 1",
+      "suKien": "Lâm Hoài dự khảo hạch nhờ Phạm Vô Trần bảo chứng; linh triều đến sớm, phong ấn dưới giếng nứt vỡ"
+    },
+    {
+      "moc": "Ngày thứ sáu Tập 1",
+      "suKien": "Kho cháy; Tống được cứu, sổ được phục hồi; mở khe xả cửa đông; người buồng ba tự xưng Lâm An, xác nhận mạch sống, chưa thấy mặt."
+    }
+  ],
+  "quanHe": [
+    "Lâm Hoài — Lâm An: anh em ruột, Lâm An mất tích trong trận lũ Bến Lau",
+    "Lâm Hoài — Đỗ Thanh Vân: đồng minh điều tra, nàng giúp hắn che giấu bí mật mảnh chuông",
+    "Lâm Hoài — Trịnh Kiêu: đối thủ trong tông môn, Trịnh Kiêu nghi hắn tu tà pháp",
+    "Lâm Hoài — Phạm Vô Trần: trưởng lão bảo chứng cho hắn dự khảo hạch, âm thầm thử thách hắn"
+  ],
+  "arcs": [
+    {
+      "id": "arc-01",
+      "ten": "Cửa đồng dưới Bến Lau",
+      "tuChuong": 1,
+      "denChuong": 10,
+      "suKien": "Lộ làng chìm, phân biệt dư ảnh Lâm An với người sống; cứu người trên đài, giữ chứng cứ và thoát cửa trận.",
+      "tienTrien": "Hoài không tha thứ Vô Trần; Thanh Vân truy nguồn thuốc cho mẹ; Kiêu phải chọn cứu người hay giữ lợi thế."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Sổ tên người sống",
+      "tuChuong": 11,
+      "denChuong": 20,
+      "suKien": "Điều tra kho, tìm đường thoát phía đông; gặp Lâm An trưởng thành còn sống trong buồng giữ cửa; công khai chứng cứ hội đồng.",
+      "tienTrien": "11-15 thu sổ và bản đồ, xác nhận nhịp thở Lâm An; 16-20 giải cứu An, xác định cha chết khi tháo chuông cứu con; cách tháo trận không dùng vật tế mới."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Chuông trả tên người",
+      "tuChuong": 21,
+      "denChuong": 30,
+      "suKien": "21 bảo vệ nhân chứng; 22 công bố lệnh đóng cửa; 23 đối mặt người giữ quyền; 24 sơ tán; 25 chặn linh triều; 26 Vô Trần giao ấn chịu xét xử; 27 anh em tách mạng tên khỏi chuông; 28 Hoài bỏ năng lực luyện oán để mở thoát; 29 an táng và xử trách nhiệm; 30 kết thúc.",
+      "tienTrien": "Ch30 Bến Lau được ghi tên người chết, cứu người còn sống; An tự chọn cuộc đời, mẹ Thanh Vân có liệu trình giảm oán không chữa thần kỳ; Kiêu khai tội chịu phạt; Hoài mất giọng cha vĩnh viễn, giữ ký ức còn lại, tu bằng linh mạch hồi phục chậm. Không mở truyện tiếp."
+    }
+  ],
+  "outline": {
+    "6": "Dấu chân không mang nước",
+    "7": "Một tên hai bóng",
+    "8": "Đường dây qua mái làng",
+    "9": "Người ở lại giữ đèn",
+    "10": "Lời khai trên mặt đá",
+    "11": "Sáu cân thuốc thiếu",
+    "12": "Chữ viết dưới lớp tro",
+    "13": "Cửa thoát phía đông",
+    "14": "Người gõ từ bên kia",
+    "15": "Sổ tên người sống",
+    "16": "Lâm An đã lớn",
+    "17": "Mười năm sau cửa",
+    "18": "Cha ở lại dòng nước",
+    "19": "Bằng chứng trước đại điện",
+    "20": "Một đường thoát cho người sống",
+    "21": "Người giữ sổ ra làm chứng",
+    "22": "Lệnh đóng cửa",
+    "23": "Ấn của hội đồng",
+    "24": "Đêm sơ tán",
+    "25": "Linh triều trở lại",
+    "26": "Trả ấn chấp pháp",
+    "27": "Tháo tên khỏi chuông",
+    "28": "Mở cửa bằng tay người",
+    "29": "Những ngôi mộ có tên",
+    "30": "Bến Lau đón sáng"
+  },
+  "checkpoint": {
+    "publishedThrough": 15,
+    "nextChapter": 16,
+    "currentTime": "Đêm ngày thứ sáu",
+    "endingChapter": 30,
+    "resolution": "fixed outline16-30 unchanged; rescue16-20; accountability+closure21-30"
+  }
+}
