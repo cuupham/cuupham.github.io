@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nhac-nen-khi-doc-truyen",
+    "title": "Nhạc nền khi đọc truyện: chọn sao cho không xao nhãng",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn nhạc không lời, mở nhỏ và thử trên chính đoạn truyện bạn đang đọc. Tắt nhạc khi bạn bắt đầu mất dấu câu thoại hoặc mạch truyện.",
+    "slug": "bai-viet-nhac-nen-khi-doc-truyen",
+    "href": "/bai-viet/bai-viet.html?bai=nhac-nen-khi-doc-truyen",
+    "body": [
+      "<p>Khi đọc truyện, hãy thử nhạc không lời, ít đổi nhịp hay âm lượng và mở vừa đủ nghe. Nếu phải đọc lại một câu thoại hoặc quên ai đang nói, hãy tắt nhạc và đọc tiếp trong yên lặng.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, góc nhìn từ trên xuống một cuốn truyện mở, tai nghe và điện thoại hiển thị thanh âm lượng gần mức thấp nhất, ánh đèn bàn ấm, không chữ\"><figcaption>Nhạc mở nhỏ bên cuốn truyện đang đọc.</figcaption></figure>",
+      "<h2>Chọn nhạc ít gây chú ý</h2>",
+      "<p>Hãy nghe thử một đoạn trước khi mở truyện. Nếu bạn đã chờ đến đoạn điệp khúc hoặc muốn chuyển bài ngay, hãy chọn bản khác. Bạn có thể bắt đầu với một bản piano nhẹ hoặc nhạc nền không lời quen tai.</p>",
+      "<ul><li>Bỏ qua bản có lời hát hoặc giọng nói chen vào.</li><li>Chọn bản có nhịp và âm lượng đều, ít đoạn chuyển đột ngột.</li><li>Hạ âm lượng đến mức vừa đủ nghe khi đang đọc.</li></ul>",
+      "<h2>Vì sao nên bỏ lời hát?</h2>",
+      "<p>Lời hát có thể tranh phần chú ý bạn cần để xử lý câu chữ trên trang. Đây là cách hiệu ứng lời nói không liên quan mà Salamé và Baddeley nghiên cứu giúp giải thích vì sao bạn dễ mất dấu câu thoại.</p>",
+      "<p>Kämpfe và cộng sự tổng hợp 97 nghiên cứu về nhạc nền. Họ ghi nhận lợi ích nhỏ với việc đơn giản, lặp lại và tác động bất lợi nhỏ với việc phức tạp. Theo giả thuyết về mức tỉnh táo và tâm trạng, nhạc có thể giúp bạn thấy dễ chịu hoặc tỉnh táo hơn. Cảm giác đó có thể đi cùng việc phải đọc lại nhiều hơn.</p>",
+      "<h2>Thử trên hai đoạn truyện</h2>",
+      "<ol><li>Chọn hai đoạn chưa đọc, có độ dài và độ khó gần nhau.</li><li>Đọc một đoạn với nhạc mở nhỏ, đoạn còn lại trong yên lặng.</li><li>Sau mỗi đoạn, thử nhớ ai vừa nói hoặc chi tiết nào làm tình huống thay đổi.</li></ol>",
+      "<p>Để ý cả số lần bạn phải quay lại câu trước. Nếu hai đoạn chênh nhau về độ khó, hãy thử vào buổi khác và đổi thứ tự bật nhạc. Một lần thử có thể giúp bạn chọn cách đọc cho buổi đó.</p>",
+      "<h2>Tắt nhạc ở đoạn khó</h2>",
+      "<p>Khi truyện đổi góc nhìn hoặc hé lộ một chi tiết nối với chương trước, hãy thử tạm dừng nhạc. Bạn có thể bật lại khi đã theo kịp mạch truyện và muốn có chút âm thanh trong phòng.</p>",
+      "<h2>Đọc thêm</h2>",
+      "<p>Xem bài <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a> để hiểu thêm về nhạc nền và sự chú ý. Nếu mới đọc trên Tobirift, hãy mở <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện</a> để tìm lại chương đang đọc.</p>"
+    ]
+  },
+  {
     "id": "tin-cong-nghe-giua-thang-12",
     "title": "Tin công nghệ giữa tháng 12",
     "date": "2026-12-02",
@@ -789,9 +815,9 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 790 chương. Cả 9 truyện đều đang ra: 6 truyện có 1 tập, 1 truyện có 8 tập, 2 truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 790 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, một truyện có 8 tập, hai truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">Cả 9 truyện đều đang ra — 6 truyện 1 tập, 1 truyện 8 tập, 2 truyện 9 tập.</aside>",
+      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, một truyện 8 tập, hai truyện 9 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
       "<p>Chín truyện, tám thể loại — mỗi truyện một câu chuyện riêng.</p>",
       "<ul><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
