@@ -1,0 +1,108 @@
+.noi-chu-game { width: min(100%, 40rem); }
+.noi-chu-game .game-hint { display: block; }
+
+.noi-chu-board {
+  min-height: 19rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.noi-chu-board .game-overlay { position: relative; }
+
+.noi-chu-round { padding: clamp(1rem, 4vw, 1.5rem); }
+
+.noi-chu-prompt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.noi-chu-prompt p { margin: 0; }
+.noi-chu-prompt p > span { color: var(--muted); }
+.noi-chu-prompt strong {
+  display: block;
+  color: var(--ink);
+  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  line-height: 1.2;
+}
+.noi-chu-prompt b { color: var(--accent); }
+.noi-chu-prompt output { font-variant-numeric: tabular-nums; }
+
+.noi-chu-form label { display: block; margin-bottom: .25rem; font-weight: 650; }
+.noi-chu-entry { display: flex; gap: var(--space-1); }
+.noi-chu-entry input {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-1);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+.noi-chu-entry input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.noi-chu-hint:disabled { opacity: .55; cursor: default; }
+
+.noi-chu-feedback {
+  min-height: 1.5em;
+  margin: var(--space-1) 0 0;
+  color: var(--muted);
+}
+
+.noi-chu-history { margin-top: var(--space-2); }
+.noi-chu-history h2 { margin: 0 0 var(--space-1); font-size: 1.125rem; }
+.noi-chu-history p { margin: 0; color: var(--muted); }
+.noi-chu-history ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) calc(var(--space-2) + 1.5rem);
+  margin: 0;
+  padding-inline-start: 1.5rem;
+}
+
+.game-thumb:has(.noi-chu-cover) {
+  background: radial-gradient(ellipse at 50% 45%, #3c4785, #19254c 76%);
+}
+
+.noi-chu-cover {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  width: 68%;
+}
+
+.noi-chu-cover i {
+  z-index: 1;
+  display: grid;
+  flex: 1;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 18%;
+  background: #e1e6ff;
+  box-shadow: 0 .25rem #909bd2, 0 .45rem .65rem #13193586;
+  color: #263362;
+  font-size: clamp(1.125rem, 4vw, 2.25rem);
+  font-style: normal;
+  font-weight: 800;
+  rotate: -12deg;
+}
+
+.noi-chu-cover i:first-child::before { content: "N"; }
+.noi-chu-cover i:nth-child(2)::before { content: "Ố"; }
+.noi-chu-cover i:last-child::before { content: "I"; }
+.noi-chu-cover i:nth-child(2) {
+  background: #ffdf9b;
+  box-shadow: 0 .25rem #c59553, 0 .45rem .65rem #13193586;
+  color: #5e3615;
+  rotate: 9deg;
+}
+.noi-chu-cover i:last-child { rotate: -7deg; }
+
+@media (min-width: 38rem) {
+  .noi-chu-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
