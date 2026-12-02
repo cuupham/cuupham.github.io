@@ -77,6 +77,10 @@
     {
       "moc": "Ch21–25 | Sun→following Fri/Sat",
       "suKien": "Hâninitiates bounded email; Mi specificapology; Hân ends closefriendship. Article1 revisedMon/approvedTue/paidThu; article2 deliveredThu/revised+approvedfollowingWed/paidFri. SeparateThảo2shortedits600k paidThu; reserve200k. Frameimproved/basewalldamp; roomviewSatpending. Mi+Tuấn ownhouseholdcommunication, noHânintermediary."
+    },
+    {
+      "moc": "Ch26–30 | severalweeks; ending",
+      "suKien": "Room1rejected/room2revisitedaftermưa; noticeperiodhonored; depositoverlapcoveredexistingbalance, olddepositreturnednetutilities/notincome; paidlocaltransport/notHùng; reserve200kuntouched. Motherlunch+supportexplicit; Hùngmutualinterest/slowvoluntarymeet/noengagement. Tuấnlatepaperouterphoto+pickupdelivery/fee+receiptclosed/noMiintermediary. Liên+childmealreciprocal. Vânnextmonth2articles700kconfirmed/unpaid; nosecondclientpromise; ch30Hânindependentroutine/finalending."
     }
   ],
   "quanHe": [
@@ -87,7 +91,9 @@
     "Hân — Vân: khách hàng tự tìm; hai bài tháng đầu đã chốt, chưa thanh toán ch20",
     "Hân — Liên: hàng xóm hỗ trợ thường ngày",
     "Hân — Mi sau ch14: đã gặp theo chủ động Hân, chưa nối liên lạc",
-    "Hân — Mi sau ch22: kết thúc tình bạn thân; chỉ chào lịch sự nếu tình cờ gặp; không trao đổi riêng/chuyển lời"
+    "Hân — Mi sau ch22: kết thúc tình bạn thân; chỉ chào lịch sự nếu tình cờ gặp; không trao đổi riêng/chuyển lời",
+    "Hân — Tuấn sau ch29: đồ và giấy đã bàn giao; chỉ liên hệ nếu còn tài sản xác định; không chuyển lời Mi",
+    "Hân — Hùng sau ch28–30: thiện cảm hai chiều, hẹn gặp chậm theo lịch tự nguyện; không hứa yêu/cưới"
   ],
   "target": 30,
   "arcs": [
@@ -255,28 +261,34 @@
     {
       "soChuong": 26,
       "tieuDe": "Chuyến chuyển phòng",
-      "keHoach": "Hân chọn phòng bớt ẩm trong ngân sách sau nhiều tuần; không nhờ đàn ông trả tiền."
+      "keHoach": "Hân chọn phòng bớt ẩm trong ngân sách sau nhiều tuần; không nhờ đàn ông trả tiền.",
+      "canon": true
     },
     {
       "soChuong": 27,
       "tieuDe": "Bữa cơm không chờ",
-      "keHoach": "Bữa cơm cùng mẹ hoặc bạn trọ, buồn vẫn có nhưng không phải chờ Tuấn."
+      "keHoach": "Bữa cơm cùng mẹ hoặc bạn trọ, buồn vẫn có nhưng không phải chờ Tuấn.",
+      "canon": true
     },
     {
       "soChuong": 28,
       "tieuDe": "Một cuộc gặp tự nguyện",
-      "keHoach": "Hân gặp Hùng ngoài công việc do tự nguyện; không hứa hôn nhân mới để giải quyết đau."
+      "keHoach": "Hân gặp Hùng ngoài công việc do tự nguyện; không hứa hôn nhân mới để giải quyết đau.",
+      "canon": true
     },
     {
       "soChuong": 29,
       "tieuDe": "Người được giữ lại",
-      "keHoach": "Chốt giới hạn lâu dài với Tuấn/Mi; giữ quan hệ hỗ trợ lành mạnh, công việc có bước kế tiếp."
+      "keHoach": "Chốt giới hạn lâu dài với Tuấn/Mi; giữ quan hệ hỗ trợ lành mạnh, công việc có bước kế tiếp.",
+      "canon": true
     },
     {
       "soChuong": 30,
       "tieuDe": "Cửa sổ mở buổi sáng",
-      "keHoach": "Kết thực sự: Hân có nhịp sống, việc tháng tới và khoản đệm nhỏ; không tái hợp Tuấn; Mi chịu trách nhiệm riêng; Hùng có thể tìm hiểu chậm, không cưới; mở cửa sổ/cốc khách cho người cô tự chọn."
+      "keHoach": "Kết thực sự: Hân có nhịp sống, việc tháng tới và khoản đệm nhỏ; không tái hợp Tuấn; Mi chịu trách nhiệm riêng; Hùng có thể tìm hiểu chậm, không cưới; mở cửa sổ/cốc khách cho người cô tự chọn.",
+      "canon": true
     }
   ],
-  "resolution": "Kết thực sự: Hân có nhịp sống, việc tháng tới và khoản đệm nhỏ; không tái hợp Tuấn; Mi chịu trách nhiệm riêng; Hùng có thể tìm hiểu chậm, không cưới; mở cửa sổ/cốc khách cho người cô tự chọn."
+  "resolution": "Completedch30; Hânindependentroom/routine; reserve200k; Vânnextmonth2articles700kconfirmed/unpaid; Mi/Tuấnownresponsibility+noprivatecontact; Hùngmutualinterest/slowmeet/noengagement; noextension/noch31.",
+  "status": "hoan-thanh"
 }
