@@ -117,7 +117,7 @@ export const STORIES = [
     tomTat:
       'Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang trong đêm mưa, ban đầu tưởng là tai nạn trượt ngã. ' +
       'Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống để bóc trần bí mật trong tòa nhà.',
-    capNhat: '2026-11-30',
+    capNhat: '2026-12-02',
     cacTap: ['tap-1'],
   },
   {

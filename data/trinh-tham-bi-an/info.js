@@ -31,6 +31,11 @@ export const STORY_INFO = {
       { id: "chuong-3", soChuong: 3, tieuDe: "Những công trình trên giấy" },
       { id: "chuong-4", soChuong: 4, tieuDe: "Khe đồng còn máu" },
       { id: "chuong-5", soChuong: 5, tieuDe: "Khoản chi cuối cùng" },
+      { id: "chuong-6", soChuong: 6, tieuDe: "Tên người trên phiếu nhận" },
+      { id: "chuong-7", soChuong: 7, tieuDe: "Mười bốn triệu bốn" },
+      { id: "chuong-8", soChuong: 8, tieuDe: "Ô trống sau con dấu" },
+      { id: "chuong-9", soChuong: 9, tieuDe: "Chuyến xe không chở vật tư" },
+      { id: "chuong-10", soChuong: 10, tieuDe: "Bản quyết toán thứ hai" },
     ],
   },
 };
