@@ -36,6 +36,11 @@
       "id": "khang",
       "ten": "Khang",
       "vaiTro": "Quản việc lãnh địa, giữ chìa kho xây trên cửa tràn; nguồn lệnh xây chưa xác định"
+    },
+    {
+      "id": "nghi",
+      "ten": "Nghi",
+      "vaiTro": "Người đối chiếu bản lưu hội pháp sư, thẩm tra hồ sơ và giám sát đọc tuyến"
     }
   ],
   "timeline": [
@@ -62,6 +67,10 @@
     {
       "moc": "Các ngày kiểm tra lãnh địa, chương 11–15",
       "suKien": "Đối chiếu vật liệu lạ; An kể ký ức kiếp trước với Mai và Lộc; xác nhận cửa tràn dưới nền kho bị thu hẹp; chưa hạ hồ hay tháo công trình"
+    },
+    {
+      "moc": "Trong đợt hạ hồ, chương 16–20",
+      "suKien": "Dời các hộ thấp, hạ nước từng lượt và cấp nước tối thiểu bằng tuyến phụ; phát hiện bản lưu điều kiện xả bị sửa; Quế khai chữ ký sai phạm, bị tạm dừng quyền vận hành và chuyển hồ sơ xét; đối chiếu thẻ với lô mẫu khe sâu, không có cách mở khe theo ý muốn. Hồ tới vạch khảo sát, chưa tháo khối xây lấn tràn."
     }
   ],
   "quanHe": [
@@ -70,7 +79,9 @@
     "An — Quế: người giữ giếng và cậu bé muốn sửa đường nước",
     "Mai — Lộc: thợ gốm và học việc trạm dẫn nước trong cùng làng Bến Tro",
     "An — Lộc: Lộc biết chuyện ký ức đời trước ở chương 14; quyền dừng việc và bất đồng vẫn giữ",
-    "An — Mai: An kể đời trước ở chương 13; Mai yêu cầu trao đổi trước mọi thử nghiệm"
+    "An — Mai: An kể đời trước ở chương 13; Mai yêu cầu trao đổi trước mọi thử nghiệm",
+    "Quế — người làng: giao hòm phí để kiểm kê, tạm ngừng quyền vận hành; lời khai không thay bồi hoàn hay sự tha thứ",
+    "Nghi — trạm: xác nhận bản lưu bị sửa, giữ bản gốc hai dấu và giám sát đối chiếu"
   ],
   "target": 30,
   "arcs": [
