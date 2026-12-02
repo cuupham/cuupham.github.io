@@ -1,0 +1,108 @@
+.co-caro-cover {
+  display: grid;
+  grid-template: repeat(5, 1fr) / repeat(7, 1fr);
+  width: 57%;
+  aspect-ratio: 7 / 5;
+  border: 1px solid var(--arcade-grid);
+  background:
+    linear-gradient(to right, var(--arcade-grid) 1px, transparent 1px) 0 0 / calc(100% / 7) 100%,
+    linear-gradient(to bottom, var(--arcade-grid) 1px, transparent 1px) 0 0 / 100% 20%;
+  box-shadow: .4rem .4rem 0 #0a192f;
+}
+
+.co-caro-cover i {
+  display: grid;
+  grid-row: 3;
+  place-items: center;
+  color: var(--arcade-head);
+  background: #21454f;
+  font: 750 clamp(.65rem, 1.5vw, 1rem)/1 system-ui, sans-serif;
+}
+
+.co-caro-cover i:first-child,
+.co-caro-cover i:last-child {
+  grid-area: 2 / 4;
+  background: transparent;
+  color: var(--arcade-food);
+}
+
+.co-caro-cover i:last-child { grid-area: 4 / 6; }
+.co-caro-cover i:nth-child(2) { grid-column-start: 2; }
+.co-caro-cover i:nth-child(3) { grid-column-start: 3; }
+.co-caro-cover i:nth-child(4) { grid-column-start: 4; }
+.co-caro-cover i:nth-child(5) { grid-column-start: 5; }
+.co-caro-cover i:nth-child(6) { grid-column-start: 6; }
+
+.co-caro .hud { margin-bottom: var(--space-1); }
+.co-caro .hud .stat-chip > span { letter-spacing: normal; }
+
+@media (min-width: 32rem) {
+  .co-caro .hud { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.75fr); }
+}
+
+.co-caro > .co-caro-turn { margin: 0 0 var(--space-1); font-weight: 650; }
+.co-caro .game-hint { display: block; }
+
+.co-caro-board {
+  display: grid;
+  grid-template-rows: repeat(15, minmax(0, 1fr));
+  aspect-ratio: 1;
+  border: 1px solid var(--arcade-grid);
+  background: var(--arcade);
+}
+
+.co-caro-row {
+  display: grid;
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+}
+
+.co-caro-row + .co-caro-row { border-top: 1px solid var(--arcade-grid); }
+.co-caro-row [role="gridcell"] + [role="gridcell"] { border-left: 1px solid var(--arcade-grid); }
+
+.co-caro-cell {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--arcade-head);
+  font: 750 clamp(.75rem, 3.5vw, 1.375rem)/1 system-ui, sans-serif;
+  touch-action: manipulation;
+}
+
+.co-caro-cell[data-stone="O"] { color: var(--arcade-food); }
+.co-caro-cell.is-latest { background: var(--arcade-grid); }
+.co-caro-cell.is-winning { background: var(--arcade-head); color: var(--arcade); }
+.co-caro-cell.is-winning[data-stone="O"] { background: var(--arcade-food); }
+
+@media (hover: hover) {
+  .co-caro-cell:not([aria-disabled]):hover { background: var(--arcade-grid); }
+}
+
+.co-caro-cell:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: -2px;
+}
+
+.co-caro-difficulty { display: flex; gap: .25rem; }
+
+.co-caro-actions button {
+  min-height: var(--touch);
+  padding: .25rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.co-caro-actions button:is([aria-pressed="true"], :enabled:hover) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.co-caro-actions button:disabled { opacity: .5; cursor: default; }
