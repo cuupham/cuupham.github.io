@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "gap-quan-ao-gon-tu",
+    "title": "Gấp quần áo gọn tủ: xếp sao cho lấy nhanh",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Gấp áo thun và quần jeans theo kiểu KonMari, dựng từng món trong ngăn kéo để dễ lấy và vuốt phẳng vải để hạn chế nếp nhăn.",
+    "slug": "bai-viet-gap-quan-ao-gon-tu",
+    "href": "/bai-viet/bai-viet.html?bai=gap-quan-ao-gon-tu",
+    "body": [
+      "<p>Gấp áo thun và quần jeans thành hình chữ nhật rồi dựng từng món trong ngăn kéo để nhìn thấy cả hàng khi mở tủ. Chỉnh số nếp gấp theo chiều cao của ngăn và vuốt phẳng vải trước khi gấp để hạn chế nếp nhăn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, góc nhìn từ trên xuống một ngăn kéo mở với áo thun và quần jeans đã gấp, dựng thành hai hàng có vách chia thấp, một bàn tay nhấc một chiếc áo ra, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Áo thun và quần jeans dựng thành hàng trong ngăn kéo.</figcaption></figure>",
+      "<h2>Gấp áo thun kiểu KonMari</h2>",
+      "<p>Trải áo thun trên mặt bàn và vuốt cho thân áo nằm phẳng. Gấp áo theo kiểu KonMari để gói áo có đáy đủ rộng và tự đứng được. Thử với một chiếc trước để biết áo sau khi gấp có vừa ngăn kéo hay không.</p>",
+      "<ol><li>Gập hai bên thân áo vào giữa. Gài tay áo chìa ra vào trong để được một hình chữ nhật dài.</li><li>Gập gấu áo lên gần cổ, chừa một khoảng nhỏ để vải có chỗ dồn khi gấp tiếp.</li><li>Gập đôi hoặc gấp thành ba phần. Đặt gói áo đứng trên cạnh có nếp gấp và thử buông tay.</li></ol>",
+      "<h2>Gấp quần theo đường may</h2>",
+      "<p>Với quần jeans, đặt hai ống chồng lên nhau cho đường may và gấu quần trùng nhau. Gập gấu lên gần cạp, chừa một khoảng nhỏ rồi gập đôi hoặc gấp thành ba. Với quần dày, thử ít nếp gấp hơn và kiểm tra xem cạnh trên có cấn khi đóng ngăn.</p>",
+      "<h2>Xếp đứng để lấy nhanh</h2>",
+      "<p>Xếp áo và quần thành hai hàng riêng, mỗi món đều lộ một cạnh để nhìn thấy màu vải. Đặt đồ hay mặc gần phía tay nắm để lấy ngay khi hé ngăn. Căn khoảng cách bằng cách thử nhấc một món ở giữa hàng bằng một tay.</p>",
+      "<p>Nếu cả hàng nghiêng khi bạn rút áo, đặt một vách chia thấp ở cuối hàng để đỡ các món còn lại. Nếu món bên cạnh bị kéo lên theo, nới hàng ra một chút để ngón tay luồn vào dễ hơn.</p>",
+      "<h2>Vuốt vải để giảm nhăn</h2>",
+      "<p>Vuốt phẳng phần vải bị dúm ở tay áo và đáy quần trước khi gấp tiếp. Khi lấy ra, nếu thấy một đường hằn ở chỗ vải bị kẹp, mở gói và chỉnh lại mép gấp. Với áo nỉ dày, thử gập ít lần và đặt nằm trên kệ nếu gói chiếm quá nhiều chỗ trong ngăn.</p>",
+      "<h2>Thử với một ngăn áo</h2>",
+      "<p>Bắt đầu với ngăn áo thun bạn mở mỗi sáng. Sau vài lần lấy đồ, dời vách chia đến chỗ vừa tay rồi áp dụng cách đó cho ngăn quần. Bạn có thể tìm thêm mẹo sắp xếp trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "tat-thong-bao-dien-thoai",
     "title": "Tắt thông báo điện thoại: giữ tập trung mà không lỡ việc",
     "date": "2026-12-02",
