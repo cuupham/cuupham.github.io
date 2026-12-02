@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-khan-quang-co-mua-lanh",
+    "title": "Chọn khăn quàng cổ mùa lạnh: ấm mà không cộm",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "So sánh khăn len, cashmere và acrylic, chọn kích thước theo kiểu quàng và xếp hai đầu khăn cho gọn khi đóng áo khoác.",
+    "slug": "bai-viet-chon-khan-quang-co-mua-lanh",
+    "href": "/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh",
+    "body": [
+      "<p>Chọn khăn mềm khi áp vào cổ, đủ dài để quấn một vòng và đủ mỏng để đóng áo khoác dễ dàng. Len sợi mảnh và cashmere đều đáng thử nếu bạn muốn giữ ấm mà vẫn xoay đầu thoải mái.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, cận cảnh từ cằm đến ngực của một người quàng khăn len mỏng màu xám một vòng, hai đầu khăn nằm phẳng bên trong áo khoác xanh đậm, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Khăn len quấn một vòng, hai đầu nằm phẳng trong áo khoác.</figcaption></figure>",
+      "<h2>Chất liệu khăn và độ mềm</h2>",
+      "<p>Áp một góc khăn vào bên cổ để thử độ mềm, rồi xoay đầu xem mép khăn có cọ vào da không. Đọc cả nhãn thành phần và nhãn hướng dẫn giặt, nhất là khi bạn định dùng khăn hằng ngày.</p>",
+      "<ul><li>Len cừu giữ ấm. Sợi thô dễ gây ngứa, nên thử loại sợi mảnh nếu khăn chạm trực tiếp vào da.</li><li>Cashmere mềm và giữ ấm tốt. Hãy xem nhãn trước khi giặt và phơi khăn nằm ngang để giữ dáng.</li><li>Acrylic cũng có thể ấm và nhanh khô. Kiểm tra nhãn để biết chiếc khăn có giặt máy được không.</li></ul>",
+      "<h2>Kích thước theo kiểu quàng</h2>",
+      "<p>Chiều dài nên tính theo phần khăn còn lại sau khi quàng. Nếu thích kiểu gập đôi luồn vòng, thử khăn dài khoảng 150–200 cm rồi xem hai đầu có xuống tới ngực không. Nếu phải kéo sát cổ mới luồn được cả hai đầu, hãy thử chiếc dài hơn.</p>",
+      "<p>Chiều rộng cần đi cùng độ dày của vải. Với khăn bản rộng nhưng mỏng, thử gấp dọc cho vừa khoảng hở ở cổ áo. Nếu khăn vừa rộng vừa dày, thử vắt ngoài ve áo để vải có chỗ rủ xuống.</p>",
+      "<h2>Ba cách quàng dễ chỉnh</h2>",
+      "<ul><li>Vắt hai đầu: đặt phần giữa khăn sau gáy, để hai đầu rủ trước ngực khi mặc áo khoác mở.</li><li>Quấn một vòng: để một đầu dài hơn, đưa đầu đó vòng qua cổ rồi thả xuống trước ngực.</li><li>Gập đôi luồn vòng: chập hai đầu khăn, đặt qua gáy rồi luồn cả hai đầu qua vòng gập.</li></ul>",
+      "<h2>Khăn gọn dưới cổ áo</h2>",
+      "<p>Với cổ áo kéo khóa cao, thử quấn một vòng lỏng và đặt mỗi đầu khăn phẳng về một bên ngực. Kéo khóa đến mức bạn thường mặc rồi ngồi xuống và quay đầu. Nếu vải dồn dưới cằm, nới vòng hoặc đổi sang khăn mỏng hơn.</p>",
+      "<h2>Thử cùng áo hay mặc</h2>",
+      "<p>Hãy thử khăn với chiếc áo khoác bạn mặc nhiều nhất và kiểm tra xem cổ áo có đóng êm không. Nếu đang chuẩn bị đồ cho mùa lạnh, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=ao-len-mua-lanh\">cách chăm áo len</a> và <a href=\"/bai-viet/bai-viet.html?bai=giat-ao-khoac-phao\">cách giặt áo khoác phao</a>.</p>"
+    ]
+  },
+  {
     "id": "gap-quan-ao-gon-tu",
     "title": "Gấp quần áo gọn tủ: xếp sao cho lấy nhanh",
     "date": "2026-12-02",
