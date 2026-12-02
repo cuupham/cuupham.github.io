@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sap-xep-ban-lam-viec",
+    "title": "Sắp xếp bàn làm việc gọn gàng trong 15 phút",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Dọn mặt bàn trong 15 phút bằng cách phân loại đồ, giữ vật dụng hằng ngày trong tầm tay và gom dây sát mép bàn. Lặp lại các bước mỗi tuần.",
+    "slug": "bai-viet-sap-xep-ban-lam-viec",
+    "href": "/bai-viet/bai-viet.html?bai=sap-xep-ban-lam-viec",
+    "body": [
+      "<p>Đặt hẹn 15 phút để dọn mặt bàn và chừa một khoảng trống ngay trước chỗ ngồi. Nhấc đồ rời ra để phân loại, chỉ đặt lại món dùng hằng ngày rồi gom dây về mép sau. Cuối tuần, lặp lại lượt dọn này để trả đồ về đúng chỗ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, bàn làm việc nhìn chéo từ bên hông, sổ và bút cạnh bàn phím, khoảng trống phía trước và dây màn hình được gom sát mép sau, không chữ và không logo\"><figcaption>Đồ dùng hằng ngày trong tầm tay, dây đi sát mép sau.</figcaption></figure>",
+      "<h2>Dọn và phân loại đồ</h2>",
+      "<p>Dành ba phút đầu để chuyển đồ rời sang một ghế trống hoặc một mặt phẳng bên cạnh. Nhấc bàn phím lên lau chỗ bên dưới, rồi lau quanh chân màn hình. Trong năm phút tiếp theo, chia đồ thành ba nhóm và đặt lại những món dùng hằng ngày.</p>",
+      "<ul><li>Giữ trên bàn những món bạn dùng mỗi ngày.</li><li>Cất đồ dự phòng vào ngăn kéo và gom đồ thuộc phòng khác vào một khay để mang đi sau.</li><li>Bỏ giấy nháp đã kiểm tra và những món đã hết công dụng. Để riêng giấy có thông tin cá nhân cần hủy.</li></ul>",
+      "<h2>Đồ hằng ngày trong tầm tay</h2>",
+      "<p>Khi đặt đồ trở lại, hãy ngồi vào ghế và thử với tay lấy món bạn dùng nhiều nhất. Đặt sổ và bút ở phía tay thuận nếu bạn thường ghi chép. Chừa khoảng trống trước mặt đủ để mở sổ hoặc đặt tài liệu đang xem.</p>",
+      "<p>Giấy cần xử lý có thể nằm chung trong một bìa mỏng ở góc bàn hoặc ngăn trên cùng. Nếu một món ít dùng cứ quay lại mặt bàn, hãy tìm cho nó một chỗ cất gần nơi bạn thật sự dùng đến.</p>",
+      "<h2>Gom dây về mép sau</h2>",
+      "<p>Dành bốn phút cho những sợi dây đang vướng tay hoặc chạm chân. Cất dây dự phòng, rồi đưa dây màn hình về mép sau bàn. Để đầu dây sạc hay dùng ở cạnh bàn, nơi bạn có thể lấy ngay khi cần.</p>",
+      "<ul><li>Dùng dây buộc dán để gom lỏng các dây tín hiệu đi cùng hướng. Chừa một đoạn chùng ở đầu cắm.</li><li>Kẹp đầu dây sạc ở cạnh bàn để dây khỏi tuột xuống sàn.</li><li>Nếu bàn đã có khay đi dây bên dưới, đưa phần dư của dây màn hình vào khay.</li></ul>",
+      "<h2>Lịch dọn 15 phút mỗi tuần</h2>",
+      "<p>Chọn một mốc dễ nhớ, chẳng hạn trước khi rời bàn chiều thứ Sáu. Bật hẹn giờ và lặp lại các bước dưới đây. Dùng ba phút cuối để mang đồ đã gom về chỗ cất và chuẩn bị mặt bàn cho buổi làm việc kế tiếp.</p>",
+      "<ol><li>3 phút dọn đồ rời và lau mặt bàn.</li><li>5 phút phân loại và đặt đồ dùng hằng ngày trở lại.</li><li>4 phút chỉnh những dây bị xô lệch hoặc hay vướng.</li><li>3 phút trả đồ về chỗ cất và dọn phần cần bỏ.</li></ol>",
+      "<h2>Thử ngay cuối buổi</h2>",
+      "<p>Hôm nay, hãy thử một lượt và xem chỗ đặt sổ, bút có thuận tay khi bạn ngồi xuống làm việc. Khi muốn sắp xếp cả thời gian làm việc, bạn có thể đọc thêm <a href=\"/bai-viet/bai-viet.html?bai=lam-viec-tap-trung\">hướng dẫn làm việc tập trung</a>.</p>"
+    ]
+  },
+  {
     "id": "sac-du-phong",
     "title": "Sạc dự phòng: chọn sao cho đủ dùng khi ra ngoài?",
     "date": "2026-12-02",
