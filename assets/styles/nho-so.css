@@ -1,0 +1,93 @@
+.nho-so-hud {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.nho-so-area {
+  border: 1px solid var(--arcade-grid);
+  background: var(--arcade);
+  color: var(--cover-letter-color);
+}
+
+.nho-so-display {
+  display: grid;
+  gap: .25rem;
+  align-content: center;
+  padding: 1rem;
+  min-height: 10rem;
+  text-align: center;
+}
+
+.nho-so-display p { margin: 0; }
+.nho-so-display [role="status"],
+.nho-so-progress { min-height: 1.5em; }
+
+.nho-so-digits {
+  min-height: 1.2em;
+  color: var(--arcade-head);
+  font-size: clamp(2rem, 9vw, 4rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.nho-so-progress {
+  font-size: var(--font-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.nho-so-keypad {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .375rem;
+  min-width: 0;
+  margin: 0;
+  padding: .75rem;
+  border: 0;
+  border-top: 1px solid var(--arcade-grid);
+}
+
+.nho-so-keypad button {
+  min-height: var(--touch);
+  padding: 0;
+  border: 1px solid var(--arcade-grid);
+  border-radius: var(--control-radius);
+  background: var(--arcade-grid);
+  color: var(--cover-letter-color);
+  font-size: 1.25rem;
+  font-weight: 750;
+  touch-action: manipulation;
+}
+
+.nho-so-keypad button:disabled { opacity: .6; cursor: default; }
+.nho-so-keypad button:enabled:hover { border-color: var(--arcade-head); }
+.nho-so-keypad button:enabled:active { background: var(--arcade-head); color: var(--arcade); }
+.nho-so-keypad button:focus-visible { outline: 2px solid var(--arcade-head); }
+
+.nho-so-hint { display: block; }
+
+.game-thumb:has(.nho-so-cover) {
+  background: radial-gradient(ellipse at 50% 35%, #365877, var(--arcade) 75%);
+}
+
+.nho-so-cover {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .375rem;
+  width: 58%;
+  transform: rotate(-8deg);
+}
+
+.nho-so-cover i {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--control-radius);
+  background: var(--arcade-head);
+  color: var(--arcade);
+  font-size: clamp(1rem, 4vw, 2rem);
+  font-style: normal;
+  font-weight: 800;
+}
+
+.nho-so-cover i:nth-child(2) { background: var(--arcade-food); }
+.nho-so-cover i:nth-child(3) { background: var(--arcade-snake); }
