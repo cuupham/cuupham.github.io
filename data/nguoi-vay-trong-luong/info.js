@@ -2036,6 +2036,36 @@ export const STORY_INFO = {
         "soChuong": 305,
         "tieuDe": "Một bậc cửa được hỏi lại",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Những sọt rỗng phải chờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Chiếc chốt nằm ngoài hộp dùng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Dòng nước phải có chỗ tới",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Bản sao đi hết một quãng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Sau khi nước rút khỏi thước",
+        "arc": "arc-11"
       }
     ]
   }
