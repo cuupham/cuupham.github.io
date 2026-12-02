@@ -1708,6 +1708,36 @@ export const STORY_INFO = {
         "soChuong": 255,
         "tieuDe": "Chuyến đi không mang theo bếp",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Buổi học lùi theo con nước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Hạt cuối cùng trong túi vải",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Tờ phụ lục bán cùng bản chép",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Lượt đọc khi khách ngồi ngoài",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Những bản trả về đúng chỗ",
+        "arc": "arc-09"
       }
     ]
   }
