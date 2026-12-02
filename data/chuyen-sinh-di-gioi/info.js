@@ -3,7 +3,7 @@ import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
   "id": "chuyen-sinh-di-gioi",
   "tieuDe": "Kiếp Này Ta Dựng Lại Bình Minh",
-  "trangThai": "dang-ra",
+  "trangThai": "hoan-thanh",
   "nhanVat": [
     {
       "id": "an",
@@ -74,6 +74,10 @@ export const STORY_INFO = {
     {
       "moc": "Trong đợt hạ hồ, chương 16–20",
       "suKien": "Dời các hộ thấp, hạ nước từng lượt và cấp nước tối thiểu bằng tuyến phụ; phát hiện bản lưu điều kiện xả bị sửa; Quế khai chữ ký sai phạm, bị tạm dừng quyền vận hành và chuyển hồ sơ xét; đối chiếu thẻ với lô mẫu khe sâu, không có cách mở khe theo ý muốn. Hồ tới vạch khảo sát, chưa tháo khối xây lấn tràn."
+    },
+    {
+      "moc": "Sau trận mưa cuối đợt sửa và các tuần đối chiếu, chương 21–30",
+      "suKien": "Tháo có chống phần kho lấn tràn; Lộc nhận ca khi An hoảng sợ; vận hành mưa với ngả xả dự phòng qua thửa thấp, cứu hộ từ bờ cao. Nghiệm thu từng phần, kho cũ tiếp tục cấm tải; khế ước quyền nước và phí công khai; huyện quyết trách nhiệm, bồi hoàn có lịch và giám sát. Mai hoàn tất đơn ứng tiền, giữ lò độc lập; An bàn giao và chọn sống ở Bến Tro. Kết thúc chương 30."
     }
   ],
   "quanHe": [
@@ -84,12 +88,16 @@ export const STORY_INFO = {
     "An — Lộc: Lộc biết chuyện ký ức đời trước ở chương 14; quyền dừng việc và bất đồng vẫn giữ",
     "An — Mai: An kể đời trước ở chương 13; Mai yêu cầu trao đổi trước mọi thử nghiệm",
     "Quế — người làng: giao hòm phí để kiểm kê, tạm ngừng quyền vận hành; lời khai không thay bồi hoàn hay sự tha thứ",
-    "Nghi — trạm: xác nhận bản lưu bị sửa, giữ bản gốc hai dấu và giám sát đối chiếu"
+    "Nghi — trạm: xác nhận bản lưu bị sửa, giữ bản gốc hai dấu và giám sát đối chiếu",
+    "An — Lộc: bàn giao có người thay; đối chiếu lỗi bỏng không giảm trách nhiệm; Lộc được giao ca trong giới hạn chuyên môn",
+    "Mai — lò gốm: hoàn tất nghĩa vụ đơn ứng tiền, tự ký và quyết đơn mới; không có lần chuộc lò thứ hai",
+    "Quế — cộng đồng: quyết định huyện, hoàn trả theo lịch giám sát, hạn quyền nghiệm thu và quản phí; không được phục chức bằng việc giúp sửa",
+    "An — gia đình: cất thẻ chưa rõ chủ, giữ ký ức mẹ đời trước, chọn nhà ở Bến Tro; không mở thử khe giao giới"
   ],
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1",
-    "trangThai": "dang-ra",
+    "trangThai": "hoan-thanh",
     "cacChuong": [
       {
         "id": "chuong-1",
@@ -190,6 +198,56 @@ export const STORY_INFO = {
         "id": "chuong-20",
         "soChuong": 20,
         "tieuDe": "Chiếc Thẻ Không Phải Chìa Khóa"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Khoảng Trống Dưới Thềm"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Người Đứng Ngoài Đường Hầm"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Những Ngả Nước Trong Mưa"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Phần Đất Phải Mở"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Sợi Dây Được Giữ Lại"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Những Người Đến Sau Cơn Mưa"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Tờ Khế Ước Trên Bàn Chung"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Mẻ Gốm Mang Dấu Của Mai"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Chiếc Hộp Được Đặt Lên Giá"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Bình Minh Ở Bến Tro"
       }
     ]
   },
@@ -326,5 +384,5 @@ export const STORY_INFO = {
     }
   ]
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;

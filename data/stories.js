@@ -45,7 +45,7 @@ export const STORIES = [
     trangChiTiet: 'truyen/chuyen-sinh-di-gioi.html',
     tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
     theLoai: 'Chuyển sinh',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     tomTat:
       'An, kỹ sư thoát nước 28 tuổi, chết khi mở đường thoát cho người mắc kẹt trong đường hầm ngập nước rồi tái sinh thành con trai của Mai, thợ gốm góa chồng ở làng Bến Tro thuộc Vân Giới. ' +
       'Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán và mạng dẫn nước cổ đang tích áp.',
