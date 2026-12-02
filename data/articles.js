@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "rua-rau-cu-dung-cach",
+    "title": "Rửa rau củ đúng cách: sạch đất mà không dập lá",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Rửa rau củ dưới vòi nước sạch, tách nhẹ từng lá và dùng bàn chải sạch cho củ vỏ cứng. Nếu rau lá bám cát, ngâm trong tô sạch rồi xả lại và thấm khô.",
+    "slug": "bai-viet-rua-rau-cu-dung-cach",
+    "href": "/bai-viet/bai-viet.html?bai=rua-rau-cu-dung-cach",
+    "body": [
+      "<p>Rửa rau củ dưới vòi nước sạch, mát, ngay trước khi sơ chế hoặc ăn. Tách nhẹ từng lá để nước cuốn cát ra khỏi kẽ và dùng bàn chải sạch cho củ vỏ cứng. Nếu rau lá bám nhiều đất, ngâm trong tô sạch rồi xả lại dưới vòi.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, cận cảnh hai bàn tay đỡ lá xà lách dưới vòi nước chảy nhẹ, cạnh bồn có rổ sạch, cà rốt và bàn chải rửa rau củ, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Đỡ nhẹ lá xà lách khi rửa dưới vòi.</figcaption></figure>",
+      "<h2>Rau lá: tách lá, xả nhẹ</h2>",
+      "<p>Rửa tay bằng xà phòng trước khi nhặt rau. Với xà lách hoặc cải bẹ, bỏ lá dập rồi tách lá để thấy chỗ đất bám ở gốc bẹ. Đỡ lá bằng lòng bàn tay và xả nhẹ qua hai mặt để tránh vò nát lá.</p>",
+      "<p>Nếu đất cát còn kẹt trong bẹ sau khi xả, chuẩn bị một tô sạch để ngâm rau. Dùng tô đủ rộng để lá có chỗ xê dịch khi đảo nhẹ. Sau khi nhấc lá lên, bạn vẫn cần xả lại dưới vòi.</p>",
+      "<ol><li>Ngâm rau bám cát trong tô nước sạch vài phút và đảo nhẹ để cát rơi xuống đáy.</li><li>Nhấc rau lên bằng tay, để lại cặn trong tô rồi đổ bỏ nước đục.</li><li>Xả lại dưới vòi nước sạch, chú ý gốc bẹ và các nếp gấp còn bám đất.</li></ol>",
+      "<h2>Củ vỏ cứng: chà trước khi gọt</h2>",
+      "<p>Chà cà rốt hoặc khoai tây bằng bàn chải sạch dưới vòi nước rồi mới gọt. Xoay củ để chà quanh đầu và những chỗ lõm dễ giữ đất. Rửa cả phần vỏ định bỏ, vì dao có thể kéo đất từ vỏ vào phần ruột.</p>",
+      "<h2>Dung dịch cần tránh khi rửa</h2>",
+      "<p>Bạn có thể bỏ qua bước pha nước muối hoặc giấm khi rửa rau hằng ngày. Nước chảy giúp cuốn đất và giảm lượng vi khuẩn trên bề mặt. Rửa xong vẫn có thể còn vi khuẩn, kể cả khi lá đã hết cát.</p>",
+      "<ul><li>Tránh xà phòng và nước rửa chén vì rau củ có thể hấp thụ chúng dù đã xả kỹ.</li><li>Tránh thuốc tẩy và các chất khử trùng dùng trong nhà vì nuốt phải có thể gây hại.</li><li>Bỏ qua nước rửa rau củ bán sẵn, theo khuyến nghị của FDA.</li></ul>",
+      "<h2>Làm ráo rau trước khi cất</h2>",
+      "<p>Cho rau lá vào rổ sạch để nước chảy bớt rồi thấm nhẹ bằng khăn sạch. Nếu có dụng cụ quay rau, bạn có thể dùng để làm ráo cả mẻ. Với củ đã chà rửa, lau khô bề mặt bằng khăn sạch hoặc giấy lau bếp.</p>",
+      "<p>Nếu chưa dùng rau lá, thường nên đợi đến lúc sơ chế mới rửa vì ẩm dư có thể làm rau nhanh hỏng. Khi cần rửa sẵn, thấm cho lá thật ráo rồi mới cho vào ngăn mát. Chú ý phần nước còn đọng giữa các bẹ.</p>",
+      "<h2>Rửa đủ rau cho bữa này</h2>",
+      "<p>Lấy lượng rau vừa đủ cho bữa này để phần chưa sơ chế được giữ khô. Nếu cần thêm chỗ trong ngăn mát cho số rau còn lại, xem <a href=\"/bai-viet/bai-viet.html?bai=don-tu-lanh-cuoi-tuan\">cách dọn và xếp tủ lạnh</a> để sắp chỗ riêng cho rau ăn sống.</p>"
+    ]
+  },
+  {
     "id": "sao-luu-danh-ba-dien-thoai",
     "title": "Sao lưu danh bạ điện thoại: đổi máy không mất số",
     "date": "2026-12-02",
