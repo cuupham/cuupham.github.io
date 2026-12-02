@@ -1,7 +1,8 @@
+import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
   id: 'trinh-tham-bi-an',
   tieuDe: "Khoản Chi Cho Người Chết",
-  trangThai: 'dang-ra',
+  trangThai: TRANG_THAI.HOAN_THANH,
   nhanVat: [
     { id: "le-hoai-an", ten: "Lê Hoài An", vaiTro: "Điều tra viên phụ trách vụ án" },
     { id: "tran-quoc-huy", ten: "Trần Quốc Huy", vaiTro: "Trưởng phòng tài chính" },
@@ -13,6 +14,8 @@ export const STORY_INFO = {
     { id: "vu-thanh-son", ten: "Vũ Thanh Sơn", vaiTro: "Người thợ cũ có tên trên yêu cầu nhận tiền" },
     { id: "vu-thi-lien", ten: "Vũ Thị Liên", vaiTro: "Em gái Sơn, người giữ giấy tờ thanh toán cũ" },
     { id: "le-duc-tai", ten: "Lê Đức Tài", vaiTro: "Người giao hồ sơ đến tòa nhà" },
+    { id: "trinh-van-dat", ten: "Trịnh Văn Đạt", vaiTro: "Người trực tiếp nhận và chuyển tiền theo chỉ dẫn" },
+    { id: "luu-van-bao", ten: "Lưu Văn Bảo", vaiTro: "Người tìm tài khoản và truyền chỉ dẫn của Kiệt" },
   ],
   timeline: [
     { moc: "Trước Tập 1", suKien: "Trong sáu tháng, Huy dùng doanh nghiệp do mình sở hữu để nhận tiền sửa chữa khống; Mai phát hiện sai lệch, tập hợp chứng từ và hẹn Huy giải trình." },
@@ -21,6 +24,8 @@ export const STORY_INFO = {
     { moc: "Ngày 16/10/2025", suKien: "Kiểm tra hồ sơ doanh nghiệp và dòng tiền làm rõ động cơ tài chính; cuộc tìm kiếm trong tòa nhà phát hiện vật nghi là hung khí." },
     { moc: "Ngày 17/10/2025", suKien: "Khám xét phòng tài chính, Hoài An tìm thấy bộ chứng từ Mai đã giữ; chuỗi chứng cứ khép kín, Huy bị bắt." },
     { moc: "Từ ngày 18/10/2025", suKien: "Sau khi Huy bị bắt, một đề nghị thanh toán cũ đứng tên người thợ Sơn xuất hiện; Hoài An xác minh công việc và các khoản đã trả." },
+    { moc: "Sau điều tra và xét xử", suKien: "Huy chịu trách nhiệm về cái chết của Mai; gian lận riêng của Kiệt được làm rõ. Công nợ Sơn và hồ sơ Quân được đính chính, các khoản thu hồi được theo dõi đúng thực nhận." },
+    { moc: "Khi hồ sơ kết thúc", suKien: "Gia đình Mai nhận di vật; việc sửa điện thật được nghiệm thu và thanh toán. Hoài An hoàn tất điều tra, các nghĩa vụ còn lại chuyển tới đầu mối thực hiện." },
   ],
   quanHe: [
     "Hoài An — Mai: Điều tra viên phụ trách làm rõ cái chết của Mai.",
@@ -34,7 +39,7 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.HOAN_THANH,
     cacChuong: [
       { id: "chuong-1", soChuong: 1, tieuDe: "Người nằm dưới chiếu nghỉ" },
       { id: "chuong-2", soChuong: 2, tieuDe: "Tấm thẻ lên tầng sáu" },
@@ -56,6 +61,16 @@ export const STORY_INFO = {
       { id: "chuong-18", soChuong: 18, tieuDe: "Người được trả công im lặng" },
       { id: "chuong-19", soChuong: 19, tieuDe: "Giới hạn của lời nhận" },
       { id: "chuong-20", soChuong: 20, tieuDe: "Những gì còn giữ được" },
+      {"id": "chuong-21", "soChuong": 21, "tieuDe": "Bản dựng cuối cùng"},
+      {"id": "chuong-22", "soChuong": 22, "tieuDe": "Tên Quân trên tờ giấy sạch"},
+      {"id": "chuong-23", "soChuong": 23, "tieuDe": "Chiếc túi trả về"},
+      {"id": "chuong-24", "soChuong": 24, "tieuDe": "Phần thiệt hại có thật"},
+      {"id": "chuong-25", "soChuong": 25, "tieuDe": "Trước giờ mở cửa"},
+      {"id": "chuong-26", "soChuong": 26, "tieuDe": "Những câu hỏi tại phiên tòa"},
+      {"id": "chuong-27", "soChuong": 27, "tieuDe": "Không có người chết ký thay"},
+      {"id": "chuong-28", "soChuong": 28, "tieuDe": "Bản án và phần chưa trả"},
+      {"id": "chuong-29", "soChuong": 29, "tieuDe": "Một lần nghiệm thu thật"},
+      {"id": "chuong-30", "soChuong": 30, "tieuDe": "Khoản chi cho người sống"},
     ],
   },
 };

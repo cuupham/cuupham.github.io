@@ -3,7 +3,7 @@
   "tieuDe": "Khoản Chi Cho Người Chết",
   "bootstrap": true,
   "target": 30,
-  "trangThai": "dang-ra",
+  "trangThai": "hoan-thanh",
   "nhanVat": [
     {
       "ten": "Lê Hoài An",
@@ -70,6 +70,10 @@
     {
       "moc": "ch16–20; after ch15, Oct 2025",
       "suKien": "86.4m supplier credit returned directly to company; separate 36m flow proved; 0.6m+2.4m+9m=12m lodged, not yet recipient restitution; 24m purchase furniture preserved, no cash recovery claimed; scoped asset measures; reconstruction next."
+    },
+    {
+      "moc": "ch21–30; adjudication/effectiveness/enforcement time skips",
+      "suKien": "independent reconstructions; source-checked court review; individualized decisions; final asset processing; actual repair paid; grey bag lawfully returned; final closure"
     }
   ],
   "quanHe": [
@@ -83,32 +87,38 @@
     {
       "tuChuong": 1,
       "denChuong": 5,
-      "ten": "Vụ án cầu thang"
+      "ten": "Vụ án cầu thang",
+      "trangThai": "complete"
     },
     {
       "tuChuong": 6,
       "denChuong": 10,
-      "ten": "Công nợ của người đã chết"
+      "ten": "Công nợ của người đã chết",
+      "trangThai": "complete"
     },
     {
       "tuChuong": 11,
       "denChuong": 15,
-      "ten": "Lệnh tái mở"
+      "ten": "Lệnh tái mở",
+      "trangThai": "complete"
     },
     {
       "tuChuong": 16,
       "denChuong": 20,
-      "ten": "Đường tiền nhận hộ"
+      "ten": "Đường tiền nhận hộ",
+      "trangThai": "complete"
     },
     {
       "tuChuong": 21,
       "denChuong": 25,
-      "ten": "Phần việc còn lại"
+      "ten": "Phần việc còn lại",
+      "trangThai": "complete"
     },
     {
       "tuChuong": 26,
       "denChuong": 30,
-      "ten": "Những người sống"
+      "ten": "Những người sống",
+      "trangThai": "complete"
     }
   ],
   "outline": [
@@ -236,73 +246,70 @@
       "chuong": 21,
       "tieuDe": "Bản dựng cuối cùng",
       "suKien": "Tách vụ giết Mai do Huy đơn độc và gian lận Kiệt; không gộp động cơ.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 22,
       "tieuDe": "Tên Quân trên tờ giấy sạch",
       "suKien": "Đính chính sao chữ ký và quy trình báo cáo an toàn.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 23,
       "tieuDe": "Chiếc túi trả về",
       "suKien": "Sau nhu cầu chứng cứ; gia đình nhận di vật theo thủ tục, Mai không thánh hóa.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 24,
       "tieuDe": "Phần thiệt hại có thật",
       "suKien": "Giám định tài chính trừ phần thi công thật; công nợ và bồi thường rõ.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 25,
       "tieuDe": "Trước giờ mở cửa",
       "suKien": "Chuyển hồ sơ đầy đủ, nhân chứng chuẩn bị đối chất không học thuộc.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 26,
       "tieuDe": "Những câu hỏi tại phiên tòa",
       "suKien": "Time skip; xét chứng cứ độc lập và quyền giải trình.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 27,
       "tieuDe": "Không có người chết ký thay",
       "suKien": "Làm rõ Sơn và trách nhiệm Hà/Tài theo hành vi thực, không suy diễn.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 28,
       "tieuDe": "Bản án và phần chưa trả",
       "suKien": "Tuyên trách nhiệm cá nhân; nghĩa vụ thu hồi tiếp tục, không tiền tự xuất hiện.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 29,
       "tieuDe": "Một lần nghiệm thu thật",
       "suKien": "Sửa mái/cáp bằng quy trình độc lập, Quân ký việc thực kiểm.",
-      "trangThai": "planned"
+      "trangThai": "published"
     },
     {
       "chuong": 30,
       "tieuDe": "Khoản chi cho người sống",
       "suKien": "Kết cuối: thanh toán sửa thật, tưởng nhớ Mai, trả tên Sơn, An đóng hồ sơ; không mồi nối.",
-      "trangThai": "planned"
+      "trangThai": "published"
     }
   ],
   "ending": "Ch30 kết sau xét xử, thu hồi trong giới hạn thực tế, sửa chữa thật, phục hồi danh dự Quân/Sơn, tưởng nhớ Mai; không gia hạn.",
   "current_state": {
-    "lastChapter": 20,
-    "nextChapter": 21,
-    "pending": [
-      "reconstruct murder vs separate financial scheme",
-      "individual liability Hà/Bảo/Đạt, Huy knowledge of 10 Oct not assumed",
-      "independent financial assessment; 12m lodged destination processing; furniture disposal/recovery unresolved",
-      "Quân/Sơn reputation; Mai family; adjudication time skip; actual ending ch30"
-    ],
-    "money": "86.4m returned supplier→company (never paid Đạt); separate 36m spent 10 Oct: 24m furniture asset, 12m lodged (Kiệt 9+Bảo 2.4+Đạt .6), not full cash recovery; real mover 6m paid separately; Sơn 14.4m paid 2023; original sham repair remains blocked"
+    "lastChapter": 30,
+    "nextChapter": null,
+    "pending": [],
+    "money": "86.4m supplier→company direct returned; blocked Huy repair never paid; separate36m:12m returned after processing +18m net furniture disposal=30m cash recovered,6m outstanding assigned enforcement; NamPhuc/Mai restitution separately tracked, no full-recovery claim; Sơn14.4m settled2023",
+    "status": "complete; no continuation",
+    "resolution": "Huy life sentence; Kiệt7y; Bảo3y; Hà2y suspended, employment ended; Đạt acquitted insufficient proof of knowing common intent, .6m returned not immunity deal; Tài/Vy/Lâm excluded; grey evidence bag returned after effective handling; Quân corrections and actual repair; family remembrance; closed ch30"
   }
 }
