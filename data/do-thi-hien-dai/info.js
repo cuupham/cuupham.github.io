@@ -38,6 +38,11 @@ export const STORY_INFO = {
       { id: 'chuong-8', soChuong: 8, tieuDe: "Bàn Ăn Không Có Máy Tính" },
       { id: 'chuong-9', soChuong: 9, tieuDe: "Ca Làm Ở Một Nơi Khác" },
       { id: 'chuong-10', soChuong: 10, tieuDe: "Dòng Cuối Của Báo Cáo" },
+      { id: 'chuong-11', soChuong: 11, tieuDe: "Khi Hai Người Cùng Bận" },
+      { id: 'chuong-12', soChuong: 12, tieuDe: "Phần Việc Được Giao Lại" },
+      { id: 'chuong-13', soChuong: 13, tieuDe: "Cuộc Gọi Về Nhà" },
+      { id: 'chuong-14', soChuong: 14, tieuDe: "Một Buổi Chiều Bị Lỡ" },
+      { id: 'chuong-15', soChuong: 15, tieuDe: "Chỗ Trống Trong Lịch" },
     ],
   },
 };
