@@ -31,6 +31,26 @@
       "id": "thao",
       "ten": "Thảo",
       "vaiTro": "Phụ trách nội dung, nghiệm thu và chuyển thanh toán đợt đầu"
+    },
+    {
+      "id": "van",
+      "ten": "Vân",
+      "vaiTro": "Khách hàng cửa hàng nhỏ; bài thử trả250k đã duyệt/chi thứ Sáu ch13; hai bài mới chưa chốt ch15"
+    },
+    {
+      "id": "lien",
+      "ten": "Liên",
+      "vaiTro": "Hàng xóm phòng cuối, có con; làm ca; uống nước ch12, ăn chung ch15"
+    },
+    {
+      "id": "phuong",
+      "ten": "Phương",
+      "vaiTro": "Người quen chung, tự suy đoán lý do Hân xa Mi; không do Mi nhờ ch13"
+    },
+    {
+      "id": "me-han",
+      "ten": "Mẹ Hân",
+      "vaiTro": "Nghe tin Tuấn/Mi ch9; tôn trọng yêu cầu không gọi ai; chưa biết mọi chi tiết"
     }
   ],
   "timeline": [
@@ -41,13 +61,24 @@
     {
       "moc": "Tập 1 mở đầu",
       "suKien": "Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của Tuấn với Mi (bạn thân của Hân)"
+    },
+    {
+      "moc": "Ch6–10 | Fri→Tue",
+      "suKien": "No-contact repeated; rent paid Sat; Sunday pitch; Monday paid-trial scope confirmed; Tue new comparison excluded"
+    },
+    {
+      "moc": "Ch11–15 | Wed→Sun",
+      "suKien": "Trial approved Wed; Thu Liên drinks; Fri250k paid+Phương correction; Sat Hân initiates45min Mi meeting; Sun landlord inspection/two-article quote pending/dinner Liên"
     }
   ],
   "quanHe": [
     "Hân — Tuấn: đã ly hôn",
     "Hân — Mi: bạn thân",
     "Tuấn — Mi: xuất hiện cùng trong ảnh cưới",
-    "Hân — Hùng: đồng nghiệp cũ"
+    "Hân — Hùng: đồng nghiệp cũ",
+    "Hân — Vân: khách hàng tự tìm, bài thử đã trả, chưa có việc tháng",
+    "Hân — Liên: hàng xóm hỗ trợ thường ngày",
+    "Hân — Mi sau ch14: đã gặp theo chủ động Hân, chưa nối liên lạc"
   ],
   "target": 30,
   "arcs": [

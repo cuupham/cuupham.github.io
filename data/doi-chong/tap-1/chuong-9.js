@@ -17,6 +17,7 @@ export const CHUONG = {
     "“Con chưa muốn kể kỹ,” Hân nói tiếp. “Mẹ nghe con nói vậy trước được không? Con không cần mẹ gọi cho ai.”",
     "Mẹ thở dài, rồi hỏi con có muốn mẹ lên không. Hân lắc đầu trước khi nhớ ra mẹ không nhìn thấy. Cô nói chưa cần, nhưng tối có thể gọi lại một lát. Mẹ đồng ý, nhắc cô ăn cơm rồi cả hai ngừng ở đó.",
     "Cúp máy, Hân ngồi yên. Cô chưa kể về tin nhắn mới nhất, chưa giải thích vì sao vẫn đau dù đã ly hôn. Mẹ cũng chưa hỏi được hết. Cuộc gọi không tròn trịa, nhưng lần đầu trong mấy hôm, cô đã nói một phần sự thật mà không phải chuẩn bị lời bào chữa.",
+    "Cô đánh dấu cả giờ nghỉ ăn trong lịch. Ô nhỏ ấy trông buồn cười giữa các hạn giao, nhưng bỏ qua nó mấy hôm vừa rồi đã khiến mọi việc chậm và khó hơn. Hân để nguyên.",
     "Chiều, Hân mở bài thử và tô dấu một dòng thông số chưa rõ. Cô gửi câu hỏi cho Vân trước khi sửa tiếp. Tối nay có một cuộc gọi đã hẹn. Ngày mai có một bản thảo phải giao. Cô kéo ghế lại gần bàn, để điện thoại ở phía có thể nghe mẹ gọi mà không phải nhìn màn hình suốt buổi."
   ]
 };

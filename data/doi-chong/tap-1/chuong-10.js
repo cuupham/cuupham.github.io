@@ -15,6 +15,7 @@ export const CHUONG = {
     "“Vâng, em chờ phần góp ý trong phạm vi bài đã chốt,” cô trả lời.",
     "Cô không thắng được một cuộc tranh luận nào. Cô chỉ giữ lại số giờ mà ngày mai có thể cần cho việc khác. Bài vẫn chưa được duyệt, tiền cũng chưa về. Hân lấy cơm ra, nhận ra nồi cơm hơi khô vì mình để giữ ấm quá lâu.",
     "Sau bữa tối, cô gọi cho mẹ như đã hẹn. Mẹ hỏi hôm nay làm có mệt không. Hân kể chuyện một người khách muốn thêm đoạn so sánh, và lần đầu cô nói cần trao đổi thêm phí. Mẹ nghe rồi hỏi người ta có bỏ việc không. Hân nói chưa biết, hiện họ vẫn đang xem bài.",
+    "Hân tắt cửa sổ tìm kiếm còn mở tên sản phẩm đối chiếu. Trang giấy trước mặt trở lại đúng phần cô đã nhận làm.",
     "“Con cũng đang học cách làm lại thôi,” cô nói. Câu ấy khiến mắt cô nóng lên, nhưng không phải vì xấu hổ. Trên bàn, bản giao việc còn mở. Hân lưu cuộc trao đổi, đặt tên thư mục theo khách hàng rồi gập máy. Sáng mai cô sẽ đọc góp ý. Cô không cần thức cả đêm để làm trước phần chưa ai thống nhất."
   ]
 };

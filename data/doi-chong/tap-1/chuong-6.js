@@ -16,6 +16,7 @@ export const CHUONG = {
     "Cuối cùng cô mở cuốn sổ sang trang mới. “Thứ Tư hỏi Thảo.” Dưới dòng đã ghi, cô thêm một việc cho sáng mai: tìm lại những bài mình từng biên tập. Cô cần có thứ cụ thể để gửi cho một khách hàng khác, thay vì chỉ nói mình đang cần việc.",
     "Máy tính mất khá lâu mới mở xong thư mục cũ. Có bài cô nhớ ngay chỗ đã sửa; có bài phải đọc lại mới nhận ra nhịp câu của mình. Cô chọn một tệp, kiểm tra xem thông tin nào không được mang ra ngoài, rồi ghi chú xin phép dùng một đoạn ngắn làm mẫu.",
     "Đến khi mắt rát, Hân lưu danh sách và tắt máy. Chưa có khách hàng mới nào xuất hiện. Tin nhắn của Mi cũng chưa được giải quyết thành một cuộc làm hòa. Nhưng bát đã rửa, tiền đã ghi, và cô biết sáng mai sẽ mở thư mục nào.",
+    "Cô kéo rèm qua vệt đèn hắt từ hành lang. Cuốn sổ được đặt trong tầm tay, còn điện thoại nằm úp ở phía bên kia gối.",
     "Trước khi nằm xuống, Hân đặt báo thức trên chiếc điện thoại vừa lấy khỏi ngăn kéo. Cô không mở cuộc trò chuyện. Trong bóng tối, tiếng quạt vẫn khô khốc mỗi lần quay sang trái. Cô kéo chiếc gối khỏi chỗ tường ẩm, nằm nghiêng và để ngày thứ Sáu kết thúc ở đó."
   ]
 };
