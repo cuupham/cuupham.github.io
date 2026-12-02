@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-that-lung-di-lam",
+    "title": "Chọn thắt lưng đi làm sao cho vừa eo, hợp giày",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Đo chiếc thắt lưng đang đeo vừa, chọn bản dây lọt đỉa quần và phối màu da theo giày đi làm. Xem cách chọn khóa và chăm dây da.",
+    "slug": "bai-viet-chon-that-lung-di-lam",
+    "href": "/bai-viet/bai-viet.html?bai=chon-that-lung-di-lam",
+    "body": [
+      "<p>Chọn thắt lưng đi làm vừa ở lỗ giữa, luồn dễ qua đỉa quần và gần tông với đôi giày bạn hay mang. Dây da trơn với khóa kim gọn là lựa chọn dễ phối với quần tây. Khi mua online, hãy lấy số đo từ chiếc thắt lưng đang đeo vừa.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, hai thắt lưng da đen và nâu sẫm có khóa kim nhỏ đặt cạnh giày da cùng tông, thấy rõ lỗ giữa và khóa, nền sáng, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thắt lưng da đen và nâu sẫm phối với giày cùng tông.</figcaption></figure>",
+      "<h2>Đo thắt lưng ở lỗ đang dùng</h2>",
+      "<p>Cỡ dây đục lỗ thường tính đến lỗ giữa. Nếu hãng lấy mốc ở nếp gập của dây quanh khóa, hãy trải phẳng dây cũ và đo từ nếp gập đến tâm lỗ bạn hay cài. Đối chiếu số đo với sơ đồ của hãng vì điểm bắt đầu có thể khác nhau.</p>",
+      "<p>Nếu chưa có dây vừa, hãy đo vòng eo hoặc hông ngay tại vị trí đỉa của chiếc quần bạn định mặc. Giữ thước ôm nhẹ rồi tra bảng cỡ theo số đo cơ thể của hãng. Khi thử, cài gần lỗ giữa để còn nấc chỉnh theo cả hai chiều.</p>",
+      "<h2>Chọn bản dây, khóa và da</h2>",
+      "<p>Đo khoảng trống trong đỉa quần trước khi chọn bản dây. Với quần tây, bản 25–35 mm là khoảng để thử, tùy độ rộng của đỉa. Khóa kim khung chữ nhật nhỏ hợp với trang phục trang trọng. Khóa mặt lớn dễ thành điểm nhấn khi mặc chinos.</p>",
+      "<p>Da nguyên vân (full-grain) giữ lớp vân tự nhiên trên bề mặt tấm da. Da tái tổ hợp (bonded leather) gồm xơ da kết hợp với vật liệu khác. Khi đọc nhãn, hãy xem tên vật liệu mô tả phần mặt dây hay cả lớp lót.</p>",
+      "<h2>Phối màu dây theo giày</h2>",
+      "<p>Chọn màu dây theo đôi giày bạn mang nhiều nhất trong tuần. Với bộ đồ cần chỉn chu, đặt dây cạnh giày dưới cùng một nguồn sáng để so tông màu. Nhìn cả độ bóng của hai món khi phối với quần tây.</p>",
+      "<ul><li>Giày da đen đi cùng dây đen, nhất là khi mặc quần tây xám hoặc xanh đậm.</li><li>Giày da nâu sẫm hợp với dây cùng tông nâu sẫm.</li><li>Giày da nâu sáng dễ phối với dây nâu sáng khi mặc chinos màu be.</li></ul>",
+      "<h2>Chăm dây da sau khi đeo</h2>",
+      "<p>Với dây da trơn, xem hướng dẫn của hãng trước khi dùng khăn ẩm hoặc kem dưỡng. Nếu gặp mưa, để dây khô tự nhiên ở chỗ thoáng, xa nguồn nhiệt. Khi cất, treo dây theo chiều dọc hoặc cuộn lỏng để hạn chế nếp gập.</p>",
+      "<h2>Thử cùng bộ đồ đi làm</h2>",
+      "<p>Thử dây với chiếc quần bạn hay mặc, rồi ngồi xuống để xem khóa có cấn bụng. Nếu đang chọn cả bộ đồ, xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=chon-giay-luoi-di-lam\">chọn giày lười đi làm</a> và <a href=\"/bai-viet/bai-viet.html?bai=chon-ao-so-mi-trang\">phối áo sơ mi trắng</a>.</p>"
+    ]
+  },
+  {
     "id": "lau-kinh-cua-so",
     "title": "Lau kính cửa sổ: cách gạt sạch không để lại vệt",
     "date": "2026-12-02",
