@@ -2282,6 +2282,36 @@ export const STORY_INFO = {
         "soChuong": 345,
         "tieuDe": "Một phiên trống không gọi tên người nghỉ",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Giá của một bàn có người ngồi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Tờ nhận đứng cạnh điều còn giữ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Bàn giao bắt đầu bằng một câu không biết",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Chữ ký giữ cửa nào được mở",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Người nhận bìa vẫn còn quyền hỏi",
+        "arc": "arc-12"
       }
     ]
   }
