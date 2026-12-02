@@ -3,12 +3,12 @@ import { TRANG_THAI } from "../stories.js";
 // Thông tin truyện "Tàn Chung Vấn Đạo" (slug: tien-hiep-huyen-huyen).
 //
 // Theo story bible đã định sẵn.
-// Thể loại: Huyền huyễn, tiên hiệp. Tập 1 đang tiếp tục.
+// Thể loại: Huyền huyễn, tiên hiệp. Tập 1 kết thúc ở chương 30.
 
 export const STORY_INFO = {
   id: 'tien-hiep-huyen-huyen',
   tieuDe: 'Tàn Chung Vấn Đạo',
-  trangThai: TRANG_THAI.DANG_RA,
+  trangThai: TRANG_THAI.HOAN_THANH,
   nhanVat: [
     { id: 'lam-hoai', ten: 'Lâm Hoài', vaiTro: 'Nhân vật chính — tạp dịch Thanh Huyền Tông, mang mảnh chuông đồng của cha' },
     { id: 'lam-an', ten: 'Lâm An', vaiTro: 'Em trai Lâm Hoài, mất tích trong trận lũ Bến Lau' },
@@ -27,6 +27,9 @@ export const STORY_INFO = {
     { moc: 'Ngày thứ tư đến đêm thứ năm Tập 1', suKien: 'Lâm Hoài dự khảo hạch nhờ Phạm Vô Trần bảo chứng; linh triều đến sớm, phong ấn dưới giếng nứt vỡ' },
     { moc: 'Ngày thứ sáu Tập 1', suKien: 'Cứu người khỏi kho cháy, phục hồi sổ tiếp tế, mở khe xả cửa đông; người sau vách tự xưng Lâm An và được xác nhận có mạch, chưa nhìn thấy mặt' },
     { moc: 'Ngày thứ bảy Tập 1', suKien: 'Gặp Lâm An trưởng thành, đối lời chứng với giấy cũ và ngách mộ của cha; trình hồ sơ trước đại điện; chuyển áp bảo dưỡng và đưa An khỏi buồng ba, chưa tháo mạng tên khỏi chuông' },
+    {"moc": "Ngày8-13 Tập1", "suKien": "Đối nhân chứng và lệnh gốc; sơ tán; qua triều; giao ấn; tháo mạng tên không người thay; phá văn luyện, mảnh chuông Hoài vĩnh viễn mất năng lực."},
+    {"moc": "Ngày16 đến những tuần sau Tập1", "suKien": "Đối tên cha Lâm Túc bằng sổ hộ+vật đối+hai nhân chứng; an táng ba mộ, xét trách nhiệm; vụ cháy không đủ chứng cứ kết tội cá nhân."},
+    {"moc": "Mùa mưa năm sau", "suKien": "Hoài+An sống Bến Lau mới; An đóng sách, Hoài sửa thùng+thuốc; thương tích hồi phục chậm, ký ức mất không trở lại; các khoản bồi hoàn+án đã thực hiện."},
   ],
   quanHe: [
     'Lâm Hoài — Lâm An: anh em ruột, Lâm An mất tích trong trận lũ Bến Lau',
@@ -37,7 +40,7 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: "Kẻ Gánh Nước Không Có Linh Mạch" },
       { id: 'chuong-2', soChuong: 2, tieuDe: "Giá Của Một Tiếng Chuông" },
@@ -59,6 +62,16 @@ export const STORY_INFO = {
       { id: 'chuong-18', soChuong: 18, tieuDe: "Cha Ở Lại Dòng Nước" },
       { id: 'chuong-19', soChuong: 19, tieuDe: "Bằng Chứng Trước Đại Điện" },
       { id: 'chuong-20', soChuong: 20, tieuDe: "Một Đường Thoát Cho Người Sống" },
+      { id: 'chuong-21', soChuong: 21, tieuDe: "Người Giữ Sổ Ra Làm Chứng" },
+      { id: 'chuong-22', soChuong: 22, tieuDe: "Lệnh Đóng Cửa" },
+      { id: 'chuong-23', soChuong: 23, tieuDe: "Ấn Của Hội Đồng" },
+      { id: 'chuong-24', soChuong: 24, tieuDe: "Đêm Sơ Tán" },
+      { id: 'chuong-25', soChuong: 25, tieuDe: "Linh Triều Trở Lại" },
+      { id: 'chuong-26', soChuong: 26, tieuDe: "Trả Ấn Chấp Pháp" },
+      { id: 'chuong-27', soChuong: 27, tieuDe: "Tháo Tên Khỏi Chuông" },
+      { id: 'chuong-28', soChuong: 28, tieuDe: "Mở Cửa Bằng Tay Người" },
+      { id: 'chuong-29', soChuong: 29, tieuDe: "Những Ngôi Mộ Có Tên" },
+      { id: 'chuong-30', soChuong: 30, tieuDe: "Bến Lau Đón Sáng" },
     ],
   },
 };

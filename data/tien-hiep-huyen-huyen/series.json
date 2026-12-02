@@ -74,13 +74,25 @@
     {
       "moc": "Ngày thứ bảy Tập 1",
       "suKien": "Xác nhận An trưởng thành; lời chứng+giấy cũ+ngách mộ xác lập cha tử vong sau khi không được chuyển qua cửa đông; hồ sơ trình đại điện; cứu An khỏi buồng bằng chuyển áp tạm, mạng tên còn nối chuông."
+    },
+    {
+      "moc": "Ngày8-13 Tập1",
+      "suKien": "Đối nhân chứng và lệnh gốc; sơ tán; qua triều; giao ấn; tháo mạng tên không người thay; phá văn luyện, mảnh chuông Hoài vĩnh viễn mất năng lực."
+    },
+    {
+      "moc": "Ngày16 đến những tuần sau Tập1",
+      "suKien": "Đối tên cha Lâm Túc bằng sổ hộ+vật đối+hai nhân chứng; an táng ba mộ, xét trách nhiệm; vụ cháy không đủ chứng cứ kết tội cá nhân."
+    },
+    {
+      "moc": "Mùa mưa năm sau",
+      "suKien": "Hoài+An sống Bến Lau mới; An đóng sách, Hoài sửa thùng+thuốc; thương tích hồi phục chậm, ký ức mất không trở lại; các khoản bồi hoàn+án đã thực hiện."
     }
   ],
   "quanHe": [
-    "Lâm Hoài — Lâm An: anh em ruột, Lâm An mất tích trong trận lũ Bến Lau",
-    "Lâm Hoài — Đỗ Thanh Vân: đồng minh điều tra, nàng giúp hắn che giấu bí mật mảnh chuông",
-    "Lâm Hoài — Trịnh Kiêu: đối thủ trong tông môn, Trịnh Kiêu nghi hắn tu tà pháp",
-    "Lâm Hoài — Phạm Vô Trần: trưởng lão bảo chứng cho hắn dự khảo hạch, âm thầm thử thách hắn"
+    "Lâm Hoài — Lâm An: anh em đoàn tụ, sống tự chủ tại Bến Lau mới; tôn trọng lựa chọn riêng",
+    "Lâm Hoài — Đỗ Thanh Vân: đồng minh và người thân thiết, thăm nhau tự nguyện, chưa ràng buộc lời hứa hôn nhân",
+    "Lâm Hoài — Trịnh Kiêu: minh oan; Kiêu nhận án và hết kỳ lao dịch, không tự động được tha thứ",
+    "Lâm Hoài — Phạm Vô Trần: mất quyền chấp pháp, quản thúc và bồi hoàn; cứu nạn không xóa trách nhiệm, Hoài chưa tha thứ"
   ],
   "arcs": [
     {
@@ -136,10 +148,11 @@
     "30": "Bến Lau đón sáng"
   },
   "checkpoint": {
-    "publishedThrough": 20,
-    "nextChapter": 21,
-    "currentTime": "Đêm ngày thứ bảy; An nằm giường ngoài buồng ba, chưa lên giếng",
+    "publishedThrough": 30,
+    "nextChapter": null,
+    "currentTime": "Mùa mưa năm sau; nhà Bến Lau mới, anh em tự chủ; kết thúc",
     "endingChapter": 30,
-    "resolution": "21-30 fixed; witness protection, original closure order, council responsibility, evacuation, next tide, seal surrender, name-network separation27, shard power relinquishment28, burials29, ending30"
-  }
+    "resolution": "complete; names separated27; shard power permanently disabled28; burial+responsibility29; recovery+independent lives30; no extension"
+  },
+  "status": "completed"
 }
