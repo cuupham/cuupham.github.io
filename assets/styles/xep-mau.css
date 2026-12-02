@@ -1,0 +1,107 @@
+.xep-mau .hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.xep-mau .game-actions[hidden] { display: none; }
+.xep-mau .game-hint { display: block; }
+
+.xep-mau #board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-items: center;
+  gap: clamp(.5rem, 2vw, 1rem);
+  padding: clamp(.5rem, 3vw, 1.25rem);
+  background: var(--arcade);
+  touch-action: manipulation;
+}
+
+.xep-mau-tube {
+  display: grid;
+  justify-items: center;
+  gap: .3rem;
+  width: min(100%, 4.5rem);
+  padding: .4rem .25rem .15rem;
+  border: 1px solid transparent;
+  border-radius: var(--control-radius);
+  background: transparent;
+  color: var(--cover-letter-color);
+  cursor: pointer;
+}
+
+.xep-mau-tube:focus-visible {
+  outline: 2px solid var(--cover-letter-color);
+  outline-offset: 2px;
+}
+
+.xep-mau-tube[aria-pressed="true"] {
+  border-color: var(--arcade-food);
+  background: #ffffff14;
+}
+
+.xep-mau-glass,
+.xep-mau-cover i {
+  border: 2px solid #92b9cb;
+  border-top: 0;
+  border-radius: 0 0 1rem 1rem;
+  background: #c2e8ff16;
+}
+
+.xep-mau-glass {
+  --ball-size: clamp(1.175rem, 5.5vw, 1.625rem);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: .15rem;
+  width: calc(var(--ball-size) + .8rem);
+  height: calc(var(--ball-size) * 4 + 1.2rem);
+  padding-bottom: .25rem;
+}
+
+.xep-mau-tube[aria-pressed="true"] .xep-mau-glass { border-color: var(--arcade-food); }
+
+@media (hover: hover) {
+  .xep-mau-tube:hover .xep-mau-glass { border-color: var(--cover-letter-color); }
+}
+
+.xep-mau-number { font-size: .75rem; font-weight: 700; }
+
+.xep-mau-ball {
+  display: grid;
+  place-items: center;
+  width: var(--ball-size);
+  height: var(--ball-size);
+  flex: none;
+  border-radius: 50%;
+  background: var(--ball-color);
+  box-shadow: inset 0 2px #ffffff48, inset 0 -2px #00000033;
+  color: #142336;
+  font-size: .65rem;
+  line-height: 1;
+}
+
+.xep-mau-ball[data-color="0"] { --ball-color: #ff8581; }
+.xep-mau-ball[data-color="1"] { --ball-color: #fbd275; }
+.xep-mau-ball[data-color="2"] { --ball-color: #76deb2; }
+.xep-mau-ball[data-color="3"] { --ball-color: #8dbdff; }
+
+.game-thumb:has(.xep-mau-cover) {
+  background: radial-gradient(ellipse at 50% 15%, #315b73, var(--arcade) 80%);
+}
+
+.xep-mau-cover {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(.2rem, 1.2vw, .55rem);
+  width: 43%;
+  max-width: 9rem;
+}
+
+.xep-mau-cover i {
+  aspect-ratio: 1 / 2.5;
+  background:
+    radial-gradient(circle closest-side, var(--first-ball, transparent) 92%, transparent) center bottom 8% / 76% 31% no-repeat,
+    radial-gradient(circle closest-side, var(--second-ball, transparent) 92%, transparent) center bottom 44% / 76% 31% no-repeat,
+    radial-gradient(circle closest-side, var(--third-ball, transparent) 92%, transparent) center bottom 80% / 76% 31% no-repeat,
+    #c2e8ff16;
+}
+
+.xep-mau-cover i:nth-child(1) { --first-ball: #ff8581; --second-ball: #76deb2; --third-ball: #8dbdff; }
+.xep-mau-cover i:nth-child(2) { --first-ball: #fbd275; --second-ball: #fbd275; }
+.xep-mau-cover i:nth-child(3) { --first-ball: #76deb2; --second-ball: #8dbdff; --third-ball: #ff8581; }
