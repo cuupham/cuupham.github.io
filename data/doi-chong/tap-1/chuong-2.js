@@ -90,3 +90,18 @@ export const CHUONG = {
     "“Hân này, bên anh đang cần người biên tập nội dung cho một việc ngắn hạn, có trả công. Em có nhận không?”"
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân ngồi bên chiếc điện thoại úp trong phòng trọ chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
