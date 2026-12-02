@@ -1894,6 +1894,36 @@ export const STORY_INFO = {
         "soChuong": 285,
         "tieuDe": "Khoảng nghỉ trong bảng ca",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-286",
+        "soChuong": 286,
+        "tieuDe": "Bóng mái đến muộn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-287",
+        "soChuong": 287,
+        "tieuDe": "Người nhận trang sổ kế",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-288",
+        "soChuong": 288,
+        "tieuDe": "Khoản góp không giữ chân người",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-289",
+        "soChuong": 289,
+        "tieuDe": "Tiếng gọi qua cánh cổng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-290",
+        "soChuong": 290,
+        "tieuDe": "Tên người ở cột hôm sau",
+        "arc": "arc-10"
       }
     ]
   }
