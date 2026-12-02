@@ -1,0 +1,250 @@
+{
+  "id": "do-thi-hien-dai",
+  "tieuDe": "Thành Phố Còn Một Người Đợi",
+  "bootstrap": true,
+  "target": 30,
+  "nhanVat": [
+    {
+      "id": "mai-anh",
+      "ten": "Mai Anh",
+      "vaiTro": "Nhân viên phụ trách khách hàng tại công ty truyền thông"
+    },
+    {
+      "id": "minh-khang",
+      "ten": "Minh Khang",
+      "vaiTro": "Phụ trách vận hành chuỗi cà phê"
+    },
+    {
+      "id": "thao-vy",
+      "ten": "Thảo Vy",
+      "vaiTro": "Bạn cùng phòng của Mai Anh, kế toán công ty phân phối"
+    },
+    {
+      "id": "quang-huy",
+      "ten": "Quang Huy",
+      "vaiTro": "Trưởng bộ phận khách hàng, quản lý trực tiếp của Mai Anh"
+    },
+    {
+      "id": "ha",
+      "ten": "Hà",
+      "vaiTro": "Giám đốc công ty truyền thông, duyệt giai đoạn thử phụ trách nhóm của Mai Anh"
+    },
+    {
+      "id": "dung",
+      "ten": "Dung",
+      "vaiTro": "Quản lý ca tại cửa hàng Minh Khang được điều sang"
+    },
+    {
+      "id": "linh",
+      "ten": "Linh",
+      "vaiTro": "Nhân viên thiết kế làm việc trong nhóm của Mai Anh"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Sáu tháng trước Tập 1",
+      "suKien": "Mai Anh được giao thử việc ở vị trí phụ trách khách hàng chính, nhưng mức tăng lương vẫn chưa được chốt."
+    },
+    {
+      "moc": "Một tháng trước Tập 1",
+      "suKien": "Minh Khang nhận nhiệm vụ cải thiện doanh thu cửa hàng mới trước kỳ đánh giá quý."
+    },
+    {
+      "moc": "Tuần đầu Tập 1",
+      "suKien": "Công ty Mai Anh nhận triển khai chiến dịch cho chuỗi cà phê; cô và Khang trở thành đầu mối làm việc."
+    },
+    {
+      "moc": "Tuần thứ hai Tập 1",
+      "suKien": "Khảo sát thực tế cho thấy ưu đãi dự kiến vượt khả năng phục vụ của cửa hàng vào giờ cao điểm."
+    },
+    {
+      "moc": "Tuần thứ ba Tập 1",
+      "suKien": "Hai bên thử phương án điều chỉnh trong một cuối tuần rồi họp đánh giá để quyết định triển khai tiếp."
+    },
+    {
+      "moc": "Chương 7–15",
+      "suKien": "Thu trialrole approved; nextMon start6weeks; midpoint endweek3Fri; formalreview endweek6 pending."
+    },
+    {
+      "moc": "Chương 13–15",
+      "suKien": "Mother itemizedquote agreed+daughter transfer; waterproof work started/prepared awaitingdry, no complete claim."
+    },
+    {
+      "moc": "Chương 15",
+      "suKien": "Sat aftermidpoint: mutualexclusiveexploration+consenthandhold; fathercall pending."
+    }
+  ],
+  "quanHe": [
+    "Mai Anh — Minh Khang: đối tác triển khai chiến dịch, tình cảm nảy sinh qua công việc",
+    "Mai Anh — Thảo Vy: bạn cùng phòng ở Phú Nhuận, thân thiết và thẳng thắn với nhau",
+    "Mai Anh — Quang Huy: nhân viên và quản lý trực tiếp trong bộ phận khách hàng",
+    "Minh Khang — Quang Huy: hai đầu mối của chuỗi cà phê và công ty truyền thông trong cùng chiến dịch",
+    "Mai Anh—Hà: trialrole6weeks; allowance+scope+reviewdate; permanentdecisionpending.",
+    "Mai Anh—Linh: delegation+sharedbrief; supervisor admits missingconfirmation.",
+    "Minh Khang—Dung: delegatedshiftoperations; supportwithinagreedauthority.",
+    "Mai Anh—Minh Khang ch15: mutualexclusiveexploration; earlydelaynotice; noengagement/cohabit."
+  ],
+  "arcs": [
+    {
+      "id": "arc-01",
+      "ten": "Học cách có mặt",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "workscope/payclarity; reciprocalpresence; familydebt+fatherabsence; actualend30",
+      "tienTrien": "published1..15; midpoint3/6weeks; resolve16..30; targetfixed30"
+    }
+  ],
+  "outline": [
+    {
+      "soChuong": 1,
+      "tieuDe": "Ly Cà Phê Chưa Kịp Uống",
+      "keHoach": "published canon; immutable; source tap-1/chuong-1.js"
+    },
+    {
+      "soChuong": 2,
+      "tieuDe": "Những Con Số Sau Quầy",
+      "keHoach": "published canon; immutable; source tap-1/chuong-2.js"
+    },
+    {
+      "soChuong": 3,
+      "tieuDe": "Bữa Tối Lúc Chín Giờ",
+      "keHoach": "published canon; immutable; source tap-1/chuong-3.js"
+    },
+    {
+      "soChuong": 4,
+      "tieuDe": "Một Lần Nói Rõ",
+      "keHoach": "published canon; immutable; source tap-1/chuong-4.js"
+    },
+    {
+      "soChuong": 5,
+      "tieuDe": "Tan Ca Vẫn Còn Mưa",
+      "keHoach": "published canon; immutable; source tap-1/chuong-5.js"
+    },
+    {
+      "soChuong": 6,
+      "tieuDe": "Một Cuộc Hẹn Có Giờ Kết Thúc",
+      "keHoach": "Sau thứ hai ch5: rà dữ liệu bốn ngày; lời hẹn thứ bảy được nhận; chuẩn bị xét chức thứ năm, không tự nhận đã tăng lương."
+    },
+    {
+      "soChuong": 7,
+      "tieuDe": "Tờ Giấy Chiều Thứ Năm",
+      "keHoach": "Thứ năm Hà duyệt phụ trách nhóm thử sáu tuần, phụ cấp cố định từ thứ hai tới, tiêu chí và ngày xét lương chính thức; không coi như bổ nhiệm vĩnh viễn."
+    },
+    {
+      "soChuong": 8,
+      "tieuDe": "Bàn Ăn Không Có Máy Tính",
+      "keHoach": "Thứ bảy gặp ngoài việc; chia hóa đơn; thừa nhận muốn tìm hiểu, không ép cam kết; cuộc gọi vận hành có người trực nhận."
+    },
+    {
+      "soChuong": 9,
+      "tieuDe": "Ca Làm Ở Một Nơi Khác",
+      "keHoach": "Tuần kế Khang sang cửa hàng mới theo điều động; nhân viên mới Dung quản lý ca; Mai Anh không làm cầu nối miễn phí."
+    },
+    {
+      "soChuong": 10,
+      "tieuDe": "Dòng Cuối Của Báo Cáo",
+      "keHoach": "Báo cáo tách doanh thu, chi phí, cỡ mẫu, lượt quay lại; Hà/Khang bảo vệ dữ liệu; ký thử giới hạn, chưa chứng minh cả chuỗi."
+    },
+    {
+      "soChuong": 11,
+      "tieuDe": "Khi Hai Người Cùng Bận",
+      "keHoach": "Vy vào lớp; Mai Anh phụ trách nhóm thử; Khang thiếu thời gian; nói rõ nhu cầu báo lịch, không đo tình cảm qua trạng thái online."
+    },
+    {
+      "soChuong": 12,
+      "tieuDe": "Phần Việc Được Giao Lại",
+      "keHoach": "Mai Anh giao việc rõ cho Linh thiết kế, cho phép sửa lỗi, chống tái diễn làm thay tất cả; Huy chuyển quyền có giới hạn."
+    },
+    {
+      "soChuong": 13,
+      "tieuDe": "Cuộc Gọi Về Nhà",
+      "keHoach": "Mai Anh và mẹ chốt khoản chống thấm từ báo giá; mẹ tự chọn thợ, không vay thay hay Khang trả hộ; sửa chưa xong."
+    },
+    {
+      "soChuong": 14,
+      "tieuDe": "Một Buổi Chiều Bị Lỡ",
+      "keHoach": "Khang lỡ hẹn vì ca trục trặc, báo trễ; nhận lỗi cụ thể, không mua quà bù; Mai Anh không hủy phần đời riêng."
+    },
+    {
+      "soChuong": 15,
+      "tieuDe": "Chỗ Trống Trong Lịch",
+      "keHoach": "Giữa sáu tuần thử: chốt hạn và cách báo trễ, đặt cuộc hẹn nhỏ; Khang sắp gọi ba; hai người xác nhận đang tìm hiểu độc quyền, chưa sống chung."
+    },
+    {
+      "soChuong": 16,
+      "tieuDe": "Những Điều Cần Nói Sớm",
+      "keHoach": "Thỏa thuận trực ngoài giờ bằng người chịu trách nhiệm và trả công; báo sớm xung đột lịch."
+    },
+    {
+      "soChuong": 17,
+      "tieuDe": "Một Lần Đứng Cạnh",
+      "keHoach": "Một đợt quá tải được xử lý bằng dừng phiếu, không hy sinh giờ nghỉ; hai người hỗ trợ trong phạm vi."
+    },
+    {
+      "soChuong": 18,
+      "tieuDe": "Bản Đề Nghị Tháng Sau",
+      "keHoach": "Thương lượng phí đợt tiếp dựa dữ liệu, không hứa toàn chuỗi."
+    },
+    {
+      "soChuong": 19,
+      "tieuDe": "Ngày Vy Đi Phỏng Vấn",
+      "keHoach": "Vy phỏng vấn vị trí mới dựa khóa học và tự chuẩn bị; bạn chỉ hỗ trợ tập nói."
+    },
+    {
+      "soChuong": 20,
+      "tieuDe": "Đường Về Không Vội",
+      "keHoach": "Mai Anh xin nghỉ đúng quy trình về thăm mẹ, Khang giữ công việc riêng."
+    },
+    {
+      "soChuong": 21,
+      "tieuDe": "Buổi Duyệt Không Có Lối Tắt",
+      "keHoach": "Khách muốn bỏ số xấu; Mai Anh giữ báo cáo đủ, Hà bảo vệ phạm vi; chấp nhận quy mô nhỏ."
+    },
+    {
+      "soChuong": 22,
+      "tieuDe": "Chiếc Ghế Của Trưởng Nhóm",
+      "keHoach": "Kết sáu tuần, đánh giá cụ thể; chức danh/lương chính thức được ghi văn bản, không phép màu tiền bạc."
+    },
+    {
+      "soChuong": 23,
+      "tieuDe": "Một Ca Làm Bình Thường",
+      "keHoach": "Khang chuyển giao được ca cho quản lý có quyền thực, không cần cứu quầy liên tục; nhân viên đủ nghỉ."
+    },
+    {
+      "soChuong": 24,
+      "tieuDe": "Khoản Tiền Gửi Về",
+      "keHoach": "Mai Anh trả nợ theo lịch, lập dự phòng nhỏ; không xóa hết nợ bất ngờ."
+    },
+    {
+      "soChuong": 25,
+      "tieuDe": "Bữa Cơm Với Ba",
+      "keHoach": "Khang chủ động ăn cùng ba, nói chuyện đã bỏ lỡ; ba không đổi hoàn toàn sau một tối."
+    },
+    {
+      "soChuong": 26,
+      "tieuDe": "Người Bạn Cùng Phòng",
+      "keHoach": "Vy nhận việc phù hợp, thống nhất tiền phòng và lịch sống mới; không cắt tình bạn."
+    },
+    {
+      "soChuong": 27,
+      "tieuDe": "Một Lời Hẹn Rõ Ràng",
+      "keHoach": "Hai người chọn tiếp tục yêu với thời gian gặp và quyền nói bận rõ ràng, không cầu hôn giải cứu."
+    },
+    {
+      "soChuong": 28,
+      "tieuDe": "Mái Nhà Qua Mùa Mưa",
+      "keHoach": "Phần chống thấm hoàn tất trong ngân sách, mẹ báo mưa không dột; khoản nợ còn có lịch."
+    },
+    {
+      "soChuong": 29,
+      "tieuDe": "Chiều Thứ Bảy Được Giữ Lại",
+      "keHoach": "Khóa dự án giai đoạn, chốt trách nhiệm tuần sau; giữ thứ bảy trống đã hẹn, không thêm nút thắt."
+    },
+    {
+      "soChuong": 30,
+      "tieuDe": "Thành Phố Còn Một Người Đợi",
+      "keHoach": "Kết thực: Mai Anh có chức danh trả công rõ, mẹ an toàn và lịch trả nợ, Vy việc mới, Khang biết giao ca và hiện diện cùng gia đình; hai người ăn tối tự nguyện không laptop, người đợi có lời hẹn và được báo giờ; không mở serial mới."
+    }
+  ],
+  "resolution": "Kết thực: Mai Anh có chức danh trả công rõ, mẹ an toàn và lịch trả nợ, Vy việc mới, Khang biết giao ca và hiện diện cùng gia đình; hai người ăn tối tự nguyện không laptop, người đợi có lời hẹn và được báo giờ; không mở serial mới."
+}
