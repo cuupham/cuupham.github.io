@@ -1653,6 +1653,36 @@ export const STORY_INFO = {
         "soChuong": 245,
         "tieuDe": "Tem sạch không che được dòng thiếu",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Giờ thật ở mặt sau biên nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Thanh gỗ phải chờ người nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Cuộc hẹn không phải ca trực",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Một dấu niêm còn nguyên",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Ca đầu dưới mái đã nhận",
+        "arc": "arc-09"
       }
     ]
   }
