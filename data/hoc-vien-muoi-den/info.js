@@ -2252,6 +2252,66 @@ export const STORY_INFO = {
         "soChuong": 340,
         "tieuDe": "Sổ mở mà kho vẫn riêng",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-341",
+        "soChuong": 341,
+        "tieuDe": "Dấu xét không đi qua khoảng thấp",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-342",
+        "soChuong": 342,
+        "tieuDe": "Giờ trên bến không phải giờ trong kho",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-343",
+        "soChuong": 343,
+        "tieuDe": "Người cầm tờ sửa được giữ lời hỏi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-344",
+        "soChuong": 344,
+        "tieuDe": "Khoảng giống nhau cần người nhận khác nhau",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-345",
+        "soChuong": 345,
+        "tieuDe": "Một phiên trống không gọi tên người nghỉ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Giá của một bàn có người ngồi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Tờ nhận đứng cạnh điều còn giữ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Bàn giao bắt đầu bằng một câu không biết",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Chữ ký giữ cửa nào được mở",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Người nhận bìa vẫn còn quyền hỏi",
+        "arc": "arc-12"
       }
     ]
   }
