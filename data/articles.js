@@ -5,6 +5,34 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tat-tu-dong-cap-nhat-ung-dung",
+    "title": "Tắt tự động cập nhật ứng dụng: khi nào nên tắt, khi nào nên để",
+    "date": "2026-12-03",
+    "category": "Công nghệ",
+    "excerpt": "Khi nào nên tắt tự động cập nhật ứng dụng? Xem cách chỉnh trên iPhone và Android để chọn lúc cài bản mới hoặc chỉ cập nhật qua Wi-Fi.",
+    "slug": "bai-viet-tat-tu-dong-cap-nhat-ung-dung",
+    "href": "/bai-viet/bai-viet.html?bai=tat-tu-dong-cap-nhat-ung-dung",
+    "body": [
+      "<p>Nên để ứng dụng tự cập nhật qua Wi-Fi để sớm nhận bản vá bảo mật và bản sửa lỗi. Hãy cân nhắc tắt tạm thời nếu máy sắp hết chỗ hoặc bạn muốn chọn thời điểm chuyển sang phiên bản mới.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp điện thoại trên bàn gỗ cạnh dây sạc vào buổi tối, màn hình hiển thị công tắc cập nhật và biểu tượng Wi-Fi đơn giản, ánh đèn vàng dịu, không chữ và không logo\"><figcaption>Điện thoại có thể chờ kết nối Wi-Fi để cập nhật.</figcaption></figure>",
+      "<h2>Cập nhật tự động có lợi gì?</h2>",
+      "<p>Cập nhật tự động giúp bạn nhận bản sửa lỗi và bản vá lỗ hổng sớm hơn. Máy thường cập nhật vào ban đêm khi đang sạc và không được sử dụng. Chế độ chỉ qua Wi-Fi phù hợp nếu bạn muốn tiết kiệm dữ liệu di động.</p>",
+      "<h2>Tắt cập nhật khi nào?</h2>",
+      "<p>Tắt tạm thời có ích khi bạn cần chuẩn bị trước khi cài bản mới, chẳng hạn dọn chỗ cho bản tải xuống. Nếu chỉ muốn trì hoãn bản cập nhật của một ứng dụng, trên Android bạn có thể chỉnh riêng ứng dụng đó.</p>",
+      "<ul><li>Một bản cập nhật có thể nặng vài trăm MB. Nếu chỉ lo tốn dữ liệu di động, hãy ưu tiên Wi-Fi.</li><li>Khi bộ nhớ gần đầy, bạn có thể tạm hoãn bản cập nhật lớn cho đến khi dọn được chỗ.</li><li>Giao diện có thể đổi hoặc một tính năng có thể biến mất. Hãy chọn lúc bạn sẵn sàng làm quen với phiên bản mới.</li></ul>",
+      "<h2>Cài đặt trên iPhone và Android</h2>",
+      "<p>Tên các mục có thể hơi khác tùy phiên bản iOS hoặc Android. Trên iPhone, mở Cài đặt → Ứng dụng → App Store rồi tắt Cập nhật ứng dụng. Nếu Cài đặt có sẵn mục App Store, bạn có thể mở thẳng mục đó.</p>",
+      "<p>Nếu chỉ muốn tránh dùng dữ liệu di động trên iPhone, hãy giữ mục Cập nhật ứng dụng bật. Trong cài đặt App Store, tìm phần Dữ liệu di động rồi tắt Tải về tự động để máy chờ kết nối Wi-Fi.</p>",
+      "<ol><li>Trên Android, mở Cửa hàng Play và chạm vào ảnh hồ sơ.</li><li>Vào Cài đặt → Tùy chọn ưu tiên về mạng → Tự động cập nhật ứng dụng.</li><li>Chọn Không tự động cập nhật ứng dụng để tắt. Chọn Chỉ qua Wi-Fi để máy cập nhật khi có Wi-Fi.</li></ol>",
+      "<p>Để chỉnh riêng một ứng dụng trên Android, chạm ảnh hồ sơ trong Cửa hàng Play và mở Quản lý ứng dụng và thiết bị. Trong thẻ Quản lý, mở ứng dụng cần chỉnh. Chạm nút ba chấm rồi bật hoặc tắt mục cập nhật tự động.</p>",
+      "<h2>Cập nhật thủ công sau khi tắt</h2>",
+      "<p>Ứng dụng sẽ giữ nguyên phiên bản hiện tại cho đến khi bạn tự cập nhật. Khi cửa hàng báo có bản mới, bạn có thể chọn lúc thuận tiện để cài. Hãy kiểm tra đều đặn, chẳng hạn mỗi tuần, để giảm thời gian chờ nhận bản vá bảo mật.</p>",
+      "<p>Trên Android, các bản vá bảo mật hệ thống được xử lý riêng với bản cập nhật ứng dụng trong Cửa hàng Play. Tắt cập nhật tự động trong cửa hàng vẫn cho phép điện thoại nhận các bản vá hệ thống.</p>",
+      "<h2>Bắt đầu với lý do muốn tắt</h2>",
+      "<p>Nếu thiếu chỗ cho bản cập nhật, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai\">dọn bộ nhớ điện thoại</a> trước. Nếu điều làm bạn phiền là các thông báo hiện lên, xem cách <a href=\"/bai-viet/bai-viet.html?bai=tat-thong-bao-dien-thoai\">tắt thông báo điện thoại</a> để chỉnh những ứng dụng hay làm gián đoạn bạn.</p>"
+    ]
+  },
+  {
     "id": "xem-phim-bo-cuoi-tuan",
     "title": "Xem phim bộ cuối tuần: chọn sao cho không bỏ dở",
     "date": "2026-12-03",
