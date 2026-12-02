@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "don-email-cu",
+    "title": "Dọn email cũ: nên xóa gì cho nhẹ hộp thư?",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Tìm và xóa email cũ theo nhóm trong Gmail, ưu tiên thư nặng khi gần đầy dung lượng. Lưu trữ thư còn cần và lọc thư mới.",
+    "slug": "bai-viet-don-email-cu",
+    "href": "/bai-viet/bai-viet.html?bai=don-email-cu",
+    "body": [
+      "<p>Dọn email cũ bằng cách xóa theo nhóm, bắt đầu từ thư quảng cáo hết hạn hoặc thư đính kèm tệp lớn đã có bản lưu. Hãy lưu trữ thư còn cần tra cứu để hộp thư đến gọn hơn. Nếu Gmail báo sắp đầy, ưu tiên tìm những thư nặng có thể xóa.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, màn hình laptop hiển thị danh sách email với vài thư được đánh dấu chọn, biểu tượng kẹp giấy và thùng rác, không chữ và không logo\"><figcaption>Chọn một nhóm email trước khi xóa.</figcaption></figure>",
+      "<h2>Chọn thư xóa hoặc lưu trữ</h2>",
+      "<p>Hãy xóa thư khi việc liên quan đã xong và bạn chắc mình sẽ không cần tra cứu nữa. Với hóa đơn còn hạn bảo hành hoặc thư xác nhận của chuyến đi sắp tới, hãy giữ lại và gắn nhãn để dễ tìm.</p>",
+      "<p>Thư được lưu trữ sẽ rời hộp thư đến và vẫn nằm trong mục Tất cả thư. Gmail vẫn tính dung lượng của thư đó. Thư đã xóa vào Thùng rác, nơi bạn có thể khôi phục thư trước khi Gmail tự xóa vĩnh viễn sau 30 ngày.</p>",
+      "<h2>Xóa hàng loạt bằng tìm kiếm</h2>",
+      "<p>Trên Gmail ở máy tính, hãy thu hẹp kết quả bằng một nhóm thư, mốc thời gian hoặc dung lượng. Dùng các lệnh dưới đây trong ô tìm kiếm, rồi mở thử vài thư để xem kết quả có đúng nhóm bạn muốn dọn không.</p>",
+      "<ul><li><code>category:promotions older_than:1y</code> tìm thư trong mục Quảng cáo đã hơn một năm.</li><li><code>older_than:2y has:attachment</code> tìm thư hơn hai năm có tệp đính kèm.</li><li><code>has:attachment larger:10M</code> tìm thư có tệp đính kèm và dung lượng thư trên 10 MB.</li></ul>",
+      "<ol><li>Chọn ô trên đầu danh sách để đánh dấu các thư trên trang hiện tại.</li><li>Nếu Gmail hiện tùy chọn chọn tất cả cuộc trò chuyện khớp tìm kiếm, chỉ dùng khi đã rà kỹ phạm vi.</li><li>Bỏ chọn thư cần giữ, kiểm tra lại số thư đã chọn rồi bấm biểu tượng Xóa.</li></ol>",
+      "<h2>Giải phóng dung lượng Gmail</h2>",
+      "<p>Tài khoản Google cá nhân có tối đa 15 GB dung lượng miễn phí dùng chung cho Gmail, Drive và Google Photos. Thư trong Thùng rác và Thư rác vẫn chiếm chỗ. Nếu cần lấy lại dung lượng ngay, hãy rà hai mục này trước khi dọn trống, vì thư bị xóa vĩnh viễn sẽ không khôi phục được.</p>",
+      "<h2>Hủy đăng ký và lọc thư</h2>",
+      "<p>Với bản tin từ người gửi bạn nhận ra, hãy mở thư và chọn Hủy đăng ký cạnh tên người gửi nếu nút này xuất hiện. Có thể mất vài ngày để thư ngừng tới. Cuối tuần, dành vài phút xem còn bản tin nào bạn thường bỏ qua để hủy tiếp.</p>",
+      "<p>Với thư định kỳ vẫn cần giữ, hãy mở tùy chọn tìm kiếm và điền địa chỉ người gửi. Xem trước kết quả, rồi chọn Tạo bộ lọc và đặt hành động Áp dụng nhãn. Bạn có thể đặt nhãn theo việc cần tra cứu, chẳng hạn Biên nhận.</p>",
+      "<h2>Bắt đầu với một nhóm thư</h2>",
+      "<p>Hôm nay, hãy thử dọn thư của một người gửi quen và kiểm tra lại Thùng rác sau khi xóa. Nếu điện thoại cũng báo đầy, xem <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai\">cách dọn bộ nhớ điện thoại</a> để xử lý phần dung lượng trên máy.</p>"
+    ]
+  },
+  {
     "id": "doc-tho-truoc-khi-ngu",
     "title": "Đọc thơ trước khi ngủ: chọn tập nào ngắn gọn",
     "date": "2026-12-02",
