@@ -2282,6 +2282,36 @@ export const STORY_INFO = {
         "soChuong": 345,
         "tieuDe": "Khoảng chờ được trả công",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Chỗ đặt một bó sợi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Bài làm không có người nhắc",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Lượt hàng giữa hai cơn gió",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Mô hình đứng trên bàn",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Tiền về sau chuyến hàng",
+        "arc": "arc-12"
       }
     ]
   }
