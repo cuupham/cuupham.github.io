@@ -1552,6 +1552,36 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Tên lớp trên tấm bảng cũ",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Lượt đo khi người quen nghỉ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chỗ nhận ở cuối nét mực",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Bản quyết định đọc giữa ban ngày",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Chiếc thước ở quầy thứ ba",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Tờ lịch sau ngày khóa sổ",
+        "arc": "arc-08"
       }
     ]
   }
