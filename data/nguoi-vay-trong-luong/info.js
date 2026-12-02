@@ -1552,6 +1552,36 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Bậc thấp hơn một cửa sổ",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Nước qua chân đỡ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Tiếng chạm không vang xa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Tên người giữ biểu thu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Chiếc cúc cài bằng tay phải",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Người về bằng chiếc cầu thấp",
+        "arc": "arc-08"
       }
     ]
   }
