@@ -1648,6 +1648,36 @@ export const STORY_INFO = {
         "soChuong": 245,
         "tieuDe": "Một chuyến được nhận",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Ghế nhìn thẳng mặt thước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Số mới không che số cũ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Bài học của người giữ kho",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Tờ giấy qua cửa quầy",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Người dạy nhận bản sửa",
+        "arc": "arc-09"
       }
     ]
   }
