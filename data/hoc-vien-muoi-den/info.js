@@ -2424,6 +2424,36 @@ export const STORY_INFO = {
         "soChuong": 365,
         "tieuDe": "Chữ ký chỉ nhận hai buổi",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Buổi khô có một lượng thật",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Kim chỉ cao khi sợi lưới còn ướt",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Những phút không được điền từ trí nhớ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Lượt sớm được trả về người chọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Một ô trưa trên lịch mùa ẩm",
+        "arc": "arc-13"
       }
     ]
   }
