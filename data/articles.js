@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sach-giay-hay-sach-dien-tu",
+    "title": "Đọc sách giấy hay sách điện tử cho hợp thói quen?",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Sách giấy tiện khi cần tập trung và ghi bên lề. Sách điện tử hợp lúc đi lại hoặc cần tìm nhanh một đoạn đã đọc.",
+    "slug": "bai-viet-sach-giay-hay-sach-dien-tu",
+    "href": "/bai-viet/bai-viet.html?bai=sach-giay-hay-sach-dien-tu",
+    "body": [
+      "<p>Chọn sách giấy nếu bạn hay đọc ở nhà và muốn để điện thoại sang một bên. Chọn sách điện tử nếu bạn thường đọc lúc đi lại hoặc cần tìm nhanh một đoạn đã đọc. Bạn có thể dùng cả hai, tùy cuốn sách và chỗ đọc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, sách giấy mở có ghi chú bằng bút chì bên lề, đặt cạnh máy đọc sách màn hình mực điện tử trên bàn gỗ, không chữ rõ và không logo\"><figcaption>Ghi chú bên lề sách giấy và đọc trên máy mực điện tử.</figcaption></figure>",
+      "<h2>Tập trung và đọc hiểu</h2>",
+      "<p>Theo phân tích của Delgado và cộng sự, điểm đọc hiểu trên giấy nhỉnh hơn một chút, nhất là khi bị giới hạn thời gian. Lợi thế xuất hiện với văn bản cung cấp thông tin. Với văn bản kể chuyện, chênh lệch chưa rõ. Kết quả đo mức độ đọc hiểu, còn khả năng ghi nhớ lâu dài vẫn là câu hỏi mở.</p>",
+      "<p>Sách giấy hợp khi bạn hay bỏ dở một đoạn để xem tin nhắn. Một phân tích tổng hợp về đọc số ghi nhận điểm đọc hiểu thấp hơn khi có yếu tố gây xao nhãng. Nếu đọc trên điện thoại, hãy tắt thông báo trước khi mở sách.</p>",
+      "<h2>Độ dễ chịu khi đọc lâu</h2>",
+      "<p>Trong một thử nghiệm năm 2013 với 12 người, người đọc thấy mỏi mắt hơn sau buổi đọc dài trên mẫu máy LCD được thử. Tần suất chớp mắt cũng giảm nhiều hơn so với lúc đọc trên mẫu máy mực điện tử hoặc trên giấy. Kết quả giới hạn ở các thiết bị được thử.</p>",
+      "<p>Nếu chữ in nhỏ khiến bạn phải nheo mắt, hãy thử bản điện tử có thể tăng cỡ chữ. Google Play Sách cho phép chỉnh cỡ chữ với bản có văn bản tự dàn trang. Hãy mở thử vài trang vì bản giữ nguyên bố cục có thể thiếu tùy chọn này.</p>",
+      "<h2>Mang theo và ghi chú</h2>",
+      "<p>Một chiếc điện thoại có thể chứa nhiều cuốn để bạn đổi sách giữa chuyến đi. Apple Books cho tải sách về đọc ngoại tuyến và tìm từ trong sách. Google Play Sách cho mở lại ghi chú từ mục lục, tiện khi cần xem mình đã ghi gì ở chương trước.</p>",
+      "<ul><li>Đi xe buýt thường xuyên, hãy tải sẵn cuốn đang đọc để mở ngay cả khi mất mạng.</li><li>Cần tìm lại một chi tiết, hãy thử tìm theo tên nhân vật hoặc một cụm từ bạn còn nhớ.</li><li>Thích gạch chân và viết câu hỏi ngay cạnh đoạn khó, hãy chọn bản giấy có lề đủ rộng.</li></ul>",
+      "<h2>Chi phí theo số cuốn</h2>",
+      "<p>So giá hai bản của những cuốn bạn định đọc, rồi xem có thể mượn hoặc mua sách giấy cũ hay không. Nếu đã có điện thoại, bạn có thể thử đọc trên máy đó trước. Nếu định mua máy đọc sách riêng, hãy cộng giá máy vào tổng tiền sách.</p>",
+      "<h2>Chọn theo chỗ bạn đọc</h2>",
+      "<p>Hãy chọn một cuốn theo nơi bạn sẽ đọc nó nhiều nhất, chẳng hạn ở bàn học hoặc trên xe buýt. Khi đã chọn được bản dễ đọc ở đó, bạn có thể thử <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">cách đọc mỗi ngày 20 phút</a> để duy trì nhịp đọc.</p>"
+    ]
+  },
+  {
     "id": "tai-nghe-khong-day",
     "title": "Tai nghe không dây: chọn sao cho vừa tai, đủ pin",
     "date": "2026-12-02",
