@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "don-tu-lanh-cuoi-tuan",
+    "title": "Dọn tủ lạnh cuối tuần: bỏ gì, giữ gì, xếp ở đâu?",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Kiểm tra hạn dùng và ngày nấu để biết món nào nên bỏ, món nào cần ăn sớm. Xếp đồ sống xuống kệ dưới cùng và lau ngay chỗ có nước rỉ.",
+    "slug": "bai-viet-don-tu-lanh-cuoi-tuan",
+    "href": "/bai-viet/bai-viet.html?bai=don-tu-lanh-cuoi-tuan",
+    "body": [
+      "<p>Khi dọn tủ lạnh cuối tuần, bỏ món đã quá hạn sử dụng và thức ăn thừa đã để quá thời gian bảo quản. Đưa món còn dùng được lên trước để ăn sớm, rồi cất thịt cá sống trong hộp kín ở kệ thấp nhất để tránh nước rỉ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, ngăn mát mở cửa với hộp thức ăn chín đậy nắp ở kệ trên, hộp kín đựng thịt sống ở kệ thấp nhất và rau trong ngăn riêng, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thức ăn chín và thịt sống được xếp riêng.</figcaption></figure>",
+      "<h2>Kiểm tra hạn trên nhãn</h2>",
+      "<p>Bỏ thực phẩm đã quá hạn sử dụng, kể cả khi món vẫn có vẻ tươi và mùi vẫn bình thường. Theo cách ghi nhãn của Anh, “use by” là mốc an toàn và “best before” là mốc chất lượng. Món qua mốc “best before” có thể vẫn dùng được nếu đã bảo quản đúng và chưa có dấu hiệu hỏng.</p>",
+      "<p>Với bao bì đã mở, kiểm tra nhãn xem có hướng dẫn dùng hết trong bao lâu sau khi mở. Ghi ngày mở ngay lên nắp để lần sau biết còn bao lâu. Bỏ món có dấu hiệu hỏng như mốc hoặc mùi lạ.</p>",
+      "<h2>Tính ngày cho đồ ăn thừa</h2>",
+      "<p>Theo Cơ quan Tiêu chuẩn Thực phẩm Anh, hãy chia thức ăn thừa thành phần nhỏ và cất lạnh trong vòng 1–2 giờ. Dùng đồ thừa để ngăn mát trong vòng 48 giờ, hoặc cấp đông sớm nếu chưa định ăn. Riêng cơm chín nên được làm nguội nhanh, lý tưởng trong một giờ, và giữ trong ngăn mát tối đa một ngày.</p>",
+      "<p>Ghi tên món và ngày nấu lên hộp ngay khi cất để dễ tính thời gian. Với món có hướng dẫn riêng, kiểm tra nhãn hoặc hướng dẫn bảo quản của món đó. Nếu không nhớ món dễ hỏng đã để bao lâu, hãy bỏ thay vì nếm thử.</p>",
+      "<h2>Xếp riêng đồ sống và chín</h2>",
+      "<p>Dùng nhiệt kế tủ lạnh để kiểm tra ngăn mát ở mức 4 °C hoặc thấp hơn. Chừa khoảng trống giữa các hộp để khí lạnh lưu thông. Xếp đồ còn dùng được theo từng khu để dễ lấy và hạn chế nước từ đồ sống nhỏ vào thức ăn chín.</p>",
+      "<ul><li>Kệ trên dành cho đồ chín đậy kín. Đưa hộp cần ăn sớm ra phía trước.</li><li>Kệ thấp nhất dành cho thịt, cá sống trong hộp kín chống rò.</li><li>Ngăn rau dành cho rau quả cần giữ lạnh, tách khỏi đồ sống dễ rỉ nước.</li><li>Giữ trứng trong hộp gốc trên kệ trong tủ vì cánh cửa ấm hơn.</li></ul>",
+      "<h2>Lau kệ và xử lý mùi</h2>",
+      "<p>Khi tủ có mùi lạ, tìm món đã hỏng hoặc chỗ bị rò rồi xử lý ngay. Lau vết đổ bằng nước ấm pha nước rửa chén, sau đó lau lại bằng khăn sạch ẩm. Nếu cần tháo kệ hoặc ngăn kéo để rửa, xem hướng dẫn vệ sinh của tủ.</p>",
+      "<ol><li>Trước khi đi chợ cuối tuần, rà hạn trên nhãn và ngày nấu ghi trên hộp.</li><li>Lau kệ bẩn và xem nhiệt kế ngăn mát.</li><li>Đưa món cần dùng sớm ra trước, rồi ghi những thứ thực sự cần mua.</li></ol>",
+      "<h2>Lên món từ đồ còn dùng</h2>",
+      "<p>Chọn một món còn trong thời gian bảo quản để dùng cho bữa kế tiếp. Nếu đang lên thực đơn sáng đầu tuần, xem gợi ý <a href=\"/bai-viet/bai-viet.html?bai=an-sang-nhanh-du-chat\">ăn sáng nhanh và đủ chất</a> rồi ghi những nguyên liệu còn thiếu vào danh sách đi chợ.</p>"
+    ]
+  },
+  {
     "id": "man-hinh-dien-thoai-nut",
     "title": "Màn hình điện thoại bị nứt: nên sửa hay thay máy?",
     "date": "2026-12-02",
