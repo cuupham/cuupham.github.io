@@ -44,6 +44,11 @@ export const STORY_INFO = {
       { id: 'chuong-8', soChuong: 8, tieuDe: "Tên ở mặt sau tấm ảnh" },
       { id: 'chuong-9', soChuong: 9, tieuDe: "Mười phút không có tiếng gọi" },
       { id: 'chuong-10', soChuong: 10, tieuDe: "Bản vẽ thiếu đường về" },
+      { id: 'chuong-11', soChuong: 11, tieuDe: "Người giữ sổ điểm danh" },
+      { id: 'chuong-12', soChuong: 12, tieuDe: "Một cái tên được gọi hai lần" },
+      { id: 'chuong-13', soChuong: 13, tieuDe: "Vết nứt dưới nhà thể chất" },
+      { id: 'chuong-14', soChuong: 14, tieuDe: "Lời khai của người mở cửa" },
+      { id: 'chuong-15', soChuong: 15, tieuDe: "Không ai đứng làm vật đổi" },
     ],
   },
 };
