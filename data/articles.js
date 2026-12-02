@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "xem-trien-lam-lan-dau",
+    "title": "Xem triển lãm lần đầu: đi sao cho không ngợp",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn vài tác phẩm để xem kỹ, đọc nhãn theo điều bạn tò mò và nghỉ khi bắt đầu mất tập trung trong buổi triển lãm đầu tiên.",
+    "slug": "bai-viet-xem-trien-lam-lan-dau",
+    "href": "/bai-viet/bai-viet.html?bai=xem-trien-lam-lan-dau",
+    "body": [
+      "<p>Lần đầu đi xem triển lãm, hãy bắt đầu ở một phòng và chọn vài tác phẩm khiến bạn muốn dừng lại. Nhìn tác phẩm trước, rồi đọc nhãn hoặc nghe thuyết minh nếu còn điều tò mò. Khi chân mỏi hoặc mắt bắt đầu lướt qua mọi thứ, hãy ngồi nghỉ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một khách xem đứng trước bức tranh lớn với nhãn nhỏ bên cạnh, ghế nghỉ ở phía cuối phòng triển lãm, ánh sáng dịu, không chữ và không logo\"><figcaption>Một khách xem dừng lại trước bức tranh trong phòng triển lãm.</figcaption></figure>",
+      "<h2>Chọn một phòng để bắt đầu</h2>",
+      "<p>Nếu có sơ đồ ở lối vào, hãy chọn phòng có chủ đề khiến bạn tò mò nhất. Bạn có thể dành khoảng 45 phút cho lần đầu, kể cả lúc nghỉ. Coi đó là khoảng thời gian để sắp xếp buổi đi và điều chỉnh theo sức mình.</p>",
+      "<p>Khi vào phòng, đi một vòng ngắn để biết có gì rồi dừng ở một tác phẩm thu hút bạn. Có thể đó là bức ảnh làm bạn nhớ một nơi quen. Nếu vẫn muốn nhìn thêm, cứ ở lại với tác phẩm đó trước khi đi tiếp.</p>",
+      "<h2>Nhìn kỹ rồi đọc nhãn</h2>",
+      "<p>Hãy thử dành vài phút cho tác phẩm đầu tiên bạn chọn. Với một bức tranh, bạn có thể đứng lùi để nhìn toàn cảnh rồi đổi góc nếu ánh đèn làm lóa. Đọc nhãn khi bạn có một câu hỏi cụ thể về thứ đang nhìn.</p>",
+      "<ol><li>Để ý mắt bạn dừng ở đâu đầu tiên.</li><li>Đọc tên tác phẩm và tìm trên nhãn thông tin giúp trả lời điều bạn thắc mắc.</li><li>Nhìn lại tác phẩm để xem chi tiết nào rõ hơn sau khi đọc.</li></ol>",
+      "<h2>Nghe thuyết minh theo tác phẩm</h2>",
+      "<p>Nếu có thuyết minh, hãy thử một đoạn ở tác phẩm bạn muốn hiểu thêm. Tùy nơi, bạn có thể quét mã QR hoặc nhập số ghi trên nhãn. Dùng tai nghe và thử nhìn lại chi tiết vừa được nhắc đến trước khi chuyển sang tác phẩm khác.</p>",
+      "<ul><li>Xem biển của từng phòng trước khi chụp và tắt đèn flash nếu được phép chụp.</li><li>Chỉ chạm vào tác phẩm khi có biển mời tương tác.</li><li>Nói nhỏ và để điện thoại ở chế độ im lặng trong phòng trưng bày.</li></ul>",
+      "<h2>Nghỉ khi bắt đầu xem lướt</h2>",
+      "<p>Nếu đọc lại một dòng mà vẫn khó tập trung hoặc thấy chân mỏi, hãy tìm ghế hay hỏi nhân viên chỗ ngồi yên. Sau khi nghỉ, thử quay lại một tác phẩm bạn còn nhớ. Nếu vẫn thấy mệt, bạn có thể kết thúc buổi xem ở đó.</p>",
+      "<h2>Giữ lại một điều đáng nhớ</h2>",
+      "<p>Trước khi về, ghi tên một tác phẩm và một chi tiết bạn muốn kể lại. Khi muốn tìm thêm một hoạt động văn hóa cho buổi rảnh tiếp theo, bạn có thể ghé <a href=\"/bai-viet/\">danh sách bài viết của Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "chon-giay-luoi-di-lam",
     "title": "Chọn giày lười đi làm: thoải mái mà vẫn lịch sự",
     "date": "2026-12-02",
