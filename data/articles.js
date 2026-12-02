@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-chan-ga-goi-mua-lanh",
+    "title": "Chọn chăn ga gối mùa lạnh: ấm mà không bí",
+    "date": "2026-12-03",
+    "category": "Đời sống",
+    "excerpt": "Chọn ruột chăn theo độ ấm, ga theo cảm giác trên da và gối theo tư thế ngủ. Thêm một lớp chăn rời để dễ điều chỉnh khi phòng lạnh hơn.",
+    "slug": "bai-viet-chon-chan-ga-goi-mua-lanh",
+    "href": "/bai-viet/bai-viet.html?bai=chon-chan-ga-goi-mua-lanh",
+    "body": [
+      "<p>Chọn chăn ga gối mùa lạnh theo nhiệt độ phòng và cảm giác của bạn khi ngủ. Chăn đủ ấm, ga dễ chịu trên da và gối hợp tư thế giúp bạn nằm thoải mái hơn. Nếu độ lạnh thay đổi giữa các đêm, một lớp chăn rời giúp bạn dễ điều chỉnh.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang về phòng ngủ mùa lạnh, giường trải ga màu kem, có hai chiếc gối và một lớp chăn mỏng gấp ngang chân giường, ánh sáng dịu từ cửa sổ, không chữ và không logo\"><figcaption>Chăn mỏng ở chân giường để kéo lên khi cần.</figcaption></figure>",
+      "<h2>Ruột chăn theo độ ấm</h2>",
+      "<p>Nếu nhãn ghi chỉ số tog, hãy đọc nó như thước đo độ ấm, tách biệt với trọng lượng chăn. Hãy nghĩ đến những đêm gần đây trong chính phòng ngủ của mình. Nếu thường thấy nóng dưới chăn đang dùng, bạn có thể thử mức ấm thấp hơn.</p>",
+      "<p>Ruột lông tơ giữ ấm tốt ngay cả khi nhẹ. Ruột sợi tổng hợp thường dễ chăm sóc hơn. Hãy đọc nhãn để biết ruột chăn có thể giặt máy và sấy máy hay không. Chờ ruột chăn khô hẳn rồi mới cất.</p>",
+      "<h2>Ga theo cảm giác trên da</h2>",
+      "<p>Khi chọn ga, hãy để ý bạn thích mặt vải mát hay mịn. Nếu được xem mẫu, hãy sờ vải để nhận ra bề mặt có hợp với mình không.</p>",
+      "<ul><li>Vải lanh từ cây lanh có cảm giác thoáng và bề mặt hơi sần.</li><li>Ga cotton dệt percale cho cảm giác mát và thoáng.</li><li>Ga cotton dệt sateen có mặt vải mịn hơn và kiểu dệt dày hơn percale.</li></ul>",
+      "<p>Với ga được giới thiệu là vải tre, hãy đọc mục thành phần sợi trên nhãn. Tên gọi ấy có thể chỉ sợi viscose làm từ tre.</p>",
+      "<h2>Gối theo tư thế ngủ</h2>",
+      "<p>Nếu thường nằm sấp, hãy thử gối thấp và mềm hơn. Nếu thường nằm nghiêng, hãy thử gối chắc hơn để đỡ đầu. Khi thử gối, hãy nằm theo tư thế bạn hay dùng lúc ngủ để xem có dễ chịu không.</p>",
+      "<h2>Lớp chăn thêm khi lạnh</h2>",
+      "<p>Nếu hay thấy lạnh về đêm, hãy đặt một lớp chăn mỏng lên trên chăn chính. Gấp lớp này ở chân giường khi thấy đủ ấm để tiện kéo lên lúc cần. Nếu thấy bí, bạn có thể bỏ riêng lớp thêm.</p>",
+      "<h2>Bắt đầu từ món cần đổi</h2>",
+      "<p>Hãy thử đổi món khiến bạn khó chịu nhất khi nằm rồi xem mình ngủ có dễ chịu hơn không. Nếu cũng muốn điều chỉnh giờ đi ngủ, xem <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">cách giữ giờ ngủ và giờ thức đều đặn</a>.</p>"
+    ]
+  },
+  {
     "id": "don-bo-nho-dam-may",
     "title": "Dọn bộ nhớ đám mây: xóa gì cho nhẹ tài khoản",
     "date": "2026-12-02",
