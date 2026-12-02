@@ -5,6 +5,30 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tin-cong-nghe-giua-thang-12",
+    "title": "Tin công nghệ giữa tháng 12",
+    "date": "2026-12-02",
+    "category": "Tin tức & xu hướng",
+    "excerpt": "Bản tin ngày 2/12 điểm qua mô hình Ergo của Amazon, bộ nhớ cho robot của MIT và Carnegie Mellon, cùng mục Yêu thích mới của Google.",
+    "slug": "bai-viet-tin-cong-nghe-giua-thang-12",
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12",
+    "body": [
+      "<p>Bản tin chốt ngày 2/12/2026 ghi nhận ba cập nhật dành cho những người viết phần mềm, nghiên cứu robot và đọc tin trên Google. Amazon công bố mô hình Ergo, nhóm MIT và Carnegie Mellon thử cách cho robot ghi nhớ, còn Google gom các nguồn theo dõi vào Favorites.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa biên tập nằm ngang, cánh tay robot đặt khối lập phương vào ngăn kéo, cạnh một chip xử lý và màn hình có biểu tượng ngôi sao, không chữ.\"><figcaption>Robot, chip AI và nguồn tin yêu thích.</figcaption></figure>",
+      "<h2>Amazon mở trọng số Ergo</h2>",
+      "<p>Ngày 1/12, Amazon công bố Ergo, một mô hình AI dành cho phát triển phần mềm và công việc nhiều bước. Việc công bố trọng số cho phép nhóm kỹ thuật tự chạy mô hình trên phần cứng phù hợp hoặc tùy chỉnh bằng dữ liệu của mình. <a href=\"https://www.aboutamazon.com/amazon-ergo\">Thông báo của Amazon</a>.</p>",
+      "<p>Trên Amazon Bedrock, hãng công bố tốc độ hơn 400 token đầu ra mỗi giây khi chạy bằng Trainium3. Bản Turbo chạy trên Trainium3 kết hợp chip dùng bộ nhớ SRAM, đạt 2.200 token đầu ra mỗi giây theo Amazon. Turbo đang mở thử nghiệm giới hạn và Amazon sẽ công bố giá sau.</p>",
+      "<h2>Robot nhớ chi tiết cần dùng</h2>",
+      "<p>MIT CSAIL giới thiệu Workspace Models ngày 1/12, công trình của các nhà nghiên cứu MIT và Carnegie Mellon. Khi huấn luyện, mô hình thị giác và ngôn ngữ chọn những chi tiết đáng nhớ từ các quan sát. Mô hình nhỏ học cách giữ lại chi tiết ấy để robot chọn động tác tiếp theo. <a href=\"https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201\">Bài viết của MIT CSAIL</a>.</p>",
+      "<p>Trong các thử nghiệm mô phỏng và trên cánh tay robot thật, hệ thống gắp và cất các khối lập phương thành công khoảng 92% số lần. Kết quả cao hơn khoảng 25 điểm phần trăm so với cách tốt thứ hai trong thử nghiệm. Cách đó dùng một tác nhân AI để tra cứu các khung hình quan trọng.</p>",
+      "<h2>Google gom nguồn yêu thích</h2>",
+      "<p>Ngày 1/12, Google giới thiệu Favorites, gộp nguồn ưu tiên trên Search với các trang đã theo dõi trên Discover. Các lựa chọn trước đó tự động chuyển sang Favorites. Một nguồn đã chọn có thể xuất hiện ở Tin bài hàng đầu, trong các tính năng AI của Search và trên Discover. <a href=\"https://blog.google/products-and-platforms/products/search/discovery-updates-insights/\">Thông báo của Google</a>.</p>",
+      "<p>Google cũng bổ sung dữ liệu cho chủ trang trong Search Console. Báo cáo hiển thị lượt nhấp và tỷ lệ nhấp cùng số lần hiển thị của các tính năng AI trong Search, gồm AI Overviews và AI Mode. Chủ trang có thể dùng các chỉ số đó để xem người đọc có mở liên kết từ kết quả AI hay không.</p>",
+      "<h2>Đọc thêm trên Tobirift</h2>",
+      "<p>Nếu quan tâm đến tác động của AI với nội dung trên mạng, bạn có thể đọc bài <a href=\"/bai-viet/bai-viet.html?bai=ai-doi-cach-doc-va-viet\">AI đổi cách đọc và viết</a>. Các chủ đề khác có trong <a href=\"/bai-viet/\">mục Bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "tu-do-mua-lanh",
     "title": "Tủ đồ mùa lạnh: giữ ấm mà vẫn gọn gàng",
     "date": "2026-12-02",
@@ -765,9 +789,9 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 780 chương. Cả 9 truyện đều đang ra: 6 truyện có 1 tập, 1 truyện có 8 tập, 2 truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 780 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, một truyện có 8 tập, hai truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">Cả 9 truyện đều đang ra — 6 truyện 1 tập, 1 truyện 8 tập, 2 truyện 9 tập.</aside>",
+      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, một truyện 8 tập, hai truyện 9 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
       "<p>Chín truyện, tám thể loại — mỗi truyện một câu chuyện riêng.</p>",
       "<ul><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
