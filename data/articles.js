@@ -5,6 +5,35 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "kiem-tra-pin-laptop",
+    "title": "Kiểm tra pin laptop: biết khi nào cần thay",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Đọc báo cáo dung lượng pin trên Windows và xem số chu kỳ trên Mac. Cân nhắc thay khi thời lượng pin không còn đủ dùng và ngừng dùng máy nếu nghi pin phồng.",
+    "slug": "bai-viet-kiem-tra-pin-laptop",
+    "href": "/bai-viet/bai-viet.html?bai=kiem-tra-pin-laptop",
+    "body": [
+      "<p>Hãy cân nhắc thay pin laptop khi mỗi lần sạc không còn đủ cho công việc thường ngày. Báo cáo dung lượng và số chu kỳ giúp bạn đánh giá mức hao mòn. Nếu nghi pin phồng, hãy ngừng dùng máy ngay và liên hệ nơi sửa chữa.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một laptop mở trên bàn hiển thị hai thanh ngang dài ngắn khác nhau cạnh biểu tượng pin, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>So sánh dung lượng pin hiện tại với dung lượng thiết kế.</figcaption></figure>",
+      "<h2>Pin phồng cần xử lý ngay</h2>",
+      "<p>Quan sát thân máy trước khi mở báo cáo pin. Pin phồng có thể đẩy vỏ hoặc các bộ phận bên trên lệch khỏi vị trí thường thấy. Những dấu hiệu dưới đây đáng để đem máy đi kiểm tra.</p>",
+      "<ul><li>Đáy máy đội lên hoặc các mép vỏ tách ra.</li><li>Bàn rê hoặc bàn phím nhô lên, khó bấm như trước.</li><li>Máy cập kênh trên mặt phẳng hoặc nắp gập không còn khít.</li></ul>",
+      "<aside class=\"callout\"><p>Nếu nghi pin phồng, hãy tắt máy, rút sạc và liên hệ trung tâm bảo hành hoặc nơi sửa chữa. Tránh ấn vỏ cho khít hay cạy pin ra.</p></aside>",
+      "<h2>Báo cáo pin trên Windows 11</h2>",
+      "<p>Báo cáo pin cho biết dung lượng thiết kế và dung lượng tối đa mà pin hiện có thể tích trữ. Bạn có thể dùng hai số này để ước tính pin còn giữ được bao nhiêu dung lượng so với thiết kế.</p>",
+      "<ol><li>Mở Start, tìm <code>Command Prompt</code> và chọn <code>Run as administrator</code>.</li><li>Chạy <code>powercfg /batteryreport</code> rồi mở tệp HTML theo đường dẫn hiện trong cửa sổ lệnh.</li><li>Trong mục <code>Installed batteries</code>, tìm <code>Design capacity</code> và <code>Full charge capacity</code>.</li></ol>",
+      "<p>Chia <code>Full charge capacity</code> cho <code>Design capacity</code> rồi nhân với 100 để tính phần trăm dung lượng còn lại. Ví dụ, 36.000 mWh so với 48.000 mWh cho kết quả 75%. Đây là tỷ lệ dung lượng tối đa còn lại so với thiết kế, kể cả khi biểu tượng pin báo đã sạc đầy.</p>",
+      "<h2>Tình trạng và chu kỳ trên Mac</h2>",
+      "<p>Trong <code>System Settings</code>, chọn <code>Battery</code> rồi xem <code>Battery Health</code>. <code>Normal</code> nghĩa là pin hoạt động bình thường. <code>Service Recommended</code> báo pin giữ điện kém hơn lúc mới hoặc hoạt động bất thường.</p>",
+      "<p>Giữ phím Option khi mở menu Apple và chọn <code>System Information</code>. Trong mục <code>Power</code>, tìm <code>Cycle Count</code>. Một chu kỳ tương ứng với lượng điện dùng cộng dồn bằng một lần dùng hết pin. Dùng nửa pin mỗi ngày trong hai ngày tính là một chu kỳ.</p>",
+      "<h2>Thời điểm nên thay pin</h2>",
+      "<p>Nếu máy vẫn chạy đủ lâu cho công việc thường ngày, bạn có thể theo dõi thêm khi pin chỉ giảm dung lượng. Hãy so thời lượng ở độ sáng tương tự và với những ứng dụng bạn thường mở. Nếu máy thường tắt đột ngột dù vẫn báo còn pin, hãy đem máy đi kiểm tra.</p>",
+      "<p>Apple khuyến nghị thay pin khi đạt giới hạn chu kỳ của từng mẫu Mac để giữ hiệu năng tốt nhất. Nếu máy báo <code>Service Recommended</code> và thời lượng đã ảnh hưởng đến công việc, hãy đặt lịch kiểm tra pin.</p>",
+      "<h2>Ghi lại kết quả kiểm tra</h2>",
+      "<p>Lưu báo cáo pin hoặc ghi lại số chu kỳ để tiện đối chiếu lần sau. Nếu đang xem một chiếc máy khác, hãy đọc thêm <a href=\"/bai-viet/bai-viet.html?bai=mua-laptop-cu\">hướng dẫn mua laptop cũ</a>.</p>"
+    ]
+  },
+  {
     "id": "nghe-nhac-co-dien-khi-doc-sach",
     "title": "Nghe nhạc cổ điển khi đọc sách sao cho ít phân tâm",
     "date": "2026-12-02",
