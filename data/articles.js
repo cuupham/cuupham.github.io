@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sac-du-phong",
+    "title": "Sạc dự phòng: chọn sao cho đủ dùng khi ra ngoài?",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Chọn sạc dự phòng theo lượng pin cần bù và khối lượng bạn muốn mang. Xem công suất từng cổng, dây tương thích và giới hạn Wh nếu đi máy bay.",
+    "slug": "bai-viet-sac-du-phong",
+    "href": "/bai-viet/bai-viet.html?bai=sac-du-phong",
+    "body": [
+      "<p>Chọn sạc dự phòng nhỏ nhất đủ bù pin cho điện thoại đến lần cắm ổ điện tiếp theo. Nếu thường phải sạc nhiều thiết bị, hãy so cả dung lượng lẫn khối lượng của từng mẫu. Muốn sạc nhanh, hãy đối chiếu công suất đầu ra và chuẩn sạc với điện thoại.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, hai cục sạc dự phòng khác kích thước đặt cạnh điện thoại, cục nhỏ nối với điện thoại bằng dây USB-C ngắn, cạnh đó là túi đeo mở khóa, không chữ và không logo\"><figcaption>Hai cỡ sạc dự phòng đặt cạnh điện thoại và dây sạc.</figcaption></figure>",
+      "<h2>Dung lượng và khối lượng</h2>",
+      "<p>Số mAh in lớn thường là dung lượng của pin bên trong. Chẳng hạn, Xiaomi công bố một mẫu 10.000 mAh ở 3,7 V có dung lượng đầu ra 5.500 mAh khi xả ở 5 V và 3 A. Hai số đo ở điện áp khác nhau, và quá trình chuyển đổi còn hao hụt năng lượng.</p>",
+      "<p>Để ước lượng số lần sạc, hãy tìm kết quả thử với đúng mẫu điện thoại của bạn. Nếu chỉ cần bù pin trên đường về, ưu tiên mẫu nhẹ và vừa túi. Nếu thường xa ổ điện cả ngày, so lượng pin bù thêm với số gam phải mang mỗi ngày.</p>",
+      "<h2>Công suất và dây sạc</h2>",
+      "<p>Xem mục đầu ra của đúng cổng bạn sẽ dùng, rồi đối chiếu với thông số sạc của điện thoại. Nếu máy cần USB Power Delivery với PPS để đạt mức sạc nhanh mong muốn, hãy tìm PPS trong thông số của cổng. Chọn dây đúng đầu cắm và chịu được mức dòng mà chế độ sạc đó yêu cầu.</p>",
+      "<p>Khi cắm hai thiết bị, hãy xem bảng chia công suất để biết mỗi cổng còn cấp được bao nhiêu. Nếu cần vừa nạp sạc dự phòng vừa cấp điện cho máy, tra mục pass-through trong hướng dẫn. Hãy kiểm tra cổng nào dùng được và công suất ở chế độ này.</p>",
+      "<h2>Pin mang lên máy bay</h2>",
+      "<p>Khi đi máy bay, hãy đọc số Wh trên vỏ sạc. Hướng dẫn ICAO năm 2026 đặt mốc 100 Wh mỗi pin và yêu cầu để sạc dự phòng trong hành lý xách tay. Hãy kiểm tra quy định của hãng khai thác cho chặng bay của bạn trước khi đóng hành lý.</p>",
+      "<ul><li>Theo ICAO, mỗi người mang tối đa hai sạc dự phòng.</li><li>Cất riêng từng cục sạc trong túi bảo vệ để tránh chập điện.</li><li>Không nạp lại sạc dự phòng trên máy bay. Xem quy định của hãng về việc dùng nó để sạc điện thoại.</li></ul>",
+      "<h2>Kiểm tra trước khi mua</h2>",
+      "<p>Đặt thông số của hai mẫu cạnh nhau và đối chiếu theo nhu cầu bạn gặp thường xuyên nhất. Hãy xem các mục dưới đây trên trang thông số của nhà sản xuất hoặc trên nhãn của đúng mẫu bạn định mua.</p>",
+      "<ul><li>Dung lượng đầu ra và khối lượng khi mang kèm dây.</li><li>Công suất từng cổng và mức còn lại khi cắm nhiều thiết bị.</li><li>Chuẩn sạc điện thoại cần và dây tương thích.</li><li>Số Wh in trên vỏ nếu bạn hay đi máy bay.</li></ul>",
+      "<h2>Chọn theo ngày thường</h2>",
+      "<p>Hãy chọn theo một ngày bạn thực sự cần bù pin, từ lúc rời nhà đến lần gặp ổ cắm tiếp theo. Khi đã chọn được mẫu vừa túi, đọc thêm <a href=\"/bai-viet/bai-viet.html?bai=sac-pin-dien-thoai-dung-cach\">cách sạc pin điện thoại</a> để biết nên đặt máy ở đâu khi cắm sạc.</p>"
+    ]
+  },
+  {
     "id": "doc-truyen-tranh-dai-ky",
     "title": "Đọc truyện tranh dài kỳ: theo dõi sao cho không lạc mạch",
     "date": "2026-12-02",
