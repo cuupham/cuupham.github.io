@@ -141,6 +141,22 @@ export const STORY_INFO = {
       "denChuong": 360,
       "suKien": "Sau đợt dự phòng giới hạn, các bến thương lượng sổ đối chiếu khi tên lượng và giờ đo khác nhau; một lô thiếu lượng cùng bản sửa tới chậm thử thách quyền kiểm độc lập và đường kế nhiệm khi người giữ dấu nghỉ.",
       "tienTrien": "Chia sẻ dữ liệu qua phép so có giới hạn và bàn giao được kiểm lại; không cộng nguồn khác nơi, không lấy nghề in hay đọc sổ thay chứng nhận vận hành, không xóa di chứng và nghĩa vụ cũ."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Dấu đo qua mùa khác",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Sau khi sổ đối chiếu được bàn giao trong phạm vi đã xét, một bến nhỏ hỏi cách giữ nghĩa tên lượng khi đổi dụng cụ qua mùa ẩm. Nhóm phải xét quyền tiếp cận, chi phí bảo trì và phép thử tại chỗ trước khi nhận việc; một lần đọc lệch buộc người dùng chọn lại phần lịch có thể giữ.",
+      "tienTrien": "Chủ Ấn theo đúng phương pháp đã chứng nhận; kiểm lại dụng cụ và cấu hình trong điều kiện mới, giữ nguồn riêng hữu hạn, hao nhiệt, nơi nhận cuối và quyền từ chối cam kết chưa đủ lượng."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Người thay giữ quyền sửa",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Từ yêu cầu có người thay ở các lớp địa phương, nhóm thương lượng việc đào tạo có trả công và quyền sửa của người dùng. Một đợt gián đoạn lịch cùng bản hướng dẫn phát sai thử thách đường kế nhiệm, trong khi nghề in của Tầm, học phí của Ngạn và đời sống Xóm Rạn vẫn có nghĩa vụ riêng.",
+      "tienTrien": "Truyền nghề bằng thử độc lập và giới hạn trách nhiệm; đọc sổ không thay bằng vận hành, kế nhiệm cần sự thuận nhận cùng nguồn chi thật, không xóa di chứng hay gộp nguồn các bến."
     }
   ],
   "tap1": {
@@ -2374,121 +2390,7 @@ export const STORY_INFO = {
         "arc": "arc-12"
       }
     ]
-  },
-  "arcs": [
-    {
-      "id": "arc-01",
-      "ten": "Kỳ nhập học lạnh",
-      "tuChuong": 1,
-      "denChuong": 30,
-      "suKien": "Thi tuyển bằng muối; lập nhóm ba; khám phá chuyển nhiệt trái phép; buộc mở kiểm toán bể trữ.",
-      "tienTrien": "Tập Tự → Chấp Bút; ba nét, 18 đơn vị nhiệt."
-    },
-    {
-      "id": "arc-02",
-      "ten": "Học kỳ ngoài tường",
-      "tuChuong": 31,
-      "denChuong": 60,
-      "suKien": "Thực địa cảng; nghề phu trữ nhiệt; tranh quyền công bố kết quả.",
-      "tienTrien": "Chấp Bút, giới hạn vật liệu và cân đo."
-    },
-    {
-      "id": "arc-03",
-      "ten": "Giải luận thức",
-      "tuChuong": 61,
-      "denChuong": 90,
-      "suKien": "Thi luận pháp liên viện; Ngạn thua có giá; mạng thương hội lộ.",
-      "tienTrien": "Kết Văn, hai phép đồng thời nhưng dùng chung nhiệt."
-    },
-    {
-      "id": "arc-04",
-      "ten": "Mùa đông nhân tạo",
-      "tuChuong": 91,
-      "denChuong": 120,
-      "suKien": "Bệnh viện cạn năng lượng; sơ tán; cô Đo bị đình chỉ.",
-      "tienTrien": "Kết Văn bền, cấm lấy nhiệt cơ thể người khác."
-    },
-    {
-      "id": "arc-05",
-      "ten": "Thư viện đáy triều",
-      "tuChuong": 121,
-      "denChuong": 150,
-      "suKien": "Khảo cổ; lịch sử khế ước học viện; mất bản thảo cứu bạn.",
-      "tienTrien": "Lập Trận, mạng kín ba người."
-    },
-    {
-      "id": "arc-06",
-      "ten": "Bảy viện bỏ phiếu",
-      "tuChuong": 151,
-      "denChuong": 180,
-      "suKien": "Hội đồng cải cách; đấu bằng chứng thay quyền huyết thống; Tầm đối mặt gia đình.",
-      "tienTrien": "Lập Trận có kiểm chứng chéo."
-    },
-    {
-      "id": "arc-07",
-      "ten": "Đường băng trên biển",
-      "tuChuong": 181,
-      "denChuong": 210,
-      "suKien": "Khủng hoảng xuyên cảng; tranh chuẩn nguồn nhiệt; Sứ trở lại làm nhân chứng.",
-      "tienTrien": "Chủ Ấn: chứng nhận phương pháp, không vô hạn năng lượng."
-    },
-    {
-      "id": "arc-08",
-      "ten": "Mùa muối mới",
-      "tuChuong": 211,
-      "denChuong": 240,
-      "suKien": "Mở học viện cộng đồng; xét xử hội tài trợ; phá độc quyền đo; tốt nghiệp và nghề nghiệp.",
-      "tienTrien": "Chủ Ấn; thiết kế tái sử dụng nhiệt, không hồi sinh hay đảo thời gian."
-    },
-    {
-      "id": "arc-09",
-      "ten": "Những lớp học ngoài bến",
-      "tuChuong": 241,
-      "denChuong": 270,
-      "suKien": "Sau khi học viện cộng đồng mở và độc quyền đo bị phá, Lệ nhận việc đào tạo ở các bến nhỏ; nhóm xử lý chênh lệch dụng cụ, quyền kiểm định và hậu quả của những hợp đồng tài trợ cũ.",
-      "tienTrien": "Chủ Ấn chịu trách nhiệm với phương pháp được người khác lặp lại; nguồn hữu hạn, hao nhiệt và quyền dừng vẫn bắt buộc."
-    },
-    {
-      "id": "arc-10",
-      "ten": "Người giữ mùa ấm",
-      "tuChuong": 271,
-      "denChuong": 300,
-      "suKien": "Các lớp địa phương cùng xây lịch trữ nhiệt dài hạn; Tầm bàn giao xưởng in, Ngạn chọn nghĩa vụ nghề nghiệp và Lệ đưa quyền đo về những cộng đồng tự vận hành.",
-      "tienTrien": "Truyền nghề, kiểm chéo và kế nhiệm; không nguồn vô tận, không chữa mọi di chứng bằng phép."
-    },
-    {
-      "id": "arc-11",
-      "ten": "Những ngày tàu chưa tới",
-      "tuChuong": "301",
-      "denChuong": "330",
-      "suKien": "Từ câu hỏi về những ngày tàu nhiên liệu chậm, các bến xét lịch dự phòng bằng nguồn riêng; tranh chấp tiền chờ, khoảng đo và phần ưu tiên buộc họ thử phương án giữ nhiệt nhỏ trước khi nhận thêm cam kết.",
-      "tienTrien": "Chủ Ấn chịu trách nhiệm trong phạm vi đã xét; thử độc lập từng cấu hình, giữ hao nhiệt, nơi nhận cuối và quyền giảm lịch khi lượng thực không đủ."
-    },
-    {
-      "id": "arc-12",
-      "ten": "Sổ chung không chung nguồn",
-      "tuChuong": "331",
-      "denChuong": "360",
-      "suKien": "Sau đợt dự phòng giới hạn, các bến thương lượng sổ đối chiếu khi tên lượng và giờ đo khác nhau; một lô thiếu lượng cùng bản sửa tới chậm thử thách quyền kiểm độc lập và đường kế nhiệm khi người giữ dấu nghỉ.",
-      "tienTrien": "Chia sẻ dữ liệu qua phép so có giới hạn và bàn giao được kiểm lại; không cộng nguồn khác nơi, không lấy nghề in hay đọc sổ thay chứng nhận vận hành, không xóa di chứng và nghĩa vụ cũ."
-    },
-    {
-      "id": "arc-13",
-      "ten": "Dấu đo qua mùa khác",
-      "tuChuong": 361,
-      "denChuong": 390,
-      "suKien": "Sau khi sổ đối chiếu được bàn giao trong phạm vi đã xét, một bến nhỏ hỏi cách giữ nghĩa tên lượng khi đổi dụng cụ qua mùa ẩm. Nhóm phải xét quyền tiếp cận, chi phí bảo trì và phép thử tại chỗ trước khi nhận việc; một lần đọc lệch buộc người dùng chọn lại phần lịch có thể giữ.",
-      "tienTrien": "Chủ Ấn theo đúng phương pháp đã chứng nhận; kiểm lại dụng cụ và cấu hình trong điều kiện mới, giữ nguồn riêng hữu hạn, hao nhiệt, nơi nhận cuối và quyền từ chối cam kết chưa đủ lượng."
-    },
-    {
-      "id": "arc-14",
-      "ten": "Người thay giữ quyền sửa",
-      "tuChuong": 391,
-      "denChuong": 420,
-      "suKien": "Từ yêu cầu có người thay ở các lớp địa phương, nhóm thương lượng việc đào tạo có trả công và quyền sửa của người dùng. Một đợt gián đoạn lịch cùng bản hướng dẫn phát sai thử thách đường kế nhiệm, trong khi nghề in của Tầm, học phí của Ngạn và đời sống Xóm Rạn vẫn có nghĩa vụ riêng.",
-      "tienTrien": "Truyền nghề bằng thử độc lập và giới hạn trách nhiệm; đọc sổ không thay bằng vận hành, kế nhiệm cần sự thuận nhận cùng nguồn chi thật, không xóa di chứng hay gộp nguồn các bến."
-    }
-  ]
+  }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
