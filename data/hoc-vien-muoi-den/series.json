@@ -3,7 +3,7 @@
   "tieuDe": "Học Viện Muối Đen",
   "genre": "Phép thuật",
   "summary": "Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.",
-  "target": 360,
+  "target": 420,
   "nhanVat": [
     {
       "id": "le",
@@ -142,6 +142,22 @@
       "denChuong": "360",
       "suKien": "Sau đợt dự phòng giới hạn, các bến thương lượng sổ đối chiếu khi tên lượng và giờ đo khác nhau; một lô thiếu lượng cùng bản sửa tới chậm thử thách quyền kiểm độc lập và đường kế nhiệm khi người giữ dấu nghỉ.",
       "tienTrien": "Chia sẻ dữ liệu qua phép so có giới hạn và bàn giao được kiểm lại; không cộng nguồn khác nơi, không lấy nghề in hay đọc sổ thay chứng nhận vận hành, không xóa di chứng và nghĩa vụ cũ."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Dấu đo qua mùa khác",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Sau khi sổ đối chiếu được bàn giao trong phạm vi đã xét, một bến nhỏ hỏi cách giữ nghĩa tên lượng khi đổi dụng cụ qua mùa ẩm. Nhóm phải xét quyền tiếp cận, chi phí bảo trì và phép thử tại chỗ trước khi nhận việc; một lần đọc lệch buộc người dùng chọn lại phần lịch có thể giữ.",
+      "tienTrien": "Chủ Ấn theo đúng phương pháp đã chứng nhận; kiểm lại dụng cụ và cấu hình trong điều kiện mới, giữ nguồn riêng hữu hạn, hao nhiệt, nơi nhận cuối và quyền từ chối cam kết chưa đủ lượng."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Người thay giữ quyền sửa",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Từ yêu cầu có người thay ở các lớp địa phương, nhóm thương lượng việc đào tạo có trả công và quyền sửa của người dùng. Một đợt gián đoạn lịch cùng bản hướng dẫn phát sai thử thách đường kế nhiệm, trong khi nghề in của Tầm, học phí của Ngạn và đời sống Xóm Rạn vẫn có nghĩa vụ riêng.",
+      "tienTrien": "Truyền nghề bằng thử độc lập và giới hạn trách nhiệm; đọc sổ không thay bằng vận hành, kế nhiệm cần sự thuận nhận cùng nguồn chi thật, không xóa di chứng hay gộp nguồn các bến."
     }
   ]
 }
