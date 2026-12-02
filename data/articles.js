@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "doc-truyen-online-khong-ton-thoi-gian",
+    "title": "Đọc truyện online sao cho không tốn thời gian",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Chọn truyện trước, hẹn giờ đọc và dùng tiến độ đã lưu để lần sau vào đúng chỗ. Bạn vẫn có thể thưởng thức truyện mà giữ được phần còn lại của buổi tối.",
+    "slug": "bai-viet-doc-truyen-online-khong-ton-thoi-gian",
+    "href": "/bai-viet/bai-viet.html?bai=doc-truyen-online-khong-ton-thoi-gian",
+    "body": [
+      "<p>Muốn đọc truyện online mà vẫn còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương. Khi đến giờ, cứ nghỉ ở đoạn đang đọc dở. Tiến độ đã lưu sẽ giúp bạn đọc tiếp từ chỗ đó vào buổi sau.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Warm editorial illustration of a phone paused mid-chapter on a bedside table beside a small kitchen timer, with a soft pool of lamplight\"><figcaption>Đến giờ dừng, chương đang đọc vẫn còn đó. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Giờ đọc có điểm dừng</h2>",
+      "<p>Hãy thử dành 20 phút sau bữa tối và đặt hẹn giờ trước khi mở truyện. Nếu tối nay còn việc, chọn một khoảng ngắn hơn. Hẹn giờ giúp bạn chốt trước lúc nghỉ, kể cả khi chưa biết chương đang đọc dài đến đâu.</p>",
+      "<ol><li>Khi chuông reo, đọc hết đoạn đang dở.</li><li>Nếu đã đến cuối chương, để dành chương kế tiếp cho buổi tới, kể cả khi đoạn kết còn bỏ ngỏ.</li><li>Đóng trang đọc và chuyển sang việc bạn đã định làm sau đó.</li></ol>",
+      "<h2>Truyện nào để đọc tiếp?</h2>",
+      "<p>Nếu đang theo một truyện và vẫn muốn biết diễn biến tiếp theo, hãy mở truyện đó ngay. Khi muốn đổi truyện, chọn một bộ theo thể loại bạn đang thích, rồi đọc phần giới thiệu để xem tình huống mở đầu có khiến bạn tò mò không.</p>",
+      "<p>Với truyện mới, dành một buổi để đọc thử. Cuối buổi, tự hỏi mình có muốn biết chuyện gì xảy ra tiếp theo không. Nếu muốn đổi, lưu tên một truyện khác để lần sau có thể mở ngay khi đến giờ đọc.</p>",
+      "<h2>Tiến độ tự lưu trên Tobirift</h2>",
+      "<p>Tobirift tự lưu vị trí cuộn khi bạn đọc một chương đã có nội dung. Lần sau, mở trang truyện bằng cùng trình duyệt rồi bấm “Đọc tiếp”. Trang mở lại chương gần nhất và đưa bạn về chỗ đã lưu, giúp bạn khỏi phải đọc lại từ đầu chương.</p>",
+      "<p>Nếu hay dò lại dòng sau mỗi lần cuộn, hãy thử chỉnh cỡ chữ hoặc giãn dòng bằng nút “Aa”. Mục này cũng cho phép đổi nền đọc. Chỉnh ngay đầu buổi để trong lúc đọc bạn có thể giữ nguyên thiết lập mình đã chọn.</p>",
+      "<h2>Thông báo đợi đến cuối buổi</h2>",
+      "<p>Bật chế độ Không làm phiền trong khoảng thời gian đã dành để đọc. Nếu điện thoại cho phép, vẫn để cuộc gọi từ người cần liên lạc đi qua. Dành phần xem tin nhắn và bình luận cho sau khi bạn đã đóng trang truyện.</p>",
+      "<h2>Bắt đầu từ tối nay</h2>",
+      "<p>Chọn một truyện trong <a href=\"/truyen/\">kho truyện Tobirift</a> và hẹn giờ cho buổi đọc tối nay. Nếu chưa quen với nút “Đọc tiếp”, hãy xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn dùng trang đọc Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "lang-nghe-gom-viet",
     "title": "Làng nghề gốm Việt: bàn tay giữ lửa",
     "date": "2026-12-02",
