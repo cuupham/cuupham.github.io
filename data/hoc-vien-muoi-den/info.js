@@ -2312,6 +2312,36 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Người nhận bìa vẫn còn quyền hỏi",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Phiên đọc không giữ chỗ người viết",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Dòng chú giải có người nhận sửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Khoản đến tay còn ghi phần đợi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Chiếc đo nằm ngoài quyền đọc sổ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Lần kiểm thứ hai gặp bản cũ",
+        "arc": "arc-12"
       }
     ]
   }
