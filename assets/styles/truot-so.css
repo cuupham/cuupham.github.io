@@ -1,0 +1,61 @@
+.truot-so #board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+  aspect-ratio: 1;
+  gap: clamp(.25rem, 1.5vw, .625rem);
+  padding: clamp(.5rem, 2vw, 1rem);
+  background: var(--arcade);
+  touch-action: manipulation;
+}
+
+.truot-so #board:focus-visible {
+  outline: 2px solid var(--arcade-head);
+  outline-offset: -3px;
+}
+
+.truot-so-tile,
+.truot-so-cover i {
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: var(--control-radius);
+  background: #c9e4df;
+  color: var(--arcade);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.truot-so-tile {
+  padding: 0;
+  font-size: clamp(1.25rem, 6vw, 2.375rem);
+}
+
+.truot-so-tile[aria-disabled="true"] { cursor: default; }
+.truot-so-tile[aria-disabled="false"] { background: var(--arcade-food); cursor: pointer; }
+.truot-so-tile[aria-disabled="false"]:is(:hover, :active) { background: #ffdca9; }
+.truot-so-tile:disabled { pointer-events: none; background: var(--arcade-grid); opacity: 1; }
+.truot-so .game-actions[hidden] { display: none; }
+.truot-so .game-hint { display: block; }
+
+.truot-so-cover {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .1875rem;
+  width: 37%;
+  transform: rotate(-8deg);
+}
+
+.game-thumb:has(.truot-so-cover) {
+  background: radial-gradient(ellipse at 60% 25%, #336476, var(--arcade) 75%);
+}
+
+.truot-so-cover i {
+  aspect-ratio: 1;
+  border-radius: .2rem;
+  font-size: .6875rem;
+  font-style: normal;
+}
+
+.truot-so-cover i:empty { background: var(--arcade-grid); }
+.truot-so-cover i:last-child { background: var(--arcade-food); }
