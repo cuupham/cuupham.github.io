@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "pha-ca-phe-phin-buoi-sang",
+    "title": "Pha cà phê phin buổi sáng: đậm mà không đắng",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Pha phin với 20 g cà phê và 100 g nước, rồi chỉnh cỡ xay theo nhịp nhỏ giọt để ly vẫn đậm mà bớt đắng gắt.",
+    "slug": "bai-viet-pha-ca-phe-phin-buoi-sang",
+    "href": "/bai-viet/bai-viet.html?bai=pha-ca-phe-phin-buoi-sang",
+    "body": [
+      "<p>Pha phin với 20 g cà phê xay vừa mịn và 100 g nước để có một ly đậm. Ủ bột trước khi rót hết nước, rồi nhìn nhịp nhỏ giọt để chỉnh mẻ sau. Nếu phin chảy chậm và cà phê đắng gắt, hãy thử xay thô hơn một nấc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, phin inox nhỏ đang nhỏ giọt vào ly thủy tinh trong, bên cạnh là cân cà phê và ấm rót nước, ánh sáng buổi sáng, không chữ và không logo\"><figcaption>Cà phê nhỏ từng giọt từ phin inox xuống ly.</figcaption></figure>",
+      "<h2>Tỷ lệ cho ly đậm</h2>",
+      "<p>Tỷ lệ cà phê với nước trong hai công thức tham khảo nằm khoảng 1:5 đến 1:8. ANDAO dùng 20 g cà phê với 100 g nước, còn 96B dùng 20 g với 160 ml nước. Hãy chọn mốc 1:5 cho lần pha đầu để dễ so sánh khi chỉnh cỡ xay.</p>",
+      "<p>Cà phê xay vừa mịn là điểm bắt đầu cho công thức 1:5. Nếu tự xay, chọn mức mịn hơn bột pha pour-over và thô hơn bột espresso. Nếu mua bột xay sẵn, có thể chọn loại ghi dùng cho phin rồi thử nhịp chảy trên chiếc phin của mình.</p>",
+      "<h2>Ủ bột rồi rót nước</h2>",
+      "<p>Tráng phin và ly bằng nước nóng, rồi đổ bỏ nước tráng. Với công thức 1:5, dùng nước 92–94 °C và tính thời gian từ lúc rót nước ủ. Mốc tham khảo là 4 phút 30 giây đến 6 phút cho cả mẻ.</p>",
+      "<ol><li>Cho 20 g bột vào phin, lắc nhẹ cho mặt bột phẳng rồi đặt nắp gài lên mặt bột.</li><li>Rót 20 g nước nóng cho ướt đều mặt bột. Chờ 30–45 giây để bột nở.</li><li>Rót chậm 80 g nước còn lại, đậy nắp phin và để cà phê tự nhỏ xuống ly.</li></ol>",
+      "<h2>Chỉnh theo nhịp nhỏ giọt</h2>",
+      "<p>Nếm một ngụm cà phê đen sau khi khuấy nhẹ để phân biệt ly quá đậm với ly đắng gắt. Ghi lại thời gian pha cùng vị bạn cảm nhận được. Giữ nguyên lượng bột và nước khi thử thay đổi cỡ xay hoặc nhiệt độ.</p>",
+      "<ul><li>Nếu phin chảy chậm và vị đắng gắt, xay thô hơn một nấc để nước đi qua lớp bột dễ hơn.</li><li>Nếu phin chảy nhanh và vị loãng, xay mịn hơn một nấc. Nếu nước dồn về một phía, san lại mặt bột trước khi rót.</li><li>Nếu nhịp chảy đều mà vị vẫn gắt, thử hạ nhiệt nước 1–2 °C ở lần pha sau.</li><li>Nếu vị cân bằng nhưng quá đậm, thêm từng chút nước nóng vào ly sau khi pha.</li></ul>",
+      "<h2>Pha cùng bữa sáng</h2>",
+      "<p>Để sẵn bộ phin sạch cạnh cân từ tối để sáng chỉ cần cân bột rồi đun nước. Sau lượt rót cuối, tranh thủ dọn bữa sáng trong lúc cà phê nhỏ giọt. Khi phin ráo, nhấc phin ra và nếm trước khi thêm đá hoặc sữa.</p>",
+      "<p>Nếu cà phê uống muộn làm bạn khó ngủ, thử giữ ly phin vào buổi sáng. Trong thử nghiệm của Drake và cộng sự, liều 400 mg caffeine vẫn ảnh hưởng đến giấc ngủ khi dùng trước giờ ngủ 6 tiếng. Chọn giờ uống dựa vào giờ ngủ của bạn và để ý xem việc uống sớm hơn có giúp bạn dễ ngủ hơn không.</p>",
+      "<h2>Giữ công thức hợp vị</h2>",
+      "<p>Khi pha được ly vừa miệng, ghi lại tỷ lệ pha và cỡ xay để dùng lại sáng mai. Nếu muốn chọn đồ uống cho cuối ngày, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=uong-tra-buoi-toi\">hướng dẫn chọn trà buổi tối</a>.</p>"
+    ]
+  },
+  {
     "id": "dong-bo-anh-dien-thoai",
     "title": "Đồng bộ ảnh điện thoại: sao lưu sao cho không mất",
     "date": "2026-12-02",
