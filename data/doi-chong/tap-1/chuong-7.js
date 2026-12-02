@@ -15,6 +15,7 @@ export const CHUONG = {
     "Hân đã chờ một câu thuận lợi hơn, dù không muốn thừa nhận. Cô đặt máy xuống, lấy rau ra rửa. Nước lạnh chảy qua kẽ tay làm cô tỉnh hẳn. Hùng đã giới thiệu một việc, không có nghĩa anh phải tiếp tục tìm đủ tiền sống cho cô.",
     "Ăn xong, cô quay lại nhóm việc. Một tin yêu cầu làm thử nguyên bộ nội dung không trả phí. Một tin khác chỉ ghi “thu nhập hấp dẫn”, không nói sản phẩm hay khối lượng. Hân không gửi thông tin cá nhân vào hai chỗ đó. Cô lưu lại một cửa hàng nhỏ cần sửa trang hướng dẫn sử dụng, có địa chỉ và trang bán hàng đang hoạt động.",
     "Cô chưa gửi ngay. Cô đọc những bài cửa hàng đã đăng, ghi hai điểm mình có thể giúp, rồi kiểm tra lại đường dẫn mẫu. Lúc ấy chủ trọ nhắn đã nhận đủ tiền. Hân đánh dấu vào sổ, ở dòng đến hạn thứ Hai. Một việc được gạch xong khiến ngày mai gần hơn, nhưng cũng bớt đáng sợ.",
+    "Cô ghi thêm giờ cửa hàng thường trả lời tin nhắn. Một địa chỉ có thật vẫn chưa đủ để tin, nhưng đã cho cô chỗ bắt đầu kiểm tra.",
     "Cuối chiều, cô mang chiếc phong bì rỗng trở lại ngăn giấy tờ. Ngoài bì còn một chữ “bảo hành” đã nhòe. Hân lật mặt trắng lên, ghi “tiền phòng đã trả”, rồi cất biên nhận vào cùng. Cô vẫn cần một khách hàng nữa. Lần này, cô biết mình định hỏi ở đâu."
   ]
 };

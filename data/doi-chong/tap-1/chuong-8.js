@@ -15,6 +15,7 @@ export const CHUONG = {
     "Hân lấy cuốn sổ, chia bài thử thành phần đã có và phần cần tìm thêm. Cô ước thời gian, đối chiếu với khoản thu mình đang cần, rồi viết câu trả lời. Cô đề nghị bài thử có trả công, mức hai trăm năm mươi nghìn cho phần biên tập từ tài liệu được cung cấp, kèm một lượt sửa. Phần bổ sung cần nguồn sẽ trao đổi riêng.",
     "Gửi xong, cô đứng dậy nấu cơm. Nồi cơm sôi, nước trào xuống thân nồi. Hân rút điện, lau khô cẩn thận rồi mới cắm lại. Khi ngồi ăn, cô vẫn nghĩ đến con số vừa báo. Nó có thấp quá không, có khiến người ta khó chịu không? Cô chưa từng thấy một mức giá nào làm mình hoàn toàn yên tâm.",
     "Gần tối, Vân trả lời rằng chị đồng ý bài thử trả phí, nhưng cần xem lại phạm vi vì cửa hàng chưa có đủ tài liệu. Hai người hẹn sáng thứ Hai chốt qua thư. Hân đọc câu trả lời, lần này không tự biến một lời hẹn thành hợp đồng dài hạn.",
+    "Hân chụp lại phần trao đổi vào thư mục công việc. Lần tới nếu không nhớ mình đã đồng ý điều gì, cô sẽ có nơi để đọc lại, không cần dựa vào trí nhớ.",
     "Cô ghi việc vào lịch, đặt bản chào việc đã gửi trong một thư mục riêng. Bên ngoài, Liên gọi con vào ăn. Hân bưng bát sang phía cửa sổ, nghe tiếng đứa trẻ xin thêm năm phút. Ngày chủ nhật chưa mang tới một công việc chắc chắn. Nhưng Hân đã nói được giá của một việc mình có thể làm."
   ]
 };

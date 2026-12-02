@@ -16,6 +16,7 @@ export const CHUONG = {
     "Hân cười, gật đầu. Chưa đầy hai mươi phút, đứa trẻ gọi mẹ vì không tìm thấy vở. Liên đứng lên, nói hôm nào Hân nấu dư rau thì gọi chị ăn cùng. Câu nói nhẹ tới mức Hân không phải lập tức hẹn một ngày để đáp lại.",
     "Khách về, căn phòng nhỏ lại như cũ. Hân cầm chiếc cốc Liên vừa dùng, mang ra rửa. Cô nhớ Mi từng uống ở đâu cũng hay để sót một chút nước. Ý nghĩ ấy làm ngực cô se lại. Cô đứng chờ vòi nước đầy cốc rồi đổ đi, không cố đuổi ký ức.",
     "Khi trở vào, cô đặt hai chiếc cốc lên kệ thấp cho ráo. Một món đồ có thể còn đó trong lúc người từng được dành riêng cho nó không còn được tự do bước vào đời cô. Hân chưa cần quyết định chiếc cốc sẽ thuộc về ai từ nay.",
+    "Cô mở cửa sổ hé hơn để hơi ẩm thoát ra. Từ chiếc ghế Liên vừa ngồi, căn phòng có vẻ khác: vẫn chật, nhưng không phải mọi khoảng trống đều cần được lấp bằng người quen cũ. Hân thử dịch ghế sang phía kệ thấp, chừa lối đi giữa bàn và giường. Nếu có người ghé lần nữa, cô không cần dọn vội tài liệu lên gối. Cô xếp dây sạc sát chân bàn rồi đứng thẳng, nhìn căn phòng theo cách của một người đang sống trong đó, thay vì chỉ chờ có thể rời đi.",
     "Tối ấy, cô ăn cơm trước khi mở thư. Không có việc mới, cũng chưa có thông báo chuyển tiền. Vệt tường ẩm vẫn sẫm, nhưng đồ đã kê xa. Trước khi ngủ, Hân thấy một tin nhắn từ người quen chung với Mi: “Tớ nghe nói cậu giận vì hai người đến với nhau. Có cần nói chuyện không?”"
   ]
 };

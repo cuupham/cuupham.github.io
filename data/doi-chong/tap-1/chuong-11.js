@@ -14,6 +14,7 @@ export const CHUONG = {
     "Cuộc gọi kéo dài chưa tới mười phút. Khi tắt máy, Hân mới nhận ra mình đã đứng lên từ lúc nào. Cô ngồi xuống, sửa câu cuối và gửi bản hoàn chỉnh. Trong thư có danh sách thay đổi, không có lời hứa rằng bài sẽ khiến cửa hàng bán chạy hơn.",
     "Vân xác nhận cuối chiều rằng bản này dùng được. Chị chuyển thông tin sang người phụ trách thanh toán và nhắc lại hạn hai ngày làm việc. Hân ghi thứ Sáu vào lịch, kèm số tiền hai trăm năm mươi nghìn. Cô chưa đánh dấu đã nhận.",
     "Sau đó Vân hỏi cô có thể nhận thêm hai bài tương tự không, nhưng đợi chị gom đủ tài liệu rồi mới báo. Hân trả lời mình có thể xem, cần biết lịch trước khi nhận. Cô thấy câu ấy chậm hơn câu “em làm được” từng bật ra ở quán cà phê với Hùng.",
+    "Cô đứng thêm một lát ở cửa cho mắt quen với khoảng sáng ngoài sân. Một lỗi đã được sửa vẫn khiến cô ngượng khi nhớ lại. Hân không định lấy lời khen về bố cục để xóa lỗi ấy, nhưng cũng không muốn một thao tác nhầm biến thành kết luận rằng mình chẳng còn làm được việc. Cô lấy bút, thêm mục kiểm tra trình tự vào danh sách rà bài, ngay dưới dòng đối chiếu thông số.",
     "Tối, Hân mang bát ra rửa, gặp Liên đang giữ cửa cho con xách cặp vào. Chị hỏi hôm nay làm xong chưa. Hân bảo xong một bài. Liên nói vậy ăn cơm đi, rồi quay vào phòng. Không ai hỏi tại sao chỉ một bài, có kiếm được nhiều tiền không. Hân rửa sạch bọt trên tay, bưng chiếc bát còn ấm trở về."
   ]
 };

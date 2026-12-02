@@ -21,6 +21,7 @@ export const CHUONG = {
     "“Tớ làm được,” Mi đáp. “Tớ chưa nhờ chị Phương gọi.”",
     "“Tớ biết. Chị ấy nói rồi.”",
     "Câu trả lời khiến Mi thở chậm hơn. Hân không hỏi về đời sống với Tuấn. Cô nhận ra mình vẫn tò mò, vẫn có thể đau nếu nghe họ hạnh phúc hoặc thấy nhẹ nhõm nếu nghe họ khó khăn. Cô chưa muốn dùng cuộc gặp này để nuôi cả hai cảm giác đó.",
+    "Hân liếc vào ngăn túi, kiểm tra số tiền lẻ đã để riêng. Cô nhớ lần trước gặp Tuấn mình đã run thế nào khi chờ nhận tiền thừa. Lần này cô vẫn buồn, nhưng biết rõ cuộc hẹn đã kết thúc và không cần kiếm thêm một lý do để ngồi lại.",
     "Chuông điện thoại rung lúc ba giờ bốn mươi lăm. Hân tắt, đứng dậy. Mi hỏi sau hôm nay hai người có thể liên lạc lại không. Hân nói chưa, cuộc gặp không có nghĩa mọi thứ đã trở về như trước. Mi ngồi yên rồi gật đầu. Hân trả tiền nước của mình, ra cửa và đứng đợi dòng xe thưa. Cô đã nói đủ cho hôm nay, dù trên đường về vẫn phải dừng một lần để lau nước mắt."
   ]
 };

@@ -16,6 +16,7 @@ export const CHUONG = {
     "Cuộc gọi kết thúc sau mười lăm phút. Hân ngồi lại, mặt nóng và cổ khô. Cô không biết Phương có thấy mình gay gắt không. Chẳng có cách nào vừa nói rõ vừa chắc chắn người nghe sẽ không buồn. Cô rót nước, tựa lưng vào ghế, chờ nhịp tim bình thường lại.",
     "Chiều, Vân gửi lịch dự kiến cho hai bài tiếp theo, nhờ Hân xem trước cuối tuần. Hân trả lời sẽ đọc tài liệu rồi báo. Cô mở sổ, định ghi việc, nhưng mắt dừng ở dòng nhắc ngừng liên lạc với Mi trong đầu mình.",
     "Tin nhắn cuối của Mi vẫn khiến cô muốn trả lời một điều khác. Không phải để chứng minh những tối cô đơn. Hân muốn nói rằng việc bị coi là nói quá đã làm cô mất gì. Nếu gặp, cô cần nghe trực tiếp, không qua Tuấn hay Phương, và cần có thể rời đi khi đã nói đủ.",
+    "Hân kiểm tra lịch trước khi gửi. Sáng thứ Bảy còn phải mua thức ăn, buổi tối cô muốn dành để nghỉ. Cô chừa cả thời gian đi đường, không đặt thêm một cuộc gọi ngay sau buổi gặp. Nếu phải khóc, cô muốn ít nhất mình có chỗ và có giờ để khóc.",
     "Tối ấy Hân chủ động mở cuộc trò chuyện. Cô nhắn đề nghị gặp chiều thứ Bảy, tại một quán gần chỗ trọ, từ ba giờ đến ba giờ bốn mươi lăm. Cô nói rõ không muốn có Tuấn hay ai khác đi cùng. Gửi xong, Hân đặt lịch báo thức cho giờ mình sẽ về."
   ]
 };
