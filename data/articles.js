@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "ui-quan-ao-nhanh",
+    "title": "Ủi quần áo nhanh: phẳng mà không tốn thời gian",
+    "date": "2026-12-03",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Ủi quần áo nhanh hơn bằng cách đọc nhãn chăm sóc và xếp đồ theo mức nhiệt. Xem thứ tự ủi áo sơ mi để tránh làm nhăn lại phần đã ủi.",
+    "slug": "bai-viet-ui-quan-ao-nhanh",
+    "href": "/bai-viet/bai-viet.html?bai=ui-quan-ao-nhanh",
+    "body": [
+      "<p>Kiểm tra nhãn chăm sóc trước khi ủi, rồi xếp quần áo theo mức nhiệt từ thấp đến cao để đỡ chờ bàn ủi nguội. Trải phẳng từng món trước khi ủi và treo lên ngay sau khi ủi xong.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp áo sơ mi trắng trải phẳng trên bàn ủi, bàn ủi hơi nước đặt cạnh áo, ánh sáng buổi sáng qua cửa sổ, không chữ và không logo\"><figcaption>Áo sơ mi trải phẳng trên bàn ủi.</figcaption></figure>",
+      "<h2>Nhiệt ủi theo nhãn áo</h2>",
+      "<p>Tìm biểu tượng bàn ủi trên nhãn của từng món trước khi chỉnh nhiệt. Bắt đầu ở mức thấp nhất nhãn khuyến nghị. Chỉ tăng khi cần và luôn giữ trong giới hạn ghi trên nhãn của món đồ đang ủi.</p>",
+      "<ul><li>Bàn ủi bị gạch chéo nghĩa là không được ủi.</li><li>Một chấm là nhiệt thấp, không dùng hơi nước.</li><li>Hai chấm là nhiệt trung bình, tránh đè mạnh bàn ủi.</li><li>Ba chấm là nhiệt cao, có thể dùng hơi nước nếu nhãn cho phép.</li></ul>",
+      "<p>Nhiệt độ theo chất vải chỉ để tham khảo vì các hướng dẫn có thể đưa ra mức khác nhau. Chẳng hạn, với vải lanh, có hướng dẫn nêu khoảng 150–200°C, có bảng nêu khoảng 230–240°C. Hãy chọn mức nhãn áo cho phép.</p>",
+      "<h2>Chuẩn bị đồ trước khi ủi</h2>",
+      "<p>Ủi đồ cần nhiệt thấp trước, rồi chuyển dần sang đồ chịu được nhiệt cao hơn. Bàn ủi tăng nhiệt nhanh hơn giảm nhiệt. Chẳng hạn, nếu nhãn cho phép, bạn có thể ủi đồ polyester ở khoảng 110–150°C trước khi tăng nhiệt để ủi đồ cotton.</p>",
+      "<p>Trải áo quần lên mặt bàn ủi và vuốt các nếp gấp lớn bằng tay. Lộn trái đồ dễ bị bóng mặt vải, như áo cotton tối màu. Nếu phải ủi ở mặt ngoài, hãy phủ một lớp vải trắng mỏng lên trên.</p>",
+      "<h2>Ủi sơ mi từ cổ áo</h2>",
+      "<p>Ủi sơ mi khi áo còn hơi ẩm nếu nhãn cho phép làm ẩm vải. Nếu áo đã khô và nhãn cho phép, hãy xịt một ít nước trước khi ủi. Làm các phần nhỏ trước để tránh làm nhăn lại thân áo.</p>",
+      "<ol><li>Trải phẳng cổ áo rồi đưa bàn ủi từ hai đầu cổ vào giữa.</li><li>Ủi hai vai áo, sau đó đến cổ tay áo.</li><li>Ủi lần lượt các vạt áo theo chiều dọc, từ trên xuống dưới.</li></ol>",
+      "<h2>Treo đồ ngay sau khi ủi</h2>",
+      "<p>Treo áo quần ngay sau khi ủi để vải nguội trong dáng phẳng. Chờ đồ nguội rồi mới mặc để tránh tạo nếp nhăn mới.</p>",
+      "<h2>Xếp đồ đã nguội vào tủ</h2>",
+      "<p>Khi đồ đã nguội, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=gap-quan-ao-gon-tu\">gấp quần áo gọn tủ</a>. Nếu đang chọn lại những món thường mặc, hãy xem thêm bài về <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">thời trang tối giản</a>.</p>"
+    ]
+  },
+  {
     "id": "sao-luu-tin-nhan-dien-thoai",
     "title": "Sao lưu tin nhắn điện thoại: đổi máy không mất đoạn chat",
     "date": "2026-12-03",
