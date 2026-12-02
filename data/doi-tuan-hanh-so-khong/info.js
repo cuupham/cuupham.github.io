@@ -1805,6 +1805,42 @@ export const STORY_INFO = {
         "arc": "arc-09"
       }
     ]
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Những người nhận cờ mới",
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Người học chưa đứng vào ca",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Chiếc ghế không thay một người trực",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Con số nằm sau mép vải",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Phần chăm không đổi lấy bàn tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Một lần chưa được nhận cờ",
+        "arc": "arc-10"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1817,3 +1853,4 @@ STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
