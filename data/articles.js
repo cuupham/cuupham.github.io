@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "phim-ngan-xem-nhanh",
+    "title": "Phim ngắn xem nhanh: chọn sao cho đáng thời gian",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Tìm phim ngắn từ kênh chính thức, thử vài phút đầu và chọn thể loại hợp tâm trạng. Canh thời lượng để xem trọn phim trong giờ nghỉ.",
+    "slug": "bai-viet-phim-ngan-xem-nhanh",
+    "href": "/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh",
+    "body": [
+      "<p>Muốn xem trọn một phim ngắn trong giờ nghỉ, hãy chọn phim ngắn hơn thời gian bạn có. Tìm bản đầy đủ trên kênh của liên hoan phim hoặc đơn vị phát hành. Xem vài phút đầu để biết tình huống mở màn có cuốn bạn vào chuyện không.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại đặt trên giá đang chiếu cảnh phim hoạt hình, cạnh tách trà và đồng hồ để bàn, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Một suất phim ngắn trong giờ nghỉ.</figcaption></figure>",
+      "<h2>Nguồn xem phim ngắn</h2>",
+      "<p>Bắt đầu ở mục Screening Room của San Jose International Short Film Festival, nơi có phim chiếu trọn miễn phí và mục lọc theo thể loại. Phim đoạt giải Best of the Fest của liên hoan này có thể đủ điều kiện tranh Oscar. Bạn có thể lần theo tên phim từng đoạt giải để tìm bản phát hành chính thức.</p>",
+      "<p>Trên YouTube, kênh Short of the Week có các bản chiếu đầy đủ, như phim hoạt hình <i>The Windshield Wiper</i> dài 15 phút 7 giây. Khi tìm một tựa cụ thể, hãy đối chiếu tên đơn vị đăng với thông tin từ nhà làm phim hoặc liên hoan.</p>",
+      "<h2>Thử vài phút đầu</h2>",
+      "<p>Hướng dẫn của Ủy ban Điện ảnh New Zealand khuyên người viết phim ngắn sớm đưa khán giả vào chuyện và xây nhịp tới một cao trào. Khi xem thử, hãy để ý xem tình huống mở đầu có khiến bạn muốn biết chuyện gì xảy ra tiếp theo.</p>",
+      "<p>Xem xong, thử nghĩ lại chi tiết nào ở đầu phim khiến đoạn kết có sức nặng. Một lựa chọn của nhân vật hoặc một hình ảnh lặp lại có thể khép câu chuyện và vẫn để bạn nghĩ tiếp sau khi màn hình tắt.</p>",
+      "<h2>Thể loại hợp giờ nghỉ</h2>",
+      "<p>Hãy chọn theo cảm giác bạn muốn có lúc đứng dậy. Đọc một dòng giới thiệu để biết phim có hợp tâm trạng hôm đó. Nếu dễ mất hứng khi biết trước tình tiết, hãy dừng ở lời giới thiệu ngắn.</p>",
+      "<ul><li>Hài tình huống có thể đẩy một hiểu lầm nhỏ đến chỗ buồn cười chỉ qua vài lượt đối đáp.</li><li>Kinh dị có thể khiến một tiếng động lặp lại đủ sức giữ bạn chờ cảnh kế tiếp.</li><li>Hoạt hình ít thoại đáng thử khi bạn muốn theo câu chuyện qua chuyển động và biểu cảm.</li></ul>",
+      "<h2>Canh giờ để xem trọn</h2>",
+      "<p>Nếu có 15 phút nghỉ, chọn phim khoảng 10 phút để còn thời gian mở trình phát và chỉnh phụ đề. Khi phim vừa khít với giờ nghỉ, lưu lại cho lúc rảnh hơn. Sau khi xem xong, dành một phút để nhớ cảnh đọng lại nhất.</p>",
+      "<h2>Chọn một phim cho hôm nay</h2>",
+      "<p>Hãy lưu một tựa vừa thời lượng để giờ nghỉ tới có thể mở xem ngay. Nếu thích nghĩ về cách một câu chuyện lên màn ảnh, đọc thêm bài <a href=\"/bai-viet/bai-viet.html?bai=chuyen-the-thanh-phim\">vì sao truyện chuyển thể thành phim hay gây tranh cãi</a>.</p>"
+    ]
+  },
+  {
     "id": "ao-khoac-di-mua",
     "title": "Chọn áo khoác đi mưa: mặc sao cho không ướt?",
     "date": "2026-12-02",
