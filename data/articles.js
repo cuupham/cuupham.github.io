@@ -5,6 +5,36 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "phoi-do-di-lam-5-phut",
+    "title": "Phối đồ đi làm trong 5 phút mỗi sáng",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn sẵn một bộ từ tủ đồ đi làm và treo lên từ tối hôm trước. Sáng hôm sau, bạn có thể dành 5 phút để mặc và chỉnh trang trước khi ra cửa.",
+    "slug": "bai-viet-phoi-do-di-lam-5-phut",
+    "href": "/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut",
+    "body": [
+      "<p>Muốn phối đồ đi làm trong 5 phút, hãy chọn và treo sẵn cả bộ từ tối hôm trước. Dùng một công thức quen với màu nền trung tính và một điểm nhấn. Sáng dậy, bạn chỉ việc mặc bộ đã chọn và chỉnh trang trước khi ra cửa.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa góc tủ gọn gàng dưới ánh đèn buổi tối, với sơ mi trắng ngà và quần xám treo cùng nhau, khăn xanh rêu trên móc và giày đen bên dưới\"><figcaption>Bộ đồ đi làm được treo sẵn từ tối.</figcaption></figure>",
+      "<h2>Tủ đồ gọn, dễ phối</h2>",
+      "<p>Bắt đầu bằng những món bạn đã có và hay mặc đi làm. Các hướng dẫn về tủ đồ tối giản đưa ra những khoảng khác nhau, trải từ 15 đến 40 món. Hãy lấy đó làm mốc tham khảo và chọn số món phù hợp với lịch giặt đồ của bạn.</p>",
+      "<p>Chọn 3–4 màu trung tính và 1–2 màu nhấn từ những màu bạn vẫn mặc. Có thể để đồ trung tính chiếm khoảng 70% số món trong tủ. Để chọn màu nền, hãy nhìn vào chiếc quần hoặc chân váy bạn hay mặc nhất.</p>",
+      "<p>Khi muốn thêm đồ, hãy thử quy tắc “1 vào, 1 ra” để tủ không đầy dần. Trước khi mua, chia giá món đồ cho số lần bạn dự kiến mặc. Hãy ước tính số lần mặc dựa trên những bộ bạn có thể phối với món đó.</p>",
+      "<h2>Công thức phối đồ đi làm</h2>",
+      "<p>Tám áo và bốn món thuộc nhóm quần hoặc chân váy cho 32 cách ghép nếu áo nào cũng phối được với cả bốn món. Một ví dụ khác dùng tủ 15 món để phối hơn 30 bộ với 3–4 đôi giày.</p>",
+      "<p>Giữ sẵn 3–4 công thức hợp với quy định trang phục ở chỗ làm. Mỗi công thức là một kiểu kết hợp bạn đã mặc thử. Chụp lại bộ bạn thấy thoải mái để lần sau có thể chọn từ ảnh ngay cả khi đang vội.</p>",
+      "<ul><li>Ngày có cuộc họp: sơ mi trắng ngà, quần âu xám và giày đen.</li><li>Ngày làm việc thường lệ: áo dệt kim màu kem, chân váy đen và giày bệt.</li><li>Ngày được mặc thoải mái: áo có cổ màu trắng, quần jeans sẫm và giày thể thao trơn.</li><li>Ngày cần thêm lớp áo: váy suông màu than, áo khoác mỏng và giày kín mũi.</li></ul>",
+      "<p>Thử dùng một điểm nhấn để đổi vẻ ngoài của bộ đồ quen. Hôm muốn mặc lại bộ sơ mi trắng ngà và quần âu xám, bạn có thể thêm một chiếc khăn xanh rêu và giữ nguyên đôi giày đen.</p>",
+      "<h2>Buổi tối treo sẵn đồ</h2>",
+      "<p>Xem lịch làm việc và dự báo thời tiết cho ngày mai. Từ các công thức có sẵn, chọn một bộ hợp với lịch và có đủ đồ sạch để mặc. Bộ có món đang chờ giặt có thể dành cho hôm khác.</p>",
+      "<p>Treo cả bộ lên cùng một móc hoặc đặt các móc sát nhau. Để giày và phụ kiện gần bộ đã treo, ở chỗ bạn dễ lấy khi ra cửa. Sáng mai, bạn có thể lấy cả bộ ngay khi mở tủ.</p>",
+      "<h2>Buổi sáng gói gọn 5 phút</h2>",
+      "<p>Thử chia 5 phút theo nhịp dưới đây. Hãy giữ một công thức dự phòng đã thử sẵn để dùng khi thời tiết đổi. Nếu chỉ cần ấm hơn một chút, bạn có thể khoác thêm áo ngoài và giữ nguyên bộ đã treo.</p>",
+      "<ol><li>Phút đầu: lấy bộ đã treo và đổi sang bộ dự phòng nếu cần.</li><li>Ba phút tiếp: mặc đồ và mang đôi giày đã để sẵn.</li><li>Phút cuối: thêm điểm nhấn đã chọn và chỉnh lại trang phục trước gương.</li></ol>",
+      "<h2>Bộ đồ cho sáng mai</h2>",
+      "<p>Tối nay, chọn bộ bạn mặc thoải mái nhất ở chỗ làm và treo sẵn cho sáng mai. Khi muốn thử thêm cách phối với những món đã có, hãy đọc bài <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">Thời trang tối giản: ít đồ, mặc đẹp hơn</a>.</p>"
+    ]
+  },
+  {
     "id": "doc-truyen-online-khong-ton-thoi-gian",
     "title": "Đọc truyện online sao cho không tốn thời gian",
     "date": "2026-12-02",
@@ -599,9 +629,9 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 730 chương. Cả 9 truyện đều đang ra: 6 truyện có 1 tập, 3 truyện có 8 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 730 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, ba truyện có 8 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">Cả 9 truyện đều đang ra — 6 truyện 1 tập, 3 truyện 8 tập.</aside>",
+      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, ba truyện 8 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
       "<p>Chín truyện, tám thể loại — mỗi truyện một câu chuyện riêng.</p>",
       "<ul><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
