@@ -277,7 +277,7 @@ const redirects = {
   '/characters.html': '/truyen/characters.html',
   '/bai-viet.html': '/bai-viet/',
   '/games.html': '/games/',
-  ...Object.fromEntries(['snake', 'memory', '2048', 'tetris', 'do-min', 'flappy', 'ban-gach', 'sudoku', 'co-caro', 'dap-chuot', 'simon'].map(id =>
+  ...Object.fromEntries(['snake', 'memory', '2048', 'tetris', 'do-min', 'flappy', 'ban-gach', 'sudoku', 'co-caro', 'dap-chuot', 'simon', 'xay-thap'].map(id =>
     [`/${id}.html`, `/games/${id}.html`],
   )),
   ...Object.fromEntries([
