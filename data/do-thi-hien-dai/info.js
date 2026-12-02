@@ -1,12 +1,16 @@
+import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
   id: 'do-thi-hien-dai',
   tieuDe: 'Thành Phố Còn Một Người Đợi',
-  trangThai: 'dang-ra',
+  trangThai: TRANG_THAI.DANG_RA,
   nhanVat: [
     { id: 'mai-anh', ten: 'Mai Anh', vaiTro: 'Nhân viên phụ trách khách hàng tại công ty truyền thông' },
     { id: 'minh-khang', ten: 'Minh Khang', vaiTro: 'Phụ trách vận hành chuỗi cà phê' },
     { id: 'thao-vy', ten: 'Thảo Vy', vaiTro: 'Bạn cùng phòng của Mai Anh, kế toán công ty phân phối' },
     { id: 'quang-huy', ten: 'Quang Huy', vaiTro: 'Trưởng bộ phận khách hàng, quản lý trực tiếp của Mai Anh' },
+    { id: 'ha', ten: 'Hà', vaiTro: 'Giám đốc công ty truyền thông, duyệt giai đoạn thử phụ trách nhóm của Mai Anh' },
+    { id: 'dung', ten: 'Dung', vaiTro: 'Quản lý ca tại cửa hàng Minh Khang được điều sang' },
+    { id: 'linh', ten: 'Linh', vaiTro: 'Nhân viên thiết kế làm việc trong nhóm của Mai Anh' },
   ],
   timeline: [
     { moc: 'Sáu tháng trước Tập 1', suKien: 'Mai Anh được giao thử việc ở vị trí phụ trách khách hàng chính, nhưng mức tăng lương vẫn chưa được chốt.' },
@@ -21,16 +25,27 @@ export const STORY_INFO = {
     'Mai Anh — Quang Huy: nhân viên và quản lý trực tiếp trong bộ phận khách hàng',
     'Minh Khang — Quang Huy: hai đầu mối của chuỗi cà phê và công ty truyền thông trong cùng chiến dịch',
   ],
+  mucTieuChuong: 30,
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: 'Ly Cà Phê Chưa Kịp Uống' },
       { id: 'chuong-2', soChuong: 2, tieuDe: 'Những Con Số Sau Quầy' },
       { id: 'chuong-3', soChuong: 3, tieuDe: 'Bữa Tối Lúc Chín Giờ' },
       { id: 'chuong-4', soChuong: 4, tieuDe: 'Một Lần Nói Rõ' },
       { id: 'chuong-5', soChuong: 5, tieuDe: 'Tan Ca Vẫn Còn Mưa' },
+      { id: 'chuong-6', soChuong: 6, tieuDe: "Một Cuộc Hẹn Có Giờ Kết Thúc" },
+      { id: 'chuong-7', soChuong: 7, tieuDe: "Tờ Giấy Chiều Thứ Năm" },
+      { id: 'chuong-8', soChuong: 8, tieuDe: "Bàn Ăn Không Có Máy Tính" },
+      { id: 'chuong-9', soChuong: 9, tieuDe: "Ca Làm Ở Một Nơi Khác" },
+      { id: 'chuong-10', soChuong: 10, tieuDe: "Dòng Cuối Của Báo Cáo" },
+      { id: 'chuong-11', soChuong: 11, tieuDe: "Khi Hai Người Cùng Bận" },
+      { id: 'chuong-12', soChuong: 12, tieuDe: "Phần Việc Được Giao Lại" },
+      { id: 'chuong-13', soChuong: 13, tieuDe: "Cuộc Gọi Về Nhà" },
+      { id: 'chuong-14', soChuong: 14, tieuDe: "Một Buổi Chiều Bị Lỡ" },
+      { id: 'chuong-15', soChuong: 15, tieuDe: "Chỗ Trống Trong Lịch" },
     ],
   },
 };
