@@ -49,7 +49,7 @@ export const STORY_INFO = {
     "Bãi — Đội Số Không: huấn luyện viên và đội dự bị",
     "Dực — Khiết: đối thủ trong giải xếp hạng"
   ],
-  "mucTieuChuong": 360,
+  "mucTieuChuong": 420,
   "cacArc": [
     {
       "id": "arc-01",
@@ -134,18 +134,34 @@ export const STORY_INFO = {
     {
       "id": "arc-11",
       "ten": "Những khoảng trống trên lịch",
-      "tuChuong": 301,
-      "denChuong": 330,
+      "tuChuong": "301",
+      "denChuong": "330",
       "suKien": "Khi sân nghỉ cũ phải sửa, những người vừa nhận cờ cùng các đầu tuyến giữ dịch vụ qua lịch thiếu người; tranh chấp giờ chờ và kinh phí dự phòng buộc cộng đồng chọn phần đường thực sự giữ được.",
       "tienTrien": "Kế nhiệm giữ đúng phạm vi chứng nhận; Hợp Lộ cần tín hiệu nhìn thấy, người thay ca và quyền giảm lịch khi thân thể không đáp ứng."
     },
     {
       "id": "arc-12",
       "ten": "Chỗ nghỉ giữa hai chặng",
-      "tuChuong": 331,
-      "denChuong": 360,
+      "tuChuong": "331",
+      "denChuong": "360",
       "suKien": "Từ lịch nhỏ đã giữ được, hai trạm xét nối chặng dân sự qua một nơi nghỉ chung; mùa di cư đổi hướng và nguồn nước hữu hạn thử thách việc chia trách nhiệm khi khách chọn ở lại giữa đường.",
       "tienTrien": "Bàn giao từng chặng có người nhận và chăm lúc chờ; phối hợp không tăng sức chứa, xóa thương tích hay thay quyền lựa chọn bằng lệnh đi tiếp."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Mùa nước đến muộn",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Sau thỏa thuận hai chặng giới hạn, hai trạm chuẩn bị kỳ nước giao muộn và bảo dưỡng nơi nghỉ; cộng đồng phải giữ chăm hiện hữu, quyền chọn nơi ở và giờ công khi nguồn mới chưa tới, không lấy dự trữ sinh hoạt bù lời hứa trên giấy.",
+      "tienTrien": "Kiểm nguồn tại nơi nhận, giảm lịch trước hạn và kế nhiệm đúng phạm vi; phối hợp nhìn thấy không tăng sức chứa hay xóa thương tích."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Người giữ lịch mùa sau",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Các đầu tuyến xét chuyển giao phần lập lịch và kiểm công cho người đủ điều kiện sau đào tạo riêng; người từ chối vẫn có đường riêng, việc chăm đêm và quyết định tuyến giữ đúng thẩm quyền, các nghĩa vụ mùa trước có người tiếp nhận thực.",
+      "tienTrien": "Kế nhiệm qua thử sai, nghỉ và đánh giá độc lập; quyền mới chỉ hiệu lực sau kiểm điều kiện và bàn giao thật, không thành quyền chỉ huy vô hạn."
     }
   ],
   "tap1": {
@@ -2316,6 +2332,66 @@ export const STORY_INFO = {
         "id": "chuong-350",
         "soChuong": 350,
         "tieuDe": "Bàn giao ở đầu mũi tên sau",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Tờ lịch sau chiếc ghế trống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Nước ở đúng bên cửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Người nhận đêm nói giờ về",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Hai lời chọn ở đầu trạm",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Bụi qua mũi tên thứ hai",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Buổi sáng chưa mượn ngày mai",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Khoảng giờ được cấp lại",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Một nơi nhận không ở cuối đường",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Số người và những giờ không bước",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Hai chặng chỉ mở trong giờ đã nhận",
         "arc": "arc-12"
       }
     ]
