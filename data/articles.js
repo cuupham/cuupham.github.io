@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tin-cong-nghe-cuoi-thang-12",
+    "title": "Tin công nghệ cuối tháng 12: AI, chip và ứng dụng",
+    "date": "2026-12-02",
+    "category": "Tin tức & xu hướng",
+    "excerpt": "Mistral mở trọng số Clipstral để tìm ảnh và video. Waymo chọn chip AMD, Amazon ra mắt eero Enterprise và djay Pro 6 thêm TrackSense.",
+    "slug": "bai-viet-tin-cong-nghe-cuoi-thang-12",
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-cuoi-thang-12",
+    "body": [
+      "<p>Mistral phát hành Clipstral để tìm ảnh và video bằng mô tả, còn Waymo chọn chip AMD cho xe tự lái. Bản tin chốt ngày 02/12/2026, tổng hợp các công bố từ 30/11 đến 01/12 về phần mềm và hạ tầng.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, màn hình máy tính hiển thị kết quả tìm ảnh và video theo mô tả, cạnh bàn điều khiển DJ với dạng sóng phân màu, không chữ và không logo\"><figcaption>Tìm tư liệu bằng mô tả và xem cấu trúc bài nhạc trên dạng sóng.</figcaption></figure>",
+      "<h2>Clipstral tìm ảnh và video</h2>",
+      "<p>Mistral công bố Clipstral ngày 30/11 và phát hành trọng số cùng mã chạy mô hình theo giấy phép Apache 2.0. Mô hình biến tư liệu và câu truy vấn thành các biểu diễn số có thể so sánh. Cách này hỗ trợ tìm kiếm bằng văn bản nhiều ngôn ngữ.</p>",
+      "<p>Ví dụ, một nhóm dựng phim có thể dùng câu “xe chạy qua cầu lúc trời mưa” để tìm cảnh trong kho tư liệu. Hệ thống dùng Clipstral sẽ so câu đó với nội dung ảnh hoặc clip đã lập chỉ mục để xếp các kết quả gần nghĩa lên trước.</p>",
+      "<h2>Waymo chọn chip AMD</h2>",
+      "<p>Ngày 01/12, Waymo công bố hợp tác nhiều năm với AMD và chọn các bộ xử lý nhúng, trong đó có chip x86. Phần cứng hỗ trợ phần mềm Waymo Driver xử lý dữ liệu cảm biến ngay trên xe. Waymo cho biết việc xử lý diễn ra trong vài mili giây.</p>",
+      "<h2>eero Enterprise quản lý Wi-Fi</h2>",
+      "<p>Amazon ra mắt eero Enterprise ngày 30/11 cho doanh nghiệp vừa và lớn. Hệ thống quản lý mạng qua đám mây và thu phí thuê bao theo thiết bị. Theo Amazon, Wi-Fi tại 12 trung tâm xử lý đơn hàng của hãng đã chạy hoàn toàn trên hệ thống này.</p>",
+      "<p>Amazon cũng giới thiệu eero Switch để kết nối thiết bị có dây. Mẫu eero Directional 7 tập trung tín hiệu dọc lối đi trong kho. Thiết kế này phù hợp với nơi các kệ kim loại cao có thể chắn hoặc phản xạ sóng Wi-Fi.</p>",
+      "<h2>djay Pro 6 phân tích nhạc</h2>",
+      "<p>Algoriddim phát hành djay Pro 6 cho Mac và Windows ngày 01/12. TrackSense phân tích cấu trúc bài hát ngay trên máy và dùng màu để đánh dấu từng đoạn trên dạng sóng. Khi chuẩn bị chuyển bài, DJ có thể nhìn để biết đoạn điệp khúc sắp tới ở đâu.</p>",
+      "<ul><li>Magic Cue Points tự đặt điểm đánh dấu tại các đoạn quan trọng.</li><li>Phrase Sync căn các câu nhạc của hai bài để chuyển đoạn đúng chỗ.</li><li>Automix 2.0 xếp các bài hợp nhau rồi tự chuyển bài theo cấu trúc nhạc.</li></ul>",
+      "<h2>Đọc thêm tin công nghệ</h2>",
+      "<p>Trong <a href=\"/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12\">bản tin công nghệ kỳ trước</a>, bạn có thể đọc về trí nhớ cho robot và số liệu mới trong Google Search Console. Các kỳ khác nằm trong <a href=\"/bai-viet/\">mục Bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "tim-truyen-theo-the-loai",
     "title": "Tìm truyện theo thể loại trên Tobirift",
     "date": "2026-12-02",
