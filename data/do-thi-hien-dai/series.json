@@ -72,6 +72,14 @@
     {
       "moc": "Chương 15",
       "suKien": "Sat aftermidpoint: mutualexclusiveexploration+consenthandhold; fathercall pending."
+    },
+    {
+      "moc": "Chương 16–18",
+      "suKien": "trialweek4Mon directscope+overtimeapproved; TueKhangcancelsearly+callsfather/noacceptedmealdate; Thu boundednewstorelaunch/overload+rightsretained; Friquoteoptionspending+paidshiftrecorded/unpaiduntilcycle; Sunwalk."
+    },
+    {
+      "moc": "Chương 19–20",
+      "suKien": "trialweek5Mon Fridayleaveapproved; WedVyinterview/resultpending; Fri..SunMaiAnhvisitsmotheralone+returns; waterproofunfinished/noextra; nextMonweek6; finalreviewch22."
     }
   ],
   "quanHe": [
@@ -82,7 +90,9 @@
     "Mai Anh—Hà: trialrole6weeks; allowance+scope+reviewdate; permanentdecisionpending.",
     "Mai Anh—Linh: delegation+sharedbrief; supervisor admits missingconfirmation.",
     "Minh Khang—Dung: delegatedshiftoperations; supportwithinagreedauthority.",
-    "Mai Anh—Minh Khang ch15: mutualexclusiveexploration; earlydelaynotice; noengagement/cohabit."
+    "Mai Anh—Minh Khang ch15: mutualexclusiveexploration; earlydelaynotice; noengagement/cohabit.",
+    "Khang—father ch16: firstcallaboutdailywalk; mealdateunconfirmed; payoffch25.",
+    "Vy ch19: application+interviewdone; coursestillongoing; resultpending/noresignation/nooffer."
   ],
   "arcs": [
     {
@@ -91,7 +101,7 @@
       "tuChuong": 1,
       "denChuong": 30,
       "suKien": "workscope/payclarity; reciprocalpresence; familydebt+fatherabsence; actualend30",
-      "tienTrien": "published1..15; midpoint3/6weeks; resolve16..30; targetfixed30"
+      "tienTrien": "published1..20; week5complete; week6reviewch22; resolve21..30; targetfixed30"
     }
   ],
   "outline": [
