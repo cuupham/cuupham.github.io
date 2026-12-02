@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-giay-luoi-di-lam",
+    "title": "Chọn giày lười đi làm: thoải mái mà vẫn lịch sự",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Thử giày lười với đôi tất bạn định mang, rồi chọn da trơn hay da lộn theo quy định công sở và cách chăm giày.",
+    "slug": "bai-viet-chon-giay-luoi-di-lam",
+    "href": "/bai-viet/bai-viet.html?bai=chon-giay-luoi-di-lam",
+    "body": [
+      "<p>Chọn giày lười ôm mu bàn chân vừa phải, chừa chỗ cho ngón chân và giữ gót ổn định khi bước. Nếu chỗ làm chuộng trang phục chỉnh tề, hãy thử một đôi da trơn màu tối với loại tất bạn định mang.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một đôi giày lười da trơn đen và một đôi giày lười da lộn nâu đặt cạnh tất mỏng và quần tây gấp, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Giày lười da trơn và da lộn phối với quần tây.</figcaption></figure>",
+      "<h2>Thử giày bằng vài bước đi</h2>",
+      "<p>Thử cả hai chiếc với đôi tất bạn hay mang đi làm. Đứng lên, đi một đoạn và quay người để xem giày có xê dịch hay cọ chân. Gót có thể nhấc nhẹ khi đế còn cứng, miễn là chân vẫn nằm chắc trong giày.</p>",
+      "<ul><li>Mũi giày đủ rộng để các ngón cử động và đủ dài để ngón dài nhất không chạm đầu giày.</li><li>Thân giày ôm nhẹ mu bàn chân, không tạo điểm cấn khi bạn bước.</li><li>Gót trượt rõ ở mỗi bước hoặc bạn phải co ngón để giữ giày thì hãy thử phom khác.</li></ul>",
+      "<h2>Chăm da trơn và da lộn</h2>",
+      "<p>Da trơn màu đen hoặc nâu sẫm dễ phối với quần tây khi cần ăn mặc chỉnh tề. Lau bụi bằng khăn mềm và dùng xi phù hợp với lớp hoàn thiện của giày. Xem hướng dẫn của hãng trước khi đánh xi lần đầu.</p>",
+      "<p>Da lộn có bề mặt lì, hợp với quần chinos trong ngày ăn mặc thoải mái hơn. Dùng bàn chải chuyên dụng để gạt bụi khi giày khô. Tránh dùng xi của giày da trơn trên bề mặt da lộn.</p>",
+      "<h2>Phối giày và tất theo dịp</h2>",
+      "<p>Giày lười có thể đi cùng quần tây trong môi trường công sở theo kiểu business casual. Khi mới vào làm hoặc sắp gặp khách, hãy xem quy định trang phục của nơi làm việc trước. Nếu buổi gặp yêu cầu giày tây buộc dây, hãy chọn đúng kiểu đó.</p>",
+      "<p>Tất mỏng cùng tông quần là lựa chọn dễ phối khi ngồi xuống và ống quần nhấc lên. Nếu nơi làm việc cho phép để lộ cổ chân, thử tất tàng hình có mép nằm dưới miệng giày. Đi vài bước để kiểm tra tất có tuột xuống gót hay không.</p>",
+      "<h2>Làm quen giày mới ở nhà</h2>",
+      "<p>Với đôi đã vừa chân nhưng da còn cứng, hãy mang từng quãng ngắn trong nhà. Tăng thời gian nếu chân vẫn dễ chịu sau mỗi lần thử. Nếu giày ép ngón hoặc liên tục cọ cùng một chỗ, hãy đổi cỡ hoặc thử phom khác.</p>",
+      "<h2>Chọn đôi cho ngày đi làm</h2>",
+      "<p>Mang theo đôi tất thường dùng và thử giày với bộ đồ bạn hay mặc đến văn phòng. Nếu đường đi làm thường xuyên ướt, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=giay-di-mua\">cách chọn giày đi mưa</a> để chuẩn bị một đôi phù hợp cho những hôm đó.</p>"
+    ]
+  },
+  {
     "id": "sap-xep-tu-do-theo-mua",
     "title": "Sắp xếp tủ đồ theo mùa: nên cất gì, treo gì?",
     "date": "2026-12-02",
@@ -810,7 +836,7 @@ export const ARTICLES = [
       "<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi 1 tập với 5 chương có nội dung. Sau cụm “Cập nhật khung” là ngày 30/11/2026 trên thẻ này.</p>",
       "<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có 5 và 340 chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>",
       "<h2>Tra truyện theo thể loại</h2>",
-      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1080 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
+      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1090 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
       "<ul><li>Đời thường — <a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> · 12 tập, 340 chương</li><li>Manga học đường — <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> · 1 tập, 5 chương</li><li>Tiên hiệp — <a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> · 1 tập, 5 chương</li><li>Đô thị — <a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> · 1 tập, 5 chương</li><li>Trinh thám — <a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> · 1 tập, 5 chương</li><li>Phép thuật — <a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> · 12 tập, 360 chương</li><li>Hành động — <a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> · 12 tập, 360 chương</li></ul>",
       "<h2>Mở kho truyện</h2>",
       "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">9 truyện đang ra trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
