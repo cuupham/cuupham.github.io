@@ -18,3 +18,15 @@
 - evidence: dualcopies by Vân/Từ; Vô Trần signed admission eastclosure, copies gate+outerarchive; Kiêu admitted pill theft+knowing false accusation, signedleft; threechutekeys duty/uncle/sealedbackup; Kiêu delivered sealedpowder eveexam.
 - retained: shard/chest; Anwoodtag/redthread separated; burntboattoken; bone needle+freshblood sealed; powderbox under crock roofhouse2 guarded. Difference6cân=unresolved; warehouse fire report atdawn6.
 - next11-15: resolve sixcân+ledger arson+eastairpath; visualadult confirmation reserved16; no father's finalfate confirmation before18.
+
+## checkpoint-ch15
+- published11-15; timeline day6 dawnwarehousefire->noonpaperrecovery->afternooneastdrain->night15; shard unused6-15; cultivation unchanged DẫnKhí; irreversible losses unchanged; ch4 meal-loss still unidentified.
+- Tống warehouseweigher rescued through refusehatch; burns+leginjury; witness locked shreddedpages+oldweight; falseweight makes24cân roots read30; separate6cân powderbag matches Kiêu deliverycode, exact authorofarson unproven; uncle supervised/no conviction yet, remainsforquestioning.
+- Ngô Thận outerarchive clerk: damprestoration burntledger; dualcopies; shorthand transfer≠dead, cross=ngừngnhịptạichỗ, openring=active; first handwritingwarehouse, later prisoner; othernames/fates needtrace.
+- Hà lão eaststation9y, nephew sinceautumn; ropes lowered weeklywater2jars+half cân kê+oil; greenlampfailedsincearrayreversal; not checkedbelowbefore13; gives9yreceipts, participatesairguard. No invented personalnameforuncle/father.
+- eaststation30ftshaft->dryplatform->oldfloodgate sealedchấp pháp; outsidewater higher; firstdraincleared, barrieronly2fingeropen; runoffisolatedsettlingpits+downstreamguard; secondbranch blocked beneathbed/buồng2 neededbeforedecouple.
+- position15: Hoài splinted atdrybed bybuồng3wall, Vân+Từ+Ngô+Kiêu+guards eaststation; VôTrần injuredabove/chưa vào eastshaft, writtenoldmemorymaps. Kiêu wristinjury+newribbruise rescuingdisciple fromfallingbucket; admits2rewardpills+thirdtakenearly; noforgiveness/absolution.
+- prisoner15: adultvoice/hand, selfnames Lâm An, answersHoài childhood brickcheating, warmwrist pulseweakregular feltbyVân; nofacevisualuntil16; can drinkwater+thinporridge, weakbreath/chestpainstanding; nameactivebuồng3, status người giữnhịp cònthở. Countotherliveprisonersunknown; saysone onthisside only.
+- prisoner aids: knottedrope/boneĐông->route; underfloorledger sentpiecesthroughslot; knowsresonance, warns chestawayfromrings+no replacementoffering+keepairvent. Physical mechanisms notallknown; no omniscience.
+- evidence custody: originalsNgô/Từ+copiesouterarchive/gate; woodtag+burntboattokenHoài; separatedredthread+freshblood+needleVân; ledgertracedtosalvagedpages throughcode; officialeastclosure rubbing retained.
+- next16 adultAnface+rescueprocess;17 captivitytestimony;18 fatherfate;19-20 evidenceassembly+nonreplacementexit;21-30 fixedending. No realmjump/memoryrestoration/instanthealing.
