@@ -101,7 +101,7 @@
       "tuChuong": 1,
       "denChuong": 30,
       "suKien": "workscope/payclarity; reciprocalpresence; familydebt+fatherabsence; actualend30",
-      "tienTrien": "published1..20; week5complete; week6reviewch22; resolve21..30; targetfixed30"
+      "tienTrien": "published1..25; targetfixed30; ending26..30reserved"
     }
   ],
   "outline": [
@@ -208,27 +208,27 @@
     {
       "soChuong": 21,
       "tieuDe": "Buổi Duyệt Không Có Lối Tắt",
-      "keHoach": "Khách muốn bỏ số xấu; Mai Anh giữ báo cáo đủ, Hà bảo vệ phạm vi; chấp nhận quy mô nhỏ."
+      "keHoach": "canon; immutable; source tap-1/chuong-21.js"
     },
     {
       "soChuong": 22,
       "tieuDe": "Chiếc Ghế Của Trưởng Nhóm",
-      "keHoach": "Kết sáu tuần, đánh giá cụ thể; chức danh/lương chính thức được ghi văn bản, không phép màu tiền bạc."
+      "keHoach": "canon; immutable; source tap-1/chuong-22.js"
     },
     {
       "soChuong": 23,
       "tieuDe": "Một Ca Làm Bình Thường",
-      "keHoach": "Khang chuyển giao được ca cho quản lý có quyền thực, không cần cứu quầy liên tục; nhân viên đủ nghỉ."
+      "keHoach": "canon; immutable; source tap-1/chuong-23.js"
     },
     {
       "soChuong": 24,
       "tieuDe": "Khoản Tiền Gửi Về",
-      "keHoach": "Mai Anh trả nợ theo lịch, lập dự phòng nhỏ; không xóa hết nợ bất ngờ."
+      "keHoach": "canon; immutable; source tap-1/chuong-24.js"
     },
     {
       "soChuong": 25,
       "tieuDe": "Bữa Cơm Với Ba",
-      "keHoach": "Khang chủ động ăn cùng ba, nói chuyện đã bỏ lỡ; ba không đổi hoàn toàn sau một tối."
+      "keHoach": "canon; immutable; source tap-1/chuong-25.js"
     },
     {
       "soChuong": 26,
