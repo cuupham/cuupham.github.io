@@ -1,0 +1,103 @@
+.tim-diem-khac-game { width: min(100%, 66rem); }
+.tim-diem-khac-game .game-hint { display: block; }
+
+.tim-diem-khac-board {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(.375rem, 1.5vw, 1rem);
+  min-height: 12rem;
+}
+
+.tim-diem-khac-board figure {
+  display: grid;
+  grid-template-rows: minmax(2.75em, auto) auto;
+  align-content: center;
+  gap: .375rem;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(.25rem, 1vw, .625rem);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+}
+
+.tim-diem-khac-board figcaption {
+  align-self: end;
+  padding-inline: .25rem;
+  color: var(--muted);
+  font-size: var(--font-xs);
+  font-weight: 750;
+}
+
+.tim-diem-khac-board canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--control-radius) / 2);
+  background: var(--arcade);
+}
+
+.tim-diem-khac-board[data-phase="playing"] #changed-picture {
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.tim-diem-khac-board canvas:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tim-diem-khac-keys,
+.tim-diem-khac-feedback {
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.tim-diem-khac-keys { margin: var(--space-1) 0 0; }
+.tim-diem-khac-game .tim-diem-khac-feedback { min-height: 1.6em; }
+
+.game-thumb:has(.tim-diem-khac-cover) { background: #244b4f; }
+
+.tim-diem-khac-cover {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6%;
+  width: 85%;
+}
+
+.tim-diem-khac-cover i {
+  --cover-sun: #ffd475;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: .2rem solid #ffedca;
+  border-radius: .45rem;
+  background:
+    radial-gradient(circle at 73% 26%, var(--cover-sun) 0 11%, transparent 12%),
+    linear-gradient(150deg, transparent 56%, #4a9b78 57% 81%, transparent 82%) bottom right / 83% 100% no-repeat,
+    linear-gradient(30deg, #60b386 0 37%, transparent 38%),
+    linear-gradient(#7bccce, #eaf5ce);
+  box-shadow: 0 .25rem .5rem #142d37a8;
+}
+
+.tim-diem-khac-cover i + i { --cover-sun: #f38971; }
+
+.tim-diem-khac-cover i + i::after {
+  position: absolute;
+  top: 6%;
+  right: 10%;
+  width: 29%;
+  aspect-ratio: 1;
+  border: .13rem solid #973134;
+  border-radius: 50%;
+  content: "";
+}
+
+@media (min-width: 38rem) {
+  .tim-diem-khac-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (pointer: coarse) {
+  .tim-diem-khac-keys { display: none; }
+}
