@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "doc-tho-truoc-khi-ngu",
+    "title": "Đọc thơ trước khi ngủ: chọn tập nào ngắn gọn",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn một tập có bài ngắn, dễ đọc thành tiếng. Thử thơ Trần Đăng Khoa hoặc haiku và dành vài phút mỗi tối để đọc chậm.",
+    "slug": "bai-viet-doc-tho-truoc-khi-ngu",
+    "href": "/bai-viet/bai-viet.html?bai=doc-tho-truoc-khi-ngu",
+    "body": [
+      "<p>Để đọc thơ trước khi ngủ, hãy chọn tập có nhiều bài ngắn mà bạn có thể đọc trọn trong vài phút. Thử <em>Góc sân và khoảng trời</em> nếu thích cảnh vật thân thuộc, hoặc một tuyển tập haiku nếu muốn đọc vài dòng mỗi tối.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, tập thơ giấy mở trên bàn cạnh ghế đọc dưới đèn vàng, có thẻ đánh dấu trang, không chữ và không logo\"><figcaption>Một tập thơ mở sẵn dưới đèn đọc.</figcaption></figure>",
+      "<h2>Tập thơ cho vài phút đọc</h2>",
+      "<p><em>Góc sân và khoảng trời</em> của Trần Đăng Khoa hợp với người thích hình ảnh cây cỏ và con vật gần gũi. Bản bìa mềm của Nhà xuất bản Kim Đồng có 68 trang. Bạn có thể giở mục lục, chọn một nhan đề gợi tò mò rồi đánh dấu bài muốn đọc tiếp.</p>",
+      "<p><em>The Essential Haiku: Versions of Basho, Buson, and Issa</em> là bản tiếng Anh của Robert Hass, dành cho người muốn thử thơ Nhật qua bản dịch. Haiku truyền thống thường gói một khoảnh khắc thiên nhiên trong ba dòng. Nếu đọc bản dịch tiếng Việt, hãy đọc thử vài bài để xem mình có thích cách dùng từ của người dịch.</p>",
+      "<h2>Chọn tập bằng cách đọc thử</h2>",
+      "<p>Mở vài trang ở giữa tập và thử đọc một bài từ đầu đến cuối. Một cuốn mỏng vẫn có thể khiến bạn muốn dừng lại lâu ở từng khổ. Hãy chọn theo trải nghiệm đọc thử, nhất là nếu bạn chỉ muốn dành vài phút cho thơ.</p>",
+      "<ul><li>Độ dài: chọn tập có nhiều bài bạn đọc trọn được trong một lượt.</li><li>Đề tài: thử cảnh vườn nhà hoặc thiên nhiên nếu bạn thích hình ảnh cụ thể.</li><li>Trình bày: chọn chữ dễ nhìn dưới đèn đọc, với khoảng cách rõ giữa các khổ.</li></ul>",
+      "<h2>Đọc thành tiếng để nghe nhịp</h2>",
+      "<p>Đọc đủ nhỏ để nghe rõ giọng mình và giữ nhịp như khi nói chuyện. Dựa vào dấu câu để lấy hơi, rồi đọc liền nếu ý thơ còn chạy sang dòng sau. Thử đọc lại một khổ để nghe xem chỗ ngắt làm câu thơ đổi nghĩa thế nào.</p>",
+      "<h2>Dành vài phút để thư giãn</h2>",
+      "<p>Để sẵn sách giấy ở ghế đọc để có thể mở sách sau khi cất điện thoại. Hướng dẫn của Kingston and Richmond NHS Foundation Trust gợi ý đọc sách để thư giãn và hạn chế dùng màn hình trước giờ ngủ. Một bài thơ ngắn là một cách thử thói quen ấy.</p>",
+      "<h2>Bắt đầu với một bài</h2>",
+      "<p>Tối nay, đọc một bài bạn đã đánh dấu rồi khép sách khi thấy đủ. Nếu muốn sắp xếp lại cả buổi tối, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">hướng dẫn ngủ đủ giấc</a> trên Tobirift.</p>"
+    ]
+  },
+  {
     "id": "giat-ao-khoac-phao",
     "title": "Giặt áo khoác phao: giữ ấm, tránh vón lông tơ",
     "date": "2026-12-02",
