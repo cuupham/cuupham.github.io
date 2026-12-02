@@ -41,7 +41,7 @@ test('the home page and overview articles show the current totals', async ({ pag
     await expect(content).not.toContainText(/\b(?:6 truyện|30 chương)\b/i);
   }
   await page.goto('/index.html#ve');
-  await expect(page.locator('.gateway-card[href="/bai-viet/"] .stat-chip')).toHaveText('28 bài viết');
+  await expect(page.locator('.gateway-card[href="/bai-viet/"] .stat-chip')).toHaveText('29 bài viết');
   await page.goto('/truyen/');
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', new RegExp(`9 truyện.*${total} chương`));
 });
