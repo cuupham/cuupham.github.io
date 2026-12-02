@@ -2390,6 +2390,72 @@ export const STORY_INFO = {
         "arc": "arc-12"
       }
     ]
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Dấu đo qua mùa khác",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Câu hỏi trở lại cùng hơi nước",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Hai mặt thang không cùng lời hứa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Giá của một buổi chờ khô",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Hộp che ở cạnh cửa kho",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Chữ ký chỉ nhận hai buổi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Buổi khô có một lượng thật",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Kim chỉ cao khi sợi lưới còn ướt",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Những phút không được điền từ trí nhớ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Lượt sớm được trả về người chọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Một ô trưa trên lịch mùa ẩm",
+        "arc": "arc-13"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2405,3 +2471,4 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
