@@ -1492,6 +1492,36 @@ export const STORY_INFO = {
         "soChuong": 220,
         "tieuDe": "Một sàn trống chạm xuống",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Tiếng nói ở cửa tuyến",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Hòn đảo không ký bằng một tên",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Mẫu đá có hai mặt",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Phần sức nặng còn ở trên trời",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Giá tiền của một bậc dừng",
+        "arc": "arc-08"
       }
     ]
   }
