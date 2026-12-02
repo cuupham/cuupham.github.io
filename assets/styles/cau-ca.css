@@ -1,0 +1,197 @@
+.cau-ca-game { width: min(100%, 42rem); }
+.cau-ca-game .game-hint { display: block; }
+.cau-ca-game .game-actions .button { flex: 1; justify-content: center; }
+.cau-ca-game .game-actions .button:disabled { opacity: .55; cursor: default; }
+
+.cau-ca-pond {
+  position: relative;
+  display: grid;
+  min-height: clamp(15.5rem, 48vw, 21rem);
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.cau-ca-pond[data-phase="swimming"],
+.cau-ca-pond[data-phase="bite"] { cursor: pointer; }
+
+.cau-ca-scene,
+.cau-ca-cover {
+  position: absolute;
+  inset: 0;
+  --waterline: 35%;
+  background:
+    radial-gradient(ellipse at 68% 17%, #ffe8ac 0%, transparent 25%),
+    linear-gradient(155deg, #bde9de, #f8d7a7) top / 100% var(--waterline) no-repeat,
+    radial-gradient(ellipse at 50% var(--waterline), #3aaeb1, transparent 58%),
+    linear-gradient(158deg, #277e99, #133c66 71%, #142f53);
+}
+
+.cau-ca-scene::before,
+.cau-ca-cover::before {
+  content: "";
+  position: absolute;
+  inset: var(--waterline) 0 0;
+  border-top: 3px solid #b9f9e7;
+  background:
+    radial-gradient(ellipse at 14% 17%, #caeff677 0 8%, transparent 9%) 0 0 / 24% .75rem,
+    radial-gradient(ellipse at 64% 76%, #8dd0dc44 0 9%, transparent 10%) 0 .4rem / 30% 2.5rem;
+  mask-image: linear-gradient(#000, transparent 85%);
+}
+
+.cau-ca-float {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: var(--waterline);
+  width: var(--float-width, 1.2rem);
+  aspect-ratio: 3 / 4;
+  translate: -50% -66%;
+  border-radius: 52% 52% 48% 48%;
+  background: linear-gradient(#ff695a 60%, #fff6dd 60%);
+  box-shadow: inset -.2em -.13em #842b263b, 0 .1em .3em #173e6466;
+}
+
+.cau-ca-float::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: calc(50% - 1px);
+  width: 2px;
+  height: 110%;
+  background: #223c57;
+}
+
+.cau-ca-float::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 66%;
+  width: 240%;
+  height: 45%;
+  translate: -50% -50%;
+  border: 1px solid #c8fff0;
+  border-radius: 50%;
+}
+
+.cau-ca-swimmer {
+  position: absolute;
+  top: 58%;
+  left: 50%;
+  width: clamp(2.65rem, 10vw, 4.5rem);
+  translate: -50% -50%;
+}
+
+.cau-ca-pond:is([data-phase="between"], [data-phase="finished"]) .cau-ca-swimmer {
+  visibility: hidden;
+}
+
+.cau-ca-fish {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.9;
+  border-radius: 65% 50% 50% 65%;
+  --fish-color: #82e6d4;
+  background:
+    radial-gradient(circle at 76% 39%, #122e4d 0 6%, transparent 7%),
+    linear-gradient(155deg, var(--fish-color) 55%, #112c5466);
+}
+
+.cau-ca-fish[data-kind="gold"] { --fish-color: #ffd479; }
+.cau-ca-fish[data-kind="rare"] { --fish-color: #edb6fb; }
+
+.cau-ca-fish::before,
+.cau-ca-fish::after {
+  content: "";
+  position: absolute;
+  background: var(--fish-color);
+}
+
+.cau-ca-fish::before {
+  top: 14%;
+  right: 87%;
+  width: 39%;
+  height: 72%;
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 20% 50%);
+}
+
+.cau-ca-fish::after {
+  left: 26%;
+  bottom: 92%;
+  width: 34%;
+  height: 28%;
+  clip-path: polygon(0 100%, 36% 0, 80% 15%, 100% 100%);
+}
+
+.cau-ca-pond:is([data-phase="swimming"], [data-phase="bite"]) .cau-ca-swimmer {
+  animation: cau-ca-swim calc(2 * var(--swim-duration)) linear infinite,
+             cau-ca-turn calc(2 * var(--swim-duration)) step-end infinite;
+}
+
+.cau-ca-pond[data-phase="bite"] .cau-ca-swimmer { animation-play-state: paused; }
+.cau-ca-pond[data-phase="bite"] .cau-ca-float {
+  translate: -50% 25%;
+  animation: cau-ca-shake 140ms ease-in-out infinite alternate;
+}
+
+@keyframes cau-ca-swim {
+  0%, 100% { left: 13%; }
+  50% { left: 87%; }
+}
+
+@keyframes cau-ca-turn {
+  0% { scale: 1 1; }
+  50% { scale: -1 1; }
+  100% { scale: 1 1; }
+}
+
+@keyframes cau-ca-shake {
+  from { rotate: -16deg; }
+  to { rotate: 16deg; }
+}
+
+.cau-ca-feedback {
+  position: relative;
+  z-index: 1;
+  align-self: end;
+  justify-self: center;
+  margin: 0 .5rem .75rem;
+  padding: .3rem .85rem;
+  border-radius: 999px;
+  background: #142f53;
+  color: #e7faf8;
+  font-size: var(--font-sm);
+  font-weight: 700;
+  text-align: center;
+}
+
+.cau-ca-feedback:empty {
+  padding: 0;
+}
+
+.cau-ca-pond[data-phase="bite"] .cau-ca-feedback {
+  background: #ffdb91;
+  color: #382305;
+}
+
+.cau-ca-cover {
+  --float-width: clamp(.65rem, 2vw, 1rem);
+}
+
+.cau-ca-cover .cau-ca-fish {
+  position: absolute;
+  width: 22%;
+}
+
+.cau-ca-cover .cau-ca-fish:nth-child(2) { top: 55%; left: 19%; }
+.cau-ca-cover .cau-ca-fish:nth-child(3) { top: 48%; right: 17%; scale: -.84 .84; }
+.cau-ca-cover .cau-ca-fish:nth-child(4) { top: 73%; left: 44%; scale: .62; }
+
+@media (min-width: 40rem) {
+  .cau-ca-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cau-ca-pond:is([data-phase="swimming"], [data-phase="bite"]) .cau-ca-swimmer,
+  .cau-ca-pond[data-phase="bite"] .cau-ca-float { animation: none; }
+}
