@@ -113,7 +113,7 @@ export const STORIES = [
     trangChiTiet: 'truyen/trinh-tham-bi-an.html',
     tieuDe: "Khoản Chi Cho Người Chết",
     theLoai: 'Trinh thám',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     tomTat:
       'Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang trong đêm mưa, ban đầu tưởng là tai nạn trượt ngã. ' +
       'Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống để bóc trần bí mật trong tòa nhà.',
