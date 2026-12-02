@@ -2041,6 +2041,36 @@ export const STORY_INFO = {
         "soChuong": 305,
         "tieuDe": "Khoảng bàn Sợi không nhận thêm",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Tấm bảng quay mặt vào tường",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Chiếc ghế rời sân trước viên đá đầu",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Ngõ sau chưa thuộc bản đồng ý",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Một buổi chờ vẫn có người nhận",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Đầu tuần còn những ô để trắng",
+        "arc": "arc-11"
       }
     ]
   }
