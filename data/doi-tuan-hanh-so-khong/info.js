@@ -49,7 +49,7 @@ export const STORY_INFO = {
     "Bãi — Đội Số Không: huấn luyện viên và đội dự bị",
     "Dực — Khiết: đối thủ trong giải xếp hạng"
   ],
-  "mucTieuChuong": 300,
+  "mucTieuChuong": 360,
   "cacArc": [
     {
       "id": "arc-01",
@@ -130,6 +130,22 @@ export const STORY_INFO = {
       "denChuong": 300,
       "suKien": "Đội cũ đào tạo lớp hộ tống kế tiếp, bàn giao từng chặng cho cộng đồng và giải quyết các nghĩa vụ còn lại để đường dân sự tiếp tục mở qua nhiều mùa di cư.",
       "tienTrien": "Kế nhiệm có chứng nhận, quyền từ chối và giám sát phù hợp; thương tích, khiếm thính và cái giá nghỉ dưỡng còn nguyên."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Những khoảng trống trên lịch",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "suKien": "Khi sân nghỉ cũ phải sửa, những người vừa nhận cờ cùng các đầu tuyến giữ dịch vụ qua lịch thiếu người; tranh chấp giờ chờ và kinh phí dự phòng buộc cộng đồng chọn phần đường thực sự giữ được.",
+      "tienTrien": "Kế nhiệm giữ đúng phạm vi chứng nhận; Hợp Lộ cần tín hiệu nhìn thấy, người thay ca và quyền giảm lịch khi thân thể không đáp ứng."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Chỗ nghỉ giữa hai chặng",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "suKien": "Từ lịch nhỏ đã giữ được, hai trạm xét nối chặng dân sự qua một nơi nghỉ chung; mùa di cư đổi hướng và nguồn nước hữu hạn thử thách việc chia trách nhiệm khi khách chọn ở lại giữa đường.",
+      "tienTrien": "Bàn giao từng chặng có người nhận và chăm lúc chờ; phối hợp không tăng sức chứa, xóa thương tích hay thay quyền lựa chọn bằng lệnh đi tiếp."
     }
   ],
   "tap1": {
