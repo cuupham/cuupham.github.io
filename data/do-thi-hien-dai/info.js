@@ -2,7 +2,7 @@ import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
   id: 'do-thi-hien-dai',
   tieuDe: 'Thành Phố Còn Một Người Đợi',
-  trangThai: TRANG_THAI.DANG_RA,
+  trangThai: TRANG_THAI.HOAN_THANH,
   nhanVat: [
     { id: 'mai-anh', ten: 'Mai Anh', vaiTro: 'Nhân viên phụ trách khách hàng tại công ty truyền thông' },
     { id: 'minh-khang', ten: 'Minh Khang', vaiTro: 'Phụ trách vận hành chuỗi cà phê' },
@@ -29,7 +29,7 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: 'Ly Cà Phê Chưa Kịp Uống' },
       { id: 'chuong-2', soChuong: 2, tieuDe: 'Những Con Số Sau Quầy' },
@@ -51,6 +51,16 @@ export const STORY_INFO = {
       { id: 'chuong-18', soChuong: 18, tieuDe: 'Bản Đề Nghị Tháng Sau' },
       { id: 'chuong-19', soChuong: 19, tieuDe: 'Ngày Vy Đi Phỏng Vấn' },
       { id: 'chuong-20', soChuong: 20, tieuDe: 'Đường Về Không Vội' },
+      { id: 'chuong-21', soChuong: 21, tieuDe: 'Buổi Duyệt Không Có Lối Tắt' },
+      { id: 'chuong-22', soChuong: 22, tieuDe: 'Chiếc Ghế Của Trưởng Nhóm' },
+      { id: 'chuong-23', soChuong: 23, tieuDe: 'Một Ca Làm Bình Thường' },
+      { id: 'chuong-24', soChuong: 24, tieuDe: 'Khoản Tiền Gửi Về' },
+      { id: 'chuong-25', soChuong: 25, tieuDe: 'Bữa Cơm Với Ba' },
+      { id: 'chuong-26', soChuong: 26, tieuDe: 'Người Bạn Cùng Phòng' },
+      { id: 'chuong-27', soChuong: 27, tieuDe: 'Một Lời Hẹn Rõ Ràng' },
+      { id: 'chuong-28', soChuong: 28, tieuDe: 'Mái Nhà Qua Mùa Mưa' },
+      { id: 'chuong-29', soChuong: 29, tieuDe: 'Chiều Thứ Bảy Được Giữ Lại' },
+      { id: 'chuong-30', soChuong: 30, tieuDe: 'Thành Phố Còn Một Người Đợi' },
     ],
   },
 };
