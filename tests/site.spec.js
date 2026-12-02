@@ -229,6 +229,15 @@ test('/bai-viet/ lists links to all seven articles', async ({ page, request, bas
   await expectLocalFiles(request, expected, page.url());
 });
 
+// Regression: a tall [data-reveal] main must reveal on load. With threshold
+// 0.15 the /bai-viet/ main (~7900px, ~10% visible) never reached it and the
+// whole page stayed at opacity 0.
+test('/bai-viet/ main reveals on load despite its height', async ({ page }) => {
+  await openPage(page, '/bai-viet/');
+  await expect(page.locator('main[data-reveal]')).toHaveClass(/is-visible/);
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector('main')).opacity)).toBe('1');
+});
+
 test('story query URLs advertise the same canonical pages and covers as the registry', async ({ page }) => {
   const { STORIES } = await import('../data/stories.js');
   for (const story of STORIES) {
