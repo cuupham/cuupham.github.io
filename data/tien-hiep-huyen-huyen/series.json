@@ -70,6 +70,10 @@
     {
       "moc": "Ngày thứ sáu Tập 1",
       "suKien": "Kho cháy; Tống được cứu, sổ được phục hồi; mở khe xả cửa đông; người buồng ba tự xưng Lâm An, xác nhận mạch sống, chưa thấy mặt."
+    },
+    {
+      "moc": "Ngày thứ bảy Tập 1",
+      "suKien": "Xác nhận An trưởng thành; lời chứng+giấy cũ+ngách mộ xác lập cha tử vong sau khi không được chuyển qua cửa đông; hồ sơ trình đại điện; cứu An khỏi buồng bằng chuyển áp tạm, mạng tên còn nối chuông."
     }
   ],
   "quanHe": [
@@ -132,10 +136,10 @@
     "30": "Bến Lau đón sáng"
   },
   "checkpoint": {
-    "publishedThrough": 15,
-    "nextChapter": 16,
-    "currentTime": "Đêm ngày thứ sáu",
+    "publishedThrough": 20,
+    "nextChapter": 21,
+    "currentTime": "Đêm ngày thứ bảy; An nằm giường ngoài buồng ba, chưa lên giếng",
     "endingChapter": 30,
-    "resolution": "fixed outline16-30 unchanged; rescue16-20; accountability+closure21-30"
+    "resolution": "21-30 fixed; witness protection, original closure order, council responsibility, evacuation, next tide, seal surrender, name-network separation27, shard power relinquishment28, burials29, ending30"
   }
 }

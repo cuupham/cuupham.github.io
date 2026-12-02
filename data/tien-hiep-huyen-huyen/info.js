@@ -1,3 +1,5 @@
+import { TRANG_THAI } from "../stories.js";
+
 // Thông tin truyện "Tàn Chung Vấn Đạo" (slug: tien-hiep-huyen-huyen).
 //
 // Theo story bible đã định sẵn.
@@ -6,7 +8,7 @@
 export const STORY_INFO = {
   id: 'tien-hiep-huyen-huyen',
   tieuDe: 'Tàn Chung Vấn Đạo',
-  trangThai: 'dang-ra',
+  trangThai: TRANG_THAI.DANG_RA,
   nhanVat: [
     { id: 'lam-hoai', ten: 'Lâm Hoài', vaiTro: 'Nhân vật chính — tạp dịch Thanh Huyền Tông, mang mảnh chuông đồng của cha' },
     { id: 'lam-an', ten: 'Lâm An', vaiTro: 'Em trai Lâm Hoài, mất tích trong trận lũ Bến Lau' },
@@ -24,6 +26,7 @@ export const STORY_INFO = {
     { moc: 'Ngày thứ nhất đến ngày thứ ba Tập 1', suKien: 'Bị vu lấy thuốc, Lâm Hoài phải vét giếng cổ; mảnh chuông thức tỉnh, đưa hắn từ Cảm Khí bước vào Dẫn Khí' },
     { moc: 'Ngày thứ tư đến đêm thứ năm Tập 1', suKien: 'Lâm Hoài dự khảo hạch nhờ Phạm Vô Trần bảo chứng; linh triều đến sớm, phong ấn dưới giếng nứt vỡ' },
     { moc: 'Ngày thứ sáu Tập 1', suKien: 'Cứu người khỏi kho cháy, phục hồi sổ tiếp tế, mở khe xả cửa đông; người sau vách tự xưng Lâm An và được xác nhận có mạch, chưa nhìn thấy mặt' },
+    { moc: 'Ngày thứ bảy Tập 1', suKien: 'Gặp Lâm An trưởng thành, đối lời chứng với giấy cũ và ngách mộ của cha; trình hồ sơ trước đại điện; chuyển áp bảo dưỡng và đưa An khỏi buồng ba, chưa tháo mạng tên khỏi chuông' },
   ],
   quanHe: [
     'Lâm Hoài — Lâm An: anh em ruột, Lâm An mất tích trong trận lũ Bến Lau',
@@ -34,7 +37,7 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: "Kẻ Gánh Nước Không Có Linh Mạch" },
       { id: 'chuong-2', soChuong: 2, tieuDe: "Giá Của Một Tiếng Chuông" },
@@ -51,6 +54,11 @@ export const STORY_INFO = {
       { id: 'chuong-13', soChuong: 13, tieuDe: "Cửa Thoát Phía Đông" },
       { id: 'chuong-14', soChuong: 14, tieuDe: "Người Gõ Từ Bên Kia" },
       { id: 'chuong-15', soChuong: 15, tieuDe: "Sổ Tên Người Sống" },
+      { id: 'chuong-16', soChuong: 16, tieuDe: "Lâm An Đã Lớn" },
+      { id: 'chuong-17', soChuong: 17, tieuDe: "Mười Năm Sau Cửa" },
+      { id: 'chuong-18', soChuong: 18, tieuDe: "Cha Ở Lại Dòng Nước" },
+      { id: 'chuong-19', soChuong: 19, tieuDe: "Bằng Chứng Trước Đại Điện" },
+      { id: 'chuong-20', soChuong: 20, tieuDe: "Một Đường Thoát Cho Người Sống" },
     ],
   },
 };
