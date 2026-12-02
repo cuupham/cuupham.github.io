@@ -1433,6 +1433,72 @@ export const STORY_INFO = {
         "arc": "arc-07"
       }
     ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Những con đường được giữ",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Cửa thành còn chưa có lệnh mở",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Hai mươi hai tên bên bậc nước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Lá cờ thứ ba chưa có người nhận",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Cái giá của một chỗ còn trống",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Vệt nước bên dưới bậc cửa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Người cuối cùng phải trả lời",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Khoảng trống dành cho người thay",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Ba bảng cùng biết một lần dừng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Chiếc túi che mất một con số",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Tám người qua cửa trong",
+        "arc": "arc-08"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1443,3 +1509,4 @@ STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
