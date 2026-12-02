@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "quan-ly-mat-khau",
+    "title": "Quản lý mật khẩu: nhớ một mật khẩu chính là đủ",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Hãy nhớ một mật khẩu chính đủ mạnh để mở kho và để trình quản lý tạo, lưu mật khẩu riêng cho từng tài khoản. Khi chuyển sang cách này, hãy đổi mật khẩu dùng lại ở tài khoản thư điện tử trước.",
+    "slug": "bai-viet-quan-ly-mat-khau",
+    "href": "/bai-viet/bai-viet.html?bai=quan-ly-mat-khau",
+    "body": [
+      "<p>Hãy nhớ một mật khẩu chính đủ mạnh để mở kho và để trình quản lý tạo, lưu mật khẩu riêng cho từng tài khoản. Khi chuyển sang cách này, hãy đổi mật khẩu dùng lại ở tài khoản thư điện tử trước.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, máy tính xách tay mở kho mật khẩu với ba mục có ký tự che kín, cạnh điện thoại hiện biểu tượng xác thực, không chữ và không biểu trưng thương hiệu\"><figcaption>Mỗi tài khoản có một mật khẩu riêng trong kho.</figcaption></figure>",
+      "<h2>Mật khẩu chính dài và riêng</h2>",
+      "<p>Chọn một trình quản lý dùng được trên điện thoại và máy tính bạn thường đăng nhập. Để tạo mật khẩu chính, ghép vài từ chọn ngẫu nhiên thành một cụm dài dễ nhớ. Chỉ dùng cụm này để mở kho và tránh lấy từ tên người thân hay ngày sinh.</p>",
+      "<p>Đọc hướng dẫn lấy lại quyền truy cập kho trước khi đưa các tài khoản quan trọng vào đó. Nếu cần ghi mật khẩu chính ra giấy trong lúc tập nhớ, hãy cất tờ giấy ở nơi kín và an toàn.</p>",
+      "<h2>Đổi mật khẩu dùng lại</h2>",
+      "<p>Đổi ở hộp thư chính trước vì nhiều dịch vụ gửi đường dẫn đặt lại mật khẩu về đó. Nếu một mật khẩu từng bị lộ, hãy thay ở mọi tài khoản dùng chung mật khẩu ấy. Bạn có thể xử lý từng tài khoản theo thứ tự sau.</p>",
+      "<ol><li>Đổi mật khẩu hộp thư chính bằng mật khẩu ngẫu nhiên do trình quản lý tạo.</li><li>Đổi tiếp ở tài khoản ngân hàng hoặc thanh toán đang dùng lại mật khẩu.</li><li>Đổi dần ở các tài khoản còn lại, mỗi nơi một mật khẩu riêng.</li></ol>",
+      "<p>Sau mỗi lần đổi, lưu mật khẩu mới vào kho và thử đăng nhập bằng mục vừa lưu. Nếu trình quản lý không tự điền ở nơi bạn vẫn thường đăng nhập, kiểm tra lại địa chỉ trang trước khi nhập tay.</p>",
+      "<h2>Bật xác thực hai bước</h2>",
+      "<p>Bật xác thực hai bước cho kho mật khẩu nếu trình quản lý hỗ trợ. Bật thêm cho hộp thư và các tài khoản quan trọng vẫn đăng nhập bằng mật khẩu. Nếu dịch vụ cấp mã khôi phục, cất mã ở nơi an toàn mà bạn vẫn mở được khi mất điện thoại.</p>",
+      "<h2>Dùng khóa truy cập khi có</h2>",
+      "<p>Khóa truy cập cho phép bạn đăng nhập bằng cách xác nhận trên thiết bị, chẳng hạn bằng vân tay hoặc mã mở máy. Cách này giúp chống lừa đăng nhập trên trang giả. Nếu tài khoản vẫn giữ mật khẩu sau khi tạo khóa, hãy đặt mật khẩu riêng và bật xác thực hai bước cho cách đăng nhập đó.</p>",
+      "<h2>Bắt đầu từ hộp thư chính</h2>",
+      "<p>Hôm nay, hãy thử tạo và lưu mật khẩu riêng cho hộp thư chính. Nếu bạn đang chuẩn bị đổi điện thoại dùng để xác thực, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai\">cách sao lưu ảnh và dữ liệu trước khi đổi máy</a>.</p>"
+    ]
+  },
+  {
     "id": "don-tu-do-cuoi-nam",
     "title": "Dọn tủ đồ cuối năm: giữ gì, cho đi gì",
     "date": "2026-12-02",
