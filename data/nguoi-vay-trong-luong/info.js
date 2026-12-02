@@ -2424,6 +2424,36 @@ export const STORY_INFO = {
         "soChuong": 365,
         "tieuDe": "Bài tập không có hình đẹp",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Khoảng trắng trong bài giữa kỳ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Tiếng ghế trong thư",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Người thay ở đầu bến",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Trang được trả lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Một chỗ để ngồi",
+        "arc": "arc-13"
       }
     ]
   }
