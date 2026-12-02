@@ -51,6 +51,11 @@ export const STORY_INFO = {
       { id: 'chuong-18', soChuong: 18, tieuDe: 'Bản Đề Nghị Tháng Sau' },
       { id: 'chuong-19', soChuong: 19, tieuDe: 'Ngày Vy Đi Phỏng Vấn' },
       { id: 'chuong-20', soChuong: 20, tieuDe: 'Đường Về Không Vội' },
+      { id: 'chuong-21', soChuong: 21, tieuDe: 'Buổi Duyệt Không Có Lối Tắt' },
+      { id: 'chuong-22', soChuong: 22, tieuDe: 'Chiếc Ghế Của Trưởng Nhóm' },
+      { id: 'chuong-23', soChuong: 23, tieuDe: 'Một Ca Làm Bình Thường' },
+      { id: 'chuong-24', soChuong: 24, tieuDe: 'Khoản Tiền Gửi Về' },
+      { id: 'chuong-25', soChuong: 25, tieuDe: 'Bữa Cơm Với Ba' },
     ],
   },
 };
