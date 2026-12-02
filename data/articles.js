@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tat-thong-bao-dien-thoai",
+    "title": "Tắt thông báo điện thoại: giữ tập trung mà không lỡ việc",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Tắt thông báo thừa trên iPhone và Android, giữ cuộc gọi quan trọng và hẹn giờ xem những tin có thể chờ.",
+    "slug": "bai-viet-tat-thong-bao-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=tat-thong-bao-dien-thoai",
+    "body": [
+      "<p>Tắt thông báo theo từng ứng dụng, giữ lại cuộc gọi cần nghe và gom những tin có thể chờ vào giờ nghỉ. Khi cần làm việc liền mạch, bật chế độ tập trung và cho phép người quan trọng liên lạc. Bạn có thể thử các cài đặt này ngay trong một buổi làm việc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại trên bàn làm việc hiện biểu tượng chuông tắt và một cuộc gọi đến, cạnh sổ tay đang mở, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Điện thoại vẫn nhận cuộc gọi đã được cho phép.</figcaption></figure>",
+      "<h2>Lọc thông báo theo ứng dụng</h2>",
+      "<p>Mở Cài đặt, vào Thông báo và chọn ứng dụng trên iPhone, hoặc vào Thông báo của ứng dụng trên Android. Bắt đầu với ứng dụng báo nhiều nhất. Nếu ứng dụng vừa gửi ưu đãi vừa báo đơn hàng, hãy tìm tùy chọn để giữ riêng thông báo đơn hàng.</p>",
+      "<ul><li>Tắt hẳn thông báo của ứng dụng bạn chỉ cần mở khi muốn xem.</li><li>Trên Android, nếu ứng dụng có danh mục thông báo, tắt từng danh mục ít cần.</li><li>Trên iPhone, nếu ứng dụng có tùy chọn lọc theo loại, giữ những loại bạn dùng.</li></ul>",
+      "<h2>Bật chế độ tập trung</h2>",
+      "<p>Trên iPhone, mở Cài đặt → Tập trung (Focus) và chọn một chế độ, chẳng hạn Làm việc. Trong mục Người, cho phép thông báo từ các liên hệ quan trọng và kiểm tra mục cho phép cuộc gọi. Trong mục Ứng dụng, chỉ thêm những ứng dụng bạn cần nhận thông báo ngay trong phiên làm việc.</p>",
+      "<p>Trên Android, nếu máy có mục Chế độ (Modes), chọn Không làm phiền (Do Not Disturb) rồi mở bộ lọc thông báo. Trong mục Người, chọn ai có thể gọi và kiểm tra riêng bộ lọc tin nhắn. Nếu đường dẫn khác, tìm tên chế độ trong Cài đặt.</p>",
+      "<h2>Thử cuộc gọi ngoại lệ</h2>",
+      "<p>Khi chế độ đang bật, nhờ một người trong danh sách gọi thử lúc màn hình đã khóa. Nếu bạn cần nhận cả tin nhắn từ họ, hãy nhờ họ gửi thử qua đúng ứng dụng hai bên thường dùng. Chỉnh lại bộ lọc nếu cuộc gọi hoặc tin nhắn bạn cần vẫn bị im lặng.</p>",
+      "<h2>Hẹn giờ xem tin ít gấp</h2>",
+      "<p>Trên iPhone, vào Cài đặt → Thông báo → Tóm tắt theo lịch trình (Scheduled Summary). Chọn giờ nhận bản tóm tắt và thêm những ứng dụng có thông báo đọc muộn được. Để các ứng dụng có thông báo cần xử lý ngay tiếp tục gửi theo chế độ tức thì.</p>",
+      "<p>Trên Android, nếu danh mục có tùy chọn Im lặng (Silent), hãy dùng cho những thông báo có thể chờ. Bạn vẫn có thể vuốt xuống để xem chúng. Chọn một mốc dễ nhớ, như sau bữa trưa, để mở bảng thông báo và xử lý những tin còn lại.</p>",
+      "<h2>Thử trong một buổi</h2>",
+      "<p>Chọn một ứng dụng hay làm bạn mất tập trung và một người bạn muốn luôn liên lạc được. Cuối buổi, xem lại những gì đã bỏ lỡ rồi chỉnh bộ lọc. Nếu hộp thư cũng cần dọn, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=don-email-cu\">cách dọn email cũ</a>.</p>"
+    ]
+  },
+  {
     "id": "nghe-radio-buoi-sang",
     "title": "Nghe radio buổi sáng: chọn kênh sao cho tỉnh táo",
     "date": "2026-12-02",
