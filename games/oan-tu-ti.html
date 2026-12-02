@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chọn Búa, Kéo hoặc Bao trong 3 giây để đấu với máy và nối chuỗi thắng.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Oẳn tù tì | Tobirift">
+  <meta property="og:description" content="Chọn Búa, Kéo hoặc Bao trong 3 giây để đấu với máy và nối chuỗi thắng.">
+  <meta property="og:url" content="https://cuupham.github.io/games/oan-tu-ti.html">
+  <title>Oẳn tù tì | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/oan-tu-ti.css">
+  <script type="module" src="/src/pages/oan-tu-ti.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game" aria-labelledby="game-title" tabindex="-1">
+      <div class="game-heading">
+        <h1 id="game-title">Oẳn tù tì<span>.</span></h1>
+      </div>
+      <div class="hud oan-tu-ti-hud" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+        <p class="stat-chip"><span>Chuỗi thắng</span><output id="streak">0</output></p>
+        <p class="stat-chip"><span>Mạng</span><output id="lives">3</output></p>
+        <p class="stat-chip hud-best">
+          <span>Kỷ lục</span><output id="best-score">0 điểm</output><output id="best-streak">Chuỗi 0 lượt</output>
+        </p>
+      </div>
+      <div class="oan-tu-ti-arena">
+        <div class="oan-tu-ti-hands" aria-label="Lựa chọn của hai bên">
+          <p><span>Bạn</span><strong id="player-hand">—</strong></p>
+          <p><span>Máy</span><strong id="computer-hand">—</strong></p>
+        </div>
+        <p class="oan-tu-ti-result" id="round-result" role="status"></p>
+        <div class="play-area oan-tu-ti-play-area">
+          <div class="oan-tu-ti-controls" id="controls" inert>
+            <div class="oan-tu-ti-timer">
+              <span id="time-left" role="timer">3 giây</span>
+              <div class="oan-tu-ti-track" aria-hidden="true"><span id="time-bar"></span></div>
+            </div>
+            <div class="oan-tu-ti-choices" role="group" aria-label="Chọn tay">
+              <button type="button" data-choice="0" aria-keyshortcuts="1">Búa <kbd aria-hidden="true">1</kbd></button>
+              <button type="button" data-choice="1" aria-keyshortcuts="2">Kéo <kbd aria-hidden="true">2</kbd></button>
+              <button type="button" data-choice="2" aria-keyshortcuts="3">Bao <kbd aria-hidden="true">3</kbd></button>
+            </div>
+          </div>
+          <div class="game-overlay" id="game-overlay">
+            <div class="overlay-panel">
+              <p id="game-status" role="status">Sẵn sàng oẳn tù tì?</p>
+              <p class="overlay-sub" id="game-summary"></p>
+              <button class="button" id="start" type="button" aria-describedby="game-status game-summary">Bắt đầu</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="game-hint oan-tu-ti-hint">Chạm, nhấp hoặc nhấn 1, 2, 3 để chọn Búa, Kéo, Bao trong 3 giây. Thắng được 10 điểm, nhân đôi từ chuỗi 3 và nhân ba từ chuỗi 5. Hòa giữ chuỗi. Thua hoặc hết giờ mất chuỗi và 1 mạng.</p>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
