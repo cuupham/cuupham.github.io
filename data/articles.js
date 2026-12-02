@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "ao-len-mua-lanh",
+    "title": "Áo len mùa lạnh: chọn sao cho mặc không ngứa?",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn áo len có mặt trong mềm và thử cùng áo thun mỏng để xem cổ, tay có bị cọ ngứa. Giặt theo nhãn, phơi ngang và gấp cất để giữ dáng áo.",
+    "slug": "bai-viet-ao-len-mua-lanh",
+    "href": "/bai-viet/bai-viet.html?bai=ao-len-mua-lanh",
+    "body": [
+      "<p>Để mặc áo len đỡ ngứa, hãy chọn chiếc có mặt trong mềm và đủ rộng để mặc cùng áo thun mỏng. Khi thử, quay đầu và co tay để xem cổ áo hoặc bo tay có cọ da không. Xem luôn nhãn giặt để biết bạn có tiện chăm áo ở nhà không.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, áo len cổ tròn màu kem đặt trên áo thun cotton dài tay màu trắng, cận cảnh cổ áo và bo tay để thấy hai lớp vải, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Áo thun dài tay lót dưới áo len cổ tròn.</figcaption></figure>",
+      "<h2>Sợi mịn thường ít châm chích</h2>",
+      "<p>Đầu sợi to và cứng có thể châm chích khi cọ vào da. Sợi mịn dễ uốn hơn khi chạm da nên thường cho cảm giác mềm hơn. Nếu da dễ ngứa, hãy chạm thử mặt trong cổ áo vào cổ tay trước khi mặc thử.</p>",
+      "<ul><li>Merino sợi mịn đáng thử nếu bạn thích áo len cừu mềm khi chạm da.</li><li>Cashmere là sợi mịn lấy từ lớp lông tơ của dê cashmere. Hãy xem áo dùng cashmere nguyên chất hay pha.</li><li>Với lambswool (len cừu non), thử trực tiếp phần bo tay để xem chiếc áo có hợp da bạn không.</li><li>Với len pha, đọc tên và tỷ lệ từng sợi rồi so độ mềm với áo len nguyên chất bạn đang cân nhắc.</li></ul>",
+      "<p>Lanolin là chất sáp có trong lông cừu và có thể gây dị ứng tiếp xúc ở một số người. Đầu sợi cứng cũng có thể gây châm chích ngay khi chạm da. Chỉ dựa vào cảm giác ngứa lúc thử áo thì khó xác định nguyên nhân.</p>",
+      "<h2>Thử áo cùng lớp thun lót</h2>",
+      "<p>Mặc thử với chiếc áo thun mỏng bạn hay dùng. Áo thun cotton dài tay giúp che cả cánh tay, còn cổ áo thun cao vừa có thể che chỗ cổ len hay cọ. Nếu vành cổ len vẫn chạm da gây khó chịu, thử một chiếc cổ tròn thấp hơn.</p>",
+      "<p>Chọn dáng có khoảng trống ở vai và nách để lớp thun nằm phẳng. Đưa tay ra trước như khi cầm tay lái rồi co khuỷu tay. Nếu vai bị kéo căng hoặc tay áo thun dồn thành nếp, hãy thử dáng rộng hơn ở phần đó.</p>",
+      "<h2>Giặt và phơi theo nhãn</h2>",
+      "<p>Đọc nhãn chăm sóc riêng của từng chiếc, kể cả áo pha nhiều sợi. Nếu nhãn ghi chỉ giặt khô, hãy mang áo đến tiệm. Khi nhãn cho phép giặt máy, ưu tiên chế độ đồ len hoặc chu trình nhẹ với nước lạnh nếu máy thiếu chế độ đó.</p>",
+      "<ol><li>Nếu giặt tay, dùng chất giặt dịu dành cho đồ len và nước ở nhiệt độ ghi trên nhãn.</li><li>Ép nhẹ cho ráo nước, tránh xoắn vắt áo.</li><li>Trải áo phẳng trên khăn sạch, chỉnh lại dáng và để khô ở chỗ thoáng, tránh nắng trực tiếp.</li></ol>",
+      "<h2>Cất áo sạch và khô</h2>",
+      "<p>Gấp áo đặt trên kệ để vai áo giữ dáng. Khi cất qua mùa, cho áo đã sạch và khô hẳn vào hộp kín có nắp. Cách này giúp hạn chế bướm đêm tiếp cận và đẻ trứng trên áo, vì ấu trùng của chúng có thể ăn sợi len.</p>",
+      "<h2>Mặc thử trước khi mua</h2>",
+      "<p>Hãy mang theo chiếc áo thun bạn định mặc lót để thử cả hai lớp cùng lúc. Khi đã tìm được áo len vừa ý, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">phối thêm lớp ngoài cho ngày lạnh</a>.</p>"
+    ]
+  },
+  {
     "id": "giac-ngu-trua-ngan",
     "title": "Giấc ngủ trưa ngắn: ngủ sao cho tỉnh táo?",
     "date": "2026-12-02",
