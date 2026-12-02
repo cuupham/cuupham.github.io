@@ -49,7 +49,7 @@ export const STORIES = [
     tomTat:
       'An, kỹ sư thoát nước 28 tuổi, chết khi mở đường thoát cho người mắc kẹt trong đường hầm ngập nước rồi tái sinh thành con trai của Mai, thợ gốm góa chồng ở làng Bến Tro thuộc Vân Giới. ' +
       'Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán và mạng dẫn nước cổ đang tích áp.',
-    capNhat: '2026-11-30',
+    capNhat: '2026-12-02',
     cacTap: ['tap-1'],
   },
   {
