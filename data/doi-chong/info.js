@@ -60,6 +60,11 @@ export const STORY_INFO = {
       {"id":"chuong-18","soChuong":18,"tieuDe":"Không cần người xác nhận"},
       {"id":"chuong-19","soChuong":19,"tieuDe":"Phần việc của Tuấn"},
       {"id":"chuong-20","soChuong":20,"tieuDe":"Chiếc chìa khóa còn lại"},
+      {"id": "chuong-21", "soChuong": 21, "tieuDe": "Một lời xin lỗi đủ rõ"},
+      {"id": "chuong-22", "soChuong": 22, "tieuDe": "Không quay về chỗ cũ"},
+      {"id": "chuong-23", "soChuong": 23, "tieuDe": "Buổi duyệt cuối tháng"},
+      {"id": "chuong-24", "soChuong": 24, "tieuDe": "Khoản dự phòng đầu tiên"},
+      {"id": "chuong-25", "soChuong": 25, "tieuDe": "Mi tự trả lời"},
     ],
   },
 };
