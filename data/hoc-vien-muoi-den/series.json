@@ -130,18 +130,18 @@
     {
       "id": "arc-11",
       "ten": "Những ngày tàu chưa tới",
-      "tuChuong": 301,
-      "denChuong": 330,
-      "suKien": "Các bến xin khảo sát lịch dự phòng khi chuyến nhiên liệu chậm; Lệ cùng người địa phương đối chiếu khoảng đo, kinh phí bảo dưỡng và quyền ưu tiên, phân biệt dự báo với phần nhiệt thực còn trước khi nhận cam kết mới.",
-      "tienTrien": "Chủ Ấn trong phạm vi được xét; lịch dài cần phép so lặp lại, nguồn và nơi nhận hữu hạn, người vận hành đủ nghề cùng quyền dừng."
+      "tuChuong": "301",
+      "denChuong": "330",
+      "suKien": "Từ câu hỏi về những ngày tàu nhiên liệu chậm, các bến xét lịch dự phòng bằng nguồn riêng; tranh chấp tiền chờ, khoảng đo và phần ưu tiên buộc họ thử phương án giữ nhiệt nhỏ trước khi nhận thêm cam kết.",
+      "tienTrien": "Chủ Ấn chịu trách nhiệm trong phạm vi đã xét; thử độc lập từng cấu hình, giữ hao nhiệt, nơi nhận cuối và quyền giảm lịch khi lượng thực không đủ."
     },
     {
       "id": "arc-12",
       "ten": "Sổ chung không chung nguồn",
-      "tuChuong": 331,
-      "denChuong": 360,
-      "suKien": "Những nơi đã tự giữ lịch thương lượng cách trao dữ liệu và xét sai lệch giữa các bến; Tầm giữ ranh giới nghề in, Ngạn kiểm nghĩa vụ sổ và Lệ giúp xây đường kế nhiệm không phụ thuộc một người giữ dấu.",
-      "tienTrien": "Chứng nhận từng phương pháp và cấu hình qua kiểm độc lập; chia sẻ dữ liệu không cộng thành nguồn chung, không xóa hao nhiệt, di chứng hay trách nhiệm cũ."
+      "tuChuong": "331",
+      "denChuong": "360",
+      "suKien": "Sau đợt dự phòng giới hạn, các bến thương lượng sổ đối chiếu khi tên lượng và giờ đo khác nhau; một lô thiếu lượng cùng bản sửa tới chậm thử thách quyền kiểm độc lập và đường kế nhiệm khi người giữ dấu nghỉ.",
+      "tienTrien": "Chia sẻ dữ liệu qua phép so có giới hạn và bàn giao được kiểm lại; không cộng nguồn khác nơi, không lấy nghề in hay đọc sổ thay chứng nhận vận hành, không xóa di chứng và nghĩa vụ cũ."
     }
   ]
 }
