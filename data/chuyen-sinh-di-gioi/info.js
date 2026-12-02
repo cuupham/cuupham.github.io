@@ -24,6 +24,21 @@ export const STORY_INFO = {
       "id": "que",
       "ten": "Quế",
       "vaiTro": "Người giữ giếng cổ, từng phục vụ hội pháp sư"
+    },
+    {
+      "id": "tu",
+      "ten": "Tự",
+      "vaiTro": "Người làng nhường bờ ruộng mở mương; bồi hoàn chưa quyết định"
+    },
+    {
+      "id": "vien",
+      "ten": "Viên",
+      "vaiTro": "Người coi hồ lãnh địa phía đông, nhận việc ba năm, cùng đối chiếu và kiểm tra"
+    },
+    {
+      "id": "khang",
+      "ten": "Khang",
+      "vaiTro": "Quản việc lãnh địa, giữ chìa kho xây trên cửa tràn; nguồn lệnh xây chưa xác định"
     }
   ],
   "timeline": [
@@ -42,13 +57,23 @@ export const STORY_INFO = {
     {
       "moc": "Ba ngày trước trận mưa đầu mùa",
       "suKien": "An phát hiện nguy cơ vỡ mạng dẫn nước cổ, buộc phải lựa chọn giữa giữ kín tài năng và cứu làng"
+    },
+    {
+      "moc": "Sau đêm mưa đầu, chương 6–10",
+      "suKien": "Sửa tuyến kho thóc; lấy lời khai Quế; đo nhánh chuyển đông còn hoạt động khi kho đóng nước"
+    },
+    {
+      "moc": "Các ngày kiểm tra lãnh địa, chương 11–15",
+      "suKien": "Đối chiếu vật liệu lạ; An kể ký ức kiếp trước với Mai và Lộc; xác nhận cửa tràn dưới nền kho bị thu hẹp; chưa hạ hồ hay tháo công trình"
     }
   ],
   "quanHe": [
     "An — Mai: mẹ con",
     "An — Lộc: bạn thân",
     "An — Quế: người giữ giếng và cậu bé muốn sửa đường nước",
-    "Mai — Lộc: thợ gốm và học việc trạm dẫn nước trong cùng làng Bến Tro"
+    "Mai — Lộc: thợ gốm và học việc trạm dẫn nước trong cùng làng Bến Tro",
+    "An — Lộc: Lộc biết chuyện ký ức đời trước ở chương 14; quyền dừng việc và bất đồng vẫn giữ",
+    "An — Mai: An kể đời trước ở chương 13; Mai yêu cầu trao đổi trước mọi thử nghiệm"
   ],
   "tap1": {
     "id": "tap-1",
@@ -104,6 +129,31 @@ export const STORY_INFO = {
         "id": "chuong-10",
         "soChuong": 10,
         "tieuDe": "Những Chiếc Gàu Cùng Một Nhịp"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Bên Kia Cổng Dẫn Nước"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Hốc Đất Dưới Bậc Thềm"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Tiếng Mẹ Ở Hai Bên Đời"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Dòng Mực Chảy Về Phía Đông"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Bậc Đá Chặn Đường Tràn"
       }
     ]
   },
