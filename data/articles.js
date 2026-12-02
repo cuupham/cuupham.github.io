@@ -5,6 +5,30 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nghe-nhac-co-dien-khi-doc-sach",
+    "title": "Nghe nhạc cổ điển khi đọc sách sao cho ít phân tâm",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Thử nhạc cổ điển không lời ở âm lượng nhỏ khi đọc sách. Chọn bản theo nhịp đọc và tạm dừng nhạc nếu bạn phải đọc lại nhiều lần.",
+    "slug": "bai-viet-nghe-nhac-co-dien-khi-doc-sach",
+    "href": "/bai-viet/bai-viet.html?bai=nghe-nhac-co-dien-khi-doc-sach",
+    "body": [
+      "<p>Khi đọc sách, hãy thử một bản nhạc cổ điển không lời, có nhịp đều và bật vừa đủ nghe. Chọn bản hợp với nhịp đọc của bạn. Nếu bắt đầu đọc lại cùng một đoạn vì mải nghe nhạc, hãy tạm dừng để đọc tiếp trong yên lặng.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một cuốn sách mở trên bàn cạnh loa nhỏ có núm âm lượng và một xấp bản nhạc, ánh sáng dịu từ cửa sổ, không chữ và không logo\"><figcaption>Sách mở cạnh loa nhỏ và bản nhạc.</figcaption></figure>",
+      "<h2>Bản nhạc êm và không lời</h2>",
+      "<p>Hãy bắt đầu với một bản piano độc tấu hoặc một bản hòa tấu ít nhạc cụ mà bạn đã nghe qua. Tránh bản có giọng hát vì lời ca có thể kéo sự chú ý khỏi câu chữ. Nghe thử để nhận ra những chỗ nhạc đột ngột dồn dập hoặc to lên.</p>",
+      "<p>Để âm lượng ở mức vừa nghe thấy tiếng đàn, rồi giảm thêm nếu bạn thường xuyên chú ý đến nhạc. Nếu đang đọc mà phải chỉnh âm lượng nhiều lần, hãy thử một bản có tiếng đàn đều hơn. Tắt chế độ tự phát bài kế tiếp nếu bạn muốn đọc tiếp trong yên lặng khi bản nhạc kết thúc.</p>",
+      "<h2>Nhạc theo nhịp đọc</h2>",
+      "<p>Hãy chọn nhạc theo cảm giác bạn muốn giữ trong buổi đọc. Một đoạn tản văn đọc thong thả và một chương truyện đang đến cao trào có thể hợp với hai lựa chọn khác nhau. Bạn có thể thử theo từng kiểu đọc dưới đây.</p>",
+      "<ul><li>Với tản văn đọc chậm, thử piano độc tấu có nhịp thong thả để có khoảng lặng giữa các câu nhạc.</li><li>Với truyện có diễn biến nhanh, thử một bản hòa tấu dây nhẹ, nhịp đều và ít đoạn cao trào.</li><li>Với sách cần ghi chú, thử đọc trong yên lặng trước rồi cân nhắc bật nhạc khi chuyển sang đoạn dễ theo dõi hơn.</li></ul>",
+      "<h2>Dấu hiệu nên tạm dừng nhạc</h2>",
+      "<p>Nhạc nền có thể ảnh hưởng khác nhau tùy việc bạn đang làm. Khi đoạn sách có nhiều khái niệm mới hoặc câu dài, hãy để ý xem bạn còn theo được mạch lập luận không. Nếu phải quay lại đầu đoạn hoặc quên ý vừa đọc, thử tắt nhạc trước khi đọc tiếp.</p>",
+      "<p>Bạn có thể đọc hai đoạn có độ khó tương tự, một đoạn có nhạc và một đoạn trong yên lặng. Sau mỗi đoạn, thử nói lại ý chính bằng một câu. Nếu thấy theo dõi câu chữ dễ hơn khi tắt nhạc, hãy dành bản nhạc cho lúc nghỉ giữa hai chương.</p>",
+      "<h2>Thử ngay ở trang kế tiếp</h2>",
+      "<p>Trong buổi đọc tới, hãy chọn một bản quen và nghe nhỏ trong vài trang đầu. Nếu muốn hiểu vì sao nhạc nền có thể hợp với việc này nhưng làm vướng việc khác, xem bài <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a></p>"
+    ]
+  },
+  {
     "id": "chon-ao-khoac-da",
     "title": "Chọn áo khoác dạ vừa vai, đủ ấm mà không nặng",
     "date": "2026-12-02",
