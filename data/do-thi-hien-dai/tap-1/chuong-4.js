@@ -113,3 +113,18 @@ export const CHUONG = {
     "Chiều thứ sáu, ngay trước ngày chạy thử, quản lý cửa hàng báo hai nhân viên xin nghỉ đột xuất.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai Anh trao đổi công việc qua điện thoại ở cầu thang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 35
+};

@@ -114,3 +114,18 @@ export const CHUONG = {
     "Khi chiếc van mới vừa ra lò, dấu niêm phong tại giếng nguồn sáng lên báo hiệu lệnh đóng nước.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai chuẩn bị bàn xoay để làm thân van gốm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

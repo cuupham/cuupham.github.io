@@ -58,3 +58,18 @@ export const CHUONG = {
     "Khi được hỏi vì sao còn trở lại phòng tài chính trước lúc về, Huy khẳng định mình chỉ lấy áo mưa và chưa từng cầm bất cứ giấy tờ nào của Mai.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hốc đồ bảo trì ở cuối hành lang tầng sáu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

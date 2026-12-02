@@ -149,3 +149,18 @@ export const CHUONG = {
     "Hoài An kéo Khánh Linh khỏi dấu tròn, nhưng Diệu Vân buông dùi, đặt bàn tay lên mặt trống; Gia Bách chỉ có thể cố định một vật.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba học sinh chạy qua hành lang tới phòng thực hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

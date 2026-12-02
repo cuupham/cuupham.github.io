@@ -63,3 +63,18 @@ export const CHUONG = {
     "Mi nhắn: “Tớ muốn tự nói với cậu, trước khi cậu nhìn thấy ảnh.”"
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân cất chiếc cốc dành cho khách vào thùng giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 56
+};

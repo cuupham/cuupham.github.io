@@ -107,3 +107,18 @@ export const CHUONG = {
     "Sáng hôm sau, Mai Anh nhận được yêu cầu thay số liệu khảo sát bằng mục tiêu doanh thu cao hơn để bản đề xuất dễ được duyệt.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai Anh và Minh Khang ăn tối ở quán cơm đầu hẻm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 42
+};

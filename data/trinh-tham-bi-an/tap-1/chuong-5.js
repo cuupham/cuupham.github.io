@@ -79,3 +79,18 @@ export const CHUONG = {
     "Khi khoản thanh toán khống cuối cùng bị chặn lại, Hoài An nhận ra điều Mai để lại không chỉ là bằng chứng buộc tội mà còn là cơ hội để người sống sửa những gì họ từng im lặng bỏ qua.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vệt ẩm bên cửa phòng tài chính sau cơn mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -92,3 +92,18 @@ export const CHUONG = {
     "Căn phòng vẫn hầm hơi khi Hân mở cửa. Cô đặt hộp cơm xuống bàn, bật quạt rồi kéo chiếc ghế đến trước máy tính. Áo khoác còn chưa kịp cởi, cô đã thấy thư phản hồi về bản thảo đầu tiên. Những dòng nhận xét nối dài bên lề: cần sửa lại phần mở, rút bớt câu, kiểm tra thông tin và viết lại nhiều đoạn. Hân nhìn xuống cuối thư. Hạn nộp bản sửa là chín giờ sáng hôm sau."
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân đợi ở quán nước bên chén trà nóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

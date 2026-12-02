@@ -89,3 +89,18 @@ export const CHUONG = {
     "Nếu cầu thang không gây ra cú đánh đầu tiên, Mai đã bị tấn công ở đâu trước khi nằm tại chiếu nghỉ?",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sân sau tòa nhà văn phòng sau cơn mưa sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

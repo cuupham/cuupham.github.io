@@ -125,3 +125,18 @@ export const CHUONG = {
     "“Kẻ gọi ngươi dưới giếng đã chết từ trước trận lũ.”",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lâm Hoài và Thanh Vân tới gian phơi thuốc trong sương sớm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
