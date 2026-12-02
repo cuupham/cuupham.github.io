@@ -2312,6 +2312,36 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Tiền về sau chuyến hàng",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Một lượt vừa tay",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Giờ ghi trên cửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Bài đầu vào còn để trắng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Dấu khô dưới kiện",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Ca mở cửa trở lại",
+        "arc": "arc-12"
       }
     ]
   }
