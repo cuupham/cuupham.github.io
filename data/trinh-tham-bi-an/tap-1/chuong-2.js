@@ -60,3 +60,18 @@ export const CHUONG = {
     "Trước câu hỏi về lượt mở cửa, Huy đổi lời khai và nói rằng Mai đã gọi hắn đến vì những biên bản mang chữ ký Quân.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kiểm tra dữ liệu tại phòng máy của tòa nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};
