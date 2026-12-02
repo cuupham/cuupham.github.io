@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "di-cho-cuoi-tuan",
+    "title": "Đi chợ cuối tuần: mua gì cho cả tuần",
+    "date": "2026-12-03",
+    "category": "Đời sống",
+    "excerpt": "Lên thực đơn theo số bữa ăn ở nhà rồi ghi những món còn thiếu. Ưu tiên rau lá và cá tươi cho đầu tuần, dành rau củ cứng và đồ đông lạnh cho các bữa sau.",
+    "slug": "bai-viet-di-cho-cuoi-tuan",
+    "href": "/bai-viet/bai-viet.html?bai=di-cho-cuoi-tuan",
+    "body": [
+      "<p>Đi chợ cuối tuần, hãy mua theo số bữa thực sự ăn ở nhà và những nguyên liệu còn thiếu trong tủ. Xếp rau lá và cá tươi vào các bữa đầu tuần, dành rau củ cứng và đồ đông lạnh cho các bữa sau.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp sạp chợ cuối tuần với rau lá, rau củ và trái cây tươi bên cạnh một giỏ đi chợ, ánh sáng buổi sáng, không chữ và không logo\"><figcaption>Rau lá, rau củ và trái cây ở sạp chợ cuối tuần.</figcaption></figure>",
+      "<h2>Thực đơn theo lịch ở nhà</h2>",
+      "<p>Dành khoảng 20–30 phút cuối tuần để lên thực đơn cho 5–7 ngày. Đếm số người ăn ở nhà và bỏ các bữa đã định ăn ngoài. Nếu còn phân vân, hãy chọn trước năm bữa tối rồi tính lượng nguyên liệu theo số người ăn từng bữa.</p>",
+      "<p>Chốt ngân sách đi chợ và chọn một ngày cuối tuần để sơ chế. Hôm về muộn, hãy xếp món nhanh như rau xào hoặc canh đơn giản. Dành món kho hoặc hầm cho cuối tuần nếu khi đó bạn có nhiều thời gian nấu hơn.</p>",
+      "<h2>Danh sách theo quầy</h2>",
+      "<p>Gộp lượng nguyên liệu dùng chung cho nhiều món rồi kiểm tra xem nhà còn bao nhiêu. Ghi phần còn thiếu trước khi đi chợ để tránh mua theo hứng. Chụp ảnh tủ lạnh trước khi ra ngoài nếu muốn có thứ để đối chiếu khi mua.</p>",
+      "<ul><li>Rau củ và trái cây theo mùa, chọn một phần trái cây còn hơi xanh để ăn sau.</li><li>Ngũ cốc nguyên hạt và gia vị còn thiếu trong tủ đồ khô.</li><li>Thịt, cá hoặc nguồn đạm khác theo món đã lên.</li><li>Thực phẩm đông lạnh cho các bữa dự định nấu về cuối tuần.</li><li>Sữa và các sản phẩm từ sữa theo nhu cầu của nhà.</li></ul>",
+      "<h2>Đồ dễ hỏng dùng trước</h2>",
+      "<p>Hãy dùng thứ tự dưới đây như một gợi ý xếp bữa. Chọn lượng thực phẩm tươi theo những bữa bạn có thể nấu sớm, rồi dành nguyên liệu để được lâu hơn cho các ngày còn lại trong tuần.</p>",
+      "<ul><li>Đầu tuần, ưu tiên rau lá, nấm, chuối chín và cá tươi.</li><li>Về cuối tuần, lên món với bắp cải, cà rốt hoặc thịt cá đã cấp đông.</li></ul>",
+      "<h2>Sơ chế khi về nhà</h2>",
+      "<p>Dành khoảng 20–30 phút sau khi đi chợ để phân loại và chia phần theo bữa. Nhặt bỏ lá úa rồi lót khăn giấy để hút ẩm khi cất rau lá. Để rau củ chưa rửa và rửa ngay trước khi dùng.</p>",
+      "<p>Sơ chế và chia phần cuối tuần giúp bạn nấu từng bữa vào giữa tuần. Nếu chuẩn bị sẵn salad, hãy để rau và nước xốt riêng rồi trộn ngay trước khi ăn. Cất hành tây và khoai tây ở chỗ mát, tối và để cách nhau.</p>",
+      "<h2>Bắt đầu từ tủ lạnh</h2>",
+      "<p>Trước chuyến chợ, hãy <a href=\"/bai-viet/bai-viet.html?bai=don-tu-lanh-cuoi-tuan\">dọn tủ lạnh cuối tuần</a> để biết nguyên liệu nào cần dùng trước. Khi đến bữa, xem cách <a href=\"/bai-viet/bai-viet.html?bai=rua-rau-cu-dung-cach\">rửa rau củ đúng cách</a> cho phần rau sắp nấu.</p>"
+    ]
+  },
+  {
     "id": "tim-truyen-da-doc-do",
     "title": "Tìm truyện đã đọc dở trên Tobirift: tiếp tục từ đâu",
     "date": "2026-12-03",
