@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "xem-phim-hoat-hinh-cung-con",
+    "title": "Xem phim hoạt hình cùng con: chọn sao cho cả nhà thích",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn phim hoạt hình theo độ tuổi, cảnh dễ làm con sợ và thời lượng cả nhà có thể xem. Cùng xem rồi trò chuyện về cảnh con nhớ nhất.",
+    "slug": "bai-viet-xem-phim-hoat-hinh-cung-con",
+    "href": "/bai-viet/bai-viet.html?bai=xem-phim-hoat-hinh-cung-con",
+    "body": [
+      "<p>Chọn phim hoạt hình theo độ tuổi và những cảnh dễ làm con sợ, rồi chọn thời lượng vừa sức. Cho con chọn giữa hai phim đã lọc để cả nhà đều có tiếng nói. Ngồi xem cùng con và hỏi về một cảnh con còn nhớ khi phim kết thúc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, nhìn từ sau ghế sofa, hai người lớn và hai trẻ cùng xem cảnh hoạt hình một chú thỏ chèo thuyền trên hồ, ánh đèn phòng ấm, không chữ và không logo\"><figcaption>Cả nhà cùng xem một bộ phim hoạt hình.</figcaption></figure>",
+      "<h2>Độ tuổi và cảnh dễ sợ</h2>",
+      "<p>Xem nhãn độ tuổi trước, rồi đọc phần mô tả nội dung để biết phim có cảnh nào con dễ sợ. Common Sense Media gợi ý cân nhắc cả tính khí và sở thích của từng trẻ. Cùng một cảnh rượt đuổi, anh có thể thấy vui còn em lại muốn dừng.</p>",
+      "<ul><li>Đọc kỹ mô tả nếu con từng sợ tiếng động lớn hoặc cảnh lạc người thân.</li><li>Ưu tiên cốt truyện mà con có thể hiểu nhân vật đang muốn làm gì.</li><li>Chọn chủ đề cả nhà đều muốn xem, chẳng hạn hành trình tìm đường về nhà.</li></ul>",
+      "<h2>Thời lượng vừa sức con</h2>",
+      "<p>So thời lượng ghi trên phim với khoảng thời gian con thường còn hứng thú theo dõi một câu chuyện. Common Sense Media gợi ý thử phim dài hơn khi con đã theo dõi được lâu hơn. Nếu con hay muốn đổi hoạt động giữa chừng, hãy chọn phim ngắn hơn cho buổi này.</p>",
+      "<p>Với phim dài mà cả nhà đều muốn xem, có thể chia làm hai buổi. Chọn điểm dừng khi một tình huống vừa kết thúc để lần sau dễ nối lại. Khi bật tiếp, cùng con nhắc lại xem nhân vật đang định làm gì.</p>",
+      "<h2>Xem cùng và sẵn sàng dừng</h2>",
+      "<p>HealthyChildren của Viện Hàn lâm Nhi khoa Hoa Kỳ gợi ý cất điện thoại để cả nhà tập trung xem cùng nhau. Nói trước với con rằng con có thể xin tạm dừng bất cứ lúc nào. Nếu con quay mặt đi hoặc che tai, hãy dừng phim và hỏi con muốn nghỉ hay đổi phim.</p>",
+      "<h2>Trò chuyện sau phim</h2>",
+      "<p>Bắt đầu bằng cảnh con muốn kể, rồi chia sẻ cảnh người lớn thích. Common Sense Media gợi ý hỏi về diễn biến và nối tình huống trong phim với trải nghiệm của con. Chọn một câu hỏi hợp với điều con vừa kể và để con có thời gian trả lời.</p>",
+      "<ul><li>Con nhớ nhất cảnh nào?</li><li>Lúc đó, vì sao nhân vật lại đổi ý?</li><li>Con có nhớ lần nào mình cũng thấy như nhân vật ấy không?</li></ul>",
+      "<h2>Chọn phim cho buổi tới</h2>",
+      "<p>Ghi lại chi tiết con thích để lần sau chọn nhanh hơn, chẳng hạn những đoạn nhân vật cùng nhau giải đố. Nếu cả nhà chỉ rảnh một lát vào cuối tuần, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">gợi ý chọn phim ngắn</a> cho buổi tới.</p>"
+    ]
+  },
+  {
     "id": "chon-mu-len-mua-lanh",
     "title": "Chọn mũ len mùa lạnh: che kín tai, giữ mũ ít xù",
     "date": "2026-12-02",
