@@ -27,7 +27,7 @@ export const STORIES = [
     // Ý tưởng/cốt truyện gốc của chủ site
     // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
     theLoai: 'Đời thường',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     tomTat:
       'Ba tháng sau ly hôn, Hân ngồi trong phòng trọ ẩm thấp và thấy trên điện thoại ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. ' +
       'Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại từ đầu.',
