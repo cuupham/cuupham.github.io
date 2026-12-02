@@ -1522,6 +1522,36 @@ export const STORY_INFO = {
         "soChuong": 225,
         "tieuDe": "Chiếc thước qua quầy bên cạnh",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Hai nơi đo trên một tờ giấy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Buổi thứ tư còn người hỏi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Bậc cửa được đo lại",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Điều chưa được hỏi trong bản tóm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Tên lớp trên tấm bảng cũ",
+        "arc": "arc-08"
       }
     ]
   }
