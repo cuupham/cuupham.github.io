@@ -1582,6 +1582,36 @@ export const STORY_INFO = {
         "soChuong": 235,
         "tieuDe": "Người về bằng chiếc cầu thấp",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Mùa mưa đầu trên nền đá",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Người đứng lớp bên chiếc chuông",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Những mái nhà đã đổi màu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Cửa sổ mở một gang",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Bữa sáng người khác nấu",
+        "arc": "arc-08"
       }
     ]
   }
