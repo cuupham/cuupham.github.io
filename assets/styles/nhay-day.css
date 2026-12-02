@@ -1,0 +1,92 @@
+.nhay-day-game { width: min(100%, 38rem); }
+.nhay-day-game .game-hint { display: block; }
+.nhay-day-game .hud-best output { font-size: 1rem; }
+
+.nhay-day-board {
+  min-height: 14rem;
+  border: 1px solid var(--line);
+  background: #122c3a;
+}
+
+.nhay-day-board canvas {
+  display: block;
+  align-self: center;
+  width: 100%;
+  height: auto;
+  touch-action: manipulation;
+}
+
+.nhay-day-board[data-phase="playing"] canvas { cursor: pointer; }
+
+.nhay-day-feedback {
+  position: absolute;
+  inset: .75rem .5rem auto;
+  justify-self: center;
+  margin: 0;
+  padding: .3rem .75rem;
+  border-radius: 999px;
+  background: #112836;
+  color: #fff4d7;
+  font-size: .875rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+.nhay-day-feedback:empty { display: none; }
+.nhay-day-game .game-actions .button { min-width: 8rem; touch-action: manipulation; }
+.nhay-day-game .game-actions .button:disabled { opacity: .55; cursor: default; }
+
+.game-thumb:has(.nhay-day-cover) {
+  background:
+    linear-gradient(transparent 76%, #153644 76%),
+    radial-gradient(ellipse at 50% 45%, #346677, #122c3a 78%);
+}
+
+.nhay-day-cover {
+  position: relative;
+  display: block;
+  width: 65%;
+  aspect-ratio: 2 / 1;
+}
+
+.nhay-day-cover i { position: absolute; display: block; }
+
+.nhay-day-cover i:nth-child(1) {
+  inset: 4% 11% 17%;
+  border: clamp(2px, .45vw, 4px) solid #ffce74;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  rotate: -12deg;
+}
+
+.nhay-day-cover i:nth-child(2) {
+  inset: 45% 26% 24%;
+  background: #66dec9;
+  clip-path: polygon(0 30%, 31% 42%, 39% 0, 61% 0, 69% 42%, 100% 30%, 100% 54%, 71% 70%, 61% 100%, 39% 100%, 29% 70%, 0 54%);
+}
+
+.nhay-day-cover i:nth-child(3) {
+  left: 44%;
+  top: 15%;
+  width: 12%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffdbac;
+  box-shadow: inset 0 .25rem #182c46;
+}
+
+.nhay-day-cover i:nth-child(4) {
+  inset: 71% 36% 14%;
+  background: #d7e9f4;
+  clip-path: polygon(13% 0, 44% 0, 36% 62%, 21% 100%, 0 75%, 15% 42%, 56% 0, 86% 0, 84% 42%, 100% 75%, 79% 100%, 64% 62%, 56% 0);
+}
+
+.nhay-day-cover i:nth-child(5) {
+  inset: 91% 31% 2%;
+  border-radius: 50%;
+  background: #102837;
+}
+
+@media (min-width: 38rem) {
+  .nhay-day-game .hud { grid-template-columns: 1fr 1fr 1fr 1.45fr; }
+}
