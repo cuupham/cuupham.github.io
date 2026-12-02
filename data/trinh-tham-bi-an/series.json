@@ -1,0 +1,295 @@
+{
+  "id": "trinh-tham-bi-an",
+  "tieuDe": "Khoản Chi Cho Người Chết",
+  "bootstrap": true,
+  "target": 30,
+  "trangThai": "dang-ra",
+  "nhanVat": [
+    {
+      "ten": "Lê Hoài An",
+      "vaiTro": "điều tra viên"
+    },
+    {
+      "ten": "Nguyễn Thanh Mai",
+      "vaiTro": "kiểm toán viên đã bị Huy sát hại"
+    },
+    {
+      "ten": "Trần Quốc Huy",
+      "vaiTro": "hung thủ duy nhất vụ Mai; chủ Nam Phúc"
+    },
+    {
+      "ten": "Phạm Minh Quân",
+      "vaiTro": "kỹ thuật viên bị sao chữ ký"
+    },
+    {
+      "ten": "Bùi Thu Dung",
+      "vaiTro": "đại diện ban kiểm soát"
+    },
+    {
+      "ten": "Đào Thu Hà",
+      "vaiTro": "kế toán thanh toán"
+    },
+    {
+      "ten": "Đoàn Văn Kiệt",
+      "vaiTro": "phó giám đốc vận hành; gian lận tái mở công nợ, không đồng phạm giết Mai"
+    },
+    {
+      "ten": "Vũ Thanh Sơn",
+      "vaiTro": "thợ cũ chết tai nạn năm 2023"
+    },
+    {
+      "ten": "Vũ Thị Liên",
+      "vaiTro": "em gái Sơn"
+    },
+    {
+      "ten": "Lê Đức Tài",
+      "vaiTro": "người giao hồ sơ"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "14–17/10/2025",
+      "suKien": "Canon ch1–5; Huy giết Mai một mình, bị bắt; chặn chi sửa chữa khống."
+    },
+    {
+      "moc": "18–21/10/2025",
+      "suKien": "Ch6–10: xác minh công nợ Sơn 2023 đã chốt; yêu cầu 86,4 triệu chưa chuyển tiền, thiếu trang đối chiếu, dùng mã giao hồ sơ 2025."
+    },
+    {
+      "moc": "Sau 21/10/2025, ch11–15",
+      "suKien": "Hà nhận đã bỏ trang/nhập lại; nguồn tin, bản gốc và thư xác nhận chứng minh Kiệt chỉ đạo dùng số dư nhà cung cấp 86,4 triệu trả hộ công nợ Sơn không có căn cứ. Chưa chuyển; tài khoản đích và người hưởng cuối chưa xác minh."
+    }
+  ],
+  "quanHe": [
+    "Huy–Mai: hung thủ–nạn nhân; không đổi kết luận.",
+    "Quân–Mai: người phát hiện thi thể; chữ ký bị sao.",
+    "Sơn–Liên: anh em; công nợ 2023 thật đã tất toán.",
+    "Kiệt–Hà: chỉ đạo lập hồ sơ tái mở giả sau khi Huy bị bắt."
+  ],
+  "arcs": [
+    {
+      "tuChuong": 1,
+      "denChuong": 5,
+      "ten": "Vụ án cầu thang"
+    },
+    {
+      "tuChuong": 6,
+      "denChuong": 10,
+      "ten": "Công nợ của người đã chết"
+    },
+    {
+      "tuChuong": 11,
+      "denChuong": 15,
+      "ten": "Lệnh tái mở"
+    },
+    {
+      "tuChuong": 16,
+      "denChuong": 20,
+      "ten": "Đường tiền nhận hộ"
+    },
+    {
+      "tuChuong": 21,
+      "denChuong": 25,
+      "ten": "Phần việc còn lại"
+    },
+    {
+      "tuChuong": 26,
+      "denChuong": 30,
+      "ten": "Những người sống"
+    }
+  ],
+  "outline": [
+    {
+      "chuong": 1,
+      "tieuDe": "Người nằm dưới chiếu nghỉ",
+      "suKien": "Thi thể Mai; nghi án tai nạn bị bác bỏ.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 2,
+      "tieuDe": "Tấm thẻ lên tầng sáu",
+      "suKien": "Dữ liệu đã hiệu chỉnh; Huy đổi lời khai.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 3,
+      "tieuDe": "Những công trình trên giấy",
+      "suKien": "Nam Phúc của Huy; chữ ký Quân sao chép.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 4,
+      "tieuDe": "Khe đồng còn máu",
+      "suKien": "Vật chặn sách phù hợp tổn thương; túi hồ sơ mất.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 5,
+      "tieuDe": "Khoản chi cuối cùng",
+      "suKien": "Bắt Huy, hung thủ duy nhất; chặn khoản sửa chữa khống.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 6,
+      "tieuDe": "Tên người trên phiếu nhận",
+      "suKien": "18/10: yêu cầu 86,4 triệu đứng tên Sơn đã chết; bảo toàn nguồn.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 7,
+      "tieuDe": "Mười bốn triệu bốn",
+      "suKien": "Liên cung cấp hồ sơ quyết toán 2023; xác minh tiền thật và cái chết do tai nạn.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 8,
+      "tieuDe": "Ô trống sau con dấu",
+      "suKien": "Phiếu cũ có dấu vết tiếp nhận; phát hiện trang đối chiếu bị tháo.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 9,
+      "tieuDe": "Chuyến xe không chở vật tư",
+      "suKien": "Tài xác nhận chỉ giao phong bì; mã vận chuyển bị dùng làm chứng minh thi công.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 10,
+      "tieuDe": "Bản quyết toán thứ hai",
+      "suKien": "Bản lưu nhà cung cấp chứng minh công nợ đã đóng; hồ sơ tái mở sau bắt Huy.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 11,
+      "tieuDe": "Ngày trên trang giấy",
+      "suKien": "Tách ngày ghi sổ và ngày nhập; nguồn tài khoản dùng chung không chỉ người gõ.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 12,
+      "tieuDe": "Người giữ chiếc chìa khóa",
+      "suKien": "Hà thừa nhận tự bỏ trang theo chỉ đạo; giữ tin nhắn gốc, chưa đủ buộc Kiệt.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 13,
+      "tieuDe": "Hai lần qua cổng",
+      "suKien": "Kiểm tra đường giao hồ sơ; hai lượt xe khác nhau, không gán nhầm Tài.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 14,
+      "tieuDe": "Lệnh chi không có hàng",
+      "suKien": "Hồ sơ đối ứng xác nhận chuyển tín dụng nhà cung cấp sang yêu cầu giả.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 15,
+      "tieuDe": "Chữ ký ở mặt sau",
+      "suKien": "Chỉ đạo Kiệt được độc lập đối chiếu bằng bản gốc và thư; bước đầu chứng minh tái mở giả.",
+      "trangThai": "published"
+    },
+    {
+      "chuong": 16,
+      "tieuDe": "Tài khoản nhận hộ",
+      "suKien": "Làm rõ chủ tài khoản đích và giấy thuê nhận tiền.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 17,
+      "tieuDe": "Khoản tiền tách làm ba",
+      "suKien": "Đối chiếu khoản đã chuyển khác với lệnh 86,4 triệu còn bị giữ.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 18,
+      "tieuDe": "Người được trả công im lặng",
+      "suKien": "Nhân chứng chịu trách nhiệm phần mình; không trao miễn trừ giả.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 19,
+      "tieuDe": "Giới hạn của lời nhận",
+      "suKien": "Kiệt giải trình; kiểm tra cả giả thuyết gỡ tội.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 20,
+      "tieuDe": "Những gì còn giữ được",
+      "suKien": "Chứng cứ dòng tiền khép kín; biện pháp bảo toàn đúng phạm vi.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 21,
+      "tieuDe": "Bản dựng cuối cùng",
+      "suKien": "Tách vụ giết Mai do Huy đơn độc và gian lận Kiệt; không gộp động cơ.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 22,
+      "tieuDe": "Tên Quân trên tờ giấy sạch",
+      "suKien": "Đính chính sao chữ ký và quy trình báo cáo an toàn.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 23,
+      "tieuDe": "Chiếc túi trả về",
+      "suKien": "Sau nhu cầu chứng cứ; gia đình nhận di vật theo thủ tục, Mai không thánh hóa.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 24,
+      "tieuDe": "Phần thiệt hại có thật",
+      "suKien": "Giám định tài chính trừ phần thi công thật; công nợ và bồi thường rõ.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 25,
+      "tieuDe": "Trước giờ mở cửa",
+      "suKien": "Chuyển hồ sơ đầy đủ, nhân chứng chuẩn bị đối chất không học thuộc.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 26,
+      "tieuDe": "Những câu hỏi tại phiên tòa",
+      "suKien": "Time skip; xét chứng cứ độc lập và quyền giải trình.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 27,
+      "tieuDe": "Không có người chết ký thay",
+      "suKien": "Làm rõ Sơn và trách nhiệm Hà/Tài theo hành vi thực, không suy diễn.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 28,
+      "tieuDe": "Bản án và phần chưa trả",
+      "suKien": "Tuyên trách nhiệm cá nhân; nghĩa vụ thu hồi tiếp tục, không tiền tự xuất hiện.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 29,
+      "tieuDe": "Một lần nghiệm thu thật",
+      "suKien": "Sửa mái/cáp bằng quy trình độc lập, Quân ký việc thực kiểm.",
+      "trangThai": "planned"
+    },
+    {
+      "chuong": 30,
+      "tieuDe": "Khoản chi cho người sống",
+      "suKien": "Kết cuối: thanh toán sửa thật, tưởng nhớ Mai, trả tên Sơn, An đóng hồ sơ; không mồi nối.",
+      "trangThai": "planned"
+    }
+  ],
+  "ending": "Ch30 kết sau xét xử, thu hồi trong giới hạn thực tế, sửa chữa thật, phục hồi danh dự Quân/Sơn, tưởng nhớ Mai; không gia hạn.",
+  "current_state": {
+    "lastChapter": 15,
+    "nextChapter": 16,
+    "pending": [
+      "chủ tài khoản nhận hộ, người giới thiệu, quyền kiểm soát tiền",
+      "giao dịch liên quan khác phải tách khoản 86,4 triệu chưa chi",
+      "trách nhiệm cá nhân theo chứng cứ",
+      "xét xử, phục hồi danh dự, sửa chữa thật, actual ending ch30"
+    ],
+    "money": "86.4m remains supplier credit; blocked original sham repair order remains blocked; 2023 Sơn 14.4m paid"
+  }
+}
