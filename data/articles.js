@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tim-truyen-da-doc-do",
+    "title": "Tìm truyện đã đọc dở trên Tobirift: tiếp tục từ đâu",
+    "date": "2026-12-03",
+    "category": "Hướng dẫn dùng web",
+    "excerpt": "Tìm lại truyện đã đọc dở trên Tobirift và mở đúng chương bằng nút Đọc tiếp. Nếu mục này không hiện, hãy kiểm tra dấu đã đọc trong danh sách chương.",
+    "slug": "bai-viet-tim-truyen-da-doc-do",
+    "href": "/bai-viet/bai-viet.html?bai=tim-truyen-da-doc-do",
+    "body": [
+      "<p>Để đọc tiếp truyện trên Tobirift, hãy mở trang của truyện bằng trình duyệt trên thiết bị bạn đã dùng lần trước. Bấm “Đọc tiếp” để trở lại chương đang đọc dở. Nếu mục này không hiện, hãy xem các dấu “Đã đọc” trong danh sách chương.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp điện thoại trên bàn cạnh một dải ruy băng đánh dấu trang, màn hình minh họa trang truyện có khung đọc tiếp nổi bật, ánh đèn ấm, không chữ và không logo\"><figcaption>Khung đọc tiếp giúp bạn tìm lại chương đang đọc dở.</figcaption></figure>",
+      "<h2>Đọc tiếp đúng chương</h2>",
+      "<p>Nếu chưa mở trang truyện, hãy tìm tên truyện trong Kho truyện. Kho có ô “Tìm theo tên” và bộ lọc trạng thái phát hành. Nếu đã bật bộ lọc mà tìm không thấy truyện, hãy chọn lại “Tất cả trạng thái” rồi kiểm tra kết quả.</p>",
+      "<ol><li>Mở trang của truyện bạn muốn đọc tiếp từ kết quả tìm kiếm.</li><li>Tìm dòng “Bạn đang đọc dở” và xem số tập, số chương hiển thị bên dưới phần giới thiệu.</li><li>Bấm liên kết “Đọc tiếp” kèm số tập và số chương để mở đúng chương đó.</li></ol>",
+      "<p>Trang đọc tự lưu vị trí cuộn trong lúc bạn đọc. Khi mở lại đúng chương, trang sẽ tự cuộn về vị trí đã lưu nếu bạn đã cuộn xuống trước đó. Nếu muốn đọc lại từ đầu, nút “Đọc từ đầu” sẽ xóa vị trí đọc đang lưu của truyện.</p>",
+      "<h2>Dấu đã đọc trong mục lục</h2>",
+      "<p>Trên trang truyện, hãy mở danh sách chương của tập bạn nhớ mình đang đọc. Khi bạn cuộn đến gần cuối một chương, Tobirift đánh dấu chương đó là “Đã đọc”. Dấu này cho bạn một mốc để dò lại chương đang đọc dở.</p>",
+      "<p>Nếu lần trước bạn đọc theo thứ tự, hãy thử mở chương ngay sau chương cuối có dấu. Nếu bạn hay mở các chương cách nhau, hãy dựa vào số tập và số chương mình còn nhớ để chọn chỗ đọc tiếp.</p>",
+      "<h2>Tiến độ lưu ở đâu?</h2>",
+      "<p>Tobirift lưu vị trí dừng và danh sách chương đã đọc trong bộ nhớ của trình duyệt. Khi đổi thiết bị hoặc trình duyệt, tiến độ cũ không tự chuyển sang. Mở một cửa sổ riêng tư mới cũng sẽ không hiện khung đọc tiếp từ phiên trước.</p>",
+      "<p>Nếu bộ nhớ của trình duyệt bị đầy hoặc bị chặn, Tobirift bỏ qua việc lưu. Bạn vẫn có thể mở chương và đọc bình thường. Lần sau, hãy dùng danh sách chương để mở lại tập và chương mà bạn nhớ.</p>",
+      "<h2>Kho truyện và hướng dẫn đọc</h2>",
+      "<p>Mở <a href=\"/truyen/\">Kho truyện Tobirift</a> để tìm lại truyện theo tên. Nếu cần xem cách chuyển chương hoặc chỉnh trang đọc, hãy mở <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "tat-tu-dong-cap-nhat-ung-dung",
     "title": "Tắt tự động cập nhật ứng dụng: khi nào nên tắt, khi nào nên để",
     "date": "2026-12-03",
