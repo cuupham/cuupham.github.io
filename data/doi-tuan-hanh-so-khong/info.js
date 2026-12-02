@@ -1467,6 +1467,36 @@ export const STORY_INFO = {
         "soChuong": 215,
         "tieuDe": "Vệt nước bên dưới bậc cửa",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Người cuối cùng phải trả lời",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Khoảng trống dành cho người thay",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Ba bảng cùng biết một lần dừng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Chiếc túi che mất một con số",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Tám người qua cửa trong",
+        "arc": "arc-08"
       }
     ]
   }
