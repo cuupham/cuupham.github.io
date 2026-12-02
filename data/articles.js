@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "cham-soc-giay-da",
+    "title": "Chăm sóc giày da: sạch và bền",
+    "date": "2026-12-03",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Xem cách làm sạch, dưỡng và đánh xi giày da trơn theo số lần mang. Bài viết cũng hướng dẫn hong giày bị ướt và làm sạch da lộn bằng bàn chải khô.",
+    "slug": "bai-viet-cham-soc-giay-da",
+    "href": "/bai-viet/bai-viet.html?bai=cham-soc-giay-da",
+    "body": [
+      "<p>Giày da trơn cần được phủi bụi, lau sạch rồi dưỡng khi da đã khô. Với da lộn hoặc nubuck, hãy dùng bàn chải khô để làm sạch bụi. Nếu giày bị ướt, hãy hong ở nhiệt độ phòng trước khi dùng sản phẩm chăm sóc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp đôi giày da trơn màu nâu cạnh bàn chải lông ngựa, hộp kem dưỡng giày và khăn mềm trên bàn gỗ dưới ánh sáng tự nhiên ấm, không chữ và không logo\"><figcaption>Giày da trơn cùng bàn chải, kem dưỡng và khăn mềm.</figcaption></figure>",
+      "<h2>Da trơn sạch qua bốn bước</h2>",
+      "<p>Dùng khăn mềm và dung dịch chuyên dụng cho da trơn để lau vết bẩn còn lại sau khi chải bụi. Trước khi dùng sản phẩm chăm sóc trên cả chiếc giày, hãy thử ở một chỗ khuất và đợi da khô sau khi lau.</p>",
+      "<ol><li>Tháo dây giày rồi phủi bụi trên thân giày bằng bàn chải lông ngựa mềm.</li><li>Dùng khăn cotton mềm thấm dung dịch làm sạch chuyên dụng rồi lau nhẹ theo vòng tròn.</li><li>Khi da đã khô, thoa một lớp kem dưỡng mỏng lên thân giày, chờ 15 phút rồi đánh bóng bằng khăn mềm.</li><li>Nếu muốn tạo độ bóng, thoa một lớp xi sáp mỏng ở mũi và gót giày, rồi chải nhẹ cho bóng.</li></ol>",
+      "<h2>Dưỡng và đánh xi theo lượt mang</h2>",
+      "<p>Nếu mang giày thường xuyên, lấy khoảng 4–6 lần mang làm mốc tham khảo để dưỡng da. Với đôi giày ít mang, bạn có thể lấy khoảng 3–6 tháng làm mốc. Hãy dưỡng sớm hơn nếu bề mặt da đã khô khi sờ vào.</p>",
+      "<p>Với kem xi, khoảng 4–8 lần mang là mốc để xem màu da có cần làm mới. Nếu thường xuyên đi đôi đó, bạn cũng có thể kiểm tra màu da khoảng mỗi tháng. Khi màu đã nhạt, dùng một lớp kem xi mỏng để làm mới màu da.</p>",
+      "<h2>Giày ướt cần hong tự nhiên</h2>",
+      "<p>Hong giày ở nhiệt độ phòng, xa nguồn nhiệt trực tiếp. Bạn có thể đặt giấy báo vào trong giày để hút ẩm và thay giấy khi cần. Đợi da khô hẳn rồi mới dùng kem dưỡng hoặc sản phẩm chăm sóc phù hợp.</p>",
+      "<ul><li>Tránh ngâm giày hoặc cho vào máy giặt.</li><li>Tránh phơi giày dưới nắng trực tiếp.</li><li>Tránh dùng máy sấy tóc để hong giày.</li></ul>",
+      "<p>Khi giày đã sạch và khô, cất ở nơi khô thoáng, tránh chỗ ẩm. Cây giữ dáng giúp giày giữ phom khi cất. Nếu có vài đôi để thay, hãy mang luân phiên để mỗi đôi có thời gian khô giữa hai lượt mang.</p>",
+      "<h2>Da lộn và nubuck chải khô</h2>",
+      "<p>Chải khô da lộn sau mỗi lần mang để lấy bụi trên bề mặt. Với da lộn và nubuck, dùng bọt làm sạch khô chuyên dụng nếu cần xử lý vết bẩn còn lại sau khi chải. Tránh dùng nước hoặc xi trên hai loại da này.</p>",
+      "<h2>Bắt đầu bằng việc chải bụi</h2>",
+      "<p>Hãy chải bụi trên đôi bạn mang nhiều nhất rồi xem bề mặt da có cần dưỡng hay xử lý vết bẩn. Khi chuẩn bị đồ đi làm, bạn có thể xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=ui-quan-ao-nhanh\">ủi quần áo nhanh mà vẫn phẳng</a>.</p>"
+    ]
+  },
+  {
     "id": "che-do-toi-dien-thoai",
     "title": "Dùng chế độ tối trên điện thoại: đỡ mỏi mắt",
     "date": "2026-12-03",
