@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sac-pin-dien-thoai-dung-cach",
+    "title": "Sạc pin điện thoại đúng cách: những thói quen nên bỏ",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Giữ điện thoại mát khi sạc và bật chế độ bảo vệ pin nếu có. Dùng mốc 20–80% linh hoạt, tùy lịch sử dụng mỗi ngày.",
+    "slug": "bai-viet-sac-pin-dien-thoai-dung-cach",
+    "href": "/bai-viet/bai-viet.html?bai=sac-pin-dien-thoai-dung-cach",
+    "body": [
+      "<p>Để pin điện thoại lâu chai hơn, hãy sạc ở chỗ thoáng và hạn chế giữ pin ở mức đầy hàng giờ. Cắm sạc khi thuận tiện, kể cả lúc pin còn hơn 20%. Khi sạc qua đêm, hãy dùng chế độ sạc tối ưu trên máy có hỗ trợ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại đang cắm sạc trên mặt bàn thoáng với biểu tượng pin đầy khoảng ba phần tư, cạnh một đế sạc không dây, không chữ và không logo\"><figcaption>Điện thoại sạc trên mặt bàn thoáng.</figcaption></figure>",
+      "<h2>Nhiệt làm pin nhanh chai</h2>",
+      "<p>Pin lithium-ion mất dần dung lượng theo thời gian và qua các lần sạc, xả. Nhiệt độ cao có thể đẩy nhanh quá trình này. Khi sạc, hãy để máy trên mặt bàn thoáng và đợi máy nguội nếu vừa dùng dưới nắng hoặc trong ô tô nóng.</p>",
+      "<h2>Sạc qua đêm và mức đầy</h2>",
+      "<p>Theo Apple, iPhone tự ngừng sạc khi đầy, nên bạn có thể cắm qua đêm. Để pin ở mức đầy nhiều giờ thường xuyên vẫn có thể làm pin mau xuống cấp. Chế độ sạc tối ưu trên iPhone và sạc thích ứng trên Pixel có thể dời lúc sạc đầy đến gần giờ bạn thường rút sạc.</p>",
+      "<h2>Mốc 20–80% dùng linh hoạt</h2>",
+      "<p>Hãy xem 20–80% là khoảng tham khảo cho ngày thường. Thử nghiệm trên một số mẫu pin lithium-ion cho thấy xả sâu hơn trong mỗi chu kỳ làm dung lượng giảm nhanh hơn. Google cũng hướng dẫn người dùng Pixel sạc theo nhu cầu, nên bạn có thể sạc bù giữa ngày mà không cần đợi pin cạn.</p>",
+      "<ul><li>Cắm sạc khi pin còn khoảng 20% nếu tiện. Sạc sớm hơn cũng được.</li><li>Bật giới hạn 80% nếu máy có tùy chọn này và mức đó đủ dùng trong ngày.</li><li>Sạc đầy trước chuyến đi dài nếu bạn khó tìm chỗ cắm sạc.</li></ul>",
+      "<h2>Sạc nhanh khi cần</h2>",
+      "<p>Chọn củ và cáp tương thích với mẫu máy khi cần sạc nhanh. Công suất in trên củ sạc là mức tối đa của củ, còn tốc độ thực tế phụ thuộc vào điện thoại và bộ sạc. Samsung lưu ý rằng máy có thể ấm hơn khi sạc nhanh hoặc sạc không dây.</p>",
+      "<p>Nếu máy nóng bất thường khi sạc, hãy ngắt sạc và để máy nguội rồi mới sạc lại. Tạm dừng trò chơi hoặc ứng dụng nặng nếu chúng đang làm máy nóng thêm. Khi dùng đế sạc không dây, tránh để vật kim loại kẹp giữa đế và điện thoại.</p>",
+      "<h2>Kiểm tra cài đặt pin</h2>",
+      "<p>Mở mục Pin trong cài đặt và tìm chế độ sạc phù hợp với lịch của bạn. Nếu đang chuẩn bị cho chuyến đi hoặc sắp đổi máy, hãy dành thêm vài phút để <a href=\"/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai\">sao lưu ảnh và dữ liệu trên điện thoại</a>.</p>"
+    ]
+  },
+  {
     "id": "di-bo-30-phut-moi-ngay",
     "title": "Đi bộ 30 phút mỗi ngày: bắt đầu từ đâu khi bận?",
     "date": "2026-12-02",
