@@ -155,7 +155,7 @@ export const STORY_INFO = {
       "ten": "Những chuyến thư qua mùa",
       "tuChuong": 391,
       "denChuong": 420,
-      "suKien": "Các bến cao và cộng đồng dưới nền điều chỉnh lịch trao đổi khi mùa đổi, giữ dịch vụ thiết yếu cùng quyền từ chối hàng thêm; những cuộc thăm và việc truyền nghề đi qua lựa chọn riêng, nguồn thực và thời tiết.",
+      "suKien": "Các bến cao và cộng đồng dưới nền điều chỉnh lịch trao đổi khi mùa đổi, giữ dịch vụ thiết yếu cùng quyền từ chối hàng thêm; những cuộc thăm và việc truyền nghề đi qua lựa chọn riêng, nguồn thực và thời tiết. Chương 420 khép truyện: các kỳ dịch vụ đã nhận có người chịu trách nhiệm, nguồn và hạn rõ; Rêu kết thúc phần học đã được đánh giá đúng phạm vi, Miên chọn đời sống riêng bên Du và giữ thư nhà với Sen. Tưởng nhớ Kha bằng những việc hữu hạn; không hồi sinh, không mở hành trình hay tuyến truyện tiếp.",
       "tienTrien": "Kiểm hiện trạng, bảo trì và ủy nhiệm riêng từng nơi; không ép hạ đảo, không bảo đảm mọi mùa, không chuyển nợ cơ thể hay biến di sản thành quyền phép mới."
     }
   ],
@@ -2390,6 +2390,42 @@ export const STORY_INFO = {
         "arc": "arc-12"
       }
     ]
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Mùa học dưới mái thấp",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Vết mực bên lề",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Chiếc ghế đợi thư",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Giờ học bị dời",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Một khoản giữ bến",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Bài tập không có hình đẹp",
+        "arc": "arc-13"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2405,3 +2441,4 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
