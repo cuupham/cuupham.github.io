@@ -1713,6 +1713,36 @@ export const STORY_INFO = {
         "soChuong": 255,
         "tieuDe": "Nơi được ghi là còn nước",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Bánh xe dừng trước chum cạn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Dòng chữ Yên giữ lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Chỗ ngồi giữa hai lần đổi xe",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Ngày bảo dưỡng không có khách",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Chìa khóa của bộ đã sửa",
+        "arc": "arc-09"
       }
     ]
   }
