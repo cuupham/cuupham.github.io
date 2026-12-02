@@ -2188,6 +2188,42 @@ export const STORY_INFO = {
         "arc": "arc-11"
       }
     ]
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Sổ chung không chung nguồn",
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Hai chữ vạch trên hai bìa sổ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Giờ mượn phải có người trả",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Tên giống nhau chưa thành một lượng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Chiếc dấu ở lại khi người giữ nghỉ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Khoảng trắng trước phép so",
+        "arc": "arc-12"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2202,3 +2238,4 @@ STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
