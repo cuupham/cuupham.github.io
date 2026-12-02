@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "don-bo-nho-dam-may",
+    "title": "Dọn bộ nhớ đám mây: xóa gì cho nhẹ tài khoản",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Xem mục nào chiếm nhiều dung lượng trên Google Drive hoặc iCloud trước khi dọn. Chọn tệp lớn, ảnh trùng và bản sao lưu cũ có thể xóa.",
+    "slug": "bai-viet-don-bo-nho-dam-may",
+    "href": "/bai-viet/bai-viet.html?bai=don-bo-nho-dam-may",
+    "body": [
+      "<p>Để dọn bộ nhớ đám mây, hãy xem nhóm dữ liệu nào chiếm nhiều chỗ nhất rồi bắt đầu từ đó. Tệp lớn đã có bản thay thế là điểm dễ bắt đầu. Với ảnh gốc và tài liệu còn cần, hãy tải một bản ra ngoài thư mục đồng bộ trước khi xóa.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, góc nhìn từ trên bàn làm việc có laptop hiển thị thanh dung lượng đám mây theo nhóm ảnh, tệp và bản sao lưu, cạnh một ổ cứng rời, không chữ và không logo\"><figcaption>Xem nhóm nào chiếm nhiều chỗ trước khi dọn.</figcaption></figure>",
+      "<h2>Dung lượng nằm ở đâu?</h2>",
+      "<p>Mở trình quản lý dung lượng Google One để xem phần đã dùng theo dịch vụ. Trong Google Drive, mục Bộ nhớ xếp tệp từ lớn đến nhỏ. Với iCloud trên iPhone, vào Cài đặt, chạm tên bạn rồi chọn iCloud để xem dung lượng và mục Đề xuất cho bạn nếu có.</p>",
+      "<h2>Tệp lớn và thư mục chung</h2>",
+      "<p>Trong Google Drive cá nhân, dung lượng của tệp được chia sẻ tính cho người sở hữu. Bản sao bạn tạo và tệp bạn tải lên thư mục người khác chia sẻ vẫn có thể chiếm chỗ của bạn. Nếu bạn sở hữu tệp dùng chung, hãy hỏi người đang dùng trước khi xóa.</p>",
+      "<ul><li>Xóa video xuất thử sau khi đã kiểm tra bản hoàn chỉnh.</li><li>Bỏ bản tải lên trùng sau khi mở và đối chiếu hai tệp.</li><li>Giữ tài liệu đang làm và bản cuối còn cần đối chiếu.</li></ul>",
+      "<h2>Ảnh và bản sao lưu</h2>",
+      "<p>Bắt đầu từ video quay thử và ảnh trùng nếu thư viện ảnh chiếm nhiều chỗ. Apple lưu ý rằng xóa một ảnh trong Ảnh iCloud cũng xóa ảnh đó trên các thiết bị đang đồng bộ thư viện. Với ảnh gia đình muốn giữ lâu, hãy tải bản gốc về máy tính hoặc ổ rời.</p>",
+      "<p>Trong mục Bản sao lưu của iCloud, đối chiếu tên thiết bị trước khi chọn xóa. Có thể bỏ bản của máy cũ khi đã chuyển dữ liệu và kiểm tra trên máy mới. Hãy giữ bản của máy đang dùng vì thao tác xóa bản sao lưu cũng tắt sao lưu iCloud cho thiết bị đó.</p>",
+      "<h2>Kiểm tra trước khi xóa hẳn</h2>",
+      "<p>Mở vài tệp đã tải để chắc rằng chúng đọc được từ nơi lưu riêng. Google tính tệp còn trong Thùng rác của Drive vào dung lượng tài khoản, nên hãy rà lại rồi mới dọn thùng. Sau đó, quay lại màn hình dung lượng để xem tài khoản đã nhẹ đi bao nhiêu.</p>",
+      "<h2>Dọn tiếp đúng chỗ</h2>",
+      "<p>Nếu điện thoại cũng báo đầy, xem <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai\">cách dọn bộ nhớ điện thoại</a>. Nếu bảng dung lượng Google cho thấy Gmail chiếm nhiều chỗ, chuyển sang <a href=\"/bai-viet/bai-viet.html?bai=don-email-cu\">hướng dẫn dọn email cũ</a>.</p>"
+    ]
+  },
+  {
     "id": "xem-phim-hoat-hinh-cung-con",
     "title": "Xem phim hoạt hình cùng con: chọn sao cho cả nhà thích",
     "date": "2026-12-02",
