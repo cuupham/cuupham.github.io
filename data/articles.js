@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nghe-podcast-khi-di-bo",
+    "title": "Nghe podcast khi đi bộ: chọn sao cho không chán",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn tập podcast vừa thời gian đi bộ, tải sẵn qua Wi-Fi và xếp một tập dự phòng. Khi ra đường, đeo tai nghe một bên và vặn nhỏ để dễ để ý xung quanh.",
+    "slug": "bai-viet-nghe-podcast-khi-di-bo",
+    "href": "/bai-viet/bai-viet.html?bai=nghe-podcast-khi-di-bo",
+    "body": [
+      "<p>Chọn một tập podcast vừa thời gian đi bộ và tải sẵn qua Wi-Fi trước khi ra cửa. Xếp thêm một tập ngắn khác thể loại để đổi khi tập đầu không cuốn. Khi đi ngoài đường, đeo tai nghe một bên và vặn nhỏ để còn nghe tiếng xung quanh.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một người đi bộ trên lối dạo công viên có hàng cây, góc nhìn nghiêng thấy một bên đeo tai nghe không dây và điện thoại nằm trong túi áo, không chữ và không logo\"><figcaption>Đeo tai nghe một bên trên lối dạo công viên.</figcaption></figure>",
+      "<h2>Độ dài tập theo buổi đi</h2>",
+      "<p>Xem thời lượng tập và phần mô tả trước khi bấm nghe. Nếu muốn nghe trọn một tập, chọn bản ngắn hơn buổi đi vài phút để chừa thời gian dừng dọc đường. Nếu thích tập dài, chia nó thành hai lượt đi và nghe tiếp từ chỗ đã dừng.</p>",
+      "<ul><li>Đi 10–15 phút, thử một mẩu chuyện độc lập có mở đầu và kết thúc trong cùng tập.</li><li>Đi khoảng 30 phút, thử một cuộc phỏng vấn xoay quanh chủ đề bạn đang tò mò.</li><li>Đi lâu hơn, chọn một tập phóng sự hoặc truyện nhiều kỳ để có mạch chuyện theo dõi qua vài buổi.</li></ul>",
+      "<h2>Tải tập qua Wi-Fi</h2>",
+      "<p>Tải cả tập chính lẫn tập dự phòng khi còn kết nối Wi-Fi. Nếu có bản âm thanh riêng, ưu tiên tải bản đó để tiết kiệm dung lượng. Trước khi ra cửa, ngắt mạng và phát thử vài giây từ mục đã tải để kiểm tra.</p>",
+      "<h2>Hàng chờ chỉ hai tập</h2>",
+      "<p>Đưa tập muốn nghe nhất lên đầu hàng chờ và giữ một tập ngắn dễ theo dõi ở sau. Trên Apple Podcasts, lệnh phát tiếp đưa tập lên ngay sau tập đang nghe. Nếu tập đầu không hợp, bạn đã có tập kế bên để đổi khi dừng chân.</p>",
+      "<h2>Âm lượng và tiếng xe</h2>",
+      "<p>Đeo tai nghe một bên và chỉnh âm lượng vừa đủ nghe rõ lời trên đoạn đường yên. Để bảo vệ thính lực, WHO khuyên giữ âm lượng ở mức tối đa 60% của thiết bị. Nếu tiếng xe lấn giọng kể, hãy tạm dừng và nghe tiếp ở đoạn vắng hơn.</p>",
+      "<p>Khi dùng tai nghe có chống ồn, chọn chế độ xuyên âm hoặc tắt chống ồn để nghe tiếng xung quanh. Đến chỗ sang đường, tạm dừng podcast rồi tháo tai nghe. Quan sát xe trước khi bước xuống lòng đường.</p>",
+      "<h2>Thử trong buổi đi tới</h2>",
+      "<p>Chọn hai tập cho lần ra ngoài tới và tải chúng khi có Wi-Fi. Nếu đang tìm một khung giờ dễ giữ, xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a> để chọn một buổi đi vừa lịch của bạn.</p>"
+    ]
+  },
+  {
     "id": "tui-xach-di-lam",
     "title": "Túi xách đi làm: chọn sao cho vừa đồ cả ngày",
     "date": "2026-12-02",
