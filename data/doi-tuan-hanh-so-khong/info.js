@@ -1839,6 +1839,36 @@ export const STORY_INFO = {
         "soChuong": 275,
         "tieuDe": "Một lần chưa được nhận cờ",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Ngăn giấy đã hết giờ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Chuyến về còn có thể chờ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Dấu nhận chỉ vừa một chỗ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Bàn đèn có người đứng bên",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Lá cờ còn chỗ cho người đến sau",
+        "arc": "arc-10"
       }
     ]
   }
