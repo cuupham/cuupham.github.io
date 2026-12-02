@@ -62,7 +62,7 @@ export const STORIES = [
     trangChiTiet: 'truyen/sieu-nang-hoc-duong.html',
     tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
     theLoai: 'Manga học đường',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     tomTat:
       'Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi, nhưng mỗi lần dùng năng lực cậu lại mất vĩnh viễn một ký ức. ' +
       'Cùng bạn bè, cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.',

@@ -133,6 +133,18 @@
     {
       "moc": "Ch16–20 | ngày10→15",
       "suKien": "Adult-only outside survey; reciprocal Duy/Vân/Hạ/Quân/Chi/Hạnh/Sơn/Đức/Lộc responses; nine known responders, possible undiscovered retained; outside crowd-feed removed, low return retained and dummy tested; no rescue/human entry; consent before21."
+    },
+    {
+      "moc": "Ch21–25 | ngày16→22",
+      "suKien": "Consent+tether+continuous image;21 Sơn/Đức/Lộc/Hạnh returned individually;22 Quân returns, refuses Bách meeting;23 Duy returns, mother still lacks memory;24 Hạ then Vân return, separate lodging/accountability;25 Chi returns day20, brief class visit day22. Nine accounted, outside camera survey pending; Nhịp closure unresolved."
+    },
+    {
+      "moc": "Ch26–28 | ngày23→27",
+      "suKien": "All accessible rooms surveyed, nine identities accounted; Nhịp fading independently away from apparatus; informed renewed choice after time/alternatives. Day26 outside mechanical failure: An one3sec/3m LùiNhịp, technician withdraws, bowl memory permanently lost; no further power. Day27 Nhịp consents passive-line shutdown, leaves selected testimony/art, body ceases; all equipment retrieved; gate closed without human keeper."
+    },
+    {
+      "moc": "Ch29–30 | một tháng sau→khai giảng năm sau",
+      "suKien": "Corrected nine returnee files plus separate Nhịp record; Vân/institution accountability retained; rehab/family reconstruction without recovered erased memories. Final11A3 attendance Chi present, Duy home/studying, Quân+Bách gradual voluntary contact, Hạ independent, helpers reunited/rehab; apparatus dismantled, ordinary replacement drum, end30/nohook."
     }
   ],
   "quanHe": [
@@ -284,63 +296,65 @@
     {
       "soChuong": 21,
       "tieuDe": "Một lối ra cho từng người",
-      "canon": false,
-      "keHoach": "Begin individual extraction with consent, continuous physical return tether and medical receiving; prioritize four year0 helpers Hạnh/Sơn/Đức/Lộc by assessed need and choice; all four must return and be accounted for within21..25 alongside Quân22/Duy23/Hạ+Vân24/Chi25; no hostage exchange, no unexplained additional survivors."
+      "canon": true,
+      "keHoach": "Day16; four year0 helpers Sơn/Đức/Lộc/Hạnh consent individually, stop signals honored; continuous tether+medical receiving; all four returned, other five still inside."
     },
     {
       "soChuong": 22,
       "tieuDe": "Tên bạn trên băng đội trưởng",
-      "canon": false,
-      "keHoach": "Bách helps Minh Quân cross without freezing own rescue; admit responsibility, receive no instant absolution."
+      "canon": true,
+      "keHoach": "Day17; Quân returns after adult mechanical clearing/test; Bách remains at requested distance, removes band, admits silencing friend; no instant forgiveness."
     },
     {
       "soChuong": 23,
       "tieuDe": "Ba tiếng gõ rồi hai tiếng",
-      "canon": false,
-      "keHoach": "Linh verifies Duy through reciprocal new choices+physical tether, not familiar voice; rescue him."
+      "canon": true,
+      "keHoach": "Day18; Duy reciprocal verification despite old stair voice; Linh no sound replay, tethered rescue; mother lacks old memory, family starts new shared moments."
     },
     {
       "soChuong": 24,
       "tieuDe": "Chị không được chọn thay em",
-      "canon": false,
-      "keHoach": "Hạ and Vân confront nine-year coercion; Hạ exits freely, Vân accepts adult custody/accountability."
+      "canon": true,
+      "keHoach": "Day19; Hạ and Vân separate consent/exits, all8 nowoutside; Hạ independent lodging/choice, Vân receives medical care then accountability; Chi chooses day20."
     },
     {
       "soChuong": 25,
       "tieuDe": "Chiếc bàn trở về lớp cũ",
-      "canon": false,
-      "keHoach": "Mai Chi rescued with notebook; An meets her without recovered friendship memories, chooses to know her anew."
+      "canon": true,
+      "keHoach": "Day20 Chi returns with continuous tether/newchoices, notebook privacy; An admits absent memories; day22 brief class visit, rebuilt contact without restoration."
     },
     {
       "soChuong": 26,
       "tieuDe": "Người mẹ đứng ngoài vòng sáng",
-      "canon": false,
-      "keHoach": "Mother maintains outside anchor; Nhịp allowed informed choice, no command to erase him."
+      "canon": true,
+      "keHoach": "Day23–25; all accessible zones surveyed with returnee maps, nine missingfiles accounted; Nhịp fades awayfromapparatus too; time+alternatives+independent informed choice, no forced human exchange; selected testimony/art."
     },
     {
       "soChuong": 27,
       "tieuDe": "Ba giây cuối cùng",
-      "canon": false,
-      "keHoach": "Final limited Lùi Nhịp3sec/3m after60sec cooldown saves mechanical return latch; An loses one more memory permanently; no reset."
+      "canon": true,
+      "keHoach": "Day26; outside mechanical-guide latch fails; technician within3m; An one3sec LùiNhịp warns, technician withdraws and adult independent brake catches arm; bowl childhoodmemory lost permanently, shoulder strained; repair/testing then finalcamera retrieved."
     },
     {
       "soChuong": 28,
       "tieuDe": "Cánh cửa không cần người giữ",
-      "canon": false,
-      "keHoach": "Nhịp releases borrowed traces into written/recorded testimony and ceases coherent body voluntarily; no hidden survival bait; close apparatus physically."
+      "canon": true,
+      "keHoach": "Day27; renewed Nhịp consent to passive-line shutdown; selected records handed over without memory transfer/restoration; coherent body ceases, no hidden survival; physicalclosure/allgearoutside/nohuman keeper."
     },
     {
       "soChuong": 29,
       "tieuDe": "Buổi điểm danh đủ tên",
-      "canon": false,
-      "keHoach": "Account victims+returnees; remembrance gradual, records retained; Vân investigation and institutional responsibility; injuries rehabilitate."
+      "canon": true,
+      "keHoach": "Monthlater; nine returnee files corrected plus separate Nhịp record; institution and Vân accountability, rehabilitation/records/family rebuilding; Bách/Quân boundaries."
     },
     {
       "soChuong": 30,
       "tieuDe": "Tiếng trống của ngày mai",
-      "canon": false,
-      "keHoach": "Actual end: class attendance includes Chi, Duy/Quân home, family rebuilds shared moments without restoring lost memories; ordinary school drum disconnected from apparatus; no next portal/extension."
+      "canon": true,
+      "keHoach": "Nextschoolyear11A3; Chi attendance/newsharedmoments, Duy home/studies, Quân/Bách voluntary contact, Hạ independent/helpers rehabilitation; accountability conclusions retained, apparatus dismantled/newordinarydrum; actual ending30/nohook."
     }
   ],
-  "resolution": "Actual end: class attendance includes Chi, Duy/Quân home, family rebuilds shared moments without restoring lost memories; ordinary school drum disconnected from apparatus; no next portal/extension."
+  "resolution": "Actual end: class attendance includes Chi, Duy/Quân home, family rebuilds shared moments without restoring lost memories; ordinary school drum disconnected from apparatus; no next portal/extension.",
+  "status": "completed",
+  "completedChapters": 30
 }
