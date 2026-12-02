@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "theo-doi-truyen-dang-ra",
+    "title": "Tobirift cập nhật gì mới? Cách theo dõi truyện đang ra",
+    "date": "2026-12-02",
+    "category": "Tin Tobirift",
+    "excerpt": "Học Viện Muối Đen có chương 211–220 trong tập 8. Xem ngày cập nhật trong kho truyện và đọc tiếp từ chỗ trình duyệt đã lưu.",
+    "slug": "bai-viet-theo-doi-truyen-dang-ra",
+    "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra",
+    "body": [
+      "<p>Học Viện Muối Đen có đợt cập nhật mới nhất trên Tobirift vào ngày 02/12/2026, với chương 211–220 trong tập 8. Để theo dõi truyện mình đọc, hãy mở kho truyện và xem dòng “Cập nhật khung” trên thẻ truyện.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa trang Kho truyện Tobirift với bộ lọc Đang ra và thẻ Học Viện Muối Đen có dòng Cập nhật khung ngày 02/12/2026\"><figcaption>Ngày cập nhật nằm ngay trên thẻ truyện trong Kho truyện.</figcaption></figure>",
+      "<h2>Cập nhật mới nhất trên Tobirift</h2>",
+      "<p>Kho truyện hiện có 9 truyện với tổng cộng 670 chương. Cả 9 đều có trạng thái “Đang ra”. Các ngày dưới đây là ngày hiển thị trên thẻ của ba truyện được cập nhật gần nhất.</p>",
+      "<ul><li><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> (Phép thuật), 02/12/2026. Truyện có 8 tập, 220 chương. Chương 211–220 nằm trong tập 8.</li><li><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> (Chuyển sinh), 01/12/2026. Truyện có 7 tập, 210 chương.</li><li><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> (Hành động), 01/12/2026. Truyện có 7 tập, 210 chương.</li></ul>",
+      "<p>Sáu truyện còn lại có ngày cập nhật 30/11/2026 và mỗi truyện hiện có 5 chương trong tập 1. Nếu muốn thử một truyện có ít chương hơn, bạn có thể dựa vào số chương trên thẻ để chọn.</p>",
+      "<h2>Ngày cập nhật nằm ở đâu?</h2>",
+      "<p>Trong Kho truyện, chọn bộ lọc trạng thái “Đang ra” rồi tìm thẻ của truyện bạn muốn theo dõi. Dòng “Cập nhật khung” nằm cạnh số tập và số chương, nên bạn có thể xem ngày ngay trong danh sách.</p>",
+      "<p>Khi ghé lại, hãy so ngày cập nhật và số chương trên thẻ với lần trước. Nếu đã đọc hết chương 210 của Học Viện Muối Đen, bạn có thể mở tập 8 và bắt đầu từ chương 211.</p>",
+      "<h2>Đọc tiếp từ chỗ đã dừng</h2>",
+      "<p>Tobirift tự lưu tiến độ đọc trong trình duyệt. Bạn có thể quay lại bằng cùng trình duyệt để đọc tiếp mà không cần tài khoản. Nút “Đọc từ đầu” xóa vị trí đã lưu khi bạn muốn đọc lại.</p>",
+      "<p>Trình duyệt cũng lưu các tùy chọn của trang đọc. Bạn có thể chỉnh các mục dưới đây cho vừa mắt và tiếp tục dùng thiết lập đã chọn khi mở lại trang đọc.</p>",
+      "<ul><li>Cỡ chữ.</li><li>Khoảng cách dòng.</li><li>Giao diện trang đọc.</li></ul>",
+      "<h2>Bắt đầu từ kho truyện</h2>",
+      "<p>Mở <a href=\"/truyen/\">Kho truyện Tobirift</a> để kiểm tra ngày cập nhật của truyện bạn đang đọc. Nếu muốn chỉnh trang đọc trước khi vào chương, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "lam-viec-tap-trung",
     "title": "Làm việc tập trung trong thời đại thông báo",
     "date": "2026-12-02",
