@@ -1,0 +1,277 @@
+import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { initReveal } from '../features/reveal/reveal.js';
+
+initThemeToggle();
+initReveal();
+
+const STORAGE_KEY = 'tobirift:noi-chu:best';
+const TURN_MS = 20_000;
+const TURN_COUNT = 10;
+const HINT_COUNT = 3;
+const WORDS = [
+  'áo', 'ăn', 'anh', 'ấm áp', 'an toàn',
+  'bàn', 'bánh', 'bạn bè', 'bút', 'bơi', 'bếp', 'bí đỏ',
+  'cá', 'cây', 'cơm', 'cửa', 'chim', 'chó', 'chạy', 'cốc', 'cầu vồng',
+  'đá', 'đèn', 'đọc', 'đi', 'đào', 'đường', 'dừa', 'dép', 'dạy',
+  'em', 'êm ấm', 'ếch',
+  'gà', 'gạo', 'gió', 'ghế', 'gương', 'gấu', 'gặp',
+  'hoa', 'học', 'hát', 'hươu', 'hồng', 'hồ', 'hay',
+  'in', 'ít', 'im lặng',
+  'kẹo', 'kính', 'khăn', 'khế',
+  'lá', 'lúa', 'lạnh', 'lợn',
+  'mèo', 'mưa', 'mây', 'mũ', 'mắm', 'màu', 'mực', 'mặt trời',
+  'nắng', 'núi', 'ngựa', 'nhà', 'nho', 'nước', 'nồi', 'nằm',
+  'ong', 'ổi', 'ốc', 'ô tô',
+  'phở', 'phim', 'pin', 'phấn',
+  'quạt', 'quả', 'quần',
+  'rau', 'rồng', 'rừng',
+  'sách', 'sông', 'sen', 'sữa', 'sao', 'sóc',
+  'táo', 'tôm', 'tre', 'trăng', 'trứng', 'trà', 'thỏ', 'thuyền', 'tím',
+  'ủng', 'uống', 'ước mơ', 'ưu tiên', 'ùn tắc',
+  'voi', 'vịt', 'vui',
+  'xe', 'xanh', 'xoài',
+  'yến', 'yên tâm', 'yêu thương', 'y tá',
+];
+
+function normalize(word) {
+  return word.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
+}
+
+const wordByKey = new Map();
+const wordsByFirstLetter = new Map();
+for (const word of WORDS) {
+  const key = normalize(word);
+  wordByKey.set(key, word);
+  const letter = key[0];
+  if (!wordsByFirstLetter.has(letter)) wordsByFirstLetter.set(letter, []);
+  wordsByFirstLetter.get(letter).push(word);
+}
+
+const board = document.querySelector('#board');
+const round = document.querySelector('#round');
+const scoreOutput = document.querySelector('#score');
+const turnsOutput = document.querySelector('#turns-left');
+const longestOutput = document.querySelector('#longest-chain');
+const bestOutput = document.querySelector('#best-score');
+const timeOutput = document.querySelector('#time-left');
+const currentOutput = document.querySelector('#current-word');
+const letterOutput = document.querySelector('#next-letter');
+const form = document.querySelector('#word-form');
+const input = document.querySelector('#word-input');
+const hintButton = document.querySelector('#hint');
+const hintsOutput = document.querySelector('#hints-left');
+const feedback = document.querySelector('#round-status');
+const history = document.querySelector('#word-history');
+const emptyHistory = document.querySelector('#empty-history');
+const overlay = document.querySelector('#game-overlay');
+const status = document.querySelector('#game-status');
+const summary = document.querySelector('#game-summary');
+const startButton = document.querySelector('#start');
+const restartButton = document.querySelector('#restart');
+
+let best = loadBest();
+let score, turns, streak, longest, hints, used, nextLetter, hintsShown, deadline, timer;
+let audio;
+
+function loadBest() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved !== null && Number.isSafeInteger(Number(saved))) return Number(saved);
+  } catch {}
+  return null;
+}
+
+function updateHud() {
+  scoreOutput.value = score;
+  turnsOutput.value = turns;
+  longestOutput.value = longest;
+  bestOutput.value = best ?? 0;
+  hintsOutput.textContent = hints;
+  hintButton.disabled = hints === 0;
+}
+
+function openAudio() {
+  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  if (!AudioContext) return;
+  try {
+    audio ??= new AudioContext();
+    if (audio.state === 'suspended') void audio.resume().catch(() => {});
+  } catch {}
+}
+
+function beep(correct) {
+  if (audio?.state !== 'running') return;
+  const start = audio.currentTime;
+  const stop = start + .15;
+  const oscillator = audio.createOscillator();
+  const gain = audio.createGain();
+  oscillator.type = 'triangle';
+  oscillator.frequency.setValueAtTime(correct ? 520 : 240, start);
+  oscillator.frequency.exponentialRampToValueAtTime(correct ? 780 : 140, stop);
+  gain.gain.setValueAtTime(.055, start);
+  gain.gain.exponentialRampToValueAtTime(.001, stop);
+  oscillator.connect(gain).connect(audio.destination);
+  oscillator.start(start);
+  oscillator.stop(stop);
+}
+
+function availableWords(letter) {
+  return (wordsByFirstLetter.get(letter) ?? []).filter(word => !used.has(word));
+}
+
+function lastLetter(word) {
+  return normalize(word).at(-1);
+}
+
+function machineWord() {
+  const starters = WORDS.filter(word => !used.has(word) &&
+    availableWords(lastLetter(word)).some(answer => answer !== word));
+  return starters[Math.floor(Math.random() * starters.length)];
+}
+
+function beginTurn(word) {
+  used.add(word);
+  nextLetter = lastLetter(word);
+  currentOutput.textContent = word;
+  letterOutput.textContent = nextLetter.toUpperCase();
+  input.value = '';
+  hintsShown = 0;
+  deadline = performance.now() + TURN_MS;
+  timeOutput.value = '20 giây';
+}
+
+function finish(message) {
+  clearInterval(timer);
+  best = Math.max(best ?? -Infinity, loadBest() ?? -Infinity, score);
+  try {
+    localStorage.setItem(STORAGE_KEY, best);
+  } catch {}
+  updateHud();
+  board.dataset.phase = 'ended';
+  status.textContent = 'Kết thúc ván!';
+  summary.textContent = `${message} Tổng điểm ${score}. Chuỗi dài nhất ${longest} từ. Kỷ lục ${best} điểm.`;
+  startButton.hidden = true;
+  restartButton.hidden = false;
+  overlay.hidden = false;
+  restartButton.focus();
+  round.hidden = true;
+}
+
+function endTurn(word, message) {
+  turns -= 1;
+  if (word) {
+    score += 10;
+    streak += 1;
+    longest = Math.max(longest, streak);
+    used.add(word);
+    const entry = document.createElement('li');
+    entry.textContent = word;
+    history.append(entry);
+    emptyHistory.hidden = true;
+  } else {
+    streak = 0;
+  }
+
+  beep(Boolean(word));
+  if (turns === 0) {
+    finish(message);
+    return;
+  }
+
+  if (word && availableWords(lastLetter(word)).length) {
+    beginTurn(word);
+  } else {
+    beginTurn(machineWord());
+    if (word) message += ' Máy ra từ mới vì đã hết từ có thể nối tiếp.';
+  }
+
+  feedback.textContent = message;
+  updateHud();
+}
+
+function secondsRemaining() {
+  return Math.ceil((deadline - performance.now()) / 1000);
+}
+
+function expireTurn() {
+  endTurn(null, 'Hết giờ! Bạn mất lượt này.');
+}
+
+function tick() {
+  const remaining = secondsRemaining();
+  if (remaining <= 0) {
+    expireTurn();
+    return;
+  }
+  const label = `${remaining} giây`;
+  if (timeOutput.value !== label) timeOutput.value = label;
+}
+
+function start() {
+  openAudio();
+  score = streak = longest = 0;
+  turns = TURN_COUNT;
+  hints = HINT_COUNT;
+  used = new Set();
+  history.replaceChildren();
+  emptyHistory.hidden = false;
+  feedback.textContent = '';
+  updateHud();
+  beginTurn(machineWord());
+  board.dataset.phase = 'playing';
+  round.hidden = false;
+  overlay.hidden = true;
+  input.focus();
+  timer = setInterval(tick, 100);
+}
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  if (board.dataset.phase !== 'playing') return;
+  if (secondsRemaining() <= 0) {
+    expireTurn();
+    return;
+  }
+
+  const entry = input.value.trim().toLowerCase().normalize('NFC').replace(/\s+/g, ' ');
+  if (!entry) {
+    feedback.textContent = 'Hãy nhập một từ để nối.';
+    input.focus();
+    return;
+  }
+
+  const key = normalize(entry);
+  const word = wordByKey.get(key);
+  if (key[0] !== nextLetter) {
+    endTurn(null, `Từ phải bắt đầu bằng chữ ${nextLetter.toUpperCase()}. Bạn mất lượt này.`);
+  } else if (!word || (entry !== word && entry !== key)) {
+    endTurn(null, 'Từ này không có trong kho từ. Bạn mất lượt này.');
+  } else if (used.has(word)) {
+    endTurn(null, 'Từ này đã được dùng. Bạn mất lượt này.');
+  } else {
+    endTurn(word, 'Nối đúng! +10 điểm.');
+  }
+
+  if (board.dataset.phase === 'playing') input.focus();
+});
+
+hintButton.addEventListener('click', () => {
+  if (board.dataset.phase !== 'playing' || hints === 0) return;
+  if (secondsRemaining() <= 0) {
+    expireTurn();
+    return;
+  }
+
+  const choices = availableWords(nextLetter);
+  const hint = choices[hintsShown % choices.length];
+  hintsShown += 1;
+  hints -= 1;
+  score -= 2;
+  feedback.textContent = `Gợi ý: ${hint} (−2 điểm).`;
+  updateHud();
+  input.focus();
+});
+
+startButton.addEventListener('click', start);
+restartButton.addEventListener('click', start);
+bestOutput.value = best ?? 0;
