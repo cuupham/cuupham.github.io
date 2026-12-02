@@ -83,7 +83,7 @@ export const STORIES = [
     tomTat:
       'Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang trong ngực mảnh chuông đồng của cha — vật duy nhất luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. ' +
       'Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau mười năm trước.',
-    capNhat: '2026-11-30',
+    capNhat: '2026-12-02',
     cacTap: ['tap-1'],
   },
   {

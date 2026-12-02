@@ -1,7 +1,7 @@
 // Thông tin truyện "Tàn Chung Vấn Đạo" (slug: tien-hiep-huyen-huyen).
 //
 // Theo story bible đã định sẵn.
-// Thể loại: Huyền huyễn, tiên hiệp. Tập 1 gồm 5 chương.
+// Thể loại: Huyền huyễn, tiên hiệp. Tập 1 đang tiếp tục.
 
 export const STORY_INFO = {
   id: 'tien-hiep-huyen-huyen',
@@ -36,6 +36,11 @@ export const STORY_INFO = {
       { id: 'chuong-3', soChuong: 3, tieuDe: "Người Bảo Chứng" },
       { id: 'chuong-4', soChuong: 4, tieuDe: "Oán Khí Trên Đài Khảo Hạch" },
       { id: 'chuong-5', soChuong: 5, tieuDe: "Dưới Giếng Là Quê Nhà" },
+      { id: 'chuong-6', soChuong: 6, tieuDe: "Dấu Chân Không Mang Nước" },
+      { id: 'chuong-7', soChuong: 7, tieuDe: "Một Tên Hai Bóng" },
+      { id: 'chuong-8', soChuong: 8, tieuDe: "Đường Dây Qua Mái Làng" },
+      { id: 'chuong-9', soChuong: 9, tieuDe: "Người Ở Lại Giữ Đèn" },
+      { id: 'chuong-10', soChuong: 10, tieuDe: "Lời Khai Trên Mặt Đá" },
     ],
   },
 };
