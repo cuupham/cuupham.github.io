@@ -1558,6 +1558,37 @@ export const STORY_INFO = {
         "tieuDe": "Năm bảng và một chỗ được về",
         "arc": "arc-08"
       }
+,
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Những lá cờ ra khỏi sân",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chiếc thùng nước chỉ đi một đường",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Mười một người phía trong vệt sáng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Mái chờ giữa tiếng chân đàn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Cửa mở sau người thay cuối",
+        "arc": "arc-08"
+      }
     ]
   }
 };
