@@ -1614,6 +1614,72 @@ export const STORY_INFO = {
         "arc": "arc-08"
       }
     ]
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Những người giữ nền",
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Ngày trở lại chưa ghi giờ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Vạch than qua sân phơi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Khoản công ở bến chưa hạ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Cánh cửa mở về phía rãnh",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Tờ bài học có mép cắt",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Người giữ chìa khóa kho bên",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Chuyến hàng không đổi chỗ ở",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Mưa thử một đường chưa mở",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Lối qua có giờ xem lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Những người được ghi ở ca sau",
+        "arc": "arc-09"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1625,3 +1691,4 @@ STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
