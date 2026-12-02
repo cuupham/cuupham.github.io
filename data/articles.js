@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tai-nghe-khong-day",
+    "title": "Tai nghe không dây: chọn sao cho vừa tai, đủ pin",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Thử nút tai, nghe nhạc quen và xem thời lượng pin mỗi lần sạc. Chọn tính năng theo việc bạn hay làm: đi lại, họp hoặc tập luyện.",
+    "slug": "bai-viet-tai-nghe-khong-day",
+    "href": "/bai-viet/bai-viet.html?bai=tai-nghe-khong-day",
+    "body": [
+      "<p>Chọn tai nghe không dây bằng cách thử độ vừa tai trước, rồi đối chiếu pin mỗi lần sạc với buổi dùng dài nhất của bạn. Một đôi đeo êm khi đi bộ vẫn cần thử mic nếu bạn dùng để họp hằng ngày.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, hai tai nghe không dây dạng nhét tai đặt cạnh hộp sạc mở và ba cặp nút tai từ nhỏ đến lớn trên mặt bàn, không chữ và không logo\"><figcaption>Tai nghe nhét tai, hộp sạc và ba cỡ nút tai.</figcaption></figure>",
+      "<h2>Độ vừa tai và chất âm</h2>",
+      "<p>Với tai nghe nhét tai, thử cỡ nút vừa trước rồi đổi cỡ nếu thấy cấn hoặc tai nghe dễ xê dịch. Hai bên tai có thể cần hai cỡ khác nhau. Nút ôm kín và đeo êm giúp bạn nghe âm trầm rõ hơn và hỗ trợ chống ồn.</p>",
+      "<p>Độ kín đã ổn thì nghe cùng một đoạn nhạc quen ở âm lượng tương đương trên các mẫu đang cân nhắc. Chọn đoạn có cả giọng hát và tiếng trống để xem bạn có nghe rõ lời khi tiếng trầm nổi lên hay không.</p>",
+      "<h2>Pin mỗi lần sạc</h2>",
+      "<p>Thời lượng mỗi lần sạc cho biết bạn có thể đeo tai nghe liên tục bao lâu. Tổng thời lượng kèm hộp tính cả những lần đặt tai nghe vào hộp để sạc lại. Nếu cần đeo suốt một buổi, hãy xem số giờ của riêng tai nghe trước.</p>",
+      "<p>Khi so pin, hãy đọc con số ở chế độ bạn định dùng, vì bật chống ồn có thể làm giảm thời gian nghe. Nếu họp nhiều, hãy xem riêng mục thời lượng đàm thoại, vì hãng có thể công bố số giờ này riêng với thời lượng nghe nhạc.</p>",
+      "<h2>Tính năng theo nhu cầu</h2>",
+      "<p>Chống ồn chủ động giúp giảm tiếng nền như tiếng tàu chạy đều. Chế độ xuyên âm đưa tiếng bên ngoài vào tai nghe, hữu ích khi cần nghe thông báo trên xe. Hãy chọn tính năng theo nơi bạn dùng tai nghe thường xuyên nhất.</p>",
+      "<ul><li>Đi lại: thử chuyển giữa chống ồn và xuyên âm để xem thao tác có thuận tay khi đang đeo.</li><li>Họp: thử gọi trên laptop và nhờ người nghe nhận xét độ rõ của giọng. Multipoint cho phép kết nối đồng thời với điện thoại.</li><li>Tập luyện: thử đi nhanh để xem tai nghe có lỏng. IPX4 là mức chịu nước bắn, nên kiểm tra riêng khả năng chịu nước của hộp.</li></ul>",
+      "<h2>Kiểm tra trước khi mua</h2>",
+      "<p>Mang theo điện thoại để thử ghép nối và kiểm tra ứng dụng của hãng trên máy bạn. Nếu tai nghe mới chỉ đeo thử được vài phút, hãy hỏi cửa hàng về điều kiện đổi trả sau khi mở hộp để biết mình có thể thử thêm ở nhà hay không.</p>",
+      "<h2>Chọn đôi hợp tai</h2>",
+      "<p>Khi hai mẫu đều nghe vừa ý, chọn đôi đeo lâu vẫn êm và đủ pin cho một buổi dùng của bạn. Nếu đang cân nhắc thêm thiết bị cho bàn làm việc, bạn có thể tìm các hướng dẫn khác trong <a href=\"/bai-viet/\">mục Bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "tin-cong-nghe-cuoi-thang-12",
     "title": "Tin công nghệ cuối tháng 12: AI, chip và ứng dụng",
     "date": "2026-12-02",
