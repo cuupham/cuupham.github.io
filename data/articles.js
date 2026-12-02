@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "ngu-du-giac",
+    "title": "Ngủ đủ giấc: cách đơn giản để ngày mai tỉnh táo hơn",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Giữ giờ ngủ và giờ thức đều đặn để sáng mai dễ tỉnh táo hơn. Tìm hiểu người lớn cần ngủ bao lâu và những thói quen giúp ngủ ngon hơn.",
+    "slug": "bai-viet-ngu-du-giac",
+    "href": "/bai-viet/bai-viet.html?bai=ngu-du-giac",
+    "body": [
+      "<p>Muốn sáng mai tỉnh táo hơn, hãy dành đủ thời gian để ngủ và giữ giờ thức dậy đều đặn. Với người lớn, 7–9 giờ mỗi đêm là khoảng tham khảo. Giấc ngủ liền mạch và cảm giác tỉnh táo khi thức dậy cũng quan trọng như số giờ ngủ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Nighttime illustration of a quiet bedroom with closed curtains, an open book on the bedside table, and a phone with its screen off\"><figcaption>Cuốn sách cạnh giường, điện thoại đã tắt màn hình. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Số giờ ngủ cần thiết</h2>",
+      "<p>Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ khuyến nghị người từ 18 đến 60 tuổi ngủ ít nhất 7 giờ. Dịch vụ Y tế Quốc gia Anh đưa ra khoảng 7–9 giờ cho người lớn. Nhu cầu mỗi người khác nhau, nên hãy để ý cả việc có hay thức giấc giữa đêm và sáng dậy có tỉnh táo không.</p>",
+      "<h2>Giờ ngủ và giờ thức</h2>",
+      "<p>Bác sĩ Bệnh viện Đại học Y Dược TP.HCM khuyên giữ giờ ngủ cố định. Hãy thức dậy vào cùng một giờ mỗi ngày và chỉ lên giường khi thấy buồn ngủ.</p>",
+      "<p>Một nghiên cứu trên 103.710 người tại Anh ghi nhận khoảng 22 giờ là giờ đi ngủ thuận lợi nhất trong nhóm được khảo sát. Nghiên cứu được đăng trên tạp chí Tim mạch châu Âu. Hãy chọn giờ ngủ phù hợp với lịch sinh hoạt và cho phép bạn ngủ đủ.</p>",
+      "<h2>Thói quen trước giờ ngủ</h2>",
+      "<p>Dành ít nhất một giờ để thư giãn trước khi ngủ. Tắt màn hình ít nhất 30 phút trước giờ ngủ vì ánh sáng xanh có thể ức chế melatonin. Bạn có thể dùng khoảng thời gian đó để nghe nhạc nhẹ hoặc tập thở theo nhịp 4–7–8.</p>",
+      "<ul><li>Tránh cà phê, trà và đồ uống có cồn trong vòng 6 giờ trước khi ngủ, theo hướng dẫn y tế của Anh.</li><li>Thử ngừng dùng caffein trước giờ ngủ 6–8 giờ. Nếu ngủ lúc 22 giờ, bạn có thể ngừng uống cà phê từ 14 giờ.</li><li>Tránh ăn quá no vào buổi tối và uống nhiều nước ngay trước giờ ngủ.</li><li>Thử tập 30 phút mỗi buổi, 3–5 buổi mỗi tuần. Ưu tiên tập vào buổi sáng hoặc buổi chiều.</li><li>Dịch vụ Y tế Quốc gia Anh khuyên tránh tập thể dục trong vòng 4 giờ trước khi ngủ.</li><li>Với vận động nặng, SleepFi đưa ví dụ tránh tập sau 20 giờ nếu bạn đi ngủ lúc 22 giờ.</li><li>Hạn chế ngủ ban ngày nếu bạn đang bị mất ngủ.</li></ul>",
+      "<h2>Phòng ngủ dễ chịu</h2>",
+      "<p>Giữ phòng ngủ tối, yên tĩnh và mát. Bạn có thể thử mức 18–22 °C, sau đó điều chỉnh theo cảm giác của mình. Chọn đệm và gối nằm thoải mái, rồi giặt ga giường và vỏ gối mỗi 1–2 tuần.</p>",
+      "<p>Nếu tình trạng ngủ kém kéo dài nhiều tháng hoặc ảnh hưởng đến sinh hoạt hằng ngày, hãy đi khám. Khi trao đổi với bác sĩ, bạn có thể kể mình thường ngủ được bao lâu và thấy thế nào khi thức dậy.</p>",
+      "<h2>Bắt đầu từ tối nay</h2>",
+      "<p>Chọn một giờ thức dậy bạn có thể giữ đều và dành đủ thời gian ngủ trước mốc đó. Nếu muốn thay việc lướt điện thoại bằng vài trang sách, hãy thử cách trong bài <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút</a>.</p>"
+    ]
+  },
+  {
     "id": "nhac-lofi-tap-trung",
     "title": "Nhạc lofi có thật sự giúp tập trung?",
     "date": "2026-12-02",
