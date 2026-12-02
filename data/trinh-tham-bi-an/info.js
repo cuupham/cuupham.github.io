@@ -51,6 +51,11 @@ export const STORY_INFO = {
       { id: "chuong-13", soChuong: 13, tieuDe: "Hai lần qua cổng" },
       { id: "chuong-14", soChuong: 14, tieuDe: "Lệnh chi không có hàng" },
       { id: "chuong-15", soChuong: 15, tieuDe: "Chữ ký ở mặt sau" },
+      { id: "chuong-16", soChuong: 16, tieuDe: "Tài khoản nhận hộ" },
+      { id: "chuong-17", soChuong: 17, tieuDe: "Khoản tiền tách làm ba" },
+      { id: "chuong-18", soChuong: 18, tieuDe: "Người được trả công im lặng" },
+      { id: "chuong-19", soChuong: 19, tieuDe: "Giới hạn của lời nhận" },
+      { id: "chuong-20", soChuong: 20, tieuDe: "Những gì còn giữ được" },
     ],
   },
 };
