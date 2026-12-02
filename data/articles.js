@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "mua-dien-thoai-cu",
+    "title": "Mua điện thoại cũ: kiểm tra gì trước khi trả tiền?",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Thử pin, màn hình và cuộc gọi ngay tại chỗ. Đối chiếu IMEI, thiết lập lại máy và chốt điều kiện đổi trả trước khi thanh toán.",
+    "slug": "bai-viet-mua-dien-thoai-cu",
+    "href": "/bai-viet/bai-viet.html?bai=mua-dien-thoai-cu",
+    "body": [
+      "<p>Khi mua điện thoại cũ, hãy tự thử máy và đối chiếu IMEI trước khi trả tiền. Nhờ người bán xóa dữ liệu rồi tự kiểm tra xem bạn có thiết lập được máy không. Chốt điều kiện đổi trả trước khi thanh toán.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, người mua cầm điện thoại cũ kiểm tra màn hình nền xám, trên bàn có dây sạc, khay SIM và phiếu mua máy, không chữ và không logo\"><figcaption>Thử màn hình và các chức năng trước khi nhận máy.</figcaption></figure>",
+      "<h2>Pin và màn hình</h2>",
+      "<p>Trên iPhone, mở mục Pin trong Cài đặt để xem Dung lượng tối đa và cảnh báo bảo trì. Trên Pixel 8a trở lên, mục Tình trạng pin cho biết dung lượng ước tính. Ví dụ, 85% nghĩa là pin còn khoảng 85% dung lượng ban đầu. Nếu máy báo nên thay pin, hãy cộng chi phí thay vào giá mua.</p>",
+      "<p>Mở nền trắng rồi nền xám để tìm điểm lỗi hoặc bóng mờ của biểu tượng cũ trên màn hình OLED. Kéo ngón tay khắp màn hình bằng ứng dụng vẽ để phát hiện vùng liệt cảm ứng.</p>",
+      "<h2>Thử máy tại chỗ</h2>",
+      "<p>Tháo ốp để nhìn rõ các vết nứt, móp ở khung. Dùng SIM và dây sạc bạn biết đang hoạt động để dễ khoanh vùng lỗi khi thử các chức năng sau.</p>",
+      "<ul><li>Cuộc gọi: gọi bằng SIM bạn định dùng và xác nhận hai bên nghe rõ.</li><li>Mạng: tắt Wi-Fi để thử dữ liệu di động, rồi kết nối lại Wi-Fi và mở một trang web.</li><li>Camera: chụp bằng camera trước và sau, rồi mở từng ảnh xem có rõ không.</li><li>Loa và mic: quay một đoạn có lời nói rồi phát lại bằng loa ngoài.</li><li>Cổng sạc: cắm dây và xem máy có báo nhận sạc.</li></ul>",
+      "<h2>IMEI và khóa tài khoản</h2>",
+      "<p>Bấm *#06# để xem IMEI trên máy và đối chiếu với giấy tờ nếu có ghi mã. Hỏi nhà mạng xem họ có thể kiểm tra máy bị chặn do báo mất hay không. Kết quả tra cứu chỉ phản ánh tình trạng trong danh sách tại thời điểm kiểm tra. Dừng giao dịch nếu máy bị chặn hoặc mã trên giấy tờ không khớp.</p>",
+      "<p>Sau khi thử máy, nhờ người bán đăng xuất tài khoản Apple trên iPhone hoặc gỡ tài khoản Google trên Android. Để người bán khôi phục cài đặt gốc, rồi kết nối mạng và đi qua các bước thiết lập tới màn hình chính. Hoãn thanh toán nếu máy còn yêu cầu tài khoản của chủ cũ.</p>",
+      "<h2>Bảo hành và đổi trả</h2>",
+      "<p>Hỏi bảo hành kéo dài bao lâu và có áp dụng cho pin hay màn hình không. Với đổi trả, hỏi trường hợp nào được đổi máy hoặc hoàn tiền. Nhờ người bán xác nhận các điều kiện đó bằng văn bản và ghi kèm IMEI trên giấy bán hàng.</p>",
+      "<h2>Chốt mua sau khi thử</h2>",
+      "<p>Lưu danh sách kiểm tra này trước buổi hẹn để thử máy theo từng mục. Khi đã nhận máy, bạn có thể xem thêm <a href=\"/bai-viet/bai-viet.html?bai=sac-pin-dien-thoai-dung-cach\">cách sạc pin điện thoại hằng ngày</a>.</p>"
+    ]
+  },
+  {
     "id": "phim-ngan-xem-nhanh",
     "title": "Phim ngắn xem nhanh: chọn sao cho đáng thời gian",
     "date": "2026-12-02",
