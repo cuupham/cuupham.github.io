@@ -1678,6 +1678,36 @@ export const STORY_INFO = {
         "soChuong": 250,
         "tieuDe": "Những người được ghi ở ca sau",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Vệt bùn bên dưới dấu nước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Góc sân không nằm trong lời nhớ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Một buổi học được nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Giá chuyến trở về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Tờ giấy tới sau người bán",
+        "arc": "arc-09"
       }
     ]
   }
