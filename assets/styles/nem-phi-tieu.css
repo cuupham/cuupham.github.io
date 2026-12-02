@@ -1,0 +1,114 @@
+.nem-phi-tieu-arena,
+.nem-phi-tieu-cover {
+  background: radial-gradient(ellipse at top, #253f57, #101b2d 80%);
+  color: #f4f8fe;
+}
+
+.nem-phi-tieu-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2);
+}
+
+.nem-phi-tieu-controls canvas {
+  display: block;
+  width: 100%;
+  height: clamp(8.75rem, 45vw, 13rem);
+  border-radius: var(--control-radius);
+  background: #15273a;
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.nem-phi-tieu-rings {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .25rem 1rem;
+  margin: 0;
+  padding: .25rem 0;
+  list-style: none;
+  font-size: var(--font-sm);
+}
+
+.nem-phi-tieu-rings li {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+}
+
+.nem-phi-tieu-rings li::before {
+  width: .65em;
+  height: .65em;
+  border-radius: 50%;
+  background: #ffd166;
+  content: "";
+}
+
+.nem-phi-tieu-rings li:nth-child(2)::before { background: #ed777f; }
+.nem-phi-tieu-rings li:nth-child(3)::before { background: #f2eee2; }
+.nem-phi-tieu-rings li:nth-child(4)::before { background: #5cb8b0; }
+
+.nem-phi-tieu-controls .button {
+  width: min(100%, 13rem);
+  background: var(--overlay-btn-bg);
+  color: var(--overlay-btn-ink);
+  touch-action: manipulation;
+}
+
+.nem-phi-tieu-controls .button:hover { background: var(--overlay-btn-bg-hover); }
+
+.nem-phi-tieu-controls .button[aria-disabled="true"] {
+  background: var(--overlay-btn-bg);
+  opacity: .65;
+  cursor: default;
+}
+
+.nem-phi-tieu-result {
+  margin: 0;
+  min-height: 1.5em;
+  text-align: center;
+  font-size: var(--font-sm);
+  font-weight: 700;
+}
+
+.game-hint.nem-phi-tieu-hint { display: block; }
+
+.nem-phi-tieu-cover {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.nem-phi-tieu-cover i { position: absolute; }
+
+.nem-phi-tieu-cover i:nth-child(1) {
+  inset: 37% 8% 37% 8%;
+  background: linear-gradient(#54728a 1px, transparent 1px) 0 0 / 100% 50%;
+  border-bottom: 1px solid #54728a;
+}
+
+.nem-phi-tieu-cover i:nth-child(2) {
+  left: 38%;
+  width: 36%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle closest-side,
+    #ffd166 20%, #ed777f 21% 45%, #f2eee2 46% 72%, #5cb8b0 73%);
+  box-shadow: 0 .45rem 1rem #081522;
+}
+
+.nem-phi-tieu-cover i:nth-child(3) {
+  left: 55%;
+  top: 41%;
+  width: 26%;
+  height: 12%;
+  background: #fff5d6;
+  clip-path: polygon(0 50%, 20% 39%, 68% 39%, 80% 0, 100% 0, 92% 50%,
+    100% 100%, 80% 100%, 68% 61%, 20% 61%);
+  transform: rotate(-32deg);
+  transform-origin: left center;
+}
