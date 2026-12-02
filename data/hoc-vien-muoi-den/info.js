@@ -2036,6 +2036,36 @@ export const STORY_INFO = {
         "soChuong": 305,
         "tieuDe": "Khoản dành cho lúc dừng",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Tấm bọc chừa đường cắt",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Bản chờ đặt trước số thực",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Nơi nhận cuối còn phần nào",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Lượt đầu sau bước đo lại",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Van đóng ở cuối khoảng chờ",
+        "arc": "arc-11"
       }
     ]
   }
