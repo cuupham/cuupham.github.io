@@ -5,6 +5,34 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "man-hinh-dien-thoai-gon-gang",
+    "title": "Màn hình điện thoại gọn gàng, bớt xao nhãng",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Giữ ứng dụng cần dùng trên màn hình chính và giảm dấu báo dễ kéo bạn vào những lần mở máy ngoài dự định. Thử cách xếp thư mục, chọn tiện ích và dọn lại mỗi tuần.",
+    "slug": "bai-viet-man-hinh-dien-thoai-gon-gang",
+    "href": "/bai-viet/bai-viet.html?bai=man-hinh-dien-thoai-gon-gang",
+    "body": [
+      "<p>Giữ vài ứng dụng cần dùng trên màn hình chính và chuyển những ứng dụng bạn hay mở theo quán tính ra khỏi trang đầu. Tắt dấu báo ở các biểu tượng hay kéo bạn vào xem. Dọn màn hình khóa để khi nhấc máy lên, bạn thấy ngay thông tin mình cần.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Front view of a smartphone with a tidy home screen, a plain wallpaper, four essential app icons, one small calendar widget, and no notification badges\"><figcaption>Ảnh minh họa màn hình chính gọn gàng. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<h2>Ứng dụng nào nên ở lại?</h2>",
+      "<p>Giữ ở trang đầu những ứng dụng bạn thường mở để làm một việc cụ thể, chẳng hạn như gọi điện hoặc tra đường. Nếu bạn hay bấm vào mạng xã hội ngay sau khi mở khóa, hãy thử đưa biểu tượng đó ra khỏi màn hình chính.</p>",
+      "<p>Trên iPhone, chọn gỡ khỏi màn hình chính để ứng dụng vẫn nằm trong Thư viện ứng dụng. Trên Pixel, nhấn giữ biểu tượng rồi kéo vào mục Xóa khỏi màn hình chính để giữ ứng dụng trên máy. Với các máy Android khác, tên tùy chọn có thể khác.</p>",
+      "<p>Thư mục hữu ích khi bạn thường tìm các ứng dụng theo cùng một việc. Kéo một biểu tượng chồng lên biểu tượng khác để tạo thư mục, rồi đặt tên dễ nhớ như Đi lại cho bản đồ và ứng dụng đặt xe.</p>",
+      "<h2>Tắt dấu báo dễ gây nhiễu</h2>",
+      "<p>Dấu báo trên biểu tượng đáng tắt trước nếu bạn thường bấm vào chỉ để xem có gì mới. Trên iPhone, vào Cài đặt, mở Thông báo và chọn ứng dụng để tắt dấu báo. Trên Pixel, tìm tùy chọn chấm thông báo trong phần cài đặt thông báo.</p>",
+      "<p>Giữ những cảnh báo bạn cần phản hồi và bắt đầu với ứng dụng thường gửi nội dung bạn có thể xem sau. Khi cần yên tĩnh để làm việc, hãy bật chế độ Không làm phiền. Nếu máy hỗ trợ, thêm ngoại lệ cho người hoặc ứng dụng quan trọng.</p>",
+      "<h2>Tiện ích và màn hình khóa</h2>",
+      "<p>Chọn tiện ích theo thông tin bạn muốn xem ngay, chẳng hạn lịch hẹn tiếp theo hoặc thời tiết trước lúc ra ngoài. Nếu một tiện ích tin tức thường khiến bạn mở bài trong lúc định làm việc khác, hãy thử bỏ nó khỏi màn hình chính.</p>",
+      "<p>Màn hình khóa có thể chỉ cần đồng hồ trên nền dễ nhìn. Trên iPhone, bạn có thể tắt hiển thị ở màn hình khóa cho từng ứng dụng trong phần Thông báo. Trên Pixel, phần tùy chỉnh màn hình khóa cho phép chọn cách hiển thị hoặc ẩn thông báo.</p>",
+      "<h2>Dọn lại mỗi tuần</h2>",
+      "<p>Dành vài phút vào một thời điểm dễ nhớ, chẳng hạn sau bữa tối Chủ nhật. Nghĩ lại một lần bạn mở máy rồi quên mất định làm gì, sau đó dùng lần đó để chọn một thay đổi nhỏ cho tuần tới.</p>",
+      "<ol><li>Chuyển một ứng dụng bạn hay mở ngoài dự định ra khỏi trang đầu.</li><li>Bỏ một tiện ích bạn ít dùng hoặc thường bấm vào theo quán tính.</li><li>Xem lại dấu báo và thông báo màn hình khóa của ứng dụng gây nhiễu nhất.</li></ol>",
+      "<h2>Giữ nhịp tập trung</h2>",
+      "<p>Hãy thử chuyển ứng dụng bạn hay mở theo quán tính nhất ra khỏi trang đầu trong tuần này. Để dành khoảng yên tĩnh cho công việc, đọc <a href=\"/bai-viet/bai-viet.html?bai=lam-viec-tap-trung\">Làm việc tập trung trong thời đại thông báo</a>. Bạn có thể tìm các hướng dẫn khác trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
+    ]
+  },
+  {
     "id": "tin-cong-nghe",
     "title": "Tin công nghệ đầu tháng 12: AI, Android và chip mới",
     "date": "2026-12-02",
