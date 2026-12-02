@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-ao-so-mi-trang",
+    "title": "Chọn áo sơ mi trắng: mặc sao cho bớt cứng nhắc",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn áo sơ mi trắng vừa vai, thân đủ rộng để cử động. Xem cách chọn vải, phối áo từ quần jeans đến bộ suit và giặt để áo giữ màu trắng.",
+    "slug": "bai-viet-chon-ao-so-mi-trang",
+    "href": "/bai-viet/bai-viet.html?bai=chon-ao-so-mi-trang",
+    "body": [
+      "<p>Chọn áo sơ mi trắng có đường may sát mép vai và thân đủ rộng để ngồi hay đưa tay về trước. Nếu muốn mặc từ cuối tuần đến buổi họp, thử áo poplin cổ xòe vừa, cổ tay cài nút. Khi mặc với jeans, chỉ cần mở nút cổ để trông thoải mái hơn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, hai cách phối áo sơ mi trắng đặt cạnh nhau trên nền sáng, một áo mở nút cổ với quần jeans xanh và một áo cổ xòe vừa với bộ suit xanh đậm, thấy rõ cổ và cổ tay áo, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Sơ mi trắng phối với quần jeans và bộ suit xanh đậm.</figcaption></figure>",
+      "<h2>Vải trơn hay có vân</h2>",
+      "<p>Poplin có mặt vải phẳng, mịn, hợp khi mặc dưới áo vest. Oxford thường có sợi dày và vân rõ hơn, dễ phối với jeans vào cuối tuần. Khi thử áo trắng, đứng gần cửa sổ để xem đường viền áo lót có lộ qua vải không.</p>",
+      "<p>Đọc nhãn để biết áo là cotton nguyên chất hay cotton pha polyester. Poplin và Oxford là tên kiểu dệt, nên cả hai đều có thể dùng sợi pha. Nếu đang phân vân giữa hai áo, hãy thử cả hai và chọn chiếc có độ rũ bạn thích.</p>",
+      "<h2>Phom, cổ và cổ tay</h2>",
+      "<p>Với phom vừa người, đường may vai nên nằm gần mép vai. Thử ngồi xuống rồi đưa hai tay về trước như lúc cầm lái. Nếu hàng nút trước ngực bị kéo hở, hãy thử phom rộng hơn ở thân để có thêm chỗ cử động.</p>",
+      "<p>Cổ xòe vừa dễ mặc khi mở nút và vẫn hợp với cà vạt. Cổ cài nút ở hai đầu lá cổ hợp với áo Oxford mặc thường ngày. Dù chọn kiểu nào, hãy cài nút trên cùng để kiểm tra xem cổ áo có siết khi quay đầu không.</p>",
+      "<p>Cổ tay cài một nút đủ gọn cho cả đi làm lẫn đi chơi. Khi cài, cổ tay áo nên ôm nhẹ để ống tay dừng ở cổ tay. Nếu hay đeo đồng hồ, hãy đeo khi thử áo để kiểm tra độ rộng bên đó.</p>",
+      "<h2>Phối áo theo dịp</h2>",
+      "<ul><li>Cuối tuần, mặc áo thả ngoài quần jeans nếu vạt áo chỉ tới khoảng giữa mông. Mở nút cổ và xắn tay nếu thích.</li><li>Đi làm, sơ vin áo với quần tây hoặc chinos. Thử bỏ cà vạt nếu nơi làm việc cho phép.</li><li>Dịp trang trọng, sơ vin áo poplin vào quần của bộ suit. Cài nút cổ nếu đeo cà vạt.</li></ul>",
+      "<h2>Giữ áo trắng khi giặt</h2>",
+      "<p>Tách áo trắng khỏi đồ màu để hạn chế lem màu. Xem nhãn áo trước khi chọn nhiệt độ nước và chế độ giặt. Khi thấy vệt bẩn ở cổ hoặc cổ tay, xử lý sớm bằng một ít nước giặt theo hướng dẫn trên nhãn sản phẩm.</p>",
+      "<p>Sau khi giặt, kiểm tra lại vết bẩn trước khi sấy. Nếu vết vẫn còn, xử lý rồi giặt lại vì nhiệt sấy có thể làm vết bám chặt hơn. Nếu cần chất tẩy gốc oxy, chỉ dùng khi nhãn áo cho phép và theo liều trên bao bì.</p>",
+      "<h2>Thử với đồ sẵn có</h2>",
+      "<p>Thử cùng một chiếc áo với quần jeans và quần tây bạn đang có. Nếu muốn phối giày cho bộ đi làm, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=chon-giay-luoi-di-lam\">cách chọn giày lười đi làm</a>.</p>"
+    ]
+  },
+  {
     "id": "pha-ca-phe-phin-buoi-sang",
     "title": "Pha cà phê phin buổi sáng: đậm mà không đắng",
     "date": "2026-12-02",
