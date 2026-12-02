@@ -1,0 +1,82 @@
+.noi-ba .hud {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.noi-ba .hud .stat-chip {
+  padding-inline: var(--space-1);
+}
+
+.noi-ba .game-hint {
+  display: block;
+}
+
+.noi-ba-board {
+  display: grid;
+  grid-template: repeat(8, minmax(0, 1fr)) / repeat(8, minmax(0, 1fr));
+  gap: clamp(.1875rem, 1vw, .375rem);
+  padding: clamp(.375rem, 2vw, .75rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid var(--arcade-grid);
+  background: var(--arcade);
+  touch-action: none;
+  user-select: none;
+}
+
+.noi-ba-tile,
+.noi-ba-cover i {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: clamp(.25rem, 1.3vw, .625rem);
+  background: var(--tile-color, transparent);
+  color: #fff;
+  font-style: normal;
+  line-height: 1;
+}
+
+.noi-ba-tile {
+  position: relative;
+  font-size: clamp(.875rem, 4vw, 1.625rem);
+}
+
+.noi-ba-tile:is([aria-pressed="true"], :focus-visible) {
+  z-index: 1;
+  outline: 2px solid #fff;
+  outline-offset: -3px;
+}
+
+.noi-ba-tile:focus-visible {
+  box-shadow: 0 0 0 2px var(--arcade-head);
+}
+
+.noi-ba-cover {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .3125rem;
+  width: min(60%, 9rem);
+}
+
+.noi-ba-cover i {
+  aspect-ratio: 1;
+  font-size: .875rem;
+}
+
+:is(.noi-ba-tile, .noi-ba-cover i)[data-color="0"] { --tile-color: #a72a55; --tile-symbol: "●"; }
+:is(.noi-ba-tile, .noi-ba-cover i)[data-color="1"] { --tile-color: #a84c13; --tile-symbol: "▲"; }
+:is(.noi-ba-tile, .noi-ba-cover i)[data-color="2"] { --tile-color: #137660; --tile-symbol: "◆"; }
+:is(.noi-ba-tile, .noi-ba-cover i)[data-color="3"] { --tile-color: #245da5; --tile-symbol: "■"; }
+:is(.noi-ba-tile, .noi-ba-cover i)[data-color="4"] { --tile-color: #713ca0; --tile-symbol: "✦"; }
+:is(.noi-ba-tile, .noi-ba-cover i)[data-color="5"] { --tile-color: #875b08; --tile-symbol: "✚"; }
+
+.noi-ba-tile::before,
+.noi-ba-cover i::before {
+  content: var(--tile-symbol, "");
+}
+
+.noi-ba #game-status {
+  min-block-size: 1.6em;
+}
