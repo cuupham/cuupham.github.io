@@ -1723,11 +1723,11 @@ export const ARTICLES = [
       "<h2>Tìm nhãn thể loại</h2>",
       "<p>Để xem đủ các thẻ, hãy xóa từ khóa trong ô tìm và chọn “Tất cả trạng thái”. Khi lướt danh sách, nhìn ngay dưới tên trên mỗi thẻ để tìm nhãn bạn muốn. Nếu đang tìm truyện tiên hiệp, hãy dò nhãn “Tiên hiệp” ở vị trí đó.</p>",
       "<h2>Đọc dòng thông tin trên thẻ</h2>",
-      "<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi 1 tập với 30 chương có nội dung. Sau cụm “Cập nhật khung” là ngày 02/12/2026 trên thẻ này.</p>",
-      "<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có 30 và 370 chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>",
+      "<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi 1 tập với 1315 chương có nội dung. Sau cụm “Cập nhật khung” là ngày 02/12/2026 trên thẻ này.</p>",
+      "<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có 30 và 1315 chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>",
       "<h2>Tra truyện theo thể loại</h2>",
-      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1310 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
-      "<ul><li>Đời thường — <a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> · 1 tập, 30 chương</li><li>Chuyển sinh — <a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> · 1 tập, 30 chương</li><li>Chuyển sinh — <a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> · 13 tập, 370 chương</li><li>Manga học đường — <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> · 1 tập, 30 chương</li><li>Tiên hiệp — <a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> · 1 tập, 30 chương</li><li>Đô thị — <a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> · 1 tập, 30 chương</li><li>Trinh thám — <a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> · 1 tập, 30 chương</li><li>Phép thuật — <a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> · 13 tập, 380 chương</li><li>Hành động — <a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> · 13 tập, 380 chương</li></ul>",
+      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1315 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
+      "<ul><li>Đời thường — <a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> · 1 tập, 1315 chương</li><li>Chuyển sinh — <a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> · 1 tập, 1315 chương</li><li>Chuyển sinh — <a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> · 13 tập, 1315 chương</li><li>Manga học đường — <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> · 1 tập, 1315 chương</li><li>Tiên hiệp — <a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> · 1 tập, 1315 chương</li><li>Đô thị — <a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> · 1 tập, 1315 chương</li><li>Trinh thám — <a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> · 1 tập, 1315 chương</li><li>Phép thuật — <a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> · 13 tập, 1315 chương</li><li>Hành động — <a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> · 13 tập, 1315 chương</li></ul>",
       "<h2>Mở kho truyện</h2>",
       "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">9 truyện trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
     ]
@@ -2244,9 +2244,9 @@ export const ARTICLES = [
       "<p>Học Viện Muối Đen có đợt cập nhật mới nhất trên Tobirift vào ngày 02/12/2026, với chương 361–370 trong tập 13. Để theo dõi truyện mình đọc, hãy mở kho truyện và xem dòng “Cập nhật khung” trên thẻ truyện.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa trang Kho truyện Tobirift với bộ lọc Đang ra và thẻ Học Viện Muối Đen có dòng Cập nhật khung ngày 02/12/2026\"><figcaption>Ngày cập nhật nằm ngay trên thẻ truyện trong Kho truyện.</figcaption></figure>",
       "<h2>Cập nhật mới nhất trên Tobirift</h2>",
-      "<p>Kho truyện hiện có 9 truyện với tổng cộng 1310 chương. Hiện có 3 truyện đang ra và 6 truyện hoàn thành. Các ngày dưới đây là ngày hiển thị trên thẻ của ba truyện được cập nhật gần nhất.</p>",
-      "<ul><li><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> (Phép thuật), 02/12/2026. Truyện có 13 tập, 380 chương. Chương 371–380 nằm trong tập 13.</li><li><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> (Hành động), 02/12/2026. Truyện có 13 tập, 380 chương. Chương 371–380 nằm trong tập 13.</li><li><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> (Chuyển sinh), 02/12/2026. Truyện có 13 tập, 370 chương. Chương 361–370 nằm trong tập 13.</li></ul>",
-      "<p>Đổi chồng đã hoàn thành với 30 chương, Kiếp Này Ta Dựng Lại Bình Minh đã hoàn thành với 30 chương; cả hai cập nhật ngày 02/12/2026. Sân Trường Thiếu Một Nhịp Tim đã hoàn thành với 30 chương và Tàn Chung Vấn Đạo có 30 chương trong tập 1, cập nhật ngày 02/12/2026. Thành Phố Còn Một Người Đợi đã hoàn thành với 30 chương trong tập 1, cập nhật ngày 02/12/2026. Khoản Chi Cho Người Chết đã hoàn thành với 30 chương trong tập 1, cập nhật ngày 02/12/2026. Nếu muốn thử một truyện có ít chương hơn, bạn có thể dựa vào số chương trên thẻ để chọn.</p>",
+      "<p>Kho truyện hiện có 9 truyện với tổng cộng 1315 chương. Hiện có 3 truyện đang ra và 6 truyện hoàn thành. Các ngày dưới đây là ngày hiển thị trên thẻ của ba truyện được cập nhật gần nhất.</p>",
+      "<ul><li><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> (Phép thuật), 02/12/2026. Truyện có 13 tập, 1315 chương. Chương 371–380 nằm trong tập 13.</li><li><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> (Hành động), 02/12/2026. Truyện có 13 tập, 1315 chương. Chương 371–380 nằm trong tập 13.</li><li><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> (Chuyển sinh), 02/12/2026. Truyện có 13 tập, 1315 chương. Chương 361–370 nằm trong tập 13.</li></ul>",
+      "<p>Đổi chồng đã hoàn thành với 1315 chương, Kiếp Này Ta Dựng Lại Bình Minh đã hoàn thành với 1315 chương; cả hai cập nhật ngày 02/12/2026. Sân Trường Thiếu Một Nhịp Tim đã hoàn thành với 1315 chương và Tàn Chung Vấn Đạo có 1315 chương trong tập 1, cập nhật ngày 02/12/2026. Thành Phố Còn Một Người Đợi đã hoàn thành với 1315 chương trong tập 1, cập nhật ngày 02/12/2026. Khoản Chi Cho Người Chết đã hoàn thành với 1315 chương trong tập 1, cập nhật ngày 02/12/2026. Nếu muốn thử một truyện có ít chương hơn, bạn có thể dựa vào số chương trên thẻ để chọn.</p>",
       "<h2>Ngày cập nhật nằm ở đâu?</h2>",
       "<p>Trong Kho truyện, chọn bộ lọc trạng thái “Đang ra” rồi tìm thẻ của truyện bạn muốn theo dõi. Dòng “Cập nhật khung” nằm cạnh số tập và số chương, nên bạn có thể xem ngày ngay trong danh sách.</p>",
       "<p>Khi ghé lại, hãy so ngày cập nhật và số chương trên thẻ với lần trước. Nếu đã đọc hết chương 210 của Học Viện Muối Đen, bạn có thể mở tập 8 và bắt đầu từ chương 211.</p>",
@@ -2545,7 +2545,7 @@ export const ARTICLES = [
       "<h2>Tập 1 có gì</h2>",
       "<ul><li>“Chiếc bàn mà cả lớp không nhìn thấy”</li><li>“Đừng thử thêm lần nữa”</li><li>“Người canh cửa từng mở cửa”</li><li>“Mười hai tiếng trống”</li><li>“Người trở về không có nhịp tim”</li></ul>",
       "<h2>Tiến độ</h2>",
-      "<p>Truyện đã hoàn thành và có 1 tập. Tập 1 có 30 chương, cập nhật ngày 02/12/2026.</p>",
+      "<p>Truyện đã hoàn thành và có 1 tập. Tập 1 có 1315 chương, cập nhật ngày 02/12/2026.</p>",
       "<h2>Đọc thêm</h2>",
       "<p>Bạn có thể ghé <a href=\"/truyen/\">kho truyện Tobirift</a>, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">giới thiệu các truyện trên Tobirift</a> hoặc quay lại <a href=\"/bai-viet/\">danh sách bài viết</a>.</p>"
     ]
@@ -2572,7 +2572,7 @@ export const ARTICLES = [
       "<h2>Năm chương mở đầu</h2>",
       "<ul><li>“Tiếng Khóc Bên Lò Gốm”</li><li>“Chiếc Bình Không Giữ Nước”</li><li>“Người Giữ Giếng Nói Dối”</li><li>“Cái Giá Của Một Lần Thử”</li><li>“Dòng Nước Đầu Tiên”</li></ul>",
       "<h2>Tiến độ</h2>",
-      "<p><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> thuộc thể loại Chuyển sinh và đã hoàn thành. Truyện có 1 tập, Tập 1 gồm 30 chương, cập nhật ngày 02/12/2026.</p>",
+      "<p><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> thuộc thể loại Chuyển sinh và đã hoàn thành. Truyện có 1 tập, Tập 1 gồm 1315 chương, cập nhật ngày 02/12/2026.</p>",
       "<h2>Đọc thêm</h2>",
       "<p>Ghé <a href=\"/truyen/\">kho truyện</a> để xem các truyện trên Tobirift hoặc mở <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">bài giới thiệu các truyện trên Tobirift</a> để tìm hiểu thêm. Các bài khác có trong <a href=\"/bai-viet/\">mục Bài viết</a>.</p>"
     ]
@@ -2599,7 +2599,7 @@ export const ARTICLES = [
       "<h2>Tập 1 có gì</h2>",
       "<ul><li>“Kẻ Gánh Nước Không Có Linh Mạch”</li><li>“Giá Của Một Tiếng Chuông”</li><li>“Người Bảo Chứng”</li><li>“Oán Khí Trên Đài Khảo Hạch”</li><li>“Dưới Giếng Là Quê Nhà”</li></ul>",
       "<h2>Tiến độ</h2>",
-      "<p><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> thuộc thể loại Tiên hiệp và đã hoàn thành. Truyện có một tập, Tập 1 có 30 chương, cập nhật ngày 02/12/2026.</p>",
+      "<p><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> thuộc thể loại Tiên hiệp và đã hoàn thành. Truyện có một tập, Tập 1 có 1315 chương, cập nhật ngày 02/12/2026.</p>",
       "<h2>Đọc thêm</h2>",
       "<p>Bạn có thể ghé <a href=\"/truyen/\">kho truyện Tobirift</a>, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">giới thiệu các truyện trên Tobirift</a> hoặc quay lại <a href=\"/bai-viet/\">danh sách bài viết</a>.</p>"
     ]
@@ -2671,7 +2671,7 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 1310 chương. Có 3 truyện đang ra và 6 truyện hoàn thành: 6 truyện có 1 tập, 3 truyện có 13 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 1315 chương. Có 3 truyện đang ra và 6 truyện hoàn thành: 6 truyện có 1 tập, 3 truyện có 13 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<aside class=\"callout\">3 truyện đang ra, 6 truyện hoàn thành — 6 truyện 1 tập, 3 truyện 13 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
@@ -2724,7 +2724,7 @@ export const ARTICLES = [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Truyện</h2>",
-      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 1310 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
+      "<p><a href=\"/truyen/\">Kho truyện</a> hiện có 9 truyện với 1315 chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>",
       "<p>Bạn đọc ngay trong trang truyện; trang đọc cho chỉnh cỡ chữ, giãn dòng và nền đọc, đồng thời tự lưu tiến độ để lần sau đọc tiếp.</p>",
       "<h2>Game</h2>",
       "<p>Cả bốn game đều chơi trực tiếp trên trình duyệt, không cần cài đặt:</p>",
