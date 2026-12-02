@@ -1552,6 +1552,66 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Bậc thấp hơn một cửa sổ",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Nước qua chân đỡ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Tiếng chạm không vang xa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Tên người giữ biểu thu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Chiếc cúc cài bằng tay phải",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Người về bằng chiếc cầu thấp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Mùa mưa đầu trên nền đá",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Người đứng lớp bên chiếc chuông",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Những mái nhà đã đổi màu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Cửa sổ mở một gang",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Bữa sáng người khác nấu",
+        "arc": "arc-08"
       }
     ]
   }
