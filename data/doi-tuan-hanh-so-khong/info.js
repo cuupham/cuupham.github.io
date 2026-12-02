@@ -2489,6 +2489,36 @@ export const STORY_INFO = {
         "soChuong": 375,
         "tieuDe": "Tiền công tới trước lần mở cổng",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Thùng dây tới chỗ nghỉ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Đầu bên kia chưa nhận buổi chiều",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Người nhận đêm có giờ bàn giao",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Khoảng nhận mới không dùng lời cũ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Ngày công có cả một đêm đứng yên",
+        "arc": "arc-13"
       }
     ]
   }
