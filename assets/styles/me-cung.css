@@ -1,0 +1,112 @@
+.me-cung-game #board {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  background: var(--arcade);
+  touch-action: none;
+}
+
+.me-cung-game .game-hint { display: block; }
+
+.me-cung-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.me-cung-hud .stat-chip { padding-inline: clamp(.35rem, 2vw, .75rem); }
+.me-cung-hud .stat-chip output { font-size: clamp(1rem, 4.6vw, 1.5rem); }
+
+.me-cung-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.me-cung-difficulty {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.me-cung-difficulty legend {
+  margin-bottom: var(--space-xs);
+  padding: 0;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.me-cung-difficulty button {
+  min-height: var(--touch);
+  padding-inline: var(--space-1);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.me-cung-difficulty button:hover,
+.me-cung-difficulty button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.me-cung-difficulty button[aria-pressed="true"] { background: var(--accent-soft); }
+
+.me-cung-cover {
+  --maze-wall: clamp(2px, .4vw, 4px) solid #9cb9d7;
+  position: relative;
+  display: grid;
+  grid-template: repeat(5, 1fr) / repeat(8, 1fr);
+  width: 68%;
+  aspect-ratio: 8 / 5;
+  border: var(--maze-wall);
+  border-radius: .35rem;
+  background: #162e50;
+}
+
+.me-cung-cover i:nth-child(1) {
+  grid-area: 1 / 2 / 4 / 6;
+  border-bottom: var(--maze-wall);
+  border-left: var(--maze-wall);
+}
+.me-cung-cover i:nth-child(2) {
+  grid-area: 2 / 4 / 3 / 7;
+  border-top: var(--maze-wall);
+  border-right: var(--maze-wall);
+}
+.me-cung-cover i:nth-child(3) {
+  grid-area: 1 / 7 / 4 / 8;
+  border-right: var(--maze-wall);
+}
+.me-cung-cover i:nth-child(4) {
+  grid-area: 5 / 3 / 6 / 6;
+  border-top: var(--maze-wall);
+}
+.me-cung-cover i:nth-child(5) {
+  grid-area: 4 / 6 / 6 / 8;
+  border-top: var(--maze-wall);
+  border-left: var(--maze-wall);
+}
+
+.me-cung-cover::before,
+.me-cung-cover::after {
+  content: "";
+  place-self: center;
+  width: 50%;
+  aspect-ratio: 1;
+}
+.me-cung-cover::before {
+  grid-area: 1 / 1;
+  border-radius: 50%;
+  background: #ff82b2;
+}
+.me-cung-cover::after {
+  grid-area: 5 / 8;
+  background: #72e3bb;
+  transform: rotate(45deg);
+}
