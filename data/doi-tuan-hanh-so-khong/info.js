@@ -1497,6 +1497,36 @@ export const STORY_INFO = {
         "soChuong": 220,
         "tieuDe": "Tám người qua cửa trong",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Phần giường chưa được gấp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Bảy người giữa hai vệt bụi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Người xin ở thêm một đêm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Hai mươi hai chiếc bát qua đêm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Cột điểm bên cạnh chỗ nghỉ",
+        "arc": "arc-08"
       }
     ]
   }
