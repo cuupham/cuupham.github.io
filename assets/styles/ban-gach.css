@@ -1,0 +1,78 @@
+.ban-gach .play-area {
+  background: var(--arcade);
+  box-shadow: var(--shadow-game);
+}
+
+.ban-gach #board {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+.ban-gach .game-hint { display: block; }
+
+.ban-gach #pause:disabled {
+  cursor: default;
+  opacity: .55;
+}
+
+.ban-gach .sound-toggle {
+  min-height: var(--touch);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--font-sm);
+  font-weight: 700;
+}
+
+.ban-gach .sound-toggle[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.ban-gach-cover {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 12%);
+  gap: 5%;
+  padding: 10% 12% 0;
+  background: linear-gradient(160deg, #223960, #102340 75%);
+}
+
+.ban-gach-cover i {
+  border-radius: .2rem;
+  background: #ffc17b;
+  box-shadow: inset 0 2px #fff4;
+}
+
+.ban-gach-cover i:nth-child(n+6) { background: #f28bb3; }
+.ban-gach-cover i:nth-child(8) { visibility: hidden; }
+
+.ban-gach-cover::before,
+.ban-gach-cover::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+}
+
+.ban-gach-cover::before {
+  bottom: 17%;
+  left: 34%;
+  width: 29%;
+  height: 6%;
+  background: #9be3ce;
+}
+
+.ban-gach-cover::after {
+  bottom: 35%;
+  left: 59%;
+  width: 5%;
+  aspect-ratio: 1;
+  background: #fff5dd;
+  box-shadow: 0 0 .75rem #fff7;
+}
