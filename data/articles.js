@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "giac-ngu-trua-ngan",
+    "title": "Giấc ngủ trưa ngắn: ngủ sao cho tỉnh táo?",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Thử chợp mắt 10–20 phút vào đầu giờ chiều. Chọn chỗ tối, yên tĩnh, đặt báo thức và chừa thời gian để tỉnh hẳn sau khi dậy.",
+    "slug": "bai-viet-giac-ngu-trua-ngan",
+    "href": "/bai-viet/bai-viet.html?bai=giac-ngu-trua-ngan",
+    "body": [
+      "<p>Muốn tỉnh táo hơn vào buổi chiều, hãy thử chợp mắt 10–20 phút vào đầu giờ chiều. Tìm chỗ tối, yên tĩnh và đặt báo thức trước khi nhắm mắt. Chừa một khoảng đệm sau khi dậy để đầu óc kịp tỉnh hẳn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, góc phòng nghỉ trưa với rèm kéo kín, bịt mắt ngủ trên gối và đồng hồ báo thức cạnh chỗ nằm, không chữ và không logo\"><figcaption>Rèm kéo kín và báo thức cho giấc ngủ trưa.</figcaption></figure>",
+      "<h2>Chợp mắt 10–20 phút</h2>",
+      "<p>Brooks và Lack thử các giấc ngủ trưa ở 24 người trẻ khỏe mạnh sau một đêm ngủ khoảng 5 giờ. Giấc 10 phút giúp họ tỉnh táo hơn ngay khi dậy. Với giấc 20 phút, lợi ích đến muộn hơn, còn sau giấc 30 phút họ kém tỉnh táo ngay khi dậy.</p>",
+      "<p>NIOSH gợi ý ngủ dưới 20 phút cho người làm việc ban ngày. Mayo Clinic khuyên người trưởng thành khỏe mạnh ngủ trưa 20–30 phút. Nếu cần tỉnh sớm sau khi dậy, hãy bắt đầu với 10 phút rồi điều chỉnh theo cảm giác khi thức dậy.</p>",
+      "<h2>Ngủ vào đầu giờ chiều</h2>",
+      "<p>Chọn đầu giờ chiều, chẳng hạn khoảng 13 giờ nếu lịch của bạn cho phép. Mayo Clinic lưu ý ngủ sau 15 giờ có thể khiến bạn khó ngủ ngon vào ban đêm. Nếu bạn thường khó vào giấc hoặc hay thức giữa đêm, hãy thử bỏ giấc trưa và theo dõi xem đêm đó có dễ ngủ hơn không.</p>",
+      "<h2>Chuẩn bị chỗ ngủ trưa</h2>",
+      "<p>Chọn một chỗ yên tĩnh, đủ mát để thấy dễ chịu. Nếu chỗ nghỉ vẫn sáng hoặc điện thoại hay rung, hãy chỉnh lại trước khi nằm. Đặt báo thức ngay lúc bắt đầu nghỉ để có cả thời gian thả lỏng trước khi thiếp đi.</p>",
+      "<ul><li>Kéo rèm hoặc dùng bịt mắt nếu phòng còn sáng.</li><li>Tắt thông báo và giữ âm báo thức đủ nghe.</li><li>Thử đặt báo thức sau 20 phút và dậy khi chuông reo.</li></ul>",
+      "<h2>Khi thức dậy còn ngái ngủ</h2>",
+      "<p>Nếu đầu óc còn chậm khi chuông reo, hãy cho mình thời gian tỉnh hẳn. Bạn có thể đứng dậy và đi lại vài bước trước khi trở về bàn làm việc. Chờ đến khi tỉnh táo hoàn toàn rồi mới lái xe hoặc làm việc cần phản ứng nhanh.</p>",
+      "<p>Nếu lần nào dậy bạn cũng thấy uể oải, hãy thử hẹn chuông sớm hơn ở lần sau. Dành sẵn vài phút sau giờ nghỉ, nhất là hôm có việc cần tập trung ngay đầu buổi chiều.</p>",
+      "<h2>Giữ nhịp ngủ ban đêm</h2>",
+      "<p>Giấc trưa ngắn có thể giúp bạn tỉnh hơn trong buổi chiều. Nếu thường xuyên thiếu ngủ, hãy ưu tiên <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">thói quen ngủ đủ giấc vào ban đêm</a>.</p>"
+    ]
+  },
+  {
     "id": "don-bo-nho-dien-thoai",
     "title": "Dọn bộ nhớ điện thoại: xóa gì cho nhẹ máy?",
     "date": "2026-12-02",
@@ -257,7 +283,7 @@ export const ARTICLES = [
       "<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi 1 tập với 5 chương có nội dung. Sau cụm “Cập nhật khung” là ngày 30/11/2026 trên thẻ này.</p>",
       "<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có 5 và 330 chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>",
       "<h2>Tra truyện theo thể loại</h2>",
-      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1040 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
+      "<p>Kho có 9 truyện thuộc 8 thể loại, với tổng cộng 1050 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
       "<ul><li>Đời thường — <a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> · 1 tập, 5 chương</li><li>Chuyển sinh — <a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> · 11 tập, 330 chương</li><li>Manga học đường — <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> · 1 tập, 5 chương</li><li>Tiên hiệp — <a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> · 1 tập, 5 chương</li><li>Đô thị — <a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> · 1 tập, 5 chương</li><li>Trinh thám — <a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> · 1 tập, 5 chương</li><li>Phép thuật — <a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> · 12 tập, 340 chương</li><li>Hành động — <a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> · 12 tập, 350 chương</li></ul>",
       "<h2>Mở kho truyện</h2>",
       "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">9 truyện đang ra trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
