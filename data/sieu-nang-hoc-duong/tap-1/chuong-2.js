@@ -129,3 +129,18 @@ export const CHUONG = {
     "“Tôi đã hứa với cô ấy sẽ không để cậu đến đây.”",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hoài An và Khánh Linh chuẩn bị thử nghiệm sau nhà thể chất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 35
+};

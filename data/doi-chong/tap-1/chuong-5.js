@@ -66,3 +66,18 @@ export const CHUONG = {
     "Chiếc bút hết mực ở nét cuối. Hân lắc nhẹ, tô lại chữ còn nhạt. Khi cô vừa ghi xong các khoản cần chi, điện thoại rung trên mép bàn. Mi nhắn: “Cậu từng bảo sống với Tuấn rất cô đơn. Lúc ấy tớ đã nghĩ cậu nói quá.”"
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân chuẩn bị sửa bản thảo trong phòng trọ lúc đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

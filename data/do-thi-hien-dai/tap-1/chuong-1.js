@@ -102,3 +102,18 @@ export const CHUONG = {
     "Trong cuộc họp mở đầu, Minh Khang chỉ vào lịch triển khai cô vừa nhận và nói cửa hàng không thể phục vụ lượng khách được hứa hẹn với số nhân viên hiện có.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai Anh và Minh Khang chuyển bàn khi mưa tạt vào quán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

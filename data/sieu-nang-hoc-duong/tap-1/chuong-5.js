@@ -163,3 +163,18 @@ export const CHUONG = {
     "“Mẹ đã dặn chúng ta, nếu gặp lại nhau thì chỉ một đứa được về nhà.”",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Gia Bách giữ chặt dùi trống bên sân khấu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

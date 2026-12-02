@@ -111,3 +111,18 @@ export const CHUONG = {
     "“Anh xem giúp em phần khảo sát. Em đề nghị sửa kế hoạch. Nếu giữ chỉ tiêu hiện tại, mình cần bổ sung ngân sách nhân sự; còn giữ ngân sách thì phải giảm lượng khách ưu đãi theo giờ.” Huy nhìn bảng tính, không mở ngay. Anh kéo ghế ngồi xuống, đưa tay day nhẹ giữa hai đầu mày rồi cho biết mức ngân sách ấy đã được anh xác nhận với khách hàng qua email.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Minh Khang mở cửa quán cho Mai Anh trong cơn mưa chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -146,3 +146,18 @@ export const CHUONG = {
     "“Đừng tin người bước ra đầu tiên, dù họ mang khuôn mặt của anh.”",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hoài An và Khánh Linh trước cửa dãy C.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
