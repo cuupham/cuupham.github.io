@@ -6,7 +6,7 @@ import { TRANG_THAI } from '../stories.js';
 export const STORY_INFO = {
   id: 'sieu-nang-hoc-duong',
   tieuDe: "Sân Trường Thiếu Một Nhịp Tim",
-  trangThai: TRANG_THAI.DANG_RA,
+  trangThai: TRANG_THAI.HOAN_THANH,
   nhanVat: [
     { id: 'vu-hoai-an', ten: 'Vũ Hoài An', vaiTro: 'Nhân vật chính — học sinh lớp 10A3, năng lực Lùi Nhịp' },
     { id: 'tran-khanh-linh', ten: 'Trần Khánh Linh', vaiTro: 'Lớp phó 10A3, năng lực Lưu Âm' },
@@ -32,7 +32,7 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: "Chiếc bàn mà cả lớp không nhìn thấy" },
       { id: 'chuong-2', soChuong: 2, tieuDe: "Đừng thử thêm lần nữa" },
@@ -59,6 +59,11 @@ export const STORY_INFO = {
       { id: 'chuong-23', soChuong: 23, tieuDe: "Ba tiếng gõ rồi hai tiếng" },
       { id: 'chuong-24', soChuong: 24, tieuDe: "Chị không được chọn thay em" },
       { id: 'chuong-25', soChuong: 25, tieuDe: "Chiếc bàn trở về lớp cũ" },
+      { id: 'chuong-26', soChuong: 26, tieuDe: "Người mẹ đứng ngoài vòng sáng" },
+      { id: 'chuong-27', soChuong: 27, tieuDe: "Ba giây cuối cùng" },
+      { id: 'chuong-28', soChuong: 28, tieuDe: "Cánh cửa không cần người giữ" },
+      { id: 'chuong-29', soChuong: 29, tieuDe: "Buổi điểm danh đủ tên" },
+      { id: 'chuong-30', soChuong: 30, tieuDe: "Tiếng trống của ngày mai" },
     ],
   },
 };
