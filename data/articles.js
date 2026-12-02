@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tiet-kiem-khoan-nho-moi-ngay",
+    "title": "Tiết kiệm từ những khoản nhỏ mỗi ngày",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Bắt đầu tiết kiệm với một khoản nhỏ, chuyển tự động vào ngày nhận lương và theo dõi số tiền đã để dành. Chọn một khoản chi lặp lại để giảm ngay hôm nay.",
+    "slug": "bai-viet-tiet-kiem-khoan-nho-moi-ngay",
+    "href": "/bai-viet/bai-viet.html?bai=tiet-kiem-khoan-nho-moi-ngay",
+    "body": [
+      "<p>Hãy bắt đầu tiết kiệm bằng một khoản nhỏ vừa túi tiền và đặt lịch chuyển tự động ngay ngày nhận lương. Để tiền ở một chỗ riêng giúp bạn dễ nhìn thấy số tiền đã dành được và bớt phải tự nhắc mình mỗi ngày.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn gỗ dưới đèn buổi tối, một bàn tay bỏ tờ tiền lẻ vào lọ thủy tinh trong suốt, cạnh lọ là cuốn sổ mở và cây bút\"><figcaption>Tiền lẻ được bỏ vào lọ mỗi tối.</figcaption></figure>",
+      "<h2>Chuyển tiền ngay ngày nhận lương</h2>",
+      "<p>Đặt lệnh chuyển một khoản nhỏ sang tài khoản tiết kiệm riêng ngay ngày nhận lương, trước khi chi tiêu. Hãy chọn số tiền bạn có thể để riêng mà vẫn đủ trả các khoản thiết yếu đến kỳ lương sau.</p>",
+      "<p>Nếu muốn chia thu nhập theo nhóm, bạn có thể tham khảo quy tắc 50:30:20 dưới đây. Hãy điều chỉnh phần để dành theo số tiền thực tế còn lại sau khi trang trải các khoản thiết yếu của bạn.</p>",
+      "<ul><li>50% cho nhu cầu thiết yếu như tiền nhà và thực phẩm.</li><li>30% cho những khoản chi theo sở thích.</li><li>20% để tiết kiệm.</li></ul>",
+      "<h2>Khoản nhỏ cộng dồn ra sao?</h2>",
+      "<p>Để dành 10.000 đồng mỗi ngày trong 365 ngày sẽ được 3.650.000 đồng. Với 20.000 đồng mỗi ngày, tổng tiền để dành trong cùng khoảng thời gian là 7.300.000 đồng. Cả hai ví dụ chỉ tính số tiền bạn góp vào.</p>",
+      "<p>Chọn mức thấp hơn nếu 10.000 đồng mỗi ngày khó giữ đều. Sau vài kỳ lương, xem số dư và đối chiếu với các khoản phải trả. Nếu mức hiện tại vẫn vừa túi tiền, bạn có thể tăng dần khoản chuyển.</p>",
+      "<h2>Tiền lẻ để riêng mỗi tối</h2>",
+      "<p>Mỗi tối, bỏ tiền xu hoặc tờ tiền mệnh giá nhỏ còn trong ví vào lọ hoặc ống heo. Đặt lọ ở chỗ bạn thường để ví khi về nhà. Cuối tuần, đếm tiền và ghi lại tổng số để thấy khoản này tăng dần.</p>",
+      "<h2>Giảm khoản chi hay lặp lại</h2>",
+      "<p>Nhìn lại những khoản nhỏ bạn thường trả trong tuần và chọn một khoản dễ giảm. Khi bớt được một khoản chi, hãy để riêng phần tiền đó nếu bạn vẫn còn đủ cho các chi phí thiết yếu.</p>",
+      "<ul><li>Nấu ăn ở nhà và chuẩn bị phần cơm mang theo đi làm hoặc đi học.</li><li>Mang theo bình nước khi ra ngoài.</li><li>Chờ 24 giờ trước khi quyết định mua món đồ chưa cần ngay.</li><li>Thử sửa món đồ đang dùng trước khi mua cái mới.</li><li>Bán những món còn dùng được mà bạn đã lâu không đụng tới.</li></ul>",
+      "<h2>Bắt đầu từ kỳ lương tới</h2>",
+      "<p>Hôm nay, hãy chọn một khoản vừa sức và đặt lịch chuyển cho kỳ lương tới. Nếu muốn áp dụng cách bắt đầu nhỏ vào một thói quen khác, hãy xem hướng dẫn <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">đọc mỗi ngày 20 phút</a> trên Tobirift.</p>"
+    ]
+  },
+  {
     "id": "doc-manga-do-moi-mat",
     "title": "Đọc manga trên điện thoại sao cho đỡ mỏi mắt",
     "date": "2026-12-02",
@@ -711,9 +738,9 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 770 chương. Cả 9 truyện đều đang ra: 6 truyện có 1 tập, 1 truyện có 8 tập, 2 truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 770 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, một truyện có 8 tập, hai truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">Cả 9 truyện đều đang ra — 6 truyện 1 tập, 1 truyện 8 tập, 2 truyện 9 tập.</aside>",
+      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, một truyện 8 tập, hai truyện 9 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
       "<p>Chín truyện, tám thể loại — mỗi truyện một câu chuyện riêng.</p>",
       "<ul><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
