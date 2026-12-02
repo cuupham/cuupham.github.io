@@ -1,10 +1,12 @@
+import { TRANG_THAI } from '../stories.js';
 // Provenance/policy: data/README.md.
 // Owner opening/cast + authorized Tap 1 continuation; Hung = Han former colleague.
 
 export const STORY_INFO = {
   id: 'doi-chong',
+  mucTieuChuong: 30,
   tieuDe: 'Tại sao thật tệ khi đổi chồng',
-  trangThai: 'dang-ra',
+  trangThai: TRANG_THAI.DANG_RA,
   nhanVat: [
     {
       id: 'han',
@@ -36,13 +38,23 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     cacChuong: [
       { id: 'chuong-1', soChuong: 1, tieuDe: 'Người đứng cạnh anh' },
       { id: 'chuong-2', soChuong: 2, tieuDe: 'Những điều không được kể' },
       { id: 'chuong-3', soChuong: 3, tieuDe: 'Một việc có thể làm' },
       { id: 'chuong-4', soChuong: 4, tieuDe: 'Anh không thể nói thay em' },
       { id: 'chuong-5', soChuong: 5, tieuDe: 'Khoản tiền đầu tiên' },
+      {"id":"chuong-6","soChuong":6,"tieuDe":"Tin nhắn không được mời"},
+      {"id":"chuong-7","soChuong":7,"tieuDe":"Phần tiền để riêng"},
+      {"id":"chuong-8","soChuong":8,"tieuDe":"Bản chào việc"},
+      {"id":"chuong-9","soChuong":9,"tieuDe":"Một câu hỏi ngoài công việc"},
+      {"id":"chuong-10","soChuong":10,"tieuDe":"Giới hạn của một lần giúp"},
+      {"id":"chuong-11","soChuong":11,"tieuDe":"Ngày nhận phản hồi"},
+      {"id":"chuong-12","soChuong":12,"tieuDe":"Những chiếc cốc khác nhau"},
+      {"id":"chuong-13","soChuong":13,"tieuDe":"Điều Hân thực sự đã nói"},
+      {"id":"chuong-14","soChuong":14,"tieuDe":"Buổi hẹn có giờ kết thúc"},
+      {"id":"chuong-15","soChuong":15,"tieuDe":"Tên mình ở cuối thư"},
     ],
   },
 };

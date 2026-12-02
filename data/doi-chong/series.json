@@ -1,0 +1,263 @@
+{
+  "id": "doi-chong",
+  "tieuDe": "Tại sao thật tệ khi đổi chồng",
+  "nhanVat": [
+    {
+      "id": "han",
+      "ten": "Hân",
+      "vaiTro": "Nhân vật chính — vợ cũ, người ở trong phòng trọ (theo cảnh mở đầu)"
+    },
+    {
+      "id": "tuan",
+      "ten": "Tuấn",
+      "vaiTro": "Chồng cũ của Hân"
+    },
+    {
+      "id": "mi",
+      "ten": "Mi",
+      "vaiTro": "Bạn thân của Hân"
+    },
+    {
+      "id": "hung",
+      "ten": "Hùng",
+      "vaiTro": "Đồng nghiệp cũ của Hân"
+    },
+    {
+      "id": "nguoi-ke",
+      "ten": "Người kể",
+      "vaiTro": "Giọng kể của truyện"
+    },
+    {
+      "id": "thao",
+      "ten": "Thảo",
+      "vaiTro": "Phụ trách nội dung, nghiệm thu và chuyển thanh toán đợt đầu"
+    },
+    {
+      "id": "van",
+      "ten": "Vân",
+      "vaiTro": "Khách hàng cửa hàng nhỏ; bài thử trả250k đã duyệt/chi thứ Sáu ch13; hai bài mới chưa chốt ch15"
+    },
+    {
+      "id": "lien",
+      "ten": "Liên",
+      "vaiTro": "Hàng xóm phòng cuối, có con; làm ca; uống nước ch12, ăn chung ch15"
+    },
+    {
+      "id": "phuong",
+      "ten": "Phương",
+      "vaiTro": "Người quen chung, tự suy đoán lý do Hân xa Mi; không do Mi nhờ ch13"
+    },
+    {
+      "id": "me-han",
+      "ten": "Mẹ Hân",
+      "vaiTro": "Nghe tin Tuấn/Mi ch9; tôn trọng yêu cầu không gọi ai; chưa biết mọi chi tiết"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Trước Tập 1",
+      "suKien": "Hân và Tuấn đã ly hôn (Tuấn là chồng cũ của Hân)"
+    },
+    {
+      "moc": "Tập 1 mở đầu",
+      "suKien": "Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của Tuấn với Mi (bạn thân của Hân)"
+    },
+    {
+      "moc": "Ch6–10 | Fri→Tue",
+      "suKien": "No-contact repeated; rent paid Sat; Sunday pitch; Monday paid-trial scope confirmed; Tue new comparison excluded"
+    },
+    {
+      "moc": "Ch11–15 | Wed→Sun",
+      "suKien": "Trial approved Wed; Thu Liên drinks; Fri250k paid+Phương correction; Sat Hân initiates45min Mi meeting; Sun landlord inspection/two-article quote pending/dinner Liên"
+    }
+  ],
+  "quanHe": [
+    "Hân — Tuấn: đã ly hôn",
+    "Hân — Mi: bạn thân",
+    "Tuấn — Mi: xuất hiện cùng trong ảnh cưới",
+    "Hân — Hùng: đồng nghiệp cũ",
+    "Hân — Vân: khách hàng tự tìm, bài thử đã trả, chưa có việc tháng",
+    "Hân — Liên: hàng xóm hỗ trợ thường ngày",
+    "Hân — Mi sau ch14: đã gặp theo chủ động Hân, chưa nối liên lạc"
+  ],
+  "target": 30,
+  "arcs": [
+    {
+      "id": "arc-01",
+      "ten": "Tự giữ phần đời mình",
+      "tuChuong": 1,
+      "denChuong": 10,
+      "suKien": "Ảnh cưới, ranh giới với Mi/Tuấn, tiền công đầu và tìm khách mới",
+      "tienTrien": "Từ bị động tới chủ động hỏi việc và đặt giới hạn"
+    },
+    {
+      "id": "arc-02",
+      "ten": "Những điều nói cho rõ",
+      "tuChuong": 11,
+      "denChuong": 20,
+      "suKien": "Sửa bài thử, gặp Mi, lời đồn, đối thoại mẹ, thu xếp đồ cũ",
+      "tienTrien": "Phân biệt trách nhiệm nghề nghiệp, nỗi đau riêng và trách nhiệm người khác"
+    },
+    {
+      "id": "arc-03",
+      "ten": "Một chỗ để sống tiếp",
+      "tuChuong": 21,
+      "denChuong": 30,
+      "suKien": "Lời xin lỗi, không nối lại tình bạn cũ, việc tháng, chuyển phòng, kết thúc",
+      "tienTrien": "Tự chủ vừa sức; không đổi chồng như phương án cứu đời; ch30 kết hoàn chỉnh"
+    }
+  ],
+  "outline": [
+    {
+      "soChuong": 1,
+      "tieuDe": "Người đứng cạnh anh",
+      "canon": true
+    },
+    {
+      "soChuong": 2,
+      "tieuDe": "Những điều không được kể",
+      "canon": true
+    },
+    {
+      "soChuong": 3,
+      "tieuDe": "Một việc có thể làm",
+      "canon": true
+    },
+    {
+      "soChuong": 4,
+      "tieuDe": "Anh không thể nói thay em",
+      "canon": true
+    },
+    {
+      "soChuong": 5,
+      "tieuDe": "Khoản tiền đầu tiên",
+      "canon": true
+    },
+    {
+      "soChuong": 6,
+      "tieuDe": "Tin nhắn không được mời",
+      "keHoach": "Hân đọc tin cuối ch5; nhắc Mi giữ khoảng cách; tắt thông báo, không tranh luận nỗi cô đơn."
+    },
+    {
+      "soChuong": 7,
+      "tieuDe": "Phần tiền để riêng",
+      "keHoach": "Tách tiền trọ từ 1,5 triệu đã nhận; trả đúng hạn; hỏi nguồn việc thứ hai."
+    },
+    {
+      "soChuong": 8,
+      "tieuDe": "Bản chào việc",
+      "keHoach": "Tự gửi hồ sơ tới cửa hàng nhỏ; yêu cầu trả công phần thử; chưa có cam kết."
+    },
+    {
+      "soChuong": 9,
+      "tieuDe": "Một câu hỏi ngoài công việc",
+      "keHoach": "Hùng hỏi thăm ngoài công việc; Hân giữ nhịp đồng nghiệp; tìm hỗ trợ từ mẹ."
+    },
+    {
+      "soChuong": 10,
+      "tieuDe": "Giới hạn của một lần giúp",
+      "keHoach": "Nhận biên tập thử trả công; đổi yêu cầu thì báo giá lại; Hùng không cứu hộ."
+    },
+    {
+      "soChuong": 11,
+      "tieuDe": "Ngày nhận phản hồi",
+      "keHoach": "Bị góp ý bài thử; sửa lỗi cụ thể, từ chối hứa thông tin chưa có nguồn."
+    },
+    {
+      "soChuong": 12,
+      "tieuDe": "Những chiếc cốc khác nhau",
+      "keHoach": "Dọn cốc dành cho Mi; chủ động ăn cùng người trọ; tình bạn mới bắt đầu nhỏ."
+    },
+    {
+      "soChuong": 13,
+      "tieuDe": "Điều Hân thực sự đã nói",
+      "keHoach": "Người quen chuyển lời sai; Hân đính chính riêng, không đăng phốt, không suy đoán ngoại tình."
+    },
+    {
+      "soChuong": 14,
+      "tieuDe": "Buổi hẹn có giờ kết thúc",
+      "keHoach": "Hân chủ động hẹn Mi có giới hạn; nghe thừa nhận từng coi nhẹ cô đơn; chưa tha thứ."
+    },
+    {
+      "soChuong": 15,
+      "tieuDe": "Tên mình ở cuối thư",
+      "keHoach": "Bài thử được trả; tự gửi đề nghị lịch tháng; chưa ổn định hoàn toàn."
+    },
+    {
+      "soChuong": 16,
+      "tieuDe": "Một tháng có lịch",
+      "keHoach": "Thống nhất việc tháng đầu có giới hạn sửa và lịch thu."
+    },
+    {
+      "soChuong": 17,
+      "tieuDe": "Chuyện kể qua người khác",
+      "keHoach": "Lời đồn ly hôn lan tới mẹ; Hân kể phần mình muốn kể."
+    },
+    {
+      "soChuong": 18,
+      "tieuDe": "Không cần người xác nhận",
+      "keHoach": "Mẹ lắng nghe; Hân ngừng tìm bằng chứng cho nỗi đau."
+    },
+    {
+      "soChuong": 19,
+      "tieuDe": "Phần việc của Tuấn",
+      "keHoach": "Tuấn tự chịu trách nhiệm chuyện cũ; không nhờ Hân xoa dịu Mi."
+    },
+    {
+      "soChuong": 20,
+      "tieuDe": "Chiếc chìa khóa còn lại",
+      "keHoach": "Dọn đồ hôn nhân còn lại theo hẹn, chìa khóa không thành cớ tái hợp."
+    },
+    {
+      "soChuong": 21,
+      "tieuDe": "Một lời xin lỗi đủ rõ",
+      "keHoach": "Mi xin lỗi cụ thể vì im lặng và phán xét, không xin Hân chứng thực hôn nhân mới."
+    },
+    {
+      "soChuong": 22,
+      "tieuDe": "Không quay về chỗ cũ",
+      "keHoach": "Hân quyết định không khôi phục tình bạn thân; giữ khả năng cư xử lịch sự."
+    },
+    {
+      "soChuong": 23,
+      "tieuDe": "Buổi duyệt cuối tháng",
+      "keHoach": "Đợt việc tháng đầu gặp lỗi; Hân sửa thuộc trách nhiệm, không tự hạ giá."
+    },
+    {
+      "soChuong": 24,
+      "tieuDe": "Khoản dự phòng đầu tiên",
+      "keHoach": "Dành khoản dự phòng nhỏ thực tế, chưa giàu lên bất ngờ."
+    },
+    {
+      "soChuong": 25,
+      "tieuDe": "Mi tự trả lời",
+      "keHoach": "Mi tự đối thoại với Tuấn về nhu cầu hiện tại; không trút sang Hân, không kết luận báo ứng."
+    },
+    {
+      "soChuong": 26,
+      "tieuDe": "Chuyến chuyển phòng",
+      "keHoach": "Hân chọn phòng bớt ẩm trong ngân sách sau nhiều tuần; không nhờ đàn ông trả tiền."
+    },
+    {
+      "soChuong": 27,
+      "tieuDe": "Bữa cơm không chờ",
+      "keHoach": "Bữa cơm cùng mẹ hoặc bạn trọ, buồn vẫn có nhưng không phải chờ Tuấn."
+    },
+    {
+      "soChuong": 28,
+      "tieuDe": "Một cuộc gặp tự nguyện",
+      "keHoach": "Hân gặp Hùng ngoài công việc do tự nguyện; không hứa hôn nhân mới để giải quyết đau."
+    },
+    {
+      "soChuong": 29,
+      "tieuDe": "Người được giữ lại",
+      "keHoach": "Chốt giới hạn lâu dài với Tuấn/Mi; giữ quan hệ hỗ trợ lành mạnh, công việc có bước kế tiếp."
+    },
+    {
+      "soChuong": 30,
+      "tieuDe": "Cửa sổ mở buổi sáng",
+      "keHoach": "Kết thực sự: Hân có nhịp sống, việc tháng tới và khoản đệm nhỏ; không tái hợp Tuấn; Mi chịu trách nhiệm riêng; Hùng có thể tìm hiểu chậm, không cưới; mở cửa sổ/cốc khách cho người cô tự chọn."
+    }
+  ],
+  "resolution": "Kết thực sự: Hân có nhịp sống, việc tháng tới và khoản đệm nhỏ; không tái hợp Tuấn; Mi chịu trách nhiệm riêng; Hùng có thể tìm hiểu chậm, không cưới; mở cửa sổ/cốc khách cho người cô tự chọn."
+}
