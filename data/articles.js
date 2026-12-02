@@ -5,6 +5,30 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "doi-mat-khau-dinh-ky",
+    "title": "Đổi mật khẩu định kỳ: đổi khi nào, nhớ thế nào?",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Đổi ngay mật khẩu bị lộ và thay những mật khẩu dùng trùng. Dùng trình quản lý, cụm từ dài và xác thực hai yếu tố để giảm việc phải nhớ.",
+    "slug": "bai-viet-doi-mat-khau-dinh-ky",
+    "href": "/bai-viet/bai-viet.html?bai=doi-mat-khau-dinh-ky",
+    "body": [
+      "<p>Đổi ngay khi mật khẩu có dấu hiệu bị lộ và thay mật khẩu đang dùng chung cho nhiều tài khoản. Với tài khoản cá nhân dùng mật khẩu dài, riêng, bạn không cần đổi chỉ vì đến ngày. Hãy để trình quản lý lưu từng mật khẩu và dùng một cụm từ dài để mở kho.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, laptop hiển thị kho mật khẩu với các dòng ký tự được che, điện thoại bên cạnh hiện biểu tượng xác thực, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Kho mật khẩu và điện thoại dùng để xác thực.</figcaption></figure>",
+      "<h2>Đổi mật khẩu khi có lý do</h2>",
+      "<p>NIST khuyến cáo dịch vụ không buộc người dùng đổi mật khẩu theo lịch. Khi có bằng chứng thông tin đăng nhập đã bị lộ, dịch vụ cần yêu cầu đổi. Nếu muốn đặt lời nhắc định kỳ, hãy dùng nó để rà các mật khẩu trùng và kiểm tra thông tin khôi phục.</p>",
+      "<ul><li>Nếu dịch vụ báo mật khẩu của bạn bị lộ, hãy mở ứng dụng hoặc trang chính thức để đổi ngay.</li><li>Đặt mật khẩu riêng cho từng tài khoản dùng trùng, kể cả tài khoản chưa có dấu hiệu bị truy cập.</li><li>Nếu từng chia sẻ mật khẩu, hãy đổi khi người nhận không còn cần truy cập. Cấp quyền riêng nếu dịch vụ hỗ trợ.</li></ul>",
+      "<p>Nếu tài khoản đã bị người khác truy cập, hãy đăng xuất khỏi mọi thiết bị sau khi đổi mật khẩu, nếu dịch vụ có tùy chọn này. Kiểm tra lại email và số điện thoại khôi phục để chắc rằng bạn vẫn kiểm soát chúng.</p>",
+      "<h2>Nhớ cụm từ mở kho</h2>",
+      "<p>Đặt mật khẩu chính của kho bằng một cụm dài gồm các từ chọn ngẫu nhiên. Khi tập nhớ, hãy hình dung các từ theo đúng thứ tự. Chỉ dùng cụm này để mở kho và giữ riêng cho mình, kể cả khi bạn thường chia sẻ tài khoản khác với người thân.</p>",
+      "<p>Khi đổi mật khẩu cho một tài khoản, hãy dùng trình quản lý để tạo chuỗi dài, ngẫu nhiên rồi lưu vào đúng mục. Sau khi trang xác nhận đã đổi, kiểm tra mục lưu có mật khẩu mới trước khi đóng phiên đang dùng.</p>",
+      "<h2>Bật xác thực hai yếu tố</h2>",
+      "<p>Bật xác thực hai yếu tố (2FA) cho kho mật khẩu và các tài khoản quan trọng nếu có hỗ trợ. Một ứng dụng xác thực có thể tạo mã dùng một lần để nhập cùng mật khẩu. Nếu dịch vụ cấp mã khôi phục, hãy cất bản in ở nơi an toàn để dùng khi mất điện thoại.</p>",
+      "<h2>Rà một tài khoản hôm nay</h2>",
+      "<p>Chọn một tài khoản bạn dùng thường xuyên và kiểm tra xem mật khẩu của nó có bị trùng không. Ưu tiên xử lý ngay mọi cảnh báo lộ mật khẩu. Nếu bắt đầu từ hộp thư, bạn có thể xem thêm hướng dẫn <a href=\"/bai-viet/bai-viet.html?bai=don-email-cu\">dọn email cũ</a>.</p>"
+    ]
+  },
+  {
     "id": "nghe-nhac-lofi-khi-lam-viec",
     "title": "Nghe nhạc lofi khi làm việc: chọn sao cho tập trung",
     "date": "2026-12-02",
