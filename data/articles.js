@@ -5,6 +5,30 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "uong-du-nuoc-moi-ngay",
+    "title": "Uống đủ nước mỗi ngày: cách nhắc mình đơn giản",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Để bình nước trong tầm mắt và uống đều theo bữa ăn hoặc giờ nghỉ. Xem lượng đồ uống tham khảo và cách điều chỉnh khi trời nóng hoặc vận động nhiều.",
+    "slug": "bai-viet-uong-du-nuoc-moi-ngay",
+    "href": "/bai-viet/bai-viet.html?bai=uong-du-nuoc-moi-ngay",
+    "body": [
+      "<p>Muốn uống đủ nước mỗi ngày, hãy để bình trong tầm mắt và rót một ly khi dọn bữa. Nếu hay quên lúc làm việc, chọn giờ nghỉ trưa làm mốc uống và châm thêm nước. Những mốc này giúp bạn uống đều trong ngày.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, bình nước có nắp và ly nước trong đặt cạnh sổ tay trên bàn làm việc có ánh sáng cửa sổ, không chữ và không logo\"><figcaption>Bình nước trong tầm tay trên bàn làm việc.</figcaption></figure>",
+      "<h2>Nhắc uống bằng việc quen</h2>",
+      "<p>CDC Mỹ gợi ý mang theo bình nước dùng lại và dọn nước trong bữa ăn. Bạn có thể gắn việc uống với một việc vẫn làm hằng ngày. Hãy chọn mốc mà bạn vẫn nhớ ngay cả khi công việc bận hơn thường lệ.</p>",
+      "<ul><li>Đầu buổi làm, đặt bình cạnh sổ tay. Khi rời bàn đi nghỉ, mang bình theo để châm nước.</li><li>Khi dọn bữa, rót một ly nước cùng lúc lấy bát đũa để có sẵn nước trong bữa.</li><li>Khi ra ngoài, để bình ở ngăn túi dễ lấy để có thể uống khi dừng chân.</li><li>Nếu hay quên sau bữa trưa, đặt một lời nhắc vào giờ nghỉ chiều để uống vài ngụm.</li></ul>",
+      "<h2>Uống bao nhiêu là đủ?</h2>",
+      "<p>Hướng dẫn Eatwell của Anh đưa ra mốc tham khảo 6 đến 8 cốc đồ uống mỗi ngày. Nhu cầu của mỗi người khác nhau và có thể tăng vào ngày nóng. Nếu làm việc ngoài trời hoặc vận động lâu, hãy chuẩn bị thêm nước để uống trong ngày.</p>",
+      "<p>Nước tiểu vàng nhạt thường là dấu hiệu bạn đang uống đủ. Theo NHS, nước tiểu vàng sẫm và việc đi tiểu ít hơn thường lệ có thể báo hiệu mất nước. Hãy để ý những thay đổi này vào ngày bạn đổ nhiều mồ hôi.</p>",
+      "<h2>Đồ uống nào được tính?</h2>",
+      "<p>Tính cả những đồ uống khác ngoài nước lọc khi đối chiếu với mốc 6 đến 8 cốc. Nếu đã uống một tách trà ít đường trong giờ nghỉ, bạn có thể tính luôn tách đó. Thức ăn cũng cung cấp thêm nước cho cơ thể.</p>",
+      "<ul><li>Nước lọc dễ chuẩn bị sẵn trong bình mang theo.</li><li>Trà và cà phê ít đường cùng sữa ít béo đều được NHS tính vào lượng đồ uống.</li><li>Món nhiều nước như canh và dưa hấu góp thêm nước từ bữa ăn.</li></ul>",
+      "<h2>Bắt đầu từ một bữa</h2>",
+      "<p>Ngày mai, thử rót sẵn một ly nước khi dọn <a href=\"/bai-viet/bai-viet.html?bai=an-sang-nhanh-du-chat\">bữa sáng</a>. Nếu thường <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">đi bộ vào giờ nghỉ</a>, bạn có thể dùng lúc xỏ giày làm mốc mang theo bình. Chọn mốc hợp với lịch của bạn rồi thử giữ vài ngày.</p>"
+    ]
+  },
+  {
     "id": "sac-pin-dien-thoai-dung-cach",
     "title": "Sạc pin điện thoại đúng cách: những thói quen nên bỏ",
     "date": "2026-12-02",
