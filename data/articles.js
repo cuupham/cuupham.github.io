@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tu-do-mua-lanh",
+    "title": "Tủ đồ mùa lạnh: giữ ấm mà vẫn gọn gàng",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Phối ba lớp áo để giữ ấm mà vẫn dễ cử động. Chọn chất liệu và độ rộng từng lớp cho buổi đi làm hay sáng chạy xe máy.",
+    "slug": "bai-viet-tu-do-mua-lanh",
+    "href": "/bai-viet/bai-viet.html?bai=tu-do-mua-lanh",
+    "body": [
+      "<p>Để mặc ấm mà vẫn gọn, hãy phối ba lớp áo vừa vặn, mỗi lớp làm một việc. Không khí giữ lại giữa các lớp mỏng giúp cách nhiệt. So với một chiếc áo dày mặc riêng, cách này cho phép bạn cởi bớt một lớp khi vào nhà.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa ba lớp áo xếp lệch trên nền sáng để thấy rõ từng lớp. Áo giữ nhiệt dài tay ôm sát nằm dưới áo len dệt mịn và áo khoác cản gió cổ cao có khóa kéo.\"><figcaption>Ba lớp áo mỏng, mỗi lớp một nhiệm vụ.</figcaption></figure>",
+      "<h2>Ba lớp áo giữ ấm</h2>",
+      "<p>Lớp trong đưa mồ hôi ra khỏi da, còn lớp giữa giữ ấm phần thân. Lớp ngoài cản gió khi bạn ra đường. Hãy chọn từng món theo vai trò của nó trong bộ đồ.</p>",
+      "<ul><li>Lớp trong dùng áo giữ nhiệt hoặc áo dài tay mỏng ôm sát: len merino nhẹ và ấm, lụa hoặc vải dệt kim kỹ thuật.</li><li>Lớp giữa dùng áo len dệt mịn, cashmere hoặc áo len cài khuy. Gi-lê chần bông giữ ấm thân mà vẫn gọn tay.</li><li>Lớp ngoài dùng áo khoác len dạ, áo phao hoặc áo khoác cản gió. Chọn theo mức gió và độ lạnh trong ngày.</li></ul>",
+      "<p>Áo cotton hợp hơn với những ngày trời dịu. Khi bạn đổ mồ hôi, cotton giữ ẩm và dễ khiến bạn thấy lạnh. Vào ngày rét, hãy ưu tiên len merino hoặc áo giữ nhiệt thoát ẩm từ sợi tổng hợp.</p>",
+      "<h2>Độ rộng giúp áo gọn</h2>",
+      "<p>Mỗi lớp nên rộng hơn một chút so với lớp bên dưới để vải không bị dồn. Chọn một lớp giữa hơi rộng hơn thân người, rồi thử áo khoác ngoài ngay trên lớp đó. Kéo khóa và co tay để xem vải có dồn ở nách hay khuỷu tay không.</p>",
+      "<p>Chỉ mặc một lớp giữa để bạn dễ cử động khi khoác áo ngoài. Khi tay áo cộm, thử đổi sang áo len dệt mịn hoặc gi-lê chần bông để bớt vải ở cánh tay.</p>",
+      "<h2>Trời rét ẩm và gió</h2>",
+      "<p>Mùa đông miền Bắc thường rét ẩm, có hôm gió buốt. Cái lạnh ở miền Nam, miền Trung và vùng cao có thể khác nhau, nên hãy chọn lớp áo theo thời tiết từng ngày. Nếu trong nhà ấm hơn, cởi lớp ngoài trước.</p>",
+      "<ul><li>Áo khoác cản gió cổ cao có khóa kéo che phần cổ khi chạy xe máy buổi sáng.</li><li>Khăn quàng ôm gọn giúp giữ ấm cổ. Nhét đầu khăn vào trong áo để khăn không vướng bánh xe.</li><li>Găng tay giữ ấm bàn tay khi cầm tay lái.</li></ul>",
+      "<h2>Phối đồ đi làm, đi chơi</h2>",
+      "<ul><li>Đi làm: mặc áo cổ lọ mỏng dưới áo blazer dày, phối với quần âu.</li><li>Đi làm ngày lạnh hơn: mặc sơ mi dưới áo len cổ tròn rồi khoác áo len dạ.</li><li>Đi chơi: phối áo nỉ có mũ với áo phao ngắn, quần bò và giày thể thao.</li><li>Đi chơi với chân váy: mặc áo len dày dáng rộng cùng chân váy dài và bốt để giữ ấm chân.</li></ul>",
+      "<h2>Tủ đồ nhỏ, dễ phối</h2>",
+      "<p>Bắt đầu từ đồ đang có và lấy 25–40 món làm mốc tham khảo cho tủ đồ mùa lạnh. Chọn 3–4 màu trung tính và 1–2 màu nhấn để dễ phối, rồi chỉ mua món còn thiếu. Xem thêm cách chọn đồ trong bài <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">thời trang tối giản</a> và cách <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">phối đồ đi làm trong 5 phút</a>.</p>"
+    ]
+  },
+  {
     "id": "tiet-kiem-khoan-nho-moi-ngay",
     "title": "Tiết kiệm từ những khoản nhỏ mỗi ngày",
     "date": "2026-12-02",
