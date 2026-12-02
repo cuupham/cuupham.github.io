@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "ao-khoac-di-mua",
+    "title": "Chọn áo khoác đi mưa: mặc sao cho không ướt?",
+    "date": "2026-12-02",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Chọn áo khoác theo mức mưa, kiểm tra đường may và thử mũ, gấu áo khi mặc cùng đồ bên trong. Xem cách giữ áo thoáng và phục hồi lớp trượt nước.",
+    "slug": "bai-viet-ao-khoac-di-mua",
+    "href": "/bai-viet/bai-viet.html?bai=ao-khoac-di-mua",
+    "body": [
+      "<p>Áo kháng nước đủ cho mưa nhẹ trong chốc lát. Khi phải đi lâu dưới mưa, chọn áo chống thấm có toàn bộ đường may được dán kín. Thử áo cùng lớp đồ mặc bên trong để mũ che mặt mà bạn vẫn xoay đầu dễ dàng.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, người mặc áo khoác đi mưa kéo khóa dưới mưa nhẹ, góc nghiêng thấy vành mũ, cổ tay chỉnh được và gấu áo phủ qua hông, không chữ và không logo\"><figcaption>Vành mũ che mặt, gấu áo phủ qua hông.</figcaption></figure>",
+      "<h2>Chống thấm đến mức nào?</h2>",
+      "<p>Nhãn <i>water-resistant</i> chỉ khả năng kháng nước, đủ dùng khi gặp mưa nhỏ trên một quãng ngắn. Áo <i>waterproof</i> dùng màng hoặc lớp phủ chống thấm để cản nước xuyên qua vải. Nếu thường xuyên đi mưa lâu, hãy tìm loại dán kín toàn bộ đường may để nước khó lọt qua lỗ kim.</p>",
+      "<p>Chỉ số mm cho biết cột nước cao bao nhiêu thì nước bắt đầu xuyên qua mẫu vải trong phép thử. Số lớn hơn nghĩa là vải chịu được áp lực nước cao hơn trong cùng điều kiện thử. Với áo thành phẩm, xem thêm khóa kéo chính có nẹp che hay được thiết kế để cản nước.</p>",
+      "<h2>Mũ, gấu áo và độ vừa</h2>",
+      "<p>Hãy mặc thử áo khoác bên ngoài lớp đồ bạn thường mặc khi ra đường. Kéo khóa lên, đưa hai tay ra trước rồi cúi người như lúc buộc dây giày. Áo vừa khi vai vẫn cử động thoải mái và gấu còn che được cạp quần.</p>",
+      "<ul><li>Mũ có vành giúp che mặt. Hãy chỉnh dây rồi quay đầu sang hai bên để xem mũ có che tầm nhìn không.</li><li>Gấu qua hông che thêm phần trên của quần khi đi bộ. Ngồi thử để xem gấu có bị dồn lên không.</li><li>Bo cổ tay chỉnh được giúp thu hẹp khe hở ở tay áo. Chỉnh vừa sát rồi thử gập cổ tay.</li></ul>",
+      "<h2>Thoát hơi khi vận động</h2>",
+      "<p>Áo có khả năng thoát hơi giúp hơi ẩm từ mồ hôi đi ra ngoài. Khi đi nhanh, bạn vẫn có thể thấy ẩm bên trong do đổ mồ hôi. Khóa thông gió dưới nách giúp xả bớt hơi nóng khi bạn vận động.</p>",
+      "<p>Nếu áo chủ yếu nằm trong ba lô để phòng mưa, thử gấp áo trước khi chọn. Một số mẫu gấp vào chính túi áo hoặc có túi đựng riêng. Khi so các mẫu gấp gọn, vẫn kiểm tra đường may nếu bạn dự tính mặc dưới mưa lâu.</p>",
+      "<h2>Chăm lớp trượt nước</h2>",
+      "<p>Lớp xử lý bề mặt DWR giúp nước đọng thành giọt rồi lăn khỏi vải. Nếu nước lan thành mảng sẫm, hãy giặt và làm khô theo nhãn áo rồi thử nhỏ nước lại. Nếu vải vẫn dễ ướt, dùng sản phẩm phục hồi DWR phù hợp với hướng dẫn của hãng.</p>",
+      "<h2>Thử áo trước khi mua</h2>",
+      "<p>Trước khi mua, hãy thử áo cùng bộ đồ bạn hay mặc trên đường đi làm. Nếu hay mặc thêm áo ấm bên dưới, xem <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">cách mặc nhiều lớp mùa lạnh</a> để chọn đồ mặc trong vừa với áo khoác.</p>"
+    ]
+  },
+  {
     "id": "sap-xep-ban-lam-viec",
     "title": "Sắp xếp bàn làm việc gọn gàng trong 15 phút",
     "date": "2026-12-02",
