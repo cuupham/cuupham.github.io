@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "doc-manga-do-moi-mat",
+    "title": "Đọc manga trên điện thoại sao cho đỡ mỏi mắt",
+    "date": "2026-12-02",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Phóng to ô thoại, chỉnh độ sáng theo căn phòng và đặt nhắc nghỉ mắt khi đọc manga trên điện thoại. Thử những cách này ngay ở chương bạn đang đọc.",
+    "slug": "bai-viet-doc-manga-do-moi-mat",
+    "href": "/bai-viet/bai-viet.html?bai=doc-manga-do-moi-mat",
+    "body": [
+      "<p>Để đọc manga trên điện thoại đỡ mỏi mắt, hãy phóng to ô thoại đến khi đọc rõ ở khoảng cách thoải mái. Chỉnh độ sáng theo ánh sáng trong phòng và đặt nhắc nghỉ mắt trước khi mở chương dài.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Editorial illustration of a reader seated upright beside a softly lit lamp, holding a phone with both hands and enlarging one panel of an original black-and-white manga page. Show the panel with a blank speech bubble, the reader’s supported elbows, and no logos or text.\"><figcaption>Phóng to khung manga dưới ánh đèn dịu.</figcaption></figure>",
+      "<h2>Ánh sáng vừa với căn phòng</h2>",
+      "<p>Nếu phòng tối, hãy bật một đèn dịu và đặt đèn lệch sang bên để tránh bóng đèn phản chiếu trên màn hình. Thư viện Đại học UCL khuyên chỉnh độ sáng màn hình theo ánh sáng xung quanh. Hãy mở trang truyện có nhiều nền trắng để thử mức sáng.</p>",
+      "<p>Chế độ tối đổi màu giao diện, còn Night Shift trên iPhone làm màu màn hình ấm hơn. Nếu ứng dụng có chế độ tối, hãy thử trên một trang có cả nét mảnh lẫn mảng đen. Giữ thiết lập cho phép bạn nhìn rõ cả chữ và nét vẽ.</p>",
+      "<h2>Khung truyện đủ lớn để đọc</h2>",
+      "<p>Khi ô thoại quá nhỏ, hãy phóng to khung truyện trước khi đưa máy sát mặt. Nếu lời thoại nằm trong ảnh, hãy dùng thao tác thu phóng của trình đọc nếu có. Sau khi đọc ô thoại, thu nhỏ lại để thấy khung kế tiếp nằm ở đâu.</p>",
+      "<ul><li>Với trang đôi, thử xoay ngang điện thoại nếu trình đọc hỗ trợ.</li><li>Với trang nhiều ô thoại, thử chế độ xem từng khung nếu ứng dụng có.</li><li>Với trang có chú thích nhỏ, phóng riêng phần chú thích rồi trở về toàn trang.</li></ul>",
+      "<h2>Tư thế giữ máy thoải mái</h2>",
+      "<p>Ngồi tựa lưng và kê khuỷu tay lên bàn hoặc gối để đỡ tay cầm máy. Nâng điện thoại đến vị trí bạn chỉ cần nhìn hơi xuống. Chọn khoảng cách mà bạn đọc rõ lời thoại và vẫn giữ được đầu ở tư thế thoải mái.</p>",
+      "<h2>Nghỉ mắt giữa các trang</h2>",
+      "<p>Viện Hàn lâm Nhãn khoa Hoa Kỳ gợi ý quy tắc 20-20-20. Cứ 20 phút, rời mắt khỏi màn hình và nhìn một vật cách khoảng 6 mét trong ít nhất 20 giây. Bạn có thể đặt hẹn giờ và đánh dấu trang đang đọc khi chuông reo.</p>",
+      "<p>Khi muốn nghỉ lâu hơn, hãy đặt điện thoại xuống và đứng dậy đi lại một lát. Nếu vừa làm việc lâu trước màn hình, bạn có thể dành khoảng nghỉ đó trước khi mở truyện để ngắt quãng thời gian nhìn gần.</p>",
+      "<h2>Thử ngay ở chương tới</h2>",
+      "<p>Chọn một chương từ <a href=\"/truyen/\">kho truyện Tobirift</a> để thử một buổi đọc có quãng nghỉ. Nếu chuyển sang đọc truyện chữ, <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> chỉ cách chỉnh cỡ chữ và nền đọc.</p>"
+    ]
+  },
+  {
     "id": "sao-luu-anh-dien-thoai",
     "title": "Sao lưu ảnh và dữ liệu trên điện thoại trước khi quá muộn",
     "date": "2026-12-02",
