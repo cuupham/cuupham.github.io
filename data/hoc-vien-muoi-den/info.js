@@ -2454,6 +2454,66 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Một ô trưa trên lịch mùa ẩm",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Cơn ẩm chưa có chỗ trên lịch",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Lối cắt nằm ngoài mặt kính",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Khoản tiền giữ người ở giờ dừng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Miếng chắn được giữ bằng chiếc kẹp",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Chữ thuận dưới một lần chờ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Dấu nước ở mặt trong chiếc nắp",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Phần lịch được gỡ trước buổi sáng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Kết quả không đi qua cùng người viết",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Một lượt trưa có người chọn ít đi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Khoảng khô không dài thành cả mùa",
+        "arc": "arc-13"
       }
     ]
   }
