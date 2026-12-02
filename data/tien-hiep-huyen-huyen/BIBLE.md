@@ -41,3 +41,12 @@
 - rescue20: buồng2secondbranch drained, matchedwaterlevels; cleanedmaintenancebufferhốc withoverflow+constantcleanwater and ceramicpressurelock redirectsload; 2shorttests+rollback, failedsoftsupportreplacedstone+lash, retestedwithupperstrutreports; leafleftonchair, cutclothstrap, cángslidesouthroughsupportednonloadframe, nonewbody/shardactivation/namecompletion.
 - temporaryonly: roundtheclockbufferwater+overflow+airguards; Anname stillconnected, Hoàiredname stillopen, grandbell+3struts unresolved; nexttide requires evacuation+permanentnetworkseparation27/powerloss28. No6-20shardactivation; DẫnKhí+injuries unchanged; lostvoice/route permanent, meal-lossch4unidentified.
 - next21: protectTống/Hà/An/clerks+tracefullorders, investigateothernames/transfers; motherVân treatment ongoing; 29 identify/rebury3alcovegraves; 30 actualclosure notsequel.
+
+## checkpoint-ch25
+- published21-25; day8 witnesses+thợledger;day9 closureorders;day10 council+evacuation;night10->dawn11 tidepeak; allpatientsabove/eastbufferstaffrotated; no newbody/shardactivation.
+- thợ2 identified byledger+keys+limitedAnrecognition; one limpright,other tapskey; both admit seeingAn+maintenance; uncle admitsphễu/mẫu/slanderorder; councilrenewals+samebloodsampling proof; arsonactor unproven separatecase. Originalorders: evacuatebeforeflood ignored; eastclosure VôTrần knowinglywithoutheadcount; annualrenewal currentcouncil responsible.
+- transfers4: thợđò alive+metAn24/independenttestimony fatherburial;2alive quarryworkersconfirmed;1diedfever needsgraveconfirmation. No unresolvedlivecaptivesknownbeyondAn; allregistryentries traced22.
+- council23 signs endhumanrhythm+cancelHoàinamecompletion+releasekeys+loseqiestate; heal+food+housing unconditional/rightleave+privatefiles; uncleheld/defenceallowed; nofinaltrialyet.
+- tide25: exitbar uncleauthorized retainslinhdịch removed; outwarddrain found usingVôTrần uncertainmap+Hàknowledge+physicalropeprobe; settlingpits+downstreamwaterclosure; trụ2subsided protected; nofatality,1legscratch; Annotcausaltidemarkedwithmeasurements.
+- An weak/nightfear still, mealsgradual+backsores; Hoàinorealmjump+injuries; Vânmotherbreathdifficultyongoing. Allpermanentlossesremain; meal-lossch4undetermined.
+- next26-30 originalfixedoutline; networknameslive until27, shardfunctionuntil28; nooutlineextension.

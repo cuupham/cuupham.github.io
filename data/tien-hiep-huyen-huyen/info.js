@@ -59,6 +59,11 @@ export const STORY_INFO = {
       { id: 'chuong-18', soChuong: 18, tieuDe: "Cha Ở Lại Dòng Nước" },
       { id: 'chuong-19', soChuong: 19, tieuDe: "Bằng Chứng Trước Đại Điện" },
       { id: 'chuong-20', soChuong: 20, tieuDe: "Một Đường Thoát Cho Người Sống" },
+      { id: 'chuong-21', soChuong: 21, tieuDe: "Người Giữ Sổ Ra Làm Chứng" },
+      { id: 'chuong-22', soChuong: 22, tieuDe: "Lệnh Đóng Cửa" },
+      { id: 'chuong-23', soChuong: 23, tieuDe: "Ấn Của Hội Đồng" },
+      { id: 'chuong-24', soChuong: 24, tieuDe: "Đêm Sơ Tán" },
+      { id: 'chuong-25', soChuong: 25, tieuDe: "Linh Triều Trở Lại" },
     ],
   },
 };
