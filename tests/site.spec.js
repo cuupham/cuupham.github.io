@@ -235,7 +235,9 @@ test('/bai-viet/ lists links to all seven articles', async ({ page, request, bas
 test('/bai-viet/ main reveals on load despite its height', async ({ page }) => {
   await openPage(page, '/bai-viet/');
   await expect(page.locator('main[data-reveal]')).toHaveClass(/is-visible/);
-  expect(await page.evaluate(() => getComputedStyle(document.querySelector('main')).opacity)).toBe('1');
+  // The .reveal fade lasts .5s, so wait for the transition to settle
+  // instead of reading opacity mid-fade (flaky under load).
+  await expect.poll(async () => page.evaluate(() => getComputedStyle(document.querySelector('main')).opacity)).toBe('1');
 });
 
 test('story query URLs advertise the same canonical pages and covers as the registry', async ({ page }) => {
