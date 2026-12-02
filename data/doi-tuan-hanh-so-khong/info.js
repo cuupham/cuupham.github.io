@@ -2227,6 +2227,36 @@ export const STORY_INFO = {
         "soChuong": 335,
         "tieuDe": "Lớp học không mượn người đang chờ",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Tờ nhận chỉ có nửa dòng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Khoảng nghỉ trước lần sửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Số mới trên bảng giả",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Bậc đá phải kiểm lại sau mưa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Lịch mới chưa phải bước chân",
+        "arc": "arc-12"
       }
     ]
   }
