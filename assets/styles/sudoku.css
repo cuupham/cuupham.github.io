@@ -1,0 +1,125 @@
+.sudoku-cover {
+  --cover-grid: #294462;
+  --cover-box: #637f9f;
+  display: grid;
+  grid-template: repeat(9, 1fr) / repeat(9, 1fr);
+  width: 34%;
+  aspect-ratio: 1;
+  border: 1px solid var(--cover-box);
+  background:
+    repeating-linear-gradient(90deg, var(--cover-box) 0 1px, transparent 1px calc(100% / 3)),
+    repeating-linear-gradient(0deg, var(--cover-box) 0 1px, transparent 1px calc(100% / 3)),
+    repeating-linear-gradient(90deg, var(--cover-grid) 0 1px, transparent 1px calc(100% / 9)),
+    repeating-linear-gradient(0deg, var(--cover-grid) 0 1px, transparent 1px calc(100% / 9)),
+    #182f50;
+  box-shadow: .5rem .5rem 0 #0a192f;
+}
+
+.sudoku-cover i {
+  display: grid;
+  place-items: center;
+  color: var(--arcade-head);
+  font: 750 clamp(.5rem, 1.3vw, .9rem)/1 system-ui, sans-serif;
+}
+.sudoku-cover i:nth-child(1) { grid-area: 2 / 2; }
+.sudoku-cover i:nth-child(2) { grid-area: 2 / 6; }
+.sudoku-cover i:nth-child(3) { grid-area: 5 / 3; }
+.sudoku-cover i:nth-child(4) { grid-area: 5 / 5; background: var(--arcade-food); color: var(--arcade); }
+.sudoku-cover i:nth-child(5) { grid-area: 6 / 8; }
+.sudoku-cover i:nth-child(6) { grid-area: 8 / 6; }
+
+.sudoku {
+  --sudoku-divider: color-mix(in srgb, var(--ink) 65%, var(--surface));
+  --sudoku-error: light-dark(#a41d32, #ff9cac);
+}
+
+.sudoku-difficulties,
+.sudoku-pad {
+  display: grid;
+  gap: .25rem;
+}
+.sudoku-difficulties {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: var(--space-2);
+}
+.sudoku-pad {
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  margin-top: var(--space-2);
+}
+
+.sudoku :is(.sudoku-difficulties, .sudoku-pad, .sudoku-actions, .hud) button {
+  min-height: var(--touch);
+  padding: .25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 700;
+}
+.sudoku .sudoku-actions button { padding-inline: .65rem; }
+.sudoku :is(.sudoku-difficulties, .sudoku-pad, .sudoku-actions, .hud) button:is([aria-pressed="true"], :enabled:hover) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.sudoku button:disabled { opacity: .5; cursor: default; }
+.sudoku .game-hint { display: block; }
+.sudoku .hud .stat-chip > .sudoku-stat {
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal;
+}
+
+.sudoku .play-area { border-radius: var(--control-radius); }
+.sudoku-board {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  border: 2px solid var(--sudoku-divider);
+  background: var(--surface);
+}
+
+.sudoku-cell {
+  display: grid;
+  position: relative;
+  place-items: center;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: clamp(1rem, 4vw, 1.75rem);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.sudoku-cell:nth-child(3n) { border-right: 2px solid var(--sudoku-divider); }
+.sudoku-cell:nth-child(9n) { border-right: 0; }
+.sudoku-cell:nth-child(n+19):nth-child(-n+27),
+.sudoku-cell:nth-child(n+46):nth-child(-n+54) { border-bottom: 2px solid var(--sudoku-divider); }
+.sudoku-cell:nth-last-child(-n+9) { border-bottom: 0; }
+.sudoku-cell.is-given { color: var(--ink); font-weight: 800; }
+.sudoku-cell.is-related { background: var(--quiet-hover); }
+.sudoku-cell.is-error {
+  background: color-mix(in srgb, var(--sudoku-error) 12%, var(--surface));
+  color: var(--sudoku-error);
+}
+.sudoku-cell:is(.is-selected, :focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+.sudoku-cell.is-selected:not(.is-error) { background: var(--accent-soft); }
+
+.sudoku-pencil {
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  place-items: center;
+  width: 85%;
+  height: 85%;
+  color: var(--muted);
+  font-size: clamp(.5rem, 1.7vw, .8rem);
+}

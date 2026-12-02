@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chơi Sudoku 9×9 với ba mức độ: điền số từ 1 đến 9 vào từng hàng, cột và khối 3×3.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Sudoku | Tobirift">
+  <meta property="og:description" content="Chơi Sudoku 9×9 với ba mức độ: điền số từ 1 đến 9 vào từng hàng, cột và khối 3×3.">
+  <meta property="og:image" content="https://cuupham.github.io/assets/rig-lab/lisa-idle.webp">
+  <meta property="og:image:width" content="695">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:url" content="https://cuupham.github.io/games/sudoku.html">
+  <title>Sudoku | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/sudoku.css">
+  <script type="module" src="/src/pages/sudoku.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game sudoku" aria-labelledby="game-title" tabindex="-1">
+      <div class="game-heading">
+        <h1 id="game-title">Sudoku<span>.</span></h1>
+      </div>
+      <div class="sudoku-difficulties" role="group" aria-label="Độ khó">
+        <button type="button" data-difficulty="easy" aria-pressed="true">Dễ</button>
+        <button type="button" data-difficulty="medium" aria-pressed="false">Vừa</button>
+        <button type="button" data-difficulty="hard" aria-pressed="false">Khó</button>
+      </div>
+      <div class="hud" role="group" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Thời gian</span><span class="sudoku-stat" id="timer">00:00</span></p>
+        <p class="stat-chip hud-best"><span>Kỷ lục</span><span class="sudoku-stat" id="best-time">—</span></p>
+        <p class="stat-chip"><span>Số lỗi</span><output id="mistakes" aria-label="Số lỗi">0/3</output></p>
+        <button id="sound-toggle" type="button" aria-pressed="true">Âm thanh</button>
+      </div>
+      <div class="play-area">
+        <div class="sudoku-board" id="board" role="group" aria-label="Bàn Sudoku 9 hàng, 9 cột" aria-describedby="game-hint"></div>
+        <div class="game-overlay" id="game-overlay" hidden>
+          <div class="overlay-panel">
+            <p id="game-status" role="status"></p>
+            <p class="overlay-sub" id="result-time"></p>
+            <button class="button" id="restart" type="button" aria-describedby="game-status result-time">Chơi lại</button>
+          </div>
+        </div>
+      </div>
+      <div class="sudoku-pad" id="number-pad" role="group" aria-label="Bàn phím số">
+        <button type="button" data-number="1">1</button>
+        <button type="button" data-number="2">2</button>
+        <button type="button" data-number="3">3</button>
+        <button type="button" data-number="4">4</button>
+        <button type="button" data-number="5">5</button>
+        <button type="button" data-number="6">6</button>
+        <button type="button" data-number="7">7</button>
+        <button type="button" data-number="8">8</button>
+        <button type="button" data-number="9">9</button>
+      </div>
+      <div class="game-actions sudoku-actions">
+        <button type="button" id="erase">Xóa</button>
+        <button type="button" id="notes" aria-pressed="false">Ghi chú</button>
+        <button type="button" id="hint">Gợi ý (2)</button>
+        <button type="button" id="new-game">Ván mới</button>
+      </div>
+      <p class="game-hint" id="game-hint">Điền số từ 1 đến 9 sao cho mỗi số chỉ xuất hiện một lần trong mỗi hàng, cột và khối 3×3. Chọn ô bằng cách chạm hoặc dùng phím mũi tên. Sai 3 lần sẽ thua.</p>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
