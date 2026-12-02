@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Đoán hình | Tobirift">
+  <meta property="og:description" content="Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.">
+  <meta property="og:url" content="https://cuupham.github.io/games/doan-hinh.html">
+  <title>Đoán hình | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/doan-hinh.css">
+  <script type="module" src="/src/pages/doan-hinh.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game doan-hinh-game" aria-labelledby="game-title">
+      <div class="game-heading">
+        <h1 id="game-title">Đoán hình<span>.</span></h1>
+      </div>
+      <div class="hud" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+        <p class="stat-chip"><span>Câu hiện tại</span><output id="question">0/10</output></p>
+        <p class="stat-chip"><span>Câu đúng</span><output id="correct">0</output></p>
+        <p class="stat-chip"><span>Kỷ lục</span><output id="best">0</output></p>
+      </div>
+      <p class="game-hint" id="game-hint">Chạm đáp án hoặc nhấn phím 1–4. Mỗi câu có 15 giây. Đoán đúng trong 5 giây đầu được 100 điểm, 5 giây tiếp theo được 60 điểm, 5 giây cuối được 30 điểm. Hết giờ sẽ chuyển câu. Đoán sai 3 lần thì ván kết thúc.</p>
+      <div class="doan-hinh-round">
+        <p>Lượt sai còn <output id="lives">3</output></p>
+        <div class="doan-hinh-timer">
+          <progress id="timer" aria-label="Thời gian còn lại" max="15" value="15"></progress>
+          <span id="seconds" role="timer">15 giây</span>
+        </div>
+      </div>
+      <div class="play-area doan-hinh-board" id="board" data-phase="ready" role="region" aria-label="Bảng đoán hình" aria-describedby="game-hint" tabindex="-1">
+        <canvas id="picture" width="320" height="208" aria-label="Hình bí ẩn được mở từng mảnh"></canvas>
+        <div class="game-overlay" id="game-overlay">
+          <div class="overlay-panel">
+            <p id="game-status" role="status">Sẵn sàng đoán hình?</p>
+            <p class="overlay-sub" id="game-summary">Bạn nhận ra được bao nhiêu hình trong 10 câu?</p>
+            <button class="button" id="start" type="button" aria-describedby="game-summary">Bắt đầu</button>
+            <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden>Chơi lại</button>
+          </div>
+        </div>
+      </div>
+      <p class="doan-hinh-feedback" id="round-status" role="status" aria-atomic="true"></p>
+      <div class="game-actions doan-hinh-answers" role="group" aria-label="Đáp án">
+        <button class="button" type="button" aria-keyshortcuts="1" disabled><span aria-hidden="true">1</span><span>—</span></button>
+        <button class="button" type="button" aria-keyshortcuts="2" disabled><span aria-hidden="true">2</span><span>—</span></button>
+        <button class="button" type="button" aria-keyshortcuts="3" disabled><span aria-hidden="true">3</span><span>—</span></button>
+        <button class="button" type="button" aria-keyshortcuts="4" disabled><span aria-hidden="true">4</span><span>—</span></button>
+      </div>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
