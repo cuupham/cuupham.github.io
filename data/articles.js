@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "an-toi-nhe-truoc-khi-ngu",
+    "title": "Ăn tối nhẹ trước khi ngủ: chọn món sao cho dễ tiêu",
+    "date": "2026-12-02",
+    "category": "Đời sống",
+    "excerpt": "Xếp bữa tối trước giờ ngủ khoảng 2–3 tiếng và chọn món ít dầu, vừa bụng. Nếu về muộn, hãy bắt đầu với một phần nhỏ.",
+    "slug": "bai-viet-an-toi-nhe-truoc-khi-ngu",
+    "href": "/bai-viet/bai-viet.html?bai=an-toi-nhe-truoc-khi-ngu",
+    "body": [
+      "<p>Hãy xếp bữa tối trước giờ ngủ khoảng 2–3 tiếng nếu lịch cho phép. Chọn món nấu mềm, ít dầu và ăn đến khi vừa bụng. Nếu về muộn và vẫn đói, hãy bắt đầu với một phần nhỏ của món quen.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, bữa tối trên bàn gỗ với bát cơm nhỏ, cá hấp và bí đỏ luộc, góc nhìn chéo từ trên xuống, ánh đèn ấm, không chữ và không logo\"><figcaption>Một bữa tối nhẹ với cơm, cá hấp và bí đỏ.</figcaption></figure>",
+      "<h2>Giờ ăn tính từ giờ ngủ</h2>",
+      "<p>Tài liệu lưu tại CDC Stacks khuyên tránh bữa lớn trong khoảng 2–3 tiếng trước khi ngủ. Nếu thường đi ngủ lúc 23 giờ, bạn có thể thu xếp ăn xong vào khoảng 20–21 giờ. Hôm nào biết sẽ về trễ, hãy tính trước xem có thể ăn bữa chính sớm hơn ở đâu.</p>",
+      "<h2>Món mềm, ít dầu</h2>",
+      "<p>Khi cần một bữa tối nhẹ, hãy ưu tiên món hấp, luộc hoặc nấu canh. Chọn nguyên liệu bạn từng ăn mà thấy dễ chịu. Chẳng hạn, nếu cơm và cá là món quen, bạn có thể hấp cá và tận dụng phần cơm từ bữa trước.</p>",
+      "<ul><li>Cháo gà xé và cà rốt nấu mềm, nêm nhẹ tay.</li><li>Một bát cơm nhỏ với cá hấp và bí đỏ luộc.</li><li>Canh đậu phụ nấu rau mềm, ăn kèm một ít cơm.</li></ul>",
+      "<h2>Khẩu phần khi về muộn</h2>",
+      "<p>Múc một phần nhỏ ra bát và cất phần còn lại trước khi ngồi ăn. Ăn chậm để nhận ra lúc vừa đủ, rồi lấy thêm nếu vẫn đói. Cách này cũng tiện khi mua đồ ăn sẵn vì bạn có thể chia hộp ngay khi dọn bữa.</p>",
+      "<p>Nếu đã ăn tối mà đến gần giờ ngủ vẫn thấy đói, có thể chọn một bữa phụ nhỏ. Thử nửa quả chuối hoặc một ít sữa chua không đường nếu bạn vốn ăn những món đó thấy dễ chịu.</p>",
+      "<h2>Món nên tránh sát giờ ngủ</h2>",
+      "<p>Bữa quá no hoặc nhiều dầu mỡ có thể khiến bạn khó chịu khi lên giường. Hướng dẫn của NHS cũng lưu ý đồ uống có caffeine và rượu bia có thể ảnh hưởng đến giấc ngủ. Khi ăn tối muộn, để ý cả món chính lẫn đồ uống đi kèm.</p>",
+      "<ul><li>Hạn chế món chiên nhiều dầu hoặc món quá cay, như gà rán hay mì trộn nhiều ớt.</li><li>Để cà phê, trà đặc và nước tăng lực cho sớm hơn trong ngày, vì caffeine có thể khiến bạn khó vào giấc.</li><li>Tránh rượu bia sát giờ ngủ vì chúng có thể làm giảm chất lượng giấc ngủ.</li></ul>",
+      "<h2>Thử từ bữa tối nay</h2>",
+      "<p>Chọn trước giờ ăn và một món dễ chuẩn bị, rồi xem khẩu phần nào giúp bạn thấy vừa bụng. Bạn có thể đọc thêm <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">hướng dẫn ngủ đủ giấc</a>. Nếu ợ nóng hoặc khó ngủ kéo dài, hãy trao đổi với bác sĩ.</p>"
+    ]
+  },
+  {
     "id": "mua-dien-thoai-cu",
     "title": "Mua điện thoại cũ: kiểm tra gì trước khi trả tiền?",
     "date": "2026-12-02",
