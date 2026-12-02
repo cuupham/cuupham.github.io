@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "che-do-toi-dien-thoai",
+    "title": "Dùng chế độ tối trên điện thoại: đỡ mỏi mắt",
+    "date": "2026-12-03",
+    "category": "Công nghệ",
+    "excerpt": "Chế độ tối giúp điện thoại bớt chói trong phòng thiếu sáng. Xem cách bật trên iPhone và Android, rồi tập nghỉ mắt theo quy tắc 20-20-20.",
+    "slug": "bai-viet-che-do-toi-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=che-do-toi-dien-thoai",
+    "body": [
+      "<p>Chế độ tối có thể làm màn hình bớt chói khi bạn dùng điện thoại trong phòng thiếu sáng. Dưới ánh sáng mạnh, nền sáng thường dễ đọc hơn. Nếu nhìn màn hình lâu, nghỉ mắt theo quy tắc 20-20-20 quan trọng hơn việc đổi màu nền.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp bàn tay cầm điện thoại với giao diện nền tối trong phòng khách thiếu sáng vào buổi tối, ánh đèn vàng ấm ở hậu cảnh, trên màn hình chỉ có các khối giao diện đơn giản, không chữ và không logo\"><figcaption>Điện thoại ở chế độ tối trong phòng thiếu sáng.</figcaption></figure>",
+      "<h2>Chế độ tối hợp phòng thiếu sáng</h2>",
+      "<p>Nền xám đậm hoặc đen giúp giao diện bớt chói khi căn phòng chỉ có ánh đèn dịu. Ban ngày, nếu chữ sáng trên nền tối khó đọc, hãy chuyển về nền sáng. Với người bị loạn thị, chữ sáng trên nền tối đôi khi trông nhòe như có quầng sáng.</p>",
+      "<ul><li>Chỉnh độ sáng màn hình theo ánh sáng trong phòng.</li><li>Đổi góc cầm điện thoại nếu thấy bóng đèn phản chiếu trên màn hình.</li><li>Tăng cỡ chữ nếu bạn phải nheo mắt mới đọc được.</li></ul>",
+      "<h2>Bật chế độ tối trên điện thoại</h2>",
+      "<p>Bạn có thể thử nền tối ngay trong bảng điều khiển nhanh. Tên nút có thể khác nhau giữa iPhone, Pixel và Samsung Galaxy.</p>",
+      "<ul><li>iPhone: mở Trung tâm điều khiển, nhấn giữ thanh độ sáng rồi chọn Chế độ tối.</li><li>Android hoặc Pixel: mở Cài đặt nhanh rồi chọn Giao diện tối.</li><li>Samsung Galaxy: mở bảng cài đặt nhanh rồi chọn Chế độ tối.</li></ul>",
+      "<p>Trên iPhone, vào Cài đặt → Màn hình &amp; Độ sáng, bật Tự động rồi vào Tùy chọn để đặt lịch từ hoàng hôn đến bình minh. Trên Android, vào Cài đặt → Màn hình → Giao diện tối và chọn lịch từ hoàng hôn đến bình minh nếu máy có tùy chọn này.</p>",
+      "<h2>Màn hình ấm và thông báo</h2>",
+      "<p>Khi chỉnh điện thoại để dùng vào buổi tối, hãy chọn tính năng theo điều bạn muốn thay đổi. Bạn có thể bật từng tính năng riêng.</p>",
+      "<ul><li>Chế độ tối chuyển nền giao diện sang màu tối.</li><li>Night Shift trên iPhone, Ánh sáng đêm trên Pixel và Bảo vệ mắt trên Galaxy làm màn hình ngả vàng ấm.</li><li>Chế độ tập trung Ngủ hoặc Chế độ giờ đi ngủ giúp giảm thông báo làm phiền.</li></ul>",
+      "<h2>Nghỉ mắt theo quy tắc 20-20-20</h2>",
+      "<p>Mỏi mắt có thể xuất hiện khi bạn nhìn lâu ở một khoảng cách cố định. Cứ sau 20 phút nhìn màn hình, hãy nhìn một vật cách khoảng 6 mét trong ít nhất 20 giây. Nếu mắt đau hoặc nhìn mờ kéo dài, hãy đi khám mắt.</p>",
+      "<h2>Bắt đầu với độ sáng</h2>",
+      "<p>Hãy chỉnh độ sáng theo căn phòng rồi chọn màu nền dễ đọc. Nếu thường đọc truyện trên điện thoại, bạn có thể xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=doc-manga-do-moi-mat\">đọc manga trên điện thoại sao cho đỡ mỏi mắt</a>.</p>"
+    ]
+  },
+  {
     "id": "nau-com-toi-30-phut",
     "title": "Nấu cơm tối trong 30 phút sau giờ làm",
     "date": "2026-12-03",
