@@ -5,6 +5,33 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "nau-com-toi-30-phut",
+    "title": "Nấu cơm tối trong 30 phút sau giờ làm",
+    "date": "2026-12-03",
+    "category": "Đời sống",
+    "excerpt": "Nấu bữa cơm tối ba món trong khoảng 25–30 phút bằng cách sơ chế song song. Xem thứ tự hấp đậu hũ trứng, nấu canh và xào bò, cùng cách chuẩn bị sẵn cho những tối bận.",
+    "slug": "bai-viet-nau-com-toi-30-phut",
+    "href": "/bai-viet/bai-viet.html?bai=nau-com-toi-30-phut",
+    "body": [
+      "<p>Để nấu bữa cơm ba món trong khoảng 25–30 phút sau giờ làm, hãy sơ chế rau và nấm trong lúc ướp thịt bò. Cho đậu hũ trứng vào hấp trước, sau đó nấu canh. Xào bò ngay trước khi dọn cơm.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp mâm cơm gia đình với bò xào nấm sò và hành tây, tô canh bắp cải tôm khô, đĩa đậu hũ non hấp trứng và chén cơm trắng, ánh đèn ấm buổi tối, không chữ và không logo\"><figcaption>Mâm cơm tối với bò xào, canh bắp cải và đậu hũ hấp.</figcaption></figure>",
+      "<h2>Thực đơn cơm tối ba món</h2>",
+      "<p>Chọn thực đơn có món hấp để có thể nấu hai món cùng lúc. Khi đậu hũ đã vào nồi hấp, bạn có thể chuyển sang nấu canh trong lúc chờ trứng đông. Món xào để lại sau cùng, khi các món kia đã gần xong và bạn sắp dọn cơm ra bàn.</p>",
+      "<ul><li>Bò xào với nấm sò và hành tây.</li><li>Canh bắp cải nấu với tôm khô.</li><li>Đậu hũ non hấp với trứng.</li></ul>",
+      "<h2>Thứ tự nấu ba món</h2>",
+      "<p>Bắt đầu bằng việc ướp bò khoảng 10 phút. Trong lúc thịt đang ướp, hãy rửa và cắt bắp cải để nấu canh, đồng thời sơ chế nấm sò cho món xào. Khi đã chuẩn bị xong các nguyên liệu này, chuyển sang món hấp.</p>",
+      "<ol><li>Hấp đậu hũ non với trứng ở lửa vừa khoảng 10–12 phút, đến khi trứng đông.</li><li>Nấu canh bắp cải với tôm khô trong lúc đậu hũ đang hấp.</li><li>Xào bò với nấm sò và hành tây ngay trước khi dọn cơm.</li></ol>",
+      "<h2>Sơ chế trước cho cả tuần</h2>",
+      "<p>Lên thực đơn với khoảng 5–7 món dễ nấu mà nhà bạn hay ăn. Khi đã biết hôm nào nấu canh hay làm món xào, bạn có thể chuẩn bị nguyên liệu theo từng bữa vào buổi chiều rảnh cuối tuần.</p>",
+      "<ul><li>Rửa, gọt và cắt rau củ rồi cất vào hộp kín trong tủ lạnh.</li><li>Chia thịt cá thành phần vừa một bữa, ướp trước rồi cấp đông.</li><li>Nấu sẵn một nồi nước dùng để dùng cho các món canh trong tuần.</li></ul>",
+      "<h2>Món trứng cho tối bận</h2>",
+      "<p>Khi muốn làm một món ít bước, bạn có thể chọn trứng chiên cà chua, mất khoảng 10 phút. Bạn chỉ cần một chiếc chảo để chiên trứng với cà chua và gia vị. Đánh trứng và cắt cà chua trước. Sau đó nêm gia vị rồi chiên.</p>",
+      "<p>Nếu đã nấu sẵn món sườn hầm, bạn có thể hâm lại để ăn cùng một món làm nhanh như trứng đảo tôm. Với món trứng, sơ chế và ướp tôm trước. Xào tôm vừa chín, sau đó đổ trứng đã đánh vào và đảo nhanh trên lửa lớn.</p>",
+      "<h2>Bắt đầu từ thực đơn tuần</h2>",
+      "<p>Chọn những món bạn muốn nấu trong tuần rồi dựa vào thực đơn đã lên để lập danh sách <a href=\"/bai-viet/bai-viet.html?bai=di-cho-cuoi-tuan\">đi chợ cuối tuần cho cả tuần</a>. Khi mang nguyên liệu về, xem cách <a href=\"/bai-viet/bai-viet.html?bai=rua-rau-cu-dung-cach\">rửa rau củ đúng cách</a> để sơ chế sẵn cho bữa tối.</p>"
+    ]
+  },
+  {
     "id": "choi-sudoku-tren-tobirift",
     "title": "Chơi Sudoku trên Tobirift: mẹo cho người mới",
     "date": "2026-12-03",
