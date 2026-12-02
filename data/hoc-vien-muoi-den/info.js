@@ -44,7 +44,7 @@ export const STORY_INFO = {
     "Lệ — Ngạn: đối thủ học thuật",
     "Lệ — cô Đo: học trò và giảng viên"
   ],
-  "mucTieuChuong": 360,
+  "mucTieuChuong": 420,
   "cacArc": [
     {
       "id": "arc-01",
@@ -141,6 +141,22 @@ export const STORY_INFO = {
       "denChuong": 360,
       "suKien": "Sau đợt dự phòng giới hạn, các bến thương lượng sổ đối chiếu khi tên lượng và giờ đo khác nhau; một lô thiếu lượng cùng bản sửa tới chậm thử thách quyền kiểm độc lập và đường kế nhiệm khi người giữ dấu nghỉ.",
       "tienTrien": "Chia sẻ dữ liệu qua phép so có giới hạn và bàn giao được kiểm lại; không cộng nguồn khác nơi, không lấy nghề in hay đọc sổ thay chứng nhận vận hành, không xóa di chứng và nghĩa vụ cũ."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Dấu đo qua mùa khác",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Sau khi sổ đối chiếu được bàn giao trong phạm vi đã xét, một bến nhỏ hỏi cách giữ nghĩa tên lượng khi đổi dụng cụ qua mùa ẩm. Nhóm phải xét quyền tiếp cận, chi phí bảo trì và phép thử tại chỗ trước khi nhận việc; một lần đọc lệch buộc người dùng chọn lại phần lịch có thể giữ.",
+      "tienTrien": "Chủ Ấn theo đúng phương pháp đã chứng nhận; kiểm lại dụng cụ và cấu hình trong điều kiện mới, giữ nguồn riêng hữu hạn, hao nhiệt, nơi nhận cuối và quyền từ chối cam kết chưa đủ lượng."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Người thay giữ quyền sửa",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Từ yêu cầu có người thay ở các lớp địa phương, nhóm thương lượng việc đào tạo có trả công và quyền sửa của người dùng. Một đợt gián đoạn lịch cùng bản hướng dẫn phát sai thử thách đường kế nhiệm, trong khi nghề in của Tầm, học phí của Ngạn và đời sống Xóm Rạn vẫn có nghĩa vụ riêng.",
+      "tienTrien": "Truyền nghề bằng thử độc lập và giới hạn trách nhiệm; đọc sổ không thay bằng vận hành, kế nhiệm cần sự thuận nhận cùng nguồn chi thật, không xóa di chứng hay gộp nguồn các bến."
     }
   ],
   "tap1": {
@@ -2311,6 +2327,66 @@ export const STORY_INFO = {
         "id": "chuong-350",
         "soChuong": 350,
         "tieuDe": "Người nhận bìa vẫn còn quyền hỏi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Phiên đọc không giữ chỗ người viết",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Dòng chú giải có người nhận sửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Khoản đến tay còn ghi phần đợi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Chiếc đo nằm ngoài quyền đọc sổ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Lần kiểm thứ hai gặp bản cũ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Ngày bàn tiếp không nhận thêm bìa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Phần quyền đi qua ngày hết hạn",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Giới hạn được giữ khi chiếc đo rời bến",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Người hỏi tìm được bàn sau cùng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Sổ còn mở ở những bàn riêng",
         "arc": "arc-12"
       }
     ]
