@@ -90,3 +90,18 @@ export const CHUONG = {
     "Khi buổi họp kết thúc, Khang nhắn rằng tuần sau anh được điều sang cửa hàng khác, rồi hỏi tối thứ bảy cô có muốn gặp anh mà không mang theo laptop không.",
   ],
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Minh Khang chỉnh bàn hướng dẫn dưới mái hiên cửa hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 27
+};
