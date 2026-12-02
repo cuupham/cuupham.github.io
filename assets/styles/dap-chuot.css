@@ -1,0 +1,136 @@
+.hud.dap-chuot-hud {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.game-hint.dap-chuot-hint {
+  display: block;
+}
+
+.dap-chuot-board,
+.dap-chuot-cover {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.375rem, 2vw, .75rem);
+  background: radial-gradient(ellipse at 50% 0, #3d644a, #243d37 75%);
+}
+
+.dap-chuot-board {
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  aspect-ratio: 1;
+  padding: clamp(.5rem, 3vw, 1rem);
+}
+
+.dap-chuot-cover {
+  position: absolute;
+  inset: 0;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  padding: 6% 13%;
+}
+
+.dap-chuot-hole {
+  position: relative;
+  min-width: 0;
+}
+
+button.dap-chuot-hole {
+  border: 1px solid #7a9b82;
+  border-radius: var(--control-radius);
+  padding: 0;
+  background: #41624c;
+  color: #fff;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+button.dap-chuot-hole:focus-visible {
+  outline: 2px solid #ffdf82;
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+.dap-chuot-hole-number {
+  position: absolute;
+  z-index: 1;
+  inset: .2rem auto auto .45rem;
+  font-size: var(--font-xs);
+  font-weight: 700;
+}
+
+.dap-chuot-hole::before,
+.dap-chuot-hole::after {
+  content: "";
+  position: absolute;
+  inset: auto 10% 12%;
+  height: 28%;
+  border-radius: 50%;
+}
+
+.dap-chuot-hole::before {
+  background: #201813;
+  box-shadow: inset 0 .18rem #6e4b37, 0 .18rem #b68462;
+}
+
+.dap-chuot-hole::after {
+  border-bottom: .18rem solid #b68462;
+  pointer-events: none;
+}
+
+.dap-chuot-mole-window {
+  position: absolute;
+  inset: 5% 14% 16%;
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  overflow: hidden;
+  border-radius: 0 0 48% 48% / 0 0 20% 20%;
+}
+
+.dap-chuot-mole {
+  position: relative;
+  width: 78%;
+  height: 88%;
+  border-radius: 50% 50% 28% 28%;
+  background:
+    radial-gradient(ellipse 5% 7% at 33% 46%, #211711 92%, transparent),
+    radial-gradient(ellipse 5% 7% at 67% 46%, #211711 92%, transparent),
+    radial-gradient(ellipse 10% 8% at 50% 58%, #5e352f 92%, transparent),
+    radial-gradient(ellipse 30% 28% at 50% 72%, var(--mole-muzzle) 96%, transparent),
+    var(--mole-fur);
+  box-shadow: inset -.25rem -.12rem 0 rgb(76 47 25 / .28);
+  transform: translateY(105%);
+  visibility: hidden;
+  --mole-fur: #bb825c;
+  --mole-muzzle: #f3c59d;
+  --mole-ear: #e9a591;
+}
+
+.dap-chuot-hole[data-mole] .dap-chuot-mole {
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.dap-chuot-hole[data-mole="gold"] .dap-chuot-mole {
+  --mole-fur: #ffcf56;
+  --mole-muzzle: #fff0ae;
+  --mole-ear: #ffec8b;
+}
+
+.dap-chuot-mole::before,
+.dap-chuot-mole::after {
+  content: "";
+  position: absolute;
+  top: 2%;
+  width: 30%;
+  height: 28%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, var(--mole-ear) 42%, var(--mole-fur) 48%);
+}
+
+.dap-chuot-mole::before { left: 0; }
+.dap-chuot-mole::after { right: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .dap-chuot-board .dap-chuot-mole {
+    transition: transform .1s ease-out;
+  }
+}
