@@ -5,6 +5,32 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sao-luu-tin-nhan-dien-thoai",
+    "title": "Sao lưu tin nhắn điện thoại: đổi máy không mất đoạn chat",
+    "date": "2026-12-03",
+    "category": "Công nghệ",
+    "excerpt": "Sao lưu và khôi phục tin nhắn khi đổi điện thoại. Xem cách chuyển SMS giữa iPhone và Android và kiểm tra đoạn chat cũ trước khi xóa máy.",
+    "slug": "bai-viet-sao-luu-tin-nhan-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=sao-luu-tin-nhan-dien-thoai",
+    "body": [
+      "<p>Hãy sao lưu tin nhắn trên máy cũ rồi khôi phục trong lúc thiết lập máy mới nếu cả hai dùng cùng hệ điều hành. Khi đổi giữa iPhone và Android, chỉ chuyển được một phần tin nhắn SMS. iMessage đã mã hóa không chuyển trực tiếp sang Android.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp hai điện thoại đặt cạnh nhau trên bàn gỗ, một màn hình hiện các bong bóng hội thoại trống, hai máy nối bằng cáp, ánh sáng ấm, không chữ và không logo\"><figcaption>Hai điện thoại nối cáp để chuyển tin nhắn.</figcaption></figure>",
+      "<h2>Sao lưu SMS trên Android</h2>",
+      "<p>Trên máy Android cũ, dùng tính năng sao lưu của Google để lưu SMS và MMS trước khi đổi máy. Tên các mục cài đặt trên Android và iPhone có thể khác đôi chút tùy phiên bản phần mềm và thiết bị.</p>",
+      "<ol><li>Trong Cài đặt, mở mục Google rồi vào Tất cả dịch vụ và chọn Sao lưu.</li><li>Bật Sao lưu bằng Google One.</li><li>Kiểm tra danh sách dữ liệu sao lưu có tin nhắn SMS và MMS, rồi chọn Sao lưu ngay.</li><li>Khi thiết lập máy Android mới, đăng nhập cùng tài khoản Google và chọn Khôi phục.</li></ol>",
+      "<h2>Đồng bộ tin nhắn qua iCloud</h2>",
+      "<p>Trên iPhone cũ, bật Sao lưu iCloud và đồng bộ Tin nhắn trong iCloud trước khi chuyển máy. Hãy giữ kết nối Wi-Fi trong lúc đồng bộ để lịch sử tin nhắn có thể tải lên iCloud trước khi bạn thiết lập iPhone mới.</p>",
+      "<ol><li>Mở Cài đặt, chạm vào tên bạn rồi chọn iCloud và bật Sao lưu iCloud.</li><li>Trong phần Ứng dụng sử dụng iCloud, mở Tin nhắn trong iCloud.</li><li>Bật Sử dụng trên iPhone này rồi chọn Đồng bộ hóa ngay.</li><li>Khi thiết lập iPhone mới, dùng cùng tài khoản Apple và chọn Khôi phục từ bản sao lưu iCloud.</li></ol>",
+      "<h2>Chuyển SMS giữa hai hệ</h2>",
+      "<p>Chuẩn bị chuyển lịch sử SMS ngay khi thiết lập máy mới. Nếu iPhone mới đã thiết lập xong, bạn có thể lưu riêng các tin quan trọng. Để dùng ứng dụng Chuyển sang iOS trong trường hợp đó, hãy xóa iPhone mới rồi thiết lập lại.</p>",
+      "<ul><li>Từ Android sang iPhone, dùng Chuyển sang iOS trong lúc thiết lập iPhone và chọn chuyển tin nhắn.</li><li>Từ iPhone sang Android, dùng ứng dụng Chuyển sang Android của Google hoặc kết nối hai máy bằng cáp USB trong lúc thiết lập.</li></ul>",
+      "<h2>Kiểm tra trước khi xóa máy</h2>",
+      "<p>Mở vài cuộc trò chuyện quan trọng trên máy mới và đối chiếu với lịch sử trên máy cũ. Nếu còn thiếu vài tin cần giữ, bạn có thể chuyển tiếp từng tin đến số mới hoặc địa chỉ email trước khi xóa hay đem đổi máy cũ.</p>",
+      "<h2>Sao lưu trước khi đổi máy</h2>",
+      "<p>Khi chuẩn bị chuyển dữ liệu, hãy <a href=\"/bai-viet/bai-viet.html?bai=sao-luu-danh-ba-dien-thoai\">sao lưu danh bạ điện thoại</a> cùng với lịch sử tin nhắn. Nếu cần thêm chỗ cho bản sao lưu, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dam-may\">dọn bộ nhớ đám mây</a> trước khi bắt đầu.</p>"
+    ]
+  },
+  {
     "id": "di-cho-cuoi-tuan",
     "title": "Đi chợ cuối tuần: mua gì cho cả tuần",
     "date": "2026-12-03",
