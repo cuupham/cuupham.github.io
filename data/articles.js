@@ -5,6 +5,34 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "sao-luu-anh-dien-thoai",
+    "title": "Sao lưu ảnh và dữ liệu trên điện thoại trước khi quá muộn",
+    "date": "2026-12-02",
+    "category": "Công nghệ",
+    "excerpt": "Bật sao lưu tự động và giữ thêm một bản ảnh quan trọng ngoài điện thoại. Thử mở dữ liệu từ thiết bị khác trước khi xóa máy cũ.",
+    "slug": "bai-viet-sao-luu-anh-dien-thoai",
+    "href": "/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai",
+    "body": [
+      "<p>Hãy bật sao lưu tự động ngay hôm nay và chép thêm ảnh quan trọng ra ổ ngoài. Thử mở ảnh từ thiết bị khác khi điện thoại vẫn còn trong tay. Nếu máy hỏng hoặc thất lạc, bạn sẽ biết mình có thể lấy lại dữ liệu ở đâu.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Editorial illustration of a smartphone showing family photo thumbnails, a USB cable connecting it to a laptop beside an external SSD, and a cloud icon with a matching photo thumbnail above the desk. No logos or text.\"><figcaption>Ảnh trên điện thoại, ổ ngoài và đám mây.</figcaption></figure>",
+      "<h2>Bản sao theo quy tắc 3-2-1</h2>",
+      "<p>Quy tắc 3-2-1 giúp bạn có đường lấy lại dữ liệu khi mất một nơi lưu. Thử áp dụng với album gia đình trước. Chép ảnh vào ổ ngoài rồi rút ổ ra để bản này nằm riêng với thư viện đang đồng bộ.</p>",
+      "<ul><li>Giữ ba bản của cùng dữ liệu, tính cả bản trên điện thoại.</li><li>Dùng ít nhất hai loại lưu trữ. Ví dụ, kết hợp bộ nhớ điện thoại với ổ cứng ngoài.</li><li>Để một bản ở nơi khác, chẳng hạn trên đám mây.</li></ul>",
+      "<h2>Sao lưu tự động trên Android</h2>",
+      "<p>Mở Google Photos và nhấn ảnh hồ sơ. Trong phần cài đặt ứng dụng, bật Sao lưu rồi kiểm tra tài khoản nhận ảnh. Nếu cần giữ ảnh chụp màn hình hoặc ảnh từ ứng dụng nhắn tin, hãy chọn thêm các thư mục tương ứng.</p>",
+      "<p>Với dữ liệu thiết bị, tìm mục Sao lưu trong phần Google của Cài đặt và bật sao lưu tự động. Mở Chi tiết sao lưu để xem máy đã lưu những gì. Một số ứng dụng chỉ khôi phục được một phần dữ liệu, nên hãy kiểm tra cách chuyển dữ liệu của ứng dụng bạn cần.</p>",
+      "<h2>Sao lưu tự động trên iPhone</h2>",
+      "<p>Trong Cài đặt, chạm vào tên bạn rồi mở iCloud. Vào Sao lưu iCloud và bật sao lưu cho iPhone này. Để máy tự sao lưu, hãy đáp ứng các điều kiện sau.</p>",
+      "<ul><li>Cắm sạc.</li><li>Kết nối Wi-Fi.</li><li>Khóa màn hình.</li></ul>",
+      "<p>Nếu dùng Ảnh iCloud, ảnh được đồng bộ riêng với bản sao lưu thiết bị. Xóa ảnh trong thư viện đang đồng bộ có thể làm ảnh biến mất trên các thiết bị khác cùng tài khoản. Hãy tải ảnh muốn giữ về máy tính rồi chép ra ổ ngoài.</p>",
+      "<h2>Kiểm tra trước khi xóa máy</h2>",
+      "<p>Trước khi bán hoặc cho máy, hãy chuyển dữ liệu sang máy mới và kiểm tra những gì cần dùng. Nếu mất máy, dùng một thiết bị khác để truy cập bản sao đám mây bằng tài khoản đã dùng để sao lưu.</p>",
+      "<ol><li>Xem trạng thái hoàn tất trong Google Photos và đối chiếu chi tiết sao lưu Android hoặc thời điểm sao lưu iCloud gần nhất.</li><li>Mở vài ảnh và phát thử một video từ thiết bị khác. Kiểm tra cả tệp đã chép ra ổ ngoài.</li><li>Sau khi kiểm tra dữ liệu đã chuyển, dùng chức năng xóa toàn bộ dữ liệu theo hướng dẫn của hãng trước khi giao máy.</li></ol>",
+      "<h2>Bắt đầu với ảnh quan trọng</h2>",
+      "<p>Chọn một album bạn muốn giữ lâu dài, sao lưu rồi thử mở ảnh trên máy tính. Bạn có thể đọc thêm <a href=\"/bai-viet/bai-viet.html?bai=chup-anh-dien-thoai\">hướng dẫn chụp ảnh bằng điện thoại</a> cho lần chụp tới.</p>"
+    ]
+  },
+  {
     "id": "tri-nho-va-cau-chuyen",
     "title": "Trí nhớ và câu chuyện: vì sao chúng ta hay quên",
     "date": "2026-12-02",
@@ -657,9 +685,9 @@ export const ARTICLES = [
     "slug": "bai-viet-9-truyen-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
     "body": [
-      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 750 chương. Cả 9 truyện đều đang ra: 6 truyện có 1 tập, 2 truyện có 8 tập, 1 truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
+      "<p>Kho truyện Tobirift hiện có 9 truyện với tổng cộng 750 chương. Cả 9 truyện đều đang ra: sáu truyện có 1 tập, hai truyện có 8 tập, một truyện có 9 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Nine fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 9 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">Cả 9 truyện đều đang ra — 6 truyện 1 tập, 2 truyện 8 tập, 1 truyện 9 tập.</aside>",
+      "<aside class=\"callout\">Cả 9 truyện đều đang ra — sáu truyện 1 tập, hai truyện 8 tập, một truyện 9 tập.</aside>",
       "<h2>Chọn truyện hợp gu</h2>",
       "<p>Chín truyện, tám thể loại — mỗi truyện một câu chuyện riêng.</p>",
       "<ul><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
