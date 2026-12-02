@@ -5,7 +5,11 @@
  */
 const REVEAL_CLASS = 'reveal';
 const VISIBLE_CLASS = 'is-visible';
-const REVEAL_THRESHOLD = 0.15;
+// Threshold 0: a tall [data-reveal] target (e.g. the /bai-viet/ main, ~7900px
+// with 75+ articles) never reaches a higher threshold — only ~10% of it fits
+// in the viewport, and scrolling does not change that ratio — so it would
+// stay at opacity 0 forever. Any visible sliver is enough to reveal it.
+const REVEAL_THRESHOLD = 0;
 const REVEAL_ROOT_MARGIN = '0px 0px -8% 0px';
 
 export function initReveal() {
