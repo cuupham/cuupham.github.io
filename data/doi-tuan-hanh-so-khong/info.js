@@ -2459,6 +2459,36 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Giữ một chỗ trước mùa tiếp",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Chỗ đặt vò trong ngày tháo giá",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Thanh gỗ không vừa bản cũ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Vệt nước trở về đúng rãnh",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Chiếc vò thay tới sau tờ nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tiền công tới trước lần mở cổng",
+        "arc": "arc-13"
       }
     ]
   }
