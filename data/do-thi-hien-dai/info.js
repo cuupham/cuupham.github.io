@@ -8,6 +8,9 @@ export const STORY_INFO = {
     { id: 'minh-khang', ten: 'Minh Khang', vaiTro: 'Phụ trách vận hành chuỗi cà phê' },
     { id: 'thao-vy', ten: 'Thảo Vy', vaiTro: 'Bạn cùng phòng của Mai Anh, kế toán công ty phân phối' },
     { id: 'quang-huy', ten: 'Quang Huy', vaiTro: 'Trưởng bộ phận khách hàng, quản lý trực tiếp của Mai Anh' },
+    { id: 'ha', ten: 'Hà', vaiTro: 'Giám đốc công ty truyền thông, duyệt giai đoạn thử phụ trách nhóm của Mai Anh' },
+    { id: 'dung', ten: 'Dung', vaiTro: 'Quản lý ca tại cửa hàng Minh Khang được điều sang' },
+    { id: 'linh', ten: 'Linh', vaiTro: 'Nhân viên thiết kế làm việc trong nhóm của Mai Anh' },
   ],
   timeline: [
     { moc: 'Sáu tháng trước Tập 1', suKien: 'Mai Anh được giao thử việc ở vị trí phụ trách khách hàng chính, nhưng mức tăng lương vẫn chưa được chốt.' },
