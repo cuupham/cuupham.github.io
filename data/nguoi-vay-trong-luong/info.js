@@ -2252,6 +2252,36 @@ export const STORY_INFO = {
         "soChuong": 340,
         "tieuDe": "Đường về ghi ở mặt sau",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-341",
+        "soChuong": 341,
+        "tieuDe": "Số hàng còn trên móc",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-342",
+        "soChuong": 342,
+        "tieuDe": "Chiếc thước quay đầu",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-343",
+        "soChuong": 343,
+        "tieuDe": "Buổi chiều còn đèn",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-344",
+        "soChuong": 344,
+        "tieuDe": "Mối dây sau một tuần",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-345",
+        "soChuong": 345,
+        "tieuDe": "Khoảng chờ được trả công",
+        "arc": "arc-12"
       }
     ]
   }
