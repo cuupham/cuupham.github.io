@@ -1,7 +1,8 @@
+import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
   id: 'trinh-tham-bi-an',
   tieuDe: "Khoản Chi Cho Người Chết",
-  trangThai: 'dang-ra',
+  trangThai: TRANG_THAI.DANG_RA,
   nhanVat: [
     { id: "le-hoai-an", ten: "Lê Hoài An", vaiTro: "Điều tra viên phụ trách vụ án" },
     { id: "tran-quoc-huy", ten: "Trần Quốc Huy", vaiTro: "Trưởng phòng tài chính" },
@@ -34,7 +35,7 @@ export const STORY_INFO = {
   tap1: {
     id: 'tap-1',
     tenTap: 'Tập 1',
-    trangThai: 'dang-ra',
+    trangThai: TRANG_THAI.DANG_RA,
     cacChuong: [
       { id: "chuong-1", soChuong: 1, tieuDe: "Người nằm dưới chiếu nghỉ" },
       { id: "chuong-2", soChuong: 2, tieuDe: "Tấm thẻ lên tầng sáu" },
@@ -56,6 +57,11 @@ export const STORY_INFO = {
       { id: "chuong-18", soChuong: 18, tieuDe: "Người được trả công im lặng" },
       { id: "chuong-19", soChuong: 19, tieuDe: "Giới hạn của lời nhận" },
       { id: "chuong-20", soChuong: 20, tieuDe: "Những gì còn giữ được" },
+      {"id": "chuong-21", "soChuong": 21, "tieuDe": "Bản dựng cuối cùng"},
+      {"id": "chuong-22", "soChuong": 22, "tieuDe": "Tên Quân trên tờ giấy sạch"},
+      {"id": "chuong-23", "soChuong": 23, "tieuDe": "Chiếc túi trả về"},
+      {"id": "chuong-24", "soChuong": 24, "tieuDe": "Phần thiệt hại có thật"},
+      {"id": "chuong-25", "soChuong": 25, "tieuDe": "Trước giờ mở cửa"},
     ],
   },
 };
