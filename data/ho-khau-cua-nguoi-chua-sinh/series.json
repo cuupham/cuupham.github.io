@@ -46,6 +46,11 @@
       "id": "nghi",
       "ten": "Nghi",
       "vaiTro": "Công nhân đóng hộp theo ca; tự mang thông báo suất cư trú dự kiến tới quầy, chọn gửi ý kiến không nhận"
+    },
+    {
+      "id": "lieu",
+      "ten": "Liễu",
+      "vaiTro": "Người vá ô, cư trú dãy sát bến xe cũ; tự giới hạn phạm vi khảo sát và lời khai"
     }
   ],
   "timeline": [
@@ -124,6 +129,10 @@
     {
       "moc": "Ngày 70–74, chương 86–90",
       "suKien": "Nhận biện pháp tạm không dùng mới hai mã, đối thực hiện; xác định giới hạn căn cứ hồ sơ cũ và đường xét tiếp. Túc nhận hướng dẫn, chưa xin suất ăn hay sửa quan hệ."
+    },
+    {
+      "moc": "Ngày 75–79, chương 91–95",
+      "suKien": "Nhận việc phòng Liễu thiếu ở mép bản in; đối tờ ghép, thay bản làm việc và ghi người có mặt trong lượt đo. Túc từ chối làm chứng về bến cũ lúc này; chưa sửa quan hệ."
     }
   ],
   "quanHe": [
