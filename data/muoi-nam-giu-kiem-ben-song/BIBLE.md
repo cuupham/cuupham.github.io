@@ -20,3 +20,10 @@ custody-ch10: sword36/list/copper and chest under recorded official custody; dup
 hook-ch11: courier brings Bồng conditional package key+unnamed port at endch10; MUST verify sender/route/condition knowledge before trusting; actual murder and arson unresolved; next travel only after care+custody arrangements; no replacing court inquiry with duel
 ending-lock: chapter420 final, exactly10years from ch1; no outline extension; preserve separate wreck-relative calendar; future medical outcomes only as planned series.json, not ch10 present facts
 calendar-guard: flood-relative year labels vary in witness speech; wreck date=12thChạp nine calendar years ago, tenth by court calendar; no precise flood-date canon yet; do not infer murder time from corpse discovery
+
+checkpoint-ch15: day12; ch11 day9 courierLợi provenance checked; ch12 same day Cát/Bách contradictions not verdict; ch13-14 day11 tripLau; ch15 day12 return soreness, no sword clearance.
+new-cast: Lợi=trạmbắc courier; Hảo=buồmquán bếnLau custodian; Túc=côngđường scribe; Dậu=cói boatowner; Mận=bãigỗ phu pending statement; ĐàmThoan=bãigỗ supervisor, whereabouts southbank unverified.
+package-chain: Bồng→Hảo11days beforech11→Lợi eveningday7→Vạcday8; condition asked locally after arrival, no foreknowledge. Hảo independent trạm letter matches key defect. Key opens smallblue di vật chest distinct limchest.
+Lau-evidence: Bồng notebook payments+unsignedThoan receipt “phầncònlại saukhilấybaocũ”; cloth patch note4deletednames,2ticks inclMộc, “hỏiTrực chuyện bãisúvỡ”; no interpretation. Dậu carriage receipt dual copies matches dayminus2beforech1, longbao not proven sword.
+custody15: smallchest/di vật sealed Túc→côngđường; family entitlement pending, no seized private originals atThuThủy; originalsword36/copper/limchest unchanged official custody. Hảo bowl entrustedĐộ for burial placement pending permission.
+hook16: Mận saw cart journey eveningch1, interview pending; Trực requestedch10 not arrived; Thoan no arrest yet; no death/arson culprit conclusion; Túc recordLau confirmed Hảo visitor day6currentmonth only, no positiveThoanIDbykiln.
