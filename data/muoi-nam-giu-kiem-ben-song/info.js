@@ -1087,6 +1087,36 @@ export const STORY_INFO = {
         "soChuong": 145,
         "tieuDe": "Giờ hết hạn được viết lại",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Hai lượt lửa, một giới hạn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Than không đi cùng lời nhận nữa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Cái vòng bị tháo ở ba nơi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Vật rời khỏi chỗ giữ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Lửa dành cho một lưỡi cuốc",
+        "arc": "arc-05"
       }
     ]
   }
@@ -1096,4 +1126,4 @@ STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
