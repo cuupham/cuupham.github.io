@@ -1,0 +1,61 @@
+.hung-sao-game { width: min(100%, 30rem); }
+.hung-sao-game .game-hint { display: block; }
+.hung-sao-hud [data-urgent] { color: var(--accent); }
+
+@media (min-width: 36rem) {
+  .hung-sao-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.hung-sao-sky {
+  display: block;
+  width: 100%;
+  height: auto;
+  background:
+    radial-gradient(circle at 13% 14%, #a7bcdf 1px, transparent 2px),
+    radial-gradient(circle at 79% 12%, #adc4eb 1px, transparent 2px),
+    radial-gradient(circle at 33% 32%, #8ea5ce 1px, transparent 2px),
+    radial-gradient(circle at 65% 46%, #8ea5ce 1px, transparent 2px),
+    radial-gradient(circle at 18% 66%, #7e95c0 1px, transparent 2px),
+    radial-gradient(circle at 89% 74%, #7e95c0 1px, transparent 2px),
+    linear-gradient(#0c1530, #1c3359);
+}
+
+.hung-sao-sky:focus-visible { outline: 2px solid #b7e7ff; outline-offset: -3px; }
+.hung-sao-game [data-phase="playing"] .hung-sao-sky { touch-action: none; cursor: grab; }
+.hung-sao-game [data-phase="playing"] .hung-sao-sky:active { cursor: grabbing; }
+
+.hung-sao-cover {
+  position: relative;
+  width: min(70%, 12rem);
+  aspect-ratio: 2 / 1;
+}
+
+.hung-sao-cover i { position: absolute; display: block; width: 16%; aspect-ratio: 1; }
+
+.hung-sao-cover i:nth-child(-n+3) {
+  background: #ffdb78;
+  clip-path: polygon(50% 0, 64% 32%, 100% 38%, 74% 64%, 81% 100%, 50% 83%, 19% 100%, 26% 64%, 0 38%, 36% 32%);
+}
+
+.hung-sao-cover i:nth-child(1) { top: 8%; left: 12%; transform: rotate(-14deg); }
+.hung-sao-cover i:nth-child(2) { top: 33%; left: 41%; width: 12%; transform: rotate(13deg); }
+.hung-sao-cover i:nth-child(3) { top: 3%; right: 14%; transform: rotate(18deg); }
+
+.hung-sao-cover i:nth-child(4) {
+  top: 48%;
+  right: 10%;
+  width: 12%;
+  background: linear-gradient(145deg, #a8b4cc 42%, #67758f 43%);
+  clip-path: polygon(26% 4%, 73% 0, 100% 40%, 88% 81%, 47% 100%, 7% 76%, 0 40%);
+}
+
+.hung-sao-cover i:last-child {
+  bottom: 0;
+  left: 32%;
+  width: 32%;
+  aspect-ratio: 3 / 1;
+  background:
+    linear-gradient(#b7e7ff 25%, transparent 25%),
+    repeating-linear-gradient(90deg, #65b1dc 0 18%, #4c97c4 18% 22%);
+  clip-path: polygon(0 0, 100% 0, 83% 100%, 17% 100%);
+}
