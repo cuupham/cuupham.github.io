@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trước khi về, Lưu tìm lại chiếc mõ dưới gốc chuối. Mép gỗ sứt to, sợi dây cầm mắc đầy gai. Kha đứng cạnh nhặt hộ một mảnh, nói cậu đã làm đúng khi gọi người. Lưu thú nhận mình vẫn định đuổi. “Định thì chưa thành,” Kha đáp, mắt nhìn cánh tay băng. Trên đường về, cậu thấy thầy bước chậm hơn thường lệ, môi mím sau mỗi hơi thở. Lưu cầm hộ đèn bằng tay trái, không hỏi chuyện kiếm thuật nữa. Sáng mai họ có hai cuốn sổ cần đối chiếu, một người phải sửa lời khai và cả một trạm đò phải sửa lại vách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu gõ mõ gọi người, khói bốc trên mái trạm đò, kẻ châm lửa bật dậy bên bình đất vỡ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

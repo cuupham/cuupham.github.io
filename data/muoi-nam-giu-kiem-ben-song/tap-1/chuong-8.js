@@ -13,3 +13,18 @@ export const CHUONG = {
     "Họ rời kho lúc nắng tắt. Bà Sồi đi bên Nứa, mua cho em một cái bánh mà em cứ giữ trong tay chưa cắn. Lưu muốn xin lỗi vì đã kéo em vào chuyện người lớn, nhưng Nứa hỏi trước rằng ngày mai có còn được giao cơm không. Từ Cát đã đuổi em. Nghiêm bảo nhà Thu Thủy cần người đưa biên nhận vài ngày, trả đúng công, không sai theo dõi ai. Em gật ngay, rồi mới ăn bánh. Trong sân kho phía sau, lính vẫn canh chiếc hòm rỗng, vật đầu tiên từ chuyến đò cũ còn được tìm thấy trên bờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu giơ nắp hòm chắn lưỡi dao róc cá, Miên đẩy Nứa vào sau bức tường thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
