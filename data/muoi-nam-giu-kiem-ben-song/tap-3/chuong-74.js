@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi ngủ, Miên ra lấy ghế. Người đàn bà giữ ghế trong phòng, xin mượn thêm một đêm vì chồng ngồi đỡ ho hơn nằm thấp. Cô gật, không bước vào xem thay Yến. Trở lại hiên, cô thấy ghế mình trống một chỗ. Lưu ngồi xuống bậc để cô dùng chiếc còn lại, kể sáng mai sẽ hỏi Hạc điều đầu tiên là ông nhận chiếc hòm trong tình trạng nào. Cô nghe, hai bàn chân đau được duỗi ra, biết có những ranh giới giữ được người gần nhau lâu hơn một lời hứa làm hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên tới nhà Yến cho buổi học thứ năm, thấy người đàn bà ở trọ cùng dãy đợi trước cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

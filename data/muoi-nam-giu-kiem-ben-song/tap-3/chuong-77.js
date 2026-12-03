@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, cậu tới đầu cầu thấy bà bán trứng chưa về. Bà hỏi mai có đi được không. Lưu nói phải chờ bảng mở lại cùng điều kiện nước, dự kiến sau khi giấy niêm đủ hai bờ. Bà thở dài, rồi hỏi mua vé ở quầy nào. Cậu chỉ đúng quầy chung đếm, không nói mình đã giành được bến cho bà. Qua khe cửa trạm, Bạc đang gấp bản của mình để đem gặp chủ nợ; cái giá của một giờ mở bến vẫn cần ông chịu phần việc của ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phòng trạm chật người trước buổi xét, Tòng đặt ba câu hỏi lên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

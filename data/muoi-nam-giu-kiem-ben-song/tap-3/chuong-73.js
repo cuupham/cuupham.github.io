@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lưu cất tờ chia khoản cạnh giấy hẹn Hạc. Cả hai đều có những ô chưa điền được, song không phải cùng một loại trống. Một bên cần con số và sự chấp thuận của người trả tiền; bên kia cần ký ức của người chịu ngồi kể. Cậu thôi cố giải mọi việc trong một đêm. Ngoài hiên, dây phơi đã được cuộn lên khỏi nền ẩm, vẫn thuộc đội bắc, vẫn cần một người chịu mở nút vào sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bạc đem dây dự phòng ra quầy, đặt cạnh tờ vay tiền có hai người làm chứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

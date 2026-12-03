@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, cậu cất thanh gỗ tập vẫn chưa được dùng xa khỏi đầu giường để khỏi thử tay mỗi lúc tỉnh. Khoảng trống cạnh giường dành cho ghế kê, trông như một sự nhượng bộ rất nhỏ. Miên mang lịch học mới treo lên, có cả ngày nghỉ. Ngoài bến, chiếc đò cuối không thuộc ca bậc thấp đi qua tối chậm. Một tháng mới chưa hứa họ sẽ khỏe hay đủ tiền hơn, chỉ cho mỗi người một kỳ hạn rõ để lựa chọn, thay vì kéo dài đời mình bằng những câu cứ đợi thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu tới nhà Yến xem lại tay, bà hỏi cơn ran gần nhất, kiểm cảm giác và cử động.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

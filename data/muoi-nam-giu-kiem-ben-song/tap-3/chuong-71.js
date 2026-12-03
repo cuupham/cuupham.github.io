@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy Lưu thêm khoản tập đỡ vào sổ riêng. Phần tiền còn lại ít đi, nhưng cậu đã biết sáng mai nhờ ai và nhờ đến đâu. Ở cuối thư mời Hạc, cậu để một dòng trống cho điều kiện trả lời. Trước kia cậu thường nghĩ một nhân chứng được tìm thấy là một cánh cửa phải mở. Giờ cậu chưa biết sau cánh cửa có gì, và bắt đầu hiểu người ở trong cũng có quyền hỏi ai đang gõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cẩn mang đòn gánh tới trọ trước giờ hẹn, Lưu mời anh ngồi xuống nói chuyến mình có thể đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
