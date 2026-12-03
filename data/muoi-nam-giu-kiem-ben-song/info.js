@@ -1717,6 +1717,72 @@ export const STORY_INFO = {
         "arc": "arc-08"
       }
     ]
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Người kế vị và người làm chứng",
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Người thợ chưa nhận mái nhà",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Cuốn sách trả trước bữa cơm",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Đơn xin nhẹ tội chưa có người ký",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Người rời bàn bào trước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Phần lời người thợ muốn bỏ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Mùi vỏ quýt trong phòng đọc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Hai phía cùng muốn nghe trước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Cánh cửa mở từ bên trong",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Chuyến xe chưa nhấc bàn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Một bát canh không đứng tên ai",
+        "arc": "arc-09"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1728,3 +1794,4 @@ STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
