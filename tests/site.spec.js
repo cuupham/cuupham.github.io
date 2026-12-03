@@ -246,9 +246,25 @@ test('story query URLs advertise the same canonical pages and covers as the regi
     await openPage(page, `/truyen/story.html?id=${story.id}`);
     await expect(page.locator('#story-title')).toHaveText(story.tieuDe);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${productionOrigin}/${story.trangChiTiet}`);
-    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', `${productionOrigin}/${story.bia}`);
-    const srcset = await page.locator('#story-hero .story-cover-img').getAttribute('srcset');
-    expect(srcset).toContain(`/assets/images/covers/${story.id}-512.webp 512w`);
+    if (story.bia) {
+      await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', `${productionOrigin}/${story.bia}`);
+      for (const dimension of ['width', 'height']) {
+        if (story.biaMeta?.[dimension]) {
+          await expect(page.locator(`meta[property="og:image:${dimension}"]`))
+            .toHaveAttribute('content', String(story.biaMeta[dimension]));
+        } else {
+          await expect(page.locator(`meta[property="og:image:${dimension}"]`)).toHaveCount(0);
+        }
+      }
+      const srcset = await page.locator('#story-hero .story-cover-img').getAttribute('srcset');
+      if (story.biaMeta?.variants) {
+        expect(srcset).toContain(`/assets/images/covers/${story.id}-512.webp 512w`);
+      }
+    } else {
+      await expect(page.locator('meta[property^="og:image"]')).toHaveCount(0);
+      await expect(page.locator('#story-hero .story-cover img')).toHaveCount(0);
+      await expect(page.locator('#story-hero .story-cover > span')).toBeVisible();
+    }
   }
 });
 
