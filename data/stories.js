@@ -57,7 +57,7 @@ export const STORIES = [
       }
     ]
   },
-  "trangThai": TRANG_THAI.DANG_RA
+  "trangThai": TRANG_THAI.HOAN_THANH
 },
   {
     id: 'doi-chong',
