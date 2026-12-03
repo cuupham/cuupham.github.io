@@ -2826,11 +2826,41 @@ export const STORY_INFO = {
         "soChuong": 415,
         "tieuDe": "Tên Nứa trên bảng tuyến",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Chỗ ngồi Miên tự chọn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Cửa đủ rộng cho một đời thường",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Kho công không mang tên người thắng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Về ở, vẫn được nói dừng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Mười năm giữ kiếm bên sông",
+        "arc": "arc-14"
       }
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
@@ -2844,4 +2874,4 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap14.trangThai = TRANG_THAI.HOAN_THANH;
