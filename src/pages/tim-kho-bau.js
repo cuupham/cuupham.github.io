@@ -1,0 +1,235 @@
+import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { initReveal } from '../features/reveal/reveal.js';
+
+initThemeToggle();
+initReveal();
+
+const STORAGE_KEY = 'tobirift:tim-kho-bau:best';
+const SIZE = 8;
+const CHEST_COUNT = 5;
+const MAX_DIGS = 20;
+const CHEST_POINTS = 100;
+const HINTS = {
+  hot: { label: 'Nóng', detail: 'Rương gần nhất cách 1 ô.' },
+  warm: { label: 'Ấm', detail: 'Rương gần nhất cách 2 ô.' },
+  cold: { label: 'Lạnh', detail: 'Rương gần nhất cách ít nhất 3 ô.' },
+};
+const DIRECTIONS = {
+  ArrowUp: [-1, 0],
+  ArrowDown: [1, 0],
+  ArrowLeft: [0, -1],
+  ArrowRight: [0, 1],
+};
+
+const board = document.querySelector('#board');
+const playArea = document.querySelector('#play-area');
+const overlay = document.querySelector('#game-overlay');
+const gameStatus = document.querySelector('#game-status');
+const summary = document.querySelector('#game-summary');
+const roundStatus = document.querySelector('#round-status');
+const startButton = document.querySelector('#start');
+const restartButton = document.querySelector('#restart');
+const scoreOutput = document.querySelector('#score');
+const foundOutput = document.querySelector('#found');
+const digsOutput = document.querySelector('#digs');
+const bestOutput = document.querySelector('#best');
+
+const cells = Array.from({ length: SIZE * SIZE }, (_, index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.dataset.index = index;
+  return button;
+});
+board.append(...cells);
+
+let hiddenChests = new Set();
+let best = loadBest();
+let found = 0;
+let digs = MAX_DIGS;
+let selected = 0;
+let audio;
+
+function loadBest() {
+  try {
+    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    if (Number.isSafeInteger(saved) && saved >= 0) return saved;
+  } catch {}
+  return 0;
+}
+
+function updateHud() {
+  scoreOutput.value = String(found * CHEST_POINTS);
+  foundOutput.value = `${found} / ${CHEST_COUNT}`;
+  digsOutput.value = String(digs);
+  bestOutput.value = String(best);
+}
+
+function updateBest() {
+  const saved = loadBest();
+  best = Math.max(best, saved, found * CHEST_POINTS);
+  if (best > saved) {
+    try {
+      localStorage.setItem(STORAGE_KEY, String(best));
+    } catch {}
+  }
+}
+
+function openAudio() {
+  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  if (!AudioContext) return;
+  try {
+    audio ??= new AudioContext();
+    if (audio.state === 'suspended') void audio.resume().catch(() => {});
+  } catch {}
+}
+
+function beep(from, to, duration, delay = 0) {
+  if (audio?.state !== 'running') return;
+  const start = audio.currentTime + delay;
+  const end = start + duration;
+  const oscillator = audio.createOscillator();
+  const gain = audio.createGain();
+  oscillator.type = 'triangle';
+  oscillator.frequency.setValueAtTime(from, start);
+  oscillator.frequency.exponentialRampToValueAtTime(to, end);
+  gain.gain.setValueAtTime(.06, start);
+  gain.gain.exponentialRampToValueAtTime(.001, end);
+  oscillator.connect(gain).connect(audio.destination);
+  oscillator.start(start);
+  oscillator.stop(end);
+}
+
+function placeChests() {
+  const positions = cells.map((_, index) => index);
+  for (let index = 0; index < CHEST_COUNT; index += 1) {
+    const other = index + Math.floor(Math.random() * (positions.length - index));
+    [positions[index], positions[other]] = [positions[other], positions[index]];
+  }
+  return new Set(positions.slice(0, CHEST_COUNT));
+}
+
+function column(index) {
+  return index % SIZE;
+}
+
+function row(index) {
+  return Math.floor(index / SIZE);
+}
+
+function markCell(index, state, label, text = '') {
+  const cell = cells[index];
+  cell.dataset.state = state;
+  cell.textContent = text;
+  cell.setAttribute('aria-label', `Hàng ${row(index) + 1}, cột ${column(index) + 1}. ${label}`);
+  cell.setAttribute('aria-disabled', String(state !== 'covered'));
+}
+
+function resetBoard() {
+  cells.forEach((cell, index) => {
+    markCell(index, 'covered', 'Chưa đào.');
+    cell.tabIndex = -1;
+  });
+}
+
+function selectCell(index) {
+  cells[selected].tabIndex = -1;
+  selected = index;
+  cells[selected].tabIndex = 0;
+  cells[selected].focus({ preventScroll: true });
+}
+
+function startRound() {
+  openAudio();
+  hiddenChests = placeChests();
+  found = 0;
+  digs = MAX_DIGS;
+  best = Math.max(best, loadBest());
+  resetBoard();
+  updateHud();
+
+  playArea.dataset.phase = 'playing';
+  board.inert = false;
+  overlay.hidden = true;
+  roundStatus.textContent = 'Đang chơi. Chọn một ô để đào.';
+  selectCell(0);
+}
+
+function finishRound(won) {
+  playArea.dataset.phase = 'finished';
+  for (const cell of cells) cell.setAttribute('aria-disabled', 'true');
+  for (const index of hiddenChests) {
+    markCell(index, 'revealed', 'Rương chưa tìm thấy.');
+  }
+
+  if (won) {
+    beep(780, 1320, .35, .16);
+    gameStatus.textContent = 'Bạn thắng!';
+    summary.textContent = `Bạn tìm đủ ${CHEST_COUNT} rương và ghi ${found * CHEST_POINTS} điểm.`;
+  } else {
+    beep(380, 135, .35, .16);
+    gameStatus.textContent = 'Hết lượt đào!';
+    summary.textContent = `Bạn tìm được ${found} / ${CHEST_COUNT} rương. Viền đứt đánh dấu rương còn giấu.`;
+  }
+  roundStatus.textContent = `${gameStatus.textContent} ${summary.textContent}`;
+  startButton.hidden = true;
+  restartButton.hidden = false;
+  overlay.hidden = false;
+  restartButton.focus();
+}
+
+function dig(index) {
+  if (cells[index].dataset.state !== 'covered') return;
+  openAudio();
+
+  if (hiddenChests.delete(index)) {
+    found += 1;
+    updateBest();
+    markCell(index, 'found', 'Đã tìm thấy rương.');
+    roundStatus.textContent = `Tìm được rương! +${CHEST_POINTS} điểm. Đã tìm ${found} / ${CHEST_COUNT} rương.`;
+    beep(540, 910, .14);
+  } else {
+    digs -= 1;
+    const distance = Math.min(...Array.from(hiddenChests, chest =>
+      Math.abs(row(chest) - row(index)) + Math.abs(column(chest) - column(index))
+    ));
+    const state = distance === 1 ? 'hot' : distance === 2 ? 'warm' : 'cold';
+    const hint = HINTS[state];
+    markCell(index, state, `${hint.label}. ${hint.detail}`, hint.label);
+    roundStatus.textContent = `${hint.label}! ${hint.detail} Còn ${digs} lượt đào.`;
+    beep(280, 170, .14);
+  }
+
+  updateHud();
+  if (found === CHEST_COUNT) finishRound(true);
+  else if (digs === 0) finishRound(false);
+}
+
+startButton.addEventListener('click', startRound);
+restartButton.addEventListener('click', startRound);
+
+board.addEventListener('click', event => {
+  const cell = event.target.closest('button');
+  if (!cell || playArea.dataset.phase !== 'playing') return;
+  const index = Number(cell.dataset.index);
+  selectCell(index);
+  dig(index);
+});
+
+board.addEventListener('keydown', event => {
+  if (event.repeat && (event.key === 'Enter' || event.key === ' ')) {
+    event.preventDefault();
+    return;
+  }
+  if (!Object.hasOwn(DIRECTIONS, event.key)) return;
+  event.preventDefault();
+  const [vertical, horizontal] = DIRECTIONS[event.key];
+  const nextRow = row(selected) + vertical;
+  const nextColumn = column(selected) + horizontal;
+  if (nextRow >= 0 && nextRow < SIZE && nextColumn >= 0 && nextColumn < SIZE) {
+    selectCell(nextRow * SIZE + nextColumn);
+  }
+});
+
+resetBoard();
+board.inert = true;
+updateHud();
