@@ -155,7 +155,7 @@ export const STORY_INFO = {
       "ten": "Những chuyến thư qua mùa",
       "tuChuong": 391,
       "denChuong": 420,
-      "suKien": "Các bến cao và cộng đồng dưới nền điều chỉnh lịch trao đổi khi mùa đổi, giữ dịch vụ thiết yếu cùng quyền từ chối hàng thêm; những cuộc thăm và việc truyền nghề đi qua lựa chọn riêng, nguồn thực và thời tiết. Chương 420 khép truyện: các kỳ dịch vụ đã nhận có người chịu trách nhiệm, nguồn và hạn rõ; Rêu kết thúc phần học đã được đánh giá đúng phạm vi, Miên chọn đời sống riêng bên Du và giữ thư nhà với Sen. Tưởng nhớ Kha bằng những việc hữu hạn; không hồi sinh, không mở hành trình hay tuyến truyện tiếp.",
+      "suKien": "Các bến cao và cộng đồng dưới nền giữ lịch thiết yếu bằng ủy nhiệm, nguồn thực, người đủ nghề và hạn rõ; quầy nguồn khép kỳ, hồ sơ bàn giao nơi bảo quản, lối hẹp tiếp tục đóng có người giữ tài sản. Rêu hoàn tất phần học đã được đánh giá và khép hợp đồng ghi chuyển, chưa học hay nhận quyền nghề mới. Miên giữ nhà riêng, những bữa tự chọn với Du và thư nhà thực nhận từ Sen còn sống trên Bãi Vành. Chương 420 khép truyện bằng đời sống đã chọn, tưởng nhớ Kha và Trầm đã mất; không hồi sinh, không mở tuyến truyện tiếp.",
       "tienTrien": "Kiểm hiện trạng, bảo trì và ủy nhiệm riêng từng nơi; không ép hạ đảo, không bảo đảm mọi mùa, không chuyển nợ cơ thể hay biến di sản thành quyền phép mới."
     }
   ],
@@ -2730,22 +2730,52 @@ export const STORY_INFO = {
         "soChuong": 415,
         "tieuDe": "Những khoản đã nhận lại",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Bác ngồi nơi nắng tới",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Bữa cơm không cần chờ dấu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Hai bờ của một lịch trực",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Ngăn thư được giữ riêng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Sức nặng đặt xuống",
+        "arc": "arc-14"
       }
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap14.trangThai = TRANG_THAI.HOAN_THANH;
