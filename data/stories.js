@@ -39,6 +39,19 @@ export const STORIES = [
     "tap-9"
   ],
   "trangChiTiet": "truyen/muoi-nam-giu-kiem-ben-song.html",
+  anhDauTrang: {
+    "path": "assets/images/headers/muoi-nam-giu-kiem-ben-song.webp",
+    "width": 1280,
+    "height": 460,
+    "alt": "Bến Vạc lúc sớm, nhà giữ kiếm Thu Thủy bên sông Lục.",
+    "variants": [
+      {
+        "path": "assets/images/headers/muoi-nam-giu-kiem-ben-song-640.webp",
+        "width": 640,
+        "height": 230
+      }
+    ]
+  },
   "trangThai": TRANG_THAI.DANG_RA
 },
   {

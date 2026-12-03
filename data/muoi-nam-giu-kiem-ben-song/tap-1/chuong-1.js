@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều xuống, Lưu mang cháo đến cửa buồng. Nghiêm đang tháo chiếc nẹp giấu trong tay áo, một thanh tre đã bị mồ hôi ăn đen. “Mai con sang trạm đò hỏi tên người chèo,” ông nói. “Không đuổi theo. Chỉ hỏi.” Lưu nhận lời, rồi lấy kiếm gỗ ra sân. Cậu tập động tác đỡ thấp vẫn trượt từ tuần trước, hai chân đứng trên vạch phấn. Đến lần thứ mười, cổ tay mỏi làm đầu kiếm chúc xuống. Từ bờ bên kia vang một hồi mõ báo có xác trôi. Lưu dừng tay. Dưới ánh đèn vừa thắp, trong khe chuôi thanh kiếm trên bàn lộ một sợi dây xanh giống hệt dây quấn mái chèo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm mở chiếu, thanh kiếm gãy mũi nằm trên thau cát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
