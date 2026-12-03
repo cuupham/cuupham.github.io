@@ -1,0 +1,153 @@
+.keo-co-game {
+  --keo-co-rope-color: #e4b275;
+  --keo-co-ribbon: #ff6477;
+}
+
+.keo-co-game .game-hint { display: block; }
+
+.keo-co-area {
+  border: 1px solid var(--arcade-grid);
+  background: var(--arcade);
+  color: var(--cover-letter-color);
+}
+
+.keo-co-field { padding: var(--space-2) var(--space-2) 0; }
+
+.keo-co-teams {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-1);
+  font-weight: 750;
+}
+
+.keo-co-player { color: var(--arcade-head); }
+.keo-co-rival { color: var(--arcade-food); }
+
+.keo-co-court {
+  position: relative;
+  height: 7rem;
+  overflow: hidden;
+  border-bottom: 2px solid var(--arcade-grid);
+}
+
+.keo-co-court::before {
+  position: absolute;
+  inset: .5rem auto 0 50%;
+  border-inline-start: 2px dashed var(--arcade-head);
+  opacity: .65;
+  content: "";
+}
+
+.keo-co-team {
+  position: absolute;
+  bottom: .4rem;
+  display: flex;
+  gap: clamp(.125rem, 1vw, .5rem);
+}
+
+.keo-co-team.keo-co-player { left: 2%; }
+.keo-co-team.keo-co-rival { right: 2%; scale: -1 1; }
+
+.keo-co-team i {
+  position: relative;
+  width: clamp(1.5rem, 6vw, 2.5rem);
+  height: 4rem;
+  rotate: -8deg;
+}
+
+.keo-co-team i::before {
+  position: absolute;
+  inset: 0 auto auto 29%;
+  width: 37%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.keo-co-team i::after {
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  clip-path: polygon(40% 24%, 62% 23%, 76% 42%, 100% 42%, 100% 52%, 66% 52%, 56% 43%, 63% 67%, 78% 92%, 96% 92%, 96% 100%, 69% 100%, 49% 74%, 30% 100%, 0 100%, 0 92%, 21% 92%, 36% 64%, 27% 39%);
+  content: "";
+}
+
+.keo-co-rope {
+  position: absolute;
+  bottom: 2.5rem;
+  left: calc(-25% + var(--rope-shift, 0%));
+  width: 150%;
+  height: .48rem;
+  background: repeating-linear-gradient(120deg, #a66f3c 0 3px, var(--keo-co-rope-color) 3px 8px);
+  transition: left 100ms ease-out;
+}
+
+.keo-co-rope::after {
+  position: absolute;
+  inset: -.45rem auto -.45rem 50%;
+  width: .55rem;
+  border-radius: .15rem;
+  background: var(--keo-co-ribbon);
+  transform: translateX(-50%);
+  content: "";
+}
+
+.keo-co-area .game-overlay {
+  position: static;
+  grid-template-columns: minmax(0, 1fr);
+  background: transparent;
+}
+
+.keo-co-area .overlay-panel { width: 100%; }
+.keo-co-area .overlay-sub:not(:empty) { margin-top: var(--space-xs); }
+
+.keo-co-area .button {
+  width: min(100%, 16rem);
+  min-height: 3.5rem;
+  font-size: 1.125rem;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.keo-co-cover {
+  position: relative;
+  display: block;
+  width: 72%;
+  height: 2.75rem;
+  border: 1px solid var(--arcade-grid);
+  border-radius: .75rem;
+  background: repeating-linear-gradient(90deg, transparent 0 14%, var(--arcade-grid) 14% 15%);
+  rotate: -9deg;
+}
+
+.keo-co-cover::before {
+  position: absolute;
+  inset: 50% .5rem auto;
+  height: .4rem;
+  border-radius: .2rem;
+  background: repeating-linear-gradient(120deg, #a66f3c 0 3px, #e4b275 3px 8px);
+  transform: translateY(-50%);
+  content: "";
+}
+
+.keo-co-cover i {
+  position: absolute;
+  top: 50%;
+  width: .7rem;
+  height: 1.3rem;
+  border-radius: .2rem;
+  transform: translate(-50%, -50%);
+}
+
+.keo-co-cover i:nth-child(1) { left: 22%; background: var(--arcade-head); }
+.keo-co-cover i:nth-child(2) { left: 47%; background: #ff6477; }
+.keo-co-cover i:nth-child(3) { left: 78%; background: var(--arcade-food); }
+
+@media (min-width: 32rem) {
+  .keo-co-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .keo-co-rope { transition: none; }
+}
