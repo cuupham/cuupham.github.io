@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối ấy Miên đến, đem theo áo ngoài đã hong của Bồng. Cha cô không biết cô đi. Trong đường may có một hạt thóc nhuộm đỏ và nửa thẻ tre viết chữ “bảy”. Miên đặt chúng cạnh đèn, nói mình tìm được khi giúp khâm liệm. Cô không muốn giao cho viên tuần bến đã vội kết luận. Nghiêm nhìn thẻ tre rồi mở cửa kiểm tra sân. Phía ngoài, dấu chân mới giẫm nát luống rau sát hàng rào. Có người đứng nghe đủ lâu để nước từ mái nhỏ thành một vũng trên chỗ đất cạnh gót. Thầy kéo chốt, dặn cả hai sáng mai cùng đến kho thóc số bảy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi xổm bên người chèo đã chết dưới gốc sung, gắp vật khỏi nếp áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
