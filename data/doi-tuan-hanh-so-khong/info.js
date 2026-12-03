@@ -2549,6 +2549,36 @@ export const STORY_INFO = {
         "soChuong": 385,
         "tieuDe": "Luống đất còn quyền chọn lại",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Con đường trở lại cũng cần người nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Nan sàng không đi thay người",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Ghế dưới mái hiên địa phương",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Hai người và những giờ không thể gộp",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Mùa sau chưa viết tên thay người",
+        "arc": "arc-13"
       }
     ]
   }
