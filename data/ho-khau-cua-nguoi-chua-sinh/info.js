@@ -80,6 +80,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 25–28, chương 36–40",
       "suKien": "Giữ chi phí và quyền riêng tư sau mở cổng; nguồn kỳ sau còn thiếu; đối bản mực chưa xác định nguyên nhân; tìm số nhận phụ lục, xác nhận cư trú Oanh trong phạm vi riêng, thẻ vẫn lỗi."
+    },
+    {
+      "moc": "Ngày 29–31, chương 41–45",
+      "suKien": "Đối danh mục, tra có giám sát và nhận bản trích xác thực biên nhận Bến Cạn; chưa mở phụ lục. Vân chọn lịch giao giảm cho kỳ tới; bảng xin nguồn tách từng dịch vụ, nguồn chưa duyệt."
+    },
+    {
+      "moc": "Ngày 31–35, chương 46–50",
+      "suKien": "Rà lại chìa Oanh có hạn, thẻ chưa sửa; nguồn thực cấp một kỳ cho hai dịch vụ và kiểm thực nhận. Nhật ký kiểm tay chưa đủ giải thích mực; Túc giữ góc mẫu trống với giới hạn tự chọn."
     }
   ],
   "quanHe": [
@@ -451,6 +459,66 @@ export const STORY_INFO = {
         "id": "chuong-40",
         "soChuong": 40,
         "tieuDe": "Chỗ treo hai chiếc chìa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-41",
+        "soChuong": 41,
+        "tieuDe": "Ấm nước chờ một cuộc hẹn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-42",
+        "soChuong": 42,
+        "tieuDe": "Những ngày Vân tự nấu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-43",
+        "soChuong": 43,
+        "tieuDe": "Chiếc hộp không cùng số",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-44",
+        "soChuong": 44,
+        "tieuDe": "Tờ giấy cạnh nồi cháo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-45",
+        "soChuong": 45,
+        "tieuDe": "Hai mươi phút trước giờ trả bản",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Chìa khóa qua một tuần",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Phần tiền được ký riêng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Bữa trưa không ghi là xong",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Dòng nhật ký bỏ trống",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Giờ mở cửa ở mặt sau",
         "arc": "arc-02"
       }
     ]
