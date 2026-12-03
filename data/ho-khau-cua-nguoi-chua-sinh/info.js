@@ -105,6 +105,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 45–49, chương 61–65",
       "suKien": "Phân biệt tư cách duyệt chi với đại diện suất tương lai; gia hạn kiểm tay hai hồ sơ theo kỳ riêng. Nghi tự tới quầy hỏi cách không nhận suất dự kiến, nộp ý kiến riêng thay mẫu xác nhận gộp; chưa có quyết định danh mục."
+    },
+    {
+      "moc": "Ngày 50–54, chương 66–70",
+      "suKien": "Theo dõi chi phí mất ca của Nghi, kiểm nguồn phiếu và tách xác nhận đã nhận thư khỏi đăng ký phân bổ. Nhận quyết định ghi không nhận ở mục của Nghi, giữ riêng cư trú hiện tại; khoản bảo đảm và quyền đại diện vẫn chờ giải trình."
     }
   ],
   "quanHe": [
@@ -632,6 +636,36 @@ export const STORY_INFO = {
         "id": "chuong-65",
         "soChuong": 65,
         "tieuDe": "Mặt sau của phiếu xác nhận",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Bữa cơm sau nửa ca nghỉ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Đã nhận thư chưa phải đã xin",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Bánh rán còn nóng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Dòng trả lời chuyển cửa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Một ô ghi không nhận",
         "arc": "arc-03"
       }
     ]
