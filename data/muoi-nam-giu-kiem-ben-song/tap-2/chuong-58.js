@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, trạm gửi bản cải chính cuối cùng cho những bến từng nhận tin khoản thiếu. Lưu nhìn danh sách đã đánh dấu tuyến chuyển, nghĩ Tấn có thể sẽ về trước tờ giấy một đoạn đường. Nhưng lần này phía sau anh có người đang gửi lời sửa, không còn chỉ gửi lời buộc tội. Cậu buộc bao giấy bằng đoạn dây xanh mới, để nút lỏng vừa đủ tháo. Chỗ trống trên phản bên kia đã có hành lý một khách chở nong, tiếng người hỏi nước nóng thay dần tiếng đếm những ngày phải đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn rời Lạch Mặn bằng thuyền khách, chủ trọ mở chiếu trên phản cho nắng vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

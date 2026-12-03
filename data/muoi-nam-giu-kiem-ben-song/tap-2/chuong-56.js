@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, trạm nhận tin người mang thư cảng đã qua bến trung chuyển. Chỉ có tin hành trình, chưa có hồi đáp nội dung. Kha không bỏ chỗ trống trong tập hỏi; Lưu cũng chưa xin chỗ trên thuyền khách. Cậu tập ba lượt chân trên nền khô rồi ngồi nghe Miên kể người phu được lĩnh tiền thuốc. Ngoài hiên, hàng ghế từng đầy người chờ đối công đã thưa. Trên tấm bảng mới, ánh đèn quầy rọi xuống những chữ hẹn ngày tiếp nhận đơn vẫn còn để lại cho người đến muộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn xuống thuyền trước lúc chợ mở, Tấn mang bản kết luận đến chào và nhận giấy công đã thanh toán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
