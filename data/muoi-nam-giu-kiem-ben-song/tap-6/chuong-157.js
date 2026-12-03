@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lưu nghe tiếng mõ đã tắt qua cửa, đoán chuyến đi rồi mới biết không có chuyến nào. Cậu thấy nhẹ vì họ dừng, lại xấu hổ với cảm giác nhẹ ấy khi người còn ở kho. Vạn không dỗ. Ông đọc đủ khoản công đã trả và ý định chuyển gia đình lên bến trên. Cậu nhờ giữ đúng hai điều riêng, đừng viết hủy chuyến là cứu được người. Ngoài sông dấu đỏ đang thấp dần so với mặt nước; sáng mai, cánh cổng cần một lối ra không phải xin dòng sông chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rạng ngồi ở mũi đò chờ tiếng mõ đáp, nhìn người giữ dây bên kia quay lưng về phía bè gỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

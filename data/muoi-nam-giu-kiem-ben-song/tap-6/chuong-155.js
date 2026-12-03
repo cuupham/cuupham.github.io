@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cô trở về muộn, ghé báo Lưu sau khi đã trả đồ và nghe Yến nhận bệnh nhân. Cậu hỏi cô có ăn chưa trước khi hỏi giấy chuyển. Cô ngồi xuống, tay còn hằn quai túi, nói mình giận đến mức sợ làm mọi thứ thành cuộc cãi của mình. Lưu đẩy phần bánh còn lại tới, không bảo cô đã làm đủ để thôi lo. Hai người ăn yên một lúc. Bên kia ngõ có một người mẹ được tự chọn chỗ ngồi tối nay; còn một cánh cổng vẫn cần mở, bằng cách không bắt thêm một người khác đứng vào làm tin."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên tới kho cùng Đào mang đồ Yến đã chọn và giấy hẹn xem bệnh cho con gái Sa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

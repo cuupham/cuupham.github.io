@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bản kết tới phòng Lưu lúc cậu vừa hết giờ đọc. Cậu xin để hôm sau, chỉ hỏi người đưa có thấy cổng mở chưa. Người ấy chưa tới kho. Cậu giữ nguyên câu chưa biết, nghỉ tay, nghe Vạn đếm tiền ca tối. Một quyết định đã được đọc và các khoản đã có nơi đi, nhưng Sa còn phải nhận đồ, Thái còn thiếu hòm nghề, người canh còn phải nghe lệnh mới. Cậu không cần kéo mình dậy để khép hộ những bước ấy. Ngày mai phải có người thật sự đi hết chúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bạc đặt tiền ứng còn lại lên bàn mà vẫn thiếu, xin tách phần phải hoàn theo giao ước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

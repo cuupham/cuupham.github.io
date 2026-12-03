@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Chương chuyển gạo qua bến trên bằng số thuyền thuê khác, ít hơn dự tính. Ông gửi khiếu nại phần trạm làm chậm, cùng yêu cầu cảng bù phí. Một tuyến lương vẫn đi, không đủ như ông muốn; một gia đình đã ra, chưa mang đủ kế sinh nhai. Miên về trả phần nước còn, nghe Yến dặn hôm nay dừng đúng giờ. Cô ghé cửa Lưu, nói muốn ngồi yên chứ chưa kể. Cậu nhờ kê ghế, để khoảng trống cho cô ở đó mà chưa cần biến thành lời chứng của một ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Xe đến sau kho, người đi trước thử chỗ đặt bánh bằng xe rỗng, Thái hỏi được mang hòm nghề không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
