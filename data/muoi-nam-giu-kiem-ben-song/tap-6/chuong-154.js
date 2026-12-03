@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Bạc về bến lấy tiền riêng đặt phần hoàn trước, dặn ca chờ vẫn được trả. Một người phu hỏi sao họ chịu thiệt vì chữ ông. Bạc nói họ không phải trả phần sai ấy, ông sẽ bán bớt quyền hưởng chuyến nếu cần, chưa hứa được giá. Người phu lấy công rồi đi, không cảm ơn. Bạc ngồi lại cạnh đò, biết việc khai đã giúp người khác nhìn thấy cổng, chưa mở được cổng. Sáng mai con bé nhà Sa cần thuốc; trước lúc bàn thuyền thay, ai đó phải vào được sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bạc mang sổ đến trạm, áo còn mùi nhựa vá ván, nhận chữ ký dưới giao ước là của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, người đi đường bộ trở về với bùn tới gối. Lối gò còn dùng được, nhưng rãnh ngang cần ván và một người đứng chỉ bánh xe; sau mưa phải xem lại trước khi chở. Bạc trả tiền ván, xin kiểm lần nữa sáng mai. Chương ký điều có đội thay được trạm nhận thì bỏ đòi người bảo đảm, giữ ý kiến về khoản ứng. Đêm ấy ông vẫn chưa cho mở hết cổng. Bên vạch nước có người thay ca đứng chờ, lần đầu được trả công cả cho một chuyến có thể phải bỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chương đến trạm với người tính kho và sơ đồ tuyến lương, xin giữ nhà còn trong sân tới khi có đội thay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

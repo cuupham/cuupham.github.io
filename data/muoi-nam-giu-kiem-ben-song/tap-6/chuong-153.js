@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Chương đi xem kho gạo. Ông cho phát phần đã hẹn cho đội khuân để chuyến sau còn người làm, đồng thời dặn chưa xuất bao cuối nếu đội lái chưa đủ. Tòng mất lời hứa được mượn ngay hai chiếc đò của phủ sau khi không chịu gộp hai bọc thư. Đó là mất mát có thật, không phải một lời cứng được thưởng. Dưới mái, người của phủ Tuyên chờ hỏi bến nào còn thuyền. Nước đang lên trên cùng một dòng, còn những người muốn nó chảy theo mình đã đứng ở hai cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đưa thư trạm mang hai bọc riêng, Tòng yêu cầu đặt trên hai bàn trước khi mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

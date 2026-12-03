@@ -14,3 +14,18 @@ export const CHUONG = {
     "Gần tối, Bạc trở về bến với bản trả lời chưa đủ. Trạm xác nhận cần địa chỉ liên lạc; người giữ gạo lại đòi chữ người bảo đảm. Hai việc không còn nằm trên cùng một tờ. Ông đứng nhìn những bao gạo, biết có thể đem tiền bến mua chỗ khác nhưng không đủ lâu. Ngoài bậc đá, nước chưa chạm vạch đầu. Bạc lấy một tờ riêng, viết tên mình ở đầu danh sách những người phải trả lời, rồi gọi người coi kho chờ. Ông cần biết ai đang đổi gạo thành quyền giữ người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu nằm trong buồng bệnh nhìn qua khe mái thấy đầu búa đóng cọc vạch nước xuống bậc đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

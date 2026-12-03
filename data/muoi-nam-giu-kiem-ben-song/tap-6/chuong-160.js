@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ngoài trạm, thư từ phủ Tuyên tới yêu cầu đối lại quyền ưu tiên thuyền, kèm lời mời bảo vệ người làm chứng về lương chuyển. Chương còn ở bến trên, phủ Trác chưa rút yêu cầu chuyến sau. Tòng giữ hai thư riêng, hẹn đối theo phạm vi, chưa hứa đem ai theo một phủ. Tin vua bệnh vẫn nằm trên bảng cũ, không có tin lập người nối. Lưu chưa đọc thư mới tối ấy. Dòng sông không yên, nhưng hai nhà đã được ra khỏi cột bảo đảm; cậu có thể ăn hết miếng bánh trước khi chọn phần việc ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rạng tới cùng Sa lấy phần đồ còn, Sa giữ cái nồi móp trong tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

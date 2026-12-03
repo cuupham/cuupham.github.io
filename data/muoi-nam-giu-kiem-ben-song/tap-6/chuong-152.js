@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cậu im khá lâu rồi nhờ Vạn chuyển lời cảm ơn đúng ca hôm nay, không nhờ Miên mang. Cô lấy bánh từ túi, chiếc bị ép dẹt vì mang theo cả sách. Họ chia phần méo hơn, nói chuyện món ăn ở bờ bắc. Ngoài bến đã bắt đầu có thuyền chở gạo tới. Lưu chưa được ra nhìn nước, nhưng hôm ấy cậu nói được lúc phải dừng mà không đợi ai cho phép mình yếu. Cậu muốn giữ điều ấy tới buổi thử sau, dù chưa biết buổi sau sẽ tới khi nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu thức trước giờ Yến tới, chân trong chăn vẫn đau âm ỉ vì lạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
