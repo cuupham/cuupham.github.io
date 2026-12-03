@@ -871,6 +871,36 @@ export const STORY_INFO = {
         "soChuong": 110,
         "tieuDe": "Vé về không phải lời rút",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Lối xuống bến đã đổi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Tấm ván nghiêng dưới gót",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Đêm không có chỗ đặt chân",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Chuyến đi cô tự chọn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Dấu công ở bến cũ",
+        "arc": "arc-04"
       }
     ]
   }
