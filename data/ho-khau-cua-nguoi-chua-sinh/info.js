@@ -117,6 +117,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 60–64, chương 76–80",
       "suKien": "Kiểm thực nhận nguồn kỳ mới; nhận điều khoản quản lý tạm chưa cho phép tự chuyển bảo đảm. Túc tự hỏi đường kiểm bữa ăn ở trường, chưa sửa quan hệ hay nhận diện. Quầy nộp yêu cầu đối thẩm quyền và giữ nguyên trạng hai mã, được nhận rà riêng, chưa có lệnh dừng."
+    },
+    {
+      "moc": "Ngày 65–69, chương 81–85",
+      "suKien": "Đối trạng thái hai khoản và bản trình chuyển bảo đảm, căn cứ quyết định còn chờ; Túc tự nộp câu hỏi hướng dẫn suất ăn, chưa đăng ký hay sửa quan hệ."
     }
   ],
   "quanHe": [
@@ -734,6 +738,36 @@ export const STORY_INFO = {
         "id": "chuong-80",
         "soChuong": 80,
         "tieuDe": "Bì nhận còn hai ngăn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Dòng ngày chưa được điền",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Chỗ dành cho người liên hệ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Phần tiền không còn nằm trong ô",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Chuyến về không qua quầy",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Nơi ký khác nơi trả lời",
         "arc": "arc-03"
       }
     ]
