@@ -2544,6 +2544,36 @@ export const STORY_INFO = {
         "soChuong": 385,
         "tieuDe": "Giờ cuối của người giữ bản",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Hai đầu đều có người",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Một tuần để tính tiếp",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Hạt được chia làm hai",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Lối cũ qua một trận mưa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Dưới mái thấp, buổi học khép",
+        "arc": "arc-13"
       }
     ]
   }
