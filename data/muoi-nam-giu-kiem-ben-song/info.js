@@ -1625,6 +1625,36 @@ export const STORY_INFO = {
         "soChuong": 225,
         "tieuDe": "Hai đầu dây trên cùng số việc",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Trang sổ còn người đang sống",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Gói ngắn không mang một lưỡi kiếm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Thư thầy không làm giấy bảo đảm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Dòng nhận nằm dưới đường kẻ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Giữ lại một ngày chưa lên đường",
+        "arc": "arc-08"
       }
     ]
   }
