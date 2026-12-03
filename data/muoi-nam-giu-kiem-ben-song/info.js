@@ -52,6 +52,36 @@ export const STORY_INFO = {
       "id": "tu-cat",
       "ten": "Từ Cát",
       "vaiTro": "Chủ kho cá số bảy"
+    },
+    {
+      "id": "dao",
+      "ten": "Đào",
+      "vaiTro": "Người phụ trách chuyên môn tại mái chăm, học trò bà lang Yến"
+    },
+    {
+      "id": "huc",
+      "ten": "Hực",
+      "vaiTro": "Người coi đò và cho thuê phòng ở bến hạ lưu"
+    },
+    {
+      "id": "lanh",
+      "ten": "Lành",
+      "vaiTro": "Người lái đò, nhận việc dẫn tuyến có giới hạn"
+    },
+    {
+      "id": "tram",
+      "ten": "Trầm",
+      "vaiTro": "Chủ đò chở khách tại bến"
+    },
+    {
+      "id": "van",
+      "ten": "Vạn",
+      "vaiTro": "Người chăm giúp Lưu theo ca có trả công"
+    },
+    {
+      "id": "duc",
+      "ten": "Dực",
+      "vaiTro": "Người phụ trách đội thuyền kho, đối sổ tại các bến"
     }
   ],
   "timeline": [
@@ -1368,6 +1398,66 @@ export const STORY_INFO = {
         "id": "chuong-190",
         "soChuong": 190,
         "tieuDe": "Sáu tên ở bờ khô",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Người có tên trong sổ bến",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Quãng đường chưa có người nằm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Người cần một chuyến đúng hẹn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Phần công không mua cả người",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Chuyến chưa rời khỏi sân",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Nửa buổi mái trống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Khoảng trống sau tiếng dừng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Căn phòng được gọi đúng tên",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Buổi hỏi bên chiếc phản",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Chỗ trống dành cho người về",
         "arc": "arc-07"
       }
     ]
