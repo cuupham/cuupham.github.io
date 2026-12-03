@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm ấy mưa nhỏ. Lưu ra hiên thấy chậu mới hứng nước đầy nửa, bèn nhờ thầy kéo vào, tự mình chỉ dời chiếc ghế nhẹ. Nghiêm bảo mai có thể đi hết một lượt căn bộ nếu tay không tê thêm, chưa cầm kiếm. Cậu gật. Vụ đầu tiên kết lại không bằng một đường kiếm học được trong đêm, mà bằng chuyến đò mang người chịu xét đi và những người ở lại có quyền mở cửa. Cậu đóng then, nghe rõ tiếng gỗ ăn khớp, rồi về chỗ ngủ trước khi đèn trong buồng thầy tắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thoan trên đò xin nói một câu với Lưu, cậu đứng cách ván đò đáp nghe ở đây được.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

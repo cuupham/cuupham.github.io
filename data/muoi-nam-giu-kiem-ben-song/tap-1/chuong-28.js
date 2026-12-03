@@ -13,3 +13,18 @@ export const CHUONG = {
     "Khi bản niêm đã đóng dấu, gió thốc một góc giấy khỏi tấm ván. Người lính định đóng thêm đinh xuyên dòng cuối; Lưu xin lót nẹp tre lên mép. Nẹp được buộc vào hai lỗ có sẵn, không che tên ai. Cậu đứng lùi, nhìn đủ các dòng từ dưới mái hiên. Trên sông, những chiếc đò vẫn rời bến vào giờ của chúng. Bốn nhà ra về mang giấy bọc dầu, không có tiếng nhạc hay đoàn người tiễn, nhưng từ ngày ấy khi hỏi chuyến đò cũ họ không còn phải bắt đầu bằng việc chứng minh người thân từng tồn tại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Gió thốc góc giấy khỏi tấm ván, Lưu xin lót nẹp tre lên mép để không che tên ai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

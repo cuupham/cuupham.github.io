@@ -13,3 +13,18 @@ export const CHUONG = {
     "Khi bà về, Lưu hỏi thầy liệu tờ giấy có làm người ta bớt đợi không. Nghiêm bảo có thể nó chỉ đổi cách đợi: từ đợi người trở lại sang đợi được tới nơi người nằm. Cậu nhìn vệt mực còn ướt dưới tên Mộc, cẩn thận để giấy khô rồi mới gấp. Đêm ấy nhà kiếm đóng cửa sớm. Trong bếp, Miên nhặt lại ít gừng từ túi cha mang về, cắt bỏ phần dập để nấu nước cho Trực. Mùi gừng cay lẫn khói củi đưa buổi tối trở lại với những người vẫn phải ăn và ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Độ trở về, Trực được dìu lên cầu ván, mang hai bản sao có chứng của người giữ kho đình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

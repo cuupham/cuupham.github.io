@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Nứa hỏi kiếm của Sách có về tủ không. Nghiêm đáp chưa, phải đợi việc xét quyền sở hữu và tìm thân thuộc, vì chưa xác nhận số phận Sách. Em nhìn khoảng trống rồi đem chổi quét phía dưới. Lưu không nhét thanh khác vào cho tủ trông đầy. Cậu cùng thầy đếm số còn giữ, đọc biên nhận từng chiếc. Ngoài sông, thuyền muối đi qua với mái chèo dài và tiếng hò thấp; trong nhà, việc khó nhất của ngày kết lại bằng những con số phải khớp trước khi đóng cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cát xin khai sửa, nhận chưa từng có giấy ủy của Sách, chữ ký nhận thay là của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

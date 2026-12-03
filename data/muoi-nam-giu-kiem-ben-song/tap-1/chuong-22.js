@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm xuống, Nghiêm gọi Lưu tới sửa lại dòng danh mục kiếm thất lạc. Cậu đã viết “kiếm của người chết” bên cạnh tên Đinh Sách. Thầy chỉ chữ cuối, không quở. Lưu gạch một nét mảnh để vẫn đọc được chữ cũ, ghi “chưa xác nhận số phận chủ kiếm”. Ngoài sân có tiếng nước ai múc đổ vào chum, rất bình thường. Cậu chợt hiểu giữ một người chưa biết ở đâu trong sổ khó hơn cho họ một kết thúc. Nó buộc người còn sống phải tiếp tục hỏi, kể cả khi ngày đã hết việc và cơm đang nguội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Độ và Trực rời bến trong sương, mang giấy yêu cầu tra sổ thuốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

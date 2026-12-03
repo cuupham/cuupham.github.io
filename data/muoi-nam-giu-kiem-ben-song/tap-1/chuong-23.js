@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trước khi lính dẫn về chỗ giữ, Nậu nói còn thấy một việc ở bãi giặt chiều Bồng chết. Triện không hỏi tiếp ngay trong gian có Độ. Ông lập hẹn lấy lời riêng sáng hôm sau và ghi Nậu chủ động xin nói, chưa đổi lấy lời hứa giảm tội nào. Khi bản báo ngắn tới Thu Thủy, Lưu không chạy ra trạm. Cậu khóa tủ giấy, kiểm lại đèn đã xa vách. Cái tên mới chưa làm lời Hến bỗng nhìn rõ mặt người dưới nón, cũng chưa xóa phần Nậu phải chịu về ngọn lửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nậu bỏ chạy ở bến phía nam, trượt ở bậc đất rồi bị lính giữ lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
