@@ -2736,6 +2736,36 @@ export const STORY_INFO = {
         "soChuong": 400,
         "tieuDe": "Một dòng đã trả hết",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Tiền cho người ca sau",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Chỗ ngồi ở bàn tuyến",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Tên Nứa ở cuối chuyến",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Ngày công được gọi đúng tên",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Bàn nhỏ còn chỗ học",
+        "arc": "arc-14"
       }
     ]
   }
