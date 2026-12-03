@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Miên gửi thư ngắn cho cha qua tuyến trạm, báo địa chỉ nhà thuốc và việc chưa chắc được nhận học dài. Cô tự trả tiền gửi bằng khoản dành riêng, không lấy tiền hồ sơ chung. Lưu dịch đèn sang để cô nhìn rõ dòng cuối. Trên bàn có đơn khảo sát bến và lịch học mới, hai tờ cần giữ khô như nhau. Cô không còn thấy mình chỉ đi theo một người tới cảng. Nhưng sáng mai, nếu đò vẫn bị giữ lượt, tên cô sẽ phải đứng đầu lời xin giải quyết việc của chính mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên sang nam một mình, giơ túi thư lên trước khi xuống bậc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

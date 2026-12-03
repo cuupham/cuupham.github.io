@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước giờ ngủ, Miên đặt lịch học cạnh lịch chuyến thử. Nếu hủy đò, cô sẽ sang lượt thường sớm hơn vào buổi kế, không bỏ mất cả bảy buổi để chờ một phép thử không hạn. Lưu đồng ý, tự hỏi liệu ngày mai mình có thể quay về mà không gọi đó là thua. Ngoài cửa, tiếng Bạc đang đọc điều kiện cho nhóm khách muộn vang lên khàn đặc. Ông đọc nhanh, phải đọc lại chỗ được hoàn tiền. Lần này, không có tên một nhà giữ kiếm nào đứng ra hứa thay dòng nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bạc đặt tờ giấy chờ dấu Thu Thủy lên bàn, Lưu lật tìm phần người chèo có quyền dừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

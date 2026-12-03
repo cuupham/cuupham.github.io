@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối chiều, Du báo trạm có thể xét bảy ngày thử nếu đội đò chấp nhận bảng công và cả hai đầu bè nhận ca hàng sáng. Cùng lúc, sổ người thôi việc được tìm thấy mục Đoàn Hạc lĩnh khoản cuối qua một quầy hưu ở nam cảng. Không có địa chỉ hiện tại, chỉ có nơi nhận yêu cầu tìm tiếp. Lưu nhờ ghi đơn hỏi, không bỏ buổi nghỉ để chạy ngay tới quầy đã đóng. Bốn chỗ ngồi hôm nay đã qua được sông; đường tới một người từng ký nhận hòm vẫn cần mở từng đoạn chắc như thế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Yến xem tay Lưu, Miên đứng phụ ghi dưới mắt bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

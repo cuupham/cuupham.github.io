@@ -14,3 +14,18 @@ export const CHUONG = {
     "Buổi tối họ trải hai tấm thẻ đò trên bàn: vé đã dùng sáng nay và vé Miên đặt cho mai. Những mảnh gỗ không giống nhau ở vết sơn, đều chỉ có giá trị đúng lượt. Lưu viết vào đơn xin khảo sát rằng đoàn trả công người đo, không bắt phu bỏ việc để làm chứng miễn. Kha đọc lại rồi ký. Ngoài cửa, Bến đang đếm các đồng công chia với bạn. Muốn mở một đường qua nước, họ sẽ phải làm cho cả người đi lẫn người đưa đi biết mình được gì và mất gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bạc mang sổ đò tới quán trọ, Lưu nhìn chiếc khóa kho bên nam hiện trong sương.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

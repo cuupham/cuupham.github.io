@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều về, cậu kể Miên đúng những gì đã nghe, cho cô đọc bản trích nếu muốn mà không ghi cô thành nhân chứng buổi sáng. Cô hỏi bây giờ còn phải tìm ai. Lưu đáp Đoàn Hạc và người có thể đối trang kho, mỗi người biết một phần khác nhau. Cậu cất tên Dẫn khỏi tờ hỏi đang bỏ trống từ Vạc. Cái tên có nơi gửi thư, có nghề và giới hạn; điều ấy làm nó bớt huyền bí, đồng thời khiến những câu hỏi còn lại trở nên khó trốn tránh hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha tới kho nam bằng suất đò thường, Lưu ngồi nghỉ đủ rồi mới vào phòng đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

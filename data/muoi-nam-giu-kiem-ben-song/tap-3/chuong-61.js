@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều ấy thư về: kỳ đối nguồn vẫn giữ ngày thứ bảy mươi hai, còn sáng mai kho nhận người tới hỏi quyền đi lại. Lưu đánh dấu ngày bằng tay trái, nét xiêu nhưng ngắn. Từ cửa trọ, cậu thấy mái ngói bên nam đỏ lên trong nắng muộn. Cái bao giấy đã đi qua bao bến nằm ngay chân ghế; lần này thứ giữ nó lại không phải thiếu một tên người trong sổ. Đó là khoảng nước có người sống bằng quyền đưa người khác qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu nhìn cảng Sậy qua hai hàng cọc đen, thuyền ngang đi chéo qua luồng thuyền hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
