@@ -1,4 +1,4 @@
-import { ARTICLES } from '../../data/articles.js';
+import { ARTICLES, loadArticleBody } from '../../data/articles.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -39,7 +39,7 @@ if (!article) {
   const body = document.querySelector('.article-body');
   // Block HTML is authored in the article registry (ARTICLE-STANDARD.md:
   // lede paragraph, image slots, h2 sections, lists, one callout max).
-  body.innerHTML = article.body.join('\n');
+  body.innerHTML = (await loadArticleBody(article)).join('\n');
 
   // Auto table of contents from H2s (ARTICLE-STANDARD.md §2): shown when
   // an article has 2+ sections; heading ids are slugified for anchors.

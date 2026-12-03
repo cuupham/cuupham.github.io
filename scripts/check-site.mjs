@@ -92,7 +92,7 @@ function hasClass(attrs, name) {
 }
 
 async function checkTotals(storyCount, total) {
-  const { ARTICLES } = await import('../data/articles.js');
+  const { ARTICLES, loadArticleBody } = await import('../data/articles.js');
   const home = stripNonContent(readFileSync(join(root, 'index.html'), 'utf8'));
   const storyGateway = 'index.html: story gateway';
   const about = 'index.html: #ve';
@@ -109,7 +109,12 @@ async function checkTotals(storyCount, total) {
     const article = ARTICLES.find(article => article.id === id);
     assert.ok(article, `${label}: article is missing`);
     // The article template inserts these fields into main and renders body as HTML.
-    const text = [article.title, article.date, article.category, article.excerpt, htmlText(article.body.join('\n'))];
+    const body = await loadArticleBody(article);
+    if (id === '9-truyen-tren-tobirift') {
+      assert.equal(article.title, `${storyCount} truyện trên Tobirift`, `${label}: title must match the registry`);
+      assert.match(htmlText(body[0]), new RegExp(`\\b${total} chương\\b`), `${label}: lede must match the chapter total`);
+    }
+    const text = [article.title, article.date, article.category, article.excerpt, htmlText(body.join('\n'))];
     contents.push([label, text.join('\n')]);
   }
   for (const [label, text] of contents) {

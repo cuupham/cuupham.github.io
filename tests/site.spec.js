@@ -15,6 +15,7 @@ const htmlPages = ['', 'truyen', 'bai-viet', 'games'].flatMap(folder =>
 ).sort();
 const articleTemplate = '/bai-viet/bai-viet.html';
 const articleURL = id => `${articleTemplate}?bai=${id}`;
+const storyOverviewId = '9-truyen-tren-tobirift';
 const articles = originalArticles.map(({ id }) => articleURL(id));
 const pages = htmlPages.flatMap(pathname => pathname === articleTemplate ? articles : pathname);
 const navigationPages = ['/index.html', '/truyen/', '/games/', '/bai-viet/', ...articles];
@@ -291,8 +292,10 @@ test.describe('the static article list', () => {
         excerpt: link.querySelector('.article-card-excerpt').textContent.trim(),
       })));
     expect(cards).toHaveLength(108);
-    expect(cards).toEqual(ARTICLES.map(({ href, title, date, category, excerpt }) =>
-      ({ href, title, date, category, excerpt })));
+    expect(cards).toEqual(ARTICLES.map(({ id, href, title, date, category, excerpt }) =>
+      id === storyOverviewId
+        ? { href, title: 'Các truyện trên Tobirift', date, category, excerpt: 'Xem thể loại và tóm tắt từng truyện để chọn truyện hợp gu.' }
+        : { href, title, date, category, excerpt }));
   });
 });
 
@@ -342,28 +345,47 @@ for (const [oldPath, target] of Object.entries(redirects)) {
 for (const article of originalArticles) {
   test(`the article template preserves ${article.id}`, async ({ page }) => {
     const pathname = articleURL(article.id);
+    const isStoryOverview = article.id === storyOverviewId;
+    let { title: articleTitle, excerpt, firstParagraph } = article;
+    let stories;
+    if (isStoryOverview) {
+      ({ STORIES: stories } = await import('../data/stories.js'));
+      const genres = [...new Set(stories.map(story => story.theLoai))];
+      articleTitle = `${stories.length} truyện trên Tobirift`;
+      excerpt = `Kho truyện Tobirift có ${genres.length} thể loại: ${new Intl.ListFormat('vi').format(genres)}. Mỗi truyện một câu chuyện riêng.`;
+      firstParagraph = new RegExp(`^Kho truyện Tobirift hiện có ${stories.length} truyện với tổng cộng \\d+ chương\\. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình\\.$`);
+    }
+
     await openPage(page, pathname);
-    const title = `${article.title} — Tobirift`;
+    const title = `${articleTitle} — Tobirift`;
     const canonical = new URL(pathname, productionOrigin).href;
 
-    if (article.id === 'tobirift-co-gi' || article.id === '9-truyen-tren-tobirift') {
+    if (article.id === 'tobirift-co-gi' || isStoryOverview) {
       await expect(page.locator('main')).toBeVisible();
     }
-    await expect(page.locator('#article-title')).toHaveText(article.title);
+    await expect(page.locator('#article-title')).toHaveText(articleTitle);
     await expect(page.locator('#article-date')).toHaveAttribute('datetime', article.date);
     await expect(page.locator('#article-date')).toHaveText(article.date.split('-').reverse().join('/'));
     await expect(page.locator('#article-category')).toHaveText(article.category);
-    await expect(page.locator('main').getByText(article.excerpt, { exact: true })).toBeVisible();
+    await expect(page.locator('main').getByText(excerpt, { exact: true })).toBeVisible();
     await expect(page.locator('.article-body > p')).toHaveCount(article.paragraphCount);
-    await expect(page.locator('.article-body > p').first()).toHaveText(article.firstParagraph);
+    await expect(page.locator('.article-body > p').first()).toHaveText(firstParagraph);
 
     await expect(page).toHaveTitle(title);
-    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', article.excerpt);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', excerpt);
     await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', title);
-    await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', article.excerpt);
+    await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', excerpt);
     await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute('content', article.date);
     await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', canonical);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical);
+
+    if (isStoryOverview) {
+      await expect(page.locator('.article-body > ul > li > strong > a')).toHaveText(stories.map(story => story.tieuDe));
+      await openPage(page, '/bai-viet/');
+      const card = page.locator(`.article-card[href="${pathname}"]`);
+      await expect(card.locator('.article-card-title')).toHaveText(articleTitle);
+      await expect(card.locator('.article-card-excerpt')).toHaveText(excerpt);
+    }
   });
 }
 
