@@ -14,3 +14,18 @@ export const CHUONG = {
     "Kha từ trạm về muộn, trên tay là giấy xác nhận buổi đối nguồn sáng mai. Anh đặt cạnh chỗ Lưu, không chờ bị hỏi. Ngày hẹn đã tới trong lúc họ bận với một chuyến đò không qua được sông. Lưu hỏi lần này có nói được tên người gửi không. Kha đáp người chủ trì đã xác nhận phạm vi cho nghe và cấp bản trích; anh sẽ không lấy chuyện bến làm cớ xin lùi. Ngoài cửa, Bến nhận bản ca sửa để sáng mai đi làm việc thường. Mỗi người cất một tờ giấy cho việc mình còn phải chịu trách nhiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tờ trình chuyến thử đặt trước Du với ba chỗ trắng, Lưu ngồi xa bàn vì tay còn cần tựa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

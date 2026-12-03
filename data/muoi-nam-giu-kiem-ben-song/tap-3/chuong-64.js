@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Miên đưa Lưu về bằng lối có ghế nghỉ. Cậu bực vì cả ngày mình chỉ ngồi xem người khác đo. Cô hỏi cậu nhớ vì sao bỏ bãi giặt không. Cậu kể lại rãnh dầu, tự nghe ra mình đã suýt vẽ một lối đi trên công việc người khác. Tới quán, cậu nhờ chủ trọ viết hộ điều cần báo cho khách chờ. Bàn tay còn mở trên khăn; phía ngoài, Bến mang về cây sào đánh dấu, một thứ vũ khí sẽ chẳng giúp được ai nếu đo sai mực nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu ngồi ghế mượn dưới mái, nhìn người trạm buộc thước vào sào đo nền đá ngập nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

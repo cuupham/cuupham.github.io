@@ -14,3 +14,18 @@ export const CHUONG = {
     "Sớm hôm sau lịch học sẽ gọi Miên ra khỏi trọ trước bữa cháo thứ hai. Lưu đặt phần tiền công cầu vào túi riêng, bao hồ sơ nguồn vào ngăn khô, không gộp những món nợ khác nhau làm một gánh mơ hồ. Trên bàn còn giấy hỏi Hạc chờ tin và lời hẹn xem lại tay nhiều ngày sau. Cậu thổi tắt đèn khi Miên đã cất xong bài. Qua hai bờ tối, một lượt đò có điều kiện rõ ràng đang đợi bình minh; còn phía sau cái tên người nhận hòm, cậu vẫn chưa biết ai sẽ chịu mở cửa trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tờ cho thử bảy ngày được đọc ở hai bờ cảng Sậy, mỗi sáng chỉ một lượt bốn khách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

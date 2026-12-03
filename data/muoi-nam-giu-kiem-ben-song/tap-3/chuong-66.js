@@ -14,3 +14,18 @@ export const CHUONG = {
     "Buổi chiều Bến ngồi ngoài trọ vá quai dép, không muốn gặp người đang gọi mình nhát chèo. Lưu đem ghế ra ngồi cạnh, hỏi anh có cần mình đọc bản ghi ở quầy không. Anh bảo cần, nhưng đọc đúng đò quay lại, đừng kể thành anh đã cứu sáu mạng trong lúc bè còn cách xa. Cậu gật. Cây sào dựng sát tường đổ bóng lên nền. Sáng nay họ đã giữ được người về bờ; ngày mai phải giữ cho lời kể không biến người làm đúng thành kẻ có lỗi hoặc thành một người hùng không thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáu người ngồi chờ dưới mái bắc, Bến đọc điều kiện chuyến thử trước khi lên đò.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
