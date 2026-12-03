@@ -1369,6 +1369,36 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Sáu tên ở bờ khô",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Người có tên trong sổ bến",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Quãng đường chưa có người nằm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Người cần một chuyến đúng hẹn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Phần công không mua cả người",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Chuyến chưa rời khỏi sân",
+        "arc": "arc-07"
       }
     ]
   }
