@@ -1,0 +1,77 @@
+.nhay-lo-co-game { width: min(100%, 40rem); }
+.nhay-lo-co-game .game-hint { display: block; }
+.nhay-lo-co-hud .stat-chip { padding-inline: .5rem; }
+
+@media (min-width: 32rem) {
+  .nhay-lo-co-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 25rem) {
+  .nhay-lo-co-game .game-overlay,
+  .nhay-lo-co-game .overlay-panel { padding: var(--space-1); }
+  .nhay-lo-co-game .overlay-panel { gap: var(--space-1); }
+  .nhay-lo-co-game .overlay-sub { font-size: var(--font-sm); }
+}
+
+.nhay-lo-co-game canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #223547;
+}
+
+.nhay-lo-co-game [data-phase="playing"] canvas {
+  cursor: pointer;
+  touch-action: none;
+}
+
+.nhay-lo-co-game canvas:focus-visible {
+  outline: 3px solid #ffe08d;
+  outline-offset: -5px;
+}
+
+.nhay-lo-co-cover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3%;
+  background: radial-gradient(ellipse at 42% 32%, #3e5d68, #1b2c3c 75%);
+}
+
+.nhay-lo-co-cover i {
+  position: relative;
+  width: 14%;
+  aspect-ratio: 1;
+  border: 2px solid #8dd5ba;
+  border-radius: .35rem;
+  background: #32675f;
+  box-shadow: 0 .3rem #142433;
+  transform: rotate(-12deg);
+}
+
+.nhay-lo-co-cover i:nth-child(2) {
+  border-style: dashed;
+  border-color: #ffe08d;
+  background: #142433;
+  box-shadow: none;
+}
+
+.nhay-lo-co-cover i:nth-child(3)::after {
+  position: absolute;
+  left: 22%;
+  bottom: 92%;
+  width: 62%;
+  aspect-ratio: 1;
+  border: 2px solid #fff1ca;
+  border-radius: 50% 50% 44% 44%;
+  background: #f9c873;
+  content: "";
+  transform: rotate(22deg);
+}
+
+.nhay-lo-co-cover i:nth-child(4) {
+  border-color: #f6a78d;
+  background: repeating-linear-gradient(135deg, #71484b 0 20%, #ac6259 20% 40%);
+}
