@@ -13,3 +13,18 @@ export const CHUONG = {
     "Cuối ngày, thư hỏi cảng được đóng dấu kèm bản số chuyến, xin xác nhận đến và người có quyền nhận hòm. Lưu chỉ gửi tin ấy về Vạc, không nói quốc kiếm đã ở cảng hay còn nguyên. Ngón tay cậu thôi tê sau một ngày không tập nắm, nhưng cậu vẫn để Kha viết phần dài. Qua cửa sổ, đèn trên lạch nối thành những chấm cách nhau. Họ đã biết phải hỏi bờ nào tiếp theo; bờ ấy vẫn còn ở xa, và không một tờ giấy vừa mở có thể làm nước giữa hai nơi ngắn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhà coi luồng mở cuốn sổ, Cừ nhờ thư lại đọc số trước khi tự đối dấu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

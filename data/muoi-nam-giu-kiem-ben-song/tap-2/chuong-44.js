@@ -13,3 +13,18 @@ export const CHUONG = {
     "Kha đọc giấy khi đèn vừa thắp, ghi rõ vẫn chưa chứng minh ruột hòm là Trấn Lưu. Anh gửi về Vạc tin địa điểm trung chuyển đã xác định, hỏi thêm người có thể nhận chữ viết tắt nhưng không kèm phỏng đoán. Lưu xin giữ một bản để đối cuốn ở nhà coi luồng. Bên ngoài, những người mua muối gánh hàng xuống thuyền, mỗi bước phải dò qua vũng. Cậu nhìn họ đi tới nơi mà mắt thấy được, rồi cuộn tờ giấy lại, để phần đường chưa thấy cho buổi sáng sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Yên đối dấu bàn giao rồi chỉ một trang kê mái thuê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

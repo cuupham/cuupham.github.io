@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối ấy Tấn giúp quán nhặt mảnh bát bằng chổi, sau khi người trạm xác nhận không cần giữ hiện trường gì. Anh trả Nhạn khoản bát từ tiền công đã lĩnh. Dư ngồi ngoài đợi, không ép anh nói cảm ơn vì mình đã đứng cạnh. Lưu nhìn bóng hai người đi về chỗ trọ, tay Tấn buông hẳn bên hông trống. Thuyền chở kiếm đã qua khúc khuỷu phía thượng lưu. Muốn biết nó đến đâu, họ phải đợi tin thật, cũng như muốn biết một người sẽ sống thế nào sau buổi giận phải để người ấy có ngày kế tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bân cùng Tấn đưa kiếm ra bàn trong sân, đối lần cuối trước khi đóng hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

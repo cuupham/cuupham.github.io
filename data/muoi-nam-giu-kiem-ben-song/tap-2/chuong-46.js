@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối ấy Kha nhận thư phủ yêu cầu báo tiến độ riêng vụ phí bến và đường hòm cũ. Anh chia thành hai tập, không lấy sự mập mờ của một vụ để xin quyền lục mọi thứ ở vụ kia. Lưu ngồi cạnh, nhờ anh ghi thêm phạm vi Khôi không nhìn thấy. Đầu gối Kha đã bớt sưng nhưng còn đau khi xuống bậc; anh để người khác mang thư. Ngoài mái trọ, Dư hong lại dây gai còn ẩm, từng đoạn được trải xa nhau để khỏi mục từ bên trong mà người cầm vẫn tưởng nguyên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khôi nhớ đã hàn quai ấm ở quầy hôm Sửu làm đổ trà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Dần mang bản xác nhận chỗ rương xuống, Tịnh chỉ rõ tấm ván có thể dột nếu mưa tạt, xin đổi vị trí trước khi chất hàng. Lưu thấy nhẹ người vì một người chở giỏi lại nói ra chỗ chưa ổn. Bân đồng ý chờ sửa xong, Tấn không thúc. Thanh kiếm ngủ thêm một đêm trong gian khô, còn người chủ trở về phòng trọ chỉ định. Khoảng cách giữa hai nơi ngày mai sẽ dài ra, được nối bằng những tờ giấy nhỏ và những người chịu ghi đúng lúc tay mình nhận vật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu xem lại vỏ gỗ đen, miếng đồng mòn và dây xanh nguyên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
