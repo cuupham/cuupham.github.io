@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
@@ -61,7 +61,7 @@
       <div class="game-heading">
         <h1 id="game-title">Đếm sao<span>.</span></h1>
       </div>
-      <div class="hud dem-sao-hud" aria-label="Thông tin ván chơi">
+      <div class="hud dem-sao-hud" role="group" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
         <p class="stat-chip"><span>Vòng</span><output id="round" aria-live="off">1/10</output></p>
         <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
@@ -79,6 +79,7 @@
       </div>
       <p id="round-status" role="status" tabindex="-1">Đang chờ bắt đầu.</p>
       <fieldset class="dem-sao-choices" id="choices" aria-label="Chọn số sao (phím 1–4)" disabled>
+        <legend class="sr-only">Chọn số sao (phím 1–4)</legend>
         <button class="button" type="button" aria-keyshortcuts="1">–</button>
         <button class="button" type="button" aria-keyshortcuts="2">–</button>
         <button class="button" type="button" aria-keyshortcuts="3">–</button>
@@ -86,6 +87,7 @@
       </fieldset>
       <form id="guess-form">
         <fieldset class="dem-sao-guess" id="guess-controls" disabled>
+          <legend class="sr-only">Hoặc nhập số sao</legend>
           <label for="guess">Hoặc nhập số sao</label>
           <input id="guess" type="number" inputmode="numeric" min="0" step="1" required>
           <button class="button" type="submit">Gửi</button>

@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
@@ -64,14 +64,14 @@
       <div class="game-heading">
         <h1 id="game-title">Tetris<span>.</span></h1>
       </div>
-      <div class="hud" aria-label="Thông tin ván chơi">
+      <div class="hud" role="group" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
         <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
         <p class="stat-chip"><span>Hàng đã xóa</span><output id="lines">0</output></p>
         <p class="stat-chip"><span>Cấp</span><output id="level">1</output></p>
       </div>
       <div class="play-area tetris-play-area">
-        <canvas id="board-tetris" aria-label="Bàn chơi Tetris, 10 cột nhân 20 hàng"></canvas>
+        <canvas id="board-tetris" role="img" aria-label="Bàn chơi Tetris, 10 cột nhân 20 hàng"></canvas>
         <div class="game-overlay" id="game-overlay" hidden>
           <div class="overlay-panel">
             <p id="overlay-title" role="status"></p>
@@ -82,6 +82,7 @@
       </div>
       <p class="game-hint">Mũi tên trái/phải hoặc A/D để di chuyển, mũi tên xuống hoặc S để rơi nhanh, mũi tên lên hoặc X để xoay, Space để rơi ngay, P để tạm dừng. Trên điện thoại thì vuốt hoặc dùng nút bấm bên dưới, chạm vào bàn chơi để xoay.</p>
       <fieldset class="direction-pad" id="direction-pad" aria-label="Điều khiển Tetris" disabled>
+        <legend class="sr-only">Điều khiển Tetris</legend>
         <button type="button" data-action="rotate" aria-label="Xoay khối">↻</button>
         <button type="button" data-action="left" aria-label="Sang trái">←</button>
         <button type="button" data-action="down" aria-label="Rơi nhanh">↓</button>

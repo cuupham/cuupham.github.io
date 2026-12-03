@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
@@ -59,14 +59,14 @@
       <div class="game-heading">
         <h1 id="game-title">Bắt bóng<span>.</span></h1>
       </div>
-      <div class="hud" aria-label="Thông tin lượt chơi">
+      <div role="group" class="hud" aria-label="Thông tin lượt chơi">
         <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
         <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0</output></p>
         <p class="stat-chip"><span>Mạng</span><output id="lives">3</output></p>
         <p class="stat-chip"><span>Cấp độ</span><output id="level">1</output></p>
       </div>
       <div class="play-area">
-        <canvas id="board" width="480" height="360" aria-label="Khu vực chơi Bắt bóng"></canvas>
+        <canvas role="img" id="board" width="480" height="360" aria-label="Khu vực chơi Bắt bóng"></canvas>
         <div class="game-overlay" id="game-overlay">
           <div class="overlay-panel">
             <p id="game-status" role="status">Sẵn sàng chưa?</p>
