@@ -1,0 +1,85 @@
+.bat-buom-game { width: min(100%, 34rem); }
+.bat-buom-game .game-hint { display: block; }
+
+.bat-buom-game .bat-buom-status {
+  min-height: 1.6em;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.bat-buom-board,
+.bat-buom-cover {
+  background:
+    radial-gradient(ellipse 85% 40% at 5% 106%, #2a695c 98%, transparent),
+    radial-gradient(ellipse 75% 35% at 94% 103%, #397968 98%, transparent),
+    radial-gradient(ellipse at 74% 0, #335a63, #172c43 75%);
+}
+
+.bat-buom-board {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: manipulation;
+}
+
+[data-phase="playing"] > .bat-buom-board { cursor: crosshair; }
+
+.bat-buom-board:focus-visible {
+  outline: 3px solid #ffe0a1;
+  outline-offset: -4px;
+}
+
+.bat-buom-cover { position: absolute; inset: 0; }
+
+.bat-buom-cover i {
+  position: absolute;
+  top: 28%;
+  left: 34%;
+  display: block;
+  width: 22%;
+  aspect-ratio: 1.3;
+  background: linear-gradient(#553257, #553257) center / 8% 72% no-repeat;
+  filter: drop-shadow(0 .15rem .24rem #142c40);
+  transform: rotate(-19deg);
+  --wing-light: #ffc3ac;
+  --wing-dark: #ef819d;
+}
+
+.bat-buom-cover i::before,
+.bat-buom-cover i::after {
+  position: absolute;
+  top: 4%;
+  left: 0;
+  width: 47%;
+  height: 80%;
+  border-radius: 36% 65% 39% 57%;
+  background:
+    radial-gradient(ellipse at 36% 31%, #fff4d4 0 12%, transparent 14%),
+    linear-gradient(25deg, var(--wing-dark), var(--wing-light));
+  box-shadow: inset 0 0 0 .07rem #fff9cf66;
+  content: "";
+}
+
+.bat-buom-cover i::after {
+  right: 0;
+  left: auto;
+  transform: scaleX(-1);
+}
+
+.bat-buom-cover i:nth-child(2) {
+  top: 48%;
+  left: 60%;
+  width: 15%;
+  transform: rotate(24deg);
+  --wing-light: #d5c5ff;
+  --wing-dark: #9c84ef;
+}
+
+.bat-buom-cover i:nth-child(3) {
+  top: 16%;
+  left: 69%;
+  width: 9%;
+  transform: rotate(12deg);
+  --wing-light: #b1f5df;
+  --wing-dark: #60c9bc;
+}
