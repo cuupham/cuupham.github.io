@@ -134,6 +134,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 75–79, chương 91–95",
       "suKien": "Nhận việc phòng Liễu thiếu ở mép bản in; đối tờ ghép, thay bản làm việc và ghi người có mặt trong lượt đo. Túc từ chối làm chứng về bến cũ lúc này; chưa sửa quan hệ."
+    },
+    {
+      "moc": "Ngày 80–84, chương 96–100",
+      "suKien": "Tách xác nhận hiện trạng khỏi ngày bàn giao dự kiến; nhận phương án kiểm trực tiếp cổng trong mười ngày làm việc và kiểm lượt vào thực tế. Tra mục lục dẫn tờ bến cũ, chưa xác định liên hệ địa chỉ Miên–Túc."
     }
   ],
   "quanHe": [
@@ -852,7 +856,38 @@ export const STORY_INFO = {
         "soChuong": 95,
         "tieuDe": "Cửa được ghi vào lượt đo",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Bên ngoài cánh cổng đã đo",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Số tờ ở gáy quyển",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Hàng ô chưa nhận trả",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Người nhận chìa không phải người ở",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Đèn trong phòng cuối dãy",
+        "arc": "arc-04"
       }
-    ]
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
