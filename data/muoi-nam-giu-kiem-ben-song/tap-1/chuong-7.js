@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều, Miên mang cháo sang cho Nghiêm, tiện kiểm tra cánh tay ông. Cô nói mình sẽ ở nhờ bà lang hai đêm, cần thời gian trước khi nói chuyện với cha. Thầy nhận lời nhắn để Độ khỏi lo, không khuyên cô về. Lưu dọn chiếc ghế khô cho cô ngồi. Trên bàn, bản vẽ cái đinh nằm cạnh danh sách mười bảy người; hai vật nhỏ chưa đủ bắt ai. Nhưng sáng mai, nếu Triện cấp giấy xét kho, họ biết phải nhìn đúng góc nào của hòm. Lưu chép điều ấy vào sổ, bỏ trống chỗ kết luận mà hôm qua mình đã muốn điền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Vẹn chỉ khoảng cách giữa ba vạch xiên trên bản kê, sân chòi đầy vỏ bào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
