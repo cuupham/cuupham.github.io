@@ -59,6 +59,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 8–12, chương 16–20",
       "suKien": "Tách xác minh hiện trạng khỏi khoản ứng; kiểm thủ công bước rút chứng nhận tạm của hai hồ sơ trong đợt xét; tài vụ nhận bảng thiếu, nguồn thay chưa duyệt"
+    },
+    {
+      "moc": "Ngày 13–16, chương 21–25",
+      "suKien": "Đối chứng từ chi, sửa phần giao tính trùng; cấp nguồn thực một kỳ cho hai hồ sơ, hoãn thay phần ghế quầy còn dùng được; căn cứ thẩm quyền phân bổ chờ trả."
+    },
+    {
+      "moc": "Ngày 17–20, chương 26–30",
+      "suKien": "Kiểm dịch vụ thực nhận; tách lịch hẹn khỏi lời chứng; lập tổ kiểm tra cư trú phạm vi hai hồ sơ, gia hạn kiểm thủ công có hạn; nguồn kỳ sau chưa duyệt."
     }
   ],
   "quanHe": [
@@ -305,9 +313,69 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Bữa cơm có số nhận",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Phần giấy bị thấm nước",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Ai được ký thay ngày mai",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Một suất cơm tính hai lần",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Đôi giày chờ ngoài cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Nguồn tiền có ngày hết",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Bát canh mang về",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Người được giữ chìa khóa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Lời hẹn không phải lời chứng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Hai ngày hẹn trên một tờ lịch",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Cửa mở cho người đến kiểm",
+        "arc": "arc-01"
       }
     ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
