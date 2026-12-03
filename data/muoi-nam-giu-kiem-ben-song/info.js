@@ -1339,9 +1339,38 @@ export const STORY_INFO = {
         "soChuong": 185,
         "tieuDe": "Chuyến không rời cọc",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Đường dây không buộc vào người",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Người thứ ba trước cửa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Dòng sổ bất lợi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Tấm bảng được treo",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Sáu tên ở bờ khô",
+        "arc": "arc-07"
       }
-    ],
-    "tieuDe": "Tập 7: Bến không treo cờ"
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
