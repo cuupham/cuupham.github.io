@@ -173,8 +173,8 @@ export const STORIES = [
     theLoai: "Phép thuật",
     trangThai: TRANG_THAI.DANG_RA,
     tomTat: "Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.",
-    capNhat: '2026-12-02',
-    cacTap: ['tap-1', 'tap-2', 'tap-3', 'tap-4', 'tap-5', 'tap-6', 'tap-7', 'tap-8', 'tap-9', 'tap-10', 'tap-11', 'tap-12', 'tap-13'],
+    capNhat: '2026-12-03',
+    cacTap: ['tap-1', 'tap-2', 'tap-3', 'tap-4', 'tap-5', 'tap-6', 'tap-7', 'tap-8', 'tap-9', 'tap-10', 'tap-11', 'tap-12', 'tap-13', 'tap-14'],
   },
   {
     id: 'doi-tuan-hanh-so-khong',

@@ -159,5 +159,14 @@
       "suKien": "Từ yêu cầu có người thay ở các lớp địa phương, nhóm thương lượng việc đào tạo có trả công và quyền sửa của người dùng. Một đợt gián đoạn lịch cùng bản hướng dẫn phát sai thử thách đường kế nhiệm, trong khi nghề in của Tầm, học phí của Ngạn và đời sống Xóm Rạn vẫn có nghĩa vụ riêng.",
       "tienTrien": "Truyền nghề bằng thử độc lập và giới hạn trách nhiệm; đọc sổ không thay bằng vận hành, kế nhiệm cần sự thuận nhận cùng nguồn chi thật, không xóa di chứng hay gộp nguồn các bến."
     }
-  ]
+  ],
+  "finalResolution": {
+    "through": 420,
+    "arc": "arc-14",
+    "plannedOnly": true,
+    "ch391_400": "fundedboundedPAPERtraining+rolelimits+releasefailure+firstassessment;NOTfinale",
+    "ch401_410": "independentdifferentreaderrepeat+localcorrectionrightsinuse+actualfundedhandoff+openclaimsresponses;technicalqualificationSEPARATE",
+    "ch411_419": "expiry+fundedobligationhandoff+career/familyboundedchoices+independentusewithoutLe;preservebody/legal/archive/privacylimits",
+    "ch420": "ACTUALSERIALENDING;localpaidkeepersowncorrection+STOP+records;Lechoosesboundedwork+home;Tamlocalworkshoprolehandoffnotownership;Nganboundedcareer+honesttuitionledger;openordinaryobligationsnamednotmiraculouslyerased;NO421+NOnewserial+NOtargetraise"
+  }
 }
