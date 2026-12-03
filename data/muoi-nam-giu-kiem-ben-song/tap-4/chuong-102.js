@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi người ghi về, Nghiêm tự gấp tờ ba cột, cất cùng biên nhận. Lưu hỏi mai có cần cậu gọi dậy. Ông đáp người giúp đã nhận giờ; cậu cứ ăn trước khi đi. Câu ấy bình thường đến nỗi làm cậu nghẹn. Có những năm cậu tin thầy biết hết đường qua một buổi khó. Sáng mai ông sẽ phải lần đường bằng những gì mình thực sự thấy, còn học trò sẽ không được mang cái bóng của một người thầy nguyên vẹn tới lấp chỗ ông thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm ngồi bàn gần cửa sổ, tờ liệt kê ba cột trước mặt người ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

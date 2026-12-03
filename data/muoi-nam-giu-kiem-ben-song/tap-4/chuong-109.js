@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Nghiêm đặt biên gửi yêu cầu đối ở ngăn riêng, còn Lưu gấp bản trích sẽ mang về. Ông không được nhẹ tội hơn vì đã chọn đúng tuyến gửi, cũng chưa mất hết quyền làm thầy vì có lỗi. Cậu hỏi lần sau nếu người đối trả lời khác thì thầy có sửa không. Ông nói sẽ phải sửa đúng chỗ, giữ lời trước để còn biết mình đã sai gì. Lưu chưa biết có tin được đến đâu, nhưng ngày mai sẽ không giấu câu hỏi ấy trong lời chào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm nộp yêu cầu đối dấu trả công, trả phí bằng tiền mình còn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

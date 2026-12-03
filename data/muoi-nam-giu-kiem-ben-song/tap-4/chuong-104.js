@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy Lưu đặt bản trích cạnh biên nhận buổi khai Nghiêm. Một tờ kể việc người thầy đã tránh nói, một tờ cho biết người chép đã từ chối nhận thêm. Không tờ nào biết hết chuyện. Nhưng lời khẳng định Tự từng kiểm vật từ nay không còn được đi trong hồ sơ như một câu tự mọc trên giấy. Sáng mai người đưa nó vào sẽ phải nói nguồn của mình, và Lưu không cần tìm một bàn tay bí mật để hỏi điều đang nằm trước mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đinh Hòe đặt sổ việc nhỏ lên quầy trạm, xin nộp đúng hai dòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

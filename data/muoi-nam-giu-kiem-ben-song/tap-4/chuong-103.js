@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên xe về, hai thầy trò không ngồi chung. Lưu tới trước, đợi dưới hiên khi Nghiêm xuống. Cậu nói mình đã nghe phần được phép và chưa biết mai sẽ nghĩ thế nào. Ông đáp cậu không cần nghĩ xong tối nay. Đến bữa, Lưu đặt thêm bát ở bàn quen nhưng không kéo ghế sát hơn. Thầy đã trả lời một câu cậu mang từ Vạc; câu trả lời khiến quãng đường giữa hai người nhìn rõ, và lần này cậu không lấy lòng thương để che nó đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm bắt đầu khai từ tiền công, Lưu ngồi ghế cạnh cửa nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
