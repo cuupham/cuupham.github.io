@@ -1,8 +1,14 @@
+import { STORY_OVERVIEW } from './story-overview.js';
+
 // bai-viet/index.html is the source of truth for the list available without JavaScript.
 // The Playwright suite checks the static cards against this article content registry.
 // Article form follows ARTICLE-STANDARD.md v1.0.0: lede first, one image slot,
 // H2 sections (max 7 words), short paragraphs (2-4 sentences), lists for 3+
 // items, at most one callout, closing section with links. No bold fake headings.
+export async function loadArticleBody(article) {
+  return article.loadLede ? [await article.loadLede(), ...article.body] : article.body;
+}
+
 export const ARTICLES = [
   {
     "id": "chon-o-di-mua",
@@ -1833,7 +1839,7 @@ export const ARTICLES = [
       "<p>Kho có 10 truyện thuộc 9 thể loại, với tổng cộng 1650 chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>",
       "<ul><li>Đời thường — <a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> · 1 tập, 30 chương</li><li>Chuyển sinh — <a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> · 1 tập, 30 chương</li><li>Chuyển sinh — <a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> · 14 tập, 420 chương</li><li>Manga học đường — <a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> · 1 tập, 30 chương</li><li>Tiên hiệp — <a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> · 1 tập, 30 chương</li><li>Đô thị — <a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> · 1 tập, 30 chương</li><li>Trinh thám — <a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> · 1 tập, 30 chương</li><li>Phép thuật — <a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> · 14 tập, 420 chương</li><li>Hành động — <a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> · 14 tập, 420 chương</li></ul>",
       "<h2>Mở kho truyện</h2>",
-      "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">10 truyện trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
+      "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">Giới thiệu các truyện trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
     ]
   },
   {
@@ -2766,25 +2772,7 @@ export const ARTICLES = [
       "<p>Mở <a href=\"/games/\">thư viện game</a> và chọn một game để chơi ngay — hoặc quay lại <a href=\"/truyen/\">Kho truyện</a> khi đã chơi chán.</p>"
     ]
   },
-  {
-    "id": "9-truyen-tren-tobirift",
-    "title": "10 truyện trên Tobirift",
-    "date": "2026-12-01",
-    "category": "Giới thiệu truyện",
-    "excerpt": "Kho truyện Tobirift có truyện đời thường, chuyển sinh, manga học đường, tiên hiệp, đô thị, trinh thám, phép thuật và hành động — mỗi truyện một câu chuyện riêng.",
-    "slug": "bai-viet-9-truyen-tren-tobirift",
-    "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift",
-    "body": [
-      "<p>Kho truyện Tobirift hiện có 10 truyện với tổng cộng 1650 chương. Có 1 truyện đang ra và 9 truyện hoàn thành: 6 truyện có 1 tập, 1 truyện có 7 tập, 3 truyện có 14 tập. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Ten fantasy novel covers in a row, varied genres, bookshelf\"><figcaption>Ảnh minh họa: 10 truyện trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
-      "<aside class=\"callout\">1 truyện đang ra, 9 truyện hoàn thành — 6 truyện 1 tập, 1 truyện 7 tập và 3 truyện 14 tập.</aside>",
-      "<h2>Chọn truyện hợp gu</h2>",
-      "<p>Mười truyện, chín thể loại — mỗi truyện một câu chuyện riêng.</p>",
-      "<ul><li><strong><a href=\"/truyen/muoi-nam-giu-kiem-ben-song.html\">Mười Năm Giữ Kiếm Bên Sông</a> — Kiếm hiệp.</strong> Ở Bến Vạc, người học việc Tạ Lưu nhận một thanh kiếm trả về cùng món nợ của mười bảy người rồi lần theo dấu một thanh quốc kiếm thất lạc.</li><li><strong><a href=\"/truyen/doi-chong.html\">Tại sao thật tệ khi đổi chồng</a> — Đời thường.</strong> Ba tháng sau ly hôn, Hân thấy ảnh cưới của chồng cũ Tuấn bên cạnh Mi, người bạn thân nhất của cô. Tập 1 kể cách Hân đối diện với sự giấu giếm của Mi và bắt đầu lại.</li><li><strong><a href=\"/truyen/chuyen-sinh-di-gioi.html\">Kiếp Này Ta Dựng Lại Bình Minh</a> — Chuyển sinh.</strong> An, kỹ sư thoát nước 28 tuổi, chết khi cứu người mắc kẹt trong đường hầm ngập nước, rồi tái sinh ở làng Bến Tro, Vân Giới. Với ký ức kiếp trước và phù văn khắc trên gốm, cậu tìm cách cứu quê nhà khỏi hạn hán.</li><li><strong><a href=\"/truyen/sieu-nang-hoc-duong.html\">Sân Trường Thiếu Một Nhịp Tim</a> — Manga học đường.</strong> Vũ Hoài An, học sinh lớp 10A3 trường Vọng Khê, thức tỉnh năng lực Lùi Nhịp khi cứu bạn khỏi tấm kính rơi — nhưng mỗi lần dùng, cậu mất vĩnh viễn một ký ức. Cậu lần theo dấu vết những học sinh biến mất khỏi ký ức của cả trường.</li><li><strong><a href=\"/truyen/tien-hiep-huyen-huyen.html\">Tàn Chung Vấn Đạo</a> — Tiên hiệp.</strong> Lâm Hoài, tạp dịch bị coi là phế vật ở Thanh Huyền Tông, mang mảnh chuông đồng của cha — vật luyện được oán khí thành linh lực, nhưng mỗi lần dùng lại lấy đi một ký ức. Hắn lần theo dấu vết trận lũ đã xóa sổ quê nhà Bến Lau.</li><li><strong><a href=\"/truyen/do-thi-hien-dai.html\">Thành Phố Còn Một Người Đợi</a> — Đô thị.</strong> Mai Anh, nhân viên phụ trách khách hàng 26 tuổi ở TP.HCM, nhận dự án cho chuỗi cà phê để lên trưởng nhóm và phụ mẹ trả nợ sửa nhà. Làm việc cùng Minh Khang, cô phát hiện dự toán thiếu chi phí nhân sự và phải giữ vững số liệu thật trước áp lực cấp trên.</li><li><strong><a href=\"/truyen/trinh-tham-bi-an.html\">Khoản Chi Cho Người Chết</a> — Trinh thám.</strong> Một kiểm toán viên nội bộ chết ở chiếu nghỉ cầu thang, ban đầu tưởng là tai nạn trượt ngã. Điều tra viên Lê Hoài An phát hiện vết thương trên đầu nạn nhân không thể do cầu thang gây ra, rồi lần theo dòng tiền sửa chữa khống trong tòa nhà.</li><li><strong><a href=\"/truyen/nguoi-vay-trong-luong.html\">Người Vay Trọng Lượng</a> — Chuyển sinh.</strong> Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.</li><li><strong><a href=\"/truyen/hoc-vien-muoi-den.html\">Học Viện Muối Đen</a> — Phép thuật.</strong> Lệ mang một túi muối nhiễm đen đến kỳ tuyển sinh ở học viện Hải Đăng. Những phép đo nhiệt tưởng như tầm thường dẫn cô tới bí mật dưới nền trường, nơi học phí và hơi ấm của cả thành phố đang bị đánh tráo.</li><li><strong><a href=\"/truyen/doi-tuan-hanh-so-khong.html\">Đội Tuần Hành Số Không</a> — Hành động.</strong> Bị gạch tên khỏi kỳ tuyển đội, Dực ghép đội với một người chạy không nghe được còi và một võ sinh sợ ra đòn. Họ bước vào giải xếp hạng để giành quyền hộ tống dân qua những con đường đầy thú giáp.</li></ul>",
-      "<h2>Bắt đầu đọc ở đâu</h2>",
-      "<p>Cả 10 truyện đều đọc ngay trên trình duyệt. Mở <a href=\"/truyen/\">Kho truyện</a> để chọn truyện bắt đầu đọc; cách chỉnh trang đọc có trong bài <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">Đọc truyện trên Tobirift như thế nào?</a></p>"
-    ]
-  },
+  STORY_OVERVIEW,
   {
     "id": "huong-dan-doc-truyen",
     "title": "Đọc truyện trên Tobirift như thế nào?",
@@ -2813,7 +2801,7 @@ export const ARTICLES = [
       "<p>Nút mặt trăng ở góc trên mỗi trang đổi giao diện tối/sáng cho toàn web, và lựa chọn này cũng được nhớ cho lần ghé sau. Đọc truyện buổi tối thì chuyển sang nền tối cho dịu mắt, rồi chỉnh nền đọc theo ý mình bằng nút “Aa”.</p>",
       "<aside class=\"callout\">Mọi cài đặt đọc chỉ lưu trên trình duyệt của bạn — không có tài khoản, không gửi đi đâu.</aside>",
       "<h2>Đọc tiếp</h2>",
-      "<p>Đọc xong một truyện, bạn có thể quay lại <a href=\"/truyen/\">Kho truyện</a> để chọn truyện khác. Bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">10 truyện trên Tobirift</a> kể mỗi truyện nói về điều gì. Còn nếu mới ghé Tobirift lần đầu, bài <a href=\"/bai-viet/bai-viet.html?bai=tobirift-co-gi\">Tobirift có gì?</a> giới thiệu nhanh toàn bộ web.</p>"
+      "<p>Đọc xong một truyện, bạn có thể quay lại <a href=\"/truyen/\">Kho truyện</a> để chọn truyện khác. Bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">Giới thiệu các truyện trên Tobirift</a> kể mỗi truyện nói về điều gì. Còn nếu mới ghé Tobirift lần đầu, bài <a href=\"/bai-viet/bai-viet.html?bai=tobirift-co-gi\">Tobirift có gì?</a> giới thiệu nhanh toàn bộ web.</p>"
     ]
   },
   {
