@@ -1937,6 +1937,36 @@ export const STORY_INFO = {
         "soChuong": 275,
         "tieuDe": "Dấu ướt trên bậc thứ ba",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Nước đi lối nước",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Viên gạch đặt xuống khay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Phần bọc không được giật ra",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Nhấc cả phần không đọc được",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Tin đến sau bữa sáng",
+        "arc": "arc-10"
       }
     ]
   }
