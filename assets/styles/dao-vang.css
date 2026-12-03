@@ -1,0 +1,87 @@
+.dao-vang-game .game-hint { display: block; }
+
+.dao-vang-area {
+  justify-items: center;
+  align-content: center;
+  min-height: 16rem;
+  padding: 3.75rem var(--space-2) var(--space-2);
+  background: var(--arcade);
+}
+
+.dao-vang-dial,
+.dao-vang-cover {
+  --gold-start: 35deg;
+  --gold-width: 28deg;
+  --rock-start: 132deg;
+  --rock-width: 74deg;
+  position: relative;
+  width: min(100%, 14rem);
+  aspect-ratio: 1;
+  border: 2px solid var(--arcade-grid);
+  border-radius: 50%;
+  background: conic-gradient(
+    from var(--gold-start),
+    #ffd166 0deg var(--gold-width),
+    var(--arcade-grid) var(--gold-width) var(--rock-start),
+    #a2adbd var(--rock-start) calc(var(--rock-start) + var(--rock-width)),
+    var(--arcade-grid) calc(var(--rock-start) + var(--rock-width)) 360deg
+  );
+}
+
+.dao-vang-dial::before,
+.dao-vang-cover::before {
+  position: absolute;
+  inset: 13%;
+  border-radius: 50%;
+  background: var(--arcade);
+  content: "";
+}
+
+.dao-vang-needle {
+  position: absolute;
+  inset: 6% 0 50%;
+  background: var(--cover-letter-color);
+  clip-path: polygon(50% 0, 52% 18%, 51% 18%, 51% 100%, 49% 100%, 49% 18%, 48% 18%);
+  transform-origin: 50% 100%;
+}
+
+.dao-vang-hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--arcade-head);
+  translate: -50% -50%;
+}
+
+.dao-vang-area .game-overlay { grid-template-columns: minmax(0, 26rem); }
+
+.dao-vang-area[data-phase="playing"] .game-overlay {
+  align-content: start;
+  background: transparent;
+  pointer-events: none;
+}
+
+.dao-vang-area[data-phase="playing"] .overlay-panel {
+  width: auto;
+  padding: var(--space-xs) var(--space-2);
+}
+
+.dao-vang-area[data-phase="playing"] #game-status { font-size: var(--font-sm); }
+.dao-vang-area .overlay-sub { margin-top: var(--space-1); }
+
+.dao-vang-dig {
+  width: 100%;
+  min-height: 3.5rem;
+  font-size: 1.125rem;
+  touch-action: manipulation;
+}
+
+.dao-vang-cover { width: min(33%, 6.5rem); }
+.dao-vang-cover .dao-vang-needle { rotate: 47deg; }
+
+@media (min-width: 30rem) {
+  .dao-vang-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
