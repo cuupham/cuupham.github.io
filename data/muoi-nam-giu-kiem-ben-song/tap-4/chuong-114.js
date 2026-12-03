@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước giờ ngủ, Yến đưa lại lá phép đổi buổi, nhắc ngày về và phần phải học bù. Miên cất cạnh vé, thấy lòng yên hơn khi chuyến thăm có mép. Cô vẫn có thể quyết lại nếu điều kiện thực sự thay đổi, nhưng phải nói với những người liên quan, không mất hút rồi gọi đó là thương. Ở Hàm Thủy, Lưu chưa biết cô đã lên đường hay chưa. Cô thổi đèn, để một lời sẽ tới còn phải đi qua con sông thật mới thành cuộc gặp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đọc thư báo nạn ở bàn học, gấp thư lại rồi đi tìm Yến trước khi ra bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

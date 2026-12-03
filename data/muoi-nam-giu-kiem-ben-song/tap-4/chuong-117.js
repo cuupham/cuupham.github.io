@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ở cửa, Miên quay lại bảo lần tới có thể chỉ ngồi ăn trong phòng, không phải cố làm một bữa chợ để chứng hai người vẫn vui. Lưu gật, nói cậu vui thật, cũng mệt thật. Cô cười và đi. Chiều ấy chân vẫn đau, người giúp vẫn là người đã thuê, nhưng cậu không thử bấm chuông sớm để lấp khoảng trống vừa mở. Cậu nằm nghe tiếng sân, cho phép nhớ một người đã chọn trở về với việc của cô, và vẫn biết người ấy muốn gặp mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng Miên phải về, cô mang bánh nóng vào buồng, Lưu muốn cô ở thêm một ngày.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

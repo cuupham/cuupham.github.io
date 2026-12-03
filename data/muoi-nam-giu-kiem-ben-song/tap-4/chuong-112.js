@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi cáng qua cửa mương, Lưu nhìn thấy thuyền khách bị buộc nằm lại, ván kê nằm chỏng trên cạn. Vé về vẫn trong túi áo, tờ giấy khô đến vô lý. Cậu hỏi Sâm có ai dưới thuyền bị mất không. Anh đáp mọi người đã lên, còn một phu rách bàn tay đang được đưa khám; số người sẽ đối lại ở quầy. Lưu nhắm mắt. Cậu đã dừng đúng lúc, vẫn không thoát thương tích. Điều ấy làm cậu sợ hơn cả cơn đau đang tăng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu ngồi ghế chờ sau cọc trắng, Mậu cùng người lái kiểm dây neo ở bến phụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

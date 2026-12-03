@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi về, Nghiêm dọn vỏ quýt vào đĩa rồi dừng vì bàn tay trái run mỏi. Người phụ ca tới mang đĩa đi, ông cảm ơn và tránh sang cho bà làm. Lưu nhìn theo, chẳng thấy thầy nhỏ đi vì một chiếc đĩa không tự mang nổi. Cậu cũng chưa thấy ông được tha. Có lẽ hai điều ấy cần được giữ cùng nhau lâu hơn một buổi chiều. Mai Miên có thể tới; còn Nghiêm sẽ phải bước vào chỗ không có học trò ngồi cạnh và tự nói hết phần mình đã chọn giấu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm nghe đọc hồi đáp từ Vạc ở quầy công, tên ông nằm trong khoản trả đường ngoài tới kho số bảy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

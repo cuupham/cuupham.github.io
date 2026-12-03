@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi Miên về, người phụ ca thắp đèn ở cửa phòng thấp. Lưu nhờ đặt giấy Nứa viết gần chỗ mình, tự ghi vài chữ rồi nghỉ trước khi tay mỏi tăng. Lá hồi đáp không kể mình sắp khỏi, chỉ nói đã nhận, chữ em đọc được rồi. Ngoài sông, một chuyến đò khua mái qua bóng tối; quốc kiếm vẫn mất, trách nhiệm của thầy vẫn còn, cổ chân cậu vẫn nhức. Cậu để lá thư sang mai gói nốt, chọn ngủ trước. Nhà giữ kiếm có thể cần cậu nhiều năm nữa. Đêm nay cậu cũng có quyền cần một ngọn đèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Gió lạnh ngày thứ một trăm sáu mươi sáu, Yến xem cổ chân trái Lưu trong buồng thấp, đèn ở cửa phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
