@@ -87,6 +87,11 @@ export const STORY_INFO = {
       "id": "do-quynh",
       "ten": "Đỗ Quỳnh",
       "vaiTro": "Người đối sổ thuê, nhận đọc hồ sơ có giới hạn"
+    },
+    {
+      "id": "tong-loc",
+      "ten": "Tống Lộc",
+      "vaiTro": "Thợ làm hộp và chuôi gỗ ở Hàm Thủy"
     }
   ],
   "timeline": [
@@ -1589,6 +1594,36 @@ export const STORY_INFO = {
         "id": "chuong-220",
         "soChuong": 220,
         "tieuDe": "Khoảng trống được ghi nhận",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Phần chưa được phép nhấc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Hai khoản công trên một trang",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Bát nóng ở giờ đã chọn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Người thợ không nhận tên kiếm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Hai đầu dây trên cùng số việc",
         "arc": "arc-08"
       }
     ]
