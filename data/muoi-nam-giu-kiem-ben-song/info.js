@@ -1967,6 +1967,66 @@ export const STORY_INFO = {
         "soChuong": 280,
         "tieuDe": "Tin đến sau bữa sáng",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-281",
+        "soChuong": 281,
+        "tieuDe": "Người về không phải chờ gọi lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-282",
+        "soChuong": 282,
+        "tieuDe": "Ánh đèn đi ngang mặt gỉ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-283",
+        "soChuong": 283,
+        "tieuDe": "Bữa cơm có phần giòn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-284",
+        "soChuong": 284,
+        "tieuDe": "Người đứng trước cửa phòng giữ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-285",
+        "soChuong": 285,
+        "tieuDe": "Vai thép hiện dưới bóng ngắn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-286",
+        "soChuong": 286,
+        "tieuDe": "Một buổi không bán thêm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-287",
+        "soChuong": 287,
+        "tieuDe": "Hai tờ giấy được mở khác giờ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-288",
+        "soChuong": 288,
+        "tieuDe": "Kha không đóng dấu vào chỗ trống",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-289",
+        "soChuong": 289,
+        "tieuDe": "Hình sửa không nối được thanh kiếm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-290",
+        "soChuong": 290,
+        "tieuDe": "Chiếc cốc đặt về phía cửa sổ",
+        "arc": "arc-10"
       }
     ]
   }
