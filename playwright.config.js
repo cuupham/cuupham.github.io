@@ -7,8 +7,7 @@ module.exports = defineConfig({
   testDir: 'tests',
   testMatch: '*.spec.js',
   outputDir: 'tests/test-results/final',
-  workers: 1,
-  fullyParallel: false,
+  fullyParallel: true,
   retries: 0,
   reporter: 'list',
   use: {

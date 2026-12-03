@@ -57,7 +57,10 @@ function toLocalURL(reference, documentURL, baseURL) {
 async function openPage(page, pathname) {
   const response = await page.goto(pathname, { waitUntil: 'load' });
   expect(response?.status(), `GET ${page.url()}`).toBe(200);
+  await waitForPageContent(page, pathname);
+}
 
+async function waitForPageContent(page, pathname) {
   // These pages render data after an asynchronous module import.
   if (pathname === '/truyen/') {
     await expect.soft(page.locator('#story-loading'), page.url()).toBeHidden();
@@ -114,13 +117,8 @@ async function expectLocalFiles(request, urls, source) {
 }
 
 for (const pathname of pages) {
-  test(`${pathname} returns HTTP 200`, async ({ request, baseURL }) => {
-    const url = new URL(pathname, baseURL).href;
-    const response = await request.get(url, { maxRedirects: 0 });
-    expect(response.status(), `GET ${url}`).toBe(200);
-  });
-
-  test(`${pathname} has no runtime errors or failed requests`, async ({ page }) => {
+  test(`${pathname} loads without errors or horizontal overflow`, async ({ page }) => {
+    const isHomePage = pathname === '/index.html';
     const errors = [];
     page.on('pageerror', error => errors.push(`pageerror: ${error.message}`));
     page.on('console', message => {
@@ -137,25 +135,14 @@ for (const pathname of pages) {
       }
     });
 
-    await openPage(page, pathname);
-    if (pathname === '/index.html') await enterLibrary(page);
-    await page.evaluate(async () => {
-      // Exercise lazy images without scrolling; decode waits for image requests to finish.
-      await Promise.all(Array.from(document.images, async image => {
-        image.loading = 'eager';
-        await image.decode().catch(() => {});
-      }));
-      await document.fonts.ready;
+    const response = await page.goto(pathname, { waitUntil: 'load' });
+    await test.step('returns HTTP 200', () => {
+      expect.soft(response?.status(), `GET ${page.url()}`).toBe(200);
     });
-    expect(errors, `Browser errors at ${page.url()}`).toEqual([]);
-  });
+    await waitForPageContent(page, pathname);
 
-  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
-    test(`${pathname} fits ${viewport.width}x${viewport.height}`, async ({ page }) => {
-      await page.setViewportSize(viewport);
-      await openPage(page, pathname);
-
-      async function checkWidth(state) {
+    async function checkWidth(viewport, state) {
+      await test.step(`fits ${viewport} (${state})`, async () => {
         const { scrollWidth, innerWidth } = await page.evaluate(async () => {
           await document.fonts.ready;
           return { scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth };
@@ -164,15 +151,34 @@ for (const pathname of pages) {
           scrollWidth,
           `${page.url()} (${state}): scrollWidth=${scrollWidth}px, innerWidth=${innerWidth}px, tolerance=${overflowTolerance}px`,
         ).toBeLessThanOrEqual(innerWidth + overflowTolerance);
-      }
+      });
+    }
 
-      if (pathname === '/index.html') {
-        await checkWidth('welcome');
-        await enterLibrary(page);
-      }
-      await checkWidth('page content');
+    if (isHomePage) {
+      await checkWidth('desktop 1280x800', 'welcome gate');
+      await enterLibrary(page);
+    }
+    await test.step('has no runtime errors or failed requests', async () => {
+      await page.evaluate(async () => {
+        // Exercise lazy images without scrolling; decode waits for image requests to finish.
+        await Promise.all(Array.from(document.images, async image => {
+          image.loading = 'eager';
+          await image.decode().catch(() => {});
+        }));
+        await document.fonts.ready;
+      });
+      expect.soft(errors, `Browser errors at ${page.url()}`).toEqual([]);
     });
-  }
+
+    await checkWidth('desktop 1280x800', 'page content');
+    await page.setViewportSize({ width: 390, height: 844 });
+    if (isHomePage) {
+      await page.getByRole('button', { name: 'Xem lại lời chào' }).click();
+      await checkWidth('mobile 390x844', 'welcome gate');
+      await enterLibrary(page);
+    }
+    await checkWidth('mobile 390x844', 'page content');
+  });
 
   test(`${pathname} references existing local assets`, async ({ page, request, baseURL }) => {
     await openPage(page, pathname);
