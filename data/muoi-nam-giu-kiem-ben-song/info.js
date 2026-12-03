@@ -997,6 +997,36 @@ export const STORY_INFO = {
         "soChuong": 130,
         "tieuDe": "Lửa đủ cho ba ngày nữa",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Thư tới đúng người",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Bàn tay có tên trên phiếu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Nét cá trên miếng sáp",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Kho đóng cửa trước cơn gió",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Người thợ bỏ một lời bảo đảm",
+        "arc": "arc-05"
       }
     ]
   }
