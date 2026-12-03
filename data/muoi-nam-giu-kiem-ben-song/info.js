@@ -1997,6 +1997,36 @@ export const STORY_INFO = {
         "soChuong": 285,
         "tieuDe": "Vai thép hiện dưới bóng ngắn",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-286",
+        "soChuong": 286,
+        "tieuDe": "Một buổi không bán thêm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-287",
+        "soChuong": 287,
+        "tieuDe": "Hai tờ giấy được mở khác giờ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-288",
+        "soChuong": 288,
+        "tieuDe": "Kha không đóng dấu vào chỗ trống",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-289",
+        "soChuong": 289,
+        "tieuDe": "Hình sửa không nối được thanh kiếm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-290",
+        "soChuong": 290,
+        "tieuDe": "Chiếc cốc đặt về phía cửa sổ",
+        "arc": "arc-10"
       }
     ]
   }
