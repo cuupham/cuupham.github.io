@@ -1,5 +1,12 @@
 {
+  "scripts": {
+    "check:site": "node scripts/check-site.mjs",
+    "check:html": "html-validate \"*.html\" \"{bai-viet,games,truyen}/**/*.html\"",
+    "check:links": "export PATH=\"$PATH:$HOME/.local/bin\"; command -v lychee >/dev/null || { echo 'Install Lychee 0.24.2 from https://github.com/lycheeverse/lychee/releases/tag/lychee-v0.24.2 and put the lychee binary in ~/.local/bin.' >&2; exit 127; }; lychee --offline --remap \"^https://cuupham\\.github\\.io/(.*)$ file://$PWD/\\$1\" \"*.html\" \"bai-viet/**/*.html\" \"games/**/*.html\" \"truyen/**/*.html\"",
+    "check": "npm run check:site && npm run check:html && npm run check:links"
+  },
   "devDependencies": {
-    "@playwright/test": "^1.65.1"
+    "@playwright/test": "^1.65.1",
+    "html-validate": "^11.25.0"
   }
 }
