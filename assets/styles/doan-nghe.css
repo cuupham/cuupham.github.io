@@ -1,0 +1,84 @@
+.doan-nghe-game .game-hint { display: block; }
+
+.doan-nghe-area {
+  background: var(--arcade);
+  color: var(--cover-letter-color);
+}
+
+.doan-nghe-area .game-overlay {
+  position: static;
+  background: transparent;
+}
+
+.doan-nghe-status .overlay-sub { margin-top: var(--space-xs); }
+
+.doan-nghe-clues {
+  margin: 0;
+  padding: 0 var(--space-3) var(--space-3) calc(var(--space-3) + 1.25rem);
+  line-height: 1.6;
+}
+
+.doan-nghe-clues li + li { margin-top: var(--space-xs); }
+
+.doan-nghe-actions:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.doan-nghe-actions .button {
+  width: 100%;
+  padding-inline: var(--space-2);
+  text-align: left;
+  touch-action: manipulation;
+}
+
+.doan-nghe-actions .button:disabled { cursor: default; }
+
+.doan-nghe-actions .button[data-result="correct"] {
+  background: var(--arcade-head);
+  color: var(--arcade);
+}
+
+.doan-nghe-actions .button[data-result="wrong"] {
+  background: var(--arcade-food);
+  color: var(--arcade);
+}
+
+@media (min-width: 30rem) {
+  .doan-nghe-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.doan-nghe-cover {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: .5rem;
+  width: min(40%, 6rem);
+  aspect-ratio: 5 / 6;
+  padding-inline: .875rem;
+  border-radius: .625rem;
+  background: var(--overlay-btn-bg);
+  box-shadow: .35rem .4rem 0 var(--arcade-grid);
+  transform: rotate(-10deg);
+}
+
+.doan-nghe-cover::before {
+  position: absolute;
+  top: -.3rem;
+  left: 25%;
+  width: 50%;
+  height: .75rem;
+  border-radius: .25rem;
+  background: var(--arcade-head);
+  content: "";
+}
+
+.doan-nghe-cover i {
+  height: .4rem;
+  border-radius: .2rem;
+  background: var(--arcade);
+  opacity: .65;
+}
+
+.doan-nghe-cover i:nth-child(2) { width: 75%; }
+.doan-nghe-cover i:last-child { width: 88%; }
