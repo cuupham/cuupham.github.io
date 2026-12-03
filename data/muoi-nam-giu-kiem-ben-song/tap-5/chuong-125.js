@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, Lưu ngừng việc sau giờ đã định, dù bản đối mới còn thiếu. Chân đau làm cậu tỉnh một lượt, người phụ tới đúng ca, nhắc ngày khám sau chứ không bảo việc lò sẽ khiến cậu quên đau. Cậu nằm nghe mưa trên mái. Một phần vụ việc đã sáng nhờ người dám nhận điều khiến mình yếu đi; phần khác cần một sợi dây buộc hàng và số cân rất thường. Nếu hai thứ ấy không khớp, người có quyền giữ tiền sẽ giải thích bằng cách nào?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hòe nộp trang sổ than còn bám muội cho Kính, thú nhận đã ghép lửa với lò Uyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

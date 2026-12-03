@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy gió đổi, cổ chân lại đau sâu; cậu gọi đúng người, không đợi tới lúc không chịu nổi để chứng mình đã khá. Ngoài lò, Uyển đếm ba ngày than và việc sửa đã nhận, vẫn chưa viết số công được hứa vào cột đã thu. Phục ra kho tính khoản phải rút khỏi chuyến mua mới. Mỗi người đã ký một phần đường lui. Đến hạn tiền thật có rời túi, hay thỏa thuận sẽ lại là một thanh kiếm đẹp được đặt trên giấy?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch129.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi đối ngày thứ một trăm bảy mươi chín mở đầu bằng việc đọc lại quyền người ngồi giữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

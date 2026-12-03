@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ở quầy, người giữ tủ bọc từng bộ phận theo hình mới, thêm niêm có tất cả bên chứng. Cử xin dời hạn giữ tới ngày thứ một trăm tám mươi hai để kịp bàn; người góp tiền thuận, khoản phí đổi tiếp tục ngừng tính trong đúng phần hạn kéo dài. Kính nhận công đã làm, không nhận thêm lượt mài. Ông đi về trước khi trời tối. Hộp gỗ nằm yên, giữ được mặt gãy mà không hứa mặt gãy ấy rồi sẽ chịu nói hết. Bây giờ người ta có đủ giới hạn để thương lượng, còn có đủ can đảm nhận một kết quả không hoàn toàn có lợi cho mình không?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cử muốn mài một mép mẫu, Kính bày hai tờ giấy tính được mất trước mặt ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Hòe báo Uyển sẽ tự tới, mang bản đặt hàng còn nguyên. Lưu xin cuộc gặp ở phòng ngoài quầy nếu quầy có chỗ, còn phần cậu nghe qua bản chép được đọc đối, không yêu cầu mọi người tụ quanh giường. Cậu đã nhận đọc hai trang, chưa nhận một thanh kiếm. Đêm xuống, chân đau khi gió lùa; cậu nhờ khép cửa rồi đặt câu hỏi lên đầu giấy: ai đã thuận dùng loại thép nào? Trước khi hỏi ai làm gãy kiếm, có lẽ phải biết họ từng được trả công để làm ra thứ gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thợ lò Thạch Hòe tới cửa buồng bệnh mang bó giấy, Lưu đang chờ Yến xem lại nẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

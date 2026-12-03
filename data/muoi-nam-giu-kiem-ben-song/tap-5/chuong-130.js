@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên tới sau giờ riêng để ăn bữa cậu đã chọn từ sáng. Cậu kể đã nhận công, thua một điều mình từng tin về thép và giữ được mặt gãy cho người cần hỏi tiếp. Cô kể buổi học mình muốn đăng ký, chưa biết tháng tới thu xếp ra sao. Lưu hỏi muốn cậu nghe hay cùng tính, cô chọn ăn trước. Ngoài sông có tiếng đò rời, trong ngõ hai lò có lửa đủ ba ngày nữa bằng việc đã bán được. Quốc kiếm vẫn chưa về, người tên Sầm còn phải được tìm đúng. Cậu để câu hỏi ấy ở quầy, giữ bữa tối này cho hai người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phục trả tiền qua quầy trước giờ cân trưa, Uyển cùng Cử xin tách từng phần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

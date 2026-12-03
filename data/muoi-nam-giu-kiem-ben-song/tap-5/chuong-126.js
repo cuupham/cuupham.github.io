@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bản đề nghị của Phục tới sau bữa tối, có con số thực thay lời bù chung. Lưu chưa đọc, đã hết lượt công và đến giờ nghỉ. Cậu nhờ để sáng. Trong phòng, chiếc cốc vẫn phải có người đặt gần tay trái, chân vẫn ở trong nẹp; ở quầy, một phần tiền công đã có cửa ra khỏi túi người giữ. Chẳng việc nào cần cậu làm như mình mạnh hơn để được tiếp tục. Câu hỏi mới nằm gọn hơn: hai phần còn lại có thể giải quyết bằng điều đã biết, hay phải phá thêm một mặt thép mới biết được?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tính kho trải hai trang sổ liên tiếp, Uyển nhìn đường mực chạy qua mép trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy, Lưu nhờ trả tiền người đọc từ phần công thứ hai. Sau khoản đó chẳng còn nhiều, cậu vẫn muốn lấy bản vẽ về giữ. Cậu xin phép mua bản sao thay vì đưa nó vào giấy nghề của mình như điều tự thấy. Ngoài cửa, Miên đi qua sau ca học chỉ kịp chào. Cậu kể hôm nay học được rằng mặt thép cũng có phần không cho mắt biết. Cô cười bảo sáng nay mình đọc sai một vạch cân, rồi về ăn. Hai người giữ câu chuyện dở tới lần gặp sau; chiếc khe trên bản vẽ vẫn chưa chịu nói thay một buổi nung bị bỏ trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Kính đặt hai mảnh kiếm lên gỗ sáng, Hòe nghiêng người chỉ vết tối trên mặt gãy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
