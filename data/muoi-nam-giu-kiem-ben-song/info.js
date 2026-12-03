@@ -967,6 +967,36 @@ export const STORY_INFO = {
         "soChuong": 125,
         "tieuDe": "Buổi lửa bị bỏ trống",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Số cân ở hai đầu dây",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Không mài mất mặt gãy",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Lò còn tiếng người",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Phần tiền không mua lời",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Lửa đủ cho ba ngày nữa",
+        "arc": "arc-05"
       }
     ]
   }
