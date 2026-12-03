@@ -9,6 +9,7 @@ const plainLabels = {
   'chuyen-sinh-di-gioi': new Set(['người làng', 'trạm', 'lò gốm', 'cộng đồng', 'gia đình']),
   'doi-tuan-hanh-so-khong': new Set(['đội số không']),
   'sieu-nang-hoc-duong': new Set(['anh trai', 'em gái']),
+  'muoi-nam-giu-kiem-ben-song': new Set(['nhà thu thủy']),
 };
 
 function findCharacter(name, characters, storyId) {

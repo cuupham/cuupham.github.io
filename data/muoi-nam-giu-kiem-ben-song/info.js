@@ -39,6 +39,11 @@ export const STORY_INFO = {
       "vaiTro": "Người bán cá, vợ phu Đào Mộc"
     },
     {
+      "id": "dao-moc",
+      "ten": "Đào Mộc",
+      "vaiTro": "Phu đò mất tích ở cồn Dâu, chồng Bà Sồi"
+    },
+    {
       "id": "ha-trien",
       "ten": "Hà Triện",
       "vaiTro": "Lại mục tiếp đơn ở công đường"
