@@ -2369,6 +2369,36 @@ export const STORY_INFO = {
         "soChuong": 345,
         "tieuDe": "Một lượt cửa đã nhích",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Tiền công đặt trên ván",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Hai chỗ chờ trên đường cao",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Bao cát dừng ở khúc quanh",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Cửa chưa được mở",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Bếp lửa ở sân cao",
+        "arc": "arc-12"
       }
     ]
   }
