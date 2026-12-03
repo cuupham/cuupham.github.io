@@ -715,6 +715,36 @@ export const STORY_INFO = {
         "soChuong": 85,
         "tieuDe": "Chữ ký phía người bán",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Người cầm chìa khóa kho dây",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Hai lịch không ghim cùng một đinh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Khoảng sân không có đối thủ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Sáu nhịp và tiếng gọi dừng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Bờ ở lại, bờ đi tới",
+        "arc": "arc-03"
       }
     ]
   }
@@ -722,4 +752,4 @@ export const STORY_INFO = {
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
