@@ -80,6 +80,17 @@ async function enterLibrary(page) {
   await expect(page.locator('#library'), page.url()).toBeVisible();
 }
 
+test('the home stat chips match the story, chapter, and article registries', async ({ page }) => {
+  const { STORY_OVERVIEW } = await import('../data/story-overview.js');
+  const { ARTICLES } = await import('../data/articles.js');
+
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await openPage(page, '/index.html#ve');
+  await expect(page.locator('.gateway-card[href="/truyen/"] .stat-chip'))
+    .toHaveText(`${STORY_OVERVIEW.storyCount} truyện · ${STORY_OVERVIEW.chapterTotal} chương`);
+  await expect(page.locator('.gateway-card[href="/bai-viet/"] .stat-chip')).toHaveText(`${ARTICLES.length} bài viết`);
+});
+
 test('the welcome gate remembers entry, supports replay, and honors the about link', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await openPage(page, '/index.html');
@@ -229,7 +240,7 @@ test('/index.html theme toggle switches both ways and persists', async ({ page }
   await expect(rootElement, page.url()).toHaveAttribute('data-theme', startingTheme);
 });
 
-test('/bai-viet/ lists links to all seven articles', async ({ page, request, baseURL }) => {
+test('/bai-viet/ lists links to the original articles', async ({ page, request, baseURL }) => {
   await openPage(page, '/bai-viet/');
   const hrefs = await page.locator('.article-list a[href]').evaluateAll(links => links.map(link => link.href));
   const urls = hrefs.map(href => toLocalURL(href, page.url(), baseURL)).filter(Boolean);
@@ -282,6 +293,7 @@ test.describe('the static article list', () => {
 
   test('matches the registry in display order without JavaScript', async ({ page }) => {
     const { ARTICLES } = await import('../data/articles.js');
+    const { STORY_OVERVIEW } = await import('../data/story-overview.js');
     await openPage(page, '/bai-viet/');
     const cards = await page.locator('.article-list .article-card').evaluateAll(links =>
       links.map(link => ({
@@ -291,9 +303,10 @@ test.describe('the static article list', () => {
         category: link.querySelector('.article-card-meta').textContent.split(' · ')[1].trim(),
         excerpt: link.querySelector('.article-card-excerpt').textContent.trim(),
       })));
-    expect(cards).toHaveLength(108);
+    expect(cards).toHaveLength(ARTICLES.length);
+    // The no-JavaScript overview card serves its own editorial fallback copy.
     expect(cards).toEqual(ARTICLES.map(({ id, href, title, date, category, excerpt }) =>
-      id === storyOverviewId
+      id === STORY_OVERVIEW.id
         ? { href, title: 'Các truyện trên Tobirift', date, category, excerpt: 'Xem thể loại và tóm tắt từng truyện để chọn truyện hợp gu.' }
         : { href, title, date, category, excerpt }));
   });
@@ -346,14 +359,14 @@ for (const article of originalArticles) {
   test(`the article template preserves ${article.id}`, async ({ page }) => {
     const pathname = articleURL(article.id);
     const isStoryOverview = article.id === storyOverviewId;
+    const { STORY_OVERVIEW } = isStoryOverview
+      ? await import('../data/story-overview.js')
+      : {};
     let { title: articleTitle, excerpt, firstParagraph } = article;
-    let stories;
     if (isStoryOverview) {
-      ({ STORIES: stories } = await import('../data/stories.js'));
-      const genres = [...new Set(stories.map(story => story.theLoai))];
-      articleTitle = `${stories.length} truyện trên Tobirift`;
-      excerpt = `Kho truyện Tobirift có ${genres.length} thể loại: ${new Intl.ListFormat('vi').format(genres)}. Mỗi truyện một câu chuyện riêng.`;
-      firstParagraph = new RegExp(`^Kho truyện Tobirift hiện có ${stories.length} truyện với tổng cộng \\d+ chương\\. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình\\.$`);
+      articleTitle = STORY_OVERVIEW.title;
+      excerpt = STORY_OVERVIEW.excerpt;
+      firstParagraph = (await STORY_OVERVIEW.loadLede()).replace(/<[^>]*>/g, '').trim();
     }
 
     await openPage(page, pathname);
@@ -380,11 +393,17 @@ for (const article of originalArticles) {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical);
 
     if (isStoryOverview) {
-      await expect(page.locator('.article-body > ul > li > strong > a')).toHaveText(stories.map(story => story.tieuDe));
+      const overviewCallout = STORY_OVERVIEW.body[1].replace(/<[^>]*>/g, '').trim();
+      const genreParagraph = STORY_OVERVIEW.body[3].replace(/<[^>]*>/g, '').trim();
+      await expect(page.locator('.article-body > aside.callout')).toHaveText(overviewCallout);
+      await expect(page.locator('.article-body').getByText(genreParagraph, { exact: true })).toBeVisible();
+      await expect(page.locator('.article-body > ul > li')).toHaveCount(STORY_OVERVIEW.storyCount);
+      await expect(page.locator('.article-body > ul > li > strong > a'))
+        .toHaveText(STORY_OVERVIEW.storyList.map(story => story.title));
       await openPage(page, '/bai-viet/');
       const card = page.locator(`.article-card[href="${pathname}"]`);
-      await expect(card.locator('.article-card-title')).toHaveText(articleTitle);
-      await expect(card.locator('.article-card-excerpt')).toHaveText(excerpt);
+      await expect(card.locator('.article-card-title')).toHaveText(STORY_OVERVIEW.title);
+      await expect(card.locator('.article-card-excerpt')).toHaveText(STORY_OVERVIEW.excerpt);
     }
   });
 }

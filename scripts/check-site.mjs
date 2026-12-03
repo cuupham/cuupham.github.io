@@ -22,19 +22,14 @@ async function checkRegistry() {
   assert.equal(new Set(ids).size, STORIES.length, 'Duplicate story IDs in the registry');
 
   const infos = new Map();
-  let total = 0;
   for (const story of STORIES) {
     const { STORY_INFO } = await import(`../data/${story.id}/info.js`);
     const taps = Object.keys(STORY_INFO).filter(key => key.startsWith('tap'))
       .map(key => key.replace(/^tap/, 'tap-'));
     assert.deepEqual(taps.sort(), [...story.cacTap].sort(), `${story.id}: volume IDs differ`);
     infos.set(story.id, STORY_INFO);
-    total += Object.values(STORY_INFO)
-      .filter(tap => tap && Array.isArray(tap.cacChuong))
-      .reduce((sum, tap) => sum + tap.cacChuong.length, 0);
   }
-  assert.ok(total > 0, 'Total chapter count must be positive');
-  return { storyCount: STORIES.length, infos, total };
+  return { infos };
 }
 
 const namedEntities = new Map(Object.entries({
@@ -91,12 +86,13 @@ function hasClass(attrs, name) {
   return attrs.get('class')?.split(/\s+/).includes(name);
 }
 
-async function checkTotals(storyCount, total) {
+async function checkTotals() {
   const { ARTICLES, loadArticleBody } = await import('../data/articles.js');
+  const { STORY_OVERVIEW } = await import('../data/story-overview.js');
+  const { storyCount, chapterTotal } = STORY_OVERVIEW;
   const home = stripNonContent(readFileSync(join(root, 'index.html'), 'utf8'));
   const storyGateway = 'index.html: story gateway';
   const about = 'index.html: #ve';
-  const articleGateway = 'index.html: article gateway';
   const gateway = (href, label) => findTag(home, attrs =>
     attrs.get('href') === href && hasClass(attrs, 'gateway-card'), label).body;
 
@@ -104,35 +100,63 @@ async function checkTotals(storyCount, total) {
     [storyGateway, htmlText(gateway('/truyen/', storyGateway))],
     [about, htmlText(findTag(home, attrs => attrs.get('id') === 've', about).body)],
   ];
-  for (const id of ['tobirift-co-gi', '9-truyen-tren-tobirift']) {
+  for (const id of ['tobirift-co-gi', STORY_OVERVIEW.id]) {
     const label = `data/articles.js: ${id}`;
     const article = ARTICLES.find(article => article.id === id);
     assert.ok(article, `${label}: article is missing`);
     // The article template inserts these fields into main and renders body as HTML.
     const body = await loadArticleBody(article);
-    if (id === '9-truyen-tren-tobirift') {
-      assert.equal(article.title, `${storyCount} truyện trên Tobirift`, `${label}: title must match the registry`);
-      assert.match(htmlText(body[0]), new RegExp(`\\b${total} chương\\b`), `${label}: lede must match the chapter total`);
+    if (id === STORY_OVERVIEW.id) {
+      const calloutLabel = `${label}: callout`;
+      const callout = findTag(body.join('\n'), (attrs, name) =>
+        name === 'aside' && hasClass(attrs, 'callout'), calloutLabel);
+
+      assert.equal(article.title, STORY_OVERVIEW.title, `${label}: title must match the registry`);
+      assert.equal(article.excerpt, STORY_OVERVIEW.excerpt,
+        `${label}: excerpt must match the genres in the registry`);
+      assert.equal(htmlText(body[0]).trim(), htmlText(await STORY_OVERVIEW.loadLede()).trim(),
+        `${label}: lede must match the story and chapter totals`);
+      assert.equal(htmlText(callout.body).trim(), htmlText(STORY_OVERVIEW.body[1]).trim(),
+        `${calloutLabel} must match the registry status and volume counts`);
+      const genreParagraph = htmlText(STORY_OVERVIEW.body[3]).trim();
+      assert.ok(body.some(section => htmlText(section).trim() === genreParagraph),
+        `${label}: genre paragraph must match the story and genre counts`);
     }
     const text = [article.title, article.date, article.category, article.excerpt, htmlText(body.join('\n'))];
     contents.push([label, text.join('\n')]);
   }
   for (const [label, text] of contents) {
     assert.match(text, new RegExp(`\\b${storyCount} truyện\\b`), `${label}: expected ${storyCount} truyện`);
-    assert.match(text, new RegExp(`\\b${total} chương\\b`), `${label}: expected ${total} chương`);
+    assert.match(text, new RegExp(`\\b${chapterTotal} chương\\b`), `${label}: expected ${chapterTotal} chương`);
     // A volume breakdown may correctly mention 6 stories.
     assert.doesNotMatch(text, /(?:hiện có|tổng cộng)\s+(?:6 truyện|30 chương)\b/i, `${label}: stale overall total`);
   }
 
-  const chipLabel = `${articleGateway} .stat-chip`;
-  const chip = findTag(gateway('/bai-viet/', articleGateway), attrs => hasClass(attrs, 'stat-chip'), chipLabel);
-  assert.equal(htmlText(chip.body).replace(/\s+/g, ' ').trim(), '108 bài viết', `${chipLabel}: expected 108 bài viết`);
+  // Single SSOT exception: STORY_OVERVIEW has no gameCount field and there is no browser-readable games registry.
+  // This Node-side directory count is the sole test oracle. Site code must not compute it.
+  const gameCount = readdirSync(join(root, 'games'), { withFileTypes: true })
+    .filter(entry => entry.isFile() && entry.name.endsWith('.html') && entry.name !== 'index.html').length;
+  for (const [href, expected] of [
+    ['/truyen/', `${storyCount} truyện · ${chapterTotal} chương`],
+    ['/games/', `${gameCount} trò chơi`],
+    ['/bai-viet/', `${ARTICLES.length} bài viết`],
+  ]) {
+    const label = `index.html: ${href} gateway .stat-chip`;
+    const chip = findTag(gateway(href, label), attrs => hasClass(attrs, 'stat-chip'), label);
+    assert.equal(htmlText(chip.body).replace(/\s+/g, ' ').trim(), expected, label);
+  }
 
-  const stories = stripNonContent(readFileSync(join(root, 'truyen/index.html'), 'utf8'));
+  const storyIndex = stripNonContent(readFileSync(join(root, 'truyen/index.html'), 'utf8'));
   const descriptionLabel = 'truyen/index.html: meta description';
-  const { attrs } = findTag(stories, (attrs, name) => name === 'meta' && attrs.get('name') === 'description', descriptionLabel);
-  assert.match(attrs.get('content') ?? '', new RegExp(`${storyCount} truyện.*${total} chương`),
-    `${descriptionLabel}: expected ${storyCount} truyện followed by ${total} chương`);
+  const { attrs } = findTag(storyIndex, (attrs, name) => name === 'meta' && attrs.get('name') === 'description', descriptionLabel);
+  assert.match(attrs.get('content') ?? '', new RegExp(`${storyCount} truyện.*${chapterTotal} chương`),
+    `${descriptionLabel}: expected ${storyCount} truyện followed by ${chapterTotal} chương`);
+
+  const ogDescription = 'og:description';
+  const ogDescriptionLabel = `truyen/index.html: ${ogDescription}`;
+  const { attrs: ogAttrs } = findTag(storyIndex, (attrs, name) => name === 'meta' && attrs.get('property') === ogDescription, ogDescriptionLabel);
+  assert.match(ogAttrs.get('content') ?? '', new RegExp(`${storyCount} truyện.*${chapterTotal} chương`),
+    `${ogDescriptionLabel}: expected ${storyCount} truyện followed by ${chapterTotal} chương`);
 }
 
 async function checkRelations(infos) {
@@ -159,8 +183,8 @@ async function marked(paragraphs, names = []) {
 }
 
 async function main() {
-  const { storyCount, infos, total } = await check('Story registry and volumes', checkRegistry);
-  await check('Home, story index, and overview totals', () => checkTotals(storyCount, total));
+  const { infos } = await check('Story registry and volumes', checkRegistry);
+  await check('Home, story index, and overview totals', checkTotals);
   await check('Relation members and labels', () => checkRelations(infos));
 
   await check('Proper names: screenshot paragraph excludes ordinary sentence and dialogue starts', async () => {
