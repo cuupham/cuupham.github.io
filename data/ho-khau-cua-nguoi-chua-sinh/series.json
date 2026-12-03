@@ -31,6 +31,11 @@
       "id": "bach",
       "ten": "Bách",
       "vaiTro": "Trưởng quầy hộ tịch phường Cồn, phải duyệt chi phí và hồ sơ ngoại lệ"
+    },
+    {
+      "id": "van",
+      "ten": "Vân",
+      "vaiTro": "Thợ may thuê tầng trệt số sáu ngõ Lò Vôi, chăm cha cần ghế lăn; tự chọn phạm vi xác minh cư trú"
     }
   ],
   "timeline": [
@@ -45,6 +50,14 @@
     {
       "moc": "Ngày 2–4, chương 6–10",
       "suKien": "Truy khoản ứng; Túc khởi động chứng nhân; tách lỗi đường biên khỏi nghĩa vụ khoản ứng, giữ hồ sơ gốc"
+    },
+    {
+      "moc": "Ngày 5–7, chương 11–15",
+      "suKien": "Xác minh nhà Vân; mở điểm giao cơm, chưa có nguồn hỗ trợ kỳ mới; Túc nhận yêu cầu ngừng chia sẻ của dì Sương"
+    },
+    {
+      "moc": "Ngày 8–12, chương 16–20",
+      "suKien": "Tách xác minh hiện trạng khỏi khoản ứng; kiểm thủ công bước rút chứng nhận tạm của hai hồ sơ trong đợt xét; tài vụ nhận bảng thiếu, nguồn thay chưa duyệt"
     }
   ],
   "quanHe": [
