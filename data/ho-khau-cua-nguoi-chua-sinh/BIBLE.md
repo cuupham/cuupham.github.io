@@ -1,5 +1,5 @@
 # ho-khau-cua-nguoi-chua-sinh | agent retrieval SSOT
-status: new | published1-10 | target420 immutable | series.json=14 arcs×30 | no sequel/restart
+status: ongoing | published1-30 | target420 immutable | series.json=14 arcs×30 | no sequel/restart
 world: contemporary unnamed city; phường Cồn; hẻm Bờ Gạch; address/identity coupled to anomalous allocations; future-child rights erode living recognition; memory != machine status
 cast: Lê Miên27 contract registrar, spatial/map expert; Túc16 foster brother erased class list7days beforech1; Định archivist prior overuse damaged route memory; Hạnh laundry night worker mother1; Dì Sương food stall/witness; Bách chief with budget constraint
 bond: Miên forged biological-sibling relation when fostering Túc after bus-terminal clearance; no blood bond; Túc wants consent/agency/home; no solution repeating forgery
@@ -56,3 +56,25 @@ money: Vânselfpaysnewmeals16+19receipts not acceptanceoldadvance; Bách20staffh
 bond: Túc14withdrawalrespected→20doesnotrecopySươngsheet; Sươnglimiteduseack20 originalsremaincase; Túc20schoolpaperworks/mealreaderfails/relationshipproceduredeferredbyownchoice; no forgedbloodrenewal
 costcarry20: Miênnumbnessroutevulnerability/careerreview ongoing; Định17routeerror+agreedhandoff,20needsstoplocationhelp, no cure; Vân19lostorder+pasttimecost/unfundedmeals; Báchbudgetaccountability/overtime; Hạnhpastlostworkunrefunded; Sươngawninginspectionopen no provenretaliation
 remaining21-30: replacementbudgetpartial21-25; examine authoritytocollateralizefuture rights no unsupportedinsider; actualsignedlogrootcauseopen, originalinkcause laterboundedtests; ch30witnessresidencecheckingteam notdebtabolition; coreend420unchanged
+
+plan21-30: target420 immutable; arc1 closes30 by witness-assisted residence inspection, not serialending
+21 image wetbudget/requestreplacement/voucherabsent/narrowcopy/timecost/noinventedmoney/receiptrequest
+22 dialogue entitlementauthority/obtainannex/restrictedscope/acceptredaction/delay/admitunknown/authoritychain
+23 action duplicateinvoice/reconcile/sharedsupply/returnoverclaim/smallerbudget/Vânchoosesaccuracy/submit
+24 domestic Túcshoes/ordinarywant/witnessscheduling/limitedroster/nofullnames/lostconvenience/asknotrecruit
+25 timestamp approval/bridgefund/deferredwork/Báchacceptsvisiblepostponement/onecycleonly/payoff/expiry
+26 quietaftermath/mealdelivery/checkactualreceipt/Hạnhunpaidtime/recordunrepairedloss/nofalseclosure/reviewreminder
+27 dialogue Địnhrepresentation/custodyhandoff/roleconfusion/limiteddelegate/notcure/askhelp/inspectionproposal
+28 action proposedpubliclist/protectwitness/evidenceindependence/declinemandatorygroup/thinnerroster/Sươngboundedchoice/revisedprotocol
+29 image twoforms/inspectrenewal/temporaryholdexpiry/fileextensionbeforedeadline/stafftime/institutionalnotpersonal/receiveconfirmation30
+30 quietoffice firstinspection/launchteam/checkindependentroles/assignpaidchecks+consent/limitedtwohouses/localresolution/nextconsentedcase
+questionledger: 21extra-voucher→23duplicatecheckPAID;22authorization-annex absentrepresentation→29report+30openrequest partial, originauthority open31-60;24availability-vs-testimony→28protocol→30operationPAID;25bridge-expiry→29renewal→30receivedPAID bounded; physicalinkcause remainsopen no test/inventedlaw.
+
+checkpoint30: published1-30; arc1/tap1complete, serialDANG_RA target420/14arcs; day13ch21/day14ch22/day15ch23-24/day16ch25/day17ch26/day18ch27/day19ch28/day20ch29-30; next31tap2
+money25: budgetholder authorizes1cycle realreserve shift; Bách defers only usable waitingchairs, brokenchair blocked+replacementreserve deducted; postedreschedule/accountability; invoices verified23duplicate delivery fee removed+alreadyselfpaidmeals excluded; 25kitchen+water acknowledge execution; 26actualmeal+waterchecked; no refundpastselfpay/lostwages; nextcycleundecided29-30, redexpirycalendar retained
+custody27-30: originalssealedĐịnh+shiftlog; nooverlay; Địnhlimitedweeklyworksession+alternate-dutyhandoff, choosespersonalcontact separately; routecards+helpneeded unchanged; nodemandonmemoryasproof; copiesnumbered/scoped, cannotopenoriginalwithoutauthorization
+team30: Báchsigneddecision twoexistingcases only, paidhours+assignedshifts, separateindependenttestimony+voluntaryschedule; noauthorityeditfutureallocation/canceldebt; Sương28hearingonly→30newboundedfirsthandstatement, oldwithdrawnprivatesheetnotrevived; Túc24/28schedulingmodes+30voluntarycontactcodes, NOofficialwitnesscertifier/nosigneddatacustody; unknownnewcaseonlyblankform notautomaticadmission
+data30: scopedmanualwithdrawalcheck renewed bydataauthority throughnextround withnewexpiry, familyreceiptconfirmed; no globalpause/permanentpolicy; originalinkstillfaded rootcauseopen; noheartbeat/ĐọcChồng since18, residualnumbness26
+bond24/26/30: repairTúcshoespaidpromisenotwitnessreward; schoolpaperworks/readerrecognitionnotrestored, truekinshipprocedurestilldeferred; Miênask/consent notforgery; Định27declinespermanentrole, no cure
+questions21-30: 21voucherreconcile→23deliveryduplicatePAID; 22tracedallocationannex request(noabsenceproof)→29reportpending→30authorityrequestOPEN31-60; 24schedule-vs-testimony→28correctedprotocol→30separateintakePAID; 25onecycleexpiry→29separateapplications→30manualcheckrenewalPAIDbounded/newmoneyOPEN; inkcause3/18OPEN; next31 voluntarynewcase+sourceannexinquiry, no unsupportedinsider/broadaccess
+rule-before-payoff: independentmarks2/3+fieldverification15→30scopedresidencecheck; custody6/17/18→27handoff→30copiesonly; reserveauthority/price25 precedes realreceipt26; renewalrequest29 precedes signedapproval30
