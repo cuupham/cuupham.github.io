@@ -2610,6 +2610,36 @@ export const STORY_INFO = {
         "soChuong": 380,
         "tieuDe": "Phần ghế còn để trống",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Lời được hỏi tại chỗ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Căn cứ trước lời quyết",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Bà Sồi không nhận một gương mặt",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Dấu lệnh không biết cầm kiếm",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Bánh mềm để nguội một chút",
+        "arc": "arc-13"
       }
     ]
   }
