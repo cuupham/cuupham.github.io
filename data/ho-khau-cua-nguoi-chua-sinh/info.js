@@ -42,6 +42,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 1–2, chương 1–5",
       "suKien": "Phát hiện phân bổ cho trẻ chưa sinh; đối chiếu hẻm Bờ Gạch; nhận hồ sơ ngoại lệ, giữ nước ba ngày làm việc"
+    },
+    {
+      "moc": "Ngày 2–4, chương 6–10",
+      "suKien": "Truy khoản ứng; Túc khởi động chứng nhân; tách lỗi đường biên khỏi nghĩa vụ khoản ứng, giữ hồ sơ gốc"
     }
   ],
   "quanHe": [
@@ -197,6 +201,36 @@ export const STORY_INFO = {
         "id": "chuong-5",
         "soChuong": 5,
         "tieuDe": "Dấu nhận ngoài mép sổ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Người nhớ đường bằng những tấm vé",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Người làm chứng không đứng cùng hàng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Ô cửa không được vẽ lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Tên để ở mặt trong",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Nước chảy qua một đường biên",
         "arc": "arc-01"
       }
     ]
