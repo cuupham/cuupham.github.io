@@ -17,6 +17,8 @@ module.exports = defineConfig({
     viewport: { width: 1280, height: 800 },
     serviceWorkers: 'block',
     screenshot: 'only-on-failure',
+    trace: 'on-first-retry',
+    video: 'off',
     launchOptions: {
       args: [
         '--no-sandbox',
@@ -29,6 +31,6 @@ module.exports = defineConfig({
   webServer: {
     command: 'node tests/static-server.js',
     url: baseURL,
-    reuseExistingServer: false,
+    reuseExistingServer: true,
   },
 });
