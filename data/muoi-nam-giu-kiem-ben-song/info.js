@@ -1183,6 +1183,36 @@ export const STORY_INFO = {
         "soChuong": 160,
         "tieuDe": "Chỗ ngồi không phải để chờ gọi",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Người được mời lên thuyền",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Tiền công ở phía bên kia",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Điều Sa không kể",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Hòm thư có một khóa",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Phần tên Kha tự giữ",
+        "arc": "arc-06"
       }
     ]
   }
