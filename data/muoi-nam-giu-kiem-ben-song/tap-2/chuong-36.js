@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều Nhạn tới cảm ơn Quỳ đã chịu quay thuyền, trả tiền bến phát sinh theo biên nhận. Ông chỉ nhận phần thật mất, xin bỏ phần ăn vì đã bán được mấy chiếc chum. Họ ngồi chia bát nước, nói chuyện giá hàng trước khi lại nhắc công đường. Lưu cất thư của Tấn vào túi chuyển trạm, ghi người nhận thật rõ. Ngoài bãi có người gọi đổi cọc neo. Một trận mưa ở thượng nguồn đang đẩy nước tới sớm, và các thuyền chở nặng chưa được báo luồng nào sẽ mở vào đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Quỳ trở về mang túi giấy bọc mo cau, con trai đã lớn đi cùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

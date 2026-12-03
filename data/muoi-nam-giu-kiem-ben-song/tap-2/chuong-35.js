@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, thư về Bến Vạc được gửi qua trạm có số nhận. Lưu báo mình chưa nhận kiếm, tay có lúc tê nên đang giảm viết, việc hòm vẫn đợi mở sổ lưu. Trong thư riêng cậu hỏi thầy cách ghi một người nhớ lẫn mà chưa biết có nói dối không. Viết xong, cậu nhận ra thầy từng dạy câu trả lời bằng chính việc đọc lại mọi chỗ mình đã làm sai. Cậu không xóa câu hỏi. Trên mái nhà trọ, một con chim đậu trượt rồi tự lấy lại chân, làm rơi xuống hiên một vệt muối đã khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sửu nhớ bàn có hai túi một lúc, vết trà ướt mép chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

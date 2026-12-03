@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trạm hẹn ngày mai hỏi riêng tổ trưởng kéo cọc và đối lại trang hoàn tiền với tập nháp. Nhạn chọn ở thêm, bán một phần hàng trả công thay vì buộc người làm chờ vô hạn. Lưu gửi thư về Vạc báo điểm dừng ấy, kèm địa chỉ để giấy triệu của thầy không lạc đường. Khi đặt bút xuống, cậu nghe tiếng Tấn trả thanh gỗ chèn tủ vào đúng ngăn Bân chỉ. Ngoài mưa, bến vẫn còn những khoản chưa biết người lĩnh và một dòng tên kho chưa biết nơi đến. Đèn trong gian khô được thắp lên, đủ sáng để sáng mai họ đọc tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bân đem kiếm của Tấn ra kiểm lần nữa, Tấn xác nhận dây xanh và vết sứt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

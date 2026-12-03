@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm ấy Tấn ăn cùng mọi người, phần cơm do anh trả từ tiền công vừa được phép nhận. Anh ăn chậm như chưa quen không có ai đứng ngoài cửa đợi lấy bát. Dư tới xin lỗi về chuyện bỏ cọc; Tấn bảo việc ấy làm lời mình yếu đi, mai hãy kể lại cho đủ rồi tính chuyện tha thứ. Lưu bước một vòng ngắn dưới hiên, nhịp thở vẫn đứt ở lúc quay. Cậu dừng nghỉ, nhìn hai người đàn ông ngồi cách nhau một chỗ trống trên ghế, không ai vội kéo họ sát lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đem mẩu tre ba vạch, vật người thu trao thay giấy nộp tiền kéo cọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

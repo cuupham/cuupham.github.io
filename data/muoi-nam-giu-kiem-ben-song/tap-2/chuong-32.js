@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều họ vào Lạch Mặn. Cọc ngoài cửa phủ một lớp vỏ trắng, thuyền phải nối hàng chờ người gọi. Từ quầy, một viên thu tiền giơ tấm ván ghi mức phí. Bên dưới bảng, người khác đặt chiếc rá không có chữ. Nhạn lấy tiền qua trạm đúng bảng, vẫn chưa đụng đến rá. Người kia gõ ngón lên thành, hỏi bà định ngủ ngoài luồng hay sao. Kha chưa lên tiếng. Lưu ngồi trong mui, nghe tiếng nước vỗ vào mạn và nhìn người lái phụ cúi xuống tháo rồi buộc lại một nút dây vốn không hề lỏng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thuyền nghiêng giữa sóng, Lưu bấu tay trái vào mép ghế, khuỷu nhói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
