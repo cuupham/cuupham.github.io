@@ -76,6 +76,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 21–24, chương 31–35",
       "suKien": "Oanh tự nộp yêu cầu lối vào; kiểm độc lập cổng và cầu thang; thỏa thuận giao chìa cơ trong lúc hồ sơ xét riêng. Bản trích mới chỉ cho thấy căn cứ chi, chưa đủ căn cứ nhận quyền tương lai."
+    },
+    {
+      "moc": "Ngày 25–28, chương 36–40",
+      "suKien": "Giữ chi phí và quyền riêng tư sau mở cổng; nguồn kỳ sau còn thiếu; đối bản mực chưa xác định nguyên nhân; tìm số nhận phụ lục, xác nhận cư trú Oanh trong phạm vi riêng, thẻ vẫn lỗi."
     }
   ],
   "quanHe": [
@@ -417,6 +421,36 @@ export const STORY_INFO = {
         "id": "chuong-35",
         "soChuong": 35,
         "tieuDe": "Một chìa khóa không đổi tên ai",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Không chụp người đang ngủ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Khoản thiếu không đi qua chiếc ghế",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Bản sao không chịu kể thêm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Dấu nhận ở mép trang",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Chỗ treo hai chiếc chìa",
         "arc": "arc-02"
       }
     ]
