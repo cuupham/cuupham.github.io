@@ -2705,6 +2705,36 @@ export const STORY_INFO = {
         "soChuong": 410,
         "tieuDe": "Tờ xác nhận nằm cạnh sổ đang dùng",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Phần việc được chọn trước chiếc ghế",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Sổ thật mở đúng một phần",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Khoảng chờ không mất khi cửa đóng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Bản lịch đổi trước giờ có hiệu lực",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Người nhận lại còn ngồi sau cửa",
+        "arc": "arc-14"
       }
     ]
   }
