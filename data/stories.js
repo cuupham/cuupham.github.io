@@ -17,6 +17,11 @@ export function duongDanBia(id) {
 export const STORIES = [
 {
   "id": "muoi-nam-giu-kiem-ben-song",
+  "bia": duongDanBia('muoi-nam-giu-kiem-ben-song'),
+  "biaMeta": { width: 1024, height: 1536, variants: [
+    { path: 'assets/images/covers/muoi-nam-giu-kiem-ben-song-256.webp', width: 256, height: 384 },
+    { path: 'assets/images/covers/muoi-nam-giu-kiem-ben-song-512.webp', width: 512, height: 768 },
+  ] },
   "highlightProperNames": true,
   "tieuDe": "Mười Năm Giữ Kiếm Bên Sông",
   "theLoai": "Kiếm hiệp",
