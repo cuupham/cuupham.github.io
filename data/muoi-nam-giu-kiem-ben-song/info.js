@@ -1781,6 +1781,36 @@ export const STORY_INFO = {
         "soChuong": 250,
         "tieuDe": "Một bát canh không đứng tên ai",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Người được quyền lật tờ giấy",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Dòng chữ sát nếp gấp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Sau khi người nhận đã đi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Chỗ trống bên nồi thuốc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Bản nhận ở đầu dây bên kia",
+        "arc": "arc-09"
       }
     ]
   }
