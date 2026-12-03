@@ -2027,6 +2027,66 @@ export const STORY_INFO = {
         "soChuong": 290,
         "tieuDe": "Chiếc cốc đặt về phía cửa sổ",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-291",
+        "soChuong": 291,
+        "tieuDe": "Phần thép và phần được phép",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-292",
+        "soChuong": 292,
+        "tieuDe": "Số việc ở mép trang lò",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-293",
+        "soChuong": 293,
+        "tieuDe": "Món canh không đợi đọc thư",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-294",
+        "soChuong": 294,
+        "tieuDe": "Dòng tiền bị kéo sang hàng khác",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-295",
+        "soChuong": 295,
+        "tieuDe": "Thanh kiếm chưa lên bệ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Chiếc ngăn kéo không mang tên vua",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Thép đã nhận, khoản thu còn lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Dấu nhận không phải phép nối",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Câu hỏi Kha chưa được trả lời thay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Buổi tối khép một tập giấy",
+        "arc": "arc-10"
       }
     ]
   }
@@ -2041,4 +2101,4 @@ STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
