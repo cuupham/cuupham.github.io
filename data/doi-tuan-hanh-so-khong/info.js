@@ -160,7 +160,7 @@ export const STORY_INFO = {
       "ten": "Người giữ lịch mùa sau",
       "tuChuong": 391,
       "denChuong": 420,
-      "suKien": "Các đầu tuyến xét chuyển giao phần lập lịch và kiểm công cho người đủ điều kiện sau đào tạo riêng; người từ chối vẫn có đường riêng, việc chăm đêm và quyết định tuyến giữ đúng thẩm quyền, các nghĩa vụ mùa trước có người tiếp nhận thực.",
+      "suKien": "Các đầu tuyến chuyển giao giới hạn phần chuẩn bị lịch và đối chiếu công sau đào tạo, thử sai, nghỉ và đánh giá độc lập; Sợi, Đan, Khiết tự chọn phạm vi, nhận việc thật dưới giám sát, bàn giao và được trả công. Quyền tuyến, chăm, đêm, thiết bị và duyệt trả giữ ở người đủ vai; nghĩa vụ còn tiếp có người nhận cùng hạn. Kết chương 420: kỳ kế nhiệm nhỏ được nhận thật, đội Số Không giữ tình bạn và quyền nghỉ trong đời riêng, thương tích cùng giới hạn còn nguyên.",
       "tienTrien": "Kế nhiệm qua thử sai, nghỉ và đánh giá độc lập; quyền mới chỉ hiệu lực sau kiểm điều kiện và bàn giao thật, không thành quyền chỉ huy vô hạn."
     }
   ],
@@ -2705,22 +2705,82 @@ export const STORY_INFO = {
         "soChuong": 410,
         "tieuDe": "Tờ xác nhận nằm cạnh sổ đang dùng",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Phần việc được chọn trước chiếc ghế",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Sổ thật mở đúng một phần",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Khoảng chờ không mất khi cửa đóng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Bản lịch đổi trước giờ có hiệu lực",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Người nhận lại còn ngồi sau cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Tiền công rời khỏi dòng đã duyệt",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Hồ sơ còn mở có người giữ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Một lá thư được trả bằng chuyện nhà",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Chiếc băng đội nằm bên cửa sổ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Những người được phép rời ca",
+        "arc": "arc-14"
       }
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap14.trangThai = TRANG_THAI.HOAN_THANH;
