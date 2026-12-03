@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy cậu viết phần trả lời Du, liệt kê việc đã đối rồi đóng phạm vi bằng chính câu đã thuận. Chặng Sậy tới cửa nhận Hàm Thủy không còn bị giấy chứng sai khép lại; đoạn giá gỗ được thấy đúng bằng một đoạn giá gỗ. Cậu nhớ tiếng phu hỏi giá vải, nhận ra bí mật lớn vẫn phải đi qua việc nhỏ mà không được nuốt mất đời người làm nó. Ngày mai cậu sẽ bàn đường về, mang theo điều biết thêm và cả điều đủ sức để lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai cuốn sổ mở trên bàn, người coi kho đặt bảng đổi ký hiệu cạnh trang nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

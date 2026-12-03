@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, cậu dán thư, ghi mình muốn đi chợ nếu lịch về kịp, còn ngày sẽ báo khi có vé. Ở Sậy, Miên gấp chăn khô vào góc giường trước khi thắp đèn luyện một hàng chữ. Không ai biết bên kia đang làm đúng việc gì giờ ấy. Lưu thôi đo khoảng cách bằng số ngày không thấy nhau, bắt đầu tính nó bằng những điều vẫn có thể nói thật. Một ngày nghỉ được giữ lại cũng có thể là chỗ để lần gặp sau không mắc thêm món nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu đọc thư Miên trong phòng trọ, thay khăn kê tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

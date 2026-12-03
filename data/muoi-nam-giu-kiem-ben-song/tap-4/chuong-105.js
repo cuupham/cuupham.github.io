@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, cậu kể Nghiêm điều mình được nhận: đã biết ai tạo câu kết luận, và câu ấy đã được rút khỏi đường dùng. Thầy hỏi cậu có nhẹ không. Lưu đáp có, rồi bảo nhẹ không có nghĩa muốn nhìn ai cũng dễ hơn. Ông gật, không đem chuyện người khác nhận sai so với lỗi mình. Bên mâm cơm, lần đầu cậu nói được với thầy rằng một lời khai hữu ích vẫn có thể làm người nghe giận. Nghiêm nghe hết, để phần giận ấy có chỗ ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhuận nộp bản dự thảo gấp tư, xin đọc lời giải trình trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

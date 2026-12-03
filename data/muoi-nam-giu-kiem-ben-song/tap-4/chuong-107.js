@@ -14,3 +14,18 @@ export const CHUONG = {
     "Nghiêm ăn chậm vì mệt sau buổi làm việc riêng. Ông hỏi cậu có muốn ngày mai cùng tới không; nếu có phải xin rõ người dự, không theo tên thầy trò. Lưu bảo mình đi với người giúp đã thuê, thầy nghỉ để lo phần khai còn lại. Ông nhận, không buồn ra mặt để giữ cậu. Đèn hành lang tắt từng ngọn. Một yêu cầu có chỗ dừng đã nằm trong sổ, còn việc dừng thật sẽ phải do chính cậu làm khi ngày ấy tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh mang bảng mục lục đã đối số, trả lời đơn hỏi mã ca.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

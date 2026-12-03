@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lưu trở vào kiểm vé một lần rồi thôi. Cậu đã biết nguồn một lời giả làm chứng và nghe thầy nói một phần im lặng, đủ để chuyến đi có chỗ kết mà không phải giả vờ mọi món nợ đều hết. Ngoài hiên, Nghiêm còn ngồi đợi giờ người giúp tới. Sáng mai con đường ra bến vẫn phải được nhìn lại trước khi bước. Cậu tắt đèn sớm, để lại dưới tay trái lá thư chưa nhận hồi đáp và một khoảng thời gian không đem hứa trước cho bất cứ hồ sơ nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu đặt giấy hẹn ca của Sâm trước mặt, nói sẽ rời Hàm Thủy vào chuyến ngày mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

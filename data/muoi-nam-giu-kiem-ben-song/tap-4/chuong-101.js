@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy cậu sang hỏi Nghiêm có muốn ăn cùng. Ông nhận, không mang tập lời khai tới bàn. Họ nói chuyện mái Thu Thủy đang cần chèn trước mùa mưa, việc Nứa học chữ và món rau luộc quá già. Lưu vẫn chờ điều lớn hơn sau từng khoảng lặng, nhưng không dùng bữa cơm để hỏi lén. Ngày kia cậu sẽ ngồi nghe với tư cách người chưa biết. Giữ nổi chỗ ngồi ấy có lẽ khó hơn việc tìm đủ tiền thuê nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ trọ đặt hai thẻ tiền trước mặt Lưu, bát cháo còn nóng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
