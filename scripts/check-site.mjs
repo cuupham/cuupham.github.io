@@ -1,0 +1,204 @@
+import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+const root = resolve(import.meta.dirname, '..');
+
+async function check(name, run) {
+  try {
+    return await run();
+  } catch (error) {
+    throw new Error(`${name}: ${error.message}`);
+  }
+}
+
+async function checkRegistry() {
+  const { STORIES } = await import('../data/stories.js');
+  const chapterStories = readdirSync(join(root, 'data'), { withFileTypes: true })
+    .filter(entry => entry.isDirectory() && readdirSync(join(root, 'data', entry.name))
+      .some(name => /^tap-\d+$/.test(name))).map(entry => entry.name).sort();
+  const ids = STORIES.map(story => story.id);
+  assert.deepEqual(ids.toSorted(), chapterStories, 'Registry and chapter directory IDs differ');
+  assert.equal(new Set(ids).size, STORIES.length, 'Duplicate story IDs in the registry');
+
+  const infos = new Map();
+  let total = 0;
+  for (const story of STORIES) {
+    const { STORY_INFO } = await import(`../data/${story.id}/info.js`);
+    const taps = Object.keys(STORY_INFO).filter(key => key.startsWith('tap'))
+      .map(key => key.replace(/^tap/, 'tap-'));
+    assert.deepEqual(taps.sort(), [...story.cacTap].sort(), `${story.id}: volume IDs differ`);
+    infos.set(story.id, STORY_INFO);
+    total += Object.values(STORY_INFO)
+      .filter(tap => tap && Array.isArray(tap.cacChuong))
+      .reduce((sum, tap) => sum + tap.cacChuong.length, 0);
+  }
+  assert.ok(total > 0, 'Total chapter count must be positive');
+  return { storyCount: STORIES.length, infos, total };
+}
+
+const namedEntities = new Map(Object.entries({
+  amp: '&', apos: "'", quot: '"', lt: '<', gt: '>', nbsp: '\u00a0',
+  ensp: '\u2002', emsp: '\u2003', thinsp: '\u2009', Tab: '\t', NewLine: '\n',
+}));
+
+function decodeEntities(text) {
+  return text.replace(/&(#x[\da-f]+|#\d+|[a-z][\da-z]*);/gi, (entity, value) => {
+    if (!value.startsWith('#')) return namedEntities.get(value) ?? entity;
+    const codePoint = Number(value[1].toLowerCase() === 'x'
+      ? `0x${value.slice(2)}` : value.slice(1));
+    return codePoint <= 0x10ffff ? String.fromCodePoint(codePoint) : '\ufffd';
+  });
+}
+
+function stripNonContent(html) {
+  return html.replace(/<!--[\s\S]*?-->|<(script|style|noscript|template)(?=[\s>])[^>]*>[\s\S]*?<\/\1\s*>/gi, '');
+}
+
+const htmlTag = /<(\/?)([a-z][\w:-]*)(?=[\s/>])((?:[^'"<>]|"[^"]*"|'[^']*')*)>/gi;
+
+function htmlText(html) {
+  // Preserve the whitespace between text nodes when removing inline markup.
+  return decodeEntities(stripNonContent(html).replace(htmlTag, ''));
+}
+
+function attributes(source) {
+  return new Map([...source.matchAll(/([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)))?/g)]
+    .map(([, name, doubleQuoted, singleQuoted, unquoted]) =>
+      [name.toLowerCase(), decodeEntities(doubleQuoted ?? singleQuoted ?? unquoted ?? '')]));
+}
+
+// Only the tags used by the totals selectors need to be located in the source.
+function findTag(html, matches, label) {
+  const tags = [...html.matchAll(htmlTag)];
+  const openings = tags.filter(([, closing, name, source]) =>
+    !closing && matches(attributes(source), name.toLowerCase()));
+  assert.equal(openings.length, 1, `${label}: expected one matching element, found ${openings.length}`);
+  const opening = openings[0];
+  const name = opening[2].toLowerCase();
+  if (name === 'meta') return { attrs: attributes(opening[3]) };
+
+  let depth = 1;
+  for (const tag of tags.slice(tags.indexOf(opening) + 1)) {
+    if (tag[2].toLowerCase() !== name) continue;
+    depth += tag[1] ? -1 : 1;
+    if (depth === 0) return { body: html.slice(opening.index + opening[0].length, tag.index) };
+  }
+  assert.fail(`${label}: missing closing ${name} tag`);
+}
+
+function hasClass(attrs, name) {
+  return attrs.get('class')?.split(/\s+/).includes(name);
+}
+
+async function checkTotals(storyCount, total) {
+  const { ARTICLES } = await import('../data/articles.js');
+  const home = stripNonContent(readFileSync(join(root, 'index.html'), 'utf8'));
+  const storyGateway = 'index.html: story gateway';
+  const about = 'index.html: #ve';
+  const articleGateway = 'index.html: article gateway';
+  const gateway = (href, label) => findTag(home, attrs =>
+    attrs.get('href') === href && hasClass(attrs, 'gateway-card'), label).body;
+
+  const contents = [
+    [storyGateway, htmlText(gateway('/truyen/', storyGateway))],
+    [about, htmlText(findTag(home, attrs => attrs.get('id') === 've', about).body)],
+  ];
+  for (const id of ['tobirift-co-gi', '9-truyen-tren-tobirift']) {
+    const label = `data/articles.js: ${id}`;
+    const article = ARTICLES.find(article => article.id === id);
+    assert.ok(article, `${label}: article is missing`);
+    // The article template inserts these fields into main and renders body as HTML.
+    const text = [article.title, article.date, article.category, article.excerpt, htmlText(article.body.join('\n'))];
+    contents.push([label, text.join('\n')]);
+  }
+  for (const [label, text] of contents) {
+    assert.match(text, new RegExp(`\\b${storyCount} truyện\\b`), `${label}: expected ${storyCount} truyện`);
+    assert.match(text, new RegExp(`\\b${total} chương\\b`), `${label}: expected ${total} chương`);
+    // A volume breakdown may correctly mention 6 stories.
+    assert.doesNotMatch(text, /(?:hiện có|tổng cộng)\s+(?:6 truyện|30 chương)\b/i, `${label}: stale overall total`);
+  }
+
+  const chipLabel = `${articleGateway} .stat-chip`;
+  const chip = findTag(gateway('/bai-viet/', articleGateway), attrs => hasClass(attrs, 'stat-chip'), chipLabel);
+  assert.equal(htmlText(chip.body).replace(/\s+/g, ' ').trim(), '108 bài viết', `${chipLabel}: expected 108 bài viết`);
+
+  const stories = stripNonContent(readFileSync(join(root, 'truyen/index.html'), 'utf8'));
+  const descriptionLabel = 'truyen/index.html: meta description';
+  const { attrs } = findTag(stories, (attrs, name) => name === 'meta' && attrs.get('name') === 'description', descriptionLabel);
+  assert.match(attrs.get('content') ?? '', new RegExp(`${storyCount} truyện.*${total} chương`),
+    `${descriptionLabel}: expected ${storyCount} truyện followed by ${total} chương`);
+}
+
+async function checkRelations(infos) {
+  const { parseRelation } = await import('../src/features/novel/relations.js');
+  for (const [id, info] of infos) {
+    for (const relation of info.quanHe ?? []) {
+      const { members, label } = parseRelation(relation, info.nhanVat ?? [], id);
+      const [names, ...labelParts] = relation.split(': ');
+      assert.deepEqual(members.map(({ name }) => name), names.split(' — '), `${id}: ${relation}: member names differ`);
+      assert.equal(label, labelParts.join(': '), `${id}: ${relation}: label differs`);
+      for (const { name, character, plainLabel } of members) {
+        assert.equal(Boolean(character) || plainLabel, true, `${id}: unresolved relation member ${name}`);
+      }
+    }
+  }
+}
+
+const properNames = '../src/features/novel/proper-names.js';
+
+async function marked(paragraphs, names = []) {
+  const { createNameHighlighter } = await import(properNames);
+  const highlight = createNameHighlighter(paragraphs, names);
+  return paragraphs.map(p => highlight(p).map(s => p.slice(s.start, s.end)));
+}
+
+async function main() {
+  const { storyCount, infos, total } = await check('Story registry and volumes', checkRegistry);
+  await check('Home, story index, and overview totals', () => checkTotals(storyCount, total));
+  await check('Relation members and labels', () => checkRelations(infos));
+
+  await check('Proper names: screenshot paragraph excludes ordinary sentence and dialogue starts', async () => {
+    const { CHUONG } = await import('../data/muoi-nam-giu-kiem-ben-song/tap-1/chuong-1.js');
+    const { PROPER_NAME_SEEDS } = await import('../src/features/novel/proper-name-seeds.js');
+    const result = await marked(CHUONG.noiDung, PROPER_NAME_SEEDS['muoi-nam-giu-kiem-ben-song']);
+    assert.deepEqual(result.at(-1), ['Lưu', 'Nghiêm', 'Lưu', 'Lưu']);
+    assert.ok(result[0].includes('Tạ Lưu'), 'First paragraph is missing Tạ Lưu');
+    assert.ok(result[0].includes('Bến Vạc'), 'First paragraph is missing Bến Vạc');
+    assert.ok(result[2].includes('Vũ Nghiêm'), 'Third paragraph is missing Vũ Nghiêm');
+  });
+
+  await check('Proper names: known names and given-name suffixes at sentence and quotation starts', async () => {
+    const { namesFromInfo } = await import(properNames);
+    const names = namesFromInfo({ nhanVat: [{ ten: 'Vũ Nghiêm' }, { ten: 'Từ Cát' }, { ten: 'Người kể' }] });
+    assert.deepEqual(await marked(['“Nghiêm!” Vũ Nghiêm đáp. Từ Cát đến. Từ bờ bên kia. Người kể.'], names),
+      [['Nghiêm', 'Vũ Nghiêm', 'Từ Cát']]);
+  });
+
+  await check('Proper names: mid-sentence evidence, dialogue starts, and ellipses', async () => {
+    assert.deepEqual(await marked(['Chiều xuống. “Mai con sang.” — Không đi! Chỉ hỏi… Cậu về. Đến bờ. Từ xa. Dưới đèn.']), [[]]);
+    assert.deepEqual(await marked(['Vẹn đứng đó. “Vẹn?” Tôi gọi Vẹn.', '“Lạ tên.” Quỳnh ra cửa.']),
+      [['Vẹn', 'Vẹn', 'Vẹn'], []]);
+    assert.deepEqual(await marked(['Trần Vỹ đứng đó. Người gọi Trần Vỹ.']), [['Trần Vỹ', 'Trần Vỹ']]);
+    assert.deepEqual(await marked(['“Quỳnh ra cửa.”', 'NASA xuất hiện.']), [[], []]);
+    assert.deepEqual(await marked(['Bến mở cửa. Tôi tới Bến Vạc.']), [['Bến Vạc']]);
+  });
+
+  await check('Proper names: punctuation, repeated names, acronyms, digits, and multiword boundaries', async () => {
+    assert.deepEqual(await marked(['Tôi gặp (Tạ Lưu), Tạ Lưu… rồi Tạ Lưu! Ở Thanh Huyền Tông, ông mở WHO lúc 12:30, mã 10A3.', 'WHO gọi.'], ['Tạ Lưu']),
+      [['Tạ Lưu', 'Tạ Lưu', 'Tạ Lưu', 'Thanh Huyền Tông', 'WHO'], ['WHO']]);
+    assert.deepEqual(await marked(['Tôi gặp Jean-Luc ở Hà Nội. Jean-Luc về.'], ['Hà Nội']),
+      [['Jean-Luc', 'Hà Nội', 'Jean-Luc']]);
+    const text = 'Tôi gặp Ta\u0323 Lu\u031bu. Ta\u0323 Lu\u031bu về.';
+    assert.equal((await marked([text], ['Tạ Lưu']))[0].length, 2);
+  });
+
+  console.log('Site checks passed.');
+}
+
+try {
+  await main();
+} catch (error) {
+  console.error(`Site check failed: ${error.message}`);
+  process.exitCode = 1;
+}

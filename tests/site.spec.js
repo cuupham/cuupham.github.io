@@ -97,6 +97,8 @@ test('the welcome gate remembers entry, supports replay, and honors the about li
 
   await page.evaluate(() => { location.hash = '#ve'; });
   await expect(gate).toBeHidden();
+  await expect(about).toBeVisible();
+  await expect(page.locator('.gateway-card[href="/truyen/"]')).toBeVisible();
   await expect(about).toBeInViewport();
   await page.goto(articleURL('tobirift-co-gi'));
   await page.getByRole('link', { name: 'Mục Về', exact: true }).click();
@@ -344,6 +346,9 @@ for (const article of originalArticles) {
     const title = `${article.title} — Tobirift`;
     const canonical = new URL(pathname, productionOrigin).href;
 
+    if (article.id === 'tobirift-co-gi' || article.id === '9-truyen-tren-tobirift') {
+      await expect(page.locator('main')).toBeVisible();
+    }
     await expect(page.locator('#article-title')).toHaveText(article.title);
     await expect(page.locator('#article-date')).toHaveAttribute('datetime', article.date);
     await expect(page.locator('#article-date')).toHaveText(article.date.split('-').reverse().join('/'));
