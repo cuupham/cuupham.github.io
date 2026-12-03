@@ -655,6 +655,36 @@ export const STORY_INFO = {
         "soChuong": 75,
         "tieuDe": "Người ký ngoài nắp hòm",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Buổi cuối không sang sông",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Giá của một giờ mở bến",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Dòng ghi về lớp vải ngoài",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Một tháng để xét lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Chỗ chờ đã có người trả lời",
+        "arc": "arc-03"
       }
     ]
   }
