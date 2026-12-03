@@ -37,6 +37,11 @@ export const STORY_INFO = {
       "id": "van",
       "ten": "Vân",
       "vaiTro": "Thợ may thuê tầng trệt số sáu ngõ Lò Vôi, chăm cha cần ghế lăn; tự chọn phạm vi xác minh cư trú"
+    },
+    {
+      "id": "oanh",
+      "ten": "Oanh",
+      "vaiTro": "Thợ vá xe, thuê phòng gác số mười bốn ngách Cầu Sắt; thẻ cổng mất nhận diện, tự chọn phạm vi xác minh"
     }
   ],
   "timeline": [
@@ -67,6 +72,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 17–20, chương 26–30",
       "suKien": "Kiểm dịch vụ thực nhận; tách lịch hẹn khỏi lời chứng; lập tổ kiểm tra cư trú phạm vi hai hồ sơ, gia hạn kiểm thủ công có hạn; nguồn kỳ sau chưa duyệt."
+    },
+    {
+      "moc": "Ngày 21–24, chương 31–35",
+      "suKien": "Oanh tự nộp yêu cầu lối vào; kiểm độc lập cổng và cầu thang; thỏa thuận giao chìa cơ trong lúc hồ sơ xét riêng. Bản trích mới chỉ cho thấy căn cứ chi, chưa đủ căn cứ nhận quyền tương lai."
     }
   ],
   "quanHe": [
@@ -375,7 +384,44 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Những người giữ cửa",
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Bậc thang ở ngoài địa chỉ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Trang giấy chỉ cho phép trả tiền",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Vết dầu trên tay vịn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Buổi chiều không nhận lịch",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Một chìa khóa không đổi tên ai",
+        "arc": "arc-02"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;

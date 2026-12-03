@@ -22,7 +22,8 @@ export const STORIES = [
   "tomTat": "Một nhân viên hộ tịch phát hiện thành phố cấp chỗ ở cho những đứa trẻ chưa được thụ thai, còn người đang sống dần mất quyền được nhận diện. Lê Miên cứu từng gia đình khỏi hồ sơ sai, trong khi em nuôi Túc tự tìm những người còn gọi tên mình.",
   "capNhat": "2026-12-03",
   "cacTap": [
-    "tap-1"
+    "tap-1",
+    "tap-2"
   ],
   "trangChiTiet": "truyen/ho-khau-cua-nguoi-chua-sinh.html",
   "trangThai": TRANG_THAI.DANG_RA
