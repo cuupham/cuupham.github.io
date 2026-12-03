@@ -15,6 +15,18 @@ export function duongDanBia(id) {
 }
 
 export const STORIES = [
+{
+  "id": "muoi-nam-giu-kiem-ben-song",
+  "tieuDe": "Mười Năm Giữ Kiếm Bên Sông",
+  "theLoai": "Kiếm hiệp",
+  "tomTat": "Ở Bến Vạc, người học việc Tạ Lưu nhận một thanh kiếm trả về cùng món nợ của mười bảy người. Từ những vụ việc bên sông, cậu lần theo dấu một thanh quốc kiếm thất lạc và học cái giá của việc đứng ra làm chứng.",
+  "capNhat": "2026-12-03",
+  "cacTap": [
+    "tap-1"
+  ],
+  "trangChiTiet": "truyen/muoi-nam-giu-kiem-ben-song.html",
+  "trangThai": TRANG_THAI.DANG_RA
+},
   {
     id: 'doi-chong',
     bia: duongDanBia('doi-chong'),
