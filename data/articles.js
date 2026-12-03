@@ -5,6 +5,30 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "chon-o-di-mua",
+    "title": "Chọn ô đi mưa: gọn nhẹ mà không ướt",
+    "date": "2026-12-03",
+    "category": "Thời trang & phong cách",
+    "excerpt": "Cách chọn ô đi mưa gọn túi mà vẫn đủ che khi đi bộ. Xem nên chọn tán rộng bao nhiêu và kiểm tra khung ô thế nào nếu hay gặp gió.",
+    "slug": "bai-viet-chon-o-di-mua",
+    "href": "/bai-viet/bai-viet.html?bai=chon-o-di-mua",
+    "body": [
+      "<p>Nếu thường mang ô đi bộ, hãy chọn ô gấp ba vừa túi với tán đủ che một người. Nếu hay gặp mưa kèm gió, ưu tiên tán thoát gió và nan sợi thủy tinh có thể uốn khi gặp gió giật.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp một chiếc ô gấp nhỏ đang mở trên vỉa hè thành phố dưới mưa, thấy rõ hai lớp tán và giọt nước đọng trên vải, không chữ và không logo\"><figcaption>Ô gấp với tán hai lớp có khe thoát gió.</figcaption></figure>",
+      "<h2>Ô gấp hay ô cán thẳng?</h2>",
+      "<p>Hãy đo ngăn túi hoặc cốp xe trước khi chọn ô mang mỗi ngày. Ô gấp càng nhiều khúc thì càng dễ cất, nhưng mỗi khớp nối là một chỗ có thể cong khi gặp gió mạnh hoặc gãy nếu va đập.</p>",
+      "<ul><li>Ô gấp ba dài khoảng 25–30 cm khi gấp, thường vừa ba lô, túi cỡ vừa hoặc cốp xe tay ga.</li><li>Ô gấp năm có thể bỏ vào túi áo khoác, đổi lại tán nhỏ hơn và khung kém chắc hơn ô gấp ba.</li><li>Ô cán thẳng dài khoảng 80–100 cm, chắc nhờ cán liền một đoạn, hợp với người đi ô tô hoặc đi bộ quãng ngắn.</li></ul>",
+      "<h2>Tán ô rộng bao nhiêu?</h2>",
+      "<p>Đường kính khoảng 102 cm trở lên là mốc tham khảo nếu bạn chủ yếu che cho một người. Nếu nơi bán ghi bán kính tán, đó là số đo từ mép đến đỉnh ô. Hãy xem tên số đo trước khi so hai mẫu.</p>",
+      "<p>Tán vòm che mưa tạt ngang tốt hơn. Nếu thường đi một mình, hãy cân nhắc tán vừa đủ che vì tán lớn hứng nhiều gió hơn. Ô cỡ dùng cho gia đình cũng nặng và cồng kềnh hơn khi đi bộ.</p>",
+      "<h2>Khung và vải khi gặp gió</h2>",
+      "<p>Tán hai lớp có khe thoát cho gió đi qua, giảm lực cản và giúp ô ít bị lật ngược. Mức chịu gió ghi trên trang bán hàng là công bố của nhà sản xuất. Hãy xem cấu tạo tán và khung trước khi quyết định.</p>",
+      "<ul><li>Ưu tiên nan sợi thủy tinh vì nan có thể uốn theo gió. Nhiều nan hơn giúp phân tán lực lên khung.</li><li>Xem các khớp có được gia cố không, nhất là nếu bạn chọn ô gấp.</li><li>Chọn polyester nếu muốn mặt vải trơn để nước dễ trượt xuống. Vải pongee mềm, ít nhăn và giữ tán căng.</li><li>Thử đóng mở nếu mua trực tiếp. Cơ chế mở tự động làm ô nặng thêm, đáng cân nhắc nếu bạn mang ô hằng ngày.</li></ul>",
+      "<h2>Chọn ô cho đường đi</h2>",
+      "<p>Hãy chọn chiếc ô vừa chỗ cất và đủ che trên quãng đường bạn hay đi bộ. Nếu thường gặp mưa tạt, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=ao-khoac-di-mua\">chọn áo khoác đi mưa</a>. Với đường ướt, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=giay-di-mua\">chọn giày đi mưa để đỡ trơn</a>.</p>"
+    ]
+  },
+  {
     "id": "tap-hat-karaoke-o-nha",
     "title": "Tập hát karaoke ở nhà: chọn bài sao cho vui",
     "date": "2026-12-03",
