@@ -13,3 +13,18 @@ export const CHUONG = {
     "Ăn xong họ cùng tính một buổi gặp khác, bỏ ngày cô cần nghỉ. Lưu kể đã nhường lượt cho Vạn và vẫn tiếc tiền, Miên bảo vậy cậu có thể tiếc mà không phải giành lại. Cậu bật cười, thấy mình không cần biến lựa chọn thành một lòng tốt trọn vẹn. Ngoài bãi, thuyền khác rời còn chuyến của Liễu nằm lại có người được trả công. Trong phòng, cậu giữ bữa tối tới hết thay vì gọi mang giấy ngay. Người làm khuôn đã có tên; lời bảo đảm đã bị chặn trên một chuyến thực. Vòng thép phía trên còn đó, nhưng tối nay không ai phải dùng một lời sai để mua than cho ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quầy nhận bản đếm lại từ kho, sáu bọc còn nguyên số, nhãn không đổi, chưa giao thuyền khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

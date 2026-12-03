@@ -13,3 +13,18 @@ export const CHUONG = {
     "Miên gửi tin buổi tối cô không qua được vì đã chọn giờ đọc bài với bạn học. Lưu viết trả rằng cậu muốn nghe chuyện ấy vào lần gặp sau, nhờ người chủ nhà đặt phần ăn một người. Ngoài ngõ, Uyển đi ngang mang hai lưỡi cuốc nhận sửa, đứng nghỉ dưới mái hiên rồi đi tiếp. Tiền công mới chưa về. Lá thư từ chối đã đi. Trong kho còn những thanh sắp được xếp thuyền, và một tên mẫu rất dễ biến trở lại thành lời bảo đảm khi người mua không có mặt ở buổi đối hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thư Nậu tới kèm tờ đặt mới, Uyển đặt lá thư giữa bàn, chỗ mực ghi giá còn mới bóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

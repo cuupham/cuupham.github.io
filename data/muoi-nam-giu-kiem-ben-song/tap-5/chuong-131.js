@@ -14,3 +14,18 @@ export const CHUONG = {
     "Uyển về lò khi người thợ cuối vừa tắt bễ. Bà treo bản hẹn nơi ai cũng nhìn thấy, dặn buổi đối có giá nhưng không chắc mua được kết luận. Ngoài bến, chuyến kìm ngày kia chưa nhổ sào; thư mời phải tới Sầm và có lời nhận mới thành lịch. Lưu giữ hình khuôn dưới miếng chặn giấy, nghe tiếng bát khẽ chạm thành bàn. Lần này họ đã tìm được cửa để hỏi. Sau cửa ấy là người đã cắt một nét cá, hay chỉ một người từng sửa hộ nó?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thư bến Lò về tới quầy, Uyển đứng chờ tới hết lượt cân, tay còn đen vì sửa cuốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

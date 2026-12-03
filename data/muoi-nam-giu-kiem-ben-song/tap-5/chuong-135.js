@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm xuống, chân đau trở lại trong nẹp, buộc cậu gọi người trực sớm. Thuyền chở Sầm đã rời lúc nước thuận; người thợ mang về ít tiền hơn trước khi tính phí báo lại, cùng những khách có thể bỏ mình. Lưu không gọi buổi đối là thất bại. Một người đã bỏ lời bảo đảm lớn để chịu phần công có tên. Nhưng trong kho vẫn còn những đốc chờ đóng, và người bỏ lời chưa phải người có quyền quyết chuyến hàng. Lá thư trả lời từ đầu nguồn sẽ tới trước mẻ lửa tiếp theo chứ?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sầm đem tờ giấy đồ nét còn giữ ra đối, Uyển đặt thỏa thuận xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối buổi, Sầm đề nghị cho xem một khuôn tập ông còn dùng ở lò, với điều kiện được ghi rõ không phải khuôn đã sửa cho Phục. Ông có thể mang tới bằng chuyến hàng kế, sẽ mất thêm một ngày công. Uyển xin bảng phí rồi thuận hỏi thợ. Một bàn tay đã có tên trên phiếu và chịu nhận một lời quá cũ. Muốn biết nét bàn tay ấy thực sự chứng được gì, họ còn phải nhìn đúng vật, đúng lượt, thay vì đặt cả quốc kiếm vào lòng một người thợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sầm xuống đò cùng giỏ kìm tới quầy, Uyển đối thư bến Lò và phiếu nhận phần công.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
