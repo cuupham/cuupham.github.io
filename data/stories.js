@@ -24,7 +24,8 @@ export const STORIES = [
   "cacTap": [
     "tap-1",
     "tap-2",
-    "tap-3"
+    "tap-3",
+    "tap-4"
   ],
   "trangChiTiet": "truyen/ho-khau-cua-nguoi-chua-sinh.html",
   "trangThai": TRANG_THAI.DANG_RA

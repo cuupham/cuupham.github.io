@@ -47,6 +47,11 @@ export const STORY_INFO = {
       "id": "nghi",
       "ten": "Nghi",
       "vaiTro": "Công nhân đóng hộp theo ca; tự mang thông báo suất cư trú dự kiến tới quầy, chọn gửi ý kiến không nhận"
+    },
+    {
+      "id": "lieu",
+      "ten": "Liễu",
+      "vaiTro": "Người vá ô, cư trú dãy sát bến xe cũ; tự giới hạn phạm vi khảo sát và lời khai"
     }
   ],
   "timeline": [
@@ -125,6 +130,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 70–74, chương 86–90",
       "suKien": "Nhận biện pháp tạm không dùng mới hai mã, đối thực hiện; xác định giới hạn căn cứ hồ sơ cũ và đường xét tiếp. Túc nhận hướng dẫn, chưa xin suất ăn hay sửa quan hệ."
+    },
+    {
+      "moc": "Ngày 75–79, chương 91–95",
+      "suKien": "Nhận việc phòng Liễu thiếu ở mép bản in; đối tờ ghép, thay bản làm việc và ghi người có mặt trong lượt đo. Túc từ chối làm chứng về bến cũ lúc này; chưa sửa quan hệ."
     }
   ],
   "quanHe": [
@@ -432,7 +441,8 @@ export const STORY_INFO = {
         "tieuDe": "Cửa mở cho người đến kiểm",
         "arc": "arc-01"
       }
-    ]
+    ],
+    "trangThai": TRANG_THAI.HOAN_THANH
   },
   "tap2": {
     "id": "tap-2",
@@ -618,7 +628,8 @@ export const STORY_INFO = {
         "tieuDe": "Cửa mở và ô còn trống",
         "arc": "arc-02"
       }
-    ]
+    ],
+    "trangThai": TRANG_THAI.HOAN_THANH
   },
   "tap3": {
     "id": "tap-3",
@@ -804,10 +815,44 @@ export const STORY_INFO = {
         "tieuDe": "Một cửa không cần ký thêm",
         "arc": "arc-03"
       }
+    ],
+    "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "trangThai": TRANG_THAI.DANG_RA,
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Bản đồ thiếu một bờ",
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Mép giấy có tiếng người",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Chỗ bà đặt chiếc giường",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Hai tờ không chạm nhau",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Cơm rang không cần lời chứng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Cửa được ghi vào lượt đo",
+        "arc": "arc-04"
+      }
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
