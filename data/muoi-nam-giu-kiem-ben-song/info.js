@@ -1811,6 +1811,36 @@ export const STORY_INFO = {
         "soChuong": 255,
         "tieuDe": "Bản nhận ở đầu dây bên kia",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Thầy không ký thay người thợ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Tờ chất vấn có dấu người gửi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Khách không mua một lời chứng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Những nơi phải nhận lời sửa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Hai chiếc bát trước giờ đọc",
+        "arc": "arc-09"
       }
     ]
   }
