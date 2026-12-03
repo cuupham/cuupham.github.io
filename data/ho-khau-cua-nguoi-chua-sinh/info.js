@@ -109,6 +109,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 50–54, chương 66–70",
       "suKien": "Theo dõi chi phí mất ca của Nghi, kiểm nguồn phiếu và tách xác nhận đã nhận thư khỏi đăng ký phân bổ. Nhận quyết định ghi không nhận ở mục của Nghi, giữ riêng cư trú hiện tại; khoản bảo đảm và quyền đại diện vẫn chờ giải trình."
+    },
+    {
+      "moc": "Ngày 55–59, chương 71–75",
+      "suKien": "Xác định đơn vị giữ danh mục chưa đủ giải trình quyền đem suất làm bảo đảm; rà chìa dự phòng của Oanh, giữ riêng phản ánh mất công. Nghi tự chọn ca bù, tiền cũ chưa trả. Cấp nguồn thực một kỳ mới và xác nhận nơi thực hiện nhận quyết định."
     }
   ],
   "quanHe": [
@@ -666,6 +670,36 @@ export const STORY_INFO = {
         "id": "chuong-70",
         "soChuong": 70,
         "tieuDe": "Một ô ghi không nhận",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Người giữ danh mục",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Phần thiếu phải báo trước",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Chìa khóa đặt cạnh thẻ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Một buổi đổi ca không phải tiền trả lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Ngày bắt đầu có trên quyết định",
         "arc": "arc-03"
       }
     ]
