@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Canh bia di động và thả tên đúng lúc để ghi điểm trong 10 lượt bắn.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Bắn cung | Tobirift">
+  <meta property="og:description" content="Canh bia di động và thả tên đúng lúc để ghi điểm trong 10 lượt bắn.">
+  <meta property="og:url" content="https://cuupham.github.io/games/ban-cung.html">
+  <title>Bắn cung | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/ban-cung.css">
+  <script type="module" src="/src/pages/ban-cung.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game ban-cung-game" aria-labelledby="game-title">
+      <div class="game-heading">
+        <h1 id="game-title">Bắn cung<span>.</span></h1>
+      </div>
+      <div class="hud ban-cung-hud" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+        <p class="stat-chip"><span>Lượt bắn còn lại</span><output id="shots-left" aria-live="off">10</output></p>
+        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+      </div>
+      <p class="game-hint" id="game-hint">Giữ chuột hoặc chạm rồi rê ngang để ngắm. Với bàn phím, giữ Space và dùng ←/→ để chỉnh hướng. Thả để bắn.</p>
+      <div class="play-area" id="play-area" data-phase="ready">
+        <canvas id="range" width="640" height="440" tabindex="-1" role="application" aria-label="Sân bắn cung" aria-describedby="game-hint">Sân bắn cung</canvas>
+        <div class="game-overlay" id="game-overlay">
+          <div class="overlay-panel">
+            <p id="game-status">Sẵn sàng bắn cung?</p>
+            <p class="overlay-sub" id="game-summary">10 lượt bắn. Tâm bia 100 điểm, vòng trong 60, vòng ngoài 30.</p>
+            <button class="button" id="start" type="button">Bắt đầu</button>
+            <button class="button" id="restart" type="button" hidden>Chơi lại</button>
+          </div>
+        </div>
+        <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+      </div>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
