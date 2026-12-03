@@ -595,6 +595,36 @@ export const STORY_INFO = {
         "soChuong": 65,
         "tieuDe": "Chữ ký không bảo lãnh dòng sông",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Chuyến đò quay lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Tiền công của một lần dừng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Người chép bản kê ở kinh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Bốn chỗ ngồi trên đò",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Giờ học ở bên kia bờ",
+        "arc": "arc-03"
       }
     ]
   }
