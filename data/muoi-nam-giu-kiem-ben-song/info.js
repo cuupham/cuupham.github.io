@@ -409,6 +409,36 @@ export const STORY_INFO = {
         "soChuong": 35,
         "tieuDe": "Một xâu tiền nằm ở đâu",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Người nhận lại tiền thừa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Dây neo trong nước xiết",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Dưới mép tờ kê cũ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Món công không có người lĩnh",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Bến đợi con nước sau",
+        "arc": "arc-02"
       }
     ]
   }
