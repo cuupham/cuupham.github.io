@@ -1,0 +1,95 @@
+.xep-chu-game { width: min(100%, 36rem); }
+.xep-chu-game .game-hint { display: block; }
+.xep-chu-hud [data-urgent] { color: var(--accent); }
+
+@media (min-width: 36rem) {
+  .xep-chu-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.xep-chu-board {
+  --tile: #ffdc9f;
+  --tile-ink: #352313;
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-2);
+  background: var(--arcade);
+  color: var(--cover-letter-color);
+}
+
+.xep-chu-word {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: .25rem;
+  width: min(100%, 25rem);
+  min-height: 5rem;
+  padding: var(--space-1);
+  border: 1px solid var(--arcade-grid);
+  border-radius: var(--control-radius);
+  background: #0b1b34;
+}
+
+.xep-chu-word label { font-size: var(--font-sm); }
+.xep-chu-word output { font-size: 1.5rem; font-weight: 800; letter-spacing: .16em; }
+
+.xep-chu-letters {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 3rem));
+  justify-content: center;
+  gap: .375rem;
+  width: 100%;
+}
+
+.xep-chu-letters button {
+  min-height: var(--touch);
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--control-radius);
+  background: var(--tile);
+  color: var(--tile-ink);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.xep-chu-letters button[aria-disabled="true"] {
+  border-color: var(--arcade-grid);
+  background: #243958;
+  color: #a2b4ce;
+  cursor: default;
+}
+
+.xep-chu-letters button[aria-disabled="false"]:hover { background: #ffedc8; }
+.xep-chu-board .game-actions { justify-content: center; margin: 0; }
+.xep-chu-board .button { background: var(--overlay-btn-bg); color: var(--overlay-btn-ink); }
+.xep-chu-board .button[aria-disabled="false"]:hover { background: var(--overlay-btn-bg-hover); }
+.xep-chu-board .button[aria-disabled="true"] { opacity: .6; cursor: default; }
+.xep-chu-board button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+@media (max-width: 26rem) {
+  .xep-chu-letters { grid-template-columns: repeat(4, minmax(var(--touch), 3rem)); }
+}
+
+.xep-chu-cover {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .375rem;
+  width: min(55%, 8rem);
+  transform: rotate(-8deg);
+}
+
+.xep-chu-cover i {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: .375rem;
+  background: #ffdc9f;
+  box-shadow: 0 .1875rem #b9814a;
+  color: #352313;
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.xep-chu-cover i::before { content: attr(data-letter); }
+.xep-chu-cover i:nth-child(n+4) { background: #afe6d8; box-shadow: 0 .1875rem #659c98; }
