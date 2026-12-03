@@ -82,6 +82,11 @@ export const STORY_INFO = {
       "id": "duc",
       "ten": "Dực",
       "vaiTro": "Người phụ trách đội thuyền kho, đối sổ tại các bến"
+    },
+    {
+      "id": "do-quynh",
+      "ten": "Đỗ Quỳnh",
+      "vaiTro": "Người đối sổ thuê, nhận đọc hồ sơ có giới hạn"
     }
   ],
   "timeline": [
@@ -1521,6 +1526,72 @@ export const STORY_INFO = {
         "arc": "arc-07"
       }
     ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Thanh kiếm trong hòm rỗng",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Người đọc có tên mình",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Mép giấy không trùng nhau",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Chỗ trống tính theo ngày",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Buổi chiều giữ lại",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Một đường chuyển có hai đầu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Quyền mở không nằm trong tiền thuê",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Dưới chiếc đai chưa nhấc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Nét vẽ bỏ dở",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Lòng hòm không có thép",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Khoảng trống được ghi nhận",
+        "arc": "arc-08"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1531,3 +1602,4 @@ STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
