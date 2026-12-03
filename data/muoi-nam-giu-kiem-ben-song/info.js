@@ -89,6 +89,11 @@ export const STORY_INFO = {
       "vaiTro": "Người đối sổ thuê, nhận đọc hồ sơ có giới hạn"
     },
     {
+      "id": "cao-lam",
+      "ten": "Cao Lẫm",
+      "vaiTro": "Tên suất đội ghi trên dấu bàn giao trong hồ sơ cồn Dâu"
+    },
+    {
       "id": "trac",
       "ten": "Trác",
       "vaiTro": "Một phía tranh quyền kế vị, có người đại diện dự đối đáp"
@@ -2509,6 +2514,36 @@ export const STORY_INFO = {
         "id": "chuong-365",
         "soChuong": 365,
         "tieuDe": "Những dòng cùng được giữ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Buổi chợ bà tự bỏ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Khoảng nước Trực không đi qua",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Gọi nhau trước khi quay mặt",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Tên người bệnh trong trang cũ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Phần nước đã có bờ",
         "arc": "arc-13"
       }
     ]
