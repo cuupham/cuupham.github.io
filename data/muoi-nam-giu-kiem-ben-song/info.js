@@ -2672,6 +2672,42 @@ export const STORY_INFO = {
         "arc": "arc-13"
       }
     ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Mười năm và một chuyến đò",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Khay tiền còn để trống",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Bà Sồi đếm lại một lần",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Mẻ cá do bà chọn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Phần lỗi không theo chủ cũ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Chiếc bàn không lấy tiền gửi kiếm",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2688,3 +2724,4 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
