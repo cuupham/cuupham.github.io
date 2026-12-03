@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối buổi, Tòng ghi ngày mai kiểm và trả tiền, không treo biển thỏa thuận đã thực hiện. Lưu nhìn chỗ ký của Bạc, nét cuối kéo lệch vì giấy mắc dưới đầu móng. Bên ngoài, người mua vựa lên xe đi, mang theo khoản ứng họ đã từ chối. Cậu biết bến chưa được cứu bằng một tờ giấy. Sáng mai phải có tiền thật và sợi dây thật; tối nay Bạc phải về kể với nhà mình vì sao ông chọn nhận ít hơn mà vẫn còn nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi xét đông người, Lưu ngồi ghế cuối nghe từng người giới thiệu quyền mình có.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về trọ, Miên đang luyện cách đọc lại lời dặn mà không làm người nghe ngượng. Cậu kể tên Hàm Thủy, nói chưa quyết đi. Cô hỏi nơi ấy có gần đường cha cô chở thuốc năm trước không; cậu không biết, cả hai để câu hỏi ở đó. Giấy mới nằm trên bàn có một đường đi và một ô nhận còn thiếu. Lưu đặt ngón tay trái lên tên thành, thấy lần này mình cần chuẩn bị một chuyến đi, chứ không cần một lý do để vội rời những người đang ở cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du đặt mục lục cũ cạnh mục lục mới trước khi mở tập, Lưu cùng Kha và người chép tới đúng buổi hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

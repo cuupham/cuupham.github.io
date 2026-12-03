@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cậu ghi đã thực hiện cạnh ngày bàn giao, không ghi hết nợ bên tên Bạc. Ngoài hiên treo áo Miên vừa giặt, dưới gầm ghế có giấy thừa cậu dùng tập viết. Đường Hàm Thủy giờ đã có đơn đi trước, còn người ở Sậy sáng mai có ca để nhận. Cậu ngồi yên đủ lâu cho bàn tay hết mỏi, nghe tiếng chìa khóa kho dây trả vào chốt ở đầu phố, một âm thanh bình thường mà hôm qua chưa ai chắc sẽ còn nghe theo cách ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tiền đội nam được đếm trên bàn trạm trước khi cuộn dây ra khỏi kho, Lưu nhìn các nút tiền tháo ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

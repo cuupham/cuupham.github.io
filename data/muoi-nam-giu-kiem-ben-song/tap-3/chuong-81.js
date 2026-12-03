@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ngoài bến, tiếng mõ chấm ca vang lên đúng giờ cũ. Chưa ai có quyền đổi nó thành tiếng gọi hàng riêng của chủ vựa. Lưu ghi lịch hẹn chiều mai, rồi gấp sổ. Có thể Bạc sẽ không thích câu trả lời họ tìm được; có thể đội nam sẽ không góp. Nhưng lần đầu giữa một lời nhờ và việc nhận lời, cậu giữ được khoảng đủ để biết mình có gì để hứa. Bên cạnh, Miên xâu chỉ qua kim mới, thử một lần đã qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cầm hai chiếc kim ở sạp chợ đưa lên ngang mắt so lỗ xâu, Lưu ngồi ghế mượn, tay kê trong khăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

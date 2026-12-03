@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về trọ, cậu kể Miên cả lần đủ sáu và lần phải bỏ ở bốn, không lựa phần đẹp. Cô đang tính chi cho buổi xét tháng tới, nghe xong hỏi tay có cần báo Yến không. Cậu đáp không có ran mới, sẽ báo đúng cả mỏi và hụt hơi. Họ ăn cơm, giữ ngày hẹn giữa hai tờ lịch. Chuyến đò sắp tới sẽ không có cô ngồi cạnh; khoảng trống ấy vẫn đau, nhưng cậu đã biết một lối lui không nhất thiết đưa mình ra khỏi người mình muốn trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thiệu cho Lưu thử đường chuyển đủ sáu nhịp chậm, kiểm sân khô, đặt ghế trong lối lui.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
