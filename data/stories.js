@@ -143,7 +143,7 @@ export const STORIES = [
     },
     tieuDe: "Người Vay Trọng Lượng",
     theLoai: "Chuyển sinh",
-    trangThai: TRANG_THAI.DANG_RA,
+    trangThai: TRANG_THAI.HOAN_THANH,
     tomTat: "Tái sinh trong thân xác một thiếu niên trên quần đảo lơ lửng, Kha phát hiện mọi lần chuyển sức nặng đều để lại một món nợ. Khi hòn đảo quê nhà bị đem thế chấp, cậu phải học đọc những khế ước giữ cả bầu trời đứng yên.",
     capNhat: '2026-12-03',
     cacTap: ['tap-1', 'tap-2', 'tap-3', 'tap-4', 'tap-5', 'tap-6', 'tap-7', 'tap-8', 'tap-9', 'tap-10', 'tap-11', 'tap-12', 'tap-13', 'tap-14'],
