@@ -2123,6 +2123,36 @@ export const STORY_INFO = {
         "soChuong": 305,
         "tieuDe": "Kho đã nhận một kỳ",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Bản sao không được mua bằng tên người",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Phần Kha có thể không nhận",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Hai dấu còn nợ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Cửa sao riêng đóng lại",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Đường chỉ ở miệng túi",
+        "arc": "arc-11"
       }
     ]
   }
