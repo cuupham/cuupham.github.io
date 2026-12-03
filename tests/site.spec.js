@@ -295,7 +295,7 @@ const redirects = {
   '/characters.html': '/truyen/characters.html',
   '/bai-viet.html': '/bai-viet/',
   '/games.html': '/games/',
-  ...Object.fromEntries(['snake', 'memory', '2048', 'tetris', 'do-min', 'flappy', 'ban-gach', 'sudoku', 'co-caro', 'dap-chuot', 'simon', 'xay-thap', 'me-cung', 'dua-xe', 'nhay-vuot', 'truot-so', 'nho-so', 'bat-bong', 'doan-chu', 'noi-ba', 'do-vui', 'tinh-nhanh', 'xep-mau', 'oan-tu-ti', 'nem-phi-tieu', 'doan-so', 'tim-chu', 'thap-ha-noi', 'cau-ca', 'o-an-quan', 'tim-diem-khac', 'chat-trai-cay', 'noi-chu', 'nhay-day', 'doan-hinh', 'xep-domino', 'dua-thuyen', 'nho-hinh', 'bat-buom', 'tim-kho-bau', 'ban-bong-bay', 'noi-ong', 'tim-bi-nang', 'phi-ngua', 'noi-sao', 'ban-cung', 'nhay-lo-co', 'dem-nhanh', 'xep-chu', 'hung-sao', 'tim-so-khac', 'nem-bong-ro', 'xep-bong', 'doan-mau', 'dap-bong-bong', 'go-trong', 'go-phim', 'dem-sao'].map(id =>
+  ...Object.fromEntries(['snake', 'memory', '2048', 'tetris', 'do-min', 'flappy', 'ban-gach', 'sudoku', 'co-caro', 'dap-chuot', 'simon', 'xay-thap', 'me-cung', 'dua-xe', 'nhay-vuot', 'truot-so', 'nho-so', 'bat-bong', 'doan-chu', 'noi-ba', 'do-vui', 'tinh-nhanh', 'xep-mau', 'oan-tu-ti', 'nem-phi-tieu', 'doan-so', 'tim-chu', 'thap-ha-noi', 'cau-ca', 'o-an-quan', 'tim-diem-khac', 'chat-trai-cay', 'noi-chu', 'nhay-day', 'doan-hinh', 'xep-domino', 'dua-thuyen', 'nho-hinh', 'bat-buom', 'tim-kho-bau', 'ban-bong-bay', 'noi-ong', 'tim-bi-nang', 'phi-ngua', 'noi-sao', 'ban-cung', 'nhay-lo-co', 'dem-nhanh', 'xep-chu', 'hung-sao', 'tim-so-khac', 'nem-bong-ro', 'xep-bong', 'doan-mau', 'dap-bong-bong', 'go-trong', 'go-phim', 'dem-sao', 'xoay-hinh'].map(id =>
     [`/${id}.html`, `/games/${id}.html`],
   )),
   ...Object.fromEntries([
