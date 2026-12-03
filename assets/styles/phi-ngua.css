@@ -1,0 +1,90 @@
+.phi-ngua-game { width: min(100%, 40rem); }
+.phi-ngua-game .game-hint { display: block; }
+
+@media (min-width: 36rem) {
+  .phi-ngua-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.phi-ngua-game canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #234451;
+}
+
+.phi-ngua-game [data-phase="playing"] canvas {
+  touch-action: none;
+  cursor: pointer;
+}
+
+.phi-ngua-game .overlay-panel { gap: var(--space-1); }
+
+.phi-ngua-rhythm {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.phi-ngua-meter {
+  position: relative;
+  flex: 1;
+  height: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background-color: #234451;
+  background-image: linear-gradient(
+    90deg,
+    #234451 var(--target-start),
+    #287455 var(--target-start) var(--target-end),
+    #234451 var(--target-end)
+  );
+}
+
+.phi-ngua-meter i {
+  position: absolute;
+  inset-block: 2px;
+  left: var(--beat, 0%);
+  width: 4px;
+  border-radius: 2px;
+  background: #fff5cf;
+  transform: translateX(-50%);
+}
+
+.phi-ngua-meter[data-hit] i { box-shadow: 0 0 8px 3px #baffaa; }
+
+.phi-ngua-cover {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 76% 24%, #ffe2a1 0 9%, transparent 9.5%),
+    linear-gradient(#264652, #719788 71%, #d08c54 71%);
+}
+
+.phi-ngua-cover i { position: absolute; }
+
+.phi-ngua-cover i:nth-child(1) {
+  inset: 21% 13% 26%;
+  background: #407268;
+  clip-path: polygon(0 68%, 19% 17%, 36% 48%, 57% 0, 83% 61%, 100% 44%, 100% 100%, 0 100%);
+}
+
+.phi-ngua-cover i:nth-child(2) {
+  inset: 23% 42% 20% 15%;
+  background: #ffe2a1;
+  clip-path: polygon(3% 49%, 20% 37%, 28% 40%, 46% 44%, 58% 36%, 70% 15%, 69% 0, 79% 9%, 90% 8%, 93% 20%, 100% 30%, 96% 40%, 82% 34%, 72% 55%, 63% 67%, 82% 75%, 81% 96%, 75% 97%, 74% 81%, 57% 77%, 48% 65%, 37% 63%, 31% 83%, 15% 98%, 9% 93%, 24% 74%, 23% 53%, 14% 50%, 0 65%);
+}
+
+.phi-ngua-cover i:nth-child(3) {
+  inset: 52% 15% 21% 70%;
+  border-inline: .3rem solid #613d34;
+  background: repeating-linear-gradient(140deg, #fff2cd 0 5px, #aa4939 5px 10px) center 30% / 100% 28% no-repeat;
+}
+
+.phi-ngua-cover i:nth-child(4) {
+  inset: 86% 0 auto;
+  height: 2%;
+  background: repeating-linear-gradient(90deg, #ffe2a1 0 9%, transparent 9% 17%);
+}
