@@ -439,6 +439,36 @@ export const STORY_INFO = {
         "soChuong": 40,
         "tieuDe": "Bến đợi con nước sau",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-41",
+        "soChuong": 41,
+        "tieuDe": "Những bàn tay lĩnh công",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-42",
+        "soChuong": 42,
+        "tieuDe": "Một dòng hoàn hai lần",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-43",
+        "soChuong": 43,
+        "tieuDe": "Con đường qua sân quầy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-44",
+        "soChuong": 44,
+        "tieuDe": "Mái Sậy ở bãi đông",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-45",
+        "soChuong": 45,
+        "tieuDe": "Chữ ký của người đang vắng",
+        "arc": "arc-02"
       }
     ]
   }
