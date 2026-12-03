@@ -305,6 +305,36 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Bữa cơm có số nhận",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Phần giấy bị thấm nước",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Ai được ký thay ngày mai",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Một suất cơm tính hai lần",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Đôi giày chờ ngoài cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Nguồn tiền có ngày hết",
+        "arc": "arc-01"
       }
     ]
   }
