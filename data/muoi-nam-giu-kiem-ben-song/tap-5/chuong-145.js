@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu nhận tin lúc cơm đã nguội. Cậu đọc ngày hết giữ mới rồi hỏi người mang có thấy hai nơi thực dừng chưa. Có chữ người bãi, có sáu số đếm ở kho. Cậu ăn một miếng trước khi mở bản dài, lần này không thấy việc đó làm mình bỏ lỡ chiến thắng. Họ đã giành được thời gian bằng tiền và việc đối từng câu, không phải bằng kiếm. Sáng mai những mẩu thép phải trả lời trong giới hạn đã định; chúng sẽ không nhận nói hộ toàn bộ điều con người còn nợ nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Viên coi thương kiện Dụ tới kho cùng người chép và giấy phân việc đã đóng dấu, Liễu lần đầu hỏi được người có quyền trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

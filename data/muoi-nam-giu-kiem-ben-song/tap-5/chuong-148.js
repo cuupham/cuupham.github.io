@@ -13,3 +13,18 @@ export const CHUONG = {
     "Uyển về trước bữa chiều, nhìn ngõ có ba cửa lò cùng mở nhưng một bễ chưa đỏ. Cái vòng đã bị cắt ở đơn, vốn buộc và cửa giao; bà vẫn thiếu kìm, Mai vẫn nợ Vân, khách vẫn có thể bỏ đi. Lưu nhận ba giấy đã thi hành chứ không chỉ một quyết. Cậu để chúng vào phần kết vụ, chừa riêng những khoản chưa trả. Lần đầu từ khi thanh gãy tới quầy, câu hỏi không còn là làm sao ngăn chuyến mai, mà là ai sẽ sống được bằng phần việc đúng sau khi chuyến ấy đã dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phòng xét thương kiện chừa hai lối ghế, Dụ đọc phạm vi buổi xét, Nậu đặt bảng nợ xuống trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

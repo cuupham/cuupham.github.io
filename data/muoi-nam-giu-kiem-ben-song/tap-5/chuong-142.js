@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Mai về lò thấy Vân đã cất phần tiền mới lĩnh vào túi riêng. Cô nhận sửa nốt ống bễ, chưa hứa ở lại sau tuần. Ông báo khách chuyện đổi lời phẩm, mất một đơn lắp kiếm ngay trước cửa. Nhưng ba mảnh phôi vẫn nằm trong hộp chưa động, và ngày mai người có quyền sẽ tới đếm. Ông không còn mong một vết thử đẹp cứu được hết những gì đã ký. Ông chỉ mong vật thật còn đủ rõ để không phải dùng thêm một lời quá tay bảo vệ lời cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai tới quầy với túi sổ bọc vải bao than, đặt tờ đã đóng dấu nhận hàng đủ phẩm, Vân ngồi cách ông một ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

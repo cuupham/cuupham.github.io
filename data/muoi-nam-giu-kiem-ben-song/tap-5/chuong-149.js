@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều, Miên nhờ cậu chọn giữa hai chỗ bán bánh cho buổi gặp sau. Cậu kể chuyện chiếc hộp trước, rồi tự dừng để hỏi cô thích món ngọt hay mặn. Cô nói hôm ấy chỉ ở được một lúc vì có giờ chuẩn bị bài. Cậu chọn phần nhỏ cho hai người. Cử mang vật về, quầy nhẹ một món, còn cậu vẫn cần người đỡ chân và vẫn còn khoản vay chưa khép. Nhưng cậu có thể để một thanh kiếm rời công việc mình mà không phải chạy theo nó tới tận nhà người chủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cử tới quầy sáng ngày hai trăm mười hai, người quầy trải bản nhận từ ngày một trăm tám mươi hai, gọi người giữ chìa cùng kiểm niêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
