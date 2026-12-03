@@ -1399,6 +1399,36 @@ export const STORY_INFO = {
         "soChuong": 195,
         "tieuDe": "Chuyến chưa rời khỏi sân",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Nửa buổi mái trống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Khoảng trống sau tiếng dừng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Căn phòng được gọi đúng tên",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Buổi hỏi bên chiếc phản",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Chỗ trống dành cho người về",
+        "arc": "arc-07"
       }
     ]
   }
