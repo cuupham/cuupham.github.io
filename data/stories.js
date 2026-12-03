@@ -62,6 +62,19 @@ export const STORIES = [
       { path: 'assets/images/covers/doi-chong-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/doi-chong.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/doi-chong.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Phòng trọ ẩm thấp trong đêm mưa, ảnh cưới trên màn hình điện thoại.",
+      "variants": [
+        {
+          "path": "assets/images/headers/doi-chong-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: 'Tại sao thật tệ khi đổi chồng',
     // Ý tưởng/cốt truyện gốc của chủ site
     // theo lệnh của chủ site (30/11/2026) — xem data/README.md mục 0.
@@ -82,6 +95,19 @@ export const STORIES = [
       { path: 'assets/images/covers/chuyen-sinh-di-gioi-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/chuyen-sinh-di-gioi.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/chuyen-sinh-di-gioi.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Làng gốm Bến Tro dưới nắng hạn, phù văn sáng trên gốm.",
+      "variants": [
+        {
+          "path": "assets/images/headers/chuyen-sinh-di-gioi-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: 'Kiếp Này Ta Dựng Lại Bình Minh',
     theLoai: 'Chuyển sinh',
     trangThai: TRANG_THAI.HOAN_THANH,
@@ -99,6 +125,19 @@ export const STORIES = [
       { path: 'assets/images/covers/sieu-nang-hoc-duong-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/sieu-nang-hoc-duong.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/sieu-nang-hoc-duong.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Hành lang trường Vọng Khê, tấm kính rơi giữa giờ ra chơi.",
+      "variants": [
+        {
+          "path": "assets/images/headers/sieu-nang-hoc-duong-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: 'Sân Trường Thiếu Một Nhịp Tim',
     theLoai: 'Manga học đường',
     trangThai: TRANG_THAI.HOAN_THANH,
@@ -116,6 +155,19 @@ export const STORIES = [
       { path: 'assets/images/covers/tien-hiep-huyen-huyen-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/tien-hiep-huyen-huyen.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/tien-hiep-huyen-huyen.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Mảnh chuông đồng vỡ phát sáng trên núi Thanh Huyền Tông.",
+      "variants": [
+        {
+          "path": "assets/images/headers/tien-hiep-huyen-huyen-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: 'Tàn Chung Vấn Đạo',
     theLoai: 'Tiên hiệp',
     trangThai: TRANG_THAI.HOAN_THANH,
@@ -133,6 +185,19 @@ export const STORIES = [
       { path: 'assets/images/covers/do-thi-hien-dai-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/do-thi-hien-dai.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/do-thi-hien-dai.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Thành phố về đêm, quán cà phê sáng đèn dưới tòa nhà văn phòng.",
+      "variants": [
+        {
+          "path": "assets/images/headers/do-thi-hien-dai-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: 'Thành Phố Còn Một Người Đợi',
     theLoai: 'Đô thị',
     trangThai: TRANG_THAI.HOAN_THANH,
@@ -150,6 +215,19 @@ export const STORIES = [
       { path: 'assets/images/covers/trinh-tham-bi-an-512.webp', width: 512, height: 768 },
     ] },
     trangChiTiet: 'truyen/trinh-tham-bi-an.html',
+    anhDauTrang: {
+      "path": "assets/images/headers/trinh-tham-bi-an.webp",
+      "width": 1280,
+      "height": 460,
+      "alt": "Chiếu nghỉ cầu thang trong đêm mưa, ánh đèn vàng hắt lên bậc thềm.",
+      "variants": [
+        {
+          "path": "assets/images/headers/trinh-tham-bi-an-640.webp",
+          "width": 640,
+          "height": 230
+        }
+      ]
+    },
     tieuDe: "Khoản Chi Cho Người Chết",
     theLoai: 'Trinh thám',
     trangThai: TRANG_THAI.HOAN_THANH,
