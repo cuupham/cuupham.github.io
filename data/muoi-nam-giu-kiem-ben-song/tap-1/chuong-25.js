@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm ấy Thu Thủy nhận lại chiếc chậu mới chủ lò giao. Nứa chọn đặt nó xa lối đi, lấy ngón tay rà vành không mẻ. Lưu ghi tiền, rồi cùng thầy cất tập bản sao năm ngày vừa qua vào hòm khô. Chốt hòm khó khép vì giấy dày thêm; thầy bớt tấm đệm dưới đáy, không ép. Trước khi ngủ, cậu ghi tên Chử Bồng ở đầu tờ việc còn phải làm: báo cho người giữ di vật ở Lau, hỏi thân thuộc, và giữ nguyên lời người đã chết từng xin trở về. Cậu không ghi “xong” bên cạnh tên ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khám mở ống tre đúng vị trí khai, lấy ra mảnh giấy dầu ghi số hòm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối ấy Nghiêm thử đứng hướng dẫn Lưu một lượt bước tránh cột, mới ba bước đã ngừng vì đau sườn. Lưu kê ghế cho thầy. Ông nhìn khoảng sân vừa quét, bảo sự nóng ruột thường khiến người ta dùng hết sức vào việc không cần đánh. Cậu nghĩ đến Thoan bật khỏi ghế, Cát cố giữ mặt bình thản, rồi nhìn nẹp mình. “Vậy ngày mai con chỉ chép?” Thầy đáp chép cho đúng cũng có người muốn cản. Ngoài ngõ, tiếng guốc người lính đổi ca vang lên, đều hơn tiếng gậy gõ cửa mấy hôm trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thoan và Cát ngồi hai ghế cách nhau một bàn, Triện đọc lời xin đối chất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

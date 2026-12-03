@@ -13,3 +13,18 @@ export const CHUONG = {
     "Khuya, ngoài sông có tiếng phu gọi nhau kéo neo. Lưu tỉnh vì mơ thấy bàn tay chống cọc, dù cậu chưa từng nhìn cảnh ấy. Cậu ngồi dậy, phân biệt giấc mơ với những dòng đã sao. Nghiêm ở buồng bên cũng chưa ngủ, hỏi có cần đèn không. Lưu đáp có. Hai thầy trò cùng ngồi một lúc, mỗi người trước một trang sổ. Không ai luyện kiếm để xua hình ảnh khỏi đầu; tới lúc tim chậm lại, cậu tắt đèn và nằm nghiêng bên vai còn đỡ đau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lính bến tháo tấm ván mục, tìm được chiếc giày vải dính bùn mắc dưới thanh ngang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

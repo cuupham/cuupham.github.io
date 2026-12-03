@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lúc đóng cửa, thư Kha tới báo bản kê kho số bảy đã được chuyển hỏi xuống cửa lạch, nơi có đoàn muối sắp xin qua trạm. Chưa có lệnh đi, chưa biết hòm từng chứa gì vào lúc giao, nên Lưu để thư trong khay chờ chứ không xếp hành lý. Ngoài sông, đò cuối ghé bến, tiếng người hỏi cơm chen tiếng kéo dây. Cậu cùng thầy kiểm then tủ, chừa nguyên thẻ trống của kiếm số ba mươi sáu, rồi ra ăn. Sáng mai nhà Thu Thủy sẽ mở cửa; trong sổ, mười bảy cái tên đã được giữ bằng mực, không còn chỉ nhờ một người nhớ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm ngồi hướng dẫn Lưu một lượt bước giữ khoảng cách trước tủ bằng đầu thước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
