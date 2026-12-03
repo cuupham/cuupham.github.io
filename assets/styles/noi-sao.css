@@ -1,0 +1,55 @@
+.noi-sao-game { width: min(100%, 40rem); }
+.noi-sao-game .game-hint { display: block; }
+
+@media (min-width: 40rem) {
+  .noi-sao-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.noi-sao-game canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b1129;
+}
+
+.noi-sao-game [data-phase="playing"] canvas {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.noi-sao-game canvas:focus-visible {
+  outline: 3px solid #ffdf9a;
+  outline-offset: -5px;
+}
+
+.noi-sao-game .overlay-panel { gap: var(--space-1); }
+
+.noi-sao-cover {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 18% 22%, #cbd9ff 0 1px, transparent 2px),
+    radial-gradient(circle at 81% 23%, #cbd9ff 0 1px, transparent 2px),
+    radial-gradient(circle at 35% 79%, #cbd9ff 0 1px, transparent 2px),
+    radial-gradient(circle at 85% 76%, #cbd9ff 0 1px, transparent 2px),
+    radial-gradient(ellipse at 65% 65%, #344477, #0b1129 72%);
+}
+
+.noi-sao-cover i {
+  position: absolute;
+  inset: 0;
+  background: #93c9f8;
+}
+
+.noi-sao-cover i:nth-child(1) { clip-path: polygon(22% 60%, 42% 35%, 42% 37%, 22% 62%); }
+.noi-sao-cover i:nth-child(2) { clip-path: polygon(42% 35%, 60% 57%, 60% 59%, 42% 37%); }
+.noi-sao-cover i:nth-child(3) { clip-path: polygon(60% 57%, 76% 39%, 76% 41%, 60% 59%); }
+
+.noi-sao-cover i:nth-child(4) {
+  background:
+    radial-gradient(circle at 22% 61%, #fff1c9 0 4px, transparent 5px),
+    radial-gradient(circle at 42% 36%, #fff1c9 0 4px, transparent 5px),
+    radial-gradient(circle at 60% 58%, #fff1c9 0 4px, transparent 5px),
+    radial-gradient(circle at 76% 40%, #fff1c9 0 4px, transparent 5px);
+  filter: drop-shadow(0 0 4px #ffdf9a);
+}
