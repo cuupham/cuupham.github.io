@@ -469,6 +469,36 @@ export const STORY_INFO = {
         "soChuong": 45,
         "tieuDe": "Chữ ký của người đang vắng",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Người sửa chiếc ấm đồng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Người chở vật không chở người",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Nút dây ở đầu chuyến",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Bến đến trong cuốn sổ luồng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Tiền đặt ngoài ngưỡng cửa",
+        "arc": "arc-02"
       }
     ]
   }
