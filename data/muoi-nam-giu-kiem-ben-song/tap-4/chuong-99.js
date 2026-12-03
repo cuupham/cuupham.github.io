@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ra ngoài, cậu đứng nghỉ nghe tiếng búa vá thuyền. Bản nhận Hàm Thủy không gọi tên Trấn Lưu; kiện có gì vẫn chưa biết, Sách và người sẹo không hiện ra từ một ô trống. Nhưng từ nay không ai dùng lời Tự để bảo câu hỏi ấy đã được trả lời. Cậu cất bản trích vào bao, muốn kể Miên điều vừa làm được trước khi kể điều còn thiếu. Chiều nay cậu sẽ ăn cơm với thầy, không xin ông lấp chỗ trống bằng một lời dễ nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh đặt sổ nhận và sổ trả công lên hai giá thấp, Lưu ngồi đúng chỗ đọc, Tự mang xác nhận giờ rời sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

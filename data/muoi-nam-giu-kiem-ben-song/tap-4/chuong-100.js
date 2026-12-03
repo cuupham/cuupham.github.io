@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Nghiêm ngồi cuối hành lang kiểm giờ hẹn, tay phải vẫn kê bất động trong áo. Ông gọi cậu ăn, chỉ vào ghế phía có chỗ tựa. Lưu ngồi xuống, đặt bao hồ sơ đã đối xong ngoài tầm bát canh. Hôm nay có một việc kết thúc đủ để cậu biết mình chưa đi vô ích; sau cửa buồng thầy còn phần im lặng chưa được gọi đúng tên. Cậu ăn chậm, không hỏi thay người lập biên bản. Đến buổi ấy, liệu cậu có chịu nghe một sự thật không làm thầy trở lại nguyên vẹn như trong trí nhớ?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu đưa Cẩn tiền công cuối chuyến và khoản vé về, anh trả lại phần tạm ứng chưa dùng để cậu ghi đúng tiền còn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

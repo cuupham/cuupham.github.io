@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cậu dán thư cho Miên, thêm rằng mình đã tới nơi và chưa làm được gì đáng kể ngoài giữ một câu khỏi thành kết luận. Lúc bỏ thư vào túi trạm, cậu thấy Nhuận ở quầy bên kia mua bản sao lịch đối. Ông có cùng quyền biết ngày như cậu. Ngày mai không chỉ có người mang câu hỏi tới sân nan thuyền; người muốn giữ nguyên câu trả lời cũng đã biết phải chuẩn bị từ đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quách Nhuận đặt hộp sổ lên bàn trạm, chào người giữ trạm bằng tên, Lưu đứng bên xem giấy giới thiệu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối ngày, Oanh báo đã tìm được số sổ thanh toán từ quầy cân, chấp thuận đọc trang liên quan cùng sổ nhận vào sáng sau. Lưu đặt hai giờ hẹn cạnh lịch nợ Tự chỉ được kể, lịch ca Sâm mình phải trả. Con đường hôm nay không xuống bậc, không vượt tường, không cứu ai bằng tay đau. Nhưng nó đã cho một chỗ để đặt câu hỏi mà không bắt người phu tưởng tượng điều ở sau tường. Ngày mai, giấy công còn lại sẽ nói được tới ngưỡng ấy hay xa hơn?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh đối sơ đồ kho nhận với đường hiện tại, bậc thấp sát mương được đánh dấu khỏi lộ trình, Lưu mang bản sao đi theo đường bằng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
