@@ -685,6 +685,66 @@ export const STORY_INFO = {
         "soChuong": 80,
         "tieuDe": "Chỗ chờ đã có người trả lời",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Ngày nghỉ và sợi dây sắp bán",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Tờ giao nhận còn nguyên số",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Tiền đội nam đặt lên bàn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Hồi đáp không xóa phần trình chậm",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Chữ ký phía người bán",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Người cầm chìa khóa kho dây",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Hai lịch không ghim cùng một đinh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Khoảng sân không có đối thủ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Sáu nhịp và tiếng gọi dừng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Bờ ở lại, bờ đi tới",
+        "arc": "arc-03"
       }
     ]
   }
@@ -692,4 +752,4 @@ export const STORY_INFO = {
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
