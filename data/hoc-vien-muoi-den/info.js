@@ -2700,22 +2700,82 @@ export const STORY_INFO = {
         "soChuong": 410,
         "tieuDe": "Người nhận ở phía bên kia ngày hẹn",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Ngày hết hạn vẫn có người mở cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Khoản tiền tới tay người chờ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Bản in được đọc bên cửa sổ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Số còn lại trên tờ học phí",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Tách trà không có sơ đồ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Một ngày về phải có chỗ nghỉ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Hạt muối ở lại trong ngăn lưu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Chiếc bàn không gọi tên người soạn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Con đường đủ chỗ dừng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Dưới mái nhà còn hơi ấm",
+        "arc": "arc-14"
       }
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap14.trangThai = TRANG_THAI.HOAN_THANH;
