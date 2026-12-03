@@ -2309,6 +2309,36 @@ export const STORY_INFO = {
         "soChuong": 335,
         "tieuDe": "Tiền công trước cửa đóng",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Mưa chạm mép chậu",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Qua lối bờ ngoài",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Bàn tay dưới thanh chống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Phần việc không có trong phép",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Chỗ đứng ngoài dòng người",
+        "arc": "arc-12"
       }
     ]
   }
