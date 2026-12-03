@@ -50,12 +50,24 @@ if (!story) {
       'og:url': canonical.href,
       'og:title': document.title,
       'og:description': story.tomTat,
-      'og:image': new URL(`/${story.bia}`, canonical.href).href,
-      'og:image:width': story.biaMeta.width,
-      'og:image:height': story.biaMeta.height,
     };
+    // Text-only serials have no artwork metadata. Remove template defaults too.
+    for (const property of ['og:image', 'og:image:width', 'og:image:height']) {
+      document.querySelector(`meta[property="${property}"]`)?.remove();
+    }
+    if (story.bia) {
+      metadata['og:image'] = new URL(`/${story.bia}`, canonical.href).href;
+      if (story.biaMeta?.width) metadata['og:image:width'] = story.biaMeta.width;
+      if (story.biaMeta?.height) metadata['og:image:height'] = story.biaMeta.height;
+    }
     for (const [property, content] of Object.entries(metadata)) {
-      document.querySelector(`meta[property="${property}"]`).content = content;
+      let meta = document.querySelector(`meta[property="${property}"]`);
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute('property', property);
+        document.head.append(meta);
+      }
+      meta.content = content;
     }
     document.querySelector('meta[name="description"]').content = story.tomTat;
   }
