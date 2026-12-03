@@ -89,6 +89,21 @@ export const STORY_INFO = {
       "vaiTro": "Người đối sổ thuê, nhận đọc hồ sơ có giới hạn"
     },
     {
+      "id": "trac",
+      "ten": "Trác",
+      "vaiTro": "Một phía tranh quyền kế vị, có người đại diện dự đối đáp"
+    },
+    {
+      "id": "dinh-sach",
+      "ten": "Đinh Sách",
+      "vaiTro": "Người có thanh kiếm số ba mươi sáu trong hồ sơ cũ"
+    },
+    {
+      "id": "truc",
+      "ten": "Trực",
+      "vaiTro": "Người lái thuyền cứu nạn đã nghỉ, làm chứng về cồn Dâu"
+    },
+    {
       "id": "tong-loc",
       "ten": "Tống Lộc",
       "vaiTro": "Thợ làm hộp và chuôi gỗ ở Hàm Thủy"
@@ -2461,6 +2476,42 @@ export const STORY_INFO = {
         "arc": "arc-12"
       }
     ]
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Phiên xử bên sông",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Chỗ ngồi của người trả lời",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Câu ấy ai đã nhìn thấy",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Chữ không ở giữa câu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Bát trà trước cửa tủ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Những dòng cùng được giữ",
+        "arc": "arc-13"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2476,3 +2527,4 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
