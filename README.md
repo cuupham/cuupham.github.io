@@ -44,7 +44,7 @@ GitHub Pages serves the old root paths as static HTML documents with HTTP 200. E
 From the repository root, run the full suite with Playwright and Chromium installed.
 
 ```sh
-npx playwright test --workers=1
+npx playwright test
 ```
 
 The test server defaults to port 4173. Set `TOBIRIFT_TEST_PORT` to use a different local port.
