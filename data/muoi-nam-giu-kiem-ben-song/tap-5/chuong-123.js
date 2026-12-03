@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trong sổ quầy, thanh kiếm có đủ chủ, điều kiện, khoản nợ, tiền công và người giữ. Ngoài lò, người làm vẫn đợi phần lương thứ hai. Hai việc không khép cùng lúc. Lưu nhắm mắt, lần đầu thấy giới hạn nhận giữ không phải dòng chữ ngăn người cần giúp bước vào; nó ngăn chính cậu hứa bằng sức người khác. Ngày mai người thợ sẽ nhìn thấy gì trên mặt gãy, và điều nhìn thấy ấy có trả lời đúng câu họ đang hỏi không?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cử mang hộp gỗ đựng thanh kiếm gãy hai mảnh tới quầy, mỗi lò chỉ nhận phần mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

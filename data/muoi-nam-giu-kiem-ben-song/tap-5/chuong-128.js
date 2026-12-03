@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Uyển gửi bản sửa đề nghị cho quầy, giữ quyền khai thật và bỏ khoản than chưa thuận. Phục hẹn tới vào ngày sau nữa với người có quyền chốt tiền, không đòi xóa bản cũ. Cái giá của một chữ ký đã được đặt lên bệ lò cho tất cả cùng nhìn. Hòe về nhóm lửa nhỏ sửa cuốc, người phụ đứng phía kia, chưa nói chuyện như trước. Liệu hai lò có nhận được khoản họ đã làm ra mà không phải bán cả lời mình chưa được hỏi?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Uyển gọi mọi người trong lò lại sau khi dập bớt lửa, đọc bảng tiền Phục đề nghị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

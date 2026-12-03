@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lưu nhận tin ấy lúc người phụ đổi ca. Cậu muốn viết thư dài khuyên Uyển đừng nhượng, rồi bỏ bút khi tay bắt đầu mỏi. Người phải mở túi là bà, cậu chưa từng ngồi trong lò nghe người đợi lương. Cậu nhờ ghi một câu ngắn: xin hỏi người mang về có giữ đủ hai mảnh không. Bên ngoài, tiếng búa lẻ vẫn vang qua bữa tối. Nó không giống tiếng chiến trận cậu từng tưởng ở một vụ kiếm giả; đó là công việc phải tiếp tục trong khi người ta còn chưa biết ai sẽ trả tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Uyển mang bản đặt hàng bọc khăn tới quầy Sậy, Phục đem theo kiếm chưa giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
