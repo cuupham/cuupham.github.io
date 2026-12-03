@@ -2153,6 +2153,66 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Đường chỉ ở miệng túi",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Giấy không rời khỏi mắt",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Nếp gấp phải để nguyên",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Buổi chiều không dành cho sổ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Bó lưu thiếu một tờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Mức thu không phải quyền giữ đồ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Phần tên ông tự cho đọc",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Tiền vận đã tới người chở",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Hai dấu đi sau tiền đã trả",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Cánh cửa người thợ phải đóng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Phần việc được khép, phần lời chưa nói",
+        "arc": "arc-11"
       }
     ]
   }
