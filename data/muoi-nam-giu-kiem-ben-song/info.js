@@ -2027,6 +2027,36 @@ export const STORY_INFO = {
         "soChuong": 290,
         "tieuDe": "Chiếc cốc đặt về phía cửa sổ",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-291",
+        "soChuong": 291,
+        "tieuDe": "Phần thép và phần được phép",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-292",
+        "soChuong": 292,
+        "tieuDe": "Số việc ở mép trang lò",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-293",
+        "soChuong": 293,
+        "tieuDe": "Món canh không đợi đọc thư",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-294",
+        "soChuong": 294,
+        "tieuDe": "Dòng tiền bị kéo sang hàng khác",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-295",
+        "soChuong": 295,
+        "tieuDe": "Thanh kiếm chưa lên bệ",
+        "arc": "arc-10"
       }
     ]
   }
