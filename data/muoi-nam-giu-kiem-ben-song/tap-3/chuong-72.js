@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, Kha tự đọc lại phần quyền hạn của mình, chậm hơn khi luyện một đường kiếm. Miên chép giờ học vào lịch cạnh ngày gặp. Cô hỏi Lưu có cần người nghe kể lại không. Cậu nói có, nếu tối ấy cô còn sức. Câu trả lời làm cả hai im một lúc dễ chịu. Trên tờ hẹn, khoảng trống về nơi ở đã được giữ nguyên; họ đã tiến gần người nhận hòm mà chưa cần lấy của ông mọi điều để chứng minh mình đang tiến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu đọc hai lượt thư trả lại còn nguyên dấu gấp, Du giải thích buổi gặp tự nguyện trong phòng nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

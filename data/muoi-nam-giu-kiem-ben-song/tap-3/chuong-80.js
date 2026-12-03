@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối ngày, Lưu gửi bản đối hạn chế về Thu Thủy, kèm bảng chi và lời hỏi thầy về đường hồ sơ kế tiếp. Cậu không gửi chìa khóa cảng, vì chưa từng có. Ở bến, người trực nhận ca cuối tự đọc được những điều phải dừng, người khách biết hỏi quầy nào, còn Miên có giờ học sáng mai do chính cô đã chọn. Cậu bước về trọ bên cô, tay vẫn kê. Sau dòng nhận hòm, một lần bàn giao còn chờ được đọc; lần này cậu có thể chờ đúng hẹn mà không thấy mình đã bỏ rơi thanh kiếm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu tới chỗ chờ khi bảng công tuần đầu đã treo, người mới mang bao hàng nhẹ hỏi phải trả thêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều về, Lưu kể Miên điều biết được trước rồi mới kể phần chưa biết. Cô hỏi cậu có thất vọng không. Cậu nói có, nhưng không muốn thất vọng ấy thành sức ép đặt lên ông già. Du sẽ đối sổ vào buổi kho mở thích hợp, còn Hạc đã về cùng cháu. Ngoài cửa, người trực cuộn cờ chuyến sáng, chuẩn bị ngày thử cuối. Hai việc chưa khép giống nhau: muốn đi thêm đều phải biết ai có quyền mở đoạn đường kế tiếp, và ai sẽ trả giá nếu họ đoán sai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đoàn Hạc tới quầy hưu cùng người cháu đưa đường, Du đặt ghế có tựa cho ông chọn lúc nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

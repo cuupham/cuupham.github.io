@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, ở đầu cầu treo thông báo tạm chưa nhận suất bậc thấp ngày mai. Bạc vẫn để dây cuộn trong kho đội, chưa tháo bán cũng chưa cho ai mượn không điều kiện. Miên cất bảng học cạnh túi tiền của mình. Lưu nhìn tờ tổng kết có cả ô hủy chuyến, thấy một kỳ thử kết thúc không cần giả làm thắng lợi. Sáng mai họ phải quyết điều gì đáng trả đều mỗi ngày, sau khi lời hứa giúp nhau đã hết phần dễ nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rạng gửi trả thẻ chưa dùng, Bạc nhìn bốn khách đã tới, nói có thể đợi thêm một canh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

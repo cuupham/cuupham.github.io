@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, đơn xin tìm tập bàn giao đi vào sổ nhận với số rõ ràng. Thời hạn là báo đã tìm hay cần gia hạn, không phải hứa có câu trả lời về quốc kiếm. Hạc không cần trở lại quầy ngay; ông đã có phần việc được kiểm. Bên ngoài, tiếng cuộn dây dừng sau ca cuối. Cánh cửa họ gõ đã mở ra một gian kho thực, nhỏ hơn căn phòng bí mật Lưu từng tưởng tượng, nhưng ở đó có một dấu chỉ mà người tiếp theo có thể tìm mà không phải tin riêng cậu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du mở sổ kho theo phạm vi đã được cho đối, Lưu và Kha chỉ vào phòng đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
