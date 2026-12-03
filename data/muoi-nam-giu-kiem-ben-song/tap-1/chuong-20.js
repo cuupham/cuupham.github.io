@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối ấy, Thu Thủy trả đoản kiếm cho người cháu buôn gốm bằng tờ giấy ủy viết trên đò. Lưu so đủ dấu, nhận lại biên nhận rồi mới mở tủ. Cậu chưa cầm kiếm bằng tay phải; Nghiêm đặt bao lên mặt bàn thấp cho người nhận tự nâng. Ngoài cửa, Nứa đọc tên hàng trôi chảy hơn tuần trước. Trực ngủ sớm trong buồng khách, bản đồ đường tới trạm thuốc để cạnh túi áo. Lưu khóa sổ khi người công đường mang thư hẹn buổi hỏi tiếp: Thoan xin đối chất về chiếc bao cũ với Từ Cát. Cậu đặt thư vào khay sáng mai, rồi ngồi ăn bát cơm còn nóng cùng thầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hến nghe tiếng cãi gần bãi giặt, một người quỳ cạnh mép nước, người đứng bên giữ vai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

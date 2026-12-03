@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trước khi về, họ nhận xác nhận của lò gốm: người của lò giao hàng ngày mồng sáu tháng này, nhưng chưa ai nhận mặt khách tên Thoan. Kha không nán lại truy hỏi cả bến khi nước đang rút. Giấy và hòm được buộc riêng, hai người cùng kiểm dây niêm trên đò. Bà Hảo đưa chiếc bát mẻ cho Phan Độ, nhờ đặt cạnh chỗ Bồng nằm nếu được phép. Độ nhận bằng cả hai tay. Miên nhìn cha gói bát trong áo cũ, lần đầu trong chuyến đi chủ động kéo giỏ thuốc qua để ông có chỗ ngồi khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khóa mở sau hai lần xoay, trong hòm chỉ có áo vá, túi tiền nhỏ và sổ khâu gáy vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

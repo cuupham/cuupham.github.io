@@ -13,3 +13,18 @@ export const CHUONG = {
     "Buổi chiều, thư hồi từ trạm Lau chưa tới. Cát đã có mặt ở công đường theo giấy hẹn, áo ngoài thơm mùi trầm át cả mùi cá. Ông ta nhìn bọc niêm Hà Triện mang qua sân, hỏi Thu Thủy lại tìm được đồ của ai. Triện không trả lời, chỉ mời vào phòng đối chất. Lưu đi sau thầy, tay phải nằm yên trong nẹp. Qua cửa sổ, cậu thấy người coi đò đang đếm khách lên chuyến cuối. Lần đầu từ lúc có chìa khóa, cậu thôi tính cách đi sớm hơn và bắt đầu tính ai sẽ giữ nhà khi mình vắng mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lợi đặt gói vải có chìa khóa sắt hai răng, giấy ghi bến Lau và sợi dây gai xanh lên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

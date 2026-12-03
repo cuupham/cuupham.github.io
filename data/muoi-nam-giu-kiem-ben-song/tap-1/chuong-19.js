@@ -13,3 +13,18 @@ export const CHUONG = {
     "Khi Kha ra cửa, một người đàn bà bán cháo chờ ngoài hàng rào. Bà tên Hến, thường dọn quán chiều muộn gần bãi giặt nơi tìm thấy xác Bồng. Nghe tin Mận bị đánh, bà nhờ người hàng xóm dẫn tới, xin được nói ở chỗ không có người bãi gỗ. Lưu không hỏi giữa ngõ. Cậu mời bà vào buồng trước, gọi thầy và báo Hà Triện. Bà ngồi trên chiếc ghế còn vết móng tay Mận bấu hôm qua, tay giữ hai quai thúng rỗng, rồi nói chiều ấy mình nghe một người dưới bãi xin cho đứng dậy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chòi bãi gỗ có rèm thấp, tấm ván trắng quay ra sông, sổ công ghi Hựu nghỉ hôm qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
