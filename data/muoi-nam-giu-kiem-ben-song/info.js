@@ -112,6 +112,11 @@ export const STORY_INFO = {
       "id": "tong-loc",
       "ten": "Tống Lộc",
       "vaiTro": "Thợ làm hộp và chuôi gỗ ở Hàm Thủy"
+    },
+    {
+      "id": "tuyen",
+      "ten": "Tuyên",
+      "vaiTro": "Vương tử thứ hai, một phía trong việc kế vị"
     }
   ],
   "timeline": [
@@ -2544,6 +2549,66 @@ export const STORY_INFO = {
         "id": "chuong-370",
         "soChuong": 370,
         "tieuDe": "Phần nước đã có bờ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Dấu ở bàn nhận người",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Hai người trong một lượt nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Miếng vải Miên tự chọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Điều Cao Lẫm nhận trả lời",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tờ chuyển đã tới nơi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Rổ cá không ký thay đơn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Thanh kiếm không ngồi lên ghế",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Kha giữ câu bất lợi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Ba việc không chung một dấu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Phần ghế còn để trống",
         "arc": "arc-13"
       }
     ]
