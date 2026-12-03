@@ -1,0 +1,110 @@
+.xoay-hinh-game .game-hint { display: block; }
+.xoay-hinh-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.xoay-hinh-area {
+  gap: var(--space-2);
+  background: var(--arcade);
+}
+
+.xoay-hinh-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  padding: 3px;
+}
+
+.xoay-hinh-tile {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.xoay-hinh-tile:disabled { cursor: default; }
+
+.xoay-hinh-tile:focus-visible {
+  z-index: 1;
+  outline: 3px solid #fff;
+  outline-offset: -4px;
+  box-shadow: inset 0 0 0 6px #1b3034;
+}
+
+.xoay-hinh-tile canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: rotate(var(--angle, 0deg));
+}
+
+.xoay-hinh-tile:focus-visible::after {
+  position: absolute;
+  inset: 1px;
+  border: 2px solid #1b3034;
+  border-radius: 2px;
+  content: "";
+  pointer-events: none;
+}
+
+.xoay-hinh-area[data-phase="won"] .xoay-hinh-board { gap: 0; }
+
+.xoay-hinh-area[data-phase="won"] .game-overlay {
+  position: static;
+  padding: 0 var(--space-2) var(--space-2);
+  background: transparent;
+}
+
+.xoay-hinh-game .game-actions[hidden] { display: none; }
+.xoay-hinh-game .button { touch-action: manipulation; }
+
+.xoay-hinh-cover {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  width: min(45%, 8rem);
+  padding: 4px;
+  border: 1px solid #648e91;
+  border-radius: .5rem;
+  background: #17343a;
+  transform: rotate(-7deg);
+}
+
+.xoay-hinh-cover i {
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: linear-gradient(150deg, #86c7df 60%, #83a981 61%);
+}
+
+.xoay-hinh-cover i:nth-child(2) {
+  background: radial-gradient(circle at 85% 85%, #ffda83 42%, #86c7df 44%);
+}
+
+.xoay-hinh-cover i:nth-child(3) {
+  background: radial-gradient(circle at 15% 85%, #ffda83 42%, #86c7df 44%);
+  transform: rotate(90deg);
+}
+
+.xoay-hinh-cover i:nth-child(4) {
+  background: linear-gradient(145deg, #a7cbd0 45%, #bc6e56 46% 68%, #f1ca93 69%);
+}
+
+.xoay-hinh-cover i:nth-child(5) {
+  background: linear-gradient(90deg, #f1ca93 55%, #73534a 56% 79%, #f1ca93 80%);
+  transform: rotate(90deg);
+}
+
+.xoay-hinh-cover i:nth-child(6) {
+  background: radial-gradient(ellipse at center, #4f8c67 55%, #9cb888 57%);
+}
+
+.xoay-hinh-cover i:nth-child(n+7) { background: #74a276; }
+
+.xoay-hinh-cover i:nth-child(8) {
+  background: linear-gradient(140deg, #74a276 46%, #efc68a 47% 73%, #74a276 74%);
+}
+
+.xoay-hinh-cover i:nth-child(9) {
+  background: radial-gradient(circle at 65% 65%, #f2aa92 13%, #74a276 15%);
+}
