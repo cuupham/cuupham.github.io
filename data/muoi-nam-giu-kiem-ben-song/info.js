@@ -2399,6 +2399,66 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Bếp lửa ở sân cao",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Người tới không thay được người nghỉ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Vết nước dưới chân chống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Lượt cuối dưới mái chờ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Lời hỏi ở phía phải",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Đường cao còn một lượt",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Chiếc bát ở bên nghe được",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Chốt cũ rời khỏi lỗ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Nước qua trong phần đã thuận",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Bản sao đi về phiên xử",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Một bờ để ngồi xuống",
+        "arc": "arc-12"
       }
     ]
   }
@@ -2415,3 +2475,4 @@ STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
