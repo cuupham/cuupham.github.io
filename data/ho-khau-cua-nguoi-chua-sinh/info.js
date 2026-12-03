@@ -42,6 +42,11 @@ export const STORY_INFO = {
       "id": "oanh",
       "ten": "Oanh",
       "vaiTro": "Thợ vá xe, thuê phòng gác số mười bốn ngách Cầu Sắt; thẻ cổng mất nhận diện, tự chọn phạm vi xác minh"
+    },
+    {
+      "id": "nghi",
+      "ten": "Nghi",
+      "vaiTro": "Công nhân đóng hộp theo ca; tự mang thông báo suất cư trú dự kiến tới quầy, chọn gửi ý kiến không nhận"
     }
   ],
   "timeline": [
@@ -96,6 +101,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 40–44, chương 56–60",
       "suKien": "Đối sự kiện giữ một đề nghị rút trong kỳ, chưa rõ nguyên nhân mực. Oanh thử thẻ mở được cổng, tiền công còn chờ. Đối sổ nguồn với đăng ký phát hành, xác minh đầu mối lập khoản của hai hồ sơ; xin căn cứ đại diện suất tương lai chưa có người nhận."
+    },
+    {
+      "moc": "Ngày 45–49, chương 61–65",
+      "suKien": "Phân biệt tư cách duyệt chi với đại diện suất tương lai; gia hạn kiểm tay hai hồ sơ theo kỳ riêng. Nghi tự tới quầy hỏi cách không nhận suất dự kiến, nộp ý kiến riêng thay mẫu xác nhận gộp; chưa có quyết định danh mục."
+    },
+    {
+      "moc": "Ngày 50–54, chương 66–70",
+      "suKien": "Theo dõi chi phí mất ca của Nghi, kiểm nguồn phiếu và tách xác nhận đã nhận thư khỏi đăng ký phân bổ. Nhận quyết định ghi không nhận ở mục của Nghi, giữ riêng cư trú hiện tại; khoản bảo đảm và quyền đại diện vẫn chờ giải trình."
     }
   ],
   "quanHe": [
@@ -590,8 +603,75 @@ export const STORY_INFO = {
         "arc": "arc-02"
       }
     ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Quyền ở phía ngày mai",
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Chữ ký ở phía nhận tiền",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Hai lịch không trùng nhau",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Người mang chiếc phong bì vàng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Quyển sách không dùng làm bằng chứng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Mặt sau của phiếu xác nhận",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Bữa cơm sau nửa ca nghỉ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Đã nhận thư chưa phải đã xin",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Bánh rán còn nóng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Dòng trả lời chuyển cửa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Một ô ghi không nhận",
+        "arc": "arc-03"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
