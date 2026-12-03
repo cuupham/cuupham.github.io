@@ -625,6 +625,36 @@ export const STORY_INFO = {
         "soChuong": 70,
         "tieuDe": "Giờ học ở bên kia bờ",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Người đến thay ở đầu cầu",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Lời mời không kèm địa chỉ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Món nợ buộc ở đầu dây",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Phần việc cô không nhận",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Người ký ngoài nắp hòm",
+        "arc": "arc-03"
       }
     ]
   }
