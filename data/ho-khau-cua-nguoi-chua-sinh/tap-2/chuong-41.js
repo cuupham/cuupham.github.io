@@ -15,7 +15,7 @@ export const CHUONG = {
     "“Không mang bản gốc ra ngoài kho?”",
     "“Đúng. Và chưa hẹn được mở phụ lục.”",
     "Cô ghi nguyên giới hạn ấy, không nhờ Định đoán một người quen có thể đưa họ đi nhanh hơn. Buổi làm việc tuần của anh chưa tới; người trực lưu trữ nhận phần đối số và chuẩn bị danh mục bản sao được mang.",
-    "Bách nhìn lịch nhân sự rồi đặt ngón tay lên ca sáng ngày kia. Nếu cho Miên đi, ông phải nhận quầy đầu giờ cùng người trực, còn một lượt hướng dẫn hồ sơ sẽ chuyển sang chiều với sự đồng ý của người hẹn.",
+    "Bách nhìn lịch nhân sự rồi đặt ngón tay lên ca sáng ngày mai. Nếu cho Miên đi, ông phải nhận quầy đầu giờ cùng người trực, còn một lượt hướng dẫn hồ sơ sẽ chuyển sang chiều với sự đồng ý của người hẹn.",
     "“Em có thể tự đi ngoài giờ,” Miên nói.",
     "“Kho không mở ngoài giờ. Cô định trả giờ của ai?”",
     "Cô thôi kéo lịch về phía mình. Bách gọi người có hẹn trước, đưa lựa chọn giữ buổi sáng với người khác hoặc đổi giờ gặp Miên. Người ấy chọn giữ, không muốn xin nghỉ thêm. Ông ghi tên người tiếp thay.",
