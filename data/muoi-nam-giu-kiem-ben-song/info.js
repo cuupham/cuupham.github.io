@@ -52,6 +52,36 @@ export const STORY_INFO = {
       "id": "tu-cat",
       "ten": "Từ Cát",
       "vaiTro": "Chủ kho cá số bảy"
+    },
+    {
+      "id": "dao",
+      "ten": "Đào",
+      "vaiTro": "Người phụ trách chuyên môn tại mái chăm, học trò bà lang Yến"
+    },
+    {
+      "id": "huc",
+      "ten": "Hực",
+      "vaiTro": "Người coi đò và cho thuê phòng ở bến hạ lưu"
+    },
+    {
+      "id": "lanh",
+      "ten": "Lành",
+      "vaiTro": "Người lái đò, nhận việc dẫn tuyến có giới hạn"
+    },
+    {
+      "id": "tram",
+      "ten": "Trầm",
+      "vaiTro": "Chủ đò chở khách tại bến"
+    },
+    {
+      "id": "van",
+      "ten": "Vạn",
+      "vaiTro": "Người chăm giúp Lưu theo ca có trả công"
+    },
+    {
+      "id": "duc",
+      "ten": "Dực",
+      "vaiTro": "Người phụ trách đội thuyền kho, đối sổ tại các bến"
     }
   ],
   "timeline": [
