@@ -1751,6 +1751,36 @@ export const STORY_INFO = {
         "soChuong": 245,
         "tieuDe": "Phần lời người thợ muốn bỏ",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Mùi vỏ quýt trong phòng đọc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Hai phía cùng muốn nghe trước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Cánh cửa mở từ bên trong",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Chuyến xe chưa nhấc bàn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Một bát canh không đứng tên ai",
+        "arc": "arc-09"
       }
     ]
   }
