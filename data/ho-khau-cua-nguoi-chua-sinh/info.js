@@ -1,0 +1,240 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "ho-khau-cua-nguoi-chua-sinh",
+  "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
+  "nhanVat": [
+    {
+      "id": "le-mien",
+      "ten": "Lê Miên",
+      "vaiTro": "Nữ hộ tịch hợp đồng, 27 tuổi; giỏi đối chiếu bản đồ cư trú; nuôi Túc"
+    },
+    {
+      "id": "tuc",
+      "ten": "Túc",
+      "vaiTro": "Em nuôi Miên, 16 tuổi; tên mất khỏi danh sách lớp; tự ghi mạng chứng nhân"
+    },
+    {
+      "id": "dinh",
+      "ten": "Định",
+      "vaiTro": "Nhân viên lưu trữ, biết giới hạn đối chiếu; ký ức đường về bị tổn hại"
+    },
+    {
+      "id": "hanh",
+      "ten": "Hạnh",
+      "vaiTro": "Công nhân xưởng giặt, mẹ một con nhỏ, thuê phòng mười hai hẻm Bờ Gạch"
+    },
+    {
+      "id": "di-suong",
+      "ten": "Dì Sương",
+      "vaiTro": "Người bán cơm ở lối chợ, chứng nhân cư trú của Hạnh"
+    },
+    {
+      "id": "bach",
+      "ten": "Bách",
+      "vaiTro": "Trưởng quầy hộ tịch phường Cồn, phải duyệt chi phí và hồ sơ ngoại lệ"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Bảy ngày trước chương 1",
+      "suKien": "Tên Túc mất khỏi danh sách lớp; Miên tìm hồ sơ cũ"
+    },
+    {
+      "moc": "Ngày 1–2, chương 1–5",
+      "suKien": "Phát hiện phân bổ cho trẻ chưa sinh; đối chiếu hẻm Bờ Gạch; nhận hồ sơ ngoại lệ, giữ nước ba ngày làm việc"
+    },
+    {
+      "moc": "Ngày 2–4, chương 6–10",
+      "suKien": "Truy khoản ứng; Túc khởi động chứng nhân; tách lỗi đường biên khỏi nghĩa vụ khoản ứng, giữ hồ sơ gốc"
+    }
+  ],
+  "quanHe": [
+    "Lê Miên — Túc: chị và em nuôi; giấy khai chị em ruột sai; cần tôn trọng quyền lựa chọn của Túc",
+    "Lê Miên — Định: đồng nghiệp đối chiếu và lưu trữ; tin cậy có điều kiện, không chia hộ tổn hại",
+    "Hạnh — Dì Sương: hàng xóm và người chứng kiến việc cư trú",
+    "Lê Miên — Bách: nhân viên hợp đồng và người duyệt hồ sơ ngoại lệ"
+  ],
+  "mucTieuChuong": 420,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Căn phòng đã có người",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "Giữ nhà Hạnh; lần các đường biên sai; ch30 lập tổ kiểm tra cư trú có chứng nhân, chưa xóa được khoản ứng.",
+      "tienTrien": "Đọc Chồng: hai bản cùng thửa, tối đa 90 nhịp; hồi phục định hướng không tức thời."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Những người giữ cửa",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "suKien": "Các gia đình mất nhận diện kết nối; Túc tự đặt điều kiện tham gia mạng; xác minh nguồn sổ ứng đầu tiên.",
+      "tienTrien": "Đo Vết: chỉ dấu sinh hoạt có vật chứng, không đọc ý nghĩ."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Quyền ở phía ngày mai",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "suKien": "Theo hồ sơ trẻ chưa thụ thai; cha mẹ có quyền từ chối phân bổ, không coi tương lai là con tin.",
+      "tienTrien": "Hai người kiểm chéo một thửa; sai ký ức vẫn có thể xảy ra."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Bản đồ thiếu một bờ",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "suKien": "Khảo sát khu giải tỏa; Miên đối diện giấy quan hệ giả; bảo vệ cư trú trước khi khai sửa.",
+      "tienTrien": "Không dùng bản đồ thay chấp thuận; không mở tầm bằng sức mạnh."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Mạng người gọi tên",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "suKien": "Túc xây mạng chứng nhân tự nguyện; có người rút lời vì mất việc; giải quyết phản chứng và quyền rút.",
+      "tienTrien": "Kiểm chứng độc lập, không cộng niềm tin thành phép."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Nhà của người lưu trữ",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "suKien": "Định tìm ranh giới tổn hại; lộ cái giá nghề, chọn đại diện hữu hạn thay che bệnh.",
+      "tienTrien": "Không phục hồi ký ức bằng hồ sơ; luyện kỹ năng bù trừ."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Kỳ khóa sổ",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "suKien": "Chặn xóa diện rộng trước kỳ khóa; cơ quan phải công bố khoản quyền vay, dịch vụ thiếu tiền thật.",
+      "tienTrien": "Đối chiếu nhiều thửa lần lượt; người đọc nghỉ giữa lượt."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Một thành phố đi vay",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "suKien": "Lần chuỗi chi ngân sách; người điều hành bảo vệ dịch vụ trước mắt bằng vay quyền tương lai; công khai lựa chọn.",
+      "tienTrien": "Bản ghi là chứng cứ cần kiểm toán, không là tiên tri."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Những người không ký",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Mạng chia rẽ vì chi phí; gia đình được quyền từ chối; Túc chịu trách nhiệm cho sai sót tổ chức.",
+      "tienTrien": "Không cưỡng ép người chứng kiến; mất chứng phải khảo sát lại."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Tên thật trong nhà",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Miên và Túc khai sửa quan hệ với bảo hộ cư trú riêng; quan hệ chưa hoàn tất, sống cùng không tự thành quyền nuôi.",
+      "tienTrien": "Kỹ năng kiểm chéo chín, tổn hại tích lũy không xóa."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Giá của việc trả lại",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "suKien": "Thử ngân sách nhiều năm ở một khu; cắt khoản vay làm lộ thiếu hụt; phân phối chi phí bằng thương lượng.",
+      "tienTrien": "Không hủy nợ bằng một con dấu hay hiến một người."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Những địa chỉ được chọn",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "suKien": "Mở quy chế cư trú thật; xử lý người di chuyển và chứng nhân yếu thế; Định chọn phạm vi đại diện.",
+      "tienTrien": "Năng lực nghề phục vụ quy trình kiểm tra công khai."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Mùa thanh toán cuối",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Kiểm toán toàn thành; chống chuyển nợ sang trẻ chưa sinh khác; chốt nguồn ngân sách nhiều năm và cơ chế giám sát.",
+      "tienTrien": "Chưa đủ nguồn thì ghi phần thiếu, không hứa phép cứu."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Một chỗ ở có người về",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "391–419 thông qua và triển khai sổ mới, hủy khoản quyền vay tương lai bằng ngân sách nhiều năm. Ch420 quyền theo cư trú thật; Túc tự chọn giữ gia đình với Miên bằng thủ tục thật; Định vẫn cần người đại diện. Khép truyện, không tuyến sau420.",
+      "tienTrien": "Không chữa lành thần kỳ; quyền lựa chọn và nghĩa vụ chăm sóc tiếp tục trong đời thường."
+    }
+  ],
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Căn phòng đã có người",
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Căn phòng có tiếng tim",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Hai lối vào một căn nhà",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Chiếc thùng dưới vòi nước",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Hai quả trứng trong chạn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Dấu nhận ngoài mép sổ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Người nhớ đường bằng những tấm vé",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Người làm chứng không đứng cùng hàng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Ô cửa không được vẽ lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Tên để ở mặt trong",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Nước chảy qua một đường biên",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;

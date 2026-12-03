@@ -1,3 +1,4 @@
+import { STORY_INFO as hoKhau } from './ho-khau-cua-nguoi-chua-sinh/info.js';
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from './stories.js';
 import { STORY_INFO as muoiNamGiuKiemBenSong } from './muoi-nam-giu-kiem-ben-song/info.js';
 import { STORY_INFO as doiChong } from './doi-chong/info.js';
@@ -45,6 +46,7 @@ const overviewCallout = [formatList.format(statusBreakdown), formatList.format(v
   .filter(Boolean).join(' — ');
 
 const storyInfos = [
+  hoKhau,
   muoiNamGiuKiemBenSong,
   doiChong,
   chuyenSinhDiGioi,
