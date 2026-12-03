@@ -2213,6 +2213,36 @@ export const STORY_INFO = {
         "soChuong": 320,
         "tieuDe": "Phần việc được khép, phần lời chưa nói",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-321",
+        "soChuong": 321,
+        "tieuDe": "Bên kia dòng chuyển tiền",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-322",
+        "soChuong": 322,
+        "tieuDe": "Lối ra vẫn để mở",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-323",
+        "soChuong": 323,
+        "tieuDe": "Bát canh không kèm lời nhờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-324",
+        "soChuong": 324,
+        "tieuDe": "Dấu nhận trong kho quân nhu",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-325",
+        "soChuong": 325,
+        "tieuDe": "Điều ông nói khi chưa được phép",
+        "arc": "arc-11"
       }
     ]
   }
