@@ -248,6 +248,36 @@ export const STORY_INFO = {
         "soChuong": 10,
         "tieuDe": "Dấu cá dưới đốc kiếm",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Người mang chìa khóa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Chữ ký nhận thay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Chuyến đò nước cạn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Bát sứ mẻ bên hòm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Khoảng tối dưới mui cói",
+        "arc": "arc-01"
       }
     ]
   }
