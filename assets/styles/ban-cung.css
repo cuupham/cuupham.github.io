@@ -1,0 +1,97 @@
+.ban-cung-game { width: min(100%, 40rem); }
+.ban-cung-game .game-hint { display: block; }
+.ban-cung-hud { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); }
+.ban-cung-hud .stat-chip { padding-inline: .5rem; }
+.ban-cung-game .overlay-panel { gap: var(--space-1); }
+
+@media (max-width: 25rem) {
+  .ban-cung-game .game-overlay,
+  .ban-cung-game .overlay-panel { padding: var(--space-1); }
+  .ban-cung-game .overlay-sub { font-size: var(--font-sm); }
+}
+
+.ban-cung-game canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #102d32;
+}
+
+.ban-cung-game [data-phase="playing"] canvas {
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.ban-cung-game canvas:focus-visible {
+  outline: 3px solid #ffdf9a;
+  outline-offset: -5px;
+}
+
+.ban-cung-cover {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 28% 20%, #416367, transparent 65%),
+    linear-gradient(135deg, #24484c, #102d32);
+}
+
+.ban-cung-cover i { position: absolute; display: block; }
+
+.ban-cung-cover i:nth-child(1) {
+  left: 56%;
+  top: 14%;
+  height: 72%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle closest-side, #ffe19b 29%, #d3856b 30% 60%, #a23e42 61% 92%, #ffe8c5 93%);
+  box-shadow: .35rem .45rem 0 #092428;
+}
+
+.ban-cung-cover i:nth-child(2) {
+  left: 21%;
+  top: 59%;
+  width: 46%;
+  height: 5%;
+  background: #fff1d3;
+  transform: rotate(-20deg);
+}
+
+.ban-cung-cover i:nth-child(3) {
+  left: 63%;
+  top: 43%;
+  width: 8%;
+  height: 13%;
+  background: #fff1d3;
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 24% 50%);
+  transform: rotate(-20deg);
+}
+
+.ban-cung-cover i:nth-child(4) {
+  left: 17%;
+  top: 68%;
+  width: 12%;
+  height: 17%;
+  background: #e1a27d;
+  clip-path: polygon(20% 0, 100% 22%, 79% 100%, 0 77%, 22% 52%, 0 29%);
+  transform: rotate(-20deg);
+}
+
+.ban-cung-game #round-status {
+  position: absolute;
+  inset: .45rem .5rem auto;
+  justify-self: center;
+  width: fit-content;
+  max-width: calc(100% - 1rem);
+  margin: 0;
+  padding: .2rem .6rem;
+  border-radius: 1rem;
+  background: #102d32;
+  color: #fff1d3;
+  font-size: var(--font-xs);
+  text-align: center;
+  pointer-events: none;
+}
+
+.ban-cung-game .play-area:not([data-phase="playing"]) #round-status {
+  clip-path: inset(50%);
+}
