@@ -5,6 +5,35 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tap-hat-karaoke-o-nha",
+    "title": "Tập hát karaoke ở nhà: chọn bài sao cho vui",
+    "date": "2026-12-03",
+    "category": "Văn hóa & giải trí",
+    "excerpt": "Chọn bài karaoke quen và vừa giọng để hát thoải mái ở nhà. Thử chỉnh tông khi lên điệp khúc và chọn bài cả nhà có thể hát cùng.",
+    "slug": "bai-viet-tap-hat-karaoke-o-nha",
+    "href": "/bai-viet/bai-viet.html?bai=tap-hat-karaoke-o-nha",
+    "body": [
+      "<p>Hãy mở đầu buổi karaoke ở nhà bằng một bài quen có điệp khúc bạn hát thoải mái. Nếu giọng bị vỡ khi lên điệp khúc, hãy chỉnh tông rồi hát thử lại. Khi hát cùng gia đình, ưu tiên bài mọi người biết để ai cũng có thể nhập cuộc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp một gia đình hát karaoke trong phòng khách ấm cúng vào buổi tối, một người cầm micro và những người còn lại hát theo, ánh đèn ấm, không chữ và không logo\"><figcaption>Cả nhà cùng hát điệp khúc một bài quen.</figcaption></figure>",
+      "<h2>Bài dễ hát có gì?</h2>",
+      "<p>Vừa giọng nghĩa là các nốt trong bài nằm trong khoảng từ nốt thấp nhất đến nốt cao nhất bạn có thể hát thoải mái. Để thử, hãy hát một đoạn của Wonderwall rồi một đoạn của Dancing Queen và để ý bài nào dễ hát hơn với giọng hôm nay.</p>",
+      "<ul><li>Giai điệu quen, đơn giản và ít đổi cao độ.</li><li>Nhịp vừa sức để bạn dễ theo nhạc đệm.</li><li>Lời dễ nhớ và điệp khúc lặp lại.</li><li>Tông vừa giọng, ít đoạn chuyển tông khó.</li></ul>",
+      "<p>Thử cả điệp khúc trước khi chốt bài vì đoạn mở đầu dễ hát chưa chắc đã vừa giọng ở phần sau. Nếu giọng bị vỡ ở nốt cao, hãy hạ tông bằng nút chỉnh trên bản karaoke rồi thử lại đúng đoạn đó.</p>",
+      "<h2>Bài hát cho cả nhà</h2>",
+      "<p>Khi hát cùng gia đình, hãy chọn bài có điệp khúc quen để người ngồi nghe cũng có thể hát theo. Nếu còn ngại cầm micro một mình, hãy rủ một người hát cùng hoặc chọn bài cho cả nhóm.</p>",
+      "<ul><li>Phố xa là lựa chọn để cả nhóm cùng hát.</li><li>Dancing Queen hợp với buổi hát gia đình.</li><li>Sweet Caroline có điệp khúc để mọi người cùng góp giọng.</li></ul>",
+      "<p>Khi mọi người đã hào hứng hát theo, hãy nối bằng một bài quen có thể hát chung để giữ không khí. Nếu muốn xen một bản chậm, hãy tránh xếp nhiều bản chậm liền nhau hoặc đặt ngay sau bài đang kéo cả phòng cùng hát.</p>",
+      "<h2>Điểm karaoke dựa vào đâu?</h2>",
+      "<p>Ứng dụng chấm karaoke thường so giọng hát với bản nhạc dùng làm chuẩn. Dựa vào các tiêu chí dưới đây, bạn có thể chọn phần cần luyện trong lần hát tiếp theo. Nếu hay vào lời muộn, hãy tập riêng chỗ đó với nhạc đệm.</p>",
+      "<ul><li>Cao độ. Hát đúng nốt so với bản chuẩn.</li><li>Nhịp. Vào lời đúng lúc và bám theo nhạc đệm.</li><li>Độ ổn định. Giữ hơi và âm lượng đều, hạn chế run giọng hoặc hụt hơi.</li></ul>",
+      "<h2>Cách tập với nhạc đệm</h2>",
+      "<p>Hãy nghe nhạc đệm để nhận ra lúc câu hát bắt đầu rồi hát thử ngay trên bản đó. Nếu thường hụt hơi ở cuối câu, hãy tập lấy hơi trước câu và giữ luồng hơi đều khi hát.</p>",
+      "<ul><li>Khi hít vào, để bụng nở nhẹ rồi siết nhẹ cơ bụng khi hát.</li><li>Mở miệng đủ để hát rõ lời.</li><li>Cầm thân micro, chừa lưới micro thoáng và giữ khoảng cách với miệng ổn định ở 2–3 cm.</li></ul>",
+      "<h2>Bắt đầu bằng bài quen</h2>",
+      "<p>Hãy chọn một bài bạn thuộc lời và hát thử điệp khúc ở tông vừa giọng. Nếu muốn đổi hoạt động, bạn có thể chọn <a href=\"/bai-viet/bai-viet.html?bai=nhac-nen-khi-doc-truyen\">nhạc nền khi đọc truyện</a> hoặc tìm <a href=\"/bai-viet/bai-viet.html?bai=xem-phim-bo-cuoi-tuan\">phim bộ xem cuối tuần</a>. Lúc cần nhạc để làm việc, hãy tham khảo cách <a href=\"/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec\">nghe nhạc lofi khi làm việc</a>.</p>"
+    ]
+  },
+  {
     "id": "tap-the-duc-nhe-buoi-sang",
     "title": "Tập thể dục nhẹ buổi sáng: bắt đầu từ đâu",
     "date": "2026-12-03",
