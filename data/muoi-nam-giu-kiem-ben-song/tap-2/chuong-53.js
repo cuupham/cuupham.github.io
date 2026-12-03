@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu về trọ gặp Miên đang hong vải băng. Cậu giúp kẹp bằng tay trái, kể chuyện đôi vòng. Cô hỏi Thục có lấy lại được tiền không; cậu đáp phải chờ quyết định xử lý vật nộp và quyền của từng người, chưa ai hứa. Miên gật rồi kéo dây hong thấp xuống cho cậu khỏi với. Bên kia lạch, mái nhà Vỹ còn sáng tới khuya. Một túi tiền đã tìm được người đặt, nhưng không mua nổi sự yên ổn mà bà tưởng có thể mang về cho cả nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Thục tự đến trạm, mang cuốn ghi chi tiêu gia đình, kể mình đặt túi trước sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

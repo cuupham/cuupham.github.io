@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm, họ gửi tin về Thu Thủy bằng đúng lời đã đối, không thêm quốc kiếm còn nguyên hay Đinh Sách từng đi cùng hòm. Kha ký yêu cầu chuẩn bị hồ sơ hỏi cảng trực tiếp, phần nguồn bản kê ở kinh vẫn để một mục chờ trả lời bằng văn bản. Lưu cất bản nháp vào bao khô rồi mở cửa nghe nước. Cảng Sậy đã thôi là chữ lẫn trên mép sổ. Nó trở thành một nơi có người từng nhận vật, có ca trực và những người bây giờ còn phải hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hồi đáp cảng Sậy tới cùng túi thư công, viên lại đối dấu gửi rồi mở trước Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

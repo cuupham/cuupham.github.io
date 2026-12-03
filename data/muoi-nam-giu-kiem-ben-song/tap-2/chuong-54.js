@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, cậu đọc thư Nghiêm lần nữa cho Tấn nghe dưới đèn. Không có lưỡi thép nào trong phòng, chỉ có tiếng vỏ giấy sột soạt và mùi thuốc từ gian sau. Tấn cất bản nhận giữ vào túi trong, chừa riêng chỗ cho bản kết luận sẽ nhận ngày mai. Lưu nhìn hai khoảng giấy khác nhau ấy, thấy nghề của thầy hiện ra rõ hơn những buổi đứng múa kiếm trước sông: có những món được giữ yên để người từng cầm chúng có thể trở lại mà không phải giấu mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đối tên người chuyển thư, thư Thu Thủy mang biên giao và tờ nhận giữ do Nghiêm ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

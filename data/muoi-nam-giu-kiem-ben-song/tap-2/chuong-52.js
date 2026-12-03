@@ -13,3 +13,18 @@ export const CHUONG = {
     "Cuối ngày, bản đối tạm được đọc trước các bên, kèm những điểm Vỹ còn yêu cầu giải thích. Nó ghi khoản đoàn muối đã vào quầy đủ theo chứng từ vừa đối, không có phần thiếu nằm ở Tấn trong phép tính ấy. Trạm dành hôm sau cho các bên bổ sung rồi mới lập kết luận gửi phủ. Tấn xin bản sao, gấp theo nếp có chữ của mình ở ngoài. Đêm ấy anh ngủ không đặt giày sát chân giường nữa. Lưu thức nghe tiếng mưa, nhớ tờ giấy đã nằm rất lâu trong bó đinh mà không vì thế trở thành lời nói của bất cứ ai tìm thấy nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Huyên chỉ từng bìa sổ, mảnh giấy tính nửa trang nằm giữa hai tờ kê đinh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

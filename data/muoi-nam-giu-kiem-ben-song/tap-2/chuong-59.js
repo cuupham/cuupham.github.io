@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm cuối ở trọ, Lưu thử tự xếp khăn kê tay vào bao rồi bỏ ra đặt sẵn trên ghế, việc đơn giản ấy tiết kiệm một lần lục tìm khi lên thuyền. Miên kiểm túi thuốc, Kha đối giờ nước, mỗi người làm phần đã nhận. Cậu viết cho Nghiêm mấy dòng ngắn: đi tiếp theo biên nhận cảng, tay vẫn chưa được cầm kiếm. Sau câu đó không có chữ nhưng nào để chữa thành chuyện khác. Cậu đưa bút cho người mang thư ghi hộ địa chỉ, đứng dậy khép cửa khi gió lạch bắt đầu lạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẫn xem lại tay Lưu trước chuyến đi, thử những cử động nhỏ trong mức không đau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

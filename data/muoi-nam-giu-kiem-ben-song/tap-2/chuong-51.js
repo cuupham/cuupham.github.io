@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều muộn, Lưu đi đoạn ngắn sau hiên, bàn tay phải mở dọc hông. Miên đếm cho cậu ba lượt rồi bảo đủ. Tấn ngang qua, lần này không có người theo nhắc giờ về. Anh đứng nhìn lối rẽ ra chợ, cuối cùng đi mua một bó rau cho bữa tối chung. Trong phòng Kha, hai tờ giấy được đặt cạnh nhau: một tờ đã cho người rời chỗ bị giữ, một tờ còn chờ trả lại tên sạch. Ngoài bến, tiếng Nhạn gọi đếm bao vang lên, rõ từng số giữa mùi muối ẩm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Viên lại mở niêm tờ lệnh trước mặt Nhạn, Tấn giữ tờ giấy bằng cả hai tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

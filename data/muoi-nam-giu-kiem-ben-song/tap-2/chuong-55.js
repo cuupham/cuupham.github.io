@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm ấy, Tấn viết thư về nhà bằng tên mình không kèm lời xin đợi tiền chuộc thiếu. Anh kể ngày dự định về, nhờ người nhà giữ một luống đất cho việc gieo muộn, không hứa mùa tới sẽ khá. Lưu gấp giúp phong thư khi được nhờ, không đọc phần còn lại. Ngoài lạch, Nhạn cho buộc xong bao chuyến mới. Vụ tiền chưa hết mọi trách nhiệm, nhưng một người đã được rời nó bằng tờ giấy nói đúng phần mình. Chỗ anh ngồi bên đèn sáng mai có thể để trống mà không ai phải chạy đi tìm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trạm đọc kết luận đối khoản giao, tiền Tấn nộp đã được quầy tiếp nhận đủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

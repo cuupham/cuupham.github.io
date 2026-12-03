@@ -13,3 +13,18 @@ export const CHUONG = {
     "Khi cửa lạch lùi sau bãi lau, Lưu lấy đoạn dây Tấn cho buộc chắc bao giấy vào móc bên ghế. Ở Thu Thủy, một thanh kiếm lao động đã có chỗ đợi chủ trở về; trên đường khác, người chủ đang mang tên mình về nhà. Vụ muối để lại những khoản có người chịu trách nhiệm, những lời đã sửa và việc còn người tiếp. Trước mui là dòng nước dẫn tới cảng Sậy. Lưu đặt bàn tay mở lên khăn, thở đều theo độ nghiêng thuyền, để chuyến đi đưa mình tới bờ cần hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thuyền khách tới cầu trước khi nước lên đủ, Lưu ngồi chờ trên ghế ngoài trọ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
