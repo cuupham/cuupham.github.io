@@ -2089,6 +2089,42 @@ export const STORY_INFO = {
         "arc": "arc-10"
       }
     ]
+  },
+  "tap11": {
+    "id": "tap-11",
+    "tenTap": "Tập 11 · Mùa thuế cuối của bạo quyền",
+    "cacChuong": [
+      {
+        "id": "chuong-301",
+        "soChuong": 301,
+        "tieuDe": "Trang thu chưa mở hết",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-302",
+        "soChuong": 302,
+        "tieuDe": "Người nộp và người chịu",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-303",
+        "soChuong": 303,
+        "tieuDe": "Bữa cơm ở phía có nắng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-304",
+        "soChuong": 304,
+        "tieuDe": "Góc chứng nhận bị gập",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-305",
+        "soChuong": 305,
+        "tieuDe": "Kho đã nhận một kỳ",
+        "arc": "arc-11"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2102,3 +2138,4 @@ STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
