@@ -1,0 +1,121 @@
+.hung-mua-game .game-hint { display: block; }
+
+.hung-mua-area {
+  --bucket-rim: 86%;
+  border: 1px solid var(--arcade-grid);
+  background: var(--arcade);
+}
+
+.hung-mua-field {
+  position: relative;
+  height: clamp(17rem, 52svh, 25rem);
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 calc(20% - 1px), var(--arcade-grid) calc(20% - 1px) 20%),
+    linear-gradient(#13273e, var(--arcade));
+}
+
+.hung-mua-field:focus-visible {
+  outline: 2px solid var(--arcade-head);
+  outline-offset: -3px;
+}
+
+.hung-mua-area[data-phase="playing"] .hung-mua-field { touch-action: none; }
+
+.hung-mua-drops {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--bucket-rim);
+  pointer-events: none;
+}
+
+.hung-mua-drop,
+.hung-mua-bolt,
+.hung-mua-bucket {
+  position: absolute;
+  pointer-events: none;
+}
+
+.hung-mua-drop,
+.hung-mua-bolt {
+  top: 0;
+  transform: translate(-50%, -100%);
+}
+
+.hung-mua-drop {
+  width: .42rem;
+  height: 1.2rem;
+  border-radius: 65% 65% 50% 50% / 85% 85% 22% 22%;
+  background: linear-gradient(transparent, #8de4ff 65%, #d2f6ff);
+}
+
+.hung-mua-bolt {
+  width: .95rem;
+  height: 1.55rem;
+  background: #ffe278;
+  clip-path: polygon(46% 0, 86% 0, 59% 38%, 100% 38%, 30% 100%, 48% 55%, 10% 55%);
+}
+
+.hung-mua-bucket {
+  top: var(--bucket-rim);
+  left: 50%;
+  width: var(--bucket-width, 18%);
+  height: 10%;
+  transform: translateX(-50%);
+}
+
+.hung-mua-bucket::before,
+.hung-mua-bucket::after {
+  position: absolute;
+  content: "";
+}
+
+.hung-mua-bucket::before {
+  inset: 0;
+  background: linear-gradient(110deg, #a2f5eb, #39bbb8 70%, #24949e);
+  clip-path: polygon(0 0, 100% 0, 84% 100%, 16% 100%);
+}
+
+.hung-mua-bucket::after {
+  inset: 5% 25% 38%;
+  border: 2px solid #145a65;
+  border-top: 0;
+  border-radius: 0 0 50% 50%;
+}
+
+.hung-mua-area .overlay-sub { line-height: 1.5; }
+.hung-mua-area .button[hidden] { display: none; }
+
+.hung-mua-area[data-phase="playing"] .game-overlay {
+  place-content: start;
+  padding: .5rem;
+  background: transparent;
+  pointer-events: none;
+}
+
+.hung-mua-area[data-phase="playing"] .overlay-panel {
+  width: auto;
+  padding: .25rem .55rem;
+}
+
+.hung-mua-area[data-phase="playing"] #game-status { font-size: var(--font-xs); }
+
+.hung-mua-cover {
+  --bucket-rim: 69%;
+  --bucket-width: 31%;
+  position: relative;
+  display: block;
+  width: 66%;
+  height: 71%;
+  border-bottom: 1px solid var(--arcade-grid);
+  background: repeating-linear-gradient(90deg, transparent 0 19%, var(--arcade-grid) 19% 20%);
+}
+
+.hung-mua-cover .hung-mua-drop:nth-child(1) { top: 48%; left: 27%; }
+.hung-mua-cover .hung-mua-drop:nth-child(2) { top: 38%; left: 54%; }
+.hung-mua-cover .hung-mua-bolt { top: 58%; left: 77%; }
+.hung-mua-cover .hung-mua-bucket { height: 26%; }
+
+@media (min-width: 32rem) {
+  .hung-mua-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
