@@ -1,0 +1,116 @@
+.xep-bong-game { width: min(100%, 36rem); }
+
+.xep-bong-game,
+.xep-bong-cover {
+  --ball-red: #f87c89;
+  --ball-yellow: #ffd46b;
+  --ball-green: #6edcb2;
+  --ball-blue: #82baff;
+}
+
+.xep-bong-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.xep-bong-game .xep-bong-hint { display: block; }
+.xep-bong-area { background: var(--arcade); color: var(--cover-letter-color); }
+
+.xep-bong-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-content: center;
+  gap: .5rem;
+  padding: var(--space-2);
+}
+
+@media (min-width: 34rem) {
+  .xep-bong-board {
+    grid-template-columns: repeat(6, minmax(0, 4.75rem));
+    padding: var(--space-3);
+  }
+}
+
+.xep-bong-tube {
+  display: grid;
+  justify-items: center;
+  gap: .25rem;
+  min-width: 0;
+  min-height: var(--touch);
+  padding: .375rem;
+  border: 2px solid transparent;
+  border-radius: var(--control-radius);
+  background: transparent;
+  color: inherit;
+  font-weight: 750;
+  touch-action: manipulation;
+}
+
+.xep-bong-tube:disabled { cursor: default; }
+.xep-bong-tube:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.xep-bong-tube[aria-pressed="true"] { border-color: var(--arcade-head); }
+
+@media (hover: hover) {
+  .xep-bong-tube:enabled:hover { background: var(--arcade-grid); }
+}
+
+.xep-bong-stack {
+  --ball-size: 1.625rem;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  width: min(100%, 2.75rem);
+  height: calc(var(--ball-size) * 4 + .75rem);
+  gap: .125rem;
+  padding: .125rem;
+  border: 2px solid #9fb8d2;
+  border-top: 0;
+  border-radius: 0 0 1.25rem 1.25rem;
+  background: #ffffff0d;
+}
+
+.xep-bong-ball {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--ball-size);
+  height: var(--ball-size);
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 20%, #ffffff75, transparent 52%), var(--ball-color);
+  color: #142842;
+  font-size: .875rem;
+  line-height: 1;
+  box-shadow: inset 0 -.125rem .1875rem #0004;
+}
+
+.xep-bong-ball[data-color="red"] { --ball-color: var(--ball-red); }
+.xep-bong-ball[data-color="yellow"] { --ball-color: var(--ball-yellow); }
+.xep-bong-ball[data-color="green"] { --ball-color: var(--ball-green); }
+.xep-bong-ball[data-color="blue"] { --ball-color: var(--ball-blue); }
+
+.xep-bong-tube[aria-pressed="true"] .xep-bong-ball:last-child {
+  outline: 2px solid var(--arcade-head);
+  outline-offset: 1px;
+}
+
+.xep-bong-cover {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: end;
+  gap: 8%;
+  width: min(62%, 11rem);
+  aspect-ratio: 1.65;
+}
+
+.xep-bong-cover i {
+  height: 90%;
+  border: 2px solid #9fb8d2;
+  border-top: 0;
+  border-radius: 0 0 1rem 1rem;
+  background:
+    radial-gradient(circle closest-side, var(--bottom) 92%, transparent) center 92% / 85% 31% no-repeat,
+    radial-gradient(circle closest-side, var(--middle) 92%, transparent) center 49% / 85% 31% no-repeat,
+    radial-gradient(circle closest-side, var(--top) 92%, transparent) center 6% / 85% 31% no-repeat,
+    #ffffff0d;
+}
+
+.xep-bong-cover i:nth-child(1) { --bottom: var(--ball-blue); --middle: var(--ball-green); --top: var(--ball-red); }
+.xep-bong-cover i:nth-child(2) { --bottom: var(--ball-yellow); --middle: var(--ball-red); --top: var(--ball-blue); }
+.xep-bong-cover i:nth-child(3) { --bottom: var(--ball-green); --middle: var(--ball-yellow); --top: var(--ball-green); }
+.xep-bong-cover i:nth-child(4) { --bottom: transparent; --middle: transparent; --top: transparent; }
