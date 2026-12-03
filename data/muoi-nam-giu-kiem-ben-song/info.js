@@ -499,6 +499,36 @@ export const STORY_INFO = {
         "soChuong": 50,
         "tieuDe": "Tiền đặt ngoài ngưỡng cửa",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Tờ lệnh đến sau buổi chợ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Giấy lót trong bó đinh",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Người mang tiền trở lại",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Thanh kiếm được ghi vào sổ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Tên người áp tải được trả lại",
+        "arc": "arc-02"
       }
     ]
   }
