@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi về buồng, Lưu mang theo bản ghi không có câu mình vừa định bảo vệ thầy. Nghiêm giữ phần hóa đơn và giờ hẹn riêng, tay phải kê trong cách cũ, không khỏe hơn vì đã gặp học trò. Giữa hai cửa là một đoạn hành lang đủ cho người giúp quay đầu. Cậu không gõ thêm tối ấy. Thầy đã tới, điều cậu mong nhiều tuần cuối cùng thành thật; còn điều phải nghe không thể được trả bằng một bữa cơm hay lòng nhớ nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm tới Hàm Thủy không mang hòm kiếm, Lưu ra cửa trọ đón bằng đường bằng, hai thầy trò chào nhau dưới mái thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

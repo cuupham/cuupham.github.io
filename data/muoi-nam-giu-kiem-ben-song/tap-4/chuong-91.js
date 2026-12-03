@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy thư gửi Miên mở đầu bằng bữa cá. Sau đó cậu viết tới tờ giấy có dấu tay và câu mình chưa hỏi được, bỏ chữ đáng ngờ đã viết sẵn. Ngoài cửa sổ, nước trong rãnh rút để lộ rác mắc ở chân thành. Cậu gấp thư chưa dán, quyết đợi sáng mai xem lời của Lê Tự thật sự đến đây bằng quyền nào. Lần này cậu cần một người được nói hết, dù lời ấy có làm con đường của mình ngắn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu được Cẩn dìu rời mui thuyền ở Hàm Thủy, tường thành soi dưới nước, thuyền chở rơm qua trước, khói cá nướng bên phố.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

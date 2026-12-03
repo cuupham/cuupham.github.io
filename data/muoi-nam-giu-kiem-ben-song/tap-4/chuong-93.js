@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về, Lưu thấy sợi nan mảnh mắc ở gấu áo, nhờ Cẩn gỡ thay vì tự giật bằng tay đau. Hôm nay cậu không đem được tên người mở kiện, chỉ đem một lời từ chối có thể khiến Tự mất cách khất nợ. Cậu gửi lời hẹn tới trạm trước bữa chiều, ghi cả điều không biết về tờ chứng nhận. Nếu ngày mai hai bản giấy đều mang dấu tay thật, họ sẽ phải phân biệt lời nào người ấy đã thực sự cho phép người khác mang đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lê Tự lựa nan cong giữa hai học việc bên mương Đông, chân trái gác ghế thấp, bà bán gạo khép quầy đọc giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

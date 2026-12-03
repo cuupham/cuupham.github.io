@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy, lá thư gửi Miên nằm cạnh danh sách ca cần thuê. Cậu thêm chuyện đã xin được thìa và mong cô kể cả hôm buồn chán, rồi dán lại trước khi lòng đổi ý. Ngoài hiên có đôi dép Cẩn hong sẵn cho chuyến về vài ngày nữa. Lưu nhìn chúng, lần đầu nghĩ sự chăm sóc đã làm được việc của nó khi người chăm được đi đúng lúc. Cậu vẫn muốn Miên tới; muốn như vậy không buộc cô phải tới, và khoảng trống ấy cậu sẽ phải tự sống qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu đọc thư Miên hai lần, bật cười khi nhớ tới mức đau ngực, tiền ở thêm đã đếm xong trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Buổi chiều, Oanh gửi xác nhận yêu cầu đối hồ sơ được tiếp tục. Tờ giấy mỏng không nói Trấn Lưu nằm đâu, không cho biết Sách còn sống hay ai đã ra lệnh im tiếng. Nó chỉ trả một câu về đúng người có quyền nói. Lưu đặt nó bên lá thư chưa nhận hồi đáp của Miên, thấy mình bớt muốn chạy. Ngày mai ông Tự còn phải trả nợ, cậu còn phải nghỉ, và kẻ đã viết phần dư trong tờ chứng nhận vẫn chưa có tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đinh Hòe đem cuốn sổ nhỏ có vệt dầu ở góc tới trạm, nhận chữ mình trên bản sao, Lưu nghe lời khai về quyền chép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
