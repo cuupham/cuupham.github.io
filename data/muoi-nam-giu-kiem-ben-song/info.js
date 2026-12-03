@@ -1655,6 +1655,36 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Giữ lại một ngày chưa lên đường",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Hai tên đập trên một dòng sông",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Cửa xả quay về phía thành",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Hai giường và một túi bông",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Chỗ đứng sau sợi dây sửa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Số kiếm phải đi trước tên kiếm",
+        "arc": "arc-08"
       }
     ]
   }
