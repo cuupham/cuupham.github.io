@@ -2576,6 +2576,72 @@ export const STORY_INFO = {
         "arc": "arc-13"
       }
     ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Người thay giữ quyền sửa",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Người thay hỏi về giờ học",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Khoản công trước chiếc ghế học",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Ba tờ giấy không cùng một quyền",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Ngày bị gỡ khỏi lịch học",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Chữ thuận ở bên cạnh quyền dừng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Bài đầu dừng ở tên người nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Một bản sửa có giờ để đọc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Tờ hướng dẫn có dấu cũ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Quyền giữ lại một trang sai",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Bài kiểm có chỗ chưa nhận",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2592,3 +2658,4 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
