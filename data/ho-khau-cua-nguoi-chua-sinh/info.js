@@ -55,6 +55,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 5–7, chương 11–15",
       "suKien": "Xác minh nhà Vân; mở điểm giao cơm, chưa có nguồn hỗ trợ kỳ mới; Túc nhận yêu cầu ngừng chia sẻ của dì Sương"
+    },
+    {
+      "moc": "Ngày 8–12, chương 16–20",
+      "suKien": "Tách xác minh hiện trạng khỏi khoản ứng; kiểm thủ công bước rút chứng nhận tạm của hai hồ sơ trong đợt xét; tài vụ nhận bảng thiếu, nguồn thay chưa duyệt"
     }
   ],
   "quanHe": [
@@ -270,6 +274,36 @@ export const STORY_INFO = {
         "id": "chuong-15",
         "soChuong": 15,
         "tieuDe": "Chỗ quay đầu của chiếc ghế",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Tiền của bữa trưa ngày mai",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Đừng đặt lời tôi vào miệng người khác",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Nét mực không theo người ký",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Chỗ trống sau chữ đồng ý",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Bữa cơm có số nhận",
         "arc": "arc-01"
       }
     ]
