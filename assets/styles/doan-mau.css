@@ -1,0 +1,113 @@
+.doan-mau-game,
+.doan-mau-cover {
+  --doan-mau-red: #ff8793;
+  --doan-mau-yellow: #ffdb77;
+  --doan-mau-green: #7fe5a6;
+  --doan-mau-blue: #86bdff;
+}
+
+.doan-mau-game { width: min(100%, 36rem); }
+.doan-mau-game .doan-mau-hint { display: block; }
+.doan-mau-area { background: var(--arcade); }
+
+.doan-mau-board {
+  display: grid;
+  align-content: center;
+  min-height: 18rem;
+  gap: var(--space-3);
+  padding: var(--space-2);
+}
+
+.doan-mau-word {
+  display: grid;
+  place-items: center;
+  min-height: 2.5em;
+  margin: 0;
+  padding: .25em;
+  border: 1px solid var(--arcade-grid);
+  border-radius: var(--panel-radius);
+  color: var(--doan-mau-color);
+  font-size: clamp(1.5rem, 7vw, 3rem);
+  font-weight: 850;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.doan-mau-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+
+@media (min-width: 37rem) {
+  .doan-mau-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .doan-mau-choices { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.doan-mau-choices button {
+  min-height: var(--touch);
+  padding: var(--space-1);
+  border: 0;
+  border-radius: var(--control-radius);
+  background: var(--doan-mau-color);
+  color: #102340;
+  font-size: var(--font-sm);
+  font-weight: 750;
+  touch-action: manipulation;
+}
+
+.doan-mau-choices button span {
+  display: inline-block;
+  min-width: 1.25rem;
+  margin-right: .125rem;
+  border: 1px solid #10234066;
+  border-radius: .25rem;
+  line-height: 1.25;
+}
+
+.doan-mau-choices button:focus-visible {
+  outline: 2px solid var(--cover-letter-color);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .doan-mau-choices button:enabled:hover { filter: brightness(1.12); }
+}
+
+.doan-mau-game [data-color="red"],
+.doan-mau-cover i:nth-child(1) { --doan-mau-color: var(--doan-mau-red); }
+
+.doan-mau-game [data-color="yellow"],
+.doan-mau-cover i:nth-child(2) { --doan-mau-color: var(--doan-mau-yellow); }
+
+.doan-mau-game [data-color="green"],
+.doan-mau-cover i:nth-child(3) { --doan-mau-color: var(--doan-mau-green); }
+
+.doan-mau-game [data-color="blue"],
+.doan-mau-cover i:nth-child(4) { --doan-mau-color: var(--doan-mau-blue); }
+
+.doan-mau-cover {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .5rem;
+  width: min(68%, 10rem);
+  text-align: center;
+}
+
+.doan-mau-cover::before {
+  grid-column: 1 / -1;
+  padding-block: .2em;
+  border: 1px solid var(--arcade-grid);
+  border-radius: var(--control-radius);
+  color: var(--doan-mau-blue);
+  content: "ĐỎ";
+  font-size: clamp(1.5rem, 8vw, 2.5rem);
+  font-weight: 850;
+  line-height: 1.25;
+}
+
+.doan-mau-cover i {
+  height: .75rem;
+  border-radius: var(--control-radius);
+  background: var(--doan-mau-color);
+}
