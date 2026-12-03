@@ -278,6 +278,36 @@ export const STORY_INFO = {
         "soChuong": 15,
         "tieuDe": "Khoảng tối dưới mui cói",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Người kéo xe đêm ấy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Bãi sú không còn cây",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Lối qua hai chậu nước",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Tấm ván trắng ở bãi gỗ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Lời nói từ quán cháo",
+        "arc": "arc-01"
       }
     ]
   }
