@@ -1,0 +1,11 @@
+# CANON SSOT · muoi-nam-giu-kiem-ben-song
+format: agent-only | bootstrap=new | target=420 fixed | 14x30 | no extension/restart
+world: Nam Uyên=fictitious river kingdom; river Lục; Bến Vạc; cồn Dâu; Thu Thủy=escrow/witness sword house; ordinary physics, no magic memory/blade voices
+clock: ch1 day1 cold-season start; ch2 day2; ch3 day3; ch4 morning day4; ch5 day4; historic wreck nine calendar years earlier, tenth year by changed court calendar; title ten years runs ch1→420, not wreck→ch1
+cast: Tạ Lưu17, apprentice7years, no confirmed parentage mystery; Vũ Nghiêm master, right-arm permanent old tendon injury, left-handed limited technique; Phan Miên18, ferryman daughter, medical apprentice not omniscient; Phan Độ father; Dương Kha22 inspector escort; Nứa12 runner, no forced combat; Sồi widow of Đào Mộc; Hà Triện cautious clerk; Từ Cát warehouse owner
+power: căn bộ→giữ nhịp→chuyển lực→hợp thế across years; reach=blade+arm; no flight/projectiles/internal-energy healing; fatigue, slippery footing, numbers matter; sharp steel lethal, sparring wood; ≥weeks injury recovery, no overnight breakthrough
+ch1-5: Chử Bồng two missing right fingers returns sword36 belonging Đinh Sách; dies next dawn; shoulder cut+bùn insufficient cause-of-death proof; cloth seventeen names incl Bồng; official count12, witness16phu+guide; four deleted phu (guide separate); Sồi wants Đào Mộc name restored; relic thẻ7 matched; warehouse now dried fish, false porter áo nâu; Nứa warns records burning
+injuries: Lưu ch3 right elbow contusion+ulnar tingling, bandaged by Miên, no sword use ch4-5; Nghiêm old right injury+fatigue/cough, left technique also strains torso
+custody: sword36 includes oil-cloth list; opened ch4 with Độ+Sồi, recorded Lưu; ch5 transferred sealed to ferry station, Hà Triện receipt; Nghiêm keeps copied records, not silently duplicating originals
+limits: characters know observations only; royal sword Trấn Lưu absent, not revealed identity to Lưu ch1-5; no conclusions from wounds alone; Kha order issued day before corpse found, claims capital inventory source unverified
+arc pointers: series.json arcs authoritative ranges+ending; STORY_INFO public roles spoiler-light; checkpoint extend after batch

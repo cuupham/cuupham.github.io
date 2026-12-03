@@ -1,0 +1,226 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "muoi-nam-giu-kiem-ben-song",
+  "tieuDe": "Mười Năm Giữ Kiếm Bên Sông",
+  "nhanVat": [
+    {
+      "id": "ta-luu",
+      "ten": "Tạ Lưu",
+      "vaiTro": "Học việc nhà giữ kiếm Thu Thủy, mười bảy tuổi"
+    },
+    {
+      "id": "vu-nghiem",
+      "ten": "Vũ Nghiêm",
+      "vaiTro": "Chủ nhà Thu Thủy, thầy của Lưu"
+    },
+    {
+      "id": "phan-mien",
+      "ten": "Phan Miên",
+      "vaiTro": "Con người coi đò, học nghề chữa thương"
+    },
+    {
+      "id": "phan-do",
+      "ten": "Phan Độ",
+      "vaiTro": "Người coi trạm đò Bến Vạc"
+    },
+    {
+      "id": "duong-kha",
+      "ten": "Dương Kha",
+      "vaiTro": "Hộ vệ đoàn kiểm đê"
+    },
+    {
+      "id": "nua",
+      "ten": "Nứa",
+      "vaiTro": "Đứa trẻ đưa cơm ở dãy vựa"
+    },
+    {
+      "id": "ba-soi",
+      "ten": "Bà Sồi",
+      "vaiTro": "Người bán cá, vợ phu Đào Mộc"
+    },
+    {
+      "id": "ha-trien",
+      "ten": "Hà Triện",
+      "vaiTro": "Lại mục tiếp đơn ở công đường"
+    },
+    {
+      "id": "tu-cat",
+      "ten": "Từ Cát",
+      "vaiTro": "Chủ kho cá số bảy"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Chín năm trước, đầu năm đổi lịch triều",
+      "suKien": "Đò hộ tống qua cồn Dâu mất tích; công bố mười hai người, danh sách giữ trong chuôi kiếm có mười bảy tên."
+    },
+    {
+      "moc": "Bảy năm trước",
+      "suKien": "Lưu vào học việc tại Thu Thủy."
+    },
+    {
+      "moc": "Đầu mùa gió bấc hiện tại",
+      "suKien": "Chử Bồng trả thanh kiếm số ba mươi sáu rồi được tìm thấy chết dưới bến."
+    }
+  ],
+  "quanHe": [
+    "Tạ Lưu — Vũ Nghiêm: học trò và thầy giữ kiếm",
+    "Phan Miên — Phan Độ: con gái và cha",
+    "Bà Sồi — Đào Mộc: vợ và chồng mất tích ở cồn Dâu",
+    "Lưu — Miên: cùng tìm lời chứng, chưa có quan hệ tình cảm được xác lập",
+    "Dương Kha — nhà Thu Thủy: hợp tác có điều kiện, chưa tin nhau"
+  ],
+  "mucTieuChuong": 420,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Kiếm trả về cồn Dâu",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "Khép vụ giết Chử Bồng, trả tên bốn phu bị xóa; kho số bảy dẫn tới bản kê hộ tống quốc kiếm Trấn Lưu. Hung thủ trực tiếp chịu xét xử; kẻ ra lệnh còn ẩn.",
+      "tienTrien": "Căn bộ, đỡ thấp; khuỷu phải chấn thương ch3, cần nghỉ thật."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Muối qua cửa lạch",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "suKien": "Đoàn muối bị ép phí; giải oan một người áp tải, tìm dấu chuyển hòm kiếm về cảng Sậy.",
+      "tienTrien": "Giữ nhịp thở khi di chuyển, chưa thắng kiếm khách lâu năm."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Hai bờ cảng Sậy",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "suKien": "Tranh quyền bến cảng; Miên chọn học nghề chính thức; Kha phải khai nguồn bản kê.",
+      "tienTrien": "Đỡ chuyển lực trong tầm một kiếm, hụt hơi sau sáu nhịp."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Sổ nợ dưới thành nước",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "suKien": "Vụ giả chứng ở thành Hàm Thủy; Nghiêm khai vai trò hộ kiếm và lỗi im lặng.",
+      "tienTrien": "Lưu bị rách gân chân trái; di chứng đau khi trời lạnh."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Đường kiếm người thợ rèn",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "suKien": "Các lò bị buộc đúc kiếm giả; tìm người làm dấu đốc cá, phá một vòng buôn thép.",
+      "tienTrien": "Học đọc kết cấu thép, không chém mọi vật; chân cần nẹp khi đi xa."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Chiếu chỉ mùa lũ",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "suKien": "Hai nhánh hoàng tộc tranh quyền lúc vua bệnh; dân bị dùng làm vật bảo đảm.",
+      "tienTrien": "Lưu thành kiếm thủ có kinh nghiệm, thua trận vì kiệt lực; không đột phá cứu nguy."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Bến không treo cờ",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "suKien": "Lánh khỏi truy bắt, cứu đò dân ở vùng tranh chấp; Miên mở trạm chữa thương.",
+      "tienTrien": "Phối hợp tổ nhỏ cần tín hiệu, hậu cần, thời gian hồi sức."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Thanh kiếm trong hòm rỗng",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "suKien": "Tìm hòm quốc kiếm rỗng, xác định Trấn Lưu đã bị tháo chuôi để giấu thân ở đập cổ.",
+      "tienTrien": "Chỉ đủ sức đấu ngang một cao thủ trong địa hình quen; tay phải tái đau."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Người kế vị và người làm chứng",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Công bố phần chứng cứ chống cả hai phe; chọn nhân chứng sống thay đổi lấy ân xá.",
+      "tienTrien": "Lưu dạy căn bộ; học trò có quyền rời nghề, không thần phục."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Nước chảy qua ngự điện",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Vào kinh, tìm được thân Trấn Lưu; việc nối kiếm cần đối chứng nguồn thép và văn thư.",
+      "tienTrien": "Nghiêm không hồi phục tay; Lưu thắng nhờ chuẩn bị và đồng đội."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Mùa thuế cuối của bạo quyền",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "suKien": "Bóc mạng cưỡng thu và nguồn tiền nội chiến; Kha từ bỏ lệnh bảo vệ chủ cũ để khai thật.",
+      "tienTrien": "Hậu quả thương tích và sai lầm pháp lý còn hiệu lực."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Mở cửa đập cổ",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "suKien": "Ngăn phá đập diệt chứng; Miên chịu mất thính lực một tai sau cứu nạn, được chăm lâu dài.",
+      "tienTrien": "Không chữa bằng nội lực; kiếm thuật không ngăn được lũ."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Phiên xử bên sông",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Đối chứng toàn bộ vụ hộ kiếm và kế vị; kẻ chủ mưu bị xét bằng chứng, không quyết quyền bằng đấu kiếm.",
+      "tienTrien": "Lưu không nhận chức thống lĩnh; chọn nghề giữ kiếm, giới hạn cơ thể giữ nguyên."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Mười năm và một chuyến đò",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Kết các món nợ, xét trách nhiệm Nghiêm, bảo đảm sinh kế người làm chứng; Trấn Lưu vào kho công có người giám sát. Ch420 đúng mười năm từ ngày Bồng trả kiếm: Lưu và Miên chọn sống bên bến, Nghiêm trả xong lời khai, Nứa tự quản tuyến đò, nhà Thu Thủy nhận thanh kiếm lao động đầu tiên trong mùa yên. Kết trọn truyện tại420.",
+      "tienTrien": "Không mở kẻ thù mới hay mục tiêu mới sau420; thương tích, quyền nghỉ, tình thân được giữ."
+    }
+  ],
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Kiếm trả về cồn Dâu",
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Thanh kiếm không có người nhận",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Mái chèo quấn chỉ xanh",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Kho số bảy không chứa thóc",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Nửa thẻ dưới lớp muối",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Tên người trên tờ gọi",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
