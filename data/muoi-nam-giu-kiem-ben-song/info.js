@@ -1119,6 +1119,72 @@ export const STORY_INFO = {
         "arc": "arc-05"
       }
     ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Chiếu chỉ mùa lũ",
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Cột tên bên vạch nước",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Bàn chân chạm tấm chiếu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Hai người mang lệnh",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Chữ ký của người coi bến",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Người bệnh ở phía trong",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Một chuyến thay cho một nhà",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Tiếng mõ không đáp",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Đường vòng sau kho",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Người không thuộc cột nợ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Chỗ ngồi không phải để chờ gọi",
+        "arc": "arc-06"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1127,3 +1193,4 @@ STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
