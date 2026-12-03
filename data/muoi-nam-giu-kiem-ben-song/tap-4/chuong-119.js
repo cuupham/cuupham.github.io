@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm đầu ở bờ cũ, Lưu nghe mõ chuyến khách ngoài xa. Tuyến bậc thấp vẫn hoạt động trong giới hạn riêng của nó, chẳng chờ cậu trở về bảo lãnh. Nứa gửi một mảnh giấy tập chữ qua tuyến thường, chỉ hỏi có nhận được không và khoe đã đọc được thẻ cũ dài hơn. Cậu nhờ đặt lên bàn, mai sẽ đáp bằng ít dòng có nghỉ. Về gần nhà chưa phải về nhà, nhưng cậu đã tới một chỗ mà mọi người có thể sống tiếp khi mình chưa đi được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày thứ một trăm năm mươi tám, Lưu nằm ba tuần ở buồng thấp, đọc hai lượt thư Miên gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

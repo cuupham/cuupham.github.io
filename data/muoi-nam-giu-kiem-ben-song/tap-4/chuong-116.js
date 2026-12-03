@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lưu bảo mình chưa biết sau này có thể nghe cùng một lời dạy bằng cách cũ không. Nghiêm nhận, không đòi cậu tha để ông đủ sức khai tiếp. Khi ông ra về, cậu gọi lại hỏi ngày nào sẽ biết việc phải làm thêm. Ông đáp sẽ báo bằng thư cả phần chưa có kết quả. Cậu vẫn muốn biết. Sợi dây còn đó, đã mất lớp bọc từng làm nó có vẻ không thể mục. Cậu nằm bên Miên, hiểu giữ một mối quan hệ đôi khi bắt đầu từ việc thôi coi nó là bằng chứng rằng chẳng ai từng sai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi bên giường Lưu, Nghiêm tới chào trên đường tới buổi bổ sung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

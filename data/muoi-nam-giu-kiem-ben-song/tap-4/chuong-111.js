@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cậu gửi Miên lời ngắn báo chưa đi, kể cả phần mất tiền và cáu giận. Không có tai họa nào trong thư để khiến cô phải tới. Nghiêm đã về buồng lo giấy riêng, Sâm đã đi làm ca khác. Lưu ăn trong phòng sau sân, nghe một con mèo cào chân giường của khách cũ. Cậu vẫn muốn rời thành vào ngày mai. Muốn ấy không yếu đi vì sáng nay cậu quay đầu; nó chỉ phải cùng đi với cơ thể thật của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sâm báo thuyền hàng cạ mép bến, lối ván thấp đang tháo, Lưu hỏi đường bằng khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

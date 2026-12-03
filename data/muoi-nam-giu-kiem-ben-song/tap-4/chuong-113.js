@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm đầu qua chậm. Chân kê cao đau âm ỉ, tay phải tê thoáng khi cậu căng người và dịu sau khi được chỉnh đai. Cậu gọi người trực đúng như đã dặn thay vì chịu tới sáng cho khỏi phiền. Khi trở lại giường, người ấy đặt chiếc chuông nhỏ trong tầm tay trái. Lưu chạm một ngón vào vành đồng rồi rút lại. Ngày mai cậu sẽ phải tập gọi trước khi cố làm, một thứ tập không có sân, không có kiếm, không ai đến xem."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khám nói dải gân sau cổ chân trái Lưu đã rách một phần, cậu nằm nghe trên giường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

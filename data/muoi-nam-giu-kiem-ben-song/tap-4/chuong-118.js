@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cậu cất bản kê cạnh giấy vay của Nghiêm trong hai bìa khác nhau. Một bên là món vay còn phải bàn ngày trả; một bên là chi phí tai nạn chưa xử hết trách nhiệm. Cậu không giỏi thêm một đường kiếm nào sau mười hai ngày, chỉ bớt nhầm ai đang nợ ai. Bên ngoài, tiếng chợ đã đổi theo tuần. Cậu muốn về Sậy, lần này không để rời khỏi người vừa nhìn mình bằng con mắt thương hại, mà để có nơi đủ sức chăm trong thời gian chân còn chưa thể đưa mình đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người coi việc bến đem sơ đồ tới nhà thuốc hỏi bổ sung, Lưu đặt tay trái lên mép chăn chờ nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
