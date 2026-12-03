@@ -88,6 +88,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 31–35, chương 46–50",
       "suKien": "Rà lại chìa Oanh có hạn, thẻ chưa sửa; nguồn thực cấp một kỳ cho hai dịch vụ và kiểm thực nhận. Nhật ký kiểm tay chưa đủ giải thích mực; Túc giữ góc mẫu trống với giới hạn tự chọn."
+    },
+    {
+      "moc": "Ngày 36–39, chương 51–55",
+      "suKien": "Tra phụ lục có giám sát, nhận bản trích dẫn quyển nguồn của hai hồ sơ và gửi hai yêu cầu đối riêng. Oanh từ chối gộp sửa thẻ với kết thúc phản ánh; Túc giữ quyền từ chối của chứng nhân."
     }
   ],
   "quanHe": [
@@ -519,6 +523,36 @@ export const STORY_INFO = {
         "id": "chuong-50",
         "soChuong": 50,
         "tieuDe": "Giờ mở cửa ở mặt sau",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Phần giấy được phép nhìn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Không ký vào phần trắng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Sợi chỉ ở gáy phụ lục",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Một ghế trống ở buổi đọc",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Số quyển không phải câu trả lời cuối",
         "arc": "arc-02"
       }
     ]
