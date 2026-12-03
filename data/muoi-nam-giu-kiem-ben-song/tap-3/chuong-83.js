@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lưu về trước khi trời tối, nghỉ tay rồi viết cho Nghiêm bằng những dòng ngắn. Cậu xin quyết định phí giấy Hàm Thủy, kể cả việc mình không biết liệu mua chung có cứu được bến. Cuối thư, cậu viết hôm nay đã để một cuộc bàn tiền tiếp tục khi mình ngừng ghi. Trước kia cậu sợ thiếu mình thì việc sẽ đổ. Bên kia cửa, Cẩn đang kể lại cho Miên chuyện người phu giữ tiền sửa thuyền; câu chuyện vẫn đủ rõ mà không cần Lưu cầm bút đến hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rạng mang túi tiền chưa tháo nút tới quầy bắc hỏi giá một phần dây, Bạc mở kho cho xem, Lưu ngồi bên cửa ghi câu hỏi bằng tay trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Thuyền rời bến sau tiếng báo đủ lượt. Miên đứng trên bờ tới lúc mái che khuất rồi quay về giờ việc cô đã nhận. Lưu nhìn chỗ cô vừa đứng, nghe ngực hụt một nhịp mà không vội che bằng việc mở giấy. Phía trước là Hàm Thủy và buổi khai thầy chưa nói hết; phía sau có căn phòng cô giữ chìa, một sân tập cậu được quyền dừng và bến không cần cậu ngồi mãi. Cậu đợi qua khúc nước xóc mới nhờ Cẩn lấy giấy, viết dòng đầu cho lá thư sẽ gửi sau bữa cơm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cầm bảng học đến buổi xét đầu sau một tháng, làm được phần vệ sinh, ghi giờ và đọc lại dưới giám sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

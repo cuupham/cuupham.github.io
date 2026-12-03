@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, hai tờ lịch nằm trên hai chiếc đinh. Giữa chúng là khoảng tường để trống, không có sợi dây kéo ngày học sang ngày đi. Lưu nhìn khoảng ấy, thấy sợ hơn lúc Miên còn luôn ở cạnh. Nhưng cô đang vá bao thư cho cậu, cậu đang đọc lại địa chỉ để cô gửi đúng. Có những cách cùng làm không đặt hai người lên một chiếc đò; cậu phải học điều đó trước cả bài chuyển chân tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thư Nghiêm tới bằng đường trạm, Lưu đọc hết, thấy nỗi muốn gặp thầy chen vào việc mình vẫn còn giận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

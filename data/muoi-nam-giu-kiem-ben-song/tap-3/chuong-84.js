@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên nghe, không nói cậu đã làm đúng nên thôi buồn. Cô đưa nước, ngồi làm bài bên cạnh. Một lúc sau Lưu hỏi cô có giận nếu sau này cậu đi Hàm Thủy còn cô ở học. Cô bảo phải nói khi biết đường và giờ, không dùng một buổi bị gắt để quyết cả chuyện xa nhau. Cậu bật cười mệt, cất bản công văn. Ngày mai Bạc phải chọn bằng tài sản của ông; Kha phải khai bằng trách nhiệm của anh; phần của Lưu là tới đó mà không mang một lời hứa vay từ người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhận hai phong công văn ở trạm, đọc riêng phần thuộc quyền mình rồi xin Du mở buổi đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

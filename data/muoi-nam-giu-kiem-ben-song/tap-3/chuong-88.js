@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cậu không mượn thanh tre tập thêm. Thiệu giữ nó ở nhà tập để lần tới kiểm cùng một vật, tránh cậu tự đổi sang thứ nặng hơn mà tưởng như nhau. Khoảng cạnh giường vẫn là ghế kê. Lưu dịch chân một lần tay không theo mức cũ, dừng đúng hẹn rồi ngồi viết ba chữ đã đặt xuống. Cậu chưa thể giữ nổi một đòn kiếm của ai; hôm nay cậu đã thôi coi việc buông trước khi đau là một lỗi cần giấu thầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yến đổi mức tập sau khi đối những lần vận động và khám lại, cho thử cầm thanh tập cực nhẹ trong lượt ngắn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
