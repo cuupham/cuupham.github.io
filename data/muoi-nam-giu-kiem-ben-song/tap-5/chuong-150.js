@@ -13,3 +13,18 @@ export const CHUONG = {
     "Ngoài cảng người ta bắt đầu sửa vạch nước, thông báo mùa lũ yêu cầu các bến kiểm lại chỗ tránh và danh sách đò. Lưu nhờ để tin ấy tới lượt đọc ngày mai. Hôm nay chiếc cuốc đã về tay người dùng, một người thợ đã trả công, ba lò không còn phải nhận phẩm sai để giữ than. Cậu mở cửa vừa đủ nghe tiếng nước qua ngõ, ăn phần bánh mình đã chọn. Điều cậu giữ được không chỉ là một lời đúng trên sổ. Còn có một buổi chiều không cần mượn tên nghề để được sống ở trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Uyển giao lưỡi cuốc đã sửa cho người trồng dâu bên bờ bắc, thử độ lắp cán ngay trước lò.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

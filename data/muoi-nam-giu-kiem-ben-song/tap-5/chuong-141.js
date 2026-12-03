@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu trả công lượt đọc rồi xin đóng sổ sớm vì tay bắt đầu tê. Cậu ghi tên Mai dưới mục người được mời, không dưới mục người đã chứng. Ngoài cửa, người trực đem nước nóng tới đúng giờ. Cậu vẫn tiếc không thể ra ngõ nghe tiếng búa ấy, nhưng lần này không hỏi mượn xe. Nếu Mai tới ngày mai, ông sẽ mang cả lỗi của mình. Họ phải chừa đủ chỗ trên bàn cho lỗi ấy, thay vì chỉ chờ một người đem tới tên kẻ đáng ghét."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Uyển nghe ba hồi búa ở lò bên kia ngõ, người thợ đứng tên lò cầm tờ đặt giống tờ bà đã trả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

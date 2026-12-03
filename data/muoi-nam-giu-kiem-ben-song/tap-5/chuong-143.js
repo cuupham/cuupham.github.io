@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu đọc bản phương pháp, muốn khoanh thật đậm chữ thử lại. Cậu chỉ ghi nó cùng cỡ chữ với điều dừng. Tay phải không được cầm giũa để học, chân chưa được đặt sức; việc của cậu hôm nay là chỉ ra đoạn người mua phải hiểu trước khi bỏ tiền phá mẩu. Đến tối, các hộp đều có chỗ nằm và ngày trả. Nhưng ngoài bến có thuyền đang tới từ phía Nậu. Người bán đã biết họ định thử bằng cách nào, và vẫn còn thời gian chọn cách đáp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đặt thanh sắt mềm cạnh mẩu thép thường, mời mọi người đứng lùi trước khi đốt lò thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

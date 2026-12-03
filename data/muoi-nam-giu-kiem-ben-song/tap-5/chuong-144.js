@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối ấy Lưu nghe Vạn đọc cả lời Nậu về vốn và than. Cậu muốn gạch phần nghe có lý, rồi bảo giữ. Nếu không hiểu thứ đang buộc người thợ trở lại lò, họ chỉ có thể thay người bán này bằng người khác. Cậu kê chân theo lời dặn, ngừng trước lúc tê kéo dài. Ngày mai phải có người đủ quyền quyết chuyện hàng; ngày kia mới thử. Giữa hai việc ấy, Nậu vẫn có vốn, bãi và khách, còn họ không thể dùng sự nóng ruột làm một lệnh giữ thuyền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nậu tới kho Phục trưa ngày hai trăm lẻ một, đem hai người tính hàng và bảng các khoản ứng, Liễu ngồi bên cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu nghe kết quả tại phòng rồi hỏi còn mẩu chưa đốt ở đâu, tới ngày nào trả. Câu trả lời vẫn là quầy, hạn hai trăm lẻ bảy. Cậu cất bản, để Vạn lĩnh phần công đọc chính. Thứ được chứng hôm nay đủ bác một lời bán, chưa cắt đứt điều khiến Mai có thể ký lời ấy lần nữa. Chiều xuống người Nậu đem tới ba lò giấy đòi ứng. Họ vừa chặn được đường một bó thép; sáng mai, nợ sẽ tìm đường đi qua những bàn tay làm ra nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lửa thử nhóm ở lò Uyển ngày hai trăm lẻ ba, người quầy mở hộp sau khi mọi người cùng đối niêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

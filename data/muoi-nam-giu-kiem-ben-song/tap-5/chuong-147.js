@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên tới sau buổi học, nghe cậu kể đã muốn xin vay tiền đi dự một phiên mình không được đi. Cô không cười, nói mình vừa từ chối một ca ngoài vì muốn giữ giờ học được người dạy nhận. Hai người tính một buổi gặp ngắn trước kỳ bận, không ai hứa dành mọi buổi trống. Lưu lấy giấy báo Nghiêm phần có thể trả kỳ này, gửi để chờ thuận. Ngoài ngõ lò Mai vẫn tối. Ngày xét sẽ phải làm nhiều hơn cấm một chuyến hàng, nếu không than trở lại cũng sẽ mang nguyên câu nhận cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai mở lò mà không nhóm bễ, giấy đòi ứng ghi phần than đã dùng cùng khoản phạt tới hạn ngay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
