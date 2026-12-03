@@ -87,6 +87,11 @@ export const STORY_INFO = {
       "id": "do-quynh",
       "ten": "Đỗ Quỳnh",
       "vaiTro": "Người đối sổ thuê, nhận đọc hồ sơ có giới hạn"
+    },
+    {
+      "id": "tong-loc",
+      "ten": "Tống Lộc",
+      "vaiTro": "Thợ làm hộp và chuôi gỗ ở Hàm Thủy"
     }
   ],
   "timeline": [
@@ -1589,6 +1594,66 @@ export const STORY_INFO = {
         "id": "chuong-220",
         "soChuong": 220,
         "tieuDe": "Khoảng trống được ghi nhận",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Phần chưa được phép nhấc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Hai khoản công trên một trang",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Bát nóng ở giờ đã chọn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Người thợ không nhận tên kiếm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Hai đầu dây trên cùng số việc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Trang sổ còn người đang sống",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Gói ngắn không mang một lưỡi kiếm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Thư thầy không làm giấy bảo đảm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Dòng nhận nằm dưới đường kẻ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Giữ lại một ngày chưa lên đường",
         "arc": "arc-08"
       }
     ]
