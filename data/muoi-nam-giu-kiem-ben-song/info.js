@@ -2153,6 +2153,36 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Đường chỉ ở miệng túi",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Giấy không rời khỏi mắt",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Nếp gấp phải để nguyên",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Buổi chiều không dành cho sổ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Bó lưu thiếu một tờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Mức thu không phải quyền giữ đồ",
+        "arc": "arc-11"
       }
     ]
   }
