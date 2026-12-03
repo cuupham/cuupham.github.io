@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tới tối, Phục cho đóng riêng ngăn khuôn bằng nhãn của kho trong lúc chờ trả lời, ghi đó là quyết định quản hàng của mình. Ông chưa dừng chuyến thép, không ký tội cho người cho mượn. Uyển về lò kể đủ cả phần kho đã mở lẫn phần chưa được biết. Trong phòng, Lưu cất bản đọc thiếu một lượt, lần đầu thấy mình có thể chịu một câu hỏi tới chậm vì người khác cần được về. Lá thư tới Nậu đã rời bến. Người đứng đầu đường hàng sẽ đáp bằng giấy cũ, hay đổi cách bán trước khi họ kịp hỏi?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phục bày sổ phiếu sửa khuôn trong kho, Uyển cùng Kính tới xem đường khuôn đi về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

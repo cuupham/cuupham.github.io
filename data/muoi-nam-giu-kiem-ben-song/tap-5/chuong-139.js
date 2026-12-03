@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều muộn Phục tự ra ngăn, cho người đếm sáu bọc dưới mắt Liễu trước khi dán nhãn. Ông báo Nậu mình chịu trách nhiệm lời đã bán, chưa nhận mọi khoản đòi của bên trên. Người mang hỏi có chắc bỏ khách thay không. Ông nhìn ngăn hàng rồi bảo hôm nay chưa chuyển cho ai. Đến lúc cửa kho khép, sáu thanh vẫn ở trong. Họ có một cam kết cụ thể, và sáng mai phải nhìn xem nó có sống nổi qua tiền bãi, giờ thuyền cùng một chủ nợ đang chờ hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nậu gửi lời có khách khác chịu lấy sáu thanh theo mẫu cũ, Liễu xin sao nguyên phần đe dọa đổi khách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

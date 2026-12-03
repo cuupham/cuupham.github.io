@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu nhận hai tờ ký khác nhau, một nhận công sửa khuôn, một nhận không có giấy cho lời bảo đảm trong bộ hồ sơ được trình. Cậu để chúng nằm riêng, không gọi cái sau là bằng chứng hoàng kho chưa từng có kiếm như vậy. Vạn đọc lại đúng câu trước khi cất. Ngoài sân người ta chuyển hàng bằng hai tay khỏe; cậu nghe tiếng bước mà vẫn muốn đi, rồi gọi người trực đúng giờ. Trong kho, Liễu chưa ký nhận. Nếu Phục chấp nhận đổi lời bán, ai sẽ chịu số tiền đã ứng cho một lời lớn hơn thế?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sầm trở lại Sậy theo lời mời mới, Phục cho xem khuôn sửa trong ngăn dụng cụ và lấy sáp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

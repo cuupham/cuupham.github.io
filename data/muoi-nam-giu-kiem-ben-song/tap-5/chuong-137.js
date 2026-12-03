@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều xuống, bản tin đầu tiên tới chỉ ghi sáu bọc khớp số, chưa có kết luận về thép. Lưu hơi thất vọng rồi nhận ra đó là điều họ đã mua đủ công để biết hôm nay. Cậu nhờ đóng cửa bớt gió và giữ tiền lượt nghỉ cho ca tối. Ở bãi, Liễu trả công chờ đã thuận cho phu, không để họ ở lại miễn phí. Cửa kho đã mở đúng một ngăn. Ngày mai họ phải tìm xem lời trên đơn có đi tới vật trong ngăn ấy bằng đường nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu tới Sậy sớm hơn lịch, mang bản đặt có số trùng tờ Nậu gửi, xin thấy bản kho đang dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

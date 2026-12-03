@@ -14,3 +14,18 @@ export const CHUONG = {
     "Sầm ngồi ở quầy tới khi người trực bọc khuôn theo đúng vị trí. Miếng sáp được ghi lần lấy, chủ cho giữ bản đó để đối tiếp; khuôn vẫn có hạn trả. Ông hỏi bản ghi hôm nay có gửi Phục không. Có, phần liên quan sẽ tới đủ, kể cả câu không chứng được hoàng kho. Ông gật rồi nhìn giỏ kìm bán chưa hết. Người biết làm một dấu đã nhận giới hạn trước mặt họ. Liệu người bán món hàng mang dấu có chịu giữ giới hạn ấy khi viết giá cho chuyến kế?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sầm mở gói khuôn nhỏ bọc giẻ dầu, chỉ chỗ sứt ở cạnh ngoài cho Uyển xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
