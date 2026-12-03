@@ -1,0 +1,71 @@
+.tron-tim-game .game-hint { display: block; }
+
+.tron-tim-area { background: var(--arcade); }
+
+.tron-tim-area .game-overlay {
+  position: static;
+  grid-template-columns: minmax(0, 26rem);
+  background: transparent;
+}
+
+.tron-tim-status .overlay-sub { margin-top: var(--space-xs); }
+
+.tron-tim-actions:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tron-tim-actions .button {
+  width: 100%;
+  padding-inline: var(--space-2);
+  text-align: left;
+  touch-action: manipulation;
+}
+
+.tron-tim-actions .button[aria-disabled="true"] { cursor: default; }
+
+.tron-tim-actions .button[data-result="correct"] {
+  background: var(--arcade-head);
+  color: var(--arcade);
+}
+
+.tron-tim-actions .button[data-result="wrong"] {
+  background: var(--arcade-food);
+  color: var(--arcade);
+}
+
+@media (min-width: 30rem) {
+  .tron-tim-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.tron-tim-cover {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  width: min(68%, 13rem);
+}
+
+.tron-tim-cover i {
+  position: relative;
+  aspect-ratio: 3 / 5;
+  border: 2px solid var(--arcade-grid);
+  border-radius: .375rem .375rem 0 0;
+  background: var(--arcade-snake);
+}
+
+.tron-tim-cover i::after {
+  position: absolute;
+  top: 52%;
+  right: 18%;
+  width: 15%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--arcade);
+  content: "";
+}
+
+.tron-tim-cover i:nth-child(2) {
+  background: var(--arcade-head);
+  transform-origin: left;
+  transform: perspective(7rem) rotateY(-34deg);
+}
