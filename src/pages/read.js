@@ -1,5 +1,7 @@
 import { taoMinhHoa } from '../features/novel/artwork.js';
-import { STORIES } from '../../data/stories.js';
+import { createNameHighlighter, namesFromInfo, appendHighlightedText } from '../features/novel/proper-names.js?v=20261203-names-2';
+import { PROPER_NAME_SEEDS } from '../features/novel/proper-name-seeds.js?v=20261203-names-2';
+import { STORIES } from '../../data/stories.js?v=20261203-names-2';
 import {
   SETTINGS_KEY,
   loadSettings,
@@ -165,10 +167,14 @@ if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length
   titleEl.textContent = `Chương ${chuongData.soChuong}: ${chuongData.tieuDe}`;
   subEl.textContent = `${tapLabel} · Chương ${chuongData.soChuong}`;
   const art = chuongData.minhHoa;
+  const highlight = story.highlightProperNames === true ? createNameHighlighter(chuongData.noiDung, [
+    ...namesFromInfo(thongTinTruyen), ...(PROPER_NAME_SEEDS[storyId] ?? []),
+  ]) : null;
   if (art && art.sauDoan === 0) bodyEl.append(taoMinhHoa(art, { visible: true, lcp: true }));
   for (const [index, doan] of chuongData.noiDung.entries()) {
     const p = document.createElement('p');
-    p.textContent = doan;
+    if (highlight) appendHighlightedText(p, doan, highlight(doan));
+    else p.textContent = doan;
     bodyEl.append(p);
     if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art, { visible: art.sauDoan <= 1 }));
   }
