@@ -218,6 +218,36 @@ export const STORY_INFO = {
         "soChuong": 5,
         "tieuDe": "Tên người trên tờ gọi",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Lửa ở trạm đò",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Người đứng ngoài bản khai",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Cái đinh đóng ngược",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Người thầy bên mép nước",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Dấu cá dưới đốc kiếm",
+        "arc": "arc-01"
       }
     ]
   }
