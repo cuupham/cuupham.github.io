@@ -1,0 +1,76 @@
+.dem-sao-game { width: min(100%, 38rem); }
+.dem-sao-game .game-hint { display: block; }
+
+.dem-sao-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dem-sao-hud .stat-chip { min-width: 0; }
+
+.dem-sao-sky,
+.dem-sao-cover {
+  position: relative;
+  background: radial-gradient(ellipse at 50% 115%, #263d68, #10192f 73%);
+}
+
+.dem-sao-area {
+  border: 1px solid var(--arcade-grid);
+  scroll-margin-block: .75rem;
+}
+
+.dem-sao-sky { height: clamp(14rem, 42dvh, 22rem); }
+
+.dem-sao-sky i,
+.dem-sao-cover i {
+  position: absolute;
+  top: var(--star-y);
+  left: var(--star-x);
+  width: var(--star-size, .875rem);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  background: #e3eeff;
+  clip-path: polygon(50% 0%, 64% 35%, 100% 39%, 73% 64%, 81% 100%, 50% 81%, 19% 100%, 27% 64%, 0% 39%, 36% 35%);
+}
+
+.dem-sao-sky i:nth-child(3n),
+.dem-sao-cover i:nth-child(3n) { background: #ffe0a1; }
+
+.dem-sao-cover {
+  width: min(86%, 15rem);
+  height: 78%;
+  border: 1px solid #7585ad;
+  border-radius: .5rem;
+}
+
+.dem-sao-cover i:nth-child(1) { --star-x: 15%; --star-y: 62%; }
+.dem-sao-cover i:nth-child(2) { --star-x: 27%; --star-y: 32%; --star-size: .65rem; }
+.dem-sao-cover i:nth-child(3) { --star-x: 46%; --star-y: 49%; --star-size: 1.25rem; }
+.dem-sao-cover i:nth-child(4) { --star-x: 55%; --star-y: 77%; --star-size: .65rem; }
+.dem-sao-cover i:nth-child(5) { --star-x: 63%; --star-y: 19%; }
+.dem-sao-cover i:nth-child(6) { --star-x: 76%; --star-y: 59%; --star-size: 1.05rem; }
+.dem-sao-cover i:nth-child(7) { --star-x: 86%; --star-y: 32%; --star-size: .7rem; }
+
+.dem-sao-choices,
+.dem-sao-guess {
+  display: grid;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+  margin: var(--space-1) 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.dem-sao-choices { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.dem-sao-guess { grid-template-columns: auto minmax(0, 6rem) auto; justify-content: start; }
+
+.dem-sao-guess input {
+  width: 100%;
+  min-height: var(--touch);
+  padding-inline: var(--space-1);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+}
+
+.dem-sao-game .button { touch-action: manipulation; }
+.dem-sao-game .button:disabled { opacity: .5; cursor: default; }
