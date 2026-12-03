@@ -92,6 +92,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 36–39, chương 51–55",
       "suKien": "Tra phụ lục có giám sát, nhận bản trích dẫn quyển nguồn của hai hồ sơ và gửi hai yêu cầu đối riêng. Oanh từ chối gộp sửa thẻ với kết thúc phản ánh; Túc giữ quyền từ chối của chứng nhân."
+    },
+    {
+      "moc": "Ngày 40–44, chương 56–60",
+      "suKien": "Đối sự kiện giữ một đề nghị rút trong kỳ, chưa rõ nguyên nhân mực. Oanh thử thẻ mở được cổng, tiền công còn chờ. Đối sổ nguồn với đăng ký phát hành, xác minh đầu mối lập khoản của hai hồ sơ; xin căn cứ đại diện suất tương lai chưa có người nhận."
     }
   ],
   "quanHe": [
@@ -554,10 +558,40 @@ export const STORY_INFO = {
         "soChuong": 55,
         "tieuDe": "Số quyển không phải câu trả lời cuối",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Chuyến xe không có người đợi hộ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Lệnh đã tới và lệnh đã dừng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Tiếng chốt mở lúc chiều",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Khoản ứng chưa có người nhận",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Cửa mở và ô còn trống",
+        "arc": "arc-02"
       }
     ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
