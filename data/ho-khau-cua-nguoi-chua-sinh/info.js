@@ -121,6 +121,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 65–69, chương 81–85",
       "suKien": "Đối trạng thái hai khoản và bản trình chuyển bảo đảm, căn cứ quyết định còn chờ; Túc tự nộp câu hỏi hướng dẫn suất ăn, chưa đăng ký hay sửa quan hệ."
+    },
+    {
+      "moc": "Ngày 70–74, chương 86–90",
+      "suKien": "Nhận biện pháp tạm không dùng mới hai mã, đối thực hiện; xác định giới hạn căn cứ hồ sơ cũ và đường xét tiếp. Túc nhận hướng dẫn, chưa xin suất ăn hay sửa quan hệ."
     }
   ],
   "quanHe": [
@@ -769,6 +773,36 @@ export const STORY_INFO = {
         "soChuong": 85,
         "tieuDe": "Nơi ký khác nơi trả lời",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Ngày áp dụng được viết xuống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Khoản không được chuyển sang người khác",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Tờ hướng dẫn mang về",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Bản trả cho lần trình riêng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Một cửa không cần ký thêm",
+        "arc": "arc-03"
       }
     ]
   }
@@ -776,4 +810,4 @@ export const STORY_INFO = {
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
