@@ -1,0 +1,106 @@
+.dua-thuyen-game {
+  width: min(100%, 34rem);
+}
+
+.dua-thuyen-game #board {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #10536b;
+  touch-action: pan-y;
+}
+
+.dua-thuyen-game .game-hint {
+  display: block;
+}
+
+.dua-thuyen-game .dua-thuyen-status {
+  min-height: 1.6em;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+@media (min-width: 36rem) {
+  .dua-thuyen-game .hud {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.dua-thuyen-cover {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 4% 28%, #3c7557 0 12%, transparent 12.5%),
+    radial-gradient(ellipse at 98% 78%, #4d8562 0 14%, transparent 14.5%),
+    repeating-linear-gradient(112deg, transparent 0 12%, #a3ebdc29 12.3% 13%, transparent 13.3% 24%),
+    linear-gradient(90deg, #295d50 12%, #7aac83 12.5% 15%, #16898e 15.5%, #12536e 52%, #178b8e 84%, #80b490 84.5% 87%, #295d50 87.5%);
+}
+
+.dua-thuyen-cover i {
+  position: absolute;
+}
+
+.dua-thuyen-cover i:nth-child(1) {
+  z-index: 1;
+  left: 45%;
+  top: 40%;
+  width: 12%;
+  height: 41%;
+  border: 2px solid #713b2d;
+  border-radius: 52% 52% 47% 47% / 70% 70% 30% 30%;
+  background: linear-gradient(90deg, #f38248, #ffd489 48%, #ffc068 49% 82%, #eb8147 83%);
+  transform: rotate(14deg);
+}
+
+.dua-thuyen-cover i:nth-child(1)::after {
+  content: "";
+  position: absolute;
+  inset: 49% -30% auto;
+  height: .2rem;
+  border-radius: 1rem;
+  background: #fff2c4;
+  transform: rotate(-16deg);
+}
+
+.dua-thuyen-cover i:nth-child(2) {
+  left: 22%;
+  top: 36%;
+  width: 15%;
+  height: 18%;
+  background: linear-gradient(145deg, #aabcb7, #394f58 72%);
+  clip-path: polygon(4% 72%, 21% 28%, 51% 3%, 83% 27%, 98% 81%, 75% 99%, 22% 97%);
+}
+
+.dua-thuyen-cover i:nth-child(3) {
+  left: 66%;
+  top: 17%;
+  width: 9%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(#fff0c6 0 12%, #fd8064 12% 25%, #fff0c6 25% 37%, #fd8064 37% 50%, #fff0c6 50% 62%, #fd8064 62% 75%, #fff0c6 75% 87%, #fd8064 87%);
+  mask-image: radial-gradient(transparent 39%, #000 42%);
+}
+
+.dua-thuyen-cover i:nth-child(4) {
+  left: 66%;
+  bottom: 18%;
+  width: 13%;
+  height: 15%;
+  border: 2px solid #acf2e0;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  box-shadow: inset 0 .2rem #0b536e;
+  transform: rotate(-13deg);
+}
+
+.dua-thuyen-cover i:nth-child(5) {
+  left: 43%;
+  top: 69%;
+  width: 15%;
+  height: 27%;
+  border: 2px solid #b0f3e2a6;
+  border-block-color: transparent;
+  border-radius: 40%;
+  transform: rotate(14deg);
+}
