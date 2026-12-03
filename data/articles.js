@@ -5,6 +5,31 @@
 // items, at most one callout, closing section with links. No bold fake headings.
 export const ARTICLES = [
   {
+    "id": "tap-the-duc-nhe-buoi-sang",
+    "title": "Tập thể dục nhẹ buổi sáng: bắt đầu từ đâu",
+    "date": "2026-12-03",
+    "category": "Đời sống",
+    "excerpt": "Bắt đầu tập thể dục nhẹ buổi sáng với bài tập 5 phút tại nhà. Xem cách khởi động và duy trì thói quen vận động.",
+    "slug": "bai-viet-tap-the-duc-nhe-buoi-sang",
+    "href": "/bai-viet/bai-viet.html?bai=tap-the-duc-nhe-buoi-sang",
+    "body": [
+      "<p>Hãy bắt đầu bằng 5 phút vận động nhẹ tại nhà, ở nhịp bạn thấy thoải mái. Đi bộ tại chỗ là động tác mở đầu đơn giản và không cần dụng cụ. Vài phút cử động có thể làm ấm cơ thể và giúp bạn tỉnh táo hơn.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp một người đi bộ tại chỗ, nâng nhẹ một gối, bên cửa sổ mở trong phòng khách sáng vào buổi sáng, không chữ và không logo\"><figcaption>Đi bộ tại chỗ để bắt đầu buổi tập.</figcaption></figure>",
+      "<h2>Bài tập 5 phút tại nhà</h2>",
+      "<p>Ngay sau khi thức dậy, hãy khởi động từ từ bằng cách xoay nhẹ các khớp trước khi vào bài. Để phần giãn cơ đến cuối buổi và tránh giữ tư thế kéo giãn sâu ngay lúc bắt đầu tập.</p>",
+      "<ol><li>Phút 1. Đi bộ hoặc chạy nhẹ tại chỗ.</li><li>Phút 2. Tập squat chậm, giữ lưng thẳng và để đầu gối hướng theo mũi chân.</li><li>Phút 3. Thực hiện động tác bật nhảy.</li><li>Phút 4. Chống đẩy vào tường hoặc giữ tư thế plank.</li><li>Phút 5. Giãn cơ nhẹ nhàng và hít thở sâu.</li></ol>",
+      "<h2>Buổi tập dài hơn cho người mới</h2>",
+      "<p>Khi đã quen với buổi tập ngắn, bạn có thể tăng dần thời lượng lên 10–20 phút. Duy trì nhịp thoải mái trong suốt buổi tập. Khi tập động tác mới, hãy chú ý làm đúng tư thế trước khi tăng số lần lặp.</p>",
+      "<ul><li>Khởi động bằng cách đi bộ tại chỗ.</li><li>Tập sức mạnh nhẹ với squat dùng ghế hoặc chống đẩy vào tường.</li><li>Tăng nhịp vận động bằng đi bộ nhanh hoặc chạy nhẹ.</li><li>Kết thúc bằng giãn cơ nhẹ.</li></ul>",
+      "<p>Nếu bị chấn thương hoặc có bệnh lý, hãy hỏi bác sĩ trước khi bắt đầu tập. Bạn cũng nên hỏi bác sĩ nếu đã lâu không vận động, ngay cả khi đang định bắt đầu bằng một buổi tập ngắn.</p>",
+      "<h2>Vận động đều trong tuần</h2>",
+      "<p>Tổ chức Y tế Thế giới (WHO) khuyến nghị người trưởng thành vận động cường độ vừa ít nhất 150 phút mỗi tuần. Một cách chia thời gian là vận động khoảng 30 phút mỗi ngày, 5 ngày mỗi tuần. Tập 5 phút vẫn hơn là không vận động, nhưng riêng 5 phút không thể thay thế mức khuyến nghị này.</p>",
+      "<p>Một buổi tập ngắn vào sáng sớm không quyết định việc giảm cân. Với mục tiêu này, tập đều đặn và ăn uống phù hợp có vai trò lớn hơn. Tổng lượng vận động trong cả ngày cũng quan trọng hơn việc tập riêng vào buổi sáng.</p>",
+      "<h2>Bắt đầu bằng đi bộ tại chỗ</h2>",
+      "<p>Buổi sáng tới, hãy thử đi bộ tại chỗ ở nhịp thoải mái để làm quen với việc vận động sau khi thức dậy. Khi muốn dành thêm thời gian cho việc đi bộ, hãy xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a>.</p>"
+    ]
+  },
+  {
     "id": "chon-den-ban-hoc",
     "title": "Chọn đèn bàn học: sáng đủ mà không chói",
     "date": "2026-12-03",
