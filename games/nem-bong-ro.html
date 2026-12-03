@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
@@ -61,7 +61,7 @@
       <div class="game-heading">
         <h1 id="game-title">Ném bóng rổ<span>.</span></h1>
       </div>
-      <div class="hud nem-bong-ro-hud" aria-label="Thông tin ván chơi">
+      <div class="hud nem-bong-ro-hud" role="group" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
         <p class="stat-chip"><span>Lượt ném</span><output id="round" aria-live="off">1/10</output></p>
         <p class="stat-chip"><span>Số lần trúng</span><output id="hits" aria-live="off">0</output></p>
@@ -81,6 +81,7 @@
         </div>
       </div>
       <fieldset class="nem-bong-ro-controls" id="shot-controls" aria-label="Điều khiển ném bóng" aria-describedby="game-hint" disabled>
+        <legend class="sr-only">Điều khiển ném bóng</legend>
         <div class="nem-bong-ro-slider">
           <label for="angle">Góc ném</label>
           <output id="angle-value" for="angle" aria-live="off">55°</output>

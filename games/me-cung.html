@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
@@ -61,7 +61,7 @@
       <div class="game-heading">
         <h1 id="game-title">Mê cung<span>.</span></h1>
       </div>
-      <div class="hud me-cung-hud" aria-label="Thông tin ván chơi">
+      <div class="hud me-cung-hud" role="group" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Thời gian</span><output id="elapsed" aria-live="off">0:00,0</output></p>
         <p class="stat-chip"><span>Số bước</span><output id="steps" aria-live="off">0</output></p>
         <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-time">—</output></p>
@@ -76,7 +76,7 @@
         <button class="button" id="new-maze" type="button">Mê cung mới</button>
       </div>
       <div class="play-area">
-        <canvas id="board" width="512" height="512" aria-label="Mê cung từ ô xuất phát ở góc trên bên trái đến lối ra ở góc dưới bên phải"></canvas>
+        <canvas id="board" width="512" height="512" role="img" aria-label="Mê cung từ ô xuất phát ở góc trên bên trái đến lối ra ở góc dưới bên phải"></canvas>
         <div class="game-overlay" id="game-overlay">
           <div class="overlay-panel">
             <p id="game-status" role="status">Tìm đường ra khỏi mê cung!</p>
@@ -87,6 +87,7 @@
       </div>
       <p class="game-hint">Dùng phím mũi tên, WASD hoặc vuốt để đưa chấm hồng đến lối ra hình thoi.</p>
       <fieldset class="direction-pad" aria-label="Điều khiển hướng" disabled>
+        <legend class="sr-only">Điều khiển hướng</legend>
         <button type="button" data-direction="up" aria-label="Lên">↑</button>
         <button type="button" data-direction="left" aria-label="Trái">←</button>
         <button type="button" data-direction="down" aria-label="Xuống">↓</button>

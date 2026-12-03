@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
@@ -59,13 +59,13 @@
       <div class="game-heading">
         <h1 id="game-title">Nhảy vượt<span>.</span></h1>
       </div>
-      <div class="hud" aria-label="Thông tin lượt chơi">
+      <div role="group" class="hud" aria-label="Thông tin lượt chơi">
         <p class="stat-chip"><span>Quãng đường</span><output id="score">0 m</output></p>
         <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0 m</output></p>
         <p class="stat-chip"><span>Chuỗi</span><output id="streak">0</output></p>
       </div>
       <div class="play-area">
-        <canvas id="board" width="640" height="320" aria-label="Đường chạy Nhảy vượt"></canvas>
+        <canvas role="img" id="board" width="640" height="320" aria-label="Đường chạy Nhảy vượt"></canvas>
         <div class="game-overlay" id="game-overlay">
           <div class="overlay-panel">
             <p id="game-status" role="status">Sẵn sàng chưa?</p>
