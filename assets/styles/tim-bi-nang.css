@@ -1,0 +1,252 @@
+.tim-bi-nang-game .game-hint { display: block; }
+
+.tim-bi-nang-hud {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
+}
+
+.tim-bi-nang-board {
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+}
+
+.tim-bi-nang-scale {
+  --angle: 0deg;
+  --metal: #ecd28d;
+  position: relative;
+  height: 9rem;
+  border-radius: var(--control-radius);
+  background:
+    linear-gradient(#ecd28d18 1px, transparent 1px) center / 1rem 1rem,
+    linear-gradient(90deg, #ecd28d18 1px, transparent 1px) center / 1rem 1rem,
+    radial-gradient(ellipse at center, #304d52, #14282f);
+}
+
+.tim-bi-nang-scale[data-tilt="left"] { --angle: -10deg; }
+.tim-bi-nang-scale[data-tilt="right"] { --angle: 10deg; }
+
+.tim-bi-nang-scale::before {
+  position: absolute;
+  inset: 2.7rem 40% .75rem;
+  background: var(--metal);
+  clip-path: polygon(50% 0, 64% 88%, 100% 88%, 100% 100%, 0 100%, 0 88%, 36% 88%);
+  content: "";
+}
+
+.tim-bi-nang-beam {
+  position: absolute;
+  inset: 2.75rem 10% auto;
+  height: .35rem;
+  border-radius: 999px;
+  background: var(--metal);
+  transform: rotate(var(--angle));
+}
+
+.tim-bi-nang-beam::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: .75rem;
+  aspect-ratio: 1;
+  border: 2px solid var(--metal);
+  border-radius: 50%;
+  background: #304d52;
+  transform: translate(-50%, -50%);
+  content: "";
+}
+
+.tim-bi-nang-pan {
+  position: absolute;
+  top: 0;
+  width: 48%;
+  height: 3.2rem;
+  display: grid;
+  align-items: end;
+  padding: 0 .2rem .15rem;
+  border-bottom: .3rem solid var(--metal);
+  border-radius: 0 0 1rem 1rem;
+  color: #fff4d4;
+  font-size: var(--font-xs);
+  font-weight: 750;
+  text-align: center;
+  line-height: 1.2;
+  transform: rotate(calc(-1 * var(--angle)));
+}
+
+.tim-bi-nang-pan::before {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 1.25rem;
+  background: var(--metal);
+  content: "";
+}
+
+#left-pan { left: 0; }
+#right-pan { right: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tim-bi-nang-beam,
+  .tim-bi-nang-pan { transition: transform .2s ease; }
+}
+
+.tim-bi-nang-scale-status,
+.tim-bi-nang-answer-hint,
+.tim-bi-nang-game .tim-bi-nang-status,
+.tim-bi-nang-history {
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.tim-bi-nang-scale-status { margin-block: var(--space-1) var(--space-2); }
+.tim-bi-nang-answer-hint { margin-block: 0 var(--space-2); }
+
+.tim-bi-nang-sides {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  min-width: 0;
+  margin: 0 0 var(--space-2);
+  padding: 0;
+  border: 0;
+}
+
+.tim-bi-nang-sides legend {
+  margin-bottom: var(--space-xs);
+  font-size: var(--font-sm);
+  font-weight: 700;
+}
+
+.tim-bi-nang-sides label {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: var(--touch);
+  padding-inline: .65rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  cursor: pointer;
+}
+
+.tim-bi-nang-sides input { accent-color: var(--accent); }
+.tim-bi-nang-sides label:has(:checked) { background: var(--accent-soft); }
+
+.tim-bi-nang-balls {
+  display: grid;
+  grid-template-columns: repeat(3, var(--touch));
+  justify-content: start;
+  gap: var(--space-1);
+}
+
+@media (min-width: 36rem) {
+  .tim-bi-nang-balls { grid-template-columns: repeat(9, var(--touch)); }
+}
+
+.tim-bi-nang-ball {
+  border: 2px solid #316070;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 27%, #f4fcff, #a8dce6 62%, #6fa8b7);
+  color: #102b34;
+  font: inherit;
+  font-weight: 800;
+  aspect-ratio: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.tim-bi-nang-ball[data-placement="left"] {
+  border-color: #226478;
+  background: #88d9eb;
+}
+
+.tim-bi-nang-ball[data-placement="right"] {
+  border-color: #915220;
+  background: #ffcb94;
+}
+
+.tim-bi-nang-ball[aria-pressed="true"] { box-shadow: inset 0 0 0 2px #102b34; }
+
+.tim-bi-nang-ball[aria-pressed="true"][data-placement=""] {
+  border-color: #665013;
+  background: #ffe08a;
+}
+
+.tim-bi-nang-ball:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tim-bi-nang-board button:disabled { opacity: .5; cursor: default; }
+.tim-bi-nang-board .button--secondary {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.tim-bi-nang-board .button--secondary:enabled:hover { background: var(--accent-soft); }
+
+.tim-bi-nang-history {
+  margin: var(--space-2) 0 0;
+  padding: var(--space-1) 0 0 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.tim-bi-nang-cover {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(#ecd28d18 1px, transparent 1px) center / 1rem 1rem,
+    linear-gradient(90deg, #ecd28d18 1px, transparent 1px) center / 1rem 1rem,
+    radial-gradient(ellipse at center, #3b5960, #14282f);
+}
+
+.tim-bi-nang-cover::before {
+  position: absolute;
+  inset: 42% 39% 19%;
+  background: #ecd28d;
+  clip-path: polygon(50% 0, 62% 85%, 100% 85%, 100% 100%, 0 100%, 0 85%, 38% 85%);
+  content: "";
+}
+
+.tim-bi-nang-cover i { position: absolute; }
+
+.tim-bi-nang-cover i:first-child {
+  inset: 42% 20% auto;
+  height: 4%;
+  border-radius: 999px;
+  background: #ecd28d;
+  transform: rotate(-9deg);
+}
+
+.tim-bi-nang-cover i:first-child::before,
+.tim-bi-nang-cover i:first-child::after {
+  position: absolute;
+  top: 0;
+  width: 34%;
+  aspect-ratio: 2;
+  border-bottom: .2rem solid #ecd28d;
+  border-radius: 0 0 40% 40%;
+  background: linear-gradient(#ecd28d, #ecd28d) top center / 1px 52% no-repeat;
+  transform: rotate(9deg);
+  content: "";
+}
+
+.tim-bi-nang-cover i:first-child::before { left: -11%; }
+.tim-bi-nang-cover i:first-child::after { right: -11%; }
+
+.tim-bi-nang-cover i:not(:first-child) {
+  width: 9%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 27%, #f4fcff, #78bac9 65%, #3a758a);
+}
+
+.tim-bi-nang-cover i:nth-child(2) { left: 15%; top: 55%; }
+.tim-bi-nang-cover i:nth-child(3) { left: 24%; top: 55%; }
+.tim-bi-nang-cover i:last-child {
+  right: 17%;
+  top: 42%;
+  background: radial-gradient(circle at 32% 27%, #fff6d3, #efb967 65%, #a66530);
+}
