@@ -2545,6 +2545,36 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Phần nước đã có bờ",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Dấu ở bàn nhận người",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Hai người trong một lượt nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Miếng vải Miên tự chọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Điều Cao Lẫm nhận trả lời",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tờ chuyển đã tới nơi",
+        "arc": "arc-13"
       }
     ]
   }
