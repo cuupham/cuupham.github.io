@@ -2454,6 +2454,36 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Một chỗ để ngồi",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Giờ học bên chiếc hộp rỗng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Bản vẽ tới đúng nhà",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Khi mái kho còn khóa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Lần đọc trước ngày hết hạn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Ngày chị Dậu đi trước",
+        "arc": "arc-13"
       }
     ]
   }
