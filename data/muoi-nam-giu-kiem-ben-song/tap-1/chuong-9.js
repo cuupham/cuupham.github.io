@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Nghiêm lấy kiếm gỗ làm mẫu thế đỡ thấp. Ông không yêu cầu Lưu tập, chỉ đặt hai bàn chân vào đúng vạch rồi chậm rãi chuyển trọng lượng. Đến nửa động tác, vai phải co lại, ông dừng, thả kiếm xuống. Cậu lần đầu thấy thầy bỏ dở một thế trước mặt mình. “Ngày trước ta cố thêm,” Nghiêm nói. Lưu không đáp lời răn, nhưng nhớ rõ chỗ bàn chân dừng. Cậu kéo ghế đến cho thầy, rồi quay lại bàn chép lời khai, để khoảng trắng cuối trang cho những điều sáng mai có người đến sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm và Lưu ngồi bên mép nước, thầy nhìn dòng sông kể đêm đò nghiêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

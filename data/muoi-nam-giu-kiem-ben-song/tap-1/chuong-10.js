@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm xuống, nhà Thu Thủy nhận một thanh đoản kiếm của người buôn gốm gửi qua sông. Lưu làm biên nhận bằng tay trái, hỏi đủ tên người nhận thay và giữ bản giấy ủy. Nghiêm đứng bên, không sửa chữ xấu. Miên ngồi ở ngưỡng cửa sắp thuốc, Nứa đọc thành tiếng những dòng mình mới học. Giữa công việc ấy, người đưa tin trạm bắc đến với một bọc vải của Bồng gửi trước khi chết, hẹn chỉ trao sau khi thẻ đồng được tìm thấy. Bên trong là chìa khóa hòm và tên một bến chưa ai trong nhà từng đến. Lưu ghi ngày nhận, đóng sổ. Sáng mai họ sẽ kiểm người gửi trước khi chọn chuyến đò."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ đèn, Kha xoay kiếm cho ánh sáng rọi vào miếng đồng có nửa hình cá dưới đốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
