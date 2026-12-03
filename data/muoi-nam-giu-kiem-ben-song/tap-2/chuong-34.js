@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trở về, cậu muốn chép sạch trước tối nhưng ngón tay phải bắt đầu tê. Miên kê ghế, đọc từng mục cho Kha viết phần còn lại. Cậu nghe lại chữ của mình qua giọng người khác, phát hiện thiếu việc Tấn có được tự xem túi sau khi bị báo thiếu không. Kha thêm câu hỏi cho ngày mai. Lưu nhìn bàn tay đang nghỉ trên khăn, không vui vì phải nhờ, cũng không giành bút. Ngoài ngõ, mùi muối ẩm phủ lên cơm mới, khiến cậu nhớ gói cá bà Sồi đã chia đủ đúng một bữa trên đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bân mở tủ trước chủ trọ, thanh kiếm vỏ gỗ đen, chốt đồng đã mòn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

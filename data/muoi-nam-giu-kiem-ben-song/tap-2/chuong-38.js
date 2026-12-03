@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Kha đọc bản sao, ngón tay dừng trên chữ Sậy rồi rút về. Anh muốn gửi phủ hỏi cảng, Lưu đề nghị ghi đúng tên mái trước và kèm câu chưa xác định nơi chốn. Kha đồng ý sửa thư, không trách cậu chậm. Tin gửi về Bến Vạc chỉ xác nhận hòm từng tới Lạch Mặn, có lối chuyển tiếp cần tra. Trấn Lưu chưa xuất hiện trong bất cứ dòng hàng nào được mở hôm ấy. Lưu buộc gói giấy, nghe cơn đau nhắc mình đã ngồi quá lâu, bèn nhờ người khác mang nó sang trạm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tề nâng mép trang dính bằng thanh tre, lộ dòng thuê đòn khiêng đưa hòm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

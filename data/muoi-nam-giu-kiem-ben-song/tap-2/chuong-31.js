@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trước khi lên giường, Lưu kiểm túi lần nữa. Có áo, giấy giới thiệu, bản sao được chứng và lịch nghỉ tay; không có kiếm gỗ giấu dưới đáy. Tờ gốc về hòm vẫn ở nơi niêm, kiếm số ba mươi sáu vẫn trong quyền giữ của công đường. Cậu khóa ngăn mình, thấy thầy ngồi chờ bên đèn. Nghiêm chỉ hỏi con có nhớ được phép quay về không. Lưu đáp có. Ngoài sân, sương bắt đầu đọng lên nẹp tre, mỏng đến mức sáng mai người ta có thể tưởng đêm chưa từng lạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà lang bảo Lưu úp hai bàn tay lên khăn, lần chạm từng ngón vào ngón cái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Khi mọi người đã yên chỗ, cậu thử thả lỏng vai và đếm hơi thở. Không bị kéo dây vẫn mệt rã, ngón út âm ỉ vì lạnh. Miên đặt khăn khô bên tay, nhắc hôm nay giảm bài tập. Cậu không cãi. Ngoài hiên, danh sách người xuống bến còn mở, bên cạnh mỗi tên có một dấu trở về. Chủ trọ đem thêm đèn, hai người đối đủ những dấu ấy rồi mới cho tắt ngọn cuối. Nước vẫn chảy, không vì một đêm ai nấy đã gắng sức mà chịu dừng cho họ ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giữ đầu dây trên thuyền nhẹ, Dư ném dây qua sào dài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm đầu tại Lạch Mặn, họ ngủ ở gian trọ gần trạm thuốc. Ngoài sân có tiếng gỗ gõ theo canh, mỗi hồi theo một thuyền đổi chỗ. Nhạn ngồi tính phần muối phải bán sớm nếu trời mưa, bút dừng bên khoản neo thêm một đêm. Miên hong khăn, Lưu xoa nhẹ các ngón theo bài đã được dặn. Kha trở về với lịch gặp người giữ sổ vào sáng mai. Anh đặt giấy xuống, nói trạm đã nhận đơn, còn Tấn chưa được thả. Trong khoảng im sau đó, cả bốn nghe một đợt gió ẩm luồn qua phên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc rá đặt dưới bảng thu, Kha bước lên cầu đưa giấy giới thiệu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
