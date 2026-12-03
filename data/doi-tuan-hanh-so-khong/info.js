@@ -2581,6 +2581,42 @@ export const STORY_INFO = {
         "arc": "arc-13"
       }
     ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Người giữ lịch mùa sau",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Chiếc ghế chưa có người nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Những giờ nằm ngoài cửa mở",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Lời mời để cạnh đơn bao",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Khoản tiền chưa thể chia hai lần",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Cửa sổ có người đang dùng",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2597,3 +2633,4 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
