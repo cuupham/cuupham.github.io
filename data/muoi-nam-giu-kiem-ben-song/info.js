@@ -1057,6 +1057,36 @@ export const STORY_INFO = {
         "soChuong": 140,
         "tieuDe": "Bữa cơm không đợi tiếng búa",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Tiếng búa bên ngoài tờ đơn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Người thợ mang cả phần sai",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Trước khi đưa sắt vào lửa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Người bán không sợ nét cá",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Giờ hết hạn được viết lại",
+        "arc": "arc-05"
       }
     ]
   }
