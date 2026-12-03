@@ -841,6 +841,36 @@ export const STORY_INFO = {
         "soChuong": 105,
         "tieuDe": "Ai đã ghép thành lời chứng",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Ngày nghỉ ở hai bờ xa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Một yêu cầu có chỗ dừng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Giá gỗ trong ca nhận",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Phần công không mua được im lặng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Vé về không phải lời rút",
+        "arc": "arc-04"
       }
     ]
   }
