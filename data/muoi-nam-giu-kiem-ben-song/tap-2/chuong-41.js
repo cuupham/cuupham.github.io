@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối ấy Tấn xin Nhạn cho xem cách bà tính tiền công mới. Bà trải sổ ngay giữa bàn ăn, ghi riêng khoản bị giữ chờ xét. Dư ngồi đối diện, tự đọc số mình đã ứng mua dây rồi sửa bằng một dòng có ký nhận, không cạo chữ cũ. Tiếng bát chạm nhau lẫn với tiếng mưa nhỏ giọt từ mái. Lưu nhận ra hôm nay chưa tìm lại được đồng nào, nhưng ít nhất không còn một cái tên đứng một mình thay cho những người đã làm, đã lĩnh, hoặc vẫn đang chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Xuyên lấy thẻ tre từ khăn ra, định dùng số vạch thay câu trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

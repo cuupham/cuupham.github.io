@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu ra hiên tập bước lúc nắng tắt. Cậu giữ vai yên, thở qua lần quay đầu, đi được thêm một lượt trước khi chân bắt đầu kéo lệch. Miên bảo như thế đủ, hôm nay ngồi lâu đã làm người cậu cứng lại. Cô mang thư Tấn tới túi chuyển trạm, còn cậu ngồi nhìn vệt mực chưa khô trên bản tính. Mỗi lần gạch sửa đều để lại chữ cũ nhìn thấy được. Những người đứng quanh nó có thể sẽ còn cãi nhau, nhưng ít nhất ngày mai họ không phải nhớ lại bằng mỗi nỗi sợ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Huyên mang thước gỗ tới bàn đối sổ, đặt dưới dòng thuyền chum.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

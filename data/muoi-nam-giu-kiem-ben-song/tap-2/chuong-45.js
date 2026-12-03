@@ -13,3 +13,18 @@ export const CHUONG = {
     "Buổi tối, quầy đổi người giữ chìa dưới sự giám sát của trạm. Vỹ vẫn phải có mặt đối sổ, chưa bị gọi là kẻ lấy tiền. Xuyên ngồi ở bậc sân, nghe tổ phu mới chia ca mà không còn được tự hô tên. Lưu đi ngang, thấy ông nhấc tay định chỉ rồi lại hạ xuống. Cái giá đầu tiên của dấu lĩnh giả đã đến trước phiên xét: những người từng giao công cho ông bây giờ phải đếm lại trước mặt nhau. Ngoài lạch, dây neo vừa thay còn trắng, căng lên dưới con nước tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Xuyên trở lại trạm với túi giấy cũ và gương mặt mất ngủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, người trạm bổ sung lời Sửu vào hồ sơ và gửi yêu cầu đối tiền trong hòm ngày ấy với các khoản chuyển sang tổ cọc. Tấn vẫn ở nhà trọ, vẫn trình mỗi sáng, nhưng được ghi rõ không có người chứng kiến anh lấy tiền. Lưu đọc điều đó rồi đặt giấy xuống. Cậu nhớ thanh kiếm còn trong tủ Bân: vật nằm yên mà lời quanh nó cứ thay đổi. Muốn giữ đúng một vật đã khó; giữ cho một người khỏi biến thành cái tên tiện nhất để đổ lỗi còn cần kiên nhẫn hơn nhiều."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sửu bưng nước qua, phải dịch chiếc ghế có túi sang mép tường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu ra sau hiên tập lại quãng bước ngắn đã giảm, giữ bàn tay mở. Cậu đi hết đoạn mà không nín hơi, rồi dừng trước khi mỏi thành đau. Trong phòng, bản lưu chuyến kiếm về Vạc chưa có giấy nhận tới; ở trạm, thư hỏi cảng Sậy còn đợi người mang đi. Cậu không thấy mình thắng được ai sau mười ngày. Nhưng Tấn đang viết thư bằng một con số đúng hơn, người phu được nhận phần công có căn cứ, và dòng sông trước mặt đã có một bờ cần hỏi tên. Lưu vào nhà, đặt đèn gần người viết rồi khép cửa tránh gió."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ trọ tìm thấy túi tiền dưới mái, kèm tờ nhắn không tên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
