@@ -2484,6 +2484,36 @@ export const STORY_INFO = {
         "soChuong": 375,
         "tieuDe": "Ngày chị Dậu đi trước",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Tấm biển được lật vào chiều",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Kiện ghế ở phía chờ khô",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Những câu hỏi trước buổi cuối",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Buổi xem chỉ có một bàn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Chiều có thư nhận ghế",
+        "arc": "arc-13"
       }
     ]
   }
