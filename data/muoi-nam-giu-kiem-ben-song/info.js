@@ -1841,6 +1841,36 @@ export const STORY_INFO = {
         "soChuong": 260,
         "tieuDe": "Hai chiếc bát trước giờ đọc",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-261",
+        "soChuong": 261,
+        "tieuDe": "Người thợ chọn ghế của mình",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-262",
+        "soChuong": 262,
+        "tieuDe": "Tiền đặt dưới tờ hỏi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-263",
+        "soChuong": 263,
+        "tieuDe": "Hai chiếc ghế qua cửa bếp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-264",
+        "soChuong": 264,
+        "tieuDe": "Trang thứ hai không được gấp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-265",
+        "soChuong": 265,
+        "tieuDe": "Buổi hỏi dừng trước tiếng mõ",
+        "arc": "arc-09"
       }
     ]
   }
