@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Giữ nhịp phi nước đại và nhảy qua rào để lập kỷ lục quãng đường.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Phi ngựa | Tobirift">
+  <meta property="og:description" content="Giữ nhịp phi nước đại và nhảy qua rào để lập kỷ lục quãng đường.">
+  <meta property="og:url" content="https://cuupham.github.io/games/phi-ngua.html">
+  <title>Phi ngựa | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/phi-ngua.css">
+  <script type="module" src="/src/pages/phi-ngua.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game phi-ngua-game" aria-labelledby="game-title">
+      <div class="game-heading">
+        <h1 id="game-title">Phi ngựa<span>.</span></h1>
+      </div>
+      <div class="hud phi-ngua-hud" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+        <p class="stat-chip"><span>Quãng đường</span><output id="distance" aria-live="off">0 m</output></p>
+        <p class="stat-chip"><span>Mạng còn lại</span><output id="lives" aria-live="off">3</output></p>
+        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0 m</output></p>
+      </div>
+      <p class="game-hint" id="game-hint">Khi vạch nhịp vào vùng xanh, bấm Space hoặc chạm đường đua để tăng tốc. Bấm ↑, W hoặc vuốt lên trên đường đua để nhảy qua rào.</p>
+      <div class="play-area" id="play-area" data-phase="ready">
+        <canvas id="track" width="640" height="380" tabindex="-1" role="img" aria-label="Đường đua ngựa" aria-describedby="game-hint">Đường đua ngựa</canvas>
+        <div class="game-overlay" id="game-overlay">
+          <div class="overlay-panel">
+            <p id="game-status">Sẵn sàng phi ngựa?</p>
+            <p class="overlay-sub" id="game-summary">Bạn có 3 mạng. Mỗi lần qua rào được 10 điểm.</p>
+            <button class="button" id="start" type="button">Bắt đầu</button>
+            <button class="button" id="restart" type="button" hidden>Chơi lại</button>
+          </div>
+        </div>
+      </div>
+      <div class="phi-ngua-rhythm" aria-hidden="true">
+        <span>Nhịp tăng tốc</span>
+        <div class="phi-ngua-meter" id="rhythm"><i></i></div>
+      </div>
+      <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
