@@ -1,0 +1,111 @@
+.ban-bong-bay-game { width: min(100%, 34rem); }
+.ban-bong-bay-game .game-hint { display: block; }
+
+.ban-bong-bay-game .ban-bong-bay-status {
+  min-height: 1.6em;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.ban-bong-bay-board,
+.ban-bong-bay-cover {
+  background:
+    radial-gradient(ellipse 42% 12% at 8% 79%, #abc9ed30 98%, transparent),
+    radial-gradient(ellipse 48% 14% at 88% 64%, #abc9ed24 98%, transparent),
+    linear-gradient(165deg, #242b54, #385e86 65%, #577da0);
+}
+
+.ban-bong-bay-board {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: manipulation;
+}
+
+[data-phase="playing"] > .ban-bong-bay-board { cursor: crosshair; }
+
+.ban-bong-bay-board:focus-visible {
+  outline: 3px solid #d2e8ff;
+  outline-offset: -4px;
+}
+
+.ban-bong-bay-cover {
+  position: absolute;
+  inset: 0;
+}
+
+.ban-bong-bay-cover i {
+  position: absolute;
+  top: 19%;
+  left: 39%;
+  width: 18%;
+  aspect-ratio: .82;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse at 32% 30%, #fff9ebbb 0 10%, transparent 11%),
+    linear-gradient(135deg, #ffffff30, #1b174329),
+    var(--balloon-color, #ff6888);
+  box-shadow: 0 .3rem .65rem #19263d66;
+  transform: rotate(-12deg);
+}
+
+.ban-bong-bay-cover i::before,
+.ban-bong-bay-cover i::after {
+  position: absolute;
+  left: 50%;
+  content: "";
+}
+
+.ban-bong-bay-cover i::before {
+  top: 96%;
+  width: 23%;
+  height: 13%;
+  background: var(--balloon-color, #ff6888);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  transform: translateX(-50%);
+}
+
+.ban-bong-bay-cover i::after {
+  top: 109%;
+  width: 20%;
+  height: 38%;
+  border-left: 1px solid #e9edff;
+  border-radius: 50%;
+}
+
+.ban-bong-bay-cover i:nth-child(2) {
+  top: 43%;
+  left: 17%;
+  width: 13%;
+  transform: rotate(-24deg);
+  --balloon-color: #49d8ca;
+}
+
+.ban-bong-bay-cover i:nth-child(3) {
+  top: 13%;
+  left: 74%;
+  width: 10%;
+  transform: rotate(16deg);
+  --balloon-color: #ffca59;
+}
+
+.ban-bong-bay-cover i:last-child {
+  top: 59%;
+  left: 63%;
+  width: 11%;
+  aspect-ratio: 1;
+  border: 1px solid #a5b1c9;
+  background: radial-gradient(circle at 33% 33%, #59617a 0 11%, #121320 12%);
+  transform: rotate(24deg);
+}
+
+.ban-bong-bay-cover i:last-child::before { display: none; }
+
+.ban-bong-bay-cover i:last-child::after {
+  top: auto;
+  bottom: 94%;
+  border: 0;
+  border-left: 2px solid #ffbe73;
+  border-top: 2px solid #ffbe73;
+  border-radius: 65% 0 0 0;
+}
