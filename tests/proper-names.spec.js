@@ -14,9 +14,9 @@ test('DOM construction preserves exact text, literal markup, whitespace, no inje
   expect(result.dangerous).toBe(0);
 });
 
-test('only the opted-in serial highlights names; all nine previous serials preserve text and DOM', async ({ page }) => {
+test('only the opted-in serial highlights names; all ten previous serials preserve text and DOM', async ({ page }) => {
   const { STORIES } = await import('../data/stories.js');
-  expect(STORIES).toHaveLength(10);
+  expect(STORIES).toHaveLength(11);
   expect(STORIES.filter(s => s.highlightProperNames).map(s => s.id)).toEqual(['muoi-nam-giu-kiem-ben-song']);
   const { PROPER_NAME_SEEDS } = await import('../src/features/novel/proper-name-seeds.js');
   expect(Object.keys(PROPER_NAME_SEEDS)).toEqual(['muoi-nam-giu-kiem-ben-song']);
