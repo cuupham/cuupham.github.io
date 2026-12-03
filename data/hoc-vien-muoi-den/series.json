@@ -163,10 +163,12 @@
   "finalResolution": {
     "through": 420,
     "arc": "arc-14",
-    "plannedOnly": true,
+    "plannedOnly": false,
     "ch391_400": "fundedboundedPAPERtraining+rolelimits+releasefailure+firstassessment;NOTfinale",
     "ch401_410": "independentdifferentreaderrepeat+localcorrectionrightsinuse+actualfundedhandoff+openclaimsresponses;technicalqualificationSEPARATE",
     "ch411_419": "expiry+fundedobligationhandoff+career/familyboundedchoices+independentusewithoutLe;preservebody/legal/archive/privacylimits",
-    "ch420": "ACTUALSERIALENDING;localpaidkeepersowncorrection+STOP+records;Lechoosesboundedwork+home;Tamlocalworkshoprolehandoffnotownership;Nganboundedcareer+honesttuitionledger;openordinaryobligationsnamednotmiraculouslyerased;NO421+NOnewserial+NOtargetraise"
+    "ch420": "ACTUALSERIALENDING;localpaidkeepersowncorrection+STOP+records;Lechoosesboundedwork+home;Tamlocalworkshoprolehandoffnotownership;Nganboundedcareer+honesttuitionledger;openordinaryobligationsnamednotmiraculouslyerased;NO421+NOnewserial+NOtargetraise",
+    "completedThrough": 420,
+    "actual": "411expiryENFORCED/412relativequayworkpartialPAYreceived+otherclaimsOWNED/413TamONEboundedseatedprintreviewDONE+417PAYreceived/localkeys-release-STOPunchanged/414NganboundedledgerjobACCEPTED+actualpayPARTtuitionREMAININGbalance+TWOshifts/415DosocialONLYstillSUSPENDED/416explicitclinicalconditionalshortSEATEDsupportedjourneyplan+fundedREST+homeRECEIVER/417actualauthorizedarchivevisitBOTHsaltgrainsRETAINED+irretrievablelostannotationsUNCHANGED/418localcorrectionWITHOUTLe+oldobligationsfundedhandoffDONE+LeboundedfuturePAPERworkchosen/419actualconditionalsupportedRESTEDhomejourney+HaoREUNION/420ACTUALENDINGhomeboundedlife+nohealing+no421"
   }
 }
