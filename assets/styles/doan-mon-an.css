@@ -1,0 +1,110 @@
+.doan-mon-an-game .game-hint { display: block; }
+
+.doan-mon-an-area {
+  min-height: 15rem;
+  border: 1px solid var(--line);
+  background: var(--arcade);
+}
+
+.doan-mon-an-area .game-overlay { grid-template-columns: minmax(0, 26rem); }
+.doan-mon-an-area #start[hidden] { display: none; }
+
+.doan-mon-an-area[data-phase="playing"] {
+  align-content: start;
+  background: var(--surface);
+}
+
+.doan-mon-an-area[data-phase="playing"] .game-overlay {
+  position: static;
+  padding: var(--space-2) var(--space-2) 0;
+  background: transparent;
+}
+
+.doan-mon-an-area[data-phase="playing"] .overlay-panel { padding: var(--space-1); }
+.doan-mon-an-area[data-phase="playing"] #game-status { font-size: var(--font-sm); }
+.doan-mon-an-area .overlay-sub:not(:empty) { margin-top: var(--space-1); }
+
+.doan-mon-an-quiz { padding: var(--space-2); }
+
+.doan-mon-an-clues {
+  margin: 0 0 var(--space-2);
+  padding-inline-start: 1.5rem;
+  line-height: 1.55;
+}
+
+.doan-mon-an-clues li + li { margin-top: var(--space-xs); }
+.doan-mon-an-clues li::marker { color: var(--accent); }
+
+.doan-mon-an-answers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+
+.doan-mon-an-answers .button {
+  justify-content: flex-start;
+  gap: var(--space-xs);
+  min-height: 3rem;
+  padding: var(--space-1);
+  text-align: start;
+  touch-action: manipulation;
+}
+
+.doan-mon-an-answers .button[aria-disabled="true"] { cursor: default; }
+.doan-mon-an-answers .button[data-correct] { outline: 2px solid var(--accent); outline-offset: 2px; }
+.doan-mon-an-key { opacity: .8; font-size: var(--font-xs); }
+
+.doan-mon-an-cover {
+  position: relative;
+  display: block;
+  width: min(55%, 10rem);
+  aspect-ratio: 4 / 3;
+  color: var(--arcade-head);
+}
+
+.doan-mon-an-cover::before {
+  content: "";
+  position: absolute;
+  inset: 48% 3% 12%;
+  border: 2px solid currentColor;
+  border-radius: .25rem .25rem 50% 50% / .25rem .25rem 90% 90%;
+  background: radial-gradient(ellipse at 50% 0, #98542f, #512e26 82%);
+}
+
+.doan-mon-an-cover::after {
+  content: "";
+  position: absolute;
+  inset: 88% 35% 7%;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.doan-mon-an-cover i { position: absolute; }
+
+.doan-mon-an-cover i:nth-child(-n + 2) {
+  top: 18%;
+  left: 26%;
+  width: 13%;
+  height: 24%;
+  border-left: 2px solid currentColor;
+  border-radius: 50%;
+  rotate: 18deg;
+}
+
+.doan-mon-an-cover i:nth-child(2) { top: 11%; left: 43%; }
+
+.doan-mon-an-cover i:nth-child(n + 3) {
+  top: 28%;
+  right: 0;
+  width: 42%;
+  height: 4%;
+  border-radius: 999px;
+  background: var(--arcade-food);
+  rotate: -36deg;
+}
+
+.doan-mon-an-cover i:nth-child(4) { top: 35%; rotate: -27deg; }
+
+@media (min-width: 32rem) {
+  .doan-mon-an-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
