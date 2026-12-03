@@ -1213,6 +1213,36 @@ export const STORY_INFO = {
         "soChuong": 165,
         "tieuDe": "Phần tên Kha tự giữ",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Chuyến thư quay mũi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Sa không lên bục",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Gạo đã tới đê",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Một phần sức nặng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Lời đã tới nơi",
+        "arc": "arc-06"
       }
     ]
   }
