@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tìm số khác trong lưới 5×5 trước khi hết 15 giây mỗi vòng.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Tìm số khác | Tobirift">
+  <meta property="og:description" content="Tìm số khác trong lưới 5×5 trước khi hết 15 giây mỗi vòng.">
+  <meta property="og:url" content="https://cuupham.github.io/games/tim-so-khac.html">
+  <title>Tìm số khác | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/tim-so-khac.css">
+  <script type="module" src="/src/pages/tim-so-khac.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game tim-so-khac-game" aria-labelledby="game-title">
+      <div class="game-heading">
+        <h1 id="game-title">Tìm số khác<span>.</span></h1>
+      </div>
+      <div class="hud tim-so-khac-hud" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+        <p class="stat-chip"><span>Vòng hiện tại</span><output id="round" aria-live="off">1/10</output></p>
+        <p class="stat-chip"><span>Thời gian còn lại</span><output id="timer" role="timer" aria-live="off">15 giây</output></p>
+        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+      </div>
+      <p class="game-hint" id="game-hint">Chạm hoặc bấm vào ô có số khác. Dùng phím mũi tên để di chuyển và Enter để chọn. Đúng được 10 điểm, sai mất 5 giây.</p>
+      <div class="play-area" id="play-area" data-phase="ready">
+        <div class="tim-so-khac-grid" id="number-grid" role="group" aria-label="Lưới số 5 × 5" aria-describedby="game-hint" inert></div>
+        <div class="game-overlay" id="game-overlay">
+          <div class="overlay-panel">
+            <p id="game-status">Sẵn sàng tìm số khác?</p>
+            <p class="overlay-sub" id="game-summary">Bạn có 15 giây cho mỗi vòng trong 10 vòng.</p>
+            <button class="button" id="start" type="button">Bắt đầu</button>
+            <button class="button" id="restart" type="button" hidden>Chơi lại</button>
+          </div>
+        </div>
+      </div>
+      <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
