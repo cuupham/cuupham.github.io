@@ -561,8 +561,75 @@ export const STORY_INFO = {
         "arc": "arc-02"
       }
     ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Hai bờ cảng Sậy",
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Bờ có cầu mà chưa được xuống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Hai tấm thẻ qua sông",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Lá thư giữ nguyên chỗ sửa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Khoảng nước giữa hai tiếng mõ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Chữ ký không bảo lãnh dòng sông",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Chuyến đò quay lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Tiền công của một lần dừng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Người chép bản kê ở kinh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Bốn chỗ ngồi trên đò",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Giờ học ở bên kia bờ",
+        "arc": "arc-03"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
