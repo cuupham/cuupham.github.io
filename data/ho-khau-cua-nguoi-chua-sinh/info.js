@@ -32,6 +32,11 @@ export const STORY_INFO = {
       "id": "bach",
       "ten": "Bách",
       "vaiTro": "Trưởng quầy hộ tịch phường Cồn, phải duyệt chi phí và hồ sơ ngoại lệ"
+    },
+    {
+      "id": "van",
+      "ten": "Vân",
+      "vaiTro": "Thợ may thuê tầng trệt số sáu ngõ Lò Vôi, chăm cha cần ghế lăn; tự chọn phạm vi xác minh cư trú"
     }
   ],
   "timeline": [
@@ -46,6 +51,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 2–4, chương 6–10",
       "suKien": "Truy khoản ứng; Túc khởi động chứng nhân; tách lỗi đường biên khỏi nghĩa vụ khoản ứng, giữ hồ sơ gốc"
+    },
+    {
+      "moc": "Ngày 5–7, chương 11–15",
+      "suKien": "Xác minh nhà Vân; mở điểm giao cơm, chưa có nguồn hỗ trợ kỳ mới; Túc nhận yêu cầu ngừng chia sẻ của dì Sương"
+    },
+    {
+      "moc": "Ngày 8–12, chương 16–20",
+      "suKien": "Tách xác minh hiện trạng khỏi khoản ứng; kiểm thủ công bước rút chứng nhận tạm của hai hồ sơ trong đợt xét; tài vụ nhận bảng thiếu, nguồn thay chưa duyệt"
     }
   ],
   "quanHe": [
@@ -231,6 +244,66 @@ export const STORY_INFO = {
         "id": "chuong-10",
         "soChuong": 10,
         "tieuDe": "Nước chảy qua một đường biên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Cửa đưa cơm ở ngõ Lò Vôi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Một lượt vào nhà",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Vết bánh xe dưới bàn may",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Trang giấy được trả lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Chỗ quay đầu của chiếc ghế",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Tiền của bữa trưa ngày mai",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Đừng đặt lời tôi vào miệng người khác",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Nét mực không theo người ký",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Chỗ trống sau chữ đồng ý",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Bữa cơm có số nhận",
         "arc": "arc-01"
       }
     ]
