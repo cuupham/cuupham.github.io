@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lưu nhìn chiếc hòm nhỏ dưới phản, sơn xanh đã tróc ở hai cạnh. Nó khác hẳn hòm lim trong kho cá, chỉ đủ cất giấy và áo. Túc ghi tình trạng khóa trước, lấy dấu tay Hảo trên biên bản rồi mới mở bọc chìa. Ngoài bến, Phan Độ kéo đò sang chỗ nước sâu để khỏi mắc cạn lúc về. Miên đặt giỏ thuốc xuống nhà bên cạnh rồi quay lại, đứng bên cửa sổ cho đủ ánh sáng. Chìa khóa vừa tra vào, bà Hảo xin dừng một chút. Bà muốn lấy chiếc bát Bồng thường dùng khỏi mặt hòm trước khi người lạ chạm tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Hảo đứng trước mái quán vá buồm ở bến Lau, miếng vá căng trên khung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

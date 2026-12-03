@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối ấy, thư trạm Lau về. Bà Hảo có tên trong sổ cư trú, đã tự báo đang giữ một chiếc hòm của Chử Bồng, chờ giấy công đường và chìa khóa. Thư mô tả đúng hai răng, kể cả vết mẻ ở sống chìa mà Lợi không nói tới. Còn điều kiện thẻ đồng, bà nhận chính mình đặt theo lời Bồng dặn, sẵn sàng khai trước lại mục. Lưu đặt thư cạnh gói vải, thấy đường đi đã hiện ra bằng những nét bình thường: người gửi, người giữ, người chuyển. Cậu dọn chỗ cho nẹp tay rồi mới trải bản đồ bến Lau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cát thừa nhận chữ ký trên trang sổ bị cắt, mưa nhỏ xuống thau thủng ngoài hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

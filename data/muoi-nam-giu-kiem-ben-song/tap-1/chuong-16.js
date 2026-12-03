@@ -13,3 +13,18 @@ export const CHUONG = {
     "Cuối chiều, thư cửa Bắc tới trước người được mời. Trực còn sống, đã nghỉ việc lính đò, đang theo thuyền hàng xuống Vạc và xin có người đón ở bến. Trong thư ông nói không giữ kiếm nào, nhưng có điều cần sửa ở bản khai cứu người năm ấy. Nghiêm đọc xong, đặt giấy xuống bằng tay trái. Lưu đợi ông nói, chỉ nghe tiếng thở chậm. Một lúc sau thầy nhờ chuẩn bị hai chỗ ngồi thấp, vì người từng kéo ông khỏi nước giờ cũng không đứng lâu được. Cậu kê ghế cạnh cửa, không đặt chúng đối diện như chỗ hỏi cung."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rạng sáng, Mận kéo xe không mui, Bồng ngồi trên xe giữ bao dài cuộn chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

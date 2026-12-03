@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Miên ngồi vá bao thuốc dưới đèn. Lưu hỏi cô có tin cha mình bị ép tới mức không thể làm khác không. Cô kéo chỉ một đoạn rồi đáp mình không có mặt năm ấy, nhưng có mặt những năm bà Sồi tới hỏi. Cậu im, không tìm câu an ủi thay. Ngoài sân, Nghiêm và Trực ngồi uống nước nóng, thỉnh thoảng mới nói một câu. Hai chỗ ghế thấp kê cạnh nhau làm bóng họ chạm trên nền. Lưu quay vào chép bản đồ bãi sú, đánh dấu nhà chòi bằng nét mực nhạt để chừa chỗ sửa khi người đo bãi trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trực kể thuyền cứu vớt hai phu dưới cồn Dâu, một người tự nói tên Đào Mộc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

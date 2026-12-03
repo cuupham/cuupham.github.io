@@ -13,3 +13,18 @@ export const CHUONG = {
     "Cuối buổi, Kha trở về với cuốn sổ bãi gỗ. Thoan đi vắng, người coi bãi nói đã sang bờ nam nhận gỗ từ sáng. Trong sổ có khoản trả Bồng, cùng ngày tờ giấy giấu ở áo nhưng ghi tiền mua dây cũ. Quan trọng hơn, một người phu nhận đã kéo xe đưa Bồng ra khỏi bãi tối ông trả kiếm. Người ấy tên Mận, đang làm ở xưởng đóng thuyền, chưa được lấy lời. Triện hẹn sáng sau gặp riêng. Lưu đặt hai chậu nước vào sát tường bằng chân đẩy nhẹ, chừa lối sân rộng cho người sẽ đến, rồi quay vào chép xong trang cuối trước khi đèn cạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thầy đặt hai chậu nước ngoài sân, Lưu nhìn người đưa biên nhận bước qua khoảng hẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

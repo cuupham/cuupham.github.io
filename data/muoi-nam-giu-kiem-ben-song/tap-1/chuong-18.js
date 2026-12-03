@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đến tối, Nghiêm bảo hai chậu là để học đường bước, không phải để chờ có người đánh tới. Lưu gật, đưa thầy bát nước bằng tay trái. Trong sân, nước đã khô nhưng còn vết cát cong quanh chân cột. Cậu nhận ra mình vừa làm được điều đã tập, mà không thấy hăng hái muốn thử lại. Vai trái đau khi cởi áo, thầy phải ngừng việc cả buổi, một người lạ rách môi vì giúp họ. Cậu ghi tiền mua chậu mới vào sổ nhà, rồi đặt cạnh đó tờ kê bồi hoàn của người phu, không để chiến thắng nhỏ nuốt mất phần phải trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu dùng chân đẩy chậu nước ra đường gậy, nước tràn lên mũi giày kẻ đánh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
