@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dùng tối đa hai lần cân để tìm viên bi nặng hơn trong chín viên bi.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1626">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Tìm bi nặng | Tobirift">
+  <meta property="og:description" content="Dùng tối đa hai lần cân để tìm viên bi nặng hơn trong chín viên bi.">
+  <meta property="og:url" content="https://cuupham.github.io/games/tim-bi-nang.html">
+  <title>Tìm bi nặng | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/tim-bi-nang.css">
+  <script type="module" src="/src/pages/tim-bi-nang.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="header-label" href="/">Về trang chủ</a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page" data-reveal>
+    <section class="game tim-bi-nang-game" aria-labelledby="game-title">
+      <div class="game-heading">
+        <h1 id="game-title">Tìm bi nặng<span>.</span></h1>
+      </div>
+      <div class="hud tim-bi-nang-hud" aria-label="Thông tin ván chơi">
+        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+        <p class="stat-chip"><span>Lần cân đã dùng</span><output id="weighings" aria-live="off">0 / 2</output></p>
+        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+      </div>
+      <p class="game-hint" id="game-hint">Chọn đĩa rồi bấm hoặc chạm vào bi để đặt lên cân. Hai đĩa cần cùng số bi và bạn được cân tối đa hai lần. Sau khi cân, bấm Trả lời, chọn bi nặng rồi bấm Trả lời lần nữa. Khi đang chọn bi, dùng phím 1–9 để chọn, Enter để cân và phím cách để trả lời.</p>
+      <div class="play-area" id="play-area" data-phase="ready">
+        <div class="tim-bi-nang-board" id="board" aria-describedby="game-hint" inert>
+          <div class="tim-bi-nang-scale" id="scale" data-tilt="level" aria-hidden="true">
+            <div class="tim-bi-nang-beam">
+              <span class="tim-bi-nang-pan" id="left-pan"></span>
+              <span class="tim-bi-nang-pan" id="right-pan"></span>
+            </div>
+          </div>
+          <p class="tim-bi-nang-scale-status" id="scale-status">Cân chưa có bi.</p>
+          <fieldset class="tim-bi-nang-sides" id="sides">
+            <legend>Chọn đĩa cân</legend>
+            <label><input type="radio" name="pan" value="left" checked> Đĩa trái</label>
+            <label><input type="radio" name="pan" value="right"> Đĩa phải</label>
+          </fieldset>
+          <p class="tim-bi-nang-answer-hint" id="answer-hint" hidden>Chọn viên bi nặng rồi bấm Trả lời để chốt.</p>
+          <div class="tim-bi-nang-balls" role="group" aria-label="Chín viên bi">
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 1" aria-pressed="false">1</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 2" aria-pressed="false">2</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 3" aria-pressed="false">3</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 4" aria-pressed="false">4</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 5" aria-pressed="false">5</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 6" aria-pressed="false">6</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 7" aria-pressed="false">7</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 8" aria-pressed="false">8</button>
+              <button class="tim-bi-nang-ball" type="button" aria-label="Bi 9" aria-pressed="false">9</button>
+          </div>
+          <div class="game-actions">
+            <button class="button" id="weigh" type="button">Cân</button>
+            <button class="button button--secondary" id="reset-selection" type="button">Đặt lại lựa chọn</button>
+            <button class="button" id="answer" type="button" disabled>Trả lời</button>
+            <button class="button button--secondary" id="cancel-answer" type="button" hidden>Quay lại cân</button>
+          </div>
+          <ol class="tim-bi-nang-history" id="history" aria-label="Kết quả các lần cân" hidden></ol>
+        </div>
+        <div class="game-overlay" id="game-overlay">
+          <div class="overlay-panel">
+            <p id="game-status">Bạn tìm được viên bi nặng?</p>
+            <p class="overlay-sub" id="game-summary">Tìm đúng sau một lần cân được 300 điểm, sau hai lần được 200 điểm.</p>
+            <button class="button" id="start" type="button" aria-describedby="game-summary">Bắt đầu</button>
+            <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden>Chơi lại</button>
+          </div>
+        </div>
+      </div>
+      <p class="tim-bi-nang-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
