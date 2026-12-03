@@ -1,0 +1,202 @@
+import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { initReveal } from '../features/reveal/reveal.js';
+
+initThemeToggle();
+initReveal();
+
+const STORAGE_KEY = 'tobirift:dap-bong-bong:best';
+const DURATION_MS = 60_000;
+const lanes = [0, 1, 2, 3];
+const bubbleTypes = {
+  normal: { label: 'Bong bóng thường', points: 10, sound: [460, 690, .1] },
+  gold: { label: 'Bong bóng vàng', points: 20, sound: [600, 960, .15] },
+  spiky: { label: 'Bong bóng gai', points: -10, sound: [300, 145, .16] },
+};
+const endSound = [370, 185, .32];
+
+const playArea = document.querySelector('#play-area');
+const board = document.querySelector('#bubble-board');
+const overlay = document.querySelector('#game-overlay');
+const gameStatus = document.querySelector('#game-status');
+const summary = document.querySelector('#game-summary');
+const start = document.querySelector('#start');
+const status = document.querySelector('#round-status');
+const scoreOutput = document.querySelector('#score');
+const poppedOutput = document.querySelector('#popped');
+const timeOutput = document.querySelector('#time');
+const bestOutput = document.querySelector('#best');
+
+const bubbles = new Set();
+let best = loadBest();
+let score = 0;
+let popped = 0;
+let startedAt;
+let lastFrame;
+let nextSpawn;
+let lastLane;
+let secondsLeft;
+let frame;
+let audio;
+
+function loadBest() {
+  try {
+    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    if (Number.isSafeInteger(saved) && saved >= 0) return saved;
+  } catch {}
+  return 0;
+}
+
+function unlockAudio() {
+  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  if (!AudioContext) return;
+  try {
+    audio ??= new AudioContext();
+    if (audio.state !== 'running') void audio.resume().catch(() => {});
+  } catch {}
+}
+
+function beep([from, to, duration]) {
+  if (audio?.state !== 'running') return;
+  const startTime = audio.currentTime;
+  const endTime = startTime + duration;
+  const oscillator = audio.createOscillator();
+  const gain = audio.createGain();
+  const volume = .065;
+  oscillator.type = 'triangle';
+  oscillator.frequency.setValueAtTime(from, startTime);
+  oscillator.frequency.exponentialRampToValueAtTime(to, endTime);
+  gain.gain.setValueAtTime(volume, startTime);
+  gain.gain.exponentialRampToValueAtTime(.001, endTime);
+  oscillator.connect(gain).connect(audio.destination);
+  oscillator.start(startTime);
+  oscillator.stop(endTime);
+}
+
+function showTime(remaining) {
+  const seconds = Math.ceil(Math.max(0, remaining) / 1000);
+  if (seconds === secondsLeft) return;
+  secondsLeft = seconds;
+  timeOutput.value = `${seconds} giây`;
+}
+
+function finishGame() {
+  cancelAnimationFrame(frame);
+  bubbles.clear();
+  board.replaceChildren();
+  playArea.dataset.phase = 'finished';
+  showTime(0);
+
+  best = Math.max(best, loadBest(), score);
+  bestOutput.value = best;
+  try {
+    localStorage.setItem(STORAGE_KEY, String(best));
+  } catch {}
+
+  beep(endSound);
+  gameStatus.textContent = 'Hết giờ!';
+  summary.textContent = `${score} điểm · Đã đập ${popped} bong bóng · Kỷ lục ${best} điểm`;
+  status.textContent = `Hết giờ! ${summary.textContent}.`;
+  start.textContent = 'Chơi lại';
+  overlay.hidden = false;
+  start.focus({ preventScroll: true });
+}
+
+function popBubble(bubble) {
+  if (!bubbles.has(bubble)) return;
+  if (performance.now() - startedAt >= DURATION_MS) {
+    finishGame();
+    return;
+  }
+
+  const { button, kind, y } = bubble;
+  const { points, sound } = bubbleTypes[kind];
+  bubbles.delete(bubble);
+  button.remove();
+
+  score += points;
+  popped++;
+  scoreOutput.value = score;
+  poppedOutput.value = popped;
+  beep(sound);
+
+  const feedback = document.createElement('span');
+  feedback.className = 'dap-bong-bong-feedback';
+  feedback.dataset.kind = kind;
+  feedback.setAttribute('aria-hidden', 'true');
+  feedback.textContent = points > 0 ? `+${points}` : '−10';
+  feedback.style.left = button.style.left;
+  feedback.style.setProperty('--bubble-y', `${y}px`);
+  feedback.addEventListener('animationend', () => feedback.remove(), { once: true });
+  board.append(feedback);
+}
+
+function spawnBubble() {
+  const chance = Math.random();
+  const kind = chance < .15 ? 'gold' : chance < .35 ? 'spiky' : 'normal';
+  const availableLanes = lanes.filter(lane => lane !== lastLane);
+  const lane = availableLanes[Math.floor(Math.random() * availableLanes.length)];
+  lastLane = lane;
+
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'dap-bong-bong-bubble';
+  button.dataset.kind = kind;
+  button.setAttribute('aria-label', bubbleTypes[kind].label);
+  button.style.left = `${(lane + .5) / lanes.length * 100}%`;
+  const bubble = { button, kind, y: 0, speedFactor: .9 + Math.random() * .2 };
+
+  button.addEventListener('click', () => popBubble(bubble));
+  bubbles.add(bubble);
+  board.append(button);
+}
+
+function tick(now) {
+  const elapsed = now - startedAt;
+  if (elapsed >= DURATION_MS) {
+    finishGame();
+    return;
+  }
+
+  showTime(DURATION_MS - elapsed);
+  const progress = elapsed / DURATION_MS;
+  const travel = (105 + 125 * progress) * (now - lastFrame) / 1000;
+  const height = board.clientHeight;
+  lastFrame = now;
+
+  for (const bubble of bubbles) {
+    bubble.y -= travel * bubble.speedFactor;
+    if (bubble.y <= -height && bubble.y + bubble.button.offsetHeight <= -height) {
+      bubble.button.remove();
+      bubbles.delete(bubble);
+      continue;
+    }
+    bubble.button.style.setProperty('--bubble-y', `${bubble.y}px`);
+  }
+
+  if (now >= nextSpawn) {
+    spawnBubble();
+    nextSpawn = now + 850 - 560 * progress;
+  }
+  frame = requestAnimationFrame(tick);
+}
+
+start.addEventListener('click', () => {
+  if (playArea.dataset.phase === 'playing') return;
+  unlockAudio();
+  score = 0;
+  popped = 0;
+  scoreOutput.value = score;
+  poppedOutput.value = popped;
+  best = Math.max(best, loadBest());
+  bestOutput.value = best;
+  showTime(DURATION_MS);
+
+  lastLane = undefined;
+  startedAt = lastFrame = nextSpawn = performance.now();
+  playArea.dataset.phase = 'playing';
+  overlay.hidden = true;
+  status.textContent = 'Đang chơi. Hãy đập bong bóng thường và bong bóng vàng.';
+  frame = requestAnimationFrame(tick);
+});
+
+bestOutput.value = best;
