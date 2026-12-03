@@ -2399,6 +2399,36 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Bếp lửa ở sân cao",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Người tới không thay được người nghỉ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Vết nước dưới chân chống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Lượt cuối dưới mái chờ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Lời hỏi ở phía phải",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Đường cao còn một lượt",
+        "arc": "arc-12"
       }
     ]
   }
