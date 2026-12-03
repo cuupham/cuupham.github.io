@@ -2610,6 +2610,66 @@ export const STORY_INFO = {
         "soChuong": 380,
         "tieuDe": "Phần ghế còn để trống",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Lời được hỏi tại chỗ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Căn cứ trước lời quyết",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Bà Sồi không nhận một gương mặt",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Dấu lệnh không biết cầm kiếm",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Bánh mềm để nguội một chút",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Hai lời xin ở cuối phiên",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Nghiêm nhận phần tên mình",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Lời quyết ở ngoài khay kiếm",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Chiếc ghế Lưu không nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Cất bìa phiên xét",
+        "arc": "arc-13"
       }
     ]
   }
@@ -2627,4 +2687,4 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
