@@ -12,3 +12,18 @@ export const CHUONG = {
     "Đứa bé đánh rơi cơm đuổi kịp họ gần trạm đò. Nó đưa Miên một gói muối nhỏ, bảo bà gánh cá gửi để sát trùng. Trong muối có nửa thẻ còn lại, ghép đúng chữ bảy và một vết dao cắt chéo. Mặt sau ghi ngày mười hai tháng Chạp, năm trước trận vỡ bờ. Lưu đếm trên đầu ngón tay là chín năm. Nghiêm sửa: đã bước sang năm thứ mười, vì năm đó lịch triều đổi sau lễ đăng vị. Ông nhận gói muối, hỏi đứa bé tên gì. Nó đáp tên Nứa, rồi nhìn cánh tay bị thương của Lưu: “Người áo nâu không phải phu. Hắn chưa từng gánh nổi một bao cá.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm nghiêng chén trà xuống mặt ván, người áo nâu cầm móc hàng dừng lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

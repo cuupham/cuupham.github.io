@@ -12,3 +12,18 @@ export const CHUONG = {
     "Buổi chiều, Nghiêm cho Lưu tập bước lùi với bát nước đặt trên lòng bàn tay trái. Cậu chỉ được đi trong sân, không cầm kiếm. Miên ghi mức sưng lên vải băng, hẹn sáng mai xem lại. Khi ánh nắng rút khỏi vạch phấn, Nứa chạy vào đưa một mái chèo nhỏ bằng gỗ thừa. Nó nhặt ở chỗ người áo nâu ngủ. Trong cán có mẩu giấy cuộn, chỉ viết: “Bảy ngày đủ đốt hết sổ.” Nghiêm đặt bát xuống, nhìn về trạm đò đang nổi khói bếp. Lưu không đợi lệnh đã xỏ dép, nhưng lần này cậu lấy theo chiếc mõ báo cháy thay cho thanh kiếm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu tập bước lùi với bát nước trên lòng bàn tay trái, nắng rút khỏi vạch phấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

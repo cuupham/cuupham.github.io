@@ -12,3 +12,18 @@ export const CHUONG = {
     "Khi mọi người ra về, Lưu hỏi thẳng thầy từng biết gì về đội hộ kiếm. Nghiêm đưa bàn tay phải đặt lên bàn; từ ngón giữa đến cổ tay có vệt sẹo chìm như sợi dây dưới da. “Ta biết thứ họ hộ tống không phải muối. Ta chưa biết ai đổi người trên đò.” Ông nhìn cậu rồi nói thêm: “Và ta đã im lặng quá lâu.” Lưu muốn hỏi thanh kiếm nào quan trọng đến thế, nhưng ngoài cửa đã có tiếng vó ngựa. Viên tuần bến dán giấy gọi nhà Thu Thủy lên công đường, với lý do tàng giữ binh khí liên quan đến một cái chết chưa rõ căn nguyên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghiêm tháo đốc cá, cuộn lụa dầu hiện mười bảy tên trước mặt nhân chứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
