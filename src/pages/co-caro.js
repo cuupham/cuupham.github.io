@@ -349,5 +349,21 @@ soundButton.addEventListener('click', () => {
   if (soundEnabled) beep(560);
 });
 
+const boardScroller = document.createElement('div');
+boardScroller.className = 'co-caro-board-scroll';
+const panHint = document.createElement('p');
+panHint.className = 'co-caro-pan-hint';
+panHint.id = 'co-caro-pan-hint';
+panHint.textContent = 'Vuốt bàn cờ hoặc dùng phím mũi tên để cuộn.';
+boardElement.parentElement.before(panHint);
+boardElement.before(boardScroller);
+boardScroller.append(boardElement);
+boardElement.setAttribute('aria-describedby', 'co-caro-pan-hint game-hint');
+
 buildBoard();
+const cellSize = cells[0].offsetWidth;
+boardScroller.scrollTo(
+  Math.round((boardElement.offsetWidth - boardScroller.clientWidth) / (2 * cellSize)) * cellSize,
+  Math.round((boardElement.offsetHeight - boardScroller.clientHeight) / (2 * cellSize)) * cellSize,
+);
 renderStats();

@@ -19,6 +19,7 @@ const directions = {
 
 const game = document.querySelector('.do-min');
 const board = game.querySelector('#board');
+const boardScroller = board.parentElement;
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const start = game.querySelector('#start');
@@ -40,6 +41,60 @@ let touchPress;
 let suppressClick = false;
 let soundEnabled = true;
 let audio;
+
+const panNav = document.createElement('div');
+panNav.className = 'mine-board-nav';
+panNav.setAttribute('role', 'group');
+panNav.setAttribute('aria-label', 'Cuộn bàn dò mìn');
+panNav.hidden = true;
+const visibleColumns = document.createElement('span');
+visibleColumns.setAttribute('aria-live', 'polite');
+
+function makePanButton(label, symbol, direction) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = symbol;
+  button.setAttribute('aria-label', label);
+  button.setAttribute('aria-controls', board.id);
+  button.addEventListener('click', () => {
+    if (button.getAttribute('aria-disabled') === 'true') return;
+    const step = columnStep();
+    const columnsPerPan = Math.max(1, Math.floor(boardScroller.clientWidth / step) - 1);
+    boardScroller.scrollLeft = (Math.round(boardScroller.scrollLeft / step) + direction * columnsPerPan) * step;
+  });
+  return button;
+}
+
+const panLeft = makePanButton('Xem các cột bên trái', '←', -1);
+const panRight = makePanButton('Xem các cột bên phải', '→', 1);
+panNav.append(panLeft, visibleColumns, panRight);
+boardScroller.parentElement.before(panNav);
+
+function columnStep() {
+  return cells[1].button.offsetLeft - cells[0].button.offsetLeft;
+}
+
+function updatePanNav() {
+  const { clientWidth, scrollWidth, scrollLeft } = boardScroller;
+  const travel = scrollWidth - clientWidth;
+  panNav.hidden = travel <= 0;
+  if (panNav.hidden) return;
+
+  const step = columnStep();
+  const total = levels[level].columns;
+  const { offsetLeft: inset, offsetWidth: cellWidth } = cells[0].button;
+  const first = Math.max(1, Math.ceil((scrollLeft - inset) / step) + 1);
+  const last = Math.min(total, Math.floor((scrollLeft + clientWidth - inset - cellWidth) / step) + 1);
+  const label = `Cột ${first}–${last} / ${total} · Vuốt để cuộn bàn`;
+  if (visibleColumns.textContent !== label) visibleColumns.textContent = label;
+  panLeft.setAttribute('aria-disabled', String(scrollLeft <= 0));
+  panRight.setAttribute('aria-disabled', String(scrollLeft >= travel - 1));
+}
+
+boardScroller.addEventListener('scroll', updatePanNav, { passive: true });
+const boardResize = new ResizeObserver(updatePanNav);
+boardResize.observe(boardScroller);
+boardResize.observe(board);
 
 function beep(frequency, duration = 0.08) {
   if (!soundEnabled) return;
@@ -130,7 +185,8 @@ function resetBoard() {
     return cell;
   });
   board.replaceChildren(fragment);
-  board.parentElement.scrollLeft = 0;
+  boardScroller.scrollTo(0, 0);
+  updatePanNav();
 }
 
 function renderCell(cell, state) {

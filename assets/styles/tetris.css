@@ -15,7 +15,7 @@
 }
 
 /* Bàn 10×20 hẹp hơn các game khác nên thu khung game lại cho cân đối. */
-.game { width: min(100%, 24rem); }
+.game:has(.tetris-play-area) { width: min(100%, 24rem); }
 
 .tetris-play-area {
   justify-items: center;
@@ -46,6 +46,48 @@
 }
 #hard-drop:hover { border-color: var(--accent); }
 #hard-drop:active { background: var(--line); }
+
+@media (max-width: 47.99rem), (pointer: coarse) {
+  .game:has(.tetris-play-area) {
+    --tetris-controls-top: 4.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .tetris-play-area { order: 1; }
+  .tetris-play-area ~ :not(#direction-pad, .game-actions:has(#hard-drop)) { order: 2; }
+  .tetris-play-area .game-overlay { padding-block-end: calc(var(--space-2) + var(--touch)); }
+
+  #direction-pad {
+    grid-template: var(--touch) / repeat(4, var(--touch));
+    margin: 0;
+    padding-bottom: var(--space-1);
+    background: var(--paper);
+  }
+
+  #direction-pad button { grid-column: auto; }
+
+  .game-actions:has(#hard-drop) {
+    justify-content: center;
+    margin: 0 0 var(--space-1);
+    padding-bottom: var(--space-1);
+    background: var(--paper);
+  }
+
+  #direction-pad:not(:disabled),
+  .game:has(#direction-pad:not(:disabled)) .game-actions:has(#hard-drop) {
+    position: sticky;
+    z-index: 1;
+  }
+
+  #direction-pad:not(:disabled) { top: var(--tetris-controls-top); }
+  .game:has(#direction-pad:not(:disabled)) .game-actions:has(#hard-drop) {
+    top: calc(var(--tetris-controls-top) + var(--touch) + var(--space-1));
+  }
+}
+
+@media (max-width: 48rem) {
+  .game:has(.tetris-play-area) { --tetris-controls-top: 3.75rem; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .game-overlay { transition: none; }
