@@ -223,6 +223,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 118–119, chương 236–240",
       "suKien": "Đoàn chuyển qua hành trình được cấp trong tổng khí sáu giờ, báo giữ khi đầu nhận cần kiểm đường; sau xác nhận hiện trường mới tiếp tục, nối nguồn và kiểm khí đạt trước hết giới hạn. Bàn giao đủ 798 người trên chín toa, hai kiện còn do đoàn giữ. An và Lụa hoàn tất kỳ ở trả trước hạn 118 tới hết 124 với hỗ trợ, giờ nghỉ và nguồn riêng được nhận; An giữ lịch học. Kiểm giao phát hiện bản kê thiếu dòng nhận cả hai kiện, giữ hàng và sửa đúng người nhận trước bàn giao. Chương 240 đội cảng nhận đủ hai kiện bốn món cho kho chung, trả xác nhận về người mua; đoàn quyết toán phần chở thực, giữ hẹn giao hàng đầu tiên. Kha và An có cuộc gặp ngắn được phép sau lớp, cô ở lại theo lựa chọn của mình, không lên tàu; khay riêng chưa mua, nợ tổ nước còn mở."
+    },
+    {
+      "moc": "Ngày 120–122, chương 241–245",
+      "suKien": "Đối quyết toán chở đã khép với nợ tổ nước còn mở, hỏi lại người có quyền nhận. An dùng tiền riêng thực nhận mua khay hứng quanh chậu, tự chọn và kiểm cách lau, không thuộc hàng kho chung. Trước hạn 121 đoàn thanh toán bến, nguồn, nước, bữa cho 798 người và chín toa tới hết 124 bằng quỹ thực; không có phép chạy. Kiểm bảo quản sáu phôi 240 kg, thay lớp bọc ngoài đúng phạm vi, không cắt thử hay xuất. Bản ủy nhiệm được xác minh: kho trung chuyển nhận thay riêng phần tổ nước, không xóa nợ dụng cụ khác; yêu cầu đệm kín còn cần chốt quy cách và kiểm nguồn, mới hỏi kho cảng, chưa mua hay dành dự phòng."
+    },
+    {
+      "moc": "Ngày 122–124, chương 246–250",
+      "suKien": "Lụa chọn ưu tiên hỏi phần tổ nước, giữ nghĩa vụ dụng cụ cá nhân chưa đổi, từ chối công tìm hàng đụng lịch nghỉ. Kho cảng không có đệm kín đủ hồ sơ, hàng nhìn vừa không được nhận thay; nhóm gửi phương án hỏi chế tạo từ phôi dự phòng, chưa cấp phôi. Trước hạn 124 đoàn trả sinh hoạt và bến 798 người chín toa tới hết 127 bằng nguồn thực; An và Lụa xét sớm, thanh toán phần ở riêng tới hết 130 với lịch nghỉ, học và hỗ trợ được nhận, không cam kết lương tương lai. Nơi nhận quy cách chỉ đồng ý xem xét khả năng chế tạo theo hồ sơ: cần chứng minh nguồn phôi, phần dự phòng phải giữ và phép cấp của đoàn; chưa đơn chế tạo, chưa mẫu, chưa vật tư rời kho, nợ tổ nước còn nguyên. An không bị gọi về, khay đã mua dùng đúng việc, đoàn vẫn đứng bến cảng."
     }
   ],
   "quanHe": [
@@ -1828,5 +1836,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Khoản nợ của đường vòng",
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Thứ không nằm trong tiền chở",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Một chiếc khay do con mang về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Dấu cũ, nơi nhận mới",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Vết nâu không phải lời kết",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Người được nhận thay",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Phần bà chưa giao cho ai",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Vòng vừa mà hồ sơ không vừa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Ba ngày không mọc thêm lõi lọc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Căn phòng không trả bằng lời hứa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Trang phải để mọi người cùng thấy",
+        "arc": "arc-09"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
