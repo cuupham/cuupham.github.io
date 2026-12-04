@@ -307,6 +307,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 189–191, chương 341–345",
       "suKien": "Chủ hàng xác định cửa và điều kiện nhận lại, không hứa chiều chở. Ca 190 loại phương án mang cả bồn và bơm vì che chỗ thao tác khóa, hoàn tất bản chia lượt với kiểm thực hiện còn bắt buộc; không thêm toa hay cấp quyền chạy. Tín yêu cầu giữ khả năng cấu hình thu hồi cùng chỗ chờ hàng được phép. Trước hạn 192 trả riêng bến/sinh hoạt và phòng/chăm nom tới hết 198 từ tiền thực nhận. Sau đó trả đơn vật tư đúng bản, lắp và kiểm cho ca 193; chưa thuê, chất hay chạy. An giữ giờ học và địa chỉ, Lụa giữ giới hạn tay và yêu cầu dụng cụ riêng."
+    },
+    {
+      "moc": "Ngày 193–197, chương 346–350",
+      "suKien": "Ca lắp dừng vì lỗ bộ gá cung cấp không khớp điểm nhận trên bản; không khoan hay ép. Bên cung cấp nhận lỗi, đổi đúng chi tiết và chịu công khắc phục theo đơn. Kiểm lắp và đánh giá cấu hình từng lượt đã có trách nhiệm xác nhận; giới hạn tốc độ, gia tốc, phanh và dừng theo bản mới, không dùng biên cũ. Hợp đồng thuê và hai chiều vận chuyển có chỗ giữ hàng chưa vận hành, điều kiện thu hồi, ca nhận lại và tiền thực trả từ quỹ tự nguyện đúng mục đích, tách khỏi sinh hoạt đã trả tới hết 198. Ngày 197 chủ hàng giao bồn rỗng theo ca chất đã duyệt vào toa công vụ đứng bến; khóa chằng kiểm đạt, bơm vẫn ở kho, chưa chạy tàu hay lắp dùng, chưa thêm người cư trú. Chín toa, 800 người, dự phòng 236,44 kg, nhánh phụ cách ly giữ nguyên."
     }
   ],
   "quanHe": [
@@ -2566,6 +2570,36 @@ export const STORY_INFO = {
         "id": "chuong-345",
         "soChuong": 345,
         "tieuDe": "Hai biên tiền trước một kiện hàng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Lỗ không khớp thì dừng tay",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Ca chờ không phải ca nợ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Bản tải dành cho đúng lượt",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Giá của việc còn có thể quay về",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Bồn rỗng trên toa đứng yên",
         "arc": "arc-12"
       }
     ],
