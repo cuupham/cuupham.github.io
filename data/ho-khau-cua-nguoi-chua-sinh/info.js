@@ -54,6 +54,16 @@ export const STORY_INFO = {
       "id": "lieu",
       "ten": "Liễu",
       "vaiTro": "Người vá ô, cư trú dãy sát bến xe cũ; tự giới hạn phạm vi khảo sát và lời khai"
+    },
+    {
+      "id": "duyen",
+      "ten": "Duyên",
+      "vaiTro": "Công nhân đóng gói bánh, thuê phòng số tám hẻm Mái Tôn; tự yêu cầu kiểm hiện trạng nơi ở"
+    },
+    {
+      "id": "thoa",
+      "ten": "Thoa",
+      "vaiTro": "Thợ là xưởng giặt, dùng bếp chung với Duyên; tự giới hạn và quyết định việc dùng lời chứng"
     }
   ],
   "timeline": [
@@ -156,6 +166,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 100–102, chương 116–120",
       "suKien": "Miên nói rõ bản kê khai sai với Túc, chưa xin sửa hay nhận lời đồng ý thay em. Kiểm độc lập hiện trạng Liễu, nhận xác nhận trong phạm vi khu khảo sát; vận hành cho nối đúng mục phòng và thẻ, kiểm lượt dùng thật trước hết kỳ giấy tạm. Túc giữ đường hỏi riêng."
+    },
+    {
+      "moc": "Ngày 103–107, chương 121–125",
+      "suKien": "Túc niêm yết giờ hộp mẫu, thử lịch gặp tự nguyện; Miên nhận hướng dẫn cá nhân, chưa xin sửa quan hệ. Duyên nộp yêu cầu kiểm phòng; Thoa tự giữ nháp và hỏi phạm vi dùng lời, bản ảnh bất lợi chưa được đối nguồn."
+    },
+    {
+      "moc": "Ngày 108–112, chương 126–130",
+      "suKien": "Thoa tự nộp lời giới hạn rồi xin ngừng dùng sau khi mất lượt đổi ca, chưa rõ quan hệ nhân quả. Nơi xét đánh dấu ngừng dựa lời ấy, sửa suy luận rút lời thành khai sai; nguồn ảnh được đối và lịch kiểm độc lập phòng Duyên được giao, chưa có kết luận cư trú."
     }
   ],
   "quanHe": [
@@ -1027,5 +1045,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Mạng người gọi tên",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Giờ mở chiếc hộp trống",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Câu hỏi không có người ký thay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Cái tên ở mặt sau mẫu trống",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Buổi gặp không mượn chiếc ghế",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Người nhìn thấy bếp sáng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Phần lời tự mang tới",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Ca đổi không còn tên",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Bữa tối không đổi lấy lời",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Bóng cửa trong một lần chụp",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Chỗ trống vẫn được để lại",
+        "arc": "arc-05"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
