@@ -1313,6 +1313,36 @@ export const STORY_INFO = {
         "soChuong": 165,
         "tieuDe": "Đường về có điều kiện",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Một buổi không mang sơ đồ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Chữ ký không đi cùng thùng hàng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Khi người có quyền chưa trả lời",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Lối vào từ phía bên kia",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Ngày mai chưa phải ca trực",
+        "arc": "arc-06"
       }
     ],
     "trangThai": TRANG_THAI.DANG_RA
