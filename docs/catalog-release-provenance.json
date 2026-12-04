@@ -642,5 +642,12 @@
       "tetris.html",
       "games/tetris.html"
     ]
+  },
+  "mua-mua-duoc-dau-gia": {
+    "releasedAt": "2026-12-04",
+    "paths": [
+      "data/mua-mua-duoc-dau-gia/info.js"
+    ],
+    "source": "owner-authorized bootstrap publication date, brief 20261204-232631; local branch, not yet integrated"
   }
 }
