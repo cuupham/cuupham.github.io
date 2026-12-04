@@ -203,6 +203,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 128–132, chương 146–150",
       "suKien": "Thoa giữ riêng câu hỏi chưa được trả đủ về giờ đổi; Túc sửa giới hạn trợ giúp và nhận việc bỏ hẹn. Kiểm bản hiện hành tại đầu mối rà, Duyên tự nhận kết quả, không tái dùng lời đã rút. Định chọn hỏi hướng dẫn hỗ trợ hữu hạn, chưa giao quyền đại diện."
+    },
+    {
+      "moc": "Ngày 135–136, chương 151–155",
+      "suKien": "Định tự hỏi hướng dẫn công khai, tách trợ giúp khỏi ký thay; thử đường có điểm dừng, chưa tự về một mình. Túc giữ buổi đọc; bàn giao công vụ dừng sửa nguồn phân ca cũ và được kiểm độc lập."
+    },
+    {
+      "moc": "Ngày 137–141, chương 156–160",
+      "suKien": "Định giữ sinh hoạt riêng, xin và nhận bản trích liên hệ cá nhân; thử phân giấy chờ với giấy đã làm. Tự nộp câu hỏi về nhận thư khi vắng nhà, chưa đổi địa chỉ hay chọn người đại diện; câu trả lời còn chờ."
     }
   ],
   "quanHe": [
@@ -1294,6 +1302,36 @@ export const STORY_INFO = {
         "id": "chuong-155",
         "soChuong": 155,
         "tieuDe": "Người nhận ca đọc từ dòng đầu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Chiếc rèm ông tự chọn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Địa chỉ dưới nét gạch",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Bản trích không mở ngăn niêm",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Phong bì thử không có người nhận hộ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Giấy nhận mang về đúng cửa",
         "arc": "arc-06"
       }
     ],
