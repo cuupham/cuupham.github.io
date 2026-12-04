@@ -63,6 +63,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 5, chương 16–20",
       "suKien": "Đầu dò mắc mép máng, tổ ga gỡ theo lối bảo dưỡng; trả máy nguyên sau kiểm, chỉ có dữ liệu đường đi-về phía ga; đoàn chuyển nội bộ tới đường bảo dưỡng trong chế độ kéo cũ, chia chỗ nghỉ giữa tàu và khu chờ đủ 800 người; lương thực ba ngày đã cấp hết, sáng ngày 6 cần thương lượng việc đổi bữa và bến"
+    },
+    {
+      "moc": "Ngày 6, chương 21–25",
+      "suKien": "Nhóm tự nguyện ký ứng đủ bữa sáng, trả hết bằng công kho thực nhận; lưu đường bảo dưỡng tới hết ngày 7 có phí điện; mua bản thiết kế cũ, xin chẩn đoán đầu nhận, chưa có trả lời hay phép chạy tuyến phụ"
     }
   ],
   "quanHe": [
@@ -294,6 +298,36 @@ export const STORY_INFO = {
         "id": "chuong-20",
         "soChuong": 20,
         "tieuDe": "Bản đồ có đường quay về",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Bữa sáng chưa có trong hợp đồng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Phần mềm ở đáy nồi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Ngày ghi trên bản vẽ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Chiếc bánh xe đứng lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Dòng nợ được gạch",
         "arc": "arc-01"
       }
     ],
