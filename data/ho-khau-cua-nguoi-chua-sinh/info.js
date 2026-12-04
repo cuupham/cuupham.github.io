@@ -339,6 +339,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 315–319, chương 341–345",
       "suKien": "Đối nguồn mẫu chuyển kèm, nhận và kiểm đường xét hiện trạng riêng tại nơi dùng; yêu cầu bổ sung cũ chưa phát hành được xử lý, Nghi chưa có kết quả đổi nơi ở. Định nhận giải thích phạm vi nhận tin, chưa trao quyền."
+    },
+    {
+      "moc": "Ngày 320–324, chương 346–350",
+      "suKien": "Nghi nhận kết quả đổi nơi ở hiện hành và kiểm bản dùng, không nối suất dự kiến; dịch vụ còn đường xét riêng, giờ mất chưa bù. Định tự chọn hỏi một thông báo cụ thể, Miên nhận phạm vi đọc hữu hạn; Túc thử hộp bìa, không nhận việc quầy."
     }
   ],
   "quanHe": [
@@ -2612,6 +2616,36 @@ export const STORY_INFO = {
         "id": "chuong-345",
         "soChuong": 345,
         "tieuDe": "Bản đọc ở cuối đường",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Những đêm không có người đứng cạnh",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Ghế để người bận đứng dậy",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Tờ giấy tìm được cửa bên",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Khi gọi lại không có người nghe",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Đặt sách lên chỗ khô",
         "arc": "arc-12"
       }
     ],
