@@ -351,6 +351,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 236–240, chương 396–400",
       "suKien": "Khép phương án nơi ở có trợ giúp của Lụa sau khi đầu thực nhận đủ ca, thanh toán và đối bù tới hết ngày 246; chưa chuyển đồ hay nhận dụng cụ cũ. Trước hạn 240, thanh toán riêng sinh hoạt đoàn, thiết bị trong năng lực đang phục vụ, nguồn, thu hồi có điều kiện và vùng nhận tới hết ngày 246. Đối từng lựa chọn cư trú và nhu cầu chưa chốt, không dùng danh sách làm đồng ý. Kha nhận phương án bàn sửa nhỏ có điều kiện bằng tiền riêng tới hết ngày 246, chưa nhận mặt bằng thực hay dỡ tàu. An nhận căn theo kiểm trạng thái, chìa khóa và biên giao thực, tự chuyển túi theo lối được nhận; không được ghi là đã chuyển cả đoàn."
+    },
+    {
+      "moc": "Ngày 246, chương 411–415",
+      "suKien": "Đối đủ nơi nhận thực và trách nhiệm tiếp cho tám trăm người; kết thúc hộ tống, ngừng vận hành sau kiểm nhánh cấp thực. Kha trả riêng kỳ bàn nguội tới hết ngày 252 và phần vật liệu được đối quyền; ca có phép cô lập, chống giữ rồi tháo tấm đầu, bảo toàn cụm ghép cùng đồ vay."
+    },
+    {
+      "moc": "Ngày 246, chương 416–420",
+      "suKien": "Nhận vật liệu tàu đã phân loại qua đường công vụ, làm xưởng nguội nhỏ cạnh nơi An tự chọn; các cụm còn lại giao đầu tháo dỡ có quyền cùng trách nhiệm rõ. Đồ vay giữ nguyên danh mục và quyền đòi, Lụa giữ yêu cầu dụng cụ riêng. Kha nhận xưởng trong phạm vi, không lấy lại chứng chỉ chạy tàu. Cổng chuyển cũ ngừng vĩnh viễn theo lịch đã ban hành, nguồn sinh hoạt độc lập còn giữ; Uyên không trở lại. Đoàn định cư tại vành đai đã khảo sát theo từng nơi nhận và lựa chọn cư trú; An ở căn riêng, Kha không gọi con lên tàu."
     }
   ],
   "quanHe": [
@@ -647,7 +655,7 @@ export const STORY_INFO = {
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
   },
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "tap2": {
     "id": "tap-2",
     "tenTap": "Tập 2 · Ga còn một ca điện",
@@ -3015,8 +3023,68 @@ export const STORY_INFO = {
         "soChuong": 410,
         "tieuDe": "Bảng còn những dòng phải giữ",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Những người không đi chung cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Tiếng máy được phép dừng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Một tấm biển vừa sức",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Bên ngoài vạch vàng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Tấm đầu tiên rời tàu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Đường dành cho một chiếc xe",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Cái nôi không đem làm chân bàn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Nhận một việc vừa bàn tay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Giọng nói ở đúng chỗ cũ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Xưởng cạnh nơi con ở",
+        "arc": "arc-14"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
