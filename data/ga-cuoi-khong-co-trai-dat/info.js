@@ -107,6 +107,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 29–32, chương 71–75",
       "suKien": "Đối đầu nối khác đời, mua bộ chuyển đúng mã bằng công kho thực nhận; giữ sinh hoạt tới hết ngày 32 độc lập tiền kiểm toa. Tổ ga ghép và kiểm tĩnh đạt cấu hình, chưa cho kéo; toa chưa bàn giao, biên chạy chín toa chưa được nhận."
+    },
+    {
+      "moc": "Ngày 32–35, chương 76–80",
+      "suKien": "Diễn tập dừng mất liên lạc, sửa vị trí quan sát rồi thử lại; kiểm khí và thử kéo ngắn nội bộ dưới giám sát đạt. Nhận toa công vụ với nhánh phụ cách ly, 800 người trên chín toa, biên 8% chỉ trong cấu hình và đường kiểm được cấp; chưa phép cổng. Sinh hoạt đã trả tới hết ngày 36."
     }
   ],
   "quanHe": [
@@ -683,6 +687,36 @@ export const STORY_INFO = {
         "id": "chuong-75",
         "soChuong": 75,
         "tieuDe": "Tiếng chốt sau cùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Bậc lên chưa mở",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Khoảng im ở đầu dây",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Người đứng ở giữa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Đoạn đường đủ để dừng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Tên ghi trên ngăn tủ",
         "arc": "arc-03"
       }
     ],
