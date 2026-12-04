@@ -1,0 +1,32 @@
+export const CHUONG = {
+  "id": "chuong-417",
+  "soChuong": 417,
+  "tieuDe": "Bản còn khóa ở đầu kia",
+  "arc": "arc-14",
+  "noiDung": [
+    "“Ở đây vẫn khóa.” Người kiểm ca sau đọc qua máy, khiến Miên đặt tờ tổng hợp xuống. Suốt hai ngày, các đầu giữ nghĩa vụ đã gửi xác nhận cập nhật theo quyết định; đường tra trả lời dân tại một nơi vẫn hiện quyền tương lai bị ràng buộc. Bảng cuối chưa được phép rời bàn.",
+    "Cô hỏi số bản và thời điểm tra.",
+    "Người bên kia mở từ đường của mình lần nữa, không dùng ảnh chụp đầu cập nhật gửi. Số bản hiện dùng là bản trước quyết định, dù đường nguồn của đơn vị đã thay đúng.",
+    "“Chúng tôi mới kiểm ở nơi ghi,” đầu giữ việc nhận lỗi.",
+    "“Cần kiểm cả nơi người khác hỏi được.”",
+    "Họ giữ trạng thái chưa hoàn tất của đầu ấy trên bảng. Một bản in báo xong chuẩn bị phát được dừng lại; không có hộ nào phải quay về xin người làm chứng xác nhận rằng máy đang dùng bản cũ.",
+    "Người phụ trách vận hành nhận thay đúng bản theo quyền được giao. Miên không được vào sửa giúp cho nhanh. Cô giữ số hồ sơ nghiệp vụ, đối căn cứ chuyển và thời điểm, để người kiểm độc lập còn lần được đường lỗi.",
+    "Đến cuối lượt, đầu trả lời dân dùng bản mới.",
+    "“Gửi ảnh màn hình là được chưa?” người cập nhật hỏi.",
+    "Người kiểm yêu cầu ca kế tra lại từ lối nhận câu hỏi, đối trạng thái quyền với quyết định và bản nguồn. Nếu chưa xong trước giờ tổng hợp, họ sẽ báo chậm đúng chỗ; lịch công bố không phải căn cứ ký đạt.",
+    "Miên nhận phần bàn giao rồi nghỉ. Khi quay lại, cô thấy số kiểm của ca sau ở cạnh hàng từng lỗi, không phải tên mình được viết thêm như người bảo đảm.",
+    "Đường tra ấy đã trả đúng kết quả.",
+    "Tổ giám sát đối đủ đầu giữ trong danh mục toàn thành đã kiểm, cả phụ lục bổ sung và những dòng từng đứng riêng. Số đang thi hành, số đã kiểm và số trả về phải khớp, không được bỏ hàng vì đổi mã hay đổi đơn vị giữ.",
+    "Không còn khoản quyền tương lai nào trong danh mục bị để lại ở ô chờ. Các đầu nhận thi hành và nơi kiểm độc lập xác nhận giải phóng đúng phạm vi; lịch sử vẫn giữ để người bị ảnh hưởng hỏi lại, không bị xóa trắng cùng ràng buộc.",
+    "“Công nợ ngân sách vẫn theo bảng kia,” đầu nguồn nhắc.",
+    "“Giữ cả bảng kia khi công bố,” người phụ trách đáp.",
+    "Các nơi vận hành sổ cư trú gửi phần xác nhận đủ điều kiện theo quy chế đã ban hành, hoàn tất những đầu mở sau. Hồ sơ đang chờ chứng cứ vẫn phải được xét; sổ mới không cần vay một suất chưa sinh để cấp quyền cho người đang ở thật.",
+    "Bản công khai được duyệt, đối với bản thực dùng và nơi nhận, chỉ nêu tổng hợp thuộc phạm vi công bố. Phần ngân sách nhiều năm giữ lịch, người chịu nguồn, kiểm độc lập và cách xử lý khi thiếu; không ai được đưa một khoản vay quyền khác vào chỗ thiếu ấy.",
+    "Một người ở đầu mở sau thử nhận yêu cầu còn thiếu chứng cứ, ghi phần cần xác minh và trả số theo dõi đúng đường. Người kiểm xem cả trường hợp ấy, không chỉ những hồ sơ đã đủ để cấp. Chưa có kết quả cho mọi nhà không còn đồng nghĩa cánh cửa chưa được mở.",
+    "Miên đọc xong trang thuộc phần mình, đưa lại.",
+    "“Cô không muốn giữ một bản à?” Bách hỏi.",
+    "“Tôi giữ bản được giao. Bản người dân hỏi phải ở chỗ họ tìm được.”",
+    "Ông kiểm điểm niêm yết và đường nhận câu hỏi bằng người đang trực, rồi đóng phần tổng hợp sau khi có xác nhận. Công trả cho lượt sửa bản và kiểm ca sau được ghi đúng; báo cáo đã chậm, dấu chậm không bị sửa ngược thành đúng giờ.",
+    "Ra khỏi quầy, Miên đi theo thẻ đường. Đến ngã quen, cô vẫn phải dừng đọc; không có điều gì trong những con số vừa khớp chữa bàn tay hay trí nhớ của cô. Nhưng người sau cô có thể mở sổ, nhận việc và trả lời bằng căn cứ còn ở đó. Cô cất thẻ, đi tiếp khi đã biết hướng về, để chiếc bàn cho ca không cần cô đứng cạnh."
+  ]
+};
