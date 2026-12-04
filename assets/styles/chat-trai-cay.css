@@ -1,5 +1,4 @@
 .chat-trai-cay-game { width: min(100%, 40rem); }
-.chat-trai-cay-game .game-hint { display: block; }
 
 .chat-trai-cay-board canvas {
   display: block;
@@ -7,11 +6,6 @@
   height: auto;
   min-height: 13rem;
   background: #153633;
-}
-
-.chat-trai-cay-board[data-phase="playing"] canvas {
-  cursor: crosshair;
-  touch-action: none;
 }
 
 .chat-trai-cay-board canvas:focus-visible {
@@ -115,10 +109,6 @@
   box-shadow: 0 0 .65rem #ffd77d88;
   rotate: -20deg;
   content: "";
-}
-
-@media (min-width: 38rem) {
-  .chat-trai-cay-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @media (pointer: coarse) {

@@ -1,9 +1,4 @@
 .noi-sao-game { width: min(100%, 40rem); }
-.noi-sao-game .game-hint { display: block; }
-
-@media (min-width: 40rem) {
-  .noi-sao-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .noi-sao-game canvas {
   display: block;
@@ -15,11 +10,6 @@
 .noi-sao-game [data-phase="playing"] canvas {
   cursor: pointer;
   touch-action: manipulation;
-}
-
-.noi-sao-game canvas:focus-visible {
-  outline: 3px solid #ffdf9a;
-  outline-offset: -5px;
 }
 
 .noi-sao-game .overlay-panel { gap: var(--space-1); }

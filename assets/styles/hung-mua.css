@@ -1,5 +1,3 @@
-.hung-mua-game .game-hint { display: block; }
-
 .hung-mua-area {
   --bucket-rim: 86%;
   border: 1px solid var(--arcade-grid);
@@ -15,24 +13,12 @@
     linear-gradient(#13273e, var(--arcade));
 }
 
-.hung-mua-field:focus-visible {
-  outline: 2px solid var(--arcade-head);
-  outline-offset: -3px;
-}
-
 .hung-mua-area[data-phase="playing"] .hung-mua-field { touch-action: none; }
 
 .hung-mua-drops {
   position: absolute;
   inset: 0 0 auto;
   height: var(--bucket-rim);
-  pointer-events: none;
-}
-
-.hung-mua-drop,
-.hung-mua-bolt,
-.hung-mua-bucket {
-  position: absolute;
   pointer-events: none;
 }
 
@@ -115,7 +101,3 @@
 .hung-mua-cover .hung-mua-drop:nth-child(2) { top: 38%; left: 54%; }
 .hung-mua-cover .hung-mua-bolt { top: 58%; left: 77%; }
 .hung-mua-cover .hung-mua-bucket { height: 26%; }
-
-@media (min-width: 32rem) {
-  .hung-mua-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}

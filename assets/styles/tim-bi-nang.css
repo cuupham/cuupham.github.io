@@ -1,14 +1,5 @@
-.tim-bi-nang-game .game-hint { display: block; }
-
 .tim-bi-nang-hud {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
-}
-
-.tim-bi-nang-board {
-  padding: var(--space-2);
-  border: 1px solid var(--line);
-  border-radius: var(--panel-radius);
-  background: var(--surface);
 }
 
 .tim-bi-nang-scale {
@@ -92,14 +83,6 @@
   .tim-bi-nang-pan { transition: transform .2s ease; }
 }
 
-.tim-bi-nang-scale-status,
-.tim-bi-nang-answer-hint,
-.tim-bi-nang-game .tim-bi-nang-status,
-.tim-bi-nang-history {
-  color: var(--muted);
-  font-size: var(--font-sm);
-}
-
 .tim-bi-nang-scale-status { margin-block: var(--space-1) var(--space-2); }
 .tim-bi-nang-answer-hint { margin-block: 0 var(--space-2); }
 
@@ -173,12 +156,6 @@
   background: #ffe08a;
 }
 
-.tim-bi-nang-ball:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-.tim-bi-nang-board button:disabled { opacity: .5; cursor: default; }
 .tim-bi-nang-board .button--secondary {
   border-color: var(--line);
   background: var(--surface);

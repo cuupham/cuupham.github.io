@@ -8,8 +8,6 @@
   --ball-blue: #82baff;
 }
 
-.xep-bong-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.xep-bong-game .xep-bong-hint { display: block; }
 .xep-bong-area { background: var(--arcade); color: var(--cover-letter-color); }
 
 .xep-bong-board {

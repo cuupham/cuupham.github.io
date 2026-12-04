@@ -1,5 +1,4 @@
 .nhay-day-game { width: min(100%, 38rem); }
-.nhay-day-game .game-hint { display: block; }
 .nhay-day-game .hud-best output { font-size: 1rem; }
 
 .nhay-day-board {
@@ -34,7 +33,6 @@
 
 .nhay-day-feedback:empty { display: none; }
 .nhay-day-game .game-actions .button { min-width: 8rem; touch-action: manipulation; }
-.nhay-day-game .game-actions .button:disabled { opacity: .55; cursor: default; }
 
 .game-thumb:has(.nhay-day-cover) {
   background:
@@ -48,8 +46,6 @@
   width: 65%;
   aspect-ratio: 2 / 1;
 }
-
-.nhay-day-cover i { position: absolute; display: block; }
 
 .nhay-day-cover i:nth-child(1) {
   inset: 4% 11% 17%;

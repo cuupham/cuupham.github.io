@@ -1,5 +1,4 @@
 .tim-chu-game { width: min(100%, 48rem); }
-.tim-chu-game .game-hint { display: block; }
 
 .tim-chu-layout {
   display: grid;
@@ -53,13 +52,6 @@
 .tim-chu-cell:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: -4px;
-}
-
-.tim-chu-words {
-  padding: var(--space-2);
-  border: 1px solid var(--line);
-  border-radius: var(--panel-radius);
-  background: var(--surface);
 }
 
 .tim-chu-words h2 {

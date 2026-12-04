@@ -1,7 +1,3 @@
-.oan-tu-ti-hud {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
 .oan-tu-ti-hud .hud-best {
   grid-column: 1 / -1;
   display: grid;
@@ -14,8 +10,6 @@
   font-size: var(--font-sm);
   overflow-wrap: anywhere;
 }
-
-.game-hint.oan-tu-ti-hint { display: block; }
 
 .oan-tu-ti-arena,
 .oan-tu-ti-cover {
@@ -100,12 +94,6 @@
   border-radius: inherit;
   background: var(--arcade-head);
   transform-origin: left;
-}
-
-.oan-tu-ti-choices {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-1);
 }
 
 .oan-tu-ti-choices button {

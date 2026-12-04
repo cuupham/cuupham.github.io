@@ -1,5 +1,4 @@
 .tim-diem-khac-game { width: min(100%, 66rem); }
-.tim-diem-khac-game .game-hint { display: block; }
 
 .tim-diem-khac-board {
   display: grid;
@@ -43,17 +42,6 @@
   touch-action: manipulation;
 }
 
-.tim-diem-khac-board canvas:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-.tim-diem-khac-keys,
-.tim-diem-khac-feedback {
-  color: var(--muted);
-  font-size: var(--font-sm);
-}
-
 .tim-diem-khac-keys { margin: var(--space-1) 0 0; }
 .tim-diem-khac-game .tim-diem-khac-feedback { min-height: 1.6em; }
 
@@ -92,10 +80,6 @@
   border: .13rem solid #973134;
   border-radius: 50%;
   content: "";
-}
-
-@media (min-width: 38rem) {
-  .tim-diem-khac-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @media (max-width: 39.99rem) {

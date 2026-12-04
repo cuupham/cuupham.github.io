@@ -3,14 +3,6 @@
   --keo-co-ribbon: #ff6477;
 }
 
-.keo-co-game .game-hint { display: block; }
-
-.keo-co-area {
-  border: 1px solid var(--arcade-grid);
-  background: var(--arcade);
-  color: var(--cover-letter-color);
-}
-
 .keo-co-field { padding: var(--space-2) var(--space-2) 0; }
 
 .keo-co-teams {
@@ -143,10 +135,6 @@
 .keo-co-cover i:nth-child(1) { left: 22%; background: var(--arcade-head); }
 .keo-co-cover i:nth-child(2) { left: 47%; background: #ff6477; }
 .keo-co-cover i:nth-child(3) { left: 78%; background: var(--arcade-food); }
-
-@media (min-width: 32rem) {
-  .keo-co-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .keo-co-rope { transition: none; }

@@ -1,10 +1,5 @@
 .hung-sao-game { width: min(100%, 30rem); }
-.hung-sao-game .game-hint { display: block; }
 .hung-sao-hud [data-urgent] { color: var(--accent); }
-
-@media (min-width: 36rem) {
-  .hung-sao-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .hung-sao-sky {
   display: block;

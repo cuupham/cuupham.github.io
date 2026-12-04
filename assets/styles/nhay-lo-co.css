@@ -1,10 +1,5 @@
 .nhay-lo-co-game { width: min(100%, 40rem); }
-.nhay-lo-co-game .game-hint { display: block; }
 .nhay-lo-co-hud .stat-chip { padding-inline: .5rem; }
-
-@media (min-width: 32rem) {
-  .nhay-lo-co-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 @media (max-width: 25rem) {
   .nhay-lo-co-game .game-overlay,

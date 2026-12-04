@@ -1,7 +1,4 @@
 .cau-ca-game { width: min(100%, 42rem); }
-.cau-ca-game .game-hint { display: block; }
-.cau-ca-game .game-actions .button { flex: 1; justify-content: center; }
-.cau-ca-game .game-actions .button:disabled { opacity: .55; cursor: default; }
 
 .cau-ca-pond {
   position: relative;
@@ -186,10 +183,6 @@
 .cau-ca-cover .cau-ca-fish:nth-child(2) { top: 55%; left: 19%; }
 .cau-ca-cover .cau-ca-fish:nth-child(3) { top: 48%; right: 17%; scale: -.84 .84; }
 .cau-ca-cover .cau-ca-fish:nth-child(4) { top: 73%; left: 44%; scale: .62; }
-
-@media (min-width: 40rem) {
-  .cau-ca-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .cau-ca-pond:is([data-phase="swimming"], [data-phase="bite"]) .cau-ca-swimmer,

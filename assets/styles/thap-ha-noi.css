@@ -1,6 +1,4 @@
 .thap-ha-noi-game { width: min(100%, 45rem); }
-.thap-ha-noi-game .game-hint { display: block; }
-.thap-ha-noi-game .hud-best output { font-size: 1rem; line-height: 1.5; }
 
 .thap-ha-noi-board,
 .thap-ha-noi-cover {
@@ -110,12 +108,10 @@
 .thap-ha-noi-disc[data-size="4"],
 .thap-ha-noi-cover i:nth-child(4) { --disc-width: 88%; --disc-color: var(--hanoi-disc-4); }
 
-.thap-ha-noi-game .game-actions button:disabled { opacity: .55; cursor: default; }
 .thap-ha-noi-game .thap-ha-noi-feedback {
   min-height: 3.2em;
   color: var(--muted);
 }
-.thap-ha-noi-game .thap-ha-noi-feedback.is-error { color: var(--ink); font-weight: 700; }
 
 @media (min-width: 40rem) {
   .thap-ha-noi-game .hud { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.65fr); }

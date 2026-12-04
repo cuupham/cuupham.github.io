@@ -5,10 +5,6 @@
   touch-action: pan-y;
 }
 
-.dua-xe .hud {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
 .dua-xe-cover {
   position: absolute;
   inset: 0;

@@ -1,5 +1,4 @@
 .doan-hinh-game { width: min(100%, 36rem); }
-.doan-hinh-game .game-hint { display: block; }
 .doan-hinh-game .hud output { font-variant-numeric: tabular-nums; }
 
 .doan-hinh-round,
@@ -71,10 +70,6 @@
   background: var(--arcade);
   color: var(--arcade-head);
   font-size: var(--font-sm);
-}
-
-@media (min-width: 36rem) {
-  .doan-hinh-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 .game-thumb:has(.doan-hinh-cover) {

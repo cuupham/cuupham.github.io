@@ -1,13 +1,3 @@
-.nho-so-hud {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.nho-so-area {
-  border: 1px solid var(--arcade-grid);
-  background: var(--arcade);
-  color: var(--cover-letter-color);
-}
-
 .nho-so-display {
   display: grid;
   gap: .25rem;
@@ -58,9 +48,7 @@
   touch-action: manipulation;
 }
 
-.nho-so-keypad button:disabled { opacity: .6; cursor: default; }
 .nho-so-keypad button:enabled:hover { border-color: var(--arcade-head); }
-.nho-so-keypad button:enabled:active { background: var(--arcade-head); color: var(--arcade); }
 .nho-so-keypad button:focus-visible { outline: 2px solid var(--arcade-head); }
 
 .nho-so-hint { display: block; }

@@ -1,58 +1,3 @@
-.doan-con-vat-game .game-hint { display: block; }
-
-.doan-con-vat-area {
-  min-height: 15rem;
-  border: 1px solid var(--line);
-  background: var(--arcade);
-}
-
-.doan-con-vat-area .game-overlay { grid-template-columns: minmax(0, 26rem); }
-
-.doan-con-vat-area[data-phase="playing"] {
-  align-content: start;
-  background: var(--surface);
-}
-
-.doan-con-vat-area[data-phase="playing"] .game-overlay {
-  position: static;
-  padding: var(--space-2) var(--space-2) 0;
-  background: transparent;
-}
-
-.doan-con-vat-area[data-phase="playing"] .overlay-panel { padding: var(--space-1); }
-.doan-con-vat-area[data-phase="playing"] #game-status { font-size: var(--font-sm); }
-.doan-con-vat-area .overlay-sub:not(:empty) { margin-top: var(--space-1); }
-
-.doan-con-vat-quiz { padding: var(--space-2); }
-
-.doan-con-vat-clues {
-  margin: 0 0 var(--space-2);
-  padding-inline-start: 1.5rem;
-  line-height: 1.55;
-}
-
-.doan-con-vat-clues li + li { margin-top: var(--space-xs); }
-.doan-con-vat-clues li::marker { color: var(--accent); }
-
-.doan-con-vat-answers {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-1);
-}
-
-.doan-con-vat-answers .button {
-  justify-content: flex-start;
-  gap: var(--space-xs);
-  min-height: 3rem;
-  padding: var(--space-1);
-  text-align: start;
-  touch-action: manipulation;
-}
-
-.doan-con-vat-answers .button[aria-disabled="true"] { cursor: default; }
-.doan-con-vat-answers .button[data-correct] { outline: 2px solid var(--accent); outline-offset: 2px; }
-.doan-con-vat-key { opacity: .8; font-size: var(--font-sm); }
-
 .doan-con-vat-cover {
   position: relative;
   display: block;
@@ -79,8 +24,4 @@
   height: auto;
   border-radius: 50% 50% 43% 43% / 67% 67% 33% 33%;
   background: var(--arcade-food);
-}
-
-@media (min-width: 32rem) {
-  .doan-con-vat-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }

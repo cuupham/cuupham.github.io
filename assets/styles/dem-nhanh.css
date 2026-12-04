@@ -1,10 +1,5 @@
 .dem-nhanh-game { width: min(100%, 36rem); }
-.dem-nhanh-game .game-hint { display: block; }
 .dem-nhanh-hud .stat-chip { padding-inline: .5rem; }
-
-@media (min-width: 32rem) {
-  .dem-nhanh-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .dem-nhanh-board {
   display: grid;

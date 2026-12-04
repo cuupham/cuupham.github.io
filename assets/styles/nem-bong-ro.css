@@ -1,9 +1,5 @@
 .nem-bong-ro-game { width: min(100%, 36rem); }
 
-@media (min-width: 36rem) {
-  .nem-bong-ro-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-
 .nem-bong-ro-court {
   min-height: 12rem;
   align-items: center;
@@ -59,10 +55,6 @@
 }
 
 .nem-bong-ro-controls button { grid-column: 1 / -1; }
-.nem-bong-ro-controls button:is(:disabled, [aria-disabled="true"]) {
-  opacity: .55;
-  cursor: default;
-}
 
 @media (min-width: 36rem) {
   .nem-bong-ro-controls { grid-template-columns: repeat(2, minmax(0, 1fr)) auto; }
@@ -78,8 +70,6 @@
     repeating-linear-gradient(90deg, transparent 0 15%, #294462 15% 16%),
     linear-gradient(#142842, #233e5c);
 }
-
-.nem-bong-ro-cover i { position: absolute; display: block; }
 
 .nem-bong-ro-cover i:nth-child(1) {
   top: 31%;

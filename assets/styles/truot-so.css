@@ -9,11 +9,6 @@
   touch-action: manipulation;
 }
 
-.truot-so #board:focus-visible {
-  outline: 2px solid var(--arcade-head);
-  outline-offset: -3px;
-}
-
 .truot-so-tile,
 .truot-so-cover i {
   display: grid;
@@ -36,7 +31,6 @@
 .truot-so-tile[aria-disabled="false"]:is(:hover, :active) { background: #ffdca9; }
 .truot-so-tile:disabled { pointer-events: none; background: var(--arcade-grid); opacity: 1; }
 .truot-so .game-actions[hidden] { display: none; }
-.truot-so .game-hint { display: block; }
 
 .truot-so-cover {
   display: grid;

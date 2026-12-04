@@ -6,16 +6,6 @@
   cursor: pointer;
 }
 
-.nhay-vuot .hud {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.nhay-vuot .hud .stat-chip {
-  padding-inline: var(--space-1);
-}
-
-.nhay-vuot .game-hint { display: block; }
-
 .nhay-vuot-cover {
   position: absolute;
   inset: 0;

@@ -7,8 +7,6 @@
   touch-action: manipulation;
 }
 
-.xay-thap-game .game-hint { display: block; }
-
 .xay-thap-cover {
   display: grid;
   justify-items: center;

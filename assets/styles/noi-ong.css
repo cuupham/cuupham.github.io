@@ -1,14 +1,7 @@
 .noi-ong-game { width: min(100%, 31rem); }
-.noi-ong-game .game-hint { display: block; }
 
 .noi-ong-hud {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
-}
-
-.noi-ong-game .noi-ong-status {
-  min-height: 1.6em;
-  color: var(--muted);
-  font-size: var(--font-sm);
 }
 
 .noi-ong-board {
@@ -51,12 +44,6 @@
   z-index: 1;
   outline: 3px solid #ffe39d;
   outline-offset: -3px;
-}
-
-.noi-ong-arm,
-.noi-ong-tile::before {
-  position: absolute;
-  pointer-events: none;
 }
 
 .noi-ong-tile::before {

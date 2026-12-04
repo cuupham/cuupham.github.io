@@ -1,5 +1,3 @@
-.doan-nghe-game .game-hint { display: block; }
-
 .doan-nghe-area {
   background: var(--arcade);
   color: var(--cover-letter-color);
@@ -20,33 +18,7 @@
 
 .doan-nghe-clues li + li { margin-top: var(--space-xs); }
 
-.doan-nghe-actions:not([hidden]) {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.doan-nghe-actions .button {
-  width: 100%;
-  padding-inline: var(--space-2);
-  text-align: left;
-  touch-action: manipulation;
-}
-
 .doan-nghe-actions .button:disabled { cursor: default; }
-
-.doan-nghe-actions .button[data-result="correct"] {
-  background: var(--arcade-head);
-  color: var(--arcade);
-}
-
-.doan-nghe-actions .button[data-result="wrong"] {
-  background: var(--arcade-food);
-  color: var(--arcade);
-}
-
-@media (min-width: 30rem) {
-  .doan-nghe-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .doan-nghe-cover {
   position: relative;

@@ -1,10 +1,4 @@
 .nho-hinh-game { width: min(100%, 29rem); }
-.nho-hinh-game .game-hint { display: block; }
-.nho-hinh-game .nho-hinh-status {
-  min-height: 1.6em;
-  color: var(--muted);
-  font-size: var(--font-sm);
-}
 
 .nho-hinh-board,
 .nho-hinh-cover {

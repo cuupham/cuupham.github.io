@@ -7,9 +7,6 @@
   touch-action: none;
 }
 
-.me-cung-game .game-hint { display: block; }
-
-.me-cung-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .me-cung-hud .stat-chip { padding-inline: clamp(.35rem, 2vw, .75rem); }
 .me-cung-hud .stat-chip output { font-size: clamp(1rem, 4.6vw, 1.5rem); }
 
@@ -47,12 +44,6 @@
   background: var(--surface);
   color: var(--ink);
   font-weight: 700;
-}
-
-.me-cung-difficulty button:hover,
-.me-cung-difficulty button[aria-pressed="true"] {
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 .me-cung-difficulty button[aria-pressed="true"] { background: var(--accent-soft); }

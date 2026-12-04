@@ -1,11 +1,4 @@
 .bat-buom-game { width: min(100%, 34rem); }
-.bat-buom-game .game-hint { display: block; }
-
-.bat-buom-game .bat-buom-status {
-  min-height: 1.6em;
-  color: var(--muted);
-  font-size: var(--font-sm);
-}
 
 .bat-buom-board,
 .bat-buom-cover {
@@ -15,21 +8,12 @@
     radial-gradient(ellipse at 74% 0, #335a63, #172c43 75%);
 }
 
-.bat-buom-board {
-  display: block;
-  width: 100%;
-  height: auto;
-  touch-action: manipulation;
-}
-
 [data-phase="playing"] > .bat-buom-board { cursor: crosshair; }
 
 .bat-buom-board:focus-visible {
   outline: 3px solid #ffe0a1;
   outline-offset: -4px;
 }
-
-.bat-buom-cover { position: absolute; inset: 0; }
 
 .bat-buom-cover i {
   position: absolute;

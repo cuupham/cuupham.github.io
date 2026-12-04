@@ -1,11 +1,4 @@
 .ban-bong-bay-game { width: min(100%, 34rem); }
-.ban-bong-bay-game .game-hint { display: block; }
-
-.ban-bong-bay-game .ban-bong-bay-status {
-  min-height: 1.6em;
-  color: var(--muted);
-  font-size: var(--font-sm);
-}
 
 .ban-bong-bay-board,
 .ban-bong-bay-cover {
@@ -13,13 +6,6 @@
     radial-gradient(ellipse 42% 12% at 8% 79%, #abc9ed30 98%, transparent),
     radial-gradient(ellipse 48% 14% at 88% 64%, #abc9ed24 98%, transparent),
     linear-gradient(165deg, #242b54, #385e86 65%, #577da0);
-}
-
-.ban-bong-bay-board {
-  display: block;
-  width: 100%;
-  height: auto;
-  touch-action: manipulation;
 }
 
 [data-phase="playing"] > .ban-bong-bay-board { cursor: crosshair; }

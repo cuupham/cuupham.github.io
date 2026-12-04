@@ -1,6 +1,4 @@
 .o-an-quan-game { width: min(100%, 44rem); }
-.o-an-quan-game .game-hint { display: block; }
-.o-an-quan-game .hud-best output { font-size: 1rem; line-height: 1.5; }
 .o-an-quan-game #turn { font-size: 1rem; }
 
 .o-an-quan-table {
@@ -102,7 +100,6 @@
   margin-top: var(--space-2);
 }
 
-.o-an-quan-directions .button { flex: 1; justify-content: center; }
 .o-an-quan-game .button { touch-action: manipulation; }
 
 .o-an-quan-rules {

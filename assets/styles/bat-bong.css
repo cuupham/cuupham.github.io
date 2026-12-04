@@ -6,20 +6,6 @@
   cursor: ew-resize;
 }
 
-.bat-bong .hud {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.bat-bong .hud .stat-chip {
-  padding-inline: var(--space-1);
-}
-
-.bat-bong .game-hint { display: block; }
-
-@media (max-width: 24rem) {
-  .bat-bong .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
 .bat-bong-cover {
   position: absolute;
   inset: 0;

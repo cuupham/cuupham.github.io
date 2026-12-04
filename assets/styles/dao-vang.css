@@ -1,5 +1,3 @@
-.dao-vang-game .game-hint { display: block; }
-
 .dao-vang-area {
   justify-items: center;
   align-content: center;
@@ -58,30 +56,8 @@
 
 .dao-vang-area .game-overlay { grid-template-columns: minmax(0, 26rem); }
 
-.dao-vang-area[data-phase="playing"] .game-overlay {
-  align-content: start;
-  background: transparent;
-  pointer-events: none;
-}
-
-.dao-vang-area[data-phase="playing"] .overlay-panel {
-  width: auto;
-  padding: var(--space-xs) var(--space-2);
-}
-
 .dao-vang-area[data-phase="playing"] #game-status { font-size: var(--font-sm); }
 .dao-vang-area .overlay-sub { margin-top: var(--space-1); }
 
-.dao-vang-dig {
-  width: 100%;
-  min-height: 3.5rem;
-  font-size: 1.125rem;
-  touch-action: manipulation;
-}
-
 .dao-vang-cover { width: min(33%, 6.5rem); }
 .dao-vang-cover .dao-vang-needle { rotate: 47deg; }
-
-@media (min-width: 30rem) {
-  .dao-vang-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
