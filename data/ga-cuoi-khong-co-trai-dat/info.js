@@ -55,6 +55,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 2, chương 6–10",
       "suKien": "Tín ký bài phân luồng có giám sát của An; thay lọc toa khách, trả phí sấy bằng bớt kiện dây; nguồn trạm xác nhận gói Uyên sáu năm trước; đoàn vào Ga Mười Hai được nằm bến ba ngày; đầu dò gặp tấm chắn, dừng; chưa qua cổng phụ"
+    },
+    {
+      "moc": "Ngày 3–4, chương 11–15",
+      "suKien": "Tổ ga dọn xong tấm chắn sau kiểm điện; Lụa làm kiểm kho đổi phiếu phí kiểm; chỉ thông đường tiếp cận phía ga, chưa qua cổng; hạn bến hết ngày 5"
     }
   ],
   "quanHe": [
@@ -226,6 +230,36 @@ export const STORY_INFO = {
         "id": "chuong-10",
         "soChuong": 10,
         "tieuDe": "Ô cửa chưa ghi địa chỉ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Người giữ tấm chắn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Bữa phát không có quản kho",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Ca việc có thể từ chối",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Phần điện không được mua",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Khoảng trống phía sau bản lề",
         "arc": "arc-01"
       }
     ],
