@@ -275,6 +275,10 @@ export const STORY_INFO = {
     {
       "moc": "Chương 241–245",
       "suKien": "Túc đối tiền xe tự nguyện, nhận lỗi ghi lịch chưa xác nhận, trả một phần chi phí và công bố giờ trợ giúp giảm; đường gửi trực tiếp không lệ thuộc góp phí."
+    },
+    {
+      "moc": "Chương 246–250",
+      "suKien": "Người chứng từ chối tham gia lần mới, không dùng lời cũ thay hiện trạng; Oanh chọn khảo sát cổng theo phạm vi riêng, tổ kiểm độc lập xác minh và người quản cổng dời giá xe; nhóm đối chi phí đã nhận, không đổi tiền thành lời chứng."
     }
   ],
   "quanHe": [
@@ -1927,6 +1931,36 @@ export const STORY_INFO = {
         "id": "chuong-245",
         "soChuong": 245,
         "tieuDe": "Giờ trống trên bảng mới",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Phần cơm không nằm trong bảng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Lời cũ không làm chứng cho hôm nay",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Lối vào được khoanh bằng phấn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Bánh xe đi qua chỗ vừa trống",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Những khoản còn để mở",
         "arc": "arc-09"
       }
     ],
