@@ -167,6 +167,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 65–68, chương 146–150",
       "suKien": "Đối mã cổng thực địa với trả lời hiện tại của bàn quản tuyến, xác định hành lang nối tới đầu vành đai trong phạm vi hồ sơ và chẩn đoán; chưa khảo sát hay đưa người qua cổng. Sinh hoạt trả tới hết ngày 70 trước hạn cũ; An tự chọn bài học tiếp. Bàn kế nhận bản hành lang có nguồn và giới hạn, đề nghị khảo sát đầu xa cùng kiểm tải tàu còn mở."
+    },
+    {
+      "moc": "Ngày 68–71, chương 151–155",
+      "suKien": "An tự xin học thực hành có giám sát; bài bàn giấy đầu nhầm nghe rõ với nhận việc nên giữ bản lỗi, sửa bằng lời báo giữ có xác nhận trong tình huống mới. Chỉ đạt phần nhận có chờ quyền, chưa xét điều kiện đổi hay có quyền điều phối thật. Lụa giữ quyền không cho dùng phiếu riêng; sinh hoạt được trả tới hết ngày 73 trước hạn cũ, đoàn chưa di chuyển."
+    },
+    {
+      "moc": "Ngày 71–74, chương 156–160",
+      "suKien": "An thử thay đổi điểm nhận trên bàn giấy, báo giữ đúng nhưng cần bạn gợi hỏi phần trách nhiệm giữa hai đầu; nhận xét giữ cả phần đạt và phần còn học, chưa có quyền điều phối thật. Kha dự phần xem lại được phép rồi nhận giới hạn chờ ngoài. Sinh hoạt trả tới hết ngày 76 trước hạn 73; yêu cầu thu hồi máy đầu xa còn thiếu, chưa mở hồ sơ xét có phí hay đặt lượt cổng."
     }
   ],
   "quanHe": [
@@ -1211,5 +1219,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Lớp học giữa hai lượt phanh",
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Ghế phía người học",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Bữa trưa không chờ chấm bài",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Ô trống sau lời nghe rõ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Phiếu bà không cho mượn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Lời giữ phải tới nơi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Chiếc kẹp không dùng để chấm",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Lượt về chưa có người nhận",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Thẻ quay lại giữa bàn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Phía sau vạch quan sát",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Một trang còn chỗ học tiếp",
+        "arc": "arc-06"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
