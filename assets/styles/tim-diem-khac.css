@@ -83,6 +83,7 @@
 }
 
 @media (max-width: 39.99rem) {
+  main.game-page { --gutter: .75rem; }
   .tim-diem-khac-board { grid-template-columns: minmax(0, 1fr); }
   .tim-diem-khac-board figure {
     grid-template-rows: auto auto;

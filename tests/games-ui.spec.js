@@ -193,8 +193,10 @@ test('Batch 7 Sudoku keypad and board meet their mobile size floors', async ({ p
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/games/sudoku.html');
   await expectTargetSizes(page.locator('#number-pad button'), 44, ['height']);
-  // Batch 4 measured 39.33px board cells. Nine 44px columns cannot fit the 358px shell.
-  await expectTargetSizes(page.locator('.sudoku-cell'), 39);
+  // Board cells are 44px at 390px: in the 384-435px band the play area goes
+  // full-bleed and the 400px board scrolls the remaining 10px. Below 384px
+  // the full grid is preserved instead (31.55px at 320px).
+  await expectTargetSizes(page.locator('.sudoku-cell'), 44);
 });
 
 test('Batch 7 Đoán Chữ letter keys are at least 44px on mobile', async ({ page }) => {
@@ -205,7 +207,7 @@ test('Batch 7 Đoán Chữ letter keys are at least 44px on mobile', async ({ pa
   await expectTargetSizes(letters, 44);
 });
 
-test('Batch 7 Tìm Điểm Khác smallest hit spot meets the 43px mobile floor', async ({ page }) => {
+test('Batch 7 Tìm Điểm Khác smallest hit spot meets the 44px mobile floor', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   // Include the smallest spot, the flower at (408, 298), in the opening scene.
   await page.addInitScript(() => { Math.random = () => 0.5; });
@@ -236,8 +238,9 @@ test('Batch 7 Tìm Điểm Khác smallest hit spot meets the 43px mobile floor',
     return diameter;
   });
   await expect(page.locator('#found-count')).toHaveText('1/5');
-  // Batch 4 measured 43.26px for the 29-unit radius on the 358px canvas.
-  expect(hitDiameter).toBeGreaterThanOrEqual(43);
+  // Exception fix measured 44.22px for the 29-unit radius on the 366px canvas
+  // (page-scoped --gutter .75rem in tim-diem-khac.css).
+  expect(hitDiameter).toBeGreaterThanOrEqual(44);
 });
 
 test('Batch 7 game and library headers hide the nav strip at 390px', async ({ page }) => {
