@@ -89,7 +89,7 @@ export const STORY_OVERVIEW = {
   chaptersByStory,
   "loadLede": loadOverviewLede,
   "body": [
-    '<figure class="image-slot" data-image-topic="Fantasy novel covers in a row, varied genres, bookshelf"><figcaption>Ảnh minh họa: kho truyện Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>',
+    '<figure class="image-slot" data-image-topic="Fantasy novel covers in a row, varied genres, bookshelf"><figcaption>Kho truyện Tobirift.</figcaption></figure>',
     `<aside class="callout">${overviewCallout}.</aside>`,
     "<h2>Chọn truyện hợp gu</h2>",
     `<p>${storyCount} truyện thuộc ${genreCount} thể loại.</p>`,
