@@ -335,6 +335,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 219–222, chương 376–380",
       "suKien": "Diễn tập không chuyển hành khách: phát hiện xe đẩy chắn đường, dừng, dọn đúng trách nhiệm và kiểm lại theo phạm vi. Đối nguồn phục vụ thiết bị: kỳ hiện tại hữu hạn, nguồn sau ngừng tuyến còn phải có xác nhận riêng. Giữ nhu cầu người chưa chọn; nối riêng các kỳ đã nhận tới hết ngày 228 trước hạn 222. Đầu chủ trì nhận đủ phần sửa của đoàn cho bước chuẩn bị tiếp, chưa ban hành lịch đóng cổng, chưa chuyển người hay thu hồi thiết bị."
+    },
+    {
+      "moc": "Ngày 223–228, chương 381–385",
+      "suKien": "Đối phương án giữ hệ sinh hoạt hiện có khi ngừng chuyển cổng. Lụa tự trả phí kiểm nhận dạng và hiện trạng dụng cụ, chưa đặt vận chuyển. An giữ quyền chọn địa chỉ và không gian riêng. Trước hạn 228, nối riêng sinh hoạt, phòng cùng giúp đỡ, thiết bị, năng lực thu hồi và vùng nhận tới hết ngày 234. Chủ hệ kiểm theo thẩm quyền, dừng chờ đủ xác nhận rồi nghiệm thu phần nguồn sinh hoạt độc lập chức năng chuyển cổng trong cấu hình và mức phục vụ hiện có; chưa ban hành lịch ngừng tuyến."
+    },
+    {
+      "moc": "Ngày 229–233, chương 386–390",
+      "suKien": "Công bố giới hạn nguồn đã được nhận, mở hướng dẫn lựa chọn cư trú cá nhân. Lụa nhận bản kiểm dụng cụ nhưng chưa nhận đồ hay xóa nghĩa vụ cũ. Đối riêng điều kiện nơi ở và trợ giúp; trước hạn 234 thanh toán riêng các kỳ đang dùng tới hết ngày 240. Đầu có quyền ban hành và công khai lịch cổng chuyển cuối ngày 246, sau đó ngừng vĩnh viễn chức năng chuyển theo phương án; mỗi người tự chọn đường tiếp nhận cư trú, chưa chuyển đoàn, chưa đóng cổng thực."
     }
   ],
   "quanHe": [
@@ -2812,8 +2820,68 @@ export const STORY_INFO = {
         "soChuong": 380,
         "tieuDe": "Bản nhận không có giờ tiễn",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Hai đường trên cùng một tấm vách",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Chị giữ lại quyền nhận đồ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Khoảng đường có thể đi bộ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Ngày mai không vay từ ngày đóng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Đèn phía phòng ở vẫn sáng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Khâu xong một đường chỉ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Không lấy tám trăm chữ đồng ý",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Góc sứt không được mài mất",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Tờ lịch phải đi cùng chỗ nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Ngày cuối được viết đủ dòng",
+        "arc": "arc-13"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
