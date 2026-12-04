@@ -282,6 +282,9 @@ function finish(won) {
   if (won) {
     const time = Math.max(1, seconds);
     timer.value = secondsLabel(time);
+    // Đọc lại kỷ lục đã lưu trước khi so sánh: một tab cũ không được ghi đè
+    // kỷ lục tốt hơn mà tab khác đã lưu sau khi tab này tải (L2-P1-12).
+    records.delete(level);
     const best = readBest();
     if (best === null || time < best) {
       records.set(level, time);

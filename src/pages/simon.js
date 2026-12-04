@@ -1,3 +1,4 @@
+import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -121,15 +122,13 @@ async function choosePad(index) {
   if (inputPosition < sequence.length) return;
 
   setInputEnabled(false);
-  if (sequence.length > bestRound) {
-    bestRound = sequence.length;
-    bestOutput.value = bestRound;
-    try {
-      localStorage.setItem(BEST_ROUND_KEY, String(bestRound));
-    } catch {
-      // Kỷ lục vẫn hiển thị trong phiên chơi.
-    }
-  }
+  // Đọc lại kỷ lục đã lưu trước khi so sánh: một tab cũ mở từ trước không
+  // được ghi đè kỷ lục tốt hơn mà tab khác đã lưu sau đó (L2-P1-12, cùng
+  // lớp lỗi với L2-P1-9). writeGameRecord chỉ ghi khi giá trị mới lớn hơn
+  // hẳn giá trị đang lưu; sau đó đồng bộ hiển thị từ bộ nhớ đã lưu.
+  writeGameRecord(BEST_ROUND_KEY, sequence.length);
+  bestRound = Math.max(bestRound, readGameScore(BEST_ROUND_KEY));
+  bestOutput.value = bestRound;
   turnStatus.textContent = `Đã hoàn thành vòng ${sequence.length}!`;
   await wait(400);
   nextRound();

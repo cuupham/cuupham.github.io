@@ -244,9 +244,25 @@ async function marked(paragraphs, names = []) {
   return paragraphs.map(p => highlight(p).map(s => p.slice(s.start, s.end)));
 }
 
+// L2-P2-19: every canonical story page must be listed in the sitemap, so a
+// new story can never again be silently omitted from it.
+async function checkSitemap() {
+  const { STORIES } = await import('../data/stories.js');
+  const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
+  const missing = STORIES
+    .map(story => `https://cuupham.github.io/${story.trangChiTiet}`)
+    .filter(url => !sitemap.includes(`<loc>${url}</loc>`));
+  assert.deepEqual(missing, [], `Sitemap is missing story URLs: ${missing.join(', ')}`);
+  return STORIES.length;
+}
+
 async function main() {
   const { infos } = await check('Story registry and volumes', checkRegistry);
   await check('Home, story index, and overview totals', checkTotals);
+  await check('Sitemap covers all stories', async () => {
+    const checked = await checkSitemap();
+    console.log(`Sitemap: ${checked} story URLs present`);
+  });
   await check('Critical inline style block', async () => {
     const checked = await checkCriticalStyle();
     console.log(`Critical <style> block: ${checked} copies match the canonical copy`);

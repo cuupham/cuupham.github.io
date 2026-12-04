@@ -32,6 +32,10 @@ const timeRecords = {
   'me-cung': [11, 17, 25].map(size => bestKey(`me-cung-${size}`)),
   sudoku: ['easy', 'medium', 'hard'].map(level => `tobirift:sudoku:best:${level}`),
 };
+// Mê cung lưu thời gian theo mili-giây (performance.now), các game còn lại
+// lưu theo giây — chia cho 1000 trước khi hiển thị, nếu không kỷ lục 5,2
+// giây sẽ hiện thành "5.234 giây" (L2-P0-1).
+const timeScales = { 'me-cung': 0.001 };
 
 function getBest(game) {
   const standard = readRecord(bestKey(game));
@@ -46,7 +50,10 @@ function getBest(game) {
   }
 
   const times = timeRecords[game]?.map(readRecord).filter(time => isNumber(time) && time > 0);
-  if (times?.length) return { value: Math.min(...times), unit: 'giây' };
+  if (times?.length) {
+    const value = Math.min(...times) * (timeScales[game] ?? 1);
+    return { value: Math.round(value * 10) / 10, unit: 'giây' };
+  }
 
   const record = standard ?? readRecord(`tobirift:${game}:best`);
   if (isNumber(record)) return { value: record, unit: '' };

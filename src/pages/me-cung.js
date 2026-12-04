@@ -215,6 +215,14 @@ function finish(now) {
   clearInterval(timer);
   const elapsed = Math.max(1, Math.round(now - startTime));
   elapsedOutput.value = formatTime(elapsed);
+  // Đọc lại kỷ lục đã lưu trước khi so sánh: một tab cũ không được ghi đè
+  // kỷ lục tốt hơn mà tab khác đã lưu sau khi tab này tải (L2-P1-12).
+  try {
+    const saved = Number(localStorage.getItem(recordKey(size)));
+    if (Number.isFinite(saved) && saved > 0) records.set(size, saved);
+  } catch {
+    // Kỷ lục vẫn được giữ trong phiên chơi.
+  }
   if (!records.has(size) || elapsed < records.get(size)) {
     records.set(size, elapsed);
     updateRecord();
