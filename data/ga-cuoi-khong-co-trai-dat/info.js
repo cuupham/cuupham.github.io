@@ -67,6 +67,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 6, chương 21–25",
       "suKien": "Nhóm tự nguyện ký ứng đủ bữa sáng, trả hết bằng công kho thực nhận; lưu đường bảo dưỡng tới hết ngày 7 có phí điện; mua bản thiết kế cũ, xin chẩn đoán đầu nhận, chưa có trả lời hay phép chạy tuyến phụ"
+    },
+    {
+      "moc": "Ngày 7, chương 26–30",
+      "suKien": "Đầu nhận trả lời chẩn đoán hiện tại, chưa có tiếp nhận khách; tổ ga đo giới hạn tiếp cận và lắp thanh dẫn dây kiểm phía này cổng; đoàn chọn khảo sát hành lang từng bước không người, lượt đầu dừng trước cổng; lưu bến tới hết ngày 8 có công/phí điện, ca điện cổng và phép vận chuyển còn chờ"
     }
   ],
   "quanHe": [
@@ -329,9 +333,39 @@ export const STORY_INFO = {
         "soChuong": 25,
         "tieuDe": "Dòng nợ được gạch",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Một câu trả lời không có giọng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Người không giơ tay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Vạch dừng trước cổng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Hai tên ở hai dòng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Hành lang còn lối trở lại",
+        "arc": "arc-01"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   },
   "trangThai": TRANG_THAI.DANG_RA
 };
