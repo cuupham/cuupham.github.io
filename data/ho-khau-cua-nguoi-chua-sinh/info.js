@@ -231,6 +231,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 173–177, chương 186–190",
       "suKien": "Vân giữ riêng tiền tự trả; Túc chỉ công bố đường hỏi, không nhận hồ sơ. Miên đối nguồn tiền còn chờ, kiểm bản thực dùng và lỗi đường dẫn; Hạnh nhận nước, Vân nhận bữa ăn trong phần giữ. Rà rộng hơn và nguồn thay vẫn chờ thẩm quyền."
+    },
+    {
+      "moc": "Ngày 178, chương 191–195",
+      "suKien": "Rà nhật ký tại nguồn trong phạm vi được phép; đối mười tám địa chỉ, sáu chênh lệch gồm hai đã giữ và bốn chưa giữ. Nhận quyết định giữ đầu ra sáu địa chỉ kỳ chuyển, chưa kiểm bản dùng; nguồn thay còn chờ."
     }
   ],
   "quanHe": [
@@ -1539,6 +1543,36 @@ export const STORY_INFO = {
         "id": "chuong-190",
         "soChuong": 190,
         "tieuDe": "Nước được dùng cho một bữa tối",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Những dòng được phép nhìn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Tiền không đi theo lời hứa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Sáu địa chỉ sau một dấu gạch",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Chỗ hiên còn dành bán cơm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Giữ lại không có nghĩa là đã trả",
         "arc": "arc-07"
       }
     ],
