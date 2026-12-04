@@ -2549,6 +2549,36 @@ export const STORY_INFO = {
         "soChuong": 335,
         "tieuDe": "Hai lượt có giờ dừng",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Bậc thang chưa đi qua",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Phần anh muốn nhờ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Cửa mở đúng khoảng đã nhận",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Chữ chuyển chưa được gửi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Khoảng trống vừa chiếc hộp",
+        "arc": "arc-12"
       }
     ],
     "trangThai": TRANG_THAI.DANG_RA
