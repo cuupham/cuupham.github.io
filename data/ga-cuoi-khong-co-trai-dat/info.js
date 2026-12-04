@@ -1283,6 +1283,36 @@ export const STORY_INFO = {
         "soChuong": 160,
         "tieuDe": "Một trang còn chỗ học tiếp",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Phần giữa không được để trống",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Giá của một bản xem trước",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Chỗ ngồi gần cửa sáng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Câu báo không kéo thẻ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Đường về có điều kiện",
+        "arc": "arc-06"
       }
     ],
     "trangThai": TRANG_THAI.DANG_RA
