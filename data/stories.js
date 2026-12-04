@@ -23,7 +23,7 @@ export const STORIES = [
   "tomTat": "Một thợ ghép toa hộ tống 800 người qua các ga vũ trụ đang tắt cổng. Tín hiệu Trái Đất mở ra một tuyến chưa thử, còn con gái nuôi chỉ đồng ý đi nếu anh hứa tìm nơi có thể sống lâu dài.",
   "releasedAt": "2026-12-04",
   "capNhat": "2026-12-04",
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
     "tap-1",
     "tap-2",
