@@ -49,6 +49,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 1, chương 1–5",
       "suKien": "Nghi nhận quyền chỉ huy; đo gió, giới hạn máy và đóng đường theo giờ. Lượt mưa cứu vườn cha, nước vòng vào bãi chờ ngoài đường khóa; Lộc tử nạn. Giữ dữ liệu gốc, đình chỉ lượt rải sau."
+    },
+    {
+      "moc": "Ngày 2, chương 6–8",
+      "suKien": "Ứng phí hậu sự không kèm miễn trách nhiệm; khảo sát cống trong hồ sơ sửa tuyến chưa chuyển sang bản đồ trạm. Tuân bỏ bãi cũ. Cha giao hàng cho Đông, Nghi trao đổi dữ liệu quá khứ có điều kiện với An Kha."
+    },
+    {
+      "moc": "Ngày 3–4, chương 9–10",
+      "suKien": "Thử lượng nước nhỏ từ bể phụ; khóa van theo vạch, nước vẫn tiếp tục đến sau lệnh khóa. Bãi cao chỉ được đánh dấu tạm. Công bố bản đồ chưa đầy đủ, giữ đình chỉ rải và nghĩa vụ bồi thường/hoàn tiền chưa giải quyết."
     }
   ],
   "quanHe": [
@@ -192,6 +200,36 @@ export const STORY_INFO = {
         "id": "chuong-5",
         "soChuong": 5,
         "tieuDe": "Dưới vạch đỏ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Phần cơm để nguội",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Mương đi dưới tờ giấy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Thùng lê phía bên kia",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Vệt phấn chưa bị xóa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Bản đồ có chỗ để trắng",
         "arc": "arc-01"
       }
     ]
