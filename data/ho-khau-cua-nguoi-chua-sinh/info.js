@@ -319,6 +319,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 270–274, chương 296–300",
       "suKien": "Giữ chi phí và khoảng học sau nộp; nhận quyết định sửa thông tin ruột thịt sai theo nguồn, kiểm cập nhật tại nơi giữ hồ sơ. Báo thay đổi đúng đường trường đã nhận, kiểm bản trường dùng và lượt kiểm giấy hiện hành; cư trú có căn cứ riêng, thủ tục gia đình thật vẫn chưa hoàn tất."
+    },
+    {
+      "moc": "Ngày 275–279, chương 301–305",
+      "suKien": "Nhận phạm vi đánh giá nguồn thay khoản ứng tại hẻm Bờ Gạch; Hạnh tự chọn phần chi để đối, không chấp thuận nghĩa vụ tương lai. Đối và sửa cộng đôi khoản chuyển với khoản sử dụng, giao bộ số có nguồn; chưa có quyết định ngân sách nhiều năm hay hoàn thời gian mất."
+    },
+    {
+      "moc": "Ngày 280–284, chương 306–310",
+      "suKien": "Giữ nguyên chi phí gia đình sau lượt đối; xác minh nguồn dự kiến làm bảng mới có thể dừng, tính giờ công thay thế và trình theo quyền tài chính. Nhận quyết định nguồn thay cho đúng một kỳ, kiểm tiền thực tới và dịch vụ thực cấp không dùng khoản ứng mới trong kỳ ấy; nghĩa vụ cũ và nguồn nhiều năm còn chờ."
     }
   ],
   "quanHe": [
@@ -2312,5 +2320,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap11": {
+    "id": "tap-11",
+    "tenTap": "Tập 11 · Giá của việc trả lại",
+    "cacChuong": [
+      {
+        "id": "chuong-301",
+        "soChuong": 301,
+        "tieuDe": "Khoản tiền chưa có năm sau",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-302",
+        "soChuong": 302,
+        "tieuDe": "Hạnh không ký cho ngày mai",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-303",
+        "soChuong": 303,
+        "tieuDe": "Hai lần trong một cột",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-304",
+        "soChuong": 304,
+        "tieuDe": "Tấm ván chưa thành chiếc kệ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-305",
+        "soChuong": 305,
+        "tieuDe": "Bảng nhỏ hơn được nhận",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Giấc ngủ không có trong dự toán",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Tấm bảng chưa đặt làm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Giờ công ở cuối tờ giấy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Dấu ký chỉ dành cho một kỳ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Nước của kỳ đã trả",
+        "arc": "arc-11"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
