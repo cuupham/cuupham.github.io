@@ -1,3 +1,4 @@
+const importSource = require('./import-source.js');
 const { test, expect } = require('@playwright/test');
 
 test('library search finds Snake by its Vietnamese title or URL name', async ({ page }) => {
@@ -6,7 +7,8 @@ test('library search finds Snake by its Vietnamese title or URL name', async ({ 
 
   const search = page.getByRole('searchbox', { name: 'Tìm trò chơi' });
   const cards = page.locator('.game-card:visible');
-  await expect(cards).toHaveCount(70);
+  const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+  await expect(cards).toHaveCount(Math.min(COLLECTIONS.games.source.length, COLLECTIONS.games.pageSize));
   for (const query of ['Rắn', 'snake']) {
     await search.fill(query);
     await expect(cards).toHaveCount(1);
@@ -19,14 +21,15 @@ test('library category filter narrows the visible cards', async ({ page }) => {
   await page.goto('/games/');
 
   const cards = page.locator('.game-card:visible');
-  await expect(cards).toHaveCount(70);
+  const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+  await expect(cards).toHaveCount(Math.min(COLLECTIONS.games.source.length, COLLECTIONS.games.pageSize));
   const filter = page.getByRole('button', { name: /^Trí tuệ \(\d+\)$/ });
   const count = Number((await filter.innerText()).match(/\d+/)[0]);
   expect(count).toBeGreaterThan(0);
-  expect(count).toBeLessThan(70);
+  expect(count).toBeLessThan(COLLECTIONS.games.source.length);
   await filter.click();
   await expect(filter).toHaveAttribute('aria-pressed', 'true');
-  await expect(cards).toHaveCount(count);
+  await expect(cards).toHaveCount(Math.min(count, COLLECTIONS.games.pageSize));
 });
 
 test('library loads at most four stylesheets', async ({ page }) => {
@@ -418,6 +421,7 @@ test('game recency tracks gameplay rather than incidental overlay input', async 
   await page.locator('.memory-card').first().click();
   await expect(played).toBeVisible();
   await page.goto('/games/');
+  await page.locator('#game-search').fill('memory');
   await expect(page.locator('.game-card[href="/games/memory.html"] .game-card-status')).toHaveText('Đã chơi');
 
   await page.goto('/games/co-caro.html');

@@ -1,0 +1,639 @@
+{
+  "ho-khau-cua-nguoi-chua-sinh": {
+    "commit": "740374f4184b1d69316fbfb14058488b085305c5",
+    "releasedAt": "2026-12-03T21:16:19+00:00",
+    "paths": [
+      "data/ho-khau-cua-nguoi-chua-sinh/info.js"
+    ]
+  },
+  "muoi-nam-giu-kiem-ben-song": {
+    "commit": "b921bb379ff6332b88125e56ec5092431220d699",
+    "releasedAt": "2026-12-03T04:17:02+00:00",
+    "paths": [
+      "data/muoi-nam-giu-kiem-ben-song/info.js"
+    ]
+  },
+  "doi-chong": {
+    "commit": "a1e894d1b372cd44c86a873b96bc4ec43251d80a",
+    "releasedAt": "2026-11-30T09:59:02+00:00",
+    "paths": [
+      "data/doi-chong/info.js"
+    ]
+  },
+  "chuyen-sinh-di-gioi": {
+    "commit": "c4a0ba0fc3ca109a88da4e8815a10be07eb52ef0",
+    "releasedAt": "2026-11-30T12:44:36+00:00",
+    "paths": [
+      "data/chuyen-sinh-di-gioi/info.js"
+    ]
+  },
+  "sieu-nang-hoc-duong": {
+    "commit": "cc8f04c2710188ed1b444e062047ade7ef89b44e",
+    "releasedAt": "2026-11-30T12:44:36+00:00",
+    "paths": [
+      "data/sieu-nang-hoc-duong/info.js"
+    ]
+  },
+  "tien-hiep-huyen-huyen": {
+    "commit": "3ed9edf87aa306fc1127cfa3ce5b76ec52bf9430",
+    "releasedAt": "2026-11-30T12:44:36+00:00",
+    "paths": [
+      "data/tien-hiep-huyen-huyen/info.js"
+    ]
+  },
+  "do-thi-hien-dai": {
+    "commit": "a6bfe6e2f33d39eea351b3b3c68824dc40a312b7",
+    "releasedAt": "2026-11-30T12:44:36+00:00",
+    "paths": [
+      "data/do-thi-hien-dai/info.js"
+    ]
+  },
+  "trinh-tham-bi-an": {
+    "commit": "a6d7161519fdcd514ff0bb616320213b3c8f0c7b",
+    "releasedAt": "2026-11-30T12:44:36+00:00",
+    "paths": [
+      "data/trinh-tham-bi-an/info.js"
+    ]
+  },
+  "nguoi-vay-trong-luong": {
+    "commit": "45fb185a39e18e86256529e4a1545418192d8268",
+    "releasedAt": "2026-12-01T11:05:44+07:00",
+    "paths": [
+      "data/nguoi-vay-trong-luong/info.js"
+    ]
+  },
+  "hoc-vien-muoi-den": {
+    "commit": "2391dfcbbb493aaefdf6c3ae0acb98ac6b73ef22",
+    "releasedAt": "2026-12-01T11:13:19+07:00",
+    "paths": [
+      "data/hoc-vien-muoi-den/info.js"
+    ]
+  },
+  "doi-tuan-hanh-so-khong": {
+    "commit": "b64cc8f05c36e818a471b4cd9304ab8492e0f837",
+    "releasedAt": "2026-12-01T11:21:43+07:00",
+    "paths": [
+      "data/doi-tuan-hanh-so-khong/info.js"
+    ]
+  },
+  "dem-tien": {
+    "commit": "f58429a2ff349390975db95db113b6df9c810639",
+    "releasedAt": "2026-12-03T08:01:41+00:00",
+    "paths": [
+      "dem-tien.html",
+      "games/dem-tien.html"
+    ]
+  },
+  "doan-mon-an": {
+    "commit": "d71bfced7b7d96380b20cfd7164a394e0329c565",
+    "releasedAt": "2026-12-03T07:50:35+00:00",
+    "paths": [
+      "doan-mon-an.html",
+      "games/doan-mon-an.html"
+    ]
+  },
+  "doan-quoc-gia": {
+    "commit": "d8e4a92ff416edceb05566fabd0b3e05df8c3182",
+    "releasedAt": "2026-12-03T07:35:27+00:00",
+    "paths": [
+      "doan-quoc-gia.html",
+      "games/doan-quoc-gia.html"
+    ]
+  },
+  "hung-mua": {
+    "commit": "4f9431e30039ff09204992523699d9bfc8c4adf8",
+    "releasedAt": "2026-12-03T07:20:05+00:00",
+    "paths": [
+      "hung-mua.html",
+      "games/hung-mua.html"
+    ]
+  },
+  "keo-co": {
+    "commit": "7e07777fdd339df23be25370915bb8d68d862faf",
+    "releasedAt": "2026-12-03T07:02:33+00:00",
+    "paths": [
+      "keo-co.html",
+      "games/keo-co.html"
+    ]
+  },
+  "doan-con-vat": {
+    "commit": "49e24baf7a9c88ca403229ae24bffd0ae29763de",
+    "releasedAt": "2026-12-03T06:46:58+00:00",
+    "paths": [
+      "doan-con-vat.html",
+      "games/doan-con-vat.html"
+    ]
+  },
+  "dao-vang": {
+    "commit": "8a8e594d080b53252ff1d537381a5e4aec12fc98",
+    "releasedAt": "2026-12-03T06:31:57+00:00",
+    "paths": [
+      "dao-vang.html",
+      "games/dao-vang.html"
+    ]
+  },
+  "chup-anh": {
+    "commit": "3783a813205230c320d108a3b964528c24b6c37c",
+    "releasedAt": "2026-12-03T06:17:53+00:00",
+    "paths": [
+      "chup-anh.html",
+      "games/chup-anh.html"
+    ]
+  },
+  "tron-tim": {
+    "commit": "dc826bdeac86d10ddf72e4ff308b4458492d2967",
+    "releasedAt": "2026-12-03T06:08:53+00:00",
+    "paths": [
+      "tron-tim.html",
+      "games/tron-tim.html"
+    ]
+  },
+  "doan-nghe": {
+    "commit": "223f95a98358ac398e416be6efdce90bc8f33b13",
+    "releasedAt": "2026-12-03T05:54:21+00:00",
+    "paths": [
+      "doan-nghe.html",
+      "games/doan-nghe.html"
+    ]
+  },
+  "lac-xi-ngau": {
+    "commit": "8b80a31cd72115a09966759b99720340bc69a7c2",
+    "releasedAt": "2026-12-03T05:37:32+00:00",
+    "paths": [
+      "lac-xi-ngau.html",
+      "games/lac-xi-ngau.html"
+    ]
+  },
+  "xoay-hinh": {
+    "commit": "107272268b9169ce020189b5cafde58eca118c00",
+    "releasedAt": "2026-12-03T05:22:32+00:00",
+    "paths": [
+      "xoay-hinh.html",
+      "games/xoay-hinh.html"
+    ]
+  },
+  "dem-sao": {
+    "commit": "9ff371e76f54193f9d9e822a246003f77237c390",
+    "releasedAt": "2026-12-03T05:10:45+00:00",
+    "paths": [
+      "dem-sao.html",
+      "games/dem-sao.html"
+    ]
+  },
+  "go-phim": {
+    "commit": "5017617388ae19e815364981bfd3303fb75055eb",
+    "releasedAt": "2026-12-03T04:54:56+00:00",
+    "paths": [
+      "go-phim.html",
+      "games/go-phim.html"
+    ]
+  },
+  "go-trong": {
+    "commit": "978f4bd27b54ecaba66fd8921ddf8e423c29a93b",
+    "releasedAt": "2026-12-03T04:40:11+00:00",
+    "paths": [
+      "go-trong.html",
+      "games/go-trong.html"
+    ]
+  },
+  "dap-bong-bong": {
+    "commit": "8c465e2a3bdc6a24ba037273a3b558503a21749c",
+    "releasedAt": "2026-12-03T04:20:18+00:00",
+    "paths": [
+      "dap-bong-bong.html",
+      "games/dap-bong-bong.html"
+    ]
+  },
+  "doan-mau": {
+    "commit": "f118ed94ec68292b90294a45e37ba8de31529add",
+    "releasedAt": "2026-12-03T04:05:29+00:00",
+    "paths": [
+      "doan-mau.html",
+      "games/doan-mau.html"
+    ]
+  },
+  "xep-bong": {
+    "commit": "2658e5415d8a09dfac91155238f809488e7dce7b",
+    "releasedAt": "2026-12-03T03:51:08+00:00",
+    "paths": [
+      "xep-bong.html",
+      "games/xep-bong.html"
+    ]
+  },
+  "nem-bong-ro": {
+    "commit": "a6b2832aa4753403e89c07aa52d95e7115ae6930",
+    "releasedAt": "2026-12-03T03:42:45+00:00",
+    "paths": [
+      "nem-bong-ro.html",
+      "games/nem-bong-ro.html"
+    ]
+  },
+  "tim-so-khac": {
+    "commit": "3e08e7dd216208e2fe463cd66d333a917d6d9e1a",
+    "releasedAt": "2026-12-03T03:32:42+00:00",
+    "paths": [
+      "tim-so-khac.html",
+      "games/tim-so-khac.html"
+    ]
+  },
+  "hung-sao": {
+    "commit": "912f0f94c60809e8dce0fb3e25af1274a6f7238e",
+    "releasedAt": "2026-12-03T03:22:10+00:00",
+    "paths": [
+      "hung-sao.html",
+      "games/hung-sao.html"
+    ]
+  },
+  "xep-chu": {
+    "commit": "c96eb869289114aaf64313a9ae6f30ed574454f0",
+    "releasedAt": "2026-12-03T03:07:40+00:00",
+    "paths": [
+      "xep-chu.html",
+      "games/xep-chu.html"
+    ]
+  },
+  "dem-nhanh": {
+    "commit": "306f027f6bf56adf920623c49806c7c5bf9825fc",
+    "releasedAt": "2026-12-03T02:50:36+00:00",
+    "paths": [
+      "dem-nhanh.html",
+      "games/dem-nhanh.html"
+    ]
+  },
+  "nhay-lo-co": {
+    "commit": "5ae95b2d554a18b8f910ec8b2603233c2008ce49",
+    "releasedAt": "2026-12-03T02:34:48+00:00",
+    "paths": [
+      "nhay-lo-co.html",
+      "games/nhay-lo-co.html"
+    ]
+  },
+  "ban-cung": {
+    "commit": "de00a71a2edbd1e52d1339fe40dcb2aab7d1fec8",
+    "releasedAt": "2026-12-03T02:26:35+00:00",
+    "paths": [
+      "ban-cung.html",
+      "games/ban-cung.html"
+    ]
+  },
+  "noi-sao": {
+    "commit": "7e86b7d92fadf8554a59e38d88991f1df7e39b4c",
+    "releasedAt": "2026-12-03T02:11:05+00:00",
+    "paths": [
+      "noi-sao.html",
+      "games/noi-sao.html"
+    ]
+  },
+  "phi-ngua": {
+    "commit": "d0f0c7db6d6823e50661a7491f3a33ed850b2df5",
+    "releasedAt": "2026-12-03T01:56:11+00:00",
+    "paths": [
+      "phi-ngua.html",
+      "games/phi-ngua.html"
+    ]
+  },
+  "tim-bi-nang": {
+    "commit": "d0a54b0e6033a4898e8c62f3ac567d772e034bcf",
+    "releasedAt": "2026-12-03T01:47:02+00:00",
+    "paths": [
+      "tim-bi-nang.html",
+      "games/tim-bi-nang.html"
+    ]
+  },
+  "noi-ong": {
+    "commit": "7148b5a78108d03843bbdc83dd8bd2fb4ed176c5",
+    "releasedAt": "2026-12-03T01:30:39+00:00",
+    "paths": [
+      "noi-ong.html",
+      "games/noi-ong.html"
+    ]
+  },
+  "ban-bong-bay": {
+    "commit": "9fe7f09b6b7b446459a7417f2a6158562a8e51b0",
+    "releasedAt": "2026-12-03T01:19:10+00:00",
+    "paths": [
+      "ban-bong-bay.html",
+      "games/ban-bong-bay.html"
+    ]
+  },
+  "tim-kho-bau": {
+    "commit": "e8be6860ee79f08188030ae5f883ad0b00c3630c",
+    "releasedAt": "2026-12-03T01:09:41+00:00",
+    "paths": [
+      "tim-kho-bau.html",
+      "games/tim-kho-bau.html"
+    ]
+  },
+  "bat-buom": {
+    "commit": "c8c43a3408e0d5fb78a7634a9654c50f2a0a235f",
+    "releasedAt": "2026-12-03T00:58:07+00:00",
+    "paths": [
+      "bat-buom.html",
+      "games/bat-buom.html"
+    ]
+  },
+  "nho-hinh": {
+    "commit": "096a07c010cd2123a647e3d107f18158c377cb66",
+    "releasedAt": "2026-12-03T00:40:53+00:00",
+    "paths": [
+      "nho-hinh.html",
+      "games/nho-hinh.html"
+    ]
+  },
+  "dua-thuyen": {
+    "commit": "897502c7b9971fa1f2c7eaecf833c92a711634cb",
+    "releasedAt": "2026-12-03T00:29:10+00:00",
+    "paths": [
+      "dua-thuyen.html",
+      "games/dua-thuyen.html"
+    ]
+  },
+  "xep-domino": {
+    "commit": "b48fdc6fa03953d60a11615dbc061756a16537cf",
+    "releasedAt": "2026-12-03T00:14:48+00:00",
+    "paths": [
+      "xep-domino.html",
+      "games/xep-domino.html"
+    ]
+  },
+  "doan-hinh": {
+    "commit": "ccf2018d097bfc52ce27069cec28a157a91ab85c",
+    "releasedAt": "2026-12-02T23:47:53+00:00",
+    "paths": [
+      "doan-hinh.html",
+      "games/doan-hinh.html"
+    ]
+  },
+  "nhay-day": {
+    "commit": "2d48d7b13b282d83f2c7b124ef7f48f8d616a993",
+    "releasedAt": "2026-12-02T23:35:34+00:00",
+    "paths": [
+      "nhay-day.html",
+      "games/nhay-day.html"
+    ]
+  },
+  "noi-chu": {
+    "commit": "5b3de31d70339fc6d20d98fd4f20ed3f651d0891",
+    "releasedAt": "2026-12-02T23:23:18+00:00",
+    "paths": [
+      "noi-chu.html",
+      "games/noi-chu.html"
+    ]
+  },
+  "chat-trai-cay": {
+    "commit": "b8ac7d2b3f8fbdebe616b52e3d0168a7887a4eec",
+    "releasedAt": "2026-12-02T23:08:01+00:00",
+    "paths": [
+      "chat-trai-cay.html",
+      "games/chat-trai-cay.html"
+    ]
+  },
+  "tim-diem-khac": {
+    "commit": "8481ede09484aa1685b1134a9e6e37d8667af9c6",
+    "releasedAt": "2026-12-02T22:54:08+00:00",
+    "paths": [
+      "tim-diem-khac.html",
+      "games/tim-diem-khac.html"
+    ]
+  },
+  "o-an-quan": {
+    "commit": "ca4a5810462d56d2debaa3cace7d4e8a6ba87643",
+    "releasedAt": "2026-12-02T22:30:45+00:00",
+    "paths": [
+      "o-an-quan.html",
+      "games/o-an-quan.html"
+    ]
+  },
+  "cau-ca": {
+    "commit": "40ee3b70a57e012a0f7c782dfb9d821adcebcbec",
+    "releasedAt": "2026-12-02T22:19:44+00:00",
+    "paths": [
+      "cau-ca.html",
+      "games/cau-ca.html"
+    ]
+  },
+  "thap-ha-noi": {
+    "commit": "74ee810dfd36430821e3af71c135e7d5c3356995",
+    "releasedAt": "2026-12-02T22:02:53+00:00",
+    "paths": [
+      "thap-ha-noi.html",
+      "games/thap-ha-noi.html"
+    ]
+  },
+  "tim-chu": {
+    "commit": "3b941c2109c768213d834808128dd08a5dc149d9",
+    "releasedAt": "2026-12-02T21:54:52+00:00",
+    "paths": [
+      "tim-chu.html",
+      "games/tim-chu.html"
+    ]
+  },
+  "doan-so": {
+    "commit": "5f3a8b43a34f49ce1ebe3ca27d335ed03a4b93cc",
+    "releasedAt": "2026-12-02T21:44:55+00:00",
+    "paths": [
+      "doan-so.html",
+      "games/doan-so.html"
+    ]
+  },
+  "nem-phi-tieu": {
+    "commit": "64ac4191092228ed5cacf6827c78907467c5382e",
+    "releasedAt": "2026-12-02T21:36:47+00:00",
+    "paths": [
+      "nem-phi-tieu.html",
+      "games/nem-phi-tieu.html"
+    ]
+  },
+  "oan-tu-ti": {
+    "commit": "e3bc9675137d51c2e433283ac9367b66423601b8",
+    "releasedAt": "2026-12-02T21:05:37+00:00",
+    "paths": [
+      "oan-tu-ti.html",
+      "games/oan-tu-ti.html"
+    ]
+  },
+  "xep-mau": {
+    "commit": "c854e905af4ebd7cc315581e5df42d87a919d5e6",
+    "releasedAt": "2026-12-02T20:58:42+00:00",
+    "paths": [
+      "xep-mau.html",
+      "games/xep-mau.html"
+    ]
+  },
+  "tinh-nhanh": {
+    "commit": "ae1fc0e8e8e790f19815d4a7b33b6c91f6f4dc15",
+    "releasedAt": "2026-12-02T20:51:09+00:00",
+    "paths": [
+      "tinh-nhanh.html",
+      "games/tinh-nhanh.html"
+    ]
+  },
+  "do-vui": {
+    "commit": "1117d1b5b2b69de2ca6dedf1c2c1415bfc8e4967",
+    "releasedAt": "2026-12-02T20:38:56+00:00",
+    "paths": [
+      "do-vui.html",
+      "games/do-vui.html"
+    ]
+  },
+  "noi-ba": {
+    "commit": "f1528c7afc032a54d4e3d37922441e443f02e93a",
+    "releasedAt": "2026-12-02T20:31:23+00:00",
+    "paths": [
+      "noi-ba.html",
+      "games/noi-ba.html"
+    ]
+  },
+  "doan-chu": {
+    "commit": "b9c9e8cf6c059c6dde7ba879b54d0b6cb7973826",
+    "releasedAt": "2026-12-02T20:20:07+00:00",
+    "paths": [
+      "doan-chu.html",
+      "games/doan-chu.html"
+    ]
+  },
+  "bat-bong": {
+    "commit": "0f53bd12b04724ee639a52d104bc4a0bcca39301",
+    "releasedAt": "2026-12-02T20:07:45+00:00",
+    "paths": [
+      "bat-bong.html",
+      "games/bat-bong.html"
+    ]
+  },
+  "nho-so": {
+    "commit": "24c0a7f7d7d146c83120828db28f4c7f4ce5fa1b",
+    "releasedAt": "2026-12-02T19:55:23+00:00",
+    "paths": [
+      "nho-so.html",
+      "games/nho-so.html"
+    ]
+  },
+  "truot-so": {
+    "commit": "df93e25236645ca52552799c971bcb70bd78566c",
+    "releasedAt": "2026-12-02T18:57:07+00:00",
+    "paths": [
+      "truot-so.html",
+      "games/truot-so.html"
+    ]
+  },
+  "nhay-vuot": {
+    "commit": "278e6bc1441111758ff7dff8d65b61a0fd01c04b",
+    "releasedAt": "2026-12-02T18:47:23+00:00",
+    "paths": [
+      "nhay-vuot.html",
+      "games/nhay-vuot.html"
+    ]
+  },
+  "dua-xe": {
+    "commit": "0e36524953f453306a03e5280c4f0b1d38efd2b0",
+    "releasedAt": "2026-12-02T18:40:18+00:00",
+    "paths": [
+      "dua-xe.html",
+      "games/dua-xe.html"
+    ]
+  },
+  "me-cung": {
+    "commit": "e674f5115fbf7fd815e2ccad35d7a32b3ed23945",
+    "releasedAt": "2026-12-02T18:30:09+00:00",
+    "paths": [
+      "me-cung.html",
+      "games/me-cung.html"
+    ]
+  },
+  "xay-thap": {
+    "commit": "38a87f87fb18eeb1d1723c217fa465a132cc17d1",
+    "releasedAt": "2026-12-02T18:17:23+00:00",
+    "paths": [
+      "xay-thap.html",
+      "games/xay-thap.html"
+    ]
+  },
+  "simon": {
+    "commit": "84b9145a878dad3e81430294be022ca7d66c0b2c",
+    "releasedAt": "2026-12-02T18:07:12+00:00",
+    "paths": [
+      "simon.html",
+      "games/simon.html"
+    ]
+  },
+  "dap-chuot": {
+    "commit": "fca6b950e39db617463a2f1f263e12d32346250d",
+    "releasedAt": "2026-12-02T18:01:14+00:00",
+    "paths": [
+      "dap-chuot.html",
+      "games/dap-chuot.html"
+    ]
+  },
+  "co-caro": {
+    "commit": "ae49a933e9c4ebee38a4db63c0493f4ea3b4e422",
+    "releasedAt": "2026-12-02T17:52:00+00:00",
+    "paths": [
+      "co-caro.html",
+      "games/co-caro.html"
+    ]
+  },
+  "sudoku": {
+    "commit": "0370c391319eb2e6e71830123df72a9ca764118f",
+    "releasedAt": "2026-12-02T17:45:00+00:00",
+    "paths": [
+      "sudoku.html",
+      "games/sudoku.html"
+    ]
+  },
+  "ban-gach": {
+    "commit": "7da388fd8a5e12d2f58b264505851b780525b3af",
+    "releasedAt": "2026-12-02T17:37:55+00:00",
+    "paths": [
+      "ban-gach.html",
+      "games/ban-gach.html"
+    ]
+  },
+  "flappy": {
+    "commit": "9423ed91f8d88b142a1f8024c7f8c01c4ddfbfac",
+    "releasedAt": "2026-12-02T17:21:30+00:00",
+    "paths": [
+      "flappy.html",
+      "games/flappy.html"
+    ]
+  },
+  "do-min": {
+    "commit": "84dd3411763f07d8b7b575e81066ad947b32f73b",
+    "releasedAt": "2026-12-02T17:11:06+00:00",
+    "paths": [
+      "do-min.html",
+      "games/do-min.html"
+    ]
+  },
+  "snake": {
+    "commit": "dcf8ebee5787fce5e06f7af3ad50f4e73872bcf4",
+    "releasedAt": "2026-11-27T23:17:48+07:00",
+    "paths": [
+      "snake.html",
+      "games/snake.html"
+    ]
+  },
+  "memory": {
+    "commit": "4e259bc8b1765d07fe027753db11a6650e76586c",
+    "releasedAt": "2026-11-30T10:05:17+00:00",
+    "paths": [
+      "memory.html",
+      "games/memory.html"
+    ]
+  },
+  "2048": {
+    "commit": "4e259bc8b1765d07fe027753db11a6650e76586c",
+    "releasedAt": "2026-11-30T10:05:17+00:00",
+    "paths": [
+      "2048.html",
+      "games/2048.html"
+    ]
+  },
+  "tetris": {
+    "commit": "4bd05adb1ea2590b12e17a5eb13e2aa63c5b23d8",
+    "releasedAt": "2026-11-30T12:07:39+00:00",
+    "paths": [
+      "tetris.html",
+      "games/tetris.html"
+    ]
+  }
+}

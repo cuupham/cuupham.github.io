@@ -1,0 +1,92 @@
+import { assertReleaseDate } from './dates.js';
+const collator = new Intl.Collator('vi', { numeric: true });
+export const normalize = text => text.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('đ', 'd');
+
+export function sortedItems(config, items = config.source, order = 'newest') {
+  for (const item of items) assertReleaseDate(config.date(item), item.id);
+  const comparisons = {
+    newest: (a, b) => Date.parse(config.date(b)) - Date.parse(config.date(a)),
+    oldest: (a, b) => Date.parse(config.date(a)) - Date.parse(config.date(b)),
+    title: (a, b) => collator.compare(a.title ?? a.tieuDe, b.title ?? b.tieuDe),
+    ...config.compare,
+  };
+  return [...items].sort((a, b) => (comparisons[order] ?? comparisons.newest)(a, b) || a.id.localeCompare(b.id, 'en'));
+}
+export function paginate(items, pageSize, requested) {
+  if (!Number.isInteger(pageSize) || pageSize < 1) throw new Error('Invalid page size');
+  const pages = Math.max(1, Math.ceil(items.length / pageSize));
+  const numeric = Number(requested);
+  const page = Math.min(pages, Math.max(1, Number.isFinite(numeric) ? Math.trunc(numeric) : 1));
+  return { page, pages, total: items.length, items: items.slice((page - 1) * pageSize, page * pageSize) };
+}
+
+export async function mountCollection(config, { results, empty, filter = () => true, order = () => 'newest' } = {}) {
+  const items = await (config.prepare?.(config.source) ?? config.source);
+  // Validate ALL items, even those excluded by a filter.
+  sortedItems(config, items);
+  const list = document.querySelector(config.list);
+  list.tabIndex = -1;
+  const nav = document.createElement('nav');
+  nav.className = 'catalog-pagination';
+  nav.setAttribute('aria-label', `Phân trang ${config.label}`);
+  list.after(nav);
+  const status = results ?? document.createElement('p');
+  status.classList.add('catalog-results');
+  status.setAttribute('role', 'status');
+  if (!results) list.before(status);
+  let state;
+  function render({ reset = false, push = false, scroll = false } = {}) {
+    const url = new URL(location.href);
+    state = paginate(sortedItems(config, items.filter(filter), order()), config.pageSize, reset ? 1 : url.searchParams.get('page'));
+    url.searchParams.set('page', String(state.page));
+    if (url.href !== location.href) history[push ? 'pushState' : 'replaceState'](null, '', url);
+    list.replaceChildren(...state.items.map(item => {
+      const card = config.card(item);
+      card.dataset.itemId = item.id;
+      return card;
+    }));
+    const first = state.total ? (state.page - 1) * config.pageSize + 1 : 0;
+    const last = Math.min(state.page * config.pageSize, state.total);
+    status.textContent = `${state.total} ${config.label} · Hiển thị ${first}–${last}`;
+    if (empty) empty.hidden = state.total > 0;
+    nav.hidden = state.pages <= 1;
+    nav.replaceChildren();
+    function control(label, page, aria, disabled = false) {
+      const link = document.createElement('a');
+      const target = new URL(url);
+      target.searchParams.set('page', String(page));
+      link.textContent = label;
+      link.setAttribute('aria-label', aria);
+      if (disabled) {
+        link.setAttribute('aria-disabled', 'true');
+      } else {
+        link.href = target;
+        link.addEventListener('click', event => {
+          if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          history.pushState(null, '', target);
+          render({ scroll: true });
+        });
+      }
+      if (page === state.page && /^\d+$/.test(label)) link.setAttribute('aria-current', 'page');
+      nav.append(link);
+    }
+    control('Trước', state.page - 1, 'Trang trước', state.page === 1);
+    // A compact window prevents overflow as collections grow.
+    const numbers = [...new Set([1, state.pages, state.page - 1, state.page, state.page + 1])].filter(n => n > 0 && n <= state.pages).sort((a, b) => a - b);
+    numbers.forEach((number, index) => {
+      if (index && number - numbers[index - 1] > 1) {
+        const gap = document.createElement('span'); gap.textContent = '…'; gap.setAttribute('aria-hidden', 'true'); nav.append(gap);
+      }
+      control(String(number), number, `Trang ${number}`);
+    });
+    control('Sau', state.page + 1, 'Trang sau', state.page === state.pages);
+    if (scroll) {
+      list.focus({ preventScroll: true });
+      list.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+  }
+  window.addEventListener('popstate', () => render({ scroll: true }));
+  render();
+  return { update: () => render({ reset: true, push: true }), refresh: () => render(), get state() { return state; } };
+}
