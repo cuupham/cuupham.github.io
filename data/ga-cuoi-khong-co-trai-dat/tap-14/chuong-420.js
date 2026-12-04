@@ -1,0 +1,30 @@
+export const CHUONG = {
+  "id": "chuong-420",
+  "soChuong": 420,
+  "tieuDe": "Xưởng cạnh nơi con ở",
+  "arc": "arc-14",
+  "noiDung": [
+    "Đèn chuyển trên cổng cũ đổi trạng thái trước khi vành sáng cuối rút đi. Tối ngày hai trăm bốn mươi sáu, Kha đứng cùng An sau ranh quan sát; anh đã hứa dừng ở nơi có thể sống lâu dài, và lần này không còn một chuyến ghép kế tiếp để trì hoãn câu trả lời.",
+    "Đầu vận hành thực hiện bước cuối theo lịch đã ban hành.",
+    "Họ xác nhận tuyến trống cùng các điều kiện ngừng, cô lập chức năng chuyển và khóa theo trình tự được cấp. Thông báo kết thúc phát từ đầu có quyền: cổng cũ đã ngừng vĩnh viễn. Nó sẽ không sáng lại cho một chuyến muộn, không có lần chờ thêm vì ai còn muốn nhìn về Trái Đất.",
+    "Trong hành lang, đèn sinh hoạt vẫn sáng.",
+    "Nguồn riêng đã được nghiệm thu giữ đúng phần phục vụ, người trực tiếp tục ca, đường báo vẫn có đầu nhận. Kha nghe một bánh xe đi qua phía sau; đời sống không chạy từ cổng đang tắt nữa. Những kỳ dịch vụ vẫn cần được làm và trả tiếp, nhưng tối nay không có ai bị lấy mất bữa vì tuyến cũ kết thúc.",
+    "“Xong rồi hả ba?”",
+    "“Phần cổng xong rồi.”",
+    "Anh không nói mọi việc trên đời đã xong. Tám trăm người đã có nơi nhận thực, những lựa chọn tại vành đai đã thành đời sống định cư trong phạm vi được khảo sát; người giữ lựa chọn ở cảng có trách nhiệm tiếp riêng. Danh sách hộ tống đã khép mà không bỏ mất người không cùng cửa với con anh.",
+    "An nhìn khoảng tối thêm một lúc.",
+    "“Con tưởng sẽ nghe tiếng gì lớn hơn.”",
+    "Kha cũng từng nghĩ một chuyến dài phải kết thúc bằng thứ âm thanh đủ che nỗi sợ. Nhưng cổng tắt không gọi tên họ, không tuyên bố ai đã thắng; phía xa, có người nhắc nhau dọn bàn ăn. Uyên không trở lại trong ánh sáng cuối, và anh không mở máy để tìm một lần ngoại lệ.",
+    "Hai cha con rời chỗ nhìn theo lối dân.",
+    "Qua gian xưởng nhỏ, Kha đứng lại ở cửa. Trong giờ dùng đã nhận, anh muốn đặt mảnh vải An cho vào ngăn sạch; cô hỏi có thể nhìn từ ngoài không rồi đợi anh mở. Không ai bước vào vùng công tác của tàu, không có món vật liệu chưa nhận nào được đem về nhờ lúc cổng tắt người quản bận.",
+    "Tấm từng nằm trên thân toa giờ giữ khay dụng cụ.",
+    "Kha đặt mảnh vải xuống, vuốt phẳng một góc. Những phần tàu khác đang thuộc các ca tháo và nơi giữ đã bàn giao, đồ vay theo nghĩa vụ của nó; con tàu đã bắt đầu thành xưởng bằng công việc thật, không còn cần chở người để anh có nghề. Trên tường chưa có biển lớn.",
+    "“Ba định ghi gì ở cửa?” An hỏi.",
+    "“Giờ nhận việc. Với những việc ba làm được.”",
+    "“Nhớ ghi giờ nghỉ nữa.”",
+    "Anh cười, lấy tờ giấy được dùng, viết giờ theo kỳ gian đã nhận cùng phạm vi sửa nguội. Anh chừa giờ ăn, không ghi tên con vào đầu liên lạc; cái chốt vừa sửa đã trả công đủ nhỏ để anh biết mai phải tiếp tục kiếm sống, đủ thật để không phải gọi ai quay về tàu.",
+    "An đứng ngoài đọc hết rồi chào.",
+    "Cô đi về căn mình, nơi đã tự chọn, chỉ cách xưởng một quãng bộ được phép qua. Kha muốn hỏi con có ăn cùng không, nhớ hôm nay cô đã có phần riêng rồi đổi thành lời hẹn: khi nào muốn thì nhắn ba. Cô quay lại gật, không cần hứa sẽ ghé mỗi ngày.",
+    "Anh đóng cửa theo giờ, mang hộp riêng ra khỏi lối. Sau lưng, cổng cũ đã tối vĩnh viễn; trước mặt, đèn nơi ở của con nằm giữa những đèn khác trong vành đai đã khảo sát. Không đèn nào phải là Trái Đất. Kha đi về phần bữa của mình, để chiếc bàn ở lại chờ một ngày làm việc, không chờ thêm một lần lên tàu."
+  ]
+};
