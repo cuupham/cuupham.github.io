@@ -142,6 +142,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 85–89, chương 101–105",
       "suKien": "Kiểm thiếu phụ lục khi giao ca cổng; Miên hỏi hướng dẫn riêng chưa nộp hồ sơ. Túc giữ quyền từ chối lời chứng; bản trích và bảng nối mốc xác định dải khảo sát chạm mép bến cũ, chưa xác định người cư trú hay quan hệ gia đình."
+    },
+    {
+      "moc": "Ngày 90–94, chương 106–110",
+      "suKien": "Liễu tự giới hạn đề nghị rà lối về; Miên nộp yêu cầu cá nhân tra phần mình kê khai, chưa sửa quan hệ. Đối sổ đổi tên lối và đường nhận hồ sơ hiện nay; cấp nguồn thực cùng ca vận hành cho kỳ nối bảy ngày, chưa bắt đầu kỳ nối; Túc chưa làm chứng hay nộp hồ sơ."
     }
   ],
   "quanHe": [
@@ -919,6 +923,36 @@ export const STORY_INFO = {
         "id": "chuong-105",
         "soChuong": 105,
         "tieuDe": "Chỗ lối cũ đi qua",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Phần vải còn dùng được",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Bì thư của chính mình",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Một ca trực phải được trả công",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Hai tên của một lối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Cơm trước lượt khóa cổng",
         "arc": "arc-04"
       }
     ],
