@@ -1343,6 +1343,36 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Ngày mai chưa phải ca trực",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Người ở đầu dây còn lại",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Giá của phần nhìn thấy",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Miếng lót được vá xong",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Mép ảnh không nối thành đường",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Bài không có điểm đến sẵn",
+        "arc": "arc-06"
       }
     ],
     "trangThai": TRANG_THAI.DANG_RA
