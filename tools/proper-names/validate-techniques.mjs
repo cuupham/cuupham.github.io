@@ -31,6 +31,16 @@ export function validateTechniques(info, chapters, { bootstrap = false, bible = 
       assert(!labels.has(text), `${t.id}: duplicate label/alias`);
       labels.add(text);
     }
+    if (Object.hasOwn(t, 'canonicalFromChapter')) {
+      assert(positive(t.canonicalFromChapter) && t.canonicalFromChapter > t.firstNamedChapter && t.aliases.length > 0, `${t.id}: invalid temporal rename`);
+      const canonical = createLabelMatcher([{ text: t.ten }]);
+      const historical = createLabelMatcher(t.aliases.map(text => ({ text })));
+      const debut = matcher => Math.min(...chapters.filter(c => c.noiDung.some(p => matcher(p).length)).map(c => c.soChuong));
+      assert.equal(debut(historical), t.firstNamedChapter, `${t.id}: historical alias debut mismatch`);
+      const named = debut(canonical);
+      assert(named >= t.canonicalFromChapter, `${t.id}: premature canonical label`);
+      if (frontier >= t.canonicalFromChapter) assert(Number.isFinite(named), `${t.id}: canonical debut required at reached rename frontier`);
+    }
     const match = createLabelMatcher([t.ten, ...t.aliases].map(text => ({ text })));
     const appearances = chapters.filter(c => c.noiDung.some(p => match(p).length));
     assert.equal(Math.min(...appearances.map(c => c.soChuong)), t.firstNamedChapter, `${t.id}: debut mismatch/premature label`);

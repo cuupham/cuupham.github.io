@@ -1,6 +1,6 @@
 import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
-  kyThuat: [{ id: "doc-chong", ten: "Đọc Chồng", aliases: [], firstNamedChapter: 17 }],
+  kyThuat: [{ id: "doc-chong", ten: "Chồng Thửa", aliases: ["Đọc Chồng"], firstNamedChapter: 17, canonicalFromChapter: 131 }],
   highlightTechniques: { fromChapter: 131, mode: "first-per-chapter" },
   "id": "ho-khau-cua-nguoi-chua-sinh",
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
