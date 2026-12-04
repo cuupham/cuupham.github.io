@@ -2452,8 +2452,68 @@ export const STORY_INFO = {
         "soChuong": 320,
         "tieuDe": "Phần nước chưa hứa",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-321",
+        "soChuong": 321,
+        "tieuDe": "Ngày cần biết trước",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-322",
+        "soChuong": 322,
+        "tieuDe": "Căn phòng không thuê nữa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-323",
+        "soChuong": 323,
+        "tieuDe": "Phần đã làm phải trả",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-324",
+        "soChuong": 324,
+        "tieuDe": "Ấm nước tự tắt",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-325",
+        "soChuong": 325,
+        "tieuDe": "Nguồn tới trước giấy thu",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-326",
+        "soChuong": 326,
+        "tieuDe": "Ô lịch được xóa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-327",
+        "soChuong": 327,
+        "tieuDe": "Hai năm không cùng một túi",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-328",
+        "soChuong": 328,
+        "tieuDe": "Cột trống dưới con dấu",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-329",
+        "soChuong": 329,
+        "tieuDe": "Khung có chỗ chưa đủ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-330",
+        "soChuong": 330,
+        "tieuDe": "Sổ đặt cạnh hai chiếc bát",
+        "arc": "arc-11"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
