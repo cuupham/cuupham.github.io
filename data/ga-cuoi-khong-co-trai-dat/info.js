@@ -87,6 +87,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 14–15, chương 46–50",
       "suKien": "Lượt khảo sát không người qua và về ngày 14 với điện về giữ riêng, máy trả nguyên sau kiểm; dữ liệu chỉ chứng minh ô sàn gần và quay về. Phía nhận chưa mở khu lưu trú, cần kiểm khí và phân bổ nước; đoàn trả bến tới hết ngày 15, lập yêu cầu tiếp nhận theo giai đoạn, chưa người hay toa nào qua cổng."
+    },
+    {
+      "moc": "Ngày 15–17, chương 51–55",
+      "suKien": "Chốt bến hữu hạn tới ngày 18, rồi trả công/phí giữ tới hết ngày 20; kiểm nền bên nhận chưa cho lưu trú. Gió toa yếu được báo và đo chênh áp, chờ kiểm đầy đủ; đối mẫu nước sửa đầu thu và dụng cụ, chưa có quyền chuyển khách."
+    },
+    {
+      "moc": "Ngày 18–20, chương 56–60",
+      "suKien": "Đối lõi và đo xác nhận lọc đang dùng quá sức cản; dùng bộ dự phòng tương thích thay sau cô lập, sửa đệm trước thử tải. Khí tàu đạt giới hạn kiểm cho chặng kế theo điều kiện ghi, mất bộ lọc dự phòng đã đưa vào dùng; lõi cũ không còn dùng. Bên nhận chỉ mở phương án dùng ban ngày giới hạn, nước có đầu cấp/thu; chưa chuyển người hay tàu qua cổng."
     }
   ],
   "quanHe": [
@@ -507,8 +515,68 @@ export const STORY_INFO = {
         "soChuong": 50,
         "tieuDe": "Một ô sáng phía bên kia",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Hạn bến ở mặt sau",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Mùi bụi trong bản đo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Chỗ học cạnh cửa gió",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Giá của việc ở thêm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Chiếc bình phải quay về",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Người được để trống tên",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Lõi còn nguyên niêm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Đệm chưa nằm kín",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Bốn giờ chưa phải một nhà",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Chỗ trống dành cho bộ lọc",
+        "arc": "arc-02"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
