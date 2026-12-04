@@ -1393,6 +1393,36 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Phần việc để lại trên bàn",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Buổi hẹn có đường về",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Chữ ký ở cuối đường thư",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Người được hỏi cũng có một lịch riêng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Bát chè không đổi lấy một lời chứng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Khi không có tiếng trả lời",
+        "arc": "arc-06"
       }
     ],
     "trangThai": TRANG_THAI.DANG_RA
