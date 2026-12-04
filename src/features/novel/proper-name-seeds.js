@@ -13,6 +13,7 @@ export const PROPER_NAME_SEEDS = {
     "Lộc",
     "Nghi",
     "Tuân",
+    "Tây",
     "Đông",
     "Đỉnh Đông"
   ],
