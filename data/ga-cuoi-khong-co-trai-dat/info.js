@@ -111,6 +111,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 32–36, chương 76–80",
       "suKien": "Diễn tập dừng mất liên lạc, sửa vị trí quan sát rồi thử lại; kiểm khí và thử kéo ngắn nội bộ dưới giám sát đạt. Nhận toa công vụ với nhánh phụ cách ly, 800 người trên chín toa, biên 8% chỉ trong cấu hình và đường kiểm được cấp; chưa phép cổng. Sinh hoạt đã trả tới hết ngày 36."
+    },
+    {
+      "moc": "Ngày 36–38, chương 81–85",
+      "suKien": "Đối đủ 480 cân phôi hợp kim đã thuộc cấu hình cân cũ; sửa cộng trùng trong hồ sơ trước khi xét, không đổi tải thực. Đầu nhận hồi điều kiện khối lượng cho phương án tiếp nhận, chưa phép cổng; nhóm xin đánh giá dỡ sáu phôi, chưa dỡ hay bán. Sinh hoạt đã trả riêng tới hết ngày 40."
+    },
+    {
+      "moc": "Ngày 39–40, chương 86–90",
+      "suKien": "Ga dỡ sáu phôi bằng thiết bị riêng, giữ tạm có phí; nhóm chọn bán 240 cân hợp kim theo giá thu hồi, bàn giao và thanh toán thật ở chương 90. Cân lại cấu hình đạt phạm vi khối lượng đầu nhận yêu cầu, chưa giấy chạy mới hay phép cổng. Còn sáu phôi, 800 người và chín toa; sinh hoạt đã trả có điều kiện tới hết ngày 44."
     }
   ],
   "quanHe": [
@@ -718,8 +726,68 @@ export const STORY_INFO = {
         "soChuong": 80,
         "tieuDe": "Tên ghi trên ngăn tủ",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Mười hai phôi sáng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Giấc ngủ không đem đổi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Con số đi hai lần",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Mức tải ở phía bên kia",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Những thứ chưa thành dụng cụ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Sợi đai không còn võng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Giá của một lời giữ hộ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Túi chỉ có một ngăn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Số cân không mở được cửa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Kim loại ở lại ga",
+        "arc": "arc-03"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
