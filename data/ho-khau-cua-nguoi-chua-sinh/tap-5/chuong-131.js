@@ -9,6 +9,7 @@ export const CHUONG = {
     "“Chúng tôi đợi.”",
     "Chiếc áo đóng gói dính bột được treo sau cửa. Duyên mở phần phòng đã đồng ý, chỉ chỗ đặt giường, đường ra bếp và túi giấy thuê. Người kiểm đọc lại phạm vi trước khi bước qua ngưỡng; tủ riêng vẫn đóng, phòng Thoa không nằm trong lượt này.",
     "Miên tới theo phần hỗ trợ đối giấy đã phân công, không làm người xác nhận độc lập. Cô đứng bên bàn đủ sáng, đặt bản đồ và bản ghi cũ tách nhau. Duyên nhìn một lát rồi kéo ghế cho người đo, không đưa chiếc ghế ấy thành bằng chứng mình ở thường xuyên.",
+    "Duyên nhìn hai bản giấy, hỏi Miên có thể biết ai đã ghi chữ kho không. “Chồng Thửa — trước em gọi là Đọc Chồng — chỉ chồng bản đồ với giấy phân bổ của đúng thửa để tìm dấu cư trú, không đọc được ý người,” cô nói. “Tay em còn tê, tối nay em không làm lại. Mình đối giấy, để người kiểm xác nhận phần họ thấy.”",
     "“Ảnh cửa đóng vẫn còn trong hồ sơ?”",
     "“Còn, với thời điểm và giới hạn đã đối,” người kiểm đáp.",
     "Chị định giải thích thêm chuyện bột bay buổi chiều, rồi thôi. Hôm ấy chị đi làm; không cần thay một lý do đúng bằng lý do nghe thuận hơn. Chị lấy lịch ca riêng, chỉ dùng nó để đối giờ mình vắng mặt trong bức ảnh.",
