@@ -163,6 +163,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 63–65, chương 141–145",
       "suKien": "Chủ đoạn kiểm gối đỡ và nhận khảo sát nhẹ tiếp, chưa phép chạy tàu; sinh hoạt trả bằng tiền thực nhận tới hết ngày 67. Lụa tự trả phí đối bản tuyến, máy ga khảo sát qua khe tới vạch trước cổng tuyến vành đai rồi kiểm trả nguyên; mới khớp đầu tiếp cận phía này, chưa xác nhận đầu xa hay cư trú."
+    },
+    {
+      "moc": "Ngày 65–68, chương 146–150",
+      "suKien": "Đối mã cổng thực địa với trả lời hiện tại của bàn quản tuyến, xác định hành lang nối tới đầu vành đai trong phạm vi hồ sơ và chẩn đoán; chưa khảo sát hay đưa người qua cổng. Sinh hoạt trả tới hết ngày 70 trước hạn cũ; An tự chọn bài học tiếp. Bàn kế nhận bản hành lang có nguồn và giới hạn, đề nghị khảo sát đầu xa cùng kiểm tải tàu còn mở."
     }
   ],
   "quanHe": [
@@ -1174,8 +1178,38 @@ export const STORY_INFO = {
         "soChuong": 145,
         "tieuDe": "Khung cổng ở cuối đoạn",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Chiếc túi mở bằng một tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Câu hỏi gửi đúng đầu dây",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Đầu xa có mã trả lời",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Tên con ở dòng tự chọn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Hành lang tới vành đai",
+        "arc": "arc-05"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
