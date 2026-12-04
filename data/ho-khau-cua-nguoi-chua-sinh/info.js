@@ -335,6 +335,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 290–294, chương 316–320",
       "suKien": "Túc tự dự rà và nhận đường kiểm giấy nối hữu hạn, kiểm lượt dùng thật; máy chưa sửa. Đối riêng nghĩa vụ cũ với dự kiến kỳ tiếp, giữ không tự mở khoản ứng từ mẫu nháp. Nguồn giảm in chỉ được quyết cho một phần kỳ nối, kiểm thực hiện rồi báo rõ phần còn thiếu; ngân sách nhiều năm và hủy quyền vay còn chờ."
+    },
+    {
+      "moc": "Ngày 315–319, chương 341–345",
+      "suKien": "Đối nguồn mẫu chuyển kèm, nhận và kiểm đường xét hiện trạng riêng tại nơi dùng; yêu cầu bổ sung cũ chưa phát hành được xử lý, Nghi chưa có kết quả đổi nơi ở. Định nhận giải thích phạm vi nhận tin, chưa trao quyền."
+    },
+    {
+      "moc": "Ngày 320–324, chương 346–350",
+      "suKien": "Nghi nhận kết quả đổi nơi ở hiện hành và kiểm bản dùng, không nối suất dự kiến; dịch vụ còn đường xét riêng, giờ mất chưa bù. Định tự chọn hỏi một thông báo cụ thể, Miên nhận phạm vi đọc hữu hạn; Túc thử hộp bìa, không nhận việc quầy."
     }
   ],
   "quanHe": [
@@ -2578,6 +2586,66 @@ export const STORY_INFO = {
         "id": "chuong-340",
         "soChuong": 340,
         "tieuDe": "Khoảng trống vừa chiếc hộp",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-341",
+        "soChuong": 341,
+        "tieuDe": "Nét mực dưới ô trống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-342",
+        "soChuong": 342,
+        "tieuDe": "Chỉ mang phần được hỏi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-343",
+        "soChuong": 343,
+        "tieuDe": "Cửa nhận không có dòng kèm",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-344",
+        "soChuong": 344,
+        "tieuDe": "Một giấc ngủ không ghi vào sổ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-345",
+        "soChuong": 345,
+        "tieuDe": "Bản đọc ở cuối đường",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Những đêm không có người đứng cạnh",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Ghế để người bận đứng dậy",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Tờ giấy tìm được cửa bên",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Khi gọi lại không có người nghe",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Đặt sách lên chỗ khô",
         "arc": "arc-12"
       }
     ],
