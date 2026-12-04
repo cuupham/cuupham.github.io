@@ -4,7 +4,7 @@ import {
   createGame, move, rotate, tick, softDrop, hardDrop, dropDistance,
   dropInterval, COLS, ROWS,
 } from '../features/tetris/tetris-game.js';
-import { SWIPE_MIN_PX, bestKey } from '../features/shared/game-common.js';
+import { SWIPE_MIN_PX, bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { taoGameOverlay } from '../features/overlay/game-overlay.js';
 
 initThemeToggle();
@@ -54,7 +54,7 @@ canvas.width = COLS * CELL_PX;
 canvas.height = ROWS * CELL_PX;
 
 let gameState = createGame();
-let best = 0;
+let best = readGameScore(BEST_KEY, Number.isFinite);
 let started = false;
 let paused = false;
 let over = false;
@@ -62,25 +62,14 @@ let timer = null;
 let touchStart = null;
 let downTimer = null;
 
-try {
-  best = Number(localStorage.getItem(BEST_KEY)) || 0;
-} catch {
-  best = 0;
-}
-
 function renderBest() {
   bestEl.textContent = String(best);
 }
 
 function saveBest() {
-  if (gameState.score <= best) return;
-  best = gameState.score;
+  writeGameRecord(BEST_KEY, gameState.score, Number.isFinite);
+  best = Math.max(best, gameState.score, readGameScore(BEST_KEY, Number.isFinite));
   renderBest();
-  try {
-    localStorage.setItem(BEST_KEY, String(best));
-  } catch {
-    // Bộ nhớ cục bộ không dùng được thì vẫn giữ kỷ lục cho phiên hiện tại.
-  }
 }
 
 function renderHud() {

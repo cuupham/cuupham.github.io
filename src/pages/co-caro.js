@@ -31,7 +31,7 @@ let selected = MIDDLE_CELL;
 let computerTimer = null;
 let winningCells = [];
 let stats = loadStats();
-let statsBeforeResult = null;
+let lastResult = null;
 let audio = null;
 let soundEnabled = true;
 
@@ -51,7 +51,7 @@ const scoreOutputs = {
   bestStreak: game.querySelector('#best-streak'),
 };
 
-function loadStats() {
+function loadStats(fallback) {
   const defaults = { wins: 0, losses: 0, draws: 0, streak: 0, bestStreak: 0 };
   try {
     const saved = JSON.parse(localStorage.getItem(STATS_KEY));
@@ -59,7 +59,9 @@ function loadStats() {
       const value = saved?.[key];
       if (Number.isSafeInteger(value) && value >= 0) defaults[key] = value;
     }
-  } catch {}
+  } catch {
+    return fallback ?? defaults;
+  }
   return defaults;
 }
 
@@ -67,7 +69,8 @@ function renderStats() {
   for (const [key, output] of Object.entries(scoreOutputs)) output.value = stats[key];
 }
 
-function saveStats() {
+function saveStats(update) {
+  stats = update(loadStats(stats));
   renderStats();
   try {
     localStorage.setItem(STATS_KEY, JSON.stringify(stats));
@@ -221,11 +224,17 @@ function selectCell(index, focus = false) {
 }
 
 function finish(result, line = []) {
-  statsBeforeResult = { ...stats };
-  stats[result]++;
-  stats.streak = result === 'wins' ? stats.streak + 1 : 0;
-  stats.bestStreak = Math.max(stats.bestStreak, stats.streak);
-  saveStats();
+  saveStats(current => {
+    const streak = result === 'wins' ? current.streak + 1 : 0;
+    const next = {
+      ...current,
+      [result]: current[result] + 1,
+      streak,
+      bestStreak: Math.max(current.bestStreak, streak),
+    };
+    lastResult = { result, before: current, after: next };
+    return next;
+  });
 
   winningCells = line;
   winningCells.forEach(index => cells[index].classList.add('is-winning'));
@@ -258,23 +267,23 @@ function placeStone(index, stone) {
 }
 
 function play(index) {
-  if (board[index] !== null || computerTimer !== null || statsBeforeResult) return;
+  if (board[index] !== null || computerTimer !== null || lastResult) return;
   if (moves.length === 0) recordGamePlay(game);
   placeStone(index, PLAYER);
-  if (statsBeforeResult) return;
+  if (lastResult) return;
 
   turn.textContent = 'Lượt máy (O).';
   computerTimer = window.setTimeout(() => {
     computerTimer = null;
     placeStone(chooseComputerMove(), COMPUTER);
-    if (!statsBeforeResult) turn.textContent = 'Lượt bạn (X).';
+    if (!lastResult) turn.textContent = 'Lượt bạn (X).';
   }, 120);
 }
 
 function clearResult() {
   winningCells.forEach(index => cells[index].classList.remove('is-winning'));
   winningCells = [];
-  statsBeforeResult = null;
+  lastResult = null;
   overlay.hidden = true;
   status.textContent = '';
   boardElement.inert = false;
@@ -296,10 +305,14 @@ function cancelComputerTurn() {
 function undo() {
   if (!moves.length) return;
   cancelComputerTurn();
-  if (statsBeforeResult) {
-    stats = statsBeforeResult;
+  if (lastResult) {
+    const { result, before, after } = lastResult;
+    saveStats(current => {
+      if (Object.keys(after).every(key => current[key] === after[key])) return before;
+      // The aggregate cannot reconstruct streaks after intervening results.
+      return { ...current, [result]: Math.max(0, current[result] - 1) };
+    });
     clearResult();
-    saveStats();
   }
   if (board[moves.at(-1)] === COMPUTER) removeLastMove();
   const index = removeLastMove();

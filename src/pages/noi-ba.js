@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoGameOverlay } from '../features/overlay/game-overlay.js';
-import { SWIPE_MIN_PX } from '../features/shared/game-common.js';
+import { SWIPE_MIN_PX, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -41,7 +41,7 @@ const tiles = Array.from({ length: SIZE ** 2 }, (_, index) => {
 
 let board = createBoard();
 let score = 0;
-let best = 0;
+let best = readGameScore(BEST_KEY);
 let deadline = 0;
 let timer;
 let busy = false;
@@ -50,12 +50,6 @@ let focused = 0;
 let gesture;
 let audio;
 
-try {
-  const saved = Number(localStorage.getItem(BEST_KEY));
-  if (Number.isSafeInteger(saved) && saved > 0) best = saved;
-} catch {
-  // Kỷ lục vẫn được giữ trong phiên chơi.
-}
 bestEl.value = best;
 
 function row(index) { return Math.floor(index / SIZE); }
@@ -246,37 +240,34 @@ function addPoints({ matched, longest }, combo) {
   const gained = matched.size * 10 * lengthBonus * combo;
   score += gained;
   scoreEl.value = score;
-  if (score > best) {
-    best = score;
-    bestEl.value = best;
-    try {
-      localStorage.setItem(BEST_KEY, String(best));
-    } catch {
-      // Kỷ lục vẫn hiển thị trong phiên chơi.
-    }
-  }
+  writeGameRecord(BEST_KEY, score);
+  best = Math.max(best, score, readGameScore(BEST_KEY));
+  bestEl.value = best;
   const comboLabel = combo > 1 ? ` · Chuỗi ×${combo}` : '';
   statusEl.textContent = `+${gained} điểm${comboLabel}`;
   beep(520 + Math.min(combo - 1, 8) * 105);
 }
 
 async function trySwap(a, b) {
+  if (!updateClock()) return;
   const round = deadline;
   const roundActive = () => round === deadline && updateClock();
   busy = true;
   selected = -1;
   beep(320);
-  await exchange(a, b);
+  const slide = exchange(a, b);
+  let matches = findMatches(board);
+  if (matches.matched.size) addPoints(matches, 1);
+  await slide;
   if (!roundActive()) return;
 
-  let matches = findMatches(board);
   if (!matches.matched.size) {
     statusEl.textContent = 'Chưa nối được ba ô. Đã đổi lại.';
     await exchange(a, b);
   }
 
   for (let combo = 1; matches.matched.size; combo++) {
-    addPoints(matches, combo);
+    if (combo > 1) addPoints(matches, combo);
     await animateTiles([...matches.matched].map(index => [index, [
       { transform: 'scale(1)', opacity: 1 },
       { transform: 'scale(.65)', opacity: 0 },

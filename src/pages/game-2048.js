@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { newGame as createBoard, slide, spawnTile, hasTileAtLeast, canMove, SIZE } from '../features/game-2048/game-2048.js';
-import { SWIPE_MIN_PX, bestKey } from '../features/shared/game-common.js';
+import { SWIPE_MIN_PX, bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { taoGameOverlay } from '../features/overlay/game-overlay.js';
 
 initThemeToggle();
@@ -25,7 +25,7 @@ const boardEl = document.getElementById('board-2048');
 
 let board = createBoard();
 let score = 0;
-let best = 0;
+let best = readGameScore(BEST_KEY, Number.isFinite);
 let started = false;
 let won = false;
 let awaitingContinue = false;
@@ -33,25 +33,14 @@ let over = false;
 let tileElements = new Map();
 let touchStart = null;
 
-try {
-  best = Number(localStorage.getItem(BEST_KEY)) || 0;
-} catch {
-  best = 0;
-}
-
 function renderBest() {
   bestEl.textContent = String(best);
 }
 
 function saveBest() {
-  if (score <= best) return;
-  best = score;
+  writeGameRecord(BEST_KEY, score, Number.isFinite);
+  best = Math.max(best, score, readGameScore(BEST_KEY, Number.isFinite));
   renderBest();
-  try {
-    localStorage.setItem(BEST_KEY, String(best));
-  } catch {
-    // Bộ nhớ cục bộ không dùng được thì vẫn giữ kỷ lục cho phiên hiện tại.
-  }
 }
 
 const gameOverlay = taoGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton, secondary: overlaySecondary });

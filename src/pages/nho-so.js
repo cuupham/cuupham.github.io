@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -24,16 +25,10 @@ let phase = 'idle';
 let sequence = [];
 let inputPosition = 0;
 let score = 0;
-let best = 0;
+let best = readGameScore(BEST_KEY);
 let audioContext;
 let audioReady;
 
-try {
-  const savedBest = Number(localStorage.getItem(BEST_KEY));
-  if (Number.isSafeInteger(savedBest) && savedBest > 0) best = savedBest;
-} catch {
-  // Kỷ lục vẫn dùng được trong phiên chơi.
-}
 bestOutput.value = best;
 
 async function enableAudio() {
@@ -128,15 +123,9 @@ function chooseDigit(digit) {
   game.focus({ preventScroll: true });
   score += 1;
   scoreOutput.value = score;
-  if (score > best) {
-    best = score;
-    bestOutput.value = best;
-    try {
-      localStorage.setItem(BEST_KEY, String(best));
-    } catch {
-      // Kỷ lục vẫn hiển thị trong phiên chơi.
-    }
-  }
+  writeGameRecord(BEST_KEY, score);
+  best = Math.max(best, score, readGameScore(BEST_KEY));
+  bestOutput.value = best;
   turnStatus.textContent = `Hoàn thành vòng ${score}!`;
   progress.textContent = '';
   setTimeout(watchRound, 500);

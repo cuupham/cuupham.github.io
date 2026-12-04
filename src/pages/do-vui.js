@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 import { taoGameOverlay } from '../features/overlay/game-overlay.js';
 import { shuffle } from '../features/shared/shuffle.js';
 
@@ -137,13 +138,7 @@ let round;
 let deadline = 0;
 let timerId;
 let audio;
-let best = 0;
-try {
-  const saved = Number(localStorage.getItem(BEST_KEY));
-  if (Number.isSafeInteger(saved) && saved >= 0) best = saved;
-} catch {
-  // Kỷ lục chỉ lưu trong phiên chơi nếu không truy cập được bộ nhớ.
-}
+let best = readGameScore(BEST_KEY);
 bestDisplay.value = best;
 
 async function enableAudio() {
@@ -263,13 +258,9 @@ function startRound() {
 }
 
 function finishRound() {
-  if (round.score > best) {
-    best = round.score;
-    bestDisplay.value = best;
-    try {
-      localStorage.setItem(BEST_KEY, String(best));
-    } catch {}
-  }
+  writeGameRecord(BEST_KEY, round.score);
+  best = Math.max(best, round.score, readGameScore(BEST_KEY));
+  bestDisplay.value = best;
 
   board.inert = true;
   overlay.show('Hoàn thành ván chơi!',
