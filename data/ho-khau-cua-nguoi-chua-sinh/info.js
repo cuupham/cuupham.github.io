@@ -367,6 +367,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 350–354, chương 376–380",
       "suKien": "Chuẩn bị phương án nguồn nhiều năm từ việc tùy chọn chưa cam kết, giữ nghĩa vụ an toàn và công đã làm. Đối chi phí bảo trì, lịch tiền và điều kiện giám sát; hồ sơ phương án được nhận để thẩm tra, chưa cấp tiền hay hủy ràng buộc. Túc bọc sách bằng khoản riêng, Định tự theo câu hỏi."
+    },
+    {
+      "moc": "Ngày 355–359, chương 381–385",
+      "suKien": "Thẩm tra số dư và thời điểm nguồn; tách người lập với người kiểm, dừng lịch cũ gửi nhầm và xác nhận bản thay tại đầu nhận. Khung ngân sách nhiều năm cùng điều chỉnh năm đầu và phân công giám sát được quyết định; thi hành và gỡ quyền bảo đảm còn chờ. Túc giữ câu hỏi trường riêng."
     }
   ],
   "quanHe": [
@@ -2857,6 +2861,36 @@ export const STORY_INFO = {
         "id": "chuong-380",
         "soChuong": 380,
         "tieuDe": "Nơi nhận phương án, người chờ bữa tối",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Số dư không đi trước mùa mưa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Người lập bảng không giữ cả hai dấu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Tờ lịch cũ ở đầu nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Chiếc cúc chưa cần chị khâu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Quyết định có phần chưa được chi",
         "arc": "arc-13"
       }
     ],
