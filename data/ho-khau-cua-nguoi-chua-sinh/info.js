@@ -279,6 +279,10 @@ export const STORY_INFO = {
     {
       "moc": "Chương 246–250",
       "suKien": "Người chứng từ chối tham gia lần mới, không dùng lời cũ thay hiện trạng; Oanh chọn khảo sát cổng theo phạm vi riêng, tổ kiểm độc lập xác minh và người quản cổng dời giá xe; nhóm đối chi phí đã nhận, không đổi tiền thành lời chứng."
+    },
+    {
+      "moc": "Ngày 224–228, chương 251–255",
+      "suKien": "Túc nhận riêng phần quay lại do báo sai, chưa khép lượt đi đầu; khoản tiền chuyến hụt cũ đã thực nhận đủ, thời gian mất còn nguyên. Lịch một lượt được sửa khỏi cột hằng tuần; Liễu chọn khảo sát mới giới hạn, dừng đúng giờ vì phần dây chưa đủ điều kiện an toàn."
     }
   ],
   "quanHe": [
@@ -1961,6 +1965,36 @@ export const STORY_INFO = {
         "id": "chuong-250",
         "soChuong": 250,
         "tieuDe": "Những khoản còn để mở",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Tờ vé nằm ngoài phép chia",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Một ô giờ được gỡ xuống",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Dòng chữ không phải lời nhờ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Khoản đã đến tay người nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Nơi hẹn có người trả lời",
         "arc": "arc-09"
       }
     ],
