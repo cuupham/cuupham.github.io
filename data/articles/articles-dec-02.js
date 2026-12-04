@@ -38,7 +38,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Chọn phim hoạt hình theo độ tuổi và những cảnh dễ làm con sợ, rồi chọn thời lượng vừa sức. Cho con chọn giữa hai phim đã lọc để cả nhà đều có tiếng nói. Ngồi xem cùng con và hỏi về một cảnh con còn nhớ khi phim kết thúc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, nhìn từ sau ghế sofa, hai người lớn và hai trẻ cùng xem cảnh hoạt hình một chú thỏ chèo thuyền trên hồ, ánh đèn phòng ấm, không chữ và không logo\"><figcaption>Cả nhà cùng xem một bộ phim hoạt hình.</figcaption></figure>",
       "<h2>Độ tuổi và cảnh dễ sợ</h2>",
-      "<p>Xem nhãn độ tuổi trước, rồi đọc phần mô tả nội dung để biết phim có cảnh nào con dễ sợ. Common Sense Media gợi ý cân nhắc cả tính khí và sở thích của từng trẻ. Cùng một cảnh rượt đuổi, anh có thể thấy vui còn em lại muốn dừng.</p>",
+      "<p>Xem nhãn độ tuổi trước, rồi đọc phần mô tả nội dung để biết phim có cảnh nào con dễ sợ. Common Sense Media gợi ý cân nhắc cả tính khí và sở thích của từng trẻ. Cùng một cảnh rượt đuổi, có trẻ thấy vui, có trẻ lại muốn dừng.</p>",
       "<ul><li>Đọc kỹ mô tả nếu con từng sợ tiếng động lớn hoặc cảnh lạc người thân.</li><li>Ưu tiên cốt truyện mà con có thể hiểu nhân vật đang muốn làm gì.</li><li>Chọn chủ đề cả nhà đều muốn xem, chẳng hạn hành trình tìm đường về nhà.</li></ul>",
       "<h2>Thời lượng vừa sức con</h2>",
       "<p>So thời lượng ghi trên phim với khoảng thời gian con thường còn hứng thú theo dõi một câu chuyện. Common Sense Media gợi ý thử phim dài hơn khi con đã theo dõi được lâu hơn. Nếu con hay muốn đổi hoạt động giữa chừng, hãy chọn phim ngắn hơn cho buổi này.</p>",
@@ -180,7 +180,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Xem nhãn chăm sóc trước khi làm sạch áo, nhất là nếu bạn muốn tự giặt ở nhà. Một số áo dạ cho phép giặt nước, còn mẫu ghi chỉ giặt khô cần được mang đến tiệm. Giữa các lần làm sạch, bạn có thể chăm áo như sau.</p>",
       "<ul><li>Chải nhẹ áo dạ dệt thoi bằng bàn chải mềm theo chiều dọc thân áo để lấy bụi trên mặt vải.</li><li>Treo áo dệt thoi trên móc có đệm hoặc móc bản rộng ôm theo dáng vai.</li><li>Cuối mùa, cất áo sạch và khô hẳn vào túi kín để hạn chế sâu bướm ăn len.</li></ul>",
       "<h2>Mặc thử trước khi chọn</h2>",
-      "<p>Khi phân vân giữa hai chiếc, hãy mặc lại từng chiếc với bộ đồ bạn dùng nhiều nhất và chọn chiếc dễ cử động hơn. Nếu muốn giữ ấm thêm ở cổ, xem <a href=\"/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh\">cách chọn khăn quàng cổ mùa lạnh</a>.</p>"
+      "<p>Nếu hai chiếc đều vừa vai, chọn chiếc nhẹ hơn khi phải mặc lâu hoặc có vạt ít vướng hơn khi bạn thường ngồi xe. Nếu muốn giữ ấm thêm ở cổ, xem <a href=\"/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh\">cách chọn khăn quàng cổ mùa lạnh</a>.</p>"
     ]
   },
   {
@@ -253,7 +253,7 @@ export const ARTICLES_DEC_02 = [
       "<ul><li>Muốn chút ấm áp, thử <em>The Gift of the Magi</em> trong <em>The Four Million</em> của O. Henry, chuyện vợ chồng mua quà Giáng sinh.</li><li>Thích hài đen, thử <em>Tobermory</em> trong <em>The Chronicles of Clovis</em> của Saki. Một con mèo biết nói làm khách lúng túng.</li><li>Muốn đọc chậm, thử <em>Miss Brill</em> trong <em>The Garden Party and Other Stories</em> của Katherine Mansfield, về một buổi chiều trong công viên.</li></ul>",
       "<p>Hãy xem đây là gợi ý cho từng truyện. Một tập có thể đổi giọng từ truyện này sang truyện khác. Nếu tối nay bạn dễ bị ám ảnh bởi một cái kết buồn, thử đọc lại truyện quen mà bạn nhớ là để lại dư vị dễ chịu.</p>",
       "<h2>Ước lượng độ dài qua mục lục</h2>",
-      "<p>Xem trang bắt đầu của truyện bạn chọn và trang bắt đầu của truyện kế tiếp để ước lượng số trang. Sau đó đọc thử một trang để xem mình theo kịp nhịp kể không. Nếu phải đọc lại nhiều lần mới nắm được tình huống, hãy chọn truyện dễ theo dõi hơn.</p>",
+      "<p>Nếu mục lục có số trang, lấy trang mở đầu truyện sau trừ trang mở đầu truyện bạn chọn. Với truyện cuối tập hoặc bản không đánh số trang, mở truyện và lướt nhanh đến phần kết để ước lượng độ dài. Sau đó đọc thử một trang để xem mình theo kịp nhịp kể không. Nếu phải đọc lại nhiều lần mới nắm được tình huống, hãy chọn truyện dễ theo dõi hơn.</p>",
       "<p>Khi mượn sách hoặc xem bản đọc thử, hãy để ý xem bạn tìm được vài truyện vừa sức trong cùng một tập không. Một tập có nhiều truyện bạn muốn mở ngay sẽ tiện hơn cho những tối còn ít thời gian đọc.</p>",
       "<h2>Đọc một truyện rồi nghỉ</h2>",
       "<p>NHS gợi ý đọc thứ mình thích để thư giãn trước giờ ngủ và giảm dùng điện thoại hay máy tính bảng. Nếu có sách giấy, đặt sẵn cuốn sách ở chỗ đọc để dễ mở sách khi bạn muốn cất điện thoại.</p>",
@@ -685,7 +685,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Hãy đọc nhãn chăm sóc trước khi giặt áo khoác phao lông vũ. Nếu nhãn cho phép giặt máy, chọn chế độ nhẹ và nước giặt chuyên dụng cho lông vũ. Nếu được sấy máy, dùng nhiệt thấp và bóng sấy để lông khô đều, tơi trở lại.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, áo khoác phao lông vũ với các ngăn phồng đều đặt cạnh hai quả bóng sấy và cửa máy sấy mở, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Áo khoác phao lông vũ và hai quả bóng sấy.</figcaption></figure>",
       "<h2>Nhãn áo quyết định cách giặt</h2>",
-      "<p>Xem mục thành phần để biết áo nhồi lông vũ hay sợi tổng hợp. Với áo lông vũ, xem tiếp nhãn có cho giặt máy và sấy lồng hay không. Nhiệt độ nước và cách làm khô có thể khác giữa các mẫu, kể cả cùng hãng.</p>",
+      "<p>Xem mục thành phần để biết áo nhồi lông vũ hay sợi tổng hợp. Với áo lông vũ, xem nhãn có cho phép giặt máy và sấy máy hay không. Nhiệt độ nước và cách làm khô có thể khác giữa các mẫu, kể cả cùng hãng.</p>",
       "<h2>Giặt máy ở chế độ nhẹ</h2>",
       "<p>Nếu nhãn cho phép, ưu tiên máy cửa trước và giặt riêng áo. Chọn nước mát trong giới hạn ghi trên nhãn để giặt nhẹ nhàng. Dùng đúng liều nước giặt cho lông vũ ghi trên chai để dễ xả sạch.</p>",
       "<ol><li>Lấy hết đồ trong túi, kéo khóa và lộn trái áo.</li><li>Làm sạch ngăn chứa nước giặt và bỏ qua nước xả vải.</li><li>Chạy chế độ giặt nhẹ, rồi xả thêm nếu còn bọt.</li><li>Đỡ cả thân áo khi lấy ra. Nếu áo còn sũng, ép nhẹ bằng khăn để hút bớt nước.</li></ol>",
@@ -979,7 +979,7 @@ export const ARTICLES_DEC_02 = [
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại đặt trên giá đang chiếu cảnh phim hoạt hình, cạnh tách trà và đồng hồ để bàn, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Một suất phim ngắn trong giờ nghỉ.</figcaption></figure>",
       "<h2>Nguồn xem phim ngắn</h2>",
       "<p>Bắt đầu ở mục Screening Room của San Jose International Short Film Festival, nơi có phim chiếu trọn miễn phí và mục lọc theo thể loại. Phim đoạt giải Best of the Fest của liên hoan này có thể đủ điều kiện tranh Oscar. Bạn có thể lần theo tên phim từng đoạt giải để tìm bản phát hành chính thức.</p>",
-      "<p>Trên YouTube, kênh Short of the Week có các bản chiếu đầy đủ, như phim hoạt hình <i>The Windshield Wiper</i> dài 15 phút 7 giây. Khi tìm một tựa cụ thể, hãy đối chiếu tên đơn vị đăng với thông tin từ nhà làm phim hoặc liên hoan.</p>",
+      "<p>Trên Short of the Week, mở trang giới thiệu phim The Windshield Wiper của Alberto Mielgo để tìm bản chiếu. Phim hoạt hình dài khoảng 15 phút. Khi tìm một tựa cụ thể, hãy đối chiếu tên đơn vị đăng với thông tin từ nhà làm phim hoặc liên hoan.</p>",
       "<h2>Thử vài phút đầu</h2>",
       "<p>Hướng dẫn của Ủy ban Điện ảnh New Zealand khuyên người viết phim ngắn sớm đưa khán giả vào chuyện và xây nhịp tới một cao trào. Khi xem thử, hãy để ý xem tình huống mở đầu có khiến bạn muốn biết chuyện gì xảy ra tiếp theo.</p>",
       "<p>Xem xong, thử nghĩ lại chi tiết nào ở đầu phim khiến đoạn kết có sức nặng. Một lựa chọn của nhân vật hoặc một hình ảnh lặp lại có thể khép câu chuyện và vẫn để bạn nghĩ tiếp sau khi màn hình tắt.</p>",
@@ -1015,7 +1015,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Chăm lớp trượt nước</h2>",
       "<p>Lớp xử lý bề mặt DWR giúp nước đọng thành giọt rồi lăn khỏi vải. Nếu nước lan thành mảng sẫm, hãy giặt và làm khô theo nhãn áo rồi thử nhỏ nước lại. Nếu vải vẫn dễ ướt, dùng sản phẩm phục hồi DWR phù hợp với hướng dẫn của hãng.</p>",
       "<h2>Thử áo trước khi mua</h2>",
-      "<p>Trước khi mua, hãy thử áo cùng bộ đồ bạn hay mặc trên đường đi làm. Nếu hay mặc thêm áo ấm bên dưới, xem <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">cách mặc nhiều lớp mùa lạnh</a> để chọn đồ mặc trong vừa với áo khoác.</p>"
+      "<p>Nếu cả hai áo đều vừa, xem mẫu nào che kín hơn ở khóa chính và cổ tay. Nếu thường gấp áo bỏ ba lô, thử gấp từng mẫu trước khi chọn. Nếu hay mặc thêm áo ấm bên dưới, xem <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">cách mặc nhiều lớp mùa lạnh</a> để chọn đồ mặc trong vừa với áo khoác.</p>"
     ]
   },
   {
@@ -1027,7 +1027,7 @@ export const ARTICLES_DEC_02 = [
     "slug": "bai-viet-sap-xep-ban-lam-viec",
     "href": "/bai-viet/bai-viet.html?bai=sap-xep-ban-lam-viec",
     "body": [
-      "<p>Đặt hẹn 15 phút để dọn mặt bàn và chừa một khoảng trống ngay trước chỗ ngồi. Nhấc đồ rời ra để phân loại, chỉ đặt lại món dùng hằng ngày rồi gom dây về mép sau. Cuối tuần, lặp lại lượt dọn này để trả đồ về đúng chỗ.</p>",
+      "<p>Bật hẹn giờ 15 phút để dọn mặt bàn và chừa một khoảng trống ngay trước chỗ ngồi. Nhấc đồ rời ra để phân loại, chỉ đặt lại món dùng hằng ngày rồi gom dây về mép sau. Cuối tuần, lặp lại lượt dọn này để trả đồ về đúng chỗ.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, bàn làm việc nhìn chéo từ bên hông, sổ và bút cạnh bàn phím, khoảng trống phía trước và dây màn hình được gom sát mép sau, không chữ và không logo\"><figcaption>Đồ dùng hằng ngày trong tầm tay, dây đi sát mép sau.</figcaption></figure>",
       "<h2>Dọn và phân loại đồ</h2>",
       "<p>Dành ba phút đầu để chuyển đồ rời sang một ghế trống hoặc một mặt phẳng bên cạnh. Nhấc bàn phím lên lau chỗ bên dưới, rồi lau quanh chân màn hình. Trong năm phút tiếp theo, chia đồ thành ba nhóm và đặt lại những món dùng hằng ngày.</p>",
@@ -1121,7 +1121,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Cất áo sạch và khô</h2>",
       "<p>Gấp áo đặt trên kệ để vai áo giữ dáng. Khi cất qua mùa, cho áo đã sạch và khô hẳn vào hộp kín có nắp. Cách này giúp hạn chế bướm đêm tiếp cận và đẻ trứng trên áo, vì ấu trùng của chúng có thể ăn sợi len.</p>",
       "<h2>Mặc thử trước khi mua</h2>",
-      "<p>Hãy mang theo chiếc áo thun bạn định mặc lót để thử cả hai lớp cùng lúc. Khi đã tìm được áo len vừa ý, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">phối thêm lớp ngoài cho ngày lạnh</a>.</p>"
+      "<p>Nếu hai chiếc đều mềm khi thử, chọn chiếc có cổ và bo tay ít cọ nhất khi bạn cử động và có cách giặt phù hợp với thói quen ở nhà. Khi đã tìm được áo len vừa ý, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">phối thêm lớp ngoài cho ngày lạnh</a>.</p>"
     ]
   },
   {
@@ -1450,14 +1450,14 @@ export const ARTICLES_DEC_02 = [
       "<p>Giày vải bạt và vải lưới nên làm sạch nhẹ bằng tay, còn da trơn chỉ cần lau bằng khăn ẩm. Phơi giày ở chỗ thoáng, tránh nắng trực tiếp. Khi giày khô, thử phối với quần bò và áo thun trơn cho một bộ mặc hằng ngày.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, giày trắng bằng vải bạt, da trơn và vải lưới đặt cạnh bàn chải lông mềm, khăn trắng và quần bò xanh gấp gọn\"><figcaption>Ba chất liệu giày trắng và đồ vệ sinh.</figcaption></figure>",
       "<h2>Làm sạch theo chất liệu</h2>",
-      "<p>Xem hướng dẫn chăm sóc của đôi giày trước khi làm ướt. Tháo dây, phủi bụi khô rồi thử dung dịch làm sạch ở một góc khuất. Với vết bẩn ở viền đế cao su, dùng khăn ẩm lau riêng để khỏi kéo bùn lên thân giày. <a href=\"https://www.clarks.com/en-us/editorial/how-to-keep-white-shoes-clean\">Hướng dẫn vệ sinh giày trắng của Clarks</a>.</p>",
+      "<p>Xem hướng dẫn chăm sóc của đôi giày trước khi làm ướt. Tháo dây, phủi bụi khô rồi <a href=\"https://www.clarks.com/en-us/editorial/how-to-keep-white-shoes-clean\">thử dung dịch làm sạch ở một góc khuất</a>. Với vết bẩn ở viền đế cao su, dùng khăn ẩm lau riêng để khỏi kéo bùn lên thân giày.</p>",
       "<ul><li>Với vải bạt, chấm nước giặt dịu pha loãng lên vết bẩn, chải bằng bàn chải mềm rồi lau bọt bằng khăn ẩm.</li><li>Với da trơn, lau bằng khăn mềm vắt kỹ. Nếu cần, thêm chút xà phòng dịu rồi lau lại bằng khăn sạch.</li><li>Với vải lưới, chấm bàn chải mềm vào nước xà phòng loãng, chải nhẹ theo chiều sợi rồi thấm bọt bằng khăn sạch.</li></ul>",
-      "<p>Với giày lưới, chải nhẹ nhiều lượt nếu vết bẩn còn rõ. Đổi chiều chải khi hướng sợi thay đổi ở từng mảng. Nếu thấy sợi vướng vào bàn chải, dừng lại và dùng khăn thấm phần dung dịch còn trên mặt giày. <a href=\"https://www.nike.com/a/how-to-clean-flyknit-mesh\">Hướng dẫn vệ sinh giày lưới của Nike</a>.</p>",
+      "<p>Với giày lưới, chải nhẹ nhiều lượt nếu vết bẩn còn rõ. Đổi chiều chải khi hướng sợi thay đổi ở từng mảng. Nếu thấy sợi vướng vào bàn chải, dừng lại và dùng <a href=\"https://www.nike.com/a/how-to-clean-flyknit-mesh\">khăn thấm phần dung dịch còn trên mặt giày</a>.</p>",
       "<h2>Phơi khô, xử lý vết mới</h2>",
-      "<p>Phơi giày và dây riêng ở nơi thoáng, tránh nắng trực tiếp. Tránh máy sấy và chờ cả mặt ngoài lẫn lớp lót khô hẳn rồi mới xỏ dây để mang. Có thể kiểm tra bằng cách chạm tay vào lớp lót ở mũi giày. <a href=\"https://www.adidas.com/us/blog/417793/how-to-clean-shoes\">Hướng dẫn phơi giày của Adidas</a>.</p>",
+      "<p><a href=\"https://www.adidas.com/us/blog/417793/how-to-clean-shoes\">Phơi giày và dây riêng ở nơi thoáng, tránh nắng trực tiếp</a>. Tránh máy sấy và chờ cả mặt ngoài lẫn lớp lót khô hẳn rồi mới xỏ dây để mang. Có thể kiểm tra bằng cách chạm tay vào lớp lót ở mũi giày.</p>",
       "<p>Sau khi mang, phủi bụi và lau vết mới ngay khi thấy để hạn chế vết bẩn bám lâu. Nếu đường nhiều bùn, đổi sang đôi khác. Cất giày đã khô ở nơi khô ráo để lần sau có thể lấy ra mang ngay.</p>",
       "<h2>Phối giày với đồ sẵn có</h2>",
-      "<p>Bắt đầu với chiếc quần bạn hay mặc nhất và thử đôi giày trước gương. Áo trơn dễ ghép với quần bò, còn áo khoác dáng đứng hợp với quần tây khi nơi làm việc cho phép mang giày thể thao. <a href=\"https://www.whowhatwear.com/best-white-sneakers\">Gợi ý phối giày trắng của Who What Wear</a>.</p>",
+      "<p>Bắt đầu với chiếc quần bạn hay mặc nhất và thử đôi giày trước gương. Áo trơn dễ ghép với quần bò, còn áo khoác dáng đứng hợp với quần tây khi nơi làm việc cho phép mang giày thể thao. Nếu cần thêm ý tưởng phối đồ, xem <a href=\"https://www.whowhatwear.com/best-white-sneakers\">các bộ với sneaker trắng của Who What Wear</a>.</p>",
       "<ul><li>Mặc quần bò ống đứng và áo thun trắng cho những ngày bình thường.</li><li>Phối quần tây xám với áo khoác dáng đứng khi đi làm.</li><li>Khi đi chơi, thử quần màu kem và áo sáng màu để bộ đồ cùng tông với giày.</li></ul>",
       "<h2>Chọn bộ cho ngày mai</h2>",
       "<p>Chọn sẵn một bộ trong lúc chờ giày khô để sáng mai có thể mặc ngay. Thử ghép đôi giày với các món trong bài <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">thời trang tối giản</a>. Nếu cần chuẩn bị nhanh, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">cách phối đồ đi làm trong 5 phút</a>.</p>"
@@ -1505,7 +1505,7 @@ export const ARTICLES_DEC_02 = [
       "<ul><li>Thích và hay mặc: giữ ở chỗ dễ lấy.</li><li>Thích nhưng ít mặc: tìm một dịp mặc cụ thể hoặc cất vào hộp chờ.</li><li>Không thích hoặc không vừa: để riêng đồ còn tốt để cho đi.</li><li>Cần sửa: ghi rõ chỗ hỏng và để riêng đến lúc xử lý.</li></ul>",
       "<h2>Giữ đồ theo dịp mặc</h2>",
       "<p>Một chiếc áo khoác ít dùng vẫn đáng giữ nếu bạn cần nó vào những sáng gió lạnh. Thử khoác lên bộ đồ bạn thường mặc và xem tay áo có đủ chỗ để co duỗi thoải mái không.</p>",
-      "<p>Nếu muốn gom một nhóm đồ dễ phối, khoảng 15–40 món là mốc tham khảo. Chọn từ đồ đang có và ưu tiên món bền, vừa vặn. Số món nên theo lịch sinh hoạt và nhịp giặt của bạn.</p>",
+      "<p>Trước khi cho đi món ít mặc, kiểm tra xem tủ còn món nào làm được việc tương tự. Nếu đã có hai chiếc áo khoác cho ngày mưa, giữ chiếc vừa hơn và dễ dùng hơn.</p>",
       "<h2>Sửa món bạn sẽ mặc lại</h2>",
       "<p>Thử nghĩ đến lần mặc đầu tiên sau khi sửa. Nếu bạn sẵn lòng mặc chiếc quần vừa người ngay khi khâu lại gấu, hãy hẹn ngày sửa. Với khóa kéo hỏng, hỏi giá trước rồi cân nhắc số lần bạn sẽ dùng món đó.</p>",
       "<h2>Cho đi đồ còn tốt</h2>",
@@ -1611,7 +1611,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Phối đồ đi làm, đi chơi</h2>",
       "<ul><li>Đi làm: mặc áo cổ lọ mỏng dưới áo blazer dày, phối với quần âu.</li><li>Đi làm ngày lạnh hơn: mặc sơ mi dưới áo len cổ tròn rồi khoác áo len dạ.</li><li>Đi chơi: phối áo nỉ có mũ với áo phao ngắn, quần bò và giày thể thao.</li><li>Đi chơi với chân váy: mặc áo len dày dáng rộng cùng chân váy dài và bốt để giữ ấm chân.</li></ul>",
       "<h2>Tủ đồ nhỏ, dễ phối</h2>",
-      "<p>Bắt đầu từ đồ đang có và lấy 25–40 món làm mốc tham khảo cho tủ đồ mùa lạnh. Chọn 3–4 màu trung tính và 1–2 màu nhấn để dễ phối, rồi chỉ mua món còn thiếu. Xem thêm cách chọn đồ trong bài <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">thời trang tối giản</a> và cách <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">phối đồ đi làm trong 5 phút</a>.</p>"
+      "<p>Từ đồ sẵn có, thử một bộ cho ngày lạnh nhất bạn thường gặp. Kéo khóa áo ngoài rồi ngồi xuống và đưa tay ra trước. Nếu vải dồn ở khuỷu tay, thử đổi lớp giữa sang áo len mỏng hoặc gi-lê. Xem thêm cách chọn đồ trong bài <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">thời trang tối giản</a> và cách <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">phối đồ đi làm trong 5 phút</a>.</p>"
     ]
   },
   {
@@ -1732,14 +1732,14 @@ export const ARTICLES_DEC_02 = [
     "slug": "bai-viet-phoi-do-di-lam-5-phut",
     "href": "/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut",
     "body": [
-      "<p>Muốn phối đồ đi làm trong 5 phút, hãy chọn và treo sẵn cả bộ từ tối hôm trước. Dùng một công thức quen với màu nền trung tính và một điểm nhấn. Sáng dậy, bạn chỉ việc mặc bộ đã chọn và chỉnh trang trước khi ra cửa.</p>",
+      "<p>Chọn và treo sẵn cả bộ từ tối hôm trước. Sáng hôm sau, dành năm phút để mặc, mang giày và chỉnh trang. Giữ một bộ dự phòng đã thử cho ngày thời tiết đổi. Dùng một công thức quen với màu nền trung tính và một điểm nhấn. Sáng dậy, bạn chỉ việc mặc bộ đã chọn và chỉnh trang trước khi ra cửa.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa góc tủ gọn gàng dưới ánh đèn buổi tối, với sơ mi trắng ngà và quần xám treo cùng nhau, khăn xanh rêu trên móc và giày đen bên dưới\"><figcaption>Bộ đồ đi làm được treo sẵn từ tối.</figcaption></figure>",
       "<h2>Tủ đồ gọn, dễ phối</h2>",
       "<p>Bắt đầu bằng những món bạn đã có và hay mặc đi làm. Các hướng dẫn về tủ đồ tối giản đưa ra những khoảng khác nhau, trải từ 15 đến 40 món. Hãy lấy đó làm mốc tham khảo và chọn số món phù hợp với lịch giặt đồ của bạn.</p>",
       "<p>Chọn 3–4 màu trung tính và 1–2 màu nhấn từ những màu bạn vẫn mặc. Có thể để đồ trung tính chiếm khoảng 70% số món trong tủ. Để chọn màu nền, hãy nhìn vào chiếc quần hoặc chân váy bạn hay mặc nhất.</p>",
       "<p>Khi muốn thêm đồ, hãy thử quy tắc “1 vào, 1 ra” để tủ không đầy dần. Trước khi mua, chia giá món đồ cho số lần bạn dự kiến mặc. Hãy ước tính số lần mặc dựa trên những bộ bạn có thể phối với món đó.</p>",
       "<h2>Công thức phối đồ đi làm</h2>",
-      "<p>Tám áo và bốn món thuộc nhóm quần hoặc chân váy cho 32 cách ghép nếu áo nào cũng phối được với cả bốn món. Một ví dụ khác dùng tủ 15 món để phối hơn 30 bộ với 3–4 đôi giày.</p>",
+      "<p>Chọn một chiếc quần âu có thể mặc với cả sơ mi và áo dệt kim. Thử sẵn hai bộ với cùng một đôi giày để sáng mai có phương án đổi nếu một chiếc áo đang chờ giặt.</p>",
       "<p>Giữ sẵn 3–4 công thức hợp với quy định trang phục ở chỗ làm. Mỗi công thức là một kiểu kết hợp bạn đã mặc thử. Chụp lại bộ bạn thấy thoải mái để lần sau có thể chọn từ ảnh ngay cả khi đang vội.</p>",
       "<ul><li>Ngày có cuộc họp: sơ mi trắng ngà, quần âu xám và giày đen.</li><li>Ngày làm việc thường lệ: áo dệt kim màu kem, chân váy đen và giày bệt.</li><li>Ngày được mặc thoải mái: áo có cổ màu trắng, quần jeans sẫm và giày thể thao trơn.</li><li>Ngày cần thêm lớp áo: váy suông màu than, áo khoác mỏng và giày kín mũi.</li></ul>",
       "<p>Thử dùng một điểm nhấn để đổi vẻ ngoài của bộ đồ quen. Hôm muốn mặc lại bộ sơ mi trắng ngà và quần âu xám, bạn có thể thêm một chiếc khăn xanh rêu và giữ nguyên đôi giày đen.</p>",
@@ -1912,12 +1912,12 @@ export const ARTICLES_DEC_02 = [
     "title": "Cách theo dõi truyện đang ra trên Tobirift",
     "date": "2026-12-02",
     "category": "Tin Tobirift",
-    "excerpt": "Trong Kho truyện, chọn 'Đang ra' để xem các truyện còn cập nhật. Mở thẻ Hộ Khẩu Của Người Chưa Sinh và xem dòng 'Cập nhật khung' cùng số chương hiện có.",
+    "excerpt": "Trong Kho truyện, chọn “Đang ra”, mở một thẻ trong kết quả rồi xem ngày “Cập nhật khung” và số chương có nội dung. Để tìm Hộ Khẩu Của Người Chưa Sinh, chọn “Hoàn thành” hoặc tìm bằng tên truyện.",
     "slug": "bai-viet-theo-doi-truyen-dang-ra",
     "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra",
     "body": [
-      "<p>Trong Kho truyện, chọn 'Đang ra' để xem các truyện còn cập nhật. Mở thẻ Hộ Khẩu Của Người Chưa Sinh và xem dòng 'Cập nhật khung' cùng số chương hiện có.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Minh họa trang Kho truyện Tobirift với bộ lọc Đang ra và thẻ Hộ Khẩu Của Người Chưa Sinh có dòng Cập nhật khung\"><figcaption>Ngày cập nhật nằm ngay trên thẻ truyện trong Kho truyện.</figcaption></figure>",
+      "<p>Trong Kho truyện, chọn “Đang ra”, mở một thẻ trong kết quả rồi xem ngày “Cập nhật khung” và số chương có nội dung. Để tìm Hộ Khẩu Của Người Chưa Sinh, chọn “Hoàn thành” hoặc tìm bằng tên truyện.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa trang Kho truyện Tobirift với bộ lọc Đang ra và một thẻ truyện đang ra có dòng Cập nhật khung\"><figcaption>Ngày cập nhật nằm ngay trên thẻ truyện trong Kho truyện.</figcaption></figure>",
       "<h2>Xem ngày và số chương</h2>",
       `<p>Kho truyện hiện có ${STORY_OVERVIEW.storyCount} truyện với tổng cộng ${STORY_OVERVIEW.chapterTotal} chương. Hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện đang ra và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện hoàn thành.</p>`,
       "<p>Trên thẻ <a href=\"/truyen/ho-khau-cua-nguoi-chua-sinh.html\">Hộ Khẩu Của Người Chưa Sinh</a>, dòng “Cập nhật khung” nằm cạnh số tập và số chương có nội dung. Khi ghé lại, hãy so ngày và số chương với lần trước rồi bấm “Xem chi tiết” để mở mục lục.</p>",
@@ -2019,8 +2019,8 @@ export const ARTICLES_DEC_02 = [
       "<p>Phim chuyển thể dễ gây tranh cãi khi sửa đúng chi tiết khiến độc giả gắn bó với nguyên tác. Một vai chính bị đẩy lùi hay một đoạn kết bị cắt có thể khiến câu chuyện quen thuộc mang ý nghĩa khác hẳn.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa một cuốn tiểu thuyết mở cạnh dải phim, với hai nhân vật đổi vị trí tiền cảnh và hậu cảnh giữa trang sách và khung hình\"><figcaption>Từ trang sách lên màn ảnh, trọng tâm câu chuyện có thể đổi.</figcaption></figure>",
       "<h2>Đổi nhân vật trung tâm</h2>",
-      "<p>Trong tiểu thuyết <em>Lưỡng Kinh Thập Ngũ Nhật</em> của Mã Bá Dung, bổ khoái Ngô Định Duyên dẫn dắt câu chuyện. Bản truyền hình đặt thái tử Chu Chiêm Cơ vào trung tâm, còn Ngô Định Duyên chủ yếu đồng hành và bảo vệ thái tử.</p>",
-      "<p>Khi quyền dẫn dắt chuyển từ một người xuất thân bình dân sang thái tử, khán giả theo dõi biến cố từ một vị thế khác. Độc giả từng dõi theo Định Duyên có thể hụt hẫng khi quyết định của anh ít ảnh hưởng đến diễn biến trên phim.</p>",
+      "<p>Trong tiểu thuyết <em>Lưỡng Kinh Thập Ngũ Nhật</em> của Mã Bá Dung, bổ khoái Ngô Định Duyên dẫn dắt câu chuyện. Bản truyền hình lấy hành trình hồi kinh của Chu Chiêm Cơ làm trục chính. Ngô Định Duyên vẫn có những quyết định làm đổi hướng câu chuyện, như khi anh tự bắt giữ thái tử ở đầu phim.</p>",
+      "<p>Khi quyền dẫn dắt chuyển từ một người xuất thân bình dân sang thái tử, khán giả theo dõi biến cố từ một vị thế khác. Việc đặt mục tiêu của thái tử ở trung tâm có thể làm thay đổi cách khán giả theo dõi những lựa chọn ấy.</p>",
       "<p>Phản ứng với phim Hoa ngữ chuyển thể cũng cho thấy khán giả có thể vướng ở những chỗ rất khác nhau. Các nhận xét về ba bộ phim sau nói đến cả cách xây dựng tình tiết lẫn việc sửa nguyên tác.</p>",
       "<ul><li><em>Kiều Sở</em> bị chê vì tình tiết thiếu logic.</li><li><em>Mùa Hè Nồng Nhiệt</em> khiến người hâm mộ thất vọng vì những thay đổi so với truyện.</li><li><em>Vân Tú Hành</em> chuyển trọng tâm từ chí hướng làm quan của nữ chính sang chuyện tình cảm.</li></ul>",
       "<h2>Chọn diễn viên khác mô tả</h2>",
