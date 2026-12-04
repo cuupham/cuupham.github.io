@@ -331,6 +331,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 285–289, chương 311–315",
       "suKien": "Giữ bản chuẩn bị kỳ kế chưa phát hành để đối nguồn; sửa thông báo nêu một kỳ ngay câu đầu. Bỏ nguồn mua bảng bị lặp ở cột năm sau, kiểm lượng bản sao thực nhận và thử giảm bản trùng có giá giờ công; nhận đề nghị nguồn nối chưa đủ, chưa quyết chuyển. Túc chuẩn bị lượt rà trường theo ý mình."
+    },
+    {
+      "moc": "Ngày 290–294, chương 316–320",
+      "suKien": "Túc tự dự rà và nhận đường kiểm giấy nối hữu hạn, kiểm lượt dùng thật; máy chưa sửa. Đối riêng nghĩa vụ cũ với dự kiến kỳ tiếp, giữ không tự mở khoản ứng từ mẫu nháp. Nguồn giảm in chỉ được quyết cho một phần kỳ nối, kiểm thực hiện rồi báo rõ phần còn thiếu; ngân sách nhiều năm và hủy quyền vay còn chờ."
     }
   ],
   "quanHe": [
@@ -2417,6 +2421,36 @@ export const STORY_INFO = {
         "id": "chuong-315",
         "soChuong": 315,
         "tieuDe": "Khoản giảm có người chịu",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Lượt nghe không có chị",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Trứng để nguội một chút",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Hai món không được gộp",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Nửa dòng được ký",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Phần nước chưa hứa",
         "arc": "arc-11"
       }
     ],
