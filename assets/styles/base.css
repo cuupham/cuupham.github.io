@@ -1,14 +1,14 @@
 :root {
   color-scheme: light;
-  --paper: #f5f7fb;
-  --surface: #ffffff;
-  --ink: #10213f;
-  --muted: #394b66;
-  --line: #dce4ef;
-  --accent: #173d82;
-  --accent-hover: #102d65;
-  --accent-active: #0b224f;
-  --focus: #205bc7;
+  --paper: #f7efe3;
+  --surface: #fffaf2;
+  --ink: #2c211d;
+  --muted: #5f4b44;
+  --line: #ddcbbc;
+  --accent: #79402d;
+  --accent-hover: #623121;
+  --accent-active: #4c2417;
+  --focus: #9a4b32;
   --sky: #84b7eb;
   --arcade: #102340;
   --arcade-shade: #102340d9;
@@ -27,7 +27,7 @@
   --gutter: clamp(var(--space-2), 4vw, var(--space-4));
   --shell: 86rem;
   --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
-  --radius-lg: 1.25rem;
+  --radius-lg: .75rem;
   --radius-pill: 999px;
   --radius-round: 50%;
   --quiet-padding: .375rem .75rem;
@@ -35,7 +35,7 @@
   --quiet-hover: color-mix(in srgb, var(--accent) 7%, transparent);
   --space-xs: .25rem;
   --border-width: 1px;
-  --font-xs: .8125rem;
+  --font-xs: .875rem;
   --eyebrow-tracking: .08em;
   --search-basis: 16rem;
   --search-icon-size: 1.25rem;
@@ -48,7 +48,7 @@
   /* Cỡ chữ nhỏ dùng chung (chú thích, meta, nhãn). */
   --font-sm: .875rem;
   /* Bóng dùng chung cho card và khung game. */
-  --shadow-card: 0 .5rem 1.5rem color-mix(in srgb, var(--ink) 12%, transparent);
+  --shadow-card: 0 .2rem .7rem #2c211d18;
   --shadow-soft: 0 .25rem 1rem color-mix(in srgb, var(--ink) 8%, transparent);
   --header-shadow: 0 .25rem .75rem color-mix(in srgb, var(--ink) 10%, transparent);
   --shadow-game: 0 0.5rem 1.5rem rgba(23, 61, 130, 0.12);
@@ -103,29 +103,31 @@
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --paper: #0e1626;
-  --surface: #16233a;
-  --ink: #e8eef7;
-  --muted: #a8b8d0;
-  --line: #2a3c5c;
-  --accent: #8ab4f8;
-  --accent-hover: #a8c8fa;
-  --accent-active: #c2d8fb;
-  --focus: #8ab4f8;
+  --paper: #1c1715;
+  --surface: #2b221e;
+  --ink: #f8eadb;
+  --muted: #d2b9aa;
+  --line: #59443b;
+  --accent: #f0b396;
+  --accent-hover: #fac7af;
+  --accent-active: #ffddd0;
+  --focus: #f0b396;
+  --shadow-card: 0 .25rem .8rem #00000055;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --paper: #0e1626;
-    --surface: #16233a;
-    --ink: #e8eef7;
-    --muted: #a8b8d0;
-    --line: #2a3c5c;
-    --accent: #8ab4f8;
-    --accent-hover: #a8c8fa;
-    --accent-active: #c2d8fb;
-    --focus: #8ab4f8;
+    --paper: #1c1715;
+    --surface: #2b221e;
+    --ink: #f8eadb;
+    --muted: #d2b9aa;
+    --line: #59443b;
+    --accent: #f0b396;
+    --accent-hover: #fac7af;
+    --accent-active: #ffddd0;
+    --focus: #f0b396;
+    --shadow-card: 0 .25rem .8rem #00000055;
   }
 }
 
