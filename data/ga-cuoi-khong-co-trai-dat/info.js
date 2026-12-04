@@ -127,6 +127,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 43–45, chương 96–100",
       "suKien": "Diễn tập bàn giao dừng khi thiếu xác nhận, sửa mốc thời gian hai đầu rồi thử lại đạt phạm vi bàn giấy. Giữ bến và sinh hoạt có phí tới hết ngày 48 trước hạn cũ; chốt lịch chuẩn bị chuyển có điều kiện, chưa đặt ca điện, chưa phép chạy hay vượt cổng."
+    },
+    {
+      "moc": "Ngày 45–46, chương 101–105",
+      "suKien": "Sửa giữ kiện trước kiểm tĩnh, kiểm phanh và kéo nội bộ theo quyền ga; nhận giới hạn hành trình cho cấu hình chín toa sau dỡ, khí tổng sáu giờ gồm chờ tới khi kiểm nối nguồn đạt. Đặt ca có điều kiện ngày 47 cùng kỳ nguồn tàu phía nhận, thông báo rõ không có giường hay quyền định cư; đủ 800 người tự xác nhận đi theo điều kiện, chưa qua cổng."
     }
   ],
   "quanHe": [
@@ -860,6 +864,36 @@ export const STORY_INFO = {
         "id": "chuong-100",
         "soChuong": 100,
         "tieuDe": "Bản hẹn trước cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Vết chì dưới dây chằng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Cuốn vở chưa cất",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Khoảng khí có cả lúc đứng yên",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Ca điện không mua được giấc ngủ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Đọc đủ tên trước chuyến đi",
         "arc": "arc-04"
       }
     ],
