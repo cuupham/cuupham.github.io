@@ -231,6 +231,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 173–177, chương 186–190",
       "suKien": "Vân giữ riêng tiền tự trả; Túc chỉ công bố đường hỏi, không nhận hồ sơ. Miên đối nguồn tiền còn chờ, kiểm bản thực dùng và lỗi đường dẫn; Hạnh nhận nước, Vân nhận bữa ăn trong phần giữ. Rà rộng hơn và nguồn thay vẫn chờ thẩm quyền."
+    },
+    {
+      "moc": "Ngày 178, chương 191–195",
+      "suKien": "Rà nhật ký tại nguồn trong phạm vi được phép; đối mười tám địa chỉ, sáu chênh lệch gồm hai đã giữ và bốn chưa giữ. Nhận quyết định giữ đầu ra sáu địa chỉ kỳ chuyển, chưa kiểm bản dùng; nguồn thay còn chờ."
+    },
+    {
+      "moc": "Ngày 179, chương 196–200",
+      "suKien": "Kiểm chi phí sau giữ địa chỉ; cấp nguồn thực nối bữa ăn ba ngày trong phạm vi phê duyệt, dời in tài liệu tập huấn. Đối bản dùng sáu địa chỉ và lượt phục vụ mới; công bố kết quả rà hữu hạn, nguồn toàn kỳ và phạm vi ngoài lượt rà chưa giải quyết."
     }
   ],
   "quanHe": [
@@ -1539,6 +1547,66 @@ export const STORY_INFO = {
         "id": "chuong-190",
         "soChuong": 190,
         "tieuDe": "Nước được dùng cho một bữa tối",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Những dòng được phép nhìn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Tiền không đi theo lời hứa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Sáu địa chỉ sau một dấu gạch",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Chỗ hiên còn dành bán cơm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Giữ lại không có nghĩa là đã trả",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Một đường chỉ xanh",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Ba ngày lấy từ đâu",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Con số không được ra khỏi khung",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Mở lại từ chỗ người giao việc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Bảng tin sáng trong giờ bán",
         "arc": "arc-07"
       }
     ],
