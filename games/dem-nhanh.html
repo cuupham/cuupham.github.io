@@ -44,8 +44,10 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/dem-nhanh.css">
   <script type="module" src="/src/pages/dem-nhanh.js"></script>
+  <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
   <header class="site-header shell">
@@ -57,12 +59,26 @@
       <a href="/bai-viet/">Bài viết</a>
     </nav>
     <a class="header-label" href="/">Về trang chủ</a>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game dem-nhanh-game" aria-labelledby="game-title">
+    <section class="game dem-nhanh-game" aria-labelledby="game-title" data-game-id="dem-nhanh" data-same-category="co-caro dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+      <nav class="game-breadcrumb" aria-label="Đường dẫn">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><a href="/games/">Trò chơi</a></li>
+          <li>Trí tuệ</li>
+          <li aria-current="page">Đếm nhanh</li>
+        </ol>
+      </nav>
       <div class="game-heading">
         <h1 id="game-title">Đếm nhanh<span>.</span></h1>
+      </div>
+      <div class="game-meta">
+        <span>Trí tuệ</span>
+        <span data-game-record></span>
+        <span data-game-played hidden>Đã chơi</span>
       </div>
       <div role="group" class="hud dem-nhanh-hud" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
@@ -70,7 +86,6 @@
         <p class="stat-chip"><span>Câu đúng</span><output id="correct" aria-live="off">0</output></p>
         <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
       </div>
-      <p class="game-hint" id="game-hint">Đếm đồ vật rồi chạm vào đáp án hoặc dùng phím 1–4. Mỗi câu có 10 giây, trả lời đúng được 10 điểm cộng 1 điểm cho mỗi giây còn lại trên đồng hồ.</p>
       <div class="play-area" id="play-area" data-phase="ready">
         <div class="dem-nhanh-board" id="board" inert>
           <div class="dem-nhanh-clock">
@@ -86,17 +101,132 @@
             <button type="button" aria-keyshortcuts="4"><kbd aria-hidden="true">4</kbd><span>–</span></button>
           </div>
         </div>
-        <div class="game-overlay" id="game-overlay">
+        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
           <div class="overlay-panel">
             <p id="game-status">Sẵn sàng đếm nhanh?</p>
             <p class="overlay-sub" id="game-summary">Bạn có 10 câu. Hãy đếm và chọn đáp án trước khi hết giờ.</p>
-            <button class="button" id="start" type="button">Bắt đầu</button>
-            <button class="button" id="restart" type="button" hidden>Chơi lại</button>
+            <button class="button" id="start" type="button" data-game-cta>Bắt đầu</button>
+            <button class="button" id="restart" type="button" hidden data-game-cta>Chơi lại</button>
+            <p class="game-end-record" hidden></p>
+            <div class="game-end-links" hidden>
+              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+              <a href="/games/">Về thư viện</a>
+            </div>
           </div>
         </div>
       </div>
+      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+        <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
+        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+      </div>
+      <p class="game-hint" id="game-hint">
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng phím 1–4 để chọn đáp án.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào đáp án.</span>
+        <span class="game-hint-detail">Đếm đồ vật. Mỗi câu có 10 giây, trả lời đúng được 10 điểm cộng 1 điểm cho mỗi giây còn lại trên đồng hồ.</span>
+      </p>
       <p id="round-status" role="status">Đang chờ bắt đầu.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+    <section class="game-related" aria-labelledby="game-related-title">
+      <h2 id="game-related-title">Trò chơi liên quan</h2>
+      <ul class="game-list">
+        <li><a class="card game-card" href="/games/dem-sao.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="dem-sao-cover">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đếm sao</span>
+          <span class="game-card-desc">Đếm số sao trước khi bầu trời tối đi và thử trí nhớ qua 10 vòng.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/dem-tien.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="dem-tien-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đếm tiền</span>
+          <span class="game-card-desc">Cộng mệnh giá các tờ tiền và đồng xu rồi chọn đúng tổng số tiền trước khi hết giờ.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/do-min.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="mine-cover"><i></i><i>1</i><i>⚑</i><i></i><i></i><i>2</i><i>1</i><i></i><i>1</i><i>⚑</i><i></i><i></i></span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Dò mìn</span>
+          <span class="game-card-desc">Mở các ô an toàn, tránh mìn và cắm cờ để đánh dấu những ô nghi có mìn.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/do-vui.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="do-vui-cover">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đố vui</span>
+          <span class="game-card-desc">Thử sức với 10 câu đố tiếng Việt và nối chuỗi trả lời đúng để nhân điểm.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/doan-chu.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="doan-chu-cover">
+            <i>N</i><i>G</i><i>H</i><i>E</i><i>O</i>
+            <i>T</i><i>H</i><i>A</i><i>N</i><i>G</i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đoán chữ</span>
+          <span class="game-card-desc">Đoán từ tiếng Việt gồm 5 chữ cái trong 6 lượt dựa vào màu gợi ý.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/doan-con-vat.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="doan-con-vat-cover">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đoán con vật</span>
+          <span class="game-card-desc">Dựa vào ba gợi ý để đoán đúng con vật trong mỗi vòng.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/doan-hinh.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="doan-hinh-cover">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đoán hình</span>
+          <span class="game-card-desc">Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/doan-mau.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="doan-mau-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đoán màu</span>
+          <span class="game-card-desc">Chọn màu mực của từ đang hiện trong mười vòng đếm ngược.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer shell">

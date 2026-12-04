@@ -44,8 +44,10 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/game-2048.css">
   <script type="module" src="/src/pages/game-2048.js"></script>
+  <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
   <header class="site-header shell">
@@ -57,12 +59,26 @@
       <a href="/bai-viet/">Bài viết</a>
     </nav>
     <a class="header-label" href="/">Về trang chủ</a>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1">
+    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="2048" data-same-category="" data-nearby-games="noi-ba noi-ong tetris truot-so xep-domino xep-mau">
+      <nav class="game-breadcrumb" aria-label="Đường dẫn">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><a href="/games/">Trò chơi</a></li>
+          <li>Xếp số</li>
+          <li aria-current="page">2048</li>
+        </ol>
+      </nav>
       <div class="game-heading">
         <h1 id="game-title">2048<span>.</span></h1>
+      </div>
+      <div class="game-meta">
+        <span>Xếp số</span>
+        <span data-game-record></span>
+        <span data-game-played hidden>Đã chơi</span>
       </div>
       <div role="group" class="hud" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
@@ -73,21 +89,113 @@
           <div class="board-2048-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="board-2048-tiles" id="tiles-2048"></div>
         </div>
-        <div class="game-overlay" id="game-overlay" hidden>
+        <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="overlay-action" data-replay="overlay-action">
           <div class="overlay-panel">
             <p id="overlay-title" role="status"></p>
             <p class="overlay-sub" id="overlay-sub"></p>
-            <button class="button" id="overlay-action" type="button">Bắt đầu</button>
+            <button class="button" id="overlay-action" type="button" data-game-cta>Bắt đầu</button>
             <button class="button" id="overlay-secondary" type="button" hidden>Chơi tiếp</button>
+            <p class="game-end-record" hidden></p>
+            <div class="game-end-links" hidden>
+              <a data-game-next href="/games/noi-ba.html">Trò chơi khác</a>
+              <a href="/games/">Về thư viện</a>
+            </div>
           </div>
         </div>
       </div>
-      <p class="game-hint">Dùng phím mũi tên hoặc WASD để trượt các ô; trên điện thoại thì vuốt. Hai ô giống nhau chạm nhau sẽ gộp thành một ô gấp đôi, mỗi nước đi hợp lệ xuất hiện thêm một ô 2 hoặc 4.</p>
-      <div class="game-actions">
-        <button class="button" id="restart" type="button">Chơi lại</button>
+      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+        <button class="button" id="restart" type="button" data-toolbar-native>Chơi lại</button>
+        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
+      <p class="game-hint">
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng phím mũi tên hoặc WASD để trượt các ô.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt để trượt các ô.</span>
+        <span class="game-hint-detail">Hai ô giống nhau chạm nhau sẽ gộp thành một ô gấp đôi, mỗi nước đi hợp lệ xuất hiện thêm một ô 2 hoặc 4.</span>
+      </p>
       <p id="game-status" role="status"></p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+    <section class="game-related" aria-labelledby="game-related-title">
+      <h2 id="game-related-title">Trò chơi liên quan</h2>
+      <ul class="game-list">
+        <li><a class="card game-card" href="/games/noi-ba.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="noi-ba-cover">
+            <i data-color="0"></i><i data-color="2"></i><i data-color="4"></i><i data-color="1"></i>
+            <i data-color="2"></i><i data-color="2"></i><i data-color="2"></i><i data-color="5"></i>
+            <i data-color="3"></i><i data-color="4"></i><i data-color="1"></i><i data-color="0"></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Nối ba</span>
+          <span class="game-card-desc">Đổi chỗ các ô kề nhau để nối ba ô cùng màu trở lên và ghi điểm trong 90 giây.</span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/noi-ong.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="noi-ong-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Nối ống</span>
+          <span class="game-card-desc">Xoay các đoạn ống để dẫn nước từ nguồn đến đích trong 60 giây.</span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tetris.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tetris-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <img class="game-thumb-img" src="/assets/images/games/tetris.webp" alt="" loading="lazy" onerror="this.remove()">
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tetris</span>
+          <span class="game-card-desc">Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.</span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/truot-so.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="truot-so-cover">
+            <i>1</i><i>2</i><i>3</i><i>4</i>
+            <i>5</i><i>6</i><i>7</i><i>8</i>
+            <i>9</i><i>10</i><i>11</i><i>12</i>
+            <i>13</i><i>14</i><i></i><i>15</i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Trượt số</span>
+          <span class="game-card-desc">Trượt các ô trên lưới 4×4 để xếp đúng thứ tự từ 1 đến 15 với ít bước nhất.</span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/xep-domino.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="xep-domino-cover">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Xếp domino</span>
+          <span class="game-card-desc">Nối các đầu domino có cùng số chấm và đánh hết quân trước máy.</span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/xep-mau.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="xep-mau-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Xếp màu</span>
+          <span class="game-card-desc">Chuyển bóng giữa các ống để gom màu với ít nước đi nhất.</span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer shell">
