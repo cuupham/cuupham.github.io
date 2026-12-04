@@ -295,6 +295,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 178–181, chương 326–330",
       "suKien": "Trước hạn 178 trả riêng hai nơi cùng sinh hoạt/chăm nom tới hết 182; chọn và trả ca thử lượng cấp/thu nước cho sáu người hai đêm. Tổ vận hành thử đúng chế độ, trả bản đáp ứng nhu cầu hữu hạn, lượng xả và thu tính riêng; không suy rộng 800 người. Cảng nhận đầu việc kiểm đếm có giám sát trả công thực làm, không buộc ở đổi việc hay tính lương tương lai nuôi người. Sáu người lớn tự chọn sau đọc đủ, chi phí thử và trở lại được trả từ quỹ tự nguyện thực nhận, bến/phòng hai nơi gia hạn riêng tới hết 186 trước vào; sáu chỗ trở lại giữ có xác nhận. Kiểm trước dùng gặp đèn dẫn đường không đạt, dừng rồi tổ điện sửa và thử lại, khép người/đồ. Ngày 181 bên quản cấp phép cư trú thử sáu người từ 182 tới sáng 184 với quyền rời, giám sát, cấp/thu và ngân quỹ hữu hạn; chưa ai chuyển, cả đoàn 798 trên chín toa và An–Lụa ở phòng cảng. Arc11 khép điều kiện thử, không định cư đại trà, target420 và 14 arcs giữ nguyên."
+    },
+    {
+      "moc": "Ngày 182–184, chương 331–335",
+      "suKien": "Sáu người lớn tới khoang theo lối bàn giao đã nhận, tàu không chạy; một người dùng quyền về sớm ngày 183 vì không ngủ được, năm người về đủ ngày 184. Sổ đủ 800 người: 798 trở lại chín toa đứng bến, An và Lụa ở phòng cảng. Lượt thử khép đúng hạn, giữ lời kể riêng với dữ liệu vận hành, không suy rộng quyền cư trú cả đoàn. Chọn hỏi thiết bị sinh hoạt không rút từ nơi đang có người ở; chưa đặt hàng, chưa có cấu hình tải hay chuyến chạy. Bến/phòng và sinh hoạt đã trả tới hết 186."
+    },
+    {
+      "moc": "Ngày 185–188, chương 336–340",
+      "suKien": "Trước hạn 186, trả riêng bến cùng sinh hoạt và phòng cùng chăm nom tới hết 192 từ tiền thực nhận, không lấy quỹ hàng. An không nhận chỗ xưởng thay cha, giữ nơi ở tự chọn và giờ học; Lụa giữ giới hạn tay. Cảng xác nhận bộ bồn đệm và bơm rời thuộc dự trữ luân chuyển có thể đề nghị thuê, không rút hệ đang dùng; chưa giao hay thuê. Chọn xin đánh giá toa công vụ đang ghép tĩnh với đoàn làm chỗ chở, không thêm toa, không dùng biên cũ cho tải mới. Kiểm trực quan dưới quyền bên quản phát hiện đệm kê cũ không còn phù hợp, giữ ngoài sử dụng; không tự thay hay lấy dự phòng 236,44 kg. Ngày 188 trả đơn đánh giá phương án chằng kê và tải bằng quỹ tự nguyện thực nhận, nhận ca 190; chưa sửa, chất hàng, chạy tàu hay cấp phép thêm người ở. Điều kiện thu hồi hàng và lối trở lại phải có trước đặt vận chuyển."
     }
   ],
   "quanHe": [
@@ -2461,5 +2469,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Những chuyến ghép cuối",
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Người cuối cùng bước qua cửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Tiếng cốc trên chiếc bàn khác",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Một người về trước bữa sáng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Hai lời kể không cùng một ô",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Thứ phải đến trước người ở",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Chỗ bên cạnh chưa được chia",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Thiết bị còn có chủ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Sàn trống cũng phải được hỏi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Miếng kê không được đi cùng hàng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Chuyến hàng chưa được hẹn giờ",
+        "arc": "arc-12"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
