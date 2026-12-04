@@ -17,6 +17,7 @@
   <title>Tobirift — Kho sáng tác.</title>
   <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <link rel="preload" as="image" href="/assets/images/welcome/background.webp" fetchpriority="high">
   <script>
     var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     try {
@@ -59,7 +60,7 @@
   <main class="home-content">
     <section class="welcome" id="welcome" aria-labelledby="welcome-title" hidden>
       <div class="welcome-art">
-        <img class="gift-backdrop" src="/assets/images/welcome/background.webp" alt="">
+        <img class="gift-backdrop" src="/assets/images/welcome/background.webp" alt="" fetchpriority="high">
         <div class="welcome-scene">
           <div class="welcome-visual" aria-hidden="true">
             <img class="welcome-poster" src="/assets/rig-lab/lisa-idle.webp" alt="" fetchpriority="high">
@@ -95,7 +96,7 @@
         <p class="library-intro">Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
         <section class="library-gateways" aria-label="Khám phá kho sáng tác">
           <a class="card gateway-card" href="/truyen/">
-            <img class="gateway-image" src="/assets/images/gateway/truyen.webp" alt="" width="1024" height="1536" loading="lazy">
+            <img class="gateway-image" src="/assets/images/gateway/truyen-224.webp" alt="" width="224" height="336" loading="lazy" decoding="async">
             <div class="gateway-body">
               <h2 class="gateway-title">Truyện</h2>
               <span class="stat-chip">12 truyện · 2410 chương</span>
@@ -104,7 +105,7 @@
             </div>
           </a>
           <a class="card gateway-card" href="/games/">
-            <img class="gateway-image" src="/assets/images/gateway/game.webp" alt="" width="1024" height="1536" loading="lazy">
+            <img class="gateway-image" src="/assets/images/gateway/game-224.webp" alt="" width="224" height="336" loading="lazy" decoding="async">
             <div class="gateway-body">
               <h2 class="gateway-title">Game</h2>
               <span class="stat-chip">70 trò chơi</span>
@@ -113,7 +114,7 @@
             </div>
           </a>
           <a class="card gateway-card" href="/bai-viet/">
-            <img class="gateway-image" src="/assets/images/gateway/bai-viet.webp" alt="" width="1024" height="1536" loading="lazy">
+            <img class="gateway-image" src="/assets/images/gateway/bai-viet-224.webp" alt="" width="224" height="336" loading="lazy" decoding="async">
             <div class="gateway-body">
               <h2 class="gateway-title">Bài viết</h2>
               <span class="stat-chip">108 bài viết</span>

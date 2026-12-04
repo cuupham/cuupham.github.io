@@ -185,21 +185,24 @@ if (hasChapterContent) {
     info: thongTinTruyen, chapter: chuongMeta.soChuong, namesEnabled: story.highlightProperNames === true, knownNames: [
     ...namesFromInfo(thongTinTruyen), ...(PROPER_NAME_SEEDS[storyId] ?? []),
   ] });
-  if (art && art.sauDoan === 0) bodyEl.append(taoMinhHoa(art, { visible: true, lcp: true }));
+  if (art && art.sauDoan === 0) bodyEl.append(taoMinhHoa(art));
   for (const [index, doan] of chuongData.noiDung.entries()) {
     const p = document.createElement('p');
     if (highlight) appendHighlightedText(p, doan, highlight(doan));
     else p.textContent = doan;
     bodyEl.append(p);
-    if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art, { visible: art.sauDoan <= 1 }));
+    if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art));
   }
 } else {
   hienKhungTrong();
 }
 
 // Promote only images visible in the initial viewport; later scenes remain lazy.
-for (const frame of bodyEl.querySelectorAll('.novel-artwork')) {
-  if (frame.getBoundingClientRect().top < window.innerHeight) frame.querySelector('img').loading = 'eager';
+const chapterArtwork = bodyEl.querySelector('.novel-artwork');
+if (chapterArtwork && chapterArtwork.getBoundingClientRect().top < window.innerHeight) {
+  const image = chapterArtwork.querySelector('img');
+  if (chapterArtwork === bodyEl.firstElementChild) image.fetchPriority = 'high';
+  image.loading = 'eager';
 }
 
 document.querySelector('.reader-content').setAttribute('aria-busy', 'false');

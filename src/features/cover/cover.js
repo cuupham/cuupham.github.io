@@ -28,7 +28,7 @@ export function taoBiaTruyen(truyen, { chiTiet = false } = {}) {
       const variants = truyen.biaMeta.variants.filter(v => v.width <= (chiTiet ? 512 : 256));
       if (chiTiet && !variants.some(v => v.width === 512)) variants.push({path: truyen.bia, width: image.width});
       image.srcset = variants.map(v => `/${v.path} ${v.width}w`).join(', ');
-      image.sizes = chiTiet ? '288px' : '(max-width: 767px) 112px, 160px';
+      image.sizes = chiTiet ? 'min(18rem, 100vw - 2rem)' : '(max-width: 767px) 112px, 160px';
     }
     image.addEventListener('error', () => {
       image.hidden = true;
