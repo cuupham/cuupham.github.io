@@ -1,17 +1,26 @@
 import { STORY_OVERVIEW } from '../../data/story-overview.js';
-import { ARTICLES } from '../../data/articles.js';
+import { ARTICLE_META } from '../../data/article-meta.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js';
 import { WelcomeScene } from '../features/welcome/welcome-scene.js';
 import { watchLocalLisa } from '../features/welcome/gift/lisa-player.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
-const { storyCount, chapterTotal } = STORY_OVERVIEW;
+const { storyCount, chapterTotal, gameCount } = STORY_OVERVIEW;
 const storyChip = document.querySelector('.gateway-card[href="/truyen/"] .stat-chip');
 if (storyChip) storyChip.textContent = `${storyCount} truyện · ${chapterTotal} chương`;
 
+const gamesGateway = document.querySelector('.gateway-card[href="/games/"]');
+const gamesChip = gamesGateway?.querySelector('.stat-chip');
+if (gamesChip) gamesChip.textContent = `${gameCount} trò chơi`;
+
+const gamesDescription = gamesGateway?.querySelector('.gateway-desc');
+if (gamesDescription) {
+  gamesDescription.textContent = gamesDescription.textContent.replace(/\d+ trò chơi nhỏ/, `${gameCount} trò chơi nhỏ`);
+}
+
 const articleChip = document.querySelector('.gateway-card[href="/bai-viet/"] .stat-chip');
-if (articleChip) articleChip.textContent = `${ARTICLES.length} bài viết`;
+if (articleChip) articleChip.textContent = `${ARTICLE_META.length} bài viết`;
 
 const aboutParagraph = document.querySelector('#ve p');
 if (aboutParagraph) {

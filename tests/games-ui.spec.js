@@ -418,7 +418,7 @@ test('game recency tracks gameplay rather than incidental overlay input', async 
   await page.locator('.memory-card').first().click();
   await expect(played).toBeVisible();
   await page.goto('/games/');
-  await expect(page.locator('.game-card[href="/games/memory.html"]')).toContainText('Đã chơi · Chơi tiếp');
+  await expect(page.locator('.game-card[href="/games/memory.html"] .game-card-status')).toHaveText('Đã chơi');
 
   await page.goto('/games/co-caro.html');
   const cell = page.locator('.co-caro-cell[tabindex="0"]');

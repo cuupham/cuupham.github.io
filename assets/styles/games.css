@@ -771,3 +771,70 @@
 @media (min-width: 64rem) {
   .game-related .game-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+.game-library-controls { margin-block-end: var(--space-2); }
+.game-library-search { max-width: 27.5rem; margin: 0 auto var(--space-2); }
+.game-library-search input,
+.game-library-filters button,
+.game-library-sort select {
+  min-height: var(--touch);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.game-library-search input,
+.game-library-sort select {
+  padding-inline: .75rem;
+  border-radius: .75rem;
+}
+.game-library-search input { width: 100%; }
+.game-library-search input::placeholder { color: var(--muted); }
+.game-library-options,
+.game-library-filters,
+.game-library-sort {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  font-size: .875rem;
+}
+.game-library-options { justify-content: space-between; gap: .75rem var(--space-2); }
+.game-library-filters button {
+  padding: var(--chip-padding);
+  border-radius: var(--radius-pill);
+}
+.game-library-filters button:hover,
+.game-library-filters button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.game-library-sort { color: var(--muted); }
+.game-library-results { margin: .75rem 0 0; color: var(--muted); font-size: .875rem; }
+:where(.games-page) .game-card { position: relative; }
+:where(.games-page) .game-card-meta { align-items: center; }
+:where(.games-page) .game-card-meta .game-card-status {
+  padding-inline: 0;
+  border: 0;
+  color: var(--muted);
+}
+:where(.games-page) .game-card-meta .game-card-play {
+  margin-inline-start: auto;
+  border-color: transparent;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 750;
+}
+:where(.games-page) .game-card-featured {
+  position: absolute;
+  z-index: 1;
+  inset: var(--space-1) auto auto var(--space-1);
+  padding: var(--chip-padding);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 750;
+}

@@ -1,5 +1,6 @@
 import { STORY_INFO as hoKhau } from './ho-khau-cua-nguoi-chua-sinh/info.js';
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from './stories.js';
+import { GAMES } from './games.js';
 import { STORY_INFO as muoiNamGiuKiemBenSong } from './muoi-nam-giu-kiem-ben-song/info.js';
 import { STORY_INFO as doiChong } from './doi-chong/info.js';
 import { STORY_INFO as chuyenSinhDiGioi } from './chuyen-sinh-di-gioi/info.js';
@@ -12,6 +13,7 @@ import { STORY_INFO as hocVienMuoiDen } from './hoc-vien-muoi-den/info.js';
 import { STORY_INFO as doiTuanHanhSoKhong } from './doi-tuan-hanh-so-khong/info.js';
 import { layCacTap, urlTruyen } from '../src/features/novel/story-data.js';
 
+// The 9-truyen ID and slug are frozen for existing links.
 const overviewId = '9-truyen-tren-tobirift';
 const storyCount = STORIES.length;
 const overviewTitle = `${storyCount} truyện trên Tobirift`;
@@ -97,6 +99,7 @@ export const STORY_OVERVIEW = {
   "slug": "bai-viet-9-truyen-tren-tobirift",
   "href": `/bai-viet/bai-viet.html?bai=${overviewId}`,
   storyCount,
+  gameCount: GAMES.length,
   genreCount,
   genreList,
   storyList,

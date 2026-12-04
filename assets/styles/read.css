@@ -232,7 +232,7 @@ html, body { background: var(--reader-bg) !important; }
 }
 
 /* Link về mục lục trong trang trống */
-.reader-back { display: inline-block; margin-bottom: var(--space-3); font-weight: 600; text-underline-offset: .25em; }
+.reader-back { display: inline-block; margin-bottom: var(--space-3); padding-block: .4375rem; font-weight: 600; text-underline-offset: .25em; }
 
 .toc-head { margin-bottom: var(--space-2); }
 .reader-back { color: var(--reader-ink); }

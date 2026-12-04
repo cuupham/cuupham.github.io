@@ -92,10 +92,19 @@ function hasClass(attrs, name) {
 async function checkTotals() {
   const { ARTICLES, loadArticleBody } = await import('../data/articles.js');
   const { ARTICLE_META } = await import('../data/article-meta.js');
+  const { GAMES } = await import('../data/games.js');
+  const { STORIES } = await import('../data/stories.js');
   const { STORY_OVERVIEW } = await import('../data/story-overview.js');
   assert.deepEqual(ARTICLE_META, ARTICLES.map(({ id, title, date, category, excerpt, href }) =>
     ({ id, title, date, category, excerpt, href })), 'Article index metadata must match ARTICLES in registry order');
-  const { storyCount, chapterTotal } = STORY_OVERVIEW;
+  const { storyCount, chapterTotal, chaptersByStory, gameCount } = STORY_OVERVIEW;
+  assert.equal(storyCount, STORIES.length, 'Overview story count must match the stories registry');
+  assert.equal(chapterTotal, Object.values(chaptersByStory).reduce((total, count) => total + count, 0),
+    'Overview chapter total must match the sum of chapter counts by story');
+  for (const { id } of STORIES) {
+    assert.ok(Object.hasOwn(chaptersByStory, id), `Overview chapter count is missing for ${id}`);
+  }
+  assert.equal(gameCount, GAMES.length, 'Overview game count must match the games registry');
   const home = stripNonContent(readFileSync(join(root, 'index.html'), 'utf8'));
   const storyGateway = 'index.html: story gateway';
   const about = 'index.html: #ve';
@@ -138,10 +147,6 @@ async function checkTotals() {
     assert.doesNotMatch(text, /(?:hiện có|tổng cộng)\s+(?:6 truyện|30 chương)\b/i, `${label}: stale overall total`);
   }
 
-  // Single SSOT exception: STORY_OVERVIEW has no gameCount field and there is no browser-readable games registry.
-  // This Node-side directory count is the sole test oracle. Site code must not compute it.
-  const gameCount = readdirSync(join(root, 'games'), { withFileTypes: true })
-    .filter(entry => entry.isFile() && entry.name.endsWith('.html') && entry.name !== 'index.html').length;
   for (const [href, expected] of [
     ['/truyen/', `${storyCount} truyện · ${chapterTotal} chương`],
     ['/games/', `${gameCount} trò chơi`],

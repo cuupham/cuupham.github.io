@@ -264,7 +264,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
       `<p><a href="/truyen/">Kho truyện</a> hiện có ${STORY_OVERVIEW.storyCount} truyện với ${STORY_OVERVIEW.chapterTotal} chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>`,
       "<p>Bạn đọc ngay trong trang truyện và có thể chỉnh cỡ chữ, giãn dòng và nền đọc. Tiến độ đọc được lưu lại tự động, nên lần sau mở lại đúng chương, trang sẽ đưa bạn về chỗ đã dừng.</p>",
       "<h2>Game</h2>",
-      "<p>Thư viện có 70 trò chơi trên trình duyệt. Bạn có thể bắt đầu với <a href=\"/games/snake.html\">Rắn săn mồi</a>, <a href=\"/games/memory.html\">Lật thẻ nhớ</a>, <a href=\"/games/2048.html\">2048</a> hoặc <a href=\"/games/tetris.html\">Tetris</a>.</p>",
+      `<p>Thư viện có ${STORY_OVERVIEW.gameCount} trò chơi trên trình duyệt. Bạn có thể bắt đầu với <a href="/games/snake.html">Rắn săn mồi</a>, <a href="/games/memory.html">Lật thẻ nhớ</a>, <a href="/games/2048.html">2048</a> hoặc <a href="/games/tetris.html">Tetris</a>.</p>`,
       "<h2>Bài viết</h2>",
       "<p>Mục Bài viết có hướng dẫn đọc truyện, mẹo chơi game và ghi chép về cách làm Tobirift.</p>",
       "<h2>Về Tobirift</h2>",

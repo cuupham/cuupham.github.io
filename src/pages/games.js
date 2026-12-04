@@ -1,3 +1,4 @@
+import { GAMES } from '../../data/games.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { bestKey, lastPlayedKey } from '../features/shared/game-common.js';
@@ -81,17 +82,43 @@ function getLastPlayed(game) {
   return Number.isFinite(time) ? Math.max(0, time) : Math.max(0, Date.parse(saved) || 0);
 }
 
-const cards = [...list.children].map(item => {
-  const link = item.querySelector('.game-card');
-  const game = link.pathname.split('/').pop().replace(/\.html$/, '');
-  const title = link.querySelector('.game-card-title').textContent;
-  const category = link.querySelector('.game-card-meta > :first-child').textContent;
+function createSpan(className, text = '') {
+  const span = document.createElement('span');
+  if (className) span.className = className;
+  span.textContent = text;
+  return span;
+}
+
+function createCard(game) {
+  const item = document.createElement('li');
+  const link = document.createElement('a');
+  link.className = 'card game-card';
+  link.href = game.href;
+
+  const thumb = createSpan('game-thumb');
+  thumb.setAttribute('aria-hidden', 'true');
+  thumb.innerHTML = game.cover;
+
+  const status = createSpan('game-card-status', 'Chưa chơi');
+  const meta = createSpan('game-card-meta');
+  meta.append(createSpan('', game.category), status, createSpan('game-card-play', 'Chơi'));
+
+  const body = createSpan('game-card-body');
+  body.append(
+    createSpan('game-card-title', game.title),
+    createSpan('game-card-desc', game.description),
+    meta,
+  );
+  link.append(thumb, body);
+  item.append(link);
+
   return {
-    item, link, game, title, category,
-    searchable: normalize(`${title} ${game.replaceAll('-', ' ')}`),
-    status: link.querySelector('.game-card-status'),
+    ...game, item, link, status,
+    searchable: normalize(`${game.title} ${game.id.replaceAll('-', ' ')}`),
   };
-}).sort((a, b) => collator.compare(a.title, b.title));
+}
+
+const cards = GAMES.map(createCard).sort((a, b) => collator.compare(a.title, b.title));
 
 // Dùng ngày địa phương, quy đổi qua UTC để mỗi ngày tăng đúng một đơn vị.
 const now = new Date();
@@ -134,12 +161,10 @@ function sortCards() {
 }
 
 function refreshRecords() {
-  let mostRecent = null;
   for (const card of cards) {
-    const best = getBest(card.game);
+    const best = getBest(card.id);
     card.score = best && !best.unit ? best.value : null;
-    card.lastPlayed = getLastPlayed(card.game);
-    if (card.lastPlayed > (mostRecent?.lastPlayed ?? 0)) mostRecent = card;
+    card.lastPlayed = getLastPlayed(card.id);
     if (best) {
       const unit = best.unit ? ` ${best.unit}` : '';
       card.status.textContent = `Kỷ lục: ${numberFormat.format(best.value)}${unit}`;
@@ -147,7 +172,6 @@ function refreshRecords() {
       card.status.textContent = card.lastPlayed > 0 ? 'Đã chơi' : 'Chưa chơi';
     }
   }
-  if (mostRecent) mostRecent.status.textContent += ' · Chơi tiếp';
   sortCards();
 }
 
