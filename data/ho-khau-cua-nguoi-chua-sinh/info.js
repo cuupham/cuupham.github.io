@@ -211,6 +211,18 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 137–141, chương 156–160",
       "suKien": "Định giữ sinh hoạt riêng, xin và nhận bản trích liên hệ cá nhân; thử phân giấy chờ với giấy đã làm. Tự nộp câu hỏi về nhận thư khi vắng nhà, chưa đổi địa chỉ hay chọn người đại diện; câu trả lời còn chờ."
+    },
+    {
+      "moc": "Ngày 142–153, chương 161–170",
+      "suKien": "Định đổi đường liên hệ cho một việc cá nhân, tự nhận thư tại nhà; trả chuyến khi ngày báo không rõ, nhận đổi buổi hướng dẫn. Miên chỉ nhận đọc phạm vi, chưa nhận đại diện."
+    },
+    {
+      "moc": "Ngày 154–159, chương 171–175",
+      "suKien": "Định tự dự hướng dẫn với chuyến đi về có người nhận; làm rõ nhận phong bì kín khác trả lời nội dung. Miên từ chối vai trò nhận thư, giữ buổi đọc đã nhận; Định hỏi Bách ngoài phân ca."
+    },
+    {
+      "moc": "Ngày 160–167, chương 176–180",
+      "suKien": "Bách tự nhận phạm vi một thông báo cá nhân có hạn, được ghi nhận sau kiểm nguồn; giao kín và từ chối nhận lượt bổ sung ngoài phạm vi. Định tự nhận phần bổ sung, tự làm rõ và nhận xác nhận kết thúc; vẫn cần hỗ trợ đường đi và lựa chọn đại diện lần sau."
     }
   ],
   "quanHe": [
@@ -1393,8 +1405,68 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Phần việc để lại trên bàn",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Buổi hẹn có đường về",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Chữ ký ở cuối đường thư",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Người được hỏi cũng có một lịch riêng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Bát chè không đổi lấy một lời chứng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Khi không có tiếng trả lời",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Một lời nhận ngoài bảng phân ca",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Dòng được giữ bằng chính tay mình",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Phong bì còn nguyên mép dán",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Cuộc gọi đã hết chuông",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Nhà vẫn có người tự mở cửa",
+        "arc": "arc-06"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
