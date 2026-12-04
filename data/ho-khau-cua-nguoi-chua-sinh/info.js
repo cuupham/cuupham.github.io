@@ -263,6 +263,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 199–203, chương 226–230",
       "suKien": "Đổi lối nhận trong đợt sơn có kiểm đường và người hỗ trợ; cấp nguồn thực một kỳ cho phần bữa ăn được duyệt bằng dời thay tủ sau trừ chi sửa. Vân nhận hoàn hai khoản đã đối, giữ riêng tờ ngoài kỳ và mất công. Đối lệnh chi với bên nhận và lượt phục vụ đầu; rà biện pháp giữ đầu ra theo hạn riêng, không tự gia hạn. Công khai lựa chọn kỳ mới, nguồn nhiều năm vẫn chưa có."
+    },
+    {
+      "moc": "Ngày 204–208, chương 231–235",
+      "suKien": "Bổ sung kết quả lượt phục vụ từ chứng từ nguồn, sửa nhầm chữ ký trả hộp thành nhận thay. Nhận quyết định giữ đầu ra lượt kế theo hạn rà riêng và kiểm bản thực dùng. Dì Sương giới hạn chỗ đặt tin, Túc tự giữ quyền không kể chuyện trường để đổi lấy giúp đỡ; nhận diện máy chưa được sửa."
+    },
+    {
+      "moc": "Ngày 209–213, chương 236–240",
+      "suKien": "Kiểm sửa tủ và trả lời phản ánh lối nhận; chi phí mất giờ chưa được hoàn. Nhận yêu cầu đánh giá phương án nguồn dài hơn, chưa duyệt ngân sách nhiều năm. Túc sửa lời mời tham gia đang bị hiểu thành điều kiện nhận giúp; công khai lựa chọn, việc đã kiểm và phần còn chờ, khép lượt rà ngân sách hữu hạn."
     }
   ],
   "quanHe": [
@@ -1819,8 +1827,68 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Tờ công bố có cả phần phải chờ",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Hạn của tờ giấy khác",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chiếc ghế không nhận giữ hộ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Trang nằm dưới khay giao",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Bữa trưa không đổi lấy lời chứng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Bản giữ tới đúng nơi dùng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Cánh tủ mở nhẹ hơn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Người được phép tính tiếp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Lời mời có một chữ nếu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Phía sau ô chưa được chọn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Một kỳ có người đứng tên",
+        "arc": "arc-08"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
