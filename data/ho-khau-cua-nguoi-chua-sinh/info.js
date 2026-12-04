@@ -291,6 +291,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 234–238, chương 261–265",
       "suKien": "Đối bản trích và lịch sử bàn giao, xác định quầy đã suy việc nhận giấy thành nhận thay; ban hành sửa có giữ lời cũ và kiểm một nơi dùng, đầu nhận còn lại chờ. Túc đối thêm nguồn khoản đi đầu, chưa thống nhất tiền hay xóa thời gian mất."
+    },
+    {
+      "moc": "Ngày 239–243, chương 266–270",
+      "suKien": "Kiểm đầu nhận còn lại, thay phiếu dẫn cũ và giao trả lời tới Liễu qua đường tự chọn; khép lỗi ghi chú trong phạm vi các bản đã đối, không gọi người giúp quay lại. Điểm mẫu chỉ giữ giờ đã nhận; khoản riêng còn bất đồng. Miên và Túc hẹn đọc hướng dẫn quan hệ, chưa nộp sửa."
     }
   ],
   "quanHe": [
@@ -2064,8 +2068,38 @@ export const STORY_INFO = {
         "soChuong": 265,
         "tieuDe": "Nơi nhận đã đọc lại",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Chỗ sách không phải lịch trực",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Lượt cuối trên bảng thật",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Tờ phiếu dưới bản mới",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Câu trả lời tới bàn vá ô",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Cánh cửa không cần người ký",
+        "arc": "arc-09"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
