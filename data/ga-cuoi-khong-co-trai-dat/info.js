@@ -87,6 +87,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 14–15, chương 46–50",
       "suKien": "Lượt khảo sát không người qua và về ngày 14 với điện về giữ riêng, máy trả nguyên sau kiểm; dữ liệu chỉ chứng minh ô sàn gần và quay về. Phía nhận chưa mở khu lưu trú, cần kiểm khí và phân bổ nước; đoàn trả bến tới hết ngày 15, lập yêu cầu tiếp nhận theo giai đoạn, chưa người hay toa nào qua cổng."
+    },
+    {
+      "moc": "Ngày 15–17, chương 51–55",
+      "suKien": "Chốt bến hữu hạn tới ngày 18, rồi trả công/phí giữ tới hết ngày 20; kiểm nền bên nhận chưa cho lưu trú. Gió toa yếu được báo và đo chênh áp, chờ kiểm đầy đủ; đối mẫu nước sửa đầu thu và dụng cụ, chưa có quyền chuyển khách."
     }
   ],
   "quanHe": [
@@ -506,6 +510,36 @@ export const STORY_INFO = {
         "id": "chuong-50",
         "soChuong": 50,
         "tieuDe": "Một ô sáng phía bên kia",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Hạn bến ở mặt sau",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Mùi bụi trong bản đo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Chỗ học cạnh cửa gió",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Giá của việc ở thêm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Chiếc bình phải quay về",
         "arc": "arc-02"
       }
     ],
