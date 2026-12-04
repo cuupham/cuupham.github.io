@@ -151,6 +151,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 55–57, chương 126–130",
       "suKien": "Gia hạn nguồn, nước và bữa có phí tới hết ngày 59; ga kiểm chân giá, đối biên chuyển biển và hai mốc cố định, khép sai lệch bản lưu. Bàn kế nhận bản đầu đoạn có giới hạn, chuyển yêu cầu khảo sát phần ray khuất để cập nhật ngày 58; chưa thuê lượt máy mới hay cấp phép chuyển tàu, chưa có quyền định cư."
+    },
+    {
+      "moc": "Ngày 58–59, chương 131–135",
+      "suKien": "Chủ đoạn nhận khảo sát không người phía này cổng; phí một ca từ lương kho thực nhận và phần góp tự nguyện. Tổ ga thử dừng, khôi phục và lùi trong sân trước khảo sát; máy dừng trước dải sáng che đường bánh, thu về kiểm trả nguyên, phí đã dùng. Chưa chạy tàu hay kiểm tải đoạn mới."
+    },
+    {
+      "moc": "Ngày 59–62, chương 136–140",
+      "suKien": "Sinh hoạt trả tới 62 rồi 64 trước từng hạn; Lụa chỉ nhận đối số kho, từ chối ký an toàn tái dùng và nhận công thấp hơn. Tổ ga lấy dải rời từ lối công vụ đã kiểm; lượt máy trả bằng khoản góp thực nhận khảo sát qua góc tới trước khe nối rồi về nguyên. Chủ đoạn nhận nguồn khảo sát, nơi xét kết cấu nhận yêu cầu với cấu hình chín toa, chưa cho lịch hay phép chạy. An tự chọn bài nhận tin có giám sát."
     }
   ],
   "quanHe": [
@@ -1071,6 +1079,66 @@ export const STORY_INFO = {
         "id": "chuong-130",
         "soChuong": 130,
         "tieuDe": "Chỗ dừng vẽ bằng nét liền",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Người nhận phần khuất",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Tiền công sau cửa kho",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Bát để ở cửa sổ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Lượt về ở trong sân",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Miếng sáng dưới bánh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Một đêm không phải trực",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Ô hàng bà không nhận",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Lấy vật ra từ phía sáng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Khe nối hiện trong hình",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Đường ngắn đủ để hỏi tiếp",
         "arc": "arc-05"
       }
     ],
