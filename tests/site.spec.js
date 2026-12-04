@@ -1,3 +1,4 @@
+const importSource = require('./import-source.js');
 const { readdirSync, readFileSync } = require('node:fs');
 const { resolve } = require('node:path');
 const { test: base, expect } = require('@playwright/test');
@@ -81,8 +82,8 @@ async function enterLibrary(page) {
 }
 
 test('the home stat chips match the story, chapter, and article registries', async ({ page }) => {
-  const { STORY_OVERVIEW } = await import('../data/story-overview.js');
-  const { ARTICLES } = await import('../data/articles.js');
+  const { STORY_OVERVIEW } = await importSource('../data/story-overview.js');
+  const { ARTICLES } = await importSource('../data/articles.js');
 
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await openPage(page, '/index.html#ve');
@@ -240,12 +241,18 @@ test('/index.html theme toggle switches both ways and persists', async ({ page }
   await expect(rootElement, page.url()).toHaveAttribute('data-theme', startingTheme);
 });
 
-test('/bai-viet/ lists links to the original articles', async ({ page, request, baseURL }) => {
-  await openPage(page, '/bai-viet/');
-  const hrefs = await page.locator('.article-list a[href]').evaluateAll(links => links.map(link => link.href));
-  const urls = hrefs.map(href => toLocalURL(href, page.url(), baseURL)).filter(Boolean);
+test('/bai-viet/ paginated list links reach every original article', async ({ page, request, baseURL }) => {
+  const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+  const config = COLLECTIONS.articles;
+  const urls = [];
+  for (let number = 1; number <= Math.ceil(config.source.length / config.pageSize); number++) {
+    await openPage(page, `/bai-viet/?page=${number}`);
+    await expect(page.locator('.catalog-results')).toContainText(`${config.source.length} bài viết`);
+    const hrefs = await page.locator('.article-list a[href]').evaluateAll(links => links.map(link => link.href));
+    urls.push(...hrefs.map(href => toLocalURL(href, page.url(), baseURL)).filter(Boolean));
+  }
   const expected = articles.map(pathname => new URL(pathname, baseURL).href);
-  expect(urls, `Article list at ${page.url()}`).toEqual(expect.arrayContaining(expected));
+  expect(urls).toEqual(expect.arrayContaining(expected));
   await expectLocalFiles(request, expected, page.url());
 });
 
@@ -261,7 +268,7 @@ test('/bai-viet/ main reveals on load despite its height', async ({ page }) => {
 });
 
 test('story query URLs advertise the same canonical pages and covers as the registry', async ({ page }) => {
-  const { STORIES } = await import('../data/stories.js');
+  const { STORIES } = await importSource('../data/stories.js');
   for (const story of STORIES) {
     await openPage(page, `/truyen/story.html?id=${story.id}`);
     await expect(page.locator('#story-title')).toHaveText(story.tieuDe);
@@ -292,8 +299,8 @@ test.describe('the static article list', () => {
   test.use({ javaScriptEnabled: false });
 
   test('matches the registry in display order without JavaScript', async ({ page }) => {
-    const { ARTICLES } = await import('../data/articles.js');
-    const { STORY_OVERVIEW } = await import('../data/story-overview.js');
+    const { ARTICLES } = await importSource('../data/articles.js');
+    const { STORY_OVERVIEW } = await importSource('../data/story-overview.js');
     await openPage(page, '/bai-viet/');
     const cards = await page.locator('.article-list .article-card').evaluateAll(links =>
       links.map(link => ({
@@ -304,11 +311,10 @@ test.describe('the static article list', () => {
         excerpt: link.querySelector('.article-card-excerpt').textContent.trim(),
       })));
     expect(cards).toHaveLength(ARTICLES.length);
-    // The no-JavaScript overview card serves its own editorial fallback copy.
-    expect(cards).toEqual(ARTICLES.map(({ id, href, title, date, category, excerpt }) =>
-      id === STORY_OVERVIEW.id
-        ? { href, title: 'Các truyện trên Tobirift', date, category, excerpt: 'Xem thể loại và tóm tắt từng truyện để chọn truyện hợp gu.' }
-        : { href, title, date, category, excerpt }));
+    const { sortedItems } = await importSource('../src/features/catalog/engine.js');
+    const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+    expect(cards).toEqual(sortedItems(COLLECTIONS.articles).map(({ href, title, date, category, excerpt }) =>
+      ({ href, title, date, category, excerpt })));
   });
 });
 
@@ -360,7 +366,7 @@ for (const article of originalArticles) {
     const pathname = articleURL(article.id);
     const isStoryOverview = article.id === storyOverviewId;
     const { STORY_OVERVIEW } = isStoryOverview
-      ? await import('../data/story-overview.js')
+      ? await importSource('../data/story-overview.js')
       : {};
     let { title: articleTitle, excerpt, firstParagraph } = article;
     if (isStoryOverview) {
@@ -400,7 +406,11 @@ for (const article of originalArticles) {
       await expect(page.locator('.article-body > ul > li')).toHaveCount(STORY_OVERVIEW.storyCount);
       await expect(page.locator('.article-body > ul > li > strong > a'))
         .toHaveText(STORY_OVERVIEW.storyList.map(story => story.title));
-      await openPage(page, '/bai-viet/');
+      const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+      const { sortedItems } = await importSource('../src/features/catalog/engine.js');
+      const config = COLLECTIONS.articles;
+      const number = Math.floor(sortedItems(config).findIndex(item => item.id === storyOverviewId) / config.pageSize) + 1;
+      await openPage(page, `/bai-viet/?page=${number}`);
       const card = page.locator(`.article-card[href="${pathname}"]`);
       await expect(card.locator('.article-card-title')).toHaveText(STORY_OVERVIEW.title);
       await expect(card.locator('.article-card-excerpt')).toHaveText(STORY_OVERVIEW.excerpt);

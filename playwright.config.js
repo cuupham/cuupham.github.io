@@ -5,6 +5,8 @@ const baseURL = `http://127.0.0.1:${port}`;
 
 module.exports = defineConfig({
   testDir: 'tests',
+  // Browser source is native ESM; preserve its top-level await in Node assertions.
+  build: { external: ['**/data/**', '**/src/**'] },
   testMatch: '*.spec.js',
   outputDir: 'tests/test-results/final',
   fullyParallel: true,

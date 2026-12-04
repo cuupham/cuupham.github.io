@@ -144,7 +144,7 @@
 }
 .story-card-body {
   display: grid;
-  grid-template-rows: minmax(3.125rem, auto) auto 1fr auto auto;
+  grid-template-rows: minmax(3.125rem, auto) auto auto 1fr auto auto;
   align-items: start;
   gap: var(--space-1);
   padding: var(--space-2);
