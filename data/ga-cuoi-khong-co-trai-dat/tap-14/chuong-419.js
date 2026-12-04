@@ -1,0 +1,30 @@
+export const CHUONG = {
+  "id": "chuong-419",
+  "soChuong": 419,
+  "tieuDe": "Giọng nói ở đúng chỗ cũ",
+  "arc": "arc-14",
+  "noiDung": [
+    "Kha không bật gói ghi âm ngay khi tới khoảng hành lang yên. Gần giờ cổng ngừng ngày hai trăm bốn mươi sáu, anh vừa rời xưởng đã nhận; còn một điều muốn đặt xuống trước khi nhìn tuyến cũ tắt, và anh không muốn biến tiếng Uyên thành lời chào mới.",
+    "Bản lưu được mở ở chế độ chỉ đọc.",
+    "Nguồn gốc đã được đối từ lâu, cùng những chỗ đứt và sai lặp của gói tín hiệu. Nó không biết chín toa đã nằm bến, không biết An đã có căn riêng hay bàn mới có một cái chốt vừa sửa. Kha nhìn ngày ghi, để ngày hôm nay ở ngoài khung ấy.",
+    "Anh nghe một đoạn ngắn rồi dừng.",
+    "Không có câu trả lời đi sau khoảng im, không có một tín hiệu mới đang chờ được giải bằng nỗi nhớ. Uyên không trở lại. Công việc cô để lại đã giúp những người khác quyết định bằng bằng chứng thật; phần đời cô vắng không vì thế được trả đủ cho người từng chờ.",
+    "“Tôi đã đưa họ tới nơi,” Kha nói rất khẽ.",
+    "Anh biết bản lưu không nghe được.",
+    "Câu ấy dành cho anh, không được ghi thành báo nhận của người đã mất liên lạc. Anh cất bản đúng chỗ, giữ phần lưu đã được phép, thôi phát lại để thử xem cùng một giọng có thể nói khác đi không. Ở bên kia hành lang, người trực vẫn đang đối nhiệm vụ thật cho giờ chuyển cuối.",
+    "An tới theo cuộc hẹn cô vừa xác nhận.",
+    "Cô không mặc áo đi tàu, chỉ mang túi nhẹ cùng phần bài riêng. Kha hỏi con muốn đi bộ một đoạn theo lối dân hay ngồi nghỉ ở đây; cô chọn ngồi trước, vì đã có một ngày dài. Anh ngồi xuống cạnh, không lấy việc mình vừa nghĩ về Uyên làm lý do xin cô ở lâu hơn.",
+    "“Ba có cần con xem gì không?”",
+    "“Không. Ba muốn kể xưởng đã được nhận.”",
+    "Anh kể chiếc khay từng đặt lệch và cái chốt của Tín, kể mình đã báo công trước khi làm. An hỏi có được mang bài tới ngồi một lúc khi không vướng chỗ làm không. Anh nói phải theo phần dùng gian đã nhận, sẽ hỏi đầu quản khi cô thật sự muốn tới, không biến một lời hỏi thành ghế dành sẵn cả đời.",
+    "“Vậy con ghé ở cửa trước cũng được.”",
+    "“Ba thích con ghé. Khi nào con muốn.”",
+    "Cô lấy trong túi một mảnh vải sạch của mình, hỏi ba có cần để lau mặt bàn không. Anh nhận sau khi hỏi cô còn dùng không; cô nói đã chọn đem cho, không phải trả một phần tiền xưởng. Anh gấp mảnh vải, cất riêng khỏi chứng từ, thấy một món được tặng có thể chỉ nhỏ đúng bằng bàn tay.",
+    "Họ cùng nghe thông báo bước tiếp của lịch cổng.",
+    "Đầu vận hành xác nhận lại phần sinh hoạt độc lập và giới hạn đang giữ, nhắc người dân theo lối dành cho mình. Kha không được gọi ra điều khiển; An cũng không phải bỏ cuộc hẹn để lấp một ca. Những người đã nhận công việc thật có mặt, nói với nhau bằng đường đã kiểm.",
+    "“Con muốn nhìn đèn tắt một lát,” cô nói.",
+    "“Ba đi cùng được không?”",
+    "“Được. Rồi con về căn con.”",
+    "Anh gật, không thêm câu nhưng tối nay. Hai người đứng dậy sau khi thu hết phần đồ riêng, đi tới chỗ được phép nhìn tuyến từ xa. Ngày trước lời hứa của anh từng kéo con qua hết ga này tới ga khác; bây giờ một đoạn đường đi bộ cùng nhau có điểm rẽ rõ ràng. Anh vẫn muốn được gần con, và đã có thể nói điều ấy mà không cần xin thêm một toa."
+  ]
+};
