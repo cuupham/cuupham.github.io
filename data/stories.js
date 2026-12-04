@@ -40,7 +40,7 @@ export const STORIES = [
     "tap-14"
   ],
   "trangChiTiet": "truyen/ho-khau-cua-nguoi-chua-sinh.html",
-  "trangThai": TRANG_THAI.DANG_RA
+  "trangThai": TRANG_THAI.HOAN_THANH
 },
 {
   "id": "muoi-nam-giu-kiem-ben-song",

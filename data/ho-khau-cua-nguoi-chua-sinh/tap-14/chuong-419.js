@@ -1,0 +1,31 @@
+export const CHUONG = {
+  "id": "chuong-419",
+  "soChuong": 419,
+  "tieuDe": "Người đại diện chỉ nhận phần đã đọc",
+  "arc": "arc-14",
+  "noiDung": [
+    "“Đừng ghi thay tôi chỗ mọi thông báo.” Định giữ tay trên bìa, nói với người đang giúp đọc dự thảo phạm vi. Anh và người đồng ý được đề nghị làm đại diện đã tới lượt có hướng dẫn, nhờ hỗ trợ chuyến đi ở hai đầu. Hôm nay anh muốn lập đúng một phần cần người thay mặt, không ký cho hết nỗi lo.",
+    "Người hướng dẫn mở lại đề nghị của anh.",
+    "Phạm vi được nói rõ cho một việc cá nhân xác định đang theo dõi, cách nhận tin, thực hiện phần đã được chấp nhận và báo khi vượt giới hạn. Chỗ tóm lược theo mẫu vừa kéo nó thành mọi thông báo không đúng ý hai người.",
+    "“Tôi chỉ nhận được phần đã đọc,” người được đề nghị nói.",
+    "“Nếu thêm việc, anh phải hỏi lại tôi.”",
+    "Định gật. Chị không phải người giữ kho thay anh, cũng không nhận nghĩa vụ canh điện thoại liên tục. Tư cách công vụ của bất kỳ người quen nào không được kéo vào để làm phần giúp riêng này có vẻ sẵn đủ.",
+    "Anh hỏi câu đã đánh dấu ở nhà: nếu một việc tới ngoài phạm vi mà mình không tự xử lý kịp thì đi qua đâu. Người hướng dẫn chỉ đường thông báo, xin hỗ trợ và lập phần thay đổi tại nơi có thẩm quyền; không chỉ vào Miên như một chỗ dự phòng đương nhiên.",
+    "Anh đọc lại từ giấy, có một lần lẫn dòng.",
+    "Người ngồi cạnh chờ, đưa thước chặn khi anh nhờ. Anh sợ sự chậm ấy khiến người xét nghĩ mình không có ý kiến, nên muốn nói đồng ý ngay; rồi anh dùng dấu đã chuẩn bị, đọc hết câu cần hỏi.",
+    "“Anh có thể giữ đường liên hệ cũ, chưa lập phần này,” người hướng dẫn nhắc.",
+    "“Tôi hiểu. Tôi vẫn muốn lập, trong giới hạn vừa đọc.”",
+    "Người được đề nghị cũng tự xác nhận khả năng và ý nhận. Hai lời không bị gộp bằng cái gật của một người; phần dự thảo được sửa, đối lại trước khi đưa vào hồ sơ theo thủ tục.",
+    "Nơi có thẩm quyền hoàn tất việc ghi nhận đại diện hữu hạn cho đúng việc ấy. Bộ phận giữ nguồn cập nhật, người kiểm tra đường liên hệ thực dùng; Định nhận bản của mình, đối phạm vi, cách chấm dứt hoặc thay đổi và phần không thuộc người đại diện.",
+    "“Không có người dự phòng cho phần ngoài này,” anh nhắc.",
+    "“Đúng. Phần đó chưa có ai nhận.”",
+    "Chữ chưa có còn nguyên, không làm bản vừa lập mất giá trị. Định ghi đường hỏi khi cần việc khác, chấp nhận mình vẫn sẽ cần một người đại diện thích hợp cho phần vượt phạm vi, không thể nhờ hôm nay chữa mọi lần sau.",
+    "Chuyến về đã có người nhận hai đầu nhưng giờ đón muộn. Anh ngồi với cuốn sổ, không tự đi để thử xem có khá hơn sau một quyết định đúng. Người vừa nhận phạm vi phải về trước theo lịch; anh chào chị, không giữ lại vì mình sợ chỗ chờ đông.",
+    "Anh nhắn Miên khi đã gặp người đón.",
+    "“Có bản đúng một việc. Tôi vẫn cần hỏi giúp cho việc khác.”",
+    "Cô trả lời đã hiểu, không chúc anh từ nay hết phải nhờ ai. Anh đọc tin, thấy nhẹ hơn một câu khen mình đã tự lập; người cần người khác vẫn có thể là người đọc, hỏi và quyết phần của mình.",
+    "Anh hỏi người hỗ trợ có phải nhận chuyến sau không. Người ấy nói chưa được hỏi lịch. Định ghi đúng, cảm ơn phần hôm nay, không dùng lúc sắp tới nhà để nhờ thêm một lời nhận dễ vì nể; chuyến kế sẽ phải hỏi lại từ đầu.",
+    "Chiều, anh về đúng chỗ nhận đã hẹn. Cửa nhà không tự quen hơn, chiếc thẻ đường vẫn ở túi trước. Anh lấy ra đối rồi mới mở khóa, đặt bản đại diện cạnh giấy cần dùng, tách khỏi hồ sơ công vụ có quy định giữ riêng.",
+    "Trên bếp còn ấm nước từ sáng. Định bật lại, lấy một cốc, để chiếc thứ hai úp trên giá. Có người đã nhận một phần thật, những phần khác chưa ai nhận vẫn được gọi đúng tên; anh rót trà cho mình, đợi nước bớt nóng mới uống."
+  ]
+};
