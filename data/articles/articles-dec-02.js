@@ -340,7 +340,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "nghe-radio-buoi-sang",
-    "title": "Nghe radio buổi sáng: chọn kênh sao cho tỉnh táo",
+    "title": "Nghe radio buổi sáng: chọn kênh tin tức, nhạc hay giao thông?",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
     "excerpt": "Chọn bản tin ngắn để nắm tin đầu ngày, kênh nhạc khi chuẩn bị ra cửa và kênh địa phương nếu cần nghe tình hình giao thông.",
@@ -701,7 +701,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "uong-tra-buoi-toi",
-    "title": "Uống trà buổi tối: chọn loại nào để dễ ngủ hơn?",
+    "title": "Uống trà buổi tối: chọn loại không caffeine",
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Chọn trà hoa cúc hoặc rooibos nguyên chất nếu muốn uống trà buổi tối. Xem khi nào nên ngừng trà đen, trà xanh và bằng chứng về trà thảo mộc.",
@@ -735,7 +735,8 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Trước khi trả tiền, hãy dùng thử chính chiếc laptop cũ bạn định mua và kiểm tra pin khi rút sạc. Nhờ người bán đặt lại máy rồi thử thiết lập qua Wi-Fi. Nếu máy dùng được như mong đợi, chốt điều kiện bảo hành bằng văn bản.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, laptop mở màn hình trắng trên bàn, một tay thử bàn phím, cạnh máy là bộ sạc và USB, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thử bàn phím và kiểm tra màn hình laptop cũ.</figcaption></figure>",
-      "<h2>Pin còn dùng được bao lâu?</h2>",
+      "<h2>Kiểm tra độ chai và lỗi pin</h2>",
+      "<p>Khi thử tại chỗ, hãy rút sạc và chạy một tác vụ quen thuộc để phát hiện pin tụt bất thường. Muốn biết pin trụ được bao lâu, cần thử lâu hơn ở độ sáng và mức tải thường dùng.</p>",
       "<p>Trên Windows 11, mở Command Prompt với quyền quản trị và chạy <code>powercfg /batteryreport</code>. Mở tệp HTML theo đường dẫn hiện ra và vào mục <em>Installed batteries</em>. So dung lượng sạc đầy với dung lượng thiết kế để ước lượng độ chai, rồi ghi lại số chu kỳ nếu báo cáo có hiện.</p>",
       "<p>Trên MacBook, giữ phím Option khi mở menu Apple, chọn <em>System Information</em> rồi vào mục <em>Power</em> để xem <em>Cycle Count</em>. Đối chiếu với giới hạn chu kỳ của đúng mẫu máy theo Apple. Sau đó rút sạc và làm việc vài phút để xem pin có tụt nhanh hoặc máy có tắt đột ngột không.</p>",
       "<h2>Màn hình, phím và cổng</h2>",
@@ -1062,7 +1063,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Xem mục đầu ra của đúng cổng bạn sẽ dùng, rồi đối chiếu với thông số sạc của điện thoại. Nếu máy cần USB Power Delivery với PPS để đạt mức sạc nhanh mong muốn, hãy tìm PPS trong thông số của cổng. Chọn dây đúng đầu cắm và chịu được mức dòng mà chế độ sạc đó yêu cầu.</p>",
       "<p>Khi cắm hai thiết bị, hãy xem bảng chia công suất để biết mỗi cổng còn cấp được bao nhiêu. Nếu cần vừa nạp sạc dự phòng vừa cấp điện cho máy, tra mục pass-through trong hướng dẫn. Hãy kiểm tra cổng nào dùng được và công suất ở chế độ này.</p>",
       "<h2>Pin mang lên máy bay</h2>",
-      "<p>Khi đi máy bay, hãy đọc số Wh trên vỏ sạc. Hướng dẫn ICAO năm 2026 đặt mốc 100 Wh mỗi pin và yêu cầu để sạc dự phòng trong hành lý xách tay. Hãy kiểm tra quy định của hãng khai thác cho chặng bay của bạn trước khi đóng hành lý.</p>",
+      "<p>Theo hướng dẫn ICAO, hãy để sạc dự phòng trong hành lý xách tay và mang tối đa hai chiếc. Với loại trên 100 đến 160 Wh, hỏi trước hãng khai thác xem có được chấp thuận cho chặng bay của bạn không. Trên máy bay, không nạp lại sạc dự phòng và nên tránh dùng nó để sạc thiết bị.</p>",
       "<ul><li>Theo ICAO, mỗi người mang tối đa hai sạc dự phòng.</li><li>Cất riêng từng cục sạc trong túi bảo vệ để tránh chập điện.</li><li>Không nạp lại sạc dự phòng trên máy bay. Xem quy định của hãng về việc dùng nó để sạc điện thoại.</li></ul>",
       "<h2>Kiểm tra trước khi mua</h2>",
       "<p>Đặt thông số của hai mẫu cạnh nhau và đối chiếu theo nhu cầu bạn gặp thường xuyên nhất. Hãy xem các mục dưới đây trên trang thông số của nhà sản xuất hoặc trên nhãn của đúng mẫu bạn định mua.</p>",
@@ -1298,7 +1299,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Nếu thích nghe nhạc hay podcast, hãy mở sẵn rồi cất điện thoại vào túi. Giữ âm lượng đủ nhỏ để nghe tiếng xe xung quanh. Khi qua đường, hãy tạm dừng nội dung đang nghe và nhìn cả hai phía.</p>",
       "<h2>Ghi số phút trên lịch</h2>",
       "<p>Nhìn đồng hồ lúc đi và lúc về, rồi ghi số phút lên lịch giấy. Cuối tuần, xem hôm nào dễ đi nhất và khung giờ nào hay bị lỡ. Dùng ghi chép đó để chọn giờ cho tuần tới.</p>",
-      "<p>Phân tích của Ding và cộng sự năm 2025 ghi nhận mối liên hệ giữa 7.000 bước mỗi ngày và nguy cơ mắc bệnh tim mạch thấp hơn. Nhóm so sánh đi 2.000 bước mỗi ngày. Đây là kết quả quan sát ở người trưởng thành, nên số bước phù hợp có thể khác nhau giữa mỗi người.</p>",
+      "<p>Cuối tuần, cộng số phút đã đi và khoanh buổi dễ giữ nhất. Dùng buổi đó để chọn lịch đi bộ cho tuần sau.</p>",
       "<h2>Chọn giờ đi hôm nay</h2>",
       "<p>Chọn một khung giờ hôm nay và thử đi một vòng ngắn trên tuyến đường quen gần nhà hoặc chỗ làm. Nếu cũng muốn dành một khoảng cố định cho việc đọc, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">cách đọc mỗi ngày 20 phút</a>.</p>"
     ]
@@ -1348,7 +1349,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Khi so pin, hãy đọc con số ở chế độ bạn định dùng, vì bật chống ồn có thể làm giảm thời gian nghe. Nếu họp nhiều, hãy xem riêng mục thời lượng đàm thoại, vì hãng có thể công bố số giờ này riêng với thời lượng nghe nhạc.</p>",
       "<h2>Tính năng theo nhu cầu</h2>",
       "<p>Chống ồn chủ động giúp giảm tiếng nền như tiếng tàu chạy đều. Chế độ xuyên âm đưa tiếng bên ngoài vào tai nghe, hữu ích khi cần nghe thông báo trên xe. Hãy chọn tính năng theo nơi bạn dùng tai nghe thường xuyên nhất.</p>",
-      "<ul><li>Đi lại: thử chuyển giữa chống ồn và xuyên âm để xem thao tác có thuận tay khi đang đeo.</li><li>Họp: thử gọi trên laptop và nhờ người nghe nhận xét độ rõ của giọng. Multipoint cho phép kết nối đồng thời với điện thoại.</li><li>Tập luyện: thử đi nhanh để xem tai nghe có lỏng. IPX4 là mức chịu nước bắn, nên kiểm tra riêng khả năng chịu nước của hộp.</li></ul>",
+      "<ul><li>Đi lại: thử chuyển giữa chống ồn và xuyên âm để xem thao tác có thuận tay khi đang đeo.</li><li>Họp: thử gọi trên laptop và nhờ người nghe nhận xét độ rõ của giọng. Nếu tai nghe hỗ trợ Bluetooth multipoint, hãy thử kết nối đồng thời với laptop và điện thoại để xem tai nghe chuyển qua lại giữa cuộc họp và cuộc gọi thế nào.</li><li>Tập luyện: thử đi nhanh để xem tai nghe có lỏng. IPX4 là mức chịu nước bắn, nên kiểm tra riêng khả năng chịu nước của hộp.</li></ul>",
       "<h2>Kiểm tra trước khi mua</h2>",
       "<p>Mang theo điện thoại để thử ghép nối và kiểm tra ứng dụng của hãng trên máy bạn. Nếu tai nghe mới chỉ đeo thử được vài phút, hãy hỏi cửa hàng về điều kiện đổi trả sau khi mở hộp để biết mình có thể thử thêm ở nhà hay không.</p>",
       "<h2>Chọn đôi hợp tai</h2>",
@@ -1425,14 +1426,14 @@ export const ARTICLES_DEC_02 = [
       "<h2>Ghép đủ ba nhóm</h2>",
       "<p>Khi mở tủ lạnh buổi sáng, chọn món giàu đạm trước rồi xem còn rau hay trái cây nào để ăn kèm. Dùng danh sách dưới đây để ghép nốt phần còn thiếu từ những món bạn đã có sẵn. <a href=\"https://kingfoodmart.com/bai-viet/mua-do-an-sang-nhanh\">Gợi ý ghép ba nhóm thực phẩm của Kingfoodmart</a>.</p>",
       "<ul><li>Tinh bột phức hợp từ yến mạch hoặc bánh mì nguyên cám.</li><li>Chất đạm từ trứng hoặc sữa chua Hy Lạp.</li><li>Chất xơ và vitamin từ rau xanh hoặc trái cây.</li></ul>",
-      "<p>Nếu mua đồ ăn sáng đóng gói, hãy xem khẩu phần ghi trên nhãn trước khi so hai món. Một mốc tham khảo là dưới 5 g đường và ít nhất 5 g đạm mỗi khẩu phần. Nếu một gói có nhiều khẩu phần, hãy tính theo phần bạn định ăn.</p>",
+      "<p>Khi so hai món đóng gói cùng loại, hãy dùng cùng khối lượng hoặc khẩu phần bạn thực sự ăn. Ưu tiên ít đường bổ sung hơn và xem lượng đạm trong cả bữa, kể cả phần trứng, sữa chua hoặc đậu ăn kèm.</p>",
       "<h2>Món ghép nhanh buổi sáng</h2>",
       "<p>Nếu ăn ở nhà, một tô sữa chua Hy Lạp trộn trái cây và granola có thể chuẩn bị trong khoảng 5 phút. Nếu ăn ở chỗ làm, để granola riêng rồi rắc lên khi ăn. <a href=\"https://silklife.com/high-protein-breakfast-ideas/\">Cách làm tô sữa chua Hy Lạp của Silk</a> và <a href=\"https://www.pharmacity.vn/bua-sang-nhanh-gon-du-chat-tam-quan-trong-va-nhung-loi-ich.htm\">gợi ý món ăn sáng nhanh của Pharmacity</a> có thêm cách phối nguyên liệu.</p>",
       "<ul><li>Kẹp trứng và rau xanh vào bánh mì nguyên cám nếu bạn thích ăn mặn.</li><li>Phết bơ đậu phộng lên bánh mì dẹt nguyên cám, thêm chuối rồi cuộn lại để mang đi.</li><li>Xay sữa chua Hy Lạp với trái cây nếu bạn muốn mang bữa sáng trong bình.</li></ul>",
-      "<p>Món cuộn hợp với buổi sáng cần xếp đồ ăn vào túi trước khi ra cửa. Nếu đã có trứng và rau, bạn có thể đổi nhân chuối sang trứng và rau để thay vị. <a href=\"https://clickup.com/vi/blog/249809/breakfast-ideas-for-work\">Gợi ý bữa sáng mang đi làm của ClickUp</a>.</p>",
+      "<p>Cuộn bánh mì nguyên cám với bơ đậu phộng và chuối nếu cần món dễ mang theo. Nếu thích ăn mặn, kẹp trứng và rau vào bánh mì.</p>",
       "<h2>Chuẩn bị từ tối hôm trước</h2>",
       "<p>Với yến mạch ngâm qua đêm, trộn yến mạch với sữa chua và hạt chia trong lọ có nắp rồi cất lạnh. Sáng hôm sau, thêm trái cây trước khi ăn hoặc đậy nắp mang đi. Cách này giúp bạn bỏ qua bước nấu vào buổi sáng.</p>",
-      "<p>Nếu thích món mặn, luộc trứng từ tối để sáng chỉ cần bóc vỏ và kẹp bánh mì. Khi có thời gian chuẩn bị trước, bạn cũng có thể nướng trứng trong khuôn muffin. <a href=\"https://www.nutrister.com/guides/healthy-breakfast-ideas/\">Gợi ý chuẩn bị bữa sáng từ trước của Nutrister</a>.</p>",
+      "<p>Luộc trứng từ tối rồi cất trong tủ lạnh. Sáng hôm sau mới bóc vỏ và kẹp bánh. Nếu chưa ăn ngay, giữ bánh kẹp trứng và sữa chua trong túi giữ lạnh cho đến khi có thể cho vào tủ lạnh. Khi có thời gian chuẩn bị trước, bạn cũng có thể nướng trứng trong khuôn muffin. <a href=\"https://www.nutrister.com/guides/healthy-breakfast-ideas/\">Gợi ý chuẩn bị bữa sáng từ trước của Nutrister</a>.</p>",
       "<h2>Chọn bữa sáng cho ngày mai</h2>",
       "<p>Tối nay, chọn một món theo nguyên liệu đang có và chuẩn bị phần mất thời gian nhất. Nếu khâu chọn quần áo cũng làm bạn chậm ra cửa, thử <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">cách phối đồ đi làm trong 5 phút</a> để chọn sẵn một bộ.</p>"
     ]
@@ -1464,7 +1465,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "quan-ly-mat-khau",
-    "title": "Quản lý mật khẩu: nhớ một mật khẩu chính là đủ",
+    "title": "Quản lý mật khẩu: tạo mật khẩu chính và chuẩn bị cách khôi phục kho",
     "date": "2026-12-02",
     "category": "Công nghệ",
     "excerpt": "Hãy nhớ một mật khẩu chính đủ mạnh để mở kho và để trình quản lý tạo, lưu mật khẩu riêng cho từng tài khoản. Khi chuyển sang cách này, hãy đổi mật khẩu dùng lại ở tài khoản thư điện tử trước.",
@@ -1635,7 +1636,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Mỗi tối, bỏ tiền xu hoặc tờ tiền mệnh giá nhỏ còn trong ví vào lọ hoặc ống heo. Đặt lọ ở chỗ bạn thường để ví khi về nhà. Cuối tuần, đếm tiền và ghi lại tổng số để thấy khoản này tăng dần.</p>",
       "<h2>Giảm khoản chi hay lặp lại</h2>",
       "<p>Nhìn lại những khoản nhỏ bạn thường trả trong tuần và chọn một khoản dễ giảm. Khi bớt được một khoản chi, hãy để riêng phần tiền đó nếu bạn vẫn còn đủ cho các chi phí thiết yếu.</p>",
-      "<ul><li>Nấu ăn ở nhà và chuẩn bị phần cơm mang theo đi làm hoặc đi học.</li><li>Mang theo bình nước khi ra ngoài.</li><li>Chờ 24 giờ trước khi quyết định mua món đồ chưa cần ngay.</li><li>Thử sửa món đồ đang dùng trước khi mua cái mới.</li><li>Bán những món còn dùng được mà bạn đã lâu không đụng tới.</li></ul>",
+      "<ul><li>Nấu ăn ở nhà và chuẩn bị phần cơm mang theo đi làm hoặc đi học.</li><li>Mang theo bình nước khi ra ngoài.</li><li>Chờ 24 giờ trước khi quyết định mua món đồ chưa cần ngay.</li><li>Thử sửa món đồ đang dùng trước khi mua cái mới.</li><li>Nếu thường mua nước trên đường đi, hãy thử mang nước từ nhà vài ngày mỗi tuần. Cuối tuần, cộng số tiền đã bớt chi.</li></ul>",
       "<h2>Bắt đầu từ kỳ lương tới</h2>",
       "<p>Hôm nay, hãy chọn một khoản vừa sức và đặt lịch chuyển cho kỳ lương tới. Nếu muốn áp dụng cách bắt đầu nhỏ vào một thói quen khác, hãy xem hướng dẫn <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">đọc mỗi ngày 20 phút</a> trên Tobirift.</p>"
     ]
@@ -1663,7 +1664,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Viện Hàn lâm Nhãn khoa Hoa Kỳ gợi ý quy tắc 20-20-20. Cứ 20 phút, rời mắt khỏi màn hình và nhìn một vật cách khoảng 6 mét trong ít nhất 20 giây. Bạn có thể đặt hẹn giờ và đánh dấu trang đang đọc khi chuông reo.</p>",
       "<p>Khi muốn nghỉ lâu hơn, hãy đặt điện thoại xuống và đứng dậy đi lại một lát. Nếu vừa làm việc lâu trước màn hình, bạn có thể dành khoảng nghỉ đó trước khi mở truyện để ngắt quãng thời gian nhìn gần.</p>",
       "<h2>Thử ngay ở chương tới</h2>",
-      "<p>Chọn một chương từ <a href=\"/truyen/\">kho truyện Tobirift</a> để thử một buổi đọc có quãng nghỉ. Nếu chuyển sang đọc truyện chữ, <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> chỉ cách chỉnh cỡ chữ và nền đọc.</p>"
+      "<p>Hãy mở một chương manga trong ứng dụng bạn đang dùng để thử phóng to ô thoại và đặt nhắc nghỉ mắt. Nếu muốn đọc truyện chữ trên Tobirift, mở nút “Aa” để chỉnh cỡ chữ và nền đọc.</p>"
     ]
   },
   {
@@ -1761,8 +1762,8 @@ export const ARTICLES_DEC_02 = [
     "slug": "bai-viet-doc-truyen-online-khong-ton-thoi-gian",
     "href": "/bai-viet/bai-viet.html?bai=doc-truyen-online-khong-ton-thoi-gian",
     "body": [
-      "<p>Muốn đọc truyện online mà vẫn còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương. Khi đến giờ, cứ nghỉ ở đoạn đang đọc dở. Tiến độ đã lưu sẽ giúp bạn đọc tiếp từ chỗ đó vào buổi sau.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Warm editorial illustration of a phone paused mid-chapter on a bedside table beside a small kitchen timer, with a soft pool of lamplight\"><figcaption>Đến giờ dừng, chương đang đọc vẫn còn đó. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<p>Muốn đọc truyện online mà vẫn còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương. Khi đến giờ, cứ nghỉ ở đoạn đang đọc dở. Dùng lại cùng trình duyệt và giữ dữ liệu trang để Tobirift mở lại chương đã lưu. Nếu bạn đổi cỡ chữ hoặc xoay màn hình, có thể phải cuộn nhẹ để tìm lại dòng đang đọc.</p>",
+      "<p>Khi chuông reo, hãy dừng sau đoạn đang đọc.</p>",
       "<h2>Giờ đọc có điểm dừng</h2>",
       "<p>Hãy thử dành 20 phút sau bữa tối và đặt hẹn giờ trước khi mở truyện. Nếu tối nay còn việc, chọn một khoảng ngắn hơn. Hẹn giờ giúp bạn chốt trước lúc nghỉ, kể cả khi chưa biết chương đang đọc dài đến đâu.</p>",
       "<ol><li>Khi chuông reo, đọc hết đoạn đang dở.</li><li>Nếu đã đến cuối chương, để dành chương kế tiếp cho buổi tới, kể cả khi đoạn kết còn bỏ ngỏ.</li><li>Đóng trang đọc và chuyển sang việc bạn đã định làm sau đó.</li></ol>",
@@ -1788,7 +1789,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=lang-nghe-gom-viet",
     "body": [
       "<p>Nhìn một chiếc bình gốm, bạn có thể bắt đầu từ nét cọ trên thân bình hoặc vệt lửa trên mặt đất nung. Những dấu ấy kể cách mỗi làng gốm Việt làm gốm và truyền nghề qua nhiều đời.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Warm editorial illustration of a Vietnamese potter's clay-covered hands shaping a jar on a pottery wheel, with drying vessels and a brick kiln in the background\"><figcaption>Đôi tay người thợ vuốt đất trên bàn xoay. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Warm editorial illustration of a Vietnamese potter's clay-covered hands shaping a jar on a pottery wheel, with drying vessels and a brick kiln in the background\"><figcaption>Đôi tay người thợ vuốt đất trên bàn xoay.</figcaption></figure>",
       "<h2>Bát Tràng và Chu Đậu</h2>",
       "<p>Bát Tràng đã được sử liệu thế kỷ XV ghi nhận là làng gốm nổi tiếng. Người thợ chuốt đất trên bàn xoay để tạo dáng, rồi sửa miệng và chân cho cân. Tro trấu là nguyên liệu để pha men tro, một loại men quen thuộc của làng.</p>",
       "<p>Trên bình hoa lam Chu Đậu, nét cọ xanh nổi bật trên nền sáng. Gốm tìm thấy trong xác tàu đắm ngoài khơi Cù Lao Chàm đã góp phần khơi lại mối quan tâm đến nghề. Khi làm gốm trở lại, thợ làng dựa vào mẫu cũ để tạo những dáng bình hợp thị hiếu mới.</p>",
@@ -1813,15 +1814,14 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=ngu-du-giac",
     "body": [
       "<p>Muốn sáng mai tỉnh táo hơn, hãy dành đủ thời gian để ngủ và giữ giờ thức dậy đều đặn. Với người lớn, 7–9 giờ mỗi đêm là khoảng tham khảo. Giấc ngủ liền mạch và cảm giác tỉnh táo khi thức dậy cũng quan trọng như số giờ ngủ.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Nighttime illustration of a quiet bedroom with closed curtains, an open book on the bedside table, and a phone with its screen off\"><figcaption>Cuốn sách cạnh giường, điện thoại đã tắt màn hình. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Số giờ ngủ cần thiết</h2>",
       "<p>Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ khuyến nghị người từ 18 đến 60 tuổi ngủ ít nhất 7 giờ. Dịch vụ Y tế Quốc gia Anh đưa ra khoảng 7–9 giờ cho người lớn. Nhu cầu mỗi người khác nhau, nên hãy để ý cả việc có hay thức giấc giữa đêm và sáng dậy có tỉnh táo không.</p>",
       "<h2>Giờ ngủ và giờ thức</h2>",
       "<p>Bác sĩ Bệnh viện Đại học Y Dược TP.HCM khuyên giữ giờ ngủ cố định. Hãy thức dậy vào cùng một giờ mỗi ngày và chỉ lên giường khi thấy buồn ngủ.</p>",
-      "<p>Một nghiên cứu trên 103.710 người tại Anh ghi nhận khoảng 22 giờ là giờ đi ngủ thuận lợi nhất trong nhóm được khảo sát. Nghiên cứu được đăng trên tạp chí Tim mạch châu Âu. Hãy chọn giờ ngủ phù hợp với lịch sinh hoạt và cho phép bạn ngủ đủ.</p>",
+      "<p>Hãy chọn giờ lên giường theo giờ thức dậy để dành đủ thời gian ngủ. Trong một nghiên cứu quan sát tại Anh, nhóm bắt đầu ngủ từ 22 giờ đến trước 23 giờ có nguy cơ mắc bệnh tim mạch thấp hơn một số nhóm ngủ sớm hoặc muộn hơn.</p>",
       "<h2>Thói quen trước giờ ngủ</h2>",
       "<p>Dành ít nhất một giờ để thư giãn trước khi ngủ. Tắt màn hình ít nhất 30 phút trước giờ ngủ vì ánh sáng xanh có thể ức chế melatonin. Bạn có thể dùng khoảng thời gian đó để nghe nhạc nhẹ hoặc tập thở theo nhịp 4–7–8.</p>",
-      "<ul><li>Tránh cà phê, trà và đồ uống có cồn trong vòng 6 giờ trước khi ngủ, theo hướng dẫn y tế của Anh.</li><li>Thử ngừng dùng caffein trước giờ ngủ 6–8 giờ. Nếu ngủ lúc 22 giờ, bạn có thể ngừng uống cà phê từ 14 giờ.</li><li>Tránh ăn quá no vào buổi tối và uống nhiều nước ngay trước giờ ngủ.</li><li>Thử tập 30 phút mỗi buổi, 3–5 buổi mỗi tuần. Ưu tiên tập vào buổi sáng hoặc buổi chiều.</li><li>Dịch vụ Y tế Quốc gia Anh khuyên tránh tập thể dục trong vòng 4 giờ trước khi ngủ.</li><li>Với vận động nặng, SleepFi đưa ví dụ tránh tập sau 20 giờ nếu bạn đi ngủ lúc 22 giờ.</li><li>Hạn chế ngủ ban ngày nếu bạn đang bị mất ngủ.</li></ul>",
+      "<ul><li>Tránh đồ uống có cồn trong vòng 6 giờ trước khi ngủ, theo hướng dẫn y tế của Anh.</li><li>Nếu hay khó ngủ, thử dừng cà phê và trà có caffeine ít nhất 6 giờ trước giờ ngủ. Nếu định đi ngủ lúc 22 giờ, hãy uống tách cuối trước hoặc vào khoảng 16 giờ.</li><li>Tránh ăn quá no vào buổi tối và uống nhiều nước ngay trước giờ ngủ.</li><li>Thử tập 30 phút mỗi buổi, 3–5 buổi mỗi tuần. Ưu tiên tập vào buổi sáng hoặc buổi chiều.</li><li>Vận động đều vào ban ngày. Nếu đang bị mất ngủ, NHS gợi ý tránh tập thể dục trong 4 giờ trước khi lên giường.</li><li>Hạn chế ngủ ban ngày nếu bạn đang bị mất ngủ.</li></ul>",
       "<h2>Phòng ngủ dễ chịu</h2>",
       "<p>Giữ phòng ngủ tối, yên tĩnh và mát. Bạn có thể thử mức 18–22 °C, sau đó điều chỉnh theo cảm giác của mình. Chọn đệm và gối nằm thoải mái, rồi giặt ga giường và vỏ gối mỗi 1–2 tuần.</p>",
       "<p>Nếu tình trạng ngủ kém kéo dài nhiều tháng hoặc ảnh hưởng đến sinh hoạt hằng ngày, hãy đi khám. Khi trao đổi với bác sĩ, bạn có thể kể mình thường ngủ được bao lâu và thấy thế nào khi thức dậy.</p>",
@@ -1839,7 +1839,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung",
     "body": [
       "<p>Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Overhead illustration of a desk with headphones, an open notebook, and a phone showing a low volume slider for instrumental lofi music\"><figcaption>Tai nghe bên cuốn sổ đang mở. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Overhead illustration of a desk with headphones, an open notebook, and a phone showing a low volume slider for instrumental lofi music\"><figcaption>Tai nghe bên cuốn sổ đang mở.</figcaption></figure>",
       "<h2>Nhạc nền tùy việc</h2>",
       "<p>Kämpfe và cộng sự tổng hợp 97 nghiên cứu về nhạc nền. Kết quả cho thấy lợi ích nhỏ với việc đơn giản hoặc lặp lại và tác động bất lợi nhỏ với việc phức tạp. Bạn có thể thử bật nhạc khi đổi tên tệp theo mẫu và thử tắt khi viết một đoạn lập luận.</p>",
       "<p>Theo giả thuyết của Thompson và cộng sự, lợi ích có thể đến từ việc nhạc giúp bạn tỉnh táo hơn hoặc cải thiện tâm trạng. Cách giải thích này áp dụng cho nhạc nền nói chung. Tác dụng riêng của lofi vẫn là câu hỏi mở.</p>",
@@ -1863,7 +1863,6 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=man-hinh-dien-thoai-gon-gang",
     "body": [
       "<p>Giữ vài ứng dụng cần dùng trên màn hình chính và chuyển những ứng dụng bạn hay mở theo quán tính ra khỏi trang đầu. Tắt dấu báo ở các biểu tượng hay kéo bạn vào xem. Dọn màn hình khóa để khi nhấc máy lên, bạn thấy ngay thông tin mình cần.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Front view of a smartphone with a tidy home screen, a plain wallpaper, four essential app icons, one small calendar widget, and no notification badges\"><figcaption>Ảnh minh họa màn hình chính gọn gàng. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Ứng dụng nào nên ở lại?</h2>",
       "<p>Giữ ở trang đầu những ứng dụng bạn thường mở để làm một việc cụ thể, chẳng hạn như gọi điện hoặc tra đường. Nếu bạn hay bấm vào mạng xã hội ngay sau khi mở khóa, hãy thử đưa biểu tượng đó ra khỏi màn hình chính.</p>",
       "<p>Trên iPhone, chọn gỡ khỏi màn hình chính để ứng dụng vẫn nằm trong Thư viện ứng dụng. Trên Pixel, nhấn giữ biểu tượng rồi kéo vào mục Xóa khỏi màn hình chính để giữ ứng dụng trên máy. Với các máy Android khác, tên tùy chọn có thể khác.</p>",
@@ -1993,7 +1992,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=lat-the-nho",
     "body": [
       "<p>Lật thẻ nhớ trên Tobirift giúp bạn luyện trí nhớ ngắn hạn và sự tập trung bằng cách tìm các cặp thẻ giống nhau. Hãy tập nhớ mỗi biểu tượng cùng vị trí của nó để lần sau có thể lật đúng ô.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Lật thẻ nhớ 4×4 nhìn từ trên xuống, một cặp Ngôi sao đã ghép đang ngửa và 14 thẻ còn lại đang úp\"><figcaption>Bàn 4×4 với một cặp Ngôi sao đã ghép. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Lật thẻ nhớ 4×4 nhìn từ trên xuống, một cặp Ngôi sao đã ghép đang ngửa và 14 thẻ còn lại đang úp\"><figcaption>Bàn 4×4 với một cặp Ngôi sao đã ghép.</figcaption></figure>",
       "<h2>Luật lật và ghép thẻ</h2>",
       "<p>Chọn “Bắt đầu” để mở bàn 4×4 gồm 16 thẻ, chia thành 8 cặp. Bấm hoặc chạm vào từng thẻ để lật, mỗi lượt hai thẻ. Đồng hồ bắt đầu đếm giây từ lần lật đầu tiên và ván chơi không có giới hạn thời gian.</p>",
       "<p>Mỗi lần lật đủ hai thẻ được tính là một lượt, dù hai hình có giống nhau hay không. Hai thẻ giống nhau sẽ nằm ngửa và không thể bấm lại. Nếu hai hình khác nhau, cả hai thẻ sẽ úp lại sau 700 mili giây.</p>",
@@ -2046,7 +2045,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=choi-tetris",
     "body": [
       "<p>Muốn trụ lâu trong Tetris, hãy giữ mặt khối tương đối phẳng và xóa hàng khi có thể. Trước khi thả, chọn chỗ đặt vừa khít để khối tiếp theo còn chỗ đáp.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Tetris 10 cột và 20 hàng, các khối xếp thấp, mặt khối tương đối phẳng, một khối O đang rơi trên chỗ lõm rộng hai ô\"><figcaption>Mặt khối thấp với chỗ trống vừa khối vuông. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Tetris 10 cột và 20 hàng, các khối xếp thấp, mặt khối tương đối phẳng, một khối O đang rơi trên chỗ lõm rộng hai ô\"><figcaption>Mặt khối thấp với chỗ trống vừa khối vuông.</figcaption></figure>",
       "<h2>Mặt khối phẳng dễ xếp tiếp</h2>",
       "<p>Bậc cao từ hai hàng trở lên thường khó lấp bằng các khối kế tiếp. Khi có hai chỗ cùng vừa, hãy chọn chỗ san bớt bậc cao. Nhìn cả phần mặt khối còn lại sau khi đặt.</p>",
       "<ol><li>Nhìn dọc mặt khối để tìm chỗ lõm còn trống.</li><li>Xoay khối đang rơi để tìm tư thế vừa chỗ lõm.</li><li>Kiểm tra xem đáy khối có che ô trống nào trước khi thả.</li></ol>",
@@ -2076,7 +2075,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Gắn giờ đọc với nếp sẵn có</h2>",
       "<p>Chọn một việc có điểm kết thúc rõ ràng, chẳng hạn ăn tối hoặc đánh răng. Viết kế hoạch thành một câu cụ thể. Ví dụ, nếu đã dọn bàn sau bữa tối, mình sẽ ngồi ở ghế cạnh đèn và mở cuốn sách để sẵn ở đó.</p>",
       "<h2>Chọn cuốn bạn muốn mở</h2>",
-      "<p>Chọn theo điều bạn đang tò mò, kể cả khi cuốn đó mỏng hơn cuốn bạn từng định đọc. Một cuốn dưới 200 trang là điểm bắt đầu vừa sức. Nếu đã thử khoảng 50 trang mà vẫn chẳng muốn đọc tiếp, cứ đổi cuốn.</p>",
+      "<p>Chọn cuốn khiến bạn tò mò. Nếu vài buổi đầu vẫn khó muốn mở lại, thử đổi sang một cuốn khác.</p>",
       "<p>Khi sắp đọc hết, chọn sẵn cuốn kế tiếp để giữ nhịp đọc. Nếu thường phải chờ xe, bỏ sách vào túi để có thể đọc vài trang trong lúc đợi.</p>",
       "<h2>Đọc theo đồng hồ</h2>",
       "<p>Dùng số phút làm mục tiêu cho mỗi buổi. Đến giờ đã chọn, làm theo ba bước sau để dễ tập trung và biết lần tới mở sách ở đâu.</p>",

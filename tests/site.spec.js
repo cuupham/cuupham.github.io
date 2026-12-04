@@ -73,6 +73,19 @@ async function waitForPageContent(page, pathname) {
 
 async function enterLibrary(page) {
   const gate = page.locator('#welcome');
+  // home.js imports data/story-overview.js, whose top-level await chain
+  // (12 story info.js modules) can still be evaluating after `load` fires:
+  // both #welcome and #library start `hidden` in the static markup, so a
+  // click decided before hydration either never happens or lands on a gate
+  // that only appears afterwards. home.js unhides exactly one of the two
+  // sections at the end of its evaluation, so wait for that decision.
+  // (Do NOT wait on #welcome-replay: it lives inside #library, which stays
+  // hidden until the gate is dismissed.)
+  await page.waitForFunction(
+    () => !document.querySelector('#welcome').hidden || !document.querySelector('#library').hidden,
+    null,
+    { timeout: 15000 },
+  );
   const enterButton = gate.locator('.welcome-action button[data-enter]');
   if (await gate.isVisible()) {
     await enterButton.click();

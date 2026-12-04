@@ -41,7 +41,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=choi-2048-giu-goc",
     "body": [
       "<p>Để tiến tới ô 2048, hãy chọn một góc cho ô lớn nhất và xếp các ô nhỏ dần dọc theo cạnh bàn. Nếu chọn góc dưới bên trái, ưu tiên trượt xuống và sang trái để giữ ô lớn ở đúng chỗ.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Bàn 2048 với ô lớn nhất ở góc dưới bên trái và chuỗi số giảm dần uốn qua hai hàng\"><figcaption>Ảnh minh họa bàn 2048 với chuỗi số dồn về một góc. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Bàn 2048 với ô lớn nhất ở góc dưới bên trái và chuỗi số giảm dần uốn qua hai hàng\"><figcaption>Ảnh minh họa bàn 2048 với chuỗi số dồn về một góc.</figcaption></figure>",
       "<h2>Giữ một góc cố định</h2>",
       "<p>Trên bàn 4 × 4, trượt để hai ô cùng số chạm nhau và ghép thành một ô có giá trị gấp đôi. Dùng phím mũi tên hoặc WASD trên máy tính. Trên điện thoại, vuốt theo hướng muốn trượt.</p>",
       "<p>Đầu ván, đưa ô lớn nhất về góc dưới bên trái và dùng hàng dưới để chứa các ô lớn tiếp theo. Trước mỗi nước đi, nhìn hàng dưới và cột trái để xem ô ở góc sẽ nằm đâu. Khi ghép được ô lớn hơn ngay tại góc, tiếp tục xây chuỗi từ đó.</p>",
@@ -68,7 +68,6 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=ai-doi-cach-doc-va-viet",
     "body": [
       "<p>AI có thể giúp bạn nắm ý chính của một bài dài hoặc sửa một bản nháp trước khi gửi. Mỗi công cụ giúp ở một khâu khác nhau. Chọn đúng khâu sẽ giúp bạn dành thêm thời gian cho những đoạn cần tự đọc kỹ.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Bàn đọc cạnh cửa sổ, trên bàn có máy tính bảng mở một bài viết, tai nghe và sổ tay đang ghi chú\"><figcaption>Ảnh minh họa: góc đọc bên cửa sổ. (Ảnh sẽ bổ sung.)</figcaption></figure>",
       "<h2>Tóm tắt và nghe bài</h2>",
       "<p>Copilot trong chế độ đọc của Microsoft Edge có thể tóm tắt trang web đang mở. Với bài hướng dẫn trồng cây, bạn có thể xem tóm tắt trước để biết bài có nói về cách tưới không. Sau đó, mở đoạn gốc để xem tác giả dặn gì khi trời mưa.</p>",
       "<p>Tính năng đọc thành tiếng của Edge chuyển chữ trên trang thành giọng nói và cho bạn chỉnh tốc độ. Bạn có thể bật để nghe một bài báo trong lúc gấp quần áo. Gặp một đoạn giải thích bằng biểu đồ, hãy dừng lại để nhìn hình và đọc chú thích.</p>",
@@ -96,7 +95,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=san-truong-thieu-mot-nhip-tim",
     "body": [
       "<p>Vũ Hoài An cứu bạn khỏi tấm kính rơi và thức tỉnh năng lực Lùi Nhịp. Nhưng mỗi lần quay ngược thời gian, cậu mất vĩnh viễn một ký ức. Sân Trường Thiếu Một Nhịp Tim là truyện manga học đường về cái giá của siêu năng lực.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Manga school hallway, a boy reaching for falling glass, fading memory fragments\"><figcaption>Ảnh minh họa: hành lang trường Vọng Khê và tấm kính rơi. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Manga school hallway, a boy reaching for falling glass, fading memory fragments\"><figcaption>Ảnh minh họa: hành lang trường Vọng Khê và tấm kính rơi.</figcaption></figure>",
       "<h2>Câu chuyện</h2>",
       "<p>Ở lớp 10A3 trường Vọng Khê, Hoài An lần theo những chỗ ngồi bị bỏ trống và dấu vết của các học sinh biến mất khỏi ký ức cả trường.</p>",
       "<p>Truyện mở đầu bằng chương “Chiếc bàn mà cả lớp không nhìn thấy”.</p>",
@@ -120,7 +119,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=kiep-nay-ta-dung-lai-binh-minh",
     "body": [
       "<p>An là kỹ sư thoát nước 28 tuổi. Anh chết khi mở đường thoát cho người mắc kẹt trong đường hầm ngập nước, rồi tái sinh thành con trai của một thợ gốm ở làng Bến Tro. Kiếp Này Ta Dựng Lại Bình Minh kể cách cậu dùng ký ức kiếp trước để cứu quê nhà khỏi hạn hán.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Vietnamese pottery village, ceramic pots with glowing runes, drought-cracked earth\"><figcaption>Ảnh minh họa: làng gốm Bến Tro và phù văn trên gốm. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Vietnamese pottery village, ceramic pots with glowing runes, drought-cracked earth\"><figcaption>Ảnh minh họa: làng gốm Bến Tro và phù văn trên gốm.</figcaption></figure>",
       "<h2>Kiếp trước, kiếp này</h2>",
       "<p>Ở Bến Tro, An lớn lên bên lò gốm của mẹ Mai. Cậu vẫn nhớ nghề thoát nước từng làm, dù giọng người mẹ kiếp trước đã dần mờ đi.</p>",
       "<h2>Phù văn trên gốm</h2>",
@@ -145,7 +144,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=tan-chung-van-dao",
     "body": [
       "<p>Lâm Hoài là tạp dịch bị coi là phế vật ở Thanh Huyền Tông — cho tới khi mảnh chuông đồng của cha biến oán khí thành linh lực. Tàn Chung Vấn Đạo là truyện tiên hiệp mở đầu từ đáy của tông môn.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Broken bronze bell fragment glowing, dark resentful energy turning into light, xianxia sect mountain\"><figcaption>Ảnh minh họa: mảnh chuông đồng của Lâm Hoài. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Broken bronze bell fragment glowing, dark resentful energy turning into light, xianxia sect mountain\"><figcaption>Ảnh minh họa: mảnh chuông đồng của Lâm Hoài.</figcaption></figure>",
       "<h2>Mảnh chuông đồng</h2>",
       "<p>Mảnh chuông đồng của cha giúp Lâm Hoài luyện oán khí thành linh lực. Mỗi lần dùng chuông, anh phải trả bằng một ký ức.</p>",
       "<h2>Nhân vật</h2>",
@@ -170,7 +169,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=tobirift-duoc-lam-nhu-the-nao",
     "body": [
       "<p>Tobirift là kho sáng tác cá nhân: nơi chủ site gom lại truyện, game, bài viết và những ý tưởng thử nghiệm. Web được làm theo cách đơn giản: mỗi mục là những tập tin HTML, CSS và JavaScript đặt chung trong một kho mã, rồi đăng lên thành trang web tĩnh. Bài viết này kể lại cách các mảnh đó ghép với nhau.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Simple static website files, HTML CSS JavaScript documents neatly stacked\"><figcaption>Ảnh minh họa: các tập tin làm nên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Simple static website files, HTML CSS JavaScript documents neatly stacked\"><figcaption>Ảnh minh họa: các tập tin làm nên Tobirift.</figcaption></figure>",
       "<h2>Các mục của web</h2>",
       "<p>Mỗi mục là một phần của kho sáng tác, dùng chung phần đầu trang, chân trang và nút đổi giao diện.</p>",
       "<ul><li><strong>Trang chủ</strong> — giới thiệu kho sáng tác và mục Về Tobirift.</li><li><strong>Kho truyện</strong> — liệt kê truyện, mỗi truyện có trang riêng.</li><li><strong><a href=\"/games/\">Thư viện game</a></strong> — game chơi ngay trên trình duyệt.</li><li><strong>Mục Bài viết</strong> — liệt kê các bài viết, bài mới nhất nằm trên cùng.</li></ul>",
@@ -200,7 +199,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift",
     "body": [
       "<p>Bài viết này hướng dẫn cách chơi bốn game nhỏ: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Tất cả đều chơi trực tiếp trên trình duyệt, không cần cài đặt — chỉ cần bật JavaScript là chơi được. Bốn game này nằm chung trong <a href=\"/games/\">thư viện game</a>. Cách chơi từng game như sau.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Four retro arcade mini-games on one screen: snake, memory cards, 2048 tiles, tetris blocks\"><figcaption>Ảnh minh họa: bốn game được hướng dẫn trong bài. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Four retro arcade mini-games on one screen: snake, memory cards, 2048 tiles, tetris blocks\"><figcaption>Ảnh minh họa: bốn game được hướng dẫn trong bài.</figcaption></figure>",
       "<h2>Rắn săn mồi</h2>",
       "<p>Bấm “Bắt đầu”, rồi dùng phím mũi tên hoặc WASD để đổi hướng. Trên điện thoại thì vuốt trên bàn chơi hoặc bấm các nút mũi tên trên màn hình.</p>",
       "<p>Ăn mồi để rắn dài ra và ghi điểm, và đừng cắn phải chính mình. Màn hình hiện điểm và kỷ lục, kèm nút bật/tắt âm thanh.</p>",
@@ -229,7 +228,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen",
     "body": [
       "<p>Đọc truyện trên Tobirift không cần cài thêm gì: mọi thứ diễn ra ngay trên trình duyệt, từ chọn truyện tới chỉnh trang đọc. Bài viết này đi theo đúng trình tự đó, để lần đầu bạn mở truyện cũng không phải mò mẫm.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"E-reader page on a phone at night, comfortable reading settings, bookmark\"><figcaption>Ảnh minh họa: trang đọc trên Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"E-reader page on a phone at night, comfortable reading settings, bookmark\"><figcaption>Ảnh minh họa: trang đọc trên Tobirift.</figcaption></figure>",
       "<h2>Chọn truyện</h2>",
       `<p>Mở <a href="/truyen/">Kho truyện</a>, nơi liệt kê ${STORY_OVERVIEW.storyCount} truyện. Bạn có thể gõ tên truyện vào ô tìm kiếm, hoặc lọc theo trạng thái — hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện đang ra và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện hoàn thành, mỗi truyện có ${STORY_OVERVIEW.volumeMin}–${STORY_OVERVIEW.volumeMax} tập.</p>`,
       "<p>Mỗi truyện có trang riêng với tóm tắt, thể loại và danh sách tập; chọn một chương trong đó để bắt đầu đọc.</p>",
@@ -259,7 +258,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=tobirift-co-gi",
     "body": [
       "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift. (Ảnh sẽ bổ sung.)</figcaption></figure>",
+      "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift.</figcaption></figure>",
       "<h2>Truyện</h2>",
       `<p><a href="/truyen/">Kho truyện</a> hiện có ${STORY_OVERVIEW.storyCount} truyện với ${STORY_OVERVIEW.chapterTotal} chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>`,
       "<p>Bạn đọc ngay trong trang truyện và có thể chỉnh cỡ chữ, giãn dòng và nền đọc. Tiến độ đọc được lưu lại tự động, nên lần sau mở lại đúng chương, trang sẽ đưa bạn về chỗ đã dừng.</p>",
