@@ -191,6 +191,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 96–98, chương 196–200",
       "suKien": "An hỏi phạm vi hỗ trợ của khu, chọn tiếp tục tìm hiểu thay vì nhận thêm giờ làm; được nhận lịch sinh hoạt ban ngày có người dẫn, chưa giao phòng hay chọn ở lại. Nhóm đối danh mục kiểm hai đầu, phát hiện phần giữ đường nhận chưa có người nhận rồi bổ sung đúng trách nhiệm; chưa kiểm thực địa hay phép chạy. Sinh hoạt trả trước hạn 97 tới hết ngày 100; Kha và An giữ lịch báo hai chiều trước thay đổi."
+    },
+    {
+      "moc": "Ngày 99–102, chương 201–205",
+      "suKien": "Bỏ lượt kiểm sớm thiếu quỹ, trả sinh hoạt tới hết ngày 103 trước hạn 100. An hoàn tất lượt sinh hoạt ngày 100 có người dẫn và bàn giao; Lụa tự chọn đề nghị ở một kỳ, xin xét trách nhiệm tại chỗ chứ chưa nhận giám hộ hay phòng. Giá kiểm tách phạm vi được chấp thuận từ quỹ khảo sát thực đủ, trả chuẩn bị cho ngày 103; chưa kiểm hay phép vận hành."
     }
   ],
   "quanHe": [
@@ -1545,6 +1549,36 @@ export const STORY_INFO = {
         "id": "chuong-200",
         "soChuong": 200,
         "tieuDe": "Ngày thử không mang chăn xuống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-201",
+        "soChuong": 201,
+        "tieuDe": "Lượt sớm để trống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-202",
+        "soChuong": 202,
+        "tieuDe": "Chỗ ngồi sau bữa trưa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-203",
+        "soChuong": 203,
+        "tieuDe": "Chiếc khăn phải tìm chỗ phơi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-204",
+        "soChuong": 204,
+        "tieuDe": "Phần Lụa muốn giữ lại",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-205",
+        "soChuong": 205,
+        "tieuDe": "Hai phần kiểm không thành một chuyến",
         "arc": "arc-07"
       }
     ],
