@@ -283,6 +283,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 165–168, chương 311–315",
       "suKien": "Đối phạm vi bức xạ theo điểm, giờ và cấu hình, không nhận thay kết luận ở lâu. Lụa nhận rồi trả lượt kìm đúng hạn, dừng phần chốt cần lực; yêu cầu dụng cụ cũ riêng vẫn chờ. An được duyệt đổi lịch có giám sát, giữ giờ đọc. Trước hạn 166, hai nơi trả bến và phòng cùng sinh hoạt, chăm nom riêng tới hết 170 từ tiền thực có, hỗ trợ và góp đã nhận; chỉ sau đó chọn quỹ và trả ca bức xạ. Ca 167 gặp giá chứa chắn điểm, dừng trước đo; tổ kho có quyền dời, phía quản và tổ đối lại cấu hình rồi đo đúng điểm. Bản cấp 168 xác nhận các điểm trong giới hạn lượt khảo sát, không đủ kết luận cư trú dài; công khép, hỏi phạm vi thời gian chưa đặt. Đoàn 800 người, 798 trên chín toa đứng bến và An–Lụa ở phòng, dự phòng 236,44 kg không đổi."
+    },
+    {
+      "moc": "Ngày 168–172, chương 316–320",
+      "suKien": "Sau bản bức xạ, giữ thời gian nghỉ và việc riêng; chưa có quyền ở khoang. Phạm vi nước tách nguồn với điểm dùng, xác định mẫu sau xả theo quy trình, chuỗi bàn giao và giới hạn chỉ tiêu trước chọn. Trước hạn 170, hai nơi thanh toán kỳ bến/phòng và sinh hoạt, chăm nom riêng tới hết 174, bảo vệ tiền ở trước trả đơn nước từ góp thực nhận. Ca 171 dừng trước lấy vì thiếu xác nhận đầu ra ít dùng; người quản và tổ đủ trách nhiệm đối trạng thái, thực hiện điều kiện xả đã đặt rồi lấy đúng mẫu, niêm nhận và giao phòng thử nghiệm. Ngày 172 phòng nhận đủ mẫu nhưng chưa có kết quả, không được uống thử hay coi nguồn là nước dùng. Câu hỏi bao phủ thời gian bức xạ chỉ được nhận xét phạm vi, chưa đơn hay lịch; sinh kế và cư trú thử 330 còn phía trước. 800 người, chín toa đứng bến, An không bị gọi về; dự phòng và giới hạn tay Lụa giữ nguyên, kết thúc 420 không đổi."
     }
   ],
   "quanHe": [
@@ -2355,6 +2359,36 @@ export const STORY_INFO = {
         "id": "chuong-315",
         "soChuong": 315,
         "tieuDe": "Một buổi sáng không thay cho nhiều tháng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Ánh đèn đủ cho một trang",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Nước ở đầu vòi nào",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Trước giờ hết bến",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Chai còn trống trước đầu vòi",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Bản nhận mẫu chưa có dòng đạt",
         "arc": "arc-11"
       }
     ],
