@@ -83,6 +83,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 12–13, chương 41–45",
       "suKien": "Kiểm máy tại sân: dừng mất điều khiển, thử lịch trình lưu sẵn; đầu nhận xác nhận ô sàn gần, bỏ lối quay cũ có giá vật tư. Đoàn trả lượt thử tiếp bằng công thực nhận, thử đủ đường quay và điểm dừng vật cản; chưa đặt ca cổng, tiền góp giữ theo tên, sinh hoạt đã trả tới hết ngày 13."
+    },
+    {
+      "moc": "Ngày 14–15, chương 46–50",
+      "suKien": "Lượt khảo sát không người qua và về ngày 14 với điện về giữ riêng, máy trả nguyên sau kiểm; dữ liệu chỉ chứng minh ô sàn gần và quay về. Phía nhận chưa mở khu lưu trú, cần kiểm khí và phân bổ nước; đoàn trả bến tới hết ngày 15, lập yêu cầu tiếp nhận theo giai đoạn, chưa người hay toa nào qua cổng."
     }
   ],
   "quanHe": [
@@ -472,6 +476,36 @@ export const STORY_INFO = {
         "id": "chuong-45",
         "soChuong": 45,
         "tieuDe": "Đường quay trong vạch",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Lượt về đã giữ điện",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Bụi trong hộp ghi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Căn phòng chưa mở cửa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Tên người nhận nước",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Một ô sáng phía bên kia",
         "arc": "arc-02"
       }
     ],
