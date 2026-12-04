@@ -1,14 +1,14 @@
 :root {
   color-scheme: light;
-  --paper: #f7efe3;
-  --surface: #fffaf2;
-  --ink: #2c211d;
-  --muted: #5f4b44;
-  --line: #ddcbbc;
-  --accent: #79402d;
-  --accent-hover: #623121;
-  --accent-active: #4c2417;
-  --focus: #9a4b32;
+  --paper: #edf3ef;
+  --surface: #fbfdfb;
+  --ink: #17281f;
+  --muted: #4a5d52;
+  --line: #c2d2c7;
+  --accent: #0e5f54;
+  --accent-hover: #0a4a42;
+  --accent-active: #073832;
+  --focus: #0e5f54;
   --sky: #84b7eb;
   --arcade: #102340;
   --arcade-shade: #102340d9;
@@ -27,7 +27,7 @@
   --gutter: clamp(var(--space-2), 4vw, var(--space-4));
   --shell: 86rem;
   --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
-  --radius-lg: .75rem;
+  --radius-lg: .875rem;
   --radius-pill: 999px;
   --radius-round: 50%;
   --quiet-padding: .375rem .75rem;
@@ -48,7 +48,7 @@
   /* Cỡ chữ nhỏ dùng chung (chú thích, meta, nhãn). */
   --font-sm: .875rem;
   /* Bóng dùng chung cho card và khung game. */
-  --shadow-card: 0 .2rem .7rem #2c211d18;
+  --shadow-card: 0 .2rem .7rem #17281f14;
   --shadow-soft: 0 .25rem 1rem color-mix(in srgb, var(--ink) 8%, transparent);
   --header-shadow: 0 .25rem .75rem color-mix(in srgb, var(--ink) 10%, transparent);
   --shadow-game: 0 0.5rem 1.5rem rgba(23, 61, 130, 0.12);
@@ -103,30 +103,30 @@
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --paper: #1c1715;
-  --surface: #2b221e;
-  --ink: #f8eadb;
-  --muted: #d2b9aa;
-  --line: #59443b;
-  --accent: #f0b396;
-  --accent-hover: #fac7af;
-  --accent-active: #ffddd0;
-  --focus: #f0b396;
+  --paper: #101d19;
+  --surface: #182925;
+  --ink: #e2f2ea;
+  --muted: #aec6b8;
+  --line: #3a5148;
+  --accent: #7fd2bd;
+  --accent-hover: #9fe0cd;
+  --accent-active: #c2f0e2;
+  --focus: #7fd2bd;
   --shadow-card: 0 .25rem .8rem #00000055;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --paper: #1c1715;
-    --surface: #2b221e;
-    --ink: #f8eadb;
-    --muted: #d2b9aa;
-    --line: #59443b;
-    --accent: #f0b396;
-    --accent-hover: #fac7af;
-    --accent-active: #ffddd0;
-    --focus: #f0b396;
+    --paper: #101d19;
+    --surface: #182925;
+    --ink: #e2f2ea;
+    --muted: #aec6b8;
+    --line: #3a5148;
+    --accent: #7fd2bd;
+    --accent-hover: #9fe0cd;
+    --accent-active: #c2f0e2;
+    --focus: #7fd2bd;
     --shadow-card: 0 .25rem .8rem #00000055;
   }
 }
