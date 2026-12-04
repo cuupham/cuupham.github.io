@@ -275,6 +275,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 158–160, chương 301–305",
       "suKien": "Nhận phạm vi khảo sát hiện trạng độc lập cho một khoang bảo dưỡng vành đai, khí chỉ là phần đầu, chưa cư trú hay chuyển khách. Trước hạn 158, phòng An–Lụa và bến đoàn được trả riêng tới hết 162 từ tiền thực có, hỗ trợ đã nhận và góp tự nguyện; lịch nghỉ tay, chăm nom giữ nguyên. Quyền vào, trách nhiệm dừng/thu hồi và giá được đối trước đặt; không góp không mất bữa hay quyền biết. Đặt lượt đo bằng quỹ được chọn và thực nhận; ca ngày 160 dừng trước cửa vì chế độ thông gió lệch phiếu, không mẫu hợp lệ hay kết luận môi trường. Công chuẩn bị đã dùng tính theo điều kiện; phần chưa làm chờ chọn, không hoàn tiền hay đặt lại tự động. 800 người, chín toa đứng bến; An không bị gọi về."
+    },
+    {
+      "moc": "Ngày 161–164, chương 306–310",
+      "suKien": "Sau ca dừng, giữ bữa và quyền không góp; Lụa chọn mượn dụng cụ đúng lượt, yêu cầu dụng cụ cũ vẫn chờ. Phía quản xác nhận chế độ/lối dịch vụ, phạm vi và giá phần đo còn lại được đối, tiền thực có trả bổ sung theo biên rồi mới đặt ca mới. Trước hạn 162, hai nơi trả kỳ bến/phòng, nguồn, nước, bữa/chăm nom riêng tới hết 166. Ca 163 kiểm máy và trạng thái, phát hiện thiếu mục đọc lại trong phiếu, tổ sửa nhận dạng trước đo; mẫu đúng vị trí/thời gian/chế độ được đọc đạt giới hạn khí của lượt đo đó, chưa cư trú. Bản báo 164 giữ giới hạn trước kết quả; chỉ nhận câu hỏi phạm vi bức xạ và nước, chưa đặt thêm, cư trú thử giữ ở mốc 330. Tín giữ giờ nghỉ, An giữ lớp và địa chỉ tự chọn; 798 người trên chín toa đứng bến cùng An–Lụa ở phòng, dự phòng 236,44 kg không đổi; kết thúc 420 giữ nguyên."
     }
   ],
   "quanHe": [
@@ -2287,6 +2291,36 @@ export const STORY_INFO = {
         "id": "chuong-305",
         "soChuong": 305,
         "tieuDe": "Cửa khép trước lượt đo",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Canh còn nóng khi chưa có kết quả",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Chỉ đặt khi biết phần phải trả",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Ngày ghi trên thân máy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Khí ở một vị trí trong một giờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Phần sau của câu đạt",
         "arc": "arc-11"
       }
     ],
