@@ -183,6 +183,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 90–92, chương 186–190",
       "suKien": "Tổ đầu xa cô lập, tháo che, ghi hiện trạng gối và lắp trả đạt; quyết toán công thực hiện, chưa kết luận tải cả tuyến. An làm buổi thứ hai dưới giám sát, giữ nguồn chưa xác định rồi bàn giao. Cảng giới thiệu khu phòng sinh hoạt giới hạn, An và Kha xem có phép; chưa quyền cư trú hay chọn ở lại. Sinh hoạt trả trước hạn 91 tới hết ngày 94; hồ sơ tải đầu xa đã có nơi nhận xét, chưa phép chạy."
+    },
+    {
+      "moc": "Ngày 93–95, chương 191–195",
+      "suKien": "An cùng Kha lập nhu cầu giám hộ, nhận tiền công buổi hai, hỏi hỗ trợ tại chỗ và đối chi phí ở; chưa xin phòng hay chọn ở lại. Sinh hoạt trả trước hạn 94 tới hết ngày 97. Bên quản đoạn nhận mô tả điểm dừng; nhóm trả phí xét từ nguồn thực được góp đúng phạm vi. Đánh giá hồ sơ tải và dừng chấp nhận có điều kiện, còn kiểm hiện trường và mọi quyền vận hành."
     }
   ],
   "quanHe": [
@@ -1477,6 +1481,36 @@ export const STORY_INFO = {
         "id": "chuong-190",
         "soChuong": 190,
         "tieuDe": "Địa chỉ chưa điền tên người",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Người sẽ nhận tin lúc con ốm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Lực dừng ở phía bên kia",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Giá của một ngày bình thường",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Phần tiền không đi cùng lời đồng ý",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Chỗ dừng đã có giới hạn",
         "arc": "arc-07"
       }
     ],
