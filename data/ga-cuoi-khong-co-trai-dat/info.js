@@ -351,6 +351,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 236–240, chương 396–400",
       "suKien": "Khép phương án nơi ở có trợ giúp của Lụa sau khi đầu thực nhận đủ ca, thanh toán và đối bù tới hết ngày 246; chưa chuyển đồ hay nhận dụng cụ cũ. Trước hạn 240, thanh toán riêng sinh hoạt đoàn, thiết bị trong năng lực đang phục vụ, nguồn, thu hồi có điều kiện và vùng nhận tới hết ngày 246. Đối từng lựa chọn cư trú và nhu cầu chưa chốt, không dùng danh sách làm đồng ý. Kha nhận phương án bàn sửa nhỏ có điều kiện bằng tiền riêng tới hết ngày 246, chưa nhận mặt bằng thực hay dỡ tàu. An nhận căn theo kiểm trạng thái, chìa khóa và biên giao thực, tự chuyển túi theo lối được nhận; không được ghi là đã chuyển cả đoàn."
+    },
+    {
+      "moc": "Ngày 246, chương 411–415",
+      "suKien": "Đối đủ nơi nhận thực và trách nhiệm tiếp cho tám trăm người; kết thúc hộ tống, ngừng vận hành sau kiểm nhánh cấp thực. Kha trả riêng kỳ bàn nguội tới hết ngày 252 và phần vật liệu được đối quyền; ca có phép cô lập, chống giữ rồi tháo tấm đầu, bảo toàn cụm ghép cùng đồ vay."
     }
   ],
   "quanHe": [
@@ -3014,6 +3018,36 @@ export const STORY_INFO = {
         "id": "chuong-410",
         "soChuong": 410,
         "tieuDe": "Bảng còn những dòng phải giữ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Những người không đi chung cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Tiếng máy được phép dừng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Một tấm biển vừa sức",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Bên ngoài vạch vàng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Tấm đầu tiên rời tàu",
         "arc": "arc-14"
       }
     ],
