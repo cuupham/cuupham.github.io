@@ -303,6 +303,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 185–188, chương 336–340",
       "suKien": "Trước hạn 186, trả riêng bến cùng sinh hoạt và phòng cùng chăm nom tới hết 192 từ tiền thực nhận, không lấy quỹ hàng. An không nhận chỗ xưởng thay cha, giữ nơi ở tự chọn và giờ học; Lụa giữ giới hạn tay. Cảng xác nhận bộ bồn đệm và bơm rời thuộc dự trữ luân chuyển có thể đề nghị thuê, không rút hệ đang dùng; chưa giao hay thuê. Chọn xin đánh giá toa công vụ đang ghép tĩnh với đoàn làm chỗ chở, không thêm toa, không dùng biên cũ cho tải mới. Kiểm trực quan dưới quyền bên quản phát hiện đệm kê cũ không còn phù hợp, giữ ngoài sử dụng; không tự thay hay lấy dự phòng 236,44 kg. Ngày 188 trả đơn đánh giá phương án chằng kê và tải bằng quỹ tự nguyện thực nhận, nhận ca 190; chưa sửa, chất hàng, chạy tàu hay cấp phép thêm người ở. Điều kiện thu hồi hàng và lối trở lại phải có trước đặt vận chuyển."
+    },
+    {
+      "moc": "Ngày 189–191, chương 341–345",
+      "suKien": "Chủ hàng xác định cửa và điều kiện nhận lại, không hứa chiều chở. Ca 190 loại phương án mang cả bồn và bơm vì che chỗ thao tác khóa, hoàn tất bản chia lượt với kiểm thực hiện còn bắt buộc; không thêm toa hay cấp quyền chạy. Tín yêu cầu giữ khả năng cấu hình thu hồi cùng chỗ chờ hàng được phép. Trước hạn 192 trả riêng bến/sinh hoạt và phòng/chăm nom tới hết 198 từ tiền thực nhận. Sau đó trả đơn vật tư đúng bản, lắp và kiểm cho ca 193; chưa thuê, chất hay chạy. An giữ giờ học và địa chỉ, Lụa giữ giới hạn tay và yêu cầu dụng cụ riêng."
     }
   ],
   "quanHe": [
@@ -2532,6 +2536,36 @@ export const STORY_INFO = {
         "id": "chuong-340",
         "soChuong": 340,
         "tieuDe": "Chuyến hàng chưa được hẹn giờ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-341",
+        "soChuong": 341,
+        "tieuDe": "Hàng cũng cần một chỗ trở lại",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-342",
+        "soChuong": 342,
+        "tieuDe": "Mép bàn không làm mắc giấy",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-343",
+        "soChuong": 343,
+        "tieuDe": "Khoảng tay người phải lọt qua",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-344",
+        "soChuong": 344,
+        "tieuDe": "Chuyến về không nằm trong lời hứa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-345",
+        "soChuong": 345,
+        "tieuDe": "Hai biên tiền trước một kiện hàng",
         "arc": "arc-12"
       }
     ],
