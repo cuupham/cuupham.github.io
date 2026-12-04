@@ -207,6 +207,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 108–109, chương 216–220",
       "suKien": "Hai đầu nhận điều kiện bến dịch vụ, nguồn, thu hồi và giá; quỹ thực thanh toán phạm vi mới tới hết 111. Người đi được thông báo và xác nhận chặng, An và Lụa giữ lựa chọn ở cảng. Kiểm trước chạy và quyền vận hành được đối riêng, ngày 108 chín toa đưa 798 người qua cổng trong giới hạn đã nhận, dừng đúng bến và kiểm sau chạy; không thêm toa, không nâng biên. An và Lụa vẫn ở cảng, kỳ ở tới 112; ngày 109 tin thường chậm được lưu chuyển đúng kênh rồi nhận, không gọi con về. Yêu cầu vật tư chưa thành đơn hàng, hai bên đối thông tin trước khi nhận giao."
+    },
+    {
+      "moc": "Ngày 109–111, chương 221–225",
+      "suKien": "Tách khay riêng của An khỏi yêu cầu vật chứa khu chung; kho cảng xác nhận quy cách và giới hạn dùng, đoàn trả phí kiểm lô từ quỹ thực đúng phạm vi. Kiểm thấy một phần hàng không đáp ứng, gửi kết quả thiếu số lượng, chưa mua hay nhận chở. Xét kỳ ở từ xa trước hạn, nguồn riêng thực thanh toán và quyền tại chỗ được xác nhận: An và Lụa ở tới hết 118, có xét sớm; học, bữa và chăm nom giữ giới hạn. Sinh hoạt 798 người tại bến dịch vụ gia hạn trả trước hạn 111 tới hết 114, không thêm tải hay phép chạy."
+    },
+    {
+      "moc": "Ngày 112–114, chương 226–230",
+      "suKien": "Kho cảng chấp thuận nhu cầu giảm sau khi giữ riêng vật dùng uống nước; bên bán đối hiện vật, giá và người mua trước khi đơn nhỏ được thanh toán từ ngân sách vật tư thực của cảng. Hàng vẫn do kho bến giữ, không lên tàu. Tín gửi hồ sơ xét chở hàng cùng cấu hình chín toa, yêu cầu tải, tuyến, nguồn, nơi nhận và ứng phó; chưa có phép chuyển. An tự dành tiền công đã nhận cho khay sau này, không nhờ công vụ mang hộ. Đoàn thanh toán sinh hoạt bến trước hạn 114 tới hết 117; kỳ ở An và Lụa vẫn 118. Cuối 230 hồ sơ vận chuyển được nhận để xét, đầu giao chặng cùng lịch còn chờ, giao hàng đầu 240 chưa diễn ra."
     }
   ],
   "quanHe": [
@@ -1688,6 +1696,66 @@ export const STORY_INFO = {
         "id": "chuong-220",
         "soChuong": 220,
         "tieuDe": "Tin tới sau bữa sáng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Kích thước của một lời hỏi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Chỗ ngồi khi người kia ở xa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Phiếu kho có dòng loại trừ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Phần tiền không chờ tàu về",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Vết lõm ở đáy thùng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Buổi trưa không nhận thêm việc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Đơn nhỏ hơn tờ hỏi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Hai kiện chưa bước qua cửa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Khoản công đủ để được muốn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Hồ sơ đứng trước chuyến đi",
         "arc": "arc-08"
       }
     ],
