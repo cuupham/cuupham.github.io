@@ -119,6 +119,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 39–40, chương 86–90",
       "suKien": "Ga dỡ sáu phôi bằng thiết bị riêng, giữ tạm có phí; nhóm chọn bán 240 cân hợp kim theo giá thu hồi, bàn giao và thanh toán thật ở chương 90. Cân lại cấu hình đạt phạm vi khối lượng đầu nhận yêu cầu, chưa giấy chạy mới hay phép cổng. Còn sáu phôi, 800 người và chín toa; sinh hoạt đã trả có điều kiện tới hết ngày 44."
+    },
+    {
+      "moc": "Ngày 41–43, chương 91–95",
+      "suKien": "Đầu nhận chỉ định bàn điều hành trong phạm vi; khu ban ngày chưa cho ngủ lại. Nhận thông báo nhánh cổng đóng ngày 48, chọn diễn tập bàn giao hai đầu có phí, chưa đặt điện hay cấp phép chạy; sinh hoạt đã trả tới hết ngày 44."
+    },
+    {
+      "moc": "Ngày 43–45, chương 96–100",
+      "suKien": "Diễn tập bàn giao dừng khi thiếu xác nhận, sửa mốc thời gian hai đầu rồi thử lại đạt phạm vi bàn giấy. Giữ bến và sinh hoạt có phí tới hết ngày 48 trước hạn cũ; chốt lịch chuẩn bị chuyển có điều kiện, chưa đặt ca điện, chưa phép chạy hay vượt cổng."
     }
   ],
   "quanHe": [
@@ -789,5 +797,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Người giữ cửa kế",
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Người nhận ở cuối đường",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Ca tối có người nghỉ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Cửa mở vào ban ngày",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Giờ tắt không chờ con tàu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Chữ ký không đổi được điện",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Lời đáp còn thiếu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Chỗ dành cho một câu hỏi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Hai chiếc đồng hồ trên bàn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Phần giờ không đem đổi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Bản hẹn trước cửa",
+        "arc": "arc-04"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
