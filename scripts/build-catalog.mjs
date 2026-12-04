@@ -31,6 +31,30 @@ if (checkOnly) {
 }
 console.log(`Story meta: ${STORIES.length} stories, ${Object.values(chapters).reduce((a, b) => a + b, 0)} chapters`);
 
+// Article-meta regeneration (L1-P1-7) must run BEFORE anything that imports
+// data/article-meta.js: the listing pages read metadata from this standalone
+// module instead of the data/articles.js barrel (426 KB of bodies). The
+// check-site assertion that ARTICLE_META matches ARTICLES is the loud
+// failure when the generated file goes stale.
+const { ARTICLES } = await import('../data/articles.js');
+const articleMeta = `// GENERATED — do not edit by hand. Regenerate with: npm run build:catalog
+// Lightweight per-article metadata (no bodies). The homepage and the
+// article/game/story libraries read listings from here instead of loading
+// every data/articles/*.js body module; check-site asserts this matches
+// ARTICLES, so a new article without a rebuild fails loudly.
+export const ARTICLE_META = ${JSON.stringify(ARTICLES.map(({ id, title, date, category, excerpt, href }) =>
+  ({ id, title, date, category, excerpt, href })), null, 2)};
+`;
+const articleMetaPath = new URL('../data/article-meta.js', import.meta.url);
+if (checkOnly) {
+  if (readFileSync(articleMetaPath, 'utf8') !== articleMeta) {
+    throw new Error('Stale article meta: npm run build:catalog');
+  }
+} else {
+  writeFileSync(articleMetaPath, articleMeta);
+}
+console.log(`Article meta: ${ARTICLES.length} articles`);
+
 const { COLLECTIONS } = await import('../src/features/catalog/collections.js');
 const { sortedItems } = await import('../src/features/catalog/engine.js');
 const { articleMarkup } = await import('../src/features/catalog/article-card.js');

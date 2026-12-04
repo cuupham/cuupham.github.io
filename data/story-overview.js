@@ -43,8 +43,18 @@ const overviewCallout = [formatList.format(statusBreakdown), formatList.format(v
 // check-site asserts the counts equal the info.js chapter-list lengths, so
 // a stale meta still fails loudly in checks. A registry entry with no meta
 // entry (e.g. a test-only serial added from the registry alone) counts as
-// 0 chapters at runtime instead of throwing, so the library still renders.
-const chaptersByStory = Object.fromEntries(STORIES.map(({ id }) => [id, STORY_CHAPTERS[id] ?? 0]));
+// 0 chapters at runtime instead of throwing, so the library still renders —
+// but it warns loudly, so a genuinely stale meta cannot pass silently
+// (L3-P2-13).
+function chapterCount(id) {
+  const count = STORY_CHAPTERS[id];
+  if (count === undefined) {
+    console.warn(`Missing STORY_CHAPTERS entry for story "${id}" — run npm run build:catalog`);
+    return 0;
+  }
+  return count;
+}
+const chaptersByStory = Object.fromEntries(STORIES.map(({ id }) => [id, chapterCount(id)]));
 const chapterTotal = Object.values(chaptersByStory).reduce((total, count) => total + count, 0);
 const storyList = STORIES.map(({ id, tieuDe, theLoai }) => ({
   id,
