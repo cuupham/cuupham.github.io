@@ -159,6 +159,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 59–62, chương 136–140",
       "suKien": "Sinh hoạt trả tới 62 rồi 64 trước từng hạn; Lụa chỉ nhận đối số kho, từ chối ký an toàn tái dùng và nhận công thấp hơn. Tổ ga lấy dải rời từ lối công vụ đã kiểm; lượt máy trả bằng khoản góp thực nhận khảo sát qua góc tới trước khe nối rồi về nguyên. Chủ đoạn nhận nguồn khảo sát, nơi xét kết cấu nhận yêu cầu với cấu hình chín toa, chưa cho lịch hay phép chạy. An tự chọn bài nhận tin có giám sát."
+    },
+    {
+      "moc": "Ngày 63–65, chương 141–145",
+      "suKien": "Chủ đoạn kiểm gối đỡ và nhận khảo sát nhẹ tiếp, chưa phép chạy tàu; sinh hoạt trả bằng tiền thực nhận tới hết ngày 67. Lụa tự trả phí đối bản tuyến, máy ga khảo sát qua khe tới vạch trước cổng tuyến vành đai rồi kiểm trả nguyên; mới khớp đầu tiếp cận phía này, chưa xác nhận đầu xa hay cư trú."
     }
   ],
   "quanHe": [
@@ -1139,6 +1143,36 @@ export const STORY_INFO = {
         "id": "chuong-140",
         "soChuong": 140,
         "tieuDe": "Đường ngắn đủ để hỏi tiếp",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Mặt dưới của đường nối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Bữa ăn không đợi bản vẽ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Khoảng tối dưới gối đỡ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Phần công dành cho trang cũ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Khung cổng ở cuối đoạn",
         "arc": "arc-05"
       }
     ],
