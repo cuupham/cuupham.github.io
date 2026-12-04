@@ -146,6 +146,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 90–94, chương 106–110",
       "suKien": "Liễu tự giới hạn đề nghị rà lối về; Miên nộp yêu cầu cá nhân tra phần mình kê khai, chưa sửa quan hệ. Đối sổ đổi tên lối và đường nhận hồ sơ hiện nay; cấp nguồn thực cùng ca vận hành cho kỳ nối bảy ngày, chưa bắt đầu kỳ nối; Túc chưa làm chứng hay nộp hồ sơ."
+    },
+    {
+      "moc": "Ngày 95–100, chương 111–115",
+      "suKien": "Giao giấy kỳ nối và kiểm lượt cổng đầu kỳ mới; Liễu hỏi đường xác minh hiện trạng không kèm ngày bàn giao. Miên bổ sung phạm vi tra và nhận bản trích phần mình khai quan hệ, chưa xin sửa; Túc giới hạn giờ giúp ở hộp mẫu."
+    },
+    {
+      "moc": "Ngày 100–102, chương 116–120",
+      "suKien": "Miên nói rõ bản kê khai sai với Túc, chưa xin sửa hay nhận lời đồng ý thay em. Kiểm độc lập hiện trạng Liễu, nhận xác nhận trong phạm vi khu khảo sát; vận hành cho nối đúng mục phòng và thẻ, kiểm lượt dùng thật trước hết kỳ giấy tạm. Túc giữ đường hỏi riêng."
     }
   ],
   "quanHe": [
@@ -954,8 +962,68 @@ export const STORY_INFO = {
         "soChuong": 110,
         "tieuDe": "Cơm trước lượt khóa cổng",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Tờ giấy qua hai buổi tối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Khoảng ngày trên bì thư",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Ô ngày còn để trắng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Chỗ ngồi cạnh cửa sổ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Nét chữ không cần nhớ lại",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Người được hỏi sau bữa tối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Chiếc giường có người dùng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Tên phòng ở cột nào",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Sửa một mục đang có người về",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Tiếng chốt sau buổi trả ô",
+        "arc": "arc-04"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
