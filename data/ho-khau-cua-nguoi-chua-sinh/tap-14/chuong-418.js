@@ -1,0 +1,31 @@
+export const CHUONG = {
+  "id": "chuong-418",
+  "soChuong": 418,
+  "tieuDe": "Túc tự mang giấy đến trường",
+  "arc": "arc-14",
+  "noiDung": [
+    "Mép giấy kiểm tay ở trường đã mềm vì nằm trong túi Túc quá lâu. Mốc phải hỏi lại mà cậu ghi từ trước tới gần; sáng nay cậu mang bản nguồn cư trú hiện dùng và giấy cũ theo hướng dẫn, muốn giữ đường học của mình trong lúc máy nhận diện vẫn chưa gọi đúng tên.",
+    "Miên đang có ca. Cậu không xin chị đổi.",
+    "Ở bàn nhận, người phụ trách hỏi cậu muốn chuyển cả chuyện gia đình sang đây không. Túc nói hồ sơ ấy đang được xét ở nơi khác; hôm nay cậu chỉ theo đường kiểm việc học và thông tin cần cập nhật theo phạm vi trường nhận.",
+    "“Cháu có quyết định gia đình chưa?”",
+    "“Chưa. Phần cư trú không đợi quyết định ấy.”",
+    "Người nhận đối hướng dẫn cùng nguồn cậu mang, kiểm đúng phần cần dùng. Mục ruột thịt khai sai đã được sửa từ trước không trở lại làm đường tắt; cậu cũng không phải kể toàn bộ chuyện lúc ở bến cũ để giữ một lượt học.",
+    "Họ mở đường tra của trường. Máy vẫn trả trạng thái chưa nhận diện đủ.",
+    "Túc nhìn màn hình, thấy nóng ở tai. Cậu đã nghĩ sau tin sổ mới vận hành, tiếng báo ấy sẽ ít làm mình đau hơn. Thực tế cậu vẫn muốn kéo túi bỏ đi, để người khác nói giúp cho hết buổi.",
+    "Cậu có thể về, xin lượt hỗ trợ theo đường đã có; chờ thêm sẽ mất một phần giờ khác và cần báo đúng hạn. Cậu đặt giấy xuống, chỉ câu cần kiểm bằng tay, hỏi ai giữ việc nếu trường còn chờ đầu dữ liệu trả lời.",
+    "“Tên cháu trên bản này có đối được hôm nay không?”",
+    "Người phụ trách đối bản có nguồn và hồ sơ trường trong phạm vi được giao, thực hiện lượt kiểm tay theo hướng dẫn hiện hành. Phần nhận diện máy được giữ thành việc riêng có đầu theo dõi, không gọi giấy tay là đã sửa xong máy.",
+    "Cậu nhận bản xác nhận đường dùng trong thời hạn được ghi.",
+    "Trước khi cất, Túc đọc ngày hết hạn, cách hỏi lại và chỗ báo khi nguồn đổi. Cậu chép mốc vào lịch của mình; người nhận không bắt Miên ký như người có tư cách chăm sóc đã được quyết định, cũng không để cậu tự điền thay tư cách còn đang xét.",
+    "“Cháu còn câu nào không?”",
+    "“Phần nhận này không ghi cháu đã đồng ý việc gia đình chứ?”",
+    "Người ấy đọc lại phạm vi, để cậu thấy đúng việc đang được làm. Túc không hỏi vì muốn từ chối Miên; cậu chỉ không muốn một chữ thuận đi từ bàn này sang bàn khác mà mình không nghe thấy.",
+    "Ra sân, cậu gặp một bạn hỏi có ra xem sách sau buổi không. Cậu đã mất phần giờ định xem hôm nay cho lượt kiểm, nói sẽ chọn buổi khác. Bạn gật, hẹn cậu mang cuốn mỏng đã mua nếu muốn đổi đọc.",
+    "Cậu ngồi xuống ghế sân để đối số trang, phát hiện chiếc kẹp sách đang giữ nhầm ở bìa giấy. Cậu chuyển nó về cuốn sách, dùng bìa riêng cho hồ sơ. Chuyện mình được gọi tên không cần nuốt hết những chỗ dành cho một sở thích khác.",
+    "Cậu nhắn Miên đúng phần kết quả, giữ chuyện xấu hổ trước màn hình lại cho mình lúc ấy. Cô đáp đã nhận, hỏi tối có muốn kể thêm không. Cậu nói tối muốn hỏi câu cuối trước ngày trả hồ sơ gia đình.",
+    "Bữa tối, cậu hỏi thẳng.",
+    "“Nếu em nhận gia đình mình, em còn được muốn đi ở nơi khác sau này không?”",
+    "Miên không nói chỉ cần em ở lại là đủ. Cô đề nghị giữ câu ấy cho nơi có trách nhiệm giải thích, rồi nói về phần của chị: cậu lớn lên không phải một lỗi cần ngăn, và muốn ở khác không xóa những việc chăm sóc đã thực sự nhận.",
+    "Túc gạch một dấu cạnh câu hỏi, chưa thay bằng lời chấp thuận. Cậu đem sách ra khỏi túi, đặt giấy ở chỗ khô; trong ngăn có một đường học được nối đúng hạn, trên bàn còn câu cậu muốn nghe đủ trước khi chọn nhà bằng ý mình."
+  ]
+};
