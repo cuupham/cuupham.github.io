@@ -347,6 +347,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 234–236, chương 391–395",
       "suKien": "Kha trả phí xem mặt bằng riêng, sửa đường đi qua vùng công vụ và xin phạm vi bàn sửa nhỏ, chưa nhận xưởng. Lụa xét phòng có trợ giúp, khoảng ca còn thiếu chưa dùng An thay. An tự chọn phương án cư trú tại vành đai đã khảo sát; đầu quản nhận quyền dùng theo điều kiện và tiền thực cho kỳ tới hết ngày 246, đối bù kỳ cũ, Kha ký đúng phần giám hộ; bàn giao căn thực chưa làm."
+    },
+    {
+      "moc": "Ngày 236–240, chương 396–400",
+      "suKien": "Khép phương án nơi ở có trợ giúp của Lụa sau khi đầu thực nhận đủ ca, thanh toán và đối bù tới hết ngày 246; chưa chuyển đồ hay nhận dụng cụ cũ. Trước hạn 240, thanh toán riêng sinh hoạt đoàn, thiết bị trong năng lực đang phục vụ, nguồn, thu hồi có điều kiện và vùng nhận tới hết ngày 246. Đối từng lựa chọn cư trú và nhu cầu chưa chốt, không dùng danh sách làm đồng ý. Kha nhận phương án bàn sửa nhỏ có điều kiện bằng tiền riêng tới hết ngày 246, chưa nhận mặt bằng thực hay dỡ tàu. An nhận căn theo kiểm trạng thái, chìa khóa và biên giao thực, tự chuyển túi theo lối được nhận; không được ghi là đã chuyển cả đoàn."
     }
   ],
   "quanHe": [
@@ -2920,6 +2924,36 @@ export const STORY_INFO = {
         "id": "chuong-395",
         "soChuong": 395,
         "tieuDe": "An chọn sau khi đọc hết",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Chuyện chiếc móc áo để sau bữa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Trả tới mốc cuối bằng tiền đang có",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Không có vé mang tên cả đoàn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Giá của một bàn sửa nhỏ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Chiếc túi qua cửa trước",
         "arc": "arc-14"
       }
     ],
