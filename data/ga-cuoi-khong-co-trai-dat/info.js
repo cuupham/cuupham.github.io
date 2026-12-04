@@ -335,6 +335,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 219–222, chương 376–380",
       "suKien": "Diễn tập không chuyển hành khách: phát hiện xe đẩy chắn đường, dừng, dọn đúng trách nhiệm và kiểm lại theo phạm vi. Đối nguồn phục vụ thiết bị: kỳ hiện tại hữu hạn, nguồn sau ngừng tuyến còn phải có xác nhận riêng. Giữ nhu cầu người chưa chọn; nối riêng các kỳ đã nhận tới hết ngày 228 trước hạn 222. Đầu chủ trì nhận đủ phần sửa của đoàn cho bước chuẩn bị tiếp, chưa ban hành lịch đóng cổng, chưa chuyển người hay thu hồi thiết bị."
+    },
+    {
+      "moc": "Ngày 223–228, chương 381–385",
+      "suKien": "Đối phương án giữ hệ sinh hoạt hiện có khi ngừng chuyển cổng. Lụa tự trả phí kiểm nhận dạng và hiện trạng dụng cụ, chưa đặt vận chuyển. An giữ quyền chọn địa chỉ và không gian riêng. Trước hạn 228, nối riêng sinh hoạt, phòng cùng giúp đỡ, thiết bị, năng lực thu hồi và vùng nhận tới hết ngày 234. Chủ hệ kiểm theo thẩm quyền, dừng chờ đủ xác nhận rồi nghiệm thu phần nguồn sinh hoạt độc lập chức năng chuyển cổng trong cấu hình và mức phục vụ hiện có; chưa ban hành lịch ngừng tuyến."
     }
   ],
   "quanHe": [
@@ -2811,6 +2815,36 @@ export const STORY_INFO = {
         "id": "chuong-380",
         "soChuong": 380,
         "tieuDe": "Bản nhận không có giờ tiễn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Hai đường trên cùng một tấm vách",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Chị giữ lại quyền nhận đồ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Khoảng đường có thể đi bộ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Ngày mai không vay từ ngày đóng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Đèn phía phòng ở vẫn sáng",
         "arc": "arc-13"
       }
     ],
