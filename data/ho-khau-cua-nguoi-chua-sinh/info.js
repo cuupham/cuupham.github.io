@@ -351,6 +351,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 330–334, chương 356–360",
       "suKien": "Kiểm bản sửa tiền nước và phần trả thực tế của Nghi, không đổi chủ đồng hồ hay nối suất dự kiến. Định tự chọn nhờ Bách trong phạm vi một thông báo, được ghi nhận và giao tin có hỗ trợ; vẫn cần trợ giúp đường đi và đại diện về sau. Khép tập 12, hướng dẫn nội bộ cư trú thật giữ các đường xét riêng, ngân sách nhiều năm còn chờ."
+    },
+    {
+      "moc": "Ngày 335–339, chương 361–365",
+      "suKien": "Tách nguồn đã chi khỏi tiền còn khả dụng, đối trùng luồng chuyển và dùng, giữ riêng nghĩa vụ chuẩn bị chưa xác nhận trả. Hạnh giới hạn bản sao, Túc từ chối cấp trước danh sách mạng. Đầu có thẩm quyền tổ chức kiểm toán đường tiền toàn thành theo lượt, phân giờ công và nguồn độc lập cho lượt đầu."
+    },
+    {
+      "moc": "Ngày 340–344, chương 366–370",
+      "suKien": "Lượt kiểm đầu đối thực trả khoản chuẩn bị và giữ các mất mát riêng chưa bồi hoàn. Phát hiện phương án thay nguồn vẫn ràng vào suất trẻ chưa sinh, giữ bản chưa ban hành và sửa đề xuất; công bố phần thiếu có nguồn kiểm độc lập. Bàn giao kết quả lượt đầu, còn chờ phụ lục nguồn và ngân sách nhiều năm; chưa hủy khoản quyền vay cũ."
     }
   ],
   "quanHe": [
@@ -2718,5 +2726,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Mùa thanh toán cuối",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Những ô trắng không phải tiền",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Bản sao không mang cả căn nhà",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Dòng chuyển đứng cạnh dòng chi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Buổi tối không cho mượn tên",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Đợt kiểm có người giữ nguồn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Tiền công tới sau buổi dọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Một đứa trẻ ở dòng bảo đảm",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Người giữ bảng xin chậm lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Chỗ thiếu được đem ra sáng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Bìa nhận chưa khép món vay",
+        "arc": "arc-13"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
