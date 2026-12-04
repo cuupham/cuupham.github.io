@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { bestKey } from '../features/shared/game-common.js';
+import { bestKey, lastPlayedKey } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -75,7 +75,7 @@ function getBest(game) {
 }
 
 function getLastPlayed(game) {
-  const saved = readStorage(`tobirift-${game}-last-played`);
+  const saved = readStorage(lastPlayedKey(game));
   if (!saved?.trim()) return 0;
   const time = Number(saved);
   return Number.isFinite(time) ? Math.max(0, time) : Math.max(0, Date.parse(saved) || 0);
@@ -126,26 +126,28 @@ function filterCards() {
 
 function sortCards() {
   const key = sort.value;
-  const others = cards.filter(card => card !== featured);
-  if (key !== 'title') {
-    // Khi điểm hoặc ngày trùng nhau, giữ thứ tự A–Z.
-    others.sort((a, b) => (b[key] ?? -Infinity) - (a[key] ?? -Infinity) || 0);
-  }
-  list.append(featured.item, ...others.map(card => card.item));
+  // Khi điểm hoặc ngày trùng nhau, giữ thứ tự A–Z.
+  const ordered = key === 'title'
+    ? [featured, ...cards.filter(card => card !== featured)]
+    : [...cards].sort((a, b) => (b[key] ?? -Infinity) - (a[key] ?? -Infinity) || 0);
+  list.append(...ordered.map(card => card.item));
 }
 
 function refreshRecords() {
+  let mostRecent = null;
   for (const card of cards) {
     const best = getBest(card.game);
     card.score = best && !best.unit ? best.value : null;
     card.lastPlayed = getLastPlayed(card.game);
+    if (card.lastPlayed > (mostRecent?.lastPlayed ?? 0)) mostRecent = card;
     if (best) {
       const unit = best.unit ? ` ${best.unit}` : '';
       card.status.textContent = `Kỷ lục: ${numberFormat.format(best.value)}${unit}`;
     } else {
-      card.status.textContent = 'Chưa chơi';
+      card.status.textContent = card.lastPlayed > 0 ? 'Đã chơi' : 'Chưa chơi';
     }
   }
+  if (mostRecent) mostRecent.status.textContent += ' · Chơi tiếp';
   sortCards();
 }
 
