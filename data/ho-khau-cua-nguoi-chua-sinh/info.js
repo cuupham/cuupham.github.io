@@ -383,6 +383,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 370–373, chương 396–400; chương 399 hồi về tối ngày 369",
       "suKien": "Kiểm độc lập xác nhận một khoản đã gỡ tại nguồn và sửa đường xuất cũ; công khai kết quả đúng phạm vi. Túc dự hướng dẫn riêng và giữ lựa chọn đọc trước khi nộp. Dự thảo sổ cư trú sửa điều kiện bắt buộc suất tương lai, mới được nhận để xét; Định hỏi người có thể nhận một phạm vi hữu hạn, chưa được cấp đại diện."
+    },
+    {
+      "moc": "Ngày 375–379, chương 401–405",
+      "suKien": "401 chuyển tiếp+đầu báo chậm;402 Túc tự xin hướng dẫn riêng/chưa nộp;403 thử nối số cũ+thiếu chứng cứ/kiểm độc lập;404 Định đi hỏi có hỗ trợ hai đầu/chưa đại diện;405 quy chế cư trú thật BAN HÀNH/hiệu lực+lịch mở có điều kiện/triển khai chưa xong."
+    },
+    {
+      "moc": "Ngày 380–384, chương 406–410",
+      "suKien": "406 bàn giao tập huấn có trả công;407 hướng dẫn cũ bị giữ trước phát/đổi và kiểm độc lập;408 Túc tự dự hỏi/nhận phần cần đọc/chưa nộp;409 quầy đủ điều kiện mở+Hạnh tự nhận kết quả cư trú thật;410 kiểm ca kế+chi phí/Định chưa đại diện/phần khoản vay còn chờ 411–419/420."
     }
   ],
   "quanHe": [
@@ -3000,6 +3008,66 @@ export const STORY_INFO = {
         "id": "chuong-400",
         "soChuong": 400,
         "tieuDe": "Một dòng ra khỏi khoản vay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Ngày có hiệu lực còn để trắng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Không phải mỗi trang đều là lời đồng ý",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Dòng chuyển tiếp không được làm mất lượt",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Chuyến đi không có chữ nhận thay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Chữ ký không mở cửa trước người trực",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-406",
+        "soChuong": 406,
+        "tieuDe": "Bữa cơm sau giờ học mẫu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-407",
+        "soChuong": 407,
+        "tieuDe": "Lời mời bị biến thành điều kiện",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-408",
+        "soChuong": 408,
+        "tieuDe": "Túc tự khép tập giấy",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-409",
+        "soChuong": 409,
+        "tieuDe": "Phòng mười hai vào sổ cư trú",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-410",
+        "soChuong": 410,
+        "tieuDe": "Tên trên giấy không rửa được chiếc bát",
         "arc": "arc-14"
       }
     ],
