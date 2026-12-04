@@ -235,6 +235,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 125–128, chương 251–255",
       "suKien": "Đối nguồn sáu phôi, giữ phần nhãn mất là chưa nối, không suy cùng lượt thành cùng lô. Người góp rút phần chưa chi được hoàn thực; nhóm còn lại trả riêng dịch vụ đối hồ sơ, không có quyền cắt hay xuất. Nhu cầu bàn ăn rung được nơi bảo dưỡng nhận xét, không lấy phôi; Kha nêu phần dự phòng có căn cứ và phần chỉ lo. Trước hạn 127 đoàn thanh toán bến, nguồn, nước, bữa cho 798 người chín toa tới hết 130 bằng nguồn thực. An và Lụa vẫn ở riêng kỳ đã trả tới 130; An xác nhận gặp ngắn sau lớp, chưa gặp ở chương 255."
+    },
+    {
+      "moc": "Ngày 128–130, chương 256–260",
+      "suKien": "Kha gặp An đúng khoảng nhận, không mang việc vật tư nhờ con; An trở về phần việc riêng. Dịch vụ hồ sơ khép với ba khối nối được nguồn, ba khối chưa đủ, phí đã làm không hoàn; hai khối cần giữ nguyên chiều dài nằm trong phần nối được. Sau giá và hình mẫu được đối, nhóm cấp riêng một mẫu tiêu hao tối đa 0,4 kg từ khối thứ ba có nguồn, giữ năm khối khác nguyên và phần còn lại làm dự phòng có điều kiện. Đoàn trả bến và sinh hoạt tới hết 133 trước hạn 130; An và Lụa đối nguồn riêng, trả phần ở và chăm nom tới hết 136. Phòng kiểm nhận phôi theo giao giữ riêng, cắt mẫu 0,36 kg đúng vị trí, niêm giữ phần còn lại 39,64 kg chưa trả kho, chưa gia công sản phẩm. Tổng thép dự phòng còn 239,64 kg, trong đó 200 kg tại kho và 39,64 kg được phòng kiểm giữ; kết quả thử chưa có, chưa đệm, chưa trả nợ tổ nước. Tàu đứng bến, không có lượt chạy mới."
     }
   ],
   "quanHe": [
@@ -1933,6 +1937,36 @@ export const STORY_INFO = {
         "id": "chuong-255",
         "soChuong": 255,
         "tieuDe": "Không ký bằng nỗi lo",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Một chuyện không phải báo cáo",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Ba khối có đường về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Người bỏ phiếu giữ lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Hai tờ hạn trong ngăn khô",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Lát thép không trở về",
         "arc": "arc-09"
       }
     ],
