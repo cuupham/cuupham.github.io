@@ -251,6 +251,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 184–188, chương 211–215",
       "suKien": "Được mở một chặng chứng từ khoản ứng; tách lệnh chuyển khỏi phần quyết toán bị cộng trùng. Xác nhận phần còn chờ đối điều chỉnh không phải nguồn rảnh cho kỳ mới. Túc giữ buổi đọc, từ chối bị mặc định nhận câu hỏi ngoài giờ; yêu cầu căn cứ lựa chọn và điều chỉnh còn chờ."
+    },
+    {
+      "moc": "Ngày 189–193, chương 216–220",
+      "suKien": "Nhận lịch đổi buổi của Vân nhưng chưa đối hoàn tiền; phát đủ tài liệu đào tạo đã hẹn. Kiểm căn cứ điều chỉnh với khối lượng thực, tách khoản phải trả và khoản phải hoàn; nhận quyết định lựa chọn đợt ứng cũ có phương án chờ và trì hoãn khoản khác. Công bố kết quả hẹp được duyệt, chưa có nguồn kỳ mới hay tổng kiểm toán thành phố."
     }
   ],
   "quanHe": [
@@ -1716,6 +1720,36 @@ export const STORY_INFO = {
         "id": "chuong-215",
         "soChuong": 215,
         "tieuDe": "Khoản còn nằm bên nhận",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Chiếc áo mặc đi buổi hẹn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Bản đủ trang tới tay người đọc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Phần phải trả và phần phải hoàn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Phương án nằm dưới nét bút",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Chỗ trống để hỏi kỳ sau",
         "arc": "arc-08"
       }
     ],
