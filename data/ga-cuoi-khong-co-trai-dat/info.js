@@ -1072,6 +1072,36 @@ export const STORY_INFO = {
         "soChuong": 130,
         "tieuDe": "Chỗ dừng vẽ bằng nét liền",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Người nhận phần khuất",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Tiền công sau cửa kho",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Bát để ở cửa sổ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Lượt về ở trong sân",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Miếng sáng dưới bánh",
+        "arc": "arc-05"
       }
     ],
     "trangThai": TRANG_THAI.DANG_RA
