@@ -115,6 +115,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 36–38, chương 81–85",
       "suKien": "Đối đủ 480 cân phôi hợp kim đã thuộc cấu hình cân cũ; sửa cộng trùng trong hồ sơ trước khi xét, không đổi tải thực. Đầu nhận hồi điều kiện khối lượng cho phương án tiếp nhận, chưa phép cổng; nhóm xin đánh giá dỡ sáu phôi, chưa dỡ hay bán. Sinh hoạt đã trả riêng tới hết ngày 40."
+    },
+    {
+      "moc": "Ngày 39–40, chương 86–90",
+      "suKien": "Ga dỡ sáu phôi bằng thiết bị riêng, giữ tạm có phí; nhóm chọn bán 240 cân hợp kim theo giá thu hồi, bàn giao và thanh toán thật ở chương 90. Cân lại cấu hình đạt phạm vi khối lượng đầu nhận yêu cầu, chưa giấy chạy mới hay phép cổng. Còn sáu phôi, 800 người và chín toa; sinh hoạt đã trả có điều kiện tới hết ngày 44."
     }
   ],
   "quanHe": [
@@ -752,8 +756,38 @@ export const STORY_INFO = {
         "soChuong": 85,
         "tieuDe": "Những thứ chưa thành dụng cụ",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Sợi đai không còn võng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Giá của một lời giữ hộ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Túi chỉ có một ngăn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Số cân không mở được cửa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Kim loại ở lại ga",
+        "arc": "arc-03"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
