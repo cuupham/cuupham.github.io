@@ -13,8 +13,11 @@
   padding: 0;
   list-style: none;
 }
-@media (min-width: 48rem) {
+@media (min-width: 40rem) {
   .game-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 64rem) {
+  .game-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 80rem) {
   .game-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -198,10 +201,6 @@
 
 @media (min-width: 48rem) and (pointer: fine) {
   .direction-pad { display: none; }
-}
-
-@media (pointer: coarse) {
-  .game-hint { display: none; }
 }
 
 /* Cover vẽ bằng CSS cho card Tetris (dùng chung index + games). */
