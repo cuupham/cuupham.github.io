@@ -1,7 +1,20 @@
 import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
-  kyThuat: [{ id: "doc-chong", ten: "Chồng Thửa", aliases: ["Đọc Chồng"], firstNamedChapter: 17, canonicalFromChapter: 131 }],
-  highlightTechniques: { fromChapter: 131, mode: "first-per-chapter" },
+  "kyThuat": [
+    {
+      "id": "doc-chong",
+      "ten": "Chồng Thửa",
+      "aliases": [
+        "Đọc Chồng"
+      ],
+      "firstNamedChapter": 17,
+      "canonicalFromChapter": 131
+    }
+  ],
+  "highlightTechniques": {
+    "fromChapter": 131,
+    "mode": "first-per-chapter"
+  },
   "id": "ho-khau-cua-nguoi-chua-sinh",
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
   "nhanVat": [
@@ -1248,5 +1261,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Nhà của người lưu trữ",
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Tiếng chuông ở đầu ngõ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Phần chữ không cần người ký hộ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Dừng trước cửa tiệm đã che",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Nồi đậu không dành cho buổi hẹn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Người nhận ca đọc từ dòng đầu",
+        "arc": "arc-06"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
