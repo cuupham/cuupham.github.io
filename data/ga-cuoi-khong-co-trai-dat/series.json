@@ -26,7 +26,7 @@
     {
       "id": "uyen",
       "ten": "Uyên",
-      "vaiTro": "Kỹ sư tín hiệu từng làm việc với Kha; mất liên lạc sáu năm trước; không trở lại"
+      "vaiTro": "Kỹ sư tín hiệu từng làm việc với Kha; mất liên lạc sáu năm trước"
     }
   ],
   "timeline": [
@@ -41,6 +41,10 @@
     {
       "moc": "Ngày 1, chương 1–5",
       "suKien": "Thử nôi lần đầu thất bại; dùng căn liền mặt thử lại đạt; 640+160=800 người rời Bến Tro; cổng tắt; biên ghép 18% xuống 11%; Kha hứa cùng An tìm nơi sống lâu dài"
+    },
+    {
+      "moc": "Ngày 2, chương 6–10",
+      "suKien": "Tín ký bài phân luồng có giám sát của An; thay lọc toa khách, trả phí sấy bằng bớt kiện dây; nguồn trạm xác nhận gói Uyên sáu năm trước; đoàn vào Ga Mười Hai được nằm bến ba ngày; đầu dò gặp tấm chắn, dừng; chưa qua cổng phụ"
     }
   ],
   "quanHe": [

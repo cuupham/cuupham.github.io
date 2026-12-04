@@ -31,7 +31,7 @@ export const STORY_INFO = {
     {
       "id": "uyen",
       "ten": "Uyên",
-      "vaiTro": "Kỹ sư tín hiệu từng làm việc với Kha; mất liên lạc sáu năm trước; không trở lại"
+      "vaiTro": "Kỹ sư tín hiệu từng làm việc với Kha; mất liên lạc sáu năm trước"
     }
   ],
   "diaDanh": [
@@ -51,10 +51,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 1, chương 1–5",
       "suKien": "Thử nôi lần đầu thất bại; dùng căn liền mặt thử lại đạt; 640+160=800 người rời Bến Tro; cổng tắt; biên ghép 18% xuống 11%; Kha hứa cùng An tìm nơi sống lâu dài"
+    },
+    {
+      "moc": "Ngày 2, chương 6–10",
+      "suKien": "Tín ký bài phân luồng có giám sát của An; thay lọc toa khách, trả phí sấy bằng bớt kiện dây; nguồn trạm xác nhận gói Uyên sáu năm trước; đoàn vào Ga Mười Hai được nằm bến ba ngày; đầu dò gặp tấm chắn, dừng; chưa qua cổng phụ"
     }
   ],
   "quanHe": [
-    "Đào Kha — An: cha con nuôi; Kha quen quyết thay; An tự học và tự chọn nơi định cư, không bị kéo về tàu",
+    "Đào Kha — An: cha con nuôi; Kha quen quyết thay; An tự học điều phối, yêu cầu cùng đánh giá nơi ở lâu dài",
     "Đào Kha — Tín: thợ bảo dưỡng và trưởng lái; tách quyền đề xuất kỹ thuật khỏi quyền cho chạy",
     "Đào Kha — Lụa: cộng tác sửa ghép; nợ vật tư không biến mất khi rời ga",
     "Đào Kha — Uyên: đồng nghiệp cũ; nhớ giọng không chứng minh người còn sống"
@@ -192,6 +196,36 @@ export const STORY_INFO = {
         "id": "chuong-5",
         "soChuong": 5,
         "tieuDe": "Tám trăm người qua cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Chỗ ngồi cạnh quạt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Giọng người trong loa rè",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Hai đường được vẽ bằng phấn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Một tiếng rè giống hệt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Ô cửa chưa ghi địa chỉ",
         "arc": "arc-01"
       }
     ],
