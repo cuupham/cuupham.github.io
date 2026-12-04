@@ -70,7 +70,7 @@
   border-radius: .375rem;
   background: var(--arcade);
   color: var(--arcade-head);
-  font-size: var(--font-xs);
+  font-size: var(--font-sm);
 }
 
 @media (min-width: 36rem) {

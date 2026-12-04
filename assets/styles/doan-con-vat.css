@@ -51,7 +51,7 @@
 
 .doan-con-vat-answers .button[aria-disabled="true"] { cursor: default; }
 .doan-con-vat-answers .button[data-correct] { outline: 2px solid var(--accent); outline-offset: 2px; }
-.doan-con-vat-key { opacity: .8; font-size: var(--font-xs); }
+.doan-con-vat-key { opacity: .8; font-size: var(--font-sm); }
 
 .doan-con-vat-cover {
   position: relative;

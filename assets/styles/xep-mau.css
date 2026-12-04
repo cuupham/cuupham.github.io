@@ -60,7 +60,7 @@
   .xep-mau-tube:hover .xep-mau-glass { border-color: var(--cover-letter-color); }
 }
 
-.xep-mau-number { font-size: .75rem; font-weight: 700; }
+.xep-mau-number { font-size: var(--font-sm); font-weight: 700; line-height: 1.125rem; }
 
 .xep-mau-ball {
   display: grid;
@@ -72,7 +72,7 @@
   background: var(--ball-color);
   box-shadow: inset 0 2px #ffffff48, inset 0 -2px #00000033;
   color: #142336;
-  font-size: .65rem;
+  font-size: var(--font-sm);
   line-height: 1;
 }
 

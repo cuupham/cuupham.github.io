@@ -137,7 +137,10 @@
   cursor: default;
 }
 
-.oan-tu-ti-choices kbd { font-size: var(--font-xs); }
+.oan-tu-ti-choices kbd {
+  font-size: var(--font-sm);
+  line-height: calc(var(--font-xs) * 1.5);
+}
 
 .oan-tu-ti-cover {
   position: absolute;
