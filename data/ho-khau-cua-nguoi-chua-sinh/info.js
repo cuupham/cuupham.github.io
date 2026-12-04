@@ -295,6 +295,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 239–243, chương 266–270",
       "suKien": "Kiểm đầu nhận còn lại, thay phiếu dẫn cũ và giao trả lời tới Liễu qua đường tự chọn; khép lỗi ghi chú trong phạm vi các bản đã đối, không gọi người giúp quay lại. Điểm mẫu chỉ giữ giờ đã nhận; khoản riêng còn bất đồng. Miên và Túc hẹn đọc hướng dẫn quan hệ, chưa nộp sửa."
+    },
+    {
+      "moc": "Ngày 244–248, chương 271–275",
+      "suKien": "Miên và Túc đọc hướng dẫn rồi hỏi riêng; Miên nhận trích cá nhân và đối nguồn dẫn của mục quan hệ. Nơi quản lý trả lời thay quan hệ không tự kết luận dời cư trú trong phạm vi của mình; trường chưa trả lời, chưa nộp sửa hay chọn đại diện."
+    },
+    {
+      "moc": "Ngày 249–254, chương 276–280",
+      "suKien": "Túc tự chọn chia sẻ câu trả lời và đường hỏi trường; trường xác nhận tiếp tục kiểm giấy trong lượt rà hiện hành, chưa sửa máy. Đối đủ bản trích lời khai của Miên, lập yêu cầu cư trú riêng và nhận lịch kiểm với phạm vi được hai người chọn; chưa nộp sửa quan hệ hay được xác nhận tư cách nuôi."
     }
   ],
   "quanHe": [
@@ -2101,5 +2109,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Tên thật trong nhà",
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Hai tờ giấy không ghim cùng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Người tiếp câu hỏi riêng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Dấu móc từ ô quan hệ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Nửa buổi không có chị",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Câu trả lời có ranh giới",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Phần em muốn kể",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Tên trên tờ kiểm sáng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Mặt giấy có chữ của mình",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Cánh cửa được chọn để kiểm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Ngày hẹn nằm ngoài đơn sửa",
+        "arc": "arc-10"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
