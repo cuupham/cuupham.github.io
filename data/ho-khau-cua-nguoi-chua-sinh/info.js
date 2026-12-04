@@ -323,6 +323,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 275–279, chương 301–305",
       "suKien": "Nhận phạm vi đánh giá nguồn thay khoản ứng tại hẻm Bờ Gạch; Hạnh tự chọn phần chi để đối, không chấp thuận nghĩa vụ tương lai. Đối và sửa cộng đôi khoản chuyển với khoản sử dụng, giao bộ số có nguồn; chưa có quyết định ngân sách nhiều năm hay hoàn thời gian mất."
+    },
+    {
+      "moc": "Ngày 280–284, chương 306–310",
+      "suKien": "Giữ nguyên chi phí gia đình sau lượt đối; xác minh nguồn dự kiến làm bảng mới có thể dừng, tính giờ công thay thế và trình theo quyền tài chính. Nhận quyết định nguồn thay cho đúng một kỳ, kiểm tiền thực tới và dịch vụ thực cấp không dùng khoản ứng mới trong kỳ ấy; nghĩa vụ cũ và nguồn nhiều năm còn chờ."
     }
   ],
   "quanHe": [
@@ -2349,6 +2353,36 @@ export const STORY_INFO = {
         "id": "chuong-305",
         "soChuong": 305,
         "tieuDe": "Bảng nhỏ hơn được nhận",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Giấc ngủ không có trong dự toán",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Tấm bảng chưa đặt làm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Giờ công ở cuối tờ giấy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Dấu ký chỉ dành cho một kỳ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Nước của kỳ đã trả",
         "arc": "arc-11"
       }
     ],
