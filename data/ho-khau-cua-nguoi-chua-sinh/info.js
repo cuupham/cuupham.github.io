@@ -255,6 +255,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 189–193, chương 216–220",
       "suKien": "Nhận lịch đổi buổi của Vân nhưng chưa đối hoàn tiền; phát đủ tài liệu đào tạo đã hẹn. Kiểm căn cứ điều chỉnh với khối lượng thực, tách khoản phải trả và khoản phải hoàn; nhận quyết định lựa chọn đợt ứng cũ có phương án chờ và trì hoãn khoản khác. Công bố kết quả hẹp được duyệt, chưa có nguồn kỳ mới hay tổng kiểm toán thành phố."
+    },
+    {
+      "moc": "Ngày 194–198, chương 221–225",
+      "suKien": "Đối tiền hoàn đã vào đúng khoản ứng cũ, chưa chuyển thành nguồn mới. Vân tự nhận kết quả đối hai khoản, chờ quyết định hoàn. Giữ lịch sơn an toàn, trình hai phương án kỳ tới kèm chi sửa tủ và nhận xét trước mốc chuẩn bị; chưa có lệnh chi. Túc tự giữ đường hỏi trường và buổi đọc ở nhà."
+    },
+    {
+      "moc": "Ngày 199–203, chương 226–230",
+      "suKien": "Đổi lối nhận trong đợt sơn có kiểm đường và người hỗ trợ; cấp nguồn thực một kỳ cho phần bữa ăn được duyệt bằng dời thay tủ sau trừ chi sửa. Vân nhận hoàn hai khoản đã đối, giữ riêng tờ ngoài kỳ và mất công. Đối lệnh chi với bên nhận và lượt phục vụ đầu; rà biện pháp giữ đầu ra theo hạn riêng, không tự gia hạn. Công khai lựa chọn kỳ mới, nguồn nhiều năm vẫn chưa có."
     }
   ],
   "quanHe": [
@@ -1750,6 +1758,66 @@ export const STORY_INFO = {
         "id": "chuong-220",
         "soChuong": 220,
         "tieuDe": "Chỗ trống để hỏi kỳ sau",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Tiền về đúng ngăn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Người tự kéo ghế ở bàn đối",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Lớp sơn không thể chờ thêm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Chỗ ngồi bên cửa sổ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Hai đường trên cùng một tờ trình",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Lối nhận ở tầng trệt",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Khoản được chọn có ngày hết",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Cuộn chỉ được mua bằng tiền đã về",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Bữa đầu của kỳ mới",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Tờ công bố có cả phần phải chờ",
         "arc": "arc-08"
       }
     ],
