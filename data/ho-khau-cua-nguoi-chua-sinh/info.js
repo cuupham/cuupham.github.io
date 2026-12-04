@@ -174,6 +174,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 108–112, chương 126–130",
       "suKien": "Thoa tự nộp lời giới hạn rồi xin ngừng dùng sau khi mất lượt đổi ca, chưa rõ quan hệ nhân quả. Nơi xét đánh dấu ngừng dựa lời ấy, sửa suy luận rút lời thành khai sai; nguồn ảnh được đối và lịch kiểm độc lập phòng Duyên được giao, chưa có kết luận cư trú."
+    },
+    {
+      "moc": "Ngày 113–117, chương 131–135",
+      "suKien": "Kiểm hiện trạng độc lập phòng Duyên, đối nguồn thu tiền; thực hiện sửa bản tổng hợp về việc Thoa rút lời; xác nhận cư trú trong lượt rà, chờ cập nhật bảng dùng."
     }
   ],
   "quanHe": [
@@ -1108,6 +1112,36 @@ export const STORY_INFO = {
         "id": "chuong-130",
         "soChuong": 130,
         "tieuDe": "Chỗ trống vẫn được để lại",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Người về sau tiếng còi ca",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Bản được sửa phải tới nơi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Người thu tiền nhớ đến đâu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Miếng vải để may túi cơm",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Giường không nằm trong danh mục kho",
         "arc": "arc-05"
       }
     ],
