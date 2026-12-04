@@ -1363,6 +1363,36 @@ export const STORY_INFO = {
         "soChuong": 165,
         "tieuDe": "Phong bì tới căn nhà có rèm",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Cái giá của một buổi ở nhà",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Người đọc cùng không ký thay",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Chỗ trống trong ca trực",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Ngày bị nhòe trên giấy báo",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Phần việc để lại trên bàn",
+        "arc": "arc-06"
       }
     ],
     "trangThai": TRANG_THAI.DANG_RA
