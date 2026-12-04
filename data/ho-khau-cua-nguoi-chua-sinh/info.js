@@ -186,6 +186,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 123–127, chương 141–145",
       "suKien": "Kiểm bản sửa tại đầu mối rà phân bổ; xét giới hạn ảnh và quyền ngừng dùng lời chứng bằng nguồn độc lập; ký kết quả hữu hạn, việc thay bản đang chờ kiểm. Thoa nộp riêng câu hỏi lịch đổi, Duyên từ chối dùng chuyện riêng làm ví dụ."
+    },
+    {
+      "moc": "Ngày 128–132, chương 146–150",
+      "suKien": "Thoa giữ riêng câu hỏi chưa được trả đủ về giờ đổi; Túc sửa giới hạn trợ giúp và nhận việc bỏ hẹn. Kiểm bản hiện hành tại đầu mối rà, Duyên tự nhận kết quả, không tái dùng lời đã rút. Định chọn hỏi hướng dẫn hỗ trợ hữu hạn, chưa giao quyền đại diện."
     }
   ],
   "quanHe": [
@@ -1211,8 +1215,38 @@ export const STORY_INFO = {
         "soChuong": 145,
         "tieuDe": "Phần kết luận được phép mang đi",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Bữa cơm không trả được buổi nghỉ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Một cuộc hẹn được bỏ đi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Đường về không nằm trong bàn giao",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Người kiểm không cần biết chuyện ở hiên",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Chiếc ghế không giữ tên ai",
+        "arc": "arc-05"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
