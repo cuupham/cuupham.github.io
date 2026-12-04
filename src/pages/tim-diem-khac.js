@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -297,14 +298,6 @@ const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
 const hintButton = document.querySelector('#hint');
 
-function loadBest() {
-  try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
-    if (Number.isSafeInteger(saved) && saved >= 0) return saved;
-  } catch {}
-  return 0;
-}
-
 function shuffled(spots) {
   const order = [...spots];
   for (let index = order.length - 1; index > 0; index -= 1) {
@@ -320,7 +313,7 @@ let round = 0;
 let scene = scenes[0];
 let differences = [];
 const found = new Set();
-let best = loadBest();
+let best = readGameScore(STORAGE_KEY);
 let score = 0;
 let seconds = ROUND_SECONDS;
 let deadline = 0;
@@ -383,12 +376,8 @@ function drawPicture(context, interactive) {
 }
 
 function renderScore() {
-  if (score > best) {
-    best = score;
-    try {
-      localStorage.setItem(STORAGE_KEY, best);
-    } catch {}
-  }
+  writeGameRecord(STORAGE_KEY, score);
+  best = Math.max(best, score, readGameScore(STORAGE_KEY));
   scoreOutput.value = score;
   countOutput.value = `${found.size}/${DIFFERENCE_COUNT}`;
   bestOutput.value = best;

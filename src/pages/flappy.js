@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { recordGamePlay } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -35,6 +36,7 @@ let pipes = [];
 let score = 0;
 let best = readBest();
 let running = false;
+let frameId;
 let previousFrame;
 let soundEnabled = true;
 let audio;
@@ -161,6 +163,7 @@ function finish() {
 }
 
 function frame(timestamp) {
+  frameId = undefined;
   const seconds = previousFrame === undefined ? 0 : Math.min((timestamp - previousFrame) / 1000, 1 / 30);
   previousFrame = timestamp;
   const difficulty = Math.min(distance / 14000, 1);
@@ -196,7 +199,7 @@ function frame(timestamp) {
   }
 
   draw();
-  requestAnimationFrame(frame);
+  frameId = requestAnimationFrame(frame);
 }
 
 function flap() {
@@ -205,6 +208,7 @@ function flap() {
 }
 
 function startRound() {
+  if (frameId !== undefined) cancelAnimationFrame(frameId);
   birdY = ground / 2;
   distance = 0;
   pipes = [];
@@ -217,7 +221,7 @@ function startRound() {
   game.focus({ preventScroll: true });
   flap();
   draw();
-  requestAnimationFrame(frame);
+  frameId = requestAnimationFrame(frame);
 }
 
 start.addEventListener('click', startRound);
@@ -231,8 +235,12 @@ window.addEventListener('keydown', event => {
       (event.target !== start || event.code === 'Space')) return;
   event.preventDefault();
   if (event.repeat) return;
-  if (running) flap();
-  else startRound();
+  if (running) {
+    flap();
+  } else {
+    recordGamePlay(game);
+    startRound();
+  }
 });
 soundToggle.addEventListener('click', () => {
   soundEnabled = !soundEnabled;

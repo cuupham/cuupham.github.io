@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { recordGamePlay } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -12,6 +13,7 @@ const RIVAL_PULL_MS = 250;
 const PLAYER_FORCE = 300;
 
 const playArea = document.querySelector('#play-area');
+const game = playArea.closest('[data-game-id]');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const rope = document.querySelector('#rope');
@@ -152,7 +154,7 @@ function pullRope() {
   beep(460, .06);
 }
 
-pullButton.addEventListener('click', () => {
+function handlePull() {
   const phase = playArea.dataset.phase;
   if (phase === 'playing') {
     pullRope();
@@ -160,6 +162,7 @@ pullButton.addEventListener('click', () => {
   }
 
   if (phase !== 'between') {
+    recordGamePlay(game);
     unlockAudio();
     round = 0;
     playerWins = 0;
@@ -167,7 +170,9 @@ pullButton.addEventListener('click', () => {
     scoreOutput.value = 0;
   }
   beginRound();
-});
+}
+
+pullButton.addEventListener('click', handlePull);
 
 document.addEventListener('keydown', event => {
   if (event.key !== ' ' || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
@@ -175,12 +180,8 @@ document.addEventListener('keydown', event => {
   const isOtherControl = event.target !== pullButton && event.target.closest('button, a, input, textarea, select, [contenteditable]');
   if (isOtherControl) return;
 
-  if (playArea.dataset.phase === 'playing') {
-    event.preventDefault();
-    if (!event.repeat) pullRope();
-  } else if (event.repeat && event.target === pullButton) {
-    event.preventDefault();
-  }
+  event.preventDefault();
+  if (!event.repeat) handlePull();
 });
 
 bestOutput.value = `${best} trận`;

@@ -89,6 +89,9 @@ function startTurn() {
   fishIndex = FISH_TYPES.findIndex(type => roll < type.threshold);
   fish.dataset.kind = FISH_TYPES[fishIndex].kind;
   pond.style.setProperty('--swim-duration', `${swimDuration}ms`);
+  delete pond.dataset.phase;
+  // Apply the phase removal before starting a new swim animation.
+  void pond.offsetWidth;
   pond.dataset.phase = 'swimming';
   feedback.textContent = 'Đang chơi · Chờ cá cắn câu';
 

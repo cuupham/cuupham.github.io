@@ -8,16 +8,23 @@ export const SWIPE_MIN_PX = 24;
 export const bestKey = (gameId) => `tobirift-${gameId}-best`;
 export const lastPlayedKey = (gameId) => `tobirift-${gameId}-last-played`;
 
-export function readGameRecord(key) {
+export function readGameRecord(key, parse = JSON.parse) {
   try {
-    return JSON.parse(localStorage.getItem(key));
+    return parse(localStorage.getItem(key));
   } catch {
     return null;
   }
 }
 
-export function writeGameRecord(key, record) {
+export function readGameScore(key, validate = Number.isSafeInteger) {
+  const score = readGameRecord(key, Number);
+  return Number.isFinite(score) && validate(score) && score >= 0 ? score : 0;
+}
+
+export function writeGameRecord(key, record, validateScore = Number.isSafeInteger) {
   try {
+    if (typeof record === 'number' &&
+        (!validateScore(record) || record <= readGameScore(key, validateScore))) return false;
     localStorage.setItem(key, JSON.stringify(record));
     return true;
   } catch {
@@ -66,7 +73,7 @@ function initGamePage(game) {
   }
 
   // These games record play on the first game action instead of a start control.
-  if (!['co-caro', 'memory', 'sudoku'].includes(gameId)) {
+  if (!['co-caro', 'keo-co', 'memory', 'sudoku'].includes(gameId)) {
     const recordPlay = () => recordGamePlay(game);
     start.addEventListener('click', recordPlay);
     if (replay !== start) replay.addEventListener('click', recordPlay);
