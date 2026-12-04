@@ -178,6 +178,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 113–117, chương 131–135",
       "suKien": "Kiểm hiện trạng độc lập phòng Duyên, đối nguồn thu tiền; thực hiện sửa bản tổng hợp về việc Thoa rút lời; xác nhận cư trú trong lượt rà, chờ cập nhật bảng dùng."
+    },
+    {
+      "moc": "Ngày 118–122, chương 136–140",
+      "suKien": "Duyên tự giới hạn yêu cầu và đối mã phòng; cập nhật hiện trạng được kiểm tra trên bản dùng; Thoa hỏi lịch làm riêng, Túc giữ giờ kết nối hữu hạn."
     }
   ],
   "quanHe": [
@@ -1142,6 +1146,36 @@ export const STORY_INFO = {
         "id": "chuong-135",
         "soChuong": 135,
         "tieuDe": "Giường không nằm trong danh mục kho",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Khoản nghỉ không có trong giấy xác nhận",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Số tám ở hai cột",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Buổi chiều không ai nhận giữ chỗ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Lượt sửa có người chịu trách nhiệm",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Người tới nhận không cần người dẫn",
         "arc": "arc-05"
       }
     ],
