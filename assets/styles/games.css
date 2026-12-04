@@ -44,7 +44,7 @@
   display: block;
 }
 .game-card { height: 100%; grid-template-rows: auto 1fr; }
-.game-card-body { display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-1); padding: var(--space-3); }
+.game-card-body { display: grid; grid-template-rows: auto 1fr auto auto; gap: var(--space-1); padding: var(--space-3); }
 .game-card-title { display: block; font-size: 1.125rem; font-weight: 750; }
 .game-card-desc { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
 .game-card-meta { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-1); }

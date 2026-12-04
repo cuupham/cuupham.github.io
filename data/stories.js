@@ -17,6 +17,7 @@ export function duongDanBia(id) {
 export const STORIES = [
 {
   "id": "ho-khau-cua-nguoi-chua-sinh",
+    releasedAt: "2026-12-03T21:16:19+00:00",
   "highlightProperNames": true,
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
   "theLoai": "Đô thị huyền huyễn",
@@ -42,6 +43,7 @@ export const STORIES = [
 },
 {
   "id": "muoi-nam-giu-kiem-ben-song",
+    releasedAt: "2026-12-03T04:17:02+00:00",
   "bia": duongDanBia('muoi-nam-giu-kiem-ben-song'),
   "biaMeta": { width: 1024, height: 1536, variants: [
     { path: 'assets/images/covers/muoi-nam-giu-kiem-ben-song-256.webp', width: 256, height: 384 },
@@ -86,6 +88,7 @@ export const STORIES = [
 },
   {
     id: 'doi-chong',
+    releasedAt: "2026-11-30T09:59:02+00:00",
     bia: duongDanBia('doi-chong'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/doi-chong-256.webp', width: 256, height: 384 },
@@ -119,6 +122,7 @@ export const STORIES = [
   },
   {
     id: 'chuyen-sinh-di-gioi',
+    releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('chuyen-sinh-di-gioi'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/chuyen-sinh-di-gioi-256.webp', width: 256, height: 384 },
@@ -149,6 +153,7 @@ export const STORIES = [
   },
   {
     id: 'sieu-nang-hoc-duong',
+    releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('sieu-nang-hoc-duong'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/sieu-nang-hoc-duong-256.webp', width: 256, height: 384 },
@@ -179,6 +184,7 @@ export const STORIES = [
   },
   {
     id: 'tien-hiep-huyen-huyen',
+    releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('tien-hiep-huyen-huyen'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/tien-hiep-huyen-huyen-256.webp', width: 256, height: 384 },
@@ -209,6 +215,7 @@ export const STORIES = [
   },
   {
     id: 'do-thi-hien-dai',
+    releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('do-thi-hien-dai'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/do-thi-hien-dai-256.webp', width: 256, height: 384 },
@@ -239,6 +246,7 @@ export const STORIES = [
   },
   {
     id: 'trinh-tham-bi-an',
+    releasedAt: "2026-11-30T12:44:36+00:00",
     bia: duongDanBia('trinh-tham-bi-an'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/trinh-tham-bi-an-256.webp', width: 256, height: 384 },
@@ -269,6 +277,7 @@ export const STORIES = [
   },
   {
     id: 'nguoi-vay-trong-luong',
+    releasedAt: "2026-12-01T11:05:44+07:00",
     bia: duongDanBia('nguoi-vay-trong-luong'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/nguoi-vay-trong-luong-256.webp', width: 256, height: 384 },
@@ -297,6 +306,7 @@ export const STORIES = [
   },
   {
     id: 'hoc-vien-muoi-den',
+    releasedAt: "2026-12-01T11:13:19+07:00",
     bia: duongDanBia('hoc-vien-muoi-den'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/hoc-vien-muoi-den-256.webp', width: 256, height: 384 },
@@ -325,6 +335,7 @@ export const STORIES = [
   },
   {
     id: 'doi-tuan-hanh-so-khong',
+    releasedAt: "2026-12-01T11:21:43+07:00",
     bia: duongDanBia('doi-tuan-hanh-so-khong'),
     biaMeta: { width: 1024, height: 1536, variants: [
       { path: 'assets/images/covers/doi-tuan-hanh-so-khong-256.webp', width: 256, height: 384 },

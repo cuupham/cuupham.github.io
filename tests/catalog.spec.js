@@ -1,0 +1,102 @@
+const importSource = require('./import-source.js');
+const { test, expect } = require('@playwright/test');
+const { readFileSync, mkdirSync } = require('node:fs');
+const { resolve } = require('node:path');
+const paths = { stories: '/truyen/', games: '/games/', articles: '/bai-viet/' };
+const evidence = process.env.CATALOG_EVIDENCE ?? resolve(__dirname, 'test-results/catalog-pixels');
+const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+
+for (const [name, path] of Object.entries(paths)) {
+  test(`${name}: every slice, date, derived total, URL/clamp/history/keyboard`, async ({ page, request }) => {
+    const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+    const { sortedItems } = await importSource('../src/features/catalog/engine.js');
+    const { formatReleaseDate } = await importSource('../src/features/catalog/dates.js');
+    const config = COLLECTIONS[name];
+    const ordered = sortedItems(config);
+    const pages = Math.ceil(ordered.length / config.pageSize);
+    for (let number = 1; number <= pages; number++) {
+      await page.goto(`${path}?page=${number}&keep=yes`);
+      const expected = ordered.slice((number - 1) * config.pageSize, number * config.pageSize);
+      await expect(page.locator('.catalog-results')).toContainText(`${ordered.length} ${config.label}`);
+      const cards = page.locator(`${config.list} > li`);
+      await expect(cards).toHaveCount(expected.length);
+      expect(await cards.evaluateAll(items => items.map(item => item.dataset.itemId))).toEqual(expected.map(item => item.id));
+      await expect(cards.locator('.release-date')).toHaveText(expected.map(item => formatReleaseDate(config.date(item))));
+      for (const item of expected) await expect(cards.locator(`time[datetime="${config.date(item)}"]`).first()).toBeVisible();
+      const nav = page.getByRole('navigation', { name: `Phân trang ${config.label}` });
+      await expect(nav.locator('[aria-current="page"]')).toHaveText(String(number));
+      await expect(nav.getByLabel('Trang trước')).toHaveAttribute(number === 1 ? 'aria-disabled' : 'href', number === 1 ? 'true' : /page=/);
+      const links = await cards.locator('a[href]').evaluateAll(links => links.map(a => a.href));
+      for (const link of links) expect((await request.get(link)).status(), link).toBe(200);
+    }
+    for (const [input, result] of [['-8', 1], ['bad', 1], ['0', 1], ['2.7', 2], ['99999', pages]]) {
+      await page.goto(`${path}?page=${input}&keep=yes`);
+      await expect(page).toHaveURL(new RegExp(`page=${result}&keep=yes$`));
+    }
+    await page.goto(`${path}?page=1&keep=yes`);
+    const nav = page.getByRole('navigation', { name: `Phân trang ${config.label}` });
+    await nav.getByLabel('Trang sau').focus();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/page=2&keep=yes$/);
+    await expect(page.locator(config.list)).toBeFocused();
+    expect(await page.locator(config.list).evaluate(el => el.getBoundingClientRect().top)).toBeLessThan(150);
+    await page.goBack();
+    await expect(nav.locator('[aria-current="page"]')).toHaveText('1');
+    await page.goForward();
+    await expect(nav.locator('[aria-current="page"]')).toHaveText('2');
+    const search = page.locator('input[type="search"]');
+    const title = ordered[0].title ?? ordered[0].tieuDe;
+    await search.fill(title);
+    await expect(page).toHaveURL(/page=1&keep=yes$/);
+    await expect(page.locator(`${config.list} > li`)).toHaveCount(1);
+    await expect(nav).toBeHidden();
+    await search.fill('zzzzkhongtontai');
+    await expect(page.locator(`${config.list} > li`)).toHaveCount(0);
+    await expect(page.locator('.catalog-results')).toContainText(`0 ${config.label}`);
+    await expect(nav).toBeHidden();
+  });
+
+  for (const width of [390, 1440]) for (const theme of ['light', 'dark']) {
+    test(`${name}: pixels ${width} ${theme}, AA, overflow, spacing`, async ({ page }) => {
+      await page.setViewportSize({ width, height: width === 390 ? 844 : 1000 });
+      await page.addInitScript(theme => localStorage.setItem('tobirift-theme', theme), theme);
+      await page.emulateMedia({ colorScheme: theme });
+      await page.goto(path);
+      await expect(page.locator('.catalog-results')).toBeVisible();
+      await page.evaluate(() => document.fonts.ready);
+      await page.addScriptTag({ content: axe });
+      const violations = await page.evaluate(async () => (await axe.run(document.querySelector('main'), { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa'] } })).violations);
+      expect(violations.map(v => ({ id: v.id, nodes: v.nodes.map(n => n.target) }))).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+      const nav = page.locator('.catalog-pagination');
+      for (const target of await nav.locator('a[href]').all()) {
+        const bounds = await target.boundingBox();
+        expect(bounds.width).toBeGreaterThanOrEqual(44);
+        expect(bounds.height).toBeGreaterThanOrEqual(44);
+      }
+      const rects = await page.locator('main ul > li').evaluateAll(items => items.map(item => { const r = item.getBoundingClientRect(); return { x:r.x, y:r.y, width:r.width, height:r.height }; }));
+      for (const rect of rects) expect(rect.width).toBeGreaterThan(100);
+      mkdirSync(evidence, { recursive: true });
+      await page.screenshot({ path: resolve(evidence, `${name}-${width}-${theme}.png`), fullPage: true });
+      await nav.getByLabel('Trang sau').click();
+      await page.screenshot({ path: resolve(evidence, `${name}-${width}-${theme}-page2.png`), fullPage: true });
+    });
+  }
+}
+
+test('new serial joins sorted/paginated list from registry alone', async ({ page }) => {
+  const { STORIES } = await importSource('../data/stories.js');
+  const source = STORIES[0];
+  const fixture = { ...source, id: 'catalog-new-serial', tieuDe: 'Truyện kiểm thử mới', releasedAt: '2030-01-01' };
+  await page.route('**/data/stories.js', async route => {
+    const response = await route.fetch();
+    await route.fulfill({ response, body: (await response.text()) + `\nSTORIES.push(${JSON.stringify(fixture)});` });
+  });
+  await page.route('**/data/catalog-new-serial/info.js', route => route.fulfill({
+    contentType: 'text/javascript', body: readFileSync(resolve(__dirname, `../data/${source.id}/info.js`), 'utf8').replaceAll(source.id, fixture.id),
+  }));
+  await page.goto('/truyen/');
+  await expect(page.locator('#story-grid > li').first()).toHaveAttribute('data-item-id', fixture.id);
+  await expect(page.locator('#story-grid > li').first().locator('.release-date')).toHaveText('Ra mắt: 01/01/2030');
+  await expect(page.locator('.catalog-results')).toContainText(`${STORIES.length + 1} truyện`);
+});

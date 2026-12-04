@@ -1,6 +1,7 @@
 export const GAMES = [
   {
     id: "dem-tien",
+    releasedAt: "2026-12-03T08:01:41+00:00",
     title: "Đếm tiền",
     description: "Cộng mệnh giá các tờ tiền và đồng xu rồi chọn đúng tổng số tiền trước khi hết giờ.",
     category: "Trí tuệ",
@@ -13,6 +14,7 @@ export const GAMES = [
   },
   {
     id: "doan-mon-an",
+    releasedAt: "2026-12-03T07:50:35+00:00",
     title: "Đoán món ăn",
     description: "Dựa vào ba gợi ý để đoán đúng món ăn trước khi hết giờ.",
     category: "Trí tuệ",
@@ -25,6 +27,7 @@ export const GAMES = [
   },
   {
     id: "doan-quoc-gia",
+    releasedAt: "2026-12-03T07:35:27+00:00",
     title: "Đoán quốc gia",
     description: "Dựa vào ba gợi ý để đoán đúng quốc gia trước khi hết giờ.",
     category: "Trí tuệ",
@@ -37,6 +40,7 @@ export const GAMES = [
   },
   {
     id: "hung-mua",
+    releasedAt: "2026-12-03T07:20:05+00:00",
     title: "Hứng mưa",
     description: "Di chuyển xô để hứng mưa và tránh tia sét trong 60 giây.",
     category: "Phản xạ",
@@ -49,6 +53,7 @@ export const GAMES = [
   },
   {
     id: "keo-co",
+    releasedAt: "2026-12-03T07:02:33+00:00",
     title: "Kéo co",
     description: "Bấm thật nhanh để kéo đội máy về phía bạn và thắng hai hiệp.",
     category: "Phản xạ",
@@ -61,6 +66,7 @@ export const GAMES = [
   },
   {
     id: "doan-con-vat",
+    releasedAt: "2026-12-03T06:46:58+00:00",
     title: "Đoán con vật",
     description: "Dựa vào ba gợi ý để đoán đúng con vật trong mỗi vòng.",
     category: "Trí tuệ",
@@ -73,6 +79,7 @@ export const GAMES = [
   },
   {
     id: "dao-vang",
+    releasedAt: "2026-12-03T06:31:57+00:00",
     title: "Đào vàng",
     description: "Canh kim chỉ vào vùng vàng để ghi điểm trong 60 giây.",
     category: "Phản xạ",
@@ -85,6 +92,7 @@ export const GAMES = [
   },
   {
     id: "chup-anh",
+    releasedAt: "2026-12-03T06:17:53+00:00",
     title: "Chụp ảnh",
     description: "Canh đúng lúc chú thỏ chạy qua tâm khung ngắm để ghi điểm trong 10 lượt.",
     category: "Phản xạ",
@@ -97,6 +105,7 @@ export const GAMES = [
   },
   {
     id: "tron-tim",
+    releasedAt: "2026-12-03T06:08:53+00:00",
     title: "Trốn tìm",
     description: "Đọc gợi ý và tìm đúng chỗ trốn trong 15 giây mỗi vòng.",
     category: "Trí tuệ",
@@ -109,6 +118,7 @@ export const GAMES = [
   },
   {
     id: "doan-nghe",
+    releasedAt: "2026-12-03T05:54:21+00:00",
     title: "Đoán nghề",
     description: "Đọc ba gợi ý và chọn đúng nghề trong 15 giây mỗi vòng.",
     category: "Trí tuệ",
@@ -121,6 +131,7 @@ export const GAMES = [
   },
   {
     id: "lac-xi-ngau",
+    releasedAt: "2026-12-03T05:37:32+00:00",
     title: "Lắc xí ngầu",
     description: "Đoán tổng điểm của ba viên xí ngầu là Tài hay Xỉu trong 10 lượt.",
     category: "May rủi",
@@ -133,6 +144,7 @@ export const GAMES = [
   },
   {
     id: "xoay-hinh",
+    releasedAt: "2026-12-03T05:22:32+00:00",
     title: "Xoay hình",
     description: "Xoay từng mảnh của lưới 3×3 để ghép lại bức tranh phong cảnh.",
     category: "Trí tuệ",
@@ -145,6 +157,7 @@ export const GAMES = [
   },
   {
     id: "dem-sao",
+    releasedAt: "2026-12-03T05:10:45+00:00",
     title: "Đếm sao",
     description: "Đếm số sao trước khi bầu trời tối đi và thử trí nhớ qua 10 vòng.",
     category: "Trí tuệ",
@@ -157,6 +170,7 @@ export const GAMES = [
   },
   {
     id: "go-phim",
+    releasedAt: "2026-12-03T04:54:56+00:00",
     title: "Gõ phím",
     description: "Gõ hoặc chạm vào chữ cái đang rơi trước khi chúng chạm đáy trong ván chơi 60 giây.",
     category: "Phản xạ",
@@ -169,6 +183,7 @@ export const GAMES = [
   },
   {
     id: "go-trong",
+    releasedAt: "2026-12-03T04:40:11+00:00",
     title: "Gõ trống",
     description: "Canh nhịp gõ nốt trên bốn làn qua mười lượt nhanh dần.",
     category: "Phản xạ",
@@ -181,6 +196,7 @@ export const GAMES = [
   },
   {
     id: "dap-bong-bong",
+    releasedAt: "2026-12-03T04:20:18+00:00",
     title: "Đập bong bóng",
     description: "Đập bong bóng thường và bong bóng vàng, tránh bong bóng gai trong 60 giây.",
     category: "Phản xạ",
@@ -193,6 +209,7 @@ export const GAMES = [
   },
   {
     id: "doan-mau",
+    releasedAt: "2026-12-03T04:05:29+00:00",
     title: "Đoán màu",
     description: "Chọn màu mực của từ đang hiện trong mười vòng đếm ngược.",
     category: "Trí tuệ",
@@ -205,6 +222,7 @@ export const GAMES = [
   },
   {
     id: "xep-bong",
+    releasedAt: "2026-12-03T03:51:08+00:00",
     title: "Xếp bóng",
     description: "Chuyển bóng giữa sáu ống để gom những quả cùng màu vào từng ống.",
     category: "Trí tuệ",
@@ -217,6 +235,7 @@ export const GAMES = [
   },
   {
     id: "nem-bong-ro",
+    releasedAt: "2026-12-03T03:42:45+00:00",
     title: "Ném bóng rổ",
     description: "Chỉnh góc và lực để ném bóng vào rổ từ nhiều vị trí trong 10 lượt.",
     category: "Phản xạ",
@@ -229,6 +248,7 @@ export const GAMES = [
   },
   {
     id: "tim-so-khac",
+    releasedAt: "2026-12-03T03:32:42+00:00",
     title: "Tìm số khác",
     description: "Tìm số khác trong lưới 5×5 trước khi hết 15 giây mỗi vòng.",
     category: "Trí tuệ",
@@ -242,6 +262,7 @@ export const GAMES = [
   },
   {
     id: "hung-sao",
+    releasedAt: "2026-12-03T03:22:10+00:00",
     title: "Hứng sao",
     description: "Di chuyển giỏ để hứng sao và tránh đá rơi trong 60 giây.",
     category: "Phản xạ",
@@ -254,6 +275,7 @@ export const GAMES = [
   },
   {
     id: "xep-chu",
+    releasedAt: "2026-12-03T03:07:40+00:00",
     title: "Xếp chữ",
     description: "Xếp từ tiếng Việt từ bảy chữ cái và ghi điểm trong 60 giây.",
     category: "Trí tuệ",
@@ -267,6 +289,7 @@ export const GAMES = [
   },
   {
     id: "dem-nhanh",
+    releasedAt: "2026-12-03T02:50:36+00:00",
     title: "Đếm nhanh",
     description: "Đếm đồ vật và chọn đáp án đúng trong 10 giây mỗi câu.",
     category: "Trí tuệ",
@@ -279,6 +302,7 @@ export const GAMES = [
   },
   {
     id: "nhay-lo-co",
+    releasedAt: "2026-12-03T02:34:48+00:00",
     title: "Nhảy lò cò",
     description: "Canh nhịp nhảy qua ô trống và chướng ngại để đi xa nhất có thể.",
     category: "Phản xạ",
@@ -291,6 +315,7 @@ export const GAMES = [
   },
   {
     id: "ban-cung",
+    releasedAt: "2026-12-03T02:26:35+00:00",
     title: "Bắn cung",
     description: "Canh bia di động và thả tên đúng lúc để ghi điểm trong 10 lượt bắn.",
     category: "Phản xạ",
@@ -303,6 +328,7 @@ export const GAMES = [
   },
   {
     id: "noi-sao",
+    releasedAt: "2026-12-03T02:11:05+00:00",
     title: "Nối sao",
     description: "Bấm các ngôi sao theo thứ tự tăng dần để nối 5 chòm sao trong 90 giây.",
     category: "Trí tuệ",
@@ -315,6 +341,7 @@ export const GAMES = [
   },
   {
     id: "phi-ngua",
+    releasedAt: "2026-12-03T01:56:11+00:00",
     title: "Phi ngựa",
     description: "Giữ nhịp phi nước đại và nhảy qua rào để lập kỷ lục quãng đường.",
     category: "Đua",
@@ -327,6 +354,7 @@ export const GAMES = [
   },
   {
     id: "tim-bi-nang",
+    releasedAt: "2026-12-03T01:47:02+00:00",
     title: "Tìm bi nặng",
     description: "Dùng tối đa hai lần cân để tìm viên bi nặng hơn trong chín viên bi.",
     category: "Trí tuệ",
@@ -339,6 +367,7 @@ export const GAMES = [
   },
   {
     id: "noi-ong",
+    releasedAt: "2026-12-03T01:30:39+00:00",
     title: "Nối ống",
     description: "Xoay các đoạn ống để dẫn nước từ nguồn đến đích trong 60 giây.",
     category: "Xếp hình",
@@ -351,6 +380,7 @@ export const GAMES = [
   },
   {
     id: "ban-bong-bay",
+    releasedAt: "2026-12-03T01:19:10+00:00",
     title: "Bắn bóng bay",
     description: "Bắn bóng bay để ghi điểm và tránh bom trong 60 giây.",
     category: "Phản xạ",
@@ -363,6 +393,7 @@ export const GAMES = [
   },
   {
     id: "tim-kho-bau",
+    releasedAt: "2026-12-03T01:09:41+00:00",
     title: "Tìm kho báu",
     description: "Dựa vào gợi ý nóng, ấm, lạnh để tìm năm rương kho báu trên lưới 8 × 8.",
     category: "Trí tuệ",
@@ -375,6 +406,7 @@ export const GAMES = [
   },
   {
     id: "bat-buom",
+    releasedAt: "2026-12-03T00:58:07+00:00",
     title: "Bắt bướm",
     description: "Bắt bướm ghi điểm và tránh chạm vào ong trong 60 giây.",
     category: "Phản xạ",
@@ -387,6 +419,7 @@ export const GAMES = [
   },
   {
     id: "nho-hinh",
+    releasedAt: "2026-12-03T00:40:53+00:00",
     title: "Nhớ hình",
     description: "Ghi nhớ vị trí các hình rồi lật thẻ để tìm đủ tám cặp trước khi hết giờ.",
     category: "Trí nhớ",
@@ -399,6 +432,7 @@ export const GAMES = [
   },
   {
     id: "dua-thuyen",
+    releasedAt: "2026-12-03T00:29:10+00:00",
     title: "Đua thuyền",
     description: "Chèo thuyền xuôi dòng, né đá, khúc gỗ và xoáy nước để đi xa và nhặt phao ghi điểm.",
     category: "Đua",
@@ -411,6 +445,7 @@ export const GAMES = [
   },
   {
     id: "xep-domino",
+    releasedAt: "2026-12-03T00:14:48+00:00",
     title: "Xếp domino",
     description: "Nối các đầu domino có cùng số chấm và đánh hết quân trước máy.",
     category: "Xếp hình",
@@ -423,6 +458,7 @@ export const GAMES = [
   },
   {
     id: "doan-hinh",
+    releasedAt: "2026-12-02T23:47:53+00:00",
     title: "Đoán hình",
     description: "Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.",
     category: "Trí tuệ",
@@ -435,6 +471,7 @@ export const GAMES = [
   },
   {
     id: "nhay-day",
+    releasedAt: "2026-12-02T23:35:34+00:00",
     title: "Nhảy dây",
     description: "Canh lúc dây chạm đất để nhảy qua, ghi điểm và theo kịp nhịp dây ngày càng nhanh.",
     category: "Phản xạ",
@@ -447,6 +484,7 @@ export const GAMES = [
   },
   {
     id: "noi-chu",
+    releasedAt: "2026-12-02T23:23:18+00:00",
     title: "Nối chữ",
     description: "Nối từ tiếng Việt theo chữ cái cuối và ghi điểm trong 10 lượt, mỗi lượt 20 giây.",
     category: "Trí tuệ",
@@ -459,6 +497,7 @@ export const GAMES = [
   },
   {
     id: "chat-trai-cay",
+    releasedAt: "2026-12-02T23:08:01+00:00",
     title: "Chặt trái cây",
     description: "Vuốt chém trái cây đang bay và tránh bom để ghi điểm trong 60 giây.",
     category: "Phản xạ",
@@ -471,6 +510,7 @@ export const GAMES = [
   },
   {
     id: "tim-diem-khac",
+    releasedAt: "2026-12-02T22:54:08+00:00",
     title: "Tìm điểm khác",
     description: "So sánh hai bức tranh và tìm đủ năm điểm khác nhau trong 90 giây.",
     category: "Trí tuệ",
@@ -483,6 +523,7 @@ export const GAMES = [
   },
   {
     id: "o-an-quan",
+    releasedAt: "2026-12-02T22:30:45+00:00",
     title: "Ô ăn quan",
     description: "Chọn ô dân và hướng rải để ăn nhiều quân hơn máy.",
     category: "Trí tuệ",
@@ -496,6 +537,7 @@ export const GAMES = [
   },
   {
     id: "cau-ca",
+    releasedAt: "2026-12-02T22:19:44+00:00",
     title: "Câu cá",
     description: "Canh lúc phao chìm để câu cá và ghi nhiều điểm nhất trong 10 lượt.",
     category: "Phản xạ",
@@ -508,6 +550,7 @@ export const GAMES = [
   },
   {
     id: "thap-ha-noi",
+    releasedAt: "2026-12-02T22:02:53+00:00",
     title: "Tháp Hà Nội",
     description: "Chuyển bốn đĩa từ cọc trái sang cọc phải mà không đặt đĩa lớn lên đĩa nhỏ.",
     category: "Trí tuệ",
@@ -520,6 +563,7 @@ export const GAMES = [
   },
   {
     id: "tim-chu",
+    releasedAt: "2026-12-02T21:54:52+00:00",
     title: "Tìm chữ",
     description: "Tìm sáu từ tiếng Việt ẩn theo hàng ngang, dọc và chéo trong lưới 8×8 trước khi hết giờ.",
     category: "Trí tuệ",
@@ -532,6 +576,7 @@ export const GAMES = [
   },
   {
     id: "doan-so",
+    releasedAt: "2026-12-02T21:44:55+00:00",
     title: "Đoán số",
     description: "Tìm số bí mật từ 1 đến 100 trong 7 lượt dựa vào gợi ý cao hơn hoặc thấp hơn.",
     category: "Trí tuệ",
@@ -544,6 +589,7 @@ export const GAMES = [
   },
   {
     id: "nem-phi-tieu",
+    releasedAt: "2026-12-02T21:36:47+00:00",
     title: "Ném phi tiêu",
     description: "Canh lúc bia chạy ngang qua tâm ngắm để ghi điểm trong 10 lượt ném.",
     category: "Phản xạ",
@@ -556,6 +602,7 @@ export const GAMES = [
   },
   {
     id: "oan-tu-ti",
+    releasedAt: "2026-12-02T21:05:37+00:00",
     title: "Oẳn tù tì",
     description: "Chọn Búa, Kéo hoặc Bao trong 3 giây để đấu với máy và nối chuỗi thắng.",
     category: "Phản xạ",
@@ -568,6 +615,7 @@ export const GAMES = [
   },
   {
     id: "xep-mau",
+    releasedAt: "2026-12-02T20:58:42+00:00",
     title: "Xếp màu",
     description: "Chuyển bóng giữa các ống để gom màu với ít nước đi nhất.",
     category: "Xếp hình",
@@ -580,6 +628,7 @@ export const GAMES = [
   },
   {
     id: "tinh-nhanh",
+    releasedAt: "2026-12-02T20:51:09+00:00",
     title: "Tính nhanh",
     description: "Tính nhẩm các phép cộng, trừ và nhân trong 10 giây mỗi câu để lập kỷ lục.",
     category: "Trí tuệ",
@@ -592,6 +641,7 @@ export const GAMES = [
   },
   {
     id: "do-vui",
+    releasedAt: "2026-12-02T20:38:56+00:00",
     title: "Đố vui",
     description: "Thử sức với 10 câu đố tiếng Việt và nối chuỗi trả lời đúng để nhân điểm.",
     category: "Trí tuệ",
@@ -604,6 +654,7 @@ export const GAMES = [
   },
   {
     id: "noi-ba",
+    releasedAt: "2026-12-02T20:31:23+00:00",
     title: "Nối ba",
     description: "Đổi chỗ các ô kề nhau để nối ba ô cùng màu trở lên và ghi điểm trong 90 giây.",
     category: "Xếp hình",
@@ -618,6 +669,7 @@ export const GAMES = [
   },
   {
     id: "doan-chu",
+    releasedAt: "2026-12-02T20:20:07+00:00",
     title: "Đoán chữ",
     description: "Đoán từ tiếng Việt gồm 5 chữ cái trong 6 lượt dựa vào màu gợi ý.",
     category: "Trí tuệ",
@@ -631,6 +683,7 @@ export const GAMES = [
   },
   {
     id: "bat-bong",
+    releasedAt: "2026-12-02T20:07:45+00:00",
     title: "Bắt bóng",
     description: "Di chuyển giỏ để hứng bóng ghi điểm và né bom khi bóng rơi ngày càng nhanh.",
     category: "Phản xạ",
@@ -643,6 +696,7 @@ export const GAMES = [
   },
   {
     id: "nho-so",
+    releasedAt: "2026-12-02T19:55:23+00:00",
     title: "Nhớ số",
     description: "Ghi nhớ dãy số rồi nhập lại đúng thứ tự khi dãy dài thêm qua mỗi vòng.",
     category: "Trí nhớ",
@@ -655,6 +709,7 @@ export const GAMES = [
   },
   {
     id: "truot-so",
+    releasedAt: "2026-12-02T18:57:07+00:00",
     title: "Trượt số",
     description: "Trượt các ô trên lưới 4×4 để xếp đúng thứ tự từ 1 đến 15 với ít bước nhất.",
     category: "Xếp hình",
@@ -670,6 +725,7 @@ export const GAMES = [
   },
   {
     id: "nhay-vuot",
+    releasedAt: "2026-12-02T18:47:23+00:00",
     title: "Nhảy vượt",
     description: "Canh nhịp nhảy qua chướng ngại vật và chạy xa nhất có thể khi tốc độ tăng dần.",
     category: "Phản xạ",
@@ -680,6 +736,7 @@ export const GAMES = [
   },
   {
     id: "dua-xe",
+    releasedAt: "2026-12-02T18:40:18+00:00",
     title: "Đua xe",
     description: "Lái xe qua ba làn đường, né chướng ngại và nhặt xu để tăng điểm và tăng tốc.",
     category: "Phản xạ",
@@ -690,6 +747,7 @@ export const GAMES = [
   },
   {
     id: "me-cung",
+    releasedAt: "2026-12-02T18:30:09+00:00",
     title: "Mê cung",
     description: "Tìm đường ra khỏi mê cung và thử phá kỷ lục thời gian ở từng độ khó.",
     category: "Trí tuệ",
@@ -700,6 +758,7 @@ export const GAMES = [
   },
   {
     id: "xay-thap",
+    releasedAt: "2026-12-02T18:17:23+00:00",
     title: "Xếp tháp",
     description: "Canh đúng lúc thả từng khối để xây tháp cao nhất có thể.",
     category: "Phản xạ",
@@ -710,6 +769,7 @@ export const GAMES = [
   },
   {
     id: "simon",
+    releasedAt: "2026-12-02T18:07:12+00:00",
     title: "Simon",
     description: "Ghi nhớ và lặp lại dãy màu và âm thanh dài dần qua từng vòng.",
     category: "Trí nhớ",
@@ -720,6 +780,7 @@ export const GAMES = [
   },
   {
     id: "dap-chuot",
+    releasedAt: "2026-12-02T18:01:14+00:00",
     title: "Đập chuột",
     description: "Đập chuột khi chúng trồi lên khỏi lỗ và ghi càng nhiều điểm càng tốt trong 30 giây.",
     category: "Phản xạ",
@@ -737,6 +798,7 @@ export const GAMES = [
   },
   {
     id: "co-caro",
+    releasedAt: "2026-12-02T17:52:00+00:00",
     title: "Cờ caro",
     description: "Đấu với máy trên bàn 15×15 và xếp năm quân liên tiếp để thắng.",
     category: "Trí tuệ",
@@ -747,6 +809,7 @@ export const GAMES = [
   },
   {
     id: "sudoku",
+    releasedAt: "2026-12-02T17:45:00+00:00",
     title: "Sudoku",
     description: "Điền số từ 1 đến 9 sao cho mỗi hàng, cột và khối 3×3 đều đủ chín số.",
     category: "Trí tuệ",
@@ -757,6 +820,7 @@ export const GAMES = [
   },
   {
     id: "ban-gach",
+    releasedAt: "2026-12-02T17:37:55+00:00",
     title: "Bắn gạch",
     description: "Đỡ bóng bằng thanh trượt để phá hết gạch trên màn.",
     category: "Phản xạ",
@@ -767,6 +831,7 @@ export const GAMES = [
   },
   {
     id: "flappy",
+    releasedAt: "2026-12-02T17:21:30+00:00",
     title: "Flappy",
     description: "Chạm hoặc nhấn phím để bay qua khe ống, càng bay xa càng khó.",
     category: "Phản xạ",
@@ -777,6 +842,7 @@ export const GAMES = [
   },
   {
     id: "do-min",
+    releasedAt: "2026-12-02T17:11:06+00:00",
     title: "Dò mìn",
     description: "Mở các ô an toàn, tránh mìn và cắm cờ để đánh dấu những ô nghi có mìn.",
     category: "Trí tuệ",
@@ -787,6 +853,7 @@ export const GAMES = [
   },
   {
     id: "snake",
+    releasedAt: "2026-11-27T23:17:48+07:00",
     title: "Rắn săn mồi",
     description: "Điều khiển rắn ăn mồi để dài ra, càng ăn nhiều điểm càng cao — đừng cắn phải chính mình.",
     category: "Phản xạ",
@@ -798,6 +865,7 @@ export const GAMES = [
   },
   {
     id: "memory",
+    releasedAt: "2026-11-30T10:05:17+00:00",
     title: "Lật thẻ nhớ",
     description: "Lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.",
     category: "Trí nhớ",
@@ -809,6 +877,7 @@ export const GAMES = [
   },
   {
     id: "2048",
+    releasedAt: "2026-11-30T10:05:17+00:00",
     title: "2048",
     description: "Trượt các ô số để ghép hai số giống nhau thành số lớn hơn, chạm mốc 2048 để thắng.",
     category: "Xếp số",
@@ -820,6 +889,7 @@ export const GAMES = [
   },
   {
     id: "tetris",
+    releasedAt: "2026-11-30T12:07:39+00:00",
     title: "Tetris",
     description: "Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.",
     category: "Xếp hình",
