@@ -6,6 +6,7 @@ export const SWIPE_MIN_PX = 24;
 
 // Key localStorage lưu kỷ lục của một game: 'tobirift-<game>-best'.
 export const bestKey = (gameId) => `tobirift-${gameId}-best`;
+export const lastPlayedKey = (gameId) => `tobirift-${gameId}-last-played`;
 
 function initGamePage(game) {
   const { gameId, sameCategory, nearbyGames } = game.dataset;
@@ -30,13 +31,30 @@ function initGamePage(game) {
     if (!endRecord.hidden) endRecord.textContent = summarize([...best, ...progress]);
   }
 
+  const played = game.querySelector('[data-game-played]');
+  const playedKey = lastPlayedKey(gameId);
   try {
-    if (localStorage.getItem(`tobirift-${gameId}-last-played`)) {
-      game.querySelector('[data-game-played]').hidden = false;
-    }
+    if (localStorage.getItem(playedKey)) played.hidden = false;
   } catch {
     // Game records and controls still work when storage is unavailable.
   }
+
+  function recordPlay() {
+    try {
+      localStorage.setItem(playedKey, String(Date.now()));
+    } catch {
+      return;
+    }
+    played.hidden = false;
+  }
+
+  start.addEventListener('click', recordPlay);
+  if (replay !== start) replay.addEventListener('click', recordPlay);
+
+  // Live-board games (co-caro, sudoku) open with the board already playable:
+  // record the first real interaction too, not just start/replay clicks.
+  playArea.addEventListener('pointerdown', recordPlay, { once: true });
+  playArea.addEventListener('keydown', recordPlay, { once: true });
 
   // Game-specific scripts own the overlay and can use it for pauses, countdowns,
   // or round feedback. Only a visible opening or replay control changes its style.
