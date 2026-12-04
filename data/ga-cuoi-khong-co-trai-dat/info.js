@@ -103,6 +103,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 24–28, chương 66–70",
       "suKien": "Lụa từ chối nhận số vật tư chưa thấy; sửa phanh bằng vật tư đúng loại sau công kho thực nhận, chỉ đạt phạm vi kiểm. Hai lỗ bắt là chân bàn tháo được theo bản vẽ đúng mã. Nhánh điện phụ hỏng được cách ly, cáp dự phòng đoàn giữ nguyên; cân cấu hình toa và chọn xin đánh giá ghép tĩnh, chưa ghép hoặc cho chạy. Bến cùng sinh hoạt có phí tới hết ngày 29; 800 người, tám toa và biên 11% không đổi."
+    },
+    {
+      "moc": "Ngày 29–32, chương 71–75",
+      "suKien": "Đối đầu nối khác đời, mua bộ chuyển đúng mã bằng công kho thực nhận; giữ sinh hoạt tới hết ngày 32 độc lập tiền kiểm toa. Tổ ga ghép và kiểm tĩnh đạt cấu hình, chưa cho kéo; toa chưa bàn giao, biên chạy chín toa chưa được nhận."
+    },
+    {
+      "moc": "Ngày 32–36, chương 76–80",
+      "suKien": "Diễn tập dừng mất liên lạc, sửa vị trí quan sát rồi thử lại; kiểm khí và thử kéo ngắn nội bộ dưới giám sát đạt. Nhận toa công vụ với nhánh phụ cách ly, 800 người trên chín toa, biên 8% chỉ trong cấu hình và đường kiểm được cấp; chưa phép cổng. Sinh hoạt đã trả tới hết ngày 36."
     }
   ],
   "quanHe": [
@@ -649,6 +657,66 @@ export const STORY_INFO = {
         "id": "chuong-70",
         "soChuong": 70,
         "tieuDe": "Khoảng hở giữa hai toa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Đầu nối không khớp",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Hai khoản không đổi được cho nhau",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Một chỗ để cất bút",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Lệnh dừng phải được nghe",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Tiếng chốt sau cùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Bậc lên chưa mở",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Khoảng im ở đầu dây",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Người đứng ở giữa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Đoạn đường đủ để dừng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Tên ghi trên ngăn tủ",
         "arc": "arc-03"
       }
     ],
