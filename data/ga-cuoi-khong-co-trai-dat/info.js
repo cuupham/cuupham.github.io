@@ -215,6 +215,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 112–114, chương 226–230",
       "suKien": "Kho cảng chấp thuận nhu cầu giảm sau khi giữ riêng vật dùng uống nước; bên bán đối hiện vật, giá và người mua trước khi đơn nhỏ được thanh toán từ ngân sách vật tư thực của cảng. Hàng vẫn do kho bến giữ, không lên tàu. Tín gửi hồ sơ xét chở hàng cùng cấu hình chín toa, yêu cầu tải, tuyến, nguồn, nơi nhận và ứng phó; chưa có phép chuyển. An tự dành tiền công đã nhận cho khay sau này, không nhờ công vụ mang hộ. Đoàn thanh toán sinh hoạt bến trước hạn 114 tới hết 117; kỳ ở An và Lụa vẫn 118. Cuối 230 hồ sơ vận chuyển được nhận để xét, đầu giao chặng cùng lịch còn chờ, giao hàng đầu 240 chưa diễn ra."
+    },
+    {
+      "moc": "Ngày 115–118, chương 231–235",
+      "suKien": "Đầu vận hành cảng nhận đúng trách nhiệm chặng, kho bến xác nhận kỳ lưu hai kiện tới hết 119. Kiểm khung mẫu phát hiện dây cắt lối bảo dưỡng, sửa điểm giữ và nhận bố trí có điều kiện; kiểm thực với hàng cùng cấu hình đạt mới nhận lượt chạy. Sinh hoạt bến dịch vụ trả trước hạn tới hết 120, cảng nhận kỳ bến và sinh hoạt tới hết 121 từ nguồn thực; chi chở do chủ hàng trả đúng thỏa thuận, phí chuẩn bị có thể mất và quyền dừng trước cam kết được nêu. Đủ xác nhận 798 người; An và Lụa vẫn ở cảng, kỳ ở 118 đang xét sớm. Ngày 118 đoàn nhận giữ hai kiện 22 kg, kiểm đủ, đối nguồn và đầu nhận hiện tại trước cam kết rồi khởi hành theo phép; chưa đến, chưa giao hàng."
     }
   ],
   "quanHe": [
@@ -1756,6 +1760,36 @@ export const STORY_INFO = {
         "id": "chuong-230",
         "soChuong": 230,
         "tieuDe": "Hồ sơ đứng trước chuyến đi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Người nhận ở cuối đường",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chỗ dây buộc đổi hướng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Bữa trưa không dành để đón",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Giá của một ca có thể mất",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Dấu kiện trước dấu khởi hành",
         "arc": "arc-08"
       }
     ],
