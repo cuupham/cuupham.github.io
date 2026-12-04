@@ -247,6 +247,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 136–139, chương 266–270",
       "suKien": "Đối khối và giới hạn trước nhận xưởng; nhóm sửa lỗi lệnh ghi chung phôi thành đúng khối trước ký giao, sau đó xưởng làm bốn đệm theo quy cách. Công kiểm phát hiện một mép chưa đạt, xưởng sửa trong lượng đã cấp rồi kiểm lại toàn bộ đạt, không lấy thêm phôi. Cấp thực 3,2 kg: bốn thành phẩm tổng 2,6 kg; hao 0,6 kg bàn giao phế liệu riêng, không tính dự phòng. Phần khối còn 36,44 kg trả kho sau đo và đánh dấu; năm khối 200 kg nguyên, dự phòng còn 236,44 kg. Thanh toán công chế tạo/kiểm thực hiện, chuẩn bị không tính hai lần. Trước hạn 136 đoàn trả bến và sinh hoạt tới hết 139; An và Lụa xét nguồn riêng, trả phòng, sinh hoạt và chăm nom tới hết 142. Đặt và trả chặng giao riêng tại cảng; dừng khi chứng từ thiếu tư cách nhận thay, sửa bởi người có quyền trước chuyển. Ngày 139 kho được ủy nhiệm kiểm và nhận đủ bốn đệm thật cùng hồ sơ, biên đúng nghĩa vụ, tổ nước xác nhận khép riêng nợ tổ nước. Các món nôi, bơm, hộp thuốc, dụng cụ cá nhân còn nguyên nghĩa vụ. Tàu đứng bến, không lượt chạy mới, An không về tàu. Nhận thông báo nơi giữ hồ sơ nguồn gói tín hiệu đã tìm thấy mục bàn giao, chưa đọc hay xác nhận nội dung, chuyển điều tra 271–300."
+    },
+    {
+      "moc": "Ngày 139–141, chương 271–275",
+      "suKien": "Kha dùng tiền riêng thực có xin mục bàn giao và phần lời dẫn được phép phổ biến; không thay đoàn quyết chi. Trước hạn 139, đoàn trả bến, nguồn, nước và bữa tới hết 142 bằng quỹ sinh hoạt và phần góp thực nhận riêng. Đối dấu tệp xuất khác dấu gói bên trong; nơi lưu xác nhận nối đúng gói cũ và vai trò Uyên tạo gói, phân biệt giờ ghi với lượt kho nhận chuyển tiếp, không có ngày liên lạc mới. Nghe lời mở khảo sát sau đối quyền, phạm vi cắt và dấu; bản sao chỉ đọc ngoài hệ dẫn đường. Lời Uyên yêu cầu đối hiện trạng, không hẹn cứu viện hay xác nhận còn sống; chưa cấp toàn tập dữ liệu. An giữ lớp, ca ngắn có người giám sát và quyền không tham gia đối hồ sơ; Lụa giữ nghỉ và giới hạn tay."
+    },
+    {
+      "moc": "Ngày 142–145, chương 276–280",
+      "suKien": "An và Lụa gia hạn phòng, nguồn, nước, bữa và chăm nom tới hết 148 trước hạn 142 từ tiền riêng thực có, hỗ trợ đã chuyển và công đã trả; quyền nghỉ và ca ngắn giữ nguyên. Kha nhận bản trích chỉ dẫn đọc khảo sát sau khi đối quyền và trả công sao bằng tiền riêng; chưa có dữ liệu đo hiện tại. Tín giữ bản nguồn ngoài hệ dẫn đường; người đoàn đọc cả giới hạn trước khi bàn tuyến. Một người từ chối góp chi hồ sơ được tôn trọng, Kha không biến chi riêng thành nợ chung. Trước hạn 142 đoàn trả bến và sinh hoạt tới hết 145; trước hạn 145 thanh toán kỳ kế tới hết 148 từ nguồn thực và góp đã nhận. Bản trích xác thực chỉ dẫn Uyên giữ phiên bản gốc cùng các giới hạn khi chuyển tiếp; đối lời dẫn với bản đang giữ xác nhận phần phát lặp là trích của cùng hồ sơ khảo sát, không phải cuộc gọi đang tới. Yêu cầu tiếp theo xin danh mục phụ lục và trách nhiệm lưu còn chờ, không phép chuyển tàu hay chứng nhận cư trú. Nợ tổ nước đã khép, các nợ khác còn, dự phòng 236,44 kg, 798 người trên chín toa đứng bến và An, Lụa ở riêng."
     }
   ],
   "quanHe": [
@@ -2039,5 +2047,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Giọng nói đã ghi xong",
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Tên người xin nghe",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Chỗ để một câu hỏi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Hai dấu trên cùng một trang",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Ngày ghi khác ngày gửi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Lời cho người đến sau",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Một buổi không mở tiếng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Câu trước bản đo",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Người đọc phần khó nghe",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Khoản không trở thành nợ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Tiếng gọi nằm trong bản cũ",
+        "arc": "arc-10"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
