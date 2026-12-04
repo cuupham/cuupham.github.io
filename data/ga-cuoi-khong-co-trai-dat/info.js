@@ -71,6 +71,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 7, chương 26–30",
       "suKien": "Đầu nhận trả lời chẩn đoán hiện tại, chưa có tiếp nhận khách; tổ ga đo giới hạn tiếp cận và lắp thanh dẫn dây kiểm phía này cổng; đoàn chọn khảo sát hành lang từng bước không người, lượt đầu dừng trước cổng; lưu bến tới hết ngày 8 có công/phí điện, ca điện cổng và phép vận chuyển còn chờ"
+    },
+    {
+      "moc": "Ngày 8–9, chương 31–35",
+      "suKien": "Lượt đo của ga tới vạch chờ phía này rồi thu về theo hướng đã kiểm; hoàn điện dùng bổ sung nước rửa. Kiểm tải nhánh cổng dừng vì điểm nối nóng, đoàn giữ phần điện sinh hoạt; gửi yêu cầu bên quản đầu nhận nhận trách nhiệm đúng phạm vi, lưu bến tới hết ngày 9 theo ca và phí."
+    },
+    {
+      "moc": "Ngày 9–11, chương 36–40",
+      "suKien": "Tổ ga sửa và thử lại nhánh đạt mức kiểm, chưa cấp ca chuyển. Bên quản đầu nhận nhận bàn khảo sát không người, không nhận khách hay bảo đảm thu hồi máy; bỏ phương án dây qua cổng. Đoàn giữ cáp dự phòng, kiếm phí kiểm máy tại bến, chấp nhận mất khung điện sớm vì thiếu kế hoạch và điện lượt về; hẹn kiểm sáng ngày 12, bến và sinh hoạt nối hữu hạn tới hết ngày 12, chưa máy hay hành khách nào qua cổng."
     }
   ],
   "quanHe": [
@@ -400,6 +408,36 @@ export const STORY_INFO = {
         "id": "chuong-35",
         "soChuong": 35,
         "tieuDe": "Một chữ trong ô nhận",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Vạch kim trở lại",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Bản trả lời có phạm vi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Ngăn kéo để nguyên",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Khoản dành cho đường về",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Sáng mai chỉ tới sân kiểm",
         "arc": "arc-02"
       }
     ],
