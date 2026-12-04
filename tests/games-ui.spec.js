@@ -40,3 +40,44 @@ test('library loads at most four stylesheets', async ({ page }) => {
   expect(links).toBeLessThanOrEqual(4);
   expect(requests).toHaveLength(links);
 });
+
+test('Batch 3 opening controls meet the mobile CTA size', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const [game, selector] of [
+    ['snake', '#start'],
+    ['tetris', '#overlay-action'],
+    ['2048', '#overlay-action'],
+    ['do-min', '#start'],
+    ['co-caro', '#new-game'],
+  ]) {
+    await page.goto(`/games/${game}.html`);
+    const start = page.locator(selector);
+    await expect(start).toBeVisible();
+    const { width, height } = await start.boundingBox();
+    expect(width, game).toBeGreaterThanOrEqual(160);
+    expect(height, game).toBeGreaterThanOrEqual(52);
+  }
+});
+
+test('Batch 3 Snake end overlay shows replay, another game and the library', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/games/snake.html');
+  const overlay = page.locator('#game-overlay');
+  await overlay.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
+  await expect(overlay.getByRole('button', { name: 'Chơi lại', exact: true })).toBeVisible({ timeout: 12_000 });
+  const next = overlay.getByRole('link', { name: 'Trò chơi khác' });
+  await expect(next).toBeVisible();
+  await expect(next).not.toHaveAttribute('href', '/games/snake.html');
+  await expect(overlay.getByRole('link', { name: 'Về thư viện' })).toHaveAttribute('href', '/games/');
+});
+
+test('Batch 3 related rows show six to eight other games across categories', async ({ page }) => {
+  for (const game of ['snake', '2048', 'dua-thuyen', 'lac-xi-ngau', 'memory', 'truot-so', 'co-caro']) {
+    await page.goto(`/games/${game}.html`);
+    const cards = page.locator('.game-related .game-card');
+    const count = await cards.count();
+    expect(count, game).toBeGreaterThanOrEqual(6);
+    expect(count, game).toBeLessThanOrEqual(8);
+    await expect(page.locator(`.game-related a[href="/games/${game}.html"]`)).toHaveCount(0);
+  }
+});

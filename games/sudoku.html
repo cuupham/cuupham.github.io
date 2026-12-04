@@ -44,8 +44,10 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/sudoku.css">
   <script type="module" src="/src/pages/sudoku.js"></script>
+  <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
   <header class="site-header shell">
@@ -57,12 +59,26 @@
       <a href="/bai-viet/">Bài viết</a>
     </nav>
     <a class="header-label" href="/">Về trang chủ</a>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game sudoku" aria-labelledby="game-title" tabindex="-1">
+    <section class="game sudoku" aria-labelledby="game-title" tabindex="-1" data-game-id="sudoku" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+      <nav class="game-breadcrumb" aria-label="Đường dẫn">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><a href="/games/">Trò chơi</a></li>
+          <li>Trí tuệ</li>
+          <li aria-current="page">Sudoku</li>
+        </ol>
+      </nav>
       <div class="game-heading">
         <h1 id="game-title">Sudoku<span>.</span></h1>
+      </div>
+      <div class="game-meta">
+        <span>Trí tuệ</span>
+        <span data-game-record></span>
+        <span data-game-played hidden>Đã chơi</span>
       </div>
       <div class="sudoku-difficulties" role="group" aria-label="Độ khó">
         <button type="button" data-difficulty="easy" aria-pressed="true">Dễ</button>
@@ -73,18 +89,33 @@
         <p class="stat-chip"><span>Thời gian</span><span class="sudoku-stat" id="timer">00:00</span></p>
         <p class="stat-chip hud-best"><span>Kỷ lục</span><span class="sudoku-stat" id="best-time">—</span></p>
         <p class="stat-chip"><span>Số lỗi</span><output id="mistakes" aria-label="Số lỗi">0/3</output></p>
-        <button id="sound-toggle" type="button" aria-pressed="true">Âm thanh</button>
       </div>
       <div class="play-area">
         <div class="sudoku-board" id="board" role="group" aria-label="Bàn Sudoku 9 hàng, 9 cột" aria-describedby="game-hint"></div>
-        <div class="game-overlay" id="game-overlay" hidden>
+        <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="restart" data-replay="restart">
           <div class="overlay-panel">
             <p id="game-status" role="status"></p>
             <p class="overlay-sub" id="result-time"></p>
-            <button class="button" id="restart" type="button" aria-describedby="game-status result-time">Chơi lại</button>
+            <button class="button" id="restart" type="button" aria-describedby="game-status result-time" data-game-cta>Chơi lại</button>
+            <p class="game-end-record" hidden></p>
+            <div class="game-end-links" hidden>
+              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+              <a href="/games/">Về thư viện</a>
+            </div>
           </div>
         </div>
       </div>
+      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+        <button type="button" id="new-game" data-toolbar-native data-game-cta>Ván mới</button>
+        <button id="sound-toggle" type="button" aria-pressed="true" aria-label="Âm thanh">Âm thanh</button>
+        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+      </div>
+      <p class="game-hint" id="game-hint">
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng phím mũi tên để chọn ô.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào ô để chọn.</span>
+        <span class="game-hint-detail">Điền số từ 1 đến 9 sao cho mỗi số chỉ xuất hiện một lần trong mỗi hàng, cột và khối 3×3. Sai 3 lần sẽ thua.</span>
+      </p>
       <div class="sudoku-pad" id="number-pad" role="group" aria-label="Bàn phím số">
         <button type="button" data-number="1">1</button>
         <button type="button" data-number="2">2</button>
@@ -100,10 +131,110 @@
         <button type="button" id="erase">Xóa</button>
         <button type="button" id="notes" aria-pressed="false">Ghi chú</button>
         <button type="button" id="hint">Gợi ý (2)</button>
-        <button type="button" id="new-game">Ván mới</button>
       </div>
-      <p class="game-hint" id="game-hint">Điền số từ 1 đến 9 sao cho mỗi số chỉ xuất hiện một lần trong mỗi hàng, cột và khối 3×3. Chọn ô bằng cách chạm hoặc dùng phím mũi tên. Sai 3 lần sẽ thua.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+    <section class="game-related" aria-labelledby="game-related-title">
+      <h2 id="game-related-title">Trò chơi liên quan</h2>
+      <ul class="game-list">
+        <li><a class="card game-card" href="/games/thap-ha-noi.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="thap-ha-noi-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tháp Hà Nội</span>
+          <span class="game-card-desc">Chuyển bốn đĩa từ cọc trái sang cọc phải mà không đặt đĩa lớn lên đĩa nhỏ.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tim-bi-nang.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tim-bi-nang-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tìm bi nặng</span>
+          <span class="game-card-desc">Dùng tối đa hai lần cân để tìm viên bi nặng hơn trong chín viên bi.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tim-chu.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tim-chu-cover">
+            <i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tìm chữ</span>
+          <span class="game-card-desc">Tìm sáu từ tiếng Việt ẩn theo hàng ngang, dọc và chéo trong lưới 8×8 trước khi hết giờ.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tim-diem-khac.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tim-diem-khac-cover">
+            <i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tìm điểm khác</span>
+          <span class="game-card-desc">So sánh hai bức tranh và tìm đủ năm điểm khác nhau trong 90 giây.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tim-kho-bau.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tim-kho-bau-cover">
+            <i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tìm kho báu</span>
+          <span class="game-card-desc">Dựa vào gợi ý nóng, ấm, lạnh để tìm năm rương kho báu trên lưới 8 × 8.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tim-so-khac.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tim-so-khac-cover">
+            <i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tìm số khác</span>
+          <span class="game-card-desc">Tìm số khác trong lưới 5×5 trước khi hết 15 giây mỗi vòng.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tinh-nhanh.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tinh-nhanh-cover">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tính nhanh</span>
+          <span class="game-card-desc">Tính nhẩm các phép cộng, trừ và nhân trong 10 giây mỗi câu để lập kỷ lục.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tron-tim.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tron-tim-cover">
+            <i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Trốn tìm</span>
+          <span class="game-card-desc">Đọc gợi ý và tìm đúng chỗ trốn trong 15 giây mỗi vòng.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer shell">

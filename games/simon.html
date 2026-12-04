@@ -42,12 +42,14 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/simon.css">
   <script type="module" src="/src/pages/simon.js"></script>
+  <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
   <header class="site-header shell">
-    <a class="wordmark" href="/">Tobirift</a>
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
     <nav class="site-nav" aria-label="Điều hướng chính">
       <a href="/">Trang chủ</a>
       <a href="/truyen/">Truyện</a>
@@ -55,12 +57,26 @@
       <a href="/bai-viet/">Bài viết</a>
     </nav>
     <a class="header-label" href="/">Về trang chủ</a>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1">
+    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="simon" data-same-category="memory nho-hinh nho-so">
+      <nav class="game-breadcrumb" aria-label="Đường dẫn">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><a href="/games/">Trò chơi</a></li>
+          <li>Trí nhớ</li>
+          <li aria-current="page">Simon</li>
+        </ol>
+      </nav>
       <div class="game-heading">
         <h1 id="game-title">Simon<span>.</span></h1>
+      </div>
+      <div class="game-meta">
+        <span>Trí nhớ</span>
+        <span data-game-record></span>
+        <span data-game-played hidden>Đã chơi</span>
       </div>
       <div role="group" class="hud" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Vòng</span><output id="round">0</output></p>
@@ -73,20 +89,110 @@
           <button class="simon-pad" type="button" data-color="yellow" aria-label="Vàng, phím 3 hoặc mũi tên trái" aria-disabled="true">3 ←</button>
           <button class="simon-pad" type="button" data-color="blue" aria-label="Xanh dương, phím 4 hoặc mũi tên xuống" aria-disabled="true">4 ↓</button>
         </div>
-        <div class="game-overlay" id="game-overlay">
+        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
           <div class="overlay-panel">
             <p id="game-status">Sẵn sàng ghi nhớ dãy màu?</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status">Bắt đầu</button>
+            <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
+            <p class="game-end-record" hidden></p>
+            <div class="game-end-links" hidden>
+              <a data-game-next href="/games/memory.html">Trò chơi khác</a>
+              <a href="/games/">Về thư viện</a>
+            </div>
           </div>
         </div>
       </div>
+      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+      </div>
+      <p class="game-hint">
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng phím 1–4 hay phím mũi tên.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào các ô theo thứ tự.</span>
+        <span class="game-hint-detail">Xem dãy màu sáng lên, rồi lặp lại.</span>
+      </p>
       <p id="turn-status" role="status"></p>
-      <p class="game-hint">Xem dãy màu sáng lên, rồi lặp lại bằng cách chạm vào các ô hoặc dùng phím 1–4 hay phím mũi tên.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+    <section class="game-related" aria-labelledby="game-related-title">
+      <h2 id="game-related-title">Trò chơi liên quan</h2>
+      <ul class="game-list">
+        <li><a class="card game-card" href="/games/memory.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="memory-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <img class="game-thumb-img" src="/assets/images/games/memory.webp" alt="" loading="lazy" onerror="this.remove()">
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Lật thẻ nhớ</span>
+          <span class="game-card-desc">Lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.</span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/nho-hinh.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="nho-hinh-cover">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Nhớ hình</span>
+          <span class="game-card-desc">Ghi nhớ vị trí các hình rồi lật thẻ để tìm đủ tám cặp trước khi hết giờ.</span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/nho-so.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="nho-so-cover">
+            <i>7</i><i>0</i><i>4</i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Nhớ số</span>
+          <span class="game-card-desc">Ghi nhớ dãy số rồi nhập lại đúng thứ tự khi dãy dài thêm qua mỗi vòng.</span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/doan-hinh.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="doan-hinh-cover">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Đoán hình</span>
+          <span class="game-card-desc">Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tim-diem-khac.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tim-diem-khac-cover">
+            <i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tìm điểm khác</span>
+          <span class="game-card-desc">So sánh hai bức tranh và tìm đủ năm điểm khác nhau trong 90 giây.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/tim-chu.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="tim-chu-cover">
+            <i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Tìm chữ</span>
+          <span class="game-card-desc">Tìm sáu từ tiếng Việt ẩn theo hàng ngang, dọc và chéo trong lưới 8×8 trước khi hết giờ.</span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer shell">
-    <a class="wordmark" href="/">Tobirift</a>
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
     <nav class="site-nav" aria-label="Điều hướng cuối trang">
       <a href="/truyen/">Truyện</a>
       <a href="/games/" aria-current="page">Game</a>

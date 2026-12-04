@@ -44,8 +44,10 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
+  <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/xay-thap.css">
   <script type="module" src="/src/pages/xay-thap.js"></script>
+  <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
   <header class="site-header shell">
@@ -57,12 +59,26 @@
       <a href="/bai-viet/">Bài viết</a>
     </nav>
     <a class="header-label" href="/">Về trang chủ</a>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game xay-thap-game" aria-labelledby="game-title" tabindex="-1">
+    <section class="game xay-thap-game" aria-labelledby="game-title" tabindex="-1" data-game-id="xay-thap" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake">
+      <nav class="game-breadcrumb" aria-label="Đường dẫn">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><a href="/games/">Trò chơi</a></li>
+          <li>Phản xạ</li>
+          <li aria-current="page">Xếp tháp</li>
+        </ol>
+      </nav>
       <div class="game-heading">
         <h1 id="game-title">Xếp tháp<span>.</span></h1>
+      </div>
+      <div class="game-meta">
+        <span>Phản xạ</span>
+        <span data-game-record></span>
+        <span data-game-played hidden>Đã chơi</span>
       </div>
       <div role="group" class="hud" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Chiều cao</span><output id="score">0</output></p>
@@ -70,15 +86,128 @@
       </div>
       <div class="play-area">
         <canvas role="img" id="board" width="360" height="400" aria-label="Bàn chơi Xếp tháp" aria-describedby="game-hint"></canvas>
-        <div class="game-overlay" id="game-overlay">
+        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
           <div class="overlay-panel">
             <p id="game-status" role="status">Sẵn sàng xếp tháp?</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status">Bắt đầu</button>
+            <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
+            <p class="game-end-record" hidden></p>
+            <div class="game-end-links" hidden>
+              <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+              <a href="/games/">Về thư viện</a>
+            </div>
           </div>
         </div>
       </div>
-      <p class="game-hint" id="game-hint">Nhấn phím cách, nhấp chuột hoặc chạm vào bàn chơi để thả khối. Phần nhô ra sẽ bị cắt.</p>
+      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+      </div>
+      <p class="game-hint" id="game-hint">
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấn phím cách hoặc nhấp chuột để thả khối.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào bàn chơi để thả khối.</span>
+        <span class="game-hint-detail">Phần nhô ra sẽ bị cắt.</span>
+      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+    <section class="game-related" aria-labelledby="game-related-title">
+      <h2 id="game-related-title">Trò chơi liên quan</h2>
+      <ul class="game-list">
+        <li><a class="card game-card" href="/games/ban-bong-bay.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="ban-bong-bay-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Bắn bóng bay</span>
+          <span class="game-card-desc">Bắn bóng bay để ghi điểm và tránh bom trong 60 giây.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/ban-cung.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="ban-cung-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Bắn cung</span>
+          <span class="game-card-desc">Canh bia di động và thả tên đúng lúc để ghi điểm trong 10 lượt bắn.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/ban-gach.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="ban-gach-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Bắn gạch</span>
+          <span class="game-card-desc">Đỡ bóng bằng thanh trượt để phá hết gạch trên màn.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/bat-bong.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="bat-bong-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Bắt bóng</span>
+          <span class="game-card-desc">Di chuyển giỏ để hứng bóng ghi điểm và né bom khi bóng rơi ngày càng nhanh.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/bat-buom.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="bat-buom-cover">
+            <i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Bắt bướm</span>
+          <span class="game-card-desc">Bắt bướm ghi điểm và tránh chạm vào ong trong 60 giây.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/cau-ca.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="cau-ca-cover">
+            <i class="cau-ca-float"></i><i class="cau-ca-fish"></i><i class="cau-ca-fish" data-kind="gold"></i><i class="cau-ca-fish" data-kind="rare"></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Câu cá</span>
+          <span class="game-card-desc">Canh lúc phao chìm để câu cá và ghi nhiều điểm nhất trong 10 lượt.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/chat-trai-cay.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="chat-trai-cay-cover">
+            <i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Chặt trái cây</span>
+          <span class="game-card-desc">Vuốt chém trái cây đang bay và tránh bom để ghi điểm trong 60 giây.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/chup-anh.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="chup-anh-cover">
+            <i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Chụp ảnh</span>
+          <span class="game-card-desc">Canh đúng lúc chú thỏ chạy qua tâm khung ngắm để ghi điểm trong 10 lượt.</span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer shell">
