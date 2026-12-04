@@ -343,6 +343,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 320–324, chương 346–350",
       "suKien": "Nghi nhận kết quả đổi nơi ở hiện hành và kiểm bản dùng, không nối suất dự kiến; dịch vụ còn đường xét riêng, giờ mất chưa bù. Định tự chọn hỏi một thông báo cụ thể, Miên nhận phạm vi đọc hữu hạn; Túc thử hộp bìa, không nhận việc quầy."
+    },
+    {
+      "moc": "Ngày 325–329, chương 351–355",
+      "suKien": "Nghi tự hỏi rồi nộp phạm vi đối dòng tiền nước căn gác; phân biệt tổng đồng hồ với phần góp, nhận chấp thuận cập nhật hữu hạn, chưa kiểm bản thu. Định nhận hướng dẫn và tự giữ lời nhờ chưa gửi; Túc thử vách sách, giữ lối đi an toàn."
     }
   ],
   "quanHe": [
@@ -2646,6 +2650,36 @@ export const STORY_INFO = {
         "id": "chuong-350",
         "soChuong": 350,
         "tieuDe": "Đặt sách lên chỗ khô",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Nước còn nằm dưới cầu thang",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Một người nhận phải được hỏi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Dòng tiền không đi theo tên cũ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Tấm vách hong cạnh cửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Phần đổi có người chịu trách nhiệm",
         "arc": "arc-12"
       }
     ],
