@@ -179,6 +179,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 86–89, chương 181–185",
       "suKien": "An chốt buổi ngắn, dừng khi người giám sát vắng, bàn giao và nhận công thực làm; từ chối giờ trùng học. Sinh hoạt trả trước hạn tới hết ngày 91. Đầu xa sửa trách nhiệm hoàn trả tấm che; nhóm dùng số dư khảo sát thực sau trả phần rút tự nguyện để đặt kiểm gối có điều kiện ngày 90, chuẩn bị đã trả, chưa kiểm hiện trường."
+    },
+    {
+      "moc": "Ngày 90–92, chương 186–190",
+      "suKien": "Tổ đầu xa cô lập, tháo che, ghi hiện trạng gối và lắp trả đạt; quyết toán công thực hiện, chưa kết luận tải cả tuyến. An làm buổi thứ hai dưới giám sát, giữ nguồn chưa xác định rồi bàn giao. Cảng giới thiệu khu phòng sinh hoạt giới hạn, An và Kha xem có phép; chưa quyền cư trú hay chọn ở lại. Sinh hoạt trả trước hạn 91 tới hết ngày 94; hồ sơ tải đầu xa đã có nơi nhận xét, chưa phép chạy."
     }
   ],
   "quanHe": [
@@ -1443,6 +1447,36 @@ export const STORY_INFO = {
         "id": "chuong-185",
         "soChuong": 185,
         "tieuDe": "Khoảng giờ không bán hai lần",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Tấm che trở về đúng chỗ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Dòng việc được trả lại",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Bốn căn phòng không phải tám trăm chỗ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Cửa sổ nhìn vào hành lang",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Địa chỉ chưa điền tên người",
         "arc": "arc-07"
       }
     ],
