@@ -16,6 +16,20 @@ export function duongDanBia(id) {
 
 export const STORIES = [
 {
+  "id": "ga-cuoi-khong-co-trai-dat",
+  "highlightProperNames": true,
+  "tieuDe": "Ga Cuối Không Có Trái Đất",
+  "theLoai": "Không gian",
+  "tomTat": "Một thợ ghép toa hộ tống 800 người qua các ga vũ trụ đang tắt cổng. Tín hiệu Trái Đất mở ra một tuyến chưa thử, còn con gái nuôi chỉ đồng ý đi nếu anh hứa tìm nơi có thể sống lâu dài.",
+  "releasedAt": "2026-12-04",
+  "capNhat": "2026-12-04",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacTap": [
+    "tap-1"
+  ],
+  "trangChiTiet": "truyen/ga-cuoi-khong-co-trai-dat.html"
+},
+{
   "id": "ho-khau-cua-nguoi-chua-sinh",
     releasedAt: "2026-12-03T21:16:19+00:00",
   "highlightProperNames": true,
