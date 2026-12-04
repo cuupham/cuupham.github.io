@@ -327,6 +327,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 280–284, chương 306–310",
       "suKien": "Giữ nguyên chi phí gia đình sau lượt đối; xác minh nguồn dự kiến làm bảng mới có thể dừng, tính giờ công thay thế và trình theo quyền tài chính. Nhận quyết định nguồn thay cho đúng một kỳ, kiểm tiền thực tới và dịch vụ thực cấp không dùng khoản ứng mới trong kỳ ấy; nghĩa vụ cũ và nguồn nhiều năm còn chờ."
+    },
+    {
+      "moc": "Ngày 285–289, chương 311–315",
+      "suKien": "Giữ bản chuẩn bị kỳ kế chưa phát hành để đối nguồn; sửa thông báo nêu một kỳ ngay câu đầu. Bỏ nguồn mua bảng bị lặp ở cột năm sau, kiểm lượng bản sao thực nhận và thử giảm bản trùng có giá giờ công; nhận đề nghị nguồn nối chưa đủ, chưa quyết chuyển. Túc chuẩn bị lượt rà trường theo ý mình."
+    },
+    {
+      "moc": "Ngày 290–294, chương 316–320",
+      "suKien": "Túc tự dự rà và nhận đường kiểm giấy nối hữu hạn, kiểm lượt dùng thật; máy chưa sửa. Đối riêng nghĩa vụ cũ với dự kiến kỳ tiếp, giữ không tự mở khoản ứng từ mẫu nháp. Nguồn giảm in chỉ được quyết cho một phần kỳ nối, kiểm thực hiện rồi báo rõ phần còn thiếu; ngân sách nhiều năm và hủy quyền vay còn chờ."
     }
   ],
   "quanHe": [
@@ -2383,6 +2391,66 @@ export const STORY_INFO = {
         "id": "chuong-310",
         "soChuong": 310,
         "tieuDe": "Nước của kỳ đã trả",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Mép giấy sau lượt nước",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Cột năm thứ hai",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Những bản không ai nhận",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Chỗ đặt bát canh",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Khoản giảm có người chịu",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Lượt nghe không có chị",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Trứng để nguội một chút",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Hai món không được gộp",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Nửa dòng được ký",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Phần nước chưa hứa",
         "arc": "arc-11"
       }
     ],
