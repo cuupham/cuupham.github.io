@@ -52,7 +52,7 @@
 
 .doan-mon-an-answers .button[aria-disabled="true"] { cursor: default; }
 .doan-mon-an-answers .button[data-correct] { outline: 2px solid var(--accent); outline-offset: 2px; }
-.doan-mon-an-key { opacity: .8; font-size: var(--font-xs); }
+.doan-mon-an-key { opacity: .8; font-size: var(--font-sm); }
 
 .doan-mon-an-cover {
   position: relative;

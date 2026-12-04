@@ -109,10 +109,10 @@
 }
 
 .xep-domino-shortcut {
-  min-height: 1em;
-  font-size: var(--font-xs);
+  min-height: var(--font-xs);
+  font-size: var(--font-sm);
   font-weight: 700;
-  line-height: 1;
+  line-height: var(--font-xs);
 }
 
 .xep-domino-tile {

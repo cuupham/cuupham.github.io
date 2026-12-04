@@ -52,7 +52,7 @@
 
 .doan-quoc-gia-answers .button[aria-disabled="true"] { cursor: default; }
 .doan-quoc-gia-answers .button[data-correct] { outline: 2px solid var(--accent); outline-offset: 2px; }
-.doan-quoc-gia-key { opacity: .8; font-size: var(--font-xs); }
+.doan-quoc-gia-key { opacity: .8; font-size: var(--font-sm); }
 
 .doan-quoc-gia-cover {
   position: relative;
