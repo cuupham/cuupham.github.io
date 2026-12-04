@@ -1468,5 +1468,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Kỳ khóa sổ",
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Mười hai ô trước kỳ khóa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Cột nào được quyền bỏ trống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Một địa chỉ rơi khỏi tờ xuất",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Chỗ dành cho chiếc thùng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Hai dòng được giữ qua mốc",
+        "arc": "arc-07"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
