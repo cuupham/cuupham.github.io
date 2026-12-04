@@ -1,7 +1,20 @@
 import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
-  kyThuat: [{ id: "doc-chong", ten: "Chồng Thửa", aliases: ["Đọc Chồng"], firstNamedChapter: 17, canonicalFromChapter: 131 }],
-  highlightTechniques: { fromChapter: 131, mode: "first-per-chapter" },
+  "kyThuat": [
+    {
+      "id": "doc-chong",
+      "ten": "Chồng Thửa",
+      "aliases": [
+        "Đọc Chồng"
+      ],
+      "firstNamedChapter": 17,
+      "canonicalFromChapter": 131
+    }
+  ],
+  "highlightTechniques": {
+    "fromChapter": 131,
+    "mode": "first-per-chapter"
+  },
   "id": "ho-khau-cua-nguoi-chua-sinh",
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
   "nhanVat": [
@@ -190,6 +203,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 128–132, chương 146–150",
       "suKien": "Thoa giữ riêng câu hỏi chưa được trả đủ về giờ đổi; Túc sửa giới hạn trợ giúp và nhận việc bỏ hẹn. Kiểm bản hiện hành tại đầu mối rà, Duyên tự nhận kết quả, không tái dùng lời đã rút. Định chọn hỏi hướng dẫn hỗ trợ hữu hạn, chưa giao quyền đại diện."
+    },
+    {
+      "moc": "Ngày 135–136, chương 151–155",
+      "suKien": "Định tự hỏi hướng dẫn công khai, tách trợ giúp khỏi ký thay; thử đường có điểm dừng, chưa tự về một mình. Túc giữ buổi đọc; bàn giao công vụ dừng sửa nguồn phân ca cũ và được kiểm độc lập."
+    },
+    {
+      "moc": "Ngày 137–141, chương 156–160",
+      "suKien": "Định giữ sinh hoạt riêng, xin và nhận bản trích liên hệ cá nhân; thử phân giấy chờ với giấy đã làm. Tự nộp câu hỏi về nhận thư khi vắng nhà, chưa đổi địa chỉ hay chọn người đại diện; câu trả lời còn chờ."
     }
   ],
   "quanHe": [
@@ -1248,5 +1269,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Nhà của người lưu trữ",
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Tiếng chuông ở đầu ngõ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Phần chữ không cần người ký hộ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Dừng trước cửa tiệm đã che",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Nồi đậu không dành cho buổi hẹn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Người nhận ca đọc từ dòng đầu",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Chiếc rèm ông tự chọn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Địa chỉ dưới nét gạch",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Bản trích không mở ngăn niêm",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Phong bì thử không có người nhận hộ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Giấy nhận mang về đúng cửa",
+        "arc": "arc-06"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
