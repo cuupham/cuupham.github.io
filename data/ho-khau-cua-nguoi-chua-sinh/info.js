@@ -347,6 +347,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 325–329, chương 351–355",
       "suKien": "Nghi tự hỏi rồi nộp phạm vi đối dòng tiền nước căn gác; phân biệt tổng đồng hồ với phần góp, nhận chấp thuận cập nhật hữu hạn, chưa kiểm bản thu. Định nhận hướng dẫn và tự giữ lời nhờ chưa gửi; Túc thử vách sách, giữ lối đi an toàn."
+    },
+    {
+      "moc": "Ngày 330–334, chương 356–360",
+      "suKien": "Kiểm bản sửa tiền nước và phần trả thực tế của Nghi, không đổi chủ đồng hồ hay nối suất dự kiến. Định tự chọn nhờ Bách trong phạm vi một thông báo, được ghi nhận và giao tin có hỗ trợ; vẫn cần trợ giúp đường đi và đại diện về sau. Khép tập 12, hướng dẫn nội bộ cư trú thật giữ các đường xét riêng, ngân sách nhiều năm còn chờ."
     }
   ],
   "quanHe": [
@@ -2681,8 +2685,38 @@ export const STORY_INFO = {
         "soChuong": 355,
         "tieuDe": "Phần đổi có người chịu trách nhiệm",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Giấc ngủ sau lượt ký",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Bữa trưa không còn chỗ cho chữ tiện",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Tờ hướng dẫn thiếu một lối vào",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Khoảng nhận được viết thành dòng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Người ở đây tự nhận",
+        "arc": "arc-12"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
