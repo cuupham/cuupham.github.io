@@ -63,6 +63,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 5, chương 16–20",
       "suKien": "Đầu dò mắc mép máng, tổ ga gỡ theo lối bảo dưỡng; trả máy nguyên sau kiểm, chỉ có dữ liệu đường đi-về phía ga; đoàn chuyển nội bộ tới đường bảo dưỡng trong chế độ kéo cũ, chia chỗ nghỉ giữa tàu và khu chờ đủ 800 người; lương thực ba ngày đã cấp hết, sáng ngày 6 cần thương lượng việc đổi bữa và bến"
+    },
+    {
+      "moc": "Ngày 6, chương 21–25",
+      "suKien": "Nhóm tự nguyện ký ứng đủ bữa sáng, trả hết bằng công kho thực nhận; lưu đường bảo dưỡng tới hết ngày 7 có phí điện; mua bản thiết kế cũ, xin chẩn đoán đầu nhận, chưa có trả lời hay phép chạy tuyến phụ"
+    },
+    {
+      "moc": "Ngày 7, chương 26–30",
+      "suKien": "Đầu nhận trả lời chẩn đoán hiện tại, chưa có tiếp nhận khách; tổ ga đo giới hạn tiếp cận và lắp thanh dẫn dây kiểm phía này cổng; đoàn chọn khảo sát hành lang từng bước không người, lượt đầu dừng trước cổng; lưu bến tới hết ngày 8 có công/phí điện, ca điện cổng và phép vận chuyển còn chờ"
     }
   ],
   "quanHe": [
@@ -295,9 +303,69 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Bản đồ có đường quay về",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Bữa sáng chưa có trong hợp đồng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Phần mềm ở đáy nồi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Ngày ghi trên bản vẽ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Chiếc bánh xe đứng lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Dòng nợ được gạch",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Một câu trả lời không có giọng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Người không giơ tay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Vạch dừng trước cổng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Hai tên ở hai dòng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Hành lang còn lối trở lại",
+        "arc": "arc-01"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   },
   "trangThai": TRANG_THAI.DANG_RA
 };
