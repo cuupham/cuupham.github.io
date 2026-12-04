@@ -279,6 +279,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 161–164, chương 306–310",
       "suKien": "Sau ca dừng, giữ bữa và quyền không góp; Lụa chọn mượn dụng cụ đúng lượt, yêu cầu dụng cụ cũ vẫn chờ. Phía quản xác nhận chế độ/lối dịch vụ, phạm vi và giá phần đo còn lại được đối, tiền thực có trả bổ sung theo biên rồi mới đặt ca mới. Trước hạn 162, hai nơi trả kỳ bến/phòng, nguồn, nước, bữa/chăm nom riêng tới hết 166. Ca 163 kiểm máy và trạng thái, phát hiện thiếu mục đọc lại trong phiếu, tổ sửa nhận dạng trước đo; mẫu đúng vị trí/thời gian/chế độ được đọc đạt giới hạn khí của lượt đo đó, chưa cư trú. Bản báo 164 giữ giới hạn trước kết quả; chỉ nhận câu hỏi phạm vi bức xạ và nước, chưa đặt thêm, cư trú thử giữ ở mốc 330. Tín giữ giờ nghỉ, An giữ lớp và địa chỉ tự chọn; 798 người trên chín toa đứng bến cùng An–Lụa ở phòng, dự phòng 236,44 kg không đổi; kết thúc 420 giữ nguyên."
+    },
+    {
+      "moc": "Ngày 165–168, chương 311–315",
+      "suKien": "Đối phạm vi bức xạ theo điểm, giờ và cấu hình, không nhận thay kết luận ở lâu. Lụa nhận rồi trả lượt kìm đúng hạn, dừng phần chốt cần lực; yêu cầu dụng cụ cũ riêng vẫn chờ. An được duyệt đổi lịch có giám sát, giữ giờ đọc. Trước hạn 166, hai nơi trả bến và phòng cùng sinh hoạt, chăm nom riêng tới hết 170 từ tiền thực có, hỗ trợ và góp đã nhận; chỉ sau đó chọn quỹ và trả ca bức xạ. Ca 167 gặp giá chứa chắn điểm, dừng trước đo; tổ kho có quyền dời, phía quản và tổ đối lại cấu hình rồi đo đúng điểm. Bản cấp 168 xác nhận các điểm trong giới hạn lượt khảo sát, không đủ kết luận cư trú dài; công khép, hỏi phạm vi thời gian chưa đặt. Đoàn 800 người, 798 trên chín toa đứng bến và An–Lụa ở phòng, dự phòng 236,44 kg không đổi."
     }
   ],
   "quanHe": [
@@ -2321,6 +2325,36 @@ export const STORY_INFO = {
         "id": "chuong-310",
         "soChuong": 310,
         "tieuDe": "Phần sau của câu đạt",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Chỗ trống sau lớp vách",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Một lượt mượn đủ ngắn",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Kỳ ở nằm ngoài giá khảo sát",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Dấu tròn phía sau giá chứa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Một buổi sáng không thay cho nhiều tháng",
         "arc": "arc-11"
       }
     ],
