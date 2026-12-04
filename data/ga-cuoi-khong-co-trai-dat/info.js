@@ -139,6 +139,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 49–50, chương 111–115",
       "suKien": "Xác nhận nhánh cũ tắt vĩnh viễn, trả nguồn chờ, nước và bữa tới hết ngày 52. Bàn cũ khép ngày 52; đoàn trả phí xét lịch có điều kiện, đối đủ trang hàng và giữ rõ phần đường chưa khảo sát. An tự nhận buổi học giám sát; chưa có chuyến tàu mới hay quyền cư trú."
+    },
+    {
+      "moc": "Ngày 51–52, chương 116–120",
+      "suKien": "Sửa lịch hồi đáp thiếu giờ, nhận rõ trách nhiệm bàn kế và kiểm lại chuỗi báo giữ; trả sinh hoạt hữu hạn tới hết ngày 55 trước hạn cũ. Hai bàn bàn giao danh mục và xác nhận ca xét kế hoạch khảo sát ngày 54 trước khi bàn cũ khép; không khôi phục cổng cũ, chưa cấp chuyển tàu hay chứng nhận định cư."
     }
   ],
   "quanHe": [
@@ -963,8 +967,38 @@ export const STORY_INFO = {
         "soChuong": 115,
         "tieuDe": "Ô trắng trên sơ đồ",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Bữa sáng trước lời hồi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Giờ hẹn thiếu một đầu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Người nhận khoảng giữa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Ba đêm có giá",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Lịch còn người mở",
+        "arc": "arc-04"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
