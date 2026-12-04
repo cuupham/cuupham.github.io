@@ -383,6 +383,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 370–373, chương 396–400; chương 399 hồi về tối ngày 369",
       "suKien": "Kiểm độc lập xác nhận một khoản đã gỡ tại nguồn và sửa đường xuất cũ; công khai kết quả đúng phạm vi. Túc dự hướng dẫn riêng và giữ lựa chọn đọc trước khi nộp. Dự thảo sổ cư trú sửa điều kiện bắt buộc suất tương lai, mới được nhận để xét; Định hỏi người có thể nhận một phạm vi hữu hạn, chưa được cấp đại diện."
+    },
+    {
+      "moc": "Ngày 375–379, chương 401–405",
+      "suKien": "401 chuyển tiếp+đầu báo chậm;402 Túc tự xin hướng dẫn riêng/chưa nộp;403 thử nối số cũ+thiếu chứng cứ/kiểm độc lập;404 Định đi hỏi có hỗ trợ hai đầu/chưa đại diện;405 quy chế cư trú thật BAN HÀNH/hiệu lực+lịch mở có điều kiện/triển khai chưa xong."
     }
   ],
   "quanHe": [
@@ -3000,6 +3004,36 @@ export const STORY_INFO = {
         "id": "chuong-400",
         "soChuong": 400,
         "tieuDe": "Một dòng ra khỏi khoản vay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Ngày có hiệu lực còn để trắng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Không phải mỗi trang đều là lời đồng ý",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Dòng chuyển tiếp không được làm mất lượt",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Chuyến đi không có chữ nhận thay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Chữ ký không mở cửa trước người trực",
         "arc": "arc-14"
       }
     ],
