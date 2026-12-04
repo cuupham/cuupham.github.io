@@ -367,6 +367,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 350–354, chương 376–380",
       "suKien": "Chuẩn bị phương án nguồn nhiều năm từ việc tùy chọn chưa cam kết, giữ nghĩa vụ an toàn và công đã làm. Đối chi phí bảo trì, lịch tiền và điều kiện giám sát; hồ sơ phương án được nhận để thẩm tra, chưa cấp tiền hay hủy ràng buộc. Túc bọc sách bằng khoản riêng, Định tự theo câu hỏi."
+    },
+    {
+      "moc": "Ngày 355–359, chương 381–385",
+      "suKien": "Thẩm tra số dư và thời điểm nguồn; tách người lập với người kiểm, dừng lịch cũ gửi nhầm và xác nhận bản thay tại đầu nhận. Khung ngân sách nhiều năm cùng điều chỉnh năm đầu và phân công giám sát được quyết định; thi hành và gỡ quyền bảo đảm còn chờ. Túc giữ câu hỏi trường riêng."
+    },
+    {
+      "moc": "Ngày 360–364, chương 386–390",
+      "suKien": "Thông báo việc tùy chọn bị hoãn, kiểm bản công khai và điều kiện giám sát; diễn tập đối nguồn bắt lỗi coi dịch vụ đã trả là quyền đã gỡ. Bàn giao đúng bộ nguồn nhiều năm và cơ chế giám sát để triển khai, chưa hủy khoản vay tương lai. Định tự gửi yêu cầu liên hệ hữu hạn mới, chưa được chấp thuận."
     }
   ],
   "quanHe": [
@@ -2858,8 +2866,68 @@ export const STORY_INFO = {
         "soChuong": 380,
         "tieuDe": "Nơi nhận phương án, người chờ bữa tối",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Số dư không đi trước mùa mưa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Người lập bảng không giữ cả hai dấu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Tờ lịch cũ ở đầu nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Chiếc cúc chưa cần chị khâu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Quyết định có phần chưa được chi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Bóng mát chưa dựng ở sân chờ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Bản công khai để được hỏi lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Định giữ tờ trả lời của mình",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Hai đầu đã nhận, một quyền chưa rời sổ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Bàn giao qua mùa thanh toán",
+        "arc": "arc-13"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
