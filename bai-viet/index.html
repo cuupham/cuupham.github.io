@@ -61,6 +61,23 @@
   <main class="shell articles-page" data-reveal>
     <h1>Bài viết<span>.</span></h1>
     <p class="articles-intro">Các bài viết của Tobirift: hướng dẫn dùng web và những ghi chép khác sẽ dần xuất hiện thêm.</p>
+    <div class="article-library-controls" hidden>
+      <div class="article-library-search" role="search">
+        <label class="sr-only" for="article-search">Tìm bài viết</label>
+        <input id="article-search" type="search" placeholder="Tìm bài viết…" autocomplete="off">
+      </div>
+      <div class="article-library-options">
+        <div class="article-library-filters" role="group" aria-label="Chuyên mục"></div>
+        <label class="article-library-sort">Sắp xếp
+          <select id="article-sort">
+            <option value="newest">Mới nhất</option>
+            <option value="oldest">Cũ nhất</option>
+            <option value="title">A–Z</option>
+          </select>
+        </label>
+      </div>
+      <p class="article-library-results" role="status"></p>
+    </div>
     <ul class="article-list">
       <li><a class="card article-card" href="/bai-viet/bai-viet.html?bai=chon-o-di-mua">
         <span class="article-card-body">
@@ -108,7 +125,7 @@
         <span class="article-card-body">
           <span class="article-card-title">Nấu cơm tối trong 30 phút sau giờ làm</span>
           <span class="article-card-meta"><time datetime="2026-12-03">03/12/2026</time> · Đời sống</span>
-          <span class="article-card-excerpt">Nấu bữa cơm tối ba món trong khoảng 25–30 phút bằng cách sơ chế song song. Xem thứ tự hấp đậu hũ trứng, nấu canh và xào bò, cùng cách chuẩn bị sẵn cho những tối bận.</span>
+          <span class="article-card-excerpt">Ba món dưới đây mất khoảng 25–30 phút nếu cơm đã chín hoặc kịp chín song song. Xem thứ tự hấp đậu hũ trứng, nấu canh và xào bò, cùng cách chuẩn bị sẵn cho những tối bận.</span>
         </span>
       </a></li>
       <li><a class="card article-card" href="/bai-viet/bai-viet.html?bai=choi-sudoku-tren-tobirift">
@@ -540,7 +557,7 @@
       </a></li>
       <li><a class="card article-card" href="/bai-viet/bai-viet.html?bai=tin-cong-nghe-cuoi-thang-12">
         <span class="article-card-body">
-          <span class="article-card-title">Tin công nghệ cuối tháng 12: AI, chip và ứng dụng</span>
+          <span class="article-card-title">Tin công nghệ 30/11–01/12: Clipstral, chip AMD và ứng dụng</span>
           <span class="article-card-meta"><time datetime="2026-12-02">02/12/2026</time> · Tin tức &amp; xu hướng</span>
           <span class="article-card-excerpt">Mistral mở trọng số Clipstral để tìm ảnh và video. Waymo chọn chip AMD, Amazon ra mắt eero Enterprise và djay Pro 6 thêm TrackSense.</span>
         </span>
@@ -596,7 +613,7 @@
       </a></li>
       <li><a class="card article-card" href="/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12">
         <span class="article-card-body">
-          <span class="article-card-title">Tin công nghệ giữa tháng 12</span>
+          <span class="article-card-title">Tin công nghệ 01–02/12: Amazon Ergo, bộ nhớ robot và Google Favorites</span>
           <span class="article-card-meta"><time datetime="2026-12-02">02/12/2026</time> · Tin tức &amp; xu hướng</span>
           <span class="article-card-excerpt">Bản tin ngày 2/12 điểm qua mô hình Ergo của Amazon, bộ nhớ cho robot của MIT và Carnegie Mellon, cùng mục Yêu thích mới của Google.</span>
         </span>
@@ -687,9 +704,9 @@
       </a></li>
       <li><a class="card article-card" href="/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra">
         <span class="article-card-body">
-          <span class="article-card-title">Tobirift cập nhật gì mới? Cách theo dõi truyện đang ra</span>
+          <span class="article-card-title">Cách theo dõi truyện đang ra trên Tobirift</span>
           <span class="article-card-meta"><time datetime="2026-12-02">02/12/2026</time> · Tin Tobirift</span>
-          <span class="article-card-excerpt">Học Viện Muối Đen có chương 411–420 trong tập 14. Xem ngày cập nhật trong kho truyện và đọc tiếp từ chỗ trình duyệt đã lưu.</span>
+          <span class="article-card-excerpt">Trong Kho truyện, chọn 'Đang ra' để xem các truyện còn cập nhật. Mở thẻ Hộ Khẩu Của Người Chưa Sinh và xem dòng 'Cập nhật khung' cùng số chương hiện có.</span>
         </span>
       </a></li>
       <li><a class="card article-card" href="/bai-viet/bai-viet.html?bai=lam-viec-tap-trung">

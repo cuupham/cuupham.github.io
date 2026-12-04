@@ -91,7 +91,10 @@ function hasClass(attrs, name) {
 
 async function checkTotals() {
   const { ARTICLES, loadArticleBody } = await import('../data/articles.js');
+  const { ARTICLE_META } = await import('../data/article-meta.js');
   const { STORY_OVERVIEW } = await import('../data/story-overview.js');
+  assert.deepEqual(ARTICLE_META, ARTICLES.map(({ id, title, date, category, excerpt, href }) =>
+    ({ id, title, date, category, excerpt, href })), 'Article index metadata must match ARTICLES in registry order');
   const { storyCount, chapterTotal } = STORY_OVERVIEW;
   const home = stripNonContent(readFileSync(join(root, 'index.html'), 'utf8'));
   const storyGateway = 'index.html: story gateway';
