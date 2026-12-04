@@ -255,6 +255,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 189–193, chương 216–220",
       "suKien": "Nhận lịch đổi buổi của Vân nhưng chưa đối hoàn tiền; phát đủ tài liệu đào tạo đã hẹn. Kiểm căn cứ điều chỉnh với khối lượng thực, tách khoản phải trả và khoản phải hoàn; nhận quyết định lựa chọn đợt ứng cũ có phương án chờ và trì hoãn khoản khác. Công bố kết quả hẹp được duyệt, chưa có nguồn kỳ mới hay tổng kiểm toán thành phố."
+    },
+    {
+      "moc": "Ngày 194–198, chương 221–225",
+      "suKien": "Đối tiền hoàn đã vào đúng khoản ứng cũ, chưa chuyển thành nguồn mới. Vân tự nhận kết quả đối hai khoản, chờ quyết định hoàn. Giữ lịch sơn an toàn, trình hai phương án kỳ tới kèm chi sửa tủ và nhận xét trước mốc chuẩn bị; chưa có lệnh chi. Túc tự giữ đường hỏi trường và buổi đọc ở nhà."
     }
   ],
   "quanHe": [
@@ -1750,6 +1754,36 @@ export const STORY_INFO = {
         "id": "chuong-220",
         "soChuong": 220,
         "tieuDe": "Chỗ trống để hỏi kỳ sau",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Tiền về đúng ngăn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Người tự kéo ghế ở bàn đối",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Lớp sơn không thể chờ thêm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Chỗ ngồi bên cửa sổ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Hai đường trên cùng một tờ trình",
         "arc": "arc-08"
       }
     ],
