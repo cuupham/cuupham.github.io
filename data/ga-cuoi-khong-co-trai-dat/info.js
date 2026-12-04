@@ -95,6 +95,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 18–20, chương 56–60",
       "suKien": "Đối lõi và đo xác nhận lọc đang dùng quá sức cản; dùng bộ dự phòng tương thích thay sau cô lập, sửa đệm trước thử tải. Khí tàu đạt giới hạn kiểm cho chặng kế theo điều kiện ghi, mất bộ lọc dự phòng đã đưa vào dùng; lõi cũ không còn dùng. Bên nhận chỉ mở phương án dùng ban ngày giới hạn, nước có đầu cấp/thu; chưa chuyển người hay tàu qua cổng."
+    },
+    {
+      "moc": "Ngày 21–24, chương 61–65",
+      "suKien": "Giữ sinh hoạt có phí tới hết ngày 26; xem toa công vụ bỏ tuyến, chưa nhận tài sản. Tổ ga dùng bộ kéo độc lập đưa toa về đường kiểm riêng sau một lần dừng do mẩu chèn; chưa ghép đoàn, chưa kiểm phanh đạt, 800 người và tám toa không đổi."
     }
   ],
   "quanHe": [
@@ -578,5 +582,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Những toa không cùng nhịp",
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Giá của một đường trống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Hai lỗ bắt trên vách",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Ngăn kéo chưa có chủ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Trước khi tháo chiếc chèn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Bánh xe qua vạch cũ",
+        "arc": "arc-03"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
