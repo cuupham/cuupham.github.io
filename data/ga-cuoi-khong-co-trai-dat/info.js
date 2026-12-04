@@ -79,6 +79,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 9–11, chương 36–40",
       "suKien": "Tổ ga sửa và thử lại nhánh đạt mức kiểm, chưa cấp ca chuyển. Bên quản đầu nhận nhận bàn khảo sát không người, không nhận khách hay bảo đảm thu hồi máy; bỏ phương án dây qua cổng. Đoàn giữ cáp dự phòng, kiếm phí kiểm máy tại bến, chấp nhận mất khung điện sớm vì thiếu kế hoạch và điện lượt về; hẹn kiểm sáng ngày 12, bến và sinh hoạt nối hữu hạn tới hết ngày 12, chưa máy hay hành khách nào qua cổng."
+    },
+    {
+      "moc": "Ngày 12–13, chương 41–45",
+      "suKien": "Kiểm máy tại sân: dừng mất điều khiển, thử lịch trình lưu sẵn; đầu nhận xác nhận ô sàn gần, bỏ lối quay cũ có giá vật tư. Đoàn trả lượt thử tiếp bằng công thực nhận, thử đủ đường quay và điểm dừng vật cản; chưa đặt ca cổng, tiền góp giữ theo tên, sinh hoạt đã trả tới hết ngày 13."
+    },
+    {
+      "moc": "Ngày 14–15, chương 46–50",
+      "suKien": "Lượt khảo sát không người qua và về ngày 14 với điện về giữ riêng, máy trả nguyên sau kiểm; dữ liệu chỉ chứng minh ô sàn gần và quay về. Phía nhận chưa mở khu lưu trú, cần kiểm khí và phân bổ nước; đoàn trả bến tới hết ngày 15, lập yêu cầu tiếp nhận theo giai đoạn, chưa người hay toa nào qua cổng."
     }
   ],
   "quanHe": [
@@ -438,6 +446,66 @@ export const STORY_INFO = {
         "id": "chuong-40",
         "soChuong": 40,
         "tieuDe": "Sáng mai chỉ tới sân kiểm",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-41",
+        "soChuong": 41,
+        "tieuDe": "Bánh xe trước miếng giẻ đỏ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-42",
+        "soChuong": 42,
+        "tieuDe": "Chiếc ghế cạnh cửa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-43",
+        "soChuong": 43,
+        "tieuDe": "Ô sàn bị gạch",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-44",
+        "soChuong": 44,
+        "tieuDe": "Khoản công chưa nhận",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-45",
+        "soChuong": 45,
+        "tieuDe": "Đường quay trong vạch",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Lượt về đã giữ điện",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Bụi trong hộp ghi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Căn phòng chưa mở cửa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Tên người nhận nước",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Một ô sáng phía bên kia",
         "arc": "arc-02"
       }
     ],
