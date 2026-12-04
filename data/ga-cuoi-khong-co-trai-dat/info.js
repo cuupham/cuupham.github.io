@@ -147,6 +147,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 53–55, chương 121–125",
       "suKien": "Đối nguồn sơ đồ, nhận phạm vi quan sát đầu đoạn ra từ lối công vụ đã kiểm; công kho thực nhận và phần góp tự chọn trả một lượt xe camera ga. Dừng khi mốc thứ hai bị che, thu hồi máy nguyên; chưa xác định hướng biển, chưa chuyển người hay tàu, chưa đặt lượt bổ sung."
+    },
+    {
+      "moc": "Ngày 55–57, chương 126–130",
+      "suKien": "Gia hạn nguồn, nước và bữa có phí tới hết ngày 59; ga kiểm chân giá, đối biên chuyển biển và hai mốc cố định, khép sai lệch bản lưu. Bàn kế nhận bản đầu đoạn có giới hạn, chuyển yêu cầu khảo sát phần ray khuất để cập nhật ngày 58; chưa thuê lượt máy mới hay cấp phép chuyển tàu, chưa có quyền định cư."
     }
   ],
   "quanHe": [
@@ -1037,6 +1041,36 @@ export const STORY_INFO = {
         "id": "chuong-125",
         "soChuong": 125,
         "tieuDe": "Vạch trắng sau giá đỡ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Hai bữa không phải tiền thừa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Dưới chân tấm biển",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Chỗ ký trên bài tập",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Hai điểm không đi theo giá",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Chỗ dừng vẽ bằng nét liền",
         "arc": "arc-05"
       }
     ],
