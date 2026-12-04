@@ -243,6 +243,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 132–135, chương 261–265",
       "suKien": "Kết quả mẫu đạt chỉ tiêu đã hỏi, không phải nghiệm thu đệm; chuyển đủ hồ sơ tới bên xét. Trả phần còn lại 39,64 kg về kho trước hạn giữ 133, tổng dự phòng 239,64 kg. Đoàn thanh toán bến và sinh hoạt từ nguồn thực tới hết 136 trước hạn 133. Bên có thẩm quyền chốt bốn đệm và văn bản đồng ý nhận thay riêng toàn bộ nghĩa vụ tổ nước nếu đúng quy cách, nghiệm thu và kho được ủy nhiệm nhận thật. Sau đối nhu cầu sửa và giá chế tạo, kiểm, giao riêng, nhóm cấp tối đa 3,2 kg đúng khối thứ ba; năm khối khác nguyên, phần còn lại phải trả; ý kiến giữ nguyên còn ghi. Thanh toán chuẩn bị từ quỹ vật tư riêng, công chưa làm và tiền giao giữ riêng; chưa chế tạo hay trả nợ. An giữ giờ học, không nhận ca thêm; Lụa nhận bản sao dụng cụ nhưng chưa được trả dụng cụ, giữ nghỉ và yêu cầu riêng."
+    },
+    {
+      "moc": "Ngày 136–139, chương 266–270",
+      "suKien": "Đối khối và giới hạn trước nhận xưởng; nhóm sửa lỗi lệnh ghi chung phôi thành đúng khối trước ký giao, sau đó xưởng làm bốn đệm theo quy cách. Công kiểm phát hiện một mép chưa đạt, xưởng sửa trong lượng đã cấp rồi kiểm lại toàn bộ đạt, không lấy thêm phôi. Cấp thực 3,2 kg: bốn thành phẩm tổng 2,6 kg; hao 0,6 kg bàn giao phế liệu riêng, không tính dự phòng. Phần khối còn 36,44 kg trả kho sau đo và đánh dấu; năm khối 200 kg nguyên, dự phòng còn 236,44 kg. Thanh toán công chế tạo/kiểm thực hiện, chuẩn bị không tính hai lần. Trước hạn 136 đoàn trả bến và sinh hoạt tới hết 139; An và Lụa xét nguồn riêng, trả phòng, sinh hoạt và chăm nom tới hết 142. Đặt và trả chặng giao riêng tại cảng; dừng khi chứng từ thiếu tư cách nhận thay, sửa bởi người có quyền trước chuyển. Ngày 139 kho được ủy nhiệm kiểm và nhận đủ bốn đệm thật cùng hồ sơ, biên đúng nghĩa vụ, tổ nước xác nhận khép riêng nợ tổ nước. Các món nôi, bơm, hộp thuốc, dụng cụ cá nhân còn nguyên nghĩa vụ. Tàu đứng bến, không lượt chạy mới, An không về tàu. Nhận thông báo nơi giữ hồ sơ nguồn gói tín hiệu đã tìm thấy mục bàn giao, chưa đọc hay xác nhận nội dung, chuyển điều tra 271–300."
     }
   ],
   "quanHe": [
@@ -2002,8 +2006,38 @@ export const STORY_INFO = {
         "soChuong": 265,
         "tieuDe": "Chữ ký không lấy hết kho",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Không phải khối nào cũng được",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Món canh không đợi thư",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Cạnh chưa qua được kiểm",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Chỗ trống sau sáu lớp bọc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Bốn chiếc đã sang tay",
+        "arc": "arc-09"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
