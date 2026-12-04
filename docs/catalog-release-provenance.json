@@ -76,6 +76,13 @@
       "data/doi-tuan-hanh-so-khong/info.js"
     ]
   },
+  "ga-cuoi-khong-co-trai-dat": {
+    "commit": "bd401a6d37a53bc999f26a2dfa40284b25b397d2",
+    "releasedAt": "2026-12-04",
+    "paths": [
+      "data/ga-cuoi-khong-co-trai-dat/info.js"
+    ]
+  },
   "dem-tien": {
     "commit": "f58429a2ff349390975db95db113b6df9c810639",
     "releasedAt": "2026-12-03T08:01:41+00:00",

@@ -1,6 +1,10 @@
 import { mountCollection, normalize } from './engine.js';
 // Category/search/sort controls use collection metadata and share the same lifecycle.
 export async function mountLibrary(config, { controls, search, sort, filters, results }) {
+  // A page can load a library script without library markup (404.html loads
+  // articles.js): with no list or controls there is nothing to mount, so
+  // return instead of throwing on the missing elements.
+  if (!document.querySelector(config.list) || !controls || !search || !sort || !filters) return null;
   let category = '';
   const catalog = await mountCollection(config, {
     results,

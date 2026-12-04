@@ -25,7 +25,16 @@ const mimeTypes = {
   '.wav': 'audio/wav',
 };
 
-createServer(async (request, response) => {
+const server = createServer(async (request, response) => {
+  // A browser that navigates away mid-download aborts the socket. Without
+  // these guards the resulting stream 'error' is unhandled and kills the
+  // process (L1-P2-8: the suite server died near the end of a long parallel
+  // run, and the tail failed with ERR_CONNECTION_REFUSED). Swallowing the
+  // socket error keeps the server alive; the pipeline catch below still
+  // reports genuine streaming failures.
+  request.on('error', () => {});
+  response.on('error', () => {});
+
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     response.writeHead(405, { Allow: 'GET, HEAD' }).end();
     return;
@@ -64,4 +73,11 @@ createServer(async (request, response) => {
   await pipeline(createReadStream(file), response).catch(error => {
     if (!request.destroyed) console.error(error);
   });
-}).listen(Number(process.env.TOBIRIFT_TEST_PORT ?? 4173), '127.0.0.1');
+});
+
+// A malformed request line must not kill the server either.
+server.on('clientError', (error, socket) => {
+  socket.end('HTTP/1.1 400 Bad Request\r\n\r\n');
+});
+
+server.listen(Number(process.env.TOBIRIFT_TEST_PORT ?? 4173), '127.0.0.1');

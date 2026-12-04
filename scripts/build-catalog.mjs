@@ -1,8 +1,40 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-import { COLLECTIONS } from '../src/features/catalog/collections.js';
-import { sortedItems } from '../src/features/catalog/engine.js';
-import { articleMarkup } from '../src/features/catalog/article-card.js';
-import { STORY_OVERVIEW } from '../data/story-overview.js';
+import { STORIES } from '../data/stories.js';
+import { layCacTap } from '../src/features/novel/story-data.js';
+
+// Story-meta regeneration (L1-P1-4) must run BEFORE anything that imports
+// data/story-overview.js: the overview reads chapter counts from the
+// generated data/story-meta.js instead of loading every info.js, and the
+// article modules (via COLLECTIONS -> ARTICLE_META -> ARTICLES) import the
+// overview themselves — so COLLECTIONS, articleMarkup and STORY_OVERVIEW
+// are all imported dynamically below, after the meta file is fresh.
+const metaPath = new URL('../data/story-meta.js', import.meta.url);
+const chapters = {};
+for (const { id } of STORIES) {
+  const { STORY_INFO } = await import(`../data/${id}/info.js`);
+  chapters[id] = layCacTap(STORY_INFO).reduce((total, tap) => total + tap.cacChuong.length, 0);
+}
+const meta = `// GENERATED — do not edit by hand. Regenerate with: npm run build:catalog
+// Lightweight per-story chapter counts (no chapter lists). The homepage and
+// the story library read counts from here instead of loading every
+// data/<id>/info.js; check-site asserts these counts equal the info.js
+// chapter-list lengths, so a new chapter without a rebuild fails loudly.
+export const STORY_CHAPTERS = ${JSON.stringify(chapters, null, 2)};
+`;
+const checkOnly = process.argv.includes('--check');
+if (checkOnly) {
+  if (readFileSync(metaPath, 'utf8') !== meta) {
+    throw new Error('Stale story meta: npm run build:catalog');
+  }
+} else {
+  writeFileSync(metaPath, meta);
+}
+console.log(`Story meta: ${STORIES.length} stories, ${Object.values(chapters).reduce((a, b) => a + b, 0)} chapters`);
+
+const { COLLECTIONS } = await import('../src/features/catalog/collections.js');
+const { sortedItems } = await import('../src/features/catalog/engine.js');
+const { articleMarkup } = await import('../src/features/catalog/article-card.js');
+const { STORY_OVERVIEW } = await import('../data/story-overview.js');
 const path = new URL('../bai-viet/index.html', import.meta.url);
 const html = readFileSync(path, 'utf8');
 const config = COLLECTIONS.articles;
@@ -14,7 +46,7 @@ const output = `<!-- catalog-static:start -->
     </noscript>
     <!-- catalog-static:end -->`;
 const next = html.replace(/<!-- catalog-static:start -->[\s\S]*?<!-- catalog-static:end -->/, output);
-if (process.argv.includes('--check')) {
+if (checkOnly) {
   if (next !== html) throw new Error('Stale article fallback: npm run build:catalog');
 } else writeFileSync(path, next);
 console.log(`Article fallback: ${items.length} records, page size ${config.pageSize}`);
@@ -24,6 +56,6 @@ const storyPath = new URL('../truyen/index.html', import.meta.url);
 const storyHTML = readFileSync(storyPath, 'utf8');
 const description = `Khám phá ${COLLECTIONS.stories.source.length} truyện với ${STORY_OVERVIEW.chapterTotal} chương trên Tobirift. Tìm truyện theo tên và lọc theo trạng thái.`;
 const storyNext = storyHTML.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g, `$1${description}$2`);
-if (process.argv.includes('--check')) {
+if (checkOnly) {
   if (storyNext !== storyHTML) throw new Error('Stale story SEO totals: npm run build:catalog');
 } else writeFileSync(storyPath, storyNext);

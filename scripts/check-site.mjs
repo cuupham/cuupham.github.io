@@ -24,6 +24,8 @@ async function checkRegistry() {
   assert.equal(new Set(ids).size, STORIES.length, 'Duplicate story IDs in the registry');
 
   const infos = new Map();
+  const { STORY_CHAPTERS } = await import('../data/story-meta.js');
+  const { layCacTap } = await import('../src/features/novel/story-data.js');
   for (const story of STORIES) {
     const { STORY_INFO } = await import(`../data/${story.id}/info.js`);
     const taps = Object.keys(STORY_INFO).filter(key => key.startsWith('tap'))
@@ -31,7 +33,15 @@ async function checkRegistry() {
     assert.deepEqual(taps.sort(), [...story.cacTap].sort(), `${story.id}: volume IDs differ`);
     await validateStoryTechniques(root, story.id, STORY_INFO);
     infos.set(story.id, STORY_INFO);
+    // L1-P1-4: the generated story meta must match the live chapter lists,
+    // so the homepage/library counts read from it cannot drift from info.js.
+    const liveCount = layCacTap(STORY_INFO)
+      .reduce((total, tap) => total + tap.cacChuong.length, 0);
+    assert.equal(STORY_CHAPTERS[story.id], liveCount,
+      `${story.id}: STORY_CHAPTERS ${STORY_CHAPTERS[story.id]} != info.js ${liveCount} (npm run build:catalog)`);
   }
+  assert.deepEqual(Object.keys(STORY_CHAPTERS).sort(), ids.toSorted(),
+    'STORY_CHAPTERS IDs must match the stories registry');
   return { infos };
 }
 
@@ -170,6 +180,47 @@ async function checkTotals() {
     `${ogDescriptionLabel}: expected ${storyCount} truyện followed by ${chapterTotal} chương`);
 }
 
+// L3-P2-08: the 6-line critical inline <style> block (theme flash guard) is
+// duplicated verbatim across the HTML files. It stays duplicated by design,
+// but every copy must match this one canonical copy byte-for-byte, so a
+// background/theme change in one place cannot silently drift from the rest.
+const CRITICAL_STYLE = `
+    html { background: #f5f7fb; color-scheme: light; }
+    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #0e1626; }
+    }
+  `;
+
+function htmlFiles(dir) {
+  const found = [];
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    if (entry.isDirectory()) {
+      if (['node_modules', '.git', 'tests'].includes(entry.name)) continue;
+      found.push(...htmlFiles(join(dir, entry.name)));
+    } else if (entry.isFile() && entry.name.endsWith('.html')) {
+      found.push(join(dir, entry.name));
+    }
+  }
+  return found;
+}
+
+async function checkCriticalStyle() {
+  const files = htmlFiles(root);
+  let checked = 0;
+  for (const path of files) {
+    const html = readFileSync(path, 'utf8');
+    for (const [, block] of html.matchAll(/<style>([\s\S]*?)<\/style>/g)) {
+      if (!block.includes('html { background: #f5f7fb')) continue;
+      checked += 1;
+      assert.equal(block, CRITICAL_STYLE,
+        `${path}: critical <style> block differs from the canonical copy`);
+    }
+  }
+  assert.ok(checked > 0, 'Critical <style> block not found in any HTML file');
+  return checked;
+}
+
 async function checkRelations(infos) {
   const { parseRelation } = await import('../src/features/novel/relations.js');
   for (const [id, info] of infos) {
@@ -196,6 +247,10 @@ async function marked(paragraphs, names = []) {
 async function main() {
   const { infos } = await check('Story registry and volumes', checkRegistry);
   await check('Home, story index, and overview totals', checkTotals);
+  await check('Critical inline style block', async () => {
+    const checked = await checkCriticalStyle();
+    console.log(`Critical <style> block: ${checked} copies match the canonical copy`);
+  });
   await check('Relation members and labels', () => checkRelations(infos));
 
   await check('Proper names: screenshot paragraph excludes ordinary sentence and dialogue starts', async () => {

@@ -245,10 +245,15 @@ a.header-label,
   border-top: 1px solid var(--line);
   display: grid;
   gap: var(--space-2);
+  /* Merged from stories.css (L3-P2-09): the story pages' footer copy is
+     gone; this is now the single home for .site-footer. Story pages gain
+     one spacing token of bottom padding (space-4 -> space-5). */
+  color: var(--muted);
+  font-size: var(--font-sm);
 }
 
 .site-footer .site-nav { flex-wrap: wrap; overflow-x: visible; }
-.site-footer p { margin: 0; color: var(--muted); font-size: var(--font-sm); }
+.site-footer p { margin: 0; max-width: var(--measure); color: var(--muted); font-size: var(--font-sm); }
 .site-footer .footer-tagline { color: var(--ink); font-weight: 600; }
 
 /* Footer trang đọc: giữ vẻ lặng, ăn theo theme đọc (--reader-*)

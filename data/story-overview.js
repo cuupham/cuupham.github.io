@@ -1,6 +1,7 @@
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from './stories.js';
+import { STORY_CHAPTERS } from './story-meta.js';
 import { GAMES } from './games.js';
-import { layCacTap, urlTruyen } from '../src/features/novel/story-data.js';
+import { urlTruyen } from '../src/features/novel/story-data.js';
 
 // The 9-truyen ID and slug are frozen for existing links.
 const overviewId = '9-truyen-tren-tobirift';
@@ -36,20 +37,14 @@ const volumeBreakdown = sortedVolumeCounts.map(volumes => `${volumeCounts.get(vo
 const overviewCallout = [formatList.format(statusBreakdown), formatList.format(volumeBreakdown)]
   .filter(Boolean).join(' — ');
 
-// Resolve every registered story automatically; a bootstrap never edits an import list.
-const storyInfos = await Promise.all(STORIES.map(async ({ id }) => {
-  const { STORY_INFO } = await import(`./${id}/info.js`);
-  return STORY_INFO;
-}));
-const storyInfoById = new Map(storyInfos.map(info => [info.id, info]));
-const chaptersByStory = Object.fromEntries(STORIES.map(({ id }) => {
-  const info = storyInfoById.get(id);
-  if (!info) {
-    throw new Error(`Missing STORY_INFO for story "${id}"`);
-  }
-  const chapterCount = layCacTap(info).reduce((total, tap) => total + tap.cacChuong.length, 0);
-  return [id, chapterCount];
-}));
+// Chapter counts come from the generated data/story-meta.js (lightweight:
+// counts only, no chapter lists), so importing the overview no longer pulls
+// every data/<id>/info.js. Regenerate with `npm run build:catalog`;
+// check-site asserts the counts equal the info.js chapter-list lengths, so
+// a stale meta still fails loudly in checks. A registry entry with no meta
+// entry (e.g. a test-only serial added from the registry alone) counts as
+// 0 chapters at runtime instead of throwing, so the library still renders.
+const chaptersByStory = Object.fromEntries(STORIES.map(({ id }) => [id, STORY_CHAPTERS[id] ?? 0]));
 const chapterTotal = Object.values(chaptersByStory).reduce((total, count) => total + count, 0);
 const storyList = STORIES.map(({ id, tieuDe, theLoai }) => ({
   id,

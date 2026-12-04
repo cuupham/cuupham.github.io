@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { COLLECTIONS } from '../src/features/catalog/collections.js';
 import { sortedItems, paginate } from '../src/features/catalog/engine.js';
 import { assertReleaseDate, formatReleaseDate } from '../src/features/catalog/dates.js';
@@ -27,3 +28,20 @@ for (const [name, config] of Object.entries(COLLECTIONS)) {
 for (const bad of [null, undefined, '', 'no-date', '2026-02-30', '2026-13-01']) assert.throws(() => assertReleaseDate(bad));
 assert.equal(formatReleaseDate('2026-12-03'), 'Ra mắt: 03/12/2026');
 assert.match(formatReleaseDate('2026-12-03T18:12:00Z'), /04\/12\/2026.*01:12/);
+
+// R-01: every registry releasedAt must equal the provenance record, so a
+// mistyped date fails loudly instead of silently changing sort order.
+// Articles use `date`, not `releasedAt`, and are not covered here.
+const provenance = JSON.parse(readFileSync(
+  new URL('../docs/catalog-release-provenance.json', import.meta.url), 'utf8'));
+const dated = [...COLLECTIONS.stories.source, ...COLLECTIONS.games.source];
+const provenanceIds = new Set(Object.keys(provenance));
+for (const item of dated) {
+  assert.ok(provenanceIds.has(item.id), `provenance: missing entry for ${item.id}`);
+  assert.equal(item.releasedAt, provenance[item.id].releasedAt,
+    `${item.id}: registry releasedAt ${item.releasedAt} != provenance ${provenance[item.id].releasedAt}`);
+}
+for (const id of provenanceIds) {
+  assert.ok(dated.some(item => item.id === id), `provenance: orphan entry ${id}`);
+}
+console.log(`provenance: ${dated.length} releasedAt values match docs/catalog-release-provenance.json`);
