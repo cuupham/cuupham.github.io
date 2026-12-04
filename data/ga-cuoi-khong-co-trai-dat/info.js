@@ -135,6 +135,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 47–48, chương 106–110",
       "suKien": "Dừng trước khởi hành khi lối đầu nhận chưa thông, mất phí giữ ca ngày 47; chốt ca mới ngày 48 sau xác nhận hiện trường. Đoàn 800 người trên chín toa chuyển qua cổng có phép trong giới hạn mới, kiểm nối nguồn và khí đạt, bàn giao đủ người và hàng. Nghỉ trên tàu theo kỳ nguồn đã trả, không có giường ga hay quyền định cư; nhánh cũ vẫn đóng theo lịch ngày 48."
+    },
+    {
+      "moc": "Ngày 49–50, chương 111–115",
+      "suKien": "Xác nhận nhánh cũ tắt vĩnh viễn, trả nguồn chờ, nước và bữa tới hết ngày 52. Bàn cũ khép ngày 52; đoàn trả phí xét lịch có điều kiện, đối đủ trang hàng và giữ rõ phần đường chưa khảo sát. An tự nhận buổi học giám sát; chưa có chuyến tàu mới hay quyền cư trú."
     }
   ],
   "quanHe": [
@@ -928,6 +932,36 @@ export const STORY_INFO = {
         "id": "chuong-110",
         "soChuong": 110,
         "tieuDe": "Đêm vẫn ở trên toa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Đường về đã tắt",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Chiếc ghế không giữ hộ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Tên bàn sau ca cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Kiện hàng và trang giấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Ô trắng trên sơ đồ",
         "arc": "arc-04"
       }
     ],
