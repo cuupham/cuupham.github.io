@@ -263,6 +263,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 199–203, chương 226–230",
       "suKien": "Đổi lối nhận trong đợt sơn có kiểm đường và người hỗ trợ; cấp nguồn thực một kỳ cho phần bữa ăn được duyệt bằng dời thay tủ sau trừ chi sửa. Vân nhận hoàn hai khoản đã đối, giữ riêng tờ ngoài kỳ và mất công. Đối lệnh chi với bên nhận và lượt phục vụ đầu; rà biện pháp giữ đầu ra theo hạn riêng, không tự gia hạn. Công khai lựa chọn kỳ mới, nguồn nhiều năm vẫn chưa có."
+    },
+    {
+      "moc": "Ngày 204–208, chương 231–235",
+      "suKien": "Bổ sung kết quả lượt phục vụ từ chứng từ nguồn, sửa nhầm chữ ký trả hộp thành nhận thay. Nhận quyết định giữ đầu ra lượt kế theo hạn rà riêng và kiểm bản thực dùng. Dì Sương giới hạn chỗ đặt tin, Túc tự giữ quyền không kể chuyện trường để đổi lấy giúp đỡ; nhận diện máy chưa được sửa."
     }
   ],
   "quanHe": [
@@ -1818,6 +1822,36 @@ export const STORY_INFO = {
         "id": "chuong-230",
         "soChuong": 230,
         "tieuDe": "Tờ công bố có cả phần phải chờ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Hạn của tờ giấy khác",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chiếc ghế không nhận giữ hộ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Trang nằm dưới khay giao",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Bữa trưa không đổi lấy lời chứng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Bản giữ tới đúng nơi dùng",
         "arc": "arc-08"
       }
     ],
