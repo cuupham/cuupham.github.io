@@ -223,6 +223,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 160–167, chương 176–180",
       "suKien": "Bách tự nhận phạm vi một thông báo cá nhân có hạn, được ghi nhận sau kiểm nguồn; giao kín và từ chối nhận lượt bổ sung ngoài phạm vi. Định tự nhận phần bổ sung, tự làm rõ và nhận xác nhận kết thúc; vẫn cần hỗ trợ đường đi và lựa chọn đại diện lần sau."
+    },
+    {
+      "moc": "Ngày 168–172, chương 181–185",
+      "suKien": "Miên kiểm nguồn lịch khóa và lượt thử hai mã; phát hiện cờ chờ khoản ứng làm rơi địa chỉ khỏi tờ xuất dịch vụ. Nơi quản danh sách ký giữ hai trường hợp qua lần chuyển, chưa cấp nguồn tiền thay."
+    },
+    {
+      "moc": "Ngày 173–177, chương 186–190",
+      "suKien": "Vân giữ riêng tiền tự trả; Túc chỉ công bố đường hỏi, không nhận hồ sơ. Miên đối nguồn tiền còn chờ, kiểm bản thực dùng và lỗi đường dẫn; Hạnh nhận nước, Vân nhận bữa ăn trong phần giữ. Rà rộng hơn và nguồn thay vẫn chờ thẩm quyền."
     }
   ],
   "quanHe": [
@@ -1468,5 +1476,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Kỳ khóa sổ",
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Mười hai ô trước kỳ khóa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Cột nào được quyền bỏ trống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Một địa chỉ rơi khỏi tờ xuất",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Chỗ dành cho chiếc thùng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Hai dòng được giữ qua mốc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Phần cơm không nằm trong dấu nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Khoản thiếu có hai đầu giấy",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Một tờ chỉ đường để trắng tên",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Bản đang dùng ở bàn bên kia",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Nước được dùng cho một bữa tối",
+        "arc": "arc-07"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
