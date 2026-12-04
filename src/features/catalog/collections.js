@@ -1,7 +1,7 @@
 import { STORIES } from '../../../data/stories.js';
+import { STORY_CHAPTERS } from '../../../data/story-meta.js';
 import { GAMES } from '../../../data/games.js';
 import { ARTICLE_META } from '../../../data/article-meta.js';
-import { loadStoryInfo, layCacTap } from '../novel/story-data.js';
 import { storyCard } from './story-card.js';
 import { gameCard, gameRecord } from './game-card.js';
 import { articleCard } from './article-card.js';
@@ -11,9 +11,11 @@ export const COLLECTIONS = {
   stories: {
     source: STORIES, date: item => item.releasedAt, card: storyCard, pageSize: 6,
     list: '#story-grid', label: 'truyện',
-    prepare: async items => Promise.all(items.map(async item => ({ ...item,
-      soChuong: layCacTap(await loadStoryInfo(item.id)).reduce((sum, tap) => sum + tap.cacChuong.length, 0),
-    }))),
+    // Chapter counts come from the generated story meta (L1-P1-4), not from
+    // loading every info.js: the library only needs the count per story.
+    prepare: items => items.map(item => ({ ...item,
+      soChuong: STORY_CHAPTERS[item.id] ?? 0,
+    })),
   },
   games: {
     source: GAMES, date: item => item.releasedAt, card: gameCard, pageSize: 12,
