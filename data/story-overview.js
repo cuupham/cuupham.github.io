@@ -1,16 +1,5 @@
-import { STORY_INFO as hoKhau } from './ho-khau-cua-nguoi-chua-sinh/info.js';
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from './stories.js';
 import { GAMES } from './games.js';
-import { STORY_INFO as muoiNamGiuKiemBenSong } from './muoi-nam-giu-kiem-ben-song/info.js';
-import { STORY_INFO as doiChong } from './doi-chong/info.js';
-import { STORY_INFO as chuyenSinhDiGioi } from './chuyen-sinh-di-gioi/info.js';
-import { STORY_INFO as sieuNangHocDuong } from './sieu-nang-hoc-duong/info.js';
-import { STORY_INFO as tienHiepHuyenHuyen } from './tien-hiep-huyen-huyen/info.js';
-import { STORY_INFO as doThiHienDai } from './do-thi-hien-dai/info.js';
-import { STORY_INFO as trinhThamBiAn } from './trinh-tham-bi-an/info.js';
-import { STORY_INFO as nguoiVayTrongLuong } from './nguoi-vay-trong-luong/info.js';
-import { STORY_INFO as hocVienMuoiDen } from './hoc-vien-muoi-den/info.js';
-import { STORY_INFO as doiTuanHanhSoKhong } from './doi-tuan-hanh-so-khong/info.js';
 import { layCacTap, urlTruyen } from '../src/features/novel/story-data.js';
 
 // The 9-truyen ID and slug are frozen for existing links.
@@ -47,24 +36,16 @@ const volumeBreakdown = sortedVolumeCounts.map(volumes => `${volumeCounts.get(vo
 const overviewCallout = [formatList.format(statusBreakdown), formatList.format(volumeBreakdown)]
   .filter(Boolean).join(' — ');
 
-const storyInfos = [
-  hoKhau,
-  muoiNamGiuKiemBenSong,
-  doiChong,
-  chuyenSinhDiGioi,
-  sieuNangHocDuong,
-  tienHiepHuyenHuyen,
-  doThiHienDai,
-  trinhThamBiAn,
-  nguoiVayTrongLuong,
-  hocVienMuoiDen,
-  doiTuanHanhSoKhong,
-];
+// Resolve every registered story automatically; a bootstrap never edits an import list.
+const storyInfos = await Promise.all(STORIES.map(async ({ id }) => {
+  const { STORY_INFO } = await import(`./${id}/info.js`);
+  return STORY_INFO;
+}));
 const storyInfoById = new Map(storyInfos.map(info => [info.id, info]));
 const chaptersByStory = Object.fromEntries(STORIES.map(({ id }) => {
   const info = storyInfoById.get(id);
   if (!info) {
-    throw new Error(`Missing STORY_INFO import for story "${id}"`);
+    throw new Error(`Missing STORY_INFO for story "${id}"`);
   }
   const chapterCount = layCacTap(info).reduce((total, tap) => total + tap.cacChuong.length, 0);
   return [id, chapterCount];

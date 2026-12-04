@@ -1,0 +1,202 @@
+--- before/ARTICLE-BRIEF-TEMPLATE.md
++++ after/ARTICLE-BRIEF-TEMPLATE.md
+@@ -6,7 +6,7 @@
+   - Page: bai-viet-{slug}.html at repo root — follow bai-viet-tobirift-co-gi.html structure exactly (head/og meta, nav=Bài viết, footer, styles articles.css + base.css, theme-color light/dark). Title/meta/description in Vietnamese, og:url = https://cuupham.github.io/bai-viet-{slug}.html.
+   - Length: ~800-1,200 words, clear headings, no filler, concrete examples from Tobirift where the angle implies it; NO spoilers beyond published chapters; no AI-authorship labels / meta-notes.
+   - Cover: assets/images/articles/{slug}.webp (Codex-generated, 1200x630-ish landscape, no baked-in text); og:image points to it.
+-  - Registry: add card to bai-viet.html list — follow the existing card markup (article-card-title / article-card-meta with <time datetime="YYYY-MM-DD">DD/MM/YYYY</time> / article-card-excerpt), newest first.
++  - Registry: add content/metadata to the canonical data/articles.js registry (or its imported data/articles/ module), with required immutable date="{date}". data/article-meta.js is a derived projection; do not maintain a second array or manual HTML cards/order/counts. Run npm run build:catalog and npm run check:catalog to refresh/verify the generated static fallback.
+   - UI rules (standing): desktop + mobile, light + dark, WCAG AA 4.5:1 body / 3:1 large, no dead links.
+ - Verify before report: build no errors; page loads; cover resolves; card in bai-viet.html links correctly; headless browser desktop+mobile x light/dark, axe WCAG 0 violations.
+ - Report: agent-only, dense lines: branch, files changed, verification (build OK, links OK), anything unfinished. Write report to {report_path}.
+--- before/GAME-BRIEF-TEMPLATE.md
++++ after/GAME-BRIEF-TEMPLATE.md
+@@ -5,7 +5,7 @@
+ - Scope — ONE complete playable game, Vietnamese UI, original (no copyrighted assets/names):
+   - Page: {slug}.html at repo root (follow snake.html/tetris.html/2048.html structure, nav=Game, gateway link back to games.html).
+   - Logic: src/features/{slug}/{slug}-game.js + src/pages/{slug}.js (reuse src/features/shared/game-common.js + src/features/overlay/game-overlay.js where they fit; do NOT rewrite shared code).
+-  - Registry: add card to games.html (title, short description, link, CSS cover fallback) — preserve existing cards/schema.
++  - Registry: add ONE entry to data/games.js, including required immutable releasedAt="{date}", title, description, category, href, cover. No manual cards/counts/order in games.html or games/index.html; shared catalog renders automatically. Run npm run build:catalog and npm run check:catalog.
+   - Features: start/pause/restart, score + best (localStorage), difficulty or levels where the concept implies it, sound optional (WebAudio, mutable, default on), help/how-to line on page.
+   - UI rules (standing): desktop + mobile, light + dark, pixel-level alignment/spacing, WCAG AA 4.5:1 body / 3:1 large, no excess empty space, no dead links.
+   - No AI-authorship labels / meta-notes in public page text.
+--- before/README.md
++++ after/README.md
+@@ -32,3 +32,8 @@
+ technique-rename-20261204: TECHNIQUE TEMPORAL RENAME: ho-khau technique:doc-chong ten=Chồng Thửa, aliases=[Đọc Chồng], firstNamedChapter=17, canonicalFromChapter=131; same operation/mechanics/cost/counter, no new unlock/buff. Historical chapters immutable. Read current origin/main registry+BIBLE+published corpus before drafting: if canonical debut pending, NEXT author batch (or explicitly user-approved unpublished bridge repair) must introduce Chồng Thửa naturally at first eligible scene>=131 with ONE in-world old-name bridge; no forced scene/shouting; old speakers may keep alias. Record exact canonical debut chapter in keyed BIBLE and batch report. Canonical absent permitted only while frontier<131; before131 canonical forbidden; >=131 either label first mention/id/chapter technique-bold, repeats plain; pre131 historical exact-name bold. Published chapters are immutable. UNPUBLISHED authored chapters may receive only an explicitly user-approved minimal temporal-rename bridge at the first natural eligible scene within the exact selected range; preserve plot/counts/word floors/mechanics/cost/counter, no new activation/unlock/buff/shouting and no generic rewrite license. Old-brief in-flight batch requires current-origin refresh, exact canonical-debut BIBLE record and current-origin validation before merge; do not defer a required debut beyond the selected range.
+ 
+ technique-merge-gate: run-next-content.py validates merged-main technique catalog/corpus after shared normalization + published test restoration, before commit/push; rejects stale-author rename violations, aborts merge preserving branch. 20261204 old-brief ho-khau131–140 missing-debut failure resolved by explicit decision 20261204-chong-thua-debut-fix-BRIEF.md: one minimal unpublished ch131 bridge; published corpus immutable; current-origin gate unchanged. Verified main a90a01d/Pages47243494477 success/live frontier140+canonicalDebut131; state progress140 and batch failure cleared only after live HTTP+browser verification.
++
++## Catalog release dates (2026-12-04)
++SSOT: repo data/README.md; STORIES.releasedAt and GAMES.releasedAt immutable, ARTICLES.date existing canonical. New serial/game bootstrap MUST set actual initial publication date (YYYY-MM-DD; precise timestamp only when known). Continuations preserve it. No manual list cards/counts/order. All three listings use src/features/catalog/{collections,engine}.js. Templates require dates; qa_lite + merged-main gate run scripts/check-catalog.mjs when present. Merge refreshes generated article fallback with build-catalog.mjs and stages bai-viet/index.html + truyen/index.html, preserving editorial source. Paused game/article/image streams stay paused.
++
++Catalog QA: render-check.mjs verifies the first page against config.pageSize and full count against registry, then searches each selected story before inspecting its card. Its isolated no-cover fixture declares an empty technique catalog with its own minimal test-only BIBLE/plan (never copies unpublished technique debuts into a ten-chapter fixture); build-catalog regenerates fallback/SEO before the common checks. test_catalog.py covers date contracts and fail-closed QA.
+--- before/STORY-BRIEF-TEMPLATE.md
++++ after/STORY-BRIEF-TEMPLATE.md
+@@ -7,7 +7,7 @@
+ - Genre: {genre} | concept: {concept}.
+ - Bootstrap dispatch: use bootstrap flag + bootstrap_mode={bootstrap_mode} + selected start chapter, never slug branches. bootstrap=false or (bootstrap_mode=new and start>1): read data/{serial}/info.js, BIBLE.md/series.json and last 5 chapters; continue canon normally. Existing main serials retain bible and revise remaining outline to end at420 (14 volumes).
+ - bootstrap_mode=existing with bootstrap=true: missing BIBLE.md or series.json is NOT a blocker; read original chapters1-5 + info.js, create BIBLE.md (canon/names/power limits/injuries/timeline) and series.json (id,tieuDe,nhanVat,timeline,quanHe,target,arcs) through fixed queue target before authoring; preserve original chapters and info metadata/schema.
+-- bootstrap_mode=new with bootstrap=true at ch1: existing info.js/BIBLE.md/series.json/chapters are NOT expected and NOT blockers. Create data/{serial}/BIBLE.md with original world/cast/canon, bounded martial progression and costs; series.json with target={target}, 14 arcs x30 chapters (1-30,...,391-420), planned ending420; info.js with STORY_INFO cast/nhanVat,timeline,quanHe and tap1.cacChuong for ch1-10. Create chapters tap-1/chuong-1.js through chuong-10.js. Add exactly one data/stories.js entry: id={serial}, highlightProperNames=true, title/tieuDe, genre/theLoai, summary/tomTat, capNhat, trangThai=TRANG_THAI.DANG_RA, cacTap=['tap-1'], trangChiTiet='truyen/{serial}.html'. Omit bia, biaMeta, anhDauTrang while images paused; existing CSS cover fallback handles text-only launch.
++- bootstrap_mode=new with bootstrap=true at ch1: existing info.js/BIBLE.md/series.json/chapters are NOT expected and NOT blockers. Create data/{serial}/BIBLE.md with original world/cast/canon, bounded martial progression and costs; series.json with target={target}, 14 arcs x30 chapters (1-30,...,391-420), planned ending420; info.js with STORY_INFO cast/nhanVat,timeline,quanHe and tap1.cacChuong for ch1-10. Create chapters tap-1/chuong-1.js through chuong-10.js. Add exactly one data/stories.js entry: id={serial}, highlightProperNames=true, title/tieuDe, genre/theLoai, summary/tomTat, releasedAt="{date}" (actual initial publication date; required and immutable), capNhat, trangThai=TRANG_THAI.DANG_RA, cacTap=['tap-1'], trangChiTiet='truyen/{serial}.html'. Omit bia, biaMeta, anhDauTrang while images paused; existing CSS cover fallback handles text-only launch.
+ - Bootstrap proper-name gate (bootstrap=true + bootstrap_mode=new + selected start=1, every serial): after canon/info/chapter/registry creation run `node tools/proper-names/generate.mjs` then `node tools/proper-names/verify-bootstrap.mjs {serial}`; both MUST pass before commit/report. Include generated src/features/novel/proper-name-seeds.js in bootstrap commit; no slug-specific branches, no legacy opt-in changes.
+ - New launch IA: create static truyen/{serial}.html using existing detail page shell/nav=Truyện, data-story-id, title/description/OG title+description+url/canonical; OMIT og:image and dimensions without a cover. Create legacy truyen-{serial}.html redirect to /truyen/{serial}.html following current conventions. Verify static detail, legacy query, list, reader, characters links. Later jobs read created canon/last chapters and continue normally.
+ - Ending: old final batch is chapters 21-30; resolve established conflicts and character arcs, write the actual ending at 30. Main/new ending at 420. If this selected range reaches target, write the planned ending, set data/stories.js entry trangThai=TRANG_THAI.HOAN_THANH and align STORY_INFO.trangThai (and completed volume statuses). Earlier batches keep serial DANG_RA. Never extend the outline or target after completion.
+@@ -43,3 +43,5 @@
+ - TECHNIQUE TEMPORAL RENAME: ho-khau technique:doc-chong ten=Chồng Thửa, aliases=[Đọc Chồng], firstNamedChapter=17, canonicalFromChapter=131; same operation/mechanics/cost/counter, no new unlock/buff. Historical chapters immutable. Read current origin/main registry+BIBLE+published corpus before drafting: if canonical debut pending, NEXT author batch (or explicitly user-approved unpublished bridge repair) must introduce Chồng Thửa naturally at first eligible scene>=131 with ONE in-world old-name bridge; no forced scene/shouting; old speakers may keep alias. Record exact canonical debut chapter in keyed BIBLE and batch report. Canonical absent permitted only while frontier<131; before131 canonical forbidden; >=131 either label first mention/id/chapter technique-bold, repeats plain; pre131 historical exact-name bold. Published chapters are immutable. UNPUBLISHED authored chapters may receive only an explicitly user-approved minimal temporal-rename bridge at the first natural eligible scene within the exact selected range; preserve plot/counts/word floors/mechanics/cost/counter, no new activation/unlock/buff/shouting and no generic rewrite license. Old-brief in-flight batch requires current-origin refresh, exact canonical-debut BIBLE record and current-origin validation before merge; do not defer a required debut beyond the selected range.
+ - TECHNIQUE CRAFT: effect+constraint established on-page before decisive payoff; applicable cost/counter/recovery carried; no unsupported unlock or retroactive rule at victory. Canon Đọc Chồng bounded by existing BIBLE, no invented effects. Report catalog delta (empty valid), rule-before-payoff pair/deferred setup, cost/counter/recovery and unsupported-effects count.
+ - TECHNIQUE BOOTSTRAP: bootstrap=new+true atch1 creates kyThuat=[] and highlightTechniques={{fromChapter:1,mode:'first-per-chapter'}}; genres without techniques keep empty catalog valid. Existing serial rollout is future-only, first unauthored old-brief chapter; never lower existing gate. Every batch runs npm run check (shared technique schema/debut/refs/gate/markup validator); bootstrap additionally generate.mjs + verify-bootstrap.mjs as above. Malformed metadata, duplicate label/id/alias, unpublished/premature debut, unresolved techniqueRefs fail closed; narrative setup/cost evidence requires author review.
++
++- CATALOG SSOT: data/stories.js.releasedAt is required at bootstrap; preserve it on every continuation. No manual list cards/order/counts. Shared config+engine handles release sorting and pagination automatically. Before QA/report run `npm run build:catalog` and `npm run check:catalog` (derived listing artifacts only; never edit article content).
+--- before/render-check.mjs
++++ after/render-check.mjs
+@@ -1,5 +1,6 @@
+ // Agent-only build/render gate. External QA dependencies never enter the site.
+ import assert from 'node:assert/strict';
++import {existsSync} from 'node:fs';
+ import {cp,mkdir,readFile,writeFile,mkdtemp,rm,readdir} from 'node:fs/promises';
+ import {tmpdir} from 'node:os';
+ import {createServer} from 'node:http';
+@@ -35,6 +36,10 @@
+   for(const key of Object.keys(info))if(/^tap\d+$/.test(key))delete info[key];
+   info.tap1={...STORY_INFO.tap1,trangThai:'dang-ra',cacChuong:STORY_INFO.tap1.cacChuong.slice(0,10)};
+   const dest=path.join(stage,`data/${sid}`);await mkdir(path.join(dest,'tap-1'),{recursive:true});
++  // Fixture publishes only copied ch1-10, not the source's later technique catalog.
++  info.kyThuat=[];info.highlightTechniques={fromChapter:1,mode:'first-per-chapter'};
++  await writeFile(path.join(dest,'BIBLE.md'),'Isolated cover fixture; copied published chapters, no new canon.\n');
++  await writeFile(path.join(dest,'series.json'),JSON.stringify({id:sid,target:10}));
+   await writeFile(path.join(dest,'info.js'),'export const STORY_INFO = '+JSON.stringify(info)+';\n');
+   for(const chapter of info.tap1.cacChuong){
+    const {CHUONG}=await import(pathToFileURL(path.join(stage,`data/${source.id}/tap-1/${chapter.id}.js`)));
+@@ -49,6 +54,8 @@
+   manifest.expected={[sid]:{taps:1,chapters:10}};result.noCoverFixture=sid;
+  }
+  const {STORIES:registry,TRANG_THAI_LABEL}=await import(pathToFileURL(path.join(stage,'data/stories.js'))+'?render');
++ const catalogPath=path.join(stage,'src/features/catalog/collections.js');
++ const catalog=existsSync(catalogPath)?(await import(pathToFileURL(catalogPath))).COLLECTIONS.stories:null;
+  if(mode==='--missing-assets'){
+   for(const t of targets){
+    const f=path.join(stage,`data/${t.story}/tap-${Math.ceil(t.chapter/30)}/chuong-${t.chapter}.js`);
+@@ -77,6 +84,11 @@
+   await writeFile(path.join(out,'fixture-site-check.log'),siteChecks.stdout+siteChecks.stderr);
+   assert.equal(siteChecks.status,0,'fixture site data consistency: '+siteChecks.stdout+siteChecks.stderr);result.fixtureSiteChecks='passed';
+  }
++ // Refresh derived fallback after fixture/author registry changes, never hand-edit cards.
++ if(existsSync(path.join(stage,'scripts/build-catalog.mjs'))){
++  const generated=spawnSync(process.execPath,['scripts/build-catalog.mjs'],{cwd:stage,encoding:'utf8',timeout:120000});
++  assert.equal(generated.status,0,'catalog fallback: '+generated.stderr);
++ }
+  // Common gate for every staged job; test-side specs may be deleted independently.
+  const check=spawnSync('npm',['run','check'],{cwd:stage,env:{...process.env,PATH:path.join(modules,'.bin')+path.delimiter+(process.env.PATH||'')},encoding:'utf8',timeout:120000});
+  await writeFile(path.join(out,'site-check.log'),(check.stdout||'')+(check.stderr||'')+(check.error?String(check.error):''));
+@@ -109,8 +121,10 @@
+    if(url.startsWith('truyen/read.'))await page.waitForSelector('#chapter-body p');
+    if(url==='truyen/'){
+     await page.waitForSelector('.story-card');
+-    assert.equal(await page.locator('.story-card').count(),registry.length,'registry card count');
++    assert.equal(await page.locator('.story-card').count(),Math.min(registry.length,catalog?.pageSize??registry.length),'first page card count');
++    if(catalog)assert((await page.locator('.catalog-results').textContent()).includes(`${registry.length} truyện`),'derived registry total');
+     for(const sid of new Set(targets.map(t=>t.story))){
++     if(catalog)await page.locator('#tim-ten').fill(registry.find(s=>s.id===sid).tieuDe);
+      const card=page.locator('.story-card').filter({has:page.locator(`a[href*="${sid}"]`)});
+      assert.equal(await card.count(),1,sid+' selected card');
+      if(!registry.find(s=>s.id===sid).bia){
+@@ -141,6 +155,7 @@
+ 
+    if(url==='truyen/'&&manifest.expected){
+     for(const [sid,v] of Object.entries(manifest.expected)){
++     if(catalog)await page.locator('#tim-ten').fill(registry.find(s=>s.id===sid).tieuDe);
+      const card=page.locator('.story-card').filter({has:page.locator(`a[href*="${sid}"]`)});
+      assert.equal(await card.count(),1,sid);
+      assert((await card.locator('.story-meta').textContent()).includes(`${v.taps} tập · ${v.chapters} chương`),sid);
+--- before/run-next-content.py
++++ after/run-next-content.py
+@@ -255,8 +255,8 @@
+     if t == "game":
+         if not (wt / f"{slug}.html").exists():
+             bad.append(f"{slug}.html")
+-        if slug not in (wt / "games.html").read_text():
+-            bad.append("games.html registry")
++        if slug not in (wt / "data/games.js").read_text():
++            bad.append("data/games.js registry")
+         js = list((wt / "src/features" / slug).glob("*.js"))
+         page = wt / "src/pages" / f"{slug}.js"
+         if not page.exists(): bad.append(str(page.relative_to(wt)))
+@@ -281,6 +281,11 @@
+     for f in js:
+         if f.exists() and run(["node", "--check", str(f)], timeout=60).returncode:
+             bad.append(f"node --check: {f.name}")
++    catalog_gate = wt / "scripts/check-catalog.mjs"
++    if catalog_gate.exists():
++        checked = run(["node", str(catalog_gate)], cwd=wt, timeout=120)
++        if checked.returncode:
++            bad.append("catalog release-date gate: " + git_error(checked))
+     if not bad:
+         manifest = PIPE / "runs" / f"qa-{slug}.json"
+         save(manifest, {"type": t, "job": job})
+@@ -495,6 +500,18 @@
+                     raise ValueError("conflict outside managed story files")
+                 merge_story_shared(branch, base.stdout.strip())
+                 restore_story_owned_files()
++                # Validate current-main release metadata even for stale in-flight authors.
++                catalog_gate = MERGE_WT / "scripts/check-catalog.mjs"
++                if catalog_gate.exists():
++                    checked = run(["node", str(catalog_gate)], cwd=MERGE_WT, timeout=120)
++                    if checked.returncode:
++                        raise ValueError("merged catalog gate: " + git_error(checked))
++                    built = run(["node", "scripts/build-catalog.mjs"], cwd=MERGE_WT, timeout=120)
++                    if built.returncode:
++                        raise ValueError("catalog fallback: " + git_error(built))
++                    staged = run(["git", "add", "--", "bai-viet/index.html", "truyen/index.html"], cwd=MERGE_WT, timeout=60)
++                    if staged.returncode:
++                        raise ValueError("catalog staging: " + git_error(staged))
+                 # Refresh validation from merged main, not the author's stale base.
+                 # Temporal renames must fail closed for old-brief in-flight batches.
+                 validator = MERGE_WT / "tools/proper-names/validate-techniques.mjs"
+--- before/test_catalog.py
++++ after/test_catalog.py
+@@ -0,0 +1,44 @@
++"""Isolated catalog contracts: no publishing, content generation or production state writes."""
++import importlib.util
++import json
++import tempfile
++import unittest
++from pathlib import Path
++from unittest.mock import patch
++
++spec = importlib.util.spec_from_file_location('catalog_runner', Path(__file__).with_name('run-next-content.py'))
++runner = importlib.util.module_from_spec(spec)
++spec.loader.exec_module(runner)
++
++class CatalogContracts(unittest.TestCase):
++    def test_new_serial_brief_requires_release_date_without_manual_cards(self):
++        job = dict(serial='catalog-fixture', title='Fixture', **{'from': 1, 'to': 10},
++                   bootstrap=True, bootstrap_mode='new')
++        brief, *_ = runner.render_brief('story', job)
++        self.assertIn('releasedAt="', brief)
++        self.assertIn('npm run check:catalog', brief)
++        self.assertIn('preserve it on every continuation', brief)
++
++    def test_game_brief_targets_canonical_registry(self):
++        idea = dict(slug='catalog-fixture', title_vi='Fixture', genre='Trí tuệ', concept='Fixture', controls='keyboard')
++        brief, *_ = runner.render_brief('game', {'idea': idea})
++        self.assertIn('data/games.js', brief)
++        self.assertIn('releasedAt="', brief)
++        self.assertNotIn('Registry: add card to games.html', brief)
++
++    def test_qa_fails_closed_before_render_when_catalog_guard_rejects(self):
++        with tempfile.TemporaryDirectory() as temp:
++            root = Path(temp)
++            chapter = root / 'data/fixture/tap-1/chuong-1.js'
++            chapter.parent.mkdir(parents=True)
++            chapter.write_text('export const CHUONG = ' + json.dumps({'soChuong': 1, 'noiDung': ['x' * 650]}) + ';')
++            gate = root / 'scripts/check-catalog.mjs'
++            gate.parent.mkdir()
++            gate.write_text("console.error('Thiếu ngày ra mắt: fixture'); process.exit(1);")
++            with patch.object(runner, 'run', wraps=runner.run) as calls:
++                errors = runner.qa_lite('story', {'serial': 'fixture', 'from': 1, 'to': 1}, 'fixture', root)
++            self.assertTrue(any('catalog release-date gate' in message for message in errors))
++            self.assertFalse(any('render-check.mjs' in str(call) for call in calls.call_args_list))
++
++if __name__ == '__main__':
++    unittest.main()
