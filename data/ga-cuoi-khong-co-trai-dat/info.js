@@ -367,5 +367,42 @@ export const STORY_INFO = {
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
   },
-  "trangThai": TRANG_THAI.DANG_RA
+  "trangThai": TRANG_THAI.DANG_RA,
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Ga còn một ca điện",
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Ca điện không có trong túi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Đầu dây ở đúng phía",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Áo phơi sau giờ đo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Phần sáng phải để lại",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Một chữ trong ô nhận",
+        "arc": "arc-02"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
+  }
 };
