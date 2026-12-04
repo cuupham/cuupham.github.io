@@ -311,6 +311,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 260–264, chương 286–290",
       "suKien": "Đối đường chuyển kết luận cư trú, chặn bản chuẩn bị của trường còn dẫn quan hệ cũ; nguồn cư trú được tiếp nhận riêng và kiểm giấy tiếp tục trong lượt rà hiện hành. Miên nhận trách nhiệm lời khai, Túc chọn đọc bộ chuẩn bị sửa có phạm vi nghe riêng, chưa nộp đơn hay chọn gia đình bằng thủ tục."
+    },
+    {
+      "moc": "Ngày 265–269, chương 291–295",
+      "suKien": "Đối đủ bộ chuẩn bị, xếp hai lượt nghe và thực sự nộp yêu cầu sửa lời khai quan hệ với phần mỗi người tự xác nhận. Nhận và giao bổ sung làm rõ phạm vi, chưa có kết quả sửa hay quan hệ gia đình mới; Định tự xác nhận chuyến hỗ trợ theo buổi đã đổi."
     }
   ],
   "quanHe": [
@@ -2240,6 +2244,36 @@ export const STORY_INFO = {
         "id": "chuong-290",
         "soChuong": 290,
         "tieuDe": "Phần sẽ đọc trước khi nộp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-291",
+        "soChuong": 291,
+        "tieuDe": "Chỗ trống không dành cho chữ ký",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-292",
+        "soChuong": 292,
+        "tieuDe": "Buổi hẹn có hai lượt nghe",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-293",
+        "soChuong": 293,
+        "tieuDe": "Đường về không mượn em",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-294",
+        "soChuong": 294,
+        "tieuDe": "Bản nhận không gộp hai người",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-295",
+        "soChuong": 295,
+        "tieuDe": "Phần được hỏi lại",
         "arc": "arc-10"
       }
     ],
