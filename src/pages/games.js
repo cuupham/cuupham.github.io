@@ -1,5 +1,167 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { bestKey } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
+
+const collator = new Intl.Collator('vi', { numeric: true });
+const numberFormat = new Intl.NumberFormat('vi');
+const controls = document.querySelector('.game-library-controls');
+const list = document.querySelector('.game-list');
+const search = document.querySelector('#game-search');
+const sort = document.querySelector('#game-sort');
+const results = controls.querySelector('.game-library-results');
+const filters = [...controls.querySelectorAll('[data-category]')];
+
+const normalize = text => text.toLocaleLowerCase('vi')
+  .normalize('NFD').replace(/\p{M}/gu, '').replaceAll('đ', 'd');
+const isNumber = value => typeof value === 'number' && Number.isFinite(value);
+
+function readStorage(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function readRecord(key) {
+  try {
+    return JSON.parse(readStorage(key));
+  } catch {
+    return null;
+  }
+}
+
+// Một số trò chơi lưu kỷ lục theo cấp độ hoặc lưu thành tích ngoài điểm số.
+const legacyRecords = {
+  'co-caro': ['tobirift-co-caro-stats', 'bestStreak', 'ván liên tiếp'],
+  'dap-chuot': ['tobirift-dap-chuot-scores', 'best', ''],
+  'simon': ['tobirift:simon:best-round', null, 'vòng'],
+  'doan-chu': ['tobirift:doan-chu:best', 'best', 'lượt'],
+  'o-an-quan': ['tobirift:o-an-quan:best', 'wins', 'ván thắng'],
+  'xep-mau': ['tobirift:xep-mau:best', null, 'nước'],
+};
+const timeRecords = {
+  'do-min': ['de', 'vua', 'kho'].map(level => `tobirift-do-min-best-${level}`),
+  'me-cung': [11, 17, 25].map(size => bestKey(`me-cung-${size}`)),
+  sudoku: ['easy', 'medium', 'hard'].map(level => `tobirift:sudoku:best:${level}`),
+};
+
+function getBest(game) {
+  const standard = readRecord(bestKey(game));
+  if (isNumber(standard)) return { value: standard, unit: '' };
+
+  const legacy = legacyRecords[game];
+  if (legacy) {
+    const [key, field, unit] = legacy;
+    const saved = readRecord(key);
+    const value = field ? saved?.[field] : saved;
+    if (isNumber(value)) return { value, unit };
+  }
+
+  const times = timeRecords[game]?.map(readRecord).filter(time => isNumber(time) && time > 0);
+  if (times?.length) return { value: Math.min(...times), unit: 'giây' };
+
+  const record = standard ?? readRecord(`tobirift:${game}:best`);
+  if (isNumber(record)) return { value: record, unit: '' };
+
+  const score = record?.score ?? record?.bestScore;
+  if (isNumber(score)) return { value: score, unit: '' };
+
+  if (isNumber(record?.moves)) return { value: record.moves, unit: 'lượt' };
+  return null;
+}
+
+function getLastPlayed(game) {
+  const saved = readStorage(`tobirift-${game}-last-played`);
+  if (!saved?.trim()) return 0;
+  const time = Number(saved);
+  return Number.isFinite(time) ? Math.max(0, time) : Math.max(0, Date.parse(saved) || 0);
+}
+
+const cards = [...list.children].map(item => {
+  const link = item.querySelector('.game-card');
+  const game = link.pathname.split('/').pop().replace(/\.html$/, '');
+  const title = link.querySelector('.game-card-title').textContent;
+  const category = link.querySelector('.game-card-meta > :first-child').textContent;
+  return {
+    item, link, game, title, category,
+    searchable: normalize(`${title} ${game.replaceAll('-', ' ')}`),
+    status: link.querySelector('.game-card-status'),
+  };
+}).sort((a, b) => collator.compare(a.title, b.title));
+
+// Dùng ngày địa phương, quy đổi qua UTC để mỗi ngày tăng đúng một đơn vị.
+const now = new Date();
+const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86_400_000;
+const featured = cards[(day % cards.length + cards.length) % cards.length];
+const badge = document.createElement('span');
+badge.className = 'game-card-featured';
+badge.textContent = 'Nổi bật hôm nay';
+featured.link.prepend(badge);
+
+const counts = new Map();
+for (const { category } of cards) counts.set(category, (counts.get(category) ?? 0) + 1);
+for (const button of filters) {
+  const category = button.dataset.category;
+  const count = category ? counts.get(category) ?? 0 : cards.length;
+  button.append(` (${count})`);
+}
+
+let category = '';
+
+function filterCards() {
+  const terms = normalize(search.value).trim().split(/\s+/);
+  let visible = 0;
+  for (const card of cards) {
+    const matches = (!category || card.category === category)
+      && terms.every(term => card.searchable.includes(term));
+    card.item.hidden = !matches;
+    if (matches) visible++;
+  }
+  results.textContent = visible ? `${visible} trò chơi` : 'Không tìm thấy trò chơi.';
+}
+
+function sortCards() {
+  const key = sort.value;
+  const others = cards.filter(card => card !== featured);
+  if (key !== 'title') {
+    // Khi điểm hoặc ngày trùng nhau, giữ thứ tự A–Z.
+    others.sort((a, b) => (b[key] ?? -Infinity) - (a[key] ?? -Infinity) || 0);
+  }
+  list.append(featured.item, ...others.map(card => card.item));
+}
+
+function refreshRecords() {
+  for (const card of cards) {
+    const best = getBest(card.game);
+    card.score = best && !best.unit ? best.value : null;
+    card.lastPlayed = getLastPlayed(card.game);
+    if (best) {
+      const unit = best.unit ? ` ${best.unit}` : '';
+      card.status.textContent = `Kỷ lục: ${numberFormat.format(best.value)}${unit}`;
+    } else {
+      card.status.textContent = 'Chưa chơi';
+    }
+  }
+  sortCards();
+}
+
+for (const button of filters) {
+  button.addEventListener('click', () => {
+    category = button.dataset.category;
+    for (const filter of filters) filter.setAttribute('aria-pressed', String(filter === button));
+    filterCards();
+  });
+}
+search.addEventListener('input', filterCards);
+sort.addEventListener('change', sortCards);
+window.addEventListener('pageshow', event => {
+  if (event.persisted) refreshRecords();
+});
+
+refreshRecords();
+filterCards();
+controls.hidden = false;
