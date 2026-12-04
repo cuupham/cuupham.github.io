@@ -32,14 +32,16 @@ function writeJson(key, value) {
 /**
  * Lưu vị trí đang đọc của một truyện.
  * @param {string} truyenId
- * @param {{ tap: string, chuong: string, scrollY: number }} viTri
+ * @param {{ tap: string, chuong: string, scrollY: number, updatedAt: number }} viTri
  */
-export function saveProgress(truyenId, { tap, chuong, scrollY }) {
+export function saveProgress(truyenId, { tap, chuong, scrollY, updatedAt }) {
+  const saved = getProgress(truyenId);
+  if (saved && Date.parse(saved.updatedAt) > updatedAt) return;
   writeJson(PROGRESS_PREFIX + truyenId, {
     tap,
     chuong,
     scrollY: Math.max(0, Math.round(scrollY || 0)),
-    updatedAt: new Date().toISOString(),
+    updatedAt: new Date(updatedAt).toISOString(),
   });
 }
 
@@ -60,8 +62,7 @@ export function getResume(truyenId) {
 /** Đánh dấu một chương đã đọc xong. */
 export function markChapterRead(truyenId, tap, chuong) {
   const key = maChuong(tap, chuong);
-  const list = readJson(READ_PREFIX + truyenId, []);
-  if (!Array.isArray(list)) return;
+  const list = getReadChapters(truyenId);
   if (!list.includes(key)) {
     list.push(key);
     writeJson(READ_PREFIX + truyenId, list);

@@ -426,3 +426,119 @@ test('legacy story, character, and chapter bookmarks retain their query paramete
     await expect(page.locator(selector)).toHaveText(title);
   }
 });
+
+const readerChapter = chapter => `/truyen/read.html?story=doi-chong&tap=tap-1&chuong=chuong-${chapter}`;
+const readerProgressKey = 'tobirift:progress:doi-chong';
+
+test('a legacy chapter bookmark works with referrers disabled', async ({ page, baseURL }) => {
+  await page.route('**/read.html?*', async route => {
+    if (new URL(route.request().url()).pathname !== '/read.html') return route.fallback();
+    const response = await route.fetch();
+    await route.fulfill({ response, headers: { ...response.headers(), 'referrer-policy': 'no-referrer' } });
+  });
+  await page.goto(readerChapter(2).replace('/truyen', ''), { waitUntil: 'commit' });
+  await expect(page).toHaveURL(new URL(readerChapter(2), baseURL).href);
+  await expect(page.locator('#chapter-title')).toHaveText(/^Chương 2:/);
+  expect(await page.evaluate(() => document.referrer)).toBe('');
+});
+
+test('story resume validates the saved chapter and can restart from chapter one', async ({ page, baseURL }) => {
+  await page.goto('/truyen/doi-chong.html');
+  await page.evaluate(key => {
+    localStorage.setItem(key, JSON.stringify({ tap: 'tap-1', chuong: 'chuong-999' }));
+  }, readerProgressKey);
+  await page.reload();
+  await expect(page.locator('#link-doc-dau')).toBeVisible();
+  await expect(page.locator('#resume-banner')).toBeHidden();
+
+  await page.evaluate(key => {
+    localStorage.setItem(key, JSON.stringify({ tap: 'tap-1', chuong: 'chuong-2', scrollY: 200 }));
+  }, readerProgressKey);
+  await page.reload();
+  await expect(page.locator('#resume-tiep')).toHaveAttribute('href', readerChapter(2));
+  await page.locator('#resume-dau').click();
+  await expect(page).toHaveURL(new URL(readerChapter(1), baseURL).href);
+  await expect(page.locator('#chapter-title')).toHaveText(/^Chương 1:/);
+  expect(await page.evaluate(key => localStorage.getItem(key), readerProgressKey)).toBeNull();
+});
+
+test('an idle reader tab cannot overwrite progress from a later chapter on pagehide', async ({ page, context }) => {
+  await page.goto(readerChapter(1));
+  await expect(page.locator('#chapter-title')).toHaveText(/^Chương 1:/);
+  const laterTab = await context.newPage();
+  await laterTab.goto(readerChapter(2));
+  await expect(laterTab.locator('#chapter-title')).toHaveText(/^Chương 2:/);
+  await laterTab.goto('/truyen/');
+  const saved = await laterTab.evaluate(key => localStorage.getItem(key), readerProgressKey);
+  expect(JSON.parse(saved).chuong).toBe('chuong-2');
+
+  await page.goto('/truyen/');
+  expect(await page.evaluate(key => localStorage.getItem(key), readerProgressKey)).toBe(saved);
+});
+
+test('reading to the end repairs a non-array chapter history', async ({ page }) => {
+  const key = 'tobirift:read:doi-chong';
+  await page.addInitScript(key => localStorage.setItem(key, '{}'), key);
+  await page.goto(readerChapter(1));
+  await expect(page.locator('#chapter-title')).toHaveText(/^Chương 1:/);
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await expect.poll(() => page.evaluate(key => JSON.parse(localStorage.getItem(key)), key))
+    .toEqual(['tap-1/chuong-1']);
+});
+
+test('reader contents keeps Tab focus inside and Escape restores focus', async ({ page }) => {
+  await page.goto(readerChapter(2));
+  await expect(page.locator('#chapter-title')).toHaveText(/^Chương 2:/);
+  const open = page.locator('#toc-open');
+  const close = page.locator('#toc-close');
+  const sheet = page.getByRole('dialog', { name: 'Mục lục truyện' });
+  await open.click();
+  await expect(close).toBeFocused();
+  await page.keyboard.press('Shift+Tab');
+  await expect(sheet.getByRole('link').last()).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(close).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(sheet.getByRole('link').first()).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(sheet).toBeHidden();
+  await expect(open).toBeFocused();
+});
+
+test('reader shows loading and retries a failed chapter download', async ({ page }) => {
+  const module = '**/data/doi-chong/tap-1/chuong-2.js';
+  let failDownload;
+  const pending = new Promise(resolve => { failDownload = resolve; });
+  await page.route(module, async route => {
+    await pending;
+    await route.abort();
+  }, { times: 1 });
+
+  await page.goto(readerChapter(2), { waitUntil: 'domcontentloaded' });
+  try {
+    await expect(page.getByText('Đang tải chương…')).toBeVisible();
+    await expect(page.locator('.reader-content')).toHaveAttribute('aria-busy', 'true');
+  } finally {
+    failDownload();
+  }
+  await expect(page.getByText('Không tải được chương. Vui lòng thử lại.')).toBeVisible();
+  await expect(page.getByText('Đang tải chương…')).toBeHidden();
+  await page.getByRole('button', { name: 'Thử lại' }).click();
+  await expect(page.locator('#chapter-title')).toHaveText(/^Chương 2:/);
+  await expect(page.locator('#chapter-body > p').first()).toBeVisible();
+});
+
+test('reader distinguishes an unwritten chapter from an unknown chapter slug', async ({ page }) => {
+  await page.route('**/data/doi-chong/tap-1/chuong-2.js', route => route.fulfill({
+    contentType: 'text/javascript',
+    body: 'export const CHUONG = { noiDung: [] };',
+  }));
+  await page.goto(readerChapter(2));
+  await expect(page.getByText('Chương chưa có nội dung thật — chờ chủ site điền.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Thử lại' })).toHaveCount(0);
+
+  await page.goto(readerChapter(999));
+  await expect(page.getByRole('heading', { name: 'Không tìm thấy chương.' })).toBeVisible();
+  await expect(page.locator('#chapter-body')).toContainText('Chương được yêu cầu không có trong mục lục truyện.');
+  await expect(page.getByText('Tập này chưa có chương nào.')).toHaveCount(0);
+});

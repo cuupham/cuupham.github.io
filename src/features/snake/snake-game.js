@@ -52,7 +52,6 @@ function cloneSnake(snake) {
 }
 
 export class SnakeGame {
-  #animationFrameId = null;
   #state = 'idle'; // idle | countdown | playing | dying | over
   #round = new SnakeRound();
   #prevSnake = null;
@@ -86,11 +85,7 @@ export class SnakeGame {
     this.directionPad = root.querySelector('.direction-pad');
     this.#reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
     this.#decor = this.#makeDecor();
-    try {
-      this.#best = Number(localStorage.getItem(BEST_KEY)) || 0;
-    } catch (error) {
-      this.#best = 0;
-    }
+    this.#best = this.#readBest();
     if (this.bestScore) this.bestScore.value = this.#best;
 
     // Canvas nội bộ nhân DPR cho nét trên màn hình điện thoại, CSS vẫn co giãn.
@@ -119,9 +114,18 @@ export class SnakeGame {
     this.#lastTime = performance.now();
     const loop = now => {
       this.#frame(now);
-      this.#animationFrameId = requestAnimationFrame(loop);
+      requestAnimationFrame(loop);
     };
-    this.#animationFrameId = requestAnimationFrame(loop);
+    requestAnimationFrame(loop);
+  }
+
+  #readBest() {
+    try {
+      const best = Number(localStorage.getItem(BEST_KEY));
+      return Number.isFinite(best) ? best : 0;
+    } catch {
+      return this.#best;
+    }
   }
 
   // --- Vòng chơi ----------------------------------------------------------
@@ -164,15 +168,16 @@ export class SnakeGame {
     } else {
       this.#sounds.lose();
     }
-    if (this.#round.points > this.#best) {
-      this.#best = this.#round.points;
+    const storedBest = this.#readBest();
+    if (this.#round.points > storedBest) {
       try {
-        localStorage.setItem(BEST_KEY, String(this.#best));
+        localStorage.setItem(BEST_KEY, String(this.#round.points));
       } catch (error) {
         // Bỏ qua: kỷ lục chỉ giữ trong phiên.
       }
-      if (this.bestScore) this.bestScore.value = this.#best;
     }
+    this.#best = Math.max(this.#best, storedBest, this.#round.points);
+    if (this.bestScore) this.bestScore.value = this.#best;
   }
 
   #showEnd() {

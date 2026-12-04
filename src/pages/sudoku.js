@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { recordGamePlay } from '../features/shared/game-common.js';
 
 const SIZE = 9;
 const BOX_SIZE = 3;
@@ -177,6 +178,7 @@ function elapsedTime() {
 
 function startTimer() {
   if (round.startedAt !== null) return;
+  recordGamePlay(board.closest('.game'));
   round.startedAt = performance.now();
   timerId = window.setInterval(() => {
     timer.textContent = formatTime(elapsedTime());

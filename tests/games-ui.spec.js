@@ -156,6 +156,23 @@ test('Batch 7 Đoán Số end overlay shows all three result actions', async ({ 
   await page.getByLabel('Số bạn đoán').fill('51');
   await page.getByRole('button', { name: 'Đoán', exact: true }).click();
   await expectEndActions(overlay, 'doan-so');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('tobirift:doan-so:best'))))
+    .toEqual({ wins: 1, bestScore: 70, fewestGuesses: 1 });
+});
+
+test('Sliding Puzzle reads existing timed records and falls back for invalid ones', async ({ page }) => {
+  await page.goto('/games/truot-so.html');
+  const bestMoves = page.locator('#best-score');
+  const bestTime = page.locator('#best-time');
+  await page.evaluate(() => localStorage.setItem('tobirift-truot-so-best', '{"moves":17,"elapsed":12300}'));
+  await page.reload();
+  await expect(bestMoves).toHaveText('17');
+  await expect(bestTime).toHaveText('00:12,3');
+
+  await page.evaluate(() => localStorage.setItem('tobirift-truot-so-best', '{"moves":0,"elapsed":-1}'));
+  await page.reload();
+  await expect(bestMoves).toHaveText('—');
+  await expect(bestTime).toHaveText('—');
 });
 
 async function expectTargetSizes(targets, minimum, dimensions = ['width', 'height']) {
@@ -267,4 +284,146 @@ test.describe('coarse pointer', () => {
       await expect(page.locator('.game-hint')).toBeVisible();
     }
   });
+});
+
+test('Memory restart clears the pending mismatch and cannot match one card to itself', async ({ page }) => {
+  await page.clock.install({ time: 0 });
+  await page.clock.pauseAt(1_000);
+  await page.goto('/games/memory.html');
+  await page.locator('#overlay-action').press('Enter');
+  const cards = page.locator('.memory-card');
+  const symbols = await cards.locator('.memory-card-front').evaluateAll(faces => faces.map(face => face.className));
+  const different = symbols.findIndex(symbol => symbol !== symbols[0]);
+
+  await cards.first().press('Enter');
+  await cards.nth(different).press('Enter');
+  await page.locator('#restart').press('Enter');
+  await cards.first().press('Enter');
+  await page.clock.runFor(701);
+  await cards.first().press('Enter');
+
+  await expect(page.locator('.memory-card.is-matched')).toHaveCount(0);
+  await expect(page.locator('.memory-card.is-flipped')).toHaveCount(1);
+  await expect(page.locator('#moves')).toHaveText('0');
+});
+
+for (const writeFails of [false, true]) {
+  test(`Memory measures wall time and reports the record write result (write fails: ${writeFails})`, async ({ page }) => {
+    await page.clock.install({ time: 0 });
+    await page.clock.pauseAt(1_000);
+    await page.addInitScript(fail => {
+      if (!fail) return;
+      localStorage.setItem('tobirift-memory-best', JSON.stringify({ moves: 10, seconds: 30 }));
+      const setItem = Storage.prototype.setItem;
+      Storage.prototype.setItem = function (key, value) {
+        if (key === 'tobirift-memory-best') throw new DOMException('Storage full', 'QuotaExceededError');
+        return setItem.call(this, key, value);
+      };
+    }, writeFails);
+    await page.goto('/games/memory.html');
+    await page.locator('#overlay-action').press('Enter');
+    const cards = page.locator('.memory-card');
+    const symbols = await cards.locator('.memory-card-front').evaluateAll(faces => faces.map(face => face.className));
+    await cards.first().press('Enter');
+
+    // Fast-forward fires a repeating timer at most once, as when a tab wakes up.
+    await page.clock.fastForward(12_000);
+    await expect(page.locator('#time')).toHaveText('0:12');
+    for (const symbol of new Set(symbols)) {
+      for (const [index, face] of symbols.entries()) {
+        if (face === symbol && index !== 0) await cards.nth(index).press('Enter');
+      }
+    }
+
+    await expect(page.locator('#overlay-sub')).toContainText('0:12');
+    const best = await page.evaluate(() => JSON.parse(localStorage.getItem('tobirift-memory-best')));
+    if (writeFails) {
+      await expect(page.locator('#overlay-sub')).not.toContainText('Kỷ lục mới!');
+      await expect(page.locator('#best')).toContainText('0:30');
+      expect(best).toEqual({ moves: 10, seconds: 30 });
+    } else {
+      await expect(page.locator('#overlay-sub')).toContainText('Kỷ lục mới!');
+      await expect(page.locator('#best')).toContainText('0:12');
+      expect(best).toEqual({ moves: 8, seconds: 12 });
+    }
+  });
+}
+
+test('2048 freezes the winning board until the player continues', async ({ page }) => {
+  await page.route(/\/src\/features\/game-2048\/game-2048\.js$/, route => route.fulfill({
+    contentType: 'text/javascript',
+    body: `
+      export * from './game-2048.js?fixture=real';
+      import { emptyBoard, createTile } from './game-2048.js?fixture=real';
+      export function newGame() {
+        const board = emptyBoard();
+        board[0] = [1024, 1024, null, null].map(value => value && createTile(value));
+        return board;
+      }
+    `,
+  }));
+  await page.goto('/games/2048.html');
+  await page.locator('#overlay-action').click();
+  await page.keyboard.press('ArrowLeft');
+  const continueButton = page.getByRole('button', { name: 'Chơi tiếp', exact: true });
+  await expect(continueButton).toBeVisible();
+  const board = page.locator('#tiles-2048');
+  const snapshot = await board.innerHTML();
+
+  for (const key of ['ArrowRight', 'ArrowDown', 'ArrowLeft', 'ArrowUp']) await page.keyboard.press(key);
+  expect(await board.innerHTML()).toBe(snapshot);
+  await expect(page.locator('#score')).toHaveText('2048');
+  await expect(continueButton).toBeVisible();
+
+  await continueButton.click();
+  await page.keyboard.press('ArrowDown');
+  expect(await board.innerHTML()).not.toBe(snapshot);
+  await expect(continueButton).toBeHidden();
+});
+
+for (const storedBest of ['10', 'Infinity']) {
+  test(`Snake checks the current stored best at the end of a round (${storedBest})`, async ({ page, context }) => {
+    await page.addInitScript(() => { Math.random = () => 208.5 / 397; });
+    await page.clock.install({ time: 0 });
+    await page.clock.pauseAt(1_000);
+    await page.goto('/games/snake.html');
+    const otherTab = await context.newPage();
+    await otherTab.goto('/games/');
+    await otherTab.evaluate(best => localStorage.setItem('tobirift-snake-best', best), storedBest);
+    await otherTab.close();
+
+    await page.locator('#start').press('Enter');
+    await page.clock.runFor(4_000);
+    await expect(page.locator('#start')).toHaveText('Chơi lại');
+    const score = Number(await page.locator('#score').textContent());
+    expect(score).toBeGreaterThan(0);
+    expect(score).toBeLessThan(10);
+    const expectedBest = storedBest === 'Infinity' ? String(score) : storedBest;
+    await expect(page.locator('#best-score')).toHaveJSProperty('value', expectedBest);
+    expect(await page.evaluate(() => localStorage.getItem('tobirift-snake-best'))).toBe(expectedBest);
+  });
+}
+
+test('game recency tracks gameplay rather than incidental overlay input', async ({ page }) => {
+  await page.goto('/games/memory.html');
+  await page.locator('#overlay-title').click();
+  await page.locator('#overlay-action').focus();
+  await page.keyboard.press('ArrowDown');
+  const played = page.locator('[data-game-played]');
+  await expect(played).toBeHidden();
+  expect(await page.evaluate(() => localStorage.getItem('tobirift-memory-last-played'))).toBeNull();
+
+  await page.locator('#overlay-action').click();
+  await expect(played).toBeHidden();
+  await page.locator('.memory-card').first().click();
+  await expect(played).toBeVisible();
+  await page.goto('/games/');
+  await expect(page.locator('.game-card[href="/games/memory.html"]')).toContainText('Đã chơi · Chơi tiếp');
+
+  await page.goto('/games/co-caro.html');
+  const cell = page.locator('.co-caro-cell[tabindex="0"]');
+  await cell.press('ArrowRight');
+  await expect(played).toBeHidden();
+  await cell.press('Enter');
+  await expect(played).toBeVisible();
 });

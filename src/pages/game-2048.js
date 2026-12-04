@@ -28,6 +28,7 @@ let score = 0;
 let best = 0;
 let started = false;
 let won = false;
+let awaitingContinue = false;
 let over = false;
 let tileElements = new Map();
 let touchStart = null;
@@ -90,6 +91,7 @@ function newGame() {
   board = createBoard();
   score = 0;
   won = false;
+  awaitingContinue = false;
   over = false;
   started = false;
   tileElements.clear();
@@ -102,7 +104,7 @@ function newGame() {
 }
 
 function move(direction) {
-  if (!started || over) return;
+  if (!started || over || awaitingContinue) return;
   const result = slide(board, direction);
   if (!result.moved) return;
   board = result.board;
@@ -116,6 +118,7 @@ function move(direction) {
   );
   if (!won && hasTileAtLeast(board, WIN_TILE_VALUE)) {
     won = true;
+    awaitingContinue = true;
     statusEl.textContent = `Bạn đã đạt ${WIN_TILE_VALUE}!`;
     gameOverlay.show('Bạn thắng!', `Bạn đã ghép được ô ${WIN_TILE_VALUE} với ${score} điểm.`, 'Chơi lại', 'Chơi tiếp');
     return;
@@ -161,6 +164,7 @@ overlayButton.addEventListener('click', () => {
 });
 
 overlaySecondary.addEventListener('click', () => {
+  awaitingContinue = false;
   gameOverlay.hide();
   statusEl.textContent = 'Chơi tiếp — ghép lên cao hơn nữa.';
 });

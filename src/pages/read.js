@@ -34,6 +34,7 @@ const params = storySearchParams('/read.html');
 const storyId = params.get('story') || '';
 const tapId = params.get('tap') || '';
 const chuongId = params.get('chuong') || '';
+const openedAt = Date.now();
 
 // Chỉ cho ký tự an toàn trước khi dùng trong đường dẫn import.
 const hopLe = (v) => /^[a-z0-9-]+$/.test(v);
@@ -88,21 +89,23 @@ let thongTinTruyen = null;
 let tap = null;
 let chuongMeta = null; // { id, soChuong, tieuDe } trong info.js
 let chuongData = null; // CHUONG từ file chương, nếu có
+let downloadFailed = false;
 
-if (story && hopLe(storyId) && hopLe(tapId) && hopLe(chuongId)) {
+if (story) {
   thongTinTruyen = await loadStoryInfo(storyId);
+  downloadFailed = !thongTinTruyen && Boolean(chuongId);
 }
 
 if (thongTinTruyen) {
   tap = timTap(thongTinTruyen, tapId);
   chuongMeta = tap ? tap.cacChuong.find((c) => c.id === chuongId) : null;
-  if (chuongMeta) {
+  if (chuongMeta && hopLe(storyId) && hopLe(tapId) && hopLe(chuongId)) {
     try {
       ({ CHUONG: chuongData } = await import(
         `../../data/${storyId}/${tapId}/chuong-${chuongMeta.soChuong}.js`
       ));
     } catch {
-      chuongData = null; // File chương chưa tồn tại: khung trống, không bịa nội dung.
+      downloadFailed = true;
     }
   }
 }
@@ -132,27 +135,37 @@ if (story) {
 
 // ---------- Nội dung ----------
 function hienKhungTrong() {
+  let message = 'Chương chưa có nội dung thật — chờ chủ site điền.';
   if (!story) {
     titleEl.textContent = 'Chương chưa có nội dung';
     subEl.textContent = '';
   } else if (chuongMeta) {
     titleEl.textContent = `Chương ${chuongMeta.soChuong}: ${chuongMeta.tieuDe}`;
     subEl.textContent = tapLabel;
+  } else if (chuongId) {
+    titleEl.textContent = downloadFailed ? story.tieuDe : 'Không tìm thấy chương.';
+    message = 'Chương được yêu cầu không có trong mục lục truyện.';
   } else if (tap) {
     titleEl.textContent = `${story.tieuDe} — ${tapLabel}`;
     subEl.textContent = 'Tập này chưa có chương nào.';
   } else {
     titleEl.textContent = story.tieuDe;
-    subEl.textContent = 'Chưa chọn chương — mở mục lục để chọn chương.';
+    message = 'Chưa chọn chương — mở mục lục để chọn chương.';
+    subEl.textContent = message;
   }
   const empty = document.createElement('div');
   empty.className = 'empty-chapter';
   const p = document.createElement('p');
-  p.textContent =
-    story && !chuongMeta && !tap
-      ? 'Chưa chọn chương — mở mục lục để chọn chương.'
-      : 'Chương chưa có nội dung thật — chờ chủ site điền.';
+  p.textContent = downloadFailed ? 'Không tải được chương. Vui lòng thử lại.' : message;
   empty.append(p);
+  if (downloadFailed) {
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.className = 'button';
+    retry.textContent = 'Thử lại';
+    retry.addEventListener('click', () => location.reload());
+    empty.append(retry);
+  }
   if (story) {
     const back = document.createElement('a');
     back.className = 'button';
@@ -163,7 +176,8 @@ function hienKhungTrong() {
   bodyEl.append(empty);
 }
 
-if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length > 0) {
+const hasChapterContent = Array.isArray(chuongData?.noiDung) && chuongData.noiDung.length > 0;
+if (hasChapterContent) {
   titleEl.textContent = `Chương ${chuongData.soChuong}: ${chuongData.tieuDe}`;
   subEl.textContent = `${tapLabel} · Chương ${chuongData.soChuong}`;
   const art = chuongData.minhHoa;
@@ -264,7 +278,17 @@ tocOpenBtn.addEventListener('click', moToc);
 tocCloseBtn.addEventListener('click', dongToc);
 tocOverlay.addEventListener('click', dongToc);
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && !tocSheet.hidden) dongToc();
+  if (tocSheet.hidden) return;
+  if (e.key === 'Escape') dongToc();
+  if (e.key !== 'Tab') return;
+
+  const links = tocListEl.querySelectorAll('a[href]');
+  const end = links[links.length - 1] ?? tocCloseBtn;
+  const active = document.activeElement;
+  if (!tocSheet.contains(active) || active === (e.shiftKey ? tocCloseBtn : end)) {
+    e.preventDefault();
+    (e.shiftKey ? end : tocCloseBtn).focus();
+  }
 });
 
 // ---------- Chương trước / sau (chỉ khi có chương thật kề trước/sau) ----------
@@ -346,7 +370,7 @@ document.addEventListener('click', (e) => {
 });
 
 // ---------- Tiến độ: lưu vị trí cuộn, đánh dấu đã đọc khi đọc tới cuối ----------
-if (story && chuongData) {
+if (hasChapterContent) {
   const capNhatTienDo = () => {
     const scrollRange = document.body.scrollHeight - window.innerHeight;
     const pct = scrollRange > 0 ? Math.max(0, Math.min(100, window.scrollY / scrollRange * 100)) : 0;
@@ -355,10 +379,14 @@ if (story && chuongData) {
   capNhatTienDo();
   let saveTimer = null;
   let daDanhDau = false;
+  let updatedAt = openedAt;
+  let hasScrolled = false;
   const luu = () => {
-    saveProgress(story.id, { tap: tapId, chuong: chuongId, scrollY: window.scrollY });
+    saveProgress(story.id, { tap: tapId, chuong: chuongId, scrollY: window.scrollY, updatedAt });
   };
   window.addEventListener('scroll', () => {
+    hasScrolled = true;
+    updatedAt = Date.now();
     capNhatTienDo();
     clearTimeout(saveTimer);
     saveTimer = setTimeout(luu, PROGRESS_SAVE_DELAY_MS);
@@ -377,5 +405,12 @@ if (story && chuongData) {
       capNhatTienDo();
     }));
   }
-  window.addEventListener('pagehide', luu);
+  window.addEventListener('pagehide', () => {
+    clearTimeout(saveTimer);
+    const current = getProgress(story.id);
+    // Một tab chưa cuộn không được đẩy lùi chương đã lưu.
+    if (!hasScrolled && current &&
+        flat.findIndex(({ tap, chuong }) => tap.id === current.tap && chuong.id === current.chuong) > viTri) return;
+    luu();
+  });
 }

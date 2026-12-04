@@ -8,6 +8,32 @@ export const SWIPE_MIN_PX = 24;
 export const bestKey = (gameId) => `tobirift-${gameId}-best`;
 export const lastPlayedKey = (gameId) => `tobirift-${gameId}-last-played`;
 
+export function readGameRecord(key) {
+  try {
+    return JSON.parse(localStorage.getItem(key));
+  } catch {
+    return null;
+  }
+}
+
+export function writeGameRecord(key, record) {
+  try {
+    localStorage.setItem(key, JSON.stringify(record));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function recordGamePlay(game) {
+  try {
+    localStorage.setItem(lastPlayedKey(game.dataset.gameId), String(Date.now()));
+  } catch {
+    return;
+  }
+  game.querySelector('[data-game-played]').hidden = false;
+}
+
 function initGamePage(game) {
   const { gameId, sameCategory, nearbyGames } = game.dataset;
   const playArea = game.querySelector('.play-area');
@@ -39,22 +65,12 @@ function initGamePage(game) {
     // Game records and controls still work when storage is unavailable.
   }
 
-  function recordPlay() {
-    try {
-      localStorage.setItem(playedKey, String(Date.now()));
-    } catch {
-      return;
-    }
-    played.hidden = false;
+  // These games record play on the first game action instead of a start control.
+  if (!['co-caro', 'memory', 'sudoku'].includes(gameId)) {
+    const recordPlay = () => recordGamePlay(game);
+    start.addEventListener('click', recordPlay);
+    if (replay !== start) replay.addEventListener('click', recordPlay);
   }
-
-  start.addEventListener('click', recordPlay);
-  if (replay !== start) replay.addEventListener('click', recordPlay);
-
-  // Live-board games (co-caro, sudoku) open with the board already playable:
-  // record the first real interaction too, not just start/replay clicks.
-  playArea.addEventListener('pointerdown', recordPlay, { once: true });
-  playArea.addEventListener('keydown', recordPlay, { once: true });
 
   // Game-specific scripts own the overlay and can use it for pauses, countdowns,
   // or round feedback. Only a visible opening or replay control changes its style.
