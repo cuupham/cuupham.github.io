@@ -3,6 +3,7 @@ export const PROPER_NAME_SEEDS = {
   "ga-cuoi-khong-co-trai-dat": [
     "An",
     "Bến Tro",
+    "Ga",
     "Ga Mười Hai",
     "Kha",
     "Lụa",
