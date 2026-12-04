@@ -235,6 +235,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 178, chương 191–195",
       "suKien": "Rà nhật ký tại nguồn trong phạm vi được phép; đối mười tám địa chỉ, sáu chênh lệch gồm hai đã giữ và bốn chưa giữ. Nhận quyết định giữ đầu ra sáu địa chỉ kỳ chuyển, chưa kiểm bản dùng; nguồn thay còn chờ."
+    },
+    {
+      "moc": "Ngày 179, chương 196–200",
+      "suKien": "Kiểm chi phí sau giữ địa chỉ; cấp nguồn thực nối bữa ăn ba ngày trong phạm vi phê duyệt, dời in tài liệu tập huấn. Đối bản dùng sáu địa chỉ và lượt phục vụ mới; công bố kết quả rà hữu hạn, nguồn toàn kỳ và phạm vi ngoài lượt rà chưa giải quyết."
     }
   ],
   "quanHe": [
@@ -1573,6 +1577,36 @@ export const STORY_INFO = {
         "id": "chuong-195",
         "soChuong": 195,
         "tieuDe": "Giữ lại không có nghĩa là đã trả",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Một đường chỉ xanh",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Ba ngày lấy từ đâu",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Con số không được ra khỏi khung",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Mở lại từ chỗ người giao việc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Bảng tin sáng trong giờ bán",
         "arc": "arc-07"
       }
     ],
