@@ -16,6 +16,20 @@ export function duongDanBia(id) {
 
 export const STORIES = [
 {
+  "id": "mua-mua-duoc-dau-gia",
+  "highlightProperNames": true,
+  "tieuDe": "Mùa Mưa Được Đấu Giá",
+  "theLoai": "Khoa huyễn",
+  "tomTat": "Hai liên minh cao nguyên đã bán quyền mưa cả mùa và tranh cùng một dải mây. Kỹ sư Hà Nghi dẫn đội yếu hơn giành từng cửa sổ gió, trong khi cha cô tự nhận cung ứng cho phía đối phương và cơn mưa cứu vườn biến thành lũ trên tuyến đồng minh.",
+  "releasedAt": "2026-12-04",
+  "capNhat": "2026-12-04",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacTap": [
+    "tap-1"
+  ],
+  "trangChiTiet": "truyen/mua-mua-duoc-dau-gia.html"
+},
+{
   "id": "ga-cuoi-khong-co-trai-dat",
   "highlightProperNames": true,
   "tieuDe": "Ga Cuối Không Có Trái Đất",
