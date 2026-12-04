@@ -199,6 +199,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 103–105, chương 206–210",
       "suKien": "Kiểm hai đầu theo cấu hình chín toa: dừng vì dấu chuẩn quan sát, làm sạch và kiểm lại dưới quyền tổ ga; các biên hiện trường được đối, hoàn trả hiện trường và quyết toán, chưa cấp ca chuyển hay điện cổng. Sinh hoạt đoàn trả trước hạn 103 tới hết 106. Cảng chấp thuận kỳ ở có Lụa nhận trách nhiệm tại chỗ trong giới hạn được duyệt, nguồn riêng đã trả tới hết 112; thử kênh báo và phương án khi liên lạc gián đoạn. Ngày 105 An tự chọn ở lại chuẩn bị chỗ sống; Kha nhận tiếp tục hộ tống không gọi con về, tàu chưa rời. An và Lụa chuyển khu được bàn giao: 798 trên tàu, 2 ở cảng, tổng danh sách 800."
+    },
+    {
+      "moc": "Ngày 105–107, chương 211–215",
+      "suKien": "Chuyển việc kho sang người nhận ca có phạm vi; đối lại hiện vật và bản tải chín toa, 798 người dự kiến đi, hai người ở cảng vẫn trong danh sách 800. Sinh hoạt cùng bến trả trước hạn 106 tới hết 109; phí chuẩn bị vận hành từ quỹ đúng phạm vi đã trả. Cấu hình sửa được nhận theo điều kiện kỹ thuật cũ, không tăng biên; bến dịch vụ đầu xa mới đang xét, chưa ca điện hay quyền chạy. An gửi câu hỏi nhu cầu vật tư qua kho cảng, chưa đặt hàng hay hứa giao."
     }
   ],
   "quanHe": [
@@ -1617,5 +1621,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Toa trống phía sau",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Phần việc không theo chìa khóa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Hai chỗ ngồi trên bản tải",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Tờ hỏi chưa phải đơn hàng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Giá của một ngày chưa chạy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Lượt đường còn thiếu người nhận",
+        "arc": "arc-08"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
