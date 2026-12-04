@@ -41,13 +41,13 @@ for (const width of [390, 1440]) for (const theme of ['light', 'dark']) {
       const extra = Math.ceil(m / 30) === tap ? `STORY_INFO.tap${tap}.cacChuong.push({id:'chuong-${n}',soChuong:${n},tieuDe:'Fixture'});` : '';
       await route.fulfill({ response, body: await response.text() + '\n' + fixture + '\n' + extra });
     });
-    const paragraphs = ['Đọc Chồng. Lê Miên thử Đọc Chồng.', 'Lê Miên gọi Đọc Chồng.'];
+    const paragraphs = ['Chồng Thửa. Lê Miên thử Đọc Chồng.', 'Lê Miên gọi Chồng Thửa.'];
     for (const n of [gate, gate + 1]) {
       await page.route(`**/data/${serial}/tap-${Math.ceil(n / 30)}/chuong-${n}.js`, route => route.fulfill({ contentType: 'text/javascript', body: `export const CHUONG=${JSON.stringify({ soChuong: n, tieuDe: 'Fixture', noiDung: paragraphs })};` }));
       await page.goto(url(n));
       await expect(page.locator('.reader-content')).toHaveAttribute('aria-busy', 'false');
       expect(await page.locator('#chapter-body > p').allTextContents()).toEqual(paragraphs);
-      await expect(page.locator('.reader-technique')).toHaveText(['Đọc Chồng']);
+      await expect(page.locator('.reader-technique')).toHaveText(['Chồng Thửa']);
       await expect(page.locator('#chapter-body strong')).toHaveText(['Lê Miên', 'Lê Miên']);
       const style = await page.locator('.reader-technique').evaluate(n => { const t = getComputedStyle(n), p = getComputedStyle(n.parentElement), s = getComputedStyle(n.parentElement.querySelector('strong')); return [t.fontWeight, s.fontWeight, t.color, p.color]; });
       expect(style[0]).toBe(style[1]); expect(style[2]).toBe(style[3]);
@@ -69,3 +69,27 @@ for (const width of [390, 1440]) for (const theme of ['light', 'dark']) {
     expect(errors).toEqual([]);
   });
 }
+
+test('temporal canonical/alias share identity across paragraphs, chapter reset and literal text', async ({ page }) => {
+  await page.goto('/truyen/read.html');
+  const result = await page.evaluate(async () => {
+    const { createChapterHighlighter, appendHighlightedText } = await import('/src/features/novel/proper-names.js');
+    const info = { kyThuat: [{ id: 'doc', ten: 'Chồng Thửa', aliases: ['Đọc Chồng'], firstNamedChapter: 17, canonicalFromChapter: 131 }], highlightTechniques: { fromChapter: 131, mode: 'first-per-chapter' } };
+    const render = (chapter, paragraphs) => {
+      const f = createChapterHighlighter(paragraphs, { info, chapter, knownNames: ['Đọc Chồng', 'Chồng Thửa', 'Thửa'] });
+      const div = document.createElement('div');
+      for (const text of paragraphs) { const p = document.createElement('p'); appendHighlightedText(p, text, f(text)); div.append(p); }
+      return { text: [...div.children].map(p => p.textContent), labels: [...div.querySelectorAll('.reader-technique')].map(n => n.textContent), names: [...div.querySelectorAll('strong')].map(n => n.textContent) };
+    };
+    const paragraphs = ['x Chồng\tThửa & <strong>x</strong>', 'Đọc Chồng Chồng Thửa'];
+    return { paragraphs, canonical: render(131, paragraphs), reset: render(132, paragraphs), alias: render(131, ['Đọc Chồng Chồng Thửa Đọc Chồng']), historical: render(130, ['Đọc Chồng Đọc Chồng']) };
+  });
+  expect(result.canonical.text).toEqual(result.paragraphs);
+  expect(result.canonical.labels).toEqual(['Chồng\tThửa']);
+  expect(result.canonical.names).toEqual([]);
+  expect(result.reset).toEqual(result.canonical);
+  expect(result.alias.labels).toEqual(['Đọc Chồng']);
+  expect(result.alias.names).toEqual([]);
+  expect(result.historical.labels).toEqual([]);
+  expect(result.historical.names).toEqual(['Đọc Chồng', 'Đọc Chồng']);
+});
