@@ -1,0 +1,31 @@
+export const CHUONG = {
+  "id": "chuong-416",
+  "soChuong": 416,
+  "tieuDe": "Khoảng mái chưa dựng",
+  "arc": "arc-14",
+  "noiDung": [
+    "Mưa rơi qua chỗ đáng lẽ có mái che mới, làm ướt đầu giày Miên khi cô chờ hết lượt trả lời ngân sách. Phần mái bổ sung đã hoãn để bố trí nguồn thật, mái cũ và việc bảo trì an toàn vẫn giữ. Hôm nay cô cần kiểm khoản chi đi đúng đường, không đứng đây để bảo người chờ hãy vui vì bị ướt.",
+    "“Quyền đã bỏ giữ rồi, tiền có còn phải đối không?” một người hỏi.",
+    "“Còn. Khoản ngân sách chưa chi không tự hết.”",
+    "Đầu chịu nguồn mở bảng theo dõi hiện dùng. Đợt tiền thực đã chuyển được nối với đúng nghĩa vụ, không cộng thêm lần nữa; phần còn theo lịch nhiều năm giữ người chịu bố trí và mốc rà khả năng từng năm.",
+    "Miên đối phần được giao với người kiểm độc lập. Họ lần từ chứng từ chi sang xác nhận bên nhận rồi sang lịch nghĩa vụ, giữ riêng trạng thái đã giải phóng quyền. Không dùng một kết quả đúng để che một khoản còn phải trả.",
+    "Vân tới ở lượt hỏi chị đã chọn.",
+    "Chị không mang cha đi cùng. Trong túi là bản kê khoản từng tự trả, chị chỉ muốn biết quyết định hủy bảo đảm có làm yêu cầu ấy bị đóng theo không; buổi may chiều đã nhận, chị không thể đứng tới khi mưa tạnh.",
+    "“Phần này chưa được quyết định hoàn,” người trả lời nói.",
+    "“Vậy đừng ghi gia đình đã được giải quyết đủ.”",
+    "Anh đối số nhận, giữ riêng đường xử lý khoản tự trả và cho chị bản thể hiện đúng tình trạng. Vân đọc rồi cất, không bị yêu cầu ký một lời cảm ơn để chứng minh khoản ngân sách mới có ích.",
+    "Miên nhìn tay chị vuốt phẳng mép túi. Cô nhớ những lần chính mình muốn gom bữa ăn nhận được và tiền mất thành một kết quả đẹp. Vân chỉ muốn giữ phần chưa được trả đúng tên của nó.",
+    "“Chị có cần tôi đọc thêm không?” cô hỏi.",
+    "“Phần này tôi đọc được. Cô giữ giúp chỗ khô cho tờ kia.”",
+    "Cô dời cốc nước, để chị tự sắp. Việc nhờ nhỏ không mở cả tập giấy cho cô; Vân xếp xong, hỏi đúng giờ nơi nhận tiếp rồi về kịp phần công đã hẹn.",
+    "Trong lượt trả lời công khai sau đó, người giữ nguồn được hỏi vì sao mái mới chưa dựng. Ông có thể nói chung rằng đang ưu tiên, để người đứng dưới mưa tự đoán; ông cũng có thể đưa đúng quyết định hoãn cùng phần được giữ lại.",
+    "Ông chọn mang cả hai bản ra.",
+    "“Đây là việc chúng tôi chưa làm theo lịch cũ,” ông nói. “Phần tiền được bố trí lại ở đây. Mái đang dùng và khoản an toàn không nằm trong phần cắt.”",
+    "Một người bảo đi đường ấy thêm xa. Ông nhận ý kiến, chỉ lối chờ có mái hiện dùng và đầu nhận phản ánh, không lấy quyền tương lai vừa được hủy làm lý do chấm dứt lời phàn nàn của người đang sống.",
+    "Buổi trả lời kéo quá lượt dự tính. Người nhận ca kế tới đúng phần đã phân công, giữ giờ nghỉ của người trước; phần tổng hợp nội bộ được dời, không bớt người nhận hồ sơ để mọi bảng đều trông đúng hẹn.",
+    "Người bán đưa thêm khăn lau giày, Miên nhận rồi trả sau khi dùng. Cô hỏi giá suất ngày mai như một khách mua cơm, không xem phần thân quen lâu nay là khoản phải dành cho mình.",
+    "Miên mua suất cơm như thường lệ, ngồi dưới mái cũ. Mưa dội xuống phần nền trống; cô để giày ra ngoài cho ráo, mở nắp hộp bằng chiếc kẹp sau khi nhờ một tay giữ hộ.",
+    "Điện thoại có tin Túc: cậu đã nhận câu hỏi bổ sung thuộc hồ sơ của mình, sẽ tự đọc trước rồi hỏi chị phần chung. Cô đáp giờ có thể ngồi cùng, không hẹn ngay giữa buổi nghỉ khi vẫn cần ăn.",
+    "Cơm còn nóng. Quyền của người chưa sinh đã được đưa ra khỏi chỗ bảo đảm, nhưng người sống vẫn trả giá bằng lịch chi, công việc hoãn và những giờ chờ. Miên ăn chậm dưới mái còn dùng được; cô không còn cần gọi chỗ nền ướt kia là một thắng lợi để tin điều vừa làm là đúng."
+  ]
+};

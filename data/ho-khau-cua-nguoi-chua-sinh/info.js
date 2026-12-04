@@ -391,6 +391,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 380–384, chương 406–410",
       "suKien": "406 bàn giao tập huấn có trả công;407 hướng dẫn cũ bị giữ trước phát/đổi và kiểm độc lập;408 Túc tự dự hỏi/nhận phần cần đọc/chưa nộp;409 quầy đủ điều kiện mở+Hạnh tự nhận kết quả cư trú thật;410 kiểm ca kế+chi phí/Định chưa đại diện/phần khoản vay còn chờ 411–419/420."
+    },
+    {
+      "moc": "Ngày 385–389, chương 411–415",
+      "suKien": "Đối đủ danh mục còn ràng buộc; quyết định có thẩm quyền hủy vay quyền tương lai toàn thành, nghĩa vụ chuyển về ngân sách nhiều năm, đang kiểm thi hành. Miên và Túc đọc, được hướng dẫn độc lập và tự nộp yêu cầu quan hệ chăm sóc thật, chưa có kết quả. Định giữ phạm vi có người nhận, không lập đại diện ngầm."
+    },
+    {
+      "moc": "Ngày 390–398, chương 416–420",
+      "suKien": "Nguồn thực và chi phí hoãn được đối, công bố; kiểm độc lập đủ đầu giữ danh mục, hủy ràng buộc quyền tương lai có hiệu lực thực tế, công nợ ngân sách theo lịch nhiều năm. Sổ cư trú thật vận hành toàn thành theo quy chế. Túc tự theo dõi giấy trường có hạn, được xét và tự xác nhận giữ gia đình với Miên qua thủ tục thật; cập nhật và nhận kết quả đúng phạm vi. Định lập đại diện hữu hạn, vẫn cần hỗ trợ và đại diện cho việc vượt phạm vi. Khép truyện ở 420."
     }
   ],
   "quanHe": [
@@ -1075,7 +1083,7 @@ export const STORY_INFO = {
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
   },
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "tap4": {
     "id": "tap-4",
     "tenTap": "Tập 4 · Bản đồ thiếu một bờ",
@@ -3069,8 +3077,68 @@ export const STORY_INFO = {
         "soChuong": 410,
         "tieuDe": "Tên trên giấy không rửa được chiếc bát",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Những dòng chưa được gạch",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Phần chị có thể nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Tương lai ra khỏi cột bảo đảm",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Người đọc không ký thay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Hai lời xin được nhận riêng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Khoảng mái chưa dựng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Bản còn khóa ở đầu kia",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Túc tự mang giấy đến trường",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Người đại diện chỉ nhận phần đã đọc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Nhà có người tự chọn về",
+        "arc": "arc-14"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };

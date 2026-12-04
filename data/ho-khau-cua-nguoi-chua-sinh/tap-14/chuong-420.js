@@ -1,0 +1,32 @@
+export const CHUONG = {
+  "id": "chuong-420",
+  "soChuong": 420,
+  "tieuDe": "Nhà có người tự chọn về",
+  "arc": "arc-14",
+  "noiDung": [
+    "Túc buộc lại dây giày trước cửa, hỏi Miên đã mang phần giấy của chị chưa. Hôm nay họ tới nhận kết quả sau những lượt xác minh và giải thích bổ sung đã hoàn tất. Cuốn sách cậu đang đọc được để mở trên miếng kê khô; cậu muốn trở về đọc tiếp, sau khi tự nói lựa chọn cuối cùng ở đúng nơi nghe.",
+    "Miên kiểm túi, có cả thẻ đường.",
+    "Ở nơi trả kết quả, người phụ trách tiếp Túc riêng trước theo điều cậu chọn. Câu hỏi về việc lớn lên, chuyển chỗ ở và thay đổi nhu cầu chăm sóc được giải thích theo đúng thủ tục, cùng đường nghe ý kiến và trách nhiệm phải làm khi hoàn cảnh đổi.",
+    "“Cháu không phải hứa ở một địa chỉ mãi?”",
+    "“Không lấy lời hứa ấy thay phần lựa chọn đang xét.”",
+    "Cậu được nhắc có thể dừng để hỏi thêm, cư trú thật không bị lấy đi vì chưa thuận. Túc nhìn trang đã đọc nhiều lần; trong đó có người chăm sóc, việc phải làm và đường nói khi điều gì sai, không có một dòng biến cậu thành người trả ơn.",
+    "“Cháu chọn tiếp tục là gia đình với chị Miên,” cậu nói. “Theo phần đã được giải thích. Không ghi chúng cháu là ruột thịt.”",
+    "Người tiếp ghi đúng, đọc lại cho cậu xác nhận.",
+    "Miên vào phần của mình sau đó. Nơi xét đã đối việc sửa kê khai cũ, căn cứ cư trú và điều kiện chăm sóc thực tế qua hồ sơ cùng xác minh cần thiết; lời cô nhận không thay những việc ấy. Cô đọc lần cuối trách nhiệm mình sẽ có, không bỏ qua phần phải xin hỗ trợ khi vượt khả năng.",
+    "“Tôi nhận phần này,” cô nói.",
+    "Tay cô tê khi giữ bìa. Cô đặt xuống, xin một chiếc kẹp thay vì cố ký thật nhanh cho em khỏi thấy; Túc đang đọc bản của cậu, không đứng lên làm hộ phần chị phải tự làm.",
+    "Cơ quan có thẩm quyền hoàn tất quyết định xác lập quan hệ chăm sóc gia đình thật của hai người theo hồ sơ đã được xét và ý kiến tự nguyện được xác nhận. Miên không có mặt ở phía người làm hộ tịch; bản của cô được trả qua cùng đường người dân dùng.",
+    "Bộ phận giữ sổ cập nhật đúng quyết định.",
+    "Người kiểm độc lập mở từ đường tra trả kết quả, đối tên, phạm vi quan hệ và căn cứ cư trú. Túc tự xem bản dành cho mình, hỏi một chỗ dẫn sang phần trách nhiệm; người trả giải thích ngay trên nguồn rồi để cậu đọc hết.",
+    "“Đây là bản đã cập nhật, không chỉ giấy hẹn nữa?”",
+    "“Đúng phần vừa được đối. Những nơi nhận khác theo đường thông báo được hướng dẫn.”",
+    "Cậu nhận giấy, giữ cả trang chỉ nơi hỏi khi cần sửa. Quyết định không chữa máy ở trường trong một buổi, không miễn trách nhiệm Miên từng khai sai, không khiến bàn tay cô thôi tê. Nó gọi đúng điều hai người đã tự chọn và giao đúng việc người chăm sóc phải làm.",
+    "Ra khỏi bàn, Túc đưa bìa trống sang khi cô hỏi mượn.",
+    "Bảng ngoài quầy công bố sổ mới cấp quyền theo cư trú thực đã xác minh. Những đầu vận hành và đường kiểm đã nhận việc; ràng buộc vay quyền tương lai đã bị hủy, các khoản phải chi trở về ngân sách nhiều năm với lịch và người chịu trả lời. Trẻ chưa sinh không còn đứng ở cột trả thay cho bữa ăn của người hôm nay.",
+    "Miên đi qua bảng, không đứng chờ ai nhận ra mình. Tin Định báo đã về sau một lượt hỗ trợ nằm trong máy; anh vẫn có phần cần người đại diện, cô đáp giờ có thể được hỏi chứ không nhận sẵn tất cả.",
+    "Về nhà, Túc cất giấy trong ngăn khô rồi mở cửa sổ. Kệ chưa mua, cậu dời miếng kê khỏi chỗ ẩm trước khi đặt sách; Miên nhặt rau, nhờ em lấy chiếc rổ nếu đang rảnh.",
+    "“Em lấy được. Lát em đọc tiếp.”",
+    "Cô chừa phần bàn cho cậu. Trên giấy, hai người không chung huyết thống. Trong căn nhà có bát đũa cần rửa, tiền chợ phải tính và một cuốn sách đang chờ, Túc gọi chị bằng tiếng vẫn gọi từ trước; lần này không ai phải giữ tiếng ấy lại bằng một điều khai sai.",
+    "Miên đáp, bắc nồi cơm cho hai người ăn."
+  ]
+};
