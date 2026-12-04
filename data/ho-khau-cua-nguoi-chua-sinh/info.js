@@ -287,6 +287,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 229–233, chương 256–260",
       "suKien": "Bảo trì kiểm dây và tấm che trong giờ được phân, thử nước cho kết quả giới hạn; Liễu không nhận lời chứng rộng. Túc trả khoản quay lại đã nhận, giữ phần phí còn tranh luận; điểm đọc dùng ít giờ có xác nhận, người đã rút không phải ký lại. Lời tự nguyện trên bản cũ còn chờ đối nguồn."
+    },
+    {
+      "moc": "Ngày 234–238, chương 261–265",
+      "suKien": "Đối bản trích và lịch sử bàn giao, xác định quầy đã suy việc nhận giấy thành nhận thay; ban hành sửa có giữ lời cũ và kiểm một nơi dùng, đầu nhận còn lại chờ. Túc đối thêm nguồn khoản đi đầu, chưa thống nhất tiền hay xóa thời gian mất."
     }
   ],
   "quanHe": [
@@ -2029,6 +2033,36 @@ export const STORY_INFO = {
         "id": "chuong-260",
         "soChuong": 260,
         "tieuDe": "Chữ tự nguyện ở mép bản sao",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-261",
+        "soChuong": 261,
+        "tieuDe": "Phần giấy được phép mở",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-262",
+        "soChuong": 262,
+        "tieuDe": "Chữ chuyển và chữ nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-263",
+        "soChuong": 263,
+        "tieuDe": "Bản sửa chưa được dùng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-264",
+        "soChuong": 264,
+        "tieuDe": "Cuốn sổ còn một dòng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-265",
+        "soChuong": 265,
+        "tieuDe": "Nơi nhận đã đọc lại",
         "arc": "arc-09"
       }
     ],
