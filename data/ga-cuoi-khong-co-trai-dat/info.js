@@ -271,6 +271,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 155–157, chương 296–300",
       "suKien": "An từ chối buổi làm thêm trùng phần học và nghỉ, giữ công việc ngắn có giám sát cùng quyền ở riêng. Kha đối ranh bảo toàn nguồn với khả năng dùng hiện tại; Tín giữ bản tín hiệu ngoài vận hành. Lụa giữ yêu cầu dụng cụ riêng chưa có đồ hoàn trả. Buổi đọc chung có quyền không nghe, đọc giới hạn trước và đối lại hiểu biết: nguồn ghi của Uyên, các lượt nhận lưu, căn cứ giao phát khi tuyến nghỉ đã xác thực trọn trong phạm vi tư liệu; nhãn Trái Đất không chứng minh cứu viện hay nơi sống được. Kha khép việc truy nguồn đã đặt, không nhận kết luận về nơi Uyên ở sau ghi, không có Uyên trở lại. Đoàn nhận di sản tư liệu cũ, chọn hỏi điều kiện khảo sát hiện tại độc lập; câu hỏi được nhận, chưa đặt khảo sát, chưa phép chạy hay cư trú. Hai kỳ ở đã trả tới 158, 800 người không đổi, dự phòng 236,44 kg; chuyển chặng khảo sát 301–330, kết thúc cố định 420."
+    },
+    {
+      "moc": "Ngày 158–160, chương 301–305",
+      "suKien": "Nhận phạm vi khảo sát hiện trạng độc lập cho một khoang bảo dưỡng vành đai, khí chỉ là phần đầu, chưa cư trú hay chuyển khách. Trước hạn 158, phòng An–Lụa và bến đoàn được trả riêng tới hết 162 từ tiền thực có, hỗ trợ đã nhận và góp tự nguyện; lịch nghỉ tay, chăm nom giữ nguyên. Quyền vào, trách nhiệm dừng/thu hồi và giá được đối trước đặt; không góp không mất bữa hay quyền biết. Đặt lượt đo bằng quỹ được chọn và thực nhận; ca ngày 160 dừng trước cửa vì chế độ thông gió lệch phiếu, không mẫu hợp lệ hay kết luận môi trường. Công chuẩn bị đã dùng tính theo điều kiện; phần chưa làm chờ chọn, không hoàn tiền hay đặt lại tự động. 800 người, chín toa đứng bến; An không bị gọi về."
+    },
+    {
+      "moc": "Ngày 161–164, chương 306–310",
+      "suKien": "Sau ca dừng, giữ bữa và quyền không góp; Lụa chọn mượn dụng cụ đúng lượt, yêu cầu dụng cụ cũ vẫn chờ. Phía quản xác nhận chế độ/lối dịch vụ, phạm vi và giá phần đo còn lại được đối, tiền thực có trả bổ sung theo biên rồi mới đặt ca mới. Trước hạn 162, hai nơi trả kỳ bến/phòng, nguồn, nước, bữa/chăm nom riêng tới hết 166. Ca 163 kiểm máy và trạng thái, phát hiện thiếu mục đọc lại trong phiếu, tổ sửa nhận dạng trước đo; mẫu đúng vị trí/thời gian/chế độ được đọc đạt giới hạn khí của lượt đo đó, chưa cư trú. Bản báo 164 giữ giới hạn trước kết quả; chỉ nhận câu hỏi phạm vi bức xạ và nước, chưa đặt thêm, cư trú thử giữ ở mốc 330. Tín giữ giờ nghỉ, An giữ lớp và địa chỉ tự chọn; 798 người trên chín toa đứng bến cùng An–Lụa ở phòng, dự phòng 236,44 kg không đổi; kết thúc 420 giữ nguyên."
     }
   ],
   "quanHe": [
@@ -2250,5 +2258,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap11": {
+    "id": "tap-11",
+    "tenTap": "Tập 11 · Nơi một người có thể ở",
+    "cacChuong": [
+      {
+        "id": "chuong-301",
+        "soChuong": 301,
+        "tieuDe": "Câu hỏi có người nhận trách nhiệm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-302",
+        "soChuong": 302,
+        "tieuDe": "Hai ngày mai ở hai chiếc bàn",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-303",
+        "soChuong": 303,
+        "tieuDe": "Lượt chưa đáng để giữ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-304",
+        "soChuong": 304,
+        "tieuDe": "Phần không góp vẫn có bữa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-305",
+        "soChuong": 305,
+        "tieuDe": "Cửa khép trước lượt đo",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Canh còn nóng khi chưa có kết quả",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Chỉ đặt khi biết phần phải trả",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Ngày ghi trên thân máy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Khí ở một vị trí trong một giờ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Phần sau của câu đạt",
+        "arc": "arc-11"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
