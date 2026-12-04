@@ -239,3 +239,5 @@ html, body { background: var(--reader-bg) !important; }
 @media (max-width: 30rem) {
   .chapter-nav .button { padding-inline: var(--space-1); font-size: var(--font-sm); }
 }
+
+#chapter-body .reader-technique { font-weight: 700; color: inherit; }
