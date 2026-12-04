@@ -313,8 +313,12 @@ export const STORY_INFO = {
       "suKien": "Ca lắp dừng vì lỗ bộ gá cung cấp không khớp điểm nhận trên bản; không khoan hay ép. Bên cung cấp nhận lỗi, đổi đúng chi tiết và chịu công khắc phục theo đơn. Kiểm lắp và đánh giá cấu hình từng lượt đã có trách nhiệm xác nhận; giới hạn tốc độ, gia tốc, phanh và dừng theo bản mới, không dùng biên cũ. Hợp đồng thuê và hai chiều vận chuyển có chỗ giữ hàng chưa vận hành, điều kiện thu hồi, ca nhận lại và tiền thực trả từ quỹ tự nguyện đúng mục đích, tách khỏi sinh hoạt đã trả tới hết 198. Ngày 197 chủ hàng giao bồn rỗng theo ca chất đã duyệt vào toa công vụ đứng bến; khóa chằng kiểm đạt, bơm vẫn ở kho, chưa chạy tàu hay lắp dùng, chưa thêm người cư trú. Chín toa, 800 người, dự phòng 236,44 kg, nhánh phụ cách ly giữ nguyên."
     },
     {
-      "moc": "Ngày198–202/ch351–355",
-      "suKien": "habitatsPAID204;351currentconfig/pretrip+dispatchACK→departure798/9cars;352reflective-lightSTOP+inspectionPASS/noaccelerationcatchup;353EMPTYtankDELIVEREDseparateholding+unloadedconfigACK→returnport798;354Anclass/Lụaprivatetoolclaim/griplimit;installationquoted+consent+actualPAY/conditionalca;355pumpONLYloaded/extra-toolcrateREFUSED+installerownlogisticsACK;nocurrentwater/newresidents."
+      "moc": "Ngày 198–202, chương 351–355",
+      "suKien": "Trả riêng bến và phòng cùng sinh hoạt tới hết ngày 204 trước lượt đi. Kiểm cấu hình hiện tại và điều độ nhận chuyến bồn; nghi dấu chằng đổi thì dừng, kiểm xác nhận vệt phản sáng, không tăng tốc bù giờ. Bồn rỗng được giao vào vùng giữ riêng, đoàn về cảng theo cấu hình không hàng đã kiểm. Lụa giữ yêu cầu dụng cụ riêng và giới hạn tay; An giữ lớp cùng giờ riêng. Quỹ tự nguyện thực nhận trả công lắp và kiểm sau khi giữ sinh hoạt cùng khoản thu hồi. Lượt bơm chỉ chất đúng kiện đã xét, từ chối thùng dụng cụ gửi nhờ; bên lắp nhận đường đưa dụng cụ riêng."
+    },
+    {
+      "moc": "Ngày 203–207, chương 356–360",
+      "suKien": "Hoãn tại cảng vì đầu nhận chưa đủ ca dỡ, trả riêng hai nơi sinh hoạt tới hết ngày 210. Sau kiểm trước đi và xác nhận điều độ, đoàn giao bơm; bên lắp có đủ người cùng dụng cụ thực tại chỗ. Kiểm hệ sau lắp dừng vì vòng nối chưa đặt đúng; đội có quyền cô lập, sửa trong công đã trả rồi kiểm lại đầy đủ. Kết quả vận hành và chất lượng nước được nhận trước dùng trong nguồn cùng lượng phục vụ hiện hành, không mở thêm chỗ cư trú. Chương 360 giao đủ hai thiết bị đã nhận dùng; giữ điều kiện thu hồi và cấu hình trả hàng theo kỳ. Đoàn về cảng đủ 798 người trên chín toa, An và Lụa vẫn ở phòng cảng; tổng 800 người, kho dự phòng 236,44 kg không đổi."
     }
   ],
   "quanHe": [
@@ -2635,8 +2639,38 @@ export const STORY_INFO = {
         "soChuong": 355,
         "tieuDe": "Kiện hàng không mang thêm lời hứa",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Một đêm không lấy từ ngày mai",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Hai món ở cùng một vùng giữ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Giọt nước ngoài mối nối",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Nước đi hết phần đã nhận",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Chỗ trống dành cho đường về",
+        "arc": "arc-12"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
