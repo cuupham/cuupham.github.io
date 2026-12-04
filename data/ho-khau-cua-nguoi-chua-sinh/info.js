@@ -355,6 +355,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 335–339, chương 361–365",
       "suKien": "Tách nguồn đã chi khỏi tiền còn khả dụng, đối trùng luồng chuyển và dùng, giữ riêng nghĩa vụ chuẩn bị chưa xác nhận trả. Hạnh giới hạn bản sao, Túc từ chối cấp trước danh sách mạng. Đầu có thẩm quyền tổ chức kiểm toán đường tiền toàn thành theo lượt, phân giờ công và nguồn độc lập cho lượt đầu."
+    },
+    {
+      "moc": "Ngày 340–344, chương 366–370",
+      "suKien": "Lượt kiểm đầu đối thực trả khoản chuẩn bị và giữ các mất mát riêng chưa bồi hoàn. Phát hiện phương án thay nguồn vẫn ràng vào suất trẻ chưa sinh, giữ bản chưa ban hành và sửa đề xuất; công bố phần thiếu có nguồn kiểm độc lập. Bàn giao kết quả lượt đầu, còn chờ phụ lục nguồn và ngân sách nhiều năm; chưa hủy khoản quyền vay cũ."
     }
   ],
   "quanHe": [
@@ -2755,6 +2759,36 @@ export const STORY_INFO = {
         "id": "chuong-365",
         "soChuong": 365,
         "tieuDe": "Đợt kiểm có người giữ nguồn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Tiền công tới sau buổi dọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Một đứa trẻ ở dòng bảo đảm",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Người giữ bảng xin chậm lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Chỗ thiếu được đem ra sáng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Bìa nhận chưa khép món vay",
         "arc": "arc-13"
       }
     ],
