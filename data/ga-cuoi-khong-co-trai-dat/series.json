@@ -1,0 +1,157 @@
+{
+  "id": "ga-cuoi-khong-co-trai-dat",
+  "tieuDe": "Ga Cuối Không Có Trái Đất",
+  "target": 420,
+  "nhanVat": [
+    {
+      "id": "dao-kha",
+      "ten": "Đào Kha",
+      "vaiTro": "Thợ ghép toa, 38 tuổi; mất chứng chỉ sau cứu vượt tải; cha nuôi An; bảo dưỡng theo chuyến, không tự cấp phép chạy tàu"
+    },
+    {
+      "id": "an",
+      "ten": "An",
+      "vaiTro": "Con gái nuôi Kha, 16 tuổi; học điều phối; muốn địa chỉ lâu dài và quyền chọn nơi ở"
+    },
+    {
+      "id": "tin",
+      "ten": "Tín",
+      "vaiTro": "Trưởng lái có quyền vận hành và chứng kiến kiểm tra; nhận giám sát học việc có điều kiện"
+    },
+    {
+      "id": "lua",
+      "ten": "Lụa",
+      "vaiTro": "Quản kho Bến Tro; hành khách kiêm thợ kho, chịu nợ dụng cụ và nghĩa vụ với tổ nước"
+    },
+    {
+      "id": "uyen",
+      "ten": "Uyên",
+      "vaiTro": "Kỹ sư tín hiệu từng làm việc với Kha; mất liên lạc sáu năm trước"
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Sáu năm trước",
+      "suKien": "Uyên mất liên lạc trong công việc tín hiệu ngoài tuyến"
+    },
+    {
+      "moc": "Trước chương 1",
+      "suKien": "Kha mất chứng chỉ sau một lần cứu vượt tải; nhận bảo dưỡng đoàn rời Bến Tro"
+    },
+    {
+      "moc": "Ngày 1, chương 1–5",
+      "suKien": "Thử nôi lần đầu thất bại; dùng căn liền mặt thử lại đạt; 640+160=800 người rời Bến Tro; cổng tắt; biên ghép 18% xuống 11%; Kha hứa cùng An tìm nơi sống lâu dài"
+    },
+    {
+      "moc": "Ngày 2, chương 6–10",
+      "suKien": "Tín ký bài phân luồng có giám sát của An; thay lọc toa khách, trả phí sấy bằng bớt kiện dây; nguồn trạm xác nhận gói Uyên sáu năm trước; đoàn vào Ga Mười Hai được nằm bến ba ngày; đầu dò gặp tấm chắn, dừng; chưa qua cổng phụ"
+    }
+  ],
+  "quanHe": [
+    "Đào Kha — An: cha con nuôi; Kha quen quyết thay; An tự học và tự chọn nơi định cư, không bị kéo về tàu",
+    "Đào Kha — Tín: thợ bảo dưỡng và trưởng lái; tách quyền đề xuất kỹ thuật khỏi quyền cho chạy",
+    "Đào Kha — Lụa: cộng tác sửa ghép; nợ vật tư không biến mất khi rời ga",
+    "Đào Kha — Uyên: đồng nghiệp cũ; nhớ giọng không chứng minh người còn sống"
+  ],
+  "arcs": [
+    {
+      "id": "arc-01",
+      "ten": "Chiếc móc còn ấm",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "Rời Bến Tro với 800 người; kiểm tín hiệu cũ; ch30 chọn hành lang khảo sát có lối lui, không xác nhận Trái Đất"
+    },
+    {
+      "id": "arc-02",
+      "ten": "Ga còn một ca điện",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "suKien": "31–60: thương lượng điện, nước và quyền xuống ga; ch60 giữ đủ khí cho chặng tiếp, mất một bộ lọc dự phòng"
+    },
+    {
+      "id": "arc-03",
+      "ten": "Những toa không cùng nhịp",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "suKien": "61–90: cứu thêm toa kỹ thuật không thêm hành khách; ch90 giới hạn khối lượng khiến phải bỏ vật tư có giá trị"
+    },
+    {
+      "id": "arc-04",
+      "ten": "Người giữ cửa kế",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "suKien": "91–120: quyền đóng cổng và trách nhiệm ga; ch120 cứu lịch chuyển giao, không cứu mọi cổng"
+    },
+    {
+      "id": "arc-05",
+      "ten": "Bản đồ có người chịu trách nhiệm",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "suKien": "121–150: đối chiếu khảo sát với thực địa; ch150 tìm hành lang tới vành đai, chưa đủ bằng chứng định cư"
+    },
+    {
+      "id": "arc-06",
+      "ten": "Lớp học giữa hai lượt phanh",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "suKien": "151–180: An hoàn tất đánh giá điều phối thực hành; ch180 được nhận việc cảng có điều kiện, tự cân nhắc ở lại"
+    },
+    {
+      "id": "arc-07",
+      "ten": "Địa chỉ viết bằng tay",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "suKien": "181–210: cảng khảo sát có đất sinh hoạt hạn chế; ch210 An tự chọn ở lại chuẩn bị nơi ở, Kha tiếp tục hộ tống"
+    },
+    {
+      "id": "arc-08",
+      "ten": "Toa trống phía sau",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "suKien": "211–240: Kha học phối hợp từ xa, không gọi An về; ch240 đoàn giữ hẹn giao hàng đầu tiên cho cảng"
+    },
+    {
+      "id": "arc-09",
+      "ten": "Khoản nợ của đường vòng",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "241–270: chi phí vật tư và quyền ưu tiên; ch270 trả nợ tổ nước bằng vật tư thực, giảm kho dự phòng"
+    },
+    {
+      "id": "arc-10",
+      "ten": "Giọng nói đã ghi xong",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "271–300: hoàn tất nguồn gốc gói tín hiệu của Uyên; ch300 xác nhận di sản ghi sẵn, Uyên không trở lại, không lộ Trái Đất cứu viện"
+    },
+    {
+      "id": "arc-11",
+      "ten": "Nơi một người có thể ở",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "suKien": "301–330: khảo sát vành đai độc lập: khí, bức xạ, nước, sinh kế; ch330 đạt điều kiện cư trú thử có quyền rời"
+    },
+    {
+      "id": "arc-12",
+      "ten": "Những chuyến ghép cuối",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "suKien": "331–360: phân phối toa công vụ, giảm biên an toàn có giá; ch360 chuyển đủ thiết bị sống, giữ lối thoát cho dân"
+    },
+    {
+      "id": "arc-13",
+      "ten": "Cổng không thể giữ mãi",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "361–390: thống nhất đóng tuyến cũ; ch390 công khai lịch cổng cuối cùng, mỗi người chọn cư trú"
+    },
+    {
+      "id": "arc-14",
+      "ten": "Xưởng cạnh địa chỉ của con",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "391–420: hoàn tất định cư vành đai đã khảo sát; ch420 Kha dỡ tàu thành xưởng cạnh nơi An tự chọn; cổng cũ tắt vĩnh viễn; Uyên không trở lại"
+    }
+  ],
+  "plannedEnding": "391–420: hoàn tất định cư vành đai đã khảo sát; ch420 Kha dỡ tàu thành xưởng cạnh nơi An tự chọn; cổng cũ tắt vĩnh viễn; Uyên không trở lại"
+}
