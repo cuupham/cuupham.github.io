@@ -57,8 +57,12 @@ export const STORY_INFO = {
       "suKien": "Tín ký bài phân luồng có giám sát của An; thay lọc toa khách, trả phí sấy bằng bớt kiện dây; nguồn trạm xác nhận gói Uyên sáu năm trước; đoàn vào Ga Mười Hai được nằm bến ba ngày; đầu dò gặp tấm chắn, dừng; chưa qua cổng phụ"
     },
     {
-      "moc": "Ngày 3–4, chương 11–15",
+      "moc": "Ngày 3–5, chương 11–15",
       "suKien": "Tổ ga dọn xong tấm chắn sau kiểm điện; Lụa làm kiểm kho đổi phiếu phí kiểm; chỉ thông đường tiếp cận phía ga, chưa qua cổng; hạn bến hết ngày 5"
+    },
+    {
+      "moc": "Ngày 5, chương 16–20",
+      "suKien": "Đầu dò mắc mép máng, tổ ga gỡ theo lối bảo dưỡng; trả máy nguyên sau kiểm, chỉ có dữ liệu đường đi-về phía ga; đoàn chuyển nội bộ tới đường bảo dưỡng trong chế độ kéo cũ, chia chỗ nghỉ giữa tàu và khu chờ đủ 800 người; lương thực ba ngày đã cấp hết, sáng ngày 6 cần thương lượng việc đổi bữa và bến"
     }
   ],
   "quanHe": [
@@ -260,6 +264,36 @@ export const STORY_INFO = {
         "id": "chuong-15",
         "soChuong": 15,
         "tieuDe": "Khoảng trống phía sau bản lề",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Điểm quay dành cho một máy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Dây không trở về ngay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Một chỗ ngồi chưa phải nhà",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Toa sáu qua vạch trắng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Bản đồ có đường quay về",
         "arc": "arc-01"
       }
     ],
