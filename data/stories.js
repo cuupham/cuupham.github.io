@@ -32,7 +32,8 @@ export const STORIES = [
     "tap-7",
     "tap-8",
     "tap-9",
-    "tap-10"
+    "tap-10",
+    "tap-11"
   ],
   "trangChiTiet": "truyen/ho-khau-cua-nguoi-chua-sinh.html",
   "trangThai": TRANG_THAI.DANG_RA
