@@ -311,6 +311,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 193–197, chương 346–350",
       "suKien": "Ca lắp dừng vì lỗ bộ gá cung cấp không khớp điểm nhận trên bản; không khoan hay ép. Bên cung cấp nhận lỗi, đổi đúng chi tiết và chịu công khắc phục theo đơn. Kiểm lắp và đánh giá cấu hình từng lượt đã có trách nhiệm xác nhận; giới hạn tốc độ, gia tốc, phanh và dừng theo bản mới, không dùng biên cũ. Hợp đồng thuê và hai chiều vận chuyển có chỗ giữ hàng chưa vận hành, điều kiện thu hồi, ca nhận lại và tiền thực trả từ quỹ tự nguyện đúng mục đích, tách khỏi sinh hoạt đã trả tới hết 198. Ngày 197 chủ hàng giao bồn rỗng theo ca chất đã duyệt vào toa công vụ đứng bến; khóa chằng kiểm đạt, bơm vẫn ở kho, chưa chạy tàu hay lắp dùng, chưa thêm người cư trú. Chín toa, 800 người, dự phòng 236,44 kg, nhánh phụ cách ly giữ nguyên."
+    },
+    {
+      "moc": "Ngày198–202/ch351–355",
+      "suKien": "habitatsPAID204;351currentconfig/pretrip+dispatchACK→departure798/9cars;352reflective-lightSTOP+inspectionPASS/noaccelerationcatchup;353EMPTYtankDELIVEREDseparateholding+unloadedconfigACK→returnport798;354Anclass/Lụaprivatetoolclaim/griplimit;installationquoted+consent+actualPAY/conditionalca;355pumpONLYloaded/extra-toolcrateREFUSED+installerownlogisticsACK;nocurrentwater/newresidents."
     }
   ],
   "quanHe": [
@@ -2600,6 +2604,36 @@ export const STORY_INFO = {
         "id": "chuong-350",
         "soChuong": 350,
         "tieuDe": "Bồn rỗng trên toa đứng yên",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Bữa sáng trước lệnh đi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Vệt dấu dưới ánh đèn",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Khoảng sàn sau khi dỡ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Nắp hộp được mở bởi người khác",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Kiện hàng không mang thêm lời hứa",
         "arc": "arc-12"
       }
     ],
