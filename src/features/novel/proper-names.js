@@ -50,28 +50,56 @@ export function namesFromInfo(info) {
   return names;
 }
 
-export function createNameHighlighter(paragraphs, knownNames = []) {
+// Shared token matcher: full labels only, original UTF-16 offsets, longest first.
+export function createLabelMatcher(labels) {
   const candidates = new Map();
-  for (const name of new Set([...knownNames, ...inferNames(paragraphs)])) {
-    const words = tokenize(name).map(t => t.key);
+  for (const label of labels) {
+    const words = tokenize(label.text).map(t => t.key);
     if (!words.length) continue;
     const list = candidates.get(words[0]) ?? [];
-    list.push(words);
+    list.push({ ...label, words });
     candidates.set(words[0], list);
   }
-  for (const list of candidates.values()) list.sort((a, b) => b.length - a.length);
+  for (const list of candidates.values()) list.sort((a, b) => b.words.length - a.words.length);
   return text => {
     const tokens = tokenize(text);
     const spans = [];
     for (let i = 0; i < tokens.length; i++) {
-      const match = candidates.get(tokens[i].key)?.find(words => words.every((word, j) =>
+      const match = candidates.get(tokens[i].key)?.find(({ words }) => words.every((word, j) =>
         tokens[i + j]?.key === word && (j === 0 || /^\s+$/u.test(text.slice(tokens[i + j - 1].end, tokens[i + j].start)))));
       if (!match) continue;
-      const end = i + match.length - 1;
-      spans.push({ start: tokens[i].start, end: tokens[end].end });
+      const end = i + match.words.length - 1;
+      spans.push({ start: tokens[i].start, end: tokens[end].end, label: match });
       i = end;
     }
     return spans;
+  };
+}
+
+export function createNameHighlighter(paragraphs, knownNames = []) {
+  const match = createLabelMatcher([...new Set([...knownNames, ...inferNames(paragraphs)])].map(text => ({ text })));
+  return text => match(text).map(({ start, end }) => ({ start, end }));
+}
+
+// One closure per chapter, shared across paragraphs. Reserve every registered
+// occurrence before names, including repeats and pre-debut labels rendered plain.
+export function createChapterHighlighter(paragraphs, { info, chapter, knownNames = [], namesEnabled = true }) {
+  const names = namesEnabled ? createNameHighlighter(paragraphs, knownNames) : () => [];
+  const policy = info?.highlightTechniques;
+  if (!policy || chapter < policy.fromChapter) return names;
+  const techniques = createLabelMatcher((info.kyThuat ?? []).flatMap(t =>
+    [t.ten, ...t.aliases].map(text => ({ text, id: t.id, debut: t.firstNamedChapter }))));
+  const seen = new Set();
+  return text => {
+    const reserved = techniques(text);
+    const spans = names(text).filter(n => !reserved.some(t => n.start < t.end && t.start < n.end));
+    for (const t of reserved) {
+      if (chapter >= t.label.debut && !seen.has(t.label.id)) {
+        spans.push({ start: t.start, end: t.end, kind: 'technique', id: t.label.id });
+        seen.add(t.label.id);
+      }
+    }
+    return spans.sort((a, b) => a.start - b.start);
   };
 }
 
@@ -80,7 +108,8 @@ export function appendHighlightedText(element, text, spans) {
   let offset = 0;
   for (const span of spans) {
     element.append(doc.createTextNode(text.slice(offset, span.start)));
-    const strong = doc.createElement('strong');
+    const strong = doc.createElement(span.kind === 'technique' ? 'span' : 'strong');
+    if (span.kind === 'technique') strong.className = 'reader-technique';
     strong.textContent = text.slice(span.start, span.end);
     element.append(strong);
     offset = span.end;
