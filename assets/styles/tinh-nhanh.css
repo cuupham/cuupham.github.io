@@ -3,10 +3,6 @@
   padding: var(--space-1);
 }
 
-.tinh-nhanh .hud .stat-chip {
-  padding-inline: var(--space-1);
-}
-
 .tinh-nhanh-play {
   border: 1px solid var(--line);
   background: var(--surface);
@@ -76,12 +72,6 @@
   font-size: 1.25rem;
 }
 
-.tinh-nhanh-pad {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-1);
-}
-
 .tinh-nhanh-pad button {
   touch-action: manipulation;
 }
@@ -100,10 +90,6 @@
   margin: 0;
   color: var(--muted);
   text-align: center;
-}
-
-.tinh-nhanh .game-hint {
-  display: block;
 }
 
 .tinh-nhanh-cover {
@@ -140,8 +126,3 @@
 .tinh-nhanh-cover i:nth-child(3)::before { content: "−"; }
 .tinh-nhanh-cover i:nth-child(4)::before { content: "×"; }
 .tinh-nhanh-cover i:last-child::before { content: "="; }
-
-.tinh-nhanh-cover i:last-child {
-  background: var(--arcade-head);
-  color: var(--arcade);
-}

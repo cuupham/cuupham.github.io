@@ -10,22 +10,6 @@
   touch-action: pan-y;
 }
 
-.dua-thuyen-game .game-hint {
-  display: block;
-}
-
-.dua-thuyen-game .dua-thuyen-status {
-  min-height: 1.6em;
-  color: var(--muted);
-  font-size: var(--font-sm);
-}
-
-@media (min-width: 36rem) {
-  .dua-thuyen-game .hud {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-
 .dua-thuyen-cover {
   position: absolute;
   inset: 0;

@@ -1,6 +1,4 @@
-.xep-mau .hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .xep-mau .game-actions[hidden] { display: none; }
-.xep-mau .game-hint { display: block; }
 
 .xep-mau #board {
   display: grid;
@@ -23,11 +21,6 @@
   background: transparent;
   color: var(--cover-letter-color);
   cursor: pointer;
-}
-
-.xep-mau-tube:focus-visible {
-  outline: 2px solid var(--cover-letter-color);
-  outline-offset: 2px;
 }
 
 .xep-mau-tube[aria-pressed="true"] {

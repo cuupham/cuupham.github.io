@@ -1,9 +1,5 @@
 .tim-so-khac-hud [data-urgent] { color: var(--accent); }
 
-@media (min-width: 36rem) {
-  .tim-so-khac-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-
 .tim-so-khac-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -29,11 +25,6 @@
   .tim-so-khac-grid button:hover { border-color: var(--arcade-head); }
 }
 
-.tim-so-khac-grid button:focus-visible {
-  outline: 2px solid var(--arcade-head);
-  outline-offset: -3px;
-}
-
 .tim-so-khac-grid button[data-wrong] {
   border-color: var(--arcade-food);
   color: var(--arcade-food);
@@ -57,10 +48,5 @@
 }
 
 .tim-so-khac-cover i::after { content: '68'; }
-
-.tim-so-khac-cover i:nth-child(8) {
-  background: var(--arcade-head);
-  color: var(--arcade);
-}
 
 .tim-so-khac-cover i:nth-child(8)::after { content: '88'; }

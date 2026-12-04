@@ -1,9 +1,5 @@
 .go-trong-game { width: min(100%, 36rem); }
 
-@media (min-width: 37rem) {
-  .go-trong-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-
 .go-trong-area {
   border: 1px solid var(--arcade-grid);
   background: linear-gradient(180deg, #161b31, #242841);

@@ -1,10 +1,4 @@
-.tim-kho-bau-game .game-hint { display: block; margin-bottom: var(--space-1); }
-
-.tim-kho-bau-legend,
-.tim-kho-bau-game .tim-kho-bau-status {
-  color: var(--muted);
-  font-size: var(--font-sm);
-}
+.tim-kho-bau-game .game-hint { margin-bottom: var(--space-1); }
 
 .tim-kho-bau-legend { margin: 0 0 var(--space-2); }
 

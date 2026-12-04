@@ -41,7 +41,6 @@
 }
 
 .co-caro > .co-caro-turn { margin: 0 0 var(--space-1); font-weight: 650; }
-.co-caro .game-hint { display: block; }
 
 .co-caro-pan-hint {
   margin: 0 0 var(--space-1);
@@ -85,7 +84,6 @@
 
 .co-caro-cell[data-stone="O"] { color: var(--arcade-food); }
 .co-caro-cell.is-latest { background: var(--arcade-grid); }
-.co-caro-cell.is-winning { background: var(--arcade-head); color: var(--arcade); }
 .co-caro-cell.is-winning[data-stone="O"] { background: var(--arcade-food); }
 
 @media (hover: hover) {
@@ -109,13 +107,6 @@
   color: var(--accent);
   font-weight: 700;
 }
-
-.co-caro-actions button:is([aria-pressed="true"], :enabled:hover) {
-  border-color: var(--accent);
-  background: var(--accent-soft);
-}
-
-.co-caro-actions button:disabled { opacity: .5; cursor: default; }
 
 @media (max-width: 26rem) {
   .co-caro-actions { gap: .25rem; }

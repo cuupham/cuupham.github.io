@@ -117,6 +117,99 @@
   border-radius: var(--panel-radius);
   background: var(--surface);
 }
+.hud.dap-chuot-hud,
+.mine-hud,
+.doan-chu .hud,
+.dua-xe .hud,
+.dem-sao-hud,
+.me-cung-hud,
+.nhay-vuot .hud,
+.nho-so-hud,
+.noi-ba .hud,
+.oan-tu-ti-hud,
+.xep-bong-hud,
+.xep-mau .hud,
+.xoay-hinh-hud {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bat-bong .hud,
+.do-vui .hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 24rem) {
+  .bat-bong .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 40rem) {
+  .cau-ca-game .hud,
+  .noi-sao-hud {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 38rem) {
+  .chat-trai-cay-game .hud,
+  .noi-chu-game .hud,
+  .tim-diem-khac-game .hud {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 30rem) {
+  .chup-anh-hud,
+  .dao-vang-hud,
+  .doan-nghe-hud,
+  .lac-xi-ngau-hud,
+  .tron-tim-hud {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 37rem) {
+  .dap-bong-bong-hud,
+  .doan-mau-hud,
+  .go-trong-hud {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 32rem) {
+  .dem-nhanh-hud,
+  .dem-tien-hud,
+  .doan-con-vat-hud,
+  .doan-mon-an-hud,
+  .doan-quoc-gia-hud,
+  .hung-mua-hud,
+  .keo-co-hud,
+  .nhay-lo-co-hud {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 36rem) {
+  .doan-hinh-game .hud,
+  .dua-thuyen-game .hud,
+  .hung-sao-hud,
+  .nem-bong-ro-hud,
+  .phi-ngua-hud,
+  .tim-so-khac-hud,
+  .xep-chu-hud,
+  .xep-domino-game .hud {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.bat-bong .hud .stat-chip,
+.do-vui .hud .stat-chip,
+.doan-chu .hud .stat-chip,
+.nhay-vuot .hud .stat-chip,
+.noi-ba .hud .stat-chip,
+.tinh-nhanh .hud .stat-chip {
+  padding-inline: var(--space-1);
+}
+
 /* Stable slots keep labels, values and long saved records aligned. */
 .hud .stat-chip {
   align-content: start;
@@ -129,13 +222,48 @@
   letter-spacing: .04em;
 }
 .hud--memory .hud-best { grid-column: 1 / -1; }
+.o-an-quan-game .hud-best output,
+.thap-ha-noi-game .hud-best output,
 .hud--memory .hud-best output { font-size: 1rem; line-height: 1.5; }
 .hud .sound-toggle { grid-column: 1 / -1; width: 100%; }
+:is(.ban-gach, .flappy) .sound-toggle,
+:where([data-game-id="snake"]) .sound-toggle {
+  min-height: var(--touch);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--font-sm);
+  font-weight: 700;
+}
+:is(.ban-gach, .flappy) .sound-toggle,
+:where([data-game-id="snake"]) .sound-toggle { padding: 0 var(--space-2); }
+
 .game-hint { margin-block: var(--space-2); line-height: 1.6; }
 .game > [role="status"] { margin-block: var(--space-2) 0; line-height: 1.6; }
 .game > [role="status"]:empty { display: none; }
 
 .play-area { position: relative; display: grid; isolation: isolate; overflow: hidden; border-radius: var(--panel-radius); }
+
+.ban-gach #board,
+.flappy #board,
+.ban-bong-bay-board,
+.bat-buom-board {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ban-gach #board,
+.flappy #board { touch-action: none; }
+.ban-bong-bay-board,
+.bat-buom-board { touch-action: manipulation; }
+
+:where([data-game-id="snake"]) .play-area,
+.ban-gach .play-area,
+.flappy .play-area {
+  background: var(--arcade);
+  box-shadow: var(--shadow-game);
+}
 
 .game-overlay {
   position: absolute;
@@ -165,13 +293,230 @@
 .game-overlay p { margin: 0; font-size: 1.25rem; font-weight: 750; }
 .game-overlay p:empty { display: none; }
 .game-overlay .overlay-sub { font-size: 1rem; font-weight: 600; }
+.xep-chu-board .button,
 .game-overlay .button { background: var(--overlay-btn-bg); color: var(--overlay-btn-ink); }
 .game-overlay .button:hover { background: var(--overlay-btn-bg-hover); }
 .game-overlay .button:active { background: var(--overlay-btn-bg-active); }
 .game-overlay .button:focus-visible { outline: 2px solid var(--surface); outline-offset: 2px; }
 
+/* Khung câu hỏi và đáp án dùng chung. */
+:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area) {
+  min-height: 15rem;
+  border: 1px solid var(--line);
+  background: var(--arcade);
+}
+:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area) .game-overlay { grid-template-columns: minmax(0, 26rem); }
+:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area) .overlay-sub:not(:empty) { margin-top: var(--space-1); }
+:is(.doan-mon-an-area, .doan-quoc-gia-area) #start[hidden] { display: none; }
+:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] {
+  align-content: start;
+  background: var(--surface);
+}
+:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] .game-overlay {
+  position: static;
+  padding: var(--space-2) var(--space-2) 0;
+  background: transparent;
+}
+:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] .overlay-panel { padding: var(--space-1); }
+:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] #game-status { font-size: var(--font-sm); }
+:is(.dem-tien-quiz, .doan-con-vat-quiz, .doan-mon-an-quiz, .doan-quoc-gia-quiz) { padding: var(--space-2); }
+:is(.doan-con-vat-clues, .doan-mon-an-clues, .doan-quoc-gia-clues) {
+  margin: 0 0 var(--space-2);
+  padding-inline-start: 1.5rem;
+  line-height: 1.55;
+}
+:is(.doan-con-vat-clues, .doan-mon-an-clues, .doan-quoc-gia-clues) li + li { margin-top: var(--space-xs); }
+:is(.doan-con-vat-clues, .doan-mon-an-clues, .doan-quoc-gia-clues) li::marker { color: var(--accent); }
+.dem-tien-answers,
+.doan-con-vat-answers,
+.doan-mon-an-answers,
+.doan-quoc-gia-answers,
+.do-vui-answers,
+.doan-mau-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+:is(.dem-tien-answers, .doan-con-vat-answers, .doan-mon-an-answers, .doan-quoc-gia-answers) .button {
+  justify-content: flex-start;
+  gap: var(--space-xs);
+  min-height: 3rem;
+  padding: var(--space-1);
+  text-align: start;
+  touch-action: manipulation;
+}
+:is(.dem-tien-answers, .doan-con-vat-answers, .doan-mon-an-answers, .doan-quoc-gia-answers) .button[aria-disabled="true"] { cursor: default; }
+.noi-chu-entry input:focus-visible,
+:is(.dem-tien-answers, .doan-con-vat-answers, .doan-mon-an-answers, .doan-quoc-gia-answers) .button[data-correct] { outline: 2px solid var(--accent); outline-offset: 2px; }
+:is(.doan-con-vat-key, .doan-mon-an-key, .doan-quoc-gia-key) { opacity: .8; font-size: var(--font-sm); }
+
 .game-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-2); align-items: stretch; }
 .game-hint { color: var(--muted); font-size: var(--font-sm); }
+
+/* Trạng thái */
+.ban-bong-bay-game .ban-bong-bay-status,
+.bat-buom-game .bat-buom-status,
+.dua-thuyen-game .dua-thuyen-status,
+.nho-hinh-game .nho-hinh-status,
+.noi-ong-game .noi-ong-status {
+  min-height: 1.6em;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.tim-bi-nang-scale-status,
+.tim-bi-nang-answer-hint,
+.tim-bi-nang-game .tim-bi-nang-status,
+.tim-bi-nang-history,
+.tim-diem-khac-keys,
+.tim-diem-khac-feedback,
+.tim-kho-bau-legend,
+.tim-kho-bau-game .tim-kho-bau-status {
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+.chup-anh-area[data-phase="playing"] .game-overlay,
+.dao-vang-area[data-phase="playing"] .game-overlay {
+  align-content: start;
+  background: transparent;
+  pointer-events: none;
+}
+
+.chup-anh-area[data-phase="playing"] .overlay-panel,
+.dao-vang-area[data-phase="playing"] .overlay-panel {
+  width: auto;
+  padding: var(--space-xs) var(--space-2);
+}
+
+.keo-co-area,
+.nho-so-area {
+  border: 1px solid var(--arcade-grid);
+  background: var(--arcade);
+  color: var(--cover-letter-color);
+}
+
+.tim-bi-nang-board,
+.tim-chu-words {
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+}
+
+.hung-mua-drop,
+.hung-mua-bolt,
+.hung-mua-bucket,
+.noi-ong-arm,
+.noi-ong-tile::before {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* Điều khiển */
+.doan-nghe-actions:not([hidden]),
+.tron-tim-actions:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.doan-nghe-actions .button,
+.tron-tim-actions .button {
+  width: 100%;
+  padding-inline: var(--space-2);
+  text-align: left;
+  touch-action: manipulation;
+}
+
+.co-caro-cell.is-winning,
+.nho-so-keypad button:enabled:active,
+.doan-nghe-actions .button[data-result="correct"],
+.tron-tim-actions .button[data-result="correct"] {
+  background: var(--arcade-head);
+  color: var(--arcade);
+}
+
+.doan-nghe-actions .button[data-result="wrong"],
+.tron-tim-actions .button[data-result="wrong"] {
+  background: var(--arcade-food);
+  color: var(--arcade);
+}
+
+.oan-tu-ti-choices,
+.tinh-nhanh-pad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+
+.chup-anh-shutter,
+.dao-vang-dig {
+  width: 100%;
+  min-height: 3.5rem;
+  font-size: 1.125rem;
+  touch-action: manipulation;
+}
+
+.ban-cung-game [data-phase="playing"] canvas,
+.chat-trai-cay-board[data-phase="playing"] canvas {
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.co-caro-actions button:disabled,
+.dem-sao-game .button:disabled,
+.mine-board-nav button[aria-disabled="true"],
+.sudoku button:disabled,
+.tim-bi-nang-board button:disabled { opacity: .5; cursor: default; }
+
+.cau-ca-game .game-actions .button,
+.o-an-quan-directions .button { flex: 1; justify-content: center; }
+
+.cau-ca-game .game-actions .button:disabled,
+.nhay-day-game .game-actions .button:disabled,
+.noi-chu-hint:disabled,
+.thap-ha-noi-game .game-actions button:disabled { opacity: .55; cursor: default; }
+
+.lac-xi-ngau-actions .button:disabled,
+.nem-bong-ro-controls button:is(:disabled, [aria-disabled="true"]) {
+  opacity: .55;
+  cursor: default;
+}
+
+.nho-so-keypad button:disabled,
+.xep-chu-board .button[aria-disabled="true"] { opacity: .6; cursor: default; }
+
+.co-caro-actions button:is([aria-pressed="true"], :enabled:hover),
+.sudoku :is(.sudoku-difficulties, .sudoku-pad, .sudoku-actions, .hud) button:is([aria-pressed="true"], :enabled:hover) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Viền khi lấy nét */
+.hung-mua-field:focus-visible,
+.tim-so-khac-grid button:focus-visible,
+.truot-so #board:focus-visible {
+  outline: 2px solid var(--arcade-head);
+  outline-offset: -3px;
+}
+
+.doan-mau-choices button:focus-visible,
+.xep-mau-tube:focus-visible {
+  outline: 2px solid var(--cover-letter-color);
+  outline-offset: 2px;
+}
+
+.tim-bi-nang-ball:focus-visible,
+.tim-diem-khac-board canvas:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.ban-cung-game canvas:focus-visible,
+.noi-sao-game canvas:focus-visible {
+  outline: 3px solid #ffdf9a;
+  outline-offset: -5px;
+}
 
 /* Bàn phím hướng trên màn hình cảm ứng (dùng chung Snake + Tetris). */
 .direction-pad {
@@ -256,6 +601,7 @@
 .game-breadcrumb li { display: flex; align-items: center; gap: .5rem; min-height: var(--touch); }
 .game-breadcrumb li + li::before { content: "›" / ""; }
 .game-breadcrumb a { display: inline-flex; align-items: center; min-height: var(--touch); }
+.thap-ha-noi-game .thap-ha-noi-feedback.is-error,
 .game-breadcrumb [aria-current] { color: var(--ink); font-weight: 700; }
 
 .game[data-game-id] .game-heading { margin-bottom: var(--space-1); }
@@ -285,7 +631,11 @@
 }
 .game-toolbar-library { margin-inline-end: auto; }
 .game-toolbar > :is(button, a) { min-width: var(--touch); white-space: nowrap; }
+:is(.ban-gach, .flappy) .sound-toggle[aria-pressed="true"],
+:where([data-game-id="snake"]) .sound-toggle[aria-pressed="true"],
 .game-toolbar > #sound-toggle[aria-pressed="true"],
+.me-cung-difficulty button:hover,
+.me-cung-difficulty button[aria-pressed="true"],
 .game-toolbar > .game-fullscreen[aria-pressed="true"] {
   border-color: var(--accent);
   color: var(--accent);

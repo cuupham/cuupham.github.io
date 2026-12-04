@@ -1,11 +1,3 @@
-.hud.dap-chuot-hud {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.game-hint.dap-chuot-hint {
-  display: block;
-}
-
 .dap-chuot-board,
 .dap-chuot-cover {
   display: grid;

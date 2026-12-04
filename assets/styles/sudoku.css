@@ -57,12 +57,6 @@
   font-weight: 700;
 }
 .sudoku .sudoku-actions button { padding-inline: .65rem; }
-.sudoku :is(.sudoku-difficulties, .sudoku-pad, .sudoku-actions, .hud) button:is([aria-pressed="true"], :enabled:hover) {
-  border-color: var(--accent);
-  background: var(--accent-soft);
-}
-.sudoku button:disabled { opacity: .5; cursor: default; }
-.sudoku .game-hint { display: block; }
 .sudoku .hud .stat-chip > .sudoku-stat {
   color: var(--ink);
   font-size: 1rem;

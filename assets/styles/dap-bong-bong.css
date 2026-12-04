@@ -1,9 +1,5 @@
 .dap-bong-bong-game { width: min(100%, 36rem); }
 
-@media (min-width: 37rem) {
-  .dap-bong-bong-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-
 .dap-bong-bong-area {
   border: 1px solid var(--arcade-grid);
   background: radial-gradient(ellipse at bottom, #19425c, var(--arcade) 75%);

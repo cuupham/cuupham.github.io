@@ -1,9 +1,4 @@
 .phi-ngua-game { width: min(100%, 40rem); }
-.phi-ngua-game .game-hint { display: block; }
-
-@media (min-width: 36rem) {
-  .phi-ngua-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .phi-ngua-game canvas {
   display: block;

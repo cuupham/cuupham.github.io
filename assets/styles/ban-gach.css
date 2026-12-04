@@ -1,36 +1,6 @@
-.ban-gach .play-area {
-  background: var(--arcade);
-  box-shadow: var(--shadow-game);
-}
-
-.ban-gach #board {
-  display: block;
-  width: 100%;
-  height: auto;
-  touch-action: none;
-}
-
-.ban-gach .game-hint { display: block; }
-
 .ban-gach #pause:disabled {
   cursor: default;
   opacity: .55;
-}
-
-.ban-gach .sound-toggle {
-  min-height: var(--touch);
-  padding: 0 var(--space-2);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  background: var(--surface);
-  color: var(--muted);
-  font-size: var(--font-sm);
-  font-weight: 700;
-}
-
-.ban-gach .sound-toggle[aria-pressed="true"] {
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 .ban-gach-cover {

@@ -1,5 +1,3 @@
-.tron-tim-game .game-hint { display: block; }
-
 .tron-tim-area { background: var(--arcade); }
 
 .tron-tim-area .game-overlay {
@@ -10,33 +8,7 @@
 
 .tron-tim-status .overlay-sub { margin-top: var(--space-xs); }
 
-.tron-tim-actions:not([hidden]) {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.tron-tim-actions .button {
-  width: 100%;
-  padding-inline: var(--space-2);
-  text-align: left;
-  touch-action: manipulation;
-}
-
 .tron-tim-actions .button[aria-disabled="true"] { cursor: default; }
-
-.tron-tim-actions .button[data-result="correct"] {
-  background: var(--arcade-head);
-  color: var(--arcade);
-}
-
-.tron-tim-actions .button[data-result="wrong"] {
-  background: var(--arcade-food);
-  color: var(--arcade);
-}
-
-@media (min-width: 30rem) {
-  .tron-tim-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .tron-tim-cover {
   display: grid;

@@ -20,18 +20,10 @@
 
 .mine-cover i:nth-child(3),
 .mine-cover i:nth-child(10) { color: var(--arcade-food); }
-.mine-cover i:nth-child(2),
-.mine-cover i:nth-child(6),
-.mine-cover i:nth-child(7),
-.mine-cover i:nth-child(9) {
-  background: var(--arcade-head);
-  color: var(--arcade);
-}
 
 .do-min { min-width: 0; }
 .do-min[data-difficulty="vua"] { width: min(100%, 42rem); }
 .do-min[data-difficulty="kho"] { width: min(100%, 64rem); }
-.do-min .game-hint { display: block; }
 
 .mine-difficulty {
   display: grid;
@@ -65,7 +57,6 @@
   font-weight: 500;
 }
 
-.mine-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .mine-hud .stat-chip { padding-inline: .375rem; }
 .mine-hud label { font-size: var(--font-sm); }
 .mine-hud output { font-size: 1rem; font-variant-numeric: tabular-nums; }
@@ -99,8 +90,6 @@
   color: var(--accent);
   font-size: 1.25rem;
 }
-
-.mine-board-nav button[aria-disabled="true"] { opacity: .5; cursor: default; }
 
 .mine-board {
   display: grid;
@@ -142,18 +131,3 @@
 .mine-cell[data-state="flag"] { color: var(--arcade-food); }
 .mine-cell[data-state="mine"] { background: var(--arcade-food); color: var(--arcade); }
 .mine-cell[data-state="wrong"] { color: var(--arcade-food); }
-
-.mine-hud .sound-toggle {
-  min-height: var(--touch);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  background: var(--surface);
-  color: var(--muted);
-  font-size: var(--font-sm);
-  font-weight: 700;
-}
-
-.mine-hud .sound-toggle[aria-pressed="true"] {
-  border-color: var(--accent);
-  color: var(--accent);
-}

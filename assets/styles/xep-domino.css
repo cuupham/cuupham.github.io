@@ -3,12 +3,7 @@
   min-width: 0;
 }
 
-.xep-domino-game .game-hint { display: block; }
 .xep-domino-game .hud output { font-variant-numeric: tabular-nums; }
-
-@media (min-width: 36rem) {
-  .xep-domino-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .xep-domino-board {
   grid-template-columns: minmax(0, 1fr);
