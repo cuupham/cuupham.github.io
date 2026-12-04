@@ -168,6 +168,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 103–107, chương 121–125",
       "suKien": "Túc niêm yết giờ hộp mẫu, thử lịch gặp tự nguyện; Miên nhận hướng dẫn cá nhân, chưa xin sửa quan hệ. Duyên nộp yêu cầu kiểm phòng; Thoa tự giữ nháp và hỏi phạm vi dùng lời, bản ảnh bất lợi chưa được đối nguồn."
+    },
+    {
+      "moc": "Ngày 108–112, chương 126–130",
+      "suKien": "Thoa tự nộp lời giới hạn rồi xin ngừng dùng sau khi mất lượt đổi ca, chưa rõ quan hệ nhân quả. Nơi xét đánh dấu ngừng dựa lời ấy, sửa suy luận rút lời thành khai sai; nguồn ảnh được đối và lịch kiểm độc lập phòng Duyên được giao, chưa có kết luận cư trú."
     }
   ],
   "quanHe": [
@@ -1072,6 +1076,36 @@ export const STORY_INFO = {
         "id": "chuong-125",
         "soChuong": 125,
         "tieuDe": "Người nhìn thấy bếp sáng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Phần lời tự mang tới",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Ca đổi không còn tên",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Bữa tối không đổi lấy lời",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Bóng cửa trong một lần chụp",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Chỗ trống vẫn được để lại",
         "arc": "arc-05"
       }
     ],
