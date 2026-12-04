@@ -195,6 +195,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 99–102, chương 201–205",
       "suKien": "Bỏ lượt kiểm sớm thiếu quỹ, trả sinh hoạt tới hết ngày 103 trước hạn 100. An hoàn tất lượt sinh hoạt ngày 100 có người dẫn và bàn giao; Lụa tự chọn đề nghị ở một kỳ, xin xét trách nhiệm tại chỗ chứ chưa nhận giám hộ hay phòng. Giá kiểm tách phạm vi được chấp thuận từ quỹ khảo sát thực đủ, trả chuẩn bị cho ngày 103; chưa kiểm hay phép vận hành."
+    },
+    {
+      "moc": "Ngày 103–105, chương 206–210",
+      "suKien": "Kiểm hai đầu theo cấu hình chín toa: dừng vì dấu chuẩn quan sát, làm sạch và kiểm lại dưới quyền tổ ga; các biên hiện trường được đối, hoàn trả hiện trường và quyết toán, chưa cấp ca chuyển hay điện cổng. Sinh hoạt đoàn trả trước hạn 103 tới hết 106. Cảng chấp thuận kỳ ở có Lụa nhận trách nhiệm tại chỗ trong giới hạn được duyệt, nguồn riêng đã trả tới hết 112; thử kênh báo và phương án khi liên lạc gián đoạn. Ngày 105 An tự chọn ở lại chuẩn bị chỗ sống; Kha nhận tiếp tục hộ tống không gọi con về, tàu chưa rời. An và Lụa chuyển khu được bàn giao: 798 trên tàu, 2 ở cảng, tổng danh sách 800."
     }
   ],
   "quanHe": [
@@ -1580,8 +1584,38 @@ export const STORY_INFO = {
         "soChuong": 205,
         "tieuDe": "Hai phần kiểm không thành một chuyến",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-206",
+        "soChuong": 206,
+        "tieuDe": "Dừng trước nét bị che",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-207",
+        "soChuong": 207,
+        "tieuDe": "Bữa cơm sau khi hạ đèn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-208",
+        "soChuong": 208,
+        "tieuDe": "Một kỳ có ngày kết thúc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-209",
+        "soChuong": 209,
+        "tieuDe": "Khi ba không trả lời ngay",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-210",
+        "soChuong": 210,
+        "tieuDe": "Địa chỉ con tự viết",
+        "arc": "arc-07"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
