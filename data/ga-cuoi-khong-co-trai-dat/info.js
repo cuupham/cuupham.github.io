@@ -175,6 +175,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 71–74, chương 156–160",
       "suKien": "An thử thay đổi điểm nhận trên bàn giấy, báo giữ đúng nhưng cần bạn gợi hỏi phần trách nhiệm giữa hai đầu; nhận xét giữ cả phần đạt và phần còn học, chưa có quyền điều phối thật. Kha dự phần xem lại được phép rồi nhận giới hạn chờ ngoài. Sinh hoạt trả tới hết ngày 76 trước hạn 73; yêu cầu thu hồi máy đầu xa còn thiếu, chưa mở hồ sơ xét có phí hay đặt lượt cổng."
+    },
+    {
+      "moc": "Ngày 86–89, chương 181–185",
+      "suKien": "An chốt buổi ngắn, dừng khi người giám sát vắng, bàn giao và nhận công thực làm; từ chối giờ trùng học. Sinh hoạt trả trước hạn tới hết ngày 91. Đầu xa sửa trách nhiệm hoàn trả tấm che; nhóm dùng số dư khảo sát thực sau trả phần rút tự nguyện để đặt kiểm gối có điều kiện ngày 90, chuẩn bị đã trả, chưa kiểm hiện trường."
     }
   ],
   "quanHe": [
@@ -1406,5 +1410,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Địa chỉ viết bằng tay",
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Giờ bắt đầu có người ngồi cạnh",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Khi người giám sát rời ghế",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Bữa sáng không mua bằng lương ngày mai",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Phần dưới tấm ảnh",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Khoảng giờ không bán hai lần",
+        "arc": "arc-07"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
