@@ -2515,5 +2515,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Những địa chỉ được chọn",
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Chìa khóa còn mùi dầu",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Không mang hàng xóm tới",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Địa chỉ chép từ địa chỉ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Chỗ ngồi không thành điểm hẹn",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Hai lượt có giờ dừng",
+        "arc": "arc-12"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
