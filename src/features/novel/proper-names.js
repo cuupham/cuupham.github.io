@@ -88,7 +88,7 @@ export function createChapterHighlighter(paragraphs, { info, chapter, knownNames
   const policy = info?.highlightTechniques;
   if (!policy || chapter < policy.fromChapter) return names;
   const techniques = createLabelMatcher((info.kyThuat ?? []).flatMap(t =>
-    [t.ten, ...t.aliases].map(text => ({ text, id: t.id, debut: t.firstNamedChapter }))));
+    [t.ten, ...t.aliases].map(text => ({ text, id: t.id, debut: text === t.ten ? (t.canonicalFromChapter ?? t.firstNamedChapter) : t.firstNamedChapter }))));
   const seen = new Set();
   return text => {
     const reserved = techniques(text);

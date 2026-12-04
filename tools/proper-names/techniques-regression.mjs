@@ -39,3 +39,24 @@ console.log('Technique engine/schema regression PASS');
 
 assert.throws(() => validateTechniques(info, chapters, { ...opts, bootstrap: true }));
 assert.deepEqual(pick(make(3, [], { namesEnabled: false }), 'Đọc Chồng Lê Miên Đọc Chồng'), [['Đọc Chồng', 'technique']]);
+
+// Temporal rename: historical debut remains exact; canonical may be planned
+// only until the frontier reaches its gate. Both labels share one identity.
+const renamed = { ...technique, ten: 'Chồng Thửa', aliases: ['Đọc Chồng'], canonicalFromChapter: 3 };
+const temporal = { ...info, kyThuat: [renamed] };
+validate(temporal);
+const published = [...chapters, { soChuong: 3, noiDung: ['Chồng Thửa, tên cũ Đọc Chồng.'] }];
+validate(temporal, published);
+assert.throws(() => validate(temporal, [...chapters, { soChuong: 3, noiDung: ['chưa gọi tên.'] }]));
+assert.throws(() => validate(temporal, [{ soChuong: 1, noiDung: ['Chồng Thửa'] }, ...chapters]));
+assert.throws(() => validate(temporal, [{ soChuong: 1, noiDung: ['Đọc Chồng'] }, ...chapters]));
+for (const canonicalFromChapter of [0, 2, 2.5, '3']) assert.throws(() => validate({ ...temporal, kyThuat: [{ ...renamed, canonicalFromChapter }] }));
+assert.throws(() => validate({ ...temporal, kyThuat: [{ ...renamed, aliases: [] }] }));
+const renameHighlighter = (chapter = 3) => make(chapter, ['x Chồng Thửa Đọc Chồng'], { info: temporal, knownNames: ['Chồng Thửa', 'Đọc Chồng', 'Thửa'] });
+assert.deepEqual(pick(renameHighlighter(), 'Chồng Thửa Đọc Chồng Chồng Thửa'), [['Chồng Thửa', 'technique']]);
+assert.deepEqual(pick(renameHighlighter(), 'Đọc Chồng Chồng Thửa Đọc Chồng'), [['Đọc Chồng', 'technique']]);
+assert.deepEqual(pick(renameHighlighter(4), 'Chồng Thửa'), [['Chồng Thửa', 'technique']]);
+assert.deepEqual(pick(renameHighlighter(2), 'Đọc Chồng Đọc Chồng'), [['Đọc Chồng', 'name'], ['Đọc Chồng', 'name']]);
+const early = make(3, ['x Chồng Thửa Đọc Chồng'], { info: { ...temporal, kyThuat: [{ ...renamed, canonicalFromChapter: 4 }] }, knownNames: ['Chồng Thửa'] });
+assert.deepEqual(pick(early, 'Chồng Thửa Đọc Chồng'), [['Đọc Chồng', 'technique']]);
+console.log('Temporal rename engine/schema regression PASS');

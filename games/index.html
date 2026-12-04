@@ -44,72 +44,75 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
-  <link rel="stylesheet" href="/assets/styles/do-min.css">
-  <link rel="stylesheet" href="/assets/styles/flappy.css">
-  <link rel="stylesheet" href="/assets/styles/ban-gach.css">
-  <link rel="stylesheet" href="/assets/styles/sudoku.css">
-  <link rel="stylesheet" href="/assets/styles/co-caro.css">
-  <link rel="stylesheet" href="/assets/styles/dap-chuot.css">
-  <link rel="stylesheet" href="/assets/styles/simon.css">
-  <link rel="stylesheet" href="/assets/styles/xay-thap.css">
-  <link rel="stylesheet" href="/assets/styles/me-cung.css">
-  <link rel="stylesheet" href="/assets/styles/dua-xe.css">
-  <link rel="stylesheet" href="/assets/styles/nhay-vuot.css">
-  <link rel="stylesheet" href="/assets/styles/truot-so.css">
-  <link rel="stylesheet" href="/assets/styles/nho-so.css">
-  <link rel="stylesheet" href="/assets/styles/bat-bong.css">
-  <link rel="stylesheet" href="/assets/styles/doan-chu.css">
-  <link rel="stylesheet" href="/assets/styles/noi-ba.css">
-  <link rel="stylesheet" href="/assets/styles/do-vui.css">
-  <link rel="stylesheet" href="/assets/styles/tinh-nhanh.css">
-  <link rel="stylesheet" href="/assets/styles/xep-mau.css">
-  <link rel="stylesheet" href="/assets/styles/oan-tu-ti.css">
-  <link rel="stylesheet" href="/assets/styles/nem-phi-tieu.css">
-  <link rel="stylesheet" href="/assets/styles/doan-so.css">
-  <link rel="stylesheet" href="/assets/styles/tim-chu.css">
-  <link rel="stylesheet" href="/assets/styles/thap-ha-noi.css">
-  <link rel="stylesheet" href="/assets/styles/cau-ca.css">
-  <link rel="stylesheet" href="/assets/styles/o-an-quan.css">
-  <link rel="stylesheet" href="/assets/styles/tim-diem-khac.css">
-  <link rel="stylesheet" href="/assets/styles/chat-trai-cay.css">
-  <link rel="stylesheet" href="/assets/styles/noi-chu.css">
-  <link rel="stylesheet" href="/assets/styles/nhay-day.css">
-  <link rel="stylesheet" href="/assets/styles/doan-hinh.css">
-  <link rel="stylesheet" href="/assets/styles/xep-domino.css">
-  <link rel="stylesheet" href="/assets/styles/dua-thuyen.css">
-  <link rel="stylesheet" href="/assets/styles/nho-hinh.css">
-  <link rel="stylesheet" href="/assets/styles/bat-buom.css">
-  <link rel="stylesheet" href="/assets/styles/tim-kho-bau.css">
-  <link rel="stylesheet" href="/assets/styles/ban-bong-bay.css">
-  <link rel="stylesheet" href="/assets/styles/noi-ong.css">
-  <link rel="stylesheet" href="/assets/styles/tim-bi-nang.css">
-  <link rel="stylesheet" href="/assets/styles/phi-ngua.css">
-  <link rel="stylesheet" href="/assets/styles/noi-sao.css">
-  <link rel="stylesheet" href="/assets/styles/ban-cung.css">
-  <link rel="stylesheet" href="/assets/styles/nhay-lo-co.css">
-  <link rel="stylesheet" href="/assets/styles/dem-nhanh.css">
-  <link rel="stylesheet" href="/assets/styles/xep-chu.css">
-  <link rel="stylesheet" href="/assets/styles/hung-sao.css">
-  <link rel="stylesheet" href="/assets/styles/tim-so-khac.css">
-  <link rel="stylesheet" href="/assets/styles/nem-bong-ro.css">
-  <link rel="stylesheet" href="/assets/styles/xep-bong.css">
-  <link rel="stylesheet" href="/assets/styles/doan-mau.css">
-  <link rel="stylesheet" href="/assets/styles/dap-bong-bong.css">
-  <link rel="stylesheet" href="/assets/styles/go-trong.css">
-  <link rel="stylesheet" href="/assets/styles/go-phim.css">
-  <link rel="stylesheet" href="/assets/styles/dem-sao.css">
-  <link rel="stylesheet" href="/assets/styles/xoay-hinh.css">
-  <link rel="stylesheet" href="/assets/styles/lac-xi-ngau.css">
-  <link rel="stylesheet" href="/assets/styles/doan-nghe.css">
-  <link rel="stylesheet" href="/assets/styles/tron-tim.css">
-  <link rel="stylesheet" href="/assets/styles/chup-anh.css">
-  <link rel="stylesheet" href="/assets/styles/dao-vang.css">
-  <link rel="stylesheet" href="/assets/styles/doan-con-vat.css">
-  <link rel="stylesheet" href="/assets/styles/keo-co.css">
-  <link rel="stylesheet" href="/assets/styles/hung-mua.css">
-  <link rel="stylesheet" href="/assets/styles/doan-quoc-gia.css">
-  <link rel="stylesheet" href="/assets/styles/doan-mon-an.css">
-  <link rel="stylesheet" href="/assets/styles/dem-tien.css">
+  <link rel="stylesheet" href="/assets/styles/covers.css">
+  <style>
+    .game-library-controls { margin-block-end: var(--space-2); }
+    .game-library-search { max-width: 27.5rem; margin: 0 auto var(--space-2); }
+    .game-library-search input,
+    .game-library-filters button,
+    .game-library-sort select {
+      min-height: var(--touch);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+    }
+    .game-library-search input,
+    .game-library-sort select {
+      padding-inline: .75rem;
+      border-radius: .75rem;
+    }
+    .game-library-search input { width: 100%; }
+    .game-library-search input::placeholder { color: var(--muted); }
+    .game-library-options,
+    .game-library-filters,
+    .game-library-sort {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-1);
+      font-size: .875rem;
+    }
+    .game-library-options { justify-content: space-between; gap: .75rem var(--space-2); }
+    .game-library-filters button {
+      padding: var(--chip-padding);
+      border-radius: var(--radius-pill);
+    }
+    .game-library-filters button:hover,
+    .game-library-filters button[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .game-library-sort { color: var(--muted); }
+    .game-library-results { margin: .75rem 0 0; color: var(--muted); font-size: .875rem; }
+    .game-card { position: relative; }
+    .game-card-meta { align-items: center; }
+    .game-card-meta .game-card-status {
+      padding-inline: 0;
+      border: 0;
+      color: var(--muted);
+    }
+    .game-card-meta .game-card-play {
+      margin-inline-start: auto;
+      border-color: transparent;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: .875rem;
+      font-weight: 750;
+    }
+    .game-card-featured {
+      position: absolute;
+      z-index: 1;
+      inset: var(--space-1) auto auto var(--space-1);
+      padding: var(--chip-padding);
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      color: var(--accent);
+      font-size: .875rem;
+      font-weight: 750;
+    }
+  </style>
   <script type="module" src="/src/pages/games.js"></script>
 </head>
 <body>
@@ -127,6 +130,32 @@
   <main class="shell games-page" data-reveal>
     <h1>Thư viện game<span>.</span></h1>
     <p class="games-intro">Các trò chơi nhỏ chơi trực tiếp trên trình duyệt, không cần cài đặt.</p>
+    <div class="game-library-controls" hidden>
+      <div class="game-library-search" role="search">
+        <label class="sr-only" for="game-search">Tìm trò chơi</label>
+        <input id="game-search" type="search" placeholder="Tìm trò chơi…" autocomplete="off">
+      </div>
+      <div class="game-library-options">
+        <div class="game-library-filters" role="group" aria-label="Thể loại">
+          <button type="button" data-category="" aria-pressed="true">Tất cả</button>
+          <button type="button" data-category="Trí tuệ" aria-pressed="false">Trí tuệ</button>
+          <button type="button" data-category="Phản xạ" aria-pressed="false">Phản xạ</button>
+          <button type="button" data-category="Xếp hình" aria-pressed="false">Xếp hình</button>
+          <button type="button" data-category="Trí nhớ" aria-pressed="false">Trí nhớ</button>
+          <button type="button" data-category="Đua" aria-pressed="false">Đua</button>
+          <button type="button" data-category="May rủi" aria-pressed="false">May rủi</button>
+          <button type="button" data-category="Xếp số" aria-pressed="false">Xếp số</button>
+        </div>
+        <label class="game-library-sort">Sắp xếp
+          <select id="game-sort">
+            <option value="title">A–Z</option>
+            <option value="lastPlayed">Mới chơi</option>
+            <option value="score">Điểm cao nhất</option>
+          </select>
+        </label>
+      </div>
+      <p class="game-library-results" role="status"></p>
+    </div>
     <ul class="game-list">
       <li><a class="card game-card" href="/games/dem-tien.html">
         <span class="game-thumb" aria-hidden="true">
@@ -137,7 +166,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đếm tiền</span>
           <span class="game-card-desc">Cộng mệnh giá các tờ tiền và đồng xu rồi chọn đúng tổng số tiền trước khi hết giờ.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-mon-an.html">
@@ -149,7 +178,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán món ăn</span>
           <span class="game-card-desc">Dựa vào ba gợi ý để đoán đúng món ăn trước khi hết giờ.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-quoc-gia.html">
@@ -161,7 +190,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán quốc gia</span>
           <span class="game-card-desc">Dựa vào ba gợi ý để đoán đúng quốc gia trước khi hết giờ.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/hung-mua.html">
@@ -173,7 +202,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Hứng mưa</span>
           <span class="game-card-desc">Di chuyển xô để hứng mưa và tránh tia sét trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/keo-co.html">
@@ -185,7 +214,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Kéo co</span>
           <span class="game-card-desc">Bấm thật nhanh để kéo đội máy về phía bạn và thắng hai hiệp.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-con-vat.html">
@@ -197,7 +226,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán con vật</span>
           <span class="game-card-desc">Dựa vào ba gợi ý để đoán đúng con vật trong mỗi vòng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/dao-vang.html">
@@ -209,7 +238,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đào vàng</span>
           <span class="game-card-desc">Canh kim chỉ vào vùng vàng để ghi điểm trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/chup-anh.html">
@@ -221,7 +250,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Chụp ảnh</span>
           <span class="game-card-desc">Canh đúng lúc chú thỏ chạy qua tâm khung ngắm để ghi điểm trong 10 lượt.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tron-tim.html">
@@ -233,7 +262,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Trốn tìm</span>
           <span class="game-card-desc">Đọc gợi ý và tìm đúng chỗ trốn trong 15 giây mỗi vòng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-nghe.html">
@@ -245,7 +274,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán nghề</span>
           <span class="game-card-desc">Đọc ba gợi ý và chọn đúng nghề trong 15 giây mỗi vòng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/lac-xi-ngau.html">
@@ -257,7 +286,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Lắc xí ngầu</span>
           <span class="game-card-desc">Đoán tổng điểm của ba viên xí ngầu là Tài hay Xỉu trong 10 lượt.</span>
-          <span class="game-card-meta"><span>May rủi</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>May rủi</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/xoay-hinh.html">
@@ -269,7 +298,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xoay hình</span>
           <span class="game-card-desc">Xoay từng mảnh của lưới 3×3 để ghép lại bức tranh phong cảnh.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/dem-sao.html">
@@ -281,7 +310,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đếm sao</span>
           <span class="game-card-desc">Đếm số sao trước khi bầu trời tối đi và thử trí nhớ qua 10 vòng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/go-phim.html">
@@ -293,7 +322,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Gõ phím</span>
           <span class="game-card-desc">Gõ hoặc chạm vào chữ cái đang rơi trước khi chúng chạm đáy trong ván chơi 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/go-trong.html">
@@ -305,7 +334,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Gõ trống</span>
           <span class="game-card-desc">Canh nhịp gõ nốt trên bốn làn qua mười lượt nhanh dần.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/dap-bong-bong.html">
@@ -317,7 +346,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đập bong bóng</span>
           <span class="game-card-desc">Đập bong bóng thường và bong bóng vàng, tránh bong bóng gai trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-mau.html">
@@ -329,7 +358,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán màu</span>
           <span class="game-card-desc">Chọn màu mực của từ đang hiện trong mười vòng đếm ngược.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/xep-bong.html">
@@ -341,7 +370,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xếp bóng</span>
           <span class="game-card-desc">Chuyển bóng giữa sáu ống để gom những quả cùng màu vào từng ống.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/nem-bong-ro.html">
@@ -353,7 +382,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Ném bóng rổ</span>
           <span class="game-card-desc">Chỉnh góc và lực để ném bóng vào rổ từ nhiều vị trí trong 10 lượt.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tim-so-khac.html">
@@ -366,7 +395,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm số khác</span>
           <span class="game-card-desc">Tìm số khác trong lưới 5×5 trước khi hết 15 giây mỗi vòng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/hung-sao.html">
@@ -378,7 +407,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Hứng sao</span>
           <span class="game-card-desc">Di chuyển giỏ để hứng sao và tránh đá rơi trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/xep-chu.html">
@@ -391,7 +420,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xếp chữ</span>
           <span class="game-card-desc">Xếp từ tiếng Việt từ bảy chữ cái và ghi điểm trong 60 giây.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/dem-nhanh.html">
@@ -403,7 +432,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đếm nhanh</span>
           <span class="game-card-desc">Đếm đồ vật và chọn đáp án đúng trong 10 giây mỗi câu.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/nhay-lo-co.html">
@@ -415,7 +444,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nhảy lò cò</span>
           <span class="game-card-desc">Canh nhịp nhảy qua ô trống và chướng ngại để đi xa nhất có thể.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/ban-cung.html">
@@ -427,7 +456,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắn cung</span>
           <span class="game-card-desc">Canh bia di động và thả tên đúng lúc để ghi điểm trong 10 lượt bắn.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/noi-sao.html">
@@ -439,7 +468,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nối sao</span>
           <span class="game-card-desc">Bấm các ngôi sao theo thứ tự tăng dần để nối 5 chòm sao trong 90 giây.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/phi-ngua.html">
@@ -451,7 +480,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Phi ngựa</span>
           <span class="game-card-desc">Giữ nhịp phi nước đại và nhảy qua rào để lập kỷ lục quãng đường.</span>
-          <span class="game-card-meta"><span>Đua</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Đua</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tim-bi-nang.html">
@@ -463,7 +492,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm bi nặng</span>
           <span class="game-card-desc">Dùng tối đa hai lần cân để tìm viên bi nặng hơn trong chín viên bi.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/noi-ong.html">
@@ -475,7 +504,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nối ống</span>
           <span class="game-card-desc">Xoay các đoạn ống để dẫn nước từ nguồn đến đích trong 60 giây.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/ban-bong-bay.html">
@@ -487,7 +516,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắn bóng bay</span>
           <span class="game-card-desc">Bắn bóng bay để ghi điểm và tránh bom trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tim-kho-bau.html">
@@ -499,7 +528,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm kho báu</span>
           <span class="game-card-desc">Dựa vào gợi ý nóng, ấm, lạnh để tìm năm rương kho báu trên lưới 8 × 8.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/bat-buom.html">
@@ -511,7 +540,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắt bướm</span>
           <span class="game-card-desc">Bắt bướm ghi điểm và tránh chạm vào ong trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/nho-hinh.html">
@@ -523,7 +552,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nhớ hình</span>
           <span class="game-card-desc">Ghi nhớ vị trí các hình rồi lật thẻ để tìm đủ tám cặp trước khi hết giờ.</span>
-          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/dua-thuyen.html">
@@ -535,7 +564,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đua thuyền</span>
           <span class="game-card-desc">Chèo thuyền xuôi dòng, né đá, khúc gỗ và xoáy nước để đi xa và nhặt phao ghi điểm.</span>
-          <span class="game-card-meta"><span>Đua</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Đua</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/xep-domino.html">
@@ -547,7 +576,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xếp domino</span>
           <span class="game-card-desc">Nối các đầu domino có cùng số chấm và đánh hết quân trước máy.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-hinh.html">
@@ -559,7 +588,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán hình</span>
           <span class="game-card-desc">Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/nhay-day.html">
@@ -571,7 +600,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nhảy dây</span>
           <span class="game-card-desc">Canh lúc dây chạm đất để nhảy qua, ghi điểm và theo kịp nhịp dây ngày càng nhanh.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/noi-chu.html">
@@ -583,7 +612,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nối chữ</span>
           <span class="game-card-desc">Nối từ tiếng Việt theo chữ cái cuối và ghi điểm trong 10 lượt, mỗi lượt 20 giây.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/chat-trai-cay.html">
@@ -595,7 +624,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Chặt trái cây</span>
           <span class="game-card-desc">Vuốt chém trái cây đang bay và tránh bom để ghi điểm trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tim-diem-khac.html">
@@ -607,7 +636,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm điểm khác</span>
           <span class="game-card-desc">So sánh hai bức tranh và tìm đủ năm điểm khác nhau trong 90 giây.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/o-an-quan.html">
@@ -620,7 +649,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Ô ăn quan</span>
           <span class="game-card-desc">Chọn ô dân và hướng rải để ăn nhiều quân hơn máy.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/cau-ca.html">
@@ -632,7 +661,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Câu cá</span>
           <span class="game-card-desc">Canh lúc phao chìm để câu cá và ghi nhiều điểm nhất trong 10 lượt.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/thap-ha-noi.html">
@@ -644,7 +673,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tháp Hà Nội</span>
           <span class="game-card-desc">Chuyển bốn đĩa từ cọc trái sang cọc phải mà không đặt đĩa lớn lên đĩa nhỏ.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tim-chu.html">
@@ -656,7 +685,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm chữ</span>
           <span class="game-card-desc">Tìm sáu từ tiếng Việt ẩn theo hàng ngang, dọc và chéo trong lưới 8×8 trước khi hết giờ.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-so.html">
@@ -668,7 +697,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán số</span>
           <span class="game-card-desc">Tìm số bí mật từ 1 đến 100 trong 7 lượt dựa vào gợi ý cao hơn hoặc thấp hơn.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/nem-phi-tieu.html">
@@ -680,7 +709,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Ném phi tiêu</span>
           <span class="game-card-desc">Canh lúc bia chạy ngang qua tâm ngắm để ghi điểm trong 10 lượt ném.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/oan-tu-ti.html">
@@ -692,7 +721,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Oẳn tù tì</span>
           <span class="game-card-desc">Chọn Búa, Kéo hoặc Bao trong 3 giây để đấu với máy và nối chuỗi thắng.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/xep-mau.html">
@@ -704,7 +733,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xếp màu</span>
           <span class="game-card-desc">Chuyển bóng giữa các ống để gom màu với ít nước đi nhất.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tinh-nhanh.html">
@@ -716,7 +745,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tính nhanh</span>
           <span class="game-card-desc">Tính nhẩm các phép cộng, trừ và nhân trong 10 giây mỗi câu để lập kỷ lục.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/do-vui.html">
@@ -728,7 +757,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đố vui</span>
           <span class="game-card-desc">Thử sức với 10 câu đố tiếng Việt và nối chuỗi trả lời đúng để nhân điểm.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/noi-ba.html">
@@ -742,7 +771,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nối ba</span>
           <span class="game-card-desc">Đổi chỗ các ô kề nhau để nối ba ô cùng màu trở lên và ghi điểm trong 90 giây.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/doan-chu.html">
@@ -755,7 +784,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán chữ</span>
           <span class="game-card-desc">Đoán từ tiếng Việt gồm 5 chữ cái trong 6 lượt dựa vào màu gợi ý.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/bat-bong.html">
@@ -767,7 +796,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắt bóng</span>
           <span class="game-card-desc">Di chuyển giỏ để hứng bóng ghi điểm và né bom khi bóng rơi ngày càng nhanh.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/nho-so.html">
@@ -779,7 +808,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nhớ số</span>
           <span class="game-card-desc">Ghi nhớ dãy số rồi nhập lại đúng thứ tự khi dãy dài thêm qua mỗi vòng.</span>
-          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/truot-so.html">
@@ -794,7 +823,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Trượt số</span>
           <span class="game-card-desc">Trượt các ô trên lưới 4×4 để xếp đúng thứ tự từ 1 đến 15 với ít bước nhất.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/nhay-vuot.html">
@@ -804,7 +833,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nhảy vượt</span>
           <span class="game-card-desc">Canh nhịp nhảy qua chướng ngại vật và chạy xa nhất có thể khi tốc độ tăng dần.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/dua-xe.html">
@@ -814,7 +843,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đua xe</span>
           <span class="game-card-desc">Lái xe qua ba làn đường, né chướng ngại và nhặt xu để tăng điểm và tăng tốc.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/me-cung.html">
@@ -824,7 +853,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Mê cung</span>
           <span class="game-card-desc">Tìm đường ra khỏi mê cung và thử phá kỷ lục thời gian ở từng độ khó.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/xay-thap.html">
@@ -834,7 +863,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xếp tháp</span>
           <span class="game-card-desc">Canh đúng lúc thả từng khối để xây tháp cao nhất có thể.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/simon.html">
@@ -844,7 +873,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Simon</span>
           <span class="game-card-desc">Ghi nhớ và lặp lại dãy màu và âm thanh dài dần qua từng vòng.</span>
-          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/dap-chuot.html">
@@ -861,7 +890,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đập chuột</span>
           <span class="game-card-desc">Đập chuột khi chúng trồi lên khỏi lỗ và ghi càng nhiều điểm càng tốt trong 30 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/co-caro.html">
@@ -871,7 +900,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Cờ caro</span>
           <span class="game-card-desc">Đấu với máy trên bàn 15×15 và xếp năm quân liên tiếp để thắng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/sudoku.html">
@@ -881,7 +910,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Sudoku</span>
           <span class="game-card-desc">Điền số từ 1 đến 9 sao cho mỗi hàng, cột và khối 3×3 đều đủ chín số.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/ban-gach.html">
@@ -891,7 +920,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắn gạch</span>
           <span class="game-card-desc">Đỡ bóng bằng thanh trượt để phá hết gạch trên màn.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/flappy.html">
@@ -901,7 +930,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Flappy</span>
           <span class="game-card-desc">Chạm hoặc nhấn phím để bay qua khe ống, càng bay xa càng khó.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/do-min.html">
@@ -911,7 +940,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Dò mìn</span>
           <span class="game-card-desc">Mở các ô an toàn, tránh mìn và cắm cờ để đánh dấu những ô nghi có mìn.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/snake.html">
@@ -922,7 +951,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Rắn săn mồi</span>
           <span class="game-card-desc">Điều khiển rắn ăn mồi để dài ra, càng ăn nhiều điểm càng cao — đừng cắn phải chính mình.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/memory.html">
@@ -933,7 +962,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Lật thẻ nhớ</span>
           <span class="game-card-desc">Lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.</span>
-          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Trí nhớ</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/2048.html">
@@ -944,7 +973,7 @@
         <span class="game-card-body">
           <span class="game-card-title">2048</span>
           <span class="game-card-desc">Trượt các ô số để ghép hai số giống nhau thành số lớn hơn, chạm mốc 2048 để thắng.</span>
-          <span class="game-card-meta"><span>Xếp số</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Xếp số</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       <li><a class="card game-card" href="/games/tetris.html">
@@ -955,7 +984,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tetris</span>
           <span class="game-card-desc">Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chơi được</span></span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-status">Chưa chơi</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
     </ul>
