@@ -271,6 +271,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 209–213, chương 236–240",
       "suKien": "Kiểm sửa tủ và trả lời phản ánh lối nhận; chi phí mất giờ chưa được hoàn. Nhận yêu cầu đánh giá phương án nguồn dài hơn, chưa duyệt ngân sách nhiều năm. Túc sửa lời mời tham gia đang bị hiểu thành điều kiện nhận giúp; công khai lựa chọn, việc đã kiểm và phần còn chờ, khép lượt rà ngân sách hữu hạn."
+    },
+    {
+      "moc": "Chương 241–245",
+      "suKien": "Túc đối tiền xe tự nguyện, nhận lỗi ghi lịch chưa xác nhận, trả một phần chi phí và công bố giờ trợ giúp giảm; đường gửi trực tiếp không lệ thuộc góp phí."
+    },
+    {
+      "moc": "Chương 246–250",
+      "suKien": "Người chứng từ chối tham gia lần mới, không dùng lời cũ thay hiện trạng; Oanh chọn khảo sát cổng theo phạm vi riêng, tổ kiểm độc lập xác minh và người quản cổng dời giá xe; nhóm đối chi phí đã nhận, không đổi tiền thành lời chứng."
     }
   ],
   "quanHe": [
@@ -1890,5 +1898,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Những người không ký",
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Những đồng tiền đặt giữa bàn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Tờ giấy không cần tên người góp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Chuyến đi không có người đợi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Màu bìa được chọn lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Giờ trống trên bảng mới",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Phần cơm không nằm trong bảng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Lời cũ không làm chứng cho hôm nay",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Lối vào được khoanh bằng phấn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Bánh xe đi qua chỗ vừa trống",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Những khoản còn để mở",
+        "arc": "arc-09"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
