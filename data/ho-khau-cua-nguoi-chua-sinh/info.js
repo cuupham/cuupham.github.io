@@ -379,6 +379,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 365–369, chương 391–395",
       "suKien": "Nộp đề nghị gỡ một ràng buộc, sửa mẫu sai đòi gia đình bỏ suất; quyết định đúng thẩm quyền và cập nhật tại nguồn đã thực hiện, kiểm độc lập đường xuất còn chờ. Túc gửi yêu cầu hướng dẫn riêng, Định tự dự buổi hướng dẫn hữu hạn; chưa có thủ tục gia đình hay đại diện mới."
+    },
+    {
+      "moc": "Ngày 370–373, chương 396–400; chương 399 hồi về tối ngày 369",
+      "suKien": "Kiểm độc lập xác nhận một khoản đã gỡ tại nguồn và sửa đường xuất cũ; công khai kết quả đúng phạm vi. Túc dự hướng dẫn riêng và giữ lựa chọn đọc trước khi nộp. Dự thảo sổ cư trú sửa điều kiện bắt buộc suất tương lai, mới được nhận để xét; Định hỏi người có thể nhận một phạm vi hữu hạn, chưa được cấp đại diện."
     }
   ],
   "quanHe": [
@@ -2966,6 +2970,36 @@ export const STORY_INFO = {
         "id": "chuong-395",
         "soChuong": 395,
         "tieuDe": "Quyết định tới trước dòng đã gỡ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Tờ báo còn giữ ngày cũ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Túc mang về phần muốn kể",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Ô bắt buộc ở cuối mẫu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Chiếc ghế dành cho một lượt đọc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Một dòng ra khỏi khoản vay",
         "arc": "arc-14"
       }
     ],
