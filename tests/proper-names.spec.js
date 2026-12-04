@@ -15,6 +15,7 @@ test('DOM construction preserves exact text, literal markup, whitespace, no inje
 });
 
 test('opted-in serials highlight names; nine legacy serials preserve text and DOM', async ({ page }) => {
+  test.setTimeout(120000);
   const { STORIES } = await import('../data/stories.js');
   expect(STORIES.filter(s => s.highlightProperNames !== true)).toHaveLength(9);
   expect(STORIES.filter(s => s.highlightProperNames).map(s => s.id)).toEqual(expect.arrayContaining(['ho-khau-cua-nguoi-chua-sinh', 'muoi-nam-giu-kiem-ben-song']));

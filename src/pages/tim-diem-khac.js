@@ -443,7 +443,6 @@ function startRound() {
   cursor = undefined;
   score = 0;
   seconds = ROUND_SECONDS;
-  deadline = performance.now() + ROUND_SECONDS * 1000;
   board.dataset.phase = 'playing';
   picture.tabIndex = 0;
   picture.setAttribute('aria-label', `Tranh tìm điểm khác. ${scene.name}`);
@@ -457,8 +456,10 @@ function startRound() {
   renderScore();
   drawPicture(originalContext, false);
   drawPicture(changedContext, true);
-  timer = setInterval(updateTime, 100);
   picture.focus({ preventScroll: true });
+  picture.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  deadline = performance.now() + ROUND_SECONDS * 1000;
+  timer = setInterval(updateTime, 100);
 }
 
 function canPlay() {

@@ -207,7 +207,8 @@ function startRound() {
   hintButton.textContent = 'Gợi ý nghĩa';
   meaning.hidden = true;
   message.textContent = 'Lượt 1. Nhập 5 chữ cái.';
-  board.focus();
+  board.focus({ preventScroll: true });
+  keyboard.scrollIntoView({ block: 'nearest', behavior: 'instant' });
 }
 
 function finishRound(won) {
