@@ -1,3 +1,5 @@
+import { validateStoryTechniques } from '../tools/proper-names/validate-techniques.mjs';
+import '../tools/proper-names/techniques-regression.mjs';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -27,6 +29,7 @@ async function checkRegistry() {
     const taps = Object.keys(STORY_INFO).filter(key => key.startsWith('tap'))
       .map(key => key.replace(/^tap/, 'tap-'));
     assert.deepEqual(taps.sort(), [...story.cacTap].sort(), `${story.id}: volume IDs differ`);
+    await validateStoryTechniques(root, story.id, STORY_INFO);
     infos.set(story.id, STORY_INFO);
   }
   return { infos };

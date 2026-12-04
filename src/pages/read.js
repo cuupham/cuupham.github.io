@@ -1,7 +1,7 @@
 import { taoMinhHoa } from '../features/novel/artwork.js';
-import { createNameHighlighter, namesFromInfo, appendHighlightedText } from '../features/novel/proper-names.js?v=20261203-names-2';
-import { PROPER_NAME_SEEDS } from '../features/novel/proper-name-seeds.js?v=20261203-names-2';
-import { STORIES } from '../../data/stories.js?v=20261203-names-2';
+import { createChapterHighlighter, namesFromInfo, appendHighlightedText } from '../features/novel/proper-names.js?v=20261204-techniques-1';
+import { PROPER_NAME_SEEDS } from '../features/novel/proper-name-seeds.js?v=20261204-techniques-1';
+import { STORIES } from '../../data/stories.js?v=20261204-techniques-1';
 import {
   SETTINGS_KEY,
   loadSettings,
@@ -167,9 +167,10 @@ if (chuongData && Array.isArray(chuongData.noiDung) && chuongData.noiDung.length
   titleEl.textContent = `Chương ${chuongData.soChuong}: ${chuongData.tieuDe}`;
   subEl.textContent = `${tapLabel} · Chương ${chuongData.soChuong}`;
   const art = chuongData.minhHoa;
-  const highlight = story.highlightProperNames === true ? createNameHighlighter(chuongData.noiDung, [
+  const highlight = createChapterHighlighter(chuongData.noiDung, {
+    info: thongTinTruyen, chapter: chuongMeta.soChuong, namesEnabled: story.highlightProperNames === true, knownNames: [
     ...namesFromInfo(thongTinTruyen), ...(PROPER_NAME_SEEDS[storyId] ?? []),
-  ]) : null;
+  ] });
   if (art && art.sauDoan === 0) bodyEl.append(taoMinhHoa(art, { visible: true, lcp: true }));
   for (const [index, doan] of chuongData.noiDung.entries()) {
     const p = document.createElement('p');
