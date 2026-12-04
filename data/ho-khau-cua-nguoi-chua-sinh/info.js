@@ -299,6 +299,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 244–248, chương 271–275",
       "suKien": "Miên và Túc đọc hướng dẫn rồi hỏi riêng; Miên nhận trích cá nhân và đối nguồn dẫn của mục quan hệ. Nơi quản lý trả lời thay quan hệ không tự kết luận dời cư trú trong phạm vi của mình; trường chưa trả lời, chưa nộp sửa hay chọn đại diện."
+    },
+    {
+      "moc": "Ngày 249–254, chương 276–280",
+      "suKien": "Túc tự chọn chia sẻ câu trả lời và đường hỏi trường; trường xác nhận tiếp tục kiểm giấy trong lượt rà hiện hành, chưa sửa máy. Đối đủ bản trích lời khai của Miên, lập yêu cầu cư trú riêng và nhận lịch kiểm với phạm vi được hai người chọn; chưa nộp sửa quan hệ hay được xác nhận tư cách nuôi."
     }
   ],
   "quanHe": [
@@ -2138,6 +2142,36 @@ export const STORY_INFO = {
         "id": "chuong-275",
         "soChuong": 275,
         "tieuDe": "Câu trả lời có ranh giới",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Phần em muốn kể",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Tên trên tờ kiểm sáng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Mặt giấy có chữ của mình",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Cánh cửa được chọn để kiểm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Ngày hẹn nằm ngoài đơn sửa",
         "arc": "arc-10"
       }
     ],
