@@ -375,6 +375,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 360–364, chương 386–390",
       "suKien": "Thông báo việc tùy chọn bị hoãn, kiểm bản công khai và điều kiện giám sát; diễn tập đối nguồn bắt lỗi coi dịch vụ đã trả là quyền đã gỡ. Bàn giao đúng bộ nguồn nhiều năm và cơ chế giám sát để triển khai, chưa hủy khoản vay tương lai. Định tự gửi yêu cầu liên hệ hữu hạn mới, chưa được chấp thuận."
+    },
+    {
+      "moc": "Ngày 365–369, chương 391–395",
+      "suKien": "Nộp đề nghị gỡ một ràng buộc, sửa mẫu sai đòi gia đình bỏ suất; quyết định đúng thẩm quyền và cập nhật tại nguồn đã thực hiện, kiểm độc lập đường xuất còn chờ. Túc gửi yêu cầu hướng dẫn riêng, Định tự dự buổi hướng dẫn hữu hạn; chưa có thủ tục gia đình hay đại diện mới."
     }
   ],
   "quanHe": [
@@ -2929,5 +2933,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Một chỗ ở có người về",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Dòng ràng buộc có nơi nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Chữ chưa được chọn thay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Không lấy tiền đổi một lời bỏ quyền",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Định hỏi chỗ người thay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Quyết định tới trước dòng đã gỡ",
+        "arc": "arc-14"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
