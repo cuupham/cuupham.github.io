@@ -123,6 +123,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 41–43, chương 91–95",
       "suKien": "Đầu nhận chỉ định bàn điều hành trong phạm vi; khu ban ngày chưa cho ngủ lại. Nhận thông báo nhánh cổng đóng ngày 48, chọn diễn tập bàn giao hai đầu có phí, chưa đặt điện hay cấp phép chạy; sinh hoạt đã trả tới hết ngày 44."
+    },
+    {
+      "moc": "Ngày 43–45, chương 96–100",
+      "suKien": "Diễn tập bàn giao dừng khi thiếu xác nhận, sửa mốc thời gian hai đầu rồi thử lại đạt phạm vi bàn giấy. Giữ bến và sinh hoạt có phí tới hết ngày 48 trước hạn cũ; chốt lịch chuẩn bị chuyển có điều kiện, chưa đặt ca điện, chưa phép chạy hay vượt cổng."
     }
   ],
   "quanHe": [
@@ -826,6 +830,36 @@ export const STORY_INFO = {
         "id": "chuong-95",
         "soChuong": 95,
         "tieuDe": "Chữ ký không đổi được điện",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Lời đáp còn thiếu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Chỗ dành cho một câu hỏi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Hai chiếc đồng hồ trên bàn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Phần giờ không đem đổi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Bản hẹn trước cửa",
         "arc": "arc-04"
       }
     ],
