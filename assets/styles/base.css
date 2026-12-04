@@ -314,10 +314,6 @@ h1 span { color: var(--accent); }
 .button:hover { background: var(--accent-hover); }
 .button:active { background: var(--accent-active); }
 
-@media (max-width: 47.99rem) {
-  .site-header { min-height: 3.75rem; }
-}
-
 /* Shared card styles. */
 .card {
   display: grid;
@@ -393,6 +389,7 @@ h1 span { color: var(--accent); }
 }
 
 @media (max-width: 48rem) {
+  .site-header { min-height: 3.75rem; }
   .header-label, a.header-label { display: none; }
   .site-nav {
     gap: var(--space-xs);
@@ -404,13 +401,11 @@ h1 span { color: var(--accent); }
   .site-header .site-nav a[href="#ve"] { display: none; }
 }
 
-/* Màn hẹp ≤390px: header trang con đang tràn (4 link + toggle vượt
-   viewport, nav phải cuộn ngang mà không có dấu hiệu cuộn được).
-   Ẩn link "Trang chủ" (logo đã về trang chủ) và thu padding/cỡ chữ
-   để Truyện + Game + Bài viết + toggle vừa khung, không cần cuộn. */
+/* Màn hẹp ≤390px: logo thay link Trang chủ. Các trang game dùng điều hướng ở chân trang. */
 @media (max-width: 24.375rem) {
   .site-header { gap: var(--space-xs); }
-  .site-header .site-nav a[href="./"] { display: none; }
+  .site-header .site-nav a[href="/"],
+  .site-header:has(+ :is(.game-page, .games-page)) .site-nav { display: none; }
   .site-nav { padding: var(--space-1) var(--space-xs); }
   .site-nav a,
   .site-nav a[aria-current] { padding: .375rem .5rem; font-size: .875rem; }
