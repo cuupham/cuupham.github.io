@@ -23,6 +23,13 @@
   user-select: none;
 }
 
+@media (max-width: 30rem) {
+  .noi-ba-board {
+    gap: .5px;
+    padding: 0;
+  }
+}
+
 .noi-ba-tile,
 .noi-ba-cover i {
   display: grid;

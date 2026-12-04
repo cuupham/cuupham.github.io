@@ -43,7 +43,7 @@
   margin-bottom: var(--space-2);
 }
 .sudoku-pad {
-  grid-template-columns: repeat(9, minmax(0, 1fr));
+  grid-template-columns: repeat(9, minmax(var(--touch), 1fr));
   margin-top: var(--space-2);
 }
 
@@ -115,11 +115,37 @@
 .sudoku-cell.is-selected:not(.is-error) { background: var(--accent-soft); }
 
 .sudoku-pencil {
+  position: absolute;
+  inset: 0;
   display: grid;
-  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr));
   place-items: center;
-  width: 85%;
-  height: 85%;
   color: var(--muted);
-  font-size: clamp(.5rem, 1.7vw, .8rem);
+  font-size: .875rem;
+  line-height: .75rem;
+}
+
+@media (max-width: 30rem) {
+  .sudoku .hud {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .25rem;
+    padding: .25rem var(--space-1);
+  }
+
+  .sudoku .hud .stat-chip { padding: .25rem var(--space-1); }
+  .sudoku .hud #sound-toggle { grid-column: 1 / -1; }
+
+  .sudoku-pad {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sudoku-pad button {
+    flex: 0 1 calc((100% - 1rem) / 5);
+    min-width: var(--touch);
+  }
+
+  .sudoku-pad,
+  .sudoku .sudoku-actions { margin-top: var(--space-1); }
 }

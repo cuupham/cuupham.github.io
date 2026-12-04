@@ -18,6 +18,13 @@
   background: #282419;
 }
 
+@media (max-width: 30rem) {
+  .tim-kho-bau-board {
+    gap: .75px;
+    padding: 0;
+  }
+}
+
 .tim-kho-bau-board button {
   position: relative;
   min-width: 0;
@@ -26,7 +33,7 @@
   border-radius: .3rem;
   background: linear-gradient(145deg, #604c36, #46372a);
   color: #fff4dc;
-  font-size: clamp(.5625rem, 2.5vw, .875rem);
+  font-size: .875rem;
   font-weight: 750;
   touch-action: manipulation;
 }

@@ -62,20 +62,25 @@
 
 .doan-chu-key-row button {
   flex: 0 1 9.5%;
-  min-width: 0;
+  min-width: var(--touch);
   min-height: var(--touch);
   padding: 0;
   border: 1px solid var(--line);
   border-radius: .375rem;
   background: var(--surface);
   color: var(--ink);
-  font-size: clamp(.75rem, 3.5vw, 1rem);
+  font-size: clamp(.875rem, 3.5vw, 1rem);
   font-weight: 750;
   touch-action: manipulation;
 }
 
 .doan-chu-key-row button:is([data-key="Enter"], [data-key="Backspace"]) {
   flex-basis: 14%;
+}
+
+@media (max-width: 34rem) {
+  .doan-chu-keyboard { grid-template-columns: repeat(auto-fit, minmax(var(--touch), 1fr)); }
+  .doan-chu-key-row { display: contents; }
 }
 
 .doan-chu-key-row button:enabled:hover {
