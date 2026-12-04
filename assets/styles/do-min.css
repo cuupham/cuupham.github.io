@@ -61,23 +61,52 @@
 
 .mine-difficulty small {
   display: block;
-  font-size: var(--font-xs);
+  font-size: var(--font-sm);
   font-weight: 500;
 }
 
 .mine-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .mine-hud .stat-chip { padding-inline: .375rem; }
-.mine-hud label { font-size: var(--font-xs); }
+.mine-hud label { font-size: var(--font-sm); }
 .mine-hud output { font-size: 1rem; font-variant-numeric: tabular-nums; }
 
 .mine-play-area { background: var(--arcade); }
-.mine-board-scroll { overflow-x: auto; }
+.mine-board-scroll {
+  width: 100%;
+  max-height: 45dvh;
+  overflow: auto;
+}
+
+.mine-board-nav {
+  display: grid;
+  grid-template-columns: var(--touch) minmax(0, 1fr) var(--touch);
+  align-items: center;
+  gap: var(--space-1);
+  margin-bottom: var(--space-1);
+  color: var(--muted);
+  font-size: var(--font-sm);
+  text-align: center;
+}
+
+.mine-board-nav[hidden] { display: none; }
+
+.mine-board-nav button {
+  min-height: var(--touch);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 1.25rem;
+}
+
+.mine-board-nav button[aria-disabled="true"] { opacity: .5; cursor: default; }
+
 .mine-board {
   display: grid;
-  grid-template-columns: repeat(var(--columns, 9), minmax(1.75rem, 1fr));
+  grid-template-columns: repeat(var(--columns, 9), minmax(var(--touch), 1fr));
   gap: 2px;
-  min-width: calc(var(--columns, 9) * (1.75rem + 2px) + 6px);
-  min-height: 16rem;
+  width: max(100%, calc(var(--columns, 9) * (var(--touch) + 2px) + 6px));
   padding: 4px;
   user-select: none;
   -webkit-touch-callout: none;
