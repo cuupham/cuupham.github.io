@@ -215,6 +215,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 112–114, chương 226–230",
       "suKien": "Kho cảng chấp thuận nhu cầu giảm sau khi giữ riêng vật dùng uống nước; bên bán đối hiện vật, giá và người mua trước khi đơn nhỏ được thanh toán từ ngân sách vật tư thực của cảng. Hàng vẫn do kho bến giữ, không lên tàu. Tín gửi hồ sơ xét chở hàng cùng cấu hình chín toa, yêu cầu tải, tuyến, nguồn, nơi nhận và ứng phó; chưa có phép chuyển. An tự dành tiền công đã nhận cho khay sau này, không nhờ công vụ mang hộ. Đoàn thanh toán sinh hoạt bến trước hạn 114 tới hết 117; kỳ ở An và Lụa vẫn 118. Cuối 230 hồ sơ vận chuyển được nhận để xét, đầu giao chặng cùng lịch còn chờ, giao hàng đầu 240 chưa diễn ra."
+    },
+    {
+      "moc": "Ngày 115–118, chương 231–235",
+      "suKien": "Đầu vận hành cảng nhận đúng trách nhiệm chặng, kho bến xác nhận kỳ lưu hai kiện tới hết 119. Kiểm khung mẫu phát hiện dây cắt lối bảo dưỡng, sửa điểm giữ và nhận bố trí có điều kiện; kiểm thực với hàng cùng cấu hình đạt mới nhận lượt chạy. Sinh hoạt bến dịch vụ trả trước hạn tới hết 120, cảng nhận kỳ bến và sinh hoạt tới hết 121 từ nguồn thực; chi chở do chủ hàng trả đúng thỏa thuận, phí chuẩn bị có thể mất và quyền dừng trước cam kết được nêu. Đủ xác nhận 798 người; An và Lụa vẫn ở cảng, kỳ ở 118 đang xét sớm. Ngày 118 đoàn nhận giữ hai kiện 22 kg, kiểm đủ, đối nguồn và đầu nhận hiện tại trước cam kết rồi khởi hành theo phép; chưa đến, chưa giao hàng."
+    },
+    {
+      "moc": "Ngày 118–119, chương 236–240",
+      "suKien": "Đoàn chuyển qua hành trình được cấp trong tổng khí sáu giờ, báo giữ khi đầu nhận cần kiểm đường; sau xác nhận hiện trường mới tiếp tục, nối nguồn và kiểm khí đạt trước hết giới hạn. Bàn giao đủ 798 người trên chín toa, hai kiện còn do đoàn giữ. An và Lụa hoàn tất kỳ ở trả trước hạn 118 tới hết 124 với hỗ trợ, giờ nghỉ và nguồn riêng được nhận; An giữ lịch học. Kiểm giao phát hiện bản kê thiếu dòng nhận cả hai kiện, giữ hàng và sửa đúng người nhận trước bàn giao. Chương 240 đội cảng nhận đủ hai kiện bốn món cho kho chung, trả xác nhận về người mua; đoàn quyết toán phần chở thực, giữ hẹn giao hàng đầu tiên. Kha và An có cuộc gặp ngắn được phép sau lớp, cô ở lại theo lựa chọn của mình, không lên tàu; khay riêng chưa mua, nợ tổ nước còn mở."
     }
   ],
   "quanHe": [
@@ -1757,8 +1765,68 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Hồ sơ đứng trước chuyến đi",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Người nhận ở cuối đường",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chỗ dây buộc đổi hướng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Bữa trưa không dành để đón",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Giá của một ca có thể mất",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Dấu kiện trước dấu khởi hành",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Một chỗ dừng đã có tên",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Chưa thở thay được kết quả",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Hạn mới trên cửa phòng cũ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Dòng thứ hai chưa có người nhận",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Đủ bốn món, còn một chỗ ngồi",
+        "arc": "arc-08"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
