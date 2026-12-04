@@ -119,6 +119,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 39–40, chương 86–90",
       "suKien": "Ga dỡ sáu phôi bằng thiết bị riêng, giữ tạm có phí; nhóm chọn bán 240 cân hợp kim theo giá thu hồi, bàn giao và thanh toán thật ở chương 90. Cân lại cấu hình đạt phạm vi khối lượng đầu nhận yêu cầu, chưa giấy chạy mới hay phép cổng. Còn sáu phôi, 800 người và chín toa; sinh hoạt đã trả có điều kiện tới hết ngày 44."
+    },
+    {
+      "moc": "Ngày 41–43, chương 91–95",
+      "suKien": "Đầu nhận chỉ định bàn điều hành trong phạm vi; khu ban ngày chưa cho ngủ lại. Nhận thông báo nhánh cổng đóng ngày 48, chọn diễn tập bàn giao hai đầu có phí, chưa đặt điện hay cấp phép chạy; sinh hoạt đã trả tới hết ngày 44."
     }
   ],
   "quanHe": [
@@ -789,5 +793,42 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Người giữ cửa kế",
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Người nhận ở cuối đường",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Ca tối có người nghỉ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Cửa mở vào ban ngày",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Giờ tắt không chờ con tàu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Chữ ký không đổi được điện",
+        "arc": "arc-04"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
