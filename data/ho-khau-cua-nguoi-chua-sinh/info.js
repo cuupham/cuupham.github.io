@@ -182,6 +182,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 118–122, chương 136–140",
       "suKien": "Duyên tự giới hạn yêu cầu và đối mã phòng; cập nhật hiện trạng được kiểm tra trên bản dùng; Thoa hỏi lịch làm riêng, Túc giữ giờ kết nối hữu hạn."
+    },
+    {
+      "moc": "Ngày 123–127, chương 141–145",
+      "suKien": "Kiểm bản sửa tại đầu mối rà phân bổ; xét giới hạn ảnh và quyền ngừng dùng lời chứng bằng nguồn độc lập; ký kết quả hữu hạn, việc thay bản đang chờ kiểm. Thoa nộp riêng câu hỏi lịch đổi, Duyên từ chối dùng chuyện riêng làm ví dụ."
     }
   ],
   "quanHe": [
@@ -1176,6 +1180,36 @@ export const STORY_INFO = {
         "id": "chuong-140",
         "soChuong": 140,
         "tieuDe": "Người tới nhận không cần người dẫn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Dấu nhận ở bàn bên kia",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Bức ảnh còn nguyên ngày chụp",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Hai câu hỏi trong một phong bì",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Không mượn chuyện đã xong",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Phần kết luận được phép mang đi",
         "arc": "arc-05"
       }
     ],
