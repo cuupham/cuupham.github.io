@@ -99,6 +99,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 21–24, chương 61–65",
       "suKien": "Giữ sinh hoạt có phí tới hết ngày 26; xem toa công vụ bỏ tuyến, chưa nhận tài sản. Tổ ga dùng bộ kéo độc lập đưa toa về đường kiểm riêng sau một lần dừng do mẩu chèn; chưa ghép đoàn, chưa kiểm phanh đạt, 800 người và tám toa không đổi."
+    },
+    {
+      "moc": "Ngày 24–28, chương 66–70",
+      "suKien": "Lụa từ chối nhận số vật tư chưa thấy; sửa phanh bằng vật tư đúng loại sau công kho thực nhận, chỉ đạt phạm vi kiểm. Hai lỗ bắt là chân bàn tháo được theo bản vẽ đúng mã. Nhánh điện phụ hỏng được cách ly, cáp dự phòng đoàn giữ nguyên; cân cấu hình toa và chọn xin đánh giá ghép tĩnh, chưa ghép hoặc cho chạy. Bến cùng sinh hoạt có phí tới hết ngày 29; 800 người, tám toa và biên 11% không đổi."
     }
   ],
   "quanHe": [
@@ -615,6 +619,36 @@ export const STORY_INFO = {
         "id": "chuong-65",
         "soChuong": 65,
         "tieuDe": "Bánh xe qua vạch cũ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Những thứ không nằm trong kho",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Cái phanh không nhận lời hứa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Chiếc thước được trả về",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Đèn thử tắt ở nhánh phụ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Khoảng hở giữa hai toa",
         "arc": "arc-03"
       }
     ],
