@@ -127,6 +127,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 43–45, chương 96–100",
       "suKien": "Diễn tập bàn giao dừng khi thiếu xác nhận, sửa mốc thời gian hai đầu rồi thử lại đạt phạm vi bàn giấy. Giữ bến và sinh hoạt có phí tới hết ngày 48 trước hạn cũ; chốt lịch chuẩn bị chuyển có điều kiện, chưa đặt ca điện, chưa phép chạy hay vượt cổng."
+    },
+    {
+      "moc": "Ngày 45–46, chương 101–105",
+      "suKien": "Sửa giữ kiện trước kiểm tĩnh, kiểm phanh và kéo nội bộ theo quyền ga; nhận giới hạn hành trình cho cấu hình chín toa sau dỡ, khí tổng sáu giờ gồm chờ tới khi kiểm nối nguồn đạt. Đặt ca có điều kiện ngày 47 cùng kỳ nguồn tàu phía nhận, thông báo rõ không có giường hay quyền định cư; đủ 800 người tự xác nhận đi theo điều kiện, chưa qua cổng."
+    },
+    {
+      "moc": "Ngày 47–48, chương 106–110",
+      "suKien": "Dừng trước khởi hành khi lối đầu nhận chưa thông, mất phí giữ ca ngày 47; chốt ca mới ngày 48 sau xác nhận hiện trường. Đoàn 800 người trên chín toa chuyển qua cổng có phép trong giới hạn mới, kiểm nối nguồn và khí đạt, bàn giao đủ người và hàng. Nghỉ trên tàu theo kỳ nguồn đã trả, không có giường ga hay quyền định cư; nhánh cũ vẫn đóng theo lịch ngày 48."
     }
   ],
   "quanHe": [
@@ -860,6 +868,66 @@ export const STORY_INFO = {
         "id": "chuong-100",
         "soChuong": 100,
         "tieuDe": "Bản hẹn trước cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Vết chì dưới dây chằng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Cuốn vở chưa cất",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Khoảng khí có cả lúc đứng yên",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Ca điện không mua được giấc ngủ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Đọc đủ tên trước chuyến đi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Không rời nguồn khi đường chưa mở",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Bữa trưa sau tiếng gọi xuống",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Ngày cuối có hai đầu xác nhận",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Bánh cuối qua vạch",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Đêm vẫn ở trên toa",
         "arc": "arc-04"
       }
     ],
