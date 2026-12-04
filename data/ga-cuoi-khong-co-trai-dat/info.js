@@ -291,6 +291,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 173–177, chương 321–325",
       "suKien": "Phòng thử cấp kết quả các chỉ tiêu nước đã đặt trong giới hạn, tách nguồn với đầu ra sau xả, không chứng minh lượng cấp. Chọn đề nghị thử sáu người hai đêm từ ngày 182 tới sáng 184, chưa cấp cư trú. Trước hạn 174, hai nơi trả riêng bến/phòng và sinh hoạt, chăm nom tới hết 178 từ nguồn thực nhận; sau đó thanh toán đơn xét bức xạ theo thời gian. Đối thiếu bản sao bằng hồ sơ nguồn có trách nhiệm, khảo sát bổ sung theo trạng thái và quyền đã nhận; bản cấp 177 xác nhận điều kiện bức xạ phù hợp cửa thử với giám sát, cấu hình và điều kiện dừng, không kết luận ở lâu. Đơn xét khép; lượng nước, sinh kế và phép thử còn chờ. An giữ lớp, Lụa giữ giới hạn tay; 800 người, chín toa đứng bến, dự phòng 236,44 kg không đổi."
+    },
+    {
+      "moc": "Ngày 178–181, chương 326–330",
+      "suKien": "Trước hạn 178 trả riêng hai nơi cùng sinh hoạt/chăm nom tới hết 182; chọn và trả ca thử lượng cấp/thu nước cho sáu người hai đêm. Tổ vận hành thử đúng chế độ, trả bản đáp ứng nhu cầu hữu hạn, lượng xả và thu tính riêng; không suy rộng 800 người. Cảng nhận đầu việc kiểm đếm có giám sát trả công thực làm, không buộc ở đổi việc hay tính lương tương lai nuôi người. Sáu người lớn tự chọn sau đọc đủ, chi phí thử và trở lại được trả từ quỹ tự nguyện thực nhận, bến/phòng hai nơi gia hạn riêng tới hết 186 trước vào; sáu chỗ trở lại giữ có xác nhận. Kiểm trước dùng gặp đèn dẫn đường không đạt, dừng rồi tổ điện sửa và thử lại, khép người/đồ. Ngày 181 bên quản cấp phép cư trú thử sáu người từ 182 tới sáng 184 với quyền rời, giám sát, cấp/thu và ngân quỹ hữu hạn; chưa ai chuyển, cả đoàn 798 trên chín toa và An–Lụa ở phòng cảng. Arc11 khép điều kiện thử, không định cư đại trà, target420 và 14 arcs giữ nguyên."
     }
   ],
   "quanHe": [
@@ -2424,8 +2428,38 @@ export const STORY_INFO = {
         "soChuong": 325,
         "tieuDe": "Chỉ trong cửa thời gian ấy",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-326",
+        "soChuong": 326,
+        "tieuDe": "Phần nước không nằm trong chai",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-327",
+        "soChuong": 327,
+        "tieuDe": "Sáu phần không phải tám trăm phần",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-328",
+        "soChuong": 328,
+        "tieuDe": "Giữ lại sáu chỗ trở về",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-329",
+        "soChuong": 329,
+        "tieuDe": "Đèn chưa sáng thì chưa đi",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-330",
+        "soChuong": 330,
+        "tieuDe": "Một cánh cửa được phép khép lại",
+        "arc": "arc-11"
       }
     ],
-    "trangThai": TRANG_THAI.DANG_RA
+    "trangThai": TRANG_THAI.HOAN_THANH
   }
 };
