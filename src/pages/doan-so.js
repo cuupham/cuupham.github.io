@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { readGameRecord, writeGameRecord } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -34,15 +35,13 @@ let score = 0;
 let audio;
 
 function loadRecord() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    if (Number.isSafeInteger(saved?.wins) && saved.wins > 0 &&
-        Number.isInteger(saved.fewestGuesses) && saved.fewestGuesses >= 1 &&
-        saved.fewestGuesses <= TOTAL_GUESSES &&
-        saved.bestScore === (TOTAL_GUESSES + 1 - saved.fewestGuesses) * 10) {
-      return saved;
-    }
-  } catch {}
+  const saved = readGameRecord(STORAGE_KEY);
+  if (Number.isSafeInteger(saved?.wins) && saved.wins > 0 &&
+      Number.isInteger(saved.fewestGuesses) && saved.fewestGuesses >= 1 &&
+      saved.fewestGuesses <= TOTAL_GUESSES &&
+      saved.bestScore === (TOTAL_GUESSES + 1 - saved.fewestGuesses) * 10) {
+    return saved;
+  }
   return { wins: 0, bestScore: 0, fewestGuesses: TOTAL_GUESSES + 1 };
 }
 
@@ -53,9 +52,7 @@ function saveWin() {
     bestScore: Math.max(record.bestScore, saved.bestScore, score),
     fewestGuesses: Math.min(record.fewestGuesses, saved.fewestGuesses, used),
   };
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(record));
-  } catch {}
+  writeGameRecord(STORAGE_KEY, record);
 }
 
 function renderHud() {

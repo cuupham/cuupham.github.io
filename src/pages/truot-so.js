@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { bestKey } from '../features/shared/game-common.js';
+import { bestKey, readGameRecord, writeGameRecord } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -49,13 +49,11 @@ const cells = goal.map((_, index) => {
 board.append(...cells);
 
 function readBest() {
-  try {
-    const record = JSON.parse(localStorage.getItem(storageKey));
-    if (Number.isSafeInteger(record?.moves) && record.moves > 0 &&
-        Number.isSafeInteger(record.elapsed) && record.elapsed >= 0) {
-      return record;
-    }
-  } catch {}
+  const record = readGameRecord(storageKey);
+  if (Number.isSafeInteger(record?.moves) && record.moves > 0 &&
+      Number.isSafeInteger(record.elapsed) && record.elapsed >= 0) {
+    return record;
+  }
   return { moves: Infinity, elapsed: Infinity };
 }
 
@@ -151,9 +149,7 @@ function finishRound() {
     moves: Math.min(best.moves, saved.moves, moves),
     elapsed: Math.min(best.elapsed, saved.elapsed, elapsed),
   };
-  try {
-    localStorage.setItem(storageKey, JSON.stringify(best));
-  } catch {}
+  writeGameRecord(storageKey, best);
   renderBest();
 
   board.inert = true;

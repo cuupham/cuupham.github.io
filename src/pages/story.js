@@ -4,7 +4,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoBiaTruyen } from '../features/cover/cover.js';
 import { getResume, clearProgress, isChapterRead } from '../features/novel/progress.js';
-import { loadStoryInfo, layCacTap, urlTruyen, urlNhanVat, urlDocChuong, storySearchParams, nhanTap, nhanChuong } from '../features/novel/story-data.js';
+import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlNhanVat, urlDocChuong, storySearchParams, nhanTap, nhanChuong } from '../features/novel/story-data.js';
 
 initThemeToggle();
 initReveal();
@@ -81,9 +81,19 @@ if (!story) {
 
   charactersLink.href = urlNhanVat(story.id);
 
-  // Banner "Đọc tiếp" nếu đã từng đọc truyện này.
+  // Danh sách tập từ info.js (chỉ tập có thật trong data).
+  const thongTinTruyen = await loadStoryInfo(story.id);
+  const cacTap = layCacTap(thongTinTruyen);
+  const tapDau = cacTap.find((tap) => tap.cacChuong.length > 0);
+  const docDau = document.querySelector('#link-doc-dau');
+  if (tapDau) {
+    docDau.href = urlDocChuong(story.id, tapDau.id, tapDau.cacChuong[0].id);
+    docDau.hidden = false;
+  }
+
+  // Banner "Đọc tiếp" nếu chương đã lưu vẫn còn trong truyện.
   const resume = getResume(story.id);
-  if (resume) {
+  if (resume && timTap(thongTinTruyen, resume.tap)?.cacChuong.some(chuong => chuong.id === resume.chuong)) {
     const tapLabel = nhanTap(resume.tap);
     const chuongLabel = nhanChuong(resume.chuong);
     resumeEl.querySelector('#resume-text').textContent =
@@ -93,20 +103,9 @@ if (!story) {
     tiepLink.textContent = `Đọc tiếp ${tapLabel} — ${chuongLabel}`;
     resumeEl.querySelector('#resume-dau').addEventListener('click', () => {
       clearProgress(story.id);
-      resumeEl.hidden = true;
+      location.assign(docDau.href);
     });
     resumeEl.hidden = false;
-  }
-
-  // Danh sách tập từ info.js (chỉ tập có thật trong data).
-  const thongTinTruyen = await loadStoryInfo(story.id);
-  const cacTap = layCacTap(thongTinTruyen);
-
-  const tapDau = cacTap.find((tap) => tap.cacChuong.length > 0);
-  if (tapDau) {
-    const docDau = document.querySelector('#link-doc-dau');
-    docDau.href = urlDocChuong(story.id, tapDau.id, tapDau.cacChuong[0].id);
-    docDau.hidden = false;
   }
 
   // Chỉ hiện dòng "chờ chủ site điền" khi truyện thật sự chưa có chương nào.

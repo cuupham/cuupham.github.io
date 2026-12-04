@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { recordGamePlay } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -258,6 +259,7 @@ function placeStone(index, stone) {
 
 function play(index) {
   if (board[index] !== null || computerTimer !== null || statsBeforeResult) return;
+  if (moves.length === 0) recordGamePlay(game);
   placeStone(index, PLAYER);
   if (statsBeforeResult) return;
 

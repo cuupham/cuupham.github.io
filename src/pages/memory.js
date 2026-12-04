@@ -1,7 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { buildDeck, PAIR_COUNT, SYMBOL_META } from '../features/memory/memory-game.js';
-import { bestKey } from '../features/shared/game-common.js';
+import { bestKey, readGameRecord, recordGamePlay, writeGameRecord } from '../features/shared/game-common.js';
 import { taoGameOverlay } from '../features/overlay/game-overlay.js';
 
 initThemeToggle();
@@ -27,17 +27,14 @@ let cards = [];
 let flipped = [];
 let matchedCardCount = 0;
 let moves = 0;
-let seconds = 0;
+let startedAt = 0;
 let timerId = null;
+let mismatchTimerId = null;
 let lock = false;
 let started = false;
 
 function loadBest() {
-  try {
-    return JSON.parse(localStorage.getItem(BEST_KEY)) ?? {};
-  } catch {
-    return {};
-  }
+  return readGameRecord(BEST_KEY) ?? {};
 }
 
 function formatTime(totalSeconds) {
@@ -58,7 +55,7 @@ function renderRestart() {
   restartButton.hidden = !started;
 }
 
-function renderHud() {
+function renderHud(seconds = 0) {
   movesEl.textContent = String(moves);
   timeEl.textContent = formatTime(seconds);
 }
@@ -74,10 +71,14 @@ function stopTimer() {
 
 function startTimer() {
   stopTimer();
+  startedAt = Date.now();
   timerId = setInterval(() => {
-    seconds += 1;
-    timeEl.textContent = formatTime(seconds);
+    timeEl.textContent = formatTime(elapsedSeconds());
   }, TIMER_TICK_MS);
+}
+
+function elapsedSeconds() {
+  return Math.max(0, Math.floor((Date.now() - startedAt) / 1000));
 }
 
 function buildBoard() {
@@ -101,10 +102,11 @@ function buildBoard() {
 
 function newGame() {
   stopTimer();
+  clearTimeout(mismatchTimerId);
+  mismatchTimerId = null;
   flipped = [];
   matchedCardCount = 0;
   moves = 0;
-  seconds = 0;
   lock = false;
   started = false;
   renderRestart();
@@ -118,10 +120,11 @@ function newGame() {
 function flip(index) {
   const button = cards[index];
   if (lock || !started && overlay.hidden === false) return;
-  if (button.classList.contains('is-flipped') || button.classList.contains('is-matched')) return;
+  if (flipped.includes(index) || button.classList.contains('is-flipped') || button.classList.contains('is-matched')) return;
 
   if (!started) {
     started = true;
+    recordGamePlay(boardEl.closest('.game'));
     renderRestart();
     startTimer();
     statusEl.textContent = 'Tìm hai thẻ giống nhau.';
@@ -134,7 +137,7 @@ function flip(index) {
   if (flipped.length < 2) return;
 
   moves += 1;
-  renderHud();
+  renderHud(elapsedSeconds());
   const [first, second] = flipped;
   flipped = [];
 
@@ -147,7 +150,8 @@ function flip(index) {
     if (matchedCardCount === PAIR_COUNT * 2) win();
   } else {
     lock = true;
-    setTimeout(() => {
+    mismatchTimerId = setTimeout(() => {
+      mismatchTimerId = null;
       for (const i of [first, second]) {
         cards[i].classList.remove('is-flipped');
         cards[i].setAttribute('aria-label', `Thẻ ${i + 1}, chưa lật`);
@@ -159,6 +163,8 @@ function flip(index) {
 
 function win() {
   stopTimer();
+  const seconds = elapsedSeconds();
+  renderHud(seconds);
   const best = loadBest();
   const newBestMoves = typeof best.moves !== 'number' || moves < best.moves;
   const newBestTime = typeof best.seconds !== 'number' || seconds < best.seconds;
@@ -166,13 +172,9 @@ function win() {
     moves: newBestMoves ? moves : best.moves,
     seconds: newBestTime ? seconds : best.seconds,
   };
-  try {
-    localStorage.setItem(BEST_KEY, JSON.stringify(next));
-  } catch {
-    // Bộ nhớ cục bộ không dùng được thì vẫn hiện kết quả ván này.
-  }
+  const recordSaved = (newBestMoves || newBestTime) && writeGameRecord(BEST_KEY, next);
   renderBest();
-  const note = newBestMoves || newBestTime ? ' Kỷ lục mới!' : '';
+  const note = recordSaved ? ' Kỷ lục mới!' : '';
   const message = `Hoàn thành sau ${moves} lượt, ${formatTime(seconds)}.${note}`;
   statusEl.textContent = message;
   gameOverlay.show('Bạn thắng!', message, 'Chơi lại');
