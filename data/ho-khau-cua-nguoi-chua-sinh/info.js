@@ -359,6 +359,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 340–344, chương 366–370",
       "suKien": "Lượt kiểm đầu đối thực trả khoản chuẩn bị và giữ các mất mát riêng chưa bồi hoàn. Phát hiện phương án thay nguồn vẫn ràng vào suất trẻ chưa sinh, giữ bản chưa ban hành và sửa đề xuất; công bố phần thiếu có nguồn kiểm độc lập. Bàn giao kết quả lượt đầu, còn chờ phụ lục nguồn và ngân sách nhiều năm; chưa hủy khoản quyền vay cũ."
+    },
+    {
+      "moc": "Ngày 345–349, chương 371–375",
+      "suKien": "Đoàn được mở phụ lục hữu hạn; đối chứng từ thay bảo đảm với nguồn quản lý, xác nhận khoản dịch vụ đã trả nhưng quyền vẫn ràng buộc. Chuyển kết quả và đường xử lý tới đầu ngân sách, chưa hủy nghĩa vụ. Định tự gửi câu hỏi, Miên giữ buổi đọc hữu hạn."
     }
   ],
   "quanHe": [
@@ -2789,6 +2793,36 @@ export const STORY_INFO = {
         "id": "chuong-370",
         "soChuong": 370,
         "tieuDe": "Bìa nhận chưa khép món vay",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Cửa mở đúng một phụ lục",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Dòng chuyển chưa phải dòng xóa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Buổi đọc không có chuyến đi kèm",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Trang cuối phải tìm ở nguồn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Một lần thay vẫn còn người bị giữ",
         "arc": "arc-13"
       }
     ],
