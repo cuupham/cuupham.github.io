@@ -9,10 +9,14 @@
 //   order) + one section per game in registry order, with that game's
 //   -cover rules copied verbatim from its own stylesheet.
 //
-// A covers.css rule is "preserved" when no per-game rule has the same
-// normalised selector set and body; preserved rules keep applying exactly
-// as before (they are emitted first, so a per-game rule still wins any
-// future same-property conflict). Rules inside @-rules are not supported:
+// A covers.css rule is "preserved" when it lives inside the delimited
+// preserved section (/* Preserved rules: begin */ … /* Preserved rules:
+// end */) and no per-game rule has the same normalised selector set and
+// body; preserved rules keep applying exactly as before (they are emitted
+// first, so a per-game rule still wins any future same-property conflict).
+// Per-game sections are generated exclusively from their source files, so
+// editing a per-game rule can no longer leave the old rule behind as a
+// "preserved" rule (L2-P2-18). Rules inside @-rules are not supported:
 // if a -cover selector ever appears inside one, this script fails loudly
 // instead of silently dropping or misplacing it.
 //
@@ -130,8 +134,20 @@ for (const game of GAMES) {
   if (rules.length) extracted.push({ game: game.id, rules });
 }
 
-const current = parseRules(readFileSync(coversPath, 'utf8'), 'covers.css');
-const preserved = current.filter(rule =>
+const currentText = readFileSync(coversPath, 'utf8');
+const current = parseRules(currentText, 'covers.css');
+// L2-P2-18: preserved rules are read ONLY from the delimited preserved
+// section. On the first run (no markers yet) the whole file is the
+// migration source: every currently-preserved rule moves inside the
+// markers once, and later runs never resurrect a stale generated rule.
+const preservedBegin = '/* Preserved rules: begin */';
+const preservedEnd = '/* Preserved rules: end */';
+const beginAt = currentText.indexOf(preservedBegin);
+const endAt = currentText.indexOf(preservedEnd);
+const preservedSource = beginAt !== -1 && endAt > beginAt
+  ? parseRules(currentText.slice(beginAt + preservedBegin.length, endAt), 'covers.css (preserved section)')
+  : current;
+const preserved = preservedSource.filter(rule =>
   rule.selectors.some(part => part.includes('-cover')) && !extractedKeys.has(ruleKey(rule)));
 
 const clean = text => text.split('\n').map(line => line.replace(/\s+$/, '')).join('\n');
@@ -148,7 +164,9 @@ const generated = `/* Hình bìa CSS cho các thẻ trong thư viện game. */
 
 /* Preserved rules: cover rules with no per-game source. Do not edit here —
    move the rule into the game's own stylesheet instead. */
+/* Preserved rules: begin */
 ${preservedText}
+/* Preserved rules: end */
 
 ${sections.join('\n\n')}
 `;

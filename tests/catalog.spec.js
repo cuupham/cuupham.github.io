@@ -47,7 +47,9 @@ for (const [name, path] of Object.entries(paths)) {
     const search = page.locator('input[type="search"]');
     const title = ordered[0].title ?? ordered[0].tieuDe;
     await search.fill(title);
-    await expect(page).toHaveURL(/page=1&keep=yes$/);
+    // L2-P1-13: từ khóa tìm kiếm nằm trong URL (param q) để link trang giữ
+    // nguyên khung nhìn; gõ chỉ thay URL hiện tại, không thêm history.
+    await expect(page).toHaveURL(/page=1&keep=yes(&q=[^&]*)?$/);
     await expect(page.locator(`${config.list} > li`)).toHaveCount(1);
     await expect(nav).toBeHidden();
     await search.fill('zzzzkhongtontai');

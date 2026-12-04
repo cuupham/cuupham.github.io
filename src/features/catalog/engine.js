@@ -20,11 +20,17 @@ export function paginate(items, pageSize, requested) {
   return { page, pages, total: items.length, items: items.slice((page - 1) * pageSize, page * pageSize) };
 }
 
-export async function mountCollection(config, { results, empty, filter = () => true, order = () => 'newest' } = {}) {
+// Mounts keyed by list element (L2-P2-15): mounting twice on the same list
+// tears the previous mount down first instead of leaving duplicate navs,
+// status nodes and popstate listeners behind.
+const mounts = new WeakMap();
+
+export async function mountCollection(config, { results, empty, filter = () => true, order = () => 'newest', urlState } = {}) {
   const items = await (config.prepare?.(config.source) ?? config.source);
   // Validate ALL items, even those excluded by a filter.
   sortedItems(config, items);
   const list = document.querySelector(config.list);
+  mounts.get(list)?.teardown();
   list.tabIndex = -1;
   const nav = document.createElement('nav');
   nav.className = 'catalog-pagination';
@@ -34,9 +40,13 @@ export async function mountCollection(config, { results, empty, filter = () => t
   status.classList.add('catalog-results');
   status.setAttribute('role', 'status');
   if (!results) list.before(status);
+  // Khôi phục bộ lọc/tìm kiếm/sắp xếp từ URL trước lần render đầu tiên
+  // (L2-P1-13): mở link phân trang ở tab mới phải giữ nguyên khung nhìn.
+  urlState?.restore?.(new URLSearchParams(location.search));
   let state;
   function render({ reset = false, push = false, scroll = false } = {}) {
     const url = new URL(location.href);
+    urlState?.write?.(url);
     state = paginate(sortedItems(config, items.filter(filter), order()), config.pageSize, reset ? 1 : url.searchParams.get('page'));
     url.searchParams.set('page', String(state.page));
     if (url.href !== location.href) history[push ? 'pushState' : 'replaceState'](null, '', url);
@@ -86,7 +96,26 @@ export async function mountCollection(config, { results, empty, filter = () => t
       list.scrollIntoView({ block: 'start', behavior: 'instant' });
     }
   }
-  window.addEventListener('popstate', () => render({ scroll: true }));
+  // Back/Forward khôi phục cả bộ lọc lẫn trang (L2-P1-13).
+  function onPopState() {
+    urlState?.restore?.(new URLSearchParams(location.search));
+    render({ scroll: true });
+  }
+  window.addEventListener('popstate', onPopState);
+  const mount = { teardown() {
+    window.removeEventListener('popstate', onPopState);
+    nav.remove();
+    if (!results) status.remove();
+  } };
+  mounts.set(list, mount);
   render();
-  return { update: () => render({ reset: true, push: true }), refresh: () => render(), get state() { return state; } };
+  return {
+    // update: thao tác rời rạc (bấm chip, đổi sắp xếp) — ghi history mới.
+    update: () => render({ reset: true, push: true }),
+    // updateReplace: gõ tìm kiếm — thay URL hiện tại, không spam history.
+    updateReplace: () => render({ reset: true }),
+    refresh: () => render(),
+    destroy: () => mount.teardown(),
+    get state() { return state; },
+  };
 }

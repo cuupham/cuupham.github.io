@@ -46,6 +46,11 @@ const output = `<!-- catalog-static:start -->
     </noscript>
     <!-- catalog-static:end -->`;
 const next = html.replace(/<!-- catalog-static:start -->[\s\S]*?<!-- catalog-static:end -->/, output);
+// L2-P2-17: nếu cặp marker biến mất, replace trên là no-op và --check vẫn
+// đậu — kiểm tra marker tồn tại và replace thật sự khớp trước khi so sánh.
+if (!/<!-- catalog-static:start -->[\s\S]*?<!-- catalog-static:end -->/.test(html)) {
+  throw new Error('Article fallback markers missing in bai-viet/index.html');
+}
 if (checkOnly) {
   if (next !== html) throw new Error('Stale article fallback: npm run build:catalog');
 } else writeFileSync(path, next);
@@ -55,6 +60,12 @@ console.log(`Article fallback: ${items.length} records, page size ${config.pageS
 const storyPath = new URL('../truyen/index.html', import.meta.url);
 const storyHTML = readFileSync(storyPath, 'utf8');
 const description = `Khám phá ${COLLECTIONS.stories.source.length} truyện với ${STORY_OVERVIEW.chapterTotal} chương trên Tobirift. Tìm truyện theo tên và lọc theo trạng thái.`;
+const descriptionMatches = [...storyHTML.matchAll(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g)];
+// L2-P2-17: nếu cả hai thẻ mô tả biến mất, replace là no-op và --check vẫn
+// đậu — yêu cầu đúng 2 thẻ trước khi so sánh.
+if (descriptionMatches.length !== 2) {
+  throw new Error(`Expected 2 story description tags in truyen/index.html, found ${descriptionMatches.length}`);
+}
 const storyNext = storyHTML.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g, `$1${description}$2`);
 if (checkOnly) {
   if (storyNext !== storyHTML) throw new Error('Stale story SEO totals: npm run build:catalog');

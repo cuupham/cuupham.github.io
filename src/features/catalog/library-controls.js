@@ -1,17 +1,50 @@
 import { mountCollection, normalize } from './engine.js';
 // Category/search/sort controls use collection metadata and share the same lifecycle.
+
+// Mounts keyed by controls element (L2-P2-15): mounting twice on the same
+// page returns the existing catalog instead of adding a second set of
+// search/sort/pageshow listeners.
+const mountedLibraries = new WeakMap();
+
 export async function mountLibrary(config, { controls, search, sort, filters, results }) {
   // A page can load a library script without library markup (404.html loads
   // articles.js): with no list or controls there is nothing to mount, so
   // return instead of throwing on the missing elements.
   if (!document.querySelector(config.list) || !controls || !search || !sort || !filters) return null;
+  if (mountedLibraries.has(controls)) return mountedLibraries.get(controls);
+  const sortValues = new Set([...sort.options].map(option => option.value));
+  const categories = new Set(config.source.map(item => item.category).filter(Boolean));
   let category = '';
+  // Khôi phục bộ lọc/tìm kiếm/sắp xếp từ URL (L2-P1-13). Giá trị lạ thì bỏ
+  // qua để không kẹt ở một khung nhìn trống.
+  function restoreFromUrl(params) {
+    if (params.has('q')) search.value = params.get('q');
+    category = params.has('cat') && categories.has(params.get('cat')) ? params.get('cat') : '';
+    if (params.has('sort') && sortValues.has(params.get('sort'))) sort.value = params.get('sort');
+    syncChips();
+  }
+  function writeToUrl(url) {
+    const q = search.value.trim();
+    if (q) url.searchParams.set('q', q);
+    else url.searchParams.delete('q');
+    if (category) url.searchParams.set('cat', category);
+    else url.searchParams.delete('cat');
+    if (sort.value !== 'newest') url.searchParams.set('sort', sort.value);
+    else url.searchParams.delete('sort');
+  }
+  function syncChips() {
+    for (const chip of filters.children) {
+      chip.setAttribute('aria-pressed', String(chip.dataset.category === category));
+    }
+  }
+  restoreFromUrl(new URLSearchParams(location.search));
   const catalog = await mountCollection(config, {
     results,
     filter: item => (!category || item.category === category)
       && normalize(search.value).trim().split(/\s+/).every(term =>
         normalize(`${item.title} ${item.id.replaceAll('-', ' ')} ${item.excerpt ?? ''}`).includes(term)),
     order: () => sort.value,
+    urlState: { restore: restoreFromUrl, write: writeToUrl },
   });
   const counts = new Map([['', config.source.length]]);
   for (const { category: name } of config.source) counts.set(name, (counts.get(name) ?? 0) + 1);
@@ -24,14 +57,16 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     button.textContent = `${name || 'Tất cả'} (${count})`;
     button.addEventListener('click', () => {
       category = name;
-      for (const chip of filters.children) chip.setAttribute('aria-pressed', String(chip === button));
+      syncChips();
       catalog.update();
     });
     filters.append(button);
   }
-  search.addEventListener('input', catalog.update);
+  // Gõ tìm kiếm chỉ thay URL hiện tại (replaceState), không thêm history.
+  search.addEventListener('input', () => catalog.updateReplace());
   sort.addEventListener('change', catalog.update);
   window.addEventListener('pageshow', event => { if (event.persisted) catalog.refresh(); });
   controls.hidden = false;
+  mountedLibraries.set(controls, catalog);
   return catalog;
 }
