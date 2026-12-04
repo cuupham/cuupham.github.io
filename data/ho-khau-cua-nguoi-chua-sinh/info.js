@@ -335,6 +335,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 290–294, chương 316–320",
       "suKien": "Túc tự dự rà và nhận đường kiểm giấy nối hữu hạn, kiểm lượt dùng thật; máy chưa sửa. Đối riêng nghĩa vụ cũ với dự kiến kỳ tiếp, giữ không tự mở khoản ứng từ mẫu nháp. Nguồn giảm in chỉ được quyết cho một phần kỳ nối, kiểm thực hiện rồi báo rõ phần còn thiếu; ngân sách nhiều năm và hủy quyền vay còn chờ."
+    },
+    {
+      "moc": "Ngày 315–319, chương 341–345",
+      "suKien": "Đối nguồn mẫu chuyển kèm, nhận và kiểm đường xét hiện trạng riêng tại nơi dùng; yêu cầu bổ sung cũ chưa phát hành được xử lý, Nghi chưa có kết quả đổi nơi ở. Định nhận giải thích phạm vi nhận tin, chưa trao quyền."
     }
   ],
   "quanHe": [
@@ -2578,6 +2582,36 @@ export const STORY_INFO = {
         "id": "chuong-340",
         "soChuong": 340,
         "tieuDe": "Khoảng trống vừa chiếc hộp",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-341",
+        "soChuong": 341,
+        "tieuDe": "Nét mực dưới ô trống",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-342",
+        "soChuong": 342,
+        "tieuDe": "Chỉ mang phần được hỏi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-343",
+        "soChuong": 343,
+        "tieuDe": "Cửa nhận không có dòng kèm",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-344",
+        "soChuong": 344,
+        "tieuDe": "Một giấc ngủ không ghi vào sổ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-345",
+        "soChuong": 345,
+        "tieuDe": "Bản đọc ở cuối đường",
         "arc": "arc-12"
       }
     ],
