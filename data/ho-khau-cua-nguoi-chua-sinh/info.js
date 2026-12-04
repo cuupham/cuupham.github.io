@@ -283,6 +283,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 224–228, chương 251–255",
       "suKien": "Túc nhận riêng phần quay lại do báo sai, chưa khép lượt đi đầu; khoản tiền chuyến hụt cũ đã thực nhận đủ, thời gian mất còn nguyên. Lịch một lượt được sửa khỏi cột hằng tuần; Liễu chọn khảo sát mới giới hạn, dừng đúng giờ vì phần dây chưa đủ điều kiện an toàn."
+    },
+    {
+      "moc": "Ngày 229–233, chương 256–260",
+      "suKien": "Bảo trì kiểm dây và tấm che trong giờ được phân, thử nước cho kết quả giới hạn; Liễu không nhận lời chứng rộng. Túc trả khoản quay lại đã nhận, giữ phần phí còn tranh luận; điểm đọc dùng ít giờ có xác nhận, người đã rút không phải ký lại. Lời tự nguyện trên bản cũ còn chờ đối nguồn."
     }
   ],
   "quanHe": [
@@ -1995,6 +1999,36 @@ export const STORY_INFO = {
         "id": "chuong-255",
         "soChuong": 255,
         "tieuDe": "Nơi hẹn có người trả lời",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Ấm nước chờ ngoài trang cuối",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Nước đi qua dưới tấm che",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Chiếc ô để dành cho mình",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Một lượt đọc không thu tên",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Chữ tự nguyện ở mép bản sao",
         "arc": "arc-09"
       }
     ],
