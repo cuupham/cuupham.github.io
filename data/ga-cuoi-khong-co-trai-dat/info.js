@@ -327,6 +327,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 211–214, chương 366–370",
       "suKien": "Đối tuyến vành đai hiện dùng với các nhánh cũ đã tắt; phát hiện đầu nhận thu hồi cần nơi giữ được nhận. Bên quản xác nhận vùng giữ có điều kiện, diễn tập bàn giấy dừng khi thiếu người nhận chuyển ca rồi thử lại đạt phạm vi. Sửa cách công bố bản làm việc để không thành lịch đã ban hành; đoàn nộp đủ phần nghĩa vụ đã đối, chưa chốt ngày đóng cổng hay chuyển cư trú. Sinh hoạt và kỳ thiết bị còn tới hết ngày 216."
+    },
+    {
+      "moc": "Ngày 215–219, chương 371–375",
+      "suKien": "Tách yêu cầu lưu trú tại cảng khỏi lựa chọn vành đai, giữ quyền nhận tin của người chưa chọn. Trước hạn 216, thanh toán riêng sinh hoạt đoàn, phòng An và Lụa, kỳ thiết bị cùng năng lực thu hồi và vùng nhận có điều kiện tới hết ngày 222. Tham vấn không lấy danh sách 800 người làm phiếu đồng ý; Lụa nhận địa chỉ hồ sơ dụng cụ, chưa nhận đồ. An giữ giờ học; đầu chủ trì xác nhận hướng dẫn nhận ý kiến người vắng."
     }
   ],
   "quanHe": [
@@ -2743,6 +2747,36 @@ export const STORY_INFO = {
         "id": "chuong-370",
         "soChuong": 370,
         "tieuDe": "Khoảng trống chưa phải ngày cuối",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Một chỗ ngồi ở phía này",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Phần sáng mai đã được trả",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Tiếng nói không đưa qua lá phiếu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Cái thước nằm trong danh mục",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Chỗ dành cho người đến muộn",
         "arc": "arc-13"
       }
     ],
