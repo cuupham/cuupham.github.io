@@ -319,6 +319,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 203–207, chương 356–360",
       "suKien": "Hoãn tại cảng vì đầu nhận chưa đủ ca dỡ, trả riêng hai nơi sinh hoạt tới hết ngày 210. Sau kiểm trước đi và xác nhận điều độ, đoàn giao bơm; bên lắp có đủ người cùng dụng cụ thực tại chỗ. Kiểm hệ sau lắp dừng vì vòng nối chưa đặt đúng; đội có quyền cô lập, sửa trong công đã trả rồi kiểm lại đầy đủ. Kết quả vận hành và chất lượng nước được nhận trước dùng trong nguồn cùng lượng phục vụ hiện hành, không mở thêm chỗ cư trú. Chương 360 giao đủ hai thiết bị đã nhận dùng; giữ điều kiện thu hồi và cấu hình trả hàng theo kỳ. Đoàn về cảng đủ 798 người trên chín toa, An và Lụa vẫn ở phòng cảng; tổng 800 người, kho dự phòng 236,44 kg không đổi."
+    },
+    {
+      "moc": "Ngày 208–210, chương 361–365",
+      "suKien": "Mở đối trách nhiệm trước ngừng tuyến vành đai, chưa ban hành lịch đóng; giữ nhu cầu chưa đồng ý của hành khách. Đối nghĩa vụ thu hồi bồn và bơm; trả riêng sinh hoạt đoàn cùng phòng An và Lụa tới hết ngày 216 trước hạn 210. Sau đó thanh toán kỳ dùng thiết bị, nguồn phục vụ hiện tại và giữ năng lực thu hồi tới hết ngày 216 theo điều kiện; không tăng suất cư trú, An giữ tiền riêng."
+    },
+    {
+      "moc": "Ngày 211–214, chương 366–370",
+      "suKien": "Đối tuyến vành đai hiện dùng với các nhánh cũ đã tắt; phát hiện đầu nhận thu hồi cần nơi giữ được nhận. Bên quản xác nhận vùng giữ có điều kiện, diễn tập bàn giấy dừng khi thiếu người nhận chuyển ca rồi thử lại đạt phạm vi. Sửa cách công bố bản làm việc để không thành lịch đã ban hành; đoàn nộp đủ phần nghĩa vụ đã đối, chưa chốt ngày đóng cổng hay chuyển cư trú. Sinh hoạt và kỳ thiết bị còn tới hết ngày 216."
     }
   ],
   "quanHe": [
@@ -2672,5 +2680,72 @@ export const STORY_INFO = {
       }
     ],
     "trangThai": TRANG_THAI.HOAN_THANH
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Cổng không thể giữ mãi",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Tiếng chuông không gọi tàu đi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Chiếc ghế dành cho người không đồng ý",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Hai chiều của một khoản giữ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Bữa ăn qua một ngày hết hạn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Khoản tiền không có tên của con",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Đường màu xám trên bản đồ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Hộp đồ không đi nhờ một chữ ký",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Người nhận sau tiếng báo giữ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Tờ giấy đọc dưới ánh đèn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Khoảng trống chưa phải ngày cuối",
+        "arc": "arc-13"
+      }
+    ],
+    "trangThai": TRANG_THAI.DANG_RA
   }
 };
