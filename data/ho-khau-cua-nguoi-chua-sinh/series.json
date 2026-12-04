@@ -51,6 +51,16 @@
       "id": "lieu",
       "ten": "Liễu",
       "vaiTro": "Người vá ô, cư trú dãy sát bến xe cũ; tự giới hạn phạm vi khảo sát và lời khai"
+    },
+    {
+      "id": "duyen",
+      "ten": "Duyên",
+      "vaiTro": "Công nhân đóng gói bánh, thuê phòng số tám hẻm Mái Tôn; tự yêu cầu kiểm hiện trạng nơi ở"
+    },
+    {
+      "id": "thoa",
+      "ten": "Thoa",
+      "vaiTro": "Thợ là xưởng giặt, dùng bếp chung với Duyên; tự giới hạn và quyết định việc dùng lời chứng"
     }
   ],
   "timeline": [
@@ -153,6 +163,10 @@
     {
       "moc": "Ngày 100–102, chương 116–120",
       "suKien": "Miên nói rõ bản kê khai sai với Túc, chưa xin sửa hay nhận lời đồng ý thay em. Kiểm độc lập hiện trạng Liễu, nhận xác nhận trong phạm vi khu khảo sát; vận hành cho nối đúng mục phòng và thẻ, kiểm lượt dùng thật trước hết kỳ giấy tạm. Túc giữ đường hỏi riêng."
+    },
+    {
+      "moc": "Ngày 103–107, chương 121–125",
+      "suKien": "Túc niêm yết giờ hộp mẫu, thử lịch gặp tự nguyện; Miên nhận hướng dẫn cá nhân, chưa xin sửa quan hệ. Duyên nộp yêu cầu kiểm phòng; Thoa tự giữ nháp và hỏi phạm vi dùng lời, bản ảnh bất lợi chưa được đối nguồn."
     }
   ],
   "quanHe": [
