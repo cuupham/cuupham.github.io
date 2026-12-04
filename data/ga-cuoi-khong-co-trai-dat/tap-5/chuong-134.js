@@ -1,0 +1,31 @@
+export const CHUONG = {
+  "id": "chuong-134",
+  "soChuong": 134,
+  "tieuDe": "Lượt về ở trong sân",
+  "arc": "arc-05",
+  "noiDung": [
+    "Đầu giờ chiều ngày năm mươi chín, máy ga đứng giữa hai dấu nền trong sân công vụ. Người vận hành chưa mở lối tới khúc quanh. Kha cần nhìn nó dừng rồi thu về trên phần đã biết trước khi đồng ý cho lượt thuê dùng những phút còn lại ở nơi camera không thấy hết bánh.",
+    "Tổ trưởng đối lệnh của người quản đoạn với phiếu thuê.",
+    "Máy dùng điều khiển tại ga; khi mất lệnh, nó giữ dừng theo cấu hình đã kiểm, không tự tìm đường mới. Tổ sẽ thử ngay tại sân. Người đoàn đứng ở chỗ quan sát được nhận, không chạy theo thiết bị vào khu thao tác.",
+    "“Dừng chưa phải lấy về,” Tín nhắc.",
+    "Người vận hành chỉ đường máy vừa lăn qua và hai điểm cố định dùng để giữ hướng. Lượt tới chỉ kéo dài khi hình đủ nhận phần bánh đi qua và lối lùi. Mất một trong hai thì giữ máy, không dùng số chiều dài đã chạy thay cho hình nền.",
+    "Kha xin tổ đọc cả tình huống không lùi được.",
+    "Nếu có vật cản hoặc mất điều khiển, máy phải ở lại chỗ giữ; tổ chỉ lấy bằng phương án được người quản duyệt từ nền đã kiểm. Chưa có phương án cho vị trí xa hơn thì ranh khảo sát dừng trước đó, không đưa người xuống ray để cứu tiền thuê.",
+    "“Phí ca vẫn dùng,” người giữ phiếu nói.",
+    "Kha nhìn đồng hồ rồi nhìn đường về. Anh đồng ý giữ giới hạn, nhờ người phụ ghi tiếng gọi và lời nhận thành hai mục, thay vì một dấu hoàn tất. Người phụ được tổ cho ghi phụ, không giữ bộ điều khiển.",
+    "Bài thử bắt đầu bằng một đoạn tiến ngắn trong sân.",
+    "Đến dấu hẹn, người vận hành ngừng truyền lệnh theo phần thử đã duyệt. Máy dừng trên nền rõ, không trôi qua vạch. Tổ đọc trạng thái, giữ khu quanh bánh trống; không ai coi sự im lặng của động cơ là đủ để cúi vào gầm.",
+    "Sau bước khôi phục điều khiển theo hướng dẫn, tổ thử lùi.",
+    "Máy về theo phần nền vừa quay hình, dừng trước chặn sân. Lượt này chỉ kiểm chức năng trong sân; nó không chứng minh một bánh xe có thể vượt tấm sắt chưa thấy ở khúc quanh. Kha đọc lại câu ấy, nghe Tín nhận đúng.",
+    "Một nhân viên đổi vị trí màn hình cho hết lóa.",
+    "Kha đã định bước sát mép ranh để nhìn rõ hơn. Tổ trưởng chỉ chiếc ghế quan sát ở phía an toàn, chờ anh chuyển vào đó mới mở hình tiếp. Anh kéo ghế, không lấy việc mình quen gầm toa làm lý do đứng vào nơi chưa được phân.",
+    "“Anh sợ không thấy lúc phải dừng?” Tín hỏi nhỏ.",
+    "“Ừ. Mà đứng thêm một người cũng có thể che người đang thấy.”",
+    "Ông gật, để anh tự đặt ghế. Trên bảng thử, người phụ ghi kết quả dừng, khôi phục và lùi riêng, kèm người thực hiện. Kha không ký thay phần vận hành; anh chỉ nhận mình đã nghe đúng phạm vi của lượt sắp tới.",
+    "Tổ trưởng gửi kết quả về người quản đoạn.",
+    "Lời cho mở lượt tới trở về cùng điểm giới hạn: chỉ tới chỗ còn đủ hình đường lùi và trong vùng phương án thu hồi đã nhận, dừng sớm hơn nếu bất thường. Không qua cổng, không kiểm tải, không người đi sau máy.",
+    "Kha đem tờ ghi tới bảng hành khách trước khi vào chỗ xem.",
+    "Người chăm mẹ đọc phần thử sân, hỏi có phải máy đã ra đoạn tối. Anh chỉ ô chưa bắt đầu. Chị gật, quay về toa; không cần ở lại làm khán giả để lời cho phép của mình được tính là có thật.",
+    "Khi Kha ngồi lại, màn hình còn giữ hình dấu nền trong sân. Anh nhận ra mình đã chịu mất gần hết buổi chiều cho một lượt về ngắn. Điều đó chưa làm đường phía trước sáng lên, nhưng khiến câu quay lại trong kế hoạch có bánh xe thực chạy qua."
+  ]
+};
