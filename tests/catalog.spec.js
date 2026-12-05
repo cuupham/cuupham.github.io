@@ -6,6 +6,26 @@ const paths = { stories: '/truyen/', games: '/games/', articles: '/bai-viet/' };
 const evidence = process.env.CATALOG_EVIDENCE ?? resolve(__dirname, 'test-results/catalog-pixels');
 const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
+test('stories: Mua Mua precedes Ga Cuoi by release moment across all pages', async ({ page }) => {
+  const releases = [];
+  const ids = [];
+  await page.goto('/truyen/?page=1');
+  await expect(page.locator('#story-grid > li').first()).toHaveAttribute('data-item-id', 'mua-mua-duoc-dau-gia');
+  const pages = await page.locator('.catalog-pagination [aria-label^="Trang "][href]').evaluateAll(links =>
+    Math.max(...links.map(link => Number(new URL(link.href).searchParams.get('page')))));
+  for (let number = 1; number <= pages; number++) {
+    await page.goto(`/truyen/?page=${number}`);
+    await expect(page.locator('#story-grid > li')).not.toHaveCount(0);
+    const records = await page.locator('#story-grid > li').evaluateAll(cards => cards.map(card => ({
+      id: card.dataset.itemId, release: card.querySelector('.release-date').dateTime,
+    })));
+    ids.push(...records.map(record => record.id));
+    releases.push(...records.map(record => Date.parse(record.release)));
+  }
+  expect(ids.indexOf('ga-cuoi-khong-co-trai-dat')).toBeGreaterThan(ids.indexOf('mua-mua-duoc-dau-gia'));
+  for (let i = 1; i < releases.length; i++) expect(releases[i - 1]).toBeGreaterThanOrEqual(releases[i]);
+});
+
 for (const [name, path] of Object.entries(paths)) {
   test(`${name}: every slice, date, derived total, URL/clamp/history/keyboard`, async ({ page, request }) => {
     const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
