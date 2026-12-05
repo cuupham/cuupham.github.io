@@ -281,7 +281,11 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 372–376, chương 396–400",
       "suKien": "Cha nhận bàn việc cùng lập vườn nhỏ, giữ lựa chọn cung ứng riêng; chưa báo cây cũ có trạng thái mới. Hai người dành phần tiền riêng hữu hạn cho tìm hiểu, không gộp với quỹ trạm. Trả phí xem mảnh đầu rồi từ chối vì lối/nước chưa đủ; xem dải nhỏ khác, lấy mẫu nông đúng phép và trả chỗ/dụng cụ, chưa thuê/cọc/trồng, chưa có kết xét đất/nước/công chăm. Ngày376 ba nơi nhận mới bố trí khô tới386, trả kỳ cũ trước tự rà riêng; giờ cũ chưa xác minh vẫn mở. Máy/đình chiến/vườn mới chưa hoàn tất, kết420 giữ nguyên."
-    }
+    },
+  {
+    "moc": "Ngày 377–381, chương 401–405",
+    "suKien": "Đông kiểm riêng, Tây khảo sát bổ sung rồi hai bên lần lượt tách cụm quạt khỏi dàn chính với nơi giữ và công được trả riêng; dự thảo đình chiến có hạn còn chờ quyền nhận và nguồn đầu báo."
+  }
   ],
   "quanHe": [
     "Hà Nghi — Hà Lâm: cha con thương nhau nhưng không đại diện hay quyết định thay nhau; hợp đồng cha ở phía Đông.",
@@ -2885,6 +2889,36 @@ export const STORY_INFO = {
         "id": "chuong-400",
         "soChuong": 400,
         "tieuDe": "Giữ hai trang ở hai chỗ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Một vật được khoanh ở phía Đông",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Mở phần che để biết phải giữ gì",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Khoảng yên phải có người nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Cụm quạt rời khỏi dàn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Đông trả giá bằng phần của Đông",
         "arc": "arc-14"
       }
     ]
