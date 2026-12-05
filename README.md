@@ -25,10 +25,10 @@ To add a story, register it in `data/stories.js`, set `trangChiTiet` to `truyen/
 
 ## Articles
 
-The static cards in `bai-viet/index.html` are the source of truth for the article list and are available without JavaScript. At `/bai-viet/bai-viet.html?bai=<id>`, `src/pages/article.js` looks up the article in `data/articles.js` and renders its content, document title, description, Open Graph metadata, and canonical URL. The `body` array contains trusted, authored paragraph HTML.
+`data/articles.js` is the canonical article registry (monthly modules under `data/articles/`); the story-overview article is the `STORY_OVERVIEW` spread inside `articles-nov-30-dec-01.js`, so the registry holds 108 records. `data/article-meta.js` is a generated projection of it — never edit it by hand; regenerate with `npm run build:catalog`, which also renders the `/bai-viet/` listing cards and the no-JavaScript article fallback from the same registry. At `/bai-viet/bai-viet.html?bai=<id>`, `src/pages/article.js` looks up the article in `data/articles.js` and renders its content, document title, description, Open Graph metadata, and canonical URL. The `body` array contains trusted, authored paragraph HTML following ARTICLE-STANDARD: lede first, H2 sections (max 7 words), short paragraphs, lists for 3+ items, at most one callout, closing section with links.
 
-1. Add a registry record with `id`, `title`, `date`, `category`, `excerpt`, `slug`, `href`, and `body`. Set `href` to `/bai-viet/bai-viet.html?bai=<id>` and use one `<p>…</p>` string per body paragraph. Use the shared template for every article.
-2. Add a matching card to `bai-viet/index.html`, including its title, date, category, and excerpt.
+1. Add a registry record with `id`, `title`, `date`, `category`, `excerpt`, `slug`, `href`, and `body`. Set `href` to `/bai-viet/bai-viet.html?bai=<id>` and use one `<p>…</p>` string per body paragraph.
+2. Run `npm run build:catalog` to regenerate `data/article-meta.js`, the listing cards, and the static fallback; `npm run check` rejects a stale projection.
 3. Add the absolute query URL to `sitemap.xml` and update the article count on the home page and in the tests.
 
 ## Games

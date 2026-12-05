@@ -116,7 +116,12 @@
   display: block;
 }
 @media (max-width: 47.99rem) {
-  .story-card { grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; }
+  /* 6.94rem: the 2:3 cover must match the mobile body height exactly —
+     title (2 lines) + genre + 2-line synopsis + facts at 14px = 166.6px,
+     so 111.04px x 1.5 = 166.6px. catalog.spec.js asserts
+     cover.bottom == facts.bottom within 1px; 6rem left the facts 22.6px
+     below the cover once the synopsis shows on mobile (L1-P1-10). */
+  .story-card { grid-template-columns: 6.94rem minmax(0, 1fr); gap: 1rem; }
 }
 /* Bìa riêng theo id truyện: mỗi truyện chỉ gán 3 biến màu (token đã có ở
    base.css); gradient navy → pastel + pattern chấm render chung ở .story-cover. */
@@ -167,8 +172,8 @@
   text-decoration: none;
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
   overflow: hidden;
   overflow-wrap: anywhere;
 }
@@ -195,7 +200,7 @@
   bottom: .5rem;
   inset-inline-start: .5rem;
   max-width: calc(100% - 1rem);
-  font-size: .75rem;
+  font-size: var(--font-sm);
 }
 /* A typographic edition cover, including when artwork fails to load. */
 .story-card-cover .story-cover {
@@ -208,13 +213,11 @@
 .genre-chip { color: var(--muted); font-size: var(--font-sm); line-height: 1.4; }
 .story-card-facts { margin-top: auto; display: grid; gap: .125rem; }
 .story-meta { margin: 0; color: var(--ink); font-size: var(--font-sm); }
-.story-card-facts .release-date { font-size: .8125rem; }
+.story-card-facts .release-date { font-size: var(--font-sm); }
 @media (max-width: 47.99rem) {
   .story-card-body { gap: .375rem; }
   .story-card-body h2 { font-size: 1rem; }
-  .story-card-body .tom-tat { display: none; }
   .story-card-cover > .badge { inset-inline-start: .25rem; bottom: .25rem; max-width: calc(100% - .5rem); padding-inline: .375rem; }
-  .story-card-facts .release-date { font-size: .75rem; }
 }
 
 .badge {
@@ -353,7 +356,7 @@
 .timeline-list .moc { display: block; font-weight: 700; }
 .timeline-list .su-kien { color: var(--muted); }
 
-.back-link { display: inline-block; margin-bottom: var(--space-3); font-weight: 600; text-underline-offset: .25em; }
+.back-link { display: inline-flex; align-items: center; min-height: var(--touch); margin-bottom: var(--space-3); font-weight: 600; text-underline-offset: .25em; }
 
 /* Liên kết/nút có cùng chiều cao; chữ gợi ý giữ tương phản với nền nhập. */
 .filters input::placeholder { color: var(--muted); opacity: 1; }
