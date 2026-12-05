@@ -1867,6 +1867,36 @@ export const STORY_INFO = {
         "soChuong": 250,
         "tieuDe": "Giữ lại không có nghĩa là đủ",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Mép vải chạm vào gói giấy",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Đường cắt không đi hết gói",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Một chỗ không vay bàn ăn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Người tới không đứng thay ca",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Ít đất cũng cần một lượt chăm",
+        "arc": "arc-09"
       }
     ]
   }
