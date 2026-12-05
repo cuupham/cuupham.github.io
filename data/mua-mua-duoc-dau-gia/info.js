@@ -709,6 +709,36 @@ export const STORY_INFO = {
         "soChuong": 80,
         "tieuDe": "Phần đã mua, phần còn nợ",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Trang giấy cần cả hai tay",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Giá của phần có thể dùng lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Chỗ trắng không được cắt đi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Người đứng ở phía sau ghế",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Một bản được trả tiền",
+        "arc": "arc-03"
       }
     ]
   }
