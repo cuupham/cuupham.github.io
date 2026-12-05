@@ -157,6 +157,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 157–166, chương 181–190",
       "suKien": "Bể phụ chuẩn bị sửa một ngăn nên giảm dung tích dùng được, yêu cầu phương án trả khoản nước thử còn thiếu. Quỹ cấp riêng một phần; Nghi mua thêm bằng công đọc nguồn có giới hạn. Đầu nối rịn phải thay, chuyến lùi rồi giao thực ngày 162, số dư giảm theo lượng nhận. Bên bể thu xếp sửa theo lịch mới nhưng bỏ một lượt dùng sau sửa; chưa xác nhận ngăn trở lại. Rà ngày 166 giữ khoản thiếu và các nghĩa vụ độc lập, không có chuyến tiếp, mở máy hay đổi quyền mùa."
+    },
+    {
+      "moc": "Ngày 167–176, chương 191–200",
+      "suKien": "Nghi nhận đủ công hai buổi tách vỏ hữu hạn, giữ chi phí sinh hoạt rồi dành phần còn lại mua nước. Chủ bể báo một phần ngăn sửa được dùng giới hạn, lượt đã bỏ không trở lại; ông tự mua dự trữ bằng nguồn riêng. Hai bên nhận đặt một chuyến ghép với lượng, tiền và cách đo tách riêng, dự kiến ngày 178; ngày 176 chưa có nước giao thêm, số dư giữ nguyên."
     }
   ],
   "quanHe": [
@@ -1452,6 +1456,66 @@ export const STORY_INFO = {
         "id": "chuong-190",
         "soChuong": 190,
         "tieuDe": "Số dư sau một chuyến thật",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Việc ở phía sân khô",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Chiếc can nằm riêng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Khoản để lại cho bữa tối",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Một đơn không được nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Hàng còn lại ở cuối buổi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Vạch mới trên bảng dùng bể",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Phần mua của chủ bể",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Cái giá của phần thêm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Một ngày chưa có nước tới",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Phần đã dành và phần còn vay",
         "arc": "arc-07"
       }
     ]
