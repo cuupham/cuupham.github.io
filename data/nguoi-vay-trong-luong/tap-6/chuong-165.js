@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Xoan công bố quỹ thuê nhà cân đủ qua kỳ tới, phần sau vẫn thiếu như trước. Kha nghe hết rồi kể chuyện hợp đồng trong phần được kể, không gộp hai quỹ thành cùng một khó khăn. Nhót hỏi có tiếc không, cậu đáp có. Anh gật, đưa bánh Ráng vừa mang về, không bắt cậu lựa giữa hối hận và tự hào. Kha ăn chậm, để vị bánh còn hơi khét ở miệng. Tên mình vẫn thuộc về mình, nhưng điều ấy không làm những người giữ giấy ngày mai khỏi phải đi hỏi giá một mái khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Xoan công bố quỹ thuê nhà cân đủ qua kỳ tới, phần sau vẫn thiếu như trước. Kha nghe hết rồi kể chuyện hợp đồng trong phần được kể, không gộp hai quỹ thành cùng một khó khăn. Nhót hỏi có tiếc không, cậu đáp có. Anh gật, đưa bánh Ráng vừa mang về, không bắt cậu lựa giữa hối hận và tự hào. Kha ăn chậm, để vị bánh còn hơi khét ở miệng. Tên mình vẫn thuộc về mình, nhưng điều ấy không làm những người giữ giấy ngày mai khỏi phải đi hỏi giá một mái khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
