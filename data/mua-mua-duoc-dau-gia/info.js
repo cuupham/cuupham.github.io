@@ -85,6 +85,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 25–27, chương 41–45",
       "suKien": "Khảo sát được nền đá lộ tại cửa nhận, duyệt phương án hai viên đá kê trên nền cứng với điều kiện dừng riêng. Cha giữ lượng giao theo quả chín, hai cha con lựa hạt sau ca. Tuân giảm tải gánh theo kiện thực và giờ nhận. Đặt thử dẫn dòng rỉ về nền đá, chưa thấy đất bong thêm trong ca; chờ kiểm qua mưa, đường xe vẫn đóng."
+    },
+    {
+      "moc": "Ngày 28–30, chương 46–50",
+      "suKien": "Đối công người phụ, bỏ ca kiểm máy thiếu người nhận. Hai bên nhận khung quan sát riêng cho một ứng viên Đông, Tây không vận hành. Mưa tự nhiên tới trước khung, nước qua hõm ngoài hai viên đá; người rút theo lối khô, không quay xuống lấy dây. Ghi hiệu quả dòng nhỏ, giữ đường xe đóng và xin khảo sát nhánh trên; quyền mùa, nợ nước và các khoản thiệt hại còn mở."
     }
   ],
   "quanHe": [
@@ -475,6 +479,36 @@ export const STORY_INFO = {
         "id": "chuong-45",
         "soChuong": 45,
         "tieuDe": "Dòng nước trải trên đá",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Người về trước tiếng chuông",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Mây không chờ bản hẹn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Nước đi ngoài hai viên đá",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Phần cơm đổi món",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Một đường nét đứt mới",
         "arc": "arc-02"
       }
     ]
