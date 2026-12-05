@@ -33,3 +33,18 @@ export const CHUONG = {
     "Ngoài hành lang, đèn lần lượt tắt. An ghi tên Vũ Thanh Sơn lên một trang mới, để phía dưới ba dòng chưa điền: việc thực hiện, tiền thực nhận, người lập yêu cầu. Trước lúc khóa tủ, cô nhìn lại ô ngày bỏ trống trên bản quét. Ai đó đã chuẩn bị khá đủ để đòi tiền cho một người đã chết, nhưng chưa chọn được ngày người ấy trao quyền nhận hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng 18 tháng 10, Bùi Thu Dung mang đến phòng làm việc của Hoài An một chiếc cặp nhựa trong. Phiếu đề nghị mang số tiền tám mươi sáu triệu bốn trăm nghìn đồng. Ở cuối phiếu, chữ ký người nhận được in sẵn dưới tên Sơn. Nét mực đen đều, có một đoạn đứt rất nhỏ tại chân chữ cái cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

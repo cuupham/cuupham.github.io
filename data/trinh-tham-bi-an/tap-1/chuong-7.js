@@ -33,3 +33,18 @@ export const CHUONG = {
     "Trước lúc rời phòng, An nhận thêm bản chụp bìa hồ sơ công nợ cũ. Trên bìa có dấu tiếp nhận của bộ phận vận hành, bên cạnh là một ô đã bị miếng nhãn trắng che ngang. Một phần đường kẻ vẫn lộ ra dưới mép nhãn. Cô yêu cầu được xem bản giấy trước khi ai bóc thử. Ngày mai, họ sẽ phải bắt đầu bằng phần giấy nằm khuất ấy, thay vì tiếp tục hỏi gia đình một người đã nhận đủ tiền hơn hai năm trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liên lấy từ đáy hộp một tờ giấy gấp tư. Mép giấy ngả vàng ở chỗ thường chạm tay. Tiêu đề ghi thanh toán phần việc sửa bơm, số tiền mười bốn triệu bốn trăm nghìn đồng. Sơn ký tại ô người nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

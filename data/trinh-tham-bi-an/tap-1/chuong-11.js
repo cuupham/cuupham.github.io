@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi tắt màn hình, An đọc hai ngày cạnh nhau lần cuối. Ngày cũ trên chứng từ nói về công việc đã xong. Ngày mới trong hệ thống nói về quyết định đưa công việc ấy trở lại hàng chờ. Giữa chúng là một cuộc gọi không ghi âm, hai tệp khác nhau và lời Hà vừa nhận. Sáng mai, cô sẽ kiểm tra từng mối nối. Cô không còn tìm một lỗi đánh ngày đơn lẻ; cô đang tìm lý do một trang xác nhận đã đóng bị cố tình để ra ngoài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dòng công nợ được tái mở lúc mười sáu giờ mười hai phút ngày 17 tháng 10. Trên màn hình, ngày chứng từ lại là 30 tháng 9 năm 2023. Hoài An yêu cầu người quản trị hiển thị cả hai trường cùng tên cột, không cắt riêng một ô để đưa vào bản tổng hợp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

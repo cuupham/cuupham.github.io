@@ -30,3 +30,18 @@ export const CHUONG = {
     "An trở về bàn, mở trang mới sau chuỗi thư đã tiếp nhận. Cô ghi số tài khoản nhận hộ, tên người đứng tài khoản và các nguồn cần xác minh tiếp. Chữ ký mặt sau đã chỉ rõ người đưa phương án giả đi xa hơn một lỗi nhập liệu. Nhưng nó chưa nói ai sẽ cầm tiền sau cùng. Cô khóa tập giấy có tên Sơn, rồi giữ trang mới ở trên cùng: từ ngày mai, họ phải theo con đường tiền được định đưa đến, trước khi một món nợ đã trả xong lại tìm được người sống để trả thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên bản gốc tờ hướng dẫn, nét ký cuối mặt sau là mực viết trực tiếp. Kết quả đối chiếu theo yêu cầu giám định phù hợp với chữ ký Kiệt từ những tài liệu có nguồn xác định.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
