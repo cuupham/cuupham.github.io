@@ -253,7 +253,15 @@ export const STORY_INFO = {
   {
     "moc": "Ngày 312–316, chương 336–340",
     "suKien": "Thử bố trí khô thất bại ở lượt xoay vật mẫu; giảm chỗ giữ trong nhà để mở đủ khoảng làm, có nhận phạm vi và nguồn di chuyển mới. Chuyển bàn cùng vật liệu thật, kiểm thao tác đạt trong giới hạn; Tuân thực giảm lượng nhận, mất một phần đơn thay vì dồn lên cao hay sang chỗ khác. Các bên ký quyền để trống hữu hạn và tiếp cận đo mới có điều kiện, chưa đào hay dẫn nước. Trả công và kết gói đã làm; tự rà 316 giữ khảo sát nền bị che/cửa nhận và thương lượng lâu dài cho bước sau, mốc tự xem 326 hoặc thay đổi thật."
-  }
+  },
+{
+  "moc": "Ngày 337–341, chương 361–365",
+  "suKien": "Mở chuẩn bị chiến dịch hạ lũ bằng giảm hàng phải dời khi cảnh báo, không tăng sức tuyến năm lít. Tuyến bỏ lô mới chưa nhận, trả nguồn riêng tìm chỗ và kiểm lối gánh trong khu. Bà chủ gian nhận độc lập chỉ cho thuê khoang không lấn bàn; kiểm khô không chứng nhận tránh mọi trận lũ. Kiện nguyên thất bại ở góc quay, trả công và tiền giữ dù hỏng; chủ hàng nhận chia sáu kiện thành mười hai hộp đúng chiều bằng vật và công mới. Một kiện chuyển đủ ngày340, năm kiện còn lại ngày341, đủ niêm và phần nhận; giữ tới346, không lấp chỗ cũ bằng lô mới. Đơn mới sang bên khác; đường xe vẫn đóng, chưa có cảnh báo hay nước mới."
+},
+{
+  "moc": "Ngày 342–346, chương 366–370",
+  "suKien": "Kiểm hiện trạng trạm tĩnh có nguồn riêng, không có điện hay rải; Duyên từ chối đồng ca trạm và kho. Tuyến bỏ lượt hỏi khách để trả một đầu báo hai ngày, không giao ca nước. Nghi và An Kha nhận mới phạm vi báo nhận định mưa tự nhiên344–345, mức chưa chắc/hạn/đối nhận rõ, không chia hồ sơ nguồn hoặc đổi quyền mùa. Tin344 tới trước nâng hàng, đường ngoài khu chưa đủ kiểm nên Tuân hủy chuyến riêng, giữ hàng đúng chỗ và trả công;345 khách chọn bên khác, không có chứng cứ mưa tại kho, không hoàn nguồn đã chi hay ghi hủy luôn đúng. Kết đủ công và khung tin hai ngày, chưa có ca sau. Trước expiry346, bà chủ gian nhận riêng giữ12hộp tới356; kho và chủ sân độc lập nhận nguồn mới, giảm lượng/lượt phân và quyền trả tới356, không nhận nước/ca tự động. Tự rà346 riêng sau các nhận giữ: chuẩn bị có giảm hàng, người báo và một quyết định thực, chưa hạ lũ; thiếu kiểm đường và ca mới, tự xem356 hoặc thay đổi thật."
+}
 ],
   "quanHe": [
     "Hà Nghi — Hà Lâm: cha con thương nhau nhưng không đại diện hay quyết định thay nhau; hợp đồng cha ở phía Đông.",
@@ -2604,6 +2612,73 @@ export const STORY_INFO = {
       "soChuong": 360,
       "tieuDe": "Khoảng trống đã có một việc làm được",
       "arc": "arc-12"
+    }
+  ]
+},
+  "tap13": {
+  "id": "tap-13",
+  "tenTap": "Tập 13 · Chiến dịch hạ lũ",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacChuong": [
+    {
+      "id": "chuong-361",
+      "soChuong": 361,
+      "tieuDe": "Việc phải làm trước tiếng mưa",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-362",
+      "soChuong": 362,
+      "tieuDe": "Một gian nhận có phần không bán",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-363",
+      "soChuong": 363,
+      "tieuDe": "Kiện rỗng mắc ở chỗ quay",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-364",
+      "soChuong": 364,
+      "tieuDe": "Sợi niêm được cắt trước mặt người nhận",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-365",
+      "soChuong": 365,
+      "tieuDe": "Năm kiện rời đi trong giờ đã mua",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-366",
+      "soChuong": 366,
+      "tieuDe": "Một người không đứng được ở hai đầu",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-367",
+      "soChuong": 367,
+      "tieuDe": "Hai đội nhận cùng một lời chưa chắc",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-368",
+      "soChuong": 368,
+      "tieuDe": "Lời báo tới trước lúc nâng hàng",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-369",
+      "soChuong": 369,
+      "tieuDe": "Trời khô không trả lại chuyến đã bỏ",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-370",
+      "soChuong": 370,
+      "tieuDe": "Ngày hết kỳ vẫn thuộc về người giữ chỗ",
+      "arc": "arc-13"
     }
   ]
 }
