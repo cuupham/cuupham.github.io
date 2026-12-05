@@ -75,7 +75,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
       "<p>Copilot trong chế độ đọc của Microsoft Edge có thể tóm tắt trang web đang mở. Với bài hướng dẫn trồng cây, bạn có thể xem tóm tắt trước để biết bài có nói về cách tưới không. Sau đó, mở đoạn gốc để xem tác giả dặn gì khi trời mưa.</p>",
       "<p>Tính năng đọc thành tiếng của Edge chuyển chữ trên trang thành giọng nói và cho bạn chỉnh tốc độ. Bạn có thể bật để nghe một bài báo trong lúc gấp quần áo. Gặp một đoạn giải thích bằng biểu đồ, hãy dừng lại để nhìn hình và đọc chú thích.</p>",
       "<h2>Sửa bản nháp</h2>",
-      "<p>Một nghiên cứu về cách dùng ChatGPT ghi nhận chỉnh sửa hoặc góp ý văn bản là nhóm yêu cầu viết phổ biến nhất. Bạn có thể thử với thư xin dời lịch họp.</p>",
+      "<p>Bạn có thể thử với thư xin dời lịch họp.</p>",
       "<ol><li>Viết lời nhắn xin dời lịch họp.</li><li>Dùng Grammarly để đề nghị một cách diễn đạt ngắn gọn hơn.</li><li>Đọc lại bản nháp trước khi gửi. Kiểm tra ngày giờ và giữ nguyên những chỗ bạn vẫn đang hỏi ý kiến. Chẳng hạn, câu hỏi liệu thứ Sáu có tiện không rất dễ thành lời xác nhận sẽ họp vào thứ Sáu.</li></ol>",
       "<h2>Dịch để nắm ý</h2>",
       "<p>DeepL Translator hỗ trợ tiếng Việt, nên bạn có thể dùng nó khi đọc một hướng dẫn bằng tiếng Anh. Thử dịch cả đoạn quanh một từ khó để có thêm ngữ cảnh. Nếu đó là bước bạn sắp làm theo, hãy mở bản gốc để kiểm tra điều kiện đi kèm.</p>",
