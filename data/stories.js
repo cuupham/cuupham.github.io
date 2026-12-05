@@ -16,6 +16,20 @@ export function duongDanBia(id) {
 
 export const STORIES = [
 {
+  "id": "lang-khong-duoc-goi-ten-nguoi-chet",
+  "highlightProperNames": true,
+  "tieuDe": "Làng Không Được Gọi Tên Người Chết",
+  "theLoai": "Kinh dị dân gian VN",
+  "tomTat": "Vũ Thêu về quê đọc gia phả, nhưng mỗi đêm gọi đúng tên người chết lại khiến một nhà mất tiếng. Giữa những đám giỗ đòi nợ ký ức, cô phải hỏi dì từng nuôi mình đã bảo vệ ai bằng việc giữ im lặng.",
+  "releasedAt": "2026-12-05",
+  "capNhat": "2026-12-05",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacTap": [
+    "tap-1"
+  ],
+  "trangChiTiet": "truyen/lang-khong-duoc-goi-ten-nguoi-chet.html"
+},
+{
   "id": "mua-mua-duoc-dau-gia",
   "highlightProperNames": true,
   "tieuDe": "Mùa Mưa Được Đấu Giá",
