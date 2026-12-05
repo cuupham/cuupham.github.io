@@ -67,8 +67,9 @@
         <p class="characters-story"><span id="characters-story-title"></span><span class="genre-chip" id="characters-genre"></span></p>
       </div>
       <p id="spoiler-warning" class="spoiler-warning"><strong>Cảnh báo spoiler:</strong> Hồ sơ, quan hệ và dòng thời gian có thể tiết lộ diễn biến và kết thúc truyện. Chỉ mở khi bạn muốn xem nội dung này.</p>
-      <details id="character-spoilers" class="spoiler-disclosure">
-        <summary aria-describedby="spoiler-warning">Xem hồ sơ, quan hệ và dòng thời gian (có spoiler)</summary>
+      <div class="spoiler-disclosure">
+        <button id="character-spoiler-toggle" class="spoiler-toggle" type="button" aria-expanded="false" aria-controls="character-spoilers" aria-describedby="spoiler-warning">Xem hồ sơ, quan hệ và dòng thời gian (có spoiler)</button>
+        <div id="character-spoilers" hidden>
       <section class="section-block" aria-labelledby="nhan-vat-heading">
         <h2 id="nhan-vat-heading">Nhân vật</h2>
         <ul class="character-grid" id="character-grid"></ul>
@@ -77,7 +78,8 @@
         <h2 id="timeline-heading">Dòng thời gian</h2>
         <ul class="timeline-list timeline-rail" id="timeline-list"></ul>
       </section>
-      </details>
+        </div>
+      </div>
     </div>
     <div id="characters-not-found" hidden>
       <h1 id="characters-not-found-title">Không tìm thấy truyện.</h1>

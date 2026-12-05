@@ -17,6 +17,17 @@ const contentEl = document.querySelector('#characters-content');
 const gridEl = document.querySelector('#character-grid');
 const timelineEl = document.querySelector('#timeline-list');
 const backLink = document.querySelector('#back-to-story');
+const spoilerToggle = document.querySelector('#character-spoiler-toggle');
+const spoilerContent = document.querySelector('#character-spoilers');
+
+spoilerToggle.addEventListener('click', () => {
+  const reveal = spoilerContent.hidden;
+  spoilerContent.hidden = !reveal;
+  spoilerToggle.setAttribute('aria-expanded', String(reveal));
+  spoilerToggle.textContent = reveal
+    ? 'Ẩn hồ sơ, quan hệ và dòng thời gian'
+    : 'Xem hồ sơ, quan hệ và dòng thời gian (có spoiler)';
+});
 
 const story = STORIES.find((s) => s.id === storyId);
 
@@ -53,7 +64,8 @@ if (!story) {
   const thongTinTruyen = await loadStoryInfo(storyId);
 
   if (!thongTinTruyen) {
-    document.querySelector('#character-spoilers').hidden = true;
+    spoilerToggle.hidden = true;
+    spoilerContent.hidden = true;
     document.querySelector('#spoiler-warning').hidden = true;
     gridEl.parentElement.hidden = true;
     timelineEl.parentElement.hidden = true;
