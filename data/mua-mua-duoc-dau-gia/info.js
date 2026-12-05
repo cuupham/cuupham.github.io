@@ -46,207 +46,211 @@ export const STORY_INFO = {
     "Khe Chín"
   ],
   "timeline": [
-    {
-      "moc": "Ngày 1, chương 1–5",
-      "suKien": "Nghi nhận quyền chỉ huy; đo gió, giới hạn máy và đóng đường theo giờ. Lượt mưa cứu vườn cha, nước vòng vào bãi chờ ngoài đường khóa; Lộc tử nạn. Giữ dữ liệu gốc, đình chỉ lượt rải sau."
-    },
-    {
-      "moc": "Ngày 2, chương 6–8",
-      "suKien": "Ứng phí hậu sự không kèm miễn trách nhiệm; khảo sát cống trong hồ sơ sửa tuyến chưa chuyển sang bản đồ trạm. Tuân bỏ bãi cũ. Cha giao hàng cho Đông, Nghi trao đổi dữ liệu quá khứ có điều kiện với An Kha."
-    },
-    {
-      "moc": "Ngày 3–4, chương 9–10",
-      "suKien": "Thử lượng nước nhỏ từ bể phụ; khóa van theo vạch, nước vẫn tiếp tục đến sau lệnh khóa. Bãi cao chỉ được đánh dấu tạm. Công bố bản đồ chưa đầy đủ, giữ đình chỉ rải và nghĩa vụ bồi thường/hoàn tiền chưa giải quyết."
-    },
-    {
-      "moc": "Ngày 5–6, chương 11–15",
-      "suKien": "Thử cảnh báo mất sóng bằng xác nhận tại đầu chờ và phiếu trên lối bộ, giữ cổng khi thiếu xác nhận. Sửa giá đo, trả công học việc; cha cho đi qua vườn ngoài giờ giao hàng có điều kiện. Đông báo mây tự nhiên; Tây giữ đình chỉ rải, dời chuyến và cảnh báo trước mưa."
-    },
-    {
-      "moc": "Ngày 7–10, chương 16–20",
-      "suKien": "Mưa tự nhiên làm máng sau kho dềnh, Tuân bỏ dãy kê ngoài, bốn bao bột ướt; Tây ghi thiệt hại chưa miễn trách nhiệm. Kiểm ra đế thước lún, không bù ngược số không biết thời điểm. Duyên dừng kiểm động cơ vì đầu kẹp tín hiệu nhiệt lỏng; tiêu điện làm nguội, chưa chạy rải lại. Hai bên đề nghị kiểm liên lạc/quan sát chung, Đông giữ ưu tiên, quyền mùa và bồi thường còn mở."
-    },
-    {
-      "moc": "Ngày 11–14, chương 21–25",
-      "suKien": "Bài thử liên lạc hủy vì bàn giao chưa nhận việc; giữ công ca đã tiêu. Kiểm nhiệt dưới rung và giá đo đạt trong phạm vi thử, chưa mở rải. Kho bỏ vùng giữ nước sau tường; dấu dẫn nước trên sườn còn chờ khảo sát. Hoàn tiền theo từng người, nguồn còn lại chỉ đủ một ứng viên lượt ngắn."
-    },
-    {
-      "moc": "Ngày 15–19, chương 26–30",
-      "suKien": "Hai bên ký thử một cửa sổ quan sát có người nhận việc; mưa tự nhiên khiến bỏ lượt, nước trên sườn cắt đường xe dù thước bãi xuống. Khảo sát khô nối dấu tràn tới rãnh ngang nghẹt, chưa được tự đào. Trả khoản bốn bao bột đã xác minh, nghĩa vụ khác còn mở. Đại diện có ủy quyền ký phân lượt ba ngày, Đông giữ ưu tiên; Tây chỉ có một ứng viên ngắn, giờ chạy còn trống và đường xe chưa mở."
-    },
-    {
-      "moc": "Ngày 20–21, chương 31–35",
-      "suKien": "Xét quyền sửa rãnh, xác nhận cửa ra theo phép riêng; chuyến thuốc gấp được chia hộp niêm và gánh qua lối cao đã duyệt. Cha giữ lịch hái, nhóm sửa dùng lối khác có công. Lấy cành mặt từng phần theo phương án giới hạn, dừng khi mép đất nhận nước bong bùn; chưa mở xe hay rải mưa."
-    },
-    {
-      "moc": "Ngày 22–24, chương 36–40",
-      "suKien": "Xác nhận dòng qua khe mới chạm mép đất mềm, dừng dọn tiếp và giữ đường xe đóng. Phân lượt ba ngày hết hạn; hai bên nhận một khung quan sát riêng, Tây không nhận vận hành, Đông bỏ ứng viên khi thiếu ẩm. Trả một phần nước vay bằng chuyến có nguồn riêng, giữ số dư. Bàn giao phần lấy cành và công dừng; bên quản bờ nhận khảo sát riêng, chưa cho đào hay đặt vật liệu."
-    },
-    {
-      "moc": "Ngày 25–30, chương 41–50",
-      "suKien": "Hai viên đá trên nền cứng dẫn dòng rỉ có giới hạn; mưa tự nhiên lộ lối nước qua hõm cỏ ngoài cặp đá. Khung Đông không bắt đầu; Tây ngừng rải. Xin khảo sát phía trên, đường xe giữ đóng; công và nghĩa vụ còn đối riêng."
-    },
-    {
-      "moc": "Ngày 31–39, chương 51–60",
-      "suKien": "Khảo sát phân biệt hai vệt nước nhìn thấy, giữ đoạn khuất chưa biết. Lối gánh kiểm riêng giao được phần hàng; nhận bàn giao tuyến dòng rỉ qua đá về lòng nhận cũ, không bảo đảm cả sườn hay mở xe. Trả các khoản công đã xác minh theo nguồn; gia đình Lộc từ chối đổi nghĩa vụ lấy điểm, tách thiệt hại khỏi lợi ích sửa nước. Đề nghị xét đo độc lập, chưa có thỏa thuận mới; Tây ngừng rải, quyền mùa và số dư nước vay còn mở."
-    },
-    {
-      "moc": "Ngày 40–47, chương 61–70",
-      "suKien": "Thuê người khảo sát giữ nguồn độc lập; lượt đầu không đạt vì quy ước giờ nhập nhằng, lượt ngắn sau có cặp ảnh trong khoảng đối chiếu đã nhận. Phát nguồn giới hạn cùng lúc, Tây mất lợi thế xem sớm và một đơn phân tích; kho chọn đóng gói từng lô. Đo chung không mở tuyến xe, không gia hạn quyền mùa hay xóa số dư nước vay; đoạn khuất và cả trận mưa còn chưa biết."
-    },
-    {
-      "moc": "Ngày 48–51, chương 71–75",
-      "suKien": "Nghi bán đối chiếu câu hỏi và buổi học đọc nguồn có giới hạn; giữ giờ việc trạm nên mất thêm buổi khách. Người giữ hàng bán được một phần số dư ngay tại kho, chịu giá thấp hơn; không mở tuyến. Hai cách giải thích có thể cùng đúng, khách học tự đọc không cần mua lại phần ấy; không có quan trắc mới."
-    },
-    {
-      "moc": "Ngày 52–56, chương 76–80",
-      "suKien": "Kết thúc giờ quan sát đã cấp, báo khoảng thiếu nguồn; mưa tự nhiên khiến kho giữ chuyến và đầu nhận đổi bữa. Hai người dùng nguồn tài trợ riêng lượt đo độc lập có điều kiện; lượt thực thấy nước mảnh ở hõm cỏ, không biết nguồn hay đỉnh mưa. Phát nguồn cùng lúc, thu công giải thích riêng; rà nợ nước chưa có phần trả mới, giữ giới hạn công trình và quyền mùa."
-    },
-    {
-      "moc": "Ngày 57–61, chương 81–85",
-      "suKien": "Nghi tự chịu chi làm mẫu đọc nguồn dùng lại, từ chối bán quyền dùng riêng giá cao. Thử thực ở kho buộc sửa cách dẫn quyết định; một bản được nhận trả tiền, công kiểm trích được trả riêng, chưa có nguồn trả nước mới."
-    },
-    {
-      "moc": "Ngày 62–66, chương 86–90",
-      "suKien": "Cha từ chối dùng sân vườn làm lớp học; khép lịch đo, giữ nguồn và ý kiến có tên độc lập. Nghi bán bản thứ hai cho người làm dịch vụ đọc khác, khách kho tự dùng nguồn dài; chặng đo chung khép, mất lợi thế độc quyền, chưa có phân lượt hay trả nước mới."
-    },
-    {
-      "moc": "Ngày 77–86, chương 101–110",
-      "suKien": "Cha tự trả tiền sửa mối nối tưới, thử lại sau một lần lót gập; thời gian chọn quả hụt, Đông nhận phần giao sớm nhỏ hơn qua kiểm thực. Hai hạt hỏng được bỏ, sau đó một mầm được nhìn thấy, chưa bảo đảm sống hay chuyển vườn. Nghi tới ăn riêng trước kết quả, được giữ ảnh riêng không dùng cho khách. Rà kỳ giữ nguyên nợ nước sau lần trả một phần cũ, giới hạn nguồn, quyền mùa và nghĩa vụ riêng; không mở máy hay tuyến xe."
-    },
-    {
-      "moc": "Ngày 87–96, chương 111–120",
-      "suKien": "Cha đổi chỗ rổ để bớt lượt đi trống; nhận buổi phụ việc ngắn, còn việc phải tự làm rồi giảm phạm vi thật. Hai cha con cùng góp bữa riêng tại vườn hiện tại; cha giữ việc cung ứng Đông và quyền tự quyết. Kỳ rà ngày 96 chưa có trả nước thêm, nguồn vật lý hay phân lượt mới; các nghĩa vụ cũ còn mở."
-    },
-    {
-      "moc": "Ngày 97–101, chương 121–125",
-      "suKien": "Gió biến động tại trạm làm Nghi sửa dự báo trước khi gửi; kho đổi chỗ đóng kiện và giảm lượng thực, cha đổi chỗ chọn quả với công và lượng riêng. Hai trạm nhận trao trích đoạn gió mới chỉ để đối nội bộ, không có nguồn ở giữa hay phân lượt mới."
-    },
-    {
-      "moc": "Ngày 102–106, chương 126–130",
-      "suKien": "Kho hoàn tất phần đóng nhỏ bằng chỗ làm bên trong; Đông trả giá giờ chờ khi bỏ phương án trước lệnh máy. Cha nhận tiền phần quả nhỏ thực giao, giữ riêng phần mất. Hai trạm giữ đối chiếu mới trong phạm vi nội bộ; rà ngày 106 không có trả nước, mở tuyến hay lượt rải mới."
-    },
-    {
-      "moc": "Ngày 107–111, chương 131–135",
-      "suKien": "Nguồn gió thường lệ mới ở Tây dẫn tới một đợt trao riêng phạm vi nội bộ hai trạm. Duyên đổi giờ đọc kiểm từ việc chép hình được hoãn; hai bên đối nguồn mới, bỏ giả định một hướng ổn định chung trong khoảng đã xét, chưa xác nhận cả mùa hay khoảng giữa."
-    },
-    {
-      "moc": "Ngày 112–116, chương 136–140",
-      "suKien": "An Kha xác nhận Đông trả một phần giờ chờ bằng khoản chuẩn bị chưa chi mới được chấp thuận, phần còn lại chưa trả; thông tin giữ riêng hai trạm. Tây dùng đường tìm nguồn thay hình hướng treo mặc định; cha con có bữa riêng đã hẹn. Rà ngày 116 chưa có trả nước, nguồn dòng nước, mở tuyến hay phân lượt mới."
-    },
-    {
-      "moc": "Ngày 117–121, chương 141–145",
-      "suKien": "Kho thử rồi làm thật lượt đóng nhỏ bằng từng miếng bọc; trả đủ công mới từ nguồn riêng của lô, phần chưa đóng còn ở chủ hàng. Đông bỏ một ứng viên mới vì điều kiện gió không đạt, trả công chuẩn bị mới theo nguồn được nhận; nợ giờ chờ cũ còn riêng, tin chỉ giữ giữa hai trạm."
-    },
-    {
-      "moc": "Ngày 122–126, chương 146–150",
-      "suKien": "Cha tự chọn sửa áo ở nhà, không giao quyền việc vườn. Chủ hàng bán phần chưa đóng ngay tại kho với giá thấp hơn, tự nhận tiền riêng; chặng gió khép với mất lượng và cơ hội thực, chưa kết luận cả mùa. Rà ngày 126 giữ đình chỉ, nợ nước và giới hạn dòng nước; tập 5 hoàn tất, truyện tiếp tục tới 420."
-    },
-    {
-      "moc": "Ngày 137–141, chương 161–165",
-      "suKien": "Bếp đòi rổ cho mượn riêng sau chuyến; nhóm mua Đông thuê chuyển cất, tách túi rách và đậu rơi, nhận công thêm vì trả trễ. Lượt trả rổ riêng hoàn tất chiều ngày 140, chủ rổ nhận và dùng lại; tin tới trạm ngày 141. Phần đậu bị giữ chưa có kết luận, không xác lập lỗi đóng hàng cũ hay lịch tuyến ngược."
-    },
-    {
-      "moc": "Ngày 142–146, chương 166–170",
-      "suKien": "Quỹ hỏi đề nghị nhân lực mới; Nghi bỏ phương án đặt đầu mối tuyến thường trực tại Tây khi không có người nhận. Duyên giữ ca kỹ thuật, Tuân giữ điều phối tại từng việc; đề nghị không giữ vai trò chờ chiến lược được gửi quỹ xét, chưa có quyết định rút trạm. Kỳ rà ngày 146 giữ nguyên nợ nước, đình chỉ và giới hạn nguồn; rà việc riêng tiếp ngày 156, câu hỏi cả mùa vẫn xét ở chương 180."
-    },
-    {
-      "moc": "Ngày 147–151, chương 171–175",
-      "suKien": "Quỹ chấp thuận hướng bỏ vai trò chờ chiến lược, hẹn nhận hồ sơ rồi mới ban hiệu lực. Duyên nhận các ca kiểm kê có công riêng; nguồn Đông giữ tách quyền. Hai nhóm mua nhận giảm lượng thêm, thuê bước xem và một lượt mang mới tới điểm chung; hàng đã giao, công lượt mới trả đủ, không giữ lịch dài hay dùng lại rổ bếp."
-    },
-    {
-      "moc": "Ngày 152–156, chương 176–180",
-      "suKien": "Quỹ nhận tài sản cùng hồ sơ trong phạm vi Tây, ban quyết định hiệu lực ngày 153 rút Bờ Tây khỏi danh sách trạm chờ chiến lược và không tiếp ca chờ ấy. Máy giữ tại chỗ, không tháo hay cấp vận hành; Duyên kết ca bàn giao có trả công. Đông nhận thông báo mất vai trò chờ, không có thỏa thuận bù. Tuyến dân sự giữ cách nhận từng việc, cha con có buổi riêng; kỳ rà ngày 156 khép tập 6 với nợ nước và câu hỏi cả mùa còn mở."
-    },
-    {
-      "moc": "Ngày 157–166, chương 181–190",
-      "suKien": "Bể phụ chuẩn bị sửa một ngăn nên giảm dung tích dùng được, yêu cầu phương án trả khoản nước thử còn thiếu. Quỹ cấp riêng một phần; Nghi mua thêm bằng công đọc nguồn có giới hạn. Đầu nối rịn phải thay, chuyến lùi rồi giao thực ngày 162, số dư giảm theo lượng nhận. Bên bể thu xếp sửa theo lịch mới nhưng bỏ một lượt dùng sau sửa; chưa xác nhận ngăn trở lại. Rà ngày 166 giữ khoản thiếu và các nghĩa vụ độc lập, không có chuyến tiếp, mở máy hay đổi quyền mùa."
-    },
-    {
-      "moc": "Ngày 167–176, chương 191–200",
-      "suKien": "Nghi nhận đủ công hai buổi tách vỏ hữu hạn, giữ chi phí sinh hoạt rồi dành phần còn lại mua nước. Chủ bể báo một phần ngăn sửa được dùng giới hạn, lượt đã bỏ không trở lại; ông tự mua dự trữ bằng nguồn riêng. Hai bên nhận đặt một chuyến ghép với lượng, tiền và cách đo tách riêng, dự kiến ngày 178; ngày 176 chưa có nước giao thêm, số dư giữ nguyên."
-    },
-    {
-      "moc": "Ngày 178–186, chương 201–210",
-      "suKien": "Chuyến ghép giao thực ngày 178, phần mua riêng của bể và phần Nghi trả được đo nhận riêng; số dư giảm, vẫn còn thiếu. Nghi soạn bộ bài tập giả định mới cho người từng mua bản hướng dẫn, sửa qua buổi thử rồi giao và nhận đủ công ngày 182; quyền in trong nhóm học chỉ thuộc phiên bản mới, không gồm nguồn cũ. Nguồn công ròng tài trợ chuyến riêng được đặt ngày 183 và nhận đủ ngày 184, khép khoản nước thử chương 9. Rà ngày 186 giữ riêng các nghĩa vụ khác và câu hỏi cả mùa; không mở máy, tuyến xe hay quyền mùa mới."
-    },
-    {
-      "moc": "Ngày 187–196, chương 211–220",
-      "suKien": "Đông đặt việc đối điều kiện hành lang mây; Nghi chỉ nhận đọc kỹ thuật, không đại diện máy Tây. Hai tình huống giả định làm rõ điểm dừng và bản hỏi tuyến riêng. Nghi gửi bản ngoài trước xác nhận đã hứa; trả công giờ tuyến đã dùng, báo dừng và trả thêm công đối tờ thay thế. Đông giữ sản phẩm đã mua nhưng không mở tiếp nguồn mới; chưa có phân hành lang hay lượt rải. Khoản nước thử vẫn khép, câu hỏi cả mùa và nghĩa vụ khác giữ riêng."
-    },
-    {
-      "moc": "Ngày 197–201, chương 221–225",
-      "suKien": "Đông tự hỏi tuyến, trả công trực tiếp; Nghi nhận việc soạn trang chung riêng, không được xem nguồn mới. Buổi thử sửa câu hỏi quá rộng, Đông công bố mô tả giới hạn; đúng phiên bản được các bên xác nhận trước khi gửi và nhận, công soạn được trả. Chỉ nhận câu hỏi, chưa nhận thông báo vận hành hay phân lượt."
-    },
-    {
-      "moc": "Ngày 202–206, chương 226–230",
-      "suKien": "Đông thuê Tuân xác định nội dung thông báo và thuê Nghi chuyển thành mẫu có phạm vi riêng; Nghi giữ cuộc gặp cha riêng. Thử trên bàn lộ câu hỏi bị tách khỏi phần chưa biết; sửa để tờ hồi đáp vẫn giữ giới hạn, xác nhận trước khi giao và trả công. Rà ngày 206 giữ trách nhiệm gửi sớm, hạn nguồn và các nghĩa vụ riêng; chưa có thông báo cho lượt máy thật, nguồn nước mới, phân lượt hay mở đường."
-    },
-    {
-      "moc": "Ngày 207–211, chương 231–235",
-      "suKien": "Đông nhận khoản chi riêng cho lần trao báo trong buổi quan sát thường lệ; Nghi chỉ đối trang được phép công bố, Tuân nhận khoảng có trả công. Ngày 210 có ứng viên mây thật, tin tới đúng khoảng nhưng tuyến không có căn cứ nhận vị trí dưới vùng nước chưa biết; gió Đông đổi sau đó. Đông bỏ ứng viên, giữ hai lý do riêng và công chuẩn bị đã tiêu; trao báo khép, không có lệnh máy hay mở tuyến."
-    },
-    {
-      "moc": "Ngày 212–216, chương 236–240",
-      "suKien": "Duyên tới uống nước theo lời mời riêng có giờ kết; Nghi ăn bữa đã hẹn tại vườn hiện tại của cha. Nghi từ chối dùng hồ sơ khách thật làm mẫu bán dịch vụ, tự làm một trang giả định chưa bán. Đông khép việc trao báo, không nối lịch hay quyền nguồn. Rà ngày 216 ghi kết quả trao báo điều kiện thật nhưng hành lang vận hành còn thiếu, giữ nghĩa vụ độc lập và hẹn tự rà ngày 226; tập 8 khép, truyện tiếp tục tới 420."
-    },
-    {
-      "moc": "Ngày 217–221, chương 241–245",
-      "suKien": "Hà Lâm thấy lượng nước riêng trong vườn xuống thấp, một người bán không nhận chuyến; chưa có kết luận hạn vùng. Ông giữ riêng sinh hoạt và công phải trả, mua lượng nước mới hữu hạn bằng tiền riêng còn dùng được, chỉ chăm phần thu nhỏ. Nghi giúp dọn một chỗ khô cho gói hạt mới chưa gieo theo cuộc hẹn riêng; hộp ẩm bị loại khỏi lần dùng. Lâm chuyển tấm che khỏi góc quả sau khi nắng tới kệ, làm ít hàng hơn; dãy ngoài chưa được tưới, sức sống hạt và cây chưa được xác nhận."
-    },
-    {
-      "moc": "Ngày 222–226, chương 246–250",
-      "suKien": "Lâm hoàn tất bán phần quả nhỏ hơn sau khi loại quả mềm, dùng phần tiền riêng còn lại sau chi của lô ấy trả trước một việc chuyển ca hữu hạn. Người mới xem lối ngày 223, nhận quãng ngắn ngày 224; thử chỗ đặt không ổn rồi đổi, không nhận tưới thay. Buổi chuyển thật dừng làm khô vệt đổ, giảm lượt, kết và dọn đúng giờ; người làm rời, không nối lịch. Lâm loại quả hỏng ở phần chờ, giữ gói hạt mới chưa gieo, cho Nghi ghi riêng sự việc không giá/lượng hay dùng cho khách. Rà ngày 226 giữ giới hạn nguồn, nghĩa vụ cũ và kết quả vườn hữu hạn; tự rà tiếp ngày 236 hoặc thay đổi phù hợp, không hạn cứu hạt hay lịch người ngoài."
-    },
-    {
-      "moc": "Ngày 227–231, chương 251–255",
-      "suKien": "Lâm sửa mép tấm che đang đẩy gói mới ra cạnh, mất giờ lựa quả; hỏi người bán trước khi mở gói, tách ít hạt và giữ phần chính khô. Ông thử chỗ kê và nước thoát, giữ bàn ăn cùng lối đi. Nghi tới bữa cơm đã nhận, chỉ nhìn chỗ mới từ lối cha cho, không nhận chăm thay. Ngày 231 Lâm gieo một phần nhỏ sau khi hỏi cách gieo, phần dư giữ riêng; chưa có mầm mới xác nhận, lượt lựa dãy ngoài tự định bị bỏ."
-    },
-    {
-      "moc": "Ngày 232–236, chương 256–260",
-      "suKien": "Lâm dừng lượt mang nước khi tay mỏi, đặt ca và nghỉ; việc vườn còn lại không được chuyển thành ca miễn phí. Một lô quả nhỏ mới được kiểm tại chỗ và trả tiền, ông loại phần không nhận, không bảo đảm cả vụ hay tính lợi nhuận ròng. Nghi từ chối điều kiện dùng chuyện vườn thật để bán trang mẫu, không có giao dịch mới. Lâm ngừng rót khi nước rỉ chạm chân kê, dùng bát nhận rỉ với khoảng hở dưới lỗ thoát và nhận thêm việc đổ sau lượt, bỏ việc dọn tự định; chỗ gieo còn chưa thấy mầm trong lượt nhìn; gói chính và phần hạt tách vẫn giữ khô. Rà riêng ngày 236 phân biệt lời cha kể với lần trực tiếp tới, giữ nghĩa vụ cũ và tự rà tiếp ngày 246 hoặc thay đổi phù hợp; arc 9 chưa khép."
-    },
-    {
-      "moc": "Ngày 237–240, chương 261–265",
-      "suKien": "Lâm giữ quả cho bữa riêng trước lô bán chưa nhận, bỏ ý gieo thêm khi chưa có công và nước. Nghi hẹn bữa trưa có giờ về, bỏ phần sửa mẫu tự định. Ngày 240 Lâm trực tiếp thấy một mầm mới ở phần gieo ngày 231, không đào hay nhận cả gói sống; Nghi tới đúng giờ, đứng ở lối cha chỉ và cùng nhìn, rồi ăn, dọn phần được nhờ và về trước quãng nghỉ. Ghi chú chỉ giữ riêng theo phép cha; dự trữ khô chưa thử hết, không cứu được cả vườn."
-    },
-    {
-      "moc": "Ngày 241–246, chương 266–270",
-      "suKien": "Lâm tách quả hỏng ở phần dãy ngoài tới được, không nhập mầm mới thành tiền bù. Nghi giao và được trả cho trang mẫu giả định của người mua mới, sửa một chỗ rồi kết việc, không dùng vườn thật hay nguồn Đông. Ngày 243 Lâm trả tiền riêng mua ít nước chăm hơn định, trả công chuyển và nhận hữu hạn tại sân; người mang rời đi, không còn ca giúp. Ngày 245 ông thấy hai phần lá mở trên một mầm, không nhận cây khỏe hay cả gói sống; giữ phần khô, chấp nhận một lần ngủ. Rà ngày 246 phân biệt quan sát ngày 240 với lời cha kể và phần chưa biết, giữ mọi nợ và giới hạn cũ; tự rà tiếp ngày 256 hoặc thay đổi phù hợp. Arc 9 khép bằng mẫu gieo có mầm, dự trữ còn giữ và bữa/nghỉ đã diễn ra, không cứu mọi vườn; truyện tiếp tục tới mốc 420 cố định."
-    },
-    {
-      "moc": "Ngày 247–251, chương 271–275",
-      "suKien": "Nghi nhận một buổi đọc đề cương Đông mới có công, không đại diện Tây hay được mở nguồn mới. Quỹ chỉ nhận bản xin xét, chưa giao trạm hoặc cấp tiền. Cô trả riêng công đọc cho Duyên và Tuân: quyền ngắt tại máy không chờ biểu quyết, im lặng không thành đồng ý, không có nhiệm vụ tuyến hay ca mới. Một người ở chỗ chờ quỹ từ chối cả việc ghi nhận tham gia; Nghi không lưu lời riêng, tự thử lỗi tóm lược bằng ví dụ giả định và giữ bản chưa phát để sửa."
-    },
-    {
-      "moc": "Ngày 252–256, chương 276–280",
-      "suKien": "Mẫu gấp giả định che mất chữ phủ định nên Nghi giữ nguyên câu liền và tách lời đáp của tác giả. Cha không nhận vai đại diện hay cho dùng tên, cuộc gọi vẫn riêng. Hai tác giả đối đúng bản trước khi được đặt lời mời ở chỗ tiếp nhận quỹ; Đông cấp khoản mới hữu hạn cho một buổi đọc và chép sạch, không có quản trạm hay tiếp nhận thường trực. Một người cho giữ phản đối không tên về sổ liên hệ chung, không cho thu cách liên hệ. Chưa đáp được trong buổi nên hai tác giả rút mục sổ khỏi lần trình, đối bản rồi mới nộp quỹ; phần còn lại chưa được dân cư đồng ý, quyền quản lý thực tế chưa giao. Rà ngày 256 giữ giới hạn và nguồn vườn cũ; tự rà tiếp ngày 266 hoặc thay đổi phù hợp, mốc 420 không đổi."
-    },
-    {
-      "moc": "Ngày 267–271, chương 291–295",
-      "suKien": "Nghi nhận làm bộ bài tập giả định cầm đọc trong giờ nghỉ, sửa lỗi mép gấp và câu giao việc thừa, giao đúng một bộ rồi nhận đủ công. Chi bìa và giờ giao làm giảm phần còn lại; chưa có quyền sao thêm hay đơn tiếp. Khách riêng không được tính thành dân cư đã tiếp cận đề xuất, tên nhóm không được dùng đổi giảm giá."
-    },
-    {
-      "moc": "Ngày 272–276, chương 296–300",
-      "suKien": "Hai tác giả đối và xác nhận kết quả lần thử, không đặt trước tên chung cho đề nghị sau. Quỹ chốt đủ công đã trả theo điều kiện dừng, không cấp nguồn hay giữ phòng mới. Nghi giữ khoản sống từ đơn riêng, ăn riêng với Duyên và cha theo giờ từng người nhận; không có nhận việc kỹ thuật, báo cây hay quyền đại diện mới. Tự rà ngày 276 khép lần phân lịch hữu hạn có phản đối gây hậu quả thật; quản thiết bị và tiếp cận thường trực chưa đạt. Câu hỏi thiết bị mới chỉ ở trang riêng, chưa gửi hay giao việc; tự rà tiếp ngày 286 hoặc thay đổi thật."
-    },
-    {
-      "moc": "Ngày 277–280, chương 301–305",
-      "suKien": "Nghi gửi câu hỏi của mình tới quỹ đang giữ thiết bị; quỹ nhận trả công lượt đọc hồ sơ hữu hạn, Duyên nhận riêng. Đường dẫn mục động cơ được sửa, con số cấu hình cũ không thành mức giảm. Nghi mất một lượt việc riêng vì không nhận kịp giờ. Quỹ cấp công mới cho nhận dạng ngoài; ký hiệu nhìn thấy khớp mục bàn giao, phần nối khuất chưa được xác nhận. Không mở vỏ, cấp điện hay trao lại khóa; chưa có phương án giảm công suất."
-    },
-    {
-      "moc": "Ngày 281–286, chương 306–310",
-      "suKien": "An Kha không nhận bảo đảm Đông bù qua câu hỏi riêng, không xét phương án thay Đông. Quỹ cấp công mới cho lượt cô lập và quan sát giới hạn; thợ điện nhận phần điện, Duyên nhận quan sát cơ khí, không nhận tính tải. Sau xác nhận điều kiện, mở tấm che thấy chân động cơ và phần giữ đường dẫn cùng dùng một gá; chưa biết tải hay phương án giữ phần còn lại. Hoàn trả tấm che, không chạy hay tháo động cơ; quỹ trả công thực làm. Tự rà ngày 286 giữ phương án giảm chưa có, câu hỏi gá chưa gửi, hẹn tự xem 296 hoặc thay đổi thật."
-    },
-    {
-      "moc": "Ngày 287–291, chương 311–315",
-      "suKien": "Nghi giao và nhận tiền một việc chép bảng riêng hữu hạn, tự chịu sửa lỗi; gửi câu hỏi chỗ đỡ tới người lưu giữ. Quỹ cấp công đọc của người xét kết cấu và lượt khảo sát mới, mỗi người nhận đúng chuyên môn. Nghi nhường vị trí sát máy cho lối đo. Sau cô lập và giữ phần cơ khí theo phạm vi, khảo sát lấy số đo có vị trí, một mặt khuất không tới được vẫn chưa đo; ghi khoảng đường dẫn phải giữ thông. Hoàn trả, không tháo chân hay chạy máy, chưa có thiết kế được nhận."
-    },
-    {
-      "moc": "Ngày 292–296, chương 316–320",
-      "suKien": "Trả đủ công khảo sát; quỹ cấp riêng thiết kế bộ đỡ tránh mặt chưa đo, giữ khoảng thông. Người lưu giữ chỉ rõ bảo đảm cấu hình cũ không tự theo thay đổi, chưa mất bảo đảm khi máy còn nguyên. Quỹ nhận một lượt công, vật liệu và đối kích thước ngoài máy. Bộ đỡ được làm rời nhưng dấu hướng bị chuyển sai sang bản xưởng và phôi; kiểm bác trước khi vào máy. Công đã trả, vật liệu đã tiêu; trách nhiệm sai bản còn xét riêng, chưa nguồn sửa/làm lại. Tự rà ngày 296 giữ máy chưa đổi, chưa giảm hay tháo, hẹn tự xem 306 hoặc thay đổi thật."
-    }
-  ],
+  {
+    "moc": "Ngày 1, chương 1–5",
+    "suKien": "Nghi nhận quyền chỉ huy; đo gió, giới hạn máy và đóng đường theo giờ. Lượt mưa cứu vườn cha, nước vòng vào bãi chờ ngoài đường khóa; Lộc tử nạn. Giữ dữ liệu gốc, đình chỉ lượt rải sau."
+  },
+  {
+    "moc": "Ngày 2, chương 6–8",
+    "suKien": "Ứng phí hậu sự không kèm miễn trách nhiệm; khảo sát cống trong hồ sơ sửa tuyến chưa chuyển sang bản đồ trạm. Tuân bỏ bãi cũ. Cha giao hàng cho Đông, Nghi trao đổi dữ liệu quá khứ có điều kiện với An Kha."
+  },
+  {
+    "moc": "Ngày 3–4, chương 9–10",
+    "suKien": "Thử lượng nước nhỏ từ bể phụ; khóa van theo vạch, nước vẫn tiếp tục đến sau lệnh khóa. Bãi cao chỉ được đánh dấu tạm. Công bố bản đồ chưa đầy đủ, giữ đình chỉ rải và nghĩa vụ bồi thường/hoàn tiền chưa giải quyết."
+  },
+  {
+    "moc": "Ngày 5–6, chương 11–15",
+    "suKien": "Thử cảnh báo mất sóng bằng xác nhận tại đầu chờ và phiếu trên lối bộ, giữ cổng khi thiếu xác nhận. Sửa giá đo, trả công học việc; cha cho đi qua vườn ngoài giờ giao hàng có điều kiện. Đông báo mây tự nhiên; Tây giữ đình chỉ rải, dời chuyến và cảnh báo trước mưa."
+  },
+  {
+    "moc": "Ngày 7–10, chương 16–20",
+    "suKien": "Mưa tự nhiên làm máng sau kho dềnh, Tuân bỏ dãy kê ngoài, bốn bao bột ướt; Tây ghi thiệt hại chưa miễn trách nhiệm. Kiểm ra đế thước lún, không bù ngược số không biết thời điểm. Duyên dừng kiểm động cơ vì đầu kẹp tín hiệu nhiệt lỏng; tiêu điện làm nguội, chưa chạy rải lại. Hai bên đề nghị kiểm liên lạc/quan sát chung, Đông giữ ưu tiên, quyền mùa và bồi thường còn mở."
+  },
+  {
+    "moc": "Ngày 11–14, chương 21–25",
+    "suKien": "Bài thử liên lạc hủy vì bàn giao chưa nhận việc; giữ công ca đã tiêu. Kiểm nhiệt dưới rung và giá đo đạt trong phạm vi thử, chưa mở rải. Kho bỏ vùng giữ nước sau tường; dấu dẫn nước trên sườn còn chờ khảo sát. Hoàn tiền theo từng người, nguồn còn lại chỉ đủ một ứng viên lượt ngắn."
+  },
+  {
+    "moc": "Ngày 15–19, chương 26–30",
+    "suKien": "Hai bên ký thử một cửa sổ quan sát có người nhận việc; mưa tự nhiên khiến bỏ lượt, nước trên sườn cắt đường xe dù thước bãi xuống. Khảo sát khô nối dấu tràn tới rãnh ngang nghẹt, chưa được tự đào. Trả khoản bốn bao bột đã xác minh, nghĩa vụ khác còn mở. Đại diện có ủy quyền ký phân lượt ba ngày, Đông giữ ưu tiên; Tây chỉ có một ứng viên ngắn, giờ chạy còn trống và đường xe chưa mở."
+  },
+  {
+    "moc": "Ngày 20–21, chương 31–35",
+    "suKien": "Xét quyền sửa rãnh, xác nhận cửa ra theo phép riêng; chuyến thuốc gấp được chia hộp niêm và gánh qua lối cao đã duyệt. Cha giữ lịch hái, nhóm sửa dùng lối khác có công. Lấy cành mặt từng phần theo phương án giới hạn, dừng khi mép đất nhận nước bong bùn; chưa mở xe hay rải mưa."
+  },
+  {
+    "moc": "Ngày 22–24, chương 36–40",
+    "suKien": "Xác nhận dòng qua khe mới chạm mép đất mềm, dừng dọn tiếp và giữ đường xe đóng. Phân lượt ba ngày hết hạn; hai bên nhận một khung quan sát riêng, Tây không nhận vận hành, Đông bỏ ứng viên khi thiếu ẩm. Trả một phần nước vay bằng chuyến có nguồn riêng, giữ số dư. Bàn giao phần lấy cành và công dừng; bên quản bờ nhận khảo sát riêng, chưa cho đào hay đặt vật liệu."
+  },
+  {
+    "moc": "Ngày 25–30, chương 41–50",
+    "suKien": "Hai viên đá trên nền cứng dẫn dòng rỉ có giới hạn; mưa tự nhiên lộ lối nước qua hõm cỏ ngoài cặp đá. Khung Đông không bắt đầu; Tây ngừng rải. Xin khảo sát phía trên, đường xe giữ đóng; công và nghĩa vụ còn đối riêng."
+  },
+  {
+    "moc": "Ngày 31–39, chương 51–60",
+    "suKien": "Khảo sát phân biệt hai vệt nước nhìn thấy, giữ đoạn khuất chưa biết. Lối gánh kiểm riêng giao được phần hàng; nhận bàn giao tuyến dòng rỉ qua đá về lòng nhận cũ, không bảo đảm cả sườn hay mở xe. Trả các khoản công đã xác minh theo nguồn; gia đình Lộc từ chối đổi nghĩa vụ lấy điểm, tách thiệt hại khỏi lợi ích sửa nước. Đề nghị xét đo độc lập, chưa có thỏa thuận mới; Tây ngừng rải, quyền mùa và số dư nước vay còn mở."
+  },
+  {
+    "moc": "Ngày 40–47, chương 61–70",
+    "suKien": "Thuê người khảo sát giữ nguồn độc lập; lượt đầu không đạt vì quy ước giờ nhập nhằng, lượt ngắn sau có cặp ảnh trong khoảng đối chiếu đã nhận. Phát nguồn giới hạn cùng lúc, Tây mất lợi thế xem sớm và một đơn phân tích; kho chọn đóng gói từng lô. Đo chung không mở tuyến xe, không gia hạn quyền mùa hay xóa số dư nước vay; đoạn khuất và cả trận mưa còn chưa biết."
+  },
+  {
+    "moc": "Ngày 48–51, chương 71–75",
+    "suKien": "Nghi bán đối chiếu câu hỏi và buổi học đọc nguồn có giới hạn; giữ giờ việc trạm nên mất thêm buổi khách. Người giữ hàng bán được một phần số dư ngay tại kho, chịu giá thấp hơn; không mở tuyến. Hai cách giải thích có thể cùng đúng, khách học tự đọc không cần mua lại phần ấy; không có quan trắc mới."
+  },
+  {
+    "moc": "Ngày 52–56, chương 76–80",
+    "suKien": "Kết thúc giờ quan sát đã cấp, báo khoảng thiếu nguồn; mưa tự nhiên khiến kho giữ chuyến và đầu nhận đổi bữa. Hai người dùng nguồn tài trợ riêng lượt đo độc lập có điều kiện; lượt thực thấy nước mảnh ở hõm cỏ, không biết nguồn hay đỉnh mưa. Phát nguồn cùng lúc, thu công giải thích riêng; rà nợ nước chưa có phần trả mới, giữ giới hạn công trình và quyền mùa."
+  },
+  {
+    "moc": "Ngày 57–61, chương 81–85",
+    "suKien": "Nghi tự chịu chi làm mẫu đọc nguồn dùng lại, từ chối bán quyền dùng riêng giá cao. Thử thực ở kho buộc sửa cách dẫn quyết định; một bản được nhận trả tiền, công kiểm trích được trả riêng, chưa có nguồn trả nước mới."
+  },
+  {
+    "moc": "Ngày 62–66, chương 86–90",
+    "suKien": "Cha từ chối dùng sân vườn làm lớp học; khép lịch đo, giữ nguồn và ý kiến có tên độc lập. Nghi bán bản thứ hai cho người làm dịch vụ đọc khác, khách kho tự dùng nguồn dài; chặng đo chung khép, mất lợi thế độc quyền, chưa có phân lượt hay trả nước mới."
+  },
+  {
+    "moc": "Ngày 77–86, chương 101–110",
+    "suKien": "Cha tự trả tiền sửa mối nối tưới, thử lại sau một lần lót gập; thời gian chọn quả hụt, Đông nhận phần giao sớm nhỏ hơn qua kiểm thực. Hai hạt hỏng được bỏ, sau đó một mầm được nhìn thấy, chưa bảo đảm sống hay chuyển vườn. Nghi tới ăn riêng trước kết quả, được giữ ảnh riêng không dùng cho khách. Rà kỳ giữ nguyên nợ nước sau lần trả một phần cũ, giới hạn nguồn, quyền mùa và nghĩa vụ riêng; không mở máy hay tuyến xe."
+  },
+  {
+    "moc": "Ngày 87–96, chương 111–120",
+    "suKien": "Cha đổi chỗ rổ để bớt lượt đi trống; nhận buổi phụ việc ngắn, còn việc phải tự làm rồi giảm phạm vi thật. Hai cha con cùng góp bữa riêng tại vườn hiện tại; cha giữ việc cung ứng Đông và quyền tự quyết. Kỳ rà ngày 96 chưa có trả nước thêm, nguồn vật lý hay phân lượt mới; các nghĩa vụ cũ còn mở."
+  },
+  {
+    "moc": "Ngày 97–101, chương 121–125",
+    "suKien": "Gió biến động tại trạm làm Nghi sửa dự báo trước khi gửi; kho đổi chỗ đóng kiện và giảm lượng thực, cha đổi chỗ chọn quả với công và lượng riêng. Hai trạm nhận trao trích đoạn gió mới chỉ để đối nội bộ, không có nguồn ở giữa hay phân lượt mới."
+  },
+  {
+    "moc": "Ngày 102–106, chương 126–130",
+    "suKien": "Kho hoàn tất phần đóng nhỏ bằng chỗ làm bên trong; Đông trả giá giờ chờ khi bỏ phương án trước lệnh máy. Cha nhận tiền phần quả nhỏ thực giao, giữ riêng phần mất. Hai trạm giữ đối chiếu mới trong phạm vi nội bộ; rà ngày 106 không có trả nước, mở tuyến hay lượt rải mới."
+  },
+  {
+    "moc": "Ngày 107–111, chương 131–135",
+    "suKien": "Nguồn gió thường lệ mới ở Tây dẫn tới một đợt trao riêng phạm vi nội bộ hai trạm. Duyên đổi giờ đọc kiểm từ việc chép hình được hoãn; hai bên đối nguồn mới, bỏ giả định một hướng ổn định chung trong khoảng đã xét, chưa xác nhận cả mùa hay khoảng giữa."
+  },
+  {
+    "moc": "Ngày 112–116, chương 136–140",
+    "suKien": "An Kha xác nhận Đông trả một phần giờ chờ bằng khoản chuẩn bị chưa chi mới được chấp thuận, phần còn lại chưa trả; thông tin giữ riêng hai trạm. Tây dùng đường tìm nguồn thay hình hướng treo mặc định; cha con có bữa riêng đã hẹn. Rà ngày 116 chưa có trả nước, nguồn dòng nước, mở tuyến hay phân lượt mới."
+  },
+  {
+    "moc": "Ngày 117–121, chương 141–145",
+    "suKien": "Kho thử rồi làm thật lượt đóng nhỏ bằng từng miếng bọc; trả đủ công mới từ nguồn riêng của lô, phần chưa đóng còn ở chủ hàng. Đông bỏ một ứng viên mới vì điều kiện gió không đạt, trả công chuẩn bị mới theo nguồn được nhận; nợ giờ chờ cũ còn riêng, tin chỉ giữ giữa hai trạm."
+  },
+  {
+    "moc": "Ngày 122–126, chương 146–150",
+    "suKien": "Cha tự chọn sửa áo ở nhà, không giao quyền việc vườn. Chủ hàng bán phần chưa đóng ngay tại kho với giá thấp hơn, tự nhận tiền riêng; chặng gió khép với mất lượng và cơ hội thực, chưa kết luận cả mùa. Rà ngày 126 giữ đình chỉ, nợ nước và giới hạn dòng nước; tập 5 hoàn tất, truyện tiếp tục tới 420."
+  },
+  {
+    "moc": "Ngày 137–141, chương 161–165",
+    "suKien": "Bếp đòi rổ cho mượn riêng sau chuyến; nhóm mua Đông thuê chuyển cất, tách túi rách và đậu rơi, nhận công thêm vì trả trễ. Lượt trả rổ riêng hoàn tất chiều ngày 140, chủ rổ nhận và dùng lại; tin tới trạm ngày 141. Phần đậu bị giữ chưa có kết luận, không xác lập lỗi đóng hàng cũ hay lịch tuyến ngược."
+  },
+  {
+    "moc": "Ngày 142–146, chương 166–170",
+    "suKien": "Quỹ hỏi đề nghị nhân lực mới; Nghi bỏ phương án đặt đầu mối tuyến thường trực tại Tây khi không có người nhận. Duyên giữ ca kỹ thuật, Tuân giữ điều phối tại từng việc; đề nghị không giữ vai trò chờ chiến lược được gửi quỹ xét, chưa có quyết định rút trạm. Kỳ rà ngày 146 giữ nguyên nợ nước, đình chỉ và giới hạn nguồn; rà việc riêng tiếp ngày 156, câu hỏi cả mùa vẫn xét ở chương 180."
+  },
+  {
+    "moc": "Ngày 147–151, chương 171–175",
+    "suKien": "Quỹ chấp thuận hướng bỏ vai trò chờ chiến lược, hẹn nhận hồ sơ rồi mới ban hiệu lực. Duyên nhận các ca kiểm kê có công riêng; nguồn Đông giữ tách quyền. Hai nhóm mua nhận giảm lượng thêm, thuê bước xem và một lượt mang mới tới điểm chung; hàng đã giao, công lượt mới trả đủ, không giữ lịch dài hay dùng lại rổ bếp."
+  },
+  {
+    "moc": "Ngày 152–156, chương 176–180",
+    "suKien": "Quỹ nhận tài sản cùng hồ sơ trong phạm vi Tây, ban quyết định hiệu lực ngày 153 rút Bờ Tây khỏi danh sách trạm chờ chiến lược và không tiếp ca chờ ấy. Máy giữ tại chỗ, không tháo hay cấp vận hành; Duyên kết ca bàn giao có trả công. Đông nhận thông báo mất vai trò chờ, không có thỏa thuận bù. Tuyến dân sự giữ cách nhận từng việc, cha con có buổi riêng; kỳ rà ngày 156 khép tập 6 với nợ nước và câu hỏi cả mùa còn mở."
+  },
+  {
+    "moc": "Ngày 157–166, chương 181–190",
+    "suKien": "Bể phụ chuẩn bị sửa một ngăn nên giảm dung tích dùng được, yêu cầu phương án trả khoản nước thử còn thiếu. Quỹ cấp riêng một phần; Nghi mua thêm bằng công đọc nguồn có giới hạn. Đầu nối rịn phải thay, chuyến lùi rồi giao thực ngày 162, số dư giảm theo lượng nhận. Bên bể thu xếp sửa theo lịch mới nhưng bỏ một lượt dùng sau sửa; chưa xác nhận ngăn trở lại. Rà ngày 166 giữ khoản thiếu và các nghĩa vụ độc lập, không có chuyến tiếp, mở máy hay đổi quyền mùa."
+  },
+  {
+    "moc": "Ngày 167–176, chương 191–200",
+    "suKien": "Nghi nhận đủ công hai buổi tách vỏ hữu hạn, giữ chi phí sinh hoạt rồi dành phần còn lại mua nước. Chủ bể báo một phần ngăn sửa được dùng giới hạn, lượt đã bỏ không trở lại; ông tự mua dự trữ bằng nguồn riêng. Hai bên nhận đặt một chuyến ghép với lượng, tiền và cách đo tách riêng, dự kiến ngày 178; ngày 176 chưa có nước giao thêm, số dư giữ nguyên."
+  },
+  {
+    "moc": "Ngày 178–186, chương 201–210",
+    "suKien": "Chuyến ghép giao thực ngày 178, phần mua riêng của bể và phần Nghi trả được đo nhận riêng; số dư giảm, vẫn còn thiếu. Nghi soạn bộ bài tập giả định mới cho người từng mua bản hướng dẫn, sửa qua buổi thử rồi giao và nhận đủ công ngày 182; quyền in trong nhóm học chỉ thuộc phiên bản mới, không gồm nguồn cũ. Nguồn công ròng tài trợ chuyến riêng được đặt ngày 183 và nhận đủ ngày 184, khép khoản nước thử chương 9. Rà ngày 186 giữ riêng các nghĩa vụ khác và câu hỏi cả mùa; không mở máy, tuyến xe hay quyền mùa mới."
+  },
+  {
+    "moc": "Ngày 187–196, chương 211–220",
+    "suKien": "Đông đặt việc đối điều kiện hành lang mây; Nghi chỉ nhận đọc kỹ thuật, không đại diện máy Tây. Hai tình huống giả định làm rõ điểm dừng và bản hỏi tuyến riêng. Nghi gửi bản ngoài trước xác nhận đã hứa; trả công giờ tuyến đã dùng, báo dừng và trả thêm công đối tờ thay thế. Đông giữ sản phẩm đã mua nhưng không mở tiếp nguồn mới; chưa có phân hành lang hay lượt rải. Khoản nước thử vẫn khép, câu hỏi cả mùa và nghĩa vụ khác giữ riêng."
+  },
+  {
+    "moc": "Ngày 197–201, chương 221–225",
+    "suKien": "Đông tự hỏi tuyến, trả công trực tiếp; Nghi nhận việc soạn trang chung riêng, không được xem nguồn mới. Buổi thử sửa câu hỏi quá rộng, Đông công bố mô tả giới hạn; đúng phiên bản được các bên xác nhận trước khi gửi và nhận, công soạn được trả. Chỉ nhận câu hỏi, chưa nhận thông báo vận hành hay phân lượt."
+  },
+  {
+    "moc": "Ngày 202–206, chương 226–230",
+    "suKien": "Đông thuê Tuân xác định nội dung thông báo và thuê Nghi chuyển thành mẫu có phạm vi riêng; Nghi giữ cuộc gặp cha riêng. Thử trên bàn lộ câu hỏi bị tách khỏi phần chưa biết; sửa để tờ hồi đáp vẫn giữ giới hạn, xác nhận trước khi giao và trả công. Rà ngày 206 giữ trách nhiệm gửi sớm, hạn nguồn và các nghĩa vụ riêng; chưa có thông báo cho lượt máy thật, nguồn nước mới, phân lượt hay mở đường."
+  },
+  {
+    "moc": "Ngày 207–211, chương 231–235",
+    "suKien": "Đông nhận khoản chi riêng cho lần trao báo trong buổi quan sát thường lệ; Nghi chỉ đối trang được phép công bố, Tuân nhận khoảng có trả công. Ngày 210 có ứng viên mây thật, tin tới đúng khoảng nhưng tuyến không có căn cứ nhận vị trí dưới vùng nước chưa biết; gió Đông đổi sau đó. Đông bỏ ứng viên, giữ hai lý do riêng và công chuẩn bị đã tiêu; trao báo khép, không có lệnh máy hay mở tuyến."
+  },
+  {
+    "moc": "Ngày 212–216, chương 236–240",
+    "suKien": "Duyên tới uống nước theo lời mời riêng có giờ kết; Nghi ăn bữa đã hẹn tại vườn hiện tại của cha. Nghi từ chối dùng hồ sơ khách thật làm mẫu bán dịch vụ, tự làm một trang giả định chưa bán. Đông khép việc trao báo, không nối lịch hay quyền nguồn. Rà ngày 216 ghi kết quả trao báo điều kiện thật nhưng hành lang vận hành còn thiếu, giữ nghĩa vụ độc lập và hẹn tự rà ngày 226; tập 8 khép, truyện tiếp tục tới 420."
+  },
+  {
+    "moc": "Ngày 217–221, chương 241–245",
+    "suKien": "Hà Lâm thấy lượng nước riêng trong vườn xuống thấp, một người bán không nhận chuyến; chưa có kết luận hạn vùng. Ông giữ riêng sinh hoạt và công phải trả, mua lượng nước mới hữu hạn bằng tiền riêng còn dùng được, chỉ chăm phần thu nhỏ. Nghi giúp dọn một chỗ khô cho gói hạt mới chưa gieo theo cuộc hẹn riêng; hộp ẩm bị loại khỏi lần dùng. Lâm chuyển tấm che khỏi góc quả sau khi nắng tới kệ, làm ít hàng hơn; dãy ngoài chưa được tưới, sức sống hạt và cây chưa được xác nhận."
+  },
+  {
+    "moc": "Ngày 222–226, chương 246–250",
+    "suKien": "Lâm hoàn tất bán phần quả nhỏ hơn sau khi loại quả mềm, dùng phần tiền riêng còn lại sau chi của lô ấy trả trước một việc chuyển ca hữu hạn. Người mới xem lối ngày 223, nhận quãng ngắn ngày 224; thử chỗ đặt không ổn rồi đổi, không nhận tưới thay. Buổi chuyển thật dừng làm khô vệt đổ, giảm lượt, kết và dọn đúng giờ; người làm rời, không nối lịch. Lâm loại quả hỏng ở phần chờ, giữ gói hạt mới chưa gieo, cho Nghi ghi riêng sự việc không giá/lượng hay dùng cho khách. Rà ngày 226 giữ giới hạn nguồn, nghĩa vụ cũ và kết quả vườn hữu hạn; tự rà tiếp ngày 236 hoặc thay đổi phù hợp, không hạn cứu hạt hay lịch người ngoài."
+  },
+  {
+    "moc": "Ngày 227–231, chương 251–255",
+    "suKien": "Lâm sửa mép tấm che đang đẩy gói mới ra cạnh, mất giờ lựa quả; hỏi người bán trước khi mở gói, tách ít hạt và giữ phần chính khô. Ông thử chỗ kê và nước thoát, giữ bàn ăn cùng lối đi. Nghi tới bữa cơm đã nhận, chỉ nhìn chỗ mới từ lối cha cho, không nhận chăm thay. Ngày 231 Lâm gieo một phần nhỏ sau khi hỏi cách gieo, phần dư giữ riêng; chưa có mầm mới xác nhận, lượt lựa dãy ngoài tự định bị bỏ."
+  },
+  {
+    "moc": "Ngày 232–236, chương 256–260",
+    "suKien": "Lâm dừng lượt mang nước khi tay mỏi, đặt ca và nghỉ; việc vườn còn lại không được chuyển thành ca miễn phí. Một lô quả nhỏ mới được kiểm tại chỗ và trả tiền, ông loại phần không nhận, không bảo đảm cả vụ hay tính lợi nhuận ròng. Nghi từ chối điều kiện dùng chuyện vườn thật để bán trang mẫu, không có giao dịch mới. Lâm ngừng rót khi nước rỉ chạm chân kê, dùng bát nhận rỉ với khoảng hở dưới lỗ thoát và nhận thêm việc đổ sau lượt, bỏ việc dọn tự định; chỗ gieo còn chưa thấy mầm trong lượt nhìn; gói chính và phần hạt tách vẫn giữ khô. Rà riêng ngày 236 phân biệt lời cha kể với lần trực tiếp tới, giữ nghĩa vụ cũ và tự rà tiếp ngày 246 hoặc thay đổi phù hợp; arc 9 chưa khép."
+  },
+  {
+    "moc": "Ngày 237–240, chương 261–265",
+    "suKien": "Lâm giữ quả cho bữa riêng trước lô bán chưa nhận, bỏ ý gieo thêm khi chưa có công và nước. Nghi hẹn bữa trưa có giờ về, bỏ phần sửa mẫu tự định. Ngày 240 Lâm trực tiếp thấy một mầm mới ở phần gieo ngày 231, không đào hay nhận cả gói sống; Nghi tới đúng giờ, đứng ở lối cha chỉ và cùng nhìn, rồi ăn, dọn phần được nhờ và về trước quãng nghỉ. Ghi chú chỉ giữ riêng theo phép cha; dự trữ khô chưa thử hết, không cứu được cả vườn."
+  },
+  {
+    "moc": "Ngày 241–246, chương 266–270",
+    "suKien": "Lâm tách quả hỏng ở phần dãy ngoài tới được, không nhập mầm mới thành tiền bù. Nghi giao và được trả cho trang mẫu giả định của người mua mới, sửa một chỗ rồi kết việc, không dùng vườn thật hay nguồn Đông. Ngày 243 Lâm trả tiền riêng mua ít nước chăm hơn định, trả công chuyển và nhận hữu hạn tại sân; người mang rời đi, không còn ca giúp. Ngày 245 ông thấy hai phần lá mở trên một mầm, không nhận cây khỏe hay cả gói sống; giữ phần khô, chấp nhận một lần ngủ. Rà ngày 246 phân biệt quan sát ngày 240 với lời cha kể và phần chưa biết, giữ mọi nợ và giới hạn cũ; tự rà tiếp ngày 256 hoặc thay đổi phù hợp. Arc 9 khép bằng mẫu gieo có mầm, dự trữ còn giữ và bữa/nghỉ đã diễn ra, không cứu mọi vườn; truyện tiếp tục tới mốc 420 cố định."
+  },
+  {
+    "moc": "Ngày 247–251, chương 271–275",
+    "suKien": "Nghi nhận một buổi đọc đề cương Đông mới có công, không đại diện Tây hay được mở nguồn mới. Quỹ chỉ nhận bản xin xét, chưa giao trạm hoặc cấp tiền. Cô trả riêng công đọc cho Duyên và Tuân: quyền ngắt tại máy không chờ biểu quyết, im lặng không thành đồng ý, không có nhiệm vụ tuyến hay ca mới. Một người ở chỗ chờ quỹ từ chối cả việc ghi nhận tham gia; Nghi không lưu lời riêng, tự thử lỗi tóm lược bằng ví dụ giả định và giữ bản chưa phát để sửa."
+  },
+  {
+    "moc": "Ngày 252–256, chương 276–280",
+    "suKien": "Mẫu gấp giả định che mất chữ phủ định nên Nghi giữ nguyên câu liền và tách lời đáp của tác giả. Cha không nhận vai đại diện hay cho dùng tên, cuộc gọi vẫn riêng. Hai tác giả đối đúng bản trước khi được đặt lời mời ở chỗ tiếp nhận quỹ; Đông cấp khoản mới hữu hạn cho một buổi đọc và chép sạch, không có quản trạm hay tiếp nhận thường trực. Một người cho giữ phản đối không tên về sổ liên hệ chung, không cho thu cách liên hệ. Chưa đáp được trong buổi nên hai tác giả rút mục sổ khỏi lần trình, đối bản rồi mới nộp quỹ; phần còn lại chưa được dân cư đồng ý, quyền quản lý thực tế chưa giao. Rà ngày 256 giữ giới hạn và nguồn vườn cũ; tự rà tiếp ngày 266 hoặc thay đổi phù hợp, mốc 420 không đổi."
+  },
+  {
+    "moc": "Ngày 267–271, chương 291–295",
+    "suKien": "Nghi nhận làm bộ bài tập giả định cầm đọc trong giờ nghỉ, sửa lỗi mép gấp và câu giao việc thừa, giao đúng một bộ rồi nhận đủ công. Chi bìa và giờ giao làm giảm phần còn lại; chưa có quyền sao thêm hay đơn tiếp. Khách riêng không được tính thành dân cư đã tiếp cận đề xuất, tên nhóm không được dùng đổi giảm giá."
+  },
+  {
+    "moc": "Ngày 272–276, chương 296–300",
+    "suKien": "Hai tác giả đối và xác nhận kết quả lần thử, không đặt trước tên chung cho đề nghị sau. Quỹ chốt đủ công đã trả theo điều kiện dừng, không cấp nguồn hay giữ phòng mới. Nghi giữ khoản sống từ đơn riêng, ăn riêng với Duyên và cha theo giờ từng người nhận; không có nhận việc kỹ thuật, báo cây hay quyền đại diện mới. Tự rà ngày 276 khép lần phân lịch hữu hạn có phản đối gây hậu quả thật; quản thiết bị và tiếp cận thường trực chưa đạt. Câu hỏi thiết bị mới chỉ ở trang riêng, chưa gửi hay giao việc; tự rà tiếp ngày 286 hoặc thay đổi thật."
+  },
+  {
+    "moc": "Ngày 277–280, chương 301–305",
+    "suKien": "Nghi gửi câu hỏi của mình tới quỹ đang giữ thiết bị; quỹ nhận trả công lượt đọc hồ sơ hữu hạn, Duyên nhận riêng. Đường dẫn mục động cơ được sửa, con số cấu hình cũ không thành mức giảm. Nghi mất một lượt việc riêng vì không nhận kịp giờ. Quỹ cấp công mới cho nhận dạng ngoài; ký hiệu nhìn thấy khớp mục bàn giao, phần nối khuất chưa được xác nhận. Không mở vỏ, cấp điện hay trao lại khóa; chưa có phương án giảm công suất."
+  },
+  {
+    "moc": "Ngày 281–286, chương 306–310",
+    "suKien": "An Kha không nhận bảo đảm Đông bù qua câu hỏi riêng, không xét phương án thay Đông. Quỹ cấp công mới cho lượt cô lập và quan sát giới hạn; thợ điện nhận phần điện, Duyên nhận quan sát cơ khí, không nhận tính tải. Sau xác nhận điều kiện, mở tấm che thấy chân động cơ và phần giữ đường dẫn cùng dùng một gá; chưa biết tải hay phương án giữ phần còn lại. Hoàn trả tấm che, không chạy hay tháo động cơ; quỹ trả công thực làm. Tự rà ngày 286 giữ phương án giảm chưa có, câu hỏi gá chưa gửi, hẹn tự xem 296 hoặc thay đổi thật."
+  },
+  {
+    "moc": "Ngày 287–291, chương 311–315",
+    "suKien": "Nghi giao và nhận tiền một việc chép bảng riêng hữu hạn, tự chịu sửa lỗi; gửi câu hỏi chỗ đỡ tới người lưu giữ. Quỹ cấp công đọc của người xét kết cấu và lượt khảo sát mới, mỗi người nhận đúng chuyên môn. Nghi nhường vị trí sát máy cho lối đo. Sau cô lập và giữ phần cơ khí theo phạm vi, khảo sát lấy số đo có vị trí, một mặt khuất không tới được vẫn chưa đo; ghi khoảng đường dẫn phải giữ thông. Hoàn trả, không tháo chân hay chạy máy, chưa có thiết kế được nhận."
+  },
+  {
+    "moc": "Ngày 292–296, chương 316–320",
+    "suKien": "Trả đủ công khảo sát; quỹ cấp riêng thiết kế bộ đỡ tránh mặt chưa đo, giữ khoảng thông. Người lưu giữ chỉ rõ bảo đảm cấu hình cũ không tự theo thay đổi, chưa mất bảo đảm khi máy còn nguyên. Quỹ nhận một lượt công, vật liệu và đối kích thước ngoài máy. Bộ đỡ được làm rời nhưng dấu hướng bị chuyển sai sang bản xưởng và phôi; kiểm bác trước khi vào máy. Công đã trả, vật liệu đã tiêu; trách nhiệm sai bản còn xét riêng, chưa nguồn sửa/làm lại. Tự rà ngày 296 giữ máy chưa đổi, chưa giảm hay tháo, hẹn tự xem 306 hoặc thay đổi thật."
+  },
+  {
+    "moc": "Ngày 307–311, chương 331–335",
+    "suKien": "Tuân trả riêng một lượt đọc lời xin xét chỗ sau kho. Người đang giữ vật liệu từ chối nhường khi chưa có nơi làm thay; nhận phạm vi đo không dời đồ, có công giờ riêng. Quỹ cấp riêng khảo sát địa hình và tuyến thoát nước; đo khô có điểm nền chênh trong phạm vi tới được, nền dưới vật liệu và cửa nhận ngoài phạm vi chưa biết. Chưa nối với hõm cỏ hay dẫn nước. Tuyến nhận riêng nguồn thử bố trí trong nhà với vật mẫu, chưa chuyển thật hay cấp đất."
+  }
+],
   "quanHe": [
     "Hà Nghi — Hà Lâm: cha con thương nhau nhưng không đại diện hay quyết định thay nhau; hợp đồng cha ở phía Đông.",
     "Hà Nghi — Duyên: chỉ huy đề xuất, thợ giữ quyền ngắt máy; niềm tin tùy hành động và tiền công.",
@@ -2411,5 +2415,42 @@ export const STORY_INFO = {
   "arc": "arc-11"
 }
     ]
-  }
+  },
+  "tap12": {
+  "id": "tap-12",
+  "tenTap": "Tập 12 · Chỗ cho nước đi",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacChuong": [
+    {
+      "id": "chuong-331",
+      "soChuong": 331,
+      "tieuDe": "Một chỗ đang có người dùng",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-332",
+      "soChuong": 332,
+      "tieuDe": "Mép bàn không chịu nhường",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-333",
+      "soChuong": 333,
+      "tieuDe": "Người nhận đo không nhận một cửa nước",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-334",
+      "soChuong": 334,
+      "tieuDe": "Đường thước dừng ở chồng vật liệu",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-335",
+      "soChuong": 335,
+      "tieuDe": "Chỗ thay không vừa một lượt xoay",
+      "arc": "arc-12"
+    }
+  ]
+}
 };
