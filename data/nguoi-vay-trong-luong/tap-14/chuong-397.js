@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tới lúc Sen muốn nghỉ, Miên thôi kể đoạn còn dang dở. Cô và Du về quán trọ theo lối đã hỏi, mua một bữa nhẹ nếu tối đó đói thêm. Trong phòng, cô ngồi tháo giày, thấy chân mỏi vì đường lên xuống. Anh hỏi mai cô muốn ở với bác riêng một buổi không. Cô muốn. Ngoài cửa sổ, ánh đèn bến không mang lời nào của người đã mất; cô nghe người khách phòng bên gọi nước, rồi tự đứng dậy lấy khăn rửa mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tới lúc Sen muốn nghỉ, Miên thôi kể đoạn còn dang dở. Cô và Du về quán trọ theo lối đã hỏi, mua một bữa nhẹ nếu tối đó đói thêm. Trong phòng, cô ngồi tháo giày, thấy chân mỏi vì đường lên xuống. Anh hỏi mai cô muốn ở với bác riêng một buổi không. Cô muốn. Ngoài cửa sổ, ánh đèn bến không mang lời nào của người đã mất; cô nghe người khách phòng bên gọi nước, rồi tự đứng dậy lấy khăn rửa mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

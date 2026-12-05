@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cất kim vào hộp mới, Miên giữ sợi dây buộc hộp cũ trong ngăn riêng cùng những thứ cô chưa muốn bỏ. Không phải thứ gì cũng cần một công dụng để còn được ở lại. Ngoài kia chiếc hộp trên Bãi Vành đã tới đúng kệ của nó, có người nhận và ngày xem tiếp. Cô không đứng cạnh cái kệ ấy nhưng vẫn hình dung được mùi gỗ kho, tiếng gió lùa qua mái. Cô khép nắp nhẹ, đem lá thư của Sen ra đọc lần nữa trước khi tắt đèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch314.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cất kim vào hộp mới, Miên giữ sợi dây buộc hộp cũ trong ngăn riêng cùng những thứ cô chưa muốn bỏ. Không phải thứ gì cũng cần một công dụng để còn được ở lại. Ngoài kia chiếc hộp trên Bãi Vành đã tới đúng kệ của nó, có người nhận và ngày xem tiếp. Cô không đứng cạnh cái kệ ấy nhưng vẫn hình dung được mùi gỗ kho, tiếng gió lùa qua mái. Cô khép nắp nhẹ, đem lá thư của Sen ra đọc lần nữa trước khi tắt đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch314-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

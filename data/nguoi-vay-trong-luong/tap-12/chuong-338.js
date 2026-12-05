@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cô báo Sen hạt đã lên một mầm, còn chậu kia chưa thấy gì. Cô viết cả chuyện nhận buổi nhỏ ở hàng cây, không dùng từ trở lại như thể mấy năm bàn giao chỉ là lúc chờ. Du tới giúp nấu bữa tối theo lời hẹn riêng, hỏi cần rửa mấy bát. Cô lấy đúng hai chiếc, một chiếc mới mua và chiếc đã dùng lâu. Ngoài ngõ, đèn ở biển đường bổ sung vẫn soi dòng hết ca. Người có thể đi ngày mai sẽ xem điều kiện ngày mai, còn cô đã có nước nóng để rửa tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cô báo Sen hạt đã lên một mầm, còn chậu kia chưa thấy gì. Cô viết cả chuyện nhận buổi nhỏ ở hàng cây, không dùng từ trở lại như thể mấy năm bàn giao chỉ là lúc chờ. Du tới giúp nấu bữa tối theo lời hẹn riêng, hỏi cần rửa mấy bát. Cô lấy đúng hai chiếc, một chiếc mới mua và chiếc đã dùng lâu. Ngoài ngõ, đèn ở biển đường bổ sung vẫn soi dòng hết ca. Người có thể đi ngày mai sẽ xem điều kiện ngày mai, còn cô đã có nước nóng để rửa tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

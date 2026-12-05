@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều về cô gặp Rêu đang chờ xe dưới mái. Em bảo hôm nay sợ nhất lúc người ta cười chuyện có cần gọi cô không, sợ báo mất dấu sẽ thành mình chưa đủ giỏi. Miên nói cô đã nghe em hỏi đúng nguồn trong phần được giao. Cành sẽ xem kết quả để đặt bước tiếp, cô không hứa một ca độc lập. Xe tới, em chào rồi lên sau người già đang bước chậm. Miên đứng thêm cho mưa nhỏ xuống hết khỏi mái, lần đầu thấy im lặng của mình trong một buổi làm việc cũng có ích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều về cô gặp Rêu đang chờ xe dưới mái. Em bảo hôm nay sợ nhất lúc người ta cười chuyện có cần gọi cô không, sợ báo mất dấu sẽ thành mình chưa đủ giỏi. Miên nói cô đã nghe em hỏi đúng nguồn trong phần được giao. Cành sẽ xem kết quả để đặt bước tiếp, cô không hứa một ca độc lập. Xe tới, em chào rồi lên sau người già đang bước chậm. Miên đứng thêm cho mưa nhỏ xuống hết khỏi mái, lần đầu thấy im lặng của mình trong một buổi làm việc cũng có ích.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

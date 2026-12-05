@@ -14,3 +14,18 @@ export const CHUONG = {
     "Họ gặp ở quán gần trạm, gọi món nước nóng và ngồi nơi nhìn được người qua đường. Du kể một chuyện cái khóa ngăn bàn bị kẹt ở chỗ làm, kể đến nửa thì cười vì mình đã tìm chìa trong chính ngăn đang mở. Miên cũng cười, rồi nói chiều nay cô mệt. Anh không hỏi kho đã phát hiện thêm gì. Khi chia tay, cô mua gói hạt mới cho hộp gửi Sen. Ở nhà cô ghi giờ đã làm, cất phiếu nhận công, để khoảng còn lại của buổi tối không phải chứng minh thêm một điều nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Họ gặp ở quán gần trạm, gọi món nước nóng và ngồi nơi nhìn được người qua đường. Du kể một chuyện cái khóa ngăn bàn bị kẹt ở chỗ làm, kể đến nửa thì cười vì mình đã tìm chìa trong chính ngăn đang mở. Miên cũng cười, rồi nói chiều nay cô mệt. Anh không hỏi kho đã phát hiện thêm gì. Khi chia tay, cô mua gói hạt mới cho hộp gửi Sen. Ở nhà cô ghi giờ đã làm, cất phiếu nhận công, để khoảng còn lại của buổi tối không phải chứng minh thêm một điều nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

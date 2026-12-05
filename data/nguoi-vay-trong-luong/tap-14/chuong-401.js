@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cô viết hồi âm, bảo đã đọc hình lá và nhớ bác. Cô hỏi bác có muốn nhận ít trà đúng loại hay cứ đợi dùng hết phần còn lại; chưa mua, chưa gửi kiện. Giấy đặt trên bàn một đêm để sáng đọc lại. Du về từ trước, căn nhà có tiếng muỗng chạm thành nồi khi cô cất phần canh. Miên kéo ngăn hộp vừa sửa, đặt thư Sen vào, để lá ngoài cửa tiếp tục lớn theo cách cô còn đang học nhìn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cô viết hồi âm, bảo đã đọc hình lá và nhớ bác. Cô hỏi bác có muốn nhận ít trà đúng loại hay cứ đợi dùng hết phần còn lại; chưa mua, chưa gửi kiện. Giấy đặt trên bàn một đêm để sáng đọc lại. Du về từ trước, căn nhà có tiếng muỗng chạm thành nồi khi cô cất phần canh. Miên kéo ngăn hộp vừa sửa, đặt thư Sen vào, để lá ngoài cửa tiếp tục lớn theo cách cô còn đang học nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

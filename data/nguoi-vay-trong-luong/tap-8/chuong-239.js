@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước lúc ngủ, cậu xin mở cửa sổ một gang vì không khí hôm ấy dịu. Sen đã nghỉ ở phòng bên; Miên ngồi gần mà không che lối người chăm. Từ xa có tiếng gọi ca, đều đặn như bao năm không cần cậu đứng đó. Kha nhìn mảnh trời trên mép rèm, hỏi mai còn canh không. Cô bảo sẽ hỏi bếp theo sức cậu. Cậu nhắm mắt, bàn tay phải thả trên khăn, chưa có lời nào phải nói cho thành lời cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước lúc ngủ, cậu xin mở cửa sổ một gang vì không khí hôm ấy dịu. Sen đã nghỉ ở phòng bên; Miên ngồi gần mà không che lối người chăm. Từ xa có tiếng gọi ca, đều đặn như bao năm không cần cậu đứng đó. Kha nhìn mảnh trời trên mép rèm, hỏi mai còn canh không. Cô bảo sẽ hỏi bếp theo sức cậu. Cậu nhắm mắt, bàn tay phải thả trên khăn, chưa có lời nào phải nói cho thành lời cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

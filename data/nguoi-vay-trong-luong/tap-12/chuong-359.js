@@ -14,3 +14,18 @@ export const CHUONG = {
     "Rêu về phòng trước tối, mở vở đầu kỳ bên bát cơm đã phần sẵn. Một người nhà hỏi lớp thế nào, em kể chiếc bàn thấp và đoạn phải sửa, không chỉ kể đã được nhận. Em rửa bát của mình rồi xem bài trong giờ đã dành. Khi hết giờ, em đánh dấu câu còn hỏi, cất bút. Chỗ ngồi của em trong kỳ học đã có bằng tiền, lịch và những việc bàn giao thật; ngày mai em còn phải tới, đọc và học từng phần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rêu về phòng trước tối, mở vở đầu kỳ bên bát cơm đã phần sẵn. Một người nhà hỏi lớp thế nào, em kể chiếc bàn thấp và đoạn phải sửa, không chỉ kể đã được nhận. Em rửa bát của mình rồi xem bài trong giờ đã dành. Khi hết giờ, em đánh dấu câu còn hỏi, cất bút. Chỗ ngồi của em trong kỳ học đã có bằng tiền, lịch và những việc bàn giao thật; ngày mai em còn phải tới, đọc và học từng phần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm đó Sen gửi mảnh thư ngắn về chuyến khám, nói bác giữ lịch đã có người cùng đi và muốn lần tới thử món quả cô kể. Miên đọc dưới ngọn đèn, cạnh vải may dở. Ở đầu trên, bác có một buổi sáng riêng; dưới nền, cô có một buổi tối không cần tính thành công trạng. Cô đặt thư vào ngăn, kéo bát cơm gần mình. Cửa sổ mở vừa đủ nghe tiếng xe, không phải xe nào qua cũng mang một việc tới tay cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm đó Sen gửi mảnh thư ngắn về chuyến khám, nói bác giữ lịch đã có người cùng đi và muốn lần tới thử món quả cô kể. Miên đọc dưới ngọn đèn, cạnh vải may dở. Ở đầu trên, bác có một buổi sáng riêng; dưới nền, cô có một buổi tối không cần tính thành công trạng. Cô đặt thư vào ngăn, kéo bát cơm gần mình. Cửa sổ mở vừa đủ nghe tiếng xe, không phải xe nào qua cũng mang một việc tới tay cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

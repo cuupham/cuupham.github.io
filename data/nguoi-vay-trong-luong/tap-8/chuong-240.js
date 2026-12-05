@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bữa sáng đầu tiên ở lại một mình, Miên mua phần đậu nóng rồi vô thức lấy hai chiếc thìa. Cô cất một chiếc, ngồi ăn khi còn ấm. Dưới Thềm Nâu, chiếc cầu cần kiểm tiếp trước mùa mưa; trên cao, những bến chưa hạ vẫn có người đổi ca. Đời Kha đã khép ở thế giới có căn phòng này, không còn chờ gọi về. Miên đặt quả chặn lên tờ lịch của chính mình, để trống một buổi chưa muốn nhận việc, rồi mở cửa cho ánh sáng vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bữa sáng đầu tiên ở lại một mình, Miên mua phần đậu nóng rồi vô thức lấy hai chiếc thìa. Cô cất một chiếc, ngồi ăn khi còn ấm. Dưới Thềm Nâu, chiếc cầu cần kiểm tiếp trước mùa mưa; trên cao, những bến chưa hạ vẫn có người đổi ca. Đời Kha đã khép ở thế giới có căn phòng này, không còn chờ gọi về. Miên đặt quả chặn lên tờ lịch của chính mình, để trống một buổi chưa muốn nhận việc, rồi mở cửa cho ánh sáng vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

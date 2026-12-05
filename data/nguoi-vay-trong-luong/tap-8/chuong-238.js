@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cậu đặt tấm hình vẽ cạnh quả chặn giấy. Tay trái đã co cứng hơn ở vài ngón, vẫn được tập nhẹ để dễ sinh hoạt, không có một ngày bất ngờ khỏe lại. Miên hỏi cậu có muốn gửi lời tới gia đình mới ở Vạt Đay không. Cậu bảo gửi họ địa chỉ hỏi về bảo trì nếu cần, còn lời chào thì để ngắn thôi. Người ta vừa dọn về nhà, có lẽ đang cần tìm chỗ đặt bếp hơn là nghe một người ở xa kể ngày cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cậu đặt tấm hình vẽ cạnh quả chặn giấy. Tay trái đã co cứng hơn ở vài ngón, vẫn được tập nhẹ để dễ sinh hoạt, không có một ngày bất ngờ khỏe lại. Miên hỏi cậu có muốn gửi lời tới gia đình mới ở Vạt Đay không. Cậu bảo gửi họ địa chỉ hỏi về bảo trì nếu cần, còn lời chào thì để ngắn thôi. Người ta vừa dọn về nhà, có lẽ đang cần tìm chỗ đặt bếp hơn là nghe một người ở xa kể ngày cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

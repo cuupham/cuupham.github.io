@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà, Miên đặt quả chặn của Kha sang cạnh cửa sổ, nhường mặt bàn cho bát cơm còn nóng. Đồng giữ nguyên sức nặng, không phát ra tiếng, không đòi cô giữ mãi một vai trò để nhớ. Trên lịch còn buổi rà và giờ dạy, xa hơn là những cuộc bàn cộng đồng chưa quyết xong. Cô ngồi xuống trước khi canh nguội. Bên ngoài, xe qua đúng đường kho, một người đang tập đọc phiếu trạm dưới mắt người hướng dẫn; buổi sáng của họ đi tiếp mà cô không phải mang chùm khóa theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà, Miên đặt quả chặn của Kha sang cạnh cửa sổ, nhường mặt bàn cho bát cơm còn nóng. Đồng giữ nguyên sức nặng, không phát ra tiếng, không đòi cô giữ mãi một vai trò để nhớ. Trên lịch còn buổi rà và giờ dạy, xa hơn là những cuộc bàn cộng đồng chưa quyết xong. Cô ngồi xuống trước khi canh nguội. Bên ngoài, xe qua đúng đường kho, một người đang tập đọc phiếu trạm dưới mắt người hướng dẫn; buổi sáng của họ đi tiếp mà cô không phải mang chùm khóa theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

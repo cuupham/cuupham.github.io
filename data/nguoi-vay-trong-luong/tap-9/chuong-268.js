@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bữa cơm không nhắc công việc nhiều. Du làm cháy một góc đậu, Miên chê rồi vẫn gắp, hai người bật cười vì tiếng chảo còn lép bép sau khi tắt bếp. Khi anh về, căn phòng im lại nhưng bát đĩa đã được rửa. Cô mở cửa sổ một lát cho hết mùi dầu, nhìn quả chặn trên bàn. Nỗi nhớ vẫn ở đó, không cần chiếc ghế bên kia phải luôn trống để giữ nó. Cô gấp khăn, chuẩn bị phần sáng, rồi đặt lịch buổi học tiếp chưa nhận vào ngăn để mai xem."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bữa cơm không nhắc công việc nhiều. Du làm cháy một góc đậu, Miên chê rồi vẫn gắp, hai người bật cười vì tiếng chảo còn lép bép sau khi tắt bếp. Khi anh về, căn phòng im lại nhưng bát đĩa đã được rửa. Cô mở cửa sổ một lát cho hết mùi dầu, nhìn quả chặn trên bàn. Nỗi nhớ vẫn ở đó, không cần chiếc ghế bên kia phải luôn trống để giữ nó. Cô gấp khăn, chuẩn bị phần sáng, rồi đặt lịch buổi học tiếp chưa nhận vào ngăn để mai xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

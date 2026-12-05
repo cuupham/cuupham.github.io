@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà lúc mặt trời còn cao, cô thấy lá cây chạm vải trên bàn. Miên chuyển chậu sang chiếc ghế bên cửa, thử ngồi xuống may và nhìn được cả hai thứ. Một đường chỉ lệch vẫn giữ hai mép vải với nhau; cô tháo đoạn cần tháo, không kéo bung hết phần đã chắc. Ngoài phố, cánh cổng đang có người nhận trông coi. Cô nghe tin bằng đường thông báo đã chọn trong phạm vi mình cần, rồi gấp tờ giấy, dành ánh sáng cuối ngày cho mũi kim tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà lúc mặt trời còn cao, cô thấy lá cây chạm vải trên bàn. Miên chuyển chậu sang chiếc ghế bên cửa, thử ngồi xuống may và nhìn được cả hai thứ. Một đường chỉ lệch vẫn giữ hai mép vải với nhau; cô tháo đoạn cần tháo, không kéo bung hết phần đã chắc. Ngoài phố, cánh cổng đang có người nhận trông coi. Cô nghe tin bằng đường thông báo đã chọn trong phạm vi mình cần, rồi gấp tờ giấy, dành ánh sáng cuối ngày cho mũi kim tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

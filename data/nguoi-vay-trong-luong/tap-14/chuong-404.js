@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước hết giờ, người giữ mới quay lại đối biển hai đầu, khóa ngăn rồi gửi bản nhận tới đúng nơi. Lối hẹp tiếp tục đóng; tuyến thay và dịch vụ thiết yếu đi theo người cùng giới hạn riêng. Ngoài sân Cơi, một tấm vải phơi được thu vào trước mưa. Chiếc chìa nằm trong hộp có nhãn đọc được, không trao cho ai lối đi qua sân ấy. Nài về nhà, tháo giày, đặt đôi vừa sửa nơi khô rồi mở gói thức ăn chị đã mua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước hết giờ, người giữ mới quay lại đối biển hai đầu, khóa ngăn rồi gửi bản nhận tới đúng nơi. Lối hẹp tiếp tục đóng; tuyến thay và dịch vụ thiết yếu đi theo người cùng giới hạn riêng. Ngoài sân Cơi, một tấm vải phơi được thu vào trước mưa. Chiếc chìa nằm trong hộp có nhãn đọc được, không trao cho ai lối đi qua sân ấy. Nài về nhà, tháo giày, đặt đôi vừa sửa nơi khô rồi mở gói thức ăn chị đã mua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

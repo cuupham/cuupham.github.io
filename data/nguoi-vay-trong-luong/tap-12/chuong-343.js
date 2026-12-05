@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lựu đóng cửa theo giờ của kỳ hiện tại, nhìn ngọn đèn còn đủ dầu cho buổi trực sau. Kỳ mới có tiền thật và những chỗ trắng thật trên lịch. Cô mang về bản sao phần giờ của mình, để người nhà biết tối nào cùng ăn. Hòe ở lại bàn giao chìa với ca sau rồi cũng rời kho. Trong tủ, các trang giấy vẫn im. Muốn đọc được chúng ngày khác cần có cửa mở, người nhận việc và công được trả, những điều nhỏ đủ để một ánh đèn không phải cháy bằng lời hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lựu đóng cửa theo giờ của kỳ hiện tại, nhìn ngọn đèn còn đủ dầu cho buổi trực sau. Kỳ mới có tiền thật và những chỗ trắng thật trên lịch. Cô mang về bản sao phần giờ của mình, để người nhà biết tối nào cùng ăn. Hòe ở lại bàn giao chìa với ca sau rồi cũng rời kho. Trong tủ, các trang giấy vẫn im. Muốn đọc được chúng ngày khác cần có cửa mở, người nhận việc và công được trả, những điều nhỏ đủ để một ánh đèn không phải cháy bằng lời hứa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

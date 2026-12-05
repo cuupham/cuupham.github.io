@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Du tới với hai bát cháo mua ở đầu đường. Cô nói hôm nay không muốn kể chuyện trạm, anh hỏi có muốn đi bộ sau ăn không. Miên chọn ở nhà, lấy sách đưa anh rồi ngồi cạnh cửa. Bên ngoài, tấm biển chợ ở vị trí mới chưa thấy được từ nhà cô. Cô chỉ nghe tiếng chân về muộn, tiếng một cánh cửa đóng chậm để khỏi đánh thức trẻ. Cô ăn hết bát, uống nước, để buổi tối có độ dài riêng của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Du tới với hai bát cháo mua ở đầu đường. Cô nói hôm nay không muốn kể chuyện trạm, anh hỏi có muốn đi bộ sau ăn không. Miên chọn ở nhà, lấy sách đưa anh rồi ngồi cạnh cửa. Bên ngoài, tấm biển chợ ở vị trí mới chưa thấy được từ nhà cô. Cô chỉ nghe tiếng chân về muộn, tiếng một cánh cửa đóng chậm để khỏi đánh thức trẻ. Cô ăn hết bát, uống nước, để buổi tối có độ dài riêng của nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

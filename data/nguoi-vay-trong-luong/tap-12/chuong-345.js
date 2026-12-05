@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ở bến, người trực mới nhận chìa và kiểm tờ lịch trước khi ngồi xuống. Gió còn trong giới hạn hiện hành; chưa có yêu cầu nào tới, nên đèn bàn soi trang sổ trống. Người ấy uống nước, để túi đồ ăn vào chỗ khô. Công của ca đã bắt đầu từ lúc sẵn sàng, không đợi một người bệnh xuất hiện mới được tính. Xa trên Mũi Dền, Vối kéo tấm phủ qua hai bó hàng. Chuyến thường cậu đã giữ chỗ còn ở ngày tới, không cần mượn tên kỳ mới để đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ở bến, người trực mới nhận chìa và kiểm tờ lịch trước khi ngồi xuống. Gió còn trong giới hạn hiện hành; chưa có yêu cầu nào tới, nên đèn bàn soi trang sổ trống. Người ấy uống nước, để túi đồ ăn vào chỗ khô. Công của ca đã bắt đầu từ lúc sẵn sàng, không đợi một người bệnh xuất hiện mới được tính. Xa trên Mũi Dền, Vối kéo tấm phủ qua hai bó hàng. Chuyến thường cậu đã giữ chỗ còn ở ngày tới, không cần mượn tên kỳ mới để đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

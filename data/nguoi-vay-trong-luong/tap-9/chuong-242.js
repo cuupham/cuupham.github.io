@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ra khỏi bàn, cô đi ngang vạch than Cơi đã kẻ để người đo thấy ranh mình đang sử dụng. Một chiếc áo trẻ con phơi sát vạch, nước nhỏ xuống đá. Miên dừng ở ngoài, hỏi có thể nhìn góc cửa từ đây không. Cơi kéo ghế ra cho cô ngồi, vẫn giữ sợi dây trong tay. Họ nói về chiều gió làm áo lâu khô, chưa đồng ý thêm một gang sân nào. Lúc về, Miên thấy nét than đã nhòe vì nước, nhưng biết sáng mai hồ sơ phải còn đủ hai lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch242.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra khỏi bàn, cô đi ngang vạch than Cơi đã kẻ để người đo thấy ranh mình đang sử dụng. Một chiếc áo trẻ con phơi sát vạch, nước nhỏ xuống đá. Miên dừng ở ngoài, hỏi có thể nhìn góc cửa từ đây không. Cơi kéo ghế ra cho cô ngồi, vẫn giữ sợi dây trong tay. Họ nói về chiều gió làm áo lâu khô, chưa đồng ý thêm một gang sân nào. Lúc về, Miên thấy nét than đã nhòe vì nước, nhưng biết sáng mai hồ sơ phải còn đủ hai lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch242-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

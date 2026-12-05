@@ -14,3 +14,18 @@ export const CHUONG = {
     "Rêu gặp cô ở hàng rau, hỏi chuyến đi có vui không. Cô nói vui, có mỏi, có một đêm phải chờ; em kể vẫn tự luyện và chưa nộp nhóm tiếp. Họ mua chung một bó như em từng mua với Dậu, chia đủ rồi về hai ngõ. Trên bàn Miên, quả chuẩn chặn tờ cắt túi, hộp thư có thêm giấy chuyến đi đã xong. Cô nấu bữa tối, ngồi ăn bên cửa mở vừa phải. Lá trong chậu rung lên theo gió, rồi đứng yên khi cô kéo nẹp cửa lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rêu gặp cô ở hàng rau, hỏi chuyến đi có vui không. Cô nói vui, có mỏi, có một đêm phải chờ; em kể vẫn tự luyện và chưa nộp nhóm tiếp. Họ mua chung một bó như em từng mua với Dậu, chia đủ rồi về hai ngõ. Trên bàn Miên, quả chuẩn chặn tờ cắt túi, hộp thư có thêm giấy chuyến đi đã xong. Cô nấu bữa tối, ngồi ăn bên cửa mở vừa phải. Lá trong chậu rung lên theo gió, rồi đứng yên khi cô kéo nẹp cửa lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

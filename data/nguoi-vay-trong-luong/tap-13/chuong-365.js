@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lựu khép sổ cuối ca khi người thay đã nhận những câu còn chờ. Mảnh than của Bẹ trở về với chủ, kho giữ phần sao đúng quyền cùng dấu nguồn. Bên ngoài, người cháu đang đợi ông để cùng về ăn, nhìn qua cửa sổ thấy mô hình nằm yên trên bàn thấp. Nó vẫn chưa có buổi trưng bày mới, cũng không cần sáng đèn để làm bằng chứng cho lời sửa. Lựu kéo rèm tránh nắng muộn trên giấy, để ca sau có mặt bàn khô và một đường tìm lại rõ ràng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lựu khép sổ cuối ca khi người thay đã nhận những câu còn chờ. Mảnh than của Bẹ trở về với chủ, kho giữ phần sao đúng quyền cùng dấu nguồn. Bên ngoài, người cháu đang đợi ông để cùng về ăn, nhìn qua cửa sổ thấy mô hình nằm yên trên bàn thấp. Nó vẫn chưa có buổi trưng bày mới, cũng không cần sáng đèn để làm bằng chứng cho lời sửa. Lựu kéo rèm tránh nắng muộn trên giấy, để ca sau có mặt bàn khô và một đường tìm lại rõ ràng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

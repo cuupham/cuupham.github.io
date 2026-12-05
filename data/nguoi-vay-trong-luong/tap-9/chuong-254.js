@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, bảng so giá sửa gửi tới đội: nhà chở mới tính thêm các phần đã bỏ, chênh lệch nhỏ đi nhưng chưa hết. Vầu xác nhận đã nhận và chuyển bản đủ cho Giền. Miên đọc thông báo vào sáng hôm sau, giữa lúc nước đang sôi. Dưới dòng tổng có ngày hết hạn báo giá. Cô ghi ngày ấy vào sổ chung, rồi gấp thư Sen bỏ vào ngăn riêng. Một chuyến trở về cần được trả đủ; một lá thư không cần trở thành phụ lục của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, bảng so giá sửa gửi tới đội: nhà chở mới tính thêm các phần đã bỏ, chênh lệch nhỏ đi nhưng chưa hết. Vầu xác nhận đã nhận và chuyển bản đủ cho Giền. Miên đọc thông báo vào sáng hôm sau, giữa lúc nước đang sôi. Dưới dòng tổng có ngày hết hạn báo giá. Cô ghi ngày ấy vào sổ chung, rồi gấp thư Sen bỏ vào ngăn riêng. Một chuyến trở về cần được trả đủ; một lá thư không cần trở thành phụ lục của nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

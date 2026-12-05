@@ -14,3 +14,18 @@ export const CHUONG = {
     "Sáng thứ hai, Rêu tới quầy đúng ca đã nhận. Em đọc bản hiện hành, kiểm đầu nhận, hỏi người xem về một chữ khó đọc thay vì tự đoán. Qua cửa có thể thấy mái lớp ở xa, nơi nhóm môn vừa xong đã có người dọn lại cho việc khác. Em mở tập giấy mới mua ở nhà buổi tối, viết một bài tự luyện ngắn theo tài liệu được phép giữ. Hết giờ đã chọn, em gấp lại, đi ăn phần canh còn ấm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng thứ hai, Rêu tới quầy đúng ca đã nhận. Em đọc bản hiện hành, kiểm đầu nhận, hỏi người xem về một chữ khó đọc thay vì tự đoán. Qua cửa có thể thấy mái lớp ở xa, nơi nhóm môn vừa xong đã có người dọn lại cho việc khác. Em mở tập giấy mới mua ở nhà buổi tối, viết một bài tự luyện ngắn theo tài liệu được phép giữ. Hết giờ đã chọn, em gấp lại, đi ăn phần canh còn ấm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà, cô khâu xong viền rèm trong khoảng nắng còn sót. Đường cuối lệch nhẹ, nhìn từ cửa chẳng rõ. Miên cất kim trước khi nấu, để quả chặn đồng về chỗ cũ cạnh giấy may. Một đợt đo đã hết việc được trả, một bậc cửa đã có câu hỏi chính xác hơn, còn mùa nước chưa cho ai lời bảo đảm dài. Cô mở cửa gọi Du khi thấy anh đi qua mang bánh nóng. Lần này cô nhớ đặt sẵn muôi cạnh hai cái bát trước khi họ ngồi xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà, cô khâu xong viền rèm trong khoảng nắng còn sót. Đường cuối lệch nhẹ, nhìn từ cửa chẳng rõ. Miên cất kim trước khi nấu, để quả chặn đồng về chỗ cũ cạnh giấy may. Một đợt đo đã hết việc được trả, một bậc cửa đã có câu hỏi chính xác hơn, còn mùa nước chưa cho ai lời bảo đảm dài. Cô mở cửa gọi Du khi thấy anh đi qua mang bánh nóng. Lần này cô nhớ đặt sẵn muôi cạnh hai cái bát trước khi họ ngồi xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

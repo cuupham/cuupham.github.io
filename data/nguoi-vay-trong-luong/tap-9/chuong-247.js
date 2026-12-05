@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cô trả lời Sen bằng chuyện quán mới bán quả chua dưới Thềm Nâu. Phần công việc với Giền đã có thông báo riêng, không chen vào thư bác để nhờ giải quyết sau bàn giao. Cô viết mình đã giữ trọn một ngày nghỉ dù có tàu mắc ở trạm, và thấy lạ khi sáng dậy công việc vẫn đi được. Trên bàn còn chiếc áo chưa khâu xong. Miên lấy kim, vá thêm một đoạn đường sờn, nghe tiếng tàu chiều qua cửa rồi xa dần về phía cao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cô trả lời Sen bằng chuyện quán mới bán quả chua dưới Thềm Nâu. Phần công việc với Giền đã có thông báo riêng, không chen vào thư bác để nhờ giải quyết sau bàn giao. Cô viết mình đã giữ trọn một ngày nghỉ dù có tàu mắc ở trạm, và thấy lạ khi sáng dậy công việc vẫn đi được. Trên bàn còn chiếc áo chưa khâu xong. Miên lấy kim, vá thêm một đoạn đường sờn, nghe tiếng tàu chiều qua cửa rồi xa dần về phía cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

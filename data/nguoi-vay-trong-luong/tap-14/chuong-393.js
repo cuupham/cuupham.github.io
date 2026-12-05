@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ngày nghỉ kế, em quay lại câu còn thiếu, đọc chậm hơn mà vẫn phải sửa một chữ. Em muốn sau này học tiếp, muốn đủ tiền và thời gian cho việc ấy; mong muốn chưa biến thành đơn đã nộp. Em viết câu hỏi để lần tư vấn có ích, không xin Cành trả lời ngoài giờ riêng. Trưa đến, Rêu đóng tập, đi giúp bữa cơm. Qua mái nhà thấp, gió làm một chiếc lá khô xoay rồi nằm lại trên sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày nghỉ kế, em quay lại câu còn thiếu, đọc chậm hơn mà vẫn phải sửa một chữ. Em muốn sau này học tiếp, muốn đủ tiền và thời gian cho việc ấy; mong muốn chưa biến thành đơn đã nộp. Em viết câu hỏi để lần tư vấn có ích, không xin Cành trả lời ngoài giờ riêng. Trưa đến, Rêu đóng tập, đi giúp bữa cơm. Qua mái nhà thấp, gió làm một chiếc lá khô xoay rồi nằm lại trên sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

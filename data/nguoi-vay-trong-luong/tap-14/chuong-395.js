@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối ngày, người giữ sổ khóa tập kỳ hiện hành sau khi ghi đủ phần chi còn đến hạn; tập dự thảo kỳ kế đặt ở ngăn khác. Ngoài cửa, khách gửi thư xếp hàng theo giờ mới, một kiện dây được nhận bằng phiếu riêng. Rêu bàn giao rồi rời quầy, đem trang tự luyện chưa hỏi về nhà. Trên bảng tin có ngày phải trả lời, chưa có dấu kỳ mới đã được nhận. Người quét sàn nhấc hai chiếc khay lên, lau sạch bụi ở khoảng giữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối ngày, người giữ sổ khóa tập kỳ hiện hành sau khi ghi đủ phần chi còn đến hạn; tập dự thảo kỳ kế đặt ở ngăn khác. Ngoài cửa, khách gửi thư xếp hàng theo giờ mới, một kiện dây được nhận bằng phiếu riêng. Rêu bàn giao rồi rời quầy, đem trang tự luyện chưa hỏi về nhà. Trên bảng tin có ngày phải trả lời, chưa có dấu kỳ mới đã được nhận. Người quét sàn nhấc hai chiếc khay lên, lau sạch bụi ở khoảng giữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
