@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi về, cô dừng ở bậc cửa cho mắt quen tối, nhìn hai chậu cây khác nhau dưới mái. Cô không thấy phải sắp chúng thành một đường mới đẹp. Sen ở trên cao, cô ở dưới nền; giữa họ có chuyến thư phải chờ gió, có tiền đường và những người được trả để giữ việc. Miên lấy mảnh giấy tên hạt đặt cạnh lịch chợ. Cô còn muốn trồng thử, nhưng trước hết phải hỏi người biết đất trong chậu của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi về, cô dừng ở bậc cửa cho mắt quen tối, nhìn hai chậu cây khác nhau dưới mái. Cô không thấy phải sắp chúng thành một đường mới đẹp. Sen ở trên cao, cô ở dưới nền; giữa họ có chuyến thư phải chờ gió, có tiền đường và những người được trả để giữ việc. Miên lấy mảnh giấy tên hạt đặt cạnh lịch chợ. Cô còn muốn trồng thử, nhưng trước hết phải hỏi người biết đất trong chậu của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
