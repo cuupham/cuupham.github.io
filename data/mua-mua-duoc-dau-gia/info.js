@@ -1216,6 +1216,36 @@ export const STORY_INFO = {
         "soChuong": 155,
         "tieuDe": "Đủ phần đã nhận",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Câu hỏi từ bên kia",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Giá của một giờ để riêng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Ghế ở điểm nhận",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Hai phần dưới một mái",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Một chuyến không thành lịch dài",
+        "arc": "arc-06"
       }
     ]
   }
