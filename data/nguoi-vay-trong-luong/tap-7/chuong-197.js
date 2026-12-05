@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm trước ngày thử dự kiến, Kha ngủ được đủ. Sáng dậy cậu vẫn kiểm cơn ho, không lấy một đêm yên làm giấy khỏi bệnh. Thoa nghe lại, cho thực hiện đúng buổi nhỏ đã duyệt; Củ xác nhận sức khỏe của mình theo người kiểm riêng. Hạc hỏi lại cả hai có nhận bắt đầu sau kiểm cơ không. Câu hỏi không nhắc bao công đã bỏ. Kha đáp có, rồi chờ Củ trả lời. Giữa hai tiếng đồng ý có một khoảng im, đủ để người sau thật sự được chọn khác người trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm trước ngày thử dự kiến, Kha ngủ được đủ. Sáng dậy cậu vẫn kiểm cơn ho, không lấy một đêm yên làm giấy khỏi bệnh. Thoa nghe lại, cho thực hiện đúng buổi nhỏ đã duyệt; Củ xác nhận sức khỏe của mình theo người kiểm riêng. Hạc hỏi lại cả hai có nhận bắt đầu sau kiểm cơ không. Câu hỏi không nhắc bao công đã bỏ. Kha đáp có, rồi chờ Củ trả lời. Giữa hai tiếng đồng ý có một khoảng im, đủ để người sau thật sự được chọn khác người trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
