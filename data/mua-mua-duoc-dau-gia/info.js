@@ -121,6 +121,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 102–106, chương 126–130",
       "suKien": "Kho hoàn tất phần đóng nhỏ bằng chỗ làm bên trong; Đông trả giá giờ chờ khi bỏ phương án trước lệnh máy. Cha nhận tiền phần quả nhỏ thực giao, giữ riêng phần mất. Hai trạm giữ đối chiếu mới trong phạm vi nội bộ; rà ngày 106 không có trả nước, mở tuyến hay lượt rải mới."
+    },
+    {
+      "moc": "Ngày 107–111, chương 131–135",
+      "suKien": "Nguồn gió thường lệ mới ở Tây dẫn tới một đợt trao riêng phạm vi nội bộ hai trạm. Duyên đổi giờ đọc kiểm từ việc chép hình được hoãn; hai bên đối nguồn mới, bỏ giả định một hướng ổn định chung trong khoảng đã xét, chưa xác nhận cả mùa hay khoảng giữa."
+    },
+    {
+      "moc": "Ngày 112–116, chương 136–140",
+      "suKien": "An Kha xác nhận Đông trả một phần giờ chờ bằng khoản chuẩn bị chưa chi mới được chấp thuận, phần còn lại chưa trả; thông tin giữ riêng hai trạm. Tây dùng đường tìm nguồn thay hình hướng treo mặc định; cha con có bữa riêng đã hẹn. Rà ngày 116 chưa có trả nước, nguồn dòng nước, mở tuyến hay phân lượt mới."
     }
   ],
   "quanHe": [
@@ -1042,6 +1050,66 @@ export const STORY_INFO = {
         "id": "chuong-130",
         "soChuong": 130,
         "tieuDe": "Điều đã đổi trong mười ngày",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Ba lần đọc không thành một giờ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Khoảng giờ anh nhận",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Bức tường thiếu một hình",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Món để dành không có ngày gió",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Hai nơi không cùng một mũi tên",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Khoản chờ được trả một phần",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Chỗ treo dành cho đường tìm",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Đến lượt cha úp đĩa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Không mua thêm một khoảng trắng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Ngày rà có một nguồn mới",
         "arc": "arc-05"
       }
     ]
