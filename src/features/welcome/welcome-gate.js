@@ -32,8 +32,20 @@ export class WelcomeGate {
     this.#entering = false;
     this.library.hidden = true;
     this.#resetReveal();
+    this.#assignWelcomeImages();
     this.welcome.hidden = false;
     this.scene.play();
+  }
+
+  // Welcome art is fetched only when the gate actually shows (L1-P2-18):
+  // a #ve deep link or a failed module graph never requests the hero
+  // images. First-visit priority is kept: the images carry
+  // fetchpriority="high" and their sources are assigned before the scene
+  // starts, so the fetch begins the moment the welcome appears.
+  #assignWelcomeImages() {
+    for (const image of this.welcome.querySelectorAll('img[data-src]')) {
+      if (!image.getAttribute('src')) image.src = image.dataset.src;
+    }
   }
 
   async #enter() {

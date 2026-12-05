@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Khám phá 13 truyện với 2750 chương trên Tobirift. Tìm truyện theo tên và lọc theo trạng thái.">
+  <meta name="description" content="Khám phá 13 truyện với 2750 chương trên Tobirift. Tìm truyện theo tên và lọc theo thể loại, trạng thái.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tobirift">
   <meta property="og:title" content="Kho truyện — Tobirift">
-  <meta property="og:description" content="Khám phá 13 truyện với 2750 chương trên Tobirift. Tìm truyện theo tên và lọc theo trạng thái.">
+  <meta property="og:description" content="Khám phá 13 truyện với 2750 chương trên Tobirift. Tìm truyện theo tên và lọc theo thể loại, trạng thái.">
   <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -45,6 +45,19 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/stories.css">
   <script type="module" src="/src/pages/stories.js"></script>
+  <script>
+    // If the module graph fails, the page script never runs: show the retry
+    // message instead of leaving "Đang tải…" forever (L1-P1-13). The page
+    // script sets data-catalog-mounted once it has mounted or handled its
+    // own failure, which cancels this watchdog.
+    setTimeout(function () {
+      if (document.documentElement.dataset.catalogMounted) return;
+      var loading = document.getElementById('story-loading');
+      var error = document.getElementById('story-error');
+      if (loading) loading.hidden = true;
+      if (error) error.hidden = false;
+    }, 10000);
+  </script>
 </head>
 <body>
   <header class="site-header shell">
@@ -77,10 +90,18 @@
           <option value="hoan-thanh">Hoàn thành</option>
         </select>
       </label>
+      <label><span class="filter-label">Lọc theo thể loại</span>
+        <select id="loc-the-loai">
+          <option value="tat-ca">Tất cả thể loại</option>
+        </select>
+      </label>
     </div>
     <ul class="story-grid" id="story-grid"></ul>
     <div class="empty-note" id="story-loading">
       <p>Đang tải kho truyện…</p>
+    </div>
+    <div class="empty-note" id="story-error" hidden>
+      <p>Không tải được kho truyện. <button type="button" onclick="location.reload()">Thử tải lại</button></p>
     </div>
     <div class="empty-note" id="no-result" hidden>
       <p>Không tìm thấy truyện nào khớp với bộ lọc.</p>

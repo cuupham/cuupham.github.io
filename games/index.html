@@ -46,6 +46,19 @@
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <script type="module" src="/src/pages/games.js"></script>
+  <script>
+    // If the module graph fails, the page script never runs: show the retry
+    // message instead of leaving an empty list with hidden controls (L1-P1-13).
+    // The page script sets data-catalog-mounted once it has mounted or
+    // handled its own failure, which cancels this watchdog.
+    setTimeout(function () {
+      if (document.documentElement.dataset.catalogMounted) return;
+      var loading = document.getElementById('game-loading');
+      var error = document.getElementById('game-error');
+      if (loading) loading.hidden = true;
+      if (error) error.hidden = false;
+    }, 10000);
+  </script>
 </head>
 <body>
   <header class="site-header shell">
@@ -80,6 +93,10 @@
         </label>
       </div>
       <p class="game-library-results" role="status"></p>
+    </div>
+    <p id="game-loading">Đang tải thư viện game…</p>
+    <div id="game-error" hidden>
+      <p>Không tải được thư viện game. <button type="button" onclick="location.reload()">Thử tải lại</button></p>
     </div>
     <ul class="game-list"></ul>
   </main>
