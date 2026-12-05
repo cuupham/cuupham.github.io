@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lưu nhờ báo đã nhận kết quả, không xin kể rộng. Ngoài hiên, một người thợ khác đang mài đục cho việc nhà thường. Tiếng đá đi chậm, có lúc dừng để chấm nước. Lưu nghe nó qua cánh cửa mở, nghĩ tới dụng cụ đã được trả từ lâu nhưng thời gian mất việc chưa được trả. Bản sửa nằm yên cạnh dấu cũ; lần này, nó thật sự có hiệu lực."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch327.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm tám mươi, tờ riêng của người thợ đã từng được đối với hai dấu còn nợ, người nhận mở buổi đọc kết quả theo lịch ông tự thuận sau khi xong cánh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch327-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

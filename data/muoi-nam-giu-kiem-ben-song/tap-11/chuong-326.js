@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đêm ấy, Kha xếp bản báo dưới tờ chỉ lịch. Trong túi tiền còn một phần ăn và công đã tính, không còn khoản cấp của buổi sáng trước. Ông hỏi chỗ nghỉ có thể đổi sang bữa thường rẻ hơn từ ngày mai, nhận câu trả lời rồi nằm xuống. Sự im lặng ông từng giữ đã có người chịu giá từ lâu; hôm nay, một phần giá bắt đầu nằm đúng trong đời ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm bảy mươi bảy, đầu dây túi tiền sờn ra dưới ngón cái Kha, bản tạm ngừng nhiệm vụ và khoản cấp tới chỗ nghỉ, kèm lịch để ông trả lời về việc tiết lộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

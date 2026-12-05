@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống trên bến không có tiếng gọi người thợ mang giấy trở lại. Một tuyến thu đã dừng bằng lệnh có nơi nhận, một người hộ vệ đã nói và phải chịu hỏi, một món công đã được trả để người làm được đi. Lưu nhìn bát rỗng được cất khỏi bàn. Hôm nay, giữ kiếm có cả việc để người khác mang dụng cụ về làm phần đời của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm tám mươi chín, mùi cơm mới tới trước tiếng người mang báo, Lưu nhờ đặt bì lên chỗ khô, đợi người chăm kê bát xong mới nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

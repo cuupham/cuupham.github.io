@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy, bản yêu cầu ra khỏi mái chăm khi ca giúp chưa hết. Lưu nhờ kê lại bát nước, để người mang đi đúng giờ. Một đường tiền đã đủ rõ để gọi đúng tên; phía trước còn những người phải chịu hỏi vì nó, và một cửa đập cần được hỏi bằng giấy của chính nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm tám mươi ba, người giữ kho chặn bàn tay định lật sang trang kế, quyền đối chỉ cho mở phần xuất gắn với khoản đã nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
