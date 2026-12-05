@@ -2679,6 +2679,36 @@ export const STORY_INFO = {
       "soChuong": 370,
       "tieuDe": "Ngày hết kỳ vẫn thuộc về người giữ chỗ",
       "arc": "arc-13"
+    },
+    {
+      "id": "chuong-371",
+      "soChuong": 371,
+      "tieuDe": "Một lối đi phải có người trả lời",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-372",
+      "soChuong": 372,
+      "tieuDe": "Mép bậc trả lại một câu hỏi",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-373",
+      "soChuong": 373,
+      "tieuDe": "Chỗ sửa không mua luôn giờ của chủ lối",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-374",
+      "soChuong": 374,
+      "tieuDe": "Vật mang không được che chân người sau",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-375",
+      "soChuong": 375,
+      "tieuDe": "Gói giấy tới nơi trước một ca mới",
+      "arc": "arc-13"
     }
   ]
 }
