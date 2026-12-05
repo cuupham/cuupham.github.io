@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cậu nhờ gửi lời thuận các điều kiện của Lộc. Cuối thư chỉ thêm một câu hỏi về nơi nhận tiền công, để người được mời khỏi phải xin phần đã hứa khi tới cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch241.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm mười bốn, lời Lộc tới qua đúng đường đã chuyển, Vạn đọc cho Lưu nghe lúc người thay ca còn đứng bên bàn: người thợ thuận nói chuyện, nhưng chưa thuận rời cửa hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch241-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

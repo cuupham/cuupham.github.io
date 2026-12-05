@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cậu không biết điều ấy nói gì về ai có quyền kế vị. Cậu chỉ biết hôm nay đã có đủ tên người gửi để thôi nói bóng gió về hai bàn tay vô hình. Tờ trả lời sẽ mang tên cậu; cái giá đầu tiên của việc không nhận một phía là phải đứng được sau câu mình nói với cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch247.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm hai mươi chín, người đại diện hỏi ngay khi ngồi xuống, bên Tuyên đã được xem phần nào, mang theo văn thư bổ sung xác nhận bên từng chào tiền sao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch247-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
