@@ -54,11 +54,15 @@
   padding: 0;
   list-style: none;
 }
-@media (min-width: 48rem) { .story-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 80rem) { .story-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 64rem) { .story-grid { grid-template-columns: repeat(2, 1fr); } }
+
 
 .story-card {
-  grid-template-columns: var(--cover-thumb-width) minmax(0, 1fr);
+  position: relative;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1rem;
+  align-items: stretch;
   border-radius: var(--story-card-radius);
   border-color: var(--story-card-line);
   box-shadow: var(--story-card-shadow);
@@ -112,7 +116,7 @@
   display: block;
 }
 @media (max-width: 47.99rem) {
-  .story-card { grid-template-columns: var(--cover-thumb-width-narrow) minmax(0, 1fr); }
+  .story-card { grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; }
 }
 /* Bìa riêng theo id truyện: mỗi truyện chỉ gán 3 biến màu (token đã có ở
    base.css); gradient navy → pastel + pattern chấm render chung ở .story-cover. */
@@ -147,45 +151,71 @@
   --cover-to: var(--cover-trinh-tham-bi-an-to);
 }
 .story-card-body {
-  display: grid;
-  grid-template-rows: minmax(3.125rem, auto) auto auto 1fr auto auto;
-  align-items: start;
-  gap: var(--space-1);
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
   min-width: 0;
-  padding: var(--space-3) var(--space-2);
 }
-.story-card-body h2 { margin: 0; font-size: 1.25rem; line-height: 1.25; overflow-wrap: anywhere; }
+.story-card-body h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  min-height: 2.6em;
+}
+.story-card-link {
+  color: inherit;
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+/* One real link: native keyboard/open-in-new-tab behavior across the card. */
+.story-card-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.story-card:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
+.story-card-link:focus-visible { outline: none; }
+.story-card:hover .story-card-link { text-decoration: underline; text-underline-offset: .2em; }
 .story-card-body .tom-tat {
   margin: 0;
   color: var(--muted);
+  font-size: var(--font-sm);
+  line-height: 1.5;
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-  line-clamp: 3;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
   overflow: hidden;
 }
-.story-card-cover { position: relative; align-self: start; overflow: hidden; border-start-start-radius: inherit; }
-.story-card-cover > .story-cover { border-end-end-radius: var(--story-button-radius); }
+.story-card-cover { position: relative; align-self: start; overflow: hidden; border-radius: .75rem; }
+.story-card-cover > .story-cover { width: 100%; aspect-ratio: 2 / 3; }
 .story-card-cover > .badge {
   position: absolute;
-  top: var(--space-1);
-  inset-inline-start: var(--space-1);
-  max-width: calc(100% - var(--space-2));
+  bottom: .5rem;
+  inset-inline-start: .5rem;
+  max-width: calc(100% - 1rem);
+  font-size: .75rem;
 }
-.genre-chip {
-  display: inline-flex;
-  align-items: center;
-  align-self: start;
-  width: fit-content;
-  padding: var(--space-xs) var(--space-1);
-  border-radius: var(--radius-pill);
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: var(--font-xs);
-  font-weight: 600;
+/* A typographic edition cover, including when artwork fails to load. */
+.story-card-cover .story-cover {
+  background-image: linear-gradient(145deg, var(--cover-from), var(--cover-via) 75%, var(--cover-to));
+  background-size: 100% 100%;
+  text-shadow: none;
+  font-size: 3rem;
 }
-.story-meta { margin: 0; color: var(--muted); font-size: var(--font-sm); }
-.story-card-body .button { border-radius: var(--story-button-radius); display: inline-flex; align-items: center; text-decoration: none; justify-self: start; align-self: end; }
+.story-card-cover .story-cover > span { border: 1px solid #ffffff66; padding: .15em .3em; }
+.genre-chip { color: var(--muted); font-size: var(--font-sm); line-height: 1.4; }
+.story-card-facts { margin-top: auto; display: grid; gap: .125rem; }
+.story-meta { margin: 0; color: var(--ink); font-size: var(--font-sm); }
+.story-card-facts .release-date { font-size: .8125rem; }
+@media (max-width: 47.99rem) {
+  .story-card-body { gap: .375rem; }
+  .story-card-body h2 { font-size: 1rem; }
+  .story-card-body .tom-tat { display: none; }
+  .story-card-cover > .badge { inset-inline-start: .25rem; bottom: .25rem; max-width: calc(100% - .5rem); padding-inline: .375rem; }
+  .story-card-facts .release-date { font-size: .75rem; }
+}
 
 .badge {
   display: inline-block;

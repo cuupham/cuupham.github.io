@@ -21,7 +21,7 @@ for (const [name, path] of Object.entries(paths)) {
       const cards = page.locator(`${config.list} > li`);
       await expect(cards).toHaveCount(expected.length);
       expect(await cards.evaluateAll(items => items.map(item => item.dataset.itemId))).toEqual(expected.map(item => item.id));
-      await expect(cards.locator('.release-date')).toHaveText(expected.map(item => formatReleaseDate(config.date(item))));
+      await expect(cards.locator('.release-date')).toHaveText(expected.map(item => name === 'stories' ? formatReleaseDate(config.date(item)).split(' · ')[0] : formatReleaseDate(config.date(item))));
       for (const item of expected) await expect(cards.locator(`time[datetime="${config.date(item)}"]`).first()).toBeVisible();
       const nav = page.getByRole('navigation', { name: `Phân trang ${config.label}` });
       await expect(nav.locator('[aria-current="page"]')).toHaveText(String(number));
@@ -79,6 +79,21 @@ for (const [name, path] of Object.entries(paths)) {
       }
       const rects = await page.locator('main ul > li').evaluateAll(items => items.map(item => { const r = item.getBoundingClientRect(); return { x:r.x, y:r.y, width:r.width, height:r.height }; }));
       for (const rect of rects) expect(rect.width).toBeGreaterThan(100);
+      if (name === 'stories') {
+        expect(new Set(rects.map(r => r.height)).size).toBe(1);
+        expect(new Set(rects.map(r => r.x)).size).toBe(width === 390 ? 1 : 2);
+        for (const card of await page.locator('.story-card').all()) {
+          const geometry = await card.evaluate(c => {
+            const cover = c.querySelector('.story-card-cover').getBoundingClientRect();
+            const facts = c.querySelector('.story-card-facts').getBoundingClientRect();
+            return { ratio: cover.width / cover.height, bottom: cover.bottom - facts.bottom };
+          });
+          expect(geometry.ratio).toBeCloseTo(2 / 3, 2);
+          expect(Math.abs(geometry.bottom)).toBeLessThanOrEqual(1);
+          await expect(card.locator('a')).toHaveCount(1);
+          await expect(card.locator('.button')).toHaveCount(0);
+        }
+      }
       mkdirSync(evidence, { recursive: true });
       await page.screenshot({ path: resolve(evidence, `${name}-${width}-${theme}.png`), fullPage: true });
       await nav.getByLabel('Trang sau').click();
@@ -113,10 +128,11 @@ for (const theme of ['light', 'dark']) {
       const badge = card.querySelector('.badge');
       const style = getComputedStyle(badge);
       const rect = card.getBoundingClientRect();
-      const button = card.querySelector('.button').getBoundingClientRect();
+      const facts = card.querySelector('.story-card-facts').getBoundingClientRect();
+      const cover = card.querySelector('.story-card-cover').getBoundingClientRect();
       return { className: badge.className, bg: style.backgroundColor, ink: style.color,
         radius: parseFloat(getComputedStyle(card).borderTopLeftRadius),
-        overflow: getComputedStyle(card).overflow, y: rect.y, buttonBottom: button.bottom,
+        overflow: getComputedStyle(card).overflow, y: rect.y, height: rect.height, factsBottom: facts.bottom, coverBottom: cover.bottom,
         genre: getComputedStyle(card.querySelector('.genre-chip')).backgroundColor,
         href: card.querySelector('a').getAttribute('href') };
     }));
@@ -124,8 +140,10 @@ for (const theme of ['light', 'dark']) {
       expect(card.radius).toBeGreaterThanOrEqual(20);
       expect(card.overflow).toBe('hidden');
       expect(card.bg).not.toBe(card.genre);
+      expect(Math.abs(card.factsBottom - card.coverBottom)).toBeLessThanOrEqual(1);
       for (const peer of catalog.filter(peer => Math.abs(peer.y - card.y) < 1)) {
-        expect(Math.abs(peer.buttonBottom - card.buttonBottom)).toBeLessThanOrEqual(1);
+        expect(Math.abs(peer.factsBottom - card.factsBottom)).toBeLessThanOrEqual(1);
+        expect(Math.abs(peer.height - card.height)).toBeLessThanOrEqual(1);
       }
     }
     const ratios = await page.evaluate(() => {
@@ -158,3 +176,27 @@ for (const theme of ['light', 'dark']) {
     }
   });
 }
+
+
+test('story cards: whole surface and native keyboard link, intentional failed-cover fallback', async ({ page }) => {
+  await page.goto('/truyen/');
+  const card = page.locator('.story-card').first();
+  const href = await card.locator('a').getAttribute('href');
+  const bounds = await card.boundingBox();
+  // The lower right corner is outside the text link and the cover.
+  await page.mouse.click(bounds.x + bounds.width - 8, bounds.y + bounds.height - 8);
+  await expect(page).toHaveURL(url => url.pathname === href);
+  await page.goBack();
+  await card.locator('a').focus();
+  await expect(card.locator('a')).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(url => url.pathname === href);
+  await page.route('**/assets/images/covers/**', route => route.abort());
+  await page.goto('/truyen/');
+  const art = page.locator('.story-card-cover img').first();
+  await art.evaluate(img => img.dispatchEvent(new Event('error')));
+  await expect(art).toBeHidden();
+  const fallback = art.locator('..').locator('span');
+  await expect(fallback).toBeVisible();
+  await expect(fallback).toHaveAttribute('aria-label', /Bìa truyện/);
+});
