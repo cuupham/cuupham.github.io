@@ -19,3 +19,18 @@ export const CHUONG = {
     "“Con cũng đang học cách làm lại thôi,” cô nói. Câu ấy khiến mắt cô nóng lên, nhưng không phải vì xấu hổ. Trên bàn, bản giao việc còn mở. Hân lưu cuộc trao đổi, đặt tên thư mục theo khách hàng rồi gập máy. Sáng mai cô sẽ đọc góp ý. Cô không cần thức cả đêm để làm trước phần chưa ai thống nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân soạn câu từ chối, xóa rồi viết lại, không muốn biến thư thành một bài giảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -19,3 +19,18 @@ export const CHUONG = {
     "Cuối chiều, cô mang chiếc phong bì rỗng trở lại ngăn giấy tờ. Ngoài bì còn một chữ “bảo hành” đã nhòe. Hân lật mặt trắng lên, ghi “tiền phòng đã trả”, rồi cất biên nhận vào cùng. Cô vẫn cần một khách hàng nữa. Lần này, cô biết mình định hỏi ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân lấy hai phong bì cũ, chia phần tiền ăn uống và tiền đi lại vào từng phong bì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

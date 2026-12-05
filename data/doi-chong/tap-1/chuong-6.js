@@ -20,3 +20,18 @@ export const CHUONG = {
     "Trước khi nằm xuống, Hân đặt báo thức trên chiếc điện thoại vừa lấy khỏi ngăn kéo. Cô không mở cuộc trò chuyện. Trong bóng tối, tiếng quạt vẫn khô khốc mỗi lần quay sang trái. Cô kéo chiếc gối khỏi chỗ tường ẩm, nằm nghiêng và để ngày thứ Sáu kết thúc ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân xới một bát cơm, cắt quả trứng luộc làm đôi rồi ngồi ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
