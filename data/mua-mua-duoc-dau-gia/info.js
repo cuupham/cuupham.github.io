@@ -129,6 +129,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 112–116, chương 136–140",
       "suKien": "An Kha xác nhận Đông trả một phần giờ chờ bằng khoản chuẩn bị chưa chi mới được chấp thuận, phần còn lại chưa trả; thông tin giữ riêng hai trạm. Tây dùng đường tìm nguồn thay hình hướng treo mặc định; cha con có bữa riêng đã hẹn. Rà ngày 116 chưa có trả nước, nguồn dòng nước, mở tuyến hay phân lượt mới."
+    },
+    {
+      "moc": "Ngày 117–121, chương 141–145",
+      "suKien": "Kho thử rồi làm thật lượt đóng nhỏ bằng từng miếng bọc; trả đủ công mới từ nguồn riêng của lô, phần chưa đóng còn ở chủ hàng. Đông bỏ một ứng viên mới vì điều kiện gió không đạt, trả công chuẩn bị mới theo nguồn được nhận; nợ giờ chờ cũ còn riêng, tin chỉ giữ giữa hai trạm."
     }
   ],
   "quanHe": [
@@ -1110,6 +1114,36 @@ export const STORY_INFO = {
         "id": "chuong-140",
         "soChuong": 140,
         "tieuDe": "Ngày rà có một nguồn mới",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Cuộn giấy chưa được mở",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Từng miếng vừa tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Người cuối cùng rời bàn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Một lượt không đi tới máy",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Tiền cho việc đã dừng",
         "arc": "arc-05"
       }
     ]
