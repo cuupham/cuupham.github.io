@@ -14,3 +14,18 @@ export const CHUONG = {
     "Vật ấy nặng trong tay, không truyền cho cô một sức mạnh hay lời chỉ đường. Kha đã sống rồi mất; những bến còn xa có người đang sống để hỏi, trả lời, từ chối và làm tiếp bằng phần sức của họ. Miên mở cửa nhìn hai chậu mầm, không biết năm nay sẽ có bao nhiêu lá. Lịch buổi xem lại còn ở chỗ của nó, ngày nghỉ kế bên vẫn trắng. Cô quay vào ăn trước khi rau nguội, để ngọn đèn ngoài hiên soi mảnh ngõ nhỏ dẫn về căn nhà mình tự chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vật ấy nặng trong tay, không truyền cho cô một sức mạnh hay lời chỉ đường. Kha đã sống rồi mất; những bến còn xa có người đang sống để hỏi, trả lời, từ chối và làm tiếp bằng phần sức của họ. Miên mở cửa nhìn hai chậu mầm, không biết năm nay sẽ có bao nhiêu lá. Lịch buổi xem lại còn ở chỗ của nó, ngày nghỉ kế bên vẫn trắng. Cô quay vào ăn trước khi rau nguội, để ngọn đèn ngoài hiên soi mảnh ngõ nhỏ dẫn về căn nhà mình tự chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

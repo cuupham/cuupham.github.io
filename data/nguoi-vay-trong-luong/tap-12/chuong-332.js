@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ở bàn mình, Miên nhận thư Sen bằng nét chữ ngắn, bác chọn món cá kho và nhắc cứ mua ít. Cô bật cười vì bác luôn viết như thể mỗi chuyến thăm cô đem theo cả chợ. Bên bán chỗ còn hạn giữ giá tới chiều hôm sau; cô đặt thư cạnh bảng giờ để sáng làm nốt. Tờ tư vấn của Rêu không ở trên bàn cô. Có những điều cô chỉ nghe cùng người khác rồi để họ mang về, trong khi phần ngày của mình đủ cho một túi vải và một bữa cơm đang hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở bàn mình, Miên nhận thư Sen bằng nét chữ ngắn, bác chọn món cá kho và nhắc cứ mua ít. Cô bật cười vì bác luôn viết như thể mỗi chuyến thăm cô đem theo cả chợ. Bên bán chỗ còn hạn giữ giá tới chiều hôm sau; cô đặt thư cạnh bảng giờ để sáng làm nốt. Tờ tư vấn của Rêu không ở trên bàn cô. Có những điều cô chỉ nghe cùng người khác rồi để họ mang về, trong khi phần ngày của mình đủ cho một túi vải và một bữa cơm đang hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

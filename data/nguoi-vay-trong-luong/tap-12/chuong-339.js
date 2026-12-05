@@ -14,3 +14,18 @@ export const CHUONG = {
     "Du thấy hoa lúc mang rau tới, bảo màu ấy làm căn phòng sáng hơn. Miên nhận lời rồi chỉ anh nhìn mầm thứ hai vừa ló dưới lớp đất. Họ không nhổ lên xem rễ để chứng minh cây đang sống khỏe, cũng không đoán từ hai mầm rằng cả mùa sẽ tốt. Cô tưới theo hướng dẫn đã hỏi, để bình xuống ngoài mép bàn. Trước lúc ăn, cô cất tờ lịch buổi giới thiệu vào chỗ giấy công khai. Ngày không đi vẫn là ngày cô đã chọn, có hoa, có bữa cơm và khoảng yên đủ để nhớ một người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch339.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du thấy hoa lúc mang rau tới, bảo màu ấy làm căn phòng sáng hơn. Miên nhận lời rồi chỉ anh nhìn mầm thứ hai vừa ló dưới lớp đất. Họ không nhổ lên xem rễ để chứng minh cây đang sống khỏe, cũng không đoán từ hai mầm rằng cả mùa sẽ tốt. Cô tưới theo hướng dẫn đã hỏi, để bình xuống ngoài mép bàn. Trước lúc ăn, cô cất tờ lịch buổi giới thiệu vào chỗ giấy công khai. Ngày không đi vẫn là ngày cô đã chọn, có hoa, có bữa cơm và khoảng yên đủ để nhớ một người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch339-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

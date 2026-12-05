@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiếc chặn giấy vẫn trên bàn, cây nhỏ có một chiếc lá mới mở trong những ngày cô đi. Miên tắm, ngủ hết buổi chiều đã chừa, tối mới gặp Du theo lời hẹn. Cô đưa anh ít bánh Sen gửi, kể bác chê cô kho cá nhạt rồi vẫn ăn thêm. Họ mở gói hạt, đọc chữ bác viết tên giống ở mép giấy. Ngoài cửa có tiếng người trở về sau ca, đường bổ sung vẫn chưa mở kỳ mới. Cô không ra hỏi, chỉ tìm một chiếc đĩa khô để đặt hạt tới ngày muốn gieo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc chặn giấy vẫn trên bàn, cây nhỏ có một chiếc lá mới mở trong những ngày cô đi. Miên tắm, ngủ hết buổi chiều đã chừa, tối mới gặp Du theo lời hẹn. Cô đưa anh ít bánh Sen gửi, kể bác chê cô kho cá nhạt rồi vẫn ăn thêm. Họ mở gói hạt, đọc chữ bác viết tên giống ở mép giấy. Ngoài cửa có tiếng người trở về sau ca, đường bổ sung vẫn chưa mở kỳ mới. Cô không ra hỏi, chỉ tìm một chiếc đĩa khô để đặt hạt tới ngày muốn gieo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
