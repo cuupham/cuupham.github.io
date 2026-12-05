@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, thư người nhận văn bản tới: nơi xét đồng ý xem cách tổ chức buổi đối có người đại diện, yêu cầu bản khả năng chuyển cụ thể, chưa rút giấy tìm hay cho khỏi có mặt. Lưu nhờ giữ tiền thuê người giúp nếu phải đi, không tiêu phần ấy vào bữa mừng. Ngoài cửa, tấm bảng mới đã được tháo vào vì hết giờ. Miên tự khóa sổ rồi ra bến nghe nước một quãng trước khi về. Mái chăm đã mở thật, vừa đủ nhỏ để cô vẫn có một con đường ra khỏi nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên tự treo bảng, chỉ ghi chăm ban ngày, hai chỗ, giờ Đào khám và nơi chuyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
