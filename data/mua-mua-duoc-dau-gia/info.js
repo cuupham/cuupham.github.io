@@ -2739,6 +2739,36 @@ export const STORY_INFO = {
       "soChuong": 380,
       "tieuDe": "Kỳ giữ mới không mở lại nền thấp",
       "arc": "arc-13"
+    },
+    {
+      "id": "chuong-381",
+      "soChuong": 381,
+      "tieuDe": "Khoản giờ không nằm trong cuộn bọc",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-382",
+      "soChuong": 382,
+      "tieuDe": "Ống hút không cần một người đứng dưới",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-383",
+      "soChuong": 383,
+      "tieuDe": "Chỗ của tám chiếc bình",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-384",
+      "soChuong": 384,
+      "tieuDe": "Người thay nhìn thấy bình đầy",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-385",
+      "soChuong": 385,
+      "tieuDe": "Ca mưa được nhận trước tiếng mái",
+      "arc": "arc-13"
     }
   ]
 }
