@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi tắt đèn, Lưu nhờ để riêng câu hỏi về lớp kê. Đêm nay chiếc hòm đã có người giữ, người đọc đã được trả công và một bữa cơm đã ăn trọn. Cậu chưa có thanh kiếm, nhưng không còn phải bắt mọi người cùng đứng trong khoảng rỗng ấy để chứng rằng họ vẫn ở bên mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trời vừa tối ngày bốn trăm năm mươi, Hực đặt bát cơm xuống cạnh chiếc ghế trống, hỏi Lưu có muốn đợi Miên không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

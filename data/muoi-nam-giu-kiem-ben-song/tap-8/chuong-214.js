@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lưu nhận một báo ngắn rằng yêu cầu giữ mục vẫn đang xét. Cậu cất nó sau khi nghe, không gọi Miên trở lại. Trên ghế còn một sợi chỉ từ gói vải; cậu nhờ để nguyên tới lúc quét phòng, thấy buổi chiều vừa qua không cần biến thành món nợ mới của ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm ba mươi mốt, Miên rửa chiếc bát nhỏ hai lần mới nhận ra mình đã rửa xong, giữ buổi học với Đào thay vì nhận thêm một ca trông quen.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

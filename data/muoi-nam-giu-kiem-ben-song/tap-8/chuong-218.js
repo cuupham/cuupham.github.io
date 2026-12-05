@@ -30,3 +30,18 @@ export const CHUONG = {
     "Họ uống trà mới pha bằng hai tay không bận việc. Miên về trước ca chăm tối, để cậu tự nhờ người giúp cất giấy. Khoản công hụt và lượt theo dõi tay còn đó; bản vẽ cũng còn, không cần nét mực của cậu để chiếc hòm ở đầu kia được mở đúng ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm bốn mươi bốn, tách trà nguội để lại vòng đục trên bàn, nét mực trong tay Lưu đứt ngang ở chữ đai, tê chạy tới ngón út phải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
