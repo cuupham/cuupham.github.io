@@ -21,7 +21,7 @@ export const CHUONG = {
     "Có lúc cô định hỏi mầm thế nào. Rồi cô hỏi đúng câu ấy, để cha có thể trả lời hoặc không. Ông bảo bữa này ông chưa muốn kể chuyện cây. Nghi gật, không rút từ sự yên giọng của ông ra một ngày khỏe mạnh mới cho khu vườn.",
     "Ông hỏi công việc riêng cô bán có đủ ăn không. Cô nói đủ phần sống đã tách từ đơn vừa xong, chưa có khách đặt tiếp. Câu nói nghe nghèo hơn số tiền cô đã nhận, nhưng không buộc cô phải giấu chi phí hay hứa một tháng sau chưa tới.",
     "“Con sẽ tìm việc khác,” cô nói.",
-    "“Bao giờ có thì kể. Đừng kể như có rồi để ba khỏi hỏi.”",
+    "“Bao giờ có thì kể. Đừng kể như có rồi để cha khỏi hỏi.”",
     "Nghi cười. Lần này cô không thấy bị chặn lời. Cha vẫn có thể lo khi chưa có việc tiếp, cũng như cô vẫn có thể tiếc hai khoảng giờ đã mất; tình thương không cần sửa sự thật cho bữa ăn dễ nuốt hơn.",
     "Ăn xong, cô nhận rửa phần bát mình vừa dùng sau khi hỏi. Cha giữ phần việc còn lại theo ý ông. Không ai nhắc một lịch chăm nom mới; thời gian hai người nhận cho cuộc gặp này sắp hết, ngày mai mỗi người có việc riêng chưa cần quyết ở đây.",
     "Nghi lau tay rồi mới lấy túi trên ghế. Trang kết quả vẫn nằm nguyên trong đó, không có lời cha nào được chép vào làm chứng cho cô. Ông tiễn cô bằng lời hỏi đã cầm đủ đồ chưa, không bằng lời hứa một lần sau.",
