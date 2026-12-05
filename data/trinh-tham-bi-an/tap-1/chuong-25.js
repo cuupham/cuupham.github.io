@@ -25,3 +25,18 @@ export const CHUONG = {
     "An dừng ở chiếu nghỉ, nghe tiếng học sinh từ con hẻm bên cạnh. Từ ngày Mai mất, mùa mưa đã qua thêm nhiều đợt, hồ sơ đi qua nhiều bàn. Những cánh cửa phía trước sẽ mở theo lịch của cơ quan tiếp nhận, người có trách nhiệm sẽ được hỏi bằng những câu cô không chọn thay họ. Cô cất bản bàn giao vào túi, đi xuống. Lần này khoảng trống trên bàn là dấu một phần việc đã được chuyển đúng nơi, không phải chỗ dành cho một bí mật mới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng kiểm danh mục chuyển hồ sơ, máy đóng ghim kẹt ở bộ cuối. Người thư ký lấy đinh ra, vuốt lại mép giấy rồi làm từ đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

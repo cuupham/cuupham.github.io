@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối ấy, An đổi sơ đồ. Giữa tài khoản cá nhân và Kiệt đã xuất hiện Bảo, nhưng mũi tên chưa được tô thành đường tiền của khoản tám mươi sáu triệu bốn. Đường ấy vẫn chỉ là chỉ dẫn dự kiến, bị chặn ở nhà cung cấp. Bên cạnh, cô mở một ô cho hai lần Đạt nói đã nhận trước đó. Nếu có tiền thực sự qua tay anh, nó phải có ngày, nguồn và đích riêng. Người sống nhận hộ tên người chết đã có mặt; câu hỏi tiếp theo là anh từng chuyển những gì cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đạt đặt hợp đồng thuê nhà sang một bên, lấy điện thoại ra nhưng không mở ngay. Trong túi máy có một mảnh giấy gấp tư, ghi số tiền tám mươi sáu triệu bốn và hai dòng ngắn bên dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
