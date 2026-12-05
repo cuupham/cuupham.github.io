@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà, Miên ngồi chiếc ghế riêng, xoa đầu ngón tay còn vương mùi gỗ. Chậu bên cửa sổ có một lá bị nắng làm quăn, cô xoay nhẹ chậu rồi thôi, muốn xem vài ngày chứ chưa đổi mọi thứ trong một chiều. Ghế của Sen chưa tới bến, chưa thành món đồ bác dùng. Nhưng ở hàng mộc đã có vật thật mang đúng kích thước bác chọn, và cô có thể kể điều ấy trong thư mà không phải hứa thêm. Cô lấy giấy, viết bắt đầu bằng chuyện gỗ thơm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà, Miên ngồi chiếc ghế riêng, xoa đầu ngón tay còn vương mùi gỗ. Chậu bên cửa sổ có một lá bị nắng làm quăn, cô xoay nhẹ chậu rồi thôi, muốn xem vài ngày chứ chưa đổi mọi thứ trong một chiều. Ghế của Sen chưa tới bến, chưa thành món đồ bác dùng. Nhưng ở hàng mộc đã có vật thật mang đúng kích thước bác chọn, và cô có thể kể điều ấy trong thư mà không phải hứa thêm. Cô lấy giấy, viết bắt đầu bằng chuyện gỗ thơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

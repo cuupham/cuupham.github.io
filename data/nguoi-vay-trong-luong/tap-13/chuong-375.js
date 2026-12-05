@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về tới nhà, Rêu thấy bữa tối đã chờ, cất giấy trước khi rửa tay. Trên lịch em đánh dấu buổi hướng dẫn cho đánh giá cuối sắp được công bố, bên cạnh những buổi nghỉ còn nguyên. Dậu ở một con ngõ khác cũng đóng hộp bút sau giờ luyện đã định, mang áo phơi vào. Con đường học của chị chưa trùng con đường em, dù hôm nay hai người cùng đi qua một cổng. Ngoài sân, gió lật góc tấm khăn phủ. Rêu lấy viên đá chặn lại, quay vào ăn khi canh còn nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về tới nhà, Rêu thấy bữa tối đã chờ, cất giấy trước khi rửa tay. Trên lịch em đánh dấu buổi hướng dẫn cho đánh giá cuối sắp được công bố, bên cạnh những buổi nghỉ còn nguyên. Dậu ở một con ngõ khác cũng đóng hộp bút sau giờ luyện đã định, mang áo phơi vào. Con đường học của chị chưa trùng con đường em, dù hôm nay hai người cùng đi qua một cổng. Ngoài sân, gió lật góc tấm khăn phủ. Rêu lấy viên đá chặn lại, quay vào ăn khi canh còn nóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

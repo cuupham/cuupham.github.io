@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối đó Nôm cất biên nhận chuyến hàng thường vào sổ cửa tiệm. Cơi thu sợi trước sương, đứa con đứng giữ giỏ nghiêng. Dưới mái quầy, hai tờ thông báo kỳ hiện tại và phương án kỳ sau được đặt cách nhau đủ để nhìn hết mốc. Những người trực đã nhận phần ca trong hạn còn lại. Gần chỗ cửa vừa sửa, một vệt gỗ sáng chưa sẫm theo mưa. Ngày mai sẽ còn việc phải hỏi; đêm nay thanh nẹp đã khô keo, sân phơi không có vật của ai đặt nhờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối đó Nôm cất biên nhận chuyến hàng thường vào sổ cửa tiệm. Cơi thu sợi trước sương, đứa con đứng giữ giỏ nghiêng. Dưới mái quầy, hai tờ thông báo kỳ hiện tại và phương án kỳ sau được đặt cách nhau đủ để nhìn hết mốc. Những người trực đã nhận phần ca trong hạn còn lại. Gần chỗ cửa vừa sửa, một vệt gỗ sáng chưa sẫm theo mưa. Ngày mai sẽ còn việc phải hỏi; đêm nay thanh nẹp đã khô keo, sân phơi không có vật của ai đặt nhờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

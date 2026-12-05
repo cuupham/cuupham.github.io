@@ -14,3 +14,18 @@ export const CHUONG = {
     "Rêu về trước giờ ăn, đặt tờ giới thiệu được phép lấy cạnh túi sách rồi rửa tay. Trong trí em, mối ghép gỗ vẫn rõ hơn những lời quảng bá từng nghe từ đề nghị ban đầu. Nó không giữ một hòn đảo nào trên bàn, nhưng em đã thấy nó bằng mắt, trong một căn phòng có lối ra không bị che. Em kể chuyện ấy với người nhà, không lấy thành tích mình có dự buổi xem ghi vào bài học. Đêm xuống, ở nhà Miên chiếc gối mới còn chờ khâu kín một cạnh trên ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rêu về trước giờ ăn, đặt tờ giới thiệu được phép lấy cạnh túi sách rồi rửa tay. Trong trí em, mối ghép gỗ vẫn rõ hơn những lời quảng bá từng nghe từ đề nghị ban đầu. Nó không giữ một hòn đảo nào trên bàn, nhưng em đã thấy nó bằng mắt, trong một căn phòng có lối ra không bị che. Em kể chuyện ấy với người nhà, không lấy thành tích mình có dự buổi xem ghi vào bài học. Đêm xuống, ở nhà Miên chiếc gối mới còn chờ khâu kín một cạnh trên ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
