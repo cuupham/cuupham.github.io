@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trước khi đi, cô đặt chén rỗng về chạn. Trên bàn chỉ còn sổ bến chờ trả. Từ mai họ sẽ kê hai chỗ nhận giấy riêng, và người đến có thể nhìn thấy ngay mình đang xin mở cuốn nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mực trang tên khách chưa khô, Miên kéo sổ chăm về phía mình, đặt chén rỗng giữa nó và tờ yêu cầu tra bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
