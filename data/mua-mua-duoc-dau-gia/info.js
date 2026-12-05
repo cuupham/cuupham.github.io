@@ -165,6 +165,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 178–186, chương 201–210",
       "suKien": "Chuyến ghép giao thực ngày 178, phần mua riêng của bể và phần Nghi trả được đo nhận riêng; số dư giảm, vẫn còn thiếu. Nghi soạn bộ bài tập giả định mới cho người từng mua bản hướng dẫn, sửa qua buổi thử rồi giao và nhận đủ công ngày 182; quyền in trong nhóm học chỉ thuộc phiên bản mới, không gồm nguồn cũ. Nguồn công ròng tài trợ chuyến riêng được đặt ngày 183 và nhận đủ ngày 184, khép khoản nước thử chương 9. Rà ngày 186 giữ riêng các nghĩa vụ khác và câu hỏi cả mùa; không mở máy, tuyến xe hay quyền mùa mới."
+    },
+    {
+      "moc": "Ngày 187–196, chương 211–220",
+      "suKien": "Đông đặt việc đối điều kiện hành lang mây; Nghi chỉ nhận đọc kỹ thuật, không đại diện máy Tây. Hai tình huống giả định làm rõ điểm dừng và bản hỏi tuyến riêng. Nghi gửi bản ngoài trước xác nhận đã hứa; trả công giờ tuyến đã dùng, báo dừng và trả thêm công đối tờ thay thế. Đông giữ sản phẩm đã mua nhưng không mở tiếp nguồn mới; chưa có phân hành lang hay lượt rải. Khoản nước thử vẫn khép, câu hỏi cả mùa và nghĩa vụ khác giữ riêng."
     }
   ],
   "quanHe": [
@@ -1581,6 +1585,73 @@ export const STORY_INFO = {
         "soChuong": 210,
         "tieuDe": "Không còn thiếu ở dòng nước ấy",
         "arc": "arc-07"
+      }
+    ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Đường chia trên mây",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Lời mời không gửi tới chiếc máy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Một ghế chỉ dành cho người đọc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Dải mây có hai mép khác nhau",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Một tình huống không cho thêm nước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Tờ dành cho người ở dưới",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Tiền công ở phía sau tờ sửa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Lần gửi trước câu đồng ý",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Một giờ đã được dùng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Phần cửa không còn mở như trước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Dòng trách nhiệm không chia đôi",
+        "arc": "arc-08"
       }
     ]
   }
