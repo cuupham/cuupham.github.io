@@ -53,6 +53,8 @@ if (!story) {
   const thongTinTruyen = await loadStoryInfo(storyId);
 
   if (!thongTinTruyen) {
+    document.querySelector('#character-spoilers').hidden = true;
+    document.querySelector('#spoiler-warning').hidden = true;
     gridEl.parentElement.hidden = true;
     timelineEl.parentElement.hidden = true;
   } else {
