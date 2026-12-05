@@ -23,3 +23,18 @@ export const CHUONG = {
     "Chiều cuối tuần, An đặt bản thông báo hiệu lực vào đúng tập hồ sơ, cập nhật tình trạng chuyển việc theo trách nhiệm. Một kết luận đã thành quyết định, vài nghĩa vụ đã thực hiện, vài khoản còn cần cơ quan tiếp nhận theo dõi. Cô không đánh dấu tiền chưa thu là không quan trọng chỉ vì phần điều tra đã xong. Khi ra cửa, cô gặp Liên cầm bìa giấy phẳng dưới cánh tay. Người em nói mẹ đã để nó cạnh sổ công Sơn, chỗ trước đây chỉ cất những giấy cả nhà sợ người khác hỏi tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày nghe tuyên án vụ Huy, mẹ Mai không mang chiếc túi nâu nữa. Bà để nó ở nhà, thay bằng một bìa giấy mỏng có các yêu cầu gia đình đã nộp. Cậu em ngồi cạnh, mở sẵn trang để ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

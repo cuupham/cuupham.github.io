@@ -24,3 +24,18 @@ export const CHUONG = {
     "Hôm ấy anh hết ca muộn vì kiểm lại đèn hành lang theo lịch. Chiếu nghỉ sáng đều, vệt tường cũ đã được sửa sau khi hoàn tất những yêu cầu giữ hiện trạng. Người lao công kéo xe qua, hỏi mai có còn cắt điện không để bà sắp giờ. Quân chỉ bản thông báo mới đã cập nhật, nói lịch ngày mai không có đợt đó. Bà gật đầu, đẩy xe đi. Anh đứng nghe tiếng bánh xe qua cánh cửa, rồi tắt đèn phần phòng kỹ thuật đã khóa, để ánh sáng ở lối đi tiếp tục làm đúng việc của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bộ nghiệm thu đặt trên bàn phòng họp sau khi các kiểm tra liên quan đã xong. Quân đọc khối lượng thực hiện, kết quả và giới hạn phạm vi. Một dòng nói kiểm toàn bộ hệ thống khiến anh dừng lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

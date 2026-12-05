@@ -27,3 +27,18 @@ export const CHUONG = {
     "An đứng cách đó kiểm lịch tham gia làm rõ những câu còn được yêu cầu. Dung hỏi Liên có muốn gửi lời tới công ty. Cô nghĩ rồi nói hãy sửa chỗ lưu hồ sơ để sau này người thợ khác đỡ phải mang cả gia đình tới chứng minh mình đã được trả. Dung ghi câu ấy vào sổ việc riêng, không dùng làm khẩu hiệu treo tường. Khi người phụ trách báo giờ vào lại, Liên cất điện thoại, mang cuốn sổ anh trai trở vào căn phòng đang chờ những câu hỏi tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên bàn tài liệu, bản công nợ cũ có tên Sơn được đặt cạnh yêu cầu tám mươi sáu triệu bốn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
