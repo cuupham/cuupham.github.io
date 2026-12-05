@@ -90,3 +90,18 @@ export const CHUONG = {
     "“Được,” An đáp. “Tớ cũng có làm được đâu.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Linh đọc đủ ba chữ Trần Khánh Duy bằng giọng trả lời điểm danh, kim trong hộp chỉ thị rung nhẹ, mẹ cô nắm quai túi, môi khẽ nhúc nhích theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 29
+};

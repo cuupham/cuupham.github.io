@@ -84,3 +84,18 @@ export const CHUONG = {
     "Bà không bỗng nhớ hết những người từng đứng trước quầy. Không một khuôn mặt bị quên nào trở về chỉ vì dấu mực mới. Nhưng sáng mai, khi mở tủ, bà sẽ biết có những con số chưa được phép sửa cho vừa với trí nhớ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô thủ thư mở quyển sổ bìa xanh, bên trong là các tờ ghi sách quá hạn xếp theo năm, một cái tên xuất hiện hai lần cách nhau nhiều tháng, bên cạnh là cốc trà đã nguội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

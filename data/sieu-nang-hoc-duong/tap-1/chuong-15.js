@@ -100,3 +100,18 @@ export const CHUONG = {
     "Không ai được đưa về trong ngày hôm ấy. Cũng không ai bị chọn để ở lại thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt chiếc bàn học nhỏ sát cửa sổ phòng trực, lấy ghế ngồi bên cạnh Nhịp, bài vật lý hôm trước nằm giữa hai người, Nhịp chỉ vào mũi tên hướng lên hỏi nếu bỏ tay giữ thì nó rơi à.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
