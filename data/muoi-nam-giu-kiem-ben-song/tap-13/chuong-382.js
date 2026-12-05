@@ -29,3 +29,18 @@ export const CHUONG = {
     "Buổi chiều, thông báo thứ tự được gửi đủ tới các bên. Phần lệnh của chủ cũ Kha sẽ được xét bằng bản lệnh và dấu thực hiện đã có, không đợi ai tìm ra thêm một người đứng trong bóng nước. Lưu gấp bản đọc lại, lần đầu thấy sự chưa biết có một chỗ được giữ mà không cản mọi điều đã đủ căn cứ đi tới lời quyết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm năm mươi, nơi xét đọc những điều phải chứng trước khi quyết, mục về chủ cũ của Kha nằm cạnh mục về bàn tiếp người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

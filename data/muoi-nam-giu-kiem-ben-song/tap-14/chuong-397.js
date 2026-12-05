@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy, người thợ đặt hai biên cạnh nhau rồi cất vào chỗ khô, dưới bản tư của mình. Ông bỏ bớt một lượt đi hỏi tiền vào sáng tới, giữ giờ ấy cho bàn tay nghỉ. Món chưa trả vẫn còn tên, nhưng hôm nay nó đã nhỏ đi bằng một khoản không ai phải kể hộ là có thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch397.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn ba mươi hai, mép giấy vay còn dính, người chủ không bóc ra, phần đọc được đã đủ cho khoản khắc phục.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch397-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

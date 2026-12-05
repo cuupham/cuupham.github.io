@@ -31,3 +31,18 @@ export const CHUONG = {
     "Tối đến bà nấu một nồi nhỏ, gọi người phụ ăn phần đã thuận, để bát của mình gần lửa. Tờ biên khô nằm trong hòm. Bà không phải đem nó ra bàn mới có quyền thấy bữa hôm nay ngon."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày hai nghìn một trăm mười, bà Sồi kéo ghế lại quầy, bà muốn nhận khoản bồi hoàn riêng vừa được quyết rồi về kịp buổi cá chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

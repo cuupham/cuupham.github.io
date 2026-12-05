@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghiêm nhận thư, nhìn bàn mượn rồi nhờ giữ lại một ghế thấp không dùng đến. Ông chưa kê mâm, chưa báo ai học trò sẽ về. Chỉ có phần bài được phép sao và một khoảng chỗ không đòi người tới phải thôi giận. Chiều ấy ông nghỉ đủ lượt, để mai còn ngồi dạy một điều mình đã học quá muộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn bốn trăm sáu mươi lăm, Nghiêm đối những biên đã gửi theo lịch được nhận trên bàn mượn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

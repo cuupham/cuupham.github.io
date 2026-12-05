@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi lượt trình khép, các câu khó đã nằm chung chỗ với các lời đáp. Không bên nào được thêm một điều kiện nghe trước trong lúc chờ kết. Lưu nhận phần mất tiện ấy, thấy lần này việc không chọn một người bảo trợ đã thực đi tới giá của nó, chứ không chỉ ở một câu nói được người khác khen."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch386.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm sáu mươi tám, đại diện phía Tuyên mở lượt trình cuối bằng yêu cầu ghi ai đã giúp giữ lời chứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch386-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lưu nhìn bàn, gọi Miên khép bài để ăn. Cô đánh dấu dòng mình chọn rồi đặt xuống. Nghiêm múc canh, Độ nhích ghế khỏi lối người chăm, tiếng mái chèo xa dần. Mười năm giữ kiếm bên sông đã tới một bữa cơm còn nóng, và họ ngồi lại với nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch420.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hôm ấy tròn mười năm từ buổi Chử Bồng đem thanh kiếm số ba mươi sáu trở lại, Phan Độ đặt bao kiếm lên bàn ngoài Thu Thủy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch420-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

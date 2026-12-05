@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy bà ăn phần cá nhỏ đã để dành. Bàn thờ vẫn có một người không về, nhưng bàn ngoài cửa không còn chỉ có người vợ bị hỏi phải nhớ thêm gì. Trong lời quyết vừa nhận, có một bàn làm việc đã phải mang phần trách nhiệm của nó về tên mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm năm mươi bốn, Bà Sồi kéo ngón tay khỏi dòng dự thảo vừa nghe, không đổi câu hỏi cũ lấy một gương mặt người khác chọn hộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

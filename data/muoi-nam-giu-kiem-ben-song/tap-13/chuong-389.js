@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy, Lưu nhìn chiếc ghế Vạn vừa trả về bên bàn. Cậu vẫn cần người giúp ngồi, vẫn chưa có thanh kiếm được phép cầm tập, nhưng đã chọn một việc không làm. Không phải mọi chỗ trống đều đợi cậu lấy thân mình lấp vào. Cậu nhờ Vạn mở ngăn thư thầy, chuẩn bị báo lựa chọn ấy bằng tên riêng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch389.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm tám mươi ba, Vạn chưa đọc hết khoản lương thì Lưu đã nhờ dừng, trên bàn là thư mời nhận việc thống lĩnh tuyến hộ vệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch389-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

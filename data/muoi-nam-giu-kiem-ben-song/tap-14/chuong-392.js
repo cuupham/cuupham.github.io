@@ -30,3 +30,18 @@ export const CHUONG = {
     "Sồi về trễ chuyến quen. Bà lấy giấy nhận ra hong gần cửa, tránh hơi bếp, rồi mới đổ gạo vào nồi. Ngày hẹn lượt sau vẫn nằm trên bảng; tối nay bà không phải đi vay thêm để có bữa ăn trước ngày ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch392.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm chín mươi tám, Sồi đặt ngón tay lên chữ đủ trên giấy nhận, không cầm bút, tiền lượt đầu đã đổ ra khay sáng nay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch392-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

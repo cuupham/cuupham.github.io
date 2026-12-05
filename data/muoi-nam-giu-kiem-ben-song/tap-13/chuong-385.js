@@ -32,3 +32,18 @@ export const CHUONG = {
     "Lưu nhận câu ấy. Cậu từng nghe một lời chưa hẹn như chỗ trống phải lấp ngay để khỏi bị bỏ lại; hôm nay cậu để cô mang lịch của mình về. Gói bánh còn hằn một vệt ấm trên mặt bàn, vừa đủ cho một buổi đã thực có, chưa cần biến thành lời hứa cả đời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm sáu mươi hai, Miên đặt gói bánh lên bàn phía phải rồi ngồi xuống chỗ Lưu nhìn rõ mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

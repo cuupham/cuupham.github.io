@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối ngày, người coi khóa nhận lịch đã sửa và công kỳ đầu được bố trí. Ông chưa ký lượt kiểm chưa xảy ra, chỉ xác nhận giờ và người sẽ có mặt. Chiếc chìa trở lại đúng túi, nặng như trước; lần này bên ngoài túi đã có một đường hỏi không cần xin lòng người mang nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn năm mươi tư, tại kho khô công, người coi khóa đặt bảng kỳ trực xuống trước khi nhận lời sắp đặt lâu dài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Lưu nghe thư hồi sau bữa tối, đúng lượt đã trả công. Cậu không còn thấy phải chọn giữa thôi giận và bỏ người thầy. Cậu nhờ cất thư cạnh phần muốn về, rồi để tay lại chỗ kê. Bên kia sông chưa có chiếc ghế nào được đặt chờ ngày hẹn; lần này, chỗ còn trống đủ rộng cho cả sự thật lẫn một bữa cơm tương lai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch396.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn hai mươi ba, Vạn đọc câu Lưu chọn để mở thư rồi chờ, họ có lượt trả lời riêng cho Nghiêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch396-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

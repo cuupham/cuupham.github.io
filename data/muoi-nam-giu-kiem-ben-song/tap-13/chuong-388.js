@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bản báo nhận từ các đầu có quyền thi hành tới theo danh mục, còn kết quả thực làm phải theo sau. Phiên xét chung đã khép bằng lời quyết, không phải lời hứa sẽ xét mãi. Lưu nhờ gấp bản đủ giới hạn vào bì, để ngăn nợ còn mở ở dưới. Ngoài sân, người đọc cuối nhận công rồi đi, mang một buổi làm xong về phần đời của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch388.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm bảy mươi tám, buổi công bố bắt đầu khi khay Trấn Lưu không được mang tới, nguồn kỹ thuật đọc bằng bản chứng đã cấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch388-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

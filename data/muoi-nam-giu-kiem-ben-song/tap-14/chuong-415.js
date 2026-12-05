@@ -30,3 +30,18 @@ export const CHUONG = {
     "Lưu nhờ đáp mình muốn được nhìn bảng ấy từ bến khi điều kiện chăm cho phép. Cậu bỏ câu chuyến của chúng ta đang viết dở. Dòng nước này có thể giữ người thân gần nhau mà công việc của Nứa vẫn thuộc về chính nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch415.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày hai nghìn sáu trăm bảy mươi, đầu buổi ở Bến Vạc, Nứa đọc bảng chở trước mặt người xét tuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch415-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

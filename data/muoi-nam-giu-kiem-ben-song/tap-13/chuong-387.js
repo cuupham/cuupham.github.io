@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghiêm nhận lời ấy ở lượt chuyển sau, ngồi xuống chiếc ghế thường dùng để dạy căn bộ. Không có học trò đứng trước để ông sửa một bước chân thay cho lời cần đáp. Ông cất thư riêng, để phần hồ sơ còn mở trên bàn. Lần này ông đã gửi phần thật đi trước, chấp nhận chưa được nghe câu khiến mình yên tâm trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch387.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm bảy mươi hai, Nghiêm cần xác nhận lời trình cuối về trách nhiệm mình trên bàn Thu Thủy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch387-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

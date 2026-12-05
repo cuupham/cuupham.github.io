@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người thợ ăn bữa đã chọn rồi đặt vật liệu dưới chỗ khô. Sáng mai vẫn có khoản phải trả và việc phải làm, nhưng một ngày công mất đã được gọi đúng tên, thành tiền thực cất trong nhà. Ông để cưa yên thêm một buổi, giữ lời nghỉ mình đã nói từ lúc tiền còn chưa tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch404.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn một trăm chín mươi hai, tại nơi chi, người thợ đặt hai biên giảm gốc vay sang bên trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch404-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

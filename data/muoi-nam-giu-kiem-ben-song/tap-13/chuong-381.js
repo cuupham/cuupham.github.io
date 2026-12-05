@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi phòng yên, cậu nhìn khoảng sáng trên tay kê. Cậu từng sợ mình chỉ còn là người nằm đợi tin. Hôm nay cậu đã chịu một câu hỏi khó mà không mượn thân kiếm, thầy hay vết thương đứng trả lời thay. Bản lời đi tiếp với chỗ bất lợi ấy còn nguyên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch381.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm bốn mươi sáu, Lưu nói trước khi người ghi chuyển sang mục khác, đừng bỏ câu ấy vì cậu đang nằm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch381-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

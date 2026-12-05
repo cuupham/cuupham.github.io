@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên đọc tin hồi trong buổi nghỉ kế. Cô xếp giấy mới vào túi, để biên chi trong ngăn khô khác, rồi tự buộc quai. Cái túi không chữa tai, không trả hết khoản còn chờ, nhưng từ nay nó có phần dành cho bài học cô muốn học tiếp. Buổi tối ấy cô ăn chậm, chọn chỗ nhìn được người cùng bàn, không phải cố bắt kịp mọi tiếng động quanh mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn bốn mươi, Miên khâu lại quai túi vải khi bạn cùng lớp báo nơi chi đã mở lượt hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cậu để bảng nguồn ở ngăn đang theo, bên cạnh lịch chăm phải trả. Hôm nay cậu chưa giữ được chiếc khóa nào, nhưng đã thôi nhận sự nghỉ của người khác là một khoảng trống mình phải lấp bằng mọi giá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch401.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn tám mươi mốt, nước dột rơi vào chậu ngoài mái chăm, Lưu nghe lúc Vạn nhấc nó đi đổ, bản hỏi kỳ trực kho công tới cùng thư thường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch401-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
