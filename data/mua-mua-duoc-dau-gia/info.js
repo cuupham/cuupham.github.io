@@ -389,7 +389,7 @@ export const STORY_INFO = {
   "tap2": {
     "id": "tap-2",
     "tenTap": "Tập 2 · Những lối nước cũ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-31",
@@ -509,6 +509,66 @@ export const STORY_INFO = {
         "id": "chuong-50",
         "soChuong": 50,
         "tieuDe": "Một đường nét đứt mới",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Tiền công không nằm trong mây",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Ranh vườn trên tấm kính",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Hai vệt cùng một sườn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Một bậc dành cho người gánh",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Chuyến tới trước giờ tắt bếp",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Nước có chỗ để đi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Dòng trống trong sổ đọc",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Tên người trên trang riêng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Không lấy điểm để trừ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Đoạn liền bên nét đứt",
         "arc": "arc-02"
       }
     ]
