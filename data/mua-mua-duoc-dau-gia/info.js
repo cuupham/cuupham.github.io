@@ -2281,6 +2281,36 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Một chỗ giữ phải có câu trả lời",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Tiền công ở cuối một hàng chữ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Tờ hỏi không mang sẵn người nhận việc",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Người đo hỏi phần nằm sau nét vẽ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Khoảng đứng cũng lấy mất chỗ làm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Thước dừng trước mép không tới được",
+        "arc": "arc-11"
       }
     ]
   }
