@@ -109,6 +109,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 62–66, chương 86–90",
       "suKien": "Cha từ chối dùng sân vườn làm lớp học; khép lịch đo, giữ nguồn và ý kiến có tên độc lập. Nghi bán bản thứ hai cho người làm dịch vụ đọc khác, khách kho tự dùng nguồn dài; chặng đo chung khép, mất lợi thế độc quyền, chưa có phân lượt hay trả nước mới."
+    },
+    {
+      "moc": "Ngày 87–96, chương 111–120",
+      "suKien": "Cha đổi chỗ rổ để bớt lượt đi trống; nhận buổi phụ việc ngắn, còn việc phải tự làm rồi giảm phạm vi thật. Hai cha con cùng góp bữa riêng tại vườn hiện tại; cha giữ việc cung ứng Đông và quyền tự quyết. Kỳ rà ngày 96 chưa có trả nước thêm, nguồn vật lý hay phân lượt mới; các nghĩa vụ cũ còn mở."
     }
   ],
   "quanHe": [
@@ -783,7 +787,7 @@ export const STORY_INFO = {
   "tap4": {
     "id": "tap-4",
     "tenTap": "Tập 4 · Vườn trong vùng tranh chấp",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-91",
@@ -903,6 +907,66 @@ export const STORY_INFO = {
         "id": "chuong-110",
         "soChuong": 110,
         "tieuDe": "Những dòng giữ đúng phần mình",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Lượt trở về tay không",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Một buổi được về sớm",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Khoản bán chưa thành",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Giờ dừng giữa rổ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Ít việc ngay từ đầu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Chỗ dành cho hai chiếc bát",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Món con muốn mang",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Buổi ngắn thật sự",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Ăn trước khi xem mầm",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Hai nơi sau bữa tối",
         "arc": "arc-04"
       }
     ]
