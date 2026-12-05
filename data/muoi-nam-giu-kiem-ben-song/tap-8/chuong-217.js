@@ -29,3 +29,18 @@ export const CHUONG = {
     "Họ gửi đề nghị một đường dời khác không qua sân, chờ người giữ xem có dọn được không. Hòm nằm nguyên chỗ, bên cạnh là dấu phấn giới hạn lối hàng mới. Đêm ấy Lưu không có một câu trả lời về quốc kiếm; cậu có một lần chưa nhấc mà không ai bị buộc phải trả bằng thân mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm bốn mươi mốt, Quỳnh lùi khỏi mép sân khi giọt mưa đầu làm bụi nổi sẫm trên đường kéo, người nâng đã đặt tay dưới đai mà chưa nhấc khỏi gối kê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

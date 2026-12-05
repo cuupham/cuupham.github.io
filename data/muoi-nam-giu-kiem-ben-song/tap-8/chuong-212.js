@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lưu nhìn hai mô tả trước khi cất. Chúng chưa cho cậu một chiếc hòm, nhưng đã lấy mất con đường quá thẳng mà cậu tự vẽ. Ở đầu còn lại của dòng sông, Quỳnh bắt đầu tìm xem ai từng trả tiền cho một chiếc đai sắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm hai mươi sáu, vệt nước cũ trên bản sao giống một con lạch bị chặn giữa trang, Vạn giữ tờ giấy ở tầm mắt cho Lưu khỏi chống tay ngồi cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
