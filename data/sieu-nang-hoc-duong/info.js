@@ -4,6 +4,7 @@ import { TRANG_THAI } from '../stories.js';
 // Story bible + 5 chương Tập 1 ngày 2026-11-30.
 
 export const STORY_INFO = {
+  mucTieuChuong: 30,
   id: 'sieu-nang-hoc-duong',
   tieuDe: "Sân Trường Thiếu Một Nhịp Tim",
   trangThai: TRANG_THAI.HOAN_THANH,
