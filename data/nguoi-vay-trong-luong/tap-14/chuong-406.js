@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên ngang qua tấm gỗ vào chiều quầy đóng, dừng đọc ngày cuối kỳ và chép giờ cần biết vào mảnh giấy nhỏ. Cô không kéo cửa gọi người quen. Trời đang hửng sau mưa, cô còn muốn ra chợ trước khi hàng rau dọn. Hòe từ phía ngõ đi về, chào cô bằng tay không cầm khóa quầy. Hai người bước một đoạn rồi rẽ, mỗi người mang bữa tối của mình. Tấm gỗ ở lại bên cửa, chỉ những giờ thực có người nhận mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch406.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngang qua tấm gỗ vào chiều quầy đóng, dừng đọc ngày cuối kỳ và chép giờ cần biết vào mảnh giấy nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch406-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

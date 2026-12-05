@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đến hôm gặp lại, Du mang quả theo mùa đã hỏi cô thích. Miên rửa, chia trên chiếc đĩa nhỏ, kể mũi kim mới mua đã làm tay cô đau nhẹ vì cầm sai lúc đầu. Anh kể chuyện kệ sách ở nhà vừa xếp xong, không kể hồ sơ người khác. Họ ăn chậm, cười khi món bột lần này vừa hơn. Tờ lịch nằm trong ngăn, hai ô đã dùng không giữ họ ở bàn. Lúc anh về, cô đứng chào rồi khép cửa vừa đủ cho gió qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch405.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến hôm gặp lại, Du mang quả theo mùa đã hỏi cô thích. Miên rửa, chia trên chiếc đĩa nhỏ, kể mũi kim mới mua đã làm tay cô đau nhẹ vì cầm sai lúc đầu. Anh kể chuyện kệ sách ở nhà vừa xếp xong, không kể hồ sơ người khác. Họ ăn chậm, cười khi món bột lần này vừa hơn. Tờ lịch nằm trong ngăn, hai ô đã dùng không giữ họ ở bàn. Lúc anh về, cô đứng chào rồi khép cửa vừa đủ cho gió qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch405-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
