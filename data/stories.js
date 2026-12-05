@@ -22,7 +22,7 @@ export const STORIES = [
   "theLoai": "Khoa huyễn",
   "tomTat": "Hai liên minh cao nguyên đã bán quyền mưa cả mùa và tranh cùng một dải mây. Kỹ sư Hà Nghi dẫn đội yếu hơn giành từng cửa sổ gió, trong khi cha cô tự nhận cung ứng cho phía đối phương và cơn mưa cứu vườn biến thành lũ trên tuyến đồng minh.",
   "releasedAt": "2026-12-04T23:46:16+00:00",
-  "capNhat": "2026-12-05T17:53:21.583Z",
+  "capNhat": "2026-12-05T18:07:22.007629+00:00",
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
     "tap-1",
@@ -32,7 +32,8 @@ export const STORIES = [
     "tap-5",
     "tap-6",
     "tap-7",
-    "tap-8"
+    "tap-8",
+    "tap-9"
   ],
   "trangChiTiet": "truyen/mua-mua-duoc-dau-gia.html"
 },
