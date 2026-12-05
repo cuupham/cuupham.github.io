@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trầm ra đưa ngày hẹn mới, ngồi xuống chứ không đứng chờ cậu tỉnh lại khỏi thư. Kha nói mình biết máy không phải cửa, nhưng vừa nhận ra vẫn muốn nó là cửa. Ông nhìn bàn tay dính mực, đáp có lúc ông cũng muốn sổ đã mất tự kể lại phần bị xé. Cả hai ngồi nghe tiếng búa Uẩn thử ở trong. Tới khi xe tới, Kha cất thư, mang về một danh mục phải kiểm trước khi nghe và một điều chưa nói với Sen. Cậu sẽ phải tự viết nó, bằng tiếng của người đang ở bên này, trong căn phòng thuê quen thuộc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trầm ra đưa ngày hẹn mới, ngồi xuống chứ không đứng chờ cậu tỉnh lại khỏi thư. Kha nói mình biết máy không phải cửa, nhưng vừa nhận ra vẫn muốn nó là cửa. Ông nhìn bàn tay dính mực, đáp có lúc ông cũng muốn sổ đã mất tự kể lại phần bị xé. Cả hai ngồi nghe tiếng búa Uẩn thử ở trong. Tới khi xe tới, Kha cất thư, mang về một danh mục phải kiểm trước khi nghe và một điều chưa nói với Sen. Cậu sẽ phải tự viết nó, bằng tiếng của người đang ở bên này, trong căn phòng thuê quen thuộc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

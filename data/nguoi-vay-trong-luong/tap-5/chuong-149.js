@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Miên trở về đọc bản quyết định cho người chưa dự được, tới chỗ chưa xong thì dừng giải thích, không đọc lướt. Xoan ghi tiền thực nhận, giữ phần dự kiến ngoài tổng chi. Bà Dẻ cất khuôn trên giá đã sửa, Hinh lau bàn bằng khăn đúng màu. Kha nằm nghỉ nghe họ, thấy sức nặng không biến mất sau cuộc đối chiếu. Nó trở về những nơi phải nhìn nhận, từ đó mới có thể được chia bằng lời đồng ý còn hiệu lực của người thật chứ không bằng phép của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Miên trở về đọc bản quyết định cho người chưa dự được, tới chỗ chưa xong thì dừng giải thích, không đọc lướt. Xoan ghi tiền thực nhận, giữ phần dự kiến ngoài tổng chi. Bà Dẻ cất khuôn trên giá đã sửa, Hinh lau bàn bằng khăn đúng màu. Kha nằm nghỉ nghe họ, thấy sức nặng không biến mất sau cuộc đối chiếu. Nó trở về những nơi phải nhìn nhận, từ đó mới có thể được chia bằng lời đồng ý còn hiệu lực của người thật chứ không bằng phép của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
