@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chuông điện thoại rung lúc ba giờ bốn mươi lăm. Hân tắt, đứng dậy. Mi hỏi sau hôm nay hai người có thể liên lạc lại không. Hân nói chưa, cuộc gặp không có nghĩa mọi thứ đã trở về như trước. Mi ngồi yên rồi gật đầu. Hân trả tiền nước của mình, ra cửa và đứng đợi dòng xe thưa. Cô đã nói đủ cho hôm nay, dù trên đường về vẫn phải dừng một lần để lau nước mắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân đến quán lúc hai giờ năm mươi tám, chọn bàn gần lối ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

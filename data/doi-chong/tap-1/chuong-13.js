@@ -20,3 +20,18 @@ export const CHUONG = {
     "Tối ấy Hân chủ động mở cuộc trò chuyện. Cô nhắn đề nghị gặp chiều thứ Bảy, tại một quán gần chỗ trọ, từ ba giờ đến ba giờ bốn mươi lăm. Cô nói rõ không muốn có Tuấn hay ai khác đi cùng. Gửi xong, Hân đặt lịch báo thức cho giờ mình sẽ về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuộc gọi kết thúc sau mười lăm phút. Hân ngồi lại, mặt nóng và cổ khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
