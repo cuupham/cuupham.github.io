@@ -32,3 +32,18 @@ export const CHUONG = {
     "Quỳnh đọc lại, bỏ chữ thuận lợi vừa viết. Chị chưa thấy nền, chưa thấy hốc. Phía trong cổng nước đã có chỗ cho tên chị; con đường dưới đập vẫn còn phải tự trả lời bằng một buổi chân thật sự đặt xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch274.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm lẻ bốn, Quỳnh tới nơi quản công trình trong kinh, vạt áo còn mùi thuyền khách, muốn đối đúng tờ chấp thuận mang tên mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch274-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

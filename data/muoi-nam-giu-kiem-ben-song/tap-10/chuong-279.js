@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị gửi tin theo lượt đã trả rồi về trọ xếp đồ. Trong khay còn cả phần không đọc được. Họ đã cứu nó khỏi một lần giật vội; để đọc được nó, vẫn phải học cách chờ mà không lấy chờ đợi làm lý do giữ người khác mãi bên mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch279.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm mười lăm, người phụ trách đọc giới hạn cuối trước khi nhận khay, Quỳnh đứng ở đầu hành lang muốn chứng trọn chuyến đưa vật vào phòng giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch279-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

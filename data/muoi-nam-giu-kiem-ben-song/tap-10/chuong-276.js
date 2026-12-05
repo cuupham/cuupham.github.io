@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chị để phần đó trắng. Bên ngoài, nước chạy suốt dưới máng, mang theo tiếng chén rửa cuối ngày. Nó đã đi được lối của nó, trước khi họ xin được lối đi thêm cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch276.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm mười, người coi nước đặt que ngang miệng thoát trước khi cho hai thợ xuống, Quỳnh muốn biết có thể tới mặt hốc sau lượt cấp thường không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch276-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

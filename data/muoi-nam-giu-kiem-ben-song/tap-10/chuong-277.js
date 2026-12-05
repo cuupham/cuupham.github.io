@@ -31,3 +31,18 @@ export const CHUONG = {
     "Tối ấy báo cáo chỉ có một điều mới: sau bức bịt hiện có gói dài. Quỳnh không thêm rằng nó đã chờ họ suốt những năm qua. Gói ấy đã nằm trong tối trước mắt chị; ai từng tới nó, và bên trong còn được bao nhiêu, bóng đèn hôm nay chưa trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm mười ba, bụi vữa rơi lên tấm lót, không xuống rãnh nước, người thợ đặt đục nhỏ cạnh mặt bịt rồi chờ đọc hết giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

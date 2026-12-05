@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chị viết câu cuối cho Lưu: hôm nay người dẫn giữ đúng điều đã nói. Chuyến này mất một buổi, còn nguyên người. Nếu muốn tới hốc, họ phải đổi cách chuẩn bị, không đổi chữ dừng thành một lời có thể mặc cả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm lẻ sáu, nước chạm mép dấu phấn trước khi người thứ hai bước xuống, Quỳnh đứng trên bậc khô cuối muốn nhìn cửa hốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
