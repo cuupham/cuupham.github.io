@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đến tối, người thay ca tới, nghe bàn giao trước khi Vạn nghỉ. Miên về phòng mình, Nghiêm khép phần cửa ngoài. Lưu nằm với nẹp và tay kê, đau vẫn cần báo, nhưng từ chỗ ấy nghe được nước chạm bậc quen. Cậu đã về ở; tiếng dừng vẫn có người nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch419.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Những ngày cuối của năm thứ mười, hai người chuyển vừa tới góc cửa thì Lưu bảo dừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch419-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

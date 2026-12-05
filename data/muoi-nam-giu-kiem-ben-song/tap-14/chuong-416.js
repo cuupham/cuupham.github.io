@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên ăn xong phần bữa thì về xem bài. Lưu giữ giờ nghỉ, không nấn ná bằng câu chỉ còn một chuyện. Ngoài bến, chiếc đò đi qua chậm; hai người đã chọn cùng một phía sông bằng hai đường còn thuộc về mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch416.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày hai nghìn chín trăm, Miên vo rau trong chiếc thau nhỏ, đặt chỗ ngồi quay về phía người cùng phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch416-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

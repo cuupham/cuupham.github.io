@@ -30,3 +30,18 @@ export const CHUONG = {
     "“Khi đủ. Rồi để tôi nghe bài ấy trước.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn chín trăm, mưa gõ lên mái chăm, từng giọt rơi vào chiếc ang ngoài hiên, Lưu nghe Vạn đọc lại bảng thi hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

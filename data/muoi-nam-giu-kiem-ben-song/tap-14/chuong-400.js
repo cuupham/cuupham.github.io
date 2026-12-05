@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở kho, người ca sau nhận khóa cùng sổ chứ không nhận một lời dặn riêng. Lưu nghe nước ngoài mái, dùng bữa cơm được kê gần. Một dòng đã có thể thôi đợi, một chiếc khóa đã có người được quyền hỏi. Cậu để buổi tối dừng tại những việc vừa sức ấy, giữa con sông vẫn chảy và phần đời chưa phải đem làm chứng cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch400.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn bảy mươi, dòng còn thiếu trên bảng của Sồi được đặt cạnh túi tiền thứ hai, không bị gạch trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch400-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

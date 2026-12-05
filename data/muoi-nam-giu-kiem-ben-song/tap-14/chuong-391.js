@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối buổi, khóa quỹ được mở trước người giữ sổ và người chịu chi. Tiền lượt đầu được đếm vào túi có dấu, chưa ghi sang tên Sồi. Chiếc khay nứt nằm lại, được kê tấm gỗ dưới đáy. Ngày mai nó phải mang nổi tiền thật; Lưu nhờ giữ ngày hẹn lượt sau trong ngăn đang theo, nơi không một lời quyết đẹp nào được phép che khuất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch391.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm chín mươi tư, khay tiền có vết nứt đủ rộng cho bụi lọt xuống mặt bàn, đặt cạnh tập khoản trợ còn thiếu của Sồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch391-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

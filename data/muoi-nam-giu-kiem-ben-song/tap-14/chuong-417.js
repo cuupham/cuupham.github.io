@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghiêm đứng trong buồng mới, thấy khoảng trống không có chiếc bàn phụ. Ông đặt ở đó một bát nước nhỏ, rồi nhờ mang đi khi người chuyển tới thử lần cuối. Nhà có thể giữ kỷ niệm, nhưng trước hết phải đủ chỗ cho người đang sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch417.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày ba nghìn một trăm năm mươi, Đào nói tại Thu Thủy, nếu cửa vẫn thế này thì không chuyển về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch417-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

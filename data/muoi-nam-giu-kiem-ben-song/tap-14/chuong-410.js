@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi Vạn hỏi có cần ghi hôm nay đã trở về nhà không, cậu nhờ ghi đã về thăm và đã quay lại an toàn. Bên sông, Nghiêm rửa bát bằng phần tay còn dùng được rồi nghỉ; ở mái chăm, Lưu nghe nước và nhớ vị cơm. Một bữa đã tới được, không đòi ai khỏi bệnh hay hết nợ mới có quyền ngồi cùng nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch410.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn tám trăm hai mươi hai, hai người chuyển dừng trên mặt dẫn khô, chờ Lưu nói rồi mới đưa cậu qua khoảng cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch410-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

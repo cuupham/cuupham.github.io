@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha nhận lời nhắn vào một ngày phải nghỉ giữa hai buổi. Anh đặt nó dưới tờ lịch mới, không mang ra quầy để làm chứng cho mình. Sáng sau anh trở lại đúng giờ, kéo ghế gần khay bàn giao. Chỗ ngồi còn phải được trả bằng công việc, nhưng anh không còn phải đứng suốt mới tin mình xứng đáng có nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn một trăm, Kha tới bàn tuyến với đầu gối còn cần nghỉ giữa đường, người thuê hỏi trước tờ nhận việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

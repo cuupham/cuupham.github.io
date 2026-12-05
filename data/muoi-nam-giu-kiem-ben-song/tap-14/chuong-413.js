@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên hết buổi ngắn thì nghỉ. Cô mua một bát canh, không mua quà gửi nhà chăm; trong túi còn đủ tiền đường về và kỳ đã tính. Khi quay mặt sang nghe người bán, cô thấy mình được gọi tới ăn, không phải tới chứng rằng mình chịu đau giỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày hai nghìn hai trăm sáu mươi, người thợ đặt hai biên lên bàn, giữ ngón tay trên góc giấy vay còn dính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

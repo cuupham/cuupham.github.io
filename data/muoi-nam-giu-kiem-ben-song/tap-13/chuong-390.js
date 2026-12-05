@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi Vạn gọi giờ nghỉ, Lưu thuận ngay. Cậu nhìn bìa phiên chung nằm yên trên ngăn cao rồi quay về bát cơm được kê gần. Có những việc đã kết đủ để con người thôi đứng ở cửa chờ lời quyết; phần còn lại, từ ngày mai, phải được trả bằng đời sống thực sự tiếp tục bên sông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch390.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm chín mươi, ánh sáng cuối buổi nằm trên mép tủ, Lưu nhìn rõ hai bìa khác màu muốn cất phần phiên xét đã khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch390-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

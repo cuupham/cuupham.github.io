@@ -30,3 +30,18 @@ export const CHUONG = {
     "Người chuyển nhận thư theo lượt có công. Nghiêm ở lại buồng thiếu bàn, đặt bát cơm trên chỗ thường ăn. Ông không biết học trò sẽ muốn gặp người thầy còn giữ chừng này lỗi ra sao; lần đầu tiên, ông chịu để câu hỏi ấy tới nơi mà không lót dưới nó một lời tự bào chữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch395.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn mười sáu, lời định riêng về nghề cùng khoản khắc phục tới Thu Thủy, tiền người gửi kiếm nằm ngay ngăn dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch395-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

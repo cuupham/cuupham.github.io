@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cậu nhờ cất bìa mỏng lên ngăn khô, giữ bản chỉ nơi hỏi trong tầm người đọc. Ngoài cửa, gió đổi làm chân nhức; Lưu xin kê lại trước khi nghe bài của thầy. Chuyện thanh kiếm không còn buộc cậu phải bỏ qua điều ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch418.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày ba nghìn bốn trăm, ánh sáng chiếu lên mép tủ khô, dừng trước lớp niêm ngoài, lượt kiểm độc lập của kho công bắt đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch418-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

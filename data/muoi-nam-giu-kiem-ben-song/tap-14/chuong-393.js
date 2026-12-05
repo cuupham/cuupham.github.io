@@ -29,3 +29,18 @@ export const CHUONG = {
     "Sồi ăn con cá kho từ tối trước lúc dọn rổ về. Gừng đã ngấm, hơi mặn; bà để riêng một phần cơm cho người giúp còn đang trả quang gánh. Chỗ bán mới chưa có, lượt tiền sau chưa tới, nhưng bữa trưa này không cần ai đứng cạnh kể hộ bà đã được cứu như thế nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch393.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn lẻ hai, mùi gừng đập dậy lên dưới mái thấp khi Sồi mở gói cá cuối buổi, giữ một con nhỏ để kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch393-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

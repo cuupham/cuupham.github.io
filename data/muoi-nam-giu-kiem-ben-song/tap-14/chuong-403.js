@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nứa đọc lời hỏi vào buổi nghỉ kế, bật cười vì bánh đã hết từ hôm đó. Nó viết giá cùng giờ thường còn hàng, rồi trở lại bảng học. Cuối chuyến có tên mình và số công thực nhận; khoảng phía trước chưa thuộc về nó, nhưng lần đầu nó biết mình đang học để có quyền chọn một ngày mai khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch403.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn một trăm bốn mươi, Nứa giữ tờ lượt lại trước khi người soát đẩy cả xấp sang đò, có hai dòng nhận trùng một chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch403-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

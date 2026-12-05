@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy cậu không nhờ đóng gói cả đồ ở mái chăm. Chỉ chọn phần cần cho một ngày, để phần quay về còn rõ trong phòng. Bờ bên kia đã có một chỗ ngồi, bờ bên này vẫn giữ chỗ nghỉ; con đường đầu tiên cậu nhận sau nhiều mùa nước là con đường được phép trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn tám trăm mười lăm, ở bến, ván dẫn chưa có người bệnh đi qua, người lái và hai người chuyển thử chiếc đệm đúng tầm đã định.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

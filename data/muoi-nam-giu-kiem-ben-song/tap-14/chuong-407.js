@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ở bàn học, Miên đặt tấm kê mượn dưới trang mới. Tai trái vẫn bỏ hụt tiếng kéo ghế phía sau, nhưng người bạn đã bước tới chỗ cô nhìn thấy rồi mới nói. Cô ngẩng lên, nghe lại điều cần nghe, còn đủ giờ để kết một bài và về nghỉ bằng lịch của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn năm trăm mười, Miên nói khi bảng việc được chuyền tới, cô muốn giữ lượt học thực hành mà không giấu tai trái nghe hụt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

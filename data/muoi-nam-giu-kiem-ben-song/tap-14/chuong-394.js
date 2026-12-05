@@ -29,3 +29,18 @@ export const CHUONG = {
     "Sáng tới có một chỗ thuê người đối tuyến trên bàn, công ít hơn hộ vệ. Anh nhờ người chuyển hỏi giờ làm và chỗ kê chân trước khi nhận lời gặp. Lần này con đường mở bằng một câu hỏi về chiếc ghế, thay vì một lời hứa rằng anh vẫn có thể theo kịp mọi chuyến đò."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn lẻ chín, Kha kéo chân đau ra khỏi mép ghế trước khi người đọc tới đoạn định mức.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

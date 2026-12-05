@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nứa cất thư rồi trở lại quầy. Lượt sau có ít khách hơn, không ai biết chuyện ban sáng để khen nó. Nó đọc số, hỏi người lái và nhận phần mình phải ghi. Khoảng nước trước mũi đò không đổi, nhưng một lời chưa rõ đã được sửa trước khi thành chuyến mà người yếu nhất phải gánh hậu quả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch408.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày một nghìn năm trăm tám mươi, vạch mực trên bảng lượt dừng dưới ngón tay Nứa, người khách cuối xin thêm hai bao và một chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch408-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

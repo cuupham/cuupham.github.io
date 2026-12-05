@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi bản gửi đi được báo nhận, cậu cho hạ rèm. Khoản bồi hoàn còn ở phía trước. Nhưng cái tên đứng sau đường lệnh đã không còn được trốn mãi trong câu quân lính tự làm; hôm nay, ít nhất một món trách nhiệm đã tới đúng người phải nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm năm mươi tám, mép bản lệnh có vệt tối nơi giấy từng ép lâu trong bìa, người được giao đọc không vuốt nó phẳng thêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
