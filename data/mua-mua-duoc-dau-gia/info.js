@@ -2514,6 +2514,36 @@ export const STORY_INFO = {
       "soChuong": 345,
       "tieuDe": "Bản hình không có mũi tên tới đất người",
       "arc": "arc-12"
+    },
+    {
+      "id": "chuong-346",
+      "soChuong": 346,
+      "tieuDe": "Người bên kia không nhận một dòng nước",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-347",
+      "soChuong": 347,
+      "tieuDe": "Dời sọt bằng tay người giữ sân",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-348",
+      "soChuong": 348,
+      "tieuDe": "Thước không đi qua dãy sọt",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-349",
+      "soChuong": 349,
+      "tieuDe": "Đường nối còn nằm trên giấy",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-350",
+      "soChuong": 350,
+      "tieuDe": "Thêm mười ngày phải được nhận lại",
+      "arc": "arc-12"
     }
   ]
 }
