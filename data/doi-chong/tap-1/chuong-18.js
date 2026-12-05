@@ -34,3 +34,18 @@ export const CHUONG = {
     "Nước lạnh khiến mắt cô dễ chịu hơn khi rửa mặt. Qua khe cửa, con Liên gọi mẹ xem trang vở đã gần khô. Hân đứng ở cửa nhìn hai mẹ con gỡ những góc giấy còn dính, nhắc chị cứ giữ kẹp tới khi vở khô hẳn. Trở vào, cô bật máy tính xem lần cuối tệp cần gửi sáng mai, đóng những cửa sổ không dùng và đặt lịch nhắc kiểm tra nguồn. Cô đã mất một buổi sáng vì sửa phòng và một quãng chiều vì chuyện cũ. Phần buổi tối còn lại, Hân tắt đèn, nằm xuống nghe quạt chạy, không mở thêm cuộc trò chuyện nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước giờ gọi mẹ, Hân ăn tối. Cô xếp bát sang một bên, trải khăn sạch trên đầu gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

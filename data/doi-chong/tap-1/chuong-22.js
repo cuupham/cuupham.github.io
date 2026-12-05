@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, Hân cất tờ viết tay vào sổ cũ. Chỗ bị gạch còn nhìn rõ chữ chưa. Cô vuốt phẳng giấy rồi khép sổ. Tình bạn không được cứu bằng việc cô nói nhẹ đi điều mình muốn. Những ngày tốt được giữ trong trí nhớ, còn lịch ngày mai không có cuộc hẹn trở về chỗ cũ. Hân đặt chuông, để chiếc cốc sạch trên bàn, tắt đèn khi mắt bắt đầu nặng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, Hân cất tờ viết tay vào sổ cũ. Chỗ bị gạch còn nhìn rõ chữ chưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

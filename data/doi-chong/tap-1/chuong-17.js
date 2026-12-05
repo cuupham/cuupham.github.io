@@ -38,3 +38,18 @@ export const CHUONG = {
     "Tối ấy, mẹ nhắn sẽ chờ cô gọi ngày mai, không cần gọi sớm. Hân đọc hai lần, trả lời một chữ vâng rồi cất máy. Bàn kê giữa phòng làm lối đi hẹp hơn, cô phải tránh góc bàn khi tới chỗ treo áo. Hân không biết lời đồn sẽ dừng ở đâu. Nhưng cuộc trò chuyện kế tiếp với mẹ đã có giờ của nó, và đêm nay cô chưa phải dành hết cho những người không có mặt ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân nhấc chiếc bát, xới cơm rồi lại đặt xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

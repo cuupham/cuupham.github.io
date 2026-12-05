@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi ngủ, Hân viết địa chỉ phòng sẽ xem lên mảnh giấy, kiểm tra giờ hẹn và để áo đi đường bên ghế. Cô chưa chuyển, chưa nhận thêm việc tháng sau, chưa biết trận mưa tới có ngấm sâu hơn không. Có một khoản nhỏ đã nằm yên trong ngân sách và một buổi sáng cô sẽ tự đi xem nơi ở. Hân tắt đèn, không mở ảnh phòng đẹp nhất để nhìn thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân cắt một mảnh bìa, viết hai chữ dự phòng, đặt dưới chiếc kẹp to Liên đã trả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
