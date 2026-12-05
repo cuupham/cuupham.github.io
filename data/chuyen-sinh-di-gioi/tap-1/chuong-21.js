@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ở lò, Mai dành một góc bàn cho các bản vẽ đã bẩn. Bà bảo đồ ăn để bên kia, giấy khỏi lẫn dầu. An kể chuyện túi nước và lúc mình muốn thêm người kéo đá. Mẹ nghe rồi hỏi cậu đã nói với ai việc nôn nóng ấy chưa. Cậu lắc đầu. Sáng mai cậu sẽ nói với người thợ, để người giữ nhịp công việc biết cả điều chưa thành lỗi, trước khi tiếng búa lại bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi chiều, đường đá cổ hiện ra dưới lớp xây mới, mép tràn có vết mài của nước, rãnh rộng chạy về bãi không nhà, Quế ngồi ngoài dây vẽ lại những chỗ vừa lộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

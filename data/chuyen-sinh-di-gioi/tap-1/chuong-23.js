@@ -27,3 +27,18 @@ export const CHUONG = {
     "Mai hỏi có nên chuẩn bị thêm chỗ ngủ không. An nói có, ở tầng sân trên nếu đường đá thấp phải đóng. Bà kéo sổ người trú, bảo cậu ăn rồi đi báo trạm; phần chỗ nằm bà thu xếp. Cậu mang bát ra cửa, thấy Khang đứng trong mưa nghe người đưa thư nói sát tai. Ông không giấu tờ giấy vào áo nữa. Ông bước lên sân, yêu cầu lấy bản kê thửa đất có thể phải cho nước đi qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Gần giữa buổi, nước bắt đầu qua lòng tràn vừa mở, chỉ một lớp đục mỏng trườn qua đá rồi dày dần, vòng phù văn ở nhánh phụ giữ dòng trong phần việc của nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
