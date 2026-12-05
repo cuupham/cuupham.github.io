@@ -2423,7 +2423,7 @@ export const STORY_INFO = {
   "tap12": {
   "id": "tap-12",
   "tenTap": "Tập 12 · Chỗ cho nước đi",
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "cacChuong": [
     {
       "id": "chuong-331",
@@ -2543,6 +2543,66 @@ export const STORY_INFO = {
       "id": "chuong-350",
       "soChuong": 350,
       "tieuDe": "Thêm mười ngày phải được nhận lại",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-351",
+      "soChuong": 351,
+      "tieuDe": "Người thiết kế hỏi nước sẽ ở lại đâu",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-352",
+      "soChuong": 352,
+      "tieuDe": "Một dãy sọt được lấy khỏi phần được giữ",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-353",
+      "soChuong": 353,
+      "tieuDe": "Đường vòng qua một cánh cửa",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-354",
+      "soChuong": 354,
+      "tieuDe": "Lòng chứa không thay được đất tiêu nước",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-355",
+      "soChuong": 355,
+      "tieuDe": "Giá của dãy sọt được nói thành lời",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-356",
+      "soChuong": 356,
+      "tieuDe": "Chân kê phải đứng trong nét đã nhận",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-357",
+      "soChuong": 357,
+      "tieuDe": "Một lần tháo trước khi có nước",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-358",
+      "soChuong": 358,
+      "tieuDe": "Giọt đầu tiên rời khỏi mối nối",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-359",
+      "soChuong": 359,
+      "tieuDe": "Nước tới đúng lòng được nhận",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-360",
+      "soChuong": 360,
+      "tieuDe": "Khoảng trống đã có một việc làm được",
       "arc": "arc-12"
     }
   ]
