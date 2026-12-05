@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy, Lưu nghe tiếng nước thường dưới hiên, nhờ người chăm giúp kê lại tay. Cậu đã mong phần đập bắt đầu bằng một cửa mở ra cho chứng. Hôm nay chứng còn nguyên, cửa đóng, không ai đứng dưới đối trọng. Cậu học cách nhận đó là một việc đã làm được, dù khoản công ngoài kia vẫn đang chờ người chịu trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch335.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm lẻ hai, sáng sau cuộc kiểm, người nhận sửa đặt bảng công trước người coi cửa, phu đã tới đứng ngoài thanh chắn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch335-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
