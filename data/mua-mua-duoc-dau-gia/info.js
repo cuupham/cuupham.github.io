@@ -149,6 +149,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 147–151, chương 171–175",
       "suKien": "Quỹ chấp thuận hướng bỏ vai trò chờ chiến lược, hẹn nhận hồ sơ rồi mới ban hiệu lực. Duyên nhận các ca kiểm kê có công riêng; nguồn Đông giữ tách quyền. Hai nhóm mua nhận giảm lượng thêm, thuê bước xem và một lượt mang mới tới điểm chung; hàng đã giao, công lượt mới trả đủ, không giữ lịch dài hay dùng lại rổ bếp."
+    },
+    {
+      "moc": "Ngày 152–156, chương 176–180",
+      "suKien": "Quỹ nhận tài sản cùng hồ sơ trong phạm vi Tây, ban quyết định hiệu lực ngày 153 rút Bờ Tây khỏi danh sách trạm chờ chiến lược và không tiếp ca chờ ấy. Máy giữ tại chỗ, không tháo hay cấp vận hành; Duyên kết ca bàn giao có trả công. Đông nhận thông báo mất vai trò chờ, không có thỏa thuận bù. Tuyến dân sự giữ cách nhận từng việc, cha con có buổi riêng; kỳ rà ngày 156 khép tập 6 với nợ nước và câu hỏi cả mùa còn mở."
     }
   ],
   "quanHe": [
@@ -1197,7 +1201,7 @@ export const STORY_INFO = {
   "tap6": {
     "id": "tap-6",
     "tenTap": "Tập 6 · Những người giữ tuyến",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-151",
@@ -1347,6 +1351,36 @@ export const STORY_INFO = {
         "id": "chuong-175",
         "soChuong": 175,
         "tieuDe": "Người nhận đứng trước hàng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Bàn giao không bật máy",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Tên trạm ra khỏi thế chờ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Chiếc ghế quay về bàn ăn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Điều kiện chung để người khác tự chọn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Một dòng đã có thể viết ở thì đã mất",
         "arc": "arc-06"
       }
     ]
