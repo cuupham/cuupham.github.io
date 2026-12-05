@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, Sầm gửi người lái thứ hai mang thư lên bến Cựa bằng tuyến đã kiểm. Thư nhà Kha nằm cùng hòm của dân, báo đoàn tới Hõm Chìm và ngày hỏi tin tiếp. Từ cửa bếp, cậu nhìn hòm đi khuất vào mây, biết con đường đầu tiên họ mở ở đây đang chở giấy, chưa chở được một hòn đảo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Sầm gửi người lái thứ hai mang thư lên bến Cựa bằng tuyến đã kiểm. Từ cửa bếp, cậu nhìn hòm đi khuất vào mây, biết con đường đầu tiên họ mở ở đây đang chở giấy, chưa chở được một hòn đảo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

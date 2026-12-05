@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, cậu trả nợ theo lịch có nghỉ và bữa nóng. Miên không để người làng mang hộ bao, nhưng nhận người thay mình kiểm dây để cô được ngồi ăn. Lúc vòng về không, Kha viết rõ bàn mẫu đã sửa, nguồn cước chưa tìm. Bếp lớn vẫn treo bằng giàn cơ, nguyên vẹn trong tờ ghi việc nhỏ của cậu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, cậu trả nợ theo lịch có nghỉ và bữa nóng. Lúc vòng về không, Kha viết rõ bàn mẫu đã sửa, nguồn cước chưa tìm. Bếp lớn vẫn treo bằng giàn cơ, nguyên vẹn trong tờ ghi việc nhỏ của cậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
