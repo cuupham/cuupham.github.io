@@ -65,6 +65,7 @@ for (const [name, path] of Object.entries(paths)) {
       await page.emulateMedia({ colorScheme: theme });
       await page.goto(path);
       await expect(page.locator('.catalog-results')).toBeVisible();
+      await expect(page.locator('h1')).not.toHaveText(/\.$/);
       await page.evaluate(() => document.fonts.ready);
       await page.addScriptTag({ content: axe });
       const violations = await page.evaluate(async () => (await axe.run(document.querySelector('main'), { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa'] } })).violations);
@@ -102,3 +103,58 @@ test('new serial joins sorted/paginated list from registry alone', async ({ page
   await expect(page.locator('#story-grid > li').first().locator('.release-date')).toHaveText('Ra mắt: 01/01/2030');
   await expect(page.locator('.catalog-results')).toContainText(`${STORIES.length + 1} truyện`);
 });
+
+for (const theme of ['light', 'dark']) {
+  test(`story status palettes: ${theme} AA, catalog/detail consistency and card alignment`, async ({ page }) => {
+    await page.addInitScript(theme => localStorage.setItem('tobirift-theme', theme), theme);
+    await page.goto('/truyen/');
+    await expect(page.locator('.story-card')).toHaveCount(6);
+    const catalog = await page.locator('.story-card').evaluateAll(cards => cards.map(card => {
+      const badge = card.querySelector('.badge');
+      const style = getComputedStyle(badge);
+      const rect = card.getBoundingClientRect();
+      const button = card.querySelector('.button').getBoundingClientRect();
+      return { className: badge.className, bg: style.backgroundColor, ink: style.color,
+        radius: parseFloat(getComputedStyle(card).borderTopLeftRadius),
+        overflow: getComputedStyle(card).overflow, y: rect.y, buttonBottom: button.bottom,
+        genre: getComputedStyle(card.querySelector('.genre-chip')).backgroundColor,
+        href: card.querySelector('a').getAttribute('href') };
+    }));
+    for (const card of catalog) {
+      expect(card.radius).toBeGreaterThanOrEqual(20);
+      expect(card.overflow).toBe('hidden');
+      expect(card.bg).not.toBe(card.genre);
+      for (const peer of catalog.filter(peer => Math.abs(peer.y - card.y) < 1)) {
+        expect(Math.abs(peer.buttonBottom - card.buttonBottom)).toBeLessThanOrEqual(1);
+      }
+    }
+    const ratios = await page.evaluate(() => {
+      const luminance = color => {
+        const rgb = color.match(/[\d.]+/g).slice(0, 3).map(Number).map(n => {
+          const v = n / 255;
+          return v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4;
+        });
+        return rgb[0] * .2126 + rgb[1] * .7152 + rgb[2] * .0722;
+      };
+      return ['sap-co', 'dang-ra', 'hoan-thanh'].map(status => {
+        const badge = document.createElement('span');
+        badge.className = `badge badge-${status}`;
+        badge.textContent = status;
+        document.querySelector('main').append(badge);
+        const style = getComputedStyle(badge);
+        const bg = style.backgroundColor;
+        const a = luminance(style.color), b = luminance(bg);
+        badge.remove();
+        return { status, bg, ratio: (Math.max(a, b) + .05) / (Math.min(a, b) + .05) };
+      });
+    });
+    expect(new Set(ratios.map(palette => palette.bg)).size).toBe(3);
+    for (const { status, ratio } of ratios) expect(ratio, status).toBeGreaterThanOrEqual(4.5);
+    for (const card of catalog.slice(0, 2)) {
+      await page.goto(card.href);
+      await expect(page.locator('#story-status')).toHaveClass(card.className);
+      await expect(page.locator('#story-status')).toHaveCSS('background-color', card.bg);
+      await expect(page.locator('#story-status')).toHaveCSS('color', card.ink);
+    }
+  });
+}
