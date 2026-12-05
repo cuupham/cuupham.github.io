@@ -23,6 +23,6 @@ export const CHUONG = {
     "Người hướng dẫn đối tên, phạm vi và ca rồi mới đưa anh qua lối công vụ được phép. Gian sàn trống có một vệt sáng ngang chân vách, cửa mở về phía đường vận chuyển. Kha đứng ngoài ô giới hạn, không thử gõ vào kết cấu để đoán khả năng chịu tải.",
     "“Chỗ này nhìn được sang khu ở,” anh nói.",
     "“Nhìn được không có nghĩa đường đi đã được nhận cho việc anh muốn.”",
-    "Anh ghi câu ấy cạnh hình cửa. Lượt xem kết thúc đúng giờ; anh không để hộp đồ ở lại đánh dấu. Trên đường về, tiếng chân người hướng dẫn hòa với tiếng xe phía sau vách. Lần đầu tiên trong buổi sáng, Kha nghe thấy hàng xóm tương lai trước khi nghe tiếng xưởng của mình. Anh gửi câu hỏi về đường đi và giới hạn công năng tới đúng đầu nhận, rồi mang chiếc hộp cũ về tàu: tối nay nó vẫn cần chỗ trên toa."
+    "Anh ghi câu ấy cạnh hình cửa. Lượt xem kết thúc đúng giờ; anh không để hộp đồ ở lại đánh dấu. Trên đường về, tiếng chân người hướng dẫn hòa với tiếng xe phía sau vách. Lần đầu tiên trong buổi chiều, Kha nghe thấy hàng xóm tương lai trước khi nghe tiếng xưởng của mình. Anh gửi câu hỏi về đường đi và giới hạn công năng tới đúng đầu nhận, rồi mang chiếc hộp cũ về tàu: tối nay nó vẫn cần chỗ trên toa."
   ]
 };
