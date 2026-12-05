@@ -2709,6 +2709,36 @@ export const STORY_INFO = {
       "soChuong": 375,
       "tieuDe": "Gói giấy tới nơi trước một ca mới",
       "arc": "arc-13"
+    },
+    {
+      "id": "chuong-376",
+      "soChuong": 376,
+      "tieuDe": "Phần công dành cho lúc không được bước vào",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-377",
+      "soChuong": 377,
+      "tieuDe": "Nước thật tới dưới chân bàn",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-378",
+      "soChuong": 378,
+      "tieuDe": "Người được mời không bước qua ranh ướt",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-379",
+      "soChuong": 379,
+      "tieuDe": "Dấu còn lại không phải giờ nước lớn nhất",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-380",
+      "soChuong": 380,
+      "tieuDe": "Kỳ giữ mới không mở lại nền thấp",
+      "arc": "arc-13"
     }
   ]
 }
