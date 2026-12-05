@@ -39,12 +39,13 @@ export class WelcomeGate {
 
   // Welcome art is fetched only when the gate actually shows (L1-P2-18):
   // a #ve deep link or a failed module graph never requests the hero
-  // images. First-visit priority is kept: the images carry
-  // fetchpriority="high" and their sources are assigned before the scene
-  // starts, so the fetch begins the moment the welcome appears.
+  // images. The <img> tags ship with a 1px transparent data-URI src so
+  // html-validate stays green; the real source is assigned here, before
+  // the scene starts, so the fetch begins the moment the welcome appears
+  // (fetchpriority="high" is kept on the elements).
   #assignWelcomeImages() {
     for (const image of this.welcome.querySelectorAll('img[data-src]')) {
-      if (!image.getAttribute('src')) image.src = image.dataset.src;
+      if (image.getAttribute('src') !== image.dataset.src) image.src = image.dataset.src;
     }
   }
 
