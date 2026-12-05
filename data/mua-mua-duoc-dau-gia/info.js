@@ -93,6 +93,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 40–47, chương 61–70",
       "suKien": "Thuê người khảo sát giữ nguồn độc lập; lượt đầu không đạt vì quy ước giờ nhập nhằng, lượt ngắn sau có cặp ảnh trong khoảng đối chiếu đã nhận. Phát nguồn giới hạn cùng lúc, Tây mất lợi thế xem sớm và một đơn phân tích; kho chọn đóng gói từng lô. Đo chung không mở tuyến xe, không gia hạn quyền mùa hay xóa số dư nước vay; đoạn khuất và cả trận mưa còn chưa biết."
+    },
+    {
+      "moc": "Ngày 48–51, chương 71–75",
+      "suKien": "Nghi bán đối chiếu câu hỏi và buổi học đọc nguồn có giới hạn; giữ giờ việc trạm nên mất thêm buổi khách. Người giữ hàng bán được một phần số dư ngay tại kho, chịu giá thấp hơn; không mở tuyến. Hai cách giải thích có thể cùng đúng, khách học tự đọc không cần mua lại phần ấy; không có quan trắc mới."
     }
   ],
   "quanHe": [
@@ -640,6 +644,36 @@ export const STORY_INFO = {
         "id": "chuong-70",
         "soChuong": 70,
         "tieuDe": "Một bản nguồn trên bàn ăn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Câu hỏi mang tới",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Chỗ ngồi bên cửa máy",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Bán ở nơi hàng đang nằm",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Hai cách đọc cùng một vệt",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Người đọc tự chỉ vào ảnh",
         "arc": "arc-03"
       }
     ]
