@@ -229,6 +229,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 272–276, chương 296–300",
       "suKien": "Hai tác giả đối và xác nhận kết quả lần thử, không đặt trước tên chung cho đề nghị sau. Quỹ chốt đủ công đã trả theo điều kiện dừng, không cấp nguồn hay giữ phòng mới. Nghi giữ khoản sống từ đơn riêng, ăn riêng với Duyên và cha theo giờ từng người nhận; không có nhận việc kỹ thuật, báo cây hay quyền đại diện mới. Tự rà ngày 276 khép lần phân lịch hữu hạn có phản đối gây hậu quả thật; quản thiết bị và tiếp cận thường trực chưa đạt. Câu hỏi thiết bị mới chỉ ở trang riêng, chưa gửi hay giao việc; tự rà tiếp ngày 286 hoặc thay đổi thật."
+    },
+    {
+      "moc": "Ngày 277–280, chương 301–305",
+      "suKien": "Nghi gửi câu hỏi của mình tới quỹ đang giữ thiết bị; quỹ nhận trả công lượt đọc hồ sơ hữu hạn, Duyên nhận riêng. Đường dẫn mục động cơ được sửa, con số cấu hình cũ không thành mức giảm. Nghi mất một lượt việc riêng vì không nhận kịp giờ. Quỹ cấp công mới cho nhận dạng ngoài; ký hiệu nhìn thấy khớp mục bàn giao, phần nối khuất chưa được xác nhận. Không mở vỏ, cấp điện hay trao lại khóa; chưa có phương án giảm công suất."
     }
   ],
   "quanHe": [
@@ -2206,6 +2210,43 @@ export const STORY_INFO = {
         "soChuong": 300,
         "tieuDe": "Điều đã dừng và điều còn phải hỏi",
         "arc": "arc-10"
+      }
+    ]
+  },
+  "tap11": {
+    "id": "tap-11",
+    "tenTap": "Tập 11 · Quyền rút máy",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-301",
+        "soChuong": 301,
+        "tieuDe": "Câu hỏi mang tới người đang giữ máy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-302",
+        "soChuong": 302,
+        "tieuDe": "Chị nhận một lượt đọc",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-303",
+        "soChuong": 303,
+        "tieuDe": "Con số thuộc về cấu hình cũ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-304",
+        "soChuong": 304,
+        "tieuDe": "Buổi chiều đã dùng hết",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-305",
+        "soChuong": 305,
+        "tieuDe": "Quyền đứng trước vỏ máy",
+        "arc": "arc-11"
       }
     ]
   }
