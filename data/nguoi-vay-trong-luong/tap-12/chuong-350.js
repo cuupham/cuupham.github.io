@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi Du tới, cô nhờ anh giữ hộ một góc vải đúng lúc kẻ nếp, rồi bảo đã xong để anh buông tay. Vật chặn giấy của Kha nằm cạnh phần thư riêng, nặng đúng như lúc cô nhấc nó lên lau bàn. Cô nhớ anh, kéo ghế cho người đang đứng và mở đĩa quả đã rửa. Trên Mũi Dền, một chiếc móc đã trống hàng; dưới nền, một tấm bàn có vải mới. Những nơi xa còn ngày mai của họ, còn cô khép cửa trước gió để ăn bữa tối của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi Du tới, cô nhờ anh giữ hộ một góc vải đúng lúc kẻ nếp, rồi bảo đã xong để anh buông tay. Vật chặn giấy của Kha nằm cạnh phần thư riêng, nặng đúng như lúc cô nhấc nó lên lau bàn. Cô nhớ anh, kéo ghế cho người đang đứng và mở đĩa quả đã rửa. Trên Mũi Dền, một chiếc móc đã trống hàng; dưới nền, một tấm bàn có vải mới. Những nơi xa còn ngày mai của họ, còn cô khép cửa trước gió để ăn bữa tối của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

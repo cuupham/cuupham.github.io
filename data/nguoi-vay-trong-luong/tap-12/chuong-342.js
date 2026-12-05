@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, em làm phần luyện còn lại rồi cất bút theo giờ ngủ đã định. Trên trang cuối có một hình thước quay đầu, em vẽ mũi tên để nhớ phải nhìn câu hỏi trước. Nét hình xấu, nhưng em không xé. Ngoài sân, tiếng ai giũ chiếu khiến bụi lấp lánh qua khe cửa. Rêu khép vở, để đầu ngày mai không bắt đầu bằng đôi mắt cay. Bài đánh giá còn chưa diễn ra. Điều em có tối ấy là một cách ngồi chậm lại và một chỗ trống vừa đủ cho chiếc rương."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, em làm phần luyện còn lại rồi cất bút theo giờ ngủ đã định. Trên trang cuối có một hình thước quay đầu, em vẽ mũi tên để nhớ phải nhìn câu hỏi trước. Nét hình xấu, nhưng em không xé. Ngoài sân, tiếng ai giũ chiếu khiến bụi lấp lánh qua khe cửa. Rêu khép vở, để đầu ngày mai không bắt đầu bằng đôi mắt cay. Bài đánh giá còn chưa diễn ra. Điều em có tối ấy là một cách ngồi chậm lại và một chỗ trống vừa đủ cho chiếc rương.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
