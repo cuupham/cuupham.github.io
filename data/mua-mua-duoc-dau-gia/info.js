@@ -221,6 +221,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 252–256, chương 276–280",
       "suKien": "Mẫu gấp giả định che mất chữ phủ định nên Nghi giữ nguyên câu liền và tách lời đáp của tác giả. Cha không nhận vai đại diện hay cho dùng tên, cuộc gọi vẫn riêng. Hai tác giả đối đúng bản trước khi được đặt lời mời ở chỗ tiếp nhận quỹ; Đông cấp khoản mới hữu hạn cho một buổi đọc và chép sạch, không có quản trạm hay tiếp nhận thường trực. Một người cho giữ phản đối không tên về sổ liên hệ chung, không cho thu cách liên hệ. Chưa đáp được trong buổi nên hai tác giả rút mục sổ khỏi lần trình, đối bản rồi mới nộp quỹ; phần còn lại chưa được dân cư đồng ý, quyền quản lý thực tế chưa giao. Rà ngày 256 giữ giới hạn và nguồn vườn cũ; tự rà tiếp ngày 266 hoặc thay đổi phù hợp, mốc 420 không đổi."
+    },
+    {
+      "moc": "Ngày 267–271, chương 291–295",
+      "suKien": "Nghi nhận làm bộ bài tập giả định cầm đọc trong giờ nghỉ, sửa lỗi mép gấp và câu giao việc thừa, giao đúng một bộ rồi nhận đủ công. Chi bìa và giờ giao làm giảm phần còn lại; chưa có quyền sao thêm hay đơn tiếp. Khách riêng không được tính thành dân cư đã tiếp cận đề xuất, tên nhóm không được dùng đổi giảm giá."
     }
   ],
   "quanHe": [
@@ -2137,6 +2141,36 @@ export const STORY_INFO = {
         "id": "chuong-290",
         "soChuong": 290,
         "tieuDe": "Phần quyền đã dùng để dừng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-291",
+        "soChuong": 291,
+        "tieuDe": "Tờ giấy phải nằm trong hai bàn tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-292",
+        "soChuong": 292,
+        "tieuDe": "Mép gấp che mất chữ chưa",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-293",
+        "soChuong": 293,
+        "tieuDe": "Đáp án không nằm trong giọng người bán",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-294",
+        "soChuong": 294,
+        "tieuDe": "Bộ giấy rời khỏi bàn người soạn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-295",
+        "soChuong": 295,
+        "tieuDe": "Không mua lời nhận xét kèm tên",
         "arc": "arc-10"
       }
     ]
