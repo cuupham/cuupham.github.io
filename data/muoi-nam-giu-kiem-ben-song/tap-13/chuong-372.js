@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lưu nhờ khép rèm lúc ánh sáng chói tới mắt. Cậu đã dùng hết lượt đọc, cần nghỉ thay vì kiếm người khác nói tiếp. Trước khi gói giấy lại, Vạn đặt mục chuyển người lên trên cùng. Từ hôm nay có một bàn nhận phải trả lời, và câu hỏi không còn chỉ trôi theo vết sẹo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch372.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm mười bốn, người đối nguồn dừng ngón tay trước cột người giao, không cho viên chép kéo nét sang cột bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch372-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
