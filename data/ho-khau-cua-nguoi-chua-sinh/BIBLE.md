@@ -1,4 +1,14 @@
 # ho-khau-cua-nguoi-chua-sinh | agent retrieval SSOT
+
+cost-carry:doc-chong | onset/use=ch2 graymat+exactparcel+allocation; habitationtrace ONLY; stopped60beats<90 yet numbness+familiar-route lapse; independent habitation evidence still required; not a refund for early abort.
+carry:Miên | ch61 numbness→unnoticed papercut; ch180 needs clip/ch271 broken penstroke; ch417 still reads routecard/ch420 needs clip+still numb. These are continuing functional losses, not evidence of another activation or another debit.
+carry:Định | prior overuse/route-memory harm sourcech2; ch151 changed landmark defeats routecard; ch180 finite mail help ends without cure; ch419 actual ONE-matter representative+supported trip, future outside-scope help still needed.
+recovery-evidence:doc-chong | no recovery-start event or restored function established by these sources; assistance/meal/rest/corrected legal record/representation does not establish recovery; no duration or reset inferred from elapsed chapter count.
+scope:doc-chong | ch211 cannot read unopened finance pages/ch271 cannot decide who may represent Túc/ch331 cannot read former housemate consent; ordinary source checks, consent and competent authority resolve those questions, not a new effect.
+identity:doc-chong | Đọc Chồng historical17; Chồng Thửa same operation from131/once-only rename bridge/no activation or buff; info.js firstNamed17/canonicalFrom131/highlight.from131;121–130 excluded from technique highlighting, no retrofit.
+closure-links | ch300 false biological claim corrected≠forgiven or true-family grant; ch417 ALL audited source+outgoing paths reconciled/release implemented≠all public budget cash paid; ch418 school manual renewal finite≠machine repaired; ch419 finite representation≠all future needs met; ch420 informed true-family decision+actual source/receipt≠waiver of old false statement.
+remaining-ordinary | ch416 Vân self-paid claim unresolved+optional new canopy deferred/safety retained; ch420 book shelf unfunded+Miên harm+Định support continue. Physical ink-fading cause unknown in retained record; no newly promised investigation or post420 arc.
+
 status: complete | upstream1-410; localauthored411-420; all14volumescomplete | target420 immutable | series.json=14 arcs×30 | actualending420 | no sequel/restart
 world: contemporary unnamed city; phường Cồn; hẻm Bờ Gạch; address/identity coupled to anomalous allocations; future-child rights erode living recognition; memory != machine status
 cast: Lê Miên27 contract registrar, spatial/map expert; Túc16 foster brother erased class list7days beforech1; Định archivist prior overuse damaged route memory; Hạnh laundry night worker mother1; Dì Sương food stall/witness; Bách chief with budget constraint
