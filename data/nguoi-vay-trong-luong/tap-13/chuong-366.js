@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, em ghé Miên trả chiếc giỏ mượn đựng sách. Cô đang lựa mấy lá úa ở chậu, không hỏi điểm ngay. Rêu kể mình đã để trống một kết luận dù có thể tính được số. Miên hỏi em có ghi vì sao không. Em nói có, rồi cùng cô nhìn chiếc lá rời khỏi cuống bằng một chạm nhẹ. Em về khi đèn ngõ vừa lên. Bài đang chờ chấm nằm ở lớp; trong túi em còn hộp cơm đã rửa và tờ lịch đủ chỗ cho ngày nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, em ghé Miên trả chiếc giỏ mượn đựng sách. Cô đang lựa mấy lá úa ở chậu, không hỏi điểm ngay. Rêu kể mình đã để trống một kết luận dù có thể tính được số. Miên hỏi em có ghi vì sao không. Em nói có, rồi cùng cô nhìn chiếc lá rời khỏi cuống bằng một chạm nhẹ. Em về khi đèn ngõ vừa lên. Bài đang chờ chấm nằm ở lớp; trong túi em còn hộp cơm đã rửa và tờ lịch đủ chỗ cho ngày nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

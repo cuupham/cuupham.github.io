@@ -14,3 +14,18 @@ export const CHUONG = {
     "Sáng gửi thư, trời khô. Miên đi cùng túi chợ, dừng ở quầy xác nhận nơi nhận rồi mới giao phong bì. Khi về, chiếc ghế mượn ở cạnh cửa sổ, chân đã kê bằng miếng gỗ vừa. Cô ngồi xuống với bát nước ấm, nhìn chậu có thêm lá nhỏ. Trên Bãi Vành, Sen sẽ còn phải đợi giấy và thử lại; ở đây cô cũng chưa mua chiếc cho riêng mình. Khoảng đợi ấy đủ để lưng cô nghỉ, đủ cho một buổi sáng không có việc nào cần nhận thay ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng gửi thư, trời khô. Miên đi cùng túi chợ, dừng ở quầy xác nhận nơi nhận rồi mới giao phong bì. Khi về, chiếc ghế mượn ở cạnh cửa sổ, chân đã kê bằng miếng gỗ vừa. Cô ngồi xuống với bát nước ấm, nhìn chậu có thêm lá nhỏ. Trên Bãi Vành, Sen sẽ còn phải đợi giấy và thử lại; ở đây cô cũng chưa mua chiếc cho riêng mình. Khoảng đợi ấy đủ để lưng cô nghỉ, đủ cho một buổi sáng không có việc nào cần nhận thay ai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
