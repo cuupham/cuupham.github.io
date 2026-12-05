@@ -185,10 +185,10 @@ async function checkTotals() {
 // but every copy must match this one canonical copy byte-for-byte, so a
 // background/theme change in one place cannot silently drift from the rest.
 const CRITICAL_STYLE = `
-    html { background: #f5f7fb; color-scheme: light; }
-    html[data-theme="dark"] { background: #0e1626; color-scheme: dark; }
+    html { background: #f4f3ef; color-scheme: light; }
+    html[data-theme="dark"] { background: #141414; color-scheme: dark; }
     @media (prefers-color-scheme: dark) {
-      html:not([data-theme="light"]) { background: #0e1626; }
+      html:not([data-theme="light"]) { background: #141414; }
     }
   `;
 
@@ -211,7 +211,7 @@ async function checkCriticalStyle() {
   for (const path of files) {
     const html = readFileSync(path, 'utf8');
     for (const [, block] of html.matchAll(/<style>([\s\S]*?)<\/style>/g)) {
-      if (!block.includes('html { background: #f5f7fb')) continue;
+      if (!block.includes('html { background: #f4f3ef')) continue;
       checked += 1;
       assert.equal(block, CRITICAL_STYLE,
         `${path}: critical <style> block differs from the canonical copy`);
