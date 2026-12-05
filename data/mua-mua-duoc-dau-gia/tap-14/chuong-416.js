@@ -1,0 +1,31 @@
+export const CHUONG = {
+  "id": "chuong-416",
+  "soChuong": 416,
+  "tieuDe": "Một lời chào hàng được gạch đi",
+  "arc": "arc-14",
+  "noiDung": [
+    "“Dòng này vẫn còn bán cái đã tháo.” Duyên đặt ngón tay cạnh bản giới thiệu Hà Nghi đang sửa, không đặt vào tờ báo chăm cây nằm gấp riêng trong túi cô.",
+    "Ngày ba trăm chín mươi hai, Nghi đối phần mô tả còn dùng của Bờ Tây trong giờ việc đã nhận. Duyên có quãng đọc thuộc công việc riêng đã được nhận và trả theo nguồn trạm, không có lời nhờ xem giúp lúc hết ca.",
+    "Năng lực gắn với cụm quạt đã tháo không còn được chào. Nghi đã rút lời chào chức năng ấy trong lần quyết định tài sản, nhưng một bản mô tả dùng lại vẫn giữ cách nói đủ rộng để người hỏi tưởng có thể đặt việc khác.",
+    "Cô kéo bản đó ra, giữ dấu sửa và ngày thay. Không có ai đã được nhận đơn mới theo dòng ấy; phát hiện hôm nay không cho phép cô kể rằng mình vừa hủy một hợp đồng chưa từng tồn tại.",
+    "“Em định viết còn khả năng khi có bổ sung,” cô nói.",
+    "“Có phần bổ sung nào được nhận rồi?”",
+    "“Chưa.”",
+    "Cô gạch cả mệnh đề đang định thêm. Cụm đã gửi giữ không phải đồ đợi mình rảnh mang về, và cái động cơ cũ cũng không thể được đếm thêm một lần thành công suất mới mất.",
+    "Duyên đọc phần còn lại: trạng thái ngừng đã có từ trước, giới hạn tài sản và nguồn nhận câu hỏi trong giờ thực có. Chị không ký một chứng nhận vận hành. Nghi ghi đúng vai trò người đọc, không nâng lên thành kiểm định toàn trạm.",
+    "Một người hỏi dịch vụ nhận bản sửa trong đúng lượt liên hệ của họ. Khi biết không có chức năng mình cần, người ấy thôi hỏi giá. Nghi kết lượt, mất khả năng có đơn từ câu hỏi đó mà không đổi thành khoản thiệt hại bắt quỹ phải bù.",
+    "“Em có thể nhận việc chép của họ,” Duyên nói.",
+    "“Nếu họ hỏi việc chép. Họ đang cần thứ mình không bán được.”",
+    "Chị rút tay khỏi mép bàn, để cô hoàn tất trả lời. Nghi không thấy mình cao thượng; cô thấy khoảng tiền chưa có mà lúc nãy đã suýt tính vào một tuần đỡ chật.",
+    "Trong túi cô có bản đối nước của vườn mới. Cô lấy nó ra sau khi phần việc trạm kết, cộng lại phần riêng còn đủ cho lần mua đã dự tính. Mất một đơn có thể làm cô bỏ món muốn mua thêm, không tự động cho cô rút tiền nước.",
+    "Duyên thu tờ thuộc công việc của mình. Nghi định mời chị tới xem hai cây nhưng dừng ở câu hỏi có muốn nhận lời mời riêng hay không, không mang lịch trống của chị điền trước vào cuối buổi chăm.",
+    "“Hôm nay chị muốn về,” chị đáp.",
+    "“Vậy hôm nay chị về.”",
+    "Không cần một lời hẹn bù. Chị đã có mặt ở những buổi phải giữ người và máy an toàn; rời đi đúng giờ không khiến phần đã làm biến mất.",
+    "Nghi trả lại chỗ bàn, đối người nhận phần tin còn trong giờ đã cấp rồi kết phần của mình. Hai đội đã tháo thêm máy, nhưng công việc không thu nhỏ ngay thành một câu kết đủ để mọi người được nghỉ vĩnh viễn.",
+    "Cô nghe lại phần được phép từ Đông để sửa một câu so sánh trên ghi chú. An Kha chịu việc rút lời chào ở trạm anh; cô không biết cấu hình bên trong ngoài báo đã nhận, không có quyền dùng chỗ thiếu làm bằng chứng Tây và Đông mất ngang nhau.",
+    "Bản giới thiệu cuối buổi ngắn hơn. Nó không hứa chạy lại sau hết đình chiến, không dùng chuyện trồng cây để chứng minh người chỉ huy đã làm đủ với mọi người.",
+    "Nghi gấp nó, cất riêng với giấy việc. Lần này cô nhớ rõ chỗ một lời chào đã bị gạch: khoảng trắng không có tiền trả cho cô, nhưng cũng không đẩy một người hỏi mới tới trước cái máy không còn làm được điều họ cần.",
+    "Khi ra khỏi trạm, cô không gọi Duyên quay lại xem bản sạch. Chị đã đọc đủ phần nhận đọc; cô tự chịu nét sửa cuối cùng và đi mua bữa tối vừa với khoản mình còn."
+  ]
+};

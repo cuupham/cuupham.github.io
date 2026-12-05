@@ -293,6 +293,10 @@ export const STORY_INFO = {
 {
   "moc": "Ngày 387–391, chương 411–415",
   "suKien": "Cha con cùng chọn rồi nhận hai cây lê mới bằng tiền riêng; trồng cây thứ nhất, dừng đúng giới hạn nền và giờ, buổi sau trồng cây thứ hai. Nhận chăm hữu hạn theo cây thực; buổi chăm đầu đã làm và trả công, không bảo đảm sống hay thu hoạch."
+},
+{
+  "moc": "Ngày 392–396, chương 416–420",
+  "suKien": "Giữ trạng thái máy và trách nhiệm cũ; bản kết không dùng tên hay vườn riêng để bán sự tha thứ. Đình chiến khép đúng hết ngày 394, không tự gia hạn. Cha con thực chăm, mua nước riêng; các quyền giữ khô được nhận từng nơi trước tự rà 396. Truyện kết ở vườn hai cây đã trồng trên dải thuê mới, không lấy lại đất cũ hay xóa nghĩa vụ."
 }
   ],
   "quanHe": [
@@ -402,7 +406,7 @@ export const STORY_INFO = {
       "suKien": "Ch420: sau chiến dịch hạ lũ thành công, hai đội tháo bớt máy, đình chiến có thời hạn; Nghi và cha lập vườn nhỏ nơi mới; không lấy lại đất cũ."
     }
   ],
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1 · Cửa sổ mưa đầu",
@@ -2837,158 +2841,188 @@ export const STORY_INFO = {
   "tap14": {
     "id": "tap-14",
     "tenTap": "Tập 14 · Khu vườn không phải đất cũ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
-  {
-    "id": "chuong-391",
-    "soChuong": 391,
-    "tieuDe": "Phần máy không có tên trong lời cảm ơn",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-392",
-    "soChuong": 392,
-    "tieuDe": "Một giờ không được viết hai lần",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-393",
-    "soChuong": 393,
-    "tieuDe": "Khoảng trống chưa được phép đặt đồ",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-394",
-    "soChuong": 394,
-    "tieuDe": "Bản của Đông không phải bản sao",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-395",
-    "soChuong": 395,
-    "tieuDe": "Tiền cho một câu trả lời khác ý",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-396",
-    "soChuong": 396,
-    "tieuDe": "Cha nhận một câu hỏi chưa có vườn",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-397",
-    "soChuong": 397,
-    "tieuDe": "Bữa ăn có chỗ cho lời chê",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-398",
-    "soChuong": 398,
-    "tieuDe": "Mảnh đất đẹp ở phía bên kia lối",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-399",
-    "soChuong": 399,
-    "tieuDe": "Dải đất chỉ đủ để hỏi việc nhỏ",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-400",
-    "soChuong": 400,
-    "tieuDe": "Giữ hai trang ở hai chỗ",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-401",
-    "soChuong": 401,
-    "tieuDe": "Một vật được khoanh ở phía Đông",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-402",
-    "soChuong": 402,
-    "tieuDe": "Mở phần che để biết phải giữ gì",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-403",
-    "soChuong": 403,
-    "tieuDe": "Khoảng yên phải có người nhận",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-404",
-    "soChuong": 404,
-    "tieuDe": "Cụm quạt rời khỏi dàn",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-405",
-    "soChuong": 405,
-    "tieuDe": "Đông trả giá bằng phần của Đông",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-406",
-    "soChuong": 406,
-    "tieuDe": "Cha giữ lại nửa mẫu",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-407",
-    "soChuong": 407,
-    "tieuDe": "Buổi chăm không có tên con",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-408",
-    "soChuong": 408,
-    "tieuDe": "Hai chỗ đất chưa có cây",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-409",
-    "soChuong": 409,
-    "tieuDe": "Mười ngày không tự kéo dài",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-410",
-    "soChuong": 410,
-    "tieuDe": "Chỗ trống được giữ cho cây thật",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-411",
-    "soChuong": 411,
-    "tieuDe": "Cây được chọn bằng tay",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-412",
-    "soChuong": 412,
-    "tieuDe": "Hai bầu đất tới điểm nhận",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-413",
-    "soChuong": 413,
-    "tieuDe": "Bàn tay rời cán cuốc",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-414",
-    "soChuong": 414,
-    "tieuDe": "Khoảng cách giữa hai gốc",
-    "arc": "arc-14"
-  },
-  {
-    "id": "chuong-415",
-    "soChuong": 415,
-    "tieuDe": "Người chăm về đúng giờ",
-    "arc": "arc-14"
-  }
-]
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Phần máy không có tên trong lời cảm ơn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Một giờ không được viết hai lần",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Khoảng trống chưa được phép đặt đồ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Bản của Đông không phải bản sao",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Tiền cho một câu trả lời khác ý",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Cha nhận một câu hỏi chưa có vườn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Bữa ăn có chỗ cho lời chê",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Mảnh đất đẹp ở phía bên kia lối",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Dải đất chỉ đủ để hỏi việc nhỏ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Giữ hai trang ở hai chỗ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Một vật được khoanh ở phía Đông",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Mở phần che để biết phải giữ gì",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Khoảng yên phải có người nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Cụm quạt rời khỏi dàn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Đông trả giá bằng phần của Đông",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-406",
+        "soChuong": 406,
+        "tieuDe": "Cha giữ lại nửa mẫu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-407",
+        "soChuong": 407,
+        "tieuDe": "Buổi chăm không có tên con",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-408",
+        "soChuong": 408,
+        "tieuDe": "Hai chỗ đất chưa có cây",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-409",
+        "soChuong": 409,
+        "tieuDe": "Mười ngày không tự kéo dài",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-410",
+        "soChuong": 410,
+        "tieuDe": "Chỗ trống được giữ cho cây thật",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Cây được chọn bằng tay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Hai bầu đất tới điểm nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Bàn tay rời cán cuốc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Khoảng cách giữa hai gốc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Người chăm về đúng giờ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Một lời chào hàng được gạch đi",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Trang kết không mượn tên người chết",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Hết ngày thứ mười",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Dây buộc được nới ra",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Vườn nhỏ ở nơi mới",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
