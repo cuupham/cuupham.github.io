@@ -4,6 +4,9 @@ import { GAMES } from './games.js';
 import { urlTruyen } from '../src/features/novel/story-data.js';
 
 // The 9-truyen ID and slug are frozen for existing links.
+// Deliberately kept (L4-P2-02): the title now reads "13 truyện" but
+// renaming the id/slug would break existing links; the mismatch is
+// cosmetic, not a broken link.
 const overviewId = '9-truyen-tren-tobirift';
 const storyCount = STORIES.length;
 const overviewTitle = `${storyCount} truyện trên Tobirift`;

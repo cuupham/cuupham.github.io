@@ -1,7 +1,7 @@
 import { taoMinhHoa } from '../features/novel/artwork.js';
 import { createChapterHighlighter, namesFromInfo, appendHighlightedText } from '../features/novel/proper-names.js?v=20261204-techniques-1';
 import { PROPER_NAME_SEEDS } from '../features/novel/proper-name-seeds.js?v=20261204-techniques-1';
-import { STORIES } from '../../data/stories.js?v=20261204-techniques-1';
+import { STORIES } from '../../data/stories.js';
 import {
   SETTINGS_KEY,
   loadSettings,
