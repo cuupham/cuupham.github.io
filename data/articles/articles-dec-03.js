@@ -1,7 +1,7 @@
 export const ARTICLES_DEC_03 = [
   {
     "id": "chon-o-di-mua",
-    "title": "Chọn ô đi mưa: gọn nhẹ mà không ướt",
+    "title": "Chọn ô đi mưa gọn túi, đủ che và chịu được gió",
     "date": "2026-12-03",
     "category": "Thời trang & phong cách",
     "excerpt": "Cách chọn ô đi mưa gọn túi mà vẫn đủ che khi đi bộ. Xem nên chọn tán rộng bao nhiêu và kiểm tra khung ô thế nào nếu hay gặp gió.",
@@ -74,12 +74,12 @@ export const ARTICLES_DEC_03 = [
       "<p>Tổ chức Y tế Thế giới (WHO) khuyến nghị người trưởng thành vận động cường độ vừa ít nhất 150 phút mỗi tuần. Một cách chia thời gian là vận động khoảng 30 phút mỗi ngày, 5 ngày mỗi tuần. Tập 5 phút vẫn hơn là không vận động, nhưng riêng 5 phút không thể thay thế mức khuyến nghị này.</p>",
       "<p>Một buổi tập ngắn vào sáng sớm không quyết định việc giảm cân. Với mục tiêu này, tập đều đặn và ăn uống phù hợp có vai trò lớn hơn. Tổng lượng vận động trong cả ngày cũng quan trọng hơn việc tập riêng vào buổi sáng.</p>",
       "<h2>Bắt đầu bằng đi bộ tại chỗ</h2>",
-      "<p>Buổi sáng tới, hãy thử đi bộ tại chỗ ở nhịp thoải mái để làm quen với việc vận động sau khi thức dậy. Khi muốn dành thêm thời gian cho việc đi bộ, hãy xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a>.</p>"
+      "<ol><li>Sáng mai, thử đi bộ tại chỗ ở nhịp thoải mái để làm quen với việc vận động sau khi thức dậy.</li><li>Khi muốn đi bộ lâu hơn, xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a>.</li></ol>"
     ]
   },
   {
     "id": "chon-den-ban-hoc",
-    "title": "Chọn đèn bàn học: sáng đủ mà không chói",
+    "title": "Chọn đèn bàn học đủ sáng mà không chói mắt",
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Xem cách chọn độ rọi trên trang sách, màu ánh sáng và đèn ít gây chói. Bài viết cũng hướng dẫn chỉnh đèn khi học buổi tối hoặc dùng màn hình.",
@@ -104,7 +104,7 @@ export const ARTICLES_DEC_03 = [
   },
   {
     "id": "cham-soc-giay-da",
-    "title": "Chăm sóc giày da: sạch và bền",
+    "title": "Chăm sóc giày da: cách làm sạch, dưỡng và đánh xi",
     "date": "2026-12-03",
     "category": "Thời trang & phong cách",
     "excerpt": "Xem cách làm sạch, dưỡng và đánh xi giày da trơn theo số lần mang. Bài viết cũng hướng dẫn hong giày bị ướt và làm sạch da lộn bằng bàn chải khô.",
@@ -158,7 +158,7 @@ export const ARTICLES_DEC_03 = [
   },
   {
     "id": "nau-com-toi-30-phut",
-    "title": "Nấu cơm tối trong 30 phút sau giờ làm",
+    "title": "Nấu cơm tối sau giờ làm: ba món trong 30 phút",
     "date": "2026-12-03",
     "category": "Đời sống",
     "excerpt": "Ba món dưới đây mất khoảng 25–30 phút nếu cơm đã chín hoặc kịp chín song song. Xem thứ tự hấp đậu hũ trứng, nấu canh và xào bò, cùng cách chuẩn bị sẵn cho những tối bận.",
@@ -240,7 +240,7 @@ export const ARTICLES_DEC_03 = [
   },
   {
     "id": "sao-luu-tin-nhan-dien-thoai",
-    "title": "Sao lưu tin nhắn điện thoại: chuyển SMS, MMS và iMessage khi đổi máy",
+    "title": "Đổi điện thoại mới: sao lưu và chuyển SMS, MMS",
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Sao lưu và khôi phục tin nhắn khi đổi điện thoại. Xem cách chuyển SMS giữa iPhone và Android và kiểm tra đoạn chat cũ trước khi xóa máy.",
@@ -267,7 +267,7 @@ export const ARTICLES_DEC_03 = [
   },
   {
     "id": "di-cho-cuoi-tuan",
-    "title": "Đi chợ cuối tuần: mua gì cho cả tuần",
+    "title": "Đi chợ cuối tuần: lên thực đơn và mua đủ cho cả tuần",
     "date": "2026-12-03",
     "category": "Đời sống",
     "excerpt": "Lên thực đơn theo số bữa ăn ở nhà rồi ghi những món còn thiếu. Ưu tiên rau lá và cá tươi cho đầu tuần, dành rau củ cứng và đồ đông lạnh cho các bữa sau.",
@@ -320,7 +320,7 @@ export const ARTICLES_DEC_03 = [
   },
   {
     "id": "tat-tu-dong-cap-nhat-ung-dung",
-    "title": "Tắt tự động cập nhật ứng dụng: khi nào nên tắt, khi nào nên để",
+    "title": "Khi nào nên tắt tự động cập nhật ứng dụng?",
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Khi nào nên tắt tự động cập nhật ứng dụng? Xem cách chỉnh trên iPhone và Android để chọn lúc cài bản mới hoặc chỉ cập nhật qua Wi-Fi.",
