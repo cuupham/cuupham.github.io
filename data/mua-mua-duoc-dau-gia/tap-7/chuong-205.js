@@ -7,7 +7,7 @@ export const CHUONG = {
     "Hà Nghi đưa cả bản cuối lẫn những trang thử có dấu tới bàn. Người mua không mở túi tiền trước. Ngày một trăm tám mươi hai, họ đối từng chỗ đã nhận sửa, bỏ tờ cũ sang bên khi tìm thấy phần thay đúng.",
     "Chỗ thiếu giờ vẫn được giữ thiếu, nhưng câu hỏi và phần giải đã nhận cùng một mục tiêu. Bài đủ mốc có dữ kiện riêng. Trang trùng đã bỏ, không lén trở lại dưới một tiêu đề khác cho bộ bài trông dày.",
     "“Bản này tôi có thể in cho người học tiếp?”",
-    "“Đúng bản này, trong nhóm học của anh, theo phần đã nhận. Không gồm tài liệu cũ hay nguồn thật.”",
+    "“Đúng bản này, trong nhóm học của ông, theo phần đã nhận. Không gồm tài liệu cũ hay nguồn thật.”",
     "Người mua đọc phần quyền dùng, rồi ghi nhận phiên bản cùng ngày giao. Họ trả khoản đã thỏa thuận sau khi nhận đủ bộ. Nghi đối tiền và chứng từ, tới lúc ấy mới viết công đã hoàn tất vào phần thu của mình.",
     "Bên mua lấy một tờ trắng từ chỗ của họ, thử chép lại bố cục để dùng. Lần này Nghi không nói muốn thêm mỗi bản thì phải hỏi giá. Khoản cô vừa nhận đã bao gồm quyền ấy trong giới hạn đã ghi.",
     "Sự im lặng làm cô nhận ra mình đã bán một điều khác bản lẻ. Người tổ chức có thể dùng lại bộ này mà không gọi cô tới, cũng không trả thêm mỗi lần một người mới ngồi xuống bàn.",
