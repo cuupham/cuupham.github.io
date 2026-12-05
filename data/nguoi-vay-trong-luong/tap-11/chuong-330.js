@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi dọn bàn, Miên chạm chiếc cúc gỗ cũ trong ngăn và nhớ Kha rõ đến nhói. Cậu đã mất; mùa nước, những bản sửa và các lớp học không đổi được điều ấy. Cô giữ tay một lúc trên mép ngăn rồi khép lại, đem chiếc khăn mới vá ra phơi nốt chỗ còn ẩm. Ngoài ngõ, người trực về sau ca đã bàn giao, tiếng dép đi qua khoảng sáng rồi xa dần. Cô gọi Du giúp giữ đầu khăn, hai người mắc nó lên dây. Gió đưa vải lên, để lộ mảnh trời chưa tối ở phía những bến còn xa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch330.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi dọn bàn, Miên chạm chiếc cúc gỗ cũ trong ngăn và nhớ Kha rõ đến nhói. Cậu đã mất; mùa nước, những bản sửa và các lớp học không đổi được điều ấy. Cô giữ tay một lúc trên mép ngăn rồi khép lại, đem chiếc khăn mới vá ra phơi nốt chỗ còn ẩm. Ngoài ngõ, người trực về sau ca đã bàn giao, tiếng dép đi qua khoảng sáng rồi xa dần. Cô gọi Du giúp giữ đầu khăn, hai người mắc nó lên dây. Gió đưa vải lên, để lộ mảnh trời chưa tối ở phía những bến còn xa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch330-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
