@@ -101,6 +101,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 52–56, chương 76–80",
       "suKien": "Kết thúc giờ quan sát đã cấp, báo khoảng thiếu nguồn; mưa tự nhiên khiến kho giữ chuyến và đầu nhận đổi bữa. Hai người dùng nguồn tài trợ riêng lượt đo độc lập có điều kiện; lượt thực thấy nước mảnh ở hõm cỏ, không biết nguồn hay đỉnh mưa. Phát nguồn cùng lúc, thu công giải thích riêng; rà nợ nước chưa có phần trả mới, giữ giới hạn công trình và quyền mùa."
+    },
+    {
+      "moc": "Ngày 57–61, chương 81–85",
+      "suKien": "Nghi tự chịu chi làm mẫu đọc nguồn dùng lại, từ chối bán quyền dùng riêng giá cao. Thử thực ở kho buộc sửa cách dẫn quyết định; một bản được nhận trả tiền, công kiểm trích được trả riêng, chưa có nguồn trả nước mới."
+    },
+    {
+      "moc": "Ngày 62–66, chương 86–90",
+      "suKien": "Cha từ chối dùng sân vườn làm lớp học; khép lịch đo, giữ nguồn và ý kiến có tên độc lập. Nghi bán bản thứ hai cho người làm dịch vụ đọc khác, khách kho tự dùng nguồn dài; chặng đo chung khép, mất lợi thế độc quyền, chưa có phân lượt hay trả nước mới."
     }
   ],
   "quanHe": [
@@ -588,7 +596,7 @@ export const STORY_INFO = {
   "tap3": {
     "id": "tap-3",
     "tenTap": "Tập 3 · Giá của một dự báo",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-61",
@@ -708,6 +716,66 @@ export const STORY_INFO = {
         "id": "chuong-80",
         "soChuong": 80,
         "tieuDe": "Phần đã mua, phần còn nợ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Trang giấy cần cả hai tay",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Giá của phần có thể dùng lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Chỗ trắng không được cắt đi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Người đứng ở phía sau ghế",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Một bản được trả tiền",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Sân vườn không phải phòng học",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Khép lịch đo, giữ nguyên nguồn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Người mua cũng có thể bán",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Lần đọc không có người làm mẫu",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Phần việc không còn phải đi qua cô",
         "arc": "arc-03"
       }
     ]
