@@ -2040,6 +2040,36 @@ export const STORY_INFO = {
         "soChuong": 275,
         "tieuDe": "Tờ giấy bị trả về ngay tại cửa",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Nếp gấp làm mất một câu",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Cha không điền vào ô đại diện",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Chỉ một mục được đem ra hỏi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Một câu không làm sổ nhỏ lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Bản chung mất đi một phần",
+        "arc": "arc-10"
       }
     ]
   }
