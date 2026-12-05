@@ -202,7 +202,6 @@ a { color: inherit; }
 }
 
 .site-nav a,
-a.header-label,
 .quiet-link {
   display: inline-flex;
   align-items: center;
@@ -217,7 +216,7 @@ a.header-label,
 }
 
 .site-nav::-webkit-scrollbar { display: none; }
-.site-nav a:hover, a.header-label:hover, .quiet-link:hover {
+.site-nav a:hover, .quiet-link:hover {
   color: var(--accent);
   background: var(--quiet-hover);
   text-decoration: none;
@@ -325,11 +324,7 @@ a.header-label,
 
 .wordmark img { display: block; flex-shrink: 0; }
 
-.header-label { color: var(--muted); font-size: var(--font-sm); font-weight: 600; }
-a.header-label { text-decoration: none; }
-
 h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
-h1 span { color: var(--accent); }
 
 .button {
   min-height: calc(var(--touch) + var(--space-1));
@@ -421,7 +416,6 @@ h1 span { color: var(--accent); }
 
 @media (max-width: 48rem) {
   .site-header { min-height: 3.75rem; }
-  .header-label, a.header-label { display: none; }
   .site-nav {
     gap: var(--space-xs);
     padding: var(--space-1);
@@ -432,10 +426,9 @@ h1 span { color: var(--accent); }
   .site-header .site-nav a[href="#ve"] { display: none; }
 }
 
-/* Màn hẹp ≤390px: logo thay link Trang chủ. Các trang game dùng điều hướng ở chân trang. */
+/* Màn hẹp ≤390px: điều hướng cuộn ngang; các trang game dùng điều hướng ở chân trang. */
 @media (max-width: 24.375rem) {
   .site-header { gap: var(--space-xs); }
-  .site-header .site-nav a[href="/"],
   .site-header:has(+ :is(.game-page, .games-page)) .site-nav { display: none; }
   .site-nav { padding: var(--space-1) var(--space-xs); }
   .site-nav a,
