@@ -13,3 +13,18 @@ export const CHUONG = {
     "Ra cửa, Kha thấy Miên đã về trước, để mảnh giấy báo người nhận dây thay mình. Cậu định đuổi xe rồi dừng, tự nhắc quãng đi hôm nay đã đủ. Người đánh xe chờ cậu uống hết nước. Tiếng chuông từ gian tập vọng ra trong lúc Hạc kiểm lại khung để cất. Nó không gọi ai quay vào làm thêm. Kha đặt lịch khám lên đầu túi, nghĩ tới Củ có thể không nhận tuần tới, tới một buổi học vẫn phải dựng được nếu câu trả lời là không. Chiếc khung gỗ nhỏ nằm yên phía sau cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra cửa, Kha thấy Miên đã về trước, để mảnh giấy báo người nhận dây thay mình. Cậu định đuổi xe rồi dừng, tự nhắc quãng đi hôm nay đã đủ. Người đánh xe chờ cậu uống hết nước. Tiếng chuông từ gian tập vọng ra trong lúc Hạc kiểm lại khung để cất. Nó không gọi ai quay vào làm thêm. Kha đặt lịch khám lên đầu túi, nghĩ tới Củ có thể không nhận tuần tới, tới một buổi học vẫn phải dựng được nếu câu trả lời là không. Chiếc khung gỗ nhỏ nằm yên phía sau cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

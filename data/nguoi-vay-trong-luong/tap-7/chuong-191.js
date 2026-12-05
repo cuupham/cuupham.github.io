@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều, Hòe nhận bản sao có dấu phạm vi và bảng những trang chưa mở. Cô tính thêm công sao, cước gửi rồi đưa từng khoản cho người giữ quỹ đối chiếu kiểm. Nhóm chọn xin sổ cuối qua đường giám sát, không lấy tiền thuê nhà cho chuyến tới trung tâm. Kha gửi Du một mảnh thư riêng, chỉ báo phụ lục chưa đọc và tên người nhận yêu cầu. Cậu không thêm rằng sắp biết hết. Khi xe về nghiêng qua một mối nối, cậu giữ túi giấy bằng tay phải, nghe những trang bên trong sột soạt như một công việc vừa có đáy để đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Hòe nhận bản sao có dấu phạm vi và bảng những trang chưa mở. Cô tính thêm công sao, cước gửi rồi đưa từng khoản cho người giữ quỹ đối chiếu kiểm. Nhóm chọn xin sổ cuối qua đường giám sát, không lấy tiền thuê nhà cho chuyến tới trung tâm. Kha gửi Du một mảnh thư riêng, chỉ báo phụ lục chưa đọc và tên người nhận yêu cầu. Cậu không thêm rằng sắp biết hết. Khi xe về nghiêng qua một mối nối, cậu giữ túi giấy bằng tay phải, nghe những trang bên trong sột soạt như một công việc vừa có đáy để đứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Khi niêm thư, Kha thấy vệt mực nơi ngón trái làm nhòe chữ cuối. Cậu chép lại dòng địa chỉ, giữ lá trong không cần đẹp. Ngoài sân, Ráng trả nốt ca vá bao, Nhót dọn xe giao bánh cho sáng. Chuyện người khác vẫn có giờ kết thúc dù hồ sơ này chưa có. Cậu ăn cùng Miên, nghe cô kể một đoạn dây bị khách trả vì đo thiếu. Đêm ấy vòng đo không thêm nợ. Lá thư đi sáng mai mang một lời có thể làm được: cậu sẽ giữ phần Du cho chia sẻ đúng chỗ đã được chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi niêm thư, Kha thấy vệt mực nơi ngón trái làm nhòe chữ cuối. Cậu chép lại dòng địa chỉ, giữ lá trong không cần đẹp. Ngoài sân, Ráng trả nốt ca vá bao, Nhót dọn xe giao bánh cho sáng. Chuyện người khác vẫn có giờ kết thúc dù hồ sơ này chưa có. Cậu ăn cùng Miên, nghe cô kể một đoạn dây bị khách trả vì đo thiếu. Đêm ấy vòng đo không thêm nợ. Lá thư đi sáng mai mang một lời có thể làm được: cậu sẽ giữ phần Du cho chia sẻ đúng chỗ đã được chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
