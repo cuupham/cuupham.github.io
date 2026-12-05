@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về cô ghé mua đinh cho cái móc áo trong nhà. Người bán dùng một thanh đo nhẵn, đầu bọc đồng đã xước. Cô chờ anh đếm đủ, không biến câu chuyện lớp học thành cuộc kiểm quầy hàng. Khi về, cô đóng móc thấp hơn một chút để không phải với vai. Chiếc áo Kha đã khô, cô gấp vào ngăn riêng. Cây thước cũ của mình nằm bên hộp chỉ; cô đặt nó ra ánh sáng, nhìn hai đầu, rồi ghi thêm một câu hỏi cho bài học tuần sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường về cô ghé mua đinh cho cái móc áo trong nhà. Người bán dùng một thanh đo nhẵn, đầu bọc đồng đã xước. Cô chờ anh đếm đủ, không biến câu chuyện lớp học thành cuộc kiểm quầy hàng. Khi về, cô đóng móc thấp hơn một chút để không phải với vai. Chiếc áo Kha đã khô, cô gấp vào ngăn riêng. Cây thước cũ của mình nằm bên hộp chỉ; cô đặt nó ra ánh sáng, nhìn hai đầu, rồi ghi thêm một câu hỏi cho bài học tuần sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
