@@ -37,7 +37,7 @@ Add `games/<id>.html` with a matching module under `src/pages/`, using the exist
 
 ## Legacy URLs
 
-GitHub Pages serves the old root paths as static HTML documents with HTTP 200. Each redirect stub uses an immediate client-side meta refresh and includes a canonical URL and a Vietnamese fallback link. Site navigation and the sitemap use the current URLs. The story, reader, and character templates can recover query parameters from legacy bookmarks when the browser supplies a same-origin referrer.
+GitHub Pages serves the old root paths as static HTML documents with HTTP 200. Each redirect stub uses an immediate client-side meta refresh and includes a canonical URL and a Vietnamese fallback link. Site navigation and the sitemap use the current URLs. The story, reader, and character templates can recover query parameters from legacy bookmarks when the browser supplies a same-origin referrer. `npm run check:site` verifies every stub: refresh, canonical, and fallback link must agree and point at an existing file, and every registered game and story must have its root stub. Only the eight existing article stubs are checked; new articles do not need one.
 
 ## Tests
 

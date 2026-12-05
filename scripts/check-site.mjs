@@ -1,8 +1,8 @@
 import { validateStoryTechniques } from '../tools/proper-names/validate-techniques.mjs';
 import '../tools/proper-names/techniques-regression.mjs';
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
-import { join, resolve } from 'node:path';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { join, relative, resolve, sep } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
 
@@ -192,23 +192,22 @@ const CRITICAL_STYLE = `
     }
   `;
 
-function htmlFiles(dir) {
-  const found = [];
+const skippedDirectories = ['node_modules', '.git', 'tests'];
+
+function* siteFiles(dir, extensions, skipped = skippedDirectories) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     if (entry.isDirectory()) {
-      if (['node_modules', '.git', 'tests'].includes(entry.name)) continue;
-      found.push(...htmlFiles(join(dir, entry.name)));
-    } else if (entry.isFile() && entry.name.endsWith('.html')) {
-      found.push(join(dir, entry.name));
+      if (skipped.includes(entry.name)) continue;
+      yield* siteFiles(join(dir, entry.name), extensions, skipped);
+    } else if (entry.isFile() && extensions.some(extension => entry.name.endsWith(extension))) {
+      yield join(dir, entry.name);
     }
   }
-  return found;
 }
 
 async function checkCriticalStyle() {
-  const files = htmlFiles(root);
   let checked = 0;
-  for (const path of files) {
+  for (const path of siteFiles(root, ['.html'])) {
     const html = readFileSync(path, 'utf8');
     for (const [, block] of html.matchAll(/<style>([\s\S]*?)<\/style>/g)) {
       if (!block.includes('html { background: #f4f3ef')) continue;
@@ -256,12 +255,102 @@ async function checkSitemap() {
   return STORIES.length;
 }
 
+async function checkLegacyRedirects() {
+  const { GAMES } = await import('../data/games.js');
+  const { STORIES } = await import('../data/stories.js');
+  const { ARTICLES } = await import('../data/articles.js');
+  const origin = 'https://cuupham.github.io';
+  const expected = new Map([
+    ...GAMES.map(({ href }) => [href.slice('/games/'.length), href]),
+    ...STORIES.map(({ trangChiTiet }) => [trangChiTiet.replace('/', '-'), `/${trangChiTiet}`]),
+    ['games.html', '/games/'],
+    ['stories.html', '/truyen/'],
+    ['bai-viet.html', '/bai-viet/'],
+    ['story.html', '/truyen/story.html'],
+    ['read.html', '/truyen/read.html'],
+    ['characters.html', '/truyen/characters.html'],
+  ]);
+  const rootPages = readdirSync(root, { withFileTypes: true })
+    .filter(entry => entry.isFile() && entry.name.endsWith('.html'))
+    .map(entry => entry.name);
+  const articleIds = new Set(ARTICLES.map(({ id }) => id));
+  const stubPaths = new Set();
+  for (const file of new Set([...expected.keys(), ...rootPages])) {
+    if (file === 'index.html' || file === '404.html') continue;
+    assert.ok(statSync(join(root, file), { throwIfNoEntry: false })?.isFile(),
+      `${file}: missing expected redirect stub`);
+    const html = readFileSync(join(root, file), 'utf8')
+      .replace(/<!--[\s\S]*?-->|<(script|style)(?=[\s>])[^>]*>[\s\S]*?<\/\1\s*>/gi, '');
+    const tags = [...html.matchAll(htmlTag)].filter(([, closing]) => !closing)
+      .map(([, , name, source]) => [name.toLowerCase(), attributes(source)]);
+    const refresh = tags.filter(([name, attrs]) =>
+      name === 'meta' && attrs.get('http-equiv')?.toLowerCase() === 'refresh');
+    // Article stubs cover existing legacy URLs only. ARTICLES can grow independently.
+    const isArticle = /^bai-viet-.*\.html$/.test(file);
+    if (!expected.has(file) && !isArticle && refresh.length === 0) continue;
+    assert.equal(refresh.length, 1, `${file}: expected one meta refresh`);
+    const target = /^0;\s*url=(\/[^\s]+)$/i.exec(refresh[0][1].get('content') ?? '')?.[1];
+    assert.ok(target && !target.startsWith('//'), `${file}: invalid meta refresh target`);
+    if (expected.has(file)) {
+      assert.equal(target, expected.get(file), `${file}: wrong meta refresh target`);
+    }
+    if (isArticle) {
+      const id = /^\/bai-viet\/bai-viet\.html\?bai=([^&#?]+)$/.exec(target)?.[1];
+      assert.ok(articleIds.has(id), `${file}: invalid article redirect target ${target}`);
+    }
+    const canonicals = tags.filter(([name, attrs]) =>
+      name === 'link' && attrs.get('rel')?.toLowerCase().split(/\s+/).includes('canonical'));
+    assert.deepEqual(canonicals.map(([, attrs]) => attrs.get('href')), [`${origin}${target}`],
+      `${file}: canonical URL must match the refresh target`);
+    const fallbacks = tags.filter(([name, attrs]) => name === 'a' && attrs.has('href'));
+    assert.deepEqual(fallbacks.map(([, attrs]) => attrs.get('href')), [target],
+      `${file}: fallback link must match the refresh target`);
+    const targetPath = target.split('?')[0];
+    const targetFile = targetPath.endsWith('/') ? `${targetPath}index.html` : targetPath;
+    assert.ok(statSync(join(root, targetFile), { throwIfNoEntry: false })?.isFile(),
+      `${file}: redirect target file ${targetFile} is missing`);
+    stubPaths.add(`/${file}`);
+  }
+
+  function checkUrl(value, file) {
+    const url = URL.parse(value, `${origin}/${file}`);
+    assert.ok(url?.hostname !== 'cuupham.github.io' || !stubPaths.has(url.pathname),
+      `${file}: references legacy URL ${value}`);
+  }
+
+  const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
+  for (const [, url] of sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)) {
+    checkUrl(decodeEntities(url.trim()), 'sitemap.xml');
+  }
+  for (const path of siteFiles(root, ['.html', '.js'], [...skippedDirectories, 'test-results'])) {
+    const file = relative(root, path).split(sep).join('/');
+    const source = readFileSync(path, 'utf8');
+    for (const [, closing, , rawAttrs] of source.replace(/<!--[\s\S]*?-->/g, '').matchAll(htmlTag)) {
+      if (closing) continue;
+      const attrs = attributes(rawAttrs);
+      for (const name of ['href', 'src']) {
+        if (attrs.has(name)) checkUrl(attrs.get(name), file);
+      }
+    }
+    if (file.endsWith('.js')) {
+      for (const [, , url] of source.matchAll(/\b(?:href|src)\b["']?\s*[:=]\s*(["'`])([^"'`\r\n]*)\1/g)) {
+        checkUrl(url, file);
+      }
+    }
+  }
+  return stubPaths.size;
+}
+
 async function main() {
   const { infos } = await check('Story registry and volumes', checkRegistry);
   await check('Home, story index, and overview totals', checkTotals);
   await check('Sitemap covers all stories', async () => {
     const checked = await checkSitemap();
     console.log(`Sitemap: ${checked} story URLs present`);
+  });
+  await check('Legacy redirect stubs', async () => {
+    const checked = await checkLegacyRedirects();
+    console.log(`Legacy redirects: ${checked} stubs checked and no legacy URLs referenced`);
   });
   await check('Critical inline style block', async () => {
     const checked = await checkCriticalStyle();
