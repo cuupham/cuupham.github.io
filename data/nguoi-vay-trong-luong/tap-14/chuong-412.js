@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước lúc ngủ, Rêu ghi khoản dành cho những ngày chưa nhận công vào sổ riêng, đủ cho khoảng nghỉ em đã tính. Em để tờ bàn giao vừa một mặt giấy ở ngăn giữ chứng từ, không treo lên tường. Ngày đã làm có dấu vết của nó, cả lần phải hỏi lại chữ lẫn bữa ăn giữa ca. Em tắt đèn, nghe nước nhỏ ngoài máng và kéo chăn. Sáng mai em định ra chợ cùng Dậu, một cuộc hẹn không cần ai đóng dấu trước khi có thể thành thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch412.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước lúc ngủ, Rêu ghi khoản dành cho những ngày chưa nhận công vào sổ riêng, đủ cho khoảng nghỉ em đã tính. Em để tờ bàn giao vừa một mặt giấy ở ngăn giữ chứng từ, không treo lên tường. Ngày đã làm có dấu vết của nó, cả lần phải hỏi lại chữ lẫn bữa ăn giữa ca. Em tắt đèn, nghe nước nhỏ ngoài máng và kéo chăn. Sáng mai em định ra chợ cùng Dậu, một cuộc hẹn không cần ai đóng dấu trước khi có thể thành thật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch412-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
