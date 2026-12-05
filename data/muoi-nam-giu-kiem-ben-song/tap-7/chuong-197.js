@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy Vạn ăn ở bàn ngoài thay vì vào phòng. Lưu không gọi, để người giúp được có một bữa riêng sau ngày phải nhắc lại sai lầm của người mình chăm. Miên hỏi cậu muốn giữ phần cơm nóng không. Cậu nói có, rồi nhờ mai hỏi Vạn thích nghỉ ca nào khi đủ người thay. Đó không phải tiền mua tha thứ, chỉ là một lựa chọn đáng lẽ anh luôn có. Giữa hai tiếng mõ gọi lượt ngoài sông, Lưu nghe khoảng im dài mà hôm trước mình đã không chịu dừng vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ việc kho trở lại một mình với sơ đồ lối rút, Vạn chỉ một cọc sai khoảng rồi thôi, không kéo vị trí Dực xa thêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

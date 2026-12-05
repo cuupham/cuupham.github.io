@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều muộn, cáng lại nằm trống dưới mái. Người mang đã nhận công khảo, kể cả không có ai được đưa đi. Lưu nhờ kéo rèm cho nhìn hết khoảng sân, không xin thêm lượt ngồi thử để bớt tiếc tiền. Đường ra ngoài vừa rõ hơn, vừa có nhiều điểm dừng hơn điều cậu từng tưởng. Cậu chưa biết nơi xét sẽ chọn phòng nào; ít nhất ngày mai, nếu có người hỏi vì sao chưa đi, câu trả lời sẽ không chỉ là cậu nói mình đau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt cáng trống trước cửa, Lưu nhìn sơ đồ thấy một nét mực cũng là chỗ bắt người khác gắng quá sức.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối chiều, Lành báo ca khảo cuối trùng buổi có việc thuê giá cao. Hực nhìn chỗ ghi người lái, chưa hỏi chị bỏ việc. Lưu thấy những cái tên quanh cáng đều có đường riêng đang chạy. Cậu muốn nói mình sẽ tự xoay, nhưng nhìn chân dưới chăn rồi im. Câu cần nói là họ có thể trả bao nhiêu, cần ai đúng giờ và ai có quyền từ chối. Ở ngoài, Dực đã lên xe, đem theo hạn bốn ngày của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực tới cùng lịch thuyền lương phải rời bến trong bốn ngày, Lưu xin mở cửa phòng đủ để nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

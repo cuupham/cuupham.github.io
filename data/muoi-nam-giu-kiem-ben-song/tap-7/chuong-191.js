@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối đến, giấy nhận địa chỉ nằm cạnh bát thuốc đã dùng, không phải tấm bùa đặt trên gối. Lưu nhờ cất nó vào ngăn khô rồi xin nghe chuyện chiếc ghế Nứa đóng. Miên kể chân ghế còn khập khiễng trong hình, không đoán thằng bé buồn hay vui thay nó. Hai người cười một chút. Ngoài bến vẫn có người đối sổ, và tên cậu đã tới đúng chỗ phải tới. Ngày mai, điều khó hơn là đưa thân thể có tên ấy tới một căn phòng nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người hỏi sổ tới trước giờ mở mái, Hực không gọi Lưu trốn, chỉ xin đọc rõ phần bến phải giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
