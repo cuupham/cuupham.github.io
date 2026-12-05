@@ -83,7 +83,7 @@ console.log(`Article fallback: ${items.length} records, page size ${config.pageS
 // SEO counts are a build artifact from the same registry and chapter metadata.
 const storyPath = new URL('../truyen/index.html', import.meta.url);
 const storyHTML = readFileSync(storyPath, 'utf8');
-const description = `Khám phá ${COLLECTIONS.stories.source.length} truyện với ${STORY_OVERVIEW.chapterTotal} chương trên Tobirift. Tìm truyện theo tên và lọc theo trạng thái.`;
+const description = `Khám phá ${COLLECTIONS.stories.source.length} truyện với ${STORY_OVERVIEW.chapterTotal} chương trên Tobirift. Tìm truyện theo tên và lọc theo thể loại, trạng thái.`;
 const descriptionMatches = [...storyHTML.matchAll(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g)];
 // L2-P2-17: nếu cả hai thẻ mô tả biến mất, replace là no-op và --check vẫn
 // đậu — yêu cầu đúng 2 thẻ trước khi so sánh.
