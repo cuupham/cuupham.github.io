@@ -173,6 +173,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 197–201, chương 221–225",
       "suKien": "Đông tự hỏi tuyến, trả công trực tiếp; Nghi nhận việc soạn trang chung riêng, không được xem nguồn mới. Buổi thử sửa câu hỏi quá rộng, Đông công bố mô tả giới hạn; đúng phiên bản được các bên xác nhận trước khi gửi và nhận, công soạn được trả. Chỉ nhận câu hỏi, chưa nhận thông báo vận hành hay phân lượt."
+    },
+    {
+      "moc": "Ngày 202–206, chương 226–230",
+      "suKien": "Đông thuê Tuân xác định nội dung thông báo và thuê Nghi chuyển thành mẫu có phạm vi riêng; Nghi giữ cuộc gặp cha riêng. Thử trên bàn lộ câu hỏi bị tách khỏi phần chưa biết; sửa để tờ hồi đáp vẫn giữ giới hạn, xác nhận trước khi giao và trả công. Rà ngày 206 giữ trách nhiệm gửi sớm, hạn nguồn và các nghĩa vụ riêng; chưa có thông báo cho lượt máy thật, nguồn nước mới, phân lượt hay mở đường."
     }
   ],
   "quanHe": [
@@ -1685,6 +1689,36 @@ export const STORY_INFO = {
         "id": "chuong-225",
         "soChuong": 225,
         "tieuDe": "Có người nhận một câu hỏi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Giờ của người đang làm việc khác",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Bữa ăn không đợi bản giao",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Tờ thứ hai còn trên bàn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Một bản dùng được để nói chưa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Kỳ rà giữ hai loại kết quả",
         "arc": "arc-08"
       }
     ]
