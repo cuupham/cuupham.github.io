@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều xuống, tên bên nộp được đặt ở đầu một đường, còn những người có thể đã chịu tiền vẫn để trống. Lưu thôi thấy khoảng trống ấy như sự thất bại của người đọc. Nó giữ một điều cần thiết: chưa người sống nào bị xóa khỏi món thu chỉ vì trên sổ lớn đã có một quầy đứng tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm chín mươi tám, người giữ sổ kéo chặn giấy về mép bàn, ngăn bản chứng vừa cấp bị gió lật, người đọc đã nhìn thấy chỗ mang tên bên nộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

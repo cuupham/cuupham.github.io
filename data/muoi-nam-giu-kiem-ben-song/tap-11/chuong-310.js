@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối buổi, bì báo nhận nằm trong chiếc túi đã vá. Đường chỉ giữ được miệng túi, không giữ được mọi người ở quanh Lưu. Cậu để Vạn đi đúng giờ rồi nhìn nước ngoài cửa. Một khoản đã tới kho; còn trước khi nó tới đó, ai đã mất dụng cụ, và ai có quyền buộc họ phải mất?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm hai mươi tám, Lưu mở chiếc túi đã vá để Vạn đặt giấy báo nhận vào, rồi nhờ anh buộc lại, chưa có quyết định xóa nợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
