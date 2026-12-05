@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Kha treo tấm bảng cùng Vực. Người thợ chỉ dùng tay lành, từ chối bê khung nặng khi được hỏi. Họ nhờ người giữ kho giúp, trả công đúng sổ. Đèn trên bảng sáng vừa đủ đọc giờ mở, chẳng soi hết cả chợ hạn nhưng giữ được một cửa người đi ca đêm có thể tìm tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Kha treo tấm bảng cùng Vực. Người thợ chỉ dùng tay lành, từ chối bê khung nặng khi được hỏi. Họ nhờ người giữ kho giúp, trả công đúng sổ. Đèn trên bảng sáng vừa đủ đọc giờ mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

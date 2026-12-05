@@ -11,3 +11,18 @@ export const CHUONG = {
     "Một khóa cứu hộ kẹt vì mỡ đóng bụi. Họ thay khóa trước buổi nhận việc, lưu chiếc cũ làm mẫu kiểm. Kha cất thư nhà trong áo, phụ kéo hình nhân qua lan can. Tin quê và chuyến đi mới nằm ở hai đầu một sợi dây; cậu cần cả hai đầu được buộc thật trước lúc rời bến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở bến, Sầm cho xem thiết bị hạ tầng mây. Miên bắt thử đường kéo người lên khi tay người ấy không còn giữ được móc. Kha phụ kéo hình nhân qua lan can, thư nhà cất trong áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
