@@ -1,5 +1,6 @@
 import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
+  mucTieuChuong: 30,
   id: 'trinh-tham-bi-an',
   tieuDe: "Khoản Chi Cho Người Chết",
   trangThai: TRANG_THAI.HOAN_THANH,
