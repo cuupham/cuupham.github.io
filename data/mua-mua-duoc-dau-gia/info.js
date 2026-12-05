@@ -249,6 +249,10 @@ export const STORY_INFO = {
   {
     "moc": "Ngày 307–311, chương 331–335",
     "suKien": "Tuân trả riêng một lượt đọc lời xin xét chỗ sau kho. Người đang giữ vật liệu từ chối nhường khi chưa có nơi làm thay; nhận phạm vi đo không dời đồ, có công giờ riêng. Quỹ cấp riêng khảo sát địa hình và tuyến thoát nước; đo khô có điểm nền chênh trong phạm vi tới được, nền dưới vật liệu và cửa nhận ngoài phạm vi chưa biết. Chưa nối với hõm cỏ hay dẫn nước. Tuyến nhận riêng nguồn thử bố trí trong nhà với vật mẫu, chưa chuyển thật hay cấp đất."
+  },
+  {
+    "moc": "Ngày 312–316, chương 336–340",
+    "suKien": "Thử bố trí khô thất bại ở lượt xoay vật mẫu; giảm chỗ giữ trong nhà để mở đủ khoảng làm, có nhận phạm vi và nguồn di chuyển mới. Chuyển bàn cùng vật liệu thật, kiểm thao tác đạt trong giới hạn; Tuân thực giảm lượng nhận, mất một phần đơn thay vì dồn lên cao hay sang chỗ khác. Các bên ký quyền để trống hữu hạn và tiếp cận đo mới có điều kiện, chưa đào hay dẫn nước. Trả công và kết gói đã làm; tự rà 316 giữ khảo sát nền bị che/cửa nhận và thương lượng lâu dài cho bước sau, mốc tự xem 326 hoặc thay đổi thật."
   }
 ],
   "quanHe": [
@@ -2449,6 +2453,36 @@ export const STORY_INFO = {
       "id": "chuong-335",
       "soChuong": 335,
       "tieuDe": "Chỗ thay không vừa một lượt xoay",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-336",
+      "soChuong": 336,
+      "tieuDe": "Vật mẫu mắc ở lượt quay",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-337",
+      "soChuong": 337,
+      "tieuDe": "Bàn đi vào phần sức chứa đã bỏ",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-338",
+      "soChuong": 338,
+      "tieuDe": "Lô hàng không được gọi tới",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-339",
+      "soChuong": 339,
+      "tieuDe": "Bà ký phần được để trống",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-340",
+      "soChuong": 340,
+      "tieuDe": "Khoảng trống không phải một dòng chảy",
       "arc": "arc-12"
     }
   ]
