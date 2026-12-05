@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà, cô khâu nốt góc khăn đã bỏ dở. Chỗ vải chồng hơi dày khiến kim khó qua, cô phải đổi góc cầm. Quy chế được đặt trên kệ gần cửa, cùng các giấy của căn nhà đang ở. Thư Kha vẫn nằm trong ngăn riêng. Miên không mang chúng ra chứng minh điều gì vừa được quyết định. Cô mở cửa lấy sáng, nghe hai người hàng xóm bàn chỗ phơi quần áo. Nền chung vừa có thêm quy tắc, còn từng nhà vẫn phải tự hỏi nhau những câu nhỏ mỗi ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà, cô khâu nốt góc khăn đã bỏ dở. Chỗ vải chồng hơi dày khiến kim khó qua, cô phải đổi góc cầm. Quy chế được đặt trên kệ gần cửa, cùng các giấy của căn nhà đang ở. Thư Kha vẫn nằm trong ngăn riêng. Miên không mang chúng ra chứng minh điều gì vừa được quyết định. Cô mở cửa lấy sáng, nghe hai người hàng xóm bàn chỗ phơi quần áo. Nền chung vừa có thêm quy tắc, còn từng nhà vẫn phải tự hỏi nhau những câu nhỏ mỗi ngày.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

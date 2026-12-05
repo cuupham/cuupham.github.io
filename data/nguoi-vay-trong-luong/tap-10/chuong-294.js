@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà trước lúc nắng rời cửa, Miên viết hai buổi mới vào lịch bằng nét mực nhỏ. Không phải tên mình phủ kín cột, chỉ hai khoảng đã chọn và có nơi kết thúc. Cô đặt kim vào túi để khỏi rơi, mang chậu cây ra hứng phần sáng còn lại. Kha đã từng ngồi ở chiếc ghế khác, trong một căn phòng khác; nghĩ tới cậu vẫn làm cổ họng cô nghẹn. Cô ngồi cùng cảm giác ấy một lúc, rồi đứng dậy rửa chén mình dùng buổi sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà trước lúc nắng rời cửa, Miên viết hai buổi mới vào lịch bằng nét mực nhỏ. Không phải tên mình phủ kín cột, chỉ hai khoảng đã chọn và có nơi kết thúc. Cô đặt kim vào túi để khỏi rơi, mang chậu cây ra hứng phần sáng còn lại. Kha đã từng ngồi ở chiếc ghế khác, trong một căn phòng khác; nghĩ tới cậu vẫn làm cổ họng cô nghẹn. Cô ngồi cùng cảm giác ấy một lúc, rồi đứng dậy rửa chén mình dùng buổi sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

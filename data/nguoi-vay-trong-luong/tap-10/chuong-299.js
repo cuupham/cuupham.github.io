@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi ngủ, cô cất giấy hoàn tất hai buổi vào ngăn, cạnh giấy của đợt dạy trước nhưng không nhập số giờ cho gọn. Quả chặn đồng giữ mép vải trên bàn, không giữ cô ngồi lại. Miên đặt tay lên mặt đồng nguội rồi rút về, tắt đèn. Kha đã mất; việc nói rõ điều ấy trong lòng vẫn có hôm đau như mới. Cô nằm nghe Du khép cửa ngoài sau lời chào, tiếng bước anh xa dần, rồi tiếng lá chạm cửa sổ trong căn nhà còn sáng một vệt trăng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, cô cất giấy hoàn tất hai buổi vào ngăn, cạnh giấy của đợt dạy trước nhưng không nhập số giờ cho gọn. Quả chặn đồng giữ mép vải trên bàn, không giữ cô ngồi lại. Miên đặt tay lên mặt đồng nguội rồi rút về, tắt đèn. Kha đã mất; việc nói rõ điều ấy trong lòng vẫn có hôm đau như mới. Cô nằm nghe Du khép cửa ngoài sau lời chào, tiếng bước anh xa dần, rồi tiếng lá chạm cửa sổ trong căn nhà còn sáng một vệt trăng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy túi mới chỉ xong một bên. Cô đặt nó cạnh phong bì chưa dán để chờ câu trả lời về kiểu đóng, không may nốt theo ý mình rồi gọi đó là biết bác thích gì. Trên cao, khoảng hiên trong thư vẫn thuộc buổi chiều của Sen. Dưới này cô dời ghế gần cửa, ngồi uống hết chén nước đã nguội. Tiếng người ngoài ngõ nhỏ dần. Miên gác chân lên bậc, cảm thấy mặt đá giữ hơi ấm ban ngày, trong khi phía trên những đám mây còn giấu đi Bãi Vành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm ấy túi mới chỉ xong một bên. Cô đặt nó cạnh phong bì chưa dán để chờ câu trả lời về kiểu đóng, không may nốt theo ý mình rồi gọi đó là biết bác thích gì. Trên cao, khoảng hiên trong thư vẫn thuộc buổi chiều của Sen. Dưới này cô dời ghế gần cửa, ngồi uống hết chén nước đã nguội. Tiếng người ngoài ngõ nhỏ dần. Miên gác chân lên bậc, cảm thấy mặt đá giữ hơi ấm ban ngày, trong khi phía trên những đám mây còn giấu đi Bãi Vành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều ấy cô tước rau cạnh cửa sổ, để những sợi dài cuộn vào lòng giỏ. Tờ thông báo kết thúc kỳ thử nằm dưới quả chặn đồng, chỉ một trang liên quan tới cô. Ngoài đường, xe vẫn đi theo lối kho; không có đoàn nào kéo qua sân vì một cuộc họp đã xong. Miên nấu chậm, nhận ra mình chưa biết bó rau này mềm đến mức nào thì vừa. Cô nếm thử một cọng, thêm chút nước, để bữa tối có thời gian riêng của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều ấy cô tước rau cạnh cửa sổ, để những sợi dài cuộn vào lòng giỏ. Tờ thông báo kết thúc kỳ thử nằm dưới quả chặn đồng, chỉ một trang liên quan tới cô. Ngoài đường, xe vẫn đi theo lối kho; không có đoàn nào kéo qua sân vì một cuộc họp đã xong. Miên nấu chậm, nhận ra mình chưa biết bó rau này mềm đến mức nào thì vừa. Cô nếm thử một cọng, thêm chút nước, để bữa tối có thời gian riêng của nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
