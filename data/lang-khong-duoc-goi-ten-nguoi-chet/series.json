@@ -1,0 +1,195 @@
+{
+  "id": "lang-khong-duoc-goi-ten-nguoi-chet",
+  "tieuDe": "Làng Không Được Gọi Tên Người Chết",
+  "target": 420,
+  "nhanVat": [
+    {
+      "id": "vu-theu",
+      "ten": "Vũ Thêu",
+      "vaiTro": "Người chép văn tế biết chữ Nôm, trở về làng Vạc; được dì Bến nuôi, sợ giọng mẹ đã mất."
+    },
+    {
+      "id": "vu-thi-ben",
+      "ten": "Vũ Thị Bến",
+      "vaiTro": "Dì Bến, dì ruột và người từng nuôi Thêu; giữ chìa từ đường, làm chủ lễ; chân trái khó gập.",
+      "aliases": [
+        "dì Bến",
+        "Bến"
+      ]
+    },
+    {
+      "id": "dao",
+      "ten": "Đào",
+      "vaiTro": "Con gái Nguyễn Cự, mẹ Tín, làm nghề dệt; nhà mất tiếng sau lần đọc đầu."
+    },
+    {
+      "id": "tin",
+      "ten": "Tín",
+      "vaiTro": "Con trai Đào; nghe được, dùng chuông xe đạp gọi người khi mất tiếng."
+    },
+    {
+      "id": "nguyen-cu",
+      "ten": "Nguyễn Cự",
+      "vaiTro": "Cha đã mất của Đào, người chở gạch; tên bị ghi thành Phạm Cự trong gia phả.",
+      "aliases": [
+        "Phạm Cự"
+      ]
+    },
+    {
+      "id": "san",
+      "ten": "Sản",
+      "vaiTro": "Ông Sản, giữ tiền giỗ và sổ chi từ đường; không mặc nhiên biết mọi việc của đời trước."
+    },
+    {
+      "id": "vu-lua",
+      "ten": "Vũ Lụa",
+      "vaiTro": "Mẹ đã mất của Thêu, chị ruột dì Bến; tiếng gọi là nỗi sợ của Thêu, chưa xác định nguồn âm thanh."
+    },
+    {
+      "id": "nhieu",
+      "ten": "Nhiêu",
+      "vaiTro": "Bà Nhiêu, người lớn tuổi trong làng; biết một phần chuyện bến ghe, không phải người biết mọi sự."
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Ngày 15 tháng tám âm lịch, chương 1",
+      "suKien": "Thêu về làng; đọc tên trong gia phả sau khi đèn được châm. Đào và Tín mất tiếng. Nguồn tiếng giống mẹ chưa xác định."
+    },
+    {
+      "moc": "Ngày 16, chương 2–3",
+      "suKien": "Thêu trả tiền vé, chọn ở nhà Đào. Thư cha cho thấy họ Nguyễn; dì xác nhận việc ghép người không mộ vào phả chưa hỏi gia đình."
+    },
+    {
+      "moc": "Sáng ngày 17, chương 4–5",
+      "suKien": "Tách lá bồi tại từ đường, tìm bảng công chở gạch. Đào nhận chữ cha, không nhận họ trong phả; hai bản chép có chứng kiến, ông Sản ký đã thấy khoản chưa rõ trả. Nhà vẫn mất tiếng."
+    }
+  ],
+  "quanHe": [
+    {
+      "nhanVat": [
+        "vu-theu",
+        "vu-thi-ben"
+      ],
+      "moTa": "Tình nuôi dưỡng và điều giấu kín cùng tồn tại; Thêu yêu dì nhưng yêu cầu nói thật; không đồng nhất bảo vệ với tha thứ."
+    },
+    {
+      "nhanVat": [
+        "dao",
+        "tin"
+      ],
+      "moTa": "Đào tự quyết chuyện nhà, Tín có nhu cầu và hành động riêng; người giúp không nói thay mặc nhiên."
+    },
+    {
+      "nhanVat": [
+        "dao",
+        "nguyen-cu"
+      ],
+      "moTa": "Thư và bảng công là chứng cứ gia đình; họ trong phả chưa được con gái thừa nhận."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-01",
+      "ten": "Những người không có mộ",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "suKien": "Làm rõ món nợ nhà Đào, nguồn ghép phả; xây cách lưu lời kể có người chịu trách nhiệm. Không giải toàn bộ bí mật."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Những bữa giỗ vay",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "suKien": "Lần theo thức ăn và khoản công bị biến thành ân tổ; phân biệt trả tiền với trả ký ức."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Bờ sông đổi chỗ",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "suKien": "Đối lời kể các nhà về bến cũ; nhận tổn thất không thể trả bằng một nghi lễ."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Người được nhận họ",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "suKien": "Tìm các nhánh bị ghép; con cháu được từ chối danh phận dựng cho họ."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Gian buồng của mẹ",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "suKien": "Đối giấy của Lụa với ký ức Thêu; không xác nhận mọi tiếng gọi là người chết."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Những chủ lễ trước",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "suKien": "Xét trách nhiệm của dì và người tiền nhiệm, không trút cả lỗi lên một cá nhân."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Mùa không có tiếng hát",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "suKien": "Hậu quả mất tiếng và ký ức làm đổi sinh kế; các nhà tạo cách gọi người và lưu chứng cứ."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Cuốn phả nhiều tay",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "suKien": "Mâu thuẫn giữa các bản kể, quyền giữ riêng và quyền phản bác; không dựng một bản toàn tri."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Người nuôi và người giữ",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "suKien": "Dì phải chọn giữa quyền chủ lễ và người đã nuôi; Thêu chấp nhận sự thật gây đau cho tình thân."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Chỗ trống trong tuổi thơ",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "suKien": "Các giá ký ức tích lũy không phục hồi miễn phí; ghi ngoài cơ thể chưa đồng nghĩa chữa lành."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Những nhà không dự giỗ",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "suKien": "Quyền không tham gia được thực hiện; không ép đồng thuận hay biến im lặng thành nhận nợ."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Giấy qua mùa nước",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "suKien": "Bảo vệ bản ghi bằng vật liệu, người giữ và bản sao; mất mát thực có hậu quả, không phép cứu kho."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Trước ngày giỗ chung",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "suKien": "Chốt từng nhà đồng ý tên nào, ai đọc, ai giữ giấy; không trưng thu ký ức để đổi yên ổn chung."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Tên được phép gọi",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "suKien": "Ngày giỗ chung đọc tên theo đồng ý từng nhà; ký ức được ghi ngoài cơ thể. Ch420 Thêu chăm dì như người mới quen, không dùng phép trả tuổi thơ; kết thúc tại420."
+    }
+  ],
+  "plannedEnding": {
+    "chapter": 420,
+    "noiDung": "Ngày giỗ chung đọc tên theo đồng ý từng nhà; ký ức được ghi ngoài cơ thể. Ch420 Thêu chăm dì như người mới quen, không dùng phép trả tuổi thơ; kết thúc tại420."
+  }
+}
