@@ -65,6 +65,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 7–10, chương 16–20",
       "suKien": "Mưa tự nhiên làm máng sau kho dềnh, Tuân bỏ dãy kê ngoài, bốn bao bột ướt; Tây ghi thiệt hại chưa miễn trách nhiệm. Kiểm ra đế thước lún, không bù ngược số không biết thời điểm. Duyên dừng kiểm động cơ vì đầu kẹp tín hiệu nhiệt lỏng; tiêu điện làm nguội, chưa chạy rải lại. Hai bên đề nghị kiểm liên lạc/quan sát chung, Đông giữ ưu tiên, quyền mùa và bồi thường còn mở."
+    },
+    {
+      "moc": "Ngày 11–14, chương 21–25",
+      "suKien": "Bài thử liên lạc hủy vì bàn giao chưa nhận việc; giữ công ca đã tiêu. Kiểm nhiệt dưới rung và giá đo đạt trong phạm vi thử, chưa mở rải. Kho bỏ vùng giữ nước sau tường; dấu dẫn nước trên sườn còn chờ khảo sát. Hoàn tiền theo từng người, nguồn còn lại chỉ đủ một ứng viên lượt ngắn."
     }
   ],
   "quanHe": [
@@ -298,6 +302,36 @@ export const STORY_INFO = {
         "id": "chuong-20",
         "soChuong": 20,
         "tieuDe": "Chỗ trống trong lượt ưu tiên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Lời nhận từ ca trước",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Canh bầu sau ca trực",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Tiếng máy dưới mái tôn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Vệt nước khuất sau tường",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Người không ký chờ thêm",
         "arc": "arc-01"
       }
     ]
