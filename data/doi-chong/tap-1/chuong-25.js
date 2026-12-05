@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối, Mi đặt điện thoại xa bàn ăn. Trước mặt cô là Tuấn, bữa cơm và tờ lịch một tuần còn phải thử. Cô hỏi anh hôm nay có điều gì chưa nói xong không, rồi đợi câu trả lời mà không mở thư cũ. Không có ai ở nơi khác phải xác nhận rằng bữa cơm này xứng đáng hay sẽ thất bại. Mi tự ngồi trong cuộc sống đã chọn, nghe người cùng bàn, chịu trách nhiệm về những câu mình sẽ nói tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuấn vẫn cầm điện thoại, Mi hỏi anh có thể để xuống không. Anh úp máy, bảo em nói đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
