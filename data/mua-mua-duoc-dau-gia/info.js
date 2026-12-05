@@ -83,12 +83,16 @@ export const STORY_INFO = {
       "suKien": "Xác nhận dòng qua khe mới chạm mép đất mềm, dừng dọn tiếp và giữ đường xe đóng. Phân lượt ba ngày hết hạn; hai bên nhận một khung quan sát riêng, Tây không nhận vận hành, Đông bỏ ứng viên khi thiếu ẩm. Trả một phần nước vay bằng chuyến có nguồn riêng, giữ số dư. Bàn giao phần lấy cành và công dừng; bên quản bờ nhận khảo sát riêng, chưa cho đào hay đặt vật liệu."
     },
     {
-      "moc": "Ngày 25–27, chương 41–45",
-      "suKien": "Khảo sát được nền đá lộ tại cửa nhận, duyệt phương án hai viên đá kê trên nền cứng với điều kiện dừng riêng. Cha giữ lượng giao theo quả chín, hai cha con lựa hạt sau ca. Tuân giảm tải gánh theo kiện thực và giờ nhận. Đặt thử dẫn dòng rỉ về nền đá, chưa thấy đất bong thêm trong ca; chờ kiểm qua mưa, đường xe vẫn đóng."
+      "moc": "Ngày 25–30, chương 41–50",
+      "suKien": "Hai viên đá trên nền cứng dẫn dòng rỉ có giới hạn; mưa tự nhiên lộ lối nước qua hõm cỏ ngoài cặp đá. Khung Đông không bắt đầu; Tây ngừng rải. Xin khảo sát phía trên, đường xe giữ đóng; công và nghĩa vụ còn đối riêng."
     },
     {
-      "moc": "Ngày 28–30, chương 46–50",
-      "suKien": "Đối công người phụ, bỏ ca kiểm máy thiếu người nhận. Hai bên nhận khung quan sát riêng cho một ứng viên Đông, Tây không vận hành. Mưa tự nhiên tới trước khung, nước qua hõm ngoài hai viên đá; người rút theo lối khô, không quay xuống lấy dây. Ghi hiệu quả dòng nhỏ, giữ đường xe đóng và xin khảo sát nhánh trên; quyền mùa, nợ nước và các khoản thiệt hại còn mở."
+      "moc": "Ngày 31–39, chương 51–60",
+      "suKien": "Khảo sát phân biệt hai vệt nước nhìn thấy, giữ đoạn khuất chưa biết. Lối gánh kiểm riêng giao được phần hàng; nhận bàn giao tuyến dòng rỉ qua đá về lòng nhận cũ, không bảo đảm cả sườn hay mở xe. Trả các khoản công đã xác minh theo nguồn; gia đình Lộc từ chối đổi nghĩa vụ lấy điểm, tách thiệt hại khỏi lợi ích sửa nước. Đề nghị xét đo độc lập, chưa có thỏa thuận mới; Tây ngừng rải, quyền mùa và số dư nước vay còn mở."
+    },
+    {
+      "moc": "Ngày 40–47, chương 61–70",
+      "suKien": "Thuê người khảo sát giữ nguồn độc lập; lượt đầu không đạt vì quy ước giờ nhập nhằng, lượt ngắn sau có cặp ảnh trong khoảng đối chiếu đã nhận. Phát nguồn giới hạn cùng lúc, Tây mất lợi thế xem sớm và một đơn phân tích; kho chọn đóng gói từng lô. Đo chung không mở tuyến xe, không gia hạn quyền mùa hay xóa số dư nước vay; đoạn khuất và cả trận mưa còn chưa biết."
     }
   ],
   "quanHe": [
@@ -606,6 +610,36 @@ export const STORY_INFO = {
         "id": "chuong-65",
         "soChuong": 65,
         "tieuDe": "Hai nơi dưới một lời gọi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Giá không còn nằm ở tờ nguồn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Những kiện chưa buộc dây",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Dòng chữ ở mặt sau",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Bản được gửi cùng lúc",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Một bản nguồn trên bàn ăn",
         "arc": "arc-03"
       }
     ]
