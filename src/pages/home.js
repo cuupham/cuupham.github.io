@@ -44,10 +44,8 @@ function showAbout() {
   return true;
 }
 
-if (!showAbout()) {
-  if (gate.seen) gate.dismiss();
-  else gate.show();
-}
+// The greeting is per visit; entry never writes a seen flag.
+if (!showAbout()) gate.show();
 
 replay.hidden = false;
 replay.addEventListener('click', () => {
@@ -64,5 +62,5 @@ initThemeToggle();
 initReveal();
 watchLocalLisa();
 window.addEventListener('pageshow', event => {
-  if (event.persisted && !welcome.hidden && !showAbout() && gate.seen) gate.dismiss();
+  if (event.persisted && !showAbout()) gate.show();
 });
