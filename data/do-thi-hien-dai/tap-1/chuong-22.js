@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ăn xong, cô đứng rửa bát trong lúc Vy lau bàn. Ngày thứ hai tới cô vẫn phải trả lời những câu hỏi khó, có thể còn sửa thư và nhờ giúp đỡ. Nhưng sáu tuần chờ không còn treo lơ lửng trên đầu. Khi nằm xuống, cô không mở lại văn bản. Cô đã có bản giữ, có ngày áp dụng và có một buổi tối được dùng theo ý mình. Lần này, niềm vui không cần thức qua nửa đêm để chứng minh rằng nó đủ lớn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vy đặt hai bát xuống bàn rồi đưa cô một tờ giấy nhỏ gấp đôi. Bên trong chỉ có câu chúc mừng viết bằng bút xanh và hình cái ghế hơi méo. 'Ghế trưởng nhóm của mày,' bạn nói. Mai Anh cười tới mức phải đặt bát xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

@@ -32,3 +32,18 @@ export const CHUONG = {
     "An cất sơ đồ sau cùng. Ngày mai phải kiểm tra tài liệu bên nhà cung cấp, phần hàng giao thật và thẩm quyền xử lý số dư. Cô chưa biết tài khoản nhận hộ thuộc người nào, cũng chưa có tiền chuyển để lần theo từ nó. Nhưng câu hỏi đã đổi: không chỉ ai đòi trả tám mươi sáu triệu bốn cho Sơn, mà còn ai biết có đúng tám mươi sáu triệu bốn đang nằm chờ ở nơi khác để lấy về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cổng phụ nhìn ra con hẻm hẹp, mỗi khi xe tải lùi vào phải có người đứng chặn đầu bên kia. Hoài An đến lúc chưa đông người, cùng bảo vệ đối chiếu sơ đồ camera với mặt sân. Cô đặt một thước đánh dấu ở vị trí người đi bộ bắt đầu khuất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

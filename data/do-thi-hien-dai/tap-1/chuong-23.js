@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trên đường về, điện thoại anh rung trong túi. Anh dừng ở chỗ an toàn mới xem: Dung báo một cập nhật cuối ngày đã lưu, không có yêu cầu gọi lại. Khang xác nhận đã nhận, cất máy và chạy tiếp. Ca làm hôm nay có khách không hài lòng, hệ thống chậm, một khoảng lịch còn phải lấp. Nó vẫn là một ca bình thường có thể bàn giao. Lần đầu sau lâu ngày, anh về nhà mà không mang cảm giác mọi thứ phía sau sẽ đổ chỉ vì mình rời cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Anh và Mai Anh gặp ngắn ở quán nước gần phòng cô. Món tráng miệng chúc mừng đã được chọn từ trước, một phần đủ chia. Hai người cười, đẩy chiếc đĩa vào giữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

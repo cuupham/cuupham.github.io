@@ -65,3 +65,18 @@ export const CHUONG = {
     "An mở vở. Đầu trang còn đủ chỗ cho tên mình và ngày hôm nay. Cậu viết, ngẩng lên nhìn bảng, rồi viết tiếp cùng cả lớp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tiếng trống ở sân vang khi học sinh đã xếp hàng, chiếc trống mới là loại dùng cho buổi lễ của trường, âm đầu khiến Linh quay đầu, Quân giữ chai nước lâu hơn một chút, An thấy ngực mình thắt lại trước khi nhớ đây là buổi sáng đã có trên lịch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 47
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     'Khang báo đã về sau đó ít phút. Anh gửi lời chúc ngủ ngon, thêm rằng tối nay anh vui. Mai Anh gõ một câu dài rồi xóa, trả lời em cũng vui, thứ hai mình xem lịch cuối tuần nhé. Cô đặt điện thoại xuống, thay áo và treo chiếc áo hơi ẩm vào chỗ có gió. Lời hẹn mới không chiếm hết căn phòng hay ngày mai. Nó nằm vừa trong cuộc sống cô đang có, đủ rõ để mỗi lần tới gần không còn phải đoán người kia có thật sự muốn mình ở đó không.'
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mưa tạo thành những hạt sáng dưới đèn. Mai Anh nhìn giọt nước trên tay áo mình... Khi mưa thưa, anh hỏi có thể ôm cô không. Mai Anh gật, bước lại. Vòng tay anh ấm qua lớp áo mỏng, cô đặt tay sau lưng anh, nghe tiếng xe lướt qua mặt đường ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

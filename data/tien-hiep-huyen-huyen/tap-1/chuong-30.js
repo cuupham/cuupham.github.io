@@ -30,3 +30,18 @@ export const CHUONG = {
     "Họ ăn chậm vì cháo nóng. Hắn nhớ bữa hôm qua, nhớ lời hẹn với người sửa thùng, nhớ An đã muốn đậu mềm hơn. Những ký ức ấy không thay cho bữa ăn bị chuông lấy đi, cũng không cần làm thế. Hắn đặt bát xuống, đợi em đi dép xong rồi cùng mở cổng. Bến Lau đã sáng. Lần này không có ai ở lại sau cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng hôm sau, mái đã kín, Hoài nhóm bếp đợi nước sôi, An bước ra hiên đặt cuốn sổ lên bàn, hai anh em ăn cháo chậm, Bến Lau đã sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

@@ -70,3 +70,18 @@ export const CHUONG = {
     "Cô đọc rồi đưa mẹ xem. Mưa ngoài sân che tiếng chuông hết tiết. Bên trong một nơi đồng hồ ngừng chạy, cuối cùng cũng có người nhận để một người khác nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quân nhìn thẳng máy, cổ áo bẩn, một bên tóc bị cắt ngắn không đều, trên thẻ cậu viết: Bách có ở đó không? Bách ở phòng bên, mang tờ giấy đã chuẩn bị bằng tay trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

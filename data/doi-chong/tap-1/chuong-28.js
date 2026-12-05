@@ -29,3 +29,18 @@ export const CHUONG = {
     "Hùng nhắn đã về, cảm ơn buổi gặp. Hân trả lời mình cũng vui, hôm nào có lịch sẽ hẹn. Cô không nhìn màn hình chờ anh thêm một câu làm cảm giác ấy chắc hơn. Cô đặt máy, rửa rau, mở cửa sổ lấy gió. Buổi chiều đã có một người cô tự chọn gặp, người đó cũng tự chọn tới. Chừng ấy đủ để cô giữ một niềm vui mà chưa đặt lên nó trách nhiệm cứu cả đời mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hùng đứng chọn bàn, Hân chọn chỗ gần cửa sổ tránh nắng thẳng, hai cốc nước trên bàn không có giấy tờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Sau cuộc gọi, cô đóng hồ sơ tháng đầu, để phần công nợ còn lại ở trang đang mở. Trên máy có bản đã duyệt, trong sổ có một lỗi được ghi cách phòng tránh. Hân tắt đèn bàn. Tháng làm việc đầu tiên có hai bài, một lần phải nhận sai, một khoản còn chờ. Cô không làm nó rực rỡ hơn khi nhớ lại, cũng không gạch bỏ cả tháng chỉ vì một câu đã viết nhầm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô tựa lưng vài phút rồi bắt đầu bảng kiểm. Mỗi dòng gồm câu đã viết, đoạn nguồn, việc cần giữ khi rút ngắn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

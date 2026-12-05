@@ -36,3 +36,18 @@ export const CHUONG = {
     "Hoài giúp em giữ tờ giấy khỏi trượt. Chữ chưa đẹp, tay còn run, nhưng An đọc được tên người sẽ đến hỏi mình. Trước khi ngủ em lấy than đánh một chấm bên dòng nước đã đổi. Hắn nhìn dấu nhỏ ấy, chợt hiểu em không đếm để chờ được ăn nữa. Em đang ghi một ngày đã sống ngoài chiếc ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Tống nhờ mở cửa sổ vì mùi thuốc làm buồn nôn; bà kể về chiếc cân cũ, lần này bà không dừng ở sáu cân thiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

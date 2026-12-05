@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khang rời điểm trực khi người thay ông tới đủ giấy. Trước khi đi, ông hỏi ngày mai có thể đóng ngả vườn chưa. Viên chỉ bảng điều kiện và hẹn lúc xem lại. Khang không đòi câu khác. Ông ngồi cạnh người làm vườn trên xe về dốc, nghe kể từng giống cây bị nước phủ. Lần đầu từ khi tới hồ, An thấy bản kê tài sản được đọc như chuyện của người sống chứ không phải bức tường chặn đường nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến lượt thứ ba, nước tràn vào phần ruộng thấp được khoanh, những hàng cây đầu nghiêng cùng một phía, An đứng cùng người ghi đếm số hàng bị ảnh hưởng chứ không nhìn tránh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

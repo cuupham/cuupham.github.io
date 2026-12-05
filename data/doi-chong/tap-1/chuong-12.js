@@ -20,3 +20,18 @@ export const CHUONG = {
     "Tối ấy, cô ăn cơm trước khi mở thư. Không có việc mới, cũng chưa có thông báo chuyển tiền. Vệt tường ẩm vẫn sẫm, nhưng đồ đã kê xa. Trước khi ngủ, Hân thấy một tin nhắn từ người quen chung với Mi: “Tớ nghe nói cậu giận vì hai người đến với nhau. Có cần nói chuyện không?”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi trở vào, cô đặt hai chiếc cốc lên kệ thấp cho ráo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

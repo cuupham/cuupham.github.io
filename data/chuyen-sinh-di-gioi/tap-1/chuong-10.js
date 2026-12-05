@@ -17,3 +17,18 @@ export const CHUONG = {
     "Tối đó, An về lò lấy thước dây. Mẹ đã đặt thêm cơm trong nồi, cạnh chiếc bọc nhỏ đựng thẻ. Bà thấy nó khi phơi áo, không mở. An cầm lên, nghe tiếng nước ở máng nhà chảy đều. Ngày mai cậu sẽ tới nơi dòng nước ấy bị chia đi. Cậu chưa biết mình muốn tìm người mang thẻ, hay sợ tìm thấy họ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lộc buộc ba dải vải vào một sợi dây, một dải ở đầu cấp, một ở cửa kho, dải cuối đặt cạnh nhánh vòng xuống đông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

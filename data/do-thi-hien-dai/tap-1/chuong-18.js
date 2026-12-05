@@ -28,3 +28,18 @@ export const CHUONG = {
     "Hai người dừng mua nước, trả mỗi người một chai. Mai Anh nhìn những chiếc lá còn ướt, nhận ra trong tháng tới vẫn có rất nhiều thứ chưa chắc: hợp đồng, chức danh, việc mới của Vy. Cô đưa tay tìm tay Khang, anh nắm lấy. Họ đi thêm một đoạn trước lúc chia đường. Hôm nay cô không cần biến những điều chưa chắc thành lời hứa để được hưởng hết một buổi sáng yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng chủ nhật, Khang và Mai Anh đi dọc con đường có hàng cây gần chỗ gửi xe. Mai Anh nhìn những chiếc lá còn ướt, cô đưa tay tìm tay Khang, anh nắm lấy, họ đi thêm một đoạn trước lúc chia đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

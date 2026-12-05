@@ -22,3 +22,18 @@ export const CHUONG = {
     "Cô đặt hồ sơ vào ngăn lưu, đóng lại rồi ở bàn thêm vài phút. Mẹ Mai đã nhắn ảnh hai chiếc túi cất trên kệ ở nhà, chỉ kèm câu đã về. An trả lời chúc bà nghỉ sớm, đứng dậy lấy áo. Dưới sân, người bảo vệ hỏi cô còn làm muộn không để kiểm dãy đèn. Cô nói hôm nay về rồi, chờ ông mở cổng. Phía ngoài là con phố giờ cơm tối, cửa những căn nhà sáng lên, tiếng bát đũa lẫn trong tiếng xe. An bước ra, để cánh cổng khép sau lưng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dung chuẩn bị một góc phòng nghỉ với ảnh do gia đình chọn. Trong ảnh, Mai ngồi ngoài hiên nhà, tóc buộc vội, trước mặt là đĩa trái cây chưa gọt hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

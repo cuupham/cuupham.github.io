@@ -99,3 +99,18 @@ export const CHUONG = {
     "Cậu không phải gọi bạn bằng sự im lặng nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong thư viện, cô thủ thư dùng hai ngón tay nâng góc tấm ảnh, phía sau là hàng chữ viết tay, An đứng lên đọc cái tên rất nhỏ: Mai Chi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 25
+};

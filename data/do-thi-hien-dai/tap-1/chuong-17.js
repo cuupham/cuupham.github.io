@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi cất sổ, cô ghi phần cần rà sáng mai: ảnh sửa, phản ánh còn chờ, đối chiếu lượt. Không có dòng phải làm Khang bớt mệt. Cô đã nghe anh, anh đã nghe cô, còn công việc mỗi bên có nơi trở lại vào buổi sáng. Mai Anh đặt bút xuống, chợt thấy đứng cạnh một người đôi khi chỉ là để họ biết mình có thể ngồi nghỉ, mà không mang sang vai họ thêm một món nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Khang gọi khi cô đang xếp bát. Anh kể tới đoạn một khách bực vì mất giờ nghỉ trưa thì giọng chậm xuống. Mai Anh nghe, không nói anh đã làm đúng hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

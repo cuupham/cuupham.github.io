@@ -44,3 +44,18 @@ export const CHUONG = {
     "Hắn không nói sáng mai hay ngay bây giờ. Ở buồng hai, người đo đang cúi sát que tre. Một lát sau anh ta gọi Từ Nghiêm tới, giọng nhỏ nhưng rõ. Dòng nước hai bên đã thôi chảy ngược. Hoài đặt đầu cán tre vào tay em, chờ người giữ khóa kiểm thêm một lần bằng đôi mắt của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngô Thận kê bàn trên nền hành lang, đặt bản mục lục trước, bản sao sau, từng món nằm trong khay riêng; Hoài được đặt dưới mái hành lang, ngoài cửa mở của gian nghị sự.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

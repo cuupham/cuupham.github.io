@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi cúp máy, Mai Anh không có cảm giác mọi chuyện được xóa sạch. Cô vẫn nhớ chiếc ghế trống và bình trà nguội. Nhưng ba dòng trên giấy đã có câu trả lời, và người kia chịu ngồi nghe. Cô cất tờ giấy vào sổ, nhắn Vy tối nay có thể tắt bớt đèn cho bạn học được rồi. Căn phòng nhỏ trở lại tiếng quạt, tiếng gõ bàn phím và hai người sống phần đời của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tới quán, cô chọn chiếc bàn gần cửa sổ, gọi một bình trà nhỏ. Khang chưa tới. Cô đặt mũ bảo hiểm lên ghế bên cạnh, ngoài cửa kính trời đổ một cơn mưa mỏng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

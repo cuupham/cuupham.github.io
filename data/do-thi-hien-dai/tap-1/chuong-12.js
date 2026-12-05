@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vy trả lời mua ít thôi, tối bạn có bài nhóm. Mai Anh mua đủ hai phần, cất một phần vào hộp cho bạn ăn khi về. Cô không ngồi đợi rồi lấy việc chờ làm bằng chứng thương bạn. Ăn xong, cô gọi mẹ hỏi thợ đã gửi báo giá chưa. Mẹ bảo thứ bảy có bản chi tiết, con cứ làm việc. Cô hẹn cuối tuần cùng xem, ghi vào lịch một cuộc gọi nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Linh mang bản thiết kế tới bàn Mai Anh, ảnh chính đúng kích thước, dòng điều kiện đủ lớn, nhưng tên điểm áp dụng còn là cửa hàng cũ, tay cô đã chạm vào chuột rồi dừng lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

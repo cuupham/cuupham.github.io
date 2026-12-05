@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô mở cửa sổ cho hơi nóng trong phòng thoát ra. Dưới sân, nhân viên đã về gần hết, đèn cầu thang sáng ổn định bên vệt tường còn dấu sơn cũ. Mai không trở lại vì một khoản tiền đã được giữ, Sơn cũng không biết tên mình vừa được phân biệt khỏi yêu cầu mới. Nhưng người sống ngày mai sẽ nhận một bản số liệu ít sai hơn và một hệ thống điện còn cơ hội sửa đúng. An đóng tập số dư, để hồ sơ dựng lại toàn bộ sự việc trên bàn. Những gì còn giữ được đã có chỗ; những gì phải chịu trách nhiệm vẫn ở phía trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị đọc số xong ngồi yên vài giây, rồi hỏi người mới phụ trách xem đã hạch toán đúng nguồn chưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

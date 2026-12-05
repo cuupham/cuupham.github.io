@@ -62,3 +62,18 @@ export const CHUONG = {
     "Từ ngoài cửa đồng, đứa trẻ tiếp tục gọi. Từ sau cửa sắt, một bàn tay gõ từng nhịp rời rạc. Lâm Hoài đứng giữa hai tiếng gọi cùng mang tên em mình, lần đầu biết phải quay về phía nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ dưới cửa, mảnh than cùn được đẩy ra, để lại mấy chữ trên lớp vải Thanh Vân vừa trải: Cá chết. Cha đánh. Hoài bật ra một hơi, vừa giống cười vừa giống khóc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 34
+};

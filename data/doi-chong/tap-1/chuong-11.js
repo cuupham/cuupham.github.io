@@ -18,3 +18,18 @@ export const CHUONG = {
     "Tối, Hân mang bát ra rửa, gặp Liên đang giữ cửa cho con xách cặp vào. Chị hỏi hôm nay làm xong chưa. Hân bảo xong một bài. Liên nói vậy ăn cơm đi, rồi quay vào phòng. Không ai hỏi tại sao chỉ một bài, có kiếm được nhiều tiền không. Hân rửa sạch bọt trên tay, bưng chiếc bát còn ấm trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng thứ Tư, Hân mở thư của Vân, thấy ngay một câu bị gạch đỏ ở phần hướng dẫn vệ sinh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

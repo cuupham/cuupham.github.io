@@ -17,3 +17,18 @@ export const CHUONG = {
     "Cậu giúp mẹ rửa bát. Nước chảy qua máng tái dùng xuống chậu đất, chậm và trong hơn những ngày đầu. Mai nhìn bàn tay con trong lòng chậu rồi hỏi mai đi mấy người, ai giữ sổ, lúc nào về. An trả lời từng câu. Lần đầu nói hết bí mật, cậu không nhẹ bẫng. Cậu thấy mình có thể đặt chân xuống nền nhà và đứng yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm muộn, bà mang hộp gỗ cũ xuống, bên trong là giấy thế chấp đã được đánh dấu xóa nợ, mảnh áo của cha, bà chừa một khoảng cho chiếc bọc thẻ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

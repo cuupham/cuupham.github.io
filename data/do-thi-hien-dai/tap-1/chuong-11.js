@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, cô mở lịch tuần. Chỗ gọi điện tối nay đã được gạch, còn cuộc hẹn tối mai được khoanh nhẹ bằng bút chì. Cô không buồn như tối trước. Thỏa thuận mới chưa hứa rằng họ sẽ luôn có thời gian, chỉ giúp một người thôi phải ngồi đoán người kia có còn nhớ. Mai Anh tắt đèn, nghe tiếng Vy nhẩm bài, để ngày mai tới đúng phần của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều chủ nhật, Mai Anh tới điểm hẹn với một túi cam, Khang cầm hộp bánh cháu anh đã chọn, hai người ngồi ở quán nước nhỏ, đặt những thứ mang theo cạnh nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

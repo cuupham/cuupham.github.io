@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi ngủ, Mai Anh nhìn lịch thứ sáu. Ô cuộc họp cuối sáu tuần không lớn hơn các ô khác, dù cô đã mang nó trong đầu gần hai tháng. Cô đặt báo thức, gấp áo cho sáng mai và tắt đèn bàn. Bản báo cáo vẫn có những con số chưa đẹp. Lần này, chúng đã được đọc cùng những việc cả nhóm thực sự làm, không cần một cái tên khác để được phép ở lại trên trang giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cả hai đứng dậy đi lấy nước. Ngoài cửa kính, mưa rơi rất nhanh rồi thưa dần, mặt sân sáng lên dưới một khoảng trời chưa hết xám. Mai Anh thấy mình đói, nhớ hộp cơm mẹ gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

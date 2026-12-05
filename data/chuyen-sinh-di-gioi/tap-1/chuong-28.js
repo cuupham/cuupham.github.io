@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bữa cơm tối có món rau từ ruộng vừa khô. Lộc tới ăn sau ca, kể người mới đã tìm ra một chữ hướng dẫn thiếu. Mai hỏi đã sửa chưa. Bạn đáp sửa rồi, bản ngoài sân cũng sửa. An nghe tiếng bát, nhìn dấu lò còn dính đất trên ngón mẹ và nghĩ ngày bình thường không phải phần thưởng tự tới sau một trận cứu làng. Nó được làm ra từ những khoản trả đúng, những câu hỏi tới nơi và giờ ăn có người chịu dừng tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua thử kín theo cách đã thống nhất, chọn ngẫu nhiên trong từng lô, một chiếc rịn ở chân miệng, Mai kéo sang giá loại, các món đạt được đóng dấu lò của bà, nét dấu đơn giản nhưng rõ dưới nắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

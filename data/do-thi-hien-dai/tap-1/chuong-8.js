@@ -30,3 +30,18 @@ export const CHUONG = {
     "Vy đang hâm sữa khi cô mở cửa. Bạn nhìn đồng hồ, nhìn túi rồi giơ ngón cái như vừa kiểm được một chứng từ hợp lệ. Mai Anh kể chuyện ớt trước, chuyện tìm hiểu sau. Vy nghe xong hỏi cô có vui không. Cô đáp có, không kèm chữ nhưng. Điện thoại sáng tin Khang đã về, hỏi cô tới nơi chưa. Cô trả lời rồi đặt máy xuống, uống cùng bạn nửa cốc sữa còn nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bàn ăn ở góc trong có hai chiếc ghế gỗ hơi thấp, cả hai cùng chỉ món đã khoanh trong ảnh, chiếc bàn vừa đủ rộng cho món ăn, chẳng còn chỗ đặt màn hình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

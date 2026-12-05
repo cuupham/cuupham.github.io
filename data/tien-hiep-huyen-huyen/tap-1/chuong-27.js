@@ -32,3 +32,18 @@ export const CHUONG = {
     "Ngô Thận tới đọc biên bản cuối: mạng tên đã tách, không có người thay, buồng nhịp ngừng dùng. An xin tự ký. Nét đầu đứt vì tay run, em đặt bút xuống nghỉ rồi viết tiếp, không xin tờ mới để che chỗ yếu. Khi đủ chữ, em nhìn Hoài và hỏi tối nay có thể đừng kể việc dưới ấy nữa không. Hắn gật, mở cửa hiên cho em nghe tiếng mưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tên của Hoài được tháo khỏi vành chuông, lưỡi kìm cắt sợi đồng nối tắt, nét đỏ rút lại, mặt nước hốc đệm gợn rồi chảy về tuyến đã mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

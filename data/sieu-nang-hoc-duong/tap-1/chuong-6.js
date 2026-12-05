@@ -109,3 +109,18 @@ export const CHUONG = {
     "“Lần này,” bà nói, gần như chỉ đủ cho chính mình nghe, “con đã đứng dậy được rồi.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới mái hiên trường, hai thiếu niên giống hệt nhau ngồi hai đầu ghế dài, Linh ngồi giữa, cô y tế băng tay An, thầy giáo đứng khựng ở mép hiên nhìn hai khuôn mặt giống nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

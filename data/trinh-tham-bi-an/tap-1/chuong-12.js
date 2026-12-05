@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô mở sơ đồ tòa nhà. Chuyến Tài hoàn tất lúc chín giờ bảy tại quầy chính. Lượt sớm có thể đưa thứ khác thẳng lên vận hành. Nếu gộp chúng lại, phong bì đi từ tiệm sao sẽ bị buộc chứa cả những trang nó chưa chắc từng mang. An ghi lịch kiểm tra cổng ngày mai, rồi cất chìa tủ đã tiếp nhận riêng. Nó mở được một ngăn giấy; để mở được phần còn lại của câu chuyện, cô vẫn phải tìm người thực sự đi qua từng cánh cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà mang điện thoại đến trong chiếc túi vải con gái dùng đi học thêm. Bên cạnh máy là quyển sổ có nhiều miếng giấy đánh dấu. Chị đặt cả hai lên bàn nhưng vẫn giữ tay trên sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

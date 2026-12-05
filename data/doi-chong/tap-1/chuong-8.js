@@ -19,3 +19,18 @@ export const CHUONG = {
     "Cô ghi việc vào lịch, đặt bản chào việc đã gửi trong một thư mục riêng. Bên ngoài, Liên gọi con vào ăn. Hân bưng bát sang phía cửa sổ, nghe tiếng đứa trẻ xin thêm năm phút. Ngày chủ nhật chưa mang tới một công việc chắc chắn. Nhưng Hân đã nói được giá của một việc mình có thể làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân ngồi sửa thư giới thiệu, cốc nước bên cạnh từ nóng đến nguội hẳn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

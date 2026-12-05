@@ -66,3 +66,18 @@ export const CHUONG = {
     "Ngoài sân, An dừng lại nghe gió qua tán cây. Cậu chờ mình nghe thêm một câu của Nhịp, rồi thừa nhận đó là mong muốn của chính mình. Không có câu mới nào tới. Cậu ôm bìa giấy bằng tay không đau, đi về phía mẹ đang đứng đợi ở cổng đã mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bàn tay lạnh không còn sức nặng, vạt áo trên ghế cũng mất hình cùng thân thể đã mang nó, chỉ còn những đồ cậu dùng ngoài này nằm lại: chiếc bút, bìa giấy, cốc rỗng và chiếc lá khô trong trang sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 47
+};

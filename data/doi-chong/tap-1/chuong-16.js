@@ -29,3 +29,18 @@ export const CHUONG = {
     "Hân không gặng ngay. Cô chúc mẹ ngủ ngon, phơi chiếc khăn lau lên dây, trở vào nhìn cuốn lịch. Tháng tới còn nhiều ô chưa có việc và những khoản chưa biết lấy từ đâu. Cô đặt cuốn sổ chi tiêu bên cạnh để sáng mai tính tiếp. Đêm ấy, khi khép máy tính, Hân biết mình sẽ mở tệp nào vào buổi sáng, giờ nào cần dừng để dọn phòng. Cô bật báo thức rồi kéo chăn lên, để nguyên khoảng trắng của những ngày xa hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngoài chợ, Liên đứng lựa từng quả cà chua, bỏ lại những quả mềm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

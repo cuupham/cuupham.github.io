@@ -47,3 +47,18 @@ export const CHUONG = {
     "Mười năm trước, tấm cửa này đã đóng khi người làng chạy tới. Hôm nay họ mới mở được một khe bằng hai ngón tay, và phải giữ nó để nước không giết thêm người. Hoài tựa trán lên cán cáng, nhìn bình nước vừa đi qua vách. Hắn sẽ chờ nước rút, nhưng lần này sẽ có người ở lại đếm từng giọt cùng hắn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấm chắn trước mặt phủ lớp bùn có dấu tay cào, cao thấp khác nhau, dấu thấp nhất nhỏ bằng bàn tay trẻ; Thanh Vân đặt tấm giấy mỏng sát dấu, dùng than làm hiện đường viền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

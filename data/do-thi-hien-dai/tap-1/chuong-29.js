@@ -25,3 +25,18 @@ export const CHUONG = {
     'Xuống cầu thang, cô dừng né người hàng xóm đang xách đồ lên, nhận câu chào rồi bước ra hẻm. Trời nhiều mây nhưng chưa mưa. Cô nhìn thấy ánh chiều trên những vũng nước cũ, ngửi mùi hành phi từ căn bếp gần cửa. Thành phố vẫn bận theo cách của nó, quán xá mở, xe giao hàng rẽ vào từng ngõ. Không ai biết cô vừa giữ được một buổi chiều. Mai Anh cài mũ, đi tới cuộc hẹn đã được cả hai chọn, không mang theo điều gì cần người kia phải cứu.'
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Xuống cầu thang, cô dừng né người hàng xóm đang xách đồ lên, nhận câu chào rồi bước ra hẻm. Trời nhiều mây nhưng chưa mưa. Cô nhìn thấy ánh chiều trên những vũng nước cũ, ngửi mùi hành phi từ căn bếp gần cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

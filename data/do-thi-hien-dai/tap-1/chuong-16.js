@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô tắt đèn phía bàn, để lại chiếc đèn nhỏ cho Vy. Điện thoại rung một lần: Khang gửi ảnh hộp cơm rỗng cùng câu tối nay anh ăn trước khi nguội. Mai Anh nhắn em cũng vậy, rồi đặt máy xuống. Tiếng quạt chạm vào miếng bìa kê dưới chân vẫn lạch cạch. Căn phòng không rộng thêm, nhưng buổi tối không còn chật bởi những lời đáng lẽ phải báo từ sớm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tin tới lúc Mai Anh đang chờ thang máy. Cô trả lời mình sẽ về ăn với Vy, nếu anh xong đúng giờ có thể hỏi lại, đừng coi cô đang đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

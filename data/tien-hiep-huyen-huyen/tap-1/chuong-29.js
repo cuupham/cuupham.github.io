@@ -31,3 +31,18 @@ export const CHUONG = {
     "Tối ấy hai anh em trở lại bia cha bằng cáng và ghế nghỉ dọc đường. Họ không ở tới lạnh. An tự nói đã mệt, Hoài nhờ quay về ngay, không bảo cố thêm vì vừa tới. Bát nước trước bia còn một ít lá rơi, hắn gắp ra bằng tay lành. Khi đi, họ gọi cha một lần, để tên ở lại trên đá và mang phần người sống trở xuống đường sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba hộp cốt được đưa lên theo đường đã thử, An trải mảnh vải sạch dưới hộp của cha, đặt chiếc bát mới trước bia, nước đứng yên trong bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

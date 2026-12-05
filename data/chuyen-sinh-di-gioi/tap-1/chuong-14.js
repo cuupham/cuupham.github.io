@@ -17,3 +17,18 @@ export const CHUONG = {
     "Giấy mở cửa tràn được ký khi đèn trong trạm đã thắp. Cửa kho chỉ mở dưới mắt quản việc lãnh địa; không được tháo kết cấu trước khảo sát. An đem bản sao về cho Mai, đọc đủ giới hạn. Bà hỏi giờ về, rồi thêm bánh vào bọc cho cả người coi hồ. Ngày mai họ cần nhiều người cùng nhìn một chỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Viên mang một bảng gỗ đã dùng từ người tiền nhiệm, mỗi vết khía là một lượt khóa, dài ngắn khác nhau chỉ thời gian mở, Lộc đặt sổ giấy cạnh bảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
