@@ -198,7 +198,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "slug": "bai-viet-choi-game-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift",
     "body": [
-      "<p>Bài viết này hướng dẫn cách chơi bốn game nhỏ: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Tất cả đều chơi trực tiếp trên trình duyệt, không cần cài đặt — chỉ cần bật JavaScript là chơi được. Bốn game này nằm chung trong <a href=\"/games/\">thư viện game</a>. Cách chơi từng game như sau.</p>",
+      "<p>Bài viết hướng dẫn cách chơi bốn game nhỏ trong <a href=\"/games/\">thư viện game</a>: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Bạn chơi cả bốn ngay trên trình duyệt, chỉ cần bật JavaScript, không cần cài đặt.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Four retro arcade mini-games on one screen: snake, memory cards, 2048 tiles, tetris blocks\"><figcaption>Ảnh minh họa: bốn game được hướng dẫn trong bài.</figcaption></figure>",
       "<h2>Rắn săn mồi</h2>",
       "<p>Bấm “Bắt đầu”, rồi dùng phím mũi tên hoặc WASD để đổi hướng. Trên điện thoại thì vuốt trên bàn chơi hoặc bấm các nút mũi tên trên màn hình.</p>",
@@ -230,7 +230,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
       "<p>Đọc truyện trên Tobirift không cần cài thêm gì: mọi thứ diễn ra ngay trên trình duyệt, từ chọn truyện tới chỉnh trang đọc. Bài viết này đi theo đúng trình tự đó, để lần đầu bạn mở truyện cũng không phải mò mẫm.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"E-reader page on a phone at night, comfortable reading settings, bookmark\"><figcaption>Ảnh minh họa: trang đọc trên Tobirift.</figcaption></figure>",
       "<h2>Chọn truyện</h2>",
-      `<p>Mở <a href="/truyen/">Kho truyện</a>, nơi liệt kê ${STORY_OVERVIEW.storyCount} truyện. Bạn có thể gõ tên truyện vào ô tìm kiếm, hoặc lọc theo trạng thái — hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện đang ra và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện hoàn thành, mỗi truyện có ${STORY_OVERVIEW.volumeMin}–${STORY_OVERVIEW.volumeMax} tập.</p>`,
+      `<p>Mở <a href="/truyen/">Kho truyện</a>, nơi liệt kê ${STORY_OVERVIEW.storyCount} truyện. Bạn có thể gõ tên truyện vào ô tìm kiếm, hoặc lọc theo trạng thái. Hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện đang ra và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện hoàn thành, mỗi truyện có ${STORY_OVERVIEW.volumeMin}–${STORY_OVERVIEW.volumeMax} tập.</p>`,
       "<p>Mỗi truyện có trang riêng với tóm tắt, thể loại và danh sách tập; chọn một chương trong đó để bắt đầu đọc.</p>",
       "<h2>Chuyển chương</h2>",
       "<p>Trong trang đọc, nút “Mục lục” ở thanh trên cùng mở bảng liệt kê mọi chương của truyện, để bạn nhảy tới bất cứ chương nào. Cuối mỗi chương có nút sang chương trước hoặc chương sau, khi có chương kề trước hay kề sau.</p>",
