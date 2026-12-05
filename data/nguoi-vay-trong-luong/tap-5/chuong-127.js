@@ -14,3 +14,18 @@ export const CHUONG = {
     "Kha cất bản phương án dưới sổ đo, để ngày mai tiếp tục từ dấu đã gạch. Cậu chưa chấp nhận, cũng chưa có đủ phụ lục để kết luận cho mọi người. Những ô vô danh làm cậu nhớ dòng phí trên cửa hàng xóm Bãi Vành. Khi ấy bác Sen đã hỏi phần chênh sẽ dồn sang nhà nào. Bây giờ câu hỏi lớn hơn một hòn đảo, nhưng vẫn cần một cái tên thật ở đầu kia trước khi bất cứ ai được gọi cách chuyển ấy là cứu trợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cất bản phương án dưới sổ đo, để ngày mai tiếp tục từ dấu đã gạch. Cậu chưa chấp nhận, cũng chưa có đủ phụ lục để kết luận cho mọi người. Những ô vô danh làm cậu nhớ dòng phí trên cửa hàng xóm Bãi Vành. Khi ấy bác Sen đã hỏi phần chênh sẽ dồn sang nhà nào. Bây giờ câu hỏi lớn hơn một hòn đảo, nhưng vẫn cần một cái tên thật ở đầu kia trước khi bất cứ ai được gọi cách chuyển ấy là cứu trợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
