@@ -27,6 +27,16 @@
   --gutter: clamp(var(--space-2), 4vw, var(--space-4));
   --shell: 86rem;
   --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+  --story-card-radius: 1.5rem;
+  --story-button-radius: .875rem;
+  --story-card-line: color-mix(in srgb, var(--line) 65%, var(--surface));
+  --story-card-shadow: 0 .25rem 1rem #1023400a;
+  --status-complete-bg: #d6f1e5;
+  --status-complete-ink: #15543e;
+  --status-ongoing-bg: #ffead1;
+  --status-ongoing-ink: #783b08;
+  --status-upcoming-bg: #e6e5f7;
+  --status-upcoming-ink: #494078;
   --radius-lg: .75rem;
   --radius-pill: 999px;
   --radius-round: 50%;
@@ -113,6 +123,13 @@
   --accent-active: #f7e0a3;
   --focus: #e8c15a;
   --shadow-card: 0 .25rem .8rem #00000055;
+  --story-card-shadow: 0 .25rem 1rem #00000030;
+  --status-complete-bg: #1c4035;
+  --status-complete-ink: #a8e7cc;
+  --status-ongoing-bg: #51351e;
+  --status-ongoing-ink: #ffd19a;
+  --status-upcoming-bg: #34304d;
+  --status-upcoming-ink: #d5cef9;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -128,6 +145,13 @@
     --accent-active: #f7e0a3;
     --focus: #e8c15a;
     --shadow-card: 0 .25rem .8rem #00000055;
+    --story-card-shadow: 0 .25rem 1rem #00000030;
+    --status-complete-bg: #1c4035;
+    --status-complete-ink: #a8e7cc;
+    --status-ongoing-bg: #51351e;
+    --status-ongoing-ink: #ffd19a;
+    --status-upcoming-bg: #34304d;
+    --status-upcoming-ink: #d5cef9;
   }
 }
 

@@ -59,7 +59,19 @@
 
 .story-card {
   grid-template-columns: var(--cover-thumb-width) minmax(0, 1fr);
-  box-shadow: var(--shadow-soft);
+  border-radius: var(--story-card-radius);
+  border-color: var(--story-card-line);
+  box-shadow: var(--story-card-shadow);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .story-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--line);
+    box-shadow: var(--shadow-soft);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-card:hover { transform: none; }
 }
 .story-cover {
   position: relative;
@@ -139,9 +151,10 @@
   grid-template-rows: minmax(3.125rem, auto) auto auto 1fr auto auto;
   align-items: start;
   gap: var(--space-1);
-  padding: var(--space-2);
+  min-width: 0;
+  padding: var(--space-3) var(--space-2);
 }
-.story-card-body h2 { margin: 0; font-size: 1.25rem; line-height: 1.25; }
+.story-card-body h2 { margin: 0; font-size: 1.25rem; line-height: 1.25; overflow-wrap: anywhere; }
 .story-card-body .tom-tat {
   margin: 0;
   color: var(--muted);
@@ -151,14 +164,13 @@
   line-clamp: 3;
   overflow: hidden;
 }
-.story-card-cover { position: relative; align-self: start; }
+.story-card-cover { position: relative; align-self: start; overflow: hidden; border-start-start-radius: inherit; }
+.story-card-cover > .story-cover { border-end-end-radius: var(--story-button-radius); }
 .story-card-cover > .badge {
   position: absolute;
   top: var(--space-1);
   inset-inline-start: var(--space-1);
   max-width: calc(100% - var(--space-2));
-  background: var(--accent);
-  color: var(--surface);
 }
 .genre-chip {
   display: inline-flex;
@@ -173,7 +185,7 @@
   font-weight: 600;
 }
 .story-meta { margin: 0; color: var(--muted); font-size: var(--font-sm); }
-.story-card-body .button { display: inline-flex; align-items: center; text-decoration: none; justify-self: start; align-self: end; }
+.story-card-body .button { border-radius: var(--story-button-radius); display: inline-flex; align-items: center; text-decoration: none; justify-self: start; align-self: end; }
 
 .badge {
   display: inline-block;
@@ -185,9 +197,15 @@
   font-size: var(--font-xs);
   font-weight: 600;
 }
-.badge-sap-co { border-color: var(--accent); color: var(--accent); }
-.badge-dang-ra { border-color: var(--accent); background: var(--accent); color: var(--surface); }
-.badge-hoan-thanh { border-color: var(--accent); color: var(--accent); }
+/* Status → palette mapping, shared by story cards, detail and volume badges. */
+.badge-sap-co { --badge-bg: var(--status-upcoming-bg); --badge-ink: var(--status-upcoming-ink); }
+.badge-dang-ra { --badge-bg: var(--status-ongoing-bg); --badge-ink: var(--status-ongoing-ink); }
+.badge-hoan-thanh { --badge-bg: var(--status-complete-bg); --badge-ink: var(--status-complete-ink); }
+.badge:is(.badge-sap-co, .badge-dang-ra, .badge-hoan-thanh) {
+  background: var(--badge-bg);
+  color: var(--badge-ink);
+  border-color: var(--badge-bg);
+}
 
 .empty-note {
   padding: var(--space-3);
