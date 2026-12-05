@@ -98,3 +98,18 @@ export const CHUONG = {
     "Nhưng quả bóng chuyền được để lại sau rào cho đến lúc người bảo trì lấy bằng dụng cụ. Không ai phải bước vào cứu một người đi nhặt bóng. Khi An ghi việc ấy vào cuối ngày, cậu nhận ra đôi khi điều giữ cho tên một người còn ở trong sổ điểm danh chỉ là một tiếng gọi thầy đủ sớm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách lao tới, chạm bàn tay phải vào khung giá kim loại đang trượt nghiêng, người bảo trì mắc tay qua ô khung, bụi ở mép nắp kỹ thuật đổ xuống thành đường mỏng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 28
+};

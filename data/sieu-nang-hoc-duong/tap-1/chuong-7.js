@@ -97,3 +97,18 @@ export const CHUONG = {
     "Trước khi cất máy, cậu ghi dưới ảnh: Tối ngày thứ ba. Mẹ biết rồi. Hai mẹ con đang ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ đặt phong bì và tấm ảnh cũ lên bàn phòng trực, An nghiêng tấm ảnh, bên cạnh cậu bé bảy tuổi ngủ gục trên ghế băng là một vùng tối có chỗ nhô lên như đầu gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
