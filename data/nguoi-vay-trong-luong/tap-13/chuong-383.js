@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối tuần, một số tiền cho chuẩn bị tới đúng quầy, được đối và ghi riêng. Phần vận hành kỳ mới cùng người thay vẫn chưa đủ để nhận mở. Người phụ trách gửi tình trạng thật, kèm mốc phải quyết trước khi kỳ cũ hết. Rêu chuyển thông báo đã được xem, nhận xác nhận từ các đầu đã tới được và để đầu chưa phản hồi trong mục chờ. Khi đóng sổ, em nhìn ô trống ấy thêm một lần rồi đứng dậy lấy áo về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch383.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối tuần, một số tiền cho chuẩn bị tới đúng quầy, được đối và ghi riêng. Phần vận hành kỳ mới cùng người thay vẫn chưa đủ để nhận mở. Người phụ trách gửi tình trạng thật, kèm mốc phải quyết trước khi kỳ cũ hết. Rêu chuyển thông báo đã được xem, nhận xác nhận từ các đầu đã tới được và để đầu chưa phản hồi trong mục chờ. Khi đóng sổ, em nhìn ô trống ấy thêm một lần rồi đứng dậy lấy áo về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch383-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
