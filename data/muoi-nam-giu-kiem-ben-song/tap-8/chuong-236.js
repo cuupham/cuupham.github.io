@@ -33,3 +33,18 @@ export const CHUONG = {
     "Tối, ngăn dành trả ca vẫn nguyên. Lưu nghe Hực gọi Vạn tới đúng giờ bàn giao, thấy một điều nhỏ đã đổi: cậu không còn tưởng nhận giúp đỡ là phải nhận luôn mọi điều người giúp muốn mua. Buổi đối vẫn còn, nghèo hơn một bản sao lớn, nhưng chưa mất người quyết câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm chín mươi chín, Kha hỏi người mang giấy bảo trợ giữa phòng tiếp nhận, cần một bản có thể đem ra, hay cần cả quyền chọn người được xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

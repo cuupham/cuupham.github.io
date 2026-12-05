@@ -32,3 +32,18 @@ export const CHUONG = {
     "Chiều ấy, Lưu uống trà khi còn ấm. Cậu vẫn muốn được cầm kiếm, nhưng lần đầu tên Trấn Lưu nằm trong phòng mà không buộc cậu phải giơ tay chứng mình xứng đáng giữ nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm lẻ hai, nét vẽ đầu cá chỉ chiếm một góc tờ sửa, nhỏ hơn vết tay dầu ở lề, Kha ngồi trước bản đối được phép mở, cần biết kiện dài có thật thuộc Trấn Lưu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
