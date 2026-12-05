@@ -14,3 +14,18 @@ export const CHUONG = {
     "Du tới muộn vì chờ người thay nhận đủ việc, đã báo từ trước để cô ăn khi đói. Miên để phần nóng trong nồi, ngồi ăn trước nửa bát. Khi anh gõ, cô ra mở, không kể mình đã đợi lâu như thể đó là một món anh phải trả. Bên ngoài, mưa rơi thành tiếng nhỏ đều. Bản chuyển tay đã đi hết thêm một quãng trong chuỗi biết được; buổi đánh giá còn có phần chưa xong. Trong nhà cô kéo ghế, để người vừa tới có chỗ đặt túi mà quai không chạm xuống nền ướt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Du tới muộn vì chờ người thay nhận đủ việc, đã báo từ trước để cô ăn khi đói. Miên để phần nóng trong nồi, ngồi ăn trước nửa bát. Khi anh gõ, cô ra mở, không kể mình đã đợi lâu như thể đó là một món anh phải trả. Bên ngoài, mưa rơi thành tiếng nhỏ đều. Bản chuyển tay đã đi hết thêm một quãng trong chuỗi biết được; buổi đánh giá còn có phần chưa xong. Trong nhà cô kéo ghế, để người vừa tới có chỗ đặt túi mà quai không chạm xuống nền ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

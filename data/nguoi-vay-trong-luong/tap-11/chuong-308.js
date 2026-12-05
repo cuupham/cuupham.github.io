@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, cô rửa hai chiếc giỏ còn lại của nhà, để úp cao khỏi nước đọng. Những người trong cuộc sửa đã chọn một cách có thể trả và có thể dừng, nhưng mưa chưa hứa cho họ buổi làm kế. Miên đứng dưới rèm nhìn lá cây ít rũ hơn trước. Cô cũng chưa biết nó sẽ sống tốt cả mùa. Sáng mai cô sẽ xem đất rồi mới thêm nước, một việc đủ nhỏ để chính tay mình làm và đủ thật để không bỏ chỉ vì ngoài ngõ còn nhiều chuyện lớn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, cô rửa hai chiếc giỏ còn lại của nhà, để úp cao khỏi nước đọng. Những người trong cuộc sửa đã chọn một cách có thể trả và có thể dừng, nhưng mưa chưa hứa cho họ buổi làm kế. Miên đứng dưới rèm nhìn lá cây ít rũ hơn trước. Cô cũng chưa biết nó sẽ sống tốt cả mùa. Sáng mai cô sẽ xem đất rồi mới thêm nước, một việc đủ nhỏ để chính tay mình làm và đủ thật để không bỏ chỉ vì ngoài ngõ còn nhiều chuyện lớn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
