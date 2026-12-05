@@ -237,6 +237,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 281–286, chương 306–310",
       "suKien": "An Kha không nhận bảo đảm Đông bù qua câu hỏi riêng, không xét phương án thay Đông. Quỹ cấp công mới cho lượt cô lập và quan sát giới hạn; thợ điện nhận phần điện, Duyên nhận quan sát cơ khí, không nhận tính tải. Sau xác nhận điều kiện, mở tấm che thấy chân động cơ và phần giữ đường dẫn cùng dùng một gá; chưa biết tải hay phương án giữ phần còn lại. Hoàn trả tấm che, không chạy hay tháo động cơ; quỹ trả công thực làm. Tự rà ngày 286 giữ phương án giảm chưa có, câu hỏi gá chưa gửi, hẹn tự xem 296 hoặc thay đổi thật."
+    },
+    {
+      "moc": "Ngày 287–291, chương 311–315",
+      "suKien": "Nghi giao và nhận tiền một việc chép bảng riêng hữu hạn, tự chịu sửa lỗi; gửi câu hỏi chỗ đỡ tới người lưu giữ. Quỹ cấp công đọc của người xét kết cấu và lượt khảo sát mới, mỗi người nhận đúng chuyên môn. Nghi nhường vị trí sát máy cho lối đo. Sau cô lập và giữ phần cơ khí theo phạm vi, khảo sát lấy số đo có vị trí, một mặt khuất không tới được vẫn chưa đo; ghi khoảng đường dẫn phải giữ thông. Hoàn trả, không tháo chân hay chạy máy, chưa có thiết kế được nhận."
+    },
+    {
+      "moc": "Ngày 292–296, chương 316–320",
+      "suKien": "Trả đủ công khảo sát; quỹ cấp riêng thiết kế bộ đỡ tránh mặt chưa đo, giữ khoảng thông. Người lưu giữ chỉ rõ bảo đảm cấu hình cũ không tự theo thay đổi, chưa mất bảo đảm khi máy còn nguyên. Quỹ nhận một lượt công, vật liệu và đối kích thước ngoài máy. Bộ đỡ được làm rời nhưng dấu hướng bị chuyển sai sang bản xưởng và phôi; kiểm bác trước khi vào máy. Công đã trả, vật liệu đã tiêu; trách nhiệm sai bản còn xét riêng, chưa nguồn sửa/làm lại. Tự rà ngày 296 giữ máy chưa đổi, chưa giảm hay tháo, hẹn tự xem 306 hoặc thay đổi thật."
     }
   ],
   "quanHe": [
@@ -2310,6 +2318,36 @@ export const STORY_INFO = {
         "id": "chuong-315",
         "soChuong": 315,
         "tieuDe": "Thước dừng trước mép không tới được",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Một bản vẽ không tự chịu lực",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Chữ bảo đảm đứng trước chỗ thay",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Mạt kim loại nằm ngoài chiếc máy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Mặt quay ngược trên bàn kiểm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Khoản đã tiêu không trở lại ô trống",
         "arc": "arc-11"
       }
     ]
