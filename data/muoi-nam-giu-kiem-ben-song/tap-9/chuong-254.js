@@ -32,3 +32,18 @@ export const CHUONG = {
     "Tối ấy Miên nộp tờ có vết gạch, được yêu cầu đọc lại điều còn chưa biết. Ở phòng bên bến, Lưu nghe Vạn chốt giờ chuyển bản bổ sung. Cả hai đều chưa có tờ giấy đẹp hơn; bữa ăn tới vẫn có chỗ cho hai người, không cần ai xóa hết lỗi mới được ngồi xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch254.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bốn mươi bảy, Miên gạt bát cơm khỏi mép bàn trước khi trải tờ học, cô chỉ còn một khoảng nghỉ để sửa bài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch254-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

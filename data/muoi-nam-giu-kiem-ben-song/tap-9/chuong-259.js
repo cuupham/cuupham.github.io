@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi chiều khép trên tờ biên nhận, không trên một cái tên bị kết tội. Lưu nhờ giữ ba phần trong cùng danh mục cho lần đọc tới. Dòng chữ từng hứa mở đường lên trên đã đưa họ trở lại bàn người viết nó; từ chỗ ấy, họ có một giới hạn rõ để mang ra trước cả hai phía."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch259.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm sáu mươi hai, dòng lề đã được đối, người viết đã sửa, Lưu muốn khép chuyến gửi bổ sung bằng biên nhận thật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch259-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
