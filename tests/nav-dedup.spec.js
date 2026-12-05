@@ -32,10 +32,13 @@ for (const [name, path, title] of [['homepage', '/', 'Kho sáng tác'], ['truyen
       await page.setViewportSize({ width, height: width === 390 ? 844 : 1000 });
       await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
       await page.addInitScript(theme => {
-        localStorage.setItem('tobirift:welcome-seen', 'true');
         localStorage.setItem('tobirift-theme', theme);
       }, theme);
       expect((await page.goto(path)).status()).toBe(200);
+      if (name === 'homepage') {
+        await expect(page.locator('#welcome')).toBeVisible();
+        await page.locator('.welcome-skip').click();
+      }
       const header = page.locator('.site-header');
       await expect(page.getByRole('heading', { name: title, exact: true })).toBeVisible();
       const home = header.getByRole('link', { name: 'Trang chủ', exact: true });

@@ -123,3 +123,5 @@ ul.timeline-rail {
   outline-offset: 4px;
 }
 .spoiler-disclosure .section-block { margin-top: var(--space-3); }
+
+.spoiler-disclosure { border-radius: var(--story-card-radius); }
