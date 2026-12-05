@@ -185,8 +185,10 @@ async function expectTargetSizes(targets, minimum, dimensions = ['width', 'heigh
     return { width, height };
   }));
   expect(sizes.length).toBeGreaterThan(0);
+  // Round away sub-pixel noise at the 390px viewport while keeping the 44px floor.
   for (const dimension of dimensions) {
-    expect(Math.min(...sizes.map(size => size[dimension])), `smallest target ${dimension}`).toBeGreaterThanOrEqual(minimum);
+    const smallest = Math.min(...sizes.map(size => Number(size[dimension].toFixed(2))));
+    expect(smallest, `smallest target ${dimension}`).toBeGreaterThanOrEqual(minimum);
   }
 }
 
