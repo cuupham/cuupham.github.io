@@ -33,3 +33,18 @@ export const CHUONG = {
     "Vạn nhận ca sau đúng giờ; Miên mang bát về trước phần nghỉ riêng. Trên ghế thấp chỉ còn dấu tròn nước, không có tờ chứng nào cần đặt lên. Lưu ngồi lại, vẫn thèm được làm bằng tay mình, nhưng không còn phải giấu điều ấy để mừng cho người vừa rời cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm lẻ năm, Vạn cất bản chứng trước khi Miên mang bữa trưa tới, Lưu đã nghe tên Trấn Lưu được đối đúng, nhưng sáng nay cậu có lượt xem lại tay và chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

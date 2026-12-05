@@ -32,3 +32,18 @@ export const CHUONG = {
     "Tối, cậu nhờ trả đủ lượt cuối của Quỳnh trước khi hết kỳ. Sau vách bịt đã có một vị trí lịch sử được chứng, còn trước mặt cậu vẫn là người thật phải được trả công; niềm mừng lớn đến đâu cũng không được đẩy họ ra sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm lẻ tám, trong phòng giữ hồ sơ công trình, bản khép việc sửa được mở đúng số đã đối, Quỳnh nhận lượt đọc cuối có quyền xem phần giao vật và chỗ đặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

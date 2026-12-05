@@ -32,3 +32,18 @@ export const CHUONG = {
     "Đêm đó, tiếng nước dưới bến vẫn chảy một hướng. Trên bàn, hai tên đập đã tách ra; chỉ một nơi còn nối với kiện dài, và từ ngày mai họ có thể hỏi nó bằng đúng tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm tám mươi bảy, mực xanh trên bản đồ ăn vào thớ giấy, loang như một cửa nước còn rỉ, người giữ bản bàn giao kê thước giữa hai dấu bờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
