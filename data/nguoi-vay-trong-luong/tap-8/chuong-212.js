@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi Miên về, cậu nhìn giọt nước cuối rơi từ túi ngoài hiên vào chậu. Dụng cụ đã trở lại, chẳng có mẫu nào đủ biến một mặt thềm thành bến đỗ. Nhưng nét chấm trên bản đồ nay có một đoạn bị gạch vì gió, một lối vào phải xin, một bể nước không được đụng. Kha đóng sổ đúng giờ, để sáng người khác tiếp. Những chỗ ấy khiến con đường khó vẽ hơn và cũng khiến nó bắt đầu giống một nơi có người sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi Miên về, cậu nhìn giọt nước cuối rơi từ túi ngoài hiên vào chậu. Dụng cụ đã trở lại, chẳng có mẫu nào đủ biến một mặt thềm thành bến đỗ. Nhưng nét chấm trên bản đồ nay có một đoạn bị gạch vì gió, một lối vào phải xin, một bể nước không được đụng. Kha đóng sổ đúng giờ, để sáng người khác tiếp. Những chỗ ấy khiến con đường khó vẽ hơn và cũng khiến nó bắt đầu giống một nơi có người sống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

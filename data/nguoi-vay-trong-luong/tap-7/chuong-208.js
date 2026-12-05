@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, Du ghé nhận bản quy chế để làm ca sao, vẫn ký tư cách dân sự. Anh kể cha đang đọc quyết định cùng người bảo vệ, chưa chốt có xin xét lại không. Kha không hỏi tiền gia đình anh sẽ ra sao. Hai người chia chén trà nhạt, nói về chiếc ghế trạm vừa sửa bị cao một chân. Lúc Du đi, tờ hoàn trả nằm cạnh tờ thuê nhà chưa đủ và bảng bàn giao còn trống. Kha xếp chúng vào ba bìa riêng, không bìa nào được làm mỏng bằng cách lén kéo giấy từ bìa khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, Du ghé nhận bản quy chế để làm ca sao, vẫn ký tư cách dân sự. Anh kể cha đang đọc quyết định cùng người bảo vệ, chưa chốt có xin xét lại không. Kha không hỏi tiền gia đình anh sẽ ra sao. Hai người chia chén trà nhạt, nói về chiếc ghế trạm vừa sửa bị cao một chân. Lúc Du đi, tờ hoàn trả nằm cạnh tờ thuê nhà chưa đủ và bảng bàn giao còn trống. Kha xếp chúng vào ba bìa riêng, không bìa nào được làm mỏng bằng cách lén kéo giấy từ bìa khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

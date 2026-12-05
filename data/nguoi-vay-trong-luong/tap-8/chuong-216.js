@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối kỳ, các nhà có quyền dùng vị trí thử nhận thỏa thuận cho giàn nhỏ, giới hạn ngày và công phục hồi mặt đá. Hội xác nhận đủ tiền đúng phần đó. Chưa ai được mang vật liệu xuống trước khi tuyến và nơi cất được kiểm. Kha ngừng bút, để người khác gửi. Trong những ngày cậu đợi tin, đá không đổi thành chỗ ở; tuy vậy, trên sơ đồ giờ có một ô thử có kích thước thật, quanh nó là nước, nắng và những đường người ta vẫn cần đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối kỳ, các nhà có quyền dùng vị trí thử nhận thỏa thuận cho giàn nhỏ, giới hạn ngày và công phục hồi mặt đá. Hội xác nhận đủ tiền đúng phần đó. Chưa ai được mang vật liệu xuống trước khi tuyến và nơi cất được kiểm. Kha ngừng bút, để người khác gửi. Trong những ngày cậu đợi tin, đá không đổi thành chỗ ở; tuy vậy, trên sơ đồ giờ có một ô thử có kích thước thật, quanh nó là nước, nắng và những đường người ta vẫn cần đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
