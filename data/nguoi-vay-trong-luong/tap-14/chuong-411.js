@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên gặp Vầu ở quán vào sáng anh nghỉ. Anh kể tấm che cuối cùng đã được kiểm, rồi hỏi món rau cô đang mua. Cô nói muốn nấu đủ hai bữa, một bữa để mình ăn khi Du làm muộn. Họ ngồi thêm tới khi trà nguội vừa uống. Ngoài bến có người đang làm công của họ, trên bảng có giờ liên hệ còn hiệu lực. Miên cầm giỏ về, không thấy cần đứng dậy trước bạn chỉ vì tiếng xe đi ngang khiến cô nhớ một ca cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch411.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên gặp Vầu ở quán vào sáng anh nghỉ. Anh kể tấm che cuối cùng đã được kiểm, rồi hỏi món rau cô đang mua. Cô nói muốn nấu đủ hai bữa, một bữa để mình ăn khi Du làm muộn. Họ ngồi thêm tới khi trà nguội vừa uống. Ngoài bến có người đang làm công của họ, trên bảng có giờ liên hệ còn hiệu lực. Miên cầm giỏ về, không thấy cần đứng dậy trước bạn chỉ vì tiếng xe đi ngang khiến cô nhớ một ca cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch411-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
