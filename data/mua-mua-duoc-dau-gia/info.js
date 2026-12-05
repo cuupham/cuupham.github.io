@@ -137,6 +137,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 122–126, chương 146–150",
       "suKien": "Cha tự chọn sửa áo ở nhà, không giao quyền việc vườn. Chủ hàng bán phần chưa đóng ngay tại kho với giá thấp hơn, tự nhận tiền riêng; chặng gió khép với mất lượng và cơ hội thực, chưa kết luận cả mùa. Rà ngày 126 giữ đình chỉ, nợ nước và giới hạn dòng nước; tập 5 hoàn tất, truyện tiếp tục tới 420."
+    },
+    {
+      "moc": "Ngày 137–141, chương 161–165",
+      "suKien": "Bếp đòi rổ cho mượn riêng sau chuyến; nhóm mua Đông thuê chuyển cất, tách túi rách và đậu rơi, nhận công thêm vì trả trễ. Lượt trả rổ riêng hoàn tất chiều ngày 140, chủ rổ nhận và dùng lại; tin tới trạm ngày 141. Phần đậu bị giữ chưa có kết luận, không xác lập lỗi đóng hàng cũ hay lịch tuyến ngược."
+    },
+    {
+      "moc": "Ngày 142–146, chương 166–170",
+      "suKien": "Quỹ hỏi đề nghị nhân lực mới; Nghi bỏ phương án đặt đầu mối tuyến thường trực tại Tây khi không có người nhận. Duyên giữ ca kỹ thuật, Tuân giữ điều phối tại từng việc; đề nghị không giữ vai trò chờ chiến lược được gửi quỹ xét, chưa có quyết định rút trạm. Kỳ rà ngày 146 giữ nguyên nợ nước, đình chỉ và giới hạn nguồn; rà việc riêng tiếp ngày 156, câu hỏi cả mùa vẫn xét ở chương 180."
     }
   ],
   "quanHe": [
@@ -1245,6 +1253,66 @@ export const STORY_INFO = {
         "id": "chuong-160",
         "soChuong": 160,
         "tieuDe": "Một chuyến không thành lịch dài",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Chiếc rổ còn ở đầu kia",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Chỗ đặt những túi còn lại",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Túi rách dưới quai rổ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Người mang đã nhận việc khác",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Đáy rổ đặt lại trên bàn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Hai việc trên một ghế",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Lúc bàn tay không còn rảnh",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Một đầu mối không dọn về trạm",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Dòng xin không giữ chỗ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Những việc không đi cùng một dấu khép",
         "arc": "arc-06"
       }
     ]
