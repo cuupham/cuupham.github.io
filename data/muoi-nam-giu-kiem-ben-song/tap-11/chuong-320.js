@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bì khép nằm trong túi đã vá. Người thợ có đường giữ khoản mình đã trả khỏi bị thúc tiếp theo dấu cũ; người đọc đã được trả để rời bàn. Lưu ăn khi canh còn nóng, rồi chọn gửi câu hỏi về tài khoản kế theo đường chính thức. Từ một quầy thu tới nơi cấp vận, tiền đã đi bằng lệnh của ai? Lần tới, cậu muốn có người và giấy chịu trả lời, không lấy một cái tên còn trống làm kẻ thù cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm năm mươi chín, Vạn đặt bản cuối vào bì, đây là báo đã nhận chứ không phải tiền trả lại, lượt đối được khép cho người làm được về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

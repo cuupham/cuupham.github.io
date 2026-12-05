@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cậu thôi nhắc lần thứ hai. Tin người khác giữ điều kiện cũng là một việc cậu phải làm, không thể nhận hết trách nhiệm bằng cách bắt họ nghe mãi cùng một câu. Đến tối, tên mục đã đi tới phía cần trả lời; đường về nhà người thợ vẫn ở nơi nhận liên hệ. Sự tách ấy không xóa nỗi lo, nhưng hôm nay ông đã tự chọn phần đem ra chịu hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch316.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm bốn mươi bảy, người thợ nói chỉ cho biết mục nhà, không đưa đường về nhà mình, rồi mới đặt túi lên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch316-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
