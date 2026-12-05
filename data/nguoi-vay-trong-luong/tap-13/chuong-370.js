@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối xuống chậm trên những mái thấp. Kỳ thiết yếu mới còn trong hạn, đường bổ sung vẫn theo phạm vi và mốc riêng, quầy kho có người nhận ở giờ đã báo. Miên biết nơi tìm tin khi cần, để giấy ấy trong ngăn bàn rồi ngồi cùng Du bên cửa sổ. Hộp thư vẫn đóng trên rương, có những lá chưa đọc lại và một phong bì đang đợi gửi. Cô đặt tay lên tay vịn, cảm thấy thớ gỗ ấm dần dưới lòng bàn tay. Ngoài ngõ, một người đi ngang dừng tránh nước, rồi bước tiếp về nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối xuống chậm trên những mái thấp. Kỳ thiết yếu mới còn trong hạn, đường bổ sung vẫn theo phạm vi và mốc riêng, quầy kho có người nhận ở giờ đã báo. Miên biết nơi tìm tin khi cần, để giấy ấy trong ngăn bàn rồi ngồi cùng Du bên cửa sổ. Hộp thư vẫn đóng trên rương, có những lá chưa đọc lại và một phong bì đang đợi gửi. Cô đặt tay lên tay vịn, cảm thấy thớ gỗ ấm dần dưới lòng bàn tay. Ngoài ngõ, một người đi ngang dừng tránh nước, rồi bước tiếp về nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
