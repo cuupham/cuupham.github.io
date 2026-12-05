@@ -111,6 +111,10 @@ export const STORY_INFO = {
       "suKien": "Cha từ chối dùng sân vườn làm lớp học; khép lịch đo, giữ nguồn và ý kiến có tên độc lập. Nghi bán bản thứ hai cho người làm dịch vụ đọc khác, khách kho tự dùng nguồn dài; chặng đo chung khép, mất lợi thế độc quyền, chưa có phân lượt hay trả nước mới."
     },
     {
+      "moc": "Ngày 77–86, chương 101–110",
+      "suKien": "Cha tự trả tiền sửa mối nối tưới, thử lại sau một lần lót gập; thời gian chọn quả hụt, Đông nhận phần giao sớm nhỏ hơn qua kiểm thực. Hai hạt hỏng được bỏ, sau đó một mầm được nhìn thấy, chưa bảo đảm sống hay chuyển vườn. Nghi tới ăn riêng trước kết quả, được giữ ảnh riêng không dùng cho khách. Rà kỳ giữ nguyên nợ nước sau lần trả một phần cũ, giới hạn nguồn, quyền mùa và nghĩa vụ riêng; không mở máy hay tuyến xe."
+    },
+    {
       "moc": "Ngày 87–96, chương 111–120",
       "suKien": "Cha đổi chỗ rổ để bớt lượt đi trống; nhận buổi phụ việc ngắn, còn việc phải tự làm rồi giảm phạm vi thật. Hai cha con cùng góp bữa riêng tại vườn hiện tại; cha giữ việc cung ứng Đông và quyền tự quyết. Kỳ rà ngày 96 chưa có trả nước thêm, nguồn vật lý hay phân lượt mới; các nghĩa vụ cũ còn mở."
     },
@@ -185,6 +189,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 212–216, chương 236–240",
       "suKien": "Duyên tới uống nước theo lời mời riêng có giờ kết; Nghi ăn bữa đã hẹn tại vườn hiện tại của cha. Nghi từ chối dùng hồ sơ khách thật làm mẫu bán dịch vụ, tự làm một trang giả định chưa bán. Đông khép việc trao báo, không nối lịch hay quyền nguồn. Rà ngày 216 ghi kết quả trao báo điều kiện thật nhưng hành lang vận hành còn thiếu, giữ nghĩa vụ độc lập và hẹn tự rà ngày 226; tập 8 khép, truyện tiếp tục tới 420."
+    },
+    {
+      "moc": "Ngày 217–221, chương 241–245",
+      "suKien": "Hà Lâm thấy lượng nước riêng trong vườn xuống thấp, một người bán không nhận chuyến; chưa có kết luận hạn vùng. Ông giữ riêng sinh hoạt và công phải trả, mua lượng nước mới hữu hạn bằng tiền riêng còn dùng được, chỉ chăm phần thu nhỏ. Nghi giúp dọn một chỗ khô cho gói hạt mới chưa gieo theo cuộc hẹn riêng; hộp ẩm bị loại khỏi lần dùng. Lâm chuyển tấm che khỏi góc quả sau khi nắng tới kệ, làm ít hàng hơn; dãy ngoài chưa được tưới, sức sống hạt và cây chưa được xác nhận."
+    },
+    {
+      "moc": "Ngày 222–226, chương 246–250",
+      "suKien": "Lâm hoàn tất bán phần quả nhỏ hơn sau khi loại quả mềm, dùng phần tiền riêng còn lại sau chi của lô ấy trả trước một việc chuyển ca hữu hạn. Người mới xem lối ngày 223, nhận quãng ngắn ngày 224; thử chỗ đặt không ổn rồi đổi, không nhận tưới thay. Buổi chuyển thật dừng làm khô vệt đổ, giảm lượt, kết và dọn đúng giờ; người làm rời, không nối lịch. Lâm loại quả hỏng ở phần chờ, giữ gói hạt mới chưa gieo, cho Nghi ghi riêng sự việc không giá/lượng hay dùng cho khách. Rà ngày 226 giữ giới hạn nguồn, nghĩa vụ cũ và kết quả vườn hữu hạn; tự rà tiếp ngày 236 hoặc thay đổi phù hợp, không hạn cứu hạt hay lịch người ngoài."
     }
   ],
   "quanHe": [
@@ -1788,6 +1800,73 @@ export const STORY_INFO = {
         "soChuong": 240,
         "tieuDe": "Đường chia còn dừng trước mặt đất",
         "arc": "arc-08"
+      }
+    ]
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Mùa khô ở giữa mưa",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Nước dừng ở miệng gáo",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Chiếc hộp còn mùi ẩm",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Dãy cây ở ngoài phần được chọn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Khoảng sân chỉ nhận được một thùng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Tấm che lấy mất chỗ đặt quả",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Rổ nhỏ không ghép thêm quả",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Người đứng thử ở đầu ca",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Một lượt tới sau khi ca đã rời",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Quả phải bỏ khỏi phần chờ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Giữ lại không có nghĩa là đủ",
+        "arc": "arc-09"
       }
     ]
   }
