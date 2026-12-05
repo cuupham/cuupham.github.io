@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên về qua ngõ thấy bùn khô thành vảy dưới dép. Cô ngồi rửa từng kẽ, nhớ Kha từng cười vì cô giữ giày kỹ hơn giữ áo. Ký ức tới ngắn, rõ như tiếng nước trong chậu, rồi nhường chỗ cho đầu gối đang mỏi. Cô thay nước, để đôi giày nghiêng cho ráo. Trên bàn là giấy hẹn cuộc họp ngân sách, cạnh bát cơm còn đậy. Lần này cô ăn trước khi mở giấy, trong tiếng mưa đã thưa hơn trên mái."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên về qua ngõ thấy bùn khô thành vảy dưới dép. Cô ngồi rửa từng kẽ, nhớ Kha từng cười vì cô giữ giày kỹ hơn giữ áo. Ký ức tới ngắn, rõ như tiếng nước trong chậu, rồi nhường chỗ cho đầu gối đang mỏi. Cô thay nước, để đôi giày nghiêng cho ráo. Trên bàn là giấy hẹn cuộc họp ngân sách, cạnh bát cơm còn đậy. Lần này cô ăn trước khi mở giấy, trong tiếng mưa đã thưa hơn trên mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

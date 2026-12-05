@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều về, Miên mở hộp kim chỉ tìm vải vá túi. Dưới đáy là chiếc nút gỗ cũ của áo Kha, mặt bóng ở chỗ ngón tay từng miết. Cô giữ nó một lát rồi đặt lại trong ngăn riêng, lấy miếng vải còn dùng được. Mũi kim đầu đi lệch khiến cô phải tháo, lần sau mới thẳng. Qua cửa sổ, hàng xóm gọi con về ăn. Miên buộc nút chỉ, cắt phần thừa và thử cho cuốn sổ vào túi vừa vá, thấy góc giấy không còn mắc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều về, Miên mở hộp kim chỉ tìm vải vá túi. Dưới đáy là chiếc nút gỗ cũ của áo Kha, mặt bóng ở chỗ ngón tay từng miết. Cô giữ nó một lát rồi đặt lại trong ngăn riêng, lấy miếng vải còn dùng được. Mũi kim đầu đi lệch khiến cô phải tháo, lần sau mới thẳng. Qua cửa sổ, hàng xóm gọi con về ăn. Miên buộc nút chỉ, cắt phần thừa và thử cho cuốn sổ vào túi vừa vá, thấy góc giấy không còn mắc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

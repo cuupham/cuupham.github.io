@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ở nhà, cô lấy áo cũ của Kha khỏi chỗ vải cần hong, vuốt thẳng một bên cổ đã mềm. Cô không đem nó ra kho cho ai hiểu nỗi nhớ của mình. Chỗ treo gần cửa sổ đủ gió mà không ướt, sáng mai có thể gấp lại. Cô thay đôi tất ẩm, ngồi xuống cạnh bếp. Mưa vẫn rơi, tuyến ngoài kia có người nhìn mực nước. Cô nghe tiếng giọt đều trên mái, để vai mình hạ xuống từng chút khi ấm nước bắt đầu sôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở nhà, cô lấy áo cũ của Kha khỏi chỗ vải cần hong, vuốt thẳng một bên cổ đã mềm. Cô không đem nó ra kho cho ai hiểu nỗi nhớ của mình. Chỗ treo gần cửa sổ đủ gió mà không ướt, sáng mai có thể gấp lại. Cô thay đôi tất ẩm, ngồi xuống cạnh bếp. Mưa vẫn rơi, tuyến ngoài kia có người nhìn mực nước. Cô nghe tiếng giọt đều trên mái, để vai mình hạ xuống từng chút khi ấm nước bắt đầu sôi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

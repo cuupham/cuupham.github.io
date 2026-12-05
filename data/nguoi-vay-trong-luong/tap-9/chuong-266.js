@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy Cơi mang trả chiếc rổ Miên đã cho mượn. Trong rổ có hai củ còn dính đất; cô bảo là phần nhà vừa mua dư. Miên nhận, mời ngồi nghỉ. Họ nghe tiếng xe đi qua đường kho, nói chuyện mái nhà có chỗ cần thay trước mùa gió. Khi Cơi về, Miên gọt một củ, cất củ kia cho sáng. Vỏ rơi xuống chậu thành những dải ngắn. Ngoài cửa sổ, khoảng sân có người đang sống đã tối dần, không còn nằm trên bàn cô như một tờ giấy chờ ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy Cơi mang trả chiếc rổ Miên đã cho mượn. Trong rổ có hai củ còn dính đất; cô bảo là phần nhà vừa mua dư. Miên nhận, mời ngồi nghỉ. Họ nghe tiếng xe đi qua đường kho, nói chuyện mái nhà có chỗ cần thay trước mùa gió. Khi Cơi về, Miên gọt một củ, cất củ kia cho sáng. Vỏ rơi xuống chậu thành những dải ngắn. Ngoài cửa sổ, khoảng sân có người đang sống đã tối dần, không còn nằm trên bàn cô như một tờ giấy chờ ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
