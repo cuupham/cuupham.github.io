@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về, Sen hỏi cháu có thấy mình của trước tai nạn trở lại không. Kha suy nghĩ rồi đáp không hẳn, cậu vẫn phải biết mình của hôm nay làm được tới đâu. Ông gật, sửa lại đai túi bằng tay trái. Miên đi phía bên kia, mang hộp dụng cụ với giá công ghi như thường. Cả ba dừng ăn dưới mái trước khi về sân. Không ai kể hai nhịp ấy như chiến thắng làm phổi lành; Kha vẫn chọn ghế tránh gió và nhờ bác rót nước khi tay mình bắt đầu mỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường về, Sen hỏi cháu có thấy mình của trước tai nạn trở lại không. Kha suy nghĩ rồi đáp không hẳn, cậu vẫn phải biết mình của hôm nay làm được tới đâu. Ông gật, sửa lại đai túi bằng tay trái. Miên đi phía bên kia, mang hộp dụng cụ với giá công ghi như thường. Cả ba dừng ăn dưới mái trước khi về sân. Không ai kể hai nhịp ấy như chiến thắng làm phổi lành; Kha vẫn chọn ghế tránh gió và nhờ bác rót nước khi tay mình bắt đầu mỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

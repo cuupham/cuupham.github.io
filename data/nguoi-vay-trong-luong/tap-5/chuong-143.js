@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trời đã tối khi khách ra về. Hinh giúp dọn bát, dừng ở bàn có các phiếu màu vì sợ làm đổ nước. Xoan chuyển hồ sơ lên giá khô trước, sau đó cùng nó lau mặt bàn. Miên nhìn những tờ phản đối vẫn còn đủ trong tập, biết cuộc họp hôm nay không thành vì họ tìm được cách làm mọi người muốn cùng một thứ. Nó chỉ có thể đi tiếp khi cả người chưa đồng ý còn giữ được phần chữ của mình và người nhận tiền chịu nhớ chữ ấy vào lần lĩnh sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trời đã tối khi khách ra về. Hinh giúp dọn bát, dừng ở bàn có các phiếu màu vì sợ làm đổ nước. Xoan chuyển hồ sơ lên giá khô trước, sau đó cùng nó lau mặt bàn. Miên nhìn những tờ phản đối vẫn còn đủ trong tập, biết cuộc họp hôm nay không thành vì họ tìm được cách làm mọi người muốn cùng một thứ. Nó chỉ có thể đi tiếp khi cả người chưa đồng ý còn giữ được phần chữ của mình và người nhận tiền chịu nhớ chữ ấy vào lần lĩnh sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
