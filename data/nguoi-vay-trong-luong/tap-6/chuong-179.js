@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Miên đưa lịch nghỉ, hỏi tuần tới có muốn ra quán trà không. Kha nhận nếu khám cho đi, nhờ cô giữ giá bữa thường chứ không đặt tiệc đóng một chặng. Ngoài sân Hinh đang vẽ đường từ bến tới lò bằng những que ngắn, Dẻ sửa chỗ rẽ. Cậu nhìn bản đồ nhỏ, nghĩ những lá thư chưa được nhận lời cũng cần như vậy: mốc thật, chỗ phải hỏi và bàn tay người đang sống đặt lại. Bầu trời chưa có nền trong mắt cậu, nhưng tối nay đường về giường đủ rõ để tự bước chậm tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Miên đưa lịch nghỉ, hỏi tuần tới có muốn ra quán trà không. Kha nhận nếu khám cho đi, nhờ cô giữ giá bữa thường chứ không đặt tiệc đóng một chặng. Ngoài sân Hinh đang vẽ đường từ bến tới lò bằng những que ngắn, Dẻ sửa chỗ rẽ. Cậu nhìn bản đồ nhỏ, nghĩ những lá thư chưa được nhận lời cũng cần như vậy: mốc thật, chỗ phải hỏi và bàn tay người đang sống đặt lại. Bầu trời chưa có nền trong mắt cậu, nhưng tối nay đường về giường đủ rõ để tự bước chậm tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
