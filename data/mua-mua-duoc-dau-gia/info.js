@@ -177,6 +177,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 202–206, chương 226–230",
       "suKien": "Đông thuê Tuân xác định nội dung thông báo và thuê Nghi chuyển thành mẫu có phạm vi riêng; Nghi giữ cuộc gặp cha riêng. Thử trên bàn lộ câu hỏi bị tách khỏi phần chưa biết; sửa để tờ hồi đáp vẫn giữ giới hạn, xác nhận trước khi giao và trả công. Rà ngày 206 giữ trách nhiệm gửi sớm, hạn nguồn và các nghĩa vụ riêng; chưa có thông báo cho lượt máy thật, nguồn nước mới, phân lượt hay mở đường."
+    },
+    {
+      "moc": "Ngày 207–211, chương 231–235",
+      "suKien": "Đông nhận khoản chi riêng cho lần trao báo trong buổi quan sát thường lệ; Nghi chỉ đối trang được phép công bố, Tuân nhận khoảng có trả công. Ngày 210 có ứng viên mây thật, tin tới đúng khoảng nhưng tuyến không có căn cứ nhận vị trí dưới vùng nước chưa biết; gió Đông đổi sau đó. Đông bỏ ứng viên, giữ hai lý do riêng và công chuẩn bị đã tiêu; trao báo khép, không có lệnh máy hay mở tuyến."
     }
   ],
   "quanHe": [
@@ -1719,6 +1723,36 @@ export const STORY_INFO = {
         "id": "chuong-230",
         "soChuong": 230,
         "tieuDe": "Kỳ rà giữ hai loại kết quả",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Một lần báo có người trả công",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Giờ của tuyến không nằm trong đám mây",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Chỉ được mang ra một kết luận",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Tin đến giữa một việc đang làm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Phần chuẩn bị không lấy lại được",
         "arc": "arc-08"
       }
     ]
