@@ -14,3 +14,18 @@ export const CHUONG = {
     "Mạch xem lại sau buổi, giữ giới hạn công việc và lịch theo dõi tay, chưa cho đi công trường. Phổi không lành thêm chỉ vì hai nhịp thành công; tay trái vẫn rung khi Kha gấp khăn. Cậu viết thư cho Sen, kể chuyện canh trước chuyện tập. Lúc đóng phong bì, cậu dùng chặn giấy để tay phải làm được một mình. Ngoài bến có còi gọi ca khuya. Hòn đảo chờ bộ máy của nó; buổi tập nhỏ đã kết thúc, không ai còn mắc nợ để đợi sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mạch xem lại sau buổi, giữ giới hạn công việc và lịch theo dõi tay, chưa cho đi công trường. Phổi không lành thêm chỉ vì hai nhịp thành công; tay trái vẫn rung khi Kha gấp khăn. Cậu viết thư cho Sen, kể chuyện canh trước chuyện tập. Lúc đóng phong bì, cậu dùng chặn giấy để tay phải làm được một mình. Ngoài bến có còi gọi ca khuya. Hòn đảo chờ bộ máy của nó; buổi tập nhỏ đã kết thúc, không ai còn mắc nợ để đợi sáng mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
