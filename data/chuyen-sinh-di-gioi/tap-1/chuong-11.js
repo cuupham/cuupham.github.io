@@ -17,3 +17,18 @@ export const CHUONG = {
     "Trên đường về, Lộc chia cho An một miếng bánh Mai gói. An cầm miếng nhỏ hơn, nhìn cổng khép sau xe. Họ chưa khiến lãnh địa trả lại nước, cũng chưa vào được nơi cần nhất. Nhưng trong sổ đã có những vị trí được người bên kia cổng cùng nhìn nhận. Lộc cất trang ký vào giữa hai tấm gỗ, tránh xa chai dầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An thấy một miệng ống phụ bị che bằng đá phẳng, trên mặt có dấu giống đường dẫn ở giếng, dừng mũi chân trước đường đất mới đắp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
