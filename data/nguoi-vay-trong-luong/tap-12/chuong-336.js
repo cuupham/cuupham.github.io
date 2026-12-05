@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy, ở Mũi Dền, bà Sồi buộc lại bìa hợp đồng, cất bản trả tiền dưới chiếc hộp sợi. Chuyến đọc chưa diễn ra và không ai treo lịch dịch vụ mới trước bến. Vối đem tới một câu hỏi viết vụng về: khi rời nhóm góp, hàng đã nhận theo hợp đồng cũ sẽ tính ra sao. Bà nhận cho buổi đã đặt, đọc lại để cậu sửa một chữ. Cửa nhà phơi khép sớm vì lạnh. Ngoài mái, những sợi đang hong được gom vào, công của một ngày có thể làm xong dù thương lượng còn tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm ấy, ở Mũi Dền, bà Sồi buộc lại bìa hợp đồng, cất bản trả tiền dưới chiếc hộp sợi. Chuyến đọc chưa diễn ra và không ai treo lịch dịch vụ mới trước bến. Vối đem tới một câu hỏi viết vụng về: khi rời nhóm góp, hàng đã nhận theo hợp đồng cũ sẽ tính ra sao. Bà nhận cho buổi đã đặt, đọc lại để cậu sửa một chữ. Cửa nhà phơi khép sớm vì lạnh. Ngoài mái, những sợi đang hong được gom vào, công của một ngày có thể làm xong dù thương lượng còn tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

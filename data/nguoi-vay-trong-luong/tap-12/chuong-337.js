@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên ngồi trước hai chậu đất, nhận thấy một mầm đã đội mặt lên rất khẽ. Cô kéo đèn gần rồi lại để xa, sợ nóng, quyết định sáng hỏi người bán cây. Cả một việc mới có thể bắt đầu bằng chuyện nhỏ như thế. Trên bàn, lời mời buộc dây chậu ghi hai giờ cùng công chuẩn bị, chưa có chữ cô nhận. Cô nhìn lịch, chừa ngày mình muốn rảnh rồi mới gấp giấy. Ngày học đầu của Rêu ở một nơi khác, do những người khác nhận phần dạy và kiểm, không cần cô đứng ở cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi trước hai chậu đất, nhận thấy một mầm đã đội mặt lên rất khẽ. Cô kéo đèn gần rồi lại để xa, sợ nóng, quyết định sáng hỏi người bán cây. Cả một việc mới có thể bắt đầu bằng chuyện nhỏ như thế. Trên bàn, lời mời buộc dây chậu ghi hai giờ cùng công chuẩn bị, chưa có chữ cô nhận. Cô nhìn lịch, chừa ngày mình muốn rảnh rồi mới gấp giấy. Ngày học đầu của Rêu ở một nơi khác, do những người khác nhận phần dạy và kiểm, không cần cô đứng ở cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

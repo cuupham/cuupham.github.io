@@ -14,3 +14,18 @@ export const CHUONG = {
     "Qua quầy đường, họ thấy bảng lối bổ sung vẫn ghi hết kỳ. Một tờ giấy mới chỉ báo giờ đọc dự toán thu hẹp, không che dòng đóng bên dưới. Miên dừng nhìn cho rõ rồi bước tiếp, bàn tay giữ quai túi vừa vá. Trên cao, mây tối làm những ngọn đèn bến xa chỉ còn những chấm vàng nhỏ. Cô nghĩ Sen có thể đang thu cây khỏi mép hiên, nhưng không gửi thêm lời dặn. Lá thư cô vừa viết chỉ hỏi bác muốn ăn món gì khi cô lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Qua quầy đường, họ thấy bảng lối bổ sung vẫn ghi hết kỳ. Một tờ giấy mới chỉ báo giờ đọc dự toán thu hẹp, không che dòng đóng bên dưới. Miên dừng nhìn cho rõ rồi bước tiếp, bàn tay giữ quai túi vừa vá. Trên cao, mây tối làm những ngọn đèn bến xa chỉ còn những chấm vàng nhỏ. Cô nghĩ Sen có thể đang thu cây khỏi mép hiên, nhưng không gửi thêm lời dặn. Lá thư cô vừa viết chỉ hỏi bác muốn ăn món gì khi cô lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
