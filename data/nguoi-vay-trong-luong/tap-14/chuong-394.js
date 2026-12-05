@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy Du mời cô ăn ở hàng quen, hỏi bác thường thích nói chuyện gì lúc mệt. Miên nghĩ rồi bảo cứ hỏi bác có muốn nghỉ không. Cô cũng lo mình sẽ cố kể quá nhiều vì lâu chưa gặp. Anh rót thêm nước, không hứa chuyến sẽ trơn tru. Về nhà, cô đặt giấy đặt phòng vào túi khô, kê chậu cây xa mép cửa. Ngày thăm đã có một chỗ trong lịch, vẫn cần đi qua những buổi chưa tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch394.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy Du mời cô ăn ở hàng quen, hỏi bác thường thích nói chuyện gì lúc mệt. Miên nghĩ rồi bảo cứ hỏi bác có muốn nghỉ không. Cô cũng lo mình sẽ cố kể quá nhiều vì lâu chưa gặp. Anh rót thêm nước, không hứa chuyến sẽ trơn tru. Về nhà, cô đặt giấy đặt phòng vào túi khô, kê chậu cây xa mép cửa. Ngày thăm đã có một chỗ trong lịch, vẫn cần đi qua những buổi chưa tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch394-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

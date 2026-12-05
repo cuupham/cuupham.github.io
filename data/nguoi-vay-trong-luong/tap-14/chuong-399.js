@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Rêu ra khỏi quầy sau ca, nghe tiếng người bán bánh gọi chợ sắp tan. Em mua hai cái bằng tiền mình, mang về trước khi nguội. Ngày hết kỳ mới đã có trong sổ từ đầu, những việc chưa được quyền nhận vẫn ở ngoài. Em đặt một cái bánh cho người nhà, rửa tay rồi ngồi. Câu hỏi tự luyện nằm chờ trong tập. Tối nay em ăn trước, kể rằng ở quầy đã sửa đủ tờ thiếu, không đọc tên người cần chăm ra mâm cơm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch399.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Rêu ra khỏi quầy sau ca, nghe tiếng người bán bánh gọi chợ sắp tan. Em mua hai cái bằng tiền mình, mang về trước khi nguội. Ngày hết kỳ mới đã có trong sổ từ đầu, những việc chưa được quyền nhận vẫn ở ngoài. Em đặt một cái bánh cho người nhà, rửa tay rồi ngồi. Câu hỏi tự luyện nằm chờ trong tập. Tối nay em ăn trước, kể rằng ở quầy đã sửa đủ tờ thiếu, không đọc tên người cần chăm ra mâm cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch399-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
