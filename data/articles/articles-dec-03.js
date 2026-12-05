@@ -36,22 +36,25 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Hãy mở đầu buổi karaoke ở nhà bằng một bài quen có điệp khúc bạn hát thoải mái. Nếu giọng bị vỡ khi lên điệp khúc, hãy chỉnh tông rồi hát thử lại. Khi hát cùng gia đình, ưu tiên bài mọi người biết để ai cũng có thể nhập cuộc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp một gia đình hát karaoke trong phòng khách ấm cúng vào buổi tối, một người cầm micro và những người còn lại hát theo, ánh đèn ấm, không chữ và không logo\"><figcaption>Cả nhà cùng hát điệp khúc một bài quen.</figcaption></figure>",
+      "<h2>Vì sao bài vừa giọng dễ hát hơn?</h2>",
+      "<p>Khi các nốt nằm trong khoảng bạn hát thoải mái, bạn có thể chú ý đến nhịp và giữ hơi đều hơn. Một điệp khúc quen giúp cả nhà biết lúc nào có thể hát theo. Bản nhạc đệm cho bạn mốc vào lời, còn điểm karaoke giúp bạn nhận ra mình cần tập cao độ, nhịp hay độ ổn định.</p>",
       "<h2>Bài dễ hát có gì?</h2>",
-      "<p>Vừa giọng nghĩa là các nốt trong bài nằm trong khoảng từ nốt thấp nhất đến nốt cao nhất bạn có thể hát thoải mái. Để thử, hãy hát một đoạn của Wonderwall rồi một đoạn của Dancing Queen và để ý bài nào dễ hát hơn với giọng hôm nay.</p>",
-      "<ul><li>Giai điệu quen, đơn giản và ít đổi cao độ.</li><li>Nhịp vừa sức để bạn dễ theo nhạc đệm.</li><li>Lời dễ nhớ và điệp khúc lặp lại.</li><li>Tông vừa giọng, ít đoạn chuyển tông khó.</li></ul>",
-      "<p>Thử cả điệp khúc trước khi chốt bài vì đoạn mở đầu dễ hát chưa chắc đã vừa giọng ở phần sau. Nếu giọng bị vỡ ở nốt cao, hãy hạ tông bằng nút chỉnh trên bản karaoke rồi thử lại đúng đoạn đó.</p>",
+      "<table><thead><tr><th>Khi chọn bài</th><th>Dấu hiệu dễ hát</th></tr></thead><tbody><tr><td>Khi chưa quen giai điệu</td><td>Giai điệu đơn giản và ít đổi cao độ.</td></tr><tr><td>Khi khó theo nhạc đệm</td><td>Nhịp vừa sức.</td></tr><tr><td>Khi khó nhớ lời</td><td>Lời dễ nhớ và điệp khúc lặp lại.</td></tr><tr><td>Khi dễ vỡ giọng ở nốt cao</td><td>Tông vừa giọng, ít đoạn chuyển tông khó.</td></tr></tbody></table>",
+      "<p>Vừa giọng nghĩa là các nốt trong bài nằm trong khoảng từ nốt thấp nhất đến nốt cao nhất bạn có thể hát thoải mái. Khi muốn thử xem bài nào vừa giọng, hãy hát một đoạn của Wonderwall rồi một đoạn của Dancing Queen và để ý bài nào dễ hát hơn với giọng hôm nay.</p>",
+      "<p>Khi định chốt bài, hãy thử cả điệp khúc vì đoạn mở đầu dễ hát chưa chắc đã vừa giọng ở phần sau. Nếu giọng bị vỡ ở nốt cao, hãy hạ tông bằng nút chỉnh trên bản karaoke rồi thử lại đúng đoạn đó.</p>",
       "<h2>Bài hát cho cả nhà</h2>",
       "<p>Khi hát cùng gia đình, hãy chọn bài có điệp khúc quen để người ngồi nghe cũng có thể hát theo. Nếu còn ngại cầm micro một mình, hãy rủ một người hát cùng hoặc chọn bài cho cả nhóm.</p>",
-      "<ul><li>Phố xa là lựa chọn để cả nhóm cùng hát.</li><li>Dancing Queen hợp với buổi hát gia đình.</li><li>Sweet Caroline có điệp khúc để mọi người cùng góp giọng.</li></ul>",
+      "<ul><li>Khi muốn cả nhóm cùng hát, có thể chọn Phố xa.</li><li>Khi hát cùng gia đình, có thể thử Dancing Queen.</li><li>Khi muốn mọi người góp giọng ở điệp khúc, có thể chọn Sweet Caroline.</li></ul>",
       "<p>Khi mọi người đã hào hứng hát theo, hãy nối bằng một bài quen có thể hát chung để giữ không khí. Nếu muốn xen một bản chậm, hãy tránh xếp nhiều bản chậm liền nhau hoặc đặt ngay sau bài đang kéo cả phòng cùng hát.</p>",
       "<h2>Điểm karaoke dựa vào đâu?</h2>",
-      "<p>Ứng dụng chấm karaoke thường so giọng hát với bản nhạc dùng làm chuẩn. Dựa vào các tiêu chí dưới đây, bạn có thể chọn phần cần luyện trong lần hát tiếp theo. Hay vào lời muộn? Tập riêng chỗ đó với nhạc đệm.</p>",
-      "<ul><li>Cao độ. Hát đúng nốt so với bản chuẩn.</li><li>Nhịp. Vào lời đúng lúc và bám theo nhạc đệm.</li><li>Độ ổn định. Giữ hơi và âm lượng đều, hạn chế run giọng hoặc hụt hơi.</li></ul>",
+      "<ul><li>Cao độ. Nếu hay chệch nốt, tập hát đúng nốt so với bản chuẩn.</li><li>Nhịp. Nếu hay vào lời muộn, tập vào lời đúng lúc với nhạc đệm.</li><li>Độ ổn định. Nếu giọng run hoặc hụt hơi, tập giữ hơi và âm lượng đều.</li></ul>",
+      "<p>Ứng dụng chấm karaoke thường so giọng hát với bản nhạc dùng làm chuẩn. Dựa vào các tiêu chí trên, bạn có thể chọn phần cần luyện trong lần hát tiếp theo. Hay vào lời muộn? Tập riêng chỗ đó với nhạc đệm.</p>",
       "<h2>Cách tập với nhạc đệm</h2>",
-      "<p>Hãy nghe nhạc đệm để nhận ra lúc câu hát bắt đầu rồi hát thử ngay trên bản đó. Nếu thường hụt hơi ở cuối câu, hãy tập lấy hơi trước câu và giữ luồng hơi đều khi hát.</p>",
-      "<ul><li>Khi hít vào, để bụng nở nhẹ rồi siết nhẹ cơ bụng khi hát.</li><li>Mở miệng đủ để hát rõ lời.</li><li>Cầm thân micro, chừa lưới micro thoáng và giữ khoảng cách với miệng ổn định ở 2–3 cm.</li></ul>",
+      "<ol><li>Khi chưa rõ lúc câu hát bắt đầu, hãy nghe nhạc đệm trước.</li><li>Khi đã nhận ra chỗ vào lời, hãy hát thử ngay trên bản đó.</li></ol>",
+      "<p>Nếu thường hụt hơi ở cuối câu, hãy tập lấy hơi trước câu và giữ luồng hơi đều khi hát.</p>",
+      "<ul><li>Khi hít vào, để bụng nở nhẹ rồi siết nhẹ cơ bụng khi hát.</li><li>Khi lời hát chưa rõ, hãy mở miệng đủ để hát rõ lời.</li><li>Cầm thân micro, chừa lưới micro thoáng và giữ khoảng cách với miệng ổn định ở 2–3 cm.</li></ul>",
       "<h2>Bắt đầu bằng bài quen</h2>",
-      "<p>Hãy chọn một bài bạn thuộc lời và hát thử điệp khúc ở tông vừa giọng. Nếu muốn đổi hoạt động, bạn có thể chọn <a href=\"/bai-viet/bai-viet.html?bai=nhac-nen-khi-doc-truyen\">nhạc nền khi đọc truyện</a> hoặc tìm <a href=\"/bai-viet/bai-viet.html?bai=xem-phim-bo-cuoi-tuan\">phim bộ xem cuối tuần</a>. Lúc cần nhạc để làm việc, hãy tham khảo cách <a href=\"/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec\">nghe nhạc lofi khi làm việc</a>.</p>"
+      "<p>Khi hát xong một lượt, hãy chọn chỗ bạn vào lời muộn nhất và tập lại đúng đoạn đó với nhạc đệm của bài. Nếu muốn đổi hoạt động, bạn có thể chọn <a href=\"/bai-viet/bai-viet.html?bai=nhac-nen-khi-doc-truyen\">nhạc nền khi đọc truyện</a> hoặc tìm <a href=\"/bai-viet/bai-viet.html?bai=xem-phim-bo-cuoi-tuan\">phim bộ xem cuối tuần</a>. Lúc cần nhạc để làm việc, hãy tham khảo cách <a href=\"/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec\">nghe nhạc lofi khi làm việc</a>.</p>"
     ]
   },
   {
@@ -207,17 +210,17 @@ export const ARTICLES_DEC_03 = [
       "<p>Sudoku là trò suy luận trên lưới 81 ô, chia thành chín khối 3×3. Điền các ô trống sao cho mỗi chữ số từ 1 đến 9 xuất hiện đúng một lần trong mỗi hàng, mỗi cột và mỗi khối.</p>",
       "<p>Nếu một hàng đã có tám số, hãy tìm số còn thiếu rồi điền vào ô trống duy nhất. Cách này cũng áp dụng cho cột hoặc khối 3×3 khi chỉ còn một ô trống. Hãy tìm những chỗ như vậy trước khi dò từng số.</p>",
       "<h2>Cách chơi trên Tobirift</h2>",
-      "<p>Chạm vào ô muốn điền hoặc dùng phím mũi tên để di chuyển giữa các ô. Khi đã chọn đúng ô, bấm số cần điền trên bàn phím số từ 1 đến 9. Dùng nút Xóa khi muốn xóa số đã điền.</p>",
+      "<ol><li>Khi muốn điền số, chạm vào ô hoặc dùng phím mũi tên để di chuyển đến ô đó.</li><li>Khi đã chọn đúng ô, bấm số cần điền trên bàn phím số từ 1 đến 9.</li><li>Dùng nút Xóa khi muốn xóa số đã điền.</li></ol>",
       "<p>Mỗi ván có hai lượt gợi ý. Bộ đếm lỗi bắt đầu ở 0/3 và bạn thua khi sai lần thứ ba. Đồng hồ chạy trong lúc chơi, còn thời gian tốt nhất ở mỗi mức được lưu trong trình duyệt. Bấm Ván mới khi muốn chơi ván khác.</p>",
       "<ul><li>Dễ có 45 số cho sẵn.</li><li>Vừa có 36 số cho sẵn.</li><li>Khó có 28 số cho sẵn.</li></ul>",
       "<h2>Dò số để tìm ô chắc chắn</h2>",
-      "<p>Mỗi số còn có thể điền vào một ô gọi là một ứng viên. Hãy dùng nút Ghi chú để ghi lại các ứng viên ngay trong ô. Khi điền được thêm số, quay lại bỏ những ứng viên đã bị loại.</p>",
-      "<ul><li>Chọn một số, chẳng hạn số 5. Với mỗi ô đã có số 5, loại các ô trống cùng hàng, cùng cột hoặc cùng khối 3×3 khỏi những chỗ có thể điền thêm số 5.</li><li>Tìm ô chỉ còn một ứng viên. Điền ngay số đó vì mọi số khác đều đã bị loại.</li><li>Tìm số chỉ điền được vào một ô trong hàng, cột hoặc khối, dù ô đó vẫn có các ứng viên khác.</li></ul>",
+      "<ul><li>Mỗi số còn có thể điền vào một ô gọi là một ứng viên. Khi dò theo từng số, chọn một chữ số, chẳng hạn số 5. Với mỗi ô đã có số 5, loại các ô trống cùng hàng, cùng cột hoặc cùng khối 3×3 khỏi những chỗ có thể điền thêm số 5.</li><li>Tìm ô chỉ còn một ứng viên. Điền ngay số đó vì mọi số khác đều đã bị loại.</li><li>Tìm số chỉ điền được vào một ô trong hàng, cột hoặc khối, dù ô đó vẫn có các ứng viên khác.</li></ul>",
+      "<p>Khi một ô còn nhiều ứng viên, hãy dùng nút Ghi chú để ghi lại các ứng viên ngay trong ô. Khi điền được thêm số, quay lại bỏ những ứng viên đã bị loại.</p>",
       "<h2>Ghi chú để loại theo cặp</h2>",
+      "<aside class=\"callout\"><p>Khi bí, hãy tạm bỏ qua ô đang xét và thử tìm một số chỉ còn một chỗ trong khối. Khi chỉ còn một số hợp lệ, hãy điền số đó, vì một phỏng đoán sai có thể làm lệch các bước sau.</p></aside>",
       "<p>Nếu hai ô trong cùng một hàng, cột hoặc khối có đúng hai ứng viên giống nhau, cặp số ấy phải nằm trong hai ô đó. Bạn có thể bỏ cả hai số khỏi ghi chú của mọi ô khác trong cùng hàng, cột hoặc khối ấy.</p>",
-      "<aside class=\"callout\"><p>Khi bí, hãy tạm bỏ qua ô đang xét và thử tìm một số chỉ còn một chỗ trong khối. Ưu tiên điền những số bạn suy ra được, vì một phỏng đoán sai có thể làm lệch các bước sau.</p></aside>",
       "<h2>Bắt đầu với mức Dễ</h2>",
-      "<p>Hãy <a href=\"/games/sudoku.html\">chơi Sudoku trên Tobirift</a> ở mức Dễ và chỉ chuyển lên Vừa khi bạn đã quen giải các ván Dễ. Nếu muốn đổi trò, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=choi-2048-giu-goc\">chiến thuật giữ góc khi chơi 2048</a> hoặc đọc cách <a href=\"/bai-viet/bai-viet.html?bai=choi-tetris\">xếp khối Tetris sao cho bền</a>.</p>"
+      "<p>Khi mới làm quen với trò chơi, hãy <a href=\"/games/sudoku.html\">chơi Sudoku trên Tobirift</a> ở mức Dễ và chỉ chuyển lên Vừa khi bạn đã quen giải các ván Dễ. Nếu muốn đổi trò, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=choi-2048-giu-goc\">chiến thuật giữ góc khi chơi 2048</a> hoặc đọc cách <a href=\"/bai-viet/bai-viet.html?bai=choi-tetris\">xếp khối Tetris sao cho bền</a>.</p>"
     ]
   },
   {
@@ -316,19 +319,22 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Để đọc tiếp truyện trên Tobirift, hãy mở trang của truyện bằng trình duyệt trên thiết bị bạn đã dùng lần trước. Bấm “Đọc tiếp” để trở lại chương đang đọc dở. Nếu mục này không hiện, hãy xem các dấu “Đã đọc” trong danh sách chương.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp điện thoại trên bàn cạnh một dải ruy băng đánh dấu trang, màn hình minh họa trang truyện có khung đọc tiếp nổi bật, ánh đèn ấm, không chữ và không logo\"><figcaption>Khung đọc tiếp giúp bạn tìm lại chương đang đọc dở.</figcaption></figure>",
+      "<h2>Vì sao có hai cách tìm lại chương?</h2>",
+      "<p>Vị trí đọc tiếp cho biết bạn dừng ở đâu, còn dấu “Đã đọc” cho biết những chương bạn đã cuộn đến gần cuối. Nếu còn vị trí đã lưu, bạn có thể trở lại đúng chương và chỗ cuộn. Nếu chỉ còn dấu trong mục lục, cách tìm phụ thuộc vào việc bạn đọc lần lượt hay mở chương cách nhau. Cả hai mốc nằm trong trình duyệt, nên khi chúng không hiện, số tập và số chương bạn nhớ là manh mối còn lại.</p>",
       "<h2>Đọc tiếp đúng chương</h2>",
+      "<ol><li>Khi thấy tên truyện trong kết quả tìm kiếm, mở trang của truyện bạn muốn đọc tiếp.</li><li>Nếu trang đã lưu tiến độ, tìm dòng “Bạn đang đọc dở” và xem số tập, số chương hiển thị bên dưới phần giới thiệu.</li><li>Khi thấy số tập và số chương khớp với chỗ đang đọc, bấm liên kết “Đọc tiếp”.</li></ol>",
       "<p>Nếu chưa mở trang truyện, hãy tìm tên truyện trong Kho truyện. Kho có ô “Tìm theo tên” và bộ lọc trạng thái phát hành. Nếu đã bật bộ lọc mà tìm không thấy truyện, hãy chọn lại “Tất cả trạng thái” rồi kiểm tra kết quả.</p>",
-      "<ol><li>Mở trang của truyện bạn muốn đọc tiếp từ kết quả tìm kiếm.</li><li>Tìm dòng “Bạn đang đọc dở” và xem số tập, số chương hiển thị bên dưới phần giới thiệu.</li><li>Bấm liên kết “Đọc tiếp” kèm số tập và số chương để mở đúng chương đó.</li></ol>",
-      "<p>Trang đọc tự lưu vị trí cuộn trong lúc bạn đọc. Khi mở lại đúng chương, trang sẽ tự cuộn về vị trí đã lưu nếu bạn đã cuộn xuống trước đó. Bấm “Đọc từ đầu” để xóa vị trí đọc tiếp và mở thẳng chương 1. Các dấu “✓ Đã đọc” vẫn còn.</p>",
-      "<p>Nếu đã xóa dữ liệu trang Tobirift trong trình duyệt, cả vị trí đọc tiếp và dấu đã đọc đều mất trên trình duyệt đó. Hãy mở mục lục và chọn chương gần nhất bạn còn nhớ.</p>",
+      "<p>Trang đọc tự lưu vị trí cuộn trong lúc bạn đọc. Khi mở lại đúng chương, trang sẽ tự cuộn về vị trí đã lưu nếu bạn đã cuộn xuống trước đó. </p>",
+      "<p>Một lỗi là bấm “Đọc từ đầu” khi chỉ muốn đọc tiếp. Nút này xóa vị trí đọc tiếp và mở thẳng chương 1. Các dấu “✓ Đã đọc” vẫn còn. Nếu muốn giữ chỗ đang đọc, hãy dùng “Đọc tiếp”.</p>",
+      "<p>Nếu đã xóa dữ liệu trang Tobirift trong trình duyệt, cả vị trí đọc tiếp và dấu đã đọc đều mất trên trình duyệt đó. Khi không còn hai mốc đó, hãy mở mục lục và chọn chương gần nhất bạn còn nhớ.</p>",
       "<h2>Dấu đã đọc trong mục lục</h2>",
-      "<p>Trên trang truyện, hãy mở danh sách chương của tập bạn nhớ mình đang đọc. Khi bạn cuộn đến gần cuối một chương, Tobirift đánh dấu chương đó là “Đã đọc”. Dấu này cho bạn một mốc để dò lại chương đang đọc dở.</p>",
-      "<p>Nếu lần trước bạn đọc theo thứ tự, hãy thử mở chương ngay sau chương cuối có dấu. Nếu bạn hay mở các chương cách nhau, hãy dựa vào số tập và số chương mình còn nhớ để chọn chỗ đọc tiếp.</p>",
+      "<ul><li>Nếu chỉ còn dấu đã đọc, hãy mở danh sách chương của tập bạn nhớ mình đang đọc.</li><li>Nếu lần trước bạn đọc theo thứ tự, hãy thử mở chương ngay sau chương cuối có dấu.</li><li>Nếu bạn hay mở các chương cách nhau, hãy dựa vào số tập và số chương mình còn nhớ để chọn chỗ đọc tiếp.</li></ul>",
+      "<p> Khi bạn cuộn đến gần cuối một chương, Tobirift đánh dấu chương đó là “Đã đọc”. Dấu này cho bạn một mốc để dò lại chương đang đọc dở.</p>",
       "<h2>Tiến độ lưu ở đâu?</h2>",
-      "<p>Tobirift lưu vị trí dừng và danh sách chương đã đọc trong bộ nhớ của trình duyệt. Khi đổi thiết bị hoặc trình duyệt, tiến độ cũ không tự chuyển sang. Mở một cửa sổ riêng tư mới cũng sẽ không hiện khung đọc tiếp từ phiên trước.</p>",
-      "<p>Nếu bộ nhớ của trình duyệt bị đầy hoặc bị chặn, Tobirift bỏ qua việc lưu. Bạn vẫn có thể mở chương và đọc bình thường. Lần sau, hãy dùng danh sách chương để mở lại tập và chương mà bạn nhớ.</p>",
+      "<aside class=\"callout\"><p>Tobirift lưu vị trí dừng và danh sách chương đã đọc trong bộ nhớ của trình duyệt. Khi đổi thiết bị hoặc trình duyệt, tiến độ cũ không tự chuyển sang. Mở một cửa sổ riêng tư mới cũng sẽ không hiện khung đọc tiếp từ phiên trước.</p></aside>",
+      "<p>Nếu bộ nhớ của trình duyệt bị đầy hoặc bị chặn, Tobirift bỏ qua việc lưu. Bạn vẫn có thể mở chương và đọc bình thường. Nếu lần sau không thấy khung đọc tiếp, hãy dùng danh sách chương để mở lại tập và chương mà bạn nhớ.</p>",
       "<h2>Kho truyện và hướng dẫn đọc</h2>",
-      "<p>Mở <a href=\"/truyen/\">Kho truyện Tobirift</a> để tìm lại truyện theo tên. Nếu cần xem cách chuyển chương hoặc chỉnh trang đọc, hãy mở <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
+      "<p>Khi không thấy khung “Đọc tiếp”, hãy tìm tên truyện trong <a href=\"/truyen/\">Kho truyện Tobirift</a> và mở mục lục của tập bạn nhớ mình đang đọc. Nếu cần xem cách chuyển chương hoặc chỉnh trang đọc, hãy mở <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
     ]
   },
   {

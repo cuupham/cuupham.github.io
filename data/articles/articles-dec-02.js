@@ -475,18 +475,19 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Khi làm việc lặp lại như nhập dữ liệu theo mẫu, hãy thử mở nhỏ một danh sách lofi không lời, có nhịp đều. Khi chuyển sang đọc tài liệu khó hoặc viết đoạn cần cân nhắc từng câu, hãy bắt đầu trong yên lặng.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, bàn làm việc nhìn từ trên xuống, điện thoại hiện danh sách nhạc với thanh âm lượng ở mức thấp, bên cạnh là tai nghe và sổ ghi chép, ánh sáng cửa sổ, không chữ và không logo\"><figcaption>Danh sách lofi mở nhỏ trên bàn làm việc.</figcaption></figure>",
+      "<h2>Vì sao có việc nghe nhạc được, có việc cần yên lặng?</h2>",
+      "<p>Tiếng trống dồn, âm lượng đổi đột ngột hoặc lời hát có thể kéo sự chú ý ra khỏi việc đang làm. Bạn dễ nhận ra điều đó khi phải đọc lại một dòng hoặc sửa thêm lỗi; lúc làm việc quen tay, cùng bản nhạc có thể vẫn dễ chịu. So hai lượt làm việc tương đương giúp bạn biết cảm giác dễ chịu có đi cùng kết quả mình cần hay không.</p>",
       "<h2>Chọn nhịp đều, mở nhỏ</h2>",
-      "<p>Nghe thử vài đoạn giữa bản và một chỗ chuyển bài trước khi lưu danh sách. Nếu tiếng trống dồn khiến bạn ngẩng lên, hãy thử bản có nhịp đều hơn. Nếu bài sau đột ngột to hơn bài trước, hãy bỏ bài đó khỏi danh sách.</p>",
-      "<ul><li>Lưu sẵn một danh sách đủ dài cho phiên làm việc để khỏi phải chọn bài giữa chừng.</li><li>Bỏ các bản xen lời thoại hoặc giọng hát rõ, kể cả khi chúng được xếp chung với nhạc không lời.</li><li>Bắt đầu ở mức vừa đủ nghe và giảm thêm nếu bạn vẫn hay để ý đến giai điệu.</li></ul>",
+      "<ul><li>Nếu không muốn chọn bài giữa chừng, hãy lưu sẵn một danh sách dài ít nhất bằng phiên làm việc.</li><li>Nếu một bản xen lời thoại hoặc giọng hát rõ, hãy bỏ bản đó dù nó được xếp chung với nhạc không lời.</li><li>Khi bật nhạc, hãy bắt đầu ở mức vừa đủ nghe và giảm thêm nếu bạn vẫn hay để ý đến giai điệu.</li></ul>",
+      "<p>Khi chuẩn bị lưu danh sách, hãy nghe thử vài đoạn giữa bản và một chỗ chuyển bài. Nếu tiếng trống dồn khiến bạn ngẩng lên, hãy thử bản có nhịp đều hơn. Nếu bài sau đột ngột to hơn bài trước, hãy bỏ bài đó khỏi danh sách.</p>",
       "<h2>Tắt nhạc khi cần đọc kỹ</h2>",
       "<p>Lời hát dễ chen vào lúc bạn đang tìm từ để viết hoặc đang theo dõi một đoạn khó. Nếu đang soạn thư và thấy mình dừng giữa câu để nghe lời bài hát, hãy chuyển sang nhạc không lời ở lần thử sau.</p>",
       "<p>Ngay cả bản không lời cũng có thể khiến bạn đọc lại cùng một dòng. Hãy tạm dừng nhạc khi chuyển từ nhập số liệu sang dò xem vì sao hai con số lệch nhau. Bật lại khi quay về phần thao tác quen tay nếu bạn thấy dễ làm hơn.</p>",
       "<h2>Thử trên việc bạn thường làm</h2>",
-      "<p>Chọn một việc có nhiều phần tương đương, chẳng hạn kiểm tra hai nhóm mục trong cùng một bảng. Quyết định trước bạn sẽ ghi gì sau mỗi lượt. Với bảng dữ liệu, hãy đếm số mục đã kiểm và số lỗi phát hiện khi rà lại.</p>",
-      "<ol><li>Làm một lượt trong yên lặng và một lượt với danh sách đã chọn, mỗi lượt cùng thời lượng.</li><li>Đổi thứ tự ở lần thử sau để xem kết quả có lặp lại khi bạn nghe nhạc trước không.</li><li>So số mục hoàn thành, số lỗi phải sửa và mức dễ chịu bạn ghi lại sau mỗi lượt.</li></ol>",
+      "<ol><li>Khi muốn thử nhạc nền, hãy chọn một việc có nhiều phần tương đương, chẳng hạn kiểm tra hai nhóm mục trong cùng một bảng.</li><li>Trước khi bắt đầu lượt đầu, hãy quyết định bạn sẽ ghi gì sau mỗi lượt. Với bảng dữ liệu, hãy đếm số mục đã kiểm và số lỗi phát hiện khi rà lại.</li><li>Làm một lượt trong yên lặng và một lượt với danh sách đã chọn, mỗi lượt cùng thời lượng.</li><li>Khi thử lần thứ hai, hãy đổi thứ tự để xem kết quả có lặp lại khi bạn nghe nhạc trước không.</li><li>Sau khi hoàn thành cả hai lượt, hãy so số mục hoàn thành, số lỗi phải sửa và mức dễ chịu bạn ghi lại sau mỗi lượt.</li></ol>",
       "<p>Nếu thấy dễ chịu hơn khi nghe nhưng phải sửa nhiều lỗi hơn, hãy làm việc đó trong yên lặng. Nếu kết quả hai lượt gần nhau, chọn cách bạn thấy thoải mái hơn và thử lại khi đổi loại việc.</p>",
       "<h2>Giữ danh sách hợp việc</h2>",
-      "<p>Lưu danh sách bạn muốn dùng lại cùng tên việc đã thử. Để hiểu thêm về nhạc nền và sự chú ý, đọc <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a> hoặc xem các hướng dẫn trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
+      "<p>Nếu muốn dùng lại danh sách, hãy lưu nó cùng tên việc đã thử. Nếu muốn hiểu thêm về nhạc nền và sự chú ý, hãy đọc <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a> hoặc xem các hướng dẫn trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
     ]
   },
   {
@@ -1136,18 +1137,20 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Muốn đọc tiếp truyện tranh dài kỳ mà vẫn nhớ mạch, hãy ghi chương cuối đã đọc xong và một chi tiết gợi nhớ. Khi có chương hoặc tập mới, mở lại vài chương ngay trước chỗ đọc tiếp. Đọc lại trên trang truyện cũng giúp bạn tránh gặp tình tiết mới trong các bài tóm tắt.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một cuốn truyện tranh mở có thẻ đánh dấu trang, bên cạnh là sổ nhỏ và bút chì trên bàn gỗ, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thẻ đánh dấu trang và sổ ghi mốc đọc.</figcaption></figure>",
+      "<h2>Vì sao cần nhớ cả số chương lẫn cảnh đang đọc?</h2>",
+      "<p>Số chương chỉ chỗ để mở lại, còn một câu về cảnh đang dở giúp bạn nhớ chuyện gì đang xảy ra ở đó. Khi đổi ấn bản, cảnh bạn nhớ có thể dùng để đối chiếu nếu số chương khác nhau. Càng nhớ rõ cảnh, bạn càng ít phải lùi lại hoặc tìm tóm tắt có thể kể lộ phần chưa đọc.</p>",
       "<h2>Ghi mốc cho từng bộ</h2>",
-      "<p>Giữ một danh sách chung cho các bộ đang đọc. Bạn có thể dùng ứng dụng ghi chú hoặc dùng AniList để lưu trạng thái đọc, số chương và số tập đã đọc. Cập nhật mốc ngay khi dừng để lần sau mở đúng chỗ.</p>",
-      "<ul><li>Ghi tên bộ và bản đang đọc để tìm lại đúng ấn bản.</li><li>Ghi rõ chương cuối đã đọc xong, chẳng hạn “xong chương 38”.</li><li>Nếu dừng giữa chương, ghi cả số trang hoặc cảnh đang đọc dở.</li></ul>",
+      "<ul><li>Khi thêm một bộ vào danh sách, ghi tên bộ và bản đang đọc để tìm lại đúng ấn bản.</li><li>Khi đọc hết chương, ghi rõ chương cuối đã đọc xong, chẳng hạn “xong chương 38”.</li><li>Nếu dừng giữa chương, ghi cả số trang hoặc cảnh đang đọc dở.</li></ul>",
+      "<p>Nếu theo dõi nhiều bộ cùng lúc, hãy giữ một danh sách chung. Khi cần chỗ lưu mốc, bạn có thể dùng ứng dụng ghi chú hoặc dùng AniList để lưu trạng thái đọc, số chương và số tập đã đọc. Cập nhật mốc ngay khi dừng để lần sau mở đúng chỗ.</p>",
       "<p>Khi chuyển từ chương lẻ sang bản đóng tập, hãy đối chiếu mục lục với cảnh cuối bạn nhớ. Kodansha lưu ý rằng chương đăng trên K MANGA có thể khác chương tương ứng trong bản đóng tập. Nếu mục lục chỉ ghi số, thử lật đến một trang bạn đã đánh dấu ở bản cũ rồi đối chiếu cảnh.</p>",
       "<h2>Tóm tắt bằng một câu</h2>",
       "<p>Trước khi gấp truyện, viết một câu về việc nhân vật đang làm hoặc câu hỏi còn bỏ ngỏ. Chẳng hạn, bạn có thể ghi “Nhóm đã tới bến tàu và đang chờ người đưa đường”. Khi mở lại, câu đó giúp bạn nhớ cảnh đang dở và biết mình cần đọc lại đoạn nào.</p>",
       "<h2>Đọc lại vài chương gần nhất</h2>",
-      "<p>Trước khi mở tập mới, đọc lại hai hoặc ba chương đã đọc gần nhất. Nếu vừa dừng hôm qua, vài trang cuối có thể đã đủ. Nếu vẫn quên vì sao hai nhân vật đi cùng nhau, lùi đến cảnh họ gặp nhau rồi quay về mốc đã ghi.</p>",
+      "<aside class=\"callout\"><p>Trước khi mở tập mới, đọc lại hai hoặc ba chương đã đọc gần nhất. Nếu vừa dừng hôm qua, vài trang cuối có thể đã đủ. Nếu vẫn quên vì sao hai nhân vật đi cùng nhau, lùi đến cảnh họ gặp nhau rồi quay về mốc đã ghi.</p></aside>",
       "<h2>Tránh lộ tình tiết khi đọc bù</h2>",
-      "<p>Khi cần xem tóm tắt, chọn bài ghi rõ phạm vi và dừng ở chương mình đã đọc xong. Nếu bài bàn cả tập mới, hãy quay lại ghi chú của mình. Hãy chờ đọc bù xong rồi mới mở phần bình luận hoặc trang hồ sơ nhân vật.</p>",
+      "<ul><li>Khi cần xem tóm tắt, chọn bài ghi rõ phạm vi và dừng ở chương mình đã đọc xong.</li><li>Nếu bài bàn cả tập mới, hãy quay lại ghi chú của mình.</li><li>Khi chưa đọc bù xong, hãy chờ rồi mới mở phần bình luận hoặc trang hồ sơ nhân vật.</li></ul>",
       "<h2>Đánh dấu ở lần đọc tới</h2>",
-      "<p>Chọn một bộ bạn đang theo dõi và ghi chương vừa đọc vào danh sách trước khi cất truyện. Nếu thường bỏ dở vì bận, hãy chọn một giờ dễ giữ theo gợi ý trong bài <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút</a>.</p>"
+      "<p>Khi sắp cất một bộ đang theo dõi, hãy ghi chương vừa đọc vào danh sách. Nếu thường bỏ dở vì bận, hãy chọn một giờ dễ giữ theo gợi ý trong bài <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút</a>.</p>"
     ]
   },
   {
@@ -1380,19 +1383,22 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Chọn sách giấy nếu bạn hay đọc ở nhà và muốn để điện thoại sang một bên. Chọn sách điện tử nếu bạn thường đọc lúc đi lại hoặc cần tìm nhanh một đoạn đã đọc. Bạn có thể dùng cả hai, tùy cuốn sách và chỗ đọc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, sách giấy mở có ghi chú bằng bút chì bên lề, đặt cạnh máy đọc sách màn hình mực điện tử trên bàn gỗ, không chữ rõ và không logo\"><figcaption>Ghi chú bên lề sách giấy và đọc trên máy mực điện tử.</figcaption></figure>",
+      "<h2>Vì sao cùng một cuốn lại hợp với hai cách đọc khác nhau?</h2>",
+      "<p>Bản phù hợp phụ thuộc vào việc gì dễ làm bạn bỏ dở đoạn đang đọc và bạn cần làm gì với cuốn sách. Thông báo có thể ngắt mạch, còn cỡ chữ và lề quyết định việc đọc lâu hay ghi bên trang có thuận tiện không. Khi đọc trên đường, khả năng mở sách lúc mất mạng hoặc tìm lại chi tiết có thể quan trọng hơn. Nếu phải mua thêm thiết bị, chi phí của nó cũng thuộc về số sách bạn định đọc.</p>",
       "<h2>Tập trung và đọc hiểu</h2>",
+      "<aside class=\"callout\"><p>Sách giấy hợp khi bạn hay bỏ dở một đoạn để xem tin nhắn. Một phân tích tổng hợp về đọc số ghi nhận điểm đọc hiểu thấp hơn khi có yếu tố gây xao nhãng. Nếu đọc trên điện thoại, hãy tắt thông báo trước khi mở sách.</p></aside>",
       "<p>Theo phân tích của Delgado và cộng sự, điểm đọc hiểu trên giấy nhỉnh hơn một chút, nhất là khi bị giới hạn thời gian. Lợi thế xuất hiện với văn bản cung cấp thông tin. Với văn bản kể chuyện, chênh lệch chưa rõ. Kết quả đo mức độ đọc hiểu, còn khả năng ghi nhớ lâu dài vẫn là câu hỏi mở.</p>",
-      "<p>Sách giấy hợp khi bạn hay bỏ dở một đoạn để xem tin nhắn. Một phân tích tổng hợp về đọc số ghi nhận điểm đọc hiểu thấp hơn khi có yếu tố gây xao nhãng. Nếu đọc trên điện thoại, hãy tắt thông báo trước khi mở sách.</p>",
       "<h2>Độ dễ chịu khi đọc lâu</h2>",
       "<p>Trong một thử nghiệm năm 2013 với 12 người, người đọc thấy mỏi mắt hơn sau buổi đọc dài trên mẫu máy LCD được thử. Tần suất chớp mắt cũng giảm nhiều hơn so với lúc đọc trên mẫu máy mực điện tử hoặc trên giấy. Kết quả giới hạn ở các thiết bị được thử.</p>",
-      "<p>Nếu chữ in nhỏ khiến bạn phải nheo mắt, hãy thử bản điện tử có thể tăng cỡ chữ. Google Play Sách cho phép chỉnh cỡ chữ với bản có văn bản tự dàn trang. Hãy mở thử vài trang vì bản giữ nguyên bố cục có thể thiếu tùy chọn này.</p>",
+      "<p>Nếu chữ in nhỏ khiến bạn phải nheo mắt, hãy thử bản điện tử có thể tăng cỡ chữ. Google Play Sách cho phép chỉnh cỡ chữ với bản có văn bản tự dàn trang. Nếu cần tăng cỡ chữ, hãy mở thử vài trang vì bản giữ nguyên bố cục có thể thiếu tùy chọn này.</p>",
       "<h2>Mang theo và ghi chú</h2>",
+      "<ul><li>Nếu thường đi xe buýt, hãy tải sẵn cuốn đang đọc để mở ngay cả khi mất mạng.</li><li>Khi cần tìm lại một chi tiết, hãy thử tìm theo tên nhân vật hoặc một cụm từ bạn còn nhớ.</li><li>Nếu thích gạch chân và viết câu hỏi ngay cạnh đoạn khó, hãy chọn bản giấy có lề đủ rộng.</li></ul>",
       "<p>Một chiếc điện thoại có thể chứa nhiều cuốn để bạn đổi sách giữa chuyến đi. Apple Books cho tải sách về đọc ngoại tuyến và tìm từ trong sách. Google Play Sách cho mở lại ghi chú từ mục lục, tiện khi cần xem mình đã ghi gì ở chương trước.</p>",
-      "<ul><li>Đi xe buýt thường xuyên, hãy tải sẵn cuốn đang đọc để mở ngay cả khi mất mạng.</li><li>Cần tìm lại một chi tiết, hãy thử tìm theo tên nhân vật hoặc một cụm từ bạn còn nhớ.</li><li>Thích gạch chân và viết câu hỏi ngay cạnh đoạn khó, hãy chọn bản giấy có lề đủ rộng.</li></ul>",
       "<h2>Chi phí theo số cuốn</h2>",
-      "<p>So giá hai bản của những cuốn bạn định đọc, rồi xem có thể mượn hoặc mua sách giấy cũ hay không. Nếu đã có điện thoại, bạn có thể thử đọc trên máy đó trước. Nếu định mua máy đọc sách riêng, hãy cộng giá máy vào tổng tiền sách.</p>",
+      "<ol><li>Khi đã có danh sách sách muốn đọc, so giá hai bản rồi xem có thể mượn hoặc mua sách giấy cũ hay không.</li><li>Nếu đã có điện thoại, bạn có thể thử đọc trên máy đó trước.</li></ol>",
+      "<p>Một lỗi là chỉ so giá sách khi tính mua máy đọc sách riêng. Như vậy, số tiền dự tính bỏ ra sẽ thiếu giá máy. Nếu định mua máy đọc sách riêng, hãy cộng giá máy vào tổng tiền sách.</p>",
       "<h2>Chọn theo chỗ bạn đọc</h2>",
-      "<p>Hãy chọn một cuốn theo nơi bạn sẽ đọc nó nhiều nhất, chẳng hạn ở bàn học hoặc trên xe buýt. Khi đã chọn được bản dễ đọc ở đó, bạn có thể thử <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">cách đọc mỗi ngày 20 phút</a> để duy trì nhịp đọc.</p>"
+      "<p>Khi cân nhắc hai bản của một cuốn, hãy chọn theo nơi bạn sẽ đọc nó nhiều nhất, chẳng hạn ở bàn học hoặc trên xe buýt. Khi đã chọn được bản dễ đọc ở đó, bạn có thể thử <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">cách đọc mỗi ngày 20 phút</a> để duy trì nhịp đọc.</p>"
     ]
   },
   {
@@ -1459,23 +1465,26 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Hai công cụ trong kho truyện Tobirift là ô “Tìm theo tên” và bộ lọc “Lọc theo trạng thái”. Trang không có bộ lọc thể loại, nên hãy đọc nhãn ngay dưới tên trên từng thẻ truyện. Dòng bên dưới phần tóm tắt cho biết truyện có bao nhiêu tập và chương để đọc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa kho truyện Tobirift với ô Tìm theo tên, bộ lọc Lọc theo trạng thái và thẻ Tàn Chung Vấn Đạo có nhãn Tiên hiệp dưới tên, làm nổi bật vị trí nhãn thể loại\"><figcaption>Nhãn thể loại nằm ngay dưới tên truyện.</figcaption></figure>",
+      "<h2>Vì sao tìm theo tên và tìm theo thể loại cho kết quả khác nhau?</h2>",
+      "<p>Ô tìm chỉ so chữ bạn gõ với tên truyện, còn bộ lọc chỉ xét trạng thái phát hành. Thể loại hiện thành nhãn trên thẻ và được gom trong danh sách bên dưới, nên đó là hai chỗ để dò khi chưa biết tên. Khi nhiều truyện có cùng nhãn, số chương có nội dung cho biết bạn có bao nhiêu để đọc.</p>",
       "<h2>Dùng ô tìm và bộ lọc</h2>",
+      "<ul><li>Nếu muốn xem đủ danh sách, chọn “Tất cả trạng thái”.</li><li>Nếu muốn xem truyện đang chờ chương, chọn “Sắp có chương”.</li><li>Nếu muốn theo truyện còn ra chương, chọn “Đang ra”.</li><li>Nếu muốn đọc truyện đã kết thúc, chọn “Hoàn thành”.</li></ul>",
       "<p>Ô “Tìm theo tên” cập nhật danh sách ngay khi bạn gõ một phần tên truyện. Ô này chỉ tìm trong tên, bỏ qua nhãn thể loại và phần tóm tắt. Gõ “tiên hiệp” sẽ không ra truyện nào nếu cụm đó không xuất hiện trong tên truyện.</p>",
       `<p>“Lọc theo trạng thái” chỉ xét trạng thái của truyện và có bốn lựa chọn bên dưới. Hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện “Đang ra” và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện “Hoàn thành”; bộ lọc giúp tách hai nhóm khi giữ nguyên từ khóa.</p>`,
-      "<ul><li>Tất cả trạng thái</li><li>Sắp có chương</li><li>Đang ra</li><li>Hoàn thành</li></ul>",
       "<h2>Tìm nhãn thể loại</h2>",
       "<p>Để xem đủ các thẻ, hãy xóa từ khóa trong ô tìm và chọn “Tất cả trạng thái”. Khi lướt danh sách, nhìn ngay dưới tên trên mỗi thẻ để tìm nhãn bạn muốn. Nếu đang tìm truyện tiên hiệp, hãy dò nhãn “Tiên hiệp” ở vị trí đó.</p>",
+      "<p>Một lỗi là gõ nhãn “tiên hiệp” vào ô “Tìm theo tên” khi chưa biết tên truyện. Bạn sẽ bỏ sót các truyện có nhãn đó mà tên không chứa cụm từ này. Khi tìm theo thể loại, hãy xóa từ khóa và dò nhãn dưới tên trên thẻ.</p>",
       "<h2>Đọc dòng thông tin trên thẻ</h2>",
-      `<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi ${STORY_OVERVIEW.volumesByStory['tien-hiep-huyen-huyen']} tập với ${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']} chương có nội dung.</p>`,
+      `<aside class="callout"><p>Khi cần biết độ dài của truyện, nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi ${STORY_OVERVIEW.volumesByStory['tien-hiep-huyen-huyen']} tập với ${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']} chương có nội dung.</p></aside>`,
       `<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có ${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']} và ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>`,
       "<h2>Tra truyện theo thể loại</h2>",
-      `<p>Kho có ${STORY_OVERVIEW.storyCount} truyện thuộc ${STORY_OVERVIEW.genreCount} thể loại, với tổng cộng ${STORY_OVERVIEW.chapterTotal} chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>`,
       `<ul>${STORY_OVERVIEW.storiesByGenre.flatMap(({ genre, stories }) =>
         stories.map(({ title, href, volumes, chapters }) =>
           `<li>${genre} — <a href="${href}">${title}</a> · ${volumes} tập, ${chapters} chương</li>`)
       ).join('')}</ul>`,
+      `<p>Kho có ${STORY_OVERVIEW.storyCount} truyện thuộc ${STORY_OVERVIEW.genreCount} thể loại, với tổng cộng ${STORY_OVERVIEW.chapterTotal} chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng trong danh sách trên rồi bấm vào tên truyện để mở trang chi tiết.</p>`,
       "<h2>Mở kho truyện</h2>",
-      "<p>Mở <a href=\"/truyen/\">kho truyện Tobirift</a> để xem nhãn trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">Giới thiệu các truyện trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
+      "<p>Khi muốn tìm một truyện tiên hiệp, mở <a href=\"/truyen/\">kho truyện Tobirift</a> và dò nhãn “Tiên hiệp” ngay dưới tên trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">Giới thiệu các truyện trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
     ]
   },
   {
@@ -1600,14 +1609,17 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Chọn một trò trên Tobirift, hẹn giờ trước khi chơi và đóng trang khi chuông reo. Thử dành 10 phút sau bữa tối để vẫn còn thời gian cho việc khác.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Máy tính mở thư viện game Tobirift cạnh điện thoại đặt hẹn giờ 10 phút trên bàn buổi tối\"><figcaption>Đặt hẹn giờ trước khi mở ván đầu.</figcaption></figure>",
+      "<h2>Vì sao nên tính giờ chơi theo chuông riêng?</h2>",
+      "<p>Đồng hồ trong trò chơi đo ván đang diễn ra, còn chuông riêng đo phần buổi tối bạn dành cho trò đó. Chọn theo nhịp chơi mình muốn giúp bạn dùng được khoảng rảnh ngắn, kể cả khi ván chưa xong. Ghi sẵn việc sẽ làm tiếp giúp bạn có chỗ quay lại ngay lúc chuông reo.</p>",
       "<h2>Chốt giờ trước khi chơi</h2>",
-      "<p>Gắn giờ chơi với một việc bạn vốn làm mỗi tối, chẳng hạn dọn bàn sau bữa ăn. Nếu tối nay bạn chỉ rảnh năm phút, hãy chọn năm phút. Hôm nào thong thả, bạn có thể dành 20 phút và định trước giờ kết thúc.</p>",
+      "<ol><li>Khi chọn lúc bắt đầu chơi, hãy gắn giờ chơi với một việc bạn vốn làm mỗi tối, chẳng hạn dọn bàn sau bữa ăn.</li><li>Nếu tối nay bạn chỉ rảnh năm phút, hãy chọn năm phút.</li><li>Hôm nào thong thả, bạn có thể dành 20 phút và định trước giờ kết thúc.</li></ol>",
       "<p>Nếu đang làm dở việc gì, hãy ghi một dòng về bước sẽ làm khi quay lại. Ví dụ, ghi «viết nốt đoạn kết» rồi đặt chuông.</p>",
       "<h2>Chọn một trò cho phiên ngắn</h2>",
-      "<p>Chọn trò theo nhịp bạn muốn trong vài phút tới. Nếu chưa quen luật, xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi bốn game trên Tobirift</a> trước khi bắt đầu. Dùng chuông hẹn giờ riêng để biết lúc nào nên dừng, kể cả khi ván đang diễn ra.</p>",
-      "<ul><li>Rắn săn mồi hợp lúc muốn chơi theo phản xạ. Hết ván sát giờ thì rời trang ngay.</li><li>2048 hợp lúc muốn tự chọn nhịp đi. Khi chuông reo, cứ để lại nước đi còn đang tính.</li><li>Tetris hợp lúc muốn theo nhịp khối rơi. Nếu cần ngắt giữa ván trên máy tính, bấm P để tạm dừng.</li><li>Lật thẻ nhớ hợp lúc muốn thử trí nhớ. Đồng hồ trên bàn đo thời gian của ván, còn chuông riêng báo hết giờ chơi.</li></ul>",
-      "<p>Rắn săn mồi, 2048 và Tetris lưu điểm cao nhất trên trình duyệt. Khi bạn hoàn thành một ván, Lật thẻ nhớ lưu riêng kỷ lục ít lượt nhất và nhanh nhất. Cứ để kỷ lục làm mốc cho dịp khác.</p>",
+      "<ul><li>Nếu muốn chơi theo phản xạ, hãy chọn Rắn săn mồi. Hết ván sát giờ thì rời trang ngay.</li><li>Nếu muốn tự chọn nhịp đi, hãy chọn 2048. Khi chuông reo, cứ để lại nước đi còn đang tính.</li><li>Nếu muốn theo nhịp khối rơi, hãy chọn Tetris. Nếu cần ngắt giữa ván trên máy tính, bấm P để tạm dừng.</li><li>Nếu muốn thử trí nhớ, hãy chọn Lật thẻ nhớ. Đồng hồ trên bàn đo thời gian của ván, còn chuông riêng báo hết giờ chơi.</li></ul>",
+      "<p>Khi chỉ chơi một phiên ngắn, hãy chọn trò theo nhịp bạn muốn trong vài phút tới. Nếu chưa quen luật, xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi bốn game trên Tobirift</a> trước khi bắt đầu. Nếu muốn dừng đúng giờ dù ván còn diễn ra, hãy dùng chuông hẹn giờ riêng.</p>",
+      "<p>Rắn săn mồi, 2048 và Tetris lưu điểm cao nhất trên trình duyệt. Khi bạn hoàn thành một ván, Lật thẻ nhớ lưu riêng kỷ lục ít lượt nhất và nhanh nhất. Nếu muốn so thành tích, hãy để kỷ lục làm mốc cho dịp khác.</p>",
       "<h2>Đóng trang khi chuông reo</h2>",
+      "<p>Một lỗi là đợi hết ván dù chuông đã reo. Ván còn kéo dài thì bạn sẽ lấn sang giờ đã dành cho việc khác. Khi chuông reo giữa ván, hãy dừng ở đó.</p>",
       "<p>Khi chuông reo, đóng trang và chuyển ngay sang việc đã chọn, chẳng hạn đọc một chương truyện.</p>"
     ]
   },
@@ -1851,19 +1863,22 @@ export const ARTICLES_DEC_02 = [
       "<p>Để còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương và nghỉ ngay ở đoạn đang đọc khi đến giờ. Dùng lại cùng trình duyệt và giữ dữ liệu trang để Tobirift mở lại chương đã lưu. Nếu bạn đổi cỡ chữ hoặc xoay màn hình, có thể phải cuộn nhẹ để tìm lại dòng đang đọc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Điện thoại mở một chương truyện trên Tobirift cạnh đồng hồ hẹn giờ trên bàn\"><figcaption>Đặt giờ dừng trước khi mở chương truyện.</figcaption></figure>",
       "<p>Khi chuông reo, hãy dừng sau đoạn đang đọc.</p>",
+      "<h2>Vì sao có thể dừng giữa chương?</h2>",
+      "<p>Chuông hẹn giờ cho bạn một mốc dừng dù chưa biết chương dài đến đâu. Vị trí cuộn đã lưu giúp bạn trở lại đúng chỗ, nên không cần chờ hết chương. Chọn sẵn truyện và chỉnh trang đọc trước giúp bạn dành buổi đọc cho câu chuyện; để thông báo đến sau buổi đọc giúp giữ mạch.</p>",
       "<h2>Giờ đọc có điểm dừng</h2>",
+      "<ol><li>Khi chuông reo, đọc hết đoạn đang dở.</li><li>Nếu đã đến cuối chương, để dành chương kế tiếp cho buổi tới, kể cả khi đoạn kết còn bỏ ngỏ.</li><li>Khi đọc hết đoạn đang dở, đóng trang đọc và chuyển sang việc bạn đã định làm sau đó.</li></ol>",
       "<p>Hãy thử dành 20 phút sau bữa tối và đặt hẹn giờ trước khi mở truyện. Nếu tối nay còn việc, chọn một khoảng ngắn hơn. Hẹn giờ giúp bạn chốt trước lúc nghỉ, kể cả khi chưa biết chương đang đọc dài đến đâu.</p>",
-      "<ol><li>Khi chuông reo, đọc hết đoạn đang dở.</li><li>Nếu đã đến cuối chương, để dành chương kế tiếp cho buổi tới, kể cả khi đoạn kết còn bỏ ngỏ.</li><li>Đóng trang đọc và chuyển sang việc bạn đã định làm sau đó.</li></ol>",
+      "<p>Một lỗi là mở chương kế tiếp khi chuông đã reo đúng lúc hết chương. Buổi đọc sẽ lấn sang phần thời gian bạn đã dành cho việc khác. Nếu chuông reo ở cuối chương, hãy để chương kế tiếp cho buổi tới.</p>",
       "<h2>Truyện nào để đọc tiếp?</h2>",
       "<p>Nếu đang theo một truyện và vẫn muốn biết diễn biến tiếp theo, hãy mở truyện đó ngay. Khi muốn đổi truyện, chọn một bộ theo thể loại bạn đang thích, rồi đọc phần giới thiệu để xem tình huống mở đầu có khiến bạn tò mò không.</p>",
-      "<p>Với truyện mới, dành một buổi để đọc thử. Cuối buổi, tự hỏi mình có muốn biết chuyện gì xảy ra tiếp theo không. Nếu muốn đổi, lưu tên một truyện khác để lần sau có thể mở ngay khi đến giờ đọc.</p>",
+      "<p>Với truyện mới, dành một buổi để đọc thử. Khi hết buổi đọc thử, tự hỏi mình có muốn biết chuyện gì xảy ra tiếp theo không. Nếu muốn đổi, lưu tên một truyện khác để lần sau có thể mở ngay khi đến giờ đọc.</p>",
       "<h2>Tiến độ tự lưu trên Tobirift</h2>",
-      "<p>Tobirift tự lưu vị trí cuộn khi bạn đọc một chương đã có nội dung. Lần sau, mở trang truyện bằng cùng trình duyệt rồi bấm “Đọc tiếp”. Trang mở lại chương gần nhất và đưa bạn về chỗ đã lưu, giúp bạn khỏi phải đọc lại từ đầu chương.</p>",
-      "<p>Nếu hay dò lại dòng sau mỗi lần cuộn, hãy thử chỉnh cỡ chữ hoặc giãn dòng bằng nút “Aa”. Mục này cũng cho phép đổi nền đọc. Chỉnh ngay đầu buổi để trong lúc đọc bạn có thể giữ nguyên thiết lập mình đã chọn.</p>",
+      "<aside class=\"callout\"><p>Tobirift tự lưu vị trí cuộn khi bạn đọc một chương đã có nội dung. Khi muốn đọc tiếp, mở trang truyện bằng cùng trình duyệt rồi bấm “Đọc tiếp”. Trang mở lại chương gần nhất và đưa bạn về chỗ đã lưu, giúp bạn khỏi phải đọc lại từ đầu chương.</p></aside>",
+      "<p>Nếu hay dò lại dòng sau mỗi lần cuộn, hãy thử chỉnh cỡ chữ hoặc giãn dòng bằng nút “Aa”. Mục này cũng cho phép đổi nền đọc. Nếu cần đổi thiết lập, hãy chỉnh ngay đầu buổi để trong lúc đọc bạn có thể giữ nguyên thiết lập mình đã chọn.</p>",
       "<h2>Thông báo đợi đến cuối buổi</h2>",
-      "<p>Bật chế độ Không làm phiền trong khoảng thời gian đã dành để đọc. Nếu điện thoại cho phép, vẫn để cuộc gọi từ người cần liên lạc đi qua. Dành phần xem tin nhắn và bình luận cho sau khi bạn đã đóng trang truyện.</p>",
+      "<ul><li>Khi bắt đầu buổi đọc, bật chế độ Không làm phiền trong khoảng thời gian đã dành để đọc.</li><li>Nếu điện thoại cho phép, vẫn để cuộc gọi từ người cần liên lạc đi qua.</li><li>Khi đã đóng trang truyện, bạn có thể xem tin nhắn và bình luận.</li></ul>",
       "<h2>Bắt đầu từ tối nay</h2>",
-      "<p>Chọn một truyện trong <a href=\"/truyen/\">kho truyện Tobirift</a> và hẹn giờ cho buổi đọc tối nay. Nếu chưa quen với nút “Đọc tiếp”, hãy xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn dùng trang đọc Tobirift</a>.</p>"
+      "<p>Khi chuẩn bị đọc tối nay, chọn một truyện trong <a href=\"/truyen/\">kho truyện Tobirift</a> và hẹn giờ cho buổi đọc tối nay. Nếu chưa quen với nút “Đọc tiếp”, hãy xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn dùng trang đọc Tobirift</a>.</p>"
     ]
   },
   {
@@ -2010,16 +2025,19 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Trong Kho truyện, chọn “Đang ra” để tìm Mùa Mưa Được Đấu Giá. Trên thẻ truyện, xem ngày “Cập nhật khung” và số chương có nội dung.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa trang Kho truyện Tobirift với bộ lọc Đang ra và một thẻ truyện đang ra có dòng Cập nhật khung\"><figcaption>Ngày cập nhật nằm ngay trên thẻ truyện trong Kho truyện.</figcaption></figure>",
+      "<h2>Vì sao nên so cả ngày và số chương?</h2>",
+      "<p>Ngày trên thẻ cho biết khung truyện được cập nhật lúc nào, còn số chương có nội dung cho biết có thêm phần để đọc hay không khi so với lần trước. Mục lục và dấu “Đã đọc” cho biết chương nào còn lại; vị trí đã lưu giúp bạn trở lại đúng chỗ nếu dừng giữa chương. Khi chủ động đọc lại từ đầu, mốc đọc tiếp cũ sẽ bị xóa.</p>",
       "<h2>Xem ngày và số chương</h2>",
+      "<aside class=\"callout\"><p>Trên thẻ <a href=\"/truyen/mua-mua-duoc-dau-gia.html\">Mùa Mưa Được Đấu Giá</a>, dòng “Cập nhật khung” nằm cạnh số tập và số chương có nội dung. Khi ghé lại, hãy so ngày và số chương với lần trước rồi bấm “Xem chi tiết” để mở mục lục.</p></aside>",
       `<p>Kho truyện hiện có ${STORY_OVERVIEW.storyCount} truyện với tổng cộng ${STORY_OVERVIEW.chapterTotal} chương. Hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện đang ra và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện hoàn thành.</p>`,
-      "<p>Trên thẻ <a href=\"/truyen/mua-mua-duoc-dau-gia.html\">Mùa Mưa Được Đấu Giá</a>, dòng “Cập nhật khung” nằm cạnh số tập và số chương có nội dung. Khi ghé lại, hãy so ngày và số chương với lần trước rồi bấm “Xem chi tiết” để mở mục lục.</p>",
       "<h2>Tìm chương chưa đọc</h2>",
-      "<ol><li>Nếu lần trước dừng giữa chương, bấm “Đọc tiếp” để về vị trí trình duyệt đã lưu.</li><li>Nếu đã đọc hết một chương, mở danh sách chương của tập tương ứng và tìm dấu “Đã đọc”.</li><li>Mở chương ngay sau chương cuối bạn đã đọc. Ví dụ, nếu đã đọc hết chương 30 của Mùa Mưa Được Đấu Giá, mở tập 2 và chọn chương 31.</li></ol>",
+      "<ol><li>Nếu lần trước dừng giữa chương, bấm “Đọc tiếp” để về vị trí trình duyệt đã lưu.</li><li>Nếu đã đọc hết một chương, mở danh sách chương của tập tương ứng và tìm dấu “Đã đọc”.</li><li>Nếu lần trước đọc liền mạch và đã hết chương, hãy mở chương ngay sau chương cuối bạn đã đọc. Ví dụ, nếu đã đọc hết chương 30 của Mùa Mưa Được Đấu Giá, mở tập 2 và chọn chương 31.</li></ol>",
       "<h2>Đọc lại và chỉnh trang đọc</h2>",
-      "<p>Muốn đọc lại, bấm 'Đọc từ đầu' để xóa vị trí đã lưu. Trong trang đọc, bấm 'Aa' để chỉnh Cỡ chữ, Giãn dòng, Font chữ hoặc Nền đọc. Trình duyệt sẽ nhớ các lựa chọn.</p>",
+      "<ul><li>Nếu muốn đọc lại từ đầu, bấm “Đọc từ đầu” để xóa vị trí đã lưu.</li><li>Nếu cần đổi cỡ chữ, giãn dòng, font chữ hoặc nền đọc, bấm “Aa” trong trang đọc. Trình duyệt sẽ nhớ các lựa chọn.</li></ul>",
+      "<p>Một lỗi là bấm “Đọc từ đầu” khi đang tìm chương đọc dở. Vị trí trình duyệt đã lưu sẽ bị xóa. Nếu lần trước dừng giữa chương, hãy bấm “Đọc tiếp”.</p>",
       `<details><summary>Cập nhật ngày 04/12/2026</summary><p>Trong đợt ngày 03/12, chương 411–420 khép tập 14 của Học Viện Muối Đen, Đội Tuần Hành Số Không và Người Vay Trọng Lượng.</p><ul><li>Học Viện Muối Đen: ${STORY_OVERVIEW.volumesByStory['hoc-vien-muoi-den']} tập, ${STORY_OVERVIEW.chaptersByStory['hoc-vien-muoi-den']} chương.</li><li>Đội Tuần Hành Số Không: ${STORY_OVERVIEW.volumesByStory['doi-tuan-hanh-so-khong']} tập, ${STORY_OVERVIEW.chaptersByStory['doi-tuan-hanh-so-khong']} chương.</li><li>Người Vay Trọng Lượng: ${STORY_OVERVIEW.volumesByStory['nguoi-vay-trong-luong']} tập, ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương.</li></ul><p>Số chương của các truyện hoàn thành khác trong kho lúc đó: Đổi chồng (${STORY_OVERVIEW.chaptersByStory['doi-chong']}), Kiếp Này Ta Dựng Lại Bình Minh (${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']}), Sân Trường Thiếu Một Nhịp Tim (${STORY_OVERVIEW.chaptersByStory['sieu-nang-hoc-duong']}), Tàn Chung Vấn Đạo (${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']}), Thành Phố Còn Một Người Đợi (${STORY_OVERVIEW.chaptersByStory['do-thi-hien-dai']}) và Khoản Chi Cho Người Chết (${STORY_OVERVIEW.chaptersByStory['trinh-tham-bi-an']}).</p></details>`,
       "<h2>Bắt đầu từ kho truyện</h2>",
-      "<p>Mở <a href=\"/truyen/\">Kho truyện Tobirift</a> để kiểm tra ngày cập nhật của truyện bạn đang đọc. Nếu muốn chỉnh trang đọc trước khi vào chương, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
+      "<p>Khi đã đọc hết chương cuối của một truyện đang ra, hãy mở <a href=\"/truyen/\">Kho truyện Tobirift</a> và so số chương có nội dung trên thẻ với số chương bạn đã đọc. Nếu muốn chỉnh trang đọc trước khi vào chương, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
     ]
   },
   {
@@ -2033,18 +2051,20 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Để làm việc tập trung, hãy dành một khung giờ cho một việc cụ thể và tạm ẩn thông báo có thể chờ. Hẹn trước lúc mở lại hộp thư để bạn biết khi nào mình sẽ xem và trả lời tin nhắn.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn làm việc nhìn từ trên xuống, máy tính mở một bản thảo, điện thoại hiện biểu tượng Không làm phiền, cạnh đó là cuốn sổ có dòng ghi bước tiếp theo\"><figcaption>Một bản thảo đang mở, điện thoại ở chế độ Không làm phiền và cuốn sổ để ghi bước tiếp theo.</figcaption></figure>",
+      "<h2>Vì sao cần biết trước mình sẽ làm gì và quay lại ở đâu?</h2>",
+      "<p>Một thông báo có thể làm bạn mất tập trung ngay cả khi chưa mở điện thoại, nên chỉ giữ những liên lạc cần trả lời ngay sẽ bớt ngắt quãng. Một khung giờ gắn với kết quả cụ thể cho bạn biết việc nào cần làm trước và lúc nào có thể xem tin. Nếu vẫn có việc gấp chen ngang, ghi lại bước tiếp theo giúp bạn khỏi phải giữ nó trong đầu khi chuyển việc.</p>",
       "<h2>Thông báo nào cần giữ?</h2>",
+      "<ul><li>Nếu điện thoại hỗ trợ bộ lọc của chế độ Không làm phiền, hãy giữ cuộc gọi từ người bạn cần nghe máy.</li><li>Chẳng hạn, nếu đang đợi trường của con gọi, hãy giữ số liên lạc đó và tạm ẩn thông báo từ nhóm trò chuyện.</li></ul>",
       "<p>Trong thí nghiệm của Cary Stothart và cộng sự, thông báo cuộc gọi ảnh hưởng đến kết quả bài kiểm tra chú ý. Điều này xảy ra ngay cả khi người tham gia không xem điện thoại. Trước khi bắt đầu, hãy quyết định ai cần liên lạc được với bạn ngay.</p>",
-      "<p>Nếu điện thoại hỗ trợ bộ lọc của chế độ Không làm phiền, hãy giữ cuộc gọi từ người bạn cần nghe máy. Chẳng hạn, nếu đang đợi trường của con gọi, hãy giữ số liên lạc đó và tạm ẩn thông báo từ nhóm trò chuyện.</p>",
       "<h2>Khung giờ cho một việc</h2>",
-      "<p>Cal Newport gợi ý chia ngày thành các khung giờ và giao cho mỗi khung một việc cụ thể. Bạn có thể thử cách này với một khoảng trống giữa hai cuộc hẹn. Chọn phần việc vừa với khoảng trống đó.</p>",
-      "<ol><li>Ghi kết quả muốn có, chẳng hạn viết xong phần mở đầu của báo cáo.</li><li>Đặt giờ bắt đầu và kết thúc trên lịch.</li><li>Dành một khung riêng sau đó để xem và trả lời tin nhắn.</li></ol>",
+      "<ol><li>Khi chọn phần việc, ghi kết quả muốn có, chẳng hạn viết xong phần mở đầu của báo cáo.</li><li>Khi đã chọn kết quả, đặt giờ bắt đầu và kết thúc trên lịch.</li><li>Nếu cần xem và trả lời tin nhắn, dành một khung riêng sau đó.</li></ol>",
+      "<p>Cal Newport gợi ý chia ngày thành các khung giờ và giao cho mỗi khung một việc cụ thể. Nếu có khoảng trống giữa hai cuộc hẹn, bạn có thể thử cách này. Khi đã biết mình rảnh bao lâu, hãy chọn phần việc vừa với khoảng trống đó.</p>",
       "<p>Nếu công việc đòi hỏi phản hồi nhanh, hãy chọn khung ngắn và thống nhất với đồng nghiệp cách báo việc gấp. Bạn có thể nhờ họ gọi khi cần quyết định ngay và hẹn xem các tin còn lại sau khung giờ đó.</p>",
       "<h2>Ghi chỗ dừng khi bị ngắt</h2>",
-      "<p>Nếu có việc gấp chen vào, hãy ghi mình đang làm đến đâu và sẽ bắt đầu lại từ bước nào. Sophie Leroy và Theresa Glomb đã thử cách này với người tham gia dự kiến sẽ phải làm tiếp trong thời gian eo hẹp. Việc lên kế hoạch quay lại giúp họ tập trung hơn vào việc vừa chen ngang.</p>",
+      "<aside class=\"callout\"><p>Nếu có việc gấp chen vào, hãy ghi mình đang làm đến đâu và sẽ bắt đầu lại từ bước nào. Sophie Leroy và Theresa Glomb đã thử cách này với người tham gia dự kiến sẽ phải làm tiếp trong thời gian eo hẹp. Việc lên kế hoạch quay lại giúp họ tập trung hơn vào việc vừa chen ngang.</p></aside>",
       "<p>Ví dụ, nếu đang viết báo cáo, hãy ghi hai dòng ngay trong bản thảo. Dòng đầu ghi phần mở đầu đã xong. Dòng sau nhắc bạn đối chiếu số liệu tháng trước ngay khi mở lại bản thảo.</p>",
       "<h2>Thử trong buổi làm tới</h2>",
-      "<p>Chọn một việc đang dang dở và dành cho nó khoảng trống gần nhất trên lịch. Nếu muốn thử cách dành thời gian tương tự cho việc đọc, xem <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">hướng dẫn đọc mỗi ngày 20 phút</a> trên Tobirift.</p>"
+      "<p>Khi thấy một khoảng trống trên lịch, hãy dành nó cho một việc đang dang dở. Nếu muốn thử cách dành thời gian tương tự cho việc đọc, xem <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">hướng dẫn đọc mỗi ngày 20 phút</a> trên Tobirift.</p>"
     ]
   },
   {
@@ -2143,18 +2163,18 @@ export const ARTICLES_DEC_02 = [
       "<p>Muốn trụ lâu trong Tetris, hãy giữ mặt khối tương đối phẳng và xóa hàng khi có thể. Trước khi thả, chọn chỗ đặt vừa khít để khối tiếp theo còn chỗ đáp.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Tetris 10 cột và 20 hàng, các khối xếp thấp, mặt khối tương đối phẳng, một khối O đang rơi trên chỗ lõm rộng hai ô\"><figcaption>Mặt khối thấp với chỗ trống vừa khối vuông.</figcaption></figure>",
       "<h2>Mặt khối phẳng dễ xếp tiếp</h2>",
-      "<p>Bậc cao từ hai hàng trở lên thường khó lấp bằng các khối kế tiếp. Khi có hai chỗ cùng vừa, hãy chọn chỗ san bớt bậc cao. Nhìn cả phần mặt khối còn lại sau khi đặt.</p>",
-      "<ol><li>Nhìn dọc mặt khối để tìm chỗ lõm còn trống.</li><li>Xoay khối đang rơi để tìm tư thế vừa chỗ lõm.</li><li>Kiểm tra xem đáy khối có che ô trống nào trước khi thả.</li></ol>",
+      "<ol><li>Khi khối mới rơi xuống, nhìn dọc mặt khối để tìm chỗ lõm còn trống.</li><li>Nếu thấy chỗ lõm, xoay khối đang rơi để tìm tư thế vừa chỗ đó.</li><li>Trước khi thả, kiểm tra xem đáy khối có che ô trống nào không.</li></ol>",
+      "<p>Bậc cao từ hai hàng trở lên thường khó lấp bằng các khối kế tiếp. Khi có hai chỗ cùng vừa, hãy chọn chỗ san bớt bậc cao. Khi cân nhắc một chỗ đặt, hãy nhìn cả phần mặt khối còn lại sau khi đặt.</p>",
       "<h2>Xóa hàng khi có thể</h2>",
       "<p>Một hàng ngang đầy sẽ biến mất, giúp mặt khối hạ xuống và chừa thêm khoảng trống phía trên. Khi khối đang rơi có thể lấp nốt một hàng, hãy ưu tiên đặt vào đó. Chừa một khe sâu để đợi khối I dễ khiến phần còn lại cao dần.</p>",
       "<h2>Điều khiển khối trên Tobirift</h2>",
-      "<p>Bàn Tetris trên Tobirift rộng 10 cột và cao 20 hàng. Trên điện thoại, bạn có thể vuốt hoặc dùng các nút trên màn hình. Chạm vào bàn để xoay khối.</p>",
-      "<ul><li>Mũi tên trái và phải hoặc A và D để dịch khối.</li><li>Mũi tên xuống hoặc S để thả mềm.</li><li>Mũi tên lên hoặc X để xoay khối.</li><li>Phím cách để thả khối ngay.</li><li>P để tạm dừng.</li></ul>",
+      "<ul><li>Khi muốn dịch khối, dùng mũi tên trái và phải hoặc A và D.</li><li>Khi muốn thả mềm, dùng mũi tên xuống hoặc S.</li><li>Khi muốn xoay khối, dùng mũi tên lên hoặc X.</li><li>Khi đã chọn được chỗ đáp và muốn thả ngay, dùng phím cách.</li><li>Nếu cần tạm dừng, bấm P.</li></ul>",
+      "<p>Bàn Tetris trên Tobirift rộng 10 cột và cao 20 hàng. Trên điện thoại, bạn có thể vuốt hoặc dùng các nút trên màn hình. Khi muốn xoay khối trên điện thoại, chạm vào bàn.</p>",
       "<h2>Tốc độ rơi theo cấp</h2>",
+      "<aside class=\"callout\"><p>Khi khối rơi nhanh hơn, hãy chọn cột và xoay khối sớm để còn thời gian chỉnh vị trí. Chỉ thả ngay khi đã chắc khối sẽ đáp đúng chỗ.</p></aside>",
       "<p>Trên Tobirift, mỗi lần xóa đủ thêm 10 hàng, bạn lên một cấp. Ở cấp 1, khối tự rơi một ô mỗi 800 mili giây. Qua mỗi cấp, khoảng thời gian đó giảm 70 mili giây, xuống thấp nhất là 100 mili giây.</p>",
-      "<p>Khi khối rơi nhanh hơn, hãy chọn cột và xoay khối sớm để còn thời gian chỉnh vị trí. Chỉ thả ngay khi đã chắc khối sẽ đáp đúng chỗ.</p>",
       "<h2>Tập xếp trong ván tới</h2>",
-      "<p>Mở <a href=\"/games/tetris.html\">Tetris trên Tobirift</a> và thử giữ mặt khối thấp trong một ván. Bạn cũng có thể xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi game trên Tobirift</a> hoặc chọn trò khác trong <a href=\"/games/\">danh sách game Tobirift</a>.</p>"
+      "<p>Mở <a href=\"/games/tetris.html\">Tetris trên Tobirift</a> và thử giữ mặt khối thấp trong một ván. Nếu chưa quen cách điều khiển, bạn có thể xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi game trên Tobirift</a>. Nếu muốn đổi trò, hãy xem <a href=\"/games/\">danh sách game Tobirift</a>.</p>"
     ]
   },
   {
@@ -2199,16 +2219,16 @@ export const ARTICLES_DEC_02 = [
       "<figure class=\"image-slot\" data-image-topic=\"Bàn Rắn săn mồi nhìn từ trên xuống, có mũi tên chỉ đường đi qua lại theo các hàng song song từ mép bàn\"><figcaption>Đường đi qua lại theo từng hàng khi rắn đã dài.</figcaption></figure>",
       "<h2>Điều khiển và chọn hướng rẽ</h2>",
       "<p>Rắn dài 3 ô, xuất phát ở giữa bàn 20 × 20 và đi sang phải. Trong lúc đếm ngược 3–2–1, hãy nhìn khoảng trống phía trước đầu rắn để chọn chỗ rẽ. Rắn chỉ rẽ vuông góc với hướng đang đi, nên khi đi sang phải, hãy chọn lên hoặc xuống.</p>",
-      "<ul><li>Dùng phím mũi tên hoặc WASD trên máy tính.</li><li>Vuốt trực tiếp trên bàn theo hướng muốn rẽ.</li><li>Bấm nút chỉ hướng trên màn hình.</li></ul>",
+      "<ul><li>Khi chơi trên máy tính, dùng phím mũi tên hoặc WASD.</li><li>Khi muốn rẽ bằng thao tác vuốt, vuốt trực tiếp trên bàn theo hướng muốn rẽ.</li><li>Khi dùng nút cảm ứng, bấm nút chỉ hướng trên màn hình.</li></ul>",
       "<h2>Tốc độ tăng theo điểm</h2>",
-      "<p>Mỗi mồi cho 1 điểm. Ban đầu rắn mất 135 mili giây để đi một ô, rồi thời gian này giảm 4 mili giây mỗi điểm, tới mức thấp nhất là 70 mili giây. Hãy chọn chỗ rẽ từ xa hơn khi rắn chạy nhanh, nhất là lúc đến gần tường.</p>",
+      "<aside class=\"callout\"><p>Mỗi mồi cho 1 điểm. Ban đầu rắn mất 135 mili giây để đi một ô, rồi thời gian này giảm 4 mili giây mỗi điểm, tới mức thấp nhất là 70 mili giây. Hãy chọn chỗ rẽ từ xa hơn khi rắn chạy nhanh, nhất là lúc đến gần tường.</p></aside>",
       "<h2>Quét bàn theo từng hàng</h2>",
-      "<p>Khi rắn dài, hãy bắt đầu từ một mép bàn và đi dọc theo một hàng trống. Gần đầu hàng, rẽ sang hàng kế bên rồi đi ngược lại. Cứ đi qua lại theo các hàng song song để thân rắn ít cắt ngang lối đầu rắn sắp đi.</p>",
+      "<ol><li>Khi rắn dài, hãy bắt đầu từ một mép bàn và đi dọc theo một hàng trống.</li><li>Khi gần đầu hàng, rẽ sang hàng kế bên rồi đi ngược lại.</li><li>Khi hàng kế bên còn trống, cứ đi qua lại theo các hàng song song để thân rắn ít cắt ngang lối đầu rắn sắp đi.</li></ol>",
       "<p>Đầu rắn chạm tường hoặc đâm vào thân sẽ làm ván chơi kết thúc. Trước khi đổi hàng, nhìn ô sẽ rẽ vào và đoạn đường phía sau ô đó. Nếu thấy mồi ở giữa bàn, chỉ cắt qua khi còn lối thoát sau khi ăn.</p>",
       "<h2>Bám đuôi khi đường bị chắn</h2>",
-      "<p>Ở bước không ăn mồi, đuôi rời ô đang chiếm nên đầu rắn có thể đi vào chính ô đó. Khi đường tới mồi bị thân chắn, hãy men theo đuôi cho đến khi có lối khác. Trước khi rẽ vào ô đuôi, nhìn tiếp ô kế bên để biết đầu rắn sẽ đi đâu sau đó.</p>",
+      "<aside class=\"callout\"><p>Ở bước không ăn mồi, đuôi rời ô đang chiếm nên đầu rắn có thể đi vào chính ô đó. Khi đường tới mồi bị thân chắn, hãy men theo đuôi cho đến khi có lối khác. Trước khi rẽ vào ô đuôi, nhìn tiếp ô kế bên để biết đầu rắn sẽ đi đâu sau đó.</p></aside>",
       "<h2>Tập rẽ sớm trong ván tới</h2>",
-      "<p>Mở <a href=\"/games/snake.html\">Rắn săn mồi trên Tobirift</a> và tập chọn chỗ rẽ khi đầu rắn còn cách mép bàn một đoạn. Sau vài ván tập rẽ ở các mép bàn khác nhau, xem mục Kỷ lục để biết điểm cao nhất đã lưu trong trình duyệt.</p>"
+      "<p>Khi muốn tập rẽ sớm, mở <a href=\"/games/snake.html\">Rắn săn mồi trên Tobirift</a> và tập chọn chỗ rẽ khi đầu rắn còn cách mép bàn một đoạn. Sau vài ván tập rẽ ở các mép bàn khác nhau, xem mục Kỷ lục để biết điểm cao nhất đã lưu trong trình duyệt.</p>"
     ]
   },
 ];
