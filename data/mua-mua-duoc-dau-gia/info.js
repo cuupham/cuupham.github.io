@@ -1181,5 +1181,42 @@ export const STORY_INFO = {
         "arc": "arc-05"
       }
     ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Những người giữ tuyến",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Phần ăn chưa lên bếp",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Tiền cho bước xem đường",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Bậc nghỉ không dành cho bao lớn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Miệng túi giữ lại một tay",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Đủ phần đã nhận",
+        "arc": "arc-06"
+      }
+    ]
   }
 };
