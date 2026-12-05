@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối đó cô gieo mấy hạt Sen gửi vào chậu nhỏ. Đất mịn bám quanh móng, có hạt lăn vào khe bàn phải nhặt ra. Cô viết cho bác rằng chuyến về đã tới, cây bên hiên khiến căn nhà sáng hơn cô nhớ. Ngoài cửa có tiếng xe giao theo giờ mới, dừng rồi đi tiếp. Cô rửa tay, mở tờ lịch bàn giao và đọc phần tuần sau. Chỗ cô vắng đã có những việc được làm, có lỗi được ghi, có người đứng tên; điều ấy khiến cô nhớ nhà trên cao mà vẫn muốn sống buổi tối dưới nền này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối đó cô gieo mấy hạt Sen gửi vào chậu nhỏ. Đất mịn bám quanh móng, có hạt lăn vào khe bàn phải nhặt ra. Cô viết cho bác rằng chuyến về đã tới, cây bên hiên khiến căn nhà sáng hơn cô nhớ. Ngoài cửa có tiếng xe giao theo giờ mới, dừng rồi đi tiếp. Cô rửa tay, mở tờ lịch bàn giao và đọc phần tuần sau. Chỗ cô vắng đã có những việc được làm, có lỗi được ghi, có người đứng tên; điều ấy khiến cô nhớ nhà trên cao mà vẫn muốn sống buổi tối dưới nền này.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

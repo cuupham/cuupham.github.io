@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà, cô mở thư Sen mới đến. Bác hỏi cô có thích mang cây con xuống trồng không, bảo chậu bên hiên đã chật. Miên tìm tờ lịch, đặt ngón tay vào khoảng sau đánh giá giữa kỳ. Chuyến đi chưa được đặt, nhưng cô đã có thể hỏi một ngày rõ để đơn vị xem bố trí. Cô viết cho bác về chiếc chìa ở lại đội, về bài học mình vừa phải học lại. Viết xong, cô gấp thư dưới quả chặn, ra cửa mua đồ ăn khi chợ còn sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch275.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà, cô mở thư Sen mới đến. Bác hỏi cô có thích mang cây con xuống trồng không, bảo chậu bên hiên đã chật. Miên tìm tờ lịch, đặt ngón tay vào khoảng sau đánh giá giữa kỳ. Chuyến đi chưa được đặt, nhưng cô đã có thể hỏi một ngày rõ để đơn vị xem bố trí. Cô viết cho bác về chiếc chìa ở lại đội, về bài học mình vừa phải học lại. Viết xong, cô gấp thư dưới quả chặn, ra cửa mua đồ ăn khi chợ còn sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch275-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
