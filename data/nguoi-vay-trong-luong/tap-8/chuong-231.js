@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đến chiều ngày đủ số đo, người phụ trách nhận lại các giấy phép theo đúng phạm vi: nước, nền, máy, tuyến và ca trực. Tin mở bậc sau chưa phải lệnh hoàn tất. Kha gấp bản chỉ mục, dùng chặn giấy giữ mép cho tay phải. Tay trái vẫn run cạnh đùi, vòng nợ không nhúc nhích. Dưới mây, nước đi lại trong rãnh đã được dọn; trên bàn, cậu chừa chỗ cho bữa tối trước khi chừa chỗ cho phiếu sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến chiều ngày đủ số đo, người phụ trách nhận lại các giấy phép theo đúng phạm vi: nước, nền, máy, tuyến và ca trực. Tin mở bậc sau chưa phải lệnh hoàn tất. Kha gấp bản chỉ mục, dùng chặn giấy giữ mép cho tay phải. Tay trái vẫn run cạnh đùi, vòng nợ không nhúc nhích. Dưới mây, nước đi lại trong rãnh đã được dọn; trên bàn, cậu chừa chỗ cho bữa tối trước khi chừa chỗ cho phiếu sáng mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

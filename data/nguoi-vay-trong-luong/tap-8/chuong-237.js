@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối ngày, Kha mở thư Sen. Bác kể Bãi Vành vừa thay một lô chốt theo kỳ, còn cây cạnh sân lại rụng quả xuống mái. Cậu viết trả chuyện chiếc chuông giữa lớp, bỏ câu mình đã trở thành thầy giỏi. Ngoài cửa, Miên đi ngang cùng người nhận ca mới, cả hai đang tranh luận đoạn dây nên hong ở đâu. Cậu nghe tới lúc tiếng xa, gấp bài lại. Sáng mai sẽ có người đứng lớp khác; chuông vẫn phải nằm ở chỗ họ với tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối ngày, Kha mở thư Sen. Bác kể Bãi Vành vừa thay một lô chốt theo kỳ, còn cây cạnh sân lại rụng quả xuống mái. Cậu viết trả chuyện chiếc chuông giữa lớp, bỏ câu mình đã trở thành thầy giỏi. Ngoài cửa, Miên đi ngang cùng người nhận ca mới, cả hai đang tranh luận đoạn dây nên hong ở đâu. Cậu nghe tới lúc tiếng xa, gấp bài lại. Sáng mai sẽ có người đứng lớp khác; chuông vẫn phải nằm ở chỗ họ với tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
