@@ -34,3 +34,18 @@ export const CHUONG = {
     "Ngày mai cậu còn phải làm việc với hai phía không muốn mất lợi thế. Tối nay, cậu đã để người mình mong ở lại được mang nửa quả dưa về đúng giờ, không đem nỗi sợ của mình buộc vào gói nhỏ ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch266.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bảy mươi tám, Miên đổ nước cuối trong ấm ra chén, thấy chỉ đủ một ngụm, Lưu nhìn bì thư rồi nhìn chỗ chén cô chưa có nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch266-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

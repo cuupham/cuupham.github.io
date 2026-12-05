@@ -31,3 +31,18 @@ export const CHUONG = {
     "Hai chiếc ghế ở lại trong một căn bếp, còn ông được trở về bàn mình với quyền quyết định ngày mai sẽ nói tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch263.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bảy mươi ba, Lộc giữ đầu ghế cách ngưỡng cửa một gang, đợi người khách dọn chiếc chum chắn lối để giao đủ đôi ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch263-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

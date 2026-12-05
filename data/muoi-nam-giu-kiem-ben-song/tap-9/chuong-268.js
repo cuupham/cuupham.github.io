@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cậu muốn người đọc tìm được nơi hỏi lại từng phần, hơn là nhìn một con dấu rồi tưởng đã có người gánh tất cả. Ngày mai, bản chung sẽ phải sống ngoài căn phòng, với cả những khoảng trống cậu đã chịu để người khác nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch268.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm tám mươi hai, mực bản thử còn bóng khi Vạn trải hai tờ trên bàn, Lưu muốn chốt bản treo chung mà không biến lời chứng thành vật một phe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch268-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
