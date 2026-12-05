@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lưu nhận phần đã biết: nhật ghi cũ còn, một lần mở có giới hạn đã được đối. Phần chưa biết giờ có hình dạng cụ thể hơn một lời lo; nó là một chiếc chốt phải được người đủ nghề nhìn trước khi bất cứ ai tăng sức kéo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch332.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm chín mươi lăm, người giữ nhật ghi chặn đầu bút định kéo sang chữ vận hành, trên bàn mở sổ chỉ có phần được phép đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch332-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

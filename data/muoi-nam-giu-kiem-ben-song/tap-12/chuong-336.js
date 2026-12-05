@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối đó, chậu được đổi trước khi đầy. Bó sổ chưa tới gian gạch, nhưng đã có người chịu trách nhiệm cho cả chỗ đi lẫn chỗ đến. Trong tiếng mưa rơi, người giữ trải cơm nguội trên bàn nhỏ ngoài gian. Ông ăn, để người trực đã nhận công canh phần giá; lần đầu từ lúc dột, bữa của ông không phải chờ trời tạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch336.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm lẻ ba, tiếng nước rơi vào chậu làm người giữ sổ thức trước gà, vệt dột mới ở sát chân giá, giấy vẫn khô nhưng không còn chỗ dời giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch336-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
