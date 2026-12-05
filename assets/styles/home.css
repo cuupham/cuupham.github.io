@@ -302,3 +302,32 @@
 }
 
 .welcome-action p { margin: 0 0 .25rem; }
+
+/* Three equal routes, with recognition art and decision facts sharing a baseline. */
+.library-content { padding-block: clamp(1.5rem, 3vw, 3rem) 1.5rem; }
+.library h1 { margin: 0 0 var(--space-2); font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.2; }
+.library-gateways { margin-top: var(--space-3); gap: var(--space-3); }
+.gateway-card {
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 1.25rem;
+  border-radius: var(--story-card-radius);
+  border-color: var(--story-card-line);
+  box-shadow: var(--story-card-shadow);
+}
+.gateway-body { align-self: stretch; align-content: center; gap: .625rem; }
+.gateway-title { font-size: 1.75rem; line-height: 1.25; }
+.gateway-body .stat-chip { padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--accent); font-size: var(--font-sm); line-height: 1.5; }
+.gateway-desc { line-height: 1.6; }
+.library .library-section { max-width: var(--measure); margin-top: var(--space-4); }
+@media (max-width: 47.99rem) {
+  .gateway-card { grid-template-columns: 5.5rem minmax(0, 1fr); padding: 1rem; gap: 1rem; }
+  .gateway-title { font-size: 1.5rem; }
+  .gateway-body { gap: .5rem; }
+}
+@media (max-width: 47.99rem) {
+  .library .site-header { gap: .25rem; }
+  .library .site-header .wordmark { font-size: 0; gap: 0; }
+  .library .site-header .site-nav { gap: 0; }
+  .library .site-header .site-nav a { padding-inline: .5rem; font-size: .8125rem; }
+}
