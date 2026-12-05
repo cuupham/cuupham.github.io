@@ -15,3 +15,18 @@ export const CHUONG = {
     "Cuối ca, Miên gạt một hạt bùn khỏi đường chỉ giày. Cô nhớ những lần Kha ngồi chờ một dấu cân thôi dao động, rồi thấy mình đang đứng một mình dưới mái kho. Nỗi nhớ đến rõ, ngắn mà nặng. Cô để nó ở đó trong lúc ghi giờ bàn giao. Vầu hỏi cô có cần anh nhận sớm phần còn lại; Miên nhìn đồng hồ, đáp mình đủ sức hết ca đã nhận. Sau đó cô sẽ về ăn, như lịch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối ca, Miên gạt một hạt bùn khỏi đường chỉ giày. Cô nhớ những lần Kha ngồi chờ một dấu cân thôi dao động, rồi thấy mình đang đứng một mình dưới mái kho. Nỗi nhớ đến rõ, ngắn mà nặng. Cô để nó ở đó trong lúc ghi giờ bàn giao. Vầu hỏi cô có cần anh nhận sớm phần còn lại; Miên nhìn đồng hồ, đáp mình đủ sức hết ca đã nhận. Sau đó cô sẽ về ăn, như lịch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
