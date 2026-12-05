@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài kia, người mang đã có thể rời sau lượt nhận công. Kha giữ bản của mình, có ít lời hơn tờ đầu nhưng không có ô nào phải nhờ một chức danh đứng che. Ông vẫn muốn người ta tin mình; lần này, ông để họ nhìn được chính chỗ cần ngừng tin."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch288.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm bốn mươi lăm, Kha kéo tờ dự nhận ra khỏi tay người mang trước khi dấu được lấy tới, ông được hỏi xác nhận đường giấy từ kinh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch288-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
