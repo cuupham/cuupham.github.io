@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vy gói nửa chiếc bánh còn lại, đẩy vào hộp cho cô mang về nếu sáng mai chưa ăn hết. Ngoài hẻm, một chiếc xe dừng lâu vì người giao hàng tìm số nhà. Căn phòng vẫn là nơi cả hai đang trả tiền từng tháng, chưa có ai chuyển đi hay nhận chức mới. Mai Anh cắn miếng cuối, nghe bạn kể lúc hỏi lại đã bớt run ra sao, thấy hôm nay đáng nhớ ngay cả khi hộp thư còn chưa có đáp án."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối chủ nhật, Vy đặt điện thoại dựa vào cốc, bật đồng hồ ba mươi phút. Mai Anh ngồi bên kia bàn, cầm bản mô tả vị trí bạn đã in.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
