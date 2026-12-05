@@ -2484,6 +2484,36 @@ export const STORY_INFO = {
       "soChuong": 340,
       "tieuDe": "Khoảng trống không phải một dòng chảy",
       "arc": "arc-12"
+    },
+    {
+      "id": "chuong-341",
+      "soChuong": 341,
+      "tieuDe": "Lời xin được tách làm hai",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-342",
+      "soChuong": 342,
+      "tieuDe": "Giờ nghỉ có người trả",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-343",
+      "soChuong": 343,
+      "tieuDe": "Vệt lõm dưới chỗ từng kê đồ",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-344",
+      "soChuong": 344,
+      "tieuDe": "Bức tường còn nguyên",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-345",
+      "soChuong": 345,
+      "tieuDe": "Bản hình không có mũi tên tới đất người",
+      "arc": "arc-12"
     }
   ]
 }
