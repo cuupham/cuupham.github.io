@@ -17,3 +17,18 @@ export const CHUONG = {
     "“Con có chuyện phải kể,” An nói. Câu ấy ra khỏi miệng khô khốc. Mai ngồi xuống đối diện, hai tay đặt yên trên đầu gối. Ngoài sân, người thợ kéo tấm phên che gốm khỏi sương. An nghe tiếng tre cọ nhau, cố tìm một chỗ để bắt đầu mà không biến mẹ thành người xa lạ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới một hộp gốm có mảnh vật liệu màu trắng đục, cong, nhẹ, vết gãy để lộ sợi mềm. An lấy tấm thẻ bọc trong túi ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -17,3 +17,18 @@ export const CHUONG = {
     "Mẻ giao đầu tiên lên xe khi bóng mái kéo dài tới cổng. An đi cạnh mẹ kiểm lại dây chèn. Trên tờ nhận, Mai viết thêm thời gian và số ống được phép dùng. Bà giữ một bản, đưa bản còn lại cho người quản trạm. Khói lò sau lưng họ bay thẳng, chậm rãi trong trời lặng gió."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẻ giao đầu tiên lên xe khi bóng mái kéo dài tới cổng, An đi cạnh mẹ kiểm lại dây chèn, khói lò sau lưng bay thẳng, chậm rãi trong trời lặng gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
