@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi về, cậu thấy Dọi tẩy điểm đặt chân giàn khỏi bản nháp. Vết than vẫn hằn mờ qua giấy. Kha hỏi có cần chép bản sạch không. Dọi bảo giữ bản sửa để biết vì sao đã bỏ, rồi làm bản dùng ngoài bến riêng. Cậu giúp đánh số trong giờ còn lại. Nơi bị tẩy không được thay ngay bằng một chỗ thuận mắt khác. Qua cửa, bóng mái hội dịch chậm trên sân; lần đầu cậu nhìn phần mát ấy và nghĩ tới một luống cây chưa từng thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi về, cậu thấy Dọi tẩy điểm đặt chân giàn khỏi bản nháp. Vết than vẫn hằn mờ qua giấy. Kha hỏi có cần chép bản sạch không. Dọi bảo giữ bản sửa để biết vì sao đã bỏ, rồi làm bản dùng ngoài bến riêng. Cậu giúp đánh số trong giờ còn lại. Nơi bị tẩy không được thay ngay bằng một chỗ thuận mắt khác. Qua cửa, bóng mái hội dịch chậm trên sân; lần đầu cậu nhìn phần mát ấy và nghĩ tới một luống cây chưa từng thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

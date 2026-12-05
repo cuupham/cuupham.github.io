@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Miên đem về chiếc phiếu mua dây có hai dấu khác nhau. Cô trải cạnh bát cơm, chỉ chỗ giá đã sửa và đường hỏi nếu không nhận hàng đúng. Kha cầm bằng tay phải, thấy giấy chẳng có gì lạ, mùi mực vẫn hắc như mọi giấy mới. Cậu không giữ nó như vật kỷ niệm; Miên cần đem đối chiếu khi nhận nốt cuộn sau. Cô cất lại vào túi nghề, hai người ăn. Ngoài cửa có chiếc xe đi qua trạm vừa tách bàn, chở đúng phần hàng còn phải tới nơi trong đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Miên đem về chiếc phiếu mua dây có hai dấu khác nhau. Cô trải cạnh bát cơm, chỉ chỗ giá đã sửa và đường hỏi nếu không nhận hàng đúng. Kha cầm bằng tay phải, thấy giấy chẳng có gì lạ, mùi mực vẫn hắc như mọi giấy mới. Cậu không giữ nó như vật kỷ niệm; Miên cần đem đối chiếu khi nhận nốt cuộn sau. Cô cất lại vào túi nghề, hai người ăn. Ngoài cửa có chiếc xe đi qua trạm vừa tách bàn, chở đúng phần hàng còn phải tới nơi trong đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
