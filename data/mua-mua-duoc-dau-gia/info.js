@@ -510,6 +510,36 @@ export const STORY_INFO = {
         "soChuong": 50,
         "tieuDe": "Một đường nét đứt mới",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Tiền công không nằm trong mây",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Ranh vườn trên tấm kính",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Hai vệt cùng một sườn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Một bậc dành cho người gánh",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Chuyến tới trước giờ tắt bếp",
+        "arc": "arc-02"
       }
     ]
   }
