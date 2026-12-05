@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cậu nhận nước bằng tay được đỡ, thôi đọc thêm tên người trong danh mục. Ngoài kia phiên xét chưa khép, các câu hỏi đã có đường tới người thực phải trả lời. Còn trên bàn thấp, lần đầu một chỗ nghỉ được giữ nguyên sau khi giấy việc đã có nơi đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch365.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm chín mươi bốn, Lưu mới nhận đủ bản chung có dấu những chỗ sửa, cậu nhờ Vạn kê chúng lên bàn thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch365-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối buổi, ông nghe đọc lại toàn phần rồi xác nhận. Người lấy lời mang bản được nhận đi, để ông một bản cùng các câu chờ đối. Nghiêm quay nắp bát trà đã lạnh, không uống. Lần này tên người còn thiếu được để thành một chỗ thiếu công khai; ai sẽ có căn cứ đặt tên vào đó mà không bắt một người khác chịu thay?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch364.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm chín mươi ở Thu Thủy, Nghiêm nhấc nắp bát trà bằng tay trái cho hơi nóng thoát trước khi người lấy lời tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch364-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
