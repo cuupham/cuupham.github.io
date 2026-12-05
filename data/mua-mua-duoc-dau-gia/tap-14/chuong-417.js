@@ -1,0 +1,32 @@
+export const CHUONG = {
+  "id": "chuong-417",
+  "soChuong": 417,
+  "tieuDe": "Trang kết không mượn tên người chết",
+  "arc": "arc-14",
+  "noiDung": [
+    "Người hỏi mua bản kể chuyện đề nghị một ảnh vườn làm trang cuối. Hà Nghi đẩy tờ đề nghị lại để đọc phần giá, rồi đặt nó xuống mà chưa chạm vào túi có ghi chép của cha.",
+    "Cô vừa nói mình cùng cha trồng hai cây trong cuộc hỏi về phần đời riêng có thể kể. Cô chưa nhận cho đưa lời ấy vào bài; câu hỏi về ảnh khiến cô phải nói rõ giới hạn trước phần giá công.",
+    "Ngày ba trăm chín mươi ba, cuộc hỏi riêng diễn ra trong quãng cô đã nhận, không dùng giờ tiếp tin đình chiến. Người mua muốn một bài ngắn về chiến dịch và việc hai trạm tháo bớt máy, có hình khu vườn để khép lại.",
+    "Phần được phép về chiến dịch đã có nguồn giới hạn. Nghi chỉ có quyền bàn phần mình làm và phần được cho dùng; đời riêng của Hà Lâm không trở thành vật liệu bán kèm vì cô đã góp tiền cây.",
+    "“Không có ảnh vườn trong việc tôi nhận được,” cô nói.",
+    "Người mua đề nghị bỏ ảnh, giữ tên người lái xe đã mất ở đầu bài để cuối bài quay lại một câu về mùa mưa được hòa giải. Nghi nhìn tên Lộc trên tờ nháp, đọc cả câu cuối rồi kéo bút khỏi chỗ ký.",
+    "“Câu ấy không phải điều tôi có quyền nói.”",
+    "“Cô có thể chỉ nói đã tìm được một cách sống tiếp.”",
+    "“Tôi có thể nói về tôi. Không thể dùng đó làm kết quả thay gia đình anh ấy.”",
+    "Giá công nằm trên tờ đề nghị đủ để cô muốn tìm một cách sửa. Cô đưa phương án khác: kể rõ chiến dịch hạ nước địa phương đã thực làm, phạm vi quan sát, tổn thất đã trả và phần chưa được xóa, không ghép một sự tha thứ ở cuối.",
+    "Người mua không nhận dạng bài đó trong quãng họ cần. Nghi trả lại tờ, không lấy một phần tiền để rồi nợ họ câu kết vẫn không được phép viết. Buổi hỏi kết mà không thành đơn.",
+    "Cô ngồi thêm một chút trong phần giờ của mình còn lại. Không ai vừa cướp tiền của cô; chỉ có một lời mời không thành, và cô không có cách tính nó thành đóng góp cho người đã mất.",
+    "Sau đó cô gặp Tuân trong lượt đối việc tuyến đã nhận. Anh đọc phần tóm tắt thực hiện của cô, dừng ở câu lịch dùng chung vẫn chỉ đạt một phần.",
+    "“Còn cách cho người không tới giờ ấy nói?” anh hỏi.",
+    "“Chưa có cách được họ nhận. Tôi không dùng giờ nhận tin kỹ thuật để ghi là đã có.”",
+    "Anh giữ câu đó trong bản của mình. Không có cuộc gặp dân cư mới nào hôm nay, người phụ nữ từng không dùng được giờ cũ cũng không được kể thành người đã đồng ý qua im lặng.",
+    "Tuân hỏi phần kết chiến dịch có ghi rõ nước ở nền thấp vẫn có thể trở lại không. Nghi chỉ dòng giới hạn; việc rút máy bơm thuê và trả công không để lại một ca ứng cứu thường trực mà anh phải hứa thay.",
+    "“Vậy tôi nhận phần này để đối tuyến,” anh nói.",
+    "“Trong phạm vi được phép của anh.”",
+    "Cô không hỏi anh xem tên bản có ấm áp hơn được không. Anh cần một tờ dùng được khi chọn nhận hay giữ hàng, không cần một câu khép khiến sáu chỗ bỏ trống có vẻ đã được lấp.",
+    "Kết giờ việc, Nghi gọi cha trong quãng riêng ông nhận. Cô hỏi có muốn nghe chuyện đơn không thành, kể sau khi ông nói có; không gửi lời người mua sang bắt ông chứng minh vì sao vườn phải được giữ riêng.",
+    "“Con tiếc tiền không?” ông hỏi.",
+    "“Có. Nhưng con chưa có nó.”",
+    "Ông không khen rồi nhận trả phần nước thay cô. Hai người giữ khoản đã nhận riêng, đối giờ chăm hôm sau và kết cuộc gọi trước việc của ông. Nghi còn một bữa phải tự lo, một bản việc không bán được và khu vườn không bị đưa lên trang cuối của người mua; những thứ ấy có thể cùng tồn tại."
+  ]
+};

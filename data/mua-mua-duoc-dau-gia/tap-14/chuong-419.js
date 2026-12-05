@@ -1,0 +1,30 @@
+export const CHUONG = {
+  "id": "chuong-419",
+  "soChuong": 419,
+  "tieuDe": "Dây buộc được nới ra",
+  "arc": "arc-14",
+  "noiDung": [
+    "Hà Lâm gọi con gái đứng ngoài mép đất vừa chăm. Dây ở cây thứ hai cọ vào phần vỏ mà ông đang nhìn; ông chưa kéo mạnh để sửa khi chưa rõ cách.",
+    "Ngày ba trăm chín mươi lăm, buổi chăm thứ hai trong phần đã nhận diễn ra đúng giờ. Nghi tới trong quãng riêng đã đối, không mang việc nhận tin sau đình chiến sang nhờ cha chờ cạnh điện thoại.",
+    "Bà nhận chăm chỉ cho ông chỗ dây đang chạm và phần có thể nới theo hướng dẫn ban đầu. Không có vết cọ nào được gọi ngay thành bệnh; họ quan sát ở ngoài, không bới bầu để tìm một nguyên nhân cho mọi chiếc lá.",
+    "“Để tôi giữ phía này,” bà nói, nhận đúng động tác thuộc buổi mình làm.",
+    "Lâm nới phần được chỉ. Nghi đứng nhìn trước, rồi nhận vật tháo rời khi cha đưa; cô không chen thêm tay khiến thân bị kéo về hai hướng.",
+    "Dây được đặt lại để không còn cọ ở chỗ đang thấy. Người chăm đối phần đã làm với cha, nhắc nếu xuất hiện dấu khác ngoài phạm vi hướng dẫn thì phải hỏi người có nghề, không tự lấy thêm thuốc hay thêm nước.",
+    "“Có cần gọi ngay bây giờ không?” Nghi hỏi.",
+    "“Phần này làm được theo chỉ dẫn đã nhận. Phần khác tôi không biết.”",
+    "Câu trả lời đủ cho việc đang ở trước mặt, không đủ để kết rằng cây đã qua mọi nguy cơ. Lâm ghi chỗ cần nhìn lại trong phần chăm của mình, không giao cho bà một ca quay lại chưa được nhận.",
+    "Lượng nước còn được đối theo thực dùng. Cha con đã đặt riêng phần mua tiếp từ người bán thương mại sau khi xác nhận tiền và điểm giao còn được chủ đất nhận; hôm nay chuyến ấy tới trong giờ đã chấp thuận.",
+    "Người giao dừng đúng điểm. Nghi cùng cha đối lượng thực nhận rồi trả tiền và công chuyến từ khoản riêng dành cho chăm, giữ chứng từ tách hẳn tờ trạm đã hết thời hạn hôm qua.",
+    "“Không lấy can cũ còn nước làm phần đã giao thêm,” ông nhắc lúc cô xếp các vật nhận.",
+    "Cô dời bản ghi để đối từng phần. Một lỗi cộng nhỏ được sửa trước khi ký; người giao nhận phần thanh toán đúng rồi rời, không phải ở lại vì cha con muốn tiện nhờ tưới.",
+    "Buổi chăm thứ hai kết với công được trả như đã nhận. Bà xác nhận đã hết hai buổi trong gói này. Lâm nhận phần mình có thể tiếp tục làm theo hướng dẫn; giờ nào cần thuê thêm phải hỏi và có tiền thật, không để lại một lịch trống dưới tên bà.",
+    "“Cháu cảm ơn buổi hôm nay,” Nghi nói.",
+    "Bà nhận lời cảm ơn sau phần công, mang đồ của mình ra lối. Cô không thêm câu nhờ ghé xem bất cứ lúc nào; một người có thể góp vào khu vườn rồi rời đi trọn vẹn.",
+    "Cha con cất nước ở đúng điểm được cho, giữ lối dùng chung. Đất thuê có ngày kết trong bản riêng, chưa được kéo dài vì họ vừa trả một chuyến nước; cha đối lại phần mình đã ký trước khi cất giấy.",
+    "“Ba có tiếc mình không lấy chỗ đầu tiên không?” cô hỏi.",
+    "“Không. Chỗ ấy mình đã xem rồi từ chối. Ba đang chăm chỗ này.”",
+    "Ông chỉ cây mới được nới dây. Lời đáp không đưa đất cũ trở lại, cũng không buộc cô quên nó. Giữa hai gốc, hôm nay có một việc đủ nhỏ để hai người làm xong mà không cần sửa lại quá khứ.",
+    "Nghi nhận phần thu bọc, để cha kiểm chỗ nước. Cô không chạm thử dây thêm lần nữa; chính sự không làm lại giúp phần vừa sửa có cơ hội ở yên.",
+    "Lúc kết buổi, cha đưa cô giữ tờ đối nước riêng của cô, còn ông cất phần mình nhận. Hai cây vẫn đứng trên đất thuê, và khu vườn đã đi qua một buổi chăm có chỉnh sửa, có nước mua thêm, có người làm được trả rồi về. Nó không chỉ còn là ngày trồng."
+  ]
+};

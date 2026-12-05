@@ -1,0 +1,31 @@
+export const CHUONG = {
+  "id": "chuong-418",
+  "soChuong": 418,
+  "tieuDe": "Hết ngày thứ mười",
+  "arc": "arc-14",
+  "noiDung": [
+    "Trong giờ nhận cuối đã được trả, Hà Nghi không gửi một dòng “như cũ” sang Đông. Cô gửi phần kết đúng bản hữu hạn, chờ người nhận xác nhận trong chính giờ của họ.",
+    "Ngày ba trăm chín mươi tư là ngày cuối đình chiến. Từ ngày ba trăm tám mươi lăm, phần hành lang đã nhận không có ứng viên vận hành cạnh tranh được tiếp nhận theo bản ấy; điều đó không biến mọi đám mây qua vùng thành tài sản chung.",
+    "Nguồn công nhận tin của bản mười ngày cũng có hạn. Nghi đã đối phần việc phía mình với người nhận trước lượt cuối, giữ tiền công phải trả tách khỏi một đề nghị kéo dài chưa có người cấp nguồn.",
+    "An Kha trả lời trong phần trao được phép. Anh xác nhận phía Đông kết việc theo bản đã nhận, không nhận thêm ngày bằng một tin nhắn giữa hai chỉ huy.",
+    "“Anh có cần tôi ghi là chưa có bản tiếp không?” cô hỏi.",
+    "“Ghi đúng thế. Đừng ghi Đông đã rút mọi quyền sau hôm nay.”",
+    "Cô sửa câu đang quá ngắn. Ưu tiên lịch sử và nghĩa vụ từng phía không bị xóa; trạng thái ngừng của Tây cũng không hết theo đình chiến, vì nó có căn cứ riêng từ trước.",
+    "Họ đối đúng phụ lục hành lang và phần việc kết được phép trao. Không ai gửi cho người kia quyền vào bên trong máy. Cụm đã tháo ở mỗi trạm vẫn ở nơi giữ đã nhận, không tự trở lại dàn khi đồng hồ qua ngày.",
+    "“Phần chức năng đã rút vẫn rút,” Nghi nói.",
+    "“Ở Đông cũng giữ đúng bản tài sản của Đông.”",
+    "Cô ghi câu anh xác nhận trong phạm vi đó, không ghi hai trạm bằng nhau. Một bản kết có thể đặt hai dòng cạnh nhau mà không làm mất những phần chỉ bên chủ sở hữu biết.",
+    "Các đầu nhận đối phần công thực làm trong giờ hữu hạn. Phần nguồn đã nhận trả cho việc ấy được dùng đúng việc, dư còn ở nguồn của nó; không lấy khoản chưa chi làm tiền trông tin tự phát sau hạn.",
+    "Nghi nhìn mốc cuối ngày. Cô đã từng muốn chữ đình chiến phải kéo theo cảm giác không còn gì sắp xảy ra, nhưng mười ngày chỉ thực hiện được lời mười ngày.",
+    "“Không có người nhận sau giờ này thì không gửi việc cần đáp ngay,” người nhận nhắc khi khép lượt.",
+    "“Tôi đã bỏ phần ấy khỏi tờ báo.”",
+    "Cô gửi thông báo kết theo đường đã được nhận, chỉ rõ thời điểm và việc không có bản tiếp được ký. Người không có mặt hay không xác nhận không bị biến thành người nhận trách nhiệm ngoài giờ.",
+    "Trong phần đối tuyến, Tuân nhận đúng tin cần để không dựa vào một thỏa thuận đã hết. Anh không mở đường xe; phần đó chưa hề được bản đình chiến cho phép, và hôm nay cũng không có quan trắc mới ở lưu vực cũ.",
+    "“Bên anh giữ các căn cứ riêng,” Nghi nói.",
+    "“Và tôi không hứa có ca trạm thay tuyến,” anh đáp.",
+    "Họ kết liên hệ. Nghi không kéo câu trả lời thành một lễ tổng kết, cũng không yêu cầu người nhận tin ngồi chờ tới nửa đêm cho một bức ảnh có mặt đủ hai bên.",
+    "Sau giờ, cô về chỗ riêng của mình, đặt tờ báo cuối cùng vào phần hồ sơ được giữ. Cha không nhận cuộc gọi kỹ thuật; cô chỉ gửi lời riêng trong quãng đã hẹn rằng ngày mai mình tới vườn theo đúng buổi.",
+    "Khi ngày khép, bản đình chiến hết hiệu lực theo thời hạn đã ký. Không có bản mới được sinh ra từ sự yên của đêm, cũng không có một lượt mưa bù được tích lại để đòi về sau.",
+    "Nghi đã trả phần việc của mình về đúng nơi nhận. Căn phòng không có tiếng máy được chạy lại, nhưng sự im lặng ấy cũng không phải chứng nhận trời sẽ yên. Cô tắt đèn, để ngày thứ mười thực sự có một điểm dừng."
+  ]
+};

@@ -289,7 +289,15 @@ export const STORY_INFO = {
   {
     "moc": "Ngày 382–386, chương 406–410",
     "suKien": "Cha con trả công xét mẫu giới hạn, nhận giá nước và chăm; ký thuê dải nhỏ nơi mới, sửa chỗ trồng nhưng chưa đặt cây. Hai bên ký đình chiến ngày 385–394; kỳ giữ khô được nhận riêng tới ngày 396, tự rà ngày 386 giữ các nghĩa vụ còn mở."
-  }
+  },
+{
+  "moc": "Ngày 387–391, chương 411–415",
+  "suKien": "Cha con cùng chọn rồi nhận hai cây lê mới bằng tiền riêng; trồng cây thứ nhất, dừng đúng giới hạn nền và giờ, buổi sau trồng cây thứ hai. Nhận chăm hữu hạn theo cây thực; buổi chăm đầu đã làm và trả công, không bảo đảm sống hay thu hoạch."
+},
+{
+  "moc": "Ngày 392–396, chương 416–420",
+  "suKien": "Giữ trạng thái máy và trách nhiệm cũ; bản kết không dùng tên hay vườn riêng để bán sự tha thứ. Đình chiến khép đúng hết ngày 394, không tự gia hạn. Cha con thực chăm, mua nước riêng; các quyền giữ khô được nhận từng nơi trước tự rà 396. Truyện kết ở vườn hai cây đã trồng trên dải thuê mới, không lấy lại đất cũ hay xóa nghĩa vụ."
+}
   ],
   "quanHe": [
     "Hà Nghi — Hà Lâm: cha con thương nhau nhưng không đại diện hay quyết định thay nhau; hợp đồng cha ở phía Đông.",
@@ -398,7 +406,7 @@ export const STORY_INFO = {
       "suKien": "Ch420: sau chiến dịch hạ lũ thành công, hai đội tháo bớt máy, đình chiến có thời hạn; Nghi và cha lập vườn nhỏ nơi mới; không lấy lại đất cũ."
     }
   ],
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1 · Cửa sổ mưa đầu",
@@ -2833,7 +2841,7 @@ export const STORY_INFO = {
   "tap14": {
     "id": "tap-14",
     "tenTap": "Tập 14 · Khu vườn không phải đất cũ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-391",
@@ -2953,6 +2961,66 @@ export const STORY_INFO = {
         "id": "chuong-410",
         "soChuong": 410,
         "tieuDe": "Chỗ trống được giữ cho cây thật",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Cây được chọn bằng tay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Hai bầu đất tới điểm nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Bàn tay rời cán cuốc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Khoảng cách giữa hai gốc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Người chăm về đúng giờ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Một lời chào hàng được gạch đi",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Trang kết không mượn tên người chết",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Hết ngày thứ mười",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Dây buộc được nới ra",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Vườn nhỏ ở nơi mới",
         "arc": "arc-14"
       }
     ]
