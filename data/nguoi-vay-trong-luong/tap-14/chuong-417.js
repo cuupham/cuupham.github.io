@@ -14,3 +14,18 @@ export const CHUONG = {
     "Rêu và Dậu ăn ở nhà chị vào cuối tuần. Chiếc bình mới đứng đúng chỗ mẹ chị chọn, trong bình chỉ có lượng nước bà muốn dùng. Họ trò chuyện tới khi trời dịu rồi em về bằng đường thường. Trên bàn Miên, quai túi được khâu xong trước lúc đèn cạn dầu. Cô cất kim, vuốt đường chỉ và mở cửa sổ một chút. Những căn nhà ở những ngõ khác nhau đã có bữa ăn, có người tự quyết lúc nghỉ; chẳng ai phải xin thêm một dấu nhận để được sống hết buổi tối của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch417.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rêu và Dậu ăn ở nhà chị vào cuối tuần. Chiếc bình mới đứng đúng chỗ mẹ chị chọn, trong bình chỉ có lượng nước bà muốn dùng. Họ trò chuyện tới khi trời dịu rồi em về bằng đường thường. Trên bàn Miên, quai túi được khâu xong trước lúc đèn cạn dầu. Cô cất kim, vuốt đường chỉ và mở cửa sổ một chút. Những căn nhà ở những ngõ khác nhau đã có bữa ăn, có người tự quyết lúc nghỉ; chẳng ai phải xin thêm một dấu nhận để được sống hết buổi tối của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch417-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
