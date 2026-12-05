@@ -24,11 +24,11 @@
     "category": "Giới thiệu truyện",
     "excerpt": "Lâm Hoài là tạp dịch bị coi là phế vật ở Thanh Huyền Tông. Mảnh chuông đồng của cha mà anh mang trong ngực có thể luyện oán khí thành linh lực, nhưng mỗi lần dùng, anh mất đi một ký ức.",
     "firstParagraph": "Lâm Hoài là tạp dịch bị coi là phế vật ở Thanh Huyền Tông — cho tới khi mảnh chuông đồng của cha biến oán khí thành linh lực. Tàn Chung Vấn Đạo là truyện tiên hiệp mở đầu từ đáy của tông môn.",
-    "paragraphCount": 5
+    "paragraphCount": 7
   },
   {
     "id": "tobirift-duoc-lam-nhu-the-nao",
-    "title": "Tobirift được làm như thế nào?",
+    "title": "Tobirift hoạt động thế nào với các tệp tĩnh?",
     "date": "2026-12-01",
     "category": "Ghi chép",
     "excerpt": "Tobirift là một web tĩnh: truyện lấy từ một danh sách chung, trang đọc tự nhớ cài đặt và tiến độ, giao diện tối/sáng dùng chung toàn web, còn bài viết là những trang riêng theo cùng một mẫu.",
@@ -37,11 +37,11 @@
   },
   {
     "id": "choi-game-tren-tobirift",
-    "title": "Chơi game ngay trên Tobirift",
+    "title": "Chơi Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris trên Tobirift",
     "date": "2026-12-01",
     "category": "Bài hướng dẫn dùng web",
     "excerpt": "Bốn game được giới thiệu trong bài đều chơi ngay trên trình duyệt, không cần cài đặt: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Bài viết này nói rõ cách chơi từng game.",
-    "firstParagraph": "Bài viết hướng dẫn cách chơi bốn game nhỏ trong thư viện game: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Bạn chơi cả bốn ngay trên trình duyệt, chỉ cần bật JavaScript, không cần cài đặt.",
+    "firstParagraph": "Bốn game dưới đây có trong thư viện game. Bạn chơi cả bốn ngay trên trình duyệt, chỉ cần bật JavaScript, không cần cài đặt.",
     "paragraphCount": 10
   },
   {
@@ -52,7 +52,7 @@
   },
   {
     "id": "huong-dan-doc-truyen",
-    "title": "Đọc truyện trên Tobirift như thế nào?",
+    "title": "Đọc truyện trên Tobirift: chọn truyện và chỉnh trang đọc",
     "date": "2026-12-01",
     "category": "Bài hướng dẫn dùng web",
     "excerpt": "Cách chọn truyện trong kho truyện, mở trang đọc, chỉnh cỡ chữ, giãn dòng, font chữ và nền đọc, cùng cách Tobirift tự lưu vị trí đọc để lần sau bạn đọc tiếp đúng chỗ.",
@@ -61,7 +61,7 @@
   },
   {
     "id": "tobirift-co-gi",
-    "title": "Tobirift có gì?",
+    "title": "Tobirift có gì? Giới thiệu kho truyện, game và bài viết",
     "date": "2026-11-30",
     "category": "Bài hướng dẫn dùng web",
     "excerpt": "Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.",

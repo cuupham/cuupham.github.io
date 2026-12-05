@@ -434,7 +434,7 @@ for (const article of originalArticles) {
 
 test('an unknown article id shows the Vietnamese not-found state', async ({ page }) => {
   await openPage(page, articleURL('khong-ton-tai'));
-  await expect(page.getByRole('heading', { name: 'Không tìm thấy bài viết.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Không tìm thấy bài viết' })).toBeVisible();
   await expect(page.locator('main a')).toHaveAttribute('href', '/bai-viet/');
   await expect(page).toHaveTitle('Không tìm thấy bài viết — Tobirift');
 });
