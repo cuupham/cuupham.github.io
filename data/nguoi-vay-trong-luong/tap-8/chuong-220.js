@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên mang một ít bụi đất trong nếp giày về ngoài hiên, phủi vào chậu trước khi vào. Kha hỏi cô lúc sàn chạm xuống có nghĩ tới nhà không. Cô nói có, rồi nghĩ phải đọc ngay vạch tiếp theo. Cậu cười, kể Sen vừa hỏi nồi canh cay lần này có đủ rau chưa. Hai người ăn trong giờ nghỉ của cô, tay trái cậu vẫn run cạnh bát. Dưới tầng mây, một mặt đá vừa nhận đúng tải đã thử; trên cao, đèn bến còn sáng cho những người chưa chọn đi đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên mang một ít bụi đất trong nếp giày về ngoài hiên, phủi vào chậu trước khi vào. Kha hỏi cô lúc sàn chạm xuống có nghĩ tới nhà không. Cô nói có, rồi nghĩ phải đọc ngay vạch tiếp theo. Cậu cười, kể Sen vừa hỏi nồi canh cay lần này có đủ rau chưa. Hai người ăn trong giờ nghỉ của cô, tay trái cậu vẫn run cạnh bát. Dưới tầng mây, một mặt đá vừa nhận đúng tải đã thử; trên cao, đèn bến còn sáng cho những người chưa chọn đi đâu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

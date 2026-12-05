@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy, Miên cắt bánh bằng sợi chỉ vì con dao còn ở xưởng. Kha kể mình đã tưởng gặp Nghiêu sẽ biết ngay phải ghét điều gì. Cô hỏi giờ biết chưa. Cậu nhìn miếng bánh xẹp dưới ngón phải, nói biết tờ nào ông phải trả lời, còn những chuyện khác cần chứng cứ khác. Cô đưa nửa có nhiều vỏ cho cậu. Ngoài kia, chuyến hàng muộn kéo còi qua bến đúng giờ vừa đổi; người giữ hàng thiết yếu vẫn còn đường đi trong lúc họ hỏi tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy, Miên cắt bánh bằng sợi chỉ vì con dao còn ở xưởng. Kha kể mình đã tưởng gặp Nghiêu sẽ biết ngay phải ghét điều gì. Cô hỏi giờ biết chưa. Cậu nhìn miếng bánh xẹp dưới ngón phải, nói biết tờ nào ông phải trả lời, còn những chuyện khác cần chứng cứ khác. Cô đưa nửa có nhiều vỏ cho cậu. Ngoài kia, chuyến hàng muộn kéo còi qua bến đúng giờ vừa đổi; người giữ hàng thiết yếu vẫn còn đường đi trong lúc họ hỏi tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
