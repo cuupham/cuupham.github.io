@@ -37,6 +37,19 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/articles.css">
   <script type="module" src="/src/pages/article.js"></script>
+  <script>
+    // If the module graph fails, the page script never runs: show the retry
+    // message instead of leaving an empty article page (L1-P1-13). The page
+    // script sets data-catalog-mounted once it has rendered or handled its
+    // own failure, which cancels this watchdog.
+    setTimeout(function () {
+      if (document.documentElement.dataset.catalogMounted) return;
+      var loading = document.getElementById('article-loading');
+      var error = document.getElementById('article-error');
+      if (loading) loading.hidden = true;
+      if (error) error.hidden = false;
+    }, 10000);
+  </script>
 </head>
 <body>
   <header class="site-header shell">
@@ -51,6 +64,7 @@
   </header>
   <main class="shell article-page" data-reveal>
     <a class="back-link quiet-link" href="/bai-viet/">← Bài viết</a>
+    <p id="article-loading">Đang tải bài viết…</p>
     <article id="article-content" hidden>
       <header class="article-head">
         <h1 id="article-title"><span class="sr-only">Đang tải…</span></h1>
@@ -59,6 +73,10 @@
       </header>
       <div class="article-body"></div>
     </article>
+    <div id="article-error" hidden>
+      <h1>Không tải được bài viết</h1>
+      <p>Bài viết chưa tải xong. <button type="button" onclick="location.reload()">Thử tải lại</button> hoặc dùng liên kết “← Bài viết” ở trên để quay lại danh sách.</p>
+    </div>
     <div id="article-not-found" hidden>
       <h1>Không tìm thấy bài viết</h1>
     </div>

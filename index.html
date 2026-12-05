@@ -17,7 +17,19 @@
   <title>Tobirift — Kho sáng tác</title>
   <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/assets/images/welcome/background.webp" fetchpriority="high">
+  <script>
+    // Welcome preload is gated on the welcome actually showing (L1-P2-18):
+    // a #ve deep link skips the gate, so it never preloads the hero art.
+    // First-visit priority is kept for every other visit.
+    if (location.hash !== '#ve') {
+      var welcomePreload = document.createElement('link');
+      welcomePreload.rel = 'preload';
+      welcomePreload.as = 'image';
+      welcomePreload.href = '/assets/images/welcome/background.webp';
+      welcomePreload.fetchPriority = 'high';
+      document.head.append(welcomePreload);
+    }
+  </script>
   <script>
     var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     try {
@@ -46,7 +58,6 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/home.css">
   <script type="module" src="/src/pages/home.js"></script>
-  <noscript><style>#library[hidden] { display: block !important; }</style></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -60,10 +71,10 @@
   <main class="home-content">
     <section class="welcome" id="welcome" aria-labelledby="welcome-title" hidden>
       <div class="welcome-art">
-        <img class="gift-backdrop" src="/assets/images/welcome/background.webp" alt="" fetchpriority="high">
+        <img class="gift-backdrop" data-src="/assets/images/welcome/background.webp" alt="" width="1536" height="1024" fetchpriority="high">
         <div class="welcome-scene">
           <div class="welcome-visual" aria-hidden="true">
-            <img class="welcome-poster" src="/assets/rig-lab/lisa-idle.webp" alt="" fetchpriority="high">
+            <img class="welcome-poster" data-src="/assets/rig-lab/lisa-idle.webp" alt="" width="695" height="1024" fetchpriority="high">
           </div>
           <button class="gift-target" type="button" aria-label="Mở hộp quà" tabindex="-1" data-enter></button>
         </div>
@@ -79,7 +90,7 @@
       </div>
     </section>
 
-    <section class="library" id="library" aria-labelledby="library-title" hidden>
+    <section class="library" id="library" aria-labelledby="library-title">
       <header class="site-header shell">
         <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
         <nav class="site-nav" aria-label="Điều hướng chính">
@@ -93,6 +104,10 @@
       <div class="library-content shell">
         <h1 id="library-title" tabindex="-1">Kho sáng tác</h1>
         <p class="library-intro">Tobirift là kho sáng tác cá nhân dành cho truyện, game, bài viết và những ý tưởng thử nghiệm.</p>
+        <section class="resume-banner" id="resume-banner" aria-label="Tiếp tục đọc hoặc chơi" hidden>
+          <p id="resume-text"></p>
+          <a class="button" id="resume-tiep" href="/truyen/">Đọc tiếp</a>
+        </section>
         <section class="library-gateways" aria-label="Khám phá kho sáng tác">
           <a class="card gateway-card" href="/truyen/">
             <img class="gateway-image" src="/assets/images/gateway/truyen-224.webp" alt="" width="224" height="336" loading="lazy" decoding="async">
