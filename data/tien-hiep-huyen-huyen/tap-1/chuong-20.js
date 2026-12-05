@@ -38,3 +38,18 @@ export const CHUONG = {
     "An mở mắt, hỏi anh có mệt không. Hoài gật. Em kéo một góc chăn về phía hắn nhưng không đủ sức đưa qua. Hắn tự nhận lấy, phủ lên chân. Họ nằm yên trong ánh đèn thường, nghe tiếng người đổi ca giữ nước ở buồng hai. Bên ngoài cánh cửa, không ai bắt An đếm nhịp nữa. Em ngủ giữa một hơi thở chưa kịp đếm hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An được nghiêng lên tấm vải đỡ rồi chuyển sang cáng, đầu rời buồng trước; cáng trượt qua phần ngưỡng cuối, không có tên mới khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
