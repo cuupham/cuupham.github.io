@@ -66,3 +66,18 @@ export const CHUONG = {
     "An ra về khi sân đã bật đèn. Cậu không nghe thêm một nhịp trống nào. Trong khu tiếp nhận, có một người vừa xin mở cửa sổ vì muốn biết mùi mưa ngoài này còn giống ngày xưa không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bàn tay ông Sơn hiện ra ở phía ngoài máy, cô y tế gọi tên ông mà không nắm ngay, ông quay đầu về tiếng gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
