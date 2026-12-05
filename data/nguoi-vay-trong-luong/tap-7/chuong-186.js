@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Kha báo Du mình bắt đầu lý thuyết, chưa vận Đồng Trường. Cậu viết chuyện xin ngắt giữa câu, rồi bỏ đoạn định liên hệ ngay với cha bạn. Một buổi học không cho cậu quyền biến mọi chuyện riêng thành ví dụ. Thư chỉ hỏi Du có muốn nhận các bản đối chiếu công khai kỳ tới không. Trong sân, Miên thử nút mới dưới đèn, tới giờ thì cất dây, đi ăn. Kha khép sổ theo, nghe vòng đo nằm yên trên tay. Ngày không thêm nợ vẫn có thể để lại một điều phải sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Kha báo Du mình bắt đầu lý thuyết, chưa vận Đồng Trường. Cậu viết chuyện xin ngắt giữa câu, rồi bỏ đoạn định liên hệ ngay với cha bạn. Một buổi học không cho cậu quyền biến mọi chuyện riêng thành ví dụ. Thư chỉ hỏi Du có muốn nhận các bản đối chiếu công khai kỳ tới không. Trong sân, Miên thử nút mới dưới đèn, tới giờ thì cất dây, đi ăn. Kha khép sổ theo, nghe vòng đo nằm yên trên tay. Ngày không thêm nợ vẫn có thể để lại một điều phải sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

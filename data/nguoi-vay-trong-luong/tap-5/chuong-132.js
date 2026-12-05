@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bữa chiều, bà Dẻ thử một chút men bằng bột còn lại, chưa đủ nướng bánh nhưng thấy mặt bột nổi lỗ nhỏ. Mận ngồi cạnh, ăn kê từ chiếc bát mượn, nói mình sẽ về chuyến sớm. Xoan tính tiền bữa trong phần khách, chị trả phần theo giá chung vì đã mang tiền đi đường. Lá thư hội dân được sao trước khi giao Thuần. Trên bản giữ lại, chỗ đại diện chấp thuận bảo đảm vẫn trống. Miên không lấp nó bằng việc hai người đã ngồi cùng bếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bữa chiều, bà Dẻ thử một chút men bằng bột còn lại, chưa đủ nướng bánh nhưng thấy mặt bột nổi lỗ nhỏ. Mận ngồi cạnh, ăn kê từ chiếc bát mượn, nói mình sẽ về chuyến sớm. Xoan tính tiền bữa trong phần khách, chị trả phần theo giá chung vì đã mang tiền đi đường. Lá thư hội dân được sao trước khi giao Thuần. Trên bản giữ lại, chỗ đại diện chấp thuận bảo đảm vẫn trống. Miên không lấp nó bằng việc hai người đã ngồi cùng bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

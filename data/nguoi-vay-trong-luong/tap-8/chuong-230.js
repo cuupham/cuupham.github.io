@@ -14,3 +14,18 @@ export const CHUONG = {
     "Họ ăn khi đèn bến lên. Tay trái Kha còn rung cạnh bát, ngực vẫn cần những quãng nghỉ; vòng nợ bằng không vì hôm ấy không có phép nào của cậu. Dưới mây, một hòn đảo có tên đã xuống được bậc đầu bằng nhiều bàn tay nhận đúng phần, còn trên cao có người đang giữ neo cho những nhà chưa đi đâu. Cậu mở thư Sen đọc lại câu bác hỏi muốn ăn gì khi tới. Lần này cậu viết ngay một món, trước khi đèn cạnh bàn được hạ nhỏ để ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Họ ăn khi đèn bến lên. Tay trái Kha còn rung cạnh bát, ngực vẫn cần những quãng nghỉ; vòng nợ bằng không vì hôm ấy không có phép nào của cậu. Dưới mây, một hòn đảo có tên đã xuống được bậc đầu bằng nhiều bàn tay nhận đúng phần, còn trên cao có người đang giữ neo cho những nhà chưa đi đâu. Cậu mở thư Sen đọc lại câu bác hỏi muốn ăn gì khi tới. Lần này cậu viết ngay một món, trước khi đèn cạnh bàn được hạ nhỏ để ngủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

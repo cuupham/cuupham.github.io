@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về quãng ngắn, họ gặp người kéo xe chở đá mài. Xe nặng làm người ấy dừng ở mỗi mối sàn, hai bạn chờ tránh đường. Kha không chạm vòng đồng, không nghĩ tới việc mượn một chút tải để chứng tỏ mình vẫn hữu ích. Cậu giữ túi rau trong giới hạn được phép, nghe Miên kể chuyến sau sẽ đổi chốt tín hiệu. Dưới mây còn một sống đá cần đo; trên bàn hội đã có đủ tiền cho đúng chuyến ấy. Phần xa hơn vẫn nằm ngoài chữ ký hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường về quãng ngắn, họ gặp người kéo xe chở đá mài. Xe nặng làm người ấy dừng ở mỗi mối sàn, hai bạn chờ tránh đường. Kha không chạm vòng đồng, không nghĩ tới việc mượn một chút tải để chứng tỏ mình vẫn hữu ích. Cậu giữ túi rau trong giới hạn được phép, nghe Miên kể chuyến sau sẽ đổi chốt tín hiệu. Dưới mây còn một sống đá cần đo; trên bàn hội đã có đủ tiền cho đúng chuyến ấy. Phần xa hơn vẫn nằm ngoài chữ ký hôm nay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

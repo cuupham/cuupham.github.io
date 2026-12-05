@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đêm, giấy xuất nằm trên bàn với lịch nhận đã xác nhận. Kha đếm số ngày vận tải, Miên đếm dự phòng mưa. Bản vẽ cần đồng, cần người, cần thời gian để trở thành chân neo. Họ đóng hộp những thứ ấy theo cách có thể chia cho nhiều người cầm, chẳng còn vừa trong câu mang đồ về của ngày mới đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Giữa lô có một kiện đủ cân nhưng đệm quá mỏng, dễ làm dây gập. Miên yêu cầu mở lại trước khi niêm, chấp nhận trễ giờ nâng. Người gói than đã đổi đệm theo đề nghị xưởng, đưa phiếu để kiểm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

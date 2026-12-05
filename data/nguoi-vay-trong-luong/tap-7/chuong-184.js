@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều, Xoan khóa chiếc túi còn phân ngăn, hai người giữ chìa ký vào sổ giao. Trong sân, Dẻ hỏi có ai nhận chuyến đưa bánh mai không. Nhót nhận đúng ca của mình, Ráng đi lớp ghi giá. Kha nhìn cuộc chia việc đã có từ trước khi những bến này gặp nhau, thấy nó cần được giữ nguyên giờ ăn và giờ nghỉ. Cậu về phòng, chép tên thỏa thuận lên bìa: đối chiếu khoản thu liên bến. Chữ liên minh có thể chờ tới khi những người còn ở xa thật sự chọn nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Xoan khóa chiếc túi còn phân ngăn, hai người giữ chìa ký vào sổ giao. Trong sân, Dẻ hỏi có ai nhận chuyến đưa bánh mai không. Nhót nhận đúng ca của mình, Ráng đi lớp ghi giá. Kha nhìn cuộc chia việc đã có từ trước khi những bến này gặp nhau, thấy nó cần được giữ nguyên giờ ăn và giờ nghỉ. Cậu về phòng, chép tên thỏa thuận lên bìa: đối chiếu khoản thu liên bến. Chữ liên minh có thể chờ tới khi những người còn ở xa thật sự chọn nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

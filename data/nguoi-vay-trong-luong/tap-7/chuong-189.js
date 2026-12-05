@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều, Thoa hỏi cậu có đau ngực hay mất ngủ sau những buổi học không, ghi tiếp theo dõi thay vì nâng phép. Kha kể mình đã cáu vì không được thử lại. Bà gật, hỏi cơn cáu có khiến cậu giấu mệt không. Cậu nghĩ rồi nói sáng ấy đã định bỏ qua một quãng nghỉ để kịp giờ. Họ sửa giờ xe buổi tới. Khi về nhà cân, cậu không có thêm vạch nợ, cũng không có chứng chỉ mới. Cậu đặt lịch nghỉ lên trên tập dây, ở chỗ ngày mai phải nhìn trước khi lấy thứ bên dưới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Thoa hỏi cậu có đau ngực hay mất ngủ sau những buổi học không, ghi tiếp theo dõi thay vì nâng phép. Kha kể mình đã cáu vì không được thử lại. Bà gật, hỏi cơn cáu có khiến cậu giấu mệt không. Cậu nghĩ rồi nói sáng ấy đã định bỏ qua một quãng nghỉ để kịp giờ. Họ sửa giờ xe buổi tới. Khi về nhà cân, cậu không có thêm vạch nợ, cũng không có chứng chỉ mới. Cậu đặt lịch nghỉ lên trên tập dây, ở chỗ ngày mai phải nhìn trước khi lấy thứ bên dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

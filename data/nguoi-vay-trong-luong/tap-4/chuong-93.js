@@ -11,3 +11,18 @@ export const CHUONG = {
     "Trước tối, Miên mua một chiếc cốc men sứt để dùng trên thuyền. Kha hỏi sao chọn cái đã hỏng. Cô gõ mép cốc, bảo nó rẻ và vẫn giữ nước. Họ đem cốc về, uống mừng bằng trà loãng. Ngoài cửa, mây chảy qua sàn treo; lần đầu sau nhiều ngày, cậu nhìn nó mà không đếm ngược."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước tối, Miên mua một chiếc cốc men sứt để dùng trên thuyền. Họ đem cốc về, uống mừng bằng trà loãng. Ngoài cửa, mây chảy qua sàn treo; lần đầu sau nhiều ngày, cậu nhìn nó mà không đếm ngược.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

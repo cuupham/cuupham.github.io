@@ -13,3 +13,18 @@ export const CHUONG = {
     "Hết giờ, Kha vẫn muốn nhìn thước. Cậu nói điều ấy rồi đứng lên theo Thoa. Trầm tiễn tới cửa, hẹn sẽ gửi yêu cầu đúng ngăn, không hứa ngày tìm thấy. Trên xe về, những mái nhà treo trượt qua khe thành chắn. Kha nhớ tiếng máy trong giấc ngủ, tên Trần Bách nằm ở bìa sổ mình, và câu bị gạch của một người chết trước lúc cậu sinh. Cậu chưa biết có ai từng giống mình. Đêm ấy cậu viết cho Sen rằng mình gặp một câu khiến rất muốn hỏi tiếp, rồi để thư mở trên giá khô tới sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hết giờ, Kha vẫn muốn nhìn thước. Cậu nói điều ấy rồi đứng lên theo Thoa. Trầm tiễn tới cửa, hẹn sẽ gửi yêu cầu đúng ngăn, không hứa ngày tìm thấy. Trên xe về, những mái nhà treo trượt qua khe thành chắn. Kha nhớ tiếng máy trong giấc ngủ, tên Trần Bách nằm ở bìa sổ mình, và câu bị gạch của một người chết trước lúc cậu sinh. Cậu chưa biết có ai từng giống mình. Đêm ấy cậu viết cho Sen rằng mình gặp một câu khiến rất muốn hỏi tiếp, rồi để thư mở trên giá khô tới sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

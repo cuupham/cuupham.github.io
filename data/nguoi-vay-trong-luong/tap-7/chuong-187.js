@@ -13,3 +13,18 @@ export const CHUONG = {
     "Sáng hẹn, phiếu trả ghi cơ quan giám sát yêu cầu giữ nguyên các tập có số xác định trong lúc lập danh mục chuyển. Phạm vi chỉ những tập trong đơn, chưa đình toàn bộ kho, chưa nhận mọi khoản thu là sai. Kha đọc đủ giới hạn trước khi thở ra. Hòe đặt phiếu cạnh bản đã gửi, ghi giờ báo từng bến. Một cuốn sổ ở xa vẫn còn nguyên chỗ để hỏi không giống thắng một vụ án. Nhưng lần này, tới kỳ thư kế, họ biết mình có thể gọi đúng tên thứ cần được mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng hẹn, phiếu trả ghi cơ quan giám sát yêu cầu giữ nguyên các tập có số xác định trong lúc lập danh mục chuyển. Phạm vi chỉ những tập trong đơn, chưa đình toàn bộ kho, chưa nhận mọi khoản thu là sai. Kha đọc đủ giới hạn trước khi thở ra. Hòe đặt phiếu cạnh bản đã gửi, ghi giờ báo từng bến. Một cuốn sổ ở xa vẫn còn nguyên chỗ để hỏi không giống thắng một vụ án. Nhưng lần này, tới kỳ thư kế, họ biết mình có thể gọi đúng tên thứ cần được mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

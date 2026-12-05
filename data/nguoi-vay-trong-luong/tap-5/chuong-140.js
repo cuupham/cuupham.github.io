@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều cuối buổi lớp, mưa làm một phần vòng phấn nhòe. Hạc cho lau khô rồi đo lại, giữ sáu thước dự kiến trong bản huấn luyện chứ không coi vệt còn lại là đủ. Kha không vận hành hôm ấy. Cậu về với nợ phép bằng không và một mục sửa thao tác phải làm trước buổi tiếp. Trong sân nhà cân, Hinh chạy ra báo bà đã nướng bánh dành người sắp tới. Kha ngồi xuống nghỉ rồi mới cười, biết mình vẫn đang đi tới những điều muốn có bằng từng chặng có người ở đầu kia chịu nhìn và xác nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều cuối buổi lớp, mưa làm một phần vòng phấn nhòe. Hạc cho lau khô rồi đo lại, giữ sáu thước dự kiến trong bản huấn luyện chứ không coi vệt còn lại là đủ. Kha không vận hành hôm ấy. Cậu về với nợ phép bằng không và một mục sửa thao tác phải làm trước buổi tiếp. Trong sân nhà cân, Hinh chạy ra báo bà đã nướng bánh dành người sắp tới. Kha ngồi xuống nghỉ rồi mới cười, biết mình vẫn đang đi tới những điều muốn có bằng từng chặng có người ở đầu kia chịu nhìn và xác nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

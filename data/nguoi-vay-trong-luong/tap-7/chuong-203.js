@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên đón cậu sau ca dây, cùng ghé chỗ bán cháo. Cô kể Tụ đã tự bàn giao lối vận hàng cho đội đủ nghề, còn mình có một buổi nghỉ không phải trực thay. Kha nhìn cổ tay cô có vệt dây đỏ, hỏi món nào cô muốn ăn. Họ chọn hai bát khác nhau. Qua cửa, xe thu phí chạy về trạm trong ánh chiều, công việc thường vẫn tiếp diễn. Cậu không thấy một nước đổi trục sau buổi bàn, chỉ thấy con dấu trên dự thảo đã được yêu cầu rời khỏi chiếc bàn từng tự kiểm việc mình làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đón cậu sau ca dây, cùng ghé chỗ bán cháo. Cô kể Tụ đã tự bàn giao lối vận hàng cho đội đủ nghề, còn mình có một buổi nghỉ không phải trực thay. Kha nhìn cổ tay cô có vệt dây đỏ, hỏi món nào cô muốn ăn. Họ chọn hai bát khác nhau. Qua cửa, xe thu phí chạy về trạm trong ánh chiều, công việc thường vẫn tiếp diễn. Cậu không thấy một nước đổi trục sau buổi bàn, chỉ thấy con dấu trên dự thảo đã được yêu cầu rời khỏi chiếc bàn từng tự kiểm việc mình làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

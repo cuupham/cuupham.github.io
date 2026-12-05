@@ -13,3 +13,18 @@ export const CHUONG = {
     "Sáng tiễn, Kha ngồi ở hiên thay vì ra bến xa. Hòe giao chìa tủ cho người thay, Quế lấy đủ cước rồi hai người lên xe. Mận ở lại dọn bàn, bảo mình sẽ ghi câu hỏi tiếp nếu lần này vẫn thiếu. Cậu giúp bà đánh số trong giờ ngắn, uống nước đúng quãng. Những ô cuối bảng còn trắng khi xe mất sau đường treo. Cậu thấy khó chịu vì phải chờ, nhưng trong tủ đã có bản nguồn, ở trạm đã có người nhận, và tới chiều cậu vẫn có thể về nghỉ mà không ai mất quyền hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng tiễn, Kha ngồi ở hiên thay vì ra bến xa. Hòe giao chìa tủ cho người thay, Quế lấy đủ cước rồi hai người lên xe. Mận ở lại dọn bàn, bảo mình sẽ ghi câu hỏi tiếp nếu lần này vẫn thiếu. Cậu giúp bà đánh số trong giờ ngắn, uống nước đúng quãng. Những ô cuối bảng còn trắng khi xe mất sau đường treo. Cậu thấy khó chịu vì phải chờ, nhưng trong tủ đã có bản nguồn, ở trạm đã có người nhận, và tới chiều cậu vẫn có thể về nghỉ mà không ai mất quyền hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

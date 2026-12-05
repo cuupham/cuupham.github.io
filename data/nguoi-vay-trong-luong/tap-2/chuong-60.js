@@ -12,3 +12,18 @@ export const CHUONG = {
     "Kha mở sổ ở trang mới, đặt tên thành lên đầu. Phía dưới cậu giữ dòng sáu mươi sáu ngày và số thư đã giao. Họ đã tới nơi tiếp theo của con đường; Bãi Vành vẫn ở đầu kia, chờ những thứ đủ thật để đưa về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Xe thư mới đưa họ qua tầng mây mỏng. Thành treo ngược hiện ra trước khi Kha hiểu mình đang nhìn gì: nhà bám dưới sườn đảo, giàn cầu quay quanh bụng đá, cửa sổ sáng về phía khoảng trời sâu. Không có người đi ngược trọng lực; mọi sàn đều treo bằng kết cấu có thể nhìn thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

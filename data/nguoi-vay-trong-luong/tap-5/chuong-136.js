@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, cậu nhờ chuyển một phần tiền công còn lại sau khi giữ phí khám vào quỹ trú, ghi rõ đây là khoản góp giới hạn, không phải tiền mua quyền quyết. Xoan nhận theo mức nhóm đã thống nhất, từ chối nhận thêm khi cậu định giảm tiền đường về. Nhót trở lại, đặt địa chỉ phòng rẻ bên cạnh, yêu cầu ngày mai cùng xem thay vì chỉ chờ chủ nhà cân. Kha gật. Cơn tức ngực khiến cậu không thể đi, nhưng anh không hỏi cậu đi; anh muốn có người đọc điều khoản. Cậu nhận buổi đọc ngắn, sẽ dừng đúng lúc như đã hứa với Thoa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, cậu nhờ chuyển một phần tiền công còn lại sau khi giữ phí khám vào quỹ trú, ghi rõ đây là khoản góp giới hạn, không phải tiền mua quyền quyết. Xoan nhận theo mức nhóm đã thống nhất, từ chối nhận thêm khi cậu định giảm tiền đường về. Nhót trở lại, đặt địa chỉ phòng rẻ bên cạnh, yêu cầu ngày mai cùng xem thay vì chỉ chờ chủ nhà cân. Kha gật. Cơn tức ngực khiến cậu không thể đi, nhưng anh không hỏi cậu đi; anh muốn có người đọc điều khoản. Cậu nhận buổi đọc ngắn, sẽ dừng đúng lúc như đã hứa với Thoa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

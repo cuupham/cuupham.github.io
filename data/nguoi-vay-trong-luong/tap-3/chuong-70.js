@@ -11,3 +11,18 @@ export const CHUONG = {
     "Ra ngoài, cậu đếm lại ngày: sáu mươi mốt ngày ở Bãi Vành. Xưởng có nhiều việc phải sửa, quê nhà cũng vậy. Kha ghi hai địa chỉ và hai người phụ trách cạnh nhau. Cậu không thể đứng ở cả hai cửa; cậu có thể thôi biến mọi người thành việc chỉ mình mới được giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Họ được vào sau giờ trưa. Một cầu thang ngủ bị chắn bằng giỏ hàng, bảng ca không có lối nghỉ riêng khi vòng lên ba vạch. Người kiểm yêu cầu dọn lối ngay, phần hợp đồng đưa về xét sau. Kha phụ bê giỏ bằng sức thường khi được phân, chẳng chạm phép vào sàn đang đầy dây lạ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -11,3 +11,18 @@ export const CHUONG = {
     "Lên thuyền, Kha ôm chiếc cốc sứt mà không uống nổi nhiều. Vòng nợ bằng không vì hôm ấy chưa vận hành, nhưng ngực đau vẫn thật. Cậu nhìn bàn tay trái run quanh quai cốc, hiểu có những khoản cơ thể phải chịu không đi qua chiếc vòng nào để báo trước cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lên thuyền, Kha ôm chiếc cốc sứt mà không uống nổi nhiều. Vòng nợ bằng không vì hôm ấy chưa vận hành, nhưng ngực đau vẫn thật. Cậu nhìn bàn tay trái run quanh quai cốc, hiểu có những khoản cơ thể phải chịu không đi qua chiếc vòng nào để báo trước cho mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

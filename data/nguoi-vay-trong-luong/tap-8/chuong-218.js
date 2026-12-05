@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối tuần, danh sách sàn thử chỉ có một chủ sàn hàng đã chấp thuận có điều kiện và những người dưới thềm nhận cho dùng đúng tuyến sửa. Bản công khai ghi còn lượt đo và thiết bị chưa đủ, không có hành khách. Nhóm xin giữ ca thông tuyến hàng thiết yếu trên cao khi thử. Kha kiểm các ô tên một lần rồi ngừng. Trong chén trước mặt, hơi nước đã mỏng; cậu uống trước khi nguội hẳn, thấy việc chọn chỗ sống lớn hơn một con số cân đúng và chậm hơn bất cứ chiếc máy nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối tuần, danh sách sàn thử chỉ có một chủ sàn hàng đã chấp thuận có điều kiện và những người dưới thềm nhận cho dùng đúng tuyến sửa. Bản công khai ghi còn lượt đo và thiết bị chưa đủ, không có hành khách. Nhóm xin giữ ca thông tuyến hàng thiết yếu trên cao khi thử. Kha kiểm các ô tên một lần rồi ngừng. Trong chén trước mặt, hơi nước đã mỏng; cậu uống trước khi nguội hẳn, thấy việc chọn chỗ sống lớn hơn một con số cân đúng và chậm hơn bất cứ chiếc máy nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

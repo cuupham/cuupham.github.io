@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khuyết tới mang bản gọi đối chiếu, nghe chuyện rồi chạy tìm cơ quan quản tuyến. Kha ngồi trong cửa nhìn Miên chia nhóm tìm nước, nhóm hỏi phòng. Cô không rời mười hai người cùng lúc, chọn một người giữ bản đường khi mình đi. Trước trưa, người coi bến đóng lại bảng chỉ dẫn bằng chính chiếc đinh cong. Ông chỉ hứa tới chuông chiều. Kha viết giờ ấy bên cạnh tên ông, để lời hứa nhỏ không bị lẫn vào hai con dấu lớn đang đẩy mọi người qua lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước trưa, người coi bến đóng lại bảng chỉ dẫn bằng chính chiếc đinh cong. Ông chỉ hứa tới chuông chiều. Kha viết giờ ấy bên cạnh tên ông, để lời hứa nhỏ không bị lẫn vào hai con dấu lớn đang đẩy mọi người qua lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

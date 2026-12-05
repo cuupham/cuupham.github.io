@@ -14,3 +14,18 @@ export const CHUONG = {
     "Hòe mang thông tin cuối ngày: phiên đã nghe hết phần dự định, còn một đối chiếu về phạm vi chức trách cần trả trước khi nghị quyết. Chưa có phán quyết, cha Du được nhận câu hỏi và thời hạn bổ sung như đã thông báo. Kha nhờ chuyển lời mình nhận đủ bản công khai, không đòi Du kể khuôn mặt cha lúc phiên tan. Tối, cậu viết cho Sen vài dòng rằng hôm nay đã rời ghế đúng giờ. Cậu không thấy đó là chiến công, nhưng giữa một ngày nhiều người phải nhận phần mình đã ký, cậu cũng cần giữ lời đã nhận về thân thể mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hòe mang thông tin cuối ngày: phiên đã nghe hết phần dự định, còn một đối chiếu về phạm vi chức trách cần trả trước khi nghị quyết. Chưa có phán quyết, cha Du được nhận câu hỏi và thời hạn bổ sung như đã thông báo. Kha nhờ chuyển lời mình nhận đủ bản công khai, không đòi Du kể khuôn mặt cha lúc phiên tan. Tối, cậu viết cho Sen vài dòng rằng hôm nay đã rời ghế đúng giờ. Cậu không thấy đó là chiến công, nhưng giữa một ngày nhiều người phải nhận phần mình đã ký, cậu cũng cần giữ lời đã nhận về thân thể mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

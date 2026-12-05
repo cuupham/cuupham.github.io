@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Kha viết cho Sen địa chỉ mới và kết quả khám, ghi rõ chưa được trở lại vận phép. Bên cạnh là lịch đòi phụ lục có tên các đảo, cùng giấy hẹn kiểm sức sau khoảng theo dõi tiếp theo. Cậu chưa có Lập Trường, chưa có cách làm một khoản nợ biến mất. Ngoài sân, Miên tập cho Hinh đọc đường bằng ba mốc thật: cổng thấp, giếng vuông, mái lò. Ngày mai họ sẽ cần đi xa hơn để hỏi ai đang bị đưa vào các ô trống, nhưng đêm nay chìa khóa nằm trong tay một người đang ngủ ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Kha viết cho Sen địa chỉ mới và kết quả khám, ghi rõ chưa được trở lại vận phép. Bên cạnh là lịch đòi phụ lục có tên các đảo, cùng giấy hẹn kiểm sức sau khoảng theo dõi tiếp theo. Cậu chưa có Lập Trường, chưa có cách làm một khoản nợ biến mất. Ngoài sân, Miên tập cho Hinh đọc đường bằng ba mốc thật: cổng thấp, giếng vuông, mái lò. Ngày mai họ sẽ cần đi xa hơn để hỏi ai đang bị đưa vào các ô trống, nhưng đêm nay chìa khóa nằm trong tay một người đang ngủ ở đây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

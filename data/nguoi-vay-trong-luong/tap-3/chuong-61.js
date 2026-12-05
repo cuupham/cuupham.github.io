@@ -11,3 +11,18 @@ export const CHUONG = {
     "Cuối buổi, Cẩn cho Kha lịch dự thính lớp ba điểm cố định. Giấy Chuyển Tải không miễn bài nền, cuộc đấu định chuẩn cũng có hạng chỉ dùng cân thường. Kha nhận hai tờ khác nhau, cất vào hai ngăn. Ra cửa, cậu thấy đoàn thợ đêm đang đợi bàn tranh chấp mở, trên vai vẫn mang đai cát chưa tháo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tiếp hồ sơ sáng hôm sau tên Cẩn, thợ định chuẩn của hội. Bà đặt bản vẽ Bãi Vành lên bàn kính, phía dưới là mây chạy qua giàn nhà. Kha phải nhìn mép bàn một lúc mới thôi cảm giác giấy sắp rơi. Miên kê hộp dụng cụ xuống sàn, chọn ghế không che lối thoát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

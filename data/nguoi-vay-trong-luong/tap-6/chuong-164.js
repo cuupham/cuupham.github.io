@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều về, Kha viết Sen rằng chưa tìm được lý do của hai đời, máy chỉ giữ lời từng được ghi. Cậu vẫn nhớ nhà xưởng và không cần giấu bác điều đó để được gọi là cháu. Cuối thư cậu kể lần thử đầu kim mô hình, ghi đúng giới hạn cùng nợ đã trả, để bác khỏi tưởng chuyện hồ sơ làm bệnh và nghề biến mất. Ngoài kia mây kín lối tây, xe thư phải chờ sáng. Cậu niêm phong rồi đi ăn, để lá thư đợi bằng thời gian của đường thật thay vì gửi nó theo một cánh cửa chỉ tồn tại trong mong muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều về, Kha viết Sen rằng chưa tìm được lý do của hai đời, máy chỉ giữ lời từng được ghi. Cậu vẫn nhớ nhà xưởng và không cần giấu bác điều đó để được gọi là cháu. Cuối thư cậu kể lần thử đầu kim mô hình, ghi đúng giới hạn cùng nợ đã trả, để bác khỏi tưởng chuyện hồ sơ làm bệnh và nghề biến mất. Ngoài kia mây kín lối tây, xe thư phải chờ sáng. Cậu niêm phong rồi đi ăn, để lá thư đợi bằng thời gian của đường thật thay vì gửi nó theo một cánh cửa chỉ tồn tại trong mong muốn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

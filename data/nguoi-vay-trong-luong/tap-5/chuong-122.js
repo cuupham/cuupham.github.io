@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối buổi, Miên tìm được hai giường ở gian sau hiệu giặt, đổi bằng công sửa dây phơi và tiền thuê theo tuần. Chủ hiệu yêu cầu kiểm bệnh sốt trước khi nhận cháu bà Dẻ, Thoa sẽ làm việc ấy. Kha nghe cô kể cái thang, dùng đầu bút vẽ hai mươi bảy vạch rồi dừng. Cậu chưa từng thấy chỗ ở ấy mà đã hiểu vì sao không thể ghi một địa chỉ duy nhất cho cả đoàn. Miên cất bản đồ vào túi, chuẩn bị đưa mọi người đi bằng hai đường có người đón."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối buổi, Miên tìm được hai giường ở gian sau hiệu giặt, đổi bằng công sửa dây phơi và tiền thuê theo tuần. Chủ hiệu yêu cầu kiểm bệnh sốt trước khi nhận cháu bà Dẻ, Thoa sẽ làm việc ấy. Kha nghe cô kể cái thang, dùng đầu bút vẽ hai mươi bảy vạch rồi dừng. Cậu chưa từng thấy chỗ ở ấy mà đã hiểu vì sao không thể ghi một địa chỉ duy nhất cho cả đoàn. Miên cất bản đồ vào túi, chuẩn bị đưa mọi người đi bằng hai đường có người đón.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

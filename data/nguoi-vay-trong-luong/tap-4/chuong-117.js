@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Miên trải bản đồ các bến có thể nhận dài hơn. Những đường cô từng vẽ cho hàng giờ phải có bữa và chỗ ngủ của người. Kha đưa đèn tới, ngồi cạnh đủ lâu để giữ giấy khỏi cuộn. Chuyến đi sâu đã bắt đầu đi ngược lên bằng những người chưa biết tối thứ ba mình sẽ nằm đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Miên trải bản đồ các bến có thể nhận dài hơn. Những đường cô từng vẽ cho hàng giờ phải có bữa và chỗ ngủ của người. Kha đưa đèn tới, ngồi cạnh đủ lâu để giữ giấy khỏi cuộn. Chuyến đi sâu đã bắt đầu đi ngược lên bằng những người chưa biết tối thứ ba mình sẽ nằm đâu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, cậu viết ở trang việc mình: bốn hàng đã đối chiếu, hàng cuối Hòe mở mới, giữ dấu chưa xong. Phía dưới không có lời truy điệu. Cậu dành thư riêng kể Sen mình đã khó chịu vì vị trí bình mực đổi, thấy buồn cười và hổ thẹn lúc viết. Bác chưa thể đáp ngay. Miên nghe, bảo cô cũng vừa suýt gọi tên Trầm khi muốn hỏi giờ quầy. Kha ngồi im, để một thói quen đau được nói ra mà không cần được sửa khỏi bằng một phương pháp trong buổi tối ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cậu viết ở trang việc mình: bốn hàng đã đối chiếu, hàng cuối Hòe mở mới, giữ dấu chưa xong. Phía dưới không có lời truy điệu. Cậu dành thư riêng kể Sen mình đã khó chịu vì vị trí bình mực đổi, thấy buồn cười và hổ thẹn lúc viết. Bác chưa thể đáp ngay. Miên nghe, bảo cô cũng vừa suýt gọi tên Trầm khi muốn hỏi giờ quầy. Kha ngồi im, để một thói quen đau được nói ra mà không cần được sửa khỏi bằng một phương pháp trong buổi tối ấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

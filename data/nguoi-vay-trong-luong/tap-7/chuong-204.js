@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi đèn hiên bật, cậu ra ngồi cùng Miên một lát theo quãng đi ngắn được phép. Cô đặt miếng giấy gói lên đầu gối, chia bánh. Ngoài bến có người đang đọc lại từng dòng bên bảng; số người ấy không thấy được từ đây. Kha thôi cố đo kết quả bằng tiếng ồn. Cậu đã biết một lệnh có tên bị bác, một đường kiểm được mở, và ngày mai Du phải ngồi nhìn cha trả lời. Ba việc ấy cùng tồn tại trong gió lạnh, không việc nào đủ làm phần còn lại nhẹ ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi đèn hiên bật, cậu ra ngồi cùng Miên một lát theo quãng đi ngắn được phép. Cô đặt miếng giấy gói lên đầu gối, chia bánh. Ngoài bến có người đang đọc lại từng dòng bên bảng; số người ấy không thấy được từ đây. Kha thôi cố đo kết quả bằng tiếng ồn. Cậu đã biết một lệnh có tên bị bác, một đường kiểm được mở, và ngày mai Du phải ngồi nhìn cha trả lời. Ba việc ấy cùng tồn tại trong gió lạnh, không việc nào đủ làm phần còn lại nhẹ ngay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

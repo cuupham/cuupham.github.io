@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, giấy gọi đối chiếu các đảo cùng mạng được đưa tới, kèm hai yêu cầu trái nhau từ Nha Cân. Kha chưa ký một phương án trả nợ nào. Cậu nhìn Miên buộc bảng đường cho người tạm trú rồi đóng hộp mẫu. Phía sau lưng họ, cước đã có nguồn; phía trước, người giữ những cuốn sổ bắt đầu tranh quyền quyết ai phải mang nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, giấy gọi đối chiếu các đảo cùng mạng được đưa tới, kèm hai yêu cầu trái nhau từ Nha Cân. Kha chưa ký một phương án trả nợ nào. Cậu nhìn Miên buộc bảng đường cho người tạm trú rồi đóng hộp mẫu. Phía sau lưng họ, cước đã có nguồn; phía trước, người giữ những cuốn sổ bắt đầu tranh quyền quyết ai phải mang nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

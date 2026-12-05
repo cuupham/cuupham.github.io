@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên buộc sợi đay lên móc áo ở phòng mình. Kha hỏi vì sao không buộc vào bản đồ. Cô nói sợ lần sau nhìn thấy lại tưởng đứa bé đã chọn chỗ sống. Cậu hiểu, trả cô cây bút còn giữ từ hôm trước. Trên bàn, sáu ô nhà có tên thật và những khoảng chưa được phép biết. Tờ giấy dày thêm, hòn đảo vẫn còn ở trên cao, sáng hôm sau người phơi giỏ vẫn có gió cũ chạy qua sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên buộc sợi đay lên móc áo ở phòng mình. Kha hỏi vì sao không buộc vào bản đồ. Cô nói sợ lần sau nhìn thấy lại tưởng đứa bé đã chọn chỗ sống. Cậu hiểu, trả cô cây bút còn giữ từ hôm trước. Trên bàn, sáu ô nhà có tên thật và những khoảng chưa được phép biết. Tờ giấy dày thêm, hòn đảo vẫn còn ở trên cao, sáng hôm sau người phơi giỏ vẫn có gió cũ chạy qua sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Về nhà cân, cậu ăn nửa bát rồi nghỉ, không mở máy ở đâu để tìm tiếng khác thay. Sen gửi hồi âm, đã nhận tin và sẽ chờ thư tiếp, không lên vội khi Kha chưa muốn thêm khách. Bác kể rõ mình buồn vì chưa gặp ông, không giả vờ biết ông qua vài chữ. Kha đọc tới cuối, thấy nỗi buồn của một người có thể được nhận mà không cần ai cùng mất đúng một điều. Cậu cất tờ địa chỉ trong ngăn riêng, ngoài bìa chỉ ghi tên Trầm, chưa biết bao giờ mình nhìn nét chữ quen thuộc ấy mà thôi chờ lời tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà cân, cậu ăn nửa bát rồi nghỉ, không mở máy ở đâu để tìm tiếng khác thay. Sen gửi hồi âm, đã nhận tin và sẽ chờ thư tiếp, không lên vội khi Kha chưa muốn thêm khách. Bác kể rõ mình buồn vì chưa gặp ông, không giả vờ biết ông qua vài chữ. Kha đọc tới cuối, thấy nỗi buồn của một người có thể được nhận mà không cần ai cùng mất đúng một điều. Cậu cất tờ địa chỉ trong ngăn riêng, ngoài bìa chỉ ghi tên Trầm, chưa biết bao giờ mình nhìn nét chữ quen thuộc ấy mà thôi chờ lời tiếp theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

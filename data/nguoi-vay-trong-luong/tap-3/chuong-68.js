@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Du được nhận tiếp việc chép, lịch quay lại trình diện vẫn giữ. Anh đặt giấy hẹn cạnh lịch học của Kha. Hai người có những cuộc kiểm khác nhau vào cùng tuần, không ai lấy chuyện mình làm đúng hôm qua để bỏ lượt hôm tới. Dưới giàn, tiếng búa đêm vẫn vang từ xưởng Vực."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vực tới muộn, mang giấy khám gấp trong mũ. Anh đồng ý dùng tên trước người xét, muốn bản ngoài sân chỉ để mã. Kha đưa tờ chọn phạm vi cho anh đọc, không giục ký ở câu dễ nhất. Miên mua nước rồi ra xa, để người tư vấn giải thích điều khoản không có ánh mắt cả nhóm chờ đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

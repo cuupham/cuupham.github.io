@@ -11,3 +11,18 @@ export const CHUONG = {
     "Ngồi ngoài mái, cậu nhìn người bán chuyển từng giỏ sang lối an toàn. Thành treo chẳng cần đảo ngược trọng lực để làm người ta sợ: một chốt dịch khỏi dấu cũng đủ. Cậu nhấm bánh khô, thấy công mới học hôm nay có ích chính vì nó nhỏ hơn việc cả đội thợ đang giữ quanh mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một quầy hàng tầng thấp báo sàn võng sau khi kho bên cạnh chuyển kiện. Hội cử Hạc cùng tổ kết cấu tới, Kha đi vai học việc đã đăng ký. Chợ vẫn đông, người bán muốn giữ khách tới hết buổi. Miên đo được chốt cơ trượt, yêu cầu rào đoạn chịu lực trước khi ai đặt đồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

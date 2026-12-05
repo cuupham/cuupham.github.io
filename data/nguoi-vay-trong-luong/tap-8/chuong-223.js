@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối tháng khảo sát, bản kết luận chỉ mở được một cửa: thân đá và nền mới có thể xét thiết kế trong giới hạn đã đo, với quan trắc khe và nước tiếp tục. Không ai gọi đó là đất chắc mãi mãi. Kha cất thẻ mẫu sai vào túi lỗi, sờ cạnh giấy đã mòn vì nhiều người xem. Dưới ánh đèn, dấu chỉ chiều mới nổi hẳn trên nét cũ. Nó không đẹp như một bản sạch, nhưng người tới sau biết phải cầm hòn đá theo mặt nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối tháng khảo sát, bản kết luận chỉ mở được một cửa: thân đá và nền mới có thể xét thiết kế trong giới hạn đã đo, với quan trắc khe và nước tiếp tục. Không ai gọi đó là đất chắc mãi mãi. Kha cất thẻ mẫu sai vào túi lỗi, sờ cạnh giấy đã mòn vì nhiều người xem. Dưới ánh đèn, dấu chỉ chiều mới nổi hẳn trên nét cũ. Nó không đẹp như một bản sạch, nhưng người tới sau biết phải cầm hòn đá theo mặt nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

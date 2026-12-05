@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Hinh hỏi những tiếng nói có say xe không. Kha bảo hộp cần được giữ khỏi xóc, còn tiếng không biết mình đang đi. Nó nghĩ lâu rồi hỏi người muốn nghe có biết không. Cậu đáp có, đang được báo từng chặng. Bà Dẻ kéo nó về đếm khuôn, Kha ngồi lại nhìn thư Trầm. Mỗi hộp có nơi nhận, mỗi người cũng cần có ai biết giờ về. Cậu viết thêm một câu hỏi nhỏ cho buổi sau: khi hết ca ai sẽ báo Nếp đã được nghỉ, thay vì chỉ báo hộp cuối đã tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Hinh hỏi những tiếng nói có say xe không. Kha bảo hộp cần được giữ khỏi xóc, còn tiếng không biết mình đang đi. Nó nghĩ lâu rồi hỏi người muốn nghe có biết không. Cậu đáp có, đang được báo từng chặng. Bà Dẻ kéo nó về đếm khuôn, Kha ngồi lại nhìn thư Trầm. Mỗi hộp có nơi nhận, mỗi người cũng cần có ai biết giờ về. Cậu viết thêm một câu hỏi nhỏ cho buổi sau: khi hết ca ai sẽ báo Nếp đã được nghỉ, thay vì chỉ báo hộp cuối đã tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

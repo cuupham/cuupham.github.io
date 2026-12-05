@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, bàn tiếp nhận báo Vực được khám và đang nghỉ một ca theo chỉ định. Phần lương còn chờ đối chiếu. Kha cất tin vào sổ, không gọi một ca nghỉ là thoát xưởng. Cậu tháo túi cát khi vòng về không, lau vai, rồi ngồi chờ tay bớt run trước khi mở dụng cụ lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở lượt thực tập tiếp, Hạc giao Kha ba điểm đã bắt chốt và một cân đá. Cậu chỉ làm hai điểm như giấy cũ, điểm thứ ba để đo tải nền. Sau hai hơi, tải trả nằm gọn trong hõm chặn. Vòng nợ hiện vệt mảnh, đủ để buổi sáng còn lại phải có lịch trả riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

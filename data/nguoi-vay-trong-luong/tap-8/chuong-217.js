@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi ngủ, cậu chép câu hỏi cuối: ai có quyền gọi thử lại sau khi đã dừng. Hạc nhận trả lời vào bản công việc sáng mai; phải có người phụ trách kiểm đủ điều kiện và mọi người nhận phần của mình, người đã gọi dừng không bị buộc rút lời để máy chạy tiếp. Cậu đóng sổ. Ngoài sân, hàm hãm đứng yên trên khay, tháo khỏi tải qua đêm. Nó không giữ một lời hứa nào, chỉ giữ được vật đã được thử đúng cách trong buổi hôm ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, cậu chép câu hỏi cuối: ai có quyền gọi thử lại sau khi đã dừng. Hạc nhận trả lời vào bản công việc sáng mai; phải có người phụ trách kiểm đủ điều kiện và mọi người nhận phần của mình, người đã gọi dừng không bị buộc rút lời để máy chạy tiếp. Cậu đóng sổ. Ngoài sân, hàm hãm đứng yên trên khay, tháo khỏi tải qua đêm. Nó không giữ một lời hứa nào, chỉ giữ được vật đã được thử đúng cách trong buổi hôm ấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, vòng của Kha còn nợ nhỏ, tay không tê hơn hôm trước. Cậu trả chậm, nhận thư Du từ chuyến thuyền quay xuống. Buổi xét của anh đã diễn ra, quyết định còn chờ. Kha viết trả rằng mình vừa học cách chờ một người khác ngắt xong mới bắt đầu; thư nghe như chuyện nghề, nhưng có cả điều cậu muốn kể bạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, vòng của Kha còn nợ nhỏ, tay không tê hơn hôm trước. Cậu trả chậm, nhận thư Du từ chuyến thuyền quay xuống. Kha viết trả rằng mình vừa học cách chờ một người khác ngắt xong mới bắt đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
