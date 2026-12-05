@@ -141,6 +141,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 137–141, chương 161–165",
       "suKien": "Bếp đòi rổ cho mượn riêng sau chuyến; nhóm mua Đông thuê chuyển cất, tách túi rách và đậu rơi, nhận công thêm vì trả trễ. Lượt trả rổ riêng hoàn tất chiều ngày 140, chủ rổ nhận và dùng lại; tin tới trạm ngày 141. Phần đậu bị giữ chưa có kết luận, không xác lập lỗi đóng hàng cũ hay lịch tuyến ngược."
+    },
+    {
+      "moc": "Ngày 142–146, chương 166–170",
+      "suKien": "Quỹ hỏi đề nghị nhân lực mới; Nghi bỏ phương án đặt đầu mối tuyến thường trực tại Tây khi không có người nhận. Duyên giữ ca kỹ thuật, Tuân giữ điều phối tại từng việc; đề nghị không giữ vai trò chờ chiến lược được gửi quỹ xét, chưa có quyết định rút trạm. Kỳ rà ngày 146 giữ nguyên nợ nước, đình chỉ và giới hạn nguồn; rà việc riêng tiếp ngày 156, câu hỏi cả mùa vẫn xét ở chương 180."
     }
   ],
   "quanHe": [
@@ -1279,6 +1283,36 @@ export const STORY_INFO = {
         "id": "chuong-165",
         "soChuong": 165,
         "tieuDe": "Đáy rổ đặt lại trên bàn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Hai việc trên một ghế",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Lúc bàn tay không còn rảnh",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Một đầu mối không dọn về trạm",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Dòng xin không giữ chỗ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Những việc không đi cùng một dấu khép",
         "arc": "arc-06"
       }
     ]
