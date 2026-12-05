@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cô khép cửa khi tiếng xe cuối đã xa, để khe nhỏ cho gió mát. Tờ lịch đội không còn trên bàn, chỉ có lịch riêng cùng đề cương chưa trả lời, ngày đọc quy chế và buổi gửi thư. Xa hơn còn những quyết định nền chung phải đi đủ đường của chúng. Miên đặt quả chặn đồng lên mép giấy may, sức nặng quen nằm yên dưới tay. Cô tắt đèn sau khi dọn bát, bước vào căn phòng mình sẽ thức dậy ngày mai, nghe nền đá vững dưới chân và tiếng lá khẽ chạm thành chậu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô khép cửa khi tiếng xe cuối đã xa, để khe nhỏ cho gió mát. Tờ lịch đội không còn trên bàn, chỉ có lịch riêng cùng đề cương chưa trả lời, ngày đọc quy chế và buổi gửi thư. Xa hơn còn những quyết định nền chung phải đi đủ đường của chúng. Miên đặt quả chặn đồng lên mép giấy may, sức nặng quen nằm yên dưới tay. Cô tắt đèn sau khi dọn bát, bước vào căn phòng mình sẽ thức dậy ngày mai, nghe nền đá vững dưới chân và tiếng lá khẽ chạm thành chậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
