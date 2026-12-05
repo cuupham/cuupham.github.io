@@ -153,6 +153,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 152–156, chương 176–180",
       "suKien": "Quỹ nhận tài sản cùng hồ sơ trong phạm vi Tây, ban quyết định hiệu lực ngày 153 rút Bờ Tây khỏi danh sách trạm chờ chiến lược và không tiếp ca chờ ấy. Máy giữ tại chỗ, không tháo hay cấp vận hành; Duyên kết ca bàn giao có trả công. Đông nhận thông báo mất vai trò chờ, không có thỏa thuận bù. Tuyến dân sự giữ cách nhận từng việc, cha con có buổi riêng; kỳ rà ngày 156 khép tập 6 với nợ nước và câu hỏi cả mùa còn mở."
+    },
+    {
+      "moc": "Ngày 157–166, chương 181–190",
+      "suKien": "Bể phụ chuẩn bị sửa một ngăn nên giảm dung tích dùng được, yêu cầu phương án trả khoản nước thử còn thiếu. Quỹ cấp riêng một phần; Nghi mua thêm bằng công đọc nguồn có giới hạn. Đầu nối rịn phải thay, chuyến lùi rồi giao thực ngày 162, số dư giảm theo lượng nhận. Bên bể thu xếp sửa theo lịch mới nhưng bỏ một lượt dùng sau sửa; chưa xác nhận ngăn trở lại. Rà ngày 166 giữ khoản thiếu và các nghĩa vụ độc lập, không có chuyến tiếp, mở máy hay đổi quyền mùa."
     }
   ],
   "quanHe": [
@@ -1382,6 +1386,73 @@ export const STORY_INFO = {
         "soChuong": 180,
         "tieuDe": "Một dòng đã có thể viết ở thì đã mất",
         "arc": "arc-06"
+      }
+    ]
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Nước vay của ngày mai",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Phần bể phải để trống",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Một phần tiền có nơi đến",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Giá nước ở đầu bể",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Vòng đệm chưa kín",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Khoản công không mua lời bảo đảm",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Chỗ đứng của người nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Lượng qua đầu nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Bữa ăn sau công việc của chị",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Một lượt bị bỏ khỏi lịch",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Số dư sau một chuyến thật",
+        "arc": "arc-07"
       }
     ]
   }
