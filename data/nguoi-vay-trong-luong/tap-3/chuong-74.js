@@ -11,3 +11,18 @@ export const CHUONG = {
     "Cuối buổi, Vực chọn điểm chỉ phần đã đọc và nhận bản sao trong ống khô. Kha mang thước về, thấy vết móng mình hằn ở cạnh. Cậu đã ngồi yên khá lâu chỉ giữ một trang giấy, việc nhỏ đủ để người khác không phải dùng bàn tay đau níu nó trong khi kể điều khó nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vực tới bàn tranh chấp với băng quanh ngón cái. Anh có thể cầm thìa, không đủ sức giữ bút lâu. Người thư ký đẩy tờ nhận trợ giúp sang, bảo cứ điểm chỉ. Kha được nhờ đặt thước giữ giấy, làm đúng việc ấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

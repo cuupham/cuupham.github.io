@@ -11,3 +11,18 @@ export const CHUONG = {
     "Trên đường trọ, Miên hỏi cậu thấy thế nào. Kha đáp khó hơn hình vẽ rất nhiều, bàn tay vẫn đủ ấm để tự cầm bát. Cô chia phần canh, kể đã tìm được giá chân neo theo kích cỡ dự phòng. Họ có thêm một phương án mua, chưa có lý do nào để quên ăn trước lúc tính tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạc chỉ cho Kha lớp thứ hai sau khi kiểm tay và sổ hồi phục. Ba điểm hôm nay cùng tham gia một đường phân tải đã vẽ trước. Vật nguồn một cân, hai vật nhận cố định sát sàn, tổng tải phải giữ nguyên. Người dạy ngồi ngay tay ngắt, một thợ khác đọc số độc lập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

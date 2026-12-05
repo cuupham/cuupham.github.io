@@ -11,3 +11,18 @@ export const CHUONG = {
     "Ở cầu ngoài, Miên nói cô cũng đã không nhìn ra mặt sau thiếu. Kha định nhận hết, rồi để cô ký phần chuẩn bị của mình. Họ chia chiếc bánh còn lại bằng dao nhỏ. Không ai hứa vòng cuối sẽ thắng; họ cùng biết bản hướng dẫn bây giờ đỡ làm người khác đứng nhầm hơn hôm qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vòng hai đấu định chuẩn yêu cầu các bàn dựng phương pháp cho người khác lặp lại. Một thợ lạ nhận bản hướng dẫn, nhìn ký hiệu chốt rồi đặt nó ngược. Người coi đã giơ tay ngăn khi Kha sắp nhắc. Bản vẽ của cậu chỉ thể hiện chốt từ một phía.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -11,3 +11,18 @@ export const CHUONG = {
     "Kha qua vòng với điểm vừa đủ, thấp nhất ở tốc độ. Người đã đo nhanh lúc đầu tới xin xem cách đổi đĩa, đổi lại chỉ cậu cách kẻ khoảng sai số gọn hơn. Trên đường về, cậu mang tờ giấy có nhiều gạch sửa, thích nó hơn một tấm bảng sạch mà không biết quả chuẩn nào đã đỡ số mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bộ cuối xác nhận khoảng thứ nhất. Kha nộp cả kết luận lẫn yêu cầu cách ly bộ lệch, không đoán ai làm nó thiếu. Người phụ trách mở hộp đối chiếu trước các bàn. Một chốt bên trong lỏng do vận chuyển; chưa có gian lận, nhưng những kết quả dùng bộ ấy phải được xem lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
