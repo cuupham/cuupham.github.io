@@ -48,3 +48,18 @@ export const CHUONG = {
     "Khoảng trắng ấy, hắn muốn dành cho lời người đang sống tự nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một trang rời được nâng khỏi khối tro bằng hai tấm ván mỏng, trên đó có cột ngày và những con số cách nhau bảy ngày: bột dẫn oán sáu cân, nước trong hai vò, kê xay nửa cân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
