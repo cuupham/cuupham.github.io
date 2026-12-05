@@ -34,3 +34,18 @@ export const CHUONG = {
     "Hắn đọc lại bản về đường đối âm dưới ánh sáng bình thường. Không có giọng cha hiện lên giúp hắn quyết định, không có lời hứa sức mạnh khác chờ phía sau. Ngoài sân, người ta đang cưa gỗ làm tay quay cho ngày tháo tên. Hắn để giấy cạnh giường, đặt tay lành lên cán tre và nói ngày mai sẽ tới nhìn đường ấy bằng mắt mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ấn chấp pháp được đưa tới bàn trực ngoài điện, chiếc hộp mở trước Ngô Thận, vật nhỏ nằm trên vải trắng, một góc mẻ đúng dấu trên lệnh cửa đông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
