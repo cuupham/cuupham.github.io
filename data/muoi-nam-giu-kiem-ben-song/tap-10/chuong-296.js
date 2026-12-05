@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lộc cất đồng tiền làm ngăn kéo vào phần chi đã định. Ông vẫn sợ hết kỳ mái khô, vẫn muốn một việc được trả khá. Khi đêm xuống, mặt bàn không có chuôi mẫu; chỉ còn bụi bào của một món người nhận đã tự mở, tự đóng, rồi mang về dùng mà không phải tin vào tên của vua nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch296.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm bảy mươi bốn, Lộc đẩy chiếc ngăn kéo vào rồi rút ra lần nữa, mép gỗ còn cạ, khách sẽ tới nhận trước khi hết buổi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch296-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vạn ghi yêu cầu giá trong lượt còn lại. Ngoài bến có người mài kéo, tiếng đá rít lên rồi tắt lúc đổi chân. Lưu chợt muốn hỏi người thợ ăn trưa chưa, nhưng không nhờ ai chạy đi vì một ý nghĩ vừa thoáng. Cậu giữ lại câu hỏi ấy cho người thật sự làm lượt tiếp, cùng với tiền công phải có trước khi họ mở một trang nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch292.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm sáu mươi mốt, mực nâu tụ thành một chấm ở mép số việc, người giữ sổ chế tác xoay đèn để bóng tay mình rời khỏi trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch292-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
