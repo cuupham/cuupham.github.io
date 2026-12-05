@@ -340,7 +340,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "nghe-radio-buoi-sang",
-    "title": "Nghe radio buổi sáng: chọn kênh tin tức, nhạc hay giao thông?",
+    "title": "Radio buổi sáng: chọn kênh tin tức, nhạc hay giao thông?",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
     "excerpt": "Chọn bản tin ngắn để nắm tin đầu ngày, kênh nhạc khi chuẩn bị ra cửa và kênh địa phương nếu cần nghe tình hình giao thông.",
@@ -1030,16 +1030,16 @@ export const ARTICLES_DEC_02 = [
       "<p>Bật hẹn giờ 15 phút để dọn mặt bàn và chừa một khoảng trống ngay trước chỗ ngồi. Nhấc đồ rời ra để phân loại, chỉ đặt lại món dùng hằng ngày rồi gom dây về mép sau. Cuối tuần, lặp lại lượt dọn này để trả đồ về đúng chỗ.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, bàn làm việc nhìn chéo từ bên hông, sổ và bút cạnh bàn phím, khoảng trống phía trước và dây màn hình được gom sát mép sau, không chữ và không logo\"><figcaption>Đồ dùng hằng ngày trong tầm tay, dây đi sát mép sau.</figcaption></figure>",
       "<h2>Dọn và phân loại đồ</h2>",
-      "<p>Dành ba phút đầu để chuyển đồ rời sang một ghế trống hoặc một mặt phẳng bên cạnh. Nhấc bàn phím lên lau chỗ bên dưới, rồi lau quanh chân màn hình. Trong năm phút tiếp theo, chia đồ thành ba nhóm và đặt lại những món dùng hằng ngày.</p>",
+      "<p>Trước hết, chuyển đồ rời sang một ghế trống hoặc một mặt phẳng bên cạnh. Nhấc bàn phím lên lau chỗ bên dưới, rồi lau quanh chân màn hình. Tiếp theo, chia đồ thành ba nhóm và đặt lại những món dùng hằng ngày.</p>",
       "<ul><li>Giữ trên bàn những món bạn dùng mỗi ngày.</li><li>Cất đồ dự phòng vào ngăn kéo và gom đồ thuộc phòng khác vào một khay để mang đi sau.</li><li>Bỏ giấy nháp đã kiểm tra và những món đã hết công dụng. Để riêng giấy có thông tin cá nhân cần hủy.</li></ul>",
       "<h2>Đồ hằng ngày trong tầm tay</h2>",
       "<p>Khi đặt đồ trở lại, hãy ngồi vào ghế và thử với tay lấy món bạn dùng nhiều nhất. Đặt sổ và bút ở phía tay thuận nếu bạn thường ghi chép. Chừa khoảng trống trước mặt đủ để mở sổ hoặc đặt tài liệu đang xem.</p>",
       "<p>Giấy cần xử lý có thể nằm chung trong một bìa mỏng ở góc bàn hoặc ngăn trên cùng. Nếu một món ít dùng cứ quay lại mặt bàn, hãy tìm cho nó một chỗ cất gần nơi bạn thật sự dùng đến.</p>",
       "<h2>Gom dây về mép sau</h2>",
-      "<p>Dành bốn phút cho những sợi dây đang vướng tay hoặc chạm chân. Cất dây dự phòng, rồi đưa dây màn hình về mép sau bàn. Để đầu dây sạc hay dùng ở cạnh bàn, nơi bạn có thể lấy ngay khi cần.</p>",
+      "<p>Xử lý những sợi dây đang vướng tay hoặc chạm chân. Cất dây dự phòng, rồi đưa dây màn hình về mép sau bàn. Để đầu dây sạc hay dùng ở cạnh bàn, nơi bạn có thể lấy ngay khi cần.</p>",
       "<ul><li>Dùng dây buộc dán để gom lỏng các dây tín hiệu đi cùng hướng. Chừa một đoạn chùng ở đầu cắm.</li><li>Kẹp đầu dây sạc ở cạnh bàn để dây khỏi tuột xuống sàn.</li><li>Nếu bàn đã có khay đi dây bên dưới, đưa phần dư của dây màn hình vào khay.</li></ul>",
       "<h2>Lịch dọn 15 phút mỗi tuần</h2>",
-      "<p>Chọn một mốc dễ nhớ, chẳng hạn trước khi rời bàn chiều thứ Sáu. Bật hẹn giờ và lặp lại các bước dưới đây. Dùng ba phút cuối để mang đồ đã gom về chỗ cất và chuẩn bị mặt bàn cho buổi làm việc kế tiếp.</p>",
+      "<p>Chọn một mốc dễ nhớ, chẳng hạn trước khi rời bàn chiều thứ Sáu. Bật hẹn giờ và lặp lại các bước dưới đây. Cuối lượt dọn, mang đồ đã gom về chỗ cất và chuẩn bị mặt bàn cho buổi làm việc kế tiếp.</p>",
       "<ol><li>3 phút dọn đồ rời và lau mặt bàn.</li><li>5 phút phân loại và đặt đồ dùng hằng ngày trở lại.</li><li>4 phút chỉnh những dây bị xô lệch hoặc hay vướng.</li><li>3 phút trả đồ về chỗ cất và dọn phần cần bỏ.</li></ol>",
       "<h2>Thử ngay cuối buổi</h2>",
       "<p>Hôm nay, hãy thử một lượt và xem chỗ đặt sổ, bút có thuận tay khi bạn ngồi xuống làm việc. Khi muốn sắp xếp cả thời gian làm việc, bạn có thể đọc thêm <a href=\"/bai-viet/bai-viet.html?bai=lam-viec-tap-trung\">hướng dẫn làm việc tập trung</a>.</p>"
@@ -1384,7 +1384,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "tim-truyen-theo-the-loai",
-    "title": "Tìm truyện theo thể loại trên Tobirift",
+    "title": "Cách tìm truyện theo thể loại trên Tobirift",
     "date": "2026-12-02",
     "category": "Hướng dẫn dùng web",
     "excerpt": "Kho truyện Tobirift có ô tìm theo tên và bộ lọc trạng thái. Muốn tìm theo thể loại, hãy xem nhãn dưới tên truyện hoặc tra danh sách trong bài.",
@@ -1400,7 +1400,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Tìm nhãn thể loại</h2>",
       "<p>Để xem đủ các thẻ, hãy xóa từ khóa trong ô tìm và chọn “Tất cả trạng thái”. Khi lướt danh sách, nhìn ngay dưới tên trên mỗi thẻ để tìm nhãn bạn muốn. Nếu đang tìm truyện tiên hiệp, hãy dò nhãn “Tiên hiệp” ở vị trí đó.</p>",
       "<h2>Đọc dòng thông tin trên thẻ</h2>",
-      `<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi ${STORY_OVERVIEW.volumesByStory['tien-hiep-huyen-huyen']} tập với ${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']} chương có nội dung. Sau cụm “Cập nhật khung” là ngày 02/12/2026 trên thẻ này.</p>`,
+      `<p>Nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi ${STORY_OVERVIEW.volumesByStory['tien-hiep-huyen-huyen']} tập với ${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']} chương có nội dung.</p>`,
       `<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có ${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']} và ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>`,
       "<h2>Tra truyện theo thể loại</h2>",
       `<p>Kho có ${STORY_OVERVIEW.storyCount} truyện thuộc ${STORY_OVERVIEW.genreCount} thể loại, với tổng cộng ${STORY_OVERVIEW.chapterTotal} chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng bên dưới rồi bấm vào tên truyện để mở trang chi tiết.</p>`,
@@ -1430,7 +1430,6 @@ export const ARTICLES_DEC_02 = [
       "<h2>Món ghép nhanh buổi sáng</h2>",
       "<p>Nếu ăn ở nhà, một tô sữa chua Hy Lạp trộn trái cây và granola có thể chuẩn bị trong khoảng 5 phút. Nếu ăn ở chỗ làm, để granola riêng rồi rắc lên khi ăn. <a href=\"https://silklife.com/high-protein-breakfast-ideas/\">Cách làm tô sữa chua Hy Lạp của Silk</a> và <a href=\"https://www.pharmacity.vn/bua-sang-nhanh-gon-du-chat-tam-quan-trong-va-nhung-loi-ich.htm\">gợi ý món ăn sáng nhanh của Pharmacity</a> có thêm cách phối nguyên liệu.</p>",
       "<ul><li>Kẹp trứng và rau xanh vào bánh mì nguyên cám nếu bạn thích ăn mặn.</li><li>Phết bơ đậu phộng lên bánh mì dẹt nguyên cám, thêm chuối rồi cuộn lại để mang đi.</li><li>Xay sữa chua Hy Lạp với trái cây nếu bạn muốn mang bữa sáng trong bình.</li></ul>",
-      "<p>Cuộn bánh mì nguyên cám với bơ đậu phộng và chuối nếu cần món dễ mang theo. Nếu thích ăn mặn, kẹp trứng và rau vào bánh mì.</p>",
       "<h2>Chuẩn bị từ tối hôm trước</h2>",
       "<p>Với yến mạch ngâm qua đêm, trộn yến mạch với sữa chua và hạt chia trong lọ có nắp rồi cất lạnh. Sáng hôm sau, thêm trái cây trước khi ăn hoặc đậy nắp mang đi. Cách này giúp bạn bỏ qua bước nấu vào buổi sáng.</p>",
       "<p>Luộc trứng từ tối rồi cất trong tủ lạnh. Sáng hôm sau mới bóc vỏ và kẹp bánh. Nếu chưa ăn ngay, giữ bánh kẹp trứng và sữa chua trong túi giữ lạnh cho đến khi có thể cho vào tủ lạnh.</p>",
@@ -1466,7 +1465,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "quan-ly-mat-khau",
-    "title": "Quản lý mật khẩu: tạo mật khẩu chính và chuẩn bị cách khôi phục kho",
+    "title": "Quản lý mật khẩu: tạo mật khẩu chính và cách khôi phục kho",
     "date": "2026-12-02",
     "category": "Công nghệ",
     "excerpt": "Hãy nhớ một mật khẩu chính đủ mạnh để mở kho và để trình quản lý tạo, lưu mật khẩu riêng cho từng tài khoản. Khi chuyển sang cách này, hãy đổi mật khẩu dùng lại ở tài khoản thư điện tử trước.",
@@ -1492,7 +1491,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "don-tu-do-cuoi-nam",
-    "title": "Dọn tủ đồ cuối năm: giữ gì, cho đi gì",
+    "title": "Dọn tủ đồ cuối năm: món nào giữ, món nào cho đi?",
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Giữ đồ vừa người và sửa món bạn sẽ mặc lại. Xếp riêng đồ còn tốt để cho đi và dùng hộp 30 ngày cho món còn phân vân.",
@@ -1531,7 +1530,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Gắn giờ chơi với một việc bạn vốn làm mỗi tối, chẳng hạn dọn bàn sau bữa ăn. Nếu tối nay bạn chỉ rảnh năm phút, hãy chọn năm phút. Hôm nào thong thả, bạn có thể dành 20 phút và định trước giờ kết thúc.</p>",
       "<p>Nếu đang làm dở việc gì, hãy ghi một dòng về bước sẽ làm khi quay lại. Ví dụ, ghi «viết nốt đoạn kết» rồi đặt chuông.</p>",
       "<h2>Chọn một trò cho phiên ngắn</h2>",
-      "<p>Chọn trò theo nhịp bạn muốn trong vài phút tới. Dùng chuông hẹn giờ riêng để biết lúc nào nên dừng, kể cả khi ván đang diễn ra.</p>",
+      "<p>Chọn trò theo nhịp bạn muốn trong vài phút tới. Nếu chưa quen luật, xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi bốn game trên Tobirift</a> trước khi bắt đầu. Dùng chuông hẹn giờ riêng để biết lúc nào nên dừng, kể cả khi ván đang diễn ra.</p>",
       "<ul><li>Rắn săn mồi hợp lúc muốn chơi theo phản xạ. Hết ván sát giờ thì rời trang ngay.</li><li>2048 hợp lúc muốn tự chọn nhịp đi. Khi chuông reo, cứ để lại nước đi còn đang tính.</li><li>Tetris hợp lúc muốn theo nhịp khối rơi. Nếu cần ngắt giữa ván trên máy tính, bấm P để tạm dừng.</li><li>Lật thẻ nhớ hợp lúc muốn thử trí nhớ. Đồng hồ trên bàn đo thời gian của ván, còn chuông riêng báo hết giờ chơi.</li></ul>",
       "<p>Rắn săn mồi, 2048 và Tetris lưu điểm cao nhất trên trình duyệt. Khi bạn hoàn thành một ván, Lật thẻ nhớ lưu riêng kỷ lục ít lượt nhất và nhanh nhất. Cứ để kỷ lục làm mốc cho dịp khác.</p>",
       "<h2>Đóng trang khi chuông reo</h2>",
@@ -1566,14 +1565,15 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "tin-cong-nghe-giua-thang-12",
-    "title": "Tin công nghệ 01–02/12: Amazon Ergo, bộ nhớ robot và Google Favorites",
+    "title": "Tin 01–02/12: Amazon Ergo, trí nhớ robot, Google Favorites",
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
     "excerpt": "Bản tin ngày 2/12 điểm qua mô hình Ergo của Amazon, bộ nhớ cho robot của MIT và Carnegie Mellon, cùng mục Yêu thích mới của Google.",
     "slug": "bai-viet-tin-cong-nghe-giua-thang-12",
     "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12",
     "body": [
-      "<p>Bản tin chốt ngày 2/12/2026 ghi nhận ba cập nhật dành cho những người viết phần mềm, nghiên cứu robot và đọc tin trên Google. Amazon công bố mô hình Ergo, nhóm MIT và Carnegie Mellon thử cách cho robot ghi nhớ, còn Google gom các nguồn theo dõi vào Favorites.</p>",
+      "<p>Bản tin chốt ngày 2/12/2026 ghi nhận ba cập nhật dành cho những người viết phần mềm, nghiên cứu robot và đọc tin trên Google.</p>",
+      "<ul><li>Amazon công bố mô hình Ergo.</li><li>Nhóm MIT và Carnegie Mellon thử cách cho robot ghi nhớ.</li><li>Google gom các nguồn theo dõi vào Favorites.</li></ul>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa biên tập nằm ngang, cánh tay robot đặt khối lập phương vào ngăn kéo, cạnh một chip xử lý và màn hình có biểu tượng ngôi sao, không chữ.\"><figcaption>Robot, chip AI và nguồn tin yêu thích.</figcaption></figure>",
       "<h2>Amazon mở trọng số Ergo</h2>",
       "<p>Ngày 1/12, Amazon công bố Ergo, một mô hình AI dành cho phát triển phần mềm và công việc nhiều bước. Việc công bố trọng số cho phép nhóm kỹ thuật tự chạy mô hình trên phần cứng phù hợp hoặc tùy chỉnh bằng dữ liệu của mình. <a href=\"https://www.aboutamazon.com/amazon-ergo\">Thông báo của Amazon</a>.</p>",
@@ -1590,7 +1590,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "tu-do-mua-lanh",
-    "title": "Tủ đồ mùa lạnh: giữ ấm mà vẫn gọn gàng",
+    "title": "Tủ đồ mùa lạnh: phối ba lớp để giữ ấm mà vẫn gọn",
     "date": "2026-12-02",
     "category": "Thời trang & phong cách",
     "excerpt": "Phối ba lớp áo để giữ ấm mà vẫn dễ cử động. Chọn chất liệu và độ rộng từng lớp cho buổi đi làm hay sáng chạy xe máy.",
@@ -1617,7 +1617,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "tiet-kiem-khoan-nho-moi-ngay",
-    "title": "Tiết kiệm từ những khoản nhỏ mỗi ngày",
+    "title": "Cách để dành tiền từ những khoản chi nhỏ mỗi ngày",
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Bắt đầu tiết kiệm với một khoản nhỏ, chuyển tự động vào ngày nhận lương và theo dõi số tiền đã để dành. Chọn một khoản chi lặp lại để giảm ngay hôm nay.",
@@ -1665,7 +1665,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Viện Hàn lâm Nhãn khoa Hoa Kỳ gợi ý quy tắc 20-20-20. Cứ 20 phút, rời mắt khỏi màn hình và nhìn một vật cách khoảng 6 mét trong ít nhất 20 giây. Bạn có thể đặt hẹn giờ và đánh dấu trang đang đọc khi chuông reo.</p>",
       "<p>Khi muốn nghỉ lâu hơn, hãy đặt điện thoại xuống và đứng dậy đi lại một lát. Nếu vừa làm việc lâu trước màn hình, bạn có thể dành khoảng nghỉ đó trước khi mở truyện để ngắt quãng thời gian nhìn gần.</p>",
       "<h2>Thử ngay ở chương tới</h2>",
-      "<p>Hãy mở một chương manga trong ứng dụng bạn đang dùng để thử phóng to ô thoại và đặt nhắc nghỉ mắt. Nếu muốn đọc truyện chữ trên Tobirift, mở nút “Aa” để chỉnh cỡ chữ và nền đọc.</p>"
+      "<p>Hãy mở một chương manga trong ứng dụng bạn đang dùng để thử phóng to ô thoại và đặt nhắc nghỉ mắt. Nếu muốn đọc truyện chữ, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách chỉnh cỡ chữ và nền đọc bằng nút “Aa”.</p>"
     ]
   },
   {
@@ -1726,7 +1726,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "phoi-do-di-lam-5-phut",
-    "title": "Phối đồ đi làm trong 5 phút mỗi sáng",
+    "title": "Phối đồ đi làm trong 5 phút nhờ chuẩn bị từ tối",
     "date": "2026-12-02",
     "category": "Thời trang & phong cách",
     "excerpt": "Chọn sẵn một bộ từ tủ đồ đi làm và treo lên từ tối hôm trước. Sáng hôm sau, bạn có thể dành 5 phút để mặc và chỉnh trang trước khi ra cửa.",
@@ -1765,6 +1765,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=doc-truyen-online-khong-ton-thoi-gian",
     "body": [
       "<p>Để còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương và nghỉ ngay ở đoạn đang đọc khi đến giờ. Dùng lại cùng trình duyệt và giữ dữ liệu trang để Tobirift mở lại chương đã lưu. Nếu bạn đổi cỡ chữ hoặc xoay màn hình, có thể phải cuộn nhẹ để tìm lại dòng đang đọc.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Điện thoại mở một chương truyện trên Tobirift cạnh đồng hồ hẹn giờ trên bàn\"><figcaption>Đặt giờ dừng trước khi mở chương truyện.</figcaption></figure>",
       "<p>Khi chuông reo, hãy dừng sau đoạn đang đọc.</p>",
       "<h2>Giờ đọc có điểm dừng</h2>",
       "<p>Hãy thử dành 20 phút sau bữa tối và đặt hẹn giờ trước khi mở truyện. Nếu tối nay còn việc, chọn một khoảng ngắn hơn. Hẹn giờ giúp bạn chốt trước lúc nghỉ, kể cả khi chưa biết chương đang đọc dài đến đâu.</p>",
@@ -1783,7 +1784,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "lang-nghe-gom-viet",
-    "title": "Làng nghề gốm Việt: bàn tay giữ lửa",
+    "title": "Làng nghề gốm Việt: từ men Phù Lãng đến gốm Bàu Trúc",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
     "excerpt": "Khám phá nét riêng của các làng gốm Việt, từ men da lươn Phù Lãng đến cách nặn tay của người Chăm ở Bàu Trúc. Mỗi làng có một cách giữ nghề.",
@@ -1816,6 +1817,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=ngu-du-giac",
     "body": [
       "<p>Muốn sáng mai tỉnh táo hơn, hãy dành đủ thời gian để ngủ và giữ giờ thức dậy đều đặn. Với người lớn, 7–9 giờ mỗi đêm là khoảng tham khảo. Giấc ngủ liền mạch và cảm giác tỉnh táo khi thức dậy cũng quan trọng như số giờ ngủ.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Phòng ngủ yên tĩnh về đêm với rèm kéo kín và đồng hồ báo thức cạnh giường\"><figcaption>Chọn giờ lên giường để ngủ đủ trước khi chuông báo thức reo.</figcaption></figure>",
       "<h2>Số giờ ngủ cần thiết</h2>",
       "<p>Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ khuyến nghị người từ 18 đến 60 tuổi ngủ ít nhất 7 giờ. Dịch vụ Y tế Quốc gia Anh đưa ra khoảng 7–9 giờ cho người lớn. Nhu cầu mỗi người khác nhau, nên hãy để ý cả việc có hay thức giấc giữa đêm và sáng dậy có tỉnh táo không.</p>",
       "<h2>Giờ ngủ và giờ thức</h2>",
@@ -1833,7 +1835,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "nhac-lofi-tap-trung",
-    "title": "Nhạc lofi có thật sự giúp tập trung?",
+    "title": "Nhạc lofi giúp tập trung vào những việc nào?",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
     "excerpt": "Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.",
@@ -1865,6 +1867,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=man-hinh-dien-thoai-gon-gang",
     "body": [
       "<p>Giữ vài ứng dụng cần dùng trên màn hình chính và chuyển những ứng dụng bạn hay mở theo quán tính ra khỏi trang đầu. Tắt dấu báo ở các biểu tượng hay kéo bạn vào xem. Dọn màn hình khóa để khi nhấc máy lên, bạn thấy ngay thông tin mình cần.</p>",
+      "<figure class=\"image-slot\" data-image-topic=\"Màn hình chính điện thoại chỉ có vài ứng dụng thiết yếu và một tiện ích lịch\"><figcaption>Giữ ứng dụng thường dùng ở trang đầu để dễ tìm khi cần.</figcaption></figure>",
       "<h2>Ứng dụng nào nên ở lại?</h2>",
       "<p>Giữ ở trang đầu những ứng dụng bạn thường mở để làm một việc cụ thể, chẳng hạn như gọi điện hoặc tra đường. Nếu bạn hay bấm vào mạng xã hội ngay sau khi mở khóa, hãy thử đưa biểu tượng đó ra khỏi màn hình chính.</p>",
       "<p>Trên iPhone, chọn gỡ khỏi màn hình chính để ứng dụng vẫn nằm trong Thư viện ứng dụng. Trên Pixel, nhấn giữ biểu tượng rồi kéo vào mục Xóa khỏi màn hình chính để giữ ứng dụng trên máy. Với các máy Android khác, tên tùy chọn có thể khác.</p>",
@@ -2065,7 +2068,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "doc-moi-ngay-20-phut",
-    "title": "Đọc mỗi ngày 20 phút: bắt đầu từ đâu",
+    "title": "Cách bắt đầu và giữ thói quen đọc 20 phút mỗi ngày",
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Gắn 20 phút đọc với một việc bạn làm mỗi ngày. Chọn cuốn bạn thích và quay lại vào hôm sau nếu lỡ một buổi.",

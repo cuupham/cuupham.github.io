@@ -6,7 +6,7 @@
 export const ARTICLE_META = [
   {
     "id": "chon-o-di-mua",
-    "title": "Chọn ô đi mưa: gọn nhẹ mà không ướt",
+    "title": "Chọn ô đi mưa gọn túi, đủ che và chịu được gió",
     "date": "2026-12-03",
     "category": "Thời trang & phong cách",
     "excerpt": "Cách chọn ô đi mưa gọn túi mà vẫn đủ che khi đi bộ. Xem nên chọn tán rộng bao nhiêu và kiểm tra khung ô thế nào nếu hay gặp gió.",
@@ -30,7 +30,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "chon-den-ban-hoc",
-    "title": "Chọn đèn bàn học: sáng đủ mà không chói",
+    "title": "Chọn đèn bàn học đủ sáng mà không chói mắt",
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Xem cách chọn độ rọi trên trang sách, màu ánh sáng và đèn ít gây chói. Bài viết cũng hướng dẫn chỉnh đèn khi học buổi tối hoặc dùng màn hình.",
@@ -38,7 +38,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "cham-soc-giay-da",
-    "title": "Chăm sóc giày da: sạch và bền",
+    "title": "Chăm sóc giày da: cách làm sạch, dưỡng và đánh xi",
     "date": "2026-12-03",
     "category": "Thời trang & phong cách",
     "excerpt": "Xem cách làm sạch, dưỡng và đánh xi giày da trơn theo số lần mang. Bài viết cũng hướng dẫn hong giày bị ướt và làm sạch da lộn bằng bàn chải khô.",
@@ -54,7 +54,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "nau-com-toi-30-phut",
-    "title": "Nấu cơm tối trong 30 phút sau giờ làm",
+    "title": "Nấu cơm tối sau giờ làm: ba món trong 30 phút",
     "date": "2026-12-03",
     "category": "Đời sống",
     "excerpt": "Ba món dưới đây mất khoảng 25–30 phút nếu cơm đã chín hoặc kịp chín song song. Xem thứ tự hấp đậu hũ trứng, nấu canh và xào bò, cùng cách chuẩn bị sẵn cho những tối bận.",
@@ -78,7 +78,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "sao-luu-tin-nhan-dien-thoai",
-    "title": "Sao lưu tin nhắn điện thoại: chuyển SMS, MMS và iMessage khi đổi máy",
+    "title": "Đổi điện thoại mới: sao lưu và chuyển SMS, MMS",
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Sao lưu và khôi phục tin nhắn khi đổi điện thoại. Xem cách chuyển SMS giữa iPhone và Android và kiểm tra đoạn chat cũ trước khi xóa máy.",
@@ -86,7 +86,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "di-cho-cuoi-tuan",
-    "title": "Đi chợ cuối tuần: mua gì cho cả tuần",
+    "title": "Đi chợ cuối tuần: lên thực đơn và mua đủ cho cả tuần",
     "date": "2026-12-03",
     "category": "Đời sống",
     "excerpt": "Lên thực đơn theo số bữa ăn ở nhà rồi ghi những món còn thiếu. Ưu tiên rau lá và cá tươi cho đầu tuần, dành rau củ cứng và đồ đông lạnh cho các bữa sau.",
@@ -102,7 +102,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "tat-tu-dong-cap-nhat-ung-dung",
-    "title": "Tắt tự động cập nhật ứng dụng: khi nào nên tắt, khi nào nên để",
+    "title": "Khi nào nên tắt tự động cập nhật ứng dụng?",
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Khi nào nên tắt tự động cập nhật ứng dụng? Xem cách chỉnh trên iPhone và Android để chọn lúc cài bản mới hoặc chỉ cập nhật qua Wi-Fi.",
@@ -238,7 +238,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "nghe-radio-buoi-sang",
-    "title": "Nghe radio buổi sáng: chọn kênh tin tức, nhạc hay giao thông?",
+    "title": "Radio buổi sáng: chọn kênh tin tức, nhạc hay giao thông?",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
     "excerpt": "Chọn bản tin ngắn để nắm tin đầu ngày, kênh nhạc khi chuẩn bị ra cửa và kênh địa phương nếu cần nghe tình hình giao thông.",
@@ -558,7 +558,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "tim-truyen-theo-the-loai",
-    "title": "Tìm truyện theo thể loại trên Tobirift",
+    "title": "Cách tìm truyện theo thể loại trên Tobirift",
     "date": "2026-12-02",
     "category": "Hướng dẫn dùng web",
     "excerpt": "Kho truyện Tobirift có ô tìm theo tên và bộ lọc trạng thái. Muốn tìm theo thể loại, hãy xem nhãn dưới tên truyện hoặc tra danh sách trong bài.",
@@ -582,7 +582,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "quan-ly-mat-khau",
-    "title": "Quản lý mật khẩu: tạo mật khẩu chính và chuẩn bị cách khôi phục kho",
+    "title": "Quản lý mật khẩu: tạo mật khẩu chính và cách khôi phục kho",
     "date": "2026-12-02",
     "category": "Công nghệ",
     "excerpt": "Hãy nhớ một mật khẩu chính đủ mạnh để mở kho và để trình quản lý tạo, lưu mật khẩu riêng cho từng tài khoản. Khi chuyển sang cách này, hãy đổi mật khẩu dùng lại ở tài khoản thư điện tử trước.",
@@ -590,7 +590,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "don-tu-do-cuoi-nam",
-    "title": "Dọn tủ đồ cuối năm: giữ gì, cho đi gì",
+    "title": "Dọn tủ đồ cuối năm: món nào giữ, món nào cho đi?",
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Giữ đồ vừa người và sửa món bạn sẽ mặc lại. Xếp riêng đồ còn tốt để cho đi và dùng hộp 30 ngày cho món còn phân vân.",
@@ -614,7 +614,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "tin-cong-nghe-giua-thang-12",
-    "title": "Tin công nghệ 01–02/12: Amazon Ergo, bộ nhớ robot và Google Favorites",
+    "title": "Tin 01–02/12: Amazon Ergo, trí nhớ robot, Google Favorites",
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
     "excerpt": "Bản tin ngày 2/12 điểm qua mô hình Ergo của Amazon, bộ nhớ cho robot của MIT và Carnegie Mellon, cùng mục Yêu thích mới của Google.",
@@ -622,7 +622,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "tu-do-mua-lanh",
-    "title": "Tủ đồ mùa lạnh: giữ ấm mà vẫn gọn gàng",
+    "title": "Tủ đồ mùa lạnh: phối ba lớp để giữ ấm mà vẫn gọn",
     "date": "2026-12-02",
     "category": "Thời trang & phong cách",
     "excerpt": "Phối ba lớp áo để giữ ấm mà vẫn dễ cử động. Chọn chất liệu và độ rộng từng lớp cho buổi đi làm hay sáng chạy xe máy.",
@@ -630,7 +630,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "tiet-kiem-khoan-nho-moi-ngay",
-    "title": "Tiết kiệm từ những khoản nhỏ mỗi ngày",
+    "title": "Cách để dành tiền từ những khoản chi nhỏ mỗi ngày",
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Bắt đầu tiết kiệm với một khoản nhỏ, chuyển tự động vào ngày nhận lương và theo dõi số tiền đã để dành. Chọn một khoản chi lặp lại để giảm ngay hôm nay.",
@@ -662,7 +662,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "phoi-do-di-lam-5-phut",
-    "title": "Phối đồ đi làm trong 5 phút mỗi sáng",
+    "title": "Phối đồ đi làm trong 5 phút nhờ chuẩn bị từ tối",
     "date": "2026-12-02",
     "category": "Thời trang & phong cách",
     "excerpt": "Chọn sẵn một bộ từ tủ đồ đi làm và treo lên từ tối hôm trước. Sáng hôm sau, bạn có thể dành 5 phút để mặc và chỉnh trang trước khi ra cửa.",
@@ -678,7 +678,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "lang-nghe-gom-viet",
-    "title": "Làng nghề gốm Việt: bàn tay giữ lửa",
+    "title": "Làng nghề gốm Việt: từ men Phù Lãng đến gốm Bàu Trúc",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
     "excerpt": "Khám phá nét riêng của các làng gốm Việt, từ men da lươn Phù Lãng đến cách nặn tay của người Chăm ở Bàu Trúc. Mỗi làng có một cách giữ nghề.",
@@ -694,7 +694,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "nhac-lofi-tap-trung",
-    "title": "Nhạc lofi có thật sự giúp tập trung?",
+    "title": "Nhạc lofi giúp tập trung vào những việc nào?",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
     "excerpt": "Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.",
@@ -766,7 +766,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "doc-moi-ngay-20-phut",
-    "title": "Đọc mỗi ngày 20 phút: bắt đầu từ đâu",
+    "title": "Cách bắt đầu và giữ thói quen đọc 20 phút mỗi ngày",
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Gắn 20 phút đọc với một việc bạn làm mỗi ngày. Chọn cuốn bạn thích và quay lại vào hôm sau nếu lỡ một buổi.",
@@ -782,7 +782,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "thoi-trang-toi-gian",
-    "title": "Thời trang tối giản: ít đồ, mặc đẹp hơn",
+    "title": "Thời trang tối giản: chọn ít món mà vẫn dễ phối",
     "date": "2026-12-01",
     "category": "Thời trang & phong cách",
     "excerpt": "Chọn những món dễ phối từ tủ đồ sẵn có để mặc đẹp với ít quần áo hơn. Dọn tủ, chọn màu và thử phối trước khi mua thêm.",
@@ -798,7 +798,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "ai-doi-cach-doc-va-viet",
-    "title": "AI đang đổi cách chúng ta đọc và viết",
+    "title": "AI đổi cách đọc và viết: từ tóm tắt đến sửa bản nháp",
     "date": "2026-12-01",
     "category": "Công nghệ",
     "excerpt": "Khi nào nên nhờ AI đọc cùng bạn hay góp ý bản nháp? Thử từ một việc nhỏ và đối chiếu với bản gốc.",
@@ -830,7 +830,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "tobirift-duoc-lam-nhu-the-nao",
-    "title": "Tobirift được làm như thế nào?",
+    "title": "Tobirift hoạt động thế nào với các tệp tĩnh?",
     "date": "2026-12-01",
     "category": "Ghi chép",
     "excerpt": "Tobirift là một web tĩnh: truyện lấy từ một danh sách chung, trang đọc tự nhớ cài đặt và tiến độ, giao diện tối/sáng dùng chung toàn web, còn bài viết là những trang riêng theo cùng một mẫu.",
@@ -838,7 +838,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "choi-game-tren-tobirift",
-    "title": "Chơi game ngay trên Tobirift",
+    "title": "Chơi Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris trên Tobirift",
     "date": "2026-12-01",
     "category": "Bài hướng dẫn dùng web",
     "excerpt": "Bốn game được giới thiệu trong bài đều chơi ngay trên trình duyệt, không cần cài đặt: Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris. Bài viết này nói rõ cách chơi từng game.",
@@ -854,7 +854,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "huong-dan-doc-truyen",
-    "title": "Đọc truyện trên Tobirift như thế nào?",
+    "title": "Đọc truyện trên Tobirift: chọn truyện và chỉnh trang đọc",
     "date": "2026-12-01",
     "category": "Bài hướng dẫn dùng web",
     "excerpt": "Cách chọn truyện trong kho truyện, mở trang đọc, chỉnh cỡ chữ, giãn dòng, font chữ và nền đọc, cùng cách Tobirift tự lưu vị trí đọc để lần sau bạn đọc tiếp đúng chỗ.",
@@ -862,7 +862,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "tobirift-co-gi",
-    "title": "Tobirift có gì?",
+    "title": "Tobirift có gì? Giới thiệu kho truyện, game và bài viết",
     "date": "2026-11-30",
     "category": "Bài hướng dẫn dùng web",
     "excerpt": "Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.",
