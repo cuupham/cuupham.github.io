@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Rạng đem tiền mua áo trả quán để lấy phí sao hai bản. Sa lấy từ túi mình một phần, nói lời của bà thì bà góp, anh đừng nhận hết rồi lại phải chạy chuyến không muốn. Anh nhận đồng tiền đã nóng trong tay chị. Thuyền phủ sắp hết ngày đợi; trong trạm đã có một bản đủ và một bản được cho đi, còn chiếc nồi về theo chính người mang nó tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sa tới trạm mang theo nồi móp, nhờ Miên nghe mình kể chứ không trả lời thay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

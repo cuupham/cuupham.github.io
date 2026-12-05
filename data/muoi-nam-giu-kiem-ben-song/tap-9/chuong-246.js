@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiều muộn, Hực quay lại lấy chiếc đĩa. Múi giữ riêng đã được ăn, vỏ khô cuộn lên ở mép. Lưu nghe ông nói người thợ cũng cần có việc ngày mai, thấy cái tên nhân chứng bỗng nhẹ đi một chút: sau buổi khai, người ấy vẫn phải được trở lại làm một người muốn sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm hai mươi sáu, Hực để vỏ quýt trên đĩa nhỏ, không đặt lên tập lời khai mới, Lưu muốn khép khoản công buổi hỏi trước khi đặt thêm bản sao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

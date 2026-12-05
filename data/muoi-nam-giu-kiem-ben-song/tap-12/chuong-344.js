@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ngoài đập, chiếc xe vật bỏ được cho chở gỗ theo danh đã đối, không có giấy. Lời nhận đã mở được một việc người nhận sửa muốn giấu; ngày mai họ phải tìm dấu độc lập của việc ấy. Nó không được dùng để đóng luôn mọi câu hỏi chỉ vì người nghe vừa có một cơn giận đúng chỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm mười tám, người nhận sửa chặn tay người ghi trước khi đầu bút hạ xuống, bảo để ông nói hết rồi hãy đọc lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

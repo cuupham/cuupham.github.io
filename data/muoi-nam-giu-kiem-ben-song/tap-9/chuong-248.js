@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lưu thấy sợ thay ông. Cậu giữ nỗi sợ ấy trong câu hỏi về đường báo, không gửi thành lệnh phải chờ. Căn phòng có cửa mở từ bên trong; nếu cậu muốn giữ điều đó, chính cậu cũng phải chịu được lúc người trong phòng chọn bước ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm ba mươi mốt, Lộc thử kéo then căn phòng thuê trước khi hỏi giá giường, ông cần biết mình có thể ra khỏi phòng để làm việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

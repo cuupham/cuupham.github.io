@@ -32,3 +32,18 @@ export const CHUONG = {
     "Tối ấy, tiền đò vẫn ở trong ngăn. Lưu giữ lại một khoản để hỏi cho đúng, và để hai tên đập tiếp tục là hai tên cho tới khi có thứ thật nối chúng lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm tám mươi tư, hai bản trả lời nằm cạnh bát thuốc nguội: cùng nói đập cũ, nhưng một bản đặt nó ở phía thành, bản kia ở vùng bãi thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

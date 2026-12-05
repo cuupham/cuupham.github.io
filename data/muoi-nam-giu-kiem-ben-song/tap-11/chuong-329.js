@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy, ông trở về bàn, xóa giờ nhận sao của khách cũ khỏi lịch riêng chứ không khỏi sổ vụ. Bên cạnh còn khoản công đã làm chưa thanh toán và ngày hẹn nhận báo thi hành. Ông gói mực lại, để chiếc ghế trống cho công việc chưa biết; bó chứng đã ở nơi có biên nhận, không còn nằm dưới quyền chọn trang của người thuê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch329.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm tám mươi sáu, người đứng tên thuê sao phía quầy đặt lời nhắn xuống, đại diện quầy phải chọn trước giờ giao sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch329-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

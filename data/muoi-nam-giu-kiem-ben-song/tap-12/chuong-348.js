@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở sân cao, Miên giúp thu đồ sau giờ kết thúc rồi giao lại điểm chờ cho người có tên tiếp. Cô còn nghe tiếng người phu gọi bạn từ dưới dốc, rõ từng tiếng, và đáp anh để chiếu ở nơi khô. Hôm nay không có người nằm thật, không ai bị thương; chính vì vậy, họ còn kịp dùng sự chậm vừa thấy để hỏi phải đưa nhóm đầu đi trước lúc nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch348.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm hai mươi sáu, sợi dây ở đầu chiếu căng lên rồi chùng lại, đôi khiêng thứ hai dừng trước khúc quanh trong lượt tập, bao tải vẫn nằm giữa chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch348-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

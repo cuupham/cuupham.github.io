@@ -32,3 +32,18 @@ export const CHUONG = {
     "Điều đáng trước mắt là đừng lựa mất phần làm anh khó chịu. Tên Kha đi cùng một mong muốn yếu đuối được giữ nguyên; từ đó, bản công khai bớt một người hùng sạch sẽ và thêm một người đang chịu trách nhiệm cho lời mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch267.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm tám mươi, Kha lên tiếng khi người đọc tới đoạn về đề nghị phía Tuyên, anh cần giữ cả câu mình từng muốn được xin nhẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch267-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

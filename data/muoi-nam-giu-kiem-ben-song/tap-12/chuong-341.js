@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ở trạm, buổi hỏi khép trước lúc các phu nhận việc chiều. Người nhận sửa mang bản hẹn về, chưa bị buộc ký một lời thú nào. Trên bàn còn hai ô trống, một cho người trao báo, một cho người cầm bản cuối. Ngày mai họ sẽ tìm hai bàn tay ấy, thay vì bắt chữ dọn gian tự nói ra một ý định."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch341.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm mười ba, người nhận sửa đẩy ghế ra khỏi bàn, hỏi người được cử là muốn biết ông đã nhận hay muốn ông nhận tội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch341-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

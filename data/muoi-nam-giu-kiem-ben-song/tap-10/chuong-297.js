@@ -27,3 +27,18 @@ export const CHUONG = {
     "Buổi ấy, Lưu thấy nhẹ vì một đường đã nối đủ, rồi thấy nặng vì dưới đường đó có một khoản người sống từng phải chịu. Cậu không muốn dùng thanh kiếm để lướt qua nó nữa. Số chuyển được đặt vào mục hỏi tiếp, tách khỏi hình nguyên dáng mà vẫn cùng dẫn về một việc có người làm, có hàng nhận và có tiền chưa rõ đã đi đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch297.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm bảy mươi tám, tại bàn đối lô, ba số việc được đọc trước khi mở hàng tiền, mục chế tác, chứng giao và chứng nhận đã có đường nối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch297-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

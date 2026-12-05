@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi người mang rời cổng, Lưu nhờ Vạn đặt bản lưu gần cửa tủ. Cậu vẫn muốn thấy một thanh kiếm nguyên vẹn. Lần đầu trong buổi ấy, cậu nói rõ điều muốn mà không bắt tờ giấy đi trước chịu trách nhiệm làm nó thành thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch291.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm năm mươi bảy, Vạn giữ đầu bút trên tờ dự, chưa viết ngày gửi, Lưu cần chọn câu hỏi đủ hẹp để tiền còn lại mua được câu trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch291-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

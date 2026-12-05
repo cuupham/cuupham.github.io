@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài sân, Miên đã đi khuất với gói đậu. Lưu xin đặt cốc nước gần hơn rồi chờ câu đầu trong biên. Bữa cơm của họ đã kết thúc đúng lúc; nó vẫn là một bữa cơm đủ đầy, dù chưa giúp cậu bước thêm được một bậc lên thuyền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch283.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm ba mươi, Miên bẻ miếng đậu nghe vỏ giòn vỡ rồi đẩy đĩa về giữa bàn, Lưu đã chọn món này từ hôm trước và muốn ăn lúc còn nóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch283-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

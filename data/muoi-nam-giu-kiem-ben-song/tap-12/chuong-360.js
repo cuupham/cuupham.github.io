@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều xuống, Miên khép vở đúng giờ nghỉ. Tiếng guồng ngoài xa chỉ còn tới từ một phía khi cô quay đầu, và cô dừng lại để nhìn đường trước khi bước. Bờ sông chưa trả lại mọi thứ; trên chiếc ghế cô vừa tự đặt, buổi học ngày mai vẫn còn chỗ của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch360.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một bờ để ngồi xuống",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch360-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

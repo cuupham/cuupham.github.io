@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên về khi bảng còn úp mặt vào tường, mang một gói bánh đã mua bằng phần dành cho chợ. Cô ăn của mình trước, đưa phần cậu trong lúc Vạn kê lại gối. Không có khách chiều nào chờ sẵn để biến giờ về thành ca bù. Bên bát bánh, tờ đề nghị lấy lời vẫn chưa được trả. Lưu thấy hôm nay mình có thể không hỏi thêm một lần. Cậu xin cô kể một chuyện ở chợ, và để chuyện ấy được sai vài chi tiết nhỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên tháo bảng khi nắng còn ở mép cửa, người mang rổ cá tới đã hết giờ, cô viết lại lịch lớn hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -33,3 +33,18 @@ export const CHUONG = {
     "Dù hai phía có thuận đứng cạnh giấy của nhau, ngày mai vẫn bắt đầu bằng một người thợ được tự chọn câu đầu, không phải bằng quyền của người có tiền đặt câu hỏi cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch264.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bảy mươi lăm, buổi hỏi đã có giờ, tiền có mức, Lưu còn thiếu quyền dẫn nguyên điều kiện phía Tuyên từng đưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch264-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

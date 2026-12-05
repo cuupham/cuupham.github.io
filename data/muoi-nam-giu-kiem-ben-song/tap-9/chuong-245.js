@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trước khi Vạn cất giấy, cậu nhờ gửi lời cảm ơn vì Lộc đã nghe lại đoạn khó. Cậu không viết tha thứ. Người thợ còn phần phải đối, còn người tin nhầm lời ông chưa được tìm; hôm nay chỉ có một câu đã chịu ở lại cùng người nói nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày năm trăm hai mươi bốn, Lộc đã được trả công theo buổi, không theo điều khai, người đọc do ông chọn nhắc lại điều ấy trước mặt người tiếp đơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

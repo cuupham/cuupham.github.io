@@ -33,3 +33,18 @@ export const CHUONG = {
     "Tối, Lưu nghe Hực tính tiền thóc cho lượt tới. Cậu chờ ông tính xong mới hỏi thư. Ở đầu kia, Lộc đang bào một miếng gỗ bằng tiền chậm hơn mình mong; ở đây, cậu chịu đợi một trang có chỗ che, thay vì gọi sự trống ấy là điều người thợ cần khai hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm sáu mươi tám, người mua lại khoản phải thu đặt giấy quyết tiền cạnh khuôn gỗ Lộc đang dùng, muốn đối toàn sổ trước khi ứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

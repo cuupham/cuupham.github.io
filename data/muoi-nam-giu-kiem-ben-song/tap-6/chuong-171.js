@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy Chương cho người chuyển một phần gạo sang kho khác để tránh trả giá chờ quá lâu. Rạng mất thêm cơ hội nhận ca nhưng thấy rõ người đối diện cũng đang tính cái bụng của đội mình, không chỉ tính ngai vàng. Trong phòng, Miên kể về một bến chưa có chỗ rửa tay tử tế. Lưu nghe, muốn cô ở lại và muốn biết bến ấy. Hai điều cùng ở đó, chưa điều nào có quyền chọn thay cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rạng đọc hai lượt tờ hỏi từ nơi xét lương, muốn biết đò nào nhận tiền của cả hai phủ trong cùng một buổi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

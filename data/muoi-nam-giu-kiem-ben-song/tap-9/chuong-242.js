@@ -33,3 +33,18 @@ export const CHUONG = {
     "Chiều, Vạn đọc thư công đúng phần giờ còn lại. Trên bàn không có sách lạ để cậu nhìn theo; chỗ khăn khô đã được dọn. Lưu nhờ hâm nửa bát canh mình để lại, thấy mình vẫn có thể muốn một bữa dài hơn mà không phải lấy nó từ tay người đang tới lượt được học."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch242.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm mười sáu, Miên đặt cuốn sách lên chiếc khăn khô, cách nồi canh một cánh tay, phải trả nó trước buổi học chiều để người sau mượn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch242-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

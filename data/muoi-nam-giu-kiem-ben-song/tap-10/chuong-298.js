@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cửa sổ đã bớt sáng khi Vạn ra nghỉ. Lưu còn tiếc hình kiếm nguyên, nhưng không xin để giấy trên đùi đọc thêm. Cậu gọi người ca tối giúp đổi chỗ kê theo việc đã hẹn. Thanh kiếm có thêm nguồn để chịu hỏi; người giữ kiếm cũng phải để một ngày khép lại trước khi biết mình còn được làm gì tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm tám mươi hai, bì trả lời có hai dấu nhận, đóng ở hai phần giấy khác nhau, Vạn đặt chúng theo thứ tự đã hỏi từ đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

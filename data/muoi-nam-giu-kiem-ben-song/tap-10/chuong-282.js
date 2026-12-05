@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người thợ giữ bề mặt ở lại tắt đèn cuối. Ông đã giữ được mặt gỉ và có hai bản quan sát độc lập, nhưng hàng số vẫn không chịu sáng. Ngày mai, nếu muốn nhìn thêm mà không bóc, họ phải đổi được góc nhìn trước khi nghĩ tới đổi thứ nằm trên khay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm hai mươi bảy, dải sáng bò ngang mép bọc, dừng ở một vảy cong như da hành khô, người thợ giữ bề mặt muốn biết thép lộ có chịu được một lượt xem gần không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

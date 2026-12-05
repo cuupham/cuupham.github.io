@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Hực mang tiền thuê ba đêm tới đối hạn. Lưu trả thêm ba, giữ riêng khoản chăm và kỳ vay, nhận ít tiền tự do hơn. Ngoài bãi, một chiếc đò hàng lạ xin ghé sáng sớm để tránh khúc nước mạnh. Hực chỉ điểm đợi ngoài, dặn phải có hiệu mới vào, vì cầu cao dùng đón người trước. Người lái nghe rồi nhận lời, chưa giao tiền. Lưu nằm xuống, nghe chiếc giỏ được kéo khỏi mưa. Ngày mai sẽ có nhiều người cùng cần một lối, không chỉ những người đã ghi trong sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáu khách đợi dưới mái, đò đã đặt bị giữ ở bến lớn, Hực đặt tiền hoàn cạnh sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người khách đọc lại, cả mục không có phép đi xa lẫn quyền dừng. Lưu sửa một chữ khiến người đọc tưởng cậu đã nhận ngày cố định. Bản đề nghị được mang đi, bản còn lại đặt trong tầm mắt, cạnh lịch chăm. Cậu chưa ra khỏi căn phòng, nhưng đã thôi cần giấu căn phòng ấy để được nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch361.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm tám mươi hai, vệt sáng dưới cửa bị bóng người che khuất, Lưu chờ Vạn kê lại tay rồi mới mời người tiếp hồ sơ bước tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch361-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

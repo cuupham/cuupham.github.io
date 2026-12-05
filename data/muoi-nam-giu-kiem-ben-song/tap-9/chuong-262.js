@@ -34,3 +34,18 @@ export const CHUONG = {
     "Đồng tiền đã rời bàn mà câu hỏi ở lại, rõ hơn trước: nếu người thợ thuận, liệu Lưu có chịu để sự thật nhỏ ấy đứng cạnh những điều mình muốn công chúng nhớ nhất?"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch262.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bảy mươi, đồng tiền phía Trác đè góc bản điều kiện vừa trả, Lưu cần chốt ai trả công buổi hỏi trước khi báo ngày cho Lộc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch262-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

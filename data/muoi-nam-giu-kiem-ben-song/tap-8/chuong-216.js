@@ -30,3 +30,18 @@ export const CHUONG = {
     "Lưu không thấy nhỏ. Cậu đặt bản thuận xuống, chọn để người đang đứng cạnh hòm giữ chìa khóa. Muốn biết trong đó còn gì, trước hết cậu phải chịu rằng mình chưa có quyền mang bất cứ thứ gì về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày bốn trăm ba mươi tám, Hực hỏi trả phí chỗ thì có được mang hòm về không, giấy thuận không ghi nhà Thu Thủy là chủ chiếc hòm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

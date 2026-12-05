@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ở chỗ nghỉ, Kha nhờ mua phần ăn thường, tính tiền trước lượt đi kế nếu có. Ông còn đủ để về theo đường an toàn, không ai khóa cửa sau lưng. Trên bàn có tờ chỉ nơi nhận lời và tờ không cho nói; lần đầu ông không thể nhầm việc chưa biết đường với việc chưa dám bước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm sáu mươi lăm, người chủ trì buổi nghe kín đọc hết câu trả lời rồi đặt nó trước Kha, tờ ấy không được dùng ngoài hồ sơ bảo vệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

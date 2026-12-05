@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bản nháp sai được giữ kèm bản sửa để không lọt đi trước. Bà nhìn tên Cao Lẫm một lần rồi úp giấy lại. Ngày tới bà sẽ bước vào phòng bằng đôi mắt mình, mang tên chồng theo, để phần chưa nhìn thấy vẫn còn quyền được hỏi đúng người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch366.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm chín mươi bảy ở Bến Vạc, Bà Sồi đang rửa rổ thì người giao lời hỏi tới, nước cá còn lạnh ở kẽ ngón tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch366-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

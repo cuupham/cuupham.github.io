@@ -34,3 +34,18 @@ export const CHUONG = {
     "Nhưng bản điều kiện đã đi bằng chính lựa chọn của ông. Việc cậu nhận làm ngày mai là hỏi giá một buổi có thể đem về câu trả lời bất lợi, thay vì mua chỗ ngồi cho tên Thu Thủy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm sáu mươi tám, Lộc phản đối ngay khi nghe bản dự định buổi hỏi, sơ đồ xếp ghế ông sau chỗ người nhà kiếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

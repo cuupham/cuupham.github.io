@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô lấy sách đi. Lưu nằm nghe người thợ đóng giá bát ngoài mái, từng tiếng búa ngắn có chỗ dừng. Đến lượt mở chiếc hòm kia, cậu sẽ phải học để một người khác quyết định lúc nào được đặt tay lên nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm ba mươi tư, bản nhận và tờ trả công sửa vỏ tới cùng lượt báo, Quỳnh ghi ba chỗ đối được trước khi dùng chữ cùng một hòm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

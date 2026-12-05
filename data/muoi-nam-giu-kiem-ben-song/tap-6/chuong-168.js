@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối buổi bổ sung, Chương nhận bản để đối, không ký rằng đồng ý kết luận về thẩm quyền. Ông đi trước, người đếm gạo trở lại lấy áo bỏ quên. Rạng đưa áo qua cửa, nghe anh nói mẹ mình cũng ở gần đoạn đê ấy. Anh không biết đáp gì ngoài bảo đi kịp trời. Món gạo có nơi tới, chiếc khóa có người đã chịu; buổi nghe khó hơn khi không thứ nào được phép biến mất cho thứ kia dễ hiểu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chương trở lại áo sũng hai vai, đem người đếm gạo và giấy nhận tại bến đê, muốn bản mình được đọc trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

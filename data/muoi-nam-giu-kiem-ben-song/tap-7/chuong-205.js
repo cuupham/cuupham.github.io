@@ -31,3 +31,18 @@ export const CHUONG = {
     "Tối, khi Vạn mang nước, Lưu chỉ xin chỉnh gối rồi nghỉ, không xin nghe thêm ai nói mình biết điều. Khoản chờ đã có giới hạn và một kỳ thanh toán thật; căn phòng vì thế yên hơn mà không cần giả vờ cả bến đã xử xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm lẻ sáu, hai dòng giờ xin từ bên kho đã tới, người đại diện đọc bản đối trước khi Lưu kịp hỏi số tiền còn bao nhiêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

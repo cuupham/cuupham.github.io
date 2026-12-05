@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu chọn xin đối đủ các mục đã định, rồi chờ kết quả thay vì gửi ngay lời đòi xóa nợ. Cái chờ này khác những buổi trước: họ đã có giới hạn để biết mình đang kiểm điều gì. Tới lượt sau, bên quầy phải chỉ tiền vào đâu, người thợ phải cho đối đúng tờ, và không ai được dùng trang giấy sạch thay cho một việc sửa có người chịu trách nhiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch315.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm bốn mươi bốn, bản căn cứ được đọc tại bến trước khi ai cộng một số mới, trên bàn người giữ đặt thước chặn cạnh hai mục được phép sao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch315-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vạn chờ, không sửa thành câu khoan dung hộ cậu. Lưu nhận mình muốn thế, rồi ký phần đã đọc bằng cách được hỗ trợ như trước. Bản gửi đi không có cơn giận làm chứng; nó có câu hỏi đủ hẹp để một lời nhận thật sự phải qua được phép đối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch374.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm hai mươi, lời Cao Lẫm được đọc nguyên trong buổi trả lời, Lưu nhờ Vạn dừng sau câu đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch374-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

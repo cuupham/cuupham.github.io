@@ -31,3 +31,18 @@ export const CHUONG = {
     "Còn hai dòng giờ cần tới. Lưu không biết chúng sẽ làm món nợ nhỏ đi hay rõ hơn; lần này cậu chịu chờ để biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày ba trăm chín mươi chín, bên kho gửi số đòi đầu tiên, Lưu vừa muốn trả cho hết tiếng hỏi vừa tìm một chữ sai để đẩy cả hóa đơn đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người làm thép ra về trước giờ thợ học việc chờ mở lò. Trong phòng khô, thân kiếm đã có một mối nhận dạng đủ sức đưa việc sang nguồn thép và quyền phục dựng. Nó vẫn nằm nguyên trên giá, không vì được nhận gần hơn với tên mình mà phải chịu ngay một bàn tay muốn nối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch289.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm bốn mươi chín, đường vẽ cũ gãy xuống một bậc nhỏ ở vai thân, người làm thép đặt bản cấp tờ sửa cạnh hình hiện trạng đã niêm từ trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch289-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

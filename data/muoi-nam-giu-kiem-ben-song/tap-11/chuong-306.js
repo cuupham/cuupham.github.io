@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cậu để bản chứng kho bên trong bì riêng. Hôm nay không ai bị mua thành người làm chứng, và một người giúp đã rời bàn đúng giờ. Cái giá còn lại hiện rõ trong sổ chi; Lưu chấp nhận nhìn nó thay vì giấu vào một lời hứa rằng người tốt rồi sẽ giúp thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch306.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm mười hai, người đọc nhận đủ công rồi đặt lại chiếc chặn giấy đã mượn, buổi khép không mở thêm quyển nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch306-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

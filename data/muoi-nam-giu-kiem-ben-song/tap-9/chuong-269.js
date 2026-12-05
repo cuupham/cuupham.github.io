@@ -30,3 +30,18 @@ export const CHUONG = {
     "Lưu để câu ấy đứng đủ. Hai phía còn tranh, thân kiếm còn trong việc chưa làm; giữa những thứ ấy, một người đã có thể đi khỏi sân mà không phải hứa lần trở lại sẽ nói điều người khác muốn nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm tám mươi lăm, Lộc bước khỏi cổng trước khi người mang đề nghị mới kéo được ghế vào, ông muốn tự nghe bản đọc công khai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

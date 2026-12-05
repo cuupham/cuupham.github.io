@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi bát đã trả về bếp, cậu vẫn nhớ vị canh nhạt lúc đầu hơn con số vừa nghe. Buổi trưa không giúp thép thành rõ hơn, cũng không làm chân nhẹ đi. Nó cho cậu một điều đã thực có: được ăn cùng Miên hết bữa, rồi nhìn cô đi tới việc cô tự chọn mà không biến cửa ra thành chỗ phải xin lỗi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm sáu mươi bốn, Miên nhấc nắp nồi, ngửi rồi cười vì rau đã mềm quá ý mình, cô chỉ có một bữa trưa ở mái chăm trước buổi học.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

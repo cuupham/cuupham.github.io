@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước giờ đóng lượt, Vạn hỏi Lưu muốn ưu tiên câu nào nếu chỉ đủ một thư. Cậu chọn hoàn tất đường thép trước, lưu câu tiền với số dẫn thật vừa nhận. Cái giá của lựa chọn là món đòi kia còn chờ, nhưng nó đã có một ô riêng; không còn nằm dưới một thanh quốc kiếm để ai nhìn qua cũng tưởng đã được trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch294.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm sáu mươi tám, người ghi chặn que tính trước khi nó chạm dòng cuối, hai khoản cùng nằm dưới số lô đã khiến người đọc tưởng chúng là giá thép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch294-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

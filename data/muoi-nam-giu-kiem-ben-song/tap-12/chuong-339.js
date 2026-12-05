@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lưu trả đủ phần buổi đọc đã dùng, thả lịch chờ không còn cần. Thân Trấn Lưu vẫn ở phòng khô khác, không nhập vào chuyến chuyển nhật ghi. Ở trạm, người giữ đóng cửa gian gạch sau khi đối lại số bó dưới lệnh vừa nhận. Chìa khóa vẫn mở được cánh cửa ấy; từ hôm nay, muốn đưa giấy ra còn phải đi qua một dòng ghi tên không thể dùng chữ dọn gian để bỏ trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch339.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm lẻ bảy, người nhận sửa ngồi trước bàn trạm, đặt bản giao công trình xuống, xin đừng lấy một tờ sai việc làm giấy kết tội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch339-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

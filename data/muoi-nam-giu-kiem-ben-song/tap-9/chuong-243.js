@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cậu chưa có câu của thầy. Đêm ấy, sự chờ đợi khó chịu hơn cả lúc chưa ai đem tên Nghiêm tới bàn mặc cả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm mười chín, Kha đặt tờ phụ xuống trước khi người mang giấy kịp xếp nó vào sau lời bảo hộ, một đề nghị mới từ phía Tuyên: trợ phí chỗ ở cho người làm chứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

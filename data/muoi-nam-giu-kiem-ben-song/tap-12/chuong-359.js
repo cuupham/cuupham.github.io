@@ -31,3 +31,18 @@ export const CHUONG = {
     "Số trang khớp, chưa có kết luận về kế vị hay trách nhiệm toàn chuyến hộ kiếm. Người giữ nhật cất bản nhận cạnh mục gói đã gửi, trở về gian gạch xem mái và khóa. Giấy đã qua được một quãng đường nước không lấy mất; điều khó kế tiếp là để từng người nói đúng phần mình trước những người có quyền hỏi lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch359.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm năm mươi hai, sợi dây quanh gói bản sao nằm khô trên bàn gạch, người giữ nhật đối từng trang trước khi trao người chuyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch359-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

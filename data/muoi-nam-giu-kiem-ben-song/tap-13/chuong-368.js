@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hết giờ, cô buộc gói muối còn lại mang theo, chừa cho cậu phần đã hỏi. Người đưa giúp theo cách cô thuận, không để Lưu đứng lên tiễn. Cậu gọi tên cô trước khi cô quay ra cửa; cô nhìn lại, nghe được lời hẹn chỉ để lần sau tự báo nhau giờ. Bữa cơm chưa sửa được một cái tai hay một bàn tay, nhưng không ai phải trả nó bằng phần đời chưa nhận cho đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch368.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm lẻ hai, Miên mở gói muối rang, ngửi thử rồi buộc lại cho khỏi ẩm, lượt ghé phòng Lưu chỉ dài tới giờ người đưa đã nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch368-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

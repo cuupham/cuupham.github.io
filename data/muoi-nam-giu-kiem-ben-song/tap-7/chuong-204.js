@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lưu ngồi ăn phần khoai còn lại, nghĩ một chỗ có thể thuộc về ai mà vẫn có giờ đóng. Tối đó cậu viết trên mảnh giấy tính việc của mình một buổi nghỉ trước khi thêm bất kỳ việc mới nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày bốn trăm lẻ bốn, Miên đếm tiền nước bên củ khoai nướng đã nguội, phải quyết nhận thêm một tuần hay thu gọn lịch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

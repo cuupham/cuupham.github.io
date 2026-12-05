@@ -30,3 +30,18 @@ export const CHUONG = {
     "Đến giờ, Miên rửa chiếc bát mới rồi úp cạnh bát của Vạn. Cô mang bài về, không mang theo một phiên chăm chưa nhận. Lưu nhờ kéo rèm xuống bớt nắng; cậu đã có bữa ăn mình muốn, và để cô đi khi buổi gặp kết thúc. Trên bàn, chỗ bát vừa nhấc còn một vòng nước mỏng, khô dần mà không cần ai ngồi canh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch343.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm mười sáu, Miên đặt chiếc bát mới xuống bàn rồi dịch nó khỏi mép tay phải của Lưu, chỉ có một bữa trước giờ về học.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch343-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

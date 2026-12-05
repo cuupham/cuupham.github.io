@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cuối buổi, Lộc cất bản gốc cùng biên trả. Người đưa gỗ đã kịp rời trước lượt hàng. Không ai được tuyên vô can hay mất hết lời chỉ qua một câu lề. Món công có người làm, lỗi suy có người nhận; lần đầu từ lúc nhắc tờ giấy, Lưu biết chính xác điều mình sẽ thôi đem nó ra hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm năm mươi, người từng mang gỗ đặt bản nhận riêng lên bàn tiếp đơn, ông muốn về kịp lượt hàng chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Một bì gửi đi mang bản chứng mới và câu hỏi đã hẹp hơn. Ở đầu kia, người nhận phải tìm dòng cho phép xuất phần tiền này, không phải viết một lời chung rằng quân cần ăn. Lưu để khoảng trống dưới mục quyền lệnh. Khoảng trống ấy giờ có bờ rõ, và cậu muốn câu trả lời đủ sức đứng trong bờ đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm bảy mươi mốt, tấm đỡ được kéo khỏi giọt nước rơi từ khuỷu áo người mới tới, bên giữ sổ quân nhu mở chứng nhận theo phạm vi đã thuận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

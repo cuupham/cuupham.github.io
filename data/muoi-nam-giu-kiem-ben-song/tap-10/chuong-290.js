@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài cửa sổ, chiếc đò đi hết vệt nắng. Cốc vẫn ở chỗ vừa đặt, bì tin đã cất với biên và khoản công khép. Lưu gọi Vạn xin nước, không thử với để mừng một tiến triển. Một thân thép đã chịu được phép đối cụ thể; phần đời quanh nó vẫn cần những người được về, những cơ thể được nghỉ và một bữa ăn chưa phải đợi thanh kiếm nối xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch290.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm năm mươi ba, Miên đặt chiếc cốc ở phía cửa sổ, nơi Lưu chỉ cần gọi là có người đưa mà không phải với qua bàn, bì đối chứng tới trong lượt đọc đã hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch290-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

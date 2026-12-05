@@ -24,3 +24,18 @@ export const CHUONG = {
     "Buổi tối, Miên khâu thêm vài mũi rồi cất kim. Cô chưa nhận được khoản bù, tai trái vẫn im, còn phần hồ sơ chưa xong đã có nơi đánh dấu để trở lại. Trong chiếc túi mới, cô để giấy hẹn ở ngăn dễ tìm nhất, phía sau là mảnh vải thừa đủ vá cho chính mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm mười sáu, Miên chọn mảnh vải màu lá đã phai để may túi đựng những tờ nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

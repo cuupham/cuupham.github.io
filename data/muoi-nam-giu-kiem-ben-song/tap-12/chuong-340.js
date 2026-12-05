@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài trạm, nước vẫn ép vào phía cửa chưa sửa xong. Trên bảng, đường đưa dân còn một khoảng chưa có người nhận; người coi gửi yêu cầu bổ sung trước khi khép buổi. Trong gian gạch, sổ nằm khô trên giá. Giữ được chúng hôm nay đã đủ rõ để tính việc mai mà không phải bắt đầu lại từ những trang mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch340.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm mười, mùi dây gai mới lẫn trong nắng sau mưa, người coi cửa đứng ở nền chờ nhìn hai phu đưa một chiếu trống theo lối bờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch340-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

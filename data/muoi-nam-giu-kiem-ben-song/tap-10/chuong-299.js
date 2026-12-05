@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi ký xong, Kha ở lại ghế nghỉ đủ giờ mới đứng. Ông vẫn chưa biết câu trả lời sẽ đòi mình bỏ điều gì. Tờ yêu cầu đi khỏi bàn có số chuyển rõ, có nơi phải đáp và có phần ông chưa được kể thay. Lần này, chỗ dừng đã thành một câu hỏi có thể bị trả lời, không còn chỉ là một cánh cửa ông đứng chắn bằng vai mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch299.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm tám mươi sáu, Kha kéo tờ xin đối khoản hộ vận lại gần người viết, ông chỉ được yêu cầu xem một số chuyển trong bản chứng đã cấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch299-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

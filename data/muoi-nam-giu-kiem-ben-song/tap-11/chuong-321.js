@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi bao giấy được bọc lại, mưa đã thưa. Lưu nghe tiếng mái chèo khua ngoài bến mà không thấy người chèo. Cậu chọn đi tiếp một đoạn có thể kiểm, chịu để phần còn lại chưa sáng. Trước khi buộc một người mang tiếng nuôi cuộc tranh quyền, họ phải chứng tiền đã tới tay nào và đã được dùng theo quyền gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch321.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm sáu mươi hai, nước mưa đọng trên mép bao, chưa chạm tới phần giấy được kê cao, người nhận rũ áo ngoài trước khi mở lời đáp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch321-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

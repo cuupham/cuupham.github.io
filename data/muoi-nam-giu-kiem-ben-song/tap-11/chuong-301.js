@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi sau được đặt đúng phần đã chấp thuận, có tiền và chỗ dừng. Lưu ký lời xin phần nhận tương ứng, thôi đòi một tờ giấy phải trả lời hết. Nếu khoản ấy đã được trả, cậu cần tìm người đã gánh nó; nếu chưa, cậu cần biết ai còn bị đòi. Hai đường ấy chưa thể đi bằng cùng một lời buộc tội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch301.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm chín mươi bốn, Vạn đặt bì thư cách chén nước của Lưu một bàn tay, nơi giữ sổ hộ vận đã trả lời được tra đúng số chuyển khoản phụ thu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch301-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

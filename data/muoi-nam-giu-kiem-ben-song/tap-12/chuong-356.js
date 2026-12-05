@@ -34,3 +34,18 @@ export const CHUONG = {
     "Sau khi cô đi, cậu nhìn chiếc khăn dưới bát còn hằn vòng ướt. Cậu nhờ Vạn viết bỏ câu còn tai kia trong tờ thư nháp, không thay bằng lời lớn hơn. Khi gặp lại, cậu cần nhớ quay mặt về phía cô; hôm nay một thay đổi nhỏ ấy đã là việc cậu có thể làm thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch356.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm bốn mươi, chiếc bát Miên mua được đặt bên phải chỗ cô ngồi, có một miếng khăn dưới đáy cho khỏi trượt, cô muốn tự ăn một bữa bằng bát mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch356-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

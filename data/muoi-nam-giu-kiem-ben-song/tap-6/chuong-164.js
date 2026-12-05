@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, mưa lớn hơn. Người trạm kiểm gói đã khô, cất cao khỏi nền, chừa bản nhận ngoài ngăn để sáng đối lại. Gói thư có nơi đi, người giữ có tên, khoản chậm có người trả. Rạng nằm nghe mưa trên mái mới vá của chị. Những thứ đã chuẩn bị không khiến con nước phải thuận, nhưng ít nhất sáng mai anh biết điều gì sẽ khiến mình quay về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ích báo thuyền chưa rời vì phải thay ván mạn, đò thư chỉ nhận hòm kín của người có tên trong sổ gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

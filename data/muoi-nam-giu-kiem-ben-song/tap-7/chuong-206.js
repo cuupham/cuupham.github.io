@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài hiên bếp đã dập lửa. Lưu nhờ buộc thư vào sáng mai, đặt nó cạnh chén rỗng, và nằm xuống với một việc nhỏ chưa làm xong mà vẫn ngủ được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm lẻ chín, Nghiêm trả lời ghế Nứa sửa đã bán, thằng bé nhận sửa trong giá đã hẹn, Lưu muốn gửi nó chút tiền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

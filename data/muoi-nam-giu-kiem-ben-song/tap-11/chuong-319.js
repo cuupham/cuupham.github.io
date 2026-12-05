@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối chiều, cửa đã qua được chỗ cạ. Người thợ đóng thử khi tay không, rồi để chủ nhà tự mở từ trong. Ông chỉ nhận phần công đã thuận sau lần thử ấy. Bản báo nằm trong túi trên móc áo, không trên bàn cho khách xem. Hôm nay ông có một việc làm xong, còn vụ việc của mình được phép chưa xong; hai điều ấy lần đầu không kéo ông về hai phía."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm năm mươi sáu, mùn gỗ bám vào cổ tay người thợ khi người báo tin tới, ông đang thử cánh cửa đã sửa cho người thuê mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

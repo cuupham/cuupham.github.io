@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều đó, người thợ mang giấy về như khi tới, nhưng có một bản mô tả tình trạng nằm cùng túi. Ông đưa nó cho vợ đọc ở ngưỡng cửa rồi mới vào nhà. Lần tới chưa chắc giấy giúp ông hết nợ; ít nhất, việc nó rời tay bao lâu đã trở thành câu ông được quyền hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm ba mươi hai, người thợ giữ mép túi trong lòng, chưa đặt lên bàn, nhờ người ghi đọc giấy thu ở đây rồi trả lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

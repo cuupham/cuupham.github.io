@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người giữ nhận điều kiện ấy vào thư hỏi. Tờ hiện trạng trở lại bì với ngày ký cũ nguyên vẹn; trang kiểm có ngày xem mới. Hai tờ đã đứng cạnh nhau mà chưa nuốt mất khoảng trống của nhau. Lượt tới, một hình sửa cụ thể sẽ phải chịu ánh đèn đã đặt trước nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm bốn mươi hai, tại bàn hồ sơ trong kinh, người ghi đặt biên hiện trạng còn niêm ở bên phải, bên trái là quyển sổ kiểm vật do nơi lưu giữ mang tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

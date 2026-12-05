@@ -32,3 +32,18 @@ export const CHUONG = {
     "Khi cô về, Vạn mở sổ lịch để ghi việc kế. Lưu chỉ nhờ ghi câu cần hỏi người sống: Lộc có muốn khai phần đã biết dưới tên mình, và điều gì sẽ giúp ông được chọn mà không bị mua? Tên Trấn Lưu đã trở lại từ hòm rỗng; người tìm nó còn phải học cách để lời chứng trở về cùng người nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm mười một, Lưu nghe câu ấy trong phần đề nghị được người đại diện đọc sáng, bản chứng đã tới nơi nhận chính thức, bên từng chào tiền sao muốn mượn tên nhà kiếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên về đúng quãng đã dành để ngủ. Ở lại phòng, Lưu nghe tiếng người rửa đĩa ngoài hiên, không gọi lấy bì xuống nữa. Một buổi chiều đã dùng hết mà không đẩy vụ việc đi thêm. Cậu muốn nhớ nó như một buổi chiều có thật, không ghi vào lòng như món nợ phải làm bù ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm ba mươi tám, Miên mang tới hai quả ổi, chỉ ở tới khi bóng cột chạm mép ghế, Lưu nhờ Vạn cất bì giấy trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

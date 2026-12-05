@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối ngày, Miên ký thuê thử bảy ngày, chỉ bắt đầu nhận khi nước, lối cáng và người chuyển đều đủ. Hực ký phần nhà và dụng cụ của mình. Đào ký buổi giám sát, ghi cả giờ nghỉ. Tấm bảng chưa treo, được cuộn cạnh thùng có nắp. Lưu không có tên ở hàng người chịu trách nhiệm chữa. Cậu thấy thiếu, rồi thấy nhẹ. Khi Miên hỏi mai ai thử đường ngoài bến, cậu nói hãy để người biết nước quyết, mình sẽ nghe phần họ muốn kể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đẩy chiếc chiếu thứ ba trở lại vách, hai chỗ nằm phải chừa lối quay cáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

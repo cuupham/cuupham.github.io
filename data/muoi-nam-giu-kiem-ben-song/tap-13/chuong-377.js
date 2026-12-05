@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lưu nhìn chỗ trống nơi tủ nhỏ đáng lẽ đặt một thanh kiếm làm quen tay. Cậu muốn có ngày tự nhận việc nghề bằng sức mình, còn hôm nay phải chịu cả việc người khác không hài lòng với câu trả lời hẹp. Thanh kiếm đã tìm thấy vẫn chưa được dùng để ngồi thay một người trong phiên xét."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch377.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm ba mươi mốt, người đại diện của Trác đặt câu hỏi trong buổi chuẩn bị, mang theo bản đối kỹ thuật đã cấp chung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch377-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

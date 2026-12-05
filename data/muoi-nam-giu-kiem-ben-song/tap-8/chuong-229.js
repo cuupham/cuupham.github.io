@@ -29,3 +29,18 @@ export const CHUONG = {
     "Quỳnh báo công tra đã hết phần nhận, chờ xác nhận khoản cuối trước khi khép. Lưu thuận trả, không giữ phí để buộc cô tìm thêm tên kiếm. Một trang đã bị sửa cho đúng trước mắt người làm nó; cậu không có lý do đòi sự thật đi nhanh hơn chỉ vì lần này nó đã gần điều cậu mong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm bảy mươi tám, Quỳnh giữ tay ở mép bản sao khi người coi hồ sơ ghép mấy chữ tắt thành tên một kho quen, chữ đầu nằm trên dòng kiện dài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vạn im một lúc rồi gấp sổ công. Bản kết được đưa vào bì đã ghi đúng phần khép: có tiền nhập, đúng khoản, đúng kỳ; nguồn tiền tại bến chưa đối. Lưu nghe tiếng buộc dây và thấy con đường điều tra đổi hướng thật sự. Nó không còn chạy tới cánh cửa kho đóng nữa, mà quay về những người có thể đã phải đưa tiền trước khi chiếc túi được mang tới đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch305.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm lẻ chín, người ghi đọc lượng tiền và đơn vị trước khi mở chứng nhập, họ phải trả lời khoản chuyển riêng trên chứng thép đã được kho nhận hay chưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch305-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

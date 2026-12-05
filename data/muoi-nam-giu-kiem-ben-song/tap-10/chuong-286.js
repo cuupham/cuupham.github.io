@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi Quỳnh đi, chiếc bánh thường chị chưa ăn hết được gói mang về. Lưu nhìn túi đã nhẹ giấy mà vẫn có đồ riêng của chị. Cậu nhờ Vạn đóng mục công cuối, rồi hỏi hôm nay còn đủ giờ nghe chuyện cái mái bếp không; Vạn bảo chị đã ra cổng. Lưu gật, để chuyện ấy dành cho một lần gặp khác nếu cả hai cùng muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm ba mươi tám, Quỳnh nói trước khi mở túi lấy bản đối công, chị không nhận chuyến quay lại, ghé mái chăm trong một lượt việc riêng đã tới bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

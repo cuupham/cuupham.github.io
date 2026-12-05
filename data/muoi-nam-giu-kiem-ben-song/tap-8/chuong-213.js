@@ -29,3 +29,18 @@ export const CHUONG = {
     "Vạn đem bát cháo tới, hỏi có đợi tin rồi ăn không. Lưu lắc đầu. Cậu ăn lúc còn nóng, trong đầu vẫn thấy chiếc bàn chắn lối. Sau chiếc bàn ấy là một người có lý do để muốn nền kho trống; muốn đi qua, cậu phải tìm đúng một vật, không thể bắt cả kho mang tên điều mình đang tìm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm hai mươi chín, người coi kho kê bàn ra giữa lối, chặn Quỳnh trước khi cô tới dãy chứa, hỏi ai trả tiền nếu một chữ hòm làm cả kho phải nằm chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

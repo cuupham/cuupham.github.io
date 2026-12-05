@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều cô đi học, người giúp đổi ca, cửa được khép vừa gió. Lưu đặt tờ hỏi hồ sơ vào ngăn việc ngày mai. Dưới mái quay về phía nước, cậu ở lại cùng những người có thể rời ca, và không cần giữ một thanh kiếm trong tay để chỗ ấy còn dành cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày bốn trăm hai mươi, tấm bảng mới quay ra sông, mái mở đúng giờ có Đào, người đun nước và hai chỗ nhận đã dọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

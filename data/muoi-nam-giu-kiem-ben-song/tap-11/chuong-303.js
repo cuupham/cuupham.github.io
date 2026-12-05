@@ -32,3 +32,18 @@ export const CHUONG = {
     "Nắng đã đi khỏi chén cơm lúc cô mang túi ra sân. Phần cá còn được cất đúng bữa sau, việc thay ca vẫn do trạm giải quyết. Lưu ở lại với vị mặn trên đầu lưỡi, lần đầu trong buổi không nghĩ phải gửi thêm gì theo một người mình vừa muốn giữ lâu hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm lẻ một, Miên lấy chén cơm về phía có nắng, để Lưu chọn ngồi lại chỗ mát, buổi ghé do cô hẹn sau lớp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

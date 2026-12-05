@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Sa ngồi vá áo, nghe em nói về ca mất rồi hỏi thuyền phủ có cho mình giữ bản không. Rạng bảo đang hỏi. Bà đặt kim xuống: vậy chờ câu ấy trước, đừng lấy chỗ ngủ đổi mất cách cãi lại lời người khác. Cháu bé đã ngủ, một tiếng ho còn vướng trong ngực. Anh thu mái che cửa sổ cho mưa khỏi hắt, lần đầu không hứa với chị rằng cứ khai rồi mọi việc sẽ khá ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rạng trải biên nhận tiền lái lên bàn, tên người trả thuộc đội Chương, nằm giữa lời Sa và lời anh bác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
