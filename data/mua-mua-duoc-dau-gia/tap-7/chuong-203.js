@@ -21,7 +21,7 @@ export const CHUONG = {
     "Hai người đối giá mới. Nghi trừ chi phí in thử, đi lại và phần sinh hoạt phải giữ, rồi đối với báo giá nước sơ bộ. Nếu hoàn tất và được trả đủ, phần còn lại có thể xét chuyến trả nợ riêng.",
     "Cô không nói khoản vay với người mua để xin nhận sớm. Bên kia cần bộ bài hữu ích, không cần gánh kế hoạch của cô. Ngày thử được nhận cho hôm sau, tiền chỉ tới khi bản đúng phạm vi được nhận.",
     "“Nếu tôi thấy không dùng được thì sao?”",
-    "“Anh chỉ chỗ không đạt phần mình đã nhận. Tôi sửa trong lượt đã tính. Việc ngoài bộ này phải hỏi lại, không để một khoản thành công sửa mãi.”",
+    "“Ông chỉ chỗ không đạt phần mình đã nhận. Tôi sửa trong lượt đã tính. Việc ngoài bộ này phải hỏi lại, không để một khoản thành công sửa mãi.”",
     "Người mua đọc điều kiện rồi đồng ý đặt việc. Nghi nhận bản đặt, chưa viết hóa đơn đã thu. Khi đứng dậy, cô thấy nỗi nhẹ nhõm đi nhanh hơn chứng cứ, phải tự giữ nó lại ở một buổi có việc thật.",
     "Về bàn, cô cất bộ nguồn cũ trước khi bắt đầu soạn. Phương pháp đặt câu hỏi là điều cô đã học; hình ảnh và lời nhận xét có phạm vi riêng không vì thế thành nguyên liệu tự do cho mọi món hàng mới.",
     "Cô viết lại ô giờ vừa sai, đặt nhãn ngay cạnh từng ô thay vì giấu trong lời giải. Người học sẽ phải chọn có cần hỏi thêm; họ không được luyện cách đoán ý tác giả bằng một câu có vẻ rất chắc.",
