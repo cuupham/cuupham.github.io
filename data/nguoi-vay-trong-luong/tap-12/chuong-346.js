@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bà Sồi trải bản điều kiện mới vào chiếc hộp sợi, để mọi người xem trước ngày quyết định. Tờ giấy không còn chỗ cho lượt hàng họ đã bỏ, nhưng có dòng trả lời về kiện tới muộn và người nhận khi hết giờ. Bà đọc tới đó hai lần, nhớ chiếc ghế trống trong buổi đầu. Bên ngoài, Vối treo lên móc một chiếc áo vừa giặt, khoảng trống của hai bó hàng dùng được cho việc khác. Trên bến chưa có biển dịch vụ thêm; người cần đi vẫn xem lịch đang có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Sồi trải bản điều kiện mới vào chiếc hộp sợi, để mọi người xem trước ngày quyết định. Tờ giấy không còn chỗ cho lượt hàng họ đã bỏ, nhưng có dòng trả lời về kiện tới muộn và người nhận khi hết giờ. Bà đọc tới đó hai lần, nhớ chiếc ghế trống trong buổi đầu. Bên ngoài, Vối treo lên móc một chiếc áo vừa giặt, khoảng trống của hai bó hàng dùng được cho việc khác. Trên bến chưa có biển dịch vụ thêm; người cần đi vẫn xem lịch đang có.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

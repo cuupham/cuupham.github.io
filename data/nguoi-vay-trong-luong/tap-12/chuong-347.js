@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối đó, Rêu mở ngăn xếp tờ đầu vào cạnh giấy kết quả, thấy vết tẩy ở phép đổi cũ còn nguyên. Em cất cả hai, không dùng tờ mới che lỗi của tờ trước. Ngoài phòng, người nhà nhắc mai mua gừng như đã chọn từ hôm tìm đồng tiền. Em ghi vào giấy đi chợ, rửa bút rồi đi ngủ. Trên bàn không có lời thề phải thành người thay Kha. Một khóa học đã xong bằng tên em, đủ nhỏ để hiểu rõ, đủ dài để bàn tay em bớt vội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối đó, Rêu mở ngăn xếp tờ đầu vào cạnh giấy kết quả, thấy vết tẩy ở phép đổi cũ còn nguyên. Em cất cả hai, không dùng tờ mới che lỗi của tờ trước. Ngoài phòng, người nhà nhắc mai mua gừng như đã chọn từ hôm tìm đồng tiền. Em ghi vào giấy đi chợ, rửa bút rồi đi ngủ. Trên bàn không có lời thề phải thành người thay Kha. Một khóa học đã xong bằng tên em, đủ nhỏ để hiểu rõ, đủ dài để bàn tay em bớt vội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
