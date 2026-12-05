@@ -13,3 +13,18 @@ export const CHUONG = {
     "Lúc ra cửa, cả ba phải đợi người trực kiểm lại đèn tuyến dưới. Gió kéo tà áo Vừng, Trầm cài nút hộ rồi buông, nhắc đường về có trạm nghỉ. Kha được xe đón ở cửa thấp, hẹn sau dọn kho sẽ mời hai người ăn bánh Dẻ tại chỗ. Ông đưa tay nhận tờ địa chỉ dù đã biết, nói để Vừng tự xem lịch. Cậu nhìn họ đi qua vùng sáng có rào và tấm chắn, những người vừa dành cả ngày giữ một điều riêng của người chết giờ trở lại với bữa tối của chính mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lúc ra cửa, cả ba phải đợi người trực kiểm lại đèn tuyến dưới. Gió kéo tà áo Vừng, Trầm cài nút hộ rồi buông, nhắc đường về có trạm nghỉ. Kha được xe đón ở cửa thấp, hẹn sau dọn kho sẽ mời hai người ăn bánh Dẻ tại chỗ. Ông đưa tay nhận tờ địa chỉ dù đã biết, nói để Vừng tự xem lịch. Cậu nhìn họ đi qua vùng sáng có rào và tấm chắn, những người vừa dành cả ngày giữ một điều riêng của người chết giờ trở lại với bữa tối của chính mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
