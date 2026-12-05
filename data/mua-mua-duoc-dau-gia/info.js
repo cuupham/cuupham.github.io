@@ -197,6 +197,22 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 222–226, chương 246–250",
       "suKien": "Lâm hoàn tất bán phần quả nhỏ hơn sau khi loại quả mềm, dùng phần tiền riêng còn lại sau chi của lô ấy trả trước một việc chuyển ca hữu hạn. Người mới xem lối ngày 223, nhận quãng ngắn ngày 224; thử chỗ đặt không ổn rồi đổi, không nhận tưới thay. Buổi chuyển thật dừng làm khô vệt đổ, giảm lượt, kết và dọn đúng giờ; người làm rời, không nối lịch. Lâm loại quả hỏng ở phần chờ, giữ gói hạt mới chưa gieo, cho Nghi ghi riêng sự việc không giá/lượng hay dùng cho khách. Rà ngày 226 giữ giới hạn nguồn, nghĩa vụ cũ và kết quả vườn hữu hạn; tự rà tiếp ngày 236 hoặc thay đổi phù hợp, không hạn cứu hạt hay lịch người ngoài."
+    },
+    {
+      "moc": "Ngày 227–231, chương 251–255",
+      "suKien": "Lâm sửa mép tấm che đang đẩy gói mới ra cạnh, mất giờ lựa quả; hỏi người bán trước khi mở gói, tách ít hạt và giữ phần chính khô. Ông thử chỗ kê và nước thoát, giữ bàn ăn cùng lối đi. Nghi tới bữa cơm đã nhận, chỉ nhìn chỗ mới từ lối cha cho, không nhận chăm thay. Ngày 231 Lâm gieo một phần nhỏ sau khi hỏi cách gieo, phần dư giữ riêng; chưa có mầm mới xác nhận, lượt lựa dãy ngoài tự định bị bỏ."
+    },
+    {
+      "moc": "Ngày 232–236, chương 256–260",
+      "suKien": "Lâm dừng lượt mang nước khi tay mỏi, đặt ca và nghỉ; việc vườn còn lại không được chuyển thành ca miễn phí. Một lô quả nhỏ mới được kiểm tại chỗ và trả tiền, ông loại phần không nhận, không bảo đảm cả vụ hay tính lợi nhuận ròng. Nghi từ chối điều kiện dùng chuyện vườn thật để bán trang mẫu, không có giao dịch mới. Lâm ngừng rót khi nước rỉ chạm chân kê, dùng bát nhận rỉ với khoảng hở dưới lỗ thoát và nhận thêm việc đổ sau lượt, bỏ việc dọn tự định; chỗ gieo còn chưa thấy mầm trong lượt nhìn; gói chính và phần hạt tách vẫn giữ khô. Rà riêng ngày 236 phân biệt lời cha kể với lần trực tiếp tới, giữ nghĩa vụ cũ và tự rà tiếp ngày 246 hoặc thay đổi phù hợp; arc 9 chưa khép."
+    },
+    {
+      "moc": "Ngày 237–240, chương 261–265",
+      "suKien": "Lâm giữ quả cho bữa riêng trước lô bán chưa nhận, bỏ ý gieo thêm khi chưa có công và nước. Nghi hẹn bữa trưa có giờ về, bỏ phần sửa mẫu tự định. Ngày 240 Lâm trực tiếp thấy một mầm mới ở phần gieo ngày 231, không đào hay nhận cả gói sống; Nghi tới đúng giờ, đứng ở lối cha chỉ và cùng nhìn, rồi ăn, dọn phần được nhờ và về trước quãng nghỉ. Ghi chú chỉ giữ riêng theo phép cha; dự trữ khô chưa thử hết, không cứu được cả vườn."
+    },
+    {
+      "moc": "Ngày 241–246, chương 266–270",
+      "suKien": "Lâm tách quả hỏng ở phần dãy ngoài tới được, không nhập mầm mới thành tiền bù. Nghi giao và được trả cho trang mẫu giả định của người mua mới, sửa một chỗ rồi kết việc, không dùng vườn thật hay nguồn Đông. Ngày 243 Lâm trả tiền riêng mua ít nước chăm hơn định, trả công chuyển và nhận hữu hạn tại sân; người mang rời đi, không còn ca giúp. Ngày 245 ông thấy hai phần lá mở trên một mầm, không nhận cây khỏe hay cả gói sống; giữ phần khô, chấp nhận một lần ngủ. Rà ngày 246 phân biệt quan sát ngày 240 với lời cha kể và phần chưa biết, giữ mọi nợ và giới hạn cũ; tự rà tiếp ngày 256 hoặc thay đổi phù hợp. Arc 9 khép bằng mẫu gieo có mầm, dự trữ còn giữ và bữa/nghỉ đã diễn ra, không cứu mọi vườn; truyện tiếp tục tới mốc 420 cố định."
     }
   ],
   "quanHe": [
@@ -1806,7 +1822,7 @@ export const STORY_INFO = {
   "tap9": {
     "id": "tap-9",
     "tenTap": "Tập 9 · Mùa khô ở giữa mưa",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-241",
@@ -1956,6 +1972,36 @@ export const STORY_INFO = {
         "id": "chuong-265",
         "soChuong": 265,
         "tieuDe": "Bữa ăn sau một lần nhìn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Phần không còn để bán",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Người mua chỉ nhận trang mẫu",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Nước mới không đi bằng lời hứa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Hai lá không che hết dãy cây",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Những điều còn sống có phần riêng",
         "arc": "arc-09"
       }
     ]
