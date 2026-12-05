@@ -97,6 +97,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 48–51, chương 71–75",
       "suKien": "Nghi bán đối chiếu câu hỏi và buổi học đọc nguồn có giới hạn; giữ giờ việc trạm nên mất thêm buổi khách. Người giữ hàng bán được một phần số dư ngay tại kho, chịu giá thấp hơn; không mở tuyến. Hai cách giải thích có thể cùng đúng, khách học tự đọc không cần mua lại phần ấy; không có quan trắc mới."
+    },
+    {
+      "moc": "Ngày 52–56, chương 76–80",
+      "suKien": "Kết thúc giờ quan sát đã cấp, báo khoảng thiếu nguồn; mưa tự nhiên khiến kho giữ chuyến và đầu nhận đổi bữa. Hai người dùng nguồn tài trợ riêng lượt đo độc lập có điều kiện; lượt thực thấy nước mảnh ở hõm cỏ, không biết nguồn hay đỉnh mưa. Phát nguồn cùng lúc, thu công giải thích riêng; rà nợ nước chưa có phần trả mới, giữ giới hạn công trình và quyền mùa."
     }
   ],
   "quanHe": [
@@ -674,6 +678,36 @@ export const STORY_INFO = {
         "id": "chuong-75",
         "soChuong": 75,
         "tieuDe": "Người đọc tự chỉ vào ảnh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Giờ quan sát cuối",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Bữa ăn đổi món",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Không mua ngày mưa đã qua",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Vệt nước chỉ dài tới mép ảnh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Phần đã mua, phần còn nợ",
         "arc": "arc-03"
       }
     ]
