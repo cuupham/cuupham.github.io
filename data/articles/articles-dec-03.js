@@ -64,7 +64,7 @@ export const ARTICLES_DEC_03 = [
       "<p>Hãy bắt đầu bằng 5 phút vận động nhẹ tại nhà, ở nhịp bạn thấy thoải mái. Đi bộ tại chỗ là động tác mở đầu đơn giản và không cần dụng cụ. Vài phút cử động có thể làm ấm cơ thể và giúp bạn tỉnh táo hơn.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp một người đi bộ tại chỗ, nâng nhẹ một gối, bên cửa sổ mở trong phòng khách sáng vào buổi sáng, không chữ và không logo\"><figcaption>Đi bộ tại chỗ để bắt đầu buổi tập.</figcaption></figure>",
       "<h2>Bài tập 5 phút tại nhà</h2>",
-      "<p>Ngay sau khi thức dậy, hãy khởi động từ từ bằng cách xoay nhẹ các khớp trước khi vào bài. Để phần giãn cơ đến cuối buổi và tránh giữ tư thế kéo giãn sâu ngay lúc bắt đầu tập.</p>",
+      "<p>Ngay sau khi thức dậy, hãy khởi động từ từ bằng cách xoay nhẹ các khớp trước khi vào bài. Để phần giãn cơ đến cuối buổi và tránh giữ tư thế kéo giãn sâu ngay lúc bắt đầu tập. Kéo giãn sâu khi cơ thể chưa ấm có thể làm bạn đau ngay ở vùng cơ đang kéo.</p>",
       "<ol><li>Phút 1. Đi bộ chậm tại chỗ rồi tăng nhịp từ từ.</li><li>Phút 2. Tập squat chậm, giữ lưng thẳng và để đầu gối hướng theo mũi chân.</li><li>Phút 3. Bước sang hai bên hoặc đi bộ tại chỗ nhanh hơn một chút, ở nhịp vẫn nói chuyện thoải mái.</li><li>Phút 4. Chống đẩy vào tường hoặc giữ tư thế plank.</li><li>Phút 5. Giãn cơ nhẹ nhàng và hít thở sâu.</li></ol>",
       "<h2>Buổi tập dài hơn cho người mới</h2>",
       "<p>Khi đã quen với buổi tập ngắn, bạn có thể tăng dần thời lượng lên 10–20 phút. Duy trì nhịp thoải mái trong suốt buổi tập. Khi tập động tác mới, hãy chú ý làm đúng tư thế trước khi tăng số lần lặp.</p>",
@@ -74,7 +74,7 @@ export const ARTICLES_DEC_03 = [
       "<p>Tổ chức Y tế Thế giới (WHO) khuyến nghị người trưởng thành vận động cường độ vừa ít nhất 150 phút mỗi tuần. Một cách chia thời gian là vận động khoảng 30 phút mỗi ngày, 5 ngày mỗi tuần. Tập 5 phút vẫn hơn là không vận động, nhưng riêng 5 phút không thể thay thế mức khuyến nghị này.</p>",
       "<p>Một buổi tập ngắn vào sáng sớm không quyết định việc giảm cân. Với mục tiêu này, tập đều đặn và ăn uống phù hợp có vai trò lớn hơn. Tổng lượng vận động trong cả ngày cũng quan trọng hơn việc tập riêng vào buổi sáng.</p>",
       "<h2>Bắt đầu bằng đi bộ tại chỗ</h2>",
-      "<ol><li>Sáng mai, thử đi bộ tại chỗ ở nhịp thoải mái để làm quen với việc vận động sau khi thức dậy.</li><li>Khi muốn đi bộ lâu hơn, xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a>.</li></ol>"
+      "<p>Sáng mai, hãy đặt hẹn giờ một phút để đi bộ chậm tại chỗ như ở bước đầu của bài tập. Khi muốn đi bộ lâu hơn, xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a>.</p>"
     ]
   },
   {
@@ -122,7 +122,7 @@ export const ARTICLES_DEC_03 = [
       "<p>Với kem xi, khoảng 4–8 lần mang là mốc để xem màu da có cần làm mới. Nếu thường xuyên đi đôi đó, bạn cũng có thể kiểm tra màu da khoảng mỗi tháng. Khi màu đã nhạt, dùng một lớp kem xi mỏng để làm mới màu da.</p>",
       "<h2>Giày ướt cần hong tự nhiên</h2>",
       "<p>Hong giày ở nhiệt độ phòng, xa nguồn nhiệt trực tiếp. Bạn có thể đặt giấy báo vào trong giày để hút ẩm và thay giấy khi cần. Đợi da khô hẳn rồi mới dùng kem dưỡng hoặc sản phẩm chăm sóc phù hợp.</p>",
-      "<ul><li>Tránh ngâm giày hoặc cho vào máy giặt.</li><li>Tránh phơi giày dưới nắng trực tiếp.</li><li>Tránh dùng máy sấy tóc để hong giày.</li></ul>",
+      "<ul><li>Tránh ngâm giày hoặc cho vào máy giặt.</li><li>Tránh phơi giày dưới nắng trực tiếp.</li><li>Tránh dùng máy sấy tóc để hong giày. Ngâm hoặc giặt máy có thể làm giày mất phom, còn nắng gắt hay hơi nóng từ máy sấy có thể làm da khô cứng.</li></ul>",
       "<p>Khi giày đã sạch và khô, cất ở nơi khô thoáng, tránh chỗ ẩm. Cây giữ dáng giúp giày giữ phom khi cất. Nếu có vài đôi để thay, hãy mang luân phiên để mỗi đôi có thời gian khô giữa hai lượt mang.</p>",
       "<h2>Da lộn và nubuck chải khô</h2>",
       "<p>Chải khô da lộn sau mỗi lần mang để lấy bụi trên bề mặt. Với da lộn và nubuck, dùng bọt làm sạch khô chuyên dụng nếu cần xử lý vết bẩn còn lại sau khi chải. Tránh dùng nước hoặc xi trên hai loại da này.</p>",
