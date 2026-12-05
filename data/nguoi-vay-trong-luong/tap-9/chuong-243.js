@@ -14,3 +14,18 @@ export const CHUONG = {
     "Sáng kế, bảng kiểm kho sửa xong tới trước giờ hẹn. Thiếu hai chốt dự phòng so với ước lượng, lô đang dùng chưa quá hạn; giấy đặt bổ sung được hội bến duyệt trong ngân sách có thật. Miên đánh dấu nhận, chuyển người điều phối so lịch. Từ cửa cô thấy tàu khách lên tầng mây, nhỏ dần sau cột neo. Có những người còn muốn ở trên ấy, có người chưa có chỗ đi khác. Một tuyến hàng phải tính cho cả hai, bắt đầu bằng hai chiếc chốt có số rõ trên giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch243.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng kế, bảng kiểm kho sửa xong tới trước giờ hẹn. Thiếu hai chốt dự phòng so với ước lượng, lô đang dùng chưa quá hạn; giấy đặt bổ sung được hội bến duyệt trong ngân sách có thật. Miên đánh dấu nhận, chuyển người điều phối so lịch. Từ cửa cô thấy tàu khách lên tầng mây, nhỏ dần sau cột neo. Có những người còn muốn ở trên ấy, có người chưa có chỗ đi khác. Một tuyến hàng phải tính cho cả hai, bắt đầu bằng hai chiếc chốt có số rõ trên giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch243-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
