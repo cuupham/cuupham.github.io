@@ -89,9 +89,11 @@ export function gameCard(game) {
   thumb.setAttribute('aria-hidden', 'true');
   thumb.innerHTML = game.cover;
 
-  const status = createSpan('game-card-status', gameRecord(game.id).label);
+  const record = gameRecord(game.id);
+  const status = createSpan('game-card-status', record.label);
+  status.dataset.played = String(record.lastPlayed > 0 || record.score > -Infinity || record.label.startsWith('Kỷ lục:'));
   const meta = createSpan('game-card-meta');
-  meta.append(createSpan('', game.category), status, createSpan('game-card-play', 'Chơi'));
+  meta.append(createSpan('game-card-genre', game.category), status);
 
   const body = createSpan('game-card-body');
   body.append(
