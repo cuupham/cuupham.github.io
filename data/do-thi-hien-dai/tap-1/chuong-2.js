@@ -11,7 +11,7 @@ export const CHUONG = {
     "Anh nói nhẹ như vừa nhờ cô sửa một lỗi chính tả.",
     "Mai Anh gật đầu trước khi kịp nhìn lịch việc của mình.",
     "Đến ba giờ chiều, mưa đổ xuống khi cô vừa dựng xe trước cửa hàng ở đường Phan Xích Long. Nước từ mép mái hiên chảy thành sợi, văng lên gấu quần. Khang đứng bên trong, đẩy cửa cho cô bằng vai vì hai tay đang bê một thùng ly giấy.",
-    "“Chị cất giúp em chỗ nào?” cô hỏi.",
+    "“Em cất giúp anh chỗ nào?” cô hỏi.",
     "“Cứ để tôi. Em lau giày đi, sàn trơn.”",
     "Anh đặt thùng xuống rồi lấy cây lau nhà từ góc cầu thang. Mai Anh tranh thủ mở máy tính trên chiếc bàn sát tường. Trong đề xuất, cửa hàng này được gọi là điểm triển khai trọng tâm. Ngoài đời, nó có mười một bàn, một lối đi vừa đủ cho hai người tránh nhau và quầy pha chế hẹp hơn cô tưởng.",
     "Khang mang ra một tờ giấy in lịch ca.",
