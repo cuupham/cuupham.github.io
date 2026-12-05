@@ -68,3 +68,18 @@ export const CHUONG = {
     "An cầm túi sổ của Chi, kiểm tra khóa kéo rồi mới ra cổng. Trong danh sách phía trong, chỉ còn một dòng. Cậu đọc đủ tên Lê Mai Chi, không viết chữ cuối cùng lên trước nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước vạch, Hạ chọn dừng một lần để nhìn lại, Diệu Vân còn ngồi trên ghế, hai bàn tay bà trên gối, bà không giơ tay ra giữ mép khung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

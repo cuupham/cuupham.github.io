@@ -77,3 +77,18 @@ export const CHUONG = {
     "Phía sau họ, cửa khu y tế khép hờ. Có tiếng Quân hỏi thêm về tấm ảnh, giọng khó chịu vì chữ in quá nhỏ. Bách nghe thấy, đứng chậm lại một nhịp, rồi tiếp tục đi. Người bạn đã trở về có thể bực mình với một tờ giấy. Hôm nay, cậu để Quân được yên với việc ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách cúi nhìn cánh tay, tháo chiếc băng đội trưởng vẫn mang trên áo như một thói quen, đặt nó lên bàn, không giấu dưới quyển vở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

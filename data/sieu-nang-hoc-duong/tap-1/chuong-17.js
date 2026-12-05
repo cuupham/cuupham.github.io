@@ -83,3 +83,18 @@ export const CHUONG = {
     "Cậu không thêm chữ giải cứu vào vở. Hôm nay Duy vẫn ở bên kia. Cậu chỉ viết tên anh, ngay dưới tên người đã tự đưa bàn tay ra khỏi khoảng khuất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một người trẻ ngồi trên chiếc ghế thấp xuất hiện trong hình, áo khoác trực trường bạc màu, tay áo bên phải được xắn lệch, cạnh chân ghế có cục phấn nhỏ và một bình nhựa, người ấy nhìn vào máy, nheo mắt như nhìn vật gì rất chói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
