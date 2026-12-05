@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ở nhà, Miên ghi ngày đóng tiền nhà vào lịch của mình, cạnh ngày rảnh Du vừa nói. Cô viết thư cho Sen rằng tuyến đã có kỳ tiếp, không bảo từ nay mọi chuyến đều đi được. Gió ngoài cao vẫn có thể giữ tàu lại. Bác còn quyền sống ở Bãi Vành, và dưới này có người được trả để gìn giữ lối trở về trong phần việc họ nhận. Cô gấp thư, để mai đem gửi, rồi ngồi thêm dưới ngọn đèn vừa đủ sáng để nhìn màu vải."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch312.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở nhà, Miên ghi ngày đóng tiền nhà vào lịch của mình, cạnh ngày rảnh Du vừa nói. Cô viết thư cho Sen rằng tuyến đã có kỳ tiếp, không bảo từ nay mọi chuyến đều đi được. Gió ngoài cao vẫn có thể giữ tàu lại. Bác còn quyền sống ở Bãi Vành, và dưới này có người được trả để gìn giữ lối trở về trong phần việc họ nhận. Cô gấp thư, để mai đem gửi, rồi ngồi thêm dưới ngọn đèn vừa đủ sáng để nhìn màu vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch312-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
