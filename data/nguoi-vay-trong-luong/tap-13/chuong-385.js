@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ngày cuối lịch cũ, Lựu nhận đủ bàn giao, đóng ngăn và về đúng giờ. Người thay của lịch mới có chìa thuộc phần đã kiểm, biết giới hạn câu hỏi được nhận và nơi chuyển khi vượt phạm vi. Chị không để điện nhà thành một hàng dự phòng vô hạn. Ra sân, chị gặp Cành đang xách túi rau. Họ đi chung một đoạn, nói chuyện món ăn tối; trong kho, những bản giấy được cất bằng người và nguồn đã có hạn rõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch385.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày cuối lịch cũ, Lựu nhận đủ bàn giao, đóng ngăn và về đúng giờ. Người thay của lịch mới có chìa thuộc phần đã kiểm, biết giới hạn câu hỏi được nhận và nơi chuyển khi vượt phạm vi. Chị không để điện nhà thành một hàng dự phòng vô hạn. Ra sân, chị gặp Cành đang xách túi rau. Họ đi chung một đoạn, nói chuyện món ăn tối; trong kho, những bản giấy được cất bằng người và nguồn đã có hạn rõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch385-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

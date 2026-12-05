@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều Miên đi hàng cây về, cô mua một chiếc đĩa kê thay vì thêm cây. Chậu lá mới vừa đủ chỗ ở nhà. Cô kể Du nghe lúc anh ghé sau giờ làm, đặt chiếc đĩa lên bàn cho anh nhìn màu men. Dấu gửi thư còn trong túi, cô cất vào ngăn giấy riêng. Thư đang đi bằng đường của nó. Cô mở cửa sổ, nghe người bán bánh dọn hàng dưới ngõ, rồi hỏi anh ngày mai có muốn ăn phần rau còn lại không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch382.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều Miên đi hàng cây về, cô mua một chiếc đĩa kê thay vì thêm cây. Chậu lá mới vừa đủ chỗ ở nhà. Cô kể Du nghe lúc anh ghé sau giờ làm, đặt chiếc đĩa lên bàn cho anh nhìn màu men. Dấu gửi thư còn trong túi, cô cất vào ngăn giấy riêng. Thư đang đi bằng đường của nó. Cô mở cửa sổ, nghe người bán bánh dọn hàng dưới ngõ, rồi hỏi anh ngày mai có muốn ăn phần rau còn lại không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch382-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
