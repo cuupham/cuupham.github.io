@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Miên lấy lại túi của mình từ chỗ cất chung, so những thứ cần cho chuyến khảo. Lưu xin giữ hộ cô chiếc bát dễ vỡ, rồi hỏi có muốn mang nó theo không. Cô chọn mang. Cậu giúp bằng cách gọi người gói, không cố nắm dây cho có phần. Ngoài bến, Dực đã đo xong khoảng giữa hai trụ. Mỗi người đang chuẩn bị cho một chuyến đi khác nhau; chưa ai biết đường của mình sẽ chạm đường người kia ở chỗ nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quách Dực bước dọc cầu bến mới, gõ vỏ kiếm vào tấm ván cong, Rạng đòi xem giấy trước khi cho đo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

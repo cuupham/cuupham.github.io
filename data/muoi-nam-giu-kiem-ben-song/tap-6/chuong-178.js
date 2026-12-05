@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, giấy ghi vụ cản lối tới trạm. Kha đã rời địa chỉ khi chưa được thuận, Lưu có tên riêng vì đoạn cán, không phải bị ghi thay bạn. Cậu nằm nghiêng bên lành, thấy nhục vì thua, rồi thấy sợ hơn vì nếu Dực không nhường cho ghế tới, bạn mình có thể đã ngã trước. Cậu nhờ Vạn viết đúng những gì mình đã chọn. Cậu không cứu được mình khỏi cái giá bằng cách gọi người đối diện là kẻ ác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu tới bến đã mỏi, Dực mang giấy yêu cầu Kha trở lại địa chỉ báo để nhận buổi gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
