@@ -275,7 +275,7 @@ export const ARTICLES_DEC_02 = [
       "<ol><li>NHS gợi ý đọc thứ mình thích để thư giãn trước giờ ngủ và giảm dùng điện thoại hay máy tính bảng. Nếu có sách giấy, đặt sẵn cuốn sách ở chỗ đọc để dễ mở sách khi bạn muốn cất điện thoại.</li><li>Khi hết truyện, kẹp dấu vào mục lục để tối mai chọn tiếp. Nếu mắt đã díp trước đoạn kết, cứ đánh dấu ngay trang đang đọc. Một buổi đọc trước giờ ngủ có thể dừng ở đó, kể cả khi bạn mới đọc được vài trang.</li></ol>",
       "<p>Lỗi cố đọc hết truyện khi mắt đã díp làm giờ đi ngủ lùi lại. Nếu đã buồn ngủ trước đoạn kết, đánh dấu ngay trang đang đọc.</p>",
       "<h2>Bắt đầu tối nay</h2>",
-      "<p>Khi thấy mắt díp, đánh dấu ngay trang đang đọc rồi khép sách để giữ <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">giờ ngủ đã chọn</a>.</p>"
+      "<p>Khi thấy mắt díp, đánh dấu ngay trang đang đọc rồi khép sách để giữ <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">giờ ngủ đã chọn</a>. Nếu muốn đổi nhịp đọc vào tối khác, thử <a href=\"/bai-viet/bai-viet.html?bai=doc-tho-truoc-khi-ngu\">đọc thơ trước khi ngủ</a>.</p>"
     ]
   },
   {
@@ -374,8 +374,8 @@ export const ARTICLES_DEC_02 = [
       "<p>Đài trực tiếp phát theo lịch, nên cùng một kênh có thể hợp lúc ăn sáng mà tới giờ ra cửa lại không còn bản tin bạn cần. Thời sự chung và tin giao thông cũng phục vụ hai việc khác nhau, vì tin đường sá chỉ có ích nếu đúng khu vực bạn đi qua. Mốc bắt đầu và mốc tắt giúp tiếng đài không lấn vào việc cần tập trung.</p>",
       "<h2>Chọn kênh theo nhu cầu</h2>",
       "<ul><li>Bản tin: chọn một lượt tin ngắn nếu bạn chỉ cần nắm những việc chính trước khi ra cửa.</li><li>Kênh nhạc: thử một khung giờ ít lời dẫn nếu bạn muốn nghe nhạc trong lúc pha cà phê.</li><li>Chương trình trò chuyện: chọn người dẫn bạn thích nếu muốn nghe một giọng quen lúc ăn sáng.</li></ul><p>Với radio trực tiếp, đài chọn sẵn nội dung và phát theo lịch. Khi đã chọn kênh, bạn có thể mở qua sóng FM hoặc luồng phát trực tuyến của đài. Nếu chưa biết chương trình có hợp không, hãy nghe thử đúng giờ bạn thường dậy.</p>",
-      "<h2>VOV Giao thông 91 MHz, 6:30–9:15</h2>",
-      "<p>VOV Giao thông phát trực tiếp buổi sáng 6:30–9:15 trên FM 91 MHz. Bản tin toàn quốc hợp khi bạn muốn nắm thời sự chung. Với chuyến đi làm, hãy tìm đài địa phương hoặc luồng giao thông dành cho khu vực bạn đi qua. Trước khi lưu kênh, xem lịch phát để biết bản tin có lên sóng trước giờ bạn rời nhà hay không.</p>",
+      "<h2>VOV Giao thông Hà Nội, 6:30–9:15</h2>",
+      "<p>VOV Giao thông Hà Nội phát trực tiếp buổi sáng 6:30–9:15 trên FM 91 MHz. Bản tin toàn quốc hợp khi bạn muốn nắm thời sự chung. Với chuyến đi làm, hãy tìm đài địa phương hoặc luồng giao thông dành cho khu vực bạn đi qua. Trước khi lưu kênh, xem lịch phát để biết bản tin có lên sóng trước giờ bạn rời nhà hay không.</p>",
       "<h2>Gắn giờ nghe với bữa sáng</h2>",
       "<ol><li>Nếu thường pha cà phê buổi sáng, dùng lúc đó làm mốc mở đài.</li><li>Nếu thiết bị có chế độ báo thức bằng radio, thử cài kênh đã lưu và kiểm tra âm lượng từ tối hôm trước.</li><li>Khi dọn xong bàn ăn, tắt đài.</li></ol>",
       "<p>Khi gấp quần áo ở nhà, thử mở nhỏ và để ý xem tiếng radio có làm việc đó dễ chịu hơn không.</p><p>Một lỗi dễ gặp là để chương trình trò chuyện chạy khi xem lịch hẹn. Bạn có thể phải đọc lại vì mải nghe người dẫn. Nếu phải đọc lại, hãy tắt đài đến khi xem xong.</p>",
@@ -814,7 +814,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Tải sách trước khi đi</h2>",
       "<ol><li>Nếu tuyến đường có đoạn mất sóng, tải sách qua Wi-Fi trước khi đi. Google Play Books trên Android, chẳng hạn, có tùy chọn chỉ tải qua Wi-Fi.</li><li>Sau khi tải xong, ngắt Wi-Fi và dữ liệu di động rồi phát thử qua loa ô tô lúc xe còn đỗ.</li><li>Chọn sẵn chương, tốc độ đọc và âm lượng trước khi xe lăn bánh.</li><li>Đợi đến khi đỗ an toàn mới tìm chương khác hoặc đánh dấu chỗ nghe dở.</li></ol>",
       "<h2>Tắt sách khi cần tập trung</h2>",
-      "<ul><li>Tạm dừng trước đoạn nhập làn, giao lộ đông hoặc đường lạ cần nhìn biển chỉ dẫn.</li><li>Tắt sách nếu bạn mải theo tình tiết đến mức bỏ sót biển báo hoặc lối rẽ.</li><li>Nếu mí mắt nặng hoặc xe chệch làn vì buồn ngủ, dừng ở nơi an toàn để nghỉ.</li></ul><p>Trong nghiên cứu mô phỏng <em>Good distractions: Testing the effects of listening to an audiobook on driving performance in simple and complex road environments</em>, đăng trên <em>Accident Analysis &amp; Prevention</em> năm 2018, Nowosielski và Trick thuộc Đại học Guelph ghi nhận người nghe sách nói phanh nhanh hơn khi gặp tình huống nguy hiểm trên những đoạn đường đơn giản, ít sự kiện. Trên đường phức tạp, sách nói là một yếu tố gây xao nhãng thêm.</p><p>Một lỗi dễ gặp là cố nghe hết chương dù sắp vào đoạn đường cần chú ý. Nếu mải theo tình tiết, bạn có thể bỏ sót biển báo hoặc lối rẽ. Hãy tạm dừng trước đoạn nhập làn hoặc giao lộ đông.</p>",
+      "<ul><li>Tạm dừng trước đoạn nhập làn, giao lộ đông hoặc đường lạ cần nhìn biển chỉ dẫn.</li><li>Tắt sách nếu bạn mải theo tình tiết đến mức bỏ sót biển báo hoặc lối rẽ.</li><li>Nếu mí mắt nặng hoặc xe chệch làn vì buồn ngủ, dừng ở nơi an toàn để nghỉ.</li></ul><p>Trong nghiên cứu mô phỏng <em>Good distractions: Testing the effects of listening to an audiobook on driving performance in simple and complex road environments</em>, đăng trên <em>Accident Analysis &amp; Prevention</em> năm 2018, Nowosielski, Trick và Ryan Toxopeus thuộc Đại học Guelph ghi nhận người nghe sách nói phanh nhanh hơn khi gặp tình huống nguy hiểm trên những đoạn đường đơn giản, ít sự kiện. Trong mô phỏng, sách nói chỉ gây thêm xao nhãng ở nhóm kém đa nhiệm trên đường phức tạp.</p><p>Một lỗi dễ gặp là cố nghe hết chương dù sắp vào đoạn đường cần chú ý. Nếu mải theo tình tiết, bạn có thể bỏ sót biển báo hoặc lối rẽ. Hãy tạm dừng trước đoạn nhập làn hoặc giao lộ đông.</p>",
       "<p>Cơ quan An toàn Giao thông Đường cao tốc Hoa Kỳ (NHTSA) khuyên ngủ đủ trước chuyến đi dài. Nếu vẫn buồn ngủ sau khi nghỉ, hãy hoãn phần đường còn lại hoặc đổi cho người đủ tỉnh táo cầm lái.</p>",
       "<h2>Bắt đầu với một chương</h2>",
       "<p>Chọn một chương dễ theo dõi, tải sẵn và thử trong chuyến đi quen khi bạn tỉnh táo. Nếu muốn đổi sang nội dung theo từng tập cho lúc đi bộ, xem cách <a href=\"/bai-viet/bai-viet.html?bai=nghe-podcast-khi-di-bo\">chọn podcast khi đi bộ</a>.</p>"
@@ -1544,7 +1544,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "quan-ly-mat-khau",
-    "title": "Quản lý mật khẩu: tạo mật khẩu chính và cách khôi phục kho",
+    "title": "Quản lý mật khẩu: mật khẩu chính và chuẩn bị khôi phục kho",
     "date": "2026-12-02",
     "category": "Công nghệ",
     "excerpt": "Hãy nhớ một mật khẩu chính đủ mạnh để mở kho và để trình quản lý tạo, lưu mật khẩu riêng cho từng tài khoản. Khi chuyển sang cách này, hãy đổi mật khẩu dùng lại ở tài khoản thư điện tử trước.",
@@ -1726,10 +1726,10 @@ export const ARTICLES_DEC_02 = [
       "<h2>Tiền lẻ để riêng mỗi tối</h2>",
       "<ol><li>Mỗi tối, bỏ tiền xu hoặc tờ tiền mệnh giá nhỏ còn trong ví vào lọ hoặc ống heo. Nếu để dành tiền lẻ, đặt lọ ở chỗ bạn thường để ví khi về nhà. Cuối tuần, đếm tiền và ghi lại tổng số để thấy khoản này tăng dần.</li></ol>",
       "<h2>Giảm khoản chi hay lặp lại</h2>",
-      "<ul><li>Nếu thường mua cơm khi đi làm hoặc đi học, nấu ở nhà và chuẩn bị phần mang theo.</li><li>Mang theo bình nước khi ra ngoài.</li><li>Chờ 24 giờ trước khi quyết định mua món đồ chưa cần ngay.</li><li>Nếu món đang dùng còn sửa được, thử sửa trước khi mua cái mới.</li><li>Nếu thường mua nước trên đường đi, hãy thử mang nước từ nhà vài ngày mỗi tuần. Cuối tuần, cộng số tiền đã bớt chi.</li></ul>",
+      "<ul><li>Nếu thường mua cơm khi đi làm hoặc đi học, nấu ở nhà và chuẩn bị phần mang theo. Nếu cần mua nguyên liệu, hãy <a href=\"/bai-viet/bai-viet.html?bai=di-cho-cuoi-tuan\">lên thực đơn và danh sách đi chợ</a> theo số bữa định nấu.</li><li>Nếu thường mua nước trên đường đi, hãy thử mang nước từ nhà vài ngày mỗi tuần.</li><li>Chờ 24 giờ trước khi quyết định mua món đồ chưa cần ngay.</li><li>Nếu món đang dùng còn sửa được, thử sửa trước khi mua cái mới.</li></ul>",
       "<p>Cuối tuần, nhìn lại những khoản nhỏ bạn thường trả và chọn một khoản dễ giảm. Khi bớt được một khoản chi, hãy để riêng phần tiền đó nếu bạn vẫn còn đủ cho các chi phí thiết yếu.</p>",
-      "<h2>Chọn một khoản chi để giảm</h2>",
-      "<p>Khi xem lại chi tiêu tuần này, khoanh một khoản nhỏ hay lặp lại mà bạn có thể giảm. Đó cũng là cách bắt đầu từ một việc vừa sức như trong hướng dẫn <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">đọc mỗi ngày 20 phút</a>.</p>"
+      "<h2>Cộng số tiền đã bớt chi</h2>",
+      "<p>Cuối tuần, cộng số tiền đã bớt chi từ những khoản nhỏ, như tiền mua nước hoặc mua cơm, rồi ghi lại tổng số.</p>"
     ]
   },
   {
@@ -1860,14 +1860,12 @@ export const ARTICLES_DEC_02 = [
     "slug": "bai-viet-doc-truyen-online-khong-ton-thoi-gian",
     "href": "/bai-viet/bai-viet.html?bai=doc-truyen-online-khong-ton-thoi-gian",
     "body": [
-      "<p>Để còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương và nghỉ ngay ở đoạn đang đọc khi đến giờ. Dùng lại cùng trình duyệt và giữ dữ liệu trang để Tobirift mở lại chương đã lưu. Nếu bạn đổi cỡ chữ hoặc xoay màn hình, có thể phải cuộn nhẹ để tìm lại dòng đang đọc.</p>",
+      "<p>Để còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương. Dùng lại cùng trình duyệt và giữ dữ liệu trang để Tobirift mở lại chương đã lưu. Nếu bạn đổi cỡ chữ hoặc xoay màn hình, có thể phải cuộn nhẹ để tìm lại dòng đang đọc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Điện thoại mở một chương truyện trên Tobirift cạnh đồng hồ hẹn giờ trên bàn\"><figcaption>Đặt giờ dừng trước khi mở chương truyện.</figcaption></figure>",
-      "<p>Khi chuông reo, hãy dừng sau đoạn đang đọc.</p>",
       "<h2>Vì sao có thể dừng giữa chương?</h2>",
       "<p>Chuông hẹn giờ cho bạn một mốc dừng dù chưa biết chương dài đến đâu. Vị trí cuộn đã lưu giúp bạn trở lại đúng chỗ, nên không cần chờ hết chương. Chọn sẵn truyện và chỉnh trang đọc trước giúp bạn dành buổi đọc cho câu chuyện; để thông báo đến sau buổi đọc giúp giữ mạch.</p>",
       "<h2>Giờ đọc có điểm dừng</h2>",
-      "<ol><li>Khi chuông reo, đọc hết đoạn đang dở.</li><li>Nếu đã đến cuối chương, để dành chương kế tiếp cho buổi tới, kể cả khi đoạn kết còn bỏ ngỏ.</li><li>Khi đọc hết đoạn đang dở, đóng trang đọc và chuyển sang việc bạn đã định làm sau đó.</li></ol>",
-      "<p>Hãy thử dành 20 phút sau bữa tối và đặt hẹn giờ trước khi mở truyện. Nếu tối nay còn việc, chọn một khoảng ngắn hơn. Hẹn giờ giúp bạn chốt trước lúc nghỉ, kể cả khi chưa biết chương đang đọc dài đến đâu.</p>",
+      "<p>Hãy thử dành 20 phút sau bữa tối và đặt hẹn giờ trước khi mở truyện. Nếu tối nay còn việc, chọn một khoảng ngắn hơn. Khi chuông reo, đọc hết đoạn đang dở rồi dừng.</p>",
       "<p>Một lỗi là mở chương kế tiếp khi chuông đã reo đúng lúc hết chương. Buổi đọc sẽ lấn sang phần thời gian bạn đã dành cho việc khác. Nếu chuông reo ở cuối chương, hãy để chương kế tiếp cho buổi tới.</p>",
       "<h2>Truyện nào để đọc tiếp?</h2>",
       "<p>Nếu đang theo một truyện và vẫn muốn biết diễn biến tiếp theo, hãy mở truyện đó ngay. Khi muốn đổi truyện, chọn một bộ theo thể loại bạn đang thích, rồi đọc phần giới thiệu để xem tình huống mở đầu có khiến bạn tò mò không.</p>",
@@ -2033,7 +2031,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Tìm chương chưa đọc</h2>",
       "<ol><li>Nếu lần trước dừng giữa chương, bấm “Đọc tiếp” để về vị trí trình duyệt đã lưu.</li><li>Nếu đã đọc hết một chương, mở danh sách chương của tập tương ứng và tìm dấu “Đã đọc”.</li><li>Nếu lần trước đọc liền mạch và đã hết chương, hãy mở chương ngay sau chương cuối bạn đã đọc. Ví dụ, nếu đã đọc hết chương 30 của Mùa Mưa Được Đấu Giá, mở tập 2 và chọn chương 31.</li></ol>",
       "<h2>Đọc lại và chỉnh trang đọc</h2>",
-      "<ul><li>Nếu muốn đọc lại từ đầu, bấm “Đọc từ đầu” để xóa vị trí đã lưu.</li><li>Nếu cần đổi cỡ chữ, giãn dòng, font chữ hoặc nền đọc, bấm “Aa” trong trang đọc. Trình duyệt sẽ nhớ các lựa chọn.</li></ul>",
+      "<ul><li>Nếu muốn đọc lại từ đầu, bấm “Đọc từ đầu” để xóa vị trí đã lưu và mở thẳng chương 1.</li><li>Nếu cần đổi cỡ chữ, giãn dòng, font chữ hoặc nền đọc, bấm “Aa” trong trang đọc. Trình duyệt sẽ nhớ các lựa chọn.</li></ul>",
       "<p>Một lỗi là bấm “Đọc từ đầu” khi đang tìm chương đọc dở. Vị trí trình duyệt đã lưu sẽ bị xóa. Nếu lần trước dừng giữa chương, hãy bấm “Đọc tiếp”.</p>",
       `<details><summary>Cập nhật ngày 04/12/2026</summary><p>Trong đợt ngày 03/12, chương 411–420 khép tập 14 của Học Viện Muối Đen, Đội Tuần Hành Số Không và Người Vay Trọng Lượng.</p><ul><li>Học Viện Muối Đen: ${STORY_OVERVIEW.volumesByStory['hoc-vien-muoi-den']} tập, ${STORY_OVERVIEW.chaptersByStory['hoc-vien-muoi-den']} chương.</li><li>Đội Tuần Hành Số Không: ${STORY_OVERVIEW.volumesByStory['doi-tuan-hanh-so-khong']} tập, ${STORY_OVERVIEW.chaptersByStory['doi-tuan-hanh-so-khong']} chương.</li><li>Người Vay Trọng Lượng: ${STORY_OVERVIEW.volumesByStory['nguoi-vay-trong-luong']} tập, ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương.</li></ul><p>Số chương của các truyện hoàn thành khác trong kho lúc đó: Đổi chồng (${STORY_OVERVIEW.chaptersByStory['doi-chong']}), Kiếp Này Ta Dựng Lại Bình Minh (${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']}), Sân Trường Thiếu Một Nhịp Tim (${STORY_OVERVIEW.chaptersByStory['sieu-nang-hoc-duong']}), Tàn Chung Vấn Đạo (${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']}), Thành Phố Còn Một Người Đợi (${STORY_OVERVIEW.chaptersByStory['do-thi-hien-dai']}) và Khoản Chi Cho Người Chết (${STORY_OVERVIEW.chaptersByStory['trinh-tham-bi-an']}).</p></details>`,
       "<h2>Bắt đầu từ kho truyện</h2>",
@@ -2196,14 +2194,13 @@ export const ARTICLES_DEC_02 = [
       "<p>Khi chọn sách cho buổi đầu, chọn cuốn khiến bạn tò mò. Nếu vài buổi đầu vẫn khó muốn mở lại, thử đổi sang một cuốn khác.</p>",
       "<p>Khi sắp đọc hết, chọn sẵn cuốn kế tiếp để giữ nhịp đọc. Nếu thường phải chờ xe, bỏ sách vào túi để có thể đọc vài trang trong lúc đợi.</p>",
       "<h2>Đọc theo đồng hồ</h2>",
-      "<ol><li>Bật chế độ Không làm phiền trên điện thoại trước khi mở sách.</li><li>Hẹn giờ 20 phút và dừng khi chuông reo, kể cả khi đang đọc dở chương.</li><li>Khi chuông reo, đánh dấu trang đang đọc để lần sau mở đúng chỗ.</li></ol>",
-      "<p>Khi lên lịch đọc, dùng số phút làm mục tiêu cho mỗi buổi. Đến giờ đã chọn, làm theo ba bước sau để dễ tập trung và biết lần tới mở sách ở đâu.</p>",
+      "<ol><li>Bật chế độ Không làm phiền trên điện thoại trước khi mở sách.</li><li>Hẹn giờ 20 phút.</li><li>Khi chuông reo, đọc hết đoạn đang dở rồi dừng. Đánh dấu trang để lần sau mở đúng chỗ.</li></ol>",
       "<h2>Ghi lại số phút đã đọc</h2>",
       "<ul><li>Sau mỗi buổi, ghi số phút đã đọc vào một bảng theo từng ngày trong tuần.</li><li>Cuối tuần, nhìn lại xem khung giờ đã chọn có hợp với lịch của bạn không.</li><li>Nếu muốn nhớ điều vừa đọc, ghi thêm một dòng về chi tiết còn đọng lại.</li></ul>",
-      "<p>Một lỗi dễ gặp là đợi đọc hết chương mới chịu dừng. Buổi đọc có thể lấn sang việc kế tiếp và khiến giờ đó khó giữ. Khi chuông reo, hãy đánh dấu chỗ đang đọc để lần sau mở lại.</p>",
+      "<p>Một lỗi dễ gặp là đợi đọc hết chương mới chịu dừng. Buổi đọc có thể lấn sang việc kế tiếp và khiến giờ đó khó giữ.</p>",
       "<p>Nếu lỡ một buổi, cứ mở sách vào khung giờ quen thuộc hôm sau. Khi ngày quá bận, phiên đọc 5–10 phút vẫn giúp bạn quay lại với cuốn đang đọc.</p>",
-      "<h2>Đánh dấu trang khi chuông reo</h2>",
-      "<p>Khi chuông reo hôm nay, đánh dấu chỗ vừa dừng trong cuốn sách hoặc trong bộ bạn đang đọc từ <a href=\"/truyen/\">kho truyện Tobirift</a>. Nếu muốn chỉnh cỡ chữ cho vừa mắt, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn chỉnh trang đọc</a>.</p>"
+      "<h2>Chọn truyện cho buổi đọc</h2>",
+      "<p>Nếu muốn đọc trên màn hình, chọn một bộ trong <a href=\"/truyen/\">kho truyện Tobirift</a>. Nếu muốn chỉnh cỡ chữ cho vừa mắt, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn chỉnh trang đọc</a>.</p>"
     ]
   },
   {
