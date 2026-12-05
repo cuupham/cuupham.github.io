@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đo yêu cầu giữ cả bản bà từng đọc thiếu ở chuyến thực địa. Mạng mới được nhận dạng không làm lỗi cũ của bà tự biến mất. Tối, Lệ cất sơ đồ ba đơn vị vào hộp, phần tác giả không có tên cô đứng một mình: người nhập sổ, người giao bình và người đòi bản phụ lục đều đã góp cách nó hiện ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sổ xuất cho thấy đại lý cấp bình qua ba đơn vị cùng một mẫu phụ lục; Ngạn khai dấu công ty gia đình góp vốn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

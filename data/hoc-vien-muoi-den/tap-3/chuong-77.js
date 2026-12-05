@@ -11,3 +11,18 @@ export const CHUONG = {
     "Buổi tối, ba thẻ nằm cạnh bát cơm, không có phép biểu diễn thêm ở nhà ăn. Ngạn cất thẻ trước vì sợ dầu rơi, Tầm cười rồi làm theo. Lệ viết thư cho Hảo, nói hai phép cùng dùng một bình và bình ấy vẫn cạn. Đó là câu đầu cô muốn mẹ đọc trước chữ bậc mới ở dòng sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ nhận nguồn mười hai vạch trong kỳ kiểm Kết Văn, đọc giới hạn tổng và ngắt trước khi chia.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

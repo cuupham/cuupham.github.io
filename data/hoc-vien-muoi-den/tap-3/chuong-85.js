@@ -11,3 +11,18 @@ export const CHUONG = {
     "Cuối phiên, hội liên viện đình dùng phụ lục trì hoãn công bố trong hợp đồng giải và chuyển dấu hiệu tính phí trùng sang cơ quan cảng. Những hợp đồng cũ phải xét từng bản, nguồn đủ chuẩn vẫn tiếp tục giao. Lệ ra sân giữa tiếng mọi người hỏi lịch ngày mai, vui vì không ai phải giả vờ cả mạng đã dừng mới có thể nhìn thấy chỗ sai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi giám sát hợp đồng mở cửa; Lệ trình bảng giờ thực giao, Ngạn chỉ phần mình đã khai quan hệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

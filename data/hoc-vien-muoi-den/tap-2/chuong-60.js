@@ -12,3 +12,18 @@ export const CHUONG = {
     "Trong sổ mới, cô viết nguồn, nơi nhận và phần chưa biết lên ba dòng đầu. Dưới cửa sổ, gió bấc vẫn thổi từ cảng. Học kỳ tiếp theo chưa đem lại phép mạnh hơn; nó đã có một câu hỏi đủ khó để cả ba muốn cùng đi tìm số."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ thu dọn phần thực địa vào kho bộ môn, giữ bản hướng dẫn nhỏ để mang đi giải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

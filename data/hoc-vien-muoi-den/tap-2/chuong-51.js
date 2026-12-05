@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, gió làm cờ căng trên mái trạm. Lệ ngồi bọc tay cạnh chén súp, để người khác dọn bàn thay. Cô muốn có mặt ở buổi công bố, muốn cả những người mang bình đủ sức đi làm tuần sau; cả hai điều đều cần sáng mai còn khỏe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ gạch câu mùa đông đã tới khỏi đoạn thư viết vội trước chuyến giao cuối trước gió bấc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

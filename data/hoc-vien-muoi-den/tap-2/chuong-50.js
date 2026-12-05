@@ -12,3 +12,18 @@ export const CHUONG = {
     "Lệ đặt bản gốc vào hộp khô, trên cùng là tấm nhãn gỗ từng khoan sai. Cô muốn mang cả nó về trường. Kết quả không bắt đầu từ một trang sạch, và người nghe cần được thấy vì sao trang cuối đáng tin."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ và Tầm xem danh sách đề tài trình bày, bên cạnh tên nhóm là ô chờ quyền công bố còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

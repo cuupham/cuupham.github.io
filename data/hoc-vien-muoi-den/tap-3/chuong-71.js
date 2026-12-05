@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Lệ cất thẻ cạnh đôi găng đã khô. Cô kể việc kiểm bổ sung trong thư mẹ, không giấu sau câu lớp học tốt. Nhã cho cô thêm một miếng cá vì bếp còn dư, chẳng phải phần thưởng qua kiểm. Cô ăn chậm, biết sáng mai chiếc chìa khóa mới chỉ mở đúng một bàn tập có người đang chờ trông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ chỉ nguồn, nơi nhận và mọi đường có thể chạm người trên bộ giá chưa cấp nhiệt, bỏ sót đường qua giá kê ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

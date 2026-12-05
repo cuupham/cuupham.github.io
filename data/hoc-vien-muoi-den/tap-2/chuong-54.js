@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ngoài hành lang, Nhã đem trà cho người chờ. Chị nhận ra Lệ, hỏi chuyến đi có ăn đủ không. Cô cười, nhận bát bằng hai tay ấm. Đằng sau cánh cửa lớn, những điều rất cụ thể vẫn đang được xét từng dòng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đưa bản gửi có đánh dấu phần chỉ báo, hỏi mục nào thật sự bí mật trước hội đồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

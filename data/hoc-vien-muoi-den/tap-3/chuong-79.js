@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Ngạn không ăn hết cơm. Cậu nói mình vừa thua thật và vẫn phải tính tiền ở lại trường. Tầm đặt sổ dự toán xuống, chưa mở ngay. Lệ ngồi cùng đến khi cậu muốn nhìn số. Ngoài sân, bảng thắng đã đổi, còn trong phòng một chỗ trống học phí bắt đầu có hình đủ rõ để cả ba không thể nói cứ cố là xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Huyên đổi giả định ở lượt cuối, Ngạn tính lại tốc độ cấp khi đồng hồ cát sắp hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

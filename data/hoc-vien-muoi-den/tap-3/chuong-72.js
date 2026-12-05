@@ -11,3 +11,18 @@ export const CHUONG = {
     "Cuối buổi, Lệ dừng sau một lượt, tay cần nghỉ tới sáng sau. Cô tự bưng được bát súp, không tự hào vì chịu lạnh hơn ai. Hai vệt sáng đầu tiên ở lại trên bảng số của bàn tập; ngoài cửa, gió bấc thổi cờ viện như trước, chẳng yếu đi chỉ vì cô vừa học thêm một đường mực."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ gọi tên từng nơi nhận, vẽ nhánh đầu rồi chờ lệnh trước khi khép nhánh hai; hai chỉ báo sáng cùng lúc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

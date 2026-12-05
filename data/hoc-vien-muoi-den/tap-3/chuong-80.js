@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, Lệ tiếp tục phần ứng dụng của nhóm, ghi rõ Ngạn chỉ hỗ trợ phần đã bàn giao. Cậu ở thư viện điền đơn riêng. Ba người có công việc khác nhau trong một ngày, vẫn hẹn cơm cùng giờ. Khi Lệ về, bát của cậu đã trống, sổ tiền mở bên cạnh và tờ đơn còn một ô cần tự tay viết tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn dậy muộn sau lượt thi, hoàn thành bàn giao nguồn đúng giờ rồi nhận lại phần lệ phí không dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

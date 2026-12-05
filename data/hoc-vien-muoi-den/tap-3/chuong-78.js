@@ -11,3 +11,18 @@ export const CHUONG = {
     "Trước ngủ, cậu đặt bút trường vào hộp chung, không tìm hộp bạc trong thư nhà nữa. Lệ tắt đèn đúng lịch. Ngày mai có thể thắng hoặc thua bằng một câu hỏi cụ thể, nhưng đêm này chưa lấy mất khoản học phí nào; nó chỉ khiến cả phòng hiểu vì sao người bạn bên cửa sổ khó ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn xin một tối chuẩn bị yên trước vòng đối đáp; Lệ và Tầm sang thư viện, để bàn cho cậu học.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

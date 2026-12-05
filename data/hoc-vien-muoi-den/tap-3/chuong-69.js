@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Lệ cất hai mẫu phiếu vào phong bì giấy thường. Không có muối đen nào trong túi, chỉ những ô giờ phát khác nhau. Cô nhìn chúng, thấy một mạng cấp nhiệt có thể bắt đầu lộ ra ở những điều người ta tưởng chỉ là cách điền giấy trước buổi thi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn nhận ra dấu đại lý trên xe bình dùng cho hai viện, xin mã lô qua quầy công khai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, họ ăn với Nhã ở góc bếp quen. Lệ viết về mẹ một trang chuyện thường, kể giải có người khác thắng và mình học được hai vòng cùng uống một bình. Ngoài cửa, gió bấc vẫn thổi. Cô gấp thư trước khi mở lịch kỳ tới, để ngày hôm nay kết thúc bằng đôi tay đã được nghỉ đủ để tự buộc dây giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở Hải Đăng, Lệ nộp lại bình thử và biên nhận nguồn, giữ thẻ Kết Văn trong ngăn khô; cô đối chiếu số niêm, không mở chỉ để cảm thấy đã trở về đúng chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, cô viết thư cho mẹ bằng một trang không có biểu đồ. Cô kể Nhã nấu cá ngon, kể Ngạn đã tự vá quai, Tầm làm nhãn mới rõ hơn. Sau mọi con số, cô muốn mẹ biết mình vẫn đang sống những ngày có thể kể bằng chuyện thường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đằm gửi dấu đã nhận khoản công chờ đầu tiên, không gọi đó là tiền thưởng cho người làm chứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

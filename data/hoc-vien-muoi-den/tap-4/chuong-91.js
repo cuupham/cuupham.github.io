@@ -11,3 +11,18 @@ export const CHUONG = {
     "Trưa, họ ra cổng trước giờ khách thăm. Không bệnh nhân nào được làm mẫu thử, hộp cá nhân vẫn niêm. Lệ cầm bảng nhu cầu dày hơn dự kiến, nghĩ tới hai bát từng cùng chờ một ấm. Lần này ấm không thể nhỏ đi cho vừa sức học trò; nhiệm vụ của cô là giúp người đủ quyền đọc đúng phần nó phải nuôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ tới bệnh viện Cửa Mặn trước giờ hẹn, đứng tránh xe giặt đang đi qua cổng; cô Đo đi cùng kiểm định viên Bình, mang hồ sơ thiết kế trong túi riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

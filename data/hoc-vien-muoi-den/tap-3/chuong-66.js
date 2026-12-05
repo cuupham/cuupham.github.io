@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, nhóm nộp bảng nền có một ô Lệ chưa đo lại. Người coi giữ ô trống, hẹn bổ sung đúng lịch. Cô về phòng với đôi tay nghỉ trong khăn, nghe hai bạn tranh luận về dấu nguồn dùng chung. Trong những nét ấy đã bớt một kiểu sáng mạnh mà không có ấm nào đủ nhiệt để nuôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đo nền sáu vạch cho vật nhận thứ nhất, ghi rõ hai thí nghiệm tách không cộng thành một lần vận hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

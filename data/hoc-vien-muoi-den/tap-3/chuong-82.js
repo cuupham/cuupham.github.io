@@ -11,3 +11,18 @@ export const CHUONG = {
     "Nhóm nhận điểm khá, đứng sau một phương án đơn giản dùng ít nét hơn. Lệ thấy tiếc nhưng không muốn viện việc mình vừa học bậc mới làm lý do xin thêm điểm. Cô dọn bút, gỡ nhãn gỗ mang về. Hai vòng đã có thể giúp một bài khó, vẫn chưa đủ biến mọi thứ ngoài bàn thử thành một nơi sẽ ấm đúng giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ và Tầm nhận mô hình bồn rửa cùng hộp giữ băng, đọc đề chậm để chia nguồn mười hai vạch cho hai nơi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

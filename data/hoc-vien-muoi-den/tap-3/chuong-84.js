@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đêm, Ngạn viết thư riêng cho mẹ trong khi hai bạn đọc ở sân. Lệ ngồi nhìn ngọn đèn nhà hội, nghĩ đến Hảo chỉ cho dùng lời kỹ thuật. Có những điều gia đình không thuộc về một báo cáo, ngay cả khi báo cáo làm chúng đau. Cô giữ khoảng yên ấy cho tới lúc bạn tự ra gọi cùng về ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Ngạn đến nhà hội xin gặp riêng con; cậu mang giấy rút bảo trợ, trở về với mùi trà nóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

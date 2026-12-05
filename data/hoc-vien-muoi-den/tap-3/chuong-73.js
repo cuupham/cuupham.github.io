@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, giấy không dẫn được treo trên dây trong phòng, nhãn quay về phía giường để không nhận nhầm. Tầm nói mình ghét sương, rồi tự cười vì nhà làm in sống với nó đã lâu. Lệ tắt bớt đèn, giữ phần dầu cho giờ sửa bản sáng mai và để bạn có một đêm không phải tranh luận cùng giấy ẩm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm in nét hai vòng trên cùng giấy, độ ẩm làm nhánh cuối ăn mực nhanh hơn, kết quả lệch ở lần thứ ba.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

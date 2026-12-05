@@ -11,3 +11,18 @@ export const CHUONG = {
     "Nhóm qua vòng phương pháp với yêu cầu sửa hình và kiểm nền bổ sung. Ra hành lang, Huyên cho xem nhóm mình bị trừ vì bỏ điều kiện độ ẩm. Lệ chỉ chỗ sửa hình của mình, cả hai cười mệt. Không ai trong buổi ấy thắng được quyền vận hành hai vòng chỉ bằng một bài nói đủ hay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ trình nguồn hữu hạn trước ba người phản biện, Tầm đặt nhãn gỗ cạnh hình, Ngạn giữ phần sai số.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

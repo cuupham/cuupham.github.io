@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, thông báo thi dùng dung lượng đã đo tại bàn được treo ở sảnh. Nhiên liệu phát thêm cho lượt kiểm lấy từ quỹ dự phòng giải, có sổ riêng. Lệ nhìn con số nguồn mới, hiểu việc công bằng cũng tiêu nhiên liệu và giờ người thật; nó không xuất hiện miễn phí chỉ vì mọi người cuối cùng đồng ý một định nghĩa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tổ kỹ thuật kiểm đầu vào các bình thi, chọn mẫu ngẫu nhiên; Lệ và Ngạn làm việc với danh sách niêm, Huyên đứng quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

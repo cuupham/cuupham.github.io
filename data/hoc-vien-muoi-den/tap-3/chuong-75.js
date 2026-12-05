@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, họ bổ sung giá thay và tuổi dùng đang theo dõi. Bản luận dài hơn một chút, Lệ phải cắt một đoạn giới thiệu đẹp về cảng để đủ trang. Cô không tiếc lâu. Một nơi nhận đã ấm có quyền không nhận thêm, một người dùng cũng cần biết lúc nào tấm nhãn trên tay mình phải được thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bài của Lệ có một vật nhận đã ấm từ trước, cô xin kiểm nhiệt nền trước khi cấp lượng cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
