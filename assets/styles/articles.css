@@ -126,6 +126,7 @@
 .article-toc ul { margin: 0; padding-left: 1.25rem; line-height: 1.7; }
 .article-toc li { margin-bottom: .25rem; }
 .article-toc li:last-child { margin-bottom: 0; }
+.article-toc a { display: flex; align-items: center; min-height: var(--touch); }
 /* Keep release date and category together; wrapping follows the available width. */
 .article-card-meta .release-date { display: inline; }
 
@@ -135,6 +136,7 @@
   .article-library-filters { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; padding: .25rem; margin: -.25rem; }
   .article-library-filters button { flex: 0 0 auto; white-space: nowrap; }
   .article-card-body { padding: 1.25rem; grid-template-rows: auto 1fr auto; }
+  .article-card-title { -webkit-line-clamp: 3; line-clamp: 3; }
   .article-card-meta .release-date { display: block; margin-bottom: .375rem; }
   .article-meta-separator { display: none; }
 }
