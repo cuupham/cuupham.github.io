@@ -69,6 +69,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 11–14, chương 21–25",
       "suKien": "Bài thử liên lạc hủy vì bàn giao chưa nhận việc; giữ công ca đã tiêu. Kiểm nhiệt dưới rung và giá đo đạt trong phạm vi thử, chưa mở rải. Kho bỏ vùng giữ nước sau tường; dấu dẫn nước trên sườn còn chờ khảo sát. Hoàn tiền theo từng người, nguồn còn lại chỉ đủ một ứng viên lượt ngắn."
+    },
+    {
+      "moc": "Ngày 15–19, chương 26–30",
+      "suKien": "Hai bên ký thử một cửa sổ quan sát có người nhận việc; mưa tự nhiên khiến bỏ lượt, nước trên sườn cắt đường xe dù thước bãi xuống. Khảo sát khô nối dấu tràn tới rãnh ngang nghẹt, chưa được tự đào. Trả khoản bốn bao bột đã xác minh, nghĩa vụ khác còn mở. Đại diện có ủy quyền ký phân lượt ba ngày, Đông giữ ưu tiên; Tây chỉ có một ứng viên ngắn, giờ chạy còn trống và đường xe chưa mở."
     }
   ],
   "quanHe": [
@@ -84,7 +88,7 @@ export const STORY_INFO = {
       "ten": "Cửa sổ mưa đầu",
       "tuChuong": 1,
       "denChuong": 30,
-      "suKien": "Điều tra đợt lũ đầu; Nghi nhận trách nhiệm, hai bên còn tranh cùng dải mây."
+      "suKien": "Điều tra đợt lũ đầu; Nghi nhận trách nhiệm, ký phân lượt giới hạn ba ngày; quyền mùa và thiệt hại còn tranh chấp."
     },
     {
       "id": "arc-02",
@@ -182,7 +186,7 @@ export const STORY_INFO = {
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1 · Cửa sổ mưa đầu",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-1",
@@ -332,6 +336,36 @@ export const STORY_INFO = {
         "id": "chuong-25",
         "soChuong": 25,
         "tieuDe": "Người không ký chờ thêm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Hai bên của lệnh hoãn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Nước tới sau khoảng lặng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Điểm nối trên sườn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Khoản tiền không mua lời tha",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Một ô trống được hai bên ký",
         "arc": "arc-01"
       }
     ]
