@@ -273,8 +273,16 @@ export const STORY_INFO = {
   {
     "moc": "Ngày 362–366, chương 386–390",
     "suKien": "Mưa tự nhiên vào khoang thấp; hai ca bơm tay lấy48L mỗi ngày, tổng96L được nhận xử lý riêng8L thử. Nghẹt rọ phải dừng thu từ khô/thay bộ có sẵn, thay người nghỉ thật, không bước xuống nước hay dùng bình thứ chín. Dấu địa phương hạ rồi lên lại, hạ tiếp có giờ, không suy công suất hay bao toàn trận. Trả công/giờ mới/vật hỏng, thu thiết bị mới ngày365; phần giờ cũ chưa chứng cứ còn riêng. Chiến dịch hạ nước phối hợp thành công tại khoang nhận hữu hạn, không mở nền/đường xe hay giải cả lưu vực. Ngày366 ba nơi nhận mới bố trí khô tới376 trước tự rà; tap13 hoàn tất, câu hỏi máy/đất/quyền sau chiến dịch chuyển arc14, chưa có tháo chung/đình chiến/vườn mới."
-  }
-],
+  },
+    {
+      "moc": "Ngày 367–371, chương 391–395",
+      "suKien": "Đối tài sản sau chiến dịch, không biến máy bơm thuê đã trả thành phương án thay thường trực. Nguồn quỹ mới trả kiểm trạng thái dừng và người thay ca hữu hạn; kiểm thực có phần chưa đủ tiếp cận, chưa cho tháo thêm hay chạy. Công và kết trạng thái được nhận, dư tiền ở nguồn cũ. Đông nhận chuẩn bị phạm vi/giá riêng, không sao cấu hình Tây hay ký đình chiến. Nghi giữ bữa riêng với Duyên rồi quyết định hỏi giờ nói chuyện với cha."
+    },
+    {
+      "moc": "Ngày 372–376, chương 396–400",
+      "suKien": "Cha nhận bàn việc cùng lập vườn nhỏ, giữ lựa chọn cung ứng riêng; chưa báo cây cũ có trạng thái mới. Hai người dành phần tiền riêng hữu hạn cho tìm hiểu, không gộp với quỹ trạm. Trả phí xem mảnh đầu rồi từ chối vì lối/nước chưa đủ; xem dải nhỏ khác, lấy mẫu nông đúng phép và trả chỗ/dụng cụ, chưa thuê/cọc/trồng, chưa có kết xét đất/nước/công chăm. Ngày376 ba nơi nhận mới bố trí khô tới386, trả kỳ cũ trước tự rà riêng; giờ cũ chưa xác minh vẫn mở. Máy/đình chiến/vườn mới chưa hoàn tất, kết420 giữ nguyên."
+    }
+  ],
   "quanHe": [
     "Hà Nghi — Hà Lâm: cha con thương nhau nhưng không đại diện hay quyết định thay nhau; hợp đồng cha ở phía Đông.",
     "Hà Nghi — Duyên: chỉ huy đề xuất, thợ giữ quyền ngắt máy; niềm tin tùy hành động và tiền công.",
@@ -2813,5 +2821,72 @@ export const STORY_INFO = {
       "arc": "arc-13"
     }
   ]
-}
+},
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Khu vườn không phải đất cũ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Phần máy không có tên trong lời cảm ơn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Một giờ không được viết hai lần",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Khoảng trống chưa được phép đặt đồ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Bản của Đông không phải bản sao",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Tiền cho một câu trả lời khác ý",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Cha nhận một câu hỏi chưa có vườn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Bữa ăn có chỗ cho lời chê",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Mảnh đất đẹp ở phía bên kia lối",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Dải đất chỉ đủ để hỏi việc nhỏ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Giữ hai trang ở hai chỗ",
+        "arc": "arc-14"
+      }
+    ]
+  }
 };
