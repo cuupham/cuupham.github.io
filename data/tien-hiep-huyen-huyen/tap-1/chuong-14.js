@@ -45,3 +45,18 @@ export const CHUONG = {
     "Hoài đặt cán tre lại vào lỗ, để người bên kia biết hắn chưa rời đi. Đầu kia được nắm rất nhẹ. Lần này, hắn cũng không buông trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hắn đặt đầu cán tre vào tầm với, phía bên kia có người giữ lấy đầu còn lại; đầu tre đứng yên rất lâu, rồi khẽ nâng, hạ, giống một cái gật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
