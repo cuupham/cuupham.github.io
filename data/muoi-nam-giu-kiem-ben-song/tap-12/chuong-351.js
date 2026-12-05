@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài sân cao, anh phu giao đòn cho đôi thay sau khi chỉ chỗ dây cần xem lại. Anh không ở thêm để chứng mình khỏe. Lượt cuối của phiên anh đã đến nơi, còn lượt sau có người khác nhận; lần đầu trong ngày, anh nghe tiếng gọi dưới dốc mà vẫn ngồi yên hết bữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch351.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm ba mươi mốt, người coi bếp hỏi bốn người mới tới có đi gấp đôi được không khi đội mới đặt đòn xuống sân, mái nhận thứ hai đã có gạo, chiếu và người giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch351-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

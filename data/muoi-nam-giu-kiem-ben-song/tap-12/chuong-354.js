@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô đọc bằng mắt, gấp lại dưới chiếc khăn ở phía phải. Người trực đổi chỗ chậu cho khỏi va khi cô với nước, chờ cô chỉ xong rồi mới giúp. Cô chưa hết sợ khoảng lặng bên trái, nhưng buổi tối ấy ít nhất không phải đoán mọi người đang quyết gì về mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch354.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày tám trăm ba mươi tư, Miên tỉnh giấc vì ánh sáng trên mi mắt, người hướng dẫn ngồi phía phải để cô thấy mặt, đầu còn đau, tai trái không nghe được lời thường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch354-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
