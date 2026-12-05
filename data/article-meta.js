@@ -721,7 +721,7 @@ export const ARTICLE_META = [
     "title": "Cách theo dõi truyện đang ra trên Tobirift",
     "date": "2026-12-02",
     "category": "Tin Tobirift",
-    "excerpt": "Trong Kho truyện, chọn “Đang ra”, mở một thẻ trong kết quả rồi xem ngày “Cập nhật khung” và số chương có nội dung. Để tìm Hộ Khẩu Của Người Chưa Sinh, chọn “Hoàn thành” hoặc tìm bằng tên truyện.",
+    "excerpt": "Trong Kho truyện, chọn “Đang ra” để tìm Mùa Mưa Được Đấu Giá. Trên thẻ truyện, xem ngày “Cập nhật khung” và số chương có nội dung.",
     "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra"
   },
   {
