@@ -88,18 +88,19 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Hãy chọn đèn bàn chỉnh được độ sáng, chiếu rõ trang sách và có đầu đèn xoay được để tránh chói. Không có đèn nào chữa hay ngăn cận thị. Một chiếc đèn phù hợp chỉ giúp mắt đỡ mỏi khi học.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp đèn bàn tỏa ánh sáng trắng ấm lên sách mở và vở trên bàn gỗ vào buổi tối, nhìn từ bên cạnh, không chữ và không logo\"><figcaption>Đèn bàn chiếu sáng sách và vở.</figcaption></figure>",
+      "<h2>Vì sao đèn đủ sáng vẫn chói?</h2>",
+      "<p>Độ rọi phụ thuộc vào lượng ánh sáng tới trang sách, còn chói phụ thuộc vào đường ánh sáng phản chiếu từ giấy hay màn hình vào mắt. Vì thế thông số trên hộp chỉ giúp sàng lọc đèn, còn độ sáng và góc chiếu phải khớp với chỗ ngồi. Nhiệt độ màu có thể chỉnh theo giờ học mà không cần đổi vị trí đèn.</p>",
       "<h2>Độ rọi trên trang sách</h2>",
-      "<p>Hãy xem độ rọi ngay trên trang sách hoặc vở, tính bằng lux. Nếu có máy đo, hãy đặt máy ngay trên bề mặt bạn dùng để học. Số lumen trên hộp cho biết tổng lượng ánh sáng đèn phát ra.</p>",
-      "<p>Nếu có máy đo, thử khoảng 500 lux ngay trên trang sách làm mốc ban đầu. Ngồi ở vị trí thường học rồi chỉnh độ sáng và góc đèn đến khi chữ rõ, ánh đèn không phản chiếu vào mắt.</p>",
+      "<ol><li>Khi so đèn theo thông số, hãy xem độ rọi ngay trên trang sách hoặc vở, tính bằng lux. Số lumen trên hộp cho biết tổng lượng ánh sáng đèn phát ra.</li><li>Nếu có máy đo, hãy đặt máy ngay trên bề mặt bạn dùng để học và thử khoảng 500 lux làm mốc ban đầu.</li><li>Khi thử đèn, ngồi ở vị trí thường học rồi chỉnh độ sáng và góc đèn đến khi chữ rõ, ánh đèn không phản chiếu vào mắt.</li></ol>",
       "<h2>Màu ánh sáng theo giờ học</h2>",
       "<p>Khoảng 3000–4000 K cho ánh sáng từ ấm đến trung tính, phù hợp khi học buổi tối. Nếu thích ánh sáng trắng hơn vào ban ngày, bạn có thể thử khoảng 4000–5000 K. Đèn chỉnh được nhiệt độ màu giúp bạn đổi giữa hai khoảng này.</p>",
       "<p>Vào buổi tối, hãy tránh dùng bóng đèn trắng lạnh, khoảng 5000 K trở lên, giàu ánh sáng xanh. Theo Harvard Health Publishing, trong thí nghiệm của các nhà nghiên cứu Trường Y Harvard, ánh sáng xanh vào ban đêm ức chế melatonin trong thời gian dài khoảng gấp đôi ánh sáng lục có độ sáng tương đương và làm lệch nhịp sinh học 3 giờ, so với 1,5 giờ dưới ánh sáng lục. Nếu đọc lâu vào buổi tối, bạn có thể chuyển đèn sang màu ấm hơn.</p>",
       "<h2>Thông số cần xem trên hộp</h2>",
-      "<ul><li>Chỉ số hoàn màu (CRI) từ 80 trở lên là mức tham khảo. Nếu có lựa chọn, ưu tiên CRI từ 90 trở lên.</li><li>Ưu tiên đèn LED dùng dòng điện một chiều và có thông tin xác nhận đèn không nhấp nháy.</li><li>Chọn đèn chỉnh được độ sáng để tăng hoặc giảm độ rọi theo chỗ bạn đang đọc hay viết.</li></ul>",
+      "<ul><li>Chỉ số hoàn màu (CRI) từ 80 trở lên là mức tham khảo. Nếu có lựa chọn, ưu tiên CRI từ 90 trở lên.</li><li>Nếu mua đèn LED, ưu tiên loại dùng dòng điện một chiều và có thông tin xác nhận đèn không nhấp nháy.</li><li>Nếu đổi giữa chỗ đọc và chỗ viết, chọn đèn chỉnh được độ sáng để tăng hoặc giảm độ rọi theo chỗ bạn đang dùng.</li></ul>",
       "<h2>Vị trí đèn để giảm chói</h2>",
-      "<p>Khi đọc hoặc viết, xoay đầu đèn để ánh sáng phủ đều vùng đặt sách và vở. Khi dùng máy tính, chỉnh đầu đèn hoặc tay đèn cho đến khi bạn không thấy ánh đèn phản chiếu trên màn hình.</p>",
+      "<p>Khi đọc hoặc viết, xoay đầu đèn để ánh sáng phủ đều vùng đặt sách và vở. Khi dùng máy tính, chỉnh đầu đèn hoặc tay đèn cho đến khi bạn không thấy ánh đèn phản chiếu trên màn hình.</p><p>Một lỗi dễ gặp là tăng độ sáng khi thấy lóa trên trang. Vệt phản chiếu có thể càng rõ và che chữ. Nếu thấy vệt lóa từ chỗ ngồi, hãy xoay đầu đèn trước khi chỉnh độ sáng.</p>",
       "<h2>Bắt đầu với trang đang đọc</h2>",
-      "<p>Hãy mở sách ở chỗ bạn thường học, chỉnh độ sáng rồi xoay đầu đèn nếu thấy chói trên giấy. Nếu cũng đọc trên điện thoại vào buổi tối, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=che-do-toi-dien-thoai\">dùng chế độ tối trên điện thoại để đỡ mỏi mắt</a>.</p>"
+      "<ol><li>Khi ngồi vào chỗ thường học, hãy mở sách và chỉnh độ sáng.</li><li>Nếu thấy chói trên giấy, xoay đầu đèn.</li></ol><p>Nếu cũng đọc trên điện thoại vào buổi tối, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=che-do-toi-dien-thoai\">dùng chế độ tối trên điện thoại để đỡ mỏi mắt</a>.</p>"
     ]
   },
   {
@@ -143,18 +144,16 @@ export const ARTICLES_DEC_03 = [
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp bàn tay cầm điện thoại với giao diện nền tối trong phòng khách thiếu sáng vào buổi tối, ánh đèn vàng ấm ở hậu cảnh, trên màn hình chỉ có các khối giao diện đơn giản, không chữ và không logo\"><figcaption>Điện thoại ở chế độ tối trong phòng thiếu sáng.</figcaption></figure>",
       "<h2>Chế độ tối hợp phòng thiếu sáng</h2>",
       "<p>Nền xám đậm hoặc đen giúp giao diện bớt chói khi căn phòng chỉ có ánh đèn dịu. Ban ngày, nếu chữ sáng trên nền tối khó đọc, hãy chuyển về nền sáng. Với người bị loạn thị, chữ sáng trên nền tối đôi khi trông nhòe như có quầng sáng.</p>",
-      "<ul><li>Chỉnh độ sáng màn hình theo ánh sáng trong phòng.</li><li>Đổi góc cầm điện thoại nếu thấy bóng đèn phản chiếu trên màn hình.</li><li>Tăng cỡ chữ nếu bạn phải nheo mắt mới đọc được.</li></ul>",
+      "<ul><li>Khi ánh sáng trong phòng thay đổi, chỉnh lại độ sáng màn hình.</li><li>Đổi góc cầm điện thoại nếu thấy bóng đèn phản chiếu trên màn hình.</li><li>Tăng cỡ chữ nếu bạn phải nheo mắt mới đọc được.</li></ul>",
       "<h2>Bật chế độ tối trên điện thoại</h2>",
-      "<p>Bạn có thể thử nền tối ngay trong bảng điều khiển nhanh. Tên nút có thể khác nhau giữa iPhone, Pixel và Samsung Galaxy.</p>",
-      "<ul><li>iPhone: mở Trung tâm điều khiển, nhấn giữ thanh độ sáng rồi chọn Chế độ tối.</li><li>Android hoặc Pixel: mở Cài đặt nhanh rồi chọn Giao diện tối.</li><li>Samsung Galaxy: mở bảng cài đặt nhanh rồi chọn Chế độ tối.</li></ul>",
-      "<p>Trên iPhone, vào Cài đặt → Màn hình &amp; Độ sáng, bật Tự động rồi vào Tùy chọn để đặt lịch từ hoàng hôn đến bình minh. Trên Android, vào Cài đặt → Màn hình → Giao diện tối và chọn lịch từ hoàng hôn đến bình minh nếu máy có tùy chọn này.</p>",
+      "<ol><li>Nếu dùng iPhone, mở Trung tâm điều khiển, nhấn giữ thanh độ sáng rồi chọn Chế độ tối.</li><li>Nếu dùng Android hoặc Pixel, mở Cài đặt nhanh rồi chọn Giao diện tối.</li><li>Nếu dùng Samsung Galaxy, mở bảng cài đặt nhanh rồi chọn Chế độ tối.</li></ol><p>Bạn có thể thử nền tối ngay trong bảng điều khiển nhanh. Tên nút có thể khác nhau giữa iPhone, Pixel và Samsung Galaxy.</p>",
+      "<p>Nếu muốn nền tự đổi trên iPhone, vào Cài đặt → Màn hình &amp; Độ sáng, bật Tự động rồi vào Tùy chọn để đặt lịch từ hoàng hôn đến bình minh. Trên Android, vào Cài đặt → Màn hình → Giao diện tối và chọn lịch từ hoàng hôn đến bình minh nếu máy có tùy chọn này.</p>",
       "<h2>Màn hình ấm và thông báo</h2>",
-      "<p>Khi chỉnh điện thoại để dùng vào buổi tối, hãy chọn tính năng theo điều bạn muốn thay đổi. Bạn có thể bật từng tính năng riêng.</p>",
-      "<ul><li>Chế độ tối chuyển nền giao diện sang màu tối.</li><li>Night Shift trên iPhone, Ánh sáng đêm trên Pixel và Bảo vệ mắt trên Galaxy làm màn hình ngả vàng ấm.</li><li>Chế độ tập trung Ngủ hoặc Chế độ giờ đi ngủ giúp giảm thông báo làm phiền.</li></ul>",
+      "<ul><li>Nếu muốn nền giao diện tối hơn, bật Chế độ tối.</li><li>Nếu muốn màn hình ngả vàng ấm, bật Night Shift trên iPhone, Ánh sáng đêm trên Pixel hoặc Bảo vệ mắt trên Galaxy.</li><li>Nếu thông báo làm phiền vào giờ ngủ, bật Chế độ tập trung Ngủ hoặc Chế độ giờ đi ngủ.</li></ul><p>Khi chỉnh điện thoại để dùng vào buổi tối, hãy chọn tính năng theo điều bạn muốn thay đổi. Bạn có thể bật từng tính năng riêng.</p><p>Một lỗi dễ gặp là bật chế độ tối để chặn thông báo. Màu nền đổi nhưng thông báo vẫn hiện. Nếu muốn bớt bị làm phiền vào giờ ngủ, hãy bật chế độ dành cho giờ ngủ.</p>",
       "<h2>Nghỉ mắt theo quy tắc 20-20-20</h2>",
       "<p>Mỏi mắt có thể xuất hiện khi bạn nhìn lâu ở một khoảng cách cố định. Cứ sau 20 phút nhìn màn hình, hãy nhìn một vật cách khoảng 6 mét trong ít nhất 20 giây. Nếu mắt đau hoặc nhìn mờ kéo dài, hãy đi khám mắt.</p>",
       "<h2>Bắt đầu với độ sáng</h2>",
-      "<p>Hãy chỉnh độ sáng theo căn phòng rồi chọn màu nền dễ đọc. Nếu thường đọc truyện trên điện thoại, bạn có thể xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=doc-manga-do-moi-mat\">đọc manga trên điện thoại sao cho đỡ mỏi mắt</a>.</p>"
+      "<ul><li>Khi đổi chỗ đọc, hãy chỉnh độ sáng theo căn phòng rồi chọn màu nền dễ đọc.</li></ul><p>Nếu thường đọc truyện trên điện thoại, bạn có thể xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=doc-manga-do-moi-mat\">đọc manga trên điện thoại sao cho đỡ mỏi mắt</a>.</p>"
     ]
   },
   {
@@ -250,18 +249,19 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Hãy sao lưu tin nhắn trên máy cũ rồi khôi phục trong lúc thiết lập máy mới nếu cả hai dùng cùng hệ điều hành. Bài này hướng dẫn tin nhắn của hệ thống. Với ứng dụng chat riêng, hãy dùng tính năng chuyển lịch sử của chính ứng dụng.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp hai điện thoại đặt cạnh nhau trên bàn gỗ, một màn hình hiện các bong bóng hội thoại trống, hai máy nối bằng cáp, ánh sáng ấm, không chữ và không logo\"><figcaption>Hai điện thoại nối cáp để chuyển tin nhắn.</figcaption></figure>",
+      "<h2>Vì sao cách chuyển tin khác nhau?</h2>",
+      "<p>Khi hai máy dùng cùng hệ điều hành, tài khoản trên máy mới cho phép lấy lại dữ liệu đã sao lưu hoặc đồng bộ từ máy cũ. Khi đổi hệ, lịch sử chuyển qua công cụ thiết lập và chỉ gồm những mục máy đích hỗ trợ. Danh sách mục được chuyển cho biết công cụ nhận phần nào, còn lịch sử mở được trên máy mới mới cho thấy phần nào đã tới.</p>",
       "<h2>Sao lưu SMS trên Android</h2>",
-      "<p>Trên máy Android cũ, dùng tính năng sao lưu của Google để lưu SMS và MMS trước khi đổi máy. Tên các mục cài đặt trên Android và iPhone có thể khác đôi chút tùy phiên bản phần mềm và thiết bị.</p>",
-      "<ol><li>Trong Cài đặt, mở mục Google rồi vào Tất cả dịch vụ và chọn Sao lưu.</li><li>Bật Sao lưu bằng Google One.</li><li>Kiểm tra danh sách dữ liệu sao lưu có tin nhắn SMS và MMS, rồi chọn Sao lưu ngay.</li><li>Khi thiết lập máy Android mới, đăng nhập cùng tài khoản Google và chọn Khôi phục.</li></ol>",
+      "<ol><li>Trước khi đổi máy Android, mở Cài đặt → Google → Tất cả dịch vụ → Sao lưu.</li><li>Nếu Sao lưu bằng Google One đang tắt, hãy bật lên.</li><li>Khi danh sách dữ liệu sao lưu có tin nhắn SMS và MMS, chọn Sao lưu ngay.</li><li>Khi thiết lập máy Android mới, đăng nhập cùng tài khoản Google và chọn Khôi phục.</li></ol><p>Tên các mục cài đặt trên Android và iPhone có thể khác đôi chút tùy phiên bản phần mềm và thiết bị.</p>",
       "<h2>Đồng bộ tin nhắn qua iCloud</h2>",
-      "<p>Nếu dùng Tin nhắn trong iCloud, hãy chờ máy cũ đồng bộ xong. Trên iPhone mới, đăng nhập cùng tài khoản Apple, bật Tin nhắn trong iCloud và giữ kết nối Wi-Fi cho đến khi các cuộc trò chuyện xuất hiện. Nếu chưa bật đồng bộ, tạo bản sao lưu iCloud mới trên máy cũ rồi khôi phục từ bản đó.</p>",
-      "<ol><li>Mở Cài đặt, chạm vào tên bạn rồi chọn iCloud và bật Sao lưu iCloud.</li><li>Trong phần Ứng dụng sử dụng iCloud, mở Tin nhắn trong iCloud.</li><li>Bật Sử dụng trên iPhone này rồi chọn Đồng bộ hóa ngay.</li><li>Khi thiết lập iPhone mới, dùng cùng tài khoản Apple và chọn Khôi phục từ bản sao lưu iCloud.</li></ol>",
+      "<p>Nếu dùng Tin nhắn trong iCloud, hãy chờ máy cũ đồng bộ xong. Khi chuyển sang iPhone mới, đăng nhập cùng tài khoản Apple, bật Tin nhắn trong iCloud và giữ kết nối Wi-Fi cho đến khi các cuộc trò chuyện xuất hiện. Nếu dùng bản sao lưu iCloud, tạo bản mới trên máy cũ rồi khôi phục từ bản đó.</p>",
+      "<ul><li>Nếu dùng bản sao lưu iCloud, mở Cài đặt, chạm vào tên bạn rồi chọn iCloud và bật Sao lưu iCloud.</li><li>Nếu dùng đồng bộ, mở Tin nhắn trong iCloud ở phần Ứng dụng sử dụng iCloud.</li><li>Khi muốn đồng bộ trên máy cũ, bật Sử dụng trên iPhone này rồi chọn Đồng bộ hóa ngay.</li><li>Khi thiết lập iPhone mới từ bản sao lưu, dùng cùng tài khoản Apple và chọn Khôi phục từ bản sao lưu iCloud.</li></ul>",
       "<h2>Chuyển SMS giữa hai hệ</h2>",
-      "<p>Chuẩn bị chuyển lịch sử SMS ngay khi thiết lập máy mới. Nếu iPhone đã thiết lập xong, hãy lưu dữ liệu mới trên iPhone và kiểm tra bản sao trước. Chỉ xóa và thiết lập lại nếu bạn vẫn muốn dùng Chuyển sang iOS.</p>",
       "<ul><li>Từ Android sang iPhone, dùng Chuyển sang iOS trong lúc thiết lập iPhone và chọn chuyển tin nhắn.</li><li>Từ iPhone sang Android, dùng ứng dụng Chuyển sang Android của Google hoặc kết nối hai máy bằng cáp USB trong lúc thiết lập.</li></ul>",
+      "<p>Nếu đổi hệ điều hành, chuẩn bị chuyển lịch sử SMS ngay khi thiết lập máy mới. Nếu iPhone đã thiết lập xong, hãy lưu dữ liệu mới trên iPhone và kiểm tra bản sao trước. Chỉ xóa và thiết lập lại nếu bạn vẫn muốn dùng Chuyển sang iOS.</p>",
       "<p>Khi chuyển từ iPhone sang Android, ưu tiên nối cáp trong lúc thiết lập và chọn Tin nhắn. Máy tương thích có thể sao chép lịch sử SMS, MMS. Tin nhắn iMessage cũ không chuyển sang được. Nếu dùng Wi-Fi, hãy kiểm tra xem màn hình chuyển dữ liệu có mục Tin nhắn trước khi tiếp tục.</p>",
       "<h2>Kiểm tra trước khi xóa máy</h2>",
-      "<p>Mở vài cuộc trò chuyện quan trọng trên máy mới và đối chiếu với lịch sử trên máy cũ. Nếu còn thiếu vài tin cần giữ, bạn có thể chuyển tiếp từng tin đến số mới hoặc địa chỉ email trước khi xóa hay đem đổi máy cũ.</p>",
+      "<ol><li>Trước khi xóa máy cũ, mở vài cuộc trò chuyện quan trọng trên máy mới và đối chiếu với lịch sử trên máy cũ.</li><li>Nếu còn thiếu vài tin cần giữ, bạn có thể chuyển tiếp từng tin đến số mới hoặc địa chỉ email trước khi xóa hay đem đổi máy cũ.</li></ol><p>Một lỗi dễ gặp là xóa máy cũ ngay khi máy mới báo chuyển xong. Nếu cuộc trò chuyện cần giữ còn thiếu, bạn mất bản trên máy cũ để chép lại. Hãy đối chiếu lịch sử trên hai máy trước khi xóa.</p>",
       "<h2>Sao lưu trước khi đổi máy</h2>",
       "<p>Khi chuẩn bị chuyển dữ liệu, hãy <a href=\"/bai-viet/bai-viet.html?bai=sao-luu-danh-ba-dien-thoai\">sao lưu danh bạ điện thoại</a> cùng với lịch sử tin nhắn. Nếu cần thêm chỗ cho bản sao lưu, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dam-may\">dọn bộ nhớ đám mây</a> trước khi bắt đầu.</p>"
     ]
@@ -333,18 +333,15 @@ export const ARTICLES_DEC_03 = [
       "<h2>Cập nhật tự động có lợi gì?</h2>",
       "<p>Cập nhật tự động giúp bạn nhận bản sửa lỗi và bản vá lỗ hổng sớm hơn. Máy thường cập nhật vào ban đêm khi đang sạc và không được sử dụng. Chế độ chỉ qua Wi-Fi phù hợp nếu bạn muốn tiết kiệm dữ liệu di động.</p>",
       "<h2>Tắt cập nhật khi nào?</h2>",
-      "<p>Tắt tạm thời có ích khi bạn cần chuẩn bị trước khi cài bản mới, chẳng hạn dọn chỗ cho bản tải xuống. Nếu chỉ muốn trì hoãn bản cập nhật của một ứng dụng, trên Android bạn có thể chỉnh riêng ứng dụng đó.</p>",
-      "<ul><li>Một bản cập nhật có thể nặng vài trăm MB. Nếu chỉ lo tốn dữ liệu di động, hãy ưu tiên Wi-Fi.</li><li>Khi bộ nhớ gần đầy, bạn có thể tạm hoãn bản cập nhật lớn cho đến khi dọn được chỗ.</li><li>Giao diện có thể đổi hoặc một tính năng có thể biến mất. Hãy chọn lúc bạn sẵn sàng làm quen với phiên bản mới.</li></ul>",
+      "<ul><li>Một bản cập nhật có thể nặng vài trăm MB. Nếu chỉ lo tốn dữ liệu di động, hãy ưu tiên Wi-Fi.</li><li>Khi bộ nhớ gần đầy, bạn có thể tạm hoãn bản cập nhật lớn cho đến khi dọn được chỗ.</li><li>Giao diện có thể đổi hoặc một tính năng có thể biến mất. Nếu cần dùng giao diện cũ cho việc đang làm, hãy chọn lúc bạn sẵn sàng làm quen với phiên bản mới.</li></ul><p>Tắt tạm thời có ích khi bạn cần chuẩn bị trước khi cài bản mới, chẳng hạn dọn chỗ cho bản tải xuống. Nếu chỉ muốn trì hoãn bản cập nhật của một ứng dụng, trên Android bạn có thể chỉnh riêng ứng dụng đó.</p><p>Một lỗi dễ gặp là tắt hẳn cập nhật chỉ để tránh tốn dữ liệu di động. Bạn có thể nhận bản vá muộn dù máy vẫn có Wi-Fi. Nếu chỉ lo tốn dữ liệu di động, hãy giữ cập nhật tự động và giới hạn tải qua Wi-Fi.</p>",
       "<h2>Cài đặt trên iPhone và Android</h2>",
-      "<p>Tên các mục có thể hơi khác tùy phiên bản iOS hoặc Android. Trên iPhone, mở Cài đặt → Ứng dụng → App Store rồi tắt Cập nhật ứng dụng. Nếu Cài đặt có sẵn mục App Store, bạn có thể mở thẳng mục đó.</p>",
-      "<p>Nếu chỉ muốn tránh dùng dữ liệu di động trên iPhone, hãy giữ mục Cập nhật ứng dụng bật. Trong cài đặt App Store, tìm phần Dữ liệu di động rồi tắt Tải về tự động để máy chờ kết nối Wi-Fi.</p>",
-      "<ol><li>Trên Android, mở Cửa hàng Play và chạm vào ảnh hồ sơ.</li><li>Vào Cài đặt → Tùy chọn ưu tiên về mạng → Tự động cập nhật ứng dụng.</li><li>Chọn Không tự động cập nhật ứng dụng để tắt. Chọn Chỉ qua Wi-Fi để máy cập nhật khi có Wi-Fi.</li></ol>",
-      "<p>Để chỉnh riêng một ứng dụng trên Android, chạm ảnh hồ sơ trong Cửa hàng Play và mở Quản lý ứng dụng và thiết bị. Trong thẻ Quản lý, mở ứng dụng cần chỉnh. Chạm nút ba chấm rồi bật hoặc tắt mục cập nhật tự động.</p>",
+      "<ol><li>Nếu muốn tắt cập nhật trên iPhone, mở Cài đặt → Ứng dụng → App Store rồi tắt Cập nhật ứng dụng. Nếu Cài đặt có sẵn mục App Store, bạn có thể mở thẳng mục đó.</li><li>Nếu chỉ muốn tránh dùng dữ liệu di động trên iPhone, hãy giữ mục Cập nhật ứng dụng bật. Trong cài đặt App Store, tìm phần Dữ liệu di động rồi tắt Tải về tự động để máy chờ kết nối Wi-Fi.</li><li>Nếu dùng Android, mở Cửa hàng Play, chạm ảnh hồ sơ rồi vào Cài đặt → Tùy chọn ưu tiên về mạng → Tự động cập nhật ứng dụng. Nếu muốn tắt, chọn Không tự động cập nhật ứng dụng. Nếu muốn máy chờ có Wi-Fi, chọn Chỉ qua Wi-Fi.</li></ol><p>Tên các mục có thể hơi khác tùy phiên bản iOS hoặc Android.</p>",
+      "<p>Để chỉnh riêng một ứng dụng trên Android, chạm ảnh hồ sơ trong Cửa hàng Play và mở Quản lý ứng dụng và thiết bị. Trong thẻ Quản lý, mở ứng dụng cần chỉnh. Khi đã mở ứng dụng cần chỉnh, chạm nút ba chấm rồi bật hoặc tắt mục cập nhật tự động.</p>",
       "<h2>Cập nhật thủ công sau khi tắt</h2>",
       "<p>Trên Android, bản cập nhật hệ thống Google Play (Project Mainline) được tải tự động và cần khởi động lại thiết bị để cài đặt. Các bản này chỉ cập nhật những mô-đun lõi do Google quản lý và hoạt động riêng với tính năng tự động cập nhật ứng dụng.</p>",
       "<p>Sau khi tắt tự động cập nhật ứng dụng, bạn có thể chọn lúc thuận tiện để cài bản mới. Hãy mở cửa hàng để kiểm tra bản mới mỗi tuần.</p>",
       "<h2>Bắt đầu với lý do muốn tắt</h2>",
-      "<p>Nếu thiếu chỗ cho bản cập nhật, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai\">dọn bộ nhớ điện thoại</a> trước. Nếu điều làm bạn phiền là các thông báo hiện lên, xem cách <a href=\"/bai-viet/bai-viet.html?bai=tat-thong-bao-dien-thoai\">tắt thông báo điện thoại</a> để chỉnh những ứng dụng hay làm gián đoạn bạn.</p>"
+      "<ul><li>Nếu thiếu chỗ cho bản cập nhật, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai\">dọn bộ nhớ điện thoại</a> trước.</li><li>Nếu điều làm bạn phiền là các thông báo hiện lên, xem cách <a href=\"/bai-viet/bai-viet.html?bai=tat-thong-bao-dien-thoai\">tắt thông báo điện thoại</a> để chỉnh những ứng dụng hay làm gián đoạn bạn.</li></ul>"
     ]
   },
   {
