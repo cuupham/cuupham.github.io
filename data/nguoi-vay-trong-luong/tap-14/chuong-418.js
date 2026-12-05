@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối ngày, hai đầu lịch trực có người thực nhận phần còn lại, giờ nghỉ được giữ và nguồn vẫn theo hạn đã công khai. Những kỳ sau chưa được nhận thì chưa có lời hứa vận hành. Người đang làm đã biết nơi giao khi hết phần mình, người cần hỏi đã có đầu nhận đúng điều kiện hiện tại. Miên xách giỏ về ngõ, nhìn những ngọn đèn vừa lên. Cô có thể biết bến còn cần công sức mà vẫn về nhà ăn nóng; ở ngoài ấy, có những người khác cũng đang được trả công để làm và được nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch418.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối ngày, hai đầu lịch trực có người thực nhận phần còn lại, giờ nghỉ được giữ và nguồn vẫn theo hạn đã công khai. Những kỳ sau chưa được nhận thì chưa có lời hứa vận hành. Người đang làm đã biết nơi giao khi hết phần mình, người cần hỏi đã có đầu nhận đúng điều kiện hiện tại. Miên xách giỏ về ngõ, nhìn những ngọn đèn vừa lên. Cô có thể biết bến còn cần công sức mà vẫn về nhà ăn nóng; ở ngoài ấy, có những người khác cũng đang được trả công để làm và được nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch418-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

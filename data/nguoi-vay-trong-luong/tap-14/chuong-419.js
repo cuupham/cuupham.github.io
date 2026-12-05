@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cô đọc tới câu cuối, nhìn bóng nắng di chuyển trên bàn rồi khép thư. Những điều phải biết trong phần việc công đã có đầu hỏi; những điều bác tự kể tới đúng bằng một lá thư riêng. Cô đặt nó cạnh tập hiện dùng, không viết lời hẹn hành trình nào vào khoảng trắng. Buổi tối mình đã chọn ở một mình còn ở trước mặt. Cô đun nước, lấy bát và ngồi xuống, nghe căn nhà có tiếng động của chính mình mà thấy không cần gọi thêm ai để lấp cho đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch419.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô đọc tới câu cuối, nhìn bóng nắng di chuyển trên bàn rồi khép thư. Những điều phải biết trong phần việc công đã có đầu hỏi; những điều bác tự kể tới đúng bằng một lá thư riêng. Cô đặt nó cạnh tập hiện dùng, không viết lời hẹn hành trình nào vào khoảng trắng. Buổi tối mình đã chọn ở một mình còn ở trước mặt. Cô đun nước, lấy bát và ngồi xuống, nghe căn nhà có tiếng động của chính mình mà thấy không cần gọi thêm ai để lấp cho đủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch419-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
