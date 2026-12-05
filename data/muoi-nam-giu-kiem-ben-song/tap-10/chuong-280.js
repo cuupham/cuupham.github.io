@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cô gật, giữ phần rau mình chọn. Ngoài hiên có tiếng ai giũ chiếu, một âm thanh dài và thường. Lưu nghe nó trong khi bì tin nằm yên trên bàn: thân thép đã rời hốc, còn những người giúp cậu không phải ở lại trong câu chuyện ấy để chứng mình làm đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch280.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm hai mươi, chén cháo đã vơi một nửa khi Vạn mang biên nhận vào, Lưu muốn nghe tin ngay rồi dừng tay đặt lại chỗ đỡ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch280-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
