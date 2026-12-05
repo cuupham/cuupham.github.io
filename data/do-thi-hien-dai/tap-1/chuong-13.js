@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi ngủ, Mai Anh xem lịch tuần thứ ba của đợt thử. Giữa những ô họp và mốc nhận ảnh có bữa cơm tối thứ tư với Khang. Cô chạm nhẹ vào màn hình, kiểm tra địa chỉ rồi tắt. Sáng mai vẫn còn việc, tường nhà mẹ vẫn cần đợi khô, khoản nợ vẫn có ngày trả. Nhưng cô đã thôi nghĩ rằng muốn có một bữa tối vui thì trước hết phải giải quyết hết từng chuyện ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ nhận được, nhắn con nhớ giữ tiền ăn. Mai Anh chụp gửi một bữa cơm, mẹ đáp bằng ảnh đĩa cá kho, hai bức ảnh vụng về nằm cạnh nhau trong cuộc chat.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
