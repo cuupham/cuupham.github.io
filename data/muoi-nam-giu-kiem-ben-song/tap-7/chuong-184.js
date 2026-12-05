@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Hực nhận tin bến lớn tạm giữ chiếc đang tranh, lịch sáng mai thiếu đò. Khách đã trả trước có sáu người, không ai có tên trong giấy tìm. Ông đem sổ ra, bảo phải gọi họ tới nghe rồi chọn chờ hay nhận lại tiền. Lưu hỏi nếu họ tức giận thì sao. Ông đáp có thể, mình vẫn phải nói trước khi họ mang đồ xuống. Dực đã đi, tiếng giày mất khỏi bãi, nhưng việc khó nhất của bến hôm ấy vẫn còn ngồi trên sáu dòng khách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quách Dực đặt giấy xin sổ lượt đò lên bàn, Hực nhận ra tên khách ở gian sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

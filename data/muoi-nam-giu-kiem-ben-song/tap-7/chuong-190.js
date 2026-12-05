@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tin cuối ngày từ người đại diện của Kha nói bến phía trong đang đối nhiều sổ đò hơn để tìm người, tuyến qua lại có thể đổi chỗ chờ. Chưa có lệnh mới tới mái này, không ai biết ngày tới sẽ hỏi những ai. Hực treo lại giờ đón sáng mai, Miên kiểm người nhận bên kia, Lưu để sẵn bản đáp đúng tên. Sáu khách đã có bờ khô; còn những chuyến chưa ra khỏi cọc. Cậu nằm nghe người khác gọi lượt, biết mình được thuộc về tiếng gọi ấy ngay cả lúc không đứng ở đầu cầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hực đọc đủ sáu tên rồi gấp sổ tai nạn, sáu khách đã khỏi chiếc đò hỏng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

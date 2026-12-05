@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Hực trả hết tiền công thử, hẹn hôm sau đối việc bến với người điều mới. Bà Trầm giữ quyền không đi nếu dấu nước vượt, không giao chìa đò cho mái chữa. Lưu nhờ đọc lại sơ đồ rồi trả cho Lành, không cất như vật mình chịu giữ. Cậu đã nhớ tín hiệu nhưng chưa vì thế thành người chỉ huy. Ngoài cửa, lá cờ được cuộn vào ống khô. Một đường sang có thể dùng đã hiện ra, kèm những lúc phải chấp nhận ở lại bờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hực nâng cán cờ ở đầu cầu, Lành bảo từ đoạn nước xiết không thấy cờ thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

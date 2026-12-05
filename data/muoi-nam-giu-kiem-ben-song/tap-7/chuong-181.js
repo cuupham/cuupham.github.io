@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Miên rửa bát xong mới trở lại. Cô ngồi ở ghế khách, không nhận ca người phụ đã được trả. Lưu đưa khăn cô gửi, đã nhờ giặt, hỏi cô muốn lấy về chưa. Cô bảo để thêm vài hôm, nếu cậu muốn. Cậu gật đầu. Bên ngoài, Hực chốt cửa kho dây rồi đếm tiền dầu. Ba đêm có một điểm cuối rõ ràng. Lưu nằm nghe, lần đầu nghĩ câu hỏi sau ba đêm không nhất thiết chỉ là mình trốn được tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hực hỏi Lưu định ở đến bao giờ, ba đêm trả trước, hết phải đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

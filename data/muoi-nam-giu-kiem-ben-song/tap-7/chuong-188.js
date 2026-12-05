@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Hực đưa bảng mới cho Lành sửa: thuyền ngoài đợi tên lượt, cờ chung không phải gọi mọi mũi vào; người bến phải nhắc lại và thử từ đúng vị trí chờ. Lưu hỏi có được làm sổ giờ ngắn để trả tiền nhà không. Ông chỉ nhận khi có người thay trả công, không giảm chăm thành công nợ. Cậu thuận. Ngoài kia chiếc đò Trầm nằm nghiêng trên gỗ kê. Bến còn phải trả nhiều thứ, nhưng đã thôi đòi dòng sổ chỉ viết phần mình đẹp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch188.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hực mang sổ buộc thuyền ra trạm tạm, nhận mình để thuyền việc chắn lối cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch188-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

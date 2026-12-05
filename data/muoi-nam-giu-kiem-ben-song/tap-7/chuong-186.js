@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều chưa tới, bờ cao đầy áo ướt và mùi bùn. Hực nhìn thuyền việc sứt mạn, nhận trước mặt Trầm mình đã để nó sai chỗ. Lành trả cờ cho người phơi, ngồi xuống ăn phần cơm nguội, hai tay run sau chuyến. Họ đưa đủ sáu người khỏi đò, chưa đủ tiền vá mọi thứ đã mất. Từ cửa, Lưu nhờ Vạn đem bát nước cho người phụ bị rách tay. Cậu không tự mang; lần này việc ấy vẫn đến nơi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáu người xuống đò bà Trầm, Hực nhìn lại thấy thuyền việc của mình vẫn buộc gần lối lên cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
