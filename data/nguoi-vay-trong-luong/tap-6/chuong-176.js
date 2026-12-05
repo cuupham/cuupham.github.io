@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm, cậu để tranh cây cầu cạnh cửa một lúc, trong phạm vi bản sao được phép dùng, rồi cất vào bìa. Không đường nào trong tranh mở khi tắt đèn. Cậu nhớ căn phòng sáng và người tên Hà mà mình chưa từng gặp, cũng nhớ Trầm vừa mới mất. Những nỗi nhớ không xếp thành hàng theo độ xa. Cậu chọn gọi Miên đang đi qua hỏi ngày mai cô nghỉ buổi nào, để một câu hỏi có người trả lời được ở ngay ngoài cửa còn được nói trước lúc giấc ngủ tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, cậu để tranh cây cầu cạnh cửa một lúc, trong phạm vi bản sao được phép dùng, rồi cất vào bìa. Không đường nào trong tranh mở khi tắt đèn. Cậu nhớ căn phòng sáng và người tên Hà mà mình chưa từng gặp, cũng nhớ Trầm vừa mới mất. Những nỗi nhớ không xếp thành hàng theo độ xa. Cậu chọn gọi Miên đang đi qua hỏi ngày mai cô nghỉ buổi nào, để một câu hỏi có người trả lời được ở ngay ngoài cửa còn được nói trước lúc giấc ngủ tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

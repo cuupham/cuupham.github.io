@@ -13,3 +13,18 @@ export const CHUONG = {
     "Về nhà, Miên hỏi hôm nay có cố làm đầy tám nhịp không. Cậu nói chỉ năm, cô gật rồi kể ca dây của mình bị hủy vì người nhận chưa đủ đồ. Cả hai ngồi bên những việc dừng, không biến chúng thành phép ẩn dụ cho cái chết. Đêm ấy Kha viết tiếp thư Sen, ghi khoản nợ đã trả và lịch nghỉ sau. Trang kế vẫn là tên Trầm. Hai trang không chữa nhau, nhưng lần đầu cậu để được cả hai trong cùng một cuốn sổ rồi khép nó lại trước lúc quá mệt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà, Miên hỏi hôm nay có cố làm đầy tám nhịp không. Cậu nói chỉ năm, cô gật rồi kể ca dây của mình bị hủy vì người nhận chưa đủ đồ. Cả hai ngồi bên những việc dừng, không biến chúng thành phép ẩn dụ cho cái chết. Đêm ấy Kha viết tiếp thư Sen, ghi khoản nợ đã trả và lịch nghỉ sau. Trang kế vẫn là tên Trầm. Hai trang không chữa nhau, nhưng lần đầu cậu để được cả hai trong cùng một cuốn sổ rồi khép nó lại trước lúc quá mệt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

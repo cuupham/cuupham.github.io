@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trước khi ngủ, Kha viết cho Sen về mái trú và trang phân tích, dừng ở chỗ nguyên nhân chưa kết. Bác sẽ hiểu hơn nếu có hình, cậu sao mô hình được phép gửi, giữ phần thông tin gia đình ngoài thư. Nợ phép vẫn bằng không. Một người đã mất mà không do cậu vay quá giới hạn, điều ấy không đem tới sự nhẹ nhõm cậu từng tưởng mọi bi kịch sẽ cho nếu mình làm đúng. Ngoài cửa, tiếng chuông giờ vang đều, cậu nghe tới cuối rồi nhờ Thoa đóng bớt khe gió để có thể nằm yên và ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, Kha viết cho Sen về mái trú và trang phân tích, dừng ở chỗ nguyên nhân chưa kết. Bác sẽ hiểu hơn nếu có hình, cậu sao mô hình được phép gửi, giữ phần thông tin gia đình ngoài thư. Nợ phép vẫn bằng không. Một người đã mất mà không do cậu vay quá giới hạn, điều ấy không đem tới sự nhẹ nhõm cậu từng tưởng mọi bi kịch sẽ cho nếu mình làm đúng. Ngoài cửa, tiếng chuông giờ vang đều, cậu nghe tới cuối rồi nhờ Thoa đóng bớt khe gió để có thể nằm yên và ngủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

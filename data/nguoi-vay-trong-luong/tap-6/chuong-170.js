@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm ấy nhà cân ăn ít tiếng. Xoan giữ phần bữa gửi đã được Vừng nhận ngoài quỹ thuê, Dẻ để bánh hỏng sang chỗ riêng như mọi ngày, Tụ nhận khóa cổng. Kha không vận phép, nợ vẫn bằng không, tay run khi chạm giấy. Cậu viết cho Sen rằng Trầm đã mất, rồi không viết thêm nổi. Miên ngồi dưới ngọn đèn, không đẩy bút hay khuyên ngủ quên đi. Một người sẽ không tới bữa hẹn nữa. Cậu để câu ấy nằm trên trang, chưa có cách cân nào làm nó nhẹ hơn bằng cách chuyển sang nơi khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm ấy nhà cân ăn ít tiếng. Xoan giữ phần bữa gửi đã được Vừng nhận ngoài quỹ thuê, Dẻ để bánh hỏng sang chỗ riêng như mọi ngày, Tụ nhận khóa cổng. Kha không vận phép, nợ vẫn bằng không, tay run khi chạm giấy. Cậu viết cho Sen rằng Trầm đã mất, rồi không viết thêm nổi. Miên ngồi dưới ngọn đèn, không đẩy bút hay khuyên ngủ quên đi. Một người sẽ không tới bữa hẹn nữa. Cậu để câu ấy nằm trên trang, chưa có cách cân nào làm nó nhẹ hơn bằng cách chuyển sang nơi khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
