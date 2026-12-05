@@ -31,3 +31,18 @@ export const CHUONG = {
     "Buổi mai chưa có thân kiếm, chưa có lời tha. Nó đã có chỗ cho một câu trả lời được hỏi đúng quyền, và một bữa nóng mà người trở lại vẫn được chọn giờ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch270.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày năm trăm tám mươi tám, Vạn mở cửa cho mùi đậu mới nấu vào phòng, Lưu muốn ăn lúc còn nóng rồi chốt những việc phải trả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch270-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
