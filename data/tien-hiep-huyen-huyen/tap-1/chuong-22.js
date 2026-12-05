@@ -35,3 +35,18 @@ export const CHUONG = {
     "An hỏi cha có từng biết lối thoát được hứa sẽ mở không. Hoài không biết. Hắn đọc cho em nghe dòng phải tản cư trước, rồi im. Bên kia vách, nước vẫn chảy qua hốc bảo dưỡng. Những người có quyền đã biết cách đưa người ra từ trước đêm lũ. Ngày mai họ sẽ phải trả lời vì sao mười năm sau vẫn còn người đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong hòm có nghị quyết dẫn linh triều qua Bến Lau để giữ nền Thanh Huyền; dưới cùng là một phụ lục lập trước ngày lũ: mở lối tản cư trước khi vận trận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

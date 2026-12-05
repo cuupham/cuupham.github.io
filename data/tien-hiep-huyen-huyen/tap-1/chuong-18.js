@@ -42,3 +42,18 @@ export const CHUONG = {
     "Trước khi nghỉ, An xin viết vào bảng ký ức. Em thêm một dòng ngắn dưới những chỗ trống: Cha đã kéo em vào bờ. Em ở cùng cha đến khi cha mất. Hoài đặt ngón tay cạnh chữ ở cùng, không che nó. Lần đầu tiên sau mười năm, hắn biết cha không chết một mình giữa dòng nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau gần một tuần hương, họ trở lại, mang bản vẽ ba nấm đất có đá chèn và một thanh tre gãy còn nút vải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

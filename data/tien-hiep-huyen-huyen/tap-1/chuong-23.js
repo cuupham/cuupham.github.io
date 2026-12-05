@@ -36,3 +36,18 @@ export const CHUONG = {
     "Hoài nghe tiếng thước chạm đá và tiếng trả lời được. Trên sân, ấn hội đồng vẫn nặng như trước, nhưng đã nằm dưới một tờ lệnh cho mất linh địa để giữ người. Hắn chưa tin một tờ giấy đủ đổi cả tông môn. Hắn nhìn những người cầm đục bắt đầu đẽo ngưỡng, quyết định thức thêm đến khi lối ra thực sự rộng hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba ấn được đóng dưới một lệnh cho tháo đường cấp trận, ngừng sử dụng người giữ nhịp, hủy việc hoàn tất tên mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

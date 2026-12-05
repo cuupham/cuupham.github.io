@@ -33,3 +33,18 @@ export const CHUONG = {
     "Linh triều chưa hạ hết, mạng tên chưa tháo, chuông chưa im. Tuy vậy không có người mới bị buộc vào ghế qua đêm ấy. Trên bảng ca trực, Từ Nghiêm thêm một hàng ghi những đường xả đã thử dưới triều thật. Hoài ngồi cạnh em, nghe tiếng bát chạm bàn, biết họ có thể đi tiếp từ những gì vừa giữ được bằng tay người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm linh triều trở lại, nước đen phun vào hố đã quây, người phía ngoài kéo tấm chắn bằng móc dài, đèn dầu soi sân đá rung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

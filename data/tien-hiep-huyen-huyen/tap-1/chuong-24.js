@@ -35,3 +35,18 @@ export const CHUONG = {
     "An ngủ sau khi ăn vài thìa, cán tre nằm sát gối. Hoài ra hiên nhìn xuống sân chuông xa trong tối. Bên dưới vẫn có những người giữ trụ và hốc nước, mọi ca đều có giờ rút đã định. Hắn mong được xuống phụ, nhưng Thanh Vân đưa ghế và bình ấm. Đêm này phần việc của hắn là còn sức để ngày mai không phải cứu thêm chính mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm sơ tán, cáng của An được nâng lên cầu thang trạm hẹp, đèn dầu soi đường, Hoài cầm cán tre cho em thấy khoảng cách không đổi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
