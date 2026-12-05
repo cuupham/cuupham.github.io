@@ -6,6 +6,7 @@ import { TRANG_THAI } from "../stories.js";
 // Thể loại: Huyền huyễn, tiên hiệp. Tập 1 kết thúc ở chương 30.
 
 export const STORY_INFO = {
+  mucTieuChuong: 30,
   id: 'tien-hiep-huyen-huyen',
   tieuDe: 'Tàn Chung Vấn Đạo',
   trangThai: TRANG_THAI.HOAN_THANH,
