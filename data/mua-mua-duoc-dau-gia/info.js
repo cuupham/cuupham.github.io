@@ -81,6 +81,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 22–24, chương 36–40",
       "suKien": "Xác nhận dòng qua khe mới chạm mép đất mềm, dừng dọn tiếp và giữ đường xe đóng. Phân lượt ba ngày hết hạn; hai bên nhận một khung quan sát riêng, Tây không nhận vận hành, Đông bỏ ứng viên khi thiếu ẩm. Trả một phần nước vay bằng chuyến có nguồn riêng, giữ số dư. Bàn giao phần lấy cành và công dừng; bên quản bờ nhận khảo sát riêng, chưa cho đào hay đặt vật liệu."
+    },
+    {
+      "moc": "Ngày 25–27, chương 41–45",
+      "suKien": "Khảo sát được nền đá lộ tại cửa nhận, duyệt phương án hai viên đá kê trên nền cứng với điều kiện dừng riêng. Cha giữ lượng giao theo quả chín, hai cha con lựa hạt sau ca. Tuân giảm tải gánh theo kiện thực và giờ nhận. Đặt thử dẫn dòng rỉ về nền đá, chưa thấy đất bong thêm trong ca; chờ kiểm qua mưa, đường xe vẫn đóng."
+    },
+    {
+      "moc": "Ngày 28–30, chương 46–50",
+      "suKien": "Đối công người phụ, bỏ ca kiểm máy thiếu người nhận. Hai bên nhận khung quan sát riêng cho một ứng viên Đông, Tây không vận hành. Mưa tự nhiên tới trước khung, nước qua hõm ngoài hai viên đá; người rút theo lối khô, không quay xuống lấy dây. Ghi hiệu quả dòng nhỏ, giữ đường xe đóng và xin khảo sát nhánh trên; quyền mùa, nợ nước và các khoản thiệt hại còn mở."
     }
   ],
   "quanHe": [
@@ -441,6 +449,66 @@ export const STORY_INFO = {
         "id": "chuong-40",
         "soChuong": 40,
         "tieuDe": "Phần nước đã đi qua",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-41",
+        "soChuong": 41,
+        "tieuDe": "Chỗ đá còn nhìn thấy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-42",
+        "soChuong": 42,
+        "tieuDe": "Những chậu cây chưa đem đi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-43",
+        "soChuong": 43,
+        "tieuDe": "Hai viên đá trên bản vẽ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-44",
+        "soChuong": 44,
+        "tieuDe": "Chuyến hàng nhẹ hơn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-45",
+        "soChuong": 45,
+        "tieuDe": "Dòng nước trải trên đá",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Người về trước tiếng chuông",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Mây không chờ bản hẹn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Nước đi ngoài hai viên đá",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Phần cơm đổi món",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Một đường nét đứt mới",
         "arc": "arc-02"
       }
     ]
