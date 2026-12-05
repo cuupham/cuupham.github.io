@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi ngủ, cô ghi thu chi buổi làm vào sổ riêng, đóng tờ công việc đã hoàn tất. Chậu cây bên cửa cần chỗ sáng hơn, sáng mai cô sẽ chuyển trong phần nhà mình. Vật chặn giấy của Kha nằm trên bức thư Sen đang viết dở; cô nâng lên, thêm vài dòng về mối dây và màu vải. Nỗi nhớ tới cùng động tác ấy, không đòi cô nhận thêm một lời mời nào. Cô đặt vật xuống, thổi đèn, để ngày nghỉ tiếp theo còn nguyên trong tờ lịch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch344.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, cô ghi thu chi buổi làm vào sổ riêng, đóng tờ công việc đã hoàn tất. Chậu cây bên cửa cần chỗ sáng hơn, sáng mai cô sẽ chuyển trong phần nhà mình. Vật chặn giấy của Kha nằm trên bức thư Sen đang viết dở; cô nâng lên, thêm vài dòng về mối dây và màu vải. Nỗi nhớ tới cùng động tác ấy, không đòi cô nhận thêm một lời mời nào. Cô đặt vật xuống, thổi đèn, để ngày nghỉ tiếp theo còn nguyên trong tờ lịch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch344-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

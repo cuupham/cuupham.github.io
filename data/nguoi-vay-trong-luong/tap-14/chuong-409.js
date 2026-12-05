@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, người phụ trách đặt bản dự kiến cạnh bản kỳ đang chạy, ghi rõ cái nào còn hiệu lực. Ngoài bến, một lượt thiết yếu thực đi theo điều kiện của kỳ hiện tại, có đầu nhận xác nhận tới nơi. Việc đã chọn cho kỳ sau chưa trở thành giấy cho phép chuyến ấy. Vầu về đúng quãng nghỉ, người thay đang nhận phần mình. Tờ lịch kiểm nằm trong ngăn cần dùng, ngày cuối kỳ cũ ở ngay phía trên, đủ gần để người mở ngăn phải nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch409.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, người phụ trách đặt bản dự kiến cạnh bản kỳ đang chạy, ghi rõ cái nào còn hiệu lực. Ngoài bến, một lượt thiết yếu thực đi theo điều kiện của kỳ hiện tại, có đầu nhận xác nhận tới nơi. Việc đã chọn cho kỳ sau chưa trở thành giấy cho phép chuyến ấy. Vầu về đúng quãng nghỉ, người thay đang nhận phần mình. Tờ lịch kiểm nằm trong ngăn cần dùng, ngày cuối kỳ cũ ở ngay phía trên, đủ gần để người mở ngăn phải nhìn thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch409-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

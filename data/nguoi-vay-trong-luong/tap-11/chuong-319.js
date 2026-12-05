@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về tới nhà, Miên ghi lại tên món để nhớ lần sau rủ Sen khi có chuyến thăm đủ điều kiện; cô chưa đặt vé hay nhận lịch thay ai. Bác còn ở Bãi Vành, gửi những chiếc lá vẽ vụng trong thư. Kha đã chết, không có một dấu kiểm nào làm cậu tới bữa ăn ấy. Cô đặt giấy vào ngăn riêng, nhìn khoảng bàn còn trống rồi kéo ghế cho Du. Bữa tối hôm đó có rau xanh mua vừa đủ, và họ ngồi ăn khi đồ ăn vẫn còn nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch319.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về tới nhà, Miên ghi lại tên món để nhớ lần sau rủ Sen khi có chuyến thăm đủ điều kiện; cô chưa đặt vé hay nhận lịch thay ai. Bác còn ở Bãi Vành, gửi những chiếc lá vẽ vụng trong thư. Kha đã chết, không có một dấu kiểm nào làm cậu tới bữa ăn ấy. Cô đặt giấy vào ngăn riêng, nhìn khoảng bàn còn trống rồi kéo ghế cho Du. Bữa tối hôm đó có rau xanh mua vừa đủ, và họ ngồi ăn khi đồ ăn vẫn còn nóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch319-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

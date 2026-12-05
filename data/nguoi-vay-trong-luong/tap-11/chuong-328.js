@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối cô rửa bát, đặt cạnh chiếc Sen đã giữ trên đảo từ chuyến thăm cũ trong trí nhớ, rồi tự cười vì hai vật chẳng nằm chung kệ. Có nơi vẫn treo trên cao, có nơi đang đóng một lối thêm đúng hạn, có người muốn quay lại hỏi cách mở kỳ khác. Cô có thể biết những chuyện ấy mà không trở thành người phải giữ chúng luôn mở. Du mang rau tới, cùng cô dọn bữa. Họ chọn chiếc bát mới cho món canh, ngồi xuống trước khi hơi nóng tan hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch328.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối cô rửa bát, đặt cạnh chiếc Sen đã giữ trên đảo từ chuyến thăm cũ trong trí nhớ, rồi tự cười vì hai vật chẳng nằm chung kệ. Có nơi vẫn treo trên cao, có nơi đang đóng một lối thêm đúng hạn, có người muốn quay lại hỏi cách mở kỳ khác. Cô có thể biết những chuyện ấy mà không trở thành người phải giữ chúng luôn mở. Du mang rau tới, cùng cô dọn bữa. Họ chọn chiếc bát mới cho món canh, ngồi xuống trước khi hơi nóng tan hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch328-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

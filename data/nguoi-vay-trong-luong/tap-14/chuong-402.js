@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy, Hòe nhận xác nhận một phần nguồn, còn phần còn lại có ngày trả lời nhưng chưa tới. Chị ghi đúng khoản đã nhận, không đổi tờ dự thảo thành lịch mở cửa. Lựu tắt đèn phía quầy sau khi kiểm bàn, bước ra mua ít thức ăn. Qua ô cửa, chiếc máy lưu hồ sơ nằm im trong phần kho được giữ. Không có tiếng người cũ gọi chị ở lại. Chị đi về, mang theo tiền công đã nhận đủ cho những giờ mình thực làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch402.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy, Hòe nhận xác nhận một phần nguồn, còn phần còn lại có ngày trả lời nhưng chưa tới. Chị ghi đúng khoản đã nhận, không đổi tờ dự thảo thành lịch mở cửa. Lựu tắt đèn phía quầy sau khi kiểm bàn, bước ra mua ít thức ăn. Qua ô cửa, chiếc máy lưu hồ sơ nằm im trong phần kho được giữ. Không có tiếng người cũ gọi chị ở lại. Chị đi về, mang theo tiền công đã nhận đủ cho những giờ mình thực làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch402-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

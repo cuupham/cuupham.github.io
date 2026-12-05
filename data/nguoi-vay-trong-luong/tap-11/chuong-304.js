@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm có một quãng ngừng mưa, nghe được tiếng bát từ nhà đối diện. Cô ngồi dưới rèm chưa viền, không cần lấp khoảng lặng bằng chuyện cũ. Ngoài bảng, giờ trống vẫn còn, đội đã trả lời phần biết được và giữ phần phải hỏi tiếp. Trong nhà, tờ giấy mua hàng nằm trong quyển sách đóng lại. Miên uống hết chén nước ấm Du để bên tay, thấy mình có thể buồn mà không phải nhận một ca nào để làm nỗi buồn ấy có ích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm có một quãng ngừng mưa, nghe được tiếng bát từ nhà đối diện. Cô ngồi dưới rèm chưa viền, không cần lấp khoảng lặng bằng chuyện cũ. Ngoài bảng, giờ trống vẫn còn, đội đã trả lời phần biết được và giữ phần phải hỏi tiếp. Trong nhà, tờ giấy mua hàng nằm trong quyển sách đóng lại. Miên uống hết chén nước ấm Du để bên tay, thấy mình có thể buồn mà không phải nhận một ca nào để làm nỗi buồn ấy có ích.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

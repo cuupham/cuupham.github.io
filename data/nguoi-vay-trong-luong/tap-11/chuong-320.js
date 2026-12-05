@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên quét vụn bánh sau cửa, để phần còn ngon cho bữa tối. Đường hẹp vẫn là một đề nghị chưa đủ tiền vận hành; mùa nước vẫn còn những giờ chưa biết. Trên bàn cô, chiếc chặn giấy giữ thư Sen, không nối với nguồn hay sợi đồng nào. Cô nhớ Kha khi xếp chiếc bát thứ ba trở lại giá, rồi gọi Du hỏi bữa mai anh rảnh giờ nào theo lịch của anh. Ngoài ngõ, người bán khép quầy vừa sửa mái. Miên đặt chổi, ngồi xuống viết nốt câu mình muốn gửi về nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch320.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên quét vụn bánh sau cửa, để phần còn ngon cho bữa tối. Đường hẹp vẫn là một đề nghị chưa đủ tiền vận hành; mùa nước vẫn còn những giờ chưa biết. Trên bàn cô, chiếc chặn giấy giữ thư Sen, không nối với nguồn hay sợi đồng nào. Cô nhớ Kha khi xếp chiếc bát thứ ba trở lại giá, rồi gọi Du hỏi bữa mai anh rảnh giờ nào theo lịch của anh. Ngoài ngõ, người bán khép quầy vừa sửa mái. Miên đặt chổi, ngồi xuống viết nốt câu mình muốn gửi về nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch320-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

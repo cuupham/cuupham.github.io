@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về, Miên nghĩ tới tiền vừa tới tay Mơ và những phần bà vẫn chưa chứng minh được. Cả hai có thể cùng đúng trong một ngày. Cô mở cửa nhà, thấy Du đã để lời nhắn đổi bữa vì ca nhận hồ sơ kéo dài có bàn giao theo quy định; anh không hẹn lại giờ chưa chắc. Cô nấu phần của mình, để riêng món anh có thể ăn sau nếu tới. Đũa chạm bát nghe rõ trong phòng, rồi nhỏ dần khi cô mở cửa nghe gió ngoài hiên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường về, Miên nghĩ tới tiền vừa tới tay Mơ và những phần bà vẫn chưa chứng minh được. Cả hai có thể cùng đúng trong một ngày. Cô mở cửa nhà, thấy Du đã để lời nhắn đổi bữa vì ca nhận hồ sơ kéo dài có bàn giao theo quy định; anh không hẹn lại giờ chưa chắc. Cô nấu phần của mình, để riêng món anh có thể ăn sau nếu tới. Đũa chạm bát nghe rõ trong phòng, rồi nhỏ dần khi cô mở cửa nghe gió ngoài hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

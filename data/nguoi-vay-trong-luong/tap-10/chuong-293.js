@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lúc dọn bàn, Miên gom riêng hai phong bì từ Bãi Vành. Phần công khai vào kệ giấy nhà; thư Sen vào ngăn của cô. Trên cao có người sẽ tra bản quy chế mới, người khác vẫn quyết định ở lại với mảnh hiên của mình. Dưới nền, chiếc khăn vừa may đã có vết vụn bánh đầu tiên. Cô giũ nhẹ ngoài cửa rồi treo lên dây, thấy trời đêm đủ mát để ngồi thêm chút nữa. Chuyến thư kế còn xa, cô chưa phải viết xong câu trả lời trong tối nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch293.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lúc dọn bàn, Miên gom riêng hai phong bì từ Bãi Vành. Phần công khai vào kệ giấy nhà; thư Sen vào ngăn của cô. Trên cao có người sẽ tra bản quy chế mới, người khác vẫn quyết định ở lại với mảnh hiên của mình. Dưới nền, chiếc khăn vừa may đã có vết vụn bánh đầu tiên. Cô giũ nhẹ ngoài cửa rồi treo lên dây, thấy trời đêm đủ mát để ngồi thêm chút nữa. Chuyến thư kế còn xa, cô chưa phải viết xong câu trả lời trong tối nay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch293-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

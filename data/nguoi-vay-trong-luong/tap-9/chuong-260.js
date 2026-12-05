@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy cô viết thư Sen dưới ngọn đèn nhỏ. Cô kể một học việc đã qua thêm một bài, sân nhà người ta có dây phơi mới, tàu lên cao vẫn phải chờ cửa gió. Viết tới đây cô nhớ Kha đến mức phải đặt bút xuống. Một lúc sau, cô thêm chuyện mình mua nhầm hai phần đậu nhưng đã để dành phần sáng, không bỏ. Quả chặn nằm bên tờ thư. Ca mai đã có người nhận; cô tắt đèn đi ngủ, để những việc chưa xong chờ đúng ngày và đúng bàn của chúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch260.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm ấy cô viết thư Sen dưới ngọn đèn nhỏ. Cô kể một học việc đã qua thêm một bài, sân nhà người ta có dây phơi mới, tàu lên cao vẫn phải chờ cửa gió. Viết tới đây cô nhớ Kha đến mức phải đặt bút xuống. Một lúc sau, cô thêm chuyện mình mua nhầm hai phần đậu nhưng đã để dành phần sáng, không bỏ. Quả chặn nằm bên tờ thư. Ca mai đã có người nhận; cô tắt đèn đi ngủ, để những việc chưa xong chờ đúng ngày và đúng bàn của chúng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch260-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

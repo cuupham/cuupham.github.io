@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối kỷ niệm, Miên mang về hai phần đậu kho từ nhà vừa mở bếp ở Vạt Đay. Họ ăn bên cửa sổ, không nghe diễn văn. Kha kể lớp học hôm ấy có người hỏi rút lui có bị trừ công không. Cô hỏi cậu trả lời sao. Cậu nói đã chỉ người ấy tới đúng điều khoản và người trả tiền, rồi mới kể mình từng sợ hỏi. Mưa rơi đều lên mái; ở dưới nền, có người đã đóng lối trước khi nước kịp vào nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối kỷ niệm, Miên mang về hai phần đậu kho từ nhà vừa mở bếp ở Vạt Đay. Họ ăn bên cửa sổ, không nghe diễn văn. Kha kể lớp học hôm ấy có người hỏi rút lui có bị trừ công không. Cô hỏi cậu trả lời sao. Cậu nói đã chỉ người ấy tới đúng điều khoản và người trả tiền, rồi mới kể mình từng sợ hỏi. Mưa rơi đều lên mái; ở dưới nền, có người đã đóng lối trước khi nước kịp vào nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

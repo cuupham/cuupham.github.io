@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước lúc ngủ, cô dời quả chặn của Kha khỏi tờ đề nghị sang lá thư đang viết. Đồng mát, nặng yên trong tay. Cô từng sợ bàn giao sẽ làm những năm đã sống mất dấu, nhưng bảng vừa lập vẫn có người cùng làm, có những lỗi cô nhớ để chỉ lại. Ngoài mái, gió kéo một vạt áo phơi chạm tường. Cô ra gỡ nó, đóng cửa, rồi nhìn ô thứ tư thêm lần nữa. Ngày nghỉ được viết trước khi người nhận việc có tên; lần này cô không tự tay lấp nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước lúc ngủ, cô dời quả chặn của Kha khỏi tờ đề nghị sang lá thư đang viết. Đồng mát, nặng yên trong tay. Cô từng sợ bàn giao sẽ làm những năm đã sống mất dấu, nhưng bảng vừa lập vẫn có người cùng làm, có những lỗi cô nhớ để chỉ lại. Ngoài mái, gió kéo một vạt áo phơi chạm tường. Cô ra gỡ nó, đóng cửa, rồi nhìn ô thứ tư thêm lần nữa. Ngày nghỉ được viết trước khi người nhận việc có tên; lần này cô không tự tay lấp nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

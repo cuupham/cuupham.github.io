@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lựu về nhà sớm hơn thường lệ vào hôm đã trả xong công. Chị mua món cá mình muốn, để túi xuống rồi ngồi nghỉ hai bàn tay. Mai chị có việc nhà và chưa nhận buổi quầy nào khác. Trong kho, vật đã được đếm, người giữ có công cùng hạn rõ; ngoài cửa, tấm biển không còn chỉ một giờ trống. Chị nghĩ tới người khách đã đọc được ngày trên giấy cũ, thấy chuyện hôm ấy đủ để cất sổ. Bữa tối không phải đợi thêm một câu hỏi tưởng tượng mới được dọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch413.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lựu về nhà sớm hơn thường lệ vào hôm đã trả xong công. Chị mua món cá mình muốn, để túi xuống rồi ngồi nghỉ hai bàn tay. Mai chị có việc nhà và chưa nhận buổi quầy nào khác. Trong kho, vật đã được đếm, người giữ có công cùng hạn rõ; ngoài cửa, tấm biển không còn chỉ một giờ trống. Chị nghĩ tới người khách đã đọc được ngày trên giấy cũ, thấy chuyện hôm ấy đủ để cất sổ. Bữa tối không phải đợi thêm một câu hỏi tưởng tượng mới được dọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch413-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

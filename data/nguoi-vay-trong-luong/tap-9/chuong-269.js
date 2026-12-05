@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cô viết lại rằng muốn về thăm nhưng phải xem lịch người thay và chuyến phù hợp, hỏi bác có muốn cô mang loại hạt nào không. Tờ thư không ghi ngày đến vì ngày ấy chưa có. Cô để thêm một câu về bữa cơm cùng Du, về lớp học có người chịu hỏi lại. Khi gấp giấy, cô nhìn lên khoảng trời giữa hai mái nhà. Bãi Vành ở đâu đó phía trên mây, có người đang phơi quần áo, có người đang ăn. Cô đứng thêm một lúc, rồi quay vào dán thư."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch269.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô viết lại rằng muốn về thăm nhưng phải xem lịch người thay và chuyến phù hợp, hỏi bác có muốn cô mang loại hạt nào không. Tờ thư không ghi ngày đến vì ngày ấy chưa có. Cô để thêm một câu về bữa cơm cùng Du, về lớp học có người chịu hỏi lại. Khi gấp giấy, cô nhìn lên khoảng trời giữa hai mái nhà. Bãi Vành ở đâu đó phía trên mây, có người đang phơi quần áo, có người đang ăn. Cô đứng thêm một lúc, rồi quay vào dán thư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch269-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

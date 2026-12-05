@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối tuần, em cùng Dậu ăn bữa đã hẹn. Chị kể buổi hỗ trợ đầu đã giúp mình tìm được chỗ sai, chưa tới ngày đánh giá lại. Rêu mở túi lấy khăn, không lấy bài ra so. Hai người nói về mái phòng mới hết dột và món đậu nấu hơi cứng ở quán. Ra về, em mua phần bánh nhỏ cho người nhà, tính vẫn vừa tiền đường. Tờ kết quả ở nhà được xếp bên bài lỗi đầu kỳ. Lần này em biết vì sao cả hai tờ cần còn nguyên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối tuần, em cùng Dậu ăn bữa đã hẹn. Chị kể buổi hỗ trợ đầu đã giúp mình tìm được chỗ sai, chưa tới ngày đánh giá lại. Rêu mở túi lấy khăn, không lấy bài ra so. Hai người nói về mái phòng mới hết dột và món đậu nấu hơi cứng ở quán. Ra về, em mua phần bánh nhỏ cho người nhà, tính vẫn vừa tiền đường. Tờ kết quả ở nhà được xếp bên bài lỗi đầu kỳ. Lần này em biết vì sao cả hai tờ cần còn nguyên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy Miên viết thư Sen trên tấm bàn còn vệt mực cũ. Cô kể đã ngồi nghỉ giữa cuộc họp mà không bỏ mất phần cần nói, kể Giền uống nước quên mất bát của ai. Đến câu cuối, cô muốn viết Kha chắc sẽ hỏi vì sao họp lâu thế, nhưng chỉ ngồi nhìn ngọn đèn một lúc. Rồi cô viết mình muốn về thăm khi lịch cho phép, chưa có ngày. Cô dán thư, đặt dưới quả chặn cho khỏi cong. Ngoài kia những chuyến tàu vẫn phải đợi gió; trong nhà cô đã có thể đợi một ngày mình chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch265.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy Miên viết thư Sen trên tấm bàn còn vệt mực cũ. Cô kể đã ngồi nghỉ giữa cuộc họp mà không bỏ mất phần cần nói, kể Giền uống nước quên mất bát của ai. Đến câu cuối, cô muốn viết Kha chắc sẽ hỏi vì sao họp lâu thế, nhưng chỉ ngồi nhìn ngọn đèn một lúc. Rồi cô viết mình muốn về thăm khi lịch cho phép, chưa có ngày. Cô dán thư, đặt dưới quả chặn cho khỏi cong. Ngoài kia những chuyến tàu vẫn phải đợi gió; trong nhà cô đã có thể đợi một ngày mình chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch265-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

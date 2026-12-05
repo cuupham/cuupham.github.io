@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy Miên nấu canh hơi mặn. Du tới đúng giờ hai người đã hẹn, nếm rồi lặng lẽ thêm nước vào phần mình. Cô nhìn thấy, bật cười trước khi anh kịp tìm câu dễ nghe. Họ chia nốt bó rau cho ngày mai, nói chuyện trang sách rách không mất đoạn cuối. Ngoài đường có tiếng tín hiệu thử cuối ca, sau đó im. Miên không ra cửa nhìn. Cô múc thêm một ít canh, ngồi ăn chậm và để bàn tay rảnh nằm cạnh bát, không tìm một đầu dây nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy Miên nấu canh hơi mặn. Du tới đúng giờ hai người đã hẹn, nếm rồi lặng lẽ thêm nước vào phần mình. Cô nhìn thấy, bật cười trước khi anh kịp tìm câu dễ nghe. Họ chia nốt bó rau cho ngày mai, nói chuyện trang sách rách không mất đoạn cuối. Ngoài đường có tiếng tín hiệu thử cuối ca, sau đó im. Miên không ra cửa nhìn. Cô múc thêm một ít canh, ngồi ăn chậm và để bàn tay rảnh nằm cạnh bát, không tìm một đầu dây nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

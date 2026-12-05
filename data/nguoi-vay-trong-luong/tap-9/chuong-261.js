@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên mua một bát cháo trên đường về. Người bán hỏi có mang phần nữa như trước không, rồi chợt im. Cô nói lấy một phần, thêm ít hành, giọng hơi khàn nhưng rõ. Về nhà, cô mở cửa cho ánh sáng rơi tới bàn, đặt bát xa chồng thư. Ăn được nửa bát mới nhận ra mình vẫn còn cầm chiếc thìa ngay ngắn như chờ ai ngồi xuống. Cô thả lỏng tay, ăn tiếp. Ngoài ngõ có tiếng học việc gọi nhau về, tiếng chân xa dần trong buổi trưa bình thường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch261.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên mua một bát cháo trên đường về. Người bán hỏi có mang phần nữa như trước không, rồi chợt im. Cô nói lấy một phần, thêm ít hành, giọng hơi khàn nhưng rõ. Về nhà, cô mở cửa cho ánh sáng rơi tới bàn, đặt bát xa chồng thư. Ăn được nửa bát mới nhận ra mình vẫn còn cầm chiếc thìa ngay ngắn như chờ ai ngồi xuống. Cô thả lỏng tay, ăn tiếp. Ngoài ngõ có tiếng học việc gọi nhau về, tiếng chân xa dần trong buổi trưa bình thường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch261-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, hai người sang trả bát cho hàng bánh. Sen đi được đoạn bằng, nghỉ ở ghế trước khi quay lại, cổ tay phải quấn lớp vải dùng theo chỉ dẫn chăm sóc của bác. Miên mua bánh ít hơn thói quen cũ, để bác chọn vị. Trên đường về cô nhìn dây neo mới có dấu bảo trì hiện tại, không hỏi bác đứng kiểm hộ. Người đang làm ca ở phía cầu có dụng cụ và nhiệm vụ riêng. Họ chào bác bằng tên, rồi quay lại công việc, để hai người mang túi bánh còn ấm qua ngõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch334.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, hai người sang trả bát cho hàng bánh. Sen đi được đoạn bằng, nghỉ ở ghế trước khi quay lại, cổ tay phải quấn lớp vải dùng theo chỉ dẫn chăm sóc của bác. Miên mua bánh ít hơn thói quen cũ, để bác chọn vị. Trên đường về cô nhìn dây neo mới có dấu bảo trì hiện tại, không hỏi bác đứng kiểm hộ. Người đang làm ca ở phía cầu có dụng cụ và nhiệm vụ riêng. Họ chào bác bằng tên, rồi quay lại công việc, để hai người mang túi bánh còn ấm qua ngõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch334-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

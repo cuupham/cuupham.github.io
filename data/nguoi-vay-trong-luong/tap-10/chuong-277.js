@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm cuối dự kiến ở nhà, Miên ngủ trong phòng cũ có mùi gỗ khô. Tiếng dây neo ngoài xa đều hơn tiếng mưa cô đã quen dưới nền. Cô tỉnh một lần, tưởng mình cần đứng dậy xem ai còn làm việc, rồi nhớ đội đã có ca. Bên kia vách, Sen trở mình, chiếc giường kêu ngắn. Cô nghe cho tới khi nhà yên lại. Gần sáng cô mới ngủ sâu, bàn tay mở trên tấm chăn mỏng; ngoài hiên chậu cây đã được tưới, không cần ai đánh thức để nhắc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch277.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm cuối dự kiến ở nhà, Miên ngủ trong phòng cũ có mùi gỗ khô. Tiếng dây neo ngoài xa đều hơn tiếng mưa cô đã quen dưới nền. Cô tỉnh một lần, tưởng mình cần đứng dậy xem ai còn làm việc, rồi nhớ đội đã có ca. Bên kia vách, Sen trở mình, chiếc giường kêu ngắn. Cô nghe cho tới khi nhà yên lại. Gần sáng cô mới ngủ sâu, bàn tay mở trên tấm chăn mỏng; ngoài hiên chậu cây đã được tưới, không cần ai đánh thức để nhắc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch277-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

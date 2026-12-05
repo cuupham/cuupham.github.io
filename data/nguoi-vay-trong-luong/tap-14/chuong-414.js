@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy cô về nhà mình trước khi trời trở lạnh. Ngõ có ánh đèn từ cửa người hàng xóm đã nhận giới hạn giúp nhau, không có tiếng gọi cô quay lại một bảng trực. Cô mở hộp thư, đặt phong bì mới mua vào ngăn rồi kéo rèm. Một con đường đã đóng được giữ đúng trạng thái, một hợp đồng đã hết được trả đủ công. Cô không nghĩ chúng là những khoảng bỏ hoang cần một người sống thay. Bàn tay mình còn ấm, cô muốn dùng nó vá nốt chiếc túi mang rau ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch414.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy cô về nhà mình trước khi trời trở lạnh. Ngõ có ánh đèn từ cửa người hàng xóm đã nhận giới hạn giúp nhau, không có tiếng gọi cô quay lại một bảng trực. Cô mở hộp thư, đặt phong bì mới mua vào ngăn rồi kéo rèm. Một con đường đã đóng được giữ đúng trạng thái, một hợp đồng đã hết được trả đủ công. Cô không nghĩ chúng là những khoảng bỏ hoang cần một người sống thay. Bàn tay mình còn ấm, cô muốn dùng nó vá nốt chiếc túi mang rau ngày mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch414-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

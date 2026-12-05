@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cơi nhặt chiếc áo trẻ con khi họ thu thước. Nôm kéo bánh xe cũ về quán, đi qua bên ngoài vạch than đã tô lại. Miên muốn hai người chào nhau trước khi trời tối nhưng không nói. Trong sổ ca, cô ghi cửa kho chưa mở cho cứu hộ, kèm lối hợp lệ hiện tại và người nhận cuộc gọi. Cô đặt bản ấy ở chỗ Vầu với tới, nghe tiếng rãnh nước chảy dưới cầu. Một cánh cửa có thể được sửa; lòng người chưa phải mở cùng giờ bản lề đổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch244.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cơi nhặt chiếc áo trẻ con khi họ thu thước. Nôm kéo bánh xe cũ về quán, đi qua bên ngoài vạch than đã tô lại. Miên muốn hai người chào nhau trước khi trời tối nhưng không nói. Trong sổ ca, cô ghi cửa kho chưa mở cho cứu hộ, kèm lối hợp lệ hiện tại và người nhận cuộc gọi. Cô đặt bản ấy ở chỗ Vầu với tới, nghe tiếng rãnh nước chảy dưới cầu. Một cánh cửa có thể được sửa; lòng người chưa phải mở cùng giờ bản lề đổi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch244-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

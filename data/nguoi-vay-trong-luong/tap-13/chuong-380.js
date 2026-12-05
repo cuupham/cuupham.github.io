@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối đó Miên dán phong bì có hai nét chữ, đặt ở chỗ sẽ mang gửi sáng mai. Chiếc ghế Sen nhận ở xa đã có dấu nắng thật trong một lá thư, còn chiếc của cô ấm dưới khuỷu tay khi ngồi nghe Du nói chuyện ngày thường. Chậu nhỏ có lá mới chưa mở hết. Cô xoay mặt lá về phía sáng còn sót rồi ngồi xuống, để hộp thư trên rương khép yên. Gió qua đầu ngõ làm mái vải khẽ động. Trong bếp, nồi canh cần nếm lại; cô gọi anh lấy giúp hai chiếc bát."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối đó Miên dán phong bì có hai nét chữ, đặt ở chỗ sẽ mang gửi sáng mai. Chiếc ghế Sen nhận ở xa đã có dấu nắng thật trong một lá thư, còn chiếc của cô ấm dưới khuỷu tay khi ngồi nghe Du nói chuyện ngày thường. Chậu nhỏ có lá mới chưa mở hết. Cô xoay mặt lá về phía sáng còn sót rồi ngồi xuống, để hộp thư trên rương khép yên. Gió qua đầu ngõ làm mái vải khẽ động. Trong bếp, nồi canh cần nếm lại; cô gọi anh lấy giúp hai chiếc bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

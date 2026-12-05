@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước lúc về, Miên mang chén ra mép bàn cho người nhận rửa, cúi nhìn chậu mới lần cuối. Một đầu xanh nhỏ nằm sát đất, bác chưa thấy từ ghế. Cô hỏi có muốn nhìn bằng chiếc gương nhỏ người giúp vẫn dùng không. Bác muốn, người giúp đặt theo cách bác không phải vươn. Cả hai chờ một lát để mắt quen. Sen cười rất nhẹ, rồi bảo được rồi, cất giúp bác. Cô bước ra ngõ với hai tay không mang thêm kỷ vật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch398.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước lúc về, Miên mang chén ra mép bàn cho người nhận rửa, cúi nhìn chậu mới lần cuối. Một đầu xanh nhỏ nằm sát đất, bác chưa thấy từ ghế. Cô hỏi có muốn nhìn bằng chiếc gương nhỏ người giúp vẫn dùng không. Bác muốn, người giúp đặt theo cách bác không phải vươn. Cả hai chờ một lát để mắt quen. Sen cười rất nhẹ, rồi bảo được rồi, cất giúp bác. Cô bước ra ngõ với hai tay không mang thêm kỷ vật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch398-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

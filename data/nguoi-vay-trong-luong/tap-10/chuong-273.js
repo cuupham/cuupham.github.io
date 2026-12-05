@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều đó cô viết phần trả lời ở nhà, đặt bình nước ngoài mép giấy để khỏi đổ. Trong sơ đồ mới, cô khoanh một chỗ phải xin số liệu thay vì tự ước. Ánh nắng chuyển chậm qua bàn, bóng quả chặn của Kha ngắn dần. Cô nhớ những ngón tay phải cậu từng dùng xoay trang khi tay trái không còn làm theo ý muốn. Cô đợi nỗi nhớ đi qua, rồi mở cửa lấy thước đo mép bàn mình. Việc chưa biết vẫn còn đó, có chỗ để viết đúng tên nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều đó cô viết phần trả lời ở nhà, đặt bình nước ngoài mép giấy để khỏi đổ. Trong sơ đồ mới, cô khoanh một chỗ phải xin số liệu thay vì tự ước. Ánh nắng chuyển chậm qua bàn, bóng quả chặn của Kha ngắn dần. Cô nhớ những ngón tay phải cậu từng dùng xoay trang khi tay trái không còn làm theo ý muốn. Cô đợi nỗi nhớ đi qua, rồi mở cửa lấy thước đo mép bàn mình. Việc chưa biết vẫn còn đó, có chỗ để viết đúng tên nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

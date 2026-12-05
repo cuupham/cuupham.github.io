@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về, cô ghé hàng sửa áo lấy chiếc áo cũ đã khâu lại túi. Người thợ tìm được trong nếp lót một sợi dây buộc ngắn, hỏi có bỏ không. Miên nhận, cuộn nó vào lòng tay. Cô nhớ áo Kha từng có chiếc nút gỗ mình vẫn giữ, rồi nhìn người thợ đang đợi tiền công trước mặt. Cô trả đủ, cảm ơn vì đường khâu chắc. Ngoài hiên mưa chưa tới, cửa xưởng mở vừa một người đi; cô bước qua khoảng trống ấy, không mang theo chiếc chìa nào của đội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường về, cô ghé hàng sửa áo lấy chiếc áo cũ đã khâu lại túi. Người thợ tìm được trong nếp lót một sợi dây buộc ngắn, hỏi có bỏ không. Miên nhận, cuộn nó vào lòng tay. Cô nhớ áo Kha từng có chiếc nút gỗ mình vẫn giữ, rồi nhìn người thợ đang đợi tiền công trước mặt. Cô trả đủ, cảm ơn vì đường khâu chắc. Ngoài hiên mưa chưa tới, cửa xưởng mở vừa một người đi; cô bước qua khoảng trống ấy, không mang theo chiếc chìa nào của đội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

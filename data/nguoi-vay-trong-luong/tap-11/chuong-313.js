@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cô giặt rèm như đã hẹn với chính mình. Du phụ vắt phần cuối, cả hai làm chậm để nước không chảy vào nhà bên. Khi tấm vải lên dây, cửa sổ trống khiến căn phòng rộng hơn. Miên nhìn chiếc chặn giấy của Kha trên bàn, lau bụi quanh nó bằng khăn khô. Nó vẫn chỉ giữ góc một bức thư khỏi gió. Ngoài kia Rêu còn nhiều thứ phải học; trong này cô có một tấm rèm phải chờ khô, và đêm ấy cô ngủ mà không mang cả lớp vào giấc mơ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch313.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cô giặt rèm như đã hẹn với chính mình. Du phụ vắt phần cuối, cả hai làm chậm để nước không chảy vào nhà bên. Khi tấm vải lên dây, cửa sổ trống khiến căn phòng rộng hơn. Miên nhìn chiếc chặn giấy của Kha trên bàn, lau bụi quanh nó bằng khăn khô. Nó vẫn chỉ giữ góc một bức thư khỏi gió. Ngoài kia Rêu còn nhiều thứ phải học; trong này cô có một tấm rèm phải chờ khô, và đêm ấy cô ngủ mà không mang cả lớp vào giấc mơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch313-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

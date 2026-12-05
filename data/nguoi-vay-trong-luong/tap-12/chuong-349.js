@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Miên đặt đĩa lên bàn, xếp vào mấy quả nhỏ mua ở chợ. Du gõ cửa đúng giờ hẹn, ngồi phía đèn đủ sáng để gọt phần quả mình mang. Cô kể muốn may một tấm trải cho chiếc bàn thấp, loại dễ giặt hơn tấm cũ. Ngoài hiên, hai chậu cây có lá mới khác kích thước; cô để chúng khác nhau, không chuyển chỗ thêm chỉ vì muốn nhìn cân. Trong kho xa, mô hình đã đứng yên sau buổi. Căn nhà cô cũng đủ việc để một buổi tối có thể yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Miên đặt đĩa lên bàn, xếp vào mấy quả nhỏ mua ở chợ. Du gõ cửa đúng giờ hẹn, ngồi phía đèn đủ sáng để gọt phần quả mình mang. Cô kể muốn may một tấm trải cho chiếc bàn thấp, loại dễ giặt hơn tấm cũ. Ngoài hiên, hai chậu cây có lá mới khác kích thước; cô để chúng khác nhau, không chuyển chỗ thêm chỉ vì muốn nhìn cân. Trong kho xa, mô hình đã đứng yên sau buổi. Căn nhà cô cũng đủ việc để một buổi tối có thể yên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

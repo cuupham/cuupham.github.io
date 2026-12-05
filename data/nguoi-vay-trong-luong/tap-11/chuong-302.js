@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi mang thư đi, cô thấy tờ lịch khảo sát được dán lại vì giọt mưa làm nhòe số ca thay. Người trực thu bản nhòe, kiểm bản mới rồi mới ghim. Chỗ đứng chờ của những người sẽ ra đo giờ đã có tiền và người nhận. Miên đi tiếp tới quầy thư, giấu phong bì dưới vạt áo. Bác Sen sẽ đọc lúc nào còn tùy chuyến tàu. Cô không cần đứng ở bến nhìn lên cho đến khi một việc đã trả đủ cước được đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch302.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi mang thư đi, cô thấy tờ lịch khảo sát được dán lại vì giọt mưa làm nhòe số ca thay. Người trực thu bản nhòe, kiểm bản mới rồi mới ghim. Chỗ đứng chờ của những người sẽ ra đo giờ đã có tiền và người nhận. Miên đi tiếp tới quầy thư, giấu phong bì dưới vạt áo. Bác Sen sẽ đọc lúc nào còn tùy chuyến tàu. Cô không cần đứng ở bến nhìn lên cho đến khi một việc đã trả đủ cước được đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch302-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

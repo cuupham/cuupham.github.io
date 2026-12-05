@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, ở kho, Lựu khóa cửa sau giờ đã niêm yết, kiểm sổ bàn giao với người trực sau. Đề xuất buổi nhỏ nằm ở phần chờ xét bố trí, chưa thành lịch mở công cộng. Đèn trong kho tắt đúng lúc người quét sân thu chổi. Cùng giờ ấy Miên đang rửa hai chiếc bát ở nhà, nghe Du kể một chuyện không có tên người nộp hồ sơ. Ngoài ngõ còn tiếng trẻ gọi nhau. Cô lau tay, ngồi xuống chiếc ghế của mình khi nước trong ấm bắt đầu sôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch373.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, ở kho, Lựu khóa cửa sau giờ đã niêm yết, kiểm sổ bàn giao với người trực sau. Đề xuất buổi nhỏ nằm ở phần chờ xét bố trí, chưa thành lịch mở công cộng. Đèn trong kho tắt đúng lúc người quét sân thu chổi. Cùng giờ ấy Miên đang rửa hai chiếc bát ở nhà, nghe Du kể một chuyện không có tên người nộp hồ sơ. Ngoài ngõ còn tiếng trẻ gọi nhau. Cô lau tay, ngồi xuống chiếc ghế của mình khi nước trong ấm bắt đầu sôi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch373-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

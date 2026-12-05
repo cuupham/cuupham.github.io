@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi ngủ, Rêu xếp điều kiện đánh giá cạnh bài lỗi tuần đầu, kiểm giờ lần cuối rồi cất. Buổi làm bài còn sau những buổi luyện cuối cùng, kết quả chưa có và em không biết mình sẽ đạt thế nào. Ngoài ngõ, tiếng chân người đi muộn thưa dần. Em tắt đèn đúng giờ đã chọn, để câu chưa làm xong trên tờ có dấu dừng. Sáng mai lớp vẫn mở, người hướng dẫn vẫn có giờ nhận hỏi. Em có thể mang câu ấy tới bằng đôi mắt đã ngủ đủ hơn đêm trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, Rêu xếp điều kiện đánh giá cạnh bài lỗi tuần đầu, kiểm giờ lần cuối rồi cất. Buổi làm bài còn sau những buổi luyện cuối cùng, kết quả chưa có và em không biết mình sẽ đạt thế nào. Ngoài ngõ, tiếng chân người đi muộn thưa dần. Em tắt đèn đúng giờ đã chọn, để câu chưa làm xong trên tờ có dấu dừng. Sáng mai lớp vẫn mở, người hướng dẫn vẫn có giờ nhận hỏi. Em có thể mang câu ấy tới bằng đôi mắt đã ngủ đủ hơn đêm trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

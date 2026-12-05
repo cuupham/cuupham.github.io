@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên Bãi Vành, khi thư tới và được mang về, Sen đang chọn áo cho buổi khám kế đã có người cùng. Bác nhận phong bì, cất áo rồi ngồi đọc, chọn giữ nó cạnh thư trước. Ngoài cửa, trọng tuyến cùng neo vẫn giữ phần việc của chúng qua người đang bảo trì thật. Gió qua mái làm tán cây rung nhẹ. Bác đưa tay chặn một mép giấy, ngồi lại nơi nắng tới, để câu cuối của Miên ở trước mắt thêm một lát: nhà con hôm nay cũng có nắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch416.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên Bãi Vành, khi thư tới và được mang về, Sen đang chọn áo cho buổi khám kế đã có người cùng. Bác nhận phong bì, cất áo rồi ngồi đọc, chọn giữ nó cạnh thư trước. Ngoài cửa, trọng tuyến cùng neo vẫn giữ phần việc của chúng qua người đang bảo trì thật. Gió qua mái làm tán cây rung nhẹ. Bác đưa tay chặn một mép giấy, ngồi lại nơi nắng tới, để câu cuối của Miên ở trước mắt thêm một lát: nhà con hôm nay cũng có nắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch416-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

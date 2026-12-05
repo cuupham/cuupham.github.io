@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối ấy, Kha viết cho Sen rằng Vạt Đay đã tới nền nhận, còn người chưa về nhà. Cậu không gọi Bãi Vành xuống theo trong cùng câu. Ngoài hành lang, một gia đình đi ngang với túi thuốc vừa nhận, hỏi đường tới phòng tạm mới gia hạn. Cậu chỉ đúng cửa rồi trở vào. Hòn đảo đã đi qua một quãng đường dài bằng nhiều bước ngắn; bát cháo trên bàn vẫn cần được ăn khi còn ấm, trước lúc tay phải cũng mỏi vì viết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối ấy, Kha viết cho Sen rằng Vạt Đay đã tới nền nhận, còn người chưa về nhà. Cậu không gọi Bãi Vành xuống theo trong cùng câu. Ngoài hành lang, một gia đình đi ngang với túi thuốc vừa nhận, hỏi đường tới phòng tạm mới gia hạn. Cậu chỉ đúng cửa rồi trở vào. Hòn đảo đã đi qua một quãng đường dài bằng nhiều bước ngắn; bát cháo trên bàn vẫn cần được ăn khi còn ấm, trước lúc tay phải cũng mỏi vì viết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

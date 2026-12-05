@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về tới nhà, cô viết Sen rằng buổi rà đã xong phần mình nhận. Chưa phải mọi việc dưới nền đều xong, cô không viết thế. Bác sẽ hiểu một cái nghề có thể tiếp tục mà người làm được thôi một vai trò. Miên gấp thư, để quả chặn của Kha giữ mép giấy chờ mực khô. Ngoài đường, tiếng xe cuối ngày đi qua cửa kho theo lối hiện hành. Cô nghe nó xa dần, rồi ra bếp thái củ, đầu ngón tay thơm một mùi tươi vừa bật khỏi vỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về tới nhà, cô viết Sen rằng buổi rà đã xong phần mình nhận. Chưa phải mọi việc dưới nền đều xong, cô không viết thế. Bác sẽ hiểu một cái nghề có thể tiếp tục mà người làm được thôi một vai trò. Miên gấp thư, để quả chặn của Kha giữ mép giấy chờ mực khô. Ngoài đường, tiếng xe cuối ngày đi qua cửa kho theo lối hiện hành. Cô nghe nó xa dần, rồi ra bếp thái củ, đầu ngón tay thơm một mùi tươi vừa bật khỏi vỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

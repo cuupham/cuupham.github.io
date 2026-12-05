@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước khi ngủ, cô treo chìa khóa nhà lên móc thay vì để dưới quả chặn. Sáng mai Vầu nhận buổi khảo sát tiếp, cô có ngày nghỉ đã giữ trong lịch. Từ kho bên, Chèn nhắn giờ cửa sẽ khóa và tên người mở nếu có gọi nguy. Miên chuyển tin vào sổ đội, không giữ nó một mình trong túi. Cô nghĩ tới những lần đứng ngoài cửa chờ người có chìa từ bến khác về. Lần này, câu hỏi ai mở đã có hai cái tên và số ca để kiểm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch246.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, cô treo chìa khóa nhà lên móc thay vì để dưới quả chặn. Sáng mai Vầu nhận buổi khảo sát tiếp, cô có ngày nghỉ đã giữ trong lịch. Từ kho bên, Chèn nhắn giờ cửa sẽ khóa và tên người mở nếu có gọi nguy. Miên chuyển tin vào sổ đội, không giữ nó một mình trong túi. Cô nghĩ tới những lần đứng ngoài cửa chờ người có chìa từ bến khác về. Lần này, câu hỏi ai mở đã có hai cái tên và số ca để kiểm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch246-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

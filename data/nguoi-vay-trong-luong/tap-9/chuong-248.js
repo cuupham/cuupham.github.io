@@ -14,3 +14,18 @@ export const CHUONG = {
     "Vầu nhận ca tối, đọc lại từng điều kiện chưa đủ trước khi ký. Miên ra về lúc vệt nước trên sân đã nối xuống rãnh, vẫn đi lối đang hợp lệ. Cô muốn quay lại nhìn biển lần nữa nhưng để anh giữ phần ấy. Trong phòng, áo cúc gỗ nằm trên ghế, có một nếp gấp khiến cô thoáng tưởng vừa có người đứng lên. Miên ngồi cạnh một lúc rồi đứng nấu cơm. Ngày mai đường có thể còn đóng; cô vẫn cần ăn tối và để người trực nhận cuộc gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch248.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vầu nhận ca tối, đọc lại từng điều kiện chưa đủ trước khi ký. Miên ra về lúc vệt nước trên sân đã nối xuống rãnh, vẫn đi lối đang hợp lệ. Cô muốn quay lại nhìn biển lần nữa nhưng để anh giữ phần ấy. Trong phòng, áo cúc gỗ nằm trên ghế, có một nếp gấp khiến cô thoáng tưởng vừa có người đứng lên. Miên ngồi cạnh một lúc rồi đứng nấu cơm. Ngày mai đường có thể còn đóng; cô vẫn cần ăn tối và để người trực nhận cuộc gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch248-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

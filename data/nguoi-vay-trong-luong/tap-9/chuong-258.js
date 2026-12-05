@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi ra khỏi phòng họp, cô nghe tiếng tàu qua dải mây phía trên. Hồi còn trẻ cô thường ngước ngay lên, đoán hàng gì, người nào, chậm mấy ngày. Bây giờ cô đứng dưới mái cho hết một đợt nắng gắt rồi mới đi. Việc trên tàu có người giữ, việc ở nhà có nồi cơm chờ cô nấu. Trong túi, thư Sen cọ vào vải nghe rất nhẹ. Cô đưa tay giữ nó khỏi gấp thêm, bước qua khoảng sân vừa khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi ra khỏi phòng họp, cô nghe tiếng tàu qua dải mây phía trên. Hồi còn trẻ cô thường ngước ngay lên, đoán hàng gì, người nào, chậm mấy ngày. Bây giờ cô đứng dưới mái cho hết một đợt nắng gắt rồi mới đi. Việc trên tàu có người giữ, việc ở nhà có nồi cơm chờ cô nấu. Trong túi, thư Sen cọ vào vải nghe rất nhẹ. Cô đưa tay giữ nó khỏi gấp thêm, bước qua khoảng sân vừa khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

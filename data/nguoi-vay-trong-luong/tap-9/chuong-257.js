@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tới đầu ngõ, cô kể hôm nay mình đã từ chối một tuần làm thêm mà vẫn khó chịu suốt đường. Du nghe, chỉ hỏi tối cô có còn việc nào phải gửi không. Có một tờ bàn giao đã gửi rồi; phần còn lại thuộc người đang trực. Miên nói thành tiếng để tự nghe, sau đó chào anh. Trong phòng cô bọc sổ mới, chừa hẳn một trang cho những buổi chưa nhận. Không ghi tên mình lên đó cũng là một lựa chọn có thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tới đầu ngõ, cô kể hôm nay mình đã từ chối một tuần làm thêm mà vẫn khó chịu suốt đường. Du nghe, chỉ hỏi tối cô có còn việc nào phải gửi không. Có một tờ bàn giao đã gửi rồi; phần còn lại thuộc người đang trực. Miên nói thành tiếng để tự nghe, sau đó chào anh. Trong phòng cô bọc sổ mới, chừa hẳn một trang cho những buổi chưa nhận. Không ghi tên mình lên đó cũng là một lựa chọn có thật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -15,3 +15,18 @@ export const CHUONG = {
     "Tối đó Nôm gửi lời nhờ Miên kể giúp rằng nhà anh từng nhận hàng qua sân từ thuở nhỏ. Cô trả lời có thể xác nhận đúng những chuyến mình đã chứng kiến và nộp theo thủ tục, không chứng nhận quyền tồn tại từ trước. Viết xong cô thấy mệt hơn một ca buộc dây. Bên cửa sổ, nước từ mái rơi xuống chậu nghe rành từng giọt. Cô cất tập giấy công việc, lấy củ hành đã mua ra thái cho bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối đó Nôm gửi lời nhờ Miên kể giúp rằng nhà anh từng nhận hàng qua sân từ thuở nhỏ. Cô trả lời có thể xác nhận đúng những chuyến mình đã chứng kiến và nộp theo thủ tục, không chứng nhận quyền tồn tại từ trước. Viết xong cô thấy mệt hơn một ca buộc dây. Bên cửa sổ, nước từ mái rơi xuống chậu nghe rành từng giọt. Cô cất tập giấy công việc, lấy củ hành đã mua ra thái cho bữa tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

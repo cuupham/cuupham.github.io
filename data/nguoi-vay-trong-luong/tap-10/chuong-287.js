@@ -14,3 +14,18 @@ export const CHUONG = {
     "Buổi chiều Miên ra chợ một mình, quên mất mình định mua gì ở hàng vải. Cô đứng nhìn màu chàm dưới nắng, cuối cùng chọn miếng nhỏ đủ may khăn mới. Bàn tay sẽ có việc khác để tập, đường kim đầu tiên chắc chẳng ngay. Về nhà, cô đặt vải lên mặt bàn nơi từng trải bản tuyến. Cây non đã cao thêm chút, gió đưa lá chạm cổ tay. Cô xỏ chỉ tới lần thứ ba mới qua, ngồi cười một mình vì không có ai chấm buổi học này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch287.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi chiều Miên ra chợ một mình, quên mất mình định mua gì ở hàng vải. Cô đứng nhìn màu chàm dưới nắng, cuối cùng chọn miếng nhỏ đủ may khăn mới. Bàn tay sẽ có việc khác để tập, đường kim đầu tiên chắc chẳng ngay. Về nhà, cô đặt vải lên mặt bàn nơi từng trải bản tuyến. Cây non đã cao thêm chút, gió đưa lá chạm cổ tay. Cô xỏ chỉ tới lần thứ ba mới qua, ngồi cười một mình vì không có ai chấm buổi học này.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch287-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

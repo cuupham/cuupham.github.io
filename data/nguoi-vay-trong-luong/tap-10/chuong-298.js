@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên rửa quả, để nước đọng trong chiếc bát đã sứt nhẹ ở chân. Một nếp sống chung đang hình thành từ những việc có giá, có giờ, có người nhận, nhưng căn bếp không vì thế hết bừa. Cô dọn chỗ đã định may túi cho Sen, thấy cuộn chỉ lăn dưới ghế. Cúi nhặt lên, cô chợt bật cười vì đã dành cả chiều tìm nó trong ngăn. Cô ăn một quả trước khi nấu cơm, để vị chua làm tỉnh phần lưỡi đã quen uống trà nguội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch298.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên rửa quả, để nước đọng trong chiếc bát đã sứt nhẹ ở chân. Một nếp sống chung đang hình thành từ những việc có giá, có giờ, có người nhận, nhưng căn bếp không vì thế hết bừa. Cô dọn chỗ đã định may túi cho Sen, thấy cuộn chỉ lăn dưới ghế. Cúi nhặt lên, cô chợt bật cười vì đã dành cả chiều tìm nó trong ngăn. Cô ăn một quả trước khi nấu cơm, để vị chua làm tỉnh phần lưỡi đã quen uống trà nguội.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch298-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Hai người lựa phần quả dập để ăn ngay. Ngoài cửa sổ, chiếc lá quăn trong chậu chưa xanh lại, nhưng lá mới vẫn đứng. Miên viết vào thư hỏi Sen chuyện hạt, không gửi kèm một việc bác phải làm. Ở quầy, kỳ thiết yếu khác vẫn có ca theo hạn riêng, người ta tìm được nơi hỏi từ bản đang niêm yết. Đường hẹp đã hết phần nhận lần này. Tối xuống, người khóa kho ăn cơm ở nhà, tấm biển ngoài lối đứng yên trong ánh đèn của quầy bên cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người lựa phần quả dập để ăn ngay. Ngoài cửa sổ, chiếc lá quăn trong chậu chưa xanh lại, nhưng lá mới vẫn đứng. Miên viết vào thư hỏi Sen chuyện hạt, không gửi kèm một việc bác phải làm. Ở quầy, kỳ thiết yếu khác vẫn có ca theo hạn riêng, người ta tìm được nơi hỏi từ bản đang niêm yết. Đường hẹp đã hết phần nhận lần này. Tối xuống, người khóa kho ăn cơm ở nhà, tấm biển ngoài lối đứng yên trong ánh đèn của quầy bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên đi qua biển ấy trên đường về. Cô nhớ từng thuộc lòng tiếng bản lề cửa, nay phải nhìn lại giờ nơi khác như mọi người. Vầu gặp cô ở đầu phố, vừa hết ca và đang về ngủ. Họ chào nhau đủ lâu để hỏi đôi giày mới có cứng không. Không ai đứng lại chờ một khoản tiền sẽ tới bằng sự sốt ruột. Sau lưng họ, người trực tuyến đang mở tiếp nhận người tới đúng giờ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đi qua biển ấy trên đường về. Cô nhớ từng thuộc lòng tiếng bản lề cửa, nay phải nhìn lại giờ nơi khác như mọi người. Vầu gặp cô ở đầu phố, vừa hết ca và đang về ngủ. Họ chào nhau đủ lâu để hỏi đôi giày mới có cứng không. Không ai đứng lại chờ một khoản tiền sẽ tới bằng sự sốt ruột. Sau lưng họ, người trực tuyến đang mở tiếp nhận người tới đúng giờ của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

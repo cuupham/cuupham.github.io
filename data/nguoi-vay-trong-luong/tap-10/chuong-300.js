@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi có tiếng gõ cửa, Miên đặt dao xuống rồi mới ra mở. Du đứng đó với nồi đậy nắp, bảo món ăn còn nóng nhưng anh đã quên mang muôi. Cô cười, quay vào lấy cái của nhà, để cửa mở cho anh bước qua. Ngoài xa còn bến treo, dưới chân còn nền đá phải chăm qua những mùa nước chưa biết. Trong nhà, họ kê hai bát lên bàn và chọn chỗ đặt nồi cho khỏi vướng tay. Buổi mai vẫn ở phía trước, chưa thuộc về một lời hứa nào ngoài những điều cô tự chọn nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi có tiếng gõ cửa, Miên đặt dao xuống rồi mới ra mở. Du đứng đó với nồi đậy nắp, bảo món ăn còn nóng nhưng anh đã quên mang muôi. Cô cười, quay vào lấy cái của nhà, để cửa mở cho anh bước qua. Ngoài xa còn bến treo, dưới chân còn nền đá phải chăm qua những mùa nước chưa biết. Trong nhà, họ kê hai bát lên bàn và chọn chỗ đặt nồi cho khỏi vướng tay. Buổi mai vẫn ở phía trước, chưa thuộc về một lời hứa nào ngoài những điều cô tự chọn nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

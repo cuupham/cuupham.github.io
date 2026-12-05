@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về, Rêu cầm túi quả bằng tay kia để phong bì khỏi bị ép. Em đi ngang lớp đã khóa, cửa sổ còn phản một vệt trời thấp. Những buổi học đầu dưới mái ấy vừa có chỗ kết rõ ràng. Em vẫn là người cần người xem lại ở quầy, vẫn còn nhiều điều chưa học, nhưng phần đã làm đủ không còn treo ở chữ dự kiến. Về nhà em đặt giấy lên bàn khô, rửa tay rồi tới giúp nhặt rau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch384.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường về, Rêu cầm túi quả bằng tay kia để phong bì khỏi bị ép. Em đi ngang lớp đã khóa, cửa sổ còn phản một vệt trời thấp. Những buổi học đầu dưới mái ấy vừa có chỗ kết rõ ràng. Em vẫn là người cần người xem lại ở quầy, vẫn còn nhiều điều chưa học, nhưng phần đã làm đủ không còn treo ở chữ dự kiến. Về nhà em đặt giấy lên bàn khô, rửa tay rồi tới giúp nhặt rau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch384-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

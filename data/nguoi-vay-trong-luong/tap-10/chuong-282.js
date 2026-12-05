@@ -14,3 +14,18 @@ export const CHUONG = {
     "Rời phòng, Miên mua một xấp giấy viết thô. Người bán hỏi có cần loại đóng sẵn thành tập cho đội như mọi lần không. Cô chọn mấy tờ rời, đủ gửi thư, để phần tiền còn lại mua quả chín. Bãi Vành ở xa trên mây vẫn có tiếng nói của những người đang sống tại đó. Nghĩ vậy, cô nhẹ hơn khi bước xuống bậc trạm. Cô mang quả về, chia một nửa cho bữa tối Du đã hẹn, giữ phần cuống xanh làm dấu tới ngày cần ăn hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch282.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Rời phòng, Miên mua một xấp giấy viết thô. Người bán hỏi có cần loại đóng sẵn thành tập cho đội như mọi lần không. Cô chọn mấy tờ rời, đủ gửi thư, để phần tiền còn lại mua quả chín. Bãi Vành ở xa trên mây vẫn có tiếng nói của những người đang sống tại đó. Nghĩ vậy, cô nhẹ hơn khi bước xuống bậc trạm. Cô mang quả về, chia một nửa cho bữa tối Du đã hẹn, giữ phần cuống xanh làm dấu tới ngày cần ăn hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch282-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

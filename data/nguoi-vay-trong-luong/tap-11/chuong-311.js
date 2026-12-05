@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi xếp đồ vào, Miên thấy tờ ghi giờ nhận áo vẫn mắc trong túi. Cô bỏ nó vào hộp giấy vụn, giữ biên nhận thật trong ngăn riêng. Ngoài đường, bản mới đã bỏ nét mũi tên qua sân Cơi. Kho vẫn dùng lối đã được kiểm, với những ngưỡng cũ và đội trực hiện tại. Một khoảng trắng trên hình làm người ta khó chịu, nhưng tối ấy nó cũng để chị Cơi đóng cổng nhà mà không phải giải thích với một đoàn đang nghĩ mình đi đúng đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch311.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi xếp đồ vào, Miên thấy tờ ghi giờ nhận áo vẫn mắc trong túi. Cô bỏ nó vào hộp giấy vụn, giữ biên nhận thật trong ngăn riêng. Ngoài đường, bản mới đã bỏ nét mũi tên qua sân Cơi. Kho vẫn dùng lối đã được kiểm, với những ngưỡng cũ và đội trực hiện tại. Một khoảng trắng trên hình làm người ta khó chịu, nhưng tối ấy nó cũng để chị Cơi đóng cổng nhà mà không phải giải thích với một đoàn đang nghĩ mình đi đúng đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch311-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

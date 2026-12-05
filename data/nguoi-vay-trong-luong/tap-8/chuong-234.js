@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ngày sau Miên về nghỉ, thấy áo đã cài, chỉ lệch một cúc gần cổ. Cô chỉ cho Kha, đợi cậu chọn rồi mới giúp tháo. Cậu cười một tiếng ngắn, sau đó ngồi im vì vẫn buồn. Cô ở lại ăn theo cuộc hẹn, không giục cậu thôi buồn. Khi trời tối, tay trái nằm trên khăn mềm cạnh bát. Nó vẫn thuộc về cậu, với phần sức đã mất và phần còn lại chưa cần đem ra chứng minh cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sau Miên về nghỉ, thấy áo đã cài, chỉ lệch một cúc gần cổ. Cô chỉ cho Kha, đợi cậu chọn rồi mới giúp tháo. Cậu cười một tiếng ngắn, sau đó ngồi im vì vẫn buồn. Cô ở lại ăn theo cuộc hẹn, không giục cậu thôi buồn. Khi trời tối, tay trái nằm trên khăn mềm cạnh bát. Nó vẫn thuộc về cậu, với phần sức đã mất và phần còn lại chưa cần đem ra chứng minh cho ai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

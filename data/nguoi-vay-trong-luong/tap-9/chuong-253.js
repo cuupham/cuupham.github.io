@@ -15,3 +15,18 @@ export const CHUONG = {
     "Về nhà sớm hơn dự tính, Miên mở cửa tủ lấy chiếc áo cúc gỗ ra hong. Ánh chiều làm vết vá trên túi hiện khác màu. Cô muốn kể chuyện cánh tay báo dừng khuất sau một bờ vai, rồi đau vì biết người mình muốn kể không còn ngồi ở bàn. Cô viết cho Sen hai dòng về buổi dạy, chưa gửi ngay. Ngoài ngõ có tiếng học trò gọi nhau mua bánh. Miên để áo hong thêm, đứng lên đun nước uống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà sớm hơn dự tính, Miên mở cửa tủ lấy chiếc áo cúc gỗ ra hong. Ánh chiều làm vết vá trên túi hiện khác màu. Cô muốn kể chuyện cánh tay báo dừng khuất sau một bờ vai, rồi đau vì biết người mình muốn kể không còn ngồi ở bàn. Cô viết cho Sen hai dòng về buổi dạy, chưa gửi ngay. Ngoài ngõ có tiếng học trò gọi nhau mua bánh. Miên để áo hong thêm, đứng lên đun nước uống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

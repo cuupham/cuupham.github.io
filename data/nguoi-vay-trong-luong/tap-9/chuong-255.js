@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trên đường về, cô mua cuộn chỉ cùng màu túi áo mình đang dùng. Cơn mưa mới bắt đầu, người gác kho kéo tấm che vào cữ trước khi nhìn dấu nước. Chưa có lý do đóng tuyến nhưng anh vẫn kiểm. Miên đứng tránh dưới mái một lát, nghe những giọt đầu chạm tôn. Trong túi cô là tờ xác nhận một phần đã xong, còn hai địa chỉ chưa trả lời ở sổ người khác. Cô chờ mưa nhỏ đi rồi bước tiếp về nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch255.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường về, cô mua cuộn chỉ cùng màu túi áo mình đang dùng. Cơn mưa mới bắt đầu, người gác kho kéo tấm che vào cữ trước khi nhìn dấu nước. Chưa có lý do đóng tuyến nhưng anh vẫn kiểm. Miên đứng tránh dưới mái một lát, nghe những giọt đầu chạm tôn. Trong túi cô là tờ xác nhận một phần đã xong, còn hai địa chỉ chưa trả lời ở sổ người khác. Cô chờ mưa nhỏ đi rồi bước tiếp về nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch255-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

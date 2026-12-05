@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên về muộn hơn giờ ăn nhưng chưa tới mức kiệt. Cô hâm bát canh, mở cửa sổ cho hơi bếp ra ngoài. Trên bàn, quả chặn cũ giữ thư Sen đã viết xong. Cô nhấc nó để dán phong bì, nhìn khoảng tròn nhạt trên mặt gỗ. Cô đã quen đặt vật ấy đúng một chỗ, nhưng tối nay chuyển sang bên khác cho đủ chỗ bày bát. Việc đổi một chỗ nhỏ không xóa những năm người ta từng ngồi đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên về muộn hơn giờ ăn nhưng chưa tới mức kiệt. Cô hâm bát canh, mở cửa sổ cho hơi bếp ra ngoài. Trên bàn, quả chặn cũ giữ thư Sen đã viết xong. Cô nhấc nó để dán phong bì, nhìn khoảng tròn nhạt trên mặt gỗ. Cô đã quen đặt vật ấy đúng một chỗ, nhưng tối nay chuyển sang bên khác cho đủ chỗ bày bát. Việc đổi một chỗ nhỏ không xóa những năm người ta từng ngồi đây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trước lúc ngủ, Miên kéo chiếc gối vừa vá vào lòng, thử tựa ở thành giường. Đường chỉ mới cứng hơn vải cũ. Cô nhớ bàn tay trái của Kha từng dừng trên một nút áo, rồi để ký ức qua hết khoảng lặng của nó. Hộp thư dưới bàn vẫn đóng, vật chặn giấy nằm trên phong bì chưa gửi. Mai cô sẽ mang thư đi cùng giỏ chợ. Đêm nay cô còn ở nhà mình, nghe từ ngõ tiếng đôi guốc của người vừa tan ca đi chậm dần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước lúc ngủ, Miên kéo chiếc gối vừa vá vào lòng, thử tựa ở thành giường. Đường chỉ mới cứng hơn vải cũ. Cô nhớ bàn tay trái của Kha từng dừng trên một nút áo, rồi để ký ức qua hết khoảng lặng của nó. Hộp thư dưới bàn vẫn đóng, vật chặn giấy nằm trên phong bì chưa gửi. Mai cô sẽ mang thư đi cùng giỏ chợ. Đêm nay cô còn ở nhà mình, nghe từ ngõ tiếng đôi guốc của người vừa tan ca đi chậm dần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
