@@ -11,3 +11,18 @@ export const CHUONG = {
     "Trở về, Kha viết giờ vào góc mọi phiếu thử mới. Trong bếp trọ, Miên đã treo riêng khăn lau dụng cụ khỏi khăn ăn. Họ không có một ngày đáng kể với bảng xếp hạng nào, nhưng sáng mai sẽ không mất thêm phép thử chỉ vì chẳng ai biết quả cân được lau lúc nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi hướng dẫn đặt sáu quả cân ngoài sân. Có quả bị rỗng, có quả nặng thêm vì bùn ở đáy, một quả đúng tải nhưng khắc sai tên đơn vị. Cẩn bắt người dự ghi thứ tự kiểm trước khi sờ. Kha nhìn dấu hội trên quả thứ hai, lần này không cho nó đứng đầu danh sách tin được.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
