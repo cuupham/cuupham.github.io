@@ -4,6 +4,11 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { STORIES } from '../../data/stories.js';
 import { layCacTap } from '../../src/features/novel/story-data.js';
 import { inferNames, namesFromInfo } from '../../src/features/novel/proper-names.js';
+// Seeds the generator must never emit again (L2-P2-20): common nouns that
+// chapter inference mistook for character names.
+const SEED_DENYLIST = {
+  'ga-cuoi-khong-co-trai-dat': new Set(['Tin']),
+};
 const seeds = {};
 for (const { id, highlightProperNames } of STORIES) {
   if (highlightProperNames !== true) continue;
@@ -26,8 +31,15 @@ for (const { id, highlightProperNames } of STORIES) {
     (source[field] ?? []).map(p => typeof p === 'string' ? p : p.ten ?? p.name ?? '')));
   const corpus = paragraphs.join('\n').normalize('NFC');
   const attestedCanon = inferNames(prose).filter(name => corpus.includes(name));
+  // L2-P2-20: drop single-letter seeds ("A", "N" bold every standalone
+  // letter) and denylisted false positives. "Tin" is the common noun
+  // (news/message) in Ga Cuối chapters, not a character — info.js nhanVat
+  // lists only Đào Kha, An, Tín, Lụa, Uyên. Place-name seeds stay: they
+  // match no nhanVat name by design, so the cross-check is the denylist,
+  // not a nhanVat-only filter.
   seeds[id] = [...new Set([...namesFromInfo(STORY_INFO), ...namesFromInfo(series), ...explicit,
-    ...attestedCanon, ...inferNames(paragraphs)])].sort();
+    ...attestedCanon, ...inferNames(paragraphs)])].filter(name =>
+    name.length > 1 && !(SEED_DENYLIST[id]?.has(name))).sort();
 }
 await writeFile(new URL('../../src/features/novel/proper-name-seeds.js', import.meta.url),
   '// Generated canon seeds: node tools/proper-names/generate.mjs; runtime info + chapter inference remain current.\nexport const PROPER_NAME_SEEDS = ' + JSON.stringify(seeds, null, 2) + ';\n');

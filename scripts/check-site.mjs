@@ -220,6 +220,30 @@ async function checkCriticalStyle() {
   return checked;
 }
 
+// L3-P2-22: the theme-color metas are duplicated across the HTML files
+// alongside the critical <style> block, but only the style block was
+// guarded — a token change that updates base.css + the style block but
+// misses a meta would leave a stale browser-chrome colour with no check
+// failing. Every page carrying the critical style block must carry both
+// metas with the Graphite-gold paper values.
+async function checkThemeColor() {
+  let checked = 0;
+  for (const path of siteFiles(root, ['.html'])) {
+    const html = readFileSync(path, 'utf8');
+    if (!html.includes('html { background: #f4f3ef')) continue;
+    checked += 1;
+    for (const [media, expected] of [
+      ['(prefers-color-scheme: light)', '#f4f3ef'],
+      ['(prefers-color-scheme: dark)', '#141414'],
+    ]) {
+      assert.ok(html.includes(`<meta name="theme-color" media="${media}" content="${expected}">`),
+        `${path}: theme-color meta for ${media} must be ${expected}`);
+    }
+  }
+  assert.ok(checked > 0, 'Theme-color metas not found in any HTML file');
+  return checked;
+}
+
 async function checkRelations(infos) {
   const { parseRelation } = await import('../src/features/novel/relations.js');
   for (const [id, info] of infos) {
@@ -355,6 +379,10 @@ async function main() {
   await check('Critical inline style block', async () => {
     const checked = await checkCriticalStyle();
     console.log(`Critical <style> block: ${checked} copies match the canonical copy`);
+  });
+  await check('Theme-color metas', async () => {
+    const checked = await checkThemeColor();
+    console.log(`Theme-color metas: ${checked} pages carry the light/dark pair`);
   });
   await check('Relation members and labels', () => checkRelations(infos));
 
