@@ -181,6 +181,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 207–211, chương 231–235",
       "suKien": "Đông nhận khoản chi riêng cho lần trao báo trong buổi quan sát thường lệ; Nghi chỉ đối trang được phép công bố, Tuân nhận khoảng có trả công. Ngày 210 có ứng viên mây thật, tin tới đúng khoảng nhưng tuyến không có căn cứ nhận vị trí dưới vùng nước chưa biết; gió Đông đổi sau đó. Đông bỏ ứng viên, giữ hai lý do riêng và công chuẩn bị đã tiêu; trao báo khép, không có lệnh máy hay mở tuyến."
+    },
+    {
+      "moc": "Ngày 212–216, chương 236–240",
+      "suKien": "Duyên tới uống nước theo lời mời riêng có giờ kết; Nghi ăn bữa đã hẹn tại vườn hiện tại của cha. Nghi từ chối dùng hồ sơ khách thật làm mẫu bán dịch vụ, tự làm một trang giả định chưa bán. Đông khép việc trao báo, không nối lịch hay quyền nguồn. Rà ngày 216 ghi kết quả trao báo điều kiện thật nhưng hành lang vận hành còn thiếu, giữ nghĩa vụ độc lập và hẹn tự rà ngày 226; tập 8 khép, truyện tiếp tục tới 420."
     }
   ],
   "quanHe": [
@@ -1603,7 +1607,7 @@ export const STORY_INFO = {
   "tap8": {
     "id": "tap-8",
     "tenTap": "Tập 8 · Đường chia trên mây",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-211",
@@ -1753,6 +1757,36 @@ export const STORY_INFO = {
         "id": "chuong-235",
         "soChuong": 235,
         "tieuDe": "Phần chuẩn bị không lấy lại được",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Một chỗ ngồi không dành cho người trực",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Phần ăn phải múc ra trước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Không bán một người nhận có sẵn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Hai đầu giữ hai quyền kết thúc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Đường chia còn dừng trước mặt đất",
         "arc": "arc-08"
       }
     ]
