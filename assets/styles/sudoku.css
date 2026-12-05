@@ -150,9 +150,12 @@
    384-435px band the play area goes full-bleed (viewport width) and the
    board scrolls the remaining few px; every digit stays fully readable
    at rest (column 9 shows >=30px, digit glyphs end ~27px into the cell).
-   Below 384px the full grid is preserved instead (smaller cells), and
-   above 435px the in-shell board already reaches 44px. */
-@media (min-width: 24rem) and (max-width: 27.1875rem) {
+   Below 384px the same full-bleed + scrolling board applies (L1-P2-13):
+   the board stays 400px wide, so cells stay 44px and the hidden columns
+   are reached by scrolling the play area — tap-to-select still works,
+   unlike the drag/swipe boards. Above 435px the in-shell board already
+   reaches 44px. */
+@media (max-width: 27.1875rem) {
   .sudoku { min-width: 0; }
   .sudoku .play-area {
     margin-inline: calc(-1 * var(--gutter));

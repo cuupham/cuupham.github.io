@@ -18,6 +18,19 @@
   }
 }
 
+/* Below 384px the in-shell board drops under 44px per tile, so the
+   play area goes full-bleed (viewport width): 8 x 44px tracks fit
+   from 352px viewports up. A scrollable board is not an option here —
+   swipe-to-swap needs touch-action: none, which would leave the last
+   columns unreachable by touch — so at 320px tiles are ~39px, still
+   reachable rather than clipped. */
+@media (max-width: 23.99rem) {
+  .noi-ba .play-area {
+    margin-inline: calc(-1 * var(--gutter));
+    width: calc(100% + 2 * var(--gutter));
+  }
+}
+
 .noi-ba-tile,
 .noi-ba-cover i {
   display: grid;

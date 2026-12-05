@@ -107,6 +107,19 @@
   .tim-chu-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); }
 }
 
+/* Below 384px the in-shell board drops under 44px per cell, so the
+   play area goes full-bleed (viewport width): 8 x 44px tracks fit
+   from 352px viewports up. A scrollable board is not an option here —
+   drag-select needs touch-action: none, which would leave the last
+   columns unreachable by touch — so at 320px cells are ~40px, still
+   reachable rather than clipped. */
+@media (max-width: 23.99rem) {
+  .tim-chu-game .play-area {
+    margin-inline: calc(-1 * var(--gutter));
+    width: calc(100% + 2 * var(--gutter));
+  }
+}
+
 .tim-chu-cover {
   position: absolute;
   inset: 0;
