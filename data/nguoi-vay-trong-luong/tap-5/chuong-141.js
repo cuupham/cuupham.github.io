@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, Sen ngủ nghiêng để nẹp không đè lên người. Kha tỉnh một lần, thấy bóng bác trên giường gấp và không gọi. Sợ vẫn còn, nhưng tiếng cáp đi qua bến không lấp hết tiếng thở đều của người bên cạnh. Cậu kéo tấm vải nhà lên ngang tay, để mắt theo ánh đèn ngoài khe cửa tới khi mỏi. Sáng mai vẫn phải tập, vẫn có khoản thuê tuần mới. Hôm nay đã có một người thật sự đến, không phải chỉ có dòng Sen ổn ở cuối thư."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, Sen ngủ nghiêng để nẹp không đè lên người. Kha tỉnh một lần, thấy bóng bác trên giường gấp và không gọi. Sợ vẫn còn, nhưng tiếng cáp đi qua bến không lấp hết tiếng thở đều của người bên cạnh. Cậu kéo tấm vải nhà lên ngang tay, để mắt theo ánh đèn ngoài khe cửa tới khi mỏi. Sáng mai vẫn phải tập, vẫn có khoản thuê tuần mới. Hôm nay đã có một người thật sự đến, không phải chỉ có dòng Sen ổn ở cuối thư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

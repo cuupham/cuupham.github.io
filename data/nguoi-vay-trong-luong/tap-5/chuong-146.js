@@ -14,3 +14,18 @@ export const CHUONG = {
     "Buổi tối, Nhót đem bánh bán còn tới sân, phần đã nguội để giá thấp đúng thỏa thuận với Dẻ. Anh hỏi Kha hôm nay không ra có khó chịu không. Cậu nói có, rồi hỏi anh đọc trước người đông có run không. Anh xòe hai tay, cười vì giờ còn nhớ dòng suýt đọc nhầm. Họ ăn từng miếng bánh bên nồi nước, chia hai cảm giác chẳng giải quyết nhau nhưng bớt nặng khi nói được. Ngoài ngõ, giàn hàng chạy chậm, tiếng bánh không còn bị tiếng người lấp hết như buổi sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi tối, Nhót đem bánh bán còn tới sân, phần đã nguội để giá thấp đúng thỏa thuận với Dẻ. Anh hỏi Kha hôm nay không ra có khó chịu không. Cậu nói có, rồi hỏi anh đọc trước người đông có run không. Anh xòe hai tay, cười vì giờ còn nhớ dòng suýt đọc nhầm. Họ ăn từng miếng bánh bên nồi nước, chia hai cảm giác chẳng giải quyết nhau nhưng bớt nặng khi nói được. Ngoài ngõ, giàn hàng chạy chậm, tiếng bánh không còn bị tiếng người lấp hết như buổi sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

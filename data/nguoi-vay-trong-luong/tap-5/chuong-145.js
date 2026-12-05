@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà cân, Kha nhận tin Sen đã tới Bãi Vành, mang công thức men cho bà nuôi chim và kiểm neo theo ca được giao lại. Cậu đọc xong, chép lịch kiểm vào sổ nhà riêng rồi cất. Ngoài sân, Nhót đang chờ thư vợ, Xoan tính tiền tuần mới, Miên chưa về ca. Không việc nào được sáu thước hôm nay tự giải quyết. Cậu ăn nốt phần canh giữ nóng, để niềm vui vừa đủ ngồi cùng những việc còn thiếu thay vì đẩy chúng ra ngoài vòng sáng của một kỹ năng mới học."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà cân, Kha nhận tin Sen đã tới Bãi Vành, mang công thức men cho bà nuôi chim và kiểm neo theo ca được giao lại. Cậu đọc xong, chép lịch kiểm vào sổ nhà riêng rồi cất. Ngoài sân, Nhót đang chờ thư vợ, Xoan tính tiền tuần mới, Miên chưa về ca. Không việc nào được sáu thước hôm nay tự giải quyết. Cậu ăn nốt phần canh giữ nóng, để niềm vui vừa đủ ngồi cùng những việc còn thiếu thay vì đẩy chúng ra ngoài vòng sáng của một kỹ năng mới học.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

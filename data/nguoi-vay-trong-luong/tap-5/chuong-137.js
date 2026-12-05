@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, Kha tập xếp lại chăn không hụt hơi, một việc chẳng ai ngoài Thoa ghi nhận. Qua vách, Nhót đang đọc thư vợ tới, giọng nhỏ và đứt vì nhiều chữ không quen. Tụ nhắc một chữ, rồi để anh đọc tiếp. Họ chưa hết giận nhau về tiền ứng, cũng chưa phải rời đoàn. Tờ gia hạn mới được dán dưới bản cũ, hai mép giấy cuộn cùng chiều. Kha nhìn nó trước khi tắt đèn, biết một quãng thêm chỉ có ý nghĩa nếu những người sống trong đó thật sự có thời gian đổi điều gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, Kha tập xếp lại chăn không hụt hơi, một việc chẳng ai ngoài Thoa ghi nhận. Qua vách, Nhót đang đọc thư vợ tới, giọng nhỏ và đứt vì nhiều chữ không quen. Tụ nhắc một chữ, rồi để anh đọc tiếp. Họ chưa hết giận nhau về tiền ứng, cũng chưa phải rời đoàn. Tờ gia hạn mới được dán dưới bản cũ, hai mép giấy cuộn cùng chiều. Kha nhìn nó trước khi tắt đèn, biết một quãng thêm chỉ có ý nghĩa nếu những người sống trong đó thật sự có thời gian đổi điều gì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
