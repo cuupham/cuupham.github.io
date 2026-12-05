@@ -145,6 +145,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 142–146, chương 166–170",
       "suKien": "Quỹ hỏi đề nghị nhân lực mới; Nghi bỏ phương án đặt đầu mối tuyến thường trực tại Tây khi không có người nhận. Duyên giữ ca kỹ thuật, Tuân giữ điều phối tại từng việc; đề nghị không giữ vai trò chờ chiến lược được gửi quỹ xét, chưa có quyết định rút trạm. Kỳ rà ngày 146 giữ nguyên nợ nước, đình chỉ và giới hạn nguồn; rà việc riêng tiếp ngày 156, câu hỏi cả mùa vẫn xét ở chương 180."
+    },
+    {
+      "moc": "Ngày 147–151, chương 171–175",
+      "suKien": "Quỹ chấp thuận hướng bỏ vai trò chờ chiến lược, hẹn nhận hồ sơ rồi mới ban hiệu lực. Duyên nhận các ca kiểm kê có công riêng; nguồn Đông giữ tách quyền. Hai nhóm mua nhận giảm lượng thêm, thuê bước xem và một lượt mang mới tới điểm chung; hàng đã giao, công lượt mới trả đủ, không giữ lịch dài hay dùng lại rổ bếp."
+    },
+    {
+      "moc": "Ngày 152–156, chương 176–180",
+      "suKien": "Quỹ nhận tài sản cùng hồ sơ trong phạm vi Tây, ban quyết định hiệu lực ngày 153 rút Bờ Tây khỏi danh sách trạm chờ chiến lược và không tiếp ca chờ ấy. Máy giữ tại chỗ, không tháo hay cấp vận hành; Duyên kết ca bàn giao có trả công. Đông nhận thông báo mất vai trò chờ, không có thỏa thuận bù. Tuyến dân sự giữ cách nhận từng việc, cha con có buổi riêng; kỳ rà ngày 156 khép tập 6 với nợ nước và câu hỏi cả mùa còn mở."
     }
   ],
   "quanHe": [
@@ -1193,7 +1201,7 @@ export const STORY_INFO = {
   "tap6": {
     "id": "tap-6",
     "tenTap": "Tập 6 · Những người giữ tuyến",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-151",
@@ -1313,6 +1321,66 @@ export const STORY_INFO = {
         "id": "chuong-170",
         "soChuong": 170,
         "tieuDe": "Những việc không đi cùng một dấu khép",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Phần trả lời có ngày hiệu lực",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Một ngăn không giao cả hai bên",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Giờ hẹn không thuộc về căn trạm",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Hai túi còn nằm trên bàn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Người nhận đứng trước hàng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Bàn giao không bật máy",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Tên trạm ra khỏi thế chờ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Chiếc ghế quay về bàn ăn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Điều kiện chung để người khác tự chọn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Một dòng đã có thể viết ở thì đã mất",
         "arc": "arc-06"
       }
     ]
