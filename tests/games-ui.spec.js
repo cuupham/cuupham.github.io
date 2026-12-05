@@ -213,9 +213,9 @@ test('Batch 7 Sudoku keypad and board meet their mobile size floors', async ({ p
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/games/sudoku.html');
   await expectTargetSizes(page.locator('#number-pad button'), 44, ['height']);
-  // Board cells are 44px at 390px: in the 384-435px band the play area goes
-  // full-bleed and the 400px board scrolls the remaining 10px. Below 384px
-  // the full grid is preserved instead (31.55px at 320px).
+  // Board cells are 44px at 390px: below 435px the play area goes
+  // full-bleed and the 400px board scrolls the remaining width, so cells
+  // stay 44px down to 320px (L1-P2-13).
   await expectTargetSizes(page.locator('.sudoku-cell'), 44);
 });
 
