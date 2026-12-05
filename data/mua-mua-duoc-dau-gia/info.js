@@ -73,6 +73,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 15–19, chương 26–30",
       "suKien": "Hai bên ký thử một cửa sổ quan sát có người nhận việc; mưa tự nhiên khiến bỏ lượt, nước trên sườn cắt đường xe dù thước bãi xuống. Khảo sát khô nối dấu tràn tới rãnh ngang nghẹt, chưa được tự đào. Trả khoản bốn bao bột đã xác minh, nghĩa vụ khác còn mở. Đại diện có ủy quyền ký phân lượt ba ngày, Đông giữ ưu tiên; Tây chỉ có một ứng viên ngắn, giờ chạy còn trống và đường xe chưa mở."
+    },
+    {
+      "moc": "Ngày 20–21, chương 31–35",
+      "suKien": "Xét quyền sửa rãnh, xác nhận cửa ra theo phép riêng; chuyến thuốc gấp được chia hộp niêm và gánh qua lối cao đã duyệt. Cha giữ lịch hái, nhóm sửa dùng lối khác có công. Lấy cành mặt từng phần theo phương án giới hạn, dừng khi mép đất nhận nước bong bùn; chưa mở xe hay rải mưa."
     }
   ],
   "quanHe": [
@@ -367,6 +371,43 @@ export const STORY_INFO = {
         "soChuong": 30,
         "tieuDe": "Một ô trống được hai bên ký",
         "arc": "arc-01"
+      }
+    ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Những lối nước cũ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Ba chữ ký trước một nhát cuốc",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Đường cao chỉ đủ một gánh",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Dây căng trên lòng rãnh",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Cha cần một buổi hái quả",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Một khay cành được lấy lên",
+        "arc": "arc-02"
       }
     ]
   }
