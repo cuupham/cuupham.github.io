@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước lúc ngủ, Hân nhìn trang liên hệ trên máy. Người cần nhận giấy đã nhận xong, người không còn thân đã có giới hạn, người được mời tới đã ra về với một bữa ăn thật. Cô không chia mọi người thành tốt và xấu để biết nên giữ ai. Cô nhìn những gì có thể trao đi, những gì mình muốn nhận, và việc mỗi người có nghe khi cô nói hay không. Hân tắt máy, để những cuộc hẹn tới nằm đúng trong phần ngày tháng đã thống nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Con Liên nhìn tờ vẽ cạnh kệ, vui vì cô vẫn giữ, rồi hỏi cửa sổ thật sao không sơn đỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

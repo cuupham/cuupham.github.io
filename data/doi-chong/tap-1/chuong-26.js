@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều, Hân mở thùng cuối cùng, gắn tờ vẽ của con Liên bằng miếng dán tháo được ở cạnh kệ. Cô bật máy kiểm tra kết nối mạng và tài liệu lưu, nhắn khách khung giờ sẽ làm lại sáng mai. Tiền thuê mới đã ghi, tiền cọc hoàn đã đối chiếu, khoản dự phòng vẫn còn. Cô đứng trước cửa sổ, nhìn phần sân có người vừa mang ghế ra ngồi. Căn phòng này chưa quen, nhưng chìa đang nằm trong túi cô và tối nay cô sẽ ngủ ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Con Liên đưa Hân tờ giấy vẽ căn nhà mái đỏ, Hân ngồi xuống ngang tầm nó nhận lấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi ngủ, Hân khép cửa sổ vừa đủ chốt an toàn, kéo rèm và đặt chìa phòng trên chiếc đĩa gần bàn. Cốc khách đã rửa, sách đã có chỗ, điện thoại không đợi một lời giải thích muộn nào nữa. Cô tắt đèn, nằm xuống, nghe tiếng sân nhỏ dần. Sáng mai cô sẽ mở cửa sổ, nấu nước và làm việc. Đó là cuộc sống của Hân, và cô đã ở trong nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân ngồi dậy, mở hai cánh cửa sổ trước khi đi đun nước, ánh sáng lọt dưới rèm thành vệt mỏng trên nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
