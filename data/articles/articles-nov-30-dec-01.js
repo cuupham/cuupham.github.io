@@ -54,7 +54,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
       "<p>Trượt xuống để đưa ô nhỏ về hàng dưới, rồi trượt trái khi có cặp ghép được. Nếu cả hai hướng đều bị chặn, thử tính nước sang phải khi hàng dưới kín và không có cặp sát nhau bằng số. Khi đó cả hàng dưới giữ nguyên, kể cả ô ở góc.</p>",
       "<p>Sau mỗi nước hợp lệ, bàn sinh một ô mới với 90% khả năng là ô 2 và 10% là ô 4. Hãy nhìn ô mới trước khi đi tiếp, nhất là khi nó xuất hiện giữa hai ô bạn định ghép.</p>",
       "<h2>Khi nào phá góc</h2>",
-      "<p>Chỉ trượt lên khi các hướng giữ được góc đã cạn và nước đó giúp mở chỗ hoặc ghép một cặp. Nếu ô lớn rời góc, kiểm tra ô mới trong cột trái rồi đưa ô lớn xuống lại khi đường trống. Nếu góc bị chặn, ghép các ô nhỏ quanh đó để mở đường về.</p>",
+      "<p>Chỉ trượt lên khi các hướng giữ được góc đã cạn và nước đó giúp mở chỗ hoặc ghép một cặp. Nếu ô lớn rời góc, kiểm tra ô mới trong cột trái rồi đưa ô lớn xuống lại khi đường trống. Một ô mới có thể chiếm góc vừa trống, khiến bạn mất thêm nước để đưa ô lớn về chỗ cũ. Nếu góc bị chặn, ghép các ô nhỏ quanh đó để mở đường về.</p>",
       "<p>Khi bàn hết nước đi, Tobirift hiện “Hết nước đi!” và bạn có thể bấm “Chơi lại”. Bàn hiển thị Điểm và lưu Kỷ lục qua các ván. Khi ghép được ô 2048, màn hình “Bạn thắng!” có nút “Chơi tiếp” để bạn ghép lên cao hơn.</p>",
       "<h2>Bắt đầu ở đâu</h2>",
       "<p>Mở <a href=\"/games/2048.html\">2048 trên Tobirift</a> và thử giữ góc dưới bên trái trong một ván. Bạn có thể xem <a href=\"/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift\">hướng dẫn chơi trên Tobirift</a> hoặc chọn trò khác trong <a href=\"/games/\">danh sách game</a>.</p>"
