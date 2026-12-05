@@ -113,6 +113,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 87–96, chương 111–120",
       "suKien": "Cha đổi chỗ rổ để bớt lượt đi trống; nhận buổi phụ việc ngắn, còn việc phải tự làm rồi giảm phạm vi thật. Hai cha con cùng góp bữa riêng tại vườn hiện tại; cha giữ việc cung ứng Đông và quyền tự quyết. Kỳ rà ngày 96 chưa có trả nước thêm, nguồn vật lý hay phân lượt mới; các nghĩa vụ cũ còn mở."
+    },
+    {
+      "moc": "Ngày 97–101, chương 121–125",
+      "suKien": "Gió biến động tại trạm làm Nghi sửa dự báo trước khi gửi; kho đổi chỗ đóng kiện và giảm lượng thực, cha đổi chỗ chọn quả với công và lượng riêng. Hai trạm nhận trao trích đoạn gió mới chỉ để đối nội bộ, không có nguồn ở giữa hay phân lượt mới."
     }
   ],
   "quanHe": [
@@ -968,6 +972,43 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Hai nơi sau bữa tối",
         "arc": "arc-04"
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Mùa gió lệch",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Mũi tên quay lại",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Phần giấy bên trong cửa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Mây không đi theo giá",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Tấm che thấp xuống",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Một đường cong quá trơn",
+        "arc": "arc-05"
       }
     ]
   }
