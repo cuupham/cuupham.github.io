@@ -77,8 +77,8 @@
     ]
   },
   "ga-cuoi-khong-co-trai-dat": {
-    "commit": "bd401a6d37a53bc999f26a2dfa40284b25b397d2",
-    "releasedAt": "2026-12-04",
+    "commit": "ab9abddb6633193f7df285b76b6dc960ae6281f7",
+    "releasedAt": "2026-12-04T10:03:15+00:00",
     "paths": [
       "data/ga-cuoi-khong-co-trai-dat/info.js"
     ]
@@ -644,10 +644,10 @@
     ]
   },
   "mua-mua-duoc-dau-gia": {
-    "releasedAt": "2026-12-04",
+    "releasedAt": "2026-12-04T23:46:16+00:00",
     "paths": [
       "data/mua-mua-duoc-dau-gia/info.js"
     ],
-    "source": "owner-authorized bootstrap publication date, brief 20261204-232631; local branch, not yet integrated"
+    "commit": "a508d50a5d7172386a53a94dfbe1726b7817fa84"
   }
 }

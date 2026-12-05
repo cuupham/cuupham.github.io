@@ -3,6 +3,18 @@ import { readFileSync } from 'node:fs';
 import { COLLECTIONS } from '../src/features/catalog/collections.js';
 import { sortedItems, paginate } from '../src/features/catalog/engine.js';
 import { assertReleaseDate, formatReleaseDate } from '../src/features/catalog/dates.js';
+// Same-day launches must retain their known release moments: date-only
+// values incorrectly let the ID tie-break put Ga Cuoi before Mua Mua.
+const stories = sortedItems(COLLECTIONS.stories);
+const storyIndex = id => stories.findIndex(story => story.id === id);
+const rainIndex = storyIndex('mua-mua-duoc-dau-gia');
+const stationIndex = storyIndex('ga-cuoi-khong-co-trai-dat');
+assert.ok(rainIndex >= 0 && stationIndex >= 0 && rainIndex < stationIndex,
+  'Mua Mua must release after Ga Cuoi and appear before it');
+for (const story of stories) {
+  assert.ok(story.releasedAt.length > 10,
+    `${story.id}: preserve the known first-main-integration timestamp`);
+}
 for (const [name, config] of Object.entries(COLLECTIONS)) {
   const ordered = sortedItems(config);
   assert.equal(new Set(ordered.map(item => item.id)).size, config.source.length);

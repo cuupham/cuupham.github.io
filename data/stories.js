@@ -21,7 +21,7 @@ export const STORIES = [
   "tieuDe": "Mùa Mưa Được Đấu Giá",
   "theLoai": "Khoa huyễn",
   "tomTat": "Hai liên minh cao nguyên đã bán quyền mưa cả mùa và tranh cùng một dải mây. Kỹ sư Hà Nghi dẫn đội yếu hơn giành từng cửa sổ gió, trong khi cha cô tự nhận cung ứng cho phía đối phương và cơn mưa cứu vườn biến thành lũ trên tuyến đồng minh.",
-  "releasedAt": "2026-12-04",
+  "releasedAt": "2026-12-04T23:46:16+00:00",
   "capNhat": "2026-12-05",
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
@@ -36,7 +36,7 @@ export const STORIES = [
   "tieuDe": "Ga Cuối Không Có Trái Đất",
   "theLoai": "Không gian",
   "tomTat": "Một thợ ghép toa hộ tống 800 người qua các ga vũ trụ đang tắt cổng. Tín hiệu Trái Đất mở ra một tuyến chưa thử, còn con gái nuôi chỉ đồng ý đi nếu anh hứa tìm nơi có thể sống lâu dài.",
-  "releasedAt": "2026-12-04",
+  "releasedAt": "2026-12-04T10:03:15+00:00",
   "capNhat": "2026-12-05T06:21:09+07:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
