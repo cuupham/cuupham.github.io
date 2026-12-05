@@ -233,6 +233,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 277–280, chương 301–305",
       "suKien": "Nghi gửi câu hỏi của mình tới quỹ đang giữ thiết bị; quỹ nhận trả công lượt đọc hồ sơ hữu hạn, Duyên nhận riêng. Đường dẫn mục động cơ được sửa, con số cấu hình cũ không thành mức giảm. Nghi mất một lượt việc riêng vì không nhận kịp giờ. Quỹ cấp công mới cho nhận dạng ngoài; ký hiệu nhìn thấy khớp mục bàn giao, phần nối khuất chưa được xác nhận. Không mở vỏ, cấp điện hay trao lại khóa; chưa có phương án giảm công suất."
+    },
+    {
+      "moc": "Ngày 281–286, chương 306–310",
+      "suKien": "An Kha không nhận bảo đảm Đông bù qua câu hỏi riêng, không xét phương án thay Đông. Quỹ cấp công mới cho lượt cô lập và quan sát giới hạn; thợ điện nhận phần điện, Duyên nhận quan sát cơ khí, không nhận tính tải. Sau xác nhận điều kiện, mở tấm che thấy chân động cơ và phần giữ đường dẫn cùng dùng một gá; chưa biết tải hay phương án giữ phần còn lại. Hoàn trả tấm che, không chạy hay tháo động cơ; quỹ trả công thực làm. Tự rà ngày 286 giữ phương án giảm chưa có, câu hỏi gá chưa gửi, hẹn tự xem 296 hoặc thay đổi thật."
     }
   ],
   "quanHe": [
@@ -2246,6 +2250,36 @@ export const STORY_INFO = {
         "id": "chuong-305",
         "soChuong": 305,
         "tieuDe": "Quyền đứng trước vỏ máy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Điều phía Đông không hứa thay",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Hai phần việc trước một tấm che",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Chiếc gá còn giữ hai thứ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Giữ lại không có nghĩa giữ lời hứa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Một chỗ giữ phải có câu trả lời",
         "arc": "arc-11"
       }
     ]
