@@ -93,7 +93,7 @@ export const ARTICLES_DEC_03 = [
       "<p>Nếu có máy đo, thử khoảng 500 lux ngay trên trang sách làm mốc ban đầu. Ngồi ở vị trí thường học rồi chỉnh độ sáng và góc đèn đến khi chữ rõ, ánh đèn không phản chiếu vào mắt.</p>",
       "<h2>Màu ánh sáng theo giờ học</h2>",
       "<p>Khoảng 3000–4000 K cho ánh sáng từ ấm đến trung tính, phù hợp khi học buổi tối. Nếu thích ánh sáng trắng hơn vào ban ngày, bạn có thể thử khoảng 4000–5000 K. Đèn chỉnh được nhiệt độ màu giúp bạn đổi giữa hai khoảng này.</p>",
-      "<p>Vào buổi tối, hãy tránh ánh sáng trắng lạnh trên 5000 K. Ánh sáng này ức chế melatonin và có thể làm xáo trộn giấc ngủ. Nếu đọc lâu vào buổi tối, bạn có thể chuyển đèn sang màu ấm hơn.</p>",
+      "<p>Vào buổi tối, hãy tránh dùng bóng đèn trắng lạnh, khoảng 5000 K trở lên, giàu ánh sáng xanh. Theo Harvard Health Publishing, trong thí nghiệm của các nhà nghiên cứu Trường Y Harvard, ánh sáng xanh vào ban đêm ức chế melatonin trong thời gian dài khoảng gấp đôi ánh sáng lục có độ sáng tương đương và làm lệch nhịp sinh học 3 giờ, so với 1,5 giờ dưới ánh sáng lục. Nếu đọc lâu vào buổi tối, bạn có thể chuyển đèn sang màu ấm hơn.</p>",
       "<h2>Thông số cần xem trên hộp</h2>",
       "<ul><li>Chỉ số hoàn màu (CRI) từ 80 trở lên là mức tham khảo. Nếu có lựa chọn, ưu tiên CRI từ 90 trở lên.</li><li>Ưu tiên đèn LED dùng dòng điện một chiều và có thông tin xác nhận đèn không nhấp nháy.</li><li>Chọn đèn chỉnh được độ sáng để tăng hoặc giảm độ rọi theo chỗ bạn đang đọc hay viết.</li></ul>",
       "<h2>Vị trí đèn để giảm chói</h2>",
@@ -117,6 +117,7 @@ export const ARTICLES_DEC_03 = [
       "<p>Dùng khăn mềm và dung dịch chuyên dụng cho da trơn để lau vết bẩn còn lại sau khi chải bụi. Trước khi dùng sản phẩm chăm sóc trên cả chiếc giày, hãy thử ở một chỗ khuất và đợi da khô sau khi lau.</p>",
       "<ol><li>Tháo dây giày rồi phủi bụi trên thân giày bằng bàn chải lông ngựa mềm.</li><li>Dùng khăn cotton mềm thấm dung dịch làm sạch chuyên dụng rồi lau nhẹ theo vòng tròn.</li><li>Khi da đã khô, thoa một lớp kem dưỡng mỏng lên thân giày, chờ 15 phút rồi đánh bóng bằng khăn mềm.</li><li>Nếu muốn tạo độ bóng, thoa một lớp xi sáp mỏng ở mũi và gót giày, rồi chải nhẹ cho bóng.</li></ol>",
       "<h2>Dưỡng và đánh xi theo lượt mang</h2>",
+      "<p>Kem dưỡng giúp nuôi da, còn xi giúp bảo vệ bề mặt, nên mỗi sản phẩm có mốc kiểm tra riêng.</p>",
       "<p>Nếu mang giày thường xuyên, lấy khoảng 4–6 lần mang làm mốc tham khảo để dưỡng da. Với đôi giày ít mang, bạn có thể lấy khoảng 3–6 tháng làm mốc. Hãy dưỡng sớm hơn nếu bề mặt da đã khô khi sờ vào.</p>",
       "<p>Với kem xi, khoảng 4–8 lần mang là mốc để xem màu da có cần làm mới. Nếu thường xuyên đi đôi đó, bạn cũng có thể kiểm tra màu da khoảng mỗi tháng. Khi màu đã nhạt, dùng một lớp kem xi mỏng để làm mới màu da.</p>",
       "<h2>Giày ướt cần hong tự nhiên</h2>",
@@ -340,8 +341,8 @@ export const ARTICLES_DEC_03 = [
       "<ol><li>Trên Android, mở Cửa hàng Play và chạm vào ảnh hồ sơ.</li><li>Vào Cài đặt → Tùy chọn ưu tiên về mạng → Tự động cập nhật ứng dụng.</li><li>Chọn Không tự động cập nhật ứng dụng để tắt. Chọn Chỉ qua Wi-Fi để máy cập nhật khi có Wi-Fi.</li></ol>",
       "<p>Để chỉnh riêng một ứng dụng trên Android, chạm ảnh hồ sơ trong Cửa hàng Play và mở Quản lý ứng dụng và thiết bị. Trong thẻ Quản lý, mở ứng dụng cần chỉnh. Chạm nút ba chấm rồi bật hoặc tắt mục cập nhật tự động.</p>",
       "<h2>Cập nhật thủ công sau khi tắt</h2>",
-      "<p>Sau khi tắt tự động cập nhật, hãy chủ động kiểm tra bản mới trong cửa hàng. Google Play vẫn có thể cài một số bản vá bảo mật nghiêm trọng. Khi cửa hàng báo có bản mới, bạn có thể chọn lúc thuận tiện để cài. Hãy kiểm tra đều đặn, chẳng hạn mỗi tuần, để giảm thời gian chờ nhận bản vá bảo mật.</p>",
-      "<p>Trên Android, các bản vá bảo mật hệ thống được xử lý riêng với bản cập nhật ứng dụng trong Cửa hàng Play. Tắt cập nhật tự động trong cửa hàng vẫn cho phép điện thoại nhận các bản vá hệ thống.</p>",
+      "<p>Trên Android, bản cập nhật hệ thống Google Play (Project Mainline) được tải tự động và cần khởi động lại thiết bị để cài đặt. Các bản này chỉ cập nhật những mô-đun lõi do Google quản lý và hoạt động riêng với tính năng tự động cập nhật ứng dụng.</p>",
+      "<p>Sau khi tắt tự động cập nhật ứng dụng, bạn có thể chọn lúc thuận tiện để cài bản mới. Hãy mở cửa hàng để kiểm tra bản mới mỗi tuần.</p>",
       "<h2>Bắt đầu với lý do muốn tắt</h2>",
       "<p>Nếu thiếu chỗ cho bản cập nhật, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=don-bo-nho-dien-thoai\">dọn bộ nhớ điện thoại</a> trước. Nếu điều làm bạn phiền là các thông báo hiện lên, xem cách <a href=\"/bai-viet/bai-viet.html?bai=tat-thong-bao-dien-thoai\">tắt thông báo điện thoại</a> để chỉnh những ứng dụng hay làm gián đoạn bạn.</p>"
     ]
