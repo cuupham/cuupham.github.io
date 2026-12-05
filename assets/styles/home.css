@@ -106,21 +106,21 @@
 
 /* Dark gate colors and scrim also follow the system theme unless light is explicit. */
 [data-theme="dark"] .welcome {
-  --welcome-scrim: linear-gradient(90deg, rgba(8,15,28,.92) 0%, rgba(8,15,28,.85) 40%, rgba(8,15,28,.35) 55%, rgba(8,15,28,0) 68%);
-  --welcome-ink: #e8eef7;
-  --welcome-heading: #f5f7fb;
+  --welcome-scrim: linear-gradient(90deg, rgba(12,12,12,.92) 0%, rgba(12,12,12,.85) 40%, rgba(12,12,12,.35) 55%, rgba(12,12,12,0) 68%);
+  --welcome-ink: #f5f4f0;
+  --welcome-heading: #f5f4f0;
   --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
   --welcome-button-shadow: 0 0 0 1px rgba(255,255,255,.45), 0 8px 24px rgba(6,12,24,.35);
-  background: #0e1626;
+  background: #141414;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .welcome {
-    --welcome-scrim: linear-gradient(90deg, rgba(8,15,28,.92) 0%, rgba(8,15,28,.85) 40%, rgba(8,15,28,.35) 55%, rgba(8,15,28,0) 68%);
-    --welcome-ink: #e8eef7;
-    --welcome-heading: #f5f7fb;
+    --welcome-scrim: linear-gradient(90deg, rgba(12,12,12,.92) 0%, rgba(12,12,12,.85) 40%, rgba(12,12,12,.35) 55%, rgba(12,12,12,0) 68%);
+    --welcome-ink: #f5f4f0;
+    --welcome-heading: #f5f4f0;
     --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
     --welcome-button-shadow: 0 0 0 1px rgba(255,255,255,.45), 0 8px 24px rgba(6,12,24,.35);
-    background: #0e1626;
+    background: #141414;
   }
 }
 .welcome-art::after {
