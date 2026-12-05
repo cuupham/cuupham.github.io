@@ -10,7 +10,7 @@ export const ARTICLES_DEC_02 = [
     "slug": "bai-viet-don-bo-nho-dam-may",
     "href": "/bai-viet/bai-viet.html?bai=don-bo-nho-dam-may",
     "body": [
-      "<p>Để dọn bộ nhớ đám mây, hãy xem nhóm dữ liệu nào chiếm nhiều chỗ nhất rồi bắt đầu từ đó. Tệp lớn đã có bản thay thế là điểm dễ bắt đầu. Với ảnh gốc và tài liệu còn cần, hãy tải một bản ra ngoài thư mục đồng bộ trước khi xóa.</p>",
+      "<p>Để dọn bộ nhớ đám mây, hãy xem nhóm dữ liệu nào chiếm nhiều chỗ nhất rồi bắt đầu từ đó. Ưu tiên tệp lớn đã có bản thay thế. Với ảnh gốc và tài liệu còn cần, hãy tải một bản ra ngoài thư mục đồng bộ trước khi xóa.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, góc nhìn từ trên bàn làm việc có laptop hiển thị thanh dung lượng đám mây theo nhóm ảnh, tệp và bản sao lưu, cạnh một ổ cứng rời, không chữ và không logo\"><figcaption>Xem nhóm nào chiếm nhiều chỗ trước khi dọn.</figcaption></figure>",
       "<h2>Dung lượng nằm ở đâu?</h2>",
       "<p>Mở trình quản lý dung lượng Google One để xem phần đã dùng theo dịch vụ. Trong Google Drive, mục Bộ nhớ xếp tệp từ lớn đến nhỏ. Với iCloud trên iPhone, vào Cài đặt, chạm tên bạn rồi chọn iCloud để xem dung lượng và mục Đề xuất cho bạn nếu có.</p>",
@@ -38,7 +38,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Chọn phim hoạt hình theo độ tuổi và những cảnh dễ làm con sợ, rồi chọn thời lượng vừa sức. Cho con chọn giữa hai phim đã lọc để cả nhà đều có tiếng nói. Ngồi xem cùng con và hỏi về một cảnh con còn nhớ khi phim kết thúc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, nhìn từ sau ghế sofa, hai người lớn và hai trẻ cùng xem cảnh hoạt hình một chú thỏ chèo thuyền trên hồ, ánh đèn phòng ấm, không chữ và không logo\"><figcaption>Cả nhà cùng xem một bộ phim hoạt hình.</figcaption></figure>",
       "<h2>Độ tuổi và cảnh dễ sợ</h2>",
-      "<p>Xem nhãn độ tuổi trước, rồi đọc phần mô tả nội dung để biết phim có cảnh nào con dễ sợ. Common Sense Media gợi ý cân nhắc cả tính khí và sở thích của từng trẻ. Cùng một cảnh rượt đuổi, có trẻ thấy vui, có trẻ lại muốn dừng.</p>",
+      "<p>Xem nhãn độ tuổi trước, rồi đọc phần mô tả nội dung để biết phim có cảnh nào con dễ sợ. Common Sense Media gợi ý cân nhắc cả tính khí và sở thích của từng trẻ. Có trẻ thấy cảnh rượt đuổi vui. Có trẻ xem cùng cảnh ấy lại muốn dừng.</p>",
       "<ul><li>Đọc kỹ mô tả nếu con từng sợ tiếng động lớn hoặc cảnh lạc người thân.</li><li>Ưu tiên cốt truyện mà con có thể hiểu nhân vật đang muốn làm gì.</li><li>Chọn chủ đề cả nhà đều muốn xem, chẳng hạn hành trình tìm đường về nhà.</li></ul>",
       "<h2>Thời lượng vừa sức con</h2>",
       "<p>So thời lượng ghi trên phim với khoảng thời gian con thường còn hứng thú theo dõi một câu chuyện. Common Sense Media gợi ý thử phim dài hơn khi con đã theo dõi được lâu hơn. Nếu con hay muốn đổi hoạt động giữa chừng, hãy chọn phim ngắn hơn cho buổi này.</p>",
@@ -169,7 +169,7 @@ export const ARTICLES_DEC_02 = [
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một người mặc áo khoác dạ màu nâu dài trên gối bên ngoài áo len mỏng màu kem, hai tay đưa nhẹ ra trước để thử độ rộng vai, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Thử cử động vai khi mặc áo dạ ngoài lớp len mỏng.</figcaption></figure>",
       "<h2>Định lượng vải và thành phần</h2>",
       "<p>Nếu cửa hàng ghi g/m², con số đó cho biết một mét vuông vải nặng bao nhiêu. Khi hai mẫu dùng cùng đơn vị, bạn có thể so độ nặng của vải. Kiểu dệt ảnh hưởng đến độ ấm, còn lớp lót và chiều dài vạt góp phần vào trọng lượng cả áo.</p>",
-      "<p>Đọc tỷ lệ từng sợi ở mục thành phần vải ngoài trên nhãn áo. Sau đó, sờ mặt vải để so độ mềm và mặc thử để xem vạt áo rủ theo người hay giữ dáng đứng như bạn muốn.</p>",
+      "<p>Đọc mục thành phần vải ngoài trên nhãn áo. Xem tỷ lệ của từng loại sợi. Sau đó, sờ mặt vải để so độ mềm và mặc thử để xem vạt áo rủ theo người hay giữ dáng đứng như bạn muốn.</p>",
       "<ul><li>Dạ len nguyên chất là lựa chọn đáng thử nếu bạn thích dáng đứng, nhất là với vải dệt dày.</li><li>Len pha cashmere thường mềm và rủ hơn. Cashmere nguyên chất cho cảm giác nhẹ, mềm nhưng cần chú ý chỗ hay cọ xát.</li><li>Dạ pha polyester có thể giữ dáng tốt. Hãy thử từng mẫu vì tỷ lệ sợi pha và cấu trúc vải thay đổi theo áo.</li></ul>",
       "<h2>Vai vừa khi mặc thêm lớp</h2>",
       "<p>Mang theo chiếc áo len mỏng hoặc áo vest bạn mặc nhiều nhất để thử cùng. Với áo dạ có đường ráp vai rõ, đường may nên nằm gần mép vai. Khi cài khuy, thử đưa tay ra trước như lúc với tay lấy đồ để xem lưng áo có bị căng.</p>",
@@ -559,7 +559,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Nếu có sơ đồ ở lối vào, hãy chọn phòng có chủ đề khiến bạn tò mò nhất. Bạn có thể dành khoảng 45 phút cho lần đầu, kể cả lúc nghỉ. Coi đó là khoảng thời gian để sắp xếp buổi đi và điều chỉnh theo sức mình.</p>",
       "<p>Khi vào phòng, đi một vòng ngắn để biết có gì rồi dừng ở một tác phẩm thu hút bạn. Có thể đó là bức ảnh làm bạn nhớ một nơi quen. Nếu vẫn muốn nhìn thêm, cứ ở lại với tác phẩm đó trước khi đi tiếp.</p>",
       "<h2>Nhìn kỹ rồi đọc nhãn</h2>",
-      "<p>Hãy thử dành vài phút cho tác phẩm đầu tiên bạn chọn. Với một bức tranh, bạn có thể đứng lùi để nhìn toàn cảnh rồi đổi góc nếu ánh đèn làm lóa. Đọc nhãn khi bạn có một câu hỏi cụ thể về thứ đang nhìn.</p>",
+      "<p>Dành vài phút cho tác phẩm bạn chọn đầu tiên. Với một bức tranh, bạn có thể đứng lùi để nhìn toàn cảnh rồi đổi góc nếu ánh đèn làm lóa. Đọc nhãn khi bạn có một câu hỏi cụ thể về thứ đang nhìn.</p>",
       "<ol><li>Để ý mắt bạn dừng ở đâu đầu tiên.</li><li>Đọc tên tác phẩm và tìm trên nhãn thông tin giúp trả lời điều bạn thắc mắc.</li><li>Nhìn lại tác phẩm để xem chi tiết nào rõ hơn sau khi đọc.</li></ol>",
       "<h2>Nghe thuyết minh theo tác phẩm</h2>",
       "<p>Nếu có thuyết minh, hãy thử một đoạn ở tác phẩm bạn muốn hiểu thêm. Tùy nơi, bạn có thể quét mã QR hoặc nhập số ghi trên nhãn. Dùng tai nghe và thử nhìn lại chi tiết vừa được nhắc đến trước khi chuyển sang tác phẩm khác.</p>",
@@ -1057,7 +1057,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Chọn sạc dự phòng nhỏ nhất đủ bù pin cho điện thoại đến lần cắm ổ điện tiếp theo. Nếu thường phải sạc nhiều thiết bị, hãy so cả dung lượng lẫn khối lượng của từng mẫu. Muốn sạc nhanh, hãy đối chiếu công suất đầu ra và chuẩn sạc với điện thoại.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, hai cục sạc dự phòng khác kích thước đặt cạnh điện thoại, cục nhỏ nối với điện thoại bằng dây USB-C ngắn, cạnh đó là túi đeo mở khóa, không chữ và không logo\"><figcaption>Hai cỡ sạc dự phòng đặt cạnh điện thoại và dây sạc.</figcaption></figure>",
       "<h2>Dung lượng và khối lượng</h2>",
-      "<p>Số mAh in lớn thường là dung lượng của pin bên trong. Chẳng hạn, Xiaomi công bố một mẫu 10.000 mAh ở 3,7 V có dung lượng đầu ra 5.500 mAh khi xả ở 5 V và 3 A. Hai số đo ở điện áp khác nhau, và quá trình chuyển đổi còn hao hụt năng lượng.</p>",
+      "<p>Số mAh in lớn thường chỉ dung lượng pin bên trong. Chẳng hạn, Xiaomi công bố một mẫu 10.000 mAh ở 3,7 V có dung lượng đầu ra 5.500 mAh khi xả ở 5 V và 3 A. Hai số đo ở điện áp khác nhau, và quá trình chuyển đổi còn hao hụt năng lượng.</p>",
       "<p>Để ước lượng số lần sạc, hãy tìm kết quả thử với đúng mẫu điện thoại của bạn. Nếu chỉ cần bù pin trên đường về, ưu tiên mẫu nhẹ và vừa túi. Nếu thường xa ổ điện cả ngày, so lượng pin bù thêm với số gam phải mang mỗi ngày.</p>",
       "<h2>Công suất và dây sạc</h2>",
       "<p>Xem mục đầu ra của đúng cổng bạn sẽ dùng, rồi đối chiếu với thông số sạc của điện thoại. Nếu máy cần USB Power Delivery với PPS để đạt mức sạc nhanh mong muốn, hãy tìm PPS trong thông số của cổng. Chọn dây đúng đầu cắm và chịu được mức dòng mà chế độ sạc đó yêu cầu.</p>",
@@ -1121,7 +1121,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Cất áo sạch và khô</h2>",
       "<p>Gấp áo đặt trên kệ để vai áo giữ dáng. Khi cất qua mùa, cho áo đã sạch và khô hẳn vào hộp kín có nắp. Cách này giúp hạn chế bướm đêm tiếp cận và đẻ trứng trên áo, vì ấu trùng của chúng có thể ăn sợi len.</p>",
       "<h2>Mặc thử trước khi mua</h2>",
-      "<p>Nếu hai chiếc đều mềm khi thử, chọn chiếc có cổ và bo tay ít cọ nhất khi bạn cử động và có cách giặt phù hợp với thói quen ở nhà. Khi đã tìm được áo len vừa ý, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">phối thêm lớp ngoài cho ngày lạnh</a>.</p>"
+      "<p>Nếu hai chiếc đều mềm khi thử, hãy chọn chiếc có cổ và bo tay ít cọ nhất khi bạn cử động. Nhớ xem cách giặt có phù hợp với thói quen ở nhà không. Khi đã tìm được áo len vừa ý, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=tu-do-mua-lanh\">phối thêm lớp ngoài cho ngày lạnh</a>.</p>"
     ]
   },
   {
@@ -1351,7 +1351,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Chống ồn chủ động giúp giảm tiếng nền như tiếng tàu chạy đều. Chế độ xuyên âm đưa tiếng bên ngoài vào tai nghe, hữu ích khi cần nghe thông báo trên xe. Hãy chọn tính năng theo nơi bạn dùng tai nghe thường xuyên nhất.</p>",
       "<ul><li>Đi lại: thử chuyển giữa chống ồn và xuyên âm để xem thao tác có thuận tay khi đang đeo.</li><li>Họp: thử gọi trên laptop và nhờ người nghe nhận xét độ rõ của giọng. Nếu tai nghe hỗ trợ Bluetooth multipoint, hãy thử kết nối đồng thời với laptop và điện thoại để xem tai nghe chuyển qua lại giữa cuộc họp và cuộc gọi thế nào.</li><li>Tập luyện: thử đi nhanh để xem tai nghe có lỏng. IPX4 là mức chịu nước bắn, nên kiểm tra riêng khả năng chịu nước của hộp.</li></ul>",
       "<h2>Kiểm tra trước khi mua</h2>",
-      "<p>Mang theo điện thoại để thử ghép nối và kiểm tra ứng dụng của hãng trên máy bạn. Nếu tai nghe mới chỉ đeo thử được vài phút, hãy hỏi cửa hàng về điều kiện đổi trả sau khi mở hộp để biết mình có thể thử thêm ở nhà hay không.</p>",
+      "<p>Mang theo điện thoại để thử ghép nối và kiểm tra ứng dụng của hãng trên máy bạn. Nếu mới chỉ đeo thử tai nghe được vài phút, hãy hỏi cửa hàng về điều kiện đổi trả sau khi mở hộp. Qua đó, bạn biết mình có thể thử thêm ở nhà hay không.</p>",
       "<h2>Chọn đôi hợp tai</h2>",
       "<p>Khi hai mẫu đều nghe vừa ý, chọn đôi đeo lâu vẫn êm và đủ pin cho một buổi dùng của bạn. Nếu đang cân nhắc thêm thiết bị cho bàn làm việc, bạn có thể tìm các hướng dẫn khác trong <a href=\"/bai-viet/\">mục Bài viết Tobirift</a>.</p>"
     ]
@@ -1433,7 +1433,8 @@ export const ARTICLES_DEC_02 = [
       "<p>Cuộn bánh mì nguyên cám với bơ đậu phộng và chuối nếu cần món dễ mang theo. Nếu thích ăn mặn, kẹp trứng và rau vào bánh mì.</p>",
       "<h2>Chuẩn bị từ tối hôm trước</h2>",
       "<p>Với yến mạch ngâm qua đêm, trộn yến mạch với sữa chua và hạt chia trong lọ có nắp rồi cất lạnh. Sáng hôm sau, thêm trái cây trước khi ăn hoặc đậy nắp mang đi. Cách này giúp bạn bỏ qua bước nấu vào buổi sáng.</p>",
-      "<p>Luộc trứng từ tối rồi cất trong tủ lạnh. Sáng hôm sau mới bóc vỏ và kẹp bánh. Nếu chưa ăn ngay, giữ bánh kẹp trứng và sữa chua trong túi giữ lạnh cho đến khi có thể cho vào tủ lạnh. Khi có thời gian chuẩn bị trước, bạn cũng có thể nướng trứng trong khuôn muffin. <a href=\"https://www.nutrister.com/guides/healthy-breakfast-ideas/\">Gợi ý chuẩn bị bữa sáng từ trước của Nutrister</a>.</p>",
+      "<p>Luộc trứng từ tối rồi cất trong tủ lạnh. Sáng hôm sau mới bóc vỏ và kẹp bánh. Nếu chưa ăn ngay, giữ bánh kẹp trứng và sữa chua trong túi giữ lạnh cho đến khi có thể cho vào tủ lạnh.</p>",
+      "<p>Khi có thời gian chuẩn bị trước, bạn cũng có thể nướng trứng trong khuôn muffin. <a href=\"https://www.nutrister.com/guides/healthy-breakfast-ideas/\">Gợi ý chuẩn bị bữa sáng từ trước của Nutrister</a>.</p>",
       "<h2>Chọn bữa sáng cho ngày mai</h2>",
       "<p>Tối nay, chọn một món theo nguyên liệu đang có và chuẩn bị phần mất thời gian nhất. Nếu khâu chọn quần áo cũng làm bạn chậm ra cửa, thử <a href=\"/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut\">cách phối đồ đi làm trong 5 phút</a> để chọn sẵn một bộ.</p>"
     ]
@@ -1653,7 +1654,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Để đọc manga trên điện thoại đỡ mỏi mắt, hãy phóng to ô thoại đến khi đọc rõ ở khoảng cách thoải mái. Chỉnh độ sáng theo ánh sáng trong phòng và đặt nhắc nghỉ mắt trước khi mở chương dài.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Editorial illustration of a reader seated upright beside a softly lit lamp, holding a phone with both hands and enlarging one panel of an original black-and-white manga page. Show the panel with a blank speech bubble, the reader’s supported elbows, and no logos or text.\"><figcaption>Phóng to khung manga dưới ánh đèn dịu.</figcaption></figure>",
       "<h2>Ánh sáng vừa với căn phòng</h2>",
-      "<p>Nếu phòng tối, hãy bật một đèn dịu và đặt đèn lệch sang bên để tránh bóng đèn phản chiếu trên màn hình. Thư viện Đại học UCL khuyên chỉnh độ sáng màn hình theo ánh sáng xung quanh. Hãy mở trang truyện có nhiều nền trắng để thử mức sáng.</p>",
+      "<p>Nếu phòng tối, hãy bật một đèn dịu và đặt đèn lệch sang bên để tránh bóng đèn phản chiếu trên màn hình. Thư viện Đại học UCL khuyên chỉnh độ sáng màn hình theo ánh sáng xung quanh. Thử độ sáng bằng trang truyện có nhiều nền trắng.</p>",
       "<p>Chế độ tối đổi màu giao diện, còn Night Shift trên iPhone làm màu màn hình ấm hơn. Nếu ứng dụng có chế độ tối, hãy thử trên một trang có cả nét mảnh lẫn mảng đen. Giữ thiết lập cho phép bạn nhìn rõ cả chữ và nét vẽ.</p>",
       "<h2>Khung truyện đủ lớn để đọc</h2>",
       "<p>Khi ô thoại quá nhỏ, hãy phóng to khung truyện trước khi đưa máy sát mặt. Nếu lời thoại nằm trong ảnh, hãy dùng thao tác thu phóng của trình đọc nếu có. Sau khi đọc ô thoại, thu nhỏ lại để thấy khung kế tiếp nằm ở đâu.</p>",
@@ -1732,7 +1733,8 @@ export const ARTICLES_DEC_02 = [
     "slug": "bai-viet-phoi-do-di-lam-5-phut",
     "href": "/bai-viet/bai-viet.html?bai=phoi-do-di-lam-5-phut",
     "body": [
-      "<p>Chọn và treo sẵn cả bộ từ tối hôm trước. Sáng hôm sau, dành năm phút để mặc, mang giày và chỉnh trang. Giữ một bộ dự phòng đã thử cho ngày thời tiết đổi. Dùng một công thức quen với màu nền trung tính và một điểm nhấn. Sáng dậy, bạn chỉ việc mặc bộ đã chọn và chỉnh trang trước khi ra cửa.</p>",
+      "<p>Chọn một bộ theo công thức quen, với màu nền trung tính và một điểm nhấn, rồi treo sẵn từ tối hôm trước. Sáng hôm sau, dành năm phút để mặc bộ đã chọn, mang giày và chỉnh trang trước khi ra cửa.</p>",
+      "<p>Giữ một bộ dự phòng đã thử cho ngày thời tiết đổi.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa góc tủ gọn gàng dưới ánh đèn buổi tối, với sơ mi trắng ngà và quần xám treo cùng nhau, khăn xanh rêu trên móc và giày đen bên dưới\"><figcaption>Bộ đồ đi làm được treo sẵn từ tối.</figcaption></figure>",
       "<h2>Tủ đồ gọn, dễ phối</h2>",
       "<p>Bắt đầu bằng những món bạn đã có và hay mặc đi làm. Các hướng dẫn về tủ đồ tối giản đưa ra những khoảng khác nhau, trải từ 15 đến 40 món. Hãy lấy đó làm mốc tham khảo và chọn số món phù hợp với lịch giặt đồ của bạn.</p>",
@@ -1762,7 +1764,7 @@ export const ARTICLES_DEC_02 = [
     "slug": "bai-viet-doc-truyen-online-khong-ton-thoi-gian",
     "href": "/bai-viet/bai-viet.html?bai=doc-truyen-online-khong-ton-thoi-gian",
     "body": [
-      "<p>Muốn đọc truyện online mà vẫn còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương. Khi đến giờ, cứ nghỉ ở đoạn đang đọc dở. Dùng lại cùng trình duyệt và giữ dữ liệu trang để Tobirift mở lại chương đã lưu. Nếu bạn đổi cỡ chữ hoặc xoay màn hình, có thể phải cuộn nhẹ để tìm lại dòng đang đọc.</p>",
+      "<p>Để còn thời gian cho phần còn lại của buổi tối, hãy đặt giờ dừng trước khi mở chương và nghỉ ngay ở đoạn đang đọc khi đến giờ. Dùng lại cùng trình duyệt và giữ dữ liệu trang để Tobirift mở lại chương đã lưu. Nếu bạn đổi cỡ chữ hoặc xoay màn hình, có thể phải cuộn nhẹ để tìm lại dòng đang đọc.</p>",
       "<p>Khi chuông reo, hãy dừng sau đoạn đang đọc.</p>",
       "<h2>Giờ đọc có điểm dừng</h2>",
       "<p>Hãy thử dành 20 phút sau bữa tối và đặt hẹn giờ trước khi mở truyện. Nếu tối nay còn việc, chọn một khoảng ngắn hơn. Hẹn giờ giúp bạn chốt trước lúc nghỉ, kể cả khi chưa biết chương đang đọc dài đến đâu.</p>",
@@ -1818,7 +1820,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ khuyến nghị người từ 18 đến 60 tuổi ngủ ít nhất 7 giờ. Dịch vụ Y tế Quốc gia Anh đưa ra khoảng 7–9 giờ cho người lớn. Nhu cầu mỗi người khác nhau, nên hãy để ý cả việc có hay thức giấc giữa đêm và sáng dậy có tỉnh táo không.</p>",
       "<h2>Giờ ngủ và giờ thức</h2>",
       "<p>Bác sĩ Bệnh viện Đại học Y Dược TP.HCM khuyên giữ giờ ngủ cố định. Hãy thức dậy vào cùng một giờ mỗi ngày và chỉ lên giường khi thấy buồn ngủ.</p>",
-      "<p>Hãy chọn giờ lên giường theo giờ thức dậy để dành đủ thời gian ngủ. Trong một nghiên cứu quan sát tại Anh, nhóm bắt đầu ngủ từ 22 giờ đến trước 23 giờ có nguy cơ mắc bệnh tim mạch thấp hơn một số nhóm ngủ sớm hoặc muộn hơn.</p>",
+      "<p>Hãy chọn giờ lên giường theo giờ thức dậy để dành đủ thời gian ngủ.</p>",
       "<h2>Thói quen trước giờ ngủ</h2>",
       "<p>Dành ít nhất một giờ để thư giãn trước khi ngủ. Tắt màn hình ít nhất 30 phút trước giờ ngủ vì ánh sáng xanh có thể ức chế melatonin. Bạn có thể dùng khoảng thời gian đó để nghe nhạc nhẹ hoặc tập thở theo nhịp 4–7–8.</p>",
       "<ul><li>Tránh đồ uống có cồn trong vòng 6 giờ trước khi ngủ, theo hướng dẫn y tế của Anh.</li><li>Nếu hay khó ngủ, thử dừng cà phê và trà có caffeine ít nhất 6 giờ trước giờ ngủ. Nếu định đi ngủ lúc 22 giờ, hãy uống tách cuối trước hoặc vào khoảng 16 giờ.</li><li>Tránh ăn quá no vào buổi tối và uống nhiều nước ngay trước giờ ngủ.</li><li>Thử tập 30 phút mỗi buổi, 3–5 buổi mỗi tuần. Ưu tiên tập vào buổi sáng hoặc buổi chiều.</li><li>Vận động đều vào ban ngày. Nếu đang bị mất ngủ, NHS gợi ý tránh tập thể dục trong 4 giờ trước khi lên giường.</li><li>Hạn chế ngủ ban ngày nếu bạn đang bị mất ngủ.</li></ul>",
@@ -1896,7 +1898,7 @@ export const ARTICLES_DEC_02 = [
       "<p>CapCut của ByteDance cũng xuất hiện trong ChatGPT dưới dạng tiện ích mở rộng, sau Kling AI. Người dùng có thể tạo clip rồi yêu cầu chỉnh sửa bằng lời nhắn ngay trong cuộc trò chuyện với ChatGPT.</p>",
       "<h2>Chip Vera Rubin lên AWS</h2>",
       "<p>AWS mở cung cấp Amazon EC2 P7-VeraRubin UltraServers dùng NVIDIA Vera Rubin NVL72. Theo AWS, mỗi UltraServer này có năng lực tính toán GPU gấp 2,3 lần P6e-GB300 UltraServers.</p>",
-      "<p>Vera Rubin phù hợp với mô hình hỗn hợp chuyên gia (MoE) có quy mô nghìn tỷ tham số. Hệ thống cũng phù hợp với tác vụ suy luận có ngữ cảnh dài.</p>",
+      "<p>Vera Rubin phù hợp với mô hình hỗn hợp chuyên gia (MoE) có quy mô nghìn tỷ tham số. Hệ thống cũng phù hợp để suy luận ngữ cảnh dài.</p>",
       "<h2>Android mở rộng tính năng</h2>",
       "<p>Google mở rộng Tap to Share ra ngoài dòng Pixel trong đợt cập nhật Android ngày 01/12/2026. Tính năng chia sẻ này sẽ sớm có trên điện thoại Samsung.</p>",
       "<ul><li>Tap to Share có thêm trên Xiaomi 17/18 Pro, dòng OPPO Find X10 và Motorola Signature 27.</li><li>Gemini trên Android Auto (Android 11 trở lên) nhận lệnh thoại để kiểm tra hoặc tóm tắt Gmail và đổi lịch sự kiện.</li><li>Gboard chuyển Ngôn ngữ ký hiệu Mỹ (ASL) thành văn bản trên một số máy Motorola, Samsung và Pixel chạy Android 17.</li></ul>",
@@ -1994,7 +1996,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Lật thẻ nhớ trên Tobirift giúp bạn luyện trí nhớ ngắn hạn và sự tập trung bằng cách tìm các cặp thẻ giống nhau. Hãy tập nhớ mỗi biểu tượng cùng vị trí của nó để lần sau có thể lật đúng ô.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Lật thẻ nhớ 4×4 nhìn từ trên xuống, một cặp Ngôi sao đã ghép đang ngửa và 14 thẻ còn lại đang úp\"><figcaption>Bàn 4×4 với một cặp Ngôi sao đã ghép.</figcaption></figure>",
       "<h2>Luật lật và ghép thẻ</h2>",
-      "<p>Chọn “Bắt đầu” để mở bàn 4×4 gồm 16 thẻ, chia thành 8 cặp. Bấm hoặc chạm vào từng thẻ để lật, mỗi lượt hai thẻ. Đồng hồ bắt đầu đếm giây từ lần lật đầu tiên và ván chơi không có giới hạn thời gian.</p>",
+      "<p>Chọn “Bắt đầu” để mở bàn 4×4 gồm 16 thẻ, chia thành 8 cặp. Bấm hoặc chạm vào từng thẻ để lật. Mỗi lượt lật hai thẻ. Đồng hồ bắt đầu đếm giây từ lần lật đầu tiên và ván chơi không có giới hạn thời gian.</p>",
       "<p>Mỗi lần lật đủ hai thẻ được tính là một lượt, dù hai hình có giống nhau hay không. Hai thẻ giống nhau sẽ nằm ngửa và không thể bấm lại. Nếu hai hình khác nhau, cả hai thẻ sẽ úp lại sau 700 mili giây.</p>",
       "<h2>Nhớ vị trí theo hàng</h2>",
       "<p>Hãy gắn hình trên thẻ với một vị trí cụ thể ngay khi lật. Ví dụ, nếu thấy Trái tim ở hàng hai, cột ba, hãy nhẩm cả hình lẫn vị trí. Khi gặp Trái tim lần nữa, bạn có một ô cụ thể để quay lại.</p>",
