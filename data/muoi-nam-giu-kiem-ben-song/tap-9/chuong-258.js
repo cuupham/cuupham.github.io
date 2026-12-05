@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy Lộc phủ mảnh vải lên món thử đã chắc. Trong rương, tờ nhận cũ vẫn kèm phần sửa; trên bàn, một việc mới có ngày giao. Ông chưa thoát khỏi câu hỏi ngoài cửa, nhưng ngày mai có thể bắt đầu bằng đo chân ghế, trước khi bắt đầu bằng tên một người kế vị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch258.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm năm mươi chín, Lộc chặn thanh gỗ bằng hai miếng kê, kéo nó khỏi mép bàn trước khi người khách ngồi thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch258-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ở mái thuê, Lộc dọn chỗ ngồi cho buổi làm hôm sau. Ông chưa có gỗ mới, chỉ còn ít vụn đủ thử một món nhỏ. Tờ nhận trở lại rương, lần này đi cùng biên ông tự sửa. Không có gì trên mặt giấy được tẩy đi để ông nhẹ lòng hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch253.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bốn mươi lăm, Lộc đưa tay chặn người đọc giữa câu 'việc trên đã thuận', ông viết những dòng ấy sau khi người nhận đã đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch253-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
