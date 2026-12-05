@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Ích cho biết thuyền còn đợi ba ngày, sau đó phải về đón người ở bến khác. Rạng nhận bản điều mời để đem cho chị, không bước lên cầu ván thử chỗ ngủ. Đội thuyền thu dây phụ khi mưa bụi tới. Một chỗ khô đang ở rất gần; lần đầu anh thấy hỏi được đường trở lại cũng cần nhiều can đảm như xin đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lâm Ích tới bến không dẫn lính, đưa giấy cử để được mời ngồi đối chiếu về tuyến lương.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối chiều, Tòng ra sân đọc thông báo buổi nghe tại Sậy trong quyền trạm, không đợi đủ chuyến thư mới cho người khai nói. Nơi trên vẫn phải nhận hồ sơ sau, việc giữ thân thích đã có quyết định riêng, không xét lại bằng đám đông. Rạng nghe xong, lần này hỏi ai được vào phòng và ai chỉ được nghe bản phát ngoài. Đò đã quay mũi; lời của họ cần một mái khác trước khi tìm được bến tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày hai trăm ba mươi lăm, người giữ đò thư đặt sào xuống mà không bước lên cầu, nước chảy ngang làm sào hụt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
