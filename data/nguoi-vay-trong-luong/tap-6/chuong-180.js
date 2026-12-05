@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều về, Kha đặt tờ địa chỉ Trầm dưới bìa trong, không cạnh máy hay giấy phép. Cậu viết Sen đã có chỗ khô cho các bản lưu, còn người giúp cháu tìm chúng sẽ không tới bữa hẹn nữa. Câu sau cậu để nguyên, không sửa cho bác đỡ buồn. Qua cửa, Miên gọi ăn trước khi canh nguội, giọng hôm nay đang đợi một lời đáp thật. Kha nói ra ngay, đứng dậy chậm và tới bàn. Cậu vẫn nhớ nơi từng sáng bằng một thứ đèn khác, nhưng cái ghế ở đây không cần phải trống để nỗi nhớ ấy được ở lại cùng mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều về, Kha đặt tờ địa chỉ Trầm dưới bìa trong, không cạnh máy hay giấy phép. Cậu viết Sen đã có chỗ khô cho các bản lưu, còn người giúp cháu tìm chúng sẽ không tới bữa hẹn nữa. Câu sau cậu để nguyên, không sửa cho bác đỡ buồn. Qua cửa, Miên gọi ăn trước khi canh nguội, giọng hôm nay đang đợi một lời đáp thật. Kha nói ra ngay, đứng dậy chậm và tới bàn. Cậu vẫn nhớ nơi từng sáng bằng một thứ đèn khác, nhưng cái ghế ở đây không cần phải trống để nỗi nhớ ấy được ở lại cùng mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

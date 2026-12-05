@@ -13,3 +13,18 @@ export const CHUONG = {
     "Cuối ngày, thư mời rời bàn theo hai chuyến khác nhau. Kha chưa ký cho Bãi Vành; cậu gửi Sen hỏi nơi nhà có muốn tham gia và chọn ai. Trong phòng còn chiếc ghế Hòe vừa đặt thêm cho người đọc chậm. Cậu thử ngồi, thấy chân ghế chênh trên viên gạch, nhờ người kê lại bằng miếng gỗ thường. Cuộc gặp chưa có lời nhận, chưa có minh ước. Nhưng nếu một người tới để từ chối, ít nhất họ sẽ có chỗ ngồi vững trước khi nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối ngày, thư mời rời bàn theo hai chuyến khác nhau. Kha chưa ký cho Bãi Vành; cậu gửi Sen hỏi nơi nhà có muốn tham gia và chọn ai. Trong phòng còn chiếc ghế Hòe vừa đặt thêm cho người đọc chậm. Cậu thử ngồi, thấy chân ghế chênh trên viên gạch, nhờ người kê lại bằng miếng gỗ thường. Cuộc gặp chưa có lời nhận, chưa có minh ước. Nhưng nếu một người tới để từ chối, ít nhất họ sẽ có chỗ ngồi vững trước khi nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

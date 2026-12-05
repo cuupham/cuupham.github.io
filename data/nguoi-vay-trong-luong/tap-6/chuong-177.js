@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm, Kha nhìn mảnh giấy tên Trầm, nghĩ tới chiếc tủ sẽ còn bị kiểm tiền sau ba tháng. Người mất không quay lại bảo mọi việc đã đủ. Người ở lại chỉ có thể nhận những quãng mình thật sự giữ được, báo phần chưa có nguồn và chừa giờ cho người khác ngủ. Cậu viết Sen về quỹ mới, cả nỗi vui lẫn phần còn thiếu, rồi ngừng bút đúng chỗ mệt. Ngoài mái, một trận gió nhẹ đi qua mà không có chuông khẩn, cậu nghe hết rồi mới tắt đèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, Kha nhìn mảnh giấy tên Trầm, nghĩ tới chiếc tủ sẽ còn bị kiểm tiền sau ba tháng. Người mất không quay lại bảo mọi việc đã đủ. Người ở lại chỉ có thể nhận những quãng mình thật sự giữ được, báo phần chưa có nguồn và chừa giờ cho người khác ngủ. Cậu viết Sen về quỹ mới, cả nỗi vui lẫn phần còn thiếu, rồi ngừng bút đúng chỗ mệt. Ngoài mái, một trận gió nhẹ đi qua mà không có chuông khẩn, cậu nghe hết rồi mới tắt đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

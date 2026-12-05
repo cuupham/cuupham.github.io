@@ -13,3 +13,18 @@ export const CHUONG = {
     "Bản kết buổi chỉ xác nhận đã tìm thấy các khoản cần đối chiếu, không tuyên bố cả ba bến bị thu trùng. Mỗi trang có cột ai đang giữ gốc, ai sẽ hỏi và ngày cần trả lời. Kha đọc bản mang ra hiên rồi ký phần mình đã xem. Trên đường về, bánh còn ấm trong khăn. Miên hỏi có tiếc không nghe hết. Cậu nói có, rồi nhờ cô kể đoạn Nhót sửa câu hỏi. Một cuộc họp có thể đáng tới ngay cả khi mình phải về trước lời cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bản kết buổi chỉ xác nhận đã tìm thấy các khoản cần đối chiếu, không tuyên bố cả ba bến bị thu trùng. Mỗi trang có cột ai đang giữ gốc, ai sẽ hỏi và ngày cần trả lời. Kha đọc bản mang ra hiên rồi ký phần mình đã xem. Trên đường về, bánh còn ấm trong khăn. Miên hỏi có tiếc không nghe hết. Cậu nói có, rồi nhờ cô kể đoạn Nhót sửa câu hỏi. Một cuộc họp có thể đáng tới ngay cả khi mình phải về trước lời cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
