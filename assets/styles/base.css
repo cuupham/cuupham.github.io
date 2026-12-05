@@ -459,3 +459,18 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
 .catalog-pagination a:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 #story-grid, .game-list, .article-list { scroll-margin-top: .5rem; }
 #story-grid:focus, .game-list:focus, .article-list:focus { outline: none; }
+
+/* Keep all four destinations in view at the 390px catalog/reader width. */
+@media (max-width: 47.99rem) {
+  .site-header { gap: .25rem; }
+  .site-header:not(:has(+ :is(.game-page, .games-page))) .wordmark { font-size: 0; gap: 0; }
+  .site-header .site-nav { gap: 0; }
+  .site-header .site-nav a { padding-inline: .5rem; font-size: .8125rem; }
+}
+.not-found-page { padding-block: var(--space-4) var(--space-5); }
+.not-found-panel { max-width: 60rem; margin-inline: auto; padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--story-card-line); border-radius: var(--story-card-radius); background: var(--surface); }
+.not-found-panel h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.25; }
+.not-found-panel p { max-width: var(--measure); color: var(--muted); }
+.recovery-links { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; list-style: none; padding: 0; margin: 1.5rem 0 0; }
+.recovery-links .card { padding: 1rem; border-radius: 1rem; font-weight: 700; }
+@media (max-width: 39.99rem) { .recovery-links { grid-template-columns: minmax(0,1fr); } }

@@ -366,3 +366,19 @@
   .chapter-number { flex-basis: 100%; }
 }
 .story-cover-img[hidden] { display: none; }
+
+/* Compact mobile entry: one recognition image, then the existing synopsis/actions. */
+.tap, .character-card, .timeline-list li, .relation-list li { border-radius: var(--story-card-radius); border-color: var(--story-card-line); }
+@media (max-width: 47.99rem) {
+  #story-content > .novel-artwork { display: none; }
+  .story-hero { grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; }
+  .story-hero-body { display: contents; }
+  .story-hero > .story-cover--lon { grid-column: 1; grid-row: 1 / span 2; width: 100%; align-self: start; }
+  .story-hero .back-link { grid-column: 2; margin: 0; align-self: start; }
+  .story-hero .page-head { grid-column: 2; margin: 0; }
+  .story-hero .page-head h1 { font-size: 1.5rem; }
+  .story-hero .story-intro, .story-hero .story-actions { grid-column: 1 / -1; margin: 0; }
+  .story-hero .story-intro p:last-child { margin-bottom: 0; }
+}
+
+.tap { overflow: hidden; }

@@ -44,6 +44,7 @@
   </style>
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
+  <script type="module" src="/src/pages/not-found.js"></script>
 </head>
 <body>
   <header class="site-header shell">
@@ -56,15 +57,16 @@
     </nav>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell">
-    <h1>Không tìm thấy trang</h1>
-    <p>Trang bạn tìm có thể đã được chuyển đi hoặc địa chỉ chưa đúng. Bạn có thể tiếp tục khám phá Tobirift ở các mục dưới đây.</p>
-    <ul>
-      <li><a href="/">Trang chủ</a></li>
-      <li><a href="/truyen/">Kho truyện</a></li>
-      <li><a href="/games/">Thư viện game</a></li>
-      <li><a href="/bai-viet/">Bài viết</a></li>
-    </ul>
+  <main class="shell not-found-page">
+    <section class="not-found-panel" aria-labelledby="not-found-title">
+      <h1 id="not-found-title">Không tìm thấy trang</h1>
+      <p>Trang bạn tìm có thể đã được chuyển đi hoặc địa chỉ chưa đúng. Bạn có thể tiếp tục khám phá Tobirift ở các mục dưới đây.</p>
+      <ul class="recovery-links">
+        <li><a class="card" href="/truyen/">Kho truyện</a></li>
+        <li><a class="card" href="/games/">Thư viện game</a></li>
+        <li><a class="card" href="/bai-viet/">Bài viết</a></li>
+      </ul>
+    </section>
   </main>
   <footer class="site-footer shell">
     <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>

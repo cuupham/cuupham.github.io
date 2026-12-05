@@ -241,3 +241,5 @@ html, body { background: var(--reader-bg) !important; }
 }
 
 #chapter-body .reader-technique { font-weight: 700; color: inherit; }
+
+.reader-tool { border-radius: var(--panel-radius); }
