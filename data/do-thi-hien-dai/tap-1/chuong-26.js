@@ -26,3 +26,18 @@ export const CHUONG = {
     'Tối trước ngày đầu ở chỗ mới, Vy soạn áo, tuyến đường và phần ăn sáng. Bạn vẫn hồi hộp, hỏi không biết mai người hướng dẫn có bận quá không. Mai Anh nói mai tới rồi hỏi, giờ có muốn tắt đèn lớn không. Vy gật. Quạt quay êm qua góc bàn có chậu cây còn chưa tìm được chiếc đĩa kê vừa. Trên cửa vẫn có hai chiếc chìa khóa. Ngày mai mỗi người đi một đường, rồi nếu thuận sẽ lại về kể cho nhau nghe, không cần biết trước câu chuyện phải vui hay buồn.'
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vy xuất hiện với một chậu cây nhỏ đồng nghiệp tặng, đất hơi rơi ra thành túi. Hai đứa lót giấy báo dưới chậu, đặt cạnh cửa sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     'Cô gửi lại ảnh bát ăn sáng cho mẹ rồi đi làm. Trời chưa hẳn hết mưa, cô mang áo mưa trong cốp như thường, không lấy một buổi sáng khô làm lời đảm bảo cho cả mùa. Nhưng ở quê, mẹ có căn bếp đã được sửa và biết phải gọi ai nếu cần. Ở thành phố, cô có đủ phần tiền để tiếp tục tháng tới. Mai Anh cài quai mũ, nghe tiếng xe khởi động đều, thấy con đường trước mắt vừa với một buổi sáng, không còn bắt mình trả lời hết mọi ngày mưa sẽ tới.'
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, mẹ gọi hình ảnh sau khi đã dọn. Căn bếp hiện lên không mới hoàn toàn, phần tường vừa làm sáng hơn bên cạnh, mẹ đưa máy ra phía nồi canh, lớp hơi làm hình mờ đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

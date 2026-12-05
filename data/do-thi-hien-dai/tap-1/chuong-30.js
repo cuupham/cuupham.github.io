@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài cửa sổ, mưa nhỏ xuống chiếc đĩa kê dưới chậu cây. Mai Anh kéo ghế ngồi cạnh bạn, uống hết cốc nước còn mát. Ở quê mẹ đã có căn bếp để nấu, khoản nợ còn ngày trả; sáng thứ hai cô có bàn làm việc và những người cùng nhận phần việc của mình. Trong thành phố này, có người vui khi cô tới, biết cô sẽ về, biết nói một giờ hẹn rõ ràng. Cô cũng muốn làm người ấy cho anh. Tối nay, hai người đã ăn hết một bữa cơm còn nóng. Mai Anh tắt đèn bàn khi Vy gấp sách, rồi nằm xuống, để ngày đã trọn được yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lúc ra lấy xe, Mai Anh thấy trời hửng ở một khoảng hẹp sau dãy nhà. Cô chưa muốn về ngay, nói muốn đứng thêm vài phút dưới tán cây. Cô nghiêng lại gần, hỏi có thể hôn anh không. Khang đáp có, khẽ cười trước khi cô chạm môi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
