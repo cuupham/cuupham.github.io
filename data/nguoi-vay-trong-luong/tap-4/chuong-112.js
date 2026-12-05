@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đêm, cậu vá bọc vòng Vực cho bằng vài mũi chỉ vụng. Tay trái vẫn run, phải nhờ người trọ xâu kim. Ngoài bến có thuyền xuống chậm vì tải giàn nặng. Kha đặt bọc đã vá cạnh hộp chuẩn, chờ bản tin sáng thay vì tự đi tìm một cửa xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, cậu vá bọc vòng Vực cho bằng vài mũi chỉ vụng. Tay trái vẫn run, phải nhờ người trọ xâu kim. Ngoài bến có thuyền xuống chậm vì tải giàn nặng. Kha đặt bọc đã vá cạnh hộp chuẩn, chờ bản tin sáng thay vì tự đi tìm một cửa xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
