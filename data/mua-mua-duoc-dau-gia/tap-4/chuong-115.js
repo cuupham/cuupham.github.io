@@ -9,7 +9,7 @@ export const CHUONG = {
     "Người phụ tới theo buổi đã hẹn hôm nay, hỏi bác có ngủ muộn không.",
     "“Tôi dừng rồi. Đây là phần hôm qua tôi không làm hết.”",
     "“Tôi làm chỗ này trước nhé?”",
-    "“Mình xem phần hôm nay đã nhận đã. Tôi không tự thêm nó vào công của anh.”",
+    "“Mình xem phần hôm nay đã nhận đã. Tôi không tự thêm nó vào công của cô.”",
     "Hai người đối lại việc. Hà Lâm tự giữ phần còn dở, người phụ bắt đầu phần đã chốt cho ca hiện tại. Ông không đổi giờ kết thúc, cũng không làm như buổi về sớm hôm qua là một món công người ấy còn nợ.",
     "Khi ngồi xuống, ông thấy hổ thẹn vì phải để người kia nhìn một rổ chưa xong. Chẳng ai trách ông. Chính sự bình thường ấy khiến ông nhớ có những việc mình đang làm gấp chỉ để khỏi phải nói rằng tay mình có hạn.",
     "Tới quãng nghỉ, ông hỏi về một buổi ngắn nữa vào ngày thứ chín mươi tư. Ông muốn lần này chốt ít việc ngay từ đầu, thay vì để nguyên phần thêm rồi tự gánh trong tối.",
