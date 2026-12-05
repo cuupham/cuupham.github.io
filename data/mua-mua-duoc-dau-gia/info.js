@@ -77,6 +77,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 20–21, chương 31–35",
       "suKien": "Xét quyền sửa rãnh, xác nhận cửa ra theo phép riêng; chuyến thuốc gấp được chia hộp niêm và gánh qua lối cao đã duyệt. Cha giữ lịch hái, nhóm sửa dùng lối khác có công. Lấy cành mặt từng phần theo phương án giới hạn, dừng khi mép đất nhận nước bong bùn; chưa mở xe hay rải mưa."
+    },
+    {
+      "moc": "Ngày 22–24, chương 36–40",
+      "suKien": "Xác nhận dòng qua khe mới chạm mép đất mềm, dừng dọn tiếp và giữ đường xe đóng. Phân lượt ba ngày hết hạn; hai bên nhận một khung quan sát riêng, Tây không nhận vận hành, Đông bỏ ứng viên khi thiếu ẩm. Trả một phần nước vay bằng chuyến có nguồn riêng, giữ số dư. Bàn giao phần lấy cành và công dừng; bên quản bờ nhận khảo sát riêng, chưa cho đào hay đặt vật liệu."
     }
   ],
   "quanHe": [
@@ -407,6 +411,36 @@ export const STORY_INFO = {
         "id": "chuong-35",
         "soChuong": 35,
         "tieuDe": "Một khay cành được lấy lên",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Mép đất sau dòng nước nhỏ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Không có lượt để dành",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Nước trả về chưa đầy bể",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Dải sáng giữa hai phần mây",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Phần nước đã đi qua",
         "arc": "arc-02"
       }
     ]
