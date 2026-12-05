@@ -1393,6 +1393,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Algoriddim phát hành djay Pro 6 cho Mac và Windows ngày 01/12. TrackSense phân tích cấu trúc bài hát ngay trên máy và dùng màu để đánh dấu từng đoạn trên dạng sóng. Khi chuẩn bị chuyển bài, DJ có thể nhìn để biết đoạn điệp khúc sắp tới ở đâu.</p>",
       "<ul><li>Magic Cue Points tự đặt điểm đánh dấu tại các đoạn quan trọng.</li><li>Phrase Sync căn các câu nhạc của hai bài để chuyển đoạn đúng chỗ.</li><li>Automix 2.0 xếp các bài hợp nhau rồi tự chuyển bài theo cấu trúc nhạc.</li></ul>",
       "<h2>Đọc thêm tin công nghệ</h2>",
+      "<p>Nếu bạn dựng phim, mục Clipstral cho thấy cách tìm cảnh trong kho tư liệu bằng mô tả nội dung.</p>",
       "<p>Trong <a href=\"/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12\">bản tin công nghệ kỳ trước</a>, bạn có thể đọc về trí nhớ cho robot và số liệu mới trong Google Search Console. Các kỳ khác nằm trong <a href=\"/bai-viet/\">mục Bài viết Tobirift</a>.</p>"
     ]
   },
@@ -1599,6 +1600,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Ngày 1/12, Google giới thiệu Favorites, gộp nguồn ưu tiên trên Search với các trang đã theo dõi trên Discover. Các lựa chọn trước đó tự động chuyển sang Favorites. Một nguồn đã chọn có thể xuất hiện ở Tin bài hàng đầu, trong các tính năng AI của Search và trên Discover. <a href=\"https://blog.google/products-and-platforms/products/search/discovery-updates-insights/\">Thông báo của Google</a>.</p>",
       "<p>Google cũng bổ sung dữ liệu cho chủ trang trong Search Console. Báo cáo hiển thị lượt nhấp và tỷ lệ nhấp cùng số lần hiển thị của các tính năng AI trong Search, gồm AI Overviews và AI Mode. Chủ trang có thể dùng các chỉ số đó để xem người đọc có mở liên kết từ kết quả AI hay không.</p>",
       "<h2>Đọc thêm trên Tobirift</h2>",
+      "<p>Nếu bạn thường đọc tin trên Google, mục Favorites giúp bạn biết các nguồn đã theo dõi được gom về đâu.</p>",
       "<p>Nếu quan tâm đến tác động của AI với nội dung trên mạng, bạn có thể đọc bài <a href=\"/bai-viet/bai-viet.html?bai=ai-doi-cach-doc-va-viet\">AI đổi cách đọc và viết</a>. Các chủ đề khác có trong <a href=\"/bai-viet/\">mục Bài viết Tobirift</a>.</p>"
     ]
   },
@@ -1823,7 +1825,7 @@ export const ARTICLES_DEC_02 = [
       "<ul><li>Bát Tràng dùng lò ga hoặc lò điện để đáp ứng nhu cầu sản xuất.</li><li>Thợ trẻ Phù Lãng đưa kỹ thuật của làng vào tranh gốm và đồ trang trí.</li><li>Ở Bàu Trúc, các bà mẹ dạy con gái cách làm gốm bằng tay.</li></ul>",
       "<p>Mẫu mã mới giúp người thợ tìm thêm người mua. Việc truyền nghề trong gia đình giữ lại những thao tác phải học bằng tay, như lực vuốt đủ nhẹ để thành bình đang mềm vẫn đứng vững.</p>",
       "<h2>Dấu tay trên đồ gốm</h2>",
-      "<p>Lần tới khi cầm một chiếc bình, hãy nhìn kỹ chỗ người thợ sửa miệng hoặc nơi màu nung đổi sắc. Bạn có thể tìm thêm những ghi chép văn hóa trong <a href=\"/bai-viet/\">kho bài viết Tobirift</a>.</p>"
+      "<p>Lần tới khi cầm một chiếc bình, hãy nhìn kỹ chỗ người thợ sửa miệng hoặc nơi màu nung đổi sắc. Bạn có thể tìm thêm những ghi chép văn hóa trong <a href=\"/bai-viet/\">kho bài viết Tobirift</a>. Bạn có thể bắt đầu với một chiếc bình hoa lam Chu Đậu và quan sát nét cọ xanh trên nền sáng.</p>"
     ]
   },
   {
@@ -1929,6 +1931,7 @@ export const ARTICLES_DEC_02 = [
       "<h2>Anthropic hoãn tiền huấn luyện</h2>",
       "<p>Ngày 30/11/2026, CEO Anthropic Dario Amodei đăng bài luận dài hơn 4.300 từ, kêu gọi ngành AI giảm tốc độ phát triển vì lý do an toàn. Anthropic đã lùi lịch tiền huấn luyện mô hình kế tiếp ít nhất sáu tuần so với kế hoạch bắt đầu vào tháng 11/2026.</p>",
       "<h2>Đọc thêm</h2>",
+      "<p>Nếu bạn dùng điện thoại Android, mục Tap to Share giúp bạn xem mẫu máy của mình có nằm trong đợt mở rộng tính năng chia sẻ ngày 01/12/2026 hay không.</p>",
       "<p>Nếu bạn quan tâm đến AI trong công việc hằng ngày, hãy đọc bài <a href=\"/bai-viet/bai-viet.html?bai=ai-doi-cach-doc-va-viet\">AI đang đổi cách chúng ta đọc và viết</a>. Bạn cũng có thể mở <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a> để chọn chủ đề tiếp theo.</p>"
     ]
   },
