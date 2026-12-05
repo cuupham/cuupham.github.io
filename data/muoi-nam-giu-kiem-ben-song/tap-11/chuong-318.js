@@ -27,3 +27,18 @@ export const CHUONG = {
     "Công đối được ghi xong theo lượt. Lưu nhờ đặt bì kết quả vào túi đã vá, chờ người phụ ca giúp thay tư thế rồi mới uống nước. Cậu không thử đứng lên vì một tin đúng. Ngoài bến, người thợ đem bản nhận về trong buổi chiều còn sáng: dấu cũ chưa biến mất, nhưng lần đầu, có một bản đối nói rõ vì sao nó phải được xét sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch318.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm năm mươi ba, người ghi xoay tấm đỡ để nét số không khuất sau bóng đèn, tờ đối từ bó chuyển nằm cạnh bản đọc giấy người thợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch318-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
