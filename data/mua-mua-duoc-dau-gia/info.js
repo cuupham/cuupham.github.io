@@ -225,6 +225,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 267–271, chương 291–295",
       "suKien": "Nghi nhận làm bộ bài tập giả định cầm đọc trong giờ nghỉ, sửa lỗi mép gấp và câu giao việc thừa, giao đúng một bộ rồi nhận đủ công. Chi bìa và giờ giao làm giảm phần còn lại; chưa có quyền sao thêm hay đơn tiếp. Khách riêng không được tính thành dân cư đã tiếp cận đề xuất, tên nhóm không được dùng đổi giảm giá."
+    },
+    {
+      "moc": "Ngày 272–276, chương 296–300",
+      "suKien": "Hai tác giả đối và xác nhận kết quả lần thử, không đặt trước tên chung cho đề nghị sau. Quỹ chốt đủ công đã trả theo điều kiện dừng, không cấp nguồn hay giữ phòng mới. Nghi giữ khoản sống từ đơn riêng, ăn riêng với Duyên và cha theo giờ từng người nhận; không có nhận việc kỹ thuật, báo cây hay quyền đại diện mới. Tự rà ngày 276 khép lần phân lịch hữu hạn có phản đối gây hậu quả thật; quản thiết bị và tiếp cận thường trực chưa đạt. Câu hỏi thiết bị mới chỉ ở trang riêng, chưa gửi hay giao việc; tự rà tiếp ngày 286 hoặc thay đổi thật."
     }
   ],
   "quanHe": [
@@ -2021,7 +2025,7 @@ export const STORY_INFO = {
   "tap10": {
     "id": "tap-10",
     "tenTap": "Tập 10 · Những trạm không thuộc ai",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-271",
@@ -2171,6 +2175,36 @@ export const STORY_INFO = {
         "id": "chuong-295",
         "soChuong": 295,
         "tieuDe": "Không mua lời nhận xét kèm tên",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Hai người ngồi cùng phía bàn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Khoản công không đổi thành số người",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Gói thức ăn không mang về trạm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Bữa ăn không cần trang kết quả",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Điều đã dừng và điều còn phải hỏi",
         "arc": "arc-10"
       }
     ]
