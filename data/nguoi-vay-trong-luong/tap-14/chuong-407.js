@@ -14,3 +14,18 @@ export const CHUONG = {
     "Dậu gặp em ở chỗ bán giấy, hỏi ca mới có mệt không. Rêu nói có lúc sốt ruột, có lúc phải hỏi chữ rất nhỏ; em đã ăn đủ bữa trong giờ nghỉ. Chị chọn vài tờ để ghi việc nhà, không mua tập đăng ký học. Hai người đi một quãng, chia nhau hạt rang rồi về. Buổi tối, Rêu cất tiền vào phần chi tiêu, mở trang tự luyện đúng một lát trước khi buồn ngủ. Em gấp nó lại, ngày mai còn một ngày nghỉ không phải đem ra bù."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch407.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dậu gặp em ở chỗ bán giấy, hỏi ca mới có mệt không. Rêu nói có lúc sốt ruột, có lúc phải hỏi chữ rất nhỏ; em đã ăn đủ bữa trong giờ nghỉ. Chị chọn vài tờ để ghi việc nhà, không mua tập đăng ký học. Hai người đi một quãng, chia nhau hạt rang rồi về. Buổi tối, Rêu cất tiền vào phần chi tiêu, mở trang tự luyện đúng một lát trước khi buồn ngủ. Em gấp nó lại, ngày mai còn một ngày nghỉ không phải đem ra bù.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch407-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
