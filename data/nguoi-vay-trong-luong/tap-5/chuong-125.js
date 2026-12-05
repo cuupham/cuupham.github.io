@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều, Tụ vá đáy hai bao còn lại bằng kim khâu giày. Hinh ngồi nhặt hạt trên tấm vải, đưa kim cho anh khi được nhờ. Anh bảo nó quay mũi kim xuống đất, giọng đã bớt sắc. Kha nhìn từ cửa phòng, thấy vòng tay trắng của mình phản lên ánh nắng. Không có khoản vay phép nào trong chuyện hôm nay. Vậy mà chỉ một bữa thiếu cũng suýt khiến những người cùng một bếp coi nhau như kẻ đang giữ phần ăn của mình ở chỗ kín."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Tụ vá đáy hai bao còn lại bằng kim khâu giày. Hinh ngồi nhặt hạt trên tấm vải, đưa kim cho anh khi được nhờ. Anh bảo nó quay mũi kim xuống đất, giọng đã bớt sắc. Kha nhìn từ cửa phòng, thấy vòng tay trắng của mình phản lên ánh nắng. Không có khoản vay phép nào trong chuyện hôm nay. Vậy mà chỉ một bữa thiếu cũng suýt khiến những người cùng một bếp coi nhau như kẻ đang giữ phần ăn của mình ở chỗ kín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

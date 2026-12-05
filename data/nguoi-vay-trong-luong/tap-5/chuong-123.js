@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đến tối, cậu viết một câu riêng cho Sen: hôm nay cháu chỉ xác nhận việc mình đã làm. Chữ cuối run, đuôi bút kéo xuống thành móc. Cậu chưa gửi ngay, thêm câu mình vẫn đang nghỉ theo chỉ định. Ngoài ngõ, xe thu giấy đi qua hai lần, mỗi xe treo một kiểu đèn của Nha Cân. Ánh sáng trượt trên rèm phòng, chẳng chiếc nào đủ để cậu biết ai sẽ trả lời đúng câu hỏi về giường ngủ trước ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến tối, cậu viết một câu riêng cho Sen: hôm nay cháu chỉ xác nhận việc mình đã làm. Chữ cuối run, đuôi bút kéo xuống thành móc. Cậu chưa gửi ngay, thêm câu mình vẫn đang nghỉ theo chỉ định. Ngoài ngõ, xe thu giấy đi qua hai lần, mỗi xe treo một kiểu đèn của Nha Cân. Ánh sáng trượt trên rèm phòng, chẳng chiếc nào đủ để cậu biết ai sẽ trả lời đúng câu hỏi về giường ngủ trước ngày mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
