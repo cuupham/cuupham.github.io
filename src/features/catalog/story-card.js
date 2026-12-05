@@ -3,13 +3,6 @@ import { taoBiaTruyen } from '../cover/cover.js';
 import { urlTruyen } from '../novel/story-data.js';
 
 import { releaseTime } from './dates.js';
-function dinhDangNgay(iso) {
-  // capNhat may be a bare date ("2026-12-04") or a full ISO timestamp
-  // with offset ("2026-12-05T06:21:09+07:00"); the label shows the date only.
-  const [y, m, d] = iso.slice(0, 10).split('-');
-  return `${d}/${m}/${y}`;
-}
-
 export function storyCard(truyen) {
   const li = document.createElement('li');
   li.className = 'card story-card';
@@ -26,7 +19,11 @@ export function storyCard(truyen) {
   badge.textContent = TRANG_THAI_LABEL[truyen.trangThai] || truyen.trangThai;
 
   const title = document.createElement('h2');
-  title.textContent = truyen.tieuDe;
+  const link = document.createElement('a');
+  link.className = 'story-card-link';
+  link.href = urlTruyen(truyen.id);
+  link.textContent = truyen.tieuDe;
+  title.append(link);
 
   const genre = document.createElement('span');
   genre.className = 'genre-chip';
@@ -38,17 +35,17 @@ export function storyCard(truyen) {
 
   const meta = document.createElement('p');
   meta.className = 'story-meta';
-  meta.textContent =
-    `${truyen.cacTap.length} tập · ${truyen.soChuong} chương có nội dung · ` +
-    `Cập nhật khung: ${dinhDangNgay(truyen.capNhat)}`;
+  meta.textContent = `${truyen.soChuong} chương`;
 
-  const link = document.createElement('a');
-  link.className = 'button';
-  link.href = urlTruyen(truyen.id);
-  link.textContent = 'Xem chi tiết';
+  const release = releaseTime(truyen.releasedAt);
+  // Discovery needs a day, not a minute; preserve the full source in datetime.
+  release.textContent = release.textContent.split(' · ')[0];
+  const footer = document.createElement('div');
+  footer.className = 'story-card-facts';
+  footer.append(meta, release);
 
   cover.append(badge);
-  body.append(title, genre, releaseTime(truyen.releasedAt), tomTat, meta, link);
+  body.append(title, genre, tomTat, footer);
   li.append(cover, body);
   return li;
 }
