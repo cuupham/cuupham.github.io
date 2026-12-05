@@ -65,18 +65,20 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Hãy bắt đầu bằng 5 phút vận động nhẹ tại nhà, ở nhịp bạn thấy thoải mái. Đi bộ tại chỗ là động tác mở đầu đơn giản và không cần dụng cụ. Vài phút cử động có thể làm ấm cơ thể và giúp bạn tỉnh táo hơn.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp một người đi bộ tại chỗ, nâng nhẹ một gối, bên cửa sổ mở trong phòng khách sáng vào buổi sáng, không chữ và không logo\"><figcaption>Đi bộ tại chỗ để bắt đầu buổi tập.</figcaption></figure>",
-      "<h2>Bài tập 5 phút tại nhà</h2>",
+      "<h2>Vì sao nên tăng nhịp từ từ?</h2>",
+      "<p>Các động tác dễ như đi bộ tại chỗ giúp cơ thể ấm dần trước khi phải giữ tư thế hay dùng sức. Khả năng nói chuyện trong lúc tập là dấu hiệu để tự kiểm tra nhịp. Buổi ngắn dễ lặp lại, còn thời lượng vận động trong tuần tăng lên khi bạn đã quen và kéo dài từng buổi.</p>",
       "<p>Ngay sau khi thức dậy, hãy khởi động từ từ bằng cách xoay nhẹ các khớp trước khi vào bài. Để phần giãn cơ đến cuối buổi và tránh giữ tư thế kéo giãn sâu ngay lúc bắt đầu tập. Kéo giãn sâu khi cơ thể chưa ấm có thể làm bạn đau ngay ở vùng cơ đang kéo.</p>",
+      "<h2>Bài tập 5 phút tại nhà</h2>",
       "<ol><li>Phút 1. Đi bộ chậm tại chỗ rồi tăng nhịp từ từ.</li><li>Phút 2. Tập squat chậm, giữ lưng thẳng và để đầu gối hướng theo mũi chân.</li><li>Phút 3. Bước sang hai bên hoặc đi bộ tại chỗ nhanh hơn một chút, ở nhịp vẫn nói chuyện thoải mái.</li><li>Phút 4. Chống đẩy vào tường hoặc giữ tư thế plank.</li><li>Phút 5. Giãn cơ nhẹ nhàng và hít thở sâu.</li></ol>",
       "<h2>Buổi tập dài hơn cho người mới</h2>",
-      "<p>Khi đã quen với buổi tập ngắn, bạn có thể tăng dần thời lượng lên 10–20 phút. Duy trì nhịp thoải mái trong suốt buổi tập. Khi tập động tác mới, hãy chú ý làm đúng tư thế trước khi tăng số lần lặp.</p>",
-      "<ul><li>Khởi động bằng cách đi bộ tại chỗ.</li><li>Tập sức mạnh nhẹ với squat dùng ghế hoặc chống đẩy vào tường.</li><li>Tăng nhịp vận động bằng đi bộ nhanh hoặc chạy nhẹ.</li><li>Kết thúc bằng giãn cơ nhẹ.</li></ul>",
+      "<ul><li>Khi bắt đầu buổi tập dài hơn, khởi động bằng cách đi bộ tại chỗ.</li><li>Khi đã khởi động, tập sức mạnh nhẹ với squat dùng ghế hoặc chống đẩy vào tường.</li><li>Sau phần tập sức mạnh, tăng nhịp vận động bằng đi bộ nhanh hoặc chạy nhẹ nếu vẫn nói chuyện thoải mái.</li><li>Kết thúc bằng giãn cơ nhẹ.</li></ul>",
+      "<p>Khi đã quen với buổi tập ngắn, bạn có thể tăng dần thời lượng lên 10–20 phút. Trong suốt buổi tập, duy trì nhịp mà bạn vẫn nói chuyện thoải mái. Khi tập động tác mới, hãy chú ý làm đúng tư thế trước khi tăng số lần lặp.</p>",
       "<p>Nếu có chấn thương, bệnh lý hoặc triệu chứng như đau ngực hay chóng mặt, hãy hỏi chuyên gia y tế về mức vận động phù hợp. Nếu chỉ lâu chưa tập và vẫn khỏe, hãy bắt đầu bằng vài phút đi bộ nhẹ rồi tăng dần.</p>",
       "<h2>Vận động đều trong tuần</h2>",
       "<p>Tổ chức Y tế Thế giới (WHO) khuyến nghị người trưởng thành vận động cường độ vừa ít nhất 150 phút mỗi tuần. Một cách chia thời gian là vận động khoảng 30 phút mỗi ngày, 5 ngày mỗi tuần. Tập 5 phút vẫn hơn là không vận động, nhưng riêng 5 phút không thể thay thế mức khuyến nghị này.</p>",
       "<p>Một buổi tập ngắn vào sáng sớm không quyết định việc giảm cân. Với mục tiêu này, tập đều đặn và ăn uống phù hợp có vai trò lớn hơn. Tổng lượng vận động trong cả ngày cũng quan trọng hơn việc tập riêng vào buổi sáng.</p>",
       "<h2>Bắt đầu bằng đi bộ tại chỗ</h2>",
-      "<p>Sáng mai, hãy đặt hẹn giờ một phút để đi bộ chậm tại chỗ như ở bước đầu của bài tập. Khi muốn đi bộ lâu hơn, xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a>.</p>"
+      "<ol><li>Sáng mai, hãy đặt hẹn giờ một phút để đi bộ chậm tại chỗ như ở bước đầu của bài tập.</li><li>Khi muốn đi bộ lâu hơn, xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a>.</li></ol>"
     ]
   },
   {
@@ -116,21 +118,23 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Giày da trơn cần được phủi bụi, lau sạch rồi dưỡng khi da đã khô. Với da lộn hoặc nubuck, hãy dùng bàn chải khô để làm sạch bụi. Nếu giày bị ướt, hãy hong ở nhiệt độ phòng trước khi dùng sản phẩm chăm sóc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp đôi giày da trơn màu nâu cạnh bàn chải lông ngựa, hộp kem dưỡng giày và khăn mềm trên bàn gỗ dưới ánh sáng tự nhiên ấm, không chữ và không logo\"><figcaption>Giày da trơn cùng bàn chải, kem dưỡng và khăn mềm.</figcaption></figure>",
+      "<h2>Vì sao phải xem loại da trước?</h2>",
+      "<p>Da trơn có thể lau bằng dung dịch phù hợp rồi dưỡng khi khô. Da lộn và nubuck có bề mặt cần chải khô để lấy bụi. Bụi rời có thể chải đi trước, còn vết bẩn, da khô và màu nhạt cần những cách xử lý khác nhau. Khi giày ướt, hong tự nhiên giúp da tránh hơi nóng làm khô cứng.</p>",
       "<h2>Da trơn sạch qua bốn bước</h2>",
-      "<p>Dùng khăn mềm và dung dịch chuyên dụng cho da trơn để lau vết bẩn còn lại sau khi chải bụi. Trước khi dùng sản phẩm chăm sóc trên cả chiếc giày, hãy thử ở một chỗ khuất và đợi da khô sau khi lau.</p>",
-      "<ol><li>Tháo dây giày rồi phủi bụi trên thân giày bằng bàn chải lông ngựa mềm.</li><li>Dùng khăn cotton mềm thấm dung dịch làm sạch chuyên dụng rồi lau nhẹ theo vòng tròn.</li><li>Khi da đã khô, thoa một lớp kem dưỡng mỏng lên thân giày, chờ 15 phút rồi đánh bóng bằng khăn mềm.</li><li>Nếu muốn tạo độ bóng, thoa một lớp xi sáp mỏng ở mũi và gót giày, rồi chải nhẹ cho bóng.</li></ol>",
+      "<ol><li>Trước khi lau da, tháo dây giày rồi phủi bụi trên thân giày bằng bàn chải lông ngựa mềm.</li><li>Nếu còn vết bẩn sau khi chải, thử dung dịch ở một chỗ khuất và đợi da khô sau khi lau thử. Sau đó, dùng khăn cotton mềm thấm dung dịch làm sạch chuyên dụng rồi lau nhẹ theo vòng tròn.</li><li>Khi da đã khô, thoa một lớp kem dưỡng mỏng lên thân giày, chờ 15 phút rồi đánh bóng bằng khăn mềm.</li><li>Nếu muốn tạo độ bóng, thoa một lớp xi sáp mỏng ở mũi và gót giày, rồi chải nhẹ cho bóng.</li></ol>",
+      "<p>Dùng khăn mềm và dung dịch chuyên dụng cho da trơn để lau vết bẩn còn lại sau khi chải bụi. Khi dùng một sản phẩm chăm sóc khác, thử ở một chỗ khuất trước khi dùng trên cả chiếc giày.</p>",
       "<h2>Dưỡng và đánh xi theo lượt mang</h2>",
       "<p>Kem dưỡng giúp nuôi da, còn xi giúp bảo vệ bề mặt, nên mỗi sản phẩm có mốc kiểm tra riêng.</p>",
       "<p>Nếu mang giày thường xuyên, lấy khoảng 4–6 lần mang làm mốc tham khảo để dưỡng da. Với đôi giày ít mang, bạn có thể lấy khoảng 3–6 tháng làm mốc. Hãy dưỡng sớm hơn nếu bề mặt da đã khô khi sờ vào.</p>",
       "<p>Với kem xi, khoảng 4–8 lần mang là mốc để xem màu da có cần làm mới. Nếu thường xuyên đi đôi đó, bạn cũng có thể kiểm tra màu da khoảng mỗi tháng. Khi màu đã nhạt, dùng một lớp kem xi mỏng để làm mới màu da.</p>",
       "<h2>Giày ướt cần hong tự nhiên</h2>",
-      "<p>Hong giày ở nhiệt độ phòng, xa nguồn nhiệt trực tiếp. Bạn có thể đặt giấy báo vào trong giày để hút ẩm và thay giấy khi cần. Đợi da khô hẳn rồi mới dùng kem dưỡng hoặc sản phẩm chăm sóc phù hợp.</p>",
-      "<ul><li>Tránh ngâm giày hoặc cho vào máy giặt.</li><li>Tránh phơi giày dưới nắng trực tiếp.</li><li>Tránh dùng máy sấy tóc để hong giày. Ngâm hoặc giặt máy có thể làm giày mất phom, còn nắng gắt hay hơi nóng từ máy sấy có thể làm da khô cứng.</li></ul>",
+      "<ul><li>Khi làm sạch giày da, tránh ngâm giày hoặc cho vào máy giặt.</li><li>Khi giày ướt, tránh phơi dưới nắng trực tiếp.</li><li>Nếu giày còn ẩm, tránh dùng máy sấy tóc để hong. Ngâm hoặc giặt máy có thể làm giày mất phom, còn nắng gắt hay hơi nóng từ máy sấy có thể làm da khô cứng.</li></ul>",
+      "<p>Khi giày bị ướt, hong giày ở nhiệt độ phòng, xa nguồn nhiệt trực tiếp. Nếu bên trong giày còn ẩm, bạn có thể đặt giấy báo vào để hút ẩm và thay khi giấy đã ướt. Đợi da khô hẳn rồi mới dùng kem dưỡng hoặc sản phẩm chăm sóc phù hợp.</p>",
       "<p>Khi giày đã sạch và khô, cất ở nơi khô thoáng, tránh chỗ ẩm. Cây giữ dáng giúp giày giữ phom khi cất. Nếu có vài đôi để thay, hãy mang luân phiên để mỗi đôi có thời gian khô giữa hai lượt mang.</p>",
       "<h2>Da lộn và nubuck chải khô</h2>",
-      "<p>Chải khô da lộn sau mỗi lần mang để lấy bụi trên bề mặt. Với da lộn và nubuck, dùng bọt làm sạch khô chuyên dụng nếu cần xử lý vết bẩn còn lại sau khi chải. Tránh dùng nước hoặc xi trên hai loại da này.</p>",
+      "<p>Chải khô da lộn sau mỗi lần mang để lấy bụi trên bề mặt. Với da lộn và nubuck, dùng bọt làm sạch khô chuyên dụng nếu cần xử lý vết bẩn còn lại sau khi chải. Khi làm sạch hai loại da này, tránh dùng nước hoặc xi.</p>",
       "<h2>Bắt đầu bằng việc chải bụi</h2>",
-      "<p>Hãy chải bụi trên đôi bạn mang nhiều nhất rồi xem bề mặt da có cần dưỡng hay xử lý vết bẩn. Khi chuẩn bị đồ đi làm, bạn có thể xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=ui-quan-ao-nhanh\">ủi quần áo nhanh mà vẫn phẳng</a>.</p>"
+      "<ol><li>Khi chuẩn bị chăm giày, hãy chải bụi trên đôi bạn mang nhiều nhất rồi xem bề mặt da có cần dưỡng hay xử lý vết bẩn. Khi chuẩn bị đồ đi làm, bạn có thể xem thêm cách <a href=\"/bai-viet/bai-viet.html?bai=ui-quan-ao-nhanh\">ủi quần áo nhanh mà vẫn phẳng</a>.</li></ol>"
     ]
   },
   {
@@ -363,19 +367,22 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Muốn xem phim bộ cuối tuần mà ít bỏ dở, hãy chọn phim hợp tâm trạng rồi tính xem cả bộ có vừa với thời gian rảnh. Nếu muốn xem trọn câu chuyện trong hai ngày, ưu tiên bộ ngắn đã phát đủ tập.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang về phòng khách ấm áp buổi tối, một người cầm điều khiển chọn phim bộ trên tivi, sổ tay mở trên bàn cạnh ghế, ánh đèn vàng dịu, không chữ và không logo\"><figcaption>Chọn phim cho một buổi tối cuối tuần.</figcaption></figure>",
+      "<h2>Vì sao dễ bỏ dở phim bộ?</h2>",
+      "<p>Tâm trạng quyết định bạn có muốn theo dõi nhiều nút thắt hay chỉ muốn thư giãn. Số tập, độ dài mỗi tập và lịch phát hành quyết định câu chuyện có vừa thời gian rảnh hay không. Khi tổng thời lượng vừa lịch, mỗi buổi vẫn cần điểm dừng để tập tiếp theo không lấn sang việc khác.</p>",
       "<h2>Tâm trạng quyết định thể loại</h2>",
-      "<p>Chọn thể loại theo tâm trạng của bạn lúc mở phim. Cùng một tối cuối tuần, bạn có thể muốn nghỉ ngơi sau một tuần bận rộn hoặc muốn tập trung theo dõi một câu chuyện có nhiều nút thắt.</p>",
       "<ul><li>Khi muốn thư giãn, thử phim hài, phim tình cảm hoặc phim đời thường.</li><li>Khi muốn theo dõi các nút thắt, thử phim trinh thám, hành động hoặc bí ẩn.</li></ul>",
+      "<p>Chọn thể loại theo tâm trạng của bạn lúc mở phim. Cùng một tối cuối tuần, bạn có thể muốn nghỉ ngơi sau một tuần bận rộn hoặc muốn tập trung theo dõi một câu chuyện có nhiều nút thắt.</p>",
       "<p>Giữ một danh sách khoảng 5 đến 10 bộ để mỗi buổi tối có sẵn vài lựa chọn. Khi đọc phần giới thiệu hoặc đánh giá, chỉ lướt thông tin về thể loại và diễn viên để tránh biết trước diễn biến.</p>",
       "<h2>Thời lượng phải vừa lịch</h2>",
+      "<ol><li>Số tập của cả bộ, kể cả các tập chưa phát nếu đã có lịch.</li><li>Khi tính tổng thời gian xem, nhân thời lượng trung bình mỗi tập với số tập.</li><li>Nếu muốn xem liền đến cuối, hãy xem tình trạng phát hành để biết có phải chờ tập mới không.</li></ol>",
       "<p>Trước khi bấm xem, hãy kiểm tra các thông tin dưới đây để biết phim có vừa lịch cuối tuần. Nếu định xem qua nhiều tuần, hãy đối chiếu tổng thời lượng với số giờ bạn thực sự có mỗi tuần.</p>",
-      "<ul><li>Số tập của cả bộ, kể cả các tập chưa phát nếu đã có lịch.</li><li>Thời lượng trung bình mỗi tập, nhân với số tập, cho biết tổng thời gian xem.</li><li>Tình trạng phát hành cho biết bạn có thể xem liền đến cuối hay phải chờ tập mới.</li></ul>",
       "<p>Một bộ 10 tập, mỗi tập 50 phút, cần hơn 8 giờ xem. Hãy chừa thêm khoảng thời gian bằng một tập để tính cả những lúc tạm dừng giữa buổi. Nếu phim đang chiếu, tính riêng thời lượng các tập đã phát.</p>",
       "<h2>Giờ dừng cho mỗi buổi</h2>",
-      "<p>Đặt giờ dừng trước khi bật tập đầu và xem giờ còn đủ cho tập tiếp theo hay không. Nếu buổi tối chỉ có khoảng một giờ, phim hài dài nửa giờ mỗi tập thuận tiện để dừng sau một hoặc hai tập.</p>",
+      "<p>Một lỗi dễ gặp là bật thêm một tập dù đã đến giờ dừng. Tập đó có thể lấn vào thời gian dành cho việc khác. Đặt giờ dừng trước khi bật tập đầu và xem giờ còn đủ cho tập tiếp theo hay không.</p>",
+      "<p>Nếu buổi tối chỉ có khoảng một giờ, phim hài dài nửa giờ mỗi tập thuận tiện để dừng sau một hoặc hai tập.</p>",
       "<p>Nếu tập đầu chưa cuốn nhưng bạn vẫn tò mò, hãy thử đến tập thứ ba rồi quyết định có xem tiếp không. Bạn có thể chia ba tập ra nhiều buổi để giữ giờ dừng đã chọn cho mỗi tối.</p>",
       "<h2>Bắt đầu ở đâu</h2>",
-      "<p>Chọn một bộ vừa lịch rồi đặt giờ dừng cho buổi xem đầu tiên. Nếu muốn xem một câu chuyện gọn trong một buổi, thử <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">phim ngắn xem nhanh</a>. Nếu muốn đổi thể loại, tham khảo <a href=\"/bai-viet/bai-viet.html?bai=xem-phim-tai-lieu\">cách chọn phim tài liệu</a>.</p>"
+      "<ol><li>Khi đã chọn được một bộ vừa lịch, hãy đặt giờ dừng cho buổi xem đầu tiên. Nếu muốn xem một câu chuyện gọn trong một buổi, thử <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">phim ngắn xem nhanh</a>. Nếu muốn đổi thể loại, tham khảo <a href=\"/bai-viet/bai-viet.html?bai=xem-phim-tai-lieu\">cách chọn phim tài liệu</a>.</li></ol>"
     ]
   },
   {

@@ -38,19 +38,23 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Chọn phim hoạt hình theo độ tuổi và những cảnh dễ làm con sợ, rồi chọn thời lượng vừa sức. Cho con chọn giữa hai phim đã lọc để cả nhà đều có tiếng nói. Ngồi xem cùng con và hỏi về một cảnh con còn nhớ khi phim kết thúc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, nhìn từ sau ghế sofa, hai người lớn và hai trẻ cùng xem cảnh hoạt hình một chú thỏ chèo thuyền trên hồ, ánh đèn phòng ấm, không chữ và không logo\"><figcaption>Cả nhà cùng xem một bộ phim hoạt hình.</figcaption></figure>",
+      "<h2>Vì sao phải xem theo sức con?</h2>",
+      "<p>Nhãn tuổi giúp lọc phim, còn phản ứng của con với âm thanh, cảnh phim và độ dài cho biết con có theo được câu chuyện không. Xem cùng giúp bạn nhận ra lúc con cần nghỉ. Cảnh con nhớ sau phim cho thấy điều con theo kịp hoặc còn muốn hỏi, và cũng là dấu hiệu để chọn phim lần sau.</p>",
       "<h2>Độ tuổi và cảnh dễ sợ</h2>",
-      "<p>Xem nhãn độ tuổi trước, rồi đọc phần mô tả nội dung để biết phim có cảnh nào con dễ sợ. Common Sense Media gợi ý cân nhắc cả tính khí và sở thích của từng trẻ. Có trẻ thấy cảnh rượt đuổi vui. Có trẻ xem cùng cảnh ấy lại muốn dừng.</p>",
-      "<ul><li>Đọc kỹ mô tả nếu con từng sợ tiếng động lớn hoặc cảnh lạc người thân.</li><li>Ưu tiên cốt truyện mà con có thể hiểu nhân vật đang muốn làm gì.</li><li>Chọn chủ đề cả nhà đều muốn xem, chẳng hạn hành trình tìm đường về nhà.</li></ul>",
+      "<ol><li>Khi lọc phim cho con, xem nhãn độ tuổi trước, rồi đọc phần mô tả nội dung để biết phim có cảnh nào con dễ sợ.</li></ol>",
+      "<p>Khi dùng nhãn tuổi để lọc phim, Common Sense Media gợi ý cân nhắc cả tính khí và sở thích của từng trẻ. Có trẻ thấy cảnh rượt đuổi vui. Có trẻ xem cùng cảnh ấy lại muốn dừng.</p>",
+      "<ul><li>Đọc kỹ mô tả nếu con từng sợ tiếng động lớn hoặc cảnh lạc người thân.</li><li>Nếu con hay mất dấu diễn biến, ưu tiên cốt truyện mà con có thể hiểu nhân vật đang muốn làm gì.</li><li>Nếu có vài phim vừa độ tuổi, chọn chủ đề cả nhà đều muốn xem, chẳng hạn hành trình tìm đường về nhà.</li></ul>",
       "<h2>Thời lượng vừa sức con</h2>",
-      "<p>So thời lượng ghi trên phim với khoảng thời gian con thường còn hứng thú theo dõi một câu chuyện. Common Sense Media gợi ý thử phim dài hơn khi con đã theo dõi được lâu hơn. Nếu con hay muốn đổi hoạt động giữa chừng, hãy chọn phim ngắn hơn cho buổi này.</p>",
+      "<p>Trước khi chọn giữa các phim đã lọc, so thời lượng ghi trên phim với khoảng thời gian con thường còn hứng thú theo dõi một câu chuyện. Common Sense Media gợi ý thử phim dài hơn khi con đã theo dõi được lâu hơn. Nếu con hay muốn đổi hoạt động giữa chừng, hãy chọn phim ngắn hơn cho buổi này.</p>",
       "<p>Với phim dài mà cả nhà đều muốn xem, có thể chia làm hai buổi. Chọn điểm dừng khi một tình huống vừa kết thúc để lần sau dễ nối lại. Khi bật tiếp, cùng con nhắc lại xem nhân vật đang định làm gì.</p>",
       "<h2>Xem cùng và sẵn sàng dừng</h2>",
-      "<p>HealthyChildren của Viện Hàn lâm Nhi khoa Hoa Kỳ gợi ý cất điện thoại để cả nhà tập trung xem cùng nhau. Nói trước với con rằng con có thể xin tạm dừng bất cứ lúc nào. Nếu con quay mặt đi hoặc che tai, hãy dừng phim và hỏi con muốn nghỉ hay đổi phim.</p>",
+      "<ol><li>Khi cả nhà bắt đầu xem, cất điện thoại để tập trung xem cùng nhau, theo gợi ý của HealthyChildren thuộc Viện Hàn lâm Nhi khoa Hoa Kỳ.</li><li>Trước khi bật phim, nói với con rằng con có thể xin tạm dừng bất cứ lúc nào.</li><li>Nếu con quay mặt đi hoặc che tai, hãy dừng phim và hỏi con muốn nghỉ hay đổi phim.</li></ol>",
+      "<p>Một lỗi dễ gặp là cố xem hết khi con đã che tai. Con có thể càng sợ nếu cảnh đó cứ tiếp diễn. Khi thấy con che tai, hãy tạm dừng để con nói muốn nghỉ hay đổi phim.</p>",
       "<h2>Trò chuyện sau phim</h2>",
-      "<p>Bắt đầu bằng cảnh con muốn kể, rồi chia sẻ cảnh người lớn thích. Common Sense Media gợi ý hỏi về diễn biến và nối tình huống trong phim với trải nghiệm của con. Chọn một câu hỏi hợp với điều con vừa kể và để con có thời gian trả lời.</p>",
-      "<ul><li>Con nhớ nhất cảnh nào?</li><li>Lúc đó, vì sao nhân vật lại đổi ý?</li><li>Con có nhớ lần nào mình cũng thấy như nhân vật ấy không?</li></ul>",
+      "<ul><li>Khi phim vừa hết: Con nhớ nhất cảnh nào?</li><li>Khi con kể đoạn nhân vật đổi ý: Lúc đó, vì sao nhân vật lại đổi ý?</li><li>Khi con nhắc đến cảm xúc của nhân vật: Con có nhớ lần nào mình cũng thấy như nhân vật ấy không?</li></ul>",
+      "<p>Khi phim kết thúc, bắt đầu bằng cảnh con muốn kể, rồi chia sẻ cảnh người lớn thích. Common Sense Media gợi ý hỏi về diễn biến và nối tình huống trong phim với trải nghiệm của con. Chọn một câu hỏi hợp với điều con vừa kể và để con có thời gian trả lời.</p>",
       "<h2>Chọn phim cho buổi tới</h2>",
-      "<p>Ghi lại chi tiết con thích để lần sau chọn nhanh hơn, chẳng hạn những đoạn nhân vật cùng nhau giải đố. Nếu cả nhà chỉ rảnh một lát vào cuối tuần, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">gợi ý chọn phim ngắn</a> cho buổi tới.</p>"
+      "<p>Khi con kể được một chi tiết mình thích, ghi lại chi tiết đó để lần sau chọn nhanh hơn, chẳng hạn những đoạn nhân vật cùng nhau giải đố. Nếu cả nhà chỉ rảnh một lát vào cuối tuần, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">gợi ý chọn phim ngắn</a> cho buổi tới.</p>"
     ]
   },
   {
@@ -147,17 +151,20 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Khi đọc sách, hãy thử một bản nhạc cổ điển không lời, có nhịp đều và bật vừa đủ nghe. Chọn bản hợp với nhịp đọc của bạn. Nếu bắt đầu đọc lại cùng một đoạn vì mải nghe nhạc, hãy tạm dừng để đọc tiếp trong yên lặng.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một cuốn sách mở trên bàn cạnh loa nhỏ có núm âm lượng và một xấp bản nhạc, ánh sáng dịu từ cửa sổ, không chữ và không logo\"><figcaption>Sách mở cạnh loa nhỏ và bản nhạc.</figcaption></figure>",
+      "<h2>Vì sao nhạc làm đứt mạch đọc?</h2>",
+      "<p>Lời hát và những đoạn bất chợt to lên dễ kéo sự chú ý khỏi câu chữ. Một bản quen, nhịp đều và vừa đủ nghe ít có những chỗ khiến bạn phải dừng để ý. Đoạn càng khó theo dõi càng dễ lộ sự phân tâm: bạn phải quay lại đầu đoạn hoặc khó nói lại ý chính.</p>",
       "<h2>Bản nhạc êm và không lời</h2>",
-      "<p>Hãy bắt đầu với một bản piano độc tấu hoặc một bản hòa tấu ít nhạc cụ mà bạn đã nghe qua. Tránh bản có giọng hát vì lời ca có thể kéo sự chú ý khỏi câu chữ. Nghe thử để nhận ra những chỗ nhạc đột ngột dồn dập hoặc to lên.</p>",
-      "<p>Để âm lượng ở mức vừa nghe thấy tiếng đàn, rồi giảm thêm nếu bạn thường xuyên chú ý đến nhạc. Nếu đang đọc mà phải chỉnh âm lượng nhiều lần, hãy thử một bản có tiếng đàn đều hơn. Tắt chế độ tự phát bài kế tiếp nếu bạn muốn đọc tiếp trong yên lặng khi bản nhạc kết thúc.</p>",
+      "<ol><li>Hãy bắt đầu với một bản piano độc tấu hoặc một bản hòa tấu ít nhạc cụ mà bạn đã nghe qua.</li><li>Khi chọn nhạc để đọc, tránh bản có giọng hát vì lời ca có thể kéo sự chú ý khỏi câu chữ.</li><li>Nếu chưa quen bản nhạc, nghe thử để nhận ra những chỗ nhạc đột ngột dồn dập hoặc to lên.</li></ol>",
+      "<p>Khi bật nhạc để đọc, để âm lượng ở mức vừa nghe thấy tiếng đàn, rồi giảm thêm nếu bạn thường xuyên chú ý đến nhạc. Nếu đang đọc mà phải chỉnh âm lượng nhiều lần, hãy thử một bản có tiếng đàn đều hơn. Tắt chế độ tự phát bài kế tiếp nếu bạn muốn đọc tiếp trong yên lặng khi bản nhạc kết thúc.</p>",
       "<h2>Nhạc theo nhịp đọc</h2>",
-      "<p>Hãy chọn nhạc theo cảm giác bạn muốn giữ trong buổi đọc. Một đoạn tản văn đọc thong thả và một chương truyện đang đến cao trào có thể hợp với hai lựa chọn khác nhau. Bạn có thể thử theo từng kiểu đọc dưới đây.</p>",
       "<ul><li>Với tản văn đọc chậm, thử piano độc tấu có nhịp thong thả để có khoảng lặng giữa các câu nhạc.</li><li>Với truyện có diễn biến nhanh, thử một bản hòa tấu dây nhẹ, nhịp đều và ít đoạn cao trào.</li><li>Với sách cần ghi chú, thử đọc trong yên lặng trước rồi cân nhắc bật nhạc khi chuyển sang đoạn dễ theo dõi hơn.</li></ul>",
+      "<p>Khi đổi sang một kiểu sách khác, hãy chọn nhạc theo cảm giác bạn muốn giữ trong buổi đọc. Một đoạn tản văn đọc thong thả và một chương truyện đang đến cao trào có thể hợp với hai lựa chọn khác nhau.</p>",
       "<h2>Dấu hiệu nên tạm dừng nhạc</h2>",
       "<p>Nhạc nền có thể ảnh hưởng khác nhau tùy việc bạn đang làm. Khi đoạn sách có nhiều khái niệm mới hoặc câu dài, hãy để ý xem bạn còn theo được mạch lập luận không. Nếu phải quay lại đầu đoạn hoặc quên ý vừa đọc, thử tắt nhạc trước khi đọc tiếp.</p>",
-      "<p>Bạn có thể đọc hai đoạn có độ khó tương tự, một đoạn có nhạc và một đoạn trong yên lặng. Sau mỗi đoạn, thử nói lại ý chính bằng một câu. Nếu thấy theo dõi câu chữ dễ hơn khi tắt nhạc, hãy dành bản nhạc cho lúc nghỉ giữa hai chương.</p>",
+      "<p>Một lỗi dễ gặp là chỉ vặn nhỏ bản có lời khi bạn cứ phải đọc lại. Dù mở nhỏ, lời ca vẫn có thể kéo bạn khỏi câu đang đọc. Nếu gặp dấu hiệu đó, thử tắt nhạc để đọc hết đoạn.</p>",
+      "<p>Nếu chưa rõ nhạc có làm bạn mất tập trung, thử hai đoạn có độ khó tương tự. Đọc một đoạn có nhạc và một đoạn trong yên lặng. Sau mỗi đoạn, thử nói lại ý chính bằng một câu. Nếu thấy theo dõi câu chữ dễ hơn khi tắt nhạc, hãy dành bản nhạc cho lúc nghỉ giữa hai chương.</p>",
       "<h2>Thử ngay ở trang kế tiếp</h2>",
-      "<p>Trong buổi đọc tới, hãy chọn một bản quen và nghe nhỏ trong vài trang đầu. Nếu muốn hiểu vì sao nhạc nền có thể hợp với việc này nhưng làm vướng việc khác, xem bài <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a></p>"
+      "<ol><li>Trong buổi đọc tới, hãy chọn một bản quen và nghe nhỏ trong vài trang đầu. Nếu muốn hiểu vì sao nhạc nền có thể hợp với việc này nhưng làm vướng việc khác, xem bài <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a></li></ol>"
     ]
   },
   {
@@ -526,16 +533,16 @@ export const ARTICLES_DEC_02 = [
       "<p>Tỷ lệ cà phê với nước trong hai công thức tham khảo nằm khoảng 1:5 đến 1:8. ANDAO dùng 20 g cà phê với 100 g nước, còn 96B dùng 20 g với 160 ml nước. Hãy chọn mốc 1:5 cho lần pha đầu để dễ so sánh khi chỉnh cỡ xay.</p>",
       "<p>Cà phê xay vừa mịn là điểm bắt đầu cho công thức 1:5. Nếu tự xay, chọn mức mịn hơn bột pha pour-over và thô hơn bột espresso. Nếu mua bột xay sẵn, có thể chọn loại ghi dùng cho phin rồi thử nhịp chảy trên chiếc phin của mình.</p>",
       "<h2>Ủ bột rồi rót nước</h2>",
-      "<p>Tráng phin và ly bằng nước nóng, rồi đổ bỏ nước tráng. Với công thức 1:5, dùng nước 92–94 °C và tính thời gian từ lúc rót nước ủ. Mốc tham khảo là 4 phút 30 giây đến 6 phút cho cả mẻ.</p>",
-      "<ol><li>Cho 20 g bột vào phin, lắc nhẹ cho mặt bột phẳng rồi đặt nắp gài lên mặt bột.</li><li>Rót 20 g nước nóng cho ướt đều mặt bột. Chờ 30–45 giây để bột nở.</li><li>Rót chậm 80 g nước còn lại, đậy nắp phin và để cà phê tự nhỏ xuống ly.</li></ol>",
+      "<ol><li>Trước khi cho bột vào phin, tráng phin và ly bằng nước nóng, rồi đổ bỏ nước tráng.</li><li>Cho 20 g bột vào phin, lắc nhẹ cho mặt bột phẳng rồi đặt nắp gài lên mặt bột.</li><li>Với công thức 1:5, dùng nước 92–94 °C và tính thời gian từ lúc rót nước ủ. Rót 20 g nước nóng cho ướt đều mặt bột. Chờ 30–45 giây để bột nở.</li><li>Rót chậm 80 g nước còn lại, đậy nắp phin và để cà phê tự nhỏ xuống ly.</li></ol>",
+      "<p>Mốc tham khảo là 4 phút 30 giây đến 6 phút cho cả mẻ.</p>",
       "<h2>Chỉnh theo nhịp nhỏ giọt</h2>",
-      "<p>Nếm một ngụm cà phê đen sau khi khuấy nhẹ để phân biệt ly quá đậm với ly đắng gắt. Ghi lại thời gian pha cùng vị bạn cảm nhận được. Giữ nguyên lượng bột và nước khi thử thay đổi cỡ xay hoặc nhiệt độ.</p>",
       "<ul><li>Nếu phin chảy chậm và vị đắng gắt, xay thô hơn một nấc để nước đi qua lớp bột dễ hơn.</li><li>Nếu phin chảy nhanh và vị loãng, xay mịn hơn một nấc. Nếu nước dồn về một phía, san lại mặt bột trước khi rót.</li><li>Nếu nhịp chảy đều mà vị vẫn gắt, thử hạ nhiệt nước 1–2 °C ở lần pha sau.</li><li>Nếu vị cân bằng nhưng quá đậm, thêm từng chút nước nóng vào ly sau khi pha.</li></ul>",
+      "<p>Nếm một ngụm cà phê đen sau khi khuấy nhẹ để phân biệt ly quá đậm với ly đắng gắt. Sau khi nếm, ghi lại thời gian pha cùng vị bạn cảm nhận được. Giữ nguyên lượng bột và nước khi thử thay đổi cỡ xay hoặc nhiệt độ.</p>",
       "<h2>Pha cùng bữa sáng</h2>",
-      "<p>Để sẵn bộ phin sạch cạnh cân từ tối để sáng chỉ cần cân bột rồi đun nước. Sau lượt rót cuối, tranh thủ dọn bữa sáng trong lúc cà phê nhỏ giọt. Khi phin ráo, nhấc phin ra và nếm trước khi thêm đá hoặc sữa.</p>",
-      "<p>Nếu cà phê uống muộn làm bạn khó ngủ, thử giữ ly phin vào buổi sáng. Trong thử nghiệm của Drake và cộng sự, liều 400 mg caffeine vẫn ảnh hưởng đến giấc ngủ khi dùng trước giờ ngủ 6 tiếng. Chọn giờ uống dựa vào giờ ngủ của bạn và để ý xem việc uống sớm hơn có giúp bạn dễ ngủ hơn không.</p>",
+      "<p>Nếu định pha ngay khi thức dậy, để sẵn bộ phin sạch cạnh cân từ tối để sáng chỉ cần cân bột rồi đun nước. Sau lượt rót cuối, tranh thủ dọn bữa sáng trong lúc cà phê nhỏ giọt. Khi phin ráo, nhấc phin ra và nếm trước khi thêm đá hoặc sữa.</p>",
+      "<p>Nếu cà phê uống muộn làm bạn khó ngủ, thử giữ ly phin vào buổi sáng. Trong thử nghiệm của Drake và cộng sự, liều 400 mg caffeine vẫn ảnh hưởng đến giấc ngủ khi dùng trước giờ ngủ 6 tiếng. Nếu đang đổi giờ uống, chọn giờ dựa vào giờ ngủ của bạn và để ý xem việc uống sớm hơn có giúp bạn dễ ngủ hơn không.</p>",
       "<h2>Giữ công thức hợp vị</h2>",
-      "<p>Khi pha được ly vừa miệng, ghi lại tỷ lệ pha và cỡ xay để dùng lại sáng mai. Nếu muốn chọn đồ uống cho cuối ngày, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=uong-tra-buoi-toi\">hướng dẫn chọn trà buổi tối</a>.</p>"
+      "<ol><li>Khi pha được ly vừa miệng, ghi lại tỷ lệ pha và cỡ xay để dùng lại sáng mai. Nếu muốn chọn đồ uống cho cuối ngày, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=uong-tra-buoi-toi\">hướng dẫn chọn trà buổi tối</a>.</li></ol>"
     ]
   },
   {
@@ -578,19 +585,20 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Lần đầu đi xem triển lãm, hãy bắt đầu ở một phòng và chọn vài tác phẩm khiến bạn muốn dừng lại. Nhìn tác phẩm trước, rồi đọc nhãn hoặc nghe thuyết minh nếu còn điều tò mò. Khi chân mỏi hoặc mắt bắt đầu lướt qua mọi thứ, hãy ngồi nghỉ.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một khách xem đứng trước bức tranh lớn với nhãn nhỏ bên cạnh, ghế nghỉ ở phía cuối phòng triển lãm, ánh sáng dịu, không chữ và không logo\"><figcaption>Một khách xem dừng lại trước bức tranh trong phòng triển lãm.</figcaption></figure>",
+      "<h2>Vì sao nên xem chậm lúc đầu?</h2>",
+      "<p>Khi bắt đầu trong một phòng, bạn có thời gian dừng ở tác phẩm mình thấy tò mò. Nhìn trước giúp bạn có câu hỏi để nhãn hoặc lời thuyết minh giải đáp. Khi chân mỏi hay mắt bắt đầu lướt, nghỉ một lát giúp bạn biết còn đủ sức để quay lại nhìn kỹ hay đã đến lúc kết thúc buổi xem.</p>",
       "<h2>Chọn một phòng để bắt đầu</h2>",
-      "<p>Nếu có sơ đồ ở lối vào, hãy chọn phòng có chủ đề khiến bạn tò mò nhất. Bạn có thể dành khoảng 45 phút cho lần đầu, kể cả lúc nghỉ. Coi đó là khoảng thời gian để sắp xếp buổi đi và điều chỉnh theo sức mình.</p>",
+      "<ul><li>Nếu có sơ đồ ở lối vào, hãy chọn phòng có chủ đề khiến bạn tò mò nhất.</li><li>Bạn có thể dành khoảng 45 phút cho lần đầu, kể cả lúc nghỉ. Nếu cần lên lịch trước, coi đó là khoảng thời gian để sắp xếp buổi đi và điều chỉnh theo sức mình.</li></ul>",
       "<p>Khi vào phòng, đi một vòng ngắn để biết có gì rồi dừng ở một tác phẩm thu hút bạn. Có thể đó là bức ảnh làm bạn nhớ một nơi quen. Nếu vẫn muốn nhìn thêm, cứ ở lại với tác phẩm đó trước khi đi tiếp.</p>",
       "<h2>Nhìn kỹ rồi đọc nhãn</h2>",
-      "<p>Dành vài phút cho tác phẩm bạn chọn đầu tiên. Với một bức tranh, bạn có thể đứng lùi để nhìn toàn cảnh rồi đổi góc nếu ánh đèn làm lóa. Đọc nhãn khi bạn có một câu hỏi cụ thể về thứ đang nhìn.</p>",
-      "<ol><li>Để ý mắt bạn dừng ở đâu đầu tiên.</li><li>Đọc tên tác phẩm và tìm trên nhãn thông tin giúp trả lời điều bạn thắc mắc.</li><li>Nhìn lại tác phẩm để xem chi tiết nào rõ hơn sau khi đọc.</li></ol>",
+      "<ol><li>Khi đã chọn được tác phẩm đầu tiên, dành vài phút để xem. Với một bức tranh, bạn có thể đứng lùi để nhìn toàn cảnh rồi đổi góc nếu ánh đèn làm lóa.</li><li>Khi nhìn tác phẩm lần đầu, để ý mắt bạn dừng ở đâu.</li><li>Khi đã có câu hỏi, đọc tên tác phẩm và tìm trên nhãn thông tin giúp trả lời điều bạn thắc mắc.</li><li>Sau khi đọc nhãn, nhìn lại tác phẩm để xem chi tiết nào rõ hơn.</li></ol>",
       "<h2>Nghe thuyết minh theo tác phẩm</h2>",
-      "<p>Nếu có thuyết minh, hãy thử một đoạn ở tác phẩm bạn muốn hiểu thêm. Tùy nơi, bạn có thể quét mã QR hoặc nhập số ghi trên nhãn. Dùng tai nghe và thử nhìn lại chi tiết vừa được nhắc đến trước khi chuyển sang tác phẩm khác.</p>",
-      "<ul><li>Xem biển của từng phòng trước khi chụp và tắt đèn flash nếu được phép chụp.</li><li>Chỉ chạm vào tác phẩm khi có biển mời tương tác.</li><li>Nói nhỏ và để điện thoại ở chế độ im lặng trong phòng trưng bày.</li></ul>",
+      "<ul><li>Nếu có thuyết minh, hãy thử một đoạn ở tác phẩm bạn muốn hiểu thêm. Tùy nơi, bạn có thể quét mã QR hoặc nhập số ghi trên nhãn. Khi nghe thuyết minh, dùng tai nghe và thử nhìn lại chi tiết vừa được nhắc đến trước khi chuyển sang tác phẩm khác.</li><li>Xem biển của từng phòng trước khi chụp và tắt đèn flash nếu được phép chụp.</li><li>Chỉ chạm vào tác phẩm khi có biển mời tương tác.</li><li>Khi vào phòng trưng bày, nói nhỏ và để điện thoại ở chế độ im lặng.</li></ul>",
       "<h2>Nghỉ khi bắt đầu xem lướt</h2>",
+      "<p>Một lỗi dễ gặp là cố đi hết các phòng khi mắt đã lướt qua mọi thứ. Bạn có thể đi ngang một tác phẩm mình muốn xem kỹ mà chẳng kịp dừng. Nếu bắt đầu xem lướt, hãy tìm chỗ ngồi nghỉ rồi quay lại một tác phẩm bạn còn nhớ.</p>",
       "<p>Nếu đọc lại một dòng mà vẫn khó tập trung hoặc thấy chân mỏi, hãy tìm ghế hay hỏi nhân viên chỗ ngồi yên. Sau khi nghỉ, thử quay lại một tác phẩm bạn còn nhớ. Nếu vẫn thấy mệt, bạn có thể kết thúc buổi xem ở đó.</p>",
       "<h2>Giữ lại một điều đáng nhớ</h2>",
-      "<p>Trước khi về, ghi tên một tác phẩm và một chi tiết bạn muốn kể lại. Khi muốn tìm thêm một hoạt động văn hóa cho buổi rảnh tiếp theo, bạn có thể ghé <a href=\"/bai-viet/\">danh sách bài viết của Tobirift</a>.</p>"
+      "<ol><li>Trước khi về, ghi tên một tác phẩm và một chi tiết bạn muốn kể lại. Khi muốn tìm thêm một hoạt động văn hóa cho buổi rảnh tiếp theo, bạn có thể ghé <a href=\"/bai-viet/\">danh sách bài viết của Tobirift</a>.</li></ol>"
     ]
   },
   {
@@ -903,20 +911,22 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Hãy chọn phim tài liệu về một điều bạn vốn tò mò, rồi tìm bản chiếu chính thức có thời lượng vừa với buổi xem. Trong vài phút đầu, xem phim có cho bạn một câu hỏi đáng theo dõi và cho biết thông tin đến từ đâu không.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, người xem ngồi trước màn hình chiếu cảnh voi đi qua đồng cỏ, cạnh điều khiển và sổ tay mở, ánh sáng dịu, không chữ và không logo\"><figcaption>Một buổi xem phim tài liệu về thiên nhiên.</figcaption></figure>",
+      "<h2>Vì sao cần một câu hỏi?</h2>",
+      "<p>Điều bạn vốn tò mò giúp thu hẹp chủ đề và cho bạn một cách xem thử đoạn mở: phim đang theo chân ai, hay sắp giải thích điều gì? Thời lượng và bản chiếu chính thức quyết định bạn có xem được trọn buổi không. Chú thích, lời giới thiệu người được phỏng vấn và dấu hiệu cảnh tái hiện giúp bạn nhận ra phim dựa vào đâu.</p>",
       "<h2>Chủ đề bạn muốn khám phá</h2>",
+      "<ul><li>Nếu thích thiên nhiên, thử tập <em>Frozen Worlds</em> của <em>Our Planet</em>. Tập phim đưa bạn đến vùng cực, nơi có gấu trắng và hải mã.</li><li>Nếu thích lịch sử môi trường, thử <em>Rachel Carson</em> của PBS. Phim kể về nhà khoa học có cuốn sách khơi lên tranh luận về thuốc trừ sâu.</li><li>Nếu thích khoa học, chọn một tập trong loạt <em>NOVA</em> của PBS xoay quanh hiện tượng bạn muốn hiểu.</li><li>Nếu thích âm nhạc, thử <em>The Last Repair Shop</em>. Phim kể chuyện những người sửa nhạc cụ cho học sinh ở Los Angeles.</li></ul>",
       "<p>Nếu muốn thư giãn, thử một phim quan sát đời sống động vật và đọc tóm tắt để biết phim có cảnh săn mồi không. Nếu đang muốn hiểu một sự kiện, hãy chọn phim theo chân một nhân vật có liên quan để dễ theo dõi bối cảnh.</p>",
-      "<ul><li>Thích thiên nhiên? Tập <em>Frozen Worlds</em> của <em>Our Planet</em> đưa bạn đến vùng cực, nơi có gấu trắng và hải mã.</li><li>Thích lịch sử môi trường? <em>Rachel Carson</em> của PBS kể về nhà khoa học có cuốn sách khơi lên tranh luận về thuốc trừ sâu.</li><li>Thích khoa học? Trong loạt <em>NOVA</em> của PBS, chọn một tập xoay quanh hiện tượng bạn muốn hiểu.</li><li>Thích âm nhạc? <em>The Last Repair Shop</em> kể chuyện những người sửa nhạc cụ cho học sinh ở Los Angeles.</li></ul>",
       "<h2>Thời lượng vừa buổi xem</h2>",
-      "<p>Đọc thời lượng trên trang phim và chọn theo khoảng rảnh của bạn. Nếu có 20 phút, hãy tìm một phim ngắn kể trọn một câu chuyện. Với một giờ, bạn có thể xem tập <em>Frozen Worlds</em> dài 54 phút hoặc <em>The Last Repair Shop</em> dài gần 40 phút.</p>",
+      "<p>Khi đã có một tựa muốn xem, đọc thời lượng trên trang phim và chọn theo khoảng rảnh của bạn. Nếu có 20 phút, hãy tìm một phim ngắn kể trọn một câu chuyện. Với một giờ, bạn có thể xem tập <em>Frozen Worlds</em> dài 54 phút hoặc <em>The Last Repair Shop</em> dài gần 40 phút.</p>",
       "<h2>Nơi xem bản chính thức</h2>",
-      "<p>Tìm tên phim trên dịch vụ bạn đang dùng hoặc trên trang của đơn vị phát hành. Netflix có trang <em>Our Planet</em> dành cho Việt Nam, còn <em>The Last Repair Shop</em> có trang chiếu của Los Angeles Times. Hãy mở trình phát để kiểm tra quyền xem và ngôn ngữ phụ đề.</p>",
-      "<p>Nếu chưa có tựa nào, hãy xem danh sách đề cử trên trang chính thức của Oscar. Đọc tóm tắt để tìm phim cùng chủ đề bạn thích. Chẳng hạn, <em>The Last Repair Shop</em> thắng hạng mục phim tài liệu ngắn tại Oscar 2024.</p>",
+      "<ol><li>Khi đã chọn được tựa, tìm tên phim trên dịch vụ bạn đang dùng hoặc trên trang của đơn vị phát hành.</li><li>Netflix có trang <em>Our Planet</em> dành cho Việt Nam, còn <em>The Last Repair Shop</em> có trang chiếu của Los Angeles Times.</li><li>Khi tìm được trang chiếu, hãy mở trình phát để kiểm tra quyền xem và ngôn ngữ phụ đề.</li></ol>",
+      "<p>Một lỗi dễ gặp là lưu phim ngay khi thấy tên trên trang chiếu. Đến lúc mở, bạn mới biết mình chưa có quyền xem hoặc thiếu phụ đề cần dùng. Khi thấy trang chiếu, hãy mở thử trình phát trước khi lưu.</p>",
+      "<p>Nếu chưa có tựa nào, hãy xem danh sách đề cử trên trang chính thức của Oscar. Khi lướt danh sách đề cử, đọc tóm tắt để tìm phim cùng chủ đề bạn thích. Chẳng hạn, <em>The Last Repair Shop</em> thắng hạng mục phim tài liệu ngắn tại Oscar 2024.</p>",
       "<h2>Vài phút đầu nên xem gì?</h2>",
-      "<p>Thử xem khoảng năm phút và tự hỏi bạn đang theo chân ai hoặc chờ phim giải đáp điều gì. Nếu phim nêu một nhận định ngay đoạn mở, hãy để ý nó cho bạn căn cứ nào để hiểu nhận định đó.</p>",
-      "<ul><li>Với tư liệu lưu trữ, để ý chú thích về thời gian và nơi ghi hình.</li><li>Trong đoạn phỏng vấn, xem người nói được giới thiệu ra sao và họ biết chuyện qua đâu.</li><li>Khi bối cảnh thay đổi, xem phim có ghi rõ đâu là cảnh tái hiện không.</li></ul>",
+      "<ul><li>Thử xem khoảng năm phút và tự hỏi bạn đang theo chân ai hoặc chờ phim giải đáp điều gì. Nếu phim nêu một nhận định ngay đoạn mở, hãy để ý nó cho bạn căn cứ nào để hiểu nhận định đó.</li><li>Với tư liệu lưu trữ, để ý chú thích về thời gian và nơi ghi hình.</li><li>Trong đoạn phỏng vấn, xem người nói được giới thiệu ra sao và họ biết chuyện qua đâu.</li><li>Khi bối cảnh thay đổi, xem phim có ghi rõ đâu là cảnh tái hiện không.</li></ul>",
       "<p>Nếu một chi tiết khiến bạn muốn biết chuyện gì xảy ra tiếp theo, hãy cho phim thêm thời gian. Khi phim sớm đưa ra kết luận lớn, hãy ghi lại điều cần kiểm tra và tìm xem phần sau giải thích ra sao.</p>",
       "<h2>Chọn phim cho tối nay</h2>",
-      "<p>Chọn một câu hỏi bạn muốn tìm lời giải và lưu một tựa vừa thời gian rảnh. Nếu chỉ còn một khoảng nghỉ ngắn, thử <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">cách chọn phim ngắn để xem nhanh</a>.</p>"
+      "<p>Khi chọn phim cho tối nay, chọn một câu hỏi bạn muốn tìm lời giải và lưu một tựa vừa thời gian rảnh. Nếu chỉ còn một khoảng nghỉ ngắn, thử <a href=\"/bai-viet/bai-viet.html?bai=phim-ngan-xem-nhanh\">cách chọn phim ngắn để xem nhanh</a>.</p>"
     ]
   },
   {
@@ -1014,19 +1024,23 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Muốn xem trọn một phim ngắn trong giờ nghỉ, hãy chọn phim ngắn hơn thời gian bạn có. Tìm bản đầy đủ trên kênh của liên hoan phim hoặc đơn vị phát hành. Xem vài phút đầu để biết tình huống mở màn có cuốn bạn vào chuyện không.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, điện thoại đặt trên giá đang chiếu cảnh phim hoạt hình, cạnh tách trà và đồng hồ để bàn, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Một suất phim ngắn trong giờ nghỉ.</figcaption></figure>",
+      "<h2>Vì sao dễ xem dở phim?</h2>",
+      "<p>Thời lượng ghi trên phim chỉ tính phần chiếu, còn mở trình phát và chỉnh phụ đề cũng mất thời gian. Một bản đầy đủ giúp bạn biết mình có thể xem tới đoạn kết. Với phim ngắn, tình huống mở màn sớm cho thấy câu chuyện có hợp tâm trạng của bạn lúc nghỉ hay không.</p>",
       "<h2>Nguồn xem phim ngắn</h2>",
-      "<p>Bắt đầu ở mục Screening Room của San Jose International Short Film Festival, nơi có phim chiếu trọn miễn phí và mục lọc theo thể loại. Phim đoạt giải Best of the Fest của liên hoan này có thể đủ điều kiện tranh Oscar. Bạn có thể lần theo tên phim từng đoạt giải để tìm bản phát hành chính thức.</p>",
-      "<p>Trên Short of the Week, mở trang giới thiệu phim The Windshield Wiper của Alberto Mielgo để tìm bản chiếu. Phim hoạt hình dài khoảng 15 phút. Khi tìm một tựa cụ thể, hãy đối chiếu tên đơn vị đăng với thông tin từ nhà làm phim hoặc liên hoan.</p>",
+      "<ol><li>Nếu muốn lọc theo thể loại, bắt đầu ở mục Screening Room của San Jose International Short Film Festival. Ở đó có phim chiếu trọn miễn phí.</li></ol>",
+      "<p>Phim đoạt giải Best of the Fest của liên hoan này có thể đủ điều kiện tranh Oscar. Nếu một phim từng đoạt giải làm bạn tò mò, bạn có thể lần theo tên phim để tìm bản phát hành chính thức.</p>",
+      "<p>Nếu muốn thử một phim hoạt hình, mở trang giới thiệu <em>The Windshield Wiper</em> của Alberto Mielgo trên Short of the Week để tìm bản chiếu. Phim hoạt hình dài khoảng 15 phút. Khi tìm một tựa cụ thể, hãy đối chiếu tên đơn vị đăng với thông tin từ nhà làm phim hoặc liên hoan.</p>",
       "<h2>Thử vài phút đầu</h2>",
       "<p>Hướng dẫn của Ủy ban Điện ảnh New Zealand khuyên người viết phim ngắn sớm đưa khán giả vào chuyện và xây nhịp tới một cao trào. Khi xem thử, hãy để ý xem tình huống mở đầu có khiến bạn muốn biết chuyện gì xảy ra tiếp theo.</p>",
       "<p>Xem xong, thử nghĩ lại chi tiết nào ở đầu phim khiến đoạn kết có sức nặng. Một lựa chọn của nhân vật hoặc một hình ảnh lặp lại có thể khép câu chuyện và vẫn để bạn nghĩ tiếp sau khi màn hình tắt.</p>",
       "<h2>Thể loại hợp giờ nghỉ</h2>",
-      "<p>Hãy chọn theo cảm giác bạn muốn có lúc đứng dậy. Đọc một dòng giới thiệu để biết phim có hợp tâm trạng hôm đó. Nếu dễ mất hứng khi biết trước tình tiết, hãy dừng ở lời giới thiệu ngắn.</p>",
-      "<ul><li>Hài tình huống có thể đẩy một hiểu lầm nhỏ đến chỗ buồn cười chỉ qua vài lượt đối đáp.</li><li>Kinh dị có thể khiến một tiếng động lặp lại đủ sức giữ bạn chờ cảnh kế tiếp.</li><li>Hoạt hình ít thoại đáng thử khi bạn muốn theo câu chuyện qua chuyển động và biểu cảm.</li></ul>",
+      "<ul><li>Nếu muốn có một đoạn vui trong giờ nghỉ, thử hài tình huống. Phim có thể đẩy một hiểu lầm nhỏ đến chỗ buồn cười chỉ qua vài lượt đối đáp.</li><li>Nếu muốn hồi hộp chờ cảnh kế tiếp, thử phim kinh dị. Phim có thể khiến một tiếng động lặp lại đủ sức giữ bạn chờ cảnh kế tiếp.</li><li>Hoạt hình ít thoại đáng thử khi bạn muốn theo câu chuyện qua chuyển động và biểu cảm.</li></ul>",
+      "<p>Khi chọn thể loại, hãy chọn theo cảm giác bạn muốn có lúc đứng dậy. Khi một tựa làm bạn chú ý, đọc một dòng giới thiệu để biết phim có hợp tâm trạng hôm đó. Nếu dễ mất hứng khi biết trước tình tiết, hãy dừng ở lời giới thiệu ngắn.</p>",
       "<h2>Canh giờ để xem trọn</h2>",
-      "<p>Nếu có 15 phút nghỉ, chọn phim khoảng 10 phút để còn thời gian mở trình phát và chỉnh phụ đề. Khi phim vừa khít với giờ nghỉ, lưu lại cho lúc rảnh hơn. Sau khi xem xong, dành một phút để nhớ cảnh đọng lại nhất.</p>",
+      "<p>Một lỗi dễ gặp là chọn phim dài vừa khít giờ nghỉ. Chỉ cần mất thời gian mở trình phát hay chỉnh phụ đề là bạn có thể phải dừng trước đoạn kết. Khi phim vừa khít với giờ nghỉ, lưu lại cho lúc rảnh hơn.</p>",
+      "<p>Nếu có 15 phút nghỉ, chọn phim khoảng 10 phút để còn thời gian mở trình phát và chỉnh phụ đề. Sau khi xem xong, dành một phút để nhớ cảnh đọng lại nhất.</p>",
       "<h2>Chọn một phim cho hôm nay</h2>",
-      "<p>Hãy lưu một tựa vừa thời lượng để giờ nghỉ tới có thể mở xem ngay. Nếu thích nghĩ về cách một câu chuyện lên màn ảnh, đọc thêm bài <a href=\"/bai-viet/bai-viet.html?bai=chuyen-the-thanh-phim\">vì sao truyện chuyển thể thành phim hay gây tranh cãi</a>.</p>"
+      "<ol><li>Khi tìm được một tựa vừa thời lượng, hãy lưu lại để giờ nghỉ tới có thể mở xem ngay. Nếu thích nghĩ về cách một câu chuyện lên màn ảnh, đọc thêm bài <a href=\"/bai-viet/bai-viet.html?bai=chuyen-the-thanh-phim\">vì sao truyện chuyển thể thành phim hay gây tranh cãi</a>.</li></ol>"
     ]
   },
   {
@@ -1228,16 +1242,17 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Chọn một tập podcast vừa thời gian đi bộ và tải sẵn qua Wi-Fi trước khi ra cửa. Xếp thêm một tập ngắn khác thể loại để đổi khi tập đầu không cuốn. Khi đi ngoài đường, đeo tai nghe một bên và vặn nhỏ để còn nghe tiếng xung quanh.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một người đi bộ trên lối dạo công viên có hàng cây, góc nhìn nghiêng thấy một bên đeo tai nghe không dây và điện thoại nằm trong túi áo, không chữ và không logo\"><figcaption>Đeo tai nghe một bên trên lối dạo công viên.</figcaption></figure>",
+      "<h2>Vì sao chọn tập theo đường đi?</h2>",
+      "<p>Thời lượng tập chỉ vừa buổi đi khi còn chỗ cho những lần dừng. Tập tải sẵn và hàng chờ ngắn giúp bạn nghe hoặc đổi tập mà ít phải nhìn điện thoại. Khi đường đông, tiếng xe quan trọng hơn việc nghe liền mạch, nên một tập dễ dừng sẽ hợp với buổi đi hơn.</p>",
       "<h2>Độ dài tập theo buổi đi</h2>",
-      "<p>Xem thời lượng tập và phần mô tả trước khi bấm nghe. Nếu muốn nghe trọn một tập, chọn bản ngắn hơn buổi đi vài phút để chừa thời gian dừng dọc đường. Nếu thích tập dài, chia nó thành hai lượt đi và nghe tiếp từ chỗ đã dừng.</p>",
       "<ul><li>Đi 10–15 phút, thử một mẩu chuyện độc lập có mở đầu và kết thúc trong cùng tập.</li><li>Đi khoảng 30 phút, thử một cuộc phỏng vấn xoay quanh chủ đề bạn đang tò mò.</li><li>Đi lâu hơn, chọn một tập phóng sự hoặc truyện nhiều kỳ để có mạch chuyện theo dõi qua vài buổi.</li></ul>",
+      "<p>Trước khi bấm nghe, xem thời lượng tập và phần mô tả. Nếu muốn nghe trọn một tập, chọn bản ngắn hơn buổi đi vài phút để chừa thời gian dừng dọc đường. Nếu thích tập dài, chia nó thành hai lượt đi và nghe tiếp từ chỗ đã dừng.</p>",
       "<h2>Tải tập qua Wi-Fi</h2>",
-      "<p>Tải cả tập chính lẫn tập dự phòng khi còn kết nối Wi-Fi. Nếu có bản âm thanh riêng, ưu tiên tải bản đó để tiết kiệm dung lượng. Trước khi ra cửa, ngắt mạng và phát thử vài giây từ mục đã tải để kiểm tra.</p>",
+      "<ol><li>Tải cả tập chính lẫn tập dự phòng khi còn kết nối Wi-Fi.</li><li>Nếu có bản âm thanh riêng, ưu tiên tải bản đó để tiết kiệm dung lượng.</li><li>Trước khi ra cửa, ngắt mạng và phát thử vài giây từ mục đã tải để kiểm tra.</li></ol>",
       "<h2>Hàng chờ chỉ hai tập</h2>",
-      "<p>Đưa tập muốn nghe nhất lên đầu hàng chờ và giữ một tập ngắn dễ theo dõi ở sau. Trên Apple Podcasts, lệnh phát tiếp đưa tập lên ngay sau tập đang nghe. Nếu tập đầu không hợp, bạn đã có tập kế bên để đổi khi dừng chân.</p>",
+      "<p>Khi đã tải cả hai tập, đưa tập muốn nghe nhất lên đầu hàng chờ và giữ một tập ngắn dễ theo dõi ở sau. Trên Apple Podcasts, lệnh phát tiếp đưa tập lên ngay sau tập đang nghe. Nếu tập đầu không hợp, bạn đã có tập kế bên để đổi khi dừng chân.</p>",
       "<h2>Âm lượng và tiếng xe</h2>",
-      "<p>Đeo tai nghe một bên và chỉnh âm lượng vừa đủ nghe rõ lời trên đoạn đường yên. Để bảo vệ thính lực, WHO khuyên giữ âm lượng ở mức tối đa 60% của thiết bị. Nếu tiếng xe lấn giọng kể, hãy tạm dừng và nghe tiếp ở đoạn vắng hơn.</p>",
-      "<p>Khi dùng tai nghe có chống ồn, chọn chế độ xuyên âm hoặc tắt chống ồn để nghe tiếng xung quanh. Đến chỗ sang đường, tạm dừng podcast rồi tháo tai nghe. Nếu vẫn đeo tai nghe và nghe tiếp, bạn có thể bỏ lỡ tiếng còi của xe đang tới. Quan sát xe trước khi bước xuống lòng đường.</p>",
+      "<ul><li>Khi đi ngoài đường, đeo tai nghe một bên và chỉnh âm lượng vừa đủ nghe rõ lời trên đoạn đường yên. Để bảo vệ thính lực, WHO khuyên giữ âm lượng ở mức tối đa 60% của thiết bị. Nếu tiếng xe lấn giọng kể, hãy tạm dừng và nghe tiếp ở đoạn vắng hơn.</li><li>Khi dùng tai nghe có chống ồn, chọn chế độ xuyên âm hoặc tắt chống ồn để nghe tiếng xung quanh.</li><li>Đến chỗ sang đường, tạm dừng podcast rồi tháo tai nghe. Nếu vẫn đeo tai nghe và nghe tiếp, bạn có thể bỏ lỡ tiếng còi của xe đang tới.</li><li>Trước khi bước xuống lòng đường, quan sát xe.</li></ul>",
       "<h2>Thử trong buổi đi tới</h2>",
       "<p>Chọn hai tập cho lần ra ngoài tới và tải chúng khi có Wi-Fi. Nếu đang tìm một khung giờ dễ giữ, xem <a href=\"/bai-viet/bai-viet.html?bai=di-bo-30-phut-moi-ngay\">cách bắt đầu đi bộ 30 phút mỗi ngày</a> để chọn một buổi đi vừa lịch của bạn.</p>"
     ]
@@ -1335,20 +1350,23 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Bắt đầu với 5–10 phút đi bộ sau giờ ăn trưa hoặc sau khi tan làm. Khi đã đi đều và thấy thoải mái, hãy kéo dài buổi đi thêm vài phút. Mốc 30 phút sẽ dễ xếp vào lịch hơn nếu bạn chia thành những lượt ngắn.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, một người đi giày thể thao trên lối đi bộ cạnh hàng cây gần văn phòng vào giờ nghỉ trưa, không chữ và không logo\"><figcaption>Một vòng đi bộ gần chỗ làm vào giờ nghỉ trưa.</figcaption></figure>",
+      "<h2>Vì sao lượt ngắn vẫn có ích?</h2>",
+      "<p>Tổng thời gian đi nhanh trong tuần cộng từ từng lượt, nên lịch bận vẫn có chỗ cho một buổi ngắn. Nhịp còn nói chuyện được và đôi giày đi thấy dễ chịu giúp bạn biết mức nào có thể duy trì. Gắn buổi đi với việc đã có giờ và ghi lại số phút cho thấy khung nào dễ lặp.</p>",
       "<h2>Nhịp đi và thời lượng</h2>",
-      "<p>Đi thong thả lúc mới bắt đầu, rồi thử tăng nhịp trên một đoạn đường bằng. Theo NHS, đi nhanh là khi bạn vẫn nói chuyện được nhưng khó hát thành lời. Nếu hụt hơi đến mức khó nói, hãy chậm lại.</p>",
+      "<ol><li>Đi thong thả lúc mới bắt đầu, rồi thử tăng nhịp trên một đoạn đường bằng.</li></ol>",
+      "<p>Theo NHS, đi nhanh là khi bạn vẫn nói chuyện được nhưng khó hát thành lời. Nếu hụt hơi đến mức khó nói, hãy chậm lại.</p>",
       "<p>NHS khuyến nghị người từ 19 đến 64 tuổi vận động mức vừa ít nhất 150 phút mỗi tuần. Đi nhanh 30 phút trong 5 ngày là một cách đạt mốc đó. Những lượt đi nhanh ngắn hơn cũng được tính vào tổng tuần.</p>",
       "<h2>Lịch đi ngày bận, ngày mưa</h2>",
-      "<p>Gắn buổi đi với một việc đã có giờ, chẳng hạn lúc rời bàn ăn trưa. Hiệp hội Tim mạch Hoa Kỳ gợi ý đặt lịch đi bộ vào giờ nghỉ và chia buổi đi thành nhiều lượt. Hãy chọn một phương án dự phòng để khỏi phải tìm đường đúng lúc lịch đổi.</p>",
       "<ul><li>Ngày làm việc bình thường, đi một vòng quanh chỗ làm sau bữa trưa.</li><li>Ngày kín lịch, chia thành lượt 10 phút. Nếu chỉ còn một khoảng ngắn, đi một lượt rồi trở lại lịch thường hôm sau.</li><li>Ngày mưa, giữ khung giờ quen và đi trong hành lang khô ráo hoặc một nơi có mái che.</li></ul>",
+      "<p>Nếu hay quên buổi đi, gắn buổi đi với một việc đã có giờ, chẳng hạn lúc rời bàn ăn trưa. Hiệp hội Tim mạch Hoa Kỳ gợi ý đặt lịch đi bộ vào giờ nghỉ và chia buổi đi thành nhiều lượt. Khi lên lịch đi bộ, hãy chọn một phương án dự phòng để khỏi phải tìm đường đúng lúc lịch đổi.</p>",
       "<h2>Giày vừa chân, âm lượng thấp</h2>",
-      "<p>Thử trước đôi giày sẵn có trên một vòng ngắn. Chọn đôi ôm gót vừa phải, có chỗ cho ngón chân cử động và đi vài phút vẫn dễ chịu. Nếu gót bị cọ hoặc mũi giày ép ngón, hãy đổi đôi khác trước khi đi lâu hơn. Đi lâu với đôi giày đó có thể làm gót phồng rộp hoặc ngón chân đau khi bước.</p>",
-      "<p>Nếu thích nghe nhạc hay podcast, hãy mở sẵn rồi cất điện thoại vào túi. Giữ âm lượng đủ nhỏ để nghe tiếng xe xung quanh. Khi qua đường, hãy tạm dừng nội dung đang nghe và nhìn cả hai phía.</p>",
+      "<p>Trước khi đi lâu hơn, thử đôi giày sẵn có trên một vòng ngắn. Khi thử giày, chọn đôi ôm gót vừa phải, có chỗ cho ngón chân cử động và đi vài phút vẫn dễ chịu. Nếu gót bị cọ hoặc mũi giày ép ngón, hãy đổi đôi khác trước khi đi lâu hơn. Đi lâu với đôi giày đó có thể làm gót phồng rộp hoặc ngón chân đau khi bước.</p>",
+      "<p>Nếu thích nghe nhạc hay podcast, hãy mở sẵn rồi cất điện thoại vào túi. Nếu nghe nhạc hay podcast ngoài đường, giữ âm lượng đủ nhỏ để nghe tiếng xe xung quanh. Khi qua đường, hãy tạm dừng nội dung đang nghe và nhìn cả hai phía.</p>",
       "<h2>Ghi số phút trên lịch</h2>",
-      "<p>Nhìn đồng hồ lúc đi và lúc về, rồi ghi số phút lên lịch giấy. Cuối tuần, xem hôm nào dễ đi nhất và khung giờ nào hay bị lỡ. Dùng ghi chép đó để chọn giờ cho tuần tới.</p>",
-      "<p>Cuối tuần, cộng số phút đã đi và khoanh buổi dễ giữ nhất. Dùng buổi đó để chọn lịch đi bộ cho tuần sau.</p>",
+      "<ol><li>Khi bắt đầu và kết thúc mỗi lượt, nhìn đồng hồ, rồi ghi số phút lên lịch giấy.</li><li>Cuối tuần, xem hôm nào dễ đi nhất và khung giờ nào hay bị lỡ.</li><li>Khi lên lịch tuần tới, dùng ghi chép đó để chọn giờ.</li></ol>",
+      "<p>Cuối tuần, cộng số phút đã đi và khoanh buổi dễ giữ nhất. Khi chọn lịch đi bộ cho tuần sau, dùng buổi đó làm mốc.</p>",
       "<h2>Chọn giờ đi hôm nay</h2>",
-      "<p>Chọn một khung giờ hôm nay và thử đi một vòng ngắn trên tuyến đường quen gần nhà hoặc chỗ làm. Nếu cũng muốn dành một khoảng cố định cho việc đọc, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">cách đọc mỗi ngày 20 phút</a>.</p>"
+      "<p>Nếu hôm nay có một khoảng rảnh, chọn khung giờ đó và thử đi một vòng ngắn trên tuyến đường quen gần nhà hoặc chỗ làm. Nếu cũng muốn dành một khoảng cố định cho việc đọc, hãy thử <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">cách đọc mỗi ngày 20 phút</a>.</p>"
     ]
   },
   {
@@ -1605,18 +1623,18 @@ export const ARTICLES_DEC_02 = [
       "<p>Khi đọc truyện, hãy thử nhạc không lời, ít đổi nhịp hay âm lượng và mở vừa đủ nghe. Nếu phải đọc lại một câu thoại hoặc quên ai đang nói, hãy tắt nhạc và đọc tiếp trong yên lặng.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, góc nhìn từ trên xuống một cuốn truyện mở, tai nghe và điện thoại hiển thị thanh âm lượng gần mức thấp nhất, ánh đèn bàn ấm, không chữ\"><figcaption>Nhạc mở nhỏ bên cuốn truyện đang đọc.</figcaption></figure>",
       "<h2>Chọn nhạc ít gây chú ý</h2>",
-      "<p>Hãy nghe thử một đoạn trước khi mở truyện. Nếu bạn đã chờ đến đoạn điệp khúc hoặc muốn chuyển bài ngay, hãy chọn bản khác. Bạn có thể bắt đầu với một bản piano nhẹ hoặc nhạc nền không lời quen tai.</p>",
-      "<ul><li>Bỏ qua bản có lời hát hoặc giọng nói chen vào.</li><li>Chọn bản có nhịp và âm lượng đều, ít đoạn chuyển đột ngột.</li><li>Hạ âm lượng đến mức vừa đủ nghe khi đang đọc.</li></ul>",
+      "<ul><li>Nếu nghe thấy lời hát hoặc giọng nói chen vào, bỏ qua bản đó.</li><li>Khi nghe thử, chọn bản có nhịp và âm lượng đều, ít đoạn chuyển đột ngột.</li><li>Hạ âm lượng đến mức vừa đủ nghe khi đang đọc.</li></ul>",
+      "<p>Hãy nghe thử một đoạn trước khi mở truyện. Nếu bạn đã chờ đến đoạn điệp khúc hoặc muốn chuyển bài ngay, hãy chọn bản khác. Nếu chưa biết chọn bản nào, bạn có thể bắt đầu với một bản piano nhẹ hoặc nhạc nền không lời quen tai.</p>",
       "<h2>Vì sao nên bỏ lời hát?</h2>",
       "<p>Lời hát có thể tranh phần chú ý bạn cần để xử lý câu chữ trên trang. Đây là cách hiệu ứng lời nói không liên quan mà Salamé và Baddeley nghiên cứu giúp giải thích vì sao bạn dễ mất dấu câu thoại.</p>",
       "<p>Kämpfe và cộng sự tổng hợp 97 nghiên cứu về nhạc nền. Họ ghi nhận lợi ích nhỏ với việc đơn giản, lặp lại và tác động bất lợi nhỏ với việc phức tạp. Theo giả thuyết về mức tỉnh táo và tâm trạng, nhạc có thể giúp bạn thấy dễ chịu hoặc tỉnh táo hơn. Cảm giác đó có thể đi cùng việc phải đọc lại nhiều hơn.</p>",
       "<h2>Thử trên hai đoạn truyện</h2>",
       "<ol><li>Chọn hai đoạn chưa đọc, có độ dài và độ khó gần nhau.</li><li>Đọc một đoạn với nhạc mở nhỏ, đoạn còn lại trong yên lặng.</li><li>Sau mỗi đoạn, thử nhớ ai vừa nói hoặc chi tiết nào làm tình huống thay đổi.</li></ol>",
-      "<p>Để ý cả số lần bạn phải quay lại câu trước. Nếu hai đoạn chênh nhau về độ khó, hãy thử vào buổi khác và đổi thứ tự bật nhạc. Một lần thử có thể giúp bạn chọn cách đọc cho buổi đó.</p>",
+      "<p>Sau mỗi lượt đọc, để ý cả số lần bạn phải quay lại câu trước. Nếu hai đoạn chênh nhau về độ khó, hãy thử vào buổi khác và đổi thứ tự bật nhạc. Một lần thử có thể giúp bạn chọn cách đọc cho buổi đó.</p>",
       "<h2>Tắt nhạc ở đoạn khó</h2>",
-      "<p>Khi truyện đổi góc nhìn hoặc hé lộ một chi tiết nối với chương trước, hãy thử tạm dừng nhạc. Bạn có thể bật lại khi đã theo kịp mạch truyện và muốn có chút âm thanh trong phòng.</p>",
-      "<h2>Đọc thêm</h2>",
-      "<p>Xem bài <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a> để hiểu thêm về nhạc nền và sự chú ý. Nếu mới đọc trên Tobirift, hãy mở <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện</a> để tìm lại chương đang đọc.</p>"
+      "<ul><li>Khi truyện đổi góc nhìn hoặc hé lộ một chi tiết nối với chương trước, hãy thử tạm dừng nhạc.</li><li>Bạn có thể bật lại khi đã theo kịp mạch truyện và muốn có chút âm thanh trong phòng.</li></ul>",
+      "<h2>Thử trên trang đang đọc</h2>",
+      "<p>Khi mở lại chương đang đọc theo <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện</a>, thử mở nhỏ một bản không lời trong một đoạn. Để ý xem bạn có phải quay lại câu trước không. Nếu muốn hiểu thêm về nhạc nền và sự chú ý, xem bài <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a>.</p>"
     ]
   },
   {
@@ -1777,14 +1795,15 @@ export const ARTICLES_DEC_02 = [
       "<ul><li>Sau 20 phút: tiết kiệm 58%.</li><li>Sau 1 giờ: tiết kiệm 44%.</li><li>Sau 9 giờ: tiết kiệm 36%.</li><li>Sau 1 ngày: tiết kiệm 33,7%, xấp xỉ 34%.</li><li>Sau 2 ngày: tiết kiệm 28%.</li><li>Sau 6 ngày: tiết kiệm 25%.</li><li>Sau 31 ngày: tiết kiệm 21%.</li></ul>",
       "<p>Mức tiết kiệm giảm nhanh lúc đầu rồi chậm lại. Đường cong này mô tả việc học lại trong thí nghiệm của Ebbinghaus. Một câu chuyện có ý nghĩa hoặc gợi cảm xúc thường dễ nhớ hơn các âm tiết rời rạc.</p>",
       "<h2>Trí nhớ hụt vì đâu?</h2>",
-      "<p>Quên giúp ta bớt phải giữ những chi tiết vụn vặt trong đầu khi suy nghĩ. Có chi tiết đã phai hẳn, có chi tiết chỉ nhất thời chưa gọi ra được. Đôi khi một câu thoại quen đủ để cả cảnh hiện lại trong đầu.</p>",
       "<ul><li>Ghi nhận chưa đủ: lúc đọc, bạn lơ đãng nên chi tiết chưa kịp in vào trí nhớ.</li><li>Phai theo thời gian: dấu vết ký ức có thể yếu dần.</li><li>Nhiễu: điều đã biết cản việc nhớ thông tin mới, hoặc thông tin mới làm lẫn điều đã biết.</li><li>Khó gợi lại: ký ức vẫn còn nhưng lúc cần, bạn thiếu một manh mối để nhớ ra.</li><li>Quên do né tránh: bạn có thể ít nhớ đến một ký ức khi thường gạt nó khỏi suy nghĩ.</li></ul>",
+      "<p>Quên giúp ta bớt phải giữ những chi tiết vụn vặt trong đầu khi suy nghĩ. Có chi tiết đã phai hẳn, có chi tiết chỉ nhất thời chưa gọi ra được. Đôi khi một câu thoại quen đủ để cả cảnh hiện lại trong đầu.</p>",
       "<h2>Câu chuyện bám vào đâu?</h2>",
       "<p>Ý nghĩa của một cảnh thường nằm ở điều nó làm thay đổi trong câu chuyện. Khi nhớ vì sao nhân vật đổi ý, bạn có thể lần ra cảnh dẫn tới quyết định ấy. Cảm xúc cũng khiến một cảnh nổi bật giữa nhiều đoạn đã đọc.</p>",
       "<p>Chi tiết quan trọng vẫn dễ mờ nếu chẳng có gì gợi lại. Một đoạn hồi tưởng có thể khiến ta hiểu khác về một việc đã xảy ra. Chi tiết báo trước cũng dễ nhớ hơn khi cảnh sau cho thấy vì sao nó đáng chú ý.</p>",
       "<h2>Nhớ lâu bằng cách tự kể</h2>",
-      "<p>Thử gấp sách và kể lại đoạn vừa đọc bằng lời mình. Trong nghiên cứu của Roediger và Karpicke năm 2006, nhóm đã làm bài kiểm tra nhớ lại giữ được 56% nội dung đoạn văn sau một tuần. Nhóm đọc lại đạt 42% trong phép so sánh đó.</p>",
-      "<ul><li>Tự hỏi vì sao một sự kiện xảy ra rồi mở sách đối chiếu phần còn thiếu.</li><li>Thử kể lại sau một ngày, ba ngày, một tuần và một tháng để giãn các lần ôn thay vì dồn vào một buổi.</li><li>Giữ giờ đi ngủ sau buổi đọc tối vì giấc ngủ giúp củng cố ký ức.</li></ul>",
+      "<ul><li>Khi đọc hết một đoạn, thử gấp sách và kể lại bằng lời mình.</li><li>Khi tự kể lại một sự kiện, hỏi vì sao nó xảy ra rồi mở sách đối chiếu phần còn thiếu.</li><li>Thử kể lại sau một ngày, ba ngày, một tuần và một tháng để giãn các lần ôn thay vì dồn vào một buổi.</li><li>Giữ giờ đi ngủ sau buổi đọc tối vì giấc ngủ giúp củng cố ký ức.</li></ul>",
+      "<p>Trong nghiên cứu của Roediger và Karpicke năm 2006, nhóm đã làm bài kiểm tra nhớ lại giữ được 56% nội dung đoạn văn sau một tuần. Nhóm đọc lại đạt 42% trong phép so sánh đó.</p>",
+      "<p>Một lỗi dễ gặp là chỉ đọc lại đoạn vừa xem. Khi trang sách vẫn mở, bạn có thể bỏ qua chỗ mình chưa tự nhớ ra được. Sau khi đọc xong, hãy gấp sách và kể lại trước khi đối chiếu.</p>",
       "<h2>Buổi đọc tiếp theo</h2>",
       "<p>Cuối buổi đọc tới, dành một phút kể lại đoạn đọng lại nhất và vì sao bạn còn nhớ nó. Nếu muốn dành một khoảng cố định cho việc đọc, hãy thử cách trong bài <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút: bắt đầu từ đâu</a>.</p>"
     ]
@@ -1916,13 +1935,14 @@ export const ARTICLES_DEC_02 = [
       "<p>Kämpfe và cộng sự tổng hợp 97 nghiên cứu về nhạc nền. Kết quả cho thấy lợi ích nhỏ với việc đơn giản hoặc lặp lại và tác động bất lợi nhỏ với việc phức tạp. Bạn có thể thử bật nhạc khi đổi tên tệp theo mẫu và thử tắt khi viết một đoạn lập luận.</p>",
       "<p>Theo giả thuyết của Thompson và cộng sự, lợi ích có thể đến từ việc nhạc giúp bạn tỉnh táo hơn hoặc cải thiện tâm trạng. Cách giải thích này áp dụng cho nhạc nền nói chung. Tác dụng riêng của lofi vẫn là câu hỏi mở.</p>",
       "<h2>Lời hát dễ làm xao nhãng</h2>",
-      "<p>Khi bạn đọc hoặc viết, lời hát khiến bạn phải xử lý thêm câu chữ cùng lúc. Sự cạnh tranh đó phù hợp với hiệu ứng lời nói không liên quan mà Salamé và Baddeley nghiên cứu. Nếu cứ phải quay lại đầu câu, hãy thử tắt nhạc để xem bạn có đọc liền mạch hơn không.</p>",
+      "<ul><li>Nếu cứ phải quay lại đầu câu, hãy thử tắt nhạc để xem bạn có đọc liền mạch hơn không.</li></ul>",
+      "<p>Khi bạn đọc hoặc viết, lời hát khiến bạn phải xử lý thêm câu chữ cùng lúc. Sự cạnh tranh đó phù hợp với hiệu ứng lời nói không liên quan mà Salamé và Baddeley nghiên cứu.</p>",
       "<h2>Thử lofi trên việc đang làm</h2>",
-      "<p>Nếu muốn thử, hãy chọn một việc bạn làm thường xuyên và chia thành hai phần có độ khó tương đương. Làm một phần trong yên lặng và một phần có nhạc, với cùng khoảng thời gian.</p>",
-      "<ul><li>Chọn bản không lời để tránh phải nghe thêm câu chữ khi làm việc.</li><li>Chọn bản đều và dễ đoán, ít đoạn đổi đột ngột.</li><li>Để âm lượng thấp, vừa đủ nghe.</li></ul>",
-      "<p>Sau mỗi lượt, ghi lại phần đã làm xong và chỗ phải sửa hoặc đọc lại. Bạn có thể thấy bật nhạc dễ chịu hơn mà vẫn bỏ sót nhiều lỗi hơn. Thử lại với một việc khác trước khi chọn lúc bật nhạc.</p>",
+      "<ol><li>Nếu muốn thử, hãy chọn một việc bạn làm thường xuyên và chia thành hai phần có độ khó tương đương.</li><li>Làm một phần trong yên lặng và một phần có nhạc, với cùng khoảng thời gian.</li></ol>",
+      "<ul><li>Nếu thử nhạc khi đọc hoặc viết, chọn bản không lời để tránh phải nghe thêm câu chữ khi làm việc.</li><li>Khi chọn nhạc cho lượt thử, chọn bản đều và dễ đoán, ít đoạn đổi đột ngột.</li><li>Khi bắt đầu lượt có nhạc, để âm lượng thấp, vừa đủ nghe.</li></ul>",
+      "<p>Sau mỗi lượt, ghi lại phần đã làm xong và chỗ phải sửa hoặc đọc lại. Bạn có thể thấy bật nhạc dễ chịu hơn mà vẫn bỏ sót nhiều lỗi hơn. Nếu định bật nhạc cho việc khác, thử lại với chính việc đó trước.</p>",
       "<h2>Chọn lúc bật nhạc</h2>",
-      "<p>Hãy giữ lofi cho việc bạn làm trôi chảy hơn khi nghe. Để dành một khoảng yên tĩnh, thử cách trong bài <a href=\"/bai-viet/bai-viet.html?bai=lam-viec-tap-trung\">Làm việc tập trung trong thời đại thông báo</a>. Bạn cũng có thể bắt đầu với hướng dẫn <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">Đọc mỗi ngày 20 phút</a>.</p>"
+      "<p>Nếu thử lofi trong buổi <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">đọc 20 phút</a>, hãy ghi lại chỗ bạn phải đọc lại, nếu có, để đối chiếu với lượt đọc trong yên lặng. Để dành một khoảng yên tĩnh, thử cách trong bài <a href=\"/bai-viet/bai-viet.html?bai=lam-viec-tap-trung\">Làm việc tập trung trong thời đại thông báo</a>.</p>"
     ]
   },
   {
@@ -2067,17 +2087,17 @@ export const ARTICLES_DEC_02 = [
       "<p>Lật thẻ nhớ trên Tobirift giúp bạn luyện trí nhớ ngắn hạn và sự tập trung bằng cách tìm các cặp thẻ giống nhau. Hãy tập nhớ mỗi biểu tượng cùng vị trí của nó để lần sau có thể lật đúng ô.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa bàn Lật thẻ nhớ 4×4 nhìn từ trên xuống, một cặp Ngôi sao đã ghép đang ngửa và 14 thẻ còn lại đang úp\"><figcaption>Bàn 4×4 với một cặp Ngôi sao đã ghép.</figcaption></figure>",
       "<h2>Luật lật và ghép thẻ</h2>",
-      "<p>Chọn “Bắt đầu” để mở bàn 4×4 gồm 16 thẻ, chia thành 8 cặp. Bấm hoặc chạm vào từng thẻ để lật. Mỗi lượt lật hai thẻ. Đồng hồ bắt đầu đếm giây từ lần lật đầu tiên và ván chơi không có giới hạn thời gian.</p>",
+      "<p>Khi vào trò chơi, chọn “Bắt đầu” để mở bàn 4×4 gồm 16 thẻ, chia thành 8 cặp. Khi muốn xem mặt thẻ, bấm hoặc chạm vào thẻ để lật. Mỗi lượt lật hai thẻ. Đồng hồ bắt đầu đếm giây từ lần lật đầu tiên và ván chơi không có giới hạn thời gian.</p>",
       "<p>Mỗi lần lật đủ hai thẻ được tính là một lượt, dù hai hình có giống nhau hay không. Hai thẻ giống nhau sẽ nằm ngửa và không thể bấm lại. Nếu hai hình khác nhau, cả hai thẻ sẽ úp lại sau 700 mili giây.</p>",
       "<h2>Nhớ vị trí theo hàng</h2>",
-      "<p>Hãy gắn hình trên thẻ với một vị trí cụ thể ngay khi lật. Ví dụ, nếu thấy Trái tim ở hàng hai, cột ba, hãy nhẩm cả hình lẫn vị trí. Khi gặp Trái tim lần nữa, bạn có một ô cụ thể để quay lại.</p>",
       "<ol><li>Khi cần mở thẻ chưa xem, đi theo từng hàng, từ trái sang phải, để dễ nhớ mình đã xem đến đâu.</li><li>Khi hai thẻ khác hình, nhẩm lại vị trí của từng hình trước khi chúng úp xuống.</li><li>Khi gặp hình từng thấy và còn nhớ ô cũ, hãy lật ô đó để ghép cặp ngay.</li></ol>",
+      "<p>Hãy gắn hình trên thẻ với một vị trí cụ thể ngay khi lật. Ví dụ, nếu thấy Trái tim ở hàng hai, cột ba, hãy nhẩm cả hình lẫn vị trí. Khi gặp Trái tim lần nữa, bạn có một ô cụ thể để quay lại.</p>",
       "<p>Tám lượt là mức thấp nhất về lý thuyết vì mỗi lượt chỉ ghép được một cặp. Khi mới tập, hãy chú ý những lượt bạn phải lật lại một thẻ chỉ để xem hình. Đó là những lượt bạn có thể bớt đi nếu nhớ được ô đã xem.</p>",
       "<h2>Kỷ lục để theo dõi tiến bộ</h2>",
       "<p>Khi ghép đủ 8 cặp, màn hình hiện “Bạn thắng!” Dòng “Hoàn thành sau X lượt, M:SS” cho biết số lượt và thời gian theo phút và giây. Trình duyệt lưu riêng số lượt ít nhất và thời gian nhanh nhất để hiển thị trong mục “Kỷ lục”.</p>",
-      "<p>Chọn “Chơi lại” để thử giảm số lượt bằng cách giữ nguyên thứ tự lật các ô chưa xem. Khi đã quen cách nhớ vị trí, hãy thử rút ngắn thời gian. Màn hình báo “Kỷ lục mới!” khi bạn cải thiện một trong hai mốc.</p>",
+      "<p>Nếu muốn giảm số lượt ở ván sau, chọn “Chơi lại” và giữ nguyên thứ tự lật các ô chưa xem. Khi đã quen cách nhớ vị trí, hãy thử rút ngắn thời gian. Màn hình báo “Kỷ lục mới!” khi bạn cải thiện một trong hai mốc.</p>",
       "<h2>Chơi ngay một ván</h2>",
-      "<p>Mở <a href=\"/games/memory.html\">Lật thẻ nhớ trên Tobirift</a> và thử nhẩm vị trí của từng hình mới gặp. Sau khi hoàn thành, xem số lượt của ván đó để có mốc so sánh khi chơi lại.</p>"
+      "<ol><li>Khi sẵn sàng thử cách nhớ theo hàng, mở <a href=\"/games/memory.html\">Lật thẻ nhớ trên Tobirift</a> và thử nhẩm vị trí của từng hình mới gặp.</li><li>Sau khi hoàn thành, xem số lượt của ván đó để có mốc so sánh khi chơi lại.</li></ol>"
     ]
   },
   {
@@ -2091,21 +2111,24 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Phim chuyển thể dễ gây tranh cãi khi sửa đúng chi tiết khiến độc giả gắn bó với nguyên tác. Một vai chính bị đẩy lùi hay một đoạn kết bị cắt có thể khiến câu chuyện quen thuộc mang ý nghĩa khác hẳn.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa một cuốn tiểu thuyết mở cạnh dải phim, với hai nhân vật đổi vị trí tiền cảnh và hậu cảnh giữa trang sách và khung hình\"><figcaption>Từ trang sách lên màn ảnh, trọng tâm câu chuyện có thể đổi.</figcaption></figure>",
+      "<h2>Vì sao chi tiết đổi nghĩa phim?</h2>",
+      "<p>Người dẫn dắt quyết định khán giả nhìn biến cố từ đâu. Cách chọn diễn viên có thể đổi cách người xem hiểu vị trí của nhân vật. Phần kết quyết định khán giả còn thấy hậu quả nào của những lựa chọn trước đó. Vì vậy, một thay đổi dễ gây tranh cãi khi nó chạm vào điều độc giả xem là thiết yếu.</p>",
       "<h2>Đổi nhân vật trung tâm</h2>",
+      "<ul><li>Một số khán giả cho rằng <em>Kiều Sở</em> có tình tiết thiếu logic.</li><li>Một số người hâm mộ thất vọng vì những thay đổi của <em>Mùa Hè Nồng Nhiệt</em> so với truyện.</li><li>Một số khán giả cho rằng <em>Vân Tú Hành</em> chuyển trọng tâm từ chí hướng làm quan của nữ chính sang chuyện tình cảm.</li></ul>",
       "<p>Trong tiểu thuyết <em>Lưỡng Kinh Thập Ngũ Nhật</em> của Mã Bá Dung, bổ khoái Ngô Định Duyên dẫn dắt câu chuyện. Bản truyền hình lấy hành trình hồi kinh của Chu Chiêm Cơ làm trục chính. Ngô Định Duyên vẫn có những quyết định làm đổi hướng câu chuyện, như khi anh tự bắt giữ thái tử ở đầu phim.</p>",
       "<p>Khi quyền dẫn dắt chuyển từ một người xuất thân bình dân sang thái tử, khán giả theo dõi biến cố từ một vị thế khác. Việc đặt mục tiêu của thái tử ở trung tâm có thể làm thay đổi cách khán giả theo dõi những lựa chọn ấy.</p>",
-      "<p>Phản ứng với phim Hoa ngữ chuyển thể cũng cho thấy khán giả có thể vướng ở những chỗ rất khác nhau. Các nhận xét về ba bộ phim sau nói đến cả cách xây dựng tình tiết lẫn việc sửa nguyên tác.</p>",
-      "<ul><li>Một số khán giả cho rằng <em>Kiều Sở</em> có tình tiết thiếu logic.</li><li>Một số người hâm mộ thất vọng vì những thay đổi của <em>Mùa Hè Nồng Nhiệt</em> so với truyện.</li><li>Một số khán giả cho rằng <em>Vân Tú Hành</em> chuyển trọng tâm từ chí hướng làm quan của nữ chính sang chuyện tình cảm.</li></ul>",
+      "<p>Phản ứng với phim Hoa ngữ chuyển thể cũng cho thấy khán giả có thể vướng ở những chỗ rất khác nhau. Các nhận xét về ba bộ phim trên nói đến cả cách xây dựng tình tiết lẫn việc sửa nguyên tác.</p>",
       "<h2>Chọn diễn viên khác mô tả</h2>",
       "<p>Việc Jacob Elordi đóng Heathcliff trong <em>Wuthering Heights</em> của Emerald Fennell gây phản ứng vì nguyên tác có những mô tả gợi rằng Heathcliff không phải người da trắng. Với những độc giả chú ý đến các dấu hiệu ấy, ngoại hình góp phần định hình cách họ hiểu vị trí của nhân vật trong câu chuyện.</p>",
       "<h2>Cắt nhân vật và đoạn kết</h2>",
-      "<p><em>Wuthering Heights</em> lược bỏ cả nhân vật lẫn phần kết của tiểu thuyết. Những phần bị cắt cho thấy một bộ phim có thể thu hẹp phạm vi câu chuyện ngay cả khi vẫn giữ cặp nhân vật Catherine và Heathcliff.</p>",
       "<ul><li>Hindley không xuất hiện trong phim.</li><li>Lockwood cũng bị lược bỏ.</li><li>Nửa sau tiểu thuyết, nơi câu chuyện tiếp tục với thế hệ con cái, vắng mặt trong phim.</li></ul>",
+      "<p><em>Wuthering Heights</em> lược bỏ cả nhân vật lẫn phần kết của tiểu thuyết. Những phần bị cắt cho thấy một bộ phim có thể thu hẹp phạm vi câu chuyện ngay cả khi vẫn giữ cặp nhân vật Catherine và Heathcliff.</p>",
       "<p>Cắt một cảnh có thể giúp phim đi nhanh hơn. Cắt cả phần kể về thế hệ sau làm thay đổi những gì khán giả được thấy về hậu quả của các lựa chọn trước đó. Vì vậy, hai phiên bản có thể để lại những câu hỏi khác nhau khi kết thúc.</p>",
       "<h2>Diễn giải lại và kỳ vọng</h2>",
+      "<p>Một lỗi dễ gặp là chỉ đếm nhân vật hay cảnh bị cắt. Bạn có thể bỏ sót phần ý nghĩa đã đổi dù nhiều tình tiết vẫn còn. Khi so hai bản, hãy xem ai dẫn dắt câu chuyện và đoạn kết còn cho thấy hậu quả nào.</p>",
       "<p>Phần giới thiệu <em>Wuthering Heights</em> gọi phim là một cách diễn giải mới. Cách giới thiệu ấy báo trước rằng đạo diễn sẽ chọn trọng tâm riêng. Độc giả vẫn có thể hỏi liệu lựa chọn mới có thuyết phục khi một phần họ coi là thiết yếu đã bị bỏ đi.</p>",
       "<h2>Chi tiết nào đáng giữ?</h2>",
-      "<p>Khi đọc một bộ trong <a href=\"/truyen/\">kho truyện Tobirift</a>, hãy thử chọn một chi tiết bạn muốn giữ nếu truyện lên phim. Lý do bạn chọn chi tiết ấy cũng có thể giải thích vì sao một bản chuyển thể làm bạn hụt hẫng.</p>"
+      "<ol><li>Khi đọc một bộ trong <a href=\"/truyen/\">kho truyện Tobirift</a>, hãy thử chọn một chi tiết bạn muốn giữ nếu truyện lên phim. Lý do bạn chọn chi tiết ấy cũng có thể giải thích vì sao một bản chuyển thể làm bạn hụt hẫng.</li></ol>"
     ]
   },
   {
@@ -2145,19 +2168,22 @@ export const ARTICLES_DEC_02 = [
     "body": [
       "<p>Để đọc đều mỗi ngày, hãy dành 20 phút ngay sau một việc bạn vốn làm hằng ngày. Đặt sẵn cuốn bạn muốn đọc ở chỗ định ngồi để đến giờ có thể mở sách ngay. Nếu mới đọc lại sau một thời gian nghỉ, bắt đầu với 5–10 phút rồi tăng dần.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Cuốn sách giấy mở trên bàn cạnh ghế, một thẻ đánh dấu trang và đồng hồ hẹn giờ hiển thị 20:00 dưới đèn bàn\"><figcaption>Một góc đọc với sách đặt sẵn trong tầm tay.</figcaption></figure>",
+      "<h2>Vì sao nếp cũ giúp đọc đều?</h2>",
+      "<p>Việc có điểm kết thúc rõ ràng tạo một dấu hiệu dễ nhận ra để mở sách. Cuốn sách để sẵn và trang đã đánh dấu giúp bạn bắt đầu ngay khi có dấu hiệu đó. Đo theo phút giúp buổi đọc có điểm dừng, còn ghi lại thời gian cho thấy giờ nào hợp với lịch và hôm nào cần đọc ngắn hơn.</p>",
       "<h2>Gắn giờ đọc với nếp sẵn có</h2>",
-      "<p>Chọn một việc có điểm kết thúc rõ ràng, chẳng hạn ăn tối hoặc đánh răng. Viết kế hoạch thành một câu cụ thể. Ví dụ, nếu đã dọn bàn sau bữa tối, mình sẽ ngồi ở ghế cạnh đèn và mở cuốn sách để sẵn ở đó.</p>",
+      "<ol><li>Khi tìm mốc để bắt đầu đọc, chọn một việc có điểm kết thúc rõ ràng, chẳng hạn ăn tối hoặc đánh răng.</li><li>Khi đã có mốc, viết kế hoạch thành một câu cụ thể. Ví dụ, nếu đã dọn bàn sau bữa tối, mình sẽ ngồi ở ghế cạnh đèn và mở cuốn sách để sẵn ở đó.</li></ol>",
       "<h2>Chọn cuốn bạn muốn mở</h2>",
-      "<p>Chọn cuốn khiến bạn tò mò. Nếu vài buổi đầu vẫn khó muốn mở lại, thử đổi sang một cuốn khác.</p>",
+      "<p>Khi chọn sách cho buổi đầu, chọn cuốn khiến bạn tò mò. Nếu vài buổi đầu vẫn khó muốn mở lại, thử đổi sang một cuốn khác.</p>",
       "<p>Khi sắp đọc hết, chọn sẵn cuốn kế tiếp để giữ nhịp đọc. Nếu thường phải chờ xe, bỏ sách vào túi để có thể đọc vài trang trong lúc đợi.</p>",
       "<h2>Đọc theo đồng hồ</h2>",
-      "<p>Dùng số phút làm mục tiêu cho mỗi buổi. Đến giờ đã chọn, làm theo ba bước sau để dễ tập trung và biết lần tới mở sách ở đâu.</p>",
-      "<ol><li>Bật chế độ Không làm phiền trên điện thoại trước khi mở sách.</li><li>Hẹn giờ 20 phút và dừng khi chuông reo, kể cả khi đang đọc dở chương.</li><li>Đánh dấu trang đang đọc để lần sau mở đúng chỗ.</li></ol>",
+      "<ol><li>Bật chế độ Không làm phiền trên điện thoại trước khi mở sách.</li><li>Hẹn giờ 20 phút và dừng khi chuông reo, kể cả khi đang đọc dở chương.</li><li>Khi chuông reo, đánh dấu trang đang đọc để lần sau mở đúng chỗ.</li></ol>",
+      "<p>Khi lên lịch đọc, dùng số phút làm mục tiêu cho mỗi buổi. Đến giờ đã chọn, làm theo ba bước sau để dễ tập trung và biết lần tới mở sách ở đâu.</p>",
       "<h2>Ghi lại số phút đã đọc</h2>",
-      "<p>Ghi số phút đã đọc vào một bảng theo từng ngày trong tuần. Cuối tuần, nhìn lại xem khung giờ đã chọn có hợp với lịch của bạn không. Nếu muốn nhớ điều vừa đọc, ghi thêm một dòng về chi tiết còn đọng lại.</p>",
+      "<ul><li>Sau mỗi buổi, ghi số phút đã đọc vào một bảng theo từng ngày trong tuần.</li><li>Cuối tuần, nhìn lại xem khung giờ đã chọn có hợp với lịch của bạn không.</li><li>Nếu muốn nhớ điều vừa đọc, ghi thêm một dòng về chi tiết còn đọng lại.</li></ul>",
+      "<p>Một lỗi dễ gặp là đợi đọc hết chương mới chịu dừng. Buổi đọc có thể lấn sang việc kế tiếp và khiến giờ đó khó giữ. Khi chuông reo, hãy đánh dấu chỗ đang đọc để lần sau mở lại.</p>",
       "<p>Nếu lỡ một buổi, cứ mở sách vào khung giờ quen thuộc hôm sau. Khi ngày quá bận, phiên đọc 5–10 phút vẫn giúp bạn quay lại với cuốn đang đọc.</p>",
-      "<h2>Bắt đầu buổi đọc hôm nay</h2>",
-      "<p>Chọn giờ đọc hôm nay và để sẵn cuốn bạn muốn mở. Nếu muốn đọc trên màn hình, hãy chọn một bộ trong <a href=\"/truyen/\">kho truyện Tobirift</a> hoặc xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn chỉnh trang đọc</a> để chỉnh cỡ chữ cho vừa mắt.</p>"
+      "<h2>Đánh dấu trang khi chuông reo</h2>",
+      "<p>Khi chuông reo hôm nay, đánh dấu chỗ vừa dừng trong cuốn sách hoặc trong bộ bạn đang đọc từ <a href=\"/truyen/\">kho truyện Tobirift</a>. Nếu muốn chỉnh cỡ chữ cho vừa mắt, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn chỉnh trang đọc</a>.</p>"
     ]
   },
   {

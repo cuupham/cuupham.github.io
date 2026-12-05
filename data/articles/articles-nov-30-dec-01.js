@@ -73,21 +73,22 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "body": [
       "<p>AI có thể giúp bạn nắm ý chính của một bài dài hoặc sửa một bản nháp trước khi gửi. Mỗi công cụ giúp ở một khâu khác nhau. Chọn đúng khâu sẽ giúp bạn dành thêm thời gian cho những đoạn cần tự đọc kỹ.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Màn hình máy tính mở một bài đọc có phần tóm tắt bằng AI bên cạnh bản nháp thư xin dời lịch họp\"><figcaption>Dùng AI để nắm ý chính của bài đọc và góp ý cho bản nháp.</figcaption></figure>",
+      "<h2>Vì sao cần giữ bản gốc?</h2>",
+      "<p>Tóm tắt, đọc thành tiếng, sửa câu và dịch đều giúp bạn đi qua tài liệu theo một cách khác. Khi cần dùng kết quả, bản gốc cho biết chi tiết nào đã mất hoặc đổi nghĩa. Đó có thể là điều kiện trong một hướng dẫn hoặc ngày giờ và giọng điệu trong thư. Với nhiều tài liệu, nguồn gốc từng đoạn giúp phân biệt điều người khác viết với điều bạn tự quan sát.</p>",
       "<h2>Tóm tắt và nghe bài</h2>",
-      "<p>Copilot trong chế độ đọc của Microsoft Edge có thể tóm tắt trang web đang mở. Với bài hướng dẫn trồng cây, bạn có thể xem tóm tắt trước để biết bài có nói về cách tưới không. Sau đó, mở đoạn gốc để xem tác giả dặn gì khi trời mưa.</p>",
-      "<p>Tính năng đọc thành tiếng của Edge chuyển chữ trên trang thành giọng nói và cho bạn chỉnh tốc độ. Bạn có thể bật để nghe một bài báo trong lúc gấp quần áo. Gặp một đoạn giải thích bằng biểu đồ, hãy dừng lại để nhìn hình và đọc chú thích.</p>",
+      "<ul><li>Copilot trong chế độ đọc của Microsoft Edge có thể tóm tắt trang web đang mở. Với bài hướng dẫn trồng cây, bạn có thể xem tóm tắt trước để biết bài có nói về cách tưới không. Nếu phần tóm tắt có nhắc đến cách tưới, mở đoạn gốc để xem tác giả dặn gì khi trời mưa.</li><li>Tính năng đọc thành tiếng của Edge chuyển chữ trên trang thành giọng nói và cho bạn chỉnh tốc độ. Bạn có thể bật để nghe một bài báo trong lúc gấp quần áo. Gặp một đoạn giải thích bằng biểu đồ, hãy dừng lại để nhìn hình và đọc chú thích.</li></ul>",
       "<h2>Sửa bản nháp</h2>",
+      "<ol><li>Khi cần xin dời lịch họp, viết lời nhắn trước.</li><li>Khi đã có bản nháp, dùng Grammarly để đề nghị một cách diễn đạt ngắn gọn hơn.</li><li>Trước khi gửi, đọc lại bản nháp để kiểm tra ngày giờ và giữ nguyên những chỗ bạn vẫn đang hỏi ý kiến. Chẳng hạn, câu hỏi liệu thứ Sáu có tiện không rất dễ thành lời xác nhận sẽ họp vào thứ Sáu.</li></ol>",
       "<p>Bạn có thể thử với thư xin dời lịch họp.</p>",
-      "<ol><li>Viết lời nhắn xin dời lịch họp.</li><li>Dùng Grammarly để đề nghị một cách diễn đạt ngắn gọn hơn.</li><li>Đọc lại bản nháp trước khi gửi. Kiểm tra ngày giờ và giữ nguyên những chỗ bạn vẫn đang hỏi ý kiến. Chẳng hạn, câu hỏi liệu thứ Sáu có tiện không rất dễ thành lời xác nhận sẽ họp vào thứ Sáu.</li></ol>",
       "<h2>Dịch để nắm ý</h2>",
-      "<p>DeepL Translator hỗ trợ tiếng Việt, nên bạn có thể dùng nó khi đọc một hướng dẫn bằng tiếng Anh. Thử dịch cả đoạn quanh một từ khó để có thêm ngữ cảnh. Nếu đó là bước bạn sắp làm theo, hãy mở bản gốc để kiểm tra điều kiện đi kèm.</p>",
+      "<p>DeepL Translator hỗ trợ tiếng Việt, nên bạn có thể dùng nó khi đọc một hướng dẫn bằng tiếng Anh. Khi gặp một từ khó, thử dịch cả đoạn quanh từ đó để có thêm ngữ cảnh. Nếu đó là bước bạn sắp làm theo, hãy mở bản gốc để kiểm tra điều kiện đi kèm.</p>",
       "<p>Khi đọc thư dịch, chú ý cách xưng hô và giọng điệu của người gửi. Một câu nhắc nhẹ có thể nghe giống mệnh lệnh trong tiếng Việt. Trước khi trả lời, hãy xem các câu liền trước và sau để hiểu người gửi đang đề nghị hay đã chốt việc.</p>",
       "<h2>Gom tài liệu và ghi chú</h2>",
-      "<p>Gemini Notebook, tên mới của NotebookLM, cho phép gom tài liệu vào một sổ và đặt câu hỏi dựa trên nguồn đã thêm. Khi đọc các bài về cùng chủ đề, bạn có thể hỏi chúng giải thích khác nhau ở điểm nào. Hãy mở đoạn được dẫn để xem sự khác biệt nằm ở đâu.</p>",
-      "<p>Bạn cũng có thể lưu câu trả lời thành ghi chú để đọc lại sau. Nếu đang tìm hiểu cách chăm một chậu cây, hãy ghi thêm điều bạn quan sát được ở nhà. Ghi ngày và nguồn khi lưu để lần sau nhận ra đâu là tài liệu, đâu là trải nghiệm của mình.</p>",
-      "<aside class=\"callout\">Giữ bản gốc trong tầm tay để kiểm tra chi tiết bạn định dùng.</aside>",
+      "<aside class=\"callout\">Khi định dùng một chi tiết, giữ bản gốc trong tầm tay để kiểm tra.</aside>",
+      "<p>Gemini Notebook, tên mới của NotebookLM, cho phép gom tài liệu vào một sổ và đặt câu hỏi dựa trên nguồn đã thêm. Khi đọc các bài về cùng chủ đề, bạn có thể hỏi chúng giải thích khác nhau ở điểm nào. Nếu câu trả lời nêu một khác biệt, hãy mở đoạn được dẫn để xem sự khác biệt nằm ở đâu.</p>",
+      "<p>Nếu muốn đọc lại câu trả lời sau, bạn có thể lưu thành ghi chú. Nếu đang tìm hiểu cách chăm một chậu cây, hãy ghi thêm điều bạn quan sát được ở nhà. Khi lưu ghi chú, ghi ngày và nguồn để lần sau nhận ra đâu là tài liệu, đâu là trải nghiệm của mình.</p>",
       "<h2>Bắt đầu ở đâu</h2>",
-      "<p>Chọn một đoạn ngắn bạn đang muốn đọc để thử một cách làm ở trên. Nếu muốn đọc truyện trên Tobirift, hãy mở <a href=\"/truyen/\">kho truyện Tobirift</a> hoặc xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> trước khi bắt đầu. Bài hướng dẫn chỉ cách chỉnh trang đọc cho vừa mắt.</p>"
+      "<p>Khi muốn thử một cách làm, chọn một đoạn ngắn bạn đang muốn đọc để làm thử. Nếu muốn đọc truyện trên Tobirift, hãy mở <a href=\"/truyen/\">kho truyện Tobirift</a> hoặc xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> trước khi bắt đầu. Bài hướng dẫn chỉ cách chỉnh trang đọc cho vừa mắt.</p>"
     ]
   },
   {
