@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tin về phòng Lưu có bản vật cũ đã nhận cùng tình trạng khóa. Cậu nhờ Vạn cất vào phần tin sửa, tách khỏi hồ sơ hộ kiếm. Một chốt thay đúng không xác nhận người kế vị, cũng chưa mở đường cho cậu ra bến; nhưng ngoài kia đã có một vật làm xong mà không cần ai che phần chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch357.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến ngày tám trăm bốn mươi sáu, nước đã rút khỏi nền kê nhưng thợ vẫn chưa cho mở khóa, ông đứng trên phần đất vừa được kiểm lại, nhìn bộ nâng dựng ngoài vùng dưới guồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch357-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

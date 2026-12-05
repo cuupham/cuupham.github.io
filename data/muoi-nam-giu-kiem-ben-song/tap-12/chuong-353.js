@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ông cúi vào tầm nhìn, nói họ đưa cô tới nơi chăm. Miên gật, không tự ngồi dậy. Sau lưng đội, tiếng gỗ đổ vẫn còn; trong khoảng im phía trái của cô, không ai có một lời hứa đủ chắc để đặt vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch353.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm ba mươi ba, tiếng người báo cắt ngang cơn mưa khi nước chạm vạch dừng, một chiếu đang ở chỗ chờ dưới, người nằm vừa xin nghỉ vì buồn nôn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch353-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

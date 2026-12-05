@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trời tối, người coi đổi phiên đo nước. Ông đặt bản điều kiện dừng cạnh bảng còn người dưới xóm, để người sau đọc cả hai trước khi gọi. Chốt mới nằm trong hòm khô; điều họ phải giữ qua đêm là khả năng rời đường khi nước thôi cho họ dùng nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch352.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm ba mươi hai, vệt nước nằm cách chân chống một khoảng bùn mới sẫm, thợ mang chốt đúng cỡ tới đập nhưng chưa mở hòm dụng cụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch352-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
