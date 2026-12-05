@@ -26,3 +26,18 @@ export const CHUONG = {
     "An trở lại bàn, xếp tập bìa xanh Kiệt mang bên cạnh nguồn xác minh. Trong đó có một thẩm quyền công việc có thật, vài lời giải thích không được tài liệu ủng hộ và những phần ông đã nhận sau khi được hỏi cụ thể. Cô không vứt bỏ tập ấy vì đã có lời nhận khác. Giữ cả đường kiểm tra gỡ tội là cách để ngày sau bất kỳ ai cũng thấy kết luận đã đi qua đâu. Trên bìa khoản số dư, cô viết việc cần làm tiếp: bảo toàn đúng số tiền, đúng chủ thể, trước khi câu hứa bù trở thành lý do cho một lần chờ nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kiệt đưa tới một tập giấy kẹp bìa xanh, trên cùng là ảnh chụp một bản phân công do giám đốc ký đầu năm. Ông đặt nó trước mặt Hoài An, chỉ dòng giao vận hành xử lý công nợ và mua sắm phục vụ tòa nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

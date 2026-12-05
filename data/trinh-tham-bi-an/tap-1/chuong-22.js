@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi hết ca, Quân gấp bản của mình cho vào ngăn tài liệu khô, cạnh chứng chỉ nghề. Tờ giấy sạch không xóa những buổi anh bị nhìn khác đi, cũng chẳng trả lại Mai. Nhưng sáng mai anh có thể mở tủ điện mà không phải bắt đầu bằng chuyện mình không làm. Anh khóa ngăn, thử đèn hành lang theo lịch. Ánh sáng bật lên từng đoạn, tới tận chiếu nghỉ nơi người lao công đã đặt biển sàn ướt. Quân xoay biển về hướng người đi xuống, rồi mới xách túi ra cổng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Quân nhận phong bì của Dung lúc vừa tháo găng. Anh không mở ngay, đặt nó trên chiếc ghế tránh khỏi chỗ tường đang ẩm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

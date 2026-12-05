@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiếc máy nước ngoài hành lang đã hết tiếng ù khi An ra về. Cô nhớ tờ danh mục mới: phí đã nhận, phí mới hứa, khoản tự nguyện giao nộp còn chờ xác nhận. Không dòng nào được ghi là sự đổi chác lấy lời khai. Ngày mai Kiệt sẽ có thêm cơ hội giải thích, và các hướng gỡ tội vẫn cần được kiểm tra. Hôm nay, phần được trả công để mọi câu hỏi dừng ở Bảo đã bắt đầu nói bằng nguồn riêng của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bảo đọc chậm đến chỗ trả nợ rồi dừng. An đưa bản ghi cho anh xem theo buổi làm việc, để anh tự chỉ câu muốn sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

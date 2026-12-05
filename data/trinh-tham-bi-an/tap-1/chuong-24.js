@@ -25,3 +25,18 @@ export const CHUONG = {
     "Mưa dứt khi họ ký xong biên bản trao đổi, chưa phải quyết định trả tiền cuối cùng. Người kiểm tra buộc lại tập phụ lục theo thứ tự đã sửa. An cầm một bản, thấy mép giấy hằn lên lòng bàn tay. Thiệt hại không nhỏ đi vì được tính cẩn thận, nhưng cuối cùng mỗi số đã có căn cứ để người phải trả không thể lảng đi và người không nợ không phải cúi đầu nhận. Cô đặt tập ấy vào hồ sơ chuyển tiếp, bên cạnh danh mục tiền cùng tài sản còn chờ xử lý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bảng đánh giá tài chính tới trong một buổi mưa muộn. Người mang hồ sơ đặt nó giữa bàn, yêu cầu tắt quạt vì những trang phụ lục chưa đóng hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
