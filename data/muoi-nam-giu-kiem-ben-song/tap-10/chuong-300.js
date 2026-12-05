@@ -25,3 +25,18 @@ export const CHUONG = {
     "Đến giờ, Miên mang túi đi. Lưu ở lại nhìn nốt chiếc đò đã ra khỏi vệt sáng, không chờ nó quay đầu vì mình. Trong phòng khô ở kinh, thân kiếm vẫn nằm nguyên chỗ có người chịu giữ; ở đây, một buổi tối đã được sống hết mà chưa cần nối thêm vào nó một lưỡi kiếm, một lời hứa hay một người phải ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch300.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm chín mươi, Miên gấp góc khăn để chiếc cốc khỏi trượt trên bàn, rồi hỏi Lưu muốn nghe chuyện buổi học hay nhìn nước một lúc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch300-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
