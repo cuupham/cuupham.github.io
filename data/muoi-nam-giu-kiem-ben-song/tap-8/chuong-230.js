@@ -33,3 +33,18 @@ export const CHUONG = {
     "Trước khi cất bản đối, Lưu nhờ ghi riêng câu chưa trả: số bàn giao ấy dẫn phần thân thép tới đâu, và có gì chứng tên Trấn Lưu. Cậu chưa có kiếm để nhận, chỉ có hai đường vật đã tách cùng một ngày chưa lên đường. Lần này cậu giữ được cả câu hỏi lẫn ngày ấy, không bắt người bên cạnh phải nợ mình một chuyến đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm tám mươi mốt, Hực thử chiếc ghế thấp bằng lòng bàn tay trước khi đặt bát xuống, nó không còn lắc, Lưu vẫn cần người kê chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

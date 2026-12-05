@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi trà tới, bát đứng vững trên ghế thấp. Lưu nhìn một lúc rồi nhờ viết thư về: ghế đã sửa, con còn muốn học nghề, nhưng chưa thử tay. Cậu không biết thầy đọc xong có nhẹ lòng không; lần này cậu chỉ gửi điều thật đã làm, không gửi một lời hứa hồi phục để thầy yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm bảy mươi tư, mùi dầu gỗ trong lá thư mỏng hơn mùi trà trên bàn, Nghiêm gửi kèm một mảnh kê thường dùng ở Thu Thủy, không gửi thanh kiếm nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
