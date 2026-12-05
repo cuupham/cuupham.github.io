@@ -13,3 +13,18 @@ export const CHUONG = {
     "Sáng sau, thư từ cơ quan giám sát báo yêu cầu sổ cuối đã được nhận, cần bổ sung danh mục phiên biểu. Hòe có phần lớn số hiệu từ bản xem trước, phần còn lại phải hỏi nơi ban hành. Kha nhận hai trang trong giờ cho phép, đánh dấu chỗ nguồn thiếu rồi giao lại. Chương việc không kết bằng bắt một người hay trả hết tiền. Nhưng bây giờ lời nói về dấu đã đứng cạnh dấu thật, và người bị hỏi có ngày phải trả lời. Cậu gấp lịch nghỉ, đặt lên tập sổ trước khi ra ăn cùng những người đang đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng sau, thư từ cơ quan giám sát báo yêu cầu sổ cuối đã được nhận, cần bổ sung danh mục phiên biểu. Hòe có phần lớn số hiệu từ bản xem trước, phần còn lại phải hỏi nơi ban hành. Kha nhận hai trang trong giờ cho phép, đánh dấu chỗ nguồn thiếu rồi giao lại. Chương việc không kết bằng bắt một người hay trả hết tiền. Nhưng bây giờ lời nói về dấu đã đứng cạnh dấu thật, và người bị hỏi có ngày phải trả lời. Cậu gấp lịch nghỉ, đặt lên tập sổ trước khi ra ăn cùng những người đang đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

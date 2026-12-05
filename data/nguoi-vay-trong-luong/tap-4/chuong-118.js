@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đêm, cậu xếp các phong bì thành hai chồng theo nơi nhận, không theo ai nghe tử tế hơn. Miên tắt bớt đèn, để một ngọn trên bản đồ bến. Những người giữ cùng một hệ cân đã bắt đầu kéo sổ về hai phía; sáng mai đoàn vẫn phải đưa đủ người qua cây cầu chỉ chịu từng chuyến nhỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, cậu xếp các phong bì thành hai chồng theo nơi nhận, không theo ai nghe tử tế hơn. Miên tắt bớt đèn, để một ngọn trên bản đồ bến. Những người giữ cùng một hệ cân đã bắt đầu kéo sổ về hai phía; sáng mai đoàn vẫn phải đưa đủ người qua cây cầu chỉ chịu từng chuyến nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

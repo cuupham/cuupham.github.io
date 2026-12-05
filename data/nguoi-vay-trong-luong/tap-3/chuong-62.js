@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, Kha không thấy anh trong hàng nữa. Trên ghế còn vệt cát mỏng, người quét sân gom vào xẻng trả kho. Miên bảo mai họ có thể hỏi qua bàn tiếp nhận, đừng tự xuống xưởng tìm anh. Cậu gật, giữ tờ mẫu đã được phép sao cùng số liên hệ anh chọn để lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một người thợ trong hàng ngồi xuống quá nhanh, túi cát va chân ghế. Kha đưa nước, hỏi có cần gọi y tế không. Người ấy tên Vực, làm xưởng chân neo tầng thấp. Anh bảo đã trả hết nợ phép từ nửa đêm, nhưng giám công yêu cầu đeo tiếp để trừ khoản ứng thuốc. Vòng đo trên cổ tay anh không có vạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

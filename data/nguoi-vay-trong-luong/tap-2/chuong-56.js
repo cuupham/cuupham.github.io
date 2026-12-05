@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, họ làm thêm bản sao gửi đi ba nơi đã có người nhận xác nhận. Kha không nghĩ các bản sao sẽ tự bảo vệ mọi người. Cậu kiểm lại danh sách địa chỉ kín, rồi cùng Miên đổi đường đi lấy nước để không dẫn ai tới chỗ Sậy ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông cười, nói vậy nên bỏ cái tên chợ mua năm sống khỏi miệng. Từ sau vách, Sậy bước ra. Chị bảo đó là tên người ở đây dùng cho những năm họ không được tự chọn giường ngủ. Chị không cần một phép lạ mới biết thứ mình mất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

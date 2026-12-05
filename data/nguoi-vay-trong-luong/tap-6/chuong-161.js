@@ -13,3 +13,18 @@ export const CHUONG = {
     "Trước khi ngủ, cậu mở bản chép Ích tới dòng người thợ nhận không biết làm đèn. Hôm nay Uẩn cũng phải nói một mẫu không giữ được tiếng mẹ. Hai câu không làm nghề kém đi. Kha ghi phần phải sửa ở hướng dẫn lớp, xin người tới sau biết họ sẽ học gì trước khi trả phí. Cậu ngủ mà không nghe lại giọng trong đầu, tới sáng mới nhớ đã qua một đêm không cần kiểm xem cánh cửa nào đang gọi tên mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi ngủ, cậu mở bản chép Ích tới dòng người thợ nhận không biết làm đèn. Hôm nay Uẩn cũng phải nói một mẫu không giữ được tiếng mẹ. Hai câu không làm nghề kém đi. Kha ghi phần phải sửa ở hướng dẫn lớp, xin người tới sau biết họ sẽ học gì trước khi trả phí. Cậu ngủ mà không nghe lại giọng trong đầu, tới sáng mới nhớ đã qua một đêm không cần kiểm xem cánh cửa nào đang gọi tên mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

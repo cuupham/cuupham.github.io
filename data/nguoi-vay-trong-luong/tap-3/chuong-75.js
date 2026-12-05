@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, Hạc gửi bản có giới hạn mẫu và ghi không dùng cho mọi người. Vực nhận để hỏi về cơ chế nghỉ, không lấy số cân của Kha làm chuẩn sức mình. Cậu lau vòng, nhìn vệt trắng hiện trở lại từng chút. Bài học ba điểm vẫn kéo theo một người phải tự đi từng vòng sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lần này cậu giữ một cân qua ba điểm trong hai hơi, cách xa tối đa hai thước. Hai đầu nhận theo phần đã đo, tổng khớp nguồn trong sai số. Kha trả toàn bộ trước, chờ chặn cơ nhận tải rồi mới cho tháo dây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

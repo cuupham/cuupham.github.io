@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về phòng, cậu gặp Miên đang tháo cuộn dây khỏi giấy gói. Một đoạn bị ẩm lúc vận chuyển, cô cắt riêng, ghi để đổi hàng. Cậu kể khoản dự trữ còn nguyên mà người nhận vẫn chưa nhận. Miên nghe rồi hỏi ngày hẹn. Kha đọc ngày ấy, chép lên lịch cạnh giờ khám, không thay giờ khám bằng cuộc họp thêm. Đêm xuống, tiếng búa xa ngừng từng nhịp. Cậu ăn hết phần cơm của mình trước khi cất bản sao, để buổi chờ tiếp theo có chỗ bắt đầu rõ ràng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về phòng, cậu gặp Miên đang tháo cuộn dây khỏi giấy gói. Một đoạn bị ẩm lúc vận chuyển, cô cắt riêng, ghi để đổi hàng. Cậu kể khoản dự trữ còn nguyên mà người nhận vẫn chưa nhận. Miên nghe rồi hỏi ngày hẹn. Kha đọc ngày ấy, chép lên lịch cạnh giờ khám, không thay giờ khám bằng cuộc họp thêm. Đêm xuống, tiếng búa xa ngừng từng nhịp. Cậu ăn hết phần cơm của mình trước khi cất bản sao, để buổi chờ tiếp theo có chỗ bắt đầu rõ ràng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi xưởng xác nhận số máy đã tới bến, Kha nhận bản tin bằng tay phải và cất vào tập phương tiện, không đặt vào tập đồng thuận. Cửa kho mở chưa làm sáu nhà phải rời sân. Ngoài hiên, Miên tháo đôi găng hong trên dây, lộn từng ngón còn ẩm. Cậu hỏi mai cô cần đi sớm không, rồi hẹn bữa sáng theo giờ thật. Sau nhiều con dấu, vẫn có thứ phải chờ khô bằng gió, không thể giục bằng một tờ giấy vừa được phép mang đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi xưởng xác nhận số máy đã tới bến, Kha nhận bản tin bằng tay phải và cất vào tập phương tiện, không đặt vào tập đồng thuận. Cửa kho mở chưa làm sáu nhà phải rời sân. Ngoài hiên, Miên tháo đôi găng hong trên dây, lộn từng ngón còn ẩm. Cậu hỏi mai cô cần đi sớm không, rồi hẹn bữa sáng theo giờ thật. Sau nhiều con dấu, vẫn có thứ phải chờ khô bằng gió, không thể giục bằng một tờ giấy vừa được phép mang đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

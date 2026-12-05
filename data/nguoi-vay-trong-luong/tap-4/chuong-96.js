@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Kha ngủ trong gian sát bếp. Tiếng ho ở giường bên vọng qua vách mỏng. Cậu chưa biết nó do rét hay bụi, chưa biết tiền cước đi đâu. Điều chắc chắn là căn bếp có người sống, và sáng mai cậu phải sửa chữ kho bỏ trên bản đồ trước khi sửa bất cứ con số nào khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Kha ngủ trong gian sát bếp. Tiếng ho ở giường bên vọng qua vách mỏng. Điều chắc chắn là căn bếp có người sống, và sáng mai cậu phải sửa chữ kho bỏ trên bản đồ trước khi sửa bất cứ con số nào khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

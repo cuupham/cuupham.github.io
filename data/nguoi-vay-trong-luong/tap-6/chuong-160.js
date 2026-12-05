@@ -13,3 +13,18 @@ export const CHUONG = {
     "Về nhà cân, Miên đang nghỉ, Tụ đã nhận lượt kiểm cổng và Xoan đã khép sổ sau bữa. Kha không mở bốn trang ngay. Cậu kể mình dừng ở nhịp thứ sáu dù được phép tối đa tám, rồi nghe cô kể một ngày chẳng có dây nào cần cô sửa. Ngoài sân, Hinh đem chiếc que đo khay cất trên giá. Người xưa để lại máy, người hôm nay để lại một que tre. Kha ngồi trong tiếng bếp, chưa biết sẽ giữ được bao nhiêu, nhưng tối nay không muốn lấy tiếng của bất cứ người nào làm cánh cửa để bỏ những người đang nói cạnh mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà cân, Miên đang nghỉ, Tụ đã nhận lượt kiểm cổng và Xoan đã khép sổ sau bữa. Kha không mở bốn trang ngay. Cậu kể mình dừng ở nhịp thứ sáu dù được phép tối đa tám, rồi nghe cô kể một ngày chẳng có dây nào cần cô sửa. Ngoài sân, Hinh đem chiếc que đo khay cất trên giá. Người xưa để lại máy, người hôm nay để lại một que tre. Kha ngồi trong tiếng bếp, chưa biết sẽ giữ được bao nhiêu, nhưng tối nay không muốn lấy tiếng của bất cứ người nào làm cánh cửa để bỏ những người đang nói cạnh mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

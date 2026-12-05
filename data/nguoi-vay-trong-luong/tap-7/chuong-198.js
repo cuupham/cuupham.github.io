@@ -13,3 +13,18 @@ export const CHUONG = {
     "Ra hiên, Miên đã hết ca dây, ghé theo lời hẹn ăn chiều. Kha kể thử được một đoạn rồi phải dừng, nói rõ mình vừa tự trả hết nợ, chưa có quyền làm ngoài lớp. Cô hỏi cậu muốn kể tiếp hay ăn trước. Cậu chọn ăn, thấy tay trái vẫn rung khi đưa thìa nên đổi sang tay phải. Bên kia sân một người đẩy xe hàng qua bậc vừa sửa. Không có sức mạnh mới nào đang giữ chiếc xe. Kha nhìn người ấy nhờ bạn kê bánh, rồi quay lại bát còn ấm của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra hiên, Miên đã hết ca dây, ghé theo lời hẹn ăn chiều. Kha kể thử được một đoạn rồi phải dừng, nói rõ mình vừa tự trả hết nợ, chưa có quyền làm ngoài lớp. Cô hỏi cậu muốn kể tiếp hay ăn trước. Cậu chọn ăn, thấy tay trái vẫn rung khi đưa thìa nên đổi sang tay phải. Bên kia sân một người đẩy xe hàng qua bậc vừa sửa. Không có sức mạnh mới nào đang giữ chiếc xe. Kha nhìn người ấy nhờ bạn kê bánh, rồi quay lại bát còn ấm của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

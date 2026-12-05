@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, họ đứng ở cầu thấp nhìn thuyền mây của đoàn được thử dây. Kha không bước lên. Cậu gửi thư về Sen, báo sẽ chờ phần nghiệm thu trước khi nhận chặng mới. Phía dưới thành vẫn là khoảng trời chưa thấy đáy; phía sau khoảng ấy có một căn bếp đang được nhiều người giữ, và từng ngày của nó vẫn được đếm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, họ đứng ở cầu thấp nhìn thuyền mây của đoàn được thử dây. Kha không bước lên, gửi thư về Sen báo sẽ chờ phần nghiệm thu. Phía dưới thành là khoảng trời chưa thấy đáy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

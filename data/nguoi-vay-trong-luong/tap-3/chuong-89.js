@@ -11,3 +11,18 @@ export const CHUONG = {
     "Ra khỏi bến, Miên mua hai củ nướng chia ba. Du ăn phần nhỏ rồi đòi đổi vì ai cũng biết anh chưa ăn trưa. Họ cười, tự chia lại. Câu chuyện ngày mai chưa chắc còn ba ghế cạnh nhau, nhưng hôm nay vẫn đủ ghế và đủ thời gian nói rõ điều mỗi người cần trước khi lên đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba người ngồi ở sàn bến nhìn bản đồ, Miên đánh dấu ô chưa trả lời. Giữa họ là túi củ nướng chia ba, Du vừa ăn phần nhỏ vừa đòi đổi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

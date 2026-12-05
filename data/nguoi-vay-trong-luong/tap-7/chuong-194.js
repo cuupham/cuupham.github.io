@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Xoan kiểm quỹ trọ đủ kỳ đã hẹn, Hòe niêm yêu cầu rút gọn, còn Kha cất thư nhà trong túi riêng. Cậu hơi buồn khi nhìn danh sách ít đi một tên. Miên hỏi có phải cậu nghĩ liên minh phải lớn dần mỗi buổi mới đúng không. Cậu gật, rồi lấy bút sửa số người đang nhận việc. Tờ giấy trông kém hùng hậu, nhưng ngày mai chẳng ai bị gọi tới một ca mình đã từ chối. Ngoài sân, xe khách cuối đưa người Dải Cỏ về. Kha đứng ở ngưỡng cửa chào, dừng lại trước bậc cao như lời Thoa dặn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Xoan kiểm quỹ trọ đủ kỳ đã hẹn, Hòe niêm yêu cầu rút gọn, còn Kha cất thư nhà trong túi riêng. Cậu hơi buồn khi nhìn danh sách ít đi một tên. Miên hỏi có phải cậu nghĩ liên minh phải lớn dần mỗi buổi mới đúng không. Cậu gật, rồi lấy bút sửa số người đang nhận việc. Tờ giấy trông kém hùng hậu, nhưng ngày mai chẳng ai bị gọi tới một ca mình đã từ chối. Ngoài sân, xe khách cuối đưa người Dải Cỏ về. Kha đứng ở ngưỡng cửa chào, dừng lại trước bậc cao như lời Thoa dặn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

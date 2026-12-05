@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đêm, Kha chép hai danh mục: thư cần chuyển và thiết bị chưa mở. Một danh mục có thể đi cùng đoàn ngay, danh mục kia cần người đủ quyền cùng phương án ngắt an toàn. Ngoài cửa, hòm thư được lau sạch để nhận phong bì mới. Chưa có thư nào tới đích, nhưng ít nhất chúng thôi bị gọi là thư không đúng đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, Kha chép hai danh mục: thư cần chuyển và thiết bị chưa mở. Ngoài cửa, hòm thư được lau sạch để nhận phong bì mới. Chưa có thư nào tới đích, nhưng ít nhất chúng thôi bị gọi là thư không đúng đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối ấy bữa cơm có thêm cá khô. Không ai mở tiệc giải thoát. Nhạn ngủ mà không phải kê thùng dụng cụ sát cửa để kịp chạy theo xe gọi ca sáng, và Miên thôi giật mình mỗi khi nghe bánh xe ngoài ngõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đọc xong muốn đem tiền cước còn dư giúp nhà trú. Miên hỏi khoản dư thuộc ai. Tiền ấy hội thợ đã góp để mang vật liệu về; cậu giữ trong túi không có nghĩa cậu được đổi mục đích. Cậu đặt nó trở lại phong bì, viết thư xin ý kiến thay vì tự quyết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

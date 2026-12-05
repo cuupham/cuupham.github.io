@@ -11,3 +11,18 @@ export const CHUONG = {
     "Kha ngồi chờ bản ghi tới chiều. Trên bàn ngoài phòng, một người thợ trẻ hỏi liệu từ nay không ai được bán hạn nữa. Cậu trả lời đúng phần quyết định vừa đọc, rồi chỉ bàn tư vấn cho hợp đồng riêng. Câu ngắn ấy kém thỏa lòng hơn lời hứa, nhưng không khiến người ta về xưởng dựa vào quyền chưa được cấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cơ quan dân sự mở phiên hỏi đại lý cước. Người đại diện mang giấy ủy quyền có dấu Thượng khố, yêu cầu rút toàn bộ sơ đồ khỏi bảng công khai vì ảnh hưởng uy tín. Cẩn đưa bản chỉ có khoản thu và mã, hỏi cụ thể dòng nào sai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

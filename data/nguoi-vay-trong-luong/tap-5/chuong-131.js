@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Miên dẫn người trong nhóm tập lối ra khi tủ lưu giữ có người tới kiểm. Mọi người cần biết tiếng gõ nào là khách, tiếng nào yêu cầu rời sân. Xoan hỏi tại sao dân phải tập còn người giữ tủ thì không. Sáng mai Miên sẽ yêu cầu họ tham gia chung. Kha nhìn những bước chân chậm quanh ghế, chưa thể đi cùng hết lượt. Các tên đảo mới nằm trên bàn không còn chỉ là ô tiền, và ngay trong sân này một lối đi cũng đang phải học lại từ phía người chịu dùng nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Miên dẫn người trong nhóm tập lối ra khi tủ lưu giữ có người tới kiểm. Mọi người cần biết tiếng gõ nào là khách, tiếng nào yêu cầu rời sân. Xoan hỏi tại sao dân phải tập còn người giữ tủ thì không. Sáng mai Miên sẽ yêu cầu họ tham gia chung. Kha nhìn những bước chân chậm quanh ghế, chưa thể đi cùng hết lượt. Các tên đảo mới nằm trên bàn không còn chỉ là ô tiền, và ngay trong sân này một lối đi cũng đang phải học lại từ phía người chịu dùng nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

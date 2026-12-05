@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên đón cậu ở sân, mang tin nhà cân được hẹn kiểm bếp và lối cáng vào sáng sau. Cậu đưa giấy khám trước, nói mình chưa được vận phép. Cô đọc hết rồi gấp lại theo nếp cũ, hỏi cậu có muốn ăn ở phòng hay ngồi dưới mái. Cậu chọn phòng. Chiều ấy, cuộc họp không có cậu; trên ghế bên giường, la bàn Sen cho nằm cạnh tờ lịch tập, cả hai đều chỉ một hướng mà cậu chưa thể tới bằng cách chạy nhanh hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đón cậu ở sân, mang tin nhà cân được hẹn kiểm bếp và lối cáng vào sáng sau. Cậu đưa giấy khám trước, nói mình chưa được vận phép. Cô đọc hết rồi gấp lại theo nếp cũ, hỏi cậu có muốn ăn ở phòng hay ngồi dưới mái. Cậu chọn phòng. Chiều ấy, cuộc họp không có cậu; trên ghế bên giường, la bàn Sen cho nằm cạnh tờ lịch tập, cả hai đều chỉ một hướng mà cậu chưa thể tới bằng cách chạy nhanh hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

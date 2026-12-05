@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Kha ăn cùng người lái chờ về Hõm Chìm. Ông hỏi họ đã tìm ra đáy biển chưa. Cậu nói chưa, nhưng tìm được một nơi đang nhận tải và cần mở sổ. Người lái gật, cất thêm một túi đậu cho bếp dưới. Có những thứ vẫn xuống được trước khi sự thật có đủ chữ ký để đi lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Kha ăn cùng người lái chờ về Hõm Chìm. Ông hỏi họ đã tìm ra đáy biển chưa. Cậu nói chưa, nhưng tìm được một nơi đang nhận tải và cần mở sổ. Người lái gật, cất thêm một túi đậu cho bếp dưới. Có những thứ vẫn xuống được trước khi sự thật có đủ chữ ký để đi lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

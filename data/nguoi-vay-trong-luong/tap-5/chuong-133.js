@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà cân, cô đặt đoạn nối lên bàn nhưng không kể nó như hình ảnh quyết định mọi chuyện. Nó là một vật hỏng thật, cho một nhu cầu đã có lịch, người chịu và số tiền cụ thể. Tụ cầm lên, thấy mép kim loại mòn mỏng như đế giày mình hay vá. Anh đặt lại đúng chỗ, hỏi Miên đã ăn chưa. Kha nghe câu ấy từ giường, biết chuyến đi đem về nhiều hơn một lý do từ chối: bây giờ có người ở đầu kia mà họ sẽ phải báo tin ngay cả khi chọn điều khiến người ấy thất vọng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà cân, cô đặt đoạn nối lên bàn nhưng không kể nó như hình ảnh quyết định mọi chuyện. Nó là một vật hỏng thật, cho một nhu cầu đã có lịch, người chịu và số tiền cụ thể. Tụ cầm lên, thấy mép kim loại mòn mỏng như đế giày mình hay vá. Anh đặt lại đúng chỗ, hỏi Miên đã ăn chưa. Kha nghe câu ấy từ giường, biết chuyến đi đem về nhiều hơn một lý do từ chối: bây giờ có người ở đầu kia mà họ sẽ phải báo tin ngay cả khi chọn điều khiến người ấy thất vọng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

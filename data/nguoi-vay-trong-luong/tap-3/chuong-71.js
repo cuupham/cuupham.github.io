@@ -11,3 +11,18 @@ export const CHUONG = {
     "Vực nhờ gửi túi áo tới, chưa muốn gặp đông. Kha chuyển nguyên túi còn niêm, chỉ viết địa chỉ nhận cơm nếu cần. Cậu về nhà trọ lúc canh đã nguội, Miên hâm bằng bếp thường. Việc đợi không làm cậu khỏe hơn, nhưng ít nhất không thêm một cuộc đột nhập cho người vừa được bước khỏi phòng phải giải thích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, một thợ học việc mang tới phiếu gửi đồ Vực nhờ chuyển, có dấu tầng bốn, nơi xưởng gọi là phòng hồi phục. Kha đợi ở quầy công cộng, nhìn bóng đèn trong cầu thang thay vì lắng tải qua dây dưới sàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

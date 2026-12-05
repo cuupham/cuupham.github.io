@@ -13,3 +13,18 @@ export const CHUONG = {
     "Kha nghe tới hết, không ghi làm tư liệu cho chuyện người chuyển sinh. Trầm cười khi thấy bút cậu vẫn nằm, hỏi hết công hôm nay rồi phải không. Cậu gật. Bà Dẻ đem bánh ra cho ông mua mang về, gói riêng phần còn ấm để khỏi đọng nước. Trầm trả đủ, hẹn tới khi dọn xong sẽ có một buổi ăn không nhìn đồng hồ. Kha nhận lời trong phạm vi mình có thể giữ. Ngoài ngõ, đường vòng mới được treo đèn, còn vệt gỉ trên dầm cao vẫn chờ người kiểm ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nghe tới hết, không ghi làm tư liệu cho chuyện người chuyển sinh. Trầm cười khi thấy bút cậu vẫn nằm, hỏi hết công hôm nay rồi phải không. Cậu gật. Bà Dẻ đem bánh ra cho ông mua mang về, gói riêng phần còn ấm để khỏi đọng nước. Trầm trả đủ, hẹn tới khi dọn xong sẽ có một buổi ăn không nhìn đồng hồ. Kha nhận lời trong phạm vi mình có thể giữ. Ngoài ngõ, đường vòng mới được treo đèn, còn vệt gỉ trên dầm cao vẫn chờ người kiểm ngày mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

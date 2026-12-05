@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trong thư trả Du, Kha kể cây bút cắn sứt vẫn viết được. Cậu chưa viết về cuộc chia rẽ của Nha Cân như một trận đánh đã có hai phe rõ ràng. Người mang cùng dấu có người muốn bảo vệ tuyến hàng, có người sợ thất thu, có người chỉ muốn hết ca. Cậu viết phần chắc chắn hơn: khói hôm nay khiến ngực đau lại, chỗ trú cần bếp an toàn, và một người bạn đã gửi thứ hữu ích mà không phải khoác lại chiếc áo mình đang bị giữ quyền mặc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong thư trả Du, Kha kể cây bút cắn sứt vẫn viết được. Cậu chưa viết về cuộc chia rẽ của Nha Cân như một trận đánh đã có hai phe rõ ràng. Người mang cùng dấu có người muốn bảo vệ tuyến hàng, có người sợ thất thu, có người chỉ muốn hết ca. Cậu viết phần chắc chắn hơn: khói hôm nay khiến ngực đau lại, chỗ trú cần bếp an toàn, và một người bạn đã gửi thứ hữu ích mà không phải khoác lại chiếc áo mình đang bị giữ quyền mặc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bản thiết kế tới người kiểm độc lập với tải dư, đường lực, chặn từng bậc và phương án không tiếp tục. Khoảng khối lượng chưa chắc làm thiết bị lớn và chi phí nặng hơn, nhưng vẫn còn giới hạn khả thi cho đảo nhỏ ấy. Chưa có lệnh vận hành. Kha tháo quả cân khỏi khung gỗ, đặt vào hộp bằng tay phải. Mô hình nhẹ hẳn khi không còn tải, điều mà đảo thật không được phép làm: sức nặng phải ở đâu đó, dù người xem đã tắt đèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bản thiết kế tới người kiểm độc lập với tải dư, đường lực, chặn từng bậc và phương án không tiếp tục. Khoảng khối lượng chưa chắc làm thiết bị lớn và chi phí nặng hơn, nhưng vẫn còn giới hạn khả thi cho đảo nhỏ ấy. Chưa có lệnh vận hành. Kha tháo quả cân khỏi khung gỗ, đặt vào hộp bằng tay phải. Mô hình nhẹ hẳn khi không còn tải, điều mà đảo thật không được phép làm: sức nặng phải ở đâu đó, dù người xem đã tắt đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

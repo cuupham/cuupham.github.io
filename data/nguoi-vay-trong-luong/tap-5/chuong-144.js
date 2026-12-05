@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm trước khi Sen về, hai bác cháu ngồi dưới mái. Kha kể cái tên Trần Bách không còn hiện lên như lối tắt giải mọi việc, nhưng nỗi nhớ nhà xưởng vẫn đến trong giấc ngủ. Sen hỏi nơi ấy có ai biết cháu sợ không. Cậu nghĩ rất lâu rồi đáp có lẽ không đủ người. Bác đưa tay trái giữ vai cậu. Họ ngồi tới khi Kha nói cần vào tránh lạnh. Câu nói nhỏ kết thúc buổi trò chuyện đúng lúc, lần này không làm cậu thấy mình vừa bỏ dở điều quan trọng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm trước khi Sen về, hai bác cháu ngồi dưới mái. Kha kể cái tên Trần Bách không còn hiện lên như lối tắt giải mọi việc, nhưng nỗi nhớ nhà xưởng vẫn đến trong giấc ngủ. Sen hỏi nơi ấy có ai biết cháu sợ không. Cậu nghĩ rất lâu rồi đáp có lẽ không đủ người. Bác đưa tay trái giữ vai cậu. Họ ngồi tới khi Kha nói cần vào tránh lạnh. Câu nói nhỏ kết thúc buổi trò chuyện đúng lúc, lần này không làm cậu thấy mình vừa bỏ dở điều quan trọng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, họ chọn được mặt đá liền để đóng mốc mới bằng dụng cụ cơ học. Sầm cho lưu ảnh ép và số vị trí ở cả bến lẫn thuyền. Kha không dùng phép hôm ấy. Khi đèn đóng, cậu vẫn mỏi như đã chuyển rất nhiều cân, nhưng vòng tay trắng và bầu trời ngoài kính chưa bị ép thành lời kết luận nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, họ chọn được mặt đá liền để đóng mốc mới bằng dụng cụ cơ học. Sầm cho lưu ảnh ép và số vị trí ở cả bến lẫn thuyền. Kha không dùng phép hôm ấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Ngày chốt mới tới, Đạc cho kiểm và thử lại theo quy trình trước khi đóng kiện. Miên ký nhận phần dây, không ký phần máy ngoài nghề. Kha chỉ nhận bản số đã sửa, đánh dấu nguồn cho người đọc sau. Cửa kho mở, một chiếc xe đi qua không cần mang hợp đồng độc quyền theo. Phía sau vẫn còn nhiều cánh cửa và đơn xét lại của Nghiêu. Cậu gấp hồ sơ ở đúng trang còn việc, nghe tiếng bánh xe chậm dần ngoài sân, rồi đi nghỉ trước giờ khám chiều."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chốt mới tới, Đạc cho kiểm và thử lại theo quy trình trước khi đóng kiện. Miên ký nhận phần dây, không ký phần máy ngoài nghề. Kha chỉ nhận bản số đã sửa, đánh dấu nguồn cho người đọc sau. Cửa kho mở, một chiếc xe đi qua không cần mang hợp đồng độc quyền theo. Phía sau vẫn còn nhiều cánh cửa và đơn xét lại của Nghiêu. Cậu gấp hồ sơ ở đúng trang còn việc, nghe tiếng bánh xe chậm dần ngoài sân, rồi đi nghỉ trước giờ khám chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

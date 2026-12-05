@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều, cậu báo hội kết quả, từ chối đề nghị dùng nó làm lời hứa giữ mọi bến. Bản công khai về khoản thu đã đi, cơ quan giám sát xác nhận nhận yêu cầu sổ bù trừ; việc xét cha Du còn ở bước chuẩn bị tài liệu độc lập. Du nhắn đã có thể nhận thư thường trở lại. Kha viết cho anh chuyện hai khay nhỏ, kể cả buổi dừng trước, rồi hỏi có muốn ăn cùng nếu đường qua. Cậu cất giấy phép, về bữa cơm Miên đã hẹn. Ngoài hiên, xe thư cuối đã rời bến. Cậu đặt lịch ngày mai cạnh chén nước, nhìn phần công đã nhận rồi khép sổ khi Miên gọi thêm cơm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, cậu báo hội kết quả, từ chối đề nghị dùng nó làm lời hứa giữ mọi bến. Bản công khai về khoản thu đã đi, cơ quan giám sát xác nhận nhận yêu cầu sổ bù trừ; việc xét cha Du còn ở bước chuẩn bị tài liệu độc lập. Du nhắn đã có thể nhận thư thường trở lại. Kha viết cho anh chuyện hai khay nhỏ, kể cả buổi dừng trước, rồi hỏi có muốn ăn cùng nếu đường qua. Cậu cất giấy phép, về bữa cơm Miên đã hẹn. Ngoài hiên, xe thư cuối đã rời bến. Cậu đặt lịch ngày mai cạnh chén nước, nhìn phần công đã nhận rồi khép sổ khi Miên gọi thêm cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, bản quy chế mang về có những chữ ký ngắn, bên cạnh là cột điều chưa giao. Kha đặt nó cạnh giấy phép chưa đổi và thư Sen kể bữa canh nhà. Trầm không còn để thấy những câu hỏi mình để dở đã tới tay người mới; cậu nhớ điều ấy mà không đem tên ông lên đầu bản ký. Ngoài mái là trời sâu, những đảo chưa được hạ, những sổ chưa mở. Cậu cất tập để mai gửi, đáp Miên gọi ăn. Lần đầu có một liên minh nhỏ thật sự nhận việc, và phần việc ấy vẫn đủ nhỏ để người trong nó được về ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, bản quy chế mang về có những chữ ký ngắn, bên cạnh là cột điều chưa giao. Kha đặt nó cạnh giấy phép chưa đổi và thư Sen kể bữa canh nhà. Trầm không còn để thấy những câu hỏi mình để dở đã tới tay người mới; cậu nhớ điều ấy mà không đem tên ông lên đầu bản ký. Ngoài mái là trời sâu, những đảo chưa được hạ, những sổ chưa mở. Cậu cất tập để mai gửi, đáp Miên gọi ăn. Lần đầu có một liên minh nhỏ thật sự nhận việc, và phần việc ấy vẫn đủ nhỏ để người trong nó được về ngủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

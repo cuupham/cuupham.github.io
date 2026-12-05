@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Sen gửi tin kiểm neo định kỳ vẫn ổn, cổ tay phải bác không tốt hơn nhưng có người nhận phần việc nâng. Kha đọc dưới đèn, nghe một người sống bằng chữ viết chậm qua đường thư. Cậu đáp muốn có ngày ăn lại bên bếp, chưa đặt chuyến khi lịch khám và việc chưa rõ. Cỗ máy ở phòng Uẩn không mở về Bãi Vành, nhưng có tuyến thật, giá vé thật và người có thể nói hôm nào nhà có giường. Cậu giữ mong muốn ấy trong thư, để nó đủ bình thường mà không phải bớt quý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Sen gửi tin kiểm neo định kỳ vẫn ổn, cổ tay phải bác không tốt hơn nhưng có người nhận phần việc nâng. Kha đọc dưới đèn, nghe một người sống bằng chữ viết chậm qua đường thư. Cậu đáp muốn có ngày ăn lại bên bếp, chưa đặt chuyến khi lịch khám và việc chưa rõ. Cỗ máy ở phòng Uẩn không mở về Bãi Vành, nhưng có tuyến thật, giá vé thật và người có thể nói hôm nào nhà có giường. Cậu giữ mong muốn ấy trong thư, để nó đủ bình thường mà không phải bớt quý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

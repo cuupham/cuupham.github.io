@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà cân, Kha mệt nhiều hơn hôm trước dù vòng vẫn trắng. Thoa rút ngắn buổi lý thuyết kế, chưa tăng phần tập có tải. Cậu xin Hạc giữ bản hình sai để mang về xem lúc nghỉ, ông bảo xem giấy cũng là việc cần giới hạn. Cậu cất nó dưới hộp bút, không mở sau bữa. Ngoài sân, Miên đang học cách giao lượt dẫn cho Tụ khi cô nhận công nơi khác. Mỗi người có một việc mới phải học bằng cách chịu để phần chưa làm được được nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà cân, Kha mệt nhiều hơn hôm trước dù vòng vẫn trắng. Thoa rút ngắn buổi lý thuyết kế, chưa tăng phần tập có tải. Cậu xin Hạc giữ bản hình sai để mang về xem lúc nghỉ, ông bảo xem giấy cũng là việc cần giới hạn. Cậu cất nó dưới hộp bút, không mở sau bữa. Ngoài sân, Miên đang học cách giao lượt dẫn cho Tụ khi cô nhận công nơi khác. Mỗi người có một việc mới phải học bằng cách chịu để phần chưa làm được được nhìn thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

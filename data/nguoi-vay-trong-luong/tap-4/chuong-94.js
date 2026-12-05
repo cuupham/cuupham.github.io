@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đến tầng mây đầu, tiếng thành bị nuốt mất. Khuyết mở bản đồ có một vùng bỏ trắng lớn. Ông bảo người trên cao gọi vùng ấy là biển không đáy vì dây đo chưa chạm nền. Kha nhìn cuộn dây hữu hạn cạnh chân, hiểu tên gọi đã đi xa hơn thứ người đặt tên thực sự từng đo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến tầng mây đầu, tiếng thành bị nuốt mất. Khuyết mở bản đồ có một vùng bỏ trắng lớn. Kha nhìn cuộn dây hữu hạn cạnh chân, hiểu tên gọi đã đi xa hơn thứ người đặt tên thực sự từng đo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

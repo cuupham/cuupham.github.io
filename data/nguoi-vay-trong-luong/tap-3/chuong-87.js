@@ -11,3 +11,18 @@ export const CHUONG = {
     "Cậu trở lại lượt trả cuối, Miên ngồi đọc thư lần nữa cho Du. Vòng về không giữa tiếng bếp trọ gọi cơm. Kha cầm được giấy bằng hai tay, nhìn chữ bác bị nghiêng ở cuối trang và cười rất nhỏ. Có thứ đã tới nhà, đủ thật để bác phải dành cả buổi ghi cách nó đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đang đi vòng cát chậm sau lượt tái kiểm đạt thì thư Sen tới. Miên giữ nó ngoài tầm mắt cậu, đọc trước dòng niêm theo yêu cầu rồi chờ hết lượt nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, Kha tự giặt chiếc khăn bụi đã được xử lý và trả lại. Một vệt xám vẫn bám mép sợi. Cậu phơi nó bên chiếc cốc sứt, nghĩ đến lần đầu tỉnh giữa cầu. Cơ thể này đã đưa cậu qua nhiều bến, không phải một dụng cụ có thể bắt chịu đến vô hạn rồi thay chiếc khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Kha tự giặt chiếc khăn bụi đã được xử lý và trả lại. Một vệt xám vẫn bám mép sợi. Cậu phơi nó bên chiếc cốc sứt, nghĩ đến lần đầu tỉnh giữa cầu. Cơ thể này đã đưa cậu qua nhiều bến, không phải một dụng cụ có thể bắt chịu đến vô hạn rồi thay chiếc khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

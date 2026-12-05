@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà cân, Miên hỏi điều đầu tiên cậu muốn làm với giấy mới. Cậu nói ngủ một giấc không mơ sân kiểm, khiến cô cười rồi đặt ghế dựa sẵn. Hinh xin xem dấu, cậu cho nhìn sau khi rửa tay, giải thích không được đem nó hứa làm nhẹ nhà người khác. Đứa trẻ xoay tờ giấy cho ngay chiều, hỏi phần tư cân lớn bằng gì. Bà Dẻ lấy quả cân nhỏ của lò đặt lên bàn, cả buổi mừng vừa trong một vật cầm được và một nồi canh không ai quên ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà cân, Miên hỏi điều đầu tiên cậu muốn làm với giấy mới. Cậu nói ngủ một giấc không mơ sân kiểm, khiến cô cười rồi đặt ghế dựa sẵn. Hinh xin xem dấu, cậu cho nhìn sau khi rửa tay, giải thích không được đem nó hứa làm nhẹ nhà người khác. Đứa trẻ xoay tờ giấy cho ngay chiều, hỏi phần tư cân lớn bằng gì. Bà Dẻ lấy quả cân nhỏ của lò đặt lên bàn, cả buổi mừng vừa trong một vật cầm được và một nồi canh không ai quên ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
