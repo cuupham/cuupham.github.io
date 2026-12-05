@@ -61,6 +61,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 5–6, chương 11–15",
       "suKien": "Thử cảnh báo mất sóng bằng xác nhận tại đầu chờ và phiếu trên lối bộ, giữ cổng khi thiếu xác nhận. Sửa giá đo, trả công học việc; cha cho đi qua vườn ngoài giờ giao hàng có điều kiện. Đông báo mây tự nhiên; Tây giữ đình chỉ rải, dời chuyến và cảnh báo trước mưa."
+    },
+    {
+      "moc": "Ngày 7–10, chương 16–20",
+      "suKien": "Mưa tự nhiên làm máng sau kho dềnh, Tuân bỏ dãy kê ngoài, bốn bao bột ướt; Tây ghi thiệt hại chưa miễn trách nhiệm. Kiểm ra đế thước lún, không bù ngược số không biết thời điểm. Duyên dừng kiểm động cơ vì đầu kẹp tín hiệu nhiệt lỏng; tiêu điện làm nguội, chưa chạy rải lại. Hai bên đề nghị kiểm liên lạc/quan sát chung, Đông giữ ưu tiên, quyền mùa và bồi thường còn mở."
     }
   ],
   "quanHe": [
@@ -264,6 +268,36 @@ export const STORY_INFO = {
         "id": "chuong-15",
         "soChuong": 15,
         "tieuDe": "Tin đến trước mưa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Khoảng khô bị bỏ lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Bột không còn thành bữa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Hai vạch không cùng gốc",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Lệnh dừng trước cửa gió",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Chỗ trống trong lượt ưu tiên",
         "arc": "arc-01"
       }
     ]
