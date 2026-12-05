@@ -14,3 +14,18 @@ export const CHUONG = {
     "Sau khi khách về, cô mở bản tóm tắt đọc nốt phần bỏ dở. Những ô trắng nằm giữa trang, không còn khiến cô muốn tìm một cái tên để trách ngay. Đã có người trở về đúng ngưỡng rút, có khoản tiền trả công cả lúc họ phải chờ, có những điều người ta vẫn chưa biết. Cô cất giấy vào chỗ tài liệu công khai, để khăn vá bên bát sạch. Ngày hôm sau cô muốn ngủ muộn hơn thường lệ, nếu đêm nay tiếng mưa không đánh thức trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch326.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau khi khách về, cô mở bản tóm tắt đọc nốt phần bỏ dở. Những ô trắng nằm giữa trang, không còn khiến cô muốn tìm một cái tên để trách ngay. Đã có người trở về đúng ngưỡng rút, có khoản tiền trả công cả lúc họ phải chờ, có những điều người ta vẫn chưa biết. Cô cất giấy vào chỗ tài liệu công khai, để khăn vá bên bát sạch. Ngày hôm sau cô muốn ngủ muộn hơn thường lệ, nếu đêm nay tiếng mưa không đánh thức trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch326-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

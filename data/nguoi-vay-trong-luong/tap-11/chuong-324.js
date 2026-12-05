@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, cô phủ khăn lên lưng ghế, thấy căn nhà có thêm một mùi quen mà không ai phải rời nơi ở của mình. Trên cao, hộp chốt đã trở lại kệ với ngày kiểm kế; dưới nền, thư vẫn chờ chuyến thường mang đi. Những khoảng cách ấy không biến mất khi người ta nhớ nhau. Miên gấp thư đủ nhỏ cho phong bì, để cạnh cửa. Cô tắt đèn bàn, đi rửa tay còn dính hồ, nghĩ sáng mai mình sẽ mua thêm ít bánh để dành cho một người tới uống trà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch324.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, cô phủ khăn lên lưng ghế, thấy căn nhà có thêm một mùi quen mà không ai phải rời nơi ở của mình. Trên cao, hộp chốt đã trở lại kệ với ngày kiểm kế; dưới nền, thư vẫn chờ chuyến thường mang đi. Những khoảng cách ấy không biến mất khi người ta nhớ nhau. Miên gấp thư đủ nhỏ cho phong bì, để cạnh cửa. Cô tắt đèn bàn, đi rửa tay còn dính hồ, nghĩ sáng mai mình sẽ mua thêm ít bánh để dành cho một người tới uống trà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch324-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

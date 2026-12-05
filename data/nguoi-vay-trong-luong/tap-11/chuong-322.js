@@ -14,3 +14,18 @@ export const CHUONG = {
     "Miên nghe chuyện sửa chữ khi trả cuộn chỉ mua nhầm màu. Cô không bảo một lỗi nhỏ là chẳng đáng kể. Rêu đã giữ đủ nguồn để sửa được, và vẫn phải sửa. Hai người đổi sang nói món bánh có nhân mới; lần này em nhất định gọi món mình thích chứ không đổi giữa buổi. Trên đường về, Miên thấy tấm bảng ở quầy vẫn ghi lối bổ sung đang chờ xét. Cô đi qua nó tới hiệu sách, mua cuốn có mấy trang rách mà người bán đã chỉ trước, đem về cho một tối chưa có hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch322.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nghe chuyện sửa chữ khi trả cuộn chỉ mua nhầm màu. Cô không bảo một lỗi nhỏ là chẳng đáng kể. Rêu đã giữ đủ nguồn để sửa được, và vẫn phải sửa. Hai người đổi sang nói món bánh có nhân mới; lần này em nhất định gọi món mình thích chứ không đổi giữa buổi. Trên đường về, Miên thấy tấm bảng ở quầy vẫn ghi lối bổ sung đang chờ xét. Cô đi qua nó tới hiệu sách, mua cuốn có mấy trang rách mà người bán đã chỉ trước, đem về cho một tối chưa có hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch322-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
