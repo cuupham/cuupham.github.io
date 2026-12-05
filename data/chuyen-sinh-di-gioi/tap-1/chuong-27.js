@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trên đường về, Mai hỏi con có tiếc vì không ai xin ghi tên con lên giếng không. An đáp chưa từng nghĩ tới, rồi tự cười vì biết đã có lúc mình nghĩ tới chuyện gần như vậy. Mẹ cười theo, bảo giếng nên có số để dễ gọi sửa. Qua ngã rẽ, họ thấy Lộc đang giải thích bảng phí cho một người đến muộn. Bạn chỉ ghế, ngồi xuống nói lại từ đầu dưới ánh đèn trạm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An ở lại cất bàn, chiếc nêm Tự chèn từ sáng rơi ra, làm bát nước sót nghiêng xuống nền, ông nhặt nó bỏ túi, bảo ngày mai dùng cho chân chõng ở nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

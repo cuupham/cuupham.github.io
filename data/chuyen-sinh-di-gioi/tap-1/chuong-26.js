@@ -26,3 +26,18 @@ export const CHUONG = {
     "Mai đưa con về qua giếng đã mở. Người lấy nước xếp hàng ngắn hơn, tiếng gàu chạm thành nghe sáng trong buổi chiều khô. An đứng lại, không cúi nhìn bóng mình dưới nước. Cậu nhìn bàn tay những người đang kéo, chiếc nắp sạch được đặt đúng chỗ, tờ hướng dẫn có rãnh cho ngón tay. Mẹ gọi, cậu đáp ngay và đi theo, tập giấy dưới nách nhẹ hơn sau khi đã có nơi khác giữ đủ bản."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An khắc thử lên bình hỏng trước, hỏi bà có phân được hai mức không, Mai sửa vị trí để rãnh không làm yếu thân, Lộc thêm hình bên bảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
