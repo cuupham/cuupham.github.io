@@ -105,7 +105,7 @@ test('the home stat chips match the story, chapter, and article registries', asy
   await expect(page.locator('.gateway-card[href="/bai-viet/"] .stat-chip')).toHaveText(`${ARTICLES.length} bài viết`);
 });
 
-test('the welcome gate remembers entry, supports replay, and honors the about link', async ({ page }) => {
+test('the welcome gate greets every visit, supports replay, and honors the about link', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await openPage(page, '/index.html');
   const gate = page.locator('#welcome');
@@ -113,10 +113,11 @@ test('the welcome gate remembers entry, supports replay, and honors the about li
   const about = page.locator('#ve');
   await expect(gate).toBeVisible();
   await enterLibrary(page);
-  expect(await page.evaluate(key => localStorage.getItem(key), seenKey)).toBe('true');
+  expect(await page.evaluate(key => localStorage.getItem(key), seenKey)).toBeNull();
 
   await page.reload();
-  await expect(gate).toBeHidden();
+  await expect(gate).toBeVisible();
+  await enterLibrary(page);
   await page.getByRole('button', { name: 'Xem lại lời chào' }).click();
   await expect(gate).toBeVisible();
   expect(await page.evaluate(key => localStorage.getItem(key), seenKey)).toBeNull();

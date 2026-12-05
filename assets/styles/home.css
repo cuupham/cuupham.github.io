@@ -280,3 +280,25 @@
   .welcome-copy h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); }
   .welcome-copy #welcome-note { color: var(--welcome-ink, #394b66); }
 }
+
+/* A quiet, opaque invitation keeps copy readable over the existing Lisa scene. */
+.welcome-copy {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid var(--story-card-line);
+  border-radius: var(--story-card-radius);
+  background: var(--surface);
+  box-shadow: var(--story-card-shadow);
+  --welcome-ink: var(--ink);
+  --welcome-heading: var(--ink);
+  --welcome-heading-shadow: none;
+  --welcome-button-shadow: none;
+}
+.welcome-copy h1 { font-size: clamp(2.5rem, 4.5vw, 4.5rem); }
+.welcome-copy .button { border-radius: var(--story-button-radius); }
+.welcome-action { gap: .5rem; }
+@media (max-width: 35rem), (max-aspect-ratio: 1/1) {
+  .welcome-copy { margin: -1.25rem 1rem 1rem; padding: 1.25rem; gap: .75rem; }
+  .welcome-copy .button { min-height: 3.25rem; padding: .75rem 1.5rem; }
+}
+
+.welcome-action p { margin: 0 0 .25rem; }

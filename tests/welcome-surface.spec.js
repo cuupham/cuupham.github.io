@@ -1,0 +1,45 @@
+const { test, expect } = require('@playwright/test');
+const { readFileSync, mkdirSync } = require('node:fs');
+const { resolve } = require('node:path');
+const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+for(const width of [1440,390]) for(const theme of ['light','dark']) {
+  test(`welcome surface ${width} ${theme}: AA, visit reset, keyboard skip and gift entry`,async({page})=>{
+    await page.setViewportSize({width,height:width===390?844:1000});
+    await page.emulateMedia({colorScheme:theme,reducedMotion:'reduce'});
+    await page.addInitScript(t=>localStorage.setItem('tobirift-theme',t),theme);
+    await page.goto('/');
+    await expect(page.locator('#welcome')).toBeVisible();
+    await page.evaluate(()=>document.fonts.ready);
+    await page.addScriptTag({content:axe});
+    expect(await page.evaluate(async()=>(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}})).violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})))).toEqual([]);
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBe(0);
+    if(process.env.SURFACE_EVIDENCE) {
+      mkdirSync(process.env.SURFACE_EVIDENCE,{recursive:true});
+      await page.screenshot({path:resolve(process.env.SURFACE_EVIDENCE,`after-welcome-${width}-${theme}.png`),fullPage:true});
+    }
+    await page.locator('.welcome-skip').focus();await page.keyboard.press('Enter');
+    await expect(page.locator('#library')).toBeVisible();
+    await expect(page.locator('#library-title')).toBeFocused();
+    expect(await page.evaluate(()=>localStorage.getItem('tobirift:welcome-seen'))).toBeNull();
+    await page.reload();await expect(page.locator('#welcome')).toBeVisible();
+    await page.locator('.welcome-action [data-enter]').click();
+    await expect(page.locator('#library')).toBeVisible();
+    expect(await page.evaluate(()=>localStorage.getItem('tobirift:welcome-seen'))).toBeNull();
+    // Old installations cannot suppress a new visit either.
+    await page.evaluate(()=>localStorage.setItem('tobirift:welcome-seen','true'));
+    await page.reload();await expect(page.locator('#welcome')).toBeVisible();
+  });
+}
+test('Lisa still opens the gift with motion enabled',async({page})=>{
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.goto('/');
+  await expect(page.locator('.welcome-poster')).toBeVisible();
+  await page.locator('.welcome-action [data-enter]').click();
+  await expect(page.locator('#library')).toHaveClass(/is-revealing/);
+  await expect(page.locator('#library')).not.toHaveCSS('clip-path', 'none');
+  if(process.env.SURFACE_EVIDENCE) await page.screenshot({path:resolve(process.env.SURFACE_EVIDENCE,'lisa-gift-opening.png')});
+  await expect(page.locator('#welcome')).toBeHidden({timeout:15000});
+  await expect(page.locator('#library')).toBeVisible();
+  await expect(page.locator('#welcome')).toBeHidden();
+  await expect(page.locator('#library-title')).toBeFocused();
+});
