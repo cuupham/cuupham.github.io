@@ -71,30 +71,20 @@ export const STORY_INFO = {
     {
       "moc": "Sáng ngày 17, chương 4–5",
       "suKien": "Tách lá bồi tại từ đường, tìm bảng công chở gạch. Đào nhận chữ cha, không nhận họ trong phả; hai bản chép có chứng kiến, ông Sản ký đã thấy khoản chưa rõ trả. Nhà vẫn mất tiếng."
+    },
+    {
+      "moc": "Trưa và chiều ngày 17, chương 6–7",
+      "suKien": "Dì nhận đã đặt chỉ, biết điều cấm nhưng không cảnh báo rõ. Dì chia cơm ngoài ngưỡng thay lễ đọc; giao chìa cho Sản, vai chủ lễ chờ các nhà bàn. Thêu nhận tiền công còn lại từ dì."
+    },
+    {
+      "moc": "Ngày 18, chương 8–10",
+      "suKien": "Đào giao vải trừ tiền thuê khung, chưa được cấp sợi mới. Nhiêu kể đã đưa cơm và giúp che vài người trên ghe Cự; chỉ thấy ghe rời, không thấy đắm. Sau kể bà không gọi lại được mặt Cự; nguyên nhân chưa rõ. Nhà Đào vẫn mất tiếng, giữ hai bản lời kể, chưa cho đưa từ đường."
     }
   ],
   "quanHe": [
-    {
-      "nhanVat": [
-        "vu-theu",
-        "vu-thi-ben"
-      ],
-      "moTa": "Tình nuôi dưỡng và điều giấu kín cùng tồn tại; Thêu yêu dì nhưng yêu cầu nói thật; không đồng nhất bảo vệ với tha thứ."
-    },
-    {
-      "nhanVat": [
-        "dao",
-        "tin"
-      ],
-      "moTa": "Đào tự quyết chuyện nhà, Tín có nhu cầu và hành động riêng; người giúp không nói thay mặc nhiên."
-    },
-    {
-      "nhanVat": [
-        "dao",
-        "nguyen-cu"
-      ],
-      "moTa": "Thư và bảng công là chứng cứ gia đình; họ trong phả chưa được con gái thừa nhận."
-    }
+    "Vũ Thêu — Vũ Thị Bến: Tình nuôi dưỡng và điều giấu kín cùng tồn tại; Thêu yêu dì nhưng yêu cầu nói thật; không đồng nhất bảo vệ với tha thứ.",
+    "Đào — Tín: Đào tự quyết chuyện nhà, Tín có nhu cầu và hành động riêng; người giúp không nói thay mặc nhiên.",
+    "Đào — Nguyễn Cự: Thư và bảng công là chứng cứ gia đình; họ trong phả chưa được con gái thừa nhận."
   ],
   "trangThai": TRANG_THAI.DANG_RA,
   "tap1": {
@@ -130,6 +120,36 @@ export const STORY_INFO = {
         "id": "chuong-5",
         "soChuong": 5,
         "tieuDe": "Dấu ngón tay bằng mực",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Chiếc đèn chưa châm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Mâm cơm ngoài ngưỡng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Tấm vải còn trên khung",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Người ngồi phía mũi ghe",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Chỗ treo tờ giấy",
         "arc": "arc-01"
       }
     ]

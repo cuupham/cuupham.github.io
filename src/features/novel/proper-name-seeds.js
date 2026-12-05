@@ -1,7 +1,6 @@
 // Generated canon seeds: node tools/proper-names/generate.mjs; runtime info + chapter inference remain current.
 export const PROPER_NAME_SEEDS = {
   "lang-khong-duoc-goi-ten-nguoi-chet": [
-    "Bản",
     "Bến",
     "Cự",
     "Lụa",
