@@ -247,7 +247,7 @@ export const ARTICLES_DEC_03 = [
     "slug": "bai-viet-sao-luu-tin-nhan-dien-thoai",
     "href": "/bai-viet/bai-viet.html?bai=sao-luu-tin-nhan-dien-thoai",
     "body": [
-      "<p>Hãy sao lưu tin nhắn trên máy cũ rồi khôi phục trong lúc thiết lập máy mới nếu cả hai dùng cùng hệ điều hành. Bài này hướng dẫn tin nhắn của hệ thống. Với ứng dụng chat riêng, hãy dùng tính năng chuyển lịch sử của chính ứng dụng. Khi chuyển từ iPhone sang Android, ưu tiên nối cáp trong lúc thiết lập và chọn Tin nhắn. Máy tương thích có thể sao chép lịch sử SMS, MMS và iMessage. Nếu dùng Wi-Fi, hãy kiểm tra xem màn hình chuyển dữ liệu có mục Tin nhắn trước khi tiếp tục.</p>",
+      "<p>Hãy sao lưu tin nhắn trên máy cũ rồi khôi phục trong lúc thiết lập máy mới nếu cả hai dùng cùng hệ điều hành. Bài này hướng dẫn tin nhắn của hệ thống. Với ứng dụng chat riêng, hãy dùng tính năng chuyển lịch sử của chính ứng dụng.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp hai điện thoại đặt cạnh nhau trên bàn gỗ, một màn hình hiện các bong bóng hội thoại trống, hai máy nối bằng cáp, ánh sáng ấm, không chữ và không logo\"><figcaption>Hai điện thoại nối cáp để chuyển tin nhắn.</figcaption></figure>",
       "<h2>Sao lưu SMS trên Android</h2>",
       "<p>Trên máy Android cũ, dùng tính năng sao lưu của Google để lưu SMS và MMS trước khi đổi máy. Tên các mục cài đặt trên Android và iPhone có thể khác đôi chút tùy phiên bản phần mềm và thiết bị.</p>",
@@ -258,6 +258,7 @@ export const ARTICLES_DEC_03 = [
       "<h2>Chuyển SMS giữa hai hệ</h2>",
       "<p>Chuẩn bị chuyển lịch sử SMS ngay khi thiết lập máy mới. Nếu iPhone đã thiết lập xong, hãy lưu dữ liệu mới trên iPhone và kiểm tra bản sao trước. Chỉ xóa và thiết lập lại nếu bạn vẫn muốn dùng Chuyển sang iOS.</p>",
       "<ul><li>Từ Android sang iPhone, dùng Chuyển sang iOS trong lúc thiết lập iPhone và chọn chuyển tin nhắn.</li><li>Từ iPhone sang Android, dùng ứng dụng Chuyển sang Android của Google hoặc kết nối hai máy bằng cáp USB trong lúc thiết lập.</li></ul>",
+      "<p>Khi chuyển từ iPhone sang Android, ưu tiên nối cáp trong lúc thiết lập và chọn Tin nhắn. Máy tương thích có thể sao chép lịch sử SMS, MMS. Tin nhắn iMessage cũ không chuyển sang được. Nếu dùng Wi-Fi, hãy kiểm tra xem màn hình chuyển dữ liệu có mục Tin nhắn trước khi tiếp tục.</p>",
       "<h2>Kiểm tra trước khi xóa máy</h2>",
       "<p>Mở vài cuộc trò chuyện quan trọng trên máy mới và đối chiếu với lịch sử trên máy cũ. Nếu còn thiếu vài tin cần giữ, bạn có thể chuyển tiếp từng tin đến số mới hoặc địa chỉ email trước khi xóa hay đem đổi máy cũ.</p>",
       "<h2>Sao lưu trước khi đổi máy</h2>",
