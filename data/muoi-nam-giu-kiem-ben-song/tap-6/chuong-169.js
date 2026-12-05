@@ -14,3 +14,18 @@ export const CHUONG = {
     "Buổi tối, Vạn đọc giấy báo đò thư có cửa nước mới, còn phải kiểm sáng đi. Lưu nhận tin, không xin ngồi tới hết để so hồ sơ. Cậu trả tiền ca đã tăng vì buổi tập, đặt phần vay thầy theo lịch sang túi riêng. Chân mỏi âm ỉ khi đêm xuống. Cậu đã đứng lên trong tay hai người rồi ngồi lại; không món nợ nào mất, nhưng câu nói dừng hôm nay do chính cậu nói trước khi phải ngã."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yến tới đúng buổi hẹn, hỏi Lưu những ngày lạnh đau lúc nào, cậu nhận có lần kéo bàn bằng tay phải rồi tê trở lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

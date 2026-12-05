@@ -14,3 +14,18 @@ export const CHUONG = {
     "Trời tối, Rạng chèo chiếc đò nhẹ tới chỗ buộc mới, xa tiếng quán nhưng còn nghe người bên kia gọi nhau. Anh không có lính đứng sau, lời của chị đã có nơi đối, bản đủ không nằm riêng trong hòm một phủ. Đêm ấy anh trả tiền dây đúng hạn bằng công vá mái mới nhận. Trong phòng có cửa mở, Lưu đặt bát xuống, hỏi Miên có muốn ngồi thêm không. Cô nhìn giờ rồi gật. Họ có một khoảng yên đã tự chọn, trước buổi hỏi tiếp mà không ai cần giả rằng dòng sông thôi đổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày hai trăm năm mươi hai, hai tờ nhận về Sậy qua hai đường, bản trích Sa thuận có tờ nhận riêng ghi đúng số tờ và điều hạn chế dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -14,3 +14,18 @@ export const CHUONG = {
     "Buổi nghe dừng trước lúc đọc phần Chương xin bổ sung về các chuyến gạo. Bản đã lấy được niêm, lịch bổ sung báo các bên, không đóng việc vì người khai đã mệt. Sa về đón con, Thái mang tiền công xe còn thừa trả lại quỹ theo phần nhận. Ngoài sân người ta hạ bục tránh mưa. Không ai đã đứng lên đó, nhưng trong phòng có những câu lần đầu được người có quyền nghe hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sa đứng xem cái bục thấp trước sân trạm, hỏi không lên đó thì lời mình có được nhận không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
