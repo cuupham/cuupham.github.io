@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên giao phiên đúng giờ rồi ngồi ăn phần cơm của mình ở sân cao. Cô nghe tiếng củi nổ, nghe người nhà hỏi thêm muối, nghe rõ tiếng người báo dưới dốc. Bếp đầu đã cháy; bên kia mái, trời còn nặng nước. Cô để người thay nhận tiếng gọi tiếp theo, giữ cho một ngày cứu người vẫn có chỗ người cứu được nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch350.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm ba mươi, nước vừa chạm vạch báo thì người coi cho người đưa tin lên nơi phụ trách, không chạm chìa guồng, nền đường ngoài còn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch350-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
