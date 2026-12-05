@@ -66,3 +66,18 @@ export const CHUONG = {
     "An kéo ghế. Mẹ đem nước ra cho mình và An, đặt thêm một cốc rỗng ở chỗ Nhịp yêu cầu để cắm chiếc bút. Ngoài vòng nắng, bà ngồi đủ gần để nghe, không cầm tay ai ký vào tờ lựa chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ đem nước ra cho mình và An, đặt thêm một cốc rỗng ở chỗ Nhịp yêu cầu để cắm chiếc bút, ngoài vòng nắng bà ngồi đủ gần để nghe, không cầm tay ai ký vào tờ lựa chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 59
+};

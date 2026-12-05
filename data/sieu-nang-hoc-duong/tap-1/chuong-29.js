@@ -61,3 +61,18 @@ export const CHUONG = {
     "Cậu không tìm tên Nhịp trong danh sách lớp mà cậu ấy chưa từng đăng ký. Tên ấy ở bìa mẹ giữ, ở phần hồ sơ được chọn, trong những lời còn đọc được. Ngoài sân, chuông hết giờ nghỉ vang. Ba người bước vào lớp trước khi cửa khép, mỗi người cầm quyển vở của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên màn hình là chín tên, mỗi tên một hàng đủ rộng cho người mang nó sửa, An tới cùng mẹ mang bìa Nhịp, Chi ngồi cạnh cửa sổ, sổ nâu trong cặp của chính cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
