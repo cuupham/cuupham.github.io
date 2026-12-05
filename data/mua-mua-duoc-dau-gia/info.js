@@ -261,7 +261,19 @@ export const STORY_INFO = {
 {
   "moc": "Ngày 342–346, chương 366–370",
   "suKien": "Kiểm hiện trạng trạm tĩnh có nguồn riêng, không có điện hay rải; Duyên từ chối đồng ca trạm và kho. Tuyến bỏ lượt hỏi khách để trả một đầu báo hai ngày, không giao ca nước. Nghi và An Kha nhận mới phạm vi báo nhận định mưa tự nhiên344–345, mức chưa chắc/hạn/đối nhận rõ, không chia hồ sơ nguồn hoặc đổi quyền mùa. Tin344 tới trước nâng hàng, đường ngoài khu chưa đủ kiểm nên Tuân hủy chuyến riêng, giữ hàng đúng chỗ và trả công;345 khách chọn bên khác, không có chứng cứ mưa tại kho, không hoàn nguồn đã chi hay ghi hủy luôn đúng. Kết đủ công và khung tin hai ngày, chưa có ca sau. Trước expiry346, bà chủ gian nhận riêng giữ12hộp tới356; kho và chủ sân độc lập nhận nguồn mới, giảm lượng/lượt phân và quyền trả tới356, không nhận nước/ca tự động. Tự rà346 riêng sau các nhận giữ: chuẩn bị có giảm hàng, người báo và một quyết định thực, chưa hạ lũ; thiếu kiểm đường và ca mới, tự xem356 hoặc thay đổi thật."
-}
+},
+  {
+    "moc": "Ngày 347–356, chương 371–380",
+    "suKien": "Sửa có trả quyền chỗ đứng trên lối bậc, giao gói nhỏ thật nhưng kiện lớn không qua. Nhận báo và ca ngừng có công trước mưa tự nhiên địa phương; ngừng việc nền thấp, giữ cuộn lớn khô, không lấy tuyến năm lít làm miệng nhận mưa. Tư vấn kỹ sư và khảo sát hậu mưa có trả, không biết đỉnh nước; trả đúng phần bọc hỏng, giờ mất còn đối riêng. Ba nơi nhận kỳ khô độc lập tới366; kết ca báo356 và tự rà riêng, chiến dịch chưa có kết quả hạ nước."
+  },
+  {
+    "moc": "Ngày 357–361, chương 381–385",
+    "suKien": "Trả phần giờ mất xác minh không trùng, giữ phần chưa rõ. Gói khảo sát mới dẫn tới bơm tay từ vùng khô vào bình kín, độc lập tuyến năm lít; giá là khoang hàng và đơn mất. Nhận nguồn, chủ chỗ và đầu nhận vệ sinh riêng; sáu bình chính hai dự phòng, mười hai lít mỗi bình, tối đa96L nước thu thật. Thử8L nước sạch trong chậu có trả và xử lý, sửa lỗi bàn giao trước đậy nắp; chưa thử cặn hay mưa. Đông và Tây nhận mới tin/người cho362–363, không đổi quyền mùa hay mở rải; dấu đọc cục bộ đặt trước mưa."
+  },
+  {
+    "moc": "Ngày 362–366, chương 386–390",
+    "suKien": "Mưa tự nhiên vào khoang thấp; hai ca bơm tay lấy48L mỗi ngày, tổng96L được nhận xử lý riêng8L thử. Nghẹt rọ phải dừng thu từ khô/thay bộ có sẵn, thay người nghỉ thật, không bước xuống nước hay dùng bình thứ chín. Dấu địa phương hạ rồi lên lại, hạ tiếp có giờ, không suy công suất hay bao toàn trận. Trả công/giờ mới/vật hỏng, thu thiết bị mới ngày365; phần giờ cũ chưa chứng cứ còn riêng. Chiến dịch hạ nước phối hợp thành công tại khoang nhận hữu hạn, không mở nền/đường xe hay giải cả lưu vực. Ngày366 ba nơi nhận mới bố trí khô tới376 trước tự rà; tap13 hoàn tất, câu hỏi máy/đất/quyền sau chiến dịch chuyển arc14, chưa có tháo chung/đình chiến/vườn mới."
+  }
 ],
   "quanHe": [
     "Hà Nghi — Hà Lâm: cha con thương nhau nhưng không đại diện hay quyết định thay nhau; hợp đồng cha ở phía Đông.",
@@ -2618,7 +2630,7 @@ export const STORY_INFO = {
   "tap13": {
   "id": "tap-13",
   "tenTap": "Tập 13 · Chiến dịch hạ lũ",
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "cacChuong": [
     {
       "id": "chuong-361",
@@ -2738,6 +2750,66 @@ export const STORY_INFO = {
       "id": "chuong-380",
       "soChuong": 380,
       "tieuDe": "Kỳ giữ mới không mở lại nền thấp",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-381",
+      "soChuong": 381,
+      "tieuDe": "Khoản giờ không nằm trong cuộn bọc",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-382",
+      "soChuong": 382,
+      "tieuDe": "Ống hút không cần một người đứng dưới",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-383",
+      "soChuong": 383,
+      "tieuDe": "Chỗ của tám chiếc bình",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-384",
+      "soChuong": 384,
+      "tieuDe": "Người thay nhìn thấy bình đầy",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-385",
+      "soChuong": 385,
+      "tieuDe": "Ca mưa được nhận trước tiếng mái",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-386",
+      "soChuong": 386,
+      "tieuDe": "Nước đi vào chiếc bình thứ nhất",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-387",
+      "soChuong": 387,
+      "tieuDe": "Bình dự phòng cũng có chiếc cuối cùng",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-388",
+      "soChuong": 388,
+      "tieuDe": "Dấu thấp còn lại sau một đêm",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-389",
+      "soChuong": 389,
+      "tieuDe": "Tiền công tới trước lời cảm ơn",
+      "arc": "arc-13"
+    },
+    {
+      "id": "chuong-390",
+      "soChuong": 390,
+      "tieuDe": "Một phần nước rời đi, một mùa chưa thuộc ai",
       "arc": "arc-13"
     }
   ]
