@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Lệ đọc hai bảng cạnh nhau: nhiên liệu có thật đang nằm ở bến, nhiệt có thể dùng đang giảm trong kho. Không có nét phép nào nối qua khoảng cách ấy mà không cần đường và quyền giao. Cô đóng bút dẫn chưa dùng, lấy bút thường ghi nơi đang giữ câu trả lời cùng giờ phải hỏi lại sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chuyến nhiên liệu không tới vào buổi hẹn mới; Ngạn đọc điều kiện, thấy khoản bảo lãnh gắn với hợp đồng dùng chung của ba cơ sở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

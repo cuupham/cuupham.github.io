@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, cô viết ngắn cho Đằm về phạm vi bài dự thi, chừa câu hỏi chị muốn ghi tên thế nào nếu trích lại cấu hình. Trước khi đi ngủ, Tầm xin lỗi vì đã đem giấy ra giữa bữa. Lệ lắc đầu, kéo đèn xuống cho cậu thấy tay, bảo ngày mai hãy đọc sớm hơn để cả bàn vẫn kịp ăn nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm đặt tờ điều lệ giữa bàn cơm, chờ mọi người ăn hết rồi mới chỉ dòng cần hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

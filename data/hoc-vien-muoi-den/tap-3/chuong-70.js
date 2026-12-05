@@ -11,3 +11,18 @@ export const CHUONG = {
     "Trở về, Lệ nhận thư Hảo hỏi có còn giữ nhãn gỗ từ bến không. Cô đặt nó cạnh giấy trả lời, kể mình mang nó để nhớ cách người khác cầm vật. Vết nứt tay chưa kín hẳn, cô viết một đoạn rồi nghỉ. Ngày đầu của bậc mới vẫn nằm phía trước, không bị buổi đứng xem lặng lẽ biến thành quá khứ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đứng sau rào xem cựu học sinh thi kiểm hai vòng, tay không cầm bút dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

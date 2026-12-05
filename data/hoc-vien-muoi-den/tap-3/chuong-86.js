@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, họ ăn ở quán rẻ gần nhà hội. Ngạn chúc mừng Huyên bằng một lá thư ngắn, gửi qua quầy chứ không đứng đợi bạn phải an ủi mình. Lệ nhúng bánh vào canh, nghe Tầm đếm còn bao nhiêu giấy để gói đồ. Một giải đã xong, vẫn có những con số chỉ đủ cho chuyến về và bữa sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Giải kết thúc vào chiều gió khô; nhóm Hải Đăng được công nhận phương pháp có kiểm chứng, Lệ giữ tờ chứng nhận thay vì bút dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

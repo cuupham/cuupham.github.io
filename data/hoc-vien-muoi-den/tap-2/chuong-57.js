@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, bảng công bố thêm một trang sửa có ngày. Lệ ăn cơm với Nhã, nghe chị bảo muối hôm nay vừa tay. Cô cười vì cả một buổi vẫn đang nghĩ về độ mặn khác; rồi cất sổ để bữa tối được là bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ ngồi sau rào, giữ bút căng tay mà nhìn nhóm khác làm lại phương pháp của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Khi đóng hộp, Lệ nhìn viên nguồn cạn được giữ riêng. Nó không phải cái bẫy giám khảo sắp sẵn để khen cô biết dừng. Có những lúc bài thi cũng sai thật, và phải có người đủ tỉnh để không làm thân mình trả phần sai ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ ngắt phép ở mức an toàn khi chỉ báo nguồn hạ nhanh hơn bản kê, nước chưa đủ ấm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

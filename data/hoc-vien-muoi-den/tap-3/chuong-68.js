@@ -11,3 +11,18 @@ export const CHUONG = {
     "Họ rời bếp đúng giờ, trả góc bàn sạch cho ca mới. Lệ giữ tờ thử bị chói trong hồ sơ. Cô không dùng phép nào hôm ấy, vẫn đem về một thay đổi khiến người đứng dưới ánh đèn xấu có thể đọc được lúc phải ngừng trước khi vẽ thêm nét."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tầm thử độ đọc nhãn trong hơi bếp sau giờ ăn, Lệ cầm bảng theo góc người bê bình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

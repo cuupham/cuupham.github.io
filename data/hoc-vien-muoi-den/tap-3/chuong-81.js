@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Lệ đưa Ngạn bản trích chỉ còn mã hợp đồng. Cậu nói muốn đọc hết tên, rồi tự nhận mình không có quyền đọc người không liên quan. Cô ngồi cùng kiểm hai trang cuối. Ngoài phòng, tiếng luyện luận vẫn vang; một mạng lớn đang lộ theo từng giờ giao chậm chứ chưa có một người đứng ra nhận hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đặt hai phiếu cấp nguồn cạnh nhau, dùng thước dóng giờ giao và thấy hai lời hứa không thể cùng giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

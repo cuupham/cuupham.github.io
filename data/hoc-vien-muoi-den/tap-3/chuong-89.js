@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, cô đi qua sân nơi cờ liên viện đã được tháo. Những dây phơi đồ bảo hộ vẫn còn, cần khô trước buổi học sáng. Lệ giúp treo phần găng mình rồi về nghỉ tay. Một kỳ học mới đang đặt lịch, chưa phải một mùa đông để cô có thể nói mình đã hiểu hết đường nhiệt sẽ đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cơ quan cảng thông báo đã nhận hồ sơ ba đơn vị cấp nguồn; Lệ thêm đường liên hệ giữa các hồ sơ bằng nét đứt, không nối thành mệnh lệnh chưa tìm thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

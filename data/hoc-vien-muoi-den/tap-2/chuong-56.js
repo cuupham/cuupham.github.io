@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, bản đầu được đặt ở nhà ăn, chỗ từng treo hướng dẫn kiểm hộp. Lệ đứng tránh khỏi lối, nhìn một học sinh tự dừng đọc. Người ấy không hỏi ai thắng. Người ấy hỏi mượn bản có cách làm lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ đọc quyết định công bố tạm, tự tay gạch khỏi bản tóm tắt câu chứng minh cả mạng cung ứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

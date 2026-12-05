@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Ngạn đi ca đầu chính thức, hai bạn dành phần cơm bằng hộp bọc khăn. Khi cậu về, canh không còn nóng như mới nấu nhưng còn đủ ấm. Lệ hỏi ca làm thế nào, nghe chuyện một cuốn sách bị đóng ngược gáy. Trong căn phòng ấy, khoản thiếu vẫn tồn tại cùng một ngày đã sống được bằng việc cụ thể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn nộp đơn học phí, nhận số hẹn xét sau hai tuần; cậu đọc quyết định đến dòng cuối, tự đặt lịch nhắc trước ngày hết hoãn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

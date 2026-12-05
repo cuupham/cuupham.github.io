@@ -11,3 +11,18 @@ export const CHUONG = {
     "Cuối buổi, ấm đã nguội, mọi nhóm dọn bằng khăn thường. Lệ bọc tay khỏi nước lâu rồi trao việc rửa còn lại cho Ngạn. Cô mang về ba trang đầy vết tròn đáy bát. Chúng chưa cho cô phép điều khiển hai vòng, nhưng đã làm hai nét trên giấy có thời gian chờ và một chiếc nắp phải đóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ rót nước chia hơi ấm giữa hai bát khác độ dày, bên một ấm và một đồng hồ cát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

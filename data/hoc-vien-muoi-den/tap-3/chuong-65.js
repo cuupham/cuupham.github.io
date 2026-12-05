@@ -11,3 +11,18 @@ export const CHUONG = {
     "Về phòng, Ngạn tập cầm cán nặng thêm rồi tự dừng theo giờ nghỉ đã đăng. Cậu nhờ Tầm khóa hộp dụng cụ nếu mình quên. Lệ đặt lịch ấy cạnh lịch tay nứt của mình, thấy việc học bậc mới bắt đầu bằng những bàn tay không thể chỉ vẽ thêm một nét rồi coi như xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lớp nền Kết Văn bắt đầu bằng những đường mực giả, cán bút trường nặng hơn hôm qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

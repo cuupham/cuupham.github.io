@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, nhóm gửi bảng đã sửa tới bệnh viện và học viện, giữ bản sáu đêm cũ trong lịch sử. Lệ viết cho Hảo rằng đang học cách đọc kho, không nói thành phố đã lâm nạn. Gió bấc ngoài cửa vẫn là gió thật; bốn đêm còn lại trong lõi mới là khoảng họ có thể cùng đo trước khi lo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kho ghi đủ dự phòng sáu đêm, nhưng đó là dung lượng lúc nạp năm ngày trước; sinh viên chỉ ghi và so thời gian, kết quả còn khoảng bốn đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

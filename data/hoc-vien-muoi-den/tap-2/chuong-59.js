@@ -12,3 +12,18 @@ export const CHUONG = {
     "Ra sân, cô nhìn biển xa qua tháp Hải Đăng. Bến đã đưa vào trường cả một chiếc kệ và câu hỏi về quyền ký. Giải sắp tới sẽ đưa chúng sang nơi khác, cùng những người chưa biết tên nhóm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn đọc thông báo giải luận thức, lấy giấy vẽ rồi tự dừng trước chỗ hai vòng chưa nối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

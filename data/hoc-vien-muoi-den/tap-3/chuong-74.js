@@ -11,3 +11,18 @@ export const CHUONG = {
     "Cậu cất thư, xin lượt tập bổ sung đúng tuần thay vì tự làm đêm. Lệ nhường bút ghi chung cho cậu rồi đi nghỉ tay. Tại cửa, cô quay lại thấy cậu đang chia tổng nguồn thành những khoảng nhỏ, mỗi khoảng có tên việc phải đủ trước khi dòng nhiệt đi sang chỗ tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngạn đạt lượt hai vòng ổn nhất lớp, muốn đăng ký kiểm tự chủ sớm, Tiết yêu cầu thêm bài nguồn giảm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -12,3 +12,18 @@ export const CHUONG = {
     "Khi ra sân, Đằm tháo bao tải khỏi vai, thở dài vì diễn lại cũng mỏi. Ngạn mang mô hình giúp sau khi hỏi. Chị giữ hai tấm nhãn, nói thứ nhẹ nhất hôm nay lại là phần chị muốn đem về nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đằm đặt chiếc kệ thu nhỏ lên bàn hội đồng, làm lại cách cũ để mọi người nhìn đúng độ nghiêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

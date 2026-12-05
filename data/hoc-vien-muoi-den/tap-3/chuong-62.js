@@ -11,3 +11,18 @@ export const CHUONG = {
     "Ra sân, Ngạn nói đối thủ hỏi rất khó chịu. Lệ bật cười, bảo vì câu hỏi đúng. Cậu cười theo một chút rồi xin giữ bản đã sửa. Bầu trời trên giàn phơi xám nhạt, những đôi găng từ nhiều viện cùng nhỏ nước vào máng, chẳng có đôi nào cho người đeo quyền đi tắt qua nguồn đang hữu hạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ gặp Huyên ở nhà hội liên viện, bạn đang vẽ lại sơ đồ vì tờ trước bị gió xé.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

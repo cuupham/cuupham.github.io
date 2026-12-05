@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, cả ba nhận số bàn mười bảy. Lệ khâu lại túi giấy, chạm cạnh nhãn gỗ từng khoan sai. Từ nhà ăn, Nhã gọi họ tới lấy phần cơm trước khi bếp đóng. Cô cất thẻ đăng ký vào ngăn khô và đi ngay, giữ buổi đầu của giải bằng một bữa đủ nóng trước khi bắt đầu tính nhiệt cho người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lệ cầm bản phương pháp tới bàn đăng ký giữa sảnh Hải Đăng, hành lý chỉ có giấy, găng và nhãn gỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

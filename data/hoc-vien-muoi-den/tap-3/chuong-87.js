@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, họ chuyển bản sửa về Hải Đăng và Vại, không mang toàn bộ mẫu bình theo. Muối gốc vẫn ở tủ trường chờ đúng người có quyền lấy. Lệ buộc nhãn gỗ vào bìa như ngày tới giải, lần này bên cạnh có thêm một câu đủ rõ để người tới sau biết mười tám không phải lời buộc phải dùng cạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/hoc-vien-muoi-den/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi tái lập sau giải mời nhóm không dự thi dùng bản phương pháp cuối; Lệ đứng sau rào, chỉ được trả lời bằng chỗ đã viết trên tài liệu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/hoc-vien-muoi-den/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
