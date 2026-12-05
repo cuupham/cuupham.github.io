@@ -14,3 +14,18 @@ export const CHUONG = {
     "Lúc họ rời, Lưu mệt đến không muốn nghe ai bảo nhẹ rồi. Cậu xin ăn ít, nghỉ đúng ca, hoãn sổ công buổi chiều mất cả phần thu đã tính. Hực đóng cửa đủ bớt tiếng, không đóng bến đợi cậu tỉnh. Ngoài ấy thuyền vẫn được gọi theo lượt, mái của Miên vẫn chỉ hai chỗ. Cậu đã có mặt, đã trả lời trong giới hạn mình biết. Điều ấy là một việc hoàn tất, còn phải đợi nó đi hết quãng đường từ căn phòng này tới những người đang giữ tờ giấy cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Viên lại tới đúng người đã xác nhận, đọc phạm vi buổi hỏi, Lưu nghe tên thanh kiếm vắng mặt mà cổ họng thắt lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

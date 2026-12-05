@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tới tối đau dịu sau nghỉ, không có lời cho tăng tập. Lưu nhờ mở cửa nhìn chỗ cáng đã nằm. Hôm nay cậu nói dừng trước khi người khác phải giành lấy quyền ấy; điều đó chẳng làm mất tiền bớt đau. Cậu đặt tay trái lên bìa sổ, giữ nguyên đề nghị đang chờ. Ngoài sân, Hực thu trấu ướt khỏi đường. Nếu câu trả lời tới là không, họ sẽ phải chọn tiếp một cách hợp lệ khác; đêm này không cần giả nó đã tới là có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mưa ngớt để lại vệt bùn dưới mái hẹp, Lành thử đế dép thấy trượt, Đào đòi thử tải lại sau khi rải trấu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
