@@ -734,8 +734,7 @@
 }
 
 @media (max-width: 47.999rem) {
-  .site-header:has(.game-header-search) > .site-nav,
-  .site-header:has(.game-header-search) > .header-label { display: none; }
+  .site-header:has(.game-header-search) > .site-nav { display: none; }
   .game-header-search { margin-inline-start: auto; }
   .game-toolbar > #sound-toggle {
     width: var(--touch);
