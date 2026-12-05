@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, xe Du rời bến. Kha giơ bàn tay trái còn run, bàn tay kia giữ tay vịn. Trong túi cậu có tin đồng đã tới, chưa có tin neo đứng vững. Cậu quay về bàn Cẩn, viết thư hỏi Sen đã ăn gì trong ngày nhận hàng, để bác không chỉ nhận thêm những câu cần trả lời bằng số."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, xe Du rời bến. Kha giơ bàn tay trái còn run, bàn tay kia giữ tay vịn. Trong túi cậu có tin đồng đã tới, chưa có tin neo đứng vững.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
