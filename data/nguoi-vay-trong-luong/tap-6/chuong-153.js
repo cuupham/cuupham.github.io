@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, Kha lấy mảnh giấy ghi hai tên ở bìa sổ ra. Cậu không viết thêm Ích hay Hà cạnh đó. Miên ngồi đối diện, nghe cậu kể một người có tuổi thơ ở đây rồi nhớ căn phòng sáng lạ. Cô hỏi điều ấy làm cậu nhẹ hay sợ hơn. Kha nhìn đường tay trái rung trên giấy, đáp cả hai, nhưng nỗi sợ hôm nay có thêm một người cha trong đó. Cậu gấp mảnh giấy lại, viết cho Sen lá thư đã để dở, bắt đầu bằng chuyện người thợ ở ngõ Lò cũng từng được gọi về ăn cơm. Bác sẽ hiểu chuyện đó trước mọi tiếng lạ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Kha lấy mảnh giấy ghi hai tên ở bìa sổ ra. Cậu không viết thêm Ích hay Hà cạnh đó. Miên ngồi đối diện, nghe cậu kể một người có tuổi thơ ở đây rồi nhớ căn phòng sáng lạ. Cô hỏi điều ấy làm cậu nhẹ hay sợ hơn. Kha nhìn đường tay trái rung trên giấy, đáp cả hai, nhưng nỗi sợ hôm nay có thêm một người cha trong đó. Cậu gấp mảnh giấy lại, viết cho Sen lá thư đã để dở, bắt đầu bằng chuyện người thợ ở ngõ Lò cũng từng được gọi về ăn cơm. Bác sẽ hiểu chuyện đó trước mọi tiếng lạ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

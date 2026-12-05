@@ -13,3 +13,18 @@ export const CHUONG = {
     "Đêm, Miên kiểm đủ bàn giao rồi tháo dây dẫn khỏi áo. Không ai thất lạc nhưng chân cô đau vì giày mới chưa mềm hết. Tụ nhận lần kiểm cổng tối, bảo cô ghi giờ đã kết thúc để mai đừng quên tính công. Cô làm theo, tới ngồi bên Kha một lát. Cậu đưa chiếc cốc sứt, cô uống xong nhìn đường nứt vẫn giữ nước. Đoàn người của cô đã có người đến sau và người tự đi làm nơi khác; điều giữ họ không còn chỉ là một người biết thắt nút đứng ở đầu hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, Miên kiểm đủ bàn giao rồi tháo dây dẫn khỏi áo. Không ai thất lạc nhưng chân cô đau vì giày mới chưa mềm hết. Tụ nhận lần kiểm cổng tối, bảo cô ghi giờ đã kết thúc để mai đừng quên tính công. Cô làm theo, tới ngồi bên Kha một lát. Cậu đưa chiếc cốc sứt, cô uống xong nhìn đường nứt vẫn giữ nước. Đoàn người của cô đã có người đến sau và người tự đi làm nơi khác; điều giữ họ không còn chỉ là một người biết thắt nút đứng ở đầu hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

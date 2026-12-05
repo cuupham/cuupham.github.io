@@ -13,3 +13,18 @@ export const CHUONG = {
     "Về nhà cân, cậu nghe Dẻ gọi Hinh rửa tay. Tiếng gọi không qua phễu, có thể đổi khi thằng bé đáp chưa tìm thấy khăn. Kha đứng ở cửa một lát rồi ngồi xuống ghế, nhận chén nước nó mang ra. Đêm ấy cậu viết cho Sen về tiếng cười lặp đúng chỗ, cả sợ hãi rằng một ngày mình sẽ quên giọng bác. Cuối thư, cậu xin bác viết cả điều chẳng thuộc nghề cân trong thư tới. Lá thư cần nhiều trang hơn thường lệ, cậu để nửa còn lại sang ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà cân, cậu nghe Dẻ gọi Hinh rửa tay. Tiếng gọi không qua phễu, có thể đổi khi thằng bé đáp chưa tìm thấy khăn. Kha đứng ở cửa một lát rồi ngồi xuống ghế, nhận chén nước nó mang ra. Đêm ấy cậu viết cho Sen về tiếng cười lặp đúng chỗ, cả sợ hãi rằng một ngày mình sẽ quên giọng bác. Cuối thư, cậu xin bác viết cả điều chẳng thuộc nghề cân trong thư tới. Lá thư cần nhiều trang hơn thường lệ, cậu để nửa còn lại sang ngày mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
