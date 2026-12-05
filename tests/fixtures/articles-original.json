@@ -33,7 +33,7 @@
     "category": "Ghi chép",
     "excerpt": "Tobirift là một web tĩnh: truyện lấy từ một danh sách chung, trang đọc tự nhớ cài đặt và tiến độ, giao diện tối/sáng dùng chung toàn web, còn bài viết là những trang riêng theo cùng một mẫu.",
     "firstParagraph": "Tobirift là kho sáng tác cá nhân: nơi chủ site gom lại truyện, game, bài viết và những ý tưởng thử nghiệm. Web được làm theo cách đơn giản: mỗi mục là những tập tin HTML, CSS và JavaScript đặt chung trong một kho mã, rồi đăng lên thành trang web tĩnh. Bài viết này kể lại cách các mảnh đó ghép với nhau.",
-    "paragraphCount": 11
+    "paragraphCount": 12
   },
   {
     "id": "choi-game-tren-tobirift",
