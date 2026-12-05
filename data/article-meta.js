@@ -582,7 +582,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "quan-ly-mat-khau",
-    "title": "Quản lý mật khẩu: tạo mật khẩu chính và cách khôi phục kho",
+    "title": "Quản lý mật khẩu: mật khẩu chính và chuẩn bị khôi phục kho",
     "date": "2026-12-02",
     "category": "Công nghệ",
     "excerpt": "Hãy nhớ một mật khẩu chính đủ mạnh để mở kho và để trình quản lý tạo, lưu mật khẩu riêng cho từng tài khoản. Khi chuyển sang cách này, hãy đổi mật khẩu dùng lại ở tài khoản thư điện tử trước.",
