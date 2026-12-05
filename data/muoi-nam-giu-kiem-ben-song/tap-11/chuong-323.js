@@ -31,3 +31,18 @@ export const CHUONG = {
     "Căn phòng im vừa đủ cho tiếng rao cuối xa dần. Lưu nghĩ về cái quai túi mới thay, về một việc nhỏ trong đời Miên mà cậu vừa được biết. Cậu không có mặt ở buổi cô quay lại nhận lỗi; cô cũng không ở trong mọi câu hỏi nhà kiếm. Bát canh hôm nay đủ cho hai người ngồi cùng mà không phải nhập những con đường ấy làm một."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch323.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm sáu mươi tám, Miên mang tới một củ cải còn dính rễ, hỏi mái bếp có thể nấu chung phần canh cô tự trả không, muốn ăn với Lưu trước giờ về lớp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch323-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

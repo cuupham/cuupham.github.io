@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cậu ăn canh khi còn nóng. Hai gói chưa có ruột, nhưng đã có một người được quyền nói mình nhớ gì, và quyền nói mình không nhớ. Điều ấy chậm hơn tưởng tượng; lần đầu trong nhiều ngày, cậu thấy sự chậm có chỗ đặt chân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm năm mươi sáu, vệt dầu ngấm qua góc sổ trông như một chiếc lá tối, Quỳnh xoay tấm kê dưới trang mà không lật bằng đầu ngón tay dính bụi kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

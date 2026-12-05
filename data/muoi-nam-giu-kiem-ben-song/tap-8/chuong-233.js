@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cậu thuận, đọc lại lời hỏi chỉ còn số lượng và giá. Miên ra về với túi bông nhỏ hơn điều từng được chào, nhưng biết rõ hai giường sáng mai đang được giữ bằng phần ai đã tự nguyện trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch233.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm chín mươi, Miên đếm lại bông sạch trước khi mở cửa, hai giường ở trạm ngày còn nguyên chỗ, nhưng túi bông đã thấp xuống gần đáy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch233-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

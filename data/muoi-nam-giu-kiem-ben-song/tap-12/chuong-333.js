@@ -33,3 +33,18 @@ export const CHUONG = {
     "Lưu nhờ người chăm giữ lại chút hành cho bữa tối. Lần đầu trong buổi ấy, cậu không nghĩ thứ được để dành phải là một thông tin chưa hỏi. Miên đã đi về phần học của cô; mùi hành còn trong bát, đủ làm căn phòng bớt giống một nơi chỉ có người tới vì cậu đang cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch333.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm chín mươi tám, Miên đặt túi hành ở phía Lưu nhìn thấy, kéo ghế về chỗ cửa có nắng, chỉ có một bữa trước giờ trở lại lớp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch333-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

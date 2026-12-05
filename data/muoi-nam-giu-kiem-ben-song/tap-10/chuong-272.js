@@ -34,3 +34,18 @@ export const CHUONG = {
     "Chị cất bản phạm vi vào bì, để cạnh tiền đường về. Khi Vạn mang cơm lại, Lưu nhờ kể chuyện giỏ hàng trước. Cậu cần ăn hết một bữa ở đây, trong lúc người mình nhờ còn được về nhà ăn bữa của chị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch272.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm chín mươi tư, Quỳnh đặt lời đầu buổi trả lời, chị nhận xem và ghi, không nhận mang kiếm về cho Lưu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch272-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

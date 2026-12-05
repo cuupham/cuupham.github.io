@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ở mái cao, người nhà vẫn nấu bữa tối, đợi kiểm nền nhà cùng đường về. Guồng đã làm được một việc nhỏ sau khi bị buộc dừng đúng lúc; người coi để dấu giới hạn nguyên trên bảng, cho người vào phiên sau thấy cả chỗ nước được đi và chỗ bàn tay phải thôi kéo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch358.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm bốn mươi tám, người coi hỏi có chốt mới rồi mà vẫn dừng được chứ, trước lượt thử nước, kết quả không tải hôm trước đã được nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch358-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

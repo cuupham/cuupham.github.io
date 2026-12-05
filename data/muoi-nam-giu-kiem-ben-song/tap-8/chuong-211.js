@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ngoài cửa một chuyến đò rời bến đúng lượt. Lần đầu trong nhiều tháng, việc lần dấu hòm đi tiếp mà không chờ cậu đứng dậy. Lưu để tên Quỳnh nguyên trên đầu giấy, dưới tên mình, không sửa thành người của nhà Thu Thủy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm hai mươi ba, kho thuận cho nêu người đọc thay, Lưu giữ tên Quỳnh nguyên trên đầu giấy, dưới tên mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

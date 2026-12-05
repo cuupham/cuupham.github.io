@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi niêm đóng, người làm thép đứng ở cửa nhìn hai bàn tay mình. Chúng chưa chạm thanh kiếm, nhưng đã có điều cụ thể để mang sang bàn giấy: một vai có bậc nông, kích thước trong khoảng đo và những nét số thực đọc. Mọi phần còn lại phải chịu phép so với chúng, thay vì bắt chúng chịu một cái tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch285.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm ba mươi lăm, bóng mép bọc ngắn lại khi chân đèn thứ hai được kê chắc, người làm thép muốn vẽ được vai thân qua khoảng rách cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch285-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

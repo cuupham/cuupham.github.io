@@ -36,3 +36,18 @@ export const CHUONG = {
     "Miên về đúng giờ. Cậu giữ phần đậu nguội cho bữa sau, nhờ Vạn làm ấm lúc tới bữa. Hôm nay nó không phải đợi tin từ kinh mới đáng được ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch273.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm chín mươi sáu, Miên bẻ miếng đậu làm đôi, để phần còn nóng ở chén mình, Lưu muốn hỏi cô có thể ở lâu hơn không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch273-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

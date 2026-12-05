@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người đưa xem giờ và đường trong phần đã nhận, bảo có thể ghé một quãng ngắn nếu cô còn muốn sau lúc nghỉ. Cô chọn ngồi yên trước. Trong túi, tờ lời khai có chữ không ở đúng chỗ; trên ghế, cô chưa cần biến mất mát thành một câu dễ nghe để được giữ phần ngày còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch363.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm tám mươi bảy, Miên đưa tay xin dừng trước khi người đọc hết đoạn, cô vừa nghe thành mình đã được trở lại cứu nạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch363-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

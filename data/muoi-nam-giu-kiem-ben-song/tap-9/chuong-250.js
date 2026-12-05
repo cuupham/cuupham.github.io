@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bản lời khai đã có nơi nhận; thân Trấn Lưu vẫn sau một vị trí lịch sử chưa được mở. Giữa hai điều ấy, Lưu đã có một việc nhỏ làm tới cùng: để người thợ nói bằng tên mình mà chưa phải dọn đời vào tay một người kế vị. Cậu uống hết phần canh ấm, rồi chờ lượt nghỉ đến đúng giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm ba mươi bảy, hơi canh chua làm mờ mép bát khi Vạn đặt xuống, Lưu đợi hai điều giản dị hơn một thanh kiếm: tin bản lời khai được nhận đúng nơi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

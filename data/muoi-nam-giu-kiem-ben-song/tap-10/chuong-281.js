@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bì ấy được mang đi trong lượt cuối buổi. Bì hỏi xem thép còn chờ đối giá sao bỏ bớt. Lưu để nó chờ trên bàn, lần đầu không thấy việc người trở về được khép trước việc thanh kiếm là một thứ tự cần chữa lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch281.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm hai mươi ba, Vạn đặt hai bì riêng trên bàn, Lưu muốn trả lời ngay nhưng bì báo về còn chưa đọc hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

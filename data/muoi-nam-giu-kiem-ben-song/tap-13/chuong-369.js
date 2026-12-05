@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bà mang bản xác nhận về, để trang có tên chồng phía trên. Chiều ấy bà vẫn phải lấy cá đã đặt cho buổi tới, nhờ người bán báo đúng phần thiếu. Trong nhà, nắm đất ở mép gò còn nguyên lời bọc cũ. Bà không thay nó bằng một câu chắc hơn; hôm nay thứ được trả lại là một đoạn đời có căn cứ, không phải ngôi mộ bà chưa tìm thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch369.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm lẻ năm, mép trang trạm thuốc trong bản đối hiện rõ nét mực sẫm hơn ở cột quê nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch369-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

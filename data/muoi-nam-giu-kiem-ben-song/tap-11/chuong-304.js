@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đêm đó, cậu không có con số kho nhận để kể với Kha. Cậu có một tờ hỏi đúng hơn và một chỗ hỏng được giữ nguyên để người khác còn kiểm. Tên bên đứng nộp đã gần tới chứng nhập; còn ai đã mang tiền tới cửa kho, và mang đủ phần nào, phải chờ lượt đã thật sự được mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch304.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm lẻ năm, người giữ đưa bàn tay chặn trang trước khi người chép kịp kéo bản chứng lại, góc giấy đã gập từ lâu che một nét của kỳ nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch304-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

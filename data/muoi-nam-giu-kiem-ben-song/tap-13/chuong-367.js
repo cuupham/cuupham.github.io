@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà Sồi ra sau ông một quãng, giữ buổi đã chọn trong giờ kết được báo. Trên bậc, bà nói cảm ơn ông đã đem chồng vào bờ; không cảm ơn một lời hứa tìm được mặt người mà ông chưa cho. Giữa bãi sú và trạm thuốc còn một đoạn không có mắt ông, hôm nay đoạn ấy cuối cùng được vẽ đúng độ dài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch367.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm, viên hỏi đặt câu trước Trực trong buổi lấy lời, bên cửa Bà Sồi ngồi ở chỗ đã báo giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch367-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

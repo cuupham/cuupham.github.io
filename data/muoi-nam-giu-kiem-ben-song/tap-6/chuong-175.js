@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm xuống, chân đau âm ỉ trong mức đã được dặn theo dõi, chưa có tê mới. Lưu báo đủ, để cán gỗ ngoài tầm tay cho khỏi tự thử. Đơn đổi lịch của Kha chưa về, ca đò của Rạng chưa được chốt vì hai bên cùng hỏi một giờ. Ngoài cửa sổ, cọc buộc nằm trong tầm mắt mà xa hơn mọi dấu vạch trên sân. Cậu đã biết cách đứng che hai nhịp. Điều chưa biết là khi nào mình sẽ chịu để người khác đứng thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yến cho Lưu thử nắm cán gỗ nhẹ, chỉ trên sân phẳng khô, quãng ngắn, tay không được chống ngã.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

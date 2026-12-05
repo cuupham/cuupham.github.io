@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cậu nghe đọc trọn phần mình, xác nhận đúng rồi mới kết lượt. Ngoài cửa, tiếng bước chân rời đi mang theo một lời khai kém rộng hơn người ta dự tính. Lưu nhờ Vạn cất bản sửa lên trên. Hôm nay cậu đã trả lời được câu đầu bằng một tiếng không, và chính tiếng ấy giữ các câu sau còn đáng nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch362.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm tám mươi lăm, bàn thấp đã kê bên giường Lưu, bản tóm phía hỏi gọi cậu là người chứng việc lấy kiếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch362-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

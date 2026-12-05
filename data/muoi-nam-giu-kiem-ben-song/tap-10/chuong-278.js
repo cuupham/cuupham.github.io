@@ -31,3 +31,18 @@ export const CHUONG = {
     "Chị nhận ra mình đã thôi thấy câu ấy yếu. Nó đủ nặng để quyết định ngày mai phải mang một chiếc khay đúng cỡ, thay vì một câu khẳng định đã chuẩn bị sẵn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch278.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm mười bốn, người thợ giữ bề mặt chặn tay người phụ đèn trước mép vải đang cuộn, Quỳnh trở lại hốc cùng người được mời xem vật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch278-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

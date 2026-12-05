@@ -31,3 +31,18 @@ export const CHUONG = {
     "Lộc chưa trả lời hết. Bản gốc đã được xem và trả; câu hỏi quay lại đúng người viết. Lưu gác buổi đọc đúng giờ, để khoảng trống ấy còn nguyên qua đêm thay vì lấp bằng tên một người chưa ai chứng đã ra lệnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch252.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bốn mươi hai, Lộc đặt tờ nhận công đã sờn giữa bàn sạch, chặn hai góc bằng miếng gỗ nhẵn để người ghi thấy vật thật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch252-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

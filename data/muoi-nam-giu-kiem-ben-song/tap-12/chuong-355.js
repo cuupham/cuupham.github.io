@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy, anh phu tháo đòn ở sân cao. Người nhà bà già đưa anh bát cơm, hỏi mai có về được không. Anh chỉ người coi đang giữ bản đường đóng, rồi ngồi ăn; lượt cuối đã tới, còn một lời hứa quá sức thì anh không nhận thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch355.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm ba mươi sáu, những nhà chưa gọi không còn đường qua mái chờ đã sụp, người coi trải danh đợt còn lại trên bàn, cạnh báo nước và số chỗ nằm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch355-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

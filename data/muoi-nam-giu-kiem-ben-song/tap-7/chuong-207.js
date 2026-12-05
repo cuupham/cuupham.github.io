@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm đó chưa có hồi âm. Cậu đặt thư Kha vào ngăn riêng, để yêu cầu của mình ngoài cùng cho người nhận ngày mai. Hai người vẫn cùng mắc nợ buổi rời đi, nhưng không còn phải nói bằng một lời nhận hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm mười hai, người liên lạc phía Kha đặt thư xuống, Lưu nói chỉ giấy buổi hỏi của mình mới xác nhận cậu đã có mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

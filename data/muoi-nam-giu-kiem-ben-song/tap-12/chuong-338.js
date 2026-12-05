@@ -32,3 +32,18 @@ export const CHUONG = {
     "Ở cửa đập, thợ giữ nguyên dấu thanh chống vừa dịch, đội trực đứng ngoài khung. Xe vật bỏ bị giữ khỏi nhận thêm đồ trong phạm vi trạm. Trên bàn, hai tờ cùng mang chữ sửa cửa nhưng đòi hai cách làm trái nhau; trước khi trời tối, phải có nơi chịu trả lời tờ nào được phép đi tới bàn tay người phu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch338.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm lẻ sáu, thanh chống vừa nhích khỏi rãnh thì tiếng gọi dừng vang lên, người coi cửa thấy hai phu đặt đòn bẩy dưới khung guồng đang bị khóa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch338-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên gửi thêm lời riêng rằng hành mua lần trước vẫn còn ngoài chợ, không cần giữ phần cũ đợi cô. Lưu nhờ đáp đã ăn hết. Bên gian gạch, chiếu trống được cuộn lại khi hết giờ; một ngày làm việc có thể kết thúc bằng việc không ai phải nằm lên nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch337.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm lẻ năm, bên gian gạch, Miên nhờ người khiêng thử chiếc chiếu trống qua góc tường, nếu không xoay được thì điểm chăm sẽ giữ người bị thương lại đúng lối cần đưa ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch337-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

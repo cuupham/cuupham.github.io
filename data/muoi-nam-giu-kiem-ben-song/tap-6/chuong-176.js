@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Lưu báo chân mỏi thêm nhưng không có đau nhói, để Yến giảm việc ngày sau nếu cần. Kha ngồi bên cửa đọc lại điều mình có thể làm khi chưa được rời. Trên giấy, đường nào cũng có tên người nhận; ngoài bến, một chiếc đò đã được hai nơi đợi. Lưu thấy khoảng trống Dực giữ ngoài đầu cán theo mình về phòng. Cậu có thể thua mà còn nhà để về. Điều khó hơn là nhớ điều ấy trước lúc lại muốn đứng chắn một lối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu tự đi đoạn nền khô có người sát bên, thử che lối cho một người qua bằng cán bọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

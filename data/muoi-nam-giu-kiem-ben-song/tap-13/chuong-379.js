@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi tối, Lưu nhờ Vạn kéo ngăn thư ra một chút để tự nhìn thấy thư thầy ở trên. Cậu nhớ cái tủ từng nhận kiếm bằng những điều kiện rất nhỏ: ai giao, được giữ tới đâu, nợ ai phần nào. Sau bao đường nước, câu hỏi đã tới ghế cao vẫn phải chịu cùng sự ngay ngắn ấy trước khi có người được đặt tên vào lời quyết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch379.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm ba mươi tám, trên bàn có ba bìa giấy, chưa bìa nào được đặt lên khay kiếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch379-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

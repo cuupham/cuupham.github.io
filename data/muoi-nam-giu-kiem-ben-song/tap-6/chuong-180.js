@@ -14,3 +14,18 @@ export const CHUONG = {
     "Bến nhỏ không treo cờ phủ, chỉ có mái thấp và cọc ghi độ nước. Nó chưa phải nơi miễn mọi lệnh, càng chưa thành nhà thuốc của Miên. Cô trở lại lúc xong ca, hỏi Lưu có muốn nhìn ra sông không. Cậu nhờ mở cửa, không nhờ cầm kiếm cho mình. Phía Sậy, việc hai gia đình đã khép đúng phần, những khoản nợ và vụ cản lối còn nguyên. Ở bờ mới, cậu nằm nghe tiếng đò thường gọi bến, lần này để người khác trả lời trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tin xác nhận cuối tuyến lương về, hai ca điều bến bỏ yêu cầu thân thích đứng bảo đảm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

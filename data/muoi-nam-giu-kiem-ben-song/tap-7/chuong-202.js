@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trong phòng, Lưu nhận bát canh sau cùng. Nước còn ấm, ngoài sông không có tiếng ai reo thắng. Một chuyến người đã tới nơi, và buổi trưa vẫn đủ dài cho người đưa họ qua được ngồi ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm, Lành giơ tay chặn khách lên ván, tấm vải gọi lượt khuất sau gánh cói, tiếng gọi tên đò bị gió ném vào vách vựa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

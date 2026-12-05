@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Lưu viết cho Nghiêm rằng mình còn muốn giữ kiếm, cũng muốn có ngày chỉ ngồi nghe nước mà không nhận một món nợ. Cậu không xin thầy chọn hộ bên nào. Dưới thư, cậu hỏi chiếc ghế Nứa sửa đã bán chưa, chừa một khoảng cho câu đáp không liên quan hồ sơ. Miên tới lấy chén, tự ngồi lại trước khi đi nghỉ. Cửa vẫn mở ra bến không cờ. Lưu nghe tên chuyến kế được gọi và nhận ra chỗ mình thuộc về có thể còn đó trong cả những buổi mình không bước lên đò."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hực đem hai giấy nhận tới cùng tiền công sổ còn giữ, Lưu xin đọc lần nữa, chậm hơn ở chữ lượt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

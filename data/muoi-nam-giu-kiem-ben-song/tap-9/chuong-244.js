@@ -30,3 +30,18 @@ export const CHUONG = {
     "Lộc thuận mà chưa giữ lời thuê. Sau khi người ấy đi, ông bào nốt một thanh chèn cho cửa nhà mình, chậm vì vắng tay giữ đầu gỗ. Lần đầu trong nhiều ngày, tiếng bào ngắt không phải để nghe có ai tới cửa; ông đang học làm phần việc còn thuộc tay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch244.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày năm trăm hai mươi mốt, mùn gỗ nằm thành một vệt sáng dưới chân bàn, Lộc quét nó vào sọt trước khi người khách tới nhận bộ cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch244-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

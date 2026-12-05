@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cậu phải bỏ thêm một lượt sao riêng để giữ công quan sát đã nhận. Ngoài cửa phòng giữ, hai người chép của Trác rời đi với bản câu hỏi nguyên vẹn. Cánh cửa đóng lại; bên trong vẫn chỉ có một thân thép chưa nhận tên, không phải một chiến thắng đủ sức trả hộ chi phí của ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch284.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm ba mươi hai, người giữ khay đưa tay chắn trước cánh cửa vừa hé, người đại diện của Trác tới cùng hai người chép thuê muốn xem vật trước buổi đối giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch284-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

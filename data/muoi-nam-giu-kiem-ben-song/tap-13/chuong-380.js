@@ -29,3 +29,18 @@ export const CHUONG = {
     "Rèm được kéo vừa đủ trước giờ nghỉ. Chiếc áo trên ghế vẫn chưa dùng, không thành hành lý cho một chuyến đi chưa được phép. Lưu nhìn nó rồi nhờ gấp lại, để ghế trống cho người tới đọc lượt sau. Hôm nay cậu giữ được chỗ của mình trong phiên xét mà không phải đem thân thể đang đau đổi lấy quyền được nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch380.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm bốn mươi hai có nắng, Vạn đặt chiếc áo đã hong lên lưng ghế, hỏi Lưu muốn thay trước hay sau bữa sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch380-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

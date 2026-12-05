@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vạn đọc khoản công dừng, Lưu nghe hết mà không xin người thợ chứng mình đã hết cách. Điều kiện có nghĩa chính ở lúc phải trả giá cho nó. Bên kia con đường, Lộc thử bào một thanh gỗ vụn trên bàn mới, rồi dừng vì chưa có người giữ đầu. Ông chưa lấy lại cửa hàng cũ; ít nhất hôm nay, sự chậm ấy không bị đổi thành một người phải ở lại với ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày năm trăm ba mươi bốn, xe đã tới mà bàn bào vẫn nằm dưới mái xưởng, nước từ máng vỡ chảy qua đúng lối khiêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

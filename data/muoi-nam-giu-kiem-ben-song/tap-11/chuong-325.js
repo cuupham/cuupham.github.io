@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lưu nhận tin vào buổi sau. Trong bản ngắn không có lệnh để cậu đọc, chỉ có hành động và trách nhiệm đã được lập. Cậu bảo Vạn đừng viết rằng cuối cùng Kha đã đứng về phía họ. Ông đã chọn cho lời mình chịu hỏi; từ hôm nay, cả điều ông nói lẫn việc ông giấu trước kia đều có người có quyền đòi trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch325.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm bảy mươi bốn, Kha nói tại nơi tiếp nhận việc thu rằng mình chưa được bỏ hạn chế, xin ghi điều ấy trước lời khai, người nhận đặt bút xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch325-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

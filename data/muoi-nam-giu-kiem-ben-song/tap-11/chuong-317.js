@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi khép với hai điều đã rõ hơn: tiền công vận có người nhận, và tờ đối cần tìm đã nằm trên tấm đỡ. Ngày đọc tiếp sẽ không hỏi ai đáng tin hơn bằng giọng nói. Họ phải đặt từng mục bên nhau, để giấy cũng chịu giới hạn như người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch317.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm năm mươi, dây buộc bó đối khoản để lại một đường nhạt trên mặt giấy, người giữ mở đúng phần chuyển lưu đã được chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch317-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối ấy, bản trả lời ngắn của Nghiêm tiếp tục đường gửi riêng đã đặt. Lưu chỉ biết điều thư cho biết, chưa nhận mình đã thấy nơi kia cầm nó. Cậu nằm nghe tiếng người khép cửa ngoài sân, bớt một nỗi sợ rằng thầy im lặng vì đã bỏ mình. Thay vào đó là việc khó hơn mà rõ: từ đây, phải chờ ông chọn xong cả khi câu chọn không giúp tên nhà kiếm sáng lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch256.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm năm mươi ba, lời đáp của Nghiêm về đề nghị phía Tuyên cuối cùng đã tới, Lưu cần biết thầy chọn gì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch256-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

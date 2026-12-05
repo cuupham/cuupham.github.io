@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu để câu ấy đứng nguyên, không nối bằng lời mình luôn biết phải làm gì. Trên bản dự trả lời, bệ kiếm được gạch khỏi việc chờ. Bản hình vẫn có thể cho người đọc thấy thân đã tìm được, còn cái dáng nguyên vẹn phải chịu một lần không có mặt. Lưu chọn gửi thư trong lượt này, trước khi nỗi tiếc giúp cậu nghĩ ra một tên gọi khác cho cùng sức ép."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch295.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày sáu trăm bảy mươi mốt, người đại diện Trác trải bản dự dưới đèn, họ trả tiền giữ nếu lần đọc tới có thể đặt thanh kiếm lên bệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch295-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

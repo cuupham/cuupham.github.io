@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đêm, Vạn đổi đệm chân như thường. Lưu mệt sau lượt nghe, không dùng tin tiến được để kéo dài buổi. Cậu nhìn ba mục trên giá: hai kiện có nơi đi, chiếc hòm có đường về. Một câu hỏi đã được trả, và câu tiếp theo nhỏ hơn đủ để không bắt cả dòng sông đứng chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm sáu mươi lăm, hai gói đã được nhắc trong sổ công, Lộc chỉ nhận tự buộc gói ngắn, Lưu muốn có một tờ giao độc lập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kha mang đơn đi khi trời còn sáng. Lưu không xin ông mang theo niềm tin của mình làm giấy bảo đảm; cậu chỉ nhờ giữ đúng phép kiểm vừa chọn, kể cả khi phép kiểm ấy trả về một câu không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch235.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm chín mươi sáu, hòm đã được thấy rỗng, hai kiện đã có nơi nhận riêng, mặt đập vừa được đối đúng, Lưu nghe Kha đọc lại ba điều ấy để chọn phép kiểm cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch235-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

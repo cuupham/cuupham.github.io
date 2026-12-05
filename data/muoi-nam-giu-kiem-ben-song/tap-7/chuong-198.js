@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, cậu ngủ chập chờn, thức vì tiếng chèo sát bờ chứ không có cơn đau lạ. Người thay hỏi có cần gọi, cậu nói chưa, xin một ít nước và ghi nếu khó chịu tăng. Mai sẽ có người đủ quyền nghe, không phải đủ quyền hứa hết sợ. Cậu nhìn chiếc áo đặt đầu phản, để nguyên bàn tay trên khăn. Một căn phòng thuê vừa được gọi đúng tên trong giấy. Phần khó còn lại là nói tên những gì mình đã làm khi không còn đường ẩn sau câu đang đi đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Giấy trả lời tới ngày ba trăm chín mươi lăm, nơi xét đồng ý lấy lời tại căn phòng thuê đang ở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

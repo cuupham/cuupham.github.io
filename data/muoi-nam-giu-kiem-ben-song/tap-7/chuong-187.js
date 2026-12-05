@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, tin đầu từ nơi nhận báo đã nhận hai người, đang theo dõi, chưa hẹn được giờ về. Miên đem bản cho Lưu nghe rồi cất đúng ngăn, không kể chuyện khám riêng. Cậu hỏi có muốn ngồi im một lúc không. Cô kéo ghế tới, tựa lưng, nói chưa muốn nghe mình đã làm tốt. Cậu gật. Ngoài sân người ta đang tính áo khô mượn của ai. Hai người ngồi bên một chỗ trắng trong lời nói, để những việc chưa xong được còn nguyên tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thứ ba xin nằm thêm sát vách, Miên chỉ ghế dưới mái khô, hai chiếu không còn chỗ nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ngoài bờ, người coi mở bảng tuyến đưa dân còn thiếu. Một câu hỏi đã có đáp bằng những bàn tay thật và những tờ thật, đủ để thôi bắt người giữ kể lại. Cửa đập vẫn khóa sau dây chắn; từ ngày mai, việc khẩn hơn là cho người dưới nó một con đường ra trước khi nước buộc họ phải chạy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch345.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm hai mươi, người giữ mở bó nhật đúng số trước người được phép đối, lời nhận hôm trước cần một chỗ đứng ngoài miệng người nhận sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch345-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

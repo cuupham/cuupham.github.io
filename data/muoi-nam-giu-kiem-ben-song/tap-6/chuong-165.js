@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đội Ích dọn cầu ván, để lại địa chỉ nhận bản trích và lời sẽ xem đề nghị phạm vi hẹp. Chưa ai thuận, chưa ai được che chở bởi lời hẹn đó. Kha về chậm vì gối đau sau buổi ngồi lâu, thuê người mang túi thay vì cố đi cho áo mình còn vẻ vững. Lần này thứ anh giữ được không nằm trong túi: tên anh chưa bị đặt dưới một câu mà người khác sẽ phải sống theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ích trở lại với điều mời đã sửa, nhưng điều cho phủ dùng phần khai vẫn rộng hơn bản trích bà đã thuận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

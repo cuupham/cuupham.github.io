@@ -35,3 +35,18 @@ export const CHUONG = {
     "Cậu ăn trước khi bát nguội. Khoảng tên trắng vẫn còn, lần đầu trông giống một lối dành cho người khác chọn bước vào, hơn là chỗ khuyết cậu phải lấp cho xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch271.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm chín mươi mốt, Lưu nhận hồi đáp từ nơi quản công trình trong kinh, vệt nước mái hiên rơi đúng chỗ tên người đi thay còn bỏ trắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch271-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

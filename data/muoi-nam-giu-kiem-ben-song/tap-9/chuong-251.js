@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ngày hẹn được giữ. Lưu nhờ đọc hết lời Lộc trước khi hỏi người khác, và chừa một khoảng để ông sửa câu mình từng nói. Cậu chưa biết khoảng ấy sẽ lấy mất điều gì khỏi câu chuyện, chỉ biết không thể xin người ta nói thật rồi khóa sẵn đường trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch251.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm bốn mươi, Lộc hỏi ai sẽ cầm tờ ấy trước khi thuận ngày hẹn, ông muốn đối dòng lề mình từng nhắc mà không giao cả sổ khách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch251-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

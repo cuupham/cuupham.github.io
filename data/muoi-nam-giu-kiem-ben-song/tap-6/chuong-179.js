@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm ấy cậu chọn xin chuyển chỗ chữa ở bờ hạ, nơi Đào biết người nhận, đồng thời ghi nếu chưa được thuận mà đi thì mình chịu việc ấy riêng. Chưa có câu trả lời. Người phụ đặt ghế lại gần giường cho sáng mai; cậu không tự vịn thử để sẵn bỏ chạy. Cậu đã muốn giữ vai người đứng chắn. Giờ điều phải giữ khó hơn là tên mình ở đúng dòng đã làm, trong lúc vẫn muốn còn một bờ để được chữa mà không phải tự chứng minh bằng kiếm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu ký bản đáp sau khi Vạn đọc từng đoạn, phần không tận thấy để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

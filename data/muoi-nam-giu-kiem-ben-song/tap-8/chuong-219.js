@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cậu giữ bản báo trên giá đọc. Bao năm người ta đi theo một cái vỏ, qua phí bến và chữ ký, cuối cùng gặp hai thanh kê ôm lấy khoảng không. Lần đầu lòng hòm đã được thấy; từ giờ cậu phải tìm xem khoảng trống ấy bắt đầu ở đoạn nào của đường sông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng ngày bốn trăm bốn mươi tám, người thợ đặt hai chiếc chốt lên khăn trắng, nắp lên chậm, bên trong không có thanh thép nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

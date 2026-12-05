@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài hiên, người mang xỏ dép đã ráo mặt. Lưu nhờ gửi thêm một câu: khi đọc, hãy ghi cả điều kiện cất giấy hiện tại. Cậu không muốn cuối cùng tìm được lời chứng về một cửa mở nhiều năm trước, rồi mất nó chỉ vì hôm nay không ai chịu hỏi mái nhà có còn kín mưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch331.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm chín mươi hai, sợi dây buộc bản hồi đáp còn khô giòn, khác hẳn vệt nước dưới chân người mang, Lưu nhờ Vạn mở bì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch331-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

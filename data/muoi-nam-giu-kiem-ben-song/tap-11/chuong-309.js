@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến cuối ngày, cửa sao riêng đã đóng. Yêu cầu tra mục vẫn nằm ở bàn có quyền nhận, cùng hai câu cần trả lời: nhà ấy bị đòi khoản gì, và bên quầy lấy căn cứ nào để giữ dấu nợ. Lưu nhận phần chậm do lựa chọn của mình, không gửi cái giá ấy sang người đã quyết định nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch309.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm hai mươi bốn, người đại diện đẩy giấy đề nghị sang giữa bàn, đúng lúc người giữ định cất bảng thu, ông tới theo quyền hỏi đã đăng ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch309-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

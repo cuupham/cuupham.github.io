@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài xa có tiếng đò cập một lần rồi thôi. Lưu nhờ kéo rèm vừa đủ thấy bờ, nhận mình vẫn muốn ra ngoài mà chưa đi được. Trên bàn, câu hỏi về Cao Lẫm đã có nơi nhận, còn câu về Mộc đã có phần trả. Cậu chọn giữ giờ nghỉ tối nay, để khi người ta đem câu hỏi trở lại, mình vẫn trả lời bằng phần thật của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch370.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm lẻ tám, người đọc đặt bát nước xuống khi Bà Sồi xin nghe lại dòng kết về Mộc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch370-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

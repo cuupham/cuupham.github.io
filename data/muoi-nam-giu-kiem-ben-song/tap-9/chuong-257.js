@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bản trả lời được đọc lại trong giờ còn lại. Tên Lưu nằm ở cuối, không thêm tên nhà kiếm như một dấu bảo đảm. Buổi công khai còn phải có người sống thuận tham dự; lần này cậu chịu để câu hỏi đứng ngoài cửa, trước khi được phép đưa người trả lời vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch257.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày năm trăm năm mươi sáu, dấu người gửi còn đỏ ở mép tờ chất vấn khi Vạn đặt nó cạnh bản đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch257-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

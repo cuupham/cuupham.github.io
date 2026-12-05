@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước lúc ngủ, Lưu nhìn các ô biên đã đủ cho tuyến được hỏi. Cậu nhờ cất chúng đúng ngăn, để trên bàn một tờ trống cho việc ngày mai. Lần này điều chờ cậu là một cuộc đọc có giới hạn, không phải tiếng chân phải chạy trốn trong đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm mười bảy, các biên chuyển tới không cùng một bao, người đại diện xếp theo nơi nhận, chừa ô trống cho phần tuyến còn phải hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
