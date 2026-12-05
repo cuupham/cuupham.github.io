@@ -2544,6 +2544,36 @@ export const STORY_INFO = {
       "soChuong": 350,
       "tieuDe": "Thêm mười ngày phải được nhận lại",
       "arc": "arc-12"
+    },
+    {
+      "id": "chuong-351",
+      "soChuong": 351,
+      "tieuDe": "Người thiết kế hỏi nước sẽ ở lại đâu",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-352",
+      "soChuong": 352,
+      "tieuDe": "Một dãy sọt được lấy khỏi phần được giữ",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-353",
+      "soChuong": 353,
+      "tieuDe": "Đường vòng qua một cánh cửa",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-354",
+      "soChuong": 354,
+      "tieuDe": "Lòng chứa không thay được đất tiêu nước",
+      "arc": "arc-12"
+    },
+    {
+      "id": "chuong-355",
+      "soChuong": 355,
+      "tieuDe": "Giá của dãy sọt được nói thành lời",
+      "arc": "arc-12"
     }
   ]
 }
