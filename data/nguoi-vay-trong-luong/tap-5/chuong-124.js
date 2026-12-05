@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về phòng nghỉ, Miên đặt mẫu chuyển hộ cùng bản đo lên hai ghế khác nhau. Kha nhìn dấu giày bùn của cô, hỏi có nước nóng chưa. Cô cười vì câu hỏi đến trước chuyện khóa cửa, ngồi tháo giày. Cậu nhờ người trọ mang chậu, tự giữ khăn khô trên đầu gối. Miên kể mùi lá mục dưới sân giống con ngõ nhà mình sau mưa. Cả hai yên lặng một lát, rồi cô lấy lại tờ giấy chưa có chữ giải thích của Vệ, chuẩn bị buổi gặp tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về phòng nghỉ, Miên đặt mẫu chuyển hộ cùng bản đo lên hai ghế khác nhau. Kha nhìn dấu giày bùn của cô, hỏi có nước nóng chưa. Cô cười vì câu hỏi đến trước chuyện khóa cửa, ngồi tháo giày. Cậu nhờ người trọ mang chậu, tự giữ khăn khô trên đầu gối. Miên kể mùi lá mục dưới sân giống con ngõ nhà mình sau mưa. Cả hai yên lặng một lát, rồi cô lấy lại tờ giấy chưa có chữ giải thích của Vệ, chuẩn bị buổi gặp tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
