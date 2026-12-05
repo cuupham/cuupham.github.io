@@ -52,8 +52,15 @@
   .article-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.article-card-body { display: grid; gap: var(--space-1); padding: var(--space-2) var(--space-3) var(--space-3); }
-.article-card-title { display: block; font-size: 1.125rem; font-weight: 750; }
+/* Text is the artwork here: no decorative or invented article thumbnails. */
+.article-card { height: 100%; border-radius: var(--story-card-radius); border-color: var(--story-card-line); box-shadow: var(--story-card-shadow); }
+.article-card-body { display: grid; grid-template-rows: auto 1fr auto; gap: .75rem; padding: var(--space-3); }
+.article-card-title { grid-row: 1; }
+.article-card-excerpt { grid-row: 2; }
+.article-card-meta { grid-row: 3; align-self: end; }
+.article-card-category { display: inline-block; padding: .125rem .5rem; border-radius: var(--radius-pill); background: var(--accent-soft); color: var(--accent); font-size: var(--font-sm); }
+
+.article-card-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 1.125rem; font-weight: 750; line-height: 1.5; }
 .article-card-meta { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
 .article-card-excerpt {
   margin: 0;
@@ -62,7 +69,7 @@
   line-height: 1.55;
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 2;
   overflow: hidden;
 }
 
@@ -120,3 +127,13 @@
 .article-toc li:last-child { margin-bottom: 0; }
 /* Keep release date and category together; wrapping follows the available width. */
 .article-card-meta .release-date { display: inline; }
+
+.article-library-search { margin-inline: 0; }
+.article-library-options { align-items: start; }
+@media (max-width: 47.99rem) {
+  .article-library-filters { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; padding: .25rem; margin: -.25rem; }
+  .article-library-filters button { flex: 0 0 auto; white-space: nowrap; }
+  .article-card-body { padding: 1.25rem; grid-template-rows: auto 1fr auto; }
+  .article-card-meta .release-date { display: block; margin-bottom: .375rem; }
+  .article-meta-separator { display: none; }
+}
