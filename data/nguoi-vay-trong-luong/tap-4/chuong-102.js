@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Ấm treo kết quả trong bếp, dùng chữ lớn hơn cho phần chưa biết. Dân vẫn đóng khoản tối thiểu không tranh chấp theo tư vấn của cơ quan tuyến, phần còn lại xin giữ chờ xét. Kha nghe tiếng thìa chạm bát, thấy một cuộc phản đối cũng cần cách để bếp sáng qua đêm chờ người trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Ấm treo kết quả trong bếp, dùng chữ lớn hơn cho phần chưa biết. Dân vẫn đóng khoản tối thiểu không tranh chấp, phần còn lại xin giữ chờ xét. Kha nghe tiếng thìa chạm bát, thấy một cuộc phản đối cũng cần cách để bếp sáng qua đêm chờ người trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

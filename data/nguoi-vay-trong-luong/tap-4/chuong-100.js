@@ -11,3 +11,18 @@ export const CHUONG = {
     "Sầm gửi yêu cầu tiếp cận thiết bị tới cơ quan quản tuyến, kèm vị trí và số người sống trên bến. Bản đồ mới ghi Hõm Chìm bằng tên dân dùng. Kha đặt tờ sao vào hộp khô, nghe tiếng gõ vẫn đều sau vách. Những ngày đầu khảo sát đã tìm được một cánh cửa; chưa ai được phép giả vờ đã nhìn thấy phía sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sầm gửi yêu cầu tiếp cận thiết bị tới cơ quan quản tuyến. Bản đồ mới ghi Hõm Chìm bằng tên dân dùng. Kha đặt tờ sao vào hộp khô, nghe tiếng gõ vẫn đều sau vách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

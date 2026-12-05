@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, Kha mang phần cát của mình quanh mái. Củ trả phần của ông ở đường khác, y sĩ theo lịch riêng. Hai người không đổ nợ vào chung một bao. Qua cửa, Miên đang viết bảng tín hiệu bằng cả hình lẫn chữ. Công việc nhóm bắt đầu bằng việc ai cũng có quyền làm cả nhóm phải ngừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Kha mang phần cát của mình quanh mái. Củ trả phần của ông ở đường khác, y sĩ theo lịch riêng. Qua cửa, Miên đang viết bảng tín hiệu bằng cả hình lẫn chữ. Công việc nhóm bắt đầu bằng việc ai cũng có quyền làm cả nhóm phải ngừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
