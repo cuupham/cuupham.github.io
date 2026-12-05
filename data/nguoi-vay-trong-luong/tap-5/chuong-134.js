@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, Miên đếm khoản công dẫn đã nhận, mua đôi đế mới ở sạp của Tụ. Anh gõ đinh lên ván kê, tiếng đều và nhỏ. Kha nghe qua vách, nằm theo tư thế dễ thở, không có mặt trong phần bàn tiếp của người khỏe. Trên bàn ngoài sân, hai bản đề nghị nằm riêng như đã được nhóm chọn. Không ai hết lo, nhưng nỗi lo đã có chỗ đứng trong biên bản mà không cần buộc người khác im để bảo vệ điều mình sợ mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, Miên đếm khoản công dẫn đã nhận, mua đôi đế mới ở sạp của Tụ. Anh gõ đinh lên ván kê, tiếng đều và nhỏ. Kha nghe qua vách, nằm theo tư thế dễ thở, không có mặt trong phần bàn tiếp của người khỏe. Trên bàn ngoài sân, hai bản đề nghị nằm riêng như đã được nhóm chọn. Không ai hết lo, nhưng nỗi lo đã có chỗ đứng trong biên bản mà không cần buộc người khác im để bảo vệ điều mình sợ mất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

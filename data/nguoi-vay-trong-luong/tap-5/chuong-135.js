@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm, Hinh nằm nghe bà đếm hoa trên khuôn thay câu chuyện ngủ. Kha ở gian bên nghe tiếng đếm thấp dần, nghĩ đến chiếc cân Sen từng để lại trong nhà sơ tán. Đồ nghề không thay được mái và bữa, nhưng thiếu nó người ta dễ bị giữ mãi ở phía nhận giúp đỡ. Ngoài cổng, Tụ sửa lại biển ghi giờ. Nhót hỏi mượn mẩu than, viết tên mình dưới phần nhận giao hàng, chờ ngày có người thật sự cần chứ không còn chỉ chờ một phương án tạm ứng quyết định nơi anh được đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đêm, Hinh nằm nghe bà đếm hoa trên khuôn thay câu chuyện ngủ. Kha ở gian bên nghe tiếng đếm thấp dần, nghĩ đến chiếc cân Sen từng để lại trong nhà sơ tán. Đồ nghề không thay được mái và bữa, nhưng thiếu nó người ta dễ bị giữ mãi ở phía nhận giúp đỡ. Ngoài cổng, Tụ sửa lại biển ghi giờ. Nhót hỏi mượn mẩu than, viết tên mình dưới phần nhận giao hàng, chờ ngày có người thật sự cần chứ không còn chỉ chờ một phương án tạm ứng quyết định nơi anh được đứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
