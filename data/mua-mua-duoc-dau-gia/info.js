@@ -844,6 +844,36 @@ export const STORY_INFO = {
         "soChuong": 100,
         "tieuDe": "Một khoản thu không đi đường vòng",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Vệt ướt cạnh đầu nối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Miếng lót vừa mặt ghép",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Buổi hái không thể kéo dài",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Phần nhỏ được nhận trước",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Tiền sửa nằm trong bữa muộn",
+        "arc": "arc-04"
       }
     ]
   }
