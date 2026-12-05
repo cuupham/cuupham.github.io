@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đêm chưa xuống hết, người giữ đèn báo bờ vòng còn khô, không có lệnh niêm đò riêng. Rạng hẹn xét lại sáng sớm, không rời lúc chưa thấy bậc. Kha trả trước phần thuê dù chuyến có thể hủy, cất bản đáp vào túi riêng thay vì lẫn với hòm chăm. Ngoài cầu chính, Dực đổi người đứng sau một ca dài. Không ai trong họ thiếu lý do. Sáng mai những lý do ấy sẽ cần chỗ cho bàn chân người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai bản thuê nằm cạnh chìa khóa chiếc đò, chủ đò ký giữ cho kho Chương rồi lại nhận chở đồ đợt khảo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

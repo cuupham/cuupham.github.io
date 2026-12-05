@@ -14,3 +14,18 @@ export const CHUONG = {
     "Cuối ngày, ca gác thứ hai ký nhận điều không được giữ người thay nợ. Sa qua kho lấy đồ vá trả, người lính mở lối mà không gọi Rạng đến. Chuyến ấy bình thường tới mức chẳng ai ngoài bà đếm nó. Trên bến cao, một đội hộ vệ mới đang hỏi giá thuê chỗ buộc dài hạn. Họ chưa đưa lệnh gì cho trạm; Chương nhìn về phía ấy rồi đóng đơn. Cửa cũ đã mở, nhưng những người cần đò vẫn còn cách khác để giành lấy nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tòng mở quyết định về cửa lương trước những người được gọi, đối dấu và số bản rồi mới đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

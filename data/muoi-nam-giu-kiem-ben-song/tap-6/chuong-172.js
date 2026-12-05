@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều xuống, họ mở cửa rộng hơn. Cậu ngồi đúng chiếc ghế đã tới bằng mười bước có nghỉ, người phụ vẫn ở phòng bên theo ca. Miên kể một cây cầu nhỏ phải đi vòng để tới chỗ rửa, rồi nhìn giờ đứng dậy. Lưu không xin cô ngồi bù những tuần mình nằm. Sau khi cô đi, cậu còn nhìn sông một lát. Khoảng nhìn ấy thuộc về cậu, dù để tới đây vẫn cần công của hai người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lưu tập bước tới chiếc ghế nhìn được sông, không lấy công việc làm cớ nữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
