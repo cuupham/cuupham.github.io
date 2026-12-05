@@ -3,7 +3,7 @@ export const CHUONG = {
   soChuong: 5,
   tieuDe: "Dòng Nước Đầu Tiên",
   noiDung: [
-    "Dấu niêm phong trên giếng nguồn sáng trắng đúng lúc Mai nhấc chiếc van khỏi lớp tro nóng. Ánh sáng chạy dọc những rãnh gốm chôn trong sân, soi rõ bàn tay trái quấn vải của Lộc.",
+    "Dấu niêm phong trên giếng nguồn sáng trắng đúng lúc Mai nhấc chiếc van khỏi lớp tro nóng. Ánh sáng chạy dọc những rãnh gốm chôn trong sân, soi rõ bàn tay phải quấn vải của Lộc.",
     "Cậu giật mình đứng dậy.",
     "“Họ đóng nước rồi.”",
     "Dưới chân An, mặt đất rung nhẹ. Chậu nước làm nguội cạnh lò nổi lên những vòng sóng nhỏ, đều đến mức khiến cậu lạnh gáy.",
