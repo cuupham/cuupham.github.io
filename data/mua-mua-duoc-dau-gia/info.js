@@ -2005,5 +2005,42 @@ export const STORY_INFO = {
         "arc": "arc-09"
       }
     ]
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Những trạm không thuộc ai",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Tên ở đầu bàn không phải quyền",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Một chỗ để lời phản đối tới",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Bàn tay không chuyển theo chữ ký",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Người không đến cũng sống phía dưới",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Tờ giấy bị trả về ngay tại cửa",
+        "arc": "arc-10"
+      }
+    ]
   }
 };
