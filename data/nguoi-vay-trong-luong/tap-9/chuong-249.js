@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối, cô viết thư Sen rằng một lối đã mở, một đơn còn đang xét. Bác có thể không cần mọi chi tiết, nhưng cô muốn giữ câu ấy vì chính mình thường gom hai việc làm một. Cô kể Cơi phơi được áo, Nôm còn tranh luận chỗ đặt bảng. Phong bì nằm cạnh thư xưởng in xác nhận đã báo những quầy nhận lô cũ. Miên cất giấy công việc, để quả chặn giữ thư nhà. Trên lịch tuần tới cô ghi thêm một ngày nghỉ, bằng mực cùng màu những ca được trả công."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch249.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cô viết thư Sen rằng một lối đã mở, một đơn còn đang xét. Bác có thể không cần mọi chi tiết, nhưng cô muốn giữ câu ấy vì chính mình thường gom hai việc làm một. Cô kể Cơi phơi được áo, Nôm còn tranh luận chỗ đặt bảng. Phong bì nằm cạnh thư xưởng in xác nhận đã báo những quầy nhận lô cũ. Miên cất giấy công việc, để quả chặn giữ thư nhà. Trên lịch tuần tới cô ghi thêm một ngày nghỉ, bằng mực cùng màu những ca được trả công.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch249-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

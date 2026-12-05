@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về tới phòng, cô lấy quả chặn giấy ra khỏi túi, lau bụi đá ở đáy. Cô nhớ Kha đã từng thấy phiền khi phải đánh phiên bản trên từng tờ rời, một chuyện nhỏ có thể kể mà không biến cậu thành người chưa từng sai. Trong thư gửi Sen cô viết hôm nay đã nhắc tới cậu trước lớp và phải ra ngoài uống nước. Câu sau nói Rêu đã mang về một bản đủ mép. Miên dừng ở đó, để ngày học ấy có chỗ cho người trẻ đang sống với bài của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch245.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về tới phòng, cô lấy quả chặn giấy ra khỏi túi, lau bụi đá ở đáy. Cô nhớ Kha đã từng thấy phiền khi phải đánh phiên bản trên từng tờ rời, một chuyện nhỏ có thể kể mà không biến cậu thành người chưa từng sai. Trong thư gửi Sen cô viết hôm nay đã nhắc tới cậu trước lớp và phải ra ngoài uống nước. Câu sau nói Rêu đã mang về một bản đủ mép. Miên dừng ở đó, để ngày học ấy có chỗ cho người trẻ đang sống với bài của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch245-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

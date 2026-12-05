@@ -14,3 +14,18 @@ export const CHUONG = {
     "Khi khóa phòng đội, Miên thấy bảng ca mới có nhiều nét chữ khác mình. Ngoài cầu, cửa kho mở cho lượt hàng đã hẹn; một người gác nhìn dấu nước trước khi kéo chốt. Xa hơn, tàu lên các bến treo chờ đúng cửa gió, đèn ở đầu tuyến còn sáng. Cô ghé mua một phần đậu nóng, lần này lấy một chiếc thìa từ đầu rồi vẫn buồn khi nhận ra. Về nhà, cô đặt quả chặn lên thư chưa viết xong, để một chỗ trên bàn cho bữa tối của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch250.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi khóa phòng đội, Miên thấy bảng ca mới có nhiều nét chữ khác mình. Ngoài cầu, cửa kho mở cho lượt hàng đã hẹn; một người gác nhìn dấu nước trước khi kéo chốt. Xa hơn, tàu lên các bến treo chờ đúng cửa gió, đèn ở đầu tuyến còn sáng. Cô ghé mua một phần đậu nóng, lần này lấy một chiếc thìa từ đầu rồi vẫn buồn khi nhận ra. Về nhà, cô đặt quả chặn lên thư chưa viết xong, để một chỗ trên bàn cho bữa tối của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch250-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
