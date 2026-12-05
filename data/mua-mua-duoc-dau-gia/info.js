@@ -814,6 +814,36 @@ export const STORY_INFO = {
         "soChuong": 95,
         "tieuDe": "Thùng rỗng cũng chiếm sân",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Giá của khoảng không",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Phần quả được nhấc xuống",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Chuyện không được kể thay",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Giờ dành cho phần hạt",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Một khoản thu không đi đường vòng",
+        "arc": "arc-04"
       }
     ]
   }
