@@ -161,6 +161,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 167–176, chương 191–200",
       "suKien": "Nghi nhận đủ công hai buổi tách vỏ hữu hạn, giữ chi phí sinh hoạt rồi dành phần còn lại mua nước. Chủ bể báo một phần ngăn sửa được dùng giới hạn, lượt đã bỏ không trở lại; ông tự mua dự trữ bằng nguồn riêng. Hai bên nhận đặt một chuyến ghép với lượng, tiền và cách đo tách riêng, dự kiến ngày 178; ngày 176 chưa có nước giao thêm, số dư giữ nguyên."
+    },
+    {
+      "moc": "Ngày 178–186, chương 201–210",
+      "suKien": "Chuyến ghép giao thực ngày 178, phần mua riêng của bể và phần Nghi trả được đo nhận riêng; số dư giảm, vẫn còn thiếu. Nghi soạn bộ bài tập giả định mới cho người từng mua bản hướng dẫn, sửa qua buổi thử rồi giao và nhận đủ công ngày 182; quyền in trong nhóm học chỉ thuộc phiên bản mới, không gồm nguồn cũ. Nguồn công ròng tài trợ chuyến riêng được đặt ngày 183 và nhận đủ ngày 184, khép khoản nước thử chương 9. Rà ngày 186 giữ riêng các nghĩa vụ khác và câu hỏi cả mùa; không mở máy, tuyến xe hay quyền mùa mới."
     }
   ],
   "quanHe": [
@@ -1396,7 +1400,7 @@ export const STORY_INFO = {
   "tap7": {
     "id": "tap-7",
     "tenTap": "Tập 7 · Nước vay của ngày mai",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-181",
@@ -1516,6 +1520,66 @@ export const STORY_INFO = {
         "id": "chuong-200",
         "soChuong": 200,
         "tieuDe": "Phần đã dành và phần còn vay",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-201",
+        "soChuong": 201,
+        "tieuDe": "Tiếng nước sau cổng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-202",
+        "soChuong": 202,
+        "tieuDe": "Chỗ không dành cho một người chờ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-203",
+        "soChuong": 203,
+        "tieuDe": "Những tờ giấy không lấy từ sườn núi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-204",
+        "soChuong": 204,
+        "tieuDe": "Người học đẩy tờ giấy trở lại",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-205",
+        "soChuong": 205,
+        "tieuDe": "Giá của một bản được in lại",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-206",
+        "soChuong": 206,
+        "tieuDe": "Một chuyến không có đơn chính",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-207",
+        "soChuong": 207,
+        "tieuDe": "Tờ thứ hai không mang thêm tiền",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-208",
+        "soChuong": 208,
+        "tieuDe": "Dòng cuối của khoản nước thử",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-209",
+        "soChuong": 209,
+        "tieuDe": "Bát đặt xuống sau một tin ngắn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-210",
+        "soChuong": 210,
+        "tieuDe": "Không còn thiếu ở dòng nước ấy",
         "arc": "arc-07"
       }
     ]
