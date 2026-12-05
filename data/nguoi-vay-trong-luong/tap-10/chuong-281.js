@@ -14,3 +14,18 @@ export const CHUONG = {
     "Về nhà trước trưa, cô vo gạo cho một mình. Nước đầu đục rồi trong, mấy hạt trôi theo tay tới miệng rá. Trên bàn, chậu cây Sen gửi vừa hé một đường xanh nhỏ. Cô định viết ngay cho bác về Rêu, rồi chỉ ghi cây đã lên và mình ăn đúng bữa. Chuyện ở trạm sẽ có người giữ trong sổ của trạm. Cô đem bát ra cửa sổ, ngồi giữa căn nhà yên, nghe tiếng trẻ tập đọc vọng qua hai mái ngói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch281.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà trước trưa, cô vo gạo cho một mình. Nước đầu đục rồi trong, mấy hạt trôi theo tay tới miệng rá. Trên bàn, chậu cây Sen gửi vừa hé một đường xanh nhỏ. Cô định viết ngay cho bác về Rêu, rồi chỉ ghi cây đã lên và mình ăn đúng bữa. Chuyện ở trạm sẽ có người giữ trong sổ của trạm. Cô đem bát ra cửa sổ, ngồi giữa căn nhà yên, nghe tiếng trẻ tập đọc vọng qua hai mái ngói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch281-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

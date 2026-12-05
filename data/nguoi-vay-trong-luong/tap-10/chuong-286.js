@@ -14,3 +14,18 @@ export const CHUONG = {
     "Tối đến, Miên đặt chậu cây xa vệt nước nhỏ từ khung cửa. Cô nhìn bóng của hai lá non trên tường, thấy chỉ dịch một gang tay mà bóng đã thay khác. Quả chặn đồng nằm bên kia bàn, không thuộc công việc đo nào nữa. Cô viết tên món rau chị trông bể đã chỉ, định hôm sau mua thử. Đêm ngoài nền có mùi đất vừa khô, trong nhà tờ lịch vẫn còn buổi trống; cô để nó trống và thổi bớt khói bếp đang quẩn quanh ngọn đèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch286.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối đến, Miên đặt chậu cây xa vệt nước nhỏ từ khung cửa. Cô nhìn bóng của hai lá non trên tường, thấy chỉ dịch một gang tay mà bóng đã thay khác. Quả chặn đồng nằm bên kia bàn, không thuộc công việc đo nào nữa. Cô viết tên món rau chị trông bể đã chỉ, định hôm sau mua thử. Đêm ngoài nền có mùi đất vừa khô, trong nhà tờ lịch vẫn còn buổi trống; cô để nó trống và thổi bớt khói bếp đang quẩn quanh ngọn đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch286-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
