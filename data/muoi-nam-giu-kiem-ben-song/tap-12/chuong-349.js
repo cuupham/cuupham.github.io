@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ngoài trạm, người coi nhận báo các nhà thấp đã biết nơi nghe gọi và phần nên chuẩn bị. Ông không xóa vạch nước cũ khi ghi vạch mới. Cả hai cần ở lại để người nhận phiên thấy vì sao một tờ thuận vật thay chưa mở được cửa, và vì sao chuyện đưa người lên cao bắt đầu phải đi trước tiếng guồng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch349.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Buổi sáng ngày tám trăm hai mươi tám, người coi đứng trước vạch nước mới ghi trên cọc, nước cao hơn lúc tờ xin thử được viết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch349-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

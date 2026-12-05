@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống, Miên xếp lại chiếu cho lượt sáng. Cô tự chọn góc đứng nhìn được cả tay báo lẫn mặt người nằm, ghi một đường để người theo có thể lùi. Trên dốc, hai chỗ chờ đã có người nhận; tới ngày tập, họ phải chứng những cái tên ấy thực sự nối được thành đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch347.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm hai mươi bốn, Miên hỏi đường này nhận bao nhiêu người thì đóng, trước khi người coi đánh dấu điểm chăm trên đường cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch347-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

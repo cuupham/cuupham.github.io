@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiều ấy, người nhận sửa trở lại căn chòi tính gỗ. Ông lấy tờ hẹn khỏi áo, đặt xa chén nước để khỏi ướt. Dấu nhận ông vừa thừa nhận nằm ngay trước ngày sai xe; lần tới, ông không còn có thể đứng sau quãng đường người giao chưa đi hết. Ông phải nói về việc mình đã chọn làm khi tờ báo thực sự ở trong tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch342.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm mười lăm, mép tờ báo mềm ở nếp gấp nhưng dòng nhận vẫn đọc được, người giao đặt nó bên sổ lượt đi trước mặt người nhận sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch342-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

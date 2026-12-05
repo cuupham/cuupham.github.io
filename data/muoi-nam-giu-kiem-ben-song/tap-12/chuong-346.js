@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài trạm, anh phu mua gạo trước khi về. Gói tiền nhẹ đi nhưng ngày tập đã có tên và giờ, còn phần nợ cũ được chép ở tờ anh giữ. Anh đặt tờ ấy dưới đáy giỏ, phủ gạo lên trên để khỏi gió; một buổi được trả công không xóa mọi nợ, vẫn đủ cho bếp tối nay có hơi nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch346.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày tám trăm hai mươi hai, người phu lấy đầu ngón tay vuốt mặt ván vừa được nghiệm rồi mới mở gói tiền, phần gỗ làm đúng đã có khoản trả riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch346-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
