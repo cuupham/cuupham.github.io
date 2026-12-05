@@ -14,3 +14,18 @@ export const CHUONG = {
     "Đến tối mưa lại tới, tiếng rơi khác hẳn khi rèm chưa được treo. Miên đẩy chậu khỏi dòng nước hắt, nhìn một ngọn lá ngả chạm tường. Ở trạm có người theo ca đã trả công, điểm đo có đường rút, những tờ còn thiếu có chỗ để hỏi. Cô không biết buổi sáng sẽ đọc được bao nhiêu nước. Cô chỉ biết tối nay mình đã thay được rèm, chưa khâu viền dưới, và có thể để việc ấy sang ngày mai mà không khiến ai phải gánh ca của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch303.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến tối mưa lại tới, tiếng rơi khác hẳn khi rèm chưa được treo. Miên đẩy chậu khỏi dòng nước hắt, nhìn một ngọn lá ngả chạm tường. Ở trạm có người theo ca đã trả công, điểm đo có đường rút, những tờ còn thiếu có chỗ để hỏi. Cô không biết buổi sáng sẽ đọc được bao nhiêu nước. Cô chỉ biết tối nay mình đã thay được rèm, chưa khâu viền dưới, và có thể để việc ấy sang ngày mai mà không khiến ai phải gánh ca của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch303-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

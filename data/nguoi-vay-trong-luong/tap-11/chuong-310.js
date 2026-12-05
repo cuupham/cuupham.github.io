@@ -14,3 +14,18 @@ export const CHUONG = {
     "Chiều muộn, cô đem chậu cây ra sát cửa cho thoáng, không để chắn đường người qua. Mặt đất trong chậu đã bớt ướt; dưới ngõ, chân tường vẫn cần theo dõi vào trận tới theo đầu mối đã nhận. Miên trả chiếc giỏ cuối vào bếp, hẹn Du một bữa ngoài quán ngày cả hai rảnh. Nước đã rút khỏi thước lần này, để lại một vệt mảnh trên đá. Cô nhìn nó rồi khép cửa vừa đủ gió, quay vào khâu nốt mũi chỉ mình muốn làm trước khi tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch310.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều muộn, cô đem chậu cây ra sát cửa cho thoáng, không để chắn đường người qua. Mặt đất trong chậu đã bớt ướt; dưới ngõ, chân tường vẫn cần theo dõi vào trận tới theo đầu mối đã nhận. Miên trả chiếc giỏ cuối vào bếp, hẹn Du một bữa ngoài quán ngày cả hai rảnh. Nước đã rút khỏi thước lần này, để lại một vệt mảnh trên đá. Cô nhìn nó rồi khép cửa vừa đủ gió, quay vào khâu nốt mũi chỉ mình muốn làm trước khi tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch310-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
