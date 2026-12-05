@@ -32,3 +32,18 @@ export const CHUONG = {
     "Hà tìm trong ảnh điện thoại một tờ giao nhận nhỏ. Mã chuyến xe trên đó được chép lại trong bảng chứng minh vật tư của đề nghị mới. Tuy nhiên mục hàng hóa ở tờ gốc chỉ ghi “hồ sơ”. An đối chiếu từng chữ, rồi yêu cầu giữ ảnh nguyên và tìm bản giấy. Bên ngoài cửa kính, Quân đang thu thang sau giờ kiểm tra. Một chuyến xe không chở vật tư vừa trở thành câu hỏi tiếp theo, trước cả khi họ tìm lại được trang giấy đã bị bỏ ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc nhãn trắng chưa được bóc khi Hoài An đến phòng lưu trữ sáng 20 tháng 10. Khi người chuyên trách kiểm tra dưới mép nhãn, những nét chữ cũ hiện ra đủ đọc là 'đã đối chiếu, đóng hồ sơ'.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

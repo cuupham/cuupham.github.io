@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trên bàn, lệnh chi chưa có tiền rời đi, nhưng đã có đủ dấu vết của việc cố đưa một số dư thật vào món nợ không có căn cứ. Một trang bị bỏ, một mã chuyến bị đổi nghĩa, một tài khoản cá nhân và tờ giấy đề nghị trả hộ. Ngày mai, An sẽ đặt chúng cạnh chữ ký và thư xác nhận của người đã giao. Phần còn thiếu phải được tìm từ nguồn mới, không thể viết bằng sự chắc chắn đang lớn dần trong đầu cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kho của nhà cung cấp nằm cuối một con đường còn lầy sau mưa. Xe nâng chạy chậm giữa những kiện ống và thùng phụ kiện bọc màng. Hoài An đi cùng người kiểm tra tài chính, dừng tại văn phòng nhỏ bên cạnh cân hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
