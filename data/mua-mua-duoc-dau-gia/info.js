@@ -779,5 +779,42 @@ export const STORY_INFO = {
         "arc": "arc-03"
       }
     ]
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Vườn trong vùng tranh chấp",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Lời hỏi dành cho người bán",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Mặt dưới của rổ hàng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Một chữ sau dấu phẩy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Không có dấu của Bờ Tây",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Thùng rỗng cũng chiếm sân",
+        "arc": "arc-04"
+      }
+    ]
   }
 };
