@@ -13,3 +13,18 @@ export const CHUONG = {
     "Chiều, thông báo được duyệt gửi về các nhóm còn nhận việc và bản đọc công khai cho những nhóm không góp. Yêu cầu tiếp nhắm sổ bù trừ, quyền giữ biểu và tách người kiểm khỏi bên ký thu. Nó không ra lệnh ngừng mọi khoản bảo trì. Kha chỉ ký phần đối chiếu đã làm, rồi ra về đúng giờ theo dõi sau buổi thử. Vòng nợ đã về không không biến phổi thành khỏe. Trên xe, cậu giữ tờ của Du trong túi áo riêng; bản có tên Nghiêu nằm trong túi hồ sơ, để hai thứ nặng theo những cách khác nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, thông báo được duyệt gửi về các nhóm còn nhận việc và bản đọc công khai cho những nhóm không góp. Yêu cầu tiếp nhắm sổ bù trừ, quyền giữ biểu và tách người kiểm khỏi bên ký thu. Nó không ra lệnh ngừng mọi khoản bảo trì. Kha chỉ ký phần đối chiếu đã làm, rồi ra về đúng giờ theo dõi sau buổi thử. Vòng nợ đã về không không biến phổi thành khỏe. Trên xe, cậu giữ tờ của Du trong túi áo riêng; bản có tên Nghiêu nằm trong túi hồ sơ, để hai thứ nặng theo những cách khác nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
