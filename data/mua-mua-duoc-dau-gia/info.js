@@ -137,6 +137,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 122–126, chương 146–150",
       "suKien": "Cha tự chọn sửa áo ở nhà, không giao quyền việc vườn. Chủ hàng bán phần chưa đóng ngay tại kho với giá thấp hơn, tự nhận tiền riêng; chặng gió khép với mất lượng và cơ hội thực, chưa kết luận cả mùa. Rà ngày 126 giữ đình chỉ, nợ nước và giới hạn dòng nước; tập 5 hoàn tất, truyện tiếp tục tới 420."
+    },
+    {
+      "moc": "Ngày 137–141, chương 161–165",
+      "suKien": "Bếp đòi rổ cho mượn riêng sau chuyến; nhóm mua Đông thuê chuyển cất, tách túi rách và đậu rơi, nhận công thêm vì trả trễ. Lượt trả rổ riêng hoàn tất chiều ngày 140, chủ rổ nhận và dùng lại; tin tới trạm ngày 141. Phần đậu bị giữ chưa có kết luận, không xác lập lỗi đóng hàng cũ hay lịch tuyến ngược."
     }
   ],
   "quanHe": [
@@ -1245,6 +1249,36 @@ export const STORY_INFO = {
         "id": "chuong-160",
         "soChuong": 160,
         "tieuDe": "Một chuyến không thành lịch dài",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Chiếc rổ còn ở đầu kia",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Chỗ đặt những túi còn lại",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Túi rách dưới quai rổ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Người mang đã nhận việc khác",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Đáy rổ đặt lại trên bàn",
         "arc": "arc-06"
       }
     ]
