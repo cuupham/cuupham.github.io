@@ -71,6 +71,13 @@ const storiesByGenre = genreList.map(genre => ({
 
 const htmlEntities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
 const escapeHtml = text => text.replace(/[&<>"]/g, character => htmlEntities[character]);
+const storiesByChapterCount = storyList.filter(story => story.chapters > 0)
+  .sort((a, b) => a.chapters - b.chapters);
+const shortestStory = storiesByChapterCount[0];
+const longestStory = storiesByChapterCount.at(-1);
+const readingByLength = shortestStory && shortestStory.chapters < longestStory.chapters
+  ? ` Nếu muốn chọn theo độ dài, bạn có thể bắt đầu với “${escapeHtml(shortestStory.title)}” (${shortestStory.chapters} chương) hoặc dành thêm thời gian cho “${escapeHtml(longestStory.title)}” (${longestStory.chapters} chương).`
+  : '';
 
 async function loadOverviewLede() {
   return `<p>Kho truyện Tobirift hiện có ${storyCount} truyện với tổng cộng ${chapterTotal} chương. Dưới đây là từng truyện để bạn chọn truyện hợp gu mình.</p>`;
@@ -106,6 +113,6 @@ export const STORY_OVERVIEW = {
     `<ul>${STORIES.map(({ id, tieuDe, theLoai, tomTat }) =>
       `<li><strong><a href="${escapeHtml(urlTruyen(id))}">${escapeHtml(tieuDe)}</a> — ${escapeHtml(theLoai)}.</strong> ${escapeHtml(tomTat)}</li>`).join('')}</ul>`,
     "<h2>Bắt đầu đọc ở đâu</h2>",
-    '<p>Bạn có thể đọc truyện ngay trên trình duyệt. Mở <a href="/truyen/">Kho truyện</a> để chọn truyện bắt đầu đọc; cách chỉnh trang đọc có trong bài <a href="/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen">Đọc truyện trên Tobirift như thế nào?</a></p>'
+    `<p>Bạn có thể đọc truyện ngay trên trình duyệt. Mở <a href="/truyen/">Kho truyện</a> để chọn truyện bắt đầu đọc; cách chỉnh trang đọc có trong bài <a href="/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen">Đọc truyện trên Tobirift như thế nào?</a>${readingByLength}</p>`
   ]
 };

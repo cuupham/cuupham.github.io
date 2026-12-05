@@ -111,6 +111,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
       "<h2>Tiến độ</h2>",
       `<p>Truyện đã hoàn thành và có ${STORY_OVERVIEW.volumesByStory['sieu-nang-hoc-duong']} tập. Tập 1 có ${STORY_OVERVIEW.chaptersByStory['sieu-nang-hoc-duong']} chương, cập nhật ngày 02/12/2026.</p>`,
       "<h2>Đọc thêm</h2>",
+      "<p>Hãy đọc truyện nếu bạn thích bí ẩn học đường mà manh mối nằm ở những chỗ ngồi bỏ trống trong lớp 10A3 trường Vọng Khê.</p>",
       "<p>Bạn có thể ghé <a href=\"/truyen/\">kho truyện Tobirift</a>, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">giới thiệu các truyện trên Tobirift</a> hoặc quay lại <a href=\"/bai-viet/\">danh sách bài viết</a>.</p>"
     ]
   },
@@ -136,6 +137,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
       "<h2>Tiến độ</h2>",
       `<p><a href="/truyen/chuyen-sinh-di-gioi.html">Kiếp Này Ta Dựng Lại Bình Minh</a> thuộc thể loại Chuyển sinh và đã hoàn thành. Truyện có ${STORY_OVERVIEW.volumesByStory['chuyen-sinh-di-gioi']} tập, Tập 1 gồm ${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']} chương, cập nhật ngày 02/12/2026.</p>`,
       "<h2>Đọc thêm</h2>",
+      "<p>Hãy đọc truyện nếu bạn muốn xem một kỹ sư thoát nước chuyển sinh tìm cách chống hạn cho làng Bến Tro bằng phù văn khắc trên gốm.</p>",
       "<p>Ghé <a href=\"/truyen/\">kho truyện</a> để xem các truyện trên Tobirift hoặc mở <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">bài giới thiệu các truyện trên Tobirift</a> để tìm hiểu thêm. Các bài khác có trong <a href=\"/bai-viet/\">mục Bài viết</a>.</p>"
     ]
   },
@@ -163,6 +165,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
       "<h2>Tiến độ</h2>",
       `<p><a href="/truyen/tien-hiep-huyen-huyen.html">Tàn Chung Vấn Đạo</a> thuộc thể loại Tiên hiệp và đã hoàn thành. Truyện có ${STORY_OVERVIEW.volumesByStory['tien-hiep-huyen-huyen']} tập, Tập 1 có ${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']} chương, cập nhật ngày 02/12/2026.</p>`,
       "<h2>Đọc thêm</h2>",
+      "<p>Hãy đọc truyện nếu bạn muốn theo chân một tạp dịch ở Thanh Huyền Tông lần tìm sự thật về trận lũ xóa sổ quê nhà Bến Lau.</p>",
       "<p>Bạn có thể ghé <a href=\"/truyen/\">kho truyện Tobirift</a>, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">giới thiệu các truyện trên Tobirift</a> hoặc quay lại <a href=\"/bai-viet/\">danh sách bài viết</a>.</p>"
     ]
   },
@@ -205,7 +208,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "slug": "bai-viet-choi-game-tren-tobirift",
     "href": "/bai-viet/bai-viet.html?bai=choi-game-tren-tobirift",
     "body": [
-      "<p>Bốn game dưới đây có trong <a href=\"/games/\">thư viện game</a>. Bạn chơi cả bốn ngay trên trình duyệt, chỉ cần bật JavaScript, không cần cài đặt.</p>",
+      "<p>Bốn game dưới đây có trong <a href=\"/games/\">thư viện game</a>. Bạn chơi cả bốn ngay trên trình duyệt, chỉ cần bật JavaScript, không cần cài đặt. Hãy đọc bài này nếu bạn muốn xem luật và cách điều khiển trước khi chọn giữa Rắn săn mồi, Lật thẻ nhớ, 2048 và Tetris.</p>",
       "<ul><li>Rắn săn mồi</li><li>Lật thẻ nhớ</li><li>2048</li><li>Tetris</li></ul>",
       "<figure class=\"image-slot\" data-image-topic=\"Four retro arcade mini-games on one screen: snake, memory cards, 2048 tiles, tetris blocks\"><figcaption>Ảnh minh họa: bốn game được hướng dẫn trong bài.</figcaption></figure>",
       "<h2>Rắn săn mồi</h2>",
@@ -265,7 +268,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "slug": "bai-viet-tobirift-co-gi",
     "href": "/bai-viet/bai-viet.html?bai=tobirift-co-gi",
     "body": [
-      "<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua.</p>",
+      `<p>Tobirift là kho sáng tác cá nhân cho truyện, game, bài viết và những ý tưởng thử nghiệm. Bài viết này giới thiệu nhanh từng mục của web để bạn biết đường đi ngay từ lần đầu ghé qua. Bài này giúp bạn chọn giữa chơi một ván trong thư viện ${STORY_OVERVIEW.gameCount} game và bắt đầu một truyện có thể đọc tiếp từ chỗ đã dừng.</p>`,
       "<figure class=\"image-slot\" data-image-topic=\"Personal creative website homepage, books games and articles sections, dark cozy theme\"><figcaption>Ảnh minh họa: trang chủ Tobirift.</figcaption></figure>",
       "<h2>Truyện</h2>",
       `<p><a href="/truyen/">Kho truyện</a> hiện có ${STORY_OVERVIEW.storyCount} truyện với ${STORY_OVERVIEW.chapterTotal} chương. Mở đầu truyện “Tại sao thật tệ khi đổi chồng”: Hân ngồi trong phòng trọ ẩm thấp, thấy trên điện thoại ảnh cưới của chồng cũ với bạn thân.</p>`,
