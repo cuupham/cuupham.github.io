@@ -1897,6 +1897,36 @@ export const STORY_INFO = {
         "soChuong": 255,
         "tieuDe": "Ít đất cũng cần một lượt chăm",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Chiếc ca được đặt xuống trước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Giá chỉ cho rổ đã xem",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Trang mẫu không nhận tên vườn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Chiếc bát dưới lỗ thoát",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Một phần ngày còn để trống",
+        "arc": "arc-09"
       }
     ]
   }
