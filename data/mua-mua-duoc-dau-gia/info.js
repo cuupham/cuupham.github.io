@@ -1453,6 +1453,36 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Số dư sau một chuyến thật",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Việc ở phía sân khô",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Chiếc can nằm riêng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Khoản để lại cho bữa tối",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Một đơn không được nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Hàng còn lại ở cuối buổi",
+        "arc": "arc-07"
       }
     ]
   }
