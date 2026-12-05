@@ -10,17 +10,19 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Nếu thường mang ô đi bộ, hãy chọn ô gấp ba vừa túi với tán đủ che một người. Nếu hay gặp mưa kèm gió, ưu tiên tán thoát gió và nan sợi thủy tinh có thể uốn khi gặp gió giật.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp một chiếc ô gấp nhỏ đang mở trên vỉa hè thành phố dưới mưa, thấy rõ hai lớp tán và giọt nước đọng trên vải, không chữ và không logo\"><figcaption>Ô gấp với tán hai lớp có khe thoát gió.</figcaption></figure>",
+      "<h2>Vì sao ô dễ lật?</h2>",
+      "<p>Tán càng rộng càng hứng nhiều gió, còn khe thoát gió giảm lực đẩy lên tán. Nan có độ uốn và khớp chắc giúp khung chịu lực khi gió giật. Cán nhiều khớp dễ cất hơn nhưng có thêm chỗ dễ cong, nên kích thước ô còn tùy chỗ cất và quãng đường bạn mang theo. Mặt vải trơn giúp nước dễ trượt khỏi tán.</p>",
       "<h2>Ô gấp hay ô cán thẳng?</h2>",
-      "<p>Hãy đo ngăn túi hoặc cốp xe trước khi chọn ô mang mỗi ngày. Ô gấp càng nhiều khúc thì càng dễ cất, nhưng mỗi khớp nối là một chỗ có thể cong khi gặp gió mạnh hoặc gãy nếu va đập.</p>",
-      "<ul><li>Ô gấp ba dài khoảng 25–30 cm khi gấp, thường vừa ba lô, túi cỡ vừa hoặc cốp xe tay ga.</li><li>Ô gấp năm có thể bỏ vào túi áo khoác, đổi lại tán nhỏ hơn và khung kém chắc hơn ô gấp ba.</li><li>Ô cán thẳng dài khoảng 80–100 cm, chắc nhờ cán liền một đoạn, hợp với người đi ô tô hoặc đi bộ quãng ngắn.</li></ul>",
+      "<p>Nếu định cất ô trong túi hoặc cốp xe, hãy đo chỗ cất trước khi chọn. Ô gấp càng nhiều khúc thì càng dễ cất, nhưng mỗi khớp nối là một chỗ có thể cong khi gặp gió mạnh hoặc gãy nếu va đập.</p>",
+      "<ul><li>Ô gấp ba dài khoảng 25–30 cm khi gấp, thường vừa ba lô, túi cỡ vừa hoặc cốp xe tay ga.</li><li>Nếu cần cất ô trong túi áo khoác, ô gấp năm có thể bỏ vừa, đổi lại tán nhỏ hơn và khung kém chắc hơn ô gấp ba.</li><li>Ô cán thẳng dài khoảng 80–100 cm, chắc nhờ cán liền một đoạn, hợp với người đi ô tô hoặc đi bộ quãng ngắn.</li></ul>",
       "<h2>Tán ô rộng bao nhiêu?</h2>",
       "<p>Đường kính khoảng 102 cm trở lên là mốc tham khảo nếu bạn chủ yếu che cho một người. Khi so hai mẫu, hãy dùng đường kính tán lúc mở, đo thẳng từ mép này sang mép đối diện. Nếu nơi bán chỉ ghi chiều dài nan hoặc số đo theo vòm tán, hãy hỏi thêm đường kính lúc mở.</p>",
-      "<p>Tán vòm che mưa tạt ngang tốt hơn. Nếu thường đi một mình, hãy cân nhắc tán vừa đủ che vì tán lớn hứng nhiều gió hơn. Ô cỡ dùng cho gia đình cũng nặng và cồng kềnh hơn khi đi bộ.</p>",
+      "<p>Tán vòm che mưa tạt ngang tốt hơn. Lỗi chọn tán quá rộng khi đi một mình: tán lớn hứng nhiều gió hơn. Nếu thường đi một mình, hãy cân nhắc tán vừa đủ che. Ô cỡ dùng cho gia đình cũng nặng và cồng kềnh hơn khi đi bộ.</p>",
       "<h2>Khung và vải khi gặp gió</h2>",
-      "<p>Tán hai lớp có khe thoát cho gió đi qua, giảm lực cản và giúp ô ít bị lật ngược. Mức chịu gió ghi trên trang bán hàng là công bố của nhà sản xuất. Hãy xem cấu tạo tán và khung trước khi quyết định.</p>",
-      "<ul><li>Ưu tiên nan sợi thủy tinh vì nan có thể uốn theo gió. Nhiều nan hơn giúp phân tán lực lên khung.</li><li>Xem các khớp có được gia cố không, nhất là nếu bạn chọn ô gấp.</li><li>Chọn polyester nếu muốn mặt vải trơn để nước dễ trượt xuống. Vải pongee mềm, ít nhăn và giữ tán căng.</li><li>Thử đóng mở nếu mua trực tiếp. Cơ chế mở tự động làm ô nặng thêm, đáng cân nhắc nếu bạn mang ô hằng ngày.</li></ul>",
+      "<p>Tán hai lớp có khe thoát cho gió đi qua, giảm lực cản và giúp ô ít bị lật ngược. Mức chịu gió ghi trên trang bán hàng là công bố của nhà sản xuất. Nếu nơi bán công bố mức chịu gió, hãy xem thêm cấu tạo tán và khung.</p>",
+      "<ul><li>Nếu hay gặp gió giật, ưu tiên nan sợi thủy tinh vì nan có thể uốn theo gió. Nhiều nan hơn giúp phân tán lực lên khung.</li><li>Nếu chọn ô gấp, xem các khớp có được gia cố không.</li><li>Chọn polyester nếu muốn mặt vải trơn để nước dễ trượt xuống. Vải pongee mềm, ít nhăn và giữ tán căng.</li><li>Thử đóng mở nếu mua trực tiếp. Cơ chế mở tự động làm ô nặng thêm, đáng cân nhắc nếu bạn mang ô hằng ngày.</li></ul>",
       "<h2>Chọn ô cho đường đi</h2>",
-      "<p>Hãy chọn chiếc ô vừa chỗ cất và đủ che trên quãng đường bạn hay đi bộ. Nếu thường gặp mưa tạt, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=ao-khoac-di-mua\">chọn áo khoác đi mưa</a>. Với đường ướt, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=giay-di-mua\">chọn giày đi mưa để đỡ trơn</a>.</p>"
+      "<p>Khi thử ô, mở tán và xem mép tán có che hết vai bạn không. Nếu thường gặp mưa tạt, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=ao-khoac-di-mua\">chọn áo khoác đi mưa</a>. Với đường ướt, hãy xem cách <a href=\"/bai-viet/bai-viet.html?bai=giay-di-mua\">chọn giày đi mưa để đỡ trơn</a>.</p>"
     ]
   },
   {
@@ -225,18 +227,20 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Kiểm tra nhãn chăm sóc trước khi ủi, rồi xếp quần áo theo mức nhiệt từ thấp đến cao để đỡ chờ bàn ủi nguội. Trải phẳng từng món trước khi ủi và treo lên ngay sau khi ủi xong.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Ảnh ngang chụp áo sơ mi trắng trải phẳng trên bàn ủi, bàn ủi hơi nước đặt cạnh áo, ánh sáng buổi sáng qua cửa sổ, không chữ và không logo\"><figcaption>Áo sơ mi trải phẳng trên bàn ủi.</figcaption></figure>",
+      "<h2>Vì sao thứ tự ủi quan trọng?</h2>",
+      "<p>Nhãn áo đặt giới hạn nhiệt và hơi nước cho từng món, còn đế bàn ủi tăng nhiệt nhanh hơn hạ nhiệt. Nếp gấp có thể bị ép xuống khi vải nằm dúm hoặc xuất hiện lại khi phần vừa ủi còn nóng. Vì thế thứ tự chuyển nhiệt, trải từng phần áo và để vải nguội trong dáng phẳng đều ảnh hưởng đến thời gian ủi.</p>",
       "<h2>Nhiệt ủi theo nhãn áo</h2>",
-      "<p>Tìm biểu tượng bàn ủi trên nhãn của từng món trước khi chỉnh nhiệt. Bắt đầu ở mức thấp nhất nhãn khuyến nghị. Chỉ tăng khi cần và luôn giữ trong giới hạn ghi trên nhãn của món đồ đang ủi.</p>",
+      "<p>Tìm biểu tượng bàn ủi trên nhãn của từng món trước khi chỉnh nhiệt. Nếu nhãn cho phép ủi, bắt đầu ở mức thấp nhất nhãn khuyến nghị. Chỉ tăng khi cần và luôn giữ trong giới hạn ghi trên nhãn của món đồ đang ủi.</p>",
       "<ul><li>Bàn ủi bị gạch chéo nghĩa là không được ủi.</li><li>Một chấm là nhiệt thấp, không dùng hơi nước.</li><li>Hai chấm là nhiệt trung bình, tránh đè mạnh bàn ủi.</li><li>Ba chấm là nhiệt cao, có thể dùng hơi nước nếu nhãn cho phép.</li></ul>",
-      "<p>Nhiệt độ theo chất vải chỉ để tham khảo vì các hướng dẫn có thể đưa ra mức khác nhau. Xếp đồ theo số chấm trên nhãn, từ ít đến nhiều. Với nhãn theo hệ GINETEX hiện hành, một, hai và ba chấm lần lượt có nhiệt độ đế bàn ủi tối đa là 120 °C, 160 °C và 210 °C. Bắt đầu ở mức thấp và tăng khi cần, trong giới hạn của nhãn.</p>",
+      "<p>Nhiệt độ theo chất vải chỉ để tham khảo vì các hướng dẫn có thể đưa ra mức khác nhau. Khi có đồ cần ủi ở nhiều mức nhiệt, xếp theo số chấm trên nhãn, từ ít đến nhiều. Với nhãn theo hệ GINETEX hiện hành, một, hai và ba chấm lần lượt có nhiệt độ đế bàn ủi tối đa là 120 °C, 160 °C và 210 °C.</p>",
       "<h2>Chuẩn bị đồ trước khi ủi</h2>",
-      "<p>Ủi đồ cần nhiệt thấp trước, rồi chuyển dần sang đồ chịu được nhiệt cao hơn. Bàn ủi tăng nhiệt nhanh hơn giảm nhiệt.</p>",
-      "<p>Trải áo quần lên mặt bàn ủi và vuốt các nếp gấp lớn bằng tay. Lộn trái đồ dễ bị bóng mặt vải, như áo cotton tối màu. Nếu phải ủi ở mặt ngoài, hãy phủ một lớp vải trắng mỏng lên trên.</p>",
+      "<p>Lỗi ủi đồ cần nhiệt cao trước: bàn ủi tăng nhiệt nhanh hơn giảm nhiệt, nên bạn phải chờ đế nguội khi chuyển sang vải cần nhiệt thấp. Khi có đồ cần các mức nhiệt khác nhau, ủi đồ cần nhiệt thấp trước, rồi chuyển dần sang đồ chịu được nhiệt cao hơn.</p>",
+      "<p>Khi đặt từng món lên mặt bàn ủi, trải phẳng và vuốt các nếp gấp lớn bằng tay. Nếu mặt vải dễ bị bóng, như áo cotton tối màu, hãy lộn trái trước khi ủi. Nếu phải ủi ở mặt ngoài, hãy phủ một lớp vải trắng mỏng lên trên.</p>",
       "<h2>Ủi sơ mi từ cổ áo</h2>",
-      "<p>Ủi sơ mi khi áo còn hơi ẩm nếu nhãn cho phép làm ẩm vải. Nếu áo đã khô và nhãn cho phép, hãy xịt một ít nước trước khi ủi. Làm các phần nhỏ trước để tránh làm nhăn lại thân áo.</p>",
-      "<ol><li>Trải phẳng cổ áo rồi đưa bàn ủi từ hai đầu cổ vào giữa.</li><li>Ủi cầu vai rồi đến cổ tay và từng ống tay.</li><li>Trải phẳng một ống tay, vuốt đường may rồi ủi từ vai xuống cổ tay.</li><li>Sau đó ủi từng vạt trước, xoay áo để ủi hết phần lưng.</li></ol>",
+      "<p>Ủi sơ mi khi áo còn hơi ẩm nếu nhãn cho phép làm ẩm vải. Nếu áo đã khô và nhãn cho phép, hãy xịt một ít nước trước khi ủi. Khi ủi sơ mi, làm các phần nhỏ trước để tránh làm nhăn lại thân áo.</p>",
+      "<ol><li>Khi đặt cổ áo lên bàn, trải phẳng rồi đưa bàn ủi từ hai đầu cổ vào giữa.</li><li>Khi đã xong cổ áo, ủi cầu vai rồi đến cổ tay và từng ống tay.</li><li>Khi ủi từng ống tay, trải phẳng, vuốt đường may rồi ủi từ vai xuống cổ tay.</li><li>Khi đã xong hai ống tay, ủi từng vạt trước, xoay áo để ủi hết phần lưng.</li></ol>",
       "<h2>Treo đồ ngay sau khi ủi</h2>",
-      "<p>Treo áo quần ngay sau khi ủi để vải nguội trong dáng phẳng. Chờ đồ nguội rồi mới mặc để tránh tạo nếp nhăn mới.</p>",
+      "<blockquote><p>Treo áo quần ngay sau khi ủi để vải nguội trong dáng phẳng. Chờ đồ nguội rồi mới mặc để tránh tạo nếp nhăn mới.</p></blockquote>",
       "<h2>Xếp đồ đã nguội vào tủ</h2>",
       "<p>Khi đồ đã nguội, bạn có thể <a href=\"/bai-viet/bai-viet.html?bai=gap-quan-ao-gon-tu\">gấp quần áo gọn tủ</a>. Nếu đang chọn lại những món thường mặc, hãy xem thêm bài về <a href=\"/bai-viet/bai-viet.html?bai=thoi-trang-toi-gian\">thời trang tối giản</a>.</p>"
     ]
@@ -387,18 +391,18 @@ export const ARTICLES_DEC_03 = [
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang về đôi tay đeo găng mùa lạnh, một tay cầm điện thoại và ngón trỏ tay kia chạm màn hình, tay áo khoác phủ cổ găng, hậu cảnh ngoài trời mùa đông, không chữ và không logo\"><figcaption>Đầu ngón găng chạm màn hình điện thoại.</figcaption></figure>",
       "<h2>Cảm ứng ở ngón nào?</h2>",
       "<p>Màn hình điện dung nhận ra thay đổi nhỏ trong điện trường khi đầu ngón tay chạm kính. Vải găng thường cách điện, nên găng cảm ứng dùng sợi hoặc miếng dẫn điện ở chỗ tiếp xúc.</p>",
-      "<p>Hãy xem vùng dẫn điện có nằm đúng chỗ bạn thường chạm màn hình. Phạm vi này khác nhau tùy mẫu găng.</p>",
-      "<ul><li>Ngón cái và ngón trỏ đủ cho thao tác chạm và cuộn cơ bản.</li><li>Thêm ngón giữa nếu bạn hay dùng ngón này để thu phóng ảnh.</li><li>Chọn loại cảm ứng ở mọi đầu ngón nếu bạn thường đổi ngón khi thao tác.</li></ul>",
+      "<p>Khi so các mẫu găng, hãy xem vùng dẫn điện có nằm đúng chỗ bạn thường chạm màn hình. Phạm vi này khác nhau tùy mẫu găng.</p>",
+      "<ul><li>Nếu chỉ chạm và cuộn cơ bản, vùng cảm ứng ở ngón cái và ngón trỏ là đủ.</li><li>Thêm ngón giữa nếu bạn hay dùng ngón này để thu phóng ảnh.</li><li>Chọn loại cảm ứng ở mọi đầu ngón nếu bạn thường đổi ngón khi thao tác.</li></ul>",
       "<h2>Độ vừa ở đầu ngón</h2>",
-      "<p>Dùng thước dây mềm đo vòng bàn tay ngang các khớp gốc ngón, chừa ngón cái ra ngoài. Đối chiếu số đo với bảng cỡ của hãng. Khi đeo thử, đầu ngón tay cần chạm tới đầu găng để phần vải thừa khỏi vướng lúc bấm.</p>",
+      "<p>Nếu mua mà không đeo thử được, dùng thước dây mềm đo vòng bàn tay ngang các khớp gốc ngón, chừa ngón cái ra ngoài. Khi đã đo xong, đối chiếu số đo với bảng cỡ của hãng. Lỗi chọn găng thừa ở đầu ngón: phần vải thừa vướng lúc bấm. Khi đeo thử, chọn cỡ mà đầu ngón tay chạm tới đầu găng.</p>",
       "<p>Găng mỏng thường cho thao tác chính xác hơn, còn găng dày giữ ấm tốt hơn nhưng khó bấm hơn. Nếu có thể, hãy dùng chính điện thoại của bạn để thử cuộn và gõ vài chữ. Hiện chưa có tiêu chuẩn chấm mức tương thích cảm ứng.</p>",
       "<h2>Giữ ấm khi có gió</h2>",
-      "<p>Lớp lót giữ ấm nhờ giữ một lớp không khí ít xáo động quanh tay. Gió làm mất lớp khí này, còn nước lọt vào khiến tay mất nhiệt nhanh hơn. Hãy chọn lớp ngoài cản gió và ưu tiên mẫu chống thấm nếu tay dễ bị ướt.</p>",
-      "<p>Chọn găng vừa sát đầu ngón nhưng vẫn đủ chỗ để lớp lót giữ độ phồng. Luồn cổ găng vào trong tay áo khoác hoặc phủ ra ngoài để hạn chế gió lùa.</p>",
+      "<p>Lớp lót giữ ấm nhờ giữ một lớp không khí ít xáo động quanh tay. Gió làm mất lớp khí này, còn nước lọt vào khiến tay mất nhiệt nhanh hơn.</p>",
+      "<ul><li>Nếu hay gặp gió lạnh, hãy chọn lớp ngoài cản gió. Nếu tay dễ bị ướt, ưu tiên mẫu chống thấm.</li><li>Khi đeo thử, chọn găng vừa sát đầu ngón nhưng vẫn đủ chỗ để lớp lót giữ độ phồng.</li><li>Nếu gió lùa ở cổ tay, luồn cổ găng vào trong tay áo khoác hoặc phủ ra ngoài.</li></ul>",
       "<h2>Giặt nhẹ để giữ cảm ứng</h2>",
-      "<p>Khi cần giặt găng có sợi dẫn điện, hãy dùng nước lạnh và chất giặt dịu nhẹ. Tránh thuốc tẩy, nước xả vải và vắt xoắn. Trải phẳng găng cho khô tự nhiên.</p>",
+      "<blockquote><p>Khi cần giặt găng có sợi dẫn điện, hãy dùng nước lạnh và chất giặt dịu nhẹ. Khi giặt găng có sợi dẫn điện, tránh thuốc tẩy, nước xả vải và vắt xoắn. Khi giặt xong, trải phẳng găng cho khô tự nhiên.</p></blockquote>",
       "<h2>Bắt đầu ở đâu</h2>",
-      "<p>Hãy thử đôi găng vừa tay bằng thao tác bạn dùng nhiều nhất trên điện thoại. Để mặc ấm khi ra ngoài, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh\">cách chọn khăn quàng cổ mùa lạnh</a> và <a href=\"/bai-viet/bai-viet.html?bai=chon-mu-len-mua-lanh\">cách chọn mũ len mùa lạnh</a>.</p>"
+      "<p>Nếu tay thường bị lạnh khi đứng ngoài gió, hãy đeo găng cùng áo khoác bạn hay mặc và xem cổ găng có che kín cổ tay không. Để mặc ấm khi ra ngoài, xem thêm <a href=\"/bai-viet/bai-viet.html?bai=chon-khan-quang-co-mua-lanh\">cách chọn khăn quàng cổ mùa lạnh</a> và <a href=\"/bai-viet/bai-viet.html?bai=chon-mu-len-mua-lanh\">cách chọn mũ len mùa lạnh</a>.</p>"
     ]
   },
   {
@@ -412,19 +416,20 @@ export const ARTICLES_DEC_03 = [
     "body": [
       "<p>Chọn chăn ga gối mùa lạnh theo nhiệt độ phòng và cảm giác của bạn khi ngủ. Chăn đủ ấm, ga dễ chịu trên da và gối hợp tư thế giúp bạn nằm thoải mái hơn. Nếu độ lạnh thay đổi giữa các đêm, một lớp chăn rời giúp bạn dễ điều chỉnh.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang về phòng ngủ mùa lạnh, giường trải ga màu kem, có hai chiếc gối và một lớp chăn mỏng gấp ngang chân giường, ánh sáng dịu từ cửa sổ, không chữ và không logo\"><figcaption>Chăn mỏng ở chân giường để kéo lên khi cần.</figcaption></figure>",
+      "<h2>Vì sao nên chọn từng món?</h2>",
+      "<p>Ruột chăn quyết định độ ấm, còn mặt ga quyết định cảm giác nơi da chạm vải. Gối đỡ đầu theo tư thế nằm, nên đổi ruột chăn hay ga cũng không giải quyết được cảm giác gối kê sai. Nếu độ lạnh thay đổi giữa các đêm, một lớp rời cho phép tăng giảm độ ấm mà vẫn giữ nguyên ga và gối.</p>",
       "<h2>Ruột chăn theo độ ấm</h2>",
-      "<p>Nếu nhãn ghi chỉ số tog, hãy đọc nó như thước đo độ ấm, tách biệt với trọng lượng chăn. Hãy nghĩ đến những đêm gần đây trong chính phòng ngủ của mình. Nếu thường thấy nóng dưới chăn đang dùng, bạn có thể thử mức ấm thấp hơn.</p>",
-      "<p>Ruột lông tơ giữ ấm tốt ngay cả khi nhẹ. Ruột sợi tổng hợp thường dễ chăm sóc hơn. Hãy đọc nhãn để biết ruột chăn có thể giặt máy và sấy máy hay không. Chờ ruột chăn khô hẳn rồi mới cất.</p>",
+      "<blockquote><p>Nếu nhãn ghi chỉ số tog, hãy đọc nó như thước đo độ ấm, tách biệt với trọng lượng chăn. Lỗi chọn ruột chăn theo cân nặng: chăn nhẹ vẫn có thể quá ấm so với phòng ngủ của bạn. Nếu thường thấy nóng dưới chăn đang dùng, bạn có thể thử mức ấm thấp hơn.</p><p>Ruột lông tơ giữ ấm tốt ngay cả khi nhẹ. Ruột sợi tổng hợp thường dễ chăm sóc hơn.</p><p>Nếu định giặt ruột chăn ở nhà, hãy đọc nhãn để biết ruột chăn có thể giặt máy và sấy máy hay không. Chờ ruột chăn khô hẳn rồi mới cất.</p></blockquote>",
       "<h2>Ga theo cảm giác trên da</h2>",
       "<p>Khi chọn ga, hãy để ý bạn thích mặt vải mát hay mịn. Nếu được xem mẫu, hãy sờ vải để nhận ra bề mặt có hợp với mình không.</p>",
-      "<ul><li>Vải lanh từ cây lanh có cảm giác thoáng và bề mặt hơi sần.</li><li>Ga cotton dệt percale cho cảm giác mát và thoáng.</li><li>Ga cotton dệt sateen có mặt vải mịn hơn và kiểu dệt dày hơn percale.</li></ul>",
+      "<ul><li>Nếu thích mặt vải thoáng và hơi sần, thử vải lanh từ cây lanh.</li><li>Nếu thích ga cotton mát và thoáng, thử kiểu dệt percale.</li><li>Nếu thích mặt vải mịn hơn percale, thử ga cotton dệt sateen. Kiểu dệt này dày hơn percale.</li></ul>",
       "<p>Với ga được giới thiệu là vải tre, hãy đọc mục thành phần sợi trên nhãn. Tên gọi ấy có thể chỉ sợi viscose làm từ tre.</p>",
       "<h2>Gối theo tư thế ngủ</h2>",
       "<p>Nếu thường nằm sấp, hãy thử gối thấp và mềm hơn. Nếu thường nằm nghiêng, hãy thử gối chắc hơn để đỡ đầu. Khi thử gối, hãy nằm theo tư thế bạn hay dùng lúc ngủ để xem có dễ chịu không.</p>",
       "<h2>Lớp chăn thêm khi lạnh</h2>",
-      "<p>Nếu hay thấy lạnh về đêm, hãy đặt một lớp chăn mỏng lên trên chăn chính. Gấp lớp này ở chân giường khi thấy đủ ấm để tiện kéo lên lúc cần. Nếu thấy bí, bạn có thể bỏ riêng lớp thêm.</p>",
+      "<ol><li>Nếu hay thấy lạnh về đêm, hãy đặt một lớp chăn mỏng lên trên chăn chính.</li><li>Gấp lớp này ở chân giường khi thấy đủ ấm để tiện kéo lên lúc cần.</li><li>Nếu thấy bí, bạn có thể bỏ riêng lớp thêm.</li></ol>",
       "<h2>Bắt đầu từ món cần đổi</h2>",
-      "<p>Hãy thử đổi món khiến bạn khó chịu nhất khi nằm rồi xem mình ngủ có dễ chịu hơn không. Nếu cũng muốn điều chỉnh giờ đi ngủ, xem <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">cách giữ giờ ngủ và giờ thức đều đặn</a>.</p>"
+      "<p>Nếu có một món khiến bạn khó chịu khi nằm, hãy thử đổi món đó trước rồi xem mình ngủ có dễ chịu hơn không. Nếu cũng muốn điều chỉnh giờ đi ngủ, xem <a href=\"/bai-viet/bai-viet.html?bai=ngu-du-giac\">cách giữ giờ ngủ và giờ thức đều đặn</a>.</p>"
     ]
   },
 ];
