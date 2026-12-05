@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở bàn bên kia, Kha đặt giấy báo nhận vào túi. Lối ra an toàn vẫn còn, nhưng yêu cầu đã gửi có tên ông. Khi câu trả lời tới, ông sẽ phải đọc nó, không thể nói mãi rằng chưa có ai cho mình một chỗ để hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch307.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm mười sáu, người đọc đặt câu trả lời trước Kha, ông có thể giữ nguyên lời xin cũ và dừng ở bản được cấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch307-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

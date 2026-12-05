@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều ấy, người thợ trở lại việc đang làm, thiếu một buổi thu nhập đã được ghi riêng. Lưu chưa biết khoản của nhà ông có khớp tiền vào kho hay không. Nhưng lần đầu, dưới tên một quầy đứng nộp, đã có người tự chọn lên tiếng về cái giá của chiếc túi tiền ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch308.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bảy trăm hai mươi, tờ bảng thu cũ trải dưới tấm chặn, mặt gỗ bên cạnh còn hai vết khoen sắt, người thợ từng làm ở bến đặt ngón tay lên vết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch308-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
