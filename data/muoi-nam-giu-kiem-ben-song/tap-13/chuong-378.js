@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối buổi, Kha nhận đúng phần đã đọc cùng câu tình nghĩa được giữ nguyên. Anh ra khỏi ghế theo lối ngắn đã thuận, không đứng chờ người nghe khen can đảm. Bản lời của anh đi vào gói chung với cả chỗ có thể làm anh khó hơn; lần này anh đã chọn điều ấy khi vẫn còn một lối dừng đủ an toàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch378.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm ba mươi bốn, Kha kéo ghế tới chỗ có thể duỗi đầu gối rồi trả lại tờ nháp cho viên ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch378-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

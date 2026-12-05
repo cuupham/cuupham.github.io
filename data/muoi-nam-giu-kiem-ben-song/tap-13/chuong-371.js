@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đến chiều, đầu nhận báo đã nhận lời thuận. Lưu nhờ đặt tờ chi cạnh gói giấy, nhận đúng khoản đọc đã dùng, chưa nhận đã trả xong lượt tiếp. Cậu vẫn muốn tìm người có sẹo; hôm nay cậu chọn bắt đầu bằng người phải trả lời vì sao bàn mình đã nhận hai mạng người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch371.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm mười một, vệt nắng bò tới chân tủ khi Vạn mở gói hồi đáp, Lưu nhờ anh lấy tờ phạm vi ra trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch371-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

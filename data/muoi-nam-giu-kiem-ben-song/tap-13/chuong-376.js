@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trong nhà còn mùi dầu nóng. Bà để lại một miếng cá cho tối, lấy khăn đậy, rồi đem rổ ra rửa. Hôm nay bà ký được một dòng không làm mất dòng khác; phần đời còn lại của bà không phải đứng yên bên bàn thờ để chứng mình chưa thôi hỏi về chồng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch376.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm hai mươi bảy, mùi cá rán tới trước tiếng người đọc gọi ngoài cửa, Bà Sồi hạ lửa rồi mới mời ông ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch376-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

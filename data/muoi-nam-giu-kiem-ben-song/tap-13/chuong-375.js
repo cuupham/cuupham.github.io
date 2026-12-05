@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tối ấy Bà Sồi đặt bản mới dưới trang có tên chồng. Một quãng đường đã có căn cứ nối, người giữ bàn đã có phần phải đáp. Bà vo gạo, để dành ít nước rửa chiếc rổ sáng mai; câu hỏi chưa khép không bắt bà bỏ tiếp một buổi bán chỉ để ngồi bên nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch375.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày chín trăm hai mươi bốn, Bà Sồi tới điểm đọc tại Vạc với bản hỏi cũ, sau lời Cao Lẫm nhận ký ở bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch375-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
