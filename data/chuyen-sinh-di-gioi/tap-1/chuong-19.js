@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối về, An thấy Mai ngồi vá miếng áo nơi khuỷu tay cậu sờn. Cậu hỏi mẹ có nghĩ lời khai hôm nay giúp được gì không. Bà kéo kim hết sợi rồi đáp ngày mai vẫn phải đong nước, vẫn phải hỏi hồ sơ đã tới huyện chưa. “Giúp được nếu người ta làm tiếp.” Bà cắt chỉ, đưa áo cho con. An gấp bản bổ sung lỗi của mình vào túi, để sáng mai nộp trước khi lên hồ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lộc đặt lên bàn một tờ chép cách kiểm vòng ngoài, Quế nhận tờ giấy bằng hai tay, hỏi có được sửa nét ký hiệu ở góc không, Lộc đưa bút cho bà ghi lý do cạnh nét sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

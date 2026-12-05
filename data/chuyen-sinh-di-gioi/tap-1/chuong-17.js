@@ -27,3 +27,18 @@ export const CHUONG = {
     "Mai tìm thấy An ngủ gật bên vò rỗng. Bà đặt tay lên vai, đợi cậu tỉnh hẳn rồi mới nói nước cho nhà mình đã được lĩnh như các nhà khác. Cậu uống một bát nguội có mùi khói rất nhẹ. Ngoài sân, Lộc hướng dẫn người ca sau đọc mũi tên mới trên máng. An nghe bạn bắt họ chỉ đúng từng chỗ, rồi lần đầu trong ngày cho phép mình rời đường nước mà không ngoái nhìn mãi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nước đầu tiên tới máng phụ vào giữa trưa, mang màu đất của thành bể vừa lộ, An cầm chiếc bát đưa một đứa trẻ nhìn đáy, chỉ sang nồi đậy nắp trên bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

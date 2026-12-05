@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước lúc ngủ, An nhớ người đã lên thang ở đời cũ. Cậu vẫn không biết tên, không biết có ai kịp giữ dây cho mình lúc cuối. Nhưng hình cuối của hôm nay khác: một người được đưa lên dốc, nhiều bàn tay ở chỗ neo, người mệt được thay. Cậu đặt tờ ghi ca cứu hộ cạnh bản sửa tràn, không viết tên mình lên đầu. Đêm yên xuống từ từ, đủ để cậu ngủ mà không chờ nghe một cánh cửa sắt khép lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhóm tới từ phần dốc phía sau, dựng hỗ trợ qua quãng bờ sạt ngắn đã kiểm, giữ người chờ ổn định trước khi đưa anh lên theo lối đất cao, sợi dây chùng rồi căng, người giữ không buông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

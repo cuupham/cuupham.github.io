@@ -28,3 +28,18 @@ export const CHUONG = {
     "An ăn cơm muộn bên bậc cửa lò. Mai hỏi có phải ngày mai sẽ phá kho không. Cậu trả lời chưa, còn phải giữ nước sinh hoạt và biết rõ chân công trình. Bà gật, đẩy bát canh tới. Ngoài mái, người đàn bà đang buộc lại cửa lồng gà cho khỏi bung. An nhìn đôi tay bà, hiểu rằng tối nay hồ hạ được một ít, còn lời hứa đưa mọi người về nhà vẫn nằm nguyên trên bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Viên và người của trạm đánh một vạch tạm lên bảng vận hành, An vẽ thêm vạch thứ hai và khoảng chờ giữa chúng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
