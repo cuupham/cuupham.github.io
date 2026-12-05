@@ -11,3 +11,18 @@ export const CHUONG = {
     "Kha viết thư cho Sen, kể mình đã hỏi đến phương án đồng mỏng rồi bỏ. Bác cần biết con đường tính của cậu, cả chỗ suýt cắt sai, để kiểm lần sau. Ngoài cửa kính, thành treo chuyển sắc khi mây sáng lên. Cậu chưa mang nhà về mặt đất; cậu vừa có bản vẽ người ở nhà có thể bắt đầu dùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha viết thư cho Sen, kể mình đã hỏi đến phương án đồng mỏng rồi bỏ. Ngoài cửa kính, thành treo chuyển sắc khi mây sáng lên. Cậu chưa mang nhà về mặt đất; cậu vừa có bản vẽ người ở nhà có thể bắt đầu dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
