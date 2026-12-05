@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trước tối, bản nhận việc tới đủ tên. Hòm còn ở chỗ giữ đã ghi, khoản lưu chỉ kéo tới kỳ mới được thuận. Cậu đặt ngày ấy cạnh lịch chăm, không chồng lên nó. Lần này điều cậu mua là một câu trả lời hẹp, và cậu phải chịu để nó hẹp đủ cho người khác làm thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm năm mươi ba, Lưu hỏi không tháo kê thì tìm bằng cách nào, khi bản gửi kèm đã đánh dấu đúng hai thanh gỗ còn đóng dưới lòng hòm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô về trước giờ nghỉ của mình. Lưu nhờ Vạn ghi câu hỏi về người nhận vào phần lịch công, còn chuyện ghét phải nhờ để nguyên là chuyện của mình. Trên giá, gói ngắn đã có bộ chuôi và chắn tay; lần tra sau sẽ đi theo chúng, không đi theo điều cậu muốn chúng chứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm bảy mươi mốt, Vạn dựng giá giấy hơi lệch để nắng không hắt vào mắt Lưu, bản trích mới nằm trên đó, có ô ghi phần đã lược.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

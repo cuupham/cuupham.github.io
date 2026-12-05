@@ -32,3 +32,18 @@ export const CHUONG = {
     "Người đại diện gật. Lưu không viết lời tha thứ thay người có quyền xét, cũng không ghi tội bằng thất vọng của mình. Cậu trả đúng buổi đã nhận, nhờ hỏi tờ giao gói ngắn trước. Một người thợ đã chịu để phần thiếu của mình nằm trên giấy; muốn đi xa hơn, cậu phải dùng nó cho đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngày bốn trăm sáu mươi hai, Tống Lộc đặt ngón tay lên dòng công của mình rồi rút về khi người giữ nhắc chưa kê tờ lót, bụi gỗ còn trắng ở kẽ móng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/muoi-nam-giu-kiem-ben-song/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};
