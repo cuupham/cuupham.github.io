@@ -1043,6 +1043,36 @@ export const STORY_INFO = {
         "soChuong": 130,
         "tieuDe": "Điều đã đổi trong mười ngày",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Ba lần đọc không thành một giờ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Khoảng giờ anh nhận",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Bức tường thiếu một hình",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Món để dành không có ngày gió",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Hai nơi không cùng một mũi tên",
+        "arc": "arc-05"
       }
     ]
   }
