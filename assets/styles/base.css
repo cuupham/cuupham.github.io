@@ -51,7 +51,7 @@
   --shadow-card: 0 .2rem .7rem #16233a14;
   --shadow-soft: 0 .25rem 1rem color-mix(in srgb, var(--ink) 8%, transparent);
   --header-shadow: 0 .25rem .75rem color-mix(in srgb, var(--ink) 10%, transparent);
-  --shadow-game: 0 0.5rem 1.5rem rgba(23, 61, 130, 0.12);
+  --shadow-game: 0 0.5rem 1.5rem color-mix(in srgb, var(--ink) 12%, transparent);
   /* Nền overlay tối và thanh tiến độ đọc dùng chung. */
   --overlay-shade: #102340e6;
   --reader-progress: var(--accent);

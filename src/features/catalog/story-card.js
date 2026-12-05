@@ -4,7 +4,9 @@ import { urlTruyen } from '../novel/story-data.js';
 
 import { releaseTime } from './dates.js';
 function dinhDangNgay(iso) {
-  const [y, m, d] = iso.split('-');
+  // capNhat may be a bare date ("2026-12-04") or a full ISO timestamp
+  // with offset ("2026-12-05T06:21:09+07:00"); the label shows the date only.
+  const [y, m, d] = iso.slice(0, 10).split('-');
   return `${d}/${m}/${y}`;
 }
 
