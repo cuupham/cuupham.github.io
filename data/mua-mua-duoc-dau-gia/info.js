@@ -2813,5 +2813,42 @@ export const STORY_INFO = {
       "arc": "arc-13"
     }
   ]
-}
+},
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Khu vườn không phải đất cũ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Phần máy không có tên trong lời cảm ơn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Một giờ không được viết hai lần",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Khoảng trống chưa được phép đặt đồ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Bản của Đông không phải bản sao",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Tiền cho một câu trả lời khác ý",
+        "arc": "arc-14"
+      }
+    ]
+  }
 };
