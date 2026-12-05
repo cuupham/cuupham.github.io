@@ -2228,7 +2228,7 @@ export const STORY_INFO = {
   "tap11": {
     "id": "tap-11",
     "tenTap": "Tập 11 · Quyền rút máy",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-301",
@@ -2378,6 +2378,36 @@ export const STORY_INFO = {
   "id": "chuong-325",
   "soChuong": 325,
   "tieuDe": "Động cơ nằm xuống chỗ lưu",
+  "arc": "arc-11"
+},
+{
+  "id": "chuong-326",
+  "soChuong": 326,
+  "tieuDe": "Phép thử không lấy nước từ mây",
+  "arc": "arc-11"
+},
+{
+  "id": "chuong-327",
+  "soChuong": 327,
+  "tieuDe": "Mức còn lại có người đo",
+  "arc": "arc-11"
+},
+{
+  "id": "chuong-328",
+  "soChuong": 328,
+  "tieuDe": "Giữ vật không giữ lời bảo đảm",
+  "arc": "arc-11"
+},
+{
+  "id": "chuong-329",
+  "soChuong": 329,
+  "tieuDe": "Chỗ úp một chiếc bát",
+  "arc": "arc-11"
+},
+{
+  "id": "chuong-330",
+  "soChuong": 330,
+  "tieuDe": "Phần còn lại sau khi đã rút",
   "arc": "arc-11"
 }
     ]
