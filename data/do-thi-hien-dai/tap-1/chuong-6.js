@@ -31,3 +31,18 @@ export const CHUONG = {
     "Vy về lúc gần mười giờ, áo khoác còn mùi mưa. Bạn chìa tấm thẻ học viên, bảo trong lớp có người lớn hơn hai đứa nhiều mà vẫn đi học lại. Mai Anh chúc mừng, lấy khăn khô đưa qua. Họ ăn nốt phần cơm đã để riêng, kể cho nhau nghe những chuyện nhỏ: ghế lớp hơi cứng, người dạy nói dễ nghe, đường về có quán xôi mở khuya. Tờ câu hỏi của cô nằm trên bàn, không còn chiếm hết buổi tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai Anh đọc tin nhắn của Khang trong thang máy, ôm tập giấy trước ngực, mỉm cười vào cửa kính tối om của văn phòng đã đóng cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

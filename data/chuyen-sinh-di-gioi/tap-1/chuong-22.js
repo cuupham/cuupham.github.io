@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy Mai đặt chỗ ngủ của con xa bức tường thường vọng tiếng lò. Bà hỏi trước khi dời chiếu; An đồng ý. Cậu mở hộp gỗ, không lấy thẻ ra, chỉ đặt cạnh nó bản ca có tên người thay mình. Một đời trước đã kết thúc khi cậu cố giữ một cửa mở. Đêm nay cậu còn sống sau khi gọi người khác đến. Cậu thổi đèn, nghe mẹ đóng cửa sân và tiếng Lộc ngoài ngõ hẹn sáng mai tới cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi đã ngồi vững, cậu nhìn mưa bụi đọng trên một chiếc lá phía ngoài mái, nước gom ở đầu lá, nặng lên rồi rơi, cậu đếm được mấy lần rồi bắt đầu lại mà không tự mắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

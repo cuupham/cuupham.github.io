@@ -21,3 +21,18 @@ export const CHUONG = {
     "Chiều, Hân mở bài thử và tô dấu một dòng thông số chưa rõ. Cô gửi câu hỏi cho Vân trước khi sửa tiếp. Tối nay có một cuộc gọi đã hẹn. Ngày mai có một bản thảo phải giao. Cô kéo ghế lại gần bàn, để điện thoại ở phía có thể nghe mẹ gọi mà không phải nhìn màn hình suốt buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến trưa, Hân gọi cho mẹ, hộp cơm đặt trên bàn bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

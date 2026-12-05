@@ -58,3 +58,18 @@ export const CHUONG = {
     "Trên lệnh có dấu của chấp sự quản kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lửa nghiêng về phía giếng, để lộ một khoảng lặng bên trái, ông luồn cán gỗ qua khoảng ấy, mắc vào khoen trụ, lần thứ hai cả bốn người cùng lùi, nhấc được trụ khỏi đống đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 31
+};

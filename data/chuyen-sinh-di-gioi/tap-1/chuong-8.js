@@ -17,3 +17,18 @@ export const CHUONG = {
     "Tối ấy, Mai chừa một góc bàn cho các giấy thu nước của hàng xóm. Người mang tới phải tự đọc lại tên mình với Lộc. Ngoài sân, An đặt tấm thẻ cạnh bản đồ, nhìn hai kiểu chữ thuộc hai đời. Cậu lấy vải phủ thẻ lại, kéo ngọn đèn về phía góc bàn đang đông người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt tấm thẻ cạnh bản đồ, nhìn hai kiểu chữ thuộc hai đời, lấy vải phủ thẻ lại, kéo ngọn đèn về phía góc bàn đang đông người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

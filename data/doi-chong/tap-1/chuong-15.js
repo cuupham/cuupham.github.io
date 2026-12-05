@@ -18,3 +18,18 @@ export const CHUONG = {
     "Hân vẫn phải tính tiền cho tháng tới, vẫn chưa muốn liên lạc lại với Mi. Nhưng trong thư đã gửi có tên cô ở cuối, còn bữa cơm tối nay có người được cô tự mình mời tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân xới dư một ít cơm, hỏi Liên có ăn cùng rau luộc không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

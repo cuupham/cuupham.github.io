@@ -81,3 +81,18 @@ export const CHUONG = {
     "Nhịp đưa tờ giấy qua. Mặt trước không có vòng sáng, không có người bị bỏ lại trong cửa. Chỉ có một lọ mực đổ và đủ ghế cho những người đã tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhịp làm đổ lọ mực, một cái ống nhựa tuột khỏi ngón tay, hai người cùng chìa tay ra, mực xanh dính vào đúng chỗ trên tay cả hai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

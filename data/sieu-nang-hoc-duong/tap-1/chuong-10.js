@@ -86,3 +86,18 @@ export const CHUONG = {
     "Lần đầu tiên kể từ khi nhìn thấy chiếc bàn trống, cậu có một việc phải làm vào buổi sáng mà không bắt đầu bằng chạy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bản giấy can được trải dưới tấm nhựa trong, một hành lang mảnh chạy dưới dãy nhà, tách khỏi tuyến nguồn chính rồi vòng về một phòng thấp cạnh nhà thể chất, Linh cúi sát tới mức cô thủ thư phải nhắc đừng chạm mặt giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

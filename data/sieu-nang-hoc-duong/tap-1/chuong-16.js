@@ -74,3 +74,18 @@ export const CHUONG = {
     "Ở phòng bên, Phúc đóng khay đựng hộp. Dưới lớp kính trong, nét phấn người bên kia để lại còn nguyên. Vạch trắng ấy chưa phải đường về. Nó đủ để ngày mai họ có thể bắt đầu bằng câu hỏi dành cho một người đang chờ, thay vì một khoảng tối được mọi người tự điền tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một bàn tay xuất hiện từ phía khuất của cánh cửa, gầy, dính bụi phấn ở đốt ngón, ngón út co vào trước, sau đó ngón trỏ, rồi gõ xuống nền hai lần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 41
+};

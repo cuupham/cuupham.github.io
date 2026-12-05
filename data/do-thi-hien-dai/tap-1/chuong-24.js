@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cuối ngày, cô dọn hóa đơn khỏi túi, bỏ đúng ngăn dùng đối chiếu. Tờ giấy chúc mừng hình chiếc ghế của Vy vẫn kẹp trong sổ. Mai Anh lật qua, thêm bên dưới một ngày đã nhận lương rồi đóng lại. Cô chưa mua máy may, chưa trả hết nợ và vẫn thuê căn phòng chật có chiếc quạt cần sửa. Nhưng tháng tới đã có một con đường cụ thể đi qua những việc ấy. Cô không cần tự hứa sẽ chạy thật nhanh để xứng với số tiền vừa được trả đúng cho công việc của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô gọi mẹ trước khi chuyển. Hai người rà khoản kỳ này đã thống nhất, mẹ mở sổ ở đầu dây bên kia. Mai Anh nghe tiếng lật giấy, không vội nói cứ để con lo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

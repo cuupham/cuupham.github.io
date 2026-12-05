@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về phòng, cô đặt rau xuống, nhận tin mẹ gửi bức ảnh phần tường đã chuẩn bị, thợ hẹn báo tiếp khi đủ khô. Vy đang học, ngước lên hỏi sáng nay ổn chứ. Mai Anh đáp ổn, rồi kể hai người đã chọn tìm hiểu nhau nghiêm túc. Bạn mỉm cười, đẩy sang một quả quýt. Cô nhận lấy, nhắn Khang rằng mình đã về, rồi ngồi xuống gọt quả quýt cho hai đứa. Cuộc sống chưa rộng rãi hơn bao nhiêu, nhưng đã có một chỗ trống được giữ lại bằng lời hẹn rõ ràng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khang đưa tay qua một đoạn bàn trống, hỏi cầm tay em được không. Mai Anh đặt tay mình vào tay anh. Bàn tay ấm, ngón cái hơi ráp, không ai trong quán quay sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

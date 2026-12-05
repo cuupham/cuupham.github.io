@@ -17,3 +17,18 @@ export const CHUONG = {
     "Trước khi rời chỗ lún, An viết thêm một dòng vào sổ Lộc: không dùng nét mực thay cho thứ đã đo. Cậu giữ đầu trang cho bạn viết ngày. Lần này, cậu chờ Lộc viết xong mới buông tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An úp tấm thẻ vào lòng bàn tay, Mai đứng trên bờ mương tay cầm chiếc khăn còn ấm mùi tro, sau lưng lò gốm vừa lên khói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

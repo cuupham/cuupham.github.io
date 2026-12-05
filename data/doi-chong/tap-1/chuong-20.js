@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô chưa nhận thêm đồng nào từ hai bài đã chốt, nên không tự thưởng bằng một món ngoài dự tính. Chiều nay cô muốn ngủ một giấc rồi ra mua ít rau cho ngày mai. Bản sửa cho Vân có lịch chiều thứ Hai, không cần mở trong lúc tay vẫn mỏi vì buộc sách. Trước khi nằm, cô dọn lối từ cửa tới giường, đặt chìa phòng trọ vào chiếc đĩa quen. Chỉ còn chiếc chìa cô sẽ dùng khi trở về. Hân tắt chuông, kéo rèm bớt nắng, để túi vải đã rỗng trên lưng ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân lấy phong bì có chìa đưa anh. Anh mở ra nhìn rồi đặt vào túi áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

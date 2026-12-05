@@ -26,3 +26,18 @@ export const CHUONG = {
     "An ra sân sau rửa tay, nước lạnh chạm những vệt mực trên ngón. Nghi tới trả cậu tờ đề nghị tra lô mẫu đã có dấu nhận. Bà không hứa tìm thấy người mang thẻ, chỉ hứa sẽ trả lời cả khi không thấy. Cậu gấp giấy nhỏ hơn thường lệ để khỏi nhàu trong túi áo. Trong phòng, Quế vẫn ngồi nhìn bản phụ lục trước mặt. Khi người chép hỏi ngày mai bà có tới không, bà đáp có, bằng giọng nghe rõ ra tận sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới nét mực nhạt, dấu cạo mỏng làm giấy xơ lên, Nghi đặt tấm kê màu sẫm phía sau rồi nghiêng nó ra ánh cửa để đọc phần chữ cũ còn đủ nét.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

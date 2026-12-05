@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối ấy cậu đặt thẻ lại vào hộp gỗ, cạnh giấy thế chấp đã xóa và mảnh áo cha. Không phải để chôn một đời khác. Cậu còn muốn đọc những chữ mòn, còn có thể mơ tới người mẹ không biết mình đang sống. Nhưng sáng mai cậu sẽ mang dây đo, không mang vòng thử. Mai đậy hộp sau khi cậu rút tay ra. Ngoài sân, nước qua chiếc máng nhỏ chảy đều trong bóng tối, đủ nghe từ chỗ hai người đang đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An lấy thẻ khỏi vải, Nghi đặt nó cạnh hình phác, không chạm vào mặt chữ, độ rộng và góc bo gần giống, hàng ký tự sao lại cũng khớp một phần tên công ty.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

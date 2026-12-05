@@ -17,3 +17,18 @@ export const CHUONG = {
     "Trong tập giấy đem tới cuối ngày, Lộc tìm được tên người giám sát lần sửa. Bên cạnh tên là một dấu triện của lãnh địa phía đông. Cậu không reo như lúc tìm được nước lọc. Cậu xoay sổ cho An đọc, rồi đặt thêm một viên đá giữ góc giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An nhìn cổ nối trên nhánh thấp, phù văn vẫn le lói dù khóa cấp kho đã đóng, một giọt nước qua khe vữa bị kéo ngang vào rãnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

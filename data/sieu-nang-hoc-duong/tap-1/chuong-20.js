@@ -84,3 +84,18 @@ export const CHUONG = {
     "An ra cổng cùng mẹ, dừng nhìn khoảng sân từng chật học sinh hôm lễ. Mai cậu sẽ trở lại. Không phải để đứng giữa đám đông đánh thêm một nhịp, mà để đợi một người tự nói mình đã sẵn sàng bước ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhịp gấp chiếc lá khô vào giữa hai tờ giấy, mép lá đã giòn gãy mất một mẩu, cậu nhặt mẩu ấy lên, không dán nó vào thân lá để giả như chưa hỏng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

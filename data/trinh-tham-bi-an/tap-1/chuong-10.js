@@ -32,3 +32,18 @@ export const CHUONG = {
     "An đứng cạnh cửa sổ thêm một lúc. Dưới sân, nước rút để lại một đường bùn mảnh bên bồn cây. Trên bàn cô, bản quyết toán thứ hai không phải một khoản tiền mới; nó là phần kết đã có của một công việc cũ. Ai đó đã tháo phần kết ấy ra, đặt trước các bàn duyệt một câu chuyện còn dang dở. Từ ngày mai, cô sẽ tìm người đã yêu cầu câu chuyện đó được nhập trở lại sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trang đối chiếu ba bên nằm đúng vị trí số năm. Nó ghi tổng chi phí nhân công, phần đã tạm ứng và số cuối cùng mười bốn triệu bốn. Dòng sau cùng xác nhận không còn công nợ về phần việc máy bơm theo mã hợp đồng này. Có chữ ký của Sơn, đại diện Nam Phúc và người kiểm tra phía công ty quản lý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

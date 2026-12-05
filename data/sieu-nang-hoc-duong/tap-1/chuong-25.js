@@ -82,3 +82,18 @@ export const CHUONG = {
     "Sáng hôm ấy, cả lớp đã nhìn thấy chiếc bàn. Chi không phải ngồi ở đó suốt ngày để chứng minh nó có chủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chi đi tới chiếc bàn có vết tròn, đặt tay lên mặt gỗ, nhìn miếng chèn chân, bạn ngồi trước đưa túi thước, hỏi có phải của cô không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 59
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sáng hôm sau, mặt trời lên sau dải mái ngói Bến Tro. An mở cửa, thấy Mai chờ bên xe, tóc lẫn vài sợi bạc sáng trong nắng. Từ giếng vọng tiếng gàu đầu tiên chạm nước, từ trạm có tiếng người đọc giao ca, ngoài ruộng Tự gọi ai tránh bánh xe khỏi mầm mới. Cậu kéo dây buộc lại cho chắc, bước tới cùng mẹ. Bình minh đã ở trên những mái nhà, và lần này, cậu có cả một ngày để sống trong đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sáng hôm sau, mặt trời lên sau dải mái ngói Bến Tro, An mở cửa thấy Mai chờ bên xe, tóc lẫn vài sợi bạc sáng trong nắng, từ giếng vọng tiếng gàu đầu tiên chạm nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

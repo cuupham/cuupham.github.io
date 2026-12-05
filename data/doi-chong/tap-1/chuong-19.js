@@ -35,3 +35,18 @@ export const CHUONG = {
     "Ngoài hành lang, Liên gọi con cất giày cho người ta đi qua. Hân mang chăn đã khô vào, giũ nhẹ trước cửa. Liên hỏi sáng thứ Bảy cô có ở phòng không để chị trả chiếc kẹp to. Hân nói trước trưa đi lấy ít sách, lúc khác chị đưa cũng được. Chị gật, không hỏi lấy ở đâu. Hân ôm chăn về giường, đặt phong bì có chìa vào túi đi đường. Thứ Bảy có một việc phải làm, rồi cô sẽ mang sách về căn phòng này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân giữ cốc bằng hai tay. Cô đã chờ nhiều lần để nghe một câu gần như vậy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

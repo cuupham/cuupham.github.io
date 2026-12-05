@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, cô mở trang cuối báo cáo một lần nữa để chắc đường dẫn gửi khách đúng quyền xem. Dòng cuối vẫn là lịch xác nhận bước tiếp, không có lời hứa doanh thu lớn. Cô đóng máy. Ngoài cửa sổ, một đợt mưa mới đang kéo tới, còn tối nay cô đã ăn xong, nghe bạn kể xong và biết chủ nhật mình sẽ gặp ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mai Anh mở ảnh biển điều kiện cũ và bản đề nghị mới, nhóm món, khung giờ và giới hạn nhìn thấy ngay, không cần tìm dòng chữ bên dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

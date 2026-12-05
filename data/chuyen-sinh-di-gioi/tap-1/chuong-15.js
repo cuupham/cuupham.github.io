@@ -17,3 +17,18 @@ export const CHUONG = {
     "Khi về tới đỉnh dốc, An thấy làng như một vệt khói mỏng dưới xa. Cậu từng tưởng cứu làng là mở đúng một chiếc van. Bây giờ trong túi là những trang ghi nơi nước có thể tới và tên người phải được báo trước. Cậu dừng để Lộc buộc lại dây giày bằng tay trái, đợi bạn đứng vững rồi mới cùng xuống đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một vệt đất mới trượt xuống dưới thềm, Lộc hô dừng ngay khi dây đo bị kéo lệch, An giữ cánh tay Viên cùng lùi về nền gạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/chuyen-sinh-di-gioi/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

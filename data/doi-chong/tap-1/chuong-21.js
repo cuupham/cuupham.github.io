@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi tắt đèn, cô với cuốn bìa xanh. Chiếc kẹp cá giữ đúng trang ban sáng. Hân đọc được hai trang, có một đoạn phải đọc lại mới hiểu. Cô đánh dấu bằng bút chì một cách dùng từ muốn thử ở công việc sau. Sáng mai còn bản sửa phải gửi. Quyết định về tình bạn có thể chờ tới lúc cô đủ sức nói bằng giọng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân lấy chiếc kẹp hình con cá ra khỏi hộp, kẹp vào trang sách bìa xanh đang đọc dở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

@@ -43,3 +43,18 @@ export const CHUONG = {
     "Đến lúc ánh sáng nhạt lọt qua giếng, An ngủ với bản chép tên trên đầu gối. Hoài vẫn ngồi ngoài ô thăm. Hắn không cố tìm nét mặt đứa bé ngày trước nữa. Em đã lớn trong những năm hắn không có mặt. Hắn muốn học gương mặt này cho kỹ, kể cả đường nhăn xuất hiện khi em nghe tiếng người lạ bước gần cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước tiên Hoài thấy vách đất, chiếc bát đặt trên giẻ, rồi một bên má lõm; hắn đặt bàn tay bên ngoài ô thăm, em đặt tay bên trong, hai lòng bàn tay không chạm nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

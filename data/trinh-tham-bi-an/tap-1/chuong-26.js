@@ -26,3 +26,18 @@ export const CHUONG = {
     "An rời sau khi hoàn tất yêu cầu trong ngày. Cô không biết từng câu mình trả lời được người nghe nhận ra sao, nhưng phần nguồn đã có chỗ để kiểm. Điện thoại báo lịch phối hợp tiếp theo, trong đó có vụ gian lận công nợ được đưa sang giai đoạn xét xử theo tiến độ riêng. Cô lưu lịch, đi bộ ra cổng. Sau lưng, căn phòng được đóng để chuẩn bị ngày làm việc kế tiếp. Trước mặt, gia đình Mai đang chậm rãi băng qua sân, người mẹ vẫn xách chiếc túi nâu của con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Gia đình Mai đi cùng nhau, mẹ cô mặc chiếc áo đã là từ tối. An tới theo yêu cầu tham gia làm rõ một số nội dung điều tra. Cô nhìn thấy Quân đứng ở hành lang nhưng chỉ chào, không nhắc anh phải nói gì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

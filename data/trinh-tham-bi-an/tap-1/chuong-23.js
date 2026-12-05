@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô ghé phòng lưu giữ để đối chiếu danh mục vật chứng với hồ sơ chuyển tiếp. Chiếc túi vải xám nằm đúng nơi đã ghi, phần vá xanh hiện qua lớp bảo quản. Một ngày nào đó gia đình sẽ được thông báo cách xử lý cuối cùng, nhưng hôm nay nó vẫn phải chứng minh việc Huy đã làm. An ký phần kiểm, trả chìa khóa cho người phụ trách. Cô không mang theo vật gì ngoài bản đối chiếu, dù hình ảnh sợi thun nhỏ trong ngăn túi nâu còn ở lại rất lâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đến chiếc túi nâu, bà sờ ngăn chìa khóa rồi lấy ra một sợi thun còn kẹt trong đường lót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

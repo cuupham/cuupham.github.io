@@ -86,3 +86,18 @@ export const CHUONG = {
     "Anh nói đợi được. Câu ấy tới trọn, không mất một âm nào giữa hai người đang ở chung một hành lang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều ấy Duy tự gõ lên mép bàn ba tiếng rồi hai tiếng, âm nhỏ khô phát ra từ đốt ngón tay đang ở trước mặt, Linh sững lại rồi bảo lần sau gọi tên em cũng được.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/sieu-nang-hoc-duong/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 57
+};

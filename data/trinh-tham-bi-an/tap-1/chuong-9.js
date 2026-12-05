@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cùng lúc, phía dịch vụ kế toán báo đã lấy được tập hồ sơ năm 2023. Trang đối chiếu ba bên còn đủ, kèm bảng đóng công nợ và các lần thanh toán. Họ có thể bàn giao sáng mai. An ghi lịch rồi đặt phiếu chuyến xe vào túi tài liệu riêng. Bản giấy bị bỏ mặt sau đã mượn một mã giao phong bì để có vẻ đang được bổ sung. Ngày mai, cô sẽ được đọc phần kết của khoản nợ trước khi có người cố viết lại nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lê Đức Tài đến khi áo mưa còn nhỏ nước xuống đôi dép. Anh dựng xe ngoài sân, lấy từ túi chống nước một xấp phiếu giao hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 0
+};

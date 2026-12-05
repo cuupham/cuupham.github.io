@@ -42,3 +42,18 @@ export const CHUONG = {
     "Hoài không hỏi ngay cha có còn sống. Hắn thấy em nhìn khoảng trống sau lưng mình, như vẫn phải xin phép cánh cửa trước khi nói. Hắn nhờ Ngô Thận giữ túi, đợi An nghỉ. Rồi hắn lấy bát nước, nâng ngang ô thăm, để em nhìn thấy bàn tay anh vẫn ở đó khi người khác mang những tờ giấy đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một đệ tử báo tìm được túi vải dầu trong hốc trên miệng van, không ngâm dưới dòng; An nhìn qua ô, ngồi thẳng đến mức Thanh Vân phải nhắc đừng rời lá đồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 32
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối, Hân hâm canh và lấy chiếc bát của mình. Cô vẫn buồn khi nhớ lại đoạn đã nghẹn buổi trưa, nhưng bữa cơm ấy còn có tiếng mẹ cười, chuyện tập điện thoại và đĩa đậu ăn hết. Cô ngồi xuống, mời rất nhỏ theo thói quen, rồi ăn khi cơm còn nóng. Ăn xong, cô nhắn mẹ hỏi đã về chưa, nhận câu trả lời rồi mở sách. Buổi tối không còn phải nấn ná tới tiếng chìa khóa của ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-chong/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hân gắp đậu rán ra đĩa đặt giữa bàn, mẹ ngồi đối diện, nắng sáng rơi tới mép giường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-chong/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

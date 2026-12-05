@@ -61,3 +61,18 @@ export const CHUONG = {
     "Hướng đông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đứa trẻ bước theo, bàn chân trần đặt lên lớp bùn cạnh ngưỡng cửa, trắng và sạch, chiếc áo của nó đang nhỏ nước, nhưng dưới chân không có lấy một vệt ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/tien-hiep-huyen-huyen/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

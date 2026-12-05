@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối đó, nguồn ngân hàng mới được xếp sau bộ chứng từ, không để ngược thành lời kết luận chỉ vì nó dễ vẽ nhất. Đường hai mươi bốn triệu dừng ở vật Kiệt đã nhận; đường chín triệu dừng ở tài khoản ông; phần còn lại ở Bảo và Đạt. Lời giải thích về nợ vẫn cần kiểm. An đóng bìa khoản ngày 10, đặt cạnh tập số dư chưa chuyển. Lần này đã có một con đường tiền thật để thử lời nói về con đường còn nằm trên giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trinh-tham-bi-an/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bản xác nhận giao dịch cạnh bản Đạt đã tự mở trên điện thoại. Trong ngày, anh chuyển hai mươi bốn triệu đến một đơn vị bán hàng nội thất, mười một triệu bốn đến Bảo và để lại sáu trăm nghìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trinh-tham-bi-an/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
