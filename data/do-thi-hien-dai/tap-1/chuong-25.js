@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi ngủ, Khang nhận tin ba chụp bát canh còn lại, nói tối ba hâm ăn rồi. Anh nhắn trái cây ngon, cảm ơn ba, tuần tới con gọi xem lịch đi bộ. Bên kia trả lời một chữ ừ. Anh đặt điện thoại xuống, không chờ thêm một câu đủ đẹp để khép ngày. Bữa cơm đã thực sự diễn ra. Lần sau còn phải chọn giờ, còn có thể vụng và có điều chưa nói, nhưng anh không còn định chờ mọi chuyện tự dễ rồi mới gõ cửa nhà ba."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba đưa anh rổ rau, bảo nhặt nốt giúp, rồi quay sang kiểm chảo cá. Khang rửa tay, kéo ghế ngồi cạnh bàn. Ba lấy một nhánh làm mẫu, không cười. Hai cha con im lặng làm một lúc, tiếng nước nhỏ từ rổ xuống chậu nghe rõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Xe vào thành phố khi trời chưa tối. Mai Anh nhắn đã tới, tự về phòng, thấy Vy đang lau chiếc bàn vừa học xong. Cô đặt hộp đồ ăn xuống, lấy bát cho hai đứa. Tuần thử cuối sẽ bắt đầu sáng mai, báo cáo còn những số chưa đẹp, kết quả phỏng vấn vẫn đang chờ, tường bếp nhà mẹ chưa được nhận hoàn tất. Cô biết từng việc sẽ trở lại đúng lúc của nó. Tối nay, cơm mẹ gửi còn đủ ấm để ăn trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/do-thi-hien-dai/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mẹ đón ở đầu ngõ, mặc chiếc áo có một bên túi đã vá. Mai Anh xuống xe, đưa tay lấy túi nhưng mẹ đã cầm trước. Hai người đi cùng, vừa đi vừa nói nắng hôm nay hơn hôm qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/do-thi-hien-dai/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
