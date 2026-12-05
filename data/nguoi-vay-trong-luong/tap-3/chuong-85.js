@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, Miên mang về mẫu đồng đạt cùng bánh mới. Cậu tự cầm được phần bánh, nhờ cô rót canh. Cả hai ăn bên cửa kính khi mây mỏng dần. Kha không tìm một phép chữa tay trong cảnh ấy; cậu thấy đủ việc đôi tay còn làm được khi người dùng chịu nói phần nào đang cần người khác giúp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiều, Miên mang về mẫu đồng đạt cùng bánh mới. Cậu tự cầm được phần bánh, nhờ cô rót canh. Cả hai ăn bên cửa kính khi mây mỏng dần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

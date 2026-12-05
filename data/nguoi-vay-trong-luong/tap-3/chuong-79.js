@@ -11,3 +11,18 @@ export const CHUONG = {
     "Bốn người ra cửa vào những giờ khác nhau, không thành đoàn diễu qua chợ. Kha trở lại bàn chép, ký phần đã chứng kiến. Cậu chưa làm sập chợ mua hạn hay thấy người ký Thượng khố; cậu đã thấy một thẻ cửa được trả vào đúng bàn tay có quyền cầm nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi Vực bước ra, đai cát vẫn nằm trong kho tài sản để đối chiếu, không đeo trên người. Anh mang chiếc áo nhăn và bộ búa cũ. Kha chỉ đường quầy nhận trợ cấp tạm đã có số duyệt, chờ anh quyết định có tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

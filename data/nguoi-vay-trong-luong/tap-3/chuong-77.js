@@ -11,3 +11,18 @@ export const CHUONG = {
     "Ra sân, cậu không diễn lại cho nhóm chờ xem. Vòng còn nợ, phải trả và nghỉ. Miên nhận giấy đọc rồi đưa bát cơm giữ ấm. Cậu ăn chậm, muốn viết thư cho Sen nhưng đợi tới khi tay đủ đều. Lần này cậu có thể nói mình đã học được điều mới, kèm đúng lượng nó giữ được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chấm chứng nhận Kết Neo tên Lân, từ hội một đảo khác tới. Bà đọc sổ ba điểm, hỏi vì sao tải nhỏ vẫn cần kê cao vòng đo. Kha dựng vị trí ấy bằng đồ trên bàn, không mang bộ đã thuộc từ lớp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
