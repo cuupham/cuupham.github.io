@@ -13,3 +13,18 @@ export const CHUONG = {
     "Tối, cậu kể Miên bà Tê nhớ cả lần mình tô cho dễ nhìn, dù điều đó làm tranh bớt đáng tin ở phần người ta đang thích. Miên buộc xong quai giày, nói lần sau muốn xem một bản sao có khi phải hỏi cả người cầm bút kiếm sống bằng nó. Kha ghi câu ấy ở trang việc kho, không viết thành lời dạy lên bìa. Ngoài sân, Nhót gọi Ráng về ăn, giọng vẫn hơi giận vì chị nhận ca muộn mà chưa báo. Cậu nghe cuộc cãi nhỏ, mừng vì đời người còn đủ những việc riêng không cần thành một dấu lạ để được giữ lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, cậu kể Miên bà Tê nhớ cả lần mình tô cho dễ nhìn, dù điều đó làm tranh bớt đáng tin ở phần người ta đang thích. Miên buộc xong quai giày, nói lần sau muốn xem một bản sao có khi phải hỏi cả người cầm bút kiếm sống bằng nó. Kha ghi câu ấy ở trang việc kho, không viết thành lời dạy lên bìa. Ngoài sân, Nhót gọi Ráng về ăn, giọng vẫn hơi giận vì chị nhận ca muộn mà chưa báo. Cậu nghe cuộc cãi nhỏ, mừng vì đời người còn đủ những việc riêng không cần thành một dấu lạ để được giữ lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
