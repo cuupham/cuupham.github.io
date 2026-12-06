@@ -253,6 +253,14 @@ export const STORY_INFO = {
     {
       "moc": "Chương 246–250",
       "suKien": "246 sáng25 Thêu ghé Đào, thấy việc áo mới chỉ nhận đường đã đối/không sửa miễn phí vùng mỏng; Tín chạm gần, mẹ con chưa tiếng; không nhờ tha/chuyển giấy, Thêu về đúng bữa trưa.247 chiều25 áo Thêu bung đường nách, đợi khô; cãi việc khăn không thành bổn phận đoán hết, chậu dời/lối chân TRÁI giữ; Bến đưa chỉ đồ may thường, bọc mẹ không mở.248 sáng26 Thêu tự vá áo với chỉ dẫn hiện tại, đường khâu còn lộ/vùng mỏng chưa sửa hết; không ký ức tuổi nhỏ mới, không công mới.249 trưa26 chỉ lấy vải báo ghế ngoài bọc rồi Bến cất đồ dùng; hòm không mở/không chuyển chủ, Bến không dùng giữ hòm để giữ cháu, chưa ngày đi.250 tối26 review riêng tới Thêu chưa nguồn lịch sử mới, tờ82 đúng CHIỀU17/8; thêm ghi riêng lời Bến kể quyết định243, bà nghe/nhận, không bản phát hay sửa214; nguồn cuộc hỏi là lời Bến kể, Thêu không nghe hết. Carry245 nguyên + áo tự vá/ghi riêng250, tiền mốc SÁNG27 pending phải xử lý251 trước vượt. Lịch sử review260 hoặc nguồn thật; arc09 partial, tap9 DANG_RA/serial DANG_RA, target420/plannedEnding420 nguyên."
+    },
+    {
+      "moc": "Chương 261–265",
+      "suKien": "261 trước bếp sáng30 nhận vay đúng bữa sáng, khoản ở chờ tính khi về; mất lượt vì không đủ giấy sạch sau bán258.262 nhận việc hiện có với giấy chủ hàng, chốt công thấp hơn giá gồm giấy, đối/giao/lĩnh đủ, trả bữa trưa ngoài rồi trả nợ sáng và góp cả phần ở từ sáng30 tới SÁNG MỒNG2.263 chiều30 Bến ra ngồi cửa/tự từ chối xem lời, Thêu chỉ nhận hỏi việc trực tiếp, chưa thuê; giúp giữ mép áo theo lời nhờ hiện tại.264 sáng1 Thêu thăm Đào/Tín, gập vải không hồi tiếng, không chuyển giấy hay hỏi lịch sử.265 tối1 Bến muốn mời việc về nhà để có người ghé, Thêu không nhận đi hỏi hộ, bà dừng lời mời; chưa công mới sau262. Mốc SÁNG2 pending, phải tính266 trước vượt; giấy nghề chưa mua bù, carry260 nguyên, arc09 chưa khép."
+    },
+    {
+      "moc": "Chương 266–270",
+      "suKien": "266 trước bếp sáng2 góp phần còn công262 tới SÁNG3; trưa khách263 mang giấy thuê kèm Bến bảo đảm lời dùng được, Bến từ chối, Thêu không nhận điều kiện, khách lấy giấy về/không công hay đặt trước.267 chiều2 nhận lượt đọc đối sổ và gói hiện có, dời ra sáng với chủ tự kiểm hàng, dòng nhòe để chưa đối không đoán; giao/lĩnh công đã chốt, trả bữa ngoài, tiền còn riêng.268 trước bếp sáng3 góp từ công267 tới SÁNG5, rồi mua đúng một tờ sạch bằng phần còn riêng theo giá hỏi; không mua lại giấy258/không khôi phục kho, bổ sung nháp việc259 không đụng giấy nguồn.269 chiều3 Thêu nhận mình từng muốn dì tự bảo đảm để lấy công, Bến nhận đã muốn cầm nhưng chưa cầm; không san lại trách nhiệm cũ, chưa hứa ở dài hay tha hết.270 tối3 ăn trước/rà sau, thêm ghi riêng sự kiện266 nguồn trực tiếp và lời kể269 tách nguồn, không sửa bản214 hai nơi/ghi250/260; tờ82 vẫn CHIỀU17/8, chưa nguồn lịch sử mới tới Thêu, không mở hòm/gốc/bọc mẹ/phả/không thử gọi, review280 hoặc nguồn thật. Đào/Tín chưa tiếng ở264, Nhiêu chưa tin hồi mặt. Arc09 khép bước bỏ quyền bảo đảm dù mất lượt, tình thân còn đau/không toàn bộ lịch sử khép; tap9 HOAN_THANH đủ241–270, serial DANG_RA, target420/plannedEnding420 nguyên. Mốc SÁNG5 pending phải xử lý trước vượt."
     }
   ],
   "quanHe": [
@@ -1760,7 +1768,7 @@ export const STORY_INFO = {
   "tap9": {
     "id": "tap-9",
     "tenTap": "Tập 9 · Người nuôi và người giữ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-241",
@@ -1880,6 +1888,66 @@ export const STORY_INFO = {
         "id": "chuong-260",
         "soChuong": 260,
         "tieuDe": "Điều cháu nghe lần này",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-261",
+        "soChuong": 261,
+        "tieuDe": "Khoản vay chỉ tới bữa sáng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-262",
+        "soChuong": 262,
+        "tieuDe": "Giấy của người thuê",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-263",
+        "soChuong": 263,
+        "tieuDe": "Chỗ ngồi không để tiếp khách",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-264",
+        "soChuong": 264,
+        "tieuDe": "Để mẹ quay lại nhìn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-265",
+        "soChuong": 265,
+        "tieuDe": "Điều dì muốn khi cháu đi chợ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Người khách lấy giấy về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Đọc trong chỗ đủ sáng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Mua đúng một tờ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Con đã đợi dì chọn hộ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Bữa tối không đợi một lời tha",
         "arc": "arc-09"
       }
     ]
