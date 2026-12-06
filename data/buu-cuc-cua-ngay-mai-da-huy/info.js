@@ -86,6 +86,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 71–90",
       "suKien": "Ch71–90 chia bữa theo lượt giữ lồng; chủ sân gạt nước đọng bạt nhưng không mở thùng; khách may chuyển mảnh ngắn bà An tới tay Hạnh và mang lời xác nhận về, chưa tới con. Mẹ người vợ đã nhận thư mình tại quầy theo khách chứng kiến, vị trí sau lúc khách rời unknown. Khách chọn lấy áo dở khi có cách trao, chưa giao. Mái gian dột buộc dời lồng và trả bằng chỗ nghỉ; Vân không bỏ cha giữa lượt rửa tay khi có tiếng gọi khác, bàn gọi Tần xử lý từng phần. Chủ sân/khách/người nghe bàn đều kết lượt rõ, không có tuyến mở/người trực vô hạn; thư cuối kín, ba câu C không đổi."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 91–110",
+      "suKien": "Vân sửa sơ đồ có nguồn/tin cũ, không lấy khoảng trắng làm đường. Đất mới chặn đoạn tới nền trên, không còn hẹn ghế dốc. Một lồng quay giúp vợ ngồi thẳng; bàn lùi vì nước tạt, cha tự chọn dời ghế trong gian cùng Vân, hộp được cầm/trả đúng lượt. Lồng còn lại quay góc ngắn để khép cửa bớt tạt, hai cửa vẫn cần tay. Chủ sân ra cổng báo nước lại đọng bạt, chưa mở thùng/chưa biết dưới gạch; Tần không giao kéo/chuyển/cắt, bà kết lượt. Giấy đáp còn trong nhà chủ sân, Hạnh chưa biết đất mới phía trường; bản dài bà An chưa gửi/thư cuối kín, ba câu C không đổi, không reset."
     }
   ],
   "quanHe": [
@@ -851,6 +855,36 @@ export const STORY_INFO = {
         "id": "chuong-105",
         "soChuong": 105,
         "tieuDe": "Cổng khép sau câu cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Vệt nước qua chân bàn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Cha chọn đi trước nước",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Khép cửa để còn một lối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Điều tiếng gỗ che đi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Ở đầu đường còn nhìn được",
         "arc": "arc-04"
       }
     ]
