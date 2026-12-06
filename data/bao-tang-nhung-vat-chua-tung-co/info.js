@@ -2697,6 +2697,36 @@ export const STORY_INFO = {
         "soChuong": 380,
         "tieuDe": "Đường quay lại bị lấp",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Đích nhận không phải lời phán",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Chân bàn được trả công sửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Câu hỏi do thầy tự gửi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Ba món không lấp phần còn lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Chỗ đứng trước kính",
+        "arc": "arc-13"
       }
     ]
   }
