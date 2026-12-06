@@ -109,6 +109,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều ngày 18–chiều ngày 19, chương 66–70",
       "suKien": "Tấn tự khai hợp đồng với chủ, không ký ô độc lập; khảo sát kho chỉ dời giá trống/nền chưa sẵn. Hạnh nhận riêng công khảo sát mới tại điểm xem, công cũ và đầu trả còn. Buổi đối có quyền từng món, Tấn nâng hũ thấp trên bàn chuẩn bị, thấy phần vệt mảnh sát điểm tì chưa rõ bản chất/thời điểm rồi dừng; hũ giữ tạm trên kê tại điểm xem có người nhận, hai món còn trên giá, chưa xe/thu hồi/rút lô."
+    },
+    {
+      "moc": "Chiều ngày 19–trưa ngày 20, chương 71–75",
+      "suKien": "Chủ nhận chỗ giữ/công trực có hạn; ảnh không có chân hũ, xem gương không kết vệt. Điểm xem tháo biển tổng hợp, Dư/Tấn tự khai vai trò; kho chủ có chỗ đặt/lối thử trống mới bố trí, đề xuất chia chuyến, chưa đóng/xe/thu hồi."
     }
   ],
   "quanHe": [
@@ -656,6 +660,36 @@ export const STORY_INFO = {
         "id": "chuong-70",
         "soChuong": 70,
         "tieuDe": "Vệt mảnh dưới chân hũ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Một chỗ bày phải để trống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Bữa cơm không trừ vào công",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Mặt đáy không có trong ảnh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Tấm biển được tháo xuống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Chân giá đứng trên nền mới lộ",
         "arc": "arc-03"
       }
     ]
