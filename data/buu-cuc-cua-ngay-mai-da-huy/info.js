@@ -74,6 +74,14 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 31–50",
       "suKien": "Phần gạo khô nhà nuôi gà lên trường và được dùng cho bữa ăn; xe chở gà còn nhà, bạt mượn che thùng Tần tại mái sân chịu thêm vết rách do đinh, chủ biết và chỉ cho che tạm. Người thợ may áo nâu tự đi từ nhà thấp lên trường với dép mượn một chiếc, sổ và áo khách; máy mượn còn nhà, cửa trước chỉ khép, số biên nhận nhòe chưa phục hồi. Cháu bà An giữ bản chép lời nhắn, chưa gửi; thư cuối vẫn kín. Bùn phủ dải đặt chân dưới ghế, Vân/chủ sân xác nhận hai phía, dừng lối dốc; Hạnh chưa nhận tin dừng mới, lời chờ mẹ người vợ chưa chuyển. Cha vẫn ở trường, không biết lặp; không reset, ba câu C không đổi."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 51–60",
+      "suKien": "Chủ sân thử máy không gọi được, đi quầy rồi trở lại xác nhận Hạnh nhận tin dừng dốc và lời vợ chồng chờ mẹ ở gian sát cổng. Gà thoát được bắt lại bằng ít gạo khô, lồng chưa sửa. Cháu đọc bản nhắn đã sửa theo bà An xuống sân nhưng chủ sân từ chối nhận chuyển, bản vẫn do cháu giữ. Cha gọi trợ giúp khi bà đổi tư thế. Thư cuối kín; dốc chưa mở; không reset."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 61–70",
+      "suKien": "Mưa tạt hiên làm dịch ghế; Vân nhận quá nhiều việc, để cha đứng chờ rồi tự ngồi nền, phải nhờ trả chỗ ngồi. Học nhận/trả từng lượt, cha tự nhường ghế ngắn theo ý mình. Khách may tới sân, bà áo nâu tự đối chiếu áo và báo còn đường nách dở, chưa giao/chưa nhận công. Mẹ người vợ nghe Hạnh chuyển lời ở quầy rồi tới sân với khách may, gặp con gái/con rể qua khoảng dốc dừng; rời sân hướng quầy chưa xác nhận tới. Thư mẹ chưa nhận theo lời bà. Nháp cho con bà An chưa gửi, thư cuối kín khô, ba câu C không đổi."
     }
   ],
   "quanHe": [
@@ -498,6 +506,132 @@ export const STORY_INFO = {
         "soChuong": 50,
         "tieuDe": "Phần đường ở bên này cửa",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Tiếng gọi qua khoảng không đi được",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Một lượt ra khỏi sân",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Lời đáp trở về không có người mẹ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Mẹ không phải một ô để trống",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Bản nhắn được đọc cho người cần nghe",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Cánh gà đập vào khoảng chật",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Chiếc áo không mặc được cho ai ở đây",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Câu được giữ lại ở cổng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Người gọi giúp trước khi đứng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Những thứ không lên cùng người",
+        "arc": "arc-02"
+      }
+    ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Một người không thể có mặt khắp nơi",
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Chỗ chờ mà Vân chưa quay lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Lời xin lỗi không nhấc được người",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Không ai nhận cả gian",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Cốc nước đặt xuống trước lời gọi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Đường may được gọi từ phía dưới",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Chiếc ghế không còn để dành",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Tần không hẹn thêm buổi chiều",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Giọng mẹ ở dưới cổng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Hai người nghe, một người giữ lồng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Người được gọi đúng phần",
+        "arc": "arc-03"
       }
     ]
   }
@@ -505,3 +639,4 @@ export const STORY_INFO = {
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
