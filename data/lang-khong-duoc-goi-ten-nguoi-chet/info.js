@@ -2357,7 +2357,7 @@ export const STORY_INFO = {
   "tap12": {
     "id": "tap-12",
     "tenTap": "Tập 12 · Giấy qua mùa nước",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-331",
@@ -2507,6 +2507,36 @@ export const STORY_INFO = {
         "id": "chuong-355",
         "soChuong": 355,
         "tieuDe": "Bóng của chiếc chén chiều nay",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Không lấy vật bọc khỏi người đang dùng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Người bán phải nhìn người trả tiền",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Khoảng bàn không đổi thành sự đồng ý",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Mảnh bọc khép theo lời người giữ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Giấy giữ được một phần, người còn ngồi đây",
         "arc": "arc-12"
       }
     ]
