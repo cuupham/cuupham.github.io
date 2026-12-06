@@ -153,6 +153,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều29–sáng1 tháng tiếp sau, chương 136–140",
       "suKien": "Chưa có mảnh rời để đối hay căn cứ chữa mép bình. Chắn ngoài được thử ở xưởng, sửa đường mở/cất; kho dọn lại lối người và đồ nhà có công riêng. Lắp chắn không chạm bình; chủ tự mở-dừng-làm lại và đóng được, trả xong công mới. Không kiểm soát khí hậu/niêm phong/nhận đủ sáu."
+    },
+    {
+      "moc": "Chiều1–chiều3 tháng tiếp sau, chương 141–145",
+      "suKien": "Bát được quan sát tại tựa, chủ dùng lối riêng tới từng món. Dư chỉ tiến bộ với bình thường, chưa nâng gốm thật; một việc xưởng mới được đối và trả vật đúng phần. Tấn nói còn muốn công sửa nhưng từ chối làm đẹp mép bình thiếu căn cứ. Ghế ở dấu hũ được đưa ra ngoài, chủ thực hành nghỉ rồi trở lại; công xem đường/quan sát sáng4 đã trả."
     }
   ],
   "quanHe": [
@@ -1132,6 +1136,36 @@ export const STORY_INFO = {
         "id": "chuong-140",
         "soChuong": 140,
         "tieuDe": "Người giữ tự mở",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Chiếc bát không phải bàn trống",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Bàn tay còn sợ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Một việc được trả đúng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Tiền của một bề mặt liền",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Chiếc ghế ở dấu đứng",
         "arc": "arc-05"
       }
     ]
