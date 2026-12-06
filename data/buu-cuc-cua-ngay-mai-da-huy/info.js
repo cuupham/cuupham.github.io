@@ -98,6 +98,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 121–130",
       "suKien": "Vân kể giới hạn ba câu/trở sáng trực tiếp với cha, Tần, rồi bà An và cháu; cha chưa hiểu hết, Tần chưa xác nhận nguyên nhân. Vợ chồng nghe phần hạn chế/không cho thử nút-áo; phụ trách chỉ nghe mảnh, Hạnh chưa được kể. Cha không nhận việc trước qua câu dặn; Vân chỉ nháp cân nhắc, chưa thay ba câu. Bà An biết mong thoát của Vân, chưa nhận thư nhưng vẫn giao giữ khô/bản dài chưa gửi. Tần xem và trả kìm mẻ, không phá thêm/không coi vật là bằng chứng lặp. Không reset, ba câu C nguyên."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 131–150",
+      "suKien": "Vân và Tần nhận/trả các lượt giữ cửa lồng vợ; gót Vân còn rát do cọ giày, không có sửa cửa hay hồi sức miễn phí. Khách may trở lại sân rồi bỏ lượt chờ áo, vẫn chọn lấy dở nhưng chưa trao; nhận mang tin đất phía trường và lời ngắn bà An tới Hạnh có điều kiện, rời sân không hẹn quay/chưa xác nhận tới quầy. Bản dài giữ bà/cháu, nội dung riêng ch149 Vân không biết. Ch144 Vân chọn giữ nguyên câu1–2, thay câu3 bằng “Đừng coi lời cũ là người hôm nay đã nhận việc.”, bỏ lời nhắc lối sau bếp khỏi phần muốn mang; chưa reset nên vẫn nhớ C, chưa chứng lựa chọn mới qua lượt. Bạt chưa bồi/không lấy dải áo hay lượt giúp trừ nợ. Mọi người có nhu cầu đi/ở khác nhau nhưng chưa có tuyến mới; thư cuối chưa nhận, kín khô, túi chưa cháy."
     }
   ],
   "quanHe": [
@@ -1019,6 +1023,126 @@ export const STORY_INFO = {
         "id": "chuong-130",
         "soChuong": 130,
         "tieuDe": "Người còn ngồi sau lời thú nhận",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Một bàn tay đặt xuống được",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Lối đi ngang qua chỗ ngồi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Mép bọc tuột khỏi đầu gối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Một việc không được lấy để bù",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Phong bì ở đúng ngăn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Người khách trở lại dưới cổng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Chiếc áo chưa qua khoảng dốc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Hai điều phải đi riêng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Bà chọn không đọc qua mưa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Sau người mang là một khoảng chưa biết",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Lượt sau không giống lượt trước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Cái hộp không có chữ bên trong",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Dòng bị gạch vẫn đọc được",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Câu mới không chỉ về một người",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Tờ bạt vẫn ở tay người thợ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Tên người nhận không phải lời đồng ý",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Nới một chiếc giày",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Không ai đi bằng nền cao trên giấy",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Phần chuyện cô không đứng nghe",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Ngồi lại sau câu đã chọn",
         "arc": "arc-05"
       }
     ]
