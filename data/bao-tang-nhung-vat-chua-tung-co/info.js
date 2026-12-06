@@ -2249,6 +2249,36 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Một trang có thể đọc lại",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Chỗ ngón tay đã dừng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Phần thức ăn tự chọn",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Một buổi phải có đường về",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Chồng khăn chưa gấp hết",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Chưa dành được hôm nay",
+        "arc": "arc-11"
       }
     ]
   }
