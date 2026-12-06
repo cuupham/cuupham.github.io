@@ -1,0 +1,30 @@
+export const CHUONG = {
+  "id": "chuong-420",
+  "soChuong": 420,
+  "tieuDe": "Một vật được đặt xuống",
+  "arc": "arc-14",
+  "noiDung": [
+    "Vật cuối cùng được đặt xuống khi mọi bàn tay còn ở đúng phần đã nhận. Người đánh giá đối tiếp xúc và phần giữ, người thao tác chờ tải yên rồi mới rút dụng cụ. Trong kho, không ai vỗ tay: họ còn phải kiểm chỗ nằm và đường người sau khi không còn bàn tay nào đỡ hộ.",
+    "Ba đồ chứa tới sau được mở theo lượt đã chuẩn bị, từng món đối dấu, nguồn hiện tại và yêu cầu riêng trước khi vào bố trí cuối. Người kho nhận giữ từng món sau kiểm; không có nắp nào mở giữa lối, không có bề mặt nào được lau để kết thúc trông trọn hơn.",
+    "Kính đọc cùng người ghi đủ sáu phần nhận. Bát, bình và hũ từ kho nhà; ba món từ nơi sau kính. Chúng đã về kho an toàn theo những lượt vừa thực hiện, có chỗ nằm và người chịu giữ. Những khoảng thiếu về tuổi, cùng bộ, vệt, mép và đường cũ vẫn ở hồ sơ, không bị xóa bởi kết quả hôm nay.",
+    "“Xin báo đúng câu này,” ông nói.",
+    "Liên nhận phần tiếp nhận của mình; người phụ trách kho ký phần giữ hiện tại. Hạnh đối công đầu trả đã hoàn tất, thu hết đồ của đội và nhận khoản đúng phần được trả. Chủ giữ riêng việc công cũ với Tấn, không viết đã xong mọi nghĩa vụ lên tờ giao vật.",
+    "Dư nghe tin sau buổi kết lời khai. Trước đó, ở chiếc ghế của buổi hỏi trước, anh đã đọc lại phần bổ sung đã gửi cùng các tự trình còn giữ. Người hỏi cho anh đối các câu trả, yêu cầu xác nhận cả chỗ đã tự thêm bảo đảm lẫn những điều không đủ nguồn.",
+    "“Anh còn muốn sửa điều gì?”",
+    "“Không sửa để bớt phần mình. Những chỗ chưa biết, tôi vẫn không biết.”",
+    "Anh xác nhận lời khai cuối theo phần đã đối. Nơi nhận ghi hoàn tất lời khai, giữ các giới hạn và nguồn cạnh bản cũ. Không ai yêu cầu chờ đủ sáu vật mới nhận câu ấy; anh cũng không đưa tin chuyến đi vào phần tự nhận để xin một cách cân khác.",
+    "Quyết định đình chỉ hành nghề phục chế được đưa cho anh theo đầu xem xét trách nhiệm đã làm việc từ trước. Dư đọc phạm vi phải chấp hành, hỏi cách thực hiện chỗ cần rõ rồi xác nhận nhận quyết định. Không có lời hứa về một ngày trở lại để anh bám vào khi đứng lên.",
+    "“Anh đã hiểu phần phải dừng?”",
+    "“Tôi hiểu. Tôi chấp hành.”",
+    "Ngoài cửa, anh mở máy, nhận đúng câu báo được phép từ kho. Anh đứng yên đọc hết trước khi gọi Tấn. Bộ gốm đã về an toàn. Lời khai đã hoàn tất. Anh bị đình chỉ nghề. Ba câu không đổi vị trí để cứu nhau, và anh nói hết cả ba.",
+    "“Con về ăn được không?” anh hỏi.",
+    "“Có. Về rồi nói tiếp.”",
+    "Trong xưởng, Tấn ngồi ở bàn trong, bìa buổi học ở chỗ ông đã báo. Dư để giấy quyết định trên bàn ngoài. Anh không treo túi dụng cụ lên vai như sắp có một việc gốm mới; công thường đã nhận với Nam sẽ được giữ đúng phần có thể làm, không đổi tên để lách việc phải dừng.",
+    "Tấn kể bài học hôm qua bằng một đoạn tay đã chạm và một đoạn chưa. Mắt trái vẫn mờ, mắt phải còn được dùng; mẫu sạch cố định và người hướng dẫn là điều kiện của buổi học. Ông đang học phục chế xúc giác từ phần khảo sát được nhận, chưa có quyền nhận sửa đồ khách hoặc nhấc gốm thật.",
+    "“Thầy vẫn muốn học,” ông nói.",
+    "“Con vẫn muốn ở đây. Nhưng con còn nợ tiền bình.”",
+    "Tấn nhận đúng món nợ do chiếc bình Dư làm nứt tám năm trước. Hai khoản đã trao trước đây không thành xóa phần còn; các khoản ứng khám vẫn riêng, chưa hoàn hoặc cấn. Bữa ăn, việc chăm nhau và buổi học không có dòng nào được thêm vào cột trả tiền.",
+    "“Thầy biết,” ông nói. “Con lấy phần cơm của con đi.”",
+    "Dư hỏi trước khi đặt bát ở bàn trong, chờ thầy chọn chỗ rồi mới đưa tới. Ngoài kia, sáu vật có người nhận giữ mà không cần trở thành một bộ hoàn hảo trong lời kể. Ở đây, anh ngồi xuống với nghề phải dừng, món nợ còn và người thầy đang học lại một phần công việc. Tấn đưa phần thức ăn anh vừa chọn sang, để bữa tối tiếp tục bằng điều hai người thực có thể làm cho nhau."
+  ]
+};
