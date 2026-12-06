@@ -173,6 +173,14 @@ export const STORY_INFO = {
     {
       "moc": "Sáng5–sáng7 tháng11 âm lịch, chương146–150",
       "suKien": "146 làm buổi chia hàng/gói khô ở chợ, không nhận đoạn đội mưa, nhận công phần xong.147 Bến đồng ý kể giới hạn tờ giấy với Đào; Thêu kể phần hai mặt/nguồn nhận/âm127, không giao bản hay phần trải nghiệm.148 sáng6 góp tới sáng7 từ công146; hỏi giá đường hiện tại, tính hai chiều và bữa rồi chọn sáng7 đi huyện hỏi việc ban ngày, chưa hẹn có công hay về.149 so/gói bản riêng, gốc vẫn Bến, không hỏi lặp nguồn.150 trước đi góp thêm tới sáng8 từ phần còn công146, Bến nhận; đi huyện với túi nghề/bản riêng, chưa tới huyện/chưa thu. Arc05 khép bước đối giấy với điều nhớ, không xác nhận chữ mẹ/tiếng đêm1, không hồi tiếng/mặt; trách nhiệm chủ lễ chưa xóa."
+    },
+    {
+      "moc": "Sáng7–chiều9 tháng11 âm lịch, chương151–155",
+      "suKien": "151 Thêu tới huyện, chỉ nhận/hoàn tất/lĩnh công một phần kê đã giao, trả bữa/đường về chiều7, mua riêng phần ăn tối;152 sáng8 góp thực từ công151 tới sáng10. Bến chép riêng phần tự nhận70, không câu đáp Đào;153 Thêu mời Sản tới;154 sáng9 Sản nhận bản lời Bến, để giấy nhận, chỉ giữ riêng/chưa quyền phát. Tờ nhận82 vẫn Thêu, không nguồn tiền nhiệm mới.155 Đào tự tới hỏi việc áo cho sáng10, giữ riêng câu không dùng việc nhận bản thành đồng ý giấy nhà; chưa công áo/giọng hồi."
+    },
+    {
+      "moc": "Sáng10–chiều12 tháng11 âm lịch, chương156–160",
+      "suKien": "156 sáng10 góp thực phần còn công151 tới sáng11, cùng Đào hỏi áo, chỉ nhận/hoàn thành/lĩnh công viền; nách bục chưa nhận, Đào công riêng.157 ghế xước vẫn để riêng, chưa sửa/thuê;158 sáng11 góp từ công156 tới sáng13, hỏi sửa ghế chưa báo giá; Sản trực tiếp bác hiểu nhầm cầm chìa thành nhận vai xướng, không phát bản Bến.159 Thêu chưa thu việc mới, hẹn giúp lấy vải nên không nhận giữ hàng chưa rõ giờ; Bến chọn tự đáp người hỏi.160 chiều12 Bến tại cửa tự nói hiện không nhận đứng lễ/chưa hẹn trở lại, không đổ lý do cho chân trái, chưa người kế tiếp được chọn. Chỗ ở tới sáng13 phải tính trước vượt; ghế chưa giá/người chở, mất tiếng/mặt và nguồn lịch sử chưa thêm tới Thêu."
     }
   ],
   "quanHe": [
@@ -1113,6 +1121,73 @@ export const STORY_INFO = {
         "soChuong": 150,
         "tieuDe": "Tên ở trên bản chép",
         "arc": "arc-05"
+      }
+    ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Những chủ lễ trước",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Chỗ trống giữa hai việc",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Không nhận hộ một lời tha",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Lời mời không mang theo giấy",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Người giữ chìa đọc phần mình",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Bản nhận nằm lại trong nhà",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Đoạn áo chưa nhận",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Đầu ghế quay ra sáng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Cầm chìa chưa thành người xướng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Đừng nói hộ dì ở cổng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Người ở phía trong cửa",
+        "arc": "arc-06"
       }
     ]
   }
