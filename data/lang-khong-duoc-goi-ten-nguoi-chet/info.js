@@ -145,6 +145,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng22–chiều23 tháng10 âm lịch, chương111–115",
       "suKien": "Thêu trả ăn/nằm đêm22 tới sáng23 rồi góp tiếp tới sáng24; nhận và lĩnh công chép mặt giấy chi hiện tại114, mặt sau chưa nhận. Lành tự sửa lời khách tại nhà112, không dùng mẹ làm chứng. Sản113 đổi ánh sáng vẫn chưa đọc nét dẫn thứ hai, không gọi chị tới lặp. Đào115 tự tới cùng Tín, giao yêu cầu không dùng việc xem phả làm đồng ý lên tờ chung; ông ký nhận, không mở lại sách khi chưa bước mới. Chưa có tờ chung, chưa tách bồi, chưa xác định nhánh/cha/người ghi; tiếng mẹ con chưa hồi."
+    },
+    {
+      "moc": "Sáng24–trưa26 tháng10 âm lịch, chương116–120",
+      "suKien": "Thêu nhận/hoàn tất/lĩnh riêng mặt sau giấy chi116, góp ăn nằm tới sáng26 rồi trả thêm đêm26 tới sáng27 ở120. Sản117 bỏ phần kê nhà khỏi tờ chỉ cách xin xem trước khi dùng, chỉ công bố cách tới hỏi trong ban ngày; không tên/giấy riêng. Lành118 tự đọc tờ chung, đối giấy riêng và giữ yêu cầu, không nhận cha/nhánh. Đào119 nhờ Thêu đọc lại đúng phần cha chị cho phép tại nhà; bản nhà không phát, Tín vẫn mất tiếng. Sản120 giữ riêng các việc đang mở, không bến/chìa/nguồn người ghi mới, không triệu lại; arc04 khép bước quyền chưa nhận và cách xin xem, lịch sử vẫn thiếu. Không chuyển hòm/giấy mẹ Lụa, không tự mở arc05 trước121."
     }
   ],
   "quanHe": [
@@ -717,7 +721,7 @@ export const STORY_INFO = {
   "tap4": {
     "id": "tap-4",
     "tenTap": "Tập 4 · Người được nhận họ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-91",
@@ -867,6 +871,36 @@ export const STORY_INFO = {
         "id": "chuong-115",
         "soChuong": 115,
         "tieuDe": "Một người tới bằng tay mình",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Mặt sau không phải phần thừa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Tờ không có chỗ kê nhà",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Chị đọc từ ngoài cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Dòng có đứa con gái",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Những tờ không buộc chung",
         "arc": "arc-04"
       }
     ]
