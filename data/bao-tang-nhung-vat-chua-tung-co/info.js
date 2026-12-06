@@ -1373,6 +1373,36 @@ export const STORY_INFO = {
         "soChuong": 175,
         "tieuDe": "Phần báo đi từ xưởng",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Túi nghề được dỡ ra",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Giá của một câu nhận lời",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Khoản chi không cứu hết xưởng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Bát cơm không dùng cấn nợ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Một lịch hẹn đã được lấy xuống",
+        "arc": "arc-06"
       }
     ]
   }
@@ -1383,9 +1413,10 @@ STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 
 
 
+
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
