@@ -157,6 +157,14 @@ export const STORY_INFO = {
     {
       "moc": "Sáng–cuối chiều29 tháng10 âm lịch, chương126–130",
       "suKien": "Thêu góp tới sáng30 trước bếp126; đọc mặt sau được vải còn, chưa cắt, không bổ cạnh khuyết/giải dấu; tự sửa nét nối nhầm trên bản chép. Bến giữ gốc, Thêu giữ bản hai mặt/nguồn/trải nghiệm riêng. Tiếng gọi lấy rá127 có Bến nhận trực tiếp, không giải nguồn đêm1/không mất hay hồi thêm tiếng, ký ức.128 sửa áo riêng theo mặc thử, không dùng dấu cũ làm số đo.129 Bến nói sợ cháu bỏ tờ, nhận đừng quyết thay chưa nên xem;130 bọc riêng và giấy dẫn được đối lời/cất tại Bến, không giao quyền mở. Hai họ/công/bến/chìa/nét dẫn Lành chưa nguồn mới, không gọi lại các nhà. Còn mốc ở sáng30 bắt buộc xử lý trước vượt; arc05 chưa khép."
+    },
+    {
+      "moc": "Sáng–chiều30 tháng10 âm lịch, chương131–135",
+      "suKien": "131 góp thực tới sáng1 tháng11 trước bếp; hỏi việc rồi132 nhận/lĩnh công lọc kê vải, đơn vị tấm/thước riêng, đã sửa nhầm trước giao và trả sổ.133 thử phản không làm bàn viết;134 dời thúng lên chỗ Bến tự lấy được, không chắn cửa, giấy Thêu không đặt ở đó.135 sửa lời trải nghiệm riêng từ bàn tay quen sang hình muốn nhận quen; không sửa bản hai mặt/nguồn. Gốc vẫn Bến, bản riêng Thêu; không thêm nguồn người viết, không hồi tiếng/mặt hay mở phả."
+    },
+    {
+      "moc": "Sáng1–chiều2 tháng11 âm lịch, chương136–140",
+      "suKien": "136 góp từ công132 tới sáng3, tiền đường riêng; tự vá túi, Bến giữ đầu lúc buộc, ra chợ muộn/đổi phần mua.137 Đào tự đổi một món, chỉ nhờ Thêu nói phần đó; Tín chỉ túi đã vá, vẫn không tiếng.138 Thêu từ chối cả buổi chép/đọc tối chưa xem bản, không thu công.139 bàn chuyến huyện chưa quyết, chưa có việc/hẹn về; Bến nhận giữ hòm như hiện tại, không quyền mở giấy.140 hai người ngồi ngoài cửa/gấp vải hiện tại, Bến chưa nhớ ngày nhận tờ, không đọc gốc hay giải âm đêm1. Chỗ ở sáng3 bắt buộc tính tiếp trước vượt; arc05 chưa khép, không nguồn phả/bến/chìa/người ghi mới tới Thêu."
     }
   ],
   "quanHe": [
@@ -976,6 +984,66 @@ export const STORY_INFO = {
         "id": "chuong-130",
         "soChuong": 130,
         "tieuDe": "Chỗ cất vừa một tờ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Một ngày phải tính trước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Dấu gạch cạnh thước vải",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Mặt phản không phải bàn viết",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Phần vải phải lấy ra",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Tờ giấy không nằm trong buồng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Cái túi mang ra chợ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Chỗ đứng cạnh người bán",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Phần công chưa nhận",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Nếu con lại đi huyện",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Người ngồi ở ngoài cửa",
         "arc": "arc-05"
       }
     ]
