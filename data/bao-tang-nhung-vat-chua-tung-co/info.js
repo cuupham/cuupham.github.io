@@ -2759,6 +2759,132 @@ export const STORY_INFO = {
         "arc": "arc-13"
       }
     ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Một vật được đặt xuống",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Khoảng mở không có người chờ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Câu hỏi không cho sửa thì quá khứ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Mặt đỡ chưa được đưa vào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Nơi hỏi không phải nơi dạy",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Bản tính phải trả bằng vật rỗng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Kính mở tới khoảng nào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Người phải đi cùng chiếc khung",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Tên gọi đặt cạnh mặt thấy",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Việc được nhường trước khi có án",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Buổi gặp chưa có đồ khách",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Tiếng dừng trước một khe sáng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Cửa dành cho một lượt",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Đoạn thầy tự cho tới nơi hỏi",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Bản in không đỡ được một vật",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Khoảng lối phải trả cho người khác",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-406",
+        "soChuong": 406,
+        "tieuDe": "Khoảng trống cho bàn tay trở ra",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-407",
+        "soChuong": 407,
+        "tieuDe": "Vật mẫu không cần được cứu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-408",
+        "soChuong": 408,
+        "tieuDe": "Ba lượt trong một cửa mở",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-409",
+        "soChuong": 409,
+        "tieuDe": "Ghế của người phải trả lời",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-410",
+        "soChuong": 410,
+        "tieuDe": "Chiếc bát ở lại trong hộp",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2789,3 +2915,5 @@ STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
