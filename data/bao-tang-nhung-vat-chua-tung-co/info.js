@@ -213,6 +213,22 @@ export const STORY_INFO = {
     {
       "moc": "Sáng9–hết12 tháng sau, chương 266–270",
       "suKien": "Dư nhận công phân đồ thường của Hạnh sáng10 với nhiệm vụ/giờ rõ, để hộp dính riêng/không ôm chồng thêm, dọn kết đúng lượt và nhận đủ tiền thực. Đối sổ không đem tiền mới cấn nợ hay xóa lỗi/mất lượt. Chủ tới xưởng mang bản lỗi cạnh bản sửa, báo chưa dời/chưa người giờ muộn, không nhận buổi mới. Khép arc9: chịu phòng mất/giờ dùng mới dừng và chi sửa/mất khách, không bàn giao cả bộ hay phục hồi miễn. Tấn khỏe nhìn rõ, Dư chỉ tập tay không ở cuối arc; target420 nguyên."
+    },
+    {
+      "moc": "Ngày13–16 tháng tiếp sau, chương311–315",
+      "suKien": "Tiếp đối sổ bình theo dấu dừng, chưa hết lịch sử/không ký ức mới. Dư mua bữa bằng phần sinh hoạt; Hạnh đặt riêng buổi phân/gấp khăn sạch tại chỗ sáng15, không giao lại túi308. Dư làm trong giờ, sửa phân lẫn/giữ lối/mỏi nghỉ, báo phần còn để Hạnh nhận; đối nhận đủ công và đi lại, về đúng quãng Tấn tự nhận ở nhà. Ngày16 chưa dành được trả tiếp sau sinh hoạt/đường theo dõi, vẫn đọc được sổ."
+    },
+    {
+      "moc": "Chiều16–sáng20 tháng tiếp sau, chương316–320",
+      "suKien": "Tiếng ngoài ngõ chỉ gợi nỗi sợ, chưa nguồn về thứ tự tai nạn bình cũ. Tấn xin lỗi cách hỏi hiện tại, không thú nhận nguyên nhân cũ; Dư nhận chưa nhẹ/không tha toàn bộ. Nam in ít mẫu ghi khoản trao TRỐNG theo đặt mới/Dư trả riêng, không nhận thông tin nợ hay chứng khoản tiền. Dư/Hạnh gặp quán mỗi người trả phần mình; chưa công mới/không tiết lộ nợ bình. Giữ câu hỏi nguyên nhân chưa trả lời trên tờ riêng, ngừng ép gọi ký ức khi chưa nguồn cụ thể."
+    },
+    {
+      "moc": "Chiều20–sáng24 tháng tiếp sau, chương321–325",
+      "suKien": "Dư rửa/cất bát thường không thành chứng hết sợ. Hạnh cần công hai quãng cùng người; hỏi tách không được, Dư từ chối toàn việc/không ứng hay khoản thu. Đi bộ riêng trong quãng Tấn nhận ở nhà, có chờ xe và báo về đúng quãng. Đối tiếp lịch sử giữ chỗ chưa đủ nguồn. Tấn thực hỏi đúng tiền bình; Dư chưa có khoản/ngày trả tiếp, không hứa công chưa nhận; hai người vẫn ăn cùng sau câu hỏi nợ."
+    },
+    {
+      "moc": "Chiều24–ngày27 tháng tiếp sau, chương326–330",
+      "suKien": "Đối lại chi/ứng khám đã có: Tấn chưa hoàn/chưa ngày, Dư chưa muốn cấn với tiền bình. Lời riêng về mẫu và hợp đồng giữ chủ thể/không gửi mới/không mở mẫu chưa nung. Ngày26 kết phần đọc lịch sử từ nguồn đang có, giữ chỗ chưa đối/không tổng số mới/không xóa khoản còn. Bất đồng vị canh giải bằng chia phần thực, không mua sự nhường. Khép arc11: tiền bình còn, cách báo khi thực dành được và hỏi đúng tên đã dùng; chăm/học/bữa/quan hệ không phải khoản trả hay quyền im lặng. TRÁI mờ/PHẢI thấy/giới hạn292 và theo dõi còn/chưa nguồn học chuyên biệt; kho chưa nhận, arc12 331–360 và kết420 nguyên."
     }
   ],
   "quanHe": [
@@ -2249,6 +2265,126 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Một trang có thể đọc lại",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Chỗ ngón tay đã dừng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Phần thức ăn tự chọn",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Một buổi phải có đường về",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Chồng khăn chưa gấp hết",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Chưa dành được hôm nay",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Tiếng vỡ được nhớ thế nào",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Lời xin lỗi ở thì hiện tại",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Hai tờ giấy không có tên",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Câu hỏi ở ngoài xưởng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Câu chưa trả lời vẫn có chỗ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-321",
+        "soChuong": 321,
+        "tieuDe": "Chiếc bát chỉ cần được rửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-322",
+        "soChuong": 322,
+        "tieuDe": "Buổi thứ hai không tách được",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-323",
+        "soChuong": 323,
+        "tieuDe": "Giờ ra ngoài của riêng anh",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-324",
+        "soChuong": 324,
+        "tieuDe": "Dòng chữ được đọc chậm",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-325",
+        "soChuong": 325,
+        "tieuDe": "Thầy đang hỏi tiền bình",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-326",
+        "soChuong": 326,
+        "tieuDe": "Hai chiều tiền không tự gặp",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-327",
+        "soChuong": 327,
+        "tieuDe": "Phần lời không gửi thay",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-328",
+        "soChuong": 328,
+        "tieuDe": "Đến cuối phần đang có",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-329",
+        "soChuong": 329,
+        "tieuDe": "Bữa có một điều không đồng ý",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-330",
+        "soChuong": 330,
+        "tieuDe": "Sổ nợ mở, cửa vẫn mở",
+        "arc": "arc-11"
       }
     ]
   }
@@ -2276,4 +2412,4 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
