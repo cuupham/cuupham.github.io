@@ -2478,6 +2478,36 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Điều mắt thấy không nối tới trang khuất",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Một bữa được cho không phải khoản ứng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Chữ sửa nằm ở bản đang làm",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Đêm được nhận sau lúc về",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Tờ trắng không bán kèm một ký ức",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Bóng của chiếc chén chiều nay",
+        "arc": "arc-12"
       }
     ]
   }
