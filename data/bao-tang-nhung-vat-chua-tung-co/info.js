@@ -413,6 +413,36 @@ export const STORY_INFO = {
         "soChuong": 35,
         "tieuDe": "Người không nhận đứng tên",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Cạnh cánh cửa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Chìa không mở mọi cửa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Phần công không nằm sau kính",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Sáu bóng và một chỗ phản sáng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Thầy tự giữ tờ giấy",
+        "arc": "arc-02"
       }
     ]
   }
