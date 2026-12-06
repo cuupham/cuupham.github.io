@@ -273,6 +273,10 @@ export const STORY_INFO = {
     {
       "moc": "Chương 281–285",
       "suKien": "281 trước bếp sáng7 góp phần còn công275 tới SÁNG8, hỏi được ý định đọc thư sáng8 chưa công.282 trước bếp8 nhận thiếu đúng bữa sáng/phần ở chờ tính, đọc đúng mặt thư mở/chữ quện để hở/lĩnh công, ăn ngoài, về trước trưa trả bữa sáng và góp gồm ở sáng8 tới SÁNG11.283 hỏi việc không thu/giữ bữa đã góp, đặt túi để lối chân trái trống.284 sáng10 Đào nhận phần sửa áo khách, chốt giá/giao sau trưa cùng ngày, CHƯA nguồn giao/lĩnh tới Thêu; Tín trực tiếp vẫn mất tiếng.285 chiều10 chia món nêm theo khẩu vị hiện tại, không hồi ký ức; Bến nhận cho thiếu đúng bữa sáng11, phần ở chờ tính khi về trước trưa. Chưa công mới sau282/không giấy mua bù/target420 nguyên."
+    },
+    {
+      "moc": "Chương 286–290",
+      "suKien": "286 trước bếp11 dùng bữa sáng được nhận cho thiếu ở285, ở chờ tính; đọc tờ kê giá với hai nét giữ chưa xác định ngày sửa, chủ tự nhận giá hiện tại/lĩnh đủ/ăn ngoài, về trước trưa trả bữa sáng và góp gồm ở sáng11 tới SÁNG14, còn ít riêng chưa đủ ngày kế.287 chiều11 dời áo phơi/lau lối, áo vá248 nguyên/chưa khô ngay, hình không đổi.288 sáng12 Thêu chờ mắt Đào/Tín, không hiểu hết hình nếp, mẹ con vẫn mất tiếng; chưa tin giao áo284.289 chiều12 Nhiêu tự thử câu mới/giấy bà giữ, không hồi mặt/bài cũ.290 tối12 review riêng sau sinh hoạt, không nguồn lịch sử mới tới Thêu/không mở hòm/bọc/gốc/phả/không sửa214 hay các ghi nguồn250/260/270; tờ82 CHIỀU17/8. Tiền tới SÁNG14 pending, review300 hoặc nguồn thật; arc10 partial."
     }
   ],
   "quanHe": [
@@ -2057,6 +2061,36 @@ export const STORY_INFO = {
         "id": "chuong-285",
         "soChuong": 285,
         "tieuDe": "Món mặn không có người làm chứng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-286",
+        "soChuong": 286,
+        "tieuDe": "Chữ giá không thay món hàng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-287",
+        "soChuong": 287,
+        "tieuDe": "Chỗ phơi không cần giữ bóng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-288",
+        "soChuong": 288,
+        "tieuDe": "Em quay mặt lại mới thấy",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-289",
+        "soChuong": 289,
+        "tieuDe": "Câu bà muốn nghe lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-290",
+        "soChuong": 290,
+        "tieuDe": "Gấp phần đang biết lại",
         "arc": "arc-10"
       }
     ]
