@@ -97,6 +97,18 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 12, chương 46–50",
       "suKien": "Tấn/Hạnh không dự buổi kiểm mới. Dư đối chú thích ảnh tại quầy, thấy Kính trình chìa gọi dự phòng mở ngăn; chưa bày hai chìa cạnh nhau hay kiểm lịch sử sáng 6. Dư gửi sửa cách dẫn tên bảo tàng. Người làm công cho riêng Hạnh/Tấn nghe đoạn giữ chìa đã sửa, chưa cho dẫn tên tới chủ/quầy. Chưa đường vật thật, chưa danh mục cuối/thu hồi hay rút lô."
+    },
+    {
+      "moc": "Cuối ngày 12–trưa ngày 16, chương 51–60",
+      "suKien": "Dư sửa danh nghĩa mẫu trong lượt Liên giữ; chủ cho xem nguồn tự kê nhưng không có giờ độc lập. Dư thấy chủ mở tủ sáng 14, chưa nhấc/đáy/cùng bộ. Người làm công tự nói riêng với chủ quãng chiều 6 thấy tủ đã mở, giới hạn chuyển lời còn. Chủ báo ba dòng nhóm dự kiến đi, Dư rời trước chuyến; không độc quyền chìa hay đường vật đã chứng."
+    },
+    {
+      "moc": "Chiều ngày 16–sáng ngày 18, chương 61–65",
+      "suKien": "Dư thấy ba thùng tới điểm xem, chủ nhận nhóm ba món theo phần giấy bàn giao; chưa đường xe hay đối đủ vật. Nhìn ba dáng tại giá, đáy khuất; Dư tự khai việc mẫu nên không người xác nhận độc lập duy nhất. Hạnh khảo sát lối bằng thùng trống, chưa nhận chuyến/đầu trả sẵn."
+    },
+    {
+      "moc": "Chiều ngày 18–chiều ngày 19, chương 66–70",
+      "suKien": "Tấn tự khai hợp đồng với chủ, không ký ô độc lập; khảo sát kho chỉ dời giá trống/nền chưa sẵn. Hạnh nhận riêng công khảo sát mới tại điểm xem, công cũ và đầu trả còn. Buổi đối có quyền từng món, Tấn nâng hũ thấp trên bàn chuẩn bị, thấy phần vệt mảnh sát điểm tì chưa rõ bản chất/thời điểm rồi dừng; hũ giữ tạm trên kê tại điểm xem có người nhận, hai món còn trên giá, chưa xe/thu hồi/rút lô."
     }
   ],
   "quanHe": [
@@ -615,9 +627,40 @@ export const STORY_INFO = {
         "soChuong": 65,
         "tieuDe": "Lối quay của một chiếc thùng rỗng",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Thầy không đứng ở ô độc lập",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Nền kho sau chiếc giá trống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Tiền cho đúng buổi khảo sát",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Bàn thấp trước buổi nâng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Vệt mảnh dưới chân hũ",
+        "arc": "arc-03"
       }
     ]
   }
+}
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
