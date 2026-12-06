@@ -404,6 +404,36 @@ export const STORY_INFO = {
         "soChuong": 35,
         "tieuDe": "Ngăn kéo không mang cả chiếc bàn",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Chìa khóa đi theo người",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Đôi dép ở chân cổng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Bọc áo qua cửa gian",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Chữ nhòe ở mép biên nhận",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Bản nháp có người mang",
+        "arc": "arc-02"
       }
     ]
   }
