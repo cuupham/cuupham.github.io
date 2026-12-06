@@ -197,6 +197,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày19–sáng21 tháng kế tiếp, chương 226–230",
       "suKien": "Đề nghị lưu lời bổ sung cạnh đúng giấy cũ, không thay/xóa hay áp toàn bìa. Hạnh chỉ đọc phần Dư, không cho dẫn nhận xét/gốc. Dư từ chối chữ độc lập do quan hệ/đã nhận làm mẫu; Kính tự quyết giữ đoạn mình cho. Sáng21 người giữ gọi chủ đối đúng đoạn, nhận riêng nguồn từng người; cất giấy cũ/lời bổ sung ở hai túi đối diện cùng liên hệ và thực nhận lưu. Không duyệt toàn hồ sơ/cùng tệp/đầu nguồn/bản phát/mọi nơi sửa/nhận vật. Dư báo đúng quyền; chi phí không hoàn, Tấn khỏe nhìn rõ/Dư chưa nâng bộ thật. Arc8 còn231–240, kết420 nguyên."
+    },
+    {
+      "moc": "Sáng30–hết lượt ngày1 tháng sau, chương 251–255",
+      "suKien": "Xưởng đối giờ thật, Dư tập đường giẻ trên bàn trống không nâng gốm thật. Kính hỏi dùng khác/thuê ngồi chưa rõ nhiệm vụ, Dư không nhận. Ngày1 gọi lại sau khi hết động tác; không buổi mới. Hết lượt thêm, Kính báo chưa có người nhận giờ sau, thực dừng phần dùng mới; giữ giá ngoài/bố trí gốm cũ, không Dư trực thay/không khoản thu mới."
     }
   ],
   "quanHe": [
@@ -1860,6 +1864,36 @@ export const STORY_INFO = {
         "id": "chuong-250",
         "soChuong": 250,
         "tieuDe": "Cái giá của một lối để trống",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Ô bàn không thể lấp ngay",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Lịch chưa có người",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Đường giẻ không đi qua miệng bát",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Cuộc gọi ngoài lượt đang làm",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Giờ cuối không nối sang ngày sau",
         "arc": "arc-09"
       }
     ]
