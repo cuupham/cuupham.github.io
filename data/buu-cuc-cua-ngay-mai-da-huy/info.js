@@ -90,6 +90,14 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 91–110",
       "suKien": "Vân sửa sơ đồ có nguồn/tin cũ, không lấy khoảng trắng làm đường. Đất mới chặn đoạn tới nền trên, không còn hẹn ghế dốc. Một lồng quay giúp vợ ngồi thẳng; bàn lùi vì nước tạt, cha tự chọn dời ghế trong gian cùng Vân, hộp được cầm/trả đúng lượt. Lồng còn lại quay góc ngắn để khép cửa bớt tạt, hai cửa vẫn cần tay. Chủ sân ra cổng báo nước lại đọng bạt, chưa mở thùng/chưa biết dưới gạch; Tần không giao kéo/chuyển/cắt, bà kết lượt. Giấy đáp còn trong nhà chủ sân, Hạnh chưa biết đất mới phía trường; bản dài bà An chưa gửi/thư cuối kín, ba câu C không đổi, không reset."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 111–120",
+      "suKien": "Vợ tự tách dải gấu áo đang mặc; Tần thử hụt rồi đổi vòng buộc cửa lồng chồng, nút chịu lần thử tay và cú gà thúc tự nhiên; chồng canh nút/nghỉ tay còn tê, cửa vợ vẫn cần tay. Giọt mái làm loang ghi mới về nút, nháp và thư khô; cha tự chọn xoay ghế rồi đặt hộp dễ thấy hơn. Một lượt bàn được người chờ giấy nhận/trả rõ; bản đồ giữ nguồn và người còn trả lời, không mở lại dốc/không báo mới tới Hạnh."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 121–130",
+      "suKien": "Vân kể giới hạn ba câu/trở sáng trực tiếp với cha, Tần, rồi bà An và cháu; cha chưa hiểu hết, Tần chưa xác nhận nguyên nhân. Vợ chồng nghe phần hạn chế/không cho thử nút-áo; phụ trách chỉ nghe mảnh, Hạnh chưa được kể. Cha không nhận việc trước qua câu dặn; Vân chỉ nháp cân nhắc, chưa thay ba câu. Bà An biết mong thoát của Vân, chưa nhận thư nhưng vẫn giao giữ khô/bản dài chưa gửi. Tần xem và trả kìm mẻ, không phá thêm/không coi vật là bằng chứng lặp. Không reset, ba câu C nguyên."
     }
   ],
   "quanHe": [
@@ -886,6 +894,132 @@ export const STORY_INFO = {
         "soChuong": 110,
         "tieuDe": "Ở đầu đường còn nhìn được",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Bàn tay rời nan cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Đường chỉ của chiếc áo đang mặc",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Nút buộc phải chịu một lần thúc",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Một người được phép chưa giúp lại",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Giọt rơi lên trang đang mở",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Khoảng giấy không đọc được nữa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Lượt bàn của người đang chờ giấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Chiếc hộp không phải dấu đánh chỗ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Bản đồ có người trả lời",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Giữ lại phần đường đã dùng",
+        "arc": "arc-04"
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Ba câu không đủ cho mọi người",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Lời hẹn có chữ ngày mai",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Cha nghe câu có tên mình",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Người thợ chưa nhận lời tin",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Một lần thử bị từ chối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Câu dặn không nhận việc thay cha",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Tên bà ở trong lời người khác",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Trang dành cho điều có thể phải bỏ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Không ký nhận một điều chưa biết",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Hàm kìm không kể được buổi sáng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Người còn ngồi sau lời thú nhận",
+        "arc": "arc-05"
       }
     ]
   }
@@ -895,3 +1029,4 @@ STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
