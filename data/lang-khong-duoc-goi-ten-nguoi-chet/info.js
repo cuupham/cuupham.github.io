@@ -197,6 +197,14 @@ export const STORY_INFO = {
     {
       "moc": "Sáng21–chiều24 tháng11 âm lịch, chương176–180",
       "suKien": "176 góp từ công172 nối sáng21 tới sáng23 trước bếp; nhận/đối/lĩnh công cộng phần sổ đã rõ, khoản chưa rõ không nhập tổng, ăn ngoài; không việc nối.177 sáng22 giúp Đào mang một lượt nước theo lời nhờ; Tín đi chệch, Đào phải đặt vật/chạm vai, không hồi tiếng/không trẻ làm bù.178 sáng23 góp từ công176 nối tới sáng25; vá vật hiện dùng bằng vải Bến giao, không bọc mẹ/không sửa ghế, chiều hỏi việc chưa có.179 sáng24 xem lại tờ82/bọc riêng, không mở gốc/không nguồn lịch sử mới tới Thêu, chưa tin hồi tiếng/mặt; không hỏi Nhiêu lặp.180 chiều24 bữa hai người: Bến nhận ý muốn từng chỉ nhà khác nhưng chưa làm, không người tiền nhiệm được định/không kế nhiệm xướng; arc06 khép bước trách nhiệm có nguồn, lịch sử còn thiếu. Tap6 hoàn thành180, serial đang ra/target420, mốc sáng25 pending phải giải trước vượt, không việc nối/không trọ dài hạn."
+    },
+    {
+      "moc": "Sáng25–trưa27 tháng11 âm lịch, chương181–185",
+      "suKien": "181 sáng25 thiếu góp, Bến cho nợ đúng bữa sáng/chưa nhận tối; Thêu nhận/hoàn thành/lĩnh công chép giấy giá mặt bàn, ăn ngoài, trả bữa sáng rồi góp tới sáng27.182 chiều25 Đào mất khách, tự viết tờ mời xem/không giá cố định, không bán được trong lượt Thêu thấy.183 sáng26 Đào bán đoạn chắc đã đo cho Nhiêu, lĩnh riêng không trừ nợ/công cũ, giữ phần chưa đo+mép thưa; giấy/tiền vẫn Đào, Thêu không công mới.184 chiều26 tờ dựng đổ, đổi nằm phẳng sát khách, Tín không làm giá đỡ; Đào không nhận giá, không bán trong lượt thấy.185 sáng27 góp phần còn công181 tới sáng28; chép giấy lấy gói hữu hạn/chủ đối và giao, không nhận giữ hàng tới người cuối; lĩnh/ăn ngoài/cất phần còn cho mốc28, chưa góp thêm/không hẹn công nối. Mốc sáng28 pending phải giải186 trước vượt, tiếng/mặt chưa hồi, giấy lịch sử không thêm, tap7 đang ra/target420 nguyên."
+    },
+    {
+      "moc": "Sáng28–chiều30 tháng11 âm lịch, chương186–190",
+      "suKien": "186 sáng28 góp công185 sau bữa tới sáng30; giúp buộc đúng lượt Đào nhờ, tiếng gõ bát chỉ là âm vật thường/không đủ báo cả câu, Tín tới chạm mẹ, mẹ mất giờ đặt việc/đi cùng con.187 chiều28 Đào từ chối bán chịu cả phần còn, nhận tiền ngay cho đoạn chắc còn từ183 sau đo/đối, giữ mép thưa, không trừ nợ/công cũ; giấy+tiền vẫn chị.188 sáng29 Nhiêu ngân câu mới nghe ở hàng, không hồi bài chồng/mặt cha Đào; Thêu tự sửa câu hỏi suy hồi, không công chép, nhận một phần rau cho rõ không đổi lời chứng/ngày góp.189 chiều29 Bến nhờ hỏi giá tới nhà/ghép đường, chưa đặt người tới/chưa trả phí mới/chưa sửa, tờ giá hiện tại ở ngoài bọc mẹ, ghế/vải báo/chân trái nguyên.190 sáng30 góp phần còn công185 nối tới sáng mồng1 trước bếp; ăn ngoài từ phần dành riêng, hết phần đủ ngày kế, hỏi việc sáng/chiều chưa có. Review giấy riêng chỉ không nguồn mới tới Thêu cho hai họ/ba chuyến/bến/nét dẫn Lành/tiền nhiệm/giấy mẹ, không mở gốc/phả/khảo sát cả làng; tờ82 đúng chiều17/8, tiếng/mặt chưa hồi. Mốc sáng mồng1 tháng12 pending phải giải191 trước vượt; tap7 đang ra181–190, serial/target420/ending nguyên."
     }
   ],
   "quanHe": [
@@ -1324,6 +1332,73 @@ export const STORY_INFO = {
         "soChuong": 180,
         "tieuDe": "Bữa cơm không cần người xướng",
         "arc": "arc-06"
+      }
+    ]
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Mùa không có tiếng hát",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Bữa sáng phải nói thành khoản nợ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Người mua đã quay lưng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Mép vải được để ngoài",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Tờ giấy quay về phía khách",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Giờ nhận hàng không ghi hộ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Tiếng gõ tới được chỗ nào",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Không bán cả lượt chờ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Bà chọn một câu hát khác",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Đường sửa đi qua nhà",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Phần ngày đã được nhận",
+        "arc": "arc-07"
       }
     ]
   }
