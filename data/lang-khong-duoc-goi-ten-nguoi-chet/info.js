@@ -197,6 +197,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng21–chiều24 tháng11 âm lịch, chương176–180",
       "suKien": "176 góp từ công172 nối sáng21 tới sáng23 trước bếp; nhận/đối/lĩnh công cộng phần sổ đã rõ, khoản chưa rõ không nhập tổng, ăn ngoài; không việc nối.177 sáng22 giúp Đào mang một lượt nước theo lời nhờ; Tín đi chệch, Đào phải đặt vật/chạm vai, không hồi tiếng/không trẻ làm bù.178 sáng23 góp từ công176 nối tới sáng25; vá vật hiện dùng bằng vải Bến giao, không bọc mẹ/không sửa ghế, chiều hỏi việc chưa có.179 sáng24 xem lại tờ82/bọc riêng, không mở gốc/không nguồn lịch sử mới tới Thêu, chưa tin hồi tiếng/mặt; không hỏi Nhiêu lặp.180 chiều24 bữa hai người: Bến nhận ý muốn từng chỉ nhà khác nhưng chưa làm, không người tiền nhiệm được định/không kế nhiệm xướng; arc06 khép bước trách nhiệm có nguồn, lịch sử còn thiếu. Tap6 hoàn thành180, serial đang ra/target420, mốc sáng25 pending phải giải trước vượt, không việc nối/không trọ dài hạn."
+    },
+    {
+      "moc": "Sáng25–trưa27 tháng11 âm lịch, chương181–185",
+      "suKien": "181 sáng25 thiếu góp, Bến cho nợ đúng bữa sáng/chưa nhận tối; Thêu nhận/hoàn thành/lĩnh công chép giấy giá mặt bàn, ăn ngoài, trả bữa sáng rồi góp tới sáng27.182 chiều25 Đào mất khách, tự viết tờ mời xem/không giá cố định, không bán được trong lượt Thêu thấy.183 sáng26 Đào bán đoạn chắc đã đo cho Nhiêu, lĩnh riêng không trừ nợ/công cũ, giữ phần chưa đo+mép thưa; giấy/tiền vẫn Đào, Thêu không công mới.184 chiều26 tờ dựng đổ, đổi nằm phẳng sát khách, Tín không làm giá đỡ; Đào không nhận giá, không bán trong lượt thấy.185 sáng27 góp phần còn công181 tới sáng28; chép giấy lấy gói hữu hạn/chủ đối và giao, không nhận giữ hàng tới người cuối; lĩnh/ăn ngoài/cất phần còn cho mốc28, chưa góp thêm/không hẹn công nối. Mốc sáng28 pending phải giải186 trước vượt, tiếng/mặt chưa hồi, giấy lịch sử không thêm, tap7 đang ra/target420 nguyên."
     }
   ],
   "quanHe": [
@@ -1324,6 +1328,43 @@ export const STORY_INFO = {
         "soChuong": 180,
         "tieuDe": "Bữa cơm không cần người xướng",
         "arc": "arc-06"
+      }
+    ]
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Mùa không có tiếng hát",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Bữa sáng phải nói thành khoản nợ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Người mua đã quay lưng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Mép vải được để ngoài",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Tờ giấy quay về phía khách",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Giờ nhận hàng không ghi hộ",
+        "arc": "arc-07"
       }
     ]
   }
