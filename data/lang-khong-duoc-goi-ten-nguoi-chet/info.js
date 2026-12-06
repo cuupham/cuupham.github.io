@@ -103,6 +103,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều12–tối15 tháng chín âm lịch, chương46–50",
       "suKien": "Thêu ăn bữa đã hỏi ở nhà dì, từ chối chuyển hòm sang, đi huyện sáng13/về chiều14. Nhận một việc chép ngắn đã lĩnh tiền, trả trọ theo đêm/ăn/đường, chưa có việc nối; chốt ở nhà Đào tới17 tính lại, phần góp chưa thành thuê phòng dài hạn. Ngày13 Đào phải theo chạm vai Tín khi con ra ngõ theo lá, giặt xong mới cùng đi; dì ghé qua bữa trưa, không trông cả ngày. Ngày15 Sản báo có người hỏi gộp tiền bếp thành tiền cho nhà; ông giữ rõ khoản thuê nhặt/rửa rau và vo gạo, không trừ công ghe. Đối giấy hiện tại với Đào, nghe Nhiêu giữ đúng phạm vi bản cơm, không mở phả, không có nguồn cũ mới. Dì chưa thêm nguồn lời dặn/không chắc danh người giao chìa; trách nhiệm giấu nguy cơ vẫn còn. Nhà mất tiếng, mặt Cự chưa hồi, nợ thuê và công ghe còn; chìa/gốc vẫn Sản, bản đầy đủ/thư vẫn nhà Đào, mái cũ còn dột chưa thêm kết quả sửa."
+    },
+    {
+      "moc": "Ngày16–20 tháng chín âm lịch, chương51–55",
+      "suKien": "Nhiêu giữ bản cơm, không xóa bữa ăn và không nhận trừ công. Ngày17 Thêu xin ở thêm tới20, ngày20 gia hạn tới23, góp theo phần còn có và báo lịch, chưa thuê dài hạn/chưa việc nối. Sản gặp người giao sổ ngày18; ngày19 cùng Đào/Thêu/Tín đối trực tiếp: người ấy nhận cuốn và việc gom từ chỗ cất đồ từ đường, không biết người ghi/người đặt sổ, không chứng kiến trả công, không nhớ lời trừ công; không xác định nguồn đầu. Ngày20 trước người tới nghe, Đào không nhận cơm là trừ ba chuyến/không nhận họ phả/không bắt Sản trả thay; Sản giữ chưa rõ trả và nói công bếp ngày7 là công mới. Không thêm nguồn ngày chết/người thuê; mất tiếng/mặt quên/nợ thuê còn, phả không mở."
     }
   ],
   "quanHe": [
@@ -421,6 +425,36 @@ export const STORY_INFO = {
         "id": "chuong-50",
         "soChuong": 50,
         "tieuDe": "Chỗ trống không đem lấp",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Bữa không ngồi ăn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Chiếc hòm được nhấc lên",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Người mang sổ không ngồi đợi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Một quãng đường của cuốn sổ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Không lấy bữa cơm làm dấu trả",
         "arc": "arc-02"
       }
     ]
