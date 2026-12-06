@@ -1735,6 +1735,36 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Phần chữ được nhận cạnh hình",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Câu hỏi không mang theo bìa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chỗ dành cho dòng chú thích",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Người gửi chưa thành người làm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Bữa ăn không cần mở máy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Phần đã tìm trong ngăn giấy",
+        "arc": "arc-08"
       }
     ]
   }
