@@ -722,6 +722,36 @@ export const STORY_INFO = {
         "soChuong": 85,
         "tieuDe": "Tờ ghi không trả được bạt",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Bàn trống một lượt",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Đi cùng cha tới nước",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Bàn tay được trả về",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Điều bà không phải trả",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Có người đáp ở đầu này",
+        "arc": "arc-03"
       }
     ]
   }
