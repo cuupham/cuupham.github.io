@@ -1765,6 +1765,36 @@ export const STORY_INFO = {
         "soChuong": 235,
         "tieuDe": "Phần đã tìm trong ngăn giấy",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Phần việc khách không chọn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Không lấy hai hình làm một câu trả lời",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Người chủ tự giữ lời mình",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Không còn ghế chờ ở bàn khách",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Hình ở lại trong khung của nó",
+        "arc": "arc-08"
       }
     ]
   }
@@ -1786,4 +1816,4 @@ STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
