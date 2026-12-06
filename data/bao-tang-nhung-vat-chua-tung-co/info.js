@@ -125,6 +125,22 @@ export const STORY_INFO = {
     {
       "moc": "Sáng–chiều muộn ngày 21, chương 86–90",
       "suKien": "Bát/bình được mở đặt tại kho chủ. Sau chuẩn bị đỡ riêng và nghỉ, Tấn chuyển/đóng hũ, Hạnh nhận chuyến mới; hũ cũng được đặt về kho chủ, kê cũ giữ tại điểm xem. Nhóm ba lấy về xong nhưng chưa đủ nguồn/nguyên trạng hay rút lô; ngày bán vẫn theo thư, công cũ và công đóng còn đối."
+    },
+    {
+      "moc": "Tối ngày 21, chương 91–95",
+      "suKien": "Đối đầu mối với người phụ trách danh mục, chưa rút lô. Hạnh nhận riêng công khảo sát cũ, đầu trả còn. Bảng nguồn tách bản quầy/chủ/vận hành; ảnh mới vẫn thiếu chân hũ, không khám đêm, chủ nhận giữ hiện tại."
+    },
+    {
+      "moc": "Đêm ngày 21, chương 96–100",
+      "suKien": "Dư sửa câu dẫn phiếu Nam vượt nguồn, tự nhận phần nhận làm mẫu ban đầu; Tấn tự bổ sung quan hệ và phần thao tác. Liên hẹn đối đúng lượt tiếp nhận sáng. Chủ tự ký đề nghị rút toàn bộ mục lô sáu, đầu mối nhận chuyển, chưa quyết định."
+    },
+    {
+      "moc": "Sáng ngày 22, chương 101–105",
+      "suKien": "Tại bàn đối đúng người gửi, bản vận hành và phạm vi toàn bộ lô; chủ không tách ba món để bán riêng. Bản cũ giữ cạnh sửa, người làm công không bị gọi làm bảo đảm, không mở tủ chụp mới. Liên xác nhận đúng phần mình giữ, Dư đọc tự thuật bất lợi."
+    },
+    {
+      "moc": "Sáng ngày 22, chương 106–110",
+      "suKien": "Không quy nguyên nhân vệt để đủ lý do rút. Chủ đối và trả khoản rút riêng, phía nhận kiểm tiền vào; công xưởng/đầu trả còn. Dư không nhận một việc gấp mới, giữ giờ đơn cũ. Phụ trách ký rút toàn bộ mục lô sáu, vận hành đối bản và nhận bỏ khỏi lượt chào/giao việc; còn đối thông báo các điểm dùng tài liệu, chưa giao bảo tàng, lịch phiên chung không đổi."
     }
   ],
   "quanHe": [
@@ -888,6 +904,36 @@ export const STORY_INFO = {
         "id": "chuong-105",
         "soChuong": 105,
         "tieuDe": "Lời của người không tới bàn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Không cần một thủ phạm cho kịp giờ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Tiền không đi từ xưởng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Giờ làm không được trả lại",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Tờ giao việc chưa được phát",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Chữ rút có người nhận",
         "arc": "arc-04"
       }
     ]
