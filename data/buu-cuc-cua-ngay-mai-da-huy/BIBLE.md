@@ -28,19 +28,35 @@
 - Ch5: dọn riêng củi khô/mục, giữ lối bếp, kê gõ vồ mở kho sang sân bên; chủ sân đồng ý mở cổng tới đường trường. Chỉ đưa bà An tới mái hiên nhà bên, CHƯA trường. Vân ăn cơm rồi xuống khi nghe đường nứt; cha ở lại theo thỏa thuận.
 - Túi bưu tá chưa cháy. Dây ngắn, kìm mẻ theo Vân; vồ lõm để lại kho. Không có thương tích có bên trái/phải đã lập cho Vân. Bà An không thể đi nhanh hay tự leo bậc; người đỡ đứng dưới và hai bên ở ch5.
 
-## Sổ câu hỏi/carry duy nhất — frontier ch5
-Mỗi hàng gồm thay đổi thực cuối, người biết/nguồn, giá còn, trả từng phần và lần xem tiếp. Kế hoạch không được hồi tố thành hạt giống đã gieo.
+## Checkpoint ch10 — frontier hiện hành
+Các đoạn tham chiếu đếm từ 1 theo noiDung. Duy trì sổ carry hiện hành dưới đây khi tiếp tục; không thêm sổ song song. Kế hoạch không được hồi tố thành hạt giống đã gieo.
 
-| Mạch | Thay đổi thực và nguồn | Ai biết / bằng cách nào | Giá còn / trả từng phần | Xem tiếp |
+### Mốc thời gian, chủ thể và vật đang giữ
+- Ch6 đoạn1–7: Vân thấy khe nứt dưới dốc; không có giờ sạt nhớ từ lượt trước. Ba nhà được báo trực tiếp, trả lời hứa ch3. Ch6 đoạn10–18: chủ nhà thứ hai mở cổng vườn bằng đồ phía mình, Vân không ném kìm; xe chở gà không lọt hai cột, vợ mang một lồng, lồng còn lại để hiên. Người mẹ nhà thứ ba ôm em bé, không phải cháu gái bà An trừ khi sau này có nguồn thật (hiện không có).
+- Ch6–7 nối sân trên với dốc trường: nền gạch có rêu, ghế nghỉ đầu lối; bao cát cũ chắn rãnh được hai người kéo tạo khe, bao rách và mất cát. Nước vẫn chạy; không tuyên bố đã sửa hay an toàn cả chiều. Hai cột chặn xe rộng không đồng nghĩa mọi xe rộng như nhau.
+- Ch7 đoạn1–14: ghế trống vì cha đỡ bà An ra chỗ rửa tay sau nhà, đã nhờ chủ sân nhắn Vân chờ. Cha cầm túi thuốc khi trở ra giúp bà, không phải nhận giữ vĩnh viễn; ch10 đoạn14 bà lại đặt túi thuốc cạnh gối. Đổi chủ phục vụ giúp đi rửa tay, không làm mất quyền tự giữ thuốc ch5.
+- Ch7 cuối: cha hỏi người tại chỗ thay vì buộc nhớ hết tên/thứ tự; người cần đỡ tự nói tiếp phần mình. Hộp cơm rỗng dưới ghế, túi chăn Vân để ở sân bên; không tự mang lên trường.
+- Ch8: bà An kể người gửi là con trai làm xa; lần trao đổi trước muốn đón bà về cùng, bà từng nói nhà còn tốt để con khỏi bỏ việc. Đây là lời bà trong lượt C, Vân biết do nghe, không phải hồi tưởng lượt B. Nội dung thư CHƯA đọc. Bà không muốn cháu gái nhận hộ, không biết chuyện lặp; Vân có thông tin độc quyền nhưng không được lấy nó thay đồng ý của bà. Phong bì chỉ đưa xem đối địa chỉ rồi trả vào túi, chưa nhận hay ký.
+- Ch8 cuối: kính còn nhà cũ; Vân chưa hứa chắc lấy được, đồng ý đọc hộ chỉ nếu bà tự muốn mở tại chỗ phù hợp. Cha chỉ nhận đỡ tới đầu dốc, đoạn sau có người thay; không cấp sức khỏe mới.
+- Ch9 đoạn1–7: Tần đẩy xe bằng bánh sau, nhấc đầu; bánh trước tháo và buộc dọc khung. Vành mới thấy ở ch3 đã dành cho xe chở thuốc; Tần đối sổ muộn và nhận hẹn quá tay, không đổi canon ch3 thành Vân nghe sai. Xe thuốc được trả trước, xe Vân chưa có vành thay. Tiệm sát rãnh nước đầy, dụng cụ còn phải chuyển khô.
+- Ch9 giữa/cuối: hai người kéo tay bà chống gậy làm vai bà đau, chưa ngã; không tự gán bên vai hay chẩn đoán/tự hồi phục. Tần giữ/chèn ghế, để bà tự tì tay đứng, không khiêng ghế trên dốc. Vân đã có kìm mẻ từ A, không có thêm vết thương. Tần không nhận công chiếc xe chưa sửa. Người mang gà nhận ghé tiệm khi quay lấy lồng, chỉ nhận thùng một người bê; thùng nặng chờ Tần, CHƯA chuyển xong tại frontier.
+- Ch10 đoạn1: 11:40 lượt C, mưa mỏng không bảo đảm đất ổn. Một lượt tới gian trường sát cổng bằng dốc có ghế nghỉ; bà An/cha/bà chống gậy/người mẹ có nơi nghỉ, không tuyên bố sơ tán hết xóm. Cha tự đổi người đỡ ở đầu dốc, nghỉ/xoa hai gối; không đau bên gối cụ thể, không suy thành bệnh mới.
+- Ch10 đoạn14–24: Vân quên chăn ở sân; người mẹ cho bà An mượn khăn khô, bà hứa trả khi có chăn. Bà An tự giữ thuốc. Cuối ch10 cha ở trường theo đồng ý hiện tại, hộp cơm rỗng cạnh ghế cha; Vân giữ toàn bộ thư chưa giao trong túi bưu tá chưa cháy. Vân quay sân lấy chăn/kiểm ghế, gọi quầy bằng điện thoại chủ sân cho mượn; không suy máy trạm quản đường hết rè từ một cuộc gọi khác thành công.
+- Xe Vân và vành cong đặt sát tường chân dốc đã chọn ch9. Tần cùng người mang gà quay về tiệm ở cuối ch10; chưa chứng minh cứu được hết đồ. Kìm/dây vẫn hỏng; vồ lõm vẫn trong kho. Không reset sau ch2, không khẳng định vật/lời nhắn nào mới sống qua reset.
+
+### Sổ carry/câu hỏi hiện hành
+| Mạch | Thay đổi thực cuối + nguồn | Ai biết / cách biết | Giá còn / phần đã trả | Xem tiếp |
 |---|---|---|---|---|
-| Đúng người chưa chắc đủ | ch4 bà An đọc tên gửi, tự chưa nhận; không reset | Vân và bà An tại bếp; cha hiện diện, không suy đã nghe đủ | Thư chưa giao; trả được nhầm nhà/nhầm cháu qua địa chỉ ch3–4; chưa nội dung | ch8–10 rồi ch15 |
-| Lối sau bếp | ch4 đất rịn chặn, ch5 dọn cửa đi thật | Vân/cha/bà An và chủ sân chứng kiến | Vồ lõm, lao động và cửa phải giữ; mới mái hiên, chưa ra trường | ch6–10 |
-| Tin cha hôm nay | ch4 cha nói không biết đất hôm nay; ch5 có quyền đổi chỗ và nhắn | Cha/Vân nói trực tiếp | Ông không giữ vòng lặp, Vân còn sợ; trả từng phần bằng cách hỏi và hẹn | ch7, ch10 |
-| Giới hạn vật dụng | ch3 xe nứt mép phải thay; ch5 vồ lõm do gõ | Tần kiểm xe; Vân thấy vồ; người khác không tự biết luật | Dây/kìm hỏng, xe chưa sửa xong; không tạo thêm lượt thử tùy tiện | ch6, ch9 |
-| Hứa ba nhà | ch3 nói sẽ báo sau khi đi hết lối; ch5 đã mở nhưng chưa báo | Vân và ba chủ nhà nghe từng người | Nợ lượt quay xuống, không thay bằng thông báo miệng không nguồn | ch6 |
-| Hai chuông | ch4 bà An xác nhận chuông cũ nứt ở nhà cháu; không là hai người tên An | Vân nghe bà trực tiếp | Giải được địa chỉ trùng, chưa giải tiếng chuông reset | ch15–20 |
+| Thư cuối và quyền nhận | ch8 lời bà An giải thích tên gửi, lo bị quyết định thay; ch10 thư nguyên niêm phong | Vân nghe riêng; bà biết phần mình; không mặc định cha/Hạnh nghe | Đã giải nhầm địa chỉ ch4 và từ chối ch8; nội dung, giao đúng, luật thoát còn chưa biết | ch11–15, rồi cửa sổ ch21–30 |
+| Chuông báo lặp | ch4 chuông cũ nứt khác chuông trên cao; ch2 lần lặp cuối | Chỉ Vân có ba câu; lời bà An xác nhận chuông cũ | Chưa nguồn tiếng chuông, chưa hạn 18:10; không bắt buộc thêm lượt thử để biết | ch15–20 |
+| Tuyến có người tới thật | ch10 một lượt vào gian trường sát cổng | Người đi chứng kiến; Hạnh nghe Vân gọi cuối ch10, chỉ biết phần báo | Trả ch5 đưa khỏi bếp và ch6 báo ba nhà; còn nhóm sau, rêu, đường đổi, ghế và sức người | ch11–12; đối lời hứa arc1 tại30 |
+| Cha của hôm nay | ch7 lời nhắn đúng; ch10 ông tự chọn ngồi trường và nhắc chăn | Vân chứng kiến lời/việc; cha không nhớ lặp | Trả một phần kiểm soát bằng hỏi đồng ý; Vân còn muốn nhìn thấy ông, không khỏi sợ | ch11, ch15 |
+| Xe và đồ nghề | ch9 Tần nhận hẹn quá tay, không có vành thay; cuối ch10 về tiệm | Tần/Vân nghe trực tiếp, người mang gà nhận phần bê vừa sức | Xe chưa chạy; dây/kìm hao hụt cũ; vồ lõm, bao cát rách mới; đồ tiệm chưa chuyển xong | ch12–15 |
+| Chăn/kính/khăn | ch10 Vân đi lấy chăn; kính còn phải hỏi người gần nhà | Bà An/Vân biết; cha nhắc chăn, mẹ bé cho mượn khăn | Chăn chưa có cảnh giao lại; khăn phải trả; không quay nhà nứt tùy tiện để lấy kính | ch11 |
+| Những người còn ở dưới | ch6 lồng gà thứ hai để lại, ch9 người chồng nhận ghé tiệm | Vợ/chồng/Vân/Tần biết từng phần, không toàn tri | Có phần tài sản chưa mang; không biến hứa ghé thành đã làm | ch11–15 |
 
-## Kế hoạch trước khi viết phần còn lại (chưa diễn ra tại checkpoint ch5)
-- ch6 trở xuống trả lời hứa ba nhà và đặt dấu dừng tại vết nứt; ch7 cha tự chia việc hỏi nhu cầu, Vân học nhận lời báo thay kiểm soát.
-- ch8 trả một phần điều người gửi qua quyền bà An kể, không bóc ép; ch9 Tần phải chọn công việc/dụng cụ có giá; ch10 hoàn tất một lượt người tới trường, hậu quả sau thành công, chưa giao thư cuối/thoát lặp. Cập nhật đúng hành động và nguồn sau khi viết.
-- Không có kỹ thuật mang tên: mọi trường technique anatomy/counter/chant/domain N/A. Dụng cụ phải có nguyên nhân hỏng và giới hạn sức người; không giao nhân vật quyền lực để thỏa biểu mẫu.
+### Đánh giá kết batch và đường mở ch11
+- Tiến triển vật lý/logistical: mở cửa kho thật, nối cổng vườn, một lượt tới nơi nghỉ. Tiến triển quan hệ: cha có cách nhắn và quyền nghỉ; bà An tự nói việc không muốn bị quyết thay; Tần giữ giới hạn xe/việc cũ và trả giá uy tín vì hẹn quá tay. Đây mới một phần lời hứa arc1, chưa thiết kế tuyến cả ngày hay thoát lặp.
+- Engine ch1–10 lần lượt: giao nhầm–reset; ép mang cha/đổi người nhận–reset; thiếu xe–đổi tuyến; người nhận từ chối/đường chưa có; dọn kho–di chuyển; khe nứt–nối cổng; lời nhắn/kiểm soát–chia việc; tâm sự/giữ quyền nhận; khan vật và hẹn sai–giữ ghế; đi thực–quên chăn và hậu quả. Không lặp chuỗi xin phép→thử có hạn→đợi duyệt như động cơ duy nhất.
+- Ch11 ưu tiên hậu quả sau thành công: giao lại chăn nếu lấy được từ vị trí đã biết, trả khăn, hỏi chuyện kính trong giới hạn an toàn; không tự mở ngay nhà nứt bằng thông tin mới. Ch12 kiểm lại đường và việc Tần/người mang gà thực làm; lời hẹn chưa là kết quả.
+- Chưa thay ba câu lượt C. Nếu có reset tiếp phải tự chọn đúng ba câu trên trang, mất phần khác; không hồi tố thêm ký ức. Nếu chưa reset thì sổ trong ngày dùng được, không cần giả quên để tạo kịch tính.

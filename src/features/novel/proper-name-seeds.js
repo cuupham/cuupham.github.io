@@ -2,16 +2,16 @@
 export const PROPER_NAME_SEEDS = {
   "buu-cuc-cua-ngay-mai-da-huy": [
     "An",
-    "Dây",
+    "Chăn",
     "Hạnh",
     "Lâm",
     "Lê Tần",
     "Nguyễn An",
     "Phạm Lâm",
     "Phạm Vân",
-    "Thư",
     "Tần",
     "Vân",
+    "Xe",
     "Đỗ Hạnh"
   ],
   "bao-tang-nhung-vat-chua-tung-co": [
