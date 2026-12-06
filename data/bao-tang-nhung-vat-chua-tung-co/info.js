@@ -1439,11 +1439,42 @@ export const STORY_INFO = {
         "soChuong": 185,
         "tieuDe": "Góc đường hôm nay",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Người đứng ngoài lúc thầy nâng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Hạnh giữ lại chữ tôi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Chủ nhận phần cửa nhà",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Lượt mang phải dời",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Bản đường đi còn chỗ trắng",
+        "arc": "arc-07"
       }
     ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+
 
 
 
