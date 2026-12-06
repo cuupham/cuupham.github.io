@@ -16,6 +16,20 @@ export function duongDanBia(id) {
 
 export const STORIES = [
 {
+  "id": "bao-tang-nhung-vat-chua-tung-co",
+  "highlightProperNames": true,
+  "tieuDe": "Bảo Tàng Những Vật Chưa Từng Có",
+  "theLoai": "Trinh thám",
+  "tomTat": "Thợ phục chế Trần Dư nhận làm một bộ gốm tổng hợp, rồi phát hiện chủ bộ sưu tập định dùng vụ tráo để bẫy đội vận chuyển. Muốn lấy lại vật thật trước phiên đấu giá, anh phải đối cả dấu nung lẫn lời hứa của người thầy đang nhận phía bên kia hợp đồng.",
+  "releasedAt": "2026-12-06",
+  "capNhat": "2026-12-06",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacTap": [
+    "tap-1"
+  ],
+  "trangChiTiet": "truyen/bao-tang-nhung-vat-chua-tung-co.html"
+},
+{
   "id": "lang-khong-duoc-goi-ten-nguoi-chet",
   "highlightProperNames": true,
   "tieuDe": "Làng Không Được Gọi Tên Người Chết",
