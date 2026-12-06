@@ -209,6 +209,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày6–hết8 tháng sau, chương 261–265",
       "suKien": "Khách mới trả đúng công xem hộp cất bát dùng thường: nắp thiếu đường tay, chưa làm lót/không giữ vật/hẹn tiếp. Tập chiều với bát thường xưởng: Dư buông sớm, Tấn giữ-đặt, dừng và tập tay không, không nâng bộ thật. Công xem chia thực, không cấn nợ. Xưởng từ chối giữ giờ mơ hồ trước ứng. Chủ báo giữ bố trí cũ/chưa dời/chưa người mới, phần dùng mới dừng không hủy trách nhiệm giữ150."
+    },
+    {
+      "moc": "Sáng9–hết12 tháng sau, chương 266–270",
+      "suKien": "Dư nhận công phân đồ thường của Hạnh sáng10 với nhiệm vụ/giờ rõ, để hộp dính riêng/không ôm chồng thêm, dọn kết đúng lượt và nhận đủ tiền thực. Đối sổ không đem tiền mới cấn nợ hay xóa lỗi/mất lượt. Chủ tới xưởng mang bản lỗi cạnh bản sửa, báo chưa dời/chưa người giờ muộn, không nhận buổi mới. Khép arc9: chịu phòng mất/giờ dùng mới dừng và chi sửa/mất khách, không bàn giao cả bộ hay phục hồi miễn. Tấn khỏe nhìn rõ, Dư chỉ tập tay không ở cuối arc; target420 nguyên."
     }
   ],
   "quanHe": [
@@ -1963,6 +1967,36 @@ export const STORY_INFO = {
         "soChuong": 265,
         "tieuDe": "Giữ nguyên không phải để mặc",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Xin một việc không cần giả giỏi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Phần đồ phải để riêng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Khoản không chuyển sang sổ người khác",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Bản lỗi vẫn được mang theo",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Khoảng trống có người chịu giữ",
+        "arc": "arc-09"
       }
     ]
   }
@@ -1986,4 +2020,4 @@ STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
