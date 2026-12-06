@@ -113,6 +113,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều ngày 19–trưa ngày 20, chương 71–75",
       "suKien": "Chủ nhận chỗ giữ/công trực có hạn; ảnh không có chân hũ, xem gương không kết vệt. Điểm xem tháo biển tổng hợp, Dư/Tấn tự khai vai trò; kho chủ có chỗ đặt/lối thử trống mới bố trí, đề xuất chia chuyến, chưa đóng/xe/thu hồi."
+    },
+    {
+      "moc": "Chiều ngày 20, chương 76–80",
+      "suKien": "Tách dự trù theo người/xe hiện có; Nam cho dẫn đúng nguồn phiếu, Tấn nhận riêng công thao tác mới buổi19. Dư/Tấn tự khai vai trò tới nơi giữ và đầu mối câu hỏi lô; Tấn đối và đóng bát, kiện còn ở điểm xem, bình cao chưa nâng, hũ giữ riêng chưa đóng."
     }
   ],
   "quanHe": [
@@ -690,6 +694,36 @@ export const STORY_INFO = {
         "id": "chuong-75",
         "soChuong": 75,
         "tieuDe": "Chân giá đứng trên nền mới lộ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Hai chuyến trên cùng một tờ dự trù",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Tiền giấy và tên người in",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Người đứng ở đầu trang",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Chiếc bát được đặt xuống riêng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Khoảng rỗng trong thùng bát",
         "arc": "arc-03"
       }
     ]
