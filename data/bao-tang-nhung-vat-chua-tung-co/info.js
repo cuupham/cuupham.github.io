@@ -2387,6 +2387,132 @@ export const STORY_INFO = {
         "arc": "arc-11"
       }
     ]
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Kho chưa nhận",
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Câu hỏi gửi trước chiếc xe",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Đầu nhận chưa phải chỗ đặt",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Chủ phải nói muốn gửi gì",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Một buổi không kèm chiếc xe",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Giờ có người nhận",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Tiền vào trước giờ đi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Cánh cửa lấy mất một chỗ đứng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Một người quay lại",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Không ký vào phần trong cửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Kết quả có một ô bị gạch",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-341",
+        "soChuong": 341,
+        "tieuDe": "Không chuyển tiếp cả bìa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-342",
+        "soChuong": 342,
+        "tieuDe": "Người lái không vẽ bản đồ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-343",
+        "soChuong": 343,
+        "tieuDe": "Quyền nói không phải giờ mang",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-344",
+        "soChuong": 344,
+        "tieuDe": "Phần tôi đã làm",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-345",
+        "soChuong": 345,
+        "tieuDe": "Ba nguồn không thành một chuyến kín",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Khoản mới không xóa dòng cũ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Tờ chỉ mục không đóng dấu",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Tiếng người ở phía vận hành",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Chỗ trống không điền tên thầy",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Giữ chỗ cho người chưa nhận",
+        "arc": "arc-12"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2413,3 +2539,5 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
