@@ -296,7 +296,7 @@ export const STORY_INFO = {
     "Đào — Tín: Đào tự quyết chuyện nhà, Tín có nhu cầu và hành động riêng; người giúp không nói thay mặc nhiên.",
     "Đào — Nguyễn Cự: Thư và bảng công là chứng cứ gia đình; họ trong phả chưa được con gái thừa nhận."
   ],
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1 · Những người không có mộ",
@@ -2731,7 +2731,7 @@ export const STORY_INFO = {
   "tap14": {
     "id": "tap-14",
     "tenTap": "Tập 14 · Tên được phép gọi",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-391",
@@ -2791,6 +2791,126 @@ export const STORY_INFO = {
         "id": "chuong-400",
         "soChuong": 400,
         "tieuDe": "Sáng mười lăm chưa có tiếng tên nào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Người tới không mang theo người vắng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Một lượt ghế để trống",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Tờ được trao ở tầm mắt",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Bàn tay ngăn được câu chưa nói",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Tên đi qua một khoảng sáng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-406",
+        "soChuong": 406,
+        "tieuDe": "Chén nước không mang giọng người đã khuất",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-407",
+        "soChuong": 407,
+        "tieuDe": "Câu đầu khi mẹ trở về",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-408",
+        "soChuong": 408,
+        "tieuDe": "Mốc sáng mai được nói từ tối nay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-409",
+        "soChuong": 409,
+        "tieuDe": "Dòng hàng không nhận thêm một người chết",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-410",
+        "soChuong": 410,
+        "tieuDe": "Buổi rà không khép những nguồn chưa có",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Chiếc ghế trở về trong nhà",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Hai tờ giấy không ở trong tay người đọc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Bà chọn câu hát của ngày đang sống",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Đường kim không đi qua lời nhận lỗi",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Phần công nằm ở mặt thư được mở",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Trước khi bếp sáng được nhóm",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Bức hình còn thiếu được cất nguyên",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Mảnh vải được chọn lại bằng tay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Tờ giấy được phép ở yên",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Người ngồi trước mặt",
         "arc": "arc-14"
       }
     ]
