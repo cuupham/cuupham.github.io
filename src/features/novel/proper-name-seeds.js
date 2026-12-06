@@ -13,6 +13,7 @@ export const PROPER_NAME_SEEDS = {
     "Trần Dư",
     "Tấn",
     "Võ Liên",
+    "Vật",
     "Đinh Hạnh"
   ],
   "lang-khong-duoc-goi-ten-nguoi-chet": [
