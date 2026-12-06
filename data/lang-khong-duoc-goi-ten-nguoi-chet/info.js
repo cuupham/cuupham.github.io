@@ -87,6 +87,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều21 đến ngày24, chương 16–20",
       "suKien": "Thêu trả tiền trọ đến sáng22 rồi trả phòng, trả tiền chở hòm về; góp gạo theo thỏa thuận, chưa thuê chỗ dài hạn. Nhiêu vẫn chưa nhớ mặt Cự ở buổi giao khăn ngày22, công khăn chia phần trả thuê và tiền gạo, chưa cấp sợi. Ngày23 dừng mở mép phả khi có vụn giấy, ghi tình trạng và giữ gốc trong tủ. Đào cho Tín xem một phần thư, nhận tên ông ngoại theo thư, không dựng mặt. Ngày24 Sản nhận tờ kèm ngoài bìa phả về hai họ/ngày giỗ/khoản công chưa rõ trả, chưa ai nhận trả tiền; lời kể bến và thư gốc vẫn ở nhà Đào."
+    },
+    {
+      "moc": "Ngày24 đến cuối tháng tám, chương21–30",
+      "suKien": "Thêu nhận công chép sổ ngói riêng, mua kim/góp ăn; dì làm rõ không chứng kiến tay viết đổi họ Cự. Ngày25 mẹ con Đào đi thử chỗ chờ ở ngã rẽ; Sản không lấy tiền giỗ chưa có quyền chi giúp thay nợ, hẹn29. Ngày26 Nhiêu cho bản ngắn về đưa cơm, không nhận trả công/không nối được sổ; phần dưới cót vẫn riêng. Ngày27 dì tự từ chối đứng lễ tiếp, chưa chọn người mới; Đào trả khung, chốt thuê đến ngày nhận lại, khoản thiếu cũ còn và sinh kế giảm. Ngày28 mái dột, Sản chuyển tủ vào góc khô, bao phả không mở thêm. Ngày29 ông báo chưa tìm được nhân chứng tay viết hay căn cứ trả ba chuyến; nhận bản ngắn và cam kết đưa tờ kèm ra trước khi xem phả, được Thêu thấy làm thật ch30. Nhà Đào vẫn mất tiếng; Nhiêu chưa nhớ mặt, nguồn đổi họ/ngày chết/người thuê và khoản thiếu chưa giải."
     }
   ],
   "quanHe": [
@@ -98,7 +102,7 @@ export const STORY_INFO = {
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1 · Những người không có mộ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-1",
@@ -218,6 +222,66 @@ export const STORY_INFO = {
         "id": "chuong-20",
         "soChuong": 20,
         "tieuDe": "Tờ giấy ở ngoài bìa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Tiền của người chép",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Dì đã nhìn thấy gì",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Quãng đường không có tiếng gọi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Không lấy tiền giỗ trả thay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Bữa cơm không trả công ghe",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Bữa tối ở nhà dì",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Thanh gỗ rời khung",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Chỗ khô dưới mái dột",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Người đến đúng hẹn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Tên để ở trong nhà",
         "arc": "arc-01"
       }
     ]
