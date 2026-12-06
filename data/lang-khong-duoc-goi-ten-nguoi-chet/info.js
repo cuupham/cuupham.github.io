@@ -977,6 +977,36 @@ export const STORY_INFO = {
         "soChuong": 130,
         "tieuDe": "Chỗ cất vừa một tờ",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Một ngày phải tính trước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Dấu gạch cạnh thước vải",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Mặt phản không phải bàn viết",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Phần vải phải lấy ra",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Tờ giấy không nằm trong buồng",
+        "arc": "arc-05"
       }
     ]
   }
