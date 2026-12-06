@@ -285,5 +285,42 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Những bữa giỗ vay",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Đường viền phải tháo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Người mua đứng trước mặt",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Dì ngồi nhặt gạo",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Bữa ăn sắp nấu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Cái rá chưa giao",
+        "arc": "arc-02"
+      }
+    ]
   }
 };
