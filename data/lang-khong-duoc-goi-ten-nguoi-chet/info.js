@@ -91,6 +91,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày24 đến cuối tháng tám, chương21–30",
       "suKien": "Thêu nhận công chép sổ ngói riêng, mua kim/góp ăn; dì làm rõ không chứng kiến tay viết đổi họ Cự. Ngày25 mẹ con Đào đi thử chỗ chờ ở ngã rẽ; Sản không lấy tiền giỗ chưa có quyền chi giúp thay nợ, hẹn29. Ngày26 Nhiêu cho bản ngắn về đưa cơm, không nhận trả công/không nối được sổ; phần dưới cót vẫn riêng. Ngày27 dì tự từ chối đứng lễ tiếp, chưa chọn người mới; Đào trả khung, chốt thuê đến ngày nhận lại, khoản thiếu cũ còn và sinh kế giảm. Ngày28 mái dột, Sản chuyển tủ vào góc khô, bao phả không mở thêm. Ngày29 ông báo chưa tìm được nhân chứng tay viết hay căn cứ trả ba chuyến; nhận bản ngắn và cam kết đưa tờ kèm ra trước khi xem phả, được Thêu thấy làm thật ch30. Nhà Đào vẫn mất tiếng; Nhiêu chưa nhớ mặt, nguồn đổi họ/ngày chết/người thuê và khoản thiếu chưa giải."
+    },
+    {
+      "moc": "Ngày1–9 tháng chín âm lịch, chương31–40",
+      "suKien": "Đào sửa khăn nhận công từng phần, mẹ con tự mua đồ khi mất tiếng. Dì giúp bữa nhà theo lượng đã tính, không lấy lại vai lễ. Sản thuê Đào nhặt/rửa rau và vo gạo bữa người đưa ngói ngày7, chốt phần/giá trước; gạo thêm tính công trước, trả đủ dù chị về trước bữa. Tín không thành lao động phụ. Thêu làm vỡ bát khi dọn chiều7, giữ tiền chờ hỏi; sáng8 Sản báo chủ đồ nhận hao bữa chung, không bắt bù. Ngày9 Đào dùng công mới giảm một phần nợ thuê cũ, nhận khăn có phần/giá rõ, công ghe vẫn chưa rõ. Nhiêu không nhớ số bữa khác/mặt Cự; không thêm chứng cứ tay viết/người thuê/ngày chết. Sản dự định hỏi nguồn giao sổ, chưa có kết quả. Ngói đã lên phần sửa nhưng chưa mưa kiểm; tủ góc trong, phả không mở thêm. Mất tiếng còn, Thêu chưa chốt ngày đi/chỗ ngủ dài hạn."
     }
   ],
   "quanHe": [
@@ -319,6 +323,36 @@ export const STORY_INFO = {
         "id": "chuong-35",
         "soChuong": 35,
         "tieuDe": "Cái rá chưa giao",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Không ngồi chờ một bữa mời",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Rau sạch tới đâu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Đoạn sân còn ướt",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Người trả đồ trở về",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Hai khoản để riêng",
         "arc": "arc-02"
       }
     ]
