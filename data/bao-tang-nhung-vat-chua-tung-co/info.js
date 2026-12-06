@@ -77,6 +77,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 4 chiều–ngày 5, chương 11–20",
       "suKien": "Đối địa chỉ điểm xem trước; Dư hoàn ứng và dừng mẫu chưa nung. Buổi xem kho thấy sáu mặt trước, không nhấc hay nhận vật; thùng rỗng và nhãn rời cho biết đích dự kiến, chưa chứng minh chuyến đã đi. Tấn chưa nhận phí, từ chối xác nhận danh mục sai tên."
+    },
+    {
+      "moc": "Ngày 6–8, chương 21–30",
+      "suKien": "Tách chuyến đồ chuẩn bị khỏi bộ thật; Nam tự xác nhận nguồn phiếu, Liên xác nhận phần sổ nhận. Dư chỉ thấy hai lần mở thùng đồ dựng ở điểm xem; người làm công tự nói phần mình, chưa xác minh độc lập. Tên đội Hạnh được bỏ khỏi đợt tới; chưa trả công khảo sát, chưa thu hồi vật, chưa khóa danh mục bán. Bước sau hỏi từng buổi tiếp cận kho."
     }
   ],
   "quanHe": [
@@ -342,6 +346,36 @@ export const STORY_INFO = {
         "id": "chuong-25",
         "soChuong": 25,
         "tieuDe": "Hai lịch trên cùng địa chỉ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Chiếc thùng mở giữa ban ngày",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Không mượn chữ của thầy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Người đứng ngoài giờ công",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Dòng bị gạch vẫn để đọc",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Chỗ trống trên giá",
         "arc": "arc-01"
       }
     ]
