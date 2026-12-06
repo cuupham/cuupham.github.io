@@ -54,6 +54,11 @@ export const STORY_INFO = {
       "id": "nhieu",
       "ten": "Nhiêu",
       "vaiTro": "Bà Nhiêu, người lớn tuổi trong làng; biết một phần chuyện bến ghe, không phải người biết mọi sự."
+    },
+    {
+      "id": "huu",
+      "ten": "Hựu",
+      "vaiTro": "Người nhận sửa ván ở lối bến; mới gặp Thêu ngày27 tháng9, chưa nhận biết chuyến cuối của Cự."
     }
   ],
   "diaDanh": [
@@ -490,6 +495,43 @@ export const STORY_INFO = {
         "soChuong": 60,
         "tieuDe": "Phần cơm của người đã đi",
         "arc": "arc-02"
+      }
+    ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Bờ sông đổi chỗ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Buổi sáng trước khi xách ghế",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Khoảng tay không tới",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Người đang cạo ván",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Mảnh vá không đặt giá hộ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Bên ngoài cánh tủ",
+        "arc": "arc-03"
       }
     ]
   }
