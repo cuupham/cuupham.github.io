@@ -632,6 +632,36 @@ export const STORY_INFO = {
         "soChuong": 70,
         "tieuDe": "Người được gọi đúng phần",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Bữa ăn không có chỗ giữ hộ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Hộp cơm ở chân ghế",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Người đứng cạnh thùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Chữ từ phía quầy",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Lời phải được hỏi lại",
+        "arc": "arc-03"
       }
     ]
   }
