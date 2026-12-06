@@ -82,6 +82,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 61–70",
       "suKien": "Mưa tạt hiên làm dịch ghế; Vân nhận quá nhiều việc, để cha đứng chờ rồi tự ngồi nền, phải nhờ trả chỗ ngồi. Học nhận/trả từng lượt, cha tự nhường ghế ngắn theo ý mình. Khách may tới sân, bà áo nâu tự đối chiếu áo và báo còn đường nách dở, chưa giao/chưa nhận công. Mẹ người vợ nghe Hạnh chuyển lời ở quầy rồi tới sân với khách may, gặp con gái/con rể qua khoảng dốc dừng; rời sân hướng quầy chưa xác nhận tới. Thư mẹ chưa nhận theo lời bà. Nháp cho con bà An chưa gửi, thư cuối kín khô, ba câu C không đổi."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 71–90",
+      "suKien": "Ch71–90 chia bữa theo lượt giữ lồng; chủ sân gạt nước đọng bạt nhưng không mở thùng; khách may chuyển mảnh ngắn bà An tới tay Hạnh và mang lời xác nhận về, chưa tới con. Mẹ người vợ đã nhận thư mình tại quầy theo khách chứng kiến, vị trí sau lúc khách rời unknown. Khách chọn lấy áo dở khi có cách trao, chưa giao. Mái gian dột buộc dời lồng và trả bằng chỗ nghỉ; Vân không bỏ cha giữa lượt rửa tay khi có tiếng gọi khác, bàn gọi Tần xử lý từng phần. Chủ sân/khách/người nghe bàn đều kết lượt rõ, không có tuyến mở/người trực vô hạn; thư cuối kín, ba câu C không đổi."
     }
   ],
   "quanHe": [
@@ -631,6 +635,126 @@ export const STORY_INFO = {
         "id": "chuong-70",
         "soChuong": 70,
         "tieuDe": "Người được gọi đúng phần",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Bữa ăn không có chỗ giữ hộ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Hộp cơm ở chân ghế",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Người đứng cạnh thùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Chữ từ phía quầy",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Lời phải được hỏi lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Mảnh giấy ở bên kia bùn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Áo chưa tới lượt trả",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Giọt nước giữa hai lồng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Cha gọi người ở gần",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Chỗ ngồi đổi chủ có lời",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Người nhớ bậc cũ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Đồ chưa lấy không thành đồ bỏ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Giấy đã tới một người",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Người con chưa nghe",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Tờ ghi không trả được bạt",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Bàn trống một lượt",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Đi cùng cha tới nước",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Bàn tay được trả về",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Điều bà không phải trả",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Có người đáp ở đầu này",
         "arc": "arc-03"
       }
     ]
