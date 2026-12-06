@@ -86,6 +86,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 71–90",
       "suKien": "Ch71–90 chia bữa theo lượt giữ lồng; chủ sân gạt nước đọng bạt nhưng không mở thùng; khách may chuyển mảnh ngắn bà An tới tay Hạnh và mang lời xác nhận về, chưa tới con. Mẹ người vợ đã nhận thư mình tại quầy theo khách chứng kiến, vị trí sau lúc khách rời unknown. Khách chọn lấy áo dở khi có cách trao, chưa giao. Mái gian dột buộc dời lồng và trả bằng chỗ nghỉ; Vân không bỏ cha giữa lượt rửa tay khi có tiếng gọi khác, bàn gọi Tần xử lý từng phần. Chủ sân/khách/người nghe bàn đều kết lượt rõ, không có tuyến mở/người trực vô hạn; thư cuối kín, ba câu C không đổi."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 91–110",
+      "suKien": "Vân sửa sơ đồ có nguồn/tin cũ, không lấy khoảng trắng làm đường. Đất mới chặn đoạn tới nền trên, không còn hẹn ghế dốc. Một lồng quay giúp vợ ngồi thẳng; bàn lùi vì nước tạt, cha tự chọn dời ghế trong gian cùng Vân, hộp được cầm/trả đúng lượt. Lồng còn lại quay góc ngắn để khép cửa bớt tạt, hai cửa vẫn cần tay. Chủ sân ra cổng báo nước lại đọng bạt, chưa mở thùng/chưa biết dưới gạch; Tần không giao kéo/chuyển/cắt, bà kết lượt. Giấy đáp còn trong nhà chủ sân, Hạnh chưa biết đất mới phía trường; bản dài bà An chưa gửi/thư cuối kín, ba câu C không đổi, không reset."
     }
   ],
   "quanHe": [
@@ -758,9 +762,136 @@ export const STORY_INFO = {
         "arc": "arc-03"
       }
     ]
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Bản đồ đang đổi",
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Nét nối còn trên giấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Chỗ khô không đứng yên",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Lối cha nhớ có một rãnh",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Mé đất ở phía trên",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Không còn tới ghế để gọi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Bọc áo chiếm một chỗ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Đổi chỗ bằng khoảng thật",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Lồng quay, cửa vẫn cần tay",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Lời sửa chưa đi qua mưa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Bản đồ có chỗ ngồi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Điều chưa lấy được không vô chủ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Công việc nằm trong thùng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Tiếng gọi có người nhận tên",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Để ướt không phải cho đi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Cổng khép sau câu cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Vệt nước qua chân bàn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Cha chọn đi trước nước",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Khép cửa để còn một lối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Điều tiếng gỗ che đi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Ở đầu đường còn nhìn được",
+        "arc": "arc-04"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
