@@ -2607,6 +2607,36 @@ export const STORY_INFO = {
         "soChuong": 365,
         "tieuDe": "Bản gửi còn chỗ phải trả",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Công ghi cần một người khác",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Một đoạn được thầy cho dẫn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Bó giấy còn phải đếm lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Chỗ người ghi không còn tên Dư",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Ngày gửi phần còn phải chịu",
+        "arc": "arc-13"
       }
     ]
   }
