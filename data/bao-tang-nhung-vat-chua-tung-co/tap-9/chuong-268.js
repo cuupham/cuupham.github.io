@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Khoản không chuyển sang sổ người khác",
   "arc": "arc-09",
   "noiDung": [
-    "Dư đặt tiền công buổi phân đồ vào phần của mình, còn Tấn mở trang chi lượt sửa khảo sát. Sáng ngày mười một, hai người đối lại sổ xưởng để chốt phần arc công cũ đã làm xong, không phải tính thêm một khoản đòi chủ kho.",
+    "Dư đặt tiền công buổi phân đồ vào phần của mình, còn Tấn mở trang chi lượt sửa khảo sát. Sáng ngày mười một, hai người đối lại sổ xưởng để chốt phần công cũ đã làm xong, không phải tính thêm một khoản đòi chủ kho.",
     "Tấn đọc phần đi lại do mình nhận chịu, phần giờ công gián đoạn đã chuyển và được chủ xác nhận vào. Ông không cộng lại khoản đã trả cho người làm như một lần hoàn thứ hai. Dư giữ bản kết quả bên cạnh, chỉ ngày cho từng khoản khi thầy hỏi.",
     "Ở trang thu mới có công xem hộp và phần đã chia. Tiền Hạnh trả hôm qua thuộc công Dư nhận riêng, không được lặng lẽ đưa vào cột cứu xưởng để xóa chỗ thiếu. Tấn hỏi anh định dùng phần ấy thế nào trước khi chạm bút.",
     "“Con giữ cho phần đi lại và ăn trong lượt tới,” anh nói.",

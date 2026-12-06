@@ -18,7 +18,7 @@ export const CHUONG = {
     "Trong lúc chủ gập giấy, Dư nhận ra ông không còn hỏi cách làm cho giá biến khỏi phòng ngoài bằng một câu đồng ý của xưởng. Chưa có phương án khác, nên lựa chọn cũ vẫn khiến ông không thoải mái. Điều thay đổi là ông không đặt sự không thoải mái ấy lên giờ người khác chưa nhận.",
     "“Có người thì tôi báo đúng phần thay,” Kính nói.",
     "“Vâng. Hôm nay không có việc mới được nhận,” Dư đáp.",
-    "Chủ đứng dậy, Tấn mở cửa. Dư không hỏi thêm chuyện đường cũ hay tác giả hình vì không có nguồn mới ở bàn. Một buổi kết khảo sát không phải cơ hội giữ người ở lại cho đủ các khoảng trống của mọi arc.",
+    "Chủ đứng dậy, Tấn mở cửa. Dư không hỏi thêm chuyện đường cũ hay tác giả hình vì không có nguồn mới ở bàn. Một buổi kết khảo sát không phải cơ hội giữ người ở lại cho đủ các khoảng trống của những việc đang theo.",
     "Khi Kính đi rồi, anh đối bản xưởng một lượt. Tờ sai vẫn cạnh bản sửa, phần giờ ngày một có mốc kết, phần sau ghi nguồn chủ báo dừng. Không có dòng xưởng trông liên tục hay tiền công dài hạn mới.",
     "Tấn cất bìa, hỏi Dư có muốn tập bát thường buổi chiều không. Anh thử co duỗi tay sau phần dọn, nói hôm nay chỉ làm đường tay không nếu còn tỉnh; không lấy buổi kết giấy làm một ngày phải có thành tích.",
     "Ông đồng ý. Dư lấy mặt đỡ trống ra, nhìn cả chỗ ghế mình đứng lên rồi mới đặt. Cảnh ấy nhỏ hơn căn phòng chủ phải nhường, nhưng có đủ người đang dùng để anh không cần tưởng tượng một khoảng sạch trơn.",
