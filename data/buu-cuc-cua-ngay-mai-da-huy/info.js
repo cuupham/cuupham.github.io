@@ -1,0 +1,248 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "buu-cuc-cua-ngay-mai-da-huy",
+  "tieuDe": "Bưu Cục Của Ngày Mai Đã Hủy",
+  "nhanVat": [
+    {
+      "id": "pham-van",
+      "ten": "Phạm Vân",
+      "aliases": [
+        "Vân"
+      ],
+      "vaiTro": "Bưu tá tuyến núi số bốn, quen tự chữa cháy; chỉ giữ ba câu tự chọn qua lần lặp."
+    },
+    {
+      "id": "pham-lam",
+      "ten": "Phạm Lâm",
+      "aliases": [
+        "Lâm",
+        "ông Lâm"
+      ],
+      "vaiTro": "Cha của Vân, suy giảm trí nhớ; vẫn tự chọn giúp hàng xóm và biết các lối đi cũ."
+    },
+    {
+      "id": "do-hanh",
+      "ten": "Đỗ Hạnh",
+      "aliases": [
+        "Hạnh"
+      ],
+      "vaiTro": "Phụ trách quầy bưu cục, giữ sổ tuyến; tin bằng chứng có thể quan sát, chưa biết vòng lặp."
+    },
+    {
+      "id": "le-tan",
+      "ten": "Lê Tần",
+      "aliases": [
+        "Tần"
+      ],
+      "vaiTro": "Thợ sửa xe đầu ngõ, có việc và người nhận xe riêng; không phải nguồn dụng cụ vô hạn."
+    },
+    {
+      "id": "nguyen-an",
+      "ten": "Nguyễn An",
+      "aliases": [
+        "An",
+        "bà An"
+      ],
+      "vaiTro": "Người nhận phong bì cuối, sống tại nhà chuông cao, chân còn yếu sau xuất viện; có quyền chưa nhận thư."
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Lượt A, chương 1",
+      "suKien": "Giao nhầm thư vào hộp nhà chuông dưới dốc lúc 18:10; trở về 06:10, dây và kìm đã hỏng vẫn hỏng."
+    },
+    {
+      "moc": "Lượt B, chương 2",
+      "suKien": "Mang cha giao cơm; bánh xe cong do va đá. Cuối ngày trao thư cho cháu gái, lặp về 06:10 với ba câu đã chọn; tờ ghi không giữ chữ."
+    },
+    {
+      "moc": "Lượt C, sáng, chương 3–5",
+      "suKien": "Để xe cho Tần sửa, báo ba nhà đổi lượt; bà An chưa nhận thư. Dọn kho mở lối qua sân hàng xóm, đưa bà khỏi nhà có tường nứt tới mái hiên; cha ở lại theo thỏa thuận."
+    },
+    {
+      "moc": "Lượt C, sáng tới 11:40, chương 6–10",
+      "suKien": "Báo ba nhà, mở cổng vườn tránh đường nứt, kiểm dốc tới trường. Cha hỗ trợ tại điểm chờ; bà An nói người gửi là con trai và chưa nhận. Tần không có vành thay, giúp giữ ghế. Một lượt người tới gian trường sát cổng; Vân quay lấy chăn, kính còn phải hỏi, thư cuối nguyên niêm phong chưa giao."
+    }
+  ],
+  "quanHe": [
+    "Phạm Vân — Phạm Lâm: cha con; Vân phải học hỏi ý ông hôm nay thay vì ép theo ký ức mình mang về.",
+    "Phạm Vân — Đỗ Hạnh: đồng nghiệp; cùng tổ chức tuyến dựa vào điều kiểm được trong ngày.",
+    "Phạm Vân — Lê Tần: người giao việc sửa xe và thợ; lời nhờ phải tính cả công việc, dụng cụ của Tần.",
+    "Phạm Lâm — Nguyễn An: hàng xóm; ông tự nhận mang cơm và giúp bà di chuyển.",
+    "Phạm Vân — Nguyễn An: bưu tá và người nhận; xác định đúng người chưa thay thế việc bà tự nhận thư."
+  ],
+  "mucTieuChuong": 420,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Ba câu và một lối đi",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "tomTat": "Xác lập hao hụt dụng cụ và ba câu; mở một tuyến ngắn thật, nhận diện người nhận nhưng chưa giải hết thư cuối."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Những nhà ở dưới nước",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "tomTat": "Nối tuyến dưới dốc với điểm tập kết; tính người cần đỡ, đồ phải bỏ và thời gian quay lại."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Một người không thể có mặt khắp nơi",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "tomTat": "Phân việc có người nhận và đường báo tin; lần thử trả giá cho thói quen chữa cháy một mình."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Bản đồ đang đổi",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "tomTat": "Mưa và đất làm bản đồ cũ mất hiệu lực; có cách xác minh tại chỗ và dừng khi thiếu nguồn."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Ba câu không đủ cho mọi người",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "tomTat": "Lựa chọn điều giữ qua vòng lặp gây mất mát tin cậy; xây cách hỏi lại thay vì giả biết."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Những người muốn ở lại",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "tomTat": "Đối mặt quyền từ chối sơ tán; tạo lựa chọn có điều kiện thực, không cưỡng ép bằng lời tiên đoán."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Đường thư và đường sống",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "tomTat": "Gắn giao nhận với các lượt di chuyển; tháo dần hiểu sai về nội dung thư bằng nguồn thật."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Kho đồ không có sáng mới",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "tomTat": "Kiểm hao mòn tích lũy, mất phương án từng dùng; giảm số lần lặp thay vì đi tìm nguồn vô hạn."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Cha của hôm nay",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "tomTat": "Quan hệ cha con chịu thử thách khi lời chỉ đường không còn đúng; cha tự chọn việc vừa sức trong ngày."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Điểm không thể quay đầu",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "tomTat": "Chốt phần tuyến phải bỏ; phân biệt cứu được một việc với đảo được mọi hậu quả."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Lời hẹn của Tần",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "tomTat": "Chuẩn bị mất mát có nguồn và lựa chọn thật; Tần chết trong cửa sổ cuối arc, không dùng lượt sau làm lời hứa hồi sinh."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Giữ tang trong một ngày",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "tomTat": "Vân mang tang Tần vào quyết định; giới hạn người, đồ và trí nhớ được tính với chỗ trống không thể thay."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Chuyến giao không dự phòng",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "tomTat": "Hoàn thiện tuyến có điểm dừng và người tiếp; túi thư bắt đầu chịu hư hại cuối không phục hồi, không mở luật mới để thắng."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Cửa mở về ngày mai",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "tomTat": "Thực hiện tuyến giao và sơ tán khả thi; giao thư cuối đúng người và điều kiện đã thiết lập. Chương 420 bưu cục mở ngày mới không lặp, túi cháy không phục hồi; Vân và cha sống với di chứng, giữ tang Tần."
+    }
+  ],
+  "kyThuat": [],
+  "highlightTechniques": {
+    "fromChapter": 1,
+    "mode": "first-per-chapter"
+  },
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Ba câu và một lối đi",
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Người nhận ở cuối đường",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Ba câu để lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Chiếc bánh xe không quay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Lối sau bếp",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Đống củi chắn cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Vạch trắng trước vết nứt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Chỗ cha không ngồi đợi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Tên người gửi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Việc Tần không nhận",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Một lượt đã tới",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
