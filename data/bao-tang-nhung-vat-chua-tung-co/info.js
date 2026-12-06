@@ -145,6 +145,22 @@ export const STORY_INFO = {
     {
       "moc": "Trưa24–sáng26, chương 126–130",
       "suKien": "Ảnh cũ chưa đủ ghép/mốc ngày; đối kê cũ tại điểm xem, không mang về hay kết gây vệt. Chủ trả các công mới đúng phần; chuẩn bị và thử trống có sửa khoảng tay. Tấn chuyển thấp hũ sang đỡ mới tại kho chủ, Dư không nâng. Có mốc nhìn/ảnh sáng26, chưa kết bản chất vệt/chưa sửa hay giao kho."
+    },
+    {
+      "moc": "Ngày 27–sáng29, chương 131–135",
+      "suKien": "Đối ánh sáng hũ không kết biến đổi vệt. Chuẩn bị riêng bình, thử trống phải sửa đường thân cao. Tấn chuyển thấp bình sang tựa mới tại kho chủ; thêm vùng mép chân không đều chưa biết bản chất/thời điểm. Công mới được trả, công kiểm cũ còn; Dư chưa nâng gốm thật."
+    },
+    {
+      "moc": "Chiều29–sáng1 tháng tiếp sau, chương 136–140",
+      "suKien": "Chưa có mảnh rời để đối hay căn cứ chữa mép bình. Chắn ngoài được thử ở xưởng, sửa đường mở/cất; kho dọn lại lối người và đồ nhà có công riêng. Lắp chắn không chạm bình; chủ tự mở-dừng-làm lại và đóng được, trả xong công mới. Không kiểm soát khí hậu/niêm phong/nhận đủ sáu."
+    },
+    {
+      "moc": "Chiều1–chiều3 tháng tiếp sau, chương 141–145",
+      "suKien": "Bát được quan sát tại tựa, chủ dùng lối riêng tới từng món. Dư chỉ tiến bộ với bình thường, chưa nâng gốm thật; một việc xưởng mới được đối và trả vật đúng phần. Tấn nói còn muốn công sửa nhưng từ chối làm đẹp mép bình thiếu căn cứ. Ghế ở dấu hũ được đưa ra ngoài, chủ thực hành nghỉ rồi trở lại; công xem đường/quan sát sáng4 đã trả."
+    },
+    {
+      "moc": "Sáng4–sáng5 tháng tiếp sau, chương 146–150",
+      "suKien": "Đối vùng hũ cùng điều kiện trong giới hạn chưa kết ổn định toàn vật. Hạnh không có chuyến chờ, Liên chỉ nhận cập nhật chưa nhận vật. Dư giữ bản chụp hợp đồng đúng nguồn; Tấn đề nghị buổi đối công kiểm cũ/hợp đồng riêng chưa chốt giờ. Arc5 khép ba món ở kho chủ với tựa/đường người/chắn bình có người nhận; không chữa hoàn hảo/không kiểm đủ sáu/không chuyển kho."
     }
   ],
   "quanHe": [
@@ -1065,6 +1081,126 @@ export const STORY_INFO = {
         "soChuong": 130,
         "tieuDe": "Một góc được để nhìn",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Bóng của một đường mảnh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Chiếc bình cao hơn bàn tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Khoảng dành cho một thân cao",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Một vòng không đi hết",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Phần sau của chiếc bình",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Mép chưa có mảnh ghép",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Tấm chắn chạm vào vật thử",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Đường đi của người quét kho",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Chỗ cất mặt chắn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Người giữ tự mở",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Chiếc bát không phải bàn trống",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Bàn tay còn sợ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Một việc được trả đúng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Tiền của một bề mặt liền",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Chiếc ghế ở dấu đứng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Cùng một vùng sáng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Không giữ chỗ một chuyến xe",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Hồ sơ không mở cửa kho",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Bản chụp còn trang cuối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Một chỗ ở còn có người nhận",
+        "arc": "arc-05"
       }
     ]
   }
@@ -1074,4 +1210,4 @@ STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
