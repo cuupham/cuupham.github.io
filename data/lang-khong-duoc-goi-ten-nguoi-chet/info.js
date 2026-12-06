@@ -1851,6 +1851,36 @@ export const STORY_INFO = {
         "soChuong": 255,
         "tieuDe": "Ông không cần ghi phần ấy",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Phần giấy trắng trong túi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Nhận đúng một bữa được cho",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Để người mua thấy góc nhàu",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Tờ nháp chỉ dùng một mặt còn trắng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Điều cháu nghe lần này",
+        "arc": "arc-09"
       }
     ]
   }
