@@ -73,6 +73,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 4 sáng–trưa, chương 9–10",
       "suKien": "Tại cửa kho, Tấn dừng ký và không di chuyển vật; chỉ dẫn đổi nhãn và biên nhận để trống được đối với phiếu Hạnh; đội giữ chứng cứ từng phần, bắt đầu kế hoạch tìm lại bộ thật trước phiên bán dự kiến sau mười tám ngày."
+    },
+    {
+      "moc": "Ngày 4 chiều–ngày 5, chương 11–20",
+      "suKien": "Đối địa chỉ điểm xem trước; Dư hoàn ứng và dừng mẫu chưa nung. Buổi xem kho thấy sáu mặt trước, không nhấc hay nhận vật; thùng rỗng và nhãn rời cho biết đích dự kiến, chưa chứng minh chuyến đã đi. Tấn chưa nhận phí, từ chối xác nhận danh mục sai tên."
+    },
+    {
+      "moc": "Ngày 6–8, chương 21–30",
+      "suKien": "Tách chuyến đồ chuẩn bị khỏi bộ thật; Nam tự xác nhận nguồn phiếu, Liên xác nhận phần sổ nhận. Dư chỉ thấy hai lần mở thùng đồ dựng ở điểm xem; người làm công tự nói phần mình, chưa xác minh độc lập. Tên đội Hạnh được bỏ khỏi đợt tới; chưa trả công khảo sát, chưa thu hồi vật, chưa khóa danh mục bán. Bước sau hỏi từng buổi tiếp cận kho."
     }
   ],
   "quanHe": [
@@ -248,6 +256,126 @@ export const STORY_INFO = {
         "id": "chuong-10",
         "soChuong": 10,
         "tieuDe": "Phần mỗi người giữ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Danh mục chưa mở cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Khoảng trắng quanh một ảnh",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Cuộc hẹn có người đi cùng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Phong bì được đếm lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Đất không vào lò",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Cánh kính mở vào trong",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Bóng người ở mặt sau",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Vỏ thùng không kể hộ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Một cái bát được bỏ khỏi mép",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Phí cho một dòng đủ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Chuyến không có xe của chị",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Người nhận đặt bút xuống",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Tiếng máy in ngừng một lượt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Tên gọi không thay một vật",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Hai lịch trên cùng địa chỉ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-26",
+        "soChuong": 26,
+        "tieuDe": "Chiếc thùng mở giữa ban ngày",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-27",
+        "soChuong": 27,
+        "tieuDe": "Không mượn chữ của thầy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-28",
+        "soChuong": 28,
+        "tieuDe": "Người đứng ngoài giờ công",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-29",
+        "soChuong": 29,
+        "tieuDe": "Dòng bị gạch vẫn để đọc",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-30",
+        "soChuong": 30,
+        "tieuDe": "Chỗ trống trên giá",
         "arc": "arc-01"
       }
     ]
