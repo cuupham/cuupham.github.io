@@ -2353,5 +2353,42 @@ export const STORY_INFO = {
         "arc": "arc-11"
       }
     ]
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Giấy qua mùa nước",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Vệt nước chạy qua bóng bát",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Chưa được gấp vào túi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Vật bọc không mang lời hứa chống nước",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Tờ mua về chưa được khép lại",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Trước khi lấy gạo sáng hai mươi tám",
+        "arc": "arc-12"
+      }
+    ]
   }
 };
