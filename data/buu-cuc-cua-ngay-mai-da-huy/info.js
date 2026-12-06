@@ -594,6 +594,36 @@ export const STORY_INFO = {
         "soChuong": 65,
         "tieuDe": "Đường may được gọi từ phía dưới",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Chiếc ghế không còn để dành",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Tần không hẹn thêm buổi chiều",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Giọng mẹ ở dưới cổng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Hai người nghe, một người giữ lồng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Người được gọi đúng phần",
+        "arc": "arc-03"
       }
     ]
   }
