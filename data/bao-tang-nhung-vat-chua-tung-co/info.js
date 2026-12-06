@@ -1797,6 +1797,42 @@ export const STORY_INFO = {
         "arc": "arc-08"
       }
     ]
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Chi phí giữ nguyên",
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Khoảng lối người chủ muốn lấy lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Tiền cho một buổi chưa biết đáp án",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Chiếc ghế bị bỏ khỏi phép đo",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Phần công không tính lần nữa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Chọn buổi phải quay lại",
+        "arc": "arc-09"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1817,3 +1853,5 @@ STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
