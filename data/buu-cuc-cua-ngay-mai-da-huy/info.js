@@ -58,6 +58,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, sáng, chương 3–5",
       "suKien": "Để xe cho Tần sửa, báo ba nhà đổi lượt; bà An chưa nhận thư. Dọn kho mở lối qua sân hàng xóm, đưa bà khỏi nhà có tường nứt tới mái hiên; cha ở lại theo thỏa thuận."
+    },
+    {
+      "moc": "Lượt C, sáng tới 11:40, chương 6–10",
+      "suKien": "Báo ba nhà, mở cổng vườn tránh đường nứt, kiểm dốc tới trường. Cha hỗ trợ tại điểm chờ; bà An nói người gửi là con trai và chưa nhận. Tần không có vành thay, giúp giữ ghế. Một lượt người tới gian trường sát cổng; Vân quay lấy chăn, kính còn phải hỏi, thư cuối nguyên niêm phong chưa giao."
     }
   ],
   "quanHe": [
@@ -205,6 +209,36 @@ export const STORY_INFO = {
         "id": "chuong-5",
         "soChuong": 5,
         "tieuDe": "Đống củi chắn cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Vạch trắng trước vết nứt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Chỗ cha không ngồi đợi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Tên người gửi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Việc Tần không nhận",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Một lượt đã tới",
         "arc": "arc-01"
       }
     ]
