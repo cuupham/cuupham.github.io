@@ -169,6 +169,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng3–chiều4 tháng11 âm lịch, chương141–145",
       "suKien": "141 góp thật tới sáng4 từ phần còn công132, hỏi việc chưa thu.142 chiều3 nhận/lĩnh công ghi giấy buộc lượt gói vải đã chốt; sáng4 chương143 góp tới sáng6 từ công142, sửa tay áo hiện tại rồi hỏi việc không thu.144 làm lời dẫn mới đối nguồn cùng Bến, không sửa hai mặt/trải nghiệm;145 Bến xin nghe bản hai mặt, xem bản chép rồi trả. Gốc/bọc vẫn Bến; bản riêng Thêu, chưa người viết/ngày nhận/nguồn âm đêm1; chuyến huyện chưa ngày. Mốc sáng6 phải xử lý trước vượt."
+    },
+    {
+      "moc": "Sáng5–sáng7 tháng11 âm lịch, chương146–150",
+      "suKien": "146 làm buổi chia hàng/gói khô ở chợ, không nhận đoạn đội mưa, nhận công phần xong.147 Bến đồng ý kể giới hạn tờ giấy với Đào; Thêu kể phần hai mặt/nguồn nhận/âm127, không giao bản hay phần trải nghiệm.148 sáng6 góp tới sáng7 từ công146; hỏi giá đường hiện tại, tính hai chiều và bữa rồi chọn sáng7 đi huyện hỏi việc ban ngày, chưa hẹn có công hay về.149 so/gói bản riêng, gốc vẫn Bến, không hỏi lặp nguồn.150 trước đi góp thêm tới sáng8 từ phần còn công146, Bến nhận; đi huyện với túi nghề/bản riêng, chưa tới huyện/chưa thu. Arc05 khép bước đối giấy với điều nhớ, không xác nhận chữ mẹ/tiếng đêm1, không hồi tiếng/mặt; trách nhiệm chủ lễ chưa xóa."
     }
   ],
   "quanHe": [
@@ -928,7 +932,7 @@ export const STORY_INFO = {
   "tap5": {
     "id": "tap-5",
     "tenTap": "Tập 5 · Gian buồng của mẹ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-121",
@@ -1078,6 +1082,36 @@ export const STORY_INFO = {
         "id": "chuong-145",
         "soChuong": 145,
         "tieuDe": "Đọc cho dì nghe",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Phần hàng còn dưới mái",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Khoảng sân phải đi qua",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Hai chiều và một bữa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Không gói cả gian buồng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Tên ở trên bản chép",
         "arc": "arc-05"
       }
     ]
