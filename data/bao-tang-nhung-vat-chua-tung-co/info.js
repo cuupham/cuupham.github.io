@@ -2421,6 +2421,36 @@ export const STORY_INFO = {
         "soChuong": 335,
         "tieuDe": "Giờ có người nhận",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Tiền vào trước giờ đi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Cánh cửa lấy mất một chỗ đứng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Một người quay lại",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Không ký vào phần trong cửa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Kết quả có một ô bị gạch",
+        "arc": "arc-12"
       }
     ]
   }
