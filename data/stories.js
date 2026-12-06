@@ -26,7 +26,8 @@ export const STORIES = [
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
     "tap-1",
-    "tap-2"
+    "tap-2",
+    "tap-3"
   ],
   "trangChiTiet": "truyen/bao-tang-nhung-vat-chua-tung-co.html"
 },

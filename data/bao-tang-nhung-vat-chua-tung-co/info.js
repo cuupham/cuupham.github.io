@@ -97,6 +97,18 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 12, chương 46–50",
       "suKien": "Tấn/Hạnh không dự buổi kiểm mới. Dư đối chú thích ảnh tại quầy, thấy Kính trình chìa gọi dự phòng mở ngăn; chưa bày hai chìa cạnh nhau hay kiểm lịch sử sáng 6. Dư gửi sửa cách dẫn tên bảo tàng. Người làm công cho riêng Hạnh/Tấn nghe đoạn giữ chìa đã sửa, chưa cho dẫn tên tới chủ/quầy. Chưa đường vật thật, chưa danh mục cuối/thu hồi hay rút lô."
+    },
+    {
+      "moc": "Cuối ngày 12–trưa ngày 16, chương 51–60",
+      "suKien": "Dư sửa danh nghĩa mẫu trong lượt Liên giữ; chủ cho xem nguồn tự kê nhưng không có giờ độc lập. Dư thấy chủ mở tủ sáng 14, chưa nhấc/đáy/cùng bộ. Người làm công tự nói riêng với chủ quãng chiều 6 thấy tủ đã mở, giới hạn chuyển lời còn. Chủ báo ba dòng nhóm dự kiến đi, Dư rời trước chuyến; không độc quyền chìa hay đường vật đã chứng."
+    },
+    {
+      "moc": "Chiều ngày 16–sáng ngày 18, chương 61–65",
+      "suKien": "Dư thấy ba thùng tới điểm xem, chủ nhận nhóm ba món theo phần giấy bàn giao; chưa đường xe hay đối đủ vật. Nhìn ba dáng tại giá, đáy khuất; Dư tự khai việc mẫu nên không người xác nhận độc lập duy nhất. Hạnh khảo sát lối bằng thùng trống, chưa nhận chuyến/đầu trả sẵn."
+    },
+    {
+      "moc": "Chiều ngày 18–chiều ngày 19, chương 66–70",
+      "suKien": "Tấn tự khai hợp đồng với chủ, không ký ô độc lập; khảo sát kho chỉ dời giá trống/nền chưa sẵn. Hạnh nhận riêng công khảo sát mới tại điểm xem, công cũ và đầu trả còn. Buổi đối có quyền từng món, Tấn nâng hũ thấp trên bàn chuẩn bị, thấy phần vệt mảnh sát điểm tì chưa rõ bản chất/thời điểm rồi dừng; hũ giữ tạm trên kê tại điểm xem có người nhận, hai món còn trên giá, chưa xe/thu hồi/rút lô."
     }
   ],
   "quanHe": [
@@ -519,10 +531,137 @@ export const STORY_INFO = {
         "soChuong": 50,
         "tieuDe": "Chỗ để trống giữa hai buổi",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Một tên được bỏ khỏi dòng giới thiệu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Giờ không nằm trên mặt giấy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Chuyến xe không rẽ vào kho",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Cánh kính mở ra",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Người đứng ngoài cửa trong",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Chiếc khăn ở ngoài phòng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Khoản công không đổi thành lời hứa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Bản in dừng giữa tiếng máy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Ba chỗ trong danh sách dự kiến",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Các buổi đứng cạnh nhau",
+        "arc": "arc-02"
+      }
+    ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Đường về trước phiên bán",
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Những thùng tới sau bữa trưa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Nơi đặt xuống chưa phải nơi trả về",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Ngọn đèn sát chiếc miệng hũ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Người làm mẫu ngồi đúng tên mình",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Lối quay của một chiếc thùng rỗng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-66",
+        "soChuong": 66,
+        "tieuDe": "Thầy không đứng ở ô độc lập",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-67",
+        "soChuong": 67,
+        "tieuDe": "Nền kho sau chiếc giá trống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-68",
+        "soChuong": 68,
+        "tieuDe": "Tiền cho đúng buổi khảo sát",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-69",
+        "soChuong": 69,
+        "tieuDe": "Bàn thấp trước buổi nâng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-70",
+        "soChuong": 70,
+        "tieuDe": "Vệt mảnh dưới chân hũ",
+        "arc": "arc-03"
       }
     ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
