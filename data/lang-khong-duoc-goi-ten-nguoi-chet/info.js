@@ -189,6 +189,14 @@ export const STORY_INFO = {
     {
       "moc": "Sáng16–chiều17 tháng11 âm lịch, chương166–170",
       "suKien": "166 sáng16 góp từ công161 tới sáng17 trước bếp; hoàn thành/đối/lĩnh công ghi gói buổi sáng, bỏ lượt chiều, tự trả bữa; sau trưa Sản/khách tới nhà Bến.167 Bến tự nói đặt chỉ/không cảnh báo, Thêu tự nhận đọc khi đèn châm không đọc lại tên, Sản nhận cầm chìa/đòi đổi người giữ không nhận vai xướng; không đọc bản riêng/không bảo đảm ban ngày.168 lời khách nghe chợ chưa nguồn gốc/không chỉ tiền nhiệm; khách về, không giấy chung/không hẹn mở sách.169 sáng17 góp từ công166 tới sáng19; Đào chỉ nghe phần Thêu tự nói, không lời tha/không đồng ý, giữ tờ riêng, Tín vẫn cần chạm.170 chiều17 review chỉ tin tới Thêu: chưa nguồn lịch sử/giấy mẹ mới, không cơ chế hồi tiếng/mặt; không người kế nhiệm, ghế vẫn chưa dùng/sửa chưa thuê, carry nguyên. Arc06 partial trách nhiệm người có nguồn, lịch sử tiền nhiệm unknown; mốc ở sáng19 phải giải trước vượt."
+    },
+    {
+      "moc": "Sáng18–chiều20 tháng11 âm lịch, chương171–175",
+      "suKien": "171 nhận chép sổ hàng hai sáng18/19, dấu chưa rõ để chủ đối, lĩnh phần xong/ăn ngoài; góp thực nối sáng19 tới sáng21.172 khép sáng19/đã lĩnh/không việc nối; Bến tự chọn ngồi cửa, chưa hẹn trở lại lễ/không chỉ Sản làm người xướng.173 Thêu nghe một câu ở chợ và sửa trước hai người, người nói không chắc nguồn/nhận thêm lời, không gán khách168.174 Bến tự giới hạn nghe, nghe nỗi sợ sau bữa, không chăm đổi lời tha.175 Sản không phát bản riêng/không lời chung, chưa nguồn tiền nhiệm mới, không giao việc; cuối20 phải giải mốc sáng21 trước vượt."
+    },
+    {
+      "moc": "Sáng21–chiều24 tháng11 âm lịch, chương176–180",
+      "suKien": "176 góp từ công172 nối sáng21 tới sáng23 trước bếp; nhận/đối/lĩnh công cộng phần sổ đã rõ, khoản chưa rõ không nhập tổng, ăn ngoài; không việc nối.177 sáng22 giúp Đào mang một lượt nước theo lời nhờ; Tín đi chệch, Đào phải đặt vật/chạm vai, không hồi tiếng/không trẻ làm bù.178 sáng23 góp từ công176 nối tới sáng25; vá vật hiện dùng bằng vải Bến giao, không bọc mẹ/không sửa ghế, chiều hỏi việc chưa có.179 sáng24 xem lại tờ82/bọc riêng, không mở gốc/không nguồn lịch sử mới tới Thêu, chưa tin hồi tiếng/mặt; không hỏi Nhiêu lặp.180 chiều24 bữa hai người: Bến nhận ý muốn từng chỉ nhà khác nhưng chưa làm, không người tiền nhiệm được định/không kế nhiệm xướng; arc06 khép bước trách nhiệm có nguồn, lịch sử còn thiếu. Tap6 hoàn thành180, serial đang ra/target420, mốc sáng25 pending phải giải trước vượt, không việc nối/không trọ dài hạn."
     }
   ],
   "quanHe": [
@@ -1135,7 +1143,7 @@ export const STORY_INFO = {
   "tap6": {
     "id": "tap-6",
     "tenTap": "Tập 6 · Những chủ lễ trước",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-151",
@@ -1285,6 +1293,36 @@ export const STORY_INFO = {
         "id": "chuong-175",
         "soChuong": 175,
         "tieuDe": "Người giữ chìa phải tự lên tiếng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Không cộng phần chưa được nhận",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Một lượt nước phải có người chờ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Mảnh vải không nằm trong bọc mẹ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Chữ của người còn ở trước mặt",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Bữa cơm không cần người xướng",
         "arc": "arc-06"
       }
     ]
