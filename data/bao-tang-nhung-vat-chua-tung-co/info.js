@@ -161,6 +161,22 @@ export const STORY_INFO = {
     {
       "moc": "Sáng4–sáng5 tháng tiếp sau, chương 146–150",
       "suKien": "Đối vùng hũ cùng điều kiện trong giới hạn chưa kết ổn định toàn vật. Hạnh không có chuyến chờ, Liên chỉ nhận cập nhật chưa nhận vật. Dư giữ bản chụp hợp đồng đúng nguồn; Tấn đề nghị buổi đối công kiểm cũ/hợp đồng riêng chưa chốt giờ. Arc5 khép ba món ở kho chủ với tựa/đường người/chắn bình có người nhận; không chữa hoàn hảo/không kiểm đủ sáu/không chuyển kho."
+    },
+    {
+      "moc": "Sáng5–chiều6 tháng tiếp sau, chương 151–155",
+      "suKien": "Đối bản hợp đồng đầu ở bàn ngoài, chưa hoàn tất kiểm trọn/không gộp công mới. Tấn tự nhận mong công phục chế và chậm hỏi trước Kính. Chủ nhận lời về khả năng trong tin trả lời, chưa giấy chọn xưởng hay bảo hiểm. Hẹn sáng8 đối kê công thực làm."
+    },
+    {
+      "moc": "Ngày7–sáng8 tháng tiếp sau, chương 156–160",
+      "suKien": "Kê công loại tối tự chờ, đơn hũ thường được nhận/trả riêng. Tấn từ chối dự kiến trả tiền kèm xác nhận giải quyết xong mọi việc kiểm. Kính nhận xem bản giới hạn công, chưa chốt khoản/chưa trả/chưa thanh lý. Dư nhận lợi ích liên quan, không ký hộ phần ngoài mắt thấy."
+    },
+    {
+      "moc": "Chiều8–chiều10 tháng tiếp sau, chương 161–165",
+      "suKien": "Đối khoản công cũ giới hạn, bỏ xác nhận rộng của Dư, không ghi kiểm hồi cố. Hai bên ký nội dung trước; chiều10 Tấn kiểm tiền vào đúng khoản và xác nhận thực nhận. Phần còn khác/ nghĩa vụ hợp đồng chưa khép. Tấn chưa nhận phác can thiệp mép bình thiếu nguồn, không ứng/đặt sửa mới."
+    },
+    {
+      "moc": "Sáng11–chiều14 tháng tiếp sau, chương 166–170",
+      "suKien": "Mua vật liệu thường/đối tiền thừa từ khoản thực nhận. Chủ tự nhận lời về khả năng, không giấy chọn/chi được đưa ra trong buổi. Tấn tự gửi bổ sung quan hệ và kỳ vọng với đoạn chủ cho dẫn; Liên nhận sáng13 theo nguồn người liên quan, chưa xác minh/nhận vật/tha trách nhiệm. Chiều14 hai người ký giữ phần chưa thống nhất và hẹn sáng16 đối đề nghị kết thúc nghĩa vụ, chưa thanh lý. Dư rời đúng giờ, không viết thay."
     }
   ],
   "quanHe": [
@@ -1297,6 +1313,36 @@ export const STORY_INFO = {
         "soChuong": 165,
         "tieuDe": "Tiền vào không làm mép bình lành",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Tiền thừa trả về bàn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Chủ nói bằng câu của chủ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Một lời không nhờ học trò gửi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Người nhận không đóng dấu tha",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Chiếc ghế phía người ký",
+        "arc": "arc-06"
       }
     ]
   }
@@ -1307,6 +1353,7 @@ STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+
 
 
 
