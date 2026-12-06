@@ -219,6 +219,36 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Tờ giấy ở ngoài bìa",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Tiền của người chép",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Dì đã nhìn thấy gì",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Quãng đường không có tiếng gọi",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Không lấy tiền giỗ trả thay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Bữa cơm không trả công ghe",
+        "arc": "arc-01"
       }
     ]
   }
