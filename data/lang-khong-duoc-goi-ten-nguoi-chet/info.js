@@ -185,6 +185,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng13–chiều15 tháng11 âm lịch, chương161–165",
       "suKien": "161 góp thực từ công156 tới sáng14; nhận/đối/lĩnh công ghi gói vải hữu hạn, tự trả bữa.162 sáng14 góp từ công161 tới sáng16; Bến chọn chịu giá hai lượt/chờ xem ghế, chưa giá sửa.163 khách hỏi bảo đảm đọc ban ngày; Bến/Thêu không nhận bảo đảm, khách đề nghị nghe phần ba người.164 sáng15 chở ghế đi/về nguyên, trả đủ đường; thợ chưa tháo, báo cần giữ vật/công mới, Bến chưa thuê sửa, ghế vẫn riêng. Bến/Sản/khách nhận buổi sau trưa16 tại nhà Bến, không mang phả/bản riêng.165 Thêu chọn tự nhận lượt đọc, không đọc lại tên; Đào được báo nhưng chưa nhận tới/không đồng ý thay giấy nhà. Mốc ở sáng16 phải giải trước vượt, không công mới từ162–165."
+    },
+    {
+      "moc": "Sáng16–chiều17 tháng11 âm lịch, chương166–170",
+      "suKien": "166 sáng16 góp từ công161 tới sáng17 trước bếp; hoàn thành/đối/lĩnh công ghi gói buổi sáng, bỏ lượt chiều, tự trả bữa; sau trưa Sản/khách tới nhà Bến.167 Bến tự nói đặt chỉ/không cảnh báo, Thêu tự nhận đọc khi đèn châm không đọc lại tên, Sản nhận cầm chìa/đòi đổi người giữ không nhận vai xướng; không đọc bản riêng/không bảo đảm ban ngày.168 lời khách nghe chợ chưa nguồn gốc/không chỉ tiền nhiệm; khách về, không giấy chung/không hẹn mở sách.169 sáng17 góp từ công166 tới sáng19; Đào chỉ nghe phần Thêu tự nói, không lời tha/không đồng ý, giữ tờ riêng, Tín vẫn cần chạm.170 chiều17 review chỉ tin tới Thêu: chưa nguồn lịch sử/giấy mẹ mới, không cơ chế hồi tiếng/mặt; không người kế nhiệm, ghế vẫn chưa dùng/sửa chưa thuê, carry nguyên. Arc06 partial trách nhiệm người có nguồn, lịch sử tiền nhiệm unknown; mốc ở sáng19 phải giải trước vượt."
     }
   ],
   "quanHe": [
@@ -1221,6 +1225,36 @@ export const STORY_INFO = {
         "id": "chuong-165",
         "soChuong": 165,
         "tieuDe": "Không kê bàn như một buổi lễ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Buổi công trước giờ đã hẹn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Ba người không nói cùng một lời",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Câu nghe lại chưa có người nói",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Chị không cần tới để nghe hộ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Chỗ không lấp bằng một cái tên",
         "arc": "arc-06"
       }
     ]
