@@ -82,6 +82,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 61–70",
       "suKien": "Mưa tạt hiên làm dịch ghế; Vân nhận quá nhiều việc, để cha đứng chờ rồi tự ngồi nền, phải nhờ trả chỗ ngồi. Học nhận/trả từng lượt, cha tự nhường ghế ngắn theo ý mình. Khách may tới sân, bà áo nâu tự đối chiếu áo và báo còn đường nách dở, chưa giao/chưa nhận công. Mẹ người vợ nghe Hạnh chuyển lời ở quầy rồi tới sân với khách may, gặp con gái/con rể qua khoảng dốc dừng; rời sân hướng quầy chưa xác nhận tới. Thư mẹ chưa nhận theo lời bà. Nháp cho con bà An chưa gửi, thư cuối kín khô, ba câu C không đổi."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 71–90",
+      "suKien": "Ch71–90 chia bữa theo lượt giữ lồng; chủ sân gạt nước đọng bạt nhưng không mở thùng; khách may chuyển mảnh ngắn bà An tới tay Hạnh và mang lời xác nhận về, chưa tới con. Mẹ người vợ đã nhận thư mình tại quầy theo khách chứng kiến, vị trí sau lúc khách rời unknown. Khách chọn lấy áo dở khi có cách trao, chưa giao. Mái gian dột buộc dời lồng và trả bằng chỗ nghỉ; Vân không bỏ cha giữa lượt rửa tay khi có tiếng gọi khác, bàn gọi Tần xử lý từng phần. Chủ sân/khách/người nghe bàn đều kết lượt rõ, không có tuyến mở/người trực vô hạn; thư cuối kín, ba câu C không đổi."
     }
   ],
   "quanHe": [
