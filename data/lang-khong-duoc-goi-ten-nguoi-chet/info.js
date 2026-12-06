@@ -82,7 +82,7 @@ export const STORY_INFO = {
     },
     {
       "moc": "Ngày 19–21, chương 11–15",
-      "suKien": "Sáng19 Thêu ghé Nhiêu đúng hẹn, bà chưa nhớ lại mặt Cự; Đào nhận viền khăn có công riêng. Chuông trả sáng20. Ngày20 đối phả thấy hai chữ làm giỗ, chưa đọc phần khuất; ch21 Sản đưa sổ cũ có tiền cơm chưa đủ ngày và tên để trừ công. Dì chỉ xác nhận lời dặn miệng, không chắc thứ tự cũ; Thêu đi trả phòng trọ chiều21."
+      "suKien": "Sáng19 Thêu ghé Nhiêu đúng hẹn, bà chưa nhớ lại mặt Cự; Đào nhận viền khăn có công riêng. Chuông trả sáng20. Ngày20 đối phả thấy hai chữ làm giỗ, chưa đọc phần khuất; Ngày21 Sản đưa sổ cũ có tiền cơm chưa đủ ngày và tên để trừ công. Dì chỉ xác nhận lời dặn miệng, không chắc thứ tự cũ; Thêu đi trả phòng trọ chiều21."
     },
     {
       "moc": "Chiều21 đến ngày24, chương 16–20",
