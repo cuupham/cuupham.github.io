@@ -269,6 +269,22 @@ export const STORY_INFO = {
     {
       "moc": "Chương 276–280, chiều5–tối6 tháng hiện hành âm lịch",
       "suKien": "276 chiều–tối5 Thêu tự vẽ bát/bóng theo hiện tại trên tờ nhàu nghề, ghi nguồn hiện tại, không bản trải nghiệm/bản hai mặt hay ký ức hồi; không phát.277 sáng6 Đào/Tín trực tiếp vẫn mất tiếng, Tín chọn gấp vải không lấy đường tay mẹ làm mẫu bắt buộc, không mới vật/tiền/giấy giao.278 trưa6 Thêu xin ngủ một khoảng, nhờ gọi khi dì dậy rồi nhận dì gọi khi thuận, không buộc dì ngủ theo, Bến nhận phần ấy, nguồn lời gọi trực tiếp Bến nhận chỉ cho hiện tại, không thử âm đêm1/không cơ chế hay mất mới.279 chiều6 Thêu bỏ ý cắt nếp nhàu để hình đẹp, giữ hình hiện tại chưa trọn theo bóng đổi, giấy nhàu vẫn nguyên tờ/bản ở Thêu, Bến không nhận vẽ thành giữ được người.280 tối6 rà nguồn riêng sau sinh hoạt, hình bát không chứng tuổi thơ/không bản phát, không mở gốc/phả/hòm/bọc/không sửa214/250/260/270. Tờ82 đúng CHIỀU17/8, chưa nguồn hai họ/ba chuyến/ngày chết/bến/nét dẫn/người viết/chủ bàn tay/giọng mẹ/người giao trước tới Thêu, Nhiêu chưa tin hồi mặt; review290 hoặc nguồn thật không triệu hỏi. Tiền275 đã góp tới SÁNG7 pending, phải xử lý281 trước bếp; tờ sạch268 đã giao275, tờ nhàu có hình276/ghi hiện tại279, phần cạnh bút còn, không kho phục hồi. Arc10 chưa khép300, tap10 DANG_RA/serial DANG_RA/target420/ending420 nguyên."
+    },
+    {
+      "moc": "Chương 281–285",
+      "suKien": "281 trước bếp sáng7 góp phần còn công275 tới SÁNG8, hỏi được ý định đọc thư sáng8 chưa công.282 trước bếp8 nhận thiếu đúng bữa sáng/phần ở chờ tính, đọc đúng mặt thư mở/chữ quện để hở/lĩnh công, ăn ngoài, về trước trưa trả bữa sáng và góp gồm ở sáng8 tới SÁNG11.283 hỏi việc không thu/giữ bữa đã góp, đặt túi để lối chân trái trống.284 sáng10 Đào nhận phần sửa áo khách, chốt giá/giao sau trưa cùng ngày, CHƯA nguồn giao/lĩnh tới Thêu; Tín trực tiếp vẫn mất tiếng.285 chiều10 chia món nêm theo khẩu vị hiện tại, không hồi ký ức; Bến nhận cho thiếu đúng bữa sáng11, phần ở chờ tính khi về trước trưa. Chưa công mới sau282/không giấy mua bù/target420 nguyên."
+    },
+    {
+      "moc": "Chương 286–290",
+      "suKien": "286 trước bếp11 dùng bữa sáng được nhận cho thiếu ở285, ở chờ tính; đọc tờ kê giá với hai nét giữ chưa xác định ngày sửa, chủ tự nhận giá hiện tại/lĩnh đủ/ăn ngoài, về trước trưa trả bữa sáng và góp gồm ở sáng11 tới SÁNG14, còn ít riêng chưa đủ ngày kế.287 chiều11 dời áo phơi/lau lối, áo vá248 nguyên/chưa khô ngay, hình không đổi.288 sáng12 Thêu chờ mắt Đào/Tín, không hiểu hết hình nếp, mẹ con vẫn mất tiếng; chưa tin giao áo284.289 chiều12 Nhiêu tự thử câu mới/giấy bà giữ, không hồi mặt/bài cũ.290 tối12 review riêng sau sinh hoạt, không nguồn lịch sử mới tới Thêu/không mở hòm/bọc/gốc/phả/không sửa214 hay các ghi nguồn250/260/270; tờ82 CHIỀU17/8. Tiền tới SÁNG14 pending, review300 hoặc nguồn thật; arc10 partial."
+    },
+    {
+      "moc": "Chương 291–295",
+      "suKien": "291 sáng13 chép nhãn trên giấy chủ, sửa tờ nhòe bằng giấy chủ thêm/đối/lĩnh đủ, không phần tăng chưa chốt; ăn ngoài, tiền dành đủ nối14–17.292 chiều13 góp thật từ công291+phần lẻ nối tới SÁNG17; Bến mời Nhiêu uống nước sau trưa14, bà nhận buổi ngắn không bữa/không giấy.293 Nhiêu tới sau trưa14/rời đúng việc riêng, không lịch sử mới hay hình phát.294 sáng15 hỏi muốn nghe tuổi nhỏ rồi dừng vì chưa câu cụ thể, Bến không kể nguồn mới/không mở bọc, áo248 còn cấn/chưa tháo.295 sáng16 hỏi giá/mua đúng một tờ sạch bằng tiền riêng còn sau góp/không kho bù; về ăn phần đã góp, chưa viết tờ mới/nháp, chưa công sau291. Mốc SÁNG17 phải tính trước bếp; arc10 còn khép300/target420 nguyên."
+    },
+    {
+      "moc": "Chương 296–300",
+      "suKien": "296 chiều16 ghi đúng một câu ý muốn hỏi hiện tại trên khoảng nháp nghề259+268, không nguồn tuổi nhỏ/dì kể; tờ sạch295 vẫn chưa chữ.297 TRƯỚC bếp SÁNG17 Bến/Thêu đối lượng bữa hiện có, bà mời ăn ở đúng ngày17 kể cả ngủ đêm17 tới TRƯỚC SÁNG18, không nợ/không công nhà trừ/không đổi tha; tiền riêng còn chưa đủ góp, chưa nhận18.298 sáng17 Đào trực tiếp tự viết báo áo284 đã giao đúng buổi/lĩnh đủ (Thêu chỉ biết lời báo, không chứng cảnh giao); mẹ con trực tiếp vẫn mất tiếng, từ chối Thêu chép câu hôm nay/không giao giấy, hình Tín chưa được hiểu hết.299 chiều17 Bến được chọn lúc nghe/từ chối giữ tay, áo248 chưa tháo.300 tối17 review riêng/không nguồn lịch sử mới tới Thêu/không mở gốc-phả-hòm-bọc/không gọi thử/không sửa214 hay nguồn250/260/270, tờ82 CHIỀU17/8; review310 hoặc nguồn thật. Arc10 khép bước giấy giữ hiện tại không trả tuổi thơ/không bắt người sống làm mẫu; tap10 HOAN_THANH271–300, serial DANG_RA/ending420 nguyên. Mốc SÁNG18 pending phải giải301 trước bếp; chưa công mới sau291, không ở vô hạn."
     }
   ],
   "quanHe": [
@@ -1963,7 +1979,7 @@ export const STORY_INFO = {
   "tap10": {
     "id": "tap-10",
     "tenTap": "Tập 10 · Chỗ trống trong tuổi thơ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-271",
@@ -2023,6 +2039,126 @@ export const STORY_INFO = {
         "id": "chuong-280",
         "soChuong": 280,
         "tieuDe": "Một hình không trả lại tuổi thơ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-281",
+        "soChuong": 281,
+        "tieuDe": "Phần sáng ở trong tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-282",
+        "soChuong": 282,
+        "tieuDe": "Đọc mặt thư được mở",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-283",
+        "soChuong": 283,
+        "tieuDe": "Đặt túi xuống khi về",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-284",
+        "soChuong": 284,
+        "tieuDe": "Đường áo ở phía người mặc",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-285",
+        "soChuong": 285,
+        "tieuDe": "Món mặn không có người làm chứng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-286",
+        "soChuong": 286,
+        "tieuDe": "Chữ giá không thay món hàng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-287",
+        "soChuong": 287,
+        "tieuDe": "Chỗ phơi không cần giữ bóng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-288",
+        "soChuong": 288,
+        "tieuDe": "Em quay mặt lại mới thấy",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-289",
+        "soChuong": 289,
+        "tieuDe": "Câu bà muốn nghe lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-290",
+        "soChuong": 290,
+        "tieuDe": "Gấp phần đang biết lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-291",
+        "soChuong": 291,
+        "tieuDe": "Nhãn nằm trên gói đã đối",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-292",
+        "soChuong": 292,
+        "tieuDe": "Lời mời có giờ về",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-293",
+        "soChuong": 293,
+        "tieuDe": "Khách uống nước rồi về",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-294",
+        "soChuong": 294,
+        "tieuDe": "Hỏi dì thích điều nào",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-295",
+        "soChuong": 295,
+        "tieuDe": "Một tờ chưa được dùng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Câu vừa một khoảng nháp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Một ngày được mời ở lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Chị không cần câu ấy",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Không đọc câu thay lời hỏi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Chỗ ngồi không nằm trong hình",
         "arc": "arc-10"
       }
     ]
