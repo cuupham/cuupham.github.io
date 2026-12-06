@@ -107,6 +107,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày16–20 tháng chín âm lịch, chương51–55",
       "suKien": "Nhiêu giữ bản cơm, không xóa bữa ăn và không nhận trừ công. Ngày17 Thêu xin ở thêm tới20, ngày20 gia hạn tới23, góp theo phần còn có và báo lịch, chưa thuê dài hạn/chưa việc nối. Sản gặp người giao sổ ngày18; ngày19 cùng Đào/Thêu/Tín đối trực tiếp: người ấy nhận cuốn và việc gom từ chỗ cất đồ từ đường, không biết người ghi/người đặt sổ, không chứng kiến trả công, không nhớ lời trừ công; không xác định nguồn đầu. Ngày20 trước người tới nghe, Đào không nhận cơm là trừ ba chuyến/không nhận họ phả/không bắt Sản trả thay; Sản giữ chưa rõ trả và nói công bếp ngày7 là công mới. Không thêm nguồn ngày chết/người thuê; mất tiếng/mặt quên/nợ thuê còn, phả không mở."
+    },
+    {
+      "moc": "Ngày21–25 tháng chín âm lịch, chương56–60",
+      "suKien": "Ngày21 Thêu đi huyện về trong ngày, chép phần kê đồ được trả, trừ ăn/đường, không nhận phần thêm/chưa công nối. Ngày22 Nhiêu mang thức ăn/ăn cùng nhà Đào, không thành khoản đối trừ; bà xác nhận chưa nhớ mặt Cự. Ngày23 Thêu gia hạn tới sáng26; Đào giữ bàn cho áo, giấy được cất. Ngày24 Đào/Thêu/Tín thử đường bến, bậc ướt/ghế chỗ ngoài cập kênh, chọn chỗ chắc nhưng khuất, không dò cọc/qua sông; chỉ đối câu vị trí trong bản đầy đủ ở nhà. Ngày25 Nhiêu nhận sáng26 đi sau ăn trước giờ so vải, chỉ khoảng đã thấy từ bờ, nước khác thì dừng; hai câu vị trí/hướng rời không mở phần dưới cót. Bản cơm không xóa người đã ăn/không trừ ba chuyến. Dì chưa nguồn mới lời dặn/người giao chìa, không đồng nhất người giao sổ; trách nhiệm giấu nguy cơ còn. Mất tiếng/mặt quên/nợ thuê/công ghe chưa giải, phả không mở, Thêu phải tính chỗ ở sáng26 trước khi đi bến."
     }
   ],
   "quanHe": [
@@ -305,7 +309,7 @@ export const STORY_INFO = {
   "tap2": {
     "id": "tap-2",
     "tenTap": "Tập 2 · Những bữa giỗ vay",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-31",
@@ -455,6 +459,36 @@ export const STORY_INFO = {
         "id": "chuong-55",
         "soChuong": 55,
         "tieuDe": "Không lấy bữa cơm làm dấu trả",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Công chép trong một ngày",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Bát đưa tới không kèm tờ giấy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Mặt bàn cần được trả",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Bậc không còn khô",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Phần cơm của người đã đi",
         "arc": "arc-02"
       }
     ]
