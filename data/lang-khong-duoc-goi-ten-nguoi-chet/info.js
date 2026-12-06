@@ -137,6 +137,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều14–trưa17 tháng10 âm lịch, chương96–100",
       "suKien": "Người phụ nữ nghe ở sân94 tự xưng Lành96, tự đến chứ chưa đại diện mẹ. Ch97 tra mục lục thấy hai chỗ gần giống tên chị tự viết, chưa xác định dòng cha; Sản ký nhận câu có trong sách trước đó chưa đối đủ, Lành mang bản ấy về. Mảnh tên Lành giữ, Sản chỉ giữ mô tả vị trí cần kiểm. Ch98 sáng16 Thêu góp thực tới sáng17, hỏi/gửi hòm ở Bến, nhận phần tiền đường dì tự cho hữu hạn; chưa nhận việc huyện hay hẹn về. Ch99 Lành tự giữ ba dòng hỏi, mẹ không muốn Sản tới/không cho dùng lời. Ch100 trưa17 Thêu đã đi huyện từ sáng chưa tin; Lành tự đối hai bản yêu cầu, sửa thay mặt nhà và hiểu lầm từ bỏ cha, ký dưới lời mình. Sản giữ bản giới hạn riêng ngoài bao, Lành giữ cả bản tự nhận97 lẫn bản yêu cầu100; chưa xóa/đổi phả, chưa xác định nhánh cha hay tên/nghề/giấy mẹ. Mất tiếng và khoảng quên không hồi; bến/chìa không nguồn mới."
+    },
+    {
+      "moc": "Trưa17–chiều21 tháng10 âm lịch, chương101–110",
+      "suKien": "Thêu nhận/hoàn thành một phần kê đồ trên huyện, trả ăn/trọ đêm17, sáng18 không việc nối/chiều18 về. Góp ở Bến từng mốc tới sáng22, hòm giữ nguyên/lối chân trái trống. Đào tự mua lượng sợi hữu hạn, Tín tự vá túi; mất tiếng còn. Lành tự theo dấu dẫn rõ tới lá có chữ góp giỗ105, chưa xác định người; nét dẫn thứ hai chưa đọc. Mẹ không giao lời/giấy106; Đào giữ riêng bản nhà khi Lành tới hỏi108. Sản tách khoản góp giỗ hiện tại khỏi nhận họ107. Thêu/Sản109 và Lành110 thấy đường ngang phần góp giỗ dừng trước cột bên cạnh, bản vị trí lược tên/giữ khoảng cách, chưa chứng nhánh ghép hay nhận cha; bản yêu cầu100 vẫn nguyên, không hẹn lặp vô hạn. Bến/chìa/bến ghe không nguồn mới; không suy hồi mặt hay trả tiếng, chưa mở phần bồi từng dừng."
     }
   ],
   "quanHe": [
@@ -799,6 +803,36 @@ export const STORY_INFO = {
         "id": "chuong-105",
         "soChuong": 105,
         "tieuDe": "Dòng dẫn tới một việc giỗ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Mẹ không phải phần còn thiếu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Khoản tiền đặt nhầm cột",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Đi hết tới ngưỡng cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Đường kẻ không đi qua",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Một buổi không phải chọn cha",
         "arc": "arc-04"
       }
     ]
