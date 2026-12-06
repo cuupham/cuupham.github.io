@@ -21,7 +21,7 @@ export const CHUONG = {
     "Sau cuộc gọi, Dư soạn đoạn chuyển bằng hai giọng rõ ràng: yêu cầu của Hạnh được chị cho dẫn, và phần anh chưa nhận việc. Anh gửi chị đọc lại trước. Chị sửa một chữ từ “kiểm đường” sang “khảo sát đường hiện tại”, rồi cho chuyển đúng đoạn đã sửa.",
     "Kính gọi khi đọc xong. Ông hỏi vì sao phải trả một người chỉ đi xem trong khi bảo tàng có người mở cửa. Dư trả lời phần Hạnh làm là xem đường theo việc chủ đề nghị; người mở cửa không tự nhận thay kết quả khảo sát đó. Anh chưa có mức tiền để mặc cả hay giảm thay chị.",
     "“Vậy tôi hỏi trực tiếp cô ấy.”",
-    "“Vâng. Chị đồng ý nhận trao đổi việc mới, em gửi đầu liên hệ chị đã cho dùng.”",
+    "“Vâng. Chị ấy đồng ý nhận trao đổi việc mới, tôi gửi đầu liên hệ chị ấy đã cho dùng.”",
     "Anh hỏi Hạnh trước khi chuyển đầu liên hệ cho lượt này. Chị nhận, nhắc phần giá và giờ sẽ do chị nói với chủ. Dư gửi rồi rút khỏi cuộc thương lượng, không ngồi nghe để tự ghi mình làm chứng cho mọi câu hai người nói.",
     "Tới tối, anh mới báo Tấn rằng đầu liên hệ đã nối, chưa có việc được đặt cho anh. Ông hỏi anh đã ăn chưa. Dư nhận ra cả chiều mình chỉ uống nước, bèn sang lấy phần ăn thay vì mở lại giấy tìm một việc để đáng được hỏi han.",
     "“Không có xe chờ chứ?” Tấn hỏi.",

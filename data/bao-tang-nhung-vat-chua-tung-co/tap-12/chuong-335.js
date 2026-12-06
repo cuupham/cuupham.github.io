@@ -17,7 +17,7 @@ export const CHUONG = {
     "Khoảng im kéo dài. Kính rồi tự đọc phần sẽ gửi: xin một buổi chỉ người xem đường cùng Hạnh, không đưa gốm; ông nhận phần công khảo sát đã trao đổi khi buổi được chốt. Vật còn do ông giữ, chưa có đề nghị chuyển tới xưởng. Dư xin ông bỏ câu đội đã sẵn sàng vì chưa ai nhận câu ấy.",
     "Chủ bỏ, tự gửi. Tới trưa Liên trả phần của chị cho Kính rồi cho phép ông chuyển đúng trả lời tới Hạnh và Dư: một khoảng đầu giờ chiều ngày kế có thể dành để xem phần lối ngoài và cửa khu dự kiến, chưa vào khu lưu giữ, không xác nhận chỗ sẽ cấp. Chị sẽ có mặt trong phần ấy để chỉ đúng phạm vi.",
     "Dư nhận bản chuyển có cả câu giới hạn, không chỉ ảnh cắt phần giờ. Anh hỏi Liên xác nhận đó là lời chị được dẫn cho việc mới; chị nhận. Hạnh trực tiếp trả chủ rằng phạm vi ấy làm được cho một khảo sát bước đầu, nêu lại công và việc thanh toán trước khi giữ buổi.",
-    "“Anh có cần tôi đi ghi không?” Dư hỏi chị sau khi được nối trao đổi chung đúng phần này.",
+    "“Chị có cần em đi ghi không?” Dư hỏi chị sau khi được nối trao đổi chung đúng phần này.",
     "“Chị cần người ghi các chỗ mình thấy ở buổi ấy. Không kiểm vật. Công phần em phải nói với chủ trước.”",
     "Anh nêu phần mình có thể nhận: một buổi theo đúng giờ, ghi khảo sát hiện tại, không thao tác gốm hay xác nhận độc lập cả bộ. Kính nhận công riêng cho phần ấy cùng chi đường đã nói. Chưa có tiền vào, Dư chưa tự ghi thành đã thu hay tự lấy sinh hoạt bù trước.",
     "Hạnh nhắc chỉ giữ giờ sau khi đối khoản đã nhận. Kính nói sẽ trả sáng mai trước buổi và chấp nhận nếu chưa đối xong thì chưa đi. Câu hẹn không phải chứng từ, nhưng lần này nó có người nhận điều kiện dừng thay vì một hy vọng mọi người sẽ thông cảm khi đã tới cửa.",
