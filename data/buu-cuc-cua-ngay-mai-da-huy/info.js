@@ -70,6 +70,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, từ trưa sang chiều, chương 21–30",
       "suKien": "Bà An tự giới thiệu cháu gái ở trường; thư cuối chỉ xem lại địa chỉ rồi cất, chưa nhận. Nháp nhắn con nói thật tường bếp nứt chưa gửi. Dây ngắn cũ để buộc cửa lồng, bát/cơm bé rơi mất. Xe Vân chưa chạy, Tần giữ ghế một lượt. Nước qua chân ghế khiến hoãn chuyến; đặt ghế lại sau khi nước rút khỏi chỗ đặt chân và có người đón trên, một lượt lên được. Phần thư khác chuyển giữ về quầy; Vân giữ thư cuối, kìm mẻ, sổ. Tuyến ngắn có hai đầu nhận và điều kiện dừng, chưa có người trực ghế cả chiều; cha ở trường còn hỏi lại, ba câu C chưa đổi, không reset."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 31–50",
+      "suKien": "Phần gạo khô nhà nuôi gà lên trường và được dùng cho bữa ăn; xe chở gà còn nhà, bạt mượn che thùng Tần tại mái sân chịu thêm vết rách do đinh, chủ biết và chỉ cho che tạm. Người thợ may áo nâu tự đi từ nhà thấp lên trường với dép mượn một chiếc, sổ và áo khách; máy mượn còn nhà, cửa trước chỉ khép, số biên nhận nhòe chưa phục hồi. Cháu bà An giữ bản chép lời nhắn, chưa gửi; thư cuối vẫn kín. Bùn phủ dải đặt chân dưới ghế, Vân/chủ sân xác nhận hai phía, dừng lối dốc; Hạnh chưa nhận tin dừng mới, lời chờ mẹ người vợ chưa chuyển. Cha vẫn ở trường, không biết lặp; không reset, ba câu C không đổi."
     }
   ],
   "quanHe": [
@@ -370,7 +374,134 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Những nhà ở dưới nước",
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Bàn tay rời cửa lồng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Phần gạo nằm trên mặt bàn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Một tay còn trống",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Tiếng gọi từ lối hông",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Ngăn kéo không mang cả chiếc bàn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Chìa khóa đi theo người",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Đôi dép ở chân cổng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Bọc áo qua cửa gian",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Chữ nhòe ở mép biên nhận",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Bản nháp có người mang",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-41",
+        "soChuong": 41,
+        "tieuDe": "Mũi tên dừng ở quầy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-42",
+        "soChuong": 42,
+        "tieuDe": "Mùi sắt trong thùng nhỏ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-43",
+        "soChuong": 43,
+        "tieuDe": "Bạt của hai người",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-44",
+        "soChuong": 44,
+        "tieuDe": "Chiếc áo cũ trên thùng xe",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-45",
+        "soChuong": 45,
+        "tieuDe": "Một tiếng rách đủ nghe",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Cơm không về lại trong hộp",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Những đường chỉ không thay được chữ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Người chủ nhìn vết rách",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Dải gạch biến mất dưới bùn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Phần đường ở bên này cửa",
+        "arc": "arc-02"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
