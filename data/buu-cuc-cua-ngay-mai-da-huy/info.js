@@ -240,6 +240,36 @@ export const STORY_INFO = {
         "soChuong": 10,
         "tieuDe": "Một lượt đã tới",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Tấm khăn được trả",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Thùng vừa một người bê",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Lồng thứ hai",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Dòng không được gạch",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Một bữa ngồi cùng",
+        "arc": "arc-01"
       }
     ]
   }
