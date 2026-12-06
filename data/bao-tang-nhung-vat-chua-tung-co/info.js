@@ -581,8 +581,45 @@ export const STORY_INFO = {
         "arc": "arc-02"
       }
     ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Đường về trước phiên bán",
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Những thùng tới sau bữa trưa",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Nơi đặt xuống chưa phải nơi trả về",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Ngọn đèn sát chiếc miệng hũ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Người làm mẫu ngồi đúng tên mình",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Lối quay của một chiếc thùng rỗng",
+        "arc": "arc-03"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
