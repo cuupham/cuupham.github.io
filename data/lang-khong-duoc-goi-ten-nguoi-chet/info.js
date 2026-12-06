@@ -2388,6 +2388,36 @@ export const STORY_INFO = {
         "soChuong": 335,
         "tieuDe": "Trước khi lấy gạo sáng hai mươi tám",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Công chỉ đọc phần đang mở",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Một tờ sạch sau khi trả khoản sáng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Bản ở lại trong nhà Đào",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Chỗ khô chưa nói được phần trong",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Hai việc giữ không thay được nhau",
+        "arc": "arc-12"
       }
     ]
   }
