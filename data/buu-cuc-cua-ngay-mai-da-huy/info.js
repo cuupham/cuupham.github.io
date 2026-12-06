@@ -886,6 +886,36 @@ export const STORY_INFO = {
         "soChuong": 110,
         "tieuDe": "Ở đầu đường còn nhìn được",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Bàn tay rời nan cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Đường chỉ của chiếc áo đang mặc",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Nút buộc phải chịu một lần thúc",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Một người được phép chưa giúp lại",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Giọt rơi lên trang đang mở",
+        "arc": "arc-04"
       }
     ]
   }
