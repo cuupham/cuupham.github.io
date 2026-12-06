@@ -1735,6 +1735,132 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Phần chữ được nhận cạnh hình",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Câu hỏi không mang theo bìa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Chỗ dành cho dòng chú thích",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Người gửi chưa thành người làm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Bữa ăn không cần mở máy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Phần đã tìm trong ngăn giấy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Phần việc khách không chọn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Không lấy hai hình làm một câu trả lời",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Người chủ tự giữ lời mình",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Không còn ghế chờ ở bàn khách",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Hình ở lại trong khung của nó",
+        "arc": "arc-08"
+      }
+    ]
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Chi phí giữ nguyên",
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Khoảng lối người chủ muốn lấy lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Tiền cho một buổi chưa biết đáp án",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Chiếc ghế bị bỏ khỏi phép đo",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Phần công không tính lần nữa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Chọn buổi phải quay lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Đường đi khi không ai nhường",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Căn phòng phải nhường chỗ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Khoản trả không mua lại buổi sáng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Người còn ngồi sau khi khách về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Cái giá của một lối để trống",
+        "arc": "arc-09"
       }
     ]
   }
@@ -1756,4 +1882,6 @@ STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
