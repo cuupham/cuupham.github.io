@@ -1180,6 +1180,36 @@ export const STORY_INFO = {
         "soChuong": 155,
         "tieuDe": "Của cải không nằm trên sơ đồ",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Bàn tay chưa rửa",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Sức nặng ở người nhận",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Nước không phải để uống",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Người ngồi cạnh cửa không ngủ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Ghế trống không giữ được một lượt",
+        "arc": "arc-06"
       }
     ]
   }
