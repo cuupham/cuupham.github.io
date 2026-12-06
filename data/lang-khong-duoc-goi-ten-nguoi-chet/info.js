@@ -2170,7 +2170,7 @@ export const STORY_INFO = {
   "tap11": {
     "id": "tap-11",
     "tenTap": "Tập 11 · Những nhà không dự giỗ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-301",
@@ -2291,6 +2291,133 @@ export const STORY_INFO = {
         "soChuong": 320,
         "tieuDe": "Phần khép lại trên nháp hiện tại",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-321",
+        "soChuong": 321,
+        "tieuDe": "Bữa sáng được hỏi trước",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-322",
+        "soChuong": 322,
+        "tieuDe": "Những dòng nằm bên dây buộc",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-323",
+        "soChuong": 323,
+        "tieuDe": "Chỗ ngủ tới sáng hai mươi tám",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-324",
+        "soChuong": 324,
+        "tieuDe": "Ra chợ bằng lối của mình",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-325",
+        "soChuong": 325,
+        "tieuDe": "Người được mời uống chén nước",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-326",
+        "soChuong": 326,
+        "tieuDe": "Hai chỗ ngồi không cùng bóng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-327",
+        "soChuong": 327,
+        "tieuDe": "Tờ nháp thôi nằm trong lối tay",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-328",
+        "soChuong": 328,
+        "tieuDe": "Chiếc áo chọn để ra cửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-329",
+        "soChuong": 329,
+        "tieuDe": "Nếp vải không phải lượt công",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-330",
+        "soChuong": 330,
+        "tieuDe": "Không giữ sẵn một chỗ cho lượt cũ",
+        "arc": "arc-11"
+      }
+    ]
+  },
+  "tap12": {
+    "id": "tap-12",
+    "tenTap": "Tập 12 · Giấy qua mùa nước",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-331",
+        "soChuong": 331,
+        "tieuDe": "Vệt nước chạy qua bóng bát",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-332",
+        "soChuong": 332,
+        "tieuDe": "Chưa được gấp vào túi",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-333",
+        "soChuong": 333,
+        "tieuDe": "Vật bọc không mang lời hứa chống nước",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-334",
+        "soChuong": 334,
+        "tieuDe": "Tờ mua về chưa được khép lại",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-335",
+        "soChuong": 335,
+        "tieuDe": "Trước khi lấy gạo sáng hai mươi tám",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-336",
+        "soChuong": 336,
+        "tieuDe": "Công chỉ đọc phần đang mở",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-337",
+        "soChuong": 337,
+        "tieuDe": "Một tờ sạch sau khi trả khoản sáng",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-338",
+        "soChuong": 338,
+        "tieuDe": "Bản ở lại trong nhà Đào",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-339",
+        "soChuong": 339,
+        "tieuDe": "Chỗ khô chưa nói được phần trong",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-340",
+        "soChuong": 340,
+        "tieuDe": "Hai việc giữ không thay được nhau",
+        "arc": "arc-12"
       }
     ]
   }
