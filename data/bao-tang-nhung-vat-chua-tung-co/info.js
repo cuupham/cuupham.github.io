@@ -1999,6 +1999,132 @@ export const STORY_INFO = {
         "arc": "arc-09"
       }
     ]
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Bàn tay của thầy",
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Thanh gỗ còn giữ lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Tiếng bật ở bàn thấp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Ghế chờ không có việc để làm",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Phần bàn được để yên",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Cửa mở cho một lời từ chối",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Buổi hẹn đã có trên giấy",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Nửa buổi không chia đôi được",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Ấm nước còn ở trên bàn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Chữ in không nhìn hộ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Không lấy ngày mai làm thuốc",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-281",
+        "soChuong": 281,
+        "tieuDe": "Cạnh bát ở dưới ngón tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-282",
+        "soChuong": 282,
+        "tieuDe": "Chấm sẫm không thành vết nổi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-283",
+        "soChuong": 283,
+        "tieuDe": "Bậc cửa ngoài xưởng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-284",
+        "soChuong": 284,
+        "tieuDe": "Không mang công về bằng một cái gật",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-285",
+        "soChuong": 285,
+        "tieuDe": "Bàn tay không bị dẫn đi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-286",
+        "soChuong": 286,
+        "tieuDe": "Lời hẹn không phải ngày mở cửa",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-287",
+        "soChuong": 287,
+        "tieuDe": "Khoảng hở rất thấp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-288",
+        "soChuong": 288,
+        "tieuDe": "Nước nguội trên mặt bàn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-289",
+        "soChuong": 289,
+        "tieuDe": "Người nói bên cạnh mặt đỡ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-290",
+        "soChuong": 290,
+        "tieuDe": "Chiếc khăn được gấp để dùng",
+        "arc": "arc-10"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2021,3 +2147,5 @@ STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
