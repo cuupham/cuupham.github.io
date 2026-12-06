@@ -2448,6 +2448,36 @@ export const STORY_INFO = {
         "soChuong": 345,
         "tieuDe": "Một chỗ cho bàn tay đặt xuống",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Chỗ mắc ở mặt trong bao",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Tiền riêng ở quầy giấy",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Bàn còn phải để cho việc chưa xong",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Hai bản không nằm cùng một nếp",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Điều mắt thấy không nối tới trang khuất",
+        "arc": "arc-12"
       }
     ]
   }
