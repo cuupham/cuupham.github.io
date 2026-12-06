@@ -1821,6 +1821,36 @@ export const STORY_INFO = {
         "soChuong": 250,
         "tieuDe": "Phần không đọc thành lời chung",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Bữa sáng phải tính trước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Dòng chép lại không có công lần nữa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Câu muốn đặt sau lời nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Mặc thử trước khi mang áo về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Ông không cần ghi phần ấy",
+        "arc": "arc-09"
       }
     ]
   }
