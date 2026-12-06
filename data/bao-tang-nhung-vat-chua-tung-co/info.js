@@ -1343,18 +1343,49 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Chiếc ghế phía người ký",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Tờ nháp không sang tay",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Buổi hẹn có một câu bỏ đi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Nét mực ở cuối việc",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Lời mời sau khi đã dừng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Phần báo đi từ xưởng",
+        "arc": "arc-06"
       }
     ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+
+
+
+
+
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
-
-
-
-
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
