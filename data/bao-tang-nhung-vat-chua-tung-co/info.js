@@ -201,6 +201,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng30–hết lượt ngày1 tháng sau, chương 251–255",
       "suKien": "Xưởng đối giờ thật, Dư tập đường giẻ trên bàn trống không nâng gốm thật. Kính hỏi dùng khác/thuê ngồi chưa rõ nhiệm vụ, Dư không nhận. Ngày1 gọi lại sau khi hết động tác; không buổi mới. Hết lượt thêm, Kính báo chưa có người nhận giờ sau, thực dừng phần dùng mới; giữ giá ngoài/bố trí gốm cũ, không Dư trực thay/không khoản thu mới."
+    },
+    {
+      "moc": "Ngày2–hết5 tháng sau, chương 256–260",
+      "suKien": "Chủ tới xưởng, chưa có chỗ gửi giá được nhận nên giữ lựa chọn phòng ngoài và chịu phần dùng mất. Khách mới chưa giao vật chọn nơi khác vì xưởng chưa bảo đảm hạn; không khách cũ quay lại hay doanh thu có số. Hai thầy trò soạn phần lỗi riêng, Nam in hai bản tại xưởng; Dư trả khoản mới thực, không cấn nợ. Chủ báo đã bỏ phần dùng mới vì chưa người; không công giữ trọn/khảo sát mới."
     }
   ],
   "quanHe": [
@@ -1894,6 +1898,36 @@ export const STORY_INFO = {
         "id": "chuong-255",
         "soChuong": 255,
         "tieuDe": "Giờ cuối không nối sang ngày sau",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Chiếc giá chiếm phần phòng thật",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Câu hỏi trước khi để vật lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Không dùng tên thầy che phần mình",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Một bản in để ngay trong xưởng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Chỗ ngồi còn khi việc phải bỏ",
         "arc": "arc-09"
       }
     ]
