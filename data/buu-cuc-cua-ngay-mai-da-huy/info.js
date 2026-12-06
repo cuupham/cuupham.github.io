@@ -528,6 +528,36 @@ export const STORY_INFO = {
         "soChuong": 55,
         "tieuDe": "Bản nhắn được đọc cho người cần nghe",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-56",
+        "soChuong": 56,
+        "tieuDe": "Cánh gà đập vào khoảng chật",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-57",
+        "soChuong": 57,
+        "tieuDe": "Chiếc áo không mặc được cho ai ở đây",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-58",
+        "soChuong": 58,
+        "tieuDe": "Câu được giữ lại ở cổng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-59",
+        "soChuong": 59,
+        "tieuDe": "Người gọi giúp trước khi đứng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-60",
+        "soChuong": 60,
+        "tieuDe": "Những thứ không lên cùng người",
+        "arc": "arc-02"
       }
     ]
   }
