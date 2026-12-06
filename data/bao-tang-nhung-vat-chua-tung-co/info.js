@@ -157,6 +157,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều1–chiều3 tháng tiếp sau, chương 141–145",
       "suKien": "Bát được quan sát tại tựa, chủ dùng lối riêng tới từng món. Dư chỉ tiến bộ với bình thường, chưa nâng gốm thật; một việc xưởng mới được đối và trả vật đúng phần. Tấn nói còn muốn công sửa nhưng từ chối làm đẹp mép bình thiếu căn cứ. Ghế ở dấu hũ được đưa ra ngoài, chủ thực hành nghỉ rồi trở lại; công xem đường/quan sát sáng4 đã trả."
+    },
+    {
+      "moc": "Sáng4–sáng5 tháng tiếp sau, chương 146–150",
+      "suKien": "Đối vùng hũ cùng điều kiện trong giới hạn chưa kết ổn định toàn vật. Hạnh không có chuyến chờ, Liên chỉ nhận cập nhật chưa nhận vật. Dư giữ bản chụp hợp đồng đúng nguồn; Tấn đề nghị buổi đối công kiểm cũ/hợp đồng riêng chưa chốt giờ. Arc5 khép ba món ở kho chủ với tựa/đường người/chắn bình có người nhận; không chữa hoàn hảo/không kiểm đủ sáu/không chuyển kho."
     }
   ],
   "quanHe": [
@@ -1167,6 +1171,36 @@ export const STORY_INFO = {
         "soChuong": 145,
         "tieuDe": "Chiếc ghế ở dấu đứng",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Cùng một vùng sáng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Không giữ chỗ một chuyến xe",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Hồ sơ không mở cửa kho",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Bản chụp còn trang cuối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Một chỗ ở còn có người nhận",
+        "arc": "arc-05"
       }
     ]
   }
@@ -1176,4 +1210,4 @@ STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
