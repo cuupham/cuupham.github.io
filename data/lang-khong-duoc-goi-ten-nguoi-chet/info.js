@@ -630,6 +630,36 @@ export const STORY_INFO = {
         "soChuong": 80,
         "tieuDe": "Câu hỏi dì cho mang đi",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Khoảng sân trước giờ hẹn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Chìa đặt xuống cạnh muôi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Tờ kê chỉ đủ một buổi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Mặt bàn chiều mồng tám",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Sáng chín tính bằng phần còn",
+        "arc": "arc-03"
       }
     ]
   }
