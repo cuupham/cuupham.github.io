@@ -124,6 +124,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày1–3 tháng10 âm lịch, chương71–75",
       "suKien": "Sáng1 Thêu góp ăn thực, dọn hòm nhường chỗ làm và được ở tới sáng6. Hựu nhận đi cùng sáng2 không nhận công dẫn; dừng trước mép đất rỗng, chỉ phía nhìn hiện tại, không định vị bến/chuyến ghe xưa. Nhiêu chưa mốc thời gian/mặt Cự; ngăn chi tiết cây hôm nay thành ký ức gợi. Đào nhận công sửa phần viền áo từ Nhiêu, hẹn sáng4, đoạn mỏng chưa nhận. Ngày3 Đào dừng hỏi lặp hai nhân chứng, cả hai cho nói hai câu giới hạn với Sản, chưa đưa bản riêng. Bến ghé trông Tín hữu hạn chiều2, chân trái còn; nguồn lời dặn/mất tiếng/nợ/công ghe/phả chưa đổi."
+    },
+    {
+      "moc": "Trưa12–trưa14 tháng10 âm lịch, chương91–95",
+      "suKien": "Sản sửa bìa rời ghi nhầm đã nhận họ ngay trước Thêu; nhận đã coi giỗ chung liền với quan hệ phả. Chiều13 mở phần phả từng xem: mặt lộ không vệt nước/mốc mới nhìn thấy, không kiểm toàn cuốn; đường nối bị mép bồi che, không thấy chữ đủ xác định cha con ở phần đang nhìn, không tách thêm. Đào giữ bản mô tả, Sản giữ bản riêng. Sáng13 Thêu góp thực gia hạn tới sáng16, không đổi công nhà lấy đêm. Đào nhận/hoàn thành túi khâu hẹp trả chiều13. Sáng14 Sản sửa lời nhận cả trước người hỏi, một phụ nữ chưa xưng tên hỏi cách tới xem cho nhà mình, chưa yêu cầu gỡ họ. Trưa14 Đào/Tín làm bản nhà riêng chỉ ghi quan hệ họ nhận, không cho phát; mất tiếng còn, lịch sử chưa nguồn mới."
     }
   ],
   "quanHe": [
@@ -690,6 +694,43 @@ export const STORY_INFO = {
         "soChuong": 90,
         "tieuDe": "Không lấy bến đổi lấy họ",
         "arc": "arc-03"
+      }
+    ]
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Người được nhận họ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Chữ nhận không có người nhận",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Một miếng vải không đủ trả đêm",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Đường nối dừng ở mép bồi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Lời nói ở bậc cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Tờ của mẹ không có ô tổ",
+        "arc": "arc-04"
       }
     ]
   }
