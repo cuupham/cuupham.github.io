@@ -2575,6 +2575,36 @@ export const STORY_INFO = {
         "soChuong": 365,
         "tieuDe": "Đào tự hỏi phần tên của cha",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Tờ giấy không lấy từ chỗ đang bọc",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Cánh cửa nhận một yêu cầu mới",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Người đọc giữ quyền không nhận thay",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Muốn dừng phải được người đọc nhìn thấy",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Những điều tới được bàn tối mồng năm",
+        "arc": "arc-13"
       }
     ]
   }
