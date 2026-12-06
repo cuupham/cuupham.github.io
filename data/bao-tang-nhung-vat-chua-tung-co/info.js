@@ -660,7 +660,6 @@ export const STORY_INFO = {
       }
     ]
   }
-}
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
