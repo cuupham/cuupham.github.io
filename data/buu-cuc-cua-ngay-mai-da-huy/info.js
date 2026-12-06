@@ -1050,6 +1050,36 @@ export const STORY_INFO = {
         "soChuong": 135,
         "tieuDe": "Phong bì ở đúng ngăn",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Người khách trở lại dưới cổng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Chiếc áo chưa qua khoảng dốc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Hai điều phải đi riêng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Bà chọn không đọc qua mưa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Sau người mang là một khoảng chưa biết",
+        "arc": "arc-05"
       }
     ]
   }
