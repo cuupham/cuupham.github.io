@@ -10,7 +10,12 @@ test('stories: Mua Mua precedes Ga Cuoi by release moment across all pages', asy
   const releases = [];
   const ids = [];
   await page.goto('/truyen/?page=1');
-  await expect(page.locator('#story-grid > li').first()).toHaveAttribute('data-item-id', 'mua-mua-duoc-dau-gia');
+  // First card is the newest story by release moment (registry-derived,
+  // not hardcoded: a new story launch used to break this assertion).
+  const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+  const { sortedItems } = await importSource('../src/features/catalog/engine.js');
+  const newest = sortedItems(COLLECTIONS.stories)[0].id;
+  await expect(page.locator('#story-grid > li').first()).toHaveAttribute('data-item-id', newest);
   const pages = await page.locator('.catalog-pagination [aria-label^="Trang "][href]').evaluateAll(links =>
     Math.max(...links.map(link => Number(new URL(link.href).searchParams.get('page')))));
   for (let number = 1; number <= pages; number++) {
