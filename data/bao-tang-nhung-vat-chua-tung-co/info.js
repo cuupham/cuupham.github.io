@@ -519,6 +519,36 @@ export const STORY_INFO = {
         "soChuong": 50,
         "tieuDe": "Chỗ để trống giữa hai buổi",
         "arc": "arc-02"
+      },
+      {
+        "id": "chuong-51",
+        "soChuong": 51,
+        "tieuDe": "Một tên được bỏ khỏi dòng giới thiệu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-52",
+        "soChuong": 52,
+        "tieuDe": "Giờ không nằm trên mặt giấy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-53",
+        "soChuong": 53,
+        "tieuDe": "Chuyến xe không rẽ vào kho",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-54",
+        "soChuong": 54,
+        "tieuDe": "Cánh kính mở ra",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-55",
+        "soChuong": 55,
+        "tieuDe": "Người đứng ngoài cửa trong",
+        "arc": "arc-02"
       }
     ]
   }
