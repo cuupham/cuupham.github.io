@@ -2853,6 +2853,36 @@ export const STORY_INFO = {
         "soChuong": 405,
         "tieuDe": "Khoảng lối phải trả cho người khác",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-406",
+        "soChuong": 406,
+        "tieuDe": "Khoảng trống cho bàn tay trở ra",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-407",
+        "soChuong": 407,
+        "tieuDe": "Vật mẫu không cần được cứu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-408",
+        "soChuong": 408,
+        "tieuDe": "Ba lượt trong một cửa mở",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-409",
+        "soChuong": 409,
+        "tieuDe": "Ghế của người phải trả lời",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-410",
+        "soChuong": 410,
+        "tieuDe": "Chiếc bát ở lại trong hộp",
+        "arc": "arc-14"
       }
     ]
   }
