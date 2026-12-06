@@ -2637,6 +2637,36 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Ngày gửi phần còn phải chịu",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Phần việc chưa có người nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Mặt bàn còn dùng được",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Cửa kho do chủ mở",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Người đứng cùng cánh cửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tên người ghi ở buổi tới",
+        "arc": "arc-13"
       }
     ]
   }
