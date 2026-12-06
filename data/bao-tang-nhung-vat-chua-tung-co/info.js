@@ -2637,6 +2637,126 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Ngày gửi phần còn phải chịu",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Phần việc chưa có người nhận",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Mặt bàn còn dùng được",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Cửa kho do chủ mở",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Người đứng cùng cánh cửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tên người ghi ở buổi tới",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Mép khăn không nằm yên",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Bản xem không có đáy bình",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Tiền giữ một quãng cửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Góc hộp cứ bật lên",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Đường quay lại bị lấp",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Đích nhận không phải lời phán",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Chân bàn được trả công sửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Câu hỏi do thầy tự gửi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Ba món không lấp phần còn lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Chỗ đứng trước kính",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Một bữa không kèm hồ sơ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Công chuẩn bị không mua cách nhấc",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Hai mốc được nhận riêng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Khoản trao sau phần phải giữ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Tên còn ở phần phải chịu",
+        "arc": "arc-13"
       }
     ]
   }
@@ -2668,4 +2788,4 @@ STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
