@@ -233,6 +233,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng15–trưa17 tháng12 âm lịch, chương221–225",
       "suKien": "221 chép giá hàng hữu hạn, làm lại mặt có giá khi thiếu tiền buộc, chủ đối/lĩnh/ăn ngoài, tiền thực đủ góp tới19 nhưng chưa góp.222 Đào chọn tự nhận lại câu đã giao, chỉ nhờ Thêu báo hẹn sáng16, không giao chuyện khách hay thư.223 trước bếp16 góp công221 tới sáng19; Đào đối/nhận bản215 về cùng bản đầu, Sản chỉ ghi trả ở giấy việc riêng, không tờ rút thay chị/không phát lý do, lời sai211 và việc trả lời vẫn Sản.224 Bến giữ lựa chọn đặt câu214, từ chối khách riêng tại nhà, không đổi ghế/chân trái.225 Lành xem bản vị trí109 đã lược tên, không mở phả, tự ghi chỉ xem bản/không nhận quan hệ; Sản ký đúng việc xem, giữ bản vị trí và yêu cầu cũ. Không đọc được nét dẫn/người cha; mốc sáng19 pending, không việc nối/tiền huyện/chỗ dài hạn."
+    },
+    {
+      "moc": "Sáng18–tối20 tháng12 âm lịch, chương226–230",
+      "suKien": "226 Thêu đọc thư hữu hạn tại hàng/đổi chỗ giữ nghe riêng/dừng khi người nghe quay đi, để chữ nếp chưa chắc, bỏ phần đáp chưa đủ giờ và không lĩnh phần ấy, nhận công đọc/ăn ngoài/còn đủ góp tới21.227 Đào nhận vải khách làm lót rời không sửa nan giỏ, chốt giá/giờ, thử góc cấn/tháo sửa trong công/lĩnh đủ/trả thừa, không Tín giữ việc/không tiếng hồi.228 trước bếp19 góp từ công226 tới sáng21, thử xếp túi rồi cất giấy phẳng/không đi huyện/chưa tiền và việc/chỗ qua đêm, hỏi việc trong buổi chưa thu.229 Sản từ chối bảng nhà nhận/chưa nhận, tự viết/giao khách bản chỉ nhận lỗi và giới hạn lời mình, đọc đủ/giữ nguyên trong giấy riêng, không kèm Bến214 hay Đào215 đã trả.230 review nguồn giữ tới Thêu/chưa lịch sử/tiếng/mặt hồi, không mở phả/hòm/gốc/bọc mẹ/không thử gọi; tờ82 đúng chiều17/8. Mốc SÁNG21 pending phải giải trước vượt. Tap8 DANG_RA đủ211–230/target420/ending nguyên, không kết arc240."
     }
   ],
   "quanHe": [
@@ -1643,6 +1647,36 @@ export const STORY_INFO = {
         "id": "chuong-225",
         "soChuong": 225,
         "tieuDe": "Khoảng lược không phải chỗ vắng người",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Người nghe ngồi phía trong",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Miếng lót phải nhấc ra được",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Buổi đi chưa nằm trong túi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Ông phải tự viết phần của ông",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Một chỗ để người khác đáp lại",
         "arc": "arc-08"
       }
     ]
