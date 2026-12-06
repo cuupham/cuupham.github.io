@@ -2170,7 +2170,7 @@ export const STORY_INFO = {
   "tap11": {
     "id": "tap-11",
     "tenTap": "Tập 11 · Những nhà không dự giỗ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-301",
@@ -2320,6 +2320,36 @@ export const STORY_INFO = {
         "id": "chuong-325",
         "soChuong": 325,
         "tieuDe": "Người được mời uống chén nước",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-326",
+        "soChuong": 326,
+        "tieuDe": "Hai chỗ ngồi không cùng bóng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-327",
+        "soChuong": 327,
+        "tieuDe": "Tờ nháp thôi nằm trong lối tay",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-328",
+        "soChuong": 328,
+        "tieuDe": "Chiếc áo chọn để ra cửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-329",
+        "soChuong": 329,
+        "tieuDe": "Nếp vải không phải lượt công",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-330",
+        "soChuong": 330,
+        "tieuDe": "Không giữ sẵn một chỗ cho lượt cũ",
         "arc": "arc-11"
       }
     ]
