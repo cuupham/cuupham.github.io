@@ -99,18 +99,6 @@ export const STORY_INFO = {
       "suKien": "Tấn/Hạnh không dự buổi kiểm mới. Dư đối chú thích ảnh tại quầy, thấy Kính trình chìa gọi dự phòng mở ngăn; chưa bày hai chìa cạnh nhau hay kiểm lịch sử sáng 6. Dư gửi sửa cách dẫn tên bảo tàng. Người làm công cho riêng Hạnh/Tấn nghe đoạn giữ chìa đã sửa, chưa cho dẫn tên tới chủ/quầy. Chưa đường vật thật, chưa danh mục cuối/thu hồi hay rút lô."
     },
     {
-      "moc": "Cuối ngày 12–trưa ngày 16, chương 51–60",
-      "suKien": "Dư sửa danh nghĩa mẫu trong lượt Liên giữ; chủ cho xem nguồn tự kê nhưng không có giờ độc lập. Dư thấy chủ mở tủ sáng 14, chưa nhấc/đáy/cùng bộ. Người làm công tự nói riêng với chủ quãng chiều 6 thấy tủ đã mở, giới hạn chuyển lời còn. Chủ báo ba dòng nhóm dự kiến đi, Dư rời trước chuyến; không độc quyền chìa hay đường vật đã chứng."
-    },
-    {
-      "moc": "Chiều ngày 16–sáng ngày 18, chương 61–65",
-      "suKien": "Dư thấy ba thùng tới điểm xem, chủ nhận nhóm ba món theo phần giấy bàn giao; chưa đường xe hay đối đủ vật. Nhìn ba dáng tại giá, đáy khuất; Dư tự khai việc mẫu nên không người xác nhận độc lập duy nhất. Hạnh khảo sát lối bằng thùng trống, chưa nhận chuyến/đầu trả sẵn."
-    },
-    {
-      "moc": "Chiều ngày 18–chiều ngày 19, chương 66–70",
-      "suKien": "Tấn tự khai hợp đồng với chủ, không ký ô độc lập; khảo sát kho chỉ dời giá trống/nền chưa sẵn. Hạnh nhận riêng công khảo sát mới tại điểm xem, công cũ và đầu trả còn. Buổi đối có quyền từng món, Tấn nâng hũ thấp trên bàn chuẩn bị, thấy phần vệt mảnh sát điểm tì chưa rõ bản chất/thời điểm rồi dừng; hũ giữ tạm trên kê tại điểm xem có người nhận, hai món còn trên giá, chưa xe/thu hồi/rút lô."
-    },
-    {
       "moc": "Chiều ngày 19–trưa ngày 20, chương 71–75",
       "suKien": "Chủ nhận chỗ giữ/công trực có hạn; ảnh không có chân hũ, xem gương không kết vệt. Điểm xem tháo biển tổng hợp, Dư/Tấn tự khai vai trò; kho chủ có chỗ đặt/lối thử trống mới bố trí, đề xuất chia chuyến, chưa đóng/xe/thu hồi."
     },
@@ -141,6 +129,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng ngày 22, chương 106–110",
       "suKien": "Không quy nguyên nhân vệt để đủ lý do rút. Chủ đối và trả khoản rút riêng, phía nhận kiểm tiền vào; công xưởng/đầu trả còn. Dư không nhận một việc gấp mới, giữ giờ đơn cũ. Phụ trách ký rút toàn bộ mục lô sáu, vận hành đối bản và nhận bỏ khỏi lượt chào/giao việc; còn đối thông báo các điểm dùng tài liệu, chưa giao bảo tàng, lịch phiên chung không đổi."
+    },
+    {
+      "moc": "Sáng ngày 22, chương 111–115",
+      "suKien": "Quầy nhận bản rút; chủ không chào tách ba bằng hồ sơ này, điểm xem báo đổi tờ chỉ dẫn phiên. Liên cập nhật hồ sơ chưa nhận vật; đối bản gọi mục và giao việc trước lượt liên quan. Chưa báo lượt thực tế đã qua."
     }
   ],
   "quanHe": [
@@ -934,6 +926,36 @@ export const STORY_INFO = {
         "id": "chuong-110",
         "soChuong": 110,
         "tieuDe": "Chữ rút có người nhận",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Bản còn nằm ngoài cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Câu hỏi từ bản đã phát",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Biển không được mang về",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Khoảng trống trong sổ nhận",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Trước lượt không còn gọi",
         "arc": "arc-04"
       }
     ]
