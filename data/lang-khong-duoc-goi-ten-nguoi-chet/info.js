@@ -245,6 +245,14 @@ export const STORY_INFO = {
     {
       "moc": "Chương 236–240",
       "suKien": "236 chiều22 Thêu nhận/làm/đối/lĩnh công nhãn cho gói thực ở chợ, không lấy công dự tính huyện; trả bữa ngoài, tối góp từ tiền thật tới SÁNG25 trước mốc23.237 sáng23 Sản nhận cất giấy việc riêng tách giấy được phép dùng cửa; Thêu chỉ giúp kê chỗ để không đọc bản người khác, không gom câu/không nhập phả.238 trưa23 Nhiêu tự chọn học câu mới, không gọi là bài chồng/không hồi mặt, giấy câu mới vẫn bà giữ.239 chiều23 Thêu nhận chép lời nhờ hiện tại, từ chối tự thêm ngày việc cũ chưa nguồn, lĩnh công phần được nhận/ăn ngoài, còn tiền riêng chưa góp thêm.240 tối23 review nguồn riêng tới Thêu, tờ82 vẫn CHIỀU17/8/carry230 nguyên + giấy góp tới SÁNG25, không nguồn hai họ/ba chuyến/ngày chết/bến/nét dẫn/người viết/chủ bàn tay/giọng mẹ/mặt Nhiêu hồi. Bến tự giữ câu214 hai nơi/không nhận chủ lễ; Thêu không đưa một bản kết chung hay lấy dì thay mẹ. Arc08 khép bước quyền giữ/rút/bác không bản toàn tri, lịch sử còn review250 hoặc nguồn thật; tap8 HOAN_THANH đủ211–240/serial DANG_RA, target420/plannedEnding420 nguyên."
+    },
+    {
+      "moc": "Chương 241–245",
+      "suKien": "241 sáng24 Bến tự hẹn Sản chiều nghe việc lựa người đọc, không nhận vai; Thêu ra chợ và hẹn bữa tối.242 nhận/đối/lĩnh công chép phần hàng đã đếm, không nhận hàng chiều, trả bữa ngoài; sổ ở chủ.243 chiều24 Sản hỏi trực tiếp, Bến từ chối chọn lời/người thay nhà và quyền gạt vì chưa qua bà; Sản được báo đúng việc không nhận, không bản mới/không đồng ý các nhà.244 tối24 Bến nhận còn tiếc được hỏi; Thêu chưa yên, không đem việc từ chối xin Đào tha.245 sáng25 góp từ phần còn công239+242 tới SÁNG27 trước vượt mốc25, tiền còn riêng; không chuyến huyện/việc nối. Ghế/lối chân TRÁI và carry240 nguyên; không mở phả/hòm/gốc/bọc mẹ. Arc09 mới bước đầu quyền chủ lễ/tình thân, target420 giữ."
+    },
+    {
+      "moc": "Chương 246–250",
+      "suKien": "246 sáng25 Thêu ghé Đào, thấy việc áo mới chỉ nhận đường đã đối/không sửa miễn phí vùng mỏng; Tín chạm gần, mẹ con chưa tiếng; không nhờ tha/chuyển giấy, Thêu về đúng bữa trưa.247 chiều25 áo Thêu bung đường nách, đợi khô; cãi việc khăn không thành bổn phận đoán hết, chậu dời/lối chân TRÁI giữ; Bến đưa chỉ đồ may thường, bọc mẹ không mở.248 sáng26 Thêu tự vá áo với chỉ dẫn hiện tại, đường khâu còn lộ/vùng mỏng chưa sửa hết; không ký ức tuổi nhỏ mới, không công mới.249 trưa26 chỉ lấy vải báo ghế ngoài bọc rồi Bến cất đồ dùng; hòm không mở/không chuyển chủ, Bến không dùng giữ hòm để giữ cháu, chưa ngày đi.250 tối26 review riêng tới Thêu chưa nguồn lịch sử mới, tờ82 đúng CHIỀU17/8; thêm ghi riêng lời Bến kể quyết định243, bà nghe/nhận, không bản phát hay sửa214; nguồn cuộc hỏi là lời Bến kể, Thêu không nghe hết. Carry245 nguyên + áo tự vá/ghi riêng250, tiền mốc SÁNG27 pending phải xử lý251 trước vượt. Lịch sử review260 hoặc nguồn thật; arc09 partial, tap9 DANG_RA/serial DANG_RA, target420/plannedEnding420 nguyên."
     }
   ],
   "quanHe": [
@@ -1746,6 +1754,73 @@ export const STORY_INFO = {
         "soChuong": 240,
         "tieuDe": "Những bản không ghép thành một tiếng",
         "arc": "arc-08"
+      }
+    ]
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Người nuôi và người giữ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Người được hẹn phải tự đáp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Tờ sổ phải khép trước khi đi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Chỗ ngồi phía sau người đọc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Dì đã muốn được hỏi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Khoản góp không mua lời ở lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Tay áo chưa được thuê sửa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Cái áo phải lộn mặt trái",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Đường khâu còn nhìn thấy",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Cất hòm ở chỗ của dì",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Phần không đọc thành lời chung",
+        "arc": "arc-09"
       }
     ]
   }
