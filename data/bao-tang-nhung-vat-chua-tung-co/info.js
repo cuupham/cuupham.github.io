@@ -141,6 +141,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng23–trưa24, chương 121–125",
       "suKien": "Chủ nhận giữ tạm tại kho và trả phần chuẩn bị mới; tập bát thường ở xưởng. Buổi quan sát từng món: Tấn chuyển/đối vùng chân bát rồi trả về; bình không xoay khi thiếu bố trí, hũ chỉ nhìn vệt tại tựa, không lau/nâng. Kê cũ còn cần sắp lượt đối; chưa sửa/nhận kho."
+    },
+    {
+      "moc": "Trưa24–sáng26, chương 126–130",
+      "suKien": "Ảnh cũ chưa đủ ghép/mốc ngày; đối kê cũ tại điểm xem, không mang về hay kết gây vệt. Chủ trả các công mới đúng phần; chuẩn bị và thử trống có sửa khoảng tay. Tấn chuyển thấp hũ sang đỡ mới tại kho chủ, Dư không nâng. Có mốc nhìn/ảnh sáng26, chưa kết bản chất vệt/chưa sửa hay giao kho."
     }
   ],
   "quanHe": [
@@ -1030,6 +1034,36 @@ export const STORY_INFO = {
         "id": "chuong-125",
         "soChuong": 125,
         "tieuDe": "Đường mảnh chưa được lau",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Hai mép ảnh không liền nhau",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Kê cũ ở lại nơi giữ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Một chỗ khác cho đồ của chủ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Lượt chuyển không có ảnh giữa tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Một góc được để nhìn",
         "arc": "arc-05"
       }
     ]
