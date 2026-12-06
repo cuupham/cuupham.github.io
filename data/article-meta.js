@@ -846,10 +846,10 @@ export const ARTICLE_META = [
   },
   {
     "id": "9-truyen-tren-tobirift",
-    "title": "13 truyện trên Tobirift",
+    "title": "14 truyện trên Tobirift",
     "date": "2026-12-01",
     "category": "Giới thiệu truyện",
-    "excerpt": "Kho truyện Tobirift có 12 thể loại: Khoa huyễn, Không gian, Đô thị huyền huyễn, Kiếm hiệp, Đời thường, Chuyển sinh, Manga học đường, Tiên hiệp, Đô thị, Trinh thám, Phép thuật và Hành động. Mỗi truyện một câu chuyện riêng.",
+    "excerpt": "Kho truyện Tobirift có 13 thể loại: Kinh dị dân gian VN, Khoa huyễn, Không gian, Đô thị huyền huyễn, Kiếm hiệp, Đời thường, Chuyển sinh, Manga học đường, Tiên hiệp, Đô thị, Trinh thám, Phép thuật và Hành động. Mỗi truyện một câu chuyện riêng.",
     "href": "/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift"
   },
   {

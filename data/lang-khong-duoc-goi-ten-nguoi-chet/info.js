@@ -1,0 +1,157 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "lang-khong-duoc-goi-ten-nguoi-chet",
+  "tieuDe": "Làng Không Được Gọi Tên Người Chết",
+  "kyThuat": [],
+  "highlightTechniques": {
+    "fromChapter": 1,
+    "mode": "first-per-chapter"
+  },
+  "nhanVat": [
+    {
+      "id": "vu-theu",
+      "ten": "Vũ Thêu",
+      "vaiTro": "Người chép văn tế biết chữ Nôm, trở về làng Vạc; được dì Bến nuôi, sợ giọng mẹ đã mất."
+    },
+    {
+      "id": "vu-thi-ben",
+      "ten": "Vũ Thị Bến",
+      "vaiTro": "Dì Bến, dì ruột và người từng nuôi Thêu; giữ chìa từ đường, làm chủ lễ; chân trái khó gập.",
+      "aliases": [
+        "dì Bến",
+        "Bến"
+      ]
+    },
+    {
+      "id": "dao",
+      "ten": "Đào",
+      "vaiTro": "Con gái Nguyễn Cự, mẹ Tín, làm nghề dệt; nhà mất tiếng sau lần đọc đầu."
+    },
+    {
+      "id": "tin",
+      "ten": "Tín",
+      "vaiTro": "Con trai Đào; nghe được, dùng chuông xe đạp gọi người khi mất tiếng."
+    },
+    {
+      "id": "nguyen-cu",
+      "ten": "Nguyễn Cự",
+      "vaiTro": "Cha đã mất của Đào, người chở gạch; tên bị ghi thành Phạm Cự trong gia phả.",
+      "aliases": [
+        "Phạm Cự"
+      ]
+    },
+    {
+      "id": "san",
+      "ten": "Sản",
+      "vaiTro": "Ông Sản, giữ tiền giỗ và sổ chi từ đường; không mặc nhiên biết mọi việc của đời trước."
+    },
+    {
+      "id": "vu-lua",
+      "ten": "Vũ Lụa",
+      "vaiTro": "Mẹ đã mất của Thêu, chị ruột dì Bến; tiếng gọi là nỗi sợ của Thêu, chưa xác định nguồn âm thanh."
+    },
+    {
+      "id": "nhieu",
+      "ten": "Nhiêu",
+      "vaiTro": "Bà Nhiêu, người lớn tuổi trong làng; biết một phần chuyện bến ghe, không phải người biết mọi sự."
+    }
+  ],
+  "diaDanh": [
+    "làng Vạc"
+  ],
+  "timeline": [
+    {
+      "moc": "Ngày 15 tháng tám âm lịch, chương 1",
+      "suKien": "Thêu về làng; đọc tên trong gia phả sau khi đèn được châm. Đào và Tín mất tiếng. Nguồn tiếng giống mẹ chưa xác định."
+    },
+    {
+      "moc": "Ngày 16, chương 2–3",
+      "suKien": "Thêu trả tiền vé, chọn ở nhà Đào. Thư cha cho thấy họ Nguyễn; dì xác nhận việc ghép người không mộ vào phả chưa hỏi gia đình."
+    },
+    {
+      "moc": "Sáng ngày 17, chương 4–5",
+      "suKien": "Tách lá bồi tại từ đường, tìm bảng công chở gạch. Đào nhận chữ cha, không nhận họ trong phả; hai bản chép có chứng kiến, ông Sản ký đã thấy khoản chưa rõ trả. Nhà vẫn mất tiếng."
+    },
+    {
+      "moc": "Trưa và chiều ngày 17, chương 6–7",
+      "suKien": "Dì nhận đã đặt chỉ, biết điều cấm nhưng không cảnh báo rõ. Dì chia cơm ngoài ngưỡng thay lễ đọc; giao chìa cho Sản, vai chủ lễ chờ các nhà bàn. Thêu nhận tiền công còn lại từ dì."
+    },
+    {
+      "moc": "Ngày 18, chương 8–10",
+      "suKien": "Đào giao vải trừ tiền thuê khung, chưa được cấp sợi mới. Nhiêu kể đã đưa cơm và giúp che vài người trên ghe Cự; chỉ thấy ghe rời, không thấy đắm. Sau kể bà không gọi lại được mặt Cự; nguyên nhân chưa rõ. Nhà Đào vẫn mất tiếng, giữ hai bản lời kể, chưa cho đưa từ đường."
+    }
+  ],
+  "quanHe": [
+    "Vũ Thêu — Vũ Thị Bến: Tình nuôi dưỡng và điều giấu kín cùng tồn tại; Thêu yêu dì nhưng yêu cầu nói thật; không đồng nhất bảo vệ với tha thứ.",
+    "Đào — Tín: Đào tự quyết chuyện nhà, Tín có nhu cầu và hành động riêng; người giúp không nói thay mặc nhiên.",
+    "Đào — Nguyễn Cự: Thư và bảng công là chứng cứ gia đình; họ trong phả chưa được con gái thừa nhận."
+  ],
+  "trangThai": TRANG_THAI.DANG_RA,
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Những người không có mộ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Chiếc thìa bên kia vách",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Tờ giấy gọi người",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Bát cháo không hành",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Trang giấy dán ngược",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Dấu ngón tay bằng mực",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Chiếc đèn chưa châm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Mâm cơm ngoài ngưỡng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Tấm vải còn trên khung",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Người ngồi phía mũi ghe",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Chỗ treo tờ giấy",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
