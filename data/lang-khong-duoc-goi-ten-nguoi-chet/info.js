@@ -141,6 +141,10 @@ export const STORY_INFO = {
     {
       "moc": "Trưa17–chiều21 tháng10 âm lịch, chương101–110",
       "suKien": "Thêu nhận/hoàn thành một phần kê đồ trên huyện, trả ăn/trọ đêm17, sáng18 không việc nối/chiều18 về. Góp ở Bến từng mốc tới sáng22, hòm giữ nguyên/lối chân trái trống. Đào tự mua lượng sợi hữu hạn, Tín tự vá túi; mất tiếng còn. Lành tự theo dấu dẫn rõ tới lá có chữ góp giỗ105, chưa xác định người; nét dẫn thứ hai chưa đọc. Mẹ không giao lời/giấy106; Đào giữ riêng bản nhà khi Lành tới hỏi108. Sản tách khoản góp giỗ hiện tại khỏi nhận họ107. Thêu/Sản109 và Lành110 thấy đường ngang phần góp giỗ dừng trước cột bên cạnh, bản vị trí lược tên/giữ khoảng cách, chưa chứng nhánh ghép hay nhận cha; bản yêu cầu100 vẫn nguyên, không hẹn lặp vô hạn. Bến/chìa/bến ghe không nguồn mới; không suy hồi mặt hay trả tiếng, chưa mở phần bồi từng dừng."
+    },
+    {
+      "moc": "Sáng22–chiều23 tháng10 âm lịch, chương111–115",
+      "suKien": "Thêu trả ăn/nằm đêm22 tới sáng23 rồi góp tiếp tới sáng24; nhận và lĩnh công chép mặt giấy chi hiện tại114, mặt sau chưa nhận. Lành tự sửa lời khách tại nhà112, không dùng mẹ làm chứng. Sản113 đổi ánh sáng vẫn chưa đọc nét dẫn thứ hai, không gọi chị tới lặp. Đào115 tự tới cùng Tín, giao yêu cầu không dùng việc xem phả làm đồng ý lên tờ chung; ông ký nhận, không mở lại sách khi chưa bước mới. Chưa có tờ chung, chưa tách bồi, chưa xác định nhánh/cha/người ghi; tiếng mẹ con chưa hồi."
     }
   ],
   "quanHe": [
@@ -833,6 +837,36 @@ export const STORY_INFO = {
         "id": "chuong-110",
         "soChuong": 110,
         "tieuDe": "Một buổi không phải chọn cha",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Bữa sáng chưa đặt vào nồi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Chị để giấy sau bát",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Ánh sáng không thêm nét",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Công việc có mép cuối",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Một người tới bằng tay mình",
         "arc": "arc-04"
       }
     ]
