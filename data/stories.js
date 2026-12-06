@@ -23,7 +23,7 @@ export const STORIES = [
   "tomTat": "Thợ phục chế Trần Dư nhận làm một bộ gốm tổng hợp, rồi phát hiện chủ bộ sưu tập định dùng vụ tráo để bẫy đội vận chuyển. Muốn lấy lại vật thật trước phiên đấu giá, anh phải đối cả dấu nung lẫn lời hứa của người thầy đang nhận phía bên kia hợp đồng.",
   "releasedAt": "2026-12-06",
   "capNhat": "2026-12-06",
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
     "tap-1",
     "tap-2",
