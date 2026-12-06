@@ -2279,6 +2279,36 @@ export const STORY_INFO = {
         "soChuong": 315,
         "tieuDe": "Chưa dành được hôm nay",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Tiếng vỡ được nhớ thế nào",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Lời xin lỗi ở thì hiện tại",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Hai tờ giấy không có tên",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Câu hỏi ở ngoài xưởng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Câu chưa trả lời vẫn có chỗ",
+        "arc": "arc-11"
       }
     ]
   }
