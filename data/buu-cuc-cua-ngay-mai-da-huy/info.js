@@ -792,6 +792,36 @@ export const STORY_INFO = {
         "soChuong": 95,
         "tieuDe": "Không còn tới ghế để gọi",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Bọc áo chiếm một chỗ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Đổi chỗ bằng khoảng thật",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Lồng quay, cửa vẫn cần tay",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Lời sửa chưa đi qua mưa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Bản đồ có chỗ ngồi",
+        "arc": "arc-04"
       }
     ]
   }
