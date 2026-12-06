@@ -49,6 +49,11 @@
       "id": "nhieu",
       "ten": "Nhiêu",
       "vaiTro": "Bà Nhiêu, người lớn tuổi trong làng; biết một phần chuyện bến ghe, không phải người biết mọi sự."
+    },
+    {
+      "id": "huu",
+      "ten": "Hựu",
+      "vaiTro": "Người sửa ván ở lối bến; chỉ nhận nhớ bến nhận đồ gốm, chưa đối được thời điểm/vị trí với lời Nhiêu; không nhận biết chuyến cuối Cự."
     }
   ],
   "timeline": [
@@ -103,6 +108,10 @@
     {
       "moc": "Ngày21–25 tháng chín âm lịch, chương56–60",
       "suKien": "Ngày21 Thêu đi huyện về trong ngày, chép phần kê đồ được trả, trừ ăn/đường, không nhận phần thêm/chưa công nối. Ngày22 Nhiêu mang thức ăn/ăn cùng nhà Đào, không thành khoản đối trừ; bà xác nhận chưa nhớ mặt Cự. Ngày23 Thêu gia hạn tới sáng26; Đào giữ bàn cho áo, giấy được cất. Ngày24 Đào/Thêu/Tín thử đường bến, bậc ướt/ghế chỗ ngoài cập kênh, chọn chỗ chắc nhưng khuất, không dò cọc/qua sông; chỉ đối câu vị trí trong bản đầy đủ ở nhà. Ngày25 Nhiêu nhận sáng26 đi sau ăn trước giờ so vải, chỉ khoảng đã thấy từ bờ, nước khác thì dừng; hai câu vị trí/hướng rời không mở phần dưới cót. Bản cơm không xóa người đã ăn/không trừ ba chuyến. Dì chưa nguồn mới lời dặn/người giao chìa, không đồng nhất người giao sổ; trách nhiệm giấu nguy cơ còn. Mất tiếng/mặt quên/nợ thuê/công ghe chưa giải, phả không mở, Thêu phải tính chỗ ở sáng26 trước khi đi bến."
+    },
+    {
+      "moc": "Ngày26–30 tháng9 âm lịch, chương61–70",
+      "suKien": "Sáng26 Thêu góp phần ăn thực, được ở tới sáng1 tháng10 rồi tính; Nhiêu đi/về đúng giờ, phân biệt chỗ ngồi kể với chỗ từng đưa cơm, không chỉ đúng bậc/hướng hành trình. Ngày27 gặp Hựu sửa ván; chiều28 ông chỉ nhận nhớ một bến nhận đồ gốm, chưa biết trước/sau chuyến Cự. Sáng29 đối hai lời tại nhà Đào, giữ riêng/chưa xác định cùng chỗ cùng buổi; Hựu không dẫn gánh qua lối chưa chắc nên không được công, tự bác lời đã tìm bến. Đào vá túi nhận đủ phần công, từ chối giao bến; Thêu chép kê ván ngày30 nhận công riêng, chưa việc nối. Chiều30 Bến vẫn chưa nguồn chắc người giao chìa/lời dặn, tự ký bản nhận giấu nguy cơ; Đào nhận gốc, Bến giữ bản chép/câu đáp, chưa chuyển Sản. Mất tiếng/mặt quên/nợ thuê/công ghe còn; phả chưa mở/không mưa kiểm mái mới; mốc sáng1 bắt buộc tính tiếp."
     }
   ],
   "quanHe": [
