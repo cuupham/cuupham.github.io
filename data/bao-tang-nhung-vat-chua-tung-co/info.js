@@ -109,6 +109,22 @@ export const STORY_INFO = {
     {
       "moc": "Chiều ngày 18–chiều ngày 19, chương 66–70",
       "suKien": "Tấn tự khai hợp đồng với chủ, không ký ô độc lập; khảo sát kho chỉ dời giá trống/nền chưa sẵn. Hạnh nhận riêng công khảo sát mới tại điểm xem, công cũ và đầu trả còn. Buổi đối có quyền từng món, Tấn nâng hũ thấp trên bàn chuẩn bị, thấy phần vệt mảnh sát điểm tì chưa rõ bản chất/thời điểm rồi dừng; hũ giữ tạm trên kê tại điểm xem có người nhận, hai món còn trên giá, chưa xe/thu hồi/rút lô."
+    },
+    {
+      "moc": "Chiều ngày 19–trưa ngày 20, chương 71–75",
+      "suKien": "Chủ nhận chỗ giữ/công trực có hạn; ảnh không có chân hũ, xem gương không kết vệt. Điểm xem tháo biển tổng hợp, Dư/Tấn tự khai vai trò; kho chủ có chỗ đặt/lối thử trống mới bố trí, đề xuất chia chuyến, chưa đóng/xe/thu hồi."
+    },
+    {
+      "moc": "Chiều ngày 20, chương 76–80",
+      "suKien": "Tách dự trù theo người/xe hiện có; Nam cho dẫn đúng nguồn phiếu, Tấn nhận riêng công thao tác mới buổi19. Dư/Tấn tự khai vai trò tới nơi giữ và đầu mối câu hỏi lô; Tấn đối và đóng bát, kiện còn ở điểm xem, bình cao chưa nâng, hũ giữ riêng chưa đóng."
+    },
+    {
+      "moc": "Cuối chiều ngày 20–sáng ngày 21, chương 81–85",
+      "suKien": "Tấn đối/đóng bình cao; chủ trả phần đặt chuyến hai kiện, Hạnh chốt xe/người theo điều kiện mới. Sáng21 giao hai kiện ra xe, vận chuyển tới cửa kho chủ có chậm đường; đầu trả đang dọn vật chắn, chưa hạ. Hũ giữ riêng tại điểm xem, chưa nhận đóng/chưa xe."
+    },
+    {
+      "moc": "Sáng–chiều muộn ngày 21, chương 86–90",
+      "suKien": "Bát/bình được mở đặt tại kho chủ. Sau chuẩn bị đỡ riêng và nghỉ, Tấn chuyển/đóng hũ, Hạnh nhận chuyến mới; hũ cũng được đặt về kho chủ, kê cũ giữ tại điểm xem. Nhóm ba lấy về xong nhưng chưa đủ nguồn/nguyên trạng hay rút lô; ngày bán vẫn theo thư, công cũ và công đóng còn đối."
     }
   ],
   "quanHe": [
@@ -657,6 +673,126 @@ export const STORY_INFO = {
         "soChuong": 70,
         "tieuDe": "Vệt mảnh dưới chân hũ",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Một chỗ bày phải để trống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Bữa cơm không trừ vào công",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Mặt đáy không có trong ảnh",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Tấm biển được tháo xuống",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Chân giá đứng trên nền mới lộ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Hai chuyến trên cùng một tờ dự trù",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Tiền giấy và tên người in",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Người đứng ở đầu trang",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Chiếc bát được đặt xuống riêng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Khoảng rỗng trong thùng bát",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Khoảng đứng phía sau bình",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Giờ xe được nhận sau cùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Người tới sau không ký buổi trước",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Qua góc cửa bằng cả chiếc kiện",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Đường không nằm trong bản vẽ",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Hai vật ra khỏi nắp thùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Chỗ đỡ không đi qua vệt",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Lần chuyển không hỏi thêm đáy",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Chiếc bàn được trả lại sau cùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Ba chỗ đặt trước ngày bán",
+        "arc": "arc-03"
       }
     ]
   }
@@ -664,4 +800,4 @@ export const STORY_INFO = {
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
