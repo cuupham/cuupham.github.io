@@ -1529,6 +1529,36 @@ export const STORY_INFO = {
         "soChuong": 200,
         "tieuDe": "Quãng giữa không được vẽ",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-201",
+        "soChuong": 201,
+        "tieuDe": "Cả chữ ngoài cũng được gửi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-202",
+        "soChuong": 202,
+        "tieuDe": "Phần giảm không nằm ở người mang",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-203",
+        "soChuong": 203,
+        "tieuDe": "Trang giấy không in sẵn lời nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-204",
+        "soChuong": 204,
+        "tieuDe": "Chủ tự gọi phần mình",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-205",
+        "soChuong": 205,
+        "tieuDe": "Không dùng bữa cơm để cấn",
+        "arc": "arc-07"
       }
     ]
   }
