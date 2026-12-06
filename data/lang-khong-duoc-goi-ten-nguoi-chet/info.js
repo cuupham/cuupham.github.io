@@ -237,6 +237,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng18–tối20 tháng12 âm lịch, chương226–230",
       "suKien": "226 Thêu đọc thư hữu hạn tại hàng/đổi chỗ giữ nghe riêng/dừng khi người nghe quay đi, để chữ nếp chưa chắc, bỏ phần đáp chưa đủ giờ và không lĩnh phần ấy, nhận công đọc/ăn ngoài/còn đủ góp tới21.227 Đào nhận vải khách làm lót rời không sửa nan giỏ, chốt giá/giờ, thử góc cấn/tháo sửa trong công/lĩnh đủ/trả thừa, không Tín giữ việc/không tiếng hồi.228 trước bếp19 góp từ công226 tới sáng21, thử xếp túi rồi cất giấy phẳng/không đi huyện/chưa tiền và việc/chỗ qua đêm, hỏi việc trong buổi chưa thu.229 Sản từ chối bảng nhà nhận/chưa nhận, tự viết/giao khách bản chỉ nhận lỗi và giới hạn lời mình, đọc đủ/giữ nguyên trong giấy riêng, không kèm Bến214 hay Đào215 đã trả.230 review nguồn giữ tới Thêu/chưa lịch sử/tiếng/mặt hồi, không mở phả/hòm/gốc/bọc mẹ/không thử gọi; tờ82 đúng chiều17/8. Mốc SÁNG21 pending phải giải trước vượt. Tap8 DANG_RA đủ211–230/target420/ending nguyên, không kết arc240."
+    },
+    {
+      "moc": "Chương 231–235",
+      "suKien": "231 sáng21 Bến cho nợ riêng bữa sáng, khoản ở chờ tính chiều; Thêu nhận việc ghi hai bó vải, buộc tháo bó kín/loại tấm hẹp, ứng phần đã làm trả bữa trưa, hẹn đầu chiều.232 giao đủ hai bó, không ghép gói chưa chọn; lĩnh phần còn sau ứng, mua đồ ăn, trả nợ sáng và góp ăn ở thực tới SÁNG23.233 sáng22 chưa có công mới, Lành giúp kéo tấm phủ không nhận giữ hàng vô hạn, tự đáp chưa nhận dòng cha/không gửi lời tới mẹ, không giao giấy.234 trưa22 Đào giao áo đã sửa đúng phần, khách trả đủ công riêng; vùng mỏng chưa thuê sửa, Tín chạm/chờ mẹ nhìn, mẹ con chưa tiếng.235 trưa22 Bến chỉ nhận nhớ có bữa Lụa ngồi một chỗ, không ngày/dáng cố định/nguồn giọng; tự bác nhận chủ buổi dù ghế đã sửa, chưa nhận lễ/khách không vào. Thêu chưa công mới, mốc SÁNG23 phải xử lý trước vượt. Không mở phả/gốc/hòm/bọc mẹ, carry230 nguyên, chưa nguồn lịch sử mới."
     }
   ],
   "quanHe": [
@@ -1677,6 +1681,36 @@ export const STORY_INFO = {
         "id": "chuong-230",
         "soChuong": 230,
         "tieuDe": "Một chỗ để người khác đáp lại",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Hai bó phải tháo riêng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Khoản công nằm sau lần giao",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Chỗ dưới mái hiên",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Đợi mẹ ngẩng lên",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Bát của người đang ngồi",
         "arc": "arc-08"
       }
     ]
