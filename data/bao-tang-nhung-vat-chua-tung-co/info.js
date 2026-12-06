@@ -795,9 +795,46 @@ export const STORY_INFO = {
         "arc": "arc-03"
       }
     ]
+  },
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Giá của một lô rút",
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Người ở đầu kia lịch bán",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Khoản tiền chưa thể gọi tên",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Công không nằm trong lời cảm ơn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Chỗ trống giữa hai tờ giấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Vệt chưa có ngày sinh",
+        "arc": "arc-04"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
