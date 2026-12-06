@@ -197,6 +197,22 @@ export const STORY_INFO = {
     {
       "moc": "Ngày19–sáng21 tháng kế tiếp, chương 226–230",
       "suKien": "Đề nghị lưu lời bổ sung cạnh đúng giấy cũ, không thay/xóa hay áp toàn bìa. Hạnh chỉ đọc phần Dư, không cho dẫn nhận xét/gốc. Dư từ chối chữ độc lập do quan hệ/đã nhận làm mẫu; Kính tự quyết giữ đoạn mình cho. Sáng21 người giữ gọi chủ đối đúng đoạn, nhận riêng nguồn từng người; cất giấy cũ/lời bổ sung ở hai túi đối diện cùng liên hệ và thực nhận lưu. Không duyệt toàn hồ sơ/cùng tệp/đầu nguồn/bản phát/mọi nơi sửa/nhận vật. Dư báo đúng quyền; chi phí không hoàn, Tấn khỏe nhìn rõ/Dư chưa nâng bộ thật. Arc8 còn231–240, kết420 nguyên."
+    },
+    {
+      "moc": "Sáng30–hết lượt ngày1 tháng sau, chương 251–255",
+      "suKien": "Xưởng đối giờ thật, Dư tập đường giẻ trên bàn trống không nâng gốm thật. Kính hỏi dùng khác/thuê ngồi chưa rõ nhiệm vụ, Dư không nhận. Ngày1 gọi lại sau khi hết động tác; không buổi mới. Hết lượt thêm, Kính báo chưa có người nhận giờ sau, thực dừng phần dùng mới; giữ giá ngoài/bố trí gốm cũ, không Dư trực thay/không khoản thu mới."
+    },
+    {
+      "moc": "Ngày2–hết5 tháng sau, chương 256–260",
+      "suKien": "Chủ tới xưởng, chưa có chỗ gửi giá được nhận nên giữ lựa chọn phòng ngoài và chịu phần dùng mất. Khách mới chưa giao vật chọn nơi khác vì xưởng chưa bảo đảm hạn; không khách cũ quay lại hay doanh thu có số. Hai thầy trò soạn phần lỗi riêng, Nam in hai bản tại xưởng; Dư trả khoản mới thực, không cấn nợ. Chủ báo đã bỏ phần dùng mới vì chưa người; không công giữ trọn/khảo sát mới."
+    },
+    {
+      "moc": "Ngày6–hết8 tháng sau, chương 261–265",
+      "suKien": "Khách mới trả đúng công xem hộp cất bát dùng thường: nắp thiếu đường tay, chưa làm lót/không giữ vật/hẹn tiếp. Tập chiều với bát thường xưởng: Dư buông sớm, Tấn giữ-đặt, dừng và tập tay không, không nâng bộ thật. Công xem chia thực, không cấn nợ. Xưởng từ chối giữ giờ mơ hồ trước ứng. Chủ báo giữ bố trí cũ/chưa dời/chưa người mới, phần dùng mới dừng không hủy trách nhiệm giữ150."
+    },
+    {
+      "moc": "Sáng9–hết12 tháng sau, chương 266–270",
+      "suKien": "Dư nhận công phân đồ thường của Hạnh sáng10 với nhiệm vụ/giờ rõ, để hộp dính riêng/không ôm chồng thêm, dọn kết đúng lượt và nhận đủ tiền thực. Đối sổ không đem tiền mới cấn nợ hay xóa lỗi/mất lượt. Chủ tới xưởng mang bản lỗi cạnh bản sửa, báo chưa dời/chưa người giờ muộn, không nhận buổi mới. Khép arc9: chịu phòng mất/giờ dùng mới dừng và chi sửa/mất khách, không bàn giao cả bộ hay phục hồi miễn. Tấn khỏe nhìn rõ, Dư chỉ tập tay không ở cuối arc; target420 nguyên."
     }
   ],
   "quanHe": [
@@ -1861,6 +1877,126 @@ export const STORY_INFO = {
         "soChuong": 250,
         "tieuDe": "Cái giá của một lối để trống",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Ô bàn không thể lấp ngay",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Lịch chưa có người",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Đường giẻ không đi qua miệng bát",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Cuộc gọi ngoài lượt đang làm",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Giờ cuối không nối sang ngày sau",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Chiếc giá chiếm phần phòng thật",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Câu hỏi trước khi để vật lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Không dùng tên thầy che phần mình",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Một bản in để ngay trong xưởng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Chỗ ngồi còn khi việc phải bỏ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-261",
+        "soChuong": 261,
+        "tieuDe": "Cái hộp được mang tới lúc hẹn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-262",
+        "soChuong": 262,
+        "tieuDe": "Lượt nhấc chỉ dành cho bát thường",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-263",
+        "soChuong": 263,
+        "tieuDe": "Tiền công của phần đã làm",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-264",
+        "soChuong": 264,
+        "tieuDe": "Một lời giữ giờ chưa được nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-265",
+        "soChuong": 265,
+        "tieuDe": "Giữ nguyên không phải để mặc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Xin một việc không cần giả giỏi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Phần đồ phải để riêng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Khoản không chuyển sang sổ người khác",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Bản lỗi vẫn được mang theo",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Khoảng trống có người chịu giữ",
+        "arc": "arc-09"
       }
     ]
   }
@@ -1884,4 +2020,4 @@ STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
