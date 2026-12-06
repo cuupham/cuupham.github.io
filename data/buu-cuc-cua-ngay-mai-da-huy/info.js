@@ -1020,6 +1020,36 @@ export const STORY_INFO = {
         "soChuong": 130,
         "tieuDe": "Người còn ngồi sau lời thú nhận",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Một bàn tay đặt xuống được",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Lối đi ngang qua chỗ ngồi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Mép bọc tuột khỏi đầu gối",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Một việc không được lấy để bù",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Phong bì ở đúng ngăn",
+        "arc": "arc-05"
       }
     ]
   }
