@@ -29,7 +29,8 @@ export const STORIES = [
     "tap-2",
     "tap-3",
     "tap-4",
-    "tap-5"
+    "tap-5",
+    "tap-6"
   ],
   "trangChiTiet": "truyen/lang-khong-duoc-goi-ten-nguoi-chet.html"
 },
