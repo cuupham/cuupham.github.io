@@ -1595,6 +1595,42 @@ export const STORY_INFO = {
         "arc": "arc-07"
       }
     ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Hai bộ ảnh",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Tấm ảnh không đi cùng chuyến xe",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Nét đỏ do chính tay vẽ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Khách cần một hình vừa chỗ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Lúc máy đang chạy việc khác",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Chủ mở phần mình đã gửi",
+        "arc": "arc-08"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1613,3 +1649,5 @@ STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
