@@ -1203,6 +1203,42 @@ export const STORY_INFO = {
         "arc": "arc-05"
       }
     ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Người ký phía bên kia",
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Giờ của hai người ký",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Hai bản đặt cạnh nhau",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Phần chưa hoàn tất",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Người muốn có việc sửa",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Lời hứa không nằm trong bìa",
+        "arc": "arc-06"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1211,3 +1247,5 @@ STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
