@@ -137,6 +137,10 @@ export const STORY_INFO = {
     {
       "moc": "Trưa–tối ngày 22, chương 116–120",
       "suKien": "Chủ chuyển phần xác nhận vận hành đã qua lượt mà không chào lô sáu. Hạnh nhận công đầu trả; Tấn nhận công đóng riêng, kiểm cũ và hợp đồng còn. Xưởng giữ lượt đơn thường; rút lô khép, chưa chuyển kho, hẹn sáng23 chỉ xem điều kiện giữ tạm."
+    },
+    {
+      "moc": "Sáng23–trưa24, chương 121–125",
+      "suKien": "Chủ nhận giữ tạm tại kho và trả phần chuẩn bị mới; tập bát thường ở xưởng. Buổi quan sát từng món: Tấn chuyển/đối vùng chân bát rồi trả về; bình không xoay khi thiếu bố trí, hũ chỉ nhìn vệt tại tựa, không lau/nâng. Kê cũ còn cần sắp lượt đối; chưa sửa/nhận kho."
     }
   ],
   "quanHe": [
@@ -993,6 +997,42 @@ export const STORY_INFO = {
         "arc": "arc-04"
       }
     ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Chỗ ở tạm của đất",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Khoảng dành cho người đứng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Bàn tay rút ra trước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Phía dưới chiếc bát",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Không xoay cho vừa ảnh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Đường mảnh chưa được lau",
+        "arc": "arc-05"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1000,3 +1040,4 @@ STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
