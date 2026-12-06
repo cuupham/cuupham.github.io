@@ -82,7 +82,11 @@ export const STORY_INFO = {
     },
     {
       "moc": "Ngày 19–21, chương 11–15",
-      "suKien": "Sáng19 Thêu ghé Nhiêu đúng hẹn, bà chưa nhớ lại mặt Cự; Đào nhận viền khăn có công riêng. Chuông trả sáng20. Ch20 âm lịch đối phả thấy hai chữ làm giỗ, chưa đọc phần khuất; ch21 Sản đưa sổ cũ có tiền cơm chưa đủ ngày và tên để trừ công. Dì chỉ xác nhận lời dặn miệng, không chắc thứ tự cũ; Thêu đi trả phòng trọ chiều21."
+      "suKien": "Sáng19 Thêu ghé Nhiêu đúng hẹn, bà chưa nhớ lại mặt Cự; Đào nhận viền khăn có công riêng. Chuông trả sáng20. Ngày20 đối phả thấy hai chữ làm giỗ, chưa đọc phần khuất; ch21 Sản đưa sổ cũ có tiền cơm chưa đủ ngày và tên để trừ công. Dì chỉ xác nhận lời dặn miệng, không chắc thứ tự cũ; Thêu đi trả phòng trọ chiều21."
+    },
+    {
+      "moc": "Chiều21 đến ngày24, chương 16–20",
+      "suKien": "Thêu trả tiền trọ đến sáng22 rồi trả phòng, trả tiền chở hòm về; góp gạo theo thỏa thuận, chưa thuê chỗ dài hạn. Nhiêu vẫn chưa nhớ mặt Cự ở buổi giao khăn ngày22, công khăn chia phần trả thuê và tiền gạo, chưa cấp sợi. Ngày23 dừng mở mép phả khi có vụn giấy, ghi tình trạng và giữ gốc trong tủ. Đào cho Tín xem một phần thư, nhận tên ông ngoại theo thư, không dựng mặt. Ngày24 Sản nhận tờ kèm ngoài bìa phả về hai họ/ngày giỗ/khoản công chưa rõ trả, chưa ai nhận trả tiền; lời kể bến và thư gốc vẫn ở nhà Đào."
     }
   ],
   "quanHe": [
@@ -184,6 +188,36 @@ export const STORY_INFO = {
         "id": "chuong-15",
         "soChuong": 15,
         "tieuDe": "Người đã nghe lời dặn",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Chìa khóa phòng trọ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Bữa cơm góp gạo",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Mép bồi không mở nữa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Ông ngoại trong lá thư",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Tờ giấy ở ngoài bìa",
         "arc": "arc-01"
       }
     ]
