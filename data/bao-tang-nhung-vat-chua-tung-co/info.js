@@ -249,6 +249,36 @@ export const STORY_INFO = {
         "soChuong": 10,
         "tieuDe": "Phần mỗi người giữ",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-11",
+        "soChuong": 11,
+        "tieuDe": "Danh mục chưa mở cửa",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-12",
+        "soChuong": 12,
+        "tieuDe": "Khoảng trắng quanh một ảnh",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-13",
+        "soChuong": 13,
+        "tieuDe": "Cuộc hẹn có người đi cùng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-14",
+        "soChuong": 14,
+        "tieuDe": "Phong bì được đếm lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-15",
+        "soChuong": 15,
+        "tieuDe": "Đất không vào lò",
+        "arc": "arc-01"
       }
     ]
   }
