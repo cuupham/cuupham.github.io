@@ -2540,5 +2540,132 @@ export const STORY_INFO = {
         "arc": "arc-12"
       }
     ]
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Trước ngày giỗ chung",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Bữa sáng được vay trước khi nhóm lửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Người đến hỏi không mang giấy của ai",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Công chép dừng ở mặt hàng đã giao",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Dì muốn nghe đến đâu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Đào tự hỏi phần tên của cha",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Tờ giấy không lấy từ chỗ đang bọc",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Cánh cửa nhận một yêu cầu mới",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Người đọc giữ quyền không nhận thay",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Muốn dừng phải được người đọc nhìn thấy",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Những điều tới được bàn tối mồng năm",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Một buổi công không dành để chờ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Mặt bàn vẫn còn một vật chưa khép",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Dòng chữ có thể đưa lại trước cửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Bến không để dành một chỗ cho người vắng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tín không chọn đi cùng lần này",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Tiền được đặt xuống trước nắm gạo",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Một người đi khỏi nhà sau bữa trưa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Bản giữ không phải bản được đọc",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Người giao giữ lần xác nhận cuối",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Điều đã chốt không khép hết những điều chưa biết",
+        "arc": "arc-13"
+      }
+    ]
   }
 };
