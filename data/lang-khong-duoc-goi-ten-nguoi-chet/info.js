@@ -2544,7 +2544,7 @@ export const STORY_INFO = {
   "tap13": {
     "id": "tap-13",
     "tenTap": "Tập 13 · Trước ngày giỗ chung",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-361",
@@ -2694,6 +2694,36 @@ export const STORY_INFO = {
         "id": "chuong-385",
         "soChuong": 385,
         "tieuDe": "Khoản nối chỉ tới trước bếp sáng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Buổi thuê kết thúc khi hàng còn đó",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Một phần tên không cần thêm lời hay",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Ghế phải rời tay người đang dùng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Bữa trước khi bàn buổi khác",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Ba việc đã có người giữ",
         "arc": "arc-13"
       }
     ]
