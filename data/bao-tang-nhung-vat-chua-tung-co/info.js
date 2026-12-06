@@ -829,6 +829,36 @@ export const STORY_INFO = {
         "soChuong": 95,
         "tieuDe": "Vệt chưa có ngày sinh",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Bản in không trắng lưng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Phần thầy tự nói",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Lượt nhận có giới hạn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Câu dễ được tin nhất",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Đề nghị do chủ ký",
+        "arc": "arc-04"
       }
     ]
   }
