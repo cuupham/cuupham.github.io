@@ -73,6 +73,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 4 sáng–trưa, chương 9–10",
       "suKien": "Tại cửa kho, Tấn dừng ký và không di chuyển vật; chỉ dẫn đổi nhãn và biên nhận để trống được đối với phiếu Hạnh; đội giữ chứng cứ từng phần, bắt đầu kế hoạch tìm lại bộ thật trước phiên bán dự kiến sau mười tám ngày."
+    },
+    {
+      "moc": "Ngày 4 chiều–ngày 5, chương 11–20",
+      "suKien": "Đối địa chỉ điểm xem trước; Dư hoàn ứng và dừng mẫu chưa nung. Buổi xem kho thấy sáu mặt trước, không nhấc hay nhận vật; thùng rỗng và nhãn rời cho biết đích dự kiến, chưa chứng minh chuyến đã đi. Tấn chưa nhận phí, từ chối xác nhận danh mục sai tên."
     }
   ],
   "quanHe": [
@@ -278,6 +282,36 @@ export const STORY_INFO = {
         "id": "chuong-15",
         "soChuong": 15,
         "tieuDe": "Đất không vào lò",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-16",
+        "soChuong": 16,
+        "tieuDe": "Cánh kính mở vào trong",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-17",
+        "soChuong": 17,
+        "tieuDe": "Bóng người ở mặt sau",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-18",
+        "soChuong": 18,
+        "tieuDe": "Vỏ thùng không kể hộ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-19",
+        "soChuong": 19,
+        "tieuDe": "Một cái bát được bỏ khỏi mép",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-20",
+        "soChuong": 20,
+        "tieuDe": "Phí cho một dòng đủ",
         "arc": "arc-01"
       }
     ]
