@@ -2511,6 +2511,36 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Giữ chỗ cho người chưa nhận",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Phần cửa được mở cho ai",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Một buổi không giữ bằng lời hứa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Tiền dành trước khi gọi người",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Người đến xem lối",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Một cánh cửa không đứng yên",
+        "arc": "arc-12"
       }
     ]
   }
