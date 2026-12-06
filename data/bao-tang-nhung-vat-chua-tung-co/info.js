@@ -1,0 +1,231 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "bao-tang-nhung-vat-chua-tung-co",
+  "tieuDe": "Bảo Tàng Những Vật Chưa Từng Có",
+  "nhanVat": [
+    {
+      "id": "tran-du",
+      "ten": "Trần Dư",
+      "aliases": [
+        "Dư"
+      ],
+      "vaiTro": "Thợ phục chế gốm; nhận làm mẫu tổng hợp, còn nợ thầy vì làm nứt bình tám năm trước."
+    },
+    {
+      "id": "le-tan",
+      "ten": "Lê Tấn",
+      "aliases": [
+        "Tấn",
+        "ông Tấn"
+      ],
+      "vaiTro": "Thầy của Dư, chủ xưởng; nhận kiểm tra bộ thật, muốn cứu xưởng bằng khoản phục chế gắn với bảo hiểm."
+    },
+    {
+      "id": "pham-kinh",
+      "ten": "Phạm Kính",
+      "aliases": [
+        "Kính"
+      ],
+      "vaiTro": "Chủ bộ sưu tập, thuê tạo mẫu và vận chuyển; kiểm soát tiếp cận kho."
+    },
+    {
+      "id": "dinh-hanh",
+      "ten": "Đinh Hạnh",
+      "aliases": [
+        "Hạnh"
+      ],
+      "vaiTro": "Điều hành đội vận chuyển nhỏ, thiếu tiền thuê xe; tự quyết việc mình ký."
+    },
+    {
+      "id": "vo-lien",
+      "ten": "Võ Liên",
+      "aliases": [
+        "Liên"
+      ],
+      "vaiTro": "Phụ trách tiếp nhận tại bảo tàng, chỉ xác nhận phần thuộc thẩm quyền."
+    },
+    {
+      "id": "bui-nam",
+      "ten": "Bùi Nam",
+      "aliases": [
+        "Nam"
+      ],
+      "vaiTro": "Thợ in phiếu giao nhận, nợ tiền giấy, giữ bản công việc theo phạm vi được phép."
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Ngày 1, chương 1–2",
+      "suKien": "Nhận ứng có điều kiện, nhìn bộ sáu vật qua tủ kính; chưa ai được đo trực tiếp."
+    },
+    {
+      "moc": "Ngày 2, chương 3–4",
+      "suKien": "Thử mút sai bằng bát mới, tách việc kê khỏi mẫu; Tấn cho Dư đọc hợp đồng kiểm tra ngày 4, nhận đã nghe hứa tiền phục chế sau tổn thất."
+    },
+    {
+      "moc": "Ngày 3 sáng, chương 5",
+      "suKien": "Đối ảnh chứng minh hai phần hình đến từ hai vật; Kính chấp nhận gọi mẫu tổng hợp và dấu MỚI, chưa chốt hạn thanh toán."
+    }
+  ],
+  "quanHe": [
+    {
+      "tu": "tran-du",
+      "den": "le-tan",
+      "moTa": "Thầy trò, nợ tiền bình nứt tám năm trước; Dư không muốn trả nợ bằng cách giúp hủy vật thật."
+    },
+    {
+      "tu": "tran-du",
+      "den": "dinh-hanh",
+      "moTa": "Hợp tác đối phiếu; không bảo lãnh phần chưa nhìn, mỗi người tự chịu chữ ký."
+    },
+    {
+      "tu": "le-tan",
+      "den": "pham-kinh",
+      "moTa": "Hai bên hợp đồng kiểm tra bộ thật; lời hứa tiền sửa sau tổn thất chưa thành quyền hưởng bảo hiểm."
+    }
+  ],
+  "kyThuat": [],
+  "highlightTechniques": {
+    "fromChapter": 1,
+    "mode": "first-per-chapter"
+  },
+  "mucTieuChuong": 420,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Hình chưa có vật",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "tomTat": "Nhận diện mẫu ghép, xác định chỉ dẫn đổi nhãn và ngăn một lần giao nhận sai; chưa nắm toàn bộ đường đi vật thật."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Những người giữ chìa",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "tomTat": "Tách các lần tiếp cận kho bằng lời chứng có nguồn; đội hợp tác nhưng không ai biết toàn bộ kế hoạch."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Đường về trước phiên bán",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "tomTat": "Tìm và tổ chức lấy lại nhóm vật bị chuyển, trả giá bằng việc công khai phần vi phạm của chính đội."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Giá của một lô rút",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "tomTat": "Trước phiên đấu giá, đưa bộ thật ra khỏi lô bán bằng chứng cứ và bên có thẩm quyền; chưa có quyền đưa thẳng về kho bảo tàng."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Chỗ ở tạm của đất",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "tomTat": "Bảo quản tạm, đối từng món và xử lý hư hại; không có chữa lành hoàn hảo."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Người ký phía bên kia",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "tomTat": "Đối hợp đồng của Tấn, làm rõ mong muốn hưởng tiền bảo hiểm và trách nhiệm thực tế."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Chuyến xe có người nhớ",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "tomTat": "Đối lời khai đội vận chuyển với đường đi hàng; mỗi người trả khoản nợ riêng mà không lấy Dư làm người phát ngôn."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Hai bộ ảnh",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "tomTat": "Truy nguồn hồ sơ ghép và việc sử dụng hình ảnh; các khoảng trống không tự thành bằng chứng."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Chi phí giữ nguyên",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "tomTat": "Bảo toàn bộ gốm trong tranh chấp, tiếp nhận sai sót chuyên môn và mất việc."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Bàn tay của thầy",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "tomTat": "Tấn đối diện giới hạn thị lực được phát triển có nguyên nhân ở tuyến sau; học tiếp cận xúc giác, không thêm năng lực thần kỳ."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Sổ nợ mở",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "tomTat": "Tách tiền đền bình cũ khỏi trách nhiệm mới; quan hệ thầy trò có thể tiếp tục mà không mua im lặng."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Kho chưa nhận",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "tomTat": "Giải quyết điều kiện bàn giao hợp lệ và người chịu phí; chốt các lời chứng còn đối được."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Tên đúng trên biên bản",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "tomTat": "Chuẩn bị bàn giao cuối, Dư sửa phần lời khai bất lợi cho mình, chấp nhận hệ quả nghề nghiệp."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Một vật được đặt xuống",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "tomTat": "391–419 hoàn thành điều kiện kho và trách nhiệm; 420 bộ gốm về kho an toàn, Dư hoàn tất lời khai, chấp nhận đình chỉ nghề; Tấn học phục chế xúc giác, món nợ được gọi đúng tên, quan hệ tiếp tục."
+    }
+  ],
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Hình chưa có vật",
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Cái bóng dưới vành bát",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Mặt sau không có thước",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Miếng mút bị khoét",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Trang cuối hợp đồng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Chiếc bát không có trong tủ",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
+STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
