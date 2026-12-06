@@ -149,6 +149,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 27–sáng29, chương 131–135",
       "suKien": "Đối ánh sáng hũ không kết biến đổi vệt. Chuẩn bị riêng bình, thử trống phải sửa đường thân cao. Tấn chuyển thấp bình sang tựa mới tại kho chủ; thêm vùng mép chân không đều chưa biết bản chất/thời điểm. Công mới được trả, công kiểm cũ còn; Dư chưa nâng gốm thật."
+    },
+    {
+      "moc": "Chiều29–sáng1 tháng tiếp sau, chương 136–140",
+      "suKien": "Chưa có mảnh rời để đối hay căn cứ chữa mép bình. Chắn ngoài được thử ở xưởng, sửa đường mở/cất; kho dọn lại lối người và đồ nhà có công riêng. Lắp chắn không chạm bình; chủ tự mở-dừng-làm lại và đóng được, trả xong công mới. Không kiểm soát khí hậu/niêm phong/nhận đủ sáu."
     }
   ],
   "quanHe": [
@@ -1098,6 +1102,36 @@ export const STORY_INFO = {
         "id": "chuong-135",
         "soChuong": 135,
         "tieuDe": "Phần sau của chiếc bình",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Mép chưa có mảnh ghép",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Tấm chắn chạm vào vật thử",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Đường đi của người quét kho",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Chỗ cất mặt chắn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Người giữ tự mở",
         "arc": "arc-05"
       }
     ]
