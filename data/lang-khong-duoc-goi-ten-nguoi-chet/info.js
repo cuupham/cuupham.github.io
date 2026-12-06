@@ -277,6 +277,10 @@ export const STORY_INFO = {
     {
       "moc": "Chương 286–290",
       "suKien": "286 trước bếp11 dùng bữa sáng được nhận cho thiếu ở285, ở chờ tính; đọc tờ kê giá với hai nét giữ chưa xác định ngày sửa, chủ tự nhận giá hiện tại/lĩnh đủ/ăn ngoài, về trước trưa trả bữa sáng và góp gồm ở sáng11 tới SÁNG14, còn ít riêng chưa đủ ngày kế.287 chiều11 dời áo phơi/lau lối, áo vá248 nguyên/chưa khô ngay, hình không đổi.288 sáng12 Thêu chờ mắt Đào/Tín, không hiểu hết hình nếp, mẹ con vẫn mất tiếng; chưa tin giao áo284.289 chiều12 Nhiêu tự thử câu mới/giấy bà giữ, không hồi mặt/bài cũ.290 tối12 review riêng sau sinh hoạt, không nguồn lịch sử mới tới Thêu/không mở hòm/bọc/gốc/phả/không sửa214 hay các ghi nguồn250/260/270; tờ82 CHIỀU17/8. Tiền tới SÁNG14 pending, review300 hoặc nguồn thật; arc10 partial."
+    },
+    {
+      "moc": "Chương 291–295",
+      "suKien": "291 sáng13 chép nhãn trên giấy chủ, sửa tờ nhòe bằng giấy chủ thêm/đối/lĩnh đủ, không phần tăng chưa chốt; ăn ngoài, tiền dành đủ nối14–17.292 chiều13 góp thật từ công291+phần lẻ nối tới SÁNG17; Bến mời Nhiêu uống nước sau trưa14, bà nhận buổi ngắn không bữa/không giấy.293 Nhiêu tới sau trưa14/rời đúng việc riêng, không lịch sử mới hay hình phát.294 sáng15 hỏi muốn nghe tuổi nhỏ rồi dừng vì chưa câu cụ thể, Bến không kể nguồn mới/không mở bọc, áo248 còn cấn/chưa tháo.295 sáng16 hỏi giá/mua đúng một tờ sạch bằng tiền riêng còn sau góp/không kho bù; về ăn phần đã góp, chưa viết tờ mới/nháp, chưa công sau291. Mốc SÁNG17 phải tính trước bếp; arc10 còn khép300/target420 nguyên."
     }
   ],
   "quanHe": [
@@ -2091,6 +2095,36 @@ export const STORY_INFO = {
         "id": "chuong-290",
         "soChuong": 290,
         "tieuDe": "Gấp phần đang biết lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-291",
+        "soChuong": 291,
+        "tieuDe": "Nhãn nằm trên gói đã đối",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-292",
+        "soChuong": 292,
+        "tieuDe": "Lời mời có giờ về",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-293",
+        "soChuong": 293,
+        "tieuDe": "Khách uống nước rồi về",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-294",
+        "soChuong": 294,
+        "tieuDe": "Hỏi dì thích điều nào",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-295",
+        "soChuong": 295,
+        "tieuDe": "Một tờ chưa được dùng",
         "arc": "arc-10"
       }
     ]
