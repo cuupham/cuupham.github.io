@@ -261,6 +261,10 @@ export const STORY_INFO = {
     {
       "moc": "Chương 266–270",
       "suKien": "266 trước bếp sáng2 góp phần còn công262 tới SÁNG3; trưa khách263 mang giấy thuê kèm Bến bảo đảm lời dùng được, Bến từ chối, Thêu không nhận điều kiện, khách lấy giấy về/không công hay đặt trước.267 chiều2 nhận lượt đọc đối sổ và gói hiện có, dời ra sáng với chủ tự kiểm hàng, dòng nhòe để chưa đối không đoán; giao/lĩnh công đã chốt, trả bữa ngoài, tiền còn riêng.268 trước bếp sáng3 góp từ công267 tới SÁNG5, rồi mua đúng một tờ sạch bằng phần còn riêng theo giá hỏi; không mua lại giấy258/không khôi phục kho, bổ sung nháp việc259 không đụng giấy nguồn.269 chiều3 Thêu nhận mình từng muốn dì tự bảo đảm để lấy công, Bến nhận đã muốn cầm nhưng chưa cầm; không san lại trách nhiệm cũ, chưa hứa ở dài hay tha hết.270 tối3 ăn trước/rà sau, thêm ghi riêng sự kiện266 nguồn trực tiếp và lời kể269 tách nguồn, không sửa bản214 hai nơi/ghi250/260; tờ82 vẫn CHIỀU17/8, chưa nguồn lịch sử mới tới Thêu, không mở hòm/gốc/bọc mẹ/phả/không thử gọi, review280 hoặc nguồn thật. Đào/Tín chưa tiếng ở264, Nhiêu chưa tin hồi mặt. Arc09 khép bước bỏ quyền bảo đảm dù mất lượt, tình thân còn đau/không toàn bộ lịch sử khép; tap9 HOAN_THANH đủ241–270, serial DANG_RA, target420/plannedEnding420 nguyên. Mốc SÁNG5 pending phải xử lý trước vượt."
+    },
+    {
+      "moc": "Chương 271–275, sáng4–trưa5 tháng hiện hành âm lịch",
+      "suKien": "271 sáng4 Thêu không nhận bữa canh hiện tại làm chứng bữa tuổi nhỏ; không ký ức mới hay mất mới.272 chiều4 Nhiêu nhờ đọc đúng đoạn câu mới và giữ góc, giấy/dấu238 vẫn bà giữ, không hồi bài cũ; Thêu hỏi việc chưa có công.273 tối4 đọc lại trải nghiệm135, quyết định chưa vẽ hình bàn tay vì thiếu chi tiết; tờ nhàu chưa nét mới, không mở gốc/bọc/hòm.274 TRƯỚC bếp SÁNG5 nhận đúng một bữa sáng ĐƯỢC CHO, không vay/không bù công nuôi, phần ở sáng5 chưa tính, hẹn trước trưa.275 cùng sáng nhận một bản lời nhắn cho người sống, giá gồm tờ sạch mua268; đối lời/giá trước viết, không ghi ngày đã được nhận khi chưa ai nhận, giao bản/lĩnh đủ, tờ sạch268 đã ra khỏi túi. TRƯỚC trưa5 góp từ công275 gồm phần ở sáng5, từ trưa5 tới SÁNG7; bữa sáng cho không đổi thành nợ, chưa việc nối/chưa mua bù giấy. Arc10 partial, lịch sử review280 hoặc nguồn thật/ending420 nguyên."
     }
   ],
   "quanHe": [
@@ -1949,6 +1953,43 @@ export const STORY_INFO = {
         "soChuong": 270,
         "tieuDe": "Bữa tối không đợi một lời tha",
         "arc": "arc-09"
+      }
+    ]
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Chỗ trống trong tuổi thơ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Bát canh đang nóng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Đọc tới chỗ bà dừng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Không vẽ thêm người đứng cạnh",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Nói trước khi nhóm bếp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Tờ sạch có giá của nó",
+        "arc": "arc-10"
       }
     ]
   }
