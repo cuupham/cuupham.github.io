@@ -181,6 +181,22 @@ export const STORY_INFO = {
     {
       "moc": "Trưa27 tháng tiếp sau–chiều6 tháng kế tiếp, chương 191–210",
       "suKien": "Người lái khảo sát sáng4 tự đối phần đứng bên xe/không nhận sáu kiện, cho dẫn tới chủ. Chủ trình riêng đoạn yêu cầu nhận ở điểm xem; phía nhận kể ký ức đồ chứa tới cửa, chưa ngày/kiểm bên trong/người thực hiện quãng từ kho. Không nối thành toàn đường. Lượt đồ thường phải dời189 đổi nhận tầng dưới, giao và trả công mới198, không hoàn khoản chờ.201 người dự cuối đóng186 cho dẫn đúng đoạn gồm giới hạn tới chủ.207 Liên nhận CHỈ câu Dư tự giới hạn, không duyệt đường xe/nhận vật.209–210 khép đợt đối từng nguồn, giữ khoảng thiếu/quyền ảnh/cost; không giấy miễn chung, không mở hợp đồng đã kết. Tấn khỏe nhìn rõ; Dư tập vật thường còn dừng, chưa nâng bộ thật."
+    },
+    {
+      "moc": "Sáng7–sáng11 tháng kế tiếp, chương 211–215",
+      "suKien": "Mở arc Hai bộ ảnh bằng tách hình đặt mẫu, ảnh Hạnh/bản làm việc xưởng và ảnh phần thử. Dư tách lớp nét mình vẽ, giữ bản cũ; Hạnh chưa cho chuyển gốc. Nam chưa mở nguồn phiếu mới. Kính tự mở một phần tin gửi hình làm tư liệu giới thiệu tại bàn ngoài cho Dư đọc/ghi riêng, chưa xem đủ mép/chưa chuyển nguồn hay xác định tác giả hình."
+    },
+    {
+      "moc": "Chiều12–hết15 tháng kế tiếp, chương 216–220",
+      "suKien": "Chủ tự mở đủ mép hình trên máy, không sao/tệp/đáy mới; cho dẫn đúng câu gửi tới đúng đầu nhận. Hạnh cùng đối hai vùng cũ tại xưởng, không chuyển gốc hay nhận toàn trang. Kính nối đầu liên hệ tư liệu, nơi ấy hẹn sáng16 bàn khách xem giấy lưu nếu tìm được. Dư trả bàn/giờ công xưởng, tự lo đi lại; Nam in tờ hỏi chữ thường có khoản mới trả/nhận riêng, không chứng nguồn tin."
+    },
+    {
+      "moc": "Sáng16–hết18 tháng kế tiếp, chương 221–225",
+      "suKien": "Người giữ tư liệu mở giấy bố trí lưu trong túi, cho đọc vùng hình/chữ và ghi cắt cho vừa ô; không tệp nguồn/chụp/sao/bản phát tương ứng. Cắt khuôn không chứng người ghép hình. Cho dẫn đúng đoạn tới Kính. Dư tự nhận phần thử đất sống đã dừng, không bịa gỡ tên khỏi tờ11 vốn không tên; tập bát thường dừng trước nâng. Kính viết riêng phần cung cấp hình/không chứng vật nguyên bản hay đủ sáu, cho gửi đúng đầu nhận. Nam in chữ tách hai nguồn, Dư trả khoản mới, chưa được nhận lưu."
+    },
+    {
+      "moc": "Ngày19–sáng21 tháng kế tiếp, chương 226–230",
+      "suKien": "Đề nghị lưu lời bổ sung cạnh đúng giấy cũ, không thay/xóa hay áp toàn bìa. Hạnh chỉ đọc phần Dư, không cho dẫn nhận xét/gốc. Dư từ chối chữ độc lập do quan hệ/đã nhận làm mẫu; Kính tự quyết giữ đoạn mình cho. Sáng21 người giữ gọi chủ đối đúng đoạn, nhận riêng nguồn từng người; cất giấy cũ/lời bổ sung ở hai túi đối diện cùng liên hệ và thực nhận lưu. Không duyệt toàn hồ sơ/cùng tệp/đầu nguồn/bản phát/mọi nơi sửa/nhận vật. Dư báo đúng quyền; chi phí không hoàn, Tấn khỏe nhìn rõ/Dư chưa nâng bộ thật. Arc8 còn231–240, kết420 nguyên."
     }
   ],
   "quanHe": [
@@ -1595,6 +1611,132 @@ export const STORY_INFO = {
         "arc": "arc-07"
       }
     ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Hai bộ ảnh",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Tấm ảnh không đi cùng chuyến xe",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Nét đỏ do chính tay vẽ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Khách cần một hình vừa chỗ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Lúc máy đang chạy việc khác",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Chủ mở phần mình đã gửi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Mép nằm ngoài khung xem",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Ảnh của chị ở lại máy chị",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Một chỗ ngồi phải trả lại",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Đầu nhận không giữ mọi bản",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Một tờ hỏi không cần hình",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Tờ giấy còn nằm trong túi trong",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Chữ bên ngoài đường cắt",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Cái tên không có trên tờ đó",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Đừng sửa mất dấu đã dùng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Khoảng trắng giữ hai giọng nói",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Lời bổ sung không có chữ thay thế",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Không mượn mắt người chụp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Một dòng độc lập không thể thêm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Hai mặt giấy cùng được nhìn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Phần chữ được nhận cạnh hình",
+        "arc": "arc-08"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1613,3 +1755,5 @@ STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
