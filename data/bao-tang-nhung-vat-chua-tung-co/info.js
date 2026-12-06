@@ -1499,6 +1499,36 @@ export const STORY_INFO = {
         "soChuong": 195,
         "tieuDe": "Một buổi không sinh chuyến",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Tin gửi chỉ có một đầu",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Phía nhận kể từ cửa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Chuyến thường đi hết phần nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Bàn tay trả lại vật thường",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Quãng giữa không được vẽ",
+        "arc": "arc-07"
       }
     ]
   }
