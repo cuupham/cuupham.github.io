@@ -99,6 +99,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày9–12 tháng chín âm lịch, chương41–45",
       "suKien": "Đào làm xong phần viền, để lại góc khăn cũ có nguy cơ bục chưa nhận giá; chủ mang về, chị nhận đủ phần xong nhưng mất cơ hội sửa thêm, chưa có việc mới. Tín vá áo của mình, dì giúp giữ buổi ở nhà theo hẹn. Trận mưa ch43 cho thấy chỗ ngói cũ còn dột, ngoài tủ góc trong chưa thấy nước, không mở nên chưa biết bên trong. Sản đi tìm người giao sổ ngày11 chưa gặp, không có lời mới. Nhiêu chưa nhớ mặt Cự, phạm vi bản cơm không đổi. Thêu chốt sáng13 lên huyện hỏi việc, không ăn tối13, chưa hứa giờ về14; chiều12 ghé ăn nhà dì theo lượng đã hỏi. Mất tiếng/nợ thuê/công ghe và nguồn lịch sử chưa giải."
+    },
+    {
+      "moc": "Chiều12–tối15 tháng chín âm lịch, chương46–50",
+      "suKien": "Thêu ăn bữa đã hỏi ở nhà dì, từ chối chuyển hòm sang, đi huyện sáng13/về chiều14. Nhận một việc chép ngắn đã lĩnh tiền, trả trọ theo đêm/ăn/đường, chưa có việc nối; chốt ở nhà Đào tới17 tính lại, phần góp chưa thành thuê phòng dài hạn. Ngày13 Đào phải theo chạm vai Tín khi con ra ngõ theo lá, giặt xong mới cùng đi; dì ghé qua bữa trưa, không trông cả ngày. Ngày15 Sản báo có người hỏi gộp tiền bếp thành tiền cho nhà; ông giữ rõ khoản thuê nhặt/rửa rau và vo gạo, không trừ công ghe. Đối giấy hiện tại với Đào, nghe Nhiêu giữ đúng phạm vi bản cơm, không mở phả, không có nguồn cũ mới. Dì chưa thêm nguồn lời dặn/không chắc danh người giao chìa; trách nhiệm giấu nguy cơ vẫn còn. Nhà mất tiếng, mặt Cự chưa hồi, nợ thuê và công ghe còn; chìa/gốc vẫn Sản, bản đầy đủ/thư vẫn nhà Đào, mái cũ còn dột chưa thêm kết quả sửa."
     }
   ],
   "quanHe": [
@@ -387,6 +391,36 @@ export const STORY_INFO = {
         "id": "chuong-45",
         "soChuong": 45,
         "tieuDe": "Một buổi không nhận công",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Bữa tối trước ngày đi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Chỗ nhìn thấy mẹ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Tiền mang về có phần đã tiêu",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Không đổi tên khoản chi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Chỗ trống không đem lấp",
         "arc": "arc-02"
       }
     ]
