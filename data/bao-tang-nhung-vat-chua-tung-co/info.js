@@ -117,6 +117,10 @@ export const STORY_INFO = {
     {
       "moc": "Chiều ngày 20, chương 76–80",
       "suKien": "Tách dự trù theo người/xe hiện có; Nam cho dẫn đúng nguồn phiếu, Tấn nhận riêng công thao tác mới buổi19. Dư/Tấn tự khai vai trò tới nơi giữ và đầu mối câu hỏi lô; Tấn đối và đóng bát, kiện còn ở điểm xem, bình cao chưa nâng, hũ giữ riêng chưa đóng."
+    },
+    {
+      "moc": "Cuối chiều ngày 20–sáng ngày 21, chương 81–85",
+      "suKien": "Tấn đối/đóng bình cao; chủ trả phần đặt chuyến hai kiện, Hạnh chốt xe/người theo điều kiện mới. Sáng21 giao hai kiện ra xe, vận chuyển tới cửa kho chủ có chậm đường; đầu trả đang dọn vật chắn, chưa hạ. Hũ giữ riêng tại điểm xem, chưa nhận đóng/chưa xe."
     }
   ],
   "quanHe": [
@@ -724,6 +728,36 @@ export const STORY_INFO = {
         "id": "chuong-80",
         "soChuong": 80,
         "tieuDe": "Khoảng rỗng trong thùng bát",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-81",
+        "soChuong": 81,
+        "tieuDe": "Khoảng đứng phía sau bình",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-82",
+        "soChuong": 82,
+        "tieuDe": "Giờ xe được nhận sau cùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-83",
+        "soChuong": 83,
+        "tieuDe": "Người tới sau không ký buổi trước",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-84",
+        "soChuong": 84,
+        "tieuDe": "Qua góc cửa bằng cả chiếc kiện",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-85",
+        "soChuong": 85,
+        "tieuDe": "Đường không nằm trong bản vẽ",
         "arc": "arc-03"
       }
     ]
