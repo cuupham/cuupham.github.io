@@ -145,6 +145,10 @@ export const STORY_INFO = {
     {
       "moc": "Trưa24–sáng26, chương 126–130",
       "suKien": "Ảnh cũ chưa đủ ghép/mốc ngày; đối kê cũ tại điểm xem, không mang về hay kết gây vệt. Chủ trả các công mới đúng phần; chuẩn bị và thử trống có sửa khoảng tay. Tấn chuyển thấp hũ sang đỡ mới tại kho chủ, Dư không nâng. Có mốc nhìn/ảnh sáng26, chưa kết bản chất vệt/chưa sửa hay giao kho."
+    },
+    {
+      "moc": "Ngày 27–sáng29, chương 131–135",
+      "suKien": "Đối ánh sáng hũ không kết biến đổi vệt. Chuẩn bị riêng bình, thử trống phải sửa đường thân cao. Tấn chuyển thấp bình sang tựa mới tại kho chủ; thêm vùng mép chân không đều chưa biết bản chất/thời điểm. Công mới được trả, công kiểm cũ còn; Dư chưa nâng gốm thật."
     }
   ],
   "quanHe": [
@@ -1064,6 +1068,36 @@ export const STORY_INFO = {
         "id": "chuong-130",
         "soChuong": 130,
         "tieuDe": "Một góc được để nhìn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Bóng của một đường mảnh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Chiếc bình cao hơn bàn tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Khoảng dành cho một thân cao",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Một vòng không đi hết",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Phần sau của chiếc bình",
         "arc": "arc-05"
       }
     ]
