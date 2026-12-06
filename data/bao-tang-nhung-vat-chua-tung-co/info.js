@@ -2793,6 +2793,36 @@ export const STORY_INFO = {
         "soChuong": 395,
         "tieuDe": "Bản tính phải trả bằng vật rỗng",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Kính mở tới khoảng nào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Người phải đi cùng chiếc khung",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Tên gọi đặt cạnh mặt thấy",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Việc được nhường trước khi có án",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Buổi gặp chưa có đồ khách",
+        "arc": "arc-14"
       }
     ]
   }
