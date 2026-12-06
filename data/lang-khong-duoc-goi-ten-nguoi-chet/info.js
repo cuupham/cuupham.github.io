@@ -2605,6 +2605,36 @@ export const STORY_INFO = {
         "soChuong": 370,
         "tieuDe": "Những điều tới được bàn tối mồng năm",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Một buổi công không dành để chờ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Mặt bàn vẫn còn một vật chưa khép",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Dòng chữ có thể đưa lại trước cửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Bến không để dành một chỗ cho người vắng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Tín không chọn đi cùng lần này",
+        "arc": "arc-13"
       }
     ]
   }
