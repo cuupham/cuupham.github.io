@@ -173,6 +173,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng5–sáng7 tháng11 âm lịch, chương146–150",
       "suKien": "146 làm buổi chia hàng/gói khô ở chợ, không nhận đoạn đội mưa, nhận công phần xong.147 Bến đồng ý kể giới hạn tờ giấy với Đào; Thêu kể phần hai mặt/nguồn nhận/âm127, không giao bản hay phần trải nghiệm.148 sáng6 góp tới sáng7 từ công146; hỏi giá đường hiện tại, tính hai chiều và bữa rồi chọn sáng7 đi huyện hỏi việc ban ngày, chưa hẹn có công hay về.149 so/gói bản riêng, gốc vẫn Bến, không hỏi lặp nguồn.150 trước đi góp thêm tới sáng8 từ phần còn công146, Bến nhận; đi huyện với túi nghề/bản riêng, chưa tới huyện/chưa thu. Arc05 khép bước đối giấy với điều nhớ, không xác nhận chữ mẹ/tiếng đêm1, không hồi tiếng/mặt; trách nhiệm chủ lễ chưa xóa."
+    },
+    {
+      "moc": "Sáng7–chiều9 tháng11 âm lịch, chương151–155",
+      "suKien": "151 Thêu tới huyện, chỉ nhận/hoàn tất/lĩnh công một phần kê đã giao, trả bữa/đường về chiều7, mua riêng phần ăn tối;152 sáng8 góp thực từ công151 tới sáng10. Bến chép riêng phần tự nhận70, không câu đáp Đào;153 Thêu mời Sản tới;154 sáng9 Sản nhận bản lời Bến, để giấy nhận, chỉ giữ riêng/chưa quyền phát. Tờ nhận82 vẫn Thêu, không nguồn tiền nhiệm mới.155 Đào tự tới hỏi việc áo cho sáng10, giữ riêng câu không dùng việc nhận bản thành đồng ý giấy nhà; chưa công áo/giọng hồi."
     }
   ],
   "quanHe": [
@@ -1113,6 +1117,43 @@ export const STORY_INFO = {
         "soChuong": 150,
         "tieuDe": "Tên ở trên bản chép",
         "arc": "arc-05"
+      }
+    ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Những chủ lễ trước",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Chỗ trống giữa hai việc",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Không nhận hộ một lời tha",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Lời mời không mang theo giấy",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Người giữ chìa đọc phần mình",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Bản nhận nằm lại trong nhà",
+        "arc": "arc-06"
       }
     ]
   }
