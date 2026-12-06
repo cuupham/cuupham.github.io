@@ -560,8 +560,45 @@ export const STORY_INFO = {
         "arc": "arc-02"
       }
     ]
+  },
+  "tap3": {
+    "id": "tap-3",
+    "tenTap": "Tập 3 · Một người không thể có mặt khắp nơi",
+    "cacChuong": [
+      {
+        "id": "chuong-61",
+        "soChuong": 61,
+        "tieuDe": "Chỗ chờ mà Vân chưa quay lại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-62",
+        "soChuong": 62,
+        "tieuDe": "Lời xin lỗi không nhấc được người",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-63",
+        "soChuong": 63,
+        "tieuDe": "Không ai nhận cả gian",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-64",
+        "soChuong": 64,
+        "tieuDe": "Cốc nước đặt xuống trước lời gọi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-65",
+        "soChuong": 65,
+        "tieuDe": "Đường may được gọi từ phía dưới",
+        "arc": "arc-03"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
