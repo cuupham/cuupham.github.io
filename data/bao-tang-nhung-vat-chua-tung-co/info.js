@@ -177,6 +177,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng11–chiều14 tháng tiếp sau, chương 166–170",
       "suKien": "Mua vật liệu thường/đối tiền thừa từ khoản thực nhận. Chủ tự nhận lời về khả năng, không giấy chọn/chi được đưa ra trong buổi. Tấn tự gửi bổ sung quan hệ và kỳ vọng với đoạn chủ cho dẫn; Liên nhận sáng13 theo nguồn người liên quan, chưa xác minh/nhận vật/tha trách nhiệm. Chiều14 hai người ký giữ phần chưa thống nhất và hẹn sáng16 đối đề nghị kết thúc nghĩa vụ, chưa thanh lý. Dư rời đúng giờ, không viết thay."
+    },
+    {
+      "moc": "Trưa27 tháng tiếp sau–chiều6 tháng kế tiếp, chương 191–210",
+      "suKien": "Người lái khảo sát sáng4 tự đối phần đứng bên xe/không nhận sáu kiện, cho dẫn tới chủ. Chủ trình riêng đoạn yêu cầu nhận ở điểm xem; phía nhận kể ký ức đồ chứa tới cửa, chưa ngày/kiểm bên trong/người thực hiện quãng từ kho. Không nối thành toàn đường. Lượt đồ thường phải dời189 đổi nhận tầng dưới, giao và trả công mới198, không hoàn khoản chờ.201 người dự cuối đóng186 cho dẫn đúng đoạn gồm giới hạn tới chủ.207 Liên nhận CHỈ câu Dư tự giới hạn, không duyệt đường xe/nhận vật.209–210 khép đợt đối từng nguồn, giữ khoảng thiếu/quyền ảnh/cost; không giấy miễn chung, không mở hợp đồng đã kết. Tấn khỏe nhìn rõ; Dư tập vật thường còn dừng, chưa nâng bộ thật."
     }
   ],
   "quanHe": [
@@ -1469,6 +1473,126 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Bản đường đi còn chỗ trắng",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Khoảng hẹn không giữ xe",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Đầu nhận ở tầng dưới",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Người lái buổi khảo sát",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Rời bàn trước người hỏi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Một buổi không sinh chuyến",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Tin gửi chỉ có một đầu",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Phía nhận kể từ cửa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Chuyến thường đi hết phần nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Bàn tay trả lại vật thường",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Quãng giữa không được vẽ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-201",
+        "soChuong": 201,
+        "tieuDe": "Cả chữ ngoài cũng được gửi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-202",
+        "soChuong": 202,
+        "tieuDe": "Phần giảm không nằm ở người mang",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-203",
+        "soChuong": 203,
+        "tieuDe": "Trang giấy không in sẵn lời nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-204",
+        "soChuong": 204,
+        "tieuDe": "Chủ tự gọi phần mình",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-205",
+        "soChuong": 205,
+        "tieuDe": "Không dùng bữa cơm để cấn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-206",
+        "soChuong": 206,
+        "tieuDe": "Mưa ở ngoài phần việc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-207",
+        "soChuong": 207,
+        "tieuDe": "Liên nhận câu của Dư",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-208",
+        "soChuong": 208,
+        "tieuDe": "Thầy không ký dưới trang con",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-209",
+        "soChuong": 209,
+        "tieuDe": "Buổi cuối không chờ đủ người",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-210",
+        "soChuong": 210,
+        "tieuDe": "Những người đã về công mình",
+        "arc": "arc-07"
       }
     ]
   }
@@ -1488,4 +1612,4 @@ STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
