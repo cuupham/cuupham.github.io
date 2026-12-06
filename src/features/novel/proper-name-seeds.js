@@ -1,9 +1,26 @@
 // Generated canon seeds: node tools/proper-names/generate.mjs; runtime info + chapter inference remain current.
 export const PROPER_NAME_SEEDS = {
+  "buu-cuc-cua-ngay-mai-da-huy": [
+    "An",
+    "Chăn",
+    "Hạnh",
+    "Lâm",
+    "Lê Tần",
+    "Nguyễn An",
+    "Phạm Lâm",
+    "Phạm Vân",
+    "Tần",
+    "Vân",
+    "Xe",
+    "Đỗ Hạnh"
+  ],
   "bao-tang-nhung-vat-chua-tung-co": [
+    "Bàn",
     "Bùi Nam",
+    "Chi",
     "Dư",
     "Hạnh",
+    "Kho",
     "Kính",
     "Liên",
     "Lê Tấn",
