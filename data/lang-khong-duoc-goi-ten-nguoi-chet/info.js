@@ -2261,6 +2261,36 @@ export const STORY_INFO = {
         "soChuong": 315,
         "tieuDe": "Bát thứ ba chưa có người ăn",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Giữ đúng đầu vải",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Câu được giữ không phải câu đem treo",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Nháp được cất sau câu đáp",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Để dì ngủ một giấc",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Phần khép lại trên nháp hiện tại",
+        "arc": "arc-11"
       }
     ]
   }
