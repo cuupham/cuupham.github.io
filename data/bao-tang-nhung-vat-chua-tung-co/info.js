@@ -1659,6 +1659,36 @@ export const STORY_INFO = {
         "soChuong": 220,
         "tieuDe": "Một tờ hỏi không cần hình",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Tờ giấy còn nằm trong túi trong",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Chữ bên ngoài đường cắt",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Cái tên không có trên tờ đó",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Đừng sửa mất dấu đã dùng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Khoảng trắng giữ hai giọng nói",
+        "arc": "arc-08"
       }
     ]
   }
