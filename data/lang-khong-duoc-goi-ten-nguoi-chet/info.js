@@ -2635,6 +2635,36 @@ export const STORY_INFO = {
         "soChuong": 375,
         "tieuDe": "Tín không chọn đi cùng lần này",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Tiền được đặt xuống trước nắm gạo",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Một người đi khỏi nhà sau bữa trưa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Bản giữ không phải bản được đọc",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Người giao giữ lần xác nhận cuối",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Điều đã chốt không khép hết những điều chưa biết",
+        "arc": "arc-13"
       }
     ]
   }
