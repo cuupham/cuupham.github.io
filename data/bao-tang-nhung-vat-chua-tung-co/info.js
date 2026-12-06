@@ -2219,6 +2219,36 @@ export const STORY_INFO = {
         "soChuong": 305,
         "tieuDe": "Khoản trả không lấy từ bữa sau",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Cuộc gọi không đi qua cuốn sổ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Một chuyến thường có đường quay lại",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Túi khăn trở lại tay người giao",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Câu hỏi trước bữa ăn",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Một trang có thể đọc lại",
+        "arc": "arc-11"
       }
     ]
   }
