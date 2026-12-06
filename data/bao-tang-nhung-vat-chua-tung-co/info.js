@@ -1469,6 +1469,36 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Bản đường đi còn chỗ trắng",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Khoảng hẹn không giữ xe",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Đầu nhận ở tầng dưới",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Người lái buổi khảo sát",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Rời bàn trước người hỏi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Một buổi không sinh chuyến",
+        "arc": "arc-07"
       }
     ]
   }
