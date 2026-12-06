@@ -2665,6 +2665,36 @@ export const STORY_INFO = {
         "soChuong": 380,
         "tieuDe": "Điều đã chốt không khép hết những điều chưa biết",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Bút đặt xuống ở đầu còn thiếu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Chỗ ở nhà không thành chỗ đứng canh",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Sản bước ra thay vì đưa tờ giấy",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Bến dành buổi sáng cho bàn tay mình",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Khoản nối chỉ tới trước bếp sáng",
+        "arc": "arc-13"
       }
     ]
   }
