@@ -2727,5 +2727,42 @@ export const STORY_INFO = {
         "arc": "arc-13"
       }
     ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Tên được phép gọi",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Ngày được đề nghị chưa giữ chân người nào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Khoảng giờ Thêu tự nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Ngưỡng cửa còn dành cho người đi qua",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Bữa vay có người nhận trả",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Đi nghe không cần mang theo một vai",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
