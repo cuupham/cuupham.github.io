@@ -241,6 +241,10 @@ export const STORY_INFO = {
     {
       "moc": "Chương 231–235",
       "suKien": "231 sáng21 Bến cho nợ riêng bữa sáng, khoản ở chờ tính chiều; Thêu nhận việc ghi hai bó vải, buộc tháo bó kín/loại tấm hẹp, ứng phần đã làm trả bữa trưa, hẹn đầu chiều.232 giao đủ hai bó, không ghép gói chưa chọn; lĩnh phần còn sau ứng, mua đồ ăn, trả nợ sáng và góp ăn ở thực tới SÁNG23.233 sáng22 chưa có công mới, Lành giúp kéo tấm phủ không nhận giữ hàng vô hạn, tự đáp chưa nhận dòng cha/không gửi lời tới mẹ, không giao giấy.234 trưa22 Đào giao áo đã sửa đúng phần, khách trả đủ công riêng; vùng mỏng chưa thuê sửa, Tín chạm/chờ mẹ nhìn, mẹ con chưa tiếng.235 trưa22 Bến chỉ nhận nhớ có bữa Lụa ngồi một chỗ, không ngày/dáng cố định/nguồn giọng; tự bác nhận chủ buổi dù ghế đã sửa, chưa nhận lễ/khách không vào. Thêu chưa công mới, mốc SÁNG23 phải xử lý trước vượt. Không mở phả/gốc/hòm/bọc mẹ, carry230 nguyên, chưa nguồn lịch sử mới."
+    },
+    {
+      "moc": "Chương 236–240",
+      "suKien": "236 chiều22 Thêu nhận/làm/đối/lĩnh công nhãn cho gói thực ở chợ, không lấy công dự tính huyện; trả bữa ngoài, tối góp từ tiền thật tới SÁNG25 trước mốc23.237 sáng23 Sản nhận cất giấy việc riêng tách giấy được phép dùng cửa; Thêu chỉ giúp kê chỗ để không đọc bản người khác, không gom câu/không nhập phả.238 trưa23 Nhiêu tự chọn học câu mới, không gọi là bài chồng/không hồi mặt, giấy câu mới vẫn bà giữ.239 chiều23 Thêu nhận chép lời nhờ hiện tại, từ chối tự thêm ngày việc cũ chưa nguồn, lĩnh công phần được nhận/ăn ngoài, còn tiền riêng chưa góp thêm.240 tối23 review nguồn riêng tới Thêu, tờ82 vẫn CHIỀU17/8/carry230 nguyên + giấy góp tới SÁNG25, không nguồn hai họ/ba chuyến/ngày chết/bến/nét dẫn/người viết/chủ bàn tay/giọng mẹ/mặt Nhiêu hồi. Bến tự giữ câu214 hai nơi/không nhận chủ lễ; Thêu không đưa một bản kết chung hay lấy dì thay mẹ. Arc08 khép bước quyền giữ/rút/bác không bản toàn tri, lịch sử còn review250 hoặc nguồn thật; tap8 HOAN_THANH đủ211–240/serial DANG_RA, target420/plannedEnding420 nguyên."
     }
   ],
   "quanHe": [
@@ -1561,7 +1565,7 @@ export const STORY_INFO = {
   "tap8": {
     "id": "tap-8",
     "tenTap": "Tập 8 · Cuốn phả nhiều tay",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-211",
@@ -1711,6 +1715,36 @@ export const STORY_INFO = {
         "id": "chuong-235",
         "soChuong": 235,
         "tieuDe": "Bát của người đang ngồi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Lượt việc ở ngay trước mặt",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Mặt bàn không phải chỗ gửi chung",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Bà chọn câu đang học",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Một ngày không tự điền được",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Những bản không ghép thành một tiếng",
         "arc": "arc-08"
       }
     ]
