@@ -822,6 +822,36 @@ export const STORY_INFO = {
         "soChuong": 100,
         "tieuDe": "Bản đồ có chỗ ngồi",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Điều chưa lấy được không vô chủ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Công việc nằm trong thùng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Tiếng gọi có người nhận tên",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Để ướt không phải cho đi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Cổng khép sau câu cuối",
+        "arc": "arc-04"
       }
     ]
   }
