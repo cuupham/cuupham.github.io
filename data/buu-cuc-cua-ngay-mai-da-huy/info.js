@@ -916,6 +916,36 @@ export const STORY_INFO = {
         "soChuong": 115,
         "tieuDe": "Giọt rơi lên trang đang mở",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Khoảng giấy không đọc được nữa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Lượt bàn của người đang chờ giấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Chiếc hộp không phải dấu đánh chỗ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Bản đồ có người trả lời",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Giữ lại phần đường đã dùng",
+        "arc": "arc-04"
       }
     ]
   }
