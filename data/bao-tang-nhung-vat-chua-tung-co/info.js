@@ -2667,6 +2667,36 @@ export const STORY_INFO = {
         "soChuong": 375,
         "tieuDe": "Tên người ghi ở buổi tới",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Mép khăn không nằm yên",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Bản xem không có đáy bình",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Tiền giữ một quãng cửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Góc hộp cứ bật lên",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Đường quay lại bị lấp",
+        "arc": "arc-13"
       }
     ]
   }
