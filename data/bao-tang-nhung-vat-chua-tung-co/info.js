@@ -81,6 +81,22 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 6–8, chương 21–30",
       "suKien": "Tách chuyến đồ chuẩn bị khỏi bộ thật; Nam tự xác nhận nguồn phiếu, Liên xác nhận phần sổ nhận. Dư chỉ thấy hai lần mở thùng đồ dựng ở điểm xem; người làm công tự nói phần mình, chưa xác minh độc lập. Tên đội Hạnh được bỏ khỏi đợt tới; chưa trả công khảo sát, chưa thu hồi vật, chưa khóa danh mục bán. Bước sau hỏi từng buổi tiếp cận kho."
+    },
+    {
+      "moc": "Ngày 8 chiều–ngày 9, chương 31–34",
+      "suKien": "Tách phần Hạnh thấy trao chìa khỏi điều chưa thấy ở ổ; người làm công nhận bản chép lời đã sửa, giữ điều kiện riêng. Kính mời buổi kho sáng 10, không cho nhấc tủ; mẫu chưa nung không đem theo."
+    },
+    {
+      "moc": "Ngày 10, chương 35–41",
+      "suKien": "Hạnh dự phần đầu rồi rời đúng hẹn. Dư và Tấn thấy người làm công dùng chìa mở ngăn thùng, chưa thử tủ; chỉ nhìn sáu dáng qua kính, chưa xác nhận cùng bộ/nguyên trạng. Tấn đòi công chưa chốt, nói riêng phần chậm hỏi vì kỳ vọng phục chế, chưa cho dẫn ra ngoài. Xưởng giao hũ thường, không cấn nợ cũ."
+    },
+    {
+      "moc": "Ngày 11, chương 42–45",
+      "suKien": "Người làm công tự kể nhớ giữ một chìa tối 5 tới trưa 6, chưa cho chuyển lời. Kính cho ảnh phần thử chưa nung kèm chú thích đúng phạm vi, gửi bảng tự kê có mục mở ngăn sáng 6; chưa nguồn độc lập, Dư hỏi chiếc chìa dùng mà không dẫn lời riêng."
+    },
+    {
+      "moc": "Ngày 12, chương 46–50",
+      "suKien": "Tấn/Hạnh không dự buổi kiểm mới. Dư đối chú thích ảnh tại quầy, thấy Kính trình chìa gọi dự phòng mở ngăn; chưa bày hai chìa cạnh nhau hay kiểm lịch sử sáng 6. Dư gửi sửa cách dẫn tên bảo tàng. Người làm công cho riêng Hạnh/Tấn nghe đoạn giữ chìa đã sửa, chưa cho dẫn tên tới chủ/quầy. Chưa đường vật thật, chưa danh mục cuối/thu hồi hay rút lô."
     }
   ],
   "quanHe": [
@@ -379,7 +395,134 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Những người giữ chìa",
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Lối đi của một người bận",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Bản ghi được mang về",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Lượt máy đang chạy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Cửa chỉ mở vào một buổi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Người không nhận đứng tên",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-36",
+        "soChuong": 36,
+        "tieuDe": "Cạnh cánh cửa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-37",
+        "soChuong": 37,
+        "tieuDe": "Chìa không mở mọi cửa",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-38",
+        "soChuong": 38,
+        "tieuDe": "Phần công không nằm sau kính",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-39",
+        "soChuong": 39,
+        "tieuDe": "Sáu bóng và một chỗ phản sáng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-40",
+        "soChuong": 40,
+        "tieuDe": "Thầy tự giữ tờ giấy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-41",
+        "soChuong": 41,
+        "tieuDe": "Đơn hàng có người chờ",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-42",
+        "soChuong": 42,
+        "tieuDe": "Buổi trưa đem chìa về",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-43",
+        "soChuong": 43,
+        "tieuDe": "Mưa ở điểm trả hàng",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-44",
+        "soChuong": 44,
+        "tieuDe": "Mảnh đất không đi thay vật",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-45",
+        "soChuong": 45,
+        "tieuDe": "Hai dòng chưa được ghép",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-46",
+        "soChuong": 46,
+        "tieuDe": "Một buổi không có thầy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-47",
+        "soChuong": 47,
+        "tieuDe": "Tờ chú thích ở mép bàn",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-48",
+        "soChuong": 48,
+        "tieuDe": "Chiếc thứ hai",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-49",
+        "soChuong": 49,
+        "tieuDe": "Lời sửa mang tên người viết",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-50",
+        "soChuong": 50,
+        "tieuDe": "Chỗ để trống giữa hai buổi",
+        "arc": "arc-02"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
