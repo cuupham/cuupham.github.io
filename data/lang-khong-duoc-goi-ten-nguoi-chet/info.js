@@ -2540,5 +2540,42 @@ export const STORY_INFO = {
         "arc": "arc-12"
       }
     ]
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Trước ngày giỗ chung",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Bữa sáng được vay trước khi nhóm lửa",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Người đến hỏi không mang giấy của ai",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Công chép dừng ở mặt hàng đã giao",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Dì muốn nghe đến đâu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Đào tự hỏi phần tên của cha",
+        "arc": "arc-13"
+      }
+    ]
   }
 };
