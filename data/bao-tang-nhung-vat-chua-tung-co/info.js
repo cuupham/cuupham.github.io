@@ -2063,6 +2063,36 @@ export const STORY_INFO = {
         "soChuong": 280,
         "tieuDe": "Không lấy ngày mai làm thuốc",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-281",
+        "soChuong": 281,
+        "tieuDe": "Cạnh bát ở dưới ngón tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-282",
+        "soChuong": 282,
+        "tieuDe": "Chấm sẫm không thành vết nổi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-283",
+        "soChuong": 283,
+        "tieuDe": "Bậc cửa ngoài xưởng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-284",
+        "soChuong": 284,
+        "tieuDe": "Không mang công về bằng một cái gật",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-285",
+        "soChuong": 285,
+        "tieuDe": "Bàn tay không bị dẫn đi",
+        "arc": "arc-10"
       }
     ]
   }
