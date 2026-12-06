@@ -70,195 +70,199 @@ export const STORY_INFO = {
     "làng Vạc"
   ],
   "timeline": [
-  {
-    "moc": "Ngày 15 tháng tám âm lịch, chương 1",
-    "suKien": "Thêu về làng; đọc tên trong gia phả sau khi đèn được châm. Đào và Tín mất tiếng. Nguồn tiếng giống mẹ chưa xác định."
-  },
-  {
-    "moc": "Ngày 16, chương 2–3",
-    "suKien": "Thêu trả tiền vé, chọn ở nhà Đào. Thư cha cho thấy họ Nguyễn; dì xác nhận việc ghép người không mộ vào phả chưa hỏi gia đình."
-  },
-  {
-    "moc": "Sáng ngày 17, chương 4–5",
-    "suKien": "Tách lá bồi tại từ đường, tìm bảng công chở gạch. Đào nhận chữ cha, không nhận họ trong phả; hai bản chép có chứng kiến, ông Sản ký đã thấy khoản chưa rõ trả. Nhà vẫn mất tiếng."
-  },
-  {
-    "moc": "Trưa và chiều ngày 17, chương 6–7",
-    "suKien": "Dì nhận đã đặt chỉ, biết điều cấm nhưng không cảnh báo rõ. Dì chia cơm ngoài ngưỡng thay lễ đọc; giao chìa cho Sản, vai chủ lễ chờ các nhà bàn. Thêu nhận tiền công còn lại từ dì."
-  },
-  {
-    "moc": "Ngày 18, chương 8–10",
-    "suKien": "Đào giao vải trừ tiền thuê khung, chưa được cấp sợi mới. Nhiêu kể đã đưa cơm và giúp che vài người trên ghe Cự; chỉ thấy ghe rời, không thấy đắm. Sau kể bà không gọi lại được mặt Cự; nguyên nhân chưa rõ. Nhà Đào vẫn mất tiếng, giữ hai bản lời kể, chưa cho đưa từ đường."
-  },
-  {
-    "moc": "Ngày 19–21, chương 11–15",
-    "suKien": "Sáng19 Thêu ghé Nhiêu đúng hẹn, bà chưa nhớ lại mặt Cự; Đào nhận viền khăn có công riêng. Chuông trả sáng20. Ngày20 đối phả thấy hai chữ làm giỗ, chưa đọc phần khuất; Ngày21 Sản đưa sổ cũ có tiền cơm chưa đủ ngày và tên để trừ công. Dì chỉ xác nhận lời dặn miệng, không chắc thứ tự cũ; Thêu đi trả phòng trọ chiều21."
-  },
-  {
-    "moc": "Chiều21 đến ngày24, chương 16–20",
-    "suKien": "Thêu trả tiền trọ đến sáng22 rồi trả phòng, trả tiền chở hòm về; góp gạo theo thỏa thuận, chưa thuê chỗ dài hạn. Nhiêu vẫn chưa nhớ mặt Cự ở buổi giao khăn ngày22, công khăn chia phần trả thuê và tiền gạo, chưa cấp sợi. Ngày23 dừng mở mép phả khi có vụn giấy, ghi tình trạng và giữ gốc trong tủ. Đào cho Tín xem một phần thư, nhận tên ông ngoại theo thư, không dựng mặt. Ngày24 Sản nhận tờ kèm ngoài bìa phả về hai họ/ngày giỗ/khoản công chưa rõ trả, chưa ai nhận trả tiền; lời kể bến và thư gốc vẫn ở nhà Đào."
-  },
-  {
-    "moc": "Ngày24 đến cuối tháng tám, chương21–30",
-    "suKien": "Thêu nhận công chép sổ ngói riêng, mua kim/góp ăn; dì làm rõ không chứng kiến tay viết đổi họ Cự. Ngày25 mẹ con Đào đi thử chỗ chờ ở ngã rẽ; Sản không lấy tiền giỗ chưa có quyền chi giúp thay nợ, hẹn29. Ngày26 Nhiêu cho bản ngắn về đưa cơm, không nhận trả công/không nối được sổ; phần dưới cót vẫn riêng. Ngày27 dì tự từ chối đứng lễ tiếp, chưa chọn người mới; Đào trả khung, chốt thuê đến ngày nhận lại, khoản thiếu cũ còn và sinh kế giảm. Ngày28 mái dột, Sản chuyển tủ vào góc khô, bao phả không mở thêm. Ngày29 ông báo chưa tìm được nhân chứng tay viết hay căn cứ trả ba chuyến; nhận bản ngắn và cam kết đưa tờ kèm ra trước khi xem phả, được Thêu thấy làm thật ch30. Nhà Đào vẫn mất tiếng; Nhiêu chưa nhớ mặt, nguồn đổi họ/ngày chết/người thuê và khoản thiếu chưa giải."
-  },
-  {
-    "moc": "Ngày1–9 tháng chín âm lịch, chương31–40",
-    "suKien": "Đào sửa khăn nhận công từng phần, mẹ con tự mua đồ khi mất tiếng. Dì giúp bữa nhà theo lượng đã tính, không lấy lại vai lễ. Sản thuê Đào nhặt/rửa rau và vo gạo bữa người đưa ngói ngày7, chốt phần/giá trước; gạo thêm tính công trước, trả đủ dù chị về trước bữa. Tín không thành lao động phụ. Thêu làm vỡ bát khi dọn chiều7, giữ tiền chờ hỏi; sáng8 Sản báo chủ đồ nhận hao bữa chung, không bắt bù. Ngày9 Đào dùng công mới giảm một phần nợ thuê cũ, nhận khăn có phần/giá rõ, công ghe vẫn chưa rõ. Nhiêu không nhớ số bữa khác/mặt Cự; không thêm chứng cứ tay viết/người thuê/ngày chết. Sản dự định hỏi nguồn giao sổ, chưa có kết quả. Ngói đã lên phần sửa nhưng chưa mưa kiểm; tủ góc trong, phả không mở thêm. Mất tiếng còn, Thêu chưa chốt ngày đi/chỗ ngủ dài hạn."
-  },
-  {
-    "moc": "Ngày9–12 tháng chín âm lịch, chương41–45",
-    "suKien": "Đào làm xong phần viền, để lại góc khăn cũ có nguy cơ bục chưa nhận giá; chủ mang về, chị nhận đủ phần xong nhưng mất cơ hội sửa thêm, chưa có việc mới. Tín vá áo của mình, dì giúp giữ buổi ở nhà theo hẹn. Trận mưa ch43 cho thấy chỗ ngói cũ còn dột, ngoài tủ góc trong chưa thấy nước, không mở nên chưa biết bên trong. Sản đi tìm người giao sổ ngày11 chưa gặp, không có lời mới. Nhiêu chưa nhớ mặt Cự, phạm vi bản cơm không đổi. Thêu chốt sáng13 lên huyện hỏi việc, không ăn tối13, chưa hứa giờ về14; chiều12 ghé ăn nhà dì theo lượng đã hỏi. Mất tiếng/nợ thuê/công ghe và nguồn lịch sử chưa giải."
-  },
-  {
-    "moc": "Chiều12–tối15 tháng chín âm lịch, chương46–50",
-    "suKien": "Thêu ăn bữa đã hỏi ở nhà dì, từ chối chuyển hòm sang, đi huyện sáng13/về chiều14. Nhận một việc chép ngắn đã lĩnh tiền, trả trọ theo đêm/ăn/đường, chưa có việc nối; chốt ở nhà Đào tới17 tính lại, phần góp chưa thành thuê phòng dài hạn. Ngày13 Đào phải theo chạm vai Tín khi con ra ngõ theo lá, giặt xong mới cùng đi; dì ghé qua bữa trưa, không trông cả ngày. Ngày15 Sản báo có người hỏi gộp tiền bếp thành tiền cho nhà; ông giữ rõ khoản thuê nhặt/rửa rau và vo gạo, không trừ công ghe. Đối giấy hiện tại với Đào, nghe Nhiêu giữ đúng phạm vi bản cơm, không mở phả, không có nguồn cũ mới. Dì chưa thêm nguồn lời dặn/không chắc danh người giao chìa; trách nhiệm giấu nguy cơ vẫn còn. Nhà mất tiếng, mặt Cự chưa hồi, nợ thuê và công ghe còn; chìa/gốc vẫn Sản, bản đầy đủ/thư vẫn nhà Đào, mái cũ còn dột chưa thêm kết quả sửa."
-  },
-  {
-    "moc": "Ngày16–20 tháng chín âm lịch, chương51–55",
-    "suKien": "Nhiêu giữ bản cơm, không xóa bữa ăn và không nhận trừ công. Ngày17 Thêu xin ở thêm tới20, ngày20 gia hạn tới23, góp theo phần còn có và báo lịch, chưa thuê dài hạn/chưa việc nối. Sản gặp người giao sổ ngày18; ngày19 cùng Đào/Thêu/Tín đối trực tiếp: người ấy nhận cuốn và việc gom từ chỗ cất đồ từ đường, không biết người ghi/người đặt sổ, không chứng kiến trả công, không nhớ lời trừ công; không xác định nguồn đầu. Ngày20 trước người tới nghe, Đào không nhận cơm là trừ ba chuyến/không nhận họ phả/không bắt Sản trả thay; Sản giữ chưa rõ trả và nói công bếp ngày7 là công mới. Không thêm nguồn ngày chết/người thuê; mất tiếng/mặt quên/nợ thuê còn, phả không mở."
-  },
-  {
-    "moc": "Ngày21–25 tháng chín âm lịch, chương56–60",
-    "suKien": "Ngày21 Thêu đi huyện về trong ngày, chép phần kê đồ được trả, trừ ăn/đường, không nhận phần thêm/chưa công nối. Ngày22 Nhiêu mang thức ăn/ăn cùng nhà Đào, không thành khoản đối trừ; bà xác nhận chưa nhớ mặt Cự. Ngày23 Thêu gia hạn tới sáng26; Đào giữ bàn cho áo, giấy được cất. Ngày24 Đào/Thêu/Tín thử đường bến, bậc ướt/ghế chỗ ngoài cập kênh, chọn chỗ chắc nhưng khuất, không dò cọc/qua sông; chỉ đối câu vị trí trong bản đầy đủ ở nhà. Ngày25 Nhiêu nhận sáng26 đi sau ăn trước giờ so vải, chỉ khoảng đã thấy từ bờ, nước khác thì dừng; hai câu vị trí/hướng rời không mở phần dưới cót. Bản cơm không xóa người đã ăn/không trừ ba chuyến. Dì chưa nguồn mới lời dặn/người giao chìa, không đồng nhất người giao sổ; trách nhiệm giấu nguy cơ còn. Mất tiếng/mặt quên/nợ thuê/công ghe chưa giải, phả không mở, Thêu phải tính chỗ ở sáng26 trước khi đi bến."
-  },
-  {
-    "moc": "Ngày26–30 tháng9 âm lịch, chương61–70",
-    "suKien": "Sáng26 Thêu góp phần ăn thực, được ở tới sáng1 tháng10 rồi tính; Nhiêu đi/về đúng giờ, phân biệt chỗ ngồi kể với chỗ từng đưa cơm, không chỉ đúng bậc/hướng hành trình. Ngày27 gặp Hựu sửa ván; chiều28 ông chỉ nhận nhớ một bến nhận đồ gốm, chưa biết trước/sau chuyến Cự. Sáng29 đối hai lời tại nhà Đào, giữ riêng/chưa xác định cùng chỗ cùng buổi; Hựu không dẫn gánh qua lối chưa chắc nên không được công, tự bác lời đã tìm bến. Đào vá túi nhận đủ phần công, từ chối giao bến; Thêu chép kê ván ngày30 nhận công riêng, chưa việc nối. Chiều30 Bến vẫn chưa nguồn chắc người giao chìa/lời dặn, tự ký bản nhận giấu nguy cơ; Đào nhận gốc, Bến giữ bản chép/câu đáp, chưa chuyển Sản. Mất tiếng/mặt quên/nợ thuê/công ghe còn; phả chưa mở/không mưa kiểm mái mới; mốc sáng1 bắt buộc tính tiếp."
-  },
-  {
-    "moc": "Ngày1–3 tháng10 âm lịch, chương71–75",
-    "suKien": "Sáng1 Thêu góp ăn thực, dọn hòm nhường chỗ làm và được ở tới sáng6. Hựu nhận đi cùng sáng2 không nhận công dẫn; dừng trước mép đất rỗng, chỉ phía nhìn hiện tại, không định vị bến/chuyến ghe xưa. Nhiêu chưa mốc thời gian/mặt Cự; ngăn chi tiết cây hôm nay thành ký ức gợi. Đào nhận công sửa phần viền áo từ Nhiêu, hẹn sáng4, đoạn mỏng chưa nhận. Ngày3 Đào dừng hỏi lặp hai nhân chứng, cả hai cho nói hai câu giới hạn với Sản, chưa đưa bản riêng. Bến ghé trông Tín hữu hạn chiều2, chân trái còn; nguồn lời dặn/mất tiếng/nợ/công ghe/phả chưa đổi."
-  },
-  {
-    "moc": "Trưa12–trưa14 tháng10 âm lịch, chương91–95",
-    "suKien": "Sản sửa bìa rời ghi nhầm đã nhận họ ngay trước Thêu; nhận đã coi giỗ chung liền với quan hệ phả. Chiều13 mở phần phả từng xem: mặt lộ không vệt nước/mốc mới nhìn thấy, không kiểm toàn cuốn; đường nối bị mép bồi che, không thấy chữ đủ xác định cha con ở phần đang nhìn, không tách thêm. Đào giữ bản mô tả, Sản giữ bản riêng. Sáng13 Thêu góp thực gia hạn tới sáng16, không đổi công nhà lấy đêm. Đào nhận/hoàn thành túi khâu hẹp trả chiều13. Sáng14 Sản sửa lời nhận cả trước người hỏi, một phụ nữ chưa xưng tên hỏi cách tới xem cho nhà mình, chưa yêu cầu gỡ họ. Trưa14 Đào/Tín làm bản nhà riêng chỉ ghi quan hệ họ nhận, không cho phát; mất tiếng còn, lịch sử chưa nguồn mới."
-  },
-  {
-    "moc": "Chiều14–trưa17 tháng10 âm lịch, chương96–100",
-    "suKien": "Người phụ nữ nghe ở sân94 tự xưng Lành96, tự đến chứ chưa đại diện mẹ. Ch97 tra mục lục thấy hai chỗ gần giống tên chị tự viết, chưa xác định dòng cha; Sản ký nhận câu có trong sách trước đó chưa đối đủ, Lành mang bản ấy về. Mảnh tên Lành giữ, Sản chỉ giữ mô tả vị trí cần kiểm. Ch98 sáng16 Thêu góp thực tới sáng17, hỏi/gửi hòm ở Bến, nhận phần tiền đường dì tự cho hữu hạn; chưa nhận việc huyện hay hẹn về. Ch99 Lành tự giữ ba dòng hỏi, mẹ không muốn Sản tới/không cho dùng lời. Ch100 trưa17 Thêu đã đi huyện từ sáng chưa tin; Lành tự đối hai bản yêu cầu, sửa thay mặt nhà và hiểu lầm từ bỏ cha, ký dưới lời mình. Sản giữ bản giới hạn riêng ngoài bao, Lành giữ cả bản tự nhận97 lẫn bản yêu cầu100; chưa xóa/đổi phả, chưa xác định nhánh cha hay tên/nghề/giấy mẹ. Mất tiếng và khoảng quên không hồi; bến/chìa không nguồn mới."
-  },
-  {
-    "moc": "Trưa17–chiều21 tháng10 âm lịch, chương101–110",
-    "suKien": "Thêu nhận/hoàn thành một phần kê đồ trên huyện, trả ăn/trọ đêm17, sáng18 không việc nối/chiều18 về. Góp ở Bến từng mốc tới sáng22, hòm giữ nguyên/lối chân trái trống. Đào tự mua lượng sợi hữu hạn, Tín tự vá túi; mất tiếng còn. Lành tự theo dấu dẫn rõ tới lá có chữ góp giỗ105, chưa xác định người; nét dẫn thứ hai chưa đọc. Mẹ không giao lời/giấy106; Đào giữ riêng bản nhà khi Lành tới hỏi108. Sản tách khoản góp giỗ hiện tại khỏi nhận họ107. Thêu/Sản109 và Lành110 thấy đường ngang phần góp giỗ dừng trước cột bên cạnh, bản vị trí lược tên/giữ khoảng cách, chưa chứng nhánh ghép hay nhận cha; bản yêu cầu100 vẫn nguyên, không hẹn lặp vô hạn. Bến/chìa/bến ghe không nguồn mới; không suy hồi mặt hay trả tiếng, chưa mở phần bồi từng dừng."
-  },
-  {
-    "moc": "Sáng22–chiều23 tháng10 âm lịch, chương111–115",
-    "suKien": "Thêu trả ăn/nằm đêm22 tới sáng23 rồi góp tiếp tới sáng24; nhận và lĩnh công chép mặt giấy chi hiện tại114, mặt sau chưa nhận. Lành tự sửa lời khách tại nhà112, không dùng mẹ làm chứng. Sản113 đổi ánh sáng vẫn chưa đọc nét dẫn thứ hai, không gọi chị tới lặp. Đào115 tự tới cùng Tín, giao yêu cầu không dùng việc xem phả làm đồng ý lên tờ chung; ông ký nhận, không mở lại sách khi chưa bước mới. Chưa có tờ chung, chưa tách bồi, chưa xác định nhánh/cha/người ghi; tiếng mẹ con chưa hồi."
-  },
-  {
-    "moc": "Sáng24–trưa26 tháng10 âm lịch, chương116–120",
-    "suKien": "Thêu nhận/hoàn tất/lĩnh riêng mặt sau giấy chi116, góp ăn nằm tới sáng26 rồi trả thêm đêm26 tới sáng27 ở120. Sản117 bỏ phần kê nhà khỏi tờ chỉ cách xin xem trước khi dùng, chỉ công bố cách tới hỏi trong ban ngày; không tên/giấy riêng. Lành118 tự đọc tờ chung, đối giấy riêng và giữ yêu cầu, không nhận cha/nhánh. Đào119 nhờ Thêu đọc lại đúng phần cha chị cho phép tại nhà; bản nhà không phát, Tín vẫn mất tiếng. Sản120 giữ riêng các việc đang mở, không bến/chìa/nguồn người ghi mới, không triệu lại; arc04 khép bước quyền chưa nhận và cách xin xem, lịch sử vẫn thiếu. Không chuyển hòm/giấy mẹ Lụa, không tự mở arc05 trước121."
-  },
-  {
-    "moc": "Sáng27–chiều28 tháng10 âm lịch, chương121–125",
-    "suKien": "Thêu góp ăn/nằm tới sáng28 ở121, tới sáng29 trước đi hỏi việc124. Bến tự lấy một tờ gấp trong bọc đồ riêng122, nhớ Lụa đưa cùng đồ may nhưng chưa biết ngày/ai viết; mặt lộ có Thêu, gấu áo và dấu chưa giải. Thêu vào buồng cũ ban ngày, không tái tạo tiếng đêm đầu; hình bàn tay sửa áo123 chưa có chủ. Nhận/hoàn thành/lĩnh riêng phần sổ rõ cạnh chợ124, sửa đơn vị sót, không nhận mặt sau/bảng cộng/việc nối. Đào125 chỉ nghe bản ghi của Thêu, không nhận xem bản cũ hoặc cho dùng nhà thử tiếng. Mất tiếng còn; tờ cũ Bến giữ, không giấy mẹ tự chuyển hòm/phả."
-  },
-  {
-    "moc": "Sáng–cuối chiều29 tháng10 âm lịch, chương126–130",
-    "suKien": "Thêu góp tới sáng30 trước bếp126; đọc mặt sau được vải còn, chưa cắt, không bổ cạnh khuyết/giải dấu; tự sửa nét nối nhầm trên bản chép. Bến giữ gốc, Thêu giữ bản hai mặt/nguồn/trải nghiệm riêng. Tiếng gọi lấy rá127 có Bến nhận trực tiếp, không giải nguồn đêm1/không mất hay hồi thêm tiếng, ký ức.128 sửa áo riêng theo mặc thử, không dùng dấu cũ làm số đo.129 Bến nói sợ cháu bỏ tờ, nhận đừng quyết thay chưa nên xem;130 bọc riêng và giấy dẫn được đối lời/cất tại Bến, không giao quyền mở. Hai họ/công/bến/chìa/nét dẫn Lành chưa nguồn mới, không gọi lại các nhà. Còn mốc ở sáng30 bắt buộc xử lý trước vượt; arc05 chưa khép."
-  },
-  {
-    "moc": "Sáng–chiều30 tháng10 âm lịch, chương131–135",
-    "suKien": "131 góp thực tới sáng1 tháng11 trước bếp; hỏi việc rồi132 nhận/lĩnh công lọc kê vải, đơn vị tấm/thước riêng, đã sửa nhầm trước giao và trả sổ.133 thử phản không làm bàn viết;134 dời thúng lên chỗ Bến tự lấy được, không chắn cửa, giấy Thêu không đặt ở đó.135 sửa lời trải nghiệm riêng từ bàn tay quen sang hình muốn nhận quen; không sửa bản hai mặt/nguồn. Gốc vẫn Bến, bản riêng Thêu; không thêm nguồn người viết, không hồi tiếng/mặt hay mở phả."
-  },
-  {
-    "moc": "Sáng1–chiều2 tháng11 âm lịch, chương136–140",
-    "suKien": "136 góp từ công132 tới sáng3, tiền đường riêng; tự vá túi, Bến giữ đầu lúc buộc, ra chợ muộn/đổi phần mua.137 Đào tự đổi một món, chỉ nhờ Thêu nói phần đó; Tín chỉ túi đã vá, vẫn không tiếng.138 Thêu từ chối cả buổi chép/đọc tối chưa xem bản, không thu công.139 bàn chuyến huyện chưa quyết, chưa có việc/hẹn về; Bến nhận giữ hòm như hiện tại, không quyền mở giấy.140 hai người ngồi ngoài cửa/gấp vải hiện tại, Bến chưa nhớ ngày nhận tờ, không đọc gốc hay giải âm đêm1. Chỗ ở sáng3 bắt buộc tính tiếp trước vượt; arc05 chưa khép, không nguồn phả/bến/chìa/người ghi mới tới Thêu."
-  },
-  {
-    "moc": "Sáng3–chiều4 tháng11 âm lịch, chương141–145",
-    "suKien": "141 góp thật tới sáng4 từ phần còn công132, hỏi việc chưa thu.142 chiều3 nhận/lĩnh công ghi giấy buộc lượt gói vải đã chốt; sáng4 chương143 góp tới sáng6 từ công142, sửa tay áo hiện tại rồi hỏi việc không thu.144 làm lời dẫn mới đối nguồn cùng Bến, không sửa hai mặt/trải nghiệm;145 Bến xin nghe bản hai mặt, xem bản chép rồi trả. Gốc/bọc vẫn Bến; bản riêng Thêu, chưa người viết/ngày nhận/nguồn âm đêm1; chuyến huyện chưa ngày. Mốc sáng6 phải xử lý trước vượt."
-  },
-  {
-    "moc": "Sáng5–sáng7 tháng11 âm lịch, chương146–150",
-    "suKien": "146 làm buổi chia hàng/gói khô ở chợ, không nhận đoạn đội mưa, nhận công phần xong.147 Bến đồng ý kể giới hạn tờ giấy với Đào; Thêu kể phần hai mặt/nguồn nhận/âm127, không giao bản hay phần trải nghiệm.148 sáng6 góp tới sáng7 từ công146; hỏi giá đường hiện tại, tính hai chiều và bữa rồi chọn sáng7 đi huyện hỏi việc ban ngày, chưa hẹn có công hay về.149 so/gói bản riêng, gốc vẫn Bến, không hỏi lặp nguồn.150 trước đi góp thêm tới sáng8 từ phần còn công146, Bến nhận; đi huyện với túi nghề/bản riêng, chưa tới huyện/chưa thu. Arc05 khép bước đối giấy với điều nhớ, không xác nhận chữ mẹ/tiếng đêm1, không hồi tiếng/mặt; trách nhiệm chủ lễ chưa xóa."
-  },
-  {
-    "moc": "Sáng7–chiều9 tháng11 âm lịch, chương151–155",
-    "suKien": "151 Thêu tới huyện, chỉ nhận/hoàn tất/lĩnh công một phần kê đã giao, trả bữa/đường về chiều7, mua riêng phần ăn tối;152 sáng8 góp thực từ công151 tới sáng10. Bến chép riêng phần tự nhận70, không câu đáp Đào;153 Thêu mời Sản tới;154 sáng9 Sản nhận bản lời Bến, để giấy nhận, chỉ giữ riêng/chưa quyền phát. Tờ nhận82 vẫn Thêu, không nguồn tiền nhiệm mới.155 Đào tự tới hỏi việc áo cho sáng10, giữ riêng câu không dùng việc nhận bản thành đồng ý giấy nhà; chưa công áo/giọng hồi."
-  },
-  {
-    "moc": "Sáng10–chiều12 tháng11 âm lịch, chương156–160",
-    "suKien": "156 sáng10 góp thực phần còn công151 tới sáng11, cùng Đào hỏi áo, chỉ nhận/hoàn thành/lĩnh công viền; nách bục chưa nhận, Đào công riêng.157 ghế xước vẫn để riêng, chưa sửa/thuê;158 sáng11 góp từ công156 tới sáng13, hỏi sửa ghế chưa báo giá; Sản trực tiếp bác hiểu nhầm cầm chìa thành nhận vai xướng, không phát bản Bến.159 Thêu chưa thu việc mới, hẹn giúp lấy vải nên không nhận giữ hàng chưa rõ giờ; Bến chọn tự đáp người hỏi.160 chiều12 Bến tại cửa tự nói hiện không nhận đứng lễ/chưa hẹn trở lại, không đổ lý do cho chân trái, chưa người kế tiếp được chọn. Chỗ ở tới sáng13 phải tính trước vượt; ghế chưa giá/người chở, mất tiếng/mặt và nguồn lịch sử chưa thêm tới Thêu."
-  },
-  {
-    "moc": "Sáng13–chiều15 tháng11 âm lịch, chương161–165",
-    "suKien": "161 góp thực từ công156 tới sáng14; nhận/đối/lĩnh công ghi gói vải hữu hạn, tự trả bữa.162 sáng14 góp từ công161 tới sáng16; Bến chọn chịu giá hai lượt/chờ xem ghế, chưa giá sửa.163 khách hỏi bảo đảm đọc ban ngày; Bến/Thêu không nhận bảo đảm, khách đề nghị nghe phần ba người.164 sáng15 chở ghế đi/về nguyên, trả đủ đường; thợ chưa tháo, báo cần giữ vật/công mới, Bến chưa thuê sửa, ghế vẫn riêng. Bến/Sản/khách nhận buổi sau trưa16 tại nhà Bến, không mang phả/bản riêng.165 Thêu chọn tự nhận lượt đọc, không đọc lại tên; Đào được báo nhưng chưa nhận tới/không đồng ý thay giấy nhà. Mốc ở sáng16 phải giải trước vượt, không công mới từ162–165."
-  },
-  {
-    "moc": "Sáng16–chiều17 tháng11 âm lịch, chương166–170",
-    "suKien": "166 sáng16 góp từ công161 tới sáng17 trước bếp; hoàn thành/đối/lĩnh công ghi gói buổi sáng, bỏ lượt chiều, tự trả bữa; sau trưa Sản/khách tới nhà Bến.167 Bến tự nói đặt chỉ/không cảnh báo, Thêu tự nhận đọc khi đèn châm không đọc lại tên, Sản nhận cầm chìa/đòi đổi người giữ không nhận vai xướng; không đọc bản riêng/không bảo đảm ban ngày.168 lời khách nghe chợ chưa nguồn gốc/không chỉ tiền nhiệm; khách về, không giấy chung/không hẹn mở sách.169 sáng17 góp từ công166 tới sáng19; Đào chỉ nghe phần Thêu tự nói, không lời tha/không đồng ý, giữ tờ riêng, Tín vẫn cần chạm.170 chiều17 review chỉ tin tới Thêu: chưa nguồn lịch sử/giấy mẹ mới, không cơ chế hồi tiếng/mặt; không người kế nhiệm, ghế vẫn chưa dùng/sửa chưa thuê, carry nguyên. Arc06 partial trách nhiệm người có nguồn, lịch sử tiền nhiệm unknown; mốc ở sáng19 phải giải trước vượt."
-  },
-  {
-    "moc": "Sáng18–chiều20 tháng11 âm lịch, chương171–175",
-    "suKien": "171 nhận chép sổ hàng hai sáng18/19, dấu chưa rõ để chủ đối, lĩnh phần xong/ăn ngoài; góp thực nối sáng19 tới sáng21.172 khép sáng19/đã lĩnh/không việc nối; Bến tự chọn ngồi cửa, chưa hẹn trở lại lễ/không chỉ Sản làm người xướng.173 Thêu nghe một câu ở chợ và sửa trước hai người, người nói không chắc nguồn/nhận thêm lời, không gán khách168.174 Bến tự giới hạn nghe, nghe nỗi sợ sau bữa, không chăm đổi lời tha.175 Sản không phát bản riêng/không lời chung, chưa nguồn tiền nhiệm mới, không giao việc; cuối20 phải giải mốc sáng21 trước vượt."
-  },
-  {
-    "moc": "Sáng21–chiều24 tháng11 âm lịch, chương176–180",
-    "suKien": "176 góp từ công172 nối sáng21 tới sáng23 trước bếp; nhận/đối/lĩnh công cộng phần sổ đã rõ, khoản chưa rõ không nhập tổng, ăn ngoài; không việc nối.177 sáng22 giúp Đào mang một lượt nước theo lời nhờ; Tín đi chệch, Đào phải đặt vật/chạm vai, không hồi tiếng/không trẻ làm bù.178 sáng23 góp từ công176 nối tới sáng25; vá vật hiện dùng bằng vải Bến giao, không bọc mẹ/không sửa ghế, chiều hỏi việc chưa có.179 sáng24 xem lại tờ82/bọc riêng, không mở gốc/không nguồn lịch sử mới tới Thêu, chưa tin hồi tiếng/mặt; không hỏi Nhiêu lặp.180 chiều24 bữa hai người: Bến nhận ý muốn từng chỉ nhà khác nhưng chưa làm, không người tiền nhiệm được định/không kế nhiệm xướng; arc06 khép bước trách nhiệm có nguồn, lịch sử còn thiếu. Tap6 hoàn thành180, serial đang ra/target420, mốc sáng25 pending phải giải trước vượt, không việc nối/không trọ dài hạn."
-  },
-  {
-    "moc": "Sáng25–trưa27 tháng11 âm lịch, chương181–185",
-    "suKien": "181 sáng25 thiếu góp, Bến cho nợ đúng bữa sáng/chưa nhận tối; Thêu nhận/hoàn thành/lĩnh công chép giấy giá mặt bàn, ăn ngoài, trả bữa sáng rồi góp tới sáng27.182 chiều25 Đào mất khách, tự viết tờ mời xem/không giá cố định, không bán được trong lượt Thêu thấy.183 sáng26 Đào bán đoạn chắc đã đo cho Nhiêu, lĩnh riêng không trừ nợ/công cũ, giữ phần chưa đo+mép thưa; giấy/tiền vẫn Đào, Thêu không công mới.184 chiều26 tờ dựng đổ, đổi nằm phẳng sát khách, Tín không làm giá đỡ; Đào không nhận giá, không bán trong lượt thấy.185 sáng27 góp phần còn công181 tới sáng28; chép giấy lấy gói hữu hạn/chủ đối và giao, không nhận giữ hàng tới người cuối; lĩnh/ăn ngoài/cất phần còn cho mốc28, chưa góp thêm/không hẹn công nối. Mốc sáng28 pending phải giải186 trước vượt, tiếng/mặt chưa hồi, giấy lịch sử không thêm, tap7 đang ra/target420 nguyên."
-  },
-  {
-    "moc": "Sáng28–chiều30 tháng11 âm lịch, chương186–190",
-    "suKien": "186 sáng28 góp công185 sau bữa tới sáng30; giúp buộc đúng lượt Đào nhờ, tiếng gõ bát chỉ là âm vật thường/không đủ báo cả câu, Tín tới chạm mẹ, mẹ mất giờ đặt việc/đi cùng con.187 chiều28 Đào từ chối bán chịu cả phần còn, nhận tiền ngay cho đoạn chắc còn từ183 sau đo/đối, giữ mép thưa, không trừ nợ/công cũ; giấy+tiền vẫn chị.188 sáng29 Nhiêu ngân câu mới nghe ở hàng, không hồi bài chồng/mặt cha Đào; Thêu tự sửa câu hỏi suy hồi, không công chép, nhận một phần rau cho rõ không đổi lời chứng/ngày góp.189 chiều29 Bến nhờ hỏi giá tới nhà/ghép đường, chưa đặt người tới/chưa trả phí mới/chưa sửa, tờ giá hiện tại ở ngoài bọc mẹ, ghế/vải báo/chân trái nguyên.190 sáng30 góp phần còn công185 nối tới sáng mồng1 trước bếp; ăn ngoài từ phần dành riêng, hết phần đủ ngày kế, hỏi việc sáng/chiều chưa có. Review giấy riêng chỉ không nguồn mới tới Thêu cho hai họ/ba chuyến/bến/nét dẫn Lành/tiền nhiệm/giấy mẹ, không mở gốc/phả/khảo sát cả làng; tờ82 đúng chiều17/8, tiếng/mặt chưa hồi. Mốc sáng mồng1 tháng12 pending phải giải191 trước vượt; tap7 đang ra181–190, serial/target420/ending nguyên."
-  },
-  {
-    "moc": "Sáng mồng1–tối mồng2 tháng12 âm lịch, chương191–195",
-    "suKien": "191 trước bếp Bến nhận nợ đúng bữa sáng/chỗ ngủ tới sáng2; Thêu chép kê hàng/đếm hai dòng mờ/hoàn thành/lĩnh, trả nợ sáng rồi góp ăn ở tới sáng3.192 Đào thử mép thưa làm buộc sát phản, nút trượt/giãn, bỏ phương án quai; khâu phần còn làm lót giỏ dùng quai cũ, giữ dải thử riêng, không bán mới/không thêm tiền.193 Nhiêu muốn học câu mới, không hồi bài chồng/mặt Cự; Đào nhận hỏi người bán nếu gặp, chưa hẹn được; Tín gõ nhịp rồi dừng theo bà, không chữa tiếng.194 Đào nhận khâu túi từ vải+chỉ khách, bỏ mép sờn/không nối vải nhà, chiều3 tới nhận và trả công; không giữ đồ trong túi/không lĩnh trước.195 Thêu chép kê theo tờ, tờ ướt làm lại/mất giờ, đối từng phần/lĩnh phần nhận, từ chối mang phần chưa đối về làm tối, không công nối; tiền còn sau buổi việc, mốc sáng3 pending phải giải196 trước vượt. Giấy lịch sử/chân trái/ghế/vải lưng nguyên; không nguồn mới hay hồi giọng/ký ức; arc07/tap7 đang ra, target420 cố định."
-  },
-  {
-    "moc": "Sáng mồng3–tối mồng4 tháng12 âm lịch, chương196–200",
-    "suKien": "196 sáng3 Thêu góp phần công195 sau giữ ăn ngoài tới sáng5; chưa công mới, chiều hỏi/được Bến nhận rồi gửi địa chỉ đặt thợ tới sau trưa4, tiền xem của Bến riêng/chưa trả.197 chiều3 Đào giao túi khách tự thử, sửa đầu chỉ trong công, không nhận thêm dây chưa có, lĩnh đủ giá/hoàn vải+chỉ thừa, không công nối/không trừ nợ; nhờ báo Nhiêu chưa hỏi người bán vì làm túi.198 sáng4 Nhiêu tự đi hàng nhờ Thêu đi cùng hữu hạn, nghe người bán sửa chữ/nhấn câu mới, chưa thuộc cả bài/không hồi bài chồng hay mặt Cự; Thêu hỏi công coi cả buổi rồi từ chối, ăn ngoài từ phần giữ riêng.199 sau trưa4 thợ tới đúng hẹn, Bến cho lật/xem không tháo, trả phí xem, nghe phần tháo/giữ phải trả dù dừng; Thêu hỏi đường mới và được Bến nhận gửi lời, đặt sáng5 chở tới nơi thợ nhận, chỉ nhận tháo/báo trước thay thêm. Ghế/vải báo còn nhà tối4/chưa sửa/chưa trả công tháo hay chở; Bến để tiền riêng, không lấy góp của Thêu.200 cuối chiều4 review chỉ bản riêng82/hai mặt/nguồn, đúng chiều17/8, không mở phả/gốc/bọc mẹ/thử gọi tên; tới Thêu chưa nguồn hai họ/ba chuyến/ngày mất/bến/nét dẫn Lành/tiền nhiệm/tiếng mẹ; Bến xác nhận chưa thêm nguồn lời dặn, không xóa bản nhận70/154. Review tiếp210 hoặc nguồn thật, không hẹn hỏi lặp. Thêu còn tiền không đủ ngày kế, mốc sáng5 và giao ghế sáng5 pending phải giải201 trước vượt; Đào/Tín mất tiếng, Nhiêu mất mặt/bài chồng còn. Tap7 DANG_RA181–200/tap1–6 HOAN_THANH/serial DANG_RA, target420/ending nguyên."
-  },
-  {
-    "moc": "Sáng mồng5–trưa mồng7 tháng12 âm lịch, chương201–205",
-    "suKien": "201 trước bếp Bến cho thiếu đúng bữa sáng/chỗ ngủ tới sáng6, trả tiền riêng của Thêu lại để ăn ngoài; Bến ra nhận giao ghế trước khi chở, trả lượt đi, Thêu đợi thợ nhận thật/vải báo cất cùng đồ, mất lượt hỏi công.202 Thêu nhận chia đúng chồng giấy thấy, không nhận hòm/chưa quyền giao khách, gọi chủ đối tờ, hoàn thành/lĩnh công; ăn ngoài, trả nợ sáng, góp tới sáng8 và giữ đường riêng.203 thợ đã tháo, báo phần cần thay chưa làm; Bến trả công tháo, phần giữ riêng, nhận hẹn đầu sáng9 tới nhìn tại chỗ làm rồi quyết, chưa nhận vật liệu/công lắp.204 Đào không nhận việc tới nhà ngay, cất hàng để đi cùng Tín mua ăn vì tầm nhìn bị che; mất lượt khách/miếng vụn, không hồi tiếng.205 Nhiêu cho Thêu ghi phần chắc câu mới, để hở chỗ không chắc, tự giữ giấy; không bài chồng/mặt Cự trở lại, không lịch hàng/hẹn đi mới; Đào/Tín vẫn dùng chạm/viết/chờ. Carry lịch sử nguyên200, không nguồn mới/không mở phả/gốc. Mốc sáng8 ăn ở và đầu sáng9 xem ghế pending; target420/ending không đổi."
-  },
-  {
-    "moc": "Sáng mồng8–tối mồng9 tháng12 âm lịch, chương206–210",
-    "suKien": "206 trước bếp sáng8 Thêu dùng tiền đường riêng cùng phần còn góp thực tới sáng10, không còn đủ chuyến huyện đi/về; hỏi gần chợ chưa có công, nhận ghé hỏi đọc giấy xế9 sau việc dì, chưa chốt giá.207 Bến đi sớm/nghỉ/tới đúng đầu sáng9, hỏi đường dừng không có ghế dùng ngay, tự nhận thay đúng phần hỏng và lắp theo giá đã báo, không mài mặt; trả trước vật liệu, công còn lại khi đối xong, giữ và chở về riêng. Thợ dự kiến chiều10 nhưng chưa hẹn lấy; xế10 Thêu phải hỏi việc thực xong chưa, không thuê chở tới chờ. Ghế/vải báo còn nơi thợ, chưa dùng, chân trái nguyên.208 trưa9 Đào sửa tay áo trong phần đã nhận buổi sáng, tự tháo/sửa chỗ cấn không tăng công, khách thử/nhận/trả đủ; không sửa phần mỏng chưa nhận/không công nối, Tín chạm làm mẹ dừng kim, tiếng chưa hồi.209 xế9 Thêu đọc phần khách chọn, sửa chữ mình đọc thiếu, không chứng sự việc hay chép bản; khách dừng trước hết, hai người tính công ít hơn/đã trả, giấy khách giữ. Sau ăn ngoài Thêu góp tối9 nối từ sáng10 tới SÁNG11, không còn đủ tiền đường/chưa việc nối.210 review giấy đang giữ và lời Bến chưa nguồn dặn mới, không mở phả/gốc/hòm/bọc mẹ/thử gọi; tới Thêu chưa nguồn lịch sử mới, không triệu tập hỏi lặp. Carry lịch sử nguyên205, review220 hoặc nguồn thật. Arc07 khép bước sinh kế có công thật và cách chạm/gọi hữu hạn, không trả tiếng/mặt/bài chồng hay giải lịch sử; tap7 đủ181–210 HOAN_THANH, serial DANG_RA, arc08 chỉ là kế hoạch211–240/chưa tạo tap8. Target420/14arcs/ending nguyên."
-  },
-  {
-    "moc": "Sáng mồng10–chiều mồng11 tháng12 âm lịch, chương211–215",
-    "suKien": "211 Thêu hoàn thành/lĩnh công ghi gói gần chợ; Sản tự đem tờ thông báo chính ông viết/đã đặt sáng10 rồi rút vì gom nhận giấy riêng thành các nhà nhận bản sửa/không còn ý kiến. Ông thấy hai người đọc, chưa biết đủ người; đã báo một người.212 xế10 Thêu hỏi đúng hẹn, thợ chưa xem xong/không cho thử hay giao, chưa báo việc thay thêm; hẹn đầu ngày12 ghé hỏi, không giờ lấy/không thuê chở trước.213 trước bữa sáng11 Thêu dùng phần còn công211 góp thực tới SÁNG14; chưa đủ đường huyện. Sản tự nhận lỗi/đặt lời rút ở cửa, báo được người đọc thứ hai, không biết lời cũ đã truyền tới đâu; không mở phả.214 Bến tự đối lời chỉ nhận phần mình/không có đồng ý của Đào để giao; giữ bản ở nhà, cho Thêu chuyển đúng bản tới Sản, không giao giấy154/hòm/bọc mẹ.215 Đào chủ động gửi bản sạch phản bác việc nhận bản riêng=nhận họ, cho đặt ở cửa cạnh lời rút, giữ bản đầu; tờ nhờ riêng giới hạn không đồng ý lễ/đọc tên được Sản nghe rồi trả qua Thêu về Đào, không bày kèm. Sản giữ bản được đặt, hẹn sáng12 đặt, chưa thực hiện; không mang thư/bản bến/giấy nhà vào phả. Tiếng Đào/Tín chưa hồi/chân trái Bến nguyên. Arc08 partial về quyền phản bác, không nguồn lịch sử mới; pending hỏi ghế12/mốc ở14."
-  },
-  {
-    "moc": "Đầu mồng12–tối mồng14 tháng12 âm lịch, chương216–220",
-    "suKien": "216 đầu12 Thêu hỏi thật, thợ báo xong/đã xem/cho chủ tới thử trưa; Bến đi có nghỉ/chân trái nguyên, thử cùng thợ/nhận đúng phần sửa không mặt xước, trả công còn lại+giữ bằng tiền riêng, nhận vải báo rồi mới thuê/trả lượt chở về. Ghế dùng tại nhà/lối đứng phải trống; các khoản chi trước không hoàn. Lời Đào đã được Sản đặt sáng12 cạnh lời rút.217 Lành tới hỏi phạm vi, bác việc phải gửi câu để giữ quyền chưa nhận; ngăn danh sách tên mẹ, đọc/trả tờ sai tại chỗ, nói trực tiếp với một người chưa nhận dòng nào là cha/không mẹ làm chứng, chưa giao câu đăng. Không mở phả/nét dẫn mới.218 sáng13 người đọc thứ hai mang bản chép chỉ câu cũ, Sản đối chính tờ cũ/tờ rút và tự nhận lỗi, người đó tự chép thêm lời rút/đọc lại/cất; chưa biết lời truyền được sửa hết. Không buộc Đào trưng thư. Thêu rời cửa tới hàng, phần lớn công đã người khác làm, chỉ nhận/làm/lĩnh phần còn với giá ít hơn, ăn ngoài rồi giữ tiền.219 trước bữa sáng14 góp công218 tới SÁNG16, chưa đủ hai lượt huyện/chưa việc nối; Bến tự chọn kê ghế/dọn lối với Thêu, chân trái không hồi, tự đáp khách hiện không đứng lễ/chưa hẹn lại.220 review giấy đang giữ/tờ82 đúng chiều17/8/carry riêng, Bến sửa chỗ Thêu kể thiếu nơi giữ bản câu214; không mở phả/hòm/gốc/bọc mẹ, không tiếng/mặt hồi hoặc nguồn lịch sử mới; câu phản bác không trả công/họ hay nguồn mẹ. Carry Sản thêm tờ sai/tờ rút/bản Bến chuyển214/bản Đào gửi215; Bến giữ bản câu214 và giấy ghế ngoài bọc; Thêu trả tờ nhờ215 về Đào, giữ giấy gốc như210. Next review230 hoặc nguồn thật, mốc ở16 pending bắt buộc giải trước vượt. Arc08 partial211–220, tap8/serial DANG_RA, target420/ending nguyên."
-  },
-  {
-    "moc": "Sáng15–trưa17 tháng12 âm lịch, chương221–225",
-    "suKien": "221 chép giá hàng hữu hạn, làm lại mặt có giá khi thiếu tiền buộc, chủ đối/lĩnh/ăn ngoài, tiền thực đủ góp tới19 nhưng chưa góp.222 Đào chọn tự nhận lại câu đã giao, chỉ nhờ Thêu báo hẹn sáng16, không giao chuyện khách hay thư.223 trước bếp16 góp công221 tới sáng19; Đào đối/nhận bản215 về cùng bản đầu, Sản chỉ ghi trả ở giấy việc riêng, không tờ rút thay chị/không phát lý do, lời sai211 và việc trả lời vẫn Sản.224 Bến giữ lựa chọn đặt câu214, từ chối khách riêng tại nhà, không đổi ghế/chân trái.225 Lành xem bản vị trí109 đã lược tên, không mở phả, tự ghi chỉ xem bản/không nhận quan hệ; Sản ký đúng việc xem, giữ bản vị trí và yêu cầu cũ. Không đọc được nét dẫn/người cha; mốc sáng19 pending, không việc nối/tiền huyện/chỗ dài hạn."
-  },
-  {
-    "moc": "Sáng18–tối20 tháng12 âm lịch, chương226–230",
-    "suKien": "226 Thêu đọc thư hữu hạn tại hàng/đổi chỗ giữ nghe riêng/dừng khi người nghe quay đi, để chữ nếp chưa chắc, bỏ phần đáp chưa đủ giờ và không lĩnh phần ấy, nhận công đọc/ăn ngoài/còn đủ góp tới21.227 Đào nhận vải khách làm lót rời không sửa nan giỏ, chốt giá/giờ, thử góc cấn/tháo sửa trong công/lĩnh đủ/trả thừa, không Tín giữ việc/không tiếng hồi.228 trước bếp19 góp từ công226 tới sáng21, thử xếp túi rồi cất giấy phẳng/không đi huyện/chưa tiền và việc/chỗ qua đêm, hỏi việc trong buổi chưa thu.229 Sản từ chối bảng nhà nhận/chưa nhận, tự viết/giao khách bản chỉ nhận lỗi và giới hạn lời mình, đọc đủ/giữ nguyên trong giấy riêng, không kèm Bến214 hay Đào215 đã trả.230 review nguồn giữ tới Thêu/chưa lịch sử/tiếng/mặt hồi, không mở phả/hòm/gốc/bọc mẹ/không thử gọi; tờ82 đúng chiều17/8. Mốc SÁNG21 pending phải giải trước vượt. Tap8 DANG_RA đủ211–230/target420/ending nguyên, không kết arc240."
-  },
-  {
-    "moc": "Chương 231–235",
-    "suKien": "231 sáng21 Bến cho nợ riêng bữa sáng, khoản ở chờ tính chiều; Thêu nhận việc ghi hai bó vải, buộc tháo bó kín/loại tấm hẹp, ứng phần đã làm trả bữa trưa, hẹn đầu chiều.232 giao đủ hai bó, không ghép gói chưa chọn; lĩnh phần còn sau ứng, mua đồ ăn, trả nợ sáng và góp ăn ở thực tới SÁNG23.233 sáng22 chưa có công mới, Lành giúp kéo tấm phủ không nhận giữ hàng vô hạn, tự đáp chưa nhận dòng cha/không gửi lời tới mẹ, không giao giấy.234 trưa22 Đào giao áo đã sửa đúng phần, khách trả đủ công riêng; vùng mỏng chưa thuê sửa, Tín chạm/chờ mẹ nhìn, mẹ con chưa tiếng.235 trưa22 Bến chỉ nhận nhớ có bữa Lụa ngồi một chỗ, không ngày/dáng cố định/nguồn giọng; tự bác nhận chủ buổi dù ghế đã sửa, chưa nhận lễ/khách không vào. Thêu chưa công mới, mốc SÁNG23 phải xử lý trước vượt. Không mở phả/gốc/hòm/bọc mẹ, carry230 nguyên, chưa nguồn lịch sử mới."
-  },
-  {
-    "moc": "Chương 236–240",
-    "suKien": "236 chiều22 Thêu nhận/làm/đối/lĩnh công nhãn cho gói thực ở chợ, không lấy công dự tính huyện; trả bữa ngoài, tối góp từ tiền thật tới SÁNG25 trước mốc23.237 sáng23 Sản nhận cất giấy việc riêng tách giấy được phép dùng cửa; Thêu chỉ giúp kê chỗ để không đọc bản người khác, không gom câu/không nhập phả.238 trưa23 Nhiêu tự chọn học câu mới, không gọi là bài chồng/không hồi mặt, giấy câu mới vẫn bà giữ.239 chiều23 Thêu nhận chép lời nhờ hiện tại, từ chối tự thêm ngày việc cũ chưa nguồn, lĩnh công phần được nhận/ăn ngoài, còn tiền riêng chưa góp thêm.240 tối23 review nguồn riêng tới Thêu, tờ82 vẫn CHIỀU17/8/carry230 nguyên + giấy góp tới SÁNG25, không nguồn hai họ/ba chuyến/ngày chết/bến/nét dẫn/người viết/chủ bàn tay/giọng mẹ/mặt Nhiêu hồi. Bến tự giữ câu214 hai nơi/không nhận chủ lễ; Thêu không đưa một bản kết chung hay lấy dì thay mẹ. Arc08 khép bước quyền giữ/rút/bác không bản toàn tri, lịch sử còn review250 hoặc nguồn thật; tap8 HOAN_THANH đủ211–240/serial DANG_RA, target420/plannedEnding420 nguyên."
-  },
-  {
-    "moc": "Chương 241–245",
-    "suKien": "241 sáng24 Bến tự hẹn Sản chiều nghe việc lựa người đọc, không nhận vai; Thêu ra chợ và hẹn bữa tối.242 nhận/đối/lĩnh công chép phần hàng đã đếm, không nhận hàng chiều, trả bữa ngoài; sổ ở chủ.243 chiều24 Sản hỏi trực tiếp, Bến từ chối chọn lời/người thay nhà và quyền gạt vì chưa qua bà; Sản được báo đúng việc không nhận, không bản mới/không đồng ý các nhà.244 tối24 Bến nhận còn tiếc được hỏi; Thêu chưa yên, không đem việc từ chối xin Đào tha.245 sáng25 góp từ phần còn công239+242 tới SÁNG27 trước vượt mốc25, tiền còn riêng; không chuyến huyện/việc nối. Ghế/lối chân TRÁI và carry240 nguyên; không mở phả/hòm/gốc/bọc mẹ. Arc09 mới bước đầu quyền chủ lễ/tình thân, target420 giữ."
-  },
-  {
-    "moc": "Chương 246–250",
-    "suKien": "246 sáng25 Thêu ghé Đào, thấy việc áo mới chỉ nhận đường đã đối/không sửa miễn phí vùng mỏng; Tín chạm gần, mẹ con chưa tiếng; không nhờ tha/chuyển giấy, Thêu về đúng bữa trưa.247 chiều25 áo Thêu bung đường nách, đợi khô; cãi việc khăn không thành bổn phận đoán hết, chậu dời/lối chân TRÁI giữ; Bến đưa chỉ đồ may thường, bọc mẹ không mở.248 sáng26 Thêu tự vá áo với chỉ dẫn hiện tại, đường khâu còn lộ/vùng mỏng chưa sửa hết; không ký ức tuổi nhỏ mới, không công mới.249 trưa26 chỉ lấy vải báo ghế ngoài bọc rồi Bến cất đồ dùng; hòm không mở/không chuyển chủ, Bến không dùng giữ hòm để giữ cháu, chưa ngày đi.250 tối26 review riêng tới Thêu chưa nguồn lịch sử mới, tờ82 đúng CHIỀU17/8; thêm ghi riêng lời Bến kể quyết định243, bà nghe/nhận, không bản phát hay sửa214; nguồn cuộc hỏi là lời Bến kể, Thêu không nghe hết. Carry245 nguyên + áo tự vá/ghi riêng250, tiền mốc SÁNG27 pending phải xử lý251 trước vượt. Lịch sử review260 hoặc nguồn thật; arc09 partial, tap9 DANG_RA/serial DANG_RA, target420/plannedEnding420 nguyên."
-  },
-  {
-    "moc": "Chương 261–265",
-    "suKien": "261 trước bếp sáng30 nhận vay đúng bữa sáng, khoản ở chờ tính khi về; mất lượt vì không đủ giấy sạch sau bán258.262 nhận việc hiện có với giấy chủ hàng, chốt công thấp hơn giá gồm giấy, đối/giao/lĩnh đủ, trả bữa trưa ngoài rồi trả nợ sáng và góp cả phần ở từ sáng30 tới SÁNG MỒNG2.263 chiều30 Bến ra ngồi cửa/tự từ chối xem lời, Thêu chỉ nhận hỏi việc trực tiếp, chưa thuê; giúp giữ mép áo theo lời nhờ hiện tại.264 sáng1 Thêu thăm Đào/Tín, gập vải không hồi tiếng, không chuyển giấy hay hỏi lịch sử.265 tối1 Bến muốn mời việc về nhà để có người ghé, Thêu không nhận đi hỏi hộ, bà dừng lời mời; chưa công mới sau262. Mốc SÁNG2 pending, phải tính266 trước vượt; giấy nghề chưa mua bù, carry260 nguyên, arc09 chưa khép."
-  }
-],
+    {
+      "moc": "Ngày 15 tháng tám âm lịch, chương 1",
+      "suKien": "Thêu về làng; đọc tên trong gia phả sau khi đèn được châm. Đào và Tín mất tiếng. Nguồn tiếng giống mẹ chưa xác định."
+    },
+    {
+      "moc": "Ngày 16, chương 2–3",
+      "suKien": "Thêu trả tiền vé, chọn ở nhà Đào. Thư cha cho thấy họ Nguyễn; dì xác nhận việc ghép người không mộ vào phả chưa hỏi gia đình."
+    },
+    {
+      "moc": "Sáng ngày 17, chương 4–5",
+      "suKien": "Tách lá bồi tại từ đường, tìm bảng công chở gạch. Đào nhận chữ cha, không nhận họ trong phả; hai bản chép có chứng kiến, ông Sản ký đã thấy khoản chưa rõ trả. Nhà vẫn mất tiếng."
+    },
+    {
+      "moc": "Trưa và chiều ngày 17, chương 6–7",
+      "suKien": "Dì nhận đã đặt chỉ, biết điều cấm nhưng không cảnh báo rõ. Dì chia cơm ngoài ngưỡng thay lễ đọc; giao chìa cho Sản, vai chủ lễ chờ các nhà bàn. Thêu nhận tiền công còn lại từ dì."
+    },
+    {
+      "moc": "Ngày 18, chương 8–10",
+      "suKien": "Đào giao vải trừ tiền thuê khung, chưa được cấp sợi mới. Nhiêu kể đã đưa cơm và giúp che vài người trên ghe Cự; chỉ thấy ghe rời, không thấy đắm. Sau kể bà không gọi lại được mặt Cự; nguyên nhân chưa rõ. Nhà Đào vẫn mất tiếng, giữ hai bản lời kể, chưa cho đưa từ đường."
+    },
+    {
+      "moc": "Ngày 19–21, chương 11–15",
+      "suKien": "Sáng19 Thêu ghé Nhiêu đúng hẹn, bà chưa nhớ lại mặt Cự; Đào nhận viền khăn có công riêng. Chuông trả sáng20. Ngày20 đối phả thấy hai chữ làm giỗ, chưa đọc phần khuất; Ngày21 Sản đưa sổ cũ có tiền cơm chưa đủ ngày và tên để trừ công. Dì chỉ xác nhận lời dặn miệng, không chắc thứ tự cũ; Thêu đi trả phòng trọ chiều21."
+    },
+    {
+      "moc": "Chiều21 đến ngày24, chương 16–20",
+      "suKien": "Thêu trả tiền trọ đến sáng22 rồi trả phòng, trả tiền chở hòm về; góp gạo theo thỏa thuận, chưa thuê chỗ dài hạn. Nhiêu vẫn chưa nhớ mặt Cự ở buổi giao khăn ngày22, công khăn chia phần trả thuê và tiền gạo, chưa cấp sợi. Ngày23 dừng mở mép phả khi có vụn giấy, ghi tình trạng và giữ gốc trong tủ. Đào cho Tín xem một phần thư, nhận tên ông ngoại theo thư, không dựng mặt. Ngày24 Sản nhận tờ kèm ngoài bìa phả về hai họ/ngày giỗ/khoản công chưa rõ trả, chưa ai nhận trả tiền; lời kể bến và thư gốc vẫn ở nhà Đào."
+    },
+    {
+      "moc": "Ngày24 đến cuối tháng tám, chương21–30",
+      "suKien": "Thêu nhận công chép sổ ngói riêng, mua kim/góp ăn; dì làm rõ không chứng kiến tay viết đổi họ Cự. Ngày25 mẹ con Đào đi thử chỗ chờ ở ngã rẽ; Sản không lấy tiền giỗ chưa có quyền chi giúp thay nợ, hẹn29. Ngày26 Nhiêu cho bản ngắn về đưa cơm, không nhận trả công/không nối được sổ; phần dưới cót vẫn riêng. Ngày27 dì tự từ chối đứng lễ tiếp, chưa chọn người mới; Đào trả khung, chốt thuê đến ngày nhận lại, khoản thiếu cũ còn và sinh kế giảm. Ngày28 mái dột, Sản chuyển tủ vào góc khô, bao phả không mở thêm. Ngày29 ông báo chưa tìm được nhân chứng tay viết hay căn cứ trả ba chuyến; nhận bản ngắn và cam kết đưa tờ kèm ra trước khi xem phả, được Thêu thấy làm thật ch30. Nhà Đào vẫn mất tiếng; Nhiêu chưa nhớ mặt, nguồn đổi họ/ngày chết/người thuê và khoản thiếu chưa giải."
+    },
+    {
+      "moc": "Ngày1–9 tháng chín âm lịch, chương31–40",
+      "suKien": "Đào sửa khăn nhận công từng phần, mẹ con tự mua đồ khi mất tiếng. Dì giúp bữa nhà theo lượng đã tính, không lấy lại vai lễ. Sản thuê Đào nhặt/rửa rau và vo gạo bữa người đưa ngói ngày7, chốt phần/giá trước; gạo thêm tính công trước, trả đủ dù chị về trước bữa. Tín không thành lao động phụ. Thêu làm vỡ bát khi dọn chiều7, giữ tiền chờ hỏi; sáng8 Sản báo chủ đồ nhận hao bữa chung, không bắt bù. Ngày9 Đào dùng công mới giảm một phần nợ thuê cũ, nhận khăn có phần/giá rõ, công ghe vẫn chưa rõ. Nhiêu không nhớ số bữa khác/mặt Cự; không thêm chứng cứ tay viết/người thuê/ngày chết. Sản dự định hỏi nguồn giao sổ, chưa có kết quả. Ngói đã lên phần sửa nhưng chưa mưa kiểm; tủ góc trong, phả không mở thêm. Mất tiếng còn, Thêu chưa chốt ngày đi/chỗ ngủ dài hạn."
+    },
+    {
+      "moc": "Ngày9–12 tháng chín âm lịch, chương41–45",
+      "suKien": "Đào làm xong phần viền, để lại góc khăn cũ có nguy cơ bục chưa nhận giá; chủ mang về, chị nhận đủ phần xong nhưng mất cơ hội sửa thêm, chưa có việc mới. Tín vá áo của mình, dì giúp giữ buổi ở nhà theo hẹn. Trận mưa ch43 cho thấy chỗ ngói cũ còn dột, ngoài tủ góc trong chưa thấy nước, không mở nên chưa biết bên trong. Sản đi tìm người giao sổ ngày11 chưa gặp, không có lời mới. Nhiêu chưa nhớ mặt Cự, phạm vi bản cơm không đổi. Thêu chốt sáng13 lên huyện hỏi việc, không ăn tối13, chưa hứa giờ về14; chiều12 ghé ăn nhà dì theo lượng đã hỏi. Mất tiếng/nợ thuê/công ghe và nguồn lịch sử chưa giải."
+    },
+    {
+      "moc": "Chiều12–tối15 tháng chín âm lịch, chương46–50",
+      "suKien": "Thêu ăn bữa đã hỏi ở nhà dì, từ chối chuyển hòm sang, đi huyện sáng13/về chiều14. Nhận một việc chép ngắn đã lĩnh tiền, trả trọ theo đêm/ăn/đường, chưa có việc nối; chốt ở nhà Đào tới17 tính lại, phần góp chưa thành thuê phòng dài hạn. Ngày13 Đào phải theo chạm vai Tín khi con ra ngõ theo lá, giặt xong mới cùng đi; dì ghé qua bữa trưa, không trông cả ngày. Ngày15 Sản báo có người hỏi gộp tiền bếp thành tiền cho nhà; ông giữ rõ khoản thuê nhặt/rửa rau và vo gạo, không trừ công ghe. Đối giấy hiện tại với Đào, nghe Nhiêu giữ đúng phạm vi bản cơm, không mở phả, không có nguồn cũ mới. Dì chưa thêm nguồn lời dặn/không chắc danh người giao chìa; trách nhiệm giấu nguy cơ vẫn còn. Nhà mất tiếng, mặt Cự chưa hồi, nợ thuê và công ghe còn; chìa/gốc vẫn Sản, bản đầy đủ/thư vẫn nhà Đào, mái cũ còn dột chưa thêm kết quả sửa."
+    },
+    {
+      "moc": "Ngày16–20 tháng chín âm lịch, chương51–55",
+      "suKien": "Nhiêu giữ bản cơm, không xóa bữa ăn và không nhận trừ công. Ngày17 Thêu xin ở thêm tới20, ngày20 gia hạn tới23, góp theo phần còn có và báo lịch, chưa thuê dài hạn/chưa việc nối. Sản gặp người giao sổ ngày18; ngày19 cùng Đào/Thêu/Tín đối trực tiếp: người ấy nhận cuốn và việc gom từ chỗ cất đồ từ đường, không biết người ghi/người đặt sổ, không chứng kiến trả công, không nhớ lời trừ công; không xác định nguồn đầu. Ngày20 trước người tới nghe, Đào không nhận cơm là trừ ba chuyến/không nhận họ phả/không bắt Sản trả thay; Sản giữ chưa rõ trả và nói công bếp ngày7 là công mới. Không thêm nguồn ngày chết/người thuê; mất tiếng/mặt quên/nợ thuê còn, phả không mở."
+    },
+    {
+      "moc": "Ngày21–25 tháng chín âm lịch, chương56–60",
+      "suKien": "Ngày21 Thêu đi huyện về trong ngày, chép phần kê đồ được trả, trừ ăn/đường, không nhận phần thêm/chưa công nối. Ngày22 Nhiêu mang thức ăn/ăn cùng nhà Đào, không thành khoản đối trừ; bà xác nhận chưa nhớ mặt Cự. Ngày23 Thêu gia hạn tới sáng26; Đào giữ bàn cho áo, giấy được cất. Ngày24 Đào/Thêu/Tín thử đường bến, bậc ướt/ghế chỗ ngoài cập kênh, chọn chỗ chắc nhưng khuất, không dò cọc/qua sông; chỉ đối câu vị trí trong bản đầy đủ ở nhà. Ngày25 Nhiêu nhận sáng26 đi sau ăn trước giờ so vải, chỉ khoảng đã thấy từ bờ, nước khác thì dừng; hai câu vị trí/hướng rời không mở phần dưới cót. Bản cơm không xóa người đã ăn/không trừ ba chuyến. Dì chưa nguồn mới lời dặn/người giao chìa, không đồng nhất người giao sổ; trách nhiệm giấu nguy cơ còn. Mất tiếng/mặt quên/nợ thuê/công ghe chưa giải, phả không mở, Thêu phải tính chỗ ở sáng26 trước khi đi bến."
+    },
+    {
+      "moc": "Ngày26–30 tháng9 âm lịch, chương61–70",
+      "suKien": "Sáng26 Thêu góp phần ăn thực, được ở tới sáng1 tháng10 rồi tính; Nhiêu đi/về đúng giờ, phân biệt chỗ ngồi kể với chỗ từng đưa cơm, không chỉ đúng bậc/hướng hành trình. Ngày27 gặp Hựu sửa ván; chiều28 ông chỉ nhận nhớ một bến nhận đồ gốm, chưa biết trước/sau chuyến Cự. Sáng29 đối hai lời tại nhà Đào, giữ riêng/chưa xác định cùng chỗ cùng buổi; Hựu không dẫn gánh qua lối chưa chắc nên không được công, tự bác lời đã tìm bến. Đào vá túi nhận đủ phần công, từ chối giao bến; Thêu chép kê ván ngày30 nhận công riêng, chưa việc nối. Chiều30 Bến vẫn chưa nguồn chắc người giao chìa/lời dặn, tự ký bản nhận giấu nguy cơ; Đào nhận gốc, Bến giữ bản chép/câu đáp, chưa chuyển Sản. Mất tiếng/mặt quên/nợ thuê/công ghe còn; phả chưa mở/không mưa kiểm mái mới; mốc sáng1 bắt buộc tính tiếp."
+    },
+    {
+      "moc": "Ngày1–3 tháng10 âm lịch, chương71–75",
+      "suKien": "Sáng1 Thêu góp ăn thực, dọn hòm nhường chỗ làm và được ở tới sáng6. Hựu nhận đi cùng sáng2 không nhận công dẫn; dừng trước mép đất rỗng, chỉ phía nhìn hiện tại, không định vị bến/chuyến ghe xưa. Nhiêu chưa mốc thời gian/mặt Cự; ngăn chi tiết cây hôm nay thành ký ức gợi. Đào nhận công sửa phần viền áo từ Nhiêu, hẹn sáng4, đoạn mỏng chưa nhận. Ngày3 Đào dừng hỏi lặp hai nhân chứng, cả hai cho nói hai câu giới hạn với Sản, chưa đưa bản riêng. Bến ghé trông Tín hữu hạn chiều2, chân trái còn; nguồn lời dặn/mất tiếng/nợ/công ghe/phả chưa đổi."
+    },
+    {
+      "moc": "Trưa12–trưa14 tháng10 âm lịch, chương91–95",
+      "suKien": "Sản sửa bìa rời ghi nhầm đã nhận họ ngay trước Thêu; nhận đã coi giỗ chung liền với quan hệ phả. Chiều13 mở phần phả từng xem: mặt lộ không vệt nước/mốc mới nhìn thấy, không kiểm toàn cuốn; đường nối bị mép bồi che, không thấy chữ đủ xác định cha con ở phần đang nhìn, không tách thêm. Đào giữ bản mô tả, Sản giữ bản riêng. Sáng13 Thêu góp thực gia hạn tới sáng16, không đổi công nhà lấy đêm. Đào nhận/hoàn thành túi khâu hẹp trả chiều13. Sáng14 Sản sửa lời nhận cả trước người hỏi, một phụ nữ chưa xưng tên hỏi cách tới xem cho nhà mình, chưa yêu cầu gỡ họ. Trưa14 Đào/Tín làm bản nhà riêng chỉ ghi quan hệ họ nhận, không cho phát; mất tiếng còn, lịch sử chưa nguồn mới."
+    },
+    {
+      "moc": "Chiều14–trưa17 tháng10 âm lịch, chương96–100",
+      "suKien": "Người phụ nữ nghe ở sân94 tự xưng Lành96, tự đến chứ chưa đại diện mẹ. Ch97 tra mục lục thấy hai chỗ gần giống tên chị tự viết, chưa xác định dòng cha; Sản ký nhận câu có trong sách trước đó chưa đối đủ, Lành mang bản ấy về. Mảnh tên Lành giữ, Sản chỉ giữ mô tả vị trí cần kiểm. Ch98 sáng16 Thêu góp thực tới sáng17, hỏi/gửi hòm ở Bến, nhận phần tiền đường dì tự cho hữu hạn; chưa nhận việc huyện hay hẹn về. Ch99 Lành tự giữ ba dòng hỏi, mẹ không muốn Sản tới/không cho dùng lời. Ch100 trưa17 Thêu đã đi huyện từ sáng chưa tin; Lành tự đối hai bản yêu cầu, sửa thay mặt nhà và hiểu lầm từ bỏ cha, ký dưới lời mình. Sản giữ bản giới hạn riêng ngoài bao, Lành giữ cả bản tự nhận97 lẫn bản yêu cầu100; chưa xóa/đổi phả, chưa xác định nhánh cha hay tên/nghề/giấy mẹ. Mất tiếng và khoảng quên không hồi; bến/chìa không nguồn mới."
+    },
+    {
+      "moc": "Trưa17–chiều21 tháng10 âm lịch, chương101–110",
+      "suKien": "Thêu nhận/hoàn thành một phần kê đồ trên huyện, trả ăn/trọ đêm17, sáng18 không việc nối/chiều18 về. Góp ở Bến từng mốc tới sáng22, hòm giữ nguyên/lối chân trái trống. Đào tự mua lượng sợi hữu hạn, Tín tự vá túi; mất tiếng còn. Lành tự theo dấu dẫn rõ tới lá có chữ góp giỗ105, chưa xác định người; nét dẫn thứ hai chưa đọc. Mẹ không giao lời/giấy106; Đào giữ riêng bản nhà khi Lành tới hỏi108. Sản tách khoản góp giỗ hiện tại khỏi nhận họ107. Thêu/Sản109 và Lành110 thấy đường ngang phần góp giỗ dừng trước cột bên cạnh, bản vị trí lược tên/giữ khoảng cách, chưa chứng nhánh ghép hay nhận cha; bản yêu cầu100 vẫn nguyên, không hẹn lặp vô hạn. Bến/chìa/bến ghe không nguồn mới; không suy hồi mặt hay trả tiếng, chưa mở phần bồi từng dừng."
+    },
+    {
+      "moc": "Sáng22–chiều23 tháng10 âm lịch, chương111–115",
+      "suKien": "Thêu trả ăn/nằm đêm22 tới sáng23 rồi góp tiếp tới sáng24; nhận và lĩnh công chép mặt giấy chi hiện tại114, mặt sau chưa nhận. Lành tự sửa lời khách tại nhà112, không dùng mẹ làm chứng. Sản113 đổi ánh sáng vẫn chưa đọc nét dẫn thứ hai, không gọi chị tới lặp. Đào115 tự tới cùng Tín, giao yêu cầu không dùng việc xem phả làm đồng ý lên tờ chung; ông ký nhận, không mở lại sách khi chưa bước mới. Chưa có tờ chung, chưa tách bồi, chưa xác định nhánh/cha/người ghi; tiếng mẹ con chưa hồi."
+    },
+    {
+      "moc": "Sáng24–trưa26 tháng10 âm lịch, chương116–120",
+      "suKien": "Thêu nhận/hoàn tất/lĩnh riêng mặt sau giấy chi116, góp ăn nằm tới sáng26 rồi trả thêm đêm26 tới sáng27 ở120. Sản117 bỏ phần kê nhà khỏi tờ chỉ cách xin xem trước khi dùng, chỉ công bố cách tới hỏi trong ban ngày; không tên/giấy riêng. Lành118 tự đọc tờ chung, đối giấy riêng và giữ yêu cầu, không nhận cha/nhánh. Đào119 nhờ Thêu đọc lại đúng phần cha chị cho phép tại nhà; bản nhà không phát, Tín vẫn mất tiếng. Sản120 giữ riêng các việc đang mở, không bến/chìa/nguồn người ghi mới, không triệu lại; arc04 khép bước quyền chưa nhận và cách xin xem, lịch sử vẫn thiếu. Không chuyển hòm/giấy mẹ Lụa, không tự mở arc05 trước121."
+    },
+    {
+      "moc": "Sáng27–chiều28 tháng10 âm lịch, chương121–125",
+      "suKien": "Thêu góp ăn/nằm tới sáng28 ở121, tới sáng29 trước đi hỏi việc124. Bến tự lấy một tờ gấp trong bọc đồ riêng122, nhớ Lụa đưa cùng đồ may nhưng chưa biết ngày/ai viết; mặt lộ có Thêu, gấu áo và dấu chưa giải. Thêu vào buồng cũ ban ngày, không tái tạo tiếng đêm đầu; hình bàn tay sửa áo123 chưa có chủ. Nhận/hoàn thành/lĩnh riêng phần sổ rõ cạnh chợ124, sửa đơn vị sót, không nhận mặt sau/bảng cộng/việc nối. Đào125 chỉ nghe bản ghi của Thêu, không nhận xem bản cũ hoặc cho dùng nhà thử tiếng. Mất tiếng còn; tờ cũ Bến giữ, không giấy mẹ tự chuyển hòm/phả."
+    },
+    {
+      "moc": "Sáng–cuối chiều29 tháng10 âm lịch, chương126–130",
+      "suKien": "Thêu góp tới sáng30 trước bếp126; đọc mặt sau được vải còn, chưa cắt, không bổ cạnh khuyết/giải dấu; tự sửa nét nối nhầm trên bản chép. Bến giữ gốc, Thêu giữ bản hai mặt/nguồn/trải nghiệm riêng. Tiếng gọi lấy rá127 có Bến nhận trực tiếp, không giải nguồn đêm1/không mất hay hồi thêm tiếng, ký ức.128 sửa áo riêng theo mặc thử, không dùng dấu cũ làm số đo.129 Bến nói sợ cháu bỏ tờ, nhận đừng quyết thay chưa nên xem;130 bọc riêng và giấy dẫn được đối lời/cất tại Bến, không giao quyền mở. Hai họ/công/bến/chìa/nét dẫn Lành chưa nguồn mới, không gọi lại các nhà. Còn mốc ở sáng30 bắt buộc xử lý trước vượt; arc05 chưa khép."
+    },
+    {
+      "moc": "Sáng–chiều30 tháng10 âm lịch, chương131–135",
+      "suKien": "131 góp thực tới sáng1 tháng11 trước bếp; hỏi việc rồi132 nhận/lĩnh công lọc kê vải, đơn vị tấm/thước riêng, đã sửa nhầm trước giao và trả sổ.133 thử phản không làm bàn viết;134 dời thúng lên chỗ Bến tự lấy được, không chắn cửa, giấy Thêu không đặt ở đó.135 sửa lời trải nghiệm riêng từ bàn tay quen sang hình muốn nhận quen; không sửa bản hai mặt/nguồn. Gốc vẫn Bến, bản riêng Thêu; không thêm nguồn người viết, không hồi tiếng/mặt hay mở phả."
+    },
+    {
+      "moc": "Sáng1–chiều2 tháng11 âm lịch, chương136–140",
+      "suKien": "136 góp từ công132 tới sáng3, tiền đường riêng; tự vá túi, Bến giữ đầu lúc buộc, ra chợ muộn/đổi phần mua.137 Đào tự đổi một món, chỉ nhờ Thêu nói phần đó; Tín chỉ túi đã vá, vẫn không tiếng.138 Thêu từ chối cả buổi chép/đọc tối chưa xem bản, không thu công.139 bàn chuyến huyện chưa quyết, chưa có việc/hẹn về; Bến nhận giữ hòm như hiện tại, không quyền mở giấy.140 hai người ngồi ngoài cửa/gấp vải hiện tại, Bến chưa nhớ ngày nhận tờ, không đọc gốc hay giải âm đêm1. Chỗ ở sáng3 bắt buộc tính tiếp trước vượt; arc05 chưa khép, không nguồn phả/bến/chìa/người ghi mới tới Thêu."
+    },
+    {
+      "moc": "Sáng3–chiều4 tháng11 âm lịch, chương141–145",
+      "suKien": "141 góp thật tới sáng4 từ phần còn công132, hỏi việc chưa thu.142 chiều3 nhận/lĩnh công ghi giấy buộc lượt gói vải đã chốt; sáng4 chương143 góp tới sáng6 từ công142, sửa tay áo hiện tại rồi hỏi việc không thu.144 làm lời dẫn mới đối nguồn cùng Bến, không sửa hai mặt/trải nghiệm;145 Bến xin nghe bản hai mặt, xem bản chép rồi trả. Gốc/bọc vẫn Bến; bản riêng Thêu, chưa người viết/ngày nhận/nguồn âm đêm1; chuyến huyện chưa ngày. Mốc sáng6 phải xử lý trước vượt."
+    },
+    {
+      "moc": "Sáng5–sáng7 tháng11 âm lịch, chương146–150",
+      "suKien": "146 làm buổi chia hàng/gói khô ở chợ, không nhận đoạn đội mưa, nhận công phần xong.147 Bến đồng ý kể giới hạn tờ giấy với Đào; Thêu kể phần hai mặt/nguồn nhận/âm127, không giao bản hay phần trải nghiệm.148 sáng6 góp tới sáng7 từ công146; hỏi giá đường hiện tại, tính hai chiều và bữa rồi chọn sáng7 đi huyện hỏi việc ban ngày, chưa hẹn có công hay về.149 so/gói bản riêng, gốc vẫn Bến, không hỏi lặp nguồn.150 trước đi góp thêm tới sáng8 từ phần còn công146, Bến nhận; đi huyện với túi nghề/bản riêng, chưa tới huyện/chưa thu. Arc05 khép bước đối giấy với điều nhớ, không xác nhận chữ mẹ/tiếng đêm1, không hồi tiếng/mặt; trách nhiệm chủ lễ chưa xóa."
+    },
+    {
+      "moc": "Sáng7–chiều9 tháng11 âm lịch, chương151–155",
+      "suKien": "151 Thêu tới huyện, chỉ nhận/hoàn tất/lĩnh công một phần kê đã giao, trả bữa/đường về chiều7, mua riêng phần ăn tối;152 sáng8 góp thực từ công151 tới sáng10. Bến chép riêng phần tự nhận70, không câu đáp Đào;153 Thêu mời Sản tới;154 sáng9 Sản nhận bản lời Bến, để giấy nhận, chỉ giữ riêng/chưa quyền phát. Tờ nhận82 vẫn Thêu, không nguồn tiền nhiệm mới.155 Đào tự tới hỏi việc áo cho sáng10, giữ riêng câu không dùng việc nhận bản thành đồng ý giấy nhà; chưa công áo/giọng hồi."
+    },
+    {
+      "moc": "Sáng10–chiều12 tháng11 âm lịch, chương156–160",
+      "suKien": "156 sáng10 góp thực phần còn công151 tới sáng11, cùng Đào hỏi áo, chỉ nhận/hoàn thành/lĩnh công viền; nách bục chưa nhận, Đào công riêng.157 ghế xước vẫn để riêng, chưa sửa/thuê;158 sáng11 góp từ công156 tới sáng13, hỏi sửa ghế chưa báo giá; Sản trực tiếp bác hiểu nhầm cầm chìa thành nhận vai xướng, không phát bản Bến.159 Thêu chưa thu việc mới, hẹn giúp lấy vải nên không nhận giữ hàng chưa rõ giờ; Bến chọn tự đáp người hỏi.160 chiều12 Bến tại cửa tự nói hiện không nhận đứng lễ/chưa hẹn trở lại, không đổ lý do cho chân trái, chưa người kế tiếp được chọn. Chỗ ở tới sáng13 phải tính trước vượt; ghế chưa giá/người chở, mất tiếng/mặt và nguồn lịch sử chưa thêm tới Thêu."
+    },
+    {
+      "moc": "Sáng13–chiều15 tháng11 âm lịch, chương161–165",
+      "suKien": "161 góp thực từ công156 tới sáng14; nhận/đối/lĩnh công ghi gói vải hữu hạn, tự trả bữa.162 sáng14 góp từ công161 tới sáng16; Bến chọn chịu giá hai lượt/chờ xem ghế, chưa giá sửa.163 khách hỏi bảo đảm đọc ban ngày; Bến/Thêu không nhận bảo đảm, khách đề nghị nghe phần ba người.164 sáng15 chở ghế đi/về nguyên, trả đủ đường; thợ chưa tháo, báo cần giữ vật/công mới, Bến chưa thuê sửa, ghế vẫn riêng. Bến/Sản/khách nhận buổi sau trưa16 tại nhà Bến, không mang phả/bản riêng.165 Thêu chọn tự nhận lượt đọc, không đọc lại tên; Đào được báo nhưng chưa nhận tới/không đồng ý thay giấy nhà. Mốc ở sáng16 phải giải trước vượt, không công mới từ162–165."
+    },
+    {
+      "moc": "Sáng16–chiều17 tháng11 âm lịch, chương166–170",
+      "suKien": "166 sáng16 góp từ công161 tới sáng17 trước bếp; hoàn thành/đối/lĩnh công ghi gói buổi sáng, bỏ lượt chiều, tự trả bữa; sau trưa Sản/khách tới nhà Bến.167 Bến tự nói đặt chỉ/không cảnh báo, Thêu tự nhận đọc khi đèn châm không đọc lại tên, Sản nhận cầm chìa/đòi đổi người giữ không nhận vai xướng; không đọc bản riêng/không bảo đảm ban ngày.168 lời khách nghe chợ chưa nguồn gốc/không chỉ tiền nhiệm; khách về, không giấy chung/không hẹn mở sách.169 sáng17 góp từ công166 tới sáng19; Đào chỉ nghe phần Thêu tự nói, không lời tha/không đồng ý, giữ tờ riêng, Tín vẫn cần chạm.170 chiều17 review chỉ tin tới Thêu: chưa nguồn lịch sử/giấy mẹ mới, không cơ chế hồi tiếng/mặt; không người kế nhiệm, ghế vẫn chưa dùng/sửa chưa thuê, carry nguyên. Arc06 partial trách nhiệm người có nguồn, lịch sử tiền nhiệm unknown; mốc ở sáng19 phải giải trước vượt."
+    },
+    {
+      "moc": "Sáng18–chiều20 tháng11 âm lịch, chương171–175",
+      "suKien": "171 nhận chép sổ hàng hai sáng18/19, dấu chưa rõ để chủ đối, lĩnh phần xong/ăn ngoài; góp thực nối sáng19 tới sáng21.172 khép sáng19/đã lĩnh/không việc nối; Bến tự chọn ngồi cửa, chưa hẹn trở lại lễ/không chỉ Sản làm người xướng.173 Thêu nghe một câu ở chợ và sửa trước hai người, người nói không chắc nguồn/nhận thêm lời, không gán khách168.174 Bến tự giới hạn nghe, nghe nỗi sợ sau bữa, không chăm đổi lời tha.175 Sản không phát bản riêng/không lời chung, chưa nguồn tiền nhiệm mới, không giao việc; cuối20 phải giải mốc sáng21 trước vượt."
+    },
+    {
+      "moc": "Sáng21–chiều24 tháng11 âm lịch, chương176–180",
+      "suKien": "176 góp từ công172 nối sáng21 tới sáng23 trước bếp; nhận/đối/lĩnh công cộng phần sổ đã rõ, khoản chưa rõ không nhập tổng, ăn ngoài; không việc nối.177 sáng22 giúp Đào mang một lượt nước theo lời nhờ; Tín đi chệch, Đào phải đặt vật/chạm vai, không hồi tiếng/không trẻ làm bù.178 sáng23 góp từ công176 nối tới sáng25; vá vật hiện dùng bằng vải Bến giao, không bọc mẹ/không sửa ghế, chiều hỏi việc chưa có.179 sáng24 xem lại tờ82/bọc riêng, không mở gốc/không nguồn lịch sử mới tới Thêu, chưa tin hồi tiếng/mặt; không hỏi Nhiêu lặp.180 chiều24 bữa hai người: Bến nhận ý muốn từng chỉ nhà khác nhưng chưa làm, không người tiền nhiệm được định/không kế nhiệm xướng; arc06 khép bước trách nhiệm có nguồn, lịch sử còn thiếu. Tap6 hoàn thành180, serial đang ra/target420, mốc sáng25 pending phải giải trước vượt, không việc nối/không trọ dài hạn."
+    },
+    {
+      "moc": "Sáng25–trưa27 tháng11 âm lịch, chương181–185",
+      "suKien": "181 sáng25 thiếu góp, Bến cho nợ đúng bữa sáng/chưa nhận tối; Thêu nhận/hoàn thành/lĩnh công chép giấy giá mặt bàn, ăn ngoài, trả bữa sáng rồi góp tới sáng27.182 chiều25 Đào mất khách, tự viết tờ mời xem/không giá cố định, không bán được trong lượt Thêu thấy.183 sáng26 Đào bán đoạn chắc đã đo cho Nhiêu, lĩnh riêng không trừ nợ/công cũ, giữ phần chưa đo+mép thưa; giấy/tiền vẫn Đào, Thêu không công mới.184 chiều26 tờ dựng đổ, đổi nằm phẳng sát khách, Tín không làm giá đỡ; Đào không nhận giá, không bán trong lượt thấy.185 sáng27 góp phần còn công181 tới sáng28; chép giấy lấy gói hữu hạn/chủ đối và giao, không nhận giữ hàng tới người cuối; lĩnh/ăn ngoài/cất phần còn cho mốc28, chưa góp thêm/không hẹn công nối. Mốc sáng28 pending phải giải186 trước vượt, tiếng/mặt chưa hồi, giấy lịch sử không thêm, tap7 đang ra/target420 nguyên."
+    },
+    {
+      "moc": "Sáng28–chiều30 tháng11 âm lịch, chương186–190",
+      "suKien": "186 sáng28 góp công185 sau bữa tới sáng30; giúp buộc đúng lượt Đào nhờ, tiếng gõ bát chỉ là âm vật thường/không đủ báo cả câu, Tín tới chạm mẹ, mẹ mất giờ đặt việc/đi cùng con.187 chiều28 Đào từ chối bán chịu cả phần còn, nhận tiền ngay cho đoạn chắc còn từ183 sau đo/đối, giữ mép thưa, không trừ nợ/công cũ; giấy+tiền vẫn chị.188 sáng29 Nhiêu ngân câu mới nghe ở hàng, không hồi bài chồng/mặt cha Đào; Thêu tự sửa câu hỏi suy hồi, không công chép, nhận một phần rau cho rõ không đổi lời chứng/ngày góp.189 chiều29 Bến nhờ hỏi giá tới nhà/ghép đường, chưa đặt người tới/chưa trả phí mới/chưa sửa, tờ giá hiện tại ở ngoài bọc mẹ, ghế/vải báo/chân trái nguyên.190 sáng30 góp phần còn công185 nối tới sáng mồng1 trước bếp; ăn ngoài từ phần dành riêng, hết phần đủ ngày kế, hỏi việc sáng/chiều chưa có. Review giấy riêng chỉ không nguồn mới tới Thêu cho hai họ/ba chuyến/bến/nét dẫn Lành/tiền nhiệm/giấy mẹ, không mở gốc/phả/khảo sát cả làng; tờ82 đúng chiều17/8, tiếng/mặt chưa hồi. Mốc sáng mồng1 tháng12 pending phải giải191 trước vượt; tap7 đang ra181–190, serial/target420/ending nguyên."
+    },
+    {
+      "moc": "Sáng mồng1–tối mồng2 tháng12 âm lịch, chương191–195",
+      "suKien": "191 trước bếp Bến nhận nợ đúng bữa sáng/chỗ ngủ tới sáng2; Thêu chép kê hàng/đếm hai dòng mờ/hoàn thành/lĩnh, trả nợ sáng rồi góp ăn ở tới sáng3.192 Đào thử mép thưa làm buộc sát phản, nút trượt/giãn, bỏ phương án quai; khâu phần còn làm lót giỏ dùng quai cũ, giữ dải thử riêng, không bán mới/không thêm tiền.193 Nhiêu muốn học câu mới, không hồi bài chồng/mặt Cự; Đào nhận hỏi người bán nếu gặp, chưa hẹn được; Tín gõ nhịp rồi dừng theo bà, không chữa tiếng.194 Đào nhận khâu túi từ vải+chỉ khách, bỏ mép sờn/không nối vải nhà, chiều3 tới nhận và trả công; không giữ đồ trong túi/không lĩnh trước.195 Thêu chép kê theo tờ, tờ ướt làm lại/mất giờ, đối từng phần/lĩnh phần nhận, từ chối mang phần chưa đối về làm tối, không công nối; tiền còn sau buổi việc, mốc sáng3 pending phải giải196 trước vượt. Giấy lịch sử/chân trái/ghế/vải lưng nguyên; không nguồn mới hay hồi giọng/ký ức; arc07/tap7 đang ra, target420 cố định."
+    },
+    {
+      "moc": "Sáng mồng3–tối mồng4 tháng12 âm lịch, chương196–200",
+      "suKien": "196 sáng3 Thêu góp phần công195 sau giữ ăn ngoài tới sáng5; chưa công mới, chiều hỏi/được Bến nhận rồi gửi địa chỉ đặt thợ tới sau trưa4, tiền xem của Bến riêng/chưa trả.197 chiều3 Đào giao túi khách tự thử, sửa đầu chỉ trong công, không nhận thêm dây chưa có, lĩnh đủ giá/hoàn vải+chỉ thừa, không công nối/không trừ nợ; nhờ báo Nhiêu chưa hỏi người bán vì làm túi.198 sáng4 Nhiêu tự đi hàng nhờ Thêu đi cùng hữu hạn, nghe người bán sửa chữ/nhấn câu mới, chưa thuộc cả bài/không hồi bài chồng hay mặt Cự; Thêu hỏi công coi cả buổi rồi từ chối, ăn ngoài từ phần giữ riêng.199 sau trưa4 thợ tới đúng hẹn, Bến cho lật/xem không tháo, trả phí xem, nghe phần tháo/giữ phải trả dù dừng; Thêu hỏi đường mới và được Bến nhận gửi lời, đặt sáng5 chở tới nơi thợ nhận, chỉ nhận tháo/báo trước thay thêm. Ghế/vải báo còn nhà tối4/chưa sửa/chưa trả công tháo hay chở; Bến để tiền riêng, không lấy góp của Thêu.200 cuối chiều4 review chỉ bản riêng82/hai mặt/nguồn, đúng chiều17/8, không mở phả/gốc/bọc mẹ/thử gọi tên; tới Thêu chưa nguồn hai họ/ba chuyến/ngày mất/bến/nét dẫn Lành/tiền nhiệm/tiếng mẹ; Bến xác nhận chưa thêm nguồn lời dặn, không xóa bản nhận70/154. Review tiếp210 hoặc nguồn thật, không hẹn hỏi lặp. Thêu còn tiền không đủ ngày kế, mốc sáng5 và giao ghế sáng5 pending phải giải201 trước vượt; Đào/Tín mất tiếng, Nhiêu mất mặt/bài chồng còn. Tap7 DANG_RA181–200/tap1–6 HOAN_THANH/serial DANG_RA, target420/ending nguyên."
+    },
+    {
+      "moc": "Sáng mồng5–trưa mồng7 tháng12 âm lịch, chương201–205",
+      "suKien": "201 trước bếp Bến cho thiếu đúng bữa sáng/chỗ ngủ tới sáng6, trả tiền riêng của Thêu lại để ăn ngoài; Bến ra nhận giao ghế trước khi chở, trả lượt đi, Thêu đợi thợ nhận thật/vải báo cất cùng đồ, mất lượt hỏi công.202 Thêu nhận chia đúng chồng giấy thấy, không nhận hòm/chưa quyền giao khách, gọi chủ đối tờ, hoàn thành/lĩnh công; ăn ngoài, trả nợ sáng, góp tới sáng8 và giữ đường riêng.203 thợ đã tháo, báo phần cần thay chưa làm; Bến trả công tháo, phần giữ riêng, nhận hẹn đầu sáng9 tới nhìn tại chỗ làm rồi quyết, chưa nhận vật liệu/công lắp.204 Đào không nhận việc tới nhà ngay, cất hàng để đi cùng Tín mua ăn vì tầm nhìn bị che; mất lượt khách/miếng vụn, không hồi tiếng.205 Nhiêu cho Thêu ghi phần chắc câu mới, để hở chỗ không chắc, tự giữ giấy; không bài chồng/mặt Cự trở lại, không lịch hàng/hẹn đi mới; Đào/Tín vẫn dùng chạm/viết/chờ. Carry lịch sử nguyên200, không nguồn mới/không mở phả/gốc. Mốc sáng8 ăn ở và đầu sáng9 xem ghế pending; target420/ending không đổi."
+    },
+    {
+      "moc": "Sáng mồng8–tối mồng9 tháng12 âm lịch, chương206–210",
+      "suKien": "206 trước bếp sáng8 Thêu dùng tiền đường riêng cùng phần còn góp thực tới sáng10, không còn đủ chuyến huyện đi/về; hỏi gần chợ chưa có công, nhận ghé hỏi đọc giấy xế9 sau việc dì, chưa chốt giá.207 Bến đi sớm/nghỉ/tới đúng đầu sáng9, hỏi đường dừng không có ghế dùng ngay, tự nhận thay đúng phần hỏng và lắp theo giá đã báo, không mài mặt; trả trước vật liệu, công còn lại khi đối xong, giữ và chở về riêng. Thợ dự kiến chiều10 nhưng chưa hẹn lấy; xế10 Thêu phải hỏi việc thực xong chưa, không thuê chở tới chờ. Ghế/vải báo còn nơi thợ, chưa dùng, chân trái nguyên.208 trưa9 Đào sửa tay áo trong phần đã nhận buổi sáng, tự tháo/sửa chỗ cấn không tăng công, khách thử/nhận/trả đủ; không sửa phần mỏng chưa nhận/không công nối, Tín chạm làm mẹ dừng kim, tiếng chưa hồi.209 xế9 Thêu đọc phần khách chọn, sửa chữ mình đọc thiếu, không chứng sự việc hay chép bản; khách dừng trước hết, hai người tính công ít hơn/đã trả, giấy khách giữ. Sau ăn ngoài Thêu góp tối9 nối từ sáng10 tới SÁNG11, không còn đủ tiền đường/chưa việc nối.210 review giấy đang giữ và lời Bến chưa nguồn dặn mới, không mở phả/gốc/hòm/bọc mẹ/thử gọi; tới Thêu chưa nguồn lịch sử mới, không triệu tập hỏi lặp. Carry lịch sử nguyên205, review220 hoặc nguồn thật. Arc07 khép bước sinh kế có công thật và cách chạm/gọi hữu hạn, không trả tiếng/mặt/bài chồng hay giải lịch sử; tap7 đủ181–210 HOAN_THANH, serial DANG_RA, arc08 chỉ là kế hoạch211–240/chưa tạo tap8. Target420/14arcs/ending nguyên."
+    },
+    {
+      "moc": "Sáng mồng10–chiều mồng11 tháng12 âm lịch, chương211–215",
+      "suKien": "211 Thêu hoàn thành/lĩnh công ghi gói gần chợ; Sản tự đem tờ thông báo chính ông viết/đã đặt sáng10 rồi rút vì gom nhận giấy riêng thành các nhà nhận bản sửa/không còn ý kiến. Ông thấy hai người đọc, chưa biết đủ người; đã báo một người.212 xế10 Thêu hỏi đúng hẹn, thợ chưa xem xong/không cho thử hay giao, chưa báo việc thay thêm; hẹn đầu ngày12 ghé hỏi, không giờ lấy/không thuê chở trước.213 trước bữa sáng11 Thêu dùng phần còn công211 góp thực tới SÁNG14; chưa đủ đường huyện. Sản tự nhận lỗi/đặt lời rút ở cửa, báo được người đọc thứ hai, không biết lời cũ đã truyền tới đâu; không mở phả.214 Bến tự đối lời chỉ nhận phần mình/không có đồng ý của Đào để giao; giữ bản ở nhà, cho Thêu chuyển đúng bản tới Sản, không giao giấy154/hòm/bọc mẹ.215 Đào chủ động gửi bản sạch phản bác việc nhận bản riêng=nhận họ, cho đặt ở cửa cạnh lời rút, giữ bản đầu; tờ nhờ riêng giới hạn không đồng ý lễ/đọc tên được Sản nghe rồi trả qua Thêu về Đào, không bày kèm. Sản giữ bản được đặt, hẹn sáng12 đặt, chưa thực hiện; không mang thư/bản bến/giấy nhà vào phả. Tiếng Đào/Tín chưa hồi/chân trái Bến nguyên. Arc08 partial về quyền phản bác, không nguồn lịch sử mới; pending hỏi ghế12/mốc ở14."
+    },
+    {
+      "moc": "Đầu mồng12–tối mồng14 tháng12 âm lịch, chương216–220",
+      "suKien": "216 đầu12 Thêu hỏi thật, thợ báo xong/đã xem/cho chủ tới thử trưa; Bến đi có nghỉ/chân trái nguyên, thử cùng thợ/nhận đúng phần sửa không mặt xước, trả công còn lại+giữ bằng tiền riêng, nhận vải báo rồi mới thuê/trả lượt chở về. Ghế dùng tại nhà/lối đứng phải trống; các khoản chi trước không hoàn. Lời Đào đã được Sản đặt sáng12 cạnh lời rút.217 Lành tới hỏi phạm vi, bác việc phải gửi câu để giữ quyền chưa nhận; ngăn danh sách tên mẹ, đọc/trả tờ sai tại chỗ, nói trực tiếp với một người chưa nhận dòng nào là cha/không mẹ làm chứng, chưa giao câu đăng. Không mở phả/nét dẫn mới.218 sáng13 người đọc thứ hai mang bản chép chỉ câu cũ, Sản đối chính tờ cũ/tờ rút và tự nhận lỗi, người đó tự chép thêm lời rút/đọc lại/cất; chưa biết lời truyền được sửa hết. Không buộc Đào trưng thư. Thêu rời cửa tới hàng, phần lớn công đã người khác làm, chỉ nhận/làm/lĩnh phần còn với giá ít hơn, ăn ngoài rồi giữ tiền.219 trước bữa sáng14 góp công218 tới SÁNG16, chưa đủ hai lượt huyện/chưa việc nối; Bến tự chọn kê ghế/dọn lối với Thêu, chân trái không hồi, tự đáp khách hiện không đứng lễ/chưa hẹn lại.220 review giấy đang giữ/tờ82 đúng chiều17/8/carry riêng, Bến sửa chỗ Thêu kể thiếu nơi giữ bản câu214; không mở phả/hòm/gốc/bọc mẹ, không tiếng/mặt hồi hoặc nguồn lịch sử mới; câu phản bác không trả công/họ hay nguồn mẹ. Carry Sản thêm tờ sai/tờ rút/bản Bến chuyển214/bản Đào gửi215; Bến giữ bản câu214 và giấy ghế ngoài bọc; Thêu trả tờ nhờ215 về Đào, giữ giấy gốc như210. Next review230 hoặc nguồn thật, mốc ở16 pending bắt buộc giải trước vượt. Arc08 partial211–220, tap8/serial DANG_RA, target420/ending nguyên."
+    },
+    {
+      "moc": "Sáng15–trưa17 tháng12 âm lịch, chương221–225",
+      "suKien": "221 chép giá hàng hữu hạn, làm lại mặt có giá khi thiếu tiền buộc, chủ đối/lĩnh/ăn ngoài, tiền thực đủ góp tới19 nhưng chưa góp.222 Đào chọn tự nhận lại câu đã giao, chỉ nhờ Thêu báo hẹn sáng16, không giao chuyện khách hay thư.223 trước bếp16 góp công221 tới sáng19; Đào đối/nhận bản215 về cùng bản đầu, Sản chỉ ghi trả ở giấy việc riêng, không tờ rút thay chị/không phát lý do, lời sai211 và việc trả lời vẫn Sản.224 Bến giữ lựa chọn đặt câu214, từ chối khách riêng tại nhà, không đổi ghế/chân trái.225 Lành xem bản vị trí109 đã lược tên, không mở phả, tự ghi chỉ xem bản/không nhận quan hệ; Sản ký đúng việc xem, giữ bản vị trí và yêu cầu cũ. Không đọc được nét dẫn/người cha; mốc sáng19 pending, không việc nối/tiền huyện/chỗ dài hạn."
+    },
+    {
+      "moc": "Sáng18–tối20 tháng12 âm lịch, chương226–230",
+      "suKien": "226 Thêu đọc thư hữu hạn tại hàng/đổi chỗ giữ nghe riêng/dừng khi người nghe quay đi, để chữ nếp chưa chắc, bỏ phần đáp chưa đủ giờ và không lĩnh phần ấy, nhận công đọc/ăn ngoài/còn đủ góp tới21.227 Đào nhận vải khách làm lót rời không sửa nan giỏ, chốt giá/giờ, thử góc cấn/tháo sửa trong công/lĩnh đủ/trả thừa, không Tín giữ việc/không tiếng hồi.228 trước bếp19 góp từ công226 tới sáng21, thử xếp túi rồi cất giấy phẳng/không đi huyện/chưa tiền và việc/chỗ qua đêm, hỏi việc trong buổi chưa thu.229 Sản từ chối bảng nhà nhận/chưa nhận, tự viết/giao khách bản chỉ nhận lỗi và giới hạn lời mình, đọc đủ/giữ nguyên trong giấy riêng, không kèm Bến214 hay Đào215 đã trả.230 review nguồn giữ tới Thêu/chưa lịch sử/tiếng/mặt hồi, không mở phả/hòm/gốc/bọc mẹ/không thử gọi; tờ82 đúng chiều17/8. Mốc SÁNG21 pending phải giải trước vượt. Tap8 DANG_RA đủ211–230/target420/ending nguyên, không kết arc240."
+    },
+    {
+      "moc": "Chương 231–235",
+      "suKien": "231 sáng21 Bến cho nợ riêng bữa sáng, khoản ở chờ tính chiều; Thêu nhận việc ghi hai bó vải, buộc tháo bó kín/loại tấm hẹp, ứng phần đã làm trả bữa trưa, hẹn đầu chiều.232 giao đủ hai bó, không ghép gói chưa chọn; lĩnh phần còn sau ứng, mua đồ ăn, trả nợ sáng và góp ăn ở thực tới SÁNG23.233 sáng22 chưa có công mới, Lành giúp kéo tấm phủ không nhận giữ hàng vô hạn, tự đáp chưa nhận dòng cha/không gửi lời tới mẹ, không giao giấy.234 trưa22 Đào giao áo đã sửa đúng phần, khách trả đủ công riêng; vùng mỏng chưa thuê sửa, Tín chạm/chờ mẹ nhìn, mẹ con chưa tiếng.235 trưa22 Bến chỉ nhận nhớ có bữa Lụa ngồi một chỗ, không ngày/dáng cố định/nguồn giọng; tự bác nhận chủ buổi dù ghế đã sửa, chưa nhận lễ/khách không vào. Thêu chưa công mới, mốc SÁNG23 phải xử lý trước vượt. Không mở phả/gốc/hòm/bọc mẹ, carry230 nguyên, chưa nguồn lịch sử mới."
+    },
+    {
+      "moc": "Chương 236–240",
+      "suKien": "236 chiều22 Thêu nhận/làm/đối/lĩnh công nhãn cho gói thực ở chợ, không lấy công dự tính huyện; trả bữa ngoài, tối góp từ tiền thật tới SÁNG25 trước mốc23.237 sáng23 Sản nhận cất giấy việc riêng tách giấy được phép dùng cửa; Thêu chỉ giúp kê chỗ để không đọc bản người khác, không gom câu/không nhập phả.238 trưa23 Nhiêu tự chọn học câu mới, không gọi là bài chồng/không hồi mặt, giấy câu mới vẫn bà giữ.239 chiều23 Thêu nhận chép lời nhờ hiện tại, từ chối tự thêm ngày việc cũ chưa nguồn, lĩnh công phần được nhận/ăn ngoài, còn tiền riêng chưa góp thêm.240 tối23 review nguồn riêng tới Thêu, tờ82 vẫn CHIỀU17/8/carry230 nguyên + giấy góp tới SÁNG25, không nguồn hai họ/ba chuyến/ngày chết/bến/nét dẫn/người viết/chủ bàn tay/giọng mẹ/mặt Nhiêu hồi. Bến tự giữ câu214 hai nơi/không nhận chủ lễ; Thêu không đưa một bản kết chung hay lấy dì thay mẹ. Arc08 khép bước quyền giữ/rút/bác không bản toàn tri, lịch sử còn review250 hoặc nguồn thật; tap8 HOAN_THANH đủ211–240/serial DANG_RA, target420/plannedEnding420 nguyên."
+    },
+    {
+      "moc": "Chương 241–245",
+      "suKien": "241 sáng24 Bến tự hẹn Sản chiều nghe việc lựa người đọc, không nhận vai; Thêu ra chợ và hẹn bữa tối.242 nhận/đối/lĩnh công chép phần hàng đã đếm, không nhận hàng chiều, trả bữa ngoài; sổ ở chủ.243 chiều24 Sản hỏi trực tiếp, Bến từ chối chọn lời/người thay nhà và quyền gạt vì chưa qua bà; Sản được báo đúng việc không nhận, không bản mới/không đồng ý các nhà.244 tối24 Bến nhận còn tiếc được hỏi; Thêu chưa yên, không đem việc từ chối xin Đào tha.245 sáng25 góp từ phần còn công239+242 tới SÁNG27 trước vượt mốc25, tiền còn riêng; không chuyến huyện/việc nối. Ghế/lối chân TRÁI và carry240 nguyên; không mở phả/hòm/gốc/bọc mẹ. Arc09 mới bước đầu quyền chủ lễ/tình thân, target420 giữ."
+    },
+    {
+      "moc": "Chương 246–250",
+      "suKien": "246 sáng25 Thêu ghé Đào, thấy việc áo mới chỉ nhận đường đã đối/không sửa miễn phí vùng mỏng; Tín chạm gần, mẹ con chưa tiếng; không nhờ tha/chuyển giấy, Thêu về đúng bữa trưa.247 chiều25 áo Thêu bung đường nách, đợi khô; cãi việc khăn không thành bổn phận đoán hết, chậu dời/lối chân TRÁI giữ; Bến đưa chỉ đồ may thường, bọc mẹ không mở.248 sáng26 Thêu tự vá áo với chỉ dẫn hiện tại, đường khâu còn lộ/vùng mỏng chưa sửa hết; không ký ức tuổi nhỏ mới, không công mới.249 trưa26 chỉ lấy vải báo ghế ngoài bọc rồi Bến cất đồ dùng; hòm không mở/không chuyển chủ, Bến không dùng giữ hòm để giữ cháu, chưa ngày đi.250 tối26 review riêng tới Thêu chưa nguồn lịch sử mới, tờ82 đúng CHIỀU17/8; thêm ghi riêng lời Bến kể quyết định243, bà nghe/nhận, không bản phát hay sửa214; nguồn cuộc hỏi là lời Bến kể, Thêu không nghe hết. Carry245 nguyên + áo tự vá/ghi riêng250, tiền mốc SÁNG27 pending phải xử lý251 trước vượt. Lịch sử review260 hoặc nguồn thật; arc09 partial, tap9 DANG_RA/serial DANG_RA, target420/plannedEnding420 nguyên."
+    },
+    {
+      "moc": "Chương 261–265",
+      "suKien": "261 trước bếp sáng30 nhận vay đúng bữa sáng, khoản ở chờ tính khi về; mất lượt vì không đủ giấy sạch sau bán258.262 nhận việc hiện có với giấy chủ hàng, chốt công thấp hơn giá gồm giấy, đối/giao/lĩnh đủ, trả bữa trưa ngoài rồi trả nợ sáng và góp cả phần ở từ sáng30 tới SÁNG MỒNG2.263 chiều30 Bến ra ngồi cửa/tự từ chối xem lời, Thêu chỉ nhận hỏi việc trực tiếp, chưa thuê; giúp giữ mép áo theo lời nhờ hiện tại.264 sáng1 Thêu thăm Đào/Tín, gập vải không hồi tiếng, không chuyển giấy hay hỏi lịch sử.265 tối1 Bến muốn mời việc về nhà để có người ghé, Thêu không nhận đi hỏi hộ, bà dừng lời mời; chưa công mới sau262. Mốc SÁNG2 pending, phải tính266 trước vượt; giấy nghề chưa mua bù, carry260 nguyên, arc09 chưa khép."
+    },
+    {
+      "moc": "Chương 266–270",
+      "suKien": "266 trước bếp sáng2 góp phần còn công262 tới SÁNG3; trưa khách263 mang giấy thuê kèm Bến bảo đảm lời dùng được, Bến từ chối, Thêu không nhận điều kiện, khách lấy giấy về/không công hay đặt trước.267 chiều2 nhận lượt đọc đối sổ và gói hiện có, dời ra sáng với chủ tự kiểm hàng, dòng nhòe để chưa đối không đoán; giao/lĩnh công đã chốt, trả bữa ngoài, tiền còn riêng.268 trước bếp sáng3 góp từ công267 tới SÁNG5, rồi mua đúng một tờ sạch bằng phần còn riêng theo giá hỏi; không mua lại giấy258/không khôi phục kho, bổ sung nháp việc259 không đụng giấy nguồn.269 chiều3 Thêu nhận mình từng muốn dì tự bảo đảm để lấy công, Bến nhận đã muốn cầm nhưng chưa cầm; không san lại trách nhiệm cũ, chưa hứa ở dài hay tha hết.270 tối3 ăn trước/rà sau, thêm ghi riêng sự kiện266 nguồn trực tiếp và lời kể269 tách nguồn, không sửa bản214 hai nơi/ghi250/260; tờ82 vẫn CHIỀU17/8, chưa nguồn lịch sử mới tới Thêu, không mở hòm/gốc/bọc mẹ/phả/không thử gọi, review280 hoặc nguồn thật. Đào/Tín chưa tiếng ở264, Nhiêu chưa tin hồi mặt. Arc09 khép bước bỏ quyền bảo đảm dù mất lượt, tình thân còn đau/không toàn bộ lịch sử khép; tap9 HOAN_THANH đủ241–270, serial DANG_RA, target420/plannedEnding420 nguyên. Mốc SÁNG5 pending phải xử lý trước vượt."
+    }
+  ],
   "quanHe": [
     "Vũ Thêu — Vũ Thị Bến: Tình nuôi dưỡng và điều giấu kín cùng tồn tại; Thêu yêu dì nhưng yêu cầu nói thật; không đồng nhất bảo vệ với tha thứ.",
     "Đào — Tín: Đào tự quyết chuyện nhà, Tín có nhu cầu và hành động riêng; người giúp không nói thay mặc nhiên.",
@@ -1764,158 +1768,188 @@ export const STORY_INFO = {
   "tap9": {
     "id": "tap-9",
     "tenTap": "Tập 9 · Người nuôi và người giữ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
-  {
-    "id": "chuong-241",
-    "soChuong": 241,
-    "tieuDe": "Người được hẹn phải tự đáp",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-242",
-    "soChuong": 242,
-    "tieuDe": "Tờ sổ phải khép trước khi đi",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-243",
-    "soChuong": 243,
-    "tieuDe": "Chỗ ngồi phía sau người đọc",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-244",
-    "soChuong": 244,
-    "tieuDe": "Dì đã muốn được hỏi",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-245",
-    "soChuong": 245,
-    "tieuDe": "Khoản góp không mua lời ở lại",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-246",
-    "soChuong": 246,
-    "tieuDe": "Tay áo chưa được thuê sửa",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-247",
-    "soChuong": 247,
-    "tieuDe": "Cái áo phải lộn mặt trái",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-248",
-    "soChuong": 248,
-    "tieuDe": "Đường khâu còn nhìn thấy",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-249",
-    "soChuong": 249,
-    "tieuDe": "Cất hòm ở chỗ của dì",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-250",
-    "soChuong": 250,
-    "tieuDe": "Phần không đọc thành lời chung",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-251",
-    "soChuong": 251,
-    "tieuDe": "Bữa sáng phải tính trước",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-252",
-    "soChuong": 252,
-    "tieuDe": "Dòng chép lại không có công lần nữa",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-253",
-    "soChuong": 253,
-    "tieuDe": "Câu muốn đặt sau lời nhận",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-254",
-    "soChuong": 254,
-    "tieuDe": "Mặc thử trước khi mang áo về",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-255",
-    "soChuong": 255,
-    "tieuDe": "Ông không cần ghi phần ấy",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-256",
-    "soChuong": 256,
-    "tieuDe": "Phần giấy trắng trong túi",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-257",
-    "soChuong": 257,
-    "tieuDe": "Nhận đúng một bữa được cho",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-258",
-    "soChuong": 258,
-    "tieuDe": "Để người mua thấy góc nhàu",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-259",
-    "soChuong": 259,
-    "tieuDe": "Tờ nháp chỉ dùng một mặt còn trắng",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-260",
-    "soChuong": 260,
-    "tieuDe": "Điều cháu nghe lần này",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-261",
-    "soChuong": 261,
-    "tieuDe": "Khoản vay chỉ tới bữa sáng",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-262",
-    "soChuong": 262,
-    "tieuDe": "Giấy của người thuê",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-263",
-    "soChuong": 263,
-    "tieuDe": "Chỗ ngồi không để tiếp khách",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-264",
-    "soChuong": 264,
-    "tieuDe": "Để mẹ quay lại nhìn",
-    "arc": "arc-09"
-  },
-  {
-    "id": "chuong-265",
-    "soChuong": 265,
-    "tieuDe": "Điều dì muốn khi cháu đi chợ",
-    "arc": "arc-09"
-  }
-]
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Người được hẹn phải tự đáp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Tờ sổ phải khép trước khi đi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Chỗ ngồi phía sau người đọc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Dì đã muốn được hỏi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Khoản góp không mua lời ở lại",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Tay áo chưa được thuê sửa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Cái áo phải lộn mặt trái",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Đường khâu còn nhìn thấy",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Cất hòm ở chỗ của dì",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Phần không đọc thành lời chung",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-251",
+        "soChuong": 251,
+        "tieuDe": "Bữa sáng phải tính trước",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-252",
+        "soChuong": 252,
+        "tieuDe": "Dòng chép lại không có công lần nữa",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-253",
+        "soChuong": 253,
+        "tieuDe": "Câu muốn đặt sau lời nhận",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-254",
+        "soChuong": 254,
+        "tieuDe": "Mặc thử trước khi mang áo về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-255",
+        "soChuong": 255,
+        "tieuDe": "Ông không cần ghi phần ấy",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Phần giấy trắng trong túi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Nhận đúng một bữa được cho",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Để người mua thấy góc nhàu",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Tờ nháp chỉ dùng một mặt còn trắng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Điều cháu nghe lần này",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-261",
+        "soChuong": 261,
+        "tieuDe": "Khoản vay chỉ tới bữa sáng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-262",
+        "soChuong": 262,
+        "tieuDe": "Giấy của người thuê",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-263",
+        "soChuong": 263,
+        "tieuDe": "Chỗ ngồi không để tiếp khách",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-264",
+        "soChuong": 264,
+        "tieuDe": "Để mẹ quay lại nhìn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-265",
+        "soChuong": 265,
+        "tieuDe": "Điều dì muốn khi cháu đi chợ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Người khách lấy giấy về",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Đọc trong chỗ đủ sáng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Mua đúng một tờ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Con đã đợi dì chọn hộ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Bữa tối không đợi một lời tha",
+        "arc": "arc-09"
+      }
+    ]
   }
 };
