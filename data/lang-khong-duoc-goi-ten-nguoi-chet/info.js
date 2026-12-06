@@ -59,6 +59,11 @@ export const STORY_INFO = {
       "id": "huu",
       "ten": "Hựu",
       "vaiTro": "Người sửa ván ở lối bến; chỉ nhận nhớ bến nhận đồ gốm, chưa đối được thời điểm/vị trí với lời Nhiêu; không nhận biết chuyến cuối Cự."
+    },
+    {
+      "id": "lanh",
+      "ten": "Lành",
+      "vaiTro": "Người nghe Sản sửa lời ở sân ch94, tự xưng tên ch96; tới xem dòng cha, chưa nhận dòng mục lục nào là cha, không đại diện mẹ và không cho dùng lời mẹ làm chứng."
     }
   ],
   "diaDanh": [
@@ -128,6 +133,10 @@ export const STORY_INFO = {
     {
       "moc": "Trưa12–trưa14 tháng10 âm lịch, chương91–95",
       "suKien": "Sản sửa bìa rời ghi nhầm đã nhận họ ngay trước Thêu; nhận đã coi giỗ chung liền với quan hệ phả. Chiều13 mở phần phả từng xem: mặt lộ không vệt nước/mốc mới nhìn thấy, không kiểm toàn cuốn; đường nối bị mép bồi che, không thấy chữ đủ xác định cha con ở phần đang nhìn, không tách thêm. Đào giữ bản mô tả, Sản giữ bản riêng. Sáng13 Thêu góp thực gia hạn tới sáng16, không đổi công nhà lấy đêm. Đào nhận/hoàn thành túi khâu hẹp trả chiều13. Sáng14 Sản sửa lời nhận cả trước người hỏi, một phụ nữ chưa xưng tên hỏi cách tới xem cho nhà mình, chưa yêu cầu gỡ họ. Trưa14 Đào/Tín làm bản nhà riêng chỉ ghi quan hệ họ nhận, không cho phát; mất tiếng còn, lịch sử chưa nguồn mới."
+    },
+    {
+      "moc": "Chiều14–trưa17 tháng10 âm lịch, chương96–100",
+      "suKien": "Người phụ nữ nghe ở sân94 tự xưng Lành96, tự đến chứ chưa đại diện mẹ. Ch97 tra mục lục thấy hai chỗ gần giống tên chị tự viết, chưa xác định dòng cha; Sản ký nhận câu có trong sách trước đó chưa đối đủ, Lành mang bản ấy về. Mảnh tên Lành giữ, Sản chỉ giữ mô tả vị trí cần kiểm. Ch98 sáng16 Thêu góp thực tới sáng17, hỏi/gửi hòm ở Bến, nhận phần tiền đường dì tự cho hữu hạn; chưa nhận việc huyện hay hẹn về. Ch99 Lành tự giữ ba dòng hỏi, mẹ không muốn Sản tới/không cho dùng lời. Ch100 trưa17 Thêu đã đi huyện từ sáng chưa tin; Lành tự đối hai bản yêu cầu, sửa thay mặt nhà và hiểu lầm từ bỏ cha, ký dưới lời mình. Sản giữ bản giới hạn riêng ngoài bao, Lành giữ cả bản tự nhận97 lẫn bản yêu cầu100; chưa xóa/đổi phả, chưa xác định nhánh cha hay tên/nghề/giấy mẹ. Mất tiếng và khoảng quên không hồi; bến/chìa không nguồn mới."
     }
   ],
   "quanHe": [
@@ -730,6 +739,36 @@ export const STORY_INFO = {
         "id": "chuong-95",
         "soChuong": 95,
         "tieuDe": "Tờ của mẹ không có ô tổ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Người trở lại không mang lời cả nhà",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Hai dòng không đủ nhận một người",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Phần đường còn trong túi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Người không đi cùng tờ giấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Bản ở lại sau khi khách về",
         "arc": "arc-04"
       }
     ]
