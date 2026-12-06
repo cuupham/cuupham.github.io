@@ -165,6 +165,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng1–chiều2 tháng11 âm lịch, chương136–140",
       "suKien": "136 góp từ công132 tới sáng3, tiền đường riêng; tự vá túi, Bến giữ đầu lúc buộc, ra chợ muộn/đổi phần mua.137 Đào tự đổi một món, chỉ nhờ Thêu nói phần đó; Tín chỉ túi đã vá, vẫn không tiếng.138 Thêu từ chối cả buổi chép/đọc tối chưa xem bản, không thu công.139 bàn chuyến huyện chưa quyết, chưa có việc/hẹn về; Bến nhận giữ hòm như hiện tại, không quyền mở giấy.140 hai người ngồi ngoài cửa/gấp vải hiện tại, Bến chưa nhớ ngày nhận tờ, không đọc gốc hay giải âm đêm1. Chỗ ở sáng3 bắt buộc tính tiếp trước vượt; arc05 chưa khép, không nguồn phả/bến/chìa/người ghi mới tới Thêu."
+    },
+    {
+      "moc": "Sáng3–chiều4 tháng11 âm lịch, chương141–145",
+      "suKien": "141 góp thật tới sáng4 từ phần còn công132, hỏi việc chưa thu.142 chiều3 nhận/lĩnh công ghi giấy buộc lượt gói vải đã chốt; sáng4 chương143 góp tới sáng6 từ công142, sửa tay áo hiện tại rồi hỏi việc không thu.144 làm lời dẫn mới đối nguồn cùng Bến, không sửa hai mặt/trải nghiệm;145 Bến xin nghe bản hai mặt, xem bản chép rồi trả. Gốc/bọc vẫn Bến; bản riêng Thêu, chưa người viết/ngày nhận/nguồn âm đêm1; chuyến huyện chưa ngày. Mốc sáng6 phải xử lý trước vượt."
     }
   ],
   "quanHe": [
@@ -1044,6 +1048,36 @@ export const STORY_INFO = {
         "id": "chuong-140",
         "soChuong": 140,
         "tieuDe": "Người ngồi ở ngoài cửa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Một đêm không vay trước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Những gói không cùng một lượt",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Tay áo đang mặc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Dòng chữ đem theo được",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Đọc cho dì nghe",
         "arc": "arc-05"
       }
     ]
