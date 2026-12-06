@@ -662,6 +662,36 @@ export const STORY_INFO = {
         "soChuong": 75,
         "tieuDe": "Lời phải được hỏi lại",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-76",
+        "soChuong": 76,
+        "tieuDe": "Mảnh giấy ở bên kia bùn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-77",
+        "soChuong": 77,
+        "tieuDe": "Áo chưa tới lượt trả",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-78",
+        "soChuong": 78,
+        "tieuDe": "Giọt nước giữa hai lồng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-79",
+        "soChuong": 79,
+        "tieuDe": "Cha gọi người ở gần",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-80",
+        "soChuong": 80,
+        "tieuDe": "Chỗ ngồi đổi chủ có lời",
+        "arc": "arc-03"
       }
     ]
   }
