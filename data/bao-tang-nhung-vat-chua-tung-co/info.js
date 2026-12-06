@@ -121,6 +121,10 @@ export const STORY_INFO = {
     {
       "moc": "Cuối chiều ngày 20–sáng ngày 21, chương 81–85",
       "suKien": "Tấn đối/đóng bình cao; chủ trả phần đặt chuyến hai kiện, Hạnh chốt xe/người theo điều kiện mới. Sáng21 giao hai kiện ra xe, vận chuyển tới cửa kho chủ có chậm đường; đầu trả đang dọn vật chắn, chưa hạ. Hũ giữ riêng tại điểm xem, chưa nhận đóng/chưa xe."
+    },
+    {
+      "moc": "Sáng–chiều muộn ngày 21, chương 86–90",
+      "suKien": "Bát/bình được mở đặt tại kho chủ. Sau chuẩn bị đỡ riêng và nghỉ, Tấn chuyển/đóng hũ, Hạnh nhận chuyến mới; hũ cũng được đặt về kho chủ, kê cũ giữ tại điểm xem. Nhóm ba lấy về xong nhưng chưa đủ nguồn/nguyên trạng hay rút lô; ngày bán vẫn theo thư, công cũ và công đóng còn đối."
     }
   ],
   "quanHe": [
@@ -759,6 +763,36 @@ export const STORY_INFO = {
         "soChuong": 85,
         "tieuDe": "Đường không nằm trong bản vẽ",
         "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Hai vật ra khỏi nắp thùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Chỗ đỡ không đi qua vệt",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Lần chuyển không hỏi thêm đáy",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Chiếc bàn được trả lại sau cùng",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Ba chỗ đặt trước ngày bán",
+        "arc": "arc-03"
       }
     ]
   }
@@ -766,4 +800,4 @@ export const STORY_INFO = {
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
