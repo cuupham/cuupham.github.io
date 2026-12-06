@@ -2541,6 +2541,36 @@ export const STORY_INFO = {
         "soChuong": 355,
         "tieuDe": "Một cánh cửa không đứng yên",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Khoản về sau một lối bị bỏ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Cửa có người chịu việc",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Bữa trưa không ứng từ chuyến sau",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Lời đi tới đúng người đọc",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Điều kiện trước ngày đưa vật",
+        "arc": "arc-12"
       }
     ]
   }
@@ -2570,4 +2600,4 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
