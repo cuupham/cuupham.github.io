@@ -313,6 +313,36 @@ export const STORY_INFO = {
         "soChuong": 20,
         "tieuDe": "Phí cho một dòng đủ",
         "arc": "arc-01"
+      },
+      {
+        "id": "chuong-21",
+        "soChuong": 21,
+        "tieuDe": "Chuyến không có xe của chị",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-22",
+        "soChuong": 22,
+        "tieuDe": "Người nhận đặt bút xuống",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-23",
+        "soChuong": 23,
+        "tieuDe": "Tiếng máy in ngừng một lượt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-24",
+        "soChuong": 24,
+        "tieuDe": "Tên gọi không thay một vật",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-25",
+        "soChuong": 25,
+        "tieuDe": "Hai lịch trên cùng địa chỉ",
+        "arc": "arc-01"
       }
     ]
   }
