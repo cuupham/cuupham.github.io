@@ -1256,6 +1256,36 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Chỗ không lấp bằng một cái tên",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Phần công đủ tới sáng nào",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Khoảng sân không phải chỗ đứng xướng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Câu sai nói trước hai người",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Không lấy sự chăm nom để đáp hộ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Người giữ chìa phải tự lên tiếng",
+        "arc": "arc-06"
       }
     ]
   }
