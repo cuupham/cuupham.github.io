@@ -205,6 +205,14 @@ export const STORY_INFO = {
     {
       "moc": "Sáng28–chiều30 tháng11 âm lịch, chương186–190",
       "suKien": "186 sáng28 góp công185 sau bữa tới sáng30; giúp buộc đúng lượt Đào nhờ, tiếng gõ bát chỉ là âm vật thường/không đủ báo cả câu, Tín tới chạm mẹ, mẹ mất giờ đặt việc/đi cùng con.187 chiều28 Đào từ chối bán chịu cả phần còn, nhận tiền ngay cho đoạn chắc còn từ183 sau đo/đối, giữ mép thưa, không trừ nợ/công cũ; giấy+tiền vẫn chị.188 sáng29 Nhiêu ngân câu mới nghe ở hàng, không hồi bài chồng/mặt cha Đào; Thêu tự sửa câu hỏi suy hồi, không công chép, nhận một phần rau cho rõ không đổi lời chứng/ngày góp.189 chiều29 Bến nhờ hỏi giá tới nhà/ghép đường, chưa đặt người tới/chưa trả phí mới/chưa sửa, tờ giá hiện tại ở ngoài bọc mẹ, ghế/vải báo/chân trái nguyên.190 sáng30 góp phần còn công185 nối tới sáng mồng1 trước bếp; ăn ngoài từ phần dành riêng, hết phần đủ ngày kế, hỏi việc sáng/chiều chưa có. Review giấy riêng chỉ không nguồn mới tới Thêu cho hai họ/ba chuyến/bến/nét dẫn Lành/tiền nhiệm/giấy mẹ, không mở gốc/phả/khảo sát cả làng; tờ82 đúng chiều17/8, tiếng/mặt chưa hồi. Mốc sáng mồng1 tháng12 pending phải giải191 trước vượt; tap7 đang ra181–190, serial/target420/ending nguyên."
+    },
+    {
+      "moc": "Sáng mồng1–tối mồng2 tháng12 âm lịch, chương191–195",
+      "suKien": "191 trước bếp Bến nhận nợ đúng bữa sáng/chỗ ngủ tới sáng2; Thêu chép kê hàng/đếm hai dòng mờ/hoàn thành/lĩnh, trả nợ sáng rồi góp ăn ở tới sáng3.192 Đào thử mép thưa làm buộc sát phản, nút trượt/giãn, bỏ phương án quai; khâu phần còn làm lót giỏ dùng quai cũ, giữ dải thử riêng, không bán mới/không thêm tiền.193 Nhiêu muốn học câu mới, không hồi bài chồng/mặt Cự; Đào nhận hỏi người bán nếu gặp, chưa hẹn được; Tín gõ nhịp rồi dừng theo bà, không chữa tiếng.194 Đào nhận khâu túi từ vải+chỉ khách, bỏ mép sờn/không nối vải nhà, chiều3 tới nhận và trả công; không giữ đồ trong túi/không lĩnh trước.195 Thêu chép kê theo tờ, tờ ướt làm lại/mất giờ, đối từng phần/lĩnh phần nhận, từ chối mang phần chưa đối về làm tối, không công nối; tiền còn sau buổi việc, mốc sáng3 pending phải giải196 trước vượt. Giấy lịch sử/chân trái/ghế/vải lưng nguyên; không nguồn mới hay hồi giọng/ký ức; arc07/tap7 đang ra, target420 cố định."
+    },
+    {
+      "moc": "Sáng mồng3–tối mồng4 tháng12 âm lịch, chương196–200",
+      "suKien": "196 sáng3 Thêu góp phần công195 sau giữ ăn ngoài tới sáng5; chưa công mới, chiều hỏi/được Bến nhận rồi gửi địa chỉ đặt thợ tới sau trưa4, tiền xem của Bến riêng/chưa trả.197 chiều3 Đào giao túi khách tự thử, sửa đầu chỉ trong công, không nhận thêm dây chưa có, lĩnh đủ giá/hoàn vải+chỉ thừa, không công nối/không trừ nợ; nhờ báo Nhiêu chưa hỏi người bán vì làm túi.198 sáng4 Nhiêu tự đi hàng nhờ Thêu đi cùng hữu hạn, nghe người bán sửa chữ/nhấn câu mới, chưa thuộc cả bài/không hồi bài chồng hay mặt Cự; Thêu hỏi công coi cả buổi rồi từ chối, ăn ngoài từ phần giữ riêng.199 sau trưa4 thợ tới đúng hẹn, Bến cho lật/xem không tháo, trả phí xem, nghe phần tháo/giữ phải trả dù dừng; Thêu hỏi đường mới và được Bến nhận gửi lời, đặt sáng5 chở tới nơi thợ nhận, chỉ nhận tháo/báo trước thay thêm. Ghế/vải báo còn nhà tối4/chưa sửa/chưa trả công tháo hay chở; Bến để tiền riêng, không lấy góp của Thêu.200 cuối chiều4 review chỉ bản riêng82/hai mặt/nguồn, đúng chiều17/8, không mở phả/gốc/bọc mẹ/thử gọi tên; tới Thêu chưa nguồn hai họ/ba chuyến/ngày mất/bến/nét dẫn Lành/tiền nhiệm/tiếng mẹ; Bến xác nhận chưa thêm nguồn lời dặn, không xóa bản nhận70/154. Review tiếp210 hoặc nguồn thật, không hẹn hỏi lặp. Thêu còn tiền không đủ ngày kế, mốc sáng5 và giao ghế sáng5 pending phải giải201 trước vượt; Đào/Tín mất tiếng, Nhiêu mất mặt/bài chồng còn. Tap7 DANG_RA181–200/tap1–6 HOAN_THANH/serial DANG_RA, target420/ending nguyên."
     }
   ],
   "quanHe": [
@@ -1398,6 +1406,66 @@ export const STORY_INFO = {
         "id": "chuong-190",
         "soChuong": 190,
         "tieuDe": "Phần ngày đã được nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Bữa sáng nói trước khi ăn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Mép thưa không chịu được nút buộc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Chỗ bà muốn nghe lại",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Vải của người đặt túi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Tờ cần giao trước trời tối",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Tiền khô trong nếp giấy",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Đường đáy được xem dưới sáng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Nghe một câu tại hàng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Khoản trả cho một lần nhìn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Trước lượt mang ghế đi",
         "arc": "arc-07"
       }
     ]
