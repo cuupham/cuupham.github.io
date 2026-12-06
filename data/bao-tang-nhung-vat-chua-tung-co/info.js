@@ -2451,6 +2451,36 @@ export const STORY_INFO = {
         "soChuong": 340,
         "tieuDe": "Kết quả có một ô bị gạch",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-341",
+        "soChuong": 341,
+        "tieuDe": "Không chuyển tiếp cả bìa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-342",
+        "soChuong": 342,
+        "tieuDe": "Người lái không vẽ bản đồ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-343",
+        "soChuong": 343,
+        "tieuDe": "Quyền nói không phải giờ mang",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-344",
+        "soChuong": 344,
+        "tieuDe": "Phần tôi đã làm",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-345",
+        "soChuong": 345,
+        "tieuDe": "Ba nguồn không thành một chuyến kín",
+        "arc": "arc-12"
       }
     ]
   }
