@@ -133,6 +133,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng ngày 22, chương 111–115",
       "suKien": "Quầy nhận bản rút; chủ không chào tách ba bằng hồ sơ này, điểm xem báo đổi tờ chỉ dẫn phiên. Liên cập nhật hồ sơ chưa nhận vật; đối bản gọi mục và giao việc trước lượt liên quan. Chưa báo lượt thực tế đã qua."
+    },
+    {
+      "moc": "Trưa–tối ngày 22, chương 116–120",
+      "suKien": "Chủ chuyển phần xác nhận vận hành đã qua lượt mà không chào lô sáu. Hạnh nhận công đầu trả; Tấn nhận công đóng riêng, kiểm cũ và hợp đồng còn. Xưởng giữ lượt đơn thường; rút lô khép, chưa chuyển kho, hẹn sáng23 chỉ xem điều kiện giữ tạm."
     }
   ],
   "quanHe": [
@@ -957,6 +961,36 @@ export const STORY_INFO = {
         "soChuong": 115,
         "tieuDe": "Trước lượt không còn gọi",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Tiếng máy ở xưởng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Dòng đầu trả được khép",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Tiền công không mua câu kết",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Người đến đúng giờ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Sau một lô không bán",
+        "arc": "arc-04"
       }
     ]
   }
@@ -965,4 +999,4 @@ STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
