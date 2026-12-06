@@ -34,7 +34,8 @@ export const STORIES = [
     "tap-7",
     "tap-8",
     "tap-9",
-    "tap-10"
+    "tap-10",
+    "tap-11"
   ],
   "trangChiTiet": "truyen/bao-tang-nhung-vat-chua-tung-co.html"
 },
