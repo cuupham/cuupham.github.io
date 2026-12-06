@@ -296,7 +296,7 @@ export const STORY_INFO = {
     "Đào — Tín: Đào tự quyết chuyện nhà, Tín có nhu cầu và hành động riêng; người giúp không nói thay mặc nhiên.",
     "Đào — Nguyễn Cự: Thư và bảng công là chứng cứ gia đình; họ trong phả chưa được con gái thừa nhận."
   ],
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1 · Những người không có mộ",
@@ -2731,7 +2731,7 @@ export const STORY_INFO = {
   "tap14": {
     "id": "tap-14",
     "tenTap": "Tập 14 · Tên được phép gọi",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-391",
@@ -2881,6 +2881,36 @@ export const STORY_INFO = {
         "id": "chuong-415",
         "soChuong": 415,
         "tieuDe": "Phần công nằm ở mặt thư được mở",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Trước khi bếp sáng được nhóm",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Bức hình còn thiếu được cất nguyên",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Mảnh vải được chọn lại bằng tay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Tờ giấy được phép ở yên",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Người ngồi trước mặt",
         "arc": "arc-14"
       }
     ]

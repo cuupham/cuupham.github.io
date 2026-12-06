@@ -23,7 +23,7 @@ export const STORIES = [
   "tomTat": "Vũ Thêu về quê đọc gia phả, nhưng mỗi đêm gọi đúng tên người chết lại khiến một nhà mất tiếng. Giữa những đám giỗ đòi nợ ký ức, cô phải hỏi dì từng nuôi mình đã bảo vệ ai bằng việc giữ im lặng.",
   "releasedAt": "2026-12-05",
   "capNhat": "2026-12-06",
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
     "tap-1",
     "tap-2",
