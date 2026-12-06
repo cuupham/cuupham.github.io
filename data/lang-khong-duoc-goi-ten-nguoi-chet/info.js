@@ -221,6 +221,14 @@ export const STORY_INFO = {
     {
       "moc": "Sáng mồng8–tối mồng9 tháng12 âm lịch, chương206–210",
       "suKien": "206 trước bếp sáng8 Thêu dùng tiền đường riêng cùng phần còn góp thực tới sáng10, không còn đủ chuyến huyện đi/về; hỏi gần chợ chưa có công, nhận ghé hỏi đọc giấy xế9 sau việc dì, chưa chốt giá.207 Bến đi sớm/nghỉ/tới đúng đầu sáng9, hỏi đường dừng không có ghế dùng ngay, tự nhận thay đúng phần hỏng và lắp theo giá đã báo, không mài mặt; trả trước vật liệu, công còn lại khi đối xong, giữ và chở về riêng. Thợ dự kiến chiều10 nhưng chưa hẹn lấy; xế10 Thêu phải hỏi việc thực xong chưa, không thuê chở tới chờ. Ghế/vải báo còn nơi thợ, chưa dùng, chân trái nguyên.208 trưa9 Đào sửa tay áo trong phần đã nhận buổi sáng, tự tháo/sửa chỗ cấn không tăng công, khách thử/nhận/trả đủ; không sửa phần mỏng chưa nhận/không công nối, Tín chạm làm mẹ dừng kim, tiếng chưa hồi.209 xế9 Thêu đọc phần khách chọn, sửa chữ mình đọc thiếu, không chứng sự việc hay chép bản; khách dừng trước hết, hai người tính công ít hơn/đã trả, giấy khách giữ. Sau ăn ngoài Thêu góp tối9 nối từ sáng10 tới SÁNG11, không còn đủ tiền đường/chưa việc nối.210 review giấy đang giữ và lời Bến chưa nguồn dặn mới, không mở phả/gốc/hòm/bọc mẹ/thử gọi; tới Thêu chưa nguồn lịch sử mới, không triệu tập hỏi lặp. Carry lịch sử nguyên205, review220 hoặc nguồn thật. Arc07 khép bước sinh kế có công thật và cách chạm/gọi hữu hạn, không trả tiếng/mặt/bài chồng hay giải lịch sử; tap7 đủ181–210 HOAN_THANH, serial DANG_RA, arc08 chỉ là kế hoạch211–240/chưa tạo tap8. Target420/14arcs/ending nguyên."
+    },
+    {
+      "moc": "Sáng mồng10–chiều mồng11 tháng12 âm lịch, chương211–215",
+      "suKien": "211 Thêu hoàn thành/lĩnh công ghi gói gần chợ; Sản tự đem tờ thông báo chính ông viết/đã đặt sáng10 rồi rút vì gom nhận giấy riêng thành các nhà nhận bản sửa/không còn ý kiến. Ông thấy hai người đọc, chưa biết đủ người; đã báo một người.212 xế10 Thêu hỏi đúng hẹn, thợ chưa xem xong/không cho thử hay giao, chưa báo việc thay thêm; hẹn đầu ngày12 ghé hỏi, không giờ lấy/không thuê chở trước.213 trước bữa sáng11 Thêu dùng phần còn công211 góp thực tới SÁNG14; chưa đủ đường huyện. Sản tự nhận lỗi/đặt lời rút ở cửa, báo được người đọc thứ hai, không biết lời cũ đã truyền tới đâu; không mở phả.214 Bến tự đối lời chỉ nhận phần mình/không có đồng ý của Đào để giao; giữ bản ở nhà, cho Thêu chuyển đúng bản tới Sản, không giao giấy154/hòm/bọc mẹ.215 Đào chủ động gửi bản sạch phản bác việc nhận bản riêng=nhận họ, cho đặt ở cửa cạnh lời rút, giữ bản đầu; tờ nhờ riêng giới hạn không đồng ý lễ/đọc tên được Sản nghe rồi trả qua Thêu về Đào, không bày kèm. Sản giữ bản được đặt, hẹn sáng12 đặt, chưa thực hiện; không mang thư/bản bến/giấy nhà vào phả. Tiếng Đào/Tín chưa hồi/chân trái Bến nguyên. Arc08 partial về quyền phản bác, không nguồn lịch sử mới; pending hỏi ghế12/mốc ở14."
+    },
+    {
+      "moc": "Đầu mồng12–tối mồng14 tháng12 âm lịch, chương216–220",
+      "suKien": "216 đầu12 Thêu hỏi thật, thợ báo xong/đã xem/cho chủ tới thử trưa; Bến đi có nghỉ/chân trái nguyên, thử cùng thợ/nhận đúng phần sửa không mặt xước, trả công còn lại+giữ bằng tiền riêng, nhận vải báo rồi mới thuê/trả lượt chở về. Ghế dùng tại nhà/lối đứng phải trống; các khoản chi trước không hoàn. Lời Đào đã được Sản đặt sáng12 cạnh lời rút.217 Lành tới hỏi phạm vi, bác việc phải gửi câu để giữ quyền chưa nhận; ngăn danh sách tên mẹ, đọc/trả tờ sai tại chỗ, nói trực tiếp với một người chưa nhận dòng nào là cha/không mẹ làm chứng, chưa giao câu đăng. Không mở phả/nét dẫn mới.218 sáng13 người đọc thứ hai mang bản chép chỉ câu cũ, Sản đối chính tờ cũ/tờ rút và tự nhận lỗi, người đó tự chép thêm lời rút/đọc lại/cất; chưa biết lời truyền được sửa hết. Không buộc Đào trưng thư. Thêu rời cửa tới hàng, phần lớn công đã người khác làm, chỉ nhận/làm/lĩnh phần còn với giá ít hơn, ăn ngoài rồi giữ tiền.219 trước bữa sáng14 góp công218 tới SÁNG16, chưa đủ hai lượt huyện/chưa việc nối; Bến tự chọn kê ghế/dọn lối với Thêu, chân trái không hồi, tự đáp khách hiện không đứng lễ/chưa hẹn lại.220 review giấy đang giữ/tờ82 đúng chiều17/8/carry riêng, Bến sửa chỗ Thêu kể thiếu nơi giữ bản câu214; không mở phả/hòm/gốc/bọc mẹ, không tiếng/mặt hồi hoặc nguồn lịch sử mới; câu phản bác không trả công/họ hay nguồn mẹ. Carry Sản thêm tờ sai/tờ rút/bản Bến chuyển214/bản Đào gửi215; Bến giữ bản câu214 và giấy ghế ngoài bọc; Thêu trả tờ nhờ215 về Đào, giữ giấy gốc như210. Next review230 hoặc nguồn thật, mốc ở16 pending bắt buộc giải trước vượt. Arc08 partial211–220, tap8/serial DANG_RA, target420/ending nguyên."
     }
   ],
   "quanHe": [
@@ -1535,6 +1543,73 @@ export const STORY_INFO = {
         "soChuong": 210,
         "tieuDe": "Chỗ còn trống trong bữa tối",
         "arc": "arc-07"
+      }
+    ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Cuốn phả nhiều tay",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Dòng chữ đã có người đọc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Chiều chưa mang ghế về",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Người viết phải đứng cạnh tờ giấy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Phần dì không giao cho cháu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Câu phản bác không kèm lá thư",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Lần đầu ngồi lại chiếc ghế",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Dòng chị không gửi tới cửa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Người chép bỏ mất đầu câu",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Chiếc ghế làm đổi lối đi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Những câu còn đứng riêng",
+        "arc": "arc-08"
       }
     ]
   }
