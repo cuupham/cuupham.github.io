@@ -281,6 +281,10 @@ export const STORY_INFO = {
     {
       "moc": "Chương 291–295",
       "suKien": "291 sáng13 chép nhãn trên giấy chủ, sửa tờ nhòe bằng giấy chủ thêm/đối/lĩnh đủ, không phần tăng chưa chốt; ăn ngoài, tiền dành đủ nối14–17.292 chiều13 góp thật từ công291+phần lẻ nối tới SÁNG17; Bến mời Nhiêu uống nước sau trưa14, bà nhận buổi ngắn không bữa/không giấy.293 Nhiêu tới sau trưa14/rời đúng việc riêng, không lịch sử mới hay hình phát.294 sáng15 hỏi muốn nghe tuổi nhỏ rồi dừng vì chưa câu cụ thể, Bến không kể nguồn mới/không mở bọc, áo248 còn cấn/chưa tháo.295 sáng16 hỏi giá/mua đúng một tờ sạch bằng tiền riêng còn sau góp/không kho bù; về ăn phần đã góp, chưa viết tờ mới/nháp, chưa công sau291. Mốc SÁNG17 phải tính trước bếp; arc10 còn khép300/target420 nguyên."
+    },
+    {
+      "moc": "Chương 296–300",
+      "suKien": "296 chiều16 ghi đúng một câu ý muốn hỏi hiện tại trên khoảng nháp nghề259+268, không nguồn tuổi nhỏ/dì kể; tờ sạch295 vẫn chưa chữ.297 TRƯỚC bếp SÁNG17 Bến/Thêu đối lượng bữa hiện có, bà mời ăn ở đúng ngày17 kể cả ngủ đêm17 tới TRƯỚC SÁNG18, không nợ/không công nhà trừ/không đổi tha; tiền riêng còn chưa đủ góp, chưa nhận18.298 sáng17 Đào trực tiếp tự viết báo áo284 đã giao đúng buổi/lĩnh đủ (Thêu chỉ biết lời báo, không chứng cảnh giao); mẹ con trực tiếp vẫn mất tiếng, từ chối Thêu chép câu hôm nay/không giao giấy, hình Tín chưa được hiểu hết.299 chiều17 Bến được chọn lúc nghe/từ chối giữ tay, áo248 chưa tháo.300 tối17 review riêng/không nguồn lịch sử mới tới Thêu/không mở gốc-phả-hòm-bọc/không gọi thử/không sửa214 hay nguồn250/260/270, tờ82 CHIỀU17/8; review310 hoặc nguồn thật. Arc10 khép bước giấy giữ hiện tại không trả tuổi thơ/không bắt người sống làm mẫu; tap10 HOAN_THANH271–300, serial DANG_RA/ending420 nguyên. Mốc SÁNG18 pending phải giải301 trước bếp; chưa công mới sau291, không ở vô hạn."
     }
   ],
   "quanHe": [
@@ -1975,7 +1979,7 @@ export const STORY_INFO = {
   "tap10": {
     "id": "tap-10",
     "tenTap": "Tập 10 · Chỗ trống trong tuổi thơ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-271",
@@ -2125,6 +2129,36 @@ export const STORY_INFO = {
         "id": "chuong-295",
         "soChuong": 295,
         "tieuDe": "Một tờ chưa được dùng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Câu vừa một khoảng nháp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Một ngày được mời ở lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Chị không cần câu ấy",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Không đọc câu thay lời hỏi",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Chỗ ngồi không nằm trong hình",
         "arc": "arc-10"
       }
     ]
