@@ -2481,6 +2481,36 @@ export const STORY_INFO = {
         "soChuong": 345,
         "tieuDe": "Ba nguồn không thành một chuyến kín",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-346",
+        "soChuong": 346,
+        "tieuDe": "Khoản mới không xóa dòng cũ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-347",
+        "soChuong": 347,
+        "tieuDe": "Tờ chỉ mục không đóng dấu",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-348",
+        "soChuong": 348,
+        "tieuDe": "Tiếng người ở phía vận hành",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-349",
+        "soChuong": 349,
+        "tieuDe": "Chỗ trống không điền tên thầy",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-350",
+        "soChuong": 350,
+        "tieuDe": "Giữ chỗ cho người chưa nhận",
+        "arc": "arc-12"
       }
     ]
   }

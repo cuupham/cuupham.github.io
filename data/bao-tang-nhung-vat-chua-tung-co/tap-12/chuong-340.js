@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Kính nhìn vào khoảng bị gạch trên sơ đồ trước khi đọc lời kết quả. Sáng sau buổi khảo sát, ông ngồi đối diện Hạnh và Dư ở bàn ngoài nhà mình. Không ai mang thùng hay xe tới. Tờ giấy có đường cửa, đường người và một ô chờ đã mất, trái với mong đợi một mũi tên dẫn thẳng tới kho.",
     "“Trả tiền để biết chưa đi được?” ông hỏi.",
-    "“Để biết phần đường được khảo sát đang có vướng gì,” Hạnh đáp. “Chị chưa nhận quyết cả chuyến. Phần ấy đã nói trước.”",
+    "“Để biết phần đường được khảo sát đang có vướng gì,” Hạnh đáp. “Tôi chưa nhận quyết cả chuyến. Phần ấy đã nói trước.”",
     "Dư đưa đoạn phạm vi Liên cho dẫn, đặt cạnh kết quả Hạnh, không chồng thành một giấy được bảo tàng duyệt. Anh giải thích ô bị gạch nằm trong vùng cửa vận hành ở lượt họ thấy; điểm né khác lại dùng chung lối người qua. Chưa chỗ chờ được xác lập trong phần xem hôm ấy.",
     "Kính đề nghị đưa thẳng qua cửa, khỏi chờ. Hạnh hỏi ai nhận chỗ xuống ở bên kia, ai giữ cửa và ai có quyền đổi cách dùng lối. Chủ chưa có các câu trả lời. Chị không vẽ thêm một đoạn thẳng cho đủ mũi tên, cũng không báo số người đội sẽ cử để lấp những vai chưa được nhận.",
     "“Vậy nếu dùng xưởng làm đầu tạm?” ông quay sang Dư.",
@@ -14,7 +14,7 @@ export const CHUONG = {
     "Anh thấy lời mình cứng hơn ý định, bèn nói nốt nguyên nhân: chưa có nơi đặt theo điều kiện vật, người chịu và công giữ; nếu nhận tạm rồi mới hỏi, vật sẽ ở giữa những trách nhiệm chưa nhận. Anh không viện mắt thầy làm lý do duy nhất để ngày nào khá hơn thì câu từ chối tự hết.",
     "Hạnh trải phần kết quả của chị: quan sát đường người và cửa trong phạm vi đã được cho, không tải thử, không ảnh, không kiểm gốm. Việc kế cần đầu nhận xác lập chỗ xuống và người vận hành; cần quyền và phạm vi mới nếu chủ muốn khảo sát thêm. Đây không phải đề nghị tự động thuê chị cho chuyến sau.",
     "“Công hôm qua đã hết ở đây?” Kính hỏi.",
-    "“Đủ phần khảo sát và kết quả bước đầu đã nhận. Chị không lấy lại tiền vì kết quả không thành đường giao. Chị cũng không tính thêm để ngồi đối đúng phần này.”",
+    "“Đủ phần khảo sát và kết quả bước đầu đã nhận. Tôi không hoàn lại tiền vì kết quả không thành đường giao. Tôi cũng không tính thêm để ngồi đối đúng phần này.”",
     "Dư trình phần ghi của mình, chỉ chỗ anh đã sửa câu không có chỗ chờ thành chưa xác lập được trong phần đã xem. Chủ hỏi có phải anh sửa để tránh trách nhiệm không. Anh đáp sửa để không kết cả phần chưa được vào; những nơi chính anh đứng né và vướng lối vẫn nằm nguyên trên giấy.",
     "Kính đọc lại rồi nhận bộ kết quả bước đầu, có cả giới hạn quyền. Không ký xác nhận tình trạng bộ gốm, không nhận mọi chi phí tương lai từ hành động cầm tờ giấy. Ông đồng ý công buổi khảo sát đã được trả cho việc đã nhận, chưa thành tiền mua một chuyến khả thi.",
     "“Phần đường tôi chuyển anh có còn dư không?” ông hỏi Dư.",
