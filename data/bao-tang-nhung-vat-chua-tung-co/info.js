@@ -65,6 +65,14 @@ export const STORY_INFO = {
     {
       "moc": "Ngày 3 sáng, chương 5",
       "suKien": "Đối ảnh chứng minh hai phần hình đến từ hai vật; Kính chấp nhận gọi mẫu tổng hợp và dấu MỚI, chưa chốt hạn thanh toán."
+    },
+    {
+      "moc": "Ngày 3 chiều–tối, chương 6–8",
+      "suKien": "Xưởng trả đơn bình thường, Liên từ chối bảo lãnh mẫu; Nam chọn giao bản phiếu do mình in và ghi nguồn, chưa xác minh toàn kho."
+    },
+    {
+      "moc": "Ngày 4 sáng–trưa, chương 9–10",
+      "suKien": "Tại cửa kho, Tấn dừng ký và không di chuyển vật; chỉ dẫn đổi nhãn và biên nhận để trống được đối với phiếu Hạnh; đội giữ chứng cứ từng phần, bắt đầu kế hoạch tìm lại bộ thật trước phiên bán dự kiến sau mười tám ngày."
     }
   ],
   "quanHe": [
@@ -222,6 +230,36 @@ export const STORY_INFO = {
         "id": "chuong-5",
         "soChuong": 5,
         "tieuDe": "Chiếc bát không có trong tủ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Hai bát cơm mang về",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Người nhận không bảo lãnh",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Tờ giấy Nam không hủy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Dây buộc chưa cắt",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Phần mỗi người giữ",
         "arc": "arc-01"
       }
     ]
