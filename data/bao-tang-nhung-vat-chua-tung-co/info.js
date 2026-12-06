@@ -76,21 +76,9 @@ export const STORY_INFO = {
     }
   ],
   "quanHe": [
-    {
-      "tu": "tran-du",
-      "den": "le-tan",
-      "moTa": "Thầy trò, nợ tiền bình nứt tám năm trước; Dư không muốn trả nợ bằng cách giúp hủy vật thật."
-    },
-    {
-      "tu": "tran-du",
-      "den": "dinh-hanh",
-      "moTa": "Hợp tác đối phiếu; không bảo lãnh phần chưa nhìn, mỗi người tự chịu chữ ký."
-    },
-    {
-      "tu": "le-tan",
-      "den": "pham-kinh",
-      "moTa": "Hai bên hợp đồng kiểm tra bộ thật; lời hứa tiền sửa sau tổn thất chưa thành quyền hưởng bảo hiểm."
-    }
+    "Trần Dư — Lê Tấn: Thầy trò, nợ tiền bình nứt tám năm trước; Dư không muốn trả nợ bằng cách giúp hủy vật thật.",
+    "Trần Dư — Đinh Hạnh: Hợp tác đối phiếu; không bảo lãnh phần chưa nhìn, mỗi người tự chịu chữ ký.",
+    "Lê Tấn — Phạm Kính: Hai bên hợp đồng kiểm tra bộ thật; lời hứa tiền sửa sau tổn thất chưa thành quyền hưởng bảo hiểm."
   ],
   "kyThuat": [],
   "highlightTechniques": {
