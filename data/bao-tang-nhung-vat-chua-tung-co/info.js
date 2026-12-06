@@ -379,7 +379,44 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
+  },
+  "tap2": {
+    "id": "tap-2",
+    "tenTap": "Tập 2 · Những người giữ chìa",
+    "cacChuong": [
+      {
+        "id": "chuong-31",
+        "soChuong": 31,
+        "tieuDe": "Lối đi của một người bận",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-32",
+        "soChuong": 32,
+        "tieuDe": "Bản ghi được mang về",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-33",
+        "soChuong": 33,
+        "tieuDe": "Lượt máy đang chạy",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-34",
+        "soChuong": 34,
+        "tieuDe": "Cửa chỉ mở vào một buổi",
+        "arc": "arc-02"
+      },
+      {
+        "id": "chuong-35",
+        "soChuong": 35,
+        "tieuDe": "Người không nhận đứng tên",
+        "arc": "arc-02"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
