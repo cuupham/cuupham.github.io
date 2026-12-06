@@ -153,6 +153,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng27–chiều28 tháng10 âm lịch, chương121–125",
       "suKien": "Thêu góp ăn/nằm tới sáng28 ở121, tới sáng29 trước đi hỏi việc124. Bến tự lấy một tờ gấp trong bọc đồ riêng122, nhớ Lụa đưa cùng đồ may nhưng chưa biết ngày/ai viết; mặt lộ có Thêu, gấu áo và dấu chưa giải. Thêu vào buồng cũ ban ngày, không tái tạo tiếng đêm đầu; hình bàn tay sửa áo123 chưa có chủ. Nhận/hoàn thành/lĩnh riêng phần sổ rõ cạnh chợ124, sửa đơn vị sót, không nhận mặt sau/bảng cộng/việc nối. Đào125 chỉ nghe bản ghi của Thêu, không nhận xem bản cũ hoặc cho dùng nhà thử tiếng. Mất tiếng còn; tờ cũ Bến giữ, không giấy mẹ tự chuyển hòm/phả."
+    },
+    {
+      "moc": "Sáng–cuối chiều29 tháng10 âm lịch, chương126–130",
+      "suKien": "Thêu góp tới sáng30 trước bếp126; đọc mặt sau được vải còn, chưa cắt, không bổ cạnh khuyết/giải dấu; tự sửa nét nối nhầm trên bản chép. Bến giữ gốc, Thêu giữ bản hai mặt/nguồn/trải nghiệm riêng. Tiếng gọi lấy rá127 có Bến nhận trực tiếp, không giải nguồn đêm1/không mất hay hồi thêm tiếng, ký ức.128 sửa áo riêng theo mặc thử, không dùng dấu cũ làm số đo.129 Bến nói sợ cháu bỏ tờ, nhận đừng quyết thay chưa nên xem;130 bọc riêng và giấy dẫn được đối lời/cất tại Bến, không giao quyền mở. Hai họ/công/bến/chìa/nét dẫn Lành chưa nguồn mới, không gọi lại các nhà. Còn mốc ở sáng30 bắt buộc xử lý trước vượt; arc05 chưa khép."
     }
   ],
   "quanHe": [
@@ -942,6 +946,36 @@ export const STORY_INFO = {
         "id": "chuong-125",
         "soChuong": 125,
         "tieuDe": "Chị giữ chỗ cho con",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Mặt giấy quay xuống bàn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Tiếng gọi có người nhận",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Gấu áo do chính tay sửa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Điều dì muốn giữ lại",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Chỗ cất vừa một tờ",
         "arc": "arc-05"
       }
     ]
