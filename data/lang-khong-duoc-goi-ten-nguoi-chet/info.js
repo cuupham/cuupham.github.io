@@ -2544,7 +2544,7 @@ export const STORY_INFO = {
   "tap13": {
     "id": "tap-13",
     "tenTap": "Tập 13 · Trước ngày giỗ chung",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-361",
@@ -2665,6 +2665,133 @@ export const STORY_INFO = {
         "soChuong": 380,
         "tieuDe": "Điều đã chốt không khép hết những điều chưa biết",
         "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Bút đặt xuống ở đầu còn thiếu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Chỗ ở nhà không thành chỗ đứng canh",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Sản bước ra thay vì đưa tờ giấy",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Bến dành buổi sáng cho bàn tay mình",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Khoản nối chỉ tới trước bếp sáng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Buổi thuê kết thúc khi hàng còn đó",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Một phần tên không cần thêm lời hay",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Ghế phải rời tay người đang dùng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Bữa trước khi bàn buổi khác",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Ba việc đã có người giữ",
+        "arc": "arc-13"
+      }
+    ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Tên được phép gọi",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Ngày được đề nghị chưa giữ chân người nào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Khoảng giờ Thêu tự nhận",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Ngưỡng cửa còn dành cho người đi qua",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Bữa vay có người nhận trả",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Đi nghe không cần mang theo một vai",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Mưa tới đúng chỗ ghế từng đặt",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Tin ướt dừng ở ngưỡng nhà Đào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Tín chọn ngày mai bằng điều mình muốn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Tờ mới không chép lại tuổi thơ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Sáng mười lăm chưa có tiếng tên nào",
+        "arc": "arc-14"
       }
     ]
   }
