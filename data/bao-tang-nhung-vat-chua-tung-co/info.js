@@ -2511,6 +2511,132 @@ export const STORY_INFO = {
         "soChuong": 350,
         "tieuDe": "Giữ chỗ cho người chưa nhận",
         "arc": "arc-12"
+      },
+      {
+        "id": "chuong-351",
+        "soChuong": 351,
+        "tieuDe": "Phần cửa được mở cho ai",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-352",
+        "soChuong": 352,
+        "tieuDe": "Một buổi không giữ bằng lời hứa",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-353",
+        "soChuong": 353,
+        "tieuDe": "Tiền dành trước khi gọi người",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-354",
+        "soChuong": 354,
+        "tieuDe": "Người đến xem lối",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-355",
+        "soChuong": 355,
+        "tieuDe": "Một cánh cửa không đứng yên",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-356",
+        "soChuong": 356,
+        "tieuDe": "Khoản về sau một lối bị bỏ",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-357",
+        "soChuong": 357,
+        "tieuDe": "Cửa có người chịu việc",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-358",
+        "soChuong": 358,
+        "tieuDe": "Bữa trưa không ứng từ chuyến sau",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-359",
+        "soChuong": 359,
+        "tieuDe": "Lời đi tới đúng người đọc",
+        "arc": "arc-12"
+      },
+      {
+        "id": "chuong-360",
+        "soChuong": 360,
+        "tieuDe": "Điều kiện trước ngày đưa vật",
+        "arc": "arc-12"
+      }
+    ]
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Tên đúng trên biên bản",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Câu hỏi gọi người đã nhận mẫu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Bản in không nhận lời hộ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Câu không bắt đầu từ lúc đã dừng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Chữ tôi không cộng thành chúng tôi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Bản gửi còn chỗ phải trả",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Công ghi cần một người khác",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Một đoạn được thầy cho dẫn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Bó giấy còn phải đếm lại",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Chỗ người ghi không còn tên Dư",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Ngày gửi phần còn phải chịu",
+        "arc": "arc-13"
       }
     ]
   }
@@ -2540,4 +2666,6 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
