@@ -770,6 +770,36 @@ export const STORY_INFO = {
         "soChuong": 100,
         "tieuDe": "Bản ở lại sau khi khách về",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Giá của một đêm sáng đèn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Hòm không phải chiếc giường",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Chỗ đứng để mẹ nhìn thấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Không lấy bàn ăn làm bàn tra",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Dòng dẫn tới một việc giỗ",
+        "arc": "arc-04"
       }
     ]
   }
