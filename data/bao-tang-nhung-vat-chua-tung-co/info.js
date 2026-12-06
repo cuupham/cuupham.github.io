@@ -2185,6 +2185,42 @@ export const STORY_INFO = {
         "arc": "arc-10"
       }
     ]
+  },
+  "tap11": {
+    "id": "tap-11",
+    "tenTap": "Tập 11 · Sổ nợ mở",
+    "cacChuong": [
+      {
+        "id": "chuong-301",
+        "soChuong": 301,
+        "tieuDe": "Cuốn sổ mở về phía phải",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-302",
+        "soChuong": 302,
+        "tieuDe": "Đoạn ký ức không được điền hộ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-303",
+        "soChuong": 303,
+        "tieuDe": "Tiền học không nằm trong dòng ấy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-304",
+        "soChuong": 304,
+        "tieuDe": "Phần tiền phải đi qua chợ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-305",
+        "soChuong": 305,
+        "tieuDe": "Khoản trả không lấy từ bữa sau",
+        "arc": "arc-11"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2209,3 +2245,5 @@ STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
