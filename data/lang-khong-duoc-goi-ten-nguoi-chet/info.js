@@ -509,7 +509,7 @@ export const STORY_INFO = {
   "tap3": {
     "id": "tap-3",
     "tenTap": "Tập 3 · Bờ sông đổi chỗ",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-61",
@@ -659,6 +659,36 @@ export const STORY_INFO = {
         "id": "chuong-85",
         "soChuong": 85,
         "tieuDe": "Sáng chín tính bằng phần còn",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-86",
+        "soChuong": 86,
+        "tieuDe": "Tờ không có mũi tên",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-87",
+        "soChuong": 87,
+        "tieuDe": "Ván mới chịu một gánh hiện tại",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-88",
+        "soChuong": 88,
+        "tieuDe": "Nét chữ không dựng lại một mặt",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-89",
+        "soChuong": 89,
+        "tieuDe": "Giấy để ngoài bao phả",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-90",
+        "soChuong": 90,
+        "tieuDe": "Không lấy bến đổi lấy họ",
         "arc": "arc-03"
       }
     ]
