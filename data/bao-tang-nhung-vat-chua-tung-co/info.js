@@ -2759,6 +2759,42 @@ export const STORY_INFO = {
         "arc": "arc-13"
       }
     ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Một vật được đặt xuống",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Khoảng mở không có người chờ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Câu hỏi không cho sửa thì quá khứ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Mặt đỡ chưa được đưa vào",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Nơi hỏi không phải nơi dạy",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Bản tính phải trả bằng vật rỗng",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2789,3 +2825,5 @@ STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
