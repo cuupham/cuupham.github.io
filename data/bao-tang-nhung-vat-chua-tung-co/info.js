@@ -99,18 +99,6 @@ export const STORY_INFO = {
       "suKien": "Tấn/Hạnh không dự buổi kiểm mới. Dư đối chú thích ảnh tại quầy, thấy Kính trình chìa gọi dự phòng mở ngăn; chưa bày hai chìa cạnh nhau hay kiểm lịch sử sáng 6. Dư gửi sửa cách dẫn tên bảo tàng. Người làm công cho riêng Hạnh/Tấn nghe đoạn giữ chìa đã sửa, chưa cho dẫn tên tới chủ/quầy. Chưa đường vật thật, chưa danh mục cuối/thu hồi hay rút lô."
     },
     {
-      "moc": "Cuối ngày 12–trưa ngày 16, chương 51–60",
-      "suKien": "Dư sửa danh nghĩa mẫu trong lượt Liên giữ; chủ cho xem nguồn tự kê nhưng không có giờ độc lập. Dư thấy chủ mở tủ sáng 14, chưa nhấc/đáy/cùng bộ. Người làm công tự nói riêng với chủ quãng chiều 6 thấy tủ đã mở, giới hạn chuyển lời còn. Chủ báo ba dòng nhóm dự kiến đi, Dư rời trước chuyến; không độc quyền chìa hay đường vật đã chứng."
-    },
-    {
-      "moc": "Chiều ngày 16–sáng ngày 18, chương 61–65",
-      "suKien": "Dư thấy ba thùng tới điểm xem, chủ nhận nhóm ba món theo phần giấy bàn giao; chưa đường xe hay đối đủ vật. Nhìn ba dáng tại giá, đáy khuất; Dư tự khai việc mẫu nên không người xác nhận độc lập duy nhất. Hạnh khảo sát lối bằng thùng trống, chưa nhận chuyến/đầu trả sẵn."
-    },
-    {
-      "moc": "Chiều ngày 18–chiều ngày 19, chương 66–70",
-      "suKien": "Tấn tự khai hợp đồng với chủ, không ký ô độc lập; khảo sát kho chỉ dời giá trống/nền chưa sẵn. Hạnh nhận riêng công khảo sát mới tại điểm xem, công cũ và đầu trả còn. Buổi đối có quyền từng món, Tấn nâng hũ thấp trên bàn chuẩn bị, thấy phần vệt mảnh sát điểm tì chưa rõ bản chất/thời điểm rồi dừng; hũ giữ tạm trên kê tại điểm xem có người nhận, hai món còn trên giá, chưa xe/thu hồi/rút lô."
-    },
-    {
       "moc": "Chiều ngày 19–trưa ngày 20, chương 71–75",
       "suKien": "Chủ nhận chỗ giữ/công trực có hạn; ảnh không có chân hũ, xem gương không kết vệt. Điểm xem tháo biển tổng hợp, Dư/Tấn tự khai vai trò; kho chủ có chỗ đặt/lối thử trống mới bố trí, đề xuất chia chuyến, chưa đóng/xe/thu hồi."
     },
@@ -141,6 +129,22 @@ export const STORY_INFO = {
     {
       "moc": "Sáng ngày 22, chương 106–110",
       "suKien": "Không quy nguyên nhân vệt để đủ lý do rút. Chủ đối và trả khoản rút riêng, phía nhận kiểm tiền vào; công xưởng/đầu trả còn. Dư không nhận một việc gấp mới, giữ giờ đơn cũ. Phụ trách ký rút toàn bộ mục lô sáu, vận hành đối bản và nhận bỏ khỏi lượt chào/giao việc; còn đối thông báo các điểm dùng tài liệu, chưa giao bảo tàng, lịch phiên chung không đổi."
+    },
+    {
+      "moc": "Sáng ngày 22, chương 111–115",
+      "suKien": "Quầy nhận bản rút; chủ không chào tách ba bằng hồ sơ này, điểm xem báo đổi tờ chỉ dẫn phiên. Liên cập nhật hồ sơ chưa nhận vật; đối bản gọi mục và giao việc trước lượt liên quan. Chưa báo lượt thực tế đã qua."
+    },
+    {
+      "moc": "Trưa–tối ngày 22, chương 116–120",
+      "suKien": "Chủ chuyển phần xác nhận vận hành đã qua lượt mà không chào lô sáu. Hạnh nhận công đầu trả; Tấn nhận công đóng riêng, kiểm cũ và hợp đồng còn. Xưởng giữ lượt đơn thường; rút lô khép, chưa chuyển kho, hẹn sáng23 chỉ xem điều kiện giữ tạm."
+    },
+    {
+      "moc": "Sáng23–trưa24, chương 121–125",
+      "suKien": "Chủ nhận giữ tạm tại kho và trả phần chuẩn bị mới; tập bát thường ở xưởng. Buổi quan sát từng món: Tấn chuyển/đối vùng chân bát rồi trả về; bình không xoay khi thiếu bố trí, hũ chỉ nhìn vệt tại tựa, không lau/nâng. Kê cũ còn cần sắp lượt đối; chưa sửa/nhận kho."
+    },
+    {
+      "moc": "Trưa24–sáng26, chương 126–130",
+      "suKien": "Ảnh cũ chưa đủ ghép/mốc ngày; đối kê cũ tại điểm xem, không mang về hay kết gây vệt. Chủ trả các công mới đúng phần; chuẩn bị và thử trống có sửa khoảng tay. Tấn chuyển thấp hũ sang đỡ mới tại kho chủ, Dư không nâng. Có mốc nhìn/ảnh sáng26, chưa kết bản chất vệt/chưa sửa hay giao kho."
     }
   ],
   "quanHe": [
@@ -935,6 +939,132 @@ export const STORY_INFO = {
         "soChuong": 110,
         "tieuDe": "Chữ rút có người nhận",
         "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Bản còn nằm ngoài cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Câu hỏi từ bản đã phát",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Biển không được mang về",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Khoảng trống trong sổ nhận",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Trước lượt không còn gọi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Tiếng máy ở xưởng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Dòng đầu trả được khép",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Tiền công không mua câu kết",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Người đến đúng giờ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Sau một lô không bán",
+        "arc": "arc-04"
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Chỗ ở tạm của đất",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Khoảng dành cho người đứng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Bàn tay rút ra trước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Phía dưới chiếc bát",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Không xoay cho vừa ảnh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Đường mảnh chưa được lau",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Hai mép ảnh không liền nhau",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Kê cũ ở lại nơi giữ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Một chỗ khác cho đồ của chủ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Lượt chuyển không có ảnh giữa tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Một góc được để nhìn",
+        "arc": "arc-05"
       }
     ]
   }
@@ -943,4 +1073,5 @@ STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
-STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
