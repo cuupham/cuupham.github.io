@@ -2573,6 +2573,42 @@ export const STORY_INFO = {
         "arc": "arc-12"
       }
     ]
+  },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Tên đúng trên biên bản",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Câu hỏi gọi người đã nhận mẫu",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Bản in không nhận lời hộ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Câu không bắt đầu từ lúc đã dừng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Chữ tôi không cộng thành chúng tôi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Bản gửi còn chỗ phải trả",
+        "arc": "arc-13"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2601,3 +2637,5 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
 STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
 
 STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+
+STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
