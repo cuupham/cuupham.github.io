@@ -149,6 +149,10 @@ export const STORY_INFO = {
     {
       "moc": "Sáng24–trưa26 tháng10 âm lịch, chương116–120",
       "suKien": "Thêu nhận/hoàn tất/lĩnh riêng mặt sau giấy chi116, góp ăn nằm tới sáng26 rồi trả thêm đêm26 tới sáng27 ở120. Sản117 bỏ phần kê nhà khỏi tờ chỉ cách xin xem trước khi dùng, chỉ công bố cách tới hỏi trong ban ngày; không tên/giấy riêng. Lành118 tự đọc tờ chung, đối giấy riêng và giữ yêu cầu, không nhận cha/nhánh. Đào119 nhờ Thêu đọc lại đúng phần cha chị cho phép tại nhà; bản nhà không phát, Tín vẫn mất tiếng. Sản120 giữ riêng các việc đang mở, không bến/chìa/nguồn người ghi mới, không triệu lại; arc04 khép bước quyền chưa nhận và cách xin xem, lịch sử vẫn thiếu. Không chuyển hòm/giấy mẹ Lụa, không tự mở arc05 trước121."
+    },
+    {
+      "moc": "Sáng27–chiều28 tháng10 âm lịch, chương121–125",
+      "suKien": "Thêu góp ăn/nằm tới sáng28 ở121, tới sáng29 trước đi hỏi việc124. Bến tự lấy một tờ gấp trong bọc đồ riêng122, nhớ Lụa đưa cùng đồ may nhưng chưa biết ngày/ai viết; mặt lộ có Thêu, gấu áo và dấu chưa giải. Thêu vào buồng cũ ban ngày, không tái tạo tiếng đêm đầu; hình bàn tay sửa áo123 chưa có chủ. Nhận/hoàn thành/lĩnh riêng phần sổ rõ cạnh chợ124, sửa đơn vị sót, không nhận mặt sau/bảng cộng/việc nối. Đào125 chỉ nghe bản ghi của Thêu, không nhận xem bản cũ hoặc cho dùng nhà thử tiếng. Mất tiếng còn; tờ cũ Bến giữ, không giấy mẹ tự chuyển hòm/phả."
     }
   ],
   "quanHe": [
@@ -902,6 +906,43 @@ export const STORY_INFO = {
         "soChuong": 120,
         "tieuDe": "Những tờ không buộc chung",
         "arc": "arc-04"
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Gian buồng của mẹ",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Cánh cửa mở vào ban ngày",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Bọc đồ của người đang sống",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Hai chữ dưới tên mình",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Một buổi việc ở cạnh chợ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Chị giữ chỗ cho con",
+        "arc": "arc-05"
       }
     ]
   }
