@@ -1080,6 +1080,36 @@ export const STORY_INFO = {
         "soChuong": 140,
         "tieuDe": "Sau người mang là một khoảng chưa biết",
         "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Lượt sau không giống lượt trước",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Cái hộp không có chữ bên trong",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Dòng bị gạch vẫn đọc được",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Câu mới không chỉ về một người",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Tờ bạt vẫn ở tay người thợ",
+        "arc": "arc-05"
       }
     ]
   }
