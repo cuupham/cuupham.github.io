@@ -120,6 +120,10 @@ export const STORY_INFO = {
     {
       "moc": "Ngày26–30 tháng9 âm lịch, chương61–70",
       "suKien": "Sáng26 Thêu góp phần ăn thực, được ở tới sáng1 tháng10 rồi tính; Nhiêu đi/về đúng giờ, phân biệt chỗ ngồi kể với chỗ từng đưa cơm, không chỉ đúng bậc/hướng hành trình. Ngày27 gặp Hựu sửa ván; chiều28 ông chỉ nhận nhớ một bến nhận đồ gốm, chưa biết trước/sau chuyến Cự. Sáng29 đối hai lời tại nhà Đào, giữ riêng/chưa xác định cùng chỗ cùng buổi; Hựu không dẫn gánh qua lối chưa chắc nên không được công, tự bác lời đã tìm bến. Đào vá túi nhận đủ phần công, từ chối giao bến; Thêu chép kê ván ngày30 nhận công riêng, chưa việc nối. Chiều30 Bến vẫn chưa nguồn chắc người giao chìa/lời dặn, tự ký bản nhận giấu nguy cơ; Đào nhận gốc, Bến giữ bản chép/câu đáp, chưa chuyển Sản. Mất tiếng/mặt quên/nợ thuê/công ghe còn; phả chưa mở/không mưa kiểm mái mới; mốc sáng1 bắt buộc tính tiếp."
+    },
+    {
+      "moc": "Ngày1–3 tháng10 âm lịch, chương71–75",
+      "suKien": "Sáng1 Thêu góp ăn thực, dọn hòm nhường chỗ làm và được ở tới sáng6. Hựu nhận đi cùng sáng2 không nhận công dẫn; dừng trước mép đất rỗng, chỉ phía nhìn hiện tại, không định vị bến/chuyến ghe xưa. Nhiêu chưa mốc thời gian/mặt Cự; ngăn chi tiết cây hôm nay thành ký ức gợi. Đào nhận công sửa phần viền áo từ Nhiêu, hẹn sáng4, đoạn mỏng chưa nhận. Ngày3 Đào dừng hỏi lặp hai nhân chứng, cả hai cho nói hai câu giới hạn với Sản, chưa đưa bản riêng. Bến ghé trông Tín hữu hạn chiều2, chân trái còn; nguồn lời dặn/mất tiếng/nợ/công ghe/phả chưa đổi."
     }
   ],
   "quanHe": [
@@ -565,6 +569,36 @@ export const STORY_INFO = {
         "id": "chuong-70",
         "soChuong": 70,
         "tieuDe": "Phần dì tự nhận",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-71",
+        "soChuong": 71,
+        "tieuDe": "Chỗ hòm phải nhường",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-72",
+        "soChuong": 72,
+        "tieuDe": "Lối ông còn đi",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-73",
+        "soChuong": 73,
+        "tieuDe": "Đất dừng trước nước",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-74",
+        "soChuong": 74,
+        "tieuDe": "Bàn tay giữ đường viền",
+        "arc": "arc-03"
+      },
+      {
+        "id": "chuong-75",
+        "soChuong": 75,
+        "tieuDe": "Chỗ không nối trên tờ giấy",
         "arc": "arc-03"
       }
     ]
