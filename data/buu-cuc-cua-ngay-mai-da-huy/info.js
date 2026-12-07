@@ -2085,42 +2085,72 @@ export const STORY_INFO = {
       }
     ]
   },
-    "tap11": {
-      "id": "tap-11",
-      "tenTap": "Tập 11 · Lời hẹn của Tần",
-      "cacChuong": [
-        {
-          "id": "chuong-301",
-          "soChuong": 301,
-          "tieuDe": "Mở ở đầu còn lành",
-          "arc": "arc-11"
-        },
-        {
-          "id": "chuong-302",
-          "soChuong": 302,
-          "tieuDe": "Cái nhìn từ mái sân",
-          "arc": "arc-11"
-        },
-        {
-          "id": "chuong-303",
-          "soChuong": 303,
-          "tieuDe": "Tay nào được phép nhấc",
-          "arc": "arc-11"
-        },
-        {
-          "id": "chuong-304",
-          "soChuong": 304,
-          "tieuDe": "Lời hẹn trong tầm tiếng",
-          "arc": "arc-11"
-        },
-        {
-          "id": "chuong-305",
-          "soChuong": 305,
-          "tieuDe": "Gọi qua một người",
-          "arc": "arc-11"
-        }
-      ]
-    }
+  "tap11": {
+    "id": "tap-11",
+    "tenTap": "Tập 11 · Lời hẹn của Tần",
+    "cacChuong": [
+      {
+        "id": "chuong-301",
+        "soChuong": 301,
+        "tieuDe": "Mở ở đầu còn lành",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-302",
+        "soChuong": 302,
+        "tieuDe": "Cái nhìn từ mái sân",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-303",
+        "soChuong": 303,
+        "tieuDe": "Tay nào được phép nhấc",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-304",
+        "soChuong": 304,
+        "tieuDe": "Lời hẹn trong tầm tiếng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-305",
+        "soChuong": 305,
+        "tieuDe": "Gọi qua một người",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Một cánh tay cho đứa bé",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Điều kiện để hẹn sửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Câu nghe hụt",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Trả lại một sức nặng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Phần còn phải nói",
+        "arc": "arc-11"
+      }
+    ]
+  }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
