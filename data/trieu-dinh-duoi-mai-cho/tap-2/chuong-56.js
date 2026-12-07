@@ -24,7 +24,7 @@ export const CHUONG = {
     "“Nếu tôi phải quay về lấy khăn, ai gọi tôi?” người gánh hỏi.",
     "Khuê đứng vào chỗ Nhạn vừa lui. Từ đó cậu thấy bà, đồng thời nghe rõ người mua tấm đọc lại số cân. Cậu chọn chỗ ấy làm nơi gọi, để người gánh không phải vừa chịu tải vừa ngẩng tìm người.",
     "Chiều xuống, ba anh em xem lại những ngày vắng tay. Đỗ Vân đánh dấu buổi có thể đến ghi hộ; Nhạn gạch quãng cân dự phòng cho khách chưa hẹn để giữ giờ đã hứa với người bán tấm, dù quãng ấy từng giúp cô nhận thêm vài túi nhỏ vào cuối buổi.",
-    "Khuê cũng xóa lời hẹn phụ ở đầu dốc, chừa khoảng trống đi trả túi, vì cậu còn phải hỏi hàng và không thể hứa một thân ở cả bàn cân lẫn đầu dốc. Lịch còn lại chỉ giữ quãng người gánh đã nhận và phần bà rau tự đón.",
+    "Khuê cũng chừa khoảng trống đi trả túi, vì cậu còn phải hỏi hàng và không thể hứa một thân ở cả bàn cân lẫn đầu dốc. Lịch dự kiến chỉ giữ quãng người gánh đã nhận và phần bà rau tự đón.",
     "“Giá đỡ chỉ ghi cho phần cần tay em,” Nhạn nói.",
     "“Nếu người nhận đến trễ, ghi luôn chỗ đặt xuống.”",
     "Khuê đọc lịch liền một hơi, lần này không còn thấy mình ở hai đầu dốc cùng lúc. Cậu gật đầu, tự tay gạch hẳn lời hẹn phụ khỏi mẩu lịch.",
