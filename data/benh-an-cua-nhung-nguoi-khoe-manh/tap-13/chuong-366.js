@@ -14,7 +14,7 @@ export const CHUONG = {
     "“Vậy anh ký là đủ chứng minh có người cần theo dõi.”",
     "“Tôi không đứng ở đó để tìm người phải theo dõi.”",
     "Người kia chỉ phần đã đối ra cùng người. Họ hỏi nếu biết hai mẩu về cùng người thì có thể kiểm luôn hồ sơ để xếp vào phần cần theo dõi không. Tâm kéo tờ về phía mình, đặt ngón tay cạnh chữ đã nghe.",
-    "“Tờ nào có giờ bác sĩ đang giữ?” Hảo hỏi sau khi đọc câu cần ký từ đầu. Tờ ấy nằm trong phần bố trí ca và có người xếp ca xác nhận.",
+    "“Tôi chỉ nói được phần mình làm hôm ấy,” Tâm đáp. “Hai mẩu về cùng người cho thấy đường báo tin gặp nhau, không cho tôi quyền mở hồ sơ hay quyết định ai phải theo dõi. Việc ấy thuộc lượt khám, với người có giấy của mình.”",
     "Người ghi dự toán nhìn sang cửa phòng xét nghiệm. Họ chỉ muốn có một cách cho thấy việc chăm sóc vẫn cần giờ. Tâm nghe hết câu, nhớ người giữ bậc hôm anh ghé An Bờ đã chờ tới lúc xe đồ rời. Anh đưa lại tờ mà không điền ô ký.",
     "“Không có chữ ký của anh, khoản giờ này yếu đi,” người ghi dự toán nói, tay vẫn giữ mép tờ như chưa muốn nhận lại.",
     "“Yếu vì thiếu người đứng thật thì ghi thiếu người,” Tâm đáp. “Đừng lấy buổi tôi ghé làm bằng chứng khác.”",

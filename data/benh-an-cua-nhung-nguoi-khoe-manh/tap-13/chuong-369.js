@@ -16,12 +16,12 @@ export const CHUONG = {
     "“Đọc lại giờ và chỗ cất cho tôi nghe,” người cùng ca đáp. Chị chưa rời bậc khi người nhận còn phải nhìn Thu để chắc mình không nói sai.",
     "Thu không gật thay. Khoảng im lặng ngắn ấy buộc hai người tự nghe nhau, và chính nó làm lần giao này khác những lần chị còn đứng giữa để đỡ mọi câu hỏi.",
     "Từ ngoài sân có tiếng xe đồ báo lùi. Người cùng ca đứng dậy, nghe người nhận nói được giờ và chỗ cất rồi mới buông chìa sổ. Chị lấy chìa cửa ở ngăn bên, tự xuống bậc sau khi báo bên máy.",
-    "“Chị muốn nhận phần nào?” người nhận sổ hỏi khi nghe tiếng khách ở bàn trong. Khi gặp phần phải chờ bác sĩ, chị theo đúng đường vừa tự tập; người cùng ca ở ngoài bậc suốt quãng ấy.",
+    "“Khi nào mở được lối, anh nói lại giúp tôi,” Thu nhờ người giữ sân. Đầu ghế trống vừa đưa vào khoảng bằng; chị muốn xem ở tầm ấy người cùng ca có nhìn được lối rẽ không. Tay trái đã cứng khi chị giữ vạt áo từ lúc ngồi, nên chị đổi thế thay vì tự sang.",
     "Trong phòng, người xếp ca ghi giờ xe đồ qua. Chị chờ người giữ sân báo người dẫn xe đã ra, rồi nghe người cùng ca nói câu giao. Lần này có hai giọng đọc lại từ hai phía, mỗi người nhận phần mình.",
     "Ở bàn trong, người nhận sổ nghe tiếng khách hỏi một tờ, nhìn mốc rồi hỏi họ muốn nhận phần nào. Khi gặp phần phải chờ bác sĩ, chị theo đúng đường vừa tự tập. Người cùng ca ở ngoài bậc suốt quãng ấy.",
     "Thu rời ghế tới giờ đã hẹn. Người xếp ca nhìn theo, chỉ kịp nói sẽ gửi cho chị mốc giao sau buổi. Thu cầm đồ bằng tay phải, dừng ở khoảng bằng cho người đang được dẫn vào qua trước.",
     "Họ tới được chỗ bác sĩ còn giữ giờ. Sau lượt, người cùng ca đem chìa về ngay khi người nhận sổ đóng cuốn. Chị kia đặt bìa xuống với mốc lần tới có thể làm, kèm việc ở nhà chị đã dời để có đủ quãng.",
-    "“Lần tới em còn muốn tập đoạn nào?” Thu hỏi khi nghe lại phần giao vào cuối buổi từ chính người đã nhận sổ. Người ấy chỉ mốc đến trễ của khách; Thu ghi đúng đoạn ấy vào quãng hướng dẫn đã nhận, rồi gấp tờ của mình lại.",
+    "“Chỗ người nhận sổ đã có tên, còn giờ bác sĩ giữ vẫn nằm trong cột chăm sóc,” người xếp ca nói sau khi nghe cả hai đọc giờ. Chị lấy bản ấy tới bàn dự toán để đối phần việc có thể bố trí cho buổi sau.",
     "Ở đầu bậc, người nhận sổ gặp người đã theo ghế vào bàn. Họ hỏi có còn phải mang tờ vừa tách sang quầy ngoài không. Chị mời họ giữ phần của mình, chỉ đúng chỗ bác sĩ đang nhận tờ dở và đợi đến khi họ tự tìm được cửa.",
     "Thu nghe lại phần giao vào cuối buổi, từ chính người đã nhận sổ. Chị hỏi lần tới điều gì còn muốn tập. Người ấy chỉ mốc đến trễ của khách. Thu ghi đúng đoạn ấy vào quãng hướng dẫn đã nhận, rồi gấp tờ của mình lại."
   ]

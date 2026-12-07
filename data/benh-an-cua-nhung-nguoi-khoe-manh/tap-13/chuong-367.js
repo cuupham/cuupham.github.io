@@ -14,14 +14,14 @@ export const CHUONG = {
     "Khi sổ mở lại, chị tính chi xin hỏi giờ thường có chuyến về điểm đã đối. Người giữ sổ chỉ một chuyến đi sớm hơn. Người ghi dự toán lấy bút, nhưng chị tính chi hỏi tiếp xe ấy có thả người đúng điểm không.",
     "Người giữ sổ lật sang mặt sau. Xe sớm chỉ đi tới bến cuối theo đường vòng. Một số buổi người lái có thể báo chỗ xuống thêm, còn hôm họ đang hỏi chị chưa có lời xác nhận.",
     "Người ghi dự toán cất bút. Họ đứng nhìn chiếc xe nổ máy, hỏi nếu giữ một chỗ trên chuyến thường thì cần biết trước gì. Người giữ sổ muốn biết chiều nào và ai chịu gửi tiền hoặc báo trả chỗ khi người đi đổi giờ.",
-    "“Khoản vé ghi vào đâu để tới phiên sau vẫn thấy?” người ghi dự toán hỏi. Chị tính chi mở một dòng đề nghị chi trước có điều kiện, ghi cần đầu giữ tiền, người trao, giá và chuyến đã xác nhận.",
+    "“Muốn giữ một chỗ thì phải biết trước những gì?” người ghi dự toán hỏi. Người giữ sổ đáp cần rõ chiều đi, ai gửi tiền và ai báo trả chỗ nếu người đi đổi giờ. Chị tính chi ghi lại điều kiện ấy, nhưng chưa gọi cho ai để hứa giữ ghế.",
     "Trên đường về, người ghi dự toán muốn thử dùng phần còn để dành cho buổi nghe lại mua một lượt. Chị tính chi mời họ đến phòng đọc xem đoạn tiền ấy dùng cho ai. Tại giá, người tới tập đang chờ bên ngoài.",
     "Chị ấy vừa nhận một quãng đứng giá trong buổi thứ hai. Sau khi hết quãng, chị sẽ về giao việc ở nhà. Quãng nghe lại được đề nghị là một buổi khác; nếu mở, người đứng giá cũng phải được hỏi và được trả theo giờ.",
     "“Nhắc giờ bến ở cửa kính được không?” chị giữ giá hỏi. “Người muốn nghe lại chỉ cần biết còn chuyến về.”",
     "“Chưa biết họ xuống điểm nào thì nhắc cũng thành hứa,” chị tính chi đáp, đưa chị mốc phòng đọc thực có thể giữ.",
     "Người ghi dự toán đặt tờ lên mép bàn, hỏi chị tính chi ghi khoản vé vào đâu để tới phiên sau vẫn thấy. Chị mở một dòng đề nghị chi trước có điều kiện, ghi cần đầu giữ tiền, người trao, giá và chuyến đã xác nhận.",
     "Họ giữ nguyên giá đã đối ở phần ghi nguồn. Phần chờ bến được ghi là quãng cần tính khi bố trí, chưa biến thành một số tiền đã duyệt. Người ghi dự toán tự đọc hai dòng, sửa chữ đã có thành đang hỏi ở dòng thứ hai.",
-    "Chị giữ giá ghé tới lấy mốc phải báo cho người muốn nghe lại. Chị nhìn hai tờ, hỏi có thể nhắc giờ bến ở cửa kính không. Chị tính chi bảo cần xem chuyến và điểm xuống của người hỏi, rồi đưa chị mốc phòng đọc thực có thể giữ.",
+    "Chị giữ giá ghé tới lấy mốc phải báo cho người muốn nghe lại. Chị chép riêng giờ phòng đọc đã có người, để trống phần chuyến về và nói sẽ hỏi điểm xuống của từng người trước khi nhắc bất cứ giờ xe nào.",
     "Chiều đó, bà gọi đầu huyện để hỏi còn đúng ngày đã hẹn không. Nghe giờ giữ nguyên, bà hỏi lại số bến, nói sẽ tính từ chuyến mình biết rồi thu xếp với cháu. Chị ở quầy đọc số, chờ bà ghi xong.",
     "Chị tính chi nghe lại phần bàn được phép dùng khi đến giờ đối. Chị đặt câu hỏi về chuyến sớm bên cạnh điều kiện điểm xuống. Trước lúc cất giấy, chị để riêng tờ công của phòng đọc vào bìa đang chờ chốt, với tên người phải tới làm."
   ]
