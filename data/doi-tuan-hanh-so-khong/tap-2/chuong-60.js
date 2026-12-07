@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, bảng chia sân được kéo lên, chưa tới ngày mở giải. Dực cầm cờ cùng hai bạn đi đọc, chân bước vừa đủ khoảng để thấy nhau. Phía sau họ là ba Hành Lang và một đoàn đã tới nơi; phía trước là những cổng chưa ai trong đội bước qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực cầm cờ cùng hai bạn đi đọc bảng chia sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
