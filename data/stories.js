@@ -228,6 +228,11 @@ export const STORIES = [
 {
   "id": "ho-khau-cua-nguoi-chua-sinh",
     releasedAt: "2026-12-03T21:16:19+00:00",
+    bia: duongDanBia('ho-khau-cua-nguoi-chua-sinh'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-512.webp', width: 512, height: 768 },
+    ] },
   "highlightProperNames": true,
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
   "theLoai": "Đô thị huyền huyễn",
