@@ -1962,6 +1962,36 @@ export const STORY_INFO = {
         "soChuong": 280,
         "tieuDe": "Câu trả lời tới trước",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-281",
+        "soChuong": 281,
+        "tieuDe": "Điều bàn tay làm được",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-282",
+        "soChuong": 282,
+        "tieuDe": "Khi sức đổi tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-283",
+        "soChuong": 283,
+        "tieuDe": "Lúc tay đang rảnh",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-284",
+        "soChuong": 284,
+        "tieuDe": "Khi còn một ghế để về",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-285",
+        "soChuong": 285,
+        "tieuDe": "Lời để dành cho người nghe",
+        "arc": "arc-10"
       }
     ]
   }
