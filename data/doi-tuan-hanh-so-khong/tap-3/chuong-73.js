@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, cờ nằm giữa ba ghế, chưa treo lại. Yên hỏi cả hai còn muốn mình quyết định trận tới không. Họ tự trả lời, cậu chờ đủ rồi mới cầm cán. Không có một lời tha lỗi lớn, chỉ một quyền được giao lại rõ ràng cho ngày mai và một sơ đồ đã bớt chỗ khuất tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cờ nằm giữa ba ghế trước trận tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
