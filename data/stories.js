@@ -141,6 +141,11 @@ export const STORIES = [
   "theLoai": "Kinh dị dân gian VN",
   "tomTat": "Vũ Thêu về quê đọc gia phả, nhưng mỗi đêm gọi đúng tên người chết lại khiến một nhà mất tiếng. Giữa những đám giỗ đòi nợ ký ức, cô phải hỏi dì từng nuôi mình đã bảo vệ ai bằng việc giữ im lặng.",
   "releasedAt": "2026-12-05",
+    bia: duongDanBia('lang-khong-duoc-goi-ten-nguoi-chet'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
