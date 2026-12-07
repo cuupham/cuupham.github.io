@@ -93,13 +93,14 @@
   min-height: var(--touch);
   color: var(--ink);
   font-size: .9375rem;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
+  font-weight: 700;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  text-decoration: none;
 }
-.welcome-skip:hover,
-.welcome-skip:focus-visible { text-decoration-thickness: 2px; }
+.welcome-skip:hover { background: var(--quiet-hover); }
 .welcome-copy .button:focus-visible { outline-color: var(--ink); }
 .welcome:has(.gift-target:enabled:hover) .welcome-copy .button:enabled { background: var(--accent-hover); }
 .welcome-copy .button:disabled { background: var(--accent-active); cursor: wait; }
@@ -231,7 +232,7 @@
   cursor: pointer;
 }
 .article-details summary:hover,
-.article-details summary:focus-visible { text-decoration: underline; }
+.article-details summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 
 .activity:active { background: var(--line); }
 .activity-title { display: block; font-size: 1.125rem; font-weight: 750; }
@@ -247,7 +248,7 @@
 }
 
 @media (hover: hover) {
-  .activity:hover .activity-title { text-decoration: underline; text-underline-offset: .25em; }
+  .activity:hover .activity-title { color: var(--accent); }
 }
 
 @media (max-width: 35rem), (max-aspect-ratio: 1/1) {

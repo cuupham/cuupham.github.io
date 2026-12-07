@@ -172,7 +172,7 @@ body {
 }
 
 button { font: inherit; cursor: pointer; }
-a { color: inherit; }
+a { color: inherit; text-decoration: none; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 .shell { width: min(100% - 2 * var(--gutter), var(--shell)); margin-inline: auto; }
 
@@ -221,7 +221,13 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   min-height: var(--touch);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  font-weight: 600;
 }
+#ve > p > a:hover { background: var(--quiet-hover); color: var(--accent); }
 
 .site-nav::-webkit-scrollbar { display: none; }
 .site-nav a:hover, .quiet-link:hover {
