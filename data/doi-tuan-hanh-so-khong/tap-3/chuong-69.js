@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Yên tự nhận cờ lại sau khi báo vai đã nhẹ hơn. Cậu chưa hết lo về việc đỡ nhầm người như em trai ngày trước, nhưng không cần biến sự lo ấy thành thêm một ca tập. Cả đội ăn sớm, trả phần bàn trọ cho chủ quán trước giờ đóng và ngủ trong căn phòng có lịch mai ngắn hơn một chút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yên nhận lại cờ sau một ngày nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
