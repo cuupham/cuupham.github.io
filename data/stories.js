@@ -173,6 +173,11 @@ export const STORIES = [
   "theLoai": "Khoa huyễn",
   "tomTat": "Hai liên minh cao nguyên đã bán quyền mưa cả mùa và tranh cùng một dải mây. Kỹ sư Hà Nghi dẫn đội yếu hơn giành từng cửa sổ gió, trong khi cha cô tự nhận cung ứng cho phía đối phương và cơn mưa cứu vườn biến thành lũ trên tuyến đồng minh.",
   "releasedAt": "2026-12-04T23:46:16+00:00",
+    bia: duongDanBia('mua-mua-duoc-dau-gia'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/mua-mua-duoc-dau-gia-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/mua-mua-duoc-dau-gia-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-05T23:25:41+00:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
