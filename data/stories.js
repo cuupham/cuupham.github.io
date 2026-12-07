@@ -77,6 +77,11 @@ export const STORIES = [
   "theLoai": "Thời gian",
   "tomTat": "Bưu tá Phạm Vân mắc trong ngày đường núi bị lở: giao sai bức thư cuối, đồng hồ trở về sáng nhưng dụng cụ đã dùng không lành lại. Chỉ mang được ba câu ký ức qua mỗi lượt, cô phải tìm một tuyến giao và sơ tán khả thi, cùng người cha không nhớ vòng lặp mà vẫn tự chọn giúp hàng xóm.",
   "releasedAt": "2026-12-06",
+    bia: duongDanBia('buu-cuc-cua-ngay-mai-da-huy'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
