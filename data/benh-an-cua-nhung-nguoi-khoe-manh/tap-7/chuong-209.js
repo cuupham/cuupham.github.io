@@ -1,0 +1,24 @@
+export const CHUONG = {
+  "id": "chuong-209",
+  "soChuong": 209,
+  "tieuDe": "Cái cúc vẫn mở",
+  "arc": "arc-07",
+  "noiDung": [
+    "Buổi xem lại, Thu kéo chiếc áo từ túi bằng tay phải và trải nó trên ghế. Cái cúc gần nẹp còn mở từ lúc ra khỏi nhà. Chị đã tự làm một đoạn, đoạn sau nhờ Tâm giữ ở vai trước khi em đi.",
+    "Người khám hỏi tay đau lúc nào kể từ chuyện chiếc túi. Chị kể rõ mình đã dợm giữ và buông ra trước khi kịp đỡ. Chị đưa tờ có mốc đã ghi sau cuộc gọi để ông biết đau còn vướng đến lúc nào.",
+    "Ông xem tay trái, đối những gì đã ghi và hỏi về các việc ở phòng khám. Khi chị nói có buổi cầm máy chờ lâu, ông hỏi ở bàn người khác có nhận tiếp được ngay không. Chị kể họ đã dời máy và biết giờ chị dừng.",
+    "Thu muốn hỏi khi nào có thể đưa tay giữ một người đang nghiêng. Ông để chị nói hết động tác. Tới chỗ người kia có thể dồn nặng bất ngờ, chị nhìn xuống tay đang kê và nhớ chỗ ghế đã vướng bữa trước.",
+    "“Lúc đó mình không chọn được người nặng thêm về phía nào.”",
+    "Ông ghi rằng công việc ấy vẫn cần người khác nhận. Chị cũng chưa trở lại việc mang đồ nặng và theo xe. Ông đề nghị ở mốc kế tiếp họ lại xem từ những việc cụ thể chị đã làm, có thể gọi trước khi đến ngày theo phần đã thống nhất.",
+    "Sang phòng hướng dẫn, Thu tự đặt chiếc áo như lần trước. Người hướng dẫn ngồi một bên, chờ tới lúc Thu nói đã chạm chỗ kéo. Lần này họ nhìn được khác biệt giữa vải mắc vào nẹp và việc chị dừng vì tay bắt đầu rung.",
+    "Chị thử một lần nữa trong phần người hướng dẫn đã xem. Chị đưa vạt được xa hơn một đoạn ngắn rồi dừng. Khi người kia hỏi có muốn khép nốt áo, chị đặt tay xuống ghế và xin giữ phần còn lại cho lúc ra cửa.",
+    "Họ viết lại việc tự làm và việc nhờ giúp bằng tên từng đoạn. Thu muốn có cả câu lúc nào mình cần dừng trước. Người hướng dẫn đọc câu ấy để chị tự sửa chữ “đau” thành điều chị nhận ra sớm hơn trong buổi.",
+    "Ở hành lang, Tâm chưa tới. Em đã hẹn ghé sau khi xong việc; hôm nay chị muốn tự thử từ phòng ra chỗ đón. Thu cất tờ phục hồi, rồi gọi nhờ em nghe mình nói một điều trước khi em đi qua đường.",
+    "“Lúc gặp chị, nếu áo còn mở thì em cứ hỏi. Có hôm chị muốn để vậy.”",
+    "Em nói sẽ hỏi, rồi nhắc chỗ đã hẹn gần đầu dốc. Thu bỏ máy vào ngăn ngoài, còn tờ dành cho An Bờ chị để riêng để đọc lại khi tới giờ gọi người xếp ca.",
+    "Chị gọi ngay ở ghế gần cửa, cho bàn biết mốc xem tay và giới hạn công việc. Người kia hỏi một khoảng ngồi nói cho người mới nghe ở buổi kế. Thu nhận phần ấy với điều kiện có người đứng cửa suốt lúc chị có mặt.",
+    "Người xếp ca đối tờ và nói ai nhận cửa vào buổi đó. Nếu người ấy đổi giờ, chị sẽ báo trước khi Thu rời nhà. Thu ghi mốc ra một mặt giấy khác, chừa tờ phục hồi trong túi.",
+    "Người hướng dẫn đi ngang ghế chờ, dừng lại hỏi chị có rút được tờ hẹn khi đã cất áo hay không. Thu lấy nó ra từ ngăn ngoài, để nguyên áo trong túi. Chị muốn tới lần sau đem theo chuyện mình mặc áo vào buổi thường, ngay cả hôm không có ai chờ ở ngoài để giúp làm nốt.",
+    "Lúc xe tới, chị bỏ túi lên ghế bằng tay phải và ngồi xuống. Gió từ cửa xe lùa qua chỗ cúc còn mở. Chị giữ vạt phía bên kia, chờ người lái hỏi đã ngồi được chưa rồi mới đáp."
+  ]
+};
