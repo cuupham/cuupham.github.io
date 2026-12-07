@@ -1270,6 +1270,36 @@ export const STORY_INFO = {
         "soChuong": 170,
         "tieuDe": "Chỗ ngồi lấy bằng một cạnh bàn",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Hai chai nước mang từ phía lớp học",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Đoạn sân nhìn bằng đôi dép của mình",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Chỗ thứ hai không dành sẵn cho ai",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Qua vệt nước trước khi lên bậc",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Chiếc ghế được trả không phải phần thưởng",
+        "arc": "arc-06"
       }
     ]
   }
