@@ -1,4 +1,5 @@
 import { ARTICLE_META } from '../../data/article-meta.js';
+import { articleCard } from '../features/catalog/article-card.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -28,6 +29,73 @@ async function loadArticleEntry(meta) {
 // The story overview carries its lede as a loader instead of a block.
 async function loadArticleBody(entry) {
   return entry.loadLede ? [await entry.loadLede(), ...entry.body] : entry.body;
+}
+
+// Thanh tiến độ đọc 2-3px trên cùng, tính theo bài (không tính footer).
+function initReadingProgress() {
+  const fill = document.querySelector('#article-progress-fill');
+  const article = document.querySelector('#article-content');
+  if (!fill || !article) return;
+  const update = () => {
+    if (article.hidden) { fill.style.width = '0%'; return; }
+    const top = article.getBoundingClientRect().top + scrollY;
+    const total = article.offsetHeight - innerHeight;
+    const ratio = total > 0 ? Math.min(1, Math.max(0, (scrollY - top) / total)) : 0;
+    fill.style.width = `${(ratio * 100).toFixed(1)}%`;
+  };
+  addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
+}
+
+// Nút về đầu trang: chỉ hiện sau khi cuộn qua ~1 màn hình.
+function initBackToTop() {
+  const button = document.querySelector('.article-back-to-top');
+  if (!button) return;
+  const update = () => { button.hidden = scrollY < innerHeight; };
+  button.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+  addEventListener('scroll', update, { passive: true });
+  update();
+}
+
+// Nút chia sẻ: ưu tiên Web Share API, nếu không thì sao chép liên kết.
+function createShareButton() {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'article-share-btn';
+  button.textContent = 'Chia sẻ bài viết';
+  button.addEventListener('click', async () => {
+    const url = location.href;
+    if (navigator.share) {
+      try { await navigator.share({ title: document.title, url }); return; } catch { /* người dùng huỷ: rơi xuống sao chép */ }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      button.textContent = 'Đã sao chép liên kết';
+    } catch {
+      button.textContent = 'Không sao chép được';
+    }
+    setTimeout(() => { button.textContent = 'Chia sẻ bài viết'; }, 2000);
+  });
+  return button;
+}
+
+// 3 bài liên quan cuối bài: cùng chuyên mục trước, rồi tới bài mới.
+function renderRelated(current) {
+  const sameCategory = ARTICLE_META.filter(article => article.id !== current.id && article.category === current.category);
+  const others = ARTICLE_META.filter(article => article.id !== current.id && article.category !== current.category);
+  const related = [...sameCategory, ...others].slice(0, 3);
+  if (!related.length) return;
+  const section = document.createElement('section');
+  section.className = 'article-related';
+  section.setAttribute('aria-label', 'Bài viết liên quan');
+  const heading = document.createElement('h2');
+  heading.textContent = 'Bài viết liên quan';
+  const list = document.createElement('ul');
+  list.className = 'article-list';
+  related.forEach(article => list.append(articleCard(article)));
+  section.append(heading, list);
+  document.querySelector('.article-page').append(section);
 }
 
 const articleId = new URLSearchParams(location.search).get('bai');
@@ -73,10 +141,11 @@ if (!meta) {
     const body = document.querySelector('.article-body');
     body.innerHTML = (await loadArticleBody(entry)).join('\n');
 
-    // Auto table of contents from H2s (ARTICLE-STANDARD.md §2): shown when
-    // an article has 2+ sections; heading ids are slugified for anchors.
+    // Auto table of contents from H2s (ARTICLE-STANDARD.md §2): shown only
+    // for long articles (4+ sections, max 12 items); heading ids are
+    // slugified for anchors.
     const headings = Array.from(body.querySelectorAll('h2'));
-    if (headings.length >= 2) {
+    if (headings.length >= 4) {
       const slugify = text => text.normalize('NFD').replace(/[̀-ͯ]/g, '')
         .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase()
         .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -88,7 +157,7 @@ if (!meta) {
       tocTitle.textContent = 'Trong bài này';
       nav.append(tocTitle);
       const list = document.createElement('ul');
-      headings.forEach(heading => {
+      headings.slice(0, 12).forEach(heading => {
         if (!heading.id) heading.id = slugify(heading.textContent);
         const item = document.createElement('li');
         const link = document.createElement('a');
@@ -99,6 +168,28 @@ if (!meta) {
       });
       nav.append(list);
       body.before(nav);
+
+      // Scroll-spy: tô sáng mục đang đọc (IntersectionObserver, không
+      // dùng scroll listener thô). Sau khi bấm TOC thì khoá active ~400ms.
+      const links = Array.from(nav.querySelectorAll('a'));
+      let spyLockedUntil = 0;
+      const setActive = id => links.forEach(link => {
+        const active = link.getAttribute('href') === `#${id}`;
+        link.classList.toggle('is-active', active);
+        if (active) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+      links.forEach(link => link.addEventListener('click', () => {
+        spyLockedUntil = Date.now() + 400;
+        setActive(link.getAttribute('href').slice(1));
+      }));
+      const spy = new IntersectionObserver(entries => {
+        if (Date.now() < spyLockedUntil) return;
+        const visible = entries.filter(entry => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length) setActive(visible[0].target.id);
+      }, { rootMargin: '-96px 0px -65% 0px' });
+      headings.forEach(heading => spy.observe(heading));
     }
 
     if (body.firstElementChild?.textContent !== meta.excerpt) {
@@ -108,6 +199,26 @@ if (!meta) {
     }
 
     document.querySelector('#article-content').hidden = false;
+
+    // Thời gian đọc ước tính (~200 từ/phút cho tiếng Việt).
+    const words = body.textContent.trim().split(/\s+/).filter(Boolean).length;
+    const minutes = Math.max(1, Math.round(words / 200));
+    const readingTime = document.createElement('span');
+    readingTime.id = 'article-reading-time';
+    readingTime.textContent = ` · ${minutes} phút đọc`;
+    document.querySelector('.article-meta').append(readingTime);
+
+    // Chia sẻ dưới byline + cuối bài.
+    const shareTop = document.createElement('div');
+    shareTop.className = 'article-share';
+    shareTop.append(createShareButton());
+    document.querySelector('.article-head').append(shareTop);
+    const shareEnd = document.createElement('div');
+    shareEnd.className = 'article-share article-share--end';
+    shareEnd.append(createShareButton());
+    document.querySelector('#article-content').append(shareEnd);
+
+    renderRelated(meta);
   } catch {
     document.querySelector('#article-error').hidden = false;
   } finally {
@@ -118,3 +229,5 @@ document.documentElement.dataset.catalogMounted = 'true';
 
 initThemeToggle();
 initReveal();
+initReadingProgress();
+initBackToTop();
