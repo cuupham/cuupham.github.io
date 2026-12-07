@@ -206,6 +206,11 @@ export const STORIES = [
   "theLoai": "Không gian",
   "tomTat": "Một thợ ghép toa hộ tống 800 người qua các ga vũ trụ đang tắt cổng. Tín hiệu Trái Đất mở ra một tuyến chưa thử, còn con gái nuôi chỉ đồng ý đi nếu anh hứa tìm nơi có thể sống lâu dài.",
   "releasedAt": "2026-12-04T10:03:15+00:00",
+    bia: duongDanBia('ga-cuoi-khong-co-trai-dat'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/ga-cuoi-khong-co-trai-dat-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/ga-cuoi-khong-co-trai-dat-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-05T06:21:09+07:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
