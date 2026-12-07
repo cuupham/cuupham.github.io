@@ -343,7 +343,6 @@ function taoNhomTuyChon(nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
 
 function capNhatCaiDat(patch) {
   Object.assign(settings, patch);
-  daLuuCaiDat = true;
   saveSettings(settings);
   apDungCaiDat();
 }
