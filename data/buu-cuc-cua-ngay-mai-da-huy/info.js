@@ -1332,6 +1332,42 @@ export const STORY_INFO = {
         "arc": "arc-06"
       }
     ]
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Đường thư và đường sống",
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Giọng người giữ quầy ở dưới sân",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Người nhận tin tự nói phần mình biết",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Mẹ đã nhận thư của mẹ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Câu chưa nhờ không phải câu không muốn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Một dòng được đọc từ bản dài",
+        "arc": "arc-07"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1341,3 +1377,5 @@ STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
+
+STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
