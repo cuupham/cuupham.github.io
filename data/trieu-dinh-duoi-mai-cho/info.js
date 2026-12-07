@@ -396,5 +396,132 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
-  }
+  },
+    "tap2": {
+      "id": "tap-2",
+      "tenTap": "Tập 2 · Đường đi của một đấu gạo",
+      "cacChuong": [
+        {
+          "id": "chuong-31",
+          "soChuong": 31,
+          "tieuDe": "Một rổ xuống được",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-32",
+          "soChuong": 32,
+          "tieuDe": "Phiến đá ráo cuối cùng",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-33",
+          "soChuong": 33,
+          "tieuDe": "Giờ đóng hộp",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-34",
+          "soChuong": 34,
+          "tieuDe": "Người đứng nhận",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-35",
+          "soChuong": 35,
+          "tieuDe": "Lượt ghé sau vải",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-36",
+          "soChuong": 36,
+          "tieuDe": "Phần khô trong rá",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-37",
+          "soChuong": 37,
+          "tieuDe": "Hũ mắm về trước",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-38",
+          "soChuong": 38,
+          "tieuDe": "Một chỗ trong khoang",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-39",
+          "soChuong": 39,
+          "tieuDe": "Tiếng đồng trên ván",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-40",
+          "soChuong": 40,
+          "tieuDe": "Thuyền đi qua",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-41",
+          "soChuong": 41,
+          "tieuDe": "Hai nồi cơm",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-42",
+          "soChuong": 42,
+          "tieuDe": "Giá của lần quay về",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-43",
+          "soChuong": 43,
+          "tieuDe": "Đòn nghiêng về ai",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-44",
+          "soChuong": 44,
+          "tieuDe": "Đồng giữ giờ",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-45",
+          "soChuong": 45,
+          "tieuDe": "Vết quả trên đáy hộp",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-46",
+          "soChuong": 46,
+          "tieuDe": "Chiếc ghế xoay mặt",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-47",
+          "soChuong": 47,
+          "tieuDe": "Chỗ giấy dừng chữ",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-48",
+          "soChuong": 48,
+          "tieuDe": "Đầu xà kín mắt",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-49",
+          "soChuong": 49,
+          "tieuDe": "Miệng túi mở sẵn",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-50",
+          "soChuong": 50,
+          "tieuDe": "Đủ tiền một lượt",
+          "arc": "arc-02"
+        }
+      ]
+    }
 };
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
