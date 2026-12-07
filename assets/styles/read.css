@@ -107,6 +107,7 @@ html, body { background: var(--reader-bg) !important; }
 }
 .reader[data-reader-font="serif"] .reader-content { font-family: "Times New Roman", Times, serif; }
 .reader-content h1 { font-family: var(--font); font-size: 1.1em; font-weight: 700; line-height: 1.3; text-align: center; margin: 0 0 var(--space-1); }
+.reader-content .chapter-sub:empty { display: none; }
 .reader-content .chapter-sub { font-family: var(--font); font-weight: 700; text-align: center; margin: 0 0 var(--space-3); color: var(--reader-ink, var(--ink)); font-size: .75em; }
 .reader-content p { margin: 0 0 .65em; overflow-wrap: break-word; text-align: justify; }
 .reader-content h2 { font-size: 1em; font-weight: 700; line-height: 1.4; margin: 1.1em 0 .65em; }
