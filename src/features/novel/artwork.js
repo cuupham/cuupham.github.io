@@ -7,7 +7,7 @@ export function artworkSrcset(art) {
 
 // Runtime metadata SSOT: STORIES.anhDauTrang / CHUONG.minhHoa.
 // Reserve the same aspect ratio before loading, after errors, and before resume.
-export function taoMinhHoa(art, { visible = false, lcp = false, sizes = '(max-width: 720px) 100vw, 680px' } = {}) {
+export function taoMinhHoa(art, { visible = false, lcp = false, sizes = '(max-width: 720px) 100vw, 1300px' } = {}) {
   const frame = document.createElement('figure');
   frame.className = 'novel-artwork';
   frame.style.aspectRatio = `${art.width} / ${art.height}`;
