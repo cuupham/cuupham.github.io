@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, thành rộn tiếng đội mới về. Số Không ngồi trong phòng trọ nhỏ, ăn canh nóng. Rào treo cờ để cả ba thấy từ giường, Yên đặt gậy ở nơi không vướng lối. Đi hết ba Hành Lang, họ vẫn bắt đầu chỗ ở bằng những việc học từ căn chòi cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội ăn canh nóng trong phòng trọ nhỏ ở Vọng Lộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

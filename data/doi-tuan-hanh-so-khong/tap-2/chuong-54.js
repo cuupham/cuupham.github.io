@@ -12,3 +12,18 @@ export const CHUONG = {
     "Chiều, họ đã qua một phần cửa hẹp, chưa ra khỏi vùng di cư. Rào tháo giày kiểm gót, Yên làm dấu hỏi đau, Dực lấy nước. Cổng mở đã cho đường, không cho họ quyền quên điều gì khiến mình được đi tới đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực đếm người đi bộ cạnh đoàn xe chậm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
