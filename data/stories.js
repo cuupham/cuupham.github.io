@@ -30,7 +30,8 @@ export const STORIES = [
     "tap-3",
     "tap-4",
     "tap-5",
-    "tap-6"
+    "tap-6",
+    "tap-7"
   ],
   "trangChiTiet": "truyen/buu-cuc-cua-ngay-mai-da-huy.html"
 },
