@@ -2148,6 +2148,126 @@ export const STORY_INFO = {
         "soChuong": 310,
         "tieuDe": "Phần còn phải nói",
         "arc": "arc-11"
+      },
+      {
+        "id": "chuong-311",
+        "soChuong": 311,
+        "tieuDe": "Tiếng gõ sát nền",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-312",
+        "soChuong": 312,
+        "tieuDe": "Lời của người ở ghế",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-313",
+        "soChuong": 313,
+        "tieuDe": "Phần khuất của tờ gấp",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-314",
+        "soChuong": 314,
+        "tieuDe": "Dăm vôi trên gỗ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-315",
+        "soChuong": 315,
+        "tieuDe": "Giọng qua cổng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-316",
+        "soChuong": 316,
+        "tieuDe": "Những gì bà nhìn thấy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-317",
+        "soChuong": 317,
+        "tieuDe": "Phần giấy được gửi lại",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-318",
+        "soChuong": 318,
+        "tieuDe": "Vạch ở chân bàn",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-319",
+        "soChuong": 319,
+        "tieuDe": "Chỗ nghe tiếng con",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-320",
+        "soChuong": 320,
+        "tieuDe": "Cái ghế còn dùng được",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-321",
+        "soChuong": 321,
+        "tieuDe": "Cha giao cái hộp",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-322",
+        "soChuong": 322,
+        "tieuDe": "Gửi bọc thì mới dậy",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-323",
+        "soChuong": 323,
+        "tieuDe": "Hai người qua trước",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-324",
+        "soChuong": 324,
+        "tieuDe": "Một lượt đứng của bà An",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-325",
+        "soChuong": 325,
+        "tieuDe": "Sau tiếng vôi",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-326",
+        "soChuong": 326,
+        "tieuDe": "Một tiếng gọi có địa chỉ",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-327",
+        "soChuong": 327,
+        "tieuDe": "Đủ gần để nghe",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-328",
+        "soChuong": 328,
+        "tieuDe": "Đến đây với anh",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-329",
+        "soChuong": 329,
+        "tieuDe": "Điều người sống hỏi nhau",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-330",
+        "soChuong": 330,
+        "tieuDe": "Chỗ nói tên anh",
+        "arc": "arc-11"
       }
     ]
   }
