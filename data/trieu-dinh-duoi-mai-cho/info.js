@@ -1140,9 +1140,136 @@ export const STORY_INFO = {
         "arc": "arc-05"
       }
     ]
-  }
+  },
+    "tap6": {
+      "id": "tap-6",
+      "tenTap": "Tập 6 · Mùa thuế thứ hai",
+      "cacChuong": [
+        {
+          "id": "chuong-151",
+          "soChuong": 151,
+          "tieuDe": "Rút ghế trước nước",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-152",
+          "soChuong": 152,
+          "tieuDe": "Hai buổi dưới một mái",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-153",
+          "soChuong": 153,
+          "tieuDe": "Phần còn trong hũ",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-154",
+          "soChuong": 154,
+          "tieuDe": "Tờ để đọc ở trên",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-155",
+          "soChuong": 155,
+          "tieuDe": "Lấy tấm ở giữa bao",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-156",
+          "soChuong": 156,
+          "tieuDe": "Cây nằm lại trên kê",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-157",
+          "soChuong": 157,
+          "tieuDe": "Chiếc chõ nguội trước",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-158",
+          "soChuong": 158,
+          "tieuDe": "Một tiếng gọi hụt",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-159",
+          "soChuong": 159,
+          "tieuDe": "Một tay ở đầu dốc",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-160",
+          "soChuong": 160,
+          "tieuDe": "Bên nào nghe mái nhỏ",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-161",
+          "soChuong": 161,
+          "tieuDe": "Chân sạp bên trong",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-162",
+          "soChuong": 162,
+          "tieuDe": "Vành chén vừa đầy",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-163",
+          "soChuong": 163,
+          "tieuDe": "Phần buổi chưa ngồi",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-164",
+          "soChuong": 164,
+          "tieuDe": "Điều bà thấy dưới mưa",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-165",
+          "soChuong": 165,
+          "tieuDe": "Bữa ăn giữa hai buổi",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-166",
+          "soChuong": 166,
+          "tieuDe": "Vạch dưới chân ngoài",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-167",
+          "soChuong": 167,
+          "tieuDe": "Cái móc mang về",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-168",
+          "soChuong": 168,
+          "tieuDe": "Chuyến xe đi nửa đường",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-169",
+          "soChuong": 169,
+          "tieuDe": "Những đồng rời một ngăn",
+          "arc": "arc-06"
+        },
+        {
+          "id": "chuong-170",
+          "soChuong": 170,
+          "tieuDe": "Ngày không mở chân kè",
+          "arc": "arc-06"
+        }
+      ]
+    }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
