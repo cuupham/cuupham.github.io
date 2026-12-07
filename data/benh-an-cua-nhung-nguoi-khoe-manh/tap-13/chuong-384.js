@@ -1,0 +1,23 @@
+export const CHUONG = {
+  "id": "chuong-384",
+  "soChuong": 384,
+  "tieuDe": "Dòng ký của người giao khay",
+  "arc": "arc-13",
+  "noiDung": [
+    "Tâm nghe người học giao khay đếm tới tên anh rồi ngừng. Trên tờ phân việc, một dòng để anh đối kết quả, một dòng để anh trả mọi câu hỏi ở cửa. Hai việc được viết liền, cạnh cùng một mốc giao.",
+    "Hảo để người học tự chỉ tên nơi nhận. Người ấy biết đưa khay qua phía nào, nhưng chưa biết ai sẽ nghe khi người tới hỏi kết quả có nghĩa gì cho việc trở lại làm. Họ đã nghe người ghi dự toán nói Tâm có mặt ở buổi đọc chung.",
+    "Tâm đem tờ về đúng đầu bàn. Anh nói vào giờ khay mình có thể giao phần xét nghiệm, đọc lại mốc và đối phần chưa tới. Anh hỏi người học nếu có câu về công việc và sức khỏe thì sẽ dẫn người ấy tới đâu.",
+    "Họ đưa tay về phía quầy, rồi thôi. Ở quầy người nhận máy có thể hỏi mốc hẹn. Câu người làm việc cần được bác sĩ nghe. Hảo mời họ thử nói như đang đứng với khách, ở chỗ không phải để người xếp hàng sau nghe theo.",
+    "Người học đứng phía cánh cửa. Họ đọc một câu hỏi như vừa nghe, rồi chỉ về chỗ đầu khám. Tâm từ bàn đáp rằng mình còn giữ khay, hỏi lại ai sẽ báo nếu khay chưa tới nơi vào mốc ghi. Lần này họ chỉ đúng người nhận đã ghi.",
+    "“Vậy phần cửa ở đây ghi giờ giao, với tên người nhận.”",
+    "Họ đặt tờ xuống. Hảo nhắc chỉ có thể cho tên người nhận theo buổi đã xếp. Người học thêm mốc bàn đổi người. Tâm nhìn đồng hồ, thấy còn vài phút trước lúc người thật sang nhận. Anh đưa bút lại cho họ ghi phần sẽ giao.",
+    "Người ghi dự toán tới cửa với tờ về lượt khám được giữ. Họ muốn đối một giờ mà phòng từng phải chờ lâu vì bàn trong bận. Tâm xin họ ngồi ở ghế bên ngoài trong lúc phòng giao lượt. Anh nói Hảo sẽ xem phần giờ ở sổ sau khi người nhận cầm khay.",
+    "Người học thực giao, đọc đủ mốc và giữ tay đến khi người nhận nhắc lại nơi đến. Tâm nghe họ sửa một chữ giữa câu vì gọi nhầm mốc chờ. Anh đợi người nhận xác nhận rồi mới đặt dấu vào dòng công việc của mình.",
+    "Người ghi dự toán nhìn tờ giờ, hỏi mốc trễ có thể dùng làm số lượt chưa được chăm sóc không. Hảo chỉ phần phòng biết từ sổ giao. Muốn biết lượt khám đã diễn ra, họ cần hỏi đầu khám theo phần được phép dùng. Tâm cho họ mốc khay đã tới và người thực nhận.",
+    "Khi người ghi rời phòng, họ mang đúng tờ về giờ đã đối. Người học hỏi có được ở lại lần giao sau để tập một lần tự trả câu hỏi ở cửa không. Hảo nhìn sổ, đặt họ vào quãng mình có thể nghe phía trong. Tâm nhận phần khay đã ghi, nhường phía cửa.",
+    "Lượt sau, người đến lấy giấy hỏi lúc nào đầu khám còn nói chuyện được. Người học kiểm mốc quầy rồi chỉ đường. Tâm nghe họ dừng trước khi đoán người kia đã đi khám chưa. Anh cầm khay, đứng ở dấu bàn đợi đúng tay người nhận.",
+    "Hảo mang tờ phân việc tới lúc phòng đã vơi người. Bà hỏi anh có giữ được giờ đã đọc nếu thêm một việc đối nguồn sau buổi không. Tâm chọn mốc sau khi giao, để người tới hẹn không phải gọi anh qua cửa khi khay đang chờ.",
+    "Trong lúc đợi mực trên tờ phân việc khô, anh đưa người học xem dấu đặt khay ở mặt bàn. Họ đã đứng che khuất dấu ấy trong lượt trước. Người học dịch về phía cửa và thử đưa tay ra lần nữa; từ chỗ ngồi của mình, Hảo trông thấy rõ lúc bên nhận đã cầm chắc.",
+    "Anh tự ký dưới phần đã làm. Người học vẫn cầm bản giờ của mình, đọc tên người nhận lần tới rồi cất nó cạnh sổ. Trên đường về, Tâm ghé quầy nhìn lối người từ cửa phòng phải đi. Ghế chờ ở đó còn chỗ để kéo sát vách cho xe đẩy qua."
+  ]
+};
