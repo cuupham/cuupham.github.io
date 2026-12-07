@@ -3,6 +3,7 @@ import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoBiaTruyen } from '../features/cover/cover.js';
+import { genreToneClass } from '../features/catalog/genre-tone.js';
 import { getResume, clearProgress, isChapterRead } from '../features/novel/progress.js';
 import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlNhanVat, urlDocChuong, storySearchParams, nhanTap, nhanChuong } from '../features/novel/story-data.js';
 
@@ -34,7 +35,9 @@ if (!story) {
     document.querySelector('#story-content').prepend(header);
   }
   document.querySelector('#story-hero').prepend(taoBiaTruyen(story, { chiTiet: true }));
-  document.querySelector('#story-genre').textContent = story.theLoai;
+  const genreEl = document.querySelector('#story-genre');
+  genreEl.textContent = story.theLoai;
+  genreEl.classList.add(genreToneClass(story.theLoai));
 
   document.title = `${story.tieuDe} — Tobirift`;
   if (!staticStoryId) {
