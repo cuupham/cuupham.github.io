@@ -204,8 +204,15 @@ for (const theme of ['light', 'dark']) {
 
 
 test('story cards: whole surface and native keyboard link, intentional failed-cover fallback', async ({ page }) => {
-  await page.goto('/truyen/');
-  const card = page.locator('.story-card').first();
+  const { COLLECTIONS } = await importSource('../src/features/catalog/collections.js');
+  const { sortedItems } = await importSource('../src/features/catalog/engine.js');
+  const config = COLLECTIONS.stories;
+  // New serials can fill the newest page before their covers are published.
+  const coveredIndex = sortedItems(config).findIndex(story => story.bia);
+  expect(coveredIndex).toBeGreaterThanOrEqual(0);
+  const catalogURL = `/truyen/?page=${Math.floor(coveredIndex / config.pageSize) + 1}`;
+  await page.goto(catalogURL);
+  const card = page.locator('.story-card').filter({ has: page.locator('.story-card-cover img') }).first();
   const href = await card.locator('a').getAttribute('href');
   const bounds = await card.boundingBox();
   // The lower right corner is outside the text link and the cover.
@@ -217,8 +224,8 @@ test('story cards: whole surface and native keyboard link, intentional failed-co
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(url => url.pathname === href);
   await page.route('**/assets/images/covers/**', route => route.abort());
-  await page.goto('/truyen/');
-  const art = page.locator('.story-card-cover img').first();
+  await page.goto(catalogURL);
+  const art = card.locator('.story-card-cover img');
   await art.evaluate(img => img.dispatchEvent(new Event('error')));
   await expect(art).toBeHidden();
   const fallback = art.locator('..').locator('span');
