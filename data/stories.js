@@ -25,7 +25,8 @@ export const STORIES = [
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
-    "tap-1"
+      "tap-1",
+      "tap-2"
   ],
   "trangChiTiet": "truyen/benh-an-cua-nhung-nguoi-khoe-manh.html"
 },

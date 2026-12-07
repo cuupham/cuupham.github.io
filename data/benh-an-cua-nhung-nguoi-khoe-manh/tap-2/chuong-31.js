@@ -1,0 +1,30 @@
+export const CHUONG = {
+  "id": "chuong-31",
+  "soChuong": 31,
+  "tieuDe": "Mặt sau tờ mời",
+  "arc": "arc-02",
+  "noiDung": [
+    "Tờ mời trở lại quầy với một cái địa chỉ viết ở mặt sau. Người mang tới lấy ngón tay che địa chỉ ấy, hỏi nếu đứng ngoài đường đợi rồi về thì đến đây kể chuyện gì.",
+    "Người ở quầy kéo cái ghế ra khỏi lối đi. Người kia vẫn đứng. Họ nhìn cánh cửa dẫn vào phòng khám, nơi có người vừa được gọi bằng cả họ lẫn tên.",
+    "“Tôi lấy tờ này hôm có ông đứng đợi học trò bên kia đường. Đọc ở nhà mới thấy câu cuối. Ở đây có ai nghe mà tôi khỏi phải đọc tên lên không?”",
+    "Tâm đang mang giấy xuống bàn, dừng ở đầu cầu thang. Người ở quầy chỉ hỏi khách có thể đợi một chút để lấy phòng nhỏ hay muốn biết giờ khác tới. Họ chọn đợi.",
+    "Phòng nhỏ còn người dùng. Tâm đem xấp giấy lên lại, giao nốt phần của mình cho người nhận rồi quay xuống. Tờ mời vẫn ở trên đùi khách, mặt in ngửa lên.",
+    "Khi có chỗ, người kia đi vào trước. Họ chọn ghế nhìn được ra cửa, đặt tờ giấy xuống và hỏi xưởng có được biết ai đã tới căn phòng này không.",
+    "Tâm nói anh có thể nghe riêng. Phần họ đồng ý cho ghi sẽ giữ ở huyện, anh sẽ đọc lại trước khi cất. Hôm nay nếu chỉ hỏi cách kể thì cũng được.",
+    "Người kia nhấc tay lên. Địa chỉ ở mặt sau là chỗ họ từng ở nhờ, qua đê mới tới. Họ viết để nhớ mình hồi ấy đi từ đâu, rồi trên đường đến đây lại thấy sợ.",
+    "“Cả dãy chỉ có một nhà cho người ngoài ngủ. Hỏi tới nơi là biết ngay ai kể.”",
+    "Tâm đặt bút xuống. Anh hỏi họ có muốn giữ nguyên tờ ấy hay lấy tờ mới để ghi lời khác. Người kia gấp địa chỉ vào trong, đẩy tờ về phía mình.",
+    "Hồi kho còn dùng, người mang tờ mời có lần được gọi ra nhận việc lúc nhà đã cài cửa. Họ đi theo một người hàng xóm tới chân dốc. Người đi trước lên một mình.",
+    "Họ đợi bên vật gì đó thấp ngang bụng, mặt trên rộng đủ để tì hai khuỷu tay. Một lúc có tiếng bảo ai chưa được giao việc thì cứ về.",
+    "“Người bảo về có trông thấy bác không?” Tâm hỏi. Anh nhìn người kia đưa bàn tay lên ngang trán, ngang chỗ một ngọn đèn có thể chiếu xuống.",
+    "“Chưa chắc. Tôi chỉ nghe cái tiếng. Cũng có người đi trước tôi, họ nghe thì họ quay. Tôi quay theo.”",
+    "Tâm hỏi có muốn tìm chỗ thấp ấy trên đường hiện giờ không. Người kia cúi đầu, giở tờ mời rồi lại gấp. Họ đã qua đó một lần sau khi xưởng dời.",
+    "Dốc nhìn từ dưới vẫn giống, họ nói. Mọi thứ ở chân dốc thì khác. Nếu chỉ ngay ở đó có khi họ sẽ chọn cái gần đúng cho xong và đem nhầm về nhà.",
+    "Anh quay trang giấy đang để trắng, nói họ có thể bắt đầu từ điều chắc nhất. Người kia ngồi lui một chút. Từ ngoài hành lang có tiếng gọi lượt kế, nghe rõ cả qua cánh cửa khép.",
+    "Họ bảo ghi đã từng được gọi đi, đã đứng chờ thấp hơn người đi trước và đã về trước khi nhận việc. Có được giữ giờ gọi chỉ là sau khi nhà đã cài cửa không?",
+    "Tâm đọc lại, dùng chữ đó. Người kia cho giữ câu về chỗ tì tay nếu bỏ tên ngõ và địa chỉ. Họ chưa muốn trở lại dốc cùng ai, nhưng chịu xem một hình đường đi vào dịp khác.",
+    "Đến câu hỏi liên hệ, họ nói tự ghé được. Nếu những người khác đến, xin đừng bảo đã có người ở dãy ấy kể. Tâm ghi cách gặp lại vào phần riêng rồi đọc hết một lượt.",
+    "Người mang tờ mời mở cửa. Ở quầy, họ xin lấy một bản nữa. Bản có địa chỉ về túi áo. Bản mới để ở túi ngoài, dễ lấy khi cần dò giờ.",
+    "Tâm lên lầu với hai động tác để giữ trong đầu. Một người đã tì tay ở dưới dốc. Một người đã đi lên trước. Chỉ người đứng dưới kể lại, và phần chắc chắn của họ dừng ở đó."
+  ]
+};
