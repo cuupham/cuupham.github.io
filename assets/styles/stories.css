@@ -181,7 +181,7 @@
 .story-card-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
 .story-card:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
 .story-card-link:focus-visible { outline: none; }
-.story-card:hover .story-card-link { text-decoration: underline; text-underline-offset: .2em; }
+.story-card:hover .story-card-link { color: var(--accent); }
 .story-card-body .tom-tat {
   margin: 0;
   color: var(--muted);
@@ -356,7 +356,8 @@
 .timeline-list .moc { display: block; font-weight: 700; }
 .timeline-list .su-kien { color: var(--muted); }
 
-.back-link { display: inline-flex; align-items: center; min-height: var(--touch); margin-bottom: var(--space-3); font-weight: 600; text-underline-offset: .25em; }
+.back-link { display: inline-flex; align-items: center; min-height: var(--touch); margin-bottom: var(--space-3); padding: .4375rem var(--space-2); border: 1px solid var(--line); border-radius: var(--control-radius); background: var(--surface); font-weight: 700; text-decoration: none; }
+.back-link:hover { background: var(--quiet-hover); }
 
 /* Liên kết/nút có cùng chiều cao; chữ gợi ý giữ tương phản với nền nhập. */
 .filters input::placeholder { color: var(--muted); opacity: 1; }
