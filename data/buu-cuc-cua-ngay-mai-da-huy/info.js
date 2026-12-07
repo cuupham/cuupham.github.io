@@ -1426,6 +1426,36 @@ export const STORY_INFO = {
         "soChuong": 195,
         "tieuDe": "Người ở lại không bị mang theo",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Qua cánh cổng có lá dồn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Tờ giấy đi tới một bàn tay",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Khoảng chờ ở đầu quầy",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Chỗ khô có chiều rộng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Đầu dây hỏi lại tên mẹ",
+        "arc": "arc-07"
       }
     ]
   }
