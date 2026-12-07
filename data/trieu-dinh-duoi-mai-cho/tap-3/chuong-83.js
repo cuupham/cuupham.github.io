@@ -11,7 +11,7 @@ export const CHUONG = {
     "Bà không nói phần ứng đã nhẹ. Mỗi buổi bán chỉ khấu được một đoạn, còn mâm cá vẫn phải nép theo giờ xe và chỗ gạo của kho. Hai cái bát úp cho khách quen vẫn nằm cạnh mâm, chờ đúng người chứ không chờ kho gọi.",
     "“Bà xê mâm một chút, chừa khoảng người kéo lùi càng,” Lý Duy nói. Ông mang ghế sang phía vách, đặt thử rồi để bà tự xoay cho khách đứng vào được.",
     "Nhạn đỡ đầu mâm trong lúc bà nhấc đầu bên kia. Chỗ mới còn đủ bóng nhưng xa chỗ lấy nước hơn; bà sai đứa cháu đi giữa mấy cột, tránh vòng bánh xe.",
-    "“Chiều nay tôi ở đây,” bà nói. “Người có bát mẻ tới mà không thấy mâm, họ lại tưởng tôi bỏ buổi.”",
+    "“Cháu để thùng nước sát cột này,” bà gọi theo đứa cháu. Rồi bà kéo ghế vào bóng kho, chừa lối để người có bát mẻ nhìn thấy mâm khi tới.",
     "Duy quay sang hỏi Nhạn có nhận cân mẫu sáng mai không. Người buôn gạo mang lô thứ hai tới, phần người mua muốn xem phải xong trước buổi lùi xe; tiền cân ông trả riêng nếu chính ông gọi mẫu.",
     "“Quãng đầu buổi tôi nhận. Sau đó đã có người gửi rau và một người mua tấm,” Nhạn nói. Duy nghe rồi hỏi luôn liệu cô có thể gom hàng lẻ cho kho sau khi cân.",
     "Ông muốn bán thêm túi nhỏ từ chỗ gạo lớn mua được. Người mua có thể đến bất cứ lúc nào trong buổi; các túi để lại kho và dùng quả của kho khi bán cho khách của kho.",

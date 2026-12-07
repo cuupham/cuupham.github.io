@@ -4,10 +4,10 @@ export const CHUONG = {
   "tieuDe": "Vạch còn thiếu trên thước",
   "arc": "arc-03",
   "noiDung": [
-    "Người thợ kéo thước từ mé ngoài cửa, đầu thước dừng ở vạch than. Đỗ Nhạn đứng phía bên kia giữ đầu dây, Đỗ Vân đọc phần vạch quay vào vách mà cô không nhìn thấy.",
+    "Đỗ Nhạn đặt mẩu dăm cũ vào lòng bàn tay người thợ. Ông nhớ cây từng xem thiếu chiều dài; hôm nay có người mời coi một cây khác, nên ông muốn đo xà và quãng đưa cây vào.",
+    "Nhạn dẫn ông vòng khỏi chỗ quây, tránh một vệt người gánh vẫn qua. Ông không bước qua dây, để khoảng cửa vẫn còn đường cho người qua.",
+    "Người thợ kéo thước từ mé ngoài cửa rồi kẻ một vạch than ở điểm đầu cây phải quay. Nhạn đứng phía bên kia giữ đầu dây, Đỗ Vân đọc phần vạch quay vào vách mà cô không nhìn thấy.",
     "“Cây dài bằng ấy vẫn phải quay được ở ngoài cửa,” người thợ nói.",
-    "Trước đó Nhạn đã đặt mẩu dăm cũ vào lòng bàn tay ông. Ông nhớ cây từng xem thiếu chiều dài; hôm nay có người mời coi một cây khác, nên ông muốn đo lại xà và quãng đưa cây vào.",
-    "Nhạn dẫn ông vòng khỏi chỗ quây. Ông không bước qua dây, chỉ đặt thước từ mé ngoài, để khoảng cửa vẫn còn đường cho người qua.",
     "Họ ra xem lối đưa vào. Ván đã kê lại trên cao, một người có thể hạ gánh ở đó; để kéo xà qua thì phải chuyển ván và đóng quãng cửa lúc có người đứng báo. Mỗi lượt đóng cửa đều lấy mất chỗ hạ vai của người đang tới, không thể coi như một khoảng trống không ai dùng.",
     "Nhạn nhìn phiến có đất khoét dưới chân. Hôm thay xà, cô chưa biết người mang hàng dưới dốc có đường nào khác qua hay không.",
     "“Ông tính từng buổi chuẩn bị cho cháu. Chưa hẹn ngày làm.”",
