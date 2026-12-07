@@ -1099,135 +1099,262 @@ export const STORY_INFO = {
       }
     ]
   },
-    "tap6": {
-      "id": "tap-6",
-      "tenTap": "Tập 6 · Phiếu ra cổng",
-      "cacChuong": [
-        {
-          "id": "chuong-151",
-          "soChuong": 151,
-          "tieuDe": "Bên ngoài thanh chắn",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-152",
-          "soChuong": 152,
-          "tieuDe": "Dây đã chia",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-153",
-          "soChuong": 153,
-          "tieuDe": "Chỗ mực được phép chạm",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-154",
-          "soChuong": 154,
-          "tieuDe": "Một bữa chưa mua",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-155",
-          "soChuong": 155,
-          "tieuDe": "Đến lúc sân vắng",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-156",
-          "soChuong": 156,
-          "tieuDe": "Lối từ chắn tới bàn",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-157",
-          "soChuong": 157,
-          "tieuDe": "Chiếc xe còn thiếu một người",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-158",
-          "soChuong": 158,
-          "tieuDe": "Quãng đi bộ tới huyện",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-159",
-          "soChuong": 159,
-          "tieuDe": "Tên ở mặt trước",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-160",
-          "soChuong": 160,
-          "tieuDe": "Khoảng còn người nghe",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-161",
-          "soChuong": 161,
-          "tieuDe": "Dòng không có trong cột chi",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-162",
-          "soChuong": 162,
-          "tieuDe": "Việc nhận bằng tay",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-163",
-          "soChuong": 163,
-          "tieuDe": "Chuyến trở lại sân",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-164",
-          "soChuong": 164,
-          "tieuDe": "Một đầu ván ở dưới đất",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-165",
-          "soChuong": 165,
-          "tieuDe": "Tới chỗ nói được",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-166",
-          "soChuong": 166,
-          "tieuDe": "Nét gạch trước tên",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-167",
-          "soChuong": 167,
-          "tieuDe": "Phần được để riêng",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-168",
-          "soChuong": 168,
-          "tieuDe": "Đổi tay ở cột",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-169",
-          "soChuong": 169,
-          "tieuDe": "Giờ tự nói ra",
-          "arc": "arc-06"
-        },
-        {
-          "id": "chuong-170",
-          "soChuong": 170,
-          "tieuDe": "Khi hai đầu cùng buông",
-          "arc": "arc-06"
-        }
-      ]
-    }
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Phiếu ra cổng",
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Bên ngoài thanh chắn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Dây đã chia",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Chỗ mực được phép chạm",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Một bữa chưa mua",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Đến lúc sân vắng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Lối từ chắn tới bàn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Chiếc xe còn thiếu một người",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Quãng đi bộ tới huyện",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Tên ở mặt trước",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Khoảng còn người nghe",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Dòng không có trong cột chi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Việc nhận bằng tay",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Chuyến trở lại sân",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Một đầu ván ở dưới đất",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Tới chỗ nói được",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Nét gạch trước tên",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Phần được để riêng",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Đổi tay ở cột",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Giờ tự nói ra",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Khi hai đầu cùng buông",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-171",
+        "soChuong": 171,
+        "tieuDe": "Cân xong từ bao giờ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-172",
+        "soChuong": 172,
+        "tieuDe": "Một tờ qua chắn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-173",
+        "soChuong": 173,
+        "tieuDe": "Trong lúc chị ở ngoài sân",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-174",
+        "soChuong": 174,
+        "tieuDe": "Hai người chọn hai giờ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-175",
+        "soChuong": 175,
+        "tieuDe": "Tiếng gõ lên thành",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Trước khi gió đổi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Giờ có thể đứng chờ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Khi kim qua vạch",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Phần còn ở dưới bạt",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Chỗ ghim phía trong",
+        "arc": "arc-06"
+      }
+    ]
+  },
+  "tap7": {
+    "id": "tap-7",
+    "tenTap": "Tập 7 · Một mùa tay run",
+    "cacChuong": [
+      {
+        "id": "chuong-181",
+        "soChuong": 181,
+        "tieuDe": "Chén cơm còn đậy",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-182",
+        "soChuong": 182,
+        "tieuDe": "Đoạn đường thêm một khúc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-183",
+        "soChuong": 183,
+        "tieuDe": "Một cửa dưới mái thấp",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-184",
+        "soChuong": 184,
+        "tieuDe": "Chuyến ghé qua cổng lớn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-185",
+        "soChuong": 185,
+        "tieuDe": "Một bước ra ngoài mép",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Người giữ túi",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Chìa khóa trao tận tay",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Lối có người ra đón",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Chỗ còn phải tập",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Đến chỗ xe dừng",
+        "arc": "arc-07"
+      }
+    ]
+  }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
