@@ -22,6 +22,11 @@ export const STORIES = [
   "theLoai": "Lịch sử giả tưởng VN",
   "tomTat": "Ở Đại Nham, thợ cân Đỗ Nhạn thừa kế mái chợ với điều kiện ba anh em cùng giữ nó qua ba mùa thuế. Anh cả muốn dâng chợ cho triều đình để đổi lấy chức, em út muốn có vốn lập đoàn hàng. Cứ mỗi lần làm ăn có lãi, Nhạn lại phải trả thêm nếu muốn mua phần của hai người.",
   "releasedAt": "2026-12-07",
+    bia: duongDanBia('trieu-dinh-duoi-mai-cho'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
@@ -29,7 +34,8 @@ export const STORIES = [
       "tap-2",
       "tap-3",
       "tap-4",
-      "tap-5"
+      "tap-5",
+      "tap-6"
   ],
   "trangChiTiet": "truyen/trieu-dinh-duoi-mai-cho.html"
 },
@@ -40,6 +46,11 @@ export const STORIES = [
   "theLoai": "Y thuật",
   "tomTat": "Kỹ thuật viên Bùi Tâm phát hiện những công nhân ít nghỉ ốm nhất huyện có cùng một dấu xét nghiệm. Khi manh mối dẫn về một bệnh đã biến khỏi danh mục, anh và người chị làm điều dưỡng ở cơ sở đối thủ phải tìm cách giữ kín bệnh án mà vẫn đưa người cần khám tới chỗ có người chăm sóc.",
   "releasedAt": "2026-12-07",
+    bia: duongDanBia('benh-an-cua-nhung-nguoi-khoe-manh'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -67,6 +78,11 @@ export const STORIES = [
   "theLoai": "Thời gian",
   "tomTat": "Bưu tá Phạm Vân mắc trong ngày đường núi bị lở: giao sai bức thư cuối, đồng hồ trở về sáng nhưng dụng cụ đã dùng không lành lại. Chỉ mang được ba câu ký ức qua mỗi lượt, cô phải tìm một tuyến giao và sơ tán khả thi, cùng người cha không nhớ vòng lặp mà vẫn tự chọn giúp hàng xóm.",
   "releasedAt": "2026-12-06",
+    bia: duongDanBia('buu-cuc-cua-ngay-mai-da-huy'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -94,6 +110,11 @@ export const STORIES = [
   "theLoai": "Trinh thám",
   "tomTat": "Thợ phục chế Trần Dư nhận làm một bộ gốm tổng hợp, rồi phát hiện chủ bộ sưu tập định dùng vụ tráo để bẫy đội vận chuyển. Muốn lấy lại vật thật trước phiên đấu giá, anh phải đối cả dấu nung lẫn lời hứa của người thầy đang nhận phía bên kia hợp đồng.",
   "releasedAt": "2026-12-06",
+    bia: duongDanBia('bao-tang-nhung-vat-chua-tung-co'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -121,6 +142,11 @@ export const STORIES = [
   "theLoai": "Kinh dị dân gian VN",
   "tomTat": "Vũ Thêu về quê đọc gia phả, nhưng mỗi đêm gọi đúng tên người chết lại khiến một nhà mất tiếng. Giữa những đám giỗ đòi nợ ký ức, cô phải hỏi dì từng nuôi mình đã bảo vệ ai bằng việc giữ im lặng.",
   "releasedAt": "2026-12-05",
+    bia: duongDanBia('lang-khong-duoc-goi-ten-nguoi-chet'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -148,6 +174,11 @@ export const STORIES = [
   "theLoai": "Khoa huyễn",
   "tomTat": "Hai liên minh cao nguyên đã bán quyền mưa cả mùa và tranh cùng một dải mây. Kỹ sư Hà Nghi dẫn đội yếu hơn giành từng cửa sổ gió, trong khi cha cô tự nhận cung ứng cho phía đối phương và cơn mưa cứu vườn biến thành lũ trên tuyến đồng minh.",
   "releasedAt": "2026-12-04T23:46:16+00:00",
+    bia: duongDanBia('mua-mua-duoc-dau-gia'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/mua-mua-duoc-dau-gia-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/mua-mua-duoc-dau-gia-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-05T23:25:41+00:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -198,6 +229,11 @@ export const STORIES = [
 {
   "id": "ho-khau-cua-nguoi-chua-sinh",
     releasedAt: "2026-12-03T21:16:19+00:00",
+    bia: duongDanBia('ho-khau-cua-nguoi-chua-sinh'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-512.webp', width: 512, height: 768 },
+    ] },
   "highlightProperNames": true,
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
   "theLoai": "Đô thị huyền huyễn",
