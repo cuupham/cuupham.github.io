@@ -60,29 +60,20 @@ function apDungCaiDat() {
   document.documentElement.dataset.readerTheme = settings.theme;
   applySettings(readerEl, settings);
 }
-// Chưa từng lưu cài đặt đọc: theo giao diện chung (đang tối → nền đọc đen).
-let daLuuCaiDat = false;
-try {
-  const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY));
-  daLuuCaiDat = READER_THEMES.includes(saved?.theme);
-} catch {
-  // Bỏ qua.
+// Nền đọc luôn khớp giao diện chung: tối → đen, sáng → không để đen sót lại
+// từ phiên tối trước (trắng/sepia đã chọn thì giữ nguyên).
+function dongBoNenDoc() {
+  const toi = document.documentElement.dataset.theme === 'dark';
+  if (toi) settings.theme = 'den';
+  else if (settings.theme === 'den') settings.theme = 'sepia';
+  apDungCaiDat();
+  settingsPanel.querySelectorAll('[data-reader-theme-option]').forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === settings.theme));
+  });
 }
-if (!daLuuCaiDat && document.documentElement.dataset.theme === 'dark') {
-  settings.theme = 'den';
-}
-apDungCaiDat();
-
-// Theo giao diện chung cho tới khi người đọc tự lưu nền riêng.
-new MutationObserver(() => {
-  if (!daLuuCaiDat) {
-    settings.theme = document.documentElement.dataset.theme === 'dark' ? 'den' : 'trang';
-    apDungCaiDat();
-    settingsPanel.querySelectorAll('[data-reader-theme-option]').forEach((button) => {
-      button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === settings.theme));
-    });
-  }
-}).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+dongBoNenDoc();
+new MutationObserver(dongBoNenDoc)
+  .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
 const story = STORIES.find((s) => s.id === storyId);
 let thongTinTruyen = null;
