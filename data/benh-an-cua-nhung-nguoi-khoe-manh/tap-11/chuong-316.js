@@ -24,7 +24,6 @@ export const CHUONG = {
     "“Tôi khoanh số mình có thể gọi,” chị nói, vì ở nhà đôi lúc máy chỉ giữ được một dòng tên.",
     "Trên xe về, chị giữ tờ mới bằng hai góc vì gió lùa qua cánh cửa. Người ngồi cạnh hỏi cho mượn mép ghế để chuyển bó lá. Chị gấp tờ lại, nhích sang một bên, nhưng vẫn để một tay trên nếp gấp cho tới khi xe qua đoạn gió mạnh.",
     "Người giữ hộ còn ở nhà. Chị vừa bước vào đã thấy chậu ở chỗ có bóng, cái gáo gác ngang miệng. Chị báo mình về đúng đoạn đã nói rồi nhận phần còn dở.",
-    "Chậu ở chỗ có bóng, cái gáo gác ngang miệng. Chị báo mình về đúng đoạn đã nói rồi nhận phần còn dở.",
     "“Chị có phải chờ tôi mang giấy tới không?” người giữ hộ hỏi. Chị kể đã hỏi được ngay tại bàn và tự nghe lại phần cần từ người khám. Họ lấy cái gáo khỏi miệng chậu, để từ hôm khác chị có thể đặt mẩu nhắc giờ ở móc cạnh cửa trước khi đi.",
     "Sau đó chị lấy tờ bỏ quên khỏi mặt gỗ. Lớp giấy lót bên dưới còn ẩm. Chị đem tờ ấy đặt cùng bản của buổi hôm nay, chỉ giữ số gọi ở chỗ có thể cầm ngay khi bước qua cửa; lần này chị chạm vào mép tờ một lần nữa trước khi buông tay."
   ]
