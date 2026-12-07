@@ -214,6 +214,11 @@ test('story cards: whole surface and native keyboard link, intentional failed-co
   await page.goto(catalogURL);
   const card = page.locator('.story-card').filter({ has: page.locator('.story-card-cover img') }).first();
   const href = await card.locator('a').getAttribute('href');
+  await card.evaluate(element => element.scrollIntoView({ block: 'center', behavior: 'instant' }));
+  await expect.poll(async () => {
+    const box = await card.boundingBox();
+    return box.y >= 0 && box.y + box.height <= page.viewportSize().height;
+  }).toBe(true);
   const bounds = await card.boundingBox();
   // The lower right corner is outside the text link and the cover.
   await page.mouse.click(bounds.x + bounds.width - 8, bounds.y + bounds.height - 8);
