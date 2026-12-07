@@ -1,0 +1,280 @@
+import { TRANG_THAI } from "../stories.js";
+
+export const STORY_INFO = {
+  "id": "trieu-dinh-duoi-mai-cho",
+  "tieuDe": "Triều Đình Dưới Mái Chợ",
+  "nhanVat": [
+    {
+      "id": "do-nhan",
+      "ten": "Đỗ Nhạn",
+      "aliases": [
+        "Nhạn"
+      ],
+      "vaiTro": "Thợ cân, con gái giữa của Đỗ Cẩn. Giỏi tính hao hụt, phải tìm đường giữ chợ với số tiền ít ỏi."
+    },
+    {
+      "id": "do-van",
+      "ten": "Đỗ Vân",
+      "aliases": [
+        "Vân"
+      ],
+      "vaiTro": "Anh cả, làm lại dịch thuế. Muốn có chức và lương đều để lo cho mẹ."
+    },
+    {
+      "id": "do-khue",
+      "ten": "Đỗ Khuê",
+      "aliases": [
+        "Khuê"
+      ],
+      "vaiTro": "Em út, làm nghề chở thuê và dành vốn tự lập đoàn hàng."
+    },
+    {
+      "id": "tu-hanh",
+      "ten": "Từ Hạnh",
+      "aliases": [
+        "Hạnh"
+      ],
+      "vaiTro": "Mẹ ba anh em, bán mắm ở chợ."
+    },
+    {
+      "id": "do-can",
+      "ten": "Đỗ Cẩn",
+      "aliases": [
+        "Cẩn"
+      ],
+      "vaiTro": "Người thợ đúc cân đã mất, cha ba anh em và người lập chúc thư về mái chợ."
+    },
+    {
+      "id": "pham-su",
+      "ten": "Phạm Sử",
+      "aliases": [
+        "Sử"
+      ],
+      "vaiTro": "Người làm chứng chúc thư, giữ giấy nhận việc của ba anh em."
+    },
+    {
+      "id": "ly-duy",
+      "ten": "Lý Duy",
+      "aliases": [
+        "Duy"
+      ],
+      "vaiTro": "Chủ kho gạo trên dốc, mua sức vận chuyển và tìm chỗ bán có mái."
+    },
+    {
+      "id": "ha-coi",
+      "ten": "Hà Côi",
+      "aliases": [
+        "Côi"
+      ],
+      "vaiTro": "Người lái thuyền nan qua bậc nhuộm, tự định khi nào thuyền đủ an toàn để chạy."
+    },
+    {
+      "id": "trinh-boi",
+      "ten": "Trịnh Bội",
+      "aliases": [
+        "Bội"
+      ],
+      "vaiTro": "Thợ đồng từng bán chịu bộ quả cân cho Đỗ Cẩn."
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Chương 1–2 · sau tang cha",
+      "suKien": "Đỡ được mái bằng ván sạp mắm. Ba anh em nhận việc trông chợ và đọc điều kiện giữ qua ba kỳ thuế."
+    },
+    {
+      "moc": "Chương 3–5 · chuyến gạo đầu",
+      "suKien": "Nhạn khước từ việc giữ cân ở kho. Khuê bỏ chỗ đi thuyền để thuê Hà Côi chuyển gạo qua bậc nhuộm khi bờ kè sụt."
+    },
+    {
+      "moc": "Chương 6–7 · sau khi đối công",
+      "suKien": "Chuyến gạo làm tiền chung tăng, phần định giá mỗi người tăng theo. Hạnh đưa biên lai bến cũ của Cẩn cho các con xem."
+    },
+    {
+      "moc": "Chương 8–10 · kỳ thuế đầu",
+      "suKien": "Giữ lối đi chung, bán khuôn để trừ nợ bộ quả cân, nộp thuế thường kỳ. Khuê tự nhận hàng và tự trả công qua chợ."
+    }
+  ],
+  "quanHe": [
+    "Đỗ Nhạn — Đỗ Vân: em gái và anh cả, cùng lo cho mẹ, bất đồng về cách giữ sinh kế nhà mình.",
+    "Đỗ Nhạn — Đỗ Khuê: chị và em út, giúp nhau làm việc chợ nhưng không chung vốn đi hàng.",
+    "Từ Hạnh — Đỗ Cẩn: vợ chồng, cùng sống bằng tiền đúc cân và bán mắm cho tới khi ông mất.",
+    "Đỗ Nhạn — Hà Côi: thuê chuyến qua sông, để người lái định nhịp và mức tải.",
+    "Đỗ Nhạn — Lý Duy: cân hàng và nhận vận chuyển theo chuyến, giữ quyền chọn khách hàng.",
+    "Đỗ Nhạn — Trịnh Bội: đồng ý chuyển khuôn đúc để trừ một phần nợ bộ quả cân của cha."
+  ],
+  "trangThai": TRANG_THAI.DANG_RA,
+  "kyThuat": [],
+  "highlightTechniques": {
+    "fromChapter": 1,
+    "mode": "first-per-chapter"
+  },
+  "mucTieuChuong": 420,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Mùa thuế thứ nhất",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "tomTat": "Dựng lại lối dưới mái, trả kỳ thuế đầu, truy biên lai cũ. Ch30 giữ được lối chung và lập ranh phần tiền bến còn tranh chấp."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Đường đi của một đấu gạo",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "tomTat": "Giữ khách qua tháng nước thấp bằng chuyến ghép và chỗ cân dùng chung. Ch60 chợ thu phí bốc xếp ổn định, gánh thêm chi phí giữ bậc đá."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Mái đua của kho gạo",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "tomTat": "Cạnh tranh với kho có mái rộng và vốn ứng. Ch90 giữ luồng hàng nhỏ bằng hợp đồng theo lượt, mất tuyến gạo lớn."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Chỗ trên thuyền",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "tomTat": "Khuê ghép được chuyến đường dài với người lái tự chọn. Ch120 cậu tự thanh toán chuyến đầu, chịu lỗ một mặt hàng và giữ uy tín với lái thuyền."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Dấu thu ở bến cũ",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "tomTat": "Tách khoản bến được thu với khoản phải hoàn bằng bản đối chiếu độc lập. Ch150 Vân chọn đứng tên lời giải trình, mất cơ hội đổi việc ngay."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Mùa thuế thứ hai",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "tomTat": "Nước dâng ép chợ chia phiên và dời hàng lên cao. Ch180 cả ba hoàn tất kỳ thuế thứ hai sau khi cắt dãy sạp chân kè."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Người đứng tên hộ",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "tomTat": "Xử lý chủ hàng gửi tên người khác để vay chỗ và tranh tiền mất. Ch210 có lối cho người làm thuê đòi tiền công trực tiếp, chợ phải tự bảo chứng một mùa."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Sổ đưa lên phủ",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "tomTat": "Hồ sơ bến lên phủ. Ch240 Vân nhận trách nhiệm về một mục chính tay anh kê và đưa bằng chứng riêng thay cho chữ ký chung của nhà."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Khoản tiền phải giữ lại",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "tomTat": "Nhạn mua nguồn cung bằng khoản trả trước có giới hạn, chống buộc quầy vay buộc bán. Ch270 có hàng đều, tiền vốn cá nhân phải tiếp tục gối đầu."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Mùa thuế thứ ba",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "tomTat": "Thu hẹp mái để đủ sức trả phí và giữ được đường đi. Ch300 nộp kỳ thứ ba, mở quyền chia và định giá; không tự động chuyển quyền về Nhạn."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Giá của hai chữ ký",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "tomTat": "Hai em cùng thương lượng với Vân về quyền ký phần mái và tiền dành cho Hạnh. Ch330 chốt giá mua mỗi phần, hoãn khoản của Vân vì vụ án."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Phán ở cửa phủ",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "tomTat": "Người bị thu sai có quyền đòi hoàn; Vân mất chức và nhận án lưu đày qua xét xử. Ch360 ghi rõ phần tài sản của anh dùng thực hiện nghĩa vụ án."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Dỡ mái lớn",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "tomTat": "Bán dãy hàng và nhận phần mái đủ nhỏ để vận hành bằng công thực có. Ch390 trả xong phần của Khuê và lập nơi nhận chiếc cân chuẩn ngoài trấn."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Chiếc cân đi xa",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "tomTat": "Ch391–420 bàn giao chợ nhỏ, thanh toán nghĩa vụ án và tách vốn đoàn hàng khỏi tiền chợ. Ch420 Nhạn giữ chợ nhỏ, Khuê tự chọn đi xa với vốn đoàn riêng, phần Vân dùng trả nghĩa vụ án; chiếc cân chuẩn tới nơi anh lưu đày, không có chiếu ân xóa hậu quả."
+    }
+  ],
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Mùa thuế thứ nhất",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Cái sạp phải tháo",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Ba mùa trên một tờ giấy",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Đĩa mắm ở ngoài hiên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Bậc của người nhuộm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Khoảng nước giữa hai chuyến",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Bốn quan còn lại",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Tên người ở dưới dấu son",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Một lối đủ cho hai tay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Cái khuôn có dấu tay",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Qua miệng hòm",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
