@@ -2084,7 +2084,43 @@ export const STORY_INFO = {
         "arc": "arc-10"
       }
     ]
-  }
+  },
+    "tap11": {
+      "id": "tap-11",
+      "tenTap": "Tập 11 · Lời hẹn của Tần",
+      "cacChuong": [
+        {
+          "id": "chuong-301",
+          "soChuong": 301,
+          "tieuDe": "Mở ở đầu còn lành",
+          "arc": "arc-11"
+        },
+        {
+          "id": "chuong-302",
+          "soChuong": 302,
+          "tieuDe": "Cái nhìn từ mái sân",
+          "arc": "arc-11"
+        },
+        {
+          "id": "chuong-303",
+          "soChuong": 303,
+          "tieuDe": "Tay nào được phép nhấc",
+          "arc": "arc-11"
+        },
+        {
+          "id": "chuong-304",
+          "soChuong": 304,
+          "tieuDe": "Lời hẹn trong tầm tiếng",
+          "arc": "arc-11"
+        },
+        {
+          "id": "chuong-305",
+          "soChuong": 305,
+          "tieuDe": "Gọi qua một người",
+          "arc": "arc-11"
+        }
+      ]
+    }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
@@ -2101,3 +2137,4 @@ STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
