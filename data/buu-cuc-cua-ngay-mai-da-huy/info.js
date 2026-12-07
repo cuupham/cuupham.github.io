@@ -1210,6 +1210,36 @@ export const STORY_INFO = {
         "soChuong": 160,
         "tieuDe": "Ghế trống không giữ được một lượt",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Vệt ướt tới mũi chân",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Không ai được nghỉ thay",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Khoảng bọc áo chưa chạm nước",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Chiếc giày ở cạnh ghế",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Một chỗ đứng cần được trả",
+        "arc": "arc-06"
       }
     ]
   }
