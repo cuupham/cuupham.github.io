@@ -2642,6 +2642,132 @@ export const STORY_INFO = {
         "arc": "arc-13"
       }
     ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Cửa mở về ngày mai",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Phần bà muốn nghe",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Qua một bề chăn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Sau tiếng đáp",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Đủ cho hai bà cháu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Giọng của người gửi lời",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Một chỗ khác bên mái",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Khoảng tay bên cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Đặt sức xuống trước",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Giữa hai ghế",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Người đầu tiên ra khỏi gian",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Cái ghế còn dành để về",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Một mặt ghế, hai đầu cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Chỗ đặt xuống ở bậc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Câu đợi của người vợ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Một chỗ để hỏi tin",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-406",
+        "soChuong": 406,
+        "tieuDe": "Đọc nốt ở ghế này",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-407",
+        "soChuong": 407,
+        "tieuDe": "Tay cha đặt xuống",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-408",
+        "soChuong": 408,
+        "tieuDe": "Một người nghe ở gian",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-409",
+        "soChuong": 409,
+        "tieuDe": "Tới phần trong cổng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-410",
+        "soChuong": 410,
+        "tieuDe": "Phần tay để lại",
+        "arc": "arc-14"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -2662,3 +2788,4 @@ STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
