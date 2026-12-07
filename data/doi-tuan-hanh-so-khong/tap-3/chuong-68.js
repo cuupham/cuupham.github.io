@@ -11,3 +11,18 @@ export const CHUONG = {
     "Trên đường trọ, Dực hỏi sao phải biết đường người ngoài sân. Yên chỉ tờ luật cậu đang cầm, đáp mình muốn quyết định bằng điều đã đọc, khỏi tới lúc ấy tưởng chỉ có một cánh cổng trước mặt. Cậu gấp bản đồ, chưa biết ngày nào những nét ngoài rìa sẽ đòi họ chọn điều gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực gấp bản đồ sân trên đường về trọ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

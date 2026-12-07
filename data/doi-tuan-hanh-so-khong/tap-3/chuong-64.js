@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đêm, Dực gửi hai lá thư cùng gói cước đã góp, để Yên tự niêm phần riêng. Ngoài cửa có đội mới tới hỏi đường, cậu chỉ bản đồ rồi quay vào ăn. Thành còn hơn hai tuần trước khai mạc, đủ cho một ngày nghỉ có tin nhà và không cần một cú đòn nào để chứng minh họ đang tiến tới giải."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực gửi thư nhà, Yên tự niêm phần riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
