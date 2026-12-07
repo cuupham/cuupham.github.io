@@ -8,7 +8,7 @@ export const CHUONG = {
     "Cha nói khi Vân đã thôi nhìn bàn tay ông chống ghế. Cô giật mình vì giọng ông bình thường, gần như đang tiếp nối một câu cô không nghe thấy. Cô muốn đáp không ngay. Hai ngón giữ hộp của cô đang bấu sâu vào vải quần.",
     "“Con có sợ rơi. Lúc bố phải chống ghế, con cũng sợ mình đẩy hộp sang đúng lúc bố cần tay chống.”",
     "“Bố nghe được câu sau.”",
-    "Ông nhìn thẳng cái nắp. Từ góc cô, nó hơi nghiêng về phía đầu gối mình, nhưng vẫn khép. Khi ông thử đỡ hụt lúc nãy, cả hai đều chưa chạm vào tay nhau. Vân biết thế mà vẫn thấy như mình đã giật vật khỏi ông lần nữa. Cô nhớ một cái hộp ở nhà bị chính tay mình kéo đi rất nhanh. Hình ảnh ấy đến bất chợt rồi qua, để lại cảm giác xấu hổ ở bàn tay đang làm việc hôm nay.",
+    "Ông nhìn thẳng cái nắp. Từ góc cô, nó hơi nghiêng về phía đầu gối mình, nhưng vẫn khép. Khi ông thử đỡ hụt lúc nãy, cả hai đều chưa chạm vào tay nhau. Vân biết thế mà vẫn thấy xấu hổ vì mình đã hỏi về lúc được rảnh tay trước cả lúc hỏi cha muốn đặt hộp ở đâu. Cô nhớ lúc sáng đã nhìn thấy ông tự cầm hộp. Bây giờ tay ông còn phải dùng để giữ người trên ghế.",
     "“Bố muốn con nói sớm hơn chỗ con sợ à?”",
     "“Bố muốn biết con đang hỏi tay bố hay đang quyết rồi.”",
     "Cô ngồi nghĩ một lát. Hồi nãy cô hỏi bố đỡ để con làm gì, sau đó đã có cả một hình dung về việc mình rảnh tay. Khi cha nói chờ, cô dừng hộp. Phần ấy làm được. Trước chữ chờ, cô đã để ông tự xoay tới một cái hộp còn cách tay, trong khi hai người vẫn chưa tìm được chỗ đặt cho vừa.",
