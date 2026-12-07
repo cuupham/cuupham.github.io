@@ -1842,7 +1842,133 @@ export const STORY_INFO = {
         "arc": "arc-09"
       }
     ]
-  }
+  },
+    "tap10": {
+      "id": "tap-10",
+      "tenTap": "Tập 10 · Chi phí một chỗ ngồi",
+      "cacChuong": [
+        {
+          "id": "chuong-271",
+          "soChuong": 271,
+          "tieuDe": "Trước tiếng xe đồ",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-272",
+          "soChuong": 272,
+          "tieuDe": "Khi sổ đã sang tay",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-273",
+          "soChuong": 273,
+          "tieuDe": "Khoảng giữa hai lần bán",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-274",
+          "soChuong": 274,
+          "tieuDe": "Dòng tiền có ngày dừng",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-275",
+          "soChuong": 275,
+          "tieuDe": "Việc bắt đầu sau ca",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-276",
+          "soChuong": 276,
+          "tieuDe": "Nửa giờ ở đầu kia",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-277",
+          "soChuong": 277,
+          "tieuDe": "Dây chờ ở ngoài sân",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-278",
+          "soChuong": 278,
+          "tieuDe": "Tiền đặt dưới đáy hộp",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-279",
+          "soChuong": 279,
+          "tieuDe": "Phần có thể hẹn trước",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-280",
+          "soChuong": 280,
+          "tieuDe": "Khoản đưa tới tận quầy",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-281",
+          "soChuong": 281,
+          "tieuDe": "Trước khi tháo găng",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-282",
+          "soChuong": 282,
+          "tieuDe": "Nước ở khúc quẹo",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-283",
+          "soChuong": 283,
+          "tieuDe": "Một đoạn lời giao",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-284",
+          "soChuong": 284,
+          "tieuDe": "Chuyến sớm qua rãnh",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-285",
+          "soChuong": 285,
+          "tieuDe": "Tiền chiều đến",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-286",
+          "soChuong": 286,
+          "tieuDe": "Buổi ghế đã qua",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-287",
+          "soChuong": 287,
+          "tieuDe": "Mặt sau của số chép",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-288",
+          "soChuong": 288,
+          "tieuDe": "Chỗ ngồi gần đường về",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-289",
+          "soChuong": 289,
+          "tieuDe": "Mỗi người giữ một phần giờ",
+          "arc": "arc-10"
+        },
+        {
+          "id": "chuong-290",
+          "soChuong": 290,
+          "tieuDe": "Đủ cho lần hỏi sau",
+          "arc": "arc-10"
+        }
+      ]
+    }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
@@ -1852,3 +1978,4 @@ STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
