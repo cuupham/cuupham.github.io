@@ -187,9 +187,13 @@ if (hasChapterContent) {
   ] });
   if (art && art.sauDoan === 0) bodyEl.append(taoMinhHoa(art));
   for (const [index, doan] of chuongData.noiDung.entries()) {
-    const p = document.createElement('p');
-    if (highlight) appendHighlightedText(p, doan, highlight(doan));
-    else p.textContent = doan;
+    // Đoạn mở đầu bằng "## " là tiêu đề phụ trong chương (tên mục/địa danh),
+    // hiển thị in đậm đứng riêng như trang đọc light novel mẫu.
+    const laTieuDePhu = doan.startsWith('## ');
+    const noiDungDoan = laTieuDePhu ? doan.slice(3) : doan;
+    const p = document.createElement(laTieuDePhu ? 'h2' : 'p');
+    if (highlight) appendHighlightedText(p, noiDungDoan, highlight(noiDungDoan));
+    else p.textContent = noiDungDoan;
     bodyEl.append(p);
     if (art && art.sauDoan === index + 1) bodyEl.append(taoMinhHoa(art));
   }
