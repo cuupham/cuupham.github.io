@@ -2766,26 +2766,86 @@ export const STORY_INFO = {
         "soChuong": 410,
         "tieuDe": "Phần tay để lại",
         "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Chiếc giày không cần xỏ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Chị anh đứng ngoài cổng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Phần đường bên kia cánh",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Chăn đi theo bà",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Đợi nhau ở chỗ khô",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Chỗ chị có thể quỳ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Hai người rời gian",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Dòng có người ký",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Đêm để nguyên tên anh",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Ngày ghi dưới ngày cũ",
+        "arc": "arc-14"
       }
     ]
   }
 };
-STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap1.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap1.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
 
-STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap14.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap14.trangThai = TRANG_THAI.HOAN_THANH;
