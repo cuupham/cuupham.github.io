@@ -12,3 +12,18 @@ export const CHUONG = {
     "Tối, chủ hàng đặt bát canh trước chỗ đội ăn rồi về tính thiệt hại. Dực nhận mà vẫn thấy buồn. Một đoàn đủ người có thể mang theo khoản mất thật; lá cờ cậu giữ không cần xóa phần ấy mới đáng được giặt sạch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ hàng đặt bát canh trước chỗ đội ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

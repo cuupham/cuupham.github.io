@@ -11,3 +11,18 @@ export const CHUONG = {
     "Đến cuối ngày, họ qua ba ô một lần mà không mất dấu. Bền ghi bài nền, chưa xác nhận Dệt Nhịp. Yên cười rất nhanh rồi gọi thu dụng cụ trước lúc trời đổi. Dực nhặt đồng hồ cát, lần đầu thấy việc mình đang chờ không phải lực mạnh hơn mà là một cái gật chưa được quyền đoán hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực nhặt đồng hồ cát sau buổi tập cửa sổ hành động.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
