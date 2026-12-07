@@ -1396,6 +1396,36 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Phần chưa hỏi có một người giữ lại",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Người đi vào từ phía bảng trường",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Chỗ nối không nằm dưới dốc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Một câu hỏi được gấp kín",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Địa chỉ được nói bằng giọng thấp",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Người ở lại không bị mang theo",
+        "arc": "arc-07"
       }
     ]
   }
