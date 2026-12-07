@@ -116,12 +116,12 @@
   display: block;
 }
 @media (max-width: 47.99rem) {
-  /* 6.94rem: the 2:3 cover must match the mobile body height exactly —
-     title (2 lines) + genre + 2-line synopsis + facts at 14px = 166.6px,
-     so 111.04px x 1.5 = 166.6px. catalog.spec.js asserts
+  /* 7.19rem: the 2:3 cover must match the mobile body height exactly —
+     title (2 lines) + genre chip + 2-line synopsis + facts at 14px = 172.6px,
+     so 115.04px x 1.5 = 172.6px. catalog.spec.js asserts
      cover.bottom == facts.bottom within 1px; 6rem left the facts 22.6px
      below the cover once the synopsis shows on mobile (L1-P1-10). */
-  .story-card { grid-template-columns: 6.94rem minmax(0, 1fr); gap: 1rem; }
+  .story-card { grid-template-columns: 7.19rem minmax(0, 1fr); gap: 1rem; }
 }
 /* Bìa riêng theo id truyện: mỗi truyện chỉ gán 3 biến màu (token đã có ở
    base.css); gradient navy → pastel + pattern chấm render chung ở .story-cover. */
@@ -210,7 +210,29 @@
   font-size: 3rem;
 }
 .story-card-cover .story-cover > span { border: 1px solid #ffffff66; padding: .15em .3em; }
-.genre-chip { color: var(--muted); font-size: var(--font-sm); line-height: 1.4; }
+/* Thể loại thành chip có viền + màu: tông màu tính từ tên thể loại
+   (genre-tone.js), nên truyện mới tự có màu mà không cần sửa tay.
+   Nền/chữ/viền pha từ cùng một hue nên sáng/tối đều đọc được, và nền
+   khác nền badge trạng thái (catalog.spec.js kiểm tra điều này). */
+.genre-chip {
+  --genre-hue: #0f766e;
+  display: inline-flex;
+  width: fit-content;
+  padding: .125rem .5rem;
+  border: 1px solid color-mix(in srgb, var(--genre-hue) 55%, transparent);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--genre-hue) 14%, var(--surface));
+  color: color-mix(in srgb, var(--genre-hue) 60%, var(--ink));
+  font-size: var(--font-sm);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.genre-chip--tone-0 { --genre-hue: #be123c; }
+.genre-chip--tone-1 { --genre-hue: #0f766e; }
+.genre-chip--tone-2 { --genre-hue: #0369a1; }
+.genre-chip--tone-3 { --genre-hue: #b45309; }
+.genre-chip--tone-4 { --genre-hue: #4d7c0f; }
+.genre-chip--tone-5 { --genre-hue: #a21caf; }
 .story-card-facts { margin-top: auto; display: grid; gap: .125rem; }
 .story-meta { margin: 0; color: var(--ink); font-size: var(--font-sm); }
 .story-card-facts .release-date { font-size: var(--font-sm); }
