@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Thu nghe tiếng chân ghế cọ nền ba lần trước khi người cùng ca gọi chị. Họ đang thử để ghế gần cửa trong, nơi người tới có thể ngồi quay mặt vào bàn khi xin nghe giấy của mình.",
     "Chị đứng dậy bằng tay phải, đi qua khoảng đã được dọn từ đầu buổi. Người cùng ca kéo ghế ra một chút. Ở thế ấy người ngồi sát bàn, nhưng người đẩy đồ vào sẽ mất chỗ quay.",
-    "“Em ngồi thử đi,” người cùng ca nói. “Chị nghe ở phía này.”",
+    "“Em ngồi thử đi. Chị nghe ở phía này.” Thu nói.",
     "“Mốc này, số đầu gọi này,” người cùng ca đọc khi ngồi thử, cầm mẩu chỉ có giờ và giả làm người tới hỏi. Thu đứng ngoài cửa, nghe được cả hai; chị gõ vào vách để người kia biết mình đã nghe tới đâu.",
     "Họ đổi hướng ghế. Giọng đọc bớt vọng ra sân, nhưng lúc đứng dậy người ngồi phải chống ngay vào mép bàn. Thu thử bằng tay phải và thấy lòng bàn tay chạm chỗ có tờ chờ giao.",
     "Người giữ cửa đang đưa xe đồ qua. Chị cùng ca hỏi lúc nào xe phải đi qua đoạn này, và bao lâu phía vách mới trống.",
