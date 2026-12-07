@@ -2214,7 +2214,133 @@ export const STORY_INFO = {
         "arc": "arc-11"
       }
     ]
-  }
+  },
+    "tap12": {
+      "id": "tap-12",
+      "tenTap": "Tập 12 · Sổ đứng ngoài xưởng",
+      "cacChuong": [
+        {
+          "id": "chuong-331",
+          "soChuong": 331,
+          "tieuDe": "Buổi mở bìa",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-332",
+          "soChuong": 332,
+          "tieuDe": "Qua vách gỗ",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-333",
+          "soChuong": 333,
+          "tieuDe": "Một câu còn dùng được",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-334",
+          "soChuong": 334,
+          "tieuDe": "Người đứng lấy chìa",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-335",
+          "soChuong": 335,
+          "tieuDe": "Chỗ con nước rút",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-336",
+          "soChuong": 336,
+          "tieuDe": "Sau giá báo",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-337",
+          "soChuong": 337,
+          "tieuDe": "Tiền đi và tiền về",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-338",
+          "soChuong": 338,
+          "tieuDe": "Gọi vào buổi khác",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-339",
+          "soChuong": 339,
+          "tieuDe": "Bên mép bản sao",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-340",
+          "soChuong": 340,
+          "tieuDe": "Hai đường đến",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-341",
+          "soChuong": 341,
+          "tieuDe": "Đoạn dây giao lại",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-342",
+          "soChuong": 342,
+          "tieuDe": "Dòng người ngoài có thể đoán",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-343",
+          "soChuong": 343,
+          "tieuDe": "Một buổi có người trả",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-344",
+          "soChuong": 344,
+          "tieuDe": "Câu giao có chỗ ngắt",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-345",
+          "soChuong": 345,
+          "tieuDe": "Một bến khác giờ",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-346",
+          "soChuong": 346,
+          "tieuDe": "Giá ở đầu bên kia",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-347",
+          "soChuong": 347,
+          "tieuDe": "Tên trên giờ nhận",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-348",
+          "soChuong": 348,
+          "tieuDe": "Khi máy đổ lần thứ hai",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-349",
+          "soChuong": 349,
+          "tieuDe": "Phần đọc thành tiếng",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-350",
+          "soChuong": 350,
+          "tieuDe": "Trước giờ khóa giá",
+          "arc": "arc-12"
+        }
+      ]
+    }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
@@ -2226,3 +2352,4 @@ STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
