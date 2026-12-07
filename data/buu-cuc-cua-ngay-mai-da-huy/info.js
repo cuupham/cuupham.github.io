@@ -1396,6 +1396,126 @@ export const STORY_INFO = {
         "soChuong": 190,
         "tieuDe": "Phần chưa hỏi có một người giữ lại",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-191",
+        "soChuong": 191,
+        "tieuDe": "Người đi vào từ phía bảng trường",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-192",
+        "soChuong": 192,
+        "tieuDe": "Chỗ nối không nằm dưới dốc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-193",
+        "soChuong": 193,
+        "tieuDe": "Một câu hỏi được gấp kín",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-194",
+        "soChuong": 194,
+        "tieuDe": "Địa chỉ được nói bằng giọng thấp",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-195",
+        "soChuong": 195,
+        "tieuDe": "Người ở lại không bị mang theo",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-196",
+        "soChuong": 196,
+        "tieuDe": "Qua cánh cổng có lá dồn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-197",
+        "soChuong": 197,
+        "tieuDe": "Tờ giấy đi tới một bàn tay",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-198",
+        "soChuong": 198,
+        "tieuDe": "Khoảng chờ ở đầu quầy",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-199",
+        "soChuong": 199,
+        "tieuDe": "Chỗ khô có chiều rộng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-200",
+        "soChuong": 200,
+        "tieuDe": "Đầu dây hỏi lại tên mẹ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-201",
+        "soChuong": 201,
+        "tieuDe": "Không nhờ ai gật đầu thay mẹ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-202",
+        "soChuong": 202,
+        "tieuDe": "Mảnh bìa dành cho chuyến về",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-203",
+        "soChuong": 203,
+        "tieuDe": "Nước hắt qua mép bìa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-204",
+        "soChuong": 204,
+        "tieuDe": "Cánh cổng khép thêm một khoảng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-205",
+        "soChuong": 205,
+        "tieuDe": "Tin được gọi tới cửa phòng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-206",
+        "soChuong": 206,
+        "tieuDe": "Lời con được đọc cạnh đầu gối",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-207",
+        "soChuong": 207,
+        "tieuDe": "Một điều được kể lại có chủ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-208",
+        "soChuong": 208,
+        "tieuDe": "Lời chưa tới mẹ vẫn được giữ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-209",
+        "soChuong": 209,
+        "tieuDe": "Nét đường chỉ đủ cho một chuyến giấy",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-210",
+        "soChuong": 210,
+        "tieuDe": "Hai người nhận được phần trả lời của mình",
+        "arc": "arc-07"
       }
     ]
   }
