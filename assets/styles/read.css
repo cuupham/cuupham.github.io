@@ -235,7 +235,8 @@ html, body { background: var(--reader-bg) !important; }
 }
 
 /* Link về mục lục trong trang trống */
-.reader-back { display: inline-flex; align-items: center; min-height: var(--touch); margin-bottom: var(--space-3); padding-block: .4375rem; font-weight: 600; text-underline-offset: .25em; }
+.reader-back { display: inline-flex; align-items: center; min-height: var(--touch); margin-bottom: var(--space-3); padding: .4375rem var(--space-2); border: 1px solid var(--line); border-radius: var(--control-radius); background: var(--surface); font-family: var(--font); font-size: .9375rem; font-weight: 700; text-decoration: none; }
+.reader-back:hover { background: var(--quiet-hover); }
 
 .toc-head { margin-bottom: var(--space-2); }
 .reader-back { color: var(--reader-ink); }
