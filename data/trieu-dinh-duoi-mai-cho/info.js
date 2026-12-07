@@ -768,7 +768,134 @@ export const STORY_INFO = {
         "arc": "arc-03"
       }
     ]
-  }
+  },
+    "tap4": {
+      "id": "tap-4",
+      "tenTap": "Tập 4 · Chỗ trên thuyền",
+      "cacChuong": [
+        {
+          "id": "chuong-91",
+          "soChuong": 91,
+          "tieuDe": "Dấu chân trên bờ tre",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-92",
+          "soChuong": 92,
+          "tieuDe": "Thuyền qua trước mũi",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-93",
+          "soChuong": 93,
+          "tieuDe": "Mảnh chiếu trên sỏi",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-94",
+          "soChuong": 94,
+          "tieuDe": "Bữa giã đậu",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-95",
+          "soChuong": 95,
+          "tieuDe": "Giá một bát đậu",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-96",
+          "soChuong": 96,
+          "tieuDe": "Tiếng phên dựng",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-97",
+          "soChuong": 97,
+          "tieuDe": "Buổi cửa cao thiếu tay",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-98",
+          "soChuong": 98,
+          "tieuDe": "Bánh kê trên lá",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-99",
+          "soChuong": 99,
+          "tieuDe": "Chỗ của hai chiếc rổ",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-100",
+          "soChuong": 100,
+          "tieuDe": "Ghế trước và ghế sau",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-101",
+          "soChuong": 101,
+          "tieuDe": "Buộc ở chỗ nhìn thấy",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-102",
+          "soChuong": 102,
+          "tieuDe": "Cây nằm ngoài cửa",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-103",
+          "soChuong": 103,
+          "tieuDe": "Sợi rơm ở quai",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-104",
+          "soChuong": 104,
+          "tieuDe": "Giờ thu hũ",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-105",
+          "soChuong": 105,
+          "tieuDe": "Lúc mũi còn dạt",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-106",
+          "soChuong": 106,
+          "tieuDe": "Lá lót đã cắt",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-107",
+          "soChuong": 107,
+          "tieuDe": "Tờ gửi ngược dòng",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-108",
+          "soChuong": 108,
+          "tieuDe": "Túi tấm của mình",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-109",
+          "soChuong": 109,
+          "tieuDe": "Khoảng đất trước mưa",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-110",
+          "soChuong": 110,
+          "tieuDe": "Đồng giữ chỗ",
+          "arc": "arc-04"
+        }
+      ]
+    }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
