@@ -1802,6 +1802,36 @@ export const STORY_INFO = {
         "soChuong": 255,
         "tieuDe": "Một lời thôi tính đường",
         "arc": "arc-09"
+      },
+      {
+        "id": "chuong-256",
+        "soChuong": 256,
+        "tieuDe": "Phần tờ giấy còn ở đây",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-257",
+        "soChuong": 257,
+        "tieuDe": "Khoảng dừng của tiếng gọi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-258",
+        "soChuong": 258,
+        "tieuDe": "Đường kéo của một mép chăn",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-259",
+        "soChuong": 259,
+        "tieuDe": "Lúc sức đỡ chưa tới",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-260",
+        "soChuong": 260,
+        "tieuDe": "Chỗ cho câu khó nghe",
+        "arc": "arc-09"
       }
     ]
   }
