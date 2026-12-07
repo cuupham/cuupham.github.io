@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, họ xem một trận của bảng khác kết thúc bằng rút vì vai đau. Khán giả hụt hẫng, đồng đội người rút vẫn thu đồ đầy đủ. Dực nhìn Yên, thấy bạn ghi điều khoản vào sổ thêm lần nữa. Ngày thi đầu đã bắt đầu bằng quyền được dừng trước khi họ cần dùng nó cho một quyết định lớn hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực chạm lá thư gấp trong áo trước khi vào sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
