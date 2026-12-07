@@ -1146,6 +1146,132 @@ export const STORY_INFO = {
         "arc": "arc-05"
       }
     ]
+  },
+  "tap6": {
+    "id": "tap-6",
+    "tenTap": "Tập 6 · Những người muốn ở lại",
+    "cacChuong": [
+      {
+        "id": "chuong-151",
+        "soChuong": 151,
+        "tieuDe": "Người đứng dậy không dẫn một đoàn",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-152",
+        "soChuong": 152,
+        "tieuDe": "Chỗ nghỉ có một phía nhìn được",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-153",
+        "soChuong": 153,
+        "tieuDe": "Phần đường cô không nhận",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-154",
+        "soChuong": 154,
+        "tieuDe": "Một bàn tay trả trước khi mỏi",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-155",
+        "soChuong": 155,
+        "tieuDe": "Của cải không nằm trên sơ đồ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-156",
+        "soChuong": 156,
+        "tieuDe": "Bàn tay chưa rửa",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-157",
+        "soChuong": 157,
+        "tieuDe": "Sức nặng ở người nhận",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-158",
+        "soChuong": 158,
+        "tieuDe": "Nước không phải để uống",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-159",
+        "soChuong": 159,
+        "tieuDe": "Người ngồi cạnh cửa không ngủ",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-160",
+        "soChuong": 160,
+        "tieuDe": "Ghế trống không giữ được một lượt",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-161",
+        "soChuong": 161,
+        "tieuDe": "Vệt ướt tới mũi chân",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-162",
+        "soChuong": 162,
+        "tieuDe": "Không ai được nghỉ thay",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-163",
+        "soChuong": 163,
+        "tieuDe": "Khoảng bọc áo chưa chạm nước",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-164",
+        "soChuong": 164,
+        "tieuDe": "Chiếc giày ở cạnh ghế",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-165",
+        "soChuong": 165,
+        "tieuDe": "Một chỗ đứng cần được trả",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Một cạnh bàn phải khép",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Bốn chân không đi cùng một nét",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Người hỏi ở đầu bàn còn mở",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Cánh tay mỏi bên người bà",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Chỗ ngồi lấy bằng một cạnh bàn",
+        "arc": "arc-06"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1154,3 +1280,4 @@ STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
