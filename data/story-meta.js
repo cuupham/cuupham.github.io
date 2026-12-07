@@ -4,7 +4,7 @@
 // data/<id>/info.js; check-site asserts these counts equal the info.js
 // chapter-list lengths, so a new chapter without a rebuild fails loudly.
 export const STORY_CHAPTERS = {
-  "benh-an-cua-nhung-nguoi-khoe-manh": 130,
+  "benh-an-cua-nhung-nguoi-khoe-manh": 150,
   "buu-cuc-cua-ngay-mai-da-huy": 420,
   "bao-tang-nhung-vat-chua-tung-co": 420,
   "lang-khong-duoc-goi-ten-nguoi-chet": 420,
