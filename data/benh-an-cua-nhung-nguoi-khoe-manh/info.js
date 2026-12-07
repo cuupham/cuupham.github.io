@@ -354,5 +354,132 @@ export const STORY_INFO = {
         "arc": "arc-01"
       }
     ]
-  }
+  },
+    "tap2": {
+      "id": "tap-2",
+      "tenTap": "Tập 2 · Bên kia đê",
+      "cacChuong": [
+        {
+          "id": "chuong-31",
+          "soChuong": 31,
+          "tieuDe": "Mặt sau tờ mời",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-32",
+          "soChuong": 32,
+          "tieuDe": "Đường ở phía thấp",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-33",
+          "soChuong": 33,
+          "tieuDe": "Chỗ ngồi đầu xe",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-34",
+          "soChuong": 34,
+          "tieuDe": "Mép bê tông",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-35",
+          "soChuong": 35,
+          "tieuDe": "Đứng phía ngoài dây",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-36",
+          "soChuong": 36,
+          "tieuDe": "Tờ kê dưới đáy hòm",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-37",
+          "soChuong": 37,
+          "tieuDe": "Bên mép vệt bánh",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-38",
+          "soChuong": 38,
+          "tieuDe": "Một giờ có người thay",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-39",
+          "soChuong": 39,
+          "tieuDe": "Ngồi đến lượt mình",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-40",
+          "soChuong": 40,
+          "tieuDe": "Nét chỉ tới chỗ khuất",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-41",
+          "soChuong": 41,
+          "tieuDe": "Hai tay rảnh",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-42",
+          "soChuong": 42,
+          "tieuDe": "Số dẫn ở mép rách",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-43",
+          "soChuong": 43,
+          "tieuDe": "Nước chảy qua hai lối",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-44",
+          "soChuong": 44,
+          "tieuDe": "Người chờ sửa cân",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-45",
+          "soChuong": 45,
+          "tieuDe": "Đứng cùng một phía",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-46",
+          "soChuong": 46,
+          "tieuDe": "Lượt hẹn riêng",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-47",
+          "soChuong": 47,
+          "tieuDe": "Từ phía miệng cống",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-48",
+          "soChuong": 48,
+          "tieuDe": "Gọi ở bên ngoài",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-49",
+          "soChuong": 49,
+          "tieuDe": "Khoảng vừa đủ một người",
+          "arc": "arc-02"
+        },
+        {
+          "id": "chuong-50",
+          "soChuong": 50,
+          "tieuDe": "Phía dưới con đường",
+          "arc": "arc-02"
+        }
+      ]
+    }
 };
+STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
