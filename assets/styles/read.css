@@ -1,6 +1,8 @@
 /* Khung chung dùng token base.css; nền đọc được chọn sớm trên html. */
 
-[data-reader] .site-header { position: relative; }
+[data-reader] .site-header { position: relative; background: var(--reader-bg); color: var(--reader-ink); padding-inline-end: var(--space-1); }
+[data-reader] .site-nav a { color: var(--reader-muted); }
+[data-reader] body { overflow-x: clip; }
 
 .reader { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 
@@ -21,8 +23,9 @@ html, body { background: var(--reader-bg) !important; }
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--surface);
-  border-bottom: 1px solid var(--line);
+  background: var(--reader-bg);
+  color: var(--reader-ink);
+  border-bottom: 1px solid color-mix(in srgb, var(--reader-ink) 16%, transparent);
 }
 .reader-bar-inner {
   display: flex;
@@ -55,8 +58,8 @@ html, body { background: var(--reader-bg) !important; }
   padding: 0 var(--space-1);
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
-  background: var(--surface);
-  color: var(--ink);
+  background: color-mix(in srgb, var(--reader-bg) 65%, var(--surface));
+  color: var(--reader-ink);
   font-weight: 700;
 }
 .reader-tool[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
