@@ -22,6 +22,11 @@ export const STORIES = [
   "theLoai": "Lịch sử giả tưởng VN",
   "tomTat": "Ở Đại Nham, thợ cân Đỗ Nhạn thừa kế mái chợ với điều kiện ba anh em cùng giữ nó qua ba mùa thuế. Anh cả muốn dâng chợ cho triều đình để đổi lấy chức, em út muốn có vốn lập đoàn hàng. Cứ mỗi lần làm ăn có lãi, Nhạn lại phải trả thêm nếu muốn mua phần của hai người.",
   "releasedAt": "2026-12-07",
+    bia: duongDanBia('trieu-dinh-duoi-mai-cho'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
