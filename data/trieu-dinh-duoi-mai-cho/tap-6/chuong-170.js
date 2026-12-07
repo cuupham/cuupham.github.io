@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Người bán đầu tiên xuống kè mang theo một đôi quang rỗng. Bà định lấy giỏ vẫn cất dưới mép ván, nhìn mảnh vải buộc ngang rồi gọi lên hỏi ai còn ở trong. Không có ai đáp từ phía sạp. Trên chỗ đá, Nhạn đã đứng với người thợ, đợi từng nhà tới nhận đồ.",
     "Bà chìa tay về phía giỏ, đủ tầm nếu chống một gối lên ván. Người thợ gọi bà đứng lại. Ông dùng một que cong kéo quai ra tới mép, Nhạn đón từ phần đá. Cái giỏ nhẹ, bên trong có một cái cữ bằng tre bà tưởng đã mang về hôm qua.",
-    "— Mai tôi lại kê thúng ở ngoài được chứ?",
+    "“Mai tôi lại kê thúng ở ngoài được chứ?”",
     "Nhạn mời bà nhìn chỗ chân trong từ nơi đang đứng. Từ ban sáng nước lên thêm và ăn hết vệt đất mà cành khô đã thử. Chị nói dãy phải ngừng nhận hàng, kể cả phía ngoài, cho tới lúc dỡ được phần chung. Bà nhìn mấy sạp bên cạnh, hỏi đã báo hết từng nhà chưa.",
     "Còn một người hay tới theo đường dưới. Nhạn nhờ Khuê ra đầu lối trước giờ ấy. Cậu đem lời đi, đến nơi đứng lùi hẳn để người gánh tự đi qua. Người đầu xuống hỏi có phải đóng một đồng để đi vòng lên không. Cậu chỉ lối vẫn qua và nơi hỏi ở đầu bàn, rồi nói rõ hàng dưới dãy đã thu hết.",
     "Vân đem tờ ranh theo sổ ra cho người coi thu đọc chỗ chỉ lối, xong đặt về nơi tra. Anh hỏi người tập việc có thể đứng trong cửa như hôm trước, tránh cho người tìm sạp dừng ở ghế. Một người muốn tìm hàng chõ được chỉ đúng buổi và nơi mua món đặt.",

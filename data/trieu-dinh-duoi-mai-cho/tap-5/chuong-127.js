@@ -6,10 +6,10 @@ export const CHUONG = {
   "noiDung": [
     "Người giữ sổ tìm được số bó ở một cột giao cất, dưới dòng chỉ mấy thứ đã mang từ kho ra. Ông đợi Sử tới rồi mới mở lại. Vân đứng ở đầu bàn, để chỗ giữa cho người thứ ba nhìn tờ giấy khi ông chỉ.",
     "Tên người giao trong cột thuộc về một người từng giữ xe ở kho. Người giữ sổ biết ông ấy còn ngồi đan dây ở đầu dốc vào buổi chợ. Ông đọc cho hai người số bó và dòng nhận về cất, rồi ghi ngày họ cùng nghe.",
-    "— Nếu tìm người ấy, hỏi ông nhớ việc nào của mình trước. Đừng cho ông ấy đoán chữ cùng mình.",
+    "“Nếu tìm người ấy, hỏi ông nhớ việc nào của mình trước. Đừng cho ông ấy đoán chữ cùng mình.”",
     "Sử chép câu chỉ chỗ cất vào tờ riêng. Vân đem một mẩu giấy trắng thay cho bản son và tờ xén. Anh hẹn với người giữ sổ sẽ đem câu đã nghe về để ông biết nguồn, còn ông ấy có đến xem trực tiếp thì dành buổi khác.",
     "Người từng giữ xe quấn dây quanh chân ghế. Khi Vân hỏi công việc hồi ở kho, ông giơ đoạn dây vừa nối lên và chỉ cách buộc hàng trên xe, một mối nằm dưới để tới lúc dỡ không phải rút cả vòng.",
-    "— Hồi đưa đá xuống bến, bác thường giao cho ai nhận?",
+    "“Hồi đưa đá xuống bến, bác thường giao cho ai nhận?”",
     "Ông bảo người đưa xe giao cho người đứng ở đầu lối, người ấy đếm theo chuyến. Có buổi ông phải đứng chờ một vòng nữa mới được kéo xe về. Hỏi bậc nào thì ông lắc đầu, từ xe nhìn xuống chỉ thấy vai người khuân.",
     "Vân hỏi đã bao giờ ông đưa biên góp cho người khiêng hay nhận tiền của người lên bậc. Ông lấy chân giữ đầu ghế đang xê. Ông từng nhận công để chở và sau đó đưa lại tờ ghi xe cho kho. Lần chở nào lấy tiền của ai thì phải hỏi người thuê.",
     "Sử đọc lại mấy câu ông vừa kể. Đến chữ đầu lối, ông giữ xe chen lời, nói mình có thể chỉ đúng chỗ đã trả xe vào hôm nắng, còn sau mưa họ xuống ở lối khác. Vân sửa câu cho đủ hai lời ấy.",

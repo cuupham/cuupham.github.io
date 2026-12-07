@@ -7,7 +7,7 @@ export const CHUONG = {
     "Khi Vân ra cửa, Hạnh đang gỡ que cho khách mua mắm. Bà chỉ nghiêng người đủ để lọt một chiếc chén. Anh đi qua ngõ với tờ đối ở tay, mẩu đường kẻ trong áo. Trên đường cao, người chia tập đã mang ghế ra gần cửa kho để đón người tới nghe giao giấy.",
     "Vân dừng trên chỗ nhìn được cả hai mái. Ở đầu bàn dưới chợ, Sử đặt bản riêng xuống, mở về phía người giữ sổ. Người em đã đem biên lên, giữ nó bằng hai ngón. Phía kho có một người đàn bà ôm thước, đứng chờ bên cạnh ghế. Người chia tập trông thấy anh thì nhấc tay.",
     "Anh bước tới đủ gần để nghe ông nói sắp tháo dây. Cái ghế thấp đã kê đúng phía nhận sáng anh từng thử. Anh rút mẩu đường kẻ, đưa ngón miết chỗ gấp một lần rồi cất lại.",
-    "— Bác giao tập cho người đang đợi. Tôi xuống đứng tên lời giải trình ở đầu bàn.",
+    "“Bác giao tập cho người đang đợi. Tôi xuống đứng tên lời giải trình ở đầu bàn.”",
     "Người chia tập nhìn xuống mái, hỏi anh đã tính cả hai buổi đầu chưa. Vân đáp đã tính. Ông mời người đàn bà vào, bảo đặt thước lên bàn. Vân nghe tiếng gỗ chạm mặt ván trước khi quay đi. Qua ngạch cửa còn thấy bà rút ghế vào, vừa tầm ngồi để nhận tờ đầu.",
     "Khi anh tới đầu bàn, người coi thu đưa bút và chỉ chỗ có thể bắt đầu. Vân mở dây. Anh nói mình chịu lời giải trình dưới tên Đỗ Vân, rồi viết tên ở chỗ Sử đã để lại. Người coi thu đợi mực ăn giấy mới mời anh đọc cho những người đã đứng yên nghe.",
     "Anh đọc khoản phiên theo sổ và phần lối để chung trong tờ đã có dấu. Qua bậc phía dưới hiện không có khoản bậc thứ ba được giao thu. Tiền đã thuận cho một tay đỡ hàng theo từng lượt đứng ở phần công. Anh đọc tiếp hai món đã trả, chỉ ai giữ biên và chỗ có lời về lần trả.",

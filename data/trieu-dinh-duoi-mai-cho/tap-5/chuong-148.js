@@ -8,7 +8,7 @@ export const CHUONG = {
     "Họ cầm biên trên tay khi Vân ra gọi, mỗi người lật sẵn mặt có câu trả. Người em có dòng viết sau buổi gặp với Sử. Người bán chõ có dòng Vân ghi lúc đồng ở góc khăn về tay ông tại bàn. Cả hai đứng trên nền cao, người đi qua có thể lọt sau lưng họ.",
     "Cùng đến có chị bán cá. Chị mang theo người từng giữ mẹt và một đồng để riêng, sợ phải đặt trước mới được nghe. Chị thấy hai người chìa giấy liền bắt chước, đặt đồng lên cạnh bàn. Vân mời chị cất, hỏi đồng đang đưa là của hôm nay hay để chỉ món trước.",
     "Chị vơ lại, cười ngượng. Chị muốn hỏi về đồng cũ. Người giữ mẹt nhớ chị đã nhờ giữ lúc lên dốc để buộc lại tấm lá. Chị trả một đồng theo câu ông ấy đã báo nếu trông đến hết lượt bán đầu, rồi chính chị quay lại nhận mẹt khi còn nửa buổi.",
-    "— Tôi đi qua bậc lúc chưa đưa. Tiền đưa sau khi trở xuống lấy mẹt.",
+    "“Tôi đi qua bậc lúc chưa đưa. Tiền đưa sau khi trở xuống lấy mẹt.”",
     "Chị nói xong, tự lấy ngón tay vẽ hai lượt đi trên mặt ghế. Người giữ mẹt gật, chỉ bên khô ông đã đứng, có gửi một mẹt khác cùng buổi. Chị muốn xem dòng của mình đặt ở đâu nếu đem kể để đỡ phải nghe người ta gọi món đó là đồng bậc nữa.",
     "Ông giữ mẹt nhấc tay diễn chỗ chị quấn lá quanh vành. Chị bảo lần ấy có một con cá quẫy văng ra, chính ông đặt ngón lên đuôi cho chị gỡ lá. Ông nhớ con cá, nhưng giờ giữ mẹt thì phải nghe chị kể lại mới nhận ra mình đã đứng tới khi nào.",
     "Vân hỏi chị có muốn đưa lời vào chỗ những việc thuận công. Chị xin ghi rõ ông đã theo giờ chị gọi, phần tiền ấy đã xong. Vân đọc câu cho cả hai nghe, rồi chuyển sang người em. Anh đặt tờ đối xuống thấp để ông bán chõ và người em tự tìm dòng.",
