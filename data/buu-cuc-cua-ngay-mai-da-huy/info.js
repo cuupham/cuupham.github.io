@@ -1518,6 +1518,132 @@ export const STORY_INFO = {
         "arc": "arc-07"
       }
     ]
+  },
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Kho đồ không có sáng mới",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Mặt bìa không còn đỡ được một tờ giấy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Hàm kìm khép lệch",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Một sợi không được đem thử",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Vệt nước ở bậu cửa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Ngăn tủ mở ra trước mặt người mượn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Sợi trắng đứt trong lòng bàn tay",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Chừa một khe thay vì ép kín",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Nút buộc còn đường tháo",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Phần dây thừa không thành phần dự trữ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Một chỗ khô phải nhường bằng tay",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Người ở phòng nhìn chiếc tủ mở",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Đáy chồng giấy của gian",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Không chép một dòng cho sạch",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Cha tự chọn dời chiếc hộp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Góc bàn không được nhận hai lần",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Chiếc hộp ở phía trong ghế",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Không thử hỏng thêm để biết chắc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Nếp áo còn giữ dấu phấn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Hai câu nằm ở mặt sau",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Kho còn lại trong một ngày",
+        "arc": "arc-08"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1529,3 +1655,5 @@ STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
 
 STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
+
+STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
