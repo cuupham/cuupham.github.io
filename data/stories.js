@@ -23,7 +23,7 @@ export const STORIES = [
   "tomTat": "Kỹ thuật viên Bùi Tâm phát hiện những công nhân ít nghỉ ốm nhất huyện có cùng một dấu xét nghiệm. Khi manh mối dẫn về một bệnh đã biến khỏi danh mục, anh và người chị làm điều dưỡng ở cơ sở đối thủ phải tìm cách giữ kín bệnh án mà vẫn đưa người cần khám tới chỗ có người chăm sóc.",
   "releasedAt": "2026-12-07",
   "capNhat": "2026-12-07",
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
       "tap-1",
       "tap-2",
