@@ -769,133 +769,260 @@ export const STORY_INFO = {
       }
     ]
   },
-    "tap4": {
-      "id": "tap-4",
-      "tenTap": "Tập 4 · Chỗ trên thuyền",
-      "cacChuong": [
-        {
-          "id": "chuong-91",
-          "soChuong": 91,
-          "tieuDe": "Dấu chân trên bờ tre",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-92",
-          "soChuong": 92,
-          "tieuDe": "Thuyền qua trước mũi",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-93",
-          "soChuong": 93,
-          "tieuDe": "Mảnh chiếu trên sỏi",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-94",
-          "soChuong": 94,
-          "tieuDe": "Bữa giã đậu",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-95",
-          "soChuong": 95,
-          "tieuDe": "Giá một bát đậu",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-96",
-          "soChuong": 96,
-          "tieuDe": "Tiếng phên dựng",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-97",
-          "soChuong": 97,
-          "tieuDe": "Buổi cửa cao thiếu tay",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-98",
-          "soChuong": 98,
-          "tieuDe": "Bánh kê trên lá",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-99",
-          "soChuong": 99,
-          "tieuDe": "Chỗ của hai chiếc rổ",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-100",
-          "soChuong": 100,
-          "tieuDe": "Ghế trước và ghế sau",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-101",
-          "soChuong": 101,
-          "tieuDe": "Buộc ở chỗ nhìn thấy",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-102",
-          "soChuong": 102,
-          "tieuDe": "Cây nằm ngoài cửa",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-103",
-          "soChuong": 103,
-          "tieuDe": "Sợi rơm ở quai",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-104",
-          "soChuong": 104,
-          "tieuDe": "Giờ thu hũ",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-105",
-          "soChuong": 105,
-          "tieuDe": "Lúc mũi còn dạt",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-106",
-          "soChuong": 106,
-          "tieuDe": "Lá lót đã cắt",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-107",
-          "soChuong": 107,
-          "tieuDe": "Tờ gửi ngược dòng",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-108",
-          "soChuong": 108,
-          "tieuDe": "Túi tấm của mình",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-109",
-          "soChuong": 109,
-          "tieuDe": "Khoảng đất trước mưa",
-          "arc": "arc-04"
-        },
-        {
-          "id": "chuong-110",
-          "soChuong": 110,
-          "tieuDe": "Đồng giữ chỗ",
-          "arc": "arc-04"
-        }
-      ]
-    }
+  "tap4": {
+    "id": "tap-4",
+    "tenTap": "Tập 4 · Chỗ trên thuyền",
+    "cacChuong": [
+      {
+        "id": "chuong-91",
+        "soChuong": 91,
+        "tieuDe": "Dấu chân trên bờ tre",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-92",
+        "soChuong": 92,
+        "tieuDe": "Thuyền qua trước mũi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-93",
+        "soChuong": 93,
+        "tieuDe": "Mảnh chiếu trên sỏi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-94",
+        "soChuong": 94,
+        "tieuDe": "Bữa giã đậu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-95",
+        "soChuong": 95,
+        "tieuDe": "Giá một bát đậu",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-96",
+        "soChuong": 96,
+        "tieuDe": "Tiếng phên dựng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-97",
+        "soChuong": 97,
+        "tieuDe": "Buổi cửa cao thiếu tay",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-98",
+        "soChuong": 98,
+        "tieuDe": "Bánh kê trên lá",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-99",
+        "soChuong": 99,
+        "tieuDe": "Chỗ của hai chiếc rổ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-100",
+        "soChuong": 100,
+        "tieuDe": "Ghế trước và ghế sau",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-101",
+        "soChuong": 101,
+        "tieuDe": "Buộc ở chỗ nhìn thấy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-102",
+        "soChuong": 102,
+        "tieuDe": "Cây nằm ngoài cửa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-103",
+        "soChuong": 103,
+        "tieuDe": "Sợi rơm ở quai",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-104",
+        "soChuong": 104,
+        "tieuDe": "Giờ thu hũ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-105",
+        "soChuong": 105,
+        "tieuDe": "Lúc mũi còn dạt",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-106",
+        "soChuong": 106,
+        "tieuDe": "Lá lót đã cắt",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-107",
+        "soChuong": 107,
+        "tieuDe": "Tờ gửi ngược dòng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-108",
+        "soChuong": 108,
+        "tieuDe": "Túi tấm của mình",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-109",
+        "soChuong": 109,
+        "tieuDe": "Khoảng đất trước mưa",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-110",
+        "soChuong": 110,
+        "tieuDe": "Đồng giữ chỗ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-111",
+        "soChuong": 111,
+        "tieuDe": "Tiếng phên chạm sàn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-112",
+        "soChuong": 112,
+        "tieuDe": "Bọc qua miệng túi",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-113",
+        "soChuong": 113,
+        "tieuDe": "Một quãng công chờ",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-114",
+        "soChuong": 114,
+        "tieuDe": "Đến mép nước thì dừng",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-115",
+        "soChuong": 115,
+        "tieuDe": "Chỗ tay bám",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-116",
+        "soChuong": 116,
+        "tieuDe": "Từ ván xuống đất",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-117",
+        "soChuong": 117,
+        "tieuDe": "Dời chiếc đĩa mượn",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-118",
+        "soChuong": 118,
+        "tieuDe": "Phần giữ được",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-119",
+        "soChuong": 119,
+        "tieuDe": "Dáng rổ khi đầy",
+        "arc": "arc-04"
+      },
+      {
+        "id": "chuong-120",
+        "soChuong": 120,
+        "tieuDe": "Phần tiền tự tay đưa",
+        "arc": "arc-04"
+      }
+    ]
+  },
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Dấu thu ở bến cũ",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Mép giấy phía trên",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Đồng ở lòng bàn tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Chỗ để ghi đã trả",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Hai bìa ở hai đầu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Vết hằn trên giấy kê",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Mặt dưới thân cây",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Người nhận cả xe đá",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Giờ đặt chén mực",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Bên nào của bậc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Bản giữ ở đầu bàn",
+        "arc": "arc-05"
+      }
+    ]
+  }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
