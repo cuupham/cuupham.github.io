@@ -83,11 +83,13 @@
 .article-page { padding-block: var(--space-3) var(--space-5); width: min(100% - 2 * var(--gutter), 72.5rem); }
 .article-page .back-link { display: inline-block; margin-bottom: var(--space-2); }
 #article-content { font-size: 1.125rem; }
-.article-head { max-width: var(--measure); }
+/* 36rem ≈ 65 ký tự/dòng với tiếng Việt ở 18px, font Be Vietnam Pro:
+   đo thực tế trên trang live, cột 65ch rộng 760px cho ~88 ký tự/dòng. */
+.article-head { max-width: 36rem; }
 .article-head h1 { font-size: clamp(1.875rem, 5vw, 3rem); margin-bottom: var(--space-1); }
 .article-meta { margin: 0; color: var(--muted); font-size: .9375rem; line-height: 1.55; }
-.article-excerpt { max-width: var(--measure); margin: var(--space-2) 0 0; color: var(--muted); font-size: 1.1875rem; line-height: 1.6; }
-.article-body { max-width: var(--measure); margin-top: var(--space-3); line-height: 1.7; }
+.article-excerpt { max-width: 36rem; margin: var(--space-2) 0 0; color: var(--muted); font-size: 1.1875rem; line-height: 1.6; }
+.article-body { max-width: 36rem; margin-top: var(--space-3); line-height: 1.7; }
 .article-body p { margin: 0 0 var(--space-3); }
 .article-body p:has(> a + a) { line-height: 1.8; }
 .article-body p:last-child { margin-bottom: 0; }
@@ -119,7 +121,7 @@
 }
 .article-body .image-slot figcaption { font-size: .9375rem; }
 .article-toc {
-  max-width: var(--measure);
+  max-width: 36rem;
   margin-top: var(--space-3);
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--line);
@@ -139,7 +141,7 @@
 @media (min-width: 75rem) {
   #article-content {
     display: grid;
-    grid-template-columns: minmax(0, var(--measure)) 16.25rem;
+    grid-template-columns: minmax(0, 36rem) 16.25rem;
     column-gap: var(--space-5);
     justify-content: center;
     align-items: start;
@@ -178,7 +180,7 @@
 /* Dưới 75rem: cột đơn căn giữa (kiểu Medium), TOC là hộp inline như cũ. */
 @media (max-width: 74.99rem) {
   .article-head, .article-excerpt, .article-body, .article-toc { margin-inline: auto; }
-  .article-share--end { max-width: var(--measure); margin-inline: auto; }
+  .article-share--end { max-width: 36rem; margin-inline: auto; }
 }
 
 /* Thanh tiến độ đọc 3px trên cùng + nút về đầu trang. */
