@@ -1240,6 +1240,36 @@ export const STORY_INFO = {
         "soChuong": 165,
         "tieuDe": "Một chỗ đứng cần được trả",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-166",
+        "soChuong": 166,
+        "tieuDe": "Một cạnh bàn phải khép",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-167",
+        "soChuong": 167,
+        "tieuDe": "Bốn chân không đi cùng một nét",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-168",
+        "soChuong": 168,
+        "tieuDe": "Người hỏi ở đầu bàn còn mở",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-169",
+        "soChuong": 169,
+        "tieuDe": "Cánh tay mỏi bên người bà",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-170",
+        "soChuong": 170,
+        "tieuDe": "Chỗ ngồi lấy bằng một cạnh bàn",
+        "arc": "arc-06"
       }
     ]
   }

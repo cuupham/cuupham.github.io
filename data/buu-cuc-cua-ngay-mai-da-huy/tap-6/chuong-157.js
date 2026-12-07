@@ -7,7 +7,7 @@ export const CHUONG = {
     "Em bé khóc ngay khi mẹ đổi cách đỡ. Chị ngừng, áp con lại sát người, còn cháu gái bà An giữ hai tay trên đùi. Khoảng trống giữa hai người chưa nhận sức nặng nào, nhưng đã đủ làm chị muốn bỏ việc rửa tay.",
     "“Hay thôi,” chị nói.",
     "Cô gái đáp thôi cũng được. Câu ấy làm chị ngẩng lên; cô không nói con sẽ quen hay mình từng bế ai để xóa tiếng khóc vừa nghe. Cả hai đều chưa có kết quả để dựa vào.",
-    "Người mẹ đợi con bớt giãy rồi chỉ bằng cánh tay mình chỗ đang đỡ đầu, chỗ giữ thân. Cô gái làm thử tư thế với tay không, khuỷu thu gần người. Bà An nhìn, không đưa bàn tay yếu chân của mình vào một việc bà chưa nhận.",
+    "Người mẹ đợi con bớt giãy rồi chỉ bằng cánh tay mình chỗ đang đỡ đầu, chỗ giữ thân. Cô gái làm thử tư thế với tay không, khuỷu thu gần người. Bà An nhìn, không đưa tay vào một việc bà chưa nhận.",
     "“Ngồi sâu hơn một chút,” người mẹ nói. “Đừng ở mép.”",
     "Cô gái dịch lưng, hai chân đặt xuống nền. Túi được cô giữ gọn cạnh người, bản dài không lấy ra. Chị mẹ tới gần bằng chính đôi chân mình, vẫn ôm con, dừng nơi không phải với quá xa mới chạm tay cô.",
     "Vân nghe tiếng giày qua khoảng ấy. Cô không thấy chân chị vướng gì trong phần nhìn được, nhưng để mắt ở đó thay vì nhìn vẻ mặt cô gái như một người giám khảo chờ kết luận.",
