@@ -16,6 +16,20 @@ export function duongDanBia(id) {
 
 export const STORIES = [
 {
+  "id": "trieu-dinh-duoi-mai-cho",
+  "highlightProperNames": true,
+  "tieuDe": "Triều Đình Dưới Mái Chợ",
+  "theLoai": "Lịch sử giả tưởng VN",
+  "tomTat": "Ở Đại Nham, thợ cân Đỗ Nhạn thừa kế mái chợ với điều kiện ba anh em cùng giữ nó qua ba mùa thuế. Anh cả muốn dâng chợ cho triều đình để đổi lấy chức, em út muốn có vốn lập đoàn hàng. Cứ mỗi lần làm ăn có lãi, Nhạn lại phải trả thêm nếu muốn mua phần của hai người.",
+  "releasedAt": "2026-12-07",
+  "capNhat": "2026-12-07",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacTap": [
+    "tap-1"
+  ],
+  "trangChiTiet": "truyen/trieu-dinh-duoi-mai-cho.html"
+},
+{
   "id": "benh-an-cua-nhung-nguoi-khoe-manh",
   "highlightProperNames": true,
   "tieuDe": "Bệnh Án Của Những Người Khỏe Mạnh",
