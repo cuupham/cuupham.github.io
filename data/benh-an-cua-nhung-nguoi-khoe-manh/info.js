@@ -1471,132 +1471,258 @@ export const STORY_INFO = {
       }
     ]
   },
-    "tap8": {
-      "id": "tap-8",
-      "tenTap": "Tập 8 · Đường vòng",
-      "cacChuong": [
-        {
-          "id": "chuong-211",
-          "soChuong": 211,
-          "tieuDe": "Tấm liếp ngăn tiếng",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-212",
-          "soChuong": 212,
-          "tieuDe": "Mặt sau tờ vé",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-213",
-          "soChuong": 213,
-          "tieuDe": "Chiếc ghế quay vào vách",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-214",
-          "soChuong": 214,
-          "tieuDe": "Tờ gấp trên nong",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-215",
-          "soChuong": 215,
-          "tieuDe": "Giá của một buổi mở hàng",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-216",
-          "soChuong": 216,
-          "tieuDe": "Vạt áo trên thành ghế",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-217",
-          "soChuong": 217,
-          "tieuDe": "Đất ở chân mái",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-218",
-          "soChuong": 218,
-          "tieuDe": "Bên kia hàng rào",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-219",
-          "soChuong": 219,
-          "tieuDe": "Bó tre để nằm",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-220",
-          "soChuong": 220,
-          "tieuDe": "Chỗ thừa trên xe",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-221",
-          "soChuong": 221,
-          "tieuDe": "Mỗi đầu dây một tiếng động",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-222",
-          "soChuong": 222,
-          "tieuDe": "Cột giấy chưa điền",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-223",
-          "soChuong": 223,
-          "tieuDe": "Nước chạm vạch phấn",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-224",
-          "soChuong": 224,
-          "tieuDe": "Trước lúc ghế bày ra",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-225",
-          "soChuong": 225,
-          "tieuDe": "Chỗ ngồi còn sáng",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-226",
-          "soChuong": 226,
-          "tieuDe": "Ô sổ cuối buổi",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-227",
-          "soChuong": 227,
-          "tieuDe": "Lời kể qua ô cửa",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-228",
-          "soChuong": 228,
-          "tieuDe": "Sau một gáo nước",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-229",
-          "soChuong": 229,
-          "tieuDe": "Điều được chuyển trước",
-          "arc": "arc-08"
-        },
-        {
-          "id": "chuong-230",
-          "soChuong": 230,
-          "tieuDe": "Nửa buổi còn lại",
-          "arc": "arc-08"
-        }
-      ]
-    }
+  "tap8": {
+    "id": "tap-8",
+    "tenTap": "Tập 8 · Đường vòng",
+    "cacChuong": [
+      {
+        "id": "chuong-211",
+        "soChuong": 211,
+        "tieuDe": "Tấm liếp ngăn tiếng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-212",
+        "soChuong": 212,
+        "tieuDe": "Mặt sau tờ vé",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-213",
+        "soChuong": 213,
+        "tieuDe": "Chiếc ghế quay vào vách",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-214",
+        "soChuong": 214,
+        "tieuDe": "Tờ gấp trên nong",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-215",
+        "soChuong": 215,
+        "tieuDe": "Giá của một buổi mở hàng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Vạt áo trên thành ghế",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Đất ở chân mái",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Bên kia hàng rào",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Bó tre để nằm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Chỗ thừa trên xe",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Mỗi đầu dây một tiếng động",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Cột giấy chưa điền",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Nước chạm vạch phấn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Trước lúc ghế bày ra",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Chỗ ngồi còn sáng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Ô sổ cuối buổi",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Lời kể qua ô cửa",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Sau một gáo nước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Điều được chuyển trước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Nửa buổi còn lại",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Tiền gấp trong vé",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Dưới đường nước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Người nhận sau tiếng máy",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Mặt ghế trống",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Qua quầy bằng cửa trước",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Hội đủ ở một phía",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Lời hẹn để riêng",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Một vòng từ trong sân",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Chỗ bìa quay ra",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Bên trong dây buộc",
+        "arc": "arc-08"
+      }
+    ]
+  },
+  "tap9": {
+    "id": "tap-9",
+    "tenTap": "Tập 9 · Những chữ ký đối diện",
+    "cacChuong": [
+      {
+        "id": "chuong-241",
+        "soChuong": 241,
+        "tieuDe": "Người ngồi phía đối diện",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-242",
+        "soChuong": 242,
+        "tieuDe": "Hai ngày trên cùng mặt",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-243",
+        "soChuong": 243,
+        "tieuDe": "Câu đến trước bản",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-244",
+        "soChuong": 244,
+        "tieuDe": "Hết giờ đứng hộ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-245",
+        "soChuong": 245,
+        "tieuDe": "Gió thổi về hai phía",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Bánh xe ở hàng dưới",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Tự đặt tờ xuống",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Chỗ dành cho câu hỏi",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Dưới phần mình đọc được",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Cửa mở lúc có người",
+        "arc": "arc-09"
+      }
+    ]
+  }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
@@ -1605,3 +1731,4 @@ STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
