@@ -22,7 +22,7 @@ export const STORIES = [
   "theLoai": "Thời gian",
   "tomTat": "Bưu tá Phạm Vân mắc trong ngày đường núi bị lở: giao sai bức thư cuối, đồng hồ trở về sáng nhưng dụng cụ đã dùng không lành lại. Chỉ mang được ba câu ký ức qua mỗi lượt, cô phải tìm một tuyến giao và sơ tán khả thi, cùng người cha không nhớ vòng lặp mà vẫn tự chọn giúp hàng xóm.",
   "releasedAt": "2026-12-06",
-  "capNhat": "2026-12-06",
+  "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
     "tap-1",
@@ -30,7 +30,8 @@ export const STORIES = [
     "tap-3",
     "tap-4",
     "tap-5",
-    "tap-6"
+    "tap-6",
+    "tap-7"
   ],
   "trangChiTiet": "truyen/buu-cuc-cua-ngay-mai-da-huy.html"
 },
