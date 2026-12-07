@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Yên đặt cán cờ cạnh giường rồi dời nó khỏi lối đi. Cậu không ngủ ngay, nhìn bàn tay mình khá lâu. Dực hỏi có cần xem lại mẫu ký không, cậu lắc và xin một ít yên. Căn phòng bớt tiếng giấy, đủ để người đội trưởng mới được sợ trước buổi tập sáng mai mà không phải biểu diễn vẻ chắc chắn cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yên đặt cán cờ cạnh giường trước buổi tập đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
