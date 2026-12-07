@@ -1612,6 +1612,36 @@ export const STORY_INFO = {
         "soChuong": 225,
         "tieuDe": "Góc bàn không được nhận hai lần",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-226",
+        "soChuong": 226,
+        "tieuDe": "Chiếc hộp ở phía trong ghế",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-227",
+        "soChuong": 227,
+        "tieuDe": "Không thử hỏng thêm để biết chắc",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-228",
+        "soChuong": 228,
+        "tieuDe": "Nếp áo còn giữ dấu phấn",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-229",
+        "soChuong": 229,
+        "tieuDe": "Hai câu nằm ở mặt sau",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-230",
+        "soChuong": 230,
+        "tieuDe": "Kho còn lại trong một ngày",
+        "arc": "arc-08"
       }
     ]
   }
