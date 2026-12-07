@@ -24,7 +24,7 @@
 }
 
 @media (hover: hover) {
-  .game-card:hover .game-card-title { text-decoration: underline; text-underline-offset: .25em; }
+  .game-card:hover .game-card-title { color: var(--accent); }
 }
 /* Thumbnail dùng chung: ảnh phủ kín khung, art CSS bên dưới làm fallback. */
 .game-thumb {

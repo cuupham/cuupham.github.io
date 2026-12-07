@@ -74,7 +74,7 @@
 }
 
 @media (hover: hover) {
-  .article-card:hover .article-card-title { text-decoration: underline; text-underline-offset: .25em; }
+  .article-card:hover .article-card-title { color: var(--accent); }
 }
 
 /* --- Trang bài viết riêng --- */
