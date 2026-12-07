@@ -5,11 +5,11 @@ export const CHUONG = {
   "arc": "arc-06",
   "noiDung": [
     "Người bán tấm thọc gáo xuống bao, gặp một lớp chắc thì xoay cổ tay. Khuê nghe cật gáo cọ thành bao. Lúc người ấy rút lên, mặt gáo trắng đều, chỉ ở mé dưới có mấy hạt bám thành một mảng.",
-    "— Cho em lấy ở giữa chỗ ấy, một nhúm thôi.",
+    "“Cho em lấy ở giữa chỗ ấy, một nhúm thôi.”",
     "Người bán cầm gáo lại. Ông đã kéo miệng bao lên cao từ lúc nước vào chân nhà bên, công bê bao còn chưa tính. Ông chịu cho xem một chén, muốn người hỏi nói trước mua tới đâu để ông khỏi phải mở rồi buộc nhiều lần.",
     "Khuê kể lời người mua sau lần nấu mẫu. Phần đã lấy khô, nấu được. Cậu muốn biết có thể bán một lượng nhỏ cùng phẩm như vậy không. Người bán bảo cứ xem, nhưng ông chưa hứa sàng riêng vì hôm nay phải nhấc cả hàng khác lên.",
     "Cậu đưa đồng trả chén thử. Người bán gạt tay, bảo chén thử trước đã trả, hôm nay cứ lấy mấy hạt cho biết. Khuê đặt chén rỗng xuống, chờ ông kéo gáo ra đủ sâu. Mấy hạt trong nhúm giữa tơi. Chạm tới vệt dính dưới mép gáo, cậu thấy lạnh tay.",
-    "— Nếu chỉ lấy phía trên, bác tính giá thế nào?",
+    "“Nếu chỉ lấy phía trên, bác tính giá thế nào?”",
     "Ông nhắc phải bán được cả phần dưới mới có lợi. Nếu tách riêng, ông mất công sàng và phải tìm người chịu lấy phần khác. Khuê đề nghị mua ít phần khô ở một mẻ đã tách, giá gồm công ấy, rồi nhẩm số tiền còn lại sau khi cất tiền đường.",
     "Vừa lúc một người vào báo nước lên tới chân bục ngoài. Người bán giở vạt bao, đẩy nó về phía Khuê. Cậu hỏi ông muốn đưa đâu. Họ nhấc lên mỗi người một bên, đi tới góc có kê. Góc đã đầy, họ phải đứng giữ trong lúc người nhà rút một thúng lép ra.",
     "Đặt được bao xuống, người bán vuốt lại dây. Ông chỉ hai bao nhỏ ở phía trong. Một bao là phần mới mang lên, còn nguyên phần ông định để nhà dùng. Nếu tới hôm sau nền ở đó vẫn khô, ông có thể lấy từ bao kia một chén đầy, lấy cùng giá đã nói, và cho Khuê xem lúc đong.",

@@ -40,3 +40,13 @@ Chưa có võ hệ hay kỹ thuật có tên. Tiến bộ nằm ở giữ thăng
 ## Trục tập và đích
 
 Kế hoạch 14 tập, mỗi tập 30 chương, nguồn mốc trong series.json. Ch1–10 lấy được tiền công chung, mở được đường bậc cho hàng nhẹ và giữ phiên đầu qua thuế thường, trả giá bằng sạp, một chỗ bán và khuôn đúc. Đề xuất bàn thu vẫn còn. Ch11–30 trả các món sát hạn, xem lại sức của mái và phân ranh khoản thu bến để ch30 thực sự giữ được lối chung. Mùa thứ hai hoàn tất ch180, mùa thứ ba ch300 mới mở việc chia phần. Ch420 Nhạn giữ chợ nhỏ, Khuê có vốn đoàn hàng và tự chọn đi xa, phần Vân trả nghĩa vụ án; chiếc cân chuẩn đến nơi anh lưu đày. Không có chiếu ân xóa hậu quả hoặc tuyến sau ch420.
+
+## Chuẩn viết tiếp từ chương 171
+
+- Mỗi chương có một điểm nhấn kể lại được trong một câu: lựa chọn làm mất tiền, buổi bán, công, chỗ đứng hoặc uy tín. Thủ tục, lịch trình và xác nhận chỉ là chất nối.
+- Ít nhất hai lượt trao đổi có ý muốn đối nghịch và ba nhịp cảm xúc quan sát được có hệ quả. Thoại mục tiêu 30–40% đoạn; không chèn thoại giải thích lịch trình chỉ để đạt tỉ lệ.
+- Giữ chất lao động cụ thể: tay, vai, đòn gánh, nước, bùn, giấy, đồng tiền và chỗ đặt chân phải cho thấy cái giá.
+- Không ai tự ý nhận tiền qua lối, gộp các ngăn tiền, ký thay, đọc thay hoặc quyết thay chủ hàng, Hạnh hay Côi.
+- Dấu câu dùng nháy cong “ ”, ba chấm một ký tự …, gạch ngang — dính chữ trước; không dùng gạch đầu dòng thoại.
+- Không giải quyết khoản bậc bằng một giấy mới tiện lợi; chứng cứ mới phải có nguồn, người giữ và giới hạn lời chứng rõ ràng.
+- Điểm nối gần: chương 171–175 thợ báo giá điểm đỡ/tay giữ, đối buổi chưa dùng, quyết định tháo dãy chân kè; chương 180 cắt dãy và hoàn tất kỳ thuế thứ hai.
