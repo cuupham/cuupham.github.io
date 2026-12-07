@@ -1932,6 +1932,36 @@ export const STORY_INFO = {
         "soChuong": 275,
         "tieuDe": "Chỗ để mở hai tay",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Tiếng sủi dưới đế",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Tay đặt thấp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Mép bọc trên đầu gối",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Nửa bước ở ngưỡng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Câu trả lời tới trước",
+        "arc": "arc-10"
       }
     ]
   }
