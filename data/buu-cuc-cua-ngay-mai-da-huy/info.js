@@ -1552,6 +1552,36 @@ export const STORY_INFO = {
         "soChuong": 215,
         "tieuDe": "Ngăn tủ mở ra trước mặt người mượn",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-216",
+        "soChuong": 216,
+        "tieuDe": "Sợi trắng đứt trong lòng bàn tay",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-217",
+        "soChuong": 217,
+        "tieuDe": "Chừa một khe thay vì ép kín",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-218",
+        "soChuong": 218,
+        "tieuDe": "Nút buộc còn đường tháo",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-219",
+        "soChuong": 219,
+        "tieuDe": "Phần dây thừa không thành phần dự trữ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-220",
+        "soChuong": 220,
+        "tieuDe": "Một chỗ khô phải nhường bằng tay",
+        "arc": "arc-08"
       }
     ]
   }
