@@ -1366,6 +1366,36 @@ export const STORY_INFO = {
         "soChuong": 185,
         "tieuDe": "Một dòng được đọc từ bản dài",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-186",
+        "soChuong": 186,
+        "tieuDe": "Mặt giấy cũ có thêm một lần nhận",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-187",
+        "soChuong": 187,
+        "tieuDe": "Đường phấn hiện ra khi mở bọc",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-188",
+        "soChuong": 188,
+        "tieuDe": "Giữ thư chưa phải là phát thư",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-189",
+        "soChuong": 189,
+        "tieuDe": "Cuộc gọi sang phòng đến muộn",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-190",
+        "soChuong": 190,
+        "tieuDe": "Phần chưa hỏi có một người giữ lại",
+        "arc": "arc-07"
       }
     ]
   }
