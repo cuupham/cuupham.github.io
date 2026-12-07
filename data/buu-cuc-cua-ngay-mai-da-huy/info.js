@@ -1582,6 +1582,36 @@ export const STORY_INFO = {
         "soChuong": 220,
         "tieuDe": "Một chỗ khô phải nhường bằng tay",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-221",
+        "soChuong": 221,
+        "tieuDe": "Người ở phòng nhìn chiếc tủ mở",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-222",
+        "soChuong": 222,
+        "tieuDe": "Đáy chồng giấy của gian",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-223",
+        "soChuong": 223,
+        "tieuDe": "Không chép một dòng cho sạch",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-224",
+        "soChuong": 224,
+        "tieuDe": "Cha tự chọn dời chiếc hộp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-225",
+        "soChuong": 225,
+        "tieuDe": "Góc bàn không được nhận hai lần",
+        "arc": "arc-08"
       }
     ]
   }
