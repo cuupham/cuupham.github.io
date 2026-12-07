@@ -1300,6 +1300,36 @@ export const STORY_INFO = {
         "soChuong": 175,
         "tieuDe": "Chiếc ghế được trả không phải phần thưởng",
         "arc": "arc-06"
+      },
+      {
+        "id": "chuong-176",
+        "soChuong": 176,
+        "tieuDe": "Uống khi bàn tay chưa được rời",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-177",
+        "soChuong": 177,
+        "tieuDe": "Tiếng gọi không ở phòng bên kia",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-178",
+        "soChuong": 178,
+        "tieuDe": "Người trông phòng cũng phải trở về",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-179",
+        "soChuong": 179,
+        "tieuDe": "Bọc áo không đi nhờ chiếc ghế",
+        "arc": "arc-06"
+      },
+      {
+        "id": "chuong-180",
+        "soChuong": 180,
+        "tieuDe": "Một người đi, những người còn lại",
+        "arc": "arc-06"
       }
     ]
   }
