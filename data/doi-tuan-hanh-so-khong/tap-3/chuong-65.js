@@ -11,3 +11,18 @@ export const CHUONG = {
     "Sau tập, Khiết từ chối lời mời cùng dựng chiến thuật trận bảng vì hai đội có thể gặp nhau. Họ vẫn chia tiền sân và cùng kiểm túi cứu hiệu đạt chuẩn. Yên cất hóa đơn, thấy đối thủ có thể giúp mình học một việc mà không phải hứa nhường đường khi chính cánh cổng ấy mở ra trước cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai đội chia tiền sân sau buổi tập chung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
