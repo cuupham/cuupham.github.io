@@ -141,7 +141,7 @@ function hienKhungTrong() {
     subEl.textContent = '';
   } else if (chuongMeta) {
     titleEl.textContent = `Chương ${chuongMeta.soChuong}: ${chuongMeta.tieuDe}`;
-    subEl.textContent = tapLabel;
+    subEl.textContent = ''; // Eyebrow already carries story + volume; avoid duplicate meta.
   } else if (chuongId) {
     titleEl.textContent = downloadFailed ? story.tieuDe : 'Không tìm thấy chương.';
     message = 'Chương được yêu cầu không có trong mục lục truyện.';
@@ -179,7 +179,7 @@ function hienKhungTrong() {
 const hasChapterContent = Array.isArray(chuongData?.noiDung) && chuongData.noiDung.length > 0;
 if (hasChapterContent) {
   titleEl.textContent = `Chương ${chuongData.soChuong}: ${chuongData.tieuDe}`;
-  subEl.textContent = `${tapLabel} · Chương ${chuongData.soChuong}`;
+  subEl.textContent = ''; // Eyebrow already carries story + volume; avoid duplicate meta.
   const art = chuongData.minhHoa;
   const highlight = createChapterHighlighter(chuongData.noiDung, {
     info: thongTinTruyen, chapter: chuongMeta.soChuong, namesEnabled: story.highlightProperNames === true, knownNames: [
