@@ -11,3 +11,18 @@ export const CHUONG = {
     "Dốc Sỏi tới chào, đội trưởng chỉ lần đổi hướng hợp lệ đã báo trước trọng tài. Dực cảm ơn, mặt vẫn nặng. Trên bảng, tên Số Không có điểm thua đầu tiên của liên khu. Bãi không xóa nghĩa của nó bằng câu còn nhiều trận; ông đưa nước và hẹn xem lại sau khi mọi người đã ăn, đủ bình tĩnh để biết thật sự thua ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dốc Sỏi tới chào sau trận mở màn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
