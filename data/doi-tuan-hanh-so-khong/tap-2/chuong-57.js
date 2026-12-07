@@ -12,3 +12,18 @@ export const CHUONG = {
     "Dực giặt cờ tại vòi trạm. Khiết ngồi cạnh vá mép cờ Hổ Phách, cả hai không thi xem ai xong trước. Ngày mai họ lại là đối thủ trên danh sách, tối nay vẫn cần vải khô trước khi buộc lên cán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực giặt cờ, Khiết vá mép cờ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
