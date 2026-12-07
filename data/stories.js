@@ -16,6 +16,20 @@ export function duongDanBia(id) {
 
 export const STORIES = [
 {
+  "id": "benh-an-cua-nhung-nguoi-khoe-manh",
+  "highlightProperNames": true,
+  "tieuDe": "Bệnh Án Của Những Người Khỏe Mạnh",
+  "theLoai": "Y thuật",
+  "tomTat": "Kỹ thuật viên Bùi Tâm phát hiện những công nhân ít nghỉ ốm nhất huyện có cùng một dấu xét nghiệm. Khi manh mối dẫn về một bệnh đã biến khỏi danh mục, anh và người chị làm điều dưỡng ở cơ sở đối thủ phải tìm cách giữ kín bệnh án mà vẫn đưa người cần khám tới chỗ có người chăm sóc.",
+  "releasedAt": "2026-12-07",
+  "capNhat": "2026-12-07",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "cacTap": [
+    "tap-1"
+  ],
+  "trangChiTiet": "truyen/benh-an-cua-nhung-nguoi-khoe-manh.html"
+},
+{
   "id": "buu-cuc-cua-ngay-mai-da-huy",
   "highlightProperNames": true,
   "tieuDe": "Bưu Cục Của Ngày Mai Đã Hủy",
