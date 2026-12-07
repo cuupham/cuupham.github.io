@@ -2022,6 +2022,132 @@ export const STORY_INFO = {
         "soChuong": 290,
         "tieuDe": "Khoảng để người ta ngồi",
         "arc": "arc-10"
+      },
+      {
+        "id": "chuong-291",
+        "soChuong": 291,
+        "tieuDe": "Chỗ kê ở phía bên kia",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-292",
+        "soChuong": 292,
+        "tieuDe": "Dấu chân cạnh mép bọc",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-293",
+        "soChuong": 293,
+        "tieuDe": "Đến lúc cần một câu ngắn",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-294",
+        "soChuong": 294,
+        "tieuDe": "Một tay để khép tập",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-295",
+        "soChuong": 295,
+        "tieuDe": "Gấp mép sơ đồ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-296",
+        "soChuong": 296,
+        "tieuDe": "Bước cuối cùng của lượt trước",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-297",
+        "soChuong": 297,
+        "tieuDe": "Lồng để nguyên chỗ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-298",
+        "soChuong": 298,
+        "tieuDe": "Một tiếng báo trước",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-299",
+        "soChuong": 299,
+        "tieuDe": "Để tờ giấy còn của bà",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-300",
+        "soChuong": 300,
+        "tieuDe": "Đoạn kết ở cánh cửa",
+        "arc": "arc-10"
+      }
+    ]
+  },
+  "tap11": {
+    "id": "tap-11",
+    "tenTap": "Tập 11 · Lời hẹn của Tần",
+    "cacChuong": [
+      {
+        "id": "chuong-301",
+        "soChuong": 301,
+        "tieuDe": "Mở ở đầu còn lành",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-302",
+        "soChuong": 302,
+        "tieuDe": "Cái nhìn từ mái sân",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-303",
+        "soChuong": 303,
+        "tieuDe": "Tay nào được phép nhấc",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-304",
+        "soChuong": 304,
+        "tieuDe": "Lời hẹn trong tầm tiếng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-305",
+        "soChuong": 305,
+        "tieuDe": "Gọi qua một người",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-306",
+        "soChuong": 306,
+        "tieuDe": "Một cánh tay cho đứa bé",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-307",
+        "soChuong": 307,
+        "tieuDe": "Điều kiện để hẹn sửa",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-308",
+        "soChuong": 308,
+        "tieuDe": "Câu nghe hụt",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-309",
+        "soChuong": 309,
+        "tieuDe": "Trả lại một sức nặng",
+        "arc": "arc-11"
+      },
+      {
+        "id": "chuong-310",
+        "soChuong": 310,
+        "tieuDe": "Phần còn phải nói",
+        "arc": "arc-11"
       }
     ]
   }
@@ -2041,3 +2167,4 @@ STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
