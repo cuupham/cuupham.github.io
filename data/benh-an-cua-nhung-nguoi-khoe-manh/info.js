@@ -2,7 +2,7 @@ import { TRANG_THAI } from "../stories.js";
 export const STORY_INFO = {
   "id": "benh-an-cua-nhung-nguoi-khoe-manh",
   "tieuDe": "Bệnh Án Của Những Người Khỏe Mạnh",
-  "trangThai": TRANG_THAI.DANG_RA,
+  "trangThai": TRANG_THAI.HOAN_THANH,
   "nhanVat": [
     {
       "id": "bui-tam",
@@ -171,7 +171,7 @@ export const STORY_INFO = {
   "tap1": {
     "id": "tap-1",
     "tenTap": "Tập 1 · Vệt tro",
-    "trangThai": TRANG_THAI.DANG_RA,
+    "trangThai": TRANG_THAI.HOAN_THANH,
     "cacChuong": [
       {
         "id": "chuong-1",
@@ -2338,18 +2338,452 @@ export const STORY_INFO = {
           "soChuong": 350,
           "tieuDe": "Trước giờ khóa giá",
           "arc": "arc-12"
+        },
+        {
+          "id": "chuong-351",
+          "soChuong": 351,
+          "tieuDe": "Chiếc ghế tính vào buổi",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-352",
+          "soChuong": 352,
+          "tieuDe": "Người ở đầu dây kia",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-353",
+          "soChuong": 353,
+          "tieuDe": "Khi người tập phải đứng dậy",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-354",
+          "soChuong": 354,
+          "tieuDe": "Chỗ chưa có người hỏi",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-355",
+          "soChuong": 355,
+          "tieuDe": "Buổi công trên tờ riêng",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-356",
+          "soChuong": 356,
+          "tieuDe": "Người đứng ở chân ghế",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-357",
+          "soChuong": 357,
+          "tieuDe": "Số ở dưới nếp gập",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-358",
+          "soChuong": 358,
+          "tieuDe": "Phần tiền đến ngày xem lại",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-359",
+          "soChuong": 359,
+          "tieuDe": "Đầu bìa còn nặng",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-360",
+          "soChuong": 360,
+          "tieuDe": "Buổi mở sau ngày dừng",
+          "arc": "arc-12"
         }
       ]
-    }
+    },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Kỳ dự toán",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Cái ô cạnh số tiền",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Chuyến bà tự chọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Chữ ở mép tờ thông báo",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Khoảng giờ bác sĩ giữ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Đến đây em tự đọc",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Khi khay còn trên bàn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Chỗ đặt tiền vé",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Sau tiếng xe nổ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Một người nhận phần sổ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Giờ đọc trên mặt kính",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-371",
+        "soChuong": 371,
+        "tieuDe": "Người đã đi qua kính",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-372",
+        "soChuong": 372,
+        "tieuDe": "Đến dấu hết giờ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-373",
+        "soChuong": 373,
+        "tieuDe": "Mép vũng ở đầu bến",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-374",
+        "soChuong": 374,
+        "tieuDe": "Dòng không có chỗ phát",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-375",
+        "soChuong": 375,
+        "tieuDe": "Chuyến thứ hai mới giao dây",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-376",
+        "soChuong": 376,
+        "tieuDe": "Người rẽ trước tấm bảng",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-377",
+        "soChuong": 377,
+        "tieuDe": "Tiền để ở đầu nào",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-378",
+        "soChuong": 378,
+        "tieuDe": "Ghế còn trống bên bác sĩ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-379",
+        "soChuong": 379,
+        "tieuDe": "Hai dấu ở hai mặt giấy",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-380",
+        "soChuong": 380,
+        "tieuDe": "Đọc thêm một câu sau tiếng máy",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-381",
+        "soChuong": 381,
+        "tieuDe": "Việc quay lại sau lượt trực",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-382",
+        "soChuong": 382,
+        "tieuDe": "Vé chiều về",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-383",
+        "soChuong": 383,
+        "tieuDe": "Một bữa cơm để phần",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-384",
+        "soChuong": 384,
+        "tieuDe": "Dòng ký của người giao khay",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-385",
+        "soChuong": 385,
+        "tieuDe": "Một hàng chưa có tiền",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-386",
+        "soChuong": 386,
+        "tieuDe": "Khi người đọc không tới",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-387",
+        "soChuong": 387,
+        "tieuDe": "Chữ ký ở cuối buổi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-388",
+        "soChuong": 388,
+        "tieuDe": "Phần anh có thể hỏi",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-389",
+        "soChuong": 389,
+        "tieuDe": "Người đứng dậy từ ghế tập",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-390",
+        "soChuong": 390,
+        "tieuDe": "Tờ lịch qua ngày chốt chi",
+        "arc": "arc-13"
+      }
+    ]
+  },
+  "tap14": {
+    "id": "tap-14",
+    "tenTap": "Tập 14 · Người còn lịch hẹn",
+    "cacChuong": [
+      {
+        "id": "chuong-391",
+        "soChuong": 391,
+        "tieuDe": "Đồng hồ đặt phía trong",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-392",
+        "soChuong": 392,
+        "tieuDe": "Một mẩu dở dưới chặn giấy",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-393",
+        "soChuong": 393,
+        "tieuDe": "Tiếng gọi sau khay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-394",
+        "soChuong": 394,
+        "tieuDe": "Phần cơm để sau cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-395",
+        "soChuong": 395,
+        "tieuDe": "Mái che hết ở đâu",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-396",
+        "soChuong": 396,
+        "tieuDe": "Ô trống giờ về",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-397",
+        "soChuong": 397,
+        "tieuDe": "Tiền lẻ trong tạp dề",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-398",
+        "soChuong": 398,
+        "tieuDe": "Qua hai cánh cửa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-399",
+        "soChuong": 399,
+        "tieuDe": "Buổi tập thiếu một người",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-400",
+        "soChuong": 400,
+        "tieuDe": "Dòng chữ người ký đọc lại",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-401",
+        "soChuong": 401,
+        "tieuDe": "Một tiếng máy ngoài giờ cơm",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-402",
+        "soChuong": 402,
+        "tieuDe": "Ngọn đèn ở đầu bàn mới",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-403",
+        "soChuong": 403,
+        "tieuDe": "Dấu tay trên mép khay",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-404",
+        "soChuong": 404,
+        "tieuDe": "Đầu nhận không ở sau tấm kính",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-405",
+        "soChuong": 405,
+        "tieuDe": "Sau lúc xe nằm yên",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-406",
+        "soChuong": 406,
+        "tieuDe": "Mặt giấy quay vào tường",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-407",
+        "soChuong": 407,
+        "tieuDe": "Ngày ông tự nhắc",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-408",
+        "soChuong": 408,
+        "tieuDe": "Chị ngồi đến lượt sau",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-409",
+        "soChuong": 409,
+        "tieuDe": "Tiền đến tay người giữ buổi",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-410",
+        "soChuong": 410,
+        "tieuDe": "Ghế còn chờ chuyến cuối",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-411",
+        "soChuong": 411,
+        "tieuDe": "Phía khuất của trụ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-412",
+        "soChuong": 412,
+        "tieuDe": "Chỗ tờ giấy dừng lại",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-413",
+        "soChuong": 413,
+        "tieuDe": "Dòng dưới giờ ra kho",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-414",
+        "soChuong": 414,
+        "tieuDe": "Quãng trống dưới mái sạp",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-415",
+        "soChuong": 415,
+        "tieuDe": "Ngày nằm trong bìa",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-416",
+        "soChuong": 416,
+        "tieuDe": "Ghế của người hướng dẫn",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-417",
+        "soChuong": 417,
+        "tieuDe": "Bàn phía trong vạch",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-418",
+        "soChuong": 418,
+        "tieuDe": "Qua ngày cuối kỳ",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-419",
+        "soChuong": 419,
+        "tieuDe": "Trang đủ ánh sáng",
+        "arc": "arc-14"
+      },
+      {
+        "id": "chuong-420",
+        "soChuong": 420,
+        "tieuDe": "Đến lượt người nhận",
+        "arc": "arc-14"
+      }
+    ]
+  }
 };
-STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap5.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap6.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
-STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap2.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap3.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap4.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap5.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap6.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap7.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap8.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap9.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap10.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap11.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap12.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap13.trangThai = TRANG_THAI.HOAN_THANH;
+STORY_INFO.tap14.trangThai = TRANG_THAI.HOAN_THANH;
