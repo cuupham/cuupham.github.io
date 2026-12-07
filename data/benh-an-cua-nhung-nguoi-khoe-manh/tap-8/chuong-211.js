@@ -1,0 +1,28 @@
+export const CHUONG = {
+  "id": "chuong-211",
+  "soChuong": 211,
+  "tieuDe": "Tấm liếp ngăn tiếng",
+  "arc": "arc-08",
+  "noiDung": [
+    "Người đàn bà ở xã xa kê ống nghe lên vai, kéo tấm liếp xuống. Phía bên kia liếp có một người đang chọn rổ. Bà bảo cứ lựa, bà sẽ ra tính tiền sau.",
+    "Người giữ máy ở An Bờ gọi đúng vào khoảng bà đã dặn. Hôm trước, từ chỗ bán rau, bà đã hỏi liệu có thể nói riêng với người khám. Lần này bà muốn biết từ chỗ xe thả khách đến phòng ấy hết mấy bước.",
+    "Chị giữ máy đã hỏi người đứng cửa về đoạn cuối. Từ chỗ xe thường dừng ở đầu dốc, người đi bộ phải qua một khoảng trống trước khi vào hành lang có ghế. Nếu đến được đầu dốc, bà có thể gọi để hỏi lối vào.",
+    "“Xe tôi đi thường thả ở chợ dưới. Có hôm lên tận dốc, có hôm tài xế phải quay về sớm.”",
+    "Chị giữ máy đặt đầu bút vào mép tờ giờ. Chỗ quay xe mà người lái của phòng từng gọi thuộc một hành trình khác. Chị để tờ ấy bên cạnh và hỏi người đàn bà có thể biết điểm xuống trước khi trả tiền vé không.",
+    "Ngoài liếp, người mua dựng hai cái rổ vào nhau. Người đàn bà đợi tiếng vành tre thôi cọ mới bảo mai bà có thể hỏi. Bà vẫn mua hàng theo chuyến đó, chỉ chưa từng đi quá chợ dưới.",
+    "“Chuyện đường tôi hỏi được. Chuyện đến khám, chị đừng nhờ họ nhắn giùm.”",
+    "Chị giữ máy đọc lại lời ấy. Rồi chị nhìn đồng hồ. Bác sĩ đang khám người đến trước, liệu khi rảnh có gọi được vẫn còn phải hỏi. Chị dặn nếu tiếng ngoài liếp làm bà khó nói, cứ bảo dừng, hai bên có thể chọn lại giờ.",
+    "Người đàn bà kéo cái ghế con về phía chân cột. Khách sau có thể nghe hai người đổi giờ, bà nghĩ, và chỉ vậy thôi cũng đủ để bắt đầu một câu hỏi. Bà nhờ người giữ máy chờ trong lúc mình ra tính rổ.",
+    "Hai chiếc rổ đi khỏi sạp. Bà lấy tờ bìa có dấu úp hàng, dựng chữ nghỉ về phía lối đi. Bình thường bà chỉ dựng nó lúc đã bán hết.",
+    "Khi bà trở vào, người giữ máy vẫn ở đó. Chị nói bác sĩ có thể dành một khoảng gọi riêng cuối buổi, hỏi lúc ấy bà có giữ được máy không. Bà nghĩ tới nồi cơm và người ở nhà đang chờ bà về nhóm bếp.",
+    "“Muộn hơn một chút thì tôi mất chuyến chở hàng về. Chị hỏi xem có thể gọi trước khi người ta dọn chợ được không.”",
+    "Chị giữ máy đi ra hỏi. Trong ống chỉ còn một tiếng sột soạt khi ống nghe chạm bàn. Người đàn bà mở bàn tay đã nắm suốt từ lúc kéo liếp. Giữa những đường chỉ tay có một vệt bụi tre.",
+    "Bác sĩ có một khoảng trước lúc dọn chợ ngày hôm sau. Chị giữ máy sẽ gọi thẳng vào số đang dùng. Nếu bà bận, chị sẽ để bà gọi lại vào bàn, theo số đã xin được ở hàng rau.",
+    "“Còn nếu mai xe bảo chỉ xuống chợ dưới?”",
+    "“Chị cứ hỏi xe. Lúc bác sĩ gọi, chị nói được mình có thể đến bằng cách nào. Lượt khám sẽ bàn sau.”",
+    "Chị giữ máy đặt tờ giờ riêng vào chỗ mình lấy được khi ngồi. Ô dành cho người đưa đón vẫn bỏ trống. Chị đọc lại số, mốc gọi và điều bà vừa dặn về việc nhắn qua người khác.",
+    "Người đàn bà nhắc đúng mốc, ngay lúc một bàn tay định vén liếp. Bà bước ra phía trước, tự bảo khách đợi. Khi quay lại bà nói thêm rằng nếu ai hỏi, chị cứ để bà tự giải thích việc bà đóng hàng.",
+    "Chị giữ máy nghe xong mới đặt ống xuống. Ngoài hành lang, người đứng cửa vừa dời ghế để nhường lối cho một người chống gậy. Chị gọi ra hỏi nếu có người đi từ chợ dưới lên thì ở đâu họ có thể nghỉ.",
+    "Ở xã xa, người đàn bà nhấc tấm bìa úp hàng lên. Bà treo nó vào chiếc đinh ngay tầm tay, chỗ sáng mai có thể lấy xuống mà không cần mở hết sạp. Tấm liếp vẫn thả quá nửa, che được chiếc ghế con."
+  ]
+};
