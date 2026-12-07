@@ -1,0 +1,27 @@
+export const CHUONG = {
+  "id": "chuong-36",
+  "soChuong": 36,
+  "tieuDe": "Tờ kê dưới đáy hòm",
+  "arc": "arc-02",
+  "noiDung": [
+    "Tờ giấy được đưa tới huyện trong một cái túi may từ vải rèm. Người mang túi giữ hai quai rất thấp. Trên lối vào, họ hỏi thăm đúng tên phòng Tâm đã để lại với người quản kho.",
+    "Hảo đang làm việc ở bàn ngoài. Bà chỉ cái mặt bàn sạch gần cửa sổ và hỏi người mang giấy muốn mở ở đó hay chỉ cần hẹn một buổi khác.",
+    "“Tôi ra lấy cái hòm nhà gửi sửa, tiện ghé đây. Lúc nhấc hòm lên mới nhớ ở đáy còn bìa đựng mấy khoản họ trả thiếu.”",
+    "Người ấy từng chở vật liệu theo chuyến thuê. Họ giữ giấy để đối tiền, có khoản đã trả mà vẫn còn bản của mình. Tấm bìa lật ra, chỗ sống bìa còn kẹp một sợi lạt.",
+    "Tâm tới khi Hảo đã hỏi xong họ muốn ai được xem. Người mang túi cho hai người đọc hàng ghi việc giao, xin che dòng địa chỉ nhận tiền. Họ tự đặt túi lên dòng ấy.",
+    "Giấy ghi giao vật liệu làm bệ chờ dưới dốc kho. Chỗ viết sau chữ kho bị gấp vào đúng vết rách. Một hàng dưới có số phiếu, dấu nhận và ngày, đều đọc được.",
+    "“Tôi giao ngoài dây. Hồi ấy cũng có dây, buộc đâu thì bây giờ tôi chịu. Xe đi đường thấp, đổ xuống, có người ký cho.”",
+    "Tâm hỏi họ đã thấy bệ chưa. Người ấy nheo mắt, kéo một góc giấy về phía sáng rồi nói bấy giờ chỉ nhìn đống vật liệu trút xuống. Khi quay lại lấy chữ ký, xe để ở đầu đường.",
+    "Hảo đọc câu ghi công dụng trên phiếu. Bà hỏi ai viết câu đó. Người mang giấy nhận ra chữ ở chỗ cộng tiền là của mình. Hàng ghi bệ họ không dám nhận.",
+    "Họ nhớ được tờ giấy do người nhận vật liệu gấp đưa qua cửa xe. Sau đó nó nằm trong bìa đòi khoản chênh. Cái mép rách có từ lần móc túi ra đếm tiền ngoài mưa.",
+    "Hảo hỏi có thể chép số để tìm cuống bên cấp phiếu không. Người ấy đồng ý sổ dùng trong phòng giữ số và hàng ghi chỗ nhận. Nếu bên khác cần xem rộng hơn thì hỏi lại.",
+    "Bà đưa một tờ bìa trắng cho họ che địa chỉ. Tâm chép ở góc cửa sổ, đọc từng chữ có thể nhìn thấy rồi chừa đúng đoạn sau chữ kho.",
+    "“Chỗ ngày giao các anh cứ giữ. Tôi còn chở lượt khác sau đó. Cái tôi nhớ chắc là lượt trên giấy này phải lùi xuống dốc, vì hôm ấy quay đầu rất lâu.”",
+    "Hảo hỏi họ có muốn xem hình đường bây giờ không. Họ liếc cái túi vải, bảo còn hẹn lấy hòm. Nếu hôm khác qua, họ sẽ thử chỉ phía chiếc xe đã lùi, không cần đi tới kho.",
+    "Tâm đưa bản chép cho họ xem. Người ấy sửa chữ đứng trước dấu nhận. Họ đã đọc nhiều lần lúc đòi tiền và biết nó là chữ chỉ giao hàng; còn người ký tên là ai thì nét ấy chịu.",
+    "Trước khi gấp giấy, họ tìm một dòng gọn để ghi cách hẹn lại. Hảo bảo ở quầy có thể nhắn về phòng bằng giờ, họ tự mang lời tới khi tiện. Người ấy xin tờ địa chỉ để cất cùng bìa.",
+    "Họ đi được nửa hành lang, quay lại lấy sợi lạt để quên trên bậu. Tâm đưa tận tay. Người ấy giắt nó vào quai túi, bảo đoạn này dùng được để buộc cái hòm trên đường về.",
+    "Còn lại trên bàn là hai hàng có thể hỏi bằng số. Tâm nhìn chữ bệ chờ, nhớ mặt bê tông người kia đã mô tả, rồi kéo hai tờ ra đủ xa để vẫn đọc riêng từng tờ.",
+    "Hảo ghi nguồn chép và phần che, bảo ngày mai bà sẽ xin tìm cuống theo nơi phát hành trước. Tâm mở tờ hình đường, thêm một câu hỏi về đường xe xuống, chừa nguyên khoảng trống ở chân dốc."
+  ]
+};
