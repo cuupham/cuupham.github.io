@@ -106,6 +106,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 231–250",
       "suKien": "Nước làm mất thêm phần mặt bàn, phụ trách giữ giấy gian trên đùi; vòng giữ cửa sổ trượt, chủ và Tần tháo có người nhận lực, cuộn dây thôi dùng và cửa trở về khe hé. Bỏ dùng xe trong chuyến hôm nay; nháp hai câu bà An giữ nhưng chưa nhờ mang. Cha phân biệt lối xưa với đường hiện tại, tự chọn đổi tư thế, thấy nước gần hộp và nhờ Vân giữ hộp rỗng khép trên đùi cô; nền đặt cũ đã ướt. Cha được hỏi trực tiếp, không khỏi trí nhớ hay đầu gối. Thư cuối kín khô chưa nhận, còn lượt C, ba câu chọn ở chương 144 không đổi."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 251–270",
+      "suKien": "Cha phân biệt lối sau bếp nhà bà An với phần đường từ trường chưa biết và từ chối dẫn đi thử. Sau khi dừng lần thử vì gối đau, ông nhận lại hộp rỗng khép nắp lên đùi với Vân đỡ đáy, tự chọn giữ khi ngồi và được hỏi trực tiếp nếu tính dời ghế. Nền cũ ướt, nguồn nước chưa rõ. Vân chưa xỏ giày vì gót rát. Bà An giữ nháp và muốn được hỏi lại về cách nghe con khi có kênh thật, thư cuối còn kín và bà chưa nhận. Chưa có người nhận đi xuống, không mở tuyến. Lượt C tiếp tục, ba câu chọn ở chương 144 giữ nguyên."
     }
   ],
   "quanHe": [
@@ -1861,6 +1865,36 @@ export const STORY_INFO = {
         "id": "chuong-265",
         "soChuong": 265,
         "tieuDe": "Một chiếc giày lấy được",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-266",
+        "soChuong": 266,
+        "tieuDe": "Vệt nước tới chỗ sáng",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-267",
+        "soChuong": 267,
+        "tieuDe": "Không gọi thêm một người xuống",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-268",
+        "soChuong": 268,
+        "tieuDe": "Câu hỏi được phép bỏ",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-269",
+        "soChuong": 269,
+        "tieuDe": "Ngồi hết một lúc",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-270",
+        "soChuong": 270,
+        "tieuDe": "Phần hôm nay",
         "arc": "arc-09"
       }
     ]
