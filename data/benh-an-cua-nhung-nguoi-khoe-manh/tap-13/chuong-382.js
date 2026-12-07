@@ -12,7 +12,7 @@ export const CHUONG = {
     "Khi khám xong, bà lắng nghe đầu khám đọc mốc có thể báo lại nếu cần đổi. Bà chọn giữ giấy, nhắc lại câu được gửi về An Bờ, đợi chị ở quầy cất xong mới theo lối ra bến. Bà không đưa tờ bác sĩ cho ai cầm hộ.",
     "Chị tính chi đang đứng cạnh chỗ bán vé cùng người bàn huyện đã nhận mang tiền. Người ấy đưa cuống cho anh giữ sổ đối giá và điểm xuống. Bà tới trước khi xe mở cửa, nói mình dùng được đúng chuyến đã giữ.",
     "“Giờ này, xuống mái chờ này. Bác đọc lại giúp cháu một lần cho chắc.”",
-    "Bà đọc lại ở chỗ nghe rõ, rồi hỏi nếu tài xế định thả ở lối trên thì nói với ai. Anh giữ sổ đưa vé thẳng cho bà, giữ cuống theo khoản đã giao,.",
+    "Bà đọc lại ở chỗ nghe rõ, rồi hỏi nếu tài xế định thả ở lối trên thì nói với ai. Anh giữ sổ trả cuống cho người bàn huyện; người ấy đưa vé thẳng cho bà và giữ cuống theo khoản đã giao.",
     "“Hỏi ngay lúc lên, bác ạ.” Anh giữ sổ chỉ chỗ mình sẽ đứng cho tới khi xe đi. Bà gài vé vào ngăn ngoài của túi, tìm chỗ ngồi đợi. Còn một quãng dài trước giờ xe. Bà gọi cháu, dặn cứ giao phần tre rồi hẵng ra, nói rõ điểm xuống có mái mà hai bà cháu đã tính, không bảo nó bỏ sạp chạy tới bến.",
     "“Bà ăn gì chưa? Gói mang từ sáng còn trong túi không?”",
     "Bà nhìn gói ở đáy túi, nói sẽ ăn một ít lúc đợi. Chị tính chi kéo ghế trống sang chỗ có bóng; bà nhận ghế nhưng tự quay mặt về lối người lái sẽ đi tới, một tay vẫn đặt trên ngăn ngoài có vé.",

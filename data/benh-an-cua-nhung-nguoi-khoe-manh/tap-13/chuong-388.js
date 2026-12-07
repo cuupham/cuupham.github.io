@@ -16,14 +16,13 @@ export const CHUONG = {
     "“Phần ở bàn hiện chưa có khoản bù công để đối cho anh. Tờ có mặt vẫn hữu ích ở nơi anh chọn để đối việc.”",
     "Anh gấp mẩu chi lại, giữ tờ có mặt trong túi, hỏi nếu tới lúc có nguồn thì mình hỏi ở đầu nào. Chị đưa ngày xem chi, nói bàn có thể trả tình trạng khoản ở mốc đó, hỏi có muốn để đường báo không. Anh vẫn chọn tự gọi; ở chỗ làm đôi lúc phải để máy xa tay.",
     "Chị đọc lại giờ nghe để anh khoanh mốc mình dùng được. Người tính chi ngồi yên cho anh chép; ngoài lối, người giao giấy gọi chị một lần, chị đáp sẽ tới sau khi đọc hết mốc. Anh nghe ngày xem chi lần nữa, sửa chữ vừa viết nhầm rồi trả bút lên bàn.",
-    "“Khoảng thiếu này có cần câu chuyện của tôi để giải thích không?” Anh đứng lên, nhìn tờ công bố chung trên tay người vừa vào, nhận ra chỗ ghi giờ thực đứng và chỗ còn thiếu.",
-    "“Khoảng thiếu ấy có cần tên tôi mới giữ được không?”",
-    "Chị cho anh xem phần giới hạn của đoạn đã công bố, hướng tờ về phía ghế anh. Việc dùng riêng của anh vẫn như lúc anh chọn; nếu anh muốn hỏi về tờ cũ ngoài cửa, chị có thể hẹn so ở huyện. Bìa chưa cho biết được đường tờ ấy đã phát.",
+    "“Khoảng thiếu này có cần câu chuyện của tôi, hay cần tên tôi, mới giữ được không?” Anh đứng lên, nhìn tờ công bố chung trên tay người vừa vào, nhận ra chỗ ghi giờ thực đứng và chỗ còn thiếu.",
+    "Chị hướng tờ về phía ghế anh, nói khoảng thiếu chỉ ghi giờ thực đứng và phần chưa tới; câu chuyện hay tên anh không phải điều kiện để giữ hàng. Việc dùng riêng của anh vẫn như lúc anh chọn; nếu anh muốn hỏi về tờ cũ ngoài cửa, chị có thể hẹn so ở huyện. Bìa chưa cho biết được đường tờ ấy đã phát.",
     "Anh nghĩ một lúc, rồi xin giữ đúng mẩu hỏi giờ. Chị ghi việc đã trả vào chỗ nhận của bàn, đọc lại trước khi cài bìa. Người tính chi đối ngày xem với tờ mình mang rồi đi tiếp, giữ trong tay phần câu hỏi đã được phép dùng.",
     "Ở cửa, anh nhường chỗ cho người vừa mang trang chung vào. Họ hỏi đã tới đúng bàn để nghe cả bản chưa; anh đọc lại hàng giờ ngoài cửa mình vừa xem, chỉ sang phía gian rồi để họ tự nhìn. Anh còn nghe người phụ trách hỏi khách muốn giữ mẩu giờ hay tự chép.",
     "“Nghe cả bản thì sang gian. Ở đây đối mẩu đã gửi thôi.”",
     "Ra khỏi cổng, anh lấy tờ có mặt theo buổi sang túi dễ rút; giấy hẹn khám ở chỗ trong cùng. Anh đi nhanh vì người giao việc đã nói sẽ đợi ở chỗ cũ. Tới đó, anh đặt mẩu giờ hỏi chi sâu hơn dưới nếp túi, đưa ra đúng tờ cần cho cuộc đối công.",
-    "Ngày xem chi anh sẽ tự gọi, không để số ở chỗ làm. Tờ có mặt vẫn dùng ở nơi anh chọn, còn phần công hụt chưa được trả không bị đổi bằng chuyện riêng của anh.",
-    "Anh rời huyện với mốc nghe và ngày hỏi rõ ràng. Công hụt còn nguyên, nhưng quyền giữ giấy khám và tờ có mặt của anh cũng còn nguyên."
+    "“Tờ có mặt đây. Giấy khám tôi giữ.”",
+    "Anh chỉ đặt tờ có mặt lên chỗ đối công, tay còn lại giữ nguyên túi trong có giấy khám và mẩu giờ hỏi chi. Ngày xem chi anh sẽ tự gọi; phần công hụt chưa được trả không bị đổi bằng chuyện riêng của anh."
   ]
 };

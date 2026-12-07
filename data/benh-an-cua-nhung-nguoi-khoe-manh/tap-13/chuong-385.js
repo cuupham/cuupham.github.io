@@ -24,6 +24,6 @@ export const CHUONG = {
     "Chị tập thay chưa có mặt để trả lời. Chị đứng bàn đặt mẩu gọi sang ngăn giờ báo có người, nhờ chị giữ giá hỏi vào buổi gặp đã hẹn. Người ghi dự toán dịch tên chị ấy khỏi hàng người đã nhận, để lần tới chính chị đọc giờ trước khi ghi.",
     "“Chưa nghe chị ấy nói nhận thì chưa ghi tên chị ấy vào hàng đã có người.”",
     "Người ghi dự toán kẹp tờ phiên kế lại. Hàng chưa có tiền nằm đủ trên mặt trước để đọc ra. Chị xếp ca đứng dậy, nhờ người ở cửa giữ trang cho khỏi tuột trong lúc gom tờ về giờ khám; chị còn một lượt phải gọi khi bàn trực máy đổi người.",
-    "Dòng trống không bị xóa để bảng trông đẹp hơn. Ai đọc cũng thấy bến còn thiếu người và tiền, còn ngày hỏi lại nằm cạnh đó như một việc chưa ai được phép quên."
+    "Người ghi dự toán lặng đi, gạch dấu ngoặc vừa định khép dòng rồi viết tên mình cạnh ngày hỏi lại. Phiên sau, chính chị phải mở tập bằng hàng bến chưa có người và tiền, không thể trình một bảng sạch để khỏi giải thích."
   ]
 };
