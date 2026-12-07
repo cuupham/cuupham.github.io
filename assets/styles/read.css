@@ -28,6 +28,7 @@ html, body { background: var(--reader-bg) !important; }
   border-bottom: 1px solid color-mix(in srgb, var(--reader-ink) 16%, transparent);
 }
 .reader-bar-inner {
+  width: min(100% - 2 * var(--gutter), 1100px);
   display: flex;
   align-items: center;
   gap: var(--space-1);
@@ -102,7 +103,7 @@ html, body { background: var(--reader-bg) !important; }
   /* Keep the footer below the first viewport before and after async loading. */
   min-height: 100vh;
   min-height: 100svh;
-  width: min(100% - 2 * var(--gutter), 1300px);
+  width: min(100% - 2 * var(--gutter), 1100px);
   margin-inline: auto;
   padding: 1.25rem 0 var(--space-5);
   font-size: var(--reader-font-size, 24px);
@@ -139,7 +140,7 @@ html, body { background: var(--reader-bg) !important; }
   display: flex;
   justify-content: space-between;
   gap: var(--space-2);
-  width: min(100% - 2 * var(--gutter), 1300px);
+  width: min(100% - 2 * var(--gutter), 1100px);
   margin-inline: auto;
   padding-block: var(--space-2);
 }
@@ -163,7 +164,7 @@ html, body { background: var(--reader-bg) !important; }
   display: flex;
   justify-content: space-between;
   gap: var(--space-2);
-  width: min(100%, 1300px);
+  width: min(100%, 1100px);
   margin-inline: auto;
 }
 @media (min-width: 48rem) {
