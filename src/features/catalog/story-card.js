@@ -3,6 +3,7 @@ import { taoBiaTruyen } from '../cover/cover.js';
 import { urlTruyen } from '../novel/story-data.js';
 
 import { releaseTime } from './dates.js';
+import { genreToneClass } from './genre-tone.js';
 export function storyCard(truyen) {
   const li = document.createElement('li');
   li.className = 'card story-card';
@@ -26,7 +27,7 @@ export function storyCard(truyen) {
   title.append(link);
 
   const genre = document.createElement('span');
-  genre.className = 'genre-chip';
+  genre.className = `genre-chip ${genreToneClass(truyen.theLoai)}`;
   genre.textContent = truyen.theLoai;
 
   const tomTat = document.createElement('p');
