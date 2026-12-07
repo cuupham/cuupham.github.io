@@ -45,6 +45,11 @@ export const STORIES = [
   "theLoai": "Y thuật",
   "tomTat": "Kỹ thuật viên Bùi Tâm phát hiện những công nhân ít nghỉ ốm nhất huyện có cùng một dấu xét nghiệm. Khi manh mối dẫn về một bệnh đã biến khỏi danh mục, anh và người chị làm điều dưỡng ở cơ sở đối thủ phải tìm cách giữ kín bệnh án mà vẫn đưa người cần khám tới chỗ có người chăm sóc.",
   "releasedAt": "2026-12-07",
+    bia: duongDanBia('benh-an-cua-nhung-nguoi-khoe-manh'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
