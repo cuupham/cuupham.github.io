@@ -1672,6 +1672,36 @@ export const STORY_INFO = {
         "soChuong": 235,
         "tieuDe": "Bọc áo không thành vật kê",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-236",
+        "soChuong": 236,
+        "tieuDe": "Bàn tay không đợi sợi dây",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-237",
+        "soChuong": 237,
+        "tieuDe": "Chiếc xe được bỏ khỏi chuyến hôm nay",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-238",
+        "soChuong": 238,
+        "tieuDe": "Chiếc hộp chỉ còn làm chiếc hộp",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-239",
+        "soChuong": 239,
+        "tieuDe": "Hai câu chưa cần một người mang",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-240",
+        "soChuong": 240,
+        "tieuDe": "Kho đồ khi không thử lại",
+        "arc": "arc-08"
       }
     ]
   }
