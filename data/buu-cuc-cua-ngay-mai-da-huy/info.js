@@ -102,6 +102,10 @@ export const STORY_INFO = {
     {
       "moc": "Lượt C, chiều, chương 131–150",
       "suKien": "Vân và Tần nhận/trả các lượt giữ cửa lồng vợ; gót Vân còn rát do cọ giày, không có sửa cửa hay hồi sức miễn phí. Khách may trở lại sân rồi bỏ lượt chờ áo, vẫn chọn lấy dở nhưng chưa trao; nhận mang tin đất phía trường và lời ngắn bà An tới Hạnh có điều kiện, rời sân không hẹn quay/chưa xác nhận tới quầy. Bản dài giữ bà/cháu, nội dung riêng ch149 Vân không biết. Ch144 Vân chọn giữ nguyên câu1–2, thay câu3 bằng “Đừng coi lời cũ là người hôm nay đã nhận việc.”, bỏ lời nhắc lối sau bếp khỏi phần muốn mang; chưa reset nên vẫn nhớ C, chưa chứng lựa chọn mới qua lượt. Bạt chưa bồi/không lấy dải áo hay lượt giúp trừ nợ. Mọi người có nhu cầu đi/ở khác nhau nhưng chưa có tuyến mới; thư cuối chưa nhận, kín khô, túi chưa cháy."
+    },
+    {
+      "moc": "Lượt C, chiều, chương 231–250",
+      "suKien": "Nước làm mất thêm phần mặt bàn, phụ trách giữ giấy gian trên đùi; vòng giữ cửa sổ trượt, chủ và Tần tháo có người nhận lực, cuộn dây thôi dùng và cửa trở về khe hé. Bỏ dùng xe trong chuyến hôm nay; nháp hai câu bà An giữ nhưng chưa nhờ mang. Cha phân biệt lối xưa với đường hiện tại, tự chọn đổi tư thế, thấy nước gần hộp và nhờ Vân giữ hộp rỗng khép trên đùi cô; nền đặt cũ đã ướt. Cha được hỏi trực tiếp, không khỏi trí nhớ hay đầu gối. Thư cuối kín khô chưa nhận, còn lượt C, ba câu chọn ở chương 144 không đổi."
     }
   ],
   "quanHe": [
@@ -1737,6 +1741,36 @@ export const STORY_INFO = {
         "id": "chuong-245",
         "soChuong": 245,
         "tieuDe": "Câu hỏi không tìm lại được",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-246",
+        "soChuong": 246,
+        "tieuDe": "Một tiếng gọi không thành ca trực",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-247",
+        "soChuong": 247,
+        "tieuDe": "Đùi người con nhận một chiếc hộp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-248",
+        "soChuong": 248,
+        "tieuDe": "Lời đáp từ phía chiếc hộp",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-249",
+        "soChuong": 249,
+        "tieuDe": "Một người tự nói phần mình",
+        "arc": "arc-09"
+      },
+      {
+        "id": "chuong-250",
+        "soChuong": 250,
+        "tieuDe": "Việc cha đã làm trong ngày này",
         "arc": "arc-09"
       }
     ]
