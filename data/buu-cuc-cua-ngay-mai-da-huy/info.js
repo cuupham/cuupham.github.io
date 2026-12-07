@@ -1898,6 +1898,132 @@ export const STORY_INFO = {
         "arc": "arc-09"
       }
     ]
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Điểm không thể quay đầu",
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Vệt chân quay lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Phần ngoài mũi giày",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Một tiếng vừa đủ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Mặt sau tờ gấp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Chỗ để mở hai tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-276",
+        "soChuong": 276,
+        "tieuDe": "Tiếng sủi dưới đế",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-277",
+        "soChuong": 277,
+        "tieuDe": "Tay đặt thấp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-278",
+        "soChuong": 278,
+        "tieuDe": "Mép bọc trên đầu gối",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-279",
+        "soChuong": 279,
+        "tieuDe": "Nửa bước ở ngưỡng",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-280",
+        "soChuong": 280,
+        "tieuDe": "Câu trả lời tới trước",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-281",
+        "soChuong": 281,
+        "tieuDe": "Điều bàn tay làm được",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-282",
+        "soChuong": 282,
+        "tieuDe": "Khi sức đổi tay",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-283",
+        "soChuong": 283,
+        "tieuDe": "Lúc tay đang rảnh",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-284",
+        "soChuong": 284,
+        "tieuDe": "Khi còn một ghế để về",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-285",
+        "soChuong": 285,
+        "tieuDe": "Lời để dành cho người nghe",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-286",
+        "soChuong": 286,
+        "tieuDe": "Một góc khăn ra ngoài",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-287",
+        "soChuong": 287,
+        "tieuDe": "Nắp hộp làm chỗ kê",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-288",
+        "soChuong": 288,
+        "tieuDe": "Dòng dừng ở cuối trang",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-289",
+        "soChuong": 289,
+        "tieuDe": "Một việc cho bàn chân",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-290",
+        "soChuong": 290,
+        "tieuDe": "Khoảng để người ta ngồi",
+        "arc": "arc-10"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1913,3 +2039,5 @@ STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
+
+STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
