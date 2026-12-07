@@ -109,6 +109,11 @@ export const STORIES = [
   "theLoai": "Trinh thám",
   "tomTat": "Thợ phục chế Trần Dư nhận làm một bộ gốm tổng hợp, rồi phát hiện chủ bộ sưu tập định dùng vụ tráo để bẫy đội vận chuyển. Muốn lấy lại vật thật trước phiên đấu giá, anh phải đối cả dấu nung lẫn lời hứa của người thầy đang nhận phía bên kia hợp đồng.",
   "releasedAt": "2026-12-06",
+    bia: duongDanBia('bao-tang-nhung-vat-chua-tung-co'),
+    biaMeta: { width: 1024, height: 1536, variants: [
+      { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-256.webp', width: 256, height: 384 },
+      { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-512.webp', width: 512, height: 768 },
+    ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
