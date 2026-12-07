@@ -1642,6 +1642,36 @@ export const STORY_INFO = {
         "soChuong": 230,
         "tieuDe": "Kho còn lại trong một ngày",
         "arc": "arc-08"
+      },
+      {
+        "id": "chuong-231",
+        "soChuong": 231,
+        "tieuDe": "Một mặt bàn không nhận thêm",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-232",
+        "soChuong": 232,
+        "tieuDe": "Tập giấy đi cùng người giữ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-233",
+        "soChuong": 233,
+        "tieuDe": "Khi vòng dây đổi chỗ",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-234",
+        "soChuong": 234,
+        "tieuDe": "Trả cánh cửa về một khe hở",
+        "arc": "arc-08"
+      },
+      {
+        "id": "chuong-235",
+        "soChuong": 235,
+        "tieuDe": "Bọc áo không thành vật kê",
+        "arc": "arc-08"
       }
     ]
   }
