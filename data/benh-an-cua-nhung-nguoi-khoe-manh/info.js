@@ -726,7 +726,134 @@ export const STORY_INFO = {
         "arc": "arc-03"
       }
     ]
-  }
+  },
+    "tap4": {
+      "id": "tap-4",
+      "tenTap": "Tập 4 · Ca tối",
+      "cacChuong": [
+        {
+          "id": "chuong-91",
+          "soChuong": 91,
+          "tieuDe": "Phút giao ca",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-92",
+          "soChuong": 92,
+          "tieuDe": "Giờ của người đi",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-93",
+          "soChuong": 93,
+          "tieuDe": "Bàn tay đang ướt",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-94",
+          "soChuong": 94,
+          "tieuDe": "Chuyến về trên giấy",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-95",
+          "soChuong": 95,
+          "tieuDe": "Chỗ đổi ở đầu đường",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-96",
+          "soChuong": 96,
+          "tieuDe": "Một chỗ có giờ bắt đầu",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-97",
+          "soChuong": 97,
+          "tieuDe": "Ghế dưới bóng đèn",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-98",
+          "soChuong": 98,
+          "tieuDe": "Nồi còn trên bếp",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-99",
+          "soChuong": 99,
+          "tieuDe": "Bữa cơm để phần",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-100",
+          "soChuong": 100,
+          "tieuDe": "Hai đầu cột",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-101",
+          "soChuong": 101,
+          "tieuDe": "Tờ còn ở ngăn sáng",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-102",
+          "soChuong": 102,
+          "tieuDe": "Từ cổng xuống",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-103",
+          "soChuong": 103,
+          "tieuDe": "Ngoài khoản đã chi",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-104",
+          "soChuong": 104,
+          "tieuDe": "Việc đi cùng chiếc khay",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-105",
+          "soChuong": 105,
+          "tieuDe": "Người có chùm chìa",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-106",
+          "soChuong": 106,
+          "tieuDe": "Mặt sau của tờ giao",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-107",
+          "soChuong": 107,
+          "tieuDe": "Phần còn ở cửa trong",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-108",
+          "soChuong": 108,
+          "tieuDe": "Quãng tự gọi",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-109",
+          "soChuong": 109,
+          "tieuDe": "Khi cửa còn sáng",
+          "arc": "arc-04"
+        },
+        {
+          "id": "chuong-110",
+          "soChuong": 110,
+          "tieuDe": "Giờ đã có người nhận",
+          "arc": "arc-04"
+        }
+      ]
+    }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap4.trangThai = TRANG_THAI.DANG_RA;
