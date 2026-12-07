@@ -16,13 +16,13 @@ export const CHUONG = {
     "Người giữ giá chỉ hàng mới ở kính. Chị coi phòng đứng ngoài đón người sau, có thể để ghế sát cửa vì không còn báo dưới lối. Từ trong, người tập nghe tiếng nhường nhau ở bậc, rồi người nhận buổi sau kéo ghế cho khách. Âm thanh ấy báo phần việc của chị sắp phải trao.",
     "Khách đến muốn nghe bản từ đầu. Người tập nhìn mốc mình rời; chị còn đủ đọc đoạn đầu, phần sau đã có người nhận. Chị nói trước, hỏi họ muốn chờ người sau đọc liền hay nghe phần đầu ngay, thay vì bắt đầu rồi bỏ dở giữa câu.",
     "“Tôi nghe phần đầu ngay. Tới đâu chị phải đi thì chị cứ trao.”",
-    "Chị đọc hết phần đã ghé theo các buổi trước, dừng vừa đến chỗ sang trang thêm. Chị đưa bìa cho người đã treo túi, chỉ câu đang chờ, nghe chị ấy đọc tiếp từ đầu đoạn. Bàn tay chị rời bìa chậm hơn thường lệ; trao đúng lúc khó hơn giữ thêm vài phút cho trọn lượt.",
-    "“Chị trao bìa đi, tôi đọc tiếp từ câu đang chờ.”",
+    "Chị đọc hết phần đã ghé theo các buổi trước, dừng vừa đến chỗ sang trang thêm. Chị chỉ câu đang chờ cho người đã treo túi, nhưng vẫn giữ mép bìa trong tay, chưa trao ngay.",
+    "“Chị trao bìa đi, tôi đọc tiếp từ câu đang chờ.” Người tập mới đưa bìa sang, nghe chị ấy đọc tiếp từ đầu đoạn. Bàn tay chị rời bìa chậm hơn thường lệ; trao đúng lúc khó hơn giữ thêm vài phút cho trọn lượt.",
     "Khi đứng dậy, chị thấy người mang thùng vẫn dò chỗ đi qua bậc. Anh tự nhấc thùng né vào bên để chị ra. Chị giữ giá nghe họ chào nhau, nhìn người tập xuống hết bậc trước mốc đã hẹn. Không ai gọi chị quay lại giải thích thêm; sự yên ổn ấy làm chị vừa mừng vừa hụt.",
     "Người tập đo quãng ra bến bằng chuyến thật của mình. Chị còn xếp hàng mua vé, tới lúc lên được thì hàng đã ngắn. Chị nhớ từ lúc trao bìa đến lúc thấy cửa xe, giữ mẩu giờ trong tay thay vì cất ngay.",
-    "Từ bến, chị thấy người giữ giá ra đỡ khách có túi nặng. Qua vai khách chỉ còn một góc kính. Chị nghĩ lần tới sẽ báo trước đoạn mình rời, để người tới trông thấy lịch kể cả lúc ghế trong gian đã đổi người.",
-    "“Lần tới tôi báo trước đoạn mình rời.”",
+    "Từ bến, chị thấy người giữ giá ra đỡ khách có túi nặng. Qua vai khách chỉ còn một góc kính. Chị nghĩ người tới cần trông thấy lịch và mốc đổi người, kể cả khi ghế trong gian đã có người khác ngồi.",
     "Ở gian, chị đứng bàn đối phần giao với người nhận sau. Trang chung được đọc hết cho khách cuối buổi; câu hỏi chỗ từng gửi vẫn theo đầu giữ. Chị ghi người thay đã làm đủ đoạn của mình trong giờ có người nhận kế, không ghi cả buổi thuộc về một người.",
-    "Ngày sau, người tập nói còn đủ đường ra bến nếu xe đẩy đã dời và được rời đúng mốc. Chị ký nhận buổi có các điều kiện ấy. Người giữ giá đặt tờ giờ sát kính, thử đọc dưới bóng của chính mình trước khi đưa chị coi phòng khóa giá."
+    "“Lần tới tôi báo trước đoạn mình rời. Tôi còn đủ đường ra bến nếu xe đẩy đã dời và được rời đúng mốc.” Ngày sau, người tập nói vậy với chị đứng bàn khi nhận buổi mới.",
+    "Chị ký nhận buổi có các điều kiện ấy. Người giữ giá đặt tờ giờ sát kính, thử đọc dưới bóng của chính mình trước khi đưa chị coi phòng khóa giá."
   ]
 };
