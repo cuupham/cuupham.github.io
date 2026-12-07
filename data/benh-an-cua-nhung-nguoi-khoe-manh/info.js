@@ -913,72 +913,192 @@ export const STORY_INFO = {
       }
     ]
   },
-    "tap5": {
-      "id": "tap-5",
-      "tenTap": "Tập 5 · Ngày ghi hết hiệu lực",
-      "cacChuong": [
-        {
-          "id": "chuong-121",
-          "soChuong": 121,
-          "tieuDe": "Ngày có ở lề",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-122",
-          "soChuong": 122,
-          "tieuDe": "Mặt sau của tờ phát",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-123",
-          "soChuong": 123,
-          "tieuDe": "Tờ được đưa qua cửa",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-124",
-          "soChuong": 124,
-          "tieuDe": "Khoảng giữa hai gạch",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-125",
-          "soChuong": 125,
-          "tieuDe": "Phần có thể ký ngay",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-126",
-          "soChuong": 126,
-          "tieuDe": "Tờ ông để trên cùng",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-127",
-          "soChuong": 127,
-          "tieuDe": "Bàn giữ trong lúc chờ",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-128",
-          "soChuong": 128,
-          "tieuDe": "Chỗ cho người đọc khác",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-129",
-          "soChuong": 129,
-          "tieuDe": "Chỗ nhận lời hỏi",
-          "arc": "arc-05"
-        },
-        {
-          "id": "chuong-130",
-          "soChuong": 130,
-          "tieuDe": "Cùng một mặt đọc",
-          "arc": "arc-05"
-        }
-      ]
-    }
+  "tap5": {
+    "id": "tap-5",
+    "tenTap": "Tập 5 · Ngày ghi hết hiệu lực",
+    "cacChuong": [
+      {
+        "id": "chuong-121",
+        "soChuong": 121,
+        "tieuDe": "Ngày có ở lề",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-122",
+        "soChuong": 122,
+        "tieuDe": "Mặt sau của tờ phát",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-123",
+        "soChuong": 123,
+        "tieuDe": "Tờ được đưa qua cửa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-124",
+        "soChuong": 124,
+        "tieuDe": "Khoảng giữa hai gạch",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-125",
+        "soChuong": 125,
+        "tieuDe": "Phần có thể ký ngay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-126",
+        "soChuong": 126,
+        "tieuDe": "Tờ ông để trên cùng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-127",
+        "soChuong": 127,
+        "tieuDe": "Bàn giữ trong lúc chờ",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-128",
+        "soChuong": 128,
+        "tieuDe": "Chỗ cho người đọc khác",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-129",
+        "soChuong": 129,
+        "tieuDe": "Chỗ nhận lời hỏi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-130",
+        "soChuong": 130,
+        "tieuDe": "Cùng một mặt đọc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-131",
+        "soChuong": 131,
+        "tieuDe": "Mép giấy nhô ra",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-132",
+        "soChuong": 132,
+        "tieuDe": "Ngày ở hai đầu",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-133",
+        "soChuong": 133,
+        "tieuDe": "Một mặt khi qua tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-134",
+        "soChuong": 134,
+        "tieuDe": "Trước giờ đếm bao",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-135",
+        "soChuong": 135,
+        "tieuDe": "Đoạn đường còn dư",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-136",
+        "soChuong": 136,
+        "tieuDe": "Giá tới chỗ có người đón",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-137",
+        "soChuong": 137,
+        "tieuDe": "Người cầm đầu dây",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-138",
+        "soChuong": 138,
+        "tieuDe": "Chỗ có thể tì",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-139",
+        "soChuong": 139,
+        "tieuDe": "Chìa ở lòng bàn tay",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-140",
+        "soChuong": 140,
+        "tieuDe": "Những ô qua buổi trưa",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-141",
+        "soChuong": 141,
+        "tieuDe": "Dòng bên cạnh",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-142",
+        "soChuong": 142,
+        "tieuDe": "Khi hàng còn buộc dở",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-143",
+        "soChuong": 143,
+        "tieuDe": "Câu để dưới chữ ký",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-144",
+        "soChuong": 144,
+        "tieuDe": "Mặt sau tờ phân chuyến",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-145",
+        "soChuong": 145,
+        "tieuDe": "Khi người đến tự đọc",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-146",
+        "soChuong": 146,
+        "tieuDe": "Lượt đọc lại không hẹn",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-147",
+        "soChuong": 147,
+        "tieuDe": "Lời nhắn trước lúc mở hàng",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-148",
+        "soChuong": 148,
+        "tieuDe": "Chỗ bìa được trả",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-149",
+        "soChuong": 149,
+        "tieuDe": "Phần trả được trong buổi",
+        "arc": "arc-05"
+      },
+      {
+        "id": "chuong-150",
+        "soChuong": 150,
+        "tieuDe": "Thứ cần đem qua cổng",
+        "arc": "arc-05"
+      }
+    ]
+  }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
