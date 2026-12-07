@@ -1898,6 +1898,42 @@ export const STORY_INFO = {
         "arc": "arc-09"
       }
     ]
+  },
+  "tap10": {
+    "id": "tap-10",
+    "tenTap": "Tập 10 · Điểm không thể quay đầu",
+    "cacChuong": [
+      {
+        "id": "chuong-271",
+        "soChuong": 271,
+        "tieuDe": "Vệt chân quay lại",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-272",
+        "soChuong": 272,
+        "tieuDe": "Phần ngoài mũi giày",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-273",
+        "soChuong": 273,
+        "tieuDe": "Một tiếng vừa đủ",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-274",
+        "soChuong": 274,
+        "tieuDe": "Mặt sau tờ gấp",
+        "arc": "arc-10"
+      },
+      {
+        "id": "chuong-275",
+        "soChuong": 275,
+        "tieuDe": "Chỗ để mở hai tay",
+        "arc": "arc-10"
+      }
+    ]
   }
 };
 STORY_INFO.trangThai = TRANG_THAI.DANG_RA;
@@ -1913,3 +1949,5 @@ STORY_INFO.tap7.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap8.trangThai = TRANG_THAI.DANG_RA;
 
 STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
+
+STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
