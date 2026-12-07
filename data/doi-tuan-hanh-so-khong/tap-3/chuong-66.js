@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Dực ghi giờ sinh của mỗi cú vào sổ, Rào sửa biểu tượng để nhìn nhanh. Xung vẫn chỉ ba va chạm chuẩn tối đa, luôn qua tiếp xúc thấy được. Điều mới nằm giữa lúc một người được phép đi và người kia xác nhận đã nhường chỗ, không nằm trong cánh tay nóng thêm sau tiếng reo tưởng tượng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực ghi giờ sinh của mỗi cú vào sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
