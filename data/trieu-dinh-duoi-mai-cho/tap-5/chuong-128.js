@@ -6,10 +6,10 @@ export const CHUONG = {
   "noiDung": [
     "Người coi thu đặt một chén mực mới ở cuối bàn. Ông hỏi Vân có thể dùng nửa buổi rảnh để chép liền mấy trang theo việc đã phân. Nếu đủ nét, ông cho anh làm tiếp phần đem ra đọc ở bàn sau.",
     "Vân tính giờ người giữ sổ hẹn có người phụ bàn. Chỉ buổi ấy Sử xong việc cân sớm, còn người từng giữ xe nói sẽ đến nếu được hỏi tận mặt. Anh có thể nhận chép rồi dời họ, nhưng tờ đã mở phải lại cất vào bó sau buổi.",
-    "— Cháu làm xong phần đã nhận trước. Nửa buổi này cháu xin giữ để đối giấy ở bậc cũ.",
+    "“Cháu làm xong phần đã nhận trước. Nửa buổi này cháu xin giữ để đối giấy ở bậc cũ.”",
     "Người coi thu hỏi anh đã trông thấy mệnh thu nào chưa. Anh kể một đồng vừa được trả tận tay, đọc việc giao vật liệu mới thấy và nói mình còn phải dẫn người biết việc đến. Ông nghe đến tên Cẩn thì ngẩng lên hỏi tờ có ở đây không.",
     "Vân nói bản son đã được đọc ở phòng sổ cùng Hạnh, bà cầm về. Ông hỏi sao anh chưa mang theo để đưa vào tập. Anh lấy mẩu đã ghi ai giữ tờ ra, cho ông xem lời bà chịu tới khi có buổi và dòng cần đọc rõ.",
-    "— Việc chép mấy trang tôi giao người khác trong buổi. Phần bậc, anh đem cho tôi câu hỏi rõ từng khoản, có người giữ bản đọc riêng thì càng dễ hỏi lại.",
+    "“Việc chép mấy trang tôi giao người khác trong buổi. Phần bậc, anh đem cho tôi câu hỏi rõ từng khoản, có người giữ bản đọc riêng thì càng dễ hỏi lại.”",
     "Vân thu mẩu giấy. Ghế cuối bàn để gần cửa hơn ghế anh thường ngồi, ánh sáng chiếu thẳng xuống nét. Anh nhìn chén mực mới, nhận ra mình đã ngồi chờ được giao thử phần đọc ở đó nhiều hơn một buổi.",
     "Trước khi quay về bàn mình, anh hỏi người coi thu có cần anh đặt sẵn tờ theo thứ tự để người đến sau lấy. Ông bảo anh gấp mép một trang còn phải kiểm số. Vân mở đến đúng hàng đã xem buổi sáng. Anh nhớ câu định hỏi khi tự đem trang ấy ra đọc, bèn ghi chỗ cần kiểm ở mẩu đặt bên chén.",
     "Anh làm hết trang đang cầm, đọc lại chỗ số và đưa sang tay người kiểm. Người ngồi cuối bàn đã tới lúc anh cất bút. Anh dịch cái ghế cho người ấy ngồi, nhắc có chỗ đọng mực dưới đáy chén.",
