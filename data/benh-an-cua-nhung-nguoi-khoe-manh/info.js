@@ -1,0 +1,238 @@
+import { TRANG_THAI } from "../stories.js";
+export const STORY_INFO = {
+  "id": "benh-an-cua-nhung-nguoi-khoe-manh",
+  "tieuDe": "Bệnh Án Của Những Người Khỏe Mạnh",
+  "trangThai": TRANG_THAI.DANG_RA,
+  "nhanVat": [
+    {
+      "id": "bui-tam",
+      "ten": "Bùi Tâm",
+      "aliases": [
+        "Tâm"
+      ],
+      "vaiTro": "Kỹ thuật viên xét nghiệm tuyến huyện, hỏi kỹ về công việc cũ. Anh chịu trách nhiệm phần xét nghiệm và giới hạn của nó."
+    },
+    {
+      "id": "bui-thu",
+      "ten": "Bùi Thu",
+      "aliases": [
+        "Thu"
+      ],
+      "vaiTro": "Chị gái Tâm, điều dưỡng ở Phòng khám An Bờ. Chị tổ chức lượt chăm sóc và để người bệnh quyết định ai được nhận thông tin của mình."
+    },
+    {
+      "id": "tran-hao",
+      "ten": "Trần Hảo",
+      "aliases": [
+        "Hảo"
+      ],
+      "vaiTro": "Phụ trách phòng xét nghiệm huyện. Bà giữ tài liệu đối chiếu và đứng tên đầu mối khi phòng gửi yêu cầu xác minh."
+    },
+    {
+      "id": "le-ly",
+      "ten": "Lê Lý",
+      "aliases": [
+        "Lý",
+        "ông Lý"
+      ],
+      "vaiTro": "Công nhân kho, từng được gọi đi giữ bạt ban đêm ở kho cũ. Ông đưa đón cháu và tự chọn nội dung được báo cho xưởng."
+    }
+  ],
+  "timeline": [
+    {
+      "moc": "Chương 1–2 · đầu đợt khám",
+      "suKien": "Ba bản ghi có vệt trùng vị trí. Tâm giữ phiếu để người khám trao đổi riêng. Ông Lý cho ghi việc giữ bạt ở kho cũ bên kia đê vào các đêm được gọi."
+    },
+    {
+      "moc": "Chương 3–5 · từ bữa tối tới buồng theo dõi",
+      "suKien": "Thu đề nghị cho ông Lý tự chọn phạm vi bàn giao. Hảo cho Tâm xem bản đối chiếu ghi Đê Mù. Ông Lý quay lại trạm vì choáng và được bác sĩ giữ theo dõi qua đêm."
+    },
+    {
+      "moc": "Chương 6–8 · sau đêm theo dõi và lần hẹn kế",
+      "suKien": "Ông Lý được trao lại cho đầu mối theo dõi của huyện và chọn trao đổi hẹp với An Bờ. Tờ trả lời xưởng không kèm bệnh án. Ông Lý lỡ chuyến ở điểm đón cũ sau khi đưa cháu tới trường, gọi quầy và chờ hẹn mới."
+    },
+    {
+      "moc": "Chương 9–10 · sau lần lỡ hẹn",
+      "suKien": "Tìm được dấu vết hành chính của mục Đê Mù. Huyện cấp đầu mối nhận yêu cầu xác minh. Ông Lý có người liên hệ và người xác nhận lịch kế tiếp."
+    }
+  ],
+  "quanHe": [
+    "Bùi Tâm — Bùi Thu: chị em, thương nhau và tranh luận về việc chia sẻ hồ sơ để nối lượt chăm sóc.",
+    "Bùi Tâm — Trần Hảo: đồng nghiệp, cùng chịu trách nhiệm về cách ghi nhận và bàn giao kết quả.",
+    "Bùi Tâm — Lê Lý: kỹ thuật viên và người bệnh, quyền quyết định chia sẻ tiền sử thuộc về ông Lý.",
+    "Bùi Thu — Lê Lý: điều dưỡng và người bệnh, phạm vi bàn giao do ông Lý chọn."
+  ],
+  "mucTieuChuong": 420,
+  "cacArc": [
+    {
+      "id": "arc-01",
+      "ten": "Vệt tro",
+      "tuChuong": 1,
+      "denChuong": 30,
+      "tomTat": "Tách dấu lặp khỏi phán quyết đủ sức lao động. Đối chiếu nguồn giấy Đê Mù và giữ được một đầu mối chăm sóc có hẹn cho cụm đầu, kể cả người mất ca."
+    },
+    {
+      "id": "arc-02",
+      "ten": "Bên kia đê",
+      "tuChuong": 31,
+      "denChuong": 60,
+      "tomTat": "Dựng lại vị trí các ca ở kho cũ từ lời khai tự nguyện và vật chứng, đưa người làm gọi theo đêm trở lại phạm vi tìm kiếm."
+    },
+    {
+      "id": "arc-03",
+      "ten": "Những người giữ bạt",
+      "tuChuong": 61,
+      "denChuong": 90,
+      "tomTat": "Kiểm tại sao người cùng đứng dưới mái có kết quả khác nhau, sửa cách nhận diện nhóm và chi trả lượt tái khám bị bỏ sót."
+    },
+    {
+      "id": "arc-04",
+      "ten": "Ca tối",
+      "tuChuong": 91,
+      "denChuong": 120,
+      "tomTat": "Mở một lượt khám ngoài giờ thực sự có người tiếp nhận rồi giải quyết ai thay phần việc chăm sóc bị đẩy từ ngày sang đêm."
+    },
+    {
+      "id": "arc-05",
+      "ten": "Ngày ghi hết hiệu lực",
+      "tuChuong": 121,
+      "denChuong": 150,
+      "tomTat": "Đối sổ hai nơi và tìm căn cứ hành chính khiến mục Đê Mù mất đường ghi. Lưu cả ý kiến bất đồng về bằng chứng."
+    },
+    {
+      "id": "arc-06",
+      "ten": "Phiếu ra cổng",
+      "tuChuong": 151,
+      "denChuong": 180,
+      "tomTat": "Tách quyền đi làm khỏi hồ sơ trao đổi chuyên môn, giải quyết khi người làm theo hợp đồng ngắn bị trả giá cho khoảng trống thông tin."
+    },
+    {
+      "id": "arc-07",
+      "ten": "Một mùa tay run",
+      "tuChuong": 181,
+      "denChuong": 210,
+      "tomTat": "Đợt thiếu người và chuyển tuyến dài làm lộ cái giá của công việc chăm sóc. Thu gặp tổn thương có nguyên nhân được thể hiện trước hậu quả, bắt đầu kế hoạch phục hồi."
+    },
+    {
+      "id": "arc-08",
+      "ten": "Đường vòng",
+      "tuChuong": 211,
+      "denChuong": 240,
+      "tomTat": "Người bệnh giới hạn việc chia sẻ và vẫn có lối quay lại. Thử lối chăm sóc xã xa bằng người và thời gian thực có."
+    },
+    {
+      "id": "arc-09",
+      "ten": "Những chữ ký đối diện",
+      "tuChuong": 241,
+      "denChuong": 270,
+      "tomTat": "Đối chứng lời giải về dấu và hồ sơ cũ với phản biện độc lập; sửa thông báo sai, ghi phần bằng chứng chưa thể suy ra."
+    },
+    {
+      "id": "arc-10",
+      "ten": "Chi phí một chỗ ngồi",
+      "tuChuong": 271,
+      "denChuong": 300,
+      "tomTat": "Buộc các bên nhận phần chi phí theo dõi và bù đường đi qua một kỳ thử, kể cả nhu cầu không khớp nhóm ban đầu."
+    },
+    {
+      "id": "arc-11",
+      "ten": "Hồ sơ do người bệnh giữ",
+      "tuChuong": 301,
+      "denChuong": 330,
+      "tomTat": "Xác lập quyền truy cập và sửa sai, thử quy trình khi người bệnh đi khỏi địa bàn hoặc không đồng ý công bố."
+    },
+    {
+      "id": "arc-12",
+      "ten": "Sổ đứng ngoài xưởng",
+      "tuChuong": 331,
+      "denChuong": 360,
+      "tomTat": "Lập kênh báo cáo độc lập, kiểm tính đại diện và chuẩn bị người phụ trách thay thế khi hợp đồng cũ hết."
+    },
+    {
+      "id": "arc-13",
+      "ten": "Kỳ dự toán",
+      "tuChuong": 361,
+      "denChuong": 390,
+      "tomTat": "Công khai kết quả tổng hợp có giới hạn, giữ đủ suất chăm sóc qua phiên dự toán và bàn giao vai trò theo khả năng thực của Thu."
+    },
+    {
+      "id": "arc-14",
+      "ten": "Người còn lịch hẹn",
+      "tuChuong": 391,
+      "denChuong": 420,
+      "tomTat": "Bảo vệ kênh báo cáo qua kỳ ngân sách đầu và bàn giao kế hoạch chăm sóc cá nhân. Chương 420 khép lại tại bàn xét nghiệm của Tâm và buổi hướng dẫn của Thu."
+    }
+  ],
+  "kyThuat": [],
+  "highlightTechniques": {
+    "fromChapter": 1,
+    "mode": "first-per-chapter"
+  },
+  "tap1": {
+    "id": "tap-1",
+    "tenTap": "Tập 1 · Vệt tro",
+    "trangThai": TRANG_THAI.DANG_RA,
+    "cacChuong": [
+      {
+        "id": "chuong-1",
+        "soChuong": 1,
+        "tieuDe": "Ba phiếu đi làm",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-2",
+        "soChuong": 2,
+        "tieuDe": "Chỗ từng đứng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-3",
+        "soChuong": 3,
+        "tieuDe": "Canh rau để nguội",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-4",
+        "soChuong": 4,
+        "tieuDe": "Mặt sau tờ đối chiếu",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-5",
+        "soChuong": 5,
+        "tieuDe": "Chiếc ghế ngoài giờ",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-6",
+        "soChuong": 6,
+        "tieuDe": "Sau lượt đầu tiên",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-7",
+        "soChuong": 7,
+        "tieuDe": "Một dòng gửi xưởng",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-8",
+        "soChuong": 8,
+        "tieuDe": "Chuyến xe đã qua",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-9",
+        "soChuong": 9,
+        "tieuDe": "Hộc mục lục",
+        "arc": "arc-01"
+      },
+      {
+        "id": "chuong-10",
+        "soChuong": 10,
+        "tieuDe": "Có người đợi máy",
+        "arc": "arc-01"
+      }
+    ]
+  }
+};
