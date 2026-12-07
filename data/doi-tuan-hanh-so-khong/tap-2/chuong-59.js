@@ -12,3 +12,18 @@ export const CHUONG = {
     "Cậu gửi thư, về phòng thử ba bước theo chỉ định rồi nghỉ. Ngoài sân trọ, Hổ Phách cũng đang phơi băng tay. Không có cú đánh đẹp nào trong ngày ấy, chỉ những người còn đủ tay để tự buộc thư và đủ thời gian chờ nó tới nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dực gửi thư rồi về phòng nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

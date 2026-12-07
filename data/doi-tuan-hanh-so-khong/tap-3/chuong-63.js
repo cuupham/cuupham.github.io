@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, ba khăn được giặt cùng băng, Rào kiểm gót chân mới hơi đỏ. Dực ghi nhận một điểm chạm, không có lần vay xung nào để kể. Ở bàn bên, Yên đang sửa mũi tên cổng trên giấy; chiếc khăn trắng nằm giữa những nét ấy, đủ nhỏ để cậu học quyết định mà chưa đặt cả giải lên vai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba khăn trắng giặt cùng băng sau buổi tập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

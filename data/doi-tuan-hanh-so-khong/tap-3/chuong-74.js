@@ -11,3 +11,18 @@ export const CHUONG = {
     "Ra ghế, họ kiểm vai, gót và cổ chân trước khi đọc bảng. Bãi ghi chuỗi tốt hơn, chưa cấp Dệt Nhịp vì một trận thắng. Dực vẫn cười, không thấy chữ chưa phá hỏng niềm vui. Họ vừa dùng được điều đã tập trong một trận đối thủ không nhường, đủ để bữa cơm tối có nhiều tiếng nói hơn ngày trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội kiểm vai, gót và cổ chân sau trận thắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

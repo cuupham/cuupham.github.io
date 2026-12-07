@@ -11,3 +11,18 @@ export const CHUONG = {
     "Tối, Yên treo cờ dưới ánh đèn để cả ba thấy, tự đọc giờ tập trung và bữa sáng. Dực gửi thư ngắn về quầy bánh, Rào tháo giày kiểm gót rồi cất cạnh cửa. Ngoài thành, cờ giải đã được kéo lên. Họ chưa thắng ai trong liên khu, nhưng đã tới đêm trước trận với ba người còn đủ sức tự buộc dây cho ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Yên treo cờ dưới ánh đèn trước ngày đấu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

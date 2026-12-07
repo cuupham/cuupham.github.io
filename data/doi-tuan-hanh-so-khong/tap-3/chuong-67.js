@@ -11,3 +11,18 @@ export const CHUONG = {
     "Chiều, họ về trọ với những vệt phấn ở gấu quần. Bãi hỏi đã biết phía sau vách có gì chưa. Yên cười mệt, đáp có lúc vẫn không biết và bây giờ đội có chỗ đứng khi điều ấy xảy ra. Ông cho xem tiếp bài, chân vẫn kê yên trên đệm, không cần bước qua sân để câu trả lời có trọng lượng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội về trọ với vệt phấn ở gấu quần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/doi-tuan-hanh-so-khong/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
