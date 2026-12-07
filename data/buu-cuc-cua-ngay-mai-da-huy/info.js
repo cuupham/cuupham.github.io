@@ -1456,6 +1456,36 @@ export const STORY_INFO = {
         "soChuong": 200,
         "tieuDe": "Đầu dây hỏi lại tên mẹ",
         "arc": "arc-07"
+      },
+      {
+        "id": "chuong-201",
+        "soChuong": 201,
+        "tieuDe": "Không nhờ ai gật đầu thay mẹ",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-202",
+        "soChuong": 202,
+        "tieuDe": "Mảnh bìa dành cho chuyến về",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-203",
+        "soChuong": 203,
+        "tieuDe": "Nước hắt qua mép bìa",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-204",
+        "soChuong": 204,
+        "tieuDe": "Cánh cổng khép thêm một khoảng",
+        "arc": "arc-07"
+      },
+      {
+        "id": "chuong-205",
+        "soChuong": 205,
+        "tieuDe": "Tin được gọi tới cửa phòng",
+        "arc": "arc-07"
       }
     ]
   }
