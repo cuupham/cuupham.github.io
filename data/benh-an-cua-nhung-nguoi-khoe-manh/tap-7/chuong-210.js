@@ -1,0 +1,24 @@
+export const CHUONG = {
+  "id": "chuong-210",
+  "soChuong": 210,
+  "tieuDe": "Tiếng gọi từ bàn trong",
+  "arc": "arc-07",
+  "noiDung": [
+    "Người mới giữ máy gọi sang bàn trong trước khi Thu kịp mở túi. Có người muốn hỏi về đường từ xã xa, nghe được số qua một người bán rau. Chị ấy ghi chỗ phải đi vòng và hỏi người gọi sẽ xuống xe ở đâu.",
+    "Thu đã đến cho khoảng ngồi nói với người mới. Người đứng cửa đang có mặt, để lại chiếc ghế bên bàn. Chị đặt túi xuống đúng nơi tay phải với tới, nghe người mới hỏi người ở đầu dây muốn được gọi lại vào lúc nào.",
+    "Đầu dây nói ở đây mỗi lần đi qua được một chỗ mới biết xe chạy tới đâu. Nếu phải lên tuyến trên, người ấy muốn biết trước phải giữ lại mấy giờ, vì chỉ có người ở nhà trong một đoạn.",
+    "Người mới giữ máy nhìn về phía Thu một lần. Thu hỏi nhỏ hôm nay bàn có thể trả lời được phần nào. Chị kia mở tờ giờ đã có người, trả lời về lúc có thể hỏi tại An Bờ và xin một khoảng gọi lại cho chuyện đường xa.",
+    "Người gọi hỏi có thể nói riêng với người khám khi tới không. Chị giữ máy nói có thể hẹn lúc có người tiếp, hỏi người ấy muốn mình chỉ ghi số và khoảng gọi. Thu nghe tiếng chị đọc lại đúng hai điều vừa được đồng ý.",
+    "Tờ về cổng lớn còn ở cạnh máy, có giờ người mở lối đứng đầu buổi. Người mới nhìn nó rồi tự đặt sang bên. Chưa có lượt đi, bác sĩ còn phải nghe người gọi cần gì trước khi họ bàn tới chuyện xe.",
+    "Thu hỏi nếu máy reo giữa lúc người ra cửa cần giúp ghế thì chị sẽ làm sao. Người mới gọi người ở cửa vào đứng ngay chỗ nhìn được bàn. Hai người nói lại ai giữ máy và chỗ nào ở hành lang ghế có thể đợi.",
+    "Ở đầu dãy có một người đang ngồi với túi trên chân. Người ở cửa ra hỏi muốn để túi đâu cho dễ đứng. Thu để tay phải yên trên mép bàn, nhìn hai người tìm được một chỗ vừa tầm rồi mới quay về tờ giờ.",
+    "Chị cùng ca tới trước lúc giao cửa. Chị đem tin từ nơi giữ sân rằng lối xuống ngoài mái vẫn chắn, còn buổi làm rãnh đã có người nhận. Thu hỏi đã có ngày dùng lại chưa. Chị nói sẽ báo khi họ thử nền xong.",
+    "Người mới ghi người trả lời về sân ở đúng dòng, rồi cất tờ. Chị cùng ca đưa chìa cho người nhận lượt kế trước mặt họ. Người ấy đọc giờ mình sẽ trả, nhắc nếu cần sửa lịch thì gọi vào bàn chứ đừng đợi chị ở cổng.",
+    "Khoảng của Thu hết khi ngoài cửa vừa có người hỏi đường. Chị đóng túi, đứng lên và để người giữ máy mới đi hết câu đang nói. Xong cuộc ấy chị kia báo sẽ tự gọi lại cho người ở xã xa vào mốc vừa ghi.",
+    "“Lần tới mình tập đoạn chị phải báo chậm,” Thu nói. “Ghi giúp tôi lúc cả hai người ở đây.”",
+    "Người giữ máy chọn một khoảng từ tờ họ đang dùng. Thu bảo để chị hỏi lại sau giờ xem tay, rồi đọc tên người có thể cùng thử nếu chị không tới được. Người giữ máy ghi mốc hỏi chị và trở vào bàn.",
+    "Trước khi ra, Thu nghe người mới tự giới thiệu lại với đầu bàn trong. Chị ấy nói có số người gọi, còn đường từ xã xa sẽ hỏi khi gọi lại. Bác sĩ nhắc tên người đang đến lượt trước mặt. Người giữ máy đặt tờ giờ đúng nơi sẽ thấy sau cuộc gọi kế, rồi ngồi xuống chờ hết tiếng nói từ phòng.",
+    "Ra ngoài, Thu gặp Tâm vừa đi tới đầu dốc. Em nhìn chiếc áo rồi hỏi chị muốn giúp ở chỗ nào. Thu nhờ em giữ ở vai, đợi chị ngồi xuống ghế rồi mới đưa tay phải kéo phần vải mình có thể kéo.",
+    "Em giữ đúng chỗ ấy. Cái cúc cạnh nẹp còn để mở. Khi đứng lên, Thu cầm túi bằng tay phải, nghe từ bàn trong vọng ra tiếng người giữ máy xác nhận giờ gọi lại. Chị đi hết bậc trước khi bảo Tâm mình đã xuống được."
+  ]
+};
