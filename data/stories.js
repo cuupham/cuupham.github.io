@@ -36,7 +36,8 @@ export const STORIES = [
       "tap-9",
       "tap-10",
       "tap-11",
-      "tap-12"
+      "tap-12",
+      "tap-13"
   ],
   "trangChiTiet": "truyen/benh-an-cua-nhung-nguoi-khoe-manh.html"
 },

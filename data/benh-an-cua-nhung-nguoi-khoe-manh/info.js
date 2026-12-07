@@ -2338,9 +2338,135 @@ export const STORY_INFO = {
           "soChuong": 350,
           "tieuDe": "Trước giờ khóa giá",
           "arc": "arc-12"
+        },
+        {
+          "id": "chuong-351",
+          "soChuong": 351,
+          "tieuDe": "Chiếc ghế tính vào buổi",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-352",
+          "soChuong": 352,
+          "tieuDe": "Người ở đầu dây kia",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-353",
+          "soChuong": 353,
+          "tieuDe": "Khi người tập phải đứng dậy",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-354",
+          "soChuong": 354,
+          "tieuDe": "Chỗ chưa có người hỏi",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-355",
+          "soChuong": 355,
+          "tieuDe": "Buổi công trên tờ riêng",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-356",
+          "soChuong": 356,
+          "tieuDe": "Người đứng ở chân ghế",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-357",
+          "soChuong": 357,
+          "tieuDe": "Số ở dưới nếp gập",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-358",
+          "soChuong": 358,
+          "tieuDe": "Phần tiền đến ngày xem lại",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-359",
+          "soChuong": 359,
+          "tieuDe": "Đầu bìa còn nặng",
+          "arc": "arc-12"
+        },
+        {
+          "id": "chuong-360",
+          "soChuong": 360,
+          "tieuDe": "Buổi mở sau ngày dừng",
+          "arc": "arc-12"
         }
       ]
-    }
+    },
+  "tap13": {
+    "id": "tap-13",
+    "tenTap": "Tập 13 · Kỳ dự toán",
+    "cacChuong": [
+      {
+        "id": "chuong-361",
+        "soChuong": 361,
+        "tieuDe": "Cái ô cạnh số tiền",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-362",
+        "soChuong": 362,
+        "tieuDe": "Chuyến bà tự chọn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-363",
+        "soChuong": 363,
+        "tieuDe": "Chữ ở mép tờ thông báo",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-364",
+        "soChuong": 364,
+        "tieuDe": "Khoảng giờ bác sĩ giữ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-365",
+        "soChuong": 365,
+        "tieuDe": "Đến đây em tự đọc",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-366",
+        "soChuong": 366,
+        "tieuDe": "Khi khay còn trên bàn",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-367",
+        "soChuong": 367,
+        "tieuDe": "Chỗ đặt tiền vé",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-368",
+        "soChuong": 368,
+        "tieuDe": "Sau tiếng xe nổ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-369",
+        "soChuong": 369,
+        "tieuDe": "Một người nhận phần sổ",
+        "arc": "arc-13"
+      },
+      {
+        "id": "chuong-370",
+        "soChuong": 370,
+        "tieuDe": "Giờ đọc trên mặt kính",
+        "arc": "arc-13"
+      }
+    ]
+  }
 };
 STORY_INFO.tap2.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap3.trangThai = TRANG_THAI.DANG_RA;
@@ -2353,3 +2479,4 @@ STORY_INFO.tap9.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap10.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap11.trangThai = TRANG_THAI.DANG_RA;
 STORY_INFO.tap12.trangThai = TRANG_THAI.DANG_RA;
+STORY_INFO.tap13.trangThai = TRANG_THAI.DANG_RA;
