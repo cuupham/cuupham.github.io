@@ -6,61 +6,192 @@
   --doan-mau-blue: #86bdff;
 }
 
-.doan-mau-game { width: min(100%, 36rem); }
-.doan-mau-game .doan-mau-hint { display: block; }
-.doan-mau-area { background: var(--arcade); }
+.doan-mau-page { padding-block-start: .5rem; }
+.game.doan-mau-game {
+  --game-inline-limit: 68rem;
+  --game-cta-height: var(--touch);
+  --mau-field: 39rem;
+  --mau-gap: clamp(.375rem, 1vw, .875rem);
+}
+
+.doan-mau-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.game.doan-mau-game .game-heading { grid-area: name; justify-content: center; margin: 0; text-align: center; }
+
+.doan-mau-deck {
+  display: grid;
+  grid-template: "name" auto "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  width: min(100%, var(--mau-field));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--mau-gap);
+}
+
+.doan-mau-deck .doan-mau-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.doan-mau-hud .stat-chip {
+  align-content: center;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .0625rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.doan-mau-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.doan-mau-hud .stat-chip > span { letter-spacing: normal; }
+.doan-mau-hud output { font-size: clamp(1rem, 3vw, 1.5rem); font-variant-numeric: tabular-nums; width: 100%; white-space: nowrap; }
+
+.doan-mau-deck .doan-mau-area {
+  grid-area: board;
+  min-width: 0;
+  padding: clamp(.5rem, 1.5vw, 1rem);
+  border-radius: var(--control-radius);
+  background: radial-gradient(ellipse at 25% 0%, #263c52, #12233b 85%);
+  color: #f7f1e8;
+  box-shadow: var(--shadow-game);
+}
 
 .doan-mau-board {
+  position: relative;
   display: grid;
   align-content: center;
-  min-height: 18rem;
-  gap: var(--space-3);
-  padding: var(--space-2);
+  gap: var(--mau-gap);
 }
 
 .doan-mau-word {
   display: grid;
   place-items: center;
-  min-height: 2.5em;
+  min-block-size: clamp(7rem, 16vw, 11rem);
   margin: 0;
-  padding: .25em;
-  border: 1px solid var(--arcade-grid);
+  padding: .25rem;
+  border: 1px solid #53718b;
   border-radius: var(--panel-radius);
-  color: var(--doan-mau-color);
-  font-size: clamp(1.5rem, 7vw, 3rem);
+  background: #112139;
+  color: var(--doan-mau-color, #f7f1e8);
+  font-size: clamp(1.625rem, 6vw, 4rem);
   font-weight: 850;
-  line-height: 1.25;
+  line-height: 1.15;
   text-align: center;
+  overflow-wrap: anywhere;
 }
 
-@media (min-width: 37rem) {
-  .doan-mau-choices { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.doan-mau-board .doan-mau-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(var(--touch), 1fr);
+  gap: var(--mau-gap);
 }
 
 .doan-mau-choices button {
+  display: flex;
+  align-items: center;
+  gap: .375rem;
+  min-width: 0;
   min-height: var(--touch);
-  padding: var(--space-1);
+  padding: .375rem .5rem;
   border: 0;
   border-radius: var(--control-radius);
   background: var(--doan-mau-color);
   color: #102340;
-  font-size: var(--font-sm);
+  font-size: clamp(.875rem, 2.25vw, 1.125rem);
   font-weight: 750;
+  line-height: 1.15;
+  text-align: start;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .doan-mau-choices button span {
-  display: inline-block;
-  min-width: 1.25rem;
-  margin-right: .125rem;
-  border: 1px solid #10234066;
+  flex: 0 0 1.25rem;
+  border: 1px solid #10234080;
   border-radius: .25rem;
-  line-height: 1.25;
+  font-size: .75rem;
+  line-height: 1.35;
+  text-align: center;
 }
 
+.doan-mau-choices button:focus-visible { outline: 2px solid #fff1d2; outline-offset: 2px; }
+
 @media (hover: hover) {
-  .doan-mau-choices button:enabled:hover { filter: brightness(1.12); }
+  .doan-mau-choices button:enabled:hover { filter: brightness(1.10); }
 }
+
+.doan-mau-area #round-status {
+  min-block-size: 2.7em;
+  margin: var(--mau-gap) 0 0;
+  padding-inline: .25rem;
+  font-size: .9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.doan-mau-area .game-overlay { grid-template-columns: minmax(0, min(100%, 24rem)); padding: .25rem; }
+.doan-mau-area .overlay-panel { padding: .5rem; gap: .375rem; }
+.doan-mau-area .game-end-record { display: none; }
+.doan-mau-area .game-end-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 17rem);
+  gap: .375rem;
+}
+.doan-mau-area .game-end-links > a { padding-inline: .375rem; }
+
+.doan-mau-tools { grid-area: tools; min-width: 0; }
+.doan-mau-tools .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+}
+
+.doan-mau-tools .game-toolbar > :is(a, button) { width: 100%; min-height: var(--touch); margin: 0; }
+.doan-mau-tools .game-guide { padding: 0; margin: var(--mau-gap) 0 0; border: 0; background: transparent; }
+.doan-mau-tools .game-guide h2 { margin: 0; font-size: .875rem; }
+.doan-mau-tools .game-hint { display: block; margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.3; }
+
+@media (max-width: 39.99rem) {
+  .doan-mau-page { --gutter: .75rem; }
+  .doan-mau-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .doan-mau-page { padding-block-start: 1.25rem; }
+  .game.doan-mau-game { --mau-field: 44rem; --mau-rail: 10rem; }
+  .doan-mau-deck {
+    grid-template: "name name name" auto "stats board tools" auto / var(--mau-rail) minmax(0, 1fr) var(--mau-rail);
+    width: min(100%, calc(var(--mau-field) + 2 * (var(--mau-rail) + var(--mau-gap))));
+  }
+  .doan-mau-deck .doan-mau-hud { grid-template-columns: minmax(0, 1fr); }
+  .doan-mau-hud .stat-chip { padding-block: .625rem; }
+  .doan-mau-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .doan-mau-tools .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .doan-mau-choices button { min-height: 3.25rem; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .doan-mau-page { --gutter: .5rem; padding-block-start: .5rem; }
+  .game.doan-mau-game { --mau-field: 32rem; --mau-rail: clamp(5.875rem, 14.5vw, 8rem); --game-cta-width: 8rem; }
+  .doan-mau-deck { grid-template: "name board tools" auto "stats board tools" 1fr / var(--mau-rail) minmax(0, 1fr) var(--mau-rail); }
+  .doan-mau-game .game-heading h1 { font-size: 1rem; line-height: 1.25; }
+  .doan-mau-hud .stat-chip { padding-block: .375rem; }
+  .doan-mau-hud output { font-size: 1rem; }
+  .doan-mau-word { min-block-size: 6.125rem; font-size: clamp(1.625rem, 5vw, 2.75rem); }
+  .doan-mau-choices button { min-height: var(--touch); }
+  .doan-mau-tools .game-toolbar { gap: .25rem; }
+  .doan-mau-tools .game-hint { font-size: .75rem; }
+}
+
+.game.doan-mau-game:fullscreen { padding-block: .5rem; }
 
 .doan-mau-game [data-color="red"],
 .doan-mau-cover i:nth-child(1) { --doan-mau-color: var(--doan-mau-red); }

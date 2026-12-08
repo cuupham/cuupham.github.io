@@ -12,6 +12,8 @@ const ROUND_STEP_MS = 500;
 
 const playArea = document.querySelector('#play-area');
 const game = playArea.closest('.game');
+const deck = game.querySelector('.doan-mau-deck');
+const siteHeader = document.querySelector('.site-header');
 const word = document.querySelector('#color-word');
 const choices = [...document.querySelectorAll('.doan-mau-choices button')];
 const overlay = document.querySelector('#game-overlay');
@@ -83,7 +85,8 @@ function beep(result) {
 
 function showTime(remaining) {
   const seconds = Math.ceil(Math.max(0, remaining) / 100) / 10;
-  timeOutput.value = `${secondsFormat.format(seconds)} giây`;
+  const display = `${secondsFormat.format(seconds)} giây`;
+  if (timeOutput.value !== display) timeOutput.value = display;
 }
 
 function beginRound() {
@@ -99,7 +102,21 @@ function beginRound() {
   showTime(duration);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const options = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(options);
+  else window.scrollBy(options);
+}
+
 function finishGame(message) {
+  const revealResult = playArea.contains(document.activeElement);
   clearInterval(timer);
   playArea.dataset.phase = 'finished';
   choices.forEach(button => { button.disabled = true; });
@@ -114,10 +131,14 @@ function finishGame(message) {
   showTime(0);
   gameStatus.textContent = 'Kết thúc ván!';
   summary.textContent = `${score} điểm · Đúng ${correct}/${ROUND_COUNT} vòng · Kỷ lục ${best} điểm`;
-  status.textContent = `${message} ${summary.textContent}.`;
+  status.textContent = message;
   start.textContent = 'Chơi lại';
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
-  start.focus({ preventScroll: true });
+  if (revealResult) {
+    start.focus({ preventScroll: true });
+    showPlayDeck();
+  }
 }
 
 function endRound(color) {
@@ -153,6 +174,7 @@ function tick() {
 }
 
 start.addEventListener('click', () => {
+  if (playArea.dataset.phase === 'playing') return;
   unlockAudio();
   round = 0;
   correct = 0;
@@ -163,23 +185,33 @@ start.addEventListener('click', () => {
   overlay.hidden = true;
   status.textContent = 'Đang chơi. Hãy chọn màu mực.';
   choices.forEach(button => { button.disabled = false; });
+  choices[0].focus({ preventScroll: true });
+  showPlayDeck();
   beginRound();
   timer = setInterval(tick, 100);
-  choices[0].focus({ preventScroll: true });
 });
 
 choices.forEach(button => {
   button.addEventListener('click', () => endRound(button.dataset.color));
 });
 
-document.addEventListener('keydown', event => {
+playArea.addEventListener('keydown', event => {
   if (playArea.dataset.phase !== 'playing' || event.altKey || event.ctrlKey || event.metaKey) return;
-  if (event.target !== document.body && !game.contains(event.target)) return;
   if (!/^[1-4]$/.test(event.key) || event.repeat) return;
   event.preventDefault();
   const button = choices[Number(event.key) - 1];
   button.focus({ preventScroll: true });
   endRound(button.dataset.color);
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (fullscreen === wasFullscreen) return;
+  wasFullscreen = fullscreen;
+  requestAnimationFrame(() => {
+    if (fullscreen || deck.contains(document.activeElement)) showPlayDeck();
+  });
 });
 
 bestOutput.value = best;
