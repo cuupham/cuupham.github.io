@@ -17,7 +17,7 @@ export const CHUONG = {
     "Ngạn kiểm giờ ghi của mình trong phần được phép, tách giờ chờ câu đáp khỏi giờ trực tiếp đối chiếu. Cậu còn ca thư viện đã hẹn và khoản học phí chưa trả.",
     "“Giờ chờ và giờ đối chiếu phải tách nhau,” Ngạn nói khi kiểm phần của mình. Khi một người hỏi có thể nhờ nhà cậu tìm chỗ in rẻ, cậu khai liên hệ rồi chuyển việc lựa chọn cho người độc lập. Lệ nhìn cậu gấp sổ công trước lúc đi làm, hiểu một lịch có người thay chỉ tốt khi người ấy thực sự có quyền rời đúng giờ.",
     "Buổi tối Tầm kể cha đã nhận lời từ chối thêm lô của người giữ phát hành ở nhà. Cha viết dài về khách quen. Tầm chưa đáp phần công việc ngay.",
-    "“Cha vẫn hỏi cậu ăn ngủ thế nào,” Tầm kể, rồi để câu ấy nằm yên một lúc. Lệ ngồi nghe, không gọi sự im lặng là một cuộc bàn giao thất bại. Chìa vẫn ở người đã nhận; tình cảm của cha không phải một chiếc chìa khác buộc cậu quay lại giữ máy. Cô rót nước vào hai cốc nhỏ khi bạn nhờ.",
+    "“Cha vẫn hỏi tôi ăn ngủ thế nào,” Tầm kể, rồi để câu ấy nằm yên một lúc. Lệ ngồi nghe, không gọi sự im lặng là một cuộc bàn giao thất bại. Chìa vẫn ở người đã nhận; tình cảm của cha không phải một chiếc chìa khác buộc cậu quay lại giữ máy. Cô rót nước vào hai cốc nhỏ khi bạn nhờ.",
     "Kết luận phiên được gửi đúng người: những đường tìm cụ thể đã đi được, một câu chú giải cần sửa, giới hạn quyền xem giữ nguyên. Người dùng vẫn chưa nhận đủ lượng hay tiền bồi hoàn. Lệ cất bản mình được nhận vào bìa, để tên người kiểm ở chỗ người kiểm.",
     "Lần đầu trong nhiều ngày, cô không cố hình dung mọi bước đang diễn ra tại bến xa. Ngoài cửa, tiếng người gọi cơm đủ gần để cô nghe mà đứng dậy."
   ]
