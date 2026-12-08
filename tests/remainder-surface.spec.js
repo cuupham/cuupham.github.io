@@ -9,7 +9,8 @@ for(const [name,path,ready] of surfaces) for(const width of [1440,390]) for(cons
   await page.emulateMedia({colorScheme:theme,reducedMotion:'reduce'});
   await page.addInitScript(t=>localStorage.setItem('tobirift-theme',t),theme);
   await page.goto(path);await expect(page.locator(ready).first()).toBeVisible();await page.evaluate(()=>document.fonts.ready);
-  await expect(page.locator('.site-header').getByRole('link',{name:'Trang chủ',exact:true})).toHaveCount(1);
+  await expect(page.locator('.site-header').getByRole('link',{name:'Trang chủ',exact:true})).toHaveCount(0);
+  await expect(page.locator('.site-header').getByRole('link',{name:'Tobirift',exact:true})).toHaveAttribute('href','/');
   for(const h of await page.locator('h1:visible,h2:visible').all()) await expect(h).not.toHaveText(/\.$/);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBe(0);
   await page.addScriptTag({content:axe});
