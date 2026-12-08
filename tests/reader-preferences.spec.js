@@ -91,3 +91,18 @@ for (const viewport of [{ width: 1363, height: 936 }, { width: 390, height: 844 
     }
   });
 }
+
+test('narrow Aa panel exposes each option under its named setting group', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto('/truyen/read.html?story=doi-chong&tap=tap-1');
+  await page.getByRole('button', { name: 'Aa', exact: true }).click();
+  const panel = page.locator('#reader-settings');
+  await expect(panel.getByRole('group')).toHaveCount(4);
+  for (const [label, option] of [
+    ['Cỡ chữ', '20px'], ['Giãn dòng', '1.7'], ['Font chữ', 'Serif'], ['Nền đọc', 'Sepia'],
+  ]) {
+    const group = panel.getByRole('group', { name: label, exact: true });
+    await expect(group.getByRole('button', { name: option, exact: true })).toBeVisible();
+  }
+});
