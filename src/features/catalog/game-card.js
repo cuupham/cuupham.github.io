@@ -1,22 +1,8 @@
-import { bestKey, lastPlayedKey } from '../shared/game-common.js';
+import { bestKey, lastPlayedKey, readGameRecord } from '../shared/game-common.js';
 import { releaseTime } from './dates.js';
 const isNumber = value => typeof value === 'number' && Number.isFinite(value);
 
-function readStorage(key) {
-  try {
-    return localStorage.getItem(key);
-  } catch {
-    return null;
-  }
-}
-
-function readRecord(key) {
-  try {
-    return JSON.parse(readStorage(key));
-  } catch {
-    return null;
-  }
-}
+const formatRecord = new Intl.NumberFormat('vi');
 
 // Một số trò chơi lưu kỷ lục theo cấp độ hoặc lưu thành tích ngoài điểm số.
 const legacyRecords = {
@@ -26,6 +12,10 @@ const legacyRecords = {
   'doan-chu': ['tobirift:doan-chu:best', 'best', 'lượt'],
   'o-an-quan': ['tobirift:o-an-quan:best', 'wins', 'ván thắng'],
   'xep-mau': ['tobirift:xep-mau:best', null, 'nước'],
+  'xep-bong': ['tobirift:xep-bong:best', null, 'nước đi'],
+  'xoay-hinh': ['tobirift:xoay-hinh:best', null, 'lần xoay'],
+  'keo-co': ['tobirift:keo-co:best', null, 'trận thắng'],
+  'nhay-vuot': [bestKey('nhay-vuot'), null, 'm'],
 };
 const timeRecords = {
   'do-min': ['de', 'vua', 'kho'].map(level => `tobirift-do-min-best-${level}`),
@@ -37,38 +27,24 @@ const timeRecords = {
 // giây sẽ hiện thành "5.234 giây" (L2-P0-1).
 const timeScales = { 'me-cung': 0.001 };
 
-// Metrics with unlike units are shown on the card but not ranked as points.
-const nonScoreRecords = {
-  'xep-bong': { key: 'tobirift:xep-bong:best', unit: 'nước', minimum: 1 },
-  'xoay-hinh': { key: 'tobirift:xoay-hinh:best', unit: 'lần xoay', minimum: 1 },
-  'keo-co': { key: 'tobirift:keo-co:best', unit: 'trận thắng', minimum: 0 },
-  'nhay-vuot': { key: bestKey('nhay-vuot'), unit: 'm', minimum: 1 },
-};
-
 function getBest(game) {
-  if (Object.hasOwn(nonScoreRecords, game)) {
-    const { key, unit, minimum } = nonScoreRecords[game];
-    const value = readRecord(key);
-    return Number.isSafeInteger(value) && value >= minimum ? { value, unit } : null;
-  }
-  const standard = readRecord(bestKey(game));
-  if (isNumber(standard)) return { value: standard, unit: '' };
-
   const legacy = legacyRecords[game];
+  const standard = readGameRecord(bestKey(game));
+  if (isNumber(standard)) return { value: standard, unit: legacy?.[2] ?? '' };
   if (legacy) {
     const [key, field, unit] = legacy;
-    const saved = readRecord(key);
+    const saved = readGameRecord(key);
     const value = field ? saved?.[field] : saved;
     if (isNumber(value)) return { value, unit };
   }
 
-  const times = timeRecords[game]?.map(readRecord).filter(time => isNumber(time) && time > 0);
+  const times = timeRecords[game]?.map(key => readGameRecord(key)).filter(time => isNumber(time) && time > 0);
   if (times?.length) {
     const value = Math.min(...times) * (timeScales[game] ?? 1);
     return { value: Math.round(value * 10) / 10, unit: 'giây' };
   }
 
-  const record = standard ?? readRecord(`tobirift:${game}:best`);
+  const record = standard ?? readGameRecord(`tobirift:${game}:best`);
   if (isNumber(record)) return { value: record, unit: '' };
 
   const score = record?.score ?? record?.bestScore;
@@ -79,7 +55,7 @@ function getBest(game) {
 }
 
 function getLastPlayed(game) {
-  const saved = readStorage(lastPlayedKey(game));
+  const saved = readGameRecord(lastPlayedKey(game), value => value);
   if (!saved?.trim()) return 0;
   const time = Number(saved);
   return Number.isFinite(time) ? Math.max(0, time) : Math.max(0, Date.parse(saved) || 0);
@@ -92,19 +68,23 @@ function createSpan(className, text = '') {
   return span;
 }
 
+export function gameThumb(game) {
+  const thumb = createSpan('game-thumb');
+  thumb.setAttribute('aria-hidden', 'true');
+  // Cover markup is authored in the local game registry.
+  thumb.innerHTML = game.cover;
+  return thumb;
+}
+
 export function gameCard(game) {
   const item = document.createElement('li');
   const link = document.createElement('a');
   link.className = 'card game-card';
   link.href = game.href;
 
-  const thumb = createSpan('game-thumb');
-  thumb.setAttribute('aria-hidden', 'true');
-  thumb.innerHTML = game.cover;
-
   const record = gameRecord(game.id);
   const status = createSpan('game-card-status', record.label);
-  status.dataset.played = String(record.lastPlayed > 0 || record.score > -Infinity || record.label.startsWith('Kỷ lục:'));
+  status.dataset.played = String(record.played);
   const meta = createSpan('game-card-meta');
   meta.append(createSpan('game-card-genre', game.category), status);
 
@@ -119,7 +99,7 @@ export function gameCard(game) {
     const badge = createSpan('game-card-featured', 'Nổi bật hôm nay');
     link.prepend(badge);
   }
-  link.append(thumb, body);
+  link.append(gameThumb(game), body);
   item.append(link);
 
   return item;
@@ -129,6 +109,12 @@ export function gameCard(game) {
 export function gameRecord(id) {
   const best = getBest(id);
   const lastPlayed = getLastPlayed(id);
-  return { score: best && !best.unit ? best.value : -Infinity, lastPlayed,
-    label: best ? `Kỷ lục: ${new Intl.NumberFormat('vi').format(best.value)}${best.unit ? ` ${best.unit}` : ''}` : lastPlayed ? 'Đã chơi' : 'Chưa chơi' };
+  return {
+    score: best && !best.unit ? best.value : -Infinity,
+    lastPlayed,
+    played: lastPlayed > 0 || best !== null,
+    label: best
+      ? `Kỷ lục: ${formatRecord.format(best.value)}${best.unit ? ` ${best.unit}` : ''}`
+      : lastPlayed ? 'Đã chơi' : 'Chưa chơi',
+  };
 }

@@ -1,3 +1,4 @@
+import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { ARTICLE_META } from '../../data/article-meta.js';
 import { articleCard } from '../features/catalog/article-card.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
@@ -98,6 +99,18 @@ function renderRelated(current) {
   document.querySelector('.article-page').append(section);
 }
 
+function revealRequestedSection(body) {
+  if (!location.hash) return;
+  let id;
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+  const target = document.getElementById(id);
+  if (target && body.contains(target)) {
+    target.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+}
+
+restoreLibraryReturn(document.querySelector('.article-page > .back-link'));
+
 const articleId = new URLSearchParams(location.search).get('bai');
 const meta = ARTICLE_META.find(({ id }) => id === articleId);
 
@@ -140,6 +153,7 @@ if (!meta) {
     if (!entry) throw new Error(`Article body not found for "${meta.id}"`);
     const body = document.querySelector('.article-body');
     body.innerHTML = (await loadArticleBody(entry)).join('\n');
+    for (const slot of body.querySelectorAll('.image-slot:not(:has(img, svg, video, iframe))')) slot.remove();
 
     // Auto table of contents from H2s (ARTICLE-STANDARD.md §2): shown only
     // for long articles (4+ sections, max 12 items); heading ids are
@@ -219,6 +233,7 @@ if (!meta) {
     document.querySelector('#article-content').append(shareEnd);
 
     renderRelated(meta);
+    requestAnimationFrame(() => revealRequestedSection(body));
   } catch {
     document.querySelector('#article-error').hidden = false;
   } finally {

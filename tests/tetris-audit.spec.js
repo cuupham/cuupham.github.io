@@ -23,7 +23,7 @@ test('Tetris keyboard and button pause/resume share one gravity timer', async ({
 
   const overlay = page.locator('#game-overlay');
   const canvas = page.locator('#board-tetris');
-  const pauseButton = page.locator('#pause-toggle');
+  const pauseButton = page.locator('#tetris-pause');
   const ticks = () => page.evaluate(() => window.testTetrisTicks);
   await expect(pauseButton).toBeDisabled();
   await overlay.getByRole('button', { name: 'Bắt đầu' }).press('Enter');
@@ -62,7 +62,7 @@ test.describe('Tetris mobile touch controls', () => {
     await page.clock.pauseAt(1_000);
     await page.goto('/games/tetris.html');
     const overlay = page.locator('#game-overlay');
-    const pauseButton = page.locator('#pause-toggle');
+    const pauseButton = page.locator('#tetris-pause');
     const canvas = page.locator('#board-tetris');
     const snapshot = () => canvas.evaluate(board => board.toDataURL());
 

@@ -33,7 +33,7 @@ const COLORS = {
 };
 const BOARD_BG = '#102340';
 const GRID_LINE = '#294462';
-const GHOST = 'rgba(232, 238, 247, 0.35)';
+const GHOST = 'rgba(232, 238, 247, 0.65)';
 
 const canvas = document.getElementById('board-tetris');
 const ctx = canvas.getContext('2d');
@@ -48,8 +48,9 @@ const linesEl = document.getElementById('lines');
 const levelEl = document.getElementById('level');
 const restartButton = document.getElementById('restart');
 const hardDropButton = document.getElementById('hard-drop');
-const pauseButton = document.getElementById('pause-toggle');
 const pad = document.getElementById('direction-pad');
+const modeSelect = document.getElementById('tetris-mode');
+const pauseButton = document.getElementById('tetris-pause');
 
 canvas.width = COLS * CELL_PX;
 canvas.height = ROWS * CELL_PX;
@@ -62,6 +63,7 @@ let over = false;
 let timer = null;
 let touchStart = null;
 let downTimer = null;
+let practice = false;
 
 function renderBest() {
   bestEl.textContent = String(best);
@@ -77,7 +79,7 @@ function renderHud() {
   scoreEl.textContent = String(gameState.score);
   linesEl.textContent = String(gameState.lines);
   levelEl.textContent = String(gameState.level);
-  saveBest();
+  if (!practice && gameState.score > best) saveBest();
 }
 
 function drawCell(x, y, color, ghost = false) {
@@ -133,13 +135,6 @@ function render() {
 
 const gameOverlay = taoGameOverlay({ overlay, title: overlayTitle, sub: overlaySub, action: overlayButton });
 
-function stopTimer() {
-  if (timer !== null) {
-    clearInterval(timer);
-    timer = null;
-  }
-}
-
 function stopSoftDrop() {
   if (downTimer !== null) {
     clearInterval(downTimer);
@@ -147,27 +142,37 @@ function stopSoftDrop() {
   }
 }
 
+function updateControls() {
+  pad.disabled = !started || paused || over;
+  hardDropButton.disabled = pad.disabled;
+  pauseButton.disabled = !started || over;
+  pauseButton.textContent = paused ? 'Tiếp tục' : 'Tạm dừng';
+  if (pad.disabled) stopSoftDrop();
+}
+
+function stopTimer() {
+  if (timer !== null) {
+    clearInterval(timer);
+    timer = null;
+  }
+}
+
 function startTimer() {
   stopTimer();
+  if (practice || !started || paused || over) return;
   timer = setInterval(() => {
     afterAction(tick(gameState)); // Cấp có thể tăng sau khi xóa hàng.
   }, dropInterval(gameState.level));
 }
 
-function syncControls() {
-  pad.disabled = hardDropButton.disabled = !started || paused || over;
-  pauseButton.disabled = !started || over;
-  pauseButton.textContent = paused ? 'Tiếp tục' : 'Tạm dừng';
-}
-
 function newGame() {
+  practice = modeSelect.value === 'practice';
   gameState = createGame();
   over = false;
   paused = false;
   started = false;
   stopTimer();
-  stopSoftDrop();
-  syncControls();
+  updateControls();
   renderHud();
   renderBest();
   render();
@@ -178,33 +183,37 @@ function newGame() {
 function startPlaying() {
   started = true;
   paused = false;
-  syncControls();
+  updateControls();
   gameOverlay.hide();
   canvas.focus({ preventScroll: true });
   startTimer();
-  statusEl.textContent = 'Dùng phím mũi tên hoặc WASD để di chuyển, Space để rơi ngay, P để tạm dừng.';
+  statusEl.textContent = practice
+    ? 'Luyện tập: khối chỉ rơi khi bạn điều khiển. Không lưu kỷ lục.'
+    : 'Cổ điển: khối rơi nhanh dần theo cấp. Dùng các nút hoặc bàn phím để điều khiển.';
 }
 
 function endGame() {
   over = true;
   started = false;
   stopTimer();
-  stopSoftDrop();
-  syncControls();
+  updateControls();
   statusEl.textContent = `Hết lượt. Điểm của bạn: ${gameState.score}.`;
-  gameOverlay.show('Hết lượt', `Điểm của bạn: ${gameState.score}. Kỷ lục: ${best}.`, 'Chơi lại');
+  const recordMessage = practice ? 'Ván luyện không ghi kỷ lục.' : `Kỷ lục: ${best}.`;
+  overlay.dataset.gameState = 'result';
+  gameOverlay.show('Hết lượt', `Điểm của bạn: ${gameState.score}. ${recordMessage}`, 'Chơi lại');
 }
 
 function togglePause() {
   if (!started || over) return;
   paused = !paused;
-  syncControls();
   if (paused) {
     stopTimer();
-    stopSoftDrop();
+    updateControls();
     statusEl.textContent = 'Đã tạm dừng.';
+    overlay.dataset.gameState = 'interstitial';
     gameOverlay.show('Tạm dừng', `Điểm hiện tại: ${gameState.score}.`, 'Tiếp tục');
   } else {
+    updateControls();
     gameOverlay.hide();
     canvas.focus({ preventScroll: true });
     startTimer();
@@ -258,11 +267,14 @@ const KEY_ACTIONS = {
 document.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey) return;
   if (!started || over) return;
-  const action = KEY_ACTIONS[event.key.toLowerCase()];
-  if (!action || event.defaultPrevented) return;
-  if (action === togglePause) {
-    if (event.repeat || (event.target !== canvas && !overlay.contains(event.target) && event.target !== pauseButton)) return;
-  } else if (paused || event.target !== canvas) return;
+  const key = event.key.toLowerCase();
+  const action = KEY_ACTIONS[key];
+  if (!action) return;
+  // Only the focused board owns gameplay keys. P also works on the
+  // two controls that explicitly pause or resume.
+  const onPauseControl = event.target === pauseButton || (paused && event.target === overlayButton);
+  if (event.target !== canvas && !(key === 'p' && onPauseControl)) return;
+  if (event.repeat && key === 'p') return;
   event.preventDefault();
   action();
 });
@@ -271,6 +283,8 @@ document.addEventListener('keydown', event => {
 canvas.addEventListener('touchstart', event => {
   touchStart = { x: event.touches[0].clientX, y: event.touches[0].clientY };
 }, { passive: true });
+
+canvas.addEventListener('touchcancel', () => { touchStart = null; });
 
 canvas.addEventListener('touchend', event => {
   if (!touchStart) return;
@@ -302,14 +316,18 @@ pad.querySelectorAll('[data-action]').forEach(button => {
   if (action === 'down') {
     // Giữ nút Xuống để rơi nhanh liên tục.
     button.addEventListener('pointerdown', event => {
+      if (!event.isPrimary || event.button !== 0) return;
       event.preventDefault();
-      if (!started || paused || over || downTimer !== null) return;
+      stopSoftDrop();
       doSoftDrop();
-      if (started && !paused && !over) downTimer = setInterval(doSoftDrop, SOFT_DROP_REPEAT_MS);
+      if (!pad.disabled) downTimer = setInterval(doSoftDrop, SOFT_DROP_REPEAT_MS);
     });
     button.addEventListener('pointerup', stopSoftDrop);
     button.addEventListener('pointerleave', stopSoftDrop);
     button.addEventListener('pointercancel', stopSoftDrop);
+    button.addEventListener('click', event => {
+      if (event.detail === 0) doSoftDrop();
+    });
     return;
   }
   button.addEventListener('click', () => {
@@ -333,6 +351,10 @@ restartButton.addEventListener('click', () => {
 
 hardDropButton.addEventListener('click', doHardDrop);
 pauseButton.addEventListener('click', togglePause);
+window.addEventListener('blur', stopSoftDrop);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && started && !paused && !over) togglePause();
+});
 
 newGame();
-gameOverlay.show('Tetris', 'Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm. Đừng để khối chạm nóc.', 'Bắt đầu');
+gameOverlay.show('Tetris', 'Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm. Đừng để khối chạm nóc.', 'Bắt đầu', null, { focus: false });

@@ -85,10 +85,18 @@
         <p class="stat-chip"><span>Số lần trúng</span><output id="hits" aria-live="off">0</output></p>
         <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
       </div>
+      <div class="nem-bong-ro-mode">
+        <label for="basket-mode">Chế độ ván mới</label>
+        <select id="basket-mode" aria-describedby="basket-mode-help">
+          <option value="classic">Thử thách · 10 lượt</option>
+          <option value="practice">Luyện tập · không giới hạn</option>
+        </select>
+        <p id="basket-mode-help">Ván luyện có đường ngắm dài và không ghi kỷ lục.</p>
+      </div>
       <div class="play-area nem-bong-ro-court" id="play-area" data-phase="ready">
-        <canvas id="court" width="520" height="310" role="img" aria-label="Sân bóng rổ nhìn từ bên cạnh, với rổ ở bên phải."></canvas>
+        <canvas id="court" width="520" height="310" tabindex="0" role="img" aria-label="Sân bóng rổ nhìn từ bên cạnh, với rổ ở bên phải."></canvas>
         <p id="shot-value" class="nem-bong-ro-shot-value" hidden></p>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
+        <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="restart">
           <div class="overlay-panel">
             <p id="game-status">Sẵn sàng ném bóng?</p>
             <p class="overlay-sub" id="game-summary">Bạn có 10 lượt ném từ các vị trí khác nhau.</p>
@@ -102,12 +110,6 @@
           </div>
         </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">Kéo thanh trượt để chỉnh góc và lực, rồi bấm Ném. Dùng ←/→ chỉnh góc, ↑/↓ chỉnh lực và Space hoặc Enter để ném. Càng xa rổ, ném trúng càng được nhiều điểm.</p>
       <fieldset class="nem-bong-ro-controls" id="shot-controls" aria-label="Điều khiển ném bóng" aria-describedby="game-hint" disabled>
         <legend class="sr-only">Điều khiển ném bóng</legend>
         <div class="nem-bong-ro-slider">
@@ -121,8 +123,19 @@
           <input id="power" type="range" min="0" max="100" value="70" aria-valuetext="70 phần trăm">
         </div>
         <button class="button" id="shoot" type="button">Ném</button>
+        <button class="button nem-bong-ro-finish" id="finish-practice" type="button" hidden>Kết thúc luyện tập</button>
       </fieldset>
       <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+        <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
+        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+      </div>
+      <p class="game-hint" id="game-hint">
+        <span class="game-control-line"><strong>Mục tiêu</strong> Ném bóng lọt vào rổ khi bóng đang đi xuống. Vị trí càng xa, ném trúng càng được nhiều điểm.</span>
+        <span class="game-control-line"><strong>Điều khiển</strong> Chỉnh Góc ném và Lực ném, xem đường chấm rồi bấm Ném. Khi tập trung vào sân, dùng ←/→ chỉnh góc, ↑/↓ chỉnh lực, Space hoặc Enter để ném.</span>
+        <span class="game-hint-detail">Thử thách có 10 lượt và lưu kỷ lục. Ván luyện không giới hạn lượt, hiển thị đường bay dài hơn và không ghi kỷ lục.</span>
+      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

@@ -5,27 +5,41 @@ import { mountCollection, normalize } from './engine.js';
 // page returns the existing catalog instead of adding a second set of
 // search/sort/pageshow listeners.
 const mountedLibraries = new WeakMap();
+const matchWords = text => normalize(text).match(/[\p{L}\p{N}]+/gu) ?? [];
+const wordsStartWith = (words, terms) => terms.every(term => words.some(word => word.startsWith(term)));
 
-export async function mountLibrary(config, { controls, search, sort, filters, results }) {
+function indexLibrary(config) {
+  if (!config.searchText) return null;
+  return config.source.map(item => ({
+    item,
+    names: matchWords(`${item.title} ${item.id}`),
+    details: matchWords(config.searchText(item)),
+  }));
+}
+
+export async function mountLibrary(config, { controls, search, sort, filters, results, empty, resetControls = [] }) {
   // A page can load a library script without library markup (404.html loads
   // articles.js): with no list or controls there is nothing to mount, so
   // return instead of throwing on the missing elements.
   if (!document.querySelector(config.list) || !controls || !search || !sort || !filters) return null;
   if (mountedLibraries.has(controls)) return mountedLibraries.get(controls);
-  const sortOptions = [...sort.options];
-  const sortValues = new Set(sortOptions.map(option => option.value));
-  const defaultSort = (sortOptions.find(option => option.defaultSelected) ?? sortOptions[0])?.value ?? '';
+  const defaultSort = sort.value;
+  const [activeReset] = resetControls;
+  const sortValues = new Set([...sort.options].map(option => option.value));
   const categories = new Set(config.source.map(item => item.category).filter(Boolean));
+  const searchIndex = indexLibrary(config);
   let category = '';
+  let query = '';
+  let matches = null;
+  const inCategory = item => !category || item.category === category;
   // Khôi phục bộ lọc/tìm kiếm/sắp xếp từ URL (L2-P1-13). Giá trị lạ thì bỏ
   // qua để không kẹt ở một khung nhìn trống.
   function restoreFromUrl(params) {
-    const savedCategory = params.get('cat');
-    const savedSort = params.get('sort');
     search.value = params.get('q') ?? '';
-    category = categories.has(savedCategory) ? savedCategory : '';
-    sort.value = sortValues.has(savedSort) ? savedSort : defaultSort;
-    syncChips();
+    category = params.has('cat') && categories.has(params.get('cat')) ? params.get('cat') : '';
+    const requestedSort = params.get('sort');
+    sort.value = sortValues.has(requestedSort) ? requestedSort : defaultSort;
+    syncControls();
   }
   function writeToUrl(url) {
     const q = search.value.trim();
@@ -36,7 +50,18 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     if (sort.value !== defaultSort) url.searchParams.set('sort', sort.value);
     else url.searchParams.delete('sort');
   }
-  function syncChips() {
+  function syncControls() {
+    query = normalize(search.value).trim();
+    if (searchIndex) {
+      const terms = matchWords(query);
+      const entries = searchIndex.filter(({ item }) => inCategory(item));
+      const direct = entries.filter(({ names }) => wordsStartWith(names, terms));
+      // Preserve predictable title/slug lookups. Only search descriptions as
+      // a fallback so a specific game isn't buried among unrelated matches.
+      matches = terms.length ? new Set((direct.length ? direct : entries.filter(({ names, details }) =>
+        wordsStartWith([...names, ...details], terms))).map(({ item }) => item.id)) : null;
+    }
+    if (activeReset) activeReset.hidden = !(search.value.trim() || category || sort.value !== defaultSort);
     for (const chip of filters.children) {
       chip.setAttribute('aria-pressed', String(chip.dataset.category === category));
     }
@@ -44,16 +69,11 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   restoreFromUrl(new URLSearchParams(location.search));
   const catalog = await mountCollection(config, {
     results,
-    filter: item => {
-      if (category && item.category !== category) return false;
-      const terms = normalize(search.value).trim().split(/\s+/);
-      const searchable = normalize([item.title, item.id.replaceAll('-', ' '), item.excerpt].join(' '));
-      // Descriptions match from a word boundary: in Vietnamese, “rắn” must
-      // not match the middle of “tránh” after accent folding.
-      const descriptionWords = normalize(item.description ?? '').split(/[^\p{L}\p{N}]+/u);
-      return terms.every(term => searchable.includes(term)
-        || descriptionWords.some(word => word.startsWith(term)));
-    },
+    empty,
+    filter: item => inCategory(item) && (searchIndex
+      ? !matches || matches.has(item.id)
+      : query.split(/\s+/).every(term =>
+        normalize(`${item.title} ${item.id.replaceAll('-', ' ')} ${item.excerpt ?? ''}`).includes(term))),
     order: () => sort.value,
     urlState: { restore: restoreFromUrl, write: writeToUrl },
   });
@@ -68,14 +88,30 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     button.textContent = `${name || 'Tất cả'} (${count})`;
     button.addEventListener('click', () => {
       category = name;
-      syncChips();
+      syncControls();
       catalog.update();
     });
     filters.append(button);
   }
   // Gõ tìm kiếm chỉ thay URL hiện tại (replaceState), không thêm history.
-  search.addEventListener('input', () => catalog.updateReplace());
-  sort.addEventListener('change', catalog.update);
+  search.addEventListener('input', () => {
+    syncControls();
+    catalog.updateReplace();
+  });
+  sort.addEventListener('change', () => {
+    syncControls();
+    catalog.update();
+  });
+  for (const control of resetControls) {
+    control?.addEventListener('click', () => {
+      search.value = '';
+      category = '';
+      sort.value = defaultSort;
+      syncControls();
+      catalog.update();
+      search.focus();
+    });
+  }
   window.addEventListener('pageshow', event => { if (event.persisted) catalog.refresh(); });
   controls.hidden = false;
   mountedLibraries.set(controls, catalog);

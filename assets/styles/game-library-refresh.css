@@ -1,0 +1,153 @@
+/* Catalog-only presentation. Gameplay and related game cards keep their own layout. */
+.games-page {
+  --library-section-gap: clamp(1rem, 3vw, 2rem);
+  --library-card-pad: clamp(.75rem, 2.4vw, 1.5rem);
+  --library-action-radius: .75rem;
+}
+
+.game-library-intro { margin-block-end: var(--library-section-gap); }
+.game-library-kicker {
+  margin: 0 0 .35rem;
+  color: var(--accent);
+  font-size: var(--font-sm);
+  font-weight: 750;
+}
+.games-page .games-intro { margin-block-end: 0; max-inline-size: var(--measure); }
+
+.games-page .game-featured {
+  display: grid;
+  grid-template-columns: minmax(4rem, 1fr) minmax(0, 2fr);
+  gap: var(--library-card-pad);
+  align-items: center;
+  margin: 0 0 var(--library-section-gap);
+  padding: var(--library-card-pad);
+  border: 1px solid var(--line);
+  border-radius: var(--story-card-radius);
+  background: var(--surface);
+}
+#game-featured-art .game-thumb { border-radius: var(--library-action-radius); }
+.game-featured-copy { min-inline-size: 0; overflow-wrap: anywhere; }
+.game-featured-copy h2 { margin: 0; font-size: clamp(1.2rem, 3vw, 2rem); }
+#game-featured-description {
+  margin: .35rem 0 .65rem;
+  color: var(--muted);
+  max-inline-size: 55ch;
+}
+
+.games-page .game-library-action,
+.game-library-reset,
+#game-error button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: var(--touch);
+  min-inline-size: var(--touch);
+  padding-inline: .8rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--library-action-radius);
+  background: var(--surface);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+.games-page .game-library-action { background: var(--accent-soft); }
+.games-page .game-library-action:hover,
+.game-library-reset:hover,
+#game-error button:hover {
+  background: var(--quiet-hover);
+  text-decoration: underline;
+}
+#game-featured-link::after { content: "→"; margin-inline-start: .5em; }
+
+.games-page .game-library-controls {
+  display: grid;
+  gap: var(--space-2);
+  margin-block-end: var(--library-section-gap);
+  padding: var(--library-card-pad);
+  border: 1px solid var(--line);
+  border-radius: var(--story-card-radius);
+  background: var(--surface);
+}
+.game-library-controls h2 { margin: 0; font-size: clamp(1.125rem, 3vw, 1.4rem); }
+.game-library-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8.5rem, auto);
+  align-items: end;
+  gap: var(--space-1);
+}
+.games-page .game-library-search,
+.games-page .game-library-sort {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .3rem;
+  max-inline-size: none;
+  margin: 0;
+  color: var(--ink);
+  font-size: .9rem;
+  font-weight: 650;
+}
+.game-library-toolbar :is(input, select) { min-inline-size: 0; font-weight: 400; }
+.games-page .game-library-filters {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  overflow: visible;
+  margin: 0;
+  padding: 0;
+}
+.games-page .game-library-filters button { white-space: normal; }
+.games-page .game-library-filters button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.game-library-summary { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; }
+.games-page .game-library-results { margin: 0; }
+
+.game-library-empty {
+  padding: clamp(1.25rem, 5vw, 3rem);
+  text-align: center;
+  border: 1px dashed var(--line);
+  border-radius: var(--story-card-radius);
+  background: var(--surface);
+}
+.game-library-empty h2 { margin: 0; font-size: 1.25rem; }
+.game-library-empty p { margin: .5rem 0 1rem; color: var(--muted); }
+
+.games-page .game-list > li { min-inline-size: 0; }
+.games-page .game-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-inline-size: 0;
+}
+.games-page .game-card-title,
+.games-page .game-card-desc {
+  display: block;
+  height: auto;
+  white-space: normal;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  -webkit-line-clamp: unset;
+}
+.games-page .game-card-meta { margin-block-start: auto; padding-block-start: .35rem; }
+
+@media (max-width: 23.99rem) {
+  .game-library-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 48rem) {
+  .games-page .game-featured { grid-template-columns: minmax(10rem, 18rem) minmax(0, 1fr); }
+  .game-library-toolbar { grid-template-columns: minmax(0, 30rem) minmax(9rem, auto); justify-content: start; gap: 1rem; }
+}
+@media (min-width: 64rem) {
+  .game-library-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+    align-items: center;
+    gap: var(--library-section-gap);
+    margin-block-end: var(--library-section-gap);
+  }
+  .game-library-overview .game-library-intro,
+  .games-page .game-library-overview .game-featured { margin: 0; }
+  .games-page .game-library-overview .game-featured {
+    grid-template-columns: minmax(6rem, 36%) minmax(0, 1fr);
+  }
+}
