@@ -1,14 +1,184 @@
-.xoay-hinh-area {
-  gap: var(--space-2);
-  background: var(--arcade);
+.xoay-hinh-page { padding-block-start: .5rem; }
+
+.game.xoay-hinh-game {
+  --game-inline-limit: 56rem;
+  --game-cta-height: var(--touch);
+  --puzzle-field: min(22rem, calc(100% - .5rem));
+  --puzzle-gap: clamp(.375rem, 1vw, .875rem);
 }
 
-.xoay-hinh-board {
-  display: grid;
+.xoay-hinh-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+
+.xoay-hinh-deck {
+  grid-template: "name" auto "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  gap: var(--puzzle-gap);
+  overflow: visible;
+  border-radius: 0;
+}
+
+.xoay-hinh-deck[data-phase="won"] {
+  grid-template: "name" auto "stats" auto "board" auto "result" auto "tools" auto / minmax(0, 1fr);
+}
+
+.game.xoay-hinh-game .game-heading {
+  grid-area: name;
+  justify-content: center;
+  margin: 0;
+  text-align: center;
+}
+
+.xoay-hinh-deck .xoay-hinh-hud {
+  grid-area: stats;
+  align-self: start;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  width: min(100%, var(--puzzle-field));
+  margin: 0 auto;
+  padding: 0;
+  gap: 0;
+  border-radius: var(--control-radius);
+}
+
+.xoay-hinh-hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.xoay-hinh-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.xoay-hinh-hud .stat-chip > span { letter-spacing: normal; }
+.xoay-hinh-hud output { font-size: clamp(1rem, 3vw, 1.5rem); font-variant-numeric: tabular-nums; }
+
+.xoay-hinh-tools {
+  grid-area: tools;
+  align-self: start;
+  justify-self: center;
+  width: min(100%, var(--puzzle-field));
+  min-width: 0;
+}
+
+.xoay-hinh-tools .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+
+.xoay-hinh-deck[data-phase="playing"] .game-toolbar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.xoay-hinh-tools .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+.xoay-hinh-tools #shuffle[hidden] { display: none; }
+
+.xoay-hinh-tools .game-guide { margin: var(--puzzle-gap) 0 0; padding: 0; border: 0; background: transparent; }
+.xoay-hinh-tools .game-guide h2 { margin: 0; font-size: .875rem; }
+.xoay-hinh-tools .game-hint { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+
+.xoay-hinh-board {
+  grid-area: board;
+  display: grid;
+  grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr));
+  justify-self: center;
+  width: min(100%, var(--puzzle-field));
+  aspect-ratio: 1;
+  overflow: hidden;
   gap: 3px;
   padding: 3px;
+  border-radius: var(--control-radius);
+  background: var(--arcade);
+  box-shadow: var(--shadow-game);
 }
+
+.xoay-hinh-deck .game-overlay {
+  grid-area: board;
+  position: relative;
+  inset: auto;
+  justify-self: center;
+  width: min(100%, var(--puzzle-field));
+  grid-template-columns: minmax(0, min(100%, 24rem));
+  padding: .5rem;
+  border-radius: var(--control-radius);
+}
+
+.xoay-hinh-deck .overlay-panel { padding: .6875rem; gap: .375rem; }
+.xoay-hinh-deck .button { touch-action: manipulation; }
+.xoay-hinh-deck .game-end-record { display: none; }
+
+.xoay-hinh-deck[data-phase="won"] .xoay-hinh-board { gap: 0; padding: 0; }
+.xoay-hinh-deck[data-phase="won"] .xoay-hinh-tile canvas { transform: none; }
+.xoay-hinh-deck[data-phase="won"] .game-overlay {
+  grid-area: result;
+  align-self: start;
+  padding: 0;
+  background: transparent;
+  color: var(--ink);
+}
+
+.game.xoay-hinh-game .xoay-hinh-deck[data-phase="won"] .overlay-panel {
+  --puzzle-result-control: min(100%, 10rem);
+  gap: .375rem;
+  padding: .5rem;
+  border-color: var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.game.xoay-hinh-game .xoay-hinh-deck[data-phase="won"] :is([data-game-cta], .game-end-links) {
+  width: var(--puzzle-result-control);
+  min-width: 0;
+}
+.xoay-hinh-deck[data-phase="won"] .game-end-links > a { width: 100%; padding-inline: .25rem; white-space: nowrap; }
+
+@media (max-width: 39.99rem) {
+  .xoay-hinh-page { --gutter: .75rem; }
+  .xoay-hinh-hud .stat-chip > span { font-size: .6875rem; }
+  .xoay-hinh-deck[data-phase="won"] .game-guide { display: none; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .xoay-hinh-page { padding-block-start: 1.25rem; }
+  .game.xoay-hinh-game { --puzzle-field: 30rem; --puzzle-rail: 10rem; }
+  .xoay-hinh-deck {
+    grid-template: "name name name" auto "stats board tools" auto / var(--puzzle-rail) minmax(0, 1fr) var(--puzzle-rail);
+    width: min(100%, calc(var(--puzzle-field) + 2 * (var(--puzzle-rail) + var(--puzzle-gap))));
+    margin-inline: auto;
+  }
+  .xoay-hinh-deck[data-phase="won"] {
+    grid-template: "name name name" auto "stats board result" max-content "stats board tools" 1fr / var(--puzzle-rail) minmax(0, 1fr) var(--puzzle-rail);
+  }
+  .xoay-hinh-deck .xoay-hinh-hud { grid-template-columns: minmax(0, 1fr); }
+  .xoay-hinh-hud .stat-chip { padding-block: .6875rem; }
+  .xoay-hinh-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .xoay-hinh-deck .game-toolbar, .xoay-hinh-deck[data-phase="playing"] .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .xoay-hinh-page { --gutter: .75rem; padding-block-start: .5rem; }
+  .game.xoay-hinh-game {
+    --puzzle-field: min(26rem, max(15rem, calc(100svh - 5.5rem)));
+    --puzzle-rail: clamp(7rem, 22vw, 9rem);
+    --game-cta-width: 7rem;
+  }
+  .xoay-hinh-deck {
+    grid-template: "name board tools" auto "stats board tools" 1fr / var(--puzzle-rail) minmax(0, 1fr) var(--puzzle-rail);
+  }
+  .xoay-hinh-deck[data-phase="won"] {
+    grid-template: "name board result" auto "stats board result" max-content "stats board tools" 1fr / var(--puzzle-rail) minmax(0, 1fr) var(--puzzle-rail);
+  }
+  .xoay-hinh-game .game-heading h1 { font-size: 1rem; line-height: 1.25; }
+  .xoay-hinh-hud .stat-chip { padding-block: .5rem; }
+  .xoay-hinh-hud output { font-size: 1.125rem; }
+  .xoay-hinh-tools .game-toolbar { gap: .25rem; }
+  .xoay-hinh-tools .game-hint { font-size: .8125rem; }
+  .xoay-hinh-deck[data-phase="won"] .game-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xoay-hinh-deck[data-phase="won"] .game-guide { display: none; }
+  .xoay-hinh-deck[data-phase="won"] .game-overlay p { font-size: .9375rem; }
+}
+
+.game.xoay-hinh-game:fullscreen { padding-block: .5rem; }
 
 .xoay-hinh-tile {
   position: relative;
@@ -18,6 +188,7 @@
   background: none;
   cursor: pointer;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .xoay-hinh-tile:disabled { cursor: default; }
@@ -44,17 +215,6 @@
   content: "";
   pointer-events: none;
 }
-
-.xoay-hinh-area[data-phase="won"] .xoay-hinh-board { gap: 0; }
-
-.xoay-hinh-area[data-phase="won"] .game-overlay {
-  position: static;
-  padding: 0 var(--space-2) var(--space-2);
-  background: transparent;
-}
-
-.xoay-hinh-game .game-actions[hidden] { display: none; }
-.xoay-hinh-game .button { touch-action: manipulation; }
 
 .xoay-hinh-cover {
   display: grid;
