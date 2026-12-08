@@ -119,6 +119,7 @@ for (const [width, height, colorScheme] of modes) {
 
 test('Nhảy vượt keyboard can exit fullscreen without losing the ongoing round', async ({ page }) => {
   await page.setViewportSize({ width: 640, height: 360 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/games/nhay-vuot.html');
   await page.evaluate(() => document.fonts.ready);
   await expect(page.locator('main')).toHaveClass(/is-visible/);
