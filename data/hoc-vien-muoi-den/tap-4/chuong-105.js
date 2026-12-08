@@ -4,9 +4,9 @@ export const CHUONG = {
   "tieuDe": "Con dấu rời tay cô giáo",
   "arc": "arc-04",
   "noiDung": [
-    "Quyết định đình chỉ được giao khi cô Đo đang ký danh mục bàn giao. Bà dừng ở mục chưa ký, gọi người tiếp quản tới xác nhận trạng thái thay vì ký nốt cho gọn. Con dấu bộ môn được nộp cùng biên nhận, thẻ ra khu kỹ thuật hết quyền.",
+    "Quyết định đình chỉ được giao khi cô Đo đang ký danh mục bàn giao. Bà dừng ở mục chưa ký, gọi người tiếp quản tới xác nhận trạng thái thay vì ký nốt cho gọn. Con dấu bộ môn và thẻ khu kỹ thuật được nộp cùng biên nhận.",
     "“Mục này chưa kiểm, tôi không ký thay phần chưa thấy,” cô Đo nói. Người tiếp quản đọc lại từng dòng, ký xác nhận trạng thái hiện tại. Lệ ghi giờ nộp con dấu vào sổ trực, không ghi bà tự nguyện rời nhiệm vụ như thể quyết định đình chỉ là một lựa chọn nhẹ nhàng.",
-    "Bình trở thành đầu mối kỹ thuật độc lập của đợt khẩn, các giảng viên khác nhận trách nhiệm học tập của sinh viên. Cô Đo vẫn được gửi giải trình và tài liệu qua quầy tiếp nhận, không ra lệnh vận hành từ ngoài cửa.",
+    "Bình trở thành đầu mối kỹ thuật độc lập của đợt khẩn, các giảng viên khác nhận trách nhiệm học tập của sinh viên. Cô Đo được kháng nghị, gửi giải trình và tài liệu qua quầy tiếp nhận; chờ xét không khôi phục giảng dạy, tư vấn vận hành hay quyền ký.",
     "“Hồ sơ kỹ thuật gửi qua quầy, không gửi qua học trò,” Bình nói. Lệ gật đầu, dù câu nói làm cô thấy mình bị đẩy ra khỏi một việc từng quen. Ranh giới ấy bảo vệ cả cô Đo lẫn sinh viên, vì một tài liệu đi đường tắt có thể biến lòng tin thành vi phạm.",
     "Một người nhà bệnh nhân đứng trước cô Đo, hỏi vì sao đã biết đường hồi có lỗi mà bệnh viện vẫn phải sơ tán. Giọng ông không lớn, nhưng từng chữ đều nặng. Lệ đứng gần đó, muốn nói bà đã cảnh báo, rồi nhớ lời dặn không kể thay phần chưa được kết luận.",
     "Cô Đo nói phần mình đã cảnh báo, phần mình từng tính thiếu và phần chưa có kết luận, không xin người ấy bình tĩnh để được nói dễ hơn. “Tôi chịu phần tôi ký,” bà nói. Ông quay đi chưa nhận lời; bà để ông đi, không kéo học trò tới làm chứng cho lòng tốt của mình.",

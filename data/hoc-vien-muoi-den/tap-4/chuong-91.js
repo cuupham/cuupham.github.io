@@ -14,11 +14,11 @@ export const CHUONG = {
     "Lệ nhìn các ô giờ dần đầy, nhớ hai bát từng cùng chờ một ấm ở lớp nền. Ở bệnh viện, nơi nhận không chỉ khác dung lượng mà còn khác thời gian chờ và mức không thể ngắt. Cô viết điều ấy ở đầu bảng, không biến nhu cầu thành một tổng số duy nhất cho dễ cộng.",
     "“Phòng giữ ấm liên tục có được hạ xuống khi giặt tăng không?” Tầm hỏi. Mơ đáp quyết định ấy thuộc tổ điều trị, bảng khảo sát chỉ phải ghi rõ hai nhu cầu cùng tồn tại. Tầm bỏ một mũi tên cậu vừa định vẽ, vì mũi tên ấy đã lặng lẽ chọn bên thay người có quyền.",
     "Cô Đo nhận ra tên mình trong sơ đồ đường hồi cũ treo ở phòng kỹ thuật. Bà yêu cầu Bình đứng đầu phần kiểm ấy, rồi tháo găng và vuốt hai ngón sẹo trước khi chỉ nét đã ký. Hai ngón không duỗi thẳng, nhưng bà không giấu chúng sau lưng hồ sơ.",
-    "“Phần con từng ký, người kiểm độc lập đứng đầu,” Lệ nói, nhắc lại ranh giới từ buổi trước. Cô Đo gật đầu, bảo học trò có thể ghi câu hỏi và thời gian, không tự nghiệm thu thiết kế của người dạy mình.",
+    "“Phần cô từng ký, người kiểm độc lập đứng đầu,” Lệ nói, nhắc lại ranh giới từ buổi trước. Cô Đo gật đầu, bảo học trò có thể ghi câu hỏi và thời gian, không tự nghiệm thu thiết kế của người dạy mình.",
     "Từ chuyển nguyên tập bảo trì cho Bình, cả các trang báo van khó xoay. Không ai trong bệnh viện gọi đó là chuyện quá lâu để hỏi, cũng không ai bảo cô Đo chỉ cần giải thích miệng là đủ. Bình nhận tập hồ sơ bằng hai tay, ghi giờ nhận lên bìa ngoài trước mặt mọi người.",
     "“Trang nào thiếu ngày thì để trống ngày,” Bình nói. “Đừng suy từ trang bên cạnh.” Ngạn định hỏi một dấu mực mờ, rồi tự gạch câu hỏi thành yêu cầu đối chiếu bản lưu.",
     "Trưa, nhóm ra cổng trước giờ khách thăm. Không bệnh nhân nào được làm mẫu thử, hộp cá nhân của học trò vẫn niêm, và bảng nhu cầu đã dày hơn dự kiến. Lệ cầm bảng bằng tay không đau, nghĩ tới chiếc ấm không thể nhỏ đi cho vừa sức học trò.",
-    "Ở cổng, Lệ nói: “Mình chỉ giúp người đủ quyền đọc đúng phần nó phải nuôi,” cô nói. Tầm đáp rằng đọc đúng cũng phải ghi cả giờ không đủ, không chỉ giờ vận hành êm. Ngạn khép bìa bảng, nhắc ca thư viện của cậu không tự biến mất vì buổi khảo sát kéo dài.",
+    "Ở cổng, Lệ nói: “Mình chỉ giúp người đủ quyền đọc đúng phần nó phải nuôi.” Tầm đáp rằng đọc đúng cũng phải ghi cả giờ không đủ, không chỉ giờ vận hành êm. Ngạn khép bìa bảng, nhắc ca thư viện của cậu không tự biến mất vì buổi khảo sát kéo dài.",
     "Xe giặt khác đi qua cổng, hơi ẩm bám lên mép giấy. Lệ lùi một bước, giữ bảng khô và nhìn lại dòng đầu tiên: khảo sát nhu cầu, chưa chạm van."
   ]
 };
