@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Phần Kha không nhờ nhận hộ",
   "arc": "arc-07",
   "noiDung": [
-    "“Anh ấy muốn gửi số nhận của mình. Không nhờ cậu bảo rằng mình đã làm đúng.” Người liên lạc của phía Kha đặt thư xuống ngày bốn trăm mười hai. Lưu nhìn thư, tự nhắc chỉ giấy buổi hỏi của mình mới xác nhận cậu đã có mặt, không phải lời của Kha.",
+    "“Anh ấy muốn gửi số nhận của mình. Không nhờ cậu bảo rằng mình đã làm đúng.” Người liên lạc của phía Kha đặt thư xuống ngày bốn trăm mười hai. Lưu nhìn thư rồi nói chỉ giấy buổi hỏi của mình mới xác nhận cậu đã có mặt, không phải lời của Kha.",
     "Việc tra sổ những lạch quanh bến vẫn tiếp, một người hỏi đò vừa nhắc lượt triệu cũ như thể Lưu chưa từng trả lời.",
     "Người đại diện của Lưu mời người ấy đối giấy nhận ở bàn ngoài. Không ai bị kéo lên thuyền, nhưng chỉ một câu nhầm cũng đủ làm Hực ngừng nhận khách, chờ xem căn phòng thuê có lại thành chỗ phải giấu người không.",
     "Lưu nghe chuyện sau khi việc đối xong. Cậu muốn đem toàn bộ thư Kha ra để giải thích hai người đã đi đâu. Người đại diện hỏi thư ấy cho phép gửi phần nào, và chuyện của Kha có xác nhận việc chính cậu đã có mặt không.",

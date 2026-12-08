@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Ngày bốn trăm, Lành giơ tay chặn người khách vừa đặt chân lên ván. Phía bên kia, tấm vải gọi lượt đã khuất sau một gánh cói; tiếng gọi tên đò bị gió ném vào vách vựa.",
     "“Khoan. Chưa có tiếng đáp.”",
-    "Ngày bốn trăm, Trầm chỉ được nhận chuyến giảm tải trong điều kiện đã kiểm. Người khách muốn kịp chợ, chiếc giỏ trên tay rỉ nước xuống chân ván. Lành không kéo ông tới trước để lấy chỗ.",
+    "Trầm chỉ được nhận chuyến giảm tải trong điều kiện đã kiểm trước. Người khách muốn kịp chợ, chiếc giỏ trên tay rỉ nước xuống chân ván. Lành không kéo ông tới trước để lấy chỗ.",
     "Trầm giữ đò ngoài cọc, hỏi lại tên lượt. Người bên bờ nhận chưa đáp. Trước khi mở chuyến, họ đã thuận không dùng một tiếng mõ lẫn giữa nhiều thuyền làm lời nhận; lúc này điều ấy làm cả hàng phải đứng.",
     "“Thấy bờ rồi còn gọi gì nữa?” người khách hỏi.",
     "“Thấy bờ khác thấy người nhận mình.”",
