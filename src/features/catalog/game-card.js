@@ -1,3 +1,4 @@
+import { BEST_TIM_CHU_KEY } from '../tim-chu/records.js';
 import { BEST_LADDER_KEY } from '../quiz-ladder/records.js';
 import { BEST_O_AN_QUAN_KEY } from '../o-an-quan/records.js';
 import { bestKey, lastPlayedKey, readGameRecord } from '../shared/game-common.js';
@@ -30,6 +31,10 @@ const timeRecords = {
 const timeScales = { 'me-cung': 0.001 };
 
 function getBest(game) {
+  if (game === 'tim-chu') {
+    const score = readGameRecord(BEST_TIM_CHU_KEY);
+    return isNumber(score) ? { value: score, unit: 'điểm' } : null;
+  }
   if (game === 'do-vui') {
     // The ladder and the older timed streak are not the same scoring system.
     const score = readGameRecord(BEST_LADDER_KEY);
