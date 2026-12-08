@@ -4,13 +4,21 @@ export const CHUONG = {
   "tieuDe": "Hai con dấu trên một chìa khóa",
   "arc": "arc-05",
   "noiDung": [
-    "Ổ khóa nhà cân bật ra vào buổi sáng trời trong. Người quản trao chìa trước mặt Trầm và Vệ, cả hai ký vào biên bản dùng sân tạm. Tủ lưu giữ được rào bằng khung gỗ có khoảng nhìn qua, không ai ở sát niêm. Tụ thử mở cửa sau từ trong ba lần, Xoan đếm các bậc tới giếng. Miên đợi người kiểm lò gỡ dây cấm rồi mới cho chuyển giường. Mùi vôi mới quện mùi gỗ cũ, không thơm nhưng ít nhất không có khói lùa dưới chăn.",
+    "Ổ khóa nhà cân bật ra vào buổi sáng trời trong. Người quản trao chìa trước mặt Trầm và Vệ, cả hai ký vào biên bản dùng sân tạm. Tủ lưu giữ được rào bằng khung gỗ có khoảng nhìn qua, không ai ở sát niêm.",
+    "“Chờ người kiểm lò gỡ dây cấm rồi mới chuyển giường.” Miên nói. Tụ thử mở cửa sau từ trong ba lần, Xoan đếm các bậc tới giếng. Mùi vôi mới quện mùi gỗ cũ, không thơm nhưng ít nhất không có khói lùa dưới chăn.",
     "Bà Dẻ nhận góc giường gần cửa sân, đặt chiếc thìa sừng lên bệ đá để Hinh tìm được. Đồ nghề bánh vẫn ở dưới, Miên đã đặt chuyến hàng riêng trong tuần tới, có điều kiện gió và người nhận rõ ràng. Tụ treo tấm biển vá giày ngoài cổng theo sự đồng ý của quản nhà, ghi cả giờ mình làm bên kho đay. Xoan buộc sổ quỹ bằng dây, cất vào hộp hai người cùng có chìa. Mỗi thay đổi nhỏ làm nơi ở giống một chỗ có người lựa chọn hơn gian chờ bị chia vạch.",
-    "Kha chỉ tới sau khi bụi quét đã lắng, đi xe cùng Thoa để chuyển nơi nghỉ theo đường đã duyệt. Cậu xuống bằng bậc thấp có người giữ tay vịn, tự bước quãng ngắn tới giường. Khi ngực bắt đầu căng, cậu ngồi ngay trên ghế ở giữa sân thay vì cố tới đích cho đẹp mắt. Hinh chạy lấy nước rồi nhớ lời bà, dừng hỏi trước. Kha nhận chén từ hai tay nó. Vòng nợ vẫn bằng không; bàn tay trái làm mặt nước nổi sóng mảnh.",
-    "Trầm mang bản đính chính báo cáo tóm tắt, bỏ chữ toàn bộ và chỉ rõ người xác nhận từng phần. Vệ nhận bản ấy cùng phụ lục sơ đồ tiền mà Miên đã hỏi. Ông nói những ô mã không phải cố ý giấu dân, bản tên đang ở nơi phân bổ. Miên đề nghị ngày cung cấp cụ thể. Ông viết một ngày vào giấy, nhưng không cam kết mọi bến đã đồng ý bảo đảm. Phương án tạm ứng vẫn để ngỏ, chưa có người Hõm Chìm nào ký nhận nghĩa vụ của bến khác.",
-    "Buổi trưa, Trầm và Vệ tranh luận ngay bên cửa về ai trả tiền sửa lò. Một bên gọi đó là bảo đảm an toàn tuyến, bên kia gọi là chi phí phúc lợi ngoài định mức. Xoan mang sổ tới, hỏi họ có thể ghi khoản đã làm vào nơi chờ quyết toán mà đừng bắt thợ đợi công không. Người sửa lò ngồi ngoài sân nghe thấy, ngẩng lên. Hai viên chức im một lúc rồi thống nhất khoản ứng từ quỹ bảo trì đã có, phần phân loại để họ tự đối chiếu sau.",
-    "Miên trả công cho thợ trước khi nấu bữa đầu. Cô nhận phần công dẫn đường được nhóm thông qua, không đẩy lại vào hộp ngay. Cần mua đế giày mới vì chân đã rộp; cô nói điều ấy khi Xoan hỏi biên nhận tuần tới. Bà Dẻ chia một ít hành khô từ túi, nồi kê có mùi khác hẳn những bữa chờ. Tụ ngồi ngoài cổng ăn, vẫn để một mắt trông khách. Không ai buộc mọi người phải ngồi cùng mâm mới tính là đã về một chỗ.",
-    "Người quản nhà mang tới một chìa dự phòng, yêu cầu báo ngay nếu mất khóa. Xoan hỏi ai giữ khi cả nhóm ra ngoài. Sau một lượt bàn, bà Dẻ nhận vì phần lớn thời gian ở cùng cháu; chìa không trở thành dấu hiệu ai làm trưởng. Bà buộc nó vào dây khác với chìa bếp cũ. Hai mảnh sắt chạm nhau rất khẽ mỗi khi bà cúi lấy thìa, một tiếng mới trong căn phòng còn thiếu nhiều đồ.",
+    "Kha chỉ tới sau khi bụi quét đã lắng, đi xe cùng Thoa để chuyển nơi nghỉ theo đường đã duyệt. Cậu xuống bằng bậc thấp có người giữ tay vịn, tự bước quãng ngắn tới giường. Khi ngực bắt đầu căng, cậu ngồi ngay trên ghế ở giữa sân thay vì cố tới đích cho đẹp mắt. Hinh chạy lấy nước rồi nhớ lời bà, dừng hỏi trước.",
+    "“Cháu đưa nước được không?” Hinh hỏi. Kha nhận chén từ hai tay nó. Vòng nợ vẫn bằng không; bàn tay trái làm mặt nước nổi sóng mảnh.",
+    "Trầm mang bản đính chính báo cáo tóm tắt, bỏ chữ toàn bộ và chỉ rõ người xác nhận từng phần. Vệ nhận bản ấy cùng phụ lục sơ đồ tiền mà Miên đã hỏi. Ông nói những ô mã không phải cố ý giấu dân, bản tên đang ở nơi phân bổ. Miên đề nghị ngày cung cấp cụ thể.",
+    "“Bản tên đang ở nơi phân bổ.” Vệ nói, rồi viết một ngày vào giấy, nhưng không cam kết mọi bến đã đồng ý bảo đảm. Phương án tạm ứng vẫn để ngỏ, chưa có người Hõm Chìm nào ký nhận nghĩa vụ của bến khác.",
+    "Buổi trưa, Trầm và Vệ tranh luận ngay bên cửa về ai trả tiền sửa lò. Một bên gọi đó là bảo đảm an toàn tuyến, bên kia gọi là chi phí phúc lợi ngoài định mức. Xoan mang sổ tới, hỏi họ có thể ghi khoản đã làm vào nơi chờ quyết toán mà đừng bắt thợ đợi công không. Người sửa lò ngồi ngoài sân nghe thấy, ngẩng lên.",
+    "“Ghi khoản đã làm vào nơi chờ quyết toán, đừng bắt thợ đợi công được không?” Xoan hỏi. Hai viên chức im một lúc rồi thống nhất khoản ứng từ quỹ bảo trì đã có, phần phân loại để họ tự đối chiếu sau.",
+    "Miên trả công cho thợ trước khi nấu bữa đầu. Cô nhận phần công dẫn đường được nhóm thông qua, không đẩy lại vào hộp ngay. Cần mua đế giày mới vì chân đã rộp; cô nói điều ấy khi Xoan hỏi biên nhận tuần tới.",
+    "“Chân đã rộp, tôi cần mua đế giày mới.” Miên nói. Bà Dẻ chia một ít hành khô từ túi, nồi kê có mùi khác hẳn những bữa chờ. Tụ ngồi ngoài cổng ăn, vẫn để một mắt trông khách. Không ai buộc mọi người phải ngồi cùng mâm mới tính là đã về một chỗ.",
+    "Người quản nhà mang tới một chìa dự phòng, yêu cầu báo ngay nếu mất khóa.",
+    "“Khi cả nhóm ra ngoài, ai giữ chìa dự phòng?” Xoan hỏi. Sau một lượt bàn, bà Dẻ nhận vì phần lớn thời gian ở cùng cháu; chìa không trở thành dấu hiệu ai làm trưởng. Bà buộc nó vào dây khác với chìa bếp cũ.",
+    "Hai mảnh sắt chạm nhau rất khẽ mỗi khi bà cúi lấy thìa, một tiếng mới trong căn phòng còn thiếu nhiều đồ. Chìa dự phòng nằm trên dây riêng, không lẫn với chìa bếp cũ.",
+    "Sân nhà cân đã có giường, nồi kê và tấm biển vá giày ngoài cổng. Tủ lưu giữ vẫn rào riêng, không ai ở sát niêm.",
     "Chiều, Kha viết cho Sen địa chỉ mới và kết quả khám, ghi rõ chưa được trở lại vận phép. Bên cạnh là lịch đòi phụ lục có tên các đảo, cùng giấy hẹn kiểm sức sau khoảng theo dõi tiếp theo. Cậu chưa có Lập Trường, chưa có cách làm một khoản nợ biến mất. Ngoài sân, Miên tập cho Hinh đọc đường bằng ba mốc thật: cổng thấp, giếng vuông, mái lò. Ngày mai họ sẽ cần đi xa hơn để hỏi ai đang bị đưa vào các ô trống, nhưng đêm nay chìa khóa nằm trong tay một người đang ngủ ở đây."
   ]
 };
@@ -27,5 +35,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 7
+  "sauDoan": 16
 };
