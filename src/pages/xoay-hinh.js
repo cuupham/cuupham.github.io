@@ -7,6 +7,8 @@ initReveal();
 const STORAGE_KEY = 'tobirift:xoay-hinh:best';
 const SIZE = 3;
 const TILE_SIZE = 120;
+const game = document.querySelector('.xoay-hinh-game');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const board = document.querySelector('#board');
 const tiles = [...board.querySelectorAll('button')];
@@ -15,7 +17,6 @@ const title = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const status = document.querySelector('#puzzle-status');
 const start = document.querySelector('#start');
-const actions = document.querySelector('#game-actions');
 const shuffle = document.querySelector('#shuffle');
 const movesOutput = document.querySelector('#moves');
 const timeOutput = document.querySelector('#time');
@@ -187,6 +188,19 @@ function showBest() {
   bestOutput.value = Number.isFinite(best) ? best : '—';
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = playArea.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function beginGame() {
   unlockAudio();
   clearInterval(timer);
@@ -204,17 +218,17 @@ function beginGame() {
 
   playArea.dataset.phase = 'playing';
   overlay.hidden = true;
-  actions.hidden = false;
+  shuffle.hidden = false;
   status.textContent = 'Đang chơi.';
   tiles.forEach((tile, index) => {
     updateTile(index);
     tile.disabled = false;
   });
+  focusTile(0);
+  showPlayDeck();
   startedAt = performance.now();
   updateTime();
   timer = window.setInterval(updateTime, 250);
-  focusTile(0);
-  board.scrollIntoView({ block: 'nearest', behavior: 'instant' });
 }
 
 function finishGame() {
@@ -234,9 +248,10 @@ function finishGame() {
   summary.textContent = `${moves} lần xoay · ${timeOutput.value}`;
   start.textContent = 'Chơi lại';
   overlay.hidden = false;
-  actions.hidden = true;
+  shuffle.hidden = true;
   tiles.forEach(tile => { tile.disabled = true; });
-  start.focus();
+  start.focus({ preventScroll: true });
+  showPlayDeck();
 }
 
 tiles.forEach((tile, index) => {
@@ -266,6 +281,10 @@ tiles.forEach((tile, index) => {
 
 start.addEventListener('click', beginGame);
 shuffle.addEventListener('click', beginGame);
+
+document.addEventListener('fullscreenchange', () => {
+  if (playArea.dataset.phase !== 'ready') requestAnimationFrame(showPlayDeck);
+});
 
 drawPicture();
 showBest();
