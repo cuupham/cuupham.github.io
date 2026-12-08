@@ -314,11 +314,14 @@ document.querySelector('#chapter-nav-bottom').hidden = !truoc && !sau;
 
 // ---------- Cài đặt đọc (Aa) ----------
 
-function taoNhomTuyChon(nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
+function taoNhomTuyChon(khoa, nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
   const group = document.createElement('div');
   group.className = 'setting-group';
+  group.setAttribute('role', 'group');
   const label = document.createElement('span');
+  label.id = `reader-setting-${khoa}`;
   label.textContent = nhan;
+  group.setAttribute('aria-labelledby', label.id);
   const row = document.createElement('div');
   row.className = 'segmented';
   for (const giaTri of cacGiaTri) {
@@ -345,10 +348,10 @@ function capNhatCaiDat(patch) {
 }
 
 settingsPanel.append(
-  taoNhomTuyChon('Cỡ chữ', FONT_SIZES, settings.fontSize, (v) => capNhatCaiDat({ fontSize: v }), (v) => `${v}px`),
-  taoNhomTuyChon('Giãn dòng', LINE_HEIGHTS, settings.lineHeight, (v) => capNhatCaiDat({ lineHeight: v })),
-  taoNhomTuyChon('Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
-  taoNhomTuyChon('Nền đọc', READER_THEMES, settings.theme, (v) => capNhatCaiDat({ theme: v }), (v) => READER_THEME_LABELS[v]),
+  taoNhomTuyChon('font-size', 'Cỡ chữ', FONT_SIZES, settings.fontSize, (v) => capNhatCaiDat({ fontSize: v }), (v) => `${v}px`),
+  taoNhomTuyChon('line-height', 'Giãn dòng', LINE_HEIGHTS, settings.lineHeight, (v) => capNhatCaiDat({ lineHeight: v })),
+  taoNhomTuyChon('font-family', 'Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
+  taoNhomTuyChon('theme', 'Nền đọc', READER_THEMES, settings.theme, (v) => capNhatCaiDat({ theme: v }), (v) => READER_THEME_LABELS[v]),
 );
 const nenDocHint = document.createElement('p');
 nenDocHint.className = 'reader-theme-hint';
