@@ -221,7 +221,22 @@ test.describe('Đập bong bóng original travel in the short board', () => {
     await page.clock.runFor(300); // 650ms: fully inside, as in the old 304px board.
     expect((await position()).contained).toBe(true);
 
+    // Resizing updates DOM geometry before native ResizeObserver delivery.
+    // Wait for that rendering step before advancing the virtual flight clock.
+    await page.evaluate(() => {
+      const board = document.querySelector('#bubble-board');
+      const previousHeight = board.clientHeight;
+      window.bubbleBoardResized = new Promise(resolve => {
+        const observer = new ResizeObserver(() => {
+          if (board.clientHeight === previousHeight) return;
+          observer.disconnect();
+          resolve();
+        });
+        observer.observe(board);
+      });
+    });
     await page.setViewportSize({ width: 844, height: 390 });
+    await page.evaluate(() => window.bubbleBoardResized);
     await page.clock.runFor(32);
     const wider = await position();
     expect(wider.field).toBeGreaterThan(entering.field);
