@@ -12,13 +12,17 @@ export const CHUONG = {
     "Tâm kéo bản sao phụ lục tới giữa. Anh muốn chỉ vào cả hai ô một lần. Người kho nhích tờ sang để người lập sổ thấy đầu cột. Việc ở giữa bàn lúc ấy mất thêm thời gian vì họ phải giữ cho từng cột có tên.",
     "“Nếu chép cái ô riêng ra, người đọc sau có thể tưởng ở đây trống tên người lập,” người kho nói.",
     "Hảo ghi câu ấy vào yêu cầu sao đủ phần. Bà hỏi hai bàn có thể ký ngay phần nào, vì giờ giữ bàn của mỗi người còn một ít. Người lập sổ xin đọc lại câu hỏi về bảng riêng.",
-    "Họ nói có thể xác nhận từ mốc đổi, việc mang tên cũ đến cần đường vào mục đang dùng. Nếu câu viết rằng hết đường ghi do bị bỏ theo dõi, họ không ký. Họ chưa thấy quyết định nào về việc theo dõi một người.",
+    "“Từ mốc đổi, mang tên cũ đến thì cần đường vào mục đang dùng,” người lập sổ nói. “Nếu câu viết rằng hết đường ghi do bị bỏ theo dõi, tôi không ký. Tôi chưa thấy quyết định nào về việc theo dõi một người.”",
     "Người ở kho cũng xin chừa câu về bảng. Họ thấy lời chuyển ngay trên thẻ, còn trong phụ lục là chỗ chưa điền. Họ không có mặt khi tờ này được viết. Tâm đưa tờ nháp đầu ra, cho cả hai thấy chữ nào anh đã tách khỏi phần xin ký.",
-    "Hảo viết hai câu bên hai nguồn. Một câu về thẻ hết hiệu lực, câu kia về quy tắc để tiếp nhận giấy dưới mục đang dùng. Bà hỏi chỗ đường nối thì ghi thế nào. Tâm đề nghị thêm một hàng nêu chính ô thiếu và quãng đã kiểm.",
+    "“Viết hai câu bên hai nguồn,” Hảo nói, đặt bút cạnh từng tờ. Một câu về thẻ hết hiệu lực, câu kia về quy tắc để tiếp nhận giấy dưới mục đang dùng. Bà không nối chúng bằng một chữ đã nữa; khoảng giữa hai câu phải để người đọc tự thấy phần chưa có đường qua.",
+    "“Chỗ đường nối thì ghi thế nào?” bà hỏi.",
+    "“Thêm một hàng nêu chính ô thiếu và quãng đã kiểm,” Tâm nói.",
     "Người lập sổ xin xem lại đầu bảng của họ. Họ nhớ còn một tập theo dõi việc xin ghi lại khi thiếu số nhận, không ở cùng chỗ với danh sách dùng sau đổi. Muốn nói đã tra đủ phải xem tập đó còn tới đâu.",
     "Người kho nhìn giờ rồi đứng lên, giữ phần giấy mình có thể ký ngay. Hảo nhận lại và đưa họ bản sao phần đã đọc. Bà hẹn người lập sổ giữ câu nêu giới hạn, dành một lượt tới xem tập vừa được chỉ.",
     "Người lập sổ đang định kẹp bản của mình vào bên tờ kho thì ngừng lại. Họ xin Tâm đọc đến đâu đã so tới đó. Anh chỉ chỗ còn để trắng cho tập chưa giở, rồi đưa họ bản có đánh dấu. Nếu lần tới tìm được thêm, cả hai sẽ biết câu nào cần đem ra đọc lại.",
     "Tâm mang phần đã ký về phòng. Anh không xếp nó chung với tờ chỉ bản vẽ bệ. Người cần xem lý do tên cũ không vào được sổ sẽ thấy hai nguồn đặt cạnh, và biết nguồn nào ghi đúng điều gì.",
-    "Trước khi hết buổi, Hảo trở lại lấy bút. Tờ nháp đầu còn nằm dưới bản vừa ký, lộ đúng chữ bà đã dừng. Bà hỏi Tâm đã để đủ chỗ cho ý kiến khác chưa. Anh kéo tờ mới xuống thêm một hàng."
+    "Trước khi hết buổi, Hảo trở lại lấy bút. Tờ nháp đầu còn nằm dưới bản vừa ký, lộ đúng chữ bà đã dừng.",
+    "“Em đã để đủ chỗ cho ý kiến khác chưa?” bà hỏi.",
+    "Anh kéo tờ mới xuống thêm một hàng."
   ]
 };
