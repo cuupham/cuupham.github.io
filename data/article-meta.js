@@ -869,3 +869,4 @@ export const ARTICLE_META = [
     "href": "/bai-viet/bai-viet.html?bai=tobirift-co-gi"
   }
 ];
+export const ARTICLE_BODY_MODULES = {"lam-viec-tap-trung":"/data/articles/body-lam-viec-tap-trung.js"};

@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
 import { STORIES } from '../data/stories.js';
 import { layCacTap } from '../src/features/novel/story-data.js';
 
@@ -37,6 +38,26 @@ console.log(`Story meta: ${STORIES.length} stories, ${Object.values(chapters).re
 // check-site assertion that ARTICLE_META matches ARTICLES is the loud
 // failure when the generated file goes stale.
 const { ARTICLES } = await import('../data/articles.js');
+// Pilot one static article only. The authored body above remains the source of truth.
+const pilotId = 'lam-viec-tap-trung';
+const pilot = ARTICLES.find(({ id }) => id === pilotId);
+if (!pilot || pilot.loadLede || !Array.isArray(pilot.body) || !pilot.body.length ||
+    !pilot.body.every(block => typeof block === 'string')) {
+  throw new Error(`Article body pilot requires a static body: ${pilotId}`);
+}
+const pilotName = `body-${pilotId}.js`;
+const pilotPath = new URL(`../data/articles/${pilotName}`, import.meta.url);
+const pilotBody = `// GENERATED — edit the article source and run npm run build:catalog.
+export const ARTICLE_BODY = ${JSON.stringify(pilot.body, null, 2)};
+`;
+if (gzipSync(pilotBody).length > 5000) {
+  throw new Error(`Article body pilot exceeds its 5 KB gzip budget: ${pilotId}`);
+}
+if (checkOnly) {
+  if (readFileSync(pilotPath, 'utf8') !== pilotBody) {
+    throw new Error('Stale article body pilot: npm run build:catalog');
+  }
+} else writeFileSync(pilotPath, pilotBody);
 const articleMeta = `// GENERATED — do not edit by hand. Regenerate with: npm run build:catalog
 // Lightweight per-article metadata (no bodies). The homepage and the
 // article/game/story libraries read listings from here instead of loading
@@ -44,6 +65,7 @@ const articleMeta = `// GENERATED — do not edit by hand. Regenerate with: npm 
 // ARTICLES, so a new article without a rebuild fails loudly.
 export const ARTICLE_META = ${JSON.stringify(ARTICLES.map(({ id, title, date, category, excerpt, href }) =>
   ({ id, title, date, category, excerpt, href })), null, 2)};
+export const ARTICLE_BODY_MODULES = ${JSON.stringify({ [pilotId]: `/data/articles/${pilotName}` })};
 `;
 const articleMetaPath = new URL('../data/article-meta.js', import.meta.url);
 if (checkOnly) {
