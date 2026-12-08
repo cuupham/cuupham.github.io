@@ -94,3 +94,29 @@ test('Welcome exposes one open button and keeps the gift artwork clickable', asy
   await expect(page.locator('#library')).toBeVisible();
   await expect(page.locator('#library-title')).toBeFocused();
 });
+
+for (const theme of ['light', 'dark']) {
+  test(`wide Welcome ${theme}: invitation is close to the gift without covering it`, async ({ page }) => {
+    await page.setViewportSize({ width: 2048, height: 809 });
+    await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
+    await page.goto('/');
+    await page.evaluate(() => document.fonts.ready);
+    const card = page.locator('.welcome-copy');
+    await expect(card).toBeVisible();
+    const box = await card.boundingBox();
+    const gift = page.locator('.gift-target');
+    const giftBox = await gift.boundingBox();
+    expect(box.x).toBeGreaterThan(350);
+    expect(giftBox.x - box.x - box.width).toBeGreaterThan(48);
+    expect(giftBox.x - box.x - box.width).toBeLessThan(520);
+    const scrim = await page.locator('.welcome-art').evaluate(art => getComputedStyle(art, '::after').backgroundImage);
+    if (theme === 'dark') {
+      expect(scrim).toContain('rgba(12, 12, 12, 0.56) 40%');
+    } else {
+      expect(scrim).toBe('none');
+    }
+    await gift.click();
+    await expect(page.locator('#welcome')).toBeHidden();
+    await expect(page.locator('#library-title')).toBeFocused();
+  });
+}
