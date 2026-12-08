@@ -17,7 +17,7 @@ export const CHUONG = {
     "Trước khi buộc niêm cuối, Miên cắt một mẫu nhỏ giữ lại để đối chiếu khi hàng tới Bãi Vành. Đầu dây sáng lên giữa ngón tay đen dầu của cô. Mẫu được cho vào ống riêng, ghi số lô và ngày cắt trước mặt chủ xưởng.",
     "“Ít nhất một phần phương án đã có bánh xe và giờ khởi hành,” Kha nói. Miên buộc ống mẫu vào túi, đáp rằng mẫu giữ lại không thay được kiện đồng trên xe. Cậu gật đầu, nhìn các kiện đã niêm nằm chờ giờ xuất bến.",
     "Tối, Du báo cấp trên không chấp nhận câu hỏi về nơi nhận Sậy. Họ gửi lại lệnh bắt, lần này có thời hạn sáng mai. Anh đặt lệnh cạnh phiếu mua đồng, hai tờ giấy không liên quan nhưng cùng đòi một quyết định trước khi trời sáng.",
-    "“Sáng mai họ yêu cầu giao chị cho tổ của bên mua hạn,” Du nói. Anh không còn phù hiệu giữ chứng cứ, nhưng tên anh vẫn nằm trong phần chịu trách nhiệm của lệnh hoãn. Miên thu phiếu đồng vào ống khô, để bàn trống cho tờ lệnh.",
+    "“Sáng mai họ yêu cầu giao chị cho tổ của bên mua hạn,” Du nói. Anh đã mất quyền giữ chứng cứ, dù phù hiệu vẫn còn trên áo, và tên anh vẫn nằm trong phần chịu trách nhiệm của lệnh hoãn. Miên thu phiếu đồng vào ống khô, để bàn trống cho tờ lệnh.",
     "Cơm trên bàn còn nóng, nhưng không ai cầm thìa ngay. Nhạn nhìn số lô đồng, rồi nhìn hạn sáng mai trên lệnh. Kha tách tiền ăn, tiền cước và tiền đồng thành ba phong bì, như thể giữ chúng riêng sẽ giúp mọi việc bớt trộn lẫn.",
     "Miên kiểm lại mẫu đồng trong túi, Du gấp lệnh theo nếp cũ. Đồng sẽ lên xe Mộc, còn Sậy chưa biết đêm mai ngủ ở đâu. Kha ăn miếng cơm đầu tiên khi canh đã nguội, hiểu rằng một phần phương án có bánh xe không làm phần còn lại tự chạy."
   ]

@@ -16,7 +16,7 @@ export const CHUONG = {
     "Kha hỏi quầy ấy có liên quan tới dấu ba vòng không. Nhạn lắc đầu, bảo mình chỉ thấy người của quầy tới kho vào ngày trả công, không thấy nhẫn hay dấu ấn nào. Du ghi câu trả lời nguyên văn, không ghép nó với cái tên Nghiêu trên ô chuyển tuyến ở cổng cân.",
     "Miên hỏi sao anh không gửi thư về nhà suốt những năm ấy. Nhạn lấy ra một phong bì bị trả lại vì địa chỉ nơi làm cũ, mép phong bì đã sờn vì mang theo lâu ngày. Sau phong bì còn nhiều tháng không có lời giải thích; anh không bịa thêm lý do cho những tháng ấy.",
     "“Một phong bì không trả được mấy năm im lặng.” Miên nói. Cô nhìn phong bì, không nhận nó thay cho tất cả những gì anh nợ gia đình. Nhưng cô kéo thùng dụng cụ vào mái che nắng, chừa một chỗ trên bậc đá cho anh ngồi cùng, thay vì để anh đứng ngoài nắng.",
-    "Tối, Nhạn đồng ý tới trạm lấy lời khai vào sáng hôm sau, với điều kiện được đọc lại biên bản trước khi ký. Du ghi điều kiện ấy vào sổ và đọc lại cho anh nghe. Kha không ghi rằng hai anh em đã làm lành, vì điều đó chưa xảy ra và không thuộc phần việc của cậu.",
+    "Tối, Nhạn đồng ý tới trạm lấy lời khai khi được gọi theo giấy hẹn, với điều kiện được đọc lại, sửa câu sai và giữ bản sao trước khi ký. Du ghi điều kiện ấy vào sổ và đọc lại cho anh nghe. Kha không ghi rằng hai anh em đã làm lành, vì điều đó chưa xảy ra và không thuộc phần việc của cậu.",
     "Trước khi chia tay, Miên lấy chiếc móc cong trong thùng dụng cụ ra xem. Nhạn giữ một đầu móc, cô giữ đầu còn lại, hai người sửa nó bằng búa nhỏ và đe kê trên bậc đá. Tiếng búa lúc đầu ngập ngừng, lệch nhịp, rồi dần đều hơn khi cả hai cùng nghe tiếng kim loại."
   ]
 };

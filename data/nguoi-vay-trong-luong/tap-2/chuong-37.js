@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Xe không chở người mắc nợ",
   "arc": "arc-02",
   "noiDung": [
-    "Sáng sau ngày nghỉ, vòng nợ trên cổ tay Kha đã về không. Mộc thuê nhóm phụ chuyển bưu kiện sang xe mới vì bánh xe cũ nứt vành sau chặng cầu. Nhạn giữ thùng dụng cụ của mình, Miên kiểm dây buộc từng kiện, Kha kê hàng bằng đòn gỗ theo chỉ dẫn của Mộc.",
+    "Sáng sau ngày nghỉ, vòng nợ trên cổ tay Kha vẫn về không như lúc rời sân kiểm. Mộc thuê nhóm phụ chuyển bưu kiện sang xe mới vì bánh xe cũ nứt vành sau chặng cầu. Nhạn giữ thùng dụng cụ của mình, Miên kiểm dây buộc từng kiện, Kha kê hàng bằng đòn gỗ theo chỉ dẫn của Mộc.",
     "Một người quản đoàn đến sân trạm, đòi Nhạn đi theo xe hàng khác ngay trong buổi sáng. Ông ta nói quầy ứng công đã bán phần hạn còn lại của anh cho một xưởng ở thành treo, và xe của xưởng chỉ chờ tới trưa. Nhạn đứng giữa hai chiếc xe, tay giữ chặt thùng dụng cụ.",
     "Miên yêu cầu xem giấy điều động trước khi ai bước lên xe nào. Trên giấy, thời hạn còn mười bảy tháng; Nhạn nói mình đã làm gần hết phần hạn ấy ở kho và các bến dọc tuyến. Người quản chỉ dòng chữ gia hạn tự động khi đổi nơi làm, bảo phần chênh chưa tính tiền đường.",
     "“Mười bảy tháng này tính từ ngày nào?” Miên hỏi. Người quản lật giấy, chỉ ngày ký ban đầu, không chỉ được bảng trừ những tháng Nhạn đã làm. Ông ta bảo sổ trừ tháng nằm ở quầy, còn giấy điều động chỉ cần ghi phần hạn còn lại theo sổ của quầy bán hạn.",
