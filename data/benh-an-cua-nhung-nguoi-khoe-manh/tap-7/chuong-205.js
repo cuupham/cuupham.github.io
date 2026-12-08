@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Sau buổi bên tuyến trên, người đàn bà được hẹn một lần xem tiếp. Bà ngồi với cháu ở đầu dãy ghế An Bờ, đưa nó giữ chai nước như đã làm trên xe, rồi xin người giữ máy cho bà nói một mình trước.",
     "Đứa cháu kéo ghế ra chỗ cửa. Nó mừng vì lần trước nghe bà nói đã tới được phòng, hôm nay muốn hỏi bác sĩ xem có thể thay bà nhớ phần hẹn ở trong. Nó để điện thoại úp trên đùi, dù tay cứ chạm vào mép máy.",
-    "“Cháu đợi ở cửa nhé,” bà nói. “Phần đường đi bác sẽ gọi cháu vào nghe.”",
+    "“Cháu đợi ở cửa nhé,” bà nói.",
     "Bà cho bác sĩ xem tờ mới đem về. Người bên kia đã viết phần có thể theo dõi ở An Bờ và chỗ liên hệ nếu cần quay lại phòng ấy. Bà muốn thử lượt gần trước, vì đoạn ngồi trong xe lúc đợi làm bà mỏi cả đến chiều.",
     "“Bà đã hỏi bên kia điều gì?” bác sĩ hỏi lại. Ông đọc cùng bà phần nào phòng mình có thể nhận, rồi gọi tới đúng người đã ghi tên trên tờ, trước mặt bà. Bà gật đầu cho trao đoạn cần để họ thống nhất buổi tới.",
     "Khi đã có lời trả, ông cho bà hai khoảng. Một khoảng sớm hơn, người cháu có thể đưa tới nhưng không ở lại. Khoảng kia bà phải hỏi người khác hoặc để cháu xin đổi việc thêm một lần.",

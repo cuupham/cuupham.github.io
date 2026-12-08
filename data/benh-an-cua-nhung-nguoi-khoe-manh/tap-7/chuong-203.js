@@ -9,7 +9,7 @@ export const CHUONG = {
     "“Em muốn nghe từ chỗ nào?” Thu hỏi.",
     "Người kia đứng sát bàn, thuộc được số đầu nhận khi nhìn tờ. Đến lúc Thu hỏi có nghe thấy người gọi tên từ ghế đầu dãy không, chị ấy mới quay đầu lại; khoảng cách ấy làm câu trả lời đến chậm.",
     "Có một người đang chờ đi vào hỏi nhỏ giờ trả tờ. Người giữ máy cũ ra đáp, rồi dẫn họ qua một bên. Người mới dịch sang chỗ có thể nhìn cửa mà không phải rời máy, ở đó chị với được tờ giờ Thu chỉ.",
-    "“Chị cứ hỏi tôi như người gọi ở ngoài đường,” Thu nói.",
+    "“Em cứ hỏi chị như người gọi ở ngoài đường,” Thu nói.",
     "Người mới nhấc máy chưa nối, hỏi xe có mấy người. Thu nói xe còn đứng ở chỗ quay được, chưa có lời sân trống. Chị dừng lại để người kia tự chọn câu tiếp theo, không đọc hộ phần còn lại.",
     "“Người trên xe có cần ghế không?” chị ấy hỏi, rồi nhìn Thu. Chị muốn biết có được nói điều bên phòng trong vừa nghe hay phải tìm người khác. Thu hỏi lại người muốn nghe đang đứng ở đâu.",
     "“Ở cổng, tôi đang gọi để họ mở,” Thu đáp trong vai người gọi.",
