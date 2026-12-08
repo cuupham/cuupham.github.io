@@ -27,9 +27,8 @@
     if (document.documentElement.hasAttribute('data-reader')) {
       try {
         var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
-        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
-          document.documentElement.dataset.readerTheme = readerTheme;
-        }
+        document.documentElement.dataset.readerTheme = tobiriftTheme === 'dark' ? 'den'
+          : ['trang', 'sepia', 'den'].includes(readerTheme) ? readerTheme : 'sepia';
       } catch (e) {}
     }
   </script>
