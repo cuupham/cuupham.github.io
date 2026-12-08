@@ -8,7 +8,7 @@ export const CHUONG = {
     "Cậu đã nghĩ điều tra sẽ giống lần chạy khỏi Gia Bách: nhìn được một khe cửa rồi lách qua. Nhưng hôm nay Bách ngồi cạnh, cũng chờ một người lớn tìm đúng số hồ sơ. Linh được đưa lên bằng lối bằng phẳng phía sau, đặt chân trên ghế, làm bài tập vừa bỏ lỡ.",
     "Đến lúc cô thủ thư gọi, cả ba cùng đứng dậy. Linh nhăn mặt rồi ngồi xuống lại. An quay lại đỡ cặp cho cô thay vì bảo cô đi nhanh.",
     "Bản giấy can được trải dưới tấm nhựa trong. Một góc đã dính vào bìa vì ẩm. Người quản kho không cho họ tự bóc, phải dùng dụng cụ nâng từng mép. An cứ nhìn những nét mực có thể rách theo giấy.",
-    "Trên cùng ghi: Tuyến quan sát độc lập — hồi tiếp từng điểm.",
+    "Trên cùng ghi: Tuyến quan sát độc lập— hồi tiếp từng điểm.",
     "Bên dưới không có hình chiếc trống. Có một hành lang mảnh chạy dưới dãy nhà, tách khỏi tuyến nguồn chính rồi vòng về một phòng thấp cạnh nhà thể chất.",
     "Linh cúi sát tới mức cô thủ thư phải nhắc đừng chạm mặt giấy.",
     "“Bên dưới,” cô nói.",
