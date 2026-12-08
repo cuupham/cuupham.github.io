@@ -1,11 +1,135 @@
-.nhay-lo-co-game { width: min(100%, 40rem); }
-.nhay-lo-co-hud .stat-chip { padding-inline: .5rem; }
+.hop-page { padding-block-start: .5rem; }
 
-@media (max-width: 25rem) {
-  .nhay-lo-co-game .game-overlay,
-  .nhay-lo-co-game .overlay-panel { padding: var(--space-1); }
-  .nhay-lo-co-game .overlay-panel { gap: var(--space-1); }
-  .nhay-lo-co-game .overlay-sub { font-size: var(--font-sm); }
+.nhay-lo-co-game[data-game-id] {
+  --game-inline-limit: 47rem;
+  --game-cta-height: var(--touch);
+  --hop-gap: clamp(.375rem, 1vw, .875rem);
+  --hop-field: min(100%, calc(max(13rem, 100svh - 16rem) * 640 / 380));
+}
+
+.nhay-lo-co-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.nhay-lo-co-game .game-heading { justify-content: center; }
+
+.hop-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "tools" auto "feedback" auto / minmax(0, 1fr);
+  width: min(100%, var(--hop-field));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--hop-gap);
+}
+
+.hop-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+
+.hop-deck .nhay-lo-co-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.nhay-lo-co-hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.nhay-lo-co-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.nhay-lo-co-hud .stat-chip > span { letter-spacing: normal; }
+.nhay-lo-co-hud .stat-chip output { font-size: clamp(1rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
+
+.hop-side { grid-area: tools; min-width: 0; }
+.hop-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.hop-side .game-toolbar > :is(a, button) { width: 100%; min-width: var(--touch); margin: 0; }
+.hop-side .game-guide {
+  padding: 0;
+  margin: .5rem 0 0;
+  border: 0;
+  background: transparent;
+}
+.hop-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.hop-side .game-hint,
+.hop-deck #round-status { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+.hop-deck #round-status { grid-area: feedback; min-height: 2.7em; }
+
+.hop-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.hop-deck .overlay-panel { padding: .625rem; gap: .375rem; }
+.hop-deck .game-end-record { display: none; }
+.hop-deck .game-end-links { gap: .25rem; }
+.hop-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .hop-page { --gutter: .75rem; }
+  .nhay-lo-co-hud .stat-chip > span { font-size: .6875rem; }
+  .hop-deck .game-overlay #game-status { font-size: 1.125rem; }
+  .hop-deck .game-overlay .overlay-sub { font-size: .875rem; }
+  .hop-deck .game-overlay[data-game-end] .overlay-panel { padding: .5rem; gap: .25rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .hop-page { padding-block-start: 1.25rem; }
+  .nhay-lo-co-game[data-game-id] {
+    --game-inline-limit: 71rem;
+    --hop-rail: clamp(7rem, 14vw, 10.5rem);
+    --hop-field: min(48rem, calc(max(13rem, 100svh - 13rem) * 640 / 380));
+  }
+
+  .hop-deck {
+    grid-template: "stats board tools" max-content "feedback board tools" 1fr / var(--hop-rail) minmax(0, 1fr) var(--hop-rail);
+    width: min(100%, calc(var(--hop-field) + 2 * (var(--hop-rail) + var(--hop-gap))));
+  }
+  .hop-deck .nhay-lo-co-hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .nhay-lo-co-hud .stat-chip { padding-block: .625rem; }
+  .nhay-lo-co-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .hop-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .hop-page { --gutter: .75rem; padding-block-start: .5rem; }
+  .nhay-lo-co-game[data-game-id] {
+    --hop-rail: clamp(7rem, 16vw, 8.5rem);
+    --hop-reserve: 5rem;
+    --hop-field: calc(max(11rem, 100svh - var(--hop-reserve)) * 640 / 380);
+    --game-cta-width: 8rem;
+  }
+
+  /* Keep the rendered timing cue stable when mobile browser controls expand. */
+  .nhay-lo-co-game .game-heading { position: absolute; clip-path: inset(50%); }
+  .nhay-lo-co-hud .stat-chip { padding-block: .25rem; }
+  .nhay-lo-co-hud .stat-chip > span { font-size: .6875rem; }
+  .nhay-lo-co-hud .stat-chip output { font-size: 1rem; }
+  .hop-side .game-toolbar { gap: .25rem; }
+  .hop-side .game-hint,
+  .hop-deck #round-status { font-size: .8125rem; }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .nhay-lo-co-game[data-game-id] { --hop-reserve: 5.5rem; }
+}
+
+.nhay-lo-co-game[data-game-id]:fullscreen { padding-block: .5rem; }
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .nhay-lo-co-game[data-game-id]:fullscreen { --hop-reserve: 1.5rem; }
 }
 
 .nhay-lo-co-game canvas {
@@ -18,6 +142,7 @@
 .nhay-lo-co-game [data-phase="playing"] canvas {
   cursor: pointer;
   touch-action: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .nhay-lo-co-game canvas:focus-visible {

@@ -6,6 +6,8 @@ initThemeToggle();
 initReveal();
 
 const game = document.querySelector('.nhay-vuot');
+const deck = game.querySelector('.hurdle-deck');
+const siteHeader = document.querySelector('.site-header');
 const board = game.querySelector('#board');
 const context = board.getContext('2d');
 const overlay = game.querySelector('#game-overlay');
@@ -261,6 +263,20 @@ function frame(timestamp) {
   else finish();
 }
 
+function fitPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  // Prefer the HUD and top of the course when the entire deck cannot fit.
+  const scroll = {
+    top: Math.min(top - topEdge, Math.max(0, bottom - innerHeight)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (running) return;
   unlockAudio();
@@ -278,14 +294,19 @@ function startRound() {
   streakOutput.value = 0;
   overlay.hidden = true;
   game.focus({ preventScroll: true });
+  fitPlayDeck();
   draw();
   requestAnimationFrame(frame);
 }
 
 start.addEventListener('click', startRound);
 board.addEventListener('click', jump);
+document.addEventListener('fullscreenchange', () => {
+  if (running) requestAnimationFrame(fitPlayDeck);
+});
 game.addEventListener('keydown', event => {
   if (!running || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target.closest('button, a')) return;
   if (event.code !== 'Space' && event.key !== 'ArrowUp') return;
   event.preventDefault();
   if (!event.repeat) jump();
