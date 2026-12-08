@@ -125,3 +125,15 @@ for (const theme of ['light', 'dark']) {
     expect(ring.gutter).toBeGreaterThanOrEqual(-1);
   });
 }
+
+test('legacy reader guide preserves a section bookmark without accepting a different article id', async ({ page }) => {
+  await page.goto('/bai-viet-huong-dan-doc-truyen.html?bai=theo-doi-truyen-dang-ra#chinh-trang-doc');
+  await expect(page).toHaveURL(/\/bai-viet\/bai-viet\.html\?bai=huong-dan-doc-truyen#chinh-trang-doc$/);
+  await expect(page.getByRole('heading', { name: 'Chỉnh trang đọc', exact: true })).toBeInViewport();
+});
+
+test('bare legacy reader guide still opens the canonical article', async ({ page }) => {
+  await page.goto('/bai-viet-huong-dan-doc-truyen.html');
+  await expect(page).toHaveURL(/\/bai-viet\/bai-viet\.html\?bai=huong-dan-doc-truyen$/);
+  await expect(page.locator('#article-title')).toHaveText('Đọc truyện trên Tobirift: chọn truyện và chỉnh trang đọc');
+});
