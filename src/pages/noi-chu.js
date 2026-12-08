@@ -60,6 +60,7 @@ const form = document.querySelector('#word-form');
 const input = document.querySelector('#word-input');
 const hintButton = document.querySelector('#hint');
 const hintsOutput = document.querySelector('#hints-left');
+const hintState = document.querySelector('#hint-state');
 const feedback = document.querySelector('#round-status');
 const history = document.querySelector('#word-history');
 const emptyHistory = document.querySelector('#empty-history');
@@ -70,7 +71,7 @@ const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
 
 let best = loadBest();
-let score, turns, streak, longest, hints, used, nextLetter, hintsShown, deadline, timer;
+let score, turns, streak, longest, hints, used, nextLetter, turnHints, hintsShown, deadline, timer;
 let audio;
 
 function loadBest() {
@@ -87,7 +88,10 @@ function updateHud() {
   longestOutput.value = longest;
   bestOutput.value = best ?? 0;
   hintsOutput.textContent = hints;
-  hintButton.disabled = hints === 0;
+  const playing = board.dataset.phase === 'playing';
+  const turnExhausted = hintsShown >= turnHints.length;
+  hintButton.disabled = !playing || hints === 0 || turnExhausted;
+  hintState.textContent = playing && hints > 0 && turnExhausted ? ' · Hết ở lượt này' : '';
 }
 
 function openAudio() {
@@ -135,6 +139,7 @@ function beginTurn(word) {
   currentOutput.textContent = word;
   letterOutput.textContent = nextLetter.toUpperCase();
   input.value = '';
+  turnHints = availableWords(nextLetter);
   hintsShown = 0;
   deadline = performance.now() + TURN_MS;
   timeOutput.value = '20 giây';
@@ -146,8 +151,8 @@ function finish(message) {
   try {
     localStorage.setItem(STORAGE_KEY, best);
   } catch {}
-  updateHud();
   board.dataset.phase = 'ended';
+  updateHud();
   status.textContent = 'Kết thúc ván!';
   summary.textContent = `${message} Tổng điểm ${score}. Chuỗi dài nhất ${longest} từ. Kỷ lục ${best} điểm.`;
   startButton.hidden = true;
@@ -216,9 +221,9 @@ function start() {
   history.replaceChildren();
   emptyHistory.hidden = false;
   feedback.textContent = '';
-  updateHud();
   beginTurn(machineWord());
   board.dataset.phase = 'playing';
+  updateHud();
   round.hidden = false;
   overlay.hidden = true;
   input.focus();
@@ -262,12 +267,14 @@ hintButton.addEventListener('click', () => {
     return;
   }
 
-  const choices = availableWords(nextLetter);
-  const hint = choices[hintsShown % choices.length];
+  const hint = turnHints[hintsShown];
+  if (!hint) return;
+
   hintsShown += 1;
   hints -= 1;
   score -= 2;
-  feedback.textContent = `Gợi ý: ${hint} (−2 điểm).`;
+  const exhausted = hints > 0 && hintsShown === turnHints.length;
+  feedback.textContent = `Gợi ý: ${hint} (−2 điểm).${exhausted ? ' Không còn gợi ý mới ở lượt này.' : ''}`;
   updateHud();
   input.focus();
 });
