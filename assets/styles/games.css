@@ -683,12 +683,17 @@
   display: inline-flex;
   align-items: center;
   min-height: var(--touch);
-  text-decoration: underline;
-  text-underline-offset: .18em;
 }
-.game-breadcrumb .game-category-link { text-decoration: underline; }
-.game-meta .game-category-link:hover,
-.game-breadcrumb .game-category-link:hover { text-decoration-thickness: 2px; }
+:is(.game-meta, .game-breadcrumb) .game-category-link {
+  border-radius: var(--radius-pill);
+  text-decoration: none;
+}
+.game-breadcrumb .game-category-link {
+  color: var(--accent);
+  font-weight: 700;
+}
+.game-meta .game-category-link:hover { background: var(--quiet-hover); }
+.game-breadcrumb .game-category-link:hover { background: var(--accent-soft); }
 .game-meta .game-guide-link {
   display: inline-flex;
   align-items: center;

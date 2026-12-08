@@ -232,8 +232,16 @@
   .clue-quiz-game .hud .stat-chip { grid-template-rows: minmax(1.5em, auto) auto; }
   .clue-quiz-game #clues { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (min-width: 58rem) {
-  .clue-quiz-game #answers { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (min-width: 48rem) {
+  /* Two rows stay in view by pairing each illustration with its label. */
+  .clue-quiz-game[data-quiz-imagery] #answers .button {
+    grid-template-columns: clamp(7rem, 18vw, 10rem) minmax(0, 1fr);
+    grid-template-rows: auto;
+    align-items: center;
+    gap: .85rem;
+    padding: .45rem;
+  }
+  .clue-quiz-game[data-quiz-imagery] .quiz-answer-label { align-self: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   .clue-quiz-game #answers .button { transition: none; }
