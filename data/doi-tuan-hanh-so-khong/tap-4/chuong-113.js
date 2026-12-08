@@ -17,7 +17,7 @@ export const CHUONG = {
     "Dực uống nước, nhớ mùi cháo ở nhánh sai và những bữa ăn không ai ghi công. Chiếc cốc mượn nằm gọn trong tay, không cần một lá cờ phía sau để chứng minh người nấu từng có mặt. Cậu thấy cổ họng mình dịu đi, còn cảm giác mắc nợ cũng bớt sắc hơn một chút.",
     "Dực hỏi: “Họ có phải đứng chụp sau cờ đội khác không?” Yên lắc đầu: “Không. Tiền công đi theo sổ công, người nhận bữa đi theo sổ người.” Hai cuốn sổ tách nhau bỗng không còn là thủ tục khô; chúng giữ cho mỗi người khỏi bị biến thành bằng chứng cho đội khác.",
     "Rào chờ Vi xác nhận đề nghị đổi khung trước khi mẫu mới được dùng. Phần chờ ấy làm việc chậm hơn, nhưng tránh một lỗi số có thể theo người ta qua nhiều chặng.",
-    "“Chậm một lượt còn hơn lẫn một người,” Vi nói. Dực nghe từ giường, nhìn chiếc cốc mượn rồi nhìn bảng mã không có tên riêng trước mặt. Chỗ nằm, bữa ăn và tiền công đều cần được ghi đúng, nhưng không thứ nào phải biến thành bảng công treo sau lưng người nhận.",
+    "“Chậm một lượt còn hơn lẫn một người,” Vi nói bên giường Dực. Cậu nhìn chiếc cốc mượn, không còn giữ bản so nào trước mặt. Chỗ nằm, bữa ăn và tiền công đều cần được ghi đúng, nhưng không thứ nào phải biến thành bảng công treo sau lưng người nhận.",
     "Tối ấy, Dực nằm xuống khi gối bắt đầu nhói, không xin thêm việc giấy. Hai mươi ba người đã có nơi tới; phần còn lại là giữ cho họ không bị đếm sai trên đường tới đó."
   ]
 };
