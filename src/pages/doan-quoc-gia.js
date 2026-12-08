@@ -1,4 +1,4 @@
-import { initClueQuiz } from '../features/quiz/clue-quiz.js';
+import { initClueQuiz } from '../features/quiz/clue-quiz.js?v=25b49c3fd0b5';
 
 const countries = [
   { name: 'Việt Nam', clues: ['Thủ đô Hà Nội.', 'Có vịnh Hạ Long.', 'Phở là món ăn quen thuộc.'] },

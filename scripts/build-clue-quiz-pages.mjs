@@ -14,15 +14,30 @@ function escapeHtml(value) {
     .replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 }
 
+function revision(content) {
+  return createHash('sha256').update(content).digest('hex').slice(0, 12);
+}
+
 export function syncClueQuizPages(root, { check = false } = {}) {
+  const quizVersion = revision(readFileSync(join(root, 'src/features/quiz/clue-quiz.js')));
   const versions = new Map(STYLES.map(name => [
-    name, createHash('sha256').update(readFileSync(join(root, 'assets/styles', name))).digest('hex').slice(0, 12),
+    name, revision(readFileSync(join(root, 'assets/styles', name))),
   ]));
   for (const id of SLUGS) {
     const game = GAMES.find(item => item.id === id);
     assert.ok(game, `Missing quiz ${id} in data/games.js`);
     const category = escapeHtml(game.category);
     const link = `<a class="game-category-link" href="${escapeHtml(gameCategoryUrl(game.category))}">${category}</a>`;
+    // Version both edges of the HTML → entry → shared quiz graph so an
+    // older cached controller cannot expect controls the new HTML removed.
+    const entryPath = `/src/pages/${id}.js`;
+    const entryFile = join(root, entryPath.slice(1));
+    const originalEntry = readFileSync(entryFile, 'utf8');
+    const quizImport = /'\.\.\/features\/quiz\/clue-quiz\.js(?:\?v=[a-f0-9]+)?'/;
+    assert.match(originalEntry, quizImport, `Expected quiz import in ${entryPath}`);
+    const entry = originalEntry.replace(quizImport, `'../features/quiz/clue-quiz.js?v=${quizVersion}'`);
+    if (check) assert.equal(entry, originalEntry, `${entryPath} is stale. Run node scripts/build-clue-quiz-pages.mjs`);
+    else if (entry !== originalEntry) writeFileSync(entryFile, entry);
     const file = join(root, game.href.slice(1));
     const original = readFileSync(file, 'utf8');
     let html = original;
@@ -36,6 +51,10 @@ export function syncClueQuizPages(root, { check = false } = {}) {
       const pattern = new RegExp(`href="${href.replace('.', '\\.')}(?:\\?v=[a-f0-9]+)?"`);
       replaceRequired(pattern, `href="${href}?v=${revision}"`);
     }
+    replaceRequired(
+      new RegExp(`src="${entryPath.replace('.', '\\.')}(?:\\?v=[a-f0-9]+)?"`),
+      `src="${entryPath}?v=${revision(entry)}"`,
+    );
     // Only the category immediately before the current breadcrumb and the
     // first metadata chip are generated. The static anchors work before JS.
     replaceRequired(

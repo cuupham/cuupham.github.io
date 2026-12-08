@@ -27,12 +27,13 @@ for (const width of [390, 1560]) {
   test(`country answer hit boxes are equal in dark mode at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 918 });
     await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
-    // A previously cached, unversioned stylesheet cannot affect the fresh page.
-    await page.route(/\/(games|clue-quiz)\.css$/, route => route.abort());
+    // The fresh page must not need a stale unversioned stylesheet or controller.
+    await page.route(/\/(?:(?:games|clue-quiz)\.css|(?:doan-quoc-gia|clue-quiz)\.js)$/, route => route.abort());
     await page.goto(country);
     await expect(page.locator('link[href^="/assets/styles/games.css?v="]')).toHaveCount(1);
     await expect(page.locator('link[href^="/assets/styles/clue-quiz.css?v="]')).toHaveCount(1);
-    await page.getByRole('button', { name: 'Luyện tập', exact: true }).click();
+    await expect(page.locator('script[src^="/src/pages/doan-quoc-gia.js?v="]')).toHaveCount(1);
+    await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
     const buttons = page.getByRole('group', { name: 'Đáp án', exact: true }).getByRole('button');
     await expect(buttons).toHaveCount(4);
     // The lower row may start just below the fold on a narrow screen.

@@ -15,13 +15,14 @@ function assertEqualSizes(rects) {
   }
 }
 
-async function selectPractice(page, route) {
+async function startQuiz(page, route) {
+  await page.clock.install();
   await page.addInitScript(() => {
     localStorage.setItem('tobirift-theme', 'dark');
     Math.random = () => 0;
   });
   await page.goto(route);
-  await page.getByRole('button', { name: 'Luyện tập', exact: true }).click();
+  await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
 }
 
 async function assertArtMatchesChoices(page) {
@@ -47,7 +48,7 @@ async function assertArtMatchesChoices(page) {
 test('Đoán món ăn: dark desktop uses the width and shows four matching, equal illustrations', async ({ page }) => {
   await page.setViewportSize({ width: 1560, height: 918 });
   await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
-  await selectPractice(page, foodPage);
+  await startQuiz(page, foodPage);
   const playArea = await page.locator('#play-area').boundingBox();
   expect(playArea.width).toBeGreaterThanOrEqual(1000);
   const boxes = await page.locator('#answers button').evaluateAll(nodes =>
@@ -63,7 +64,7 @@ test('Đoán món ăn: dark desktop uses the width and shows four matching, equa
 
   await page.keyboard.press('4');
   await expect(page.locator('#game-status')).toContainText('Chính xác');
-  await page.getByRole('button', { name: 'Câu tiếp theo' }).click();
+  await page.clock.fastForward(1_350);
   await expect(page.locator('#round')).toHaveText('2/10');
   expect(await assertArtMatchesChoices(page)).not.toEqual(firstRound);
 });
@@ -71,7 +72,7 @@ test('Đoán món ăn: dark desktop uses the width and shows four matching, equa
 test.describe('Touch', () => {
   test.use({ hasTouch: true, isMobile: true, viewport: { width: 320, height: 700 } });
   test('Đoán món ăn: 320px touch layout shows equal full-card targets and loads every local asset', async ({ page, request }) => {
-    await selectPractice(page, foodPage);
+    await startQuiz(page, foodPage);
     const answers = page.locator('#answers button');
     const boxes = await answers.evaluateAll(nodes =>
       nodes.map(element => ({ width: element.offsetWidth, height: element.offsetHeight, top: element.offsetTop })));
@@ -82,7 +83,10 @@ test.describe('Touch', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
     await assertArtMatchesChoices(page);
     await answers.first().tap();
-    await expect(page.getByRole('button', { name: 'Câu tiếp theo' })).toBeVisible();
+    await expect(page.locator('#game-status')).toContainText('Chưa đúng');
+    await expect(answers.first()).toHaveAttribute('data-wrong', '');
+    await page.clock.fastForward(1_350);
+    await expect(page.locator('#round')).toHaveText('2/10');
 
     const art = readdirSync(resolve(__dirname, '..', `.${artDir}`)).sort();
     expect(art).toEqual(dishes.map(([, , slug]) => `${slug}.svg`).sort());
@@ -98,7 +102,7 @@ test('Đoán quốc gia: opening HUD shares label/value baselines at desktop siz
   await page.setViewportSize({ width: 1560, height: 918 });
   await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
   await page.goto('/games/doan-quoc-gia.html');
-  await expect(page.getByRole('button', { name: 'Bắt đầu thử thách' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Bắt đầu', exact: true })).toBeVisible();
   await page.evaluate(() => document.fonts.ready);
   const hud = await page.locator('.hud .stat-chip').evaluateAll(nodes => nodes.map(node => ({
     width: node.offsetWidth,
@@ -109,13 +113,14 @@ test('Đoán quốc gia: opening HUD shares label/value baselines at desktop siz
   expect(new Set(hud.map(item => Math.round(item.outputTop))).size).toBe(1);
   expect((await page.locator('#play-area').boundingBox()).width).toBeGreaterThanOrEqual(1000);
   const start = await page.locator('#start').boundingBox();
-  const practice = await page.locator('#practice').boundingBox();
-  expect(Math.abs(start.x + start.width - practice.x)).toBeLessThan(20);
-  expect(Math.abs(start.width - practice.width)).toBeLessThanOrEqual(1);
+  const panel = await page.locator('.overlay-panel').boundingBox();
+  expect(Math.abs(start.x + start.width / 2 - (panel.x + panel.width / 2))).toBeLessThan(2);
+  expect(start.height).toBeGreaterThanOrEqual(44);
+  await expect(page.locator('[data-game-overlay]').getByRole('button')).toHaveCount(1);
 });
 
 test('slow next-round illustration does not display the previous dish under a new name', async ({ page }) => {
-  await selectPractice(page, foodPage);
+  await startQuiz(page, foodPage);
   await assertArtMatchesChoices(page);
   await page.locator('#answers button').evaluateAll(buttons => {
     for (const button of buttons) button.oldOptionImage = button.querySelector('img');
@@ -130,7 +135,7 @@ test('slow next-round illustration does not display the previous dish under a ne
   });
   try {
     await page.keyboard.press('4');
-    await page.getByRole('button', { name: 'Câu tiếp theo' }).click();
+    await page.clock.fastForward(1_350);
     await expect(page.locator('#round')).toHaveText('2/10');
     const replacements = await page.locator('#answers button').evaluateAll(buttons => buttons
       .filter(button => button.oldOptionImage.getAttribute('src') !== button.querySelector('img').getAttribute('src'))
