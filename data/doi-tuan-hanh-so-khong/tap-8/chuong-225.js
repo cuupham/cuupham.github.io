@@ -4,8 +4,8 @@ export const CHUONG = {
   "tieuDe": "Cột điểm bên cạnh chỗ nghỉ",
   "arc": "arc-08",
   "noiDung": [
-    "Tin hai mươi hai người đã nhận được đọc tại buổi bàn kinh phí trong phòng có cửa sổ thấp. Người phụ trách quỹ muốn biết vì sao chuyến đi ít người mà có nhiều ca và đêm giữ chỗ;",
-    "“Ba giờ đến thật, cạnh các lần hủy,” Vi nói, đặt ba giờ đến thật cạnh các lần hủy, chỉ khoản nào thuộc chăm ở lại, khoản nào thuộc hộ tống, khoản nào chưa chốt.",
+    "Tin hai mươi hai người đã nhận được đọc tại buổi bàn kinh phí trong phòng có cửa sổ thấp. Người phụ trách quỹ muốn biết vì sao chuyến đi ít người mà có nhiều ca và đêm giữ chỗ.",
+    "“Ba giờ đến thật, cạnh các lần hủy,” Vi nói, chỉ khoản nào thuộc chăm ở lại, khoản nào thuộc hộ tống, khoản nào chưa chốt.",
     "“Nếu chỉ tính người tới nơi, ai trả cho đội giữ đường đóng đúng lúc?” một đại diện đội khác hỏi. Câu hỏi làm người ghi ngừng bút để thêm một cột riêng, bên cạnh chỗ nghỉ và những đêm chờ.",
     "Khiết dự với vai học dưới Mẫn, không có quyền ký thay đội trưởng tuyến. Cậu được trình lại một lần dừng đã nhận, rồi sửa câu mình suýt nói thành công: phần tín hiệu đã khép đủ, người đi chỉ tới sau cửa sổ khác.",
     "Một người đề nghị quy các lượt khép thành điểm cứu bổ sung. Khiết nhìn hai mươi hai mã trên bàn, thấy rõ cùng một người đã chờ qua nhiều lần dừng mà vẫn chỉ là một người.",
