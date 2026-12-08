@@ -17,7 +17,7 @@ export const CHUONG = {
     "“Cậu chỉ ký phần ở bàn dụng cụ thôi chứ?” Du hỏi khi đọc lại biên bản. Kha gật đầu, chỉ vào dòng ghi vị trí đứng. Anh không thêm tên cậu vào phần trong phòng ở, nơi cậu chưa từng bước vào, và cũng không để chữ ký chứng kiến biến thành lời kể thay bốn người thợ.",
     "Người tư vấn hỏi từng người có muốn giữ bản mẫu nhận đồ hay gửi vào tủ hội. Mỗi người chọn một cách, không ai bị gom thành một túi hồ sơ chung. Sự lựa chọn nhỏ ấy làm buổi ra cửa kéo dài thêm, nhưng giữ cho đồ đạc và giấy tờ của họ không lẫn vào nhau.",
     "Kha trở lại bàn chép, ký phần đã chứng kiến. Cậu chưa làm sập chợ mua hạn, chưa thấy người ký Thượng khố, và các khoản vay vẫn còn chờ đối chiếu. Điều cậu thấy chỉ là một thẻ cửa được trả vào đúng bàn tay có quyền cầm nó.",
-    "Du đọc lại biên bản, hỏi Kha có chắc mình chỉ ký phần ở bàn dụng cụ không. Cậu gật đầu, chỉ vào dòng ghi vị trí đứng. Anh không thêm tên cậu vào phần trong phòng ở, nơi cậu chưa từng bước vào.",
+    "Du khép biên bản sau khi ghi giờ bốn người ra cửa và phần mỗi người tự chọn giữ giấy. Kha không ký thay ai, cũng không thêm tên mình vào nơi chưa từng bước vào. Tờ biên bản vì thế chỉ giữ đúng phần đã chứng kiến.",
     "Chiều xuống, Miên khóa tủ dụng cụ mẫu và ghi giá thuê vào sổ hội. Kha nhìn cánh cửa xưởng đóng lại sau ca ngày. Lệnh bảo vệ tạm không sửa hết mọi hợp đồng, nhưng hôm nay không ai phải đeo cát trong giờ hồi phục để được bước qua cửa ấy."
   ]
 };
