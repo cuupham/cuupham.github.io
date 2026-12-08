@@ -1,7 +1,7 @@
 export const CHUONG = {
   "id": "chuong-231",
   "soChuong": 231,
-  "tieuDe": "Người nhận ở cuối đường",
+  "tieuDe": "Kho nhận đồ, ai nhận tàu",
   "arc": "arc-08",
   "noiDung": [
     "“Kho nhận đồ, còn ai nhận đoàn tàu?” Tín hỏi khi bản hồi âm tới sáng ngày một trăm mười lăm. Kha vừa đặt bữa ăn xuống. Bên cảng đã xác nhận muốn nhận hai kiện, nhưng ô dành cho người giữ chặng cuối vẫn trống; một cái tên điền nhầm vào đó có thể đưa chín toa tới nơi không ai được quyền đón.",
