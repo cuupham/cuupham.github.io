@@ -27,3 +27,11 @@ Mốc mã nguồn: main `fb64b67` (18 truyện, 4.970 chương, 108 bài viết)
 - Nếu tải chỉ mục truyện thất bại, hiện “Thử lại” thay vì báo chưa có chương. Giữ tóm tắt và đường về kho, phân biệt với dữ liệu trống hợp lệ.
 - Thanh tiến độ và dấu “Đã đọc” dùng điểm cuối nội dung, không dùng chiều dài footer. Màn hẹp tính cả phần bị thanh chuyển chương che. Vị trí Đọc tiếp vẫn dùng mốc cuộn đã lưu.
 - Năm ca hồi quy gồm lỗi tải/thử lại, khôi phục bộ lọc và ranh giới cuối chương ở 390px/1440px.
+
+## Bổ sung: giao diện và điều hướng
+
+- Mỗi header chỉ còn một điểm về trang chủ có thể bấm/tab: chữ hoặc biểu tượng Tobirift. Liên kết HTML dự phòng chỉ hiện khi không có CSS. Không đụng menu chân trang.
+- Bộ lọc Truyện/Bài viết dùng chung tông nền nhấn nhẹ và viền điều khiển đủ rõ trong cả hai chế độ. Gradient chỉ trên panel lọc và banner đọc tiếp, không đặt dưới văn xuôi. Giữ thẻ nền phẳng, bóng mềm, bo vừa; bỏ hiệu ứng nhấc thẻ.
+- Thêm dấu mở/đóng vào `details/summary`, giữ cấu trúc HTML gốc và dấu focus. Ô lọc hẹp tự xuống hàng, các điều khiển giữ tối thiểu 44px.
+- Aa và mục lục dùng cùng tông với nền đọc đang chọn. Liên kết trong bài có gạch chân rõ. Cột “Bài viết liên quan” có hai ô ở tablet, ba ô ở desktop; cột văn xuôi không rộng thêm.
+- Kiểm hồi quy ở 320/390/1440px với giao diện sáng/tối; các kiểm tra tương phản hiện có tiếp tục chạy trong CI. Không sửa tựa đề, nội dung hoặc URL.
