@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 328" width="480" height="328" lang="vi">
+  <title>Minh họa thao tác mở Cài đặt đọc</title>
+  <desc>Chọn Aa để mở Cài đặt đọc, rồi chỉnh cỡ chữ, giãn dòng, font chữ hoặc nền đọc.</desc>
+  <rect x="1" y="1" width="478" height="326" rx="18" fill="#faf5eb" stroke="#e2d5bd" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#242d35">
+    <text x="26" y="38" font-size="20" font-weight="700" fill="#69501f">Minh họa thao tác</text>
+
+    <circle cx="52" cy="92" r="27" fill="#704d06"/>
+    <text x="52" y="101" text-anchor="middle" font-size="25" font-weight="700" fill="#fff9ea">Aa</text>
+    <path d="M91 92h35m-9-9 9 9-9 9" fill="none" stroke="#8e6c32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="144" y="101" font-size="32" font-weight="700">Cài đặt đọc</text>
+
+    <path d="M26 132h428" fill="none" stroke="#e2d5bd" stroke-width="2"/>
+    <g fill="#fffaf0" stroke="#e2d5bd">
+      <rect x="26" y="152" width="205" height="65" rx="12"/>
+      <rect x="249" y="152" width="205" height="65" rx="12"/>
+      <rect x="26" y="231" width="205" height="65" rx="12"/>
+      <rect x="249" y="231" width="205" height="65" rx="12"/>
+    </g>
+    <g fill="none" stroke="#704d06" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M47 192l7-16 7 16m-11-5h8"/>
+      <path d="M270 178h14m-14 7h18m-18 7h14"/>
+      <path d="M48 254h16m-8 0v17m-3 0h6"/>
+      <path d="M273 254a9 9 0 1 0 10 14 9 9 0 0 1-10-14z"/>
+    </g>
+    <g font-size="24" font-weight="700">
+      <text x="77" y="193">Cỡ chữ</text>
+      <text x="302" y="193">Giãn dòng</text>
+      <text x="77" y="272">Font chữ</text>
+      <text x="302" y="272">Nền đọc</text>
+    </g>
+  </g>
+</svg>
