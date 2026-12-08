@@ -16,15 +16,15 @@ export const CHUONG = {
     "“Em giữ cuộn chỉ cho chị được không?” Thêu hỏi.",
     "Chị đưa cuộn đang dùng, đặt tay cô vào chỗ khỏi lăn. Cô giữ, không biến việc ấy thành trả công cho buổi ngồi hay khoản góp nhà dì. Khi chị cần lấy lại, cô buông đúng lúc được chạm tay.",
     "Tín gập xong phần nhỏ, giơ lên cho mẹ nhìn. Cạnh còn lệch một chút. Đào gật với chỗ đã làm, chỉ chỗ có thể để lần khác; đứa trẻ đặt nó sang bên, không bị bắt diễn lại trước khách.",
-    "Thêu thấy nhẹ rồi ngượng vì cái nhẹ của mình. Cô đã quen nhìn mẹ con chị để tìm một thay đổi lớn hơn, tới mức việc họ muốn làm trong sáng nay dễ bị đẩy xuống hàng bằng chứng.",
+    "Thêu thấy nhẹ rồi ngượng: cô đã quen nhìn mẹ con chị để tìm một thay đổi lớn, tới mức việc họ muốn làm sáng nay dễ bị đẩy xuống hàng bằng chứng.",
     "“Em vừa định hỏi có gì khác không,” cô nói với Đào. “Nhưng em tới đây chưa phải để hỏi tiếng.”",
     "Chị nhìn cô, lấy giấy việc của mình viết rằng hôm nay còn phải xong đường đang khâu. Thêu đọc, nhận câu ấy rồi trả giấy về, không chép nó thành lời của chị về mọi ngày sau.",
     "“Vậy em ngồi thêm lúc này thôi. Tới bữa em về.”",
-    "Đào quay lại đường chỉ. Chị không cần xác nhận mình đã bớt giận để cô được phép ngồi. Thêu giữ túi trong lòng, nhìn chỗ đặt chân cho khỏi chạm phần hàng, học cách có mặt mà chưa phải làm được một điều gì lớn.",
+    "Đào quay lại đường chỉ. Thêu giữ túi trong lòng, nhìn chỗ đặt chân cho khỏi chạm phần hàng.",
     "Tín mang mảnh gập tới chỗ riêng. Nó không đưa cô cất giữ. Khi trở lại, nó chạm tay mẹ để lấy thứ đang cần, đợi chị nhìn rồi mới chỉ; không tiếng nào được hoàn lại sau lượt gập đúng.",
-    "Trước khi đi, Thêu hỏi có cần cô đem gì ra chợ không. Đào lắc đầu. Cô không hỏi thêm một cách khác để buộc chị nhận giúp, đứng dậy chào cả hai khi chị đã nhìn lên.",
-    "Ra đường, cô còn thấy quãng dừng của bàn tay Đào. Giúp bằng gần tay làm được một phần, cũng lấy mất những lúc chị phải quay lại. Không phải mọi thiếu hụt đều hiện thành một vật cô có thể mua đem sang.",
-    "Cô về đúng trước bữa trưa đã góp, kể với dì mình ngồi xem Tín gập vải. Bến hỏi có làm được không. Thêu đáp có một phần, không kể thêm một điềm lành nào về giọng nói.",
+    "Trước khi đi, Thêu hỏi: “Chị có cần em đem gì ra chợ không?” Đào lắc đầu. Cô không hỏi thêm một cách khác để buộc chị nhận giúp, đứng dậy chào cả hai khi chị đã nhìn lên.",
+    "Ra đường, cô còn thấy quãng dừng của bàn tay Đào: giúp bằng gần tay được một phần, cũng lấy mất những lúc chị phải quay lại.",
+    "Cô về đúng trước bữa trưa đã góp, kể với dì mình ngồi xem Tín gập vải. “Nó làm được không?” Bến hỏi. “Được một phần ạ.” Cô không kể thêm điềm lành nào về giọng nói.",
     "Dì bảo vậy cũng là chuyện để kể. Cô ngồi xuống, giữ câu chuyện ở kích thước ấy: một sáng người mẹ đã quay lại nhìn con, còn đường khâu phải làm tiếp sau lúc cô rời cửa."
   ]
 };
