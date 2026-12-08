@@ -52,3 +52,42 @@ test('ongoing-story guide matches current catalog labels and retains original he
   await expect(page.locator('#vi-sao-so-ngay-lan-chuong')).toContainText('Nhìn số chương');
   await expect(page.locator('#xem-ngay-va-so-chuong')).toContainText('Mở mục lục');
 });
+
+for (const viewport of [{ width: 1363, height: 936 }, { width: 390, height: 844 }]) {
+  test(`chapter measure preserves font and full-width art at ${viewport.width}px`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    await page.addInitScript(() => localStorage.setItem('tobirift:settings', JSON.stringify({
+      fontSize: 22, lineHeight: 1.7, fontFamily: 'serif', theme: 'sepia',
+    })));
+    await page.goto('/truyen/read.html?story=doi-chong&tap=tap-1&chuong=chuong-1');
+    const body = page.locator('#chapter-body');
+    await expect(body.locator(':scope > p').first()).toBeVisible();
+    await expect(body.locator(':scope > .novel-artwork')).toHaveCount(1);
+    const geometry = await body.evaluate(element => {
+      const p = element.querySelector(':scope > p');
+      const art = element.querySelector(':scope > .novel-artwork');
+      const bounds = element.getBoundingClientRect();
+      const prose = p.getBoundingClientRect();
+      const style = getComputedStyle(p);
+      return {
+        body: bounds.width, left: prose.left - bounds.left, right: bounds.right - prose.right,
+        prose: prose.width, art: art.getBoundingClientRect().width,
+        font: style.fontFamily, size: style.fontSize, leading: parseFloat(style.lineHeight),
+        horizontal: document.documentElement.scrollWidth - window.innerWidth,
+      };
+    });
+    expect(geometry.font).toContain('Times New Roman');
+    expect(geometry.size).toBe('22px');
+    expect(geometry.leading).toBeCloseTo(37.4);
+    expect(geometry.horizontal).toBe(0);
+    expect(geometry.art).toBeCloseTo(geometry.body, 0);
+    expect(geometry.left).toBeCloseTo(geometry.right, 0);
+    if (viewport.width > 1000) {
+      expect(geometry.prose).toBeGreaterThan(600);
+      expect(geometry.prose).toBeLessThan(750);
+      expect(geometry.body).toBeCloseTo(1100, 0);
+    } else {
+      expect(geometry.prose).toBeCloseTo(geometry.body, 0);
+    }
+  });
+}
