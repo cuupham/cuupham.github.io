@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Cánh cửa trong khép lại vừa lúc người ở bàn ngoài cần hỏi người đang giữ chìa. Một tiếng gõ vang lên giữa hai bàn. Thu đặt tay lên nắm cửa rồi rút về; hôm nay chị muốn biết nếu mình bận trong phòng, tiếng gõ ấy sẽ kéo ai khỏi việc của họ.",
     "Người phụ cửa trong mở cửa. Người ở bàn ngoài đưa một tờ bỏ quên trên khay, hỏi còn kịp trả vào trong không. Cả hai cúi xem góc giấy. Từ bàn ngoài, tiếng chuông kéo dài qua hai lần họ đổi chỗ cho nhau.",
-    "“Chị giữ cửa giúp tôi một lát được không?” người ở bàn ngoài hỏi, mắt vẫn hướng về máy.",
+    "“Anh chị giữ cửa giúp tôi một lát được không?” người ở bàn ngoài hỏi, mắt vẫn hướng về máy.",
     "Người phụ chưa đáp ngay. Họ nhìn tờ giấy, rồi nhìn cánh cửa vừa mở. Thu đi ra phía sân, nơi một người đang cầm mẩu ghi khoảng liên hệ và cũng nghe thấy chuông.",
     "“Chị hỏi giúp tôi bây giờ có ai nghe được không? Tôi chỉ xin đổi lúc gọi lại.”",
     "Người ấy tưởng tiếng máy vọng ra nghĩa là có người đang nói chuyện nên đã chờ, không gọi qua cửa. Thu mời họ đứng cạnh chỗ có đèn. Qua vai chị, người ở bàn ngoài đã trở lại chỗ nghe máy.",
