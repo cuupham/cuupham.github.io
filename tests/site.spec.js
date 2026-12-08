@@ -550,6 +550,29 @@ test('reader shows loading and retries a failed chapter download', async ({ page
   await expect(page.locator('#chapter-body > p').first()).toBeVisible();
 });
 
+test('reader with a populated volume and no chapter guides readers to an existing chapter', async ({ page }) => {
+  await page.goto('/truyen/read.html?story=doi-chong&tap=tap-1');
+  await expect(page.locator('#chapter-body')).toContainText('Chưa chọn chương. Mở mục lục để chọn chương.');
+  await expect(page.locator('#chapter-sub')).toBeEmpty();
+  await expect(page.getByText('Tập này chưa có chương nào.')).toHaveCount(0);
+  await page.locator('#toc-open').click();
+  const toc = page.getByRole('dialog', { name: 'Mục lục truyện' });
+  await toc.getByRole('link', { name: /^Chương 1:/ }).click();
+  await expect(page.locator('#chapter-body > p').first()).toBeVisible();
+  await expect(page.locator('#chapter-title')).toHaveText(/^Chương 1:/);
+});
+
+test('reader with an empty volume describes that volume, not an unwritten chapter', async ({ page }) => {
+  await page.route('**/data/doi-chong/info.js', route => route.fulfill({
+    contentType: 'text/javascript',
+    body: "export const STORY_INFO = { tap1: { id: 'tap-1', tenTap: 'Tập 1', cacChuong: [] } };",
+  }));
+  await page.goto('/truyen/read.html?story=doi-chong&tap=tap-1');
+  await expect(page.locator('#chapter-body')).toContainText('Tập này chưa có chương nào.');
+  await expect(page.getByText('Chương chưa có nội dung thật — chờ chủ site điền.')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Về mục lục truyện' }).first()).toHaveAttribute('href', '/truyen/doi-chong.html');
+});
+
 test('reader distinguishes an unwritten chapter from an unknown chapter slug', async ({ page }) => {
   await page.route('**/data/doi-chong/tap-1/chuong-2.js', route => route.fulfill({
     contentType: 'text/javascript',
