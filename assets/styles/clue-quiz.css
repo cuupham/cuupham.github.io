@@ -22,7 +22,6 @@
   color: var(--ink);
 }
 
-.game.clue-quiz-game .play-area [data-game-end] .quiz-mode-actions { order: 1; }
 .game.clue-quiz-game .play-area[data-phase="playing"] .overlay-panel {
   padding: .65rem .85rem;
   border-radius: var(--control-radius);
@@ -34,31 +33,13 @@
 .game.clue-quiz-game .play-area[data-phase="playing"] .overlay-panel:has(#game-status[data-result]) {
   border-color: var(--accent);
 }
-.game.clue-quiz-game :is(.quiz-mode-actions, #quiz, .quiz-next)[hidden],
-.game.clue-quiz-game .quiz-mode-actions .button[hidden] {
-  display: none;
-}
-
-.quiz-mode-actions {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+.game.clue-quiz-game :is(#quiz, .quiz-start)[hidden] { display: none; }
+.game.clue-quiz-game .quiz-start {
   inline-size: min(100%, 18rem);
-  gap: var(--space-1);
-}
-.game.clue-quiz-game .quiz-mode-actions .button {
-  inline-size: 100%;
   min-inline-size: 0;
   min-height: 3.25rem;
 }
-.clue-quiz-game .quiz-mode-actions #practice {
-  color: var(--ink);
-  background: var(--surface);
-  border-color: var(--line);
-}
-.clue-quiz-game .quiz-mode-actions #practice:hover { border-color: var(--accent); }
-.game.clue-quiz-game .quiz-mode-actions .button:focus-visible,
-.game.clue-quiz-game #answers .button:focus-visible,
-.game.clue-quiz-game .quiz-next:focus-visible {
+.game.clue-quiz-game .quiz-start:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
@@ -81,19 +62,7 @@
   content: "×";
   font-weight: 800;
 }
-.clue-quiz-game .quiz-next {
-  min-height: 3.25rem;
-  margin-block-start: var(--space-2);
-  padding-inline: var(--space-3);
-}
-
-@media (max-width: 28rem) {
-  .clue-quiz-game .quiz-next { inline-size: 100%; }
-}
-
-/* A four-card layout on wide screens is still readable in two columns on a
-   phone. Explicit tracks and minmax(0, …) defeat the shared fit-content button
-   width without imposing any fixed text heights. */
+/* Keep two equal answer tracks on both phone and desktop. */
 .game.clue-quiz-game {
   --game-inline-limit: 68rem;
   --quiz-card-gap: clamp(.5rem, 1.4vw, 1rem);
@@ -224,10 +193,6 @@
 }
 
 @media (min-width: 40rem) {
-  .clue-quiz-game .quiz-mode-actions {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    inline-size: min(100%, 28rem);
-  }
   .clue-quiz-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .clue-quiz-game .hud .stat-chip { grid-template-rows: minmax(1.5em, auto) auto; }
   .clue-quiz-game #clues { grid-template-columns: repeat(3, minmax(0, 1fr)); }
