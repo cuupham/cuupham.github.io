@@ -17,7 +17,7 @@ export const CHUONG = {
         "“Đứng lệch khỏi đường mắt,” Rào ra dấu. Người gác gật, dời chân và giơ cờ xác nhận. Yên chuyển dấu ấy cho Dực bằng tay, để cậu biết chuỗi đã sạch. Lần đầu trong ngày, Dực thấy nhịp đội vẫn giữ được giữa một đầu óc đầy chuyện ngoài tuyến.",
         "Kỹ năng đã học không mất vì người dạy đang phải chịu hỏi về điều đã làm. Dực giữ chèn đúng mốc, Rào giữ đường mắt, Yên giữ bảng phân việc. Mỗi người làm phần của mình mà không cần Bãi đứng sau ra lệnh.",
         "Chiều, Hiên được phép gửi thêm thông tin về nơi trú. Vi duyệt lối tiếp cận cho đội chính, Số Không nhận chặng chuyển cáng ở ngoài vùng sạt. Tích giữ lệnh phân việc, đọc phần giới hạn cho cả đội và đưa bản chữ cho Rào kiểm tra. Không ai tự nâng chặng ngoài thành quyền vào sâu hơn.",
-        "“Số Không giữ chặng ngoài vùng sạt,” Tích nói. Dực xem lệnh, xác nhận vị trí của mình rồi cất lá thư Bãi vào ngăn riêng trong túi. Yên giữ bảng, Rào giữ cờ truyền. Ba phần việc nằm đúng tay từng người, không lẫn với lá thư riêng không thuộc nhiệm vụ.",
+        "“Số Không giữ chặng ngoài vùng sạt,” Tích nói. Dực xem lệnh, xác nhận vị trí của mình rồi cất biên nhận lá thư gửi Bãi vào ngăn riêng trong túi. Yên giữ bảng, Rào giữ cờ truyền. Ba phần việc nằm đúng tay từng người, không lẫn với biên nhận riêng không thuộc nhiệm vụ.",
         "Một lá cờ có thể nằm ngoài nhiệm vụ mà những điều đúng từng được dạy vẫn phải được người học tự chịu trách nhiệm làm tiếp. Dực rời sân với cổ chân mỏi và đầu óc chưa yên."
     ]
 };
