@@ -68,7 +68,13 @@ function createShareButton() {
   button.addEventListener('click', async () => {
     const url = location.href;
     if (navigator.share) {
-      try { await navigator.share({ title: document.title, url }); return; } catch { /* người dùng huỷ: rơi xuống sao chép */ }
+      try {
+        await navigator.share({ title: document.title, url });
+        return;
+      } catch (error) {
+        // Cancelling native share must not change what is on the clipboard.
+        if (error?.name === 'AbortError') return;
+      }
     }
     try {
       await navigator.clipboard.writeText(url);
