@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-14",
   "noiDung": [
     "Miên gấp áo vào túi từ chiều, đặt bánh đã bọc theo điều kiện hành lý lên trên. Vé thường và giấy phòng nằm trong ngăn khô, hai đầu nhận tin đã biết cách báo. Cô đi một vòng nhà, nhìn chậu cây rồi mới sang nhà bên cạnh.",
-    "“Nhờ chị tưới đúng phần chậu trong những ngày đã thuận,” cô nói với người hàng xóm, để tiền và lời dặn đủ dùng. Người ấy nhận việc ấy thôi. Cô không trao cả chìa đời sống mình chỉ vì sắp vắng vài buổi.",
+    "“Nhờ tưới đúng phần chậu trong những ngày đã thuận,” cô nói với người hàng xóm, để tiền và lời dặn đủ dùng. Người ấy nhận việc ấy thôi. Cô không trao cả chìa đời sống mình chỉ vì sắp vắng vài buổi.",
     "Tin giữ chuyến tới trước lúc Du rời nhà, do bên có quyền đánh giá điều kiện đường đi. Miên ngồi trên ghế đọc lại hai lần.",
     "“Vé có thể đổi trong trường hợp này,” tin giữ chuyến ghi rõ, kèm khoản phòng nào đã đến hạn tính. Cô ghi lại, gọi Du rồi báo Sen qua đường đã chọn. Không ai cần tới bến để đứng chờ cho món bánh thành gấp. Túi được mở ra, bánh lấy xuống cất theo lời người bán, áo vẫn gấp trong ngăn.",
     "Quán trọ nhận tin, đối điều kiện giữ phòng đã bán và báo phần phí thực phát sinh nếu họ đổi sang cửa ngày còn trống. Miên hỏi bằng giấy, Du đối với khoản dự phòng hai người đã để. Cô đọc điều kiện hủy thêm một lần, không phải để tìm cách trốn khoản phí, mà để biết mình đang trả cho phần công nào đã thực sự được dành ra.",
