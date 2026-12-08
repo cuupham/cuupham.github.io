@@ -13,15 +13,16 @@ export const CHUONG = {
     "Người đứng sau anh đổi tập giấy từ tay này qua tay kia. Tâm dịch sang bên. Anh còn có thể sang gặp người giữ kho sau khi đọc hết tờ, còn người kia chỉ cần xin lại một cuống mang về.",
     "Dòng dưới ghi danh sách có trang phòng lưu giữ, nhưng quãng sổ dùng để tra việc giao lẻ của đợt ấy chưa tìm thấy tại chỗ. Tâm đọc lại cả hai dòng. Anh đã tưởng nếu hỏi đúng số thì sẽ nhận được ngay một nơi để đi.",
     "Người văn thư chỉ tờ đề nghị ban đầu. Hảo đứng tên yêu cầu của phòng; anh có thể mang phản hồi về cho bà. Nếu cần xin xem phần danh sách còn, phải hẹn với người giữ và ghi rõ khoảng mình muốn kiểm.",
-    "Tâm hỏi chữ chưa tìm thấy có thể đem trả lời là đã mất không. Người ở bàn quay tờ giấy lại phía anh, đặt móng tay dưới cụm tại chỗ. Anh gật đầu. Lúc đem câu trả lời lên lầu, anh sẽ phải giữ cả ba chữ đó.",
+    "“Chữ chưa tìm thấy có thể đem trả lời là đã mất không?” Tâm hỏi. Người ở bàn quay tờ giấy lại phía anh, đặt móng tay dưới cụm tại chỗ. Anh gật đầu. Lúc đem câu trả lời lên lầu, anh sẽ phải giữ cả ba chữ đó.",
     "Hảo đang mở cửa tủ, lấy ra hộp đựng tập cũ để chuẩn bị buổi đối chiếu. Tâm nhấc hộp giúp, rồi đưa tờ trả lời. Bà đọc trước khi đặt hộp xuống. Chỗ bà dừng ngón tay cũng là chỗ anh đã hỏi.",
     "“Nếu ghi thêm một yêu cầu tìm toàn bộ, họ lại phải bắt đầu từ đầu.”",
-    "Tâm bảo anh muốn xem mép trước và mép sau quãng thiếu. Có thể phần còn giữ cho biết nên hỏi nơi nào về những bìa giao rời. Anh định xuống ngay. Hảo hất cằm về bàn có sổ đang mở dở của anh.",
+    "“Em muốn xem mép trước và mép sau quãng thiếu,” Tâm nói. “Có thể phần còn giữ cho biết nên hỏi nơi nào về những bìa giao rời.” Anh định xuống ngay. Hảo hất cằm về bàn có sổ đang mở dở của anh.",
     "Hẹn xem trùng buổi anh đứng bàn thì người đến đưa mẫu sẽ phải chờ. Hôm trước anh đã dời phần nhận sổ để đi đối chiếu. Hảo bảo bà còn buổi làm việc của mình, và người giữ kho cũng phải có ai mở cửa thay nếu hai người tới muộn.",
     "Tâm đứng một lúc bên tủ. Anh biết nếu tự nhận cả hai phần, phút phải bỏ một việc sẽ rơi vào tay người đến tìm mình. Anh mở lịch ở bàn, gọi hỏi hai khung giờ kho có thể nhận rồi chọn giờ sau lượt chuyển khay.",
     "“Em vào trước được. Phần họ cho chép em sẽ đem lên chị xem.”",
     "Hảo giữ tờ yêu cầu, thêm một dòng xin xem giới hạn đầu cuối của sổ, rồi ký. Bà đưa anh chiếc bìa trống để lúc mang giấy lên khỏi nhét cùng giấy đối chiếu. Trong bìa cũ còn có bản sao anh vẫn dùng.",
-    "Dưới chân cầu thang, Tâm gặp người giữ kho đang mang chìa đi ăn. Anh nhắc giờ đã hẹn. Ông bảo lúc ấy cứ đứng ở bàn ngoài, vì mấy cuốn bìa rời đang được kê lại, người không biết lối dễ đạp lên dây chằng.",
+    "Dưới chân cầu thang, Tâm gặp người giữ kho đang mang chìa đi ăn. Anh nhắc giờ đã hẹn.",
+    "“Lúc ấy cứ đứng ở bàn ngoài,” ông bảo. “Mấy cuốn bìa rời đang được kê lại, người không biết lối dễ đạp lên dây chằng.”",
     "Tâm trở về mở bàn trước giờ nhận. Anh dùng mảnh giấy riêng ghi việc cần đem theo, chỉ có số văn bản và số theo dõi. Khi người đầu tiên đẩy cửa, anh luồn mảnh giấy xuống dưới cuốn lịch. Trên bàn đã đủ chỗ để người ấy đặt vật đang nâng bằng cả hai tay."
   ]
 };
