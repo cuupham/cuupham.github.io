@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/dap-chuot.css">
-  <script type="module" src="/src/pages/dap-chuot.js"></script>
+  <link rel="stylesheet" href="/assets/styles/dap-chuot.css?v=3bbc9931cde2">
+  <script type="module" src="/src/pages/dap-chuot.js?v=27273b7afe12"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,8 +61,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="dap-chuot" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
+  <main class="shell game-page dap-chuot-page" data-reveal>
+    <section class="game dap-chuot-game" aria-labelledby="game-title" tabindex="-1" data-game-id="dap-chuot" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -79,35 +79,36 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud dap-chuot-hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0</output></p>
-        <p class="stat-chip"><span>Còn lại</span><output id="time-left" role="timer">30 giây</output></p>
-      </div>
-      <div class="play-area">
-        <div class="dap-chuot-board" id="board" role="group" aria-label="Bàn chơi Đập chuột" inert></div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng đập chuột nào!</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="dap-chuot-deck" id="mole-deck">
+        <div role="group" class="hud dap-chuot-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+          <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0</output></p>
+          <p class="stat-chip"><span id="mole-time-label">Còn lại</span><output id="time-left" role="timer" aria-live="off" aria-labelledby="mole-time-label">30 giây</output></p>
+        </div>
+        <div class="play-area">
+          <div class="dap-chuot-board" id="board" role="group" aria-label="Bàn chơi Đập chuột" inert></div>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <p id="game-status" role="status">Sẵn sàng đập chuột nào!</p>
+              <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
+        <div class="dap-chuot-side">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="dap-chuot-feedback" id="mole-feedback" role="status" aria-atomic="true">Đang chờ.</p>
+          <p class="game-hint" id="mole-hint">Chạm chuột hoặc nhấn 1–9. Chuột thường +1, chuột vàng +3.</p>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint dap-chuot-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấp hoặc nhấn phím 1–9 để đập chuột.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào chuột trước khi chúng chui xuống.</span>
-        <span class="game-hint-detail">Chuột vàng được 3 điểm.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

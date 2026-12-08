@@ -126,3 +126,113 @@ button.dap-chuot-hole:focus-visible {
     transition: transform .1s ease-out;
   }
 }
+
+.dap-chuot-page { padding-block-start: .5rem; }
+.dap-chuot-game[data-game-id] {
+  --game-inline-limit: 40rem;
+  --mole-gap: clamp(.375rem, 1vw, .875rem);
+  --mole-field: min(40rem, max(13rem, 100svh - 13rem));
+}
+.dap-chuot-game :is(.game-meta, .game-objective) { display: none; }
+.dap-chuot-game .game-heading { margin-block-end: .625rem; }
+.dap-chuot-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "side" auto / minmax(0, 1fr);
+  width: min(100%, var(--mole-field));
+  align-items: start;
+  margin-inline: auto;
+  gap: var(--mole-gap);
+}
+
+.dap-chuot-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+.dap-chuot-deck .dap-chuot-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  border-radius: var(--control-radius);
+}
+.dap-chuot-hud .stat-chip {
+  border: 0;
+  border-radius: 0;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  text-align: center;
+  align-content: center;
+}
+.dap-chuot-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.dap-chuot-hud .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+.dap-chuot-hud .stat-chip output { font-size: clamp(1rem, 3vw, 1.375rem); font-variant-numeric: tabular-nums; }
+.dap-chuot-hud #time-left { white-space: nowrap; }
+.dap-chuot-hud #time-left[data-urgent] { color: var(--accent); }
+
+.dap-chuot-side { grid-area: side; min-width: 0; display: grid; gap: .375rem; }
+.dap-chuot-side .game-toolbar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+.dap-chuot-side .game-toolbar > :is(a, button) { width: 100%; min-height: var(--touch); margin: 0; padding-inline: .25rem; text-align: center; }
+.dap-chuot-feedback {
+  min-height: 2.125rem;
+  margin: 0;
+  padding: .375rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.dap-chuot-side .game-guide { margin: 0; padding: .5rem; }
+.dap-chuot-side .game-hint { margin: 0; font-size: .8125rem; line-height: 1.35; }
+
+.dap-chuot-deck .game-overlay { grid-template-columns: minmax(0, min(100%, 26rem)); padding: .375rem; }
+.dap-chuot-deck .overlay-panel { gap: .375rem; padding: .625rem; }
+.dap-chuot-deck .game-end-links { gap: .25rem; }
+.dap-chuot-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .dap-chuot-page { --gutter: .75rem; }
+  .dap-chuot-game[data-game-id] { --game-cta-height: var(--touch); }
+  .dap-chuot-game .game-breadcrumb [aria-current="page"] { display: none; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .dap-chuot-game[data-game-id] { --game-inline-limit: 69rem; --mole-rail: clamp(7rem, 14vw, 11.5rem); }
+  .dap-chuot-deck { grid-template: "stats board side" auto / var(--mole-rail) minmax(0, 1fr) var(--mole-rail); width: min(100%, calc(var(--mole-field) + 2 * (var(--mole-rail) + var(--mole-gap)))); }
+  .dap-chuot-deck .dap-chuot-hud, .dap-chuot-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .dap-chuot-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .dap-chuot-page { --gutter: .625rem; }
+  .dap-chuot-game[data-game-id] {
+    --game-cta-height: var(--touch);
+    --game-cta-width: 8.5rem;
+    --mole-rail: clamp(7.5rem, 21vw, 9.5rem);
+    --mole-reserve: 4.75rem;
+    --mole-field: max(11rem, 100svh - var(--mole-reserve));
+  }
+  .dap-chuot-game .game-breadcrumb { display: none; }
+  .dap-chuot-game .game-heading { position: absolute; clip-path: inset(50%); }
+  .dap-chuot-board { padding: .5rem; gap: .375rem; }
+  .dap-chuot-hud .stat-chip { padding-block: .25rem; }
+  .dap-chuot-hud .stat-chip output { font-size: 1rem; }
+  .dap-chuot-side .game-guide { padding: .375rem; }
+  .dap-chuot-side .game-guide h2 { position: absolute; clip-path: inset(50%); }
+  .dap-chuot-feedback { font-size: .8125rem; }
+  .dap-chuot-side .game-hint { font-size: .75rem; }
+}
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .dap-chuot-game[data-game-id] { --mole-reserve: 5.5rem; }
+}
+.dap-chuot-game[data-game-id]:fullscreen { padding-block: .5rem; }
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .dap-chuot-game[data-game-id]:fullscreen { --mole-reserve: 1.5rem; }
+}

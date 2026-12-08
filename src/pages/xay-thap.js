@@ -17,6 +17,9 @@ const BASE = { x: 130, width: 100 };
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 const game = document.querySelector('.xay-thap-game');
+const siteHeader = document.querySelector('.site-header');
+const deck = game.querySelector('.tower-deck');
+const feedback = game.querySelector('#tower-feedback');
 const board = game.querySelector('#board');
 const context = board.getContext('2d');
 const score = game.querySelector('#score');
@@ -84,6 +87,19 @@ function spawnBlock() {
   state = 'swinging';
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function start() {
   unlockAudio();
   tower = [BASE];
@@ -92,7 +108,9 @@ function start() {
   offcut = undefined;
   score.value = 0;
   overlay.hidden = true;
+  feedback.textContent = 'Canh theo khung nét đứt.';
   game.focus({ preventScroll: true });
+  showPlayDeck();
   spawnBlock();
   lastFrame = performance.now();
   render(lastFrame);
@@ -126,6 +144,7 @@ function land(now) {
   flashUntil = perfect ? now + 220 : 0;
   const height = tower.length - 1;
   score.value = height;
+  feedback.textContent = perfect ? 'Khớp chuẩn · +1 tầng.' : 'Phần nhô đã cắt · +1 tầng.';
   if (height > best) {
     best = height;
     bestScore.value = best;
@@ -140,6 +159,7 @@ function land(now) {
 
 function finish() {
   state = 'over';
+  feedback.textContent = 'Ván đã kết thúc.';
   status.textContent = `Tháp đổ! Bạn đã xếp được ${tower.length - 1} khối.`;
   startButton.textContent = 'Chơi lại';
   overlay.hidden = false;
@@ -197,10 +217,12 @@ function render(now) {
   const landingY = blockY(tower.length);
   if (state === 'swinging') {
     const top = tower.at(-1);
-    context.strokeStyle = '#9be3ce80';
-    context.setLineDash([3, 4]);
+    context.lineWidth = 2;
+    context.strokeStyle = '#d2fff1';
+    context.setLineDash([5, 4]);
     context.strokeRect(top.x, landingY, top.width, BLOCK_HEIGHT - 1);
     context.setLineDash([]);
+    context.lineWidth = 1;
   }
   const collapseDrop = collapsing ? progress ** 2 * HEIGHT : 0;
   drawBlock(block, landingY - DROP_GAP + dropDistance + collapseDrop, tower.length);
@@ -240,6 +262,9 @@ function frame(now) {
 
 startButton.addEventListener('click', start);
 board.addEventListener('click', drop);
+document.addEventListener('fullscreenchange', () => {
+  if (state !== 'idle') requestAnimationFrame(showPlayDeck);
+});
 window.addEventListener('keydown', event => {
   if (event.code !== 'Space' || (state !== 'swinging' && state !== 'dropping')) return;
   if (event.target.closest('button, a, input, textarea, select, [contenteditable]')) return;

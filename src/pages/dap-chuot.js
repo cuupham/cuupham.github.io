@@ -11,6 +11,9 @@ const STORAGE_KEY = 'tobirift-dap-chuot-scores';
 
 const game = document.querySelector('.game');
 const board = game.querySelector('#board');
+const deck = game.querySelector('#mole-deck');
+const siteHeader = document.querySelector('.site-header');
+const feedback = game.querySelector('#mole-feedback');
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const startButton = game.querySelector('#start');
@@ -112,6 +115,7 @@ function hideMole() {
 function setTimeLeft(seconds) {
   if (seconds === secondsLeft) return;
   secondsLeft = seconds;
+  timeOutput.toggleAttribute('data-urgent', seconds > 0 && seconds <= 5);
   timeOutput.value = `${seconds} giây`;
 }
 
@@ -125,7 +129,7 @@ function finishRound() {
   const focusWasOnGame = game.contains(document.activeElement);
   board.inert = true;
   overlay.hidden = false;
-  if (focusWasOnGame) startButton.focus();
+  if (focusWasOnGame) startButton.focus({ preventScroll: true });
   beep(330, 0.22);
 }
 
@@ -159,7 +163,21 @@ function whack(index) {
   best = Math.max(best, score);
   scoreOutput.value = score;
   bestOutput.value = best;
+  feedback.textContent = points === 3 ? 'Chuột vàng +3' : 'Đập trúng +1';
   beep(points === 3 ? 880 : 520);
+}
+
+function showMoleDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const headerBottom = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= headerBottom && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - headerBottom - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
 }
 
 startButton.addEventListener('click', () => {
@@ -167,14 +185,22 @@ startButton.addEventListener('click', () => {
   score = 0;
   scoreOutput.value = score;
   setTimeLeft(ROUND_DURATION / 1000);
+  overlay.hidden = true;
+  board.inert = false;
+  feedback.textContent = 'Đang chơi.';
+  game.focus({ preventScroll: true });
+  showMoleDeck();
   const now = performance.now();
   roundEndsAt = now + ROUND_DURATION;
   nextChangeAt = now + scaledDelay(now, 250, 420);
-  overlay.hidden = true;
-  board.inert = false;
-  game.focus({ preventScroll: true });
   beep(440);
   window.requestAnimationFrame(tick);
+});
+
+// A focused hole can make the browser scroll the normal page as it exits
+// fullscreen. Refit the live field after native fullscreen layout settles.
+document.addEventListener('fullscreenchange', () => {
+  if (roundEndsAt) window.requestAnimationFrame(showMoleDeck);
 });
 
 document.addEventListener('keydown', event => {
