@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="cover-glow" cx=".51" cy=".39" r=".72"><stop stop-color="#e0a674"/><stop offset="1" stop-color="#775b76"/></radialGradient>
+    <linearGradient id="cover-ground" x2="0" y2="1"><stop stop-color="#bb846e"/><stop offset="1" stop-color="#654f67"/></linearGradient>
+    <pattern id="cover-grain" width="53" height="39" patternUnits="userSpaceOnUse"><circle cx="9" cy="8" r="1" fill="#fff"/><circle cx="31" cy="29" r=".6" fill="#fff"/><circle cx="17" cy="23" r=".9" fill="#171b38"/></pattern>
+    <filter id="shadow" x="-50%" y="-65%" width="200%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#20192c" flood-opacity=".46"/></filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#cover-glow)"/>
+  <path d="M0 221q138-42 292-19t348 12v146H0z" fill="url(#cover-ground)" opacity=".78"/>
+  <path d="M0 261q138-27 286-21t354 9M0 327q141-27 300-24t340 12" fill="none" stroke="#fff0a7" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M39 82q5 12 17 15-12 4-17 16-3-12-16-16 13-3 16-15zm561 48q3 8 11 10-8 2-11 10-2-8-10-10 8-2 10-10z" fill="#fff0a7" opacity=".4"/>
+  <rect width="640" height="360" fill="url(#cover-grain)" opacity=".15"/>
+  <path d="m131 78 370-5 44 168-45 42-377-22-28-57z" fill="#614858" opacity=".46"/>
+      <path d="m115 81 364-23 66 168-45 63-374-24-26-60z" fill="#d5a597" stroke="#a97780" stroke-width="3"/>
+      <path d="m117 95 361-26 59 156-43 52-368-18-23-57z" fill="#f1dcca" stroke="#d2ada5" stroke-width="2.5"/>
+      <path d="M132 110q121-18 229-19m-222 146q177 17 306 9" stroke="#ab8f97" opacity=".36" fill="none" stroke-width="2" stroke-dasharray="2 5"/>
+      <g transform="translate(155 109) rotate(-9)">
+        <rect x="4" y="8" width="109" height="136" rx="11" fill="#87697c" opacity=".53"/>
+        <rect width="109" height="136" rx="11" fill="#e4d9ce" stroke="#a68795" stroke-width="2.5"/>
+        <rect x="10" y="12" width="89" height="88" rx="5" fill="#63aeb2"/>
+        <path d="M14 89C16 50 53 43 96 35v62H14Z" fill="#387f91" opacity=".48"/>
+        <path d="M22 119h32m13 0h18" stroke="#b59daf" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(381 107) rotate(12)">
+        <rect x="4" y="8" width="104" height="133" rx="11" fill="#875f71" opacity=".53"/>
+        <rect width="104" height="133" rx="11" fill="#ead8d1" stroke="#a68795" stroke-width="2.5"/>
+        <rect x="10" y="11" width="84" height="87" rx="6" fill="#b589c2"/>
+        <path d="M14 88c12-32 44-34 78-50v57H14Z" fill="#9564ab" opacity=".51"/>
+        <path d="M20 117h32m11 0h18" stroke="#b59daf" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(263 88) rotate(-2)">
+        <rect x="-4" y="-4" width="137" height="157" rx="13" fill="#ffde87" stroke="#b78561" stroke-width="2"/>
+        <rect width="129" height="149" rx="10" fill="#fff0d7" stroke="#b88470" stroke-width="2"/>
+        <rect x="11" y="11" width="107" height="103" rx="6" fill="#e99474"/>
+        <path d="M15 87c28-29 67-47 98-44v67H15Z" fill="#de786e"/>
+        <path d="M20 92q37-38 75-40m-69 44q31-31 64-39m-58 44q21-13 36-21" fill="none" stroke="#ffd491" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="m99 130 6 5 12-12" fill="none" stroke="#b17a54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="m379 174 146-93q9-5 13 2t-4 12l-145 94Z" fill="#6b4c69" opacity=".45" transform="translate(2 4)"/>
+      <path d="m382 169 143-92q9-5 13 2t-4 12l-144 93Z" fill="#b2768f" stroke="#835572" stroke-width="2.5"/>
+      <path d="m383 164 30-17 11 16-30 19z" fill="#f1cf9c" stroke="#ad7d74" stroke-width="2.2"/>
+      <path d="M387 168q-25 2-37 32 34 3 47-21Z" fill="#e47e72" stroke="#a6616c" stroke-width="2.1"/>
+      <path transform="translate(138 104) scale(0.6666666666666666)" d="M0-12C1-4 4-1 12 0 4 1 1 4 0 12-1 4-4 1-12 0-4-1-1-4 0-12Z" fill="#fff2bf" opacity="1"/><path transform="translate(443 77) scale(0.5)" d="M0-12C1-4 4-1 12 0 4 1 1 4 0 12-1 4-4 1-12 0-4-1-1-4 0-12Z" fill="#ffedb5" opacity="1"/><path transform="translate(206 266) scale(0.6666666666666666)" d="M0-12C1-4 4-1 12 0 4 1 1 4 0 12-1 4-4 1-12 0-4-1-1-4 0-12Z" fill="#f7e4b1" opacity="1"/>
+</svg>

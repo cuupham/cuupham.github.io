@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="cover-glow" cx=".51" cy=".39" r=".72"><stop stop-color="#6e9c79"/><stop offset="1" stop-color="#254d58"/></radialGradient>
+    <linearGradient id="cover-ground" x2="0" y2="1"><stop stop-color="#437b68"/><stop offset="1" stop-color="#214558"/></linearGradient>
+    <pattern id="cover-grain" width="53" height="39" patternUnits="userSpaceOnUse"><circle cx="9" cy="8" r="1" fill="#fff"/><circle cx="31" cy="29" r=".6" fill="#fff"/><circle cx="17" cy="23" r=".9" fill="#171b38"/></pattern>
+    <filter id="shadow" x="-50%" y="-65%" width="200%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#20192c" flood-opacity=".46"/></filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#cover-glow)"/>
+  <path d="M0 221q138-42 292-19t348 12v146H0z" fill="url(#cover-ground)" opacity=".78"/>
+  <path d="M0 261q138-27 286-21t354 9M0 327q141-27 300-24t340 12" fill="none" stroke="#f4d67b" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M39 82q5 12 17 15-12 4-17 16-3-12-16-16 13-3 16-15zm561 48q3 8 11 10-8 2-11 10-2-8-10-10 8-2 10-10z" fill="#f4d67b" opacity=".4"/>
+  <rect width="640" height="360" fill="url(#cover-grain)" opacity=".15"/>
+  <defs><linearGradient id="searchBoard" x2="0.25" y2="1"><stop stop-color="#244e61"/><stop offset="1" stop-color="#173b51"/></linearGradient><linearGradient id="searchLens" x2="0.25" y2="1"><stop stop-color="#e8f9d1"/><stop offset="1" stop-color="#92c5b1"/></linearGradient></defs>
+      <path d="M137 266q214-40 385-13m-365 29q142-20 328-11" fill="none" stroke="#c0e8bf" stroke-width="2" opacity=".3" stroke-linecap="round"/>
+      <g transform="translate(282 181) rotate(-9)" filter="url(#shadow)">
+        <rect x="-125" y="-125" width="250" height="250" rx="19" fill="url(#searchBoard)" stroke="#a3d2b6" stroke-width="4"/>
+        <path d="M-106-106h212v212h-212z" fill="#315e6c"/>
+        <path d="M-107-80h214m-214 27h214m-214 27h214m-214 27h214m-214 27h214m-214 27h214m-214 27h214M-80-107v214m27-214v214m27-214v214m27-214v214m27-214v214m27-214v214m27-214v214" fill="none" stroke="#93bcb0" stroke-width="1.3" opacity=".55"/>
+        <path d="M-67-67-13-13" fill="none" stroke="#d8e999" stroke-width="25" stroke-linecap="round"/>
+        <g fill="#d6f3d5" font-size="17" font-weight="700" font-family="system-ui, sans-serif" text-anchor="middle">
+          <text x="-93" y="-87">Đ</text><text x="-66" y="-87">A</text><text x="-39" y="-87">M</text><text x="-12" y="-87">Ỏ</text><text x="15" y="-87">P</text><text x="42" y="-87">T</text><text x="69" y="-87">U</text><text x="96" y="-87">A</text><text x="-93" y="-60">V</text><text x="-66" y="-60" fill="#214758">P</text><text x="-39" y="-60">T</text><text x="-12" y="-60">H</text><text x="15" y="-60">L</text><text x="42" y="-60">O</text><text x="69" y="-60">À</text><text x="96" y="-60">T</text><text x="-93" y="-33">C</text><text x="-66" y="-33">Ữ</text><text x="-39" y="-33" fill="#214758">H</text><text x="-12" y="-33">H</text><text x="15" y="-33">Ớ</text><text x="42" y="-33">C</text><text x="69" y="-33">X</text><text x="96" y="-33">P</text><text x="-93" y="-6">L</text><text x="-66" y="-6">G</text><text x="-39" y="-6">R</text><text x="-12" y="-6" fill="#214758">Ở</text><text x="15" y="-6">U</text><text x="42" y="-6">Q</text><text x="69" y="-6">H</text><text x="96" y="-6">C</text><text x="-93" y="21">B</text><text x="-66" y="21">T</text><text x="-39" y="21">A</text><text x="-12" y="21">Đ</text><text x="15" y="21">N</text><text x="42" y="21">V</text><text x="69" y="21">Ê</text><text x="96" y="21">K</text><text x="-93" y="48">H</text><text x="-66" y="48">D</text><text x="-39" y="48">S</text><text x="-12" y="48">Ổ</text><text x="15" y="48">I</text><text x="42" y="48">V</text><text x="69" y="48">M</text><text x="96" y="48">N</text><text x="-93" y="75">K</text><text x="-66" y="75">H</text><text x="-39" y="75">T</text><text x="-12" y="75">Â</text><text x="15" y="75">A</text><text x="42" y="75">M</text><text x="69" y="75">Ơ</text><text x="96" y="75">B</text><text x="-93" y="102">T</text><text x="-66" y="102">Ă</text><text x="-39" y="102">I</text><text x="-12" y="102">H</text><text x="15" y="102">Ú</text><text x="42" y="102">P</text><text x="69" y="102">G</text><text x="96" y="102">Ê</text>
+        </g>
+      </g>
+      <g transform="translate(450 205) rotate(-30)" filter="url(#shadow)">
+        <path d="M-5 19v67" stroke="#294b5e" stroke-width="23" stroke-linecap="round"/><path d="M-8 34v49" stroke="#78a69a" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="-5" cy="-29" r="55" fill="url(#searchLens)" fill-opacity=".55" stroke="#f4d985" stroke-width="11"/>
+        <circle cx="-5" cy="-29" r="46" fill="none" stroke="#fff3b6" stroke-opacity=".89" stroke-width="3"/>
+        <path d="M-40-49q13-21 39-21" fill="none" stroke="#eaf6d3" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <path d="M513 112h20m-10 -10v20" stroke="#ffe7a1" stroke-width="3" stroke-linecap="round"/><path d="M120 161h16m-8 -8v16" stroke="#e5eea2" stroke-width="3" stroke-linecap="round"/><circle cx="465" cy="113" r="4" fill="#b3dbad"/><circle cx="487" cy="244" r="4" fill="#b3dbad"/>
+</svg>
