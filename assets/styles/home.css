@@ -56,8 +56,6 @@
   cursor: pointer;
 }
 
-.gift-target:disabled { cursor: default; }
-
 .welcome-copy {
   position: relative;
   display: grid;
@@ -102,7 +100,7 @@
 }
 .welcome-skip:hover { background: var(--quiet-hover); }
 .welcome-copy .button:focus-visible { outline-color: var(--ink); }
-.welcome:has(.gift-target:enabled:hover) .welcome-copy .button:enabled { background: var(--accent-hover); }
+.welcome:has(.gift-target:not([inert]):hover) .welcome-copy .button:enabled { background: var(--accent-hover); }
 .welcome-copy .button:disabled { background: var(--accent-active); cursor: wait; }
 
 /* Dark gate colors and scrim also follow the system theme unless light is explicit. */

@@ -8,8 +8,9 @@ export class WelcomeGate {
     this.welcome = welcome;
     this.library = library;
     this.scene = scene;
-    this.controls = this.welcome.querySelectorAll('[data-enter]');
-    this.controls.forEach(control => {
+    this.enterButton = this.welcome.querySelector('.welcome-action [data-enter]');
+    this.giftTarget = this.welcome.querySelector('.gift-target');
+    [this.enterButton, this.giftTarget].forEach(control => {
       control.addEventListener('click', (event) => {
         event.preventDefault();
         this.#enter();
@@ -24,7 +25,6 @@ export class WelcomeGate {
 
   show() {
     this.#visitId += 1;
-    this.#entering = false;
     this.library.hidden = true;
     this.#resetReveal();
     this.#assignWelcomeImages();
@@ -46,9 +46,8 @@ export class WelcomeGate {
 
   async #enter() {
     if (this.#entering) return;
-    this.#entering = true;
     const visit = this.#visitId;
-    this.controls.forEach(control => { control.disabled = true; });
+    this.#setEntering(true);
     const canOpen = await this.scene.prepare();
     if (visit !== this.#visitId) return;
 
@@ -66,7 +65,6 @@ export class WelcomeGate {
 
   dismiss() {
     this.#visitId += 1;
-    this.#entering = false;
     this.scene.stop();
     this.welcome.hidden = true;
     this.library.hidden = false;
@@ -81,8 +79,14 @@ export class WelcomeGate {
     this.library.style.clipPath = `circle(${distance * progress}px at ${x}px ${y}px)`;
   }
 
+  #setEntering(entering) {
+    this.#entering = entering;
+    this.enterButton.disabled = entering;
+    this.giftTarget.inert = entering;
+  }
+
   #resetReveal() {
-    this.controls.forEach(control => { control.disabled = false; });
+    this.#setEntering(false);
     this.library.inert = false;
     this.library.classList.remove(REVEALING_CLASS);
     this.library.style.removeProperty('clip-path');
