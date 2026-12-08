@@ -43,3 +43,27 @@ test('Lisa still opens the gift with motion enabled',async({page})=>{
   await expect(page.locator('#welcome')).toBeHidden();
   await expect(page.locator('#library-title')).toBeFocused();
 });
+
+test('the library deep link skips Welcome on load, reload and restoration', async ({ page }) => {
+  const welcomeRequests = [];
+  page.on('request', request => {
+    if (new URL(request.url()).pathname.startsWith('/assets/images/welcome/')) {
+      welcomeRequests.push(request.url());
+    }
+  });
+  await page.goto('/#library');
+  const library = page.locator('#library');
+  const welcome = page.locator('#welcome');
+  await expect(library).toBeVisible();
+  await expect(welcome).toBeHidden();
+  await page.reload();
+  await expect(library).toBeVisible();
+  await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })));
+  await expect(library).toBeVisible();
+  await expect(welcome).toBeHidden();
+  expect(welcomeRequests).toEqual([]);
+  await page.getByRole('button', { name: 'Xem lại lời chào' }).click();
+  await expect(page).not.toHaveURL(/#library$/);
+  await expect(welcome).toBeVisible();
+  await expect(library).toBeHidden();
+});

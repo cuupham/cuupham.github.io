@@ -38,7 +38,7 @@ export class WelcomeGate {
   }
 
   // Welcome art is fetched only when the gate actually shows (L1-P2-18):
-  // a #ve deep link or a failed module graph never requests the hero
+  // a library deep link or a failed module graph never requests the hero
   // images. The <img> tags ship with a 1px transparent data-URI src so
   // html-validate stays green; the real source is assigned here, before
   // the scene starts, so the fetch begins the moment the welcome appears

@@ -19,9 +19,9 @@
   <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
   <script>
     // Welcome preload is gated on the welcome actually showing (L1-P2-18):
-    // a #ve deep link skips the gate, so it never preloads the hero art.
+    // #ve and #library deep links skip the gate and never preload the hero art.
     // First-visit priority is kept for every other visit.
-    if (location.hash !== '#ve') {
+    if (location.hash !== '#ve' && location.hash !== '#library') {
       var welcomePreload = document.createElement('link');
       welcomePreload.rel = 'preload';
       welcomePreload.as = 'image';
