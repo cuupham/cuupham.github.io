@@ -88,7 +88,6 @@ test('native controls collect real gold, finish a timed mine, buy gear, and ente
   }
   const earned = await snap(page);
   expect(earned.cash).toBeGreaterThanOrEqual(earned.target);
-  await expect(page.locator('#hits')).not.toHaveText('0');
 
   // Let the real 60-second countdown finish; neither engine nor state is replaced.
   await page.clock.runFor(Math.ceil(earned.timeLeft * 1000) + 120);
@@ -149,12 +148,15 @@ test('desktop centers the mine, aligns equal actions, and shows the new record r
   const box = await canvas.boundingBox();
   expect(Math.abs(box.x + box.width / 2 - 780)).toBeLessThanOrEqual(1);
   expect(box.width).toBeGreaterThanOrEqual(720);
-  for (const selector of ['#start', '#gold-canvas', '#score', '#target', '#time', '#best', '#game-guide']) {
+  for (const selector of ['#start', '#gold-canvas', '#gold-opening-guide']) {
     await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
   }
   await expect(page.locator('#best')).toHaveText(/1[.,]250/);
   await expect(page.locator('main')).not.toContainText(/canh kim/i);
   await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
+  for (const selector of ['#score', '#target', '#time']) {
+    await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
+  }
   const controls = ['#drop-hook', '#use-dynamite', '#gold-pause'];
   const targets = await Promise.all(controls.map(selector => page.locator(selector).boundingBox()));
   expect(Math.max(...targets.map(target => target.width)) - Math.min(...targets.map(target => target.width)))

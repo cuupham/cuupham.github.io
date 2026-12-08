@@ -6,10 +6,11 @@ const CLASSIC_BEST = 'tobirift:dao-vang:classic:best';
 
 const SCREENS = [
   { width: 1560, height: 918, minMine: 990 },
-  { width: 2048, height: 780, minMine: 830 },
+  { width: 2048, height: 780, minMine: 820 },
   { width: 390, height: 844, minMine: 300, touch: true },
   { width: 320, height: 700, minMine: 240, touch: true },
   { width: 667, height: 375, minMine: 220, touch: true },
+  { width: 640, height: 360, minMine: 220, touch: true },
 ];
 
 async function ready(page) {
@@ -68,13 +69,6 @@ async function testCanvas(page, { width, minMine, touch }) {
   expect(box.width).toBeGreaterThanOrEqual(minMine);
   expect(Math.abs(box.x + box.width / 2 - width / 2)).toBeLessThanOrEqual(1);
   expect(Math.abs(box.height - box.width * 520 / 800)).toBeLessThanOrEqual(1);
-  if (!touch) {
-    const left = await fullBox(page, '[data-stage-slot="primary"]');
-    const right = await fullBox(page, '[data-stage-slot="secondary"]');
-    expect(left.x + left.width).toBeLessThan(box.x);
-    expect(right.x).toBeGreaterThan(box.x + box.width);
-    await fullBox(page, '#game-guide');
-  }
   await noScroll(page, 'centered mine');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
 }
@@ -102,19 +96,28 @@ for (const screen of SCREENS) {
       await testCanvas(page, screen);
       await fullBox(page, '#gold-opening-guide');
       await expect(page.locator('#gold-opening-guide')).toContainText(/thả móc/i);
-      for (const stat of ['#score', '#target', '#time']) await fullBox(page, stat);
+      await expect(page.locator('#gold-mine-hud')).toBeHidden();
+      await expect(page.locator('#game-actions')).toBeHidden();
+      await expect(page.locator('#best')).toBeHidden();
+      await expect(page.locator('main')).not.toContainText('Mẹo trong mỏ');
       await expect(page.locator('#start')).toHaveAccessibleName('Bắt đầu');
       await press(page, '#start', touch);
 
       await expect(playArea).toHaveAttribute('data-phase', 'playing');
       await testCanvas(page, screen);
       await testActionSizes(page);
+      const hud = await fullBox(page, '#play-area > #gold-mine-hud');
+      const canvas = await fullBox(page, '#gold-canvas');
+      expect(Math.abs(hud.width - canvas.width)).toBeLessThanOrEqual(1);
+      expect(Math.abs(hud.y + hud.height - canvas.y)).toBeLessThanOrEqual(1);
+      for (const stat of ['#level', '#score', '#target', '#time', '#dynamite-count']) await fullBox(page, stat);
       await expect(page.locator('#drop-hook')).toHaveAccessibleName('Thả móc');
       await expect(page.locator('#use-dynamite')).toBeDisabled();
       await press(page, '#drop-hook', touch);
       await expect(page.locator('#drop-hook')).toHaveAttribute('data-reeling', '');
       await press(page, '#gold-pause', touch);
       await expect(playArea).toHaveAttribute('data-phase', 'paused');
+      await fullBox(page, '#gold-opening-guide');
       const remaining = await timer.textContent();
       await page.clock.fastForward(4_000);
       await expect(timer).toHaveText(remaining);
@@ -128,6 +131,7 @@ for (const screen of SCREENS) {
         await page.clock.fastForward(60_100);
         await expect(playArea).toHaveAttribute('data-phase', 'over');
         await expect(page.locator('#start')).toHaveAccessibleName('Chơi lại');
+        await expect(page.locator('.game-end-record')).toHaveText(/Kỷ lục máy này: 1[.,]250/);
         await press(page, '#start', true);
       } else {
         await press(page, '#gold-reset', false);

@@ -1,11 +1,14 @@
 .dao-vang-game {
-  --game-stage-center: min(70rem, calc(100% - 20rem), calc((100svh - 10rem) * 800 / 520));
-  --game-stage-compact: 62rem;
   --game-stage-wide: 104rem;
+  --game-stage-compact: 104rem;
+  --gold-deck-chrome: 15.125rem;
+  --gold-mine-width: min(74rem, 100%, max(14rem, calc((100svh - var(--gold-deck-chrome)) * 800 / 520)));
   --gold-panel: #182321;
   --gold-panel-ink: #fff5df;
   --gold-accent: #ffd477;
 }
+
+.dao-vang-game:has(#play-area:is([data-phase="ready"], [data-phase="over"], [data-phase="shop"])) { --gold-deck-chrome: 11.5rem; }
 
 .gold-deck-page {
   width: min(calc(100% - 3rem), 104rem);
@@ -14,14 +17,72 @@
 
 .gold-title-edition { white-space: nowrap; }
 
-.gold-deck-rail { display: contents; }
-.gold-deck-rail > [data-stage-slot] { min-inline-size: 0; }
-.gold-deck-rail > [data-stage-slot="secondary"] { grid-area: secondary; }
-.gold-deck-rail > [data-stage-slot="guide"] {
-  display: grid;
-  grid-area: guide;
-  gap: .5rem;
+.dao-vang-game .game-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .375rem;
+  inline-size: var(--gold-mine-width);
+  max-inline-size: 100%;
+  margin-inline: auto;
 }
+.gold-deck-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .375rem;
+}
+.gold-deck-header .game-heading h1 { font-size: clamp(1.125rem, 2vw, 1.875rem); }
+.gold-deck-header .game-toolbar { flex: 0 0 auto; flex-wrap: nowrap; }
+.gold-deck-header .game-toolbar button {
+  display: grid;
+  place-items: center;
+  inline-size: var(--touch);
+  padding: 0;
+}
+.gold-deck-header #gold-reset:disabled { opacity: .45; cursor: default; }
+.gold-deck-header #gold-sound[aria-pressed="true"] .gold-sound-mute,
+.gold-deck-header #gold-sound[aria-pressed="false"] .gold-sound-wave,
+.dao-vang-game :is(.game-meta, .gold-record-source, .gold-mine-hud)[hidden],
+.gold-deck-header .game-objective { display: none; }
+
+.dao-vang-game .gold-mine-hud {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0;
+  padding: .25rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-bottom: 1px solid rgb(255 212 119 / .34);
+  border-radius: 0;
+  background: var(--gold-panel);
+  color: var(--gold-panel-ink);
+}
+.dao-vang-game .gold-mine-hud .stat-chip {
+  min-inline-size: 0;
+  min-block-size: 0;
+  padding: .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+.dao-vang-game .gold-mine-hud .stat-chip + .stat-chip { border-inline-start: 1px solid rgb(255 212 119 / .22); }
+.dao-vang-game .gold-mine-hud .stat-chip span {
+  color: #eedaba;
+  font-size: clamp(.625rem, 1.45vw, .8125rem);
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.dao-vang-game .gold-mine-hud output {
+  color: inherit;
+  font-size: clamp(.75rem, 2vw, 1.125rem);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.gold-mine-hud .gold-time output { color: var(--gold-accent); }
+.gold-mine-hud .gold-time output[data-time-low] { color: #ff9cac; }
 
 .gold-mine-area {
   background: #6e4533;
@@ -50,7 +111,7 @@
 .gold-mine-overlay .overlay-sub { margin-top: .25rem; }
 .gold-mine-overlay #gold-resume { min-block-size: var(--touch); }
 
-.gold-mine-overlay:not([data-game-state="opening"]) .gold-opening-guide { display: none; }
+.gold-mine-overlay[data-game-state="result"] .gold-opening-guide { display: none; }
 .gold-opening-guide {
   inline-size: 100%;
   padding: .625rem;
@@ -96,29 +157,7 @@
   background: #ffde9a;
 }
 
-.gold-field-guide {
-  border: 1px solid var(--line);
-  border-radius: var(--panel-radius);
-  background: var(--surface);
-}
-.gold-field-guide summary {
-  min-block-size: var(--touch);
-  padding: .625rem .75rem;
-  color: var(--ink);
-  font-weight: 700;
-  cursor: pointer;
-}
-.gold-field-guide #game-guide {
-  border: 0;
-  padding: 0 .75rem .625rem;
-  background: transparent;
-}
-.gold-field-guide #game-guide > h2 { display: none; }
-
-.dao-vang-game .gold-time output { color: var(--accent); }
-.dao-vang-game .gold-time output[data-time-low] { color: light-dark(#a41d32, #ff9cac); }
-.dao-vang-game .game-stage-stats output { white-space: nowrap; }
-.dao-vang-game .game-stage-stats .stat-chip span { line-height: 1.1; }
+.gold-opening-guide p.gold-guide-goal { margin: .25rem 0 0; font-size: .75rem; line-height: 1.3; }
 
 .gold-actions {
   display: grid;
@@ -196,69 +235,12 @@
 }
 .gold-shop #next-level { min-width: 11rem; }
 
-/* In a compact shop the offer list scrolls, not the progression button. */
-.gold-mine-area[data-phase="shop"] ~ .gold-actions { display: none; }
+/* Show play controls only while a round is running or paused. */
+.gold-mine-area:is([data-phase="ready"], [data-phase="shop"], [data-phase="over"]) ~ .gold-actions { display: none; }
 
-@media (max-width: 73.999rem) {
+@media (max-width: 63.999rem) {
   .gold-deck-page { width: min(calc(100% - 1rem), 64rem); }
-  .dao-vang-game .game-stage { gap: .5rem; }
-  .dao-vang-game .game-stage-stats.hud {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-self: stretch;
-  }
-  .dao-vang-game .game-stage-stats .stat-chip { border-inline: 0; }
-  .dao-vang-game .game-stage-stats .stat-chip span { font-size: .7rem; }
-  .dao-vang-game .game-stage-stats output { font-size: clamp(.75rem, 3.3vw, 1rem); }
-}
-
-@media (min-width: 40rem) and (max-width: 63.999rem) {
-  .dao-vang-game .game-meta,
-  .dao-vang-game .game-objective { display: none; }
-  .dao-vang-game [data-stage-slot="play"] {
-    inline-size: min(100%, max(18rem, calc((100svh - 23rem) * 800 / 520)));
-    justify-self: center;
-  }
-}
-
-@media (max-width: 29rem) {
-  .dao-vang-game .game-breadcrumb { font-size: .8rem; }
-  .dao-vang-game .game-breadcrumb ol { gap: 0 .25rem; }
-  .dao-vang-game .game-breadcrumb li { gap: .25rem; }
-  .dao-vang-game .game-heading h1 { font-size: clamp(1.375rem, 6vw, 1.75rem); }
-  .dao-vang-game .game-meta,
-  .dao-vang-game .game-objective { display: none; }
-  .dao-vang-game .game-stage-stats .stat-chip { padding: .125rem; }
-  .dao-vang-game .game-stage {
-    grid-template:
-      "identity" auto
-      "primary" auto
-      "secondary" auto
-      "play" auto
-      "guide" auto / minmax(0, 1fr);
-  }
-  .dao-vang-game .gold-stats-primary.hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .dao-vang-game .gold-stats-secondary.hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-
-@media (min-width: 64rem) {
-  .dao-vang-game .game-stage {
-    grid-template:
-      "identity play secondary" auto
-      "primary play secondary" 1fr
-      / minmax(0, 1fr) minmax(0, var(--game-stage-center)) minmax(0, 1fr);
-  }
-  .dao-vang-game .game-heading h1 { font-size: clamp(1.5rem, 1.85vw, 1.9rem); }
-  .dao-vang-game .game-objective { display: none; }
-  .dao-vang-game .game-breadcrumb ol { gap: 0 .375rem; }
-  .dao-vang-game .game-breadcrumb li { gap: .375rem; }
-  .dao-vang-game .gold-stats-primary { align-self: start; }
-  .gold-deck-rail {
-    display: grid;
-    grid-area: secondary;
-    gap: .75rem;
-    min-inline-size: 0;
-  }
-  .gold-deck-rail > [data-stage-slot] { grid-area: auto; }
+  .dao-vang-game { --gold-deck-chrome: 12.5rem; }
 }
 
 /* The wide opening is a menu laid over the mine, not a modal dialog.
@@ -318,31 +300,22 @@
   }
 }
 
-@media (orientation: landscape) and (max-height: 31rem) and (min-width: 35rem) {
+@media (orientation: landscape) and (max-height: 31rem) {
   .gold-deck-page { padding-block-start: .25rem; }
-  .dao-vang-game .game-breadcrumb { margin-bottom: .25rem; font-size: .75rem; }
-  .dao-vang-game .game-breadcrumb ol { gap: 0 .25rem; }
-  .dao-vang-game .game-breadcrumb li { gap: .25rem; }
-  .dao-vang-game .game-breadcrumb :is(li:first-child, li[aria-current="page"]),
-  .dao-vang-game .game-breadcrumb li:nth-child(2)::before { display: none; }
-  .dao-vang-game .game-stage {
-    grid-template:
-      "identity play secondary" auto
-      "primary play guide" 1fr
-      / minmax(0, 1fr) minmax(0, var(--gold-landscape-mine)) minmax(0, 1fr);
-    --gold-landscape-mine: min(calc(100% - 17rem), calc((100svh - 8.75rem) * 800 / 520));
-    gap: .375rem;
+  .dao-vang-game { --gold-deck-chrome: 13.5rem; }
+  .dao-vang-game:has(#play-area:is([data-phase="ready"], [data-phase="over"], [data-phase="shop"])) { --gold-deck-chrome: 10.5rem; }
+  .dao-vang-game .gold-mine-hud .stat-chip { gap: 0; padding: 0; justify-items: center; }
+  .dao-vang-game .gold-mine-hud {
+    grid-template-columns: minmax(0, .5fr) repeat(4, minmax(0, 1fr));
+    padding-block: .1875rem;
   }
-  .gold-deck-rail { display: contents; }
-  .gold-deck-rail > [data-stage-slot="secondary"] { grid-area: secondary; }
-  .gold-deck-rail > [data-stage-slot="guide"] { grid-area: guide; }
-  .dao-vang-game [data-stage-slot="play"] { inline-size: 100%; }
-  .dao-vang-game .game-heading h1 { font-size: 1.075rem; }
-  .dao-vang-game .game-objective,
-  .dao-vang-game .game-meta { display: none; }
-  .dao-vang-game .game-stage-stats.hud { min-block-size: 0; align-self: start; }
-  .dao-vang-game .game-stage-stats .stat-chip span { font-size: .65rem; }
-  .dao-vang-game .game-stage-stats output { font-size: .82rem; }
+  .dao-vang-game .gold-mine-hud .stat-chip span { font-size: .625rem; white-space: nowrap; }
+  .dao-vang-game .gold-mine-hud output { font-size: .75rem; white-space: nowrap; }
+  .gold-mine-overlay .gold-opening-guide .gold-opening-guide-title,
+  .gold-mine-overlay[data-game-state="paused"] .gold-opening-guide :is(.gold-opening-pause, .gold-guide-goal) { display: none; }
+  .gold-deck-header .game-heading h1 { font-size: .875rem; white-space: nowrap; }
+  .gold-deck-header .gold-title-edition { display: none; }
+  .gold-actions .button { min-height: var(--touch); }
   .gold-actions { gap: .25rem; margin-top: .375rem; }
   .gold-actions .button { font-size: .73rem; }
   .gold-game-event { font-size: .75rem; }
@@ -364,6 +337,7 @@
   .gold-opening-guide dl > div { padding: .125rem; }
   .gold-opening-guide dt { font-size: .75rem; }
   .gold-opening-guide dd { font-size: .625rem; line-height: 1.25; }
+  .gold-opening-guide p.gold-guide-goal { font-size: .625rem; }
 }
 
 @media (max-width: 29rem), (orientation: landscape) and (max-height: 31rem) {
@@ -399,7 +373,7 @@
 }
 
 @media (orientation: landscape) and (max-height: 31rem) {
-  .gold-shop { --gold-compact-shop-height: max(13.5rem, calc(100svh - 5.75rem)); }
+  .gold-shop { --gold-compact-shop-height: max(12rem, calc(100svh - 8.25rem)); }
 }
 
 .gold-actions [data-reeling] { opacity: .7; cursor: default; }

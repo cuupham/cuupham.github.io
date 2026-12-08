@@ -21,6 +21,7 @@ const $ = id => document.getElementById(id);
 
 const canvas = $('gold-canvas');
 const playArea = $('play-area');
+const hud = $('gold-mine-hud');
 const overlay = playArea.querySelector('[data-game-overlay]');
 const start = $('start');
 const resume = $('gold-resume');
@@ -86,7 +87,6 @@ function updateScores() {
   $('time').toggleAttribute('data-time-low', seconds > 0 && seconds <= 10);
   updateOutput('level', numbers.format(state.level));
   updateOutput('dynamite-count', numbers.format(state.dynamite));
-  updateOutput('hits', numbers.format(state.totalHits));
   updateOutput('best', best ? cashSmall(best) : '—',
     best ? `${cash(best)} · Ải cao nhất đã vượt: ${bestLevel}` : 'Chưa có kỷ lục');
 }
@@ -123,7 +123,7 @@ function playSound(type) {
 
 function updateSound() {
   sound.setAttribute('aria-pressed', String(!muted));
-  sound.textContent = muted ? 'Đã tắt tiếng' : 'Âm thanh';
+  sound.title = muted ? 'Bật âm thanh' : 'Tắt âm thanh';
 }
 
 function announceEvent(event) {
@@ -214,6 +214,7 @@ function displayPhase(phase, focus) {
   const paused = phase === 'paused';
   const over = phase === 'over';
   shop.hidden = !shopping;
+  hud.hidden = !playing && !paused;
   overlay.hidden = playing || shopping;
   overlay.dataset.gameState = over ? 'result' : paused ? 'paused' : 'opening';
   start.hidden = phase !== 'ready' && !over;
@@ -224,7 +225,7 @@ function displayPhase(phase, focus) {
     $('game-summary').textContent = 'Bấm Tiếp tục, P hoặc Esc để đào tiếp.';
   } else if (over) {
     $('game-status').textContent = `Chưa qua ải ${state.level}`;
-    $('game-summary').textContent = `Đã kiếm ${cash(state.cash)} / ${cash(state.target)}.`;
+    $('game-summary').textContent = `Đã kiếm ${cash(state.cash)} / ${cash(state.target)} · Kéo trúng ${numbers.format(state.totalHits)} lần.`;
   } else if (phase === 'ready') {
     $('game-status').textContent = 'Đến giờ xuống mỏ!';
     $('game-summary').textContent = 'Thả móc, kéo vàng và đạt chỉ tiêu trước khi hết giờ.';
