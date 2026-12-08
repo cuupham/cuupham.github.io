@@ -1468,7 +1468,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=tim-truyen-theo-the-loai",
     "body": [
       "<p>Trong Kho truyện Tobirift, dùng “Lọc theo thể loại” để thu gọn danh sách. Nhãn dưới tên trên từng thẻ giúp bạn kiểm tra thể loại của truyện. Dòng bên dưới phần tóm tắt cho biết truyện có bao nhiêu tập và chương để đọc.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Minh họa kho truyện Tobirift với ô Tìm theo tên, bộ lọc Lọc theo trạng thái và thẻ Tàn Chung Vấn Đạo có nhãn Tiên hiệp dưới tên, làm nổi bật vị trí nhãn thể loại\"><figcaption>Nhãn thể loại nằm ngay dưới tên truyện.</figcaption></figure>",
+      "<figure class=\"image-slot article-guide-figure\"><img src=\"/assets/images/articles/tim-truyen-theo-the-loai.svg\" width=\"480\" height=\"328\" alt=\"Chọn Tiên hiệp trong Lọc theo thể loại; thẻ Tàn Chung Vấn Đạo cũng hiện nhãn Tiên hiệp.\" loading=\"lazy\" decoding=\"async\"><figcaption>Minh họa: Chọn Tiên hiệp trong bộ lọc, rồi kiểm tra nhãn thể loại trên thẻ truyện.</figcaption></figure>",
       "<h2>Vì sao hai cách tìm khác?</h2>",
       "<p>Ô “Tìm theo tên” tìm trong tên truyện; “Lọc theo trạng thái” xét tình trạng phát hành; “Lọc theo thể loại” lọc theo nhãn. Khi dùng cùng lúc, một truyện chỉ xuất hiện nếu khớp cả ba lựa chọn. Khi nhiều truyện có cùng nhãn, số chương có nội dung cho biết bạn có bao nhiêu để đọc.</p>",
       "<h2>Dùng ô tìm và bộ lọc</h2>",
