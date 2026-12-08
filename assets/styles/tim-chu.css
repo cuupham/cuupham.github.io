@@ -107,9 +107,38 @@
   font-size: var(--font-sm);
 }
 
+.tim-chu-words-heading .tim-chu-hint {
+  min-block-size: var(--touch);
+  padding: .25rem .625rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--font-sm);
+  font-weight: 700;
+}
+.tim-chu-hint:not(:disabled):hover { background: var(--accent-soft); }
+.tim-chu-hint:disabled { opacity: .65; }
+.tim-chu-context {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+:is(.tim-chu-cell, .tim-chu-words li).is-hinted {
+  box-shadow: inset 0 0 0 3px var(--accent);
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
 .tim-chu-topic:empty,
 .tim-chu-words ul:empty,
 .tim-chu-result:empty,
+.tim-chu-context:has(.tim-chu-topic:empty),
 .tim-chu-game #restart { display: none; }
 
 .tim-chu-words ul {
@@ -155,7 +184,7 @@
 /* Give letter cells nearly the whole viewport at phone widths, without
    scrolling the grid or losing the edges of focus rings. */
 @media (max-width: 40rem) {
-  .tim-chu-game:has(#letter-grid:not([inert])) .game-objective { display: none; }
+  .tim-chu-game:has(#game-overlay:not([data-game-state="opening"])) .game-objective { display: none; }
   .tim-chu-game .play-area {
     inline-size: min(100% + 2 * var(--gutter), 100vw - 1rem);
     justify-self: center;
@@ -163,9 +192,12 @@
 }
 
 @media (max-width: 22.5rem) {
-  .tim-chu-game:has(#letter-grid:not([inert])) .game-meta { display: none; }
-  .tim-chu-game .game-stage { gap: .375rem; }
+  .tim-chu-game:has(#game-overlay:not([data-game-state="opening"])) .game-meta { display: none; }
+  .tim-chu-game .game-stage { gap: .25rem; }
+  .tim-chu-game .play-area { inline-size: calc(100vw - 1.5rem); }
+  .tim-chu-game .game-stage-stats.hud { padding: .25rem; }
   .tim-chu-game .tim-chu-words { padding: .375rem; }
+  .tim-chu-game .tim-chu-words li { min-block-size: 1.625rem; padding-block: .125rem; }
   .tim-chu-game .tim-chu-words ul { gap: .25rem; margin-block-start: .25rem; }
 }
 

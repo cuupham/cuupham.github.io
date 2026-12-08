@@ -563,7 +563,7 @@ export const GAMES = [
     id: "tim-chu",
     releasedAt: "2026-12-02T21:54:52+00:00",
     title: "Tìm chữ",
-    description: "Tìm sáu từ tiếng Việt ẩn theo hàng ngang, dọc và chéo trong lưới 8×8 trước khi hết giờ.",
+    description: "Tìm từ tiếng Việt trên ba bàn 8×8, từ hàng thẳng đến chữ chéo và ngược. Dùng một gợi ý nếu cần, đổi lại mất 15 giây.",
     category: "Trí tuệ",
     href: "/games/tim-chu.html",
     cover: `
