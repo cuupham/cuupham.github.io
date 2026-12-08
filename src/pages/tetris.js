@@ -48,6 +48,7 @@ const linesEl = document.getElementById('lines');
 const levelEl = document.getElementById('level');
 const restartButton = document.getElementById('restart');
 const hardDropButton = document.getElementById('hard-drop');
+const pauseButton = document.getElementById('pause-toggle');
 const pad = document.getElementById('direction-pad');
 
 canvas.width = COLS * CELL_PX;
@@ -139,11 +140,24 @@ function stopTimer() {
   }
 }
 
+function stopSoftDrop() {
+  if (downTimer !== null) {
+    clearInterval(downTimer);
+    downTimer = null;
+  }
+}
+
 function startTimer() {
   stopTimer();
   timer = setInterval(() => {
     afterAction(tick(gameState)); // Cấp có thể tăng sau khi xóa hàng.
   }, dropInterval(gameState.level));
+}
+
+function syncControls() {
+  pad.disabled = hardDropButton.disabled = !started || paused || over;
+  pauseButton.disabled = !started || over;
+  pauseButton.textContent = paused ? 'Tiếp tục' : 'Tạm dừng';
 }
 
 function newGame() {
@@ -152,7 +166,8 @@ function newGame() {
   paused = false;
   started = false;
   stopTimer();
-  pad.disabled = true;
+  stopSoftDrop();
+  syncControls();
   renderHud();
   renderBest();
   render();
@@ -163,8 +178,9 @@ function newGame() {
 function startPlaying() {
   started = true;
   paused = false;
-  pad.disabled = false;
+  syncControls();
   gameOverlay.hide();
+  canvas.focus({ preventScroll: true });
   startTimer();
   statusEl.textContent = 'Dùng phím mũi tên hoặc WASD để di chuyển, Space để rơi ngay, P để tạm dừng.';
 }
@@ -173,7 +189,8 @@ function endGame() {
   over = true;
   started = false;
   stopTimer();
-  pad.disabled = true;
+  stopSoftDrop();
+  syncControls();
   statusEl.textContent = `Hết lượt. Điểm của bạn: ${gameState.score}.`;
   gameOverlay.show('Hết lượt', `Điểm của bạn: ${gameState.score}. Kỷ lục: ${best}.`, 'Chơi lại');
 }
@@ -181,14 +198,15 @@ function endGame() {
 function togglePause() {
   if (!started || over) return;
   paused = !paused;
+  syncControls();
   if (paused) {
     stopTimer();
-    pad.disabled = true;
+    stopSoftDrop();
     statusEl.textContent = 'Đã tạm dừng.';
     gameOverlay.show('Tạm dừng', `Điểm hiện tại: ${gameState.score}.`, 'Tiếp tục');
   } else {
-    pad.disabled = false;
     gameOverlay.hide();
+    canvas.focus({ preventScroll: true });
     startTimer();
     statusEl.textContent = 'Tiếp tục chơi — dùng phím mũi tên hoặc WASD để di chuyển.';
   }
@@ -241,7 +259,10 @@ document.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey) return;
   if (!started || over) return;
   const action = KEY_ACTIONS[event.key.toLowerCase()];
-  if (!action) return;
+  if (!action || event.defaultPrevented) return;
+  if (action === togglePause) {
+    if (event.repeat || (event.target !== canvas && !overlay.contains(event.target) && event.target !== pauseButton)) return;
+  } else if (paused || event.target !== canvas) return;
   event.preventDefault();
   action();
 });
@@ -282,18 +303,13 @@ pad.querySelectorAll('[data-action]').forEach(button => {
     // Giữ nút Xuống để rơi nhanh liên tục.
     button.addEventListener('pointerdown', event => {
       event.preventDefault();
+      if (!started || paused || over || downTimer !== null) return;
       doSoftDrop();
-      downTimer = setInterval(doSoftDrop, SOFT_DROP_REPEAT_MS);
+      if (started && !paused && !over) downTimer = setInterval(doSoftDrop, SOFT_DROP_REPEAT_MS);
     });
-    const stopDown = () => {
-      if (downTimer !== null) {
-        clearInterval(downTimer);
-        downTimer = null;
-      }
-    };
-    button.addEventListener('pointerup', stopDown);
-    button.addEventListener('pointerleave', stopDown);
-    button.addEventListener('pointercancel', stopDown);
+    button.addEventListener('pointerup', stopSoftDrop);
+    button.addEventListener('pointerleave', stopSoftDrop);
+    button.addEventListener('pointercancel', stopSoftDrop);
     return;
   }
   button.addEventListener('click', () => {
@@ -316,6 +332,7 @@ restartButton.addEventListener('click', () => {
 });
 
 hardDropButton.addEventListener('click', doHardDrop);
+pauseButton.addEventListener('click', togglePause);
 
 newGame();
 gameOverlay.show('Tetris', 'Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm. Đừng để khối chạm nóc.', 'Bắt đầu');

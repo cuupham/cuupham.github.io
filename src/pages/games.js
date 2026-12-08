@@ -1,25 +1,12 @@
 import { GAMES_COLLECTION } from '../features/catalog/games-collection.js';
-import { gameRecord } from '../features/catalog/game-card.js';
 import { mountLibrary } from '../features/catalog/library-controls.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 initThemeToggle();
 initReveal();
-const moveRecordGames = new Set(['xep-bong', 'xoay-hinh']);
-const highScore = id => moveRecordGames.has(id) ? -Infinity : gameRecord(id).score;
-const games = {
-  ...GAMES_COLLECTION,
-  compare: {
-    ...GAMES_COLLECTION.compare,
-    score: (a, b) => highScore(b.id) - highScore(a.id) || 0,
-  },
-};
-
-// A rejected mount must not leave an empty list with hidden controls and no
-// explanation (L1-P1-13): hide the loading note either way and show the
-// retry message on failure.
+// A rejected mount must still reveal the retry message.
 try {
-  await mountLibrary(games, {
+  await mountLibrary(GAMES_COLLECTION, {
     controls: document.querySelector('.game-library-controls'),
     search: document.querySelector('#game-search'),
     sort: document.querySelector('#game-sort'),

@@ -12,15 +12,19 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   // return instead of throwing on the missing elements.
   if (!document.querySelector(config.list) || !controls || !search || !sort || !filters) return null;
   if (mountedLibraries.has(controls)) return mountedLibraries.get(controls);
-  const sortValues = new Set([...sort.options].map(option => option.value));
+  const sortOptions = [...sort.options];
+  const sortValues = new Set(sortOptions.map(option => option.value));
+  const defaultSort = (sortOptions.find(option => option.defaultSelected) ?? sortOptions[0])?.value ?? '';
   const categories = new Set(config.source.map(item => item.category).filter(Boolean));
   let category = '';
   // Khôi phục bộ lọc/tìm kiếm/sắp xếp từ URL (L2-P1-13). Giá trị lạ thì bỏ
   // qua để không kẹt ở một khung nhìn trống.
   function restoreFromUrl(params) {
-    if (params.has('q')) search.value = params.get('q');
-    category = params.has('cat') && categories.has(params.get('cat')) ? params.get('cat') : '';
-    if (params.has('sort') && sortValues.has(params.get('sort'))) sort.value = params.get('sort');
+    const savedCategory = params.get('cat');
+    const savedSort = params.get('sort');
+    search.value = params.get('q') ?? '';
+    category = categories.has(savedCategory) ? savedCategory : '';
+    sort.value = sortValues.has(savedSort) ? savedSort : defaultSort;
     syncChips();
   }
   function writeToUrl(url) {
@@ -29,7 +33,7 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     else url.searchParams.delete('q');
     if (category) url.searchParams.set('cat', category);
     else url.searchParams.delete('cat');
-    if (sort.value !== 'newest') url.searchParams.set('sort', sort.value);
+    if (sort.value !== defaultSort) url.searchParams.set('sort', sort.value);
     else url.searchParams.delete('sort');
   }
   function syncChips() {
@@ -40,9 +44,12 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   restoreFromUrl(new URLSearchParams(location.search));
   const catalog = await mountCollection(config, {
     results,
-    filter: item => (!category || item.category === category)
-      && normalize(search.value).trim().split(/\s+/).every(term =>
-        normalize(`${item.title} ${item.id.replaceAll('-', ' ')} ${item.excerpt ?? ''}`).includes(term)),
+    filter: item => {
+      if (category && item.category !== category) return false;
+      const terms = normalize(search.value).trim().split(/\s+/);
+      const searchable = normalize([item.title, item.id.replaceAll('-', ' '), item.excerpt, item.description].join(' '));
+      return terms.every(term => searchable.includes(term));
+    },
     order: () => sort.value,
     urlState: { restore: restoreFromUrl, write: writeToUrl },
   });

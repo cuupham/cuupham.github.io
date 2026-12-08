@@ -86,7 +86,7 @@
         <p class="stat-chip"><span>Cấp</span><output id="level">1</output></p>
       </div>
       <div class="play-area tetris-play-area">
-        <canvas id="board-tetris" role="img" aria-label="Bàn chơi Tetris, 10 cột nhân 20 hàng"></canvas>
+        <canvas id="board-tetris" role="img" aria-label="Bàn chơi Tetris, 10 cột nhân 20 hàng" aria-describedby="game-hint" tabindex="0"></canvas>
         <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="overlay-action" data-replay="overlay-action">
           <div class="overlay-panel">
             <p id="overlay-title" role="status"></p>
@@ -105,9 +105,10 @@
         <button class="button" id="restart" type="button" data-toolbar-native>Chơi lại</button>
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
-      <p class="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng ←/→ hoặc A/D để di chuyển, ↓ hoặc S để rơi nhanh, ↑ hoặc X để xoay, Space để rơi ngay, P để tạm dừng.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt hoặc dùng nút bên trên, chạm vào bàn chơi để xoay.</span>
+      <p class="game-hint" id="game-hint">
+        <span class="game-hint-detail">Xếp kín hàng ngang để xóa hàng và ghi điểm. Ván kết thúc khi khối mới không còn chỗ xuất hiện.</span>
+        <span class="game-control-line"><strong>Bàn phím:</strong> ←/→ hoặc A/D để di chuyển, ↓ hoặc S để rơi nhanh, ↑/W/X để xoay, Space để rơi ngay, P để tạm dừng hoặc tiếp tục.</span>
+        <span class="game-control-line"><strong>Cảm ứng:</strong> Vuốt ngang để di chuyển, vuốt xuống để hạ một ô, chạm bàn để xoay. Có thể dùng nút điều khiển; giữ ↓ để rơi nhanh.</span>
       </p>
       <fieldset class="direction-pad" id="direction-pad" aria-label="Điều khiển Tetris" disabled>
         <legend class="sr-only">Điều khiển Tetris</legend>
@@ -117,7 +118,8 @@
         <button type="button" data-action="right" aria-label="Sang phải">→</button>
       </fieldset>
       <div class="game-actions">
-        <button class="button" id="hard-drop" type="button">Rơi ngay</button>
+        <button class="button" id="hard-drop" type="button" disabled>Rơi ngay</button>
+        <button class="button" id="pause-toggle" type="button" aria-controls="game-overlay" disabled>Tạm dừng</button>
       </div>
       <p id="game-status" role="status"></p>
       <noscript>Cần bật JavaScript để chơi.</noscript>

@@ -52,6 +52,16 @@ function initGamePage(game) {
   const endRecord = overlay.querySelector('.game-end-record');
   const next = endLinks.querySelector('[data-game-next]');
   const toolbar = game.querySelector('.game-toolbar');
+  // Chỉ giữ bộ lọc khi người chơi thực sự đến từ kho game cùng site.
+  // Dùng đường dẫn tương đối sau khi kiểm tra origin để không tạo chuyển hướng ngoài site.
+  if (document.referrer) {
+    const from = new URL(document.referrer);
+    if (from.origin === location.origin && from.pathname === '/games/' && from.search) {
+      for (const link of [toolbar.querySelector('.game-toolbar-library'), endLinks.querySelector('a[href="/games/"]')]) {
+        if (link) link.href = from.pathname + from.search;
+      }
+    }
+  }
 
   // Each game already supplies its own record format, including time and streaks.
   const best = [...game.querySelectorAll('.hud [id^="best"]')];
@@ -83,9 +93,13 @@ function initGamePage(game) {
   // or round feedback. Only a visible opening or replay control changes its style.
   function updateOverlay() {
     const visible = !overlay.hidden;
-    const opening = visible && !start.hidden && start.textContent.trim() === 'Bắt đầu';
+    // Các game mới khai báo phase; giữ tương thích cho game chưa chuyển đổi.
+    const phase = overlay.dataset.overlayPhase;
+    const opening = visible && (phase
+      ? phase === 'opening'
+      : !start.hidden && start.textContent.trim() === 'Bắt đầu');
     const label = replay.textContent.trim();
-    const end = visible && (sharedReplay
+    const end = visible && (phase ? phase === 'end' : sharedReplay
       ? playArea.dataset.phase === 'won'
       : !replay.hidden && ['Chơi lại', 'Ván mới', 'Mê cung mới'].includes(label));
 
@@ -107,7 +121,7 @@ function initGamePage(game) {
     subtree: true, childList: true, characterData: true,
     attributes: true, attributeFilter: ['hidden'],
   };
-  overlayObserver.observe(overlay, { attributes: true, attributeFilter: ['hidden'] });
+  overlayObserver.observe(overlay, { attributes: true, attributeFilter: ['hidden', 'data-overlay-phase'] });
   overlayObserver.observe(start, controlChanges);
   if (replay !== start && !sharedReplay) {
     overlayObserver.observe(replay, controlChanges);

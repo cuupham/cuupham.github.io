@@ -37,7 +37,20 @@ const timeRecords = {
 // giây sẽ hiện thành "5.234 giây" (L2-P0-1).
 const timeScales = { 'me-cung': 0.001 };
 
+// Metrics with unlike units are shown on the card but not ranked as points.
+const nonScoreRecords = {
+  'xep-bong': { key: 'tobirift:xep-bong:best', unit: 'nước', minimum: 1 },
+  'xoay-hinh': { key: 'tobirift:xoay-hinh:best', unit: 'lần xoay', minimum: 1 },
+  'keo-co': { key: 'tobirift:keo-co:best', unit: 'trận thắng', minimum: 0 },
+  'nhay-vuot': { key: bestKey('nhay-vuot'), unit: 'm', minimum: 1 },
+};
+
 function getBest(game) {
+  if (Object.hasOwn(nonScoreRecords, game)) {
+    const { key, unit, minimum } = nonScoreRecords[game];
+    const value = readRecord(key);
+    return Number.isSafeInteger(value) && value >= minimum ? { value, unit } : null;
+  }
   const standard = readRecord(bestKey(game));
   if (isNumber(standard)) return { value: standard, unit: '' };
 
