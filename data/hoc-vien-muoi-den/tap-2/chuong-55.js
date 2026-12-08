@@ -17,8 +17,8 @@ export const CHUONG = {
     "Người phu không dự được gửi thêm ý kiến về giờ chờ, được đọc nguyên ý chứ không sửa thành lời khen trường. Lệ nghe từng câu, thấy sự nguyên vẹn ấy quan trọng không kém số đo. Một ý kiến bị làm mềm đi cũng là một dữ kiện bị sửa.",
     "Quyết định ghi công được tách khỏi cuộc điều tra bình bị sửa chỉ báo. Chưa có kết luận người sửa, nhưng chuyện ấy không ngăn việc xác nhận ai đã làm chiếc kệ. Lệ thấy những nút thắt không cùng tháo trong một lần, bớt sốt ruột hơn trước.",
     "“Chưa biết ai sửa chỉ báo thì ghi chưa biết,” Ngạn nói, khép phần dữ liệu bình không lỗi. “Nhưng ai đề xuất rãnh kệ thì đã có ngày ghi và người làm chứng. Không thể lấy một điều chưa rõ để giữ một điều đã rõ làm con tin.”",
-    "Khi ra sân, Đằm tháo bao tải khỏi vai, thở dài vì diễn lại cũng mỏi. Ngạn mang mô hình giúp sau khi hỏi, không tự cầm lấy như thể giúp đỡ không cần xin phép. Chị gật đầu, trao mô hình bằng hai tay, rồi giữ lại hai tấm nhãn.",
-    "“Thứ nhẹ nhất hôm nay lại là phần chị muốn đem về nhất,” Đằm nói, chạm vào nhãn gỗ mới. Lệ nhìn tấm khoan sai bên cạnh, hiểu nhẹ không có nghĩa ít giá trị. Nó là phần chị có thể cầm về bến và dùng ngay trong ca tới.",
+    "Khi ra sân, Đằm tháo bao tải khỏi vai, thở dài vì diễn lại cũng mỏi. Ngạn mang mô hình giúp sau khi hỏi, không tự cầm lấy như thể giúp đỡ không cần xin phép. Chị gật đầu, trao mô hình bằng hai tay, giữ tấm nhãn mới về bến dùng, còn tấm khoan sai bàn giao cho nhóm cất hộp vật chứng, ký sổ.",
+    "“Thứ nhẹ nhất hôm nay lại là phần chị muốn đem về nhất,” Đằm nói, chạm vào nhãn gỗ mới. Lệ nhìn tấm khoan sai vừa vào hộp vật chứng, hiểu nhẹ không có nghĩa ít giá trị. Tấm mới là phần chị có thể cầm về bến và dùng ngay trong ca tới; tấm sai ở lại với nhóm để giữ lịch sử sửa.",
     "Chiếc kệ thu nhỏ rời phòng họp trong tay Ngạn, còn tên người làm ra nó ở lại trên bảng vai trò. Lệ đi sau Đằm xuống sân, thấy buổi chiều dài đã đổi một điều cụ thể: công của người phu không còn nằm ở trang cảm ơn."
   ]
 };

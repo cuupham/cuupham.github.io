@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Một nhóm năm trên xin làm lại phương pháp với nguồn và bình của trường. Lệ nghe tin, lập tức muốn theo tới từng nét, như thể chỉ cần đứng gần thì kết quả sẽ trung thực hơn. Cô Đo nhìn bàn tay cô đang siết mép sổ, rồi nhắc điều đã ghi trong bản công bố.",
     "Phương pháp đã công bố phải dùng được khi tác giả không cầm tay người thử. Câu nhắc làm Lệ khó chịu, vì cô biết mọi chỗ dễ sai trong quy trình. Nhưng nếu chỉ cô đứng cạnh mới làm được, bản phương pháp chưa thật sự rời khỏi tay cô.",
-    "“Em ngồi sau rào,” cô Đo nói, chỉ vạch giới hạn của khu thử. “Ghi điều em thấy, nhưng không sửa tay người ta giữa lượt. Nếu họ hỏi, trả lời bằng trang hướng dẫn đã công bố, không thêm một quy trình miệng chỉ nhóm này mới biết.”",
+    "“Con ngồi sau rào,” cô Đo nói, chỉ vạch giới hạn của khu thử. “Ghi điều con thấy, nhưng không sửa tay người ta giữa lượt. Nếu họ hỏi, trả lời bằng trang hướng dẫn đã công bố, không thêm một quy trình miệng chỉ nhóm này mới biết.”",
     "Lệ ngồi sau rào, giữ bút cách trang giấy tới mức ngón tay căng. Cô nhìn nhóm năm trên đặt kệ, kiểm nhãn, ghi nguồn và nơi nhận. Mỗi động tác đúng làm cô nhẹ nhõm, mỗi khoảng dừng lại làm cô muốn đứng dậy chỉ chỗ.",
     "Lượt đầu không tìm thấy rò. Lệ lo họ đặt sai kệ, nhưng ảnh ghi cho thấy cấu hình đúng. Mẫu bình của trường có bọc khô và mức nạp thấp, khác điều kiện đã gây lỗi ở bến. Kết quả không lỗi là một dữ kiện, không phải lời phủ định.",
     "Ngạn đọc lại điều kiện, đề nghị không biến kết quả không lỗi thành thất bại tái lập. Cậu chỉ vào mức nạp và lớp bọc khô trong sổ thử. Nếu điều kiện khác, kết quả khác có thể chính là điều phương pháp dự báo.",

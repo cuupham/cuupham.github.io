@@ -12,7 +12,7 @@ export const CHUONG = {
     "Bình ký xác nhận phần đã chứng kiến. Bình cũng giữ tên mình ở quyết định cho thử cấu hình ban đầu chưa tính đủ đường xe. Lệ ngạc nhiên vì một trang ghi công có cả lỗi, nhưng Bình không đẩy trách nhiệm sang chú thích nhỏ ở trang khác.",
     "“Trách nhiệm không phải phần chú nhỏ,” Bình nói. “Ai quyết thì tên ở cạnh quyết định.” Lệ viết câu ấy vào sổ họp, không đưa vào báo cáo như khẩu hiệu. Nó giúp cô hiểu ghi công và ghi lỗi phải đi cùng một nguyên tắc.",
     "“Phòng hợp đồng chưa đồng ý thay,” Tầm nói khi đọc thư trả lời. Nhóm gửi bảng vai trò vào hồ sơ kèm văn bản yêu cầu giữ nguyên sự đóng góp khi trích. Họ không thể buộc người khác ghi đúng ngay, có thể để lại bản có ngày và chữ ký đủ rõ để đối chiếu về sau.",
-    "Tầm đánh số phiên cho bảng vai trò, ghi bản nào gửi phòng hợp đồng, bản nào tổ ca giữ, bản nào đi thẩm định với mã thay tên. Custody của giấy cũng quan trọng như custody của mẫu, vì một bản bị sửa lặng lẽ có thể xóa người góp mà không ai biết.",
+    "Tầm đánh số phiên cho bảng vai trò, ghi bản nào gửi phòng hợp đồng, bản nào tổ ca giữ, bản nào đi thẩm định với mã thay tên. Chuỗi giữ giấy cũng quan trọng như chuỗi giữ mẫu, vì một bản bị sửa lặng lẽ có thể xóa người góp mà không ai biết.",
     "“Nếu họ trích cách kê mà bỏ tên tổ thì sao?” Ngạn hỏi. Lệ chỉ văn bản yêu cầu đã ký và ngày gửi. Nhóm chưa thắng được quyền công bố, nhưng đã tạo một vết rõ để việc xóa tên không còn là chuyện không ai chứng minh được.",
     "Đằm đọc lại phần của mình, sửa một chữ về rãnh thoát cho khỏi hiểu thành rãnh dẫn nhiệt. Chị không nhận phần đo của học sinh, cũng không để học sinh nhận phần kê của chị. Ranh giới ấy làm bảng vai trò dài hơn, nhưng công bằng hơn.",
     "Lệ thấy xấu hổ vì ban đầu chỉ nghĩ tới số đo có được công bố hay không. Giờ cô hiểu công bố còn là ai được nhìn thấy mình trong cách số ấy ra đời. Một báo cáo đúng số mà sai người vẫn chưa phải báo cáo trung thực.",
@@ -34,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 15
+  "sauDoan": 14
 };
