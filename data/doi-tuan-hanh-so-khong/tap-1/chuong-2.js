@@ -4,8 +4,8 @@ export const CHUONG = {
   "tieuDe": "Người không quay đầu khi có còi",
   "arc": "arc-01",
   "noiDung": [
-    "Dực tìm thấy Rào ở nền sân phụ, nơi mọi đội bị cấm tập sau hoàng hôn. Cô tung những viên đá nhỏ lên mái tôn, chân trần đặt trên tấm gỗ, và mỗi lần đá chạm xuống, cô chỉ đúng hướng mà không nhìn lên. Những viên đá còn lại nằm trong lòng bàn tay cô, xếp theo thứ tự cô vừa tung.",
-    "Cậu đứng ở mép sân gọi tên cô. Rào vẫn quay lưng, một tay giữ viên đá cuối. Dực gọi lần nữa, lớn hơn, rồi lần thứ ba, nhưng chỉ có tiếng đá gõ trên mái đáp lại.",
+    "Dực tìm thấy Rào ở nền sân phụ, nơi mọi đội bị cấm tập sau hoàng hôn. Cô thả những viên đá nhỏ xuống tấm gỗ dưới chân trần, mắt dõi bóng chúng lăn trên mặt gỗ; viên nào rơi khỏi mép, cô không quay theo tiếng mà chờ nó hiện lại trong tầm nhìn. Những viên đá còn lại nằm trong lòng bàn tay cô, xếp theo thứ tự cô vừa thả.",
+    "Cậu đứng ở mép sân gọi tên cô. Rào vẫn quay lưng, một tay giữ viên đá cuối. Dực gọi lần nữa, lớn hơn, rồi lần thứ ba, nhưng chỉ có tiếng đá gõ trên tấm gỗ đáp lại.",
     "Khi Dực bước lên tấm ván, rung động truyền tới chân cô, và Rào lập tức quay lại, cây gậy ngang trước ngực cậu. Cô hạ gậy xuống khi đã chắc Dực nhìn thấy mình, không giữ nó như một lời đe dọa.",
     "Cô chỉ vào tai mình, lắc đầu, rồi đưa cho cậu một mẩu than. Dực viết lời mời lập đội lên đất, viết quá nhanh đến nỗi chữ chồng lên nhau. Rào ngồi xuống, dùng ngón tay gạt bớt bụi đất quanh dòng chữ để đọc.",
     "“Đã trượt vì không nghe còi,” cô viết thêm ở dưới. Nét than ngắn và rõ. Dực nhìn câu ấy, nghĩ tới còi dừng ở kỳ tuyển và người giữ đệm ngã sau vạch. Cô không viết thêm lời giải thích, chỉ để câu ấy nằm giữa hai người.",
