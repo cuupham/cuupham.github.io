@@ -19,8 +19,8 @@ export const CHUONG = {
     "“Giền không nhận thay hội điều ngoài ủy quyền,” Miên kể.",
     "“Có ngày việc khó nhất là ngồi trước khoảng trắng mà không ký,” Du cười đáp. Anh không mở hồ sơ sân, cô cũng không hỏi. Họ ra hàng ăn gần đó, chọn bàn còn khô dưới mái; tàu đi ngang trên cao làm bát nước rung thành vòng nhỏ.",
     "“Anh có mệt vì chuyện nào cũng chỉ giải được một phần không?” Miên hỏi.",
-    "“Có, nhất là lúc phần còn lại cứ trở về sáng hôm sau,” Du đáp sau khi gắp miếng rau. Anh kể phần công việc được kể, hỏi cô còn muốn dạy tháng tới không. Cô nói đã nhận một buổi, đủ thấy mình vẫn thích mùi dây mới. Họ ăn chậm, không dùng bữa tối giao thêm lời hứa cho nhau.",
-    "Tối nay hai người ăn chậm, không giao thêm việc qua bữa cơm. Du gắp thêm rau, Miên cười và để câu chuyện dừng ở đó. Ngoài mái tàu đã đi qua; trong quán, hai người bạn cũ được ngồi yên mà không phải chứng minh sự yên ấy có ích cho ai.",
+    "“Có, nhất là lúc phần còn lại cứ trở về sáng hôm sau,” Du đáp sau khi gắp miếng rau. Anh kể phần công việc được kể, hỏi cô còn muốn dạy tháng tới không. Cô nói đã nhận một buổi, đủ thấy mình vẫn thích mùi dây mới.",
+    "Họ ăn chậm, không dùng bữa tối giao thêm lời hứa cho nhau. Miên cười và để câu chuyện dừng ở đó; hai người bạn cũ được ngồi yên mà không phải chứng minh sự yên ấy có ích cho ai.",
     "Về nhà, Miên thấy thư Sen nằm dưới khe cửa, giấy hơi cong vì ẩm. Bác kể Giền đã báo tiền về, còn mình vừa sửa xong quai giỏ bằng tay trái và nhờ hàng xóm buộc nút cuối. Cô bật cười ở chữ bác chê cái nút người ta buộc quá to. Rồi cô khóc một lúc, không vì có tin xấu. Cô hong phong bì trên kệ, để lá thư khô tự nhiên. Số tiền đã về đúng nơi; một lá thư cũng đã tới. Tối ấy như thế là đủ cho cô đóng cửa."
   ]
 };
