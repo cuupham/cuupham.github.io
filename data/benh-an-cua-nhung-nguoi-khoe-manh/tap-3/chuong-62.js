@@ -19,8 +19,8 @@ export const CHUONG = {
     "Họ cho dùng chung chuyện một người có thể đổi chỗ và đổi việc trong cùng một đêm. Hình mép mái, chỗ vật để dưới đất và cách cầm dây chỉ dùng trong buổi hỏi riêng này và khi chính họ tới xem lại.",
     "Khi anh gấp tờ, họ hỏi có phải nghe chuyện một đêm rồi sẽ biết ai dưới mái bị gì. Anh nói phần lời này chỉ cho biết hai người có thể không đứng nguyên một chỗ; việc bác đang có hẹn khám vẫn do bác sĩ xem theo lượt ấy.",
     "“Buổi khám chưa tới. Sáng nay tôi đã phải nhờ một người nhận đồ thay để có mặt ở huyện,” người kể nói, cầm tờ chỉ đường lên. “Nếu xin thêm buổi nghe, tôi đợi sau lần khám rồi xem còn thu xếp được không.”",
-    "Tâm ghi đúng điều người ấy chọn. Anh về phòng đem câu dùng chung cho Hảo. Trên bản nháp cũ anh đã chừa một ô cho vị trí; bà đề nghị thử điền cả hai chỗ vào một ô để xem phần nào rơi khỏi giấy.",
-    "Anh viết mép, trong, cuối cùng phải thêm mũi chuyển. Tới dòng việc làm, anh viết giữ rồi cầm dây, sau đó che đi vì đó là phần sử dụng riêng. Hai người làm lại mẫu với các khoảng trống để hỏi ở những lần sau.",
+    "Tâm ghi đúng điều người ấy chọn rồi cất tờ riêng vào bìa của buổi hỏi trước khi rời ghế. Anh chỉ đem câu dùng chung về phòng cho Hảo xem. Trên một tờ mẫu hoàn toàn trống, bà đề nghị thử hai ô giả để xem phần nào rơi khỏi giấy.",
+    "Anh viết chỗ A, chỗ B, cuối cùng phải thêm mũi chuyển. Tới dòng việc làm, anh ghi việc một rồi việc hai; Hảo chỉ nhìn các nhãn giả trên mẫu trống, không thấy hình mép mái hay cách cầm dây. Hai người giữ mẫu ấy để hỏi ở những lần sau.",
     "Ở dòng ngày, anh định dùng ngày cuộc gặp. Hảo đặt bút ngang, hỏi người đọc có dễ tưởng đó là ngày giữ bạt không. Tâm để ngày nghe ở đầu và chỗ dành cho mốc đêm riêng, có thể để chưa rõ.",
     "Cuối buổi anh thử đọc mẫu trong vai người mới tới. Câu đầu hỏi việc làm và chỗ đã đứng, câu sau hỏi có đổi ở giữa không. Anh bỏ câu yêu cầu đếm lượt, giữ một khoảng cho thứ tự người ấy còn nhớ, để người kể không phải đoán ý người nghe.",
     "Anh tắt đèn phòng nhỏ. Chiếc ghế gần bàn đã bị đẩy lùi lúc người kia dựng hai cánh tay. Tâm đưa ghế về bên cửa, để lần tới vẫn chừa chỗ đứng nếu người kể cần tự làm lại."
