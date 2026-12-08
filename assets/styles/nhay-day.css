@@ -1,9 +1,181 @@
-.nhay-day-game { width: min(100%, 38rem); }
-.nhay-day-game .hud-best output { font-size: 1rem; }
+.nhay-day-page { padding-block-start: .5rem; }
+
+.nhay-day-game[data-game-id] {
+  --game-inline-limit: 51rem;
+  --rope-gap: clamp(.375rem, 1vw, .75rem);
+}
+
+.nhay-day-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+
+.nhay-day-deck {
+  display: grid;
+  grid-template:
+    "intro intro" auto
+    "scores records" auto
+    "court court" auto
+    "jump jump" auto
+    "tools tools" auto / minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--rope-gap);
+  margin-inline: auto;
+}
+
+.nhay-day-identity {
+  grid-area: intro;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .75rem;
+  width: min(100%, 51rem);
+  margin-inline: auto;
+}
+.nhay-day-identity .game-heading { margin: 0; }
+.nhay-day-identity .game-heading h1 { font-size: clamp(1.625rem, 4vw, 2rem); }
+.nhay-day-identity :is(.game-guide, .game-hint) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.nhay-day-identity .game-guide h2 { position: absolute; clip-path: inset(50%); }
+.nhay-day-identity .game-hint { font-size: var(--font-sm); line-height: 1.35; }
+
+.nhay-day-deck .nhay-day-hud {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-self: stretch;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.nhay-day-scores { grid-area: scores; }
+.nhay-day-records { grid-area: records; }
+
+.nhay-day-hud .stat-chip {
+  min-width: 0;
+  min-height: 3rem;
+  align-content: center;
+  gap: .125rem;
+  padding: .25rem .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+.nhay-day-hud .stat-chip + .stat-chip { box-shadow: inset 1px 0 var(--line); }
+.nhay-day-hud .stat-chip > span { font-size: var(--font-xs); letter-spacing: normal; }
+.nhay-day-hud .stat-chip output { font-size: clamp(.9375rem, 3vw, 1.375rem); font-variant-numeric: tabular-nums; }
+.nhay-day-hud #best { font-size: .8125rem; }
+
+.nhay-day-deck #jump {
+  grid-area: jump;
+  width: 100%;
+  min-height: var(--touch);
+  touch-action: manipulation;
+}
+
+.nhay-day-deck #jump:disabled {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.nhay-day-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.nhay-day-deck .overlay-panel { gap: .375rem; padding: .625rem; }
+.nhay-day-deck .game-end-links { gap: .25rem; }
+.nhay-day-deck .game-end-links > a { padding-inline: .375rem; }
+
+.nhay-day-deck .game-toolbar {
+  grid-area: tools;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .375rem;
+  margin: 0;
+}
+.nhay-day-deck .game-toolbar > :is(a, button) {
+  width: 100%;
+  min-width: var(--touch);
+  min-height: var(--touch);
+  margin: 0;
+  padding: .25rem;
+  text-align: center;
+  font-size: var(--font-sm);
+}
+
+@media (max-width: 39.99rem) {
+  .nhay-day-page { --gutter: .75rem; }
+  .nhay-day-game[data-game-id] { --game-cta-height: var(--touch); }
+  .nhay-day-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (max-width: 22rem) {
+  .nhay-day-deck .game-overlay p { font-size: 1rem; line-height: 1.2; }
+  .nhay-day-deck .game-overlay .overlay-sub,
+  .nhay-day-deck .game-overlay .game-end-record { font-size: .8125rem; }
+  .nhay-day-deck .overlay-panel,
+  .nhay-day-game[data-game-id] [data-game-end] .overlay-panel { padding: .25rem; gap: .25rem; }
+  .nhay-day-game[data-game-id] .game-overlay[data-game-end] { padding: .25rem; }
+}
+
+@media (min-width: 62rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .nhay-day-game[data-game-id] {
+    --game-inline-limit: 74rem;
+    --rope-side: clamp(7rem, 11vw, 10.5rem);
+    --rope-court-width: 51rem;
+  }
+
+  .nhay-day-deck {
+    grid-template:
+      "intro intro intro" auto
+      "scores court records" auto
+      ". court jump" 1fr
+      ". tools ." auto / var(--rope-side) minmax(0, 1fr) var(--rope-side);
+    width: min(100%, calc(var(--rope-court-width) + 2 * (var(--rope-side) + var(--rope-gap))));
+  }
+  .nhay-day-deck .nhay-day-hud { grid-template-columns: minmax(0, 1fr); }
+  .nhay-day-hud .stat-chip + .stat-chip { box-shadow: inset 0 1px var(--line); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .nhay-day-game[data-game-id] {
+    --game-cta-height: var(--touch);
+    --game-cta-width: 8.5rem;
+    --rope-side: clamp(5.5rem, 14.5vw, 8rem);
+    --rope-viewport-reserve: 7rem;
+    --rope-court-width: calc((100svh - var(--rope-viewport-reserve)) * 52 / 31);
+  }
+
+  .nhay-day-deck {
+    grid-template:
+      "intro intro intro" auto
+      "scores court records" auto
+      "tools court jump" 1fr / var(--rope-side) minmax(0, 1fr) var(--rope-side);
+  }
+  .nhay-day-identity .game-heading h1 { font-size: 1.25rem; }
+  .nhay-day-identity .game-hint { font-size: .8125rem; }
+  .nhay-day-hud .stat-chip { min-height: 2.75rem; }
+  .nhay-day-hud .stat-chip output { font-size: 1rem; }
+  .nhay-day-hud #best { font-size: .6875rem; white-space: nowrap; }
+  .nhay-day-deck .game-toolbar { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+  .nhay-day-deck .game-overlay .overlay-sub { font-size: .875rem; }
+  .nhay-day-game[data-game-id]:fullscreen { --rope-viewport-reserve: 2.75rem; }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .nhay-day-game[data-game-id] { --rope-viewport-reserve: 7.75rem; }
+}
+.nhay-day-game[data-game-id]:fullscreen { padding-block: .5rem; }
 
 .nhay-day-board {
-  min-height: 14rem;
+  grid-area: court;
+  min-width: 0;
   border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
   background: #122c3a;
 }
 
@@ -32,7 +204,6 @@
 }
 
 .nhay-day-feedback:empty { display: none; }
-.nhay-day-game .game-actions .button { min-width: 8rem; touch-action: manipulation; }
 
 .game-thumb:has(.nhay-day-cover) {
   background:
@@ -81,8 +252,4 @@
   inset: 91% 31% 2%;
   border-radius: 50%;
   background: #102837;
-}
-
-@media (min-width: 38rem) {
-  .nhay-day-game .hud { grid-template-columns: 1fr 1fr 1fr 1.45fr; }
 }
