@@ -17,7 +17,7 @@ export const CHUONG = {
       "Du tới ăn tối, thấy cô cứ nhìn tờ số kiện. Anh hỏi có muốn đọc lại điều kiện hay chỉ muốn than. Miên chọn than, kể cả chuyện đã nhìn ghế như thể nó biết đường tự về.",
       "“Ghế của anh ở nhà vẫn kêu ở chân sau” Du ngồi nghe một lúc mới nói. Cô cười rồi bảo đừng tự sửa khi chưa biết chỗ lỏng. Họ ăn phần canh nấu sẵn, không dành cả tối dự đoán gió. Trước khi về, anh hỏi cô có muốn cuối tuần ra chợ khác đi một vòng.",
       "Miên nhận lời nếu hôm ấy cô không cần tới giải quyết việc phát sinh, không lấy lịch chợ thành lời buộc mình phải vui. Sáng sau không có yêu cầu mới, cô rửa khăn và phơi trên dây thấp ở nhà.",
-      "“Chương trình chưa phát hết phần em được phép tra” Rêu bảo khi ghé mang trả cuốn sổ trắng đã mượn làm mẫu kích thước túi, kể chương trình sắp hướng dẫn đánh giá cuối. Cô hỏi em đã xem phần mình được phép tra chưa; em xin về làm cơm. Cô không giao em việc hỏi hộ số kiện ở quầy.",
+      "“Em đã xem phần mình được phép tra chưa?” Miên hỏi khi Rêu ghé mang trả cuốn sổ trắng đã mượn làm mẫu kích thước túi. “Chương trình chưa phát hết phần em được phép tra,” Rêu đáp, kể chương trình sắp hướng dẫn đánh giá cuối rồi xin về làm cơm. Cô không giao em việc hỏi hộ số kiện ở quầy.",
       "Buổi chiều, thông tin lưu giữ cho biết kiện vẫn khô trong phạm vi đã kiểm. Miên ghi đúng điều ấy vào thư, không ghi đã an toàn tới nhà. Cô kể thêm lời rủ đi chợ của Du và gói hạt còn chờ Sen chọn. Trước cửa, nắng muộn tới tận chân ghế riêng của cô. Cô ngồi thử, kéo chân khỏi vệt sáng nóng, mở cửa cho gió nhẹ đi qua. Trên Bãi Vành, chiếc ghế cũ Sen đang dùng vẫn có người giúp kê theo cách bác chọn, chưa bị bỏ vì chiếc mới đang đi."
   ]
 };
