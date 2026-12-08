@@ -235,3 +235,20 @@
   .article-card-meta .release-date { display: block; margin-bottom: .375rem; }
   .article-meta-separator { display: none; }
 }
+
+.article-library-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1);
+}
+.article-library-reset { min-height: var(--touch); }
+.article-library-empty {
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.article-library-empty h2 { margin: 0 0 var(--space-1); font-size: 1.25rem; }
+.article-library-empty p { margin: 0 0 var(--space-2); color: var(--muted); }
