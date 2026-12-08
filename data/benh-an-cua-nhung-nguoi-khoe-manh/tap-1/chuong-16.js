@@ -21,7 +21,7 @@ export const CHUONG = {
     "Họ quay lại khi người mang găng đi lấy nước. Anh nghe xong, nhìn đồng hồ.",
     "“Hôm đó tôi phải đón con. Phần nhận thêm chỉ làm được nếu chỗ giao sẵn trước giờ xe chạy.” Ông Lý bảo ông sẽ có mặt sớm để xếp phần đầu, không để người nhận sau phải gánh cả khoảng chờ của mình.",
     "“Giờ ra cổng của tôi phải để nguyên. Chuyến này tôi đã hỏi rồi.”",
-    "Đội trưởng ghi giờ bàn giao, để chỗ bên cạnh cho cả hai nhìn. Phần đi khám còn hụt tiền. Ông Lý lấy bản kê cũ trong bìa thun đỏ ra để so cách ghi, rồi bỏ lại vào túi. Ông không cần đưa cả bìa qua bàn. Dòng tiền hụt nằm ngay dưới giờ đã chốt, không ai trong hai người nhắc tới nữa.",
+    "Đội trưởng ghi giờ bàn giao, để chỗ bên cạnh cho cả hai nhìn. Phần đi khám còn hụt tiền. Ông Lý lấy bản kê cũ trong bìa thun đỏ ra để so cách ghi, rồi bỏ lại vào túi. Ông không cần đưa cả bìa qua bàn. Khoản hụt ấy ông tự nhớ để về nhà tính, không ghi thêm lên tờ kế hoạch của đội trưởng.",
     "Lúc trở về dãy móc, ông đưa tay định chuyển chiếc áo kia. Thấy túi mình đang treo vừa chỗ, ông chỉ kéo quai cho phẳng. Người thay ông đứng uống hết nước, hỏi bữa ấy trước khi nhận việc cần kiểm những gì.",
     "Ông chỉ cho anh hai chỗ dễ lẫn trên phiếu giao, để anh tự cầm phiếu đọc lại. Phần còn ngại nói là nếu tới giờ ông chưa xếp xong, ai được quyền bảo ông đi. Hai người thống nhất cứ lấy giờ đã viết làm mốc và gọi đội trưởng xuống.",
     "Cuối buổi, ông Lý đem về một mảnh giấy chỉ ghi giờ rời xưởng. Ở nhà, ông đặt nó cạnh tờ khám để thấy hai giờ có ăn nhau. Còn khoản tiền hụt, ông mở cuốn chi trong ngăn bàn, bớt phần định mua cho mình trước khi để tiền đi xe riêng ra."

@@ -21,7 +21,7 @@ export const CHUONG = {
     "Người ngồi bàn tự điền phần người nhận, để Tâm đưa về phòng. Họ bảo câu xác nhận cuối phải qua nơi giữ sổ. Phần làm được hôm nay là nhận số và hẹn giờ có người xuống mở cùng, không phải hứa trước điều chưa mở ra xem.",
     "Trở lại phòng, anh thấy Hảo đã đặt bìa trống cạnh máy. Anh đưa phiếu cho bà, móc thêm tờ chép dưới kẹp để bà đọc nguồn trước.",
     "“Đã tìm được bảng à?” Hảo hỏi.",
-    "“Cháu đã tìm được bàn chịu nhận câu hỏi ấy,” Tâm đáp.",
+    "“Em đã tìm được bàn chịu nhận câu hỏi ấy,” Tâm đáp.",
     "Hảo gật, chỉ chỗ giờ hẹn trùng lúc phải nhận một lượt giấy từ phòng khám. Tâm có thể ở lại hoặc quay xuống. Anh đưa phần cần ký cho bà, rồi đi tìm người trực ca sau để trao ngay việc nhận giấy. Anh nhờ người ấy đọc lại giờ để anh khỏi xếp chồng thêm một lượt.",
     "Khi mặt bàn đã trống đi một việc đang chờ, Tâm lấy tờ có ba chữ tại chỗ từ trong bìa ra. Anh đặt phiếu mới bên cạnh. Giữa hai tờ có số dẫn người giữ kho vừa kiểm. Chừng ấy đủ để anh gọi đúng một bàn vào ngày mai; chiếc hộp dành cho bảng theo dõi vẫn chưa có gì để đặt vào."
   ]
