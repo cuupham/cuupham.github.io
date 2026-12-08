@@ -18,7 +18,7 @@ export const CHUONG = {
     "Hỏi điều kiện người khác không phải tìm một câu chuyện thay cho mẹ, và một bến có phép thử cũng chưa hứa được điều gì cho Xóm Rạn. Cô viết hỏi mẹ có người giúp gỡ phần mắc không, không gửi bản khảo sát công hay biến đau tay của bà thành ví dụ cho người học.",
     "“Nếu tàu tới sớm hơn thì có tự mở tải không?” Thoa hỏi khi đọc thử một dòng đã bỏ tên ở cuối lượt. Lệ bổ sung trạng thái cần kiểm lại nguồn và người có quyền nhận, bởi dự báo tàu chỉ thay một điều kiện.",
     "Họ giữ câu hỏi ấy trong bản soát, để người đọc sau còn thấy điều chưa rõ. Không nguồn nào được cộng với bến kia; không lịch cấp nào được ký. Kết quả của buổi là các nhu cầu khác nhau cùng những khoảng còn phải hỏi, đủ để khỏi bắt đầu bằng một lời hứa sai.",
-    "“Một người đã chọn dời mẻ hàng thay vì chờ phương án chưa chắc có,” Dậu báo khi nắng rời khỏi mặt bàn. Lệ ghi lựa chọn như lời họ nói, không gọi đó là nhu cầu đã giải quyết. Cô giao phần thư còn lại cho người nhận phiên, xoa ngón tay qua khăn rồi đứng dậy.",
+    "“Một người đã chọn dời mẻ hàng thay vì chờ phương án chưa chắc có,” Dậu báo trong bản gửi từ Cồn Sậy. Lệ ghi lựa chọn như lời họ nói, không gọi đó là nhu cầu đã giải quyết. Cô giao phần thư còn lại cho người nhận phiên, xoa ngón tay qua khăn rồi đứng dậy.",
     "Ngoài cửa có tiếng kéo dây buồm cũ, từng nhịp chậm theo sức người làm. Cô nghĩ một khoảng dự phòng chỉ có ích khi vừa được nguồn có thật và công việc của người đợi, chứ không vừa riêng một cột số trên giấy."
   ]
 };
