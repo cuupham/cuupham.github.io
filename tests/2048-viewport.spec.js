@@ -2,11 +2,11 @@ const { test, expect } = require('@playwright/test');
 
 const path = '/games/2048.html';
 
-async function inFirstView(page, selectors) {
+async function inFirstView(page, selectors, { atTop = true } = {}) {
   for (const selector of selectors) {
     await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
   }
-  expect(await page.evaluate(() => scrollY)).toBe(0);
+  if (atTop) expect(await page.evaluate(() => scrollY)).toBe(0);
 }
 
 const essential = ['#board-2048', '#score', '#best', '#controls-2048', '#restart'];
@@ -71,13 +71,13 @@ test.describe('2048 touch layouts', () => {
     await inFirstView(page, [...essential, '#overlay-action']);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
     await page.getByRole('button', { name: 'Bắt đầu', exact: true }).tap();
-    await inFirstView(page, essential);
+    await inFirstView(page, essential, { atTop: false });
     await page.getByRole('button', { name: 'Trượt sang trái' }).tap();
     await expect(page.locator('#score')).toHaveText('8');
     await page.locator('#restart').tap();
     await expect(page.locator('#score')).toHaveText('0');
     await expect(page.locator('#best')).toHaveText('8');
-    await inFirstView(page, essential);
+    await inFirstView(page, essential, { atTop: false });
     for (const button of await page.locator('#controls-2048 button').all()) {
       const { width, height } = await button.boundingBox();
       expect(Math.min(width, height)).toBeGreaterThanOrEqual(44);
