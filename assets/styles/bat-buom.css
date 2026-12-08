@@ -1,4 +1,142 @@
-.bat-buom-game { width: min(100%, 34rem); }
+.bat-buom-page { padding-block-start: .5rem; }
+
+.bat-buom-game[data-game-id] {
+  --game-inline-limit: 42rem;
+  --butterfly-gap: clamp(.375rem, 1vw, .875rem);
+  --butterfly-field: min(100%, calc(max(12rem, 100svh - 12rem) * 6 / 5));
+}
+
+.bat-buom-game .game-heading { margin-block-end: .625rem; }
+.bat-buom-game :is(.game-meta, .game-objective) { display: none; }
+
+.bat-buom-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "actions" auto / minmax(0, 1fr);
+  width: min(100%, var(--butterfly-field));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--butterfly-gap);
+}
+
+.bat-buom-deck .play-area {
+  grid-area: board;
+  min-inline-size: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+
+.bat-buom-deck .bat-buom-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  padding: 0;
+  margin: 0;
+  border-radius: var(--control-radius);
+}
+
+.bat-buom-hud .stat-chip {
+  min-inline-size: 0;
+  min-block-size: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  align-content: center;
+  text-align: center;
+}
+
+.bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.bat-buom-hud .stat-chip > span { letter-spacing: normal; }
+.bat-buom-hud .stat-chip output { font-size: clamp(.9375rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
+.bat-buom-hud #time { white-space: nowrap; }
+
+.bat-buom-side { grid-area: actions; min-width: 0; }
+.bat-buom-side .game-toolbar { margin: 0; }
+.bat-buom-side .game-toolbar > :is(a, button) {
+  min-height: var(--touch);
+  min-width: var(--touch);
+  text-decoration: none;
+}
+
+.bat-buom-side .bat-buom-status {
+  min-height: 2.7em;
+  margin: .375rem 0 0;
+  color: var(--muted);
+  font-size: var(--font-sm);
+  line-height: 1.35;
+}
+
+.bat-buom-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 26rem));
+  padding: .375rem;
+}
+.bat-buom-deck .overlay-panel { padding: .625rem; gap: .375rem; }
+.bat-buom-deck .game-end-links { gap: .25rem; }
+.bat-buom-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .bat-buom-page { --gutter: .75rem; }
+  .bat-buom-game[data-game-id] { --game-cta-height: var(--touch); }
+  .bat-buom-game .game-breadcrumb [aria-current="page"] { display: none; }
+  .bat-buom-hud .stat-chip > span { font-size: .6875rem; white-space: nowrap; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .bat-buom-game[data-game-id] {
+    --game-inline-limit: 70rem;
+    --butterfly-rail: clamp(7rem, 14vw, 11.5rem);
+    --butterfly-field: min(45rem, calc(max(13rem, 100svh - 11.75rem) * 6 / 5));
+  }
+
+  .bat-buom-deck {
+    grid-template: "stats board actions" auto / var(--butterfly-rail) minmax(0, 1fr) var(--butterfly-rail);
+    width: min(100%, calc(var(--butterfly-field) + 2 * (var(--butterfly-rail) + var(--butterfly-gap))));
+  }
+
+  .bat-buom-deck .bat-buom-hud { grid-template-columns: minmax(0, 1fr); }
+  .bat-buom-hud .stat-chip { padding-block: .625rem; }
+  .bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+
+  .bat-buom-side .game-toolbar { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .bat-buom-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+  .bat-buom-side .bat-buom-status {
+    padding: .5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--control-radius);
+    background: var(--surface);
+  }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .bat-buom-game[data-game-id] {
+    --game-cta-height: var(--touch);
+    --game-cta-width: 8.5rem;
+    --butterfly-rail: clamp(6.75rem, 16vw, 9rem);
+    --butterfly-reserve: 4.75rem;
+    --butterfly-field: calc(max(11rem, 100svh - var(--butterfly-reserve)) * 6 / 5);
+  }
+
+  /* Native 6:5 board uses the stable viewport; retracting browser bars
+     must not change the position of a moving target under a finger. */
+  .bat-buom-game .game-breadcrumb { display: none; }
+  .bat-buom-game .game-heading { position: absolute; clip-path: inset(50%); }
+  .bat-buom-hud .stat-chip { padding-block: .375rem; }
+  .bat-buom-hud .stat-chip > span { font-size: .6875rem; }
+  .bat-buom-hud .stat-chip output { font-size: 1rem; }
+  .bat-buom-side .bat-buom-status { font-size: .8125rem; }
+  .bat-buom-deck .game-overlay .overlay-sub { font-size: .875rem; }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .bat-buom-game[data-game-id] { --butterfly-reserve: 5.5rem; }
+}
+
+.bat-buom-game[data-game-id]:fullscreen { padding-block: .5rem; }
+.bat-buom-game[data-game-id]:fullscreen .bat-buom-deck { margin-block-start: .25rem; }
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .bat-buom-game[data-game-id]:fullscreen { --butterfly-reserve: 1.5rem; }
+}
 
 .bat-buom-board,
 .bat-buom-cover {
