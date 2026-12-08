@@ -27,6 +27,9 @@ const SVG_NS = 'http://www.w3.org/2000/svg';
 let decodedFaces;
 void preloadOriginalFaces();
 
+const game = document.querySelector('.nho-hinh-game');
+const siteHeader = document.querySelector('.site-header');
+const playDeck = document.querySelector('.recall-deck');
 const board = document.querySelector('#board');
 const overlay = document.querySelector('#game-overlay');
 const status = document.querySelector('#game-status');
@@ -206,6 +209,19 @@ function updateClock() {
   return remaining > 0;
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = playDeck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   openAudio();
   deck = shuffleDeck();
@@ -216,11 +232,12 @@ function startRound() {
   board.inert = false;
   overlay.hidden = true;
   timeOutput.value = `${ROUND_MS / 1000} giây`;
-  roundStatus.textContent = 'Ghi nhớ vị trí các hình trong 5 giây.';
+  roundStatus.textContent = 'Ghi nhớ hình · 5 giây trước khi tính giờ.';
   updateHud();
   selectTile(0);
   renderBoard();
   tiles[0].focus({ preventScroll: true });
+  showPlayDeck();
 
   previewTimer = window.setTimeout(() => {
     phase = 'playing';
@@ -241,8 +258,8 @@ function finishRound(won) {
   renderBoard();
 
   status.textContent = won ? 'Bạn thắng!' : 'Hết giờ!';
-  summary.textContent = `Bạn ghép được ${matched.size / 2}/${SYMBOLS.length} cặp và ghi ${scoreOutput.value} điểm.`;
-  roundStatus.textContent = `${status.textContent} ${summary.textContent}`;
+  summary.textContent = `Ghép ${matched.size / 2}/${SYMBOLS.length} cặp · ${scoreOutput.value} điểm.`;
+  roundStatus.textContent = won ? 'Đã ghép đủ các cặp.' : 'Hết giờ ghép hình.';
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
@@ -279,7 +296,7 @@ function flipTile(index) {
       roundStatus.textContent = `Ghép đúng cặp ${deck[index].name}, thêm 10 điểm.`;
     } else {
       beep(240, 140, .2, .08);
-      roundStatus.textContent = 'Hai hình khác nhau. Các ô sẽ úp lại sau 1 giây.';
+      roundStatus.textContent = 'Hai hình khác nhau · Úp sau 1 giây.';
       mismatchTimer = window.setTimeout(() => {
         flipped = [];
         renderBoard();
@@ -300,10 +317,13 @@ board.addEventListener('keydown', event => {
     default: return;
   }
   event.preventDefault();
-  tiles[next].focus();
+  tiles[next].focus({ preventScroll: true });
 });
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+document.addEventListener('fullscreenchange', () => {
+  if (phase !== 'ready') requestAnimationFrame(showPlayDeck);
+});
 renderBoard();
 updateHud();
