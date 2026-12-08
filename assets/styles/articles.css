@@ -135,6 +135,23 @@
   line-height: 1.55;
 }
 .article-body .image-slot figcaption { font-size: .9375rem; }
+.article-body .article-cover-figure {
+  padding: clamp(.75rem, 3vw, var(--space-3));
+  border-style: solid;
+}
+.article-cover-figure-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.5rem, 2vw, .875rem);
+  max-width: 24rem;
+  margin: 0 auto .75rem;
+}
+.article-cover-figure-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .375rem;
+}
 .article-toc {
   max-width: 36rem;
   margin-top: var(--space-3);
