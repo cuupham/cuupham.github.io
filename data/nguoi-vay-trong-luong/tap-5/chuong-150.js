@@ -16,9 +16,9 @@ export const CHUONG = {
       "Miên đọc thư mẹ riêng, Nhạn vẫn trả từng phần, hồ sơ bán trùng chưa khép. Cô gấp lại rồi chọn một miếng bánh có hoa rõ, không biến bữa nghỉ thành lần tính hộ mọi người ở xa. Kha không hỏi phần thư cô không kể.",
       "Trầm tìm họ sau buổi, mang giấy mời đọc hồ sơ tại kho lưu của hội. Nơi ấy đang sắp lại những ghi chép nghề cũ, cần người biết đối chiếu cách đo và không tự thêm kết luận vào chỗ trống. Chưa nhận việc, chưa có tài liệu nào được mở trong quán.",
       "“Chỗ ngồi thế nào, thời gian bao lâu, tôi có quyền ngừng khi mệt không?” Kha hỏi Trầm, xin để ngày mai trả lời sau khi xem lịch khám. Trầm ghi lại, không lấy tên bậc mới làm lý do yêu cầu cậu đi ngay chiều nay.",
-      "Trước hoàng hôn, Miên viết trả Mận tin các khoản đúng phần đã nhận, không ghi đầu nối nước thành đã sửa xong.",
+      "Trước hoàng hôn, Miên kiểm lại địa chỉ thư của Mận, chưa viết trả khi chưa có tin đầu nối mới.",
       "Xoan cất bản thu chi và bản sao cho người vắng riêng.",
-      "Kha đặt giấy mời cạnh lịch khám, chưa ký nhận việc. Những việc nhỏ ấy không chờ quyết định của cậu mới được tiếp tục.",
+      "Kha giữ giấy mời trong túi áo, chưa ký nhận việc. Những việc nhỏ ấy không chờ quyết định của cậu mới được tiếp tục.",
       "Hoàng hôn, họ về nhà cân qua con ngõ từng ngập mùi đay. Mận gửi thêm thư báo đầu nối đã đặt lại, chưa sửa xong đường nước; Miên viết trả tin các khoản đúng phần đã nhận. Kha đóng cuốn sổ nợ, không xé những trang từng có vạch đỏ. Cuộc tranh giành sổ đã để lại chi phí, giận dỗi và những người bây giờ biết đòi tên ở đầu kia một khoản chuyển. Cậu đặt bút bên thư hẹn, ngồi xuống nghỉ trước khi nghĩ chuyện tiếp. Ngoài sân, chiếc chìa cũ của Dẻ vẫn nằm cạnh chìa nhà cân, không chiếc nào đã thôi thuộc về người giữ nó."
   ]
 };

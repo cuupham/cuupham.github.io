@@ -14,10 +14,10 @@ export const CHUONG = {
       "Nhót ngồi cạnh Ráng, tính tiền thuê từ phần của họ, không bị buộc gọi nó chiến thắng để xóa những đêm giận cậu đã từ chối tiền ứng.",
       "“Dấu ba vòng chỉ đường chuyển, chưa chứng minh chỉ thị cá nhân Nghiêu,” Kha nhắc đúng phần mình biết tới đoạn trách nhiệm đại lý, giữ câu nhận lỗi của người vận hành không thành kết tội cả người chưa được hỏi.",
       "Du gửi bản sao nhận quyết định từ trạm, vẫn là người chép đang đình chỉ. Anh không xuất hiện bằng phù hiệu ở cửa để kết buổi. Kha ký phần xác nhận báo cáo, chữ run nhưng đủ đọc, rồi rời phòng theo giờ Thoa đã giao.",
-      "Kha rời phòng theo giờ Thoa đã giao, không ở lại nghe phần trách nhiệm ngoài phạm vi báo cáo của mình.",
-      "“Nếu có cách nhận khoản nhà mà không đẩy ai thì vẫn nên nhận,” Nhót nói ở sân ngoài, đưa chiếc bánh Ráng mua bằng tiền công đầu. Kha gật vì hai người chưa từng bất đồng điều ấy. Anh không xin lỗi cho mọi câu nóng; cậu cũng không yêu cầu.",
+      "Phần trách nhiệm ngoài phạm vi báo cáo của cậu vẫn tiếp tục trong phòng; Kha không ở lại nghe thay phần người khác.",
+      "“Nếu có cách nhận khoản nhà mà không đẩy ai thì vẫn nên nhận,” Nhót nói ở sân ngoài, đưa chiếc bánh Ráng mua bằng tiền công đầu. Kha gật vì hai người chưa từng bất đồng điều ấy. Anh không xin lỗi cho mọi câu nóng; cậu cũng không yêu cầu. Hai người hỏi nhau tuần tới làm gì, không ai hứa thay phần chưa có lịch.",
       "Trên phiếu của Mận, một dòng ghi công mang thư tự trả từ chuyến hàng, không xin nhóm hoàn lại. Xoan hỏi lại rồi mới cất, tránh tự trừ nó vào tiền tương trợ. Miên cười vì câu hỏi ấy từng khiến mình bực. Giờ cô ngồi đợi câu trả lời như mọi người, không còn coi đợi là phần công chỉ người khác cần học.",
-      "Xoan đối chiếu tiền thực nhận, để phần dự kiến ngoài tổng chi.",
+      "Miên ghi tên người vắng cần nghe lại bản quyết định vào mép lịch tối.",
       "Kha về phòng nghỉ sớm, không dự phần đọc tối. Việc đối chiếu tiếp tục mà không cần cậu ở giữa mọi câu hỏi.",
       "Tối, Miên trở về đọc bản quyết định cho người chưa dự được, tới chỗ chưa xong thì dừng giải thích, không đọc lướt. Xoan ghi tiền thực nhận, giữ phần dự kiến ngoài tổng chi. Bà Dẻ cất khuôn trên giá đã sửa, Hinh lau bàn bằng khăn đúng màu. Kha nằm nghỉ nghe họ, thấy sức nặng không biến mất sau cuộc đối chiếu. Nó trở về những nơi phải nhìn nhận, từ đó mới có thể được chia bằng lời đồng ý còn hiệu lực của người thật chứ không bằng phép của mình."
   ]
