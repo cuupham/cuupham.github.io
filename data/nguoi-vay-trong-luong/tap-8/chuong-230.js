@@ -9,7 +9,7 @@ export const CHUONG = {
       "Hai ngày sau, giờ đo cho phép mở lượt. Người ở đã tới các phòng tạm xác nhận trước, người kiểm đối chiếu danh mục và kiểm trực tiếp đảo trống người, vùng dưới được giữ.",
       "Tổ neo đưa Vạt Đay theo hành trình cập mùa quen tới điểm trung chuyển trong phạm vi giấy phép đã kiểm lại; khung và hãm tiếp nhận ở đó không dựa vào sức Kha. Cậu ở phòng sạch trên cao, chỉ giữ bản chỉ mục cho người hỏi số nguồn, không có tên trong bất cứ ca vận hành nào.",
       "Trước khi đổi nấc neo tự nhiên, các bộ giữ cơ khí đã nhận phần tải theo số đo và đường lực được kiểm.",
-      "“Không cắt trọng tuyến hay giả định sức nâng đã mất,” người đủ nghề nhắc khi điều chỉnh hình học từng nấc nhỏ. Trước đó, các bộ giữ cơ khí đã nhận phần tải theo số đo và đường lực được kiểm. Phần tải dư đi qua các điểm giữ, bộ tang và chân đỡ xuống đá; các chỉ thị phải khép trong dải cho phép mới mở bậc tiếp.",
+      "“Không cắt trọng tuyến hay giả định sức nâng đã mất,” người đủ nghề nhắc khi điều chỉnh hình học từng nấc nhỏ. Phần tải dư đi qua các điểm giữ, bộ tang và chân đỡ xuống đá; các chỉ thị phải khép trong dải cho phép mới mở bậc tiếp.",
       "Phiếu đầu tới ghi đã tới bậc dừng thứ nhất, thấp hơn ban đầu chưa bằng chiều cao cửa sổ. Kha đặt tay phải lên đầu gối để không siết bút. Trên giấy còn dòng ngừng vì người đọc nền muốn kiểm lại hai vạch không khớp.",
       "Cậu nhìn giờ nhận tin, nhờ Hòe ghi tiếp rồi rời bàn đúng giờ nghỉ. Lần này cậu không phải đợi Thoa nhắc mới nhận ra mình đang giữ hơi. Cậu thả chậm, uống nước, nghe người đưa cơm hỏi có ăn phần rau luôn không.",
       "Bản sau tới khi cơm đã nguội bớt.",
