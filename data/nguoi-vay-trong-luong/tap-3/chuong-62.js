@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Đai cát ngoài giờ",
   "arc": "arc-03",
   "noiDung": [
-    "Đoàn thợ đêm chưa được gọi vào. Một người trong hàng ngồi xuống quá nhanh, túi cát va chân ghế, tiếng vải và cát dồn lại làm Kha quay đầu. Cậu đưa nước trước khi hỏi tên, vì bàn tay người ấy đang vịn mép ghế để giữ thăng bằng.",
+    "Đoàn thợ đêm chưa được gọi vào. Một người trong hàng ngồi xuống quá nhanh, túi cát va chân ghế, tiếng vải và cát dồn lại làm Kha quay đầu. Cậu đưa nước, hỏi có cần gọi y tế không trước khi hỏi tên, vì bàn tay người ấy đang vịn mép ghế để giữ thăng bằng.",
     "Người ấy tên Vực, làm ở xưởng chân neo tầng thấp. Anh uống một ngụm nhỏ rồi mới nói mình đã trả hết nợ phép từ nửa đêm, nhưng giám công vẫn yêu cầu đeo đai tiếp để trừ khoản ứng thuốc. Vòng đo trên cổ tay anh không có vạch.",
     "“Vòng đã về không mà đai vẫn còn?” Kha hỏi. Cậu hỏi nhỏ, vì cổ tay đã trắng mà vai người trước mặt vẫn còn nặng, hai điều ấy đang nói trái nhau.",
     "“Nợ phép hết,” Vực đáp. “Nợ tiền thì người ta bảo chưa.” Anh kéo cổ áo khỏi vết cọ, cười khô như sợ nếu không cười, câu nói sẽ thành lời cầu xin.",
