@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Bưu trạm dưới mạn đảo",
   "arc": "arc-02",
   "noiDung": [
-    "Đoàn thư tới trạm nằm bên hông một đảo dài, phải hạ hòm hồ sơ bằng giàn quay xuống sàn nhận phía dưới. Gió ép tấm phủ vào dây treo, kéo hòm lệch khỏi sàn nhận. Mộc không nghe được lời người dưới bến vì gió thổi ngược, nên Miên đứng ở mép sàn làm người ra hiệu.",
+    "Tối ấy, đoàn thư tới trạm nằm bên hông một đảo dài, phải hạ hòm hồ sơ bằng giàn quay xuống sàn nhận phía dưới. Gió ép tấm phủ vào dây treo, kéo hòm lệch khỏi sàn nhận. Mộc không nghe được lời người dưới bến vì gió thổi ngược, nên Miên đứng ở mép sàn làm người ra hiệu.",
     "Miên giơ hai dải vải theo mã thợ dây neo, đợi người dưới bến giơ lại đúng mã rồi mới cho quay tiếp. Cô không ra hiệu lần thứ hai khi người dưới chưa đáp, dù Mộc giục vì gió đang mạnh dần. Hòm thư treo lơ lửng giữa hai sàn, niêm sáp vẫn nguyên dưới tấm phủ.",
     "“Chưa đáp thì chưa quay.” Miên nói, giữ hai dải vải yên một chỗ. Người dưới bến cuối cùng giơ lại mã đúng, giàn quay mới nhích từng nấc. Kha đứng cạnh dây kéo phụ, nhìn hòm hạ xuống chậm rãi và hiểu vì sao Miên không bao giờ ra hiệu hai lần cho một việc chưa rõ.",
     "Giữa lượt hạ, chốt hãm của giàn quay không ăn. Hòm hạ nhanh thêm nửa gang trước khi dây kéo phụ căng lên. Kha nắm lấy sợi đồng dự phòng treo cạnh trụ, định nối nguồn giảm tải cho hòm, nhưng sợi dây ấy đang quấn quanh trụ ướt và dài hơn mức cậu đã thử.",
