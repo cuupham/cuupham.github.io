@@ -230,7 +230,7 @@ test.describe('Tìm chữ touch', () => {
     await expect(page.getByRole('button', { name: 'Chơi lại', exact: true })).toHaveCount(1);
   });
 
-  test('320px does not clip any column and renders readable cells', async ({ page }) => {
+  test('320px keeps every stage visible and renders readable cells', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     const puzzle = await enterPuzzle(page);
     await expect(puzzle.start).toBeInViewport({ ratio: 1 });
@@ -249,5 +249,16 @@ test.describe('Tìm chữ touch', () => {
       expect(Math.min(cell.width, cell.height)).toBeGreaterThanOrEqual(36);
       expect(cell.fontSize).toBeGreaterThanOrEqual(16);
     }
+    for (const total of [3, 4, 5]) {
+      await seeWholePuzzle(page, puzzle, total);
+      if (total === 5) break;
+      for (let i = 0; i < total; i += 1) {
+        const { indexes } = await matchingWord(puzzle.cells, puzzle.goals, false, i);
+        await tapInPlace(page, puzzle.cells.nth(indexes[0]));
+        await tapInPlace(page, puzzle.cells.nth(indexes.at(-1)));
+      }
+      await tapInPlace(page, page.getByRole('button', { name: 'Sang màn tiếp', exact: true }));
+    }
+
   });
 });

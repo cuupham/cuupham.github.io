@@ -204,6 +204,7 @@ function startStage() {
   renderTime(seconds);
   updateBest();
   result.textContent = 'Đang chơi';
+  overlay.dataset.gameState = 'playing';
   overlay.hidden = true;
   grid.inert = false;
   restartButton.hidden = false;
