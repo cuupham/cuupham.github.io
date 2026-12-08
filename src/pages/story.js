@@ -88,96 +88,111 @@ if (!story) {
 
   // Danh sách tập từ info.js (chỉ tập có thật trong data).
   const thongTinTruyen = await loadStoryInfo(story.id);
-  const cacTap = layCacTap(thongTinTruyen);
-  const readChapters = new Set(getReadChapters(story.id));
-  const tapDau = cacTap.find((tap) => tap.cacChuong.length > 0);
-  const docDau = document.querySelector('#link-doc-dau');
-  if (tapDau) {
-    docDau.href = urlDocChuong(story.id, tapDau.id, tapDau.cacChuong[0].id);
-    docDau.hidden = false;
-  }
-
-  // Banner "Đọc tiếp" nếu chương đã lưu vẫn còn trong truyện.
-  const resume = getResume(story.id);
-  if (resume && timTap(thongTinTruyen, resume.tap)?.cacChuong.some(chuong => chuong.id === resume.chuong)) {
-    const tapLabel = nhanTap(resume.tap);
-    const chuongLabel = nhanChuong(resume.chuong);
-    resumeEl.querySelector('#resume-text').textContent =
-      `Bạn đang đọc dở ${tapLabel} — ${chuongLabel}.`;
-    const tiepLink = resumeEl.querySelector('#resume-tiep');
-    tiepLink.href = urlDocChuong(story.id, resume.tap, resume.chuong);
-    tiepLink.textContent = `Đọc tiếp ${tapLabel} — ${chuongLabel}`;
-    resumeEl.querySelector('#resume-dau').addEventListener('click', () => {
-      clearProgress(story.id);
-      location.assign(docDau.href);
-    });
-    resumeEl.hidden = false;
-  }
-
-  // Chỉ hiện dòng "chờ chủ site điền" khi truyện thật sự chưa có chương nào.
-  const tongChuong = cacTap.reduce((sum, tap) => sum + tap.cacChuong.length, 0);
-  if (tongChuong === 0) {
-    const choDien = document.createElement('p');
-    choDien.className = 'cho-dien';
-    choDien.textContent = 'Nội dung chương đang chờ chủ site điền.';
-    introEl.append(choDien);
-  }
-
-  if (cacTap.length === 0) {
-    const li = document.createElement('li');
-    li.className = 'empty-note';
-    const p = document.createElement('p');
-    p.textContent = 'Chưa có tập nào — chờ chủ site điền nội dung thật.';
-    li.append(p);
-    tapListEl.append(li);
-  }
-
-  for (const tap of cacTap) {
-    const li = document.createElement('li');
-    const details = document.createElement('details');
-    details.className = 'tap';
-    details.open = true;
-
-    const summary = document.createElement('summary');
-    summary.textContent = tap.tenTap;
-    const badge = document.createElement('span');
-    badge.className = `badge badge-${tap.trangThai}`;
-    badge.textContent = TRANG_THAI_LABEL[tap.trangThai] || tap.trangThai;
-    summary.append(badge);
-
-    const chapterList = document.createElement('ul');
-    chapterList.className = 'chapter-list';
-
-    if (tap.cacChuong.length === 0) {
-      const emptyLi = document.createElement('li');
-      emptyLi.className = 'chapter-empty';
-      emptyLi.textContent = 'Chưa có chương nào — chờ chủ site điền nội dung thật.';
-      chapterList.append(emptyLi);
+  if (!thongTinTruyen) {
+    const item = document.createElement('li');
+    item.className = 'empty-note';
+    const message = document.createElement('p');
+    message.setAttribute('role', 'status');
+    message.textContent = 'Không tải được mục lục. Vui lòng thử lại.';
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.className = 'button';
+    retry.textContent = 'Thử lại';
+    retry.addEventListener('click', () => location.reload());
+    item.append(message, retry);
+    tapListEl.append(item);
+  } else {
+    const cacTap = layCacTap(thongTinTruyen);
+    const readChapters = new Set(getReadChapters(story.id));
+    const tapDau = cacTap.find((tap) => tap.cacChuong.length > 0);
+    const docDau = document.querySelector('#link-doc-dau');
+    if (tapDau) {
+      docDau.href = urlDocChuong(story.id, tapDau.id, tapDau.cacChuong[0].id);
+      docDau.hidden = false;
     }
 
-    for (const chuong of tap.cacChuong) {
-      const chuongLi = document.createElement('li');
-      const link = document.createElement('a');
-      link.href = urlDocChuong(story.id, tap.id, chuong.id);
-      const number = document.createElement('span');
-      number.className = 'chapter-number';
-      number.textContent = `Chương ${chuong.soChuong}`;
-      const title = document.createElement('span');
-      title.className = 'chapter-title';
-      title.textContent = chuong.tieuDe;
-      link.append(number, title);
-      chuongLi.append(link);
-      if (readChapters.has(maChuong(tap.id, chuong.id))) {
-        const mark = document.createElement('span');
-        mark.className = 'da-doc';
-        mark.textContent = '✓ Đã đọc';
-        link.append(mark);
+    // Banner "Đọc tiếp" nếu chương đã lưu vẫn còn trong truyện.
+    const resume = getResume(story.id);
+    if (resume && timTap(thongTinTruyen, resume.tap)?.cacChuong.some(chuong => chuong.id === resume.chuong)) {
+      const tapLabel = nhanTap(resume.tap);
+      const chuongLabel = nhanChuong(resume.chuong);
+      resumeEl.querySelector('#resume-text').textContent =
+        `Bạn đang đọc dở ${tapLabel} — ${chuongLabel}.`;
+      const tiepLink = resumeEl.querySelector('#resume-tiep');
+      tiepLink.href = urlDocChuong(story.id, resume.tap, resume.chuong);
+      tiepLink.textContent = `Đọc tiếp ${tapLabel} — ${chuongLabel}`;
+      resumeEl.querySelector('#resume-dau').addEventListener('click', () => {
+        clearProgress(story.id);
+        location.assign(docDau.href);
+      });
+      resumeEl.hidden = false;
+    }
+
+    // Chỉ hiện dòng "chờ chủ site điền" khi truyện thật sự chưa có chương nào.
+    const tongChuong = cacTap.reduce((sum, tap) => sum + tap.cacChuong.length, 0);
+    if (tongChuong === 0) {
+      const choDien = document.createElement('p');
+      choDien.className = 'cho-dien';
+      choDien.textContent = 'Nội dung chương đang chờ chủ site điền.';
+      introEl.append(choDien);
+    }
+
+    if (cacTap.length === 0) {
+      const li = document.createElement('li');
+      li.className = 'empty-note';
+      const p = document.createElement('p');
+      p.textContent = 'Chưa có tập nào — chờ chủ site điền nội dung thật.';
+      li.append(p);
+      tapListEl.append(li);
+    }
+
+    for (const tap of cacTap) {
+      const li = document.createElement('li');
+      const details = document.createElement('details');
+      details.className = 'tap';
+      details.open = true;
+
+      const summary = document.createElement('summary');
+      summary.textContent = tap.tenTap;
+      const badge = document.createElement('span');
+      badge.className = `badge badge-${tap.trangThai}`;
+      badge.textContent = TRANG_THAI_LABEL[tap.trangThai] || tap.trangThai;
+      summary.append(badge);
+
+      const chapterList = document.createElement('ul');
+      chapterList.className = 'chapter-list';
+
+      if (tap.cacChuong.length === 0) {
+        const emptyLi = document.createElement('li');
+        emptyLi.className = 'chapter-empty';
+        emptyLi.textContent = 'Chưa có chương nào — chờ chủ site điền nội dung thật.';
+        chapterList.append(emptyLi);
       }
-      chapterList.append(chuongLi);
-    }
 
-    details.append(summary, chapterList);
-    li.append(details);
-    tapListEl.append(li);
+      for (const chuong of tap.cacChuong) {
+        const chuongLi = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = urlDocChuong(story.id, tap.id, chuong.id);
+        const number = document.createElement('span');
+        number.className = 'chapter-number';
+        number.textContent = `Chương ${chuong.soChuong}`;
+        const title = document.createElement('span');
+        title.className = 'chapter-title';
+        title.textContent = chuong.tieuDe;
+        link.append(number, title);
+        chuongLi.append(link);
+        if (readChapters.has(maChuong(tap.id, chuong.id))) {
+          const mark = document.createElement('span');
+          mark.className = 'da-doc';
+          mark.textContent = '✓ Đã đọc';
+          link.append(mark);
+        }
+        chapterList.append(chuongLi);
+      }
+
+      details.append(summary, chapterList);
+      li.append(details);
+      tapListEl.append(li);
+    }
   }
 }
