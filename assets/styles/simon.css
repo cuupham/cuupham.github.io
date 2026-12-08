@@ -1,3 +1,140 @@
+.simon-page { padding-block-start: .5rem; }
+
+.game[data-game-id="simon"] {
+  --game-inline-limit: 42rem;
+  --game-cta-height: var(--touch);
+  --simon-gap: clamp(.375rem, 1vw, .875rem);
+  --simon-field: min(100%, max(13rem, 100svh - 15rem));
+}
+
+.game[data-game-id="simon"] :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.game[data-game-id="simon"] .game-heading { justify-content: center; }
+
+.simon-deck {
+  display: grid;
+  grid-template: "stats" auto "feedback" auto "board" auto "tools" auto / minmax(0, 1fr);
+  width: min(100%, var(--simon-field));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--simon-gap);
+}
+
+.simon-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+
+.simon-deck .simon-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.simon-hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.simon-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.simon-hud .stat-chip > span { letter-spacing: normal; }
+.simon-hud .stat-chip output { font-size: clamp(1rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
+
+.simon-side { grid-area: tools; min-width: 0; }
+.simon-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.simon-side .game-toolbar > :is(a, button) { width: 100%; min-width: var(--touch); margin: 0; }
+.simon-side .game-guide {
+  padding: 0;
+  margin: .5rem 0 0;
+  border: 0;
+  background: transparent;
+}
+.simon-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.simon-side .game-hint,
+.simon-deck #turn-status { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+.simon-deck #turn-status {
+  grid-area: feedback;
+  min-height: 2.7em;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.simon-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.simon-deck .overlay-panel { padding: .625rem; gap: .375rem; }
+.simon-deck .game-end-record { display: none; }
+.simon-deck .game-end-links { gap: .25rem; }
+.simon-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .simon-page { --gutter: .75rem; }
+  .simon-hud .stat-chip > span { font-size: .6875rem; }
+  .simon-deck #turn-status { min-height: 1.35em; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .simon-page { padding-block-start: 1.25rem; }
+  .game[data-game-id="simon"] {
+    --game-inline-limit: 68rem;
+    --simon-rail: clamp(7rem, 14vw, 10rem);
+    --simon-field: min(34rem, max(13rem, 100svh - 11rem));
+  }
+
+  .simon-deck {
+    grid-template: "stats board tools" max-content "feedback board tools" 1fr / var(--simon-rail) minmax(0, 1fr) var(--simon-rail);
+    width: min(100%, calc(var(--simon-field) + 2 * (var(--simon-rail) + var(--simon-gap))));
+  }
+  .simon-deck .simon-hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .simon-hud .stat-chip { padding-block: .625rem; }
+  .simon-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .simon-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .simon-page { padding-block-start: .5rem; }
+  .game[data-game-id="simon"] {
+    --simon-rail: clamp(7rem, 16vw, 8.5rem);
+    --simon-reserve: 5rem;
+    --simon-field: max(11rem, 100svh - var(--simon-reserve));
+    --game-cta-width: 8rem;
+  }
+
+  /* Keep all four signals stable when mobile browser controls expand. */
+  .game[data-game-id="simon"] .game-heading { position: absolute; clip-path: inset(50%); }
+  .simon-hud .stat-chip { padding-block: .375rem; }
+  .simon-hud .stat-chip > span { font-size: .6875rem; }
+  .simon-hud .stat-chip output { font-size: 1rem; }
+  .simon-side .game-toolbar { gap: .25rem; }
+  .simon-side .game-hint,
+  .simon-deck #turn-status { font-size: .8125rem; }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .game[data-game-id="simon"] { --simon-reserve: 5.5rem; }
+}
+
+.game[data-game-id="simon"]:fullscreen { padding-block: .5rem; }
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .game[data-game-id="simon"]:fullscreen { --simon-reserve: 1.5rem; }
+}
+
 .simon-board,
 .simon-cover {
   display: grid;
@@ -6,10 +143,11 @@
 }
 
 .simon-board {
-  width: min(100%, 25rem);
-  justify-self: center;
-  gap: .625rem;
-  padding: .75rem;
+  width: 100%;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: clamp(.375rem, 1.2vw, .75rem);
+  padding: clamp(.625rem, 2vw, 1rem);
+  background: var(--arcade);
 }
 
 .simon-cover {
@@ -50,15 +188,19 @@
 }
 
 .simon-pad {
+  position: relative;
+  min-width: var(--touch);
+  min-height: var(--touch);
   font-size: clamp(1.25rem, 5vw, 2rem);
   font-weight: 750;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .simon-pad[aria-disabled="true"] { cursor: default; }
 
 .simon-pad:focus-visible {
-  outline: 2px solid var(--ink);
+  outline: 2px solid #fff;
   outline-offset: 2px;
 }
 
@@ -67,4 +209,20 @@
   background: var(--simon-light);
   color: #141a26;
   box-shadow: inset 0 0 0 3px #fff;
+}
+
+/* An inner shape identifies the displayed pad independently of its hue,
+   while keyboard focus stays on a separate outer outline. */
+.simon-pad.is-lit::after {
+  position: absolute;
+  inset: clamp(.375rem, 1.2vw, .75rem);
+  border: 5px double #141a26;
+  border-radius: calc(var(--control-radius) / 1.5);
+  content: "";
+  pointer-events: none;
+}
+
+@media (forced-colors: active) {
+  .simon-pad:focus-visible { outline-color: Highlight; }
+  .simon-pad.is-lit::after { border-color: ButtonText; }
 }
