@@ -147,6 +147,9 @@
   .welcome-copy .button { transition: background-color var(--welcome-response-duration) ease-out; }
 }
 
+/* Keep the keyboard outline inside the scrollable home navigation. */
+.library .site-header .site-nav a:focus-visible { outline-offset: -3px; }
+
 .library-content { padding-block: clamp(var(--space-4), 4vw, var(--space-5)) var(--space-2); }
 
 /* Resume banner (mirrors the story detail banner in stories.css). */

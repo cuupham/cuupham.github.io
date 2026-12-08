@@ -99,3 +99,29 @@ for (const [id, height, alt] of [
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   });
 }
+
+for (const theme of ['light', 'dark']) {
+  test(`article keyboard focus ring stays inside the desktop TOC in ${theme}`, async ({ page }) => {
+    await page.setViewportSize({ width: 1363, height: 936 });
+    await page.addInitScript(value => localStorage.setItem('tobirift-theme', value), theme);
+    await page.goto('/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra');
+    const links = page.locator('.article-toc a');
+    await links.first().press('Tab');
+    const focused = links.nth(1);
+    await expect(focused).toBeFocused();
+    const ring = await focused.evaluate(element => {
+      const style = getComputedStyle(element);
+      const width = parseFloat(style.outlineWidth);
+      const extent = Math.max(0, width + parseFloat(style.outlineOffset));
+      const rail = element.closest('.article-toc');
+      const railRect = rail.getBoundingClientRect();
+      const linkRect = element.getBoundingClientRect();
+      return {
+        shown: element.matches(':focus-visible') && style.outlineStyle === 'solid' && width >= 3,
+        gutter: railRect.left + rail.clientLeft + rail.clientWidth - linkRect.right - extent,
+      };
+    });
+    expect(ring.shown).toBe(true);
+    expect(ring.gutter).toBeGreaterThanOrEqual(-1);
+  });
+}
