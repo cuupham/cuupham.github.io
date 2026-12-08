@@ -120,6 +120,7 @@ if (!meta) {
   document.querySelector('meta[name="description"]').content = title;
   document.querySelector('meta[property="og:title"]').content = document.title;
   document.querySelector('meta[property="og:description"]').content = title;
+  document.querySelector('#article-error').hidden = true;
   document.querySelector('#article-not-found').hidden = false;
   document.querySelector('#article-loading').hidden = true;
 } else {
@@ -212,8 +213,6 @@ if (!meta) {
       excerpt.hidden = false;
     }
 
-    document.querySelector('#article-content').hidden = false;
-
     // Thời gian đọc ước tính (~200 từ/phút cho tiếng Việt).
     const words = body.textContent.trim().split(/\s+/).filter(Boolean).length;
     const minutes = Math.max(1, Math.round(words / 200));
@@ -233,6 +232,8 @@ if (!meta) {
     document.querySelector('#article-content').append(shareEnd);
 
     renderRelated(meta);
+    document.querySelector('#article-error').hidden = true;
+    document.querySelector('#article-content').hidden = false;
     requestAnimationFrame(() => revealRequestedSection(body));
   } catch {
     document.querySelector('#article-error').hidden = false;
