@@ -14,9 +14,9 @@ export const CHUONG = {
     "Cô giơ xin chạm. Lưu chờ Cẩn chuyển rồi đưa tay ngửa lên, để cô tự đặt tay. Vết chai trên lòng anh không phải bằng chứng cuối cùng; nó là bàn tay một người có thật, nóng và hơi run, sau khi mọi tờ giấy đã được đọc đủ.",
     "Rào khóc khi buông tay, bực vì nước mắt làm nhìn dấu khó hơn. Cẩn dừng, Nhu đưa khăn trong tầm tay thay vì chạm mặt cô. Lưu ngồi yên, không ôm giữ khi cô cúi.",
     "Tới lúc nhìn rõ, cô hỏi anh có đói không, dùng đúng dấu từng dạy Dực khỏi nhầm với hỏi đau. Anh chưa hiểu, Cẩn giải thích; anh bật cười rồi gật. Câu chuyện những năm xa cần nhiều buổi, nhưng hai người có thể bắt đầu bằng việc biết bữa trưa của nhau đã qua từ lâu.",
-    "Ngoài sân, Tơ nghe Rào tự kể mới biết người thợ sửa mái là anh cô. Bà chúc mừng, rồi hỏi hai người muốn ngồi riêng hay chung mâm tối.",
-    "“Chung mâm, nhưng không muốn cả đoàn kể lại cuộc đoàn tụ thay mình,” Rào chọn và nói rõ. Tơ báo đúng điều ấy tới Hạt. Không ai bắt Lưu đứng cạnh cờ Số Không để ghi công tìm người; Nhu đã lưu vai văn phòng, nhân chứng và sự đồng ý của hai người. Yên gửi cho Dực tin ngắn do Rào duyệt, giữ những lời giận thời nhỏ trong căn phòng nơi chúng được nói.",
+    "Ngoài sân, Tơ đọc bản Rào viết và đưa tận tay mới biết người thợ sửa mái là anh cô. Bà chúc mừng, rồi hỏi hai người muốn ngồi riêng hay chung mâm tối.",
+    "“Chung mâm, nhưng không muốn cả đoàn kể lại cuộc đoàn tụ thay mình,” Rào viết trên bảng, giơ cho Tơ đọc. Tơ báo đúng điều ấy tới Hạt. Không ai bắt Lưu đứng cạnh cờ Số Không để ghi công tìm người; Nhu đã lưu vai văn phòng, nhân chứng và sự đồng ý của hai người. Yên gửi cho Dực tin ngắn do Rào duyệt, giữ những lời giận thời nhỏ trong căn phòng nơi chúng được nói.",
     "Tối, Lưu nhận bát từ em, làm dấu cảm ơn vừa học. Bên kia sân, người giữ cầu báo thử tải chưa đạt vì một thanh đỡ phải thay, lịch đi vẫn hoãn. Niềm vui riêng không mở được một con đường chưa chịu nổi xe.",
-    "Rào nhìn Yên ghi giờ cập nhật mới, rồi chỉ cho anh vị trí bảng để mai tự đọc. Họ ăn cùng những người đang chờ khác, không có cánh cổng riêng cho hai anh em vừa tìm được nhau. Trong bát cô, miếng bí đã nguội, nhưng cô ăn hết trước khi hỏi anh buổi sáng làm công bắt đầu lúc nào."
+    "Rào nhìn Yên ghi giờ cập nhật mới, rồi chỉ cho anh vị trí bảng để mai tự đọc. Họ ăn cùng những người đang chờ khác, không có cánh cổng riêng cho hai anh em vừa tìm được nhau. Trong bát cô, miếng bí đã nguội, nhưng cô ăn hết trước khi hỏi anh bằng dấu buổi sáng làm công bắt đầu lúc nào."
   ]
 };

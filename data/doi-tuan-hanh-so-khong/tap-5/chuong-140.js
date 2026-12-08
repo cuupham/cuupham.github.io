@@ -17,7 +17,7 @@ export const CHUONG = {
     "Cuộc đi không dẫn cô trở lại một gia đình nguyên vẹn ở cùng nhà, nhưng không còn là rời người không biết tìm đâu. Cô buộc túi giấy khô, mang theo bản hạn chế học thuật để bạn khỏi tưởng cả đội đã được chứng nhận thay mình.",
     "Gặp nhau tại phòng tầng thấp, Yên muốn khoe bậc mới rồi dừng khi Dực đang cần chuyển ghế. “Tớ hỗ trợ phần nào được?” cậu hỏi, chờ hướng dẫn của người phục hồi cùng lời đồng ý. Rào giơ dấu chúc mừng quãng đi ngắn, không bắt Dực đứng lại cho mình nhìn.",
     "“Bài của Trắc khó nhất ở đâu?” Dực hỏi khi ngồi đủ cả ba. Hai người kể lượt phải rút vì cột che và lần tự báo mỏi. Chứng nhận được đặt giữa bàn với giới hạn mở ra, không phải tấm cờ phủ lên cái chân còn cần người kê.",
-    "“Lưu viết chữ xấu, có thể nhầm dấu hỏi ăn với hỏi đau như cậu hồi mới học,” Rào kể trong bữa ngắn trước giờ Dực nghỉ. Cậu cười, tự làm lại dấu đúng. Không ai bàn thi chỉ huy hay chuyện chưa tới, không ai đòi gỡ dòng thua bán kết.",
+    "“Lưu viết chữ xấu, có thể nhầm dấu hỏi ăn với hỏi đau như cậu hồi mới học,” Rào ra dấu kể, rồi viết dấu ấy lên bảng cho Dực nhìn, trong bữa ngắn trước giờ Dực nghỉ. Cậu cười, tự làm lại dấu đúng. Không ai bàn thi chỉ huy hay chuyện chưa tới, không ai đòi gỡ dòng thua bán kết.",
     "Ngoài cửa, bậc thấp vẫn cần xe hỗ trợ để Dực qua. Cậu gọi người chuyển trước khi hết giờ, để cuộc gặp kết bằng một lần xin giúp rõ ràng, không bằng cố bước theo hai bạn ra cổng rồi kéo dài tuần hồi phục kế tiếp."
   ]
 };

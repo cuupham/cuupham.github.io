@@ -5,7 +5,8 @@ export const CHUONG = {
   "arc": "arc-05",
   "noiDung": [
     "Ngày trở về Vọng Lộ, Rào cùng Yên đi chuyến dân sự có chỗ nghỉ đã đặt, nhiệm vụ hộ tống đợt này hoàn tất. Sầm ở lại nhận việc riêng của trạm, không được kể đang dẫn Số Không về như một chặng mới để đủ bảng công. Tơ gửi chiếc túi đã vá trả tiền đầy đủ, trong túi chỉ có tờ hẹn lấy hàng còn lại chứ không lời thề mang ơn.",
-    "“Em có muốn chạm tay không?” Lưu hỏi ở cổng trong giờ nghỉ xưởng, chờ em nhìn thấy rồi giơ dấu chào. Cô gật, nắm một lúc rồi tự buông khi người vận chuyển báo sắp tới giờ.",
+    "Ở cổng trong giờ nghỉ xưởng, Lưu chờ Rào nhìn thấy mình rồi giơ dấu chào.",
+    "“Em có muốn chạm tay không?” Lưu hỏi bằng dấu, kèm dòng viết đưa cô đọc. Cô gật, nắm một lúc rồi tự buông khi người vận chuyển báo sắp tới giờ.",
     "Rào đưa anh bản mã thư cùng địa chỉ nơi ở riêng được phép chia, nhận bản của anh, không đổi chúng thành yêu cầu phải trả lời mỗi ngày. Nếu chuyển chỗ phải báo qua đầu mối, nếu bưu chậm thì hỏi văn phòng bưu trước khi suy đoán mất tích.",
     "Những quy ước nghe khô, giữ được nhiều hơn lời từ nay không rời. Lưu làm dấu hẹn lại hơi chậm, cô đợi hết rồi đáp. Xe ra khỏi mắt anh, cô mới ngồi xuống, không dùng rung bánh để tưởng biết người đứng lại đang khóc hay cười. Lần sau muốn biết, cô sẽ hỏi.",
     "Ở Vọng Lộ, Dực đợi trong phòng thấp, không ra cổng đứng lâu. Tới lúc hai bạn vào, cậu đang kê chân và đọc lịch phục hồi sau mốc tám tuần. Quãng đi hỗ trợ tăng từng ít, chưa được chạy, xoay nhanh, xung hay thực địa.",
