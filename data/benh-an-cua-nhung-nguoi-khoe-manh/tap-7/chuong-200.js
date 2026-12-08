@@ -21,7 +21,7 @@ export const CHUONG = {
       "Người lái nổ máy. Ông ghé tới nền ngang theo dấu tay đã hẹn, dừng trước khi mở cửa. Từ bên trong, người đàn bà thấy ghế đợi còn nguyên và người đang giữ nó nhìn vào chỗ bà đặt tay.",
       "Chị đi cùng xuống trước.",
       "“Bà còn muốn tự giữ túi không?” chị hỏi.",
-      "Bà kéo quai sát vào mình và gật. Chị giúp đúng lúc bà nói, còn người đón giữ ghế đứng yên khi bà chuyển sang.",
+      "Bà kéo quai sát vào mình và gật. Chị giúp đúng lúc bà nói, còn người đón giữ ghế đứng yên khi bà chuyển sang. Tới ngưỡng phòng, bà lấy tờ giấy trong túi đưa tận tay người nhận. Anh ngồi xuống nghe đoạn bà muốn nói trước; chị đi cùng đứng cạnh, đợi bà quay sang và gật đầu mới trao phần chuyên môn bà đã đồng ý cho chị bàn giao.",
       "Người lái quay xe khi người mở cổng đứng giữ góc. Ông ra được trước lúc xe đồ quay lại lấy lượt sau. Tới chỗ có thể dừng, ông báo đã rời sân và sẽ đón người đi cùng ở đúng điểm đã nói.",
       "Ở An Bờ, máy ghi giờ xe dừng rồi ghi giờ đã vào phòng thành hai dòng. Người giữ máy nhắn bác sĩ biết phần đã trao. Ông đang nghe người tới lượt mới, gật đầu rồi hỏi hết câu vừa đặt.",
       "Bên tuyến trên, bà hỏi còn ai phải đợi vì ghế ra đón mình. Người nhận nói người đang ở trong đã có người nghe, còn anh có một khoảng ngồi với bà trước khi trở về. Bà gỡ quai túi khỏi cánh tay.",

@@ -18,8 +18,8 @@ export const CHUONG = {
     "“Chưa thấy xe thì bà ngồi trong nhé,” chị cùng ca nói sau khi ra cổng xem đường về. Người nhà bà đã hẹn sẽ đến đón ở phía khô sau buổi; bà trông ra, chưa thấy ai, nên xin ngồi trong thay vì đợi ở vũng. Chị đem ghế vào và để bà nhìn thấy đoạn đường qua cửa, để bà không phải đứng dậy mỗi lần nghe tiếng xe.",
     "Khi đổi người đứng cổng, chị cùng ca nói còn một người đang đợi xe về, ghế đã kê trong. Người mới đi tới tự hỏi bà có muốn được báo lúc thấy xe.",
     "“Cứ gọi tôi ra xem trước,” bà nói. “Rồi hãy cầm túi nếu tôi nhờ.”",
-    "Qua một lượt người vào, bà trông thấy chiếc xe dừng bên vệt khô. Bà gài cái túi lại, lấy tờ nhỏ ra trước lúc đứng. Về đến chỗ bán, bà còn đủ giờ ngồi và đưa số ấy qua tay người đã hỏi đường.",
-    "Tờ nhỏ nhăn một góc vì bà cầm lúc đứng. Bà vuốt nó trên mặt túi, nhớ người hỏi đường thường đứng bán ở đầu dãy, nơi trước kia có thể nhìn thấy xe rẽ vào. Bà có thể chỉ rõ lối nào mình vừa đi, còn giờ xe từ bên ấy tới thì người kia phải nói với bàn bằng đường của họ.",
-    "Người ở cửa giữ ghế cho bà, đợi bà bước hết đoạn nền ngang. Bà chỉ xem chiếc xe đứng được chưa, rồi mới đi. Trước khi qua cổng, bà quay lại nhắc số bàn mình đã đọc được từ nhà."
+    "Qua một lượt người vào, bà trông thấy chiếc xe dừng bên vệt khô. Bà gài cái túi lại, lấy tờ nhỏ ra trước lúc đứng. Người ở cửa giữ ghế cho bà, đợi bà bước hết đoạn nền ngang. Trước khi qua cổng, bà quay lại nhắc số bàn mình đã đọc được từ nhà.",
+    "Bà chỉ xem chiếc xe đứng được chưa, rồi mới đi. Về đến chỗ bán, bà còn đủ giờ ngồi và đưa số ấy qua tay người đã hỏi đường.",
+    "Tờ nhỏ nhăn một góc vì bà cầm lúc đứng. Bà vuốt nó trên mặt túi, nhớ người hỏi đường thường đứng bán ở đầu dãy, nơi trước kia có thể nhìn thấy xe rẽ vào. Bà có thể chỉ rõ lối nào mình vừa đi, còn giờ xe từ bên ấy tới thì người kia phải nói với bàn bằng đường của họ."
   ]
 };

@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Tiếng gọi từ bàn trong",
   "arc": "arc-07",
   "noiDung": [
-    "Người mới giữ máy gọi sang bàn trong trước khi Thu kịp mở túi. Có người muốn hỏi về đường từ xã xa, nghe được số qua một người bán rau. Chị ấy ghi chỗ phải đi vòng và hỏi người gọi sẽ xuống xe ở đâu.",
+    "Người mới giữ máy gọi sang bàn trong trước khi Thu kịp mở túi. Có người muốn hỏi về đường từ xã xa, nghe được số qua một người bán rau. Chị ấy để tờ ghi còn trống, chưa ghi chuyện đường đi hay lý do muốn khám.",
     "“Bà muốn được gọi lại vào lúc nào?” người mới hỏi đầu dây khi Thu đến cho khoảng ngồi nói. Người đứng cửa đang có mặt, để lại chiếc ghế bên bàn; Thu đặt túi xuống đúng nơi tay phải với tới và nghe câu trả lời.",
     "Đầu dây nói ở đây mỗi lần đi qua được một chỗ mới biết xe chạy tới đâu. Nếu phải lên tuyến trên, người ấy muốn biết trước phải giữ lại mấy giờ, vì chỉ có người ở nhà trong một đoạn.",
     "Người mới giữ máy nhìn về phía Thu một lần. “Hôm nay bàn trả lời được phần nào?” Thu hỏi nhỏ. Chị kia mở tờ giờ đã có người, trả lời về lúc có thể hỏi tại An Bờ và xin một khoảng gọi lại cho chuyện đường xa.",
