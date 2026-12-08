@@ -1,5 +1,36 @@
 const { test, expect } = require('@playwright/test');
 
+test('Snake shows 3, 2 and 1 for one full second each on Start and Replay', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(() => { Math.random = () => 0; }); // Food is out of the starting path.
+  await page.clock.install({ time: 0 });
+  await page.clock.pauseAt(1_000);
+  await page.goto('/games/snake.html');
+  const status = page.locator('#game-status');
+  const overlay = page.locator('#game-overlay');
+  const start = page.locator('#start');
+
+  const checkCountdown = async () => {
+    await start.press('Enter');
+    await expect(status).toHaveText('3');
+    // Check just before and just after each real-second boundary. Allow one
+    // animation frame after the boundary for the numeral to be painted.
+    for (const [delay, numeral] of [[990, '3'], [35, '2'], [965, '2'], [35, '1'], [965, '1']]) {
+      await page.clock.runFor(delay);
+      await expect(status).toHaveText(numeral);
+      await expect(overlay).toBeVisible();
+      await expect(page.locator('#score')).toHaveText('0');
+    }
+    await page.clock.runFor(35);
+    await expect(overlay).toBeHidden();
+  };
+
+  await checkCountdown();
+  await page.clock.runFor(2_400);
+  await expect(start).toHaveText('Chơi lại');
+  await checkCountdown();
+});
+
 test('Snake pauses without losing the countdown or live round and needs explicit resume', async ({ page }) => {
   await page.addInitScript(() => {
     let hidden = false;
@@ -20,7 +51,7 @@ test('Snake pauses without losing the countdown or live round and needs explicit
   const hide = hidden => page.evaluate(value => window.setSnakeHidden(value), hidden);
 
   await start.press('Enter');
-  await page.clock.runFor(350);
+  await page.clock.runFor(1_350);
   await expect(status).toHaveText('2');
   await hide(true);
   await page.clock.runFor(5_000);
@@ -30,7 +61,15 @@ test('Snake pauses without losing the countdown or live round and needs explicit
   await expect(overlay.locator('[data-game-next]')).toBeHidden();
   await start.press('Enter');
   await expect(status).toHaveText('2');
-  await page.clock.runFor(800);
+  // Pause after 350ms of “2”; resuming must keep the original remaining
+  // 650ms, not restart that numeral or spend the time the tab was hidden.
+  await page.clock.runFor(620);
+  await expect(status).toHaveText('2');
+  await page.clock.runFor(70);
+  await expect(status).toHaveText('1');
+  await page.clock.runFor(940);
+  await expect(status).toHaveText('1');
+  await page.clock.runFor(270);
   await expect(overlay).toBeHidden();
   await expect(score).toHaveText('1');
 
