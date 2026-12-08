@@ -561,7 +561,7 @@ export const ARTICLE_META = [
     "title": "Cách tìm truyện theo thể loại trên Tobirift",
     "date": "2026-12-02",
     "category": "Hướng dẫn dùng web",
-    "excerpt": "Kho truyện Tobirift có ô tìm theo tên và bộ lọc trạng thái. Muốn tìm theo thể loại, hãy xem nhãn dưới tên truyện hoặc tra danh sách trong bài.",
+    "excerpt": "Trong Kho truyện Tobirift, chọn “Lọc theo thể loại” để xem nhóm truyện bạn muốn. Có thể kết hợp với ô tìm theo tên và bộ lọc trạng thái.",
     "href": "/bai-viet/bai-viet.html?bai=tim-truyen-theo-the-loai"
   },
   {

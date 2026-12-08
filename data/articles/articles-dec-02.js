@@ -1463,24 +1463,24 @@ export const ARTICLES_DEC_02 = [
     "title": "Cách tìm truyện theo thể loại trên Tobirift",
     "date": "2026-12-02",
     "category": "Hướng dẫn dùng web",
-    "excerpt": "Kho truyện Tobirift có ô tìm theo tên và bộ lọc trạng thái. Muốn tìm theo thể loại, hãy xem nhãn dưới tên truyện hoặc tra danh sách trong bài.",
+    "excerpt": "Trong Kho truyện Tobirift, chọn “Lọc theo thể loại” để xem nhóm truyện bạn muốn. Có thể kết hợp với ô tìm theo tên và bộ lọc trạng thái.",
     "slug": "bai-viet-tim-truyen-theo-the-loai",
     "href": "/bai-viet/bai-viet.html?bai=tim-truyen-theo-the-loai",
     "body": [
-      "<p>Hai công cụ trong kho truyện Tobirift là ô “Tìm theo tên” và bộ lọc “Lọc theo trạng thái”. Trang không có bộ lọc thể loại, nên hãy đọc nhãn ngay dưới tên trên từng thẻ truyện. Dòng bên dưới phần tóm tắt cho biết truyện có bao nhiêu tập và chương để đọc.</p>",
+      "<p>Trong Kho truyện Tobirift, dùng “Lọc theo thể loại” để thu gọn danh sách. Nhãn dưới tên trên từng thẻ giúp bạn kiểm tra thể loại của truyện. Dòng bên dưới phần tóm tắt cho biết truyện có bao nhiêu tập và chương để đọc.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa kho truyện Tobirift với ô Tìm theo tên, bộ lọc Lọc theo trạng thái và thẻ Tàn Chung Vấn Đạo có nhãn Tiên hiệp dưới tên, làm nổi bật vị trí nhãn thể loại\"><figcaption>Nhãn thể loại nằm ngay dưới tên truyện.</figcaption></figure>",
       "<h2>Vì sao hai cách tìm khác?</h2>",
-      "<p>Ô tìm chỉ so chữ bạn gõ với tên truyện, còn bộ lọc chỉ xét trạng thái phát hành. Thể loại hiện thành nhãn trên thẻ và được gom trong danh sách bên dưới, nên đó là hai chỗ để dò khi chưa biết tên. Khi nhiều truyện có cùng nhãn, số chương có nội dung cho biết bạn có bao nhiêu để đọc.</p>",
+      "<p>Ô “Tìm theo tên” tìm trong tên truyện; “Lọc theo trạng thái” xét tình trạng phát hành; “Lọc theo thể loại” lọc theo nhãn. Khi dùng cùng lúc, một truyện chỉ xuất hiện nếu khớp cả ba lựa chọn. Khi nhiều truyện có cùng nhãn, số chương có nội dung cho biết bạn có bao nhiêu để đọc.</p>",
       "<h2>Dùng ô tìm và bộ lọc</h2>",
       "<ul><li>Nếu muốn xem đủ danh sách, chọn “Tất cả trạng thái”.</li><li>Nếu muốn xem truyện đang chờ chương, chọn “Sắp có chương”.</li><li>Nếu muốn theo truyện còn ra chương, chọn “Đang ra”.</li><li>Nếu muốn đọc truyện đã kết thúc, chọn “Hoàn thành”.</li></ul>",
       "<p>Ô “Tìm theo tên” cập nhật danh sách ngay khi bạn gõ một phần tên truyện. Ô này chỉ tìm trong tên, bỏ qua nhãn thể loại và phần tóm tắt. Gõ “tiên hiệp” sẽ không ra truyện nào nếu cụm đó không xuất hiện trong tên truyện.</p>",
       `<p>“Lọc theo trạng thái” chỉ xét trạng thái của truyện và có bốn lựa chọn bên dưới. Hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện “Đang ra” và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện “Hoàn thành”; bộ lọc giúp tách hai nhóm khi giữ nguyên từ khóa.</p>`,
       "<h2>Tìm nhãn thể loại</h2>",
-      "<p>Để xem đủ các thẻ, hãy xóa từ khóa trong ô tìm và chọn “Tất cả trạng thái”. Khi lướt danh sách, nhìn ngay dưới tên trên mỗi thẻ để tìm nhãn bạn muốn. Nếu đang tìm truyện tiên hiệp, hãy dò nhãn “Tiên hiệp” ở vị trí đó.</p>",
-      "<p>Một lỗi là gõ nhãn “tiên hiệp” vào ô “Tìm theo tên” khi chưa biết tên truyện. Bạn sẽ bỏ sót các truyện có nhãn đó mà tên không chứa cụm từ này. Khi tìm theo thể loại, hãy xóa từ khóa và dò nhãn dưới tên trên thẻ.</p>",
+      "<p>Mở “Lọc theo thể loại” rồi chọn “Tiên hiệp” hoặc thể loại bạn muốn. Để xem đủ các truyện trong nhóm đó, xóa từ khóa và chọn “Tất cả trạng thái”. Muốn gỡ bộ lọc này, chọn “Tất cả thể loại”.</p>",
+      "<p>Một lỗi là gõ nhãn “tiên hiệp” vào ô “Tìm theo tên” khi chưa biết tên truyện. Bạn sẽ bỏ sót các truyện có nhãn đó mà tên không chứa cụm từ này. Khi chỉ muốn tìm theo thể loại, hãy xóa từ khóa và chọn thể loại trong bộ lọc.</p>",
       "<h2>Đọc dòng thông tin trên thẻ</h2>",
       `<aside class="callout"><p>Khi cần biết độ dài của truyện, nhìn dưới phần tóm tắt để đọc dòng “N tập · M chương có nội dung · Cập nhật khung: DD/MM/YYYY”. Thẻ Tàn Chung Vấn Đạo ghi ${STORY_OVERVIEW.volumesByStory['tien-hiep-huyen-huyen']} tập với ${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']} chương có nội dung.</p></aside>`,
-      `<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có ${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']} và ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương. Khi đã chọn được truyện, bấm “Xem chi tiết” trên thẻ để mở trang riêng của truyện.</p>`,
+      `<p>Nếu có nhiều truyện cùng thể loại, hãy so số chương có nội dung để chọn độ dài phù hợp. Chẳng hạn, hai truyện Chuyển sinh có ${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']} và ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương. Khi đã chọn được truyện, bấm vào thẻ để mở trang riêng của truyện.</p>`,
       "<h2>Tra truyện theo thể loại</h2>",
       `<ul>${STORY_OVERVIEW.storiesByGenre.flatMap(({ genre, stories }) =>
         stories.map(({ title, href, volumes, chapters }) =>
@@ -1488,7 +1488,7 @@ export const ARTICLES_DEC_02 = [
       ).join('')}</ul>`,
       `<p>Kho có ${STORY_OVERVIEW.storyCount} truyện thuộc ${STORY_OVERVIEW.genreCount} thể loại, với tổng cộng ${STORY_OVERVIEW.chapterTotal} chương có nội dung. Nếu đã biết thể loại mình muốn đọc, hãy dò tên thể loại ở đầu mỗi dòng trong danh sách trên. Rồi bấm vào tên truyện để mở trang chi tiết.</p>`,
       "<h2>Mở kho truyện</h2>",
-      "<p>Khi muốn tìm một truyện tiên hiệp, mở <a href=\"/truyen/\">kho truyện Tobirift</a> và dò nhãn “Tiên hiệp” ngay dưới tên trên từng thẻ. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">Giới thiệu các truyện trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
+      "<p>Khi muốn tìm một truyện tiên hiệp, mở <a href=\"/truyen/\">kho truyện Tobirift</a> và chọn “Tiên hiệp” trong “Lọc theo thể loại”, hoặc mở thẳng <a href=\"/truyen/?the-loai=Ti%C3%AAn+hi%E1%BB%87p\">danh sách truyện Tiên hiệp</a>. Nếu muốn đọc tóm tắt trước khi chọn, xem bài <a href=\"/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift\">Giới thiệu các truyện trên Tobirift</a>. Khi đã chọn được truyện, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a> để biết cách mở và chỉnh trang đọc.</p>"
     ]
   },
   {
