@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/dem-sao.css">
-  <script type="module" src="/src/pages/dem-sao.js"></script>
+  <link rel="stylesheet" href="/assets/styles/dem-sao.css?v=21e9578858f0">
+  <script type="module" src="/src/pages/dem-sao.js?v=6da931de4db0"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page dem-sao-page" data-reveal>
     <section class="game dem-sao-game" aria-labelledby="game-title" data-game-id="dem-sao" data-same-category="co-caro dem-nhanh dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -71,56 +71,62 @@
           <li aria-current="page">Đếm sao</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Đếm sao</h1>
-      </div>
       <div class="game-meta">
         <span>Trí tuệ</span>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div class="hud dem-sao-hud" role="group" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Vòng</span><output id="round" aria-live="off">1/10</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-      </div>
-      <div class="play-area dem-sao-area" id="play-area" data-phase="ready">
-        <div class="dem-sao-sky" id="star-field" aria-hidden="true"></div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status">Sẵn sàng đếm sao?</p>
-            <p class="overlay-sub" id="game-summary">Bạn có 3 giây để đếm sao ở vòng đầu tiên.</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="dem-sao-deck" id="star-deck">
+        <div class="dem-sao-identity">
+          <div class="game-heading">
+            <h1 id="game-title">Đếm sao</h1>
+          </div>
+          <p class="game-hint" id="game-hint">Nhớ số sao trước khi chúng biến mất. Đúng +10, lệch 1 sao +5.</p>
+        </div>
+        <div class="hud dem-sao-hud" role="group" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Vòng</span><output id="round" aria-live="off">1/10</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+        </div>
+        <p id="round-status" role="status" tabindex="-1">Đang chờ bắt đầu.</p>
+        <div class="play-area dem-sao-area" id="play-area" data-phase="ready">
+          <div class="dem-sao-sky" id="star-field" aria-hidden="true"></div>
+          <div class="dem-sao-answer-panel" id="answer-panel" hidden>
+            <fieldset class="dem-sao-choices" id="choices" aria-label="Chọn số sao (phím 1–4)" disabled>
+              <legend class="sr-only">Chọn số sao (phím 1–4)</legend>
+              <button class="button" type="button" aria-keyshortcuts="1">–</button>
+              <button class="button" type="button" aria-keyshortcuts="2">–</button>
+              <button class="button" type="button" aria-keyshortcuts="3">–</button>
+              <button class="button" type="button" aria-keyshortcuts="4">–</button>
+            </fieldset>
+            <form id="guess-form">
+              <fieldset class="dem-sao-guess" id="guess-controls" disabled>
+                <legend class="sr-only">Hoặc nhập số sao</legend>
+                <label for="guess">Nhập số sao</label>
+                <input id="guess" type="number" inputmode="numeric" min="0" step="1" required>
+                <button class="button" type="submit">Gửi</button>
+              </fieldset>
+            </form>
+          </div>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <p id="game-status">Sẵn sàng đếm sao?</p>
+              <p class="overlay-sub" id="game-summary">Bạn có 3 giây để đếm sao ở vòng đầu tiên.</p>
+              <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
+        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">Đếm sao trước khi chúng biến mất. Đúng được 10 điểm, lệch 1 được 5 điểm. Qua mỗi vòng, sao nhiều hơn và biến mất nhanh hơn.</p>
-      <p id="round-status" role="status" tabindex="-1">Đang chờ bắt đầu.</p>
-      <fieldset class="dem-sao-choices" id="choices" aria-label="Chọn số sao (phím 1–4)" disabled>
-        <legend class="sr-only">Chọn số sao (phím 1–4)</legend>
-        <button class="button" type="button" aria-keyshortcuts="1">–</button>
-        <button class="button" type="button" aria-keyshortcuts="2">–</button>
-        <button class="button" type="button" aria-keyshortcuts="3">–</button>
-        <button class="button" type="button" aria-keyshortcuts="4">–</button>
-      </fieldset>
-      <form id="guess-form">
-        <fieldset class="dem-sao-guess" id="guess-controls" disabled>
-          <legend class="sr-only">Hoặc nhập số sao</legend>
-          <label for="guess">Hoặc nhập số sao</label>
-          <input id="guess" type="number" inputmode="numeric" min="0" step="1" required>
-          <button class="button" type="submit">Gửi</button>
-        </fieldset>
-      </form>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

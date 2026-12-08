@@ -16,6 +16,9 @@ const BEEPS = {
   roundEnd: [650, 480, .1],
 };
 
+const game = document.querySelector('.dem-sao-game');
+const deck = document.querySelector('#star-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const starField = document.querySelector('#star-field');
 const overlay = document.querySelector('#game-overlay');
@@ -26,6 +29,7 @@ const status = document.querySelector('#round-status');
 const scoreOutput = document.querySelector('#score');
 const roundOutput = document.querySelector('#round');
 const bestOutput = document.querySelector('#best');
+const answerPanel = document.querySelector('#answer-panel');
 const choices = document.querySelector('#choices');
 const answerButtons = [...choices.querySelectorAll('button')];
 const guessForm = document.querySelector('#guess-form');
@@ -110,7 +114,21 @@ function showAnswers() {
   playArea.dataset.phase = 'guessing';
   choices.disabled = false;
   guessControls.disabled = false;
-  status.textContent = 'Có bao nhiêu ngôi sao? Chọn bằng phím 1–4 hoặc nhập số sao.';
+  answerPanel.hidden = false;
+  status.textContent = 'Có bao nhiêu sao? Chọn hoặc nhấn 1–4.';
+}
+
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
 }
 
 function beginRound() {
@@ -119,13 +137,15 @@ function beginRound() {
   roundOutput.value = `${round}/${ROUND_COUNT}`;
   for (const button of answerButtons) button.textContent = '–';
   guessForm.reset();
+  answerPanel.hidden = true;
 
   drawStars();
   playArea.dataset.phase = 'watching';
   overlay.hidden = true;
-  status.textContent = 'Đang hiện sao. Hãy đếm nhanh!';
+  status.textContent = 'Đang hiện sao. Đếm nhanh!';
   status.focus({ preventScroll: true });
-  playArea.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  // Restore the whole deck before the short flash starts.
+  showPlayDeck();
   window.setTimeout(showAnswers, FIRST_VIEW_MS - (round - 1) * VIEW_STEP_MS);
 }
 
@@ -137,7 +157,7 @@ function finishGame() {
     localStorage.setItem(STORAGE_KEY, String(best));
   } catch {}
   gameStatus.textContent = 'Hết 10 vòng!';
-  summary.textContent = `Tổng điểm ${score} · Số vòng đúng ${correctRounds}/${ROUND_COUNT} · Kỷ lục ${best} điểm`;
+  summary.textContent = `${score} điểm · Đúng ${correctRounds}/${ROUND_COUNT} vòng`;
   start.textContent = 'Chơi lại';
 }
 
@@ -146,6 +166,7 @@ function submitGuess(guess) {
   playArea.dataset.phase = 'feedback';
   choices.disabled = true;
   guessControls.disabled = true;
+  answerPanel.hidden = true;
 
   const difference = Math.abs(guess - starCount);
   const points = difference === 0 ? 10 : difference === 1 ? 5 : 0;
@@ -168,7 +189,6 @@ function submitGuess(guess) {
   }
   overlay.hidden = false;
   start.focus({ preventScroll: true });
-  start.scrollIntoView({ block: 'nearest', behavior: 'instant' });
 }
 
 start.addEventListener('click', () => {

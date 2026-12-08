@@ -137,3 +137,114 @@
 #rope-position { font-weight: 750; }
 .keo-co-area #pull[aria-disabled="true"] { cursor: wait; }
 .keo-co-area #pull:focus-visible { outline-offset: 3px; }
+
+/* Keep the native rope scene centered; setup and tools get equal side rails. */
+.keo-co-page { padding-block-start: .5rem; }
+.keo-co-game[data-game-id] {
+  --game-inline-limit: 46rem;
+  --game-cta-width: 9rem;
+  --game-cta-height: var(--touch);
+  --tug-gap: clamp(.375rem, 1vw, .875rem);
+}
+.keo-co-game :is(.game-meta, .game-objective) { display: none; }
+.keo-co-deck { display: grid; gap: var(--tug-gap); align-items: start; }
+.keo-co-setup, .keo-co-side { display: grid; gap: var(--tug-gap); min-width: 0; }
+.keo-co-deck .keo-co-hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+.keo-co-hud .stat-chip {
+  min-width: 0;
+  min-height: 0;
+  gap: .125rem;
+  padding: .375rem .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+  align-content: center;
+}
+.keo-co-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.keo-co-hud .stat-chip > span { letter-spacing: normal; white-space: nowrap; font-size: .6875rem; }
+.keo-co-hud .stat-chip output { font-size: clamp(.875rem, 3vw, 1.25rem); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.keo-co-deck .keo-co-mode {
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: .5rem;
+  margin: 0;
+  align-items: center;
+}
+.keo-co-mode .site-select { width: 100%; min-height: var(--touch); min-width: 0; }
+.keo-co-mode p { grid-column: 1 / -1; line-height: 1.3; }
+.keo-co-deck .keo-co-area {
+  background: var(--arcade);
+  border: 1px solid var(--arcade-grid);
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+.keo-co-deck .keo-co-field { padding: .5rem .625rem 0; }
+.keo-co-deck .keo-co-feedback { grid-template-rows: repeat(2, 1.25em); gap: .125rem; padding: .375rem .375rem 0; line-height: 1.25; }
+.keo-co-deck .overlay-panel {
+  grid-template-rows: 2.625rem auto;
+  gap: .375rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.keo-co-deck .overlay-panel > [role="status"] { align-self: center; }
+.keo-co-deck .overlay-panel > [role="status"] p { font-size: .875rem; line-height: 1.25; }
+.keo-co-deck .overlay-sub:not(:empty) { margin-top: .125rem; }
+.keo-co-deck .game-overlay { gap: 0; padding: .125rem .375rem .625rem; }
+.keo-co-deck .game-overlay #pull { min-height: var(--touch); font-size: 1rem; }
+.keo-co-deck [data-game-end] .game-end-record { grid-row: 4; }
+.keo-co-deck .game-end-record { opacity: .9; }
+.keo-co-deck .game-end-links { gap: .25rem; }
+.keo-co-side .game-toolbar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+.keo-co-side .game-toolbar > :is(a, button) {
+  width: 100%;
+  min-height: var(--touch);
+  margin: 0;
+  padding-inline: .25rem;
+  text-align: center;
+}
+.keo-co-side .game-guide { margin: 0; padding: .625rem; }
+.keo-co-side .game-hint { font-size: .8125rem; line-height: 1.4; margin: 0; }
+
+@media (max-width: 39.99rem) {
+  .keo-co-page { --gutter: .75rem; }
+  .keo-co-game .game-breadcrumb [aria-current="page"] { display: none; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .keo-co-game[data-game-id] { --game-inline-limit: 73rem; --tug-rail: clamp(7.5rem, 14vw, 11.5rem); }
+  .keo-co-deck { grid-template-columns: var(--tug-rail) minmax(0, 1fr) var(--tug-rail); }
+  .keo-co-deck .keo-co-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .keo-co-hud .stat-chip:nth-child(odd) { border-inline-start: 0; }
+  .keo-co-hud .stat-chip:nth-child(n+3) { border-block-start: 1px solid var(--line); }
+  .keo-co-deck .keo-co-mode, .keo-co-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .keo-co-page { --gutter: .625rem; }
+  .keo-co-game[data-game-id] { --tug-rail: clamp(7.25rem, 17vw, 9rem); }
+  .keo-co-deck .keo-co-hud { grid-template-columns: minmax(0, 1fr); }
+  .keo-co-hud .stat-chip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .25rem;
+    padding: .25rem .3125rem;
+  }
+  .keo-co-hud .stat-chip + .stat-chip { border: 0; border-block-start: 1px solid var(--line); }
+  .keo-co-hud .stat-chip output { font-size: .875rem; }
+  .keo-co-game .game-breadcrumb { display: none; }
+  .keo-co-game .game-heading { position: absolute; clip-path: inset(50%); }
+  .keo-co-deck .keo-co-court { height: 5.75rem; }
+  .keo-co-deck .keo-co-mode, .keo-co-deck .keo-co-feedback { font-size: .8125rem; }
+  .keo-co-mode .site-select { padding-inline: .375rem; }
+  .keo-co-side .game-toolbar { gap: .25rem; }
+  .keo-co-side .game-guide { padding: .375rem; }
+  .keo-co-side .game-guide h2 { font-size: .875rem; }
+  .keo-co-side .game-hint { font-size: .75rem; }
+}
