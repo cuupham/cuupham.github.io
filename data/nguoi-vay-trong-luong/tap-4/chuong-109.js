@@ -17,7 +17,7 @@ export const CHUONG = {
       "Kha uống từng ngụm nhỏ bằng tay phải, dừng khi cơn ho kéo tới. Cậu nhìn lịch trực Miên để lại, thấy buổi chiều mai vẫn có khoảng trống nếu ca dây kéo dài. Sự không chắc ấy làm cậu bực, nhưng nó thành thật hơn một lời hứa cô sẽ luôn ở cạnh bất kể công việc của tổ.",
       "Miên nhận phong bì thư Sen từ tay Kha, kiểm tra địa chỉ trước mặt cậu rồi cất vào túi ngoài cùng danh mục thư gửi. Cô không mở thư, không thêm lời nhắn thay cậu. Kha nhìn phong bì rời phòng, thấy tin thương tích cuối cùng cũng đi bằng đường rõ ràng, không bị giữ lại để chờ một ngày đẹp hơn.",
       "“Đêm nay chỉ đo hơi thở,” Thoa nói. Bà đặt nước trong tầm tay phải của Kha, tránh để cậu với qua người bằng tay trái run. Cậu muốn hỏi lịch Bến Cao, nhưng cơn ho cắt câu. Bà ghi giờ ho, không ghi cậu thiếu kiên nhẫn. Cơ thể đang đặt lịch của nó lên trên lịch khảo sát.",
-      "Thoa hạ đèn, để nước và khăn sạch trong tầm tay phải của Kha. Bà nhắc cậu gọi nếu tức ngực tăng, rồi ngồi ngoài tầm che ánh sáng. Kha nghe tiếng cáp đều dần, không cố đếm nó thành nhịp thở của mình. Đêm đầu sau tai nạn bắt đầu bằng việc không phải chứng minh điều gì.",
+      "Thoa hạ đèn rồi ngồi ngoài tầm che ánh sáng. Kha nghe tiếng cáp đều dần, không cố đếm nó thành nhịp thở của mình. Đêm đầu sau tai nạn bắt đầu bằng việc không phải chứng minh điều gì.",
       "Đêm, cậu tỉnh vì tiếng cáp, tưởng tiếng hít thở của mình. Thoa kéo ghế ngồi trong tầm mắt, không hứa sáng mai sẽ khỏi. Kha nhìn ánh đèn trên tường gỗ. Cậu vẫn trong chuyến khảo sát, nhưng từ giường này điều cần đo trước hết là khoảng nghỉ giữa hai hơi của chính mình."
   ]
 };

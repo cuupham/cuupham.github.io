@@ -16,9 +16,9 @@ export const CHUONG = {
     "“Đoàn nhận việc của đoàn. Việc quê vẫn có người giữ ở quê.” Bà Sầm nói, rồi đóng tập danh sách.",
     "Kha gửi về một lá thư ngắn hơn thường lệ. Cậu kể sắp xuống vùng mây, sẽ làm việc cân mẫu, không hứa tìm được thứ cứu cả bầu trời. Cậu viết chậm, bỏ đi một câu nghe quá lớn, chỉ giữ ngày đi và việc mình thực sự sẽ làm.",
     "Trong ký ức Bách, những chuyến công tác cũng từng bắt đầu bằng một việc nhỏ. Cậu để câu chuyện ấy dành lần ngồi cùng Sen bên bếp. Lá thư vì thế ngắn, nhưng không trống; nó có một công việc, một ngày đi và một lời hẹn không vay quá sức mình. Cậu niêm thư, ghi ngày hỏi tin tiếp theo ở mặt ngoài để người nhận không phải đoán.",
-    "“Sao cậu chọn cái đã hỏng?” Kha hỏi khi Miên cầm chiếc cốc men sứt mua để dùng trên thuyền. Cô gõ mép cốc, bảo nó rẻ và vẫn giữ nước.",
-    "“Sứt mà giữ được nước thì dùng được. Đừng bắt nó làm cốc mới.” Miên rót trà, xoay vết sứt ra xa miệng mình.",
-    "Họ đem cốc về, uống mừng bằng trà loãng. Vị trà nhạt đến mức Kha phải uống thêm ngụm nữa mới chắc mình đã nếm được gì. Miên cười, không gọi đó là tiệc, cũng không để sự giản dị làm mất ý nghĩa của buổi tối.",
+    "“Sao mày chọn cái đã hỏng?” Kha hỏi khi Miên cầm chiếc cốc men sứt mua để dùng trên thuyền. Cô gõ mép cốc, bảo nó rẻ và vẫn giữ nước.",
+    "“Sứt mà giữ được nước thì dùng được. Đừng bắt nó làm cốc mới.” Miên ôm chiếc cốc trong hai tay.",
+    "Họ đem cốc về; Miên rót trà, xoay vết sứt ra xa miệng mình, rồi hai người uống mừng bằng trà loãng. Vị trà nhạt đến mức Kha phải uống thêm ngụm nữa mới chắc mình đã nếm được gì. Miên cười, không gọi đó là tiệc, cũng không để sự giản dị làm mất ý nghĩa của buổi tối.",
     "Ngoài cửa, mây chảy qua sàn treo; lần đầu sau nhiều ngày, Kha nhìn nó mà không đếm ngược. Chiếc cốc sứt vẫn giữ trà trên bàn, còn lịch kiểm sau gió lớn vẫn nằm rõ trong hồ sơ Cẩn giữ."
   ]
 };
