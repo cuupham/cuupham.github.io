@@ -15,10 +15,10 @@ export const CHUONG = {
   "“Lệ ký tắt giúp chị để khỏi đợi được không?” Rêu hỏi ngoài hành lang, cầm giấy yêu cầu làm rõ dung lượng phần nhận của xưởng. Người xét chưa duyệt cấu hình; chị sẽ bổ sung rồi mới được xem tiếp. Lệ thấy mong muốn ấy dễ hiểu đến mức khó nói không.",
   "“Chứng nhận của tôi không bao gồm cấu hình xưởng của chị,” Lệ đáp, chỉ phạm vi trên giấy và tên người đang phụ trách. Cô giúp Rêu tìm mục tài liệu công khai, không đoán kết quả của một nguồn chưa kiểm. Rêu cất giấy, bảo thế ít nhất biết mình đang thiếu gì.",
   "“Tôi chỉ đồng ý số nhỏ trong điều kiện đã thuận,” Tầm đọc thành tiếng trước khi gửi thư trả lời cha. “Phần còn lại giao người khác hoặc dời ngày.” Cha cậu đã chấp nhận mẫu và cách tính giờ, nhưng hỏi tăng lô gấp đôi cho kịp tàu. Cậu không phải giận cha mới giữ giới hạn.",
-  "Cậu không phải giận cha mới giữ giới hạn. Mẫu nhãn kiếm được một khoản nhỏ, không bù khoản tiểu sử sai danh phận từng mất, cũng không chứng tỏ chân đã đủ sức về xưởng đứng cả buổi.",
+  "Giới hạn ấy được viết bằng giọng bình tĩnh, không cần biến thành một cuộc cãi vã. Mẫu nhãn kiếm được một khoản nhỏ, không bù khoản tiểu sử sai danh phận từng mất, cũng không chứng tỏ chân đã đủ sức về xưởng đứng cả buổi.",
   "Lệ nhận giấy báo gói dây đã qua quầy nhận ở Xóm Rạn, chưa có lời mẹ thử. Cô không gửi thư hỏi dồn trong ngày. Ngạn về ca với tin khoản trả góp đã được ghi nhận, số dư vẫn còn. Họ đặt những giấy nhỏ lên những ngăn khác nhau, rồi dọn bàn ăn.",
   "Lệ thấy cách giữ niềm vui lúc này giống cách giữ số liệu: không để một dấu tốt lan sang những ô chưa biết chỉ vì chúng nằm cạnh nhau.",
   "“Ngày mai vẫn cần người đọc ở bến thật,” Lệ tự nhắc trước giờ nghỉ, sau khi đọc lại cảnh báo chữ lớn đã sửa. Từ cửa phòng, chữ không còn tách khỏi điều kiện ẩm. Cô ghi nơi cần hỏi phản hồi rồi đóng sổ; một lần kiểm ở hành lang chưa phải mọi lần.",
-  "Cô ghi nơi cần hỏi phản hồi rồi đóng sổ. Con dấu trong ngăn không phát sáng. Ngoài sân, người trực đang lau chỗ nước đọng và đặt rào, làm phần an toàn mà không dòng hướng dẫn nào được lấy công thay."
+  "Trong sổ, ô phản hồi ở bến thật vẫn để trống cho lần đọc sau. Con dấu trong ngăn không phát sáng. Ngoài sân, người trực đang lau chỗ nước đọng và đặt rào, làm phần an toàn mà không dòng hướng dẫn nào được lấy công thay."
 ]
 };

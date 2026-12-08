@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-07",
   "noiDung": [
   "“Dùng tỷ lệ hao của chuyến trước để chốt nhanh được không?” bên gửi đề nghị trong tin chuyến lặp từ Bến Kính. Phiếu có đủ mốc giờ, nhưng một bình sau chờ không còn lượng tối thiểu cho lịch đã nhận. Lệ nhìn hai số thời gian, viết câu hỏi về vỏ và nơi để hàng, rồi chuyển đúng đầu mối.",
-  "Lệ nhìn hai số thời gian, viết câu hỏi về vỏ và nơi để hàng, rồi chuyển đúng đầu mối. Cô đang chờ xét một phương pháp, không vì vậy được ký lượng nhận của bình nằm ở bến mình chưa tới.",
+  "Cô đang chờ xét một phương pháp, không vì vậy được ký lượng nhận của bình nằm ở bến mình chưa tới.",
   "Liên cho biết tổ địa phương đã giữ bình ấy ngoài đường cấp, dùng phần đạt cho bếp theo lịch giảm. Phòng khám vẫn thiếu một số lượt sưởi, tuyến băng còn có đoạn rào. Chuyến hàng trước không vô ích, chuyến này cũng chưa thành thất bại toàn bộ. Bình yêu cầu bản đo hiện tại và kiểm độc lập tại chỗ, giữ riêng phần tiền không tranh.",
   "Lệ chép thông báo theo trạng thái thật, bỏ câu cô vừa định thêm rằng chuẩn mới đã cứu cả tuyến. Chuẩn chỉ hữu ích nếu còn cho phép nói chưa đủ.",
   "“Hai nguồn cùng biểu mẫu, khác dụng cụ và khoảng sai số, tác giả có xác nhận thay cả hai không?” Nghi hỏi bằng một tình huống không có tên bến. Lệ đáp phải xét khả năng phân biệt mức cần dùng, thẩm quyền người đo và cấu hình địa phương. Biểu mẫu giống nhau chưa làm số tương đương.",
