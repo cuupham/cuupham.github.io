@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/thap-ha-noi.css">
-  <script type="module" src="/src/pages/thap-ha-noi.js?v=bae6fc854127"></script>
+  <link rel="stylesheet" href="/assets/styles/thap-ha-noi.css?v=9e7b500b0040">
+  <script type="module" src="/src/pages/thap-ha-noi.js?v=e11d9fb12048"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page thap-ha-noi-page" data-reveal>
     <section class="game thap-ha-noi-game" aria-labelledby="game-title" tabindex="-1" data-game-id="thap-ha-noi" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -71,21 +71,21 @@
           <li aria-current="page">Tháp Hà Nội</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Tháp Hà Nội</h1>
-      </div>
       <div class="game-meta">
         <span>Trí tuệ</span>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">1000</output></p>
-        <p class="stat-chip"><span>Số nước đi</span><output id="moves">0</output></p>
-        <p class="stat-chip"><span>Thời gian</span><output id="elapsed-time" role="timer">0:00</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">Chưa có</output></p>
-      </div>
-      <div class="play-area">
+      <div class="play-area thap-ha-noi-deck" data-phase="ready">
+        <div class="game-heading">
+          <h1 id="game-title">Tháp Hà Nội</h1>
+        </div>
+        <div role="group" class="hud thap-ha-noi-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score">1000</output></p>
+          <p class="stat-chip"><span>Nước đi</span><output id="moves">0</output></p>
+          <p class="stat-chip"><span>Thời gian</span><output id="elapsed-time" role="timer">0:00</output></p>
+          <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">Chưa có</output></p>
+        </div>
         <div class="thap-ha-noi-board" id="hanoi-board" role="group" aria-label="Ba cọc của Tháp Hà Nội" aria-describedby="game-hint" inert>
           <button class="thap-ha-noi-peg" type="button" aria-pressed="false">
             <span class="thap-ha-noi-stack" aria-hidden="true"></span>
@@ -104,28 +104,28 @@
         <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
           <div class="overlay-panel">
             <p id="game-status" role="status">Sẵn sàng chuyển đĩa?</p>
-            <p class="overlay-sub" id="game-summary">Bạn có 1.000 điểm khi bắt đầu và mất 10 điểm cho mỗi nước vượt quá 15.</p>
+            <p class="overlay-sub" id="game-summary">Chuyển 4 đĩa từ trái sang phải. Mỗi nước vượt 15 trừ 10 điểm.</p>
             <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
             <p class="game-end-record" hidden></p>
             <div class="game-end-links" hidden>
               <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
             </div>
           </div>
         </div>
+        <div class="thap-ha-noi-side">
+          <div class="game-actions" role="group" aria-label="Gợi ý và hoàn tác">
+            <button class="button" id="hint" type="button" aria-label="Gợi ý, còn 3 lượt mới" disabled>Gợi ý (3)</button>
+            <button class="button" id="undo" type="button" disabled>Hoàn tác</button>
+          </div>
+          <p class="thap-ha-noi-feedback" id="round-status" role="status"></p>
+          <p class="game-hint" id="game-hint">Chọn hai cọc hoặc kéo đĩa trên cùng. Đĩa lớn không đè đĩa nhỏ. Xem lại gợi ý miễn phí.</p>
+        </div>
+        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          <button id="restart" type="button" hidden>Chơi lại</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="restart">Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">Chuyển 4 đĩa từ trái sang phải (ít nhất 15 nước). Chọn cọc nguồn rồi cọc đích hoặc kéo đĩa trên cùng. Không đặt đĩa lớn lên đĩa nhỏ. Gợi ý tính theo thế đĩa; xem lại miễn phí. Số trong ngoặc là lượt còn lại.</p>
-      <div class="game-actions">
-        <button class="button" id="hint" type="button" aria-label="Gợi ý, còn 3 lượt mới" disabled>Gợi ý (3)</button>
-        <button class="button" id="undo" type="button" disabled>Hoàn tác</button>
-        <button class="button" id="restart" type="button" hidden>Chơi lại</button>
-      </div>
-      <p class="thap-ha-noi-feedback" id="round-status" role="status"></p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
