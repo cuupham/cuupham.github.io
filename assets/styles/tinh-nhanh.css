@@ -1,17 +1,145 @@
-.tinh-nhanh .hud {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding: var(--space-1);
+.math-page { padding-block-start: .5rem; }
+
+.tinh-nhanh[data-game-id] {
+  --game-inline-limit: 38rem;
+  --game-cta-height: var(--touch);
+  --math-key-height: var(--touch);
+  --math-gap: clamp(.375rem, 1vw, .875rem);
 }
+
+.tinh-nhanh :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.tinh-nhanh .game-heading { justify-content: center; }
+.math-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--math-gap);
+  margin-inline: auto;
+}
+
+.math-deck .tinh-nhanh-play {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+.math-deck .hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+.math-deck .hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+.math-deck .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.math-deck .stat-chip > span { font-size: .75rem; letter-spacing: normal; }
+.math-deck .stat-chip output {
+  font-size: clamp(1rem, 3.65vw, 1.5rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.math-side { grid-area: tools; min-width: 0; }
+.math-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.math-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+.math-side .game-guide {
+  margin: .5rem 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.math-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.math-side .game-hint { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.3; }
+
+.tinh-nhanh-board {
+  display: grid;
+  gap: var(--math-gap);
+  align-items: start;
+  padding: clamp(.625rem, 2vw, 1.25rem);
+}
+.math-prompt {
+  display: grid;
+  gap: .375rem;
+  min-width: 0;
+}
+.math-prompt .tinh-nhanh-question { font-size: clamp(2.25rem, 6vw, 3.625rem); }
+.math-prompt .tinh-nhanh-entry { gap: .375rem; }
+.math-prompt .tinh-nhanh-entry input { width: 100%; min-width: 0; }
+.math-prompt .tinh-nhanh-entry input:focus-visible { outline-offset: -2px; }
+.math-prompt .tinh-nhanh-feedback { min-height: 2.5em; font-size: .875rem; line-height: 1.25; }
+
+.math-deck .tinh-nhanh-pad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  grid-auto-rows: minmax(var(--math-key-height), 1fr);
+  gap: .375rem;
+}
+.math-deck .tinh-nhanh-pad > button { min-width: 0; min-height: var(--math-key-height); padding: .125rem; margin: 0; }
+.math-deck .game-end-record { display: none; }
+.math-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.math-deck .overlay-panel { padding: .75rem; gap: .375rem; }
+.math-deck .game-end-links { gap: .25rem; }
+.math-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .math-page { --gutter: .75rem; }
+  .math-deck .stat-chip > span { font-size: .6875rem; }
+}
+@media (min-width: 59rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .math-page { padding-block-start: 1.25rem; }
+  .tinh-nhanh[data-game-id] {
+    --game-inline-limit: 70rem;
+    --math-rail: clamp(6rem, 14vw, 10rem);
+    --math-field: 47rem;
+    --math-key-height: 3.25rem;
+  }
+  .math-deck {
+    grid-template: "stats board tools" auto / var(--math-rail) minmax(0, 1fr) var(--math-rail);
+    width: min(100%, calc(var(--math-field) + 2 * (var(--math-rail) + var(--math-gap))));
+  }
+  .math-deck .hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .math-deck .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .math-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .tinh-nhanh-board { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.5rem, 1.25vw, 1.25rem); }
+}
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .math-page { --gutter: .625rem; padding-block-start: .5rem; }
+  .tinh-nhanh[data-game-id] {
+    --math-rail: clamp(5.75rem, 14vw, 8rem);
+    --math-field: clamp(26rem, 68vw, 35rem);
+    --math-key-height: var(--touch);
+  }
+  .tinh-nhanh .game-heading { position: absolute; clip-path: inset(50%); }
+  .math-deck .stat-chip > span { font-size: .6875rem; }
+  .math-deck .stat-chip output { font-size: 1rem; }
+  .math-side .game-toolbar { gap: .25rem; }
+  .math-side .game-hint { font-size: .8125rem; }
+  .tinh-nhanh-board { padding: .625rem; }
+  .math-prompt .tinh-nhanh-question { font-size: clamp(1.875rem, 4.8vw, 2.625rem); }
+}
+.tinh-nhanh[data-game-id]:fullscreen { padding-block: .5rem; }
 
 .tinh-nhanh-play {
   border: 1px solid var(--line);
   background: var(--surface);
-}
-
-.tinh-nhanh-board {
-  display: grid;
-  gap: var(--space-2);
-  padding: clamp(var(--space-2), 4vw, var(--space-3));
 }
 
 .tinh-nhanh-board[inert] {
