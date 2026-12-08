@@ -18,7 +18,7 @@ export const CHUONG = {
       "“Cậu có muốn đổi vị trí vật cho dễ cảm hơn không?” Bồng hỏi. Kha đáp muốn, nhưng mỗi thay đổi phải đo lại, buổi kiểm không phải lúc âm thầm xoay bàn quen để tự tin.",
       "“Cân lại vật nguồn trước khi ra cổng, để Lân biết nó không đổi nhãn giữa các buổi,” người phụ nói. Kha đợi kết quả trên ghế, trả công chép theo quy định lớp. Vật đúng một phần tư cân không làm tờ giấy kiểm thành thừa; ngày buồn ngủ nhất người ta vẫn cần số ấy đứng độc lập với trí nhớ.",
       "Kha giữ trang lịch kiểm trong túi, dừng ở ghế tránh gió cho vai hết mỏi mới đi tiếp.",
-      "Miên đi chậm cùng nhịp qua đoạn gió, không hỏi thêm về sáu thước khi cậu còn phải giữ hơi. Niềm vui của buổi tập không cần chen trước quãng đường về.",
+      "Kha đi chậm qua đoạn gió, giữ hơi đều thay vì nghĩ thêm về sáu thước. Niềm vui của buổi tập không cần chen trước quãng đường về.",
       "Về nhà cân, Kha nhận tin Sen đã tới Bãi Vành, mang công thức men cho bà nuôi chim và kiểm neo theo ca được giao lại. Cậu đọc xong, chép lịch kiểm vào sổ nhà riêng rồi cất. Ngoài sân, Nhót đang chờ thư vợ, Xoan tính tiền tuần mới, Miên chưa về ca. Không việc nào được sáu thước hôm nay tự giải quyết. Cậu ăn nốt phần canh giữ nóng, để niềm vui vừa đủ ngồi cùng những việc còn thiếu thay vì đẩy chúng ra ngoài vòng sáng của một kỹ năng mới học."
   ]
 };
