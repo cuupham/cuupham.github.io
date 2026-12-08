@@ -280,6 +280,18 @@ async function checkSitemap() {
   return STORIES.length;
 }
 
+function checkErrorPageIndexing() {
+  const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
+  const sitemapPaths = Array.from(sitemap.matchAll(/<loc>([^<]*)<\/loc>/g),
+    ([, url]) => new URL(decodeEntities(url.trim())).pathname);
+  assert(!sitemapPaths.includes('/404.html'), '404.html must not be listed in the sitemap');
+
+  const errorPage = readFileSync(join(root, '404.html'), 'utf8');
+  const { attrs } = findTag(errorPage,
+    (attrs, name) => name === 'meta' && attrs.get('name') === 'robots', '404 robots meta');
+  assert(attrs.get('content')?.split(/[,\s]+/).includes('noindex'), '404.html must be noindex');
+}
+
 async function checkLegacyRedirects() {
   const { GAMES } = await import('../data/games.js');
   const { STORIES } = await import('../data/stories.js');
@@ -373,6 +385,7 @@ async function main() {
     const checked = await checkSitemap();
     console.log(`Sitemap: ${checked} story URLs present`);
   });
+  await check('404 is not indexable', checkErrorPageIndexing);
   await check('Legacy redirect stubs', async () => {
     const checked = await checkLegacyRedirects();
     console.log(`Legacy redirects: ${checked} stubs checked and no legacy URLs referenced`);
