@@ -17,6 +17,9 @@ export class WelcomeGate {
       });
     });
     this.welcome.querySelector('.welcome-skip').addEventListener('click', event => {
+      // Keep the browser’s open-in-new-tab/window shortcuts for this link.
+      if (event.defaultPrevented || event.button !== 0 ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       this.dismiss();
       this.library.querySelector('h1').focus();
