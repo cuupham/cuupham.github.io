@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#182938"/>
+      <stop offset=".57" stop-color="#355260"/>
+      <stop offset="1" stop-color="#708982"/>
+    </linearGradient>
+    <radialGradient id="weather" cx=".51" cy=".73" r=".65">
+      <stop stop-color="#abc0ac" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#799b9a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2="1" y2="0">
+      <stop stop-color="#111f2b" stop-opacity=".82"/>
+      <stop offset=".35" stop-color="#1e3543" stop-opacity="0"/>
+      <stop offset=".67" stop-color="#1e3543" stop-opacity="0"/>
+      <stop offset="1" stop-color="#111f2b" stop-opacity=".76"/>
+    </linearGradient>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#2b464f"/>
+      <stop offset="1" stop-color="#0d2432"/>
+    </linearGradient>
+    <linearGradient id="paving" x2="0" y2="1">
+      <stop stop-color="#69827e" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#91afa6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lantern" x2="0" y2="1">
+      <stop stop-color="#dbab70"/>
+      <stop offset="1" stop-color="#a16b4d"/>
+    </linearGradient>
+    <radialGradient id="lantern-glow">
+      <stop stop-color="#d39562" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#d39562" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain" width="59" height="47" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="9" r="1" fill="#edf5df"/>
+      <circle cx="27" cy="26" r=".7" fill="#edf5df"/>
+      <circle cx="51" cy="15" r=".9" fill="#122734"/>
+      <circle cx="15" cy="39" r=".8" fill="#122734"/>
+    </pattern>
+  </defs>
+
+  <!-- Low contrast in the central air space preserves the game's targets. -->
+  <path d="M0 0h960v680H0z" fill="url(#sky)"/>
+  <path d="M0 70C124 49 211 86 302 77c108-9 138-45 252-38 105 7 169 28 278 16l128-20v76c-148 40-231 31-344 19-109-11-145 22-266 19C208 144 119 127 0 152z" fill="#284050" opacity=".62"/>
+  <path d="M0 179c180-39 248 2 358-9 91-10 129-42 236-36 130 7 241 36 366-8v46c-111 35-219 20-376 18-119-2-202 33-328 19C156 198 82 197 0 219z" fill="#435f66" opacity=".29"/>
+  <path d="M0 281c112-35 224-17 310-15 126 3 184-33 326-37 138-4 196 8 324-25v53c-133 21-219 15-340 18-106 3-180 24-293 28C190 309 75 299 0 325z" fill="#86a09a" opacity=".09"/>
+  <path d="M0 0h960v680H0z" fill="url(#weather)"/>
+
+  <!-- A distant, misty tree line leads into a small tiled courtyard. -->
+  <path d="M0 385C101 367 167 312 267 325c102 13 134 50 211 40 69-9 130-54 215-59 107-7 179 54 267 62v181H0z" fill="#3c6065"/>
+  <path d="M0 411c143 10 198-46 283-46 70 0 128 36 198 35 77-2 147-34 220-31 77 4 154 39 259 21v172H0z" fill="#35565e"/>
+  <path d="M0 460h960v110H0z" fill="#416268"/>
+  <g fill="#365861">
+    <path d="M58 470c19-26 21-53 50-52 13-22 43-23 60-7 22 0 31 12 34 26 45-8 65 12 73 33z"/>
+    <path d="M681 464c10-23 25-34 52-38 8-17 29-31 50-20 16-19 47-13 58 2 28-4 49 11 55 40 16-4 37 4 46 16z"/>
+  </g>
+  <path d="M0 513h960v94H0z" fill="#304d55"/>
+  <path d="M0 503h960v15H0z" fill="#537075"/>
+  <path d="M0 504h960M0 518h960m-911 24h125m56 0h125m248 0h143m50 0h126" fill="none" stroke="#9cb2a5" stroke-width="2" opacity=".19"/>
+  <path d="M0 547h960v133H0z" fill="url(#ground)"/>
+  <path d="M0 553h960m-960 23h960m-960 38h960m-960 53h960M206 550 6 680m311-130L204 680m234-130-36 130m122-130 34 130m86-130 109 130m16-130 192 130" fill="none" stroke="url(#paving)" stroke-width="2"/>
+  <path d="M0 560c101 2 168 4 241 2m376-5c120-5 191-3 314 6M173 619c58-3 81-3 136 0m276 25c41-2 77-2 130 0M365 579c30-2 58-1 78 1" fill="none" stroke="#83a89c" stroke-width="2" opacity=".26" stroke-linecap="round"/>
+  <ellipse cx="480" cy="617" rx="252" ry="42" fill="#7aa5a2" opacity=".09"/>
+
+  <!-- Vietnamese-style eaves, rain-softened planters, and muted side lights. -->
+  <g fill="#263d49">
+    <path d="M0 101q33 27 113 23 62-3 123-30l-20 23Q149 158 55 158L0 155z"/>
+    <path d="M960 123q-78 16-128-7-33-14-53-37 9 35 50 65 48 31 131 27z"/>
+  </g>
+  <g fill="none" stroke="#658080" stroke-width="2" opacity=".36">
+    <path d="M0 117q130 45 220-12M0 129q113 39 187-5m605-25q55 52 168 37m-141-10q50 35 141 27"/>
+  </g>
+  <path d="M48 156h17v278H48zM904 161h13v267h-13z" fill="#253b43"/>
+  <path d="M49 166v247m856-246v256" stroke="#637d79" opacity=".26" stroke-width="2"/>
+  <g transform="translate(142 232)">
+    <circle r="100" fill="url(#lantern-glow)"/>
+    <path d="M0-88v56m0 62v16" stroke="#605b52" stroke-width="3"/>
+    <path d="M-15-26q15-11 30 0l5 16-2 17q-18 12-36 0l-2-17z" fill="url(#lantern)" opacity=".77"/>
+    <path d="M-9-30h18m-22 45h26M-12-19q-4 18 0 25m23-25q5 17 0 25" fill="none" stroke="#7c6658" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(815 258)" opacity=".69">
+    <circle r="89" fill="url(#lantern-glow)"/>
+    <path d="M0-108v79m0 52v17" stroke="#505250" stroke-width="3"/>
+    <path d="M-15-22q15-12 30 0l4 13-3 16q-16 11-32 0l-3-16z" fill="url(#lantern)"/>
+    <path d="M-10-26h20m-22 39h24" stroke="#67564f" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <g fill="none" stroke="#577774" stroke-width="4" stroke-linecap="round">
+    <path d="M71 542q24-109 38-232m-32 222q44-124 87-157m-87 159q-10-84-43-153m832 158q-30-117-40-208m40 208q26-111 66-153m-69 150q-11-73-79-146"/>
+  </g>
+  <g fill="#31525a" stroke="#5f827a" stroke-width="1.6">
+    <path d="M105 351q-37-42-64-18 15 36 64 18zm-6 43q-31-35-73-14 26 44 73 14zm-5 63q-36-38-73-13 21 43 73 13zm9-65q14-43 56-45-6 43-56 45zm-16 66q36-40 74-30-17 40-74 30zm40-21q26-46 65-41-17 43-65 41zm-47 64q38-38 84-24-30 40-84 24z"/>
+    <path d="M833 358q20-44 63-38-9 38-63 38zm-1 37q-43-35-66-7 20 32 66 7zm12 49q23-46 68-44-8 43-68 44zm14 41q38-36 73-19-16 36-73 19zm-16-51q-25-45-68-38 16 46 68 38zm9 53q-42-38-80-18 22 38 80 18zm46-44q12-38 43-47-2 37-43 47z"/>
+  </g>
+  <path d="M49 518h82l-10 58q-28 10-61 0zm773 0h92l-12 58q-35 11-66 0z" fill="#293e46" stroke="#5f7471" stroke-width="2"/>
+  <path d="M46 520q45 9 87 0m687 0q48 10 96 0" fill="none" stroke="#799189" stroke-width="3" opacity=".55"/>
+
+  <path d="M0 0h960v680H0z" fill="url(#edge)"/>
+  <path d="M0 0h960v680H0z" fill="url(#grain)" opacity=".12"/>
+</svg>
