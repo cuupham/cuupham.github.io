@@ -18,7 +18,7 @@ export const CHUONG = {
     "Miên đem bánh ra bằng tiền ba người góp, không lấy quỹ sao. Cô hỏi Du muốn đi dạo quãng ngắn hay ngồi tiếp. Anh chọn ngồi, kể lần cha sửa quai túi học nghề bằng chỉ xanh, đường may xấu đến mức anh từng giấu mặt trong xe.",
     "Kha nghe, nhận ra người trên phụ lục cũng tồn tại trong trí nhớ bạn với những chuyện không phải chứng cứ. Giữ chúng không xóa dòng chữ; đọc dòng chữ cũng không buộc Du phải tuyên bố mọi kỷ niệm đều giả mới được ngồi cùng họ.",
     "Du buộc lại hai nút túi giấy, kiểm tra phụ lục đã nằm đúng ngăn. Anh không nhờ Kha giữ hộ phần riêng, Kha cũng không đề nghị mang về.",
-    "Hòe hỏi Du có chấp thuận lịch mới cho buổi hôm sau không, rồi mới ghi vào sổ. Du đọc phạm vi kiểm đường chuyển công khai, gật đầu và ký phần xác nhận lịch. Phần lời giải thích của cha không nằm trong lịch ấy.",
+    "Hòe đưa lịch mới cho Du đọc trước khi ghi vào sổ. Anh dừng ở dòng giờ giấc, hỏi lại người phụ trách buổi hôm sau là ai, rồi mới ký phần xác nhận của mình.",
     "Tối, Hòe gửi lịch mới sau khi được Du chấp thuận. Buổi hôm sau chỉ kiểm đường chuyển công khai, phần lời giải thích của cha sẽ tới người phụ trách khác. Kha đưa bạn về phòng trọ gần hội, dừng nghỉ đúng quãng Thoa cho. Tại cửa, Du hỏi cậu ngày mai có mang tập mẫu phí không. Cậu nói có, một tập, những phần đã đánh dấu. Anh gật, mở túi tìm chìa. Câu hẹn nhỏ ấy ở lại với Kha trên xe về, nặng hơn một lời hứa sẽ cùng nhau làm sáng hết mọi chuyện."
   ]
 };

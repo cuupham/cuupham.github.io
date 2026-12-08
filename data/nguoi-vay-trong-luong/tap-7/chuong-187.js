@@ -18,7 +18,7 @@ export const CHUONG = {
     "“Ngồi ngoài mái sạch nhìn mưa không?” Miên rủ Kha trong buổi nghỉ thật của cô. Cậu hỏi liệu nghỉ lúc này có ích kỷ không, rồi tự thấy mình đang đòi cô xét hộ. Cô đưa chén trà, nói phần việc của em đã có giờ hỏi lại sáng mai.",
     "Kha uống, không mở tập giấy đặt dưới chân. Mưa gõ trên mái sạch, đều hơn nhịp tim cậu đang nghe trong ngực.",
     "Hòe kiểm lại bản đã gửi trước giờ hẹn, đánh dấu chỗ phiếu trả phải đối chiếu. Cô không viết trước kết quả vào cột trống.",
-    "Trước giờ hẹn, Kha tới phòng tầng thấp bằng đường xe không bụi và ngồi cạnh cửa. Hòe mang bản đã gửi cùng phiếu tiếp nhận trong bìa khô. Không ai nói trước cơ quan sẽ quyết thế nào; họ chờ tên mình được gọi theo thứ tự đã ghi.",
+    "Hòe mang bản đã gửi cùng phiếu tiếp nhận trong bìa khô, kiểm lại thứ tự giấy trước khi hai người vào phòng tầng thấp. Kha đi đường xe không bụi, không hỏi trước cơ quan sẽ quyết thế nào.",
     "Sáng hẹn, phiếu trả ghi cơ quan giám sát yêu cầu giữ nguyên các tập có số xác định trong lúc lập danh mục chuyển. Phạm vi chỉ những tập trong đơn, chưa đình toàn bộ kho, chưa nhận mọi khoản thu là sai. Kha đọc đủ giới hạn trước khi thở ra. Hòe đặt phiếu cạnh bản đã gửi, ghi giờ báo từng bến. Một cuốn sổ ở xa vẫn còn nguyên chỗ để hỏi không giống thắng một vụ án. Nhưng lần này, tới kỳ thư kế, họ biết mình có thể gọi đúng tên thứ cần được mở."
   ]
 };

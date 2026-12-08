@@ -17,8 +17,8 @@ export const CHUONG = {
     "Giấy xác nhận chỉ ghi Đồng Trường huấn luyện theo cấu hình này: hai người đã kiểm, một phần tám cân tổng, hai nhịp tim, khung hai thước và mọi điều kiện vừa dùng, y tế xét từng buổi. Đổi người, đổi đường, tăng tải hay thời gian đều cần kiểm lại.",
     "“Nó không mang một phần tư cân sáu thước tám nhịp cũ vào phép chung,” Lân nói, cũng không cho giữ neo đảo. Kha đọc cả phần giới hạn trước khi ký nhận. Tay trái còn run, phổi chưa khỏi; buổi kiểm không xóa những dòng ấy ở hồ sơ sức khỏe.",
     "Kha nhìn hai khay đã về vị trí đầu, vui vì lượt nhỏ có đầu có cuối. Cậu vẫn giữ giấy xác nhận trong ngăn huấn luyện, không đặt dưới hồ sơ liên minh như vật nặng giúp yêu cầu có thêm quyền.",
-    "“Đổi người hay tăng tải đều kiểm lại,” Lân nhắc trước khi khép biên bản. Kha đọc dòng ấy một lần nữa, để niềm vui hoàn thành hai nhịp không xóa giới hạn cấu hình vừa được chứng nhận.",
-    "Cậu đặt giấy cạnh lịch khám, tay trái vẫn run khi khép túi. Buổi kiểm không chữa phổi, cũng không cho cậu nhận việc ngoài gian tập sạch hay hứa giữ neo cho bất cứ bến nào.",
+    "“Muốn dùng ngoài buổi huấn luyện thì xin xét riêng,” Lân nhắc trước khi khép biên bản. Kha ghi lời nhắc vào lịch, không để niềm vui hoàn thành hai nhịp biến buổi kiểm thành quyền làm việc ngoài gian sạch.",
+    "Cậu khép túi bằng tay phải, ngồi chờ xe ở ghế thấp. Buổi chiều báo hội còn ở phía trước, và cậu không dùng quãng chờ ấy để nhận thêm một việc ngoài lịch.",
     "Chiều, cậu báo hội kết quả, từ chối đề nghị dùng nó làm lời hứa giữ mọi bến. Bản công khai về khoản thu đã đi, cơ quan giám sát xác nhận nhận yêu cầu sổ bù trừ; việc xét cha Du còn ở bước chuẩn bị tài liệu độc lập. Du nhắn đã có thể nhận thư thường trở lại. Kha viết cho anh chuyện hai khay nhỏ, kể cả buổi dừng trước, rồi hỏi có muốn ăn cùng nếu đường qua. Cậu cất giấy phép, về bữa cơm Miên đã hẹn. Ngoài hiên, xe thư cuối đã rời bến. Cậu đặt lịch ngày mai cạnh chén nước, nhìn phần công đã nhận rồi khép sổ khi Miên gọi thêm cơm."
 
   ]
