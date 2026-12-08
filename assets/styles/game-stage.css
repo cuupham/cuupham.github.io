@@ -1,0 +1,88 @@
+/* Opt-in play deck. Keep live DOM, focus order and one copy of every stat.
+   The equal side tracks center the actual play surface, not just the wrapper. */
+.game[data-game-shell="center"] {
+  --game-inline-limit: var(--game-stage-compact, 42rem);
+}
+
+.game-stage {
+  display: grid;
+  grid-template:
+    "identity identity" auto
+    "primary secondary" auto
+    "play play" auto
+    "guide guide" auto / minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-1);
+}
+
+.game-stage > [data-stage-slot] { min-inline-size: 0; }
+.game-stage > [data-stage-slot="identity"] { grid-area: identity; }
+.game-stage > [data-stage-slot="primary"] { grid-area: primary; }
+.game-stage > [data-stage-slot="secondary"] { grid-area: secondary; }
+.game-stage > [data-stage-slot="play"] { grid-area: play; }
+.game-stage > [data-stage-slot="guide"] {
+  grid-area: guide;
+  display: grid;
+  gap: var(--space-1);
+}
+.game-stage .game-heading,
+.game-stage .game-meta,
+.game-stage .game-toolbar,
+.game-stage .game-guide { margin: 0; }
+.game-stage .game-meta { margin-top: .25rem; }
+.game-stage .game-meta [data-game-record] { display: none; }
+.game-stage .game-objective {
+  margin-block: .375rem 0;
+  font-size: var(--font-sm);
+}
+.game-stage .game-toolbar { gap: .375rem; }
+.game-stage .game-toolbar > :is(button, a) { min-width: min(var(--touch), 100%); }
+.game-stage .game-guide { padding: .625rem .75rem; }
+.game-stage .game-guide h2 { margin-bottom: .25rem; }
+.game-stage .game-control-line + .game-control-line { margin-top: .25rem; }
+
+.game-stage-stats.hud {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-block-size: 100%;
+  margin: 0;
+  padding: .375rem;
+  gap: .25rem;
+}
+.game-stage-stats .stat-chip {
+  min-width: 0;
+  min-height: 0;
+  padding: .25rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+.game-stage-stats .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.game-stage-stats .stat-chip span { font-size: .75rem; letter-spacing: normal; }
+.game-stage-stats .stat-chip output { font-size: 1.125rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+@media (min-width: 74rem) {
+  .game[data-game-shell="center"] { --game-inline-limit: var(--game-stage-wide, 82rem); }
+  .game-stage {
+    grid-template:
+      "identity play secondary" auto
+      "primary play guide" 1fr
+      / minmax(0, 1fr) minmax(0, var(--game-stage-center, 45rem)) minmax(0, 1fr);
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .game-stage-stats.hud {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-1);
+    padding: var(--space-1);
+    min-block-size: 0;
+  }
+  .game-stage-stats .stat-chip {
+    padding: .5rem .625rem;
+    border: 1px solid var(--line);
+    border-radius: var(--control-radius);
+    text-align: start;
+  }
+  .game-stage-stats .stat-chip output { font-size: 1.5rem; }
+  .game-stage .game-guide { padding: var(--space-2); }
+}
