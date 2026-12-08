@@ -19,7 +19,7 @@ export const CHUONG = {
     "Buổi tối, ba người ăn dưới cửa sổ. Miên ngủ gục trên chén canh. Kha kéo ghế đỡ cô khỏi ngã, một việc chẳng cần phép. Bác Sen nhìn cảnh ấy, không nói gì, chỉ đẩy đĩa bánh về phía Kha bằng tay trái.",
     "“Ngày mai mày còn phải trả nợ không?” Miên hỏi khi tỉnh dậy. Kha lắc đầu, nói vạch đã tắt, nhưng tay trái vẫn run và giới hạn vẫn còn. Miên gật, như thể câu trả lời trung thực ấy đáng tin hơn một lời tuyên bố đã khỏe hẳn.",
     "Ngoài kia tiếng cầu vẫn cót két, nhưng không còn tiếng chuông sai nhịp từ bụng đảo. Kha nghe từng tiếng gỗ, phân biệt tiếng của một cấu trúc đang chịu lực với tiếng của một cấu trúc sắp trượt. Đêm đầu tiên sau sơ tán, sự yên tĩnh cũng cần được kiểm chứng.",
-    "Bãi Vành đứng yên trong chín mươi ngày tới, không hơn. Khoảng thời gian ấy đủ để xin đồng, thay chân neo và đưa người về nhà, nhưng không đủ để quên rằng đảo chỉ được giữ tạm thời bằng dây, đá và những con số phải đọc lại mỗi ngày."
+    "Ngoài cổng, dây đỏ đã tháo nhưng bản ghi thời hạn vẫn treo ở nhà cộng đồng. Ngày mai, người giữ bản đồ phải đọc lại số đo đầu tiên thay vì coi sự yên tĩnh đêm nay là kết luận."
   ]
 };
 

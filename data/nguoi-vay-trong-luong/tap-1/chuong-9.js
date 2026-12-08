@@ -14,7 +14,7 @@ export const CHUONG = {
     "Một người kho neo đi tới, nói đây là phần bảo trì nội bộ, thanh tra tập sự không được tự dừng cầu. Du mở giấy phân quyền, đọc đúng phạm vi: anh chỉ được kiểm mẫu, chưa có quyền đóng đường.",
     "“Vậy cứ để người qua cầu chịu rủi ro à?” Kha chửi khẽ. Miên lẳng lặng cột dây chắn của hội thợ qua lối cầu; thợ phụ trách có quyền ngừng sửa nếu thiết bị không an toàn. Người kho không cãi được câu đó.",
     "Du ghi lại việc dây chắn do hội thợ đặt, không ghi thành lệnh của mình. Anh phân biệt rõ quyền của từng người trong biên bản, để sau này không ai bảo anh đã vượt quyền hay Miên tự ý đóng cầu.",
-    "“Hai chuỗi bằng chứng, đừng trộn.” Du nhắc. Trên đường về, Du thú nhận mẫu có thể chứng minh gian lận vật tư, chưa đủ chứng minh đảo nghiêng do kho. Hai việc phải có hai chuỗi bằng chứng. Kha thấy bực, rồi nhớ lần mình suýt gạch một kết quả sai.",
+    "“Mẫu này chưa đủ kết luận đảo nghiêng.” Du nói trên đường về, thú nhận mẫu có thể chứng minh gian lận vật tư nhưng chưa đủ chứng minh đảo nghiêng do kho. Anh bảo hai việc phải giữ hai chuỗi chứng cứ riêng, không mượn sức của nhau. Kha thấy bực, rồi nhớ lần mình suýt gạch một kết quả sai.",
     "“Muốn đo độ nghiêng cần gì?” Kha hỏi. Du mở hộp lấy quả dọi, đặt vào tay cậu. Anh bảo cần điểm đo cố định, giờ đo thống nhất và số liệu lặp lại, không chỉ một lần cảm thấy nền dốc.",
     "Bác Sen hỏi Du có tin họ không. Anh đáp tin hay không không thay được số đo; nếu số đo đúng, người không tin cũng phải giải thích vì sao nó lệch. Câu trả lời khô khan ấy lại làm Kha yên tâm hơn lời hứa.",
     "Miên kiểm tra phiếu hồ sơ, hỏi nếu bảy ngày trôi qua mà không có trả lời thì sao. Du chỉ vào dòng khiếu nại ở mặt sau, nói họ có quyền nộp bản sao phiếu và yêu cầu ghi nhận chậm trễ.",

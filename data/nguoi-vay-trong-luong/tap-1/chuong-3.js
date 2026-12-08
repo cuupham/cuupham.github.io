@@ -12,12 +12,12 @@ export const CHUONG = {
     "“Cảm Tải,” bác nói. “Chưa chuyển được gì hết. Chỉ nghe. Nghe sai mà ra tay thì người khác chịu.” Kha rút tay, tiếng ngân tắt ngay. Cậu thử lại, lần này phân biệt được sức kéo của vật với lực ngón tay mình đè lên đòn.",
     "Bác bắt cậu nhắm mắt và đổi đá ba mươi lượt. Có lượt Kha đoán đúng nhờ tiếng đĩa chạm bàn, bác lập tức đổi cách đặt. Đến lượt cuối, cậu mới gọi đúng vật nặng hơn mà không cần nhìn màu đá.",
     "Miên mang dây đến lúc Kha đang ghi kết quả. Cô nhìn những hình vuông và đường gấp trong sổ, hỏi cậu học chữ ấy ở đâu. Kha nói đó là cách ghi mình vừa nghĩ ra, nhưng ánh mắt Miên cho thấy cô chưa tin hẳn.",
-    "“Mày ghi kiểu này thì người khác đọc sao được?” Miên đặt cuộn dây xuống cho cậu đo. Kha sửa ký hiệu thành chữ thường, dù chậm hơn. Phần dây sát đầu móc nhẹ hơn phần giữa, dù hai đoạn được cắt cùng độ dài.",
+    "“Mày ghi kiểu này thì người khác đọc sao được?” Miên đặt cuộn dây xuống cho cậu đo. Kha sửa ký hiệu thành chữ thường, dù chậm hơn. Phần dây sát đầu móc nhẹ hơn phần giữa, dù hai phần trông cùng một cỡ.",
     "“Mở ra xem.” Bác Sen dùng dao rạch lớp bọc ngoài. “Chỉ đỏ, không phải đồng.” Miên nói. Sợi lõi đồng đáng lẽ chạy liên tục đã bị thay bằng chỉ nhuộm đỏ, màu gần giống đồng nhưng mềm và không dẫn tải. Miên lật nhãn kho neo, móng tay bấm sâu vào dấu đóng của Vương Tế.",
     "Cuộn dây này được cấp để thay cầu vừa gãy sáng qua. Nếu Miên dùng nó làm dây phụ, sợi chỉ đỏ có thể đứt ngay khi Kha còn ở giữa nhịp ván. Cô đặt cuộn dây xuống thật nhẹ, như sợ chỉ chạm mạnh cũng làm mất chứng cứ.",
-    "“Mang ngay tới Nha Cân đi.” Kha đứng dậy, nhưng bác Sen giữ tay cậu lại. Ông cắt một đoạn mẫu, gói riêng, rồi bảo phần còn lại vẫn phải giữ nguyên nhãn và dấu đóng để đối chiếu.",
-    "Bác dặn chia mẫu làm hai, mỗi phần có người chứng kiến khi cắt. Một mẫu có thể bị mất, bị đổi hoặc bị bảo là nhớ nhầm; hai người cùng nhìn thấy sẽ khó bị gạt hơn. Miên nhận giữ một phần, Kha ghi tên người giữ vào sổ.",
-    "Cậu vẫn muốn chạy đi ngay. Bác Sen hỏi nếu Nha Cân hỏi dây lấy từ đâu, ai mở bọc, đoạn nào bị cắt trước, cậu có trả lời được không. Kha ngồi xuống, bắt đầu ghi từng việc theo thứ tự.",
+    "“Mang ngay tới Nha Cân đi.” Kha đứng dậy, nhưng bác Sen giữ tay cậu lại. Ông chưa cắt vội; ông đánh dấu hai vị trí trên cuộn dây, giữ nguyên nhãn và dấu đóng, rồi gọi Miên đứng sát bàn để chứng kiến từng nhát cắt.",
+    "Trước mặt Miên và Kha, bác Sen cắt mẫu thành hai phần, gói riêng và ghi dấu lên từng bao. Miên nhận giữ một phần; phần còn lại bác Sen giữ trong hộp gỗ. Kha ghi tên hai người giữ, giờ cắt và vị trí nhãn vào sổ.",
+    "Cậu vẫn muốn chạy đi ngay. Bác Sen hỏi nếu Nha Cân hỏi dây lấy từ đâu, ai mở bọc, ai chứng kiến lúc cắt và phần nào đang ở tay ai, cậu có trả lời được không. Kha ngồi xuống, bắt đầu ghi từng việc theo thứ tự.",
     "Miên nhìn đoạn chỉ đỏ, nói cô sẽ không dùng cuộn dây ấy cho bất kỳ ai nữa. Cô buộc lại bao bì bằng nút riêng của hội thợ, để nếu có người mở ra, nút thắt sẽ khác đi.",
     "Kha chạm nhẹ lên đòn cân lần cuối. Tiếng ngân mảnh trở lại, nhưng lần này cậu không vội kết luận. Nghe được sức kéo chỉ là bước đầu; giữ được mẫu và chứng minh nó đến từ đâu mới là phần khó. Miên buộc lại bao mẫu, còn Kha ghi thêm giờ cắt và người chứng kiến."
   ]

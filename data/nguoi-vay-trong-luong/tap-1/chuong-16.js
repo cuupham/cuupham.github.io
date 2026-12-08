@@ -15,11 +15,11 @@ export const CHUONG = {
     "“Ký rồi kho không cho thuê chỗ bán nữa thì sao?” ông bán đèn hỏi. Du không hứa bảo vệ được mọi sạp, chỉ nói trả thù sẽ thành chứng cứ riêng, hội thợ giữ bản sao ngoài kho. Ông nghĩ rất lâu rồi ký nguệch ngoạc dưới hai dấu ngón tay của hàng xóm.",
     "Đến tối có mười bảy tên, gồm hai dấu ngón tay và chữ ký của ông bán đèn. Họ ghim đơn giữa cửa nhà bác Sen, giữ bản sao ở bến cho bà chủ bến trông. Nhà nhỏ chứa nhiều người, không ai chen giành nói; mỗi người một nỗi sợ riêng.",
     "“Mười bảy chữ ký không làm dây đồng dày thêm đâu, cháu.” Bác Sen tính lại lượng cát cho neo tạm, bảo chừng ấy đủ để Nha Cân không thể nói chỉ một nhà gây chuyện. Miên đánh dấu hộ cần lối đi thay thế, hộ có người già không tự đi được.",
-    "Du cất bản chính vào ống giấy, ghi giờ nhận và tên người giữ bản sao. Anh nhắc đơn xin dừng neo chưa phải lệnh dừng; nó chỉ buộc trạm công cộng phải xét và trả lời. Kha gật đầu, không còn tưởng mười bảy tên sẽ tự mở hốc đá trong đêm.",
+    "Du không lấy bản chính khỏi cửa; anh ghi giờ lập đơn, nơi ghim bản chính và tên bà chủ bến giữ bản sao ở bến. Anh nhắc đơn xin dừng neo chưa phải lệnh dừng; nó chỉ buộc trạm công cộng phải xét và trả lời. Kha gật đầu, không còn tưởng mười bảy tên sẽ tự mở hốc đá trong đêm.",
     "Vương Tế gửi người mang tiền trả khoản vật tư cũ cho bác Sen, kèm lời nhắn rút đơn thì coi như xong. Người mang tiền đứng ngoài cửa, không dám qua ngưỡng khi thấy đơn ghim giữa nhà. Bác Sen nhận hộp tiền, không mở trước mặt người đưa, không hứa rút gì.",
     "“Chứng cứ đôi khi tự tìm đến cửa, cháu đừng vì giận mà đuổi nó đi.” Bác Sen đặt tiền vào hộp, niêm lại nhờ Du chứng kiến. Du ghi giờ, số tiền ghi ngoài hộp và lời nhắn nguyên văn, tách riêng khỏi đơn mười bảy tên.",
     "“Nếu đây thật là tiền vật tư cũ thì sao?” Miên hỏi. Bác Sen đáp vậy càng phải giữ nguyên để đối chiếu sổ, không tiêu, không trả miệng. Nếu kho muốn thanh toán thật, họ thanh toán trước người chứng kiến, nhận biên nhận rõ ràng.",
-    "Đêm xuống, đơn vẫn ghim giữa cửa, bản sao ở bến, hộp tiền niêm phong cạnh ống giấy của Du. Kha hiểu mười bảy chữ ký không phải phép màu; đó là mười bảy gia đình nhận rủi ro sau khi nghe phần chưa biết. Cậu ghi thêm các hộ cần lối đi thay thế."
+    "Đêm xuống, đơn vẫn ghim giữa cửa, bản sao ở bến, hộp tiền niêm phong cạnh cửa, dưới bản chính vẫn ghim nguyên chỗ cũ. Kha hiểu mười bảy chữ ký không phải phép màu; đó là mười bảy gia đình nhận rủi ro sau khi nghe phần chưa biết. Cậu ghi thêm các hộ cần lối đi thay thế."
   ]
 };
 

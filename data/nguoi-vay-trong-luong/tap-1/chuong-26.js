@@ -19,7 +19,7 @@ export const CHUONG = {
     "Lên mặt đất, Kha nôn bên hàng rào. Không có máu, nhưng tay trái run đến mức không cầm nổi bát nước. Miên giữ bát cho cậu uống từng ngụm, không nói câu nào về việc cậu vừa làm được điều chưa từng làm.",
     "“Mười hai cân, sáu hơi, không lặp cùng ngày.” Bác Sen ghi vào sổ và đọc lại. Kha tự ký dưới dòng ấy bằng tay phải, nét chữ xấu hơn thường ngày. Giới hạn không còn là lời dặn; nó là điều cơ thể cậu vừa trả giá để biết.",
     "Lệnh hoãn còn một đêm. Kha đeo túi cát chậm chạp trong sân, những người vừa giữ dây thay nhau mang nước tới. Không ai gánh được khoản nợ phép hộ cậu. Họ có thể giữ cho cậu không phải vừa trả nợ vừa kiếm một chỗ ngồi.",
-    "Khi vạch nợ giảm dần, giàn dẫn vẫn đứng trên trụ đá. Kha ngồi nhìn chốt đã vào rãnh, tay trái còn run. Mười hai cân đã giúp xoay một khối sắt, nhưng không mua cho cậu quyền thử lại trong cùng ngày."
+    "Khi vạch nợ giảm dần, giàn dẫn vẫn đứng trên trụ đá. Kha ngồi nhìn chốt đã vào rãnh, tay trái còn run. Ngoài sân, tiếng thợ kiểm nêm thưa dần; tay trái Kha vẫn chưa cầm chắc được bát nước."
   ]
 };
 
