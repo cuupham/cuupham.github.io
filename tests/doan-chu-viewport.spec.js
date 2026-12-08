@@ -59,7 +59,7 @@ function fit(s, phase, fresh=true) {
   expect(s.gameScroll).toBe(0);
   expect(s.overflow).toBe(false);
   expect(s.area.x).toBeCloseTo(s.center,1);
-  if (s.vw>=896 || s.vw<560) expect(s.board.x).toBeCloseTo(s.center,1);
+  if (s.vw>=896 || (s.vw>352 && s.vw<560)) expect(s.board.x).toBeCloseTo(s.center,1);
   for(const name of ['area','board','keyboard','legend','guide','message']) {
     expect(s[name].fit, `${name} ${JSON.stringify(s[name])}`).toBe(true);
   }
@@ -72,12 +72,16 @@ function fit(s, phase, fresh=true) {
     expect(tile.w).toBeCloseTo(s.tiles[0].w,1);
   }
   expect(s.rows.map(row=>row.map(b=>b.key).join(''))).toEqual(expectedRows);
-  for(const row of s.rows) for(const button of row) {
+  const keys=s.rows.flat();
+  const visualRows=[...new Set(keys.map(key=>key.y))].sort((a,b)=>a-b);
+  expect(visualRows).toHaveLength(({320:5,390:4,640:3,844:3,1560:3})[s.vw]);
+  expect(visualRows.flatMap(y=>keys.filter(key=>key.y===y).sort((a,b)=>a.x-b.x).map(key=>key.key)))
+    .toEqual(keys.map(key=>key.key));
+  for(const button of keys) {
     expect(button.fit && button.textFit, JSON.stringify(button)).toBe(true);
     if(phase==='playing') expect(button.hit && button.edges, JSON.stringify(button)).toBe(true);
     expect(button.h).toBeGreaterThanOrEqual(44);
-    expect(button.w).toBeGreaterThanOrEqual(button.key.length===1 ? 24 : 44);
-    expect(button.y).toBeCloseTo(row[0].y,1);
+    expect(button.w).toBeGreaterThanOrEqual(44);
   }
   for(const tool of s.tools) {
     expect(tool.fit && tool.textFit && tool.hit && tool.edges, JSON.stringify(tool)).toBe(true);

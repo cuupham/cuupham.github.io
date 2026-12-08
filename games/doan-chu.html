@@ -45,7 +45,7 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/doan-chu.css?v=5d47eafdc0ea">
+  <link rel="stylesheet" href="/assets/styles/doan-chu.css?v=25eb06ea5932">
   <script type="module" src="/src/pages/doan-chu.js?v=341c7b876ab1"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -105,12 +105,14 @@
               </div>
             </div>
           </div>
-          <ul class="doan-chu-legend" aria-label="Ý nghĩa các màu">
-            <li><span data-mark="correct" aria-hidden="true">✓</span> Đúng vị trí</li>
-            <li><span data-mark="present" aria-hidden="true">↔</span> Sai vị trí</li>
-            <li><span data-mark="absent" aria-hidden="true">–</span> Không có</li>
-          </ul>
-          <p class="game-hint" id="game-hint">5 chữ cái không dấu · 6 lượt · Enter để đoán.</p>
+          <div class="doan-chu-support">
+            <ul class="doan-chu-legend" aria-label="Ý nghĩa các màu">
+              <li><span data-mark="correct" aria-hidden="true">✓</span> Đúng vị trí</li>
+              <li><span data-mark="present" aria-hidden="true">↔</span> Sai vị trí</li>
+              <li><span data-mark="absent" aria-hidden="true">–</span> Không có</li>
+            </ul>
+            <p class="game-hint" id="game-hint">5 chữ cái không dấu · 6 lượt · Enter để đoán.</p>
+          </div>
         </div>
         <div class="game-toolbar doan-chu-tools" role="group" aria-label="Công cụ trò chơi">
           <a class="game-toolbar-library" href="/games/">Về thư viện</a>

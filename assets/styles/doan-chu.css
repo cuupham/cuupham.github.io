@@ -92,14 +92,14 @@
 
 .doan-chu-tile:not(:empty) { border-color: var(--muted); }
 
-.doan-chu-input { grid-area: input; min-width: 0; }
-.doan-chu-entry { position: relative; display: grid; align-content: start; min-block-size: 12.875rem; }
-.doan-chu-keyboard { display: grid; gap: var(--chu-key-gap); }
-.doan-chu-key-row { display: flex; justify-content: center; gap: var(--chu-key-gap); }
+.doan-chu-input { grid-area: input; min-width: 0; container-type: inline-size; }
+.doan-chu-entry { grid-area: input; position: relative; display: grid; align-content: start; min-block-size: 12.875rem; }
+.doan-chu-keyboard { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--chu-key-gap); }
+.doan-chu-key-row { display: contents; }
 
 .doan-chu-key-row button {
-  flex: 0 0 calc((100% - 9 * var(--chu-key-gap)) / 10);
-  min-width: 1.5rem;
+  flex: 0 0 var(--chu-key-width, var(--touch));
+  min-width: var(--touch);
   min-height: var(--touch);
   padding: 0;
   border: 1px solid var(--line);
@@ -112,15 +112,22 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-.doan-chu-key-row:last-child {
-  display: grid;
-  grid-template-columns: minmax(var(--touch), 1.55fr) repeat(7, minmax(1.5rem, 1fr)) minmax(var(--touch), 1.55fr);
+/* Keep the original rows when all ten keys and their gaps fit at full size. */
+@container (min-width: 29.1875rem) {
+  .doan-chu-keyboard { display: grid; }
+  .doan-chu-key-row { display: flex; justify-content: center; gap: var(--chu-key-gap); }
+  .doan-chu-key-row button { flex-basis: calc((100% - 9 * var(--chu-key-gap)) / 10); }
+  .doan-chu-key-row:last-child {
+    display: grid;
+    grid-template-columns: minmax(var(--touch), 1.55fr) repeat(7, minmax(var(--touch), 1fr)) minmax(var(--touch), 1.55fr);
+  }
 }
 
 @media (hover: hover) {
   .doan-chu-key-row button:enabled:hover { border-color: var(--accent); }
 }
 
+.doan-chu-key-row button:is([data-key="Enter"], [data-key="Backspace"]) { font-size: .875rem; }
 .doan-chu-key-row button:focus-visible { outline: 2px solid var(--focus); outline-offset: 0; }
 .doan-chu-key-row button:disabled { opacity: .65; cursor: default; }
 
@@ -165,12 +172,25 @@
 }
 
 .doan-chu-area .doan-chu-tools > :is(a,button) { width: 100%; min-height: var(--touch); margin: 0; }
-.doan-chu-input .game-guide { display: flex; gap: .375rem; align-items: baseline; padding: 0; margin: .25rem 0 0; border: 0; background: transparent; }
-.doan-chu-input .game-guide h2 { flex-shrink: 0; margin: 0; font-size: .8125rem; line-height: 1.25; }
-.doan-chu-input .game-hint { margin: 0; color: var(--muted); font-size: .8125rem; line-height: 1.25; }
+.doan-chu-support .game-guide { display: flex; gap: .375rem; align-items: baseline; padding: 0; margin: .25rem 0 0; border: 0; background: transparent; }
+.doan-chu-support .game-guide h2 { flex-shrink: 0; margin: 0; font-size: .8125rem; line-height: 1.25; }
+.doan-chu-support .game-hint { margin: 0; color: var(--muted); font-size: .8125rem; line-height: 1.25; }
 
 @media (max-width: 22rem) {
-  .game.doan-chu { --chu-tile: 1.875rem; }
+  .game.doan-chu { --chu-tile: 1.875rem; --chu-gap: .25rem; }
+  .game .doan-chu-area {
+    grid-template: "name tools tools" auto "stats stats stats" auto "board board guide" auto "input input input" auto
+      / minmax(0, 42fr) minmax(0, 21fr) minmax(0, 37fr);
+  }
+  .game.doan-chu .game-heading { align-self: center; justify-content: start; }
+  .doan-chu .game-heading h1 { font-size: 1.125rem; }
+  .doan-chu-area .doan-chu-tools { gap: .25rem; }
+  .doan-chu-area .doan-chu-tools > :is(a,button) { padding-inline: .125rem; font-size: .625rem; }
+  .doan-chu-input { display: contents; }
+  .doan-chu-support { grid-area: guide; align-self: center; }
+  .doan-chu-support .doan-chu-legend { flex-direction: column; gap: .375rem; font-size: .75rem; }
+  .doan-chu-support .game-guide { display: block; margin-block-start: .625rem; }
+  .doan-chu-support .game-guide :is(h2, .game-hint) { font-size: .75rem; }
 }
 
 @media (max-width: 39.99rem) {
@@ -179,7 +199,11 @@
 
 @media (min-width: 56rem) {
   .doan-chu-page { padding-block-start: 1.25rem; }
-  .game.doan-chu { --chu-tile: 3.625rem; --chu-rail: clamp(16rem, 27vw, 24rem); }
+  .game.doan-chu {
+    --chu-tile: 3.625rem;
+    --chu-rail: clamp(16rem, 27vw, 24rem);
+    --chu-key-width: clamp(var(--touch), 3.15vw, 3.125rem);
+  }
   .game .doan-chu-area {
     grid-template: "name name name" auto "stats board input" auto "tools board input" auto / var(--chu-rail) minmax(0, 1fr) var(--chu-rail);
     width: min(100%, var(--game-inline-limit));
@@ -191,23 +215,28 @@
   .doan-chu-hud .stat-chip output { font-size: 1.25rem; }
 }
 
+@media (min-width: 85rem) {
+  .game.doan-chu { --game-inline-limit: 84rem; --chu-rail: 29.1875rem; }
+}
+
 @media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
   .doan-chu-page { --gutter: .5rem; padding-block-start: .5rem; }
   .game.doan-chu { --chu-tile: 1.75rem; --chu-row-gap: .1875rem; --chu-gap: .25rem; }
   .game .doan-chu-area {
-    grid-template: "name stats" auto "board input" auto "tools input" auto / minmax(10.75rem, 30%) minmax(0, 1fr);
+    grid-template: "name stats" auto "board input" auto "tools input" auto / minmax(9.375rem, min(30%, calc(100% - 29.4375rem))) minmax(0, 1fr);
     width: 100%;
     max-width: 50rem;
   }
   .doan-chu .game-heading h1 { font-size: 1rem; line-height: 1.25; }
+  .doan-chu-board { padding: .1875rem; }
   .doan-chu-tile { font-size: 1rem; }
   .doan-chu-area .doan-chu-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .doan-chu-area .doan-chu-hud .stat-chip { gap: 0; padding-block: .125rem; }
   .doan-chu-hud .stat-chip + .stat-chip { border-block-start: 0; border-inline-start: 1px solid var(--line); }
-  .doan-chu-area .doan-chu-tools { gap: .25rem; }
+  .doan-chu-area .doan-chu-tools { grid-template-columns: minmax(0, 1.35fr) minmax(var(--touch), 1fr) var(--touch); gap: .25rem; }
   .doan-chu-area .doan-chu-tools > :is(a,button) { padding-inline: .125rem; font-size: .625rem; }
-  .doan-chu-input .game-guide :is(h2, .game-hint) { font-size: .75rem; }
-  .doan-chu-input .game-guide { margin-block-start: .125rem; }
+  .doan-chu-support .game-guide :is(h2, .game-hint) { font-size: .75rem; }
+  .doan-chu-support .game-guide { margin-block-start: .125rem; }
 }
 
 .game.doan-chu:fullscreen { padding-block: .5rem; }
