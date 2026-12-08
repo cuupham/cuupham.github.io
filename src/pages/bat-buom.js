@@ -8,6 +8,15 @@ const STORAGE_KEY = 'tobirift:bat-buom:best';
 const ROUND_MS = 60000;
 const MAX_LIVES = 3;
 const HIT_RADIUS = 28;
+const AIM_MARGIN = 18;
+const AIM_STEP = 18;
+const AIM_SPEED = 240;
+const AIM_DIRECTIONS = {
+  ArrowLeft: [-1, 0],
+  ArrowRight: [1, 0],
+  ArrowUp: [0, -1],
+  ArrowDown: [0, 1],
+};
 const BUTTERFLY_COLORS = ['#ff9db8', '#aa98ff', '#7ae3cd'];
 
 const board = document.querySelector('#board');
@@ -24,6 +33,8 @@ const scoreOutput = document.querySelector('#score');
 const timeOutput = document.querySelector('#time');
 const livesOutput = document.querySelector('#lives');
 const bestOutput = document.querySelector('#best');
+const aimMarker = document.querySelector('#keyboard-aim');
+const heldArrows = new Set();
 
 let insects = [];
 let best = loadBest();
@@ -34,7 +45,7 @@ let deadline;
 let lastFrame;
 let nextSpawn;
 let frameId;
-let pointer;
+let keyboardAim;
 let audio;
 
 function loadBest() {
@@ -184,11 +195,33 @@ function checkClock(now) {
   return remaining > 0;
 }
 
+function moveAim(dx, dy) {
+  const previous = keyboardAim ?? { x: width / 2, y: height / 2 };
+  const x = Math.max(AIM_MARGIN, Math.min(width - AIM_MARGIN, previous.x + dx));
+  const y = Math.max(AIM_MARGIN, Math.min(height - AIM_MARGIN, previous.y + dy));
+  keyboardAim = { x, y };
+  aimMarker.style.left = `${x / width * 100}%`;
+  aimMarker.style.top = `${y / height * 100}%`;
+  aimMarker.hidden = false;
+}
+
+function clearAim() {
+  heldArrows.clear();
+  keyboardAim = undefined;
+  aimMarker.hidden = true;
+}
+
 function frame(now) {
   if (!checkClock(now)) return;
   const progress = (ROUND_MS - (deadline - now)) / ROUND_MS;
   const elapsed = Math.max(0, Math.min((now - lastFrame) / 1000, .05));
   lastFrame = now;
+  if (heldArrows.size) {
+    const dx = Number(heldArrows.has('ArrowRight')) - Number(heldArrows.has('ArrowLeft'));
+    const dy = Number(heldArrows.has('ArrowDown')) - Number(heldArrows.has('ArrowUp'));
+    const distance = Math.hypot(dx, dy);
+    if (distance) moveAim(dx / distance * AIM_SPEED * elapsed, dy / distance * AIM_SPEED * elapsed);
+  }
   for (const insect of insects) moveInsect(insect, elapsed, progress, now);
   if (now >= nextSpawn) {
     replenishInsects(progress);
@@ -202,7 +235,7 @@ function startRound() {
   if (playing) return;
   openAudio();
   insects = [];
-  pointer = undefined;
+  clearAim();
   score = 0;
   lives = MAX_LIVES;
   updateBest();
@@ -227,6 +260,7 @@ function startRound() {
 function finishRound(timedOut) {
   playing = false;
   cancelAnimationFrame(frameId);
+  clearAim();
   if (timedOut) beep(460, 130, .45);
 
   playArea.dataset.phase = 'finished';
@@ -240,12 +274,9 @@ function finishRound(timedOut) {
   restartButton.focus({ preventScroll: true });
 }
 
-function catchInsect(clientX, clientY) {
+function catchInsect({ x, y }) {
   const now = performance.now();
   if (!playing || !checkClock(now)) return;
-  const bounds = board.getBoundingClientRect();
-  const x = (clientX - bounds.left) * width / bounds.width;
-  const y = (clientY - bounds.top) * height / bounds.height;
   if (x < 0 || x > width || y < 0 || y > height) return;
 
   const index = insects.findLastIndex(insect => Math.hypot(x - insect.x, y - insect.y) <= HIT_RADIUS);
@@ -269,17 +300,38 @@ function catchInsect(clientX, clientY) {
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+board.addEventListener('pointerdown', clearAim);
 board.addEventListener('pointermove', event => {
-  if (event.pointerType !== 'touch') pointer = event;
+  if (keyboardAim && event.pointerType !== 'touch') clearAim();
 });
-board.addEventListener('pointerleave', () => { pointer = undefined; });
 board.addEventListener('click', event => {
-  if (playing) board.focus({ preventScroll: true });
-  catchInsect(event.clientX, event.clientY);
+  if (!playing) return;
+  board.focus({ preventScroll: true });
+  const bounds = board.getBoundingClientRect();
+  catchInsect({
+    x: (event.clientX - bounds.left) * width / bounds.width,
+    y: (event.clientY - bounds.top) * height / bounds.height,
+  });
 });
 board.addEventListener('keydown', event => {
-  if (!playing || event.code !== 'Space') return;
+  if (!playing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const direction = Object.hasOwn(AIM_DIRECTIONS, event.key) ? AIM_DIRECTIONS[event.key] : null;
+  const catchKey = event.key === 'Enter' || event.key === ' ';
+  if (!direction && !catchKey) return;
   event.preventDefault();
-  if (!event.repeat && pointer) catchInsect(pointer.clientX, pointer.clientY);
+  if (direction) {
+    // Give a tap a small step, then use frame time for a held key rather
+    // than moving at the device's key-repeat rate.
+    if (!heldArrows.has(event.key)) {
+      heldArrows.add(event.key);
+      moveAim(direction[0] * AIM_STEP, direction[1] * AIM_STEP);
+    }
+  } else if (!event.repeat) {
+    if (!keyboardAim) moveAim(0, 0);
+    catchInsect(keyboardAim);
+  }
 });
+board.addEventListener('keyup', event => heldArrows.delete(event.key));
+board.addEventListener('blur', clearAim);
+window.addEventListener('blur', clearAim);
 updateHud();

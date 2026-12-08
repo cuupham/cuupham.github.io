@@ -15,6 +15,29 @@
   outline-offset: -4px;
 }
 
+.bat-buom-aim {
+  position: absolute;
+  z-index: 1;
+  inline-size: 7%;
+  max-inline-size: 2.25rem;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 2px solid #fff9e6;
+  border-radius: 50%;
+  outline: 2px solid #182a42;
+  background:
+    linear-gradient(#fff9e6, #fff9e6) center / 2px 47% no-repeat,
+    linear-gradient(#fff9e6, #fff9e6) center / 47% 2px no-repeat;
+  pointer-events: none;
+}
+
+@media (forced-colors: active) {
+  .bat-buom-aim {
+    border-color: CanvasText;
+    outline-color: Canvas;
+  }
+}
+
 .bat-buom-cover i {
   position: absolute;
   top: 28%;
