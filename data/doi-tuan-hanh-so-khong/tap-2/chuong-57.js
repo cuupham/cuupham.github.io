@@ -18,7 +18,7 @@ export const CHUONG = {
     "Dực giặt cờ tại vòi trạm, nước chảy qua vệt bụi của rãnh. Khiết ngồi cạnh vá mép cờ Hổ Phách, kim chỉ đi chậm qua chỗ vải sờn. Cả hai không thi xem ai xong trước, cũng không nói chuyện ghi công như thể tờ giấy đã quyết định giá trị của ngày qua rãnh.",
     "“Ngày mai lại là đối thủ trên danh sách,” Khiết nói, cắn đứt sợi chỉ thừa. Dực vắt cờ, đáp rằng tối nay vải vẫn cần khô trước khi buộc lên cán.",
     "Dực tiếp tục giặt cờ, Khiết vá mép cờ bên cạnh trong ánh chiều trạm. Hai lá cờ ướt và sờn nằm cạnh nhau, không lá nào được nâng lên để tuyên bố đội mình thắng sự cố. Người thắng không được chọn hết luật, nhất là luật về quyền hộ tống và cách ghi công.",
-    "Khi cờ đủ ráo, Dực giữ cờ Số Không trong tay, Khiết giữ cờ Hổ Phách của đội mình. Họ rời vòi nước theo hai hướng về chỗ nghỉ, lịch thi được giữ bằng giấy xác nhận ngày thực, còn quyền đi xa không giám sát vẫn nằm ngoài những gì họ được cấp."
+    "Khi cờ đủ ráo, Dực giữ cờ Số Không trong tay, Khiết giữ cờ Hổ Phách của đội mình. Họ rời vòi nước theo hai hướng về chỗ nghỉ, giấy xác nhận chỉ ghi ngày thực và lý do chậm để trình tại Vọng Lộ; lịch thi, quyền dự giải và quyền đi xa không giám sát đều chưa được tờ giấy ấy bảo đảm."
   ]
 };
 

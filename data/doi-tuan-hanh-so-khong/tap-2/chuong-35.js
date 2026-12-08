@@ -17,8 +17,8 @@ export const CHUONG = {
     "Khiết bị ghi một lỗi quên nhìn xe cuối, Dực một lỗi bỏ vị trí để sửa cờ. Hai người ngồi cạnh bồn nước, không ai hơn ai trên trang tổng kết. Đối thủ trên sân trước đây chỉ cần vượt qua cậu, hôm nay Khiết phải biết cậu còn ở đâu trong hàng xe.",
     "Dực nhìn dòng lỗi của mình, muốn giải thích rằng lá cờ lúc ấy bị gió lật. Cậu dừng lại khi thấy Rào đang đọc cùng trang sổ, vì lý do không làm vị trí truyền bớt trống. Cậu viết thêm cách buộc cờ dự phòng, đưa Khiết xem trước khi nộp cho bà Mẫn.",
     "“Ngày mai tập lại phần đuôi,” Khiết nói, rồi ra dấu tóm tắt cho Rào thay vì chỉ nói với Dực. Cậu không hứa Hổ Phách sẽ chậm lại mãi mãi, chỉ nhận phần lỗi thuộc về đội mình. Dực gật đầu, thấy sự tôn trọng ấy nặng hơn một lời khen sau trận đấu.",
-    "Buổi tối, họ ký sơ đồ vào sổ của hai đội, mỗi bên giữ một bản sao. Dực gửi một bản về Bãi, thêm ghi chú cổ chân còn căng sau dốc. Cậu không giấu triệu chứng để thư trông giống báo cáo thắng lợi, vì Bãi cần biết giới hạn thật của học trò.",
-    "Chuyện rút lui không giành tiếng reo nào, nhưng Dực muốn bác biết cả đoàn đã học làm nó trước khi cần thật. Rào kiểm tra bản sơ đồ gửi đi, chỉ vào điểm nhìn của mình rồi mới để cậu niêm phong. Ngoài sân, ba xe rỗng vẫn đứng cách nhau một khoảng đủ cho người truyền sống sót."
+    "Buổi tối, họ ký sơ đồ vào sổ của hai đội, mỗi bên giữ một bản sao. Rào kiểm tra bản sao gửi Bãi, chỉ vào điểm nhìn của mình; Dực thêm ghi chú cổ chân còn căng sau dốc rồi mới niêm phong. Cậu không giấu triệu chứng để thư trông giống báo cáo thắng lợi, vì Bãi cần biết giới hạn thật của học trò.",
+    "Chuyện rút lui không giành tiếng reo nào, nhưng Dực muốn bác biết cả đoàn đã học làm nó trước khi cần thật. Bản sao đã niêm phong được gửi về Bãi cùng thư chặng. Ngoài sân, ba xe rỗng vẫn đứng cách nhau một khoảng đủ cho người truyền sống sót."
   ]
 };
 
