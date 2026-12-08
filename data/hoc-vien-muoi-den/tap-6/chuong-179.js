@@ -10,7 +10,7 @@ export const CHUONG = {
     "“Con cần biết mình được từ chối giờ nào,” Tầm đáp. Lệ định nói giúp rồi giữ cốc bằng tay mình, để chỗ trống thuộc người đang được hỏi. Giờ trả công thật được sửa lại, không thành món nợ hiếu thảo tự động.",
     "Ông đứng dậy nhìn ra cửa, mùi dầu in theo nếp áo. Ông kể ngày trước ông nội không hỏi giờ, cứ gọi người nhà tới bàn ép. Tầm nói con biết, không bảo chuyện ấy chưa từng nuôi được xưởng.",
     "Ngoài hành lang có người đẩy xe qua, hai cha con cùng dịch ghế rồi ngồi lại. Không ai bỏ đi. Lệ rót nước sau khi hỏi, để câu nói có đủ thời gian nguội bớt mà chưa bị đổi thành đồng ý. Tầm kiểm lại từng dòng giờ thực làm trước khi ký.",
-    "“Việc xưởng gửi riêng, chuyện hội đồng qua đầu mối,” Tầm đề nghị. Cha chấp nhận bản giờ mới, vẫn nói mình chưa quen phải hỏi con qua quầy. không phải mọi thư đều đi một cửa.",
+    "“Việc xưởng gửi riêng, chuyện hội đồng qua đầu mối,” Tầm đề nghị. Cha chấp nhận bản giờ mới, vẫn nói mình chưa quen phải hỏi con qua quầy. “Không phải mọi thư đều đi một cửa,” Tầm đáp.",
     "Cậu cười hơi buồn, chỉ địa chỉ xưởng mình vẫn nhớ. Phần tiểu sử mất tiền không được quỹ bù, không ai nhận khoản ấy thành sự hy sinh đã được tất cả cảm ơn. Nó ở lại trong sổ nhà, có người chịu và còn điều để nói tiếp, không được khôi phục bằng pilot.",
     "“Việc phải hợp lịch và công khai nếu liên quan,” Ngạn nói. Ngạn tới sau ca, nhận bản in thư viện đã đặt qua thủ tục thường. Ông hỏi cậu có cần một việc trả đủ học phí không rồi dừng trước hứa.",
     "Ngạn không nhận việc trong buổi, giữ địa chỉ để hỏi sau. Khoản học phí còn dư nằm nguyên trên lịch, không được chữa bằng sự rộng rãi chưa có công việc thật đứng sau. Cậu vẫn còn hai ca thư viện mỗi tuần và các khoản trả dần chưa kết thúc trong arc này.",
