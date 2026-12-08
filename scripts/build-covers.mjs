@@ -23,6 +23,7 @@
 // Run `npm run build:covers` to regenerate, `npm run check:covers`
 // (--check) to fail when the committed file is stale.
 
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { GAMES } from '../data/games.js';
 
@@ -135,7 +136,7 @@ for (const game of GAMES) {
 }
 
 const currentText = readFileSync(coversPath, 'utf8');
-const current = parseRules(currentText, 'covers.css');
+const current = parseRules(currentText.replace(/^@import [^;]+;\n/gm, ''), 'covers.css');
 // L2-P2-18: preserved rules are read ONLY from the delimited preserved
 // section. On the first run (no markers yet) the whole file is the
 // migration source: every currently-preserved rule moves inside the
@@ -156,8 +157,10 @@ for (const { game, rules } of extracted) {
   sections.push(`/* ${game} */\n${rules.map(rule => clean(rule.raw)).join('\n')}`);
 }
 const preservedText = preserved.map(rule => clean(rule.raw)).join('\n');
+const artVersion = createHash('sha256').update(readFileSync(new URL('illustrated-covers.css', stylesDir))).digest('hex').slice(0, 12);
 const generated = `/* Hình bìa CSS cho các thẻ trong thư viện game. */
 /* GENERATED — do not edit by hand. Regenerate with: npm run build:covers */
+@import url("/assets/styles/illustrated-covers.css?v=${artVersion}");
 /* Sources: the per-game stylesheets under assets/styles/ (one section per
    game, in registry order), plus the preserved rules below, which exist
    only in this file. To change cover art, edit the game's own stylesheet. */

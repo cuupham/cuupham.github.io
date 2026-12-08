@@ -1,5 +1,6 @@
 /* Hình bìa CSS cho các thẻ trong thư viện game. */
 /* GENERATED — do not edit by hand. Regenerate with: npm run build:covers */
+@import url("/assets/styles/illustrated-covers.css?v=ad916a877054");
 /* Sources: the per-game stylesheets under assets/styles/ (one section per
    game, in registry order), plus the preserved rules below, which exist
    only in this file. To change cover art, edit the game's own stylesheet. */
