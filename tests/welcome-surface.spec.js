@@ -62,8 +62,19 @@ test('the library deep link skips Welcome on load, reload and restoration', asyn
   await expect(library).toBeVisible();
   await expect(welcome).toBeHidden();
   expect(welcomeRequests).toEqual([]);
-  await page.getByRole('button', { name: 'Xem lại lời chào' }).click();
-  await expect(page).not.toHaveURL(/#library$/);
-  await expect(welcome).toBeVisible();
-  await expect(library).toBeHidden();
+  await expect(page.getByRole('button', { name: 'Xem lại lời chào' })).toHaveCount(0);
+});
+
+test('short mobile Welcome blends the artwork into the dark background', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 667 });
+  await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
+  await page.goto('/');
+  await expect(page.locator('#welcome')).toBeVisible();
+  const backgrounds = await page.locator('#welcome').evaluate(welcome => ({
+    ground: getComputedStyle(welcome).backgroundImage,
+    transition: getComputedStyle(welcome.querySelector('.welcome-art'), '::after').backgroundImage,
+  }));
+  expect(backgrounds.ground).toContain('linear-gradient');
+  expect(backgrounds.transition).toContain('rgb(43, 51, 45)');
+  await expect(page.getByRole('link', { name: 'Vào kho sáng tác →' })).toBeInViewport();
 });

@@ -1,9 +1,9 @@
-.cau-ca-game { width: min(100%, 42rem); }
+.cau-ca-game { --game-stage-center: 43rem; }
 
 .cau-ca-pond {
   position: relative;
   display: grid;
-  min-height: clamp(15.5rem, 48vw, 21rem);
+  min-height: clamp(13rem, 29svh, 18rem);
   touch-action: manipulation;
   user-select: none;
 }
@@ -204,4 +204,15 @@
 @media (prefers-reduced-motion: reduce) {
   .cau-ca-pond:is([data-phase="swimming"], [data-phase="bite"]) .cau-ca-swimmer,
   .cau-ca-pond[data-phase="bite"] .cau-ca-float { animation: none; }
+}
+
+.cau-ca-game .game-actions { margin-top: var(--space-1); }
+.cau-ca-game #cast {
+  width: 100%;
+  min-height: max(3rem, var(--touch));
+}
+
+@media (min-width: 74rem) {
+  .cau-ca-pond { min-height: clamp(19rem, 51svh, 28rem); }
+  .cau-ca-swimmer { width: clamp(4rem, 12%, 5.5rem); }
 }
