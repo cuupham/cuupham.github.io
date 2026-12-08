@@ -1,6 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { recordGamePlay } from '../features/shared/game-common.js';
+import { readGameScore, recordGamePlay } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -11,13 +11,20 @@ const WINS_NEEDED = 2;
 const ROUND_MS = 10_000;
 const RIVAL_PULL_MS = 250;
 const PLAYER_FORCE = 300;
+// Chế độ Theo nhịp: một đợt đủ 5 nhịp, rồi cần nghỉ trước đợt tiếp theo.
+const PACE = { pulls: 5, spacingMs: 400, recoveryMs: 1400, force: 540, rivalScale: .6 };
 
 const playArea = document.querySelector('#play-area');
+const modeSelect = document.querySelector('#keo-co-mode');
+const overlay = playArea.querySelector('[data-game-overlay]');
+const ropePosition = document.querySelector('#rope-position');
+const paceStatus = document.querySelector('#pace-status');
 const game = playArea.closest('[data-game-id]');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const rope = document.querySelector('#rope');
 const pullButton = document.querySelector('#pull');
+const restartButton = document.querySelector('#restart-match');
 const roundOutput = document.querySelector('#round');
 const scoreOutput = document.querySelector('#score');
 const timeOutput = document.querySelector('#time');
@@ -32,13 +39,14 @@ let deadline = 0;
 let nextRivalPull = 0;
 let clock;
 let audio;
+let paced = false;
+let pendingPulls = 0;
+let nextPacedPull = 0;
+let recoverUntil = 0;
+let pacePhase = '';
 
 function readBest() {
-  try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
-    if (Number.isSafeInteger(saved) && saved >= 0) return saved;
-  } catch {}
-  return 0;
+  return readGameScore(STORAGE_KEY);
 }
 
 function unlockAudio() {
@@ -69,10 +77,50 @@ function beep(frequency, duration = .16) {
 function renderRope() {
   const shift = 22 * position / (Math.abs(position) + 1200);
   rope.style.setProperty('--rope-shift', `${shift}%`);
+  const lead = position < 0 ? 'Đội bạn đang dẫn' : position > 0 ? 'Đội máy đang dẫn' : 'Dây ở giữa sân';
+  if (ropePosition.textContent !== lead) ropePosition.textContent = lead;
+}
+
+function renderPace(now) {
+  if (!paced || playArea.dataset.phase !== 'playing') {
+    paceStatus.hidden = true;
+    pullButton.removeAttribute('aria-disabled');
+    pullButton.setAttribute('aria-describedby', 'rope-position');
+    pacePhase = '';
+    return;
+  }
+  const phase = pendingPulls ? 'pulling' : now < recoverUntil ? 'recovering' : 'ready';
+  if (pacePhase === phase) return;
+  const message = {
+    pulling: 'Đang kéo tự động…',
+    recovering: 'Đang hồi sức…',
+    ready: 'Sẵn sàng kéo. Bấm một lần để bắt đầu đợt mới.',
+  }[phase];
+  pacePhase = phase;
+  paceStatus.hidden = false;
+  paceStatus.textContent = message;
+  pullButton.setAttribute('aria-disabled', String(phase !== 'ready'));
+  pullButton.setAttribute('aria-describedby', 'rope-position pace-status');
+}
+
+function advancePace(now) {
+  while (pendingPulls && nextPacedPull <= now && nextPacedPull < deadline) {
+    position -= PACE.force;
+    pendingPulls--;
+    if (pendingPulls) nextPacedPull += PACE.spacingMs;
+    else recoverUntil = nextPacedPull + PACE.recoveryMs;
+    renderRope();
+  }
+  renderPace(now);
+}
+
+function stopClock() {
+  clearInterval(clock);
+  clock = undefined;
 }
 
 function finishRound() {
-  clearInterval(clock);
+  stopClock();
 
   let result = 'Hai đội hòa hiệp này.';
   if (position < 0) {
@@ -90,13 +138,15 @@ function finishRound() {
 
   if (playerWins < WINS_NEEDED && rivalWins < WINS_NEEDED && round < ROUND_COUNT) {
     playArea.dataset.phase = 'between';
+    overlay.dataset.gameState = 'interstitial';
+    renderPace(0);
     status.textContent = result;
     summary.textContent = `Tỉ số ${playerWins}–${rivalWins}`;
     pullButton.textContent = 'Hiệp tiếp theo';
     return;
   }
 
-  if (playerWins === WINS_NEEDED) {
+  if (!paced && playerWins === WINS_NEEDED) {
     best = Math.max(best, readBest()) + 1;
     try {
       localStorage.setItem(STORAGE_KEY, String(best));
@@ -105,22 +155,28 @@ function finishRound() {
   }
 
   playArea.dataset.phase = 'finished';
+  overlay.dataset.gameState = 'result';
+  modeSelect.disabled = false;
+  renderPace(0);
   status.textContent = playerWins === WINS_NEEDED
     ? 'Bạn thắng trận!'
     : rivalWins === WINS_NEEDED ? 'Đội máy thắng trận.' : 'Trận đấu hòa.';
-  summary.textContent = `${result} Số hiệp thắng ${playerWins}/${round} · Kỷ lục ${best} trận`;
+  const record = paced ? 'Không ghi kỷ lục' : `Kỷ lục ${best} trận`;
+  summary.textContent = `${result} Tỉ số ${playerWins}–${rivalWins} · ${record}`;
   pullButton.textContent = 'Chơi lại';
 }
 
 function advanceRound(now) {
   if (nextRivalPull <= now && nextRivalPull < deadline) {
     while (nextRivalPull <= now && nextRivalPull < deadline) {
-      position += 100 + Math.floor(Math.random() * 401);
+      const force = 100 + Math.floor(Math.random() * 401);
+      position += paced ? Math.round(force * PACE.rivalScale) : force;
       nextRivalPull += RIVAL_PULL_MS;
     }
     renderRope();
   }
 
+  if (paced) advancePace(now);
   const seconds = Math.max(0, Math.ceil((deadline - now) / 1000));
   const display = `${seconds} giây`;
   if (timeOutput.value !== display) timeOutput.value = display;
@@ -130,55 +186,76 @@ function advanceRound(now) {
 function beginRound() {
   round++;
   position = 0;
+  pendingPulls = 0;
+  recoverUntil = 0;
   renderRope();
   roundOutput.value = `${round}/${ROUND_COUNT}`;
-  timeOutput.value = '10 giây';
+  timeOutput.value = `${ROUND_MS / 1000} giây`;
   status.textContent = `Hiệp ${round} đang diễn ra`;
   summary.textContent = '';
-  pullButton.textContent = 'Kéo';
-  pullButton.setAttribute('aria-keyshortcuts', 'Space');
+  pullButton.textContent = paced ? 'Kéo theo nhịp' : 'Kéo';
+  pullButton.setAttribute('aria-keyshortcuts', 'Space Enter');
   playArea.dataset.phase = 'playing';
+  overlay.dataset.gameState = 'interstitial';
 
   const now = performance.now();
   deadline = now + ROUND_MS;
   nextRivalPull = now + RIVAL_PULL_MS;
+  renderPace(now);
   clock = setInterval(() => advanceRound(performance.now()), 50);
 }
 
 function pullRope() {
-  advanceRound(performance.now());
+  const now = performance.now();
+  advanceRound(now);
   if (playArea.dataset.phase !== 'playing') return;
+  if (paced) {
+    if (pendingPulls || now < recoverUntil) return;
+    pendingPulls = PACE.pulls;
+    nextPacedPull = now;
+    advancePace(now);
+    beep(460, .12);
+    return;
+  }
 
   position -= PLAYER_FORCE;
   renderRope();
   beep(460, .06);
 }
 
-function handlePull() {
-  const phase = playArea.dataset.phase;
-  if (phase === 'playing') {
-    pullRope();
-    return;
-  }
-
-  if (phase !== 'between') {
-    recordGamePlay(game);
-    unlockAudio();
-    round = 0;
-    playerWins = 0;
-    rivalWins = 0;
-    scoreOutput.value = 0;
-  }
+function startMatch() {
+  stopClock();
+  recordGamePlay(game);
+  unlockAudio();
+  round = 0;
+  paced = modeSelect.value === 'paced';
+  modeSelect.disabled = true;
+  playerWins = 0;
+  rivalWins = 0;
+  scoreOutput.value = 0;
   beginRound();
 }
 
+function handlePull() {
+  const phase = playArea.dataset.phase;
+  if (phase === 'playing') pullRope();
+  else if (phase === 'between') beginRound();
+  else startMatch();
+}
+
 pullButton.addEventListener('click', handlePull);
+restartButton.addEventListener('click', () => {
+  startMatch();
+  pullButton.focus({ preventScroll: true });
+});
 
 document.addEventListener('keydown', event => {
   if (event.key !== ' ' || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
 
-  const isOtherControl = event.target !== pullButton && event.target.closest('button, a, input, textarea, select, [contenteditable]');
-  if (isOtherControl) return;
+  // Nút thật tự xử lý Space/Enter; phím tắt chỉ thêm cho vùng chơi không có điều khiển.
+  if (event.target instanceof Element &&
+      event.target.closest('button, a, input, textarea, select, [contenteditable]')) return;
+  if (event.target !== document.body && !game.contains(event.target)) return;
 
   event.preventDefault();
   if (!event.repeat) handlePull();

@@ -40,13 +40,14 @@
 }
 
 .quiz-mode-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  inline-size: min(100%, 18rem);
   gap: var(--space-1);
 }
 .game.clue-quiz-game .quiz-mode-actions .button {
-  min-width: min(100%, 10rem);
+  inline-size: 100%;
+  min-inline-size: 0;
   min-height: 3.25rem;
 }
 .clue-quiz-game .quiz-mode-actions #practice {
@@ -62,22 +63,6 @@
   outline-offset: 3px;
 }
 
-.clue-quiz-game #quiz {
-  width: min(100%, 48rem);
-  padding: 0;
-  margin: var(--space-2) auto 0;
-}
-.clue-quiz-game #clues {
-  padding-block: .8rem;
-  padding-inline: 2.1rem .9rem;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-}
-.clue-quiz-game #answers .button {
-  min-height: 3.25rem;
-  overflow-wrap: anywhere;
-}
 .clue-quiz-game #answers .button > span:first-child {
   display: grid;
   inline-size: 1.6rem;
@@ -88,15 +73,12 @@
   border-radius: .35rem;
   font-variant-numeric: tabular-nums;
 }
-.clue-quiz-game #answers .button[data-correct] { border: 2px solid var(--accent); }
 .clue-quiz-game #answers .button[data-correct]::after {
   content: "✓";
-  margin-inline-start: auto;
   font-weight: 800;
 }
 .clue-quiz-game #answers .button[data-wrong]::after {
   content: "×";
-  margin-inline-start: auto;
   font-weight: 800;
 }
 .clue-quiz-game .quiz-next {
@@ -106,6 +88,153 @@
 }
 
 @media (max-width: 28rem) {
-  .clue-quiz-game #answers { grid-template-columns: minmax(0, 1fr); }
   .clue-quiz-game .quiz-next { inline-size: 100%; }
+}
+
+/* A four-card layout on wide screens is still readable in two columns on a
+   phone. Explicit tracks and minmax(0, …) defeat the shared fit-content button
+   width without imposing any fixed text heights. */
+.game.clue-quiz-game {
+  --game-inline-limit: 68rem;
+  --quiz-card-gap: clamp(.5rem, 1.4vw, 1rem);
+}
+.clue-quiz-game .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.clue-quiz-game .hud .stat-chip { grid-template-rows: minmax(2.65em, auto) auto; }
+.clue-quiz-game .hud .stat-chip > span { line-height: 1.35; }
+
+.game.clue-quiz-game .play-area [data-game-opening] .overlay-panel {
+  padding: clamp(1rem, 4.5vw, 3rem);
+  background:
+    radial-gradient(ellipse at 20% -100%, var(--accent-soft), transparent 70%),
+    var(--paper);
+}
+.clue-quiz-game .play-area [data-game-opening] .overlay-sub {
+  max-inline-size: 50ch;
+  color: var(--muted);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.clue-quiz-game #quiz {
+  width: 100%;
+  padding: 0;
+  margin: var(--space-2) auto 0;
+}
+.clue-quiz-game #clues {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .45rem;
+  margin: 0 0 var(--space-2);
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.clue-quiz-game #clues li {
+  margin: 0;
+  padding: .65rem .8rem;
+  list-style-position: inside;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.clue-quiz-game #clues li::marker { color: var(--accent); }
+
+.clue-quiz-game #answers {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: var(--quiz-card-gap);
+}
+.clue-quiz-game #answers .button {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: .55rem;
+  inline-size: 100%;
+  min-block-size: 3.25rem;
+  padding: .6rem .7rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: clamp(.875rem, 1.2vw, 1rem);
+  line-height: 1.35;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.clue-quiz-game #answers .button:not([aria-disabled]):hover {
+  border-color: var(--accent);
+  background: var(--quiet-hover);
+}
+.clue-quiz-game #answers .button[data-correct] {
+  border-color: var(--status-complete-ink);
+  background: var(--status-complete-bg);
+  color: var(--status-complete-ink);
+  outline: 1px solid var(--status-complete-ink);
+  outline-offset: 0;
+}
+.clue-quiz-game #answers .button[data-wrong] {
+  border-color: var(--status-ongoing-ink);
+  background: var(--status-ongoing-bg);
+  color: var(--status-ongoing-ink);
+}
+.clue-quiz-game #answers :is([data-correct], [data-wrong])::after {
+  position: absolute;
+  inset: .25rem .4rem auto auto;
+  padding: 0 .15em;
+  border-radius: .2em;
+  background: inherit;
+  line-height: 1.15;
+  pointer-events: none;
+}
+.clue-quiz-game #answers .button:focus-visible,
+.clue-quiz-game #answers .button[data-correct]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.clue-quiz-game .quiz-answer-label { min-inline-size: 0; }
+
+.clue-quiz-game[data-quiz-imagery] #answers .button {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(2.65em, 1fr);
+  align-items: start;
+  gap: .55rem;
+  padding: .35rem .35rem .6rem;
+}
+.clue-quiz-game[data-quiz-imagery] #answers .button > span:first-child {
+  position: absolute;
+  inset: .6rem auto auto .6rem;
+  z-index: 1;
+  color: var(--ink);
+  background: var(--surface);
+  border-color: var(--line);
+  opacity: 1;
+}
+.clue-quiz-game .quiz-answer-image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 5 / 3;
+  object-fit: contain;
+  background: #f5dec0;
+  border-radius: calc(var(--control-radius) - .1rem);
+}
+.clue-quiz-game[data-quiz-imagery] .quiz-answer-label {
+  padding-inline: .35rem;
+  align-self: start;
+}
+
+@media (min-width: 40rem) {
+  .clue-quiz-game .quiz-mode-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    inline-size: min(100%, 28rem);
+  }
+  .clue-quiz-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .clue-quiz-game .hud .stat-chip { grid-template-rows: minmax(1.5em, auto) auto; }
+  .clue-quiz-game #clues { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 58rem) {
+  .clue-quiz-game #answers { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .clue-quiz-game #answers .button { transition: none; }
 }
