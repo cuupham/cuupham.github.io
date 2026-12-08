@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/doan-chu.css">
-  <script type="module" src="/src/pages/doan-chu.js"></script>
+  <link rel="stylesheet" href="/assets/styles/doan-chu.css?v=5d47eafdc0ea">
+  <script type="module" src="/src/pages/doan-chu.js?v=341c7b876ab1"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page doan-chu-page" data-reveal>
     <section class="game doan-chu" aria-labelledby="game-title" data-game-id="doan-chu" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -71,49 +71,53 @@
           <li aria-current="page">Đoán chữ</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Đoán chữ</h1>
-      </div>
       <div class="game-meta">
         <span>Trí tuệ</span>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div class="hud" role="group" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Lượt</span><output id="attempts" aria-label="Số lượt đã dùng" aria-live="off">0/6</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best" aria-label="Số lượt thắng ít nhất" aria-live="off">—</output></p>
-        <p class="stat-chip"><span>Chuỗi thắng</span><output id="streak" aria-label="Số ván thắng liên tiếp" aria-live="off">0</output></p>
-      </div>
-      <div class="play-area">
+      <div class="play-area doan-chu-area" data-phase="ready">
+        <div class="game-heading">
+          <h1 id="game-title">Đoán chữ</h1>
+        </div>
+        <div class="hud doan-chu-hud" role="group" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Lượt</span><output id="attempts" aria-label="Số lượt đã dùng" aria-live="off">0/6</output></p>
+          <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best" aria-label="Số lượt thắng ít nhất" aria-live="off">—</output></p>
+          <p class="stat-chip"><span>Chuỗi thắng</span><output id="streak" aria-label="Số ván thắng liên tiếp" aria-live="off">0</output></p>
+        </div>
         <div class="doan-chu-board" id="board" role="group" tabindex="-1" aria-label="Bảng đoán chữ, 6 hàng và 5 cột" aria-describedby="game-hint"></div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status">Sẵn sàng đoán chữ?</p>
-            <p class="overlay-sub" id="answer"></p>
-            <p class="overlay-sub" id="meaning" hidden></p>
-            <button class="button" id="hint" type="button" aria-controls="meaning" aria-expanded="false" hidden>Gợi ý nghĩa</button>
-            <button class="button" id="start" type="button" aria-describedby="game-status answer" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+        <div class="doan-chu-input">
+          <div class="doan-chu-entry">
+            <div class="doan-chu-keyboard" id="keyboard" role="group" aria-label="Bàn phím chữ"></div>
+            <p class="doan-chu-message" id="message" role="status" aria-atomic="true"></p>
+            <div class="game-overlay" id="game-overlay" data-game-state="opening" data-game-overlay data-start="start" data-replay="start">
+              <div class="overlay-panel">
+                <p id="game-status">Sẵn sàng đoán chữ?</p>
+                <p class="overlay-sub" id="answer"></p>
+                <p class="overlay-sub" id="meaning" hidden></p>
+                <button class="button" id="hint" type="button" aria-controls="meaning" aria-expanded="false" hidden>Gợi ý nghĩa</button>
+                <button class="button" id="start" type="button" aria-describedby="game-status answer" data-game-cta>Bắt đầu</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
+                </div>
+              </div>
             </div>
           </div>
+          <ul class="doan-chu-legend" aria-label="Ý nghĩa các màu">
+            <li><span data-mark="correct" aria-hidden="true">✓</span> Đúng vị trí</li>
+            <li><span data-mark="present" aria-hidden="true">↔</span> Sai vị trí</li>
+            <li><span data-mark="absent" aria-hidden="true">–</span> Không có</li>
+          </ul>
+          <p class="game-hint" id="game-hint">5 chữ cái không dấu · 6 lượt · Enter để đoán.</p>
+        </div>
+        <div class="game-toolbar doan-chu-tools" role="group" aria-label="Công cụ trò chơi">
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          <button type="button" data-game-restart="start">Chơi lại</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
         </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start">Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">Nhập 5 chữ cái không dấu rồi bấm Enter để đoán. Bạn có 6 lượt.</p>
-      <div class="doan-chu-keyboard" id="keyboard" role="group" aria-label="Bàn phím chữ"></div>
-      <p class="doan-chu-message" id="message" role="status" aria-atomic="true"></p>
-      <ul class="doan-chu-legend" aria-label="Ý nghĩa các màu">
-        <li><span data-mark="correct" aria-hidden="true">✓</span> Đúng vị trí</li>
-        <li><span data-mark="present" aria-hidden="true">↔</span> Sai vị trí</li>
-        <li><span data-mark="absent" aria-hidden="true">–</span> Không có</li>
-      </ul>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

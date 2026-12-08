@@ -70,6 +70,9 @@ const KEY_ROWS = [
 initThemeToggle();
 initReveal();
 
+const game = document.querySelector('.doan-chu');
+const area = game.querySelector('.doan-chu-area');
+const siteHeader = document.querySelector('.site-header');
 const board = document.querySelector('#board');
 const overlay = document.querySelector('#game-overlay');
 const gameStatus = document.querySelector('#game-status');
@@ -181,6 +184,19 @@ function scoreGuess(word, target) {
   return marks;
 }
 
+function showPlayArea() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = area.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const options = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(options);
+  else window.scrollBy(options);
+}
+
 function startRound() {
   const choices = wordList.filter(word => word !== solution);
   solution = choices[Math.floor(Math.random() * choices.length)];
@@ -202,16 +218,21 @@ function startRound() {
   }
 
   overlay.hidden = true;
+  area.dataset.phase = 'playing';
   hintButton.hidden = true;
   hintButton.setAttribute('aria-expanded', 'false');
   hintButton.textContent = 'Gợi ý nghĩa';
   meaning.hidden = true;
+  meaning.textContent = '';
+  answer.textContent = '';
   message.textContent = 'Lượt 1. Nhập 5 chữ cái.';
   board.focus({ preventScroll: true });
-  keyboard.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  showPlayArea();
 }
 
 function finishRound(won) {
+  const active = document.activeElement;
+  const revealResult = board.contains(active) || keyboard.contains(active);
   if (won) record.best = Math.min(record.best ?? used, used);
   record.streak = won ? record.streak + 1 : 0;
   try {
@@ -224,8 +245,13 @@ function finishRound(won) {
   meaning.textContent = WORDS[solution];
   hintButton.hidden = false;
   startButton.textContent = 'Chơi lại';
+  area.dataset.phase = 'finished';
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
-  startButton.focus();
+  if (revealResult) {
+    startButton.focus({ preventScroll: true });
+    showPlayArea();
+  }
   for (const button of keys.values()) button.disabled = true;
 }
 
@@ -305,13 +331,24 @@ keyboard.addEventListener('click', event => {
   if (event.detail && overlay.hidden) board.focus({ preventScroll: true });
 });
 
-document.addEventListener('keydown', event => {
+area.addEventListener('keydown', event => {
   if (!overlay.hidden || event.altKey || event.ctrlKey || event.metaKey || event.isComposing) return;
-  if (event.key === 'Enter' && event.target.closest('button, a')) return;
+  if (!board.contains(event.target) && !keyboard.contains(event.target)) return;
+  if (event.key === 'Enter' && event.target.closest('button')) return;
   const key = /^[a-z]$/i.test(event.key) ? event.key.toUpperCase() : event.key;
   if (!keys.has(key)) return;
   event.preventDefault();
   if (!event.repeat || key === 'Backspace') handleKey(key);
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (fullscreen === wasFullscreen) return;
+  wasFullscreen = fullscreen;
+  requestAnimationFrame(() => {
+    if (fullscreen || area.contains(document.activeElement)) showPlayArea();
+  });
 });
 
 renderHud();
