@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/phi-ngua.css">
-  <script type="module" src="/src/pages/phi-ngua.js"></script>
+  <link rel="stylesheet" href="/assets/styles/phi-ngua.css?v=9d60c368ff33">
+  <script type="module" src="/src/pages/phi-ngua.js?v=789c751b9657"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -85,37 +85,49 @@
         <p class="stat-chip"><span>Mạng còn lại</span><output id="lives" aria-live="off">3</output></p>
         <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0 m</output></p>
       </div>
-      <div class="play-area" id="play-area" data-phase="ready">
-        <canvas id="track" width="640" height="380" tabindex="-1" role="img" aria-label="Đường đua ngựa" aria-describedby="game-hint">Đường đua ngựa</canvas>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status">Sẵn sàng phi ngựa?</p>
-            <p class="overlay-sub" id="game-summary">Bạn có 3 mạng. Mỗi lần qua rào được 10 điểm.</p>
-            <button class="button" id="start" type="button" data-game-cta>Bắt đầu</button>
-            <button class="button" id="restart" type="button" hidden data-game-cta>Chơi lại</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/dua-thuyen.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="phi-ngua-action-surface">
+        <div class="play-area" id="play-area" data-phase="ready">
+          <canvas id="track" width="640" height="380" tabindex="-1" role="img" aria-label="Đường đua ngựa" aria-describedby="game-hint">Đường đua ngựa</canvas>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
+            <div class="overlay-panel">
+              <p id="game-status">Sẵn sàng phi ngựa?</p>
+              <p class="overlay-sub" id="game-summary">Bạn có 3 mạng. Mỗi lần qua rào được 10 điểm.</p>
+              <button class="button" id="start" type="button" data-game-cta>Bắt đầu</button>
+              <button class="button" id="restart" type="button" hidden data-game-cta>Chơi lại</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/dua-thuyen.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
+        <div class="phi-ngua-controls" role="group" aria-label="Điều khiển phi ngựa">
+          <button id="speed-up" type="button" disabled>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6m8-12 6 6-6 6"></path></svg>
+            Tăng tốc
+          </button>
+          <button id="jump" type="button" disabled>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 7-7 7 7m-7-7v16"></path></svg>
+            Nhảy
+          </button>
+        </div>
+        <div class="phi-ngua-rhythm" aria-hidden="true">
+          <span>Nhịp tăng tốc</span>
+          <div class="phi-ngua-meter" id="rhythm"><i></i></div>
+        </div>
       </div>
+      <p id="round-status" role="status">Đang chờ bắt đầu.</p>
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
         <a class="game-toolbar-library" href="/games/">Về thư viện</a>
         <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm Space để tăng tốc, ↑ hoặc W để nhảy qua rào.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm đường đua để tăng tốc, vuốt lên để nhảy qua rào.</span>
-        <span class="game-hint-detail">Tăng tốc khi vạch nhịp vào vùng xanh.</span>
+        <span class="game-control-line"><strong>Bàn phím</strong> Space để tăng tốc; ↑ hoặc W để nhảy.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Dùng hai nút dưới đường đua. Bạn cũng có thể chạm đường đua để tăng tốc hoặc vuốt lên để nhảy.</span>
+        <span class="game-hint-detail">Tăng tốc khi vạch nhịp vào vùng xanh. Nhảy khi ngựa đến gần rào.</span>
       </p>
-      <div class="phi-ngua-rhythm" aria-hidden="true">
-        <span>Nhịp tăng tốc</span>
-        <div class="phi-ngua-meter" id="rhythm"><i></i></div>
-      </div>
-      <p id="round-status" role="status">Đang chờ bắt đầu.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
