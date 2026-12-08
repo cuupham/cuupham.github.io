@@ -24,8 +24,8 @@ export const CHUONG = {
     "Dư ngồi cạnh vá bao, đột nhiên hỏi nếu anh về thì nhờ mang hộ thư. Tấn nhận, sự tin cậy lần này chỉ nặng bằng một phong giấy. Lưu về trọ gặp Miên đang hong vải băng. Cậu giúp kẹp bằng tay trái, kể chuyện đôi vòng.",
     "“Thục có lấy lại được tiền không?” cô hỏi.",
     "“Phải chờ quyết định xử lý vật nộp và quyền của từng người,” cậu đáp. “Chưa ai hứa.”",
-    "Thục khép cuốn ghi chi tiêu, nhưng không cất ngay vào túi. Bà để nó trên đầu gối một lúc, như thể những khoản gạo, chum nước và đôi vòng vẫn đang nhìn lại mình. Vỹ không đưa tay lấy cuốn sổ. Lần này ông phải để vợ tự giữ phần đời sống bà đã đem ra đặt giữa buổi hỏi, thay vì biến nó thành lời biện hộ cho ông.",
-    "Miên gật rồi kéo dây hong thấp xuống cho cậu khỏi với. Bên kia lạch, mái nhà Vỹ còn sáng tới khuya. Một túi tiền đã tìm được người đặt, nhưng không mua nổi sự yên ổn mà bà tưởng có thể mang về cho cả nhà."
+    "Trước lúc Lưu rời trạm, Thục đã khép cuốn ghi chi tiêu, nhưng không cất ngay vào túi. Bà để nó trên đầu gối một lúc, như thể những khoản gạo, chum nước và đôi vòng vẫn đang nhìn lại mình. Vỹ không đưa tay lấy cuốn sổ. Lần này ông phải để vợ tự giữ phần đời sống bà đã đem ra đặt giữa buổi hỏi, thay vì biến nó thành lời biện hộ cho ông.",
+    "Trở lại chỗ hong vải, Miên gật rồi kéo dây hong thấp xuống cho cậu khỏi với. Bên kia lạch, mái nhà Vỹ còn sáng tới khuya. Một túi tiền đã tìm được người đặt, nhưng không mua nổi sự yên ổn mà bà tưởng có thể mang về cho cả nhà."
   ]
 };
 

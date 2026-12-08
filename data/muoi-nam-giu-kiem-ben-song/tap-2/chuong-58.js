@@ -23,8 +23,8 @@ export const CHUONG = {
     "Lưu không nhận đó là câu trả lời đã đủ, nhưng cậu cất giấy cùng hồ sơ nguồn, tách khỏi đường vận chuyển hòm vừa được xác nhận. Miên ngồi cạnh sửa túi thuốc, nghe xong bảo tới cảng cô cũng phải tự tìm cửa xin học, không ai biết trước người ở đó sẽ trả lời ra sao.",
     "Cậu nhìn những mũi khâu cô tháo vì lệch, hỏi có cần giữ đèn không. Cô đặt đèn lên ghế thấp, bảo để đó chắc hơn tay cậu đang mỏi. Cả hai cùng dịch bàn cho ánh sáng tới được mép vải.",
     "Tối, trạm gửi bản cải chính cuối cùng cho những bến từng nhận tin khoản thiếu. Lưu nhìn danh sách đã đánh dấu tuyến chuyển, nghĩ Tấn có thể sẽ về trước tờ giấy một đoạn đường. Nhưng lần này phía sau anh có người đang gửi lời sửa, không còn chỉ gửi lời buộc tội.",
-    "Lưu nhìn nút dây lỏng trên bao giấy, không siết thêm. Đoạn dây mới không phải dấu chứng của thanh kiếm, cũng không phải lời hứa Tấn sẽ quay lại đúng ngày. Nó chỉ giữ những trang giấy khỏi xô lệch trên đường đi. Cậu để nút ở mức tháo được, như cách mọi người vừa học phải giữ một kết luận: chắc phần đã rõ, mở phần còn phải hỏi.",
-    "Cậu buộc bao giấy bằng đoạn dây xanh mới, để nút lỏng vừa đủ tháo. Chỗ trống trên phản bên kia đã có hành lý một khách chở nong, tiếng người hỏi nước nóng thay dần tiếng đếm những ngày phải đợi."
+    "Lưu buộc bao giấy bằng đoạn dây xanh mới, để nút lỏng vừa đủ tháo, rồi nhìn nút dây mà không siết thêm. Đoạn dây mới không phải dấu chứng của thanh kiếm, cũng không phải lời hứa Tấn sẽ quay lại đúng ngày. Nó chỉ giữ những trang giấy khỏi xô lệch trên đường đi. Cậu để nút ở mức tháo được, như cách mọi người vừa học phải giữ một kết luận: chắc phần đã rõ, mở phần còn phải hỏi.",
+    "Chỗ trống trên phản bên kia đã có hành lý một khách chở nong, tiếng người hỏi nước nóng thay dần tiếng đếm những ngày phải đợi."
   ]
 };
 

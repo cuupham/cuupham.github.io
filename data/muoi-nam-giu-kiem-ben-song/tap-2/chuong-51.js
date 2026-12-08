@@ -22,7 +22,7 @@ export const CHUONG = {
     "Khi bước ra, Sửu đứng cạnh Tấn rất lâu rồi xin lỗi chuyện đã chuyển lời bù tiền.",
     "“Nếu còn nhớ gì thì cứ nói trong trạm,” Tấn nói, không nhận lời xin lỗi thay cho lời khai. “Còn việc hai người có uống trà lại với nhau không hãy để sau.”",
     "Chiều muộn, Lưu đi đoạn ngắn sau hiên, bàn tay phải mở dọc hông. Miên đếm cho cậu ba lượt rồi bảo đủ. Tấn ngang qua, lần này không có người theo nhắc giờ về. Anh đứng nhìn lối rẽ ra chợ, cuối cùng đi mua một bó rau cho bữa tối chung.",
-    "Tấn không vội gấp tờ lệnh lại. Anh để nó nằm phẳng trên đầu gối, nhìn dấu niêm đã mở như nhìn một cánh cửa vừa thôi khóa mà ngoài sân vẫn còn người xét sổ. Nhạn cũng không giục anh đứng dậy. Bà chờ anh tự chọn lúc rời bậc thềm, còn Lưu giữ tấm ván kê yên để những chữ vừa viết không bị gió lật.",
+    "Tấn xách bó rau trở lại, tờ lệnh đã gấp trong túi áo. Anh không còn phải ngồi chờ ai nhắc giờ về; dấu niêm đã mở nằm yên cùng giấy hẹn, còn việc xét sổ ngoài sân vẫn tiếp tục theo phần của nó. Lưu nhìn bó rau rồi cất tấm ván kê, để buổi chiều khép lại bằng một bữa tối Tấn tự chọn mua.",
     "Trong phòng Kha, hai tờ giấy được đặt cạnh nhau: một tờ đã cho người rời chỗ bị giữ, một tờ còn chờ trả lại tên sạch. Ngoài bến, tiếng Nhạn gọi đếm bao vang lên, rõ từng số giữa mùi muối ẩm."
   ]
 };
