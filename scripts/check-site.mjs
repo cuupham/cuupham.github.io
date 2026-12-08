@@ -387,9 +387,14 @@ async function main() {
   await check('Relation members and labels', () => checkRelations(infos));
 
   await check('Proper names: screenshot paragraph excludes ordinary sentence and dialogue starts', async () => {
-    const { CHUONG } = await import('../data/muoi-nam-giu-kiem-ben-song/tap-1/chuong-1.js');
     const { PROPER_NAME_SEEDS } = await import('../src/features/novel/proper-name-seeds.js');
-    const result = await marked(CHUONG.noiDung, PROPER_NAME_SEEDS['muoi-nam-giu-kiem-ben-song']);
+    const paragraphs = [
+      'Tạ Lưu đang ở Bến Vạc.',
+      'Đoạn đệm.',
+      'Vũ Nghiêm trở về.',
+      'Chiều xuống, Lưu mang cháo. Nghiêm đang tháo nẹp. “Mai con sang.” Lưu nhận lời. Lưu dừng tay.',
+    ];
+    const result = await marked(paragraphs, PROPER_NAME_SEEDS['muoi-nam-giu-kiem-ben-song']);
     assert.deepEqual(result.at(-1), ['Lưu', 'Nghiêm', 'Lưu', 'Lưu']);
     assert.ok(result[0].includes('Tạ Lưu'), 'First paragraph is missing Tạ Lưu');
     assert.ok(result[0].includes('Bến Vạc'), 'First paragraph is missing Bến Vạc');
