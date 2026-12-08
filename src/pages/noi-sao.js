@@ -17,6 +17,9 @@ const DIRECTIONS = {
   ArrowRight: [1, 0],
 };
 
+const game = document.querySelector('.noi-sao-game');
+const deck = game.querySelector('.noi-sao-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#sky');
 const context = canvas.getContext('2d');
@@ -118,24 +121,44 @@ function isPlaying() {
   return playArea.dataset.phase === 'playing';
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
+function ownsGameFocus() {
+  return document.fullscreenElement === game || deck.contains(document.activeElement);
+}
+
 function startRound() {
   if (isPlaying()) return;
   unlockAudio();
   best = Math.max(best, loadBest());
-  const now = performance.now();
-  round = { deadline: now + ROUND_SECONDS * 1000, completed: 0, score: 0 };
+  round = { completed: 0, score: 0 };
   nextConstellation();
   playArea.dataset.phase = 'playing';
   overlay.hidden = true;
   canvas.tabIndex = 0;
   status.textContent = 'Đang chơi. Hãy nối sao số 1.';
   canvas.focus({ preventScroll: true });
+  showPlayDeck();
+  const now = performance.now();
+  round.deadline = now + ROUND_SECONDS * 1000;
   updateHud(ROUND_SECONDS);
   draw(now);
   frameId = requestAnimationFrame(tick);
 }
 
 function finishRound(won, now) {
+  const revealResult = ownsGameFocus();
   cancelAnimationFrame(frameId);
   const remainingSeconds = Math.floor(Math.max(0, round.deadline - now) / 1000);
   const bonus = won ? remainingSeconds * POINTS_PER_SECOND : 0;
@@ -147,11 +170,14 @@ function finishRound(won, now) {
   summary.textContent = won
     ? `Bạn được ${round.score} điểm, gồm ${bonus} điểm thưởng thời gian.`
     : `Bạn đã nối ${round.completed}/${GOAL} chòm sao và ghi ${round.score} điểm.`;
-  status.textContent = `${gameStatus.textContent} ${summary.textContent}`;
+  status.textContent = `${gameStatus.textContent} ${round.score} điểm.`;
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (revealResult) {
+    restartButton.focus({ preventScroll: true });
+    showPlayDeck();
+  }
   updateHud(remainingSeconds);
   draw(now);
   if (won) {
@@ -342,6 +368,18 @@ canvas.addEventListener('click', event => {
     canvas.focus({ preventScroll: true });
     connectStar(star, performance.now());
   }
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  const changed = fullscreen !== wasFullscreen;
+  wasFullscreen = fullscreen;
+  if (!changed) return;
+
+  requestAnimationFrame(() => {
+    if (isPlaying() || (playArea.dataset.phase === 'finished' && ownsGameFocus())) showPlayDeck();
+  });
 });
 
 updateHud(ROUND_SECONDS);
