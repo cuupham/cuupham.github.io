@@ -15,7 +15,7 @@ export const CHUONG = {
     "Sau lễ, có người xin mượn giấy riêng để dựng một bản kể cho lớp. Hòe chỉ chuyển những bài nghề đã cho phép, giữ các lá thư và tên Bách ngoài phần công khai.",
     "“Không ghép giọng,” Miên nói. Không có bản tiếng của Kha được tạo từ lời người khác nhớ. Trong kho, máy vẫn là máy đọc những rãnh đã được ghi khi người gửi còn sống, không có đường tới người vừa mất. Cô không phải giải thích thêm để được giữ câu từ chối ấy.",
     "Sáng tuần sau, chiếc chuông ở lớp vang vì người học việc không đọc được một vạch. Người dạy mới cho dừng, sửa chỗ ánh sáng rồi ghi lượt dở trước khi mở lại.",
-    "“Người dạy mới đã cho dừng và ghi lượt dở,” người nhận tủ giấy kể lại cho Miên. Cô không đứng đó coi ai làm giống Kha chưa. Đội cứu hộ của cô còn ca được người phó giữ, ngày trở lại sẽ do họ cùng xếp khi cô đủ sức. Một hệ thống có người thay không làm nỗi trống ở ghế bên cửa sổ nhẹ đi ngay.",
+    "“Lớp đã mở lại chưa?” Miên hỏi người nhận tủ giấy. Cô không đứng đó coi ai làm giống Kha chưa. Đội cứu hộ của cô còn ca được người phó giữ, ngày trở lại sẽ do họ cùng xếp khi cô đủ sức. Một hệ thống có người thay không làm nỗi trống ở ghế bên cửa sổ nhẹ đi ngay.",
     "Sen về Bãi Vành sau khi có người đi cùng và lịch tàu phù hợp. Trước lúc rời, bác đưa Miên chiếc áo cúc gỗ, hỏi cô muốn giữ hay để bác mang.",
     "“Cháu xin giữ,” cô nói, gấp chậm vì cứ tới tay áo trái lại ngừng. Bác không giục. Ngoài cửa có người chờ nhận túi, không chờ nhận một lời cam kết làm tiếp mọi việc của cháu. Họ hẹn viết thư về những chuyện thường ngày, cả ngày không có tin gì về cân hay neo.",
     "Đêm trước bữa sáng ấy, Miên để quả chặn giấy trên bàn, không đặt nó lên lịch như một mệnh lệnh cho ngày mai.",
