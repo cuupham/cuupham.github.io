@@ -105,17 +105,19 @@ function move(direction) {
     new Set(spawned ? [spawned.tile.id] : []),
     new Set(result.merged),
   );
+  const hasMoves = canMove(board);
   if (!won && hasTileAtLeast(board, WIN_TILE_VALUE)) {
     won = true;
-    awaitingContinue = true;
-    statusEl.textContent = `Bạn đã đạt ${WIN_TILE_VALUE}!`;
-    gameOverlay.show('Bạn thắng!', `Bạn đã ghép được ô ${WIN_TILE_VALUE} với ${score} điểm.`, 'Chơi lại', 'Chơi tiếp');
+    awaitingContinue = hasMoves;
+    over = !hasMoves;
+    statusEl.textContent = hasMoves ? `Bạn đã đạt ${WIN_TILE_VALUE}!` : `Bạn đã đạt ${WIN_TILE_VALUE} và hết nước đi.`;
+    showPhase('end', 'Bạn thắng!', `Bạn đã ghép được ô ${WIN_TILE_VALUE} với ${score} điểm.`, 'Chơi lại', hasMoves ? 'Chơi tiếp' : null);
     return;
   }
-  if (!canMove(board)) {
+  if (!hasMoves) {
     over = true;
     statusEl.textContent = `Hết nước đi. Điểm của bạn: ${score}.`;
-    gameOverlay.show('Hết nước đi!', `Điểm của bạn: ${score}.`, 'Chơi lại');
+    showPhase('end', 'Hết nước đi!', `Điểm của bạn: ${score}.`, 'Chơi lại');
   }
 }
 
@@ -125,10 +127,11 @@ const KEY_DIRECTIONS = {
   a: 'left', d: 'right', w: 'up', s: 'down',
 };
 
-document.addEventListener('keydown', event => {
+boardEl.addEventListener('keydown', event => {
+  if (event.ctrlKey || event.altKey || event.metaKey || event.defaultPrevented) return;
   const direction = KEY_DIRECTIONS[event.key.toLowerCase()];
   if (!direction) return;
-  if (!started || over) return;
+  if (!started || over || awaitingContinue) return;
   event.preventDefault();
   move(direction);
 });
@@ -147,14 +150,23 @@ boardEl.addEventListener('touchend', event => {
   move(direction);
 }, { passive: true });
 
+boardEl.addEventListener('touchcancel', () => { touchStart = null; });
+
+function showPhase(phase, ...args) {
+  overlay.dataset.overlayPhase = phase;
+  gameOverlay.show(...args);
+}
+
 overlayButton.addEventListener('click', () => {
   newGame();
   startPlaying();
 });
 
 overlaySecondary.addEventListener('click', () => {
+  if (!awaitingContinue) return;
   awaitingContinue = false;
   gameOverlay.hide();
+  boardEl.focus({ preventScroll: true });
   statusEl.textContent = 'Chơi tiếp — ghép lên cao hơn nữa.';
 });
 
@@ -165,8 +177,9 @@ restartButton.addEventListener('click', () => {
 
 function startPlaying() {
   started = true;
+  boardEl.focus({ preventScroll: true });
   statusEl.textContent = 'Dùng phím mũi tên, WASD hoặc vuốt để trượt các ô.';
 }
 
 newGame();
-gameOverlay.show('2048', `Trượt các ô để ghép hai số giống nhau thành số lớn hơn. Đạt ${WIN_TILE_VALUE} để thắng.`, 'Bắt đầu');
+showPhase('opening', '2048', `Trượt các ô để ghép hai số giống nhau thành số lớn hơn. Đạt ${WIN_TILE_VALUE} để thắng.`, 'Bắt đầu');

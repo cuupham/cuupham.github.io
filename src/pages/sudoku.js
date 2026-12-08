@@ -150,7 +150,11 @@ const cells = positions.map((_, index) => {
   cell.type = 'button';
   cell.className = 'sudoku-cell';
   cell.addEventListener('focus', () => selectCell(index));
-  cell.addEventListener('click', () => selectCell(index));
+  // A pointer click does not focus buttons on every browser. Keep the visible
+  // selection and keyboard focus on the same cell without scrolling a touch board.
+  cell.addEventListener('click', () => {
+    if (document.activeElement !== cell) cell.focus({ preventScroll: true });
+  });
   return cell;
 });
 board.append(...cells);
@@ -384,6 +388,7 @@ const moves = {
 
 board.addEventListener('keydown', event => {
   if (round.finished || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== cells[round.selected]) return;
   const move = moves[event.key];
   if (move) {
     event.preventDefault();
