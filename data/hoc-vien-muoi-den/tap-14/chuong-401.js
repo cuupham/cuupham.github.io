@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Lệ mở phiếu của Vân vào buổi sáng mưa bụi bám trên cửa kính. Hai phần đã làm đúng nằm cạnh phần chưa đủ, nét mực đều nhau, không phần nào được tô đậm để che phần còn lại. Cô nhìn hai phần đạt lâu hơn phần thiếu, rồi tự hỏi mình đang muốn Vân học tiếp hay muốn một kết quả tròn để bớt áy náy. Câu hỏi ấy làm tay cô chậm lại; nó không được phép thay Vân trả lời.",
     "“Vân chưa thuận học thêm,” Lệ nói với Thoa khi đặt tờ giải thích xuống dưới phiếu. “Trên bàn chỉ có câu hỏi xin xem khả năng, không có chiếc ghế nào được nhận hộ.”",
-    "Cô viết trước thời gian còn lại và người có quyền quyết khoản chi cho một buổi bổ sung. Muốn giúp cũng phải chờ Vân consent và quỹ riêng được xác nhận.",
+    "Cô viết trước thời gian còn lại và người có quyền quyết khoản chi cho một buổi bổ sung. Muốn giúp cũng phải chờ Vân thuận và quỹ riêng được xác nhận.",
     "Chi trả lời bằng bản gửi tới rằng khoản dự phòng sửa tài liệu còn một phần, nhưng tiền ấy không tự thành công học hay công người thay.",
     "“Nghĩa vụ đã nhận phải đối chiếu trước,” Chi ghi trong bản ấy. Vật tư và ca trực chưa đủ chứng từ vẫn giữ nguồn xét riêng, không bị lấy làm chỗ lấp.",
     "Ngạn nhận một lượt rà sổ có trả công, chỉ tìm những dòng đã ghi. Cậu không được chuyển khoản dự phòng theo ý mình.",

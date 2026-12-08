@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "“Đường tìm người hiện tại, bản nào được giữ khi nghi sai, ai trả lời nếu người giữ phát hành nghỉ?” Thoa ghi ba điều cần quyết trên trang thiếu liên hệ, trước giờ Lệ nhận việc. Người có quyền tại bến xác nhận từng đường trong thời hạn lớp.",
     "Lệ chỉ tới bàn khi tay đủ ấm để làm phần ngắn, đọc lại tên vai trò với giờ thực. Một ô có tên không thể thay lời người ấy đã thuận nhận việc. Tên trong bảng chỉ có nghĩa khi người mang tên đã nói thuận.",
-    "Dậu đề nghị thêm mũi tên từ người đã rời ca sang đầu mối bến, nhưng bản thu nhỏ khiến hai đường hỏi tiền và hỏi trạng thái nhập vào nhau. Người đọc mẫu thử đi nhầm sang người xét công. Họ dừng trước khi phát cho Vân.",
+    "Dậu đề nghị trong bản gửi kèm thêm mũi tên từ người đã rời ca sang đầu mối bến, nhưng bản thu nhỏ khiến hai đường hỏi tiền và hỏi trạng thái nhập vào nhau. Người đọc mẫu thử đi nhầm sang người xét công. Họ dừng trước khi phát cho Vân.",
     "“Tôi nhận bố cục chưa rõ.” Lệ đưa hành động cùng đầu mối lên một mặt thay vì nối thêm đường ngoằn ngoèo. Người giữ phát hành địa phương chọn cách nói quen ở bến, không bị buộc dùng từng chữ của tác giả.",
     "Một người khác đọc bản mới khi Lệ không tham dự, tìm được đường trả lời hiện tại, cách giữ bản nghi sai và nơi chuyển yêu cầu công. Lượt ấy chỉ kiểm khả năng tìm ba việc trên mẫu cụ thể, không phải kỳ đánh giá học viên.",
     "“Không được đổi số đo gốc hoặc suy từ một trạng thái giấy sang mở nguồn.” Khuê ghi khi xem phần giới hạn. Khi điều kiện ấy được xác nhận, người có quyền mới cho dùng mẫu sửa trong buổi thứ hai đã nhận.",
