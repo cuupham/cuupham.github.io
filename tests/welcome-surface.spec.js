@@ -140,3 +140,25 @@ test('Welcome invitation keeps one filled action and a clear direct link', async
   await page.keyboard.press('Enter');
   await expect(page.locator('#library-title')).toBeFocused();
 });
+
+test('Welcome direct link preserves native modified clicks without dismissing the current tab', async ({ page, context }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  const welcome = page.locator('#welcome');
+  const direct = page.getByRole('link', { name: 'Vào kho sáng tác →', exact: true });
+  await expect(direct).toBeVisible();
+  const [opened] = await Promise.all([
+    context.waitForEvent('page', { timeout: 5000 }),
+    direct.click({ modifiers: ['ControlOrMeta'] }),
+  ]);
+  try {
+    await expect(opened).toHaveURL(new URL('/#library', page.url()).href);
+    await expect(opened.locator('#library-title')).toBeVisible();
+    await expect(welcome).toBeVisible();
+  } finally {
+    await opened.close();
+  }
+  await direct.press('Enter');
+  await expect(welcome).toBeHidden();
+  await expect(page.locator('#library-title')).toBeFocused();
+});
