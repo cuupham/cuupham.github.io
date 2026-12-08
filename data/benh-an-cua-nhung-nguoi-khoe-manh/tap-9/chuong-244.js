@@ -8,7 +8,7 @@ export const CHUONG = {
     "Anh nhìn dòng công vừa qua rồi nhấc tay khỏi sổ. Anh đã hy vọng hỏi được nơi giữ giấy để khỏi phải đổi thêm buổi. Bây giờ trong túi chỉ có tờ giờ gọi và mẩu câu đã đọc ở cửa.",
     "“Mai có cần tôi đứng thêm không?” người bạn hỏi.",
     "Anh bảo sẽ nghe qua máy. Chỗ ở sân có lúc xe vào liên tục, anh phải tìm một quãng ra phía cửa để nghe. Bạn anh giữ chìa thêm đến khi xe kia dừng hẳn, rồi mới trao cả sổ lẫn vị trí.",
-    "Tới giờ, anh gọi đúng số quầy. Chị nhận hỏi ở đâu có thể nghe rõ, anh đứng lui sau bức tường chắn tiếng máy rồi đọc số trên tờ anh giữ ở nhà. Bàn giấy rời nghe qua cuộc nối máy từ quầy.",
+    "Tới giờ, anh gọi đúng số quầy. Chị nhận hỏi ở đâu có thể nghe rõ, anh đứng lui sau bức tường chắn tiếng máy rồi đọc số đã ghi trên tờ giờ gọi. Bàn giấy rời nghe qua cuộc nối máy từ quầy.",
     "“Nếu anh tìm được giấy có số giao hay một nơi từng nhận của đúng mục, bàn có thể nhận lời báo theo đường này,” người giữ sổ nói sau khi dò lại lời cũ và đọc phần thuộc số tiếp nhận. “Phần đã tra chưa có tờ đáp được câu hỏi của anh.”",
     "Anh lấy mẩu đã chép từ cửa ra. Qua điện thoại, chị ở quầy đọc bản tạm đang đặt tại chỗ dán cũ. Anh muốn nghe đoạn thay cho câu khẳng định chuyển giấy. Chị đọc xong, anh kéo một nét ngang qua câu cũ trên mẩu của mình.",
     "“Tờ tôi chép có cần gửi lại để chị biết không?” anh hỏi.",

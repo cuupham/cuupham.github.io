@@ -18,7 +18,7 @@ export const CHUONG = {
     "Người giữ sổ đọc câu chị ghi, gạch đi một chữ hết. Ông đã kiểm quãng được hỏi ở tập chờ, và chị đã xem dòng trong sổ. Ông ký cạnh đoạn chỉ đúng việc hôm nay.",
     "Khi trở về, Tâm mở bản rút. Anh viết số tiếp nhận lời hỏi đủ chữ. Cạnh ô chưa có số giao, anh đặt giới hạn phần đã tra theo lời người giữ sổ, với chỗ để nhìn lại chữ ký.",
     "Tâm lật tờ ghi của mình lên. Trước kia anh để chung một dấu gạch cho ô trống trên sổ và cho đoạn chưa tìm được trong tập chờ. “Nếu lần tới có người giữ sổ khác đưa ra một cuốn còn nguyên, anh gạch vào tờ nào?” người xem hỏi.",
-    "“Em sẽ cần biết cuốn đó thuộc quãng nào trước,” Tâm đáp.",
+    "“Tôi sẽ cần biết cuốn đó thuộc quãng nào trước,” Tâm đáp.",
     "Anh viết một dòng cho thứ chị vừa nhìn tận mắt. Dòng sau nói đến phần người giữ sổ đã tự tra rồi báo lại. Người xem kéo tờ đã ký sang cho anh đối đúng câu. Anh thấy mình suýt dùng cùng một động từ cho cả hai.",
     "Hảo lấy ngón tay chặn lại chỗ sẽ đưa lên bản ngoài. Bà đọc cho anh nghe câu cũ đã khiến người xem đi lạc, rồi nhờ anh tự đọc câu mới. Đến chữ lời hỏi, người đối diện đặt bút xuống, nói từ đó chị có thể tìm lại đúng tập.",
     "Người xem giấy bảo để nguyên phần câu ban đầu ở một tờ khác cho chị còn chỉ được mình đã đi lạc từ đâu. Hảo lấy một bìa mỏng, ghi ngày nhận bản. Bà đưa lại người xem để chị tự cất tờ ghi bước tra.",

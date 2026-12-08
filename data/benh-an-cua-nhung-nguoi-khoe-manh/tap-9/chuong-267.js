@@ -21,6 +21,6 @@ export const CHUONG = {
     "“Chị cho tôi chép giờ của ngày khác nhé?” anh hỏi. “Tôi về xem nhà có ai nhận việc mình để lại không, rồi mới tính lượt.”",
     "“Chỗ này đã có người đầu buổi. Anh gọi trước nếu định đến sát giờ cuối.”",
     "Chị kéo tấm bìa nghiêng về phía ghế. Anh chép cả mốc cuối, rồi đặt ngón tay lên đó như giữ chỗ cho việc phải tính. Chị hỏi có muốn giữ lượt. Anh nói để mình hỏi người ở nhà trước.",
-    "Khi anh đi, chị quay gờ bìa vào trong để phần mép khỏi đè lên số. Sau tấm bìa, bà Hảo đã khóa ngăn giữ nguồn. Người qua cửa vẫn có thể dừng ở tờ lớn và đọc đến hết. Chị nhìn khoảng trống ấy thêm một lúc, như cân xem lời hẹn nào thực sự có người giữ. Hảo kéo ghế về một bên khi người xem bước vào. Trên bàn có hai bản, một tờ giờ và một ô dành cho người giữ tập."
+    "Khi anh đi, chị quay gờ bìa vào trong để phần mép khỏi đè lên số. Sau tấm bìa, bà Hảo đã khóa ngăn giữ nguồn. Người qua cửa vẫn có thể dừng ở tờ lớn và đọc đến hết. Chị nhìn khoảng trống ấy thêm một lúc, như cân xem lời hẹn nào thực sự có người giữ. Khoảng trống trên tờ giờ vẫn để nguyên, còn tờ lớn ngoài cửa đủ rõ để người qua đọc hết câu sửa."
   ]
 };

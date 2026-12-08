@@ -11,7 +11,7 @@ export const CHUONG = {
     "Anh nghe hết rồi hỏi có cần nói người đứng thay đã lấy bao nhiêu. Chị nhắc họ chỉ đang hỏi quãng của anh. Anh tự ghi chữ chưa có khoản ở dưới giờ rời sân. Chữ cuối lệch vì người đi ngang cầm đầu dây quệt qua mép sổ.",
     "“Vậy nếu có lần người ta cần tôi đi hỏi, lúc nào họ báo ai gánh phần ở sân?”",
     "Chị hỏi anh có muốn dùng câu ấy khi họ xem lại cách sắp lượt không. Anh muốn dùng phần cần biết trước khi đi, cùng việc công chuyến đã thuộc người nhận. Anh chọn bỏ số trên mẩu giấy và giữ chuyện sân trong phạm vi đã nói.",
-    "“Anh có muốn dùng câu ấy khi họ xem lại cách sắp lượt không?” chị hỏi. “Chỉ phần anh duyệt mới đi tiếp, số trên mẩu giấy tôi bỏ ra.” Anh muốn dùng phần cần biết trước khi đi, cùng việc công chuyến đã thuộc người nhận. Anh chọn bỏ số trên mẩu giấy và giữ chuyện sân trong phạm vi đã nói.",
+    "Chị đọc lại bằng cách gọi nó là một quãng cần có người thay. Anh nhắc rằng có người thay thì xe đi được, còn anh vẫn mất chuyến. Đầu dây đọc lại hai vế. Chị cho anh nghe mốc có thể hỏi việc chuyển lời, và để anh chọn có muốn nghe lại lời quầy ngay hôm nay. Anh chọn nghe quầy.",
     "Anh muốn nghe. Chị ở quầy nhận máy, đọc rằng mình đã nối câu về mục mới thành lời giấy đã chuyển. Chị báo đã đọc lại cho những người giữ hai bản phát, còn đã chép hay đã nghe qua người khác thì họ tiếp tục nhận theo số ở cửa.",
     "Anh đưa ngón tay theo vết rách. Anh đã có lúc muốn đem tờ này gửi bỏ, vì giữ nó chỉ làm anh nhớ lúc hụt chuyến. Bây giờ anh xin giữ, để lần sau nếu cần hỏi, anh còn nhớ khoản công đã được trả lời bằng câu nào.",
     "“Chị ghi tôi đã nghe. Phần tôi cho đem đi hỏi tiếp thì đọc đúng hai vế vừa rồi.”",

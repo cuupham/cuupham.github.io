@@ -12,7 +12,7 @@ export const CHUONG = {
     "Chị giữ giờ cho ông nói với Tâm trong khoảng đợi xe. Tới lượt, ông tự đưa tờ theo dõi cho bác sĩ. Những giấy kia vẫn trong bìa. Khi ông trở ra, tờ bác sĩ vừa trả nằm dưới đầu dây, dễ rút nếu phải đọc lại giờ cho quầy.",
     "Ở quầy, ông thử gọi sang chỗ xe bằng số trên tờ giữ từ lần đi trước. Người nghe bảo xe sẽ ghé đầu dưới, có thể hỏi giờ ở cửa sau một lúc nữa. Ông đặt máy xuống, thở chậm lại rồi dùng mép bìa chép chỗ phải đứng, để lúc xe tới không phải hỏi lại giữa đám người.",
     "Chị nhận quầy hỏi ông có muốn chuyển chỗ nói với Tâm sang gần cửa hơn để khi xe đến nghe được. Ông nhìn hàng người vừa tới, chọn một đầu ghế lui vào trong. Nếu đứng ở cửa, ông sẽ phải nói lúc người ta đang chen lên nghe gọi.",
-    "“Chừng nào chị nghe giờ xe thì nói giúp chú,” ông dặn.",
+    "“Chừng nào cháu nghe giờ xe thì nói giúp chú,” ông dặn.",
     "Chị nhận lời, chỉ chỗ còn nhìn được từ quầy. Ông ngồi xuống trước, tự đặt bìa lên chân. Tờ bác sĩ vừa trả được kéo về dưới dây. Trên mặt bìa lúc ấy chỉ còn số xe, ông nhìn thử từ ghế bên, rồi mới gọi Tâm lại.",
     "Tâm tới cửa với một bản dùng để giải thích, đứng đợi ông ngoắc lại. Ông chỉ sang đầu ghế trống. Từ đó họ còn trông thấy quầy nhưng không phải nói qua người đang đứng chờ.",
     "“Chú muốn nghe họ đã tìm được nơi cất giấy chưa,” ông nói.",
