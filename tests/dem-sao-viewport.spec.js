@@ -1,0 +1,231 @@
+const { test, expect } = require('@playwright/test');
+
+const path = '/games/dem-sao.html';
+const phaseSelector = '#play-area';
+const choicesSelector = '#choices button';
+const starsSelector = '#star-field i';
+const regions = ['.site-header', '.dem-sao-identity .game-heading', '.game-guide', '.dem-sao-hud', '#round-status', '#play-area', '#star-field', '#start', '.game-toolbar'];
+
+async function openGame(page, seed = 0) {
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.addInitScript(seed => {
+    let s = seed;
+    Math.random = seed === 0 ? () => 0 : () => ((s = (Math.imul(s, 1664525) + 1013904223) >>> 0) / 4294967296);
+  }, seed);
+  await page.clock.install({ time: 0 });
+  await page.clock.pauseAt(1000);
+  await page.goto(path);
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
+  await expect(page.locator('#game-overlay')).toHaveAttribute('data-game-opening', '');
+  return errors;
+}
+
+function metrics(page) {
+  return page.evaluate(selectors => Object.fromEntries(selectors.map(selector => {
+    const { x, y, width, height, left, right, top, bottom } = document.querySelector(selector).getBoundingClientRect();
+    return [selector, { x, y, width, height, left, right, top, bottom }];
+  })), regions);
+}
+
+function expectInView(rect, width, height, topEdge) {
+  expect(rect.width).toBeGreaterThan(0);
+  expect(rect.top).toBeGreaterThanOrEqual(topEdge - .5);
+  expect(rect.bottom).toBeLessThanOrEqual(height + .5);
+  expect(rect.left).toBeGreaterThanOrEqual(0);
+  expect(rect.right).toBeLessThanOrEqual(width + .5);
+}
+
+async function rawCenter(page, selector, touch) {
+  const hit = await page.locator(selector).first().evaluate(element => {
+    const { left, top, width, height } = element.getBoundingClientRect();
+    const x = left + width / 2;
+    const y = top + height / 2;
+    return { x, y, width, height, reachable: element.contains(document.elementFromPoint(x, y)) };
+  });
+  expect(hit.reachable).toBe(true);
+  if (touch) await page.touchscreen.tap(hit.x, hit.y);
+  else await page.mouse.click(hit.x, hit.y);
+}
+
+async function assertStars(page, length, width, height, header) {
+  const stars = await page.locator(starsSelector).evaluateAll(elements => elements.map(element => {
+    const { left, top, right, bottom, width, height } = element.getBoundingClientRect();
+    return { left, top, right, bottom, width, height,
+      seen: element === document.elementFromPoint(left + width / 2, top + height / 2) };
+  }));
+  expect(stars).toHaveLength(length);
+  for (const [index, star] of stars.entries()) {
+    expectInView(star, width, height, header);
+    expect(star.seen).toBe(true);
+    expect(star.width).toBeGreaterThanOrEqual(10);
+    expect(star.width).toBeLessThanOrEqual(15);
+    for (const other of stars.slice(index + 1)) {
+      expect(star.right <= other.left || star.left >= other.right ||
+        star.bottom <= other.top || star.top >= other.bottom).toBe(true);
+    }
+  }
+}
+
+async function assertAnswerLayout(page, stage, width, height, header) {
+  const answerLayout = await page.evaluate(() => {
+    const rect = selector => [...document.querySelectorAll(selector)].map(el => {
+      const { left, top, right, bottom, width, height } = el.getBoundingClientRect();
+      return { left, top, right, bottom, width, height,
+        hit: el.contains(document.elementFromPoint(left + width / 2, top + height / 2)) };
+    });
+    return { choices: rect('#choices button'), form: rect('#guess, #guess-form button') };
+  });
+  for (const element of [...answerLayout.choices, ...answerLayout.form]) {
+    expectInView(element, width, height, header);
+    expect(element.hit).toBe(true);
+    expect(element.height).toBeGreaterThanOrEqual(44);
+    expect(element.top).toBeGreaterThan(stage.top);
+    expect(element.bottom).toBeLessThan(stage.bottom);
+  }
+  const [a, b, c, d] = answerLayout.choices;
+  expect(a.top).toBeCloseTo(b.top, 0);
+  expect(c.top).toBeCloseTo(d.top, 0);
+  expect(c.top).toBeGreaterThan(a.top);
+  expect(a.left).toBeCloseTo(c.left, 0);
+  expect(b.left).toBeCloseTo(d.left, 0);
+  for (const option of [b, c, d]) {
+    expect(option.width).toBeCloseTo(a.width, 0);
+    expect(option.height).toBeCloseTo(a.height, 0);
+  }
+}
+
+async function answerIndex(page, match) {
+  const options = (await page.locator(choicesSelector).allTextContents()).map(Number);
+  expect(new Set(options).size).toBe(4);
+  const index = options.findIndex(match) + 1;
+  expect(index).toBeGreaterThan(0);
+  return index;
+}
+
+for (const [width, height, colorScheme] of [[320, 700, 'dark'], [390, 844, 'light'], [640, 360, 'dark'], [844, 390, 'light']]) {
+  test.describe(`Đếm sao touch ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, isMobile: true, hasTouch: true, colorScheme });
+
+    test('all stars and equal raw 2×2 choices share the same fully visible stage before and after the exact timers', async ({ page }) => {
+      const errors = await openGame(page);
+      const ready = await metrics(page);
+      const header = ready['.site-header'].bottom;
+      expectInView(ready['#start'], width, height, header);
+      expect(ready['#start'].height).toBeGreaterThanOrEqual(44);
+      await page.evaluate(y => window.scrollTo(0, y), ready['.dem-sao-identity .game-heading'].top - header + 20);
+      expect((await metrics(page))['.dem-sao-identity .game-heading'].top).toBeLessThan(header);
+      await rawCenter(page, '#start', true);
+      const watching = await metrics(page);
+      const stage = watching['#play-area'];
+      for (const key of ['.dem-sao-hud', '#play-area', '.game-toolbar', '#round-status', '.game-guide']) expectInView(watching[key], width, height, header);
+      const playScroll = await page.evaluate(() => scrollY);
+      expect(Math.abs((stage.left + stage.right) / 2 - width / 2)).toBeLessThan(1);
+      await expect(page.locator('#answer-panel')).toBeHidden();
+      await expect(page.locator('#round-status')).toBeFocused();
+      await page.keyboard.press('1'); // No answers accepted while stars show.
+      await page.clock.runFor(2999);
+      await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'watching');
+      await assertStars(page, 4, width, height, header);
+      await expect(page.locator('#answer-panel')).toBeHidden();
+      await expect(page.locator('#score')).toHaveText('0');
+      await page.clock.runFor(1);
+
+      await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'guessing');
+      await expect(page.locator(starsSelector)).toHaveCount(0);
+      await expect(page.getByRole('spinbutton', { name: 'Nhập số sao' })).not.toBeFocused();
+      expect((await metrics(page))['#play-area']).toEqual(stage);
+      await assertAnswerLayout(page, stage, width, height, header);
+      const exact = await answerIndex(page, value => value === 4);
+      await rawCenter(page, `${choicesSelector}:nth-of-type(${exact})`, true);
+      await expect(page.locator('#score')).toHaveText('10');
+      await expect(page.locator('#answer-panel')).toBeHidden();
+      await expect(page.locator('#start')).toBeFocused();
+      expect((await metrics(page))['#play-area']).toEqual(stage);
+      expect(await page.evaluate(() => scrollY)).toBe(playScroll);
+      await rawCenter(page, '#start', true);
+
+      await page.clock.runFor(2849);
+      await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'watching');
+      await assertStars(page, 5, width, height, header);
+      await page.clock.runFor(1);
+      const near = await answerIndex(page, value => Math.abs(value - 5) === 1);
+      await page.keyboard.press(String(near));
+      await expect(page.locator('#score')).toHaveText('15');
+      await expect(page.locator('#game-status')).toHaveText('Lệch 1 sao!');
+      expect(errors).toEqual([]);
+    });
+  });
+}
+
+test.describe('Đếm sao: previous bottom-edge fixture at 320px', () => {
+  test.use({ viewport: { width: 320, height: 700 }, isMobile: true, hasTouch: true, colorScheme: 'dark' });
+
+  test('LCG seed15 retains the previously clipped star and admits only explicit manual input', async ({ page }) => {
+    const errors = await openGame(page, 15);
+    await rawCenter(page, '#start', true);
+    await page.clock.runFor(2999);
+    const live = await metrics(page);
+    const field = live['#star-field'];
+    const edge = await page.locator(starsSelector).evaluateAll(elements => {
+      return Math.max(...elements.map(el => el.getBoundingClientRect().bottom));
+    });
+    expect(edge).toBeGreaterThan(field.top + .85 * field.height);
+    await assertStars(page, 5, 320, 700, live['.site-header'].bottom);
+    expect(await page.evaluate(() => scrollY)).toBe(0);
+    await page.clock.runFor(1);
+    await expect(page.locator('#guess')).not.toBeFocused();
+    await rawCenter(page, '#guess', true);
+    await expect(page.getByRole('spinbutton', { name: 'Nhập số sao' })).toBeFocused();
+    await page.keyboard.insertText('5');
+    await rawCenter(page, '#guess-form button', true);
+    await expect(page.locator('#score')).toHaveText('10');
+    expect(errors).toEqual([]);
+  });
+});
+
+for (const [width, height, colorScheme] of [[1560, 918, 'dark'], [1560, 918, 'light'], [640, 360, 'dark']]) {
+  const touch = width < 800;
+  test.describe(`Đếm sao full game ${width}×${height} ${colorScheme}`, () => {
+    test.use({ viewport: { width, height }, colorScheme, isMobile: touch, hasTouch: touch });
+
+    test('large centered stage stays in place through all ten timings, spectrum of scores, result and Replay', async ({ page }) => {
+      const errors = await openGame(page);
+      await rawCenter(page, '#start', touch);
+      const live = await metrics(page);
+      const stage = live['#play-area'];
+      const header = live['.site-header'].bottom;
+      expect(stage.width).toBeGreaterThanOrEqual(touch ? 380 : 740);
+      expect(stage.height).toBeGreaterThanOrEqual(touch ? 210 : 350);
+      expectInView(stage, width, height, header);
+      expect(stage.left + stage.width / 2).toBeCloseTo(width / 2, 0);
+      for (let round = 1; round <= 10; round++) {
+        const duration = 3000 - (round - 1) * 150;
+        await page.clock.runFor(duration - 1);
+        await expect(page.locator(starsSelector)).toHaveCount(3 + round);
+        if (round === 10) await assertStars(page, 13, width, height, header);
+        await expect(page.locator('#answer-panel')).toBeHidden();
+        await page.clock.runFor(1);
+        await expect(page.locator(starsSelector)).toHaveCount(0);
+        expect((await metrics(page))['#play-area']).toEqual(stage);
+        const answer = await answerIndex(page, value => round === 1 ? value === 4 :
+          round === 2 ? Math.abs(value - 5) === 1 : Math.abs(value - (round + 3)) >= 2);
+        await rawCenter(page, `${choicesSelector}:nth-of-type(${answer})`, touch);
+        await expect(page.locator('#score')).toHaveText(round === 1 ? '10' : '15');
+        expect((await metrics(page))['#play-area']).toEqual(stage);
+        if (round < 10) await rawCenter(page, '#start', touch);
+      }
+      await expect(page.locator('#game-status')).toHaveText('Hết 10 vòng!');
+      await expect(page.locator('#game-summary')).toHaveText('15 điểm · Đúng 1/10 vòng');
+      await expect(page.locator('#game-overlay .game-end-record')).toContainText('Kỷ lục: 15');
+      expect(await page.evaluate(() => localStorage.getItem('tobirift:dem-sao:best'))).toBe('15');
+      await rawCenter(page, '#start', touch);
+      await expect(page.locator('#score')).toHaveText('0');
+      await expect(page.locator('#round')).toHaveText('1/10');
+      await expect(page.locator('#best')).toHaveText('15');
+      await expect(page.locator(starsSelector)).toHaveCount(4);
+      expect(await page.evaluate(() => scrollY)).toBe(0);
+      expect(errors).toEqual([]);
+    });
+  });
+}
