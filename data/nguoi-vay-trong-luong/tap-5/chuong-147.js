@@ -18,7 +18,7 @@ export const CHUONG = {
       "“Tôi nhận vá bao nếu qua buổi thử được trả theo giờ; còn mệt nên chưa hứa đủ ca,” Ráng nói với Xoan. Nhót nghe, không trả lời thay vợ rằng chị làm khỏe. Anh đưa thư người họ hàng nhận đồ xuống dưới, chị tự đọc lại trước khi cất.",
       "Trước đêm, Ráng kiểm lại túi đồ mang theo, để thư người họ hàng trong ngăn riêng của mình, không lẫn với giấy hỗ trợ người mới.",
       "Tụ ghi ba địa chỉ lên bảng ca tối, không ghi tên người đã chọn phiếu kín.",
-      "Nhót về phòng nhỏ gần việc, để Miên khép phần bàn giao còn lại ở sân.",
+      "Nhót ngồi lại bên Ráng ở sân thêm một lát, để Miên khép phần bàn giao còn lại.",
       "Đêm, Miên kiểm đủ bàn giao rồi tháo dây dẫn khỏi áo. Không ai thất lạc nhưng chân cô đau vì giày mới chưa mềm hết. Tụ nhận lần kiểm cổng tối, bảo cô ghi giờ đã kết thúc để mai đừng quên tính công. Cô làm theo, tới ngồi bên Kha một lát. Cậu đưa chiếc cốc sứt, cô uống xong nhìn đường nứt vẫn giữ nước. Đoàn người của cô đã có người đến sau và người tự đi làm nơi khác; điều giữ họ không còn chỉ là một người biết thắt nút đứng ở đầu hàng."
   ]
 };
