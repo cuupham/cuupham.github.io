@@ -15,11 +15,11 @@ export const CHUONG = {
     "Lệ nhìn những thùng muối, thấy vòng sáng ấy nối về hàng thùng phía sau. Nguồn dự trữ đang tự nuôi vòng hồi. Cô gọi số thùng và hướng vòng, giọng run vì lạnh nhưng rõ từng chữ, không bước qua rào để chỉ tận nơi.",
     "“Số thùng ấy, cầu nối phía trái,” cô Đo nhắc lại trước khi dùng kẹp cách nhiệt nhấc cầu nối. Hai ngón tay co cứng của bà không nắm được kẹp như người khác; bà đổi tay, chậm hơn, và người thợ đứng cạnh giữ đèn soi đúng điểm nối.",
     "Người thợ khóa van cơ bằng cả hai tay. Vệt băng dừng lại trước chân Sứ, người còn ở trong phòng đếm hàng. Ông nhìn đường băng với vẻ sợ hãi không giống bất cứ lần họp nào, như lần đầu thấy thứ mình giấu không chịu nằm yên.",
-    "“Ra hết, đếm lại ở sân,” người y tế nói, giữ cửa và gọi từng người qua. Không ai chạy, nhưng bước chân nào cũng nhanh hơn lúc vào. Lệ được dìu qua ngưỡng khô, tay cô lạnh đến mức không cảm nhận rõ mép áo người y tế đang nắm.",
-    "Cuộc kiểm tra trở thành sự cố cần sơ tán. Cả nhóm đứng dưới nắng mà vẫn lạnh, hơi thở còn trắng trong chốc lát. Đại diện ký túc ôm sổ số niêm vào ngực, không để ai lấy cớ hỗn loạn mà mang nó đi nơi khác.",
-    "Ngạn nhìn cánh cửa phòng trữ đã khép. “Nguồn ngoài ngắt rồi mà vòng vẫn sáng,” cậu nói. “Vậy phần trữ không chỉ nằm chờ.” Cậu không kết luận ai đã nối vòng hồi; câu ấy để dành cho hồ sơ, không phải cho sân nắng lúc này.",
+    "“Ra hết, đếm lại ở sân,” người y tế nói, giữ cửa và gọi từng người qua. Không ai chạy, nhưng bước chân nào cũng nhanh hơn lúc vào; Sứ, người cuối còn thấy trong phòng, chưa qua ngưỡng. Lệ được dìu qua chỗ khô, tay cô lạnh đến mức không cảm nhận rõ mép áo người y tế đang nắm.",
+    "Cuộc kiểm tra trở thành sự cố cần sơ tán. Cả nhóm đứng dưới nắng mà vẫn lạnh, hơi thở còn trắng trong chốc lát, trong lúc người y tế bắt đầu đếm lại và chưa xác nhận đủ người. Đại diện ký túc ôm sổ số niêm vào ngực, không để ai lấy cớ hỗn loạn mà mang nó đi nơi khác.",
+    "Ngạn nhìn cánh cửa phòng trữ khép hờ, chốt chưa vào hết vì băng bám quanh mép. “Nguồn ngoài ngắt rồi mà vòng vẫn sáng,” cậu nói. “Vậy phần trữ không chỉ nằm chờ.” Cậu không kết luận ai đã nối vòng hồi; câu ấy để dành cho hồ sơ, không phải cho sân nắng lúc này.",
     "Lệ nhận ra nhiệt bị giấu không nằm yên như tiền trong hòm. Một người ghi sai, một đoạn mực ẩm, một van mở không đúng lúc có thể khiến nó tìm đường qua cả cơ thể người đang đứng cạnh. Cô ghi nhận định ấy riêng, tách khỏi số đo đã có.",
-    "Cô Đo ký biên bản sơ tán ngay tại sân, ghi rõ giờ ngắt nguồn, giờ nhấc cầu nối và người còn trong phòng khi vệt băng dừng. Lệ ngồi trên bậc thềm, chờ tay ấm lại, nhìn cánh cửa nhà kính khép kín mà vẫn thấy lạnh chạy dọc sống lưng."
+    "Cô Đo ghi biên bản tạm ngay tại sân, ghi rõ giờ ngắt nguồn, giờ nhấc cầu nối, Sứ là người cuối còn thấy trong phòng khi vệt băng dừng và việc đếm lại chưa xác nhận đủ người. Lệ ngồi trên bậc thềm, chờ tay ấm lại, nhìn cánh cửa khép hờ mà vẫn thấy lạnh chạy dọc sống lưng."
   ]
 };
 
