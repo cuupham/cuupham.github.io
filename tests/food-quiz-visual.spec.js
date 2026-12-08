@@ -58,6 +58,7 @@ test('Đoán món ăn: dark desktop uses the width and shows four matching, equa
   expect(boxes[2].top).toBeGreaterThan(boxes[0].top);
   expect(boxes[1].left).toBeGreaterThan(boxes[0].left);
   expect(boxes[0].width).toBeGreaterThanOrEqual(200);
+  await expect(page.locator('#answers button').last()).toBeInViewport({ ratio: 0.95 });
   const firstRound = await assertArtMatchesChoices(page);
 
   await page.keyboard.press('4');
