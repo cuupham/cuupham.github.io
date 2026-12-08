@@ -19,7 +19,7 @@ export const CHUONG = {
       "Kha ngồi chờ bản ghi tới chiều. Ngoài phòng, một người thợ trẻ đứng cạnh bàn tư vấn, nhìn về phía cậu như muốn hỏi điều quyết định vừa đọc có chạm tới hợp đồng của mình không. Kha đứng dậy, để cuộc hỏi diễn ra ở đúng bàn có thể xem giấy riêng.",
       "Bản ghi được đọc lại trước khi Kha ký phần mình đã trình bày. Cậu sửa một chỗ ghi quá rộng về mẫu sức làm, để nó chỉ còn nói đúng phần cậu đã đọc. Người thợ trẻ vẫn đứng chờ ngoài bàn, chưa bị hứa một quyền chưa được cấp.",
       "“Vậy từ nay không ai được bán hạn nữa à?” người thợ trẻ hỏi.",
-      "“Quyết định hôm nay chưa nói vậy,” Kha đáp. “Anh mang hợp đồng tới bàn tư vấn, họ xem phần của anh riêng.”"
+      "“Quyết định hôm nay chưa nói vậy,” Kha đáp. “Mang hợp đồng tới bàn tư vấn, họ xem phần riêng trong đó.”"
   ]
 };
 
