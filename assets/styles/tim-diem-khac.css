@@ -1,39 +1,87 @@
-.tim-diem-khac-game { width: min(100%, 66rem); }
+.tim-diem-khac-page { padding-block-start: .5rem; }
+
+.tim-diem-khac-game[data-game-id] {
+  --game-inline-limit: 76rem;
+  --comparison-gap: clamp(.375rem, 1.25vw, .875rem);
+}
+
+.tim-diem-khac-game[data-game-id] .game-heading { margin-bottom: .375rem; }
+.tim-diem-khac-game .game-meta { display: none; }
+.tim-diem-khac-game .game-objective { margin-bottom: .625rem; }
+
+.tim-diem-khac-deck {
+  display: grid;
+  grid-template: "stats tools" auto "figures figures" auto / minmax(0, 1.12fr) minmax(0, .88fr);
+  gap: var(--comparison-gap);
+  align-items: stretch;
+  margin-inline: auto;
+}
+
+.tim-diem-khac-deck .play-area { grid-area: figures; border-radius: var(--control-radius); }
+
+.tim-diem-khac-deck .tim-diem-khac-hud.hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+
+.tim-diem-khac-hud .stat-chip {
+  min-inline-size: 0;
+  min-block-size: 0;
+  padding: .25rem .125rem;
+  gap: .0625rem;
+  border: 0;
+  border-radius: 0;
+  align-content: center;
+  text-align: center;
+}
+
+.tim-diem-khac-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.tim-diem-khac-hud .stat-chip span { font-size: var(--font-xs); letter-spacing: normal; }
+.tim-diem-khac-hud .stat-chip output { font-variant-numeric: tabular-nums; font-size: clamp(.875rem, 3.7vw, 1.375rem); }
+.tim-diem-khac-hud #time-left { white-space: nowrap; }
+
+.tim-diem-khac-tools {
+  grid-area: tools;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: .625rem;
+  min-height: 3.25rem;
+}
+.tim-diem-khac-tools #hint { min-width: var(--touch); min-height: var(--touch); white-space: nowrap; }
+.tim-diem-khac-tools #hint:disabled { opacity: .65; cursor: default; }
+.tim-diem-khac-deck .tim-diem-khac-feedback { margin: 0; font-size: var(--font-sm); line-height: 1.3; }
 
 .tim-diem-khac-board {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: stretch;
-  gap: clamp(.375rem, 1.5vw, 1rem);
-  min-height: 12rem;
+  align-items: start;
+  gap: var(--comparison-gap);
 }
 
 .tim-diem-khac-board figure {
   display: grid;
-  grid-template-rows: minmax(2.75em, auto) auto;
-  align-content: center;
-  gap: .375rem;
+  gap: .25rem;
   min-width: 0;
   margin: 0;
-  padding: clamp(.25rem, 1vw, .625rem);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  background: var(--surface);
 }
 
 .tim-diem-khac-board figcaption {
-  align-self: end;
-  padding-inline: .25rem;
+  padding: 0 .25rem;
   color: var(--muted);
   font-size: var(--font-sm);
   font-weight: 750;
+  line-height: 1.25;
 }
 
 .tim-diem-khac-board canvas {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: calc(var(--control-radius) / 2);
+  border-radius: var(--control-radius);
   background: var(--arcade);
 }
 
@@ -43,7 +91,45 @@
 }
 
 .tim-diem-khac-keys { margin: var(--space-1) 0 0; }
-.tim-diem-khac-game .tim-diem-khac-feedback { min-height: 1.6em; }
+
+@media (max-width: 39.99rem) and (orientation: portrait) {
+  .tim-diem-khac-page { --gutter: .75rem; }
+  .tim-diem-khac-game .game-objective { display: none; }
+  .tim-diem-khac-game .game-breadcrumb [aria-current="page"] { display: none; }
+  .tim-diem-khac-deck { grid-template: "stats" auto "tools" auto "figures" auto / minmax(0, 1fr); }
+  .tim-diem-khac-board { grid-template-columns: minmax(0, 1fr); }
+  .tim-diem-khac-board figure { gap: .125rem; }
+  .tim-diem-khac-hud .stat-chip span { font-size: .6875rem; white-space: nowrap; }
+  .tim-diem-khac-deck .tim-diem-khac-feedback { font-size: .8125rem; }
+}
+
+@media (orientation: landscape) and (max-height: 31rem) {
+  .tim-diem-khac-game[data-game-id] {
+    --game-cta-width: 8.5rem;
+    --game-cta-height: var(--touch);
+  }
+  .tim-diem-khac-game :is(.game-heading, .game-objective) { position: absolute; clip-path: inset(50%); }
+  .tim-diem-khac-deck {
+    --comparison-gap: .375rem;
+    --comparison-reserve: 9.75rem;
+    /* Reserve room for the sticky header, live controls and both labels. */
+    width: min(100%, calc((100svh - var(--comparison-reserve)) * 8 / 3 + var(--comparison-gap)));
+  }
+  .tim-diem-khac-hud .stat-chip span { font-size: .6875rem; white-space: nowrap; }
+  .tim-diem-khac-hud .stat-chip output { font-size: 1rem; }
+  .tim-diem-khac-deck .tim-diem-khac-feedback { font-size: .8125rem; }
+  .tim-diem-khac-deck .game-overlay,
+  .tim-diem-khac-deck .overlay-panel { gap: .375rem; padding: .5rem; }
+  .tim-diem-khac-deck .game-overlay .overlay-sub { font-size: .875rem; }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .tim-diem-khac-deck { --comparison-reserve: 10rem; }
+}
+
+@media (pointer: coarse) {
+  .tim-diem-khac-keys { display: none; }
+}
 
 .game-thumb:has(.tim-diem-khac-cover) { background: #244b4f; }
 
@@ -80,18 +166,4 @@
   border: .13rem solid #973134;
   border-radius: 50%;
   content: "";
-}
-
-@media (max-width: 39.99rem) {
-  main.game-page { --gutter: .75rem; }
-  .tim-diem-khac-board { grid-template-columns: minmax(0, 1fr); }
-  .tim-diem-khac-board figure {
-    grid-template-rows: auto auto;
-    padding: .25rem 0 0;
-    border-inline: 0;
-  }
-}
-
-@media (pointer: coarse) {
-  .tim-diem-khac-keys { display: none; }
 }
