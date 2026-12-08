@@ -280,6 +280,30 @@ async function checkSitemap() {
   return STORIES.length;
 }
 
+async function checkStoryShareImages() {
+  const { STORIES } = await import('../data/stories.js');
+  for (const { trangChiTiet, bia, biaMeta } of STORIES) {
+    if (!bia) continue;
+    assert.ok(Number.isInteger(biaMeta?.width) && biaMeta.width > 0 &&
+      Number.isInteger(biaMeta?.height) && biaMeta.height > 0,
+    `${trangChiTiet}: story cover dimensions must be positive integers`);
+    const image = statSync(join(root, bia), { throwIfNoEntry: false });
+    assert.ok(image?.isFile() && image.size > 0, `${trangChiTiet}: cover file missing or empty: ${bia}`);
+    const html = stripNonContent(readFileSync(join(root, trangChiTiet), 'utf8'));
+    const { body: head } = findTag(html, (_, tag) => tag === 'head', `${trangChiTiet}: <head>`);
+    for (const [property, expected] of [
+      ['og:image', `https://cuupham.github.io/${bia}`],
+      ['og:image:width', String(biaMeta.width)],
+      ['og:image:height', String(biaMeta.height)],
+    ]) {
+      const label = `${trangChiTiet}: ${property} (node tools/illustrations/render-story-pages.mjs)`;
+      const { attrs } = findTag(head, (attrs, tag) => tag === 'meta' &&
+        attrs.get('property') === property, label);
+      assert.equal(attrs.get('content'), expected, `${label}: content must match the story registry`);
+    }
+  }
+}
+
 function checkErrorPageIndexing() {
   const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
   const sitemapPaths = Array.from(sitemap.matchAll(/<loc>([^<]*)<\/loc>/g),
@@ -385,6 +409,7 @@ async function main() {
     const checked = await checkSitemap();
     console.log(`Sitemap: ${checked} story URLs present`);
   });
+  await check('Story share images match the registry', checkStoryShareImages);
   await check('404 is not indexable', checkErrorPageIndexing);
   await check('Legacy redirect stubs', async () => {
     const checked = await checkLegacyRedirects();
