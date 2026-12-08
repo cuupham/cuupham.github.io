@@ -39,34 +39,25 @@ const library = document.querySelector('#library');
 const scene = new WelcomeScene(welcome.querySelector('.welcome-scene'));
 const gate = new WelcomeGate(welcome, library, scene);
 const about = document.querySelector('#ve');
-const replay = document.querySelector('#welcome-replay');
 
-function showAbout() {
-  if (location.hash !== '#ve') return false;
+function showLibraryDeepLink() {
+  const target = location.hash === '#ve' ? about : location.hash === '#library' ? library : null;
+  if (!target) return false;
   gate.dismiss();
-  about.scrollIntoView();
+  target.scrollIntoView();
   return true;
 }
 
 // The greeting is per visit; entry never writes a seen flag.
-if (!showAbout()) gate.show();
+if (!showLibraryDeepLink()) gate.show();
 
-replay.hidden = false;
-replay.addEventListener('click', () => {
-  if (location.hash === '#ve') {
-    const url = new URL(location.href);
-    url.hash = '';
-    history.replaceState(history.state, '', url);
-  }
-  gate.replay();
-});
-window.addEventListener('hashchange', showAbout);
+window.addEventListener('hashchange', showLibraryDeepLink);
 
 initThemeToggle();
 initReveal();
 watchLocalLisa();
 window.addEventListener('pageshow', event => {
-  if (event.persisted && !showAbout()) gate.show();
+  if (event.persisted && !showLibraryDeepLink()) gate.show();
 });
 
 // Resume (L1-P2-15, R1): link the most recent valid destination — the last

@@ -45,6 +45,13 @@ for (const width of [1440,390]) for (const theme of ['light','dark']) {
     await expect(cards).toHaveCount(3);
     await page.evaluate(()=>document.fonts.ready);
     await aligned(page,'.gateway-card','.stat-chip');
+    const about = page.locator('#ve');
+    await expect(about.locator('.library-source')).toHaveText('trên GitHub.');
+    await expect(about.locator('.library-source')).toHaveCSS('white-space', 'nowrap');
+    await expect(about.getByRole('link', { name: 'GitHub' })).toHaveCSS('display', 'inline');
+    const [aboutBox, lastCardBox] = await Promise.all([about.boundingBox(), cards.last().boundingBox()]);
+    expect(aboutBox.y - lastCardBox.y - lastCardBox.height).toBeGreaterThanOrEqual(43);
+
     await expect(cards.locator('.gateway-arrow,button,.button')).toHaveCount(0);
     for(const heading of await page.locator('.library h1, .library h2').all()) await expect(heading).not.toHaveText(/\.$/);
     const header=page.locator('.library .site-header');

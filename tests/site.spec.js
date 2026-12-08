@@ -79,8 +79,6 @@ async function enterLibrary(page) {
   // either never happens or lands on a gate that only appears afterwards.
   // home.js unhides exactly one of the two sections at the end of its
   // evaluation, so wait for that decision.
-  // (Do NOT wait on #welcome-replay: it lives inside #library, which stays
-  // hidden until the gate is dismissed.)
   await page.waitForFunction(
     () => !document.querySelector('#welcome').hidden || !document.querySelector('#library').hidden,
     null,
@@ -105,7 +103,7 @@ test('the home stat chips match the story, chapter, and article registries', asy
   await expect(page.locator('.gateway-card[href="/bai-viet/"] .stat-chip')).toHaveText(`${ARTICLES.length} bài viết`);
 });
 
-test('the welcome gate greets every visit, supports replay, and honors the about link', async ({ page }) => {
+test('the welcome gate greets every visit and honors the about link', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await openPage(page, '/index.html');
   const gate = page.locator('#welcome');
@@ -118,8 +116,7 @@ test('the welcome gate greets every visit, supports replay, and honors the about
   await page.reload();
   await expect(gate).toBeVisible();
   await enterLibrary(page);
-  await page.getByRole('button', { name: 'Xem lại lời chào' }).click();
-  await expect(gate).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Xem lại lời chào' })).toHaveCount(0);
   expect(await page.evaluate(key => localStorage.getItem(key), seenKey)).toBeNull();
 
   await page.evaluate(() => { location.hash = '#ve'; });
@@ -202,7 +199,8 @@ for (const pathname of pages) {
     await checkWidth('desktop 1280x800', 'page content');
     await page.setViewportSize({ width: 390, height: 844 });
     if (isHomePage) {
-      await page.getByRole('button', { name: 'Xem lại lời chào' }).click();
+      await page.reload();
+      await expect(page.locator('#welcome')).toBeVisible();
       await checkWidth('mobile 390x844', 'welcome gate');
       await enterLibrary(page);
     }
