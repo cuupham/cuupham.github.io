@@ -10,7 +10,7 @@ export const CHUONG = {
     "“Có cần ai từng được trả tiền mới nhận lời không?” Hảo hỏi.",
     "Bà chỉ chỗ Tâm đã dùng chữ nhận việc ở đầu câu. Người được đưa đồ rồi đứng đợi có thể nghĩ mình chưa nhận. Anh thử đọc từ phía người ấy, nghe chữ việc có vẻ đã xong xuôi, bèn đưa chữ gọi tới lên trước.",
     "Hảo kéo tờ giấy về, chừa thêm một dòng trống sau lời mời. Ai đứng đọc nhanh cần nhìn được số mà không phải lần qua một khối chữ. Khoảng trống ấy làm bản nháp dài hơn, nhưng số không còn bị chôn dưới câu hỏi.",
-    "“Bản kê ông Lý giữ chỉ gợi một cách trả công cho việc ngắn,” Tâm nói, lắc đầu. “Nó chưa chỉ được ai đã đứng đâu. Nếu dùng dòng kê làm cửa vào, mình sẽ bỏ mất người đã tới chờ rồi được bảo quay về.”",
+    "“Nếu lấy việc đã nhận làm cửa vào, người tới chờ rồi quay về sẽ tự loại mình ra,” Tâm nói, lắc đầu. Anh không nói phần còn lại: bản kê ông Lý giữ chỉ gợi một cách trả công cho việc ngắn, chưa chỉ được ai đã đứng đâu.",
     "Bác sĩ ghé qua đọc phần ở cuối. Tâm đã đặt số của bàn cùng một dòng với chữ hẹn.",
     "“Khi có người gọi vì muốn khám, ai sẽ nghe lấy lý do và ai sẽ gọi lại hỏi nghề?” bác sĩ hỏi.",
     "Họ đem tờ giấy xuống quầy. Người ở bàn lấy một tờ nháp, thử đóng vai người chỉ muốn biết đường tới khám. Tâm nghe lại thấy câu mở do mình viết khiến ai gọi cũng phải trả lời về kho cũ trước.",
