@@ -18,7 +18,7 @@ export const CHUONG = {
     "“Tôi không đứng diễn thay phần chân của cậu,” Bãi nói, viết câu ngắn lên bảng nhỏ cho Rào đọc cùng lúc. Ông chỉ vào đệm kê chân rồi nhìn Dực tự đặt lại gót. Sự giúp đỡ dừng ở chỗ chỉ ra lỗi; người phải chịu cảm giác căng trong cổ chân vẫn là người quyết định có bước tiếp hay không.",
     "Đến cuối ngày, họ qua ba ô một lần mà không mất dấu. Rào báo cửa trống, Yên xác nhận giữ, Dực bước đúng lúc cả hai dấu còn trong tầm nhìn. Lượt đi không nhanh và chẳng có tiếng reo nào, nhưng không ai phải đoán phần việc của người khác để chuỗi trông liền mạch.",
     "“Bài nền đã có, chưa xác nhận Dệt Nhịp,” Bền ghi và đọc lại, quay bảng ghi chép cho Rào thấy dòng kết luận. Yên cười rất nhanh rồi gọi thu dụng cụ trước lúc trời đổi.",
-    "Dực nhặt đồng hồ cát sau buổi tập, cát trong bầu trên đã chảy hết từ lâu. Cậu cầm nó bằng tay không giữ cờ, nhìn ba ô phấn đang bị gió làm mờ ở mép. Lần đầu cậu thấy việc mình đang chờ không phải lực mạnh hơn, mà là một cái gật chưa được quyền đoán hộ."
+    "Dực nhặt đồng hồ cát sau buổi tập, cát trong bầu trên đã chảy hết từ lâu. Cậu cầm nó bằng tay trống, nhìn ba ô phấn đang bị gió làm mờ ở mép. Lần đầu cậu thấy việc mình đang chờ không phải lực mạnh hơn, mà là một cái gật chưa được quyền đoán hộ."
   ]
 };
 
