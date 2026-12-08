@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Sáng ngày thứ sáu mươi tư, thuyền khách tới cầu trước khi nước lên đủ. Lưu ngồi chờ trên ghế ngoài trọ, để người được thuê đem hành lý xuống trước. Miên thanh toán phòng, Kha nhận bản giao hồ sơ từ trạm với chân còn kê trên bậc thấp. Không ai bước đi vội chỉ vì phía dưới đã có người gọi.",
     "Chủ thuyền nhìn chỗ ngồi đã đặt, thử lại ván qua cầu rồi mới đưa từng người xuống. Lưu giữ tay phải sát người, tay trái vịn thanh gỗ khô, chân đặt hết mặt trước khi chuyển sức.",
-    "Huyên tới đưa bản sao cuối cho Kha, phần kết luận khoản Tấn đã nộp và danh mục việc quầy còn đang xét. Cô xin gửi một thư nhận lỗi riêng cho anh qua địa chỉ anh báo. Miên chỉ tuyến nhận thư, không nhận chuyển lời tha thứ.",
+    "Huyên tới đưa bản sao cuối cho Kha, phần kết luận khoản Tấn đã nộp và danh mục việc quầy còn đang xét. Cô chờ Kha lật kiểm đủ hai phần, giữ phong thư riêng trong tay áo thay vì đặt lẫn vào tập hồ sơ vừa giao.",
     "“Thư nhận lỗi xin gửi theo địa chỉ anh Tấn đã báo,” Huyên nói, giữ cuốn sổ mới trước ngực.",
     "“Tôi chỉ tuyến nhận thư,” Miên đáp. “Lời tha thứ không phải phần tôi có thể chuyển thay.”",
     "Huyên đứng lùi khỏi cầu cho khách khác đi, dưới tay ôm cuốn sổ mới đã kẻ hai cột giao và nhận. Bản cũ vẫn trong kho trạm, cả những chỗ sai không được tháo ra chỉ để ngày rời bến nhìn có vẻ sạch hơn.",

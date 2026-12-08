@@ -15,7 +15,7 @@ export const CHUONG = {
     "“Úp hai bàn tay lên khăn,” bà lang bảo Lưu, rồi chỉ cậu lần chạm từng ngón vào ngón cái. Cậu làm bên trái trước, sau đó tới bên phải. Ngón út phải chậm hơn, chỗ khuỷu đau khi co quá mức.",
     "“Không mang kiếm, không chèo, không kéo dây,” bà dặn. “Đi đò phải có chỗ tựa và người mang hành lý. Tê tăng thì dừng.” Lưu nhìn túi áo nhẹ mình đã soạn. Một chuyến đi có thể bị chặn ngay bởi việc xuống một cầu ván quá dốc.",
     "Miên xin đi cùng đến trạm thuốc Lạch Mặn để chuyển thư của bà lang cho người quen. Cô được giao ít băng sạch, danh sách thứ cần mua và việc ghi những ca mình được phép phụ. Tiền đò tính riêng, không lấy công chữa người chưa gặp trả vào chuyến tra sổ.",
-    "“Em đi vì việc của trạm thuốc,” Miên nói. “Không phải để đứng cạnh canh anh suốt đường.” Lưu gật đầu.",
+    "“Tôi đi vì việc của trạm thuốc,” Miên nói. “Không phải để đứng cạnh canh cậu suốt đường.” Lưu gật đầu.",
     "Nghiêm ở lại Thu Thủy, vừa dưỡng sườn vừa chờ giấy gọi về chuyện cắt sổ. Ông ghi giờ mở cửa mới, nhờ một người thợ quen giúp nâng đồ nặng. Nứa vẫn đến đọc và đưa biên nhận quanh bến, không bị giao việc theo dõi ai.",
     "Chiều ấy bà Sồi mang cho họ gói cá nhỏ. “Chỉ đủ một bữa,” bà dặn. “Đừng để mốc rồi nói tiếc của.” Bà không gửi câu hỏi về Mộc xuống mỗi nơi họ sẽ qua. Việc thăm gò đã có người theo, tiền hỗ trợ còn chờ đúng hẹn của Triện.",
     "Lưu nhận cá, lấy giấy trắng chép địa chỉ trạm họ dự định nghỉ để bà có đường gửi tin. Cậu thấy bà đọc từng nét bằng đầu ngón tay dù chưa biết hết chữ, rồi gấp giấy cất dưới vành khăn khô.",
