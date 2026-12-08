@@ -12,7 +12,7 @@ export const CHUONG = {
     "Huy đi ngang hỏi. “Em đã nhận được chưa?” “Em đã đối chiếu xong.” cô đáp. Anh gật. “Nếu còn lệch công trực thì báo, đừng cộng lẫn vào thu nhập thường.” anh nói.",
     "Mai Anh nhìn anh rời sang bàn khác, nhớ buổi đầu cả nhóm còn coi tối theo dõi phản hồi là chút linh động. Bây giờ một việc nhỏ đã có tên trong bảng thanh toán.",
     "Cô không kể lại quá khứ để bắt anh nhận mình thay đổi; cách làm mới đang ở ngay những dòng có thể kiểm.",
-    "Chiều tan làm, Linh hỏi. “Nhóm có ăn mừng cuối tuần không?” “Em muốn một bữa vừa phải, sau khi mọi người chốt lịch.” Mai Anh nói. Cô không đưa ra câu mời toàn bộ rồi về tự lo.",
+    "Chiều tan làm, Linh hỏi. “Nhóm có ăn mừng cuối tuần không?” “Chị muốn một bữa vừa phải, sau khi mọi người chốt lịch.” Mai Anh nói. Cô không đưa ra câu mời toàn bộ rồi về tự lo.",
     "“Gần công ty có quán bánh, mỗi người gọi một món, vậy cũng vui.” Linh bảo.",
     "Họ hẹn hỏi Huy ngày mai. Cô tắt máy đúng giờ, lấy hộp cơm đã rửa trong ngăn bếp, thấy mình vui vì có thể nhận một lời rủ mà chưa phải tính xem sẽ làm thêm tối nào để bù.",
     "Về phòng, cô đặt sổ, điện thoại và bảng lương cạnh nhau. Vy đang tới buổi học, đã nhắn phần cơm để trong nồi.",
@@ -77,5 +77,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 15
+  "sauDoan": 16
 };
