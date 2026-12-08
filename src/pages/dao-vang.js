@@ -59,6 +59,9 @@ function writeStorage(key, value) {
 }
 
 function saveRecords(event) {
+  // Another open tab may already have saved a better run.
+  best = Math.max(best, readNumber(BEST_CASH_KEY));
+  bestLevel = Math.max(bestLevel, readNumber(BEST_LEVEL_KEY));
   if (state.cash > best) {
     best = state.cash;
     writeStorage(BEST_CASH_KEY, best);
@@ -218,7 +221,7 @@ function displayPhase(phase, focus) {
   start.textContent = over ? 'Chơi lại' : 'Bắt đầu';
   if (paused) {
     $('game-status').textContent = 'Đã tạm dừng';
-    $('game-summary').textContent = 'Bấm Tiếp tục hoặc P để đào tiếp.';
+    $('game-summary').textContent = 'Bấm Tiếp tục, P hoặc Esc để đào tiếp.';
   } else if (over) {
     $('game-status').textContent = `Chưa qua ải ${state.level}`;
     $('game-summary').textContent = `Đã kiếm ${cash(state.cash)} / ${cash(state.target)}.`;
@@ -253,11 +256,14 @@ function sync({ focus = false } = {}) {
     else drop.removeAttribute('aria-disabled');
   }
   setDisabled(dynamite, !playing || !state.dynamite || state.hook.cargoId === null);
+  const dynamiteHint = !playing ? 'Dùng trong khi chơi' : !state.dynamite ? 'Chưa có thuốc nổ' :
+    state.hook.cargoId === null ? 'Chờ móc kéo được vật' : 'Bỏ vật đang kéo';
+  if (dynamite.title !== dynamiteHint) dynamite.title = dynamiteHint;
   setDisabled(pause, !playing);
   setDisabled(reset, phase === 'ready');
 
-  updateScores();
   announceEvent(state.event);
+  updateScores();
   if (changed) {
     shownPhase = phase;
     displayPhase(phase, focus || phase === 'shop' || phase === 'over');
@@ -354,7 +360,7 @@ document.addEventListener('keydown', event => {
   if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented ||
       event.target.closest('input, select, textarea, [contenteditable]') || state.phase !== 'playing') return;
   const key = event.key.toLowerCase();
-  if (key === 'p') {
+  if (key === 'p' || (key === 'escape' && !document.fullscreenElement)) {
     event.preventDefault();
     if (state.paused) requestResume();
     else requestPause();

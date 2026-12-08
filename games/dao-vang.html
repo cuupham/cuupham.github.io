@@ -46,8 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/game-stage.css?v=427d408d6357">
-  <link rel="stylesheet" href="/assets/styles/dao-vang.css?v=7b3192fa89d9">
-  <script type="module" src="/src/pages/dao-vang.js?v=e999b5c2fbe2"></script>
+  <link rel="stylesheet" href="/assets/styles/dao-vang.css?v=49be27d80da1">
+  <script type="module" src="/src/pages/dao-vang.js?v=3037fb557593"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -62,20 +62,20 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page gold-deck-page" data-reveal>
     <section class="game dao-vang-game" aria-labelledby="game-title" data-game-id="dao-vang" data-game-shell="center" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
-      <nav class="game-breadcrumb" aria-label="Đường dẫn">
-        <ol>
-          <li><a href="/">Trang chủ</a></li>
-          <li><a href="/games/">Trò chơi</a></li>
-          <li>Phản xạ</li>
-          <li aria-current="page">Đào vàng</li>
-        </ol>
-      </nav>
       <div class="game-stage">
         <div data-stage-slot="identity">
+          <nav class="game-breadcrumb" aria-label="Đường dẫn">
+            <ol>
+              <li><a href="/">Trang chủ</a></li>
+              <li><a href="/games/">Trò chơi</a></li>
+              <li>Phản xạ</li>
+              <li aria-current="page">Đào vàng</li>
+            </ol>
+          </nav>
           <div class="game-heading">
-            <h1 id="game-title">Đào vàng cổ điển</h1>
+            <h1 id="game-title">Đào vàng <span class="gold-title-edition">cổ điển</span></h1>
           </div>
           <div class="game-meta">
             <span>Phản xạ</span>
@@ -89,11 +89,6 @@
           <p class="stat-chip gold-time"><span>Còn lại</span><output id="time" aria-live="off">60 giây</output></p>
           <p class="stat-chip gold-stage-number"><span>Ải</span><output id="level" aria-live="off">1</output></p>
         </div>
-        <div class="hud game-stage-stats gold-stats-secondary" data-stage-slot="secondary" role="group" aria-label="Vật phẩm và kỷ lục">
-          <p class="stat-chip"><span>Thuốc nổ</span><output id="dynamite-count" aria-live="off">0</output></p>
-          <p class="stat-chip"><span>Vàng đã kéo</span><output id="hits" aria-live="off">0</output></p>
-          <p class="stat-chip gold-record"><span>Kỷ lục</span><output id="best" aria-live="off">—</output></p>
-        </div>
         <div data-stage-slot="play">
           <div class="play-area gold-mine-area" id="play-area" data-phase="ready">
             <canvas id="gold-canvas" width="800" height="520" tabindex="-1" role="img" aria-label="Mỏ vàng, móc kéo và các vật phẩm dưới lòng đất" aria-describedby="game-hint"></canvas>
@@ -102,6 +97,20 @@
                 <div>
                   <p id="game-status">Đến giờ xuống mỏ!</p>
                   <p class="overlay-sub" id="game-summary">Thả móc, kéo vàng và đạt chỉ tiêu trước khi hết giờ.</p>
+                </div>
+                <div class="gold-opening-guide" id="gold-opening-guide">
+                  <p class="gold-opening-guide-title">Điều khiển</p>
+                  <dl>
+                    <div>
+                      <dt><kbd>↓</kbd> Thả móc</dt>
+                      <dd>Space hoặc chạm mỏ</dd>
+                    </div>
+                    <div>
+                      <dt><kbd>↑</kbd> Thuốc nổ</dt>
+                      <dd>D hoặc nút khi đang kéo</dd>
+                    </div>
+                  </dl>
+                  <p class="gold-opening-pause">Tạm dừng: <kbd>Esc</kbd> / <kbd>P</kbd></p>
                 </div>
                 <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
                 <button class="button" id="gold-resume" type="button" hidden>Tiếp tục</button>
@@ -119,7 +128,7 @@
               </div>
               <p class="gold-shop-help">Sắm vật phẩm nếu cần, hoặc giữ tiền và sang ải sau.</p>
               <p class="gold-shop-help" id="shop-reserve" hidden></p>
-              <ul class="gold-shop-list" id="gold-shop-list"></ul>
+              <ul class="gold-shop-list" id="gold-shop-list" aria-label="Vật phẩm trong cửa hàng" tabindex="0"></ul>
               <p class="gold-shop-message" id="shop-status" role="status"></p>
               <button class="button" id="next-level" type="button">Sang ải tiếp theo</button>
             </section>
@@ -127,23 +136,32 @@
           <div class="gold-actions" id="game-actions" role="group" aria-label="Điều khiển móc đào vàng">
             <button class="button gold-drop-button" id="drop-hook" type="button" aria-keyshortcuts="ArrowDown Space" aria-describedby="game-hint" disabled>Thả móc</button>
             <button class="button gold-tnt-button" id="use-dynamite" type="button" aria-keyshortcuts="ArrowUp D" disabled>Thuốc nổ</button>
-            <button class="button gold-pause-button" id="gold-pause" type="button" aria-keyshortcuts="P" disabled>Tạm dừng</button>
+            <button class="button gold-pause-button" id="gold-pause" type="button" aria-keyshortcuts="P Escape" disabled>Tạm dừng</button>
           </div>
           <p class="gold-game-event" id="gold-event" role="status" aria-atomic="true"></p>
         </div>
-        <div data-stage-slot="guide">
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-            <button id="gold-reset" type="button" disabled>Chơi lại</button>
-            <button id="gold-sound" type="button" aria-label="Âm thanh" aria-pressed="true">Âm thanh</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        <div class="gold-deck-rail">
+          <div class="hud game-stage-stats gold-stats-secondary" data-stage-slot="secondary" role="group" aria-label="Vật phẩm và kỷ lục trên thiết bị này">
+            <p class="stat-chip"><span>Thuốc nổ</span><output id="dynamite-count" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Vàng đã kéo</span><output id="hits" aria-live="off">0</output></p>
+            <p class="stat-chip gold-record"><span>Kỷ lục máy này</span><output id="best" aria-live="off">—</output></p>
           </div>
-          <p class="game-hint" id="game-hint">
-            <span class="game-control-line"><strong>Thả móc:</strong> Chạm mỏ hoặc nút <b>Thả móc</b>; dùng ↓ hoặc Space trên bàn phím.</span>
-            <span class="game-control-line"><strong>Thuốc nổ:</strong> Bấm ↑, D hoặc nút tương ứng để bỏ vật đang kéo. P để tạm dừng.</span>
-            <span class="game-control-line"><strong>Qua ải:</strong> Đủ chỉ tiêu trước khi hết giờ; mua đồ giữa các ải bằng tiền đã kiếm.</span>
-            <span class="game-control-line"><strong>Trong mỏ:</strong> Vàng lớn kéo chậm, túi bí ẩn có quà. Từ ải 3 có chuột chũi mang ngọc.</span>
-          </p>
+          <div data-stage-slot="guide">
+            <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+              <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+              <button id="gold-reset" type="button" disabled>Chơi lại</button>
+              <button id="gold-sound" type="button" aria-label="Âm thanh" aria-pressed="true">Âm thanh</button>
+              <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+            </div>
+            <details class="gold-field-guide" open>
+              <summary>Mẹo trong mỏ</summary>
+              <p class="game-hint" id="game-hint">
+                <span class="game-control-line"><strong>Điều khiển:</strong> ↓/Space hoặc chạm mỏ; ↑/D dùng thuốc khi đang kéo; Esc/P tạm dừng.</span>
+                <span class="game-control-line"><strong>Qua ải:</strong> Đủ chỉ tiêu trước khi hết giờ. Có thể mua đồ hoặc giữ tiền ở cửa hàng giữa các ải.</span>
+                <span class="game-control-line"><strong>Chọn mồi:</strong> Vàng lớn kéo chậm; dùng thuốc nổ để bỏ món không đáng kéo. Túi bí ẩn có quà.</span>
+              </p>
+            </details>
+          </div>
         </div>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>

@@ -177,3 +177,24 @@ test('the library card uses the classic cash record and depicts a mine, not the 
   await expect(card).not.toContainText(/canh kim|99[.,]999/i);
   await expect(card.locator('img')).toHaveAttribute('src', /dao-vang-classic\/cover\.svg$/);
 });
+
+test('Escape pauses the mine and a better record saved after page load stays intact', async ({ page }) => {
+  await page.clock.install({ time: 0 });
+  await page.clock.pauseAt(1000);
+  await page.goto(path);
+  await page.evaluate(() => {
+    localStorage.setItem('tobirift:dao-vang:classic:best', '4200');
+    localStorage.setItem('tobirift:dao-vang:classic:best-level', '8');
+  });
+  await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
+  await expect(page.locator('#best')).toHaveText(/4[.,]200/);
+  await expect(page.locator('#use-dynamite')).toHaveAttribute('title', 'Chưa có thuốc nổ');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'paused');
+  await page.clock.runFor(5000);
+  await expect(page.locator('#time')).toHaveText('60 giây');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+  await expect(page.locator('#drop-hook')).toBeFocused();
+  expect(await page.evaluate(() => localStorage.getItem('tobirift:dao-vang:classic:best'))).toBe('4200');
+});
