@@ -150,6 +150,7 @@ test.describe('Tìm chữ touch', () => {
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await tapInPlace(page, puzzle.start);
     await seeWholePuzzle(page, puzzle);
+    await expect(page.locator('#time-left')).toBeInViewport({ ratio: 1 });
     await expect(page.getByRole('heading', { name: 'Cách chơi', exact: true })).toHaveCount(1);
     await expect(page.getByRole('button', { name: 'Chơi lại', exact: true })).toHaveCount(1);
   });

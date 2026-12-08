@@ -201,7 +201,7 @@
 /* In phone landscape use the same rails, but protect cell legibility and
    fit both the topic and all six words alongside the square. */
 @media (orientation: landscape) and (min-width: 37rem) and (max-width: 51.99rem) and (max-height: 31rem) {
-  .tim-chu-game { --game-stage-compact: 51rem; --tim-chu-board: min(40vw, calc(100svh - 9rem)); }
+  .tim-chu-game { --game-stage-compact: 51rem; }
 
   .tim-chu-game .game-stage {
     grid-template:
@@ -215,6 +215,17 @@
   .tim-chu-game .game-stage-stats.hud,
   .tim-chu-words ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tim-chu-game .game-stage-stats .stat-chip:nth-child(3) { border-inline-start: 0; }
+}
+
+@media (orientation: landscape) and (min-width: 37rem) and (max-height: 31rem) {
+  .tim-chu-game .game-stage {
+    grid-template:
+      "identity play secondary" auto
+      "primary play secondary" 1fr
+      "guide guide guide" auto
+      / minmax(0, 1fr) minmax(0, var(--tim-chu-board)) minmax(0, 1fr);
+  }
+  .tim-chu-game .game-meta { display: none; }
 }
 
 @media (orientation: landscape) and (max-height: 31rem) {
