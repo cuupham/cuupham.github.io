@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Lệ trở lại gian buồm vào phần giờ làm đã giữ sau ngày nghỉ, thấy bảng lớp có nét chữ khác mình. Thoa đã tiếp buổi hỗ trợ, giữ cả câu chưa trả lời trong khay.",
     "Cô không vội dỡ tập Cồn Sậy lên bàn người học. Việc đầu là nhận bàn giao ở Cửa Mặn, kiểm những giờ đã được người khác làm thay và phần công phải ghi. Căn phòng vẫn mở khi cô vắng; bây giờ chính cô cần hỏi để biết nó đã đi qua những việc nào.",
-    "“Ở quầy sáng sớm, ánh cửa chéo làm người thấp khó đọc dù ghế đã đổi,” Dậu khoanh hình thước trong bản phản hồi gửi Cồn Sậy. Mặt giấy đặt trên bàn học có vạch dễ nhìn, nhưng điều kiện đọc tại quầy còn thiếu.",
+    "“Ở quầy sáng sớm, ánh cửa chéo làm người thấp khó đọc dù ghế đã đổi,” Dậu khoanh hình thước trong bản phản hồi từ Cồn Sậy gửi về. Mặt giấy đặt trên bàn học có vạch dễ nhìn, nhưng điều kiện đọc tại quầy còn thiếu.",
     "Chị không kết luận dụng cụ sai thêm, chỉ báo điều kiện đọc còn thiếu. Lệ thấy một chỗ mình đã viết đủ điều kiện sau khi quan sát vào giờ trưa. Cô kéo bản ấy lên trên bản đẹp định công bố, giữ ngày và câu cần thu hẹp.",
     "“Thay đổi ánh nhìn buộc đổi phương pháp, hay chỉ giới hạn cách dùng bài minh họa?” Khuê hỏi. Lệ tách hai việc: kết quả đo có người đủ trách nhiệm đánh giá, còn hướng dẫn của cô phải thêm kiểm khả năng nhìn tại giờ dùng thật, không lấy hình rõ trong lớp bảo đảm cho quầy.",
     "Cô gửi bản sửa cùng đường báo lỗi về đúng người từng nhận. Không có đề nghị lặp phép lớn để chứng minh mình vẫn đúng. Phương pháp được truyền đi đã quay về bằng một câu hỏi của người sử dụng nó.",
