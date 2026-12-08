@@ -17,7 +17,7 @@ export const CHUONG = {
       "Trưa, Ngạn xin về trước với chuyến thường để kịp ca thư viện. Cậu bàn giao ảnh nào đã đánh số, ảnh nào chưa có thước chuẩn. Sau cửa, người coi kho dỡ một thùng sách nặng bằng xe tay; việc cũ hàng trăm năm không làm giờ ăn hiện tại thành thứ có thể tiêu tùy ý.",
       "“Phần cuối tôi nhận, nhưng không ký thay tên người đo,” Tầm nói. Lệ đưa bánh còn lại cho Ngạn ăn trên thuyền, chờ cậu gật mới bỏ vào túi. Cậu kiểm lại danh mục ảnh một lần nữa rồi mới rời phòng.",
       "Chiều, Lệ phụ thu mẫu bằng kẹp đầu bọc. Vết nứt ngón cái kéo đau khi cô xoay cán, cô báo đổi việc trước khi làm rơi. Cô ghét cảm giác phải nhường đúng lúc đã làm quen thao tác, nhưng vẫn đặt kẹp xuống.",
-      "“Cô đọc số túi, Tầm xếp khay,” Phác giao. Khi một số bị đọc nhầm, Lệ tìm ra ngay nhờ ngồi yên nhìn bảng. Mẫu được trả đúng ngăn; mảnh vữa mô phỏng vỡ cũng được cất để buổi sau cả nhóm thấy cách tì tay có hậu quả gì.",
+      "“Lệ đọc số túi, Tầm xếp khay,” Phác giao. Khi một số bị đọc nhầm, Lệ tìm ra ngay nhờ ngồi yên nhìn bảng. Mẫu được trả đúng ngăn; mảnh vữa mô phỏng vỡ cũng được cất để buổi sau cả nhóm thấy cách tì tay có hậu quả gì.",
       "Tới cầu, cô phủi bụi trắng khỏi gấu áo rồi dừng, xin túi gom thay vì rũ xuống nước. Tầm cười rằng cô sắp mang về cả căn kho, mỗi lần một hạt. Lệ lắc đầu, đưa túi rác cho nơi nhận và không giữ mảnh nào trong túi riêng.",
       "Trong sổ chỉ có những đường chưa nối hết, một câu đã gạch và hình đỡ mẫu bằng cát. Chừng ấy đủ khiến bức tường cũ có độ dày thật, không chỉ làm nền cho một bí mật trên giấy. Lệ gấp sổ, thấy việc chưa biết cũng cần được cất đúng ngăn."
   ]
