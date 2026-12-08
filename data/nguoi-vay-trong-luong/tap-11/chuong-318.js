@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-11",
   "noiDung": [
     "Buổi diễn tập đầu dùng cáng đặt tải giả được người có nghề chọn trong giới hạn phương án. Không có người bệnh, không mở thêm cửa kho hay đổi ngưỡng mưa.",
-    "“Ghi trạng thái cửa và khoảng trống trước khi bắt đầu.” Đội kiểm lối công cộng cùng chỗ chờ đã được cho phép. Miên ngồi ở quán xa đầu rào, chờ chiếc bánh đặt từ hôm qua. Cô nghe tín hiệu thử mà bụng vẫn thắt, bàn tay đặt xuống mặt bàn cho tới khi cảm giác ấy qua.",
+    "“Ghi trạng thái cửa và khoảng trống trước khi bắt đầu,” người kiểm nói với đội. Đội kiểm lối công cộng cùng chỗ chờ đã được cho phép. Miên ngồi ở quán xa đầu rào, chờ chiếc bánh đặt từ hôm qua. Cô nghe tín hiệu thử mà bụng vẫn thắt, bàn tay đặt xuống mặt bàn cho tới khi cảm giác ấy qua.",
     "“Dừng.” Người thay điều phối báo bằng cách đã tập ở lượt đầu, khi đội tới gần góc hẹp và anh mất tầm nhìn đầu cáng sau tấm biển chợ vừa dựng. Cả hai đầu giữ tại điểm có khoảng an toàn trong phương án.",
     "Người kiểm ghi không hoàn thành, trả tải giả về theo đường đã chuẩn bị. Không ai nhích vào sân Cơi để lấy góc rộng hơn. Tấm biển thuộc người có quyền đặt, đội không nhấc nó đi rồi tiếp tục như thể hiện trạng chưa thay đổi.",
     "“Tôi đồng ý một vị trí khác.” Người đặt biển nói sau khi được hỏi, khi kết quả được trả về người quản lối và những bên liên quan. Đội kỹ thuật còn phải kiểm cách báo ở điều kiện không nhìn trực tiếp.",

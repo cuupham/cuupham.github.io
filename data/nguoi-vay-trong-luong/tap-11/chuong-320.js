@@ -13,7 +13,7 @@ export const CHUONG = {
     "Một nhóm chọn chưa góp thêm kỳ khảo sát này. Họ trả lời đủ sớm, giữ phần dịch vụ thiết yếu đã đóng riêng; không ai gạch tên họ khỏi quyền nhận thông báo.",
     "Các nhóm còn muốn tiếp tính lại số thật, nhận ra tiền đủ cho lần chỉnh phương án và một cuộc đọc, chưa đủ duy trì đường mới. Người quản không công bố ngày mở. Vầu giao bản hiện hành cho người thay, đi nghỉ theo lịch; lần đổi ca ấy không cần tên Miên đứng ở cuối như một cách lấp số người thiếu.",
     "Ở trạm học, chương trình hoàn tất kiểm điều kiện cho ca hồ sơ giới hạn của Rêu. Người kiểm lại và người thay đã được bố trí trong quỹ hiện tại, em nhận một phần nhiệm vụ ghi chuyển theo giấy đạt, giữ nguồn và chuyển chỗ bất thường lên người có thẩm quyền.",
-    "“Lần này em hỏi sớm hơn.” Rêu kể sau ca đầu đã làm, gồm một chỗ phải dừng hỏi. Những số đo vẫn do người đủ nghề kiểm, chữ ký kỹ thuật không thuộc em. Em cúi ăn món bánh mình đã biết chọn.",
+    "“Lần này em hỏi sớm hơn.” Rêu kể với Miên sau ca đầu, khi hai người đã rời trạm và ngồi ăn bánh; ca ấy gồm một chỗ phải dừng hỏi. Những số đo vẫn do người đủ nghề kiểm, chữ ký kỹ thuật không thuộc em. Em cúi ăn món bánh mình đã biết chọn.",
     "“Hộp chốt dự phòng đã có lịch kiểm bảo quản.” Sen viết trong thư tới khi nền ngoài hiên khô được một nửa. Người giữ trạm làm việc của họ; bác chỉ ra hiên khi trời cho phép, cổ tay phải còn khó chịu hôm ẩm.",
     "Cây lá nhỏ đã lên thêm chồi, bác nhờ người hàng xóm vẽ hộ vì hôm ấy tay mỏi cả bên cầm bút. Miên đặt hình cạnh chậu mình, viết trả rằng dưới này cô cũng vừa qua một trận mưa, chưa có chuyến lên thăm mới được đặt.",
     "“Lá nhỏ hơn em tưởng.” Hinh cúi nhìn chiếc lá mới trong giờ hai bà cháu đã thu xếp, thất vọng vì nó nhỏ hơn tưởng tượng.",

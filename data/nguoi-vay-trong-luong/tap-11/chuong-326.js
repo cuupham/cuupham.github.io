@@ -10,7 +10,7 @@ export const CHUONG = {
     "“Ghi nhiều vậy rồi dùng được vào đâu?” Bà hỏi, hơi thất vọng. Người xem chỉ phần đã đối chiếu cho việc bảo trì nhà bà, đọc lại từng ghi nhận, không để câu giới hạn nghe thành công bà làm chẳng có ích gì.",
     "Kết quả cho thấy hai điểm công cộng khác nhau ở thời gian rút nước sau những trận đã đo. Người có nghề chỉ ra chưa đủ cơ sở quy khác biệt ấy cho một đoạn rãnh riêng, vì mưa, dòng tới và thời điểm mở kiểm cũng khác.",
     "Đề nghị nạo sâu một nhánh được giữ ngoài quyết định hiện tại, cần khảo sát đường thoát cùng quyền các hộ phía dưới. Người đề nghị vẫn chưa yên, người có nghề không đổi câu trả lời vì buổi đọc đã kéo dài.",
-    "“Chờ cả kỳ rồi vẫn nghe cần thêm à?” Một người bực lên tiếng. Người chủ trì dành thời gian cho ông nói, ghi ý kiến ấy cạnh chi phí, không sửa kết quả để cuộc họp bớt nặng.",
+    "“Chờ cả kỳ rồi vẫn nghe cần thêm à?” Một người bực lên tiếng. Người chủ trì dành thời gian cho người ấy nói hết, ghi ý kiến ấy cạnh chi phí, không sửa kết quả để cuộc họp bớt nặng.",
     "Nài trình phần đường bổ sung đã dùng, gồm lần dừng thực và các ca đủ người nhưng không phát sinh lượt. Số giờ sẵn sàng tách khỏi số lượt hoàn tất. Giới hạn hiện hành vẫn giữ, không lấy chuyến qua lối khô làm chứng nhận mưa.",
     "Khoản kiểm giữa kỳ đã chi đúng việc, phần chưa chi chỉ dùng theo mục đích đã nhận và quyết định hợp lệ. Bên góp nhận đối chiếu, bên không tham gia vẫn được đọc cảnh báo liên quan đến lối công cộng của mình.",
     "Rêu làm ca chuyển kết quả trong phạm vi được giao. Em thấy bản tóm tắt thiếu một dòng về giờ không đo, giữ lại trước khi gửi và chuyển người chịu trách nhiệm nội dung.",

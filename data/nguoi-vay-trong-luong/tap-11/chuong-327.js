@@ -9,7 +9,7 @@ export const CHUONG = {
     "“Hình mô hình cũ dùng cho chương trình học mới được không?” Một xưởng hỏi vậy. Người giữ tài liệu giải thích quyền sao phần công khai còn hiệu lực theo điều kiện, nhưng mô hình để chế tạo hay dạy vận hành cần người có nghề xem cấu hình hiện tại.",
     "Bản giấy không mang theo giấy phép của người từng làm. Xưởng giữ đề nghị ở phần chuẩn bị, nhận lịch tư vấn có giá; không đem lời đã nhận hồ sơ quảng thành thiết kế được phép dùng. Không vật gì được nối nguồn trong buổi xem ấy.",
     "Trong lượt thử kênh hỏi, người nhận ở một quầy phụ tìm đúng bản nhưng mất khá lâu vì biển chỉ dẫn cũ ghi tên ngăn đã đổi. Hòe ghi lỗi tìm nguồn, bên quản quầy nhận sửa trong khoản đã giao.",
-    "“Bản nguồn không sai, cách tới nguồn vẫn cần sửa.” Họ làm lại lượt tìm từ đầu với người khác. Lần kiểm lại đạt tiêu chí, kết quả lưu cùng giờ thực, thời hạn hợp đồng và ngày xem kế. Khoản còn lại không đủ cho một lớp mới, lớp ấy vẫn là đề nghị riêng.",
+    "“Bản nguồn không sai, cách tới nguồn vẫn cần sửa,” Hòe nói. Họ làm lại lượt tìm từ đầu với người khác. Lần kiểm lại đạt tiêu chí, kết quả lưu cùng giờ thực, thời hạn hợp đồng và ngày xem kế. Khoản còn lại không đủ cho một lớp mới, lớp ấy vẫn là đề nghị riêng.",
     "Miên ghé trả sách mượn đúng hôm quầy thay biển. Một người quen hỏi cô có muốn xem tờ kiểm không, nói phần công khai có thể đọc tại bàn. Cô xem hết tờ kiểm ở bàn ấy.",
     "“Sao hai trang nghề này giá bao nhiêu?” Cô hỏi để gửi người hàng xóm của Sen đang muốn biết lịch sử chiếc móc cũ. Lựu hỏi lại người nhận cần phần gì, tránh gửi cả bộ nặng và dễ gây hiểu sai.",
     "Miên chọn trang lịch sử không có hướng dẫn làm, thanh toán theo giá đã niêm, ghi địa chỉ riêng cho chuyến thư thường.",

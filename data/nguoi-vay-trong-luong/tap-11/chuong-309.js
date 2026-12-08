@@ -18,7 +18,6 @@ export const CHUONG = {
     "“Cô từng làm sai thế không?” em hỏi. “Có những lần cô phải hỏi người khác trước khi biết mình bỏ sót gì,” Miên trả lời. Cô không đưa một chuyện Kha suýt chết ra để làm sự ngượng của em thành nhỏ. Rêu ngồi thêm một lúc, tự nhắc giờ về luyện đã hẹn với người hướng dẫn.",
     "Tối, Miên nhận lại túi đã sửa quai. Người thợ giữ thân vì kiểm thấy còn chắc trong cách dùng đã trao đổi, thay cả đường chỉ mòn ở chỗ nối theo giá được cô chấp thuận sau khi xem lớp lót. Cô mang túi về, cho vào đó món đồ định đem tới Mơ khi sửa xong.",
     "Sợi quai mới cứng, tì lên vai khác trước. Có thứ giữ được bằng thay một phần thật, có thứ chỉ có thể giữ trong trí nhớ, cô không cần bắt cả hai cho cùng một cảm giác.",
-    "Du tới muộn vì chờ người thay nhận đủ việc, đã báo từ trước để cô ăn khi đói. Miên để phần nóng trong nồi, ngồi ăn trước nửa bát.",
     "Du tới muộn vì chờ người thay nhận đủ việc, đã báo từ trước để cô ăn khi đói. Miên để phần nóng trong nồi, ngồi ăn trước nửa bát. Khi anh gõ, cô ra mở, không kể mình đã đợi lâu như thể đó là một món anh phải trả. Bên ngoài, mưa rơi thành tiếng nhỏ đều. Bản chuyển tay đã đi hết thêm một quãng trong chuỗi biết được; buổi đánh giá còn có phần chưa xong. Trong nhà cô kéo ghế, để người vừa tới có chỗ đặt túi mà quai không chạm xuống nền ướt."
   ]
 };
@@ -35,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 16
+  "sauDoan": 15
 };
