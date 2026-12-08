@@ -2026,7 +2026,7 @@ export const ARTICLES_DEC_02 = [
     "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra",
     "body": [
       "<p>Trong Kho truyện, chọn “Đang ra” để xem các truyện còn cập nhật. So số chương trên thẻ với chương bạn đã đọc rồi bấm tên truyện để mở mục lục.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"Minh họa Kho truyện với bộ lọc Đang ra và thẻ truyện có số chương\"><figcaption>Số chương nằm ngay trên thẻ truyện trong Kho truyện.</figcaption></figure>",
+      "<figure class=\"image-slot article-guide-figure\"><img src=\"/assets/images/articles/theo-doi-truyen-dang-ra.svg\" width=\"480\" height=\"320\" alt=\"Ba bước: mở Kho truyện, tìm Lọc theo trạng thái, chọn Đang ra.\" loading=\"lazy\" decoding=\"async\"><figcaption>Minh họa: Chọn Đang ra để lọc truyện còn cập nhật.</figcaption></figure>",
       "<h2 id=\"vi-sao-so-ngay-lan-chuong\">Nhìn số chương để biết có phần mới</h2>",
       "<p>Ngày “Ra mắt” trên thẻ là ngày truyện được giới thiệu, không phải ngày cập nhật chương. Để biết có phần mới, so số chương trên thẻ với chương cuối bạn đã đọc. Trong mục lục, dấu “Đã đọc” giúp nhận ra các chương đã xem hết.</p>",
       "<h2 id=\"xem-ngay-va-so-chuong\">Mở mục lục từ thẻ truyện</h2>",
