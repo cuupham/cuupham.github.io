@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-13",
   "noiDung": [
       "Đề nghị buổi mô hình trở lại trong phong bì dày hơn. Nhóm tổ chức đã có một phần tiền góp, muốn Miên nhận lời để dùng tên cô kêu thêm phần còn thiếu. Cô đọc ở bàn sáng, cạnh chiếc chậu vừa được xoay. Ngày họ ghi trùng một buổi cô đã dành đi việc riêng.",
-      "“Tôi không nhận buổi ấy, cũng không đồng ý đưa tên vào lời mời khi chưa có thỏa thuận” Miên trả lời. Cô chỉ nơi hỏi phạm vi mô hình công khai, rồi cất thư đã gửi vào ngăn công việc cũ.",
+      "“Tôi không nhận buổi ấy, cũng không đồng ý đưa tên vào lời mời khi chưa có thỏa thuận,” Miên viết trong thư trả lời gửi nhóm tổ chức. Trong thư, cô chỉ nơi hỏi phạm vi mô hình công khai; gửi đi rồi, cô cất bản sao vào ngăn công việc cũ.",
       "Ở kho, Lựu nghe tin kinh phí chuẩn bị chưa đủ cho kiểm phòng và người phụ trách thiết bị. Chị giữ lịch lưu trữ như kỳ đã nhận, không chuyển giờ trực sang phục vụ buổi chưa đặt. Mô hình thấp không cấp nguồn vẫn ở nơi cất, có người giữ theo hợp đồng hiện hành.",
       "“Có thể mở cửa cho xem riêng một lát để chụp hình không?” người tổ chức hỏi. Lựu bảo quyền dùng phòng và vật chưa được nhận cho việc ấy, đưa họ mẫu xin đúng phần thay vì chùm khóa.",
       "Cành nhận câu hỏi về một hình thức nhỏ hơn ở phòng khác. Cành có thể xem nội dung trong một khoảng công được trả nếu đủ điều kiện, chưa nhận vai người trình diễn. Bản đề xuất rút lại chỉ còn một buổi đọc hình và mô hình không tải, không dùng tên Miên hay câu quảng bá như thể đã được cô bảo chứng.",
