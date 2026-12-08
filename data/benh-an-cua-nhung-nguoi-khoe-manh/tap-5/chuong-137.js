@@ -10,7 +10,7 @@ export const CHUONG = {
     "Khi đi, ông vẫn nghe tiếng đếm. Có một số đội trưởng đọc hai lần vì xe vào lệch, và ông nhận ra chỗ mình thường quay lại hỏi. Hôm nay người thay đã có sổ trên tay. Ông đi tiếp qua chỗ rẽ có mái tôn, không quay lại giữa tiếng đếm.",
     "Xe tới muộn hơn ông dự kiến một ít. Ông giữ chỗ đứng vừa đủ thấy lối lên và đợi người xuống hết. Lên được ghế, ông đặt bìa thun đỏ trên đầu gối. Qua cổng dưới, ông nhìn dãy hàng ở chiều về để nhớ nơi mình cần đứng.",
     "Quầy huyện nhận tờ hẹn khi ông còn kịp ngồi nghỉ trước giờ vào. Người trực hỏi ông có muốn nhắn bàn nào khác trong lúc chờ. Ông lắc đầu, giữ bìa sát người; hôm nay ông chỉ tới khám như đã nói qua máy.",
-    "“Cháu chỉ có việc khám đã hẹn,” ông nói. Người trực đưa lại bìa, chỉ chỗ có ghế sát tường để ông ngồi chờ.",
+    "“Tôi chỉ có việc khám đã hẹn,” ông nói. Người trực đưa lại bìa, chỉ chỗ có ghế sát tường để ông ngồi chờ.",
     "Trong phòng, bác sĩ hỏi từ lần trước tới nay có việc gì ông đã đổi khi làm. Ông kể chuyện chờ giao sổ và đi bộ qua lối có mái. Ông hỏi nếu cần đổi một mốc sau nữa thì nên gọi khi nào, vì ngày công thường chốt sau khi xe tới.",
     "Bác sĩ xem lại phần theo dõi cùng ông, rồi chỉ ngày cần liên hệ lại trên tờ. Ông xin ghi rõ chỗ gọi khi không kịp tới trong khoảng ấy. Ông tự đọc câu mới và hỏi thêm phải nói với ai nếu có thay đổi trước ngày đó.",
     "Ở ngoài, ông cất tờ mới lên trên trong bìa. Tâm đi qua cửa với một tập giấy áp vào ngực. Anh chào ông, đứng cách vừa đủ để người đang ra sau ông đi qua. Ông hỏi anh còn giữ giờ nghe chuyện cũ ở bàn huyện không.",
