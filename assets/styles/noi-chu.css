@@ -8,7 +8,10 @@
 
 .noi-chu-board .game-overlay { position: relative; }
 
-.noi-chu-round { padding: clamp(1rem, 4vw, 1.5rem); }
+.noi-chu-round {
+  min-inline-size: 0;
+  padding: clamp(1rem, 4vw, 1.5rem);
+}
 
 .noi-chu-prompt {
   display: flex;
