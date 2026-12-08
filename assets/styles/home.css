@@ -3,6 +3,7 @@
 
 .welcome {
   --welcome-response-duration: 120ms;
+  --welcome-dark-scrim: linear-gradient(90deg, rgba(12,12,12,.92) 0%, rgba(12,12,12,.85) 40%, rgba(12,12,12,.35) 55%, rgba(12,12,12,0) 68%);
   position: relative;
   display: grid;
   align-items: center;
@@ -105,7 +106,7 @@
 
 /* Dark gate colors and scrim also follow the system theme unless light is explicit. */
 [data-theme="dark"] .welcome {
-  --welcome-scrim: linear-gradient(90deg, rgba(12,12,12,.92) 0%, rgba(12,12,12,.85) 40%, rgba(12,12,12,.35) 55%, rgba(12,12,12,0) 68%);
+  --welcome-scrim: var(--welcome-dark-scrim);
   --welcome-ink: #f5f4f0;
   --welcome-heading: #f5f4f0;
   --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
@@ -115,7 +116,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .welcome {
-    --welcome-scrim: linear-gradient(90deg, rgba(12,12,12,.92) 0%, rgba(12,12,12,.85) 40%, rgba(12,12,12,.35) 55%, rgba(12,12,12,0) 68%);
+    --welcome-scrim: var(--welcome-dark-scrim);
     --welcome-ink: #f5f4f0;
     --welcome-heading: #f5f4f0;
     --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
@@ -304,7 +305,8 @@
 
 /* A quiet, opaque invitation keeps copy readable over the existing Lisa scene. */
 .welcome-copy {
-  padding: clamp(1.5rem, 3vw, 2.5rem);
+  width: min(25rem, calc(100% - 2rem));
+  padding: clamp(1.5rem, 2vw, 2.25rem);
   border: 1px solid var(--story-card-line);
   border-radius: var(--story-card-radius);
   background: var(--surface);
@@ -314,12 +316,31 @@
   --welcome-heading-shadow: none;
   --welcome-button-shadow: none;
 }
-.welcome-copy h1 { font-size: clamp(2.5rem, 4.5vw, 4.5rem); }
+.welcome-copy .welcome-wordmark { font-size: clamp(1.375rem, 2vw, 1.875rem); }
+.welcome-copy .welcome-wordmark img { width: 2rem; height: 2rem; }
+.welcome-copy h1 { font-size: clamp(2.375rem, 3.6vw, 3.75rem); line-height: 1.08; }
+.welcome-copy .welcome-skip {
+  padding-inline: 0;
+  border-color: transparent;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.welcome-copy .welcome-skip:hover { color: var(--accent); }
 .welcome-copy .button { border-radius: var(--story-button-radius); }
 .welcome-action { gap: .5rem; }
 @media (max-width: 35rem), (max-aspect-ratio: 1/1) {
-  .welcome-copy { margin: -1.25rem 1rem 1rem; padding: 1.25rem; gap: .75rem; }
+  .welcome-copy { width: auto; margin: -1.25rem 1rem 1rem; padding: 1.25rem; gap: .75rem; }
   .welcome-copy .button { min-height: 3.25rem; padding: .75rem 1.5rem; }
+}
+
+/* Bring the invitation onto a bounded rail on wide landscapes. The
+   invitation has its own opaque surface, so the middle needs less scrim. */
+@media (min-width: 90rem) and (min-aspect-ratio: 3/2) {
+  .welcome {
+    --welcome-dark-scrim: linear-gradient(90deg, rgba(12,12,12,.86) 0%, rgba(12,12,12,.56) 40%, rgba(12,12,12,.24) 53%, rgba(12,12,12,0) 68%);
+  }
+  .welcome-copy { margin-inline-start: max(8vw, calc((100% - 76rem) / 2)); }
 }
 
 .welcome-action p { margin: 0 0 .25rem; }
