@@ -137,3 +137,36 @@ test('bare legacy reader guide still opens the canonical article', async ({ page
   await expect(page).toHaveURL(/\/bai-viet\/bai-viet\.html\?bai=huong-dan-doc-truyen$/);
   await expect(page.locator('#article-title')).toHaveText('Đọc truyện trên Tobirift: chọn truyện và chỉnh trang đọc');
 });
+
+for (const [width, theme] of [[1440, 'dark'], [320, 'light']]) {
+  test(`article category chips are raised, keyboard operable and fit at ${width} ${theme}`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 });
+    await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
+    await page.addInitScript(value => localStorage.setItem('tobirift-theme', value), theme);
+    await page.goto('/bai-viet/');
+
+    // Buttons are scoped to the filter container, not the article cards.
+    const controls = page.locator('.article-library-filters');
+    const allChip = controls.getByRole('button', { name: /^Tất cả/ });
+    const guideChip = controls.getByRole('button', { name: /^Hướng dẫn dùng web/ });
+    await expect(allChip).toHaveAttribute('aria-pressed', 'true');
+    const style = chip => chip.evaluate(el => {
+      const s = getComputedStyle(el);
+      return { shadow: s.boxShadow, face: s.backgroundImage, height: el.getBoundingClientRect().height };
+    });
+    const idle = await style(guideChip);
+    expect(idle.shadow).not.toBe('none');
+    expect(idle.face).toContain('linear-gradient');
+    expect(idle.height).toBeGreaterThanOrEqual(44);
+
+    await guideChip.press('Space');
+    await expect(guideChip).toBeFocused();
+    await expect(guideChip).toHaveAttribute('aria-pressed', 'true');
+    await expect(allChip).toHaveAttribute('aria-pressed', 'false');
+    await expect(controls.locator('button[aria-pressed="true"]')).toHaveCount(1);
+    await expect(page.locator('.article-library-results')).toContainText('7 bài viết');
+    expect((await style(guideChip)).face).not.toEqual(idle.face);
+    expect(await guideChip.evaluate(el => el.matches(':focus-visible'))).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  });
+}
