@@ -57,7 +57,7 @@ export async function mountCollection(config, { results, empty, filter = () => t
     }));
     const first = state.total ? (state.page - 1) * config.pageSize + 1 : 0;
     const last = Math.min(state.page * config.pageSize, state.total);
-    status.textContent = `${state.total} ${config.label} · Hiển thị ${first}–${last}`;
+    status.textContent = state.total ? `${state.total} ${config.label} · Hiển thị ${first}–${last}` : `0 ${config.label}`;
     if (empty) empty.hidden = state.total > 0;
     nav.hidden = state.pages <= 1;
     nav.replaceChildren();

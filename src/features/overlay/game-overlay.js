@@ -4,7 +4,7 @@
 
 export function taoGameOverlay({ overlay, title, sub, action, secondary = null }) {
   return {
-    show(tieuDe, phuDe, nhanNut, nhanPhu = null) {
+    show(tieuDe, phuDe, nhanNut, nhanPhu = null, { focus = true } = {}) {
       title.textContent = tieuDe;
       sub.textContent = phuDe;
       action.textContent = nhanNut;
@@ -13,7 +13,7 @@ export function taoGameOverlay({ overlay, title, sub, action, secondary = null }
         if (nhanPhu) secondary.textContent = nhanPhu;
       }
       overlay.hidden = false;
-      action.focus();
+      if (focus) action.focus();
     },
     hide() {
       overlay.hidden = true;

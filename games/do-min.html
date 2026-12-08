@@ -90,6 +90,10 @@
         <p class="stat-chip"><label for="timer">Thời gian</label><output id="timer" aria-live="off">0 giây</output></p>
         <p class="stat-chip"><label for="best-time">Kỷ lục</label><output id="best-time" aria-live="off">—</output></p>
       </div>
+      <div class="mine-input-mode" role="group" aria-label="Thao tác khi chọn ô">
+        <button type="button" data-mine-action="reveal" aria-controls="board" aria-pressed="true">Mở ô</button>
+        <button type="button" data-mine-action="flag" aria-controls="board" aria-pressed="false">Cắm / gỡ cờ</button>
+      </div>
       <div class="play-area mine-play-area">
         <div class="mine-board-scroll">
           <div class="mine-board" id="board" role="group" aria-label="Bàn dò mìn" aria-describedby="game-hint" inert></div>
@@ -113,8 +117,9 @@
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm để mở ô, bấm chuột phải để cắm cờ. Dùng phím mũi tên để di chuyển, Enter hoặc phím cách để mở ô, F để cắm cờ.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm để mở ô, nhấn giữ để cắm cờ.</span>
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấp hoặc nhấn Enter/phím cách để thực hiện thao tác đang chọn. Dùng phím mũi tên để di chuyển; chuột phải hoặc F để cắm/gỡ cờ nhanh.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Chọn “Mở ô” hoặc “Cắm / gỡ cờ”, rồi chạm vào ô. Nhấn giữ cũng có thể cắm/gỡ cờ.</span>
+          <span class="game-hint-detail">Mở hết ô an toàn để thắng. Con số trên mỗi ô là số mìn ở các ô liền kề; lần mở đầu tiên luôn an toàn.</span>
       </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>

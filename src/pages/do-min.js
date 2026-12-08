@@ -28,9 +28,11 @@ const timer = game.querySelector('#timer');
 const bestTime = game.querySelector('#best-time');
 const soundToggle = game.querySelector('#sound-toggle');
 const levelButtons = game.querySelectorAll('[data-level]');
+const inputButtons = game.querySelectorAll('[data-mine-action]');
 const records = new Map();
 
 let level = 'de';
+let inputMode = 'reveal';
 let cells = [];
 let cursor = 0;
 let flags = 0;
@@ -356,9 +358,22 @@ board.addEventListener('focusin', event => {
   if (cell) setCursor(Number(cell.button.dataset.cell));
 });
 
+const cellActions = { reveal: revealCell, flag: toggleFlag };
+
+for (const button of inputButtons) {
+  button.addEventListener('click', () => {
+    const mode = button.dataset.mineAction;
+    if (!Object.hasOwn(cellActions, mode)) return;
+    inputMode = mode;
+    for (const option of inputButtons) {
+      option.setAttribute('aria-pressed', String(option === button));
+    }
+  });
+}
+
 board.addEventListener('click', event => {
   const cell = getCell(event);
-  if (cell && !(suppressClick && event.detail > 0)) revealCell(cell);
+  if (cell && !(suppressClick && event.detail > 0)) cellActions[inputMode](cell);
 });
 
 board.addEventListener('contextmenu', event => {

@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Thư viện game Tobirift: xem ngày ra mắt, tìm theo tên, lọc thể loại và khám phá trò chơi mới nhất ngay trên trình duyệt.">
+  <meta name="description" content="Chơi game trực tiếp trên Tobirift, không cần cài đặt. Tìm theo tên, lọc thể loại và khám phá trò chơi mới.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tobirift">
   <meta property="og:title" content="Thư viện game | Tobirift">
-  <meta property="og:description" content="Thư viện game Tobirift: xem ngày ra mắt, tìm theo tên, lọc thể loại và khám phá trò chơi mới nhất ngay trên trình duyệt.">
+  <meta property="og:description" content="Chơi game trực tiếp trên Tobirift, không cần cài đặt. Tìm theo tên, lọc thể loại và khám phá trò chơi mới.">
   <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,10 +41,10 @@
       html:not([data-theme="light"]) { background: #141414; }
     }
   </style>
-  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
+  <link rel="stylesheet" href="/assets/styles/game-library-refresh.css">
   <script type="module" src="/src/pages/games.js"></script>
   <script>
     // If the module graph fails, the page script never runs: show the retry
@@ -71,17 +71,30 @@
     </nav>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell games-page" data-reveal>
-    <h1>Thư viện game</h1>
-    <p class="games-intro">Các trò chơi nhỏ chơi trực tiếp trên trình duyệt, không cần cài đặt.</p>
-    <p class="game-featured" id="game-featured" hidden>Nổi bật hôm nay: <a id="game-featured-link" href="/games/">…</a></p>
-    <div class="game-library-controls" hidden>
-      <div class="game-library-search" role="search">
-        <label class="sr-only" for="game-search">Tìm trò chơi</label>
-        <input id="game-search" type="search" placeholder="Tìm trò chơi…" autocomplete="off">
-      </div>
-      <div class="game-library-options">
-        <div class="game-library-filters" role="group" aria-label="Thể loại"></div>
+  <main class="shell games-page">
+    <div class="game-library-overview">
+      <header class="game-library-intro">
+        <p class="game-library-kicker">Tobirift · Game</p>
+        <h1>Thư viện game</h1>
+        <p class="games-intro">Từ giải đố nhẹ nhàng đến thử thách phản xạ. Chọn một trò và chơi ngay trên trình duyệt, không cần cài đặt.</p>
+      </header>
+      <section class="game-featured" id="game-featured" aria-labelledby="game-featured-title" hidden>
+        <div id="game-featured-art" aria-hidden="true"></div>
+        <div class="game-featured-copy">
+          <p class="game-library-kicker">Nổi bật hôm nay</p>
+          <h2 id="game-featured-title">Trò chơi nổi bật</h2>
+          <p id="game-featured-description"></p>
+          <a class="game-library-action" id="game-featured-link" href="/games/">Chơi ngay</a>
+        </div>
+      </section>
+    </div>
+    <section class="game-library-controls" aria-labelledby="game-library-title" hidden>
+      <h2 id="game-library-title">Tìm game để chơi</h2>
+      <div class="game-library-toolbar">
+        <div class="game-library-search" role="search" aria-label="Tìm trong thư viện game">
+          <label for="game-search">Tìm trò chơi</label>
+          <input id="game-search" type="search" placeholder="Ví dụ: rắn, sudoku…" autocomplete="off">
+        </div>
         <label class="game-library-sort">Sắp xếp
           <select id="game-sort">
             <option value="newest">Mới nhất</option>
@@ -92,7 +105,16 @@
           </select>
         </label>
       </div>
-      <p class="game-library-results" role="status"></p>
+      <div class="game-library-filters" role="group" aria-label="Thể loại"></div>
+      <div class="game-library-summary">
+        <p class="game-library-results" role="status"></p>
+        <button class="game-library-reset" id="game-reset" type="button" hidden>Xóa bộ lọc</button>
+      </div>
+    </section>
+    <div class="game-library-empty" id="game-empty" hidden>
+      <h2>Không tìm thấy trò chơi</h2>
+      <p>Thử tên ngắn hơn hoặc bỏ bộ lọc thể loại để tìm thêm trò.</p>
+      <button class="game-library-action" id="game-empty-reset" type="button">Xem tất cả game</button>
     </div>
     <p id="game-loading">Đang tải thư viện game…</p>
     <div id="game-error" hidden>
