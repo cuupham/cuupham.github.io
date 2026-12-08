@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-02",
   "noiDung": [
     "Người gánh đậu đặt chiếc đòn của ông ngang hai viên gạch, bảo Đỗ Khuê đứng về đầu tự chọn. Đến lúc cậu cúi nâng, ông giữ nguyên tay, để cậu thấy đầu kia còn nặng trên gạch.",
-    "“Gọi 'lên' lúc bác chưa đứng vững thì đòn nghiêng về bác,” ông nói.",
+    "“Gọi ‘lên’ lúc bác chưa đứng vững thì đòn nghiêng về bác,” ông nói.",
     "Khuê đặt đầu của mình xuống. Cậu muốn học cho biết lúc nào có thể đỡ thay, vì quãng người gánh rảnh trước giờ giao đậu ngày một ngắn. Sáng nay hai người tập trên nền bằng.",
     "Đỗ Nhạn mượn hai rá trống, cho mỗi bên vài miếng gỗ. Cô đứng ngoài, xem họ đã chừa chỗ đưa chân hay chưa. Cái đòn nhấc khỏi gạch một gang, đầu Khuê lại đi lên nhanh hơn.",
     "“Bác nói lúc nào sẵn. Cháu sẽ nhìn chân bác.”",

@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Đầu nhận không ở sau tấm kính",
   "arc": "arc-14",
   "noiDung": [
-    "Chị giữ giá nghe một người gõ kính bằng cạnh tờ giấy. Cửa còn mở, nhưng họ vẫn đứng ngoài nhìn lịch,. Chị ra bậc, thấy mốc huyện ghi từ lần đối trước.",
+    "Chị giữ giá nghe một người gõ kính bằng cạnh tờ giấy. Cửa còn mở, nhưng họ vẫn đứng ngoài nhìn lịch. Chị ra bậc, thấy mốc huyện ghi từ lần đối trước.",
     "“Tôi để lời sửa ở đây cho nhanh được không?” Họ vừa đổi ca, buổi đối của huyện tới sát giờ phải đi. Chị mời họ bước khỏi lối vào, hỏi lời muốn sửa thuộc bản đã dùng ở đâu.",
     "Người ấy chỉ mốc cũ, nói từng đọc một giờ tại bàn huyện và nghe bảo gian mở thì đem tới đây được. Chị nhận ra đó là giờ đối bìa đang dùng, không thuộc phần gian được nhận.",
     "Chị chỉ nơi nhận trên mẩu phía trong kính. Họ nói qua huyện vẫn kịp, nhưng sợ tới nơi không có người ở đúng bàn; đi một chuyến hụt là mất cả buổi và lỡ người phải đón ở đầu đường.",
