@@ -1,3 +1,4 @@
+import { BEST_LADDER_KEY } from '../quiz-ladder/records.js';
 import { bestKey, lastPlayedKey, readGameRecord } from '../shared/game-common.js';
 import { releaseTime } from './dates.js';
 import { BEST_CASH_KEY as GOLD_MINER_CASH_KEY } from '../gold-miner/records.js';
@@ -29,6 +30,11 @@ const timeRecords = {
 const timeScales = { 'me-cung': 0.001 };
 
 function getBest(game) {
+  if (game === 'do-vui') {
+    // The ladder and the older timed streak are not the same scoring system.
+    const score = readGameRecord(BEST_LADDER_KEY);
+    return isNumber(score) ? { value: score, unit: 'điểm' } : null;
+  }
   if (game === 'dao-vang') {
     const cash = readGameRecord(GOLD_MINER_CASH_KEY);
     return isNumber(cash) ? { value: cash, unit: '$' } : null;

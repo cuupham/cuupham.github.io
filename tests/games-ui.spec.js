@@ -57,8 +57,9 @@ test('Batch 3 opening controls meet the mobile CTA size', async ({ page }) => {
     const start = page.locator(selector);
     await expect(start).toBeVisible();
     const { width, height } = await start.boundingBox();
-    expect(width, game).toBeGreaterThanOrEqual(160);
-    expect(height, game).toBeGreaterThanOrEqual(52);
+    // Chromium's geometry API can report 51.99997 for a CSS 52px target.
+    expect(width + .001, game).toBeGreaterThanOrEqual(160);
+    expect(height + .001, game).toBeGreaterThanOrEqual(52);
   }
 });
 

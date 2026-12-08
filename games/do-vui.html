@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Thử sức với 10 câu đố tiếng Việt mỗi ván, có 15 giây để chọn đáp án và ghi điểm theo chuỗi.">
+  <meta name="description" content="Chinh phục 15 câu hỏi tăng dần độ khó. Dùng trợ giúp, giữ điểm ở mốc an toàn hoặc chủ động dừng đúng lúc.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tobirift">
   <meta property="og:title" content="Đố vui | Tobirift">
-  <meta property="og:description" content="Thử sức với 10 câu đố tiếng Việt mỗi ván, có 15 giây để chọn đáp án và ghi điểm theo chuỗi.">
+  <meta property="og:description" content="Chinh phục 15 câu hỏi tăng dần độ khó. Dùng trợ giúp, giữ điểm ở mốc an toàn hoặc chủ động dừng đúng lúc.">
   <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -45,8 +45,9 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/do-vui.css">
-  <script type="module" src="/src/pages/do-vui.js"></script>
+  <link rel="stylesheet" href="/assets/styles/game-stage.css?v=427d408d6357">
+  <link rel="stylesheet" href="/assets/styles/do-vui.css?v=5ec8c6136566">
+  <script type="module" src="/src/pages/do-vui.js?v=66c7d97d21ab"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -62,71 +63,106 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game do-vui" aria-labelledby="game-title" tabindex="-1" data-game-id="do-vui" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+    <section class="game do-vui" data-game-shell="center" aria-labelledby="game-title" tabindex="-1" data-game-id="do-vui" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li>Trí tuệ</li>
+          <li><a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a></li>
           <li aria-current="page">Đố vui</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Đố vui</h1>
-      </div>
-      <div class="game-meta">
-        <span>Trí tuệ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="hud" role="group" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Câu</span><output id="question-count">0/10</output></p>
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip"><span>Chuỗi</span><output id="streak">0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
-        <p class="stat-chip do-vui-timer">
-          <span id="timer-label">Thời gian</span><strong id="timer" role="timer" aria-labelledby="timer-label">15 giây</strong>
-          <progress id="timer-bar" max="15" value="15" aria-hidden="true"></progress>
-        </p>
-      </div>
-      <div class="play-area do-vui-play">
-        <div class="do-vui-board" id="board" inert>
-          <h2 id="question" tabindex="-1"><span class="sr-only">Đang tải…</span></h2>
-          <div class="do-vui-answers" role="group" aria-labelledby="question">
-            <button type="button" data-answer="1" disabled><span aria-hidden="true">1</span><span></span></button>
-            <button type="button" data-answer="2" disabled><span aria-hidden="true">2</span><span></span></button>
-            <button type="button" data-answer="3" disabled><span aria-hidden="true">3</span><span></span></button>
-            <button type="button" data-answer="4" disabled><span aria-hidden="true">4</span><span></span></button>
+      <div class="game-stage">
+        <div data-stage-slot="identity">
+          <div class="game-heading"><h1 id="game-title">Đố vui</h1></div>
+          <div class="game-meta">
+            <a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a>
+            <span data-game-record></span>
+            <span data-game-played hidden>Đã chơi</span>
           </div>
-          <div class="do-vui-feedback" role="status">
-            <p id="answer-result"></p>
-            <p id="explanation"></p>
-          </div>
-          <button class="button" id="next-question" type="button" hidden>Câu tiếp theo</button>
         </div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="restart" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng đố vui?</p>
-            <p class="overlay-sub" id="game-summary">10 câu hỏi, 15 giây mỗi câu.</p>
-            <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+        <aside data-stage-slot="primary" class="quiz-stats" aria-label="Điểm và công cụ">
+          <div class="game-stage-stats hud" role="group" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+            <p class="stat-chip"><span>Điểm chắc chắn</span><output id="safe-score">0</output></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
+          </div>
+        </aside>
+        <div data-stage-slot="play" class="quiz-center">
+          <div class="play-area do-vui-play">
+            <div class="do-vui-board" id="board" inert>
+              <div class="quiz-question-meta">
+                <p>Câu <output id="question-count">1/15</output></p>
+                <p><span id="question-category"></span><span id="question-tier"></span></p>
+              </div>
+              <h2 id="question" tabindex="-1">Câu hỏi</h2>
+              <div class="do-vui-answers" role="group" aria-labelledby="question">
+                <button type="button" data-answer="1" aria-keyshortcuts="1" aria-pressed="false" disabled><span aria-hidden="true">1</span><span></span></button>
+                <button type="button" data-answer="2" aria-keyshortcuts="2" aria-pressed="false" disabled><span aria-hidden="true">2</span><span></span></button>
+                <button type="button" data-answer="3" aria-keyshortcuts="3" aria-pressed="false" disabled><span aria-hidden="true">3</span><span></span></button>
+                <button type="button" data-answer="4" aria-keyshortcuts="4" aria-pressed="false" disabled><span aria-hidden="true">4</span><span></span></button>
+              </div>
+              <div class="quiz-decision">
+                <button class="button" id="confirm-answer" type="button" disabled>Xác nhận</button>
+                <button class="quiz-quiet-button" id="walk-away" type="button" aria-expanded="false" aria-controls="walk-away-panel">Dừng và giữ điểm</button>
+                <button class="button" id="next-question" type="button" hidden>Câu tiếp theo</button>
+              </div>
+              <div class="quiz-walk-panel" id="walk-away-panel" hidden>
+                <p id="walk-away-summary"></p>
+                <div>
+                  <button class="button" id="confirm-walk-away" type="button">Dừng ván</button>
+                  <button class="quiz-quiet-button" id="cancel-walk-away" type="button">Chơi tiếp</button>
+                </div>
+              </div>
+              <div class="do-vui-feedback" role="status" aria-atomic="true" hidden>
+                <p id="answer-result"></p>
+                <p id="explanation"></p>
+              </div>
+              <div class="quiz-aids" role="group" aria-label="Quyền trợ giúp">
+                <button type="button" data-aid="fifty" aria-label="50:50: bỏ hai đáp án sai">50:50</button>
+                <button type="button" data-aid="poll" aria-label="Thăm dò mô phỏng">Thăm dò</button>
+                <button type="button" data-aid="hint">Gợi ý</button>
+              </div>
+              <p id="aid-status" class="sr-only" role="status"></p>
+              <div id="poll-result" class="quiz-aid-result" hidden>
+                <p><strong>Thăm dò mô phỏng</strong><br>Ý kiến tham khảo, có thể không đúng.</p>
+                <ul id="poll-list"></ul>
+              </div>
+              <p id="hint-result" class="quiz-aid-result" role="status" hidden></p>
+            </div>
+            <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="restart" data-replay="restart">
+              <div class="overlay-panel">
+                <span class="quiz-emblem" aria-hidden="true">?</span>
+                <p id="game-status" role="status">Chinh phục 15 câu hỏi</p>
+                <p class="overlay-sub" id="game-summary">Câu hỏi khó dần. Dùng trợ giúp hoặc dừng đúng lúc để giữ điểm.</p>
+                <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+        <div data-stage-slot="secondary" class="quiz-ladder-rail">
+          <details id="quiz-ladder">
+            <summary>Thang điểm <span id="ladder-summary">15 câu</span></summary>
+            <ol id="ladder-list" reversed aria-label="Điểm từng câu hỏi"></ol>
+          </details>
+        </div>
+        <div data-stage-slot="guide">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="game-hint" id="game-hint">
+            <span class="game-control-line"><strong>Chọn rồi xác nhận.</strong> Dùng chuột, chạm hoặc phím 1–4. Không giới hạn thời gian.</span>
+            <span class="game-control-line"><strong>Mốc an toàn:</strong> Trả lời đúng câu 5 hoặc 10 để bảo toàn điểm mốc nếu sai sau đó.</span>
+            <span class="game-control-line"><strong>Dừng ván:</strong> Dừng trước khi xác nhận để giữ điểm đã kiếm. Mỗi trợ giúp dùng một lần.</span>
+          </p>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấp hoặc dùng phím 1–4 để chọn đáp án.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào đáp án.</span>
-        <span class="game-hint-detail">Mỗi câu đúng được 10 điểm. Từ câu đúng liên tiếp thứ 3, điểm mỗi câu nhân 2, và từ câu thứ 5 nhân 3. Sai hoặc hết giờ sẽ mất chuỗi.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
