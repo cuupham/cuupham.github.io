@@ -386,13 +386,18 @@ if (hasChapterContent) {
   let daDanhDau = false;
   let updatedAt = openedAt;
   let hasScrolled = false;
+  let restoredScrollY = null;
   const luu = () => {
     saveProgress(story.id, { tap: tapId, chuong: chuongId, scrollY: window.scrollY, updatedAt });
   };
   window.addEventListener('scroll', () => {
+    const ganCuoi = capNhatTienDo();
+    // Cuộn khôi phục chỉ cập nhật thanh tiến độ, không tính là lượt đọc mới.
+    const isRestoreScroll = restoredScrollY === window.scrollY;
+    restoredScrollY = null;
+    if (isRestoreScroll) return;
     hasScrolled = true;
     updatedAt = Date.now();
-    const ganCuoi = capNhatTienDo();
     clearTimeout(saveTimer);
     saveTimer = setTimeout(luu, PROGRESS_SAVE_DELAY_MS);
     if (ganCuoi && !daDanhDau) {
@@ -404,8 +409,12 @@ if (hasChapterContent) {
   // Mở lại: tự cuộn tới vị trí đã lưu.
   const saved = getProgress(story.id);
   if (saved && saved.tap === tapId && saved.chuong === chuongId && saved.scrollY > 0) {
+    const initialScrollY = window.scrollY;
     document.fonts.ready.then(() => requestAnimationFrame(() => {
+      // Trong lúc chờ font, người đọc có thể đã cuộn tới chỗ khác.
+      if (hasScrolled || window.scrollY !== initialScrollY) return;
       window.scrollTo({ top: saved.scrollY, left: 0, behavior: 'instant' });
+      if (window.scrollY !== initialScrollY) restoredScrollY = window.scrollY;
       capNhatTienDo();
     }));
   }
