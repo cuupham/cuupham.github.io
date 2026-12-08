@@ -22,6 +22,8 @@ const scoreEl = document.getElementById('score');
 const bestEl = document.getElementById('best');
 const restartButton = document.getElementById('restart');
 const boardEl = document.getElementById('board-2048');
+const boardDescription = document.getElementById('board-description');
+const controls = document.getElementById('controls-2048');
 
 let board = createBoard();
 let score = 0;
@@ -47,6 +49,9 @@ const gameOverlay = taoGameOverlay({ overlay, title: overlayTitle, sub: overlayS
 
 /** Vẽ lại các ô: mỗi ô giữ nguyên phần tử DOM theo id để trượt mượt. */
 function render(newIds = new Set(), mergedIds = new Set()) {
+  boardDescription.textContent = board.map((row, index) =>
+    `Hàng ${index + 1}: ${row.map(tile => tile?.value ?? 'trống').join(', ')}.`
+  ).join(' ');
   const seen = new Set();
   for (let r = 0; r < SIZE; r++) {
     for (let c = 0; c < SIZE; c++) {
@@ -83,13 +88,14 @@ function newGame() {
   awaitingContinue = false;
   over = false;
   started = false;
+  controls.disabled = true;
   tileElements.clear();
   tilesLayer.innerHTML = '';
   scoreEl.textContent = '0';
   renderBest();
   render();
   gameOverlay.hide();
-  statusEl.textContent = 'Nhấn Bắt đầu, rồi dùng phím mũi tên hoặc vuốt để trượt các ô.';
+  statusEl.textContent = 'Nhấn Bắt đầu để ghép ô số.';
 }
 
 function move(direction) {
@@ -108,13 +114,17 @@ function move(direction) {
   if (!won && hasTileAtLeast(board, WIN_TILE_VALUE)) {
     won = true;
     awaitingContinue = true;
+    controls.disabled = true;
     statusEl.textContent = `Bạn đã đạt ${WIN_TILE_VALUE}!`;
+    overlay.dataset.gameState = 'result';
     gameOverlay.show('Bạn thắng!', `Bạn đã ghép được ô ${WIN_TILE_VALUE} với ${score} điểm.`, 'Chơi lại', 'Chơi tiếp');
     return;
   }
   if (!canMove(board)) {
     over = true;
+    controls.disabled = true;
     statusEl.textContent = `Hết nước đi. Điểm của bạn: ${score}.`;
+    overlay.dataset.gameState = 'result';
     gameOverlay.show('Hết nước đi!', `Điểm của bạn: ${score}.`, 'Chơi lại');
   }
 }
@@ -127,8 +137,11 @@ const KEY_DIRECTIONS = {
 
 document.addEventListener('keydown', event => {
   const direction = KEY_DIRECTIONS[event.key.toLowerCase()];
-  if (!direction) return;
-  if (!started || over) return;
+  if (!direction || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (!started || over || awaitingContinue) return;
+  if (event.target instanceof Element &&
+      event.target.closest('a, button, input, textarea, select, [contenteditable]') &&
+      !controls.contains(event.target)) return;
   event.preventDefault();
   move(direction);
 });
@@ -136,6 +149,8 @@ document.addEventListener('keydown', event => {
 boardEl.addEventListener('touchstart', event => {
   touchStart = { x: event.touches[0].clientX, y: event.touches[0].clientY };
 }, { passive: true });
+
+boardEl.addEventListener('touchcancel', () => { touchStart = null; });
 
 boardEl.addEventListener('touchend', event => {
   if (!touchStart) return;
@@ -147,6 +162,11 @@ boardEl.addEventListener('touchend', event => {
   move(direction);
 }, { passive: true });
 
+controls.addEventListener('click', event => {
+  const direction = event.target.closest('button[data-move]')?.dataset.move;
+  if (direction) move(direction);
+});
+
 overlayButton.addEventListener('click', () => {
   newGame();
   startPlaying();
@@ -154,7 +174,9 @@ overlayButton.addEventListener('click', () => {
 
 overlaySecondary.addEventListener('click', () => {
   awaitingContinue = false;
+  controls.disabled = false;
   gameOverlay.hide();
+  boardEl.focus({ preventScroll: true });
   statusEl.textContent = 'Chơi tiếp — ghép lên cao hơn nữa.';
 });
 
@@ -165,7 +187,9 @@ restartButton.addEventListener('click', () => {
 
 function startPlaying() {
   started = true;
-  statusEl.textContent = 'Dùng phím mũi tên, WASD hoặc vuốt để trượt các ô.';
+  controls.disabled = false;
+  boardEl.focus({ preventScroll: true });
+  statusEl.textContent = 'Dùng các nút mũi tên, bàn phím hoặc vuốt để trượt các ô.';
 }
 
 newGame();

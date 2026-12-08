@@ -1,9 +1,11 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { readGameScore, writeGameRecord } from '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
 
+// Giữ nguyên khóa cũ để không làm mất kỷ lục đã có.
 const STORAGE_KEY = 'tobirift:nem-bong-ro:best';
 const SHOT_COUNT = 10;
 const GRAVITY = 460;
@@ -13,14 +15,18 @@ const THROW_Y = 242;
 const RIM_LEFT = 416;
 const RIM_RIGHT = 460;
 const RIM_Y = 128;
+const AIM_PREVIEW = { classic: { step: .029, maxDots: 7 }, practice: { step: .075, maxDots: 30 } };
 const RIM_CENTER = (RIM_LEFT + RIM_RIGHT) / 2;
 const THROW_POSITIONS = [54, 79, 104, 129, 154, 179, 204, 229, 254, 279, 304];
 
-const game = document.querySelector('.nem-bong-ro-game');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#court');
 const context = canvas.getContext('2d');
 const { width, height } = canvas;
+const density = Math.min(Math.max(window.devicePixelRatio || 1, 1), 2);
+canvas.width = Math.round(width * density);
+canvas.height = Math.round(height * density);
+context.scale(canvas.width / width, canvas.height / height);
 const overlay = document.querySelector('#game-overlay');
 const gameStatus = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
@@ -30,6 +36,8 @@ const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
 const shootButton = document.querySelector('#shoot');
 const controls = document.querySelector('#shot-controls');
+const modeSelect = document.querySelector('#basket-mode');
+const finishPracticeButton = document.querySelector('#finish-practice');
 const angle = document.querySelector('#angle');
 const angleOutput = document.querySelector('#angle-value');
 const power = document.querySelector('#power');
@@ -40,8 +48,8 @@ const hitsOutput = document.querySelector('#hits');
 const bestOutput = document.querySelector('#best');
 
 const court = document.createElement('canvas');
-court.width = width;
-court.height = height;
+court.width = canvas.width;
+court.height = canvas.height;
 
 let positionIndex = 5;
 let shotNumber = 1;
@@ -50,23 +58,21 @@ let hits = 0;
 let best = loadBest();
 let audio;
 let flight;
+let animationFrame;
+let practice = false;
+let completedShots = 0;
 
-function loadBest() {
-  try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
-    if (Number.isInteger(saved) && saved >= 0 && saved <= SHOT_COUNT * 3) return saved;
-  } catch {}
-  return 0;
+function validRecord(value) {
+  return Number.isInteger(value) && value >= 0 && value <= SHOT_COUNT * 3;
 }
-
+function loadBest() {
+  return readGameScore(STORAGE_KEY, validRecord);
+}
 function saveBest() {
-  const saved = loadBest();
-  best = Math.max(best, saved, score);
+  if (practice) return;
+  writeGameRecord(STORAGE_KEY, score, validRecord);
+  best = Math.max(best, loadBest(), score);
   bestOutput.value = best;
-  if (best <= saved) return;
-  try {
-    localStorage.setItem(STORAGE_KEY, String(best));
-  } catch {}
 }
 
 function unlockAudio() {
@@ -132,6 +138,7 @@ function strokeLine(ctx, x1, y1, x2, y2) {
 
 function drawCourt() {
   const ctx = court.getContext('2d');
+  ctx.setTransform(court.width / width, 0, 0, court.height / height, 0, 0);
   const wall = ctx.createLinearGradient(0, 0, 0, FLOOR_Y);
   wall.addColorStop(0, '#142842');
   wall.addColorStop(1, '#294662');
@@ -201,14 +208,17 @@ function drawBall({ x, y }) {
 }
 
 function render(seconds = 0) {
-  context.drawImage(court, 0, 0);
+  context.drawImage(court, 0, 0, width, height);
   const x = THROW_POSITIONS[positionIndex];
   context.fillStyle = '#ffe0aa';
   context.fillRect(x - 12, FLOOR_Y - 3, 24, 3);
   if (!flight && playArea.dataset.phase === 'playing') {
     const aim = readAim();
-    for (let i = 1; i <= 7; i++) {
-      const dot = ballAt(aim, i * .029);
+    const { step, maxDots } = AIM_PREVIEW[practice ? 'practice' : 'classic'];
+    for (let i = 1; i <= maxDots; i++) {
+      const dot = ballAt(aim, i * step);
+      if (dot.x > width || dot.y >= FLOOR_Y) break;
+      if (dot.y < 0) continue;
       context.beginPath();
       context.arc(dot.x, dot.y, 2.5, 0, Math.PI * 2);
       context.fill();
@@ -230,9 +240,10 @@ function beginShot(message = '') {
   const next = Math.floor(Math.random() * (THROW_POSITIONS.length - 1));
   positionIndex = next >= positionIndex ? next + 1 : next;
   const points = pointsForPosition(THROW_POSITIONS[positionIndex]);
-  roundOutput.value = `${shotNumber}/${SHOT_COUNT}`;
+  const round = practice ? String(shotNumber) : `${shotNumber}/${SHOT_COUNT}`;
+  roundOutput.value = round;
   shotValue.textContent = `Vị trí ném ${points} điểm`;
-  status.textContent = `${message} Lượt ${shotNumber}/${SHOT_COUNT}. Ném trúng từ đây được ${points} điểm.`.trimStart();
+  status.textContent = `${message} Lượt ${round}. Ném trúng từ đây được ${points} điểm.`.trimStart();
   shootButton.removeAttribute('aria-disabled');
   render();
 }
@@ -241,7 +252,10 @@ function startGame() {
   unlockAudio();
   best = Math.max(best, loadBest());
   bestOutput.value = best;
+  completedShots = 0;
   shotNumber = 1;
+  practice = modeSelect.value === 'practice';
+  flight = undefined;
   score = 0;
   hits = 0;
   scoreOutput.value = score;
@@ -252,9 +266,10 @@ function startGame() {
   shotValue.hidden = false;
   overlay.hidden = true;
   controls.disabled = false;
-  beginShot('Đang chơi.');
+  finishPracticeButton.hidden = !practice;
+  beginShot(practice ? 'Đang luyện, không ghi kỷ lục.' : 'Đang chơi.');
   updateAim();
-  shootButton.focus({ preventScroll: true });
+  canvas.focus({ preventScroll: true });
 }
 
 function finishGame(message) {
@@ -262,11 +277,14 @@ function finishGame(message) {
   playArea.dataset.phase = 'finished';
   controls.disabled = true;
   shotValue.hidden = true;
-  gameStatus.textContent = 'Đã ném hết 10 lượt!';
-  summary.textContent = `Tổng điểm ${score} · Trúng ${hits}/${SHOT_COUNT} · Kỷ lục ${best}`;
+  finishPracticeButton.hidden = true;
+  gameStatus.textContent = practice ? 'Đã kết thúc luyện tập!' : `Đã ném hết ${SHOT_COUNT} lượt!`;
+  const record = practice ? 'Không ghi kỷ lục' : `Kỷ lục ${best}`;
+  summary.textContent = `Tổng điểm ${score} · Trúng ${hits}/${completedShots} · ${record}`;
   status.textContent = `${message} ${gameStatus.textContent} ${summary.textContent}.`;
   startButton.hidden = true;
   restartButton.hidden = false;
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
   restartButton.focus({ preventScroll: true });
   beep(460, 700, .14, .2);
@@ -275,6 +293,7 @@ function finishGame(message) {
 
 function resolveShot() {
   const points = flight.points;
+  completedShots++;
   flight = undefined;
   const message = points ? `Ném trúng! +${points} điểm.` : 'Ném trượt.';
   if (points) {
@@ -287,7 +306,7 @@ function resolveShot() {
     beep(320, 145, .19);
   }
 
-  if (shotNumber === SHOT_COUNT) {
+  if (!practice && shotNumber === SHOT_COUNT) {
     finishGame(message);
     return;
   }
@@ -299,7 +318,7 @@ function animate(now) {
   const seconds = Math.min((now - flight.launchedAt) / 1000, flight.endTime);
   render(Math.max(0, seconds));
   if (seconds < flight.endTime) {
-    requestAnimationFrame(animate);
+    animationFrame = requestAnimationFrame(animate);
   } else {
     resolveShot();
   }
@@ -323,7 +342,7 @@ function shoot() {
   };
   shootButton.setAttribute('aria-disabled', 'true');
   status.textContent = 'Bóng đang bay…';
-  requestAnimationFrame(animate);
+  animationFrame = requestAnimationFrame(animate);
 }
 
 const arrowControls = {
@@ -335,7 +354,7 @@ const arrowControls = {
 
 document.addEventListener('keydown', event => {
   if (playArea.dataset.phase !== 'playing' || event.altKey || event.ctrlKey || event.metaKey) return;
-  if (event.target !== document.body && !game.contains(event.target)) return;
+  if (event.target !== document.body && event.target !== canvas) return;
   if (event.key === ' ' || event.key === 'Enter') {
     event.preventDefault();
     if (!event.repeat) shoot();
@@ -355,6 +374,13 @@ power.addEventListener('input', updateAim);
 shootButton.addEventListener('click', shoot);
 startButton.addEventListener('click', startGame);
 restartButton.addEventListener('click', startGame);
+finishPracticeButton.addEventListener('click', () => {
+  if (!practice || playArea.dataset.phase !== 'playing') return;
+  if (animationFrame !== undefined) cancelAnimationFrame(animationFrame);
+  flight = undefined;
+  render();
+  finishGame('Đã dừng ván luyện.');
+});
 
 bestOutput.value = best;
 drawCourt();

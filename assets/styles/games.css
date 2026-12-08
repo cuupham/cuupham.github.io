@@ -103,10 +103,28 @@
 
 /* --- Khung dùng chung cho trang game riêng --- */
 .game-page { display: grid; justify-items: center; padding-block: var(--space-3) var(--space-5); }
-.game { width: min(100%, 32rem); }
+.game {
+  /* Square boards grow on a roomy display, without filling short screens. */
+  --game-inline-limit: clamp(34rem, calc(100svh - 13rem), 40rem);
+  width: min(100%, var(--game-inline-limit));
+  min-width: 0;
+}
+.game[data-game-layout="wide"] { --game-inline-limit: 50rem; }
 .game:focus { outline: none; }
 .game-heading { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-1); margin-bottom: var(--space-2); }
-.game-heading h1 { font-size: clamp(1.875rem, 5vw, 3rem); }
+.game-heading h1 {
+  min-width: 0;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.game-objective {
+  max-width: var(--measure);
+  margin: 0 0 var(--space-2);
+  color: var(--muted);
+  font-size: var(--font-sm);
+  line-height: 1.6;
+}
 .hud {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -117,6 +135,13 @@
   border: 1px solid var(--line);
   border-radius: var(--panel-radius);
   background: var(--surface);
+}
+/* Keep multi-stat HUDs on one row when the desktop player is wide enough.
+   The explicit per-game grids below and the mobile layouts still win. */
+@media (min-width: 48rem) {
+  .hud:where(:not(.hud--memory):has(> .stat-chip:nth-child(3))) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr));
+  }
 }
 .hud.dap-chuot-hud,
 .mine-hud,
@@ -241,6 +266,33 @@
 :where([data-game-id="snake"]) .sound-toggle { padding: 0 var(--space-2); }
 
 .game-hint { margin-block: var(--space-2); line-height: 1.6; }
+.game-guide {
+  min-width: 0;
+  margin-block: var(--space-2);
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+  scroll-margin-block: 6rem 1rem;
+}
+.game-guide h2 {
+  margin: 0 0 var(--space-1);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.game-guide .game-hint {
+  max-width: var(--measure);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.game-guide .game-control-line + .game-control-line {
+  margin-block-start: var(--space-1);
+}
+.game-guide .game-control-line > strong { color: var(--ink); }
+.game-guide .game-hint-detail {
+  padding-block-start: var(--space-1);
+  border-block-start: 1px solid var(--line);
+}
 .game > [role="status"] { margin-block: var(--space-2) 0; line-height: 1.6; }
 .game > [role="status"]:empty { display: none; }
 
@@ -545,8 +597,12 @@
 .direction-pad button:first-child { grid-column: 2; }
 .direction-pad button:nth-child(2) { grid-column: 1; }
 
+/* Hybrid laptops and tablets may prefer a finger even if the primary mouse is fine. */
 @media (min-width: 48rem) and (pointer: fine) {
   .direction-pad { display: none; }
+}
+@media (any-pointer: coarse) {
+  .direction-pad { display: grid; }
 }
 
 /* Cover vẽ bằng CSS cho card Tetris (dùng chung index + games). */
@@ -623,11 +679,26 @@
   font-weight: 700;
 }
 .game-meta > :empty { display: none; }
+.game-meta .game-guide-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+  margin-block: calc((1.75rem - var(--touch)) / 2);
+  margin-inline-start: auto;
+  padding: .25rem .625rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  color: var(--accent);
+  font-weight: 700;
+  text-underline-offset: .2em;
+}
+.game-meta .game-guide-link:hover { background: var(--accent-soft); }
 
 .game-toolbar {
   display: flex;
   align-items: center;
-  gap: .25rem;
+  flex-wrap: wrap;
+  gap: .375rem;
   margin-top: var(--space-1);
 }
 .game-toolbar-library { margin-inline-end: auto; }
@@ -674,7 +745,7 @@
   background: var(--game-cta-active);
 }
 .game[data-game-id] [data-game-opening] .overlay-panel { grid-template-columns: minmax(0, 1fr); }
-.game[data-game-id] .game-overlay[data-game-end] {
+.game[data-game-id] .game-overlay:is([data-game-opening], [data-game-end]) {
   align-content: safe center;
   overflow-y: auto;
 }
@@ -703,7 +774,9 @@
   width: 100%;
   max-width: none;
   height: 100%;
-  padding: var(--space-2) max(var(--gutter), calc((100% - 32rem) / 2));
+  padding-block: var(--space-2);
+  padding-inline: max(var(--gutter), calc((100% - var(--game-inline-limit)) / 2));
+  overscroll-behavior: contain;
   overflow: auto;
   background: var(--paper);
   color: var(--ink);
