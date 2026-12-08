@@ -5,9 +5,9 @@ import { bestKey } from '../shared/game-common.js';
 const BEST_KEY = bestKey('snake');
 const CELL_PX = 24;
 const BOARD_PX = SnakeRound.size * CELL_PX; // 480px logic
-const COUNTDOWN_MS = 900;
 const COUNTDOWN_STEPS = 3;
-const COUNT_STEP_MS = COUNTDOWN_MS / COUNTDOWN_STEPS;
+const COUNT_STEP_MS = 1_000;
+const COUNTDOWN_MS = COUNTDOWN_STEPS * COUNT_STEP_MS;
 const DYING_MS = 800;
 const PARTICLE_MS = 650;
 const FLOATER_MS = 900;
