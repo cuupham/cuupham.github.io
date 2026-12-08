@@ -283,6 +283,7 @@ const scenes = [
 ];
 
 const board = document.querySelector('.tim-diem-khac-board');
+const deck = document.querySelector('.tim-diem-khac-deck');
 const picture = document.querySelector('#changed-picture');
 const originalContext = document.querySelector('#original-picture').getContext('2d');
 const changedContext = picture.getContext('2d');
@@ -403,6 +404,7 @@ function finish(won) {
   summary.textContent = won
     ? `Bạn được ${score} điểm, gồm ${seconds} điểm thưởng thời gian.`
     : `Bạn tìm được ${found.size}/${DIFFERENCE_COUNT} điểm khác nhau và ghi ${score} điểm.`;
+  restartButton.hidden = false;
   overlay.hidden = false;
   restartButton.focus({ preventScroll: true });
   beep(won ? 660 : 315, won ? .14 : 0);
@@ -416,6 +418,22 @@ function updateTime() {
     timeOutput.value = `${seconds} giây`;
   }
   if (seconds === 0) finish(false);
+}
+
+function restoreComparisonView() {
+  const fullscreen = document.fullscreenElement;
+  const header = document.querySelector('.site-header');
+  const headerBottom = fullscreen ? 0 : (header?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  const viewTop = headerBottom + 4;
+  if (top >= viewTop && bottom <= window.innerHeight) return;
+  // Move the full pair and its controls together, never the second image on
+  // its own. Do this synchronously before starting the 90-second clock.
+  const topLimit = top - viewTop;
+  const bottomOverflow = bottom - window.innerHeight;
+  const scroll = { top: Math.min(topLimit, Math.max(0, bottomOverflow + 8)), behavior: 'instant' };
+  if (fullscreen) fullscreen.scrollBy(scroll);
+  else window.scrollBy(scroll);
 }
 
 function startRound() {
@@ -438,15 +456,15 @@ function startRound() {
   originalContext.canvas.setAttribute('aria-label', `Tranh mẫu. ${scene.name}`);
   overlay.hidden = true;
   startButton.hidden = true;
-  restartButton.hidden = false;
+  restartButton.hidden = true;
   hintButton.disabled = false;
   timeOutput.value = `${seconds} giây`;
-  feedback.textContent = `Đang chơi · ${scene.name}`;
+  feedback.textContent = scene.name;
   renderScore();
   drawPicture(originalContext, false);
   drawPicture(changedContext, true);
+  restoreComparisonView();
   picture.focus({ preventScroll: true });
-  picture.scrollIntoView({ block: 'nearest', behavior: 'instant' });
   deadline = performance.now() + ROUND_SECONDS * 1000;
   timer = setInterval(updateTime, 100);
 }
@@ -489,7 +507,7 @@ function checkSpot(x, y) {
   if (!spot) {
     score -= 5;
     const { label } = spotRegion(remainingSpot());
-    feedback.textContent = `Chưa đúng (−5 điểm). Thử xem ${label}.`;
+    feedback.textContent = `Sai (−5 điểm). Thử vùng ${label}.`;
     beep(230);
   } else if (found.has(spot)) {
     feedback.textContent = 'Bạn đã tìm thấy điểm này rồi.';
@@ -548,7 +566,7 @@ hintButton.addEventListener('click', () => {
   if (!canPlay()) return;
   clearHint();
   hintZone = spotRegion(remainingSpot());
-  feedback.textContent = `Gợi ý: hãy quan sát vùng ${hintZone.label}.`;
+  feedback.textContent = `Gợi ý: vùng ${hintZone.label}.`;
   drawPicture(changedContext, true);
   hintTimer = setTimeout(() => {
     clearHint();
