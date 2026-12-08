@@ -8,6 +8,8 @@ const STORAGE_KEY = 'tobirift:dem-sao:best';
 const ROUND_COUNT = 10;
 const FIRST_VIEW_MS = 3000;
 const VIEW_STEP_MS = 150;
+const TENTH_MS = 100;
+const countdownFormat = new Intl.NumberFormat('vi-VN', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const SKY_COLUMNS = 7;
 const SKY_ROWS = 5;
 const BEEPS = {
@@ -28,6 +30,7 @@ const start = document.querySelector('#start');
 const status = document.querySelector('#round-status');
 const scoreOutput = document.querySelector('#score');
 const roundOutput = document.querySelector('#round');
+const timeOutput = document.querySelector('#time');
 const bestOutput = document.querySelector('#best');
 const answerPanel = document.querySelector('#answer-panel');
 const choices = document.querySelector('#choices');
@@ -42,6 +45,7 @@ let score = 0;
 let correctRounds = 0;
 let starCount = 0;
 let audio;
+let countdownTick;
 
 function loadBest() {
   try {
@@ -103,7 +107,21 @@ function drawStars() {
   starField.replaceChildren(stars);
 }
 
+function showCountdown(deadline) {
+  const remaining = deadline - performance.now();
+  const tenths = Math.ceil(remaining / TENTH_MS);
+  if (tenths <= 0) return;
+
+  timeOutput.value = `${countdownFormat.format(tenths / 10)} giây`;
+  timeOutput.setAttribute('data-active', '');
+  const untilNext = remaining - (tenths - 1) * TENTH_MS;
+  countdownTick = window.setTimeout(() => showCountdown(deadline), Math.max(1, Math.ceil(untilNext)));
+}
+
 function showAnswers() {
+  window.clearTimeout(countdownTick);
+  timeOutput.removeAttribute('data-active');
+  timeOutput.value = '—';
   starField.replaceChildren();
   const offsets = shuffle([-3, -2, -1, 1, 2, 3]).slice(0, 3);
   const answers = shuffle([starCount, ...offsets.map(offset => starCount + offset)]);
@@ -146,7 +164,10 @@ function beginRound() {
   status.focus({ preventScroll: true });
   // Restore the whole deck before the short flash starts.
   showPlayDeck();
-  window.setTimeout(showAnswers, FIRST_VIEW_MS - (round - 1) * VIEW_STEP_MS);
+  const viewMs = FIRST_VIEW_MS - (round - 1) * VIEW_STEP_MS;
+  const deadline = performance.now() + viewMs;
+  window.setTimeout(showAnswers, viewMs);
+  showCountdown(deadline);
 }
 
 function finishGame() {
