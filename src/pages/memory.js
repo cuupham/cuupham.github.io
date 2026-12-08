@@ -11,6 +11,9 @@ const BEST_KEY = bestKey('memory');
 const FLIP_BACK_MS = 700;
 const TIMER_TICK_MS = 1000;
 
+const game = document.querySelector('[data-game-id="memory"]');
+const deckEl = game.querySelector('.memory-deck');
+const header = document.querySelector('.site-header');
 const boardEl = document.getElementById('memory-board');
 const statusEl = document.getElementById('game-status');
 const overlay = document.getElementById('game-overlay');
@@ -46,13 +49,9 @@ function formatTime(totalSeconds) {
 function renderBest() {
   const best = loadBest();
   const parts = [];
-  if (typeof best.moves === 'number') parts.push(`ít lượt nhất: ${best.moves} lượt`);
-  if (typeof best.seconds === 'number') parts.push(`nhanh nhất: ${formatTime(best.seconds)}`);
+  if (typeof best.moves === 'number') parts.push(`${best.moves} lượt`);
+  if (typeof best.seconds === 'number') parts.push(formatTime(best.seconds));
   bestEl.textContent = parts.length > 0 ? parts.join(' · ') : 'chưa có';
-}
-
-function renderRestart() {
-  restartButton.hidden = !started;
 }
 
 function renderHud(seconds = 0) {
@@ -109,12 +108,31 @@ function newGame() {
   moves = 0;
   lock = false;
   started = false;
-  renderRestart();
   renderHud();
   renderBest();
   buildBoard();
   gameOverlay.hide();
+  boardEl.inert = false;
   statusEl.textContent = 'Nhấn một thẻ bất kỳ để bắt đầu.';
+}
+
+function fitPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : header.getBoundingClientRect().bottom;
+  const { top, bottom } = deckEl.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge, Math.max(0, bottom - innerHeight)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
+function enterRound() {
+  newGame();
+  cards[0].focus({ preventScroll: true });
+  fitPlayDeck();
 }
 
 function flip(index) {
@@ -124,8 +142,7 @@ function flip(index) {
 
   if (!started) {
     started = true;
-    recordGamePlay(boardEl.closest('.game'));
-    renderRestart();
+    recordGamePlay(game);
     startTimer();
     statusEl.textContent = 'Tìm hai thẻ giống nhau.';
   }
@@ -142,14 +159,21 @@ function flip(index) {
   flipped = [];
 
   if (deck[first].symbol === deck[second].symbol) {
+    const restoreCardFocus = button === document.activeElement && button.matches(':focus-visible');
     cards[first].classList.add('is-matched');
     cards[second].classList.add('is-matched');
     cards[first].disabled = true;
     cards[second].disabled = true;
     matchedCardCount += 2;
+    statusEl.textContent = `Đã tìm ${matchedCardCount / 2}/${PAIR_COUNT} cặp.`;
     if (matchedCardCount === PAIR_COUNT * 2) win();
+    else if (restoreCardFocus) {
+      const next = cards.slice(index + 1).find(card => !card.disabled) ?? cards.find(card => !card.disabled);
+      next.focus({ preventScroll: true });
+    }
   } else {
     lock = true;
+    statusEl.textContent = 'Chưa khớp. Hai thẻ sẽ úp lại.';
     mismatchTimerId = setTimeout(() => {
       mismatchTimerId = null;
       for (const i of [first, second]) {
@@ -176,12 +200,18 @@ function win() {
   renderBest();
   const note = recordSaved ? ' Kỷ lục mới!' : '';
   const message = `Hoàn thành sau ${moves} lượt, ${formatTime(seconds)}.${note}`;
-  statusEl.textContent = message;
-  gameOverlay.show('Bạn thắng!', message, 'Chơi lại');
+  statusEl.textContent = 'Đã tìm đủ các cặp.';
+  boardEl.inert = true;
+  gameOverlay.show('Bạn thắng!', message, 'Chơi lại', null, { focus: false });
+  overlayButton.focus({ preventScroll: true });
 }
 
-overlayButton.addEventListener('click', newGame);
-restartButton.addEventListener('click', newGame);
+overlayButton.addEventListener('click', enterRound);
+restartButton.addEventListener('click', enterRound);
+document.addEventListener('fullscreenchange', () => {
+  if (overlay.hidden || matchedCardCount === PAIR_COUNT * 2) requestAnimationFrame(fitPlayDeck);
+});
 
 newGame();
-gameOverlay.show('Lật thẻ nhớ', `Tìm đủ ${PAIR_COUNT} cặp thẻ giống nhau.`, 'Bắt đầu');
+boardEl.inert = true;
+gameOverlay.show('Lật thẻ nhớ', `Tìm đủ ${PAIR_COUNT} cặp thẻ giống nhau.`, 'Bắt đầu', null, { focus: false });

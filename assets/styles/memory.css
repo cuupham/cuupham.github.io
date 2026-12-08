@@ -120,3 +120,134 @@
   .memory-card-inner { transition: none; }
   .memory-card.is-matched { animation: none; }
 }
+.memory-page { padding-block-start: .5rem; }
+
+.game[data-game-id="memory"] {
+  --game-inline-limit: 37rem;
+  --game-cta-height: var(--touch);
+  --memory-gap: clamp(.375rem, 1vw, .875rem);
+}
+
+[data-game-id="memory"] :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+[data-game-id="memory"] .game-heading { justify-content: center; }
+
+.memory-deck {
+  display: grid;
+  grid-template: "hud" auto "board" auto "tools" auto "status" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--memory-gap);
+  margin-inline: auto;
+}
+.memory-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+.memory-deck .hud--memory {
+  grid-area: hud;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border-radius: var(--control-radius);
+}
+.memory-deck .hud--memory .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 3.5rem;
+  padding: .3125rem .25rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+.memory-deck .hud--memory .hud-best { grid-column: auto; }
+.memory-deck .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.memory-deck .stat-chip > span { font-size: .75rem; letter-spacing: normal; }
+.memory-deck .stat-chip output {
+  font-size: clamp(1rem, 3.65vw, 1.5rem);
+  font-variant-numeric: tabular-nums;
+}
+.memory-deck .hud--memory .hud-best output { font-size: .875rem; line-height: 1.25; }
+
+.memory-side { grid-area: tools; min-width: 0; }
+.memory-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.memory-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+.memory-side .game-guide {
+  margin: .5rem 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.memory-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.memory-side .game-hint,
+.memory-deck #game-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.3;
+}
+.memory-feedback { grid-area: status; min-height: 3.25rem; }
+.memory-feedback [data-game-played] { color: var(--accent); font-size: .75rem; font-weight: 700; }
+.memory-deck .game-end-record { display: none; }
+.memory-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.memory-deck .overlay-panel { gap: .5rem; padding: .75rem; }
+.memory-deck .game-end-links { gap: .25rem; }
+.memory-deck .game-end-links > a { padding-inline: .4375rem; }
+
+.memory-deck .memory-board {
+  aspect-ratio: 1;
+  gap: clamp(.375rem, 1.3vw, .75rem);
+  padding: clamp(.4375rem, 1.4vw, .875rem);
+}
+
+@media (max-width: 39.99rem) {
+  .memory-page { --gutter: .75rem; }
+}
+
+@media (min-width: 59rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .memory-page { padding-block-start: 1.25rem; }
+  .game[data-game-id="memory"] {
+    --game-inline-limit: 62rem;
+    --memory-rail: clamp(8rem, 16vw, 10rem);
+    --memory-field: min(37rem, max(17rem, 100svh - 13rem));
+  }
+
+  .memory-deck {
+    grid-template: "hud board tools" max-content "status board tools" 1fr / var(--memory-rail) minmax(0, 1fr) var(--memory-rail);
+    width: min(100%, calc(var(--memory-field) + 2 * (var(--memory-rail) + var(--memory-gap))));
+  }
+  .memory-deck .hud--memory { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .memory-deck .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .memory-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .memory-page { padding-block-start: .5rem; }
+  .game[data-game-id="memory"] {
+    --memory-rail: clamp(7rem, 19vw, 9rem);
+    --memory-reserve: 5rem;
+    --memory-field: max(13rem, 100svh - var(--memory-reserve));
+  }
+  [data-game-id="memory"] .game-heading { position: absolute; clip-path: inset(50%); }
+  .memory-deck .stat-chip output { font-size: 1rem; }
+  .memory-side .game-toolbar { gap: .25rem; }
+  .memory-side .game-hint,
+  .memory-deck #game-status { font-size: .8125rem; }
+}
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .game[data-game-id="memory"] { --memory-reserve: 5.5rem; }
+}
+.game[data-game-id="memory"]:fullscreen { padding-block: .5rem; }
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .game[data-game-id="memory"]:fullscreen { --memory-reserve: 1.25rem; }
+}
