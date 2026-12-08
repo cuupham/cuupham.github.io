@@ -31,11 +31,18 @@
   touch-action: manipulation;
 }
 
-.nho-hinh-tile img {
+.nho-hinh-tile :is(img, .nho-hinh-fallback) {
   width: min(68%, 3.5rem);
   height: auto;
+  aspect-ratio: 1;
   user-select: none;
   pointer-events: none;
+}
+
+.nho-hinh-fallback { color: var(--nho-hinh-fallback-ink); }
+
+@media (forced-colors: active) {
+  .nho-hinh-fallback { color: CanvasText; }
 }
 
 .nho-hinh-tile[data-state="down"]::before {
