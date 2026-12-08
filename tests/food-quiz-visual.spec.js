@@ -51,9 +51,12 @@ test('Đoán món ăn: dark desktop uses the width and shows four matching, equa
   const playArea = await page.locator('#play-area').boundingBox();
   expect(playArea.width).toBeGreaterThanOrEqual(1000);
   const boxes = await page.locator('#answers button').evaluateAll(nodes =>
-    nodes.map(element => ({ width: element.offsetWidth, height: element.offsetHeight, top: element.offsetTop })));
+    nodes.map(element => ({ width: element.offsetWidth, height: element.offsetHeight, top: element.offsetTop, left: element.offsetLeft })));
   assertEqualSizes(boxes);
-  expect(new Set(boxes.map(box => box.top)).size).toBe(1);
+  expect(boxes.map(box => box.top)).toEqual([boxes[0].top, boxes[0].top, boxes[2].top, boxes[2].top]);
+  expect(boxes.map(box => box.left)).toEqual([boxes[0].left, boxes[1].left, boxes[0].left, boxes[1].left]);
+  expect(boxes[2].top).toBeGreaterThan(boxes[0].top);
+  expect(boxes[1].left).toBeGreaterThan(boxes[0].left);
   expect(boxes[0].width).toBeGreaterThanOrEqual(200);
   const firstRound = await assertArtMatchesChoices(page);
 

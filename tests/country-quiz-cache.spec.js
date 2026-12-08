@@ -35,9 +35,15 @@ for (const width of [390, 1560]) {
     const sizes = await buttons.evaluateAll(items => items.map(button => {
       const { x, y, width, height } = button.getBoundingClientRect();
       const hit = document.elementFromPoint(x + width - 5, y + height / 2);
-      return { width, height, hit: hit?.closest('button') === button };
+      return { x, y, width, height, hit: hit?.closest('button') === button };
     }));
-    expect(sizes, 'all four actual hit boxes').toEqual(sizes.map(() => ({ ...sizes[0], hit: true })));
+    const [a, b, c, d] = sizes;
+    expect(sizes.every(box => box.hit && Math.abs(box.width - a.width) <= 1 &&
+      Math.abs(box.height - a.height) <= 1)).toBe(true);
+    expect([a.y, b.y, c.y, d.y]).toEqual([a.y, a.y, c.y, c.y]);
+    expect([a.x, b.x, c.x, d.x]).toEqual([a.x, b.x, a.x, b.x]);
+    expect(c.y).toBeGreaterThan(a.y);
+    expect(b.x).toBeGreaterThan(a.x);
     expect(sizes[0].width).toBeGreaterThan(width === 1560 ? 200 : 80);
     expect(sizes[0].height).toBeGreaterThanOrEqual(44);
   });

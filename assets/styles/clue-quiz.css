@@ -232,8 +232,9 @@
   .clue-quiz-game .hud .stat-chip { grid-template-rows: minmax(1.5em, auto) auto; }
   .clue-quiz-game #clues { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (min-width: 58rem) {
-  .clue-quiz-game #answers { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (min-width: 40rem) {
+  /* Keep the illustration intact and both answer rows compact on desktop. */
+  .clue-quiz-game .quiz-answer-image { block-size: clamp(5.5rem, 13svh, 9rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   .clue-quiz-game #answers .button { transition: none; }
