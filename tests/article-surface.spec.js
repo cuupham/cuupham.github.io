@@ -76,3 +76,26 @@ test('story overview reuses three readable cover images at 390px', async ({ page
     await figure.evaluate(element => element.clientWidth));
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
+
+for (const [id, height, alt] of [
+  ['huong-dan-doc-truyen', 328, /Cài đặt đọc/],
+  ['theo-doi-truyen-dang-ra', 320, /Lọc theo trạng thái/],
+]) {
+  test(`article guide renders the ${id} diagram without overflow at 320px`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
+    await page.goto(`/bai-viet/bai-viet.html?bai=${id}`);
+    const figure = page.locator('.article-body > .article-guide-figure');
+    const figureImage = figure.getByRole('img', { name: alt });
+    await expect(figureImage).toHaveAttribute('src', `/assets/images/articles/${id}.svg`);
+    await expect(figure.locator('figcaption')).toHaveText(/^Minh họa:/);
+    await figure.scrollIntoViewIfNeeded();
+    await expect.poll(() => figureImage.evaluate(image => [image.naturalWidth, image.naturalHeight]))
+      .toEqual([480, height]);
+    const fits = await figureImage.evaluate(image => {
+      const width = image.getBoundingClientRect().width;
+      return width > 0 && width <= image.parentElement.clientWidth;
+    });
+    expect(fits).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  });
+}

@@ -244,7 +244,7 @@ export const ARTICLES_NOV_30_DEC_01 = [
     "href": "/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen",
     "body": [
       "<p>Đọc truyện trên Tobirift không cần cài thêm gì: mọi thứ diễn ra ngay trên trình duyệt, từ chọn truyện tới chỉnh trang đọc. Bài viết này đi theo đúng trình tự đó, để lần đầu bạn mở truyện cũng không phải mò mẫm.</p>",
-      "<figure class=\"image-slot\" data-image-topic=\"E-reader page on a phone at night, comfortable reading settings, bookmark\"><figcaption>Ảnh minh họa: trang đọc trên Tobirift.</figcaption></figure>",
+      "<figure class=\"image-slot article-guide-figure\"><img src=\"/assets/images/articles/huong-dan-doc-truyen.svg\" width=\"480\" height=\"328\" alt=\"Bấm Aa để mở Cài đặt đọc. Có bốn nhóm: Cỡ chữ, Giãn dòng, Font chữ và Nền đọc.\" loading=\"lazy\" decoding=\"async\"><figcaption>Minh họa: Bấm Aa trên trang đọc để mở Cài đặt đọc.</figcaption></figure>",
       "<h2>Vì sao cần ba cách tìm?</h2>",
       "<p>Thông tin trên trang truyện giúp bạn chọn bộ và tập, còn mục lục trong trang đọc giúp tìm đúng chương. Vị trí tự lưu đưa bạn về dòng đang đọc dở, còn dấu trong mục lục cho biết chương nào đã đọc gần hết. Cài đặt chữ và nền cũng được trình duyệt nhớ, nên lần sau bạn có thể tiếp tục với cách hiển thị đã chọn.</p>",
       "<h2>Chọn truyện</h2>",

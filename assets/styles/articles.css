@@ -152,6 +152,18 @@
   height: auto;
   border-radius: .375rem;
 }
+.article-body .article-guide-figure {
+  padding: clamp(.75rem, 3vw, var(--space-3));
+  border-style: solid;
+}
+.article-guide-figure img {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  margin: 0 auto .75rem;
+}
+
 .article-toc {
   max-width: 36rem;
   margin-top: var(--space-3);
