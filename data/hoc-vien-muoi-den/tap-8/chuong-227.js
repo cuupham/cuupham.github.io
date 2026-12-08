@@ -16,9 +16,9 @@ export const CHUONG = {
     "Sau khoảng nghỉ, có người xin được một tờ xác nhận để đem tới quầy nhận việc. Khuê đọc tên giấy trước cả lớp: đã tham gia nội dung nào và bài đọc đã thực hiện, không phải chứng chỉ điều khiển hay bảo lãnh nhận việc.",
     "“Viết vậy chắc ít giá trị hơn,” người ấy im một lúc rồi bảo. Lệ không cãi rằng chữ đúng lúc nào cũng đem về nhiều tiền; cô đưa lộ trình đăng ký học nền vận hành qua nơi có trách nhiệm, với chi phí và điều kiện còn phải hỏi trước khi quyết định.",
     "Thoa thu phản hồi bằng cách người học chọn, không bắt viết lời khen hay để ảnh mặt. Một người đề nghị dạy buổi tối, hai người cần chữ lớn, người đi đò muốn có bản nhắc đem về nhưng chưa đồng ý cho dùng lời mình quảng bá.",
-    "“Dạy buổi tối được không?” một người đề nghị khi Thoa thu phản hồi bằng cách người học chọn, không bắt viết lời khen hay để ảnh mặt. Hai người cần chữ lớn, người đi đò muốn có bản nhắc đem về nhưng chưa đồng ý cho dùng lời mình quảng bá.",
+    "“Tôi nhận các nhu cầu này để tính giai đoạn sau, chưa hứa mở thêm khóa,” Chi nói. Bốn buổi đã có dự toán phải kết sổ đúng công và giờ; mượn ghế thì trả ghế, phần đóng góp giữ hộ được hỏi lại mục đích, không tự chuyển sang kế hoạch gian buồm.",
     "Lệ kết thúc phần của mình đúng hẹn, tay ấm lại sau nghỉ nhưng chưa nhận thêm lượt. Khuê tiếp những câu còn lại, ghi hai nội dung cần nhắc riêng.",
-    "“Tôi kết thúc phần của mình đúng hẹn,” Lệ nói, tay ấm lại sau nghỉ nhưng chưa nhận thêm lượt. Khuê tiếp những câu còn lại, ghi hai nội dung cần nhắc riêng.",
+    "“Lệ muốn giữ chiếc thẻ gỗ đã dùng chỉ dòng không?” Thoa hỏi. Cô xin để nó trong hộp chung cho buổi sau nếu được duyệt. Ngạn ghé nhận bản góp đã được sửa, không bỏ ca thư viện tới dự lễ; Tầm gửi bố cục xong từ phòng ngồi làm việc, nên không có ai đứng đủ ba người để chụp một hình tượng trưng nhóm đã vượt mọi chấn thương.",
     "Người giữ rổ ra cuối, mang một tờ hỏi giá đã điền hai địa chỉ trong phạm vi thỏa thuận mới. Chị chưa mua lượt đo, còn cần tính giờ rời quầy; Lệ tiễn tới cửa rồi dừng trên nền khô.",
     "Sân trường vẫn đầy người học những môn cô không biết. Bốn buổi của họ khép lại ở một chỗ nhỏ trong sân ấy, đủ để vài người tìm được câu hỏi tiếp theo, chưa đủ để thôi cần người giải thích; cô cất bản tổng kết có cả những ô chưa đạt vào túi, giữ nguyên chúng cho lần xin mở cửa khác."
   ]

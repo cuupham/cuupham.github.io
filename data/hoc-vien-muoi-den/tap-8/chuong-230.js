@@ -18,7 +18,7 @@ export const CHUONG = {
     "Thoa treo phần công khai ở độ cao người ngồi cũng đọc được, chừa một ô cập nhật nếu nơi đo tạm ngừng hoặc dụng cụ cần kiểm. Lệ thấy tấm bảng tên có thể cần sửa như bảng ấy; người giữ một phương pháp phải cho người khác tìm được đường báo khi nó không còn đúng điều đã hứa.",
     "Đến giờ nghỉ, cô giao phần tiếp cho Khuê, đi ngồi ở ghế gần lối thoáng cùng Tầm trong khoảng cậu ghé đã hẹn. Chân cậu còn cần kê, tay cô còn theo dõi tê; mạng khay khô ba người vẫn chỉ cấu hình ngồi ngắn sáu vạch tổng theo điều kiện từng buổi, không tăng vì trường mới.",
     "Tin cảng còn phần cấp phòng khám hạn chế. Phiên xét hội tài trợ chưa kết luận, khoản Vại chưa thành đã trả; Đo vẫn đình chỉ, kho dưới triều còn đóng. Những việc ấy có đầu mối giữ tiếp, không nằm dưới lớp sơn tên mới.",
-    "“Cậu muốn đứng bên bảng khi chốt cửa không?” Thoa hỏi Lệ vào buổi chiều. Cô ra đủ lúc nắng chạm dòng chữ cũ đã được viết lại, nhìn người học mang mẫu hỏi về phía bến.",
+    "“Lệ muốn đứng bên bảng khi chốt cửa không?” Thoa hỏi vào buổi chiều. Cô ra đủ lúc nắng chạm dòng chữ cũ đã được viết lại, nhìn người học mang mẫu hỏi về phía bến.",
     "Lịch tốt nghiệp của Hải Đăng còn phía trước, việc làm sau đó cũng phải chọn bằng điều kiện thật, không được bảng này chọn hộ. Hôm nay họ đã có một nơi học được phép mở, có người nhận trách nhiệm và giờ trở lại; Lệ trao chìa cho người trực đã ghi tên, rồi đi nghỉ trước khi tay lạnh, để buổi ngày mai không phải bắt đầu bằng một lời hứa cô đã dùng quá sức."
   ]
 };
