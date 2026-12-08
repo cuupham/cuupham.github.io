@@ -112,3 +112,106 @@
 .controls-2048 button:hover:not(:disabled) { border-color: var(--accent); }
 .controls-2048 button:disabled { opacity: .55; cursor: default; }
 .board-2048:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+
+/* A square playfield and a useful rail on roomy screens, without hiding
+   essential controls behind the board on smaller screens. */
+.game-2048 {
+  --game-inline-limit: 34rem;
+  --board-2048-max: clamp(14rem, calc(100svh - 9rem), 44rem);
+  --rail-2048-max: 22rem;
+}
+
+.game-page:has(> .game-2048) { padding-block-start: var(--space-1); }
+
+.game-2048-stage {
+  display: grid;
+  grid-template:
+    "identity" auto
+    "scores" auto
+    "board" auto
+    "moves" auto
+    "tools" auto
+    "guide" auto
+    "status" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-1);
+}
+
+.game-2048-head {
+  grid-area: identity;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-1);
+}
+.game-2048[data-game-id] .game-heading,
+.game-2048 .game-meta { margin: 0; }
+.game-2048 .game-meta { flex: 1; gap: .25rem; }
+.game-2048 .game-guide-link { margin-block: 0; }
+/* The same goal and record are already visible in the guide and HUD. */
+.game-2048 :is(.game-objective, [data-game-record]) { display: none; }
+
+.game-2048 .hud {
+  grid-area: scores;
+  margin: 0;
+  padding: var(--space-1);
+}
+.game-2048 .hud .stat-chip { gap: 0; padding: .375rem .625rem; line-height: 1.25; }
+.game-2048 .hud output { font-size: 1.25rem; line-height: 1.25; }
+.game-2048 .play-area { grid-area: board; }
+.game-2048 .controls-2048 {
+  grid-area: moves;
+  width: 100%;
+  margin: 0;
+}
+.game-2048 .game-toolbar {
+  grid-area: tools;
+  margin: 0;
+}
+.game-2048 .game-toolbar > button { touch-action: manipulation; }
+.game-2048-stage > :is(.game-guide, .game-hint) {
+  grid-area: guide;
+  margin: 0;
+}
+.game-2048 .game-guide { padding: .625rem .75rem; }
+.game-2048 .game-guide h2 { margin-block-end: .25rem; }
+.game-2048 .game-guide .game-hint { line-height: 1.5; }
+.game-2048 .game-control-line + .game-control-line { margin-block-start: .25rem; }
+.game-2048 #game-status {
+  grid-area: status;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-sm);
+}
+
+@supports (font-size: 1cqi) {
+  .board-2048 {
+    container-type: inline-size;
+    --tile-2048-font-md: clamp(1.125rem, 6.5cqi, 3rem);
+    --tile-2048-font-sm: clamp(1rem, 5.8cqi, 2.75rem);
+  }
+  .tile-2048-inner { font-size: clamp(1.25rem, 7.5cqi, 3.5rem); }
+}
+
+@media (max-width: 22.5rem) {
+  .game-2048 .game-meta [data-game-played] { display: none; }
+}
+
+@media (min-width: 56rem), (min-width: 48rem) and (orientation: landscape) {
+  .game-2048 {
+    --game-inline-limit: calc(var(--board-2048-max) + var(--rail-2048-max) + var(--space-3));
+  }
+  .game-2048-stage {
+    grid-template:
+      "identity board" auto
+      "scores board" auto
+      "moves board" auto
+      "tools board" auto
+      "guide board" auto
+      "status board" 1fr / minmax(18rem, var(--rail-2048-max)) minmax(0, var(--board-2048-max));
+    column-gap: var(--space-3);
+  }
+  .game-2048 .hud { padding: var(--space-2); }
+  .game-2048 .hud output { font-size: 1.5rem; }
+  .game-2048 .game-guide { padding: var(--space-2); }
+}
