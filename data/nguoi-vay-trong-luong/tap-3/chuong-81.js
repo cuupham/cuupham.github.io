@@ -5,9 +5,9 @@ export const CHUONG = {
   "arc": "arc-03",
   "noiDung": [
       "Hàng người trước quầy hội đứng sát nhau, ai cũng giữ giấy tờ trong tay. Vực nhìn mặt quầy, hai bàn tay hết nắm lại mở. Kha lùi nửa bước để anh có khoảng trống tự nhận tiền, Miên đứng bên kia, không chạm vào mép giấy khi Vực chưa gật đầu.",
-      "“Anh cứ đếm lại. Chỗ này không tính giờ của anh vào tiền ăn đâu.”",
+      "“Anh cứ đếm lại. Chỗ này không tính giờ của anh vào tiền ăn đâu,” người tư vấn nói, đẩy dòng ghi về phía Vực.",
       "Khoản lương đầu của Vực được trả vào quầy hội, không qua người giữ ca. Anh đếm ba lần, nhờ người tư vấn ghi đã nhận một phần chứ chưa nhận đủ. Số tiền bằng mấy ngày thuốc và phòng, nhỏ đến mức Kha khó ghép với cả tuần họ ngồi chờ, còn Vực cất nó rất cẩn thận.",
-      "“Ghi là một phần thôi. Tôi chưa nhận đủ, đừng đóng hồ sơ.”",
+      "“Ghi là một phần thôi. Tôi chưa nhận đủ, đừng đóng hồ sơ,” Vực nói, giữ ngón tay cạnh dòng xác nhận.",
       "Người tư vấn đọc lại dòng vừa ghi, để Vực nghe rõ từng chữ trước khi anh điểm vào ô xác nhận. Kha thấy vai anh hạ xuống một chút, không phải vì số tiền đã đủ, mà vì lần này giấy tờ không nói thay anh điều chưa xảy ra. Phong bì được gấp lại, đặt sâu trong túi áo.",
       "Người xếp hàng phía sau không thúc Vực đếm nhanh hơn. Quầy hội chờ anh đối chiếu từng tờ tiền với dòng ghi một phần rồi mới gọi người tiếp theo. Kha nhận ra sự chậm rãi ấy cũng là một phần của khoản lương: anh không còn phải nhận tiền trong lúc người giữ ca đứng chờ để lấy lại thẻ.",
       "Cẩn báo ba thợ khác có mức trả khác nhau vì chứng từ không giống nhau. Người thiếu bản ca cần tìm thêm nhân chứng, người có khoản ứng hợp lệ vẫn phải trả theo lịch mới. Bà nói rõ không ai được chia đều tiền chỉ để hồ sơ trông gọn, dù cách ấy làm mọi người đỡ phải chờ thêm.",

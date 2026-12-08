@@ -4,8 +4,8 @@ export const CHUONG = {
   "tieuDe": "Mặt sàn dưới phố chợ",
   "arc": "arc-03",
   "noiDung": [
-      "Chợ tầng thấp đã đông, giỏ hàng chạm nhau trong lối hẹp và người mua phải nghiêng vai mới qua được. Bên kho cạnh, kiện hàng vừa được chuyển đi để lại khoảng trống lạnh sau các sạp. Dưới chân dòng khách, mặt sàn thành treo là thứ ai cũng tin mà ít ai nhìn xuống.",
-      "“Chưa rào đoạn này thì chưa đặt đồng. Khách đi qua đây cũng là tải.” Cô nói đủ lớn để người bán nghe, nhưng không quát qua đầu khách.",
+      "Chợ tầng thấp đã đông, giỏ hàng chạm nhau trong lối hẹp và người mua phải nghiêng vai mới qua được. Miên cúi bên chốt cơ ở đoạn sàn đang võng, còn bên kho cạnh, kiện hàng vừa được chuyển đi để lại khoảng trống lạnh sau các sạp. Dưới chân dòng khách, mặt sàn thành treo là thứ ai cũng tin mà ít ai nhìn xuống.",
+      "“Chưa rào đoạn này thì chưa đặt đồng. Khách đi qua đây cũng là tải,” Miên nói đủ lớn để người bán nghe, nhưng không quát qua đầu khách.",
       "Một quầy hàng tầng thấp báo sàn võng sau khi kho bên cạnh chuyển kiện. Hội cử Hạc cùng tổ kết cấu tới, Kha đi vai học việc đã đăng ký. Chợ vẫn đông, người bán muốn giữ khách tới hết buổi. Miên đo được chốt cơ trượt, yêu cầu rào đoạn chịu lực trước khi ai đặt đồng.",
       "“Rào hết lối này, khách của tôi đi đường nào?” Miên không nhượng lối đi qua đoạn sàn đang võng. “Đi vòng qua sạp bên kia. Sàn này chưa giữ được người đứng chờ.”",
       "Khối hàng lớn vượt xa phép đã kiểm của Kha, nên Hạc dùng đội thợ và giàn hãm cho phần việc chính. Ông giao cậu một chốt dẫn phụ nằm sát sàn kín, trong cấu hình ba điểm, một cân, hai hơi giống bảng đã chứng nhận. Vị trí mới vẫn phải đo và duyệt, không tự nối chỉ vì nhìn thấy ba nơi có thể bám.",

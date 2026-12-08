@@ -14,7 +14,7 @@ export const CHUONG = {
     "“Đọc số giỏi mà người ngắt không rút được thì sao?” Hạc hỏi. Câu hỏi đợi Kha nhìn lại cách mình xếp người và bàn, nơi sự thuận tay của cậu đã lấy mất đường lui của người khác.",
     "Kha dời cả bàn trước khi giữ được ba việc cùng lúc: nhìn điểm, nghe số đọc và để trống đường lui. Cậu xấu hổ vì lỗi nằm ngay trước mắt, nhưng cũng nhẹ nhõm vì nó lộ ra khi chưa có tải thật.",
     "“Lối rút để trống trước,” Kha nói khi bàn đã sang chỗ mới. “Rồi mới tới chỗ đọc số.” Cậu nói như tự ghi thứ tự vào đầu, vì nếu sự thuận tay chọn trước, người ngắt lại là người trả giá sau.",
-    "Giờ nghỉ, Hạc xem giới hạn đã ký ở trạm. Ông chép tải nhỏ bốn thước và mức mười hai cân cấu hình cũ vào hai dòng tách biệt, không nối chúng bằng một dấu cộng. Hai dòng cách nhau một khoảng trắng, và khoảng trắng ấy Kha phải nhớ không kém con số.",
+    "Giờ nghỉ, Hạc xem giới hạn đã ký ở trạm. Ông chép một cân trong hai hơi trên dây đồng khô bốn thước và mức mười hai cân cấu hình cũ vào hai dòng tách biệt, không nối chúng bằng một dấu cộng. Hai dòng cách nhau một khoảng trắng, và khoảng trắng ấy Kha phải nhớ không kém con số.",
     "“Lớp mới không cộng hai dòng này thành quyền lớn hơn,” ông nói. “Mỗi cấu hình ba điểm sau này cũng phải có bảng riêng. Người khác được quyền từ chối dùng nó.” Hạc nói chậm, để quyền từ chối được nghe rõ như hai con số.",
     "Kha nhìn hai dòng chữ. Mười hai cân từng cứu đảo trong một cấu hình khác; ở đây, nó không được phép đứng thay cho điều cậu chưa học.",
     "“Hai dòng, không cộng,” Miên nói. Cô nhắc lại đúng phần vừa học, không thêm lời nào biến nó thành quyền mới. Kha gật đầu, nhìn khoảng trắng giữa hai dòng như nhìn lối rút vừa để trống.",

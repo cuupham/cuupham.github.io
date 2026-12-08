@@ -9,8 +9,8 @@ export const CHUONG = {
       "“Dòng nào sai, ông chỉ đúng dòng ấy.” Cẩn giữ ngón tay ở mép bản sơ đồ, chờ một con số cụ thể. Người xét yêu cầu hai bên quay lại khoản thu và mã trung chuyển, không biến phiên hỏi thành chỗ tranh luận danh tiếng. Kha đặt phần mẫu sức làm ngay ngắn trước mặt, chờ tới lượt trình bày phần mình đọc được.",
       "Người xét yêu cầu hai bên quay lại khoản thu và mã trung chuyển, không biến phiên hỏi thành chỗ tranh luận danh tiếng. Kha ngồi ở hàng ghế dành cho người trình bày phần mô hình, tay trái đặt dưới mặt bàn để khỏi gõ vào mép gỗ. Cậu chỉ mang theo phần mình đọc được ở mẫu sức làm.",
       "Bản sơ đồ trên bàn không có tên người thợ chưa chọn công khai. Cẩn giữ một bản ở phía hội, cơ quan dân sự giữ bản đối chiếu. Kha nhìn dấu Thượng khố trên giấy ủy quyền, nhưng không để hình ba vòng ấy thay cho con số người đại diện chưa chỉ ra.",
-      "Luật sư đại lý nhìn từ mẫu sức làm sang Kha, rồi hỏi về phạm vi nghề của cậu. Câu hỏi kéo xa khỏi mô hình trên bàn, như muốn cậu nhận hoặc phủ nhận điều mình chưa từng kiểm. Kha chờ người xét cho phép trả lời đúng phần đã trình bày.",
-      "“Cậu có dám nói mọi xưởng đều tính sai không?” Kha không mở rộng lời trình bày sang những xưởng cậu chưa từng kiểm. “Không. Tôi chỉ nói mẫu này thiếu số đo cho điều nó ghi.”",
+      "Luật sư đại lý nhìn từ mẫu sức làm sang Kha, rồi hỏi cậu đã đủ nghề để đánh giá mọi công nhân chưa. Câu hỏi kéo xa khỏi mô hình trên bàn, như muốn cậu nhận hoặc phủ nhận điều mình chưa từng kiểm. Kha chờ người xét cho phép trả lời đúng phần đã trình bày.",
+      "“Chưa,” Kha đáp. “Tôi chưa đủ nghề đánh giá mọi công nhân. Mẫu này cũng không có số đo cho điều nó tuyên bố.” Người xét yêu cầu hai bên ở lại chuyện mô hình, không biến chứng nhận nhỏ của cậu thành ý kiến về cả một ngành.",
       "Du được gọi về việc lưu bản sao. Anh nộp giấy Sậy cho phép chuyển cùng số nhận dân sự, không viện từng mang phù hiệu. Đình chỉ vẫn còn, lời anh phải được so với tài liệu như bất cứ người chép nào. Kha nhìn chỗ áo trống của bạn, lần này không thấy cần che nó bằng một chức danh khác.",
       "Du để giấy cho phép chuyển và số nhận dân sự nằm cạnh nhau, cho người xét tự đối chiếu. Anh không xin được nói trước vì từng mang phù hiệu, cũng không giấu tình trạng đình chỉ của mình. Kha thấy bạn mình đứng thẳng hơn khi không phải mượn một chức danh đã bị tạm giữ.",
       "“Anh giữ bản sao theo quyền nào?” Du đặt giấy cho phép chuyển cạnh số nhận dân sự, không nhắc tới phù hiệu cũ. “Theo giấy cho phép chuyển và số nhận này. Tôi không giữ bản gốc.”",
@@ -18,8 +18,8 @@ export const CHUONG = {
       "Cẩn ghi giới hạn của quyết định vào sổ hội, không thêm một câu kết luận cho đám đông ngoài phòng. Lệnh giữ sổ chuyển chỉ giữ lại giấy tờ để phần bồi thường còn được xét tiếp. Kha đọc dòng ghi ấy và hiểu phần chưa rõ vẫn phải để nguyên là chưa rõ.",
       "Kha ngồi chờ bản ghi tới chiều. Ngoài phòng, một người thợ trẻ đứng cạnh bàn tư vấn, nhìn về phía cậu như muốn hỏi điều quyết định vừa đọc có chạm tới hợp đồng của mình không. Kha đứng dậy, để cuộc hỏi diễn ra ở đúng bàn có thể xem giấy riêng.",
       "Bản ghi được đọc lại trước khi Kha ký phần mình đã trình bày. Cậu sửa một chỗ ghi quá rộng về mẫu sức làm, để nó chỉ còn nói đúng phần cậu đã đọc. Người thợ trẻ vẫn đứng chờ ngoài bàn, chưa bị hứa một quyền chưa được cấp.",
-      "“Vậy hợp đồng của tôi tự hết à?”",
-      "“Chưa. Anh mang hợp đồng tới bàn tư vấn, họ xem phần của anh riêng.”"
+      "“Vậy từ nay không ai được bán hạn nữa à?” người thợ trẻ hỏi.",
+      "“Quyết định hôm nay chưa nói vậy,” Kha đáp. “Anh mang hợp đồng tới bàn tư vấn, họ xem phần của anh riêng.”"
   ]
 };
 
