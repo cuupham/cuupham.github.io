@@ -38,6 +38,7 @@ const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
 
 const placements = Array(balls.length).fill('');
+const comparisons = new Set();
 let heavyBall;
 let guess = -1;
 let answering = false;
@@ -130,6 +131,7 @@ function render() {
 function startRound() {
   heavyBall = Math.floor(Math.random() * balls.length);
   placements.fill('');
+  comparisons.clear();
   guess = -1;
   answering = false;
   weighings = 0;
@@ -177,6 +179,14 @@ function weigh() {
     return;
   }
 
+  // panBalls returns each group in numeric order. Ignore which pan held it.
+  const comparison = [left.join(','), right.join(',')].sort().join('|');
+  if (comparisons.has(comparison)) {
+    roundStatus.textContent = 'Hai nhóm này đã cân. Đổi nhóm bi hoặc chọn Trả lời.';
+    return;
+  }
+
+  comparisons.add(comparison);
   result = placements[heavyBall] || 'level';
   weighings += 1;
   const entry = document.createElement('li');

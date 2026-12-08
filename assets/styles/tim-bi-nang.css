@@ -1,3 +1,7 @@
+@media (max-width: 30rem) {
+  .tim-bi-nang-board .tim-bi-nang-status { min-block-size: 3em; }
+}
+
 .tim-bi-nang-hud {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
 }
