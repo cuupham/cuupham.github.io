@@ -8,7 +8,7 @@ export const CHUONG = {
     "Vân sinh cách đời Ích gần hai mươi năm, chưa có chứng cứ hai người gặp. Bức đầu vẽ cây cầu không treo giữa rễ đảo mà nằm sát một dòng nước rộng, xe có hai bánh chạy thành hàng qua lan can thấp.",
     "Kha nhận ra bóng dáng một nơi có thể thuộc đời Bách, rồi nhìn chiếc bánh xe vẽ đầy nan gỗ. Có thể chỉ là cầu ở hòn đảo lớn Vân chưa từng tới, cũng có thể người sao đã thêm từ lời kể.",
     "“Bản vẽ là tay ai?” Kha hỏi.",
-    "Nếp chỉ chữ ký người học việc ở mặt sau, còn nét lan can được người chăm tô lại vì mực cũ nhạt. Họ dùng ánh nghiêng phân hai lớp nét, không bóc giấy. Trầm ghi mức chắc của từng phần như những số đo không cùng đơn vị, để nét chắc không kéo nét đoán đi theo chỉ vì chúng nằm trên cùng một trang.",
+    "Nếp chỉ chữ ký người học việc ở mặt sau, còn nét lan can có một lớp tô lại vì mực cũ nhạt, chưa rõ tay ai tô. Họ dùng ánh nghiêng phân hai lớp nét, không bóc giấy. Trầm ghi mức chắc của từng phần như những số đo không cùng đơn vị, để nét chắc không kéo nét đoán đi theo chỉ vì chúng nằm trên cùng một trang.",
     "“Mình từng là người lớn, không phải đứa trẻ được mẹ ở đây dắt qua ngõ,” lời Vân kể ghi lại, bên cạnh nhắc một người chị và tiếng còi kéo dài trước chuyến đi.",
     "Người chăm ghi cô vẫn nhận ra mẹ, nhớ năm vừa qua và khóc khi thấy mẹ lo. Kha ngồi lặng trước những câu vừa gần vừa khác. Không có tên Hà, không có căn phòng sáng hay đường hầm.",
     "Cậu đã tưởng tìm được một người giống mình sẽ làm bản đồ rõ hơn. Thêm một lời kể lại mở ra một vùng không biết rộng hơn chiếc thước chia mười.",

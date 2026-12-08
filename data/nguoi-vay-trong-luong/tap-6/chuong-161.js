@@ -10,7 +10,7 @@ export const CHUONG = {
     "“Vậy tôi lấy tiền lại được không?” người thợ chợ nói.",
     "Nếp mở hộp trả phí, để ông tự chọn. Bà không giữ người bằng lời hứa nghe bí mật, cũng không nhìn sang Kha để cậu nói giúp.",
     "“Ít nhất phải học được một việc đem về dùng,” ông nói, giọng vẫn còn bực nhưng tay đã kéo ghế sát bàn, túi hàng đặt dưới chân.",
-    "Kha chỉ dự phần đầu, ngồi làm người thử hướng dẫn của nhóm. Uẩn đưa một tờ ghi cân đúng mà không có ngày lau đĩa, một tờ có sai số và dấu tay người kiểm. Nhiều người chọn tờ đẹp.",
+    "Kha chỉ làm người thử hướng dẫn ở phần đầu, còn lại ngồi dự theo lịch đã duyệt. Uẩn đưa một tờ ghi cân đúng mà không có ngày lau đĩa, một tờ có sai số và dấu tay người kiểm. Nhiều người chọn tờ đẹp.",
     "“Giờ kết quả nào còn dùng được?” người thợ chợ hỏi, sau khi đặt túi hàng lên cân và rút khỏi đáy đĩa một mẩu giấy dính ẩm.",
     "Nếp không trả lời thay. Ông tự xoay đĩa, làm lại lượt, cầm cả hai tờ lên nhìn lâu hơn. Kha thấy bài học hôm ấy bắt đầu ở chính người suýt bỏ ghế.",
     "Đến phần kim ghi, Uẩn cho học viên quay một đầu que trên bề mặt mẫu mềm, nhìn rãnh hằn thành vòng. Chẳng có ký ức nào chảy ra ngoài người. Âm thanh muốn lưu cần bộ phận rung phù hợp; bề mặt này chỉ mô tả đường chạy, không đem nghe được.",

@@ -18,7 +18,7 @@ export const CHUONG = {
       "Buổi sau, Kha xin đọc phần Đan nói về những năm cuối. Ích không ngừng nhớ Hà, nhưng thôi bán đồ để tìm người hứa mở đường. Một tờ phiếu cũ ghi ông từng trả tiền cho cuộc gọi “bến gốc”, rồi xin lại không được.",
       "“Đây là lời người con thuật lại, chưa có hồ sơ người nhận tiền,” Nếp cảnh báo khi đặt phiếu bên cạnh thư. Kha chép đúng giới hạn, vẫn thấy câu chuyện đi sát điều mình vừa mong. Người đến trước không chỉ để lại dấu nhận nhau; ông còn để lại một lần bị sự mong ấy lấy tiền.",
       "Buổi đọc khép lại với tờ phiếu “bến gốc” nằm cạnh thư Đan, hai thứ giấy không tự chứng minh cho nhau. Kha ghi giới hạn của từng thứ rồi đứng lên theo Thoa, để Nếp cất hồ sơ vào đúng ngăn.",
-      "Trên đường về, Kha nghĩ tới lá thư sẽ viết cho Sen: về Đan, về câu không phải thay ai, về sự xấu hổ lúc tìm phép chữa ở tờ tiền khám. Cậu giữ những ý ấy trong đầu, chưa biến chúng thành lời xin bác trả lời giống Ích.",
+      "Trên đường về, Kha giữ những ý cho lá thư Sen trong đầu, chưa biến chúng thành lời xin bác trả lời giống Ích.",
       "Tối, Kha nhờ Miên gửi thư Sen trên đường cô vốn đi, hỏi trước cô có kịp không. Trong thư cậu viết về Đan, về câu không phải thay ai, về sự xấu hổ lúc tìm phép chữa ở tờ tiền khám. Cậu không xin bác trả lời giống Ích. Sen có giọng của bác, và Kha muốn nghe đúng giọng ấy. Cậu khép thư trước khi mệt, để nồi canh nguội một chút rồi tự ăn. Ngoài sân, Dẻ đang dạy Hinh thử khuôn bằng nước sạch, một bài học đời này chưa cần được lưu vào máy để có thật."
 
   ]

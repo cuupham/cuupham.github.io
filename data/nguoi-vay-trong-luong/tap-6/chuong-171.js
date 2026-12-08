@@ -5,10 +5,10 @@ export const CHUONG = {
   "arc": "arc-06",
   "noiDung": [
     "Vừng chọn buổi tiễn vào ngày gió hạ, ở gian cộng đồng gần bến Hạt. Lời nhắn chỉ nói có thể tới ngồi, không cần nói trước mọi người.",
-    "“Không cần nói thật,” Kha đọc lại, rồi thở ra. Cậu đã sợ phải tìm một câu xứng với người mất, như thể nỗi buồn cũng có một chỗ thiếu số phải ký cho đủ.",
+    "“Không cần nói trước mọi người,” Kha đọc lại, rồi thở ra. Cậu đã sợ phải tìm một câu xứng với người mất, như thể nỗi buồn cũng có một chỗ thiếu số phải ký cho đủ.",
     "Thoa cho cậu dự ngắn, xe dừng cửa thấp, ghế đặt cạnh lối ra. Miên đi cùng theo giờ đã đổi với người nhận ca; Tụ giữ phần dẫn ở nhà cân.",
     "“Mày mệt thì ra,” Miên nói. “Đừng ngồi đếm xem mình đã buồn đủ chưa.”",
-    "Kha gật. Một buổi buồn vẫn cần người báo cho người đang đợi biết ai sẽ mở cổng tối nay, và phần việc ấy không biến mất chỉ vì hôm nay khó hơn mọi ngày. Cậu nhìn danh sách người trực trên tờ nhắn, thấy tên Tụ đã ghi rõ giờ mở cổng; sự rõ ràng nhỏ ấy giúp cậu không phải mang thêm một câu hỏi về nhà sau buổi tiễn.",
+    "Kha gật. Một buổi buồn vẫn cần người báo cho người đang đợi biết ai sẽ mở cổng tối nay, và phần việc ấy không biến mất chỉ vì hôm nay khó hơn mọi ngày. Trước khi đi, Miên đã báo lại lịch trực ở nhà cân: tên Tụ ghi rõ giờ mở cổng tối nay; sự rõ ràng nhỏ ấy giúp cậu không phải mang thêm một câu hỏi về nhà sau buổi tiễn.",
     "Trong gian có tấm áo Trầm thường mặc treo ở đầu ghế, chiếc bút nằm dưới, không phù hiệu hay dấu mượn từ cơ quan khác. Người con của Vừng về kịp, đứng phụ đón, bàn tay có vết khắc khóa.",
     "“Tôi là Phỉ,” cậu ta nói. “Cha dượng từng kể người đọc hồ sơ không chịu ký vào chỗ thiếu số.”",
     "Kha cúi đầu. Câu chuyện của mình đã tới căn nhà ấy bằng một giọng không bao giờ nghe được nữa. Cậu xin ngồi; Phỉ kéo ghế ra, không đợi giải thích thêm.",
