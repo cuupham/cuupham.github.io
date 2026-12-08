@@ -31,7 +31,44 @@
 .sudoku {
   --sudoku-divider: color-mix(in srgb, var(--ink) 65%, var(--surface));
   --sudoku-error: light-dark(#a41d32, #ff9cac);
+  --sudoku-board-min: calc(9 * var(--touch) + 4px);
+  --sudoku-board-width: clamp(var(--sudoku-board-min), calc(100svh - 10rem), 40rem);
+  --sudoku-rail-width: 17rem;
+  --sudoku-layout-gap: var(--space-2);
+  --game-inline-limit: 40rem;
 }
+
+.game-page:has(> .sudoku) { padding-block-start: var(--space-1); }
+
+.sudoku-stage {
+  display: grid;
+  grid-template:
+    "intro" auto
+    "difficulty" auto
+    "metrics" auto
+    "board" auto
+    "tools" auto
+    "numbers" auto
+    "actions" auto
+    "guide" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-1);
+}
+
+.sudoku-rail { display: contents; }
+
+.sudoku-head {
+  grid-area: intro;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-2);
+}
+.sudoku[data-game-id] .game-heading,
+.sudoku .game-meta { margin: 0; }
+.sudoku .game-meta { flex: 1; gap: .25rem; }
+.sudoku .game-guide-link { margin-block: 0; }
+.sudoku :is([data-game-record], [data-game-played], .game-meta .game-category-link, .game-objective) { display: none; }
 
 .sudoku-difficulties,
 .sudoku-pad {
@@ -39,13 +76,51 @@
   gap: .25rem;
 }
 .sudoku-difficulties {
+  grid-area: difficulty;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-bottom: var(--space-2);
 }
 .sudoku-pad {
+  grid-area: numbers;
   grid-template-columns: repeat(9, minmax(var(--touch), 1fr));
-  margin-top: var(--space-2);
+  margin: 0;
 }
+
+.sudoku .hud {
+  grid-area: metrics;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: .25rem var(--space-1);
+  gap: .25rem;
+}
+.sudoku .hud .stat-chip { padding: .25rem .375rem; gap: .125rem; }
+.sudoku .hud .stat-chip > :first-child { font-size: .75rem; letter-spacing: .03em; line-height: 1.25; }
+.sudoku .hud .stat-chip > :is(output, .sudoku-stat) {
+  line-height: 1.25;
+  font-size: 1rem;
+}
+
+.sudoku .play-area { grid-area: board; }
+.sudoku .game-toolbar {
+  grid-area: tools;
+  margin: 0;
+  --game-cta-width: 6rem;
+  --game-cta-height: var(--touch);
+}
+.sudoku .game-toolbar > button { touch-action: manipulation; }
+.sudoku .sudoku-actions {
+  grid-area: actions;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .25rem;
+  margin: 0;
+}
+.sudoku-info > :is(.game-hint, .game-guide) {
+  grid-area: guide;
+  margin: 0;
+}
+.sudoku .game-guide { padding: .625rem .75rem; }
+.sudoku .game-guide h2 { margin-block-end: .25rem; }
+.sudoku .game-guide .game-hint { line-height: 1.5; }
 
 .sudoku :is(.sudoku-difficulties, .sudoku-pad, .sudoku-actions, .hud) button {
   min-height: var(--touch);
@@ -56,7 +131,7 @@
   color: var(--accent);
   font-weight: 700;
 }
-.sudoku .sudoku-actions button { padding-inline: .65rem; }
+.sudoku .sudoku-actions button { padding-inline: .25rem; }
 .sudoku .hud .stat-chip > .sudoku-stat {
   color: var(--ink);
   font-size: 1rem;
@@ -119,51 +194,125 @@
   line-height: .75rem;
 }
 
-@media (max-width: 30rem) {
-  .sudoku .hud {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: .25rem;
-    padding: .25rem var(--space-1);
-  }
-
-  .sudoku .hud .stat-chip { padding: .25rem var(--space-1); }
-  .sudoku .hud #sound-toggle { grid-column: 1 / -1; }
-
-  .sudoku-pad {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  .sudoku-pad button {
-    flex: 0 1 calc((100% - 1rem) / 5);
-    min-width: var(--touch);
-  }
-
-  .sudoku-pad,
-  .sudoku .sudoku-actions { margin-top: var(--space-1); }
-}
-
-/* Batch 4 exception fix: 44px board cells at narrow viewports.
-   Nine 44px columns need a 400px board (9*44 + 2px borders each side),
-   which cannot fit the 358px shell at a 390px viewport. In the
-   384-435px band the play area goes full-bleed (viewport width) and the
-   board scrolls the remaining few px; every digit stays fully readable
-   at rest (column 9 shows >=30px, digit glyphs end ~27px into the cell).
-   Below 384px the same full-bleed + scrolling board applies (L1-P2-13):
-   the board stays 400px wide, so cells stay 44px and the hidden columns
-   are reached by scrolling the play area — tap-to-select still works,
-   unlike the drag/swipe boards. Above 435px the in-shell board already
-   reaches 44px. */
+/* Keep input cells at 44px. The board, not the page, may scroll horizontally
+   when 9 × 44px and the border cannot fit in the current viewport. */
 @media (max-width: 27.1875rem) {
-  .sudoku { min-width: 0; }
   .sudoku .play-area {
     margin-inline: calc(-1 * var(--gutter));
     width: calc(100% + 2 * var(--gutter));
     overflow-x: auto;
   }
-  .sudoku-board {
-    width: 400px;
-    min-width: 100%;
+  .sudoku:fullscreen .play-area {
+    margin-inline: 0;
+    width: 100%;
+  }
+  .sudoku-board { min-width: var(--sudoku-board-min); }
+}
+
+@media (max-width: 30rem) {
+  .sudoku-stage { gap: .375rem; }
+  .sudoku-pad {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .sudoku-pad button {
+    flex: 0 1 calc((100% - 1rem) / 5);
+    min-width: var(--touch);
+  }
+  .sudoku .game-toolbar:has(> [data-game-cta]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(var(--touch), 6rem) auto auto;
+  }
+  .sudoku .game-toolbar > [data-game-cta] {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    width: 100%;
+  }
+  .sudoku .game-toolbar-library {
+    justify-content: center;
+    width: 100%;
+    margin: 0;
+    padding-inline: .25rem;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+@media (min-width: 22rem) and (max-width: 45.999rem) {
+  .sudoku-stage {
+    grid-template:
+      "intro difficulty" auto
+      "metrics metrics" auto
+      "board board" auto
+      "tools tools" auto
+      "numbers numbers" auto
+      "actions actions" auto
+      "guide guide" auto / minmax(0, 1.15fr) minmax(0, 1fr);
+  }
+  .sudoku-head { flex-wrap: nowrap; column-gap: .25rem; }
+  .sudoku-head .game-heading h1 { font-size: 1.5rem; }
+  .sudoku-head .game-guide-link { padding-inline: .25rem; font-size: .75rem; }
+}
+
+@media (min-width: 27.1876rem) and (max-width: 45.999rem) {
+  .sudoku .play-area {
+    justify-self: center;
+    width: min(100%, clamp(var(--sudoku-board-min), calc(100svh - 23rem), 40rem));
+  }
+}
+
+/* Medium landscape: put the keypad and the board on the same top row. */
+@media (min-width: 46rem) {
+  .sudoku {
+    --game-inline-limit: calc(var(--sudoku-board-width) + var(--sudoku-rail-width) + var(--sudoku-layout-gap));
+  }
+  .sudoku-stage {
+    grid-template:
+      "board intro" auto
+      "board difficulty" auto
+      "board metrics" auto
+      "board tools" auto
+      "board numbers" auto
+      "board actions" auto
+      "board guide" 1fr /
+      minmax(var(--sudoku-board-min), min(var(--sudoku-board-width), calc(100% - 15rem - var(--sudoku-layout-gap)))) minmax(15rem, var(--sudoku-rail-width));
+    column-gap: var(--sudoku-layout-gap);
+  }
+  .sudoku-pad { grid-template-columns: repeat(5, minmax(var(--touch), 1fr)); }
+}
+
+/* Wide desktop: equal rails keep the square board at viewport centre. */
+@media (min-width: 72rem) {
+  .sudoku {
+    --game-inline-limit: calc(var(--sudoku-board-width) + 2 * (var(--sudoku-rail-width) + var(--sudoku-layout-gap)));
+  }
+  .sudoku-stage {
+    grid-template: "info board input" auto /
+      minmax(0, 1fr) minmax(var(--sudoku-board-min), var(--sudoku-board-width)) minmax(0, 1fr);
+  }
+  .sudoku-rail {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: var(--space-1);
+  }
+  .sudoku-stage .sudoku-rail > * { grid-area: auto; }
+  .sudoku-info { grid-area: info; }
+  .sudoku-input { grid-area: input; }
+  .sudoku-pad { grid-template-columns: repeat(3, minmax(var(--touch), 1fr)); }
+  .sudoku .game-toolbar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sudoku .game-toolbar > :is(a, button) {
+    margin: 0;
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+    padding-inline: .25rem;
+    white-space: normal;
+    text-align: center;
   }
 }
