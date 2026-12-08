@@ -101,21 +101,59 @@ test('Phi ngựa disables race actions at the finish and retains the existing re
     .toBe(Number.parseInt(await page.locator('#distance').textContent(), 10));
 });
 
-test.describe('Phi ngựa in short landscape', () => {
-  test.use({ viewport: { width: 667, height: 375 }, hasTouch: true, isMobile: true });
+for (const [width, height] of [[667, 375], [640, 360]]) {
+  test.describe(`Phi ngựa in short landscape at ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, hasTouch: true, isMobile: true });
 
-  test('keeps the track, action buttons and rhythm meter together after starting', async ({ page }) => {
-    await ready(page);
-    await start(page);
-    const board = await page.locator('#track').boundingBox();
-    const menu = await page.getByRole('group', { name: 'Điều khiển phi ngựa' }).boundingBox();
-    const meter = await page.locator('#rhythm').boundingBox();
-    expect(board.y).toBeGreaterThanOrEqual(0);
-    expect(board.y + board.height).toBeLessThanOrEqual(menu.y);
-    expect(menu.height).toBeGreaterThanOrEqual(48);
-    expect(meter.y + meter.height).toBeLessThanOrEqual(375);
+    for (const initialTop of [48, 120]) {
+      test(`keeps the whole track and controls visible after starting with the track at y=${initialTop}`, async ({ page }) => {
+        await page.emulateMedia({ reducedMotion: 'reduce' });
+        await ready(page);
+        await page.evaluate(() => document.fonts.ready.then(() => undefined));
+
+        // Put the Start button in view while testing both branches of nearest
+        // scrolling: the action surface begins above or below the header inset.
+        const track = page.locator('#track');
+        await track.evaluate((canvas, top) => {
+          window.scrollBy({ top: canvas.getBoundingClientRect().top - top, behavior: 'instant' });
+        }, initialTop);
+        const before = await track.boundingBox();
+        expect(Math.abs(before.y - initialTop)).toBeLessThanOrEqual(1);
+        const startButton = page.getByRole('button', { name: 'Bắt đầu', exact: true });
+        await expect(startButton).toBeInViewport({ ratio: 1 });
+        const overlayScroll = await page.locator('#game-overlay').evaluate(overlay => overlay.scrollTop);
+        expect(overlayScroll).toBe(0);
+        expect(Math.abs((await track.boundingBox()).y - initialTop)).toBeLessThanOrEqual(1);
+        await start(page);
+        await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+
+        const board = await track.boundingBox();
+        const actions = page.getByRole('group', { name: 'Điều khiển phi ngựa' });
+        const menu = await actions.boundingBox();
+        const rhythm = await page.locator('.phi-ngua-rhythm').boundingBox();
+        const meter = await page.locator('#rhythm').boundingBox();
+        const header = await page.locator('.site-header').boundingBox();
+        for (const box of [board, menu, rhythm, meter]) {
+          expect(box.x).toBeGreaterThanOrEqual(0);
+          expect(box.x + box.width).toBeLessThanOrEqual(width);
+          expect(box.y).toBeGreaterThanOrEqual(Math.max(0, header.y + header.height));
+          expect(box.y + box.height).toBeLessThanOrEqual(height);
+        }
+        expect(board.y + board.height).toBeLessThanOrEqual(menu.y);
+        expect(menu.y + menu.height).toBeLessThanOrEqual(rhythm.y);
+
+        for (const name of ['Tăng tốc', 'Nhảy']) {
+          const button = actions.getByRole('button', { name, exact: true });
+          await expect(button).toBeEnabled();
+          const { width: hitWidth, height: hitHeight } = await button.boundingBox();
+          expect(hitWidth).toBeGreaterThanOrEqual(48);
+          expect(hitHeight).toBeGreaterThanOrEqual(48);
+          await expect(button).toBeInViewport({ ratio: 1 });
+        }
+      });
+    }
   });
-});
+}
 
 test.describe('Phi ngựa on a roomy desktop', () => {
   test.use({ viewport: { width: 1560, height: 918 } });
