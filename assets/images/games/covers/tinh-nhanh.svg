@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="cover-glow" cx=".51" cy=".39" r=".72"><stop stop-color="#4d788d"/><stop offset="1" stop-color="#152642"/></radialGradient>
+    <linearGradient id="cover-ground" x2="0" y2="1"><stop stop-color="#a26269"/><stop offset="1" stop-color="#4e304d"/></linearGradient>
+    <pattern id="cover-grain" width="53" height="39" patternUnits="userSpaceOnUse"><circle cx="9" cy="8" r="1" fill="#fff"/><circle cx="31" cy="29" r=".6" fill="#fff"/><circle cx="17" cy="23" r=".9" fill="#171b38"/></pattern>
+    <filter id="shadow" x="-50%" y="-65%" width="200%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#20192c" flood-opacity=".46"/></filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#cover-glow)"/>
+  <path d="M0 221q138-42 292-19t348 12v146H0z" fill="url(#cover-ground)" opacity=".78"/>
+  <path d="M0 261q138-27 286-21t354 9M0 327q141-27 300-24t340 12" fill="none" stroke="#ffcf6e" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M39 82q5 12 17 15-12 4-17 16-3-12-16-16 13-3 16-15zm561 48q3 8 11 10-8 2-11 10-2-8-10-10 8-2 10-10z" fill="#ffcf6e" opacity=".4"/>
+  <rect width="640" height="360" fill="url(#cover-grain)" opacity=".15"/>
+  <defs><linearGradient id="clock-edge" x2=".28" y2="1"><stop stop-color="#ffe7ac"/><stop offset="1" stop-color="#b16b6b"/></linearGradient><linearGradient id="clock-dial" x2=".28" y2="1"><stop stop-color="#527b8f"/><stop offset="1" stop-color="#263f61"/></linearGradient></defs>
+      <path d="M92 81 q190-72 444 14M100 141q181-76 407 24M123 226q163-50 408 27" fill="none" stroke="#add3e5" stroke-opacity=".18" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="324" cy="295" rx="194" ry="23" fill="#261a46" opacity=".53"/>
+      <g transform="translate(319 171)" filter="url(#shadow)">
+        <path d="M-15-94v-29h30v29m-26-31h22" fill="#ca8b77" stroke="#ffe3a0" stroke-width="3" stroke-linecap="round"/>
+        <rect x="-23" y="-131" width="46" height="17" rx="5" fill="#efb679" stroke="#ffe3a0" stroke-width="2.5"/>
+        <circle cy="5" r="101" fill="#69445d"/><circle r="99" fill="url(#clock-edge)" stroke="#ffdf9a" stroke-width="4"/>
+        <circle r="85" fill="url(#clock-dial)" stroke="#5f4c75" stroke-width="3"/>
+        <path d="M0-67v11m67 56H56M0 67V56M-67 0h11m104-48-8 8m8 88-8-8m-88 8 8-8m-8-88 8 8" stroke="#e6f2b9" stroke-width="3" stroke-linecap="round"/>
+        <path d="M0 0 35-44M0 0l-24 23" fill="none" stroke="#ffd883" stroke-width="5" stroke-linecap="round"/><circle r="7" fill="#ffeeb2"/>
+      </g>
+      <g transform="translate(104 117) rotate(-13 45 35)" filter="url(#shadow)"><g transform="translate(0 0)"><rect y="5" width="89" height="72" rx="10" fill="#111b2f" opacity=".55"/><rect width="89" height="72" rx="10" fill="#6475a3" stroke="#fff2d8" stroke-opacity=".45" stroke-width="1.5"/><path d="M9 8h71" stroke="#fff" stroke-opacity=".2" stroke-width="2" stroke-linecap="round"/><text x="44.5" y="48.24" fill="#fff2d8" font-family="system-ui,sans-serif" font-size="49" font-weight="800" text-anchor="middle">+</text></g></g>
+      <g transform="translate(437 161) rotate(14 44 36)" filter="url(#shadow)"><g transform="translate(0 0)"><rect y="5" width="89" height="72" rx="10" fill="#111b2f" opacity=".55"/><rect width="89" height="72" rx="10" fill="#a65d7a" stroke="#fff2d8" stroke-opacity=".45" stroke-width="1.5"/><path d="M9 8h71" stroke="#fff" stroke-opacity=".2" stroke-width="2" stroke-linecap="round"/><text x="44.5" y="48.24" fill="#fff2d8" font-family="system-ui,sans-serif" font-size="49" font-weight="800" text-anchor="middle">×</text></g></g>
+      <g transform="translate(188 230) rotate(-9 98 34)" filter="url(#shadow)"><g transform="translate(0 0)"><rect y="5" width="196" height="65" rx="10" fill="#111b2f" opacity=".55"/><rect width="196" height="65" rx="10" fill="#efaa77" stroke="#fff2d8" stroke-opacity=".45" stroke-width="1.5"/><path d="M9 8h178" stroke="#fff" stroke-opacity=".2" stroke-width="2" stroke-linecap="round"/><text x="98" y="43.550000000000004" fill="#523253" font-family="system-ui,sans-serif" font-size="35" font-weight="800" text-anchor="middle">7 × 6</text></g></g>
+      <path d="M445,69q2 12 14 14q-12 2 -14 14q-2 -12 -14 -14q12 -2 14 -14z" fill="#ffe49d"/><path d="M167,54q2 7 9 9q-7 2 -9 9q-2 -7 -9 -9q7 -2 9 -9z" fill="#cef0db"/><path d="M523,120q2 8 10 10q-8 2 -10 10q-2 -8 -10 -10q8 -2 10 -10z" fill="#ffe49d"/>
+</svg>
