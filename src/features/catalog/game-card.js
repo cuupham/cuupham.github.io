@@ -1,5 +1,6 @@
 import { bestKey, lastPlayedKey, readGameRecord } from '../shared/game-common.js';
 import { releaseTime } from './dates.js';
+import { BEST_CASH_KEY as GOLD_MINER_CASH_KEY } from '../gold-miner/records.js';
 const isNumber = value => typeof value === 'number' && Number.isFinite(value);
 
 const formatRecord = new Intl.NumberFormat('vi');
@@ -28,6 +29,10 @@ const timeRecords = {
 const timeScales = { 'me-cung': 0.001 };
 
 function getBest(game) {
+  if (game === 'dao-vang') {
+    const cash = readGameRecord(GOLD_MINER_CASH_KEY);
+    return isNumber(cash) ? { value: cash, unit: '$' } : null;
+  }
   const legacy = legacyRecords[game];
   const standard = readGameRecord(bestKey(game));
   if (isNumber(standard)) return { value: standard, unit: legacy?.[2] ?? '' };
