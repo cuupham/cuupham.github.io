@@ -1,16 +1,44 @@
+.lac-xi-ngau-page { padding-block-start: .5rem; }
+
+.game.lac-xi-ngau-game {
+  --game-inline-limit: 70rem;
+  --game-cta-height: max(44px, var(--touch));
+  --dice-stage: 36rem;
+  --dice-gap: clamp(.375rem, 1vw, .875rem);
+}
+
+.lac-xi-ngau-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.game.lac-xi-ngau-game .game-heading { grid-area: name; justify-content: center; margin: 0; text-align: center; }
+
+.lac-xi-ngau-deck {
+  display: grid;
+  grid-template: "name" auto "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  width: min(100%, var(--dice-stage));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--dice-gap);
+}
+
 .lac-xi-ngau-area {
-  min-height: 14rem;
-  align-content: center;
-  padding: var(--space-2);
-  background: var(--arcade);
+  grid-area: board;
+  grid-template: "dice" auto "console" minmax(var(--dice-console-height, 12.5rem), auto) / minmax(0, 1fr);
+  gap: var(--dice-gap);
+  min-width: 0;
+  padding: clamp(.5rem, 1.4vw, 1.125rem);
+  border-radius: var(--control-radius);
+  background: radial-gradient(ellipse at 50% 10%, #304960, #13243b 80%);
+  color: #fff5dd;
+  box-shadow: var(--shadow-game);
 }
 
 .lac-xi-ngau-dice {
+  grid-area: dice;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 5rem));
+  grid-template-columns: repeat(3, minmax(0, var(--die-size, 5rem)));
   justify-content: center;
-  gap: var(--space-2);
-  padding: var(--space-2);
+  align-items: start;
+  gap: clamp(.5rem, 2vw, 1.25rem);
+  padding-block: .25rem;
 }
 
 .lac-xi-ngau-die {
@@ -35,18 +63,33 @@
 .lac-xi-ngau-die[data-face="5"] { --face-pips: var(--top-left), var(--top-right), var(--center), var(--bottom-left), var(--bottom-right); }
 .lac-xi-ngau-die[data-face="6"] { --face-pips: var(--top-left), var(--top-right), var(--middle-left), var(--middle-right), var(--bottom-left), var(--bottom-right); }
 
-.lac-xi-ngau-area:not([data-phase="ready"]) .game-overlay {
-  position: static;
-  padding: 0;
-  background: transparent;
+
+.lac-xi-ngau-console {
+  grid-area: console;
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  gap: var(--dice-gap);
+  min-width: 0;
 }
 
-.lac-xi-ngau-status { min-height: 4.5rem; }
-.lac-xi-ngau-status .overlay-sub { margin-top: var(--space-xs); }
+.lac-xi-ngau-area:is([data-phase="ready"], [data-phase="finished"]) .lac-xi-ngau-console { opacity: 0; }
+
+.lac-xi-ngau-area .lac-xi-ngau-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--dice-gap);
+  margin: 0 auto;
+  width: min(100%, 33rem);
+}
 
 .lac-xi-ngau-actions .button {
-  flex: 1 1 0;
+  width: 100%;
+  min-width: 0;
+  min-height: max(44px, var(--touch));
+  padding: .375rem;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .lac-xi-ngau-actions .button[aria-pressed="false"] {
@@ -54,6 +97,117 @@
   color: var(--accent);
   box-shadow: inset 0 0 0 1px var(--accent);
 }
+
+.lac-xi-ngau-actions .button[aria-disabled="true"] { opacity: .56; cursor: default; }
+.lac-xi-ngau-actions .button:focus-visible { outline: 2px solid #fff1d2; outline-offset: 2px; }
+
+.lac-xi-ngau-verdict {
+  min-block-size: 5em;
+  padding: .625rem;
+  border-radius: var(--control-radius);
+  text-align: center;
+  background: #203952;
+}
+
+.lac-xi-ngau-verdict p { margin: 0; line-height: 1.35; }
+#roll-status { color: #ffdb9c; font-size: .8125rem; font-weight: 750; }
+#roll-result { margin-block-start: .25rem; font-size: .9375rem; font-weight: 650; }
+
+.game.lac-xi-ngau-game .lac-xi-ngau-area .game-overlay {
+  position: static;
+  grid-area: console;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+  background: transparent;
+}
+
+.lac-xi-ngau-area #start { -webkit-tap-highlight-color: transparent; }
+
+.lac-xi-ngau-area .overlay-panel {
+  gap: .25rem;
+  width: 100%;
+  padding: .375rem 0;
+  border: 0;
+  background: transparent;
+}
+
+.game.lac-xi-ngau-game .lac-xi-ngau-area [data-game-end] .overlay-panel { gap: .3125rem; }
+.lac-xi-ngau-status #game-status { font-size: 1.125rem; line-height: 1.2; }
+.lac-xi-ngau-status .overlay-sub { margin-block-start: .25rem; font-size: .875rem; line-height: 1.45; white-space: pre-line; }
+.lac-xi-ngau-area .game-end-record { display: none; }
+.lac-xi-ngau-area .game-end-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(100%, 16rem); }
+.lac-xi-ngau-area .game-end-links > a { padding-inline: .25rem; min-height: max(44px, var(--touch)); }
+
+.lac-xi-ngau-deck .lac-xi-ngau-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.lac-xi-ngau-hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.lac-xi-ngau-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.lac-xi-ngau-hud .stat-chip > span { letter-spacing: normal; }
+.lac-xi-ngau-hud output { font-size: clamp(1rem, 3vw, 1.5rem); font-variant-numeric: tabular-nums; }
+
+.lac-xi-ngau-tools { grid-area: tools; min-width: 0; }
+.lac-xi-ngau-tools .game-toolbar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+.lac-xi-ngau-tools .game-toolbar > :is(a, button) { width: 100%; min-height: max(44px, var(--touch)); margin: 0; }
+.lac-xi-ngau-tools .game-guide { padding: 0; margin: var(--dice-gap) 0 0; border: 0; background: transparent; }
+.lac-xi-ngau-tools .game-guide h2 { margin: 0; font-size: .875rem; }
+.lac-xi-ngau-tools .game-hint { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.3; }
+.lac-xi-ngau-tools .game-hint span { display: block; }
+
+@media (max-width: 39.99rem) {
+  .lac-xi-ngau-page { --gutter: .75rem; }
+  .lac-xi-ngau-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .lac-xi-ngau-page { padding-block-start: 1.25rem; }
+  .game.lac-xi-ngau-game { --dice-stage: 44rem; --dice-rail: 10rem; --die-size: 7rem; }
+  .lac-xi-ngau-deck {
+    grid-template: "name name name" auto "stats board tools" auto / var(--dice-rail) minmax(0, 1fr) var(--dice-rail);
+    width: min(100%, calc(var(--dice-stage) + 2 * (var(--dice-rail) + var(--dice-gap))));
+  }
+  .lac-xi-ngau-deck .lac-xi-ngau-hud { grid-template-columns: minmax(0, 1fr); }
+  .lac-xi-ngau-hud .stat-chip { padding-block: .625rem; }
+  .lac-xi-ngau-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .lac-xi-ngau-tools .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .lac-xi-ngau-area { padding-block: 1.5rem; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .lac-xi-ngau-page { --gutter: .5rem; padding-block-start: .5rem; }
+  .game.lac-xi-ngau-game {
+    --dice-stage: 34rem;
+    --dice-rail: clamp(6.75rem, 17vw, 8rem);
+    --die-size: clamp(4.375rem, 12vw, 5.5rem);
+    --game-cta-width: 8rem;
+  }
+  .lac-xi-ngau-deck { grid-template: "name board tools" auto "stats board tools" 1fr / var(--dice-rail) minmax(0, 1fr) var(--dice-rail); }
+  .lac-xi-ngau-game .game-heading h1 { font-size: 1rem; line-height: 1.25; }
+  .lac-xi-ngau-hud .stat-chip { padding-block: .375rem; }
+  .lac-xi-ngau-hud output { font-size: 1.0625rem; }
+  .lac-xi-ngau-tools .game-toolbar { gap: .25rem; }
+  .lac-xi-ngau-tools .game-hint { font-size: .8125rem; }
+  .lac-xi-ngau-area { --dice-console-height: 11.25rem; padding-block: .5rem; }
+}
+
+.game.lac-xi-ngau-game:fullscreen { padding-block: .5rem; }
 
 @media (prefers-reduced-motion: no-preference) {
   .lac-xi-ngau-area[data-phase="rolling"] .lac-xi-ngau-die {

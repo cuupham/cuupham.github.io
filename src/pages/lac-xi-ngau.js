@@ -8,9 +8,15 @@ const STORAGE_KEY = 'tobirift:lac-xi-ngau:best';
 const TOTAL_ROUNDS = 10;
 const POINTS_PER_WIN = 10;
 const ROLL_DURATION = 300;
+const game = document.querySelector('.lac-xi-ngau-game');
+const deck = game.querySelector('.lac-xi-ngau-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const dice = [...playArea.querySelectorAll('.lac-xi-ngau-die')];
+const overlay = document.querySelector('#game-overlay');
 const title = document.querySelector('#game-status');
+const status = document.querySelector('#roll-status');
+const verdict = document.querySelector('#roll-result');
 const summary = document.querySelector('#game-summary');
 const start = document.querySelector('#start');
 const actions = document.querySelector('#game-actions');
@@ -82,10 +88,24 @@ function showDice(faces = []) {
 function setGuess(button) {
   guess = button;
   guesses.forEach(option => option.setAttribute('aria-pressed', String(option === guess)));
-  roll.disabled = !guess;
+  roll.setAttribute('aria-disabled', String(!guess));
+}
+
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const options = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(options);
+  else window.scrollBy(options);
 }
 
 function beginGame() {
+  if (playArea.dataset.phase === 'playing' || playArea.dataset.phase === 'rolling') return;
   unlockAudio();
   round = 1;
   correct = 0;
@@ -95,14 +115,16 @@ function beginGame() {
   showDice();
   setGuess(null);
   playArea.dataset.phase = 'playing';
-  title.textContent = 'Lượt 1';
-  summary.textContent = 'Chọn Tài hoặc Xỉu để lắc.';
-  start.hidden = true;
-  actions.hidden = false;
+  status.textContent = 'Lượt 1';
+  verdict.textContent = 'Chọn Tài hoặc Xỉu để lắc.';
+  overlay.hidden = true;
+  actions.inert = false;
   guesses[0].focus({ preventScroll: true });
+  showPlayDeck();
 }
 
 function finishGame(result) {
+  const revealResult = actions.contains(document.activeElement);
   const score = correct * POINTS_PER_WIN;
   best = Math.max(score, best ?? 0, readBest() ?? 0);
   try {
@@ -111,11 +133,17 @@ function finishGame(result) {
   updateHud();
   playArea.dataset.phase = 'finished';
   title.textContent = 'Kết thúc ván chơi';
-  summary.textContent = `${result} Tổng điểm ${score}, đoán đúng ${correct}/${TOTAL_ROUNDS} lượt, kỷ lục ${best} điểm.`;
-  actions.hidden = true;
+  summary.textContent = `${result}\nTổng điểm ${score} · Đúng ${correct}/${TOTAL_ROUNDS} · Kỷ lục ${best}`;
+  status.textContent = title.textContent;
+  verdict.textContent = result;
+  actions.inert = true;
   start.textContent = 'Chơi lại';
-  start.hidden = false;
-  start.focus();
+  overlay.dataset.gameState = 'result';
+  overlay.hidden = false;
+  if (revealResult) {
+    start.focus({ preventScroll: true });
+    showPlayDeck();
+  }
 }
 
 function rollDice() {
@@ -124,11 +152,11 @@ function rollDice() {
   unlockAudio();
   beep(320, 210, .15);
   playArea.dataset.phase = 'rolling';
-  title.textContent = `Đang lắc lượt ${round}…`;
-  summary.textContent = '';
+  status.textContent = `Đang lắc lượt ${round}…`;
+  verdict.textContent = '';
   showDice();
   setGuess(null);
-  guesses.forEach(button => { button.disabled = true; });
+  guesses.forEach(button => button.setAttribute('aria-disabled', 'true'));
 
   window.setTimeout(() => {
     const faces = dice.map(() => Math.floor(Math.random() * 6) + 1);
@@ -143,36 +171,33 @@ function rollDice() {
     if (won) correct++;
     beep(won ? 520 : 280, won ? 780 : 150, .2);
     showDice(faces);
-    guesses.forEach(button => { button.disabled = false; });
+    guesses.forEach(button => button.removeAttribute('aria-disabled'));
 
     if (round === TOTAL_ROUNDS) {
       finishGame(result);
       return;
     }
 
-    title.textContent = `Kết quả lượt ${round}`;
-    summary.textContent = result;
+    status.textContent = `Kết quả lượt ${round}`;
+    verdict.textContent = result;
     round++;
     updateHud();
     playArea.dataset.phase = 'playing';
-    if (document.activeElement === document.body) selected.focus({ preventScroll: true });
   }, ROLL_DURATION);
 }
 
 start.addEventListener('click', beginGame);
 roll.addEventListener('click', rollDice);
 guesses.forEach(button => {
-  button.addEventListener('click', () => setGuess(button));
+  button.addEventListener('click', () => {
+    if (playArea.dataset.phase === 'playing') setGuess(button);
+  });
 });
 
-document.addEventListener('keydown', event => {
+actions.addEventListener('keydown', event => {
   const phase = playArea.dataset.phase;
   if (event.altKey || event.ctrlKey || event.metaKey ||
       (phase !== 'playing' && phase !== 'rolling')) return;
-  if (!actions.contains(event.target) && event.target.closest(
-    'a, button, input, select, textarea, [contenteditable]',
-  )) return;
-
   const key = event.key.toLowerCase();
   if (key === 't' || key === 'x') {
     if (phase === 'playing' && !event.repeat) {
@@ -184,6 +209,17 @@ document.addEventListener('keydown', event => {
     event.preventDefault();
     if (!event.repeat) rollDice();
   }
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  const changed = fullscreen !== wasFullscreen;
+  wasFullscreen = fullscreen;
+  if (!changed) return;
+  requestAnimationFrame(() => {
+    if (fullscreen || deck.contains(document.activeElement)) showPlayDeck();
+  });
 });
 
 updateHud();
