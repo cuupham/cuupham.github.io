@@ -8,10 +8,17 @@ const ROUND_DURATION = 3000;
 const RESULT_DURATION = 1200;
 const STARTING_LIVES = 3;
 const STORAGE_KEY = 'tobirift:oan-tu-ti:best';
-const HANDS = ['Búa', 'Kéo', 'Bao'];
+const HANDS = [
+  { label: 'Búa', art: '#oan-hand-rock' },
+  { label: 'Kéo', art: '#oan-hand-scissors' },
+  { label: 'Bao', art: '#oan-hand-paper' },
+];
 const BEATS = [1, 2, 0];
 
 const game = document.querySelector('.game');
+const deck = game.querySelector('.oan-tu-ti-deck');
+const arena = game.querySelector('.oan-tu-ti-arena');
+const siteHeader = document.querySelector('.site-header');
 const controls = game.querySelector('#controls');
 const choiceButtons = game.querySelectorAll('[data-choice]');
 const overlay = game.querySelector('#game-overlay');
@@ -25,6 +32,8 @@ const bestScoreOutput = game.querySelector('#best-score');
 const bestStreakOutput = game.querySelector('#best-streak');
 const playerHand = game.querySelector('#player-hand');
 const computerHand = game.querySelector('#computer-hand');
+const playerArt = game.querySelector('#player-art');
+const computerArt = game.querySelector('#computer-art');
 const result = game.querySelector('#round-result');
 const timeLeft = game.querySelector('#time-left');
 const timeBar = game.querySelector('#time-bar');
@@ -108,13 +117,35 @@ function tick() {
   countdownFrame = requestAnimationFrame(tick);
 }
 
+function renderHand(label, icon, choice, fallback = '—') {
+  label.textContent = HANDS[choice]?.label ?? fallback;
+  icon.setAttribute('href', HANDS[choice]?.art ?? '#oan-hand-wait');
+}
+
+function fitDeck() {
+  const rect = deck.getBoundingClientRect();
+  if (document.fullscreenElement === game) {
+    if (rect.height + 8 <= innerHeight && (rect.top < 0 || rect.bottom > innerHeight)) game.scrollTop = 0;
+    return;
+  }
+  const headerBottom = Math.max(0, siteHeader.getBoundingClientRect().bottom);
+  if (rect.height > innerHeight - headerBottom) return;
+  if (rect.top < headerBottom || rect.bottom > innerHeight) {
+    window.scrollBy({ top: rect.top - headerBottom - 4, behavior: 'instant' });
+  }
+}
+
 function startRound() {
   computerChoice = Math.floor(Math.random() * HANDS.length);
-  playerHand.textContent = '—';
-  computerHand.textContent = '—';
+  deck.dataset.phase = 'playing';
+  renderHand(playerHand, playerArt);
+  renderHand(computerHand, computerArt);
   result.textContent = 'Chọn tay của bạn.';
   delete result.dataset.outcome;
-  for (const button of choiceButtons) button.removeAttribute('aria-disabled');
+  for (const button of choiceButtons) {
+    button.removeAttribute('aria-disabled');
+    button.removeAttribute('data-selected');
+  }
   renderCountdown(ROUND_DURATION);
   roundEndsAt = performance.now() + ROUND_DURATION;
   roundTimeout = setTimeout(finishRound, ROUND_DURATION);
@@ -129,10 +160,14 @@ function finishRound(choice) {
   clearTimeout(roundTimeout);
   cancelAnimationFrame(countdownFrame);
   renderCountdown(choice === undefined ? 0 : remaining);
-  for (const button of choiceButtons) button.setAttribute('aria-disabled', 'true');
+  deck.dataset.phase = 'resolving';
+  for (const button of choiceButtons) {
+    button.setAttribute('aria-disabled', 'true');
+    button.toggleAttribute('data-selected', Number(button.dataset.choice) === choice);
+  }
 
-  playerHand.textContent = HANDS[choice] ?? 'Hết giờ';
-  computerHand.textContent = HANDS[computerChoice];
+  renderHand(playerHand, playerArt, choice, 'Hết giờ');
+  renderHand(computerHand, computerArt, computerChoice);
   if (choice !== undefined) beep(480);
   const outcomeDelay = choice === undefined ? 0 : 0.1;
 
@@ -164,11 +199,13 @@ function finishRound(choice) {
     return;
   }
 
-  const focusWasOnGame = game.contains(document.activeElement);
+  const focusWasOnGame = arena.contains(document.activeElement);
+  deck.dataset.phase = 'finished';
   controls.inert = true;
   status.textContent = 'Hết mạng!';
   summary.textContent = `${score} điểm · Thắng ${wins} lượt`;
   startButton.textContent = 'Chơi lại';
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
   if (focusWasOnGame) startButton.focus({ preventScroll: true });
 }
@@ -181,16 +218,22 @@ startButton.addEventListener('click', () => {
   renderHud();
   overlay.hidden = true;
   controls.inert = false;
-  game.focus({ preventScroll: true });
+  arena.focus({ preventScroll: true });
   beep(440);
   startRound();
+  fitDeck();
 });
 
 for (const button of choiceButtons) {
   button.addEventListener('click', () => finishRound(Number(button.dataset.choice)));
 }
 
-document.addEventListener('keydown', event => {
+document.addEventListener('fullscreenchange', () => {
+  if (deck.contains(document.activeElement)) requestAnimationFrame(fitDeck);
+});
+
+deck.addEventListener('keydown', event => {
+  if (!arena.contains(event.target) && !event.target.matches('.game-fullscreen')) return;
   if (!roundEndsAt || event.repeat || event.altKey || event.ctrlKey || event.metaKey ||
       !/^[1-3]$/.test(event.key)) return;
   event.preventDefault();
