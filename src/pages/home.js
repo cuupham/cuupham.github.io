@@ -68,8 +68,10 @@ window.addEventListener('pageshow', event => {
 const resumeSection = document.querySelector('#resume-banner');
 const resumeText = document.querySelector('#resume-text');
 const resumeLink = document.querySelector('#resume-tiep');
+let resumeRefresh = 0;
 
 async function showResume() {
+  const refresh = ++resumeRefresh;
   try {
     const candidates = [];
     for (const story of STORY_OVERVIEW.storyList) {
@@ -93,6 +95,7 @@ async function showResume() {
         return;
       }
       const info = await loadStoryInfo(candidate.story.id);
+      if (refresh !== resumeRefresh) return;
       if (!info || !timTap(info, candidate.tap)?.cacChuong.some(chuong => chuong.id === candidate.chuong)) continue;
       const tapLabel = nhanTap(candidate.tap);
       const chuongLabel = nhanChuong(candidate.chuong);
@@ -103,7 +106,11 @@ async function showResume() {
       return;
     }
   } catch {
-    // No resume: the section stays hidden and the gateways still work.
+    // Failing to restore the shortcut must not block the main gateways.
+  }
+  if (refresh === resumeRefresh) {
+    resumeSection.hidden = true;
+    resumeLink.removeAttribute('href');
   }
 }
 
