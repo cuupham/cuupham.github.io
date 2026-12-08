@@ -139,3 +139,38 @@
 @media (prefers-reduced-motion: reduce) {
   .keo-co-rope { transition: none; }
 }
+
+.keo-co-mode {
+  display: grid;
+  gap: .25rem;
+  margin-block-end: var(--space-2);
+  font-size: var(--font-sm);
+}
+.keo-co-mode label { font-weight: 700; }
+.keo-co-mode p { margin: 0; color: var(--muted); }
+.keo-co-mode select {
+  width: 100%;
+  min-height: var(--touch);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  padding-inline: var(--space-1);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.keo-co-court { height: clamp(6rem, 20svh, 10rem); }
+
+.keo-co-feedback {
+  display: grid;
+  gap: .25rem;
+  justify-items: center;
+  padding: var(--space-1) var(--space-2) 0;
+  text-align: center;
+  color: var(--arcade-head);
+  font-size: var(--font-sm);
+}
+.keo-co-feedback p { margin: 0; }
+#rope-position { font-weight: 750; }
+.keo-co-area #pull[aria-disabled="true"] { cursor: wait; }
+.keo-co-area #pull:focus-visible { outline-offset: 3px; }

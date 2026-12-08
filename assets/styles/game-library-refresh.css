@@ -151,3 +151,5 @@
     grid-template-columns: minmax(6rem, 36%) minmax(0, 1fr);
   }
 }
+
+#game-library-title { scroll-margin-block-start: 6rem; }

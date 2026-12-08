@@ -55,7 +55,7 @@ export const GAMES = [
     id: "keo-co",
     releasedAt: "2026-12-03T07:02:33+00:00",
     title: "Kéo co",
-    description: "Bấm thật nhanh để kéo đội máy về phía bạn và thắng hai hiệp.",
+    description: "Kéo dây về phía đội bạn để thắng hai hiệp. Chọn bấm nhanh hoặc kéo theo nhịp, mỗi đợt chỉ cần một lần bấm.",
     category: "Phản xạ",
     href: "/games/keo-co.html",
     cover: `
@@ -185,7 +185,7 @@ export const GAMES = [
     id: "go-trong",
     releasedAt: "2026-12-03T04:40:11+00:00",
     title: "Gõ trống",
-    description: "Canh nhịp gõ nốt trên bốn làn qua mười lượt nhanh dần.",
+    description: "Gõ nốt đúng nhịp trên bốn làn. Luyện chậm có đếm nhịp vào hoặc thử thách 10 lượt tăng tốc.",
     category: "Phản xạ",
     href: "/games/go-trong.html",
     cover: `

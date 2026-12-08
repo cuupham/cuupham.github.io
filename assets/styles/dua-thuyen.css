@@ -1,5 +1,6 @@
 .dua-thuyen-game {
-  width: min(100%, 34rem);
+  --game-inline-limit: 38rem;
+  width: min(100%, var(--game-inline-limit));
 }
 
 .dua-thuyen-game #board {
@@ -8,6 +9,113 @@
   height: auto;
   background: #10536b;
   touch-action: pan-y;
+}
+
+.dua-thuyen-layout { min-width: 0; }
+.dua-thuyen-layout .hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .25rem;
+  margin-block-end: var(--space-1);
+  padding: .375rem;
+}
+.dua-thuyen-layout .hud .stat-chip {
+  gap: .125rem;
+  padding: .375rem .25rem;
+}
+.dua-thuyen-layout .hud .stat-chip > span {
+  font-size: .75rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.dua-thuyen-layout .hud .stat-chip output {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+@media (max-width: 24rem) {
+  .dua-thuyen-game .game-breadcrumb { font-size: .75rem; }
+  .dua-thuyen-game .game-breadcrumb :is(ol, li) { gap: .375rem; }
+}
+.dua-thuyen-mode,
+.dua-thuyen-game .lane-control-deck {
+  display: grid;
+  align-items: center;
+  gap: var(--space-1);
+  margin-block-end: var(--space-1);
+  font-size: var(--font-sm);
+}
+.dua-thuyen-mode {
+  grid-template-columns: auto minmax(0, 1fr);
+  padding: .375rem var(--space-1);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+}
+.dua-thuyen-mode label { font-weight: 700; }
+.dua-thuyen-mode p,
+.dua-thuyen-game [data-lane-status] {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.dua-thuyen-mode select,
+.dua-thuyen-game .lane-control-deck button {
+  min-width: 0;
+  min-height: var(--touch);
+  padding: .25rem var(--space-1);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.dua-thuyen-game .lane-control-deck {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-block-start: var(--space-1);
+}
+.dua-thuyen-game .lane-control-deck button {
+  font-weight: 700;
+  touch-action: manipulation;
+}
+.dua-thuyen-game .lane-control-deck button:enabled:hover {
+  background: var(--accent-soft);
+}
+.dua-thuyen-game .lane-control-deck button:disabled { opacity: .65; }
+.dua-thuyen-game [data-lane-status] { text-align: center; }
+
+@media (min-width: 40rem) {
+  .dua-thuyen-mode { grid-template-columns: auto minmax(7rem, auto) 1fr; }
+  .dua-thuyen-mode p { grid-column: auto; }
+}
+
+@media (min-width: 64rem) {
+  .dua-thuyen-game { --game-inline-limit: 54rem; }
+  .dua-thuyen-layout {
+    display: grid;
+    grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr);
+    grid-template-areas:
+      "mode river"
+      "controls river"
+      "hud river";
+    align-items: start;
+    gap: var(--space-1) var(--space-2);
+  }
+  .dua-thuyen-layout .hud {
+    grid-area: hud;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dua-thuyen-mode {
+    grid-area: mode;
+    grid-template-columns: auto minmax(0, 1fr);
+    margin-block-end: 0;
+  }
+  .dua-thuyen-mode p { grid-column: 1 / -1; }
+  .dua-thuyen-game .lane-control-deck {
+    grid-area: controls;
+    margin-block: 0;
+  }
+  .dua-thuyen-layout .play-area { grid-area: river; }
 }
 
 .dua-thuyen-cover {

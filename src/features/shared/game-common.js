@@ -1,5 +1,6 @@
 import { restoreLibraryReturn } from '../catalog/return-link.js';
 import { GAMES } from '../../../data/games.js';
+import { gameCategoryUrl } from '../catalog/category-url.js';
 
 // Hằng dùng chung giữa các game — mỗi giá trị chỉ định nghĩa ở đây.
 
@@ -45,12 +46,29 @@ export function recordGamePlay(game) {
   if (played) played.hidden = false;
 }
 
+function linkCategory(game, meta, category) {
+  const href = gameCategoryUrl(category);
+  const categoryLink = () => {
+    const anchor = document.createElement('a');
+    anchor.href = href;
+    anchor.textContent = category;
+    anchor.className = 'game-category-link';
+    return anchor;
+  };
+  meta.firstElementChild?.replaceWith(categoryLink());
+
+  // Each game's last crumb is the current page. Leave the other navigation
+  // intact; only upgrade the category crumb that is plain text.
+  const current = game.querySelector('.game-breadcrumb li[aria-current="page"]');
+  const crumb = current?.previousElementSibling;
+  if (crumb?.matches('li') && !crumb.querySelector('a')) crumb.replaceChildren(categoryLink());
+}
+
 function addGameGuide(game, metadata) {
   const hint = game.querySelector('.game-hint');
   const meta = game.querySelector('.game-meta');
   if (metadata && meta) {
-    const category = meta.firstElementChild;
-    if (category) category.textContent = metadata.category;
+    linkCategory(game, meta, metadata.category);
     const objective = document.createElement('p');
     objective.className = 'game-objective';
     objective.textContent = metadata.description;
