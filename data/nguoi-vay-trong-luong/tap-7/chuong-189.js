@@ -18,7 +18,7 @@ export const CHUONG = {
     "Ra khỏi lớp, nhóm gặp người chuyển tin các bến đang đề nghị buổi trình diễn để thuyết phục người góp. Kha đọc rồi nhờ trả lời không có phép mới để trình diễn. Có thể cho xem mô hình cơ và bảng giới hạn, nếu người xem hiểu đó là mô phỏng.",
     "Cậu không dùng cả nhóm làm lời bảo đảm liên minh sẽ giữ được mọi đảo. Miên buộc lại túi sợi, nhìn cậu khi nghe câu ấy nhưng không khen. Củ nhận về trước; không ai cần đợi Kha thấy đủ yên mới được rời lớp.",
     "Kha ngồi lại một quãng theo lịch nghỉ, nghe tiếng chuông mẫu được cất vào hộp. Không tiếng kêu nào vang lên để chứng minh buổi học đã thành công.",
-    "Trên đường về, cậu kiểm vòng đo cổ tay và thấy không thêm vạch nợ. Tay trái vẫn run khi cầm mép túi, phổi vẫn cần quãng nghỉ đã hẹn. Buổi lý thuyết thứ hai kết thúc mà không nối dây, và điều chưa làm được vẫn nằm rõ trong sổ.",
+    "Trước buổi gặp Thoa buổi chiều, cậu ngồi chờ ở ghế thấp, tay trái vẫn run khi cầm mép túi. Cậu ghi lại cơn cáu lúc muốn thử thêm một lượt, để lát nữa kể đúng thay vì nói mình vẫn ổn.",
     "Chiều, Thoa hỏi cậu có đau ngực hay mất ngủ sau những buổi học không, ghi tiếp theo dõi thay vì nâng phép. Kha kể mình đã cáu vì không được thử lại. Bà gật, hỏi cơn cáu có khiến cậu giấu mệt không. Cậu nghĩ rồi nói sáng ấy đã định bỏ qua một quãng nghỉ để kịp giờ. Họ sửa giờ xe buổi tới. Khi về nhà cân, cậu không có thêm vạch nợ, cũng không có chứng chỉ mới. Cậu đặt lịch nghỉ lên trên tập dây, ở chỗ ngày mai phải nhìn trước khi lấy thứ bên dưới."
   ]
 };

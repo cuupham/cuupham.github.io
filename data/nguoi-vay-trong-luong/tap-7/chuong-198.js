@@ -17,8 +17,8 @@ export const CHUONG = {
     "Đến chiều, nợ Kha về không sau những quãng tự trả, có kiểm lại và theo dõi thở; nợ Củ cũng được người kiểm của anh xác nhận riêng. Phổi Kha chưa đau thêm nhưng vẫn phải chờ buổi theo dõi sau.",
     "“Chưa cấp giấy Đồng Trường,” Lân nói khi ký biên bản thử. Xung bị ngắt chứng minh được một phần đường trả, không chứng minh đủ thời gian và độ lặp cho phép dùng mới. Họ niêm cấu hình, hẹn đánh giá sức khỏe và ôn không tải trước khi xin buổi kiểm độc lập khác. Giấy cũ của Kha không đổi.",
     "Kha nhìn chữ ký trên biên bản, hụt hẫng vì chưa có tên phép mới, nhưng không xin ghi tròn hai nhịp. Con số chưa đạt là phần bảo vệ cả hai khỏi một giấy phép nói quá điều đã thử.",
-    "Cậu cất bản ghi vào túi, để tay trái nghỉ ngoài mép bàn. Nợ đã về không không làm phổi khỏe hơn, và buổi thử dừng sớm vẫn để lại việc tập nhìn đúng phần của mình.",
-    "Cậu rửa tay, ngồi nghỉ theo dõi thở và để biên bản thử nằm riêng khỏi giấy phép cũ. Một xung dừng ở khoảng nhịp đầu không bị viết thành hai nhịp, dù kết quả ấy làm cậu tiếc.",
+    "Cậu cất bản ghi vào túi, để tay trái nghỉ ngoài mép bàn. Cơn hụt hẫng vẫn còn, nhưng cậu không mở lại biên bản để tìm một cách đọc khác cho cùng con số.",
+    "Cậu rửa tay, ngồi nghỉ theo dõi thở và để biên bản thử nằm riêng khỏi giấy phép cũ. Khi nhịp thở chậm lại, cậu mới đứng dậy ra hiên.",
     "Ra hiên, Miên đã hết ca dây, ghé theo lời hẹn ăn chiều. Kha kể thử được một đoạn rồi phải dừng, nói rõ mình vừa tự trả hết nợ, chưa có quyền làm ngoài lớp. Cô hỏi cậu muốn kể tiếp hay ăn trước. Cậu chọn ăn, thấy tay trái vẫn rung khi đưa thìa nên đổi sang tay phải. Bên kia sân một người đẩy xe hàng qua bậc vừa sửa. Không có sức mạnh mới nào đang giữ chiếc xe. Kha nhìn người ấy nhờ bạn kê bánh, rồi quay lại bát còn ấm của mình."
 
   ]

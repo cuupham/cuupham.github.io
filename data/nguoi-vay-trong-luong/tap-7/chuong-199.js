@@ -17,7 +17,6 @@ export const CHUONG = {
     "“Đã đọc, đã nhờ người khác giữ phần xem cha, tối nay không nhận thêm tin,” mảnh thư Du viết. Kha báo Hòe ngừng thư riêng tới sáng sau; hạn chính thức vẫn qua người phụ trách đã chọn.",
     "Không ai khen Du can đảm trong thông cáo. Kha ngồi ngoài hiên, nhớ những đường chỉ xanh vá quai túi mà bạn từng kể. Một chữ ký gây hại vừa được nhìn rõ vẫn ở cùng con người đã may đường chỉ ấy, khó chịu và thật đến mức cậu không thể sắp gọn thay anh.",
     "Cậu không viết thư đáp ngay để lấp khoảng im Du vừa xin. Tờ mảnh được gấp riêng, không kẹp vào bản công bố. Việc chờ tới sáng sau là phần tôn trọng duy nhất cậu làm được lúc này.",
-    "Kha không viết thư đáp ngay để lấp khoảng im Du vừa xin. Tờ mảnh được gấp riêng, không kẹp vào bản công bố; việc chờ tới sáng sau là phần tôn trọng duy nhất cậu làm được lúc này.",
     "Phần tên người đóng không cần thiết đã che, tên Du không bị thêm vào trang chứng nhận. Chữ ký của Nghiêu được ghi đúng phạm vi phiếu, không biến thành kết luận lấy tiền riêng.",
     "Chiều, thông báo được duyệt gửi về các nhóm còn nhận việc và bản đọc công khai cho những nhóm không góp. Yêu cầu tiếp nhắm sổ bù trừ, quyền giữ biểu và tách người kiểm khỏi bên ký thu. Nó không ra lệnh ngừng mọi khoản bảo trì. Kha chỉ ký phần đối chiếu đã làm, rồi ra về đúng giờ theo dõi sau buổi thử. Vòng nợ đã về không không biến phổi thành khỏe. Trên xe, cậu giữ tờ của Du trong túi áo riêng; bản có tên Nghiêu nằm trong túi hồ sơ, để hai thứ nặng theo những cách khác nhau."
 
@@ -36,5 +35,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 16
+  "sauDoan": 15
 };
