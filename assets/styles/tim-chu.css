@@ -1,10 +1,30 @@
-.tim-chu-game { width: min(100%, 48rem); }
+.tim-chu-page { padding-block-start: .5rem; }
 
-.tim-chu-layout {
-  display: grid;
-  align-items: start;
-  gap: var(--space-2);
+.tim-chu-game {
+  --game-stage-compact: 36rem;
+  --tim-chu-board: min(39rem, calc(100svh - 8rem));
+  --game-stage-center: var(--tim-chu-board);
 }
+
+.tim-chu-game .game-stage {
+  grid-template:
+    "identity" auto
+    "primary" auto
+    "secondary" auto
+    "play" auto
+    "guide" auto / minmax(0, 1fr);
+  gap: .5rem;
+}
+
+.tim-chu-game[data-game-id] .game-heading { margin: 0; }
+.tim-chu-game .game-meta { margin: .375rem 0 0; }
+
+.tim-chu-game .game-stage-stats.hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  min-block-size: 0;
+}
+
+.tim-chu-game .play-area { box-shadow: var(--shadow-game); }
 
 .tim-chu-grid {
   display: grid;
@@ -17,6 +37,13 @@
   background: var(--line);
   touch-action: none;
   user-select: none;
+}
+
+.tim-chu-grid:empty {
+  background:
+    linear-gradient(var(--arcade-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--arcade-grid) 1px, var(--arcade) 1px);
+  background-size: 12.5% 12.5%;
 }
 
 .tim-chu-cell {
@@ -54,34 +81,58 @@
   outline-offset: -4px;
 }
 
+.tim-chu-words {
+  padding: .625rem;
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+}
+
+.tim-chu-words-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .125rem .5rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
 .tim-chu-words h2 {
   margin: 0;
-  font-size: 1.125rem;
+  font-size: 1rem;
 }
 
 .tim-chu-topic {
-  margin: var(--space-xs) 0 var(--space-1);
+  margin: 0;
   color: var(--muted);
+  font-size: var(--font-sm);
 }
+
 .tim-chu-topic:empty,
 .tim-chu-words ul:empty,
-.tim-chu-words [role="status"]:empty,
-.tim-chu-words .button[hidden] { display: none; }
+.tim-chu-result:empty,
+.tim-chu-game #restart { display: none; }
 
 .tim-chu-words ul {
   display: grid;
-  gap: var(--space-xs) var(--space-1);
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 0;
+  gap: .375rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: .375rem 0 0;
   padding: 0;
   list-style: none;
 }
 
 .tim-chu-words li {
-  padding: var(--space-xs) var(--space-1);
+  display: grid;
+  place-items: center;
+  min-block-size: 2rem;
+  padding: .2rem .125rem;
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
+  font-size: var(--font-sm);
   font-weight: 650;
+  line-height: 1.25;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
 .tim-chu-words li.is-found {
@@ -90,34 +141,88 @@
   text-decoration: line-through;
 }
 
-.tim-chu-words [role="status"] {
-  min-height: 3em;
-  margin: var(--space-1) 0;
-  color: var(--muted);
+.tim-chu-result {
+  margin: 0;
+  padding: .375rem .625rem;
+  border-inline-start: 2px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--control-radius);
+  color: var(--ink);
   font-size: var(--font-sm);
-  line-height: 1.5;
+  line-height: 1.4;
 }
 
-@media (min-width: 23rem) {
-  .tim-chu-game .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .tim-chu-game .hud .stat-chip { padding-inline: var(--space-xs); }
-}
-
-@media (min-width: 42rem) {
-  .tim-chu-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); }
-}
-
-/* Below 384px the in-shell board drops under 44px per cell, so the
-   play area goes full-bleed (viewport width): 8 x 44px tracks fit
-   from 352px viewports up. A scrollable board is not an option here —
-   drag-select needs touch-action: none, which would leave the last
-   columns unreachable by touch — so at 320px cells are ~40px, still
-   reachable rather than clipped. */
-@media (max-width: 23.99rem) {
+/* Give letter cells nearly the whole viewport at phone widths, without
+   scrolling the grid or losing the edges of focus rings. */
+@media (max-width: 40rem) {
+  .tim-chu-game:has(#letter-grid:not([inert])) .game-objective { display: none; }
   .tim-chu-game .play-area {
-    margin-inline: calc(-1 * var(--gutter));
-    width: calc(100% + 2 * var(--gutter));
+    inline-size: min(100% + 2 * var(--gutter), 100vw - 1rem);
+    justify-self: center;
   }
+}
+
+@media (max-width: 22.5rem) {
+  .tim-chu-game:has(#letter-grid:not([inert])) .game-meta { display: none; }
+  .tim-chu-game .game-stage { gap: .375rem; }
+  .tim-chu-game .tim-chu-words { padding: .375rem; }
+  .tim-chu-game .tim-chu-words ul { gap: .25rem; margin-block-start: .25rem; }
+}
+
+@media (min-width: 52rem) {
+  .tim-chu-game {
+    --game-stage-compact: 58rem;
+    --tim-chu-board: min(33rem, 48vw, calc(100svh - 8rem));
+  }
+
+  .tim-chu-game .game-stage {
+    grid-template:
+      "identity play secondary" auto
+      "primary play guide" 1fr
+      / minmax(0, 1fr) minmax(0, var(--tim-chu-board)) minmax(0, 1fr);
+    gap: .75rem;
+  }
+
+  .tim-chu-game .game-stage-stats.hud,
+  .tim-chu-words ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tim-chu-game .game-stage-stats .stat-chip:nth-child(3) { border-inline-start: 0; }
+}
+
+@media (min-width: 74rem) {
+  .tim-chu-game { --tim-chu-board: min(39rem, calc(100svh - 8rem)); }
+  .tim-chu-game .game-stage { gap: var(--space-2) var(--space-3); }
+  .tim-chu-game .game-stage-stats.hud { grid-template-columns: minmax(0, 1fr); }
+  .tim-chu-game .game-stage-stats .stat-chip:nth-child(3) { border-inline-start: 1px solid var(--line); }
+  .tim-chu-words { padding: .875rem; }
+  .tim-chu-words ul { margin-block-start: .625rem; }
+  .tim-chu-words li { min-block-size: 2.75rem; }
+}
+
+/* In phone landscape use the same rails, but protect cell legibility and
+   fit both the topic and all six words alongside the square. */
+@media (orientation: landscape) and (min-width: 37rem) and (max-width: 51.99rem) and (max-height: 31rem) {
+  .tim-chu-game { --game-stage-compact: 51rem; --tim-chu-board: min(40vw, calc(100svh - 9rem)); }
+
+  .tim-chu-game .game-stage {
+    grid-template:
+      "identity play secondary" auto
+      "primary play guide" 1fr
+      / minmax(0, 1fr) minmax(0, var(--tim-chu-board)) minmax(0, 1fr);
+  }
+
+  .tim-chu-game .game-meta { display: none; }
+  .tim-chu-game .play-area { inline-size: 100%; }
+  .tim-chu-game .game-stage-stats.hud,
+  .tim-chu-words ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tim-chu-game .game-stage-stats .stat-chip:nth-child(3) { border-inline-start: 0; }
+}
+
+@media (orientation: landscape) and (max-height: 31rem) {
+  .tim-chu-page .tim-chu-game { --tim-chu-board: min(40vw, calc(100svh - 9rem)); }
+  .tim-chu-game .game-objective { display: none; }
+  .tim-chu-game .overlay-panel,
+  .tim-chu-game .game-overlay { gap: .375rem; padding: .5rem; }
+  .tim-chu-game .game-overlay .overlay-sub { font-size: .875rem; }
 }
 
 .tim-chu-cover {
