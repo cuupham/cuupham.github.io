@@ -55,7 +55,14 @@ function linkCategory(game, meta, category) {
     anchor.className = 'game-category-link';
     return anchor;
   };
-  meta.firstElementChild?.replaceWith(categoryLink());
+  const chip = meta.firstElementChild;
+  if (chip?.matches('a.game-category-link')) {
+    // Preserve the static element and its focus while reconciling registry data.
+    if (chip.getAttribute('href') !== href) chip.href = href;
+    if (chip.textContent !== category) chip.textContent = category;
+  } else {
+    chip?.replaceWith(categoryLink());
+  }
 
   // Each game's last crumb is the current page. Leave the other navigation
   // intact; only upgrade the category crumb that is plain text.
