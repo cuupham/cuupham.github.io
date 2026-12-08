@@ -15,8 +15,8 @@ export const CHUONG = {
       "“Kiểm lại hai đầu và quãng trống,” Sâm nói với người giữ cáng. Mọi người làm theo, chuyển cậu qua bằng người đã hẹn. Không ai bảo phải thắng nỗi sợ ngay hôm nay. Lưu nằm xuống chỗ kê, bàn tay trái ướt mà chẳng nắm một thứ gì.",
       "Thuyền đi hai chặng có nghỉ như đã thuận, chậm hơn chuyến khách khỏe muốn chọn. Người lái không nhận thêm hàng kín chỗ nằm dù có người trả cao hơn, vì phần ấy đã tính vào vé. Lưu nghe tiếng từ chối, thấy một giới hạn vẫn có thể được giữ sau khi mình không nhìn tới.",
       "Bao hồ sơ ở chỗ khô có người nhận theo kê, không chèn dưới chân. Lưu ngủ được một đoạn, tỉnh dậy hỏi đang ở đâu, nhận một cái tên bến bình thường thay vì tiếng quát trên nước.",
-      "“Chuyến đã sợ,” Lưu nói khi Miên tới sau buổi học. Cậu đã ở buồng thấp, được người phụ đặt nước trong tầm; cô không phải chạy tìm cáng hay xin ai bế người lên bậc. Cô bảo nghe được, ngồi một lúc rồi về chỗ học trước giờ đóng cổng.",
-      "“Mai em đáp,” Lưu nói, nhờ đặt mảnh giấy tập chữ của Nứa lên bàn. Cô bé gửi qua tuyến thường, chỉ hỏi có nhận được không và khoe đã đọc được thẻ cũ dài hơn. Cậu sẽ viết ít dòng có nghỉ, không hứa ngày về nhà.",
+      "“Chuyến đã sợ,” Lưu nói khi Miên tới sau buổi học chiều ngày thứ một trăm năm mươi chín. Thuyền đã tới Sậy, người nhận ca có mặt; cậu đã ở buồng thấp, được người phụ đặt nước trong tầm. Cô không phải chạy tìm cáng hay xin ai bế người lên bậc. Cô bảo nghe được, ngồi một lúc rồi về chỗ học trước giờ đóng cổng.",
+      "“Mai tôi đáp,” Lưu nói, nhờ đặt mảnh giấy tập chữ của Nứa lên bàn. Cô bé gửi qua tuyến thường, chỉ hỏi có nhận được không và khoe đã đọc được thẻ cũ dài hơn. Cậu sẽ viết ít dòng có nghỉ, không hứa ngày về nhà.",
       "Về gần nhà chưa phải về nhà, nhưng cậu đã tới một chỗ mà mọi người có thể sống tiếp khi mình chưa đi được. Lưu gọi người phụ ca chỉnh lại gối kê chân, nghe tiếng mõ chuyến khách ngoài xa rồi mới tắt đèn."
   ]
 };
