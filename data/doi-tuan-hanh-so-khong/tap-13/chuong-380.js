@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-13",
   "noiDung": [
     "Người bán dây hẹn người đặt hàng trong điều kiện phù hợp tại nơi đã nhận, tự giữ việc trao cuộn đỏ của mình. Người nhận chăm không ký thay phần mua bán, cũng không bắt anh kể lại đêm ở nhà giếng. Khi cuộn dây rời thùng, trong đó còn một khoảng trống nhỏ.",
-    "“Chỉ gửi lời đã nhận tin và hỗ trợ đúng phần thôi,” anh nhờ, không đồng ý dùng tên hay đồ hàng làm hình kể chuyện tuyến. Người tiếp giữ lựa chọn riêng trước khi quay về công việc đang nhận,",
+    "“Chỉ gửi lời đã nhận tin và hỗ trợ đúng phần thôi,” anh nhờ, không đồng ý dùng tên hay đồ hàng làm hình kể chuyện tuyến. Người tiếp giữ lựa chọn riêng trước khi quay về công việc đang nhận.",
     "Ở buổi đối chiếu, giờ chờ tại nhà giếng được đặt cạnh phân công, nhật trình cùng xác nhận bàn giao độc lập. Một dòng tổng vẫn kết ở giờ dự kiến đi tiếp hôm trước, bỏ mất phần đêm và thời gian giao sáng. Người kiểm giữ bản gốc, đối chiếu người thực làm với nguồn đã cấp trước phần kéo dài.",
     "“Khoảng từ chối không tính công; khoảng đã nhận không bỏ vì bánh xe không quay,” người kiểm nói. Từng sửa có lý do và người xác nhận, không viết lại thành một ngày chạy thông suốt.",
     "Đầu có quyền duyệt khoản đủ căn cứ tới hạn trong nguồn chăm chờ và phần hỗ trợ riêng. Người chăm đêm, người nhận sáng cùng các đầu nhận tiền xác nhận thực nhận phần của mình sau chuyển. Giờ duyệt giữ riêng giờ tiền tới, phần chưa đến hạn vẫn có người theo.",
