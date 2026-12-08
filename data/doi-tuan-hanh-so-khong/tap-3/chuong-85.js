@@ -15,7 +15,7 @@ export const CHUONG = {
     "Một tiếng va lớn dội từ phía ngoài sân. Dực quay mắt theo bản năng, tay vẫn giữ phần lực chưa xả. Rào không nghe tiếng va, nhưng cô thấy người ở khán đài dưới cùng đứng bật lên. Một mảng vải rơi khỏi giàn ở khoang bên, bóng của nó trượt qua hàng ghế đang xô lệch.",
     "“Nguy ngoài sân,” Rào ra dấu, giữ tay cao để Yên nhìn thấy. Yên nhận dấu rồi chuyển ngay tới trọng tài phụ. Cửa sổ của Số Không đóng khi đường nhìn đổi, dù cổng cuối vẫn ở ngay trước mặt. Dực dừng bước, không dùng phần xung còn lại để tự mở một lối chưa được xác nhận.",
     "Người trực đang chạy tới lối khoang. Một thanh giàn nghiêng chặn mép bậc gần nhóm khán giả, làm khoảng xuống hẹp lại. Yên nhìn lối bên mình sát nhất, rồi nhìn cờ trong tay. Cậu ra dấu tập trung cho Rào và Dực, chờ trọng tài xác nhận thủ tục rút trận cùng báo cứu hộ.",
-    "Dực chưa xả hết phần lực từ cú gậy đã nhận trong lượt thi. Cậu báo rõ điều ấy cho Yên, không giấu để giữ cơ hội gỡ. Rào vẫn giữ được góc nhìn qua rào, thấy người dưới bậc và vị trí người trực đang tới. Cô giơ dấu chờ, để không ai trong đội tự chạy vào đám đông.",
+    "Dực chưa xả hết phần lực từ cú gậy đã nhận trong lượt thi, đồng hồ cát vẫn còn cát ở bầu trên. Cậu báo ngay cho Yên và chỉ đồng hồ để Rào thấy mốc một phút đang chạy. Rào giơ dấu chờ, để không ai tự chạy vào đám đông.",
     "Trận đấu còn một cơ hội, nhưng ngoài cổng có người chưa tìm được đường xuống. Yên đứng yên với lá cờ chưa giao.",
     "Quyết định tiếp theo sẽ khép lại bán kết của Số Không, và cả ba đều biết điều ấy trước khi trọng tài giơ tay xác nhận."
   ]

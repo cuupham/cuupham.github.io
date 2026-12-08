@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-03",
   "noiDung": [
     "Dực gửi thư dài về dì Thoan, viết ngay ở đầu rằng đội thua bán kết và cả ba còn ở trọ Vọng Lộ nghỉ theo y tế. Cậu kể vai từng người trong cứu hộ, không viết đã thắng một thứ lớn hơn để dì khỏi phải biết mình buồn. Lá thư được niêm bằng tiền cước từ phần riêng còn lại.",
-    "Cậu đọc lại đoạn nói về cổ chân trước khi gấp thư. Phần hạn chế cũ vẫn còn, không có chấn thương mới nặng. Dực không hứa ngày về khi chưa có lịch đường, cũng không xin dì gửi thêm tiền. Cậu chỉ hỏi mẻ bánh sau góc cháy có bán được không và tay dì còn đau không.",
+    "Cậu đọc lại đoạn nói về cổ chân trước khi gấp thư. Phần hạn chế cũ vẫn còn, không có chấn thương mới nặng. Dực không hứa ngày về khi chưa có lịch đường, cũng không xin dì gửi thêm tiền. Cậu chỉ hỏi mẻ bánh sau góc cháy có bán được không và quầy bánh có phải nghỉ buổi nào không.",
     "“Thư của cậu niêm chưa?” Yên hỏi. Dực chỉ mép niêm và tiền cước đã trả từ phần riêng, rồi cất biên nhận vào túi thư.",
     "Yên viết cho em về việc đặt cờ xuống để nhận phân công cứu hộ. Cậu không hỏi em nghĩ anh có đáng làm đội trưởng không. Cánh tay em đã lành ở nhà, cuộc đời em không phải tòa xét mọi lần anh chạm người. Lá thư kể trận thua rõ ràng, không biến việc cứu người thành chiến thắng thay thế.",
     "“Anh vẫn đang học,” Yên viết ở cuối thư, rồi gấp lại trước khi thêm một lời hứa giải nhất cho mùa sau. Cậu cất thư vào bìa riêng, kiểm vai xây xát và thay băng theo giấy nghỉ. Việc làm đội trưởng tạm thời tiếp tục theo thỏa thuận của ba người, không cần em ở nhà phê chuẩn thêm lần nữa.",
