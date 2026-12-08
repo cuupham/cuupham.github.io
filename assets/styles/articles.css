@@ -40,7 +40,7 @@
   --chip-top: color-mix(in srgb, white 9%, var(--surface));
   --chip-face: var(--surface);
   padding: var(--chip-padding);
-  border-color: var(--chip-edge);
+  border-color: var(--chip-border, var(--control-line));
   border-radius: var(--radius-pill);
   background: var(--chip-face);
   background-image: linear-gradient(var(--chip-top), var(--chip-face));
@@ -52,6 +52,7 @@
 .article-library-filters button:focus-visible { outline-offset: -3px; }
 .article-library-filters button[aria-pressed="true"] {
   --chip-edge: var(--accent);
+  --chip-border: var(--accent);
   --chip-top: color-mix(in srgb, var(--accent) 8%, var(--surface));
   --chip-face: color-mix(in srgb, var(--accent) 15%, var(--surface));
   color: var(--accent);
