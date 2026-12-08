@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/go-trong.css">
-  <script type="module" src="/src/pages/go-trong.js"></script>
+  <link rel="stylesheet" href="/assets/styles/go-trong.css?v=ef47adc68d27">
+  <script type="module" src="/src/pages/go-trong.js?v=3d5eba466acc"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page drum-page" data-reveal>
     <section class="game go-trong-game" aria-labelledby="game-title" data-game-id="go-trong" data-game-layout="wide" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -79,82 +79,87 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud go-trong-hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Lượt nhịp</span><output id="round" aria-live="off">1/10</output></p>
-        <p class="stat-chip"><span>Số nốt đúng</span><output id="hits" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-      </div>
-      <div class="play-area go-trong-area" id="play-area" data-phase="ready">
-        <div class="go-trong-board" id="drum-board" role="group" aria-label="Bốn làn gõ trống" aria-describedby="game-hint" inert>
-          <button class="go-trong-lane" type="button" aria-label="Làn D" aria-keyshortcuts="D">
-            <span class="go-trong-track" aria-hidden="true"></span>
-            <kbd>D</kbd>
-            <span class="go-trong-feedback" aria-hidden="true"></span>
-          </button>
-          <button class="go-trong-lane" type="button" aria-label="Làn F" aria-keyshortcuts="F">
-            <span class="go-trong-track" aria-hidden="true"></span>
-            <kbd>F</kbd>
-            <span class="go-trong-feedback" aria-hidden="true"></span>
-          </button>
-          <button class="go-trong-lane" type="button" aria-label="Làn J" aria-keyshortcuts="J">
-            <span class="go-trong-track" aria-hidden="true"></span>
-            <kbd>J</kbd>
-            <span class="go-trong-feedback" aria-hidden="true"></span>
-          </button>
-          <button class="go-trong-lane" type="button" aria-label="Làn K" aria-keyshortcuts="K">
-            <span class="go-trong-track" aria-hidden="true"></span>
-            <kbd>K</kbd>
-            <span class="go-trong-feedback" aria-hidden="true"></span>
-          </button>
+      <div class="drum-deck">
+        <div role="group" class="hud go-trong-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Lượt</span><output id="round" aria-live="off">1/10</output></p>
+          <p class="stat-chip"><span>Nốt đúng</span><output id="hits" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
         </div>
-        <p class="go-trong-count-in" id="drum-count-in" role="status" hidden></p>
-        <div class="go-trong-pause" id="drum-paused" role="group" aria-label="Ván tạm dừng" hidden>
-          <div class="overlay-panel">
-            <strong>Đang tạm dừng</strong>
-            <button id="drum-resume" class="button" type="button">Tiếp tục</button>
+        <div class="play-area go-trong-area" id="play-area" data-phase="ready">
+          <div class="go-trong-board" id="drum-board" role="group" aria-label="Bốn làn gõ trống" aria-describedby="game-hint" inert>
+            <button class="go-trong-lane" type="button" aria-label="Làn D" aria-keyshortcuts="D">
+              <span class="go-trong-track" aria-hidden="true"></span>
+              <kbd>D</kbd>
+              <span class="go-trong-feedback" aria-hidden="true"></span>
+            </button>
+            <button class="go-trong-lane" type="button" aria-label="Làn F" aria-keyshortcuts="F">
+              <span class="go-trong-track" aria-hidden="true"></span>
+              <kbd>F</kbd>
+              <span class="go-trong-feedback" aria-hidden="true"></span>
+            </button>
+            <button class="go-trong-lane" type="button" aria-label="Làn J" aria-keyshortcuts="J">
+              <span class="go-trong-track" aria-hidden="true"></span>
+              <kbd>J</kbd>
+              <span class="go-trong-feedback" aria-hidden="true"></span>
+            </button>
+            <button class="go-trong-lane" type="button" aria-label="Làn K" aria-keyshortcuts="K">
+              <span class="go-trong-track" aria-hidden="true"></span>
+              <kbd>K</kbd>
+              <span class="go-trong-feedback" aria-hidden="true"></span>
+            </button>
           </div>
-        </div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status">Sẵn sàng gõ trống?</p>
-            <p class="overlay-sub" id="game-summary">Gõ làn tương ứng khi nốt chạm vạch ở cuối làn. Cả hai chế độ đều có đếm vào 3 nhịp.</p>
-            <div class="go-trong-modes">
-              <div class="go-trong-mode">
-                <button class="button" id="start" type="button" aria-describedby="drum-classic-rules" data-game-cta>Bắt đầu</button>
-                <small id="drum-classic-rules">Thử thách · 10 lượt tăng tốc, có kỷ lục.</small>
-              </div>
-              <div class="go-trong-mode">
-                <label for="drum-tempo">Tốc độ luyện</label>
-                <select class="site-select" id="drum-tempo">
-                  <option value="slow">Chậm</option>
-                  <option value="very-slow">Rất chậm</option>
-                </select>
-                <button class="button" id="drum-practice" type="button" aria-describedby="drum-practice-rules">Luyện chậm</button>
-                <small id="drum-practice-rules">3 lượt giữ nguyên tốc độ, không ghi kỷ lục.</small>
-              </div>
-            </div>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+          <p class="go-trong-count-in" id="drum-count-in" role="status" hidden></p>
+          <div class="go-trong-pause" id="drum-paused" role="group" aria-label="Ván tạm dừng" hidden>
+            <div class="overlay-panel">
+              <strong>Đang tạm dừng</strong>
+              <button id="drum-resume" class="button" type="button">Tiếp tục</button>
             </div>
           </div>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <p id="game-status">Gõ đúng nhịp</p>
+              <p class="overlay-sub" id="game-summary">Gõ khi tâm nốt chạm vạch trắng.</p>
+              <div class="go-trong-modes">
+                <div class="go-trong-mode">
+                  <button class="button" id="start" type="button" aria-describedby="drum-classic-rules" data-game-cta>Bắt đầu</button>
+                  <small id="drum-classic-rules">10 lượt tăng tốc · Có kỷ lục.</small>
+                </div>
+                <div class="go-trong-mode">
+                  <div class="drum-practice-controls">
+                    <label>Tốc độ luyện
+                      <select class="site-select" id="drum-tempo">
+                        <option value="slow">Chậm</option>
+                        <option value="very-slow">Rất chậm</option>
+                      </select>
+                    </label>
+                    <button class="button" id="drum-practice" type="button" aria-describedby="drum-practice-rules">Luyện chậm</button>
+                  </div>
+                  <small id="drum-practice-rules">3 lượt · Không ghi kỷ lục.</small>
+                </div>
+              </div>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button id="drum-restart" type="button">Chơi lại</button>
-        <button id="drum-pause" type="button" disabled>Tạm dừng</button>
-        <button id="drum-sound" type="button" aria-pressed="true">Âm thanh</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+          <button id="drum-pause" type="button" disabled>Tạm dừng</button>
+          <button id="drum-restart" type="button">Chơi lại</button>
+          <button id="drum-sound" type="button" aria-pressed="true">Âm thanh</button>
+          <a class="game-toolbar-library" href="/games/">Thư viện</a>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        </div>
+        <p id="round-status" role="status">Đang chờ bắt đầu.</p>
       </div>
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Mục tiêu:</strong> Gõ đúng làn khi tâm nốt chạm vạch trắng.</span>
         <span class="game-control-line"><strong>Điều khiển:</strong> Khi đang ở bàn chơi, nhấn D, F, J hoặc K. Cũng có thể bấm hoặc chạm thẳng vào làn.</span>
         <span class="game-hint-detail"><strong>Tính điểm:</strong> Đúng nhịp +10; hơi sớm hoặc trễ +5; ngoài nhịp, sai làn hoặc bỏ lỡ +0. Luyện chậm không ghi kỷ lục. Ván tự dừng khi chuyển thẻ trình duyệt.</span>
       </p>
-      <p id="round-status" role="status">Đang chờ bắt đầu.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
