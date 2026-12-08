@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Bà đang lấy đồng lẻ trong hộp thì máy reo. Người đứng mua còn đợi tiền thừa. Bà trả đủ, xếp hai tờ giấy mềm cho ngay mép gáy rồi mới nghe máy; người mua nhìn theo bàn tay bà, nhưng bà không để cuộc gọi chen vào phần tiền thừa còn chưa khép. Từ đầu dây An Bờ, người ở bàn hỏi bà có một lúc để nói về tiền đi xem lại.",
     "“Tôi có lúc này,” bà nói. “Hỏi giờ khám thì để tôi nói với người bên huyện.”",
-    "“Phần bà từng cho dùng là chặng đường về bà tự trả và giờ bán mất đi,” chị ở bàn đọc. Họ đem Họ đem việc ấy vào buổi hỏi cách trả chi; hôm nay chị muốn biết bà sẽ cần biết điều gì trước, nếu sau này có lần đi được trả một phần đường.",
+    "“Phần bà từng cho dùng là chặng đường về bà tự trả và giờ bán mất đi,” chị ở bàn đọc. Họ đem chính việc ấy vào buổi hỏi cách trả chi; hôm nay chị muốn biết bà sẽ cần biết điều gì trước, nếu sau này có lần đi được trả một phần đường.",
     "Bà nhìn ra dưới tấm bạt. Nước đọng ở chỗ dây trùng, sắp chảy vào rá để ngoài. Bà đưa tay đẩy cán chổi cho nước trút xuống mép đất rồi mới trả lời: bà cần biết lúc nào nhận và nhận ở đâu, vì đi sang cửa khác có thể làm lỡ chuyến về.",
     "“Nếu tôi trả tiền trước, tới lúc ngồi chờ xe họ mới bảo thiếu giấy thì tôi hỏi ai?” bà hỏi.",
     "Đầu dây im một lúc. Chị ở bàn có thể nhận câu hỏi rồi chuyển cho người giữ khoản.",
