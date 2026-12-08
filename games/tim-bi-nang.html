@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/tim-bi-nang.css">
-  <script type="module" src="/src/pages/tim-bi-nang.js"></script>
+  <link rel="stylesheet" href="/assets/styles/tim-bi-nang.css?v=f597e87f62f8">
+  <script type="module" src="/src/pages/tim-bi-nang.js?v=2ac796d40cfe"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -110,6 +110,7 @@
               <button class="tim-bi-nang-ball" type="button" aria-label="Bi 8" aria-pressed="false">8</button>
               <button class="tim-bi-nang-ball" type="button" aria-label="Bi 9" aria-pressed="false">9</button>
           </div>
+          <p class="tim-bi-nang-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
           <div class="game-actions">
             <button class="button" id="weigh" type="button">Cân</button>
             <button class="button button--secondary" id="reset-selection" type="button">Đặt lại lựa chọn</button>
@@ -123,7 +124,7 @@
             <p id="game-status">Bạn tìm được viên bi nặng?</p>
             <p class="overlay-sub" id="game-summary">Tìm đúng sau một lần cân được 300 điểm, sau hai lần được 200 điểm.</p>
             <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
-            <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden data-game-cta>Chơi lại</button>
+            <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
             <p class="game-end-record" hidden></p>
             <div class="game-end-links" hidden>
               <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
@@ -140,9 +141,8 @@
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Bàn phím / chuột</strong> Chọn đĩa rồi bấm vào bi. Khi chọn bi, dùng phím 1–9 để chọn, Enter để cân, phím cách để trả lời.</span>
         <span class="game-control-line"><strong>Cảm ứng</strong> Chọn đĩa rồi chạm vào bi để đặt lên cân.</span>
-        <span class="game-hint-detail">Hai đĩa cần cùng số bi và bạn được cân tối đa hai lần. Sau khi cân, bấm Trả lời, chọn bi nặng rồi bấm Trả lời lần nữa.</span>
+        <span class="game-hint-detail">Hai đĩa cần cùng số bi. Cân tối đa hai cặp nhóm khác nhau; đổi đĩa không tính lần mới. Bấm Trả lời, chọn bi nặng rồi bấm lần nữa.</span>
       </p>
-      <p class="tim-bi-nang-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
