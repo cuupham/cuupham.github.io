@@ -1,26 +1,14 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { THEMES } from '../features/tim-chu/word-bank.js';
+import { makePuzzle, SIZE, STAGES } from '../features/tim-chu/puzzle.js';
+import { BEST_TIM_CHU_KEY, LEGACY_TIM_CHU_KEY } from '../features/tim-chu/records.js';
 
 initThemeToggle();
 initReveal();
 
-const SIZE = 8;
-const ROUND_SECONDS = 300;
 const WORD_POINTS = 100;
-const STORAGE_KEY = 'tobirift:tim-chu:best';
-const ALPHABET = 'AĂÂBCDĐEÊGHIKLMNOÔƠPQRSTUƯVXY';
-const THEMES = [
-  { name: 'Đồ ăn', words: ['Bánh mì', 'Bún bò', 'Phở', 'Cháo', 'Xôi', 'Bánh cuốn'] },
-  { name: 'Con vật', words: ['Con mèo', 'Cá chép', 'Con voi', 'Chim sẻ', 'Con thỏ', 'Gấu trúc'] },
-  { name: 'Quê hương', words: ['Bến đò', 'Lũy tre', 'Đồng lúa', 'Mái nhà', 'Đình làng', 'Giếng'] },
-  { name: 'Trái cây', words: ['Xoài', 'Mận', 'Chôm chôm', 'Đu đủ', 'Dưa hấu', 'Sầu riêng'] },
-  { name: 'Thiên nhiên', words: ['Mây', 'Núi', 'Sóng', 'Gió', 'Rừng', 'Nắng'] },
-];
-const WORD_COUNT = THEMES[0].words.length;
-const AXES = [
-  [[0, 1]], [[1, 0]], [[1, 1], [1, -1]],
-  [[0, 1]], [[1, 0]], [[1, 1], [1, -1]],
-];
+const HINT_SECONDS = 15;
 const ARROWS = {
   ArrowUp: [-1, 0],
   ArrowDown: [1, 0],
@@ -41,6 +29,9 @@ const scoreOutput = document.querySelector('#score');
 const foundOutput = document.querySelector('#words-found');
 const timeOutput = document.querySelector('#time-left');
 const bestOutput = document.querySelector('#best-score');
+const roundOutput = document.querySelector('#round');
+const hintButton = document.querySelector('#show-hint');
+const legacyRecord = document.querySelector('#legacy-record');
 
 let theme;
 let letters = [];
@@ -50,6 +41,11 @@ let focusedCell = 0;
 let score = 0;
 let found = 0;
 let best = loadBest();
+let stageIndex = 0;
+let runThemes = [];
+let awaitingNext = false;
+let hintUsed = false;
+let hintedWord;
 let deadline = 0;
 let timer;
 let anchor;
@@ -57,10 +53,16 @@ let pointer;
 let audio;
 
 bestOutput.value = best;
+renderScore();
+renderTime(STAGES[0].seconds);
+hintButton.textContent = `Gợi ý (−${HINT_SECONDS} giây)`;
+const legacyBest = loadBest(LEGACY_TIM_CHU_KEY);
+legacyRecord.hidden = legacyBest === 0;
+legacyRecord.textContent = `Kỷ lục bản một màn: ${legacyBest} điểm (giữ riêng).`;
 
-function loadBest() {
+function loadBest(key = BEST_TIM_CHU_KEY) {
   try {
-    const saved = Number(localStorage.getItem(STORAGE_KEY));
+    const saved = Number(localStorage.getItem(key));
     if (Number.isSafeInteger(saved) && saved >= 0) return saved;
   } catch {}
   return 0;
@@ -71,7 +73,7 @@ function updateBest() {
   if (score > best) {
     best = score;
     try {
-      localStorage.setItem(STORAGE_KEY, String(best));
+      localStorage.setItem(BEST_TIM_CHU_KEY, String(best));
     } catch {}
   }
   bestOutput.value = best;
@@ -87,55 +89,6 @@ function isInside(row, col) {
 
 function makePath(row, col, dr, dc, length) {
   return Array.from({ length }, (_, offset) => (row + dr * offset) * SIZE + col + dc * offset);
-}
-
-function placeWord(board, word, directions) {
-  const paths = [];
-  const last = word.length - 1;
-  for (const [dr, dc] of directions) {
-    for (let row = 0; row < SIZE; row += 1) {
-      for (let col = 0; col < SIZE; col += 1) {
-        if (!isInside(row + last * dr, col + last * dc)) continue;
-        const path = makePath(row, col, dr, dc, word.length);
-        if (path.every(index => !board[index])) paths.push(path);
-      }
-    }
-  }
-  if (!paths.length) return false;
-  writeWord(board, randomItem(paths), word);
-  return true;
-}
-
-function writeWord(board, path, word) {
-  const direction = Math.random() < 0.5 ? path : [...path].reverse();
-  direction.forEach((index, offset) => { board[index] = word[offset]; });
-}
-
-function makeBoard(entries) {
-  const byLength = [...entries].sort((a, b) => b.key.length - a.key.length);
-  const board = Array(SIZE * SIZE).fill('');
-  for (let attempt = 0; attempt < 16; attempt += 1) {
-    board.fill('');
-    if (byLength.every(({ key }, index) => placeWord(board, key, AXES[index]))) {
-      return fillBoard(board, entries);
-    }
-  }
-
-  // Lưới dự phòng dùng các đường thẳng rời nhau cho đủ ba hướng.
-  board.fill('');
-  const paths = [
-    [7, 0, 0, 1], [6, 0, 0, 1], [0, 0, 1, 0],
-    [0, 1, 1, 0], [0, 2, 1, 1], [0, 7, 1, -1],
-  ];
-  byLength.forEach(({ key }, index) => {
-    writeWord(board, makePath(...paths[index], key.length), key);
-  });
-  return fillBoard(board, entries);
-}
-
-function fillBoard(board, entries) {
-  const filler = ALPHABET + entries.map(({ key }) => key).join('');
-  return board.map(letter => letter || randomItem(filler));
 }
 
 function renderBoard() {
@@ -202,54 +155,93 @@ function renderTime(seconds) {
 
 function renderScore() {
   scoreOutput.value = score;
-  foundOutput.value = `${found}/${WORD_COUNT}`;
+  foundOutput.value = `${found}/${STAGES[stageIndex].wordCount}`;
+  roundOutput.value = `${stageIndex + 1}/${STAGES.length}`;
+}
+
+function updateHint(seconds) {
+  hintButton.disabled = grid.inert || hintUsed || seconds <= HINT_SECONDS;
+  hintButton.textContent = hintUsed ? 'Đã dùng gợi ý' : `Gợi ý (−${HINT_SECONDS} giây)`;
 }
 
 function checkTime() {
   const seconds = Math.max(0, Math.ceil((deadline - performance.now()) / 1000));
   renderTime(seconds);
+  updateHint(seconds);
   if (seconds === 0) endGame(false);
   return seconds;
 }
 
 function startGame() {
+  const available = [...THEMES];
+  const first = randomItem(available.filter(candidate => candidate !== runThemes[0]));
+  available.splice(available.indexOf(first), 1);
+  runThemes = [first];
+  while (runThemes.length < STAGES.length) {
+    runThemes.push(available.splice(Math.floor(Math.random() * available.length), 1)[0]);
+  }
+  stageIndex = 0;
+  score = 0;
+  hintUsed = false;
+  openAudio();
+  startStage();
+}
+
+function startStage() {
   clearInterval(timer);
   clearSelection();
-  openAudio();
-  theme = randomItem(THEMES.filter(candidate => candidate !== theme));
-  words = theme.words.map(label => ({
-    label,
-    key: label.toLocaleUpperCase('vi').replaceAll(' ', ''),
-    found: false,
-  }));
-  letters = makeBoard(words);
-  score = 0;
+  awaitingNext = false;
+  hintedWord = undefined;
+  const seconds = STAGES[stageIndex].seconds;
+  const puzzle = makePuzzle(stageIndex, runThemes[stageIndex]);
+  theme = runThemes[stageIndex];
+  words = puzzle.words.map(word => ({ ...word, found: false }));
+  letters = puzzle.letters;
   found = 0;
   renderBoard();
   renderWords();
   renderScore();
-  renderTime(ROUND_SECONDS);
+  renderTime(seconds);
   updateBest();
   result.textContent = 'Đang chơi';
+  overlay.dataset.gameState = 'playing';
   overlay.hidden = true;
   grid.inert = false;
   restartButton.hidden = false;
   focusCell(0);
-  deadline = performance.now() + ROUND_SECONDS * 1000;
+  updateHint(seconds);
+  deadline = performance.now() + seconds * 1000;
   timer = setInterval(checkTime, 100);
+}
+
+function showHint() {
+  if (grid.inert || hintUsed || checkTime() <= HINT_SECONDS) return;
+  hintedWord = words.find(word => !word.found);
+  if (!hintedWord) return;
+  hintUsed = true;
+  deadline -= HINT_SECONDS * 1000;
+  const start = hintedWord.path[0];
+  cells[start].classList.add('is-hinted');
+  hintedWord.entry.classList.add('is-hinted');
+  result.textContent = `“${hintedWord.label}” bắt đầu ở hàng ${Math.floor(start / SIZE) + 1}, cột ${start % SIZE + 1}. Trừ ${HINT_SECONDS} giây.`;
+  checkTime();
+  focusCell(start);
 }
 
 function endGame(won, bonus = 0) {
   clearInterval(timer);
   clearSelection();
   grid.inert = true;
-  restartButton.hidden = true;
+  updateHint(0);
+  awaitingNext = won && stageIndex + 1 < STAGES.length;
+  restartButton.hidden = !awaitingNext;
   result.textContent = '';
-  status.textContent = won ? 'Bạn thắng!' : 'Hết giờ!';
+  status.textContent = awaitingNext ? `Xong màn ${stageIndex + 1}!` : won ? 'Hoàn thành cả ba màn!' : 'Hết giờ!';
   summary.textContent = won
-    ? `Bạn tìm đủ ${WORD_COUNT} từ và ghi ${score} điểm, gồm ${bonus} điểm thưởng thời gian.`
-    : `Bạn tìm được ${found}/${WORD_COUNT} từ và ghi ${score} điểm.`;
-  startButton.textContent = 'Chơi lại';
+    ? `${score} điểm · Màn này thưởng ${bonus} điểm thời gian.`
+    : `Dừng ở màn ${stageIndex + 1}/${STAGES.length} · ${score} điểm.`;
+  overlay.dataset.gameState = awaitingNext ? 'between' : 'result';
+  startButton.textContent = awaitingNext ? 'Sang màn tiếp' : 'Chơi lại';
   overlay.hidden = false;
   startButton.focus({ preventScroll: true });
   beep(won ? 660 : 310, 0.1);
@@ -297,12 +289,17 @@ function submitPath(from, to) {
     return;
   }
 
+  if (word === hintedWord) {
+    cells[word.path[0]].classList.remove('is-hinted');
+    word.entry.classList.remove('is-hinted');
+    hintedWord = undefined;
+  }
   word.found = true;
   word.entry.classList.add('is-found');
   word.entry.setAttribute('aria-label', `${word.label}, đã tìm`);
   path.forEach(index => cells[index].classList.add('is-found'));
   found += 1;
-  const won = found === WORD_COUNT;
+  const won = found === STAGES[stageIndex].wordCount;
   score += WORD_POINTS + (won ? timeLeft : 0);
   updateBest();
   renderScore();
@@ -403,5 +400,13 @@ grid.addEventListener('keydown', event => {
   if (anchor !== undefined) preview(pathBetween(anchor, index));
 });
 
-startButton.addEventListener('click', startGame);
+startButton.addEventListener('click', () => {
+  if (!awaitingNext) {
+    startGame();
+  } else {
+    stageIndex += 1;
+    startStage();
+  }
+});
+hintButton.addEventListener('click', showHint);
 restartButton.addEventListener('click', startGame);
