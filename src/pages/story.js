@@ -1,10 +1,11 @@
+import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { STORY_HEADER_SIZES, taoMinhHoa } from '../features/novel/artwork.js';
 import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoBiaTruyen } from '../features/cover/cover.js';
 import { genreToneClass } from '../features/catalog/genre-tone.js';
-import { getResume, clearProgress, isChapterRead } from '../features/novel/progress.js';
+import { getResume, clearProgress, getReadChapters, maChuong } from '../features/novel/progress.js';
 import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlNhanVat, urlDocChuong, storySearchParams, nhanTap, nhanChuong } from '../features/novel/story-data.js';
 
 initThemeToggle();
@@ -30,6 +31,7 @@ if (!story) {
   notFoundEl.hidden = false;
   document.title = 'Không tìm thấy truyện — Tobirift';
 } else {
+  restoreLibraryReturn(contentEl.querySelector('.back-link[href="/truyen/"]'));
   if (story.anhDauTrang) {
     const header = taoMinhHoa(story.anhDauTrang, { visible: true, lcp: true, sizes: STORY_HEADER_SIZES });
     document.querySelector('#story-content').prepend(header);
@@ -87,6 +89,7 @@ if (!story) {
   // Danh sách tập từ info.js (chỉ tập có thật trong data).
   const thongTinTruyen = await loadStoryInfo(story.id);
   const cacTap = layCacTap(thongTinTruyen);
+  const readChapters = new Set(getReadChapters(story.id));
   const tapDau = cacTap.find((tap) => tap.cacChuong.length > 0);
   const docDau = document.querySelector('#link-doc-dau');
   if (tapDau) {
@@ -164,7 +167,7 @@ if (!story) {
       title.textContent = chuong.tieuDe;
       link.append(number, title);
       chuongLi.append(link);
-      if (isChapterRead(story.id, tap.id, chuong.id)) {
+      if (readChapters.has(maChuong(tap.id, chuong.id))) {
         const mark = document.createElement('span');
         mark.className = 'da-doc';
         mark.textContent = '✓ Đã đọc';
