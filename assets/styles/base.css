@@ -507,15 +507,28 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
   text-wrap: balance;
 }
 
-/* Retain the native select semantics, including forms, focus and keyboard.
-   Browsers without a styleable picker keep the native menu. */
+/* Shared single-choice dropdown. Pages provide the label, options and layout.
+   Keep the native select semantics, including forms, focus and keyboard. */
+select.site-select {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  min-block-size: var(--touch);
+  padding: var(--space-1) .75rem;
+  border: var(--border-width) solid var(--control-line);
+  border-radius: var(--story-button-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* Browsers without a styleable picker keep the native menu. */
 @supports (appearance: base-select) and selector(select::picker(select)) {
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort),
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort)::picker(select) {
+  select.site-select,
+  select.site-select::picker(select) {
     appearance: base-select;
   }
 
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort)::picker(select) {
+  select.site-select::picker(select) {
     margin-block-start: .375rem;
     max-inline-size: calc(100dvw - 2rem);
     max-block-size: min(22rem, 55dvh);
@@ -529,26 +542,26 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
     overscroll-behavior: contain;
   }
 
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort)::picker-icon {
+  select.site-select::picker-icon {
     flex-shrink: 0;
     color: var(--muted);
   }
 
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option {
+  select.site-select option {
     min-height: var(--touch);
     padding: .5rem .625rem;
     border-radius: var(--control-radius);
     white-space: normal;
   }
 
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option:checked {
+  select.site-select option:checked {
     background: var(--accent-soft);
     color: var(--accent);
     font-weight: 700;
   }
 
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option:hover,
-  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option:focus-visible {
+  select.site-select option:hover,
+  select.site-select option:focus-visible {
     outline: 2px solid var(--focus);
     outline-offset: -2px;
   }

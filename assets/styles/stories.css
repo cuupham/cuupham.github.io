@@ -26,8 +26,7 @@
   font-size: var(--font-sm);
   font-weight: 600;
 }
-.filters input,
-.filters select {
+.filters input {
   min-height: var(--touch);
   padding: var(--space-1) var(--space-3);
   min-width: 0;
@@ -40,7 +39,7 @@
 @media (max-width: 47.99rem) {
   .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-1); }
   .filters .search-field { grid-column: 1 / -1; }
-  .filters select { width: 100%; padding-inline: .5rem; }
+  .filters .site-select { inline-size: 100%; }
 }
 @media (max-width: 22rem) {
   .filters { grid-template-columns: minmax(0, 1fr); }
