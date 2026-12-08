@@ -10,6 +10,7 @@ const BUCKET_HALF_WIDTH = .09;
 const BUCKET_SPEED = .95;
 
 const playArea = document.querySelector('#play-area');
+const livePanels = [playArea, ...document.querySelectorAll('.hung-mua-hud')];
 const field = document.querySelector('#field');
 const dropLayer = document.querySelector('#drops');
 const bucket = document.querySelector('#bucket');
@@ -126,7 +127,8 @@ function finishGame() {
 }
 
 function tick(now) {
-  const frameTime = Math.min(now, deadline);
+  // The first animation timestamp can predate the click that started the run.
+  const frameTime = Math.min(Math.max(now, previousFrame), deadline);
   const direction = Number(heldKeys.has('ArrowRight')) - Number(heldKeys.has('ArrowLeft'));
   if (direction) {
     const elapsed = Math.min(frameTime - previousFrame, 50) / 1000;
@@ -163,6 +165,17 @@ function tick(now) {
   requestAnimationFrame(tick);
 }
 
+function restorePlayView() {
+  if (!window.scrollY || document.fullscreenElement) return;
+  const headerBottom = document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+  const needsReset = livePanels.some(panel => {
+    const { top, bottom } = panel.getBoundingClientRect();
+    return top < headerBottom || bottom > window.innerHeight;
+  });
+  // A partially scrolled Start must not run the timer with the controls offscreen.
+  if (needsReset) window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
 function startGame() {
   unlockAudio();
   score = 0;
@@ -182,6 +195,7 @@ function startGame() {
   status.textContent = 'Đang chơi';
   summary.textContent = '';
   button.hidden = true;
+  restorePlayView();
   field.focus({ preventScroll: true });
   requestAnimationFrame(tick);
 }
