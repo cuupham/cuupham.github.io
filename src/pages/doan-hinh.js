@@ -94,6 +94,9 @@ const pictures = [
   ]],
 ];
 
+const game = document.querySelector('.doan-hinh-game');
+const deck = game.querySelector('.doan-hinh-deck');
+const siteHeader = document.querySelector('.site-header');
 const board = document.querySelector('#board');
 const canvas = document.querySelector('#picture');
 const ctx = canvas.getContext('2d');
@@ -107,10 +110,12 @@ const seconds = document.querySelector('#seconds');
 const overlay = document.querySelector('#game-overlay');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
+const finishAnswer = document.querySelector('#finish-answer');
 const feedback = document.querySelector('#round-status');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
-const answerButtons = [...document.querySelectorAll('.doan-hinh-answers button')];
+const answerGroup = document.querySelector('.doan-hinh-answers');
+const answerButtons = [...answerGroup.querySelectorAll('button')];
 
 let best = loadBest();
 let score = 0;
@@ -217,13 +222,34 @@ function updateTimer(milliseconds) {
   seconds.textContent = `${wholeSeconds} giây`;
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const options = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(options);
+  else window.scrollBy(options);
+}
+
 function finish() {
+  const revealResult = board.contains(document.activeElement);
   board.dataset.phase = 'ended';
-  overlay.hidden = false;
+  answerGroup.inert = true;
   restartButton.hidden = false;
   status.textContent = lives === 0 ? 'Đã hết lượt sai!' : 'Kết thúc ván!';
-  summary.textContent = `Tổng điểm: ${score} · Câu đúng: ${correct}/${QUESTION_COUNT} · Kỷ lục: ${best} điểm.`;
-  restartButton.focus();
+  finishAnswer.textContent = feedback.textContent;
+  finishAnswer.hidden = false;
+  summary.textContent = `Điểm ${score} · Đúng ${correct}/${QUESTION_COUNT} · Kỷ lục ${best}`;
+  overlay.dataset.gameState = 'result';
+  overlay.hidden = false;
+  if (revealResult) {
+    restartButton.focus({ preventScroll: true });
+    showPlayDeck();
+  }
 }
 
 function resolveAnswer(choice, now) {
@@ -236,8 +262,7 @@ function resolveAnswer(choice, now) {
   cancelAnimationFrame(frameId);
   updateTimer(ROUND_TIME - elapsed);
   drawPicture(TILE_COUNT);
-  if (answerButtons.includes(document.activeElement)) board.focus({ preventScroll: true });
-  answerButtons.forEach(button => { button.disabled = true; });
+  answerButtons.forEach(button => button.setAttribute('aria-disabled', 'true'));
   answerButtons[correctIndex].dataset.result = 'correct';
 
   if (timedOut) {
@@ -274,7 +299,7 @@ function frame(now) {
   frameId = requestAnimationFrame(frame);
 }
 
-function nextQuestion() {
+function nextQuestion(initial = false) {
   currentQuestion = questions[questionIndex];
   questionIndex += 1;
   const [label] = currentQuestion;
@@ -286,18 +311,23 @@ function nextQuestion() {
   answerButtons.forEach((button, index) => {
     button.lastElementChild.textContent = answers[index];
     delete button.dataset.result;
-    button.disabled = false;
+    button.removeAttribute('aria-disabled');
   });
   feedback.textContent = 'Chọn một đáp án.';
   board.dataset.phase = 'playing';
   updateHud();
   updateTimer(ROUND_TIME);
   drawPicture(2);
+  if (initial) {
+    board.focus({ preventScroll: true });
+    showPlayDeck();
+  }
   roundStart = performance.now();
   frameId = requestAnimationFrame(frame);
 }
 
 function start() {
+  if (board.dataset.phase === 'playing' || board.dataset.phase === 'feedback') return;
   openAudio();
   best = Math.max(best, loadBest());
   score = correct = questionIndex = 0;
@@ -306,8 +336,8 @@ function start() {
   startButton.hidden = true;
   restartButton.hidden = true;
   overlay.hidden = true;
-  nextQuestion();
-  board.focus({ preventScroll: true });
+  answerGroup.inert = false;
+  nextQuestion(true);
 }
 
 startButton.addEventListener('click', start);
@@ -315,11 +345,22 @@ restartButton.addEventListener('click', start);
 answerButtons.forEach((button, index) => {
   button.addEventListener('click', () => resolveAnswer(index, performance.now()));
 });
-document.addEventListener('keydown', event => {
+board.addEventListener('keydown', event => {
   if (board.dataset.phase !== 'playing' || event.altKey || event.ctrlKey || event.metaKey ||
       event.repeat || !['1', '2', '3', '4'].includes(event.key)) return;
   event.preventDefault();
   resolveAnswer(Number(event.key) - 1, performance.now());
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  const changed = fullscreen !== wasFullscreen;
+  wasFullscreen = fullscreen;
+  if (!changed) return;
+  requestAnimationFrame(() => {
+    if (fullscreen || deck.contains(document.activeElement)) showPlayDeck();
+  });
 });
 
 updateHud();
