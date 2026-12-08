@@ -10,7 +10,7 @@ export const CHUONG = {
     "Thư Kha gửi từ bến nhận qua người có tên xác nhận, không báo địa chỉ ở ra bảng công khai. Anh đã gửi bản xin có người đại diện, nhận việc tự rời khi chưa được thuận. Người đại diện có thể đòi xem lại yêu cầu, không làm quá khứ thành được phép.",
     "“Cậu có cần tôi trở lại ngay không?” Kha hỏi trong thư. Lưu muốn nói có, rồi nhận quay lại theo ý mình không bảo đảm bạn được đối công bằng hơn. Cậu chỉ nhờ gửi đúng bản đã nhận và đừng kể mình đứng một mình giữ nổi cầu.",
     "Rạng mất khoản thuê chiếc đò bị niêm cho tới lúc đối hoàn, đò riêng phải nghỉ một ca vì chuyến đưa Kha. Anh nhận được tiền chuyến theo giá đã thuận, không trả lại để tỏ nghĩa khí rồi thiếu tiền dây.",
-    "“Anh có đưa tên tôi vào lời cam kết mới không?” Sa hỏi khi nghe chuyện.",
+    "“Em có đưa tên chị vào lời cam kết mới không?” Sa hỏi khi nghe chuyện.",
     "“Không,” Rạng bảo. Bà nhận, vẫn nói không nhận giấu người ở nhà mình. Con bà cần một mái không có người gõ cửa giữa đêm. Anh thấy đau ở câu từ chối, nhưng không xin bà chứng minh lòng biết ơn thêm lần nữa.",
     "Miên đã đổi sang chuyến đi chậm cùng Đào, nhận trừ khoản giữ chỗ cũ theo điều đã thuận. Cô tới nói với Lưu mình vẫn đi, không đi để theo Kha và không ở để trông cậu suốt ngày.",
     "“Tôi biết rồi,” Lưu đáp, giọng làm cô dừng tay gói.",
