@@ -18,7 +18,7 @@ export const CHUONG = {
     "“Nợ giải thích vì sao. Không biến ruột neo rỗng thành đặc.” Bác Sen nói. Kha đặt sổ đo xuống, cảm thấy câu ấy cũng dành cho mình: nợ thân thể giải thích giới hạn, không cho cậu quyền vượt giới hạn rồi gọi đó là hy sinh.",
     "Đêm đó, trong sổ tịch thu có một khoản chuyển lên Thượng khố trước ngày thay neo. Người nhận ký bằng biểu tượng ba vòng lồng nhau. Không có tên người nhận, không có dòng nào chứng minh ai ở tuyến trên đã ra lệnh rút đồng khỏi neo.",
     "“Chép biểu tượng, đừng chép điều mình đoán.” Du nói. Anh chép nó vào thư gửi cấp trên, ghi rõ ngày khoản chuyển và số trang sổ. Kha nhìn dấu ba vòng, hiểu cái kho vừa khép cửa chỉ là tầng thấp nhất của một nơi còn rất xa.",
-    "Miên hỏi bản sao sẽ đi cùng hồ sơ nào và ai ký nhận. Du ghi danh mục thư, để một bản sao ở trạm và một bản trong túi hồ sơ trình cấp trên. Họ không giữ biểu tượng như bùa may rủi; họ giữ nó như một dấu vết cần người có thẩm quyền đọc.",
+    "Miên hỏi bản sao sẽ đi cùng hồ sơ nào và ai ký nhận. Du ký danh mục thư với tư cách người lập bản sao, để một bản ở trạm cho người trực ký nhận và một bản trong túi hồ sơ trình cấp trên, ghi rõ ai được mở từng bản. Họ không giữ biểu tượng như bùa may rủi; họ giữ nó như một dấu vết cần người có thẩm quyền đọc.",
     "Vương Tế bị giữ, hộp tiền bị niêm, nhưng Thượng khố vẫn chưa lộ mặt. Kha rời kho khi trời tối, mang theo cảm giác thắng lợi không trọn. Một người đã bị bắt vì tiền đi theo con dấu, còn con dấu ba vòng vẫn chờ ở cuối đường."
   ]
 };

@@ -14,12 +14,12 @@ export const CHUONG = {
     "Bác đưa một túi cát một cân, bắt Kha đeo khi đi quanh sân đủ số hơi ghi trên bảng. Mới hai vòng, lưng cậu đã ướt, chân bước chậm lại. Bác không cho nhờ Miên gánh hộ, vì nợ trong người Kha không chuyển sang người khác được.",
     "“Hai vòng rồi, giữ nhịp thở.” Miên đọc số. Miên ngồi vá dây, mắt vẫn dõi theo bước chân cậu quanh sân. Cô không chọc ghẹo khi Kha phải dừng uống nước. Bác Sen kiểm tra vạch đỏ sau mỗi vòng, chỉ cho cậu tiếp tục khi hơi thở đã đều.",
     "Kha muốn đeo thêm cát để trả nhanh hơn. Bác lắc đầu, nói trả đúng nhịp quan trọng hơn trả vội; nếu ngất giữa sân, vạch nợ vẫn còn mà người lại thêm thương tích. Cậu đành đi tiếp từng vòng chậm.",
-    "Khi vạch tắt, Kha nằm trên bậc cửa, nhìn hai hòn đá vô tội. Cậu đã mong ký ức cũ cho mình một lối tắt, nhưng phép ở đây cũng có ma sát, chỉ khác chỗ ma sát nằm trong thịt và hơi thở.",
+    "Khi vạch chỉ nhạt xuống mà chưa tắt, Kha nằm trên bậc cửa, nhìn hai hòn đá vô tội. Cậu đã mong ký ức cũ cho mình một lối tắt, nhưng phép ở đây cũng có ma sát, chỉ khác chỗ ma sát nằm trong thịt và hơi thở.",
     "“Mai học cách ngừng trước khi bị gõ bàn.” Miên đưa cậu khăn, giọng không còn gắt như hôm ở cầu. Kha định cười, rồi thấy bàn tay bác Sen run khi nhấc ấm nước bằng tay lành.",
     "Chiếc nẹp đồng che đúng vùng cổ tay cậu vừa nóng. Lần đầu Kha hiểu bác không dạy bằng sách; ông biết cảm giác nợ tải chạy lên tay, biết cả lúc phải dừng trước khi ba vạch thành bốn.",
     "Cậu hỏi giới hạn ba cân có phải chỉ là lời dọa không. Bác đáp ba cân là mức cậu được phép thử trong điều kiện có người trông, không phải lời hứa cơ thể sẽ chịu được mọi lần. Mệt, đói hay thiếu ngủ đều làm giới hạn thấp xuống.",
     "Kha ghi lại số hơi, lượng chuyển và vết máu ở móng tay. Cậu không gạch phần quên đếm. Nếu muốn người khác tin kết quả, cậu phải giữ cả lỗi của mình trong sổ.",
-    "Trước khi cất đá, bác Sen tháo sợi đồng và kiểm tra hai đầu móc. Kha nhìn viên đá bên phải còn in vết lún trên cát. Một cân đã đi qua tay cậu và để lại giá, dù cuối cùng mọi vật đều trở về chỗ cũ. Bác Sen cất túi cát, nhắc cậu ăn tối và ngủ đủ trước buổi tập sau."
+    "Trước khi cất đá, bác Sen tháo sợi đồng và kiểm tra hai đầu móc. Kha nhìn viên đá bên phải còn in vết lún trên cát. Một cân đã đi qua tay cậu và để lại giá, dù cuối cùng mọi vật đều trở về chỗ cũ. Bác Sen treo túi cát cạnh cửa, nhắc cậu ăn tối, ngủ đủ rồi trưa mai trả vòng cuối trước buổi tập sau."
   ]
 };
 

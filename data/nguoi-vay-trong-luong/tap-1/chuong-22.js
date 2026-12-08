@@ -4,8 +4,8 @@ export const CHUONG = {
   "tieuDe": "Bản sao đến trước bình minh",
   "arc": "arc-01",
   "noiDung": [
-    "Một bản ghi mới xuất hiện trong hộp hồ sơ của Du trước bình minh. Nó mang chữ ký bác Sen, nhận đã tự thay quả chuẩn khi còn phụ trách kho. Mực đã khô, dấu trạm đúng mẫu, ngày ghi cách đây sáu năm. Du đặt tờ giấy lên bàn, không cho ai cầm lên vội.",
-    "Du nói: “Tờ này không nằm trong danh mục tối qua.” Anh đọc số niêm hộp, giờ mở hộp và tên người trực, rồi ghi lại ngay trước mặt Kha. Sự bình tĩnh của anh làm Kha lạnh sống lưng hơn cả lời buộc tội in trên giấy.",
+    "Một bản ghi mới xuất hiện trong hộp hồ sơ của Du trước bình minh. Nó mang chữ ký bác Sen, nhận đã tự thay quả chuẩn khi còn phụ trách kho. Mực đã khô, dấu trạm đúng mẫu, ngày ghi cách đây sáu năm. Du không chạm vào tờ giấy, cũng không cho ai cầm lên vội.",
+    "Du nói: “Tờ này không nằm trong danh mục tối qua.” Anh đọc số niêm hộp, giờ mở hộp và tên người trực, ghi lại ngay trước mặt Kha, rồi mới dùng kẹp đưa tờ giấy ra giữa bàn. Sự bình tĩnh của anh làm Kha lạnh sống lưng hơn cả lời buộc tội in trên giấy.",
     "Bác Sen nhìn nét ký rồi đặt hai tay lên mặt bàn. Ông không chạm vào tờ giấy. Kha chờ ông nổi giận, nhưng ông chỉ nghiêng đầu xem độ dốc của nét cuối, như đang kiểm một đường dây bị kéo lệch khỏi rãnh.",
     "“Giống tay trái bác.” Bác Sen nói. Kha chưa hiểu. Ông giải thích cổ tay phải hỏng nên ba năm trước ông mới tập ký bằng tay trái. Tờ giấy đề sáu năm trước, nhưng chữ lại theo mẫu tay trái mới tập, nét run ở đúng chỗ ông vẫn run bây giờ.",
     "Kha nói: “Vậy là giả.” Du lắc đầu, yêu cầu cậu không kết luận thay người kiểm mực. Anh xin sổ công nhật cũ, so chữ ký trên biên nhận hội thợ và mời người từng chứng kiến tai nạn của bác Sen. Mỗi tờ giấy phải có đường đi rõ ràng.",
@@ -19,7 +19,7 @@ export const CHUONG = {
     "Kha nói cuối cùng: “Anh không cần chứng minh mình trong sạch bằng cách nhịn ăn.” Du nhìn bát cơm đã vơi, khẽ cười mà không vui. Anh bảo người kiểm tra sẽ hỏi vì sao tờ giấy vào được hộp, và anh chưa có câu trả lời đủ tốt.",
     "Đến lúc gấp bát, Du chỉ đường tới cửa thông gió sau phòng sổ. Dấu sáp trên khung còn một vệt chỉ đỏ, cùng màu dây buộc hàng kho. Kha không chạm vào, chỉ cúi xuống nhìn vệt chỉ mắc ở mép gỗ, nơi một bàn tay từng kéo qua trong bóng tối.",
     "“Ghi vị trí trước, đừng gỡ.” Du nói. Anh không còn quyền giữ chứng cứ, nên chỉ đứng ngoài ngưỡng cửa và đọc cho Kha ghi giờ, hướng gió, màu chỉ. Kha viết chậm, hiểu rằng giúp Du lúc này là không làm hỏng dấu vết duy nhất còn lại.",
-    "Đêm xuống, tờ giấy giả vẫn nằm trong hộp đã niêm, còn chìa khóa nằm trong tay người khác. Bác Sen chưa được minh oan hoàn toàn, Du cũng chưa lấy lại quyền của mình. Nhưng vệt chỉ đỏ trên khung thông gió cho thấy hộp hồ sơ không tự mở ra."
+    "Đêm xuống, tờ giấy bị nghi giả vẫn nằm trong hộp đã niêm, còn chìa khóa nằm trong tay người khác. Bác Sen chưa được minh oan hoàn toàn, Du cũng chưa lấy lại quyền của mình. Nhưng vệt chỉ đỏ trên khung thông gió cho thấy hộp hồ sơ không tự mở ra."
   ]
 };
 
