@@ -91,6 +91,7 @@ function createSpan(className, text = '') {
 export function gameThumb(game) {
   const thumb = createSpan('game-thumb');
   thumb.setAttribute('aria-hidden', 'true');
+  thumb.dataset.coverId = game.id;
   // Cover markup is authored in the local game registry.
   thumb.innerHTML = game.cover;
   return thumb;
