@@ -500,3 +500,56 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
 .recovery-links { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; list-style: none; padding: 0; margin: 1.5rem 0 0; }
 .recovery-links .card { padding: 1rem; border-radius: 1rem; font-weight: 700; }
 @media (max-width: 39.99rem) { .recovery-links { grid-template-columns: minmax(0,1fr); } }
+
+/* Short collection introductions should wrap as a group, not strand a word.
+   Restrict the rule to these landing pages; prose and games keep their wraps. */
+:is(.library-intro, .page-head .lede, .articles-intro) {
+  text-wrap: balance;
+}
+
+/* Retain the native select semantics, including forms, focus and keyboard.
+   Browsers without a styleable picker keep the native menu. */
+@supports (appearance: base-select) and selector(select::picker(select)) {
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort),
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort)::picker(select) {
+    appearance: base-select;
+  }
+
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort)::picker(select) {
+    margin-block-start: .375rem;
+    max-inline-size: calc(100dvw - 2rem);
+    max-block-size: min(22rem, 55dvh);
+    overflow: auto;
+    padding: var(--space-xs);
+    border: 1px solid var(--control-line);
+    border-radius: var(--story-button-radius);
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: var(--shadow-card);
+    overscroll-behavior: contain;
+  }
+
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort)::picker-icon {
+    flex-shrink: 0;
+    color: var(--muted);
+  }
+
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option {
+    min-height: var(--touch);
+    padding: .5rem .625rem;
+    border-radius: var(--control-radius);
+    white-space: normal;
+  }
+
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option:checked {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option:hover,
+  :is(#loc-trang-thai, #loc-the-loai, #article-sort) option:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: -2px;
+  }
+}
