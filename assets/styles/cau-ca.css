@@ -74,7 +74,7 @@
   position: absolute;
   top: 58%;
   left: 50%;
-  width: clamp(2.65rem, 10vw, 4.5rem);
+  width: clamp(4rem, 12vw, 5rem);
   translate: -50% -50%;
 }
 
@@ -119,6 +119,23 @@
   height: 28%;
   clip-path: polygon(0 100%, 36% 0, 80% 15%, 100% 100%);
 }
+
+/* Preserve the swimming box; only the silhouette within it changes by kind. */
+.cau-ca-swimmer .cau-ca-fish {
+  border-radius: 0;
+  background: url(/assets/images/games/cau-ca/common.svg) center / contain no-repeat;
+}
+
+.cau-ca-swimmer .cau-ca-fish[data-kind="gold"] {
+  background-image: url(/assets/images/games/cau-ca/gold.svg);
+}
+
+.cau-ca-swimmer .cau-ca-fish[data-kind="rare"] {
+  background-image: url(/assets/images/games/cau-ca/rare.svg);
+}
+
+.cau-ca-swimmer .cau-ca-fish::before,
+.cau-ca-swimmer .cau-ca-fish::after { content: none; }
 
 .cau-ca-pond:is([data-phase="swimming"], [data-phase="bite"]) .cau-ca-swimmer {
   animation: cau-ca-swim calc(2 * var(--swim-duration)) linear infinite,

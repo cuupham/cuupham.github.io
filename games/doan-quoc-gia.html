@@ -46,8 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=5ff3c686311f">
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/doan-quoc-gia.css">
-  <link rel="stylesheet" href="/assets/styles/clue-quiz.css?v=be344163cc26">
-  <script type="module" src="/src/pages/doan-quoc-gia.js?v=9cae810fa867"></script>
+  <link rel="stylesheet" href="/assets/styles/clue-quiz.css?v=72f457b420c0">
+  <script type="module" src="/src/pages/doan-quoc-gia.js?v=6c9bc1f7366c"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -80,17 +80,18 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud doan-quoc-gia-hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Vòng hiện tại</span><output id="round" aria-live="off">1/10</output></p>
-        <p class="stat-chip"><span>Thời gian còn lại</span><output id="time" aria-live="off">15 giây</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-      </div>
       <div class="play-area doan-quoc-gia-area" id="play-area" data-phase="ready">
+        <div role="group" class="hud quiz-stats doan-quoc-gia-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Câu</span><output id="round" aria-live="off">1/10</output></p>
+          <p class="stat-chip quiz-stat-time"><span>Thời gian</span><output id="time" aria-live="off">15 giây</output></p>
+          <p class="stat-chip quiz-stat-best"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+        </div>
         <div class="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
           <div class="overlay-panel">
+            <img class="quiz-intro-art" src="/assets/images/games/doan-quoc-gia/intro.svg" width="160" height="104" alt="">
             <div role="status" aria-atomic="true">
-              <p id="game-status">Bạn đoán được bao nhiêu quốc gia?</p>
+              <div class="quiz-status-line"><p id="game-status">Bạn đoán được bao nhiêu quốc gia?</p></div>
               <p class="overlay-sub" id="game-summary">Đọc ba gợi ý và chọn một trong bốn đáp án.</p>
             </div>
             <button class="button quiz-start" id="start" type="button" aria-describedby="game-summary quiz-rules" data-game-cta>Bắt đầu</button>

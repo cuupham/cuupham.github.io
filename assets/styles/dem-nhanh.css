@@ -42,8 +42,13 @@
   border: 1px solid #70598f;
   border-radius: var(--control-radius);
   background: radial-gradient(ellipse at 48% 38%, #50386a, #302448 82%);
-  font-size: clamp(1.5rem, 6vw, 2.55rem);
-  line-height: 1;
+}
+
+.dem-nhanh-objects img {
+  width: clamp(1.75rem, 8vw, 3.25rem);
+  height: auto;
+  user-select: none;
+  pointer-events: none;
 }
 
 .dem-nhanh-answers {
