@@ -17,8 +17,8 @@ export const CHUONG = {
       "Ông không biết lời Ích thuộc loại nào, chỉ ghi giấc ngủ đã khá sau khi gia đình thôi hỏi suốt bữa. Kha đọc đủ cả đoạn. Cậu muốn một dòng chắc chắn tới mức thấy giận nét chữ thận trọng, rồi nhớ mình cũng từng phải giữ câu Nhạn không nhìn thấy mặt người mang nhẫn.",
       "Đến giờ nghỉ, Nếp buộc lại phần chưa đọc. Kha nhìn nút buộc, hỏi có thể mang bản sao về không. Bà cho sao những trang đã duyệt, giữ lá thư riêng tới khi kiểm điều kiện hiến tặng kỹ hơn.",
       "“Một nỗi cần biết không làm mọi lời người chết để lại thành của mình,” cậu tự nói, chấp nhận dù vừa muốn nói nó quan trọng thế nào. Trầm ghi danh mục được sao, tay áo chạm cốc rỗng rồi tự kéo vào. Lần này không có vệt mực nào lan, nhưng cả hai đều nhớ cái chăn ở buổi hỏi bệnh đầu.",
-      "Kha cất bản sao những trang đã duyệt vào túi, để lá thư riêng ở lại kho như điều kiện đã ghi. Cậu cảm ơn Nếp rồi theo Thoa ra cửa, cổ họng vẫn khô nhưng bước đi không vội hơn nhịp nghỉ đã định.",
       "“Danh mục được sao đã đủ chưa?” Kha hỏi trước khi rời bàn. Trầm kiểm lại từng trang, gật đầu rồi mới buộc tập gốc. Cậu nhận phần của mình bằng hai tay, không hỏi thêm về lá thư chưa được phép mang về.",
+      "Kha cất bản sao những trang đã duyệt vào túi, để lá thư riêng ở lại kho như điều kiện đã ghi. Cậu cảm ơn Nếp rồi theo Thoa ra cửa, cổ họng vẫn khô nhưng bước đi không vội hơn nhịp nghỉ đã định.",
       "Tối, Kha lấy mảnh giấy ghi hai tên ở bìa sổ ra. Cậu không viết thêm Ích hay Hà cạnh đó. Miên ngồi đối diện, nghe cậu kể một người có tuổi thơ ở đây rồi nhớ căn phòng sáng lạ. Cô hỏi điều ấy làm cậu nhẹ hay sợ hơn. Kha nhìn đường tay trái rung trên giấy, đáp cả hai, nhưng nỗi sợ hôm nay có thêm một người cha trong đó. Cậu gấp mảnh giấy lại, viết cho Sen lá thư đã để dở, bắt đầu bằng chuyện người thợ ở ngõ Lò cũng từng được gọi về ăn cơm. Bác sẽ hiểu chuyện đó trước mọi tiếng lạ."
 
   ]

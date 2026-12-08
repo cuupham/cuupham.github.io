@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-06",
   "noiDung": [
     "Kết luận kỹ thuật tới hội sau đợt đối chiếu vật gãy. Lớp ốp ngoài dùng chung ngàm với khung cũ, còn hồ sơ bảo trì đã tách lớp ấy thành phần trang trí không chịu tải. Bản chắn chỉ dựa dầm gỉ và hướng rơi dự tính, bỏ sót mảnh có thể bị gió kéo khỏi ngàm. Đội kiểm ghi cả gió vượt mức thông thường hôm ấy và thiếu sót phối hợp đã khiến mái trú nằm trong vùng chưa được đánh giá đủ.",
-    "Hòe chép dòng kết luận vào lề riêng: mưa gió không ký thay người chịu trách nhiệm lập phương án. Kha nhìn dòng chữ ấy, thấy nó không làm trang kết luận nhẹ hơn, chỉ ngăn một nguyên nhân tự nhiên nuốt mất phần việc của con người.",
+    "Hòe ghi ở lề riêng, ngoài phần kết luận: mưa gió không ký thay người chịu trách nhiệm lập phương án. Kha nhìn dòng chữ ấy, thấy nó không làm trang kết luận nhẹ hơn, chỉ ngăn một nguyên nhân tự nhiên nuốt mất phần việc của con người.",
     "Kha đọc trong buổi được giới hạn. Người ký phương án nhận phần mình, nói đã dựa hồ sơ lớp ngoài không kết cấu; người phụ trách hồ sơ phải trả lời vì sao lần đổi ngàm không được cập nhật. Những phần trách nhiệm dân sự và nghề tiếp tục xét, chưa có người bị kết tội ở phiên đọc. Kha muốn biết liệu họ có thấy mặt Trầm không. Cậu không hỏi thành lời, nhìn tên người chết trong phụ lục, thấy cách viết hành chính vừa cần thiết vừa lạnh đến khó chịu.",
     "Vừng nhận bản riêng với người tư vấn. Bà yêu cầu sửa tuổi chồng bị chép sai một năm, rồi hỏi phạm vi chi phí đã duyệt và chỗ nào còn tranh chấp.",
     "“Nhận khoản khẩn không phải đồng ý khép,” bà nói. “Nghe kết luận xong tôi vẫn cần tiền thuê.” Người tư vấn ghi tuổi đúng vào bản riêng trước mặt bà, gạch tuổi sai nhưng không xóa dấu sửa.",
