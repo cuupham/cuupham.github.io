@@ -20,6 +20,8 @@ const PIPE_TYPES = [NORTH | SOUTH, NORTH | EAST, NORTH | EAST | WEST];
 
 const board = document.querySelector('#board');
 const playArea = document.querySelector('#play-area');
+const game = playArea.closest('.game');
+const siteHeader = document.querySelector('.site-header');
 const overlay = document.querySelector('#game-overlay');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
@@ -180,7 +182,7 @@ function createTile(index) {
   if (marker) {
     const label = document.createElement('span');
     label.className = 'noi-ong-marker';
-    label.textContent = marker;
+    label.textContent = index === SOURCE ? `↓ ${marker}` : `◎ ${marker}`;
     label.setAttribute('aria-hidden', 'true');
     button.classList.add(index === SOURCE ? 'noi-ong-source' : 'noi-ong-destination');
     button.append(label);
@@ -246,6 +248,19 @@ function tick() {
   if (remaining) timer = setTimeout(tick, remaining % 1000 || 1000);
 }
 
+function fitDeck() {
+  const rect = playArea.getBoundingClientRect();
+  if (document.fullscreenElement === game) {
+    if (rect.height + 8 <= innerHeight && (rect.top < 0 || rect.bottom > innerHeight)) game.scrollTop = 0;
+    return;
+  }
+  const headerBottom = Math.max(0, siteHeader.getBoundingClientRect().bottom);
+  if (rect.height > innerHeight - headerBottom) return;
+  if (rect.top < headerBottom || rect.bottom > innerHeight) {
+    window.scrollBy({ top: rect.top - headerBottom - 4, behavior: 'instant' });
+  }
+}
+
 function startRound() {
   if (playing) return;
   openAudio();
@@ -257,6 +272,7 @@ function startRound() {
   playArea.dataset.phase = 'playing';
   overlay.hidden = true;
   board.inert = false;
+  fitDeck();
   selectTile(SOURCE);
   roundStatus.textContent = 'Đang chơi. Hãy dẫn nước từ nguồn đến đích.';
   deadline = performance.now() + ROUND_MS;
@@ -264,6 +280,7 @@ function startRound() {
 }
 
 function finishRound(won, now) {
+  const focusWasInBoard = board.contains(document.activeElement);
   playing = false;
   clearTimeout(timer);
   playArea.dataset.phase = 'finished';
@@ -287,8 +304,9 @@ function finishRound(won, now) {
   roundStatus.textContent = `${status.textContent} ${summary.textContent}`;
   startButton.hidden = true;
   restartButton.hidden = false;
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (focusWasInBoard) restartButton.focus({ preventScroll: true });
 }
 
 function turnTile(index) {
@@ -307,6 +325,9 @@ function turnTile(index) {
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+document.addEventListener('fullscreenchange', () => {
+  if (playArea.contains(document.activeElement)) requestAnimationFrame(fitDeck);
+});
 
 bestOutput.value = String(best);
 resetBoard();
