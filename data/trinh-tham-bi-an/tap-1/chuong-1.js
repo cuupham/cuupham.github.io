@@ -57,7 +57,7 @@ export const CHUONG = {
     "“Tôi chỉ nhớ chiếc giày. Một chiếc gần chân cô ấy. Còn lại tôi không dám chắc.”",
     "Cuộc hỏi kết thúc gần mười giờ. An yêu cầu thu các phiếu sửa chữa, sổ trực và dữ liệu có thể dùng để kiểm tra thời gian. Cô chưa gạch tên Quân khỏi danh sách cần xác minh. Một lời kể vụng về không chứng minh người ta nói thật, nhưng cũng không chứng minh người ta nói dối.",
     "Trở lại tầng sáu, An ghé phòng làm việc của Mai.",
-    "Bàn cô nằm gần cửa sổ. Một chiếc cốc có nắp, mấy bút đánh dấu và lịch để bàn được xếp ngay ngắn. Trang lịch ngày 15 có một dòng viết nhỏ: “Ban kiểm soát — buổi sáng.”",
+    "Bàn cô nằm gần cửa sổ. Một chiếc cốc có nắp, mấy bút đánh dấu và lịch để bàn được xếp ngay ngắn. Trang lịch ngày 15 có một dòng viết nhỏ: “Ban kiểm soát— buổi sáng.”",
     "Người đồng nghiệp đứng cạnh cửa cho biết Mai đã ở lại sau giờ làm.",
     "“Cô ấy bảo cần đối chiếu thêm hồ sơ. Mấy hôm nay đều về muộn.”",
     "“Có nói đang kiểm tra việc gì không?”",

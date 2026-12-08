@@ -27,7 +27,7 @@ export const CHUONG = {
     "Một tấm khác. Có người khác đã nhìn thấy cô qua ống kính của mình.",
     "An nghe tiếng ghế kéo mạnh. Cậu vừa đứng lên mà không nhận ra.",
     "“Em được xem mặt sau không ạ?”",
-    "Cô thủ thư dùng hai ngón tay nâng góc ảnh. Sau lớp giấy lót là hàng chữ của người sắp album: 10A3 — Mai Chi nhận giải câu đố vật lý.",
+    "Cô thủ thư dùng hai ngón tay nâng góc ảnh. Sau lớp giấy lót là hàng chữ của người sắp album: 10A3— Mai Chi nhận giải câu đố vật lý.",
     "An đọc cái tên rất nhỏ.",
     "“Mai Chi.”",
     "Không có cơn choáng, không có hàng loạt hình ảnh bật về. Chỉ có một tiếng người gọi tên ngoài sân mà cậu cố tưởng tượng rồi tự dừng lại, vì không biết giọng mình đã tưởng đúng chưa.",
