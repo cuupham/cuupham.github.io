@@ -1,3 +1,141 @@
+.hurdle-page { padding-block-start: .5rem; }
+
+.nhay-vuot[data-game-id] {
+  --game-inline-limit: 52rem;
+  --game-cta-height: var(--touch);
+  --hurdle-gap: clamp(.375rem, 1vw, .875rem);
+}
+
+.nhay-vuot :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.nhay-vuot .game-heading { justify-content: center; }
+
+.hurdle-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--hurdle-gap);
+  margin-inline: auto;
+}
+.hurdle-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+.hurdle-deck .hud {
+  grid-area: stats;
+  min-width: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+.hurdle-deck .hud .stat-chip {
+  align-content: center;
+  gap: .125rem;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+.hurdle-deck .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.hurdle-deck .stat-chip > span { font-size: .75rem; letter-spacing: normal; }
+.hurdle-deck .stat-chip output {
+  font-size: clamp(1rem, 3.65vw, 1.5rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.hurdle-side { grid-area: tools; min-width: 0; }
+.hurdle-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.hurdle-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+.hurdle-side .game-guide {
+  margin: .5rem 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.hurdle-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.hurdle-side .game-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.3;
+}
+.hurdle-side .game-hint-detail { margin-top: .25rem; }
+
+/* The record and streak stay in the HUD instead of competing with replay. */
+.hurdle-deck .game-end-record { display: none; }
+.hurdle-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .25rem;
+}
+.nhay-vuot .hurdle-deck .overlay-panel {
+  padding: .3125rem;
+  gap: .25rem;
+}
+.hurdle-deck #game-status { font-size: 1rem; line-height: 1.25; }
+.hurdle-deck .game-end-links { gap: .25rem; }
+.hurdle-deck .game-end-links > a { padding-inline: .375rem; white-space: nowrap; }
+
+.nhay-vuot:focus-visible #board { outline: 3px solid #fff0cc; outline-offset: -4px; }
+
+@media (max-width: 39.99rem) {
+  .hurdle-page { --gutter: .75rem; }
+}
+@media (min-width: 64rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .hurdle-page { padding-block-start: 1.25rem; }
+  .nhay-vuot[data-game-id] {
+    --game-inline-limit: 82rem;
+    --hurdle-rail: clamp(6rem, 14vw, 10rem);
+    --hurdle-field: min(55rem, max(18rem, (100svh - 13rem) * 2));
+  }
+  .hurdle-deck {
+    grid-template: "stats board tools" auto / var(--hurdle-rail) minmax(0, 1fr) var(--hurdle-rail);
+    width: min(100%, calc(var(--hurdle-field) + 2 * (var(--hurdle-rail) + var(--hurdle-gap))));
+  }
+  .hurdle-deck .hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .hurdle-deck .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .hurdle-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .hurdle-page { --gutter: .625rem; padding-block-start: .5rem; }
+  .nhay-vuot[data-game-id] {
+    --hurdle-rail: clamp(5.75rem, 14vw, 8rem);
+    --hurdle-reserve: 4.75rem;
+    --hurdle-field: max(18rem, (100svh - var(--hurdle-reserve)) * 2);
+  }
+  .nhay-vuot .game-heading { position: absolute; clip-path: inset(50%); }
+  .hurdle-deck .stat-chip > span { font-size: .6875rem; }
+  .hurdle-deck .stat-chip output { font-size: 1rem; }
+  .hurdle-deck {
+    grid-template:
+      "stats board tools" auto
+      ". guide tools" auto / var(--hurdle-rail) minmax(0, 1fr) var(--hurdle-rail);
+  }
+  .hurdle-side { display: contents; }
+  .hurdle-side .game-toolbar { grid-area: tools; gap: .25rem; }
+  .hurdle-side .game-guide { grid-area: guide; margin: 0; text-align: center; }
+  .hurdle-side .game-hint { font-size: .8125rem; }
+}
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .nhay-vuot[data-game-id] { --hurdle-reserve: 5.5rem; }
+  .hurdle-deck { grid-template: "stats board tools" auto / var(--hurdle-rail) minmax(0, 1fr) var(--hurdle-rail); }
+  .hurdle-side { display: block; }
+  .hurdle-side .game-guide { margin-top: .5rem; text-align: start; }
+}
+.nhay-vuot[data-game-id]:fullscreen { padding-block: .5rem; }
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .nhay-vuot[data-game-id]:fullscreen { --hurdle-reserve: 4.25rem; }
+}
+
 .nhay-vuot #board {
   display: block;
   width: 100%;
