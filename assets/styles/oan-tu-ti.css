@@ -1,15 +1,66 @@
-.oan-tu-ti-hud .hud-best {
-  grid-column: 1 / -1;
+.oan-tu-ti-page { padding-block-start: .5rem; }
+
+.game.oan-tu-ti-game {
+  --game-inline-limit: 76rem;
+  --oan-gap: .375rem;
+  --oan-entry-height: 6.375rem;
+  --game-cta-width: var(--touch);
+  --game-cta-height: var(--touch);
+}
+
+.oan-tu-ti-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.oan-tu-ti-symbols { position: absolute; pointer-events: none; }
+
+.game .oan-tu-ti-deck {
+  grid-template: "name tools" auto "stats stats" auto "arena arena" auto "guide guide" auto / minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--oan-gap);
+  overflow: visible;
+}
+
+.game.oan-tu-ti-game .game-heading { grid-area: name; align-self: center; margin: 0; }
+.oan-tu-ti-game .game-heading h1 { font-size: clamp(1.125rem, 4vw, 2rem); }
+
+.oan-tu-ti-deck .game-toolbar {
+  grid-area: tools;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(var(--touch), 1fr) minmax(var(--touch), 1fr) var(--touch);
+  gap: var(--oan-gap);
+  margin: 0;
 }
 
-.oan-tu-ti-hud .hud-best > span { grid-column: 1 / -1; }
+.oan-tu-ti-deck .game-toolbar > :is(a, button) { margin: 0; min-height: var(--touch); padding-inline: .375rem; font-size: .75rem; }
+.oan-tu-ti-deck:is([data-phase="ready"], [data-phase="finished"]) .game-toolbar { grid-template-columns: minmax(var(--touch), 1fr) var(--touch); }
+.oan-tu-ti-deck[data-phase="finished"] .game-toolbar { grid-template-columns: var(--touch); justify-self: end; }
+.oan-tu-ti-deck:is([data-phase="ready"], [data-phase="finished"]) [data-game-restart],
+.oan-tu-ti-deck[data-phase="finished"] .game-toolbar-library { display: none; }
 
-.oan-tu-ti-hud .hud-best output {
-  font-size: var(--font-sm);
-  overflow-wrap: anywhere;
+.oan-tu-ti-deck .oan-tu-ti-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(3, minmax(0, .8fr)) minmax(0, 1.4fr);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
 }
+
+.oan-tu-ti-hud .stat-chip {
+  grid-column: auto;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  min-height: 0;
+  gap: 0;
+  padding: .25rem .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.oan-tu-ti-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.oan-tu-ti-hud .stat-chip > span { font-size: .625rem; line-height: 1.2; letter-spacing: 0; }
+.oan-tu-ti-hud .stat-chip output { color: var(--ink); font-size: 1rem; line-height: 1.28; font-variant-numeric: tabular-nums; }
+.oan-tu-ti-hud .hud-best output { font-size: .75rem; overflow-wrap: anywhere; }
+.oan-tu-ti-hud .hud-best output:last-child { color: var(--muted); font-weight: 650; }
 
 .oan-tu-ti-arena,
 .oan-tu-ti-cover {
@@ -18,117 +69,221 @@
 }
 
 .oan-tu-ti-arena {
-  padding: clamp(.75rem, 3vw, 1.25rem);
-  border-radius: var(--panel-radius);
+  background: radial-gradient(ellipse at top, #253963, #132137 86%);
+  color: #eef4ff;
+  --oan-player: #9eece3;
+  --oan-computer: #ffc88e;
+  grid-area: arena;
+  display: grid;
+  grid-template: "clock" auto "hands" auto "verdict" auto "entry" auto / minmax(0, 1fr);
+  gap: var(--oan-gap);
+  padding: var(--oan-gap);
+  border: 1px solid #526584;
+  border-radius: var(--control-radius);
+  outline-offset: 2px;
 }
 
 .oan-tu-ti-hands {
+  grid-area: hands;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-1);
+  gap: var(--oan-gap);
   text-align: center;
 }
 
 .oan-tu-ti-hands p {
   display: grid;
-  place-content: center;
-  min-height: 6rem;
-  margin: 0;
-  padding: .5rem;
-  border: 1px solid currentColor;
-  border-radius: var(--control-radius);
-  background: var(--arcade);
-  color: var(--arcade-head);
-}
-
-.oan-tu-ti-hands p:last-child { color: var(--arcade-food); }
-
-.oan-tu-ti-hands span { font-size: var(--font-sm); }
-
-.oan-tu-ti-hands strong {
-  font-size: clamp(1.5rem, 6vw, 2.5rem);
-  line-height: 1.2;
-}
-
-.oan-tu-ti-result {
-  display: grid;
+  grid-template-rows: auto 1fr auto;
   place-items: center;
-  min-height: 3rem;
+  min-height: 8.5rem;
   margin: 0;
-  font-weight: 700;
-  text-align: center;
+  padding: .375rem;
+  border: 1px solid #637794;
+  border-radius: var(--control-radius);
+  background: #101e35;
+  color: var(--oan-player);
 }
 
-.oan-tu-ti-result[data-outcome="win"] { color: var(--arcade-head); }
-.oan-tu-ti-result[data-outcome="loss"] { color: var(--arcade-food); }
-
-.oan-tu-ti-play-area {
-  align-items: center;
-  min-height: 11rem;
-}
-
-.oan-tu-ti-controls {
-  display: grid;
-  gap: var(--space-2);
-  padding: .25rem;
-}
+.oan-tu-ti-hands p:last-child { color: var(--oan-computer); }
+.oan-tu-ti-hands span { color: #f1f5fb; font-size: .8125rem; font-weight: 650; }
+.oan-tu-ti-hands strong { font-size: 1.125rem; line-height: 1.35; }
+.oan-tu-ti-hands .oan-hand-art { width: min(100%, 4.875rem); height: 4.25rem; }
+.oan-hand-detail { fill: none; stroke: #223b51; stroke-width: 3; stroke-linecap: round; }
 
 .oan-tu-ti-timer {
+  grid-area: clock;
   display: grid;
-  gap: .375rem;
-  font-size: var(--font-sm);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: .1875rem .5rem;
+  padding: .125rem .375rem;
+  font-size: .75rem;
+  font-weight: 650;
 }
 
+.oan-tu-ti-timer strong { min-inline-size: 3.75rem; font-size: 1.125rem; line-height: 1.45; font-variant-numeric: tabular-nums; text-align: end; }
+
 .oan-tu-ti-track {
-  height: .5rem;
+  grid-column: 1 / -1;
+  height: .3125rem;
   overflow: hidden;
   border-radius: 999px;
-  background: var(--arcade-grid);
+  background: #4f6483;
 }
 
 .oan-tu-ti-track span {
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--arcade-head);
+  background: var(--oan-player);
   transform-origin: left;
 }
 
-.oan-tu-ti-choices button {
+.oan-tu-ti-result {
+  grid-area: verdict;
   display: grid;
   place-items: center;
-  min-height: 3.5rem;
-  padding: .375rem;
-  border: 1px solid #758cb7;
+  min-height: 2.25rem;
+  margin: 0;
+  padding: .125rem;
+  font-size: .875rem;
+  font-weight: 750;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.oan-tu-ti-result[data-outcome="win"] { color: var(--oan-player); }
+.oan-tu-ti-result[data-outcome="loss"] { color: var(--oan-computer); }
+.oan-tu-ti-result[data-outcome="draw"] { color: #f5e3a3; }
+
+.oan-tu-ti-entry {
+  position: relative;
+  grid-area: entry;
+  display: grid;
+  min-height: var(--oan-entry-height);
+}
+
+.oan-tu-ti-arena .oan-tu-ti-choices {
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  grid-auto-rows: 1fr;
+  gap: var(--oan-gap);
+}
+
+.oan-tu-ti-choices button {
+  position: relative;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: .125rem;
+  min-height: var(--touch);
+  padding: .25rem;
+  border: 1px solid #8199ba;
   border-radius: var(--control-radius);
   background: #263e66;
-  color: inherit;
+  color: #eef4ff;
   font: inherit;
-  font-size: clamp(1rem, 4vw, 1.25rem);
-  font-weight: 750;
+  font-size: .9375rem;
+  line-height: 1.3;
   cursor: pointer;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.oan-tu-ti-choices button:hover { background: #355484; }
+.oan-tu-ti-choices .oan-hand-art { width: 2.375rem; height: 2.375rem; color: #b3dce7; }
+.oan-tu-ti-choices button:nth-child(2) .oan-hand-art { color: #ffd099; }
+.oan-tu-ti-choices button:nth-child(3) .oan-hand-art { color: #f3b9d5; }
+.oan-tu-ti-choices button:focus-visible { outline: 2px solid var(--oan-computer); outline-offset: -4px; }
 
-.oan-tu-ti-choices button:focus-visible {
-  outline: 2px solid var(--arcade-food);
-  outline-offset: 2px;
+.oan-tu-ti-choices button[aria-disabled="true"] { background: #172942; color: #b8c6dd; cursor: default; }
+.oan-tu-ti-choices button[data-selected] { box-shadow: inset 0 0 0 2px var(--oan-player); color: #eef4ff; }
+.oan-tu-ti-choices button[data-selected] kbd::before { content: "✓ " / ""; }
+
+@media (hover: hover) {
+  .oan-tu-ti-choices button:not([aria-disabled="true"]):hover { background: #355484; }
 }
 
-.oan-tu-ti-choices button[aria-disabled="true"] {
-  background: var(--arcade);
-  color: #b8c6dd;
-  cursor: default;
+.oan-tu-ti-choices kbd { font-size: .6875rem; line-height: 1.25; color: #c6d8f2; }
+
+.oan-tu-ti-entry .game-overlay { grid-template-columns: minmax(0, min(100%, 27rem)); padding: 0; border-radius: var(--control-radius); background: #101e35; }
+.game.oan-tu-ti-game .oan-tu-ti-entry .overlay-panel {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .25rem;
+  width: 100%;
+  padding: .25rem;
+  border: 0;
+  border-radius: var(--control-radius);
 }
 
-.oan-tu-ti-choices kbd {
-  font-size: var(--font-sm);
-  line-height: calc(var(--font-xs) * 1.5);
+.oan-tu-ti-entry .overlay-panel p { margin: 0; font-size: .9375rem; line-height: 1.35; }
+.oan-tu-ti-entry .overlay-panel #game-status { grid-column: 1 / -1; }
+.oan-tu-ti-entry [data-game-end] .overlay-panel #game-status { grid-column: 1; }
+.oan-tu-ti-entry .overlay-panel #game-summary { grid-column: 2; font-size: .75rem; }
+.oan-tu-ti-entry .overlay-panel [data-game-cta] { grid-column: 1 / -1; width: min(100%, 11rem); min-height: var(--touch); padding: .125rem .25rem; }
+
+.game.oan-tu-ti-game .oan-tu-ti-entry [data-game-end] .overlay-panel {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+.oan-tu-ti-entry [data-game-end] .overlay-panel #game-summary { grid-column: 2 / -1; }
+.oan-tu-ti-entry [data-game-end] .overlay-panel #start { grid-column: 1; width: 100%; font-size: .8125rem; }
+.oan-tu-ti-entry .game-end-record { display: none; }
+.oan-tu-ti-entry .game-end-links:not([hidden]) { display: contents; }
+.oan-tu-ti-entry .game-end-links a { order: 2; width: 100%; min-height: var(--touch); padding: .125rem .25rem; font-size: .6875rem; text-align: center; }
+
+.oan-tu-ti-guide { grid-area: guide; }
+.oan-tu-ti-guide summary { min-height: var(--touch); padding: .5rem; border: 1px solid var(--line); border-radius: var(--control-radius); background: var(--surface); font-size: .75rem; line-height: 1.35; cursor: pointer; }
+.oan-tu-ti-guide summary span { margin-inline-start: .25rem; color: var(--muted); }
+.oan-tu-ti-guide .game-guide { padding: .5rem; margin: .25rem 0 0; }
+.oan-tu-ti-guide .game-guide h2 { display: none; }
+.oan-tu-ti-guide .game-hint { margin: 0; font-size: .8125rem; }
+
+@media (max-width: 40rem) {
+  .oan-tu-ti-page { --gutter: .5rem; }
+}
+
+@media (max-width: 22rem) {
+  .oan-tu-ti-deck .game-toolbar > :is(a, button) { padding-inline: .25rem; font-size: .6875rem; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .oan-tu-ti-page { --gutter: .5rem; }
+  .game.oan-tu-ti-game { --oan-gap: .25rem; --oan-entry-height: 5.625rem; }
+  .game .oan-tu-ti-deck {
+    grid-template: "name stats tools" auto "arena arena arena" auto "guide guide guide" auto
+      / minmax(5rem, 1fr) minmax(14rem, 2.5fr) minmax(10.5rem, 1.85fr);
+  }
+  .oan-tu-ti-game .game-heading h1 { font-size: 1.125rem; }
+  .oan-tu-ti-deck .game-toolbar > :is(a, button) { padding-inline: .125rem; font-size: .6875rem; }
+  .oan-tu-ti-hud .stat-chip { padding-block: .125rem; }
+  .oan-tu-ti-deck .oan-tu-ti-hud { align-self: center; }
+  .oan-tu-ti-arena {
+    grid-template: "hands clock" auto "hands verdict" 1fr "hands entry" auto / minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .oan-tu-ti-hands p { min-height: 10.375rem; }
+  .oan-tu-ti-hands .oan-hand-art { width: min(100%, 5.25rem); height: 4.75rem; }
+}
+
+@media (min-width: 56rem) and (min-height: 31.01rem) {
+  .oan-tu-ti-page { padding-block-start: 1.25rem; }
+  .game.oan-tu-ti-game { --oan-gap: .625rem; --oan-entry-height: 7rem; }
+  .game .oan-tu-ti-deck {
+    grid-template: "name name name" auto "stats arena tools" auto "guide guide guide" auto
+      / minmax(10rem, .9fr) minmax(0, 3fr) minmax(10rem, .9fr);
+  }
+  .game.oan-tu-ti-game .game-heading { justify-content: center; }
+  .oan-tu-ti-deck .oan-tu-ti-hud { grid-template-columns: minmax(0, 1fr); }
+  .oan-tu-ti-hud .stat-chip { padding-block: .625rem; }
+  .oan-tu-ti-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .oan-tu-ti-hud .stat-chip > span { font-size: .75rem; }
+  .oan-tu-ti-hud .stat-chip output { font-size: 1.25rem; }
+  .oan-tu-ti-hud .hud-best output { font-size: .875rem; }
+  .oan-tu-ti-hands p { min-height: 13.5rem; }
+  .oan-tu-ti-hands .oan-hand-art { width: min(100%, 8rem); height: 7.5rem; }
+  .oan-tu-ti-hands strong { font-size: 1.375rem; }
+  .oan-tu-ti-guide { width: min(100%, 46rem); justify-self: center; }
+  .oan-tu-ti-choices .oan-hand-art { width: 2.75rem; height: 2.75rem; }
+}
+
+.game.oan-tu-ti-game:fullscreen { padding-block: .5rem; }
 
 .oan-tu-ti-cover {
   position: absolute;

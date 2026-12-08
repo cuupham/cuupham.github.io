@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/oan-tu-ti.css">
-  <script type="module" src="/src/pages/oan-tu-ti.js"></script>
+  <link rel="stylesheet" href="/assets/styles/oan-tu-ti.css?v=9b0c934dff05">
+  <script type="module" src="/src/pages/oan-tu-ti.js?v=328b8682cbc7"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,8 +61,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="oan-tu-ti" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot snake xay-thap">
+  <main class="shell game-page oan-tu-ti-page" data-reveal>
+    <section class="game oan-tu-ti-game" aria-labelledby="game-title" tabindex="-1" data-game-id="oan-tu-ti" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,64 +71,86 @@
           <li aria-current="page">Oẳn tù tì</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Oẳn tù tì</h1>
-      </div>
       <div class="game-meta">
         <span>Phản xạ</span>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud oan-tu-ti-hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip"><span>Chuỗi thắng</span><output id="streak">0</output></p>
-        <p class="stat-chip"><span>Mạng</span><output id="lives">3</output></p>
-        <p class="stat-chip hud-best">
-          <span>Kỷ lục</span><output id="best-score">0 điểm</output><output id="best-streak">Chuỗi 0 lượt</output>
-        </p>
-      </div>
-      <div class="oan-tu-ti-arena">
-        <div role="group" class="oan-tu-ti-hands" aria-label="Lựa chọn của hai bên">
-          <p><span>Bạn</span><strong id="player-hand">—</strong></p>
-          <p><span>Máy</span><strong id="computer-hand">—</strong></p>
+      <svg class="oan-tu-ti-symbols" aria-hidden="true" width="0" height="0">
+        <symbol id="oan-hand-rock" viewBox="129 113 96 122">
+          <path fill="currentColor" d="M144 219v-32c-8-16-6-24 1-39 3-7 11-10 18-7 4-8 13-11 20-7 6-5 13-4 17 2 9-1 16 5 16 12v29c0 13-8 21-17 28v14z"/>
+          <path class="oan-hand-detail" d="M152 154v18m21-26v19m18-19v20m17-22v18m-44 20q13-7 28 2"/>
+        </symbol>
+        <symbol id="oan-hand-scissors" viewBox="278 92 96 140">
+          <path fill="currentColor" d="M304 221v-29l-14-25c-3-7 0-13 5-14l9 3-13-40c-2-7 1-12 6-14 6-1 11 4 13 9l15 32 8-36c2-7 7-11 13-9s8 8 7 14l-3 51c10 1 13 7 12 18l-10 18v22z"/>
+          <path class="oan-hand-detail" d="M316 166q13 1 20 16"/>
+        </symbol>
+        <symbol id="oan-hand-paper" viewBox="417 93 108 140">
+          <path fill="currentColor" d="M446 225v-24l-21-33c-3-6 1-12 7-12 4 0 8 4 14 9l-2-46c1-5 5-8 9-6 4 1 6 5 7 9l1 32 4-45c1-7 5-10 11-9 4 1 6 6 6 11l-2 44 9-36c1-5 6-8 11-7 4 2 6 6 5 12l-7 35 11-19c2-5 8-5 12-2 3 3 3 7 1 13l-11 38c-2 9-9 13-13 19v18z"/>
+          <path class="oan-hand-detail" d="M452 175q17-8 33 1"/>
+        </symbol>
+        <symbol id="oan-hand-wait" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5"/>
+          <path d="M25 26a7 7 0 1 1 11 6c-4 2-4 4-4 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="32" cy="45" r="2" fill="currentColor"/>
+        </symbol>
+      </svg>
+      <div class="play-area oan-tu-ti-deck" data-phase="ready">
+        <div class="game-heading">
+          <h1 id="game-title">Oẳn tù tì</h1>
         </div>
-        <p class="oan-tu-ti-result" id="round-result" role="status"></p>
-        <div class="play-area oan-tu-ti-play-area">
-          <div class="oan-tu-ti-controls" id="controls" inert>
-            <div class="oan-tu-ti-timer">
-              <span id="time-left" role="timer">3 giây</span>
-              <div class="oan-tu-ti-track" aria-hidden="true"><span id="time-bar"></span></div>
-            </div>
-            <div class="oan-tu-ti-choices" role="group" aria-label="Chọn tay">
-              <button type="button" data-choice="0" aria-keyshortcuts="1">Búa <kbd aria-hidden="true">1</kbd></button>
-              <button type="button" data-choice="1" aria-keyshortcuts="2">Kéo <kbd aria-hidden="true">2</kbd></button>
-              <button type="button" data-choice="2" aria-keyshortcuts="3">Bao <kbd aria-hidden="true">3</kbd></button>
-            </div>
+        <div role="group" class="hud oan-tu-ti-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+          <p class="stat-chip"><span>Chuỗi thắng</span><output id="streak">0</output></p>
+          <p class="stat-chip"><span>Mạng</span><output id="lives">3</output></p>
+          <p class="stat-chip hud-best">
+            <span>Kỷ lục</span><output id="best-score" aria-label="Kỷ lục điểm">0 điểm</output><output id="best-streak" aria-label="Kỷ lục chuỗi thắng">Chuỗi 0 lượt</output>
+          </p>
+        </div>
+        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        </div>
+        <div class="oan-tu-ti-arena" tabindex="-1" role="group" aria-label="Bàn đấu" aria-describedby="oan-rule">
+          <div role="group" class="oan-tu-ti-hands" aria-label="Lựa chọn của hai bên">
+            <p><span>Bạn</span><svg class="oan-hand-art" aria-hidden="true" width="80" height="80"><use id="player-art" href="#oan-hand-wait"/></svg><strong id="player-hand">—</strong></p>
+            <p><span>Máy</span><svg class="oan-hand-art" aria-hidden="true" width="80" height="80"><use id="computer-art" href="#oan-hand-wait"/></svg><strong id="computer-hand">—</strong></p>
           </div>
-          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-            <div class="overlay-panel">
-              <p id="game-status" role="status">Sẵn sàng oẳn tù tì?</p>
-              <p class="overlay-sub" id="game-summary"></p>
-              <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-              <p class="game-end-record" hidden></p>
-              <div class="game-end-links" hidden>
-                <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-                <a href="/games/">Về thư viện</a>
+          <div class="oan-tu-ti-timer">
+            <span>Thời gian</span><strong id="time-left" role="timer" aria-live="off">3 giây</strong>
+            <div class="oan-tu-ti-track" aria-hidden="true"><span id="time-bar"></span></div>
+          </div>
+          <p class="oan-tu-ti-result" id="round-result" role="status" aria-atomic="true">Mỗi lượt có 3 giây để chọn.</p>
+          <div class="oan-tu-ti-entry">
+            <div class="oan-tu-ti-choices" id="controls" role="group" aria-label="Chọn tay" inert>
+              <button type="button" data-choice="0" aria-keyshortcuts="1"><svg class="oan-hand-art" aria-hidden="true" width="40" height="40"><use href="#oan-hand-rock"/></svg><strong>Búa</strong><kbd aria-hidden="true">1</kbd></button>
+              <button type="button" data-choice="1" aria-keyshortcuts="2"><svg class="oan-hand-art" aria-hidden="true" width="40" height="40"><use href="#oan-hand-scissors"/></svg><strong>Kéo</strong><kbd aria-hidden="true">2</kbd></button>
+              <button type="button" data-choice="2" aria-keyshortcuts="3"><svg class="oan-hand-art" aria-hidden="true" width="40" height="40"><use href="#oan-hand-paper"/></svg><strong>Bao</strong><kbd aria-hidden="true">3</kbd></button>
+            </div>
+            <div class="game-overlay" id="game-overlay" data-game-state="opening" data-game-overlay data-start="start" data-replay="start">
+              <div class="overlay-panel">
+                <p id="game-status" role="status">Sẵn sàng oẳn tù tì?</p>
+                <p class="overlay-sub" id="game-summary"></p>
+                <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
+                </div>
               </div>
             </div>
           </div>
         </div>
+        <details class="oan-tu-ti-guide">
+          <summary><strong>Cách chơi</strong><span id="oan-rule">3 giây mỗi lượt · Chạm tay hoặc nhấn phím 1–3.</span></summary>
+          <p class="game-hint oan-tu-ti-hint">
+            <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấp vào lựa chọn hoặc nhấn 1, 2, 3.</span>
+            <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào lựa chọn.</span>
+            <span class="game-hint-detail">Búa thắng Kéo, Kéo thắng Bao, Bao thắng Búa. Thắng được 10 điểm, nhân đôi từ chuỗi 3 và nhân ba từ chuỗi 5. Hòa giữ chuỗi. Thua hoặc hết giờ mất chuỗi và 1 mạng.</span>
+          </p>
+        </details>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint oan-tu-ti-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấp vào lựa chọn hoặc nhấn 1, 2, 3.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào lựa chọn.</span>
-        <span class="game-hint-detail">Chọn Búa, Kéo, Bao trong 3 giây. Thắng được 10 điểm, nhân đôi từ chuỗi 3 và nhân ba từ chuỗi 5. Hòa giữ chuỗi. Thua hoặc hết giờ mất chuỗi và 1 mạng.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
