@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-07",
   "noiDung": [
     "Miên đếm tiền nước bên một củ khoai nướng đã nguội. Đào chưa tới, mái chưa mở; sáng ngày bốn trăm lẻ bốn là giờ cô phải quyết nhận thêm một tuần hay thu gọn lịch.",
-    "Củ khoai đáng lẽ để ăn trước khi tính.",
+    "Củ khoai đáng lẽ để ăn trước khi tính, mà cô vẫn để nó nguội bên hộp tiền.",
     "Hực đem tờ tiền thuê góc mái. Ông có người hỏi lấy chỗ buổi chiều để đan giỏ, trả đều hơn phần mái chăm vừa thu. Nếu giữ nguyên cả ngày cho hai chiếu, ông cần biết ai chịu phần trống.",
     "“Tôi không giữ cả ngày được,” Miên nói.",
     "Ông ngồi xuống, đợi câu sau. Cô có thể xin Đào đứng thêm, hoặc bỏ hai buổi học để nhận khách lúc bến đông. Tính như vậy thì giấy thu đẹp hơn, nhưng tuần sau vẫn phải cần một người mà chưa thuê được.",
