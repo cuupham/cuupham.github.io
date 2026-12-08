@@ -134,13 +134,12 @@ function hienKhungTrong() {
   } else if (chuongId) {
     titleEl.textContent = downloadFailed ? story.tieuDe : 'Không tìm thấy chương.';
     message = 'Chương được yêu cầu không có trong mục lục truyện.';
-  } else if (tap) {
-    titleEl.textContent = `${story.tieuDe} — ${tapLabel}`;
-    subEl.textContent = 'Tập này chưa có chương nào.';
   } else {
-    titleEl.textContent = story.tieuDe;
-    message = 'Chưa chọn chương — mở mục lục để chọn chương.';
-    subEl.textContent = message;
+    titleEl.textContent = tap ? `${story.tieuDe} — ${tapLabel}` : story.tieuDe;
+    subEl.textContent = '';
+    message = tap && tap.cacChuong.length === 0
+      ? 'Tập này chưa có chương nào.'
+      : 'Chưa chọn chương. Mở mục lục để chọn chương.';
   }
   const empty = document.createElement('div');
   empty.className = 'empty-chapter';
