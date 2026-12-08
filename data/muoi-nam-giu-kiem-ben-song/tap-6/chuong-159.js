@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Người không thuộc cột nợ",
   "arc": "arc-06",
   "noiDung": [
-    "Buổi đối ngày hai trăm hai mươi ba bắt đầu khi Bạc đặt tiền ứng còn lại lên bàn mà vẫn thiếu, xin tách phần phải hoàn theo giao ước. Ông đã trả công chờ, mua ván, ứng chăm bàn tay phu và thuê thêm xe. Nếu gộp mọi thứ thành tiền cứu người, ông có thể xin trạm quên khoản gạo; ông không làm thế. Ông chỉ từng khoản, tách phần phải hoàn theo giao ước với phí mình tự chịu vì đã ký quá quyền. Chương đem người tính kho, không để những con số bất lợi ở lại trên thuyền.",
+    "Buổi đối ngày hai trăm hai mươi ba bắt đầu khi Bạc đặt tiền ứng còn lại lên bàn mà vẫn thiếu. Ông đã trả công chờ, mua ván, ứng chăm bàn tay phu và thuê thêm xe. Nếu gộp mọi thứ thành tiền cứu người, ông có thể xin trạm quên khoản gạo; ông không làm thế. Ông chỉ từng khoản, tách phần phải hoàn theo giao ước với phí mình tự chịu vì đã ký quá quyền. Chương đem người tính kho, không để những con số bất lợi ở lại trên thuyền.",
     "Tòng đọc phạm vi buổi đối: chấm dứt việc lấy thân thích bảo đảm, xác định khoản không tranh và phương án đội đò trong quyền cảng; khiếu nại phí, trách nhiệm người ký và lời áp dụng vượt quyền chuyển nơi có thẩm quyền tiếp. Ông không xử quyền kế vị, không xóa văn thư của hai phủ bằng dấu trạm.",
     "“Bản thư công không có điều giữ thân thích,” Kha nói. Anh ngồi phần người đối giấy, xác nhận phần ấy. Anh không biết mọi lệnh phủ đã từng có, nói rõ phần mình đối chỉ gồm những bản đã nhận.",
     "Bạc nhận tự đưa tên nhà Sa cùng nhà Thái, chưa đọc và xin thuận từ từng người. Ông không viện họ từng nhờ bến giúp để thành ủy quyền. Câu nhận ấy được ghi trước khi ai bàn tới số gạo còn thiếu.",
