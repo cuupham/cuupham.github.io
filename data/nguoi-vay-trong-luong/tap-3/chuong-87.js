@@ -9,7 +9,7 @@ export const CHUONG = {
       "“Tao nghe rồi. Đừng đọc thay phần trong thư.” Kha tiếp tục bước vòng cát, dù mắt vẫn hướng về phong thư.",
       "Chân neo đợt đầu đã được lắp cơ học, thử từng phần dưới quyền Rịn. Mặt đá mới đo khớp phương án sửa, nhưng toàn bộ neo lâu dài còn đợi đợt hai và lần kiểm chung. Hôm nay neo tạm còn bốn mươi chín ngày. Sen ghi cả số ngày và câu đừng lấy phần mới làm giấy gia hạn.",
       "Cậu đặt thư xuống bàn, nhìn số ngày còn lại mà không cộng thêm ngày nào từ niềm vui vừa nhận tin. Phần đã lắp là thật, phần chưa kiểm chung cũng thật. Miên ngồi cạnh, chờ cậu tự ngẩng lên khi đã hiểu tin ở quê.",
-      "Kha ghi số bốn mươi chín vào sổ, cạnh câu dặn đừng lấy phần mới làm giấy gia hạn. Cậu không cộng thêm ngày nào từ niềm vui vừa nhận tin. Miên ngồi cạnh, chờ cậu tự ngẩng lên khi đã hiểu tin ở quê.",
+      "Kha ghi số bốn mươi chín vào sổ và gạch dưới câu dặn của bác Sen. Cậu khép sổ lại, để phần chưa kiểm chung vẫn nằm rõ bên cạnh tin tốt. Miên đẩy chén nước về phía cậu, không giục viết thư trả lời ngay.",
       "Bà nuôi chim lại mang bữa cho tổ trực, một nhà chưa về vì lối xuống vẫn rào. Kha đọc tên nhà ấy, nhớ mình đã hứa đo để đưa họ về. Cậu viết hỏi nhu cầu vận chuyển đồ thiết yếu, không báo mọi người sắp được trở lại trước khi bác có ngày mở lối.",
       "Bà nuôi chim đặt bữa ăn xuống cho tổ trực, hơi nóng bốc lên giữa sân. Kha nhìn lối xuống vẫn rào ở phía xa, không biến bữa ăn ấy thành tin mọi nhà đã có thể trở lại. Cậu giữ câu hỏi về đồ thiết yếu trong thư trả lời. Cậu ghi câu hỏi ấy riêng, không lẫn vào phần tin đã xác nhận.",
       "“Nhà ấy cần gì nhất lúc này?” Cậu đọc lại tên nhà ấy trong thư Sen, không tự thêm ngày trở về.",
