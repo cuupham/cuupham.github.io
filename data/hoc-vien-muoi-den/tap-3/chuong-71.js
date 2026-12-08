@@ -16,7 +16,7 @@ export const CHUONG = {
     "“Thẻ này cho phép tập hai vòng dưới giám sát trực tiếp, tổng nguồn nhỏ và đúng phương án đã duyệt,” người chấm nói. “Nó chưa cấp quyền tự chủ Kết Văn.” Lệ đọc cả mặt sau, thấy giới hạn dụng cụ và điều kiện dừng ghi rõ, rồi mới ký nhận.",
     "Cô mất một buổi so với hai bạn, nhưng lịch tập vẫn chừa chỗ nghỉ giữa các lần thử. Lệ không xin dồn hai lượt để đuổi kịp. Vết nứt tay chưa kín hẳn.",
     "Tiết yêu cầu mỗi nhóm chọn người ngắt độc lập. Người đang giữ vòng thứ hai không được kiêm việc quan sát vòng thứ nhất, vì một đôi mắt không thể vừa theo nét mực vừa quyết định cắt nguồn cho người khác. Lệ, Tầm và Ngạn vì thế học trên ba bàn riêng, mỗi bàn có thợ giám sát được phân.",
-    "“Ba thẻ tập không biến ba cậu thành một mạng Lập Trận nối chung,” Tiết nói trước khi cất bộ giá. Lệ ghi câu ấy vào đầu sổ. Nguồn của bàn nào vẫn phải khai riêng.",
+    "“Ba thẻ tập không biến ba em thành một mạng Lập Trận nối chung,” Tiết nói trước khi cất bộ giá. Lệ ghi câu ấy vào đầu sổ. Nguồn của bàn nào vẫn phải khai riêng.",
     "Tối ấy, Lệ cất thẻ cạnh đôi găng đã khô, mặt ghi giới hạn quay ra ngoài. Cô viết thư cho Hảo, kể mình trượt mục vật liệu rồi qua kiểm bổ sung, không giấu chuyện sau câu lớp học vẫn tốt. Viết xong một đoạn, cô nghỉ tay trước khi viết tiếp.",
     "Nhã cho cô thêm một miếng cá vì bếp còn dư, nói rõ chẳng phải phần thưởng qua kiểm. Lệ ăn chậm, cảm ơn chị rồi cất thư vào ngăn khô.",
     "Sáng mai, chiếc chìa khóa của bàn tập chỉ mở đúng một bàn có người đang chờ trông. Lệ nhìn thẻ lần nữa trước khi tắt đèn. Cô chỉ vừa đủ điều kiện bắt đầu học dưới mắt người có quyền cắt nguồn."

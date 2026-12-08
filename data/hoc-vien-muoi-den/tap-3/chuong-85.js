@@ -4,8 +4,8 @@ export const CHUONG = {
   "tieuDe": "Phiên hỏi có cửa mở",
   "arc": "arc-03",
   "noiDung": [
-      "Buổi giám sát hợp đồng mở cho đại diện các viện và tổ người dùng nguồn, cửa phòng để mở, không phải phiên xử cả Thiều Hội. Lệ trình bảng giờ thực giao, Tầm đọc cách phân biệt bản hủy với bản còn hiệu lực.",
-      "Đại diện đại lý cho rằng phí giữ chỗ giúp duy trì dự phòng mùa đông cho các viện. Một giảng viên hỏi dự phòng ở kho nào, được cấp khi nào và cùng lúc đã hứa cho bao nhiêu nơi. Những câu hỏi có đơn vị cụ thể khiến lời giải thích chung phải dừng lại trước sổ xuất còn thiếu một trang, và cả phòng nghe rõ tiếng giấy lật tìm trang không có.",
+      "Buổi giám sát hợp đồng mở cho đại diện các viện và tổ người dùng nguồn, cửa phòng để mở, không phải phiên xử cả Thiều Hội. Tầm đọc cách phân biệt bản hủy với bản còn hiệu lực trước khi phần giờ giao được đưa ra bàn.",
+      "Lệ trình bảng giờ thực giao lên bàn giám sát, chỉ từng chuyến đã tới nơi nhận. Ngạn chỉ vào phần mình đã khai quan hệ trong hồ sơ, giới hạn phần ấy trước khi đại diện đại lý nói phí giữ chỗ giúp duy trì dự phòng mùa đông cho các viện.",
       "“Dự phòng ở kho nào, hứa cho mấy nơi cùng một giờ?” giảng viên hỏi lại, chậm rãi. Đại diện đại lý nhìn xuống sổ, nói cần kiểm lại với kho. Lệ ghi câu trả lời ấy nguyên văn, không thêm chữ né tránh vào biên bản của mình.",
       "Thư mang dấu hội chủ Cận yêu cầu giữ ổn định cung ứng được đọc nguyên ý trong biên bản. Người xét không dùng con dấu làm bằng chứng Cận trực tiếp sửa từng phiếu.",
       "Lệ nghe thư được đọc, nhớ điều kiện công bố sớm bị chuyển thành vay. Cô không nhìn sang Ngạn để tìm một phản ứng thay cho chứng cứ.",
