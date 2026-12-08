@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-02",
   "noiDung": [
     "Qua cột mốc chưa xa, Số Không gặp Tích, người giám sát tuyến được phân cho chặng đầu. Bãi đã giao hồ sơ từ trước, nhưng khi Rào giơ cờ gọi nhìn, ông chỉ đáp lại bằng dấu dừng học thuộc. Cô đặt túi xuống bên vệ đường, viết rõ yêu cầu tập lại trước khi nhận đoàn, rồi đưa tờ giấy cho ông đọc.",
-    "“Xe dân đang chờ phía sau,” Tích nói, mắt nhìn về hàng bánh xe chưa lăn. Dực cũng nghe tiếng người chủ hàng giục nhau buộc dây, cổ chân hơi căng vì muốn đi ngay. Rào không tranh bằng lời; cô chỉ vào hai dấu ông vừa làm, rồi chỉ khoảng trống giữa ba chiếc xe.",
+    "“Xe dân đang chờ phía sau,” Tích nói, mắt nhìn về hàng bánh xe chưa lăn. Dực cũng nghe tiếng người chủ hàng giục nhau buộc dây, cổ chân hơi căng vì muốn đi ngay. Rào không tranh bằng lời; cô chỉ vào dấu dừng ông vừa làm, rồi chỉ khoảng trống giữa ba chiếc xe.",
     "Yên đặt lá cờ trắng ở điểm cuối, tự chọn chỗ đứng không bị bạt che. Dực bước vào khoảng giữa làm người truyền, quay mặt để Rào thấy rõ tay mình. Cậu bực vì chuyến đi chưa bắt đầu đã phải dừng, nhưng vẫn giơ xác nhận khi cô ra dấu gọi nhìn.",
     "Lượt đầu, Tích đứng ngược nắng và giơ tay quá cao, bóng bàn tay lẫn vào mép bạt. Rào lắc đầu, viết rằng cô không nhìn rõ dấu. Ông hạ tay xuống, đổi sang phía có nền đá sẫm, vẻ lúng túng hiện rõ khi phải học lại điều tưởng đã thuộc.",
     "Khiết mang dải cờ Hổ Phách tới đặt cạnh cờ trắng để hai đội so vị trí, không buộc chúng vào cùng một cán. Hai màu đứng gần nhau trên nền đường, đủ xa để người nhận phân biệt. Rào nhìn từ xe đầu tới xe cuối, gật khi cả hai dấu đều nằm trong một đường nhìn.",
