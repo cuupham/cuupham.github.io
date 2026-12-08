@@ -18,6 +18,9 @@ const GROUND = 246;
 const CENTER = 260;
 const HAND_Y = 167;
 
+const game = document.querySelector('.nhay-day-game');
+const deck = document.querySelector('#rope-deck');
+const siteHeader = document.querySelector('.site-header');
 const board = document.querySelector('#board');
 const court = document.querySelector('#court');
 const ctx = court.getContext('2d');
@@ -106,9 +109,9 @@ function finish() {
   restartButton.hidden = false;
   overlay.hidden = false;
   status.textContent = 'Kết thúc ván!';
-  summary.textContent = `Bạn nhảy qua ${jumps} lần, vấp ${trips} lần và ghi ${jumps * POINTS_PER_JUMP} điểm.`;
+  summary.textContent = `Qua ${jumps} lần · Vấp ${trips} lần · ${jumps * POINTS_PER_JUMP} điểm`;
   feedback.textContent = '';
-  restartButton.focus();
+  restartButton.focus({ preventScroll: true });
   jumpButton.disabled = true;
 }
 
@@ -255,11 +258,23 @@ function frame(now) {
   if (board.dataset.phase === 'playing') frameId = requestAnimationFrame(frame);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function start() {
   openAudio();
   jumps = trips = 0;
   period = FIRST_PERIOD;
-  contactAt = performance.now() + 1250;
   inputReadyAt = -Infinity;
   jumpAt = -Infinity;
   jumpedThisTurn = turnResolved = false;
@@ -270,7 +285,10 @@ function start() {
   restartButton.hidden = true;
   overlay.hidden = true;
   jumpButton.disabled = false;
-  jumpButton.focus();
+  jumpButton.focus({ preventScroll: true });
+  // Restore the complete play deck before beginning the first rope turn.
+  showPlayDeck();
+  contactAt = performance.now() + 1250;
   frameId = requestAnimationFrame(frame);
 }
 
@@ -301,6 +319,13 @@ document.addEventListener('visibilitychange', () => {
     pausedAt = undefined;
     frameId = requestAnimationFrame(frame);
   }
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (board.dataset.phase === 'playing' && (fullscreen || wasFullscreen)) requestAnimationFrame(showPlayDeck);
+  wasFullscreen = fullscreen;
 });
 
 updateHud();
