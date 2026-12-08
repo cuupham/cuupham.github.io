@@ -18,7 +18,7 @@ export const CHUONG = {
       "“Tôi không nhận mọi ca đêm nữa,” Ngạn nói, nửa như tự nhắc mình. “Thiếu vẫn thiếu, nhưng tôi còn phải học.” Lệ im nhìn, không khen việc ấy như thể nợ đã biến mất. Cô biết một quyết định giữ sức không trả được học phí, nhưng nó giữ cho cậu còn đủ tỉnh táo để đi tiếp những bước giấy tờ còn lại.",
       "Lệ ghi vào sổ tay: kỳ hiện tại đã đóng, kỳ tới rút tài trợ tư, giấy xác nhận đã nhận, đơn dân sự chưa nộp. Bốn dòng ngắn, không dòng nào tự biến thành một kết luận về cha cậu hay về công ty.",
       "Ngạn ra sân gọi hai bạn cùng về ăn, thư cho mẹ đã gấp trong túi áo. Cậu không kể nội dung thư, Lệ cũng không hỏi.",
-      "“Mai tôi nộp giấy xác nhận kèm đơn,” Ngạn nói khi tới cửa phòng ăn. “Chờ xét thì chờ, tôi không giả vờ nó đã duyệt.” Tầm gật đầu, bảo sẽ kiểm lại số phiên của mẫu đơn trước khi cậu đi. Lệ nghe hai người bạn nói chuyện giấy tờ như nói chuyện thời tiết, và thấy sự bình thường ấy quý hơn một lời hứa lớn không ai giữ nổi.",
+      "“Sau giải, khi về trường tôi nộp giấy xác nhận kèm đơn,” Ngạn nói khi tới cửa phòng ăn. “Chờ xét thì chờ, tôi không giả vờ nó đã duyệt.” Tầm gật đầu, bảo sẽ kiểm lại số phiên của mẫu đơn trước lúc cậu nộp. Lệ nghe hai người bạn nói chuyện giấy tờ như nói chuyện thời tiết, và thấy sự bình thường ấy quý hơn một lời hứa lớn không ai giữ nổi.",
       "Đêm muộn, phong bì giấy xác nhận nằm trong ngăn khô của Ngạn, cạnh lịch trực thư viện chưa chính thức. Lệ tắt đèn phòng mình, nghĩ tới người cha ngồi ngoài sảnh và câu kỳ tới vẫn giữ quyết định cũ."
   ]
 };

@@ -33,6 +33,6 @@ export const CHUONG = {
         "height": 360
       }
     ],
-    "sauDoan": 1
+    "sauDoan": 2
   }
 };

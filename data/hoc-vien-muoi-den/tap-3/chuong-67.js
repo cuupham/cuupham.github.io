@@ -4,8 +4,8 @@ export const CHUONG = {
   "tieuDe": "Bài luận phải chịu hỏi",
   "arc": "arc-03",
   "noiDung": [
-    "Vòng phương pháp có ba người phản biện từ ba viện, nhóm không được biết trước tên. Lệ đứng trước bảng, trình nguồn hữu hạn trước kết quả dự báo. Khán phòng không đông, nhưng mỗi tiếng bút dừng khiến cô muốn nói nhanh hơn để qua phần bị hỏi.",
-    "Cô hít chậm, chỉ vào ô nguồn theo bàn đã ghi từ ngày đăng ký. Hai vòng trên hình vẫn là mô hình, chưa phải vận hành đồng thời. Tầm đặt nhãn gỗ cạnh hình, Ngạn giữ phần sai số, mỗi người đứng đúng phần mình đã chuẩn bị.",
+    "Vòng phương pháp có ba người phản biện từ ba viện, nhóm không được biết trước tên. Lệ đứng trước bảng, chờ lượt của nhóm mình. Khán phòng không đông, nhưng mỗi tiếng bút dừng khiến cô muốn nói nhanh hơn để qua phần bị hỏi.",
+    "Cô hít chậm, nhìn ô nguồn theo bàn đã ghi từ ngày đăng ký. Hai vòng trên hình vẫn là mô hình, chưa phải vận hành đồng thời. Cô tự nhắc phải nói giới hạn trước dự báo, không để kết quả đẹp đi trước điều kiện của nó.",
     "Lệ trình nguồn hữu hạn trước ba người phản biện, Tầm đặt nhãn gỗ cạnh hình, Ngạn giữ phần sai số ở mép bàn. Cô nói chậm lại, để người nghe thấy giới hạn trước khi thấy dự báo, không giấu phần chưa thử sau kết quả đẹp.",
     "Câu hỏi đầu nhắm vào việc đo từng vòng rồi dự báo chung. Lệ trả lời đó chưa là kết quả vận hành đồng thời, chỉ là nền để tính và xin thử sau đào tạo. Người hỏi yêu cầu ghi giới hạn ngay trên hình lớn, không để ở trang phụ.",
     "“Giới hạn phải nằm trên hình,” người phản biện nói. Lệ quay lại thêm dòng chữ, nhận phần điểm trình bày bị trừ vì lúc đầu đặt nó ở trang phụ. Tay cô hơi run khi viết, nhưng chữ vẫn đọc được và không che mất đường nguồn.",

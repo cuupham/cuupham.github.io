@@ -17,7 +17,7 @@ export const CHUONG = {
       "“Tôi ra ngoài đây,” Ngạn nói ở cửa. “Phần nào cần tôi khai quan hệ thì gọi, phần tiền tôi không nghe.” Tầm gật đầu, không giữ cậu lại bằng một câu an ủi.",
       "Tối, Lệ cất sơ đồ ba đơn vị vào hộp, phần tác giả không có tên cô đứng một mình. Người nhập sổ, người giao bình và người đòi bản phụ lục đều đã góp cách nó hiện ra.",
       "Tầm kiểm lại ba mẫu phụ lục, đánh dấu lỗi khuôn chữ bằng bút chì nhẹ ở mép. Cậu bảo nhà in nhận mã đặt là đủ cho câu hỏi về nguồn bản in, không cần biến thợ sắp chữ thành nhân chứng cho một hợp đồng cậu ta chưa từng đọc.",
-      "“Ngày mai hỏi điều kiện công bố trước,” Lệ nói. “Không hỏi ai là người xấu nhất trong mạng.” Ngạn, vừa trở lại sau giờ trực thử, nghe câu ấy và cười mệt.",
+      "“Ngày mai hỏi điều kiện công bố trước,” Lệ nói. “Không hỏi ai là người xấu nhất trong mạng.” Ngạn, vừa trở lại sau giờ nghỉ ở hành lang, nghe câu ấy và cười mệt.",
       "Lệ ghi người giữ hộp sơ đồ, số phiên của ba mẫu và bản cô Đo đọc thiếu vào danh mục bàn giao. Cô biết ba đơn vị cùng một khuôn chưa phải là toàn bộ sự thật, chỉ là một hình dạng đủ rõ để cơ quan cảng tiếp tục hỏi.",
       "Đêm, hộp sơ đồ nằm yên dưới bàn, ba dấu đơn vị úp xuống trong bóng tối. Lệ xoa đầu ngón tay còn lạnh, nhớ điều kiện vay có phí nếu công bố sớm."
   ]
