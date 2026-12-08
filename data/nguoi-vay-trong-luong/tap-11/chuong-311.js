@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-11",
   "noiDung": [
     "Tờ hỏi về đường rút được ghim bên kết quả mùa nước, mép dưới cong vì hơi ẩm. Miên đọc khi mang áo tới thợ đổi một chiếc khuy. Trên hình có nét đứt đi ngang bậc sau nhà Cơi, nơi người vẽ nghĩ đất cao hơn.",
-    "“Nét đứt chưa có nghĩa là người sống cạnh nó đã được hỏi.” Miên đứng lâu hơn dự định, nhớ hồi còn đi ca cô cũng từng nhìn một khoảng khô rồi muốn kéo đường qua đó.",
+    "“Nét đứt chưa có nghĩa là người sống cạnh nó đã được hỏi,” Miên tự nhủ. Cô đứng lâu hơn dự định, nhớ hồi còn đi ca cô cũng từng nhìn một khoảng khô rồi muốn kéo đường qua đó.",
     "“Đề nghị khảo sát không mở lại quyền xe hàng.” Người tiếp nhận nói ngay khi Cơi tới quầy vào chiều ấy, đem bản quyền sử dụng sân đã có quyết định từ trước. Sân cũng không được coi là lối thoát đang dùng.",
     "Đơn vị vận hành sửa hình công khai, xóa mũi tên dễ khiến người ta đi nhầm và giữ bản cũ có ngày trong hồ sơ. Cơi vẫn cho phép người có nghề hỏi về cao độ từ phía lối chung. “Bước vào sân thì tôi chưa đồng ý.” Câu trả lời của chị được ghi đủ.",
     "Vầu trình hai lựa chọn trong giờ làm của mình. Một lựa chọn cần khảo sát thêm ngoài phạm vi quyền hiện có; lựa chọn kia dùng lối chung nhưng có góc hẹp chưa biết cáng quay được không.",

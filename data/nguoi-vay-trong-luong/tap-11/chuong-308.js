@@ -18,7 +18,6 @@ export const CHUONG = {
     "Miên đem giỏ tới chỗ khô bà chỉ, rồi về khi xong phần đã nhận. Trong ngõ có người thở dài vì thêm một ngày, tiếng thở dài không bị ghi thành thiếu hợp tác với đội sửa.",
     "“Giữ phần thân cũ được không?” người thợ hỏi khi chiều hôm ấy Du đi cùng cô mua quai túi thay. “Muốn giữ nếu còn đủ chắc,” cô bảo. Ông xem đường may rồi báo hai lựa chọn cùng giá, hẹn hôm sau mới xác định lớp lót.",
     "“Túi của mình cũng cần sửa nhưng chưa mang theo,” Du đứng nhìn những chiếc túi treo nói. Miên bật cười, nhắc anh đừng giao một món đang nằm ở nhà bằng trí nhớ. Họ ăn quà ở đầu đường, chưa vội quay lại trạm nào.",
-    "Đêm, cô rửa hai chiếc giỏ còn lại của nhà, để úp cao khỏi nước đọng. Những người trong cuộc sửa đã chọn một cách có thể trả và có thể dừng, nhưng mưa chưa hứa cho họ buổi làm kế.",
     "Đêm, cô rửa hai chiếc giỏ còn lại của nhà, để úp cao khỏi nước đọng. Những người trong cuộc sửa đã chọn một cách có thể trả và có thể dừng, nhưng mưa chưa hứa cho họ buổi làm kế. Miên đứng dưới rèm nhìn lá cây ít rũ hơn trước. Cô cũng chưa biết nó sẽ sống tốt cả mùa. Sáng mai cô sẽ xem đất rồi mới thêm nước, một việc đủ nhỏ để chính tay mình làm và đủ thật để không bỏ chỉ vì ngoài ngõ còn nhiều chuyện lớn."
   ]
 };
@@ -35,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 16
+  "sauDoan": 15
 };

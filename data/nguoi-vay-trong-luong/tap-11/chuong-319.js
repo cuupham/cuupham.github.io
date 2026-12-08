@@ -10,7 +10,8 @@ export const CHUONG = {
     "“Vì sao em không sửa đè bản đầu?” Người kiểm hỏi lúc trả bài. Em đã lập được chuỗi người đã nhận trong tình huống giả định, ghi nơi chưa xác nhận mà không tự đánh dấu xong. Em chỉ phần lưu nguồn và lần chuyển đã có, nói cần người nhận biết mình đang thay cái gì. Kết quả được lập sau khi đối chiếu đầy đủ tiêu chí, không có dấu nghề trao ngay trên bàn cho một câu trả lời hay.",
     "Hai ngày sau, chương trình báo đạt nhiệm vụ ghi và chuyển hồ sơ trong điều kiện đã kiểm, kèm giới hạn công việc.",
     "Trước khi bố trí ca riêng giới hạn, họ còn xem đủ điều kiện trạm, người kiểm lại và ca thay bằng tiền đang có. Rêu vẫn làm trợ sổ dưới người hướng dẫn trong khoảng chờ ấy. Em không trở thành người đọc tải hay điều khiển phép. Bản tin cho người dùng ghi đúng tên nhiệm vụ, không quảng thành trạm vừa có thêm người đủ quyền ký mọi việc.",
-    "“Em muốn ăn món gì mừng buổi kiểm?” Miên hỏi khi gặp em ở quán bánh. Rêu đưa tờ kết quả phần được kể, ngón tay giữ mép mạnh đến trắng. Cô đọc rồi mới hỏi.",
+    "Ở quán bánh, Rêu đưa tờ kết quả phần được kể, ngón tay giữ mép mạnh đến trắng. Cô đọc xong mới ngẩng lên.",
+    "“Em muốn ăn món gì mừng buổi kiểm?” Miên hỏi.",
     "“Em sợ lần tới quên mất thứ vừa làm được.” Rêu nói sau khi chọn món rẻ quen thuộc, sau lại đổi vì hôm nay muốn thử nhân khác. Miên cười, gọi hai loại chia đôi. Cô bảo nếu đang làm mà chưa rõ thì vẫn phải hỏi người phụ trách. Đạt một việc không khiến câu hỏi sau đó thành xấu hổ hơn.",
     "Cùng ngày, lớp cũ trả lời Lựu rằng tờ chép thiếu giới hạn còn trong tủ tài liệu. Người quản được quyền đã đánh dấu hết hiệu lực sau khi đối chiếu bản nguồn, giữ riêng như hồ sơ lịch sử và đưa bản đúng vào phần học hiện hành.",
     "Họ xác nhận không có lượt chế tạo nào dựa vào tờ ấy trong sổ lớp kiểm được; những chuyện ngoài phạm vi đó không được kết luận thay. Việc gửi đính chính tới đầu mối biết được hoàn tất trong khoản theo dõi kỳ này, kèm ngày xem lại kênh báo phiên bản.",
@@ -34,5 +35,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 15
+  "sauDoan": 16
 };

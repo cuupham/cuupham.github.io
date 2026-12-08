@@ -18,7 +18,6 @@ export const CHUONG = {
     "Đến chỗ nhớ Kha, cô chỉ viết hôm qua đã nấu món cậu ghét quá mềm, rồi để câu ấy ở lại. Không cần một kỷ niệm đẹp mới đáng cho Sen đọc. Bác cùng cô đã sống qua đủ bữa ăn vụng, và cậu không trở lại dù hai người giữ được bao nhiêu câu chuyện về những bữa ấy.",
     "“Những lô dự phòng có được dùng làm học cụ không, vì cùng hình dáng?” Rêu hỏi khi Miên gặp em đi từ trạm tới lớp buổi chiều.",
     "“Việc ấy cần chương trình và người quản tài sản xét, đừng lấy món bị giữ chờ làm đồ thực hành vì tưởng không ai dùng,” cô bảo. Rêu gật, nói sẽ gửi câu hỏi tới người hướng dẫn. Miên không mở một buổi dạy ngoài đường; cô hỏi em đã ăn chưa rồi chỉ quán đang còn món em thích.",
-    "Tối tới, cô mắc túi của mình lên móc, thấy quai cũ đã sờn ở phía chạm gỗ. Ngày mai cô sẽ mang ra thợ quen hỏi giá sửa, không chờ đứt mới tự trách.",
     "Tối tới, cô mắc túi của mình lên móc, thấy quai cũ đã sờn ở phía chạm gỗ. Ngày mai cô sẽ mang ra thợ quen hỏi giá sửa, không chờ đứt mới tự trách. Trên cao, chiếc chốt mới còn chưa lên tàu; dưới này, lịch quan sát đợt sau vẫn đang xin ý kiến. Hai việc có người phụ trách khác nhau, không cần gom vào bàn cô mới được tiếp tục. Miên ngồi cạnh cửa, nghe tiếng kéo cắt vải nhà bên và chờ nước vừa đun bớt nóng để uống."
   ]
 };
@@ -35,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 16
+  "sauDoan": 15
 };

@@ -18,7 +18,6 @@ export const CHUONG = {
     "“Kho dùng được lúc mưa lớn hơn chưa?” một người đọc kết quả hỏi Miên. Cô chỉ dòng giới hạn giữ nguyên và quầy có người trả lời kỹ thuật đang trực. Ở nhà, tin Sen vẫn là tin về căn hiên và trời trên cao. Lô chốt mới còn chờ chuyến đủ điều kiện, không có dòng xác nhận đã lắp.",
     "“Bữa canh mặn làm cháu nhớ những lần Kha cãi chuyện cho bao nhiêu muối,” Miên viết cho bác.",
     "Cô ngừng sau tên cậu, đặt bút xuống uống nước rồi mới viết tiếp. Không có ngày nào tới làm cái chết ấy thành một phần việc hoàn tất. Nhưng bàn cô giờ đủ chỗ cho bức thư, một chiếc khăn đang vá và phần đời không phải viết thay ai.",
-    "Chiều muộn, cô đem chậu cây ra sát cửa cho thoáng, không để chắn đường người qua. Mặt đất trong chậu đã bớt ướt; dưới ngõ, chân tường vẫn cần theo dõi vào trận tới theo đầu mối đã nhận.",
     "Chiều muộn, cô đem chậu cây ra sát cửa cho thoáng, không để chắn đường người qua. Mặt đất trong chậu đã bớt ướt; dưới ngõ, chân tường vẫn cần theo dõi vào trận tới theo đầu mối đã nhận. Miên trả chiếc giỏ cuối vào bếp, hẹn Du một bữa ngoài quán ngày cả hai rảnh. Nước đã rút khỏi thước lần này, để lại một vệt mảnh trên đá. Cô nhìn nó rồi khép cửa vừa đủ gió, quay vào khâu nốt mũi chỉ mình muốn làm trước khi tối."
   ]
 };
@@ -35,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 16
+  "sauDoan": 15
 };
