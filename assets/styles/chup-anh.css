@@ -1,5 +1,5 @@
 .chup-anh-area {
-  min-height: 15rem;
+  min-height: clamp(14rem, 53vw, 18rem);
   background: var(--arcade);
 }
 
@@ -111,4 +111,19 @@
   border: 3px solid var(--arcade-head);
   border-radius: 50%;
   background: radial-gradient(circle, var(--arcade-food) 0 20%, var(--arcade) 23%);
+}
+
+.chup-anh-game {
+  --game-stage-center: 43rem;
+}
+.chup-anh-game #game-actions { margin-top: var(--space-1); }
+.chup-anh-game .chup-anh-shutter {
+  width: 100%;
+  min-height: max(3rem, var(--touch));
+}
+
+@media (min-width: 74rem) {
+  .chup-anh-area { min-height: clamp(19rem, 51svh, 28rem); }
+  .chup-anh-reticle { width: clamp(4.5rem, 14%, 6rem); }
+  .chup-anh-animal { width: 4rem; }
 }
