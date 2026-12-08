@@ -5,10 +5,10 @@ export const CHUONG = {
   "arc": "arc-04",
   "noiDung": [
       "Sáng ngày Miên phải về, cô mang bánh nóng vào buồng khi Lưu vừa tỉnh trước tiếng người mở sân. Cô đã ở hai ngày trọn như thư báo, có giờ cùng ngồi, có giờ để cậu ngủ và cô ra ngoài một mình. Lưu nhìn gói bánh, muốn thêm một ngày nữa.",
-      "“Em muốn cô ở thêm,” Lưu nói, “không phải vì không ai chăm. Lúc cô ngồi đây, em ít sợ hơn.” Miên đặt gói bánh xuống, ngồi bên trái nơi hai người nhìn rõ mặt nhau. Cô đáp mình cũng muốn ở, nhưng sẽ về đúng buổi để kịp phần học đã đổi.",
+      "“Tôi muốn cô ở thêm,” Lưu nói, “không phải vì không ai chăm. Lúc cô ngồi đây, tôi ít sợ hơn.” Miên đặt gói bánh xuống, ngồi bên trái nơi hai người nhìn rõ mặt nhau. Cô đáp mình cũng muốn ở, nhưng sẽ về đúng buổi để kịp phần học đã đổi.",
       "Lưu buồn ra mặt. Miên không buộc cậu cười để việc đi của mình được nhẹ hơn. Cô nói lần tới họ có thể bàn tiếp khi có lịch khám mới, không hứa một ngày chưa biết. Cậu gật đầu, giữ lại câu trách mình vừa định nói và nhận phần bánh cô chia.",
       "Họ đã định đi chợ từ trước tai nạn, giờ người bán chỉ tới được sân nhà thuốc. Miên hỏi người phụ trách rồi thuê một phần giờ đưa ghế có đỡ chân ra cửa sân bằng hai người được dặn cách chuyển. Không ai kéo cậu đứng bằng tay. Lưu trả bằng khoản ăn riêng.",
-      "“Em muốn tự chọn một bữa,” Lưu nói, ngượng vì phải bàn cả đường tới sân. Miên đáp cô muốn bánh có hành; cậu chọn thứ không hành rồi cả hai đổi một miếng. Cậu vui thật, dù một bữa ăn cũng cần người chuyển ghế và giờ đã thuê.",
+      "“Tôi muốn tự chọn một bữa,” Lưu nói, ngượng vì phải bàn cả đường tới sân. Miên đáp cô muốn bánh có hành; cậu chọn thứ không hành rồi cả hai đổi một miếng. Cậu vui thật, dù một bữa ăn cũng cần người chuyển ghế và giờ đã thuê.",
       "“Đầu đường có thêm lò sửa nông cụ,” bà bán hàng kể như tin thường. Lưu ngẩng lên khi nghe hai chữ lò rèn. Miên hỏi cậu có muốn nghe hết chuyện cối xay nhà bà trước không; cậu cười, đáp có, không biến bữa ăn thành lần kiếm dấu đốc cá.",
       "Về giường, Lưu nhờ mở bao lấy tiền trả bữa, thấy số còn lại thấp hơn lần cuối tự đếm. Mỗi đêm qua đã có người tới đúng giờ, cơm và nước đã được mang, chẳng đồng nào biến mất vô cớ. Cậu xấu hổ vì muốn giữ lại một phần tiền như thể giữ được quyền tự lo.",
       "Miên đưa phần tiền ăn của mình, không dúi món dành học vào bao để cậu khỏi nhìn hóa đơn. “Phần này của cô,” cô nói. “Việc khác mình vẫn tính đúng.” Lưu nhận, thấy xấu hổ dịu xuống khi cô hỏi cậu muốn giữ tờ gói bánh để làm gì.",

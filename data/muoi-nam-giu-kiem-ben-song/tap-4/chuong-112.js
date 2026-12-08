@@ -9,7 +9,7 @@ export const CHUONG = {
     "Chủ sà lan Vinh đứng cạnh quầy cân, cầm tờ tính tiền bến. Quá mõ trưa, ông phải trả thêm ca neo cùng công bốn phu. Túi hàng chưa cân xong, ông bảo đưa lên trước, tính lại trên thuyền.",
     "“Không được. Sà lan phải buộc chờ ngoài cọc khách.” Mậu chỉ đúng chỗ đã định, không thuận cho Vinh đưa hàng lên trước. Vinh nhìn con nước đang thuận, quay về phía mũi sà lan như thể lời chờ chỉ còn là một thứ cản đường.",
     "“Chỉ nhích nửa thân thôi, chưa ra luồng đâu.” Vinh gọi người trên mũi nới dây để kéo sà lan tới chỗ hàng, dù Mậu chưa cho phép. Một phu đáp lối khách còn mở; ông vẫn giữ lệnh, tay siết chặt tờ tính tiền bến.",
-    "Lưu đã được đưa tới đầu ván phía bờ, chưa bước lên ván, khi nghe cãi. Sâm đưa cậu quay về sau cọc trắng; tay phải vẫn trong đai, cánh tay kia không bấu vào người giúp. Chưa qua khỏi đầu ván, tiếng dây rít đã nổi lên từ mũi sà lan.",
+    "Lưu đang đứng ở đầu ván phía bờ khi nghe cãi. Sâm bảo chờ rồi đưa cậu quay về sau cọc trắng; tay phải vẫn trong đai, cánh tay kia không bấu vào người giúp. Tiếng dây rít nổi lên từ mũi sà lan.",
     "Người ở đuôi chưa kịp thả cùng nhịp. Thân sà lan nặng xoay chéo theo dòng, va vào thuyền khách; Mậu quát đóng lối. Sâm đỡ ngang thân Lưu, xoay cậu về phía sân, nhưng một góc ván bật khỏi chỗ kê rồi quét vào sau chân cậu.",
     "Gót trái mắc dưới thanh ngang. Thân đã quay mà bàn chân chưa theo; tiếng nhỏ khô bật trong bắp dưới, đau kéo tới. Lưu muốn chống tay phải, thấy ngón co trong đai thì ép cánh tay vào bụng.",
     "Sâm giữ được đầu và lưng cậu, không giữ nổi chân lẫn ván. Hai người ngã nghiêng trên bờ, không rơi xuống nước. Tiếng gọi chuyền sào vọng lên, kéo cơn đau dài thêm.",

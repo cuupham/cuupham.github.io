@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-04",
   "noiDung": [
       "Mười hai ngày sau va chạm, người coi việc bến đem sơ đồ và bản đối lượt neo tới nhà thuốc hỏi bổ sung, không yêu cầu Lưu tới hiện trường. Vinh ngồi phía cửa cùng người giúp việc tính hàng. Sâm và hai phu khai riêng. Lưu đặt tay trái lên mép chăn, chờ nghe phần quầy thực sự có thể xác nhận.",
-      "“Cậu chỉ cần nói phần mình nghe và thấy,” người coi việc nói. Lưu đáp mình đã quay về phía sân khi Sâm bảo chờ, không đứng thử ra phía thuyền nữa. Cậu không nhìn mặt Vinh để đoán ý định, chỉ nhìn sơ đồ chỗ ván đã bật khỏi kê.",
+      "“Cậu chỉ cần nói phần mình nghe và thấy,” người coi việc nói. Lưu đáp mình đã đứng ở đầu ván phía bờ, Sâm bảo chờ rồi đưa mình quay về sau cọc trắng, phía sân. Cậu không nhìn mặt Vinh để đoán ý định, chỉ nhìn sơ đồ chỗ ván đã bật khỏi kê.",
       "Lịch quầy cho thấy sà lan chưa nhận lượt dịch vào trong khi bến khách mở. Mậu đã giữ phần hàng chờ cân, khoản quá ca neo có ghi từ trước buổi ấy. Người ở mũi nhận mình nới dây theo tiếng Vinh; người đuôi nói còn giữ vì chưa có hiệu lệnh chuyển cả thân.",
       "“Tôi không biết người đuôi đã nhận lệnh gì,” Lưu nói. Phần góc ván có Sâm và người giữ đầu bờ kể; cậu chỉ xác nhận tiếng dây rít, thân sà lan xoay và cơn đau khi gót bị mắc. Người ghi để đoạn không biết ấy nguyên trong giấy.",
       "Vinh nói nếu chờ cân xong ông mất thêm công và lỡ nước thuận, những người dưới ông cũng mất chuyến sau. Ông cho rằng nhích nửa thân chưa phải khởi hành, đã tưởng người đuôi sẽ theo mũi. Ông không chối tiếng mình gọi, đòi giữ câu ông từng chạy xuống chèn thuyền và không bỏ ai.",

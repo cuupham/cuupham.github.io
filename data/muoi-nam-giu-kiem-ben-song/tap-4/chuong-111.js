@@ -9,7 +9,7 @@ export const CHUONG = {
     "Cậu nhờ Sâm đưa tới sân trên nhìn, không xuống thử. Hai phu chuyền ván bằng vai; khách khỏe vịn tay người lái. Tay phải cậu không được nhận sức kéo ấy. Cậu tự hỏi nếu cố xuống, mình đang giữ chuyến đi hay giữ thể diện.",
     "“Cứ để tôi xốc nách cậu, mất một nhịp là qua.” Một người đợi vé đưa hai tay ra. Lưu đáp: “Cháu cảm ơn, nhưng vai cháu chưa được phép chịu lực như thế. Hôm nay cháu không xuống.” Giọng cậu nhỏ đi giữa tiếng gọi chuyến, vẫn nói hết câu.",
     "Nhà vé trả tiền thuyền chưa dùng, giữ phí xe đã tới và công giữ chỗ theo khoản ghi trước. Lưu xin đọc từng mục rồi nhận, không tranh phần đã thỏa thuận. Tiền nhận lại nằm trong tay trái, nhẹ hơn khoản vừa mất.",
-    "“Hợp đồng cũ của anh đã hết. Anh chỉ nhận buổi sáng này, chiều còn việc khác.” Sâm nhận đủ tiền ca đưa ra bến, kể cả giờ đợi báo. Lưu đáp: “Em biết. Anh cứ đi đúng giờ của anh.” Hai người ngồi ở mép sân chờ xe quay đầu.",
+    "“Hợp đồng cũ của anh đã hết. Anh chỉ nhận buổi sáng này, chiều còn việc khác.” Sâm nhận đủ tiền ca đưa ra bến, kể cả giờ đợi báo. Lưu đáp: “Tôi biết. Anh cứ đi đúng giờ của anh.” Hai người ngồi ở mép sân chờ xe quay đầu.",
     "Những gói hàng quanh họ vẫn kịp xuống thuyền. Lưu nhìn theo, lòng nóng hơn chính cậu ngờ. Hủy chuyến để giữ giới hạn của tay vẫn làm cậu bực như vừa thua điều gì. Cậu quay mặt khỏi mạn thuyền.",
     "Mậu, người coi bến, mang tờ hẹn sửa, không hứa lối ván xong trước hoàng hôn. Ông chỉ bến phụ ngoài cửa mương, đường xe tới sát sàn ngang.",
     "Muốn đổi sang đó, thuyền phải neo đúng chỗ, hai đầu đều có người giúp. Lưu nghe từng điều kiện, không nhận lời khi chưa hỏi xong giá và người ở đầu kia.",
