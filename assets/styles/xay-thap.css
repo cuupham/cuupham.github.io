@@ -1,3 +1,136 @@
+.tower-page { padding-block-start: .5rem; }
+
+.xay-thap-game[data-game-id] {
+  --game-inline-limit: 42rem;
+  --game-cta-height: var(--touch);
+  --tower-gap: clamp(.375rem, 1vw, .875rem);
+  --tower-field: min(100%, calc(max(13rem, 100svh - 15rem) * 9 / 10));
+}
+
+.xay-thap-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.xay-thap-game .game-heading { justify-content: center; }
+
+.tower-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "tools" auto "feedback" auto / minmax(0, 1fr);
+  width: min(100%, var(--tower-field));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--tower-gap);
+}
+
+.tower-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+
+.tower-deck .tower-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.tower-hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.tower-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.tower-hud .stat-chip > span { letter-spacing: normal; }
+.tower-hud .stat-chip output { font-size: clamp(1rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
+
+.tower-side { grid-area: tools; min-width: 0; }
+.tower-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.tower-side .game-toolbar > :is(a, button) { width: 100%; min-width: var(--touch); margin: 0; }
+.tower-side .game-guide {
+  padding: 0;
+  margin: .5rem 0 0;
+  border: 0;
+  background: transparent;
+}
+.tower-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.tower-side .game-hint,
+.tower-deck #tower-feedback { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+.tower-deck #tower-feedback { grid-area: feedback; min-height: 2.7em; }
+
+.tower-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.tower-deck .overlay-panel { padding: .625rem; gap: .375rem; }
+.tower-deck .game-end-record { display: none; }
+.tower-deck .game-end-links { gap: .25rem; }
+.tower-deck .game-end-links > a { padding-inline: .4375rem; }
+
+.xay-thap-game:focus-visible #board { outline: 3px solid #baf5ec; outline-offset: -4px; }
+
+@media (max-width: 39.99rem) {
+  .tower-page { --gutter: .75rem; }
+  .tower-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .tower-page { padding-block-start: 1.25rem; }
+  .xay-thap-game[data-game-id] {
+    --game-inline-limit: 68rem;
+    --tower-rail: clamp(7rem, 14vw, 10rem);
+    --tower-field: min(35rem, calc(max(13rem, 100svh - 11.75rem) * 9 / 10));
+  }
+
+  .tower-deck {
+    grid-template: "stats board tools" max-content "feedback board tools" 1fr / var(--tower-rail) minmax(0, 1fr) var(--tower-rail);
+    width: min(100%, calc(var(--tower-field) + 2 * (var(--tower-rail) + var(--tower-gap))));
+  }
+  .tower-deck .tower-hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .tower-hud .stat-chip { padding-block: .625rem; }
+  .tower-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .tower-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .tower-page { padding-block-start: .5rem; }
+  .xay-thap-game[data-game-id] {
+    --tower-rail: clamp(7rem, 16vw, 8.5rem);
+    --tower-reserve: 5rem;
+    --tower-field: calc(max(11rem, 100svh - var(--tower-reserve)) * 9 / 10);
+    --game-cta-width: 8rem;
+  }
+
+  /* Keep the same physical proportions when mobile browser controls expand. */
+  .xay-thap-game .game-heading { position: absolute; clip-path: inset(50%); }
+  .tower-hud .stat-chip { padding-block: .375rem; }
+  .tower-hud .stat-chip > span { font-size: .6875rem; }
+  .tower-hud .stat-chip output { font-size: 1rem; }
+  .tower-side .game-toolbar { gap: .25rem; }
+  .tower-side .game-hint,
+  .tower-deck #tower-feedback { font-size: .8125rem; }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .xay-thap-game[data-game-id] { --tower-reserve: 5.5rem; }
+}
+
+.xay-thap-game[data-game-id]:fullscreen { padding-block: .5rem; }
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .xay-thap-game[data-game-id]:fullscreen { --tower-reserve: 1.5rem; }
+}
+
 .xay-thap-game #board {
   display: block;
   width: 100%;
@@ -5,6 +138,7 @@
   background: var(--arcade);
   cursor: pointer;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .xay-thap-cover {
