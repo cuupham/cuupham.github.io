@@ -109,6 +109,8 @@ for (const [width, height, colorScheme] of [[320, 700, 'dark'], [390, 844, 'ligh
 
     test('all stars and equal raw 2×2 choices share the same fully visible stage before and after the exact timers', async ({ page }) => {
       const errors = await openGame(page);
+      const timer = page.getByRole('timer', { name: 'Còn lại' });
+      await expect(timer).toHaveText('—');
       const ready = await metrics(page);
       const header = ready['.site-header'].bottom;
       expectInView(ready['#start'], width, height, header);
@@ -124,7 +126,13 @@ for (const [width, height, colorScheme] of [[320, 700, 'dark'], [390, 844, 'ligh
       await expect(page.locator('#answer-panel')).toBeHidden();
       await expect(page.locator('#round-status')).toBeFocused();
       await page.keyboard.press('1'); // No answers accepted while stars show.
-      await page.clock.runFor(2999);
+      await expect(timer).toHaveText('3,0 giây');
+      await page.clock.runFor(100);
+      await expect(timer).toHaveText('2,9 giây');
+      await page.clock.runFor(900);
+      await expect(timer).toHaveText('2,0 giây');
+      await page.clock.runFor(1999);
+      await expect(timer).toHaveText('0,1 giây');
       await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'watching');
       await assertStars(page, 4, width, height, header);
       await expect(page.locator('#answer-panel')).toBeHidden();
@@ -132,6 +140,9 @@ for (const [width, height, colorScheme] of [[320, 700, 'dark'], [390, 844, 'ligh
       await page.clock.runFor(1);
 
       await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'guessing');
+      await expect(timer).toHaveText('—');
+      await page.clock.runFor(250);
+      await expect(timer).toHaveText('—');
       await expect(page.locator(starsSelector)).toHaveCount(0);
       await expect(page.getByRole('spinbutton', { name: 'Nhập số sao' })).not.toBeFocused();
       expect((await metrics(page))['#play-area']).toEqual(stage);
@@ -145,10 +156,15 @@ for (const [width, height, colorScheme] of [[320, 700, 'dark'], [390, 844, 'ligh
       expect(await page.evaluate(() => scrollY)).toBe(playScroll);
       await rawCenter(page, '#start', true);
 
-      await page.clock.runFor(2849);
+      await expect(timer).toHaveText('2,9 giây');
+      await page.clock.runFor(50);
+      await expect(timer).toHaveText('2,8 giây');
+      await page.clock.runFor(2799);
+      await expect(timer).toHaveText('0,1 giây');
       await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'watching');
       await assertStars(page, 5, width, height, header);
       await page.clock.runFor(1);
+      await expect(timer).toHaveText('—');
       const near = await answerIndex(page, value => Math.abs(value - 5) === 1);
       await page.keyboard.press(String(near));
       await expect(page.locator('#score')).toHaveText('15');

@@ -22,7 +22,13 @@ const paceStatus = document.querySelector('#pace-status');
 const game = playArea.closest('[data-game-id]');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
-const rope = document.querySelector('#rope');
+const rig = document.querySelector('#rope');
+const athletes = {
+  player: [...rig.querySelectorAll('[data-pull-side="player"] i')],
+  rival: [...rig.querySelectorAll('[data-pull-side="rival"] i')],
+};
+const motions = new Map();
+const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
 const pullButton = document.querySelector('#pull');
 const restartButton = document.querySelector('#restart-match');
 const roundOutput = document.querySelector('#round');
@@ -74,9 +80,39 @@ function beep(frequency, duration = .16) {
   oscillator.stop(end);
 }
 
+function resetTugs() {
+  for (const animation of motions.values()) animation.cancel();
+  motions.clear();
+  rig.removeAttribute('data-moving');
+}
+
+function pulseTeam(side) {
+  rig.setAttribute('data-moving', '');
+  if (motionPreference.matches) return;
+
+  athletes[side].forEach((athlete, index) => {
+    const duration = index === 0 ? 178 : 216;
+    const crest = duration * .28;
+    const active = motions.get(athlete);
+    if (active?.playState === 'running') {
+      // Don't reset a forming tug on rapid input. A new tug during rest
+      // refreshes the brace on the same compositor animation.
+      if (active.currentTime > crest) active.currentTime = crest;
+      return;
+    }
+    if (!athlete.animate) return;
+    motions.set(athlete, athlete.animate([
+      { transform: 'skewX(7deg)' },
+      { transform: `skewX(${index === 0 ? 23 : 26}deg)`, offset: .28 },
+      { transform: 'skewX(11deg)', offset: .68 },
+      { transform: 'skewX(7deg)' },
+    ], { duration, easing: 'ease-out' }));
+  });
+}
+
 function renderRope() {
-  const shift = 22 * position / (Math.abs(position) + 1200);
-  rope.style.setProperty('--rope-shift', `${shift}%`);
+  const shift = 16 * position / (Math.abs(position) + 1200);
+  rig.style.setProperty('--rope-shift', `${shift}%`);
   const lead = position < 0 ? 'Đội bạn đang dẫn' : position > 0 ? 'Đội máy đang dẫn' : 'Dây ở giữa sân';
   if (ropePosition.textContent !== lead) ropePosition.textContent = lead;
 }
@@ -104,12 +140,17 @@ function renderPace(now) {
 }
 
 function advancePace(now) {
+  let pulled = false;
   while (pendingPulls && nextPacedPull <= now && nextPacedPull < deadline) {
     position -= PACE.force;
+    pulled = true;
     pendingPulls--;
     if (pendingPulls) nextPacedPull += PACE.spacingMs;
     else recoverUntil = nextPacedPull + PACE.recoveryMs;
+  }
+  if (pulled) {
     renderRope();
+    pulseTeam('player');
   }
   renderPace(now);
 }
@@ -121,6 +162,7 @@ function stopClock() {
 
 function finishRound() {
   stopClock();
+  resetTugs();
 
   let result = 'Hai đội hòa hiệp này.';
   if (position < 0) {
@@ -174,6 +216,7 @@ function advanceRound(now) {
       nextRivalPull += RIVAL_PULL_MS;
     }
     renderRope();
+    pulseTeam('rival');
   }
 
   if (paced) advancePace(now);
@@ -184,6 +227,7 @@ function advanceRound(now) {
 }
 
 function beginRound() {
+  resetTugs();
   round++;
   position = 0;
   pendingPulls = 0;
@@ -220,6 +264,7 @@ function pullRope() {
 
   position -= PLAYER_FORCE;
   renderRope();
+  pulseTeam('player');
   beep(460, .06);
 }
 
@@ -261,4 +306,5 @@ document.addEventListener('keydown', event => {
   if (!event.repeat) handlePull();
 });
 
+motionPreference.addEventListener('change', resetTugs);
 bestOutput.value = `${best} trận`;

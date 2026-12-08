@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/keo-co.css?v=694434120f98">
-  <script type="module" src="/src/pages/keo-co.js?v=9549bd355cef"></script>
+  <link rel="stylesheet" href="/assets/styles/keo-co.css?v=7db30b3dc3f0">
+  <script type="module" src="/src/pages/keo-co.js?v=a11dd3dd5555"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -103,9 +103,11 @@
               <span class="keo-co-rival">Đội máy</span>
             </div>
             <div class="keo-co-court" aria-hidden="true">
-              <div class="keo-co-team keo-co-player"><i></i><i></i></div>
-              <div class="keo-co-team keo-co-rival"><i></i><i></i></div>
-              <div class="keo-co-rope" id="rope"></div>
+              <div class="keo-co-rig" id="rope">
+                <div class="keo-co-rope"></div>
+                <div class="keo-co-team keo-co-player" data-pull-side="player"><i></i><i></i></div>
+                <div class="keo-co-team keo-co-rival" data-pull-side="rival"><i></i><i></i></div>
+              </div>
             </div>
           </div>
           <div class="keo-co-feedback">
