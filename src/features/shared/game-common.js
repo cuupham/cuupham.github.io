@@ -1,3 +1,5 @@
+import { GAMES } from '../../../data/games.js';
+
 // Hằng dùng chung giữa các game — mỗi giá trị chỉ định nghĩa ở đây.
 
 // Ngưỡng vuốt tối thiểu (px) để nhận một lần vuốt đổi hướng/trượt ô.
@@ -38,13 +40,55 @@ export function recordGamePlay(game) {
   } catch {
     return;
   }
-  game.querySelector('[data-game-played]').hidden = false;
+  const played = game.querySelector('[data-game-played]');
+  if (played) played.hidden = false;
+}
+
+function addGameGuide(game, metadata) {
+  const hint = game.querySelector('.game-hint');
+  const meta = game.querySelector('.game-meta');
+  if (metadata && meta) {
+    const category = meta.firstElementChild;
+    if (category) category.textContent = metadata.category;
+    const objective = document.createElement('p');
+    objective.className = 'game-objective';
+    objective.textContent = metadata.description;
+    meta.after(objective);
+  }
+  if (!hint || !meta) return;
+
+  // Keep the original node and ID: games use them for aria-describedby and tips.
+  const guide = document.createElement('section');
+  guide.className = 'game-guide';
+  guide.id = 'game-guide';
+  guide.tabIndex = -1;
+  const heading = document.createElement('h2');
+  heading.id = 'game-guide-heading';
+  heading.textContent = 'Cách chơi';
+  guide.setAttribute('aria-labelledby', heading.id);
+  hint.before(guide);
+  guide.append(heading, hint);
+
+  const link = document.createElement('a');
+  link.className = 'game-guide-link';
+  link.href = '#game-guide';
+  link.textContent = 'Cách chơi';
+  meta.append(link);
 }
 
 function initGamePage(game) {
   const { gameId, sameCategory, nearbyGames } = game.dataset;
+  const metadata = GAMES.find(entry => entry.id === gameId);
   const playArea = game.querySelector('.play-area');
-  const overlay = playArea.querySelector('[data-game-overlay]');
+  const canvas = playArea?.querySelector(':scope > canvas[width][height]');
+  // Prefer an explicitly authored layout. A wide intrinsic board can opt in
+  // automatically without maintaining an unrelated list of game IDs.
+  if (!game.dataset.gameLayout && canvas?.height > 0 && canvas.width / canvas.height >= 1.5) {
+    game.dataset.gameLayout = 'wide';
+  }
+  addGameGuide(game, metadata);
+  const overlay = playArea?.querySelector('[data-game-overlay]');
+  if (!overlay) return;
   const start = game.querySelector(`#${overlay.dataset.start}`);
   const replay = game.querySelector(`#${overlay.dataset.replay}`);
   const sharedReplay = replay.id === 'game-replay';
@@ -83,18 +127,24 @@ function initGamePage(game) {
   // or round feedback. Only a visible opening or replay control changes its style.
   function updateOverlay() {
     const visible = !overlay.hidden;
-    const opening = visible && !start.hidden && start.textContent.trim() === 'Bắt đầu';
+    const state = overlay.dataset.gameState;
+    const opening = visible && (state
+      ? state === 'opening'
+      : !start.hidden && start.textContent.trim() === 'Bắt đầu');
     const label = replay.textContent.trim();
-    const end = visible && (sharedReplay
-      ? playArea.dataset.phase === 'won'
-      : !replay.hidden && ['Chơi lại', 'Ván mới', 'Mê cung mới'].includes(label));
+    const end = visible && (state
+      ? state === 'result'
+      : sharedReplay
+        ? playArea.dataset.phase === 'won'
+        : !replay.hidden && ['Chơi lại', 'Ván mới', 'Mê cung mới'].includes(label));
 
     overlay.toggleAttribute('data-game-opening', opening);
     overlay.toggleAttribute('data-game-end', end);
     endLinks.hidden = !end;
     endRecord.hidden = !end;
     if (sharedReplay) replay.hidden = !end;
-    const variant = end && label !== 'Chơi lại';
+    // Explicit controllers own their localized action labels, including mode changes.
+    const variant = end && !state && label !== 'Chơi lại';
     if (variant) replay.setAttribute('aria-label', `Chơi lại · ${label}`);
     else if (replay.hasAttribute('data-game-replay-variant')) replay.removeAttribute('aria-label');
     replay.toggleAttribute('data-game-replay-variant', variant);
@@ -107,7 +157,9 @@ function initGamePage(game) {
     subtree: true, childList: true, characterData: true,
     attributes: true, attributeFilter: ['hidden'],
   };
-  overlayObserver.observe(overlay, { attributes: true, attributeFilter: ['hidden'] });
+  overlayObserver.observe(overlay, {
+    attributes: true, attributeFilter: ['hidden', 'data-game-state'],
+  });
   overlayObserver.observe(start, controlChanges);
   if (replay !== start && !sharedReplay) {
     overlayObserver.observe(replay, controlChanges);
@@ -134,13 +186,14 @@ function initGamePage(game) {
     else location.reload();
   });
 
-  const candidates = (sameCategory || nearbyGames || '').split(' ')
-    .filter(slug => slug && slug !== gameId);
-  next.addEventListener('click', () => {
-    if (!candidates.length) return;
-    const slug = candidates[Math.floor(Math.random() * candidates.length)];
-    next.href = `/games/${slug}.html`;
-  });
+  const categoryGames = metadata ? GAMES.filter(entry => entry.category === metadata.category) : [];
+  const upcoming = categoryGames.length > 1
+    ? categoryGames[(categoryGames.indexOf(metadata) + 1) % categoryGames.length]?.href
+    : null;
+  const legacy = (sameCategory || nearbyGames || '').split(' ').find(slug => slug && slug !== gameId);
+  // Assign a real URL up front for keyboard, context-menu and new-tab use.
+  // Do not sample Math.random() here: it can change the actual game's opening.
+  if (upcoming || legacy) next.href = upcoming ?? `/games/${legacy}.html`;
 
   // Keep touch controls outside the board reachable in fullscreen.
   const fullscreen = toolbar.querySelector('.game-fullscreen');

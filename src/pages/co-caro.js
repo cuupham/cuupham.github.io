@@ -37,6 +37,7 @@ let soundEnabled = true;
 
 const game = document.querySelector('.co-caro');
 const boardElement = game.querySelector('#board');
+const boardScroller = game.querySelector('.co-caro-board-scroll');
 const turn = game.querySelector('#turn');
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
@@ -364,21 +365,20 @@ soundButton.addEventListener('click', () => {
   if (soundEnabled) beep(560);
 });
 
-const boardScroller = document.createElement('div');
-boardScroller.className = 'co-caro-board-scroll';
-const panHint = document.createElement('p');
-panHint.className = 'co-caro-pan-hint';
-panHint.id = 'co-caro-pan-hint';
-panHint.textContent = 'Vuốt bàn cờ hoặc dùng phím mũi tên để cuộn.';
-boardElement.parentElement.before(panHint);
-boardElement.before(boardScroller);
-boardScroller.append(boardElement);
-boardElement.setAttribute('aria-describedby', 'co-caro-pan-hint game-hint');
+boardElement.setAttribute('aria-rowcount', SIZE);
+boardElement.setAttribute('aria-colcount', SIZE);
+game.querySelector('#board-center').addEventListener('click', () => {
+  selectCell(MIDDLE_CELL);
+  centerBoard();
+});
+
+function centerBoard() {
+  boardScroller.scrollTo(
+    Math.max(0, (boardElement.offsetWidth - boardScroller.clientWidth) / 2),
+    Math.max(0, (boardElement.offsetHeight - boardScroller.clientHeight) / 2),
+  );
+}
 
 buildBoard();
-const cellSize = cells[0].offsetWidth;
-boardScroller.scrollTo(
-  Math.round((boardElement.offsetWidth - boardScroller.clientWidth) / (2 * cellSize)) * cellSize,
-  Math.round((boardElement.offsetHeight - boardScroller.clientHeight) / (2 * cellSize)) * cellSize,
-);
+centerBoard();
 renderStats();

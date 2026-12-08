@@ -1,0 +1,111 @@
+/* The three clue quizzes share this presentation; cover art stays per game. */
+.game.clue-quiz-game .play-area {
+  --quiz-pad: clamp(.8rem, 3vw, 1.5rem);
+  padding: var(--quiz-pad);
+  overflow: visible;
+  background: var(--surface);
+}
+
+.game.clue-quiz-game .play-area .game-overlay {
+  position: static;
+  grid-template-columns: minmax(0, 1fr);
+  place-content: center;
+  padding: 0;
+  background: transparent;
+  color: var(--ink);
+}
+
+.game.clue-quiz-game .play-area .overlay-panel {
+  width: 100%;
+  border-color: var(--line);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.game.clue-quiz-game .play-area [data-game-end] .quiz-mode-actions { order: 1; }
+.game.clue-quiz-game .play-area[data-phase="playing"] .overlay-panel {
+  padding: .65rem .85rem;
+  border-radius: var(--control-radius);
+}
+.game.clue-quiz-game .play-area[data-phase="playing"] #game-status {
+  font-size: var(--font-sm);
+  color: var(--ink);
+}
+.game.clue-quiz-game .play-area[data-phase="playing"] .overlay-panel:has(#game-status[data-result]) {
+  border-color: var(--accent);
+}
+.game.clue-quiz-game :is(.quiz-mode-actions, #quiz, .quiz-next)[hidden],
+.game.clue-quiz-game .quiz-mode-actions .button[hidden] {
+  display: none;
+}
+
+.quiz-mode-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1);
+}
+.game.clue-quiz-game .quiz-mode-actions .button {
+  min-width: min(100%, 10rem);
+  min-height: 3.25rem;
+}
+.clue-quiz-game .quiz-mode-actions #practice {
+  color: var(--ink);
+  background: var(--surface);
+  border-color: var(--line);
+}
+.clue-quiz-game .quiz-mode-actions #practice:hover { border-color: var(--accent); }
+.game.clue-quiz-game .quiz-mode-actions .button:focus-visible,
+.game.clue-quiz-game #answers .button:focus-visible,
+.game.clue-quiz-game .quiz-next:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.clue-quiz-game #quiz {
+  width: min(100%, 48rem);
+  padding: 0;
+  margin: var(--space-2) auto 0;
+}
+.clue-quiz-game #clues {
+  padding-block: .8rem;
+  padding-inline: 2.1rem .9rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+}
+.clue-quiz-game #answers .button {
+  min-height: 3.25rem;
+  overflow-wrap: anywhere;
+}
+.clue-quiz-game #answers .button > span:first-child {
+  display: grid;
+  inline-size: 1.6rem;
+  block-size: 1.6rem;
+  flex: none;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: .35rem;
+  font-variant-numeric: tabular-nums;
+}
+.clue-quiz-game #answers .button[data-correct] { border: 2px solid var(--accent); }
+.clue-quiz-game #answers .button[data-correct]::after {
+  content: "✓";
+  margin-inline-start: auto;
+  font-weight: 800;
+}
+.clue-quiz-game #answers .button[data-wrong]::after {
+  content: "×";
+  margin-inline-start: auto;
+  font-weight: 800;
+}
+.clue-quiz-game .quiz-next {
+  min-height: 3.25rem;
+  margin-block-start: var(--space-2);
+  padding-inline: var(--space-3);
+}
+
+@media (max-width: 28rem) {
+  .clue-quiz-game #answers { grid-template-columns: minmax(0, 1fr); }
+  .clue-quiz-game .quiz-next { inline-size: 100%; }
+}

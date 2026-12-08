@@ -33,7 +33,9 @@ To add a story, register it in `data/stories.js`, set `trangChiTiet` to `truyen/
 
 ## Games
 
-Add `games/<id>.html` with a matching module under `src/pages/`, using the existing game pages as a guide. Add a card in `games/index.html` and an absolute sitemap entry. Update the home page game count.
+Add a record to `data/games.js` with the game ID, release time, Vietnamese title and description, category, canonical path, and cover. The library renders its cards from this registry; do not add a separate card to `games/index.html`.
+
+Add `games/<id>.html` with its matching controller under `src/pages/` and a root legacy redirect stub. Keep authored instructions accurate for every supported input device, reuse the shared player shell, and keep practice results out of classic records. Add an absolute sitemap entry and update the home game count and affected assertions. See the [game UX and architecture audit](docs/games/ux-audit-2026-12-08.md) for the player contracts and verification matrix.
 
 ## Legacy URLs
 
