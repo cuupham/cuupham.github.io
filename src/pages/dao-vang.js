@@ -1,177 +1,379 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import {
+  createGame, startGame, resetGame, advanceLevel, pauseGame, resumeGame,
+  stepGame, dropHook, useDynamite, buyItem, canBuyItem, ITEM_TYPES, SHOP_ITEMS,
+} from '../features/gold-miner/engine.js';
+import { renderMine } from '../features/gold-miner/renderer.js';
+import { BEST_CASH_KEY, BEST_LEVEL_KEY } from '../features/gold-miner/records.js';
 
 initThemeToggle();
 initReveal();
 
-const STORAGE_KEY = 'tobirift:dao-vang:best';
-const GAME_SECONDS = 60;
-const GOLD_WIDTH = 28;
-const ROCK_WIDTH = 74;
-const START_SPEED = 120;
-const END_SPEED = 360;
+const SOUND_KEY = 'tobirift:dao-vang:classic:sound';
+const numbers = new Intl.NumberFormat('vi-VN');
+const shortNumbers = new Intl.NumberFormat('vi-VN', {
+  notation: 'compact', maximumFractionDigits: 1,
+});
+const cash = value => `${numbers.format(value)} $`;
+const cashSmall = value => `${(value < 100_000 ? numbers : shortNumbers).format(value)} $`;
+const $ = id => document.getElementById(id);
 
-const playArea = document.querySelector('#play-area');
-const dial = document.querySelector('#dial');
-const needle = document.querySelector('#needle');
-const status = document.querySelector('#game-status');
-const summary = document.querySelector('#game-summary');
-const start = document.querySelector('#start');
-const actions = document.querySelector('#game-actions');
-const dig = document.querySelector('#dig');
-const scoreOutput = document.querySelector('#score');
-const timeOutput = document.querySelector('#time');
-const hitsOutput = document.querySelector('#hits');
-const bestOutput = document.querySelector('#best');
+const canvas = $('gold-canvas');
+const playArea = $('play-area');
+const overlay = playArea.querySelector('[data-game-overlay]');
+const start = $('start');
+const resume = $('gold-resume');
+const reset = $('gold-reset');
+const drop = $('drop-hook');
+const dynamite = $('use-dynamite');
+const pause = $('gold-pause');
+const sound = $('gold-sound');
+const shop = $('shop');
+const shopTitle = $('shop-title');
+const shopList = $('gold-shop-list');
+const next = $('next-level');
+const eventText = $('gold-event');
+const state = createGame();
 
-let best = readBest();
-let score = 0;
-let hits = 0;
-let startedAt;
-let angle;
-let goldStart;
-let rockStart;
+let best = readNumber(BEST_CASH_KEY);
+let bestLevel = readNumber(BEST_LEVEL_KEY);
+let muted = readStorage(SOUND_KEY) === 'off';
+let frame = null;
+let previousTime;
+let shownPhase;
+let shownEvent;
 let audio;
 
-function readBest() {
-  try {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    const value = Number(stored);
-    if (stored && Number.isSafeInteger(value)) return value;
-  } catch {}
-  return null;
+function readStorage(key) {
+  try { return localStorage.getItem(key); } catch { return null; }
+}
+
+function readNumber(key) {
+  const value = Number(readStorage(key));
+  return Number.isSafeInteger(value) && value > 0 ? value : 0;
+}
+
+function writeStorage(key, value) {
+  try { localStorage.setItem(key, String(value)); } catch { /* The game works without storage. */ }
+}
+
+function saveRecords(event) {
+  if (state.cash > best) {
+    best = state.cash;
+    writeStorage(BEST_CASH_KEY, best);
+  }
+  if (event.type === 'round-pass' && state.level > bestLevel) {
+    bestLevel = state.level;
+    writeStorage(BEST_LEVEL_KEY, bestLevel);
+  }
+}
+
+function updateOutput(id, display, title = display) {
+  const element = $(id);
+  if (element.value !== display) element.value = display;
+  if (element.title !== title) element.title = title;
+}
+
+function updateScores() {
+  updateOutput('score', cashSmall(state.cash), cash(state.cash));
+  updateOutput('target', cashSmall(state.target), cash(state.target));
+  const seconds = Math.ceil(state.timeLeft);
+  updateOutput('time', `${seconds} giây`);
+  $('time').toggleAttribute('data-time-low', seconds > 0 && seconds <= 10);
+  updateOutput('level', numbers.format(state.level));
+  updateOutput('dynamite-count', numbers.format(state.dynamite));
+  updateOutput('hits', numbers.format(state.totalHits));
+  updateOutput('best', best ? cashSmall(best) : '—',
+    best ? `${cash(best)} · Ải cao nhất đã vượt: ${bestLevel}` : 'Chưa có kỷ lục');
 }
 
 function unlockAudio() {
-  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
-  if (!AudioContext) return;
-
+  const Audio = window.AudioContext ?? window.webkitAudioContext;
+  if (!Audio || muted) return;
   try {
-    audio ??= new AudioContext();
-    if (audio.state !== 'running') void audio.resume().catch(() => {});
-  } catch {}
+    audio ??= new Audio();
+    if (audio.state === 'suspended') void audio.resume().catch(() => {});
+  } catch { /* Sound is optional. */ }
 }
 
-function beep(frequency) {
-  if (audio?.state !== 'running') return;
-
-  const now = audio.currentTime;
-  const end = now + .14;
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  oscillator.frequency.setValueAtTime(frequency, now);
-  gain.gain.setValueAtTime(.08, now);
-  gain.gain.exponentialRampToValueAtTime(.001, end);
-  oscillator.connect(gain).connect(audio.destination);
-  oscillator.start(now);
-  oscillator.stop(end);
-}
-
-function updateHud() {
-  scoreOutput.value = score;
-  hitsOutput.value = hits;
-  bestOutput.value = best ?? '—';
-}
-
-function chooseZones() {
-  goldStart = Math.random() * 360;
-  rockStart = 52 + Math.random() * 200;
-  dial.style.setProperty('--gold-start', `${goldStart}deg`);
-  dial.style.setProperty('--rock-start', `${rockStart}deg`);
-}
-
-function updateClock(elapsed) {
-  const averageSpeed = START_SPEED + (END_SPEED - START_SPEED) * elapsed / (2 * GAME_SECONDS);
-  angle = (elapsed * averageSpeed) % 360;
-  needle.style.rotate = `${angle}deg`;
-
-  const remaining = `${Math.ceil(GAME_SECONDS - elapsed)} giây`;
-  if (timeOutput.value !== remaining) timeOutput.value = remaining;
-}
-
-function finishGame() {
-  best = Math.max(score, best ?? score, readBest() ?? score);
-  try {
-    localStorage.setItem(STORAGE_KEY, String(best));
-  } catch {}
-
-  updateHud();
-  timeOutput.value = '0 giây';
-  playArea.dataset.phase = 'finished';
-  actions.hidden = true;
-  status.textContent = 'Kết thúc ván chơi';
-  summary.textContent = `Tổng điểm ${score} · Số lần trúng vàng ${hits} · Kỷ lục ${best} điểm`;
-  start.textContent = 'Chơi lại';
-  start.hidden = false;
-  start.focus({ preventScroll: true });
-}
-
-function animate(now) {
-  const elapsed = Math.max(0, now - startedAt) / 1000;
-  if (elapsed >= GAME_SECONDS) {
-    finishGame();
-    return;
-  }
-
-  updateClock(elapsed);
-  requestAnimationFrame(animate);
-}
-
-function digForGold() {
-  if (playArea.dataset.phase !== 'playing' || performance.now() - startedAt >= GAME_SECONDS * 1000) return;
-
-  // Score against the angle shown in the most recent frame.
-  const offset = (angle - goldStart + 360) % 360;
-  if (offset < GOLD_WIDTH) {
-    score += 10;
-    hits++;
-    status.textContent = 'Trúng vàng! +10 điểm';
-    beep(880);
-  } else if (offset >= rockStart && offset < rockStart + ROCK_WIDTH) {
-    score -= 5;
-    status.textContent = 'Trúng đá! −5 điểm';
-    beep(165);
-  } else {
-    status.textContent = 'Đào hụt. 0 điểm';
-    beep(370);
-  }
-
-  updateHud();
-  chooseZones();
-}
-
-function beginGame() {
-  unlockAudio();
-  score = 0;
-  hits = 0;
-  startedAt = performance.now();
-  chooseZones();
-  updateHud();
-  updateClock(0);
-  playArea.dataset.phase = 'playing';
-  status.textContent = 'Canh kim rồi đào!';
-  summary.textContent = '';
-  start.hidden = true;
-  actions.hidden = false;
-  dig.focus({ preventScroll: true });
-  requestAnimationFrame(animate);
-}
-
-dial.style.setProperty('--gold-width', `${GOLD_WIDTH}deg`);
-dial.style.setProperty('--rock-width', `${ROCK_WIDTH}deg`);
-start.addEventListener('click', beginGame);
-dig.addEventListener('click', digForGold);
-
-document.addEventListener('keydown', event => {
-  if ((event.key !== ' ' && event.key !== 'Enter') || event.altKey ||
-      event.ctrlKey || event.metaKey || event.defaultPrevented) return;
-
-  if (playArea.dataset.phase !== 'playing') return;
-  if (event.target !== dig &&
-      event.target.closest('button, a, input, select, textarea, [contenteditable]')) return;
-
-  event.preventDefault();
-  if (!event.repeat) digForGold();
+const tones = Object.freeze({
+  drop: [440, 250], catch: [300, 440], collect: [620, 1050],
+  blast: [140, 55], 'round-pass': [440, 880], 'round-fail': [390, 190], purchase: [480, 670],
 });
 
-updateHud();
+function playSound(type) {
+  if (!tones[type] || muted || audio?.state !== 'running') return;
+  const now = audio.currentTime;
+  const duration = type === 'blast' ? .21 : .12;
+  const oscillator = audio.createOscillator();
+  const gain = audio.createGain();
+  oscillator.type = type === 'blast' ? 'triangle' : 'sine';
+  oscillator.frequency.setValueAtTime(tones[type][0], now);
+  oscillator.frequency.exponentialRampToValueAtTime(tones[type][1], now + duration);
+  gain.gain.setValueAtTime(.045, now);
+  gain.gain.exponentialRampToValueAtTime(.001, now + duration);
+  oscillator.connect(gain).connect(audio.destination);
+  oscillator.start(now);
+  oscillator.stop(now + duration);
+}
+
+function updateSound() {
+  sound.setAttribute('aria-pressed', String(!muted));
+  sound.textContent = muted ? 'Đã tắt tiếng' : 'Âm thanh';
+}
+
+function announceEvent(event) {
+  if (!event || shownEvent === event.id) return;
+  shownEvent = event.id;
+  saveRecords(event);
+  playSound(event.type);
+  const itemName = ITEM_TYPES[event.itemType]?.name ?? 'vật phẩm';
+  switch (event.type) {
+    case 'round-start':
+      eventText.textContent = `Ải ${state.level} · Kiếm đủ ${cash(state.target)}.`;
+      break;
+    case 'catch':
+      eventText.textContent = `Đang kéo ${itemName.toLowerCase()}.`;
+      break;
+    case 'miss':
+      eventText.textContent = 'Móc hụt. Canh lại hướng.';
+      break;
+    case 'blast':
+      eventText.textContent = 'Đã bỏ vật đang kéo. Móc sẽ quay về.';
+      break;
+    case 'collect':
+      if (event.reward === 'dynamite') eventText.textContent = 'Túi bí ẩn: thêm một thuốc nổ!';
+      else if (event.reward === 'strength') eventText.textContent = 'Túi bí ẩn: kéo nhanh hơn trong ải này!';
+      else eventText.textContent = `Kéo được ${itemName.toLowerCase()} · +${cash(event.amount)}`;
+      break;
+    case 'round-pass':
+      eventText.textContent = `Đã vượt ải ${state.level}.`;
+      break;
+    case 'round-fail':
+      eventText.textContent = `Chưa đủ chỉ tiêu của ải ${state.level}.`;
+      break;
+    case 'resume':
+      eventText.textContent = 'Tiếp tục đào.';
+      break;
+    default:
+      break;
+  }
+}
+
+function rebuildShop() {
+  const rows = state.shop.map(offer => {
+    const card = document.createElement('li');
+    card.className = 'gold-shop-card';
+    const copy = document.createElement('div');
+    const name = document.createElement('h3');
+    name.textContent = offer.name;
+    const desc = document.createElement('p');
+    desc.id = `shop-desc-${offer.id}`;
+    desc.textContent = offer.description;
+    copy.append(name, desc);
+    const buy = document.createElement('button');
+    buy.type = 'button';
+    buy.className = 'button';
+    buy.dataset.buyItem = offer.id;
+    buy.setAttribute('aria-describedby', desc.id);
+    card.append(copy, buy);
+    return card;
+  });
+  shopList.replaceChildren(...rows);
+  shopTitle.textContent = `Vượt ải ${state.level} · Cửa hàng`;
+  $('shop-status').textContent = '';
+  updateOffers();
+}
+
+function updateOffers() {
+  $('shop-cash').textContent = `Tiền của bạn: ${cash(state.cash)}`;
+  const reserve = $('shop-reserve');
+  reserve.hidden = state.minCashAfterShop <= 0;
+  if (!reserve.hidden) {
+    reserve.textContent = `Giữ ít nhất ${cash(state.minCashAfterShop)} để còn đủ cơ hội qua ải sau.`;
+  }
+  for (const offer of state.shop) {
+    const buy = shopList.querySelector(`[data-buy-item="${offer.id}"]`);
+    if (!buy) continue;
+    buy.disabled = !canBuyItem(state, offer.id);
+    const why = state.cash < offer.price ? 'Thiếu tiền' : 'Cần giữ tiền';
+    buy.textContent = offer.sold ? 'Đã mua' : cash(offer.price);
+    buy.title = !offer.sold && buy.disabled ? why : '';
+    buy.setAttribute('aria-label', offer.sold ? `Đã mua ${offer.name}` :
+      `Mua ${offer.name} với ${cash(offer.price)}${buy.disabled ? `, ${why.toLowerCase()}` : ''}`);
+  }
+}
+
+function displayPhase(phase, focus) {
+  const playing = phase === 'playing';
+  const shopping = phase === 'shop';
+  const paused = phase === 'paused';
+  const over = phase === 'over';
+  shop.hidden = !shopping;
+  overlay.hidden = playing || shopping;
+  overlay.dataset.gameState = over ? 'result' : paused ? 'paused' : 'opening';
+  start.hidden = phase !== 'ready' && !over;
+  resume.hidden = !paused;
+  start.textContent = over ? 'Chơi lại' : 'Bắt đầu';
+  if (paused) {
+    $('game-status').textContent = 'Đã tạm dừng';
+    $('game-summary').textContent = 'Bấm Tiếp tục hoặc P để đào tiếp.';
+  } else if (over) {
+    $('game-status').textContent = `Chưa qua ải ${state.level}`;
+    $('game-summary').textContent = `Đã kiếm ${cash(state.cash)} / ${cash(state.target)}.`;
+  } else if (phase === 'ready') {
+    $('game-status').textContent = 'Đến giờ xuống mỏ!';
+    $('game-summary').textContent = 'Thả móc, kéo vàng và đạt chỉ tiêu trước khi hết giờ.';
+    eventText.textContent = '';
+  }
+  if (shopping) rebuildShop();
+  if (focus && !document.hidden) {
+    const target = shopping ? shopTitle : paused ? resume : playing ? drop : start;
+    target.focus({ preventScroll: true });
+    if (shopping) target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+}
+
+function setDisabled(button, disabled) {
+  if (button.disabled !== disabled) button.disabled = disabled;
+}
+
+function sync({ focus = false } = {}) {
+  const phase = state.paused ? 'paused' : state.phase;
+  const changed = shownPhase !== phase;
+  if (changed) playArea.dataset.phase = phase;
+  const playing = phase === 'playing';
+  const reeling = playing && state.hook.mode !== 'swing';
+  // Keep the focused drop button in the tab order while a rope moves.
+  setDisabled(drop, !playing);
+  if (drop.hasAttribute('data-reeling') !== reeling) {
+    drop.toggleAttribute('data-reeling', reeling);
+    if (reeling) drop.setAttribute('aria-disabled', 'true');
+    else drop.removeAttribute('aria-disabled');
+  }
+  setDisabled(dynamite, !playing || !state.dynamite || state.hook.cargoId === null);
+  setDisabled(pause, !playing);
+  setDisabled(reset, phase === 'ready');
+
+  updateScores();
+  announceEvent(state.event);
+  if (changed) {
+    shownPhase = phase;
+    displayPhase(phase, focus || phase === 'shop' || phase === 'over');
+  }
+  if (state.phase !== 'shop') renderMine(canvas, state);
+}
+
+function tick(now) {
+  frame = null;
+  if (state.phase !== 'playing' || state.paused) return;
+  const elapsed = Math.max(0, (now - previousTime) / 1000);
+  previousTime = now;
+  stepGame(state, elapsed);
+  sync();
+  if (state.phase === 'playing' && !state.paused) frame = requestAnimationFrame(tick);
+}
+
+function run() {
+  if (frame !== null) return;
+  previousTime = performance.now();
+  frame = requestAnimationFrame(tick);
+}
+
+function stop() {
+  if (frame !== null) cancelAnimationFrame(frame);
+  frame = null;
+}
+
+function begin() {
+  unlockAudio();
+  if (!startGame(state)) return;
+  sync({ focus: true });
+  run();
+}
+
+function requestDrop() {
+  if (!dropHook(state)) return;
+  sync();
+}
+
+function requestDynamite() {
+  if (!useDynamite(state)) return;
+  sync();
+  drop.focus({ preventScroll: true });
+}
+
+function requestPause() {
+  if (!pauseGame(state)) return;
+  stop();
+  sync({ focus: true });
+}
+
+function requestResume() {
+  if (!resumeGame(state)) return;
+  unlockAudio();
+  sync({ focus: true });
+  run();
+}
+
+start.addEventListener('click', begin);
+drop.addEventListener('click', requestDrop);
+canvas.addEventListener('click', requestDrop);
+dynamite.addEventListener('click', requestDynamite);
+pause.addEventListener('click', requestPause);
+resume.addEventListener('click', requestResume);
+reset.addEventListener('click', () => {
+  stop();
+  resetGame(state);
+  sync({ focus: true });
+});
+sound.addEventListener('click', () => {
+  muted = !muted;
+  writeStorage(SOUND_KEY, muted ? 'off' : 'on');
+  if (!muted) { unlockAudio(); playSound('collect'); }
+  updateSound();
+});
+shopList.addEventListener('click', event => {
+  const button = event.target.closest('[data-buy-item]');
+  if (!button || !buyItem(state, button.dataset.buyItem)) return;
+  $('shop-status').textContent = `Đã mua ${SHOP_ITEMS[button.dataset.buyItem].name}.`;
+  updateOffers();
+  next.focus({ preventScroll: true });
+  sync();
+});
+next.addEventListener('click', () => {
+  if (!advanceLevel(state)) return;
+  sync({ focus: true });
+  const box = playArea.getBoundingClientRect();
+  if (box.top < 0 || box.bottom > window.innerHeight) playArea.scrollIntoView({ block: 'nearest' });
+  run();
+});
+
+document.addEventListener('keydown', event => {
+  if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented ||
+      event.target.closest('input, select, textarea, [contenteditable]') || state.phase !== 'playing') return;
+  const key = event.key.toLowerCase();
+  if (key === 'p') {
+    event.preventDefault();
+    if (state.paused) requestResume();
+    else requestPause();
+  } else if (!state.paused && (key === 'arrowdown' || (
+    key === ' ' && !event.target.closest('button, a')
+  ))) {
+    event.preventDefault();
+    requestDrop();
+  } else if (!state.paused && (key === 'arrowup' || key === 'd')) {
+    event.preventDefault();
+    requestDynamite();
+  }
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) requestPause();
+});
+new ResizeObserver(() => {
+  if (state.phase !== 'shop') renderMine(canvas, state);
+}).observe(playArea);
+
+updateSound();
+sync();
