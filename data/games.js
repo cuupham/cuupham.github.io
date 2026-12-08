@@ -81,13 +81,11 @@ export const GAMES = [
     id: "dao-vang",
     releasedAt: "2026-12-03T06:31:57+00:00",
     title: "Đào vàng",
-    description: "Canh kim chỉ vào vùng vàng để ghi điểm trong 60 giây.",
+    description: "Canh móc để kéo vàng, kim cương và túi bí ẩn. Kiếm đủ tiền trong 60 giây, mua đồ giữa ải rồi xuống mỏ mới.",
     category: "Phản xạ",
     href: "/games/dao-vang.html",
     cover: `
-      <span class="dao-vang-cover">
-        <i class="dao-vang-needle"></i><i class="dao-vang-hub"></i>
-      </span>
+      <img class="game-thumb-img" src="/assets/images/games/dao-vang-classic/cover.svg" alt="" width="320" height="220" loading="lazy">
     `,
   },
   {
