@@ -6,8 +6,11 @@ initReveal();
 
 const game = document.querySelector('.xep-mau');
 const board = game.querySelector('#board');
+const deck = game.querySelector('.xep-mau-deck');
+const siteHeader = document.querySelector('.site-header');
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
+const summary = game.querySelector('#game-summary');
 const moveStatus = game.querySelector('#move-status');
 const start = game.querySelector('#start');
 const actions = game.querySelector('.game-actions');
@@ -49,6 +52,9 @@ const buttons = Array.from({ length: tubeCount }, (_, index) => {
   number.className = 'xep-mau-number';
   number.textContent = index + 1;
   number.setAttribute('aria-hidden', 'true');
+  const count = document.createElement('span');
+  count.className = 'xep-mau-count';
+  number.append(count);
   button.append(rack, number);
   return button;
 });
@@ -115,8 +121,10 @@ function renderBoard() {
   buttons.forEach((button, index) => {
     const tube = tubes[index];
     const stack = tube.map(color => colors[color].name).reverse().join(', ');
-    button.setAttribute('aria-label', tube.length ? `Ống ${index + 1}, từ trên xuống: ${stack}` : `Ống ${index + 1}, trống`);
+    const count = `${tube.length}/${capacity}`;
+    button.setAttribute('aria-label', tube.length ? `Ống ${index + 1}, ${count} bóng, từ trên xuống: ${stack}` : `Ống ${index + 1}, trống`);
     button.setAttribute('aria-pressed', String(selected === index));
+    button.querySelector('.xep-mau-count').textContent = count;
     button.firstElementChild.replaceChildren(...tube.map(color => {
       const ball = document.createElement('span');
       ball.className = 'xep-mau-ball';
@@ -161,24 +169,46 @@ function beep(frequency, duration, delay = 0) {
   };
 }
 
+function announce(message, tone = '') {
+  moveStatus.textContent = message;
+  moveStatus.dataset.tone = tone;
+}
+
+function fitDeck() {
+  const rect = deck.getBoundingClientRect();
+  if (document.fullscreenElement === game) {
+    if (rect.height + 8 <= innerHeight && (rect.top < 0 || rect.bottom > innerHeight)) game.scrollTop = 0;
+    return;
+  }
+  const headerBottom = Math.max(0, siteHeader.getBoundingClientRect().bottom);
+  if (rect.height > innerHeight - headerBottom) return;
+  if (rect.top < headerBottom || rect.bottom > innerHeight) {
+    window.scrollBy({ top: rect.top - headerBottom - 4, behavior: 'instant' });
+  }
+}
+
 function startRound() {
   void enableAudio();
   tubes = startingLayout.map(tube => tube.slice());
   history.length = 0;
   selected = null;
   running = true;
-  moveStatus.textContent = '';
+  deck.dataset.phase = 'playing';
+  announce('Chọn một ống có bóng.');
   overlay.hidden = true;
   actions.hidden = false;
   replay.hidden = false;
   board.inert = false;
   renderBoard();
   renderStats();
+  fitDeck();
   buttons[0].focus({ preventScroll: true });
 }
 
 function finishRound() {
+  const focusWasInBoard = board.contains(document.activeElement);
   running = false;
+  deck.dataset.phase = 'finished';
   const saved = readBest();
   best = Math.min(best, saved, history.length);
   try {
@@ -187,33 +217,42 @@ function finishRound() {
   renderStats(true);
   board.inert = true;
   replay.hidden = true;
-  status.textContent = `Bạn thắng! ${history.length} nước đi, ${scoreOutput.value} điểm.`;
+  status.textContent = 'Bạn thắng!';
+  summary.textContent = `${history.length} nước đi, ${scoreOutput.value} điểm.`;
+  announce(`${status.textContent} ${summary.textContent}`);
   start.textContent = 'Chơi lại';
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
-  start.focus({ preventScroll: true });
+  if (focusWasInBoard) start.focus({ preventScroll: true });
   beep(659, .12, .08);
   beep(880, .18, .18);
 }
 
 function selectTube(index) {
   if (!running) return;
-  moveStatus.textContent = '';
   const target = tubes[index];
 
   if (selected === index) {
     selected = null;
+    announce(`Đã bỏ chọn ống ${index + 1}.`);
   } else if (selected === null) {
-    if (target.length) selected = index;
+    if (target.length) {
+      selected = index;
+      announce(`Đã chọn ống ${index + 1}, bóng ${colors[target.at(-1)].name}.`);
+    } else {
+      announce(`Ống ${index + 1} đang trống.`, 'invalid');
+    }
   } else {
     const source = tubes[selected];
     if (target.length === capacity || (target.length > 0 && target.at(-1) !== source.at(-1))) {
-      moveStatus.textContent = target.length === capacity ? 'Ống đích đã đầy.' : 'Hai bóng trên cùng khác màu.';
+      announce(target.length === capacity ? 'Ống đích đã đầy.' : 'Hai bóng trên cùng khác màu.', 'invalid');
       return;
     }
     const from = selected;
     moveBall(tubes, from, index);
     history.push([from, index]);
     selected = null;
+    announce(`Đã chuyển bóng ${colors[target.at(-1)].name} từ ống ${from + 1} sang ống ${index + 1}.`);
     beep(523, .09);
   }
 
@@ -227,7 +266,7 @@ undo.addEventListener('click', () => {
   const [from, to] = history.pop();
   moveBall(tubes, to, from);
   selected = null;
-  moveStatus.textContent = 'Đã hoàn tác một nước đi.';
+  announce('Đã hoàn tác một nước đi.');
   renderBoard();
   renderStats();
   if (undo.disabled) buttons[from].focus({ preventScroll: true });
@@ -237,6 +276,11 @@ replay.addEventListener('click', startRound);
 shuffle.addEventListener('click', () => {
   startingLayout = shuffledLayout(startingLayout);
   startRound();
+  announce('Đã xáo ván mới. Chọn một ống có bóng.');
+});
+
+document.addEventListener('fullscreenchange', () => {
+  if (deck.contains(document.activeElement)) requestAnimationFrame(fitDeck);
 });
 
 renderBoard();
