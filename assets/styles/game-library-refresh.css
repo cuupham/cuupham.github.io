@@ -87,7 +87,7 @@
   font-size: .9rem;
   font-weight: 650;
 }
-.game-library-toolbar :is(input, select) { min-inline-size: 0; font-weight: 400; }
+.game-library-toolbar input { min-inline-size: 0; font-weight: 400; }
 .games-page .game-library-filters {
   align-items: flex-start;
   flex-wrap: wrap;
