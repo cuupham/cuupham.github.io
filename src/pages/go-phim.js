@@ -16,6 +16,9 @@ const BEEPS = {
   timeout: [640, 320, .28],
 };
 
+const game = document.querySelector('.go-phim-game');
+const deck = document.querySelector('#letter-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const board = document.querySelector('#letter-board');
 const lanes = [...board.querySelectorAll('.go-phim-lane')];
@@ -140,7 +143,7 @@ function finishGame(reason) {
   } catch {}
 
   gameStatus.textContent = reason === 'timeout' ? 'Hết giờ!' : 'Hết mạng!';
-  summary.textContent = `Tổng điểm ${score} · Số chữ đúng ${hits} · Kỷ lục ${best} điểm`;
+  summary.textContent = `Tổng điểm ${score} · Số chữ đúng ${hits}`;
   status.textContent = 'Ván chơi đã kết thúc.';
   start.textContent = 'Chơi lại';
   overlay.hidden = false;
@@ -185,6 +188,19 @@ function tick() {
   frame = requestAnimationFrame(tick);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 start.addEventListener('click', () => {
   if (playArea.dataset.phase === 'playing') return;
   unlockAudio();
@@ -196,16 +212,16 @@ start.addEventListener('click', () => {
   livesOutput.value = lives;
   best = Math.max(best, loadBest());
   bestOutput.value = best;
-  startedAt = performance.now();
-  endsAt = startedAt + GAME_MS;
-  updateClock(startedAt);
-
   playArea.dataset.phase = 'playing';
   board.inert = false;
   overlay.hidden = true;
   status.textContent = 'Đang chơi.';
   board.focus({ preventScroll: true });
-  board.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  // Restore the whole deck before any letters or the clock can advance.
+  showPlayDeck();
+  startedAt = performance.now();
+  endsAt = startedAt + GAME_MS;
+  updateClock(startedAt);
   spawnTile(startedAt);
   frame = requestAnimationFrame(tick);
 });
@@ -222,6 +238,13 @@ document.addEventListener('keydown', event => {
     status.textContent = `Không có chữ ${letter} đang rơi.`;
     beep('wrong');
   }
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (playArea.dataset.phase === 'playing' && (fullscreen || wasFullscreen)) requestAnimationFrame(showPlayDeck);
+  wasFullscreen = fullscreen;
 });
 
 bestOutput.value = best;
