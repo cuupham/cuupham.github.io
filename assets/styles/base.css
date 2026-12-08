@@ -51,6 +51,8 @@
   --search-icon-size: 1.25rem;
   --search-stroke: 2;
   --control-radius: .375rem;
+  --control-line: color-mix(in srgb, var(--ink) 52%, var(--surface));
+  --library-panel: linear-gradient(155deg, color-mix(in srgb, var(--accent) 5%, var(--surface)), var(--surface) 78%);
   --panel-radius: .75rem;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   /* Độ rộng đo tối đa cho khối văn bản. */
@@ -191,6 +193,9 @@ a { color: inherit; text-decoration: none; }
 }
 
 .site-header.is-scrolled { box-shadow: var(--header-shadow); }
+
+/* The wordmark already goes home; one focusable home link in each header. */
+.site-header:has(> .wordmark[href="/"]) > .site-nav > a[href="/"] { display: none; }
 
 .site-nav {
   display: flex;
@@ -474,12 +479,19 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
 #story-grid, .game-list, .article-list { scroll-margin-top: .5rem; }
 #story-grid:focus, .game-list:focus, .article-list:focus { outline: none; }
 
-/* Keep all four destinations in view at the 390px catalog/reader width. */
+/* Keep the three sections in view without removing the brand name. */
 @media (max-width: 47.99rem) {
   .site-header { gap: .25rem; }
-  .site-header:not(:has(+ :is(.game-page, .games-page))) .wordmark { font-size: 0; gap: 0; padding-inline: .5625rem; }
+  .site-header .wordmark { font-size: 1rem; gap: .375rem; }
   .site-header .site-nav { gap: 0; }
   .site-header .site-nav a { padding-inline: .375rem; font-size: .8125rem; }
+}
+@media (max-width: 23rem) {
+  .site-header:not(:has(+ :is(.game-page, .games-page))) .wordmark {
+    font-size: 0;
+    gap: 0;
+    padding-inline: .5625rem;
+  }
 }
 .not-found-page { padding-block: var(--space-4) var(--space-5); }
 .not-found-panel { max-width: 60rem; margin-inline: auto; padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--story-card-line); border-radius: var(--story-card-radius); background: var(--surface); }

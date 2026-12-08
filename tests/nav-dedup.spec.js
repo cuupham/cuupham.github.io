@@ -5,7 +5,7 @@ const root = resolve(__dirname, '..');
 const evidence = process.env.NAV_DEDUP_EVIDENCE;
 const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
-test('every static header keeps only the logo and primary home link; headings have no decorative dot', async ({ page }) => {
+test('every static header keeps the wordmark and an unstyled fallback; headings have no decorative dot', async ({ page }) => {
   for (const folder of ['', 'truyen', 'games', 'bai-viet']) {
     for (const file of readdirSync(resolve(root, folder)).filter(file => file.endsWith('.html'))) {
       const source = readFileSync(resolve(root, folder, file), 'utf8');
@@ -41,8 +41,10 @@ for (const [name, path, title] of [['homepage', '/', 'Kho sáng tác'], ['truyen
       }
       const header = page.locator('.site-header');
       await expect(page.getByRole('heading', { name: title, exact: true })).toBeVisible();
-      const home = header.getByRole('link', { name: 'Trang chủ', exact: true });
-      await expect(home).toHaveCount(1);
+      await expect(header.getByRole('link', { name: 'Trang chủ', exact: true })).toHaveCount(0);
+      const home = header.getByRole('link', { name: 'Tobirift', exact: true });
+      await expect(home).toHaveAttribute('href', '/');
+      await expect(header.locator('a[href="/"]:visible')).toHaveCount(1);
       await expect(home).toBeVisible();
       await home.focus();
       await expect(home).toBeFocused();

@@ -48,8 +48,8 @@ for (const width of [1440,390]) for (const theme of ['light','dark']) {
     await expect(cards.locator('.gateway-arrow,button,.button')).toHaveCount(0);
     for(const heading of await page.locator('.library h1, .library h2').all()) await expect(heading).not.toHaveText(/\.$/);
     const header=page.locator('.library .site-header');
-    await expect(header.getByRole('link',{name:'Trang chủ',exact:true})).toHaveCount(1);
-    for(const link of await header.locator('.site-nav a').all()) {
+    await expect(header.getByRole('link',{name:'Trang chủ',exact:true})).toHaveCount(0);
+    for(const link of await header.locator('.site-nav a:visible').all()) {
       const [r,n]=await Promise.all([link.boundingBox(),header.locator('.site-nav').boundingBox()]);
       expect(r.x).toBeGreaterThanOrEqual(n.x-1);expect(r.x+r.width).toBeLessThanOrEqual(n.x+n.width+1);
     }
