@@ -112,7 +112,8 @@
   --welcome-heading: #f5f4f0;
   --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
   --welcome-button-shadow: 0 0 0 1px rgba(255,255,255,.45), 0 8px 24px rgba(6,12,24,.35);
-  background: #141414;
+  --welcome-mobile-ground: #2b332d;
+  background-color: #141414;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .welcome {
@@ -121,7 +122,8 @@
     --welcome-heading: #f5f4f0;
     --welcome-heading-shadow: 0 2px 12px rgba(0,0,0,.35);
     --welcome-button-shadow: 0 0 0 1px rgba(255,255,255,.45), 0 8px 24px rgba(6,12,24,.35);
-    background: #141414;
+    --welcome-mobile-ground: #2b332d;
+    background-color: #141414;
   }
 }
 .welcome-art::after {
@@ -162,7 +164,6 @@
 }
 .resume-banner p { margin: 0; flex: 1 1 16rem; }
 .resume-banner .button { text-decoration: none; }
-#welcome-replay { margin-top: var(--space-2); border: 0; background: transparent; }
 .library-intro {
   max-width: 42rem;
   margin: 0 0 var(--space-2);
@@ -255,6 +256,7 @@
   .welcome {
     grid-template-rows: minmax(13rem, 1fr) auto;
     align-items: stretch;
+    background-image: linear-gradient(var(--welcome-mobile-ground, #e9edf1), var(--paper));
   }
   .welcome-art { position: relative; }
   .welcome-scene {
@@ -266,7 +268,12 @@
     width: 100%;
     translate: none;
   }
-  .welcome-art::after { background: none; }
+  .welcome-art::after {
+    inset: auto 0 0;
+    height: clamp(2.75rem, 14%, 5rem);
+    background: linear-gradient(transparent, var(--welcome-mobile-ground, #e9edf1));
+    pointer-events: none;
+  }
   .welcome-visual { left: 0; width: 100%; }
   .welcome-poster {
     left: 0;
@@ -335,7 +342,9 @@
 .gateway-title { font-size: 1.75rem; line-height: 1.25; }
 .gateway-body .stat-chip { padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--accent); font-size: var(--font-sm); line-height: 1.5; }
 .gateway-desc { line-height: 1.6; }
-.library .library-section { max-width: var(--measure); margin-top: var(--space-4); }
+.library .library-section { max-width: var(--measure); margin-top: clamp(2.75rem, 5vw, 4.5rem); }
+.library-source { white-space: nowrap; }
+.library-source a { color: var(--accent); text-decoration: underline; text-underline-offset: .14em; }
 @media (max-width: 47.99rem) {
   .gateway-card { grid-template-columns: 5.5rem minmax(0, 1fr); padding: 1rem; gap: 1rem; }
   .gateway-title { font-size: 1.5rem; }
