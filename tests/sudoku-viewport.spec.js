@@ -3,9 +3,11 @@ const { test, expect } = require('@playwright/test');
 const path = '/games/sudoku.html';
 
 async function rect(locator) {
-  const bounds = await locator.boundingBox();
-  expect(bounds).not.toBeNull();
-  return { ...bounds, right: bounds.x + bounds.width, bottom: bounds.y + bounds.height };
+  const raw = await locator.boundingBox();
+  expect(raw).not.toBeNull();
+  // Normalize Chromium's sub-pixel float noise; preserve meaningful geometry.
+  const bounds = Object.fromEntries(Object.entries(raw).map(([key, value]) => [key, Number(value.toFixed(2))]));
+  return { ...bounds, right: Number((bounds.x + bounds.width).toFixed(2)), bottom: Number((bounds.y + bounds.height).toFixed(2)) };
 }
 
 test('Sudoku opens with its square board centered between desktop information and input rails', async ({ page }) => {

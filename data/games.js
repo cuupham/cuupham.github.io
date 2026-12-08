@@ -641,7 +641,7 @@ export const GAMES = [
     id: "do-vui",
     releasedAt: "2026-12-02T20:38:56+00:00",
     title: "Đố vui",
-    description: "Thử sức với 10 câu đố tiếng Việt và nối chuỗi trả lời đúng để nhân điểm.",
+    description: "Vượt 15 câu đố tiếng Việt từ dễ đến khó. Cân nhắc quyền trợ giúp, mốc an toàn và lúc dừng để giữ điểm.",
     category: "Trí tuệ",
     href: "/games/do-vui.html",
     cover: `
