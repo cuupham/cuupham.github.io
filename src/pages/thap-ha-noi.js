@@ -34,6 +34,7 @@ let history = [];
 let best = loadBest();
 let selected;
 let suggestedMove;
+const paidHints = new Map();
 let hintsLeft = HINT_LIMIT;
 let startedAt = 0;
 let timer;
@@ -136,8 +137,10 @@ function renderBoard() {
 function renderHud() {
   scoreOutput.value = scoreFor(history.length);
   movesOutput.value = history.length;
-  hintButton.textContent = `Gợi ý (${hintsLeft})`;
-  hintButton.disabled = board.inert || hintsLeft === 0;
+  const canReview = !board.inert && paidHints.has(stateKey(towers));
+  hintButton.textContent = `${canReview ? 'Xem lại' : 'Gợi ý'} (${hintsLeft})`;
+  hintButton.setAttribute('aria-label', `${canReview ? 'Xem lại gợi ý' : 'Gợi ý'}, còn ${hintsLeft} lượt mới`);
+  hintButton.disabled = board.inert || (!canReview && hintsLeft === 0);
   undoButton.disabled = board.inert || history.length === 0;
 }
 
@@ -147,6 +150,7 @@ function startGame() {
   openAudio();
   towers = [[4, 3, 2, 1], [], []];
   history = [];
+  paidHints.clear();
   hintsLeft = HINT_LIMIT;
   selected = undefined;
   suggestedMove = undefined;
@@ -267,17 +271,25 @@ function findHint() {
 }
 
 function showHint() {
-  if (board.inert || hintsLeft === 0) return;
+  if (board.inert) return;
+  const key = stateKey(towers);
+  const cachedMove = paidHints.get(key);
+  if (!cachedMove && hintsLeft === 0) return;
+
   endPointer();
-  suggestedMove = findHint();
+  suggestedMove = cachedMove ?? findHint();
   if (!suggestedMove) return;
-  hintsLeft -= 1;
+  if (!cachedMove) {
+    // Only new, successfully shown hints use the quota (at most HINT_LIMIT keys).
+    paidHints.set(key, suggestedMove);
+    hintsLeft -= 1;
+  }
   selected = undefined;
   const [from, to] = suggestedMove;
-  showFeedback(`Gợi ý: Chuyển đĩa số ${towers[from].at(-1)} từ ${PEG_NAMES[from].toLowerCase()} sang ${PEG_NAMES[to].toLowerCase()}.`);
+  const label = cachedMove ? 'Xem lại' : 'Gợi ý';
+  showFeedback(`${label}: Chuyển đĩa số ${towers[from].at(-1)} từ ${PEG_NAMES[from].toLowerCase()} sang ${PEG_NAMES[to].toLowerCase()}.`);
   renderHighlights();
   renderHud();
-  if (hintButton.disabled) pegs[from].focus({ preventScroll: true });
 }
 
 function pegIndex(element) {
