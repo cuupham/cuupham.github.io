@@ -1,3 +1,140 @@
+.flappy-page { padding-block-start: .5rem; }
+
+.flappy[data-game-id] {
+  /* A stable viewport keeps the bird and pipes in the same place as mobile
+     browser chrome retracts. The intrinsic board is always 400 × 460. */
+  --flappy-field-height: clamp(13rem, calc(100svh - 17.5rem), 41rem);
+  --game-inline-limit: calc(var(--flappy-field-height) * 20 / 23);
+  --flappy-gap: clamp(.375rem, 1vw, .5rem);
+}
+
+.flappy :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+
+.flappy-deck {
+  display: grid;
+  grid-template: "title" auto "stats" auto "play" auto "tools" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--flappy-gap);
+  margin-inline: auto;
+}
+
+.flappy-identity {
+  display: grid;
+  grid-area: title;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: .5rem;
+}
+
+.flappy .game-heading { margin: 0; }
+.flappy .game-heading h1 { font-size: clamp(1.625rem, 4vw, 2rem); }
+
+.flappy-identity :is(.game-guide, .game-hint) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.flappy-identity .game-guide h2 { position: absolute; clip-path: inset(50%); }
+.flappy-identity .game-hint { font-size: var(--font-sm); line-height: 1.35; }
+
+.flappy .flappy-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.flappy-hud .stat-chip {
+  min-width: 0;
+  min-height: var(--touch);
+  grid-template-columns: auto auto;
+  justify-content: center;
+  align-items: baseline;
+  align-content: center;
+  gap: .375rem;
+  padding: .25rem .375rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+.flappy-hud .stat-chip + .stat-chip { box-shadow: inset 1px 0 var(--line); }
+.flappy-hud .stat-chip output { font-size: clamp(1rem, 3vw, 1.375rem); font-variant-numeric: tabular-nums; }
+
+.flappy-deck .play-area { grid-area: play; min-width: 0; border-radius: var(--control-radius); }
+.flappy #board:focus-visible { outline: 2px solid #fff2cb; outline-offset: -3px; }
+
+.flappy-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.flappy-deck .overlay-panel { gap: .375rem; padding: .625rem; }
+.flappy-deck .game-end-links { gap: .25rem; }
+.flappy-deck .game-end-links > a { padding-inline: .375rem; }
+
+.flappy-deck .game-toolbar {
+  grid-area: tools;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .375rem;
+  margin: 0;
+}
+
+.flappy-deck .game-toolbar > :is(a, button) {
+  width: 100%;
+  min-width: var(--touch);
+  min-height: var(--touch);
+  margin: 0;
+  padding: .25rem;
+  text-align: center;
+  font-size: var(--font-sm);
+  line-height: 1.2;
+}
+
+/* The shared compact sound button is icon-only; this toolbar always gives
+   it the same full grid cell as the other three labeled controls. */
+.flappy-deck .game-toolbar > #sound-toggle { width: 100%; padding: .25rem; font-size: var(--font-sm); }
+.flappy-deck .game-toolbar > #sound-toggle::before { content: none; }
+
+@media (max-width: 39.99rem) {
+  .flappy-page { --gutter: .75rem; }
+  .flappy[data-game-id] { --game-cta-height: var(--touch); }
+  .flappy-deck .game-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .flappy[data-game-id] {
+    --game-cta-height: var(--touch);
+    --game-cta-width: 8.5rem;
+    --flappy-rail: clamp(7.5rem, 19vw, 10rem);
+    --flappy-viewport-reserve: 4.75rem;
+    --flappy-field-height: max(12rem, calc(100svh - var(--flappy-viewport-reserve)));
+    --game-inline-limit: calc(var(--flappy-field-height) * 20 / 23 + 2 * (var(--flappy-rail) + var(--flappy-gap)));
+  }
+
+  .flappy-deck {
+    grid-template: "title play tools" auto "stats play tools" 1fr / var(--flappy-rail) minmax(0, 1fr) var(--flappy-rail);
+  }
+  .flappy-identity { grid-template-columns: minmax(0, 1fr); gap: .375rem; }
+  .flappy .game-heading h1 { font-size: 1.375rem; }
+  .flappy-identity .game-hint { font-size: .8125rem; }
+  .flappy .flappy-hud { grid-template-columns: minmax(0, 1fr); }
+  .flappy-hud .stat-chip { grid-template-columns: minmax(0, 1fr); gap: .0625rem; }
+  .flappy-hud .stat-chip + .stat-chip { box-shadow: inset 0 1px var(--line); }
+  .flappy-deck .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .flappy-deck .game-overlay p { font-size: 1rem; }
+  .flappy-deck .game-overlay .game-end-record { font-size: .8125rem; }
+  .flappy[data-game-id]:fullscreen { --flappy-viewport-reserve: 1.5rem; }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
+  .flappy[data-game-id] { --flappy-viewport-reserve: 5.5rem; }
+}
+
+.flappy[data-game-id]:fullscreen { padding-block: .5rem; }
+
 .flappy-cover {
   position: absolute;
   inset: 0;
