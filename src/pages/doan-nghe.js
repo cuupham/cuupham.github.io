@@ -30,8 +30,13 @@ const occupations = [
   { name: 'Thợ sửa xe', clues: ['Dùng cờ lê và kích nâng', 'Tìm nguyên nhân động cơ trục trặc', 'Thay dầu và sửa phanh'] },
 ];
 
+const game = document.querySelector('.doan-nghe-game');
+const deck = game.querySelector('.doan-nghe-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
-const status = document.querySelector('#game-status');
+const gameStatus = document.querySelector('#game-status');
+const status = document.querySelector('#round-status');
+const overlay = document.querySelector('#game-overlay');
 const summary = document.querySelector('#game-summary');
 const start = document.querySelector('#start');
 const clues = document.querySelector('#clues');
@@ -111,7 +116,24 @@ function updateTimer() {
   if (remaining === 0) resolveRound();
 }
 
-function beginRound() {
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
+function ownsGameFocus() {
+  return document.fullscreenElement === game || deck.contains(document.activeElement);
+}
+
+function beginRound(initial = false) {
   const question = questions[round - 1];
   const distractors = shuffle(occupations.filter(occupation => occupation !== question)).slice(0, 3);
   const options = shuffle([question, ...distractors]);
@@ -121,17 +143,17 @@ function beginRound() {
   answers.forEach((button, index) => {
     answerLabels[index].textContent = options[index].name;
     delete button.dataset.result;
-    button.disabled = false;
+    button.removeAttribute('aria-disabled');
   });
 
   playArea.dataset.phase = 'playing';
-  status.textContent = `Vòng ${round}`;
-  summary.textContent = '';
+  status.textContent = 'Chọn nghề phù hợp.';
   updateHud();
   timeOutput.value = `${ROUND_SECONDS} giây`;
+  if (initial) answers[0].focus({ preventScroll: true });
+  if (initial || ownsGameFocus()) showPlayDeck();
   deadline = performance.now() + ROUND_SECONDS * 1000;
   timer = window.setInterval(updateTimer, 100);
-  if (document.activeElement === document.body) answers[0].focus({ preventScroll: true });
 }
 
 function beginGame() {
@@ -142,12 +164,14 @@ function beginGame() {
   const storedBest = readBest();
   if (storedBest !== null && (best === null || storedBest > best)) best = storedBest;
   start.hidden = true;
-  clues.hidden = false;
-  actions.hidden = false;
-  beginRound();
+  overlay.hidden = true;
+  clues.inert = false;
+  actions.inert = false;
+  beginRound(true);
 }
 
 function finishGame() {
+  const revealResult = ownsGameFocus();
   const score = correct * POINTS_PER_CORRECT;
   best = Math.max(score, best ?? 0, readBest() ?? 0);
   try {
@@ -155,13 +179,18 @@ function finishGame() {
   } catch {}
   updateHud();
   playArea.dataset.phase = 'finished';
-  clues.hidden = true;
-  actions.hidden = true;
-  status.textContent = 'Kết thúc ván chơi';
+  clues.inert = true;
+  actions.inert = true;
+  gameStatus.textContent = 'Kết thúc ván chơi';
+  status.textContent = `Kết thúc! ${score} điểm.`;
   summary.textContent = `Tổng điểm ${score}, đoán đúng ${correct}/${TOTAL_ROUNDS} vòng, kỷ lục ${best} điểm.`;
   start.textContent = 'Chơi lại';
   start.hidden = false;
-  start.focus({ preventScroll: true });
+  overlay.hidden = false;
+  if (revealResult) {
+    start.focus({ preventScroll: true });
+    showPlayDeck();
+  }
 }
 
 function resolveRound(selectedIndex) {
@@ -178,17 +207,18 @@ function resolveRound(selectedIndex) {
   answers[correctIndex].dataset.result = 'correct';
   if (timedOut) {
     timeOutput.value = '0 giây';
-    summary.textContent = `Hết giờ! Đáp án là ${occupation}.`;
+    status.textContent = `Hết giờ! Đáp án là ${occupation}.`;
     beep(420, 170, .3);
   } else if (won) {
-    summary.textContent = 'Đoán đúng! +10 điểm.';
+    status.textContent = 'Đoán đúng! +10 điểm.';
     beep(520, 780, .2);
   } else {
     answers[selectedIndex].dataset.result = 'wrong';
-    summary.textContent = `Đoán sai. Đáp án là ${occupation}.`;
+    status.textContent = `Đoán sai. Đáp án là ${occupation}.`;
     beep(280, 150, .2);
   }
-  answers.forEach(button => { button.disabled = true; });
+  // Keep focus on the chosen answer while preventing all input during feedback.
+  answers.forEach(button => button.setAttribute('aria-disabled', 'true'));
 
   window.setTimeout(() => {
     if (round === TOTAL_ROUNDS) {
@@ -205,12 +235,26 @@ answers.forEach((button, index) => {
   button.addEventListener('click', () => resolveRound(index));
 });
 
-document.addEventListener('keydown', event => {
-  if (playArea.dataset.phase !== 'playing' ||
+deck.addEventListener('keydown', event => {
+  if (playArea.dataset.phase !== 'playing' || !actions.contains(event.target) ||
       event.altKey || event.ctrlKey || event.metaKey || event.repeat ||
       !/^[1-4]$/.test(event.key)) return;
   event.preventDefault();
   resolveRound(Number(event.key) - 1);
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  const changed = fullscreen !== wasFullscreen;
+  wasFullscreen = fullscreen;
+  if (!changed) return;
+
+  requestAnimationFrame(() => {
+    const phase = playArea.dataset.phase;
+    if (phase === 'playing' || phase === 'feedback' ||
+        (phase === 'finished' && ownsGameFocus())) showPlayDeck();
+  });
 });
 
 updateHud();
