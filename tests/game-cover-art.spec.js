@@ -26,7 +26,7 @@ async function checkCoverAssets(page) {
   }
 }
 
-test('seven illustrated catalog cards fill their frames without changing the Gold cover', async ({ page }) => {
+test('seven curated illustrations fill their frames and keep the Gold fallback', async ({ page }) => {
   for (const viewport of [{ width: 1560, height: 918 }, { width: 390, height: 844 }]) {
     await page.setViewportSize(viewport);
     await page.goto('/games/');

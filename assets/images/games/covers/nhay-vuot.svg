@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="cover-glow" cx=".51" cy=".39" r=".72"><stop stop-color="#786298"/><stop offset="1" stop-color="#3c355c"/></radialGradient>
+    <linearGradient id="cover-ground" x2="0" y2="1"><stop stop-color="#d28772"/><stop offset="1" stop-color="#64475f"/></linearGradient>
+    <pattern id="cover-grain" width="53" height="39" patternUnits="userSpaceOnUse"><circle cx="9" cy="8" r="1" fill="#fff"/><circle cx="31" cy="29" r=".6" fill="#fff"/><circle cx="17" cy="23" r=".9" fill="#171b38"/></pattern>
+    <filter id="shadow" x="-50%" y="-65%" width="200%" height="240%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#20192c" flood-opacity=".46"/></filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#cover-glow)"/>
+  <path d="M0 221q138-42 292-19t348 12v146H0z" fill="url(#cover-ground)" opacity=".78"/>
+  <path d="M0 261q138-27 286-21t354 9M0 327q141-27 300-24t340 12" fill="none" stroke="#ffca83" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M39 82q5 12 17 15-12 4-17 16-3-12-16-16 13-3 16-15zm561 48q3 8 11 10-8 2-11 10-2-8-10-10 8-2 10-10z" fill="#ffca83" opacity=".4"/>
+  <rect width="640" height="360" fill="url(#cover-grain)" opacity=".15"/>
+  <defs><linearGradient id="run-track" x2=".28" y2="1"><stop stop-color="#dc906e"/><stop offset="1" stop-color="#ad6874"/></linearGradient><linearGradient id="run-runner" x2=".28" y2="1"><stop stop-color="#ffde9c"/><stop offset="1" stop-color="#ea7e75"/></linearGradient></defs>
+      <circle cx="478" cy="102" r="60" fill="#ffc583" opacity=".32"/><circle cx="478" cy="102" r="47" fill="#ffca87" opacity=".56"/>
+      <path d="M0 192q95-64 180 0 71-69 151 0 95-55 176-8 65-51 133-2v78H0z" fill="#6f688b" opacity=".68"/>
+      <path d="M0 220q126-36 239 0 102-65 217-7 86-26 184 5v142H0z" fill="#6f576e" opacity=".66"/>
+      <path d="M0 281q205-61 640-25v104H0z" fill="url(#run-track)"/>
+      <path d="M0 311q237-70 640-35M82 332q246-55 485-40" fill="none" stroke="#ffc793" stroke-opacity=".63" stroke-width="3"/>
+      <ellipse cx="352" cy="282" rx="180" ry="19" fill="#713e5d" opacity=".53"/>
+      <g filter="url(#shadow)">
+        <path d="M390 212h70v63h-70z" fill="#ab695f" stroke="#6b475e" stroke-width="3"/><path d="M390 212l14-13h66l-10 13z" fill="#e9a277" stroke="#9a605e" stroke-width="2"/><path d="m460 212 10-13v60l-10 16z" fill="#754759"/>
+        <path d="M401 225l47 40m0-40-47 40" stroke="#ffcd83" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+        <path d="M289 170l57-19 29 30-12 10-26-17-36 34z" fill="#344566" stroke="#262e4e" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M301 201l-20 18-53-11-18 13-23-5 22-20 58 4 13-21z" fill="#516278" stroke="#292f51" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M323 137l-34 5-23-23-13 5 26 43 32-4" stroke="#3d415f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M309 131q14-20 37-7l11 25-38 37-34-15 14-16z" fill="url(#run-runner)" stroke="#874e66" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M346 135l31-8 20-22" stroke="#e99878" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <circle cx="355" cy="105" r="24" fill="#f8bc8c" stroke="#8a5065" stroke-width="2.5"/>
+        <path d="M332 105q3-24 23-25 23 0 26 21l14 6h-31l-8-9z" fill="#4a496f" stroke="#383653" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="366" cy="106" r="2.5" fill="#4a3554"/>
+        <path d="M364 186l11-10 15 7 3 9-27 6z" fill="#fff1ba" stroke="#b05c72" stroke-width="2.5"/>
+      </g>
+      <path d="M109 192h54m-36 18h59m-40 20h22m41-75h35m-95 99h20" stroke="#ffe09e" stroke-width="4" stroke-linecap="round" opacity=".68"/>
+      <path d="M458,149q2 10 12 12q-10 2 -12 12q-2 -10 -12 -12q10 -2 12 -12z" fill="#ffe49d"/><path d="M496,186q2 7 9 9q-7 2 -9 9q-2 -7 -9 -9q7 -2 9 -9z" fill="#ffd2b1"/><path d="M218,80q2 8 10 10q-8 2 -10 10q-2 -8 -10 -10q8 -2 10 -10z" fill="#ffe5bb"/>
+</svg>

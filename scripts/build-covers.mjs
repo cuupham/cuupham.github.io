@@ -135,7 +135,7 @@ for (const game of GAMES) {
 }
 
 const currentText = readFileSync(coversPath, 'utf8');
-const current = parseRules(currentText, 'covers.css');
+const current = parseRules(currentText.replace(/^@import [^;]+;\n/gm, ''), 'covers.css');
 // L2-P2-18: preserved rules are read ONLY from the delimited preserved
 // section. On the first run (no markers yet) the whole file is the
 // migration source: every currently-preserved rule moves inside the
@@ -156,6 +156,7 @@ for (const { game, rules } of extracted) {
   sections.push(`/* ${game} */\n${rules.map(rule => clean(rule.raw)).join('\n')}`);
 }
 const preservedText = preserved.map(rule => clean(rule.raw)).join('\n');
+const illustrated = readFileSync(new URL('illustrated-covers.css', stylesDir), 'utf8');
 const generated = `/* Hình bìa CSS cho các thẻ trong thư viện game. */
 /* GENERATED — do not edit by hand. Regenerate with: npm run build:covers */
 /* Sources: the per-game stylesheets under assets/styles/ (one section per
@@ -169,6 +170,8 @@ ${preservedText}
 /* Preserved rules: end */
 
 ${sections.join('\n\n')}
+
+${illustrated.trimEnd()}
 `;
 
 // Every cover class the registry markup uses must be styled by the
