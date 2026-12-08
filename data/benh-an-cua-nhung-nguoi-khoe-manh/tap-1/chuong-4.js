@@ -5,7 +5,8 @@ export const CHUONG = {
   "arc": "arc-01",
   "noiDung": [
     "Bùi Tâm chặn tập giấy bằng hộp ghim khi quạt bàn thổi tung góc trên cùng. Anh cần đối chiếu vệt xám với bản ghi cũ, còn phòng lưu chỉ cho mượn tài liệu trong buổi. Nếu phải xin mở từng hộp, anh sẽ có ba bìa dày trả lại nguyên vẹn và một buổi sáng chẳng biết tìm bằng tên gì.",
-    "Trần Hảo mang vào đúng một tập. Bà giở tay ra, để Tâm thấy nhãn thiết bị đời trước ghi dưới đường mực đã nhòe. Ngày mới về huyện, anh từng phải học cách đọc những tờ sao cũ vì máy in hay bỏ dòng cuối. Bàn tay Hảo vẫn làm công việc ấy nhanh hơn mắt anh: bà lật ngay mặt sau.",
+    "Trần Hảo mang vào đúng một tập.",
+    "Bà giở tay ra, để Tâm thấy nhãn thiết bị đời trước ghi dưới đường mực đã nhòe. Ngày mới về huyện, anh từng phải học cách đọc những tờ sao cũ vì máy in hay bỏ dòng cuối. Bàn tay Hảo vẫn làm công việc ấy nhanh hơn mắt anh: bà lật ngay mặt sau.",
     "“Cậu nhìn chỗ người duyệt gạch.”",
     "Có một nét chéo nhỏ sát vị trí vệt tro. Ở cạnh nét chéo là hai chữ Đê Mù, viết hoa, dưới nữa là một mã đã mờ mất một phần. Không có tên người hay ngày khám trên tờ giấy. Tâm ngẩng lên. Hảo đang đỡ gáy tập để tờ phụ lục không tách khỏi hai cái lỗ bấm.",
     "“Đê Mù là tên bệnh à?”",
@@ -20,6 +21,6 @@ export const CHUONG = {
     "Tâm chờ bà nói tiếp. Hảo gập gáy lại, luồn miếng lót dưới chân tập giấy. Động tác cho thấy bà đã từng phải đem bìa này qua một quãng đường mà không muốn giấy bên trong rách thêm. Anh thôi hỏi bà ai đã đặt cái tên.",
     "Máy bàn đổ chuông. Hai người được mời trao đổi riêng chỉ một người gọi lại. Người đó đã được bác sĩ nói về việc theo dõi, đồng ý để Tâm hỏi công việc vào hôm tới nhưng đang ở xưởng, xin dừng cuộc gọi. Tâm ghi giờ có thể gọi lại. Anh đặt phần giấy về ông Lý vào ngăn đang giữ hồ sơ, tách khỏi bản chép dùng cho câu hỏi về tài liệu.",
     "Hảo rà lại dòng gửi đi. Bà thêm tên mình ở mục đầu mối, không sửa tên người lập. Tâm nghĩ bà sẽ giữ bản nháp để khỏi ai bắt bẻ anh từng viết hai chữ nghi ngờ. Bà trả nó lại, bảo cất cùng bản gửi để lần sau khỏi hỏi lại tại sao đã chọn từ khác.",
-    "Trước khi trả tập, Tâm nhìn lần cuối vào mặt sau. Người xưa đã giữ một dấu gạch ở nơi người sau ít lật tới. Anh gửi yêu cầu xác định tờ phụ lục thuộc bộ nào và đối chiếu được đến đâu. Ô dùng cho kết luận của anh còn để trống, lần này có chủ ý."
+    "Trước khi trả tập, Tâm nhìn lần cuối vào mặt sau. Người xưa đã giữ một dấu gạch ở nơi người sau ít lật tới. Anh gửi yêu cầu xác định tờ phụ lục thuộc bộ nào và đối chiếu được đến đâu. Anh không chép hai chữ ấy lên bìa ngoài. Phần chưa rõ vẫn nằm trong tập, không theo anh ra hành lang. Ô dùng cho kết luận của anh còn để trống, lần này có chủ ý."
   ]
 };

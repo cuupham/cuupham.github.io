@@ -10,8 +10,10 @@ export const CHUONG = {
     "“Cậu định để gì trên bàn người ta?”",
     "Trong bìa đang mở có một chiếc kẹp anh đã bẻ rộng để giữ thêm giấy. Tâm tháo nó ra. Hồi mới xin lượt, anh nghĩ phải chứng minh mình có đủ lý do đến. Bây giờ người mời đã nói họ có thể dành thời gian cho việc gì, anh mới thấy chiếc kẹp vừa gom cả những phần không ai yêu cầu.",
     "Hảo lấy nắp hộp đậy lên chồng phiếu đang đợi trả. Bên dưới là việc của buổi này. Chỉ cần một tờ bị đem nhầm, đến lúc người nhận tới cửa, người đứng bàn sẽ phải đi tìm anh trên một chuyến xe.",
-    "Tâm nói tên tập dùng hồi đổi máy trước. Đến tấm thẻ Đê Mù anh phải sửa lời. Tấm thẻ đã về hộc. Anh chỉ có bản sao dòng dẫn, kèm số văn bản, và chỗ còn để dấu vì chữ mờ.",
-    "Hảo kéo một tờ trắng lại, kê dưới bản sao để mép giấy đang cong nằm xuống. Bà hỏi nếu bên kia chỉ thấy phần giữa trang thì làm sao họ biết dòng này thuộc phụ lục nào.",
+    "Tâm nói tên tập dùng hồi đổi máy trước. Đến tấm thẻ Đê Mù, anh phải dừng lại sửa lời.",
+    "“Thẻ đã về hộc. Em chỉ có bản sao dòng dẫn, kèm số văn bản, và chỗ còn để dấu vì chữ mờ.”",
+    "Hảo kéo một tờ trắng lại, kê dưới bản sao để mép giấy đang cong nằm xuống.",
+    "“Nếu bên kia chỉ thấy phần giữa trang thì làm sao họ biết dòng này thuộc phụ lục nào?” bà hỏi.",
     "Tâm quay phần chân trang về phía bà. Số ở đó. Số trang mới là thứ phải đọc cùng sổ xem để tránh lẫn với một trang đánh lại số trong tập. Anh ghi chúng lên bìa ngoài, theo đúng thứ tự người giữ kho đã chỉ.",
     "Trong ngăn khác là phần hỏi riêng. Tờ có vệt hiện tại nằm cùng giấy của người được khám. Tâm nhớ vẻ nhẹ nhõm của ông Lý khi biết có chỗ giữ phần ông cho chuyển. Anh đưa tay vào ngăn rồi chỉ lấy một tờ trắng.",
     "“Nếu họ hỏi hai vệt có giống nhau không, em muốn xin trước họ cách đặt hai tờ cho đúng chiều.”",
@@ -23,6 +25,7 @@ export const CHUONG = {
     "Tâm ghi lời xin đem tập và điều kiện trả ngay trong buổi. Nếu không được mang, họ sẽ dùng những trang nhìn ra nguồn và xin lần xem tiếp. Anh trao cho Hảo phần cần người phụ trách đứng tên. Bà đọc tới cuối mới ký.",
     "Tin nhắn trả lời tới khi anh đang xếp sổ đầu ngày mai. Người mời chừa thời gian cho hai loại giấy và bảo họ sẽ chuẩn bị tài liệu về cách lập mẫu. Phần kết quả từng người sẽ có đường hỏi riêng nếu thực sự cần tới.",
     "Tâm lấy bìa hồ sơ ra lần nữa. Mép bìa có chỗ đã xổ sợi vì anh hay nhấc bằng một góc. Anh chuyển tay xuống đáy, để bìa nằm nguyên trên kệ rồi chỉ mang tờ ghi giờ sang cho Hảo.",
-    "Bà hỏi anh có đón được chuyến về để mở bàn buổi sau không. Tâm nhìn giờ hai đầu, dời việc nhận sổ sang trước chuyến đi. Lượt chuyển khay đã hứa giữ nguyên. Muốn có thêm người xem giấy, anh phải đến sớm hơn một buổi, và người có thể đến sớm lần này là anh."
+    "Bà nhìn tờ ghi giờ trên tay anh.",
+    "“Cậu có đón được chuyến về để mở bàn buổi sau không?” Tâm nhìn giờ hai đầu, dời việc nhận sổ sang trước chuyến đi. Lượt chuyển khay đã hứa giữ nguyên. Muốn có thêm người xem giấy, anh phải đến sớm hơn một buổi, và người có thể đến sớm lần này là anh."
   ]
 };
