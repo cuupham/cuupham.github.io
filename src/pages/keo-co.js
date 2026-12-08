@@ -94,7 +94,7 @@ function renderPace(now) {
   const message = {
     pulling: 'Đang kéo tự động…',
     recovering: 'Đang hồi sức…',
-    ready: 'Sẵn sàng kéo. Bấm một lần để bắt đầu đợt mới.',
+    ready: 'Sẵn sàng kéo.',
   }[phase];
   pacePhase = phase;
   paceStatus.hidden = false;
@@ -161,8 +161,8 @@ function finishRound() {
   status.textContent = playerWins === WINS_NEEDED
     ? 'Bạn thắng trận!'
     : rivalWins === WINS_NEEDED ? 'Đội máy thắng trận.' : 'Trận đấu hòa.';
-  const record = paced ? 'Không ghi kỷ lục' : `Kỷ lục ${best} trận`;
-  summary.textContent = `${result} Tỉ số ${playerWins}–${rivalWins} · ${record}`;
+  const record = paced ? ' · Không ghi kỷ lục' : '';
+  summary.textContent = `Tỉ số ${playerWins}–${rivalWins}${record}`;
   pullButton.textContent = 'Chơi lại';
 }
 
