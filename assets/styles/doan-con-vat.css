@@ -1,27 +1,6 @@
 .doan-con-vat-cover {
-  position: relative;
-  display: block;
-  width: min(48%, 8rem);
-  aspect-ratio: 1;
-  rotate: -12deg;
-}
-
-.doan-con-vat-cover i {
   position: absolute;
-  width: 21%;
-  height: 27%;
-  border-radius: 50%;
-  background: var(--arcade-head);
+  inset: 0;
+  background: url("/assets/images/games/covers/doan-con-vat.svg") center / cover no-repeat;
 }
-
-.doan-con-vat-cover i:nth-child(1) { top: 32%; left: 5%; rotate: -32deg; }
-.doan-con-vat-cover i:nth-child(2) { top: 12%; left: 27%; rotate: -12deg; }
-.doan-con-vat-cover i:nth-child(3) { top: 12%; right: 27%; rotate: 12deg; }
-.doan-con-vat-cover i:nth-child(4) { top: 32%; right: 5%; rotate: 32deg; }
-.doan-con-vat-cover i:last-child {
-  inset: 47% 21% 12%;
-  width: auto;
-  height: auto;
-  border-radius: 50% 50% 43% 43% / 67% 67% 33% 33%;
-  background: var(--arcade-food);
-}
+.doan-con-vat-cover > i { display: none; }

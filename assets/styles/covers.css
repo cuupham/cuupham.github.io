@@ -563,226 +563,59 @@
 
 /* dem-tien */
 .dem-tien-cover {
-  position: relative;
-  display: block;
-  width: min(58%, 10rem);
-  aspect-ratio: 4 / 3;
+  position: absolute;
+  inset: 0;
+  background: url("/assets/images/games/covers/dem-tien.svg") center / cover no-repeat;
 }
-.dem-tien-cover i { position: absolute; }
-.dem-tien-cover i:nth-child(-n + 2) {
-  inset: 20% 20% 30% 5%;
-  border: 2px solid #194c38;
-  border-radius: .375rem;
-  background: #9dd6b4;
-  box-shadow: inset 0 0 0 .25rem #9dd6b4, inset 0 0 0 .375rem #194c38;
-  rotate: -16deg;
-}
-.dem-tien-cover i:nth-child(2) {
-  translate: 11% 24%;
-  rotate: -5deg;
-  background: radial-gradient(ellipse at center, #194c38 18%, transparent 19%), #9dd6b4;
-}
-.dem-tien-cover i:nth-child(n + 3) {
-  width: 29%;
-  aspect-ratio: 1;
-  border: 4px double #765020;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #ffefba, #dbac58);
-}
-.dem-tien-cover i:nth-child(3) { right: 0; bottom: 19%; }
-.dem-tien-cover i:nth-child(4) { right: 14%; bottom: 7%; }
+.dem-tien-cover > i { display: none; }
 
 /* doan-mon-an */
 .doan-mon-an-cover {
-  position: relative;
-  display: block;
-  width: min(55%, 10rem);
-  aspect-ratio: 4 / 3;
-  color: var(--arcade-head);
-}
-.doan-mon-an-cover::before {
-  content: "";
   position: absolute;
-  inset: 48% 3% 12%;
-  border: 2px solid currentColor;
-  border-radius: .25rem .25rem 50% 50% / .25rem .25rem 90% 90%;
-  background: radial-gradient(ellipse at 50% 0, #98542f, #512e26 82%);
+  inset: 0;
+  background: url("/assets/images/games/covers/doan-mon-an.svg") center / cover no-repeat;
 }
-.doan-mon-an-cover::after {
-  content: "";
-  position: absolute;
-  inset: 88% 35% 7%;
-  border-radius: 999px;
-  background: currentColor;
-}
-.doan-mon-an-cover i { position: absolute; }
-.doan-mon-an-cover i:nth-child(-n + 2) {
-  top: 18%;
-  left: 26%;
-  width: 13%;
-  height: 24%;
-  border-left: 2px solid currentColor;
-  border-radius: 50%;
-  rotate: 18deg;
-}
-.doan-mon-an-cover i:nth-child(2) { top: 11%; left: 43%; }
-.doan-mon-an-cover i:nth-child(n + 3) {
-  top: 28%;
-  right: 0;
-  width: 42%;
-  height: 4%;
-  border-radius: 999px;
-  background: var(--arcade-food);
-  rotate: -36deg;
-}
-.doan-mon-an-cover i:nth-child(4) { top: 35%; rotate: -27deg; }
+.doan-mon-an-cover > i { display: none; }
 
 /* doan-quoc-gia */
 .doan-quoc-gia-cover {
-  position: relative;
-  display: block;
-  width: min(42%, 7rem);
-  aspect-ratio: 1;
-  border: 2px solid var(--arcade-head);
-  border-radius: 50%;
-  color: var(--arcade-head);
-  background: radial-gradient(circle at 36% 30%, #275e67, var(--arcade) 80%);
-  rotate: -18deg;
-}
-.doan-quoc-gia-cover i {
   position: absolute;
-  border: 1px solid currentColor;
-  border-radius: 50%;
+  inset: 0;
+  background: url("/assets/images/games/covers/doan-quoc-gia.svg") center / cover no-repeat;
 }
-.doan-quoc-gia-cover i:nth-child(1) { inset: 0 27%; }
-.doan-quoc-gia-cover i:nth-child(2) { inset: 30% 0; }
-.doan-quoc-gia-cover i:nth-child(3) {
-  inset: 48% 0 auto;
-  border-width: 1px 0 0;
-  border-radius: 0;
-}
-.doan-quoc-gia-cover i:nth-child(4) {
-  top: 14%;
-  right: 17%;
-  width: 24%;
-  aspect-ratio: 1;
-  border: 0;
-  border-radius: 50% 50% 50% 0;
-  background: var(--arcade-food);
-  rotate: -45deg;
-  box-shadow: 0 0 0 2px var(--arcade);
-}
+.doan-quoc-gia-cover > i { display: none; }
 
 /* hung-mua */
 .hung-mua-cover {
-  --bucket-rim: 69%;
-  --bucket-width: 31%;
-  position: relative;
-  display: block;
-  width: 66%;
-  height: 71%;
-  border-bottom: 1px solid var(--arcade-grid);
-  background: repeating-linear-gradient(90deg, transparent 0 19%, var(--arcade-grid) 19% 20%);
+  position: absolute;
+  inset: 0;
+  background: url("/assets/images/games/covers/hung-mua.svg") center / cover no-repeat;
 }
-.hung-mua-cover .hung-mua-drop:nth-child(1) { top: 48%; left: 27%; }
-.hung-mua-cover .hung-mua-drop:nth-child(2) { top: 38%; left: 54%; }
-.hung-mua-cover .hung-mua-bolt { top: 58%; left: 77%; }
-.hung-mua-cover .hung-mua-bucket { height: 26%; }
+.hung-mua-cover > i { display: none; }
 
 /* keo-co */
 .keo-co-cover {
-  position: relative;
-  display: block;
-  width: 72%;
-  height: 2.75rem;
-  border: 1px solid var(--arcade-grid);
-  border-radius: .75rem;
-  background: repeating-linear-gradient(90deg, transparent 0 14%, var(--arcade-grid) 14% 15%);
-  rotate: -9deg;
-}
-.keo-co-cover::before {
   position: absolute;
-  inset: 50% .5rem auto;
-  height: .4rem;
-  border-radius: .2rem;
-  background: repeating-linear-gradient(120deg, #a66f3c 0 3px, #e4b275 3px 8px);
-  transform: translateY(-50%);
-  content: "";
+  inset: 0;
+  background: url("/assets/images/games/covers/keo-co.svg") center / cover no-repeat;
 }
-.keo-co-cover i {
-  position: absolute;
-  top: 50%;
-  width: .7rem;
-  height: 1.3rem;
-  border-radius: .2rem;
-  transform: translate(-50%, -50%);
-}
-.keo-co-cover i:nth-child(1) { left: 22%; background: var(--arcade-head); }
-.keo-co-cover i:nth-child(2) { left: 47%; background: #ff6477; }
-.keo-co-cover i:nth-child(3) { left: 78%; background: var(--arcade-food); }
+.keo-co-cover > i { display: none; }
 
 /* doan-con-vat */
 .doan-con-vat-cover {
-  position: relative;
-  display: block;
-  width: min(48%, 8rem);
-  aspect-ratio: 1;
-  rotate: -12deg;
-}
-.doan-con-vat-cover i {
   position: absolute;
-  width: 21%;
-  height: 27%;
-  border-radius: 50%;
-  background: var(--arcade-head);
+  inset: 0;
+  background: url("/assets/images/games/covers/doan-con-vat.svg") center / cover no-repeat;
 }
-.doan-con-vat-cover i:nth-child(1) { top: 32%; left: 5%; rotate: -32deg; }
-.doan-con-vat-cover i:nth-child(2) { top: 12%; left: 27%; rotate: -12deg; }
-.doan-con-vat-cover i:nth-child(3) { top: 12%; right: 27%; rotate: 12deg; }
-.doan-con-vat-cover i:nth-child(4) { top: 32%; right: 5%; rotate: 32deg; }
-.doan-con-vat-cover i:last-child {
-  inset: 47% 21% 12%;
-  width: auto;
-  height: auto;
-  border-radius: 50% 50% 43% 43% / 67% 67% 33% 33%;
-  background: var(--arcade-food);
-}
+.doan-con-vat-cover > i { display: none; }
 
 /* chup-anh */
 .chup-anh-cover {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: min(64%, 12rem);
-  aspect-ratio: 16 / 9;
-  background:
-    repeating-linear-gradient(90deg, var(--arcade-grid) 0 1px, transparent 1px 25%),
-    repeating-linear-gradient(var(--arcade-grid) 0 1px, transparent 1px 33.33%);
-}
-.chup-anh-cover i:first-child,
-.chup-anh-cover i:nth-child(2) {
   position: absolute;
-  width: 24%;
-  height: 42%;
-  border: 3px solid var(--arcade-head);
+  inset: 0;
+  background: url("/assets/images/games/covers/chup-anh.svg") center / cover no-repeat;
 }
-.chup-anh-cover i:first-child {
-  top: 0;
-  left: 0;
-  border-width: 3px 0 0 3px;
-}
-.chup-anh-cover i:nth-child(2) {
-  right: 0;
-  bottom: 0;
-  border-width: 0 3px 3px 0;
-}
-.chup-anh-cover i:last-child {
-  width: 27%;
-  aspect-ratio: 1;
-  border: 3px solid var(--arcade-head);
-  border-radius: 50%;
-  background: radial-gradient(circle, var(--arcade-food) 0 20%, var(--arcade) 23%);
-}
+.chup-anh-cover > i { display: none; }
 
 /* tron-tim */
 .tron-tim-cover {
