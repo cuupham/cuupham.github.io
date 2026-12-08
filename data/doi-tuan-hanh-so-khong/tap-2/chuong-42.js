@@ -4,13 +4,22 @@ export const CHUONG = {
   "tieuDe": "Cờ bị mưa dính",
   "arc": "arc-02",
   "noiDung": [
-    "Sương mưa khiến dải cờ trắng cuộn vào cán, chỉ còn mảng nhỏ nhìn như dấu đi tiếp. Rào đứng cuối xe thấy hình sai, giơ dừng. Người đầu đoàn nhìn cờ của Tích lại tưởng có thể chuyển. Dực chạy tới điểm dự phòng, mở tấm xác nhận lớn chặn cả hai luồng lệnh.",
-    "Không ai bị cuốn vào bánh. Họ dừng ngay tại chỗ đủ rộng, không tự chúc may rồi đi tiếp. Rào chỉ hình cờ dính, Mẫn yêu cầu mỗi người nêu mình đã hiểu gì để tìm chỗ sai ở tín hiệu chứ không truy ai chậm nhất.",
-    "Tầm nhìn giảm, khoảng cách các xe phải ngắn nhưng vẫn đủ phanh. Khiết muốn kéo cờ căng bằng thanh ngang, Yên nhắc thanh ấy có thể móc áo người qua. Họ thử mẫu ở sân trạm, bọc đầu và đổi nơi treo trước khi dùng ngoài đường.",
-    "Dực giữ tấm lớn tới mỏi tay. Cậu định chuyển mà không báo, rồi nhớ chính mình đang là điểm lệnh. Cậu gọi người thay bằng dấu, đợi người ấy vào vị trí. Những giây chờ làm vai cậu đau hơn, giữ cho đoàn không mất luôn chỗ đang nhìn.",
-    "Buổi tối, cả hai đội cùng khâu tấm cờ mới. Một người Hổ Phách đề nghị chỉ phát cho người nghe kém; Rào viết mưa không chọn tai nào. Khiết đọc, nhận sai cách gọi và đăng ký đủ cho mọi điểm lệnh.",
-    "Dực nằm xuống với cổ chân được kê, thấy đường không đòi họ đỡ một đòn lớn mỗi ngày. Nó cứ đưa tới một lỗi nhỏ có thể kéo nhiều người ngã. Cậu muốn tới sân giải hơn bao giờ hết, nhưng chưa muốn bỏ buổi khâu để chạy trước."
-  ]
+        "Sương mưa bám lên dải cờ trắng, làm vải cuộn chặt vào cán. Từ cuối xe, Rào chỉ thấy một mảng nhỏ nhô ra, hình dạng gần giống dấu đi tiếp. Cô giơ cờ dừng ngay, đồng thời đánh dấu vị trí của mình để người phía trước biết lệnh đến từ đâu.",
+        "Ở đầu đoàn, người cầm lái nhìn cờ của Tích qua màn mưa và tưởng đoàn được chuyển bánh. Hai luồng lệnh ngược nhau cùng tồn tại trong vài nhịp thở. Dực chạy tới điểm dự phòng đã thống nhất, mở tấm xác nhận lớn để chặn cả hai phía nhìn thấy.",
+        "“Dừng tại chỗ, không ai bước qua bánh xe.” Tích nhắc bằng giọng nói và giơ tay cho Rào thấy. Đoàn dừng ở đoạn đường đủ rộng, không ai bị cuốn vào bánh. Bà Mẫn không chúc may rồi cho đi tiếp; bà yêu cầu kiểm lại tín hiệu trước khi bánh lăn thêm.",
+        "Rào chỉ vào mảng cờ dính, rồi mở một tấm cờ khô bên cạnh để mọi người so hình. Bà Mẫn yêu cầu từng người nêu mình đã hiểu gì. Người đầu đoàn thừa nhận đã nhìn nhầm, Rào viết mình thấy dấu dừng bị biến dạng, Dực nói tấm lớn đã chặn lệnh chuyển.",
+        "“Tìm chỗ sai ở tín hiệu, không truy ai chậm nhất.” Bà Mẫn ghi ba cách hiểu vào sổ, gạch dưới phần mưa làm cờ cuộn. Khiết đọc lại cho Rào xem, chờ cô gật mới đóng sổ. Lỗi được đặt vào vật liệu và khoảng cách, không đặt lên tai của một người.",
+        "Tầm nhìn giảm khiến các xe phải đi gần hơn, nhưng vẫn chừa đủ khoảng phanh trên mặt đường ướt. Khiết đề nghị kéo cờ căng bằng thanh ngang. Yên lắc đầu, chỉ mép thanh có thể móc áo người qua lại khi đoàn chen ở trạm hoặc lúc gió đổi hướng.",
+        "“Thử ở sân trạm trước.” Yên nói và ra dấu thử, chờ Rào xác nhận. Họ bọc đầu thanh, đổi nơi treo, cho người thấp nhất và cao nhất lần lượt đứng ở điểm cuối. Mẫu chỉ được dùng ngoài đường sau khi cả hai phía đều đọc đúng dấu dừng.",
+        "Dực giữ tấm xác nhận lớn tới khi vai mỏi. Cậu định chuyển tay mà không báo, rồi nhớ chính mình đang là điểm lệnh mọi người nhìn vào. Nếu tấm cờ hạ xuống trong lúc thay người, khoảng trống ấy có thể bị hiểu thành một lệnh khác.",
+        "“Thay điểm này, đợi vào vị trí.” Dực ra dấu gọi người dự phòng, giữ nguyên tấm lớn cho tới khi người ấy đứng đúng chỗ và giơ dấu nhận. Những giây chờ làm vai cậu đau hơn, nhưng đoàn không mất chỗ đang nhìn chỉ vì cậu muốn nhẹ tay.",
+        "Khi mưa ngớt, Tích cho đoàn chuyển từng đoạn ngắn, mỗi lần đều chờ xác nhận từ cuối xe. Rào không phải chạy theo để bù khoảng nhìn; điểm dự phòng relay dấu của cô về đầu đoàn. Cổ chân Dực nhói nhẹ, cậu ghi lại thay vì giấu để được giữ vị trí.",
+        "Buổi tối, hai đội ngồi quanh bàn trạm khâu tấm cờ mới. Vải khô được cắt rộng hơn, mép may thêm đường chỉ để mưa khó cuộn thành một mảng nhỏ. Người Hổ Phách giữ vải, Yên luồn kim, Rào kiểm hình dấu dưới ánh đèn từ hai phía.",
+        "“Chỉ phát cho người nghe kém thôi.” Một người Hổ Phách đề nghị khi thấy số tấm cần khâu. Rào đặt kim xuống, viết lên bảng: mưa không chọn tai nào. Khiết đọc dòng chữ, im lặng một lúc rồi nhận mình đã gọi sai nhu cầu của cả đoàn.",
+        "Khiết đăng ký đủ tấm cờ mới cho mọi điểm lệnh, không ghi riêng tên Rào như một ngoại lệ. Bà Mẫn ký phần vật liệu, Tích ký vị trí treo đã thử. Dực gấp tấm cũ còn ẩm, để cạnh sổ để sáng mai đối chiếu, không vứt bằng chứng của lỗi tín hiệu.",
+        "Đêm xuống, Dực nằm với cổ chân được kê cao. Cậu nghĩ đường không đòi họ đỡ một đòn lớn mỗi ngày; nó cứ đưa tới một lỗi nhỏ đủ kéo nhiều người ngã nếu ai cũng tự hiểu theo phía mình. Ý nghĩ ấy không làm cậu bớt muốn tới sân giải.",
+        "Cậu vẫn muốn chạy trước khi bình minh lên, nhưng buổi khâu chưa xong và tấm cờ cuối còn nằm trên bàn. Dực ngồi dậy, xỏ kim lại dưới ánh đèn. Rào đẩy cuộn chỉ về phía cậu, ra dấu còn một đường may nữa."
+    ]
 };
 
 CHUONG.minhHoa = {
@@ -25,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 5
+  "sauDoan": 11
 };
