@@ -18,7 +18,7 @@ export const CHUONG = {
     "Một người đứng cạnh bàn nghe hai chữ lần sau, đưa mắt nhìn lịch ở tay họ. Người ấy khép tờ lại bằng hai ngón, chỉ mở khi người ở quầy nghiêng người đủ gần. Người đứng cạnh lùi ra chờ.",
     "Tâm quay sang phòng nhỏ giao phần của mình. Người đang đợi kể đã vào, tờ mời đặt mép ghế còn lại. Anh xin người giữ giờ xác nhận có thể trả khoảng sau buổi, để quầy khỏi giữ người chờ một việc đã được hoãn.",
     "Anh nghe xong buổi đó thì thấy tờ ghi giờ riêng đã được đặt trở lại hộp. Người ở quầy đang bàn giao, nhắc lượt khám tiếp theo trong phần lịch chăm sóc. Tờ nghe việc cũ nằm im ở phần còn trống.",
-    "“Bữa trước tôi hoãn vì chưa muốn nói, hôm nay vẫn vậy. Tôi chỉ muốn biết mình còn được sang nếu một ngày muốn kể,” họ nói khi quay lại với tờ lịch đã gấp nhỏ. Cái ghế phòng nghe bên kia lúc ấy vừa trống.",
+    "“Có cần nói với ai ở xưởng về việc tôi đến đây không?” người đi khám hỏi khi vẫn đứng ở đầu hành lang, nhìn qua cửa kính đợi khoảng đường bên ngoài bớt đông. Tâm đi tới đủ gần để nghe rõ, không gọi họ quay lại.",
     "“Nếu cần tờ xác nhận đi khám thì hỏi quầy hoặc bác sĩ về phần được cấp. Chuyện kể việc cũ vẫn do mình chọn,” anh nói.",
     "Người ấy hỏi lại một lần nữa, rồi tự đi tới quầy đề nghị chỉ cách xin khi thật sự cần. Họ không nhờ Tâm nói hộ, cũng không để tờ lịch lại trên bàn.",
     "Họ quay lại với tờ lịch đã gấp nhỏ. Cái ghế phòng nghe bên kia lúc ấy vừa trống. Họ nhìn qua, nói bữa trước hoãn vì chưa muốn nói, hôm nay vẫn vậy, chỉ muốn biết mình còn được sang nếu một ngày muốn kể.",
