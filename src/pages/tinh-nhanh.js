@@ -9,7 +9,10 @@ const BEST_KEY = 'tobirift:tinh-nhanh:best';
 initThemeToggle();
 initReveal();
 
-const board = document.querySelector('#board');
+const game = document.querySelector('.tinh-nhanh');
+const siteHeader = document.querySelector('.site-header');
+const deck = game.querySelector('.math-deck');
+const board = game.querySelector('#board');
 const question = document.querySelector('#question');
 const answer = document.querySelector('#answer');
 const scoreDisplay = document.querySelector('#score');
@@ -122,6 +125,19 @@ function showQuestion() {
   renderTimer(QUESTION_MS);
 }
 
+function fitPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge, Math.max(0, bottom - innerHeight)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (deadline) return;
 
@@ -131,13 +147,14 @@ function startRound() {
   renderStats();
   board.inert = false;
   overlay.hide();
+  answer.focus({ preventScroll: true });
+  fitPlayDeck();
   showQuestion();
   timerId = setInterval(() => {
     const remaining = Math.max(0, deadline - performance.now());
     renderTimer(remaining);
     if (remaining === 0) settleAnswer(null, 0);
   }, 50);
-  answer.focus();
 }
 
 function settleAnswer(selected, remaining) {
@@ -169,8 +186,10 @@ function settleAnswer(selected, remaining) {
     overlay.show(
       `Hết mạng. ${message}`,
       `${round.score} điểm · ${round.correct} câu đúng · Kỷ lục ${best} điểm`,
-      'Chơi lại',
+      'Chơi lại', null, { focus: false },
     );
+    restart.focus({ preventScroll: true });
+    fitPlayDeck();
     return;
   }
 
@@ -192,6 +211,9 @@ function editAnswer(digit) {
 }
 
 restart.addEventListener('click', startRound);
+document.addEventListener('fullscreenchange', () => {
+  if (round) requestAnimationFrame(fitPlayDeck);
+});
 
 answer.addEventListener('input', () => {
   const digits = answer.value.replace(/[^0-9]/g, '');

@@ -8,7 +8,9 @@ initReveal();
 const BEST_KEY = 'tobirift:nho-so:best';
 const FIRST_LENGTH = 3;
 
-const game = document.querySelector('.game');
+const game = document.querySelector('[data-game-id="nho-so"]');
+const siteHeader = document.querySelector('.site-header');
+const deck = game.querySelector('.number-deck');
 const roundOutput = game.querySelector('#round');
 const scoreOutput = game.querySelector('#score');
 const bestOutput = game.querySelector('#best');
@@ -66,13 +68,28 @@ function updateInputProgress() {
   progress.textContent = `Đã nhập ${inputPosition} / ${sequence.length} chữ số`;
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function watchRound() {
   phase = 'watch';
   inputPosition = 0;
   sequence = Array.from({ length: FIRST_LENGTH + score }, () => String(Math.floor(Math.random() * 10)));
   roundOutput.value = score + 1;
   turnStatus.textContent = 'Ghi nhớ dãy số';
+  digits.style.setProperty('--nho-so-count', sequence.length);
   digits.textContent = sequence.join(' ');
+  showPlayDeck();
   const shownSequence = sequence;
   audioReady.then(() => {
     if (phase === 'watch' && sequence === shownSequence) playTone(523, .15);
@@ -110,6 +127,7 @@ function chooseDigit(digit) {
     startButton.textContent = 'Chơi lại';
     overlay.hidden = false;
     startButton.focus({ preventScroll: true });
+    showPlayDeck();
     return;
   }
 
@@ -138,6 +156,10 @@ startButton.addEventListener('click', () => {
   overlay.hidden = true;
   game.focus({ preventScroll: true });
   watchRound();
+});
+
+document.addEventListener('fullscreenchange', () => {
+  if (phase !== 'idle') requestAnimationFrame(showPlayDeck);
 });
 
 for (const button of keypad.querySelectorAll('button')) {

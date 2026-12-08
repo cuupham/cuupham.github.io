@@ -1,29 +1,162 @@
-.nho-so-display {
+.number-page { padding-block-start: .5rem; }
+
+.game[data-game-id="nho-so"] {
+  --game-inline-limit: 42rem;
+  --game-cta-height: var(--touch);
+  --number-gap: clamp(.375rem, 1vw, .875rem);
+  --number-field: min(100%, 34rem);
+}
+
+.game[data-game-id="nho-so"] :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.game[data-game-id="nho-so"] .game-heading { justify-content: center; }
+
+.number-deck {
   display: grid;
-  gap: .25rem;
+  grid-template: "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  width: min(100%, var(--number-field));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--number-gap);
+}
+
+.number-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+
+.number-deck .nho-so-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.nho-so-hud .stat-chip {
   align-content: center;
-  padding: 1rem;
-  min-height: 10rem;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.nho-so-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.nho-so-hud .stat-chip > span { letter-spacing: normal; }
+.nho-so-hud .stat-chip output { font-size: clamp(1rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
+
+.number-side { grid-area: tools; min-width: 0; }
+.number-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.number-side .game-toolbar > :is(a, button) { width: 100%; min-width: var(--touch); margin: 0; }
+.number-side .game-guide {
+  padding: 0;
+  margin: .5rem 0 0;
+  border: 0;
+  background: transparent;
+}
+.number-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.number-side .game-hint { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+
+.number-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.number-deck .overlay-panel { padding: .625rem; gap: .375rem; }
+.number-deck .game-end-record { display: none; }
+.number-deck .game-end-links { gap: .25rem; }
+.number-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .number-page { --gutter: .75rem; }
+  .nho-so-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .number-page { padding-block-start: 1.25rem; }
+  .game[data-game-id="nho-so"] {
+    --game-inline-limit: 68rem;
+    --number-rail: clamp(7rem, 14vw, 10rem);
+    --number-field: 43rem;
+  }
+
+  .number-deck {
+    grid-template: "stats board tools" auto / var(--number-rail) minmax(0, 1fr) var(--number-rail);
+    width: min(100%, calc(var(--number-field) + 2 * (var(--number-rail) + var(--number-gap))));
+  }
+  .number-deck .nho-so-hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .nho-so-hud .stat-chip { padding-block: .625rem; }
+  .nho-so-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .number-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .number-page { --gutter: .75rem; padding-block-start: .5rem; }
+  .game[data-game-id="nho-so"] {
+    --number-rail: clamp(5.625rem, 14vw, 8.5rem);
+    --number-field: min(30rem, calc(100svw - 13rem));
+    --game-cta-width: 8rem;
+  }
+
+  .game[data-game-id="nho-so"] .game-heading { position: absolute; clip-path: inset(50%); }
+  .nho-so-hud .stat-chip { padding-block: .375rem; }
+  .nho-so-hud .stat-chip > span { font-size: .6875rem; }
+  .nho-so-hud .stat-chip output { font-size: 1rem; }
+  .number-side .game-toolbar { gap: .25rem; }
+  .number-side .game-hint { font-size: .8125rem; }
+}
+
+.game[data-game-id="nho-so"]:fullscreen { padding-block: .5rem; }
+
+.nho-so-display {
+  --nho-so-digit-size: clamp(2rem, 6vw, 3.75rem);
+  display: grid;
+  align-content: center;
+  gap: .25rem;
+  min-width: 0;
+  padding: .5rem .75rem;
+  container-type: inline-size;
   text-align: center;
 }
 
 .nho-so-display p { margin: 0; }
-.nho-so-display [role="status"],
-.nho-so-progress { min-height: 1.5em; }
 
+.nho-so-display [role="status"],
+.nho-so-progress {
+  min-block-size: 1.5em;
+  font-size: var(--font-sm);
+  line-height: 1.5;
+}
+
+.nho-so-display [role="status"] { color: var(--cover-letter-color); font-weight: 750; }
+
+/* Reserve two full-size lines; long sequences can wrap at spaces without
+   pushing the keypad when the readout becomes blank for input. */
 .nho-so-digits {
-  min-height: 1.2em;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  min-block-size: calc(2.4 * var(--nho-so-digit-size));
   color: var(--arcade-head);
-  font-size: clamp(2rem, 9vw, 4rem);
+  font-size: var(--nho-so-digit-size);
+  font-size: min(var(--nho-so-digit-size), max(.875rem, calc(175cqi / var(--nho-so-count, 3))));
   font-weight: 800;
   font-variant-numeric: tabular-nums;
   line-height: 1.2;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
-.nho-so-progress {
-  font-size: var(--font-sm);
-  font-variant-numeric: tabular-nums;
-}
+.nho-so-progress { font-variant-numeric: tabular-nums; }
 
 .nho-so-keypad {
   display: grid;
@@ -31,13 +164,13 @@
   gap: .375rem;
   min-width: 0;
   margin: 0;
-  padding: .75rem;
+  padding: .5rem;
   border: 0;
   border-top: 1px solid var(--arcade-grid);
 }
 
 .nho-so-keypad button {
-  min-height: var(--touch);
+  min-height: clamp(var(--touch), 4vw, 3.25rem);
   padding: 0;
   border: 1px solid var(--arcade-grid);
   border-radius: var(--control-radius);
@@ -46,12 +179,13 @@
   font-size: 1.25rem;
   font-weight: 750;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .nho-so-keypad button:enabled:hover { border-color: var(--arcade-head); }
 .nho-so-keypad button:focus-visible { outline: 2px solid var(--arcade-head); }
 
-.nho-so-hint { display: block; }
+.nho-so-keypad:disabled button { opacity: .65; cursor: default; }
 
 .game-thumb:has(.nho-so-cover) {
   background: radial-gradient(ellipse at 50% 35%, #365877, var(--arcade) 75%);

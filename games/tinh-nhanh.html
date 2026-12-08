@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/tinh-nhanh.css">
-  <script type="module" src="/src/pages/tinh-nhanh.js"></script>
+  <link rel="stylesheet" href="/assets/styles/tinh-nhanh.css?v=caf15854dd2d">
+  <script type="module" src="/src/pages/tinh-nhanh.js?v=2203303049fc"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page math-page" data-reveal>
     <section class="game tinh-nhanh" aria-labelledby="game-title" data-game-id="tinh-nhanh" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -79,63 +79,65 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div class="hud" role="group" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-label="Điểm">0</output></p>
-        <p class="stat-chip"><span>Câu đúng</span><output id="correct" aria-label="Câu đúng">0</output></p>
-        <p class="stat-chip"><span>Mạng</span><output id="lives" aria-label="Mạng">3</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best" aria-label="Kỷ lục">0</output></p>
-      </div>
-      <div class="play-area tinh-nhanh-play">
-        <form id="board" class="tinh-nhanh-board" inert>
-          <div class="tinh-nhanh-timer">
-            <label for="timer-bar">Thời gian</label>
-            <strong id="timer" aria-hidden="true">10 giây</strong>
-            <progress id="timer-bar" max="10" value="10"></progress>
-          </div>
-          <p id="question" class="tinh-nhanh-question" aria-live="polite"></p>
-          <div class="tinh-nhanh-entry">
-            <label for="answer">Đáp án</label>
-            <input id="answer" type="text" inputmode="none" autocomplete="off" maxlength="4">
-          </div>
-          <div class="tinh-nhanh-pad" id="number-pad" role="group" aria-label="Bàn phím số">
-            <button type="button" data-digit="1">1</button>
-            <button type="button" data-digit="2">2</button>
-            <button type="button" data-digit="3">3</button>
-            <button type="button" data-digit="4">4</button>
-            <button type="button" data-digit="5">5</button>
-            <button type="button" data-digit="6">6</button>
-            <button type="button" data-digit="7">7</button>
-            <button type="button" data-digit="8">8</button>
-            <button type="button" data-digit="9">9</button>
-            <button type="button" id="erase">Xóa</button>
-            <button type="button" data-digit="0">0</button>
-            <button class="button" type="submit">Enter</button>
-          </div>
-          <p class="tinh-nhanh-feedback" id="feedback" role="status"></p>
-        </form>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="restart" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng tính nhẩm?</p>
-            <p class="overlay-sub" id="game-summary">Mỗi câu có 10 giây. Bạn có 3 mạng.</p>
-            <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="math-deck">
+        <div class="hud" role="group" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-label="Điểm">0</output></p>
+          <p class="stat-chip"><span>Câu đúng</span><output id="correct" aria-label="Câu đúng">0</output></p>
+          <p class="stat-chip"><span>Mạng</span><output id="lives" aria-label="Mạng">3</output></p>
+          <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best" aria-label="Kỷ lục">0</output></p>
+        </div>
+        <div class="play-area tinh-nhanh-play">
+          <form id="board" class="tinh-nhanh-board" inert>
+            <div class="math-prompt">
+              <div class="tinh-nhanh-timer">
+                <label for="timer-bar">Thời gian</label>
+                <strong id="timer" aria-hidden="true">10 giây</strong>
+                <progress id="timer-bar" max="10" value="10"></progress>
+              </div>
+              <p id="question" class="tinh-nhanh-question" aria-live="polite"></p>
+              <div class="tinh-nhanh-entry">
+                <label for="answer">Đáp án</label>
+                <input id="answer" type="text" inputmode="none" autocomplete="off" maxlength="4">
+              </div>
+              <p class="tinh-nhanh-feedback" id="feedback" role="status"></p>
+            </div>
+            <div class="tinh-nhanh-pad" id="number-pad" role="group" aria-label="Bàn phím số">
+              <button type="button" data-digit="1">1</button>
+              <button type="button" data-digit="2">2</button>
+              <button type="button" data-digit="3">3</button>
+              <button type="button" data-digit="4">4</button>
+              <button type="button" data-digit="5">5</button>
+              <button type="button" data-digit="6">6</button>
+              <button type="button" data-digit="7">7</button>
+              <button type="button" data-digit="8">8</button>
+              <button type="button" data-digit="9">9</button>
+              <button type="button" id="erase">Xóa</button>
+              <button type="button" data-digit="0">0</button>
+              <button class="button" type="submit">Gửi</button>
+            </div>
+          </form>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="restart" data-replay="restart">
+            <div class="overlay-panel">
+              <p id="game-status" role="status">Sẵn sàng tính nhẩm?</p>
+              <p class="overlay-sub" id="game-summary">Mỗi câu có 10 giây. Bạn có 3 mạng. Đúng được 10 điểm, thưởng thêm tối đa 5 điểm theo thời gian.</p>
+              <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
+        <div class="math-side">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="game-hint" id="game-hint">Chọn số, bấm Gửi hoặc Enter. Sai hay hết giờ mất 1 mạng.</p>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhập bằng phím số, Backspace để sửa và Enter để chốt.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm các nút số, dùng nút Xóa để sửa.</span>
-        <span class="game-hint-detail">Mỗi câu đúng được 10 điểm và tối đa 5 điểm thưởng theo thời gian còn lại. Sai hoặc hết giờ mất 1 mạng.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
