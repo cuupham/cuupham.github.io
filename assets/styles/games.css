@@ -863,16 +863,14 @@
 .game-library-controls { margin-block-end: var(--space-2); }
 .game-library-search { max-width: 27.5rem; margin: 0 auto var(--space-2); }
 .game-library-search input,
-.game-library-filters button,
-.game-library-sort select {
+.game-library-filters button {
   min-height: var(--touch);
   border: 1px solid var(--line);
   background: var(--surface);
   color: var(--ink);
   font: inherit;
 }
-.game-library-search input,
-.game-library-sort select {
+.game-library-search input {
   padding-inline: .75rem;
   border-radius: .75rem;
 }

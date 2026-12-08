@@ -145,15 +145,7 @@
   border-radius: var(--control-radius);
 }
 .go-trong-mode small { line-height: 1.4; }
-.go-trong-mode :is(.button, select) { min-height: 2.75rem; }
-.go-trong-mode select {
-  color: var(--ink);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  padding-inline: .65rem;
-}
-.go-trong-mode select:focus-visible,
+.go-trong-mode .button { min-height: 2.75rem; }
 .go-trong-game #drum-sound:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;

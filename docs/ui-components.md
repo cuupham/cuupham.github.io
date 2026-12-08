@@ -12,4 +12,4 @@ Dùng `<select class="site-select">` cho dropdown mới hoặc khi thay dropdown
 </select>
 ```
 
-Trang chỉ cung cấp nhãn, dữ liệu, giá trị/URL và cách đặt điều khiển trong bố cục. Không lặp CSS dropdown theo ID hoặc viết lại menu bằng JavaScript. Nếu cần đổi giao diện, sửa thành phần dùng chung và kiểm tra các trang đang dùng. Không dùng lớp này cho danh sách nhiều lựa chọn. Dropdown của Game chưa được chuyển đổi.
+Trang chỉ cung cấp nhãn, dữ liệu, giá trị/URL và cách đặt điều khiển trong bố cục. Không lặp CSS dropdown theo ID hoặc viết lại menu bằng JavaScript. Nếu cần đổi giao diện, sửa thành phần dùng chung và kiểm tra các trang đang dùng. Không dùng lớp này cho danh sách nhiều lựa chọn. Các dropdown hiện có ở Kho truyện, Bài viết, Kho game và các màn chơi đã dùng thành phần này.
