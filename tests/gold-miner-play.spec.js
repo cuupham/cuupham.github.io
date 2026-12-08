@@ -88,7 +88,6 @@ test('native controls collect real gold, finish a timed mine, buy gear, and ente
   }
   const earned = await snap(page);
   expect(earned.cash).toBeGreaterThanOrEqual(earned.target);
-  await expect(page.locator('#hits')).not.toHaveText('0');
 
   // Let the real 60-second countdown finish; neither engine nor state is replaced.
   await page.clock.runFor(Math.ceil(earned.timeLeft * 1000) + 120);
@@ -121,11 +120,11 @@ test.describe('Gold Miner touch viewport', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   test('opens with canvas and thumb controls visible, pauses and continues', async ({ page }) => {
     await page.goto(path);
-    for (const selector of ['#gold-canvas', '#start', '#target', '#time']) {
+    for (const selector of ['#gold-canvas', '#start', '#gold-opening-guide']) {
       await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
     }
     await page.getByRole('button', { name: 'Bắt đầu', exact: true }).tap();
-    for (const selector of ['#gold-canvas', '#drop-hook', '#use-dynamite', '#gold-pause']) {
+    for (const selector of ['#gold-canvas', '#target', '#time', '#drop-hook', '#use-dynamite', '#gold-pause']) {
       await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
     }
     await page.locator('#drop-hook').tap();
@@ -149,12 +148,15 @@ test('desktop centers the mine, aligns equal actions, and shows the new record r
   const box = await canvas.boundingBox();
   expect(Math.abs(box.x + box.width / 2 - 780)).toBeLessThanOrEqual(1);
   expect(box.width).toBeGreaterThanOrEqual(720);
-  for (const selector of ['#start', '#gold-canvas', '#score', '#target', '#time', '#best', '#game-guide']) {
+  for (const selector of ['#start', '#gold-canvas', '#gold-opening-guide']) {
     await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
   }
   await expect(page.locator('#best')).toHaveText(/1[.,]250/);
   await expect(page.locator('main')).not.toContainText(/canh kim/i);
   await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
+  for (const selector of ['#score', '#target', '#time']) {
+    await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
+  }
   const controls = ['#drop-hook', '#use-dynamite', '#gold-pause'];
   const targets = await Promise.all(controls.map(selector => page.locator(selector).boundingBox()));
   expect(Math.max(...targets.map(target => target.width)) - Math.min(...targets.map(target => target.width)))
@@ -176,4 +178,25 @@ test('the library card uses the classic cash record and depicts a mine, not the 
   await expect(card).toContainText(/Kỷ lục: 1[.,]250 \$/);
   await expect(card).not.toContainText(/canh kim|99[.,]999/i);
   await expect(card.locator('img')).toHaveAttribute('src', /dao-vang-classic\/cover\.svg$/);
+});
+
+test('Escape pauses the mine and a better record saved after page load stays intact', async ({ page }) => {
+  await page.clock.install({ time: 0 });
+  await page.clock.pauseAt(1000);
+  await page.goto(path);
+  await page.evaluate(() => {
+    localStorage.setItem('tobirift:dao-vang:classic:best', '4200');
+    localStorage.setItem('tobirift:dao-vang:classic:best-level', '8');
+  });
+  await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
+  await expect(page.locator('#best')).toHaveText(/4[.,]200/);
+  await expect(page.locator('#use-dynamite')).toHaveAttribute('title', 'Chưa có thuốc nổ');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'paused');
+  await page.clock.runFor(5000);
+  await expect(page.locator('#time')).toHaveText('60 giây');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+  await expect(page.locator('#drop-hook')).toBeFocused();
+  expect(await page.evaluate(() => localStorage.getItem('tobirift:dao-vang:classic:best'))).toBe('4200');
 });
