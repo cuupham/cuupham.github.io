@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Bản đồ có chỗ ngồi",
   "arc": "arc-04",
   "noiDung": [
-    "Người phụ trách đọc chữ ghế trong sổ rồi hỏi ghế nào. Vân đã mở trang khi ông tới báo lối trong gian trả xong; trên giấy, ghế giữa dốc và chỗ ngồi trong gian cùng được cô đánh bằng một hình vuông nhỏ.",
+    "Người phụ trách đọc chữ ghế trong sổ. Vân đã mở trang khi ông tới báo lối trong gian trả xong; trên giấy, ghế giữa dốc và chỗ ngồi trong gian cùng được cô đánh bằng một hình vuông nhỏ.",
     "“Ghế nào?”",
     "Cô nhìn theo ngón ông, thấy mình vừa làm mất khác biệt quan trọng nhất. Một ghế hiện chưa tới được. Một chỗ ngồi vừa phải đổi hướng để người giữ lồng ngồi thẳng, có người đang dùng và còn cần lối đứng. “Cháu ghi lại tên chỗ.”",
     "Cô viết ghế dốc dưới nền trên, chỗ chưa kiểm lại. Trong gian, cô ghi bằng lời ở mép trang khác, không vẽ hình thứ hai chen vào đoạn dốc cho vừa giấy.",
