@@ -480,48 +480,6 @@
 :where(.lac-xi-ngau-cover) .lac-xi-ngau-die[data-face="2"] { --face-pips: var(--top-left), var(--bottom-right); }
 :where(.lac-xi-ngau-cover) .lac-xi-ngau-die[data-face="4"] { --face-pips: var(--top-left), var(--top-right), var(--bottom-left), var(--bottom-right); }
 :where(.lac-xi-ngau-cover) .lac-xi-ngau-die[data-face="5"] { --face-pips: var(--top-left), var(--top-right), var(--center), var(--bottom-left), var(--bottom-right); }
-.dao-vang-cover {
-  --gold-start: 35deg;
-  --gold-width: 28deg;
-  --rock-start: 132deg;
-  --rock-width: 74deg;
-  position: relative;
-  width: min(100%, 14rem);
-  aspect-ratio: 1;
-  border: 2px solid var(--arcade-grid);
-  border-radius: 50%;
-  background: conic-gradient(
-    from var(--gold-start),
-    #ffd166 0deg var(--gold-width),
-    var(--arcade-grid) var(--gold-width) var(--rock-start),
-    #a2adbd var(--rock-start) calc(var(--rock-start) + var(--rock-width)),
-    var(--arcade-grid) calc(var(--rock-start) + var(--rock-width)) 360deg
-  );
-}
-.dao-vang-cover::before {
-  position: absolute;
-  inset: 13%;
-  border-radius: 50%;
-  background: var(--arcade);
-  content: "";
-}
-:where(.dao-vang-cover) .dao-vang-needle {
-  position: absolute;
-  inset: 6% 0 50%;
-  background: var(--cover-letter-color);
-  clip-path: polygon(50% 0, 52% 18%, 51% 18%, 51% 100%, 49% 100%, 49% 18%, 48% 18%);
-  transform-origin: 50% 100%;
-}
-:where(.dao-vang-cover) .dao-vang-hub {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 7%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--arcade-head);
-  translate: -50% -50%;
-}
 :where(.hung-mua-cover) .hung-mua-drop,
 :where(.hung-mua-cover) .hung-mua-bolt,
 :where(.hung-mua-cover) .hung-mua-bucket {
@@ -789,37 +747,6 @@
   border-radius: 50% 50% 43% 43% / 67% 67% 33% 33%;
   background: var(--arcade-food);
 }
-
-/* dao-vang */
-.dao-vang-dial,
-.dao-vang-cover {
-  --gold-start: 35deg;
-  --gold-width: 28deg;
-  --rock-start: 132deg;
-  --rock-width: 74deg;
-  position: relative;
-  width: min(100%, 14rem);
-  aspect-ratio: 1;
-  border: 2px solid var(--arcade-grid);
-  border-radius: 50%;
-  background: conic-gradient(
-    from var(--gold-start),
-    #ffd166 0deg var(--gold-width),
-    var(--arcade-grid) var(--gold-width) var(--rock-start),
-    #a2adbd var(--rock-start) calc(var(--rock-start) + var(--rock-width)),
-    var(--arcade-grid) calc(var(--rock-start) + var(--rock-width)) 360deg
-  );
-}
-.dao-vang-dial::before,
-.dao-vang-cover::before {
-  position: absolute;
-  inset: 13%;
-  border-radius: 50%;
-  background: var(--arcade);
-  content: "";
-}
-.dao-vang-cover { width: min(33%, 6.5rem); }
-.dao-vang-cover .dao-vang-needle { rotate: 47deg; }
 
 /* chup-anh */
 .chup-anh-cover {
