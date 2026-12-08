@@ -11,7 +11,7 @@ export const CHUONG = {
     "Họ xem bài của nhau bằng bút chì, gặp một chỗ không thống nhất về ngày có hiệu lực. Dậu nghĩ nên lấy ngày nhận, Rêu cho rằng phải xem loại giấy. Không ai dùng kết quả môn cũ làm quyền phân xử.",
     "“Đề còn thiếu thông tin.” Rêu nói sau khi cả hai tra phần tài liệu được phép giữ. Họ đánh dấu câu hỏi, em thêm khoảng trống cần hỏi và giữ lại bản đầu. Hạt rang nguội, vỏ gom đầy một cái bát, cuộc học dừng để hai người ăn.",
     "Ở quầy hôm sau, người phụ trách gọi Rêu xem lịch công sắp tới hạn. Nơi ấy đề nghị tiếp phần ghi nhận và chuyển tin có người xem lại, với số ca và tiền công ghi riêng.",
-    "“Một buổi này khiến tối liền trước ngày nghỉ thành quá muộn.” Rêu đem lịch về đối giờ ngủ, việc nhà và phần tự luyện mình muốn giữ, rồi xin bỏ buổi ấy. Người lập lịch cần hỏi lại người đủ điều kiện thay, chưa hứa chỉ vì em đã nói muốn.",
+    "“Em đã đối giờ ngủ, việc nhà và phần tự luyện mình muốn giữ; buổi này khiến tối liền trước ngày nghỉ thành quá muộn, em xin bỏ buổi ấy.” Rêu nói sau khi đem lịch về đối. Người lập lịch cần hỏi lại người đủ điều kiện thay, chưa hứa chỉ vì em đã nói muốn.",
     "Trong lúc chờ, Rêu vẫn làm những ca còn hiệu lực. Một giấy tới có tên người nhận khó đọc, em tra theo quy trình rồi đưa người xem kiểm trước khi chuyển.",
     "“Em học rồi chắc ký giúp được.” Người gửi nói. Rêu chỉ phần nhiệm vụ của mình, gọi đúng người tiếp nhận. Câu ấy làm em nóng mặt một chút; em từng mong giấy học khiến mọi người nhìn mình khác. Nhưng người tiếp nhận tới, đối được việc và người gửi đi mà không cần em gánh thêm một chữ ký.",
     "Vài ngày sau, lịch sửa được trả lại cùng tên người thay đã xác nhận công và giờ nghỉ với nơi phụ trách. Rêu đọc số ca, đối mức công, hỏi lại ngày đầu có trùng ca kỳ cũ không.",

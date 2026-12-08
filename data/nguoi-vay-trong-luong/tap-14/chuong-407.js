@@ -17,7 +17,7 @@ export const CHUONG = {
     "Cuối buổi, người xem cùng Rêu đối phần đã chuyển và mục còn chờ. Em viết một dòng hơi sát mép khiến bản sao khó đọc.",
     "Họ giữ bản đầu, viết bản rõ rồi kiểm sự trùng khớp trước khi chuyển cho ca sau; nơi đã nhận phần liên quan được báo đủ. Bản ghi sửa không biến thành kết quả đánh giá độc lập. Người phụ trách hẹn buổi xem công sau số ca đã thuận, nhắc mức công và hạn, không giao thêm việc đọc tải vì thấy em cẩn thận.",
     "Những ca sau diễn ra qua vài tuần có ngày nghỉ đúng lịch. Buổi xem công tới, người phụ trách nhận phần ghi chuyển trong phạm vi đã làm và chỉ thêm điều cần giữ rõ ở mép giấy.",
-    "“Tiền công tới hạn đã đối xong.” Người phụ trách xác nhận trước khi khoản ấy được trả thật. Số ca còn lại và ngày hết vẫn giữ nguyên. Rêu đem bản của mình về, không gọi cuộc xem ấy là thi đỗ, không đặt cạnh giấy học để hợp thành một quyền nghề mà chẳng nơi nào đã cấp.",
+    "“Tiền công tới hạn đã đối xong.” Người phụ trách xác nhận, rồi khoản ấy được trả thật và Rêu nhận đủ. Số ca còn lại và ngày hết vẫn giữ nguyên. Rêu đem bản của mình về, không gọi cuộc xem ấy là thi đỗ, không đặt cạnh giấy học để hợp thành một quyền nghề mà chẳng nơi nào đã cấp.",
     "Dậu gặp em ở chỗ bán giấy, hỏi ca mới có mệt không. Rêu nói có lúc sốt ruột, có lúc phải hỏi chữ rất nhỏ; em đã ăn đủ bữa trong giờ nghỉ. Chị chọn vài tờ để ghi việc nhà, không mua tập đăng ký học. Hai người đi một quãng, chia nhau hạt rang rồi về. Buổi tối, Rêu cất tiền vào phần chi tiêu, mở trang tự luyện đúng một lát trước khi buồn ngủ. Em gấp nó lại, ngày mai còn một ngày nghỉ không phải đem ra bù."
   ]
 };
