@@ -22,6 +22,9 @@ const BUTTERFLY_COLORS = ['#ff9db8', '#aa98ff', '#7ae3cd'];
 const board = document.querySelector('#board');
 const ctx = board.getContext('2d');
 const { width, height } = board;
+const game = document.querySelector('.bat-buom-game');
+const deck = document.querySelector('#butterfly-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const overlay = document.querySelector('#game-overlay');
 const status = document.querySelector('#game-status');
@@ -231,6 +234,19 @@ function frame(now) {
   frameId = requestAnimationFrame(frame);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (playing) return;
   openAudio();
@@ -248,6 +264,7 @@ function startRound() {
   board.tabIndex = 0;
   board.focus({ preventScroll: true });
   roundStatus.textContent = 'Đang chơi. Bắt bướm và tránh ong!';
+  showPlayDeck();
 
   lastFrame = performance.now();
   deadline = lastFrame + ROUND_MS;
@@ -334,4 +351,10 @@ board.addEventListener('keydown', event => {
 board.addEventListener('keyup', event => heldArrows.delete(event.key));
 board.addEventListener('blur', clearAim);
 window.addEventListener('blur', clearAim);
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (playing && (fullscreen || wasFullscreen)) requestAnimationFrame(showPlayDeck);
+  wasFullscreen = fullscreen;
+});
 updateHud();

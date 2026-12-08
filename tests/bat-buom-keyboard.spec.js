@@ -4,19 +4,22 @@ const path = '/games/bat-buom.html';
 const bestKey = 'tobirift:bat-buom:best';
 const butterfly = { x: 204, y: 182 };
 const bee = { x: 294, y: 200 };
+const lowBee = { x: 416, y: 344 };
 
-async function openGame(page) {
+async function openGame(page, { fakeClock = true } = {}) {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.clock.install({ time: 0 });
-  await page.clock.pauseAt(1_000);
-  await page.addInitScript(({ bee, butterfly }) => {
+  if (fakeClock) {
+    await page.clock.install({ time: 0 });
+    await page.clock.pauseAt(1_000);
+  }
+  await page.addInitScript(({ bee, lowBee, butterfly }) => {
     // Placement order is two bees, then four butterflies. Keep them away
     // from each other so the ordinary hit resolver determines each result.
-    const points = [bee, { x: 416, y: 344 }, butterfly, { x: 90, y: 69 }, { x: 383, y: 86 }, { x: 97, y: 311 }];
+    const points = [bee, lowBee, butterfly, { x: 90, y: 69 }, { x: 383, y: 86 }, { x: 97, y: 311 }];
     const stream = points.flatMap(({ x, y }) => [(x - 28) / 424, (y - 28) / 344, 0, 0, 0, .5, 0]);
     let index = 0;
     Math.random = () => stream[index++ % stream.length];
-  }, { bee, butterfly });
+  }, { bee, lowBee, butterfly });
   await page.goto(path);
   await page.evaluate(() => document.fonts.ready.then(() => undefined));
 }
@@ -148,23 +151,186 @@ test.describe('Bắt bướm on desktop', () => {
   });
 });
 
-for (const [width, height] of [[390, 844], [640, 360]]) {
-  test.describe(`Bắt bướm on touch at ${width}×${height}`, () => {
-    test.use({ viewport: { width, height }, isMobile: true, hasTouch: true });
+function boxes(page) {
+  return page.evaluate(() => {
+    const selectors = ['.site-header', '.bat-buom-hud', '#board', '#start', '#lives', '#time', '.game-fullscreen', '#restart'];
+    return Object.fromEntries(selectors.map(selector => {
+      const { x, y, top, bottom, left, right, width, height } = document.querySelector(selector).getBoundingClientRect();
+      return [selector, { x, y, top, bottom, left, right, width, height }];
+    }));
+  });
+}
 
-    test('catches by tapping the scaled target and never shows the keyboard reticle', async ({ page }) => {
+function expectInView(rect, width, height, topEdge) {
+  expect(rect.height).toBeGreaterThan(0);
+  expect(rect.top).toBeGreaterThanOrEqual(topEdge - .5);
+  expect(rect.bottom).toBeLessThanOrEqual(height + .5);
+  expect(rect.left).toBeGreaterThanOrEqual(0);
+  expect(rect.right).toBeLessThanOrEqual(width + .5);
+}
+
+async function tapBox(page, rect) {
+  await page.touchscreen.tap(rect.x + rect.width / 2, rect.y + rect.height / 2);
+}
+
+for (const [width, height, colorScheme] of [[320, 700, 'dark'], [390, 844, 'light'], [640, 360, 'dark'], [844, 390, 'light']]) {
+  test.describe(`Bắt bướm on touch at ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, isMobile: true, hasTouch: true, colorScheme });
+
+    test('raw Start restores the full pre-scrolled stage; raw taps catch and lose a life at the low edge', async ({ page }) => {
       await openGame(page);
-      await page.locator('#start').tap();
-      const canvas = page.locator('#board');
-      await canvas.evaluate(board => board.scrollIntoView({ block: 'center', behavior: 'instant' }));
+      const ready = await boxes(page);
+      expectInView(ready['#start'], width, height, ready['.site-header'].bottom);
+      expect(ready['#start'].height).toBeGreaterThanOrEqual(44);
+
+      // Leave Start reachable, while deliberately putting the deck top
+      // under the sticky site header. Raw taps cannot cause locator auto-scroll.
+      await page.evaluate(top => window.scrollTo(0, top), ready['.bat-buom-hud'].top - ready['.site-header'].bottom + 25);
+      const pre = await boxes(page);
+      expect(pre['.bat-buom-hud'].top).toBeLessThan(pre['.site-header'].bottom);
+      expectInView(pre['#start'], width, height, pre['.site-header'].bottom);
+      await tapBox(page, pre['#start']);
+      await expect(page.locator('#board')).toBeFocused();
+      await expect(page.locator('#time')).toHaveText('60 giây');
+      const live = await boxes(page);
+      for (const selector of ['.bat-buom-hud', '#board', '#lives', '#time', '.game-fullscreen']) {
+        expectInView(live[selector], width, height, live['.site-header'].bottom);
+      }
+      expect(live['#board'].width / live['#board'].height).toBeCloseTo(6 / 5, 3);
+      expect(Math.abs((live['#board'].left + live['#board'].right) / 2 - width / 2)).toBeLessThan(1);
+      expect(live['.game-fullscreen'].height).toBeGreaterThanOrEqual(44);
+
       const marker = page.locator('#keyboard-aim');
-      await expect(marker).toBeHidden();
-      const point = await pointerPosition(page, butterfly);
-      expect(point.targetsBoard).toBe(true);
-      await page.touchscreen.tap(point.x, point.y);
+      // Keep the existing intrinsic hit radius through layout scaling. Both
+      // coordinates are actual touches, not a synthetic board click.
+      const justOutside = await pointerPosition(page, { x: butterfly.x - 32, y: butterfly.y });
+      await page.touchscreen.tap(justOutside.x, justOutside.y);
+      await expect(page.locator('#score')).toHaveText('0');
+      for (const target of [{ x: butterfly.x - 25, y: butterfly.y }, lowBee]) {
+        const point = await pointerPosition(page, target);
+        expect(point.targetsBoard).toBe(true);
+        await page.touchscreen.tap(point.x, point.y);
+      }
       await expect(marker).toBeHidden();
       await expect(page.locator('#score')).toHaveText('10');
+      await expect(page.locator('#lives')).toHaveText('2');
+
+      if (width !== 640) return;
+      await page.clock.fastForward(60_033);
+      await expect(page.locator('#time')).toHaveText('0 giây');
+      await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
+      const finished = await boxes(page);
+      expectInView(finished['#restart'], width, height, finished['.site-header'].bottom);
+      await tapBox(page, finished['#restart']);
+      await expect(page.locator('#time')).toHaveText('60 giây');
       await expect(page.locator('#lives')).toHaveText('3');
+      await expect(page.locator('#best')).toHaveText('10');
+    });
+  });
+}
+
+test.describe('Bắt bướm fullscreen in a short landscape window', () => {
+  test.use({ viewport: { width: 640, height: 360 }, colorScheme: 'dark' });
+
+  test('can enter fullscreen and leave with a visible board, clock, and lives without resetting time', async ({ page }) => {
+    await openGame(page);
+    await tabToStart(page);
+    await page.clock.runFor(1100);
+    await expect(page.locator('#time')).toHaveText('59 giây');
+
+    const fullscreen = page.locator('.game-fullscreen');
+    // At this old scroll position the header obscures the stage. Enter from
+    // the visible fullscreen control, as when the player scrolls for tools.
+    await page.evaluate(() => window.scrollTo(0, 60));
+    const within = await boxes(page);
+    expect(within['#board'].top).toBeLessThan(within['.site-header'].bottom);
+    const trigger = within['.game-fullscreen'];
+    await page.mouse.click(trigger.x + trigger.width / 2, trigger.y + trigger.height / 2);
+    await expect(fullscreen).toHaveAttribute('aria-pressed', 'true');
+    await page.clock.runFor(40);
+    const full = await boxes(page);
+    expectInView(full['#board'], 640, 360, 0);
+    expect(full['#board'].width).toBeGreaterThan(within['#board'].width);
+    expectInView(full['#time'], 640, 360, 0);
+    await page.mouse.click(full['.game-fullscreen'].x + full['.game-fullscreen'].width / 2,
+      full['.game-fullscreen'].y + full['.game-fullscreen'].height / 2);
+    await expect(fullscreen).toHaveAttribute('aria-pressed', 'false');
+    await page.clock.runFor(40);
+
+    const exit = await boxes(page);
+    for (const selector of ['#board', '#time', '#lives']) {
+      expectInView(exit[selector], 640, 360, exit['.site-header'].bottom);
+    }
+    await expect(page.locator('#time')).toHaveText('59 giây');
+    expect(await page.evaluate(() => scrollY)).toBeLessThan(12);
+  });
+});
+
+for (const [width, height] of [[320, 700], [844, 390]]) {
+  test.describe(`Bắt bướm native fullscreen exit at ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, isMobile: true, hasTouch: true });
+
+    test('restores the deck after the native exit event while preserving canvas focus', async ({ page }) => {
+      // Fullscreen's compositor event is native; don't advance a mocked RAF
+      // before the browser has actually delivered it to the page.
+      await openGame(page, { fakeClock: false });
+      await page.evaluate(() => window.scrollTo(0, 100));
+      await page.locator('#start').tap();
+      await page.locator('.game-fullscreen').tap();
+      await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'true');
+      const board = page.locator('#board');
+      await board.focus();
+      await page.keyboard.press('ArrowLeft');
+      await expect(page.locator('#keyboard-aim')).toBeVisible();
+      await expect(page.locator('#time')).toHaveText('59 giây');
+
+      // This leaves fullscreen like Escape, unlike clicking the toolbar,
+      // which would move focus away from the canvas first.
+      await page.evaluate(async () => {
+        const changed = new Promise(resolve => document.addEventListener('fullscreenchange', resolve, { once: true }));
+        await document.exitFullscreen();
+        await changed;
+        await new Promise(requestAnimationFrame);
+      });
+      await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'false');
+      await expect(board).toBeFocused();
+      const restored = await boxes(page);
+      for (const selector of ['#board', '#time', '#lives']) {
+        expectInView(restored[selector], width, height, restored['.site-header'].bottom);
+      }
+      await expect(page.locator('#time')).toHaveText(/^(5[0-9]) giây$/);
+      await expect(page.locator('#lives')).toHaveText('3');
+
+      // Repair is one-shot; afterward the player's manual scroll still works.
+      const delta = await page.evaluate(async () => {
+        const initial = scrollY;
+        window.scrollBy(0, 90);
+        await new Promise(requestAnimationFrame);
+        await new Promise(requestAnimationFrame);
+        return scrollY - initial;
+      });
+      expect(delta).toBe(90);
+    });
+  });
+}
+
+for (const colorScheme of ['light', 'dark']) {
+  test.describe(`Bắt bướm desktop deck in ${colorScheme}`, () => {
+    test.use({ viewport: { width: 1560, height: 918 }, colorScheme });
+    test('fits a larger centered board between visible HUD and equal-width controls', async ({ page }) => {
+      await openGame(page);
+      const ready = await boxes(page);
+      expectInView(ready['#start'], 1560, 918, ready['.site-header'].bottom);
+      await tabToStart(page);
+      const live = await boxes(page);
+      for (const selector of ['#board', '#time', '#lives', '.game-fullscreen']) {
+        expectInView(live[selector], 1560, 918, live['.site-header'].bottom);
+      }
+      expect(live['#board'].width).toBeGreaterThanOrEqual(700);
+      expect(Math.abs((live['#board'].left + live['#board'].right) / 2 - 780)).toBeLessThan(1);
+      expect(live['.bat-buom-hud'].right).toBeLessThan(live['#board'].left);
+      expect(live['.game-fullscreen'].left).toBeGreaterThan(live['#board'].right);
+      expect(live['.game-fullscreen'].width).toBeCloseTo(live['.bat-buom-hud'].width, 0);
     });
   });
 }
