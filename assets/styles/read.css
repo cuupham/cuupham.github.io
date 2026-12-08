@@ -7,16 +7,17 @@
 .reader { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 
 /* Nền đầu tiên được chọn trong head, trước khi module/dữ liệu tải xong. */
-:root { --reader-bg: #fff; --reader-ink: #10213f; --reader-muted: #455773; }
-:root[data-theme="dark"] { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; }
+:root { --reader-bg: #fff; --reader-ink: #10213f; --reader-muted: #455773; --reader-accent: #7a5c00; }
+:root[data-theme="dark"] { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; --reader-accent: #e8c15a; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; }
+  :root:not([data-theme="light"]) { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; --reader-accent: #e8c15a; }
 }
-:root[data-reader-theme="trang"] { --reader-bg: #fff; --reader-ink: #10213f; --reader-muted: #455773; }
-:root[data-reader-theme="sepia"] { --reader-bg: #e8e1cf; --reader-ink: #222; --reader-muted: #5c5546; }
-:root[data-reader-theme="den"] { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; }
+:root[data-reader-theme="trang"] { --reader-bg: #fff; --reader-ink: #10213f; --reader-muted: #455773; --reader-accent: #7a5c00; }
+:root[data-reader-theme="sepia"] { --reader-bg: #e8e1cf; --reader-ink: #222; --reader-muted: #5c5546; --reader-accent: #614700; }
+:root[data-reader-theme="den"] { --reader-bg: #121212; --reader-ink: #e8e8e8; --reader-muted: #a8a8a8; --reader-accent: #e8c15a; }
 [data-reader] {
   --reader-panel: color-mix(in srgb, var(--reader-ink) 3%, var(--reader-bg));
+  --reader-accent-soft: color-mix(in srgb, var(--reader-accent) 12%, var(--reader-panel));
   --reader-rule: color-mix(in srgb, var(--reader-ink) 16%, var(--reader-bg));
   --reader-control-line: color-mix(in srgb, var(--reader-ink) 56%, var(--reader-bg));
   --reader-panel-shadow: 0 .625rem 2rem rgb(0 0 0 / .16);
@@ -47,7 +48,7 @@ html, body { background: var(--reader-bg) !important; }
   bottom: 0;
   height: var(--reader-progress-height);
   width: 0;
-  background: var(--reader-progress, var(--accent));
+  background: var(--reader-accent);
 }
 .reader-bar-title {
   flex: 1 1 auto;
@@ -69,7 +70,7 @@ html, body { background: var(--reader-bg) !important; }
   color: var(--reader-ink);
   font-weight: 700;
 }
-.reader-tool[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
+.reader-tool[aria-expanded="true"] { border-color: var(--reader-accent); color: var(--reader-accent); }
 
 /* Bảng cài đặt đọc (Aa) */
 .reader-settings {
@@ -99,9 +100,9 @@ html, body { background: var(--reader-bg) !important; }
   color: var(--reader-ink);
 }
 .segmented button[aria-pressed="true"] {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: var(--surface);
+  border-color: var(--reader-accent);
+  background: var(--reader-accent);
+  color: var(--reader-bg);
 }
 
 /* Nội dung chương */
@@ -225,13 +226,13 @@ html, body { background: var(--reader-bg) !important; }
   font-weight: 600;
 }
 .toc-chapters a[aria-current="true"] {
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: var(--reader-accent-soft);
+  color: var(--reader-accent);
   font-weight: 700;
   border-radius: var(--control-radius);
   padding-inline: var(--space-1);
 }
-.toc-chapters .da-doc { color: var(--accent); font-weight: 700; }
+.toc-chapters .da-doc { color: var(--reader-accent); font-weight: 700; }
 .toc-empty { color: var(--reader-muted); }
 
 @media (min-width: 64rem) {
