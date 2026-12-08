@@ -305,7 +305,8 @@
 
 /* A quiet, opaque invitation keeps copy readable over the existing Lisa scene. */
 .welcome-copy {
-  padding: clamp(1.5rem, 3vw, 2.5rem);
+  width: min(25rem, calc(100% - 2rem));
+  padding: clamp(1.5rem, 2vw, 2.25rem);
   border: 1px solid var(--story-card-line);
   border-radius: var(--story-card-radius);
   background: var(--surface);
@@ -315,11 +316,21 @@
   --welcome-heading-shadow: none;
   --welcome-button-shadow: none;
 }
-.welcome-copy h1 { font-size: clamp(2.5rem, 4.5vw, 4.5rem); }
+.welcome-copy .welcome-wordmark { font-size: clamp(1.375rem, 2vw, 1.875rem); }
+.welcome-copy .welcome-wordmark img { width: 2rem; height: 2rem; }
+.welcome-copy h1 { font-size: clamp(2.375rem, 3.6vw, 3.75rem); line-height: 1.08; }
+.welcome-copy .welcome-skip {
+  padding-inline: 0;
+  border-color: transparent;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.welcome-copy .welcome-skip:hover { color: var(--accent); }
 .welcome-copy .button { border-radius: var(--story-button-radius); }
 .welcome-action { gap: .5rem; }
 @media (max-width: 35rem), (max-aspect-ratio: 1/1) {
-  .welcome-copy { margin: -1.25rem 1rem 1rem; padding: 1.25rem; gap: .75rem; }
+  .welcome-copy { width: auto; margin: -1.25rem 1rem 1rem; padding: 1.25rem; gap: .75rem; }
   .welcome-copy .button { min-height: 3.25rem; padding: .75rem 1.5rem; }
 }
 

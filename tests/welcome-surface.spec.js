@@ -120,3 +120,23 @@ for (const theme of ['light', 'dark']) {
     await expect(page.locator('#library-title')).toBeFocused();
   });
 }
+
+test('Welcome invitation keeps one filled action and a clear direct link', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 667 });
+  await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
+  await page.goto('/');
+  const primary = page.getByRole('button', { name: 'Mở hộp quà', exact: true });
+  const direct = page.getByRole('link', { name: 'Vào kho sáng tác →', exact: true });
+  await expect(page.locator('#welcome-note')).toHaveText('Truyện, bài viết và trò chơi nhỏ do mình làm.');
+  await expect(page.getByRole('heading', { name: 'Chào bạn', exact: true })).toBeInViewport();
+  await expect(primary).toBeInViewport();
+  await expect(direct).toBeInViewport();
+  await expect(direct).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+  await expect(direct).toHaveCSS('text-decoration-line', 'underline');
+  expect((await direct.boundingBox()).height).toBeGreaterThanOrEqual(43.99);
+  await primary.focus();
+  await page.keyboard.press('Tab');
+  await expect(direct).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#library-title')).toBeFocused();
+});
