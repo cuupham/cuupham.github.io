@@ -31,6 +31,9 @@ const VIETNAMESE_WORDS = new Set(`
   tro tròn trong tu tua tung tường tuân ủng uống uốn yên yêu
 `.trim().split(/\s+/).map(withoutAccents));
 
+const game = document.querySelector('.xep-chu-game');
+const deck = game.querySelector('.xep-chu-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const board = document.querySelector('#board');
 const overlay = document.querySelector('#game-overlay');
@@ -108,6 +111,19 @@ function renderTimer(seconds) {
   timerOutput.toggleAttribute('data-urgent', seconds <= 10);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (playArea.dataset.phase === 'playing') return;
   unlockAudio();
@@ -120,7 +136,6 @@ function startRound() {
     selected: [],
     accepted: new Set(),
     score: 0,
-    deadline: performance.now() + ROUND_MS,
   };
   letterButtons.forEach((button, index) => {
     button.textContent = round.letters[index];
@@ -131,11 +146,19 @@ function startRound() {
   status.textContent = 'Đang chơi. Hãy xếp từ đầu tiên!';
   updateHud();
   renderWord();
-  tick();
   board.focus({ preventScroll: true });
+  showPlayDeck();
+  round.deadline = performance.now() + ROUND_MS;
+  tick();
+}
+
+function shouldRevealResult() {
+  return document.fullscreenElement === game || deck.contains(document.activeElement);
 }
 
 function finishRound() {
+  // Capture context before making the currently focused board inert.
+  const revealResult = shouldRevealResult();
   clearTimeout(timerId);
   const saved = loadBest();
   best = Math.max(best, saved, round.score);
@@ -152,11 +175,14 @@ function finishRound() {
   board.inert = true;
   gameStatus.textContent = 'Hết giờ!';
   summary.textContent = `Tổng điểm ${round.score}. Đã xếp ${round.accepted.size} từ. Kỷ lục ${best} điểm.`;
-  status.textContent = `Hết giờ. ${summary.textContent}`;
+  status.textContent = `Hết giờ. ${round.score} điểm.`;
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (revealResult) {
+    restartButton.focus({ preventScroll: true });
+    showPlayDeck();
+  }
 }
 
 function tick() {
@@ -179,6 +205,7 @@ function canPlay() {
 
 function selectLetter(index) {
   if (!canPlay() || index < 0 || round.selected.includes(index)) return;
+  if (round.selected.length === 0) status.textContent = '';
   round.selected.push(index);
   renderWord();
 }
@@ -214,10 +241,10 @@ clearButton.addEventListener('click', () => {
   renderWord();
 });
 
-document.addEventListener('keydown', event => {
+board.addEventListener('keydown', event => {
   if (playArea.dataset.phase !== 'playing' || event.altKey || event.ctrlKey || event.metaKey || event.isComposing) return;
 
-  if (event.key === 'Enter' && board.contains(event.target) && event.target !== clearButton) {
+  if (event.key === 'Enter' && event.target === board && !event.shiftKey) {
     event.preventDefault();
     if (!event.repeat) submitWord();
   } else if (event.key === 'Backspace') {
@@ -230,4 +257,17 @@ document.addEventListener('keydown', event => {
     const index = round.letters.findIndex((item, slot) => item === letter && !round.selected.includes(slot));
     selectLetter(index);
   }
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  const changed = fullscreen !== wasFullscreen;
+  wasFullscreen = fullscreen;
+  if (!changed) return;
+
+  requestAnimationFrame(() => {
+    const phase = playArea.dataset.phase;
+    if (phase === 'playing' || (phase === 'finished' && shouldRevealResult())) showPlayDeck();
+  });
 });
