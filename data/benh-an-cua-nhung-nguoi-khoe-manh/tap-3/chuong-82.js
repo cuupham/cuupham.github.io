@@ -10,7 +10,6 @@ export const CHUONG = {
     "“Em đã đưa bản này cho ai chưa?” Hảo hỏi. “Chưa. Còn đúng một tờ, chị đang cầm,” Tâm đáp.",
     "Hảo hỏi ngoài quầy cần biết điều gì để làm việc hôm nay. Một người muốn biết lời mời dành cho ai. Người khác đã xin bác sĩ giữ lịch. Chẳng ai ở ngoài cần thứ tự trao dụng cụ.",
     "Bà đưa tờ nháp cho anh đọc từ đầu. Tâm nghe tới chữ quay lại thì trong đầu đã hiện ra chỗ người kể đặt tay. Một người có mặt hôm ấy có khi còn nghe ra điều khác, trước khi đọc hết câu. Anh dừng lại, thấy cái gọi là ví dụ thật đang chỉ thẳng về một người không có mặt để đồng ý.",
-    "Bà đưa tờ nháp cho anh đọc từ đầu. Tới chữ quay lại, Tâm đã thấy chỗ người kể đặt tay. Một người có mặt hôm ấy có thể nhận ra điều khác trước khi đọc hết câu; ví dụ thật đang chỉ thẳng về người không có mặt để đồng ý.",
     "“Người nghe cần tập nghe người trước mặt,” Hảo nói. “Không cần mượn chuyện của người vắng mặt.”",
     "Bà chỉ cho anh tờ mẫu trắng. Có thể để người ở quầy thử hỏi bằng một chỗ trống. Cái họ cần tập là đợi người đứng trước mặt tự nói, rồi nghe họ muốn chuyển phần lời ấy về đâu.",
     "Anh cắt đoạn có thứ tự ra khỏi bản dùng ở quầy và giữ nó theo đúng phần nháp cần thu. Rồi anh đi xuống với câu đã được duyệt. Người trực đang dùng mặt sau tờ lịch để giải thích chỗ người tới có thể đứng chờ.",

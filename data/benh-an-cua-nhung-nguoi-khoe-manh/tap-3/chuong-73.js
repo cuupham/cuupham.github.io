@@ -17,14 +17,14 @@ export const CHUONG = {
     "“Chú muốn giữ chỗ cũ hay xem một lượt sang buổi khác?”",
     "“Chú tính giờ đón cháu từ lúc xe về tới cổng, hay từ lúc chú rời An Bờ?”",
     "Ông bảo để ông tính đến giờ đón cháu trước. Lượt cũ sẽ kịp nếu chuyến đầu còn đón; Thu đọc khoảng bác sĩ đã nhận và thời điểm bàn phải chuyển chỗ nếu ông báo thôi.",
-    "Ông nghe tiếng người thay gọi từ đầu đếm. Bao cuối đã đặt sao cho người mới nhìn được cả hai mặt; ông xin Thu chờ để chính mình nghe người kia nhận nốt việc.",
+    "Ông nghe tiếng người thay gọi từ đầu đếm. Bao cuối đã đặt sao cho người mới nhìn được cả hai mặt; ông nói rõ với Thu là giữ lượt cũ, sẽ gọi lại nếu qua giờ lên xe. Thu xác nhận lượt còn được giữ tới mốc phải chuyển chỗ, ông đặt máy xuống rồi ra nghe người kia nhận nốt việc.",
     "Ngoài đó tiếng xe thứ hai đã tới gần. Người thay gọi ông lại vì trên hai mặt có cùng một nét phấn. Ông đặt tay lên chỗ dây buộc, cho họ thấy đó vẫn là một bao.",
     "“Vậy tôi đọc số một lần, chú nghe hộ.”",
     "Người thay bắt đầu đọc. Ông Lý đã bước một chân về phía cổng, nghe tới chỗ ngừng thì quay lại; người kia đang chờ bên giao nhấc góc bao lên, ông giữ nguyên chỗ đứng để họ nghe nhau xong.",
     "Tới khi hai người đọc trùng số bao, ông đặt hòn sỏi lên mép sổ để tờ kê khỏi lật. Người thay nhấc nó lên tự giữ; ông cầm tờ hẹn, ra ngoài đường mới bỏ tay vào túi tìm vé.",
-    "“Qua lúc đón cháu rồi gọi. Trước đó tôi còn phải giữ tay nhận cặp.”",
+    "“Chú đi được rồi. Sổ đã ở tay tôi,” người thay nói.",
     "Bác sĩ gặp ông trong giờ đã giữ. Lúc bước ra, ông hỏi Thu về lần đi tiếp; chị bảo bàn có thể ghi giờ ông muốn được gọi, còn giờ khám phải theo lịch bác sĩ của buổi đã chọn.",
-    "“Chú để số, dặn qua lúc đón cháu là được.”",
+    "“Chú để số, dặn qua lúc đón cháu là được,” Thu nói.",
     "Chiều đó ông về qua quầy hàng. Chuyến về đã sát giờ, ông chỉ mua phần có thể cầm đi ngay; lúc thấy cháu đứng sau cổng, ông đổi túi sang tay kia, chừa một tay nhận chiếc cặp.",
     "Về đến nhà, ông lấy tờ hẹn ra khỏi túi áo. Mép giấy có vết tròn nhỏ nơi hòn sỏi đè; ông đặt nó cạnh chỗ để chìa khóa để lần tới còn nhớ hỏi trước việc gì phải giao bằng mắt."
   ]

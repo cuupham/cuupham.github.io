@@ -18,12 +18,12 @@ export const CHUONG = {
     "Tâm đưa họ cách giữ hai bản để khỏi đổi thứ tự khi đem sang khám. Anh có thể nói điều vừa đối được trên giấy. Bác sĩ sẽ đọc cùng họ ở lượt đã hỏi quầy, sau khi họ chọn đem hai tờ vào.",
     "Người kia muốn kể đoạn mình làm sau lúc có người bước vào từ phía xe. Họ tự nói tên việc cho cả hai nghe, vị trí chỉ bằng tay trên tờ trắng. Đến câu về đêm, họ nhớ một việc lặp nhiều lần và dừng ở đó.",
     "“Có việc nào trước đó chỉ xảy ra một lần mà anh chị tự nhớ không?” Tâm hỏi.",
-    "Người kia thử nghĩ trong lúc cuộn mép giấy trắng, sau cùng bảo cần đem câu hỏi về. Anh xin lại tờ giấy để đọc đúng đoạn đã giữ. Việc chưa nhớ được không bị lấp bằng một mốc nghe có vẻ hợp lý.",
+    "Người kia thử nghĩ trong lúc cuộn mép giấy trắng, sau cùng bảo cần đem câu hỏi về. Anh xin lại tờ giấy để đọc đúng đoạn vừa kể. Việc chưa nhớ được không bị lấp bằng một mốc nghe có vẻ hợp lý.",
+    "“Phần việc lặp lại ấy, anh chị có cho phòng giữ thành nhận xét chung không?” Tâm hỏi. “Được, chỉ giữ ý những lần làm giống nhau để đọc chung; tên việc, chỗ đứng và đêm thì không. Sau này tôi đổi ý, tôi sẽ rút phần ấy,” họ nói.",
     "Hảo đọc lại câu cho người đem giấy.",
     "“Đổi chữ trùng thành cùng mục được không?” họ hỏi. “Lúc nghe, tôi tưởng hai dấu cũng ở một chỗ.” Tâm sửa, cho họ tự nhìn dòng trên cả hai tờ rồi trả giấy về.",
     "Tâm chỉ cho Hảo xem nơi anh đã chuẩn bị chỗ điền mốc đêm. Ngày trên bản ghi là ngày của lần kiểm. Muốn dùng nó để chọn một đêm ở kho, anh còn thiếu một nguồn do người kể hoặc giấy khác xác định được.",
     "“Vậy mình giữ được phần đối giấy đến đây,” Hảo nói.",
-    "Bà đọc lại câu cho người đem giấy. Họ muốn chữ trùng trong câu dự thảo đổi thành cùng mục, vì lúc nghe họ tưởng hai dấu cũng ở một chỗ. Tâm sửa, cho họ tự nhìn dòng trên cả hai tờ rồi trả giấy về.",
     "Ra quầy, họ cầm hai tờ chờ hỏi lịch khám. Tâm nghe người tiếp nhận nhắc có thể làm việc ấy dù lượt nghe đã dừng. Sau một lúc người kia bước ra, dùng sợi thun cột hai bản lại để khi đem tới bác sĩ còn lấy được cả hai.",
     "Tâm ghi vào chỗ xem lại rằng lần này đối được mục giữa hai bản, còn sự liên hệ với buổi làm chưa đủ mốc. Anh để khoảng trống sau chữ đêm. Bên ngoài người giữ hai bản giấy đã tự đi tới chỗ hỏi lịch của mình, mang theo cả điều đã rõ lẫn điều chưa ai được phép kết luận thay."
   ]

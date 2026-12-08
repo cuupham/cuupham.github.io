@@ -17,12 +17,12 @@ export const CHUONG = {
     "Dọc hành lang, Tâm cầm một bản nháp có dòng lượt đến. Anh thấy người ấy đi qua và hiểu người đã tới theo dõi hôm nay có thể chỉ làm đúng việc đó. Anh trả bản có dòng chờ kể về phòng nhỏ.",
     "Tới bến, người đi hỏi giá lần nữa, trả tiền vé về bằng phần đã cất sẵn. Người bán đưa vé và bảo ngồi ngay cửa vì chuyến đông. Họ đứng đó tới lúc người trong xe nhường được một chỗ đặt chân.",
     "Xe chạy chậm ở ngã rẽ. “Còn kịp về chỗ cũ không?” họ tự hỏi, nhìn giờ và chuẩn bị gọi cho người đang trông hộ, rồi thấy lối về đã mở trước khi phải bấm số. Lần này tờ hẹn đi hết một vòng cùng họ, còn quãng trông chỉ đủ tới khi họ về qua cửa.",
-    "Khi về đến nhà, họ gọi sang quầy nói đã đi trọn chuyến. Người giữ khoản hỏi về giá vé trong phạm vi đã hẹn, ghi được cả hai lượt. Người ấy nhắc tiền công đã chia cho người thay và xin giữ câu ấy để lần tới tính giờ.",
+    "Khi về đến nhà, họ gọi sang quầy nói đã đi trọn chuyến. Người giữ khoản hỏi về giá vé trong phạm vi đã hẹn, ghi được cả hai lượt. Người ấy chưa gác máy ngay; họ đặt mẩu vé lên mặt bàn, nhìn lại giờ về in trên đó rồi nói thêm:",
     "“Tiền công đã chia cho người thay. Lần tới tính giờ, nhớ giúp tôi phần đó.”",
     "Thu nhận tin đã đi trọn chuyến qua phần bàn giao về vé. Chị ghi khoản xe đã dùng hết cho lượt này. Chỗ nghỉ hụt cũ và việc chia công, người ấy vẫn tự tính khi có giờ mới.",
-    "Một người khác gọi tới sau đó, cũng hỏi tiền đi huyện. Thu kiểm phần duyệt rồi nói khoản vừa rồi đã dùng cho lượt đã xin. Chị đưa họ sang bàn lịch, hỏi khi nào có thể gọi lại để tiếp tục tính chuyến.",
+    "Một người khác gọi tới sau đó, cũng hỏi tiền đi huyện. Thu kiểm phần duyệt, đối chiếu dòng khoản vừa khép, kéo lịch chuyến lại gần và giữ máy thêm một lúc trước khi trả lời người đang chờ ở đầu dây bên kia:",
     "“Khoản vừa rồi đã dùng cho lượt đã xin,” Thu nói. “Mình xem giờ trước, rồi tính chuyến sau.”",
-    "Người kia xin giữ một khoảng sau chuyến xe buổi sáng. Bàn còn chỗ nhưng người đó chưa biết giá về. Thu ghi đúng vướng mắc, chưa có khoản để báo, và để họ quyết định khi hỏi được đủ.",
+    "Ở bàn lịch, người kia xin giữ một khoảng sau chuyến xe buổi sáng. Bàn còn chỗ nhưng người đó chưa biết giá về. Thu ghi đúng vướng mắc, chưa có khoản để báo, và để họ quyết định khi hỏi được đủ rồi gọi lại.",
     "Ở nhà, người vừa đi về lấy tờ hẹn cũ ra khỏi bìa rồi thử gấp tờ mới theo nếp khác để dễ phân biệt. Mẩu vé còn nằm dưới đáy túi. Họ cất nó ở chỗ có thể lấy ra nếu lần tới cần nhắc đúng chuyến đã đi về."
   ]
 };
