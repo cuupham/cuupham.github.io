@@ -17,7 +17,7 @@ export const CHUONG = {
       "Khuyết thu hai bản ghi, ghi rõ Kha chỉ đọc và không ký phần vận hành. Ông để bản tóm tắt ngắn trong bìa hồ sơ để cậu theo dõi mà không giữ gốc trong phòng bệnh. Chuỗi custody nằm với đoàn và người kiểm độc lập, không phụ thuộc trí nhớ của người đang ho.",
       "Bản tóm tắt chỉ ghi điều đã đối chiếu; trách nhiệm cá nhân và mức hoàn trả vẫn để trống chờ phiên xét. Kha đọc dòng trống ấy hai lần, không tự điền tên Nghiêu hay đại lý vào chỗ chưa có căn cứ. Một khoảng trống đúng chỗ giữ cho hồ sơ không biến thành lời buộc tội sớm.",
       "“Chiều nay không đọc thêm,” Thoa nói khi thấy Kha với tay lấy bản tóm tắt lần nữa. Bà cất nó vào bìa hồ sơ, để nước và khăn trong tầm tay. Cậu bực vì bị đối xử như người bệnh, rồi nhận ra mình đúng là người bệnh. Giới hạn ấy không xóa phần việc cậu đã làm, chỉ ngăn cậu làm quá sức hôm nay.",
-      "Kha tựa lưng, nghe hơi thở chậm lại giữa hai cơn ho. Ngoài cửa, tiếng người qua bến vẫn tiếp tục mà không cần cậu đứng dậy theo. Cậu lấy giấy viết thư cho Du, chỉ ghi ba ý ngắn để không phải giữ hơi dài. Việc chờ quyết định của anh và việc chờ phổi của cậu cùng nằm trên trang giấy.",
+      "Kha tựa lưng, nghe hơi thở chậm lại giữa hai cơn ho. Ngoài cửa, tiếng người qua bến vẫn tiếp tục mà không cần cậu đứng dậy theo. Cậu nhìn tờ giấy trắng một lúc, chờ hơi thở yên lại. Việc chờ quyết định của Du và việc chờ phổi của cậu sắp cùng nằm trên trang giấy.",
       "Chiều, Kha trả lời thư Du bằng ba đoạn ngắn. Du vẫn chờ quyết định, được nhận bản ghi phiên xét, không phục chức. Hai người ở hai phòng khác nhau cùng có ô chưa điền. Kha đặt bút xuống trước lúc ho, để bức thư còn đủ hơi cho ngày mai viết tiếp, không biến lời thăm hỏi thành một bản báo cáo dài quá sức phổi của mình."
   ]
 };
@@ -26,7 +26,7 @@ CHUONG.minhHoa = {
   "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch110.webp",
   "width": 1280,
   "height": 720,
-  "alt": "Chiều, Kha trả lời thư Du bằng ba đoạn ngắn. Du vẫn chờ quyết định, được nhận bản ghi phiên xét, không phục chức. Hai người ở hai phòng khác nhau cùng có những ô chưa được điền. Kha đặt bút xuống trước lúc ho, để bức thư còn đủ hơi cho ngày mai viết tiếp, không biến lời thăm hỏi thành một bản báo cáo dài quá sức phổi của mình.",
+  "alt": "Chiều, Kha trả lời thư Du bằng ba đoạn ngắn. Du vẫn chờ quyết định, được nhận bản ghi phiên xét, không phục chức. Hai người ở hai phòng khác nhau cùng có những ô chưa được điền. Kha đặt bút xuống trước lúc ho, để bức thư còn đủ hơi cho ngày mai viết tiếp.",
   "variants": [
     {
       "path": "assets/images/illustrations/nguoi-vay-trong-luong/ch110-640.webp",
