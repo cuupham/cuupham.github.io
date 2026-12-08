@@ -72,7 +72,7 @@
 
 .welcome-copy h1 {
   font-size: clamp(2.75rem, 5.25vw, 5.75rem);
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: -.04em;
   text-wrap: balance;
 }
@@ -92,7 +92,7 @@
   min-height: var(--touch);
   color: var(--ink);
   font-size: .9375rem;
-  font-weight: 700;
+  font-weight: 600;
   padding: 0 var(--space-2);
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
@@ -347,7 +347,7 @@
 
 /* Three equal routes, with recognition art and decision facts sharing a baseline. */
 .library-content { padding-block: clamp(1.5rem, 3vw, 3rem) 1.5rem; }
-.library h1 { margin: 0 0 var(--space-2); font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.2; }
+.library h1 { margin: 0 0 var(--space-2); font-size: clamp(2.25rem, 5vw, 4rem); font-weight: 700; line-height: 1.2; }
 .library-gateways { margin-top: var(--space-3); gap: var(--space-3); }
 .gateway-card {
   grid-template-columns: 7rem minmax(0, 1fr);
@@ -358,7 +358,7 @@
   box-shadow: var(--story-card-shadow);
 }
 .gateway-body { align-self: stretch; align-content: center; gap: .625rem; }
-.gateway-title { font-size: 1.75rem; line-height: 1.25; }
+.gateway-title { font-size: 1.75rem; font-weight: 600; line-height: 1.25; }
 .gateway-body .stat-chip { padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--accent); font-size: var(--font-sm); line-height: 1.5; }
 .gateway-desc { line-height: 1.6; }
 .library .library-section { max-width: var(--measure); margin-top: clamp(2.75rem, 5vw, 4.5rem); }
