@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/nem-bong-ro.css">
-  <script type="module" src="/src/pages/nem-bong-ro.js"></script>
+  <link rel="stylesheet" href="/assets/styles/nem-bong-ro.css?v=4151a31a6ee9">
+  <script type="module" src="/src/pages/nem-bong-ro.js?v=7792e2948510"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page nem-bong-ro-page" data-reveal>
     <section class="game nem-bong-ro-game" aria-labelledby="game-title" data-game-id="nem-bong-ro" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -71,61 +71,66 @@
           <li aria-current="page">Ném bóng rổ</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Ném bóng rổ</h1>
-      </div>
-      <div class="game-meta">
-        <span>Phản xạ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="hud nem-bong-ro-hud" role="group" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Lượt ném</span><output id="round" aria-live="off">1/10</output></p>
-        <p class="stat-chip"><span>Số lần trúng</span><output id="hits" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-      </div>
-      <div class="nem-bong-ro-mode">
-        <label for="basket-mode">Chế độ ván mới</label>
-        <select class="site-select" id="basket-mode" aria-describedby="basket-mode-help">
-          <option value="classic">Thử thách · 10 lượt</option>
-          <option value="practice">Luyện tập · không giới hạn</option>
-        </select>
-        <p id="basket-mode-help">Ván luyện có đường ngắm dài và không ghi kỷ lục.</p>
-      </div>
-      <div class="play-area nem-bong-ro-court" id="play-area" data-phase="ready">
-        <canvas id="court" width="520" height="310" tabindex="0" role="img" aria-label="Sân bóng rổ nhìn từ bên cạnh, với rổ ở bên phải."></canvas>
-        <p id="shot-value" class="nem-bong-ro-shot-value" hidden></p>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status">Sẵn sàng ném bóng?</p>
-            <p class="overlay-sub" id="game-summary">Bạn có 10 lượt ném từ các vị trí khác nhau.</p>
-            <button class="button" id="start" type="button" data-game-cta>Bắt đầu</button>
-            <button class="button" id="restart" type="button" hidden data-game-cta>Chơi lại</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
-            </div>
+      <div class="nem-bong-ro-intro">
+        <div class="game-heading">
+          <h1 id="game-title">Ném bóng rổ</h1>
+        </div>
+        <div class="nem-bong-ro-mode">
+          <label class="sr-only" for="basket-mode">Chế độ ván mới</label>
+          <select class="site-select" id="basket-mode" aria-describedby="basket-mode-help">
+            <option value="classic">Thử thách · 10 lượt</option>
+            <option value="practice">Luyện tập · không giới hạn</option>
+          </select>
+          <div class="game-meta">
+            <span>Phản xạ</span>
+            <span data-game-record></span>
+            <span data-game-played hidden>Đã chơi</span>
           </div>
         </div>
       </div>
-      <fieldset class="nem-bong-ro-controls" id="shot-controls" aria-label="Điều khiển ném bóng" aria-describedby="game-hint" disabled>
-        <legend class="sr-only">Điều khiển ném bóng</legend>
-        <div class="nem-bong-ro-slider">
-          <label for="angle">Góc ném</label>
-          <output id="angle-value" for="angle" aria-live="off">55°</output>
-          <input id="angle" type="range" min="30" max="70" value="55" aria-valuetext="55 độ">
+      <div class="nem-bong-ro-deck" id="basket-deck">
+        <div class="hud nem-bong-ro-hud" role="group" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Lượt ném</span><output id="round" aria-live="off">1/10</output></p>
+          <p class="stat-chip"><span>Trúng</span><output id="hits" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
         </div>
-        <div class="nem-bong-ro-slider">
-          <label for="power">Lực ném</label>
-          <output id="power-value" for="power" aria-live="off">70%</output>
-          <input id="power" type="range" min="0" max="100" value="70" aria-valuetext="70 phần trăm">
+        <div class="play-area nem-bong-ro-court" id="play-area" data-phase="ready">
+          <canvas id="court" width="520" height="310" tabindex="0" role="img" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Space Enter" aria-label="Sân bóng rổ nhìn từ bên cạnh, với rổ ở bên phải."></canvas>
+          <p id="shot-value" class="nem-bong-ro-shot-value" hidden></p>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="restart">
+            <div class="overlay-panel">
+              <p id="game-status">Sẵn sàng ném bóng?</p>
+              <p class="overlay-sub" id="game-summary">Bạn có 10 lượt ném từ các vị trí khác nhau.</p>
+              <button class="button" id="start" type="button" data-game-cta>Bắt đầu</button>
+              <button class="button" id="restart" type="button" hidden data-game-cta>Chơi lại</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
+            </div>
+          </div>
         </div>
-        <button class="button" id="shoot" type="button">Ném</button>
-        <button class="button nem-bong-ro-finish" id="finish-practice" type="button" hidden>Kết thúc luyện tập</button>
-      </fieldset>
-      <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+        <div class="nem-bong-ro-aim">
+          <fieldset class="nem-bong-ro-controls" id="shot-controls" aria-label="Điều khiển ném bóng" aria-describedby="game-hint" disabled>
+            <legend class="sr-only">Điều khiển ném bóng</legend>
+            <div class="nem-bong-ro-slider">
+              <label for="angle">Góc ném</label>
+              <output id="angle-value" for="angle" aria-live="off">55°</output>
+              <input id="angle" type="range" min="30" max="70" value="55" aria-valuetext="55 độ">
+            </div>
+            <div class="nem-bong-ro-slider">
+              <label for="power">Lực ném</label>
+              <output id="power-value" for="power" aria-live="off">70%</output>
+              <input id="power" type="range" min="0" max="100" value="70" aria-valuetext="70 phần trăm">
+            </div>
+            <button class="button" id="shoot" type="button">Ném</button>
+            <button class="button nem-bong-ro-finish" id="finish-practice" type="button" hidden>Kết thúc luyện tập</button>
+          </fieldset>
+          <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+        </div>
+      </div>
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
         <a class="game-toolbar-library" href="/games/">Về thư viện</a>
         <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
@@ -134,7 +139,7 @@
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Mục tiêu</strong> Ném bóng lọt vào rổ khi bóng đang đi xuống. Vị trí càng xa, ném trúng càng được nhiều điểm.</span>
         <span class="game-control-line"><strong>Điều khiển</strong> Chỉnh Góc ném và Lực ném, xem đường chấm rồi bấm Ném. Khi tập trung vào sân, dùng ←/→ chỉnh góc, ↑/↓ chỉnh lực, Space hoặc Enter để ném.</span>
-        <span class="game-hint-detail">Thử thách có 10 lượt và lưu kỷ lục. Ván luyện không giới hạn lượt, hiển thị đường bay dài hơn và không ghi kỷ lục.</span>
+        <span class="game-hint-detail" id="basket-mode-help">Thử thách có 10 lượt và lưu kỷ lục. Ván luyện không giới hạn lượt, hiển thị đường bay dài hơn và không ghi kỷ lục.</span>
       </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
