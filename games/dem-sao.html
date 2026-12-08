@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/dem-sao.css?v=21e9578858f0">
-  <script type="module" src="/src/pages/dem-sao.js?v=6da931de4db0"></script>
+  <link rel="stylesheet" href="/assets/styles/dem-sao.css?v=75c9203c2026">
+  <script type="module" src="/src/pages/dem-sao.js?v=8e9c9cae103f"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -81,11 +81,12 @@
           <div class="game-heading">
             <h1 id="game-title">Đếm sao</h1>
           </div>
-          <p class="game-hint" id="game-hint">Nhớ số sao trước khi chúng biến mất. Đúng +10, lệch 1 sao +5.</p>
+          <p class="game-hint" id="game-hint">Nhớ số sao. Đúng +10, lệch 1 sao +5.</p>
         </div>
         <div class="hud dem-sao-hud" role="group" aria-label="Thông tin ván chơi">
           <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
           <p class="stat-chip"><span>Vòng</span><output id="round" aria-live="off">1/10</output></p>
+          <p class="stat-chip dem-sao-time"><span id="time-label">Còn lại</span><output id="time" role="timer" aria-live="off" aria-labelledby="time-label">—</output></p>
           <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
         </div>
         <p id="round-status" role="status" tabindex="-1">Đang chờ bắt đầu.</p>
