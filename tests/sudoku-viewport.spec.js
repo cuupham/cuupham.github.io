@@ -3,9 +3,11 @@ const { test, expect } = require('@playwright/test');
 const path = '/games/sudoku.html';
 
 async function rect(locator) {
-  const bounds = await locator.boundingBox();
-  expect(bounds).not.toBeNull();
-  return { ...bounds, right: bounds.x + bounds.width, bottom: bounds.y + bounds.height };
+  const raw = await locator.boundingBox();
+  expect(raw).not.toBeNull();
+  // Normalize Chromium's sub-pixel float noise; preserve meaningful geometry.
+  const bounds = Object.fromEntries(Object.entries(raw).map(([key, value]) => [key, Number(value.toFixed(2))]));
+  return { ...bounds, right: Number((bounds.x + bounds.width).toFixed(2)), bottom: Number((bounds.y + bounds.height).toFixed(2)) };
 }
 
 test('Sudoku opens with its square board centered between desktop information and input rails', async ({ page }) => {
@@ -56,10 +58,10 @@ test.describe('Sudoku touch layout', () => {
 
     for (const button of await pad.getByRole('button').all()) {
       const bounds = await rect(button);
-      expect(Math.min(bounds.width, bounds.height) + .001).toBeGreaterThanOrEqual(44);
+      expect(Math.min(bounds.width, bounds.height)).toBeGreaterThanOrEqual(44);
     }
     const cell = await rect(cells.first());
-    expect(Math.min(cell.width, cell.height) + .001).toBeGreaterThanOrEqual(44);
+    expect(Math.min(cell.width, cell.height)).toBeGreaterThanOrEqual(44);
     const entry = board.locator('.sudoku-cell[tabindex="0"]');
     await expect(entry).toHaveAccessibleName(/ô trống/);
     await page.getByRole('button', { name: 'Ghi chú' }).tap();
@@ -85,6 +87,6 @@ test.describe('Sudoku touch layout', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
     await frame.evaluate(node => { node.scrollLeft = node.scrollWidth; });
     expect((await rect(last)).right).toBeLessThanOrEqual(320);
-    expect((await rect(last)).width + .001).toBeGreaterThanOrEqual(44);
+    expect((await rect(last)).width).toBeGreaterThanOrEqual(44);
   });
 });
