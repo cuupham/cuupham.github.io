@@ -78,6 +78,8 @@ test.describe('local SVG object games on a narrow touch screen', () => {
 
     for (const [index, name] of labels.entries()) {
       await expect(page.locator('#question')).toHaveText(`Có bao nhiêu ${name}?`);
+      // Visible fallback tokens yield to the decoded art as an atomic batch.
+      await expect(images.first()).toBeVisible();
       await expectDecoded(images);
       const count = await objects.getByRole('img', { name, exact: true }).count();
       expect(count).toBeGreaterThanOrEqual(3);
