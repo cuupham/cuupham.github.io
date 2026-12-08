@@ -35,5 +35,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 13
+  "sauDoan": 10
 };
