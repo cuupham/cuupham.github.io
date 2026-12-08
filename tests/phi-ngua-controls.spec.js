@@ -116,3 +116,28 @@ test.describe('Phi ngựa in short landscape', () => {
     expect(meter.y + meter.height).toBeLessThanOrEqual(375);
   });
 });
+
+test.describe('Phi ngựa on a roomy desktop', () => {
+  test.use({ viewport: { width: 1560, height: 918 } });
+
+  test('widens the track proportionally and keeps the full race controls on screen', async ({ page }) => {
+    await ready(page);
+    await start(page);
+    const board = await page.locator('#track').boundingBox();
+    const hud = await page.locator('.phi-ngua-hud').boundingBox();
+    const controls = await page.getByRole('group', { name: 'Điều khiển phi ngựa' }).boundingBox();
+    const meter = await page.locator('#rhythm').boundingBox();
+
+    expect(board.width).toBeGreaterThanOrEqual(960);
+    expect(board.width).toBeLessThanOrEqual(992);
+    expect(board.height / board.width).toBeCloseTo(380 / 640, 3);
+    expect(Math.abs(hud.x - board.x)).toBeLessThan(1);
+    expect(Math.abs(hud.width - board.width)).toBeLessThan(1);
+    expect(Math.abs(controls.x - board.x)).toBeLessThan(1);
+    expect(Math.abs(controls.width - board.width)).toBeLessThan(1);
+    expect(board.y).toBeGreaterThanOrEqual(0);
+    expect(controls.y).toBeGreaterThanOrEqual(board.y + board.height);
+    expect(meter.y + meter.height).toBeLessThanOrEqual(918);
+    await expect(page.locator('#track')).toBeFocused();
+  });
+});

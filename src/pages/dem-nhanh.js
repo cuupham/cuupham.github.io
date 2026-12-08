@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { shuffle } from '../features/shared/shuffle.js';
+import { createGameObjectImage, GAME_OBJECTS, warmGameObjectArt } from '../features/shared/game-object-art.js?v=9bdc8dd07895';
 
 initThemeToggle();
 initReveal();
@@ -9,13 +10,8 @@ const STORAGE_KEY = 'tobirift:dem-nhanh:best';
 const QUESTION_COUNT = 10;
 const QUESTION_MS = 10_000;
 const FEEDBACK_MS = 850;
-const OBJECTS = [
-  { symbol: '🍎', name: 'quả táo' },
-  { symbol: '⭐', name: 'ngôi sao' },
-  { symbol: '🌸', name: 'bông hoa' },
-  { symbol: '🦋', name: 'con bướm' },
-  { symbol: '🍓', name: 'quả dâu' },
-];
+const OBJECTS = ['apple', 'star', 'flower', 'butterfly', 'strawberry'].map(id => GAME_OBJECTS[id]);
+warmGameObjectArt(OBJECTS);
 
 const playArea = document.querySelector('#play-area');
 const board = document.querySelector('#board');
@@ -89,17 +85,15 @@ function renderTimer(seconds) {
 
 function showQuestion() {
   const count = round.counts[round.index];
-  const { symbol, name } = OBJECTS[round.index % OBJECTS.length];
+  const { src, name } = OBJECTS[round.index % OBJECTS.length];
   const distractors = shuffle([-2, -1, 1, 2, 3]).slice(0, 3);
   round.answers = shuffle([count, ...distractors.map(offset => count + offset)]);
   question.textContent = `Có bao nhiêu ${name}?`;
 
   const cells = shuffle(Array.from({ length: 16 }, (_, index) => index)).slice(0, count);
   objects.replaceChildren(...cells.sort((a, b) => a - b).map(cell => {
-    const object = document.createElement('span');
-    object.textContent = symbol;
-    object.setAttribute('role', 'img');
-    object.setAttribute('aria-label', name);
+    const object = createGameObjectImage(name);
+    object.src = src;
     object.style.gridArea = `${Math.floor(cell / 4) + 1} / ${cell % 4 + 1}`;
     return object;
   }));

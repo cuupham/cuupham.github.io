@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { createGameObjectImage, GAME_OBJECTS, warmGameObjectArt } from '../features/shared/game-object-art.js?v=9bdc8dd07895';
 
 initThemeToggle();
 initReveal();
@@ -9,16 +10,9 @@ const COLUMNS = 4;
 const PREVIEW_MS = 5000;
 const ROUND_MS = 90000;
 const MISMATCH_MS = 1000;
-const SYMBOLS = [
-  { icon: '☀️', label: 'Mặt trời' },
-  { icon: '🌙', label: 'Mặt trăng' },
-  { icon: '⭐', label: 'Ngôi sao' },
-  { icon: '❤️', label: 'Trái tim' },
-  { icon: '🌸', label: 'Bông hoa' },
-  { icon: '🦋', label: 'Con bướm' },
-  { icon: '🍎', label: 'Quả táo' },
-  { icon: '🚗', label: 'Chiếc xe' },
-];
+const SYMBOLS = ['sun', 'moon', 'star', 'heart', 'flower', 'butterfly', 'apple', 'car']
+  .map(id => GAME_OBJECTS[id]);
+warmGameObjectArt(SYMBOLS);
 
 const board = document.querySelector('#board');
 const overlay = document.querySelector('#game-overlay');
@@ -48,8 +42,8 @@ const tiles = Array.from({ length: SYMBOLS.length * 2 }, (_, index) => {
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'nho-hinh-tile';
-  const face = document.createElement('span');
-  face.setAttribute('aria-hidden', 'true');
+  const face = createGameObjectImage();
+  face.hidden = true;
   button.append(face);
   button.addEventListener('focus', () => selectTile(index));
   button.addEventListener('click', () => flipTile(index));
@@ -120,10 +114,13 @@ function renderBoard() {
     const canFlip = phase === 'playing' && !faceUp && flipped.length < 2;
     button.dataset.state = isMatched ? 'matched' : faceUp ? 'up' : 'down';
     button.setAttribute('aria-disabled', String(!canFlip));
-    const label = faceUp ? deck[index].label : 'đang úp';
+    const symbol = deck[index];
+    const label = faceUp ? symbol.name[0].toUpperCase() + symbol.name.slice(1) : 'đang úp';
     const matchLabel = isMatched ? ', đã ghép' : '';
     button.setAttribute('aria-label', `Ô ${index + 1}: ${label}${matchLabel}`);
-    face.textContent = faceUp ? deck[index].icon : '';
+    face.hidden = !faceUp;
+    if (!faceUp) face.removeAttribute('src');
+    else if (face.getAttribute('src') !== symbol.src) face.src = symbol.src;
   }
   selectTile(selected);
 }
@@ -217,7 +214,7 @@ function flipTile(index) {
         return;
       }
       beep(560, 830, .14, .08);
-      roundStatus.textContent = `Ghép đúng cặp ${deck[index].label.toLowerCase()}, thêm 10 điểm.`;
+      roundStatus.textContent = `Ghép đúng cặp ${deck[index].name}, thêm 10 điểm.`;
     } else {
       beep(240, 140, .2, .08);
       roundStatus.textContent = 'Hai hình khác nhau. Các ô sẽ úp lại sau 1 giây.';

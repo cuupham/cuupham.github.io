@@ -87,13 +87,14 @@ function startTurn() {
   const swimDuration = 2300 - 120 * completedTurns;
   const roll = Math.random();
   fishIndex = FISH_TYPES.findIndex(type => roll < type.threshold);
-  fish.dataset.kind = FISH_TYPES[fishIndex].kind;
+  const { kind, name } = FISH_TYPES[fishIndex];
+  fish.dataset.kind = kind;
   pond.style.setProperty('--swim-duration', `${swimDuration}ms`);
   delete pond.dataset.phase;
   // Apply the phase removal before starting a new swim animation.
   void pond.offsetWidth;
   pond.dataset.phase = 'swimming';
-  feedback.textContent = 'Đang chơi · Chờ cá cắn câu';
+  feedback.textContent = `${name} · Chờ cá cắn câu`;
 
   // Cá cắn vào lần bơi ngang phao thứ hai hoặc thứ ba.
   const biteDelay = swimDuration * (Math.random() < 0.5 ? 1.5 : 2.5);

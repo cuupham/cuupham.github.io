@@ -35,6 +35,38 @@
   content: "";
 }
 
+/* Icons sit just inside the centers of the rule-defined arcs. */
+.dao-vang-cue {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  transform: rotate(var(--zone-center));
+  pointer-events: none;
+}
+
+.dao-vang-cue[data-zone="gold"] {
+  --zone-center: calc(var(--gold-start) + var(--gold-width) / 2);
+  color: #ffd166;
+}
+
+.dao-vang-cue[data-zone="rock"] {
+  --zone-center: calc(var(--gold-start) + var(--rock-start) + var(--rock-width) / 2);
+  color: #c9d2e0;
+}
+
+.dao-vang-cue svg {
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  width: 1.35rem;
+  height: 1.35rem;
+  padding: .12rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: #142133;
+  transform: translate(-50%, -50%) rotate(calc(-1 * var(--zone-center)));
+}
+
 .dao-vang-needle {
   position: absolute;
   inset: 6% 0 50%;
