@@ -15,7 +15,7 @@ export const CHUONG = {
     "“Người dùng cuối đối mặt sàn khô rồi báo nếu có rò,” người dẫn giải thích. “Không phải cứ có người bảo dưỡng là bỏ nước đó.”",
     "Lụa đã đoán đúng một câu hỏi cần thiết. An nhìn khoảng sàn không còn giọt đọng, nghĩ đến khăn mình và cha thường quên vắt trên toa. Chỗ sống lâu dài không chỉ là có người cho mình một vách riêng; nó còn có người khác phải bước qua sàn sau mình.",
     "Kha nhìn dãy móc ngoài khu chung.",
-    "“Có thể đặt bàn sửa ở...” Anh dừng khi người dẫn chưa trả lời. Phần hành lang dành cho người đi và đồ của khu, không có góc xưởng nào được nhận trong lượt xem. Anh sửa câu hỏi thành nếu cần sửa đồ cá nhân thì phải xin ở đâu, nhận đầu mối quản khu thay vì tự đánh dấu chỗ mình vừa thấy rộng.",
+    "“Có thể đặt bàn sửa ở…” Anh dừng khi người dẫn chưa trả lời. Phần hành lang dành cho người đi và đồ của khu, không có góc xưởng nào được nhận trong lượt xem. Anh sửa câu hỏi thành nếu cần sửa đồ cá nhân thì phải xin ở đâu, nhận đầu mối quản khu thay vì tự đánh dấu chỗ mình vừa thấy rộng.",
     "An liếc anh, không nói gì.",
     "Họ trở lại căn phòng trống lần cuối để đối lối ra. Người dẫn nhắc cửa chỉ được đóng theo lịch kiểm phòng của khu, không giao quyền khóa cho khách. An hỏi có được đứng yên một lát ở trong khi cha chờ ngoài ngưỡng; ông nhận trong phần thời gian còn lại, vẫn giữ quan sát và quyền kết thúc lượt.",
     "Kha bước ra hành lang.",
