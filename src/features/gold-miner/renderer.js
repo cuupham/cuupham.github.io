@@ -115,40 +115,160 @@ function scenery(ctx, palette, variant) {
   }
 }
 
-function drawRig(ctx) {
+const easeOut = n => 1 - (1 - Math.min(1, Math.max(0, n))) ** 2;
+const REACTION_SECONDS = { collect: .82, miss: .64 };
+
+function trackMotion(memo, state) {
+  const { phase, event, elapsed } = state;
+  if (event === memo.event) return;
+  memo.event = event;
+  switch (event?.type) {
+    case 'round-start':
+    case 'ready':
+      memo.reaction = memo.blast = null;
+      break;
+    case 'drop':
+      memo.launchedAt = elapsed;
+      memo.reaction = null;
+      break;
+    case 'collect':
+    case 'miss':
+      memo.reaction = { type: event.type, at: elapsed };
+      break;
+    case 'blast':
+      memo.blast = { at: elapsed, x: event.x, y: event.y };
+      break;
+    default:
+      // Pause/resume change the last event, not the pose or its time.
+      if (phase !== 'playing') memo.reaction = memo.blast = null;
+  }
+}
+
+function minerPose(memo, state, cargo, reduced) {
+  const { elapsed, hook, phase } = state;
+  if (phase !== 'playing') {
+    return { body: 0, lift: 0, tilt: 0, reach: [-36, -25], mood: 'alert', turn: 0 };
+  }
+  if (hook.mode === 'extend') {
+    // A shove at release gives way to following the hook with their eyes.
+    const release = reduced ? .65 : 1 - easeOut((elapsed - (memo.launchedAt ?? elapsed)) / .31);
+    return { body: 6 + 8 * release, lift: 2, tilt: .18, reach: [-24 + 16 * release, -29 + 10 * release], mood: 'release', turn: 0 };
+  }
+  if (hook.mode === 'retract' && (cargo || memo.reaction?.type !== 'miss' ||
+      elapsed - memo.reaction.at >= REACTION_SECONDS.miss)) {
+    const load = Math.min(1, (ITEM_TYPES[cargo?.type]?.weight ?? 0) / 6.4);
+    // Crank movement follows the rope's travel rather than wall-clock time.
+    const turn = reduced ? 0 : -hook.length / 15;
+    const sway = reduced ? 0 : Math.sin(turn);
+    return {
+      body: -6 - 10 * load + sway * (2 + 2 * load),
+      lift: (sway - 1) * (1 + load),
+      tilt: -.08 - .22 * load,
+      reach: [-20 + Math.cos(turn) * 8, -25 + Math.sin(turn) * 8],
+      mood: load > .3 ? 'strain' : 'alert',
+      turn,
+    };
+  }
+  const reaction = memo.reaction;
+  const age = elapsed - (reaction?.at ?? 0);
+  if (reaction && age >= 0 && age < REACTION_SECONDS[reaction.type]) {
+    const settle = reduced ? 1 : 1 - easeOut((age - .32) / (REACTION_SECONDS[reaction.type] - .32));
+    if (reaction.type === 'collect') {
+      const cheer = reduced ? 1 : easeOut(age / .10) * settle;
+      return {
+        body: -7 * cheer, lift: 6 * cheer, tilt: -.18 * cheer,
+        reach: [-34 - 8 * cheer, -25 - 45 * cheer], mood: 'happy', turn: 0, cheer,
+      };
+    }
+    return {
+      body: 7 * settle, lift: -6 * settle, tilt: .3 * settle,
+      reach: [-36, -25 - 29 * settle], mood: 'miss', turn: 0,
+    };
+  }
+
+  const breathe = reduced ? 0 : Math.sin(elapsed * 3.4);
+  return { body: 2 * breathe, lift: breathe, tilt: .04 * breathe, reach: [-36, -25], mood: 'alert', turn: 0 };
+}
+
+function drawMiner(ctx, pose, reduced) {
+  const { body, lift, tilt, reach, mood, cheer } = pose;
+  // Fixed boots anchor the silhouette; leans read as effort, not sliding.
+  for (const [fromX, toX] of [[-68, -81], [-57, -48]]) {
+    const leg = [[fromX + body * .4, -17 - lift * .25], [toX, -5]];
+    stroke(ctx, leg, INK, 10);
+    stroke(ctx, leg, '#35475d', 6);
+    stroke(ctx, [[toX - 4, -4], [toX + 5, -4]], '#3a2a35', 6);
+    stroke(ctx, [[toX - 1, -5], [toX + 4, -5]], '#90654a', 2);
+  }
+
+  const shoulder = [-53 + body, -34 - lift];
+  const raised = mood === 'happy' || mood === 'miss';
+  const elbow = [raised ? reach[0] - 10 : shoulder[0] + (mood === 'strain' ? 16 : 9),
+    raised ? Math.min(-35, reach[1] + 13) : (mood === 'release' ? -32 : -15) - lift * .45];
+  if (mood === 'happy') {
+    // Second fist peeks out behind the helmet, a different silhouette from the miss.
+    stroke(ctx, [[-72 + body, -33 - lift], [-81 + body, -44 - lift], [-87 + body, -54 - lift - 7 * cheer]], INK, 10);
+    stroke(ctx, [[-72 + body, -33 - lift], [-81 + body, -44 - lift], [-87 + body, -54 - lift - 7 * cheer]], '#377a77', 6);
+    ellipse(ctx, '#e9a477', -87 + body, -54 - lift - 7 * cheer, 4.2, 4.8);
+  }
+
+  ctx.save();
+  ctx.translate(body, -lift);
+  polygon(ctx, [[-76, -10], [-73, -35], [-58, -42], [-49, -31], [-46, -11]], '#377a77', INK, 3);
+  polygon(ctx, [[-73, -10], [-71, -27], [-54, -27], [-49, -11]], '#283f58', INK, 2);
+  stroke(ctx, [[-68, -33], [-67, -24]], '#efc571', 3);
+
+  ctx.translate(-62, -40);
+  ctx.rotate(tilt);
+  ctx.translate(62, 40);
+  ellipse(ctx, INK, -62, -47, 15, 17);
+  ellipse(ctx, '#e9a477', -61, -45, 12, 14);
+  ellipse(ctx, '#f3c08e', -56, -43, 8, 11);
+  polygon(ctx, [[-75, -45], [-73, -37], [-64, -32], [-53, -34], [-49, -39], [-57, -40], [-65, -44]], '#5c3d35');
+  if (mood === 'happy') {
+    stroke(ctx, [[-60, -46], [-57, -49], [-54, -46]], INK, 2);
+    stroke(ctx, [[-58, -40], [-54, -38], [-51, -41]], '#fff2cc', 2.5);
+  } else {
+    ellipse(ctx, '#403135', -56, -47, 2);
+    if (mood === 'strain') stroke(ctx, [[-62, -51], [-54, -48]], INK, 2.7);
+    if (mood === 'miss') ellipse(ctx, INK, -53, -40, 2.6, 2.1);
+  }
+  polygon(ctx, [[-79, -52], [-77, -60], [-72, -66], [-63, -69], [-53, -66], [-49, -60], [-46, -52]], '#ffcb5a', INK, 3);
+  stroke(ctx, [[-77, -58], [-70, -63], [-62, -64]], '#fff1b2', 2);
+  stroke(ctx, [[-81, -51], [-45, -51]], '#8b603f', 4);
+  ellipse(ctx, INK, -49, -57, 6, 5);
+  ellipse(ctx, '#ace9d9', -48, -57, 3.4, 2.6);
+  ctx.restore();
+
+  stroke(ctx, [shoulder, elbow, reach], INK, 10);
+  stroke(ctx, [shoulder, elbow, reach], '#3d9185', 6.5);
+  ellipse(ctx, INK, ...reach, 5.6, 4.9);
+  ellipse(ctx, '#f3c08e', ...reach, 4, 3.5);
+  if (!reduced && cheer > .3) {
+    star(ctx, -103, -68, 5 * cheer, '#fff5bb');
+    star(ctx, -36, -88, 7 * cheer, '#fff5bb');
+  }
+}
+
+function drawRig(ctx, pose, reduced) {
   const { pivotX: x, pivotY: y } = WORLD;
   ctx.save();
   ctx.translate(x, y);
   ellipse(ctx, '#73442e', -10, 5, 86, 6);
-  // A small, original stubby winch and two-plank base.
+  // The anchor and rope contact are fixed independently of the miner's pose.
   polygon(ctx, [[-65, 3], [-65, -8], [36, -8], [36, 3]], '#8d593d', INK, 3);
   stroke(ctx, [[-58, -5], [28, -5]], '#e9a359', 2);
   polygon(ctx, [[-29, -7], [-29, -32], [7, -32], [20, -7]], '#526367', INK, 4);
   ellipse(ctx, INK, -9, -25, 17);
   ellipse(ctx, '#779497', -9, -25, 13);
   for (let i = 0; i < 6; i++) {
-    const angle = i * Math.PI / 3;
+    const angle = pose.turn + i * Math.PI / 3;
     stroke(ctx, [[-9, -25], [-9 + 9 * Math.cos(angle), -25 + 9 * Math.sin(angle)]], '#45595e', 2);
   }
   ellipse(ctx, '#f3ba68', -9, -25, 4);
   ellipse(ctx, INK, 0, 0, 8);
   ellipse(ctx, '#dac18e', 0, 0, 5);
-  // Cloth sleeves, skin and a distinct ochre helmet with a teal lamp.
-  polygon(ctx, [[-76, -7], [-73, -35], [-58, -42], [-49, -31], [-46, -8]], '#377a77', INK, 3);
-  polygon(ctx, [[-73, -8], [-71, -27], [-54, -27], [-49, -9]], '#283f58', INK, 2);
-  stroke(ctx, [[-68, -32], [-67, -26]], '#efc571', 3);
-  stroke(ctx, [[-53, -34], [-60, -25], [-47, -20], [-37, -25]], '#3d9185', 7);
-  ellipse(ctx, '#e9a477', -36, -25, 5, 4);
-  ellipse(ctx, INK, -62, -47, 15, 17);
-  ellipse(ctx, '#e9a477', -61, -45, 12, 14);
-  ellipse(ctx, '#f3c08e', -56, -43, 8, 11);
-  polygon(ctx, [[-75, -45], [-73, -37], [-64, -32], [-53, -34], [-49, -39], [-57, -40], [-65, -44]], '#5c3d35');
-  ellipse(ctx, '#403135', -56, -47, 2);
-  polygon(ctx, [[-79, -52], [-77, -60], [-72, -66], [-63, -69], [-53, -66], [-49, -60], [-46, -52]], '#ffcb5a', INK, 3);
-  stroke(ctx, [[-77, -58], [-70, -63], [-62, -64]], '#fff1b2', 2);
-  stroke(ctx, [[-81, -51], [-45, -51]], '#8b603f', 4);
-  ellipse(ctx, INK, -49, -57, 6, 5);
-  ellipse(ctx, '#ace9d9', -48, -57, 3.4, 2.6);
+  drawMiner(ctx, pose, reduced);
   ctx.restore();
 }
 
@@ -256,27 +376,24 @@ function drawHook(ctx, state, position) {
   ctx.restore();
 }
 
-function drawEvent(ctx, memo, event, point) {
-  if (memo.event !== event) {
-    memo.event = event;
-    memo.eventAt = performance.now();
-    memo.eventPoint = {
-      x: Number.isFinite(event?.x) ? event.x : point.x,
-      y: Number.isFinite(event?.y) ? event.y : point.y,
-    };
-  }
-  if (!/dynamite|explode|blast/i.test(event?.type ?? '')) return;
-  const t = (performance.now() - memo.eventAt) / 400;
-  if (t > 1) return;
-  const { x, y } = memo.eventPoint;
+function drawBlast(ctx, memo, elapsed, reduced) {
+  if (!memo.blast) return;
+  const { at, x, y } = memo.blast;
+  const t = (elapsed - at) / .4;
+  if (t > 1 || !Number.isFinite(x) || !Number.isFinite(y)) return;
   ctx.save();
-  ctx.globalAlpha = 1 - t;
-  ellipse(ctx, '#faaf5e', x, y, 18 + t * 25);
-  ellipse(ctx, '#ffeab0', x, y, 11 + t * 17);
-  for (let i = 0; i < 8; i++) {
-    const angle = i * Math.PI / 4;
-    const radius = 17 + t * 46;
-    star(ctx, x + radius * Math.cos(angle), y + radius * Math.sin(angle), 5.5 * (1 - t), '#ffda83');
+  if (reduced) {
+    ellipse(ctx, '#faaf5e', x, y, 18);
+    ellipse(ctx, '#ffeab0', x, y, 11);
+  } else {
+    ctx.globalAlpha = 1 - t;
+    ellipse(ctx, '#faaf5e', x, y, 18 + t * 25);
+    ellipse(ctx, '#ffeab0', x, y, 11 + t * 17);
+    for (let i = 0; i < 8; i++) {
+      const angle = i * Math.PI / 4;
+      const radius = 17 + t * 46;
+      star(ctx, x + radius * Math.cos(angle), y + radius * Math.sin(angle), 5.5 * (1 - t), '#ffda83');
+    }
   }
   ctx.restore();
 }
@@ -294,7 +411,10 @@ function getMemo(canvas, level) {
     const ctx = scene.getContext('2d');
     ctx.setTransform(size / WORLD.width, 0, 0, height / WORLD.height, 0, 0);
     scenery(ctx, PALETTES[variant], variant);
-    memo = { variant, size, height, scene };
+    memo = {
+      ...memo, variant, size, height, scene,
+      motion: memo?.motion ?? canvas.ownerDocument.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)'),
+    };
     cache.set(canvas, memo);
   }
   if (canvas.width !== size) canvas.width = size;
@@ -328,6 +448,8 @@ export function renderMine(canvas, state) {
     drawItem(ctx, cargo, point.x + Math.sin(state.hook.angle) * offset, point.y + Math.cos(state.hook.angle) * offset);
   }
   drawHook(ctx, state, point);
-  drawRig(ctx);
-  drawEvent(ctx, memo, state.event, point);
+  trackMotion(memo, state);
+  const reduced = Boolean(memo.motion?.matches);
+  drawRig(ctx, minerPose(memo, state, cargo, reduced), reduced);
+  drawBlast(ctx, memo, state.elapsed, reduced);
 }
