@@ -1,5 +1,55 @@
-.o-an-quan-game { width: min(100%, 44rem); }
+.o-an-quan-game { --game-inline-limit: 44rem; }
 .o-an-quan-game #turn { font-size: 1rem; }
+
+.o-an-quan-stage {
+  display: grid;
+  grid-template:
+    "identity"
+    "scores"
+    "board"
+    "guide" / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-1);
+}
+
+.o-an-quan-identity { grid-area: identity; }
+.o-an-quan-stage > .hud { grid-area: scores; }
+.o-an-quan-play { grid-area: board; }
+/* The finished panel may be taller than the compact mobile board. Let it
+   size the shared track so replay and next-game links are never clipped. */
+.o-an-quan-play .play-area:has(.game-overlay[data-game-end]:not([hidden])) > * { grid-area: 1 / 1; }
+.o-an-quan-play .game-overlay[data-game-end]:not([hidden]) { position: relative; }
+.o-an-quan-guide { grid-area: guide; display: grid; gap: var(--space-1); }
+.o-an-quan-stage > * { min-width: 0; }
+.o-an-quan-identity :is(.game-meta, .game-heading),
+.o-an-quan-guide :is(.game-guide, .game-toolbar, .game-actions) { margin: 0; }
+.o-an-quan-identity .game-objective { margin-top: .375rem; font-size: var(--font-sm); }
+.o-an-quan-identity [data-game-record] { display: none; }
+.o-an-quan-guide .game-guide { padding: .625rem .75rem; }
+.o-an-quan-guide .game-guide h2 { margin-block-end: .25rem; }
+
+.o-an-quan-game .hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: .375rem;
+  gap: .25rem;
+  margin: 0;
+}
+.o-an-quan-game .hud .stat-chip {
+  min-width: 0;
+  min-height: 0;
+  gap: .125rem;
+  padding: .25rem;
+  border: 0;
+  border-radius: 0;
+}
+.o-an-quan-game .hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.o-an-quan-game .hud .stat-chip > span { font-size: .75rem; letter-spacing: normal; }
+.o-an-quan-game .hud output {
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.o-an-quan-game .hud-best output { font-size: .875rem; }
 
 .o-an-quan-table {
   display: grid;
@@ -94,10 +144,17 @@
 }
 
 .o-an-quan-directions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-1);
-  margin-top: var(--space-2);
+  margin-block-start: var(--space-1);
+}
+
+.o-an-quan-directions > .button {
+  width: 100%;
+  min-width: 0;
+  min-height: max(3rem, var(--touch));
+  padding-inline: .5rem;
 }
 
 .o-an-quan-game .button { touch-action: manipulation; }
@@ -141,6 +198,80 @@
   background-image: radial-gradient(ellipse at 50% 48%, #ffe0a4 0 25%, #c78148 27% 34%, transparent 36%);
 }
 
-@media (min-width: 40rem) {
-  .o-an-quan-game .hud { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.35fr); }
+@media (max-width: 40rem) {
+  .o-an-quan-table {
+    min-height: 0;
+    gap: .5rem;
+    padding: .625rem;
+  }
+  .o-an-quan-row { font-size: .75rem; }
+}
+
+@media (max-width: 24rem) {
+  .o-an-quan-identity .game-objective { display: none; }
+  .o-an-quan-table { padding-inline: .25rem; }
+  .o-an-quan-board { gap: .1875rem; }
+  .o-an-quan-royal > span { font-size: .6875rem; }
+  .o-an-quan-game .hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .o-an-quan-game .hud .stat-chip.hud-best {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .125rem .5rem;
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--line);
+  }
+}
+
+@media (min-width: 74rem) {
+  .o-an-quan-game { --game-inline-limit: 82rem; }
+  .o-an-quan-stage {
+    grid-template:
+      "identity board guide" auto
+      "scores board guide" 1fr
+      / minmax(0, 1fr) minmax(0, 46rem) minmax(0, 1fr);
+    gap: var(--space-2) var(--space-3);
+  }
+  .o-an-quan-game .hud {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--space-1);
+    gap: var(--space-1);
+  }
+  .o-an-quan-game .hud .stat-chip {
+    padding: .5rem .625rem;
+    border: 1px solid var(--line);
+    border-radius: var(--control-radius);
+  }
+  .o-an-quan-game .hud .stat-chip output { font-size: 1.35rem; }
+  .o-an-quan-game .hud .stat-chip.hud-best output { font-size: 1rem; }
+}
+
+/* A short phone turned sideways fits the horizontal board beside the score. */
+@media (orientation: landscape) and (min-width: 33rem) and (max-height: 30rem) {
+  .o-an-quan-stage {
+    grid-template:
+      "identity board" auto
+      "scores board" 1fr
+      "guide guide" auto / minmax(0, 1fr) minmax(18rem, 2.3fr);
+    column-gap: var(--space-2);
+  }
+  .o-an-quan-identity .game-objective { display: none; }
+  .o-an-quan-identity .game-heading h1 { font-size: 1.5rem; }
+  .o-an-quan-identity .game-meta [data-game-played] { display: none; }
+  .o-an-quan-game .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .o-an-quan-table {
+    min-height: 0;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: .375rem;
+    padding: .5rem;
+  }
+  .o-an-quan-table > :is(.o-an-quan-row:first-child, .o-an-quan-board) { grid-column: 1 / -1; }
+  .o-an-quan-pit { min-height: 3rem; }
+  .o-an-quan-row { font-size: .75rem; }
+  .o-an-quan-feedback { min-height: 0; font-size: .75rem; text-align: end; }
+  .o-an-quan-directions { margin-block-start: .375rem; }
+  .o-an-quan-play [data-game-opening].game-overlay { padding: .375rem; }
+  .o-an-quan-play [data-game-opening] .overlay-panel { gap: .375rem; padding: .625rem; }
 }
