@@ -1,6 +1,10 @@
 .keo-co-game {
   --keo-co-rope-color: #e4b275;
   --keo-co-ribbon: #ff6477;
+  --keo-co-foot: .4rem;
+  --keo-co-person-height: 4rem;
+  --keo-co-grip: .465;
+  --keo-co-rope-thickness: .48rem;
 }
 
 .keo-co-field { padding: var(--space-2) var(--space-2) 0; }
@@ -30,28 +34,41 @@
   content: "";
 }
 
+/* The rope, ribbon and both teams share one physical translation. */
+.keo-co-rig {
+  position: absolute;
+  inset: 0;
+  translate: var(--rope-shift, 0%) 0;
+}
+
+.keo-co-rig[data-moving] { transition: translate 100ms ease-out; }
+
 .keo-co-team {
   position: absolute;
-  bottom: .4rem;
+  bottom: var(--keo-co-foot);
   display: flex;
   gap: clamp(.125rem, 1vw, .5rem);
 }
 
-.keo-co-team.keo-co-player { left: 2%; }
-.keo-co-team.keo-co-rival { right: 2%; scale: -1 1; }
+/* Reserve travel and lean room at both edges, including narrow courts. */
+.keo-co-team.keo-co-player { left: 22.5%; }
+.keo-co-team.keo-co-rival { right: 22.5%; scale: -1 1; }
 
 .keo-co-team i {
   position: relative;
   width: clamp(1.5rem, 6vw, 2.5rem);
-  height: 4rem;
-  rotate: -8deg;
+  height: var(--keo-co-person-height);
+  /* Skew about the grip: palms stay on the rope and feet stay planted. */
+  transform-origin: 100% calc(var(--keo-co-grip) * 100%);
+  transform: skewX(7deg);
 }
 
 .keo-co-team i::before {
   position: absolute;
-  inset: 0 auto auto 29%;
+  inset: calc(var(--keo-co-person-height) * .24) auto auto 29%;
   width: 37%;
   aspect-ratio: 1;
+  translate: 0 -94%;
   border-radius: 50%;
   background: currentColor;
   content: "";
@@ -67,12 +84,11 @@
 
 .keo-co-rope {
   position: absolute;
-  bottom: 2.5rem;
-  left: calc(-25% + var(--rope-shift, 0%));
+  bottom: calc(var(--keo-co-foot) + var(--keo-co-person-height) * (1 - var(--keo-co-grip)) - var(--keo-co-rope-thickness) / 2);
+  left: -25%;
   width: 150%;
-  height: .48rem;
+  height: var(--keo-co-rope-thickness);
   background: repeating-linear-gradient(120deg, #a66f3c 0 3px, var(--keo-co-rope-color) 3px 8px);
-  transition: left 100ms ease-out;
 }
 
 .keo-co-rope::after {
@@ -110,7 +126,7 @@
 .keo-co-cover > i { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .keo-co-rope { transition: none; }
+  .keo-co-rig[data-moving] { transition: none; }
 }
 
 .keo-co-mode {
