@@ -57,6 +57,8 @@ export class SnakeGame {
   #prevSnake = null;
   #accumulatorMs = 0;
   #lastTime = 0;
+  #pausedAt = null;
+  #pausedTotalMs = 0;
   #particles = [];
   #floaters = [];
   #moodUntil = 0;
@@ -79,6 +81,7 @@ export class SnakeGame {
     this.overlay = root.querySelector('#game-overlay');
     this.status = root.querySelector('#game-status');
     this.startButton = root.querySelector('#start');
+    this.pauseButton = root.querySelector('#snake-pause');
     this.score = root.querySelector('#score');
     this.bestScore = root.querySelector('#best-score');
     this.soundToggle = root.querySelector('#sound-toggle');
@@ -98,7 +101,15 @@ export class SnakeGame {
     this.startButton.addEventListener('click', () => {
       this.#sounds.unlock();
       this.#sounds.click();
-      this.#start();
+      if (this.#pausedAt !== null) this.#resume();
+      else this.#start();
+    });
+    this.pauseButton?.addEventListener('click', () => this.#pause());
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) this.#pause();
+      else if (this.#pausedAt !== null && this.root.contains(document.activeElement)) {
+        this.startButton.focus({ preventScroll: true });
+      }
     });
     if (this.soundToggle) {
       this.#syncSoundToggle();
@@ -113,7 +124,7 @@ export class SnakeGame {
 
     this.#lastTime = performance.now();
     const loop = now => {
-      this.#frame(now);
+      if (this.#pausedAt === null) this.#frame(now - this.#pausedTotalMs);
       requestAnimationFrame(loop);
     };
     requestAnimationFrame(loop);
@@ -139,18 +150,52 @@ export class SnakeGame {
     this.#moodUntil = 0;
     this.#accumulatorMs = 0;
     this.#state = 'countdown';
-    this.#countdownEnd = performance.now() + COUNTDOWN_MS;
+    this.overlay.dataset.gameState = 'interstitial';
+    this.#countdownEnd = performance.now() - this.#pausedTotalMs + COUNTDOWN_MS;
     this.#lastCount = COUNTDOWN_STEPS + 1;
     this.status.textContent = String(COUNTDOWN_STEPS);
     this.status.classList.add('is-countdown');
     this.startButton.hidden = true;
     this.overlay.hidden = false;
     this.directionPad.disabled = false;
+    if (this.pauseButton) this.pauseButton.disabled = false;
     this.root.focus();
   }
 
+  #pause() {
+    if (this.#pausedAt !== null || (this.#state !== 'playing' && this.#state !== 'countdown')) return;
+    this.#pausedAt = performance.now();
+    this.overlay.dataset.gameState = 'interstitial';
+    this.status.classList.remove('is-countdown');
+    this.status.textContent = 'Đã tạm dừng';
+    this.startButton.textContent = 'Tiếp tục';
+    this.startButton.hidden = false;
+    this.overlay.hidden = false;
+    if (!document.hidden) this.startButton.focus({ preventScroll: true });
+    this.directionPad.disabled = true;
+    if (this.pauseButton) this.pauseButton.disabled = true;
+  }
+
+  #resume() {
+    if (document.hidden) return;
+    const now = performance.now();
+    // Game time stops while the round is paused.
+    this.#pausedTotalMs += now - this.#pausedAt;
+    this.#lastTime = now - this.#pausedTotalMs;
+    this.#pausedAt = null;
+    const countingDown = this.#state === 'countdown';
+    this.overlay.dataset.gameState = countingDown ? 'interstitial' : 'playing';
+    this.status.classList.toggle('is-countdown', countingDown);
+    this.status.textContent = countingDown ? String(Math.min(this.#lastCount, COUNTDOWN_STEPS)) : '';
+    this.overlay.hidden = !countingDown;
+    this.startButton.hidden = countingDown;
+    this.root.focus({ preventScroll: true });
+    this.directionPad.disabled = false;
+    if (this.pauseButton) this.pauseButton.disabled = false;
+  }
+
   #turn(direction) {
-    if (this.#state !== 'playing' && this.#state !== 'countdown') return false;
+    if (this.#pausedAt !== null || (this.#state !== 'playing' && this.#state !== 'countdown')) return false;
     this.#sounds.unlock();
     this.#round.turn(direction);
     return true;
@@ -158,6 +203,8 @@ export class SnakeGame {
 
   #finishRound(result, now) {
     this.#state = 'dying';
+    this.directionPad.disabled = true;
+    if (this.pauseButton) this.pauseButton.disabled = true;
     this.#endAt = now + DYING_MS;
     this.#endMessage = result === ROUND_RESULT.WON ? 'Bạn thắng!' : 'Hết lượt';
     this.#shakeUntil = now + DYING_SHAKE_MS;
@@ -182,7 +229,7 @@ export class SnakeGame {
 
   #showEnd() {
     this.#state = 'over';
-    this.directionPad.disabled = true;
+    this.overlay.dataset.gameState = 'result';
     this.overlay.hidden = false;
     this.status.classList.remove('is-countdown');
     this.status.textContent = this.#endMessage;
