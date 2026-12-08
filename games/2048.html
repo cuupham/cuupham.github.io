@@ -84,11 +84,12 @@
         <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
       </div>
       <div class="play-area">
-        <div class="board-2048" id="board-2048" role="group" tabindex="0" aria-label="Bàn chơi 2048, 4 nhân 4">
+        <div class="board-2048" id="board-2048" role="group" aria-label="Bàn chơi 2048, 4 nhân 4" aria-describedby="board-description" tabindex="0">
           <div class="board-2048-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="board-2048-tiles" id="tiles-2048"></div>
+          <div class="board-2048-tiles" id="tiles-2048" aria-hidden="true"></div>
+          <p class="sr-only" id="board-description"></p>
         </div>
-        <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="overlay-action" data-replay="overlay-action">
+        <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-game-state="opening" data-start="overlay-action" data-replay="overlay-action">
           <div class="overlay-panel">
             <p id="overlay-title" role="status"></p>
             <p class="overlay-sub" id="overlay-sub"></p>
@@ -102,15 +103,22 @@
           </div>
         </div>
       </div>
+      <fieldset class="controls-2048" id="controls-2048" aria-label="Di chuyển các ô 2048" disabled>
+        <legend class="sr-only">Di chuyển các ô 2048</legend>
+        <button type="button" data-move="left" aria-label="Trượt sang trái">←</button>
+        <button type="button" data-move="up" aria-label="Trượt lên">↑</button>
+        <button type="button" data-move="down" aria-label="Trượt xuống">↓</button>
+        <button type="button" data-move="right" aria-label="Trượt sang phải">→</button>
+      </fieldset>
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
         <a class="game-toolbar-library" href="/games/">Về thư viện</a>
         <button class="button" id="restart" type="button" data-toolbar-native>Chơi lại</button>
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint">
-        <span class="game-control-line"><strong>Bàn phím</strong> Khi bàn chơi được chọn, dùng phím mũi tên hoặc WASD để trượt; nhấn Tab để rời bàn.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt để trượt các ô.</span>
-        <span class="game-hint-detail">Hai ô cùng số gộp thành một ô gấp đôi; mỗi ô chỉ gộp một lần mỗi lượt. Mỗi nước hợp lệ sinh thêm ô 2 hoặc 4. Tạo ô 2048 để thắng.</span>
+        <span class="game-control-line"><strong>Mục tiêu</strong> Ghép đến ô 2048 trước khi hết nước đi. Đạt mốc rồi có thể chơi tiếp nếu bàn còn nước đi.</span>
+        <span class="game-control-line"><strong>Điều khiển</strong> Bấm một nút mũi tên, vuốt trên bàn hoặc dùng phím mũi tên/WASD.</span>
+        <span class="game-hint-detail">Mỗi lần trượt, hai ô cùng số gặp nhau sẽ gộp lại và cộng điểm bằng số mới. Sau nước đi hợp lệ, một ô 2 hoặc 4 sẽ xuất hiện.</span>
       </p>
       <p id="game-status" role="status"></p>
       <noscript>Cần bật JavaScript để chơi.</noscript>

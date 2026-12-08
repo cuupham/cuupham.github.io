@@ -87,3 +87,28 @@
   .tile-2048.is-new .tile-2048-inner,
   .tile-2048.is-merged .tile-2048-inner { animation: none; }
 }
+
+.controls-2048 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(var(--touch), 1fr));
+  gap: var(--space-1);
+  width: min(100%, 21rem);
+  margin: var(--space-1) auto;
+  padding: 0;
+  border: 0;
+}
+.controls-2048 button {
+  min-block-size: var(--touch);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 800;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.controls-2048 button:hover:not(:disabled) { border-color: var(--accent); }
+.controls-2048 button:disabled { opacity: .55; cursor: default; }
+.board-2048:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }

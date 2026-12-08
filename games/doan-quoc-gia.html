@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dựa vào ba gợi ý để đoán đúng quốc gia trước khi hết giờ.">
+  <meta name="description" content="Đoán quốc gia từ ba gợi ý về thủ đô, địa danh và văn hóa. Chọn thử thách có đồng hồ hoặc luyện tập không giới hạn giờ.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tobirift">
   <meta property="og:title" content="Đoán quốc gia | Tobirift">
-  <meta property="og:description" content="Dựa vào ba gợi ý để đoán đúng quốc gia trước khi hết giờ.">
+  <meta property="og:description" content="Đoán quốc gia từ ba gợi ý về thủ đô, địa danh và văn hóa. Chọn thử thách có đồng hồ hoặc luyện tập không giới hạn giờ.">
   <meta property="og:url" content="https://cuupham.github.io/games/doan-quoc-gia.html">
   <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
   <meta property="og:image:width" content="1200">
@@ -46,6 +46,7 @@
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/doan-quoc-gia.css">
+  <link rel="stylesheet" href="/assets/styles/clue-quiz.css">
   <script type="module" src="/src/pages/doan-quoc-gia.js"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -62,7 +63,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game doan-quoc-gia-game" aria-labelledby="game-title" data-game-id="doan-quoc-gia" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+    <section class="game doan-quoc-gia-game clue-quiz-game" aria-labelledby="game-title" data-game-id="doan-quoc-gia" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -82,17 +83,20 @@
       <div role="group" class="hud doan-quoc-gia-hud" aria-label="Thông tin ván chơi">
         <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
         <p class="stat-chip"><span>Vòng hiện tại</span><output id="round" aria-live="off">1/10</output></p>
-        <p class="stat-chip"><span>Thời gian còn lại</span><output id="time" aria-live="off">15 giây</output></p>
+        <p class="stat-chip"><span id="quiz-time-label">Thời gian còn lại</span><output id="time" aria-live="off">15 giây</output></p>
         <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
       </div>
       <div class="play-area doan-quoc-gia-area" id="play-area" data-phase="ready">
-        <div class="game-overlay" data-game-overlay data-start="start" data-replay="start">
+        <div class="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
           <div class="overlay-panel">
             <div role="status" aria-atomic="true">
               <p id="game-status">Bạn đoán được bao nhiêu quốc gia?</p>
-              <p class="overlay-sub" id="game-summary">Có 10 vòng, mỗi vòng một quốc gia.</p>
+              <p class="overlay-sub" id="game-summary">Đọc ba gợi ý và chọn một trong bốn đáp án. Thử thách có đồng hồ; luyện tập không giới hạn giờ.</p>
             </div>
-            <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+            <div class="quiz-mode-actions">
+              <button class="button" id="start" type="button" aria-label="Bắt đầu thử thách" aria-describedby="game-summary quiz-rules" data-game-cta>Bắt đầu</button>
+              <button class="button" id="practice" type="button" aria-describedby="quiz-rules">Luyện tập</button>
+            </div>
             <p class="game-end-record" hidden></p>
             <div class="game-end-links" hidden>
               <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
@@ -112,6 +116,7 @@
             <button class="button" type="button" aria-keyshortcuts="3"><span class="doan-quoc-gia-key" aria-hidden="true">3</span><span></span></button>
             <button class="button" type="button" aria-keyshortcuts="4"><span class="doan-quoc-gia-key" aria-hidden="true">4</span><span></span></button>
           </div>
+          <button class="button quiz-next" type="button" id="quiz-next" hidden>Câu tiếp theo</button>
         </div>
       </div>
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
@@ -120,9 +125,8 @@
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm phím 1–4 để chọn đáp án.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào đáp án.</span>
-        <span class="game-hint-detail">Đọc ba gợi ý về quốc gia. Mỗi vòng có 15 giây, đoán đúng được 10 điểm.</span>
+        <span class="game-control-line"><strong>Điều khiển:</strong> Chọn đáp án bằng chuột, bằng chạm hoặc phím 1–4 khi đang chơi.</span>
+        <span class="game-hint-detail" id="quiz-rules"><strong>Thử thách:</strong> <span data-quiz-rule="rounds">10</span> câu, <span data-quiz-rule="seconds">15</span> giây mỗi câu; đúng +<span data-quiz-rule="points">10</span> điểm, sai hoặc hết giờ 0 điểm. <strong>Luyện tập:</strong> Không đếm giờ; bấm “Câu tiếp theo” khi sẵn sàng. Không ghi kỷ lục.</span>
       </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>

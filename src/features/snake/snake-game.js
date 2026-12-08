@@ -150,7 +150,7 @@ export class SnakeGame {
     this.#moodUntil = 0;
     this.#accumulatorMs = 0;
     this.#state = 'countdown';
-    this.overlay.dataset.overlayPhase = 'countdown';
+    this.overlay.dataset.gameState = 'interstitial';
     this.#countdownEnd = performance.now() - this.#pausedTotalMs + COUNTDOWN_MS;
     this.#lastCount = COUNTDOWN_STEPS + 1;
     this.status.textContent = String(COUNTDOWN_STEPS);
@@ -165,7 +165,7 @@ export class SnakeGame {
   #pause() {
     if (this.#pausedAt !== null || (this.#state !== 'playing' && this.#state !== 'countdown')) return;
     this.#pausedAt = performance.now();
-    this.overlay.dataset.overlayPhase = 'paused';
+    this.overlay.dataset.gameState = 'interstitial';
     this.status.classList.remove('is-countdown');
     this.status.textContent = 'Đã tạm dừng';
     this.startButton.textContent = 'Tiếp tục';
@@ -184,7 +184,7 @@ export class SnakeGame {
     this.#lastTime = now - this.#pausedTotalMs;
     this.#pausedAt = null;
     const countingDown = this.#state === 'countdown';
-    this.overlay.dataset.overlayPhase = countingDown ? 'countdown' : 'playing';
+    this.overlay.dataset.gameState = countingDown ? 'interstitial' : 'playing';
     this.status.classList.toggle('is-countdown', countingDown);
     this.status.textContent = countingDown ? String(Math.min(this.#lastCount, COUNTDOWN_STEPS)) : '';
     this.overlay.hidden = !countingDown;
@@ -229,7 +229,7 @@ export class SnakeGame {
 
   #showEnd() {
     this.#state = 'over';
-    this.overlay.dataset.overlayPhase = 'end';
+    this.overlay.dataset.gameState = 'result';
     this.overlay.hidden = false;
     this.status.classList.remove('is-countdown');
     this.status.textContent = this.#endMessage;

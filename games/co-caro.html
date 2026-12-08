@@ -60,7 +60,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game co-caro" aria-labelledby="game-title" tabindex="-1" data-game-id="co-caro" data-same-category="dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+    <section class="game co-caro" aria-labelledby="game-title" tabindex="-1" data-game-id="co-caro" data-game-layout="wide" data-same-category="dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -84,8 +84,14 @@
         <p class="stat-chip"><span>Chuỗi thắng dài nhất</span><output id="best-streak">0</output></p>
       </div>
       <p class="co-caro-turn" id="turn" role="status">Lượt bạn (X).</p>
+      <div class="co-caro-board-nav">
+        <p class="co-caro-pan-hint" id="co-caro-pan-hint">Trên màn hình nhỏ, vuốt bàn cờ để xem các cạnh.</p>
+        <button class="co-caro-center" type="button" id="board-center">Về giữa bàn</button>
+      </div>
       <div class="play-area">
-        <div class="co-caro-board" id="board" role="grid" aria-label="Bàn cờ caro 15 hàng, 15 cột" aria-describedby="game-hint"></div>
+        <div class="co-caro-board-scroll">
+          <div class="co-caro-board" id="board" role="grid" aria-label="Bàn cờ caro" aria-describedby="co-caro-pan-hint game-hint"></div>
+        </div>
         <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="restart" data-replay="restart">
           <div class="overlay-panel">
             <p id="game-status" role="status"></p>
@@ -105,9 +111,9 @@
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng phím mũi tên rồi nhấn Enter hay phím cách.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào ô trống.</span>
-        <span class="game-hint-detail">Bạn cầm X, máy cầm O. Xếp năm quân liên tiếp theo hàng ngang, dọc hoặc chéo để thắng.</span>
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấp vào ô trống, hoặc dùng phím mũi tên để chọn ô rồi nhấn Enter hay phím cách.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt để xem bàn cờ; chạm vào ô trống để đánh X.</span>
+        <span class="game-hint-detail">Bạn cầm X, máy cầm O. Nối ít nhất năm quân X theo hàng ngang, dọc hoặc chéo để thắng. Dùng “Đi lại” để lấy lại lượt vừa đánh.</span>
       </p>
       <div class="game-actions co-caro-actions">
         <button type="button" id="undo" disabled>Đi lại</button>

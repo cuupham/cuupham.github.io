@@ -23,9 +23,11 @@ for (const [name, count] of [...genreCounts].sort(([a], [b]) => a.localeCompare(
 const genreValues = new Set([...genre.options].map(option => option.value));
 // Khôi phục tìm kiếm/trạng thái/thể loại từ URL (L2-P1-13); giá trị lạ thì bỏ qua.
 function restoreFromUrl(params) {
-  if (params.has('q')) search.value = params.get('q');
-  if (params.has('trang-thai') && statusValues.has(params.get('trang-thai'))) status.value = params.get('trang-thai');
-  if (params.has('the-loai') && genreValues.has(params.get('the-loai'))) genre.value = params.get('the-loai');
+  search.value = params.get('q') ?? '';
+  const nextStatus = params.get('trang-thai');
+  const nextGenre = params.get('the-loai');
+  status.value = statusValues.has(nextStatus) ? nextStatus : 'tat-ca';
+  genre.value = genreValues.has(nextGenre) ? nextGenre : 'tat-ca';
 }
 function writeToUrl(url) {
   const q = search.value.trim();

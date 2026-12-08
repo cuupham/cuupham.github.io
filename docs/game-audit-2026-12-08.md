@@ -4,6 +4,8 @@ Mốc nguồn: fb64b6714cdc7559a8d1f39422a089345530eb65. Bốn hướng kiểm �
 
 ## Từ ngoài vào trong
 
+Đã đối chiếu lại với main sau PR #18. Giữ lớp kho game mới (ưu tiên tên/slug, tìm mô tả khi không trúng tên), hướng dẫn sinh từ registry, lựa chọn Luyện tập Tetris, nút cảm ứng 2048 và bộ điều khiển chung cho quiz. Các sửa bổ sung dưới đây không thay thế những tính năng đó.
+
 | Màn hình / component | Quan sát, nguyên nhân | Sửa trong đợt này | Nghiệm thu |
 |---|---|---|---|
 | Kho game → tìm, lọc, sắp xếp | Back không xóa q/sort cũ nếu URL không có tham số; tìm kiếm bỏ qua mô tả đang hiển thị. | URL làm nguồn trạng thái; đọc cả mô tả game và trích đoạn bài viết. | Query trúng mô tả; Back/Forward khôi phục đúng trạng thái, không đổi hành vi tìm bài viết. |
@@ -17,8 +19,8 @@ Mốc nguồn: fb64b6714cdc7559a8d1f39422a089345530eb65. Bốn hướng kiểm �
 ## Kiến trúc và vòng lặp
 
 - Registry game đã dùng chung cho kho. Không thêm registry song song; kiểu kỷ lục nằm ở bộ đọc chung. Tên nút là văn bản, không nên dùng làm trạng thái. Đợt này 2048 và Snake khai báo trạng thái overlay rõ; game khác vẫn dùng cơ chế tương thích để tránh sửa đồng loạt mà chưa có regression.
-- Ba game đoán con vật / món ăn / quốc gia có bộ điều khiển gần trùng (vòng, đồng hồ, điểm, phản hồi và trộn). Đợt sau nên ghép biến thể bằng cấu hình dữ liệu và bộ điều khiển chung; giữ engine từng họ game độc lập. Kiểm thử số vòng, phím, timer, ghi kỷ lục và nội dung chủ đề trước khi thay.
-- Danh sách trò liên quan còn khai báo trong HTML; đề xuất sinh/kiểm từ registry trong bước build. Đừng đổi cả 70 trang cùng lúc.
+- Ba game đoán con vật / món ăn / quốc gia có bộ điều khiển gần trùng (vòng, đồng hồ, điểm, phản hồi và trộn). PR #18 đã ghép bằng cấu hình dữ liệu và bộ điều khiển chung; giữ thiết kế đó, tiếp tục đo số vòng, phím, timer, ghi kỷ lục và nội dung chủ đề khi mở rộng.
+- PR #18 suy trò tiếp theo từ registry và giữ fallback HTML; vẫn nên kiểm các thẻ liên quan HTML lúc build trước khi đồng bộ toàn bộ.
 - Vòng lặp: cố định SHA + URL → so lần audit trước → tái hiện bằng một thao tác hoặc fixture → lần về mã/nguồn dữ liệu → thêm regression → PR → CI → đối chiếu Pages cùng SHA → thử live. Ghi mặt chưa kiểm rõ ràng; một kết luận cũ không tự trở thành lỗi mới.
 - Đợt sau: giữ ván 2048 sau tải lại (hiện chưa cam kết lưu), đánh giá độ khó Sudoku theo kỹ thuật giải, tiếp tục rà 360/390 px và đưa trạng thái vào overlay theo từng cụm game. Đo tay trong trình duyệt không thay thế toàn bộ test chéo thiết bị.
 
