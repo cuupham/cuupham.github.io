@@ -45,7 +45,7 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/tetris.css">
+  <link rel="stylesheet" href="/assets/styles/tetris.css?v=927dc6cd9352">
   <script type="module" src="/src/pages/tetris.js"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -62,7 +62,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="tetris" data-same-category="noi-ba noi-ong truot-so xep-domino xep-mau">
+    <section class="game tetris-game" aria-labelledby="game-title" tabindex="-1" data-game-id="tetris" data-same-category="noi-ba noi-ong truot-so xep-domino xep-mau">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,68 +71,76 @@
           <li aria-current="page">Tetris</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Tetris</h1>
-      </div>
-      <div class="game-meta">
-        <span>Xếp hình</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="hud" role="group" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
-        <p class="stat-chip"><span>Hàng đã xóa</span><output id="lines">0</output></p>
-        <p class="stat-chip"><span>Cấp</span><output id="level">1</output></p>
-      </div>
-      <div class="tetris-mode">
-        <label for="tetris-mode">Chế độ ván mới</label>
-        <select class="site-select" id="tetris-mode" aria-describedby="tetris-mode-help">
-          <option value="classic">Cổ điển · lưu kỷ lục</option>
-          <option value="practice">Luyện tập · không tự rơi</option>
-        </select>
-        <p id="tetris-mode-help">Luyện tập cho phép xếp theo nhịp của bạn và không ghi kỷ lục.</p>
-      </div>
-      <div class="tetris-control-deck">
-        <fieldset class="direction-pad" id="direction-pad" aria-label="Điều khiển Tetris" disabled>
-          <legend class="sr-only">Điều khiển Tetris</legend>
-          <button type="button" data-action="rotate" aria-label="Xoay khối">↻</button>
-          <button type="button" data-action="left" aria-label="Sang trái">←</button>
-          <button type="button" data-action="down" aria-label="Rơi nhanh">↓</button>
-          <button type="button" data-action="right" aria-label="Sang phải">→</button>
-        </fieldset>
-        <div class="game-actions">
-          <button class="button" id="hard-drop" type="button" disabled>Rơi ngay</button>
-          <button class="button" id="tetris-pause" type="button" disabled>Tạm dừng</button>
+      <div class="tetris-stage">
+        <div class="tetris-summary">
+          <div class="tetris-game-head">
+            <div class="game-heading">
+              <h1 id="game-title">Tetris</h1>
+            </div>
+            <div class="game-meta">
+              <span>Xếp hình</span>
+              <span data-game-record></span>
+              <span data-game-played hidden>Đã chơi</span>
+            </div>
+          </div>
+          <div class="hud" role="group" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
+            <p class="stat-chip"><span>Hàng</span><output id="lines">0</output></p>
+            <p class="stat-chip"><span>Cấp</span><output id="level">1</output></p>
+          </div>
+          <div class="tetris-mode">
+            <label for="tetris-mode">Chế độ</label>
+            <select class="site-select" id="tetris-mode" aria-describedby="tetris-mode-help">
+              <option value="classic">Cổ điển</option>
+              <option value="practice">Luyện tập · không tự rơi</option>
+            </select>
+            <p id="tetris-mode-help">Luyện tập không lưu kỷ lục.</p>
+          </div>
         </div>
-      </div>
-      <div class="play-area tetris-play-area">
-        <canvas id="board-tetris" tabindex="0" role="img" aria-label="Bàn chơi Tetris, 10 cột nhân 20 hàng"></canvas>
-        <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-game-state="opening" data-start="overlay-action" data-replay="overlay-action">
-          <div class="overlay-panel">
-            <p id="overlay-title" role="status"></p>
-            <p class="overlay-sub" id="overlay-sub"></p>
-            <button class="button" id="overlay-action" type="button" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/noi-ba.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+        <div class="play-area tetris-play-area">
+          <canvas id="board-tetris" tabindex="0" role="img" aria-label="Bàn chơi Tetris, 10 cột nhân 20 hàng"></canvas>
+          <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-game-state="opening" data-start="overlay-action" data-replay="overlay-action">
+            <div class="overlay-panel">
+              <p id="overlay-title" role="status"></p>
+              <p class="overlay-sub" id="overlay-sub"></p>
+              <button class="button" id="overlay-action" type="button" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/noi-ba.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
+        <div class="tetris-tools">
+          <div class="tetris-control-deck">
+            <fieldset class="direction-pad" id="direction-pad" aria-label="Điều khiển Tetris" disabled>
+              <legend class="sr-only">Điều khiển Tetris</legend>
+              <button type="button" data-action="left" aria-label="Sang trái">←</button>
+              <button type="button" data-action="right" aria-label="Sang phải">→</button>
+              <button type="button" data-action="rotate" aria-label="Xoay khối">↻</button>
+              <button type="button" data-action="down" aria-label="Rơi nhanh">↓</button>
+            </fieldset>
+            <div class="game-actions">
+              <button class="tetris-hard-drop" id="hard-drop" type="button" disabled>Rơi ngay</button>
+              <button class="button" id="tetris-pause" type="button" disabled>Tạm dừng</button>
+            </div>
+          </div>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button id="restart" type="button" data-toolbar-native>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="game-hint">
+            <span class="game-control-line"><strong>Mục tiêu</strong> Lấp đầy hàng ngang để xóa hàng. Ván kết thúc khi không còn chỗ cho khối mới.</span>
+            <span class="game-control-line"><strong>Bàn phím</strong> ←/→ hoặc A/D để dịch; ↓ hoặc S để hạ; ↑, W hoặc X để xoay; Space để thả ngay; P để dừng/tiếp tục.</span>
+            <span class="game-control-line"><strong>Cảm ứng / chuột</strong> Dùng các nút điều khiển; trên cảm ứng có thể vuốt hoặc chạm bàn để xoay.</span>
+            <span class="game-hint-detail">Viền sáng đánh dấu chỗ khối đáp. Xóa nhiều hàng trong cùng một lượt sẽ được nhiều điểm hơn.</span>
+          </p>
+          <p id="game-status" role="status"></p>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button class="button" id="restart" type="button" data-toolbar-native>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint">
-        <span class="game-control-line"><strong>Mục tiêu</strong> Lấp đầy hàng ngang để xóa hàng. Ván kết thúc khi không còn chỗ cho khối mới.</span>
-        <span class="game-control-line"><strong>Bàn phím</strong> ←/→ hoặc A/D để dịch; ↓ hoặc S để hạ; ↑, W hoặc X để xoay; Space để thả ngay; P để dừng/tiếp tục.</span>
-        <span class="game-control-line"><strong>Cảm ứng / chuột</strong> Dùng các nút điều khiển; trên cảm ứng có thể vuốt hoặc chạm bàn để xoay.</span>
-        <span class="game-hint-detail">Viền sáng đánh dấu chỗ khối đáp. Xóa nhiều hàng trong cùng một lượt sẽ được nhiều điểm hơn.</span>
-      </p>
-      <p id="game-status" role="status"></p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
