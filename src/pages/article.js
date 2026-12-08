@@ -1,8 +1,11 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
-import { ARTICLE_META } from '../../data/article-meta.js';
+import * as ArticleCatalog from '../../data/article-meta.js';
 import { articleCard } from '../features/catalog/article-card.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+
+// A cached older metadata module has no override map; retain the batch path.
+const { ARTICLE_META, ARTICLE_BODY_MODULES = {} } = ArticleCatalog;
 
 // Article bodies live in per-date batch modules; the detail page loads only
 // the batch its article belongs to (L1-P2-16) instead of all three batches
@@ -16,6 +19,14 @@ const BATCHES = [
 ];
 
 async function loadArticleEntry(meta) {
+  if (Object.hasOwn(ARTICLE_BODY_MODULES, meta.id)) {
+    try {
+      const { ARTICLE_BODY: body } = await import(ARTICLE_BODY_MODULES[meta.id]);
+      if (Array.isArray(body) && body.length && body.every(block => typeof block === 'string')) return { body };
+    } catch {
+      // A stale or failed pilot asset must not make an existing article unavailable.
+    }
+  }
   const dated = BATCHES.find(batch => batch.dates.has(meta.date));
   const ordered = dated ? [dated, ...BATCHES.filter(batch => batch !== dated)] : BATCHES;
   for (const batch of ordered) {
