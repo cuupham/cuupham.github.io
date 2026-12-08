@@ -5,9 +5,9 @@ export const CHUONG = {
   "arc": "arc-07",
   "noiDung": [
     "“Tôi muốn gửi nó chút tiền,” Lưu nói sau khi nghe thư ngày bốn trăm lẻ chín. Nghiêm trả lời rằng chiếc ghế Nứa sửa đã bán, người mua mang về rồi đem lại chỉnh chân lần nữa; thằng bé nhận sửa trong giá đã hẹn, không lấy việc ngồi thử ở nhà thầy làm cớ bảo lỗi do nền người mua.",
-    "Cậu đã nhờ đọc đoạn ấy trước phần tiền.",
+    "Vạn giữ ngón tay ở cuối đoạn về chiếc ghế, chưa lật sang phần tiền.",
     "Vạn hỏi có cần đọc tiếp theo thứ tự không.",
-    "“Lát nữa. Phần tiền để sau đã,” cậu nói. Cậu vẫn muốn nghe chiếc ghế đã đứng được ở nhà người ta chưa. Một câu hỏi không mở thêm hồ sơ khiến cậu thấy mình gần Thu Thủy hơn tiếng gọi thầy giữa đêm đau.",
+    "“Lát nữa. Phần tiền để sau đã,” cậu nói. Cậu muốn nghe tiếp Nứa đang học sửa thế nào trong giá đã hẹn, trước khi thư chuyển sang khoản vay. Một câu hỏi không mở thêm hồ sơ khiến cậu thấy mình gần Thu Thủy hơn tiếng gọi thầy giữa đêm đau.",
     "Thư không kể Nứa thành thợ giỏi. Nó còn học, đang để dành mua cưa nhỏ, chưa đủ tiền vì có một buổi làm hỏng gỗ. Nghiêm giữ khoản ấy trong phần học việc đã thuận, không gọi thằng bé đi dò đò để kiếm bù. Lưu nghe phần ấy chậm hơn phần tiền, như thể một chiếc ghế đứng vững cũng là tin nhà cần được nhận cho đủ.",
     "“Cậu còn muốn gửi thầy đúng kỳ,” Vạn nhắc.",
     "Cậu nhờ đọc phần tiền. Nghiêm xác nhận kỳ trước đã nhận, số vay còn nguyên theo bản đối; thầy không thúc sớm, cũng không viết đã xóa vì nghe chuyện ở bến. Khoản trả kho mới phải tính cạnh khoản ấy, không nằm đè lên.",

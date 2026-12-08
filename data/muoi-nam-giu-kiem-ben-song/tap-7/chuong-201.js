@@ -25,11 +25,11 @@ export const CHUONG = {
     "Bát cháo trở lại với một lớp hành nhỏ. Miên dùng phần của mình mua ngoài chợ, chia mà không tính vào thuốc. Lưu ăn chậm, nhận ra đã lâu mình chỉ hỏi cô còn bao nhiêu việc, ít hỏi cô hôm nay muốn ăn gì.",
     "“Canh rau chua,” cô đáp ngay. “Nhưng tối tôi ăn với Đào.”",
     "Cậu tiếc một chút, rồi nhờ Hực tìm món ấy cho bàn ngoài. Không ai cần bỏ một bữa đã hẹn để chứng tỏ vẫn đứng cùng phía cậu.",
+    "Trước khi gấp thư, cậu hỏi nếu hai dòng giờ không còn thì sao. Người đại diện đáp sẽ ghi rõ không tìm được, đối những lời còn kiểm được; khoảng thiếu không tự nghiêng về người đòi hay người trả. Lưu nhờ giữ câu hỏi ấy ở cuối yêu cầu, để người nhận không phải bịa một giờ cho đủ ô.",
+    "Cậu sửa chỗ mình từng viết chắc là sau. Chỉ còn chữ sau theo lời Hực, chờ bản đối.",
     "Chiều, bên kho nhận yêu cầu đối sổ, cho biết sẽ chuyển người coi giờ trả lời; phần hạn tiền phải chờ người có quyền quyết. Đó mới là lời nhận thư, chưa phải số đòi đã giảm.",
     "Lưu để người đại diện ghi ngày hỏi lại. Cậu trả phí sao ngay, lấy biên riêng, giữ phần tiền chăm không đụng tới. Quyết định ấy khiến tiền ăn tuần tới hẹp hơn một chút.",
     "Hực cầm sổ ra ngoài, đi ngang chiếc đò Trầm đang phơi ván. Gỗ mới sáng giữa những miếng cũ, chẳng vì sáng mà được coi như cả con đò đã thay.",
-    "Trước khi gấp thư, cậu hỏi nếu hai dòng giờ không còn thì sao. Người đại diện đáp sẽ ghi rõ không tìm được, đối những lời còn kiểm được; khoảng thiếu không tự nghiêng về người đòi hay người trả. Lưu nhờ giữ câu hỏi ấy ở cuối yêu cầu, để người nhận không phải bịa một giờ cho đủ ô.",
-    "Cậu sửa chỗ mình từng viết chắc là sau. Chỉ còn chữ sau theo lời Hực, chờ bản đối.",
     "Còn hai dòng giờ cần tới. Lưu không biết chúng sẽ làm món nợ nhỏ đi hay rõ hơn; lần này cậu chịu chờ để biết."
   ]
 };
