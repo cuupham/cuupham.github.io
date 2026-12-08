@@ -10,6 +10,9 @@ const STARTING_LIVES = 3;
 const BASKET_WIDTH = 72;
 const BASKET_SPEED = 355;
 
+const game = document.querySelector('.hung-sao-game');
+const deck = document.querySelector('#star-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const sky = document.querySelector('#sky');
 const context = sky.getContext('2d');
@@ -210,9 +213,23 @@ function renderTimer(remaining) {
   timerOutput.toggleAttribute('data-urgent', seconds <= 10);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (playArea.dataset.phase === 'playing') return;
   unlockAudio();
+  showPlayDeck();
 
   const now = performance.now();
   round = {
@@ -245,8 +262,8 @@ function finishRound(message) {
   keys.clear();
   sky.inert = true;
   gameStatus.textContent = message;
-  summary.textContent = `Tổng điểm ${round.score}. Kỷ lục ${best} điểm.`;
-  status.textContent = `${message} ${summary.textContent}`;
+  summary.textContent = `Tổng điểm ${round.score}.`;
+  status.textContent = `${message} ${summary.textContent} Kỷ lục ${best} điểm.`;
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
@@ -313,3 +330,13 @@ startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
 
 draw();
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (playArea.dataset.phase === "playing" && (fullscreen || wasFullscreen)) {
+    sky.focus({ preventScroll: true });
+    requestAnimationFrame(showPlayDeck);
+  }
+  wasFullscreen = fullscreen;
+});
