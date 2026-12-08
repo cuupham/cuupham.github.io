@@ -38,7 +38,8 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   function restoreFromUrl(params) {
     search.value = params.get('q') ?? '';
     const requestedCategory = params.get(CATEGORY_PARAM);
-    category = categories.has(requestedCategory) ? requestedCategory : '';
+    const canonicalCategory = config.categoryAliases?.get(requestedCategory) ?? requestedCategory;
+    category = categories.has(canonicalCategory) ? canonicalCategory : '';
     const requestedSort = params.get('sort');
     sort.value = sortValues.has(requestedSort) ? requestedSort : defaultSort;
     syncControls();
