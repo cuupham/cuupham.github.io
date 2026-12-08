@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/flappy.css">
-  <script type="module" src="/src/pages/flappy.js"></script>
+  <link rel="stylesheet" href="/assets/styles/flappy.css?v=7f01e26e6cd9">
+  <script type="module" src="/src/pages/flappy.js?v=3020de025ef6"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page flappy-page" data-reveal>
     <section class="game flappy" aria-labelledby="game-title" tabindex="-1" data-game-id="flappy" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -71,42 +71,43 @@
           <li aria-current="page">Flappy</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Flappy</h1>
-      </div>
       <div class="game-meta">
         <span>Phản xạ</span>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0</output></p>
-      </div>
-      <div class="play-area">
-        <canvas role="img" id="board" width="400" height="460" aria-label="Bàn chơi Flappy"></canvas>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng cất cánh?</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="flappy-deck" id="flappy-deck">
+        <div class="flappy-identity">
+          <div class="game-heading">
+            <h1 id="game-title">Flappy</h1>
+          </div>
+          <p class="game-hint" id="flappy-hint">Chạm sân hoặc nhấn Space/↑ để vỗ cánh qua khe ống.</p>
+        </div>
+        <div role="group" class="hud flappy-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best-score">0</output></p>
+        </div>
+        <div class="play-area">
+          <canvas role="img" id="board" width="400" height="460" tabindex="-1" aria-label="Bàn chơi Flappy" aria-describedby="flappy-hint" aria-keyshortcuts="Space ArrowUp"></canvas>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <p id="game-status" role="status">Sẵn sàng cất cánh?</p>
+              <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
+        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          <button type="button" data-game-restart="start">Chơi lại</button>
+          <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Tắt âm thanh">♪ Âm thanh: Bật</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start">Chơi lại</button>
-        <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Tắt âm thanh">♪ Âm thanh: Bật</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấn phím cách hoặc ↑, hoặc bấm chuột vào bàn chơi để vỗ cánh.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào bàn chơi để vỗ cánh.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

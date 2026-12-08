@@ -6,6 +6,8 @@ initThemeToggle();
 initReveal();
 
 const game = document.querySelector('.flappy');
+const deck = game.querySelector('#flappy-deck');
+const siteHeader = document.querySelector('.site-header');
 const board = game.querySelector('#board');
 const context = board.getContext('2d');
 const overlay = game.querySelector('#game-overlay');
@@ -207,6 +209,20 @@ function flap() {
   beep(470);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  // Move the whole deck, not only the focus target, before the first flap.
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (frameId !== undefined) cancelAnimationFrame(frameId);
   birdY = ground / 2;
@@ -218,7 +234,8 @@ function startRound() {
   addPipe(width - 65, 0);
   running = true;
   overlay.hidden = true;
-  game.focus({ preventScroll: true });
+  board.focus({ preventScroll: true });
+  showPlayDeck();
   flap();
   draw();
   frameId = requestAnimationFrame(frame);
@@ -248,6 +265,13 @@ soundToggle.addEventListener('click', () => {
   soundToggle.setAttribute('aria-label', soundEnabled ? 'Tắt âm thanh' : 'Bật âm thanh');
   soundToggle.textContent = soundEnabled ? '♪ Âm thanh: Bật' : '♪ Âm thanh: Tắt';
   beep(620);
+});
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (running && (fullscreen || wasFullscreen)) requestAnimationFrame(showPlayDeck);
+  wasFullscreen = fullscreen;
 });
 
 bestOutput.value = best;
