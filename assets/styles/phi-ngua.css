@@ -1,4 +1,13 @@
-.phi-ngua-game { width: min(100%, 40rem); }
+.game.phi-ngua-game {
+  --game-inline-limit: 40rem;
+}
+
+@media (min-width: 56rem) {
+  .game.phi-ngua-game {
+    /* The width follows the track's 640:380 ratio, leaving room for the controls and HUD. */
+    --game-inline-limit: clamp(40rem, calc((100svh - 14rem) / .59375), 62rem);
+  }
+}
 
 .phi-ngua-action-surface {
   scroll-margin-block: var(--space-1);

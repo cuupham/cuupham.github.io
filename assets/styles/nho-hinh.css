@@ -28,9 +28,14 @@
   padding: 0;
   border-radius: .75rem;
   color: #dbe8ff;
-  font-size: clamp(1.5rem, 8vw, 2.75rem);
-  line-height: 1;
   touch-action: manipulation;
+}
+
+.nho-hinh-tile img {
+  width: min(68%, 3.5rem);
+  height: auto;
+  user-select: none;
+  pointer-events: none;
 }
 
 .nho-hinh-tile[data-state="down"]::before {

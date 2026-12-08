@@ -45,7 +45,7 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/dao-vang.css">
+  <link rel="stylesheet" href="/assets/styles/dao-vang.css?v=f4c06736725a">
   <script type="module" src="/src/pages/dao-vang.js"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -87,6 +87,12 @@
       </div>
       <div class="play-area dao-vang-area" id="play-area" data-phase="ready">
         <div class="dao-vang-dial" id="dial" aria-hidden="true">
+          <span class="dao-vang-cue" data-zone="gold">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 14h16l-3-7H5l-3 7Zm3-3h10"/></svg>
+          </span>
+          <span class="dao-vang-cue" data-zone="rock">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 13 3-7 6-2 5 4 1 6-8 2-7-3Zm3-7 4 4 2 6m-2-6 7-2"/></svg>
+          </span>
           <span class="dao-vang-needle" id="needle"></span>
           <span class="dao-vang-hub"></span>
         </div>
@@ -113,7 +119,7 @@
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm nút Đào hoặc nhấn Space hay Enter.</span>
         <span class="game-control-line"><strong>Cảm ứng</strong> Chạm nút Đào.</span>
-        <span class="game-hint-detail">Canh lúc kim chỉ vào cung vàng (+10 điểm). Cung đá màu xám trừ 5 điểm, vùng còn lại được 0 điểm. Kim quay nhanh dần trong 60 giây.</span>
+        <span class="game-hint-detail">Canh kim chỉ vào cung có thỏi vàng (+10 điểm). Cung có tảng đá trừ 5 điểm; vùng còn lại được 0 điểm. Kim quay nhanh dần trong 60 giây.</span>
       </p>
       <div class="game-actions" id="game-actions" hidden>
         <button class="button dao-vang-dig" id="dig" type="button" aria-describedby="game-hint" aria-keyshortcuts="Space Enter">Đào</button>

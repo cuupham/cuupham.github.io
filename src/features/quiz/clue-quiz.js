@@ -1,7 +1,7 @@
 import { initReveal } from '../reveal/reveal.js';
 import { initThemeToggle } from '../theme/theme-toggle.js';
 
-const RULES = Object.freeze({ rounds: 10, seconds: 15, points: 10, feedbackMs: 1300 });
+const RULES = Object.freeze({ rounds: 10, seconds: 15, points: 10, feedbackMs: 1300, urgentSeconds: 5 });
 
 function shuffled(items) {
   const result = [...items];
@@ -12,7 +12,7 @@ function shuffled(items) {
   return result;
 }
 
-export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0, optionImage }) {
+export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0, optionImage, feedbackImage }) {
   initThemeToggle();
   initReveal();
 
@@ -55,6 +55,7 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
   const scoreOutput = find('#score');
   const roundOutput = find('#round');
   const timeOutput = find('#time');
+  const timeChip = timeOutput.parentElement;
   const bestOutput = find('#best');
   const storageKey = `tobirift:${game.dataset.gameId}:best`;
 
@@ -71,6 +72,7 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
   let stage = 'ready';
   let deadline = null;
   let clockFrame;
+  let feedbackArt;
   let audio;
 
   function readBest() {
@@ -122,6 +124,7 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
     playArea.dataset.phase = 'finished';
     overlay.dataset.gameState = 'result';
     quiz.hidden = true;
+    clearFeedbackArt();
     delete status.dataset.result;
     status.textContent = 'Kết thúc ván chơi';
     summary.textContent = `Đúng ${correctCount}/${RULES.rounds} câu · ${score} điểm. Kỷ lục: ${best} điểm.`;
@@ -146,9 +149,11 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
     const expired = deadline !== null && performance.now() >= deadline;
     deadline = null;
     cancelAnimationFrame(clockFrame);
-    const answer = questions[roundIndex].name;
+    const question = questions[roundIndex];
+    const answer = question.name;
+    showFeedbackArt(question);
     if (expired) {
-      timeOutput.value = '0 giây';
+      setClockSeconds(0);
       status.textContent = `Hết giờ. Đáp án: ${answer}.`;
       status.dataset.result = 'wrong';
       beep(330);
@@ -170,6 +175,33 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
     setTimeout(advance, RULES.feedbackMs);
   }
 
+  function showFeedbackArt(question) {
+    const src = feedbackImage?.(question);
+    if (!src) return;
+    const image = document.createElement('img');
+    image.className = 'quiz-feedback-image';
+    image.alt = ''; // The correct choice already contains its full written name.
+    image.width = 32;
+    image.height = 22;
+    image.decoding = 'async';
+    image.addEventListener('error', () => image.remove(), { once: true });
+    image.src = src;
+    status.before(image);
+    feedbackArt = image;
+  }
+
+  function clearFeedbackArt() {
+    feedbackArt?.remove();
+    feedbackArt = undefined;
+  }
+
+  function setClockSeconds(seconds) {
+    const display = `${seconds} giây`;
+    if (timeOutput.value !== display) timeOutput.value = display;
+    timeChip.style.setProperty('--quiz-time-left', seconds / RULES.seconds);
+    timeChip.toggleAttribute('data-quiz-urgent', seconds <= RULES.urgentSeconds);
+  }
+
   function updateClock() {
     if (deadline === null) return;
     const remaining = deadline - performance.now();
@@ -177,13 +209,26 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
       resolveRound();
       return;
     }
-    const display = `${Math.ceil(remaining / 1000)} giây`;
-    if (timeOutput.value !== display) timeOutput.value = display;
+    const seconds = Math.ceil(remaining / 1000);
+    if (timeOutput.value !== `${seconds} giây`) setClockSeconds(seconds);
     clockFrame = requestAnimationFrame(updateClock);
   }
 
-  function beginRound() {
+  function focusAndFitPlayArea() {
+    answerButtons[0].focus({ preventScroll: true });
+    const { top, bottom } = playArea.getBoundingClientRect();
+    const fullscreen = Boolean(document.fullscreenElement);
+    const headerBottom = fullscreen ? 0 : document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+    const viewportHeight = window.visualViewport?.height ?? window.innerHeight;
+    if (top < headerBottom || bottom > viewportHeight) {
+      if (fullscreen) playArea.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'instant' });
+      else window.scrollBy({ top: top - headerBottom - 8, behavior: 'instant' });
+    }
+  }
+
+  function beginRound(fitPlayArea = false) {
     stage = 'answering';
+    clearFeedbackArt();
     const question = questions[roundIndex];
     const distractors = shuffled(questionPool.filter(other => other !== question)).slice(0, answerButtons.length - 1);
     const options = shuffled([question, ...distractors]);
@@ -200,6 +245,8 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
       delete button.dataset.correct;
       delete button.dataset.wrong;
     });
+    setClockSeconds(RULES.seconds);
+    if (fitPlayArea) focusAndFitPlayArea();
     deadline = performance.now() + RULES.seconds * 1000;
     updateClock();
   }
@@ -216,8 +263,7 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
     overlay.dataset.gameState = 'playing';
     start.hidden = true;
     quiz.hidden = false;
-    beginRound();
-    answerButtons[0].focus({ preventScroll: true });
+    beginRound(true);
   }
 
   start.addEventListener('click', beginGame);
@@ -235,6 +281,6 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
   });
 
   roundOutput.value = `1/${RULES.rounds}`;
-  timeOutput.value = `${RULES.seconds} giây`;
+  setClockSeconds(RULES.seconds);
   bestOutput.value = best ?? emptyRecord;
 }

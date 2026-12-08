@@ -31,8 +31,9 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  font-size: clamp(2.375rem, 10vw, 3.125rem);
-  line-height: 1;
+  width: clamp(2.375rem, 10vw, 3.125rem);
+  height: auto;
+  pointer-events: none;
   translate: -50% -50%;
   user-select: none;
 }
