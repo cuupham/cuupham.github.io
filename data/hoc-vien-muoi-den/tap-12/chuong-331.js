@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-12",
   "noiDung": [
     "Tờ đề nghị trở lại vào buổi Lệ được ngồi đọc ngắn, mang hai chữ vạch nằm trên hai bìa khác màu. Thoa đặt chúng cách nhau một gang tay. Bìa của Cồn Sậy còn vết dây buộc, bìa Vũng Hẹp có mép giấy được vá sau chuyến chuyển tin.",
-    "“Người xin đối chiếu muốn quyết định điều gì từ những con số này, và ai có quyền nhận kết quả?” Bình hỏi kèm trong thư. Cô đã nhìn chữ ấy suốt những năm học, vậy mà hôm nay không thể chỉ vào chúng rồi nói giống nhau.",
+    "“Người xin đối chiếu muốn quyết định điều gì từ những con số này, và ai có quyền nhận kết quả?” Bình hỏi kèm trong thư. Lệ đã nhìn chữ ấy suốt những năm học, vậy mà hôm nay không thể chỉ vào chúng rồi nói giống nhau.",
     "“Chị muốn người đọc biết đâu là lượng đo lúc giao, đâu là phần còn sau chờ. Chị không xin chia kho sang bến khác.” Dậu viết trong thư gửi từ Cồn Sậy. Bên Vũng Hẹp, Sên chuyển lời một người từng bỏ công chuẩn bị rồi nhận tin đóng muộn: nếu sổ mới chỉ khiến hàng dự kiến trông chắc hơn, họ không muốn tên mình ở đó.",
     "Lệ đọc lại lời ấy trước khi chép mục đích. Cô gạch câu giúp các bến nhận đủ nhiệt, thay bằng đối chiếu cách ghi trong những giao dịch được người có quyền cho phép.",
     "Bình yêu cầu giữ việc sửa sai của đợt trước theo đường đã nhận. Hồ sơ ảnh hưởng của cửa sổ đóng vẫn còn người trả lời, công thiếu chứng từ vẫn theo quỹ riêng. Đề nghị mới không được hút người giữ tiếp sang một cuộc họp khác mà bỏ trống chỗ cũ.",

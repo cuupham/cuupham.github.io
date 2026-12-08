@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-12",
   "noiDung": [
     "Ngày khép phạm vi dịch vụ, Lệ đến bàn trong lượt ngắn đã nhận để ký phần việc của mình. Bản kết giữ hai lần đọc khi dịch vụ chạy, lượt tìm sau hạn và mọi lỗi phải dừng rồi sửa. Người xét độc lập ký kết luận hẹp về những đường thông tin đã thử, người giữ kỹ thuật giữ kết luận riêng.",
-    "“Không có kho chung để mở hôm nay,” người giữ kỹ thuật nói khi ký phần của mình.Không nguồn nào đi qua biển để cộng với nguồn khác. Trên bìa, tên hai bến vẫn đứng tại phần quyền của từng nơi.",
+    "“Không có kho chung để mở hôm nay,” người giữ kỹ thuật nói khi ký phần của mình. Không nguồn nào đi qua biển để cộng với nguồn khác. Trên bìa, tên hai bến vẫn đứng tại phần quyền của từng nơi.",
     "Người giữ hợp đồng xác nhận lô thiếu còn mở theo phạm vi đã nêu, phần đã nhận không bị xóa hay kéo thành đủ toàn lô. Mốc xử lý tiền cho phần ấy còn chờ xác nhận tới người nhận; lượng bù chưa được ghi là đã có.",
     "“Phần đã nhận không kéo thành đủ toàn lô,” người giữ hợp đồng xác nhận lại. Hồ sơ ảnh hưởng từ bản sửa muộn tiếp tục ở người có quyền xét, không hòa vào lời cảm ơn dịch vụ. Người dùng đã biết nơi hỏi nhưng vẫn có quyền muốn một câu trả lời khác, một kết quả hữu hình hơn.",
     "Bàn giữ sau hạn nhận danh mục cuối, đường báo lỗi và công bảo quản đã thuận. Giờ công đã trả có biên nhận, phần thiếu chứng từ cùng các yêu cầu khác còn người giữ riêng. Khoản Đằm từng nhận ở Vại chỉ là phần giờ không tranh chấp, không trở thành mọi thiệt hại đã xong.",
