@@ -103,38 +103,11 @@
 }
 
 .keo-co-cover {
-  position: relative;
-  display: block;
-  width: 72%;
-  height: 2.75rem;
-  border: 1px solid var(--arcade-grid);
-  border-radius: .75rem;
-  background: repeating-linear-gradient(90deg, transparent 0 14%, var(--arcade-grid) 14% 15%);
-  rotate: -9deg;
-}
-
-.keo-co-cover::before {
   position: absolute;
-  inset: 50% .5rem auto;
-  height: .4rem;
-  border-radius: .2rem;
-  background: repeating-linear-gradient(120deg, #a66f3c 0 3px, #e4b275 3px 8px);
-  transform: translateY(-50%);
-  content: "";
+  inset: 0;
+  background: url("/assets/images/games/covers/keo-co.svg") center / cover no-repeat;
 }
-
-.keo-co-cover i {
-  position: absolute;
-  top: 50%;
-  width: .7rem;
-  height: 1.3rem;
-  border-radius: .2rem;
-  transform: translate(-50%, -50%);
-}
-
-.keo-co-cover i:nth-child(1) { left: 22%; background: var(--arcade-head); }
-.keo-co-cover i:nth-child(2) { left: 47%; background: #ff6477; }
-.keo-co-cover i:nth-child(3) { left: 78%; background: var(--arcade-food); }
+.keo-co-cover > i { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .keo-co-rope { transition: none; }
