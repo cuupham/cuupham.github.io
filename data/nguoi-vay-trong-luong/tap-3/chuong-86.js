@@ -8,7 +8,7 @@ export const CHUONG = {
       "“Chia nhỏ kiện thì cước tăng. Ai trả phần tăng này?” Miên đặt bảng cước mới cạnh báo giá ba chuyến để hội đối chiếu. “Quỹ dự phòng, nếu bảng mới được gửi về Bãi Vành trước lúc xuất.”",
       "Kha làm kiểm tải bằng cân thường, tay trái chỉ giữ sổ trên giá. Hạc phân người khác kiểm ruột, Cẩn ký vật liệu theo vai. Không ai cần cậu dùng Kết Neo trong sân để biến một lô hàng đúng thành đúng hơn; bài nghề hôm nay là đọc số đủ lâu mà không bỏ qua kiện cuối.",
       "Cậu đọc số của từng kiện, chờ người ghi nhắc lại rồi mới cho qua vạch sơn. Đến kiện gần cuối, tay trái mỏi và chữ số bắt đầu nhòe trong mắt. Kha xin dừng một lượt ngắn, uống nước, rồi quay lại đúng kiện đang dở thay vì bắt đầu từ đầu cho đẹp sổ.",
-      "Đến những kiện cuối, tay trái Kha mỏi và chữ số bắt đầu nhòe trong mắt. Cậu xin dừng một lượt ngắn, uống nước, rồi quay lại đúng kiện đang dở. Không kiện nào bị bỏ qua chỉ vì lô hàng đã gần xong.",
+      "Khi quay lại, cậu bắt đầu từ số vừa ghi dở và chờ người ghi đọc lại trước khi cho kiện qua vạch sơn. Những kiện còn lại lần lượt được kiểm đủ, không kiện nào bị bỏ qua chỉ vì lô hàng đã gần xong.",
       "“Kiện đủ cân rồi, mở ra sẽ trễ giờ nâng.” Người gói giữ phiếu sửa trong tay, chờ Miên đối chiếu.",
       "“Đủ cân mà đệm mỏng thì dây vẫn gập. Mở trước khi niêm.” Cô chỉ vào đoạn dây có thể gập nếu đệm quá mỏng.",
       "Giữa lô có một kiện đủ cân nhưng đệm quá mỏng, dễ làm dây gập. Miên yêu cầu mở lại trước khi niêm, chấp nhận trễ giờ nâng. Người gói than đã đổi đệm theo đề nghị xưởng, đưa phiếu để kiểm. Họ tìm được bản sửa thiếu phần đệm, không quy ngay bàn tay đang đứng cạnh là người ăn bớt.",
