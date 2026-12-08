@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-04",
   "noiDung": [
     "Kho ghi đủ dự phòng sáu đêm, nhưng đó là dung lượng lúc nạp năm ngày trước. Bình cho đo mẫu bằng bộ công nghiệp, sinh viên chỉ ghi và so thời gian, kết quả còn khoảng bốn đêm theo nhu cầu hiện tại nếu nhiên liệu mới tới đúng lịch. Từ ngồi tính lại, không ký nhận sáu đêm chỉ vì trên thùng vẫn có số ấy.",
-    "“Sáu đêm là số lúc nạp, bốn đêm là số đo hôm nay,” Từ nói, đặt hai tờ giấy cạnh nhau. Cô ghi ngày nạp và ngày đo thật ở hai dòng riêng, không xóa dòng nào.",
+    "“Sáu đêm là số lúc nạp, bốn đêm là số đo hôm nay,” Từ nói, đặt hai tờ giấy cạnh nhau. Lệ ghi ngày nạp và ngày đo thật ở hai dòng riêng, không xóa dòng nào.",
     "Phần tự nguội được trừ ở đâu là câu hỏi đầu tiên của Lệ. Người ghi kho chỉ cột hao chuẩn theo mùa trước, khi hai buồng bệnh chưa mở thêm. Đây là lỗi cập nhật thật, chưa có bằng chứng ai lén lấy nhiệt, và Bình yêu cầu giữ nguyên phân biệt ấy trong biên bản.",
     "“Nếu chưa biết ai lấy, đừng viết như đã biết,” Ngạn nói. Người ghi kho đỏ mặt, rồi tự chỉ thêm ngày hai buồng mở mà cột hao chưa đổi. Lệ ghi lời chỉ ấy như một mốc cần đối chiếu, không biến sự ngượng ngùng thành lời thú nhận.",
     "Tầm thêm trường ngày đo thật lên nhãn kho, nhờ người ca tối đọc thử trước khi in đủ. Người ấy đeo găng, đứng dưới đèn hành lang và đọc nhầm một số nhỏ ở mép nhãn. Tầm tăng cỡ chữ, bỏ một chữ tắt, dù nhãn mới tốn thêm giấy và thời gian cắt.",
