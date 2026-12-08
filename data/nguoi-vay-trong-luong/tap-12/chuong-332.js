@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Giá của buổi ngồi nghe",
   "arc": "arc-12",
   "noiDung": [
-    "Buổi tư vấn của Rêu được xác nhận vào giữa tuần, trong phòng có cửa sổ nhìn xuống sân phơi dụng cụ. Em xin đổi ca hồ sơ với người đủ nhiệm vụ, được người phụ trách duyệt trước khi nhận lịch học. Tiền tư vấn lấy từ khoản chuẩn bị chương trình đã thông báo, còn học phí khóa nền tảng là chuyện khác.",
+    "Buổi tư vấn của Rêu được xác nhận vào giữa tuần, trong phòng có cửa sổ nhìn xuống sân phơi dụng cụ. Em xin đổi ca hồ sơ với người đủ nhiệm vụ, được người phụ trách duyệt trước khi nhận lịch tư vấn. Tiền tư vấn lấy từ khoản chuẩn bị chương trình đã thông báo, còn học phí khóa nền tảng là chuyện khác.",
     "Rêu đem sổ chi tiêu, thước cá nhân và tờ điều kiện đầu vào tới. Em đặt thước lên bàn rồi lại cất, nhớ lần nó từng bị loại khỏi dụng cụ làm việc.",
     "“Em muốn biết điều gì trước?” Cành ngồi cùng người phụ trách tuyển học, không cầm sẵn giấy nhập lớp, hỏi vậy.",
     "“Nếu học chậm, em có bị mất ca đang làm không?” Câu trả lời tách rõ hợp đồng hồ sơ hiện tại với chương trình mới; việc đổi giờ vẫn phải thỏa thuận, chỗ lớp không tự giữ tới mọi kỳ sau. Rêu nhìn xuống hai cột thu và chi, viết chữ tiền nhà trước. Em đã mong có người bảo mình chắc chắn nên học, giờ lại thấy nhẹ vì chưa ai quyết hộ.",

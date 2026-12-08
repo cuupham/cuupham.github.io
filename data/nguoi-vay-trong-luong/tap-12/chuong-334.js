@@ -4,10 +4,10 @@ export const CHUONG = {
   "tieuDe": "Những nhà chưa muốn ký",
   "arc": "arc-12",
   "noiDung": [
-    "Ở Mũi Dền, bà Sồi đọc bảng giá tại nhà phơi sợi sau khi các chủ nhà cho dùng chỗ và nhóm góp trả buổi đọc đã đủ tiền. Buổi ấy do người biết đọc được thuê tại bến thực hiện, dùng bản giải thích gửi tới; chưa có đoàn chuyên môn từ dưới nền.",
+    "Ở Mũi Dền, bà Sồi mở buổi đọc bảng giá tại nhà phơi sợi sau khi các chủ nhà cho dùng chỗ và nhóm góp trả buổi đọc đã đủ tiền. Buổi ấy do người biết đọc được thuê tại bến thực hiện, dùng bản giải thích gửi tới; chưa có đoàn chuyên môn từ dưới nền.",
     "Một mảnh giấy đặt ngay đầu bàn ghi phạm vi bà được chuyển lời. Người tới có thể nghe rồi mang câu hỏi về, không phải đứng dậy ký để được ra cửa. Mưa lướt qua mái, làm mùi sợi ẩm nặng thêm quanh những hàng ghế mượn.",
     "“Kỳ dịch vụ nên đi theo mùa bán, khi hàng cần tới trước phiên chợ ở bến giữa.” Cậu thợ kéo sợi tên Vối nói vậy.",
-    "“Những tháng ít hàng vẫn cần thuốc và chuyến khám.” Bà giữ kho lo phần ấy. Người đọc tách hai nhu cầu trên bảng, giữ tuyến thiết yếu đang có theo điều kiện của nó. Mũi Dền chưa nằm trong kỳ góp mới của nhóm dưới nền; muốn tính phương án chung phải có dữ liệu riêng và người có thẩm quyền ở từng đầu. Tiền các hộ vừa góp chỉ trả buổi này và gửi câu hỏi trở lại.",
+    "“Những tháng ít hàng vẫn cần thuốc và chuyến khám.” Người giữ kho lo phần ấy. Người đọc tách hai nhu cầu trên bảng, giữ tuyến thiết yếu đang có theo điều kiện của nó. Mũi Dền chưa nằm trong kỳ góp mới của nhóm dưới nền; muốn tính phương án chung phải có dữ liệu riêng và người có thẩm quyền ở từng đầu. Tiền các hộ vừa góp chỉ trả buổi này và gửi câu hỏi trở lại.",
     "“Nhà tôi không trả thêm, hợp đồng hàng riêng còn hai tháng.” Nhà làm dây nói vậy. Chủ nhà mang hợp đồng tới nhưng chỉ cho đọc phần lịch cần đối chiếu, giữ giá mua nguyên liệu kín. Bà Sồi ghi phạm vi được dùng, không chép hết vào bản công khai.",
     "Ý kiến không tham gia nằm cạnh tên nhóm đã cho phép hỏi tiếp, không bị đổi thành nhà ấy chống việc giữ đường. Khi trời ngớt, người chủ thu giấy về, ghé nhận phần sợi đặt trước như thường lệ. Không ai chặn món hàng để đòi một chữ ký.",
     "Cuộc đọc dừng một lúc vì bản sao ở cuối phòng thiếu mặt sau nói về chi phí khi hoãn gió.",
