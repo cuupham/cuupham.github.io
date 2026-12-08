@@ -399,7 +399,7 @@ for (const storedBest of ['10', 'Infinity']) {
     await otherTab.close();
 
     await page.locator('#start').press('Enter');
-    await page.clock.runFor(4_000);
+    await page.clock.runFor(6_100);
     await expect(page.locator('#start')).toHaveText('Chơi lại');
     const score = Number(await page.locator('#score').textContent());
     expect(score).toBeGreaterThan(0);
