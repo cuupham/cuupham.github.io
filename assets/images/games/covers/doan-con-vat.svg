@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <radialGradient id="sky" cx=".54" cy=".35" r=".68"><stop stop-color="#ffda91"/><stop offset=".33" stop-color="#b8bf76"/><stop offset=".66" stop-color="#698857"/><stop offset="1" stop-color="#203f40"/></radialGradient>
+    <linearGradient id="fur" x2=".77" y2="1"><stop stop-color="#ffb26a"/><stop offset=".63" stop-color="#d97246"/><stop offset="1" stop-color="#9e4f3e"/></linearGradient>
+    <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fff3c4"/><stop offset="1" stop-color="#e3ab79"/></linearGradient>
+    <linearGradient id="branch" x2="0" y2="1"><stop stop-color="#916d45"/><stop offset="1" stop-color="#463c3b"/></linearGradient>
+    <g id="leaf"><path d="M0 0q24-15 45 0Q25 19 0 0Z" fill="currentColor"/><path d="M4 0h34" stroke="#ead392" opacity=".3"/></g>
+    <pattern id="dust" width="47" height="37" patternUnits="userSpaceOnUse"><circle cx="11" cy="13" r="1.2" fill="#ffefb2" opacity=".28"/><circle cx="31" cy="27" r=".8" fill="#ffefb2" opacity=".19"/></pattern>
+  </defs>
+  <path d="M0 0h640v360H0z" fill="url(#sky)"/>
+  <circle cx="321" cy="126" r="125" fill="#ffdc99" opacity=".2"/>
+  <path d="M0 267q91-48 155-21t140-11q68-44 177 0t168 1v124H0z" fill="#547558"/>
+  <path d="M0 290q133-40 190 2t151-7q87-41 175-4t124 8v71H0z" fill="#36564e"/>
+  <path d="M60 0q30 69 10 142t19 159M549-25q-45 178 1 310M598-9q-7 103-23 148t-18 144" fill="none" stroke="#32574a" stroke-width="22" opacity=".6"/>
+  <path d="M83 3q38 57 88 95M533 53 455 109M58 70 5 41M108 129 27 101M553 156l84-39" fill="none" stroke="#4e7654" stroke-width="9" opacity=".65"/>
+  <path d="M0 0h640v360H0z" fill="url(#dust)"/>
+  <path d="M114 328q95-45 199-42t224 6l15 35q-107-18-215-9T76 357Z" fill="url(#branch)"/>
+  <path d="M134 328q116-33 212-28t155 7m-341 36q113-35 198-30" stroke="#dab575" stroke-width="3" opacity=".38" fill="none"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M361 265q43-42 93-13 57 31 37 66-16 24-48 9-50-25-85-13Z" fill="url(#fur)" stroke="#713f38" stroke-width="4"/>
+    <path d="M405 259q-5 29-18 54m42-58q-9 34-22 64m44-54q-12 37-24 62m44-44q-7 28-20 48m34-34q-3 15-12 29" fill="none" stroke="#753f3e" stroke-width="11" opacity=".63"/>
+    <path d="M253 232q17-66 87-54 66 12 59 90-5 39-116 44-25-6-30-30z" fill="url(#fur)" stroke="#713f38" stroke-width="4"/>
+    <path d="M284 225q31 20 62 4l13 58q-33 21-69 11z" fill="url(#cream)" opacity=".85"/>
+    <path d="M264 246q-5 53 19 55 20 5 26-22m60-29q16 47-3 52-22 5-33-14" fill="#63443f" stroke="#633d3b" stroke-width="4"/>
+    <path d="M227 149q-20-33-20-63 23-1 65 27 48-13 96 3 31-28 59-27 0 32-24 62 16 24 10 51-9 35-50 48-43 13-88-3-59-9-72-50-5-25 24-48z" fill="url(#fur)" stroke="#713f38" stroke-width="5"/>
+    <path d="M222 100q20 6 38 20l-27 17q-8-15-11-37m190 2q-3 20-14 37l-20-16q18-16 34-21" fill="url(#cream)" stroke="#bd694b" stroke-width="3"/>
+    <path d="M212 186q19-33 50-30 19 2 31 18l24 12 15-10q19-26 48-23 19 2 30 26 7 34-24 49-34 20-68 12-34 9-70-9-31-13-36-45z" fill="url(#cream)"/>
+    <path d="M239 177q27-18 49 6m89-7q-21-20-47 6" fill="none" stroke="#8c4d3e" stroke-width="12" opacity=".68"/>
+    <ellipse cx="268" cy="182" rx="10" ry="12" fill="#402e36"/><ellipse cx="354" cy="181" rx="10" ry="12" fill="#402e36"/>
+    <circle cx="271" cy="178" r="3.2" fill="#fff4d4"/><circle cx="357" cy="177" r="3.2" fill="#fff4d4"/>
+    <path d="M298 198q18-6 29 0-4 12-15 12t-14-12z" fill="#583641"/>
+    <path d="M312 209v5m0 0q-10 11-19 1m19-1q10 11 18 1" stroke="#633a39" stroke-width="2.4" fill="none"/>
+    <path d="M237 199l-18-3m20 9-22 4m168-12 20-4m-20 11 20 4" stroke="#b87b5b" stroke-width="1.6"/>
+  </g>
+  <g style="color:#789557"><use href="#leaf" transform="translate(2 143) rotate(-30) scale(2.7)"/><use href="#leaf" transform="translate(27 164) rotate(14) scale(2.2)"/><use href="#leaf" transform="translate(497 142) rotate(-39) scale(2.7)"/><use href="#leaf" transform="translate(527 152) rotate(1) scale(2.4)"/></g>
+  <g style="color:#668353"><use href="#leaf" transform="translate(10 329) rotate(-46) scale(2.6)"/><use href="#leaf" transform="translate(35 349) rotate(-14) scale(2.6)"/><use href="#leaf" transform="translate(620 340) rotate(-146) scale(2.5)"/><use href="#leaf" transform="translate(639 353) rotate(183) scale(2.4)"/></g>
+  <g fill="#ffe6a2"><circle cx="182" cy="151" r="3"/><circle cx="166" cy="194" r="2"/><circle cx="470" cy="140" r="3"/><path d="M477 194q3 10 12 12-9 2-12 12-2-10-12-12 10-2 12-12z"/></g>
+</svg>
