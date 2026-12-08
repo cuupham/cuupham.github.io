@@ -36,6 +36,7 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/articles.css">
+  <noscript><style>#article-loading { display: none; }</style></noscript>
   <script type="module" src="/src/pages/article.js?v=20261208-article-body-pilot"></script>
   <script>
     // If the module graph fails, the page script never runs: show the retry
@@ -66,6 +67,10 @@
   <main class="shell article-page" data-reveal>
     <a class="back-link quiet-link" href="/bai-viet/">← Bài viết</a>
     <p id="article-loading">Đang tải bài viết…</p>
+    <noscript>
+      <h1>Bật JavaScript để đọc bài viết</h1>
+      <p>Trang này cần JavaScript để tải nội dung. Nếu không muốn bật, bạn có thể quay lại danh sách bằng liên kết “← Bài viết” ở trên.</p>
+    </noscript>
     <article id="article-content" hidden>
       <header class="article-head">
         <h1 id="article-title"><span class="sr-only">Đang tải…</span></h1>
