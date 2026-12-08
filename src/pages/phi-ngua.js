@@ -19,6 +19,7 @@ const PIXELS_PER_METER = 10;
 const FENCE_HEIGHT = 42;
 const FENCE_WIDTH = 22;
 
+const actionSurface = document.querySelector('.phi-ngua-action-surface');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#track');
 const context = canvas.getContext('2d');
@@ -29,6 +30,8 @@ const gameSummary = document.querySelector('#game-summary');
 const status = document.querySelector('#round-status');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
+const speedUpButton = document.querySelector('#speed-up');
+const jumpButton = document.querySelector('#jump');
 const rhythm = document.querySelector('#rhythm');
 const scoreOutput = document.querySelector('#score');
 const distanceOutput = document.querySelector('#distance');
@@ -91,6 +94,16 @@ function isPlaying() {
   return playArea.dataset.phase === 'playing';
 }
 
+function setPhase(phase) {
+  playArea.dataset.phase = phase;
+  speedUpButton.disabled = jumpButton.disabled = !isPlaying();
+}
+
+function focusActionSurface() {
+  canvas.focus({ preventScroll: true });
+  actionSurface.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+}
+
 function addFence() {
   const previous = round.fences.at(-1);
   round.fences.push({
@@ -118,15 +131,16 @@ function startRound() {
   addFence();
   lastFrame = performance.now();
   pointer = null;
-  playArea.dataset.phase = 'playing';
+  setPhase('playing');
   overlay.hidden = true;
   status.textContent = 'Đang phi ngựa.';
-  canvas.focus({ preventScroll: true });
+  focusActionSurface();
   render();
   requestAnimationFrame(tick);
 }
 
 function speedUp() {
+  if (!isPlaying()) return;
   const beat = round.elapsed / BEAT_SECONDS;
   const cycle = Math.floor(beat);
   if (cycle === round.attemptedBeat) return;
@@ -141,7 +155,7 @@ function speedUp() {
 }
 
 function jump() {
-  if (round.elapsed - round.jumpAt >= JUMP_SECONDS) round.jumpAt = round.elapsed;
+  if (isPlaying() && round.elapsed - round.jumpAt >= JUMP_SECONDS) round.jumpAt = round.elapsed;
 }
 
 function jumpHeight() {
@@ -155,7 +169,7 @@ function score() {
 
 function finishRound() {
   saveBest();
-  playArea.dataset.phase = 'finished';
+  setPhase('finished');
   gameStatus.textContent = 'Hết ván!';
   gameSummary.textContent = `Bạn đã chạy ${Math.floor(round.distance)} m và ghi ${score()} điểm.`;
   status.textContent = `${gameStatus.textContent} ${gameSummary.textContent}`;
@@ -341,12 +355,20 @@ function updateOutput(output, value) {
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+speedUpButton.addEventListener('click', speedUp);
+jumpButton.addEventListener('click', jump);
 window.addEventListener('pagehide', saveBest);
+document.addEventListener('fullscreenchange', () => {
+  if (isPlaying()) focusActionSurface();
+});
 
 document.addEventListener('keydown', event => {
   if (!isPlaying() || event.altKey || event.ctrlKey || event.metaKey) return;
-  if (event.target !== canvas && event.target !== document.body) return;
   const key = event.key.toLowerCase();
+  const controlFocused = event.target === speedUpButton || event.target === jumpButton;
+  // Space still activates a focused native button; jump shortcuts also work there.
+  if (controlFocused && key === ' ') return;
+  if (!controlFocused && event.target !== canvas && event.target !== document.body) return;
   if (key !== ' ' && key !== 'arrowup' && key !== 'w') return;
 
   event.preventDefault();
