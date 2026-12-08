@@ -1,28 +1,157 @@
+.tim-so-khac-page { padding-block-start: .5rem; }
+
+.game.tim-so-khac-game {
+  --game-inline-limit: 46rem;
+  --game-cta-height: var(--touch);
+  --number-field: 28rem;
+  --number-gap: clamp(.375rem, 1.1vw, .875rem);
+}
+
+.tim-so-khac-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.game.tim-so-khac-game .game-heading { grid-area: name; justify-content: center; margin: 0; text-align: center; }
+
+.tim-so-khac-deck {
+  display: grid;
+  grid-template: "name" auto "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  width: min(100%, var(--number-field));
+  margin-inline: auto;
+  gap: var(--number-gap);
+  align-items: start;
+}
+
+.tim-so-khac-deck .play-area {
+  grid-area: board;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+
+.tim-so-khac-deck .tim-so-khac-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.tim-so-khac-hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.tim-so-khac-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.tim-so-khac-hud .stat-chip > span { letter-spacing: normal; }
+.tim-so-khac-hud output { font-size: clamp(1rem, 3vw, 1.5rem); font-variant-numeric: tabular-nums; }
 .tim-so-khac-hud [data-urgent] { color: var(--accent); }
+
+.tim-so-khac-side { grid-area: tools; min-width: 0; }
+.tim-so-khac-side #round-status {
+  margin: 0 0 var(--number-gap);
+  min-block-size: 2.5em;
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.tim-so-khac-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+}
+.tim-so-khac-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+.tim-so-khac-side .game-guide { padding: 0; margin: var(--number-gap) 0 0; border: 0; background: transparent; }
+.tim-so-khac-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.tim-so-khac-side .game-hint { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+
+.tim-so-khac-deck .game-overlay { grid-template-columns: minmax(0, min(100%, 24rem)); padding: .5rem; }
+.tim-so-khac-deck .overlay-panel { padding: .6875rem; gap: .375rem; }
+.tim-so-khac-deck .game-end-record { display: none; }
+.tim-so-khac-deck .game-end-links { gap: .25rem; }
+.tim-so-khac-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .tim-so-khac-page { --gutter: .75rem; }
+  .tim-so-khac-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .tim-so-khac-page { padding-block-start: 1.25rem; }
+  .game.tim-so-khac-game { --game-inline-limit: 58rem; --number-field: 30rem; --number-rail: 10rem; }
+  .tim-so-khac-deck {
+    grid-template: "name name name" auto "stats board tools" auto / var(--number-rail) minmax(0, 1fr) var(--number-rail);
+    width: min(100%, calc(var(--number-field) + 2 * (var(--number-rail) + var(--number-gap))));
+  }
+  .tim-so-khac-deck .tim-so-khac-hud { grid-template-columns: minmax(0, 1fr); }
+  .tim-so-khac-hud .stat-chip { padding-block: .6875rem; }
+  .tim-so-khac-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .tim-so-khac-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .tim-so-khac-page { --gutter: .75rem; padding-block-start: .5rem; }
+  .game.tim-so-khac-game {
+    --number-field: min(26rem, max(16rem, calc(100svh - 5.5rem)));
+    --number-rail: clamp(7rem, 22vw, 9rem);
+    --game-cta-width: 8rem;
+  }
+  .tim-so-khac-deck {
+    grid-template: "name board tools" auto "stats board tools" 1fr / var(--number-rail) minmax(0, 1fr) var(--number-rail);
+  }
+  .tim-so-khac-game .game-heading h1 { font-size: 1rem; line-height: 1.25; }
+  .tim-so-khac-hud .stat-chip { padding-block: .5rem; }
+  .tim-so-khac-hud output { font-size: 1.125rem; }
+  .tim-so-khac-side #round-status { min-block-size: 3.75em; }
+  .tim-so-khac-side .game-toolbar { gap: .25rem; }
+  .tim-so-khac-side .game-hint { font-size: .8125rem; }
+}
+
+.game.tim-so-khac-game:fullscreen { padding-block: .5rem; }
 
 .tim-so-khac-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: clamp(.25rem, 1.2vw, .5rem);
-  padding: clamp(.375rem, 1.5vw, .75rem);
+  grid-template: repeat(5, minmax(var(--touch), 1fr)) / repeat(5, minmax(var(--touch), 1fr));
+  aspect-ratio: 1;
+  gap: clamp(.25rem, 1vw, .5rem);
+  padding: clamp(.375rem, 1.25vw, .75rem);
   background: var(--arcade);
 }
 
 .tim-so-khac-grid button {
-  min-height: 44px;
-  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  min-height: var(--touch);
   padding: 0;
   border: 1px solid var(--arcade-grid);
   border-radius: var(--control-radius);
   background: var(--arcade-grid);
   color: var(--cover-letter-color);
-  font: 700 clamp(.875rem, 3.6vw, 1.5rem) / 1 ui-monospace, monospace;
+  font: 750 clamp(1rem, 3.6vw, 1.875rem) / 1 ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
   cursor: pointer;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .tim-so-khac-grid button { font-size: 1.125rem; }
 }
 
 @media (hover: hover) {
   .tim-so-khac-grid button:hover { border-color: var(--arcade-head); }
+}
+
+.tim-so-khac-grid button:active { border-color: var(--arcade-head); }
+
+.tim-so-khac-grid button:focus-visible {
+  outline: 2px solid var(--cover-letter-color);
+  outline-offset: -4px;
 }
 
 .tim-so-khac-grid button[data-wrong] {

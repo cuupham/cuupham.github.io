@@ -44,6 +44,9 @@ const clues = {
 };
 
 const playArea = document.querySelector('#play-area');
+const deck = playArea.closest('.tron-tim-deck');
+const game = playArea.closest('.tron-tim-game');
+const header = document.querySelector('.site-header');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const start = document.querySelector('#start');
@@ -115,6 +118,15 @@ function updateTimer() {
   if (remaining === 0) resolveRound();
 }
 
+function keepDeckInView() {
+  const inFullscreen = document.fullscreenElement === game;
+  const top = inFullscreen ? 0 : header.getBoundingClientRect().bottom;
+  const bounds = deck.getBoundingClientRect();
+  if (bounds.top >= top && bounds.bottom <= window.innerHeight) return;
+  const scroll = inFullscreen ? game : window;
+  scroll.scrollBy({ top: bounds.top - top - 8, behavior: 'instant' });
+}
+
 function beginRound() {
   hidingSpot = spots[Math.floor(Math.random() * spots.length)];
   const hints = clues[hidingSpot.dataset.spot];
@@ -129,6 +141,8 @@ function beginRound() {
   summary.textContent = '';
   updateHud();
   timeOutput.value = `${ROUND_SECONDS} giây`;
+  // The board may have been scrolled away while the previous verdict was shown.
+  keepDeckInView();
   deadline = performance.now() + ROUND_SECONDS * 1000;
   timer = window.setInterval(updateTimer, 100);
 }
@@ -153,9 +167,10 @@ function finishGame() {
   playArea.dataset.phase = 'finished';
   actions.hidden = true;
   status.textContent = 'Kết thúc ván chơi';
-  summary.textContent = `Tổng điểm ${score}, đoán đúng ${correct}/${TOTAL_ROUNDS} vòng, kỷ lục ${best} điểm.`;
+  summary.textContent = `Tổng điểm ${score} · Đoán đúng ${correct}/${TOTAL_ROUNDS} vòng.`;
   start.textContent = 'Chơi lại';
   start.hidden = false;
+  keepDeckInView();
   start.focus({ preventScroll: true });
 }
 
@@ -193,6 +208,13 @@ function resolveRound(selectedSpot) {
     beginRound();
   }, FEEDBACK_DURATION);
 }
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const isFullscreen = document.fullscreenElement === game;
+  if (isFullscreen || wasFullscreen) keepDeckInView();
+  wasFullscreen = isFullscreen;
+});
 
 start.addEventListener('click', beginGame);
 spots.forEach(button => {

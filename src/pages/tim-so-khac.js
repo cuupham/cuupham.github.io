@@ -13,6 +13,9 @@ const POINTS_PER_ROUND = 10;
 const DISTINCT_DIGITS = ['18', '27', '34', '49', '59'];
 const SIMILAR_DIGITS = ['17', '25', '38', '56', '68', '89'];
 
+const game = document.querySelector('.tim-so-khac-game');
+const deck = game.querySelector('.tim-so-khac-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const grid = document.querySelector('#number-grid');
 const overlay = document.querySelector('#game-overlay');
@@ -124,7 +127,20 @@ function renderTimer(remaining) {
   timerOutput.toggleAttribute('data-urgent', seconds <= 5);
 }
 
-function beginRound() {
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
+function beginRound(message) {
   roundNumber++;
   const [common, different] = numberPair(roundNumber);
   oddIndex = randomIndex(cells.length);
@@ -134,6 +150,8 @@ function beginRound() {
     cell.textContent = index === oddIndex ? different : common;
   }
   roundOutput.value = `${roundNumber}/${ROUND_COUNT}`;
+  status.textContent = message ?? 'Hãy tìm ô có số khác.';
+  showPlayDeck();
   deadline = performance.now() + ROUND_MS;
   renderTimer(ROUND_MS);
 }
@@ -150,7 +168,6 @@ function startGame() {
   overlay.hidden = true;
   grid.inert = false;
   beginRound();
-  status.textContent = 'Đang chơi. Hãy tìm ô có số khác ở vòng 1.';
   focusCell(0);
   timer = window.setInterval(tick, 100);
 }
@@ -163,11 +180,12 @@ function finishGame() {
   saveBest(score);
   gameStatus.textContent = 'Hoàn thành 10 vòng!';
   summary.textContent = `Tổng điểm: ${score}. Số vòng đúng: ${correctCount}/${ROUND_COUNT}. Kỷ lục: ${best} điểm.`;
-  status.textContent = `${gameStatus.textContent} ${summary.textContent}`;
+  status.textContent = `Hoàn thành! ${score} điểm.`;
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
   restartButton.focus({ preventScroll: true });
+  showPlayDeck();
 }
 
 function advanceRound(message, delay) {
@@ -176,8 +194,7 @@ function advanceRound(message, delay) {
     return;
   }
   beep(540, 760, .12, delay);
-  beginRound();
-  status.textContent = `${message} Vòng ${roundNumber}/${ROUND_COUNT}.`;
+  beginRound(message);
 }
 
 function timeOut(message = 'Hết giờ.', delay = 0) {
@@ -257,3 +274,6 @@ grid.addEventListener('keydown', event => {
 
 startButton.addEventListener('click', startGame);
 restartButton.addEventListener('click', startGame);
+document.addEventListener('fullscreenchange', () => {
+  if (playArea.dataset.phase !== 'ready') requestAnimationFrame(showPlayDeck);
+});

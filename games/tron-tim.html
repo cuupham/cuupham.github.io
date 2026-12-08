@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/tron-tim.css">
-  <script type="module" src="/src/pages/tron-tim.js"></script>
+  <link rel="stylesheet" href="/assets/styles/tron-tim.css?v=f56c57878c8a">
+  <script type="module" src="/src/pages/tron-tim.js?v=f43ccc9fd32f"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,63 +61,68 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page tron-tim-page" data-reveal>
     <section class="game tron-tim-game" aria-labelledby="game-title" data-game-id="tron-tim" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh xep-bong xep-chu xoay-hinh">
-      <nav class="game-breadcrumb" aria-label="Đường dẫn">
-        <ol>
-          <li><a href="/">Trang chủ</a></li>
-          <li><a href="/games/">Trò chơi</a></li>
-          <li>Trí tuệ</li>
-          <li aria-current="page">Trốn tìm</li>
-        </ol>
-      </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Trốn tìm</h1>
+      <div class="tron-tim-identity">
+        <nav class="game-breadcrumb" aria-label="Đường dẫn">
+          <ol>
+            <li><a href="/">Trang chủ</a></li>
+            <li><a href="/games/">Trò chơi</a></li>
+            <li>Trí tuệ</li>
+            <li aria-current="page">Trốn tìm</li>
+          </ol>
+        </nav>
+        <div class="game-heading">
+          <h1 id="game-title">Trốn tìm</h1>
+        </div>
+        <div class="game-meta">
+          <span>Trí tuệ</span>
+          <span data-game-record></span>
+          <span data-game-played hidden>Đã chơi</span>
+        </div>
       </div>
-      <div class="game-meta">
-        <span>Trí tuệ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div role="group" class="hud tron-tim-hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Vòng</span><output id="round" aria-live="off">1/10</output></p>
-        <p class="stat-chip"><span>Thời gian còn lại</span><output id="time" aria-live="off">15 giây</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">—</output></p>
-      </div>
-      <div class="play-area tron-tim-area" id="play-area" data-phase="ready">
-        <div class="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <div class="tron-tim-status" role="status" aria-atomic="true">
-              <p id="game-status">Sẵn sàng đi tìm?</p>
-              <p class="overlay-sub" id="game-summary">Tìm bạn qua 10 vòng.</p>
+      <div class="tron-tim-deck">
+        <div role="group" class="hud tron-tim-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Vòng</span><output id="round" aria-live="off">1/10</output></p>
+          <p class="stat-chip"><span>Thời gian</span><output id="time" role="timer" aria-live="off">15 giây</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">—</output></p>
+        </div>
+        <div class="play-area tron-tim-area" id="play-area" data-phase="ready">
+          <div class="game-overlay" data-game-overlay data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <div class="tron-tim-status" role="status" aria-atomic="true">
+                <p id="game-status">Sẵn sàng đi tìm?</p>
+                <p class="overlay-sub" id="game-summary">Đọc manh mối, chọn chỗ trốn trong 15 giây.</p>
+              </div>
+              <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
-            <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
-            </div>
+          </div>
+          <div class="game-actions tron-tim-actions" id="game-actions" role="group" aria-label="Chọn chỗ trốn" aria-describedby="game-status game-hint" hidden>
+            <button class="button" type="button" data-spot="wardrobe" aria-keyshortcuts="1"><span class="tron-tim-key" aria-hidden="true">1</span><span>Tủ quần áo</span></button>
+            <button class="button" type="button" data-spot="bed" aria-keyshortcuts="2"><span class="tron-tim-key" aria-hidden="true">2</span><span>Gầm giường</span></button>
+            <button class="button" type="button" data-spot="curtain" aria-keyshortcuts="3"><span class="tron-tim-key" aria-hidden="true">3</span><span>Sau rèm</span></button>
+            <button class="button" type="button" data-spot="kitchen" aria-keyshortcuts="4"><span class="tron-tim-key" aria-hidden="true">4</span><span>Trong bếp</span></button>
+            <button class="button" type="button" data-spot="door" aria-keyshortcuts="5"><span class="tron-tim-key" aria-hidden="true">5</span><span>Sau cửa</span></button>
+            <button class="button" type="button" data-spot="table" aria-keyshortcuts="6"><span class="tron-tim-key" aria-hidden="true">6</span><span>Dưới gầm bàn</span></button>
           </div>
         </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm phím 1–6 để chọn.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào chỗ trốn.</span>
-        <span class="game-hint-detail">Mỗi vòng có 15 giây để đọc gợi ý và tìm bạn đang trốn. Đoán đúng được 10 điểm.</span>
-      </p>
-      <div class="game-actions tron-tim-actions" id="game-actions" role="group" aria-label="Chọn chỗ trốn" aria-describedby="game-hint" hidden>
-        <button class="button" type="button" data-spot="wardrobe" aria-keyshortcuts="1"><span aria-hidden="true">1.</span> <span>Tủ quần áo</span></button>
-        <button class="button" type="button" data-spot="bed" aria-keyshortcuts="2"><span aria-hidden="true">2.</span> <span>Gầm giường</span></button>
-        <button class="button" type="button" data-spot="curtain" aria-keyshortcuts="3"><span aria-hidden="true">3.</span> <span>Sau rèm</span></button>
-        <button class="button" type="button" data-spot="kitchen" aria-keyshortcuts="4"><span aria-hidden="true">4.</span> <span>Trong bếp</span></button>
-        <button class="button" type="button" data-spot="door" aria-keyshortcuts="5"><span aria-hidden="true">5.</span> <span>Sau cửa</span></button>
-        <button class="button" type="button" data-spot="table" aria-keyshortcuts="6"><span aria-hidden="true">6.</span> <span>Dưới gầm bàn</span></button>
+      <div class="tron-tim-rail">
+        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        </div>
+        <p class="game-hint" id="game-hint">
+          <span class="game-control-line">Chạm, nhấp hoặc bấm <strong>1–6</strong> để chọn.</span>
+          <span class="game-hint-detail">10 vòng · 15 giây/vòng · Đúng +10 điểm.</span>
+        </p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
