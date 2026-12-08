@@ -1,118 +1,224 @@
-.xep-domino-game {
-  width: min(100%, 42rem);
-  min-width: 0;
+.xep-domino-page { padding-block-start: .5rem; }
+
+.game.xep-domino-game {
+  --game-inline-limit: 76rem;
+  --domino-gap: .375rem;
+  --domino-half-size: 1.3125rem;
+  --domino-rack-key: 3rem;
+  --domino-hand-cols: 5;
+  --domino-hand-rows: 2;
+  --domino-hand-height: calc(var(--domino-hand-rows) * var(--domino-rack-key) + (var(--domino-hand-rows) - 1) * var(--domino-gap));
+  --game-cta-height: var(--touch);
+  --game-cta-width: var(--touch);
 }
 
-.xep-domino-game .hud output { font-variant-numeric: tabular-nums; }
+.xep-domino-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
 
-.xep-domino-board {
+.game .xep-domino-board {
+  grid-template: "name tools" auto "stats stats" auto "table table" auto "actions actions" auto "rack rack" auto "guide guide" auto
+    / minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--domino-gap);
+  overflow: visible;
+  outline-offset: 2px;
+}
+
+.game.xep-domino-game .game-heading {
+  grid-area: name;
+  align-self: center;
+  margin: 0;
+}
+
+.xep-domino-game .game-heading h1 { font-size: clamp(1.125rem, 4vw, 2rem); }
+
+.xep-domino-board .game-toolbar {
+  grid-area: tools;
+  display: grid;
+  grid-template-columns: minmax(var(--touch), 1fr) minmax(var(--touch), 1fr) var(--touch);
+  gap: var(--domino-gap);
+  margin: 0;
+}
+
+.xep-domino-board .game-toolbar > :is(a,button) {
+  margin: 0;
+  min-height: var(--touch);
+  padding-inline: .375rem;
+  font-size: .75rem;
+}
+
+.xep-domino-board:not([data-phase="playing"]) .game-toolbar { grid-template-columns: minmax(var(--touch), 1fr) var(--touch); }
+.xep-domino-board[data-phase="ended"] .game-toolbar { grid-template-columns: var(--touch); justify-self: end; }
+.xep-domino-board:not([data-phase="playing"]) [data-game-restart],
+.xep-domino-board[data-phase="ended"] .game-toolbar-library { display: none; }
+
+.xep-domino-board .hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  padding: 0;
+  margin: 0;
+  border-radius: var(--control-radius);
+}
+
+.xep-domino-board .hud .stat-chip {
+  grid-column: auto;
   grid-template-columns: minmax(0, 1fr);
-  min-height: 15rem;
+  align-content: center;
+  min-height: 0;
+  gap: .125rem;
+  padding: .25rem .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.xep-domino-board .hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.xep-domino-board .hud .stat-chip > span { font-size: .625rem; line-height: 1.15; letter-spacing: 0; }
+.xep-domino-board .hud output { color: var(--ink); font-size: 1rem; font-weight: 750; line-height: 1.2; font-variant-numeric: tabular-nums; }
+
+.xep-domino-table {
+  grid-area: table;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: var(--domino-gap);
+  padding: var(--domino-gap);
+  min-height: 7.75rem;
   border: 1px solid #417766;
+  border-radius: var(--control-radius);
   background: radial-gradient(ellipse at top, #225f50, #10372f);
   color: #f3f9ee;
 }
 
-.xep-domino-table {
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  align-items: center;
-  gap: .75rem;
-  padding: clamp(.625rem, 3vw, 1rem);
-}
-
-.xep-domino-counts,
-.xep-domino-ends {
+.xep-domino-counts {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: .375rem .75rem;
-  font-size: var(--font-sm);
+  gap: .25rem;
+  padding-inline: .125rem;
+  font-size: .75rem;
+  line-height: 1.3;
 }
 
 .xep-domino-track {
   display: flex;
   align-items: center;
+  min-width: 0;
   min-height: 4.5rem;
   overflow-x: auto;
   overscroll-behavior-inline: contain;
   scrollbar-color: #80ac9e #10372f;
+  scrollbar-width: thin;
   border: 1px solid #609182;
   border-radius: var(--control-radius);
   background: #092b25;
 }
 
-.xep-domino-empty { margin: auto; padding: .5rem; text-align: center; }
-.xep-domino-chain { display: flex; gap: 2px; margin: auto; padding: .5rem; list-style: none; }
+.xep-domino-empty { margin: auto; padding: .375rem; font-size: .875rem; text-align: center; }
+.xep-domino-chain { display: flex; flex: 0 0 auto; gap: 2px; margin: auto; padding: .375rem; list-style: none; }
+.xep-domino-chain:empty { display: none; }
 .xep-domino-chain > li { display: flex; }
 
+.xep-domino-ends {
+  grid-area: actions;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+  gap: var(--domino-gap);
+}
+
 .xep-domino-ends .button {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  width: 100%;
   min-height: var(--touch);
-  padding: .375rem .625rem;
+  padding: .125rem .25rem;
   border: 1px solid #7da89b;
+  border-radius: var(--control-radius);
   background: #123c33;
   color: #f3f9ee;
+  font-size: .8125rem;
+  line-height: 1.12;
 }
 
-.xep-domino-ends .button.is-match {
-  border-color: #ffce82;
-  color: #ffdfac;
-}
+.xep-domino-pips { font-size: 1rem; font-variant-numeric: tabular-nums; }
+.xep-domino-pips::after { content: " ✓" / ""; visibility: hidden; }
+.xep-domino-ends .button.is-match { border-color: #ffce82; color: #ffdfac; }
+.xep-domino-ends .button.is-match .xep-domino-pips::after { visibility: visible; }
+.xep-domino-ends .button:enabled:hover { background: #3b6e5e; }
+.xep-domino-ends .button[aria-pressed="true"] { box-shadow: inset 0 0 0 1px #f3f9ee; }
+.xep-domino-ends .button:disabled { opacity: .72; }
+.xep-domino-board :is(.xep-domino-track, .xep-domino-ends button):focus-visible { outline: 2px solid #ffce82; outline-offset: -3px; }
 
-.xep-domino-ends .button:enabled:hover,
-.xep-domino-ends .button[aria-pressed="true"] {
-  background: #3b6e5e;
-}
-
-.xep-domino-board :focus-visible { outline: 2px solid #ffce82; outline-offset: 2px; }
-
-.xep-domino-game .xep-domino-feedback {
-  color: var(--ink);
-  font-size: var(--font-sm);
-}
-
-.xep-domino-hand-title {
-  margin-block: var(--space-2) var(--space-1);
-  font-size: var(--font-sm);
-}
-
-.xep-domino-hand { display: flex; flex-wrap: wrap; gap: .375rem; }
-.xep-domino-hand:empty,
-.xep-domino-hand-title:has(+ .xep-domino-hand:empty) { display: none; }
-
-.xep-domino-hand-tile {
+.xep-domino-rack {
+  position: relative;
+  grid-area: rack;
   display: grid;
-  justify-items: center;
+  gap: var(--domino-gap);
+  min-width: 0;
+}
+
+.xep-domino-board .xep-domino-feedback {
+  min-height: 2.7em;
+  margin: 0;
+  padding: .125rem .25rem;
+  color: var(--ink);
+  font-size: .8125rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.xep-domino-hand-frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: .25rem;
-  min-width: var(--touch);
-  padding: .25rem;
+  padding: var(--domino-gap);
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
   background: var(--surface);
+}
+
+.xep-domino-hand-title { align-self: center; margin: 0; padding-inline: .125rem; font-size: .75rem; }
+
+.xep-domino-hand {
+  display: grid;
+  grid-template-columns: repeat(var(--domino-hand-cols), minmax(var(--touch), 1fr));
+  grid-auto-rows: var(--domino-rack-key);
+  align-content: start;
+  gap: var(--domino-gap);
+  min-width: 0;
+  min-height: var(--domino-hand-height);
+  max-height: var(--domino-hand-height);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.xep-domino-hand-tile {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: .125rem;
+  min-width: var(--touch);
+  min-height: var(--touch);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--paper);
   color: var(--ink);
   cursor: pointer;
 }
 
-.xep-domino-hand-tile:enabled:hover,
-.xep-domino-hand-tile[aria-pressed="true"] {
-  border-color: var(--accent);
-}
+.xep-domino-hand-tile:enabled:hover { border-color: var(--accent); }
+.xep-domino-hand-tile[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--accent); }
+.xep-domino-hand-tile:focus-visible { outline: 2px solid var(--focus); outline-offset: -4px; }
 
-.xep-domino-hand-tile[aria-pressed="true"] {
-  box-shadow: inset 0 0 0 1px var(--accent);
-  background: var(--paper);
-}
-
-.xep-domino-shortcut {
-  min-height: var(--font-xs);
-  font-size: var(--font-sm);
-  font-weight: 700;
-  line-height: var(--font-xs);
-}
+.xep-domino-shortcut { min-height: .75rem; font-size: .6875rem; font-weight: 750; line-height: .75rem; }
+.xep-domino-hand-tile[aria-pressed="true"] .xep-domino-shortcut::before { content: "✓ " / ""; }
 
 .xep-domino-tile {
   display: grid;
-  grid-template-columns: repeat(2, 1.75rem);
+  grid-template-columns: repeat(2, var(--domino-half-size));
   border: 1px solid #cbbf9e;
   border-radius: .375rem;
   background: #fff6df;
@@ -125,16 +231,120 @@
   grid-template: repeat(3, 1fr) / repeat(3, 1fr);
   align-items: center;
   justify-items: center;
-  width: 1.75rem;
-  height: 1.75rem;
-  padding: .1875rem;
+  width: var(--domino-half-size);
+  height: var(--domino-half-size);
+  padding: .125rem;
 }
 
+.xep-domino-track .xep-domino-tile { --domino-half-size: clamp(1.4375rem, 4vw, 2rem); }
 .xep-domino-half + .xep-domino-half { border-inline-start: 1px solid #b3a785; }
 .xep-domino-half i { width: .25rem; aspect-ratio: 1; border-radius: 50%; background: currentColor; }
 
-.xep-domino-game button { touch-action: manipulation; }
-.xep-domino-game button:disabled { opacity: .58; cursor: default; }
+.xep-domino-board button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.xep-domino-board button:disabled { cursor: default; }
+
+.xep-domino-rack .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 34rem));
+  padding: 0;
+  border-radius: var(--control-radius);
+  background: var(--surface);
+}
+
+.xep-domino-rack .overlay-panel {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: .25rem;
+  width: 100%;
+  padding: .25rem;
+  border-radius: var(--control-radius);
+}
+
+.xep-domino-rack .overlay-panel p { grid-column: 1 / -1; line-height: 1.2; }
+.xep-domino-rack #game-status { font-size: 1rem; line-height: 1.4; }
+.xep-domino-rack #game-summary { font-size: .8125rem; line-height: 1.4; }
+.xep-domino-rack .overlay-panel [data-game-cta] { min-height: var(--touch); padding: .125rem .375rem; }
+.xep-domino-rack [data-game-opening] #start { width: min(100%, 11rem); }
+.xep-domino-rack [data-game-end] .overlay-panel { gap: .25rem; }
+.xep-domino-rack [data-game-end] #restart { width: 100%; font-size: .875rem; }
+.xep-domino-rack .game-end-record { display: none; }
+.xep-domino-rack .game-end-links:not([hidden]) { display: contents; }
+.xep-domino-rack .game-end-links a { order: 2; width: 100%; min-height: var(--touch); padding: .125rem .25rem; font-size: .75rem; }
+
+.xep-domino-guide { grid-area: guide; }
+.xep-domino-guide summary {
+  min-height: var(--touch);
+  padding: .625rem .5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  font-size: .75rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.xep-domino-guide summary span { margin-inline-start: .25rem; color: var(--muted); }
+.xep-domino-guide .game-guide { padding: .5rem; margin: .25rem 0 0; }
+.xep-domino-guide .game-hint { margin: 0; font-size: .8125rem; }
+.xep-domino-guide .game-guide h2 { display: none; }
+
+@media (max-width: 40rem) {
+  .xep-domino-page { --gutter: .5rem; }
+}
+
+@media (max-width: 22rem) {
+  .xep-domino-game .game-heading h1 { font-size: 1.0625rem; }
+  .xep-domino-board .game-toolbar > :is(a, button) { padding-inline: .25rem; font-size: .6875rem; }
+}
+
+@media (min-width: 37rem) {
+  .game.xep-domino-game { --domino-hand-cols: 7; --domino-hand-rows: 1; }
+  .xep-domino-hand-frame { grid-template-columns: auto minmax(0, 1fr); align-items: center; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .xep-domino-page { --gutter: .5rem; }
+  .game.xep-domino-game { --domino-gap: .25rem; --domino-rack-key: 2.75rem; }
+  .game .xep-domino-board {
+    grid-template: "name stats tools" auto "table table actions" auto "rack rack rack" auto "guide guide guide" auto
+      / minmax(5.75rem, 1fr) minmax(13.75rem, 2.3fr) minmax(10rem, 1.65fr);
+  }
+  .xep-domino-game .game-heading h1 { font-size: 1.0625rem; }
+  .xep-domino-board .hud { align-self: center; }
+  .xep-domino-board .hud .stat-chip { padding-block: .125rem; }
+  .xep-domino-board .game-toolbar > :is(a,button) { padding-inline: .125rem; font-size: .6875rem; }
+  .xep-domino-table { min-height: calc(2 * var(--touch) + var(--domino-gap)); }
+  .xep-domino-track { min-height: 3.5rem; }
+  .xep-domino-hand-frame { padding-block: .125rem; }
+  .xep-domino-rack .game-overlay { grid-template-columns: minmax(0, min(100%, 38rem)); }
+  .game.xep-domino-game .xep-domino-rack .overlay-panel {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .xep-domino-rack .overlay-panel #game-status { grid-column: 1; font-size: .9375rem; }
+  .xep-domino-rack .overlay-panel #game-summary { grid-column: 2 / -1; }
+  .xep-domino-rack .overlay-panel #start { grid-column: 1 / -1; }
+}
+
+@media (min-width: 56rem) and (min-height: 31.01rem) {
+  .xep-domino-page { padding-block-start: 1.25rem; }
+  .game.xep-domino-game { --domino-gap: .625rem; --domino-rack-key: 3.75rem; --domino-half-size: 1.5625rem; }
+  .game .xep-domino-board {
+    grid-template: "name name name" auto "stats table actions" auto "tools rack actions" auto "guide guide guide" auto
+      / minmax(10rem, .9fr) minmax(0, 3fr) minmax(10rem, .9fr);
+  }
+  .game.xep-domino-game .game-heading { justify-content: center; }
+  .xep-domino-board .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); align-self: stretch; }
+  .xep-domino-board .hud .stat-chip { padding-block: .625rem; border: 0; }
+  .xep-domino-board .hud .stat-chip:nth-child(even) { border-inline-start: 1px solid var(--line); }
+  .xep-domino-board .hud .stat-chip:nth-child(n+3) { border-block-start: 1px solid var(--line); }
+  .xep-domino-board .hud .stat-chip > span { font-size: .75rem; }
+  .xep-domino-table { min-height: 11rem; }
+  .xep-domino-track { min-height: 7rem; }
+  .xep-domino-ends .button { min-height: 3.375rem; }
+  .xep-domino-rack .game-overlay { grid-template-columns: minmax(0, min(100%, 34rem)); }
+  .xep-domino-guide { width: 100%; max-width: 38rem; justify-self: center; }
+}
+
+.game.xep-domino-game:fullscreen { padding-block: .5rem; }
 
 .game-thumb:has(.xep-domino-cover) {
   background: radial-gradient(ellipse at 50% 45%, #296d59, #10342d 80%);

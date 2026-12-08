@@ -16,6 +16,8 @@ const PIP_POSITIONS = [
 ];
 
 const board = document.querySelector('#board');
+const game = board.closest('.game');
+const siteHeader = document.querySelector('.site-header');
 const track = document.querySelector('#track');
 const chain = document.querySelector('#chain');
 const emptyChain = document.querySelector('#empty-chain');
@@ -38,6 +40,34 @@ const ends = {
   left: document.querySelector('#left-end'),
   right: document.querySelector('#right-end'),
 };
+const endLabels = { left: 'Đầu trái', right: 'Đầu phải' };
+
+function inPlayControls(element) {
+  return element === board || (board.contains(element) &&
+    Boolean(element.closest('.xep-domino-table, .xep-domino-ends, .xep-domino-hand')));
+}
+
+function fitBoard() {
+  const rect = board.getBoundingClientRect();
+  if (document.fullscreenElement === game) {
+    if (rect.height + 8 <= innerHeight && (rect.top < 0 || rect.bottom > innerHeight)) game.scrollTop = 0;
+    return;
+  }
+  const headerBottom = Math.max(0, siteHeader.getBoundingClientRect().bottom);
+  if (rect.height > innerHeight - headerBottom) return;
+  if (rect.top < headerBottom || rect.bottom > innerHeight) {
+    window.scrollBy({ top: rect.top - headerBottom - 4, behavior: 'instant' });
+  }
+}
+
+function revealHandTile(button) {
+  if (!button) return;
+  const rack = hand.getBoundingClientRect();
+  const tile = button.getBoundingClientRect();
+  if (tile.top < rack.top) hand.scrollTop += tile.top - rack.top;
+  if (tile.bottom > rack.bottom) hand.scrollTop += tile.bottom - rack.bottom;
+}
+
 
 let best = loadBest();
 let score = 0;
@@ -174,11 +204,13 @@ function updateDisplay() {
 
   for (const [end, button] of Object.entries(ends)) {
     const value = targetPips(end);
-    const label = value === undefined ? '' : ` · ${value}`;
-    button.textContent = end === 'left' ? `← Đầu trái${label}` : `Đầu phải${label} →`;
+    const matches = active && Boolean(selectedTile) && fits(selectedTile, end);
+    button.querySelector('.xep-domino-pips').textContent = value ?? '—';
+    const pipLabel = value === undefined ? 'chưa có quân' : `${value} chấm`;
+    button.setAttribute('aria-label', `${endLabels[end]}, ${pipLabel}${matches ? ', khớp quân đã chọn' : ''}`);
     button.disabled = !active;
     button.setAttribute('aria-pressed', String(end === selectedEnd));
-    button.classList.toggle('is-match', active && Boolean(selectedTile) && fits(selectedTile, end));
+    button.classList.toggle('is-match', matches);
   }
   [...hand.children].forEach((button, index) => {
     button.disabled = !active;
@@ -206,6 +238,7 @@ function selectTile(tile) {
   if (!playerIsActive() || !tile) return;
   selectedTile = tile;
   updateDisplay();
+  revealHandTile(hand.children[player.indexOf(tile)]);
   feedback.textContent = `Đã chọn quân ${tile.join('–')}. Chọn đầu hàng hoặc nhấn Enter nếu đã chọn đầu.`;
 }
 
@@ -244,6 +277,7 @@ function placeTile(tiles, tile, end) {
   emptyChain.hidden = true;
   showEnd(end);
 
+  const focusResult = inPlayControls(document.activeElement);
   tiles.splice(tiles.indexOf(tile), 1);
   consecutivePasses = 0;
   selectedTile = selectedEnd = undefined;
@@ -251,7 +285,7 @@ function placeTile(tiles, tile, end) {
 
   const message = `${tiles === player ? 'Bạn' : 'Máy'} đã đặt quân ${face.join('–')}.`;
   if (tiles.length === 0) {
-    finishRound(tiles === player ? 100 : 0, tiles === player ? 'Bạn đã đánh hết quân.' : 'Máy đã đánh hết quân.');
+    finishRound(tiles === player ? 100 : 0, tiles === player ? 'Bạn đã đánh hết quân.' : 'Máy đã đánh hết quân.', false, focusResult);
   } else if (tiles === player) {
     beep(460, 690);
     beginComputerTurn(message);
@@ -262,12 +296,15 @@ function placeTile(tiles, tile, end) {
 
 function drawTile() {
   if (drawButton.disabled) return;
+  const focused = document.activeElement;
+  const restoreHandFocus = hand.contains(focused);
   const tile = stock.pop();
   player.push(tile);
   selectedTile = selectedEnd = undefined;
   renderHand();
   beginPlayerTurn(`Bạn rút được quân ${tile.join('–')}.`);
-  if (drawButton.disabled) {
+  revealHandTile(hand.lastElementChild);
+  if (restoreHandFocus || (focused === drawButton && drawButton.disabled)) {
     const nextControl = passButton.disabled ? hand.lastElementChild : passButton;
     nextControl.focus({ preventScroll: true });
   }
@@ -315,7 +352,7 @@ function playComputer() {
   }
 }
 
-function finishRound(points, message, tied = false) {
+function finishRound(points, message, tied = false, focusResult = inPlayControls(document.activeElement)) {
   if (points) {
     score += points;
     wins += 1;
@@ -329,7 +366,7 @@ function finishRound(points, message, tied = false) {
   overlay.hidden = false;
   restartButton.hidden = false;
   updateDisplay();
-  restartButton.focus({ preventScroll: true });
+  if (focusResult) restartButton.focus({ preventScroll: true });
 }
 
 function startRound() {
@@ -348,6 +385,8 @@ function startRound() {
   board.dataset.phase = 'playing';
   renderHand();
   beginPlayerTurn('Ván mới.');
+  hand.scrollTop = 0;
+  fitBoard();
   board.focus({ preventScroll: true });
 }
 
@@ -364,8 +403,12 @@ for (const [end, button] of Object.entries(ends)) {
   });
 }
 
+document.addEventListener('fullscreenchange', () => {
+  if (board.contains(document.activeElement)) requestAnimationFrame(fitBoard);
+});
+
 document.addEventListener('keydown', event => {
-  if (!playerIsActive() || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
+  if (!playerIsActive() || !inPlayControls(event.target) || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
   const key = event.key.toLowerCase();
   if (/^[1-7]$/.test(key)) {
     selectTile(player[Number(key) - 1]);
