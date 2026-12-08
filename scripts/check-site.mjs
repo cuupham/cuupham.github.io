@@ -1,3 +1,4 @@
+import { syncClueQuizPages } from './build-clue-quiz-pages.mjs';
 import { validateStoryTechniques } from '../tools/proper-names/validate-techniques.mjs';
 import '../tools/proper-names/techniques-regression.mjs';
 import assert from 'node:assert/strict';
@@ -426,6 +427,7 @@ async function main() {
     assert.equal((await marked([text], ['Tạ Lưu']))[0].length, 2);
   });
 
+  await check('Quiz category anchors and CSS revisions', () => syncClueQuizPages(root, { check: true }));
   console.log('Site checks passed.');
 }
 
