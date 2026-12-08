@@ -21,6 +21,8 @@ const $ = id => document.getElementById(id);
 
 const canvas = $('gold-canvas');
 const playArea = $('play-area');
+const actions = $('game-actions');
+const siteHeader = document.querySelector('.site-header');
 const hud = $('gold-mine-hud');
 const overlay = playArea.querySelector('[data-game-overlay]');
 const start = $('start');
@@ -293,10 +295,22 @@ function stop() {
   frame = null;
 }
 
+// A player can start or resume while the menu is partly scrolled.
+// Put the active HUD, mine and controls in view before the game clock runs.
+function keepPlayInView() {
+  const top = playArea.getBoundingClientRect().top;
+  const bottom = actions.getBoundingClientRect().bottom;
+  const stickyBottom = document.fullscreenElement ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  if (top < stickyBottom || bottom > window.innerHeight) {
+    playArea.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'instant' });
+  }
+}
+
 function begin() {
   unlockAudio();
   if (!startGame(state)) return;
   sync({ focus: true });
+  keepPlayInView();
   run();
 }
 
@@ -321,6 +335,7 @@ function requestResume() {
   if (!resumeGame(state)) return;
   unlockAudio();
   sync({ focus: true });
+  keepPlayInView();
   run();
 }
 
@@ -352,8 +367,7 @@ shopList.addEventListener('click', event => {
 next.addEventListener('click', () => {
   if (!advanceLevel(state)) return;
   sync({ focus: true });
-  const box = playArea.getBoundingClientRect();
-  if (box.top < 0 || box.bottom > window.innerHeight) playArea.scrollIntoView({ block: 'nearest' });
+  keepPlayInView();
   run();
 });
 
