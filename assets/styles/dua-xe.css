@@ -46,3 +46,58 @@
   border-radius: 50%;
   background: #f6b94c;
 }
+
+.dua-xe-play-layout {
+  /* The canvas aspect stays 6:7. The height budget leaves room for its header. */
+  --car-board-width: clamp(13rem, calc((100svh - 17rem) * .8571), 30rem);
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+}
+.dua-xe-track { width: min(100%, var(--car-board-width)); align-self: start; }
+.dua-xe-control-panel,
+.dua-xe-mode { width: 100%; min-width: 0; }
+.dua-xe-control-panel { display: grid; align-content: start; gap: var(--space-2); }
+.dua-xe-control-panel .hud { margin: 0; }
+.dua-xe-mode { display: grid; grid-template-columns: minmax(0, 1fr); gap: .25rem; font-size: var(--font-sm); }
+.dua-xe-mode label { font-weight: 700; }
+.dua-xe-mode p { margin: 0; color: var(--muted); }
+.dua-xe-mode select,
+.dua-xe-controls button {
+  min-height: var(--touch);
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  padding-inline: var(--space-1);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.dua-xe-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+}
+.dua-xe-controls p { grid-column: 1 / -1; margin: 0; font-weight: 750; }
+.dua-xe-controls button { cursor: pointer; touch-action: manipulation; }
+.dua-xe-controls button:enabled:hover { border-color: var(--accent); }
+.dua-xe-controls button:disabled { opacity: .6; cursor: default; }
+.dua-xe-controls [data-lane-pause] { grid-column: 1 / -1; }
+
+@media (min-width: 48rem) {
+  .dua-xe-play-layout {
+    grid-template-columns: minmax(0, var(--car-board-width)) minmax(12rem, 1fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas: "track mode" "track panel";
+    align-items: start;
+  }
+  .dua-xe-track { grid-area: track; }
+  .dua-xe-mode { grid-area: mode; }
+  .dua-xe-control-panel { grid-area: panel; }
+}
+
+.dua-xe #board:focus-visible { outline: 2px solid white; outline-offset: -3px; }

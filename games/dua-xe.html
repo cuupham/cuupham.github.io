@@ -60,7 +60,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game dua-xe" aria-labelledby="game-title" tabindex="-1" data-game-id="dua-xe" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
+    <section class="game dua-xe" aria-labelledby="game-title" tabindex="-1" data-game-id="dua-xe" data-game-layout="wide" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -77,22 +77,42 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Xu</span><output id="coins">0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0</output></p>
-      </div>
-      <div class="play-area">
-        <canvas role="img" id="board" width="384" height="448" aria-label="Đường đua ba làn"></canvas>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng đua xe!</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="dua-xe-play-layout">
+        <div class="dua-xe-mode">
+          <label for="race-mode">Chế độ ván mới</label>
+          <select id="race-mode" aria-describedby="race-mode-help">
+            <option value="classic">Cổ điển · lưu kỷ lục</option>
+            <option value="practice">Luyện tập · chạy chậm hơn</option>
+          </select>
+          <p id="race-mode-help">Đường đua chậm hơn để làm quen điều khiển. Ván luyện không ghi kỷ lục.</p>
+        </div>
+
+        <div class="play-area dua-xe-track">
+          <canvas role="img" id="board" tabindex="0" width="384" height="448" aria-label="Đường đua ba làn"></canvas>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <p id="game-status" role="status">Sẵn sàng đua xe!</p>
+              <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
+              <button class="button" id="resume-race" type="button" hidden>Tiếp tục đua</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
+          </div>
+        </div>
+        <div class="dua-xe-control-panel">
+          <div class="dua-xe-controls" role="group" aria-label="Điều khiển xe">
+            <p data-lane-status role="status">Làn 2/3</p>
+            <button type="button" data-lane-step="-1" aria-label="Đổi sang làn trái" disabled>← Trái</button>
+            <button type="button" data-lane-step="1" aria-label="Đổi sang làn phải" disabled>Phải →</button>
+            <button type="button" data-lane-pause disabled>Tạm dừng</button>
+          </div>
+          <div role="group" class="hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Xu</span><output id="coins" aria-live="off">0</output></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score" aria-live="off">0</output></p>
           </div>
         </div>
       </div>
@@ -102,9 +122,9 @@
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấn ←/→ hoặc A/D để đổi làn.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt ngang trên đường đua để đổi làn.</span>
-        <span class="game-hint-detail">Nhặt xu để được thêm điểm và tăng tốc trong chốc lát.</span>
+        <span class="game-control-line"><strong>Mục tiêu</strong> Đổi làn để né xe và cọc tiêu. Một lần va chạm sẽ kết thúc ván.</span>
+        <span class="game-control-line"><strong>Điều khiển</strong> Bấm Trái/Phải, dùng ←/→ hoặc A/D, vuốt ngang hay chạm một làn để chuyển sang làn đó. Bấm Tạm dừng hoặc phím P để nghỉ.</span>
+        <span class="game-hint-detail">Đi xa hơn để ghi điểm. Mỗi xu cộng 25 điểm và làm xe chạy nhanh hơn một lúc. Dùng chế độ Luyện tập để học đường đua chậm hơn, không ghi kỷ lục.</span>
       </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>

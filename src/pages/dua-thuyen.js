@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { bindLaneControls } from '../features/shared/lane-controls.js';
 
 initThemeToggle();
 initReveal();
@@ -10,7 +11,13 @@ const BOAT_Y = 276;
 const PIXELS_PER_METER = 4;
 const HAZARDS = ['rock', 'log', 'whirlpool'];
 const HIT_WIDTHS = { rock: 18, log: 25, whirlpool: 22, buoy: 12 };
+const MODE = {
+  classic: { lives: 3, speed: 18, speedGain: 40, startRow: 61, spacing: 28, hazards: 3, record: true },
+  practice: { lives: 5, speed: 12, speedGain: 24, startRow: 72, spacing: 36, hazards: 2, record: false },
+};
+const OVERLAY_STATE = { idle: 'opening', playing: 'playing', paused: 'paused', over: 'result' };
 
+const game = document.querySelector('.dua-thuyen-game');
 const river = document.querySelector('#river');
 const canvas = document.querySelector('#board');
 const ctx = canvas.getContext('2d');
@@ -20,6 +27,9 @@ const summary = document.querySelector('#game-summary');
 const roundStatus = document.querySelector('#round-status');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
+const resumeButton = document.querySelector('#boat-resume');
+const modeSelect = document.querySelector('#boat-mode');
+const modeNote = document.querySelector('#boat-mode-note');
 const scoreOutput = document.querySelector('#score');
 const distanceOutput = document.querySelector('#distance');
 const livesOutput = document.querySelector('#lives');
@@ -29,18 +39,20 @@ water.addColorStop(0, '#127b87');
 water.addColorStop(.48, '#10536b');
 water.addColorStop(1, '#14818f');
 
+let mode = MODE.classic;
+let phase = 'idle';
+let frame;
 let best = loadBest();
 let distance = 0;
 let bonus = 0;
-let lives = 3;
+let lives = mode.lives;
 let lane = 2;
 let boatX = LANES[lane];
 let objects = [];
-let nextRow = 61;
+let nextRow = mode.startRow;
 let row = 0;
 let protection = 0;
 let previousTime;
-let gesture;
 let audio;
 
 function loadBest() {
@@ -52,7 +64,7 @@ function loadBest() {
 }
 
 function saveBest() {
-  if (best <= loadBest()) return;
+  if (!mode.record || best <= loadBest()) return;
   try {
     localStorage.setItem(STORAGE_KEY, String(best));
   } catch {}
@@ -93,7 +105,7 @@ function score() {
 
 function updateHud() {
   const meters = Math.floor(distance);
-  best = Math.max(best, meters);
+  if (mode.record) best = Math.max(best, meters);
   setOutput(scoreOutput, String(score()));
   setOutput(distanceOutput, `${meters} m`);
   setOutput(livesOutput, String(lives));
@@ -107,7 +119,7 @@ function randomIndex(length) {
 function spawnRows() {
   while (nextRow <= distance + (BOAT_Y + 30) / PIXELS_PER_METER) {
     const openLanes = [...LANES];
-    const hazardCount = nextRow < 120 ? 1 : nextRow < 350 ? 2 : 3;
+    const hazardCount = Math.min(mode.hazards, nextRow < 120 ? 1 : nextRow < 350 ? 2 : 3);
     for (let i = 0; i < hazardCount; i += 1) {
       const [x] = openLanes.splice(randomIndex(openLanes.length), 1);
       const type = HAZARDS[randomIndex(HAZARDS.length)];
@@ -118,7 +130,7 @@ function spawnRows() {
       objects.push({ x, at: nextRow, type: 'buoy' });
     }
     row += 1;
-    nextRow += 28 + Math.random() * 10;
+    nextRow += mode.spacing + Math.random() * 10;
   }
 }
 
@@ -127,7 +139,7 @@ function objectY(object) {
 }
 
 function update(dt) {
-  const speed = 18 + 40 * (distance / (distance + 520));
+  const speed = mode.speed + mode.speedGain * (distance / (distance + 520));
   distance += speed * dt;
   protection = Math.max(0, protection - dt);
   const delta = LANES[lane] - boatX;
@@ -289,25 +301,58 @@ function drawBoat() {
 function draw() {
   ctx.lineCap = 'round';
   drawRiver();
+  ctx.save();
+  ctx.setLineDash([8, 14]);
+  for (let index = 1; index < LANES.length; index += 1) {
+    const divider = (LANES[index - 1] + LANES[index]) / 2;
+    line([[divider, 0], [divider, canvas.height]], '#bcf7eb4a', 1);
+  }
+  ctx.restore();
   for (const object of objects) drawObject(object, objectY(object));
   drawBoat();
 }
 
+function updateModeNote() {
+  const selectedMode = MODE[modeSelect.value] ?? MODE.classic;
+  const detail = selectedMode.record
+    ? 'dòng nước nhanh dần. Có ghi kỷ lục.'
+    : 'dòng chậm và ít vật cản hơn. Không ghi kỷ lục.';
+  modeNote.textContent = `${selectedMode.lives} mạng, ${detail}`;
+}
+
+function setPhase(next) {
+  phase = next;
+  river.dataset.phase = next;
+  overlay.dataset.gameState = OVERLAY_STATE[next];
+  modeSelect.disabled = next === 'playing' || next === 'paused';
+  startButton.hidden = next !== 'idle';
+  restartButton.hidden = next !== 'over';
+  resumeButton.hidden = next !== 'paused';
+  overlay.hidden = next === 'playing';
+  controls.sync(next);
+}
+
+function stopLoop() {
+  if (frame !== undefined) cancelAnimationFrame(frame);
+  frame = undefined;
+  previousTime = undefined;
+}
+
 function finish() {
-  river.dataset.phase = 'over';
-  gesture = undefined;
+  stopLoop();
   saveBest();
   beep(120, 52, .36);
   status.textContent = 'Hết ván!';
-  summary.textContent = `Bạn đã đi được ${Math.floor(distance)} m và ghi ${score()} điểm.`;
-  startButton.hidden = true;
-  restartButton.hidden = false;
-  overlay.hidden = false;
+  const result = `Bạn đã đi được ${Math.floor(distance)} m và ghi ${score()} điểm.`;
+  summary.textContent = mode.record ? result : `${result} Ván luyện không ghi kỷ lục.`;
+  setPhase('over');
   roundStatus.textContent = 'Đã hết mạng. Ván chơi kết thúc.';
   restartButton.focus({ preventScroll: true });
 }
 
 function tick(time) {
+  frame = undefined;
+  if (phase !== 'playing') return;
   if (previousTime !== undefined) update(Math.min((time - previousTime) / 1000, .04));
   previousTime = time;
   draw();
@@ -315,75 +360,87 @@ function tick(time) {
     finish();
     return;
   }
-  requestAnimationFrame(tick);
+  frame = requestAnimationFrame(tick);
 }
 
 function start() {
+  stopLoop();
+  saveBest();
   openAudio();
   best = Math.max(best, loadBest());
+  mode = MODE[modeSelect.value] ?? MODE.classic;
   distance = 0;
   bonus = 0;
-  lives = 3;
-  lane = 2;
+  lives = mode.lives;
+  lane = Math.floor(LANES.length / 2);
   boatX = LANES[lane];
   objects = [];
-  nextRow = 61;
+  nextRow = mode.startRow;
   row = 0;
   protection = 0;
-  previousTime = undefined;
-  river.dataset.phase = 'playing';
-  overlay.hidden = true;
-  roundStatus.textContent = 'Đang xuôi dòng.';
+  setPhase('playing');
+  roundStatus.textContent = mode.record ? 'Đang xuôi dòng.' : 'Đang luyện lái.';
   updateHud();
   spawnRows();
   draw();
   canvas.focus({ preventScroll: true });
-  requestAnimationFrame(tick);
+  frame = requestAnimationFrame(tick);
+}
+
+function pause(automatic = false) {
+  if (phase !== 'playing') return;
+  stopLoop();
+  status.textContent = 'Đã tạm dừng';
+  summary.textContent = automatic
+    ? 'Ván được giữ nguyên khi bạn rời thẻ. Chọn Tiếp tục để xuống sông lại.'
+    : 'Quãng đường và số mạng đã được giữ nguyên.';
+  setPhase('paused');
+  roundStatus.textContent = 'Đã tạm dừng.';
+}
+
+function resume() {
+  if (phase !== 'paused' || document.hidden) return;
+  openAudio();
+  setPhase('playing');
+  roundStatus.textContent = mode.record ? 'Đang xuôi dòng.' : 'Đang luyện lái.';
+  canvas.focus({ preventScroll: true });
+  frame = requestAnimationFrame(tick);
+}
+
+function togglePause() {
+  if (phase === 'playing') pause(document.hidden);
+  else if (phase === 'paused') resume();
 }
 
 function steer(step) {
+  if (phase !== 'playing') return;
   lane = Math.max(0, Math.min(LANES.length - 1, lane + step));
+  controls.sync(phase);
 }
 
-const keySteps = new Map([['ArrowLeft', -1], ['KeyA', -1], ['ArrowRight', 1], ['KeyD', 1]]);
-document.addEventListener('keydown', event => {
-  const step = keySteps.get(event.code);
-  if (!step || river.dataset.phase !== 'playing' || event.altKey || event.ctrlKey || event.metaKey) return;
-  event.preventDefault();
-  steer(step);
-});
-
-canvas.addEventListener('pointerdown', event => {
-  if (river.dataset.phase !== 'playing' || gesture || event.button !== 0) return;
-  gesture = { id: event.pointerId, x: event.clientX, y: event.clientY };
-  canvas.setPointerCapture(event.pointerId);
-});
-
-canvas.addEventListener('pointerup', event => {
-  if (gesture?.id !== event.pointerId) return;
-  const dx = event.clientX - gesture.x;
-  const dy = event.clientY - gesture.y;
-  gesture = undefined;
-  if (Math.abs(dx) >= 18 && Math.abs(dx) >= Math.abs(dy)) {
-    steer(Math.sign(dx));
-  } else if (Math.hypot(dx, dy) < 18) {
-    const bounds = canvas.getBoundingClientRect();
-    const x = (event.clientX - bounds.left) / bounds.width * canvas.width;
-    steer(Math.round((x - LANES[0]) / (LANES[1] - LANES[0])) - lane);
-  }
-});
-
-canvas.addEventListener('lostpointercapture', event => {
-  if (gesture?.id === event.pointerId) gesture = undefined;
+const controls = bindLaneControls({
+  game,
+  canvas,
+  laneCount: LANES.length,
+  getLane: () => lane,
+  moveBy: steer,
+  chooseLaneAt: x => steer(Math.round((x - LANES[0]) / (LANES[1] - LANES[0])) - lane),
+  togglePause,
 });
 
 startButton.addEventListener('click', start);
 restartButton.addEventListener('click', start);
-window.addEventListener('pagehide', saveBest);
+resumeButton.addEventListener('click', resume);
+modeSelect.addEventListener('change', updateModeNote);
+window.addEventListener('pagehide', () => {
+  saveBest();
+  pause(true);
+});
 document.addEventListener('visibilitychange', () => {
-  previousTime = undefined;
   if (document.hidden) saveBest();
 });
 
+updateModeNote();
+setPhase('idle');
 updateHud();
 draw();

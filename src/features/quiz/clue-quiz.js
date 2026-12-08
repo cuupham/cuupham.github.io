@@ -17,7 +17,7 @@ function shuffled(items) {
   return result;
 }
 
-export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0 }) {
+export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0, optionImage }) {
   initThemeToggle();
   initReveal();
 
@@ -34,6 +34,31 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
   const clueItems = [...game.querySelectorAll('#clues li')];
   const answerButtons = [...game.querySelectorAll('#answers button')];
   const answerLabels = answerButtons.map(button => button.lastElementChild);
+  answerLabels.forEach(label => label.classList.add('quiz-answer-label'));
+  const answerImages = optionImage ? answerButtons.map((button, index) => {
+    const image = document.createElement('img');
+    image.className = 'quiz-answer-image';
+    image.alt = ''; // The associated answer label supplies the button name.
+    image.width = 240;
+    image.height = 144;
+    image.decoding = 'async';
+    button.insertBefore(image, answerLabels[index]);
+    return image;
+  }) : [];
+  if (answerImages.length) game.dataset.quizImagery = 'options';
+
+  function updateOptionImage(index, option) {
+    const current = answerImages[index];
+    if (!current) return;
+    const url = optionImage(option);
+    if (url === current.getAttribute('src')) return;
+    // Replacing the image prevents the prior dish from being shown alongside
+    // the new answer while its SVG downloads. CSS reserves the same footprint.
+    const image = current.cloneNode(false);
+    image.src = url;
+    current.replaceWith(image);
+    answerImages[index] = image;
+  }
   const scoreOutput = find('#score');
   const roundOutput = find('#round');
   const timeOutput = find('#time');
@@ -194,6 +219,7 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
     clueItems.forEach((item, index) => { item.textContent = question.clues[index]; });
     answerButtons.forEach((button, index) => {
       answerLabels[index].textContent = options[index].name;
+      updateOptionImage(index, options[index]);
       button.removeAttribute('aria-disabled');
       delete button.dataset.correct;
       delete button.dataset.wrong;

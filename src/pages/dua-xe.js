@@ -1,6 +1,7 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { bestKey, SWIPE_MIN_PX } from '../features/shared/game-common.js';
+import { bestKey, readGameScore, writeGameRecord } from '../features/shared/game-common.js';
+import { bindLaneControls } from '../features/shared/lane-controls.js';
 
 initThemeToggle();
 initReveal();
@@ -11,6 +12,8 @@ const context = board.getContext('2d');
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const start = game.querySelector('#start');
+const resume = game.querySelector('#resume-race');
+const modeSelect = game.querySelector('#race-mode');
 const scoreOutput = game.querySelector('#score');
 const coinsOutput = game.querySelector('#coins');
 const bestOutput = game.querySelector('#best-score');
@@ -24,6 +27,7 @@ const playerY = height - 70;
 const rowSpacing = 180;
 const coinBonus = 25;
 const boostDuration = 1.2;
+const PRACTICE_SPEED_SCALE = .65;
 const storageKey = bestKey('dua-xe');
 const car = { width: 46, height: 72 };
 const cone = { width: 30, height: 32 };
@@ -34,29 +38,22 @@ roadShade.addColorStop(0, '#252e3d');
 roadShade.addColorStop(0.5, '#354050');
 roadShade.addColorStop(1, '#252e3d');
 
-let lane = 1;
+let lane = Math.floor(lanes / 2);
 let playerX = laneCenter(lane);
 let distance = 0;
 let coins = 0;
 let score = 0;
-let best = readBest();
+let best = readGameScore(storageKey);
 let boostLeft = 0;
 let rows = [];
-let running = false;
+let phase = 'idle';
+let practice = false;
 let previousFrame;
-let swipe;
+let frameId;
 let audio;
 
 function laneCenter(index) {
   return roadLeft + (index + 0.5) * laneWidth;
-}
-
-function readBest() {
-  try {
-    const value = Number(localStorage.getItem(storageKey));
-    if (Number.isSafeInteger(value) && value > 0) return value;
-  } catch {}
-  return 0;
 }
 
 function unlockAudio() {
@@ -185,28 +182,54 @@ function draw() {
   drawCar(playerX, playerY, '#43d5de');
 }
 
+function setPhase(next) {
+  phase = next;
+  controls.sync(phase);
+}
+
 function finish() {
-  running = false;
-  swipe = undefined;
-  best = Math.max(best, readBest());
-  if (score > best) {
-    best = score;
-    try {
-      localStorage.setItem(storageKey, String(best));
-    } catch {}
-  }
+  setPhase('over');
+  modeSelect.disabled = false;
+  if (!practice) writeGameRecord(storageKey, score);
+  best = Math.max(best, readGameScore(storageKey), practice ? 0 : score);
   bestOutput.value = best;
-  status.textContent = `Va chạm! Bạn ghi được ${score} điểm.`;
+  const record = practice ? ' Ván luyện không ghi kỷ lục.' : '';
+  status.textContent = `Va chạm! Bạn ghi được ${score} điểm.${record}`;
   start.textContent = 'Chơi lại';
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
   if (game.contains(document.activeElement)) start.focus({ preventScroll: true });
 }
 
+function togglePause() {
+  if (phase === 'playing') {
+    if (frameId !== undefined) cancelAnimationFrame(frameId);
+    frameId = undefined;
+    setPhase('paused');
+    status.textContent = 'Đã tạm dừng. Tiếp tục khi bạn sẵn sàng.';
+    overlay.dataset.gameState = 'interstitial';
+    start.hidden = true;
+    resume.hidden = false;
+    overlay.hidden = false;
+    if (game.contains(document.activeElement)) resume.focus({ preventScroll: true });
+  } else if (phase === 'paused') {
+    previousFrame = undefined;
+    setPhase('playing');
+    overlay.hidden = true;
+    start.hidden = false;
+    resume.hidden = true;
+    game.focus({ preventScroll: true });
+    frameId = requestAnimationFrame(frame);
+  }
+}
+
 function frame(timestamp) {
+  frameId = undefined;
+  if (phase !== 'playing') return;
   const seconds = Math.min((timestamp - (previousFrame ?? timestamp)) / 1000, 1 / 30);
   previousFrame = timestamp;
   const speed = 165 + Math.min(distance / 85, 180) + (boostLeft > 0 ? 55 : 0);
-  const step = speed * seconds;
+  const step = speed * seconds * (practice ? PRACTICE_SPEED_SCALE : 1);
   distance += step;
   boostLeft = Math.max(0, boostLeft - seconds);
 
@@ -245,13 +268,15 @@ function frame(timestamp) {
 
   draw();
   if (crashed) finish();
-  else requestAnimationFrame(frame);
+  else frameId = requestAnimationFrame(frame);
 }
 
 function startRound() {
-  if (running) return;
+  if (phase !== 'idle' && phase !== 'over') return;
   unlockAudio();
-  lane = 1;
+  practice = modeSelect.value === 'practice';
+  modeSelect.disabled = true;
+  lane = Math.floor(lanes / 2);
   playerX = laneCenter(lane);
   distance = 0;
   coins = 0;
@@ -262,43 +287,32 @@ function startRound() {
   scoreOutput.value = 0;
   coinsOutput.value = 0;
   addRow(55, true);
-  running = true;
+  setPhase('playing');
   overlay.hidden = true;
   game.focus({ preventScroll: true });
   draw();
-  requestAnimationFrame(frame);
+  frameId = requestAnimationFrame(frame);
 }
 
 function changeLane(direction) {
   lane = Math.max(0, Math.min(lanes - 1, lane + direction));
 }
 
-start.addEventListener('click', startRound);
-const directions = new Map([['arrowleft', -1], ['a', -1], ['arrowright', 1], ['d', 1]]);
-game.addEventListener('keydown', event => {
-  if (!running || event.altKey || event.ctrlKey || event.metaKey) return;
-  const direction = directions.get(event.key.toLowerCase());
-  if (!direction) return;
-  event.preventDefault();
-  if (!event.repeat) changeLane(direction);
+const controls = bindLaneControls({
+  game,
+  canvas: board,
+  laneCount: lanes,
+  getLane: () => lane,
+  moveBy: changeLane,
+  chooseLaneAt: x => {
+    const target = Math.max(0, Math.min(lanes - 1, Math.floor((x - roadLeft) / laneWidth)));
+    changeLane(target - lane);
+  },
+  togglePause,
 });
 
-board.addEventListener('pointerdown', event => {
-  if (!running || !event.isPrimary || event.button !== 0) return;
-  swipe = { id: event.pointerId, x: event.clientX, y: event.clientY };
-  board.setPointerCapture(event.pointerId);
-});
-board.addEventListener('pointermove', event => {
-  if (swipe?.id !== event.pointerId) return;
-  const dx = event.clientX - swipe.x;
-  const dy = event.clientY - swipe.y;
-  if (Math.abs(dx) < SWIPE_MIN_PX || Math.abs(dx) <= Math.abs(dy)) return;
-  changeLane(Math.sign(dx));
-  swipe = undefined;
-});
-board.addEventListener('lostpointercapture', event => {
-  if (swipe?.id === event.pointerId) swipe = undefined;
-});
+start.addEventListener('click', startRound);
+resume.addEventListener('click', togglePause);
 
 bestOutput.value = best;
 draw();

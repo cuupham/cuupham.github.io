@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Canh nhịp gõ nốt trên bốn làn qua mười lượt nhanh dần.">
+  <meta name="description" content="Gõ nốt đúng nhịp trên bốn làn. Luyện chậm có đếm nhịp vào hoặc thử thách 10 lượt tăng tốc.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tobirift">
   <meta property="og:title" content="Gõ trống | Tobirift">
-  <meta property="og:description" content="Canh nhịp gõ nốt trên bốn làn qua mười lượt nhanh dần.">
+  <meta property="og:description" content="Gõ nốt đúng nhịp trên bốn làn. Luyện chậm có đếm nhịp vào hoặc thử thách 10 lượt tăng tốc.">
   <meta property="og:url" content="https://cuupham.github.io/games/go-trong.html">
   <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
   <meta property="og:image:width" content="1200">
@@ -62,7 +62,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game go-trong-game" aria-labelledby="game-title" data-game-id="go-trong" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
+    <section class="game go-trong-game" aria-labelledby="game-title" data-game-id="go-trong" data-game-layout="wide" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -108,11 +108,32 @@
             <span class="go-trong-feedback" aria-hidden="true"></span>
           </button>
         </div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
+        <p class="go-trong-count-in" id="drum-count-in" role="status" hidden></p>
+        <div class="go-trong-pause" id="drum-paused" role="group" aria-label="Ván tạm dừng" hidden>
+          <div class="overlay-panel">
+            <strong>Đang tạm dừng</strong>
+            <button id="drum-resume" class="button" type="button">Tiếp tục</button>
+          </div>
+        </div>
+        <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
           <div class="overlay-panel">
             <p id="game-status">Sẵn sàng gõ trống?</p>
-            <p class="overlay-sub" id="game-summary">Chơi 10 lượt nhịp. Nốt sẽ rơi nhanh dần sau mỗi lượt.</p>
-            <button class="button" id="start" type="button" data-game-cta>Bắt đầu</button>
+            <p class="overlay-sub" id="game-summary">Gõ làn tương ứng khi nốt chạm vạch ở cuối làn. Cả hai chế độ đều có đếm vào 3 nhịp.</p>
+            <div class="go-trong-modes">
+              <div class="go-trong-mode">
+                <button class="button" id="start" type="button" aria-describedby="drum-classic-rules" data-game-cta>Bắt đầu</button>
+                <small id="drum-classic-rules">Thử thách · 10 lượt tăng tốc, có kỷ lục.</small>
+              </div>
+              <div class="go-trong-mode">
+                <label for="drum-tempo">Tốc độ luyện</label>
+                <select id="drum-tempo">
+                  <option value="slow">Chậm</option>
+                  <option value="very-slow">Rất chậm</option>
+                </select>
+                <button class="button" id="drum-practice" type="button" aria-describedby="drum-practice-rules">Luyện chậm</button>
+                <small id="drum-practice-rules">3 lượt giữ nguyên tốc độ, không ghi kỷ lục.</small>
+              </div>
+            </div>
             <p class="game-end-record" hidden></p>
             <div class="game-end-links" hidden>
               <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
@@ -123,13 +144,15 @@
       </div>
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
         <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+        <button id="drum-restart" type="button">Chơi lại</button>
+        <button id="drum-pause" type="button" disabled>Tạm dừng</button>
+        <button id="drum-sound" type="button" aria-pressed="true">Âm thanh</button>
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấn D, F, J, K.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào làn.</span>
-        <span class="game-hint-detail">Gõ khi nốt chạm vạch trống. Đúng nhịp được 10 điểm, hơi lệch nhịp được 5 điểm.</span>
+        <span class="game-control-line"><strong>Mục tiêu:</strong> Gõ đúng làn khi tâm nốt chạm vạch trắng.</span>
+        <span class="game-control-line"><strong>Điều khiển:</strong> Khi đang ở bàn chơi, nhấn D, F, J hoặc K. Cũng có thể bấm hoặc chạm thẳng vào làn.</span>
+        <span class="game-hint-detail"><strong>Tính điểm:</strong> Đúng nhịp +10; hơi sớm hoặc trễ +5; ngoài nhịp, sai làn hoặc bỏ lỡ +0. Luyện chậm không ghi kỷ lục. Ván tự dừng khi chuyển thẻ trình duyệt.</span>
       </p>
       <p id="round-status" role="status">Đang chờ bắt đầu.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>

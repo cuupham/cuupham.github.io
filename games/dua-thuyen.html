@@ -79,37 +79,54 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Quãng đường</span><output id="distance" aria-live="off">0 m</output></p>
-        <p class="stat-chip"><span>Mạng còn lại</span><output id="lives">3</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0 m</output></p>
-      </div>
-      <div class="play-area" id="river" data-phase="ready">
-        <canvas id="board" width="400" height="352" tabindex="-1" aria-label="Đường đua trên sông" aria-describedby="game-hint">Đường đua trên sông cần trình duyệt hỗ trợ canvas.</canvas>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status">Sẵn sàng xuống sông?</p>
-            <p class="overlay-sub" id="game-summary">Bạn có 3 mạng. Vuốt ngang hoặc chạm để lái thuyền trên màn hình cảm ứng.</p>
-            <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
-            <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden data-game-cta>Chơi lại</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/phi-ngua.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="dua-thuyen-layout">
+        <div class="dua-thuyen-mode">
+          <label for="boat-mode">Chế độ</label>
+          <select id="boat-mode" aria-describedby="boat-mode-note">
+            <option value="classic">Cổ điển</option>
+            <option value="practice">Luyện lái</option>
+          </select>
+          <p id="boat-mode-note">3 mạng, dòng nước nhanh dần. Có ghi kỷ lục.</p>
+        </div>
+        <div class="play-area" id="river" data-phase="idle">
+          <canvas id="board" width="400" height="352" tabindex="-1" aria-label="Đường đua trên sông" aria-describedby="game-hint">Đường đua trên sông cần trình duyệt hỗ trợ canvas.</canvas>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="restart">
+            <div class="overlay-panel">
+              <p id="game-status">Sẵn sàng xuống sông?</p>
+              <p class="overlay-sub" id="game-summary">Đổi làn để né vật cản và nhặt phao. Hãy nhìn làn trống phía trước.</p>
+              <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
+              <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden data-game-cta>Chơi lại</button>
+              <button class="button" id="boat-resume" type="button" hidden>Tiếp tục</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/phi-ngua.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
+        </div>
+        <div class="lane-control-deck" role="group" aria-label="Điều khiển thuyền">
+          <button type="button" data-lane-step="-1" disabled>← Trái</button>
+          <button type="button" data-lane-pause disabled>Tạm dừng</button>
+          <button type="button" data-lane-step="1" disabled>Phải →</button>
+          <p data-lane-status>Làn 3 / 5</p>
+        </div>
+        <div role="group" class="hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Quãng đường</span><output id="distance" aria-live="off">0 m</output></p>
+          <p class="stat-chip"><span>Mạng</span><output id="lives" aria-label="Mạng còn lại">3</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0 m</output></p>
         </div>
       </div>
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
         <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
+        <button type="button" data-game-restart="restart">Chơi lại</button>
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng ←/→ hoặc A/D để lái.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt ngang hoặc chạm vào vị trí muốn đến.</span>
-        <span class="game-hint-detail">Né đá, khúc gỗ và xoáy nước. Đi 10 m được 1 điểm, nhặt phao được 20 điểm.</span>
+        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng ←/→ hoặc A/D để chuyển một làn. Nhấn P hoặc dùng nút Tạm dừng khi cần.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào làn muốn đến, vuốt ngang, hoặc dùng hai nút Trái và Phải.</span>
+        <span class="game-hint-detail">Né đá, khúc gỗ và xoáy nước để giữ mạng. Mỗi 10 m được 1 điểm, mỗi phao được 20 điểm. Kỷ lục tính theo quãng đường ở chế độ Cổ điển.</span>
       </p>
       <p class="dua-thuyen-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>

@@ -1,4 +1,5 @@
 import { mountCollection, normalize } from './engine.js';
+import { CATEGORY_PARAM } from './category-url.js';
 // Category/search/sort controls use collection metadata and share the same lifecycle.
 
 // Mounts keyed by controls element (L2-P2-15): mounting twice on the same
@@ -36,7 +37,8 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   // qua để không kẹt ở một khung nhìn trống.
   function restoreFromUrl(params) {
     search.value = params.get('q') ?? '';
-    category = params.has('cat') && categories.has(params.get('cat')) ? params.get('cat') : '';
+    const requestedCategory = params.get(CATEGORY_PARAM);
+    category = categories.has(requestedCategory) ? requestedCategory : '';
     const requestedSort = params.get('sort');
     sort.value = sortValues.has(requestedSort) ? requestedSort : defaultSort;
     syncControls();
@@ -45,8 +47,8 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     const q = search.value.trim();
     if (q) url.searchParams.set('q', q);
     else url.searchParams.delete('q');
-    if (category) url.searchParams.set('cat', category);
-    else url.searchParams.delete('cat');
+    if (category) url.searchParams.set(CATEGORY_PARAM, category);
+    else url.searchParams.delete(CATEGORY_PARAM);
     if (sort.value !== defaultSort) url.searchParams.set('sort', sort.value);
     else url.searchParams.delete('sort');
   }
