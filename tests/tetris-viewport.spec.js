@@ -65,8 +65,10 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 320, height: 700 }
 
       for (const button of await page.locator('.tetris-control-deck button').all()) {
         const box = await button.boundingBox();
-        expect(box.width).toBeGreaterThanOrEqual(44);
-        expect(box.height).toBeGreaterThanOrEqual(44);
+        // The transformed rectangle can report a sub-thousandth of a CSS
+        // pixel below the exact 44px layout size on hosted Chromium.
+        expect(Math.round(box.width * 1000) / 1000).toBeGreaterThanOrEqual(44);
+        expect(Math.round(box.height * 1000) / 1000).toBeGreaterThanOrEqual(44);
       }
       await tapVisible(page, page.getByRole('button', { name: 'Bắt đầu', exact: true }));
       await expect(page.locator('#game-overlay')).toBeHidden();
