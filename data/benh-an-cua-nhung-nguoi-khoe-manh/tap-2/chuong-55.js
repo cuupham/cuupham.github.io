@@ -22,7 +22,7 @@ export const CHUONG = {
     "“Phần sau lại tính cho tôi như lần trước?” người thay hỏi.",
     "Ông gật, nhờ anh đội trưởng đọc lại một lượt cho cả hai. Chữ vừa ghi có thể sửa nếu xe đổi trước buổi, nhưng lúc ấy họ sẽ phải gọi cho nhau và biết lượt khám còn đổi được hay không.",
     "Ông gọi lại An Bờ. Thu đọc giờ, cổng xuống và số để báo nếu chuyến thay đổi. Chị nghe ông nói tới cháu rồi đợi, để ông tự tính lại quãng đi về trước khi nhận.",
-    "“Cháu nhận giờ này. Nếu xe đổi, cháu gọi số vừa đọc,” ông nói, gấp tờ hẹn vào túi trong.",
+    "“Chú nhận giờ này. Nếu xe đổi, chú gọi số vừa đọc,” ông nói, gấp tờ hẹn vào túi trong.",
     "Chuyến sớm lấy thêm phần công và một vé ông vẫn phải tự mua. Đổi lại, ông có một quãng ở đầu đường về để tự xoay nếu xe chạy chậm, thay vì giữ một chuyến sau không ai nhận phần đếm.",
     "Khi qua trường chiều ấy, ông thử đứng ở cổng dưới nhìn lên phía xe sẽ tới. Cháu còn ở trong sân, có máng nước nhỏ chảy sát chân tường. Ông đứng bên khô, nhìn thấy chỗ hôm trước mình đã chờ vừa đủ.",
     "Về nhà ông cất tờ hẹn cạnh bìa thun đỏ. Bìa nằm yên trong ngăn. Ông lấy một mẩu giấy khác chép giờ giao việc, gài vào mép túi sẽ mặc ngày đi, để tới lúc xe vào chỉ cần rút đúng giờ ra đối."

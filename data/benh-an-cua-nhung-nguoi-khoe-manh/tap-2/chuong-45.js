@@ -11,7 +11,7 @@ export const CHUONG = {
     "“Anh đã xin thêm lượt vào chưa?” người quản kho hỏi khi thấy anh từ ngoài dây. Anh nói hôm nay chỉ nhìn cống, không bước qua phần chưa được bố trí.",
     "“Hàng số bị một lớp vôi che nửa. Người bảo trì còn xem được ở đầu kia,” họ nói, chỉ đúng chỗ bị che.",
     "“Ai có thể đối số?” Tâm hỏi, vẫn đứng ngoài dây.",
-    "“Số này đối được với tờ theo dõi cũ còn dùng,” người trả lời ở nơi giữ sổ công trình nói, rồi đọc hướng đầu cống. Tâm đã lấy số về hỏi qua đầu mối ghi trên giấy; lần sửa gần nhất ghi làm lại miệng, giữ tuyến thân dưới đường.",
+    "“Cái cống trong thông báo bảo trì ở lối đê ghi cả hai đầu,” người quản kho nói, chỉ tấm giấy đóng phía trên. Tâm đã đi qua mà chỉ đọc phần giờ hạn chế xe.",
     "Anh lên đầu dốc đọc lại. Trên tấm giấy có số công trình và chỗ nối đường bằng hai nét. Số hợp với hàng anh vừa chép; đoạn vôi che mất phần chữ chỉ đầu cống.",
     "Tâm lấy số về hỏi nơi giữ sổ công trình qua đầu mối ghi trên giấy. Người trả lời đối được số với tờ theo dõi cũ còn dùng, đọc hướng đầu cống. Lần sửa gần nhất ghi làm lại miệng, giữ tuyến thân dưới đường.",
     "“Còn bệ sát bên, ở chỗ từng nhận hàng?” anh hỏi.",
