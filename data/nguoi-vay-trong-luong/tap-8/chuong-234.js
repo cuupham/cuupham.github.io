@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Trong tháng chờ nghiệm thu chỗ ở, Kha làm rơi cúc áo ba lần vào cùng một buổi sáng. Cậu vẫn biết nó nằm ở đầu ngón trái, nhưng lực giữ tới chậm hơn ý muốn.",
     "Không có phép nào trong những ngày ấy để đổ cho một món nợ chưa trả. Thoa ghi hiện tượng rồi đưa cậu tới buổi đánh giá đã hẹn từ trước; người đi cùng mang áo khoác, không mang giấy xin tập lại.",
-    "“Việc nào cháu đã bỏ vì sợ rơi?” Mạch hỏi, rồi so các lần kiểm qua nhiều tháng, hỏi từng việc cậu làm được và việc đã bỏ vì sợ rơi. Một người có nghề phục hồi tay được mời kiểm riêng lực giữ, cảm giác cùng đường cử động.",
+    "“Việc nào cháu đã bỏ vì sợ rơi?” Mạch hỏi, rồi so các lần kiểm qua nhiều tháng. Một người có nghề phục hồi tay được mời kiểm riêng lực giữ, cảm giác cùng đường cử động.",
     "“Nghỉ một lát rồi làm phần còn lại,” người phục hồi nói khi Kha mệt sau lượt đầu. Cậu chờ một câu cho biết tập thêm bao lâu sẽ được như cũ. Trên giá cạnh bàn có vòng gỗ cho trẻ học nắm, một cạnh đã nhẵn vì quá nhiều bàn tay.",
     "Kết luận tới sau những lượt đối chiếu cách nhau, không phải từ một lần cúc rơi. Tổn thương tay trái đã ổn định theo hướng không hồi phục đủ chức năng; cậu sẽ sống với phần tàn tật ấy lâu dài.",
     "Những lần vay quá sức trước kia là một phần lịch sử cần giữ, không đủ để quy mọi dấu cho một nguyên nhân duy nhất chưa chứng minh. Mạch nói rõ chưa có cách chữa trả bàn tay về nguyên vẹn; phục hồi còn giúp bớt đau, giữ phần cử động đang có và tìm cách làm việc khác.",

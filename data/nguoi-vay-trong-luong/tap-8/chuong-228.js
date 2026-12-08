@@ -12,7 +12,7 @@ export const CHUONG = {
       "“Tra đúng ngày và thông báo,” người giám sát yêu cầu khi đòi bản gốc từ cả hai nơi. Hòe tìm được biên nhận chuyển quyền mà bản sao ở kho thiếu mặt sau. Nó có dấu giải trừ cho đúng số cụm, ký trước ngày xưởng nhận, không xóa khoản dịch vụ với người chủ cũ.",
       "Ở buổi quyết định, đại diện Nghiêu phản đối giá trị thông báo, được nhận thời hạn và đường xét lại. Cơ quan có thẩm quyền đối chiếu dấu nhận đương thời, xác định yêu cầu giữ cụm này không đủ căn cứ theo giao dịch đã hoàn tất.",
       "Kho phải sửa ghi nhận và không được buộc tuyến nhận nợ thay để giao máy. Khoản tranh chấp khác vẫn có nơi giải quyết. Kha đọc bản công khai, không thấy một câu nào cho phép gọi mọi người làm ở Thượng khố là kẻ cướp.",
-      "Nhóm liên minh muốn treo ngay quyết định cạnh thông báo hạ đảo. Mận đề nghị thêm tờ giải thích phí hợp lệ, vì ở bến bà đã có người tưởng từ nay khỏi trả tiền neo.",
+      "Nhóm liên minh muốn treo ngay quyết định cạnh thông báo hạ đảo.",
       "“Thêm tờ giải thích phí hợp lệ,” Mận đề nghị, vì ở bến bà đã có người tưởng từ nay khỏi trả tiền neo. Quế nhận sửa, giữ tên người nhận hoàn và tài khoản riêng ngoài bảng. Những kết luận cũ về lệnh giữ biểu thu không bị đơn xét lại làm mất hiệu lực; quyết định máy lần này cũng không thay hết quyền trung ương.",
       "Máy được giao trễ bốn ngày, sau khi đủ kiểm an toàn và thử lại vì thời gian lưu. Sầm dùng khoản dự trữ đã duyệt, xin bồi hoàn phần chậm có chứng cứ nhưng chưa tính là tiền thu.",
       "Một ca ở Vạt Đay xin đổi để kịp giao giỏ, tổ lịch nhận trước khi hỏi lại các nhà. Miên đã trở về ca dây, không làm liền qua ngày nghỉ để bù. Kha nhìn lịch dày lên, biết dự án chưa thắng được thời tiết chỉ vì thắng một yêu cầu giữ sai.",

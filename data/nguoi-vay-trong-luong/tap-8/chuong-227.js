@@ -9,7 +9,7 @@ export const CHUONG = {
       "Kha nhìn cổ tay trái rung khi đặt cạnh bàn. Lâu nay cậu đã quen kể với người khác mình chỉ làm việc đọc, đến mức hôm được tập lại, cậu sợ mình muốn chứng tỏ quá nhiều.",
       "“Tôi sợ mình muốn chứng tỏ quá nhiều,” cậu nói cho Củ trước lúc nhận phần. Anh gật, xin người đọc độc lập nhắc lại ngưỡng dừng nếu mắt ai rời vạch. Lân đọc cấu hình: tổng một phần tám cân, mỗi nhánh một phần mười sáu, không quá hai nhịp tim, trong khoảng hai thước đã kiểm.",
       "Hạc kiểm đường về khi ngắt và chặn cơ khí, người đọc nhịp đối chiếu thời gian bằng dụng cụ riêng. Miên hôm ấy nghỉ ca, không nhận dây vì nể Kha; người đã tập thay cô đứng đúng chỗ.",
-      "“Đồng ý lần cuối chứ?” Củ hỏi trước xung, và Kha trả lời rõ. Hạc đã kiểm đường về khi ngắt và chặn cơ khí, người đọc nhịp đối chiếu thời gian bằng dụng cụ riêng. Đồng nối nguồn với hai vật nhận liên tục, không chạm người sống.",
+      "“Đồng ý lần cuối chứ?” Củ hỏi trước xung, và Kha trả lời rõ. Không ai chạm vào dây trước tiếng đáp ấy. Đồng nối nguồn với hai vật nhận liên tục, không chạm người sống.",
       "Xung đi đủ hai nhịp rồi ngừng theo người đọc. Các vạch nhận đổi đúng phần đã kiểm, tổng nguồn và nhận khép trong sai số cho phép. Khi tải trở lại chặn, Kha thấy cơ vai mình vẫn cứng.",
       "Cậu không xin lần nữa cho thoải mái hơn. Lân ghi hoàn tất buổi theo cấu hình cũ, không ghi sức chứa mới. Củ nhìn vòng mình trước khi rời chỗ, xác nhận món nợ thân thể riêng; không ai lấy số của người kia bù vào phần nhẹ hơn.",
       "Thoa cho Kha nghỉ, uống nước rồi ăn một phần đã chuẩn bị. Sau kiểm, cậu tự trả món nợ nhỏ bằng lượng cát tương ứng trong các quãng thở được đếm và chia nghỉ, theo giới hạn của buổi khám.",
