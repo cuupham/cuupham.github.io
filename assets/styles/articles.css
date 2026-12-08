@@ -216,6 +216,7 @@
     text-decoration: none;
     line-height: 1.5;
   }
+  .article-toc a:focus-visible { outline-offset: -3px; }
   .article-toc a:hover { color: var(--ink); }
   .article-toc a.is-active { border-left-color: var(--accent); color: var(--accent); }
   .article-body { grid-column: 1; grid-row: 2; }

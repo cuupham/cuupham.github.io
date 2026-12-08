@@ -68,3 +68,39 @@ for (const width of [1440,390]) for (const theme of ['light','dark']) {
     await expect(page).toHaveURL(new URL(href,page.url()).href+'?page=1');
   });
 }
+
+for (const [width, theme] of [[1440, 'dark'], [320, 'light']]) {
+  test(`home keyboard focus ring stays inside the header nav at ${width}px ${theme}`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.addInitScript(value => localStorage.setItem('tobirift-theme', value), theme);
+    await page.goto('/#library');
+    const header = page.locator('.library .site-header');
+    const nav = header.locator('.site-nav');
+    await page.keyboard.press('Tab');
+    await expect(header.locator('.wordmark')).toBeFocused();
+    for (const href of ['/truyen/', '/games/', '/bai-viet/']) {
+      const link = nav.locator(`a[href="${href}"]`);
+      await page.keyboard.press('Tab');
+      await expect(link).toBeFocused();
+      const measurement = await link.evaluate(element => {
+        const style = getComputedStyle(element);
+        const thickness = parseFloat(style.outlineWidth);
+        const extent = Math.max(0, thickness + parseFloat(style.outlineOffset));
+        const scroller = element.closest('.site-nav');
+        const navRect = scroller.getBoundingClientRect();
+        const linkRect = element.getBoundingClientRect();
+        const x = navRect.left + scroller.clientLeft;
+        const y = navRect.top + scroller.clientTop;
+        return {
+          visible: element.matches(':focus-visible'),
+          style: style.outlineStyle,
+          thickness,
+          fits: linkRect.left - extent >= x - 1 && linkRect.top - extent >= y - 1 &&
+            linkRect.right + extent <= x + scroller.clientWidth + 1 &&
+            linkRect.bottom + extent <= y + scroller.clientHeight + 1,
+        };
+      });
+      expect(measurement).toEqual({ visible: true, style: 'solid', thickness: 3, fits: true });
+    }
+  });
+}
