@@ -14,6 +14,7 @@ const livePanels = [playArea, ...document.querySelectorAll('.hung-mua-hud')];
 const field = document.querySelector('#field');
 const dropLayer = document.querySelector('#drops');
 const bucket = document.querySelector('#bucket');
+const impact = document.querySelector('#catch-impact');
 const button = document.querySelector('#start');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
@@ -34,6 +35,7 @@ let deadline = 0;
 let previousFrame = 0;
 let nextDropAt = 0;
 let dropsUntilBolt = 0;
+let impactTimer;
 
 function readBest() {
   try {
@@ -101,11 +103,18 @@ function catchDrop(isBolt) {
     caughtOutput.value = caught;
   }
   scoreOutput.value = score;
+  clearTimeout(impactTimer);
+  impact.textContent = isBolt ? '−10' : '+10';
+  impact.dataset.kind = isBolt ? 'bolt' : 'drop';
+  impact.hidden = false;
+  impactTimer = setTimeout(() => { impact.hidden = true; }, 420);
   beep(isBolt);
 }
 
 function finishGame() {
   heldKeys.clear();
+  clearTimeout(impactTimer);
+  impact.hidden = true;
   drops.length = 0;
   dropLayer.replaceChildren();
 
