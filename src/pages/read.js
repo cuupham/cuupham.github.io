@@ -26,9 +26,8 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 
 initThemeToggle();
 
-// Trì hoãn lưu vị trí cuộn sau mỗi lần cuộn; ngưỡng coi là "đọc tới cuối".
+// Trì hoãn lưu vị trí sau mỗi lần cuộn.
 const PROGRESS_SAVE_DELAY_MS = 500;
-const READ_END_THRESHOLD_PX = 120;
 
 const params = storySearchParams('/read.html');
 const storyId = params.get('story') || '';
@@ -373,11 +372,16 @@ document.addEventListener('click', (e) => {
 // ---------- Tiến độ: lưu vị trí cuộn, đánh dấu đã đọc khi đọc tới cuối ----------
 if (hasChapterContent) {
   const capNhatTienDo = () => {
-    const scrollRange = document.body.scrollHeight - window.innerHeight;
-    const pct = scrollRange > 0 ? Math.max(0, Math.min(100, window.scrollY / scrollRange * 100)) : 0;
-    progressEl.style.width = pct + '%';
+    const chapter = bodyEl.getBoundingClientRect();
+    const nav = navBottomInner.parentElement.getBoundingClientRect();
+    const paneEnd = nav.height > 0 && nav.bottom > 0
+      ? Math.max(0, Math.min(innerHeight, nav.top)) : innerHeight;
+    const fraction = chapter.height > 0 ? (paneEnd - chapter.top) / chapter.height : 0;
+    progressEl.style.width = `${Math.max(0, Math.min(1, fraction)) * 100}%`;
+    return chapter.bottom <= paneEnd + 1;
   };
   capNhatTienDo();
+  window.addEventListener('resize', capNhatTienDo);
   let saveTimer = null;
   let daDanhDau = false;
   let updatedAt = openedAt;
@@ -388,10 +392,9 @@ if (hasChapterContent) {
   window.addEventListener('scroll', () => {
     hasScrolled = true;
     updatedAt = Date.now();
-    capNhatTienDo();
+    const ganCuoi = capNhatTienDo();
     clearTimeout(saveTimer);
     saveTimer = setTimeout(luu, PROGRESS_SAVE_DELAY_MS);
-    const ganCuoi = window.innerHeight + window.scrollY >= document.body.scrollHeight - READ_END_THRESHOLD_PX;
     if (ganCuoi && !daDanhDau) {
       daDanhDau = true;
       markChapterRead(story.id, tapId, chuongId);

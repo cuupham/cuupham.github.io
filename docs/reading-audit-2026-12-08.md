@@ -20,3 +20,10 @@ Mốc mã nguồn: main `fb64b67` (18 truyện, 4.970 chương, 108 bài viết)
 3. **Bài viết:** gộp hai nhãn “Hướng dẫn dùng web” và “Bài hướng dẫn dùng web”, phân loại lại hướng dẫn chơi (Sudoku hiện bị xếp vào hướng dẫn dùng web), thêm “Xóa bộ lọc” khi không có kết quả. Rà ngôn ngữ và đích đến của mỗi bài hướng dẫn trước khi đổi taxonomy; duy trì URL chuyên mục đang được chia sẻ. Ở desktop, cột đọc (~576px, 18px, line-height 30,6px) của mẫu Sudoku dễ đọc, giữ làm mốc.
 4. **SSOT và mở rộng:** kiểm tra hiện có xác thực tổng chương / metadata danh mục / tên mục / sitemap. Bảng nạp nội dung bài theo ngày vẫn khai báo trùng ở lớp dữ liệu và màn đọc; sinh ánh xạ ID → module từ registry khi build. Metadata reader legacy còn để sẵn mô tả Đổi Chồng; sửa chia sẻ và fallback theo [Google Search Central](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), không giả định mọi crawler tự chạy JS. Tách dữ liệu nhân vật/lore khỏi index chương nếu phép đo transfer/parse cho thấy đáng làm.
 5. **Biên tập:** chọn ảnh minh họa thật cho bài hướng dẫn được đọc nhiều; đừng coi việc ẩn placeholder là đã bổ sung hình. Chưa đánh giá từng bài hoặc kiểm chứng mọi tình tiết của 4.970 chương.
+
+## Bổ sung: khôi phục khi luồng đọc bị gián đoạn
+
+- Danh sách bài viết có hướng dẫn và nút đặt lại khi không khớp; thao tác đặt lại đưa focus về ô tìm và lịch sử Back vẫn giữ truy vấn. Dùng lại cơ chế danh mục của game, không có engine thứ hai.
+- Nếu tải chỉ mục truyện thất bại, hiện “Thử lại” thay vì báo chưa có chương. Giữ tóm tắt và đường về kho, phân biệt với dữ liệu trống hợp lệ.
+- Thanh tiến độ và dấu “Đã đọc” dùng điểm cuối nội dung, không dùng chiều dài footer. Màn hẹp tính cả phần bị thanh chuyển chương che. Vị trí Đọc tiếp vẫn dùng mốc cuộn đã lưu.
+- Năm ca hồi quy gồm lỗi tải/thử lại, khôi phục bộ lọc và ranh giới cuối chương ở 390px/1440px.
