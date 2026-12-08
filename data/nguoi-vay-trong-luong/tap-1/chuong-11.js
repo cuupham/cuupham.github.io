@@ -4,12 +4,22 @@ export const CHUONG = {
   "tieuDe": "Bản đồ dưới nền bếp",
   "arc": "arc-01",
   "noiDung": [
-    "Bản đồ bác Sen giữ không vẽ nhà cửa. Nó vẽ những đường cong xuyên qua bụng đảo, mỗi đường có một cặp số. Kha tưởng đó là tải được phép chuyển. Bác đặt ngón tay lên chữ nhỏ ở góc: độ chùng và góc neo. Dùng nhầm hai con số ấy có thể bẻ một trụ đá.",
-    "Họ chia việc. Miên đo ngoài cầu, Du xin bản ghi cũ ở trạm công cộng, Kha dựng dọi trong bếp. Bác Sen không đi nổi đường dài nên làm người đối chiếu. Cứ mỗi tiếng chuông, cả bốn ghi số cùng lúc; nếu đo khác giờ, một xe hàng cũng đủ làm kết quả lệch.",
-    "Lượt đầu, số của Miên ngược hẳn hai người kia. Kha nghĩ cô ghi sai hướng. Khi cô trở về với môi tái vì gió, cậu đưa sổ ra. Miên xoay bản đồ một vòng. Mũi bắc trên bản sao bị chép ngược.",
-    "Du đem bản gốc đến lúc mặt trời tắt. Dấu sửa mũi tên có cùng nét mực với chữ ký nghiệm thu của kho. Anh muốn niêm phong tờ sao ngay. Bác Sen ngăn lại, bảo trước hết cho họ một bản có chứng nhận. Mất bản duy nhất, cả bốn sẽ phải đo lại từ đầu.",
-    "Đêm đó Kha ngồi tô lại đường neo, nghe hạt đỗ trong mâm lăn về phía cửa. Trong ký ức của Bách, bản vẽ thường sai vì người ta sao chép quá nhiều lần. Ở đây cũng vậy, nhưng có người đang kiếm tiền từ sai số.",
-    "Cậu dùng hai màu than đánh dấu phần chắc và phần chưa biết. Miên nhìn bản đồ loang lổ, bảo cuối cùng nó trông giống hòn đảo thật: có chỗ đứng được, có chỗ phải dò chân."
+    "Bản đồ bác Sen giữ không vẽ nhà cửa, chỉ có đường cong xuyên bụng đảo và từng cặp số sát mỗi đường. Kha tưởng số đầu là tải được phép chuyển, số sau là mức còn thiếu. Cậu định chép vào sổ thì bác Sen giữ mép giấy.",
+    "“Đừng đọc như sổ cân, cháu.” Bác Sen chỉ chữ nhỏ ghi độ chùng và góc neo. Kha ngồi cạnh bác xem sơ đồ đường neo, lần theo đường cong tới trụ đá. Dùng nhầm hai con số ấy có thể bẻ trụ: một số cho biết dây võng bao nhiêu, số kia cho biết lực kéo lệch về phía nào.",
+    "Kha hỏi bản đồ còn dùng gì nếu không chỉ neo yếu. Bác Sen gõ điểm cuối đường cong: nó chỉ nơi phải đo và hướng đo. Muốn kết tội một neo, họ cần số đo hôm nay, không thể lấy mực cũ thay trụ đá.",
+    "Họ chia việc ngay trong bếp. Miên đo ngoài cầu, Du xin bản ghi cũ ở trạm công cộng, Kha dựng dây dọi cạnh bàn, bác Sen ngồi đối chiếu vì không đi xa nổi. Miên buộc sổ vào cổ tay; Du ghi giờ bắt đầu lên phiếu riêng.",
+    "“Mỗi tiếng chuông, ghi một lần.” Du nhắc cả ba phải ghi cùng lúc, dù số đẹp hay xấu. Nếu đo khác giờ, một xe hàng đi qua cũng đủ làm kết quả lệch, rồi kho sẽ vin vào khoảng lệch ấy để bảo họ tự dựng chuyện. Kha đặt bút cạnh sổ và không sửa số đầu tiên.",
+    "Tiếng chuông đầu vừa dứt, dây dọi trong bếp lệch về phía cửa. Ngoài cầu, Miên ghi độ lệch ngược hẳn. Kha nghĩ cô ghi sai phía, định chạy ra gọi. Bác Sen giữ tay áo cậu, nhắc chưa tới lượt đối chiếu, đừng biến một số lạ thành lời buộc tội.",
+    "Miên về với môi tái, tóc dính muối. Kha chỉ vào dòng của cô. Miên không cãi ngay; cô xoay bản sao một vòng trên bàn, đặt mũi bắc cạnh hướng cầu thật. Mũi tên đã bị chép ngược: số của cô đúng với mặt đất, sai với tờ giấy.",
+    "“Mày suýt sửa số của tao cho khớp một mũi tên sai.” Miên nói, giọng khàn vì lạnh. Kha im lặng, gạch dòng nhận xét vội của mình nhưng giữ nguyên số đo gốc. Cậu ghi thêm nguyên nhân phát hiện ở cột bên cạnh, để người đọc sau biết vì sao hai hướng không khớp.",
+    "Du đem bản gốc đến lúc mặt trời tắt, tay áo dính bụi trạm. Dấu sửa mũi tên trên bản sao có cùng nét mực với chữ ký nghiệm thu của kho. Anh đặt hai tờ cạnh nhau, đọc số lô và ngày sao chép cho bác Sen ghi biên bản.",
+    "“Niêm phong tờ sao ngay.” Du nói, đã lấy sẵn sáp và dây buộc. Bác Sen lắc đầu: phải xin bản có chứng nhận để còn tài liệu làm việc. Nếu mất bản duy nhất giữa lúc tranh cãi quyền giữ, cả bốn sẽ phải đo lại từ đầu, còn kho có thêm thời gian đổi hiện trạng.",
+    "“Nếu kho đòi lại tờ sao trong đêm thì sao?” Du hỏi. Bác Sen đáp sẽ ghi ai giữ, từ giờ nào, không ai sửa thêm một nét. Cuối cùng Du niêm phong bản gốc cùng biên bản đối chiếu; tờ sao nằm trong ống giấy bác Sen giữ, có chữ ký của cả bốn ở mép ngoài.",
+    "Đêm đó Kha tô lại đường neo bằng than, nghe hạt đỗ lăn về phía cửa. Trong ký ức của Bách, bản vẽ thường sai vì sao chép quá nhiều lần. Ở Bãi Vành cũng có sai số do chép tay, nhưng dấu mực sửa mũi tên khiến cậu không tin mọi sai lệch đều vô tình.",
+    "Cậu dùng than đen đánh dấu phần đã đo khớp, than đỏ khoanh phần chưa biết. Có đường mới đo một đầu, có trụ chưa tới được vì gió. Kha để khoảng trống trắng, không tô kín cho đẹp.",
+    "Miên bưng nước ấm tới, bảo bản đồ loang lổ cuối cùng giống đảo thật. Có chỗ đứng được, chỗ phải dò chân, chỗ chưa nên bước vào vì mũi tên in sẵn. Cô đặt chén xa mép giấy.",
+    "“Mai tao đo lại điểm ngoài cầu trước.” Miên tự ghi tên mình cạnh điểm ấy. Kha muốn đi cùng, nhưng bác Sen bảo cậu ở bếp giữ dây dọi và đối chiếu giờ. Cậu nhận việc, dù vẫn muốn tận mắt thấy trụ đá. Bản đồ không còn là lời hứa an toàn, chỉ là danh sách nơi phải kiểm chứng.",
+    "Trước khi ngủ, Kha cuộn tờ sao vào ống giấy và đưa bác Sen cất. Ngoài cửa, hạt đỗ lại lăn một đoạn ngắn rồi dừng. Cậu chỉ ghi giờ và hướng, không ghi thành kết luận. Mai họ đo lại bằng số thật."
   ]
 };
 
@@ -25,5 +35,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 1
+  "sauDoan": 2
 };

@@ -4,13 +4,22 @@ export const CHUONG = {
   "tieuDe": "Ba cân đá",
   "arc": "arc-01",
   "noiDung": [
-    "Bác Sen cho phép Kha thử chuyển tải sau ba ngày không còn chóng mặt. Ông trải thảm cát, đặt chiếc ghế ở ngoài tầm ngã, rồi mới đưa cậu sợi đồng dài bằng gang tay. Hai đầu dây móc vào hai viên đá, mỗi viên ba cân.",
-    "“Chỉ một cân. Đếm ba hơi rồi trả.” Kha chạm cả hai viên, tưởng tượng chiếc cân trong đầu. Đá bên trái bỗng nhẹ đi. Cùng lúc ấy, viên bên phải lún xuống cát. Cậu kinh ngạc đến quên đếm; một đường nóng chạy lên cổ tay.",
-    "Bác Sen gõ lên bàn. Kha buông ý niệm. Hai viên đá giật về tải cũ, một viên lăn xuống chân. Nhờ thảm cát nó không vỡ, nhưng cú giật khiến móng tay cậu bật máu. Trên vòng đo bác vừa cài, một vạch đỏ hiện ra.",
-    "Cậu thử nâng viên nhẹ lần nữa. Nó đã nặng như ban đầu. Vậy mà cổ tay vẫn nóng. “Đá trả cân rồi. Sao cháu còn nợ?” Bác chỉ vào người cậu. “Dây chịu vật. Cháu chịu việc chuyển. Hai sổ khác nhau.”",
-    "Ông đưa một túi cát một cân, bắt Kha đeo khi đi quanh sân đủ số hơi ghi trên bảng. Mới hai vòng, lưng cậu đã ướt. Bác không cho nhờ Miên gánh hộ. Cô ngồi vá dây, thỉnh thoảng đọc lại số để cậu không đếm nhanh.",
-    "Trả hết vạch, Kha nằm trên bậc cửa, nhìn hai hòn đá vô tội. Cậu đã mong ký ức cũ cho mình một lối tắt. Nhưng phép ở đây cũng có ma sát, chỉ khác chỗ ma sát nằm trong thịt.",
-    "Miên đưa cậu khăn. “Mai học cách ngừng trước khi bị gõ bàn.” Kha định cười, rồi thấy bàn tay bác Sen run khi nhấc ấm. Chiếc nẹp đồng che đúng vùng cổ tay cậu vừa nóng. Lần đầu cậu hiểu bác không dạy bằng sách."
+    "Bác Sen chỉ cho Kha thử chuyển tải sau ba ngày không còn chóng mặt. Ông trải thảm cát, đặt ghế ngoài tầm ngã, kiểm tra cửa sổ để gió không làm lệch kết quả, rồi mới đưa cậu sợi đồng dài bằng gang tay. Kha nhìn mặt cát còn phẳng, tự nhắc mình chưa được kết luận gì trước khi bài thử bắt đầu.",
+    "Hai đầu dây móc vào hai viên đá, mỗi viên ba cân. Bác đặt chúng cách nhau vừa đủ để Kha chạm cả hai mà không phải rướn người. Miên ngồi gần cửa, giữ sổ và đồng hồ cát, không đứng trong vùng đá có thể lăn tới.",
+    "“Chỉ một cân. Đếm ba hơi rồi trả.” Bác nói rõ giới hạn trước khi cho cậu chạm dây. Kha đặt hai bàn tay lên hai viên đá, tưởng tượng chiếc cân trong đầu, cố giữ hơi thở đều như lúc tập Cảm Tải.",
+    "Đá bên trái bỗng nhẹ đi. Cùng lúc ấy, viên bên phải lún sâu hơn xuống cát. Không có khối lượng nào biến mất; phần tải chỉ đổi chỗ qua sợi đồng và hai bàn tay cậu. Kha kinh ngạc đến quên đếm, một đường nóng chạy lên cổ tay.",
+    "“Trả lại. Ngay.” Bác Sen gõ lên bàn. Kha buông ý niệm, hai viên đá giật về tải cũ. Một viên lăn xuống chân ghế, nhờ thảm cát nên không vỡ, nhưng cú giật khiến móng tay cậu bật máu.",
+    "Trên vòng đo bác vừa cài, một vạch đỏ hiện ra. Kha thử nâng viên đá bên trái lần nữa; nó đã nặng như ban đầu. Vậy mà cổ tay vẫn nóng, như thể cơ thể cậu còn giữ một món nợ không nhìn thấy.",
+    "“Đá trả cân rồi. Sao cháu còn nợ?” Cậu hỏi, vừa thổi lên móng tay. Bác chỉ vào ngực cậu, nói dây chịu vật, còn người chịu việc chuyển. Hai sổ khác nhau, không thể lấy việc đá trở lại cũ để xóa phần thân thể đã trả.",
+    "Bác đưa một túi cát một cân, bắt Kha đeo khi đi quanh sân đủ số hơi ghi trên bảng. Mới hai vòng, lưng cậu đã ướt, chân bước chậm lại. Bác không cho nhờ Miên gánh hộ, vì nợ trong người Kha không chuyển sang người khác được.",
+    "“Hai vòng rồi, giữ nhịp thở.” Miên đọc số. Miên ngồi vá dây, mắt vẫn dõi theo bước chân cậu quanh sân. Cô không chọc ghẹo khi Kha phải dừng uống nước. Bác Sen kiểm tra vạch đỏ sau mỗi vòng, chỉ cho cậu tiếp tục khi hơi thở đã đều.",
+    "Kha muốn đeo thêm cát để trả nhanh hơn. Bác lắc đầu, nói trả đúng nhịp quan trọng hơn trả vội; nếu ngất giữa sân, vạch nợ vẫn còn mà người lại thêm thương tích. Cậu đành đi tiếp từng vòng chậm.",
+    "Khi vạch chỉ nhạt xuống mà chưa tắt, Kha nằm trên bậc cửa, nhìn hai hòn đá vô tội. Cậu đã mong ký ức cũ cho mình một lối tắt, nhưng phép ở đây cũng có ma sát, chỉ khác chỗ ma sát nằm trong thịt và hơi thở.",
+    "“Mai học cách ngừng trước khi bị gõ bàn.” Miên đưa cậu khăn, giọng không còn gắt như hôm ở cầu. Kha định cười, rồi thấy bàn tay bác Sen run khi nhấc ấm nước bằng tay lành.",
+    "Chiếc nẹp đồng che đúng vùng cổ tay cậu vừa nóng. Lần đầu Kha hiểu bác không dạy bằng sách; ông biết cảm giác nợ tải chạy lên tay, biết cả lúc phải dừng trước khi ba vạch thành bốn.",
+    "Cậu hỏi giới hạn ba cân có phải chỉ là lời dọa không. Bác đáp ba cân là mức cậu được phép thử trong điều kiện có người trông, không phải lời hứa cơ thể sẽ chịu được mọi lần. Mệt, đói hay thiếu ngủ đều làm giới hạn thấp xuống.",
+    "Kha ghi lại số hơi, lượng chuyển và vết máu ở móng tay. Cậu không gạch phần quên đếm. Nếu muốn người khác tin kết quả, cậu phải giữ cả lỗi của mình trong sổ.",
+    "Trước khi cất đá, bác Sen tháo sợi đồng và kiểm tra hai đầu móc. Kha nhìn viên đá bên phải còn in vết lún trên cát. Một cân đã đi qua tay cậu và để lại giá, dù cuối cùng mọi vật đều trở về chỗ cũ. Bác Sen treo túi cát cạnh cửa, nhắc cậu ăn tối, ngủ đủ rồi trưa mai trả vòng cuối trước buổi tập sau."
   ]
 };
 
@@ -26,5 +35,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 1
+  "sauDoan": 2
 };
