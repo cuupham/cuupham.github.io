@@ -78,3 +78,19 @@ test('short mobile Welcome blends the artwork into the dark background', async (
   expect(backgrounds.transition).toContain('rgb(43, 51, 45)');
   await expect(page.getByRole('link', { name: 'Vào kho sáng tác →' })).toBeInViewport();
 });
+
+test('Welcome exposes one open button and keeps the gift artwork clickable', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  const openButton = page.getByRole('button', { name: 'Mở hộp quà', exact: true });
+  await expect(openButton).toHaveCount(1);
+  await expect(openButton).toBeVisible();
+  await openButton.press('Enter');
+  await expect(page.locator('#library-title')).toBeFocused();
+
+  await page.reload();
+  await expect(openButton).toBeVisible();
+  await page.locator('.gift-target').click();
+  await expect(page.locator('#library')).toBeVisible();
+  await expect(page.locator('#library-title')).toBeFocused();
+});
