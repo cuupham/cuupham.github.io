@@ -39,7 +39,6 @@ const library = document.querySelector('#library');
 const scene = new WelcomeScene(welcome.querySelector('.welcome-scene'));
 const gate = new WelcomeGate(welcome, library, scene);
 const about = document.querySelector('#ve');
-const replay = document.querySelector('#welcome-replay');
 
 function showLibraryDeepLink() {
   const target = location.hash === '#ve' ? about : location.hash === '#library' ? library : null;
@@ -52,15 +51,6 @@ function showLibraryDeepLink() {
 // The greeting is per visit; entry never writes a seen flag.
 if (!showLibraryDeepLink()) gate.show();
 
-replay.hidden = false;
-replay.addEventListener('click', () => {
-  if (location.hash === '#ve' || location.hash === '#library') {
-    const url = new URL(location.href);
-    url.hash = '';
-    history.replaceState(history.state, '', url);
-  }
-  gate.replay();
-});
 window.addEventListener('hashchange', showLibraryDeepLink);
 
 initThemeToggle();

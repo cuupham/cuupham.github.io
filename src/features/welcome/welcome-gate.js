@@ -22,11 +22,6 @@ export class WelcomeGate {
     });
   }
 
-  replay() {
-    this.show();
-    this.welcome.querySelector('.welcome-action [data-enter]').focus();
-  }
-
   show() {
     this.#visitId += 1;
     this.#entering = false;

@@ -45,7 +45,7 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/sudoku.css">
+  <link rel="stylesheet" href="/assets/styles/sudoku.css?v=6ceeaff36892">
   <script type="module" src="/src/pages/sudoku.js"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -71,65 +71,73 @@
           <li aria-current="page">Sudoku</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Sudoku</h1>
-      </div>
-      <div class="game-meta">
-        <span>Trí tuệ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="sudoku-difficulties" role="group" aria-label="Độ khó">
-        <button type="button" data-difficulty="easy" aria-pressed="true">Dễ</button>
-        <button type="button" data-difficulty="medium" aria-pressed="false">Vừa</button>
-        <button type="button" data-difficulty="hard" aria-pressed="false">Khó</button>
-      </div>
-      <div class="hud" role="group" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Thời gian</span><span class="sudoku-stat" id="timer">00:00</span></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><span class="sudoku-stat" id="best-time">—</span></p>
-        <p class="stat-chip"><span>Số lỗi</span><output id="mistakes" aria-label="Số lỗi">0/3</output></p>
-      </div>
-      <div class="play-area">
-        <div class="sudoku-board" id="board" role="group" aria-label="Bàn Sudoku 9 hàng, 9 cột" aria-describedby="game-hint"></div>
-        <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="restart" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status" role="status"></p>
-            <p class="overlay-sub" id="result-time"></p>
-            <button class="button" id="restart" type="button" aria-describedby="game-status result-time" data-game-cta>Chơi lại</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="sudoku-stage">
+        <div class="sudoku-rail sudoku-info">
+          <div class="sudoku-head">
+            <div class="game-heading">
+              <h1 id="game-title">Sudoku</h1>
+            </div>
+            <div class="game-meta">
+              <span>Trí tuệ</span>
+              <span data-game-record></span>
+              <span data-game-played hidden>Đã chơi</span>
+            </div>
+          </div>
+          <div class="sudoku-difficulties" role="group" aria-label="Độ khó">
+            <button type="button" data-difficulty="easy" aria-pressed="true">Dễ</button>
+            <button type="button" data-difficulty="medium" aria-pressed="false">Vừa</button>
+            <button type="button" data-difficulty="hard" aria-pressed="false">Khó</button>
+          </div>
+          <div class="hud" role="group" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Thời gian</span><span class="sudoku-stat" id="timer">00:00</span></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><span class="sudoku-stat" id="best-time">—</span></p>
+            <p class="stat-chip"><span>Số lỗi</span><output id="mistakes" aria-label="Số lỗi">0/3</output></p>
+          </div>
+          <p class="game-hint" id="game-hint">
+            <span class="game-control-line"><strong>Bàn phím / chuột</strong> Chọn ô, nhập 1–9; dùng mũi tên để di chuyển, Backspace/Delete để xóa.</span>
+            <span class="game-control-line"><strong>Cảm ứng</strong> Chạm ô, rồi chạm số. Nếu bàn bị cắt ở cạnh phải, vuốt ngang để xem đủ 9 cột.</span>
+            <span class="game-hint-detail">Điền đủ 1–9 ở mỗi hàng, cột và khối 3×3. Ghi chú để thử số; Gợi ý điền số đúng. Sai 3 lần thì hết ván.</span>
+          </p>
+        </div>
+        <div class="play-area sudoku-play-area">
+          <div class="sudoku-board" id="board" role="group" aria-label="Bàn Sudoku 9 hàng, 9 cột" aria-describedby="game-hint"></div>
+          <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="restart" data-replay="restart">
+            <div class="overlay-panel">
+              <p id="game-status" role="status"></p>
+              <p class="overlay-sub" id="result-time"></p>
+              <button class="button" id="restart" type="button" aria-describedby="game-status result-time" data-game-cta>Chơi lại</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" id="new-game" data-toolbar-native data-game-cta>Ván mới</button>
-        <button id="sound-toggle" type="button" aria-pressed="true" aria-label="Âm thanh">Âm thanh</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Chọn ô bằng chuột hoặc phím mũi tên; nhập 1–9, nhấn Backspace hoặc Delete để xóa.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào ô rồi dùng bảng số. Trên màn hình hẹp, vuốt ngang bàn để xem đủ 9 cột.</span>
-        <span class="game-hint-detail">Mỗi hàng, cột và khối 3×3 phải có đủ số 1–9. Ghi chú lưu số đang cân nhắc; Gợi ý điền số đúng. Sai 3 lần thì hết ván.</span>
-      </p>
-      <div class="sudoku-pad" id="number-pad" role="group" aria-label="Bàn phím số">
-        <button type="button" data-number="1">1</button>
-        <button type="button" data-number="2">2</button>
-        <button type="button" data-number="3">3</button>
-        <button type="button" data-number="4">4</button>
-        <button type="button" data-number="5">5</button>
-        <button type="button" data-number="6">6</button>
-        <button type="button" data-number="7">7</button>
-        <button type="button" data-number="8">8</button>
-        <button type="button" data-number="9">9</button>
-      </div>
-      <div class="game-actions sudoku-actions">
-        <button type="button" id="erase">Xóa</button>
-        <button type="button" id="notes" aria-pressed="false">Ghi chú</button>
-        <button type="button" id="hint">Gợi ý (2)</button>
+        <div class="sudoku-rail sudoku-input">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" id="new-game" data-toolbar-native data-game-cta>Ván mới</button>
+            <button id="sound-toggle" type="button" aria-pressed="true" aria-label="Âm thanh">Âm thanh</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <div class="sudoku-pad" id="number-pad" role="group" aria-label="Bàn phím số">
+            <button type="button" data-number="1">1</button>
+            <button type="button" data-number="2">2</button>
+            <button type="button" data-number="3">3</button>
+            <button type="button" data-number="4">4</button>
+            <button type="button" data-number="5">5</button>
+            <button type="button" data-number="6">6</button>
+            <button type="button" data-number="7">7</button>
+            <button type="button" data-number="8">8</button>
+            <button type="button" data-number="9">9</button>
+          </div>
+          <div class="game-actions sudoku-actions">
+            <button type="button" id="erase">Xóa</button>
+            <button type="button" id="notes" aria-pressed="false">Ghi chú</button>
+            <button type="button" id="hint">Gợi ý (2)</button>
+          </div>
+        </div>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
