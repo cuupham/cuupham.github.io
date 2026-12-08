@@ -15,8 +15,6 @@
   padding-block-start: .5rem;
 }
 
-.gold-title-edition { white-space: nowrap; }
-
 .dao-vang-game .game-stage {
   display: flex;
   flex-direction: column;
@@ -314,7 +312,6 @@
   .gold-mine-overlay .gold-opening-guide .gold-opening-guide-title,
   .gold-mine-overlay[data-game-state="paused"] .gold-opening-guide :is(.gold-opening-pause, .gold-guide-goal) { display: none; }
   .gold-deck-header .game-heading h1 { font-size: .875rem; white-space: nowrap; }
-  .gold-deck-header .gold-title-edition { display: none; }
   .gold-actions .button { min-height: var(--touch); }
   .gold-actions { gap: .25rem; margin-top: .375rem; }
   .gold-actions .button { font-size: .73rem; }
