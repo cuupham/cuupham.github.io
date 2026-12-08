@@ -80,6 +80,7 @@ test('story overview reuses three readable cover images at 390px', async ({ page
 for (const [id, height, alt] of [
   ['huong-dan-doc-truyen', 328, /Cài đặt đọc/],
   ['theo-doi-truyen-dang-ra', 320, /Lọc theo trạng thái/],
+  ['tim-truyen-theo-the-loai', 328, /Lọc theo thể loại/],
 ]) {
   test(`article guide renders the ${id} diagram without overflow at 320px`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 740 });
