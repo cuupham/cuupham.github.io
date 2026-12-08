@@ -35,3 +35,8 @@ Mốc mã nguồn: main `fb64b67` (18 truyện, 4.970 chương, 108 bài viết)
 - Thêm dấu mở/đóng vào `details/summary`, giữ cấu trúc HTML gốc và dấu focus. Ô lọc hẹp tự xuống hàng, các điều khiển giữ tối thiểu 44px.
 - Aa và mục lục dùng cùng tông với nền đọc đang chọn. Liên kết trong bài có gạch chân rõ. Cột “Bài viết liên quan” có hai ô ở tablet, ba ô ở desktop; cột văn xuôi không rộng thêm.
 - Kiểm hồi quy ở 320/390/1440px với giao diện sáng/tối; các kiểm tra tương phản hiện có tiếp tục chạy trong CI. Không sửa tựa đề, nội dung hoặc URL.
+
+## Bổ sung: menu bộ lọc và dòng chữ lẻ
+
+- Hai dropdown Kho truyện và menu sắp xếp Bài viết dùng cùng cách trình bày khi mở: nền theo chế độ sáng/tối, góc bo, khoảng cách đủ bấm và dấu chọn rõ. Dùng [select có thể tùy kiểu](https://developer.chrome.com/blog/a-customizable-select), không thay bằng menu JavaScript. Trình duyệt chưa hỗ trợ giữ menu hệ thống và đầy đủ chức năng.
+- Cân dòng ở phần giới thiệu ngắn của Trang chủ, Kho truyện và Bài viết, để cụm “thử nghiệm” không rớt một từ riêng. Không dàn lại nội dung chương hoặc phần mô tả Game.
