@@ -47,8 +47,12 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     filter: item => {
       if (category && item.category !== category) return false;
       const terms = normalize(search.value).trim().split(/\s+/);
-      const searchable = normalize([item.title, item.id.replaceAll('-', ' '), item.excerpt, item.description].join(' '));
-      return terms.every(term => searchable.includes(term));
+      const searchable = normalize([item.title, item.id.replaceAll('-', ' '), item.excerpt].join(' '));
+      // Descriptions match from a word boundary: in Vietnamese, “rắn” must
+      // not match the middle of “tránh” after accent folding.
+      const descriptionWords = normalize(item.description ?? '').split(/[^\p{L}\p{N}]+/u);
+      return terms.every(term => searchable.includes(term)
+        || descriptionWords.some(word => word.startsWith(term)));
     },
     order: () => sort.value,
     urlState: { restore: restoreFromUrl, write: writeToUrl },
