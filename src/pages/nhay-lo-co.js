@@ -13,6 +13,9 @@ const TRACK_X = 172;
 const TRACK_Y = 218;
 const VISIBLE_TILES = 8;
 
+const game = document.querySelector('.nhay-lo-co-game');
+const siteHeader = document.querySelector('.site-header');
+const deck = document.querySelector('.hop-deck');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#track');
 const context = canvas.getContext('2d');
@@ -104,6 +107,19 @@ function updateHud() {
   bestOutput.value = best;
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (isPlaying()) return;
   unlockAudio();
@@ -113,7 +129,7 @@ function startRound() {
     distance: 0,
     lives: LIVES,
     tiles: ['safe', 'safe', 'safe'],
-    approachAt: performance.now(),
+    approachAt: 0,
     motion: null,
   };
   fillTrack(round.tiles);
@@ -121,8 +137,10 @@ function startRound() {
   overlay.hidden = true;
   canvas.tabIndex = 0;
   canvas.focus({ preventScroll: true });
-  status.textContent = 'Đang chơi. Canh viền vàng để nhảy.';
+  status.textContent = 'Canh viền vàng để nhảy.';
   updateHud();
+  showPlayDeck();
+  round.approachAt = performance.now();
   paint(round.approachAt);
   requestAnimationFrame(tick);
 }
@@ -131,8 +149,8 @@ function finishRound() {
   playArea.dataset.phase = 'finished';
   canvas.tabIndex = -1;
   gameStatus.textContent = 'Hết ván!';
-  summary.textContent = `Bạn đã vượt ${round.distance} ô và ghi ${round.score} điểm.`;
-  status.textContent = `Hết ván. ${summary.textContent}`;
+  summary.textContent = `Qua ${round.distance} ô · ${round.score} điểm.`;
+  status.textContent = 'Hết ván.';
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
@@ -288,7 +306,7 @@ function drawTiming(progress, inWindow) {
   roundedRect(barX, barY, barWidth, 8, 4, '#152634');
   roundedRect(windowX, barY, barWidth * (1 - JUMP_WINDOW), 8, 4, '#ffe08d');
   roundedRect(barX + progress * barWidth - 4, barY - 4, 8, 16, 4, '#fff8e5', '#223547');
-  context.font = 'bold 24px system-ui, sans-serif';
+  context.font = 'bold 30px system-ui, sans-serif';
   context.textAlign = 'center';
   context.fillStyle = inWindow ? '#ffe08d' : '#e0e9ec';
   context.fillText(inWindow ? 'Nhảy!' : 'Canh nhịp', width / 2, 114);
@@ -327,6 +345,9 @@ function paint(now) {
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+document.addEventListener('fullscreenchange', () => {
+  if (isPlaying()) requestAnimationFrame(showPlayDeck);
+});
 
 canvas.addEventListener('keydown', event => {
   if (event.code !== 'Space' || event.altKey || event.ctrlKey || event.metaKey || !isPlaying()) return;
