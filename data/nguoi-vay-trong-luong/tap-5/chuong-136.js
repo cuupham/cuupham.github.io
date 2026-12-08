@@ -7,7 +7,7 @@ export const CHUONG = {
     "Công văn cuối về khoản tiền nhà tới vào ngày trước khi quyền dùng sân hết hạn. Văn phòng phân bổ chấp nhận bỏ câu chấm dứt tranh chấp cũ, đổi lại yêu cầu người xác nhận kỹ thuật ký rằng mức dự phòng ba bến không ảnh hưởng sinh hoạt tối thiểu. Tên Kha đã được in sẵn bên dưới.",
     "Cậu đọc tới đó, đặt giấy nằm phẳng trên giá. Không có bộ số mới, không có lời đồng ý của Dải Cỏ, chỉ có một chỗ trống vừa đủ cho nét ký của cậu. Chỗ trống ấy trông nhỏ hơn mọi hậu quả nó có thể kéo theo.",
     "“Ai đã điền tên?” Miên hỏi người chuyển. Người ấy chỉ mã phòng lập, không biết Kha đang nghỉ vận phép. Cô không trách anh để tránh đúng người cần hỏi. Xoan giữ biên nhận, ghi nhận có tên in trước nhưng chưa có chữ ký.",
-    "Vệ tới sau, nói họ chọn Kha vì cậu phát hiện cách tính lặp, dân có thể tin. Kha nhìn bản đo trên bàn. Việc phát hiện một nhánh thu sai không cho cậu dữ liệu về nước của Cồn Bấc hay sinh hoạt của Vai Nham và Dải Cỏ.",
+    "Vệ tới sau, nói họ chọn Kha vì cậu phát hiện cách tính lặp, dân có thể tin. Kha nhìn bản đo trên bàn.",
     "“Việc phát hiện một nhánh thu sai cho tôi quyền xác nhận nước của Cồn Bấc đủ dùng bằng cách nào?” Kha hỏi. Vệ nhìn bản đo, chưa trả lời ngay. Sự im lặng ấy làm rõ khoảng trống giữa niềm tin và thẩm quyền.",
     "“Chúng tôi cần một người chịu trách nhiệm,” Vệ nói. Kha đáp đó phải là người có dữ liệu và thẩm quyền phù hợp, không phải người đã từng làm việc có ích nên được điền vào mọi ô. Cậu từ chối ký xác nhận.",
     "Giọng cậu nhỏ vì ngực chưa đủ hơi cho một câu dài; cậu dừng rồi nói nốt: mình cũng không chấp nhận xóa phần nợ của nhóm bằng cách khiến dân những bến ấy phải mang nghĩa vụ chưa đồng ý. Miên xin người ghi giữ nguyên hai ý, không gộp thành vì bệnh nên chưa ký.",

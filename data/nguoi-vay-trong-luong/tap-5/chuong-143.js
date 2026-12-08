@@ -16,7 +16,7 @@ export const CHUONG = {
       "Miên ở lại với người dân, đúng vai đã được chọn. Cô nhận ghi riêng khoản công họp phát sinh, để Xoan không mất giờ cả buổi rồi lại phải vá tới khuya bù tiền ăn cho mọi người.",
       "“Dự thảo mới: tương trợ có giới hạn, đồng ý riêng, kỹ thuật tối thiểu tách khỏi thu hoàn trả, mọi nguồn bảo đảm nêu tên,” Chử nói cuối chiều. Chưa là quy chế cả vùng, chưa trả xong cước Hõm Chìm, nhưng mẫu tự động cũ không được dùng cho hồ sơ đang xét trong lúc hỏi lại.",
       "Vệ ký xác nhận đã nhận nội dung để chuyển. Tụ kiểm dòng cuối rồi mới đưa bút cho Nhót, không còn coi việc đọc chậm là điều phải xin lỗi.",
-      "“Ai giữ bản tới các bến sau cuộc họp?” Trầm hỏi. Miên đề nghị chính nơi nhận xác nhận bằng thư, không chỉ văn phòng tự ghi đã gửi. Chử thêm ô hồi nhận vào danh mục;",
+      "“Ai giữ bản tới các bến sau cuộc họp?” Trầm hỏi. Miên đề nghị chính nơi nhận xác nhận bằng thư, không chỉ văn phòng tự ghi đã gửi. Chử thêm ô hồi nhận vào danh mục.",
       "Mận đọc, nói hội mình có thể trả lời trong chuyến thư kế nếu gió cho qua, chẳng ai sửa điều kiện ấy thành ngày chắc chắn.",
       "Kha đã về phòng theo giờ Thoa giao, không nghe phần dọn sân. Miên không gọi cậu ra để chứng kiến kết quả; quyết định của buổi họp nằm trong giấy tờ và những người còn ở lại, không cần cậu đứng đó mới có hiệu lực.",
       "Trời đã tối khi khách ra về. Hinh giúp dọn bát, dừng ở bàn có các phiếu màu vì sợ làm đổ nước. Xoan chuyển hồ sơ lên giá khô trước, sau đó cùng nó lau mặt bàn. Miên nhìn những tờ phản đối vẫn còn đủ trong tập, biết cuộc họp hôm nay không thành vì họ tìm được cách làm mọi người muốn cùng một thứ. Nó chỉ có thể đi tiếp khi cả người chưa đồng ý còn giữ được phần chữ của mình và người nhận tiền chịu nhớ chữ ấy vào lần lĩnh sau."

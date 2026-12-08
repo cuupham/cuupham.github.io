@@ -16,9 +16,9 @@ export const CHUONG = {
     "“Mẫu chung không sửa. Cứ ký rồi bổ sung sau.” Người phụ trách nói. Tụ bước tới, hỏi một bao được bao nhiêu bữa. Miên không kéo anh đi; cô xin một bản trắng và giá than bán thường.",
     "Họ mua một phần nhỏ bằng tiền chung đã thống nhất. Tụ xách túi, bước nhanh hơn những người còn lại. Về bến, anh nói trước mọi người rằng họ bỏ lỡ than rẻ vì một dòng giấy.",
     "Miên đặt bản trắng giữa mâm, nhờ bà Dẻ đọc câu xác nhận. Bà đọc vấp chữ ổn định, rồi ngẩng lên hỏi ai sẽ chịu trách nhiệm đưa cháu mình lên tầng đay tối nay. Tụ nhìn ra cửa. Không ai buộc anh xin lỗi. Anh ngồi xuống, nhận phần vá lại chiếc dép cho đứa trẻ.",
-    "Lúc chuyển đồ, chủ hiệu giặt trải bao sạch lên ghế cho Hinh ngồi, dặn bà Dẻ đừng đặt thuốc cạnh xà phòng. Bà lấy chìa khóa bếp cũ từ túi, định dùng nó ghim dây chăn vào thành ghế.",
+    "Khi ghé xem gian sau hiệu giặt trước lúc chốt chỗ, chủ hiệu trải bao sạch lên ghế cho Hinh ngồi, dặn bà Dẻ đừng đặt thuốc cạnh xà phòng. Bà lấy chìa khóa bếp cũ từ túi, định dùng nó ghim dây chăn vào thành ghế.",
     "“Dùng kẹp này thay chìa, bà.” Miên tìm một kẹp gỗ đưa thay. Bà vuốt chiếc chìa, bỏ lại trong túi áo. Cô không hỏi căn bếp dưới kia còn bao giờ mở được; tối nay bà chỉ cần giữ nó nguyên vẹn qua một lần dời giường nữa.",
-    "Hai đường đi bắt đầu tách ra từ gian chờ: một đường lên tầng đay, một đường tới gian sau hiệu giặt. Miên kiểm lại tên người đón ở mỗi đầu, không để ai tự tìm trong lúc trời sắp tối.",
+    "Nếu chốt được hai giường thấp, hai đường đi sẽ tách ra từ gian chờ: một đường lên tầng đay, một đường tới gian sau hiệu giặt. Miên ghi tên người đón dự kiến ở mỗi đầu, không để ai tự tìm trong lúc trời sắp tối.",
     "Cuối buổi, Miên tìm được hai giường ở gian sau hiệu giặt, đổi bằng công sửa dây phơi và tiền thuê theo tuần. Chủ hiệu yêu cầu kiểm bệnh sốt trước khi nhận cháu bà Dẻ, Thoa sẽ làm việc ấy. Kha nghe cô kể cái thang, dùng đầu bút vẽ hai mươi bảy vạch rồi dừng. Cậu chưa từng thấy chỗ ở ấy mà đã hiểu vì sao không thể ghi một địa chỉ duy nhất cho cả đoàn. Miên cất bản đồ vào túi, chuẩn bị đưa mọi người đi bằng hai đường có người đón."
   ]
 };

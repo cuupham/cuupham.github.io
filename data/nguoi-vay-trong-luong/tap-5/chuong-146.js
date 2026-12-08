@@ -15,10 +15,10 @@ export const CHUONG = {
       "Kha không tới cổng. Tin đám đông đến qua người trọ, cậu nghe cùng Thoa rồi nhờ chuyển bản giới hạn kỹ thuật nếu Chử cần. Không có yêu cầu cậu vận phép, sân giàn cũng chưa được khảo sát theo cấu hình mới.",
       "Cậu giữ buổi theo dõi sau tập, không lấy tiếng ồn ngoài kia làm bằng chứng rằng mình phải phá lịch. Trong phòng, cậu sửa hai câu tóm tắt để ai đọc cũng biết giữ phần nào, ký đúng vai người góp bản giải thích chứ không người ra quyết định.",
       "“Khoản vận hành thật trả theo lượt, khoản tranh chấp ghi biên nhận riêng; bản phản đối không gọi là chống lệnh,” Chử nói tới trưa, khi giàn mở lại. Không phải mọi người đồng ý; một số quay về, một số nộp rồi ghi phản đối. Đường cứu hộ vẫn phải không bị chắn.",
-      "Miên giao phần dây lại cho người trực, tính công phát sinh với xưởng đã thuê mình. Cô có bàn tay trầy vì giữ móc rào, không biến vết ấy thành lý do đòi người dân phải nghe cô trong lần sau.",
+      "Miên giao phần dây lại cho người trực, tính công phát sinh với xưởng đã thuê mình. Cô có bàn tay trầy sau lúc giữ vạt áo người trẻ và kiểm chốt rào, không biến vết ấy thành lý do đòi người dân phải nghe cô trong lần sau.",
       "“Ghi góp nếu bà thật sự muốn, không ghi thành hàng mua chưa trả,” Xoan nói với người chở rau lúc sáng gửi ít lá dập còn ăn được cho bếp. Bà đọc lại dòng, đồng ý rồi quay về xe.",
       "Một món nhỏ đi qua sân bằng cách đủ rõ để người nhận không phải đoán ngày nào sẽ có người tới đòi.",
-      "Trước bữa tối, Miên rửa tay trầy và kiểm lại chốt rào cơ cùng người trực. Cô không ở lại cổng để nhận lời cảm ơn hay trách móc; ca của cô đã bàn giao, phần còn lại thuộc người quản giàn. Về sân nhà cân, cô ngồi xuống nghỉ trước khi ăn.",
+      "Trước bữa tối, Miên rửa tay trầy ở sân nhà cân rồi ngồi xuống nghỉ trước khi ăn. Ca ở cổng đã bàn giao cho người quản giàn; cô không quay lại để nhận lời cảm ơn hay trách móc.",
       "Buổi tối, Nhót đem bánh bán còn tới sân, phần đã nguội để giá thấp đúng thỏa thuận với Dẻ. Anh hỏi Kha hôm nay không ra có khó chịu không. Cậu nói có, rồi hỏi anh đọc trước người đông có run không. Anh xòe hai tay, cười vì giờ còn nhớ dòng suýt đọc nhầm. Họ ăn từng miếng bánh bên nồi nước, chia hai cảm giác chẳng giải quyết nhau nhưng bớt nặng khi nói được. Ngoài ngõ, giàn hàng chạy chậm, tiếng bánh không còn bị tiếng người lấp hết như buổi sáng."
   ]
 };

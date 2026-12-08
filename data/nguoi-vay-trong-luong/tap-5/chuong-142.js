@@ -18,7 +18,7 @@ export const CHUONG = {
       "“Vì sao?” Hạc hỏi. Kha chỉ chỗ tay vừa rung rồi nói nếu đổi hai thứ sẽ không biết phần nào khiến cơ thể đáp khác. Bồng xin chép câu đó vào phương án của mình; Hạc gật đầu, nhưng vẫn ghi quyết định theo lịch đánh giá chứ không theo hứng thú của lớp.",
       "Người quét sân muốn gom phấn sau buổi, Hạc xin giữ tới khi bản vị trí được sao đủ. Ông trả công phần chờ từ chi phí lớp. Kha nhìn người ấy nhận tiền rồi nghỉ dưới mái, nhớ rằng những người đứng ngoài phép cũng có thời gian không thể xin miễn chỉ vì bài học của mình quan trọng.",
       "Kha nhìn lại vệt phấn ba thước trước khi rời sân.",
-      "Sen kiểm lại đai túi bằng tay trái trước khi rời sân.",
+      "Miên ghi giờ rời sân vào sổ ca, không ghi hai nhịp ấy thành một buổi làm việc.",
       "Trên đường về, Sen hỏi cháu có thấy mình của trước tai nạn trở lại không. Kha suy nghĩ rồi đáp không hẳn, cậu vẫn phải biết mình của hôm nay làm được tới đâu. Ông gật, sửa lại đai túi bằng tay trái. Miên đi phía bên kia, mang hộp dụng cụ với giá công ghi như thường. Cả ba dừng ăn dưới mái trước khi về sân. Không ai kể hai nhịp ấy như chiến thắng làm phổi lành; Kha vẫn chọn ghế tránh gió và nhờ bác rót nước khi tay mình bắt đầu mỏi."
   ]
 };
