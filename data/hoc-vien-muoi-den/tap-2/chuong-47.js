@@ -10,8 +10,8 @@ export const CHUONG = {
     "Đằm đề nghị đổi thứ tự dỡ khi xe có bình nhà bệnh. Người giao cá lo hàng hỏng, hỏi ai nhận phần mất. Nhóm không đặt bệnh nhân và ngư dân thành hai phía phải cãi nhau ngoài bến, cũng không lấy công của bên này bù cho bên kia bằng lời hứa.",
     "“Đo cả thời gian tách tuyến,” Tầm nói, ghi điểm chờ, số lần mở nắp và người giữ niêm ở từng chặng. Ngạn tính phần thất thoát theo thời gian, không quy mọi hao hụt cho người mang bình.",
     "“Xe nhỏ tốn công hơn,” người kéo xe nói. “Ai trả giờ chờ nếu lối hẹp tắc?” Bình ghi câu hỏi vào dự toán thử nghiệm, nói rõ quỹ thực địa chỉ chi trong giới hạn đã duyệt. Không ai được biến thử nghiệm hai ngày thành nghĩa vụ miễn phí của người lao động.",
-    "Phương án thêm xe tốn công nhưng giảm thời gian nắp mở. Trạm cho thử hai ngày từ quỹ thực địa, giới hạn rõ, có bình dự phòng và lịch quay lại nếu tuyến tắc. Lệ dùng vòng ba nét làm ấm chỉ báo tại bàn nhận, không rút nhiệt khỏi phòng hay bệnh nhân để bù bình cạn.",
-    "Cô khai nguồn từ hộp thực địa, nơi nhận là chỉ báo, thất thoát ghi riêng. Tay cô lạnh dần, móng chưa xanh nhưng đã tới lúc phải báo nghỉ sau lượt kiểm. Tầm nhận sổ, y tá xác nhận mức tiếp nhận bằng chữ ký của mình.",
+    "Phương án thêm xe tốn công nhưng giảm thời gian nắp mở. Trạm cho thử hai ngày từ quỹ thực địa, giới hạn rõ, có bình dự phòng và lịch quay lại nếu tuyến tắc. Lệ dùng vòng ba nét đo dung lượng vào một tải thử riêng, tách vật lý khỏi chỉ báo tại bàn nhận; cô không nạp nhiệt vào chỉ báo dùng để xác nhận, cũng không rút nhiệt khỏi phòng hay bệnh nhân để bù bình cạn.",
+    "Cô khai nguồn từ hộp thực địa, nơi nhận là tải thử riêng, thất thoát ghi riêng và không dùng màu chỉ báo để kết luận dung lượng. Tay cô lạnh dần, móng chưa xanh nhưng đã tới lúc phải báo nghỉ sau lượt kiểm. Tầm nhận sổ, y tá xác nhận mức tiếp nhận bằng số đo dung lượng, niêm và thời gian giao, rồi ký tên mình.",
     "Lượt giao đầu tới sớm, nhưng xe nhỏ phải chờ qua một lối hẹp. Tầm ghi điểm tắc, không chỉ giữ con số đẹp ở cuối. Y tá xác nhận bình đủ mức tiếp nhận, chưa nói tiết kiệm được nhiên liệu sau một chuyến, vì một chuyến chưa đủ để kết luận.",
     "“Đủ cho buổi thay băng này,” y tá nói. “Chưa đủ để hứa ngày mai.” Lệ viết đúng giới hạn ấy vào báo cáo thử nghiệm. Niềm vui nhỏ trong phòng chờ không bị thổi thành bằng chứng toàn tuyến đã sửa xong.",
     "“Giờ rời lò, giờ tới và số lần mở nắp phải tách ra,” Ngạn nói khi đối chiếu sổ. Phần nhiệt mất do chờ được tách khỏi phần lõi hỏng, để nhà bệnh không bị quy trách nhiệm cho lịch giao. Bình ký phần chứng kiến tuyến thử, không ký kết luận tiết kiệm.",
@@ -34,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 8
+  "sauDoan": 7
 };

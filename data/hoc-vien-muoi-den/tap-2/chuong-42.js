@@ -16,7 +16,7 @@ export const CHUONG = {
     "Khi kệ dùng được, nhóm chưa công bố nó giảm bao nhiêu bệnh hay tiết kiệm bao nhiêu nguồn. Họ mới thấy bình không chạm áo ướt và nhãn đọc được trọn ca. Bình nhắc từng mức kết luận, buộc Lệ sửa câu an toàn thành giảm một đường rò đã quan sát.",
     "“Một đường rò,” Ngạn đọc lại, “không phải mọi đường.” Cậu viết giới hạn ấy ngay dưới kết quả, không đẩy xuống phụ lục. Tầm thêm số phiên của nhãn và ngày buộc hai điểm, để ca sau biết bản nào đang treo trên kệ.",
     "Đêm về, chân Lệ mỏi hơn tay. Cô ngồi tháo găng, thấy vết nứt cũ se lại nhưng vẫn nhói khi chạm nước lạnh. Tầm gỡ đôi găng cứng muối phơi riêng, không để ẩm làm hỏng lớp lót; Ngạn đánh dấu khoản nhiên liệu phải mua sáng sau trong sổ chung.",
-    "“Sáng mai ai giữ hộp nguồn?” Tầm hỏi trước khi tắt đèn. Ngạn đọc lại lịch bàn giao, Lệ ký tên cạnh phần mình đã ngắt. Custody của hộp, sổ và nhãn mẫu đều có người giữ, không ai mang việc chưa khép về phòng ngủ rồi quên mất.",
+    "“Sáng mai ai giữ hộp nguồn?” Tầm hỏi trước khi tắt đèn. Ngạn đọc lại lịch bàn giao, Lệ ký tên cạnh phần mình đã ngắt. Chuỗi giữ hộp, sổ và nhãn mẫu đều có người giữ, không ai mang việc chưa khép về phòng ngủ rồi quên mất.",
     "Ngoài cửa, bến vẫn làm việc theo triều, không theo chuông trường. Tiếng xe cá đi qua khoảng trống cạnh kệ, không còn chạm chân gỗ. Lệ nghe một lúc, thấy thành quả nhỏ ấy đủ thật: một lối đi được giữ, một nhãn đọc được, một giờ công được ghi tên.",
     "Cô viết dòng cuối vào sổ: kệ ca tối dùng được trong điều kiện đã thử, chưa kết luận xa hơn. Rồi cô đặt bút xuống, để tay nghỉ đúng lịch. Bài thực địa không khép theo giờ học, nhưng người làm phép vẫn phải dừng khi cơ thể ra hiệu."
   ]
@@ -34,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 2
+  "sauDoan": 4
 };

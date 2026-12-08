@@ -17,7 +17,7 @@ export const CHUONG = {
     "“Mười hai bình, ba nơi cung ứng,” Bình nhắc khi ký phần chứng kiến. “Không phải toàn mạng.” Lệ viết phạm vi ấy lên đầu trang kết quả. Một bình tốt không xóa các bình hỏng, và vài bình hỏng không biến mọi lô Thiều Hội thành muối đen.",
     "Tối, Lệ tự gạch câu tất cả lô Thiều Hội trong bản nháp. Cô để vết gạch ở lịch sử sửa, không chép lại trang sạch để giả vờ mình chưa từng kết luận quá tay. Vết gạch ấy là một phần chứng cứ về cách nhóm học cách đo.",
     "Cô mang chiếc bình thứ bảy về giá đối chứng, đặt cạnh nhãn mã và sổ bàn giao. Nó không đứng về phía ai, chỉ giữ nhiệt đúng lượng đã nhận. Lệ kiểm lại niêm và vị trí giá trước khi ký tên người cất giữ.",
-    "“Ngày mai còn ở đây không?” Tầm hỏi. Lệ chỉ dòng custody trong sổ, nơi Bình và Đằm cùng ký nhận vị trí. Bình đối chứng không bị mang đi trình diễn hay trả về kho khi chưa có giấy, vì mất nó là mất phần bác bỏ quan trọng nhất.",
+    "“Ngày mai còn ở đây không?” Tầm hỏi. Lệ chỉ dòng bàn giao trong sổ, nơi Bình và Đằm cùng ký nhận vị trí. Bình đối chứng không bị mang đi trình diễn hay trả về kho khi chưa có giấy, vì mất nó là mất phần bác bỏ quan trọng nhất.",
     "Đèn trạm tắt dần, chiếc bình thứ bảy vẫn nằm trên giá, mặt chỉ báo nguội theo đúng thời gian. Lệ nhìn nó lần cuối, thấy thất vọng ban sáng đã thành một thứ kỷ luật: kết quả không lỗi cũng phải được giữ như kết quả có lỗi."
   ]
 };
@@ -34,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 15
+  "sauDoan": 13
 };

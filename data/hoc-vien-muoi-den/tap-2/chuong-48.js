@@ -15,7 +15,7 @@ export const CHUONG = {
     "Buổi chiều, xe dự phòng hoàn thành giao. Bình dự phòng có niêm nguyên, sổ bàn giao đủ người giữ, y tá ký nhận mức đạt. Người phu ban sáng vẫn được tính công đã làm và được hỏi riêng theo thủ tục, không bị kết tội trước bến.",
     "“Ngày mai nếu niêm rơi nữa thì sao?” y tá hỏi. Bình ghi quy trình cách ly và gọi dự phòng vào tờ hướng dẫn bàn nhận, kèm số liên lạc của trạm. An toàn phải có đường đi tiếp, nếu không người trực sẽ bị ép chọn giữa bệnh nhân và lương của người mang.",
     "Tầm thêm trên nhãn: màu mặt không thay phép đo dung lượng. Chữ vừa đủ lớn, hình bình rỗng nằm cạnh nó. Cậu buộc nhãn hai điểm, ghi số phiên và ngày sửa, để tờ cũ không còn lưu hành cạnh tờ mới.",
-    "Lệ treo tờ ở bàn nhận, nơi một bàn tay khác có thể đọc trước khi mở niêm lần tới. Cô kiểm lại giá cách ly, bình rỗng vẫn nằm riêng với nhãn chưa đạt và phiếu kiểm định. Custody của nó thuộc kiểm định cảng, không thuộc nhóm học sinh.",
+    "Lệ treo tờ ở bàn nhận, nơi một bàn tay khác có thể đọc trước khi mở niêm lần tới. Cô kiểm lại giá cách ly, bình rỗng vẫn nằm riêng với nhãn chưa đạt và phiếu kiểm định. Trách nhiệm giữ nó thuộc kiểm định cảng, không thuộc nhóm học sinh.",
     "Ngạn ghi giới hạn kết luận: một bình chỉ báo sai, hai phiếu cũ tương tự, chưa đủ kết luận toàn tuyến gian lận. Cận hay Thiều Hội không bị kéo vào khi chứng cứ chưa tới đó. Điều nhóm biết chắc chỉ là cách phát hiện và cách giữ công cho người đã giao.",
     "Tối, Lệ viết vào sổ thử nghiệm rằng ngày thứ hai không đẹp như ngày đầu. Chính vì thế nó cần ở lại trong báo cáo. Một phương pháp chỉ giữ chuyến thành công sẽ dạy người sau tin vào màu mặt, thay vì đo lượng thật.",
     "Cô tắt đèn bàn nhận sau khi bàn giao sổ cho y tá ca tối. Chiếc bình rỗng vẫn ở giá cách ly, không bị trả lẫn vào lô đạt. Ngày mai kiểm định cảng sẽ quyết phần nghi vấn; nhóm chỉ giữ dữ kiện mình đã đo."
@@ -34,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 2
+  "sauDoan": 1
 };

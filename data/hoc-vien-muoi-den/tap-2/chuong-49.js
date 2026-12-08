@@ -16,7 +16,7 @@ export const CHUONG = {
     "“Mang cả vết gạch,” Tầm nói, xếp bản nháp có câu tất cả lô đã bị gạch vào hồ sơ. Lệ gật. Lịch sử sửa cho thấy nhóm đã thu hẹp kết luận khi gặp đối chứng, không phải yếu đi mà là trung thực hơn.",
     "Bình ký phần phương án giữ giao hàng bằng bình đạt chuẩn và số gọi dự phòng. Bình không ký thay kết luận khoa học của nhóm, cũng không nhận trách nhiệm về mọi thiếu hàng mùa bấc. Mỗi chữ ký chỉ ôm phần việc người ký đã chứng kiến.",
     "Đêm, Lệ đếm lại số viên nguồn đã dùng. Bức thư mang dấu lớn không rút thêm nhiệt khỏi hộp, chỉ lấy của cô khá nhiều giờ ngủ. Cô gấp nó, tắt đèn theo lịch, để ngày mai còn đủ tay giữ bút và không đo trong trạng thái móng đã xanh.",
-    "Cô đặt bản trả lời vào hộp khô, trên cùng là danh sách dữ liệu gốc phải mang theo. Thư Cận nằm riêng trong phong bì có ghi ngày nhận. Custody rõ ràng giúp nhóm không lẫn áp lực với chứng cứ, cũng không giấu áp lực khỏi hồ sơ.",
+    "Cô đặt bản trả lời vào hộp khô, trên cùng là danh sách dữ liệu gốc phải mang theo. Thư Cận nằm riêng trong phong bì có ghi ngày nhận. Chuỗi giữ và bàn giao rõ ràng giúp nhóm không lẫn áp lực với chứng cứ, cũng không giấu áp lực khỏi hồ sơ.",
     "Trước khi ngủ, Lệ nghĩ tới nhà bệnh và chiếc bình dự phòng. Câu hỏi cung ứng của Cận vẫn cần lời đáp bằng lịch giao thật, không bằng việc làm mềm số đo. Ngày mai nhóm sẽ phải bảo vệ cả hai: dữ liệu đã đo và đường nhiệt tới người chờ trong buổi thay băng sáng mai ở nhà bệnh cuối bến."
   ]
 };

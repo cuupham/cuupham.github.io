@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Một bữa ăn thiếu dụng cụ mới",
   "arc": "arc-02",
   "noiDung": [
-    "Cha Ngạn tới Vại để xem hợp đồng hàng. Ông mời riêng con ăn tối, không gọi Lệ và Tầm. Ngạn đi sau khi bàn giao nguồn đã ngắt và ký sổ dụng cụ, không để việc gia đình làm hở custody của hộp đo. Cậu trở về muộn, chiếc hộp bút bạc không còn trong túi.",
+    "Cha Ngạn tới Vại để xem hợp đồng hàng. Ông mời riêng con ăn tối, không gọi Lệ và Tầm. Ngạn đi sau khi bàn giao nguồn đã ngắt và ký sổ dụng cụ, không để việc gia đình làm hở chuỗi giữ hộp đo. Cậu trở về muộn, chiếc hộp bút bạc không còn trong túi.",
     "“Nhà sẽ giữ đồ riêng,” Ngạn nói, đặt hai tay trống lên bàn. “Cho tới khi tôi thôi dùng tên gia đình trong tranh chấp.” Lệ nghe rõ điều kiện ấy không phải lời cắt đứt, nhưng cũng không nhẹ. Cậu vẫn là con nhà tài trợ, và xung đột ấy đã được khai trong hồ sơ.",
     "Lệ định cho mượn bút tốt nhất của mình, Tầm lấy ba cây của trạm ra trước. Dụng cụ chung có sổ giao, không biến tình bạn thành khoản vật liệu chỉ Ngạn phải chịu ơn. Cậu chọn cây cán nặng, thử nét khô một lúc lâu mới quen, đầu bút kêu nhẹ trên giấy nháp.",
     "“Cán này lệch tay,” Ngạn nói, rồi tự sửa câu. “Không, tay tôi chưa quen.” Cậu ghi số bút vào sổ chung, hỏi trước khi mượn thêm lọ mực. Việc cha giữ bút riêng không cho cậu quyền lấy dụng cụ trạm như đồ nhà.",
@@ -34,5 +34,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 2
+  "sauDoan": 3
 };

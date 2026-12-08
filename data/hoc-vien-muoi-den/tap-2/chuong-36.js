@@ -16,7 +16,7 @@ export const CHUONG = {
     "Buổi chiều, Ngạn nhận thư cha, đọc một mình trên cầu bến. Lệ mang bánh ra, không xin xem. Cô đặt gói bánh xuống ván gỗ, ngồi cách một khoảng đủ để cậu có thể im lặng mà không thấy mình bị chờ đợi phải giải thích ngay.",
     "Ngạn hỏi nếu số đo đúng mà làm người nhà mất tiền thì cậu có được buồn không. Lệ ngồi xuống, đáp có, rồi đưa cậu phần bánh còn ấm.",
     "“Tôi không muốn nhà mình thành cái cớ để sửa số,” Ngạn nói. Lệ đáp: “Vậy mình giữ số, và giữ cả phần cậu buồn ở ngoài bảng.” Cậu cười yếu, bẻ bánh làm đôi. Hai người ăn chậm, nghe tiếng bình sứ chạm nhau trong kho như những câu hỏi chưa có lời đáp.",
-    "Lệ mang bánh ra cầu bến cho Ngạn, ngồi cạnh cậu trong lúc gió thổi qua những thùng hàng có dấu nhà cậu. Cô không chạm vào thư cha, không hỏi nội dung, chỉ giữ gói bánh khỏi bị gió lật. Sự hiện diện yên lặng ấy đủ để Ngạn ăn hết phần của mình.",
+    "Gió thổi qua những thùng hàng có dấu nhà Ngạn, làm mép gói bánh trên ván gỗ khẽ lật. Lệ vẫn ngồi cạnh cậu, không chạm vào thư cha, không hỏi nội dung, chỉ giữ gói bánh khỏi bị gió cuốn. Sự hiện diện yên lặng ấy đủ để Ngạn ăn hết phần của mình.",
     "Tầm tới sau với nhãn gỗ đã chịu trọn đêm sương. Một mũi khoan làm thủng mất chữ ở tấm đầu; cậu bảo phải dời lỗ. Cả ba có một lỗi nhỏ để cùng sửa trước khi trở lại chuyện khó hơn, và tiếng cười ngắn của Ngạn làm buổi chiều bớt nặng.",
     "“Dời lỗ sang mép này,” Tầm nói, đặt tấm gỗ lên đầu gối. Ngạn giữ thước, Lệ ghi vị trí mới. Ba người làm việc của mình, không ai dùng lỗi nhãn để tránh câu chuyện gia đình, cũng không bắt câu chuyện ấy chiếm hết phần còn lại của ngày.",
     "Khi trời tối, hàng bình Thiều Hội đã vào kho, dấu nhà Ngạn khuất sau những nhãn kiểm cảng. Ngạn cất thư cha vào túi, không xé, không khoe."
