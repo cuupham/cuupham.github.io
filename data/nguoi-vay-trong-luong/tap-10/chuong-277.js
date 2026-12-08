@@ -5,10 +5,10 @@ export const CHUONG = {
   "arc": "arc-10",
   "noiDung": [
     "Miên tới Bãi Vành khi nắng đã chuyển sang bên cửa nhà Sen. Người đi cùng dừng trước bậc ngõ, đợi cô đặt túi chắc rồi mới chào về. Bác đang ngồi trên ghế thấp, chiếc ca tưới ở cạnh chân trái. Chậu cây có hai lá thủng đúng như trong thư, những lá mới cuộn nhỏ ở ngọn. Miên cúi xuống gọi bác.",
-    "“Nước trong bếp còn ấm, cứ rửa mặt trước khi nói đường đi có mệt không,” Sen bảo, nhìn cô từ đầu tới giày. Cô đặt túi xuống cạnh ghế, không vội mở lời.",
+    "“Nước trong bếp còn ấm, cứ rửa mặt trước khi nói đường đi có mệt không,” Sen bảo, nhìn cô từ đầu tới giày. Cô ngồi xuống cạnh ghế, không vội mở lời.",
     "Món củ nấu mềm được giữ trong nồi nhỏ. Bác gắp chậm bằng tay còn thuận việc nhẹ, cổ tay phải vẫn không làm được những điều ngày trước. Miên muốn đứng dậy lấy thêm bát, bác chỉ chỗ đã đặt sẵn trên kệ thấp. Hàng xóm giúp kê lại từ mùa trước, bác tự lấy được. Cô ngồi xuống ăn, nghe bác kể con mèo hay nằm chắn nắng. Nhà có những đổi thay không đợi cô về sắp xếp, và Sen nói tên từng người đã cùng bác chọn cách làm ấy.",
     "Buổi chiều Giền ghé đưa tin chuyến vật tư sắp tới đã có lịch kiểm trong phạm vi bảo trì định kỳ. Bác nghe như người ở trong cộng đồng, không nhận lại nhiệm vụ cũ.",
-    "“Cháu có thể đi dạo qua bến sau bữa ngủ không?” Miên hỏi. Giền chỉ đoạn lối đang sửa lan can và đường đi bộ đã mở, nhắc cô không vào phần công việc chỉ vì quen người.",
+    "“Đi dạo qua bến sau bữa ngủ có được không?” Miên hỏi. Giền chỉ đoạn lối đang sửa lan can và đường đi bộ đã mở, nhắc cô không vào phần công việc chỉ vì quen người.",
     "Cô gật đầu, thấy chùm khóa trên thắt lưng chị không giống bộ ngày xưa Kha thường ngồi mài dấu.",
     "Hai bác cháu ra hiên khi trời dịu.",
     "“Cháu có định nghỉ hẳn không?” Sen hỏi. Miên nói đang bàn giao từng phần, chưa biết sau sáu tuần còn nhận bao nhiêu buổi dạy.",
