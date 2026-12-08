@@ -28,6 +28,29 @@ function metrics(page) {
   })), regions);
 }
 
+function expectSameStage(actual, expected) {
+  const { y, top, bottom, ...geometry } = actual;
+  const { y: expectedY, top: expectedTop, bottom: expectedBottom, ...expectedGeometry } = expected;
+  expect(geometry).toEqual(expectedGeometry);
+  // Chromium reports tiny fractional vertical offsets during phase changes.
+  // Keep dimensions and horizontal placement exact; reject vertical movement of 1/32 CSS px or more.
+  const verticalTolerance = 1 / 32;
+  for (const [edge, value, reference] of [['y', y, expectedY], ['top', top, expectedTop], ['bottom', bottom, expectedBottom]]) {
+    expect(Math.abs(value - reference), 'play area ' + edge + ' offset in CSS px').toBeLessThan(verticalTolerance);
+  }
+}
+
+test('stage comparison accepts measured subpixel noise but rejects real movement', () => {
+  const stage = { x: 396, y: 260.9967041015625, width: 768, height: 360,
+    left: 396, right: 1164, top: 260.9967041015625, bottom: 620.9967041015625 };
+  const withOffset = offset => ({ ...stage, y: stage.y + offset,
+    top: stage.top + offset, bottom: stage.bottom + offset });
+  expectSameStage(withOffset(-0.0113525390625), stage);
+  expect(() => expectSameStage(withOffset(1 / 32), stage)).toThrow();
+  expect(() => expectSameStage(withOffset(1), stage)).toThrow();
+  expect(() => expectSameStage({ ...stage, width: stage.width - 1 }, stage)).toThrow();
+});
+
 function expectInView(rect, width, height, topEdge) {
   expect(rect.width).toBeGreaterThan(0);
   expect(rect.top).toBeGreaterThanOrEqual(topEdge - .5);
@@ -223,12 +246,12 @@ for (const [width, height, colorScheme] of [[1560, 918, 'dark'], [1560, 918, 'li
         await expect(page.locator('#answer-panel')).toBeHidden();
         await page.clock.runFor(1);
         await expect(page.locator(starsSelector)).toHaveCount(0);
-        expect((await metrics(page))['#play-area']).toEqual(stage);
+        expectSameStage((await metrics(page))['#play-area'], stage);
         const answer = await answerIndex(page, value => round === 1 ? value === 4 :
           round === 2 ? Math.abs(value - 5) === 1 : Math.abs(value - (round + 3)) >= 2);
         await rawCenter(page, `${choicesSelector}:nth-of-type(${answer})`, touch);
         await expect(page.locator('#score')).toHaveText(round === 1 ? '10' : '15');
-        expect((await metrics(page))['#play-area']).toEqual(stage);
+        expectSameStage((await metrics(page))['#play-area'], stage);
         if (round < 10) await rawCenter(page, '#start', touch);
       }
       await expect(page.locator('#game-status')).toHaveText('Hết 10 vòng!');

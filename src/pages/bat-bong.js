@@ -6,6 +6,9 @@ initReveal();
 
 const game = document.querySelector('.bat-bong');
 const board = game.querySelector('#board');
+const deck = game.querySelector('#catch-deck');
+const siteHeader = document.querySelector('.site-header');
+const feedback = game.querySelector('#catch-feedback');
 const context = board.getContext('2d');
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
@@ -208,11 +211,14 @@ function advance(seconds) {
     playTone(tone);
     if (ball.type === 'bomb') {
       livesOutput.value = --lives;
+      livesOutput.toggleAttribute('data-urgent', lives === 1);
+      feedback.textContent = 'Trúng bom −1';
       flashUntil = elapsed + 0.3;
       if (lives === 0) break;
     } else {
       score += points;
       scoreOutput.value = score;
+      feedback.textContent = ball.type === 'gold' ? 'Bóng vàng +5' : 'Bóng xanh +1';
       updateBest();
     }
   }
@@ -237,6 +243,19 @@ function frame(timestamp) {
   else finish();
 }
 
+function showCatchDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const headerBottom = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= headerBottom && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - headerBottom - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (running) return;
   unlockAudio();
@@ -245,6 +264,8 @@ function startRound() {
   basketX = width / 2;
   scoreOutput.value = score = 0;
   livesOutput.value = lives = 3;
+  livesOutput.removeAttribute('data-urgent');
+  feedback.textContent = 'Đang chơi.';
   levelOutput.value = level = 1;
   elapsed = 0;
   spawnIn = 0.25;
@@ -254,6 +275,7 @@ function startRound() {
   overlay.hidden = true;
   status.textContent = 'Đang chơi';
   game.focus({ preventScroll: true });
+  showCatchDeck();
   draw();
   requestAnimationFrame(frame);
 }
