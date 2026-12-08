@@ -1,5 +1,17 @@
 .phi-ngua-game { width: min(100%, 40rem); }
 
+.phi-ngua-action-surface {
+  scroll-margin-block: var(--space-1);
+}
+
+@media (orientation: landscape) and (max-height: 28rem) {
+  .phi-ngua-action-surface {
+    /* Reserve space for the sticky header, controls and rhythm meter. */
+    max-width: calc((100svh - 11rem) / .59375);
+    margin-inline: auto;
+  }
+}
+
 .phi-ngua-game canvas {
   display: block;
   width: 100%;
@@ -13,6 +25,41 @@
 }
 
 .phi-ngua-game .overlay-panel { gap: var(--space-1); }
+
+.phi-ngua-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1);
+  margin-block-start: var(--space-1);
+}
+
+.phi-ngua-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .375rem;
+  min-height: max(48px, var(--touch));
+  padding: .375rem .5rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--control-radius);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  touch-action: manipulation;
+}
+
+.phi-ngua-controls svg { flex: none; }
+.phi-ngua-controls button:not(:disabled):hover { background: var(--quiet-hover); }
+.phi-ngua-controls button:not(:disabled):active {
+  background: var(--accent);
+  color: var(--surface);
+}
+.phi-ngua-controls button:disabled {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: default;
+}
 
 .phi-ngua-rhythm {
   display: flex;
