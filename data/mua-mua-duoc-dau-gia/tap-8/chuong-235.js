@@ -17,7 +17,6 @@ export const CHUONG = {
     "“Nó khiến mình biết một câu đã đọc không trả lời được câu có nơi nhận hay không. Phần ấy đã dùng được. Hành lang để vận hành thì chưa.”",
     "Anh không đáp ngay. Câu sau khiến công việc nhỏ đi so với ý định ban đầu: Đông đã trả để đi tới một đề nghị, giờ có thêm lý do không thể lấy đề nghị ấy làm sự sẵn sàng.",
     "Nghi nhớ lần cô gửi sớm vì sợ cuộc đọc đi qua. Hôm nay cũng có thứ đi qua ngoài ý muốn, nhưng người được hỏi đã giữ quyền trả lời đúng, và Đông giữ việc quyết định ở phía mình. Cô không chép so sánh ấy vào sản phẩm; đó không phải khoản lợi được thêm vào để giảm chi phí Đông vừa chịu.",
-    "Nghi nhớ lần cô gửi sớm vì sợ cuộc đọc đi qua. Hôm nay cũng có thứ đi qua ngoài ý muốn, nhưng người được hỏi đã giữ quyền trả lời đúng, và Đông giữ việc quyết định ở phía mình. Cô không chép so sánh ấy vào sản phẩm để giảm chi phí Đông vừa chịu.",
     "Tuân không nhận thêm cuộc họp. Phần đối cuối anh trả lại theo thỏa thuận ghi: đã có tin trong khoảng, đã trả lời thiếu căn cứ, giờ kết không đổi. Công mới của anh khép ở đó.",
     "Anh không hỏi xin câu nhận xét tốt hơn để mang về phía mình. Nghi cũng không chủ động thêm. Người đã trả tiền có quyền giữ một kết quả khiến đề nghị của họ khó tiến hơn, thay vì phải mua tiếp một lời giải thích dễ nghe.",
     "Nghi ghi hoàn tất công việc trao báo, không ghi hoàn tất hành lang. Phần thiếu vùng nhận nước không có ngày tự hết hiệu lực; mẫu dùng lại cũng không tự có người trực trong lần sau.",
