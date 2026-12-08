@@ -334,3 +334,118 @@ for (const colorScheme of ['light', 'dark']) {
     });
   });
 }
+
+
+async function tapInView(page, locator) {
+  const point = await locator.evaluate(element => {
+    const { left, top, width, height } = element.getBoundingClientRect();
+    const x = left + width / 2;
+    const y = top + height / 2;
+    return { x, y, hit: element.contains(document.elementFromPoint(x, y)) };
+  });
+  expect(point.hit).toBe(true);
+  await page.touchscreen.tap(point.x, point.y);
+}
+
+async function expectResultInView(page, width, height) {
+  const rects = await page.evaluate(() => {
+    const visibleParts = ['#game-status', '#game-summary', '#restart', '.game-end-record', '.game-end-links > a'];
+    const topEdge = document.fullscreenElement ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom;
+    return {
+      topEdge,
+      result: visibleParts.flatMap(selector => [...document.querySelectorAll(selector)].map(element => {
+        const bounds = element.getBoundingClientRect();
+        const { left, top, right, bottom, width, height } = bounds;
+        return { left, top, right, bottom, width, height,
+          hit: element.contains(document.elementFromPoint(left + width / 2, top + height / 2)) };
+      })),
+    };
+  });
+  expect(rects.result).toHaveLength(6);
+  for (const rect of rects.result) {
+    expectInView(rect, width, height, rects.topEdge);
+    expect(rect.hit).toBe(true);
+  }
+}
+
+for (const [width, height] of [[640, 360], [844, 390]]) {
+  test.describe(`Bắt bướm result visibility at ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, isMobile: true, hasTouch: true });
+
+    test('shows a timed result once after a real wheel scroll during play', async ({ page }) => {
+      await openGame(page);
+      await tapInView(page, page.locator('#start'));
+      await expect(page.locator('#board')).toBeFocused();
+      await page.mouse.move(width * .5, height * .55);
+      await page.mouse.wheel(0, 225);
+      await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(100);
+      await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+
+      await page.clock.fastForward(59_900);
+      await expect(page.locator('#time')).toHaveText('1 giây');
+      await expect(page.locator('#restart')).toBeHidden();
+      await page.clock.runFor(150);
+      await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
+      await expect(page.locator('#time')).toHaveText('0 giây');
+      await expect(page.locator('#restart')).toBeFocused();
+      await expectResultInView(page, width, height);
+
+      const resultScroll = await page.evaluate(() => scrollY);
+      await page.mouse.wheel(0, 100);
+      await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(resultScroll + 50);
+      const manualScroll = await page.evaluate(() => scrollY);
+      await page.clock.runFor(250);
+      expect(await page.evaluate(() => scrollY)).toBe(manualScroll);
+    });
+
+    test('can replay after native fullscreen exits with a result from a pre-scrolled page', async ({ page }) => {
+      await openGame(page);
+      await tapInView(page, page.locator('#start'));
+      await page.evaluate(() => window.scrollTo({ top: 60, behavior: 'instant' }));
+      expect(await page.evaluate(() => scrollY)).toBe(60);
+      expect((await boxes(page))['#board'].top).toBeLessThan((await boxes(page))['.site-header'].bottom);
+      const fullscreen = page.locator('.game-fullscreen');
+      await tapInView(page, fullscreen);
+      await expect(fullscreen).toHaveAttribute('aria-pressed', 'true');
+      await page.clock.fastForward(60_050);
+      await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
+      const replay = page.locator('#restart');
+      await expect(replay).toBeFocused();
+      await expectResultInView(page, width, height);
+
+      await page.evaluate(async () => {
+        const changed = new Promise(resolve => document.addEventListener('fullscreenchange', resolve, { once: true }));
+        await document.exitFullscreen();
+        await changed;
+      });
+      await expect(fullscreen).toHaveAttribute('aria-pressed', 'false');
+      await page.clock.runFor(48);
+      await expect(replay).toBeFocused();
+      await expectResultInView(page, width, height);
+      await tapInView(page, replay);
+      await expect(page.locator('#time')).toHaveText('60 giây');
+      await expect(page.locator('#lives')).toHaveText('3');
+      await expect(page.locator('#board')).toBeFocused();
+    });
+  });
+}
+
+test('a timed result leaves outside focus and scroll alone', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 360 });
+  await openGame(page);
+  await page.locator('#start').click();
+  await page.mouse.move(320, 190);
+  await page.mouse.wheel(0, 225);
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(100);
+
+  // The sticky header stays usable while a round is running. Leave the
+  // game via a real click without triggering navigation away from the page.
+  const outside = page.locator('.theme-toggle');
+  await outside.click();
+  await expect(outside).toBeFocused();
+  const oldScroll = await page.evaluate(() => scrollY);
+  await page.clock.fastForward(60_050);
+  await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
+  await expect(outside).toBeFocused();
+  expect(await page.evaluate(() => scrollY)).toBe(oldScroll);
+});
