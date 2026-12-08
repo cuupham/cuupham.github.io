@@ -33,9 +33,58 @@ const ballTypes = {
   bomb: { points: 0, fill: '#202338', rim: '#b6bded', tone: [170, 75, 0.22] },
 };
 
-const backdrop = context.createLinearGradient(0, 0, 0, height);
-backdrop.addColorStop(0, '#112b42');
-backdrop.addColorStop(1, '#225e69');
+// Paint the world once. The playfield stays quiet so all three ball types
+// remain easy to follow even near the sides and across the horizon.
+const backdrop = paintBackdrop();
+
+function paintBackdrop() {
+  const art = document.createElement('canvas');
+  art.width = width;
+  art.height = height;
+  const sky = art.getContext('2d');
+  const wash = sky.createLinearGradient(0, 0, 0, height);
+  wash.addColorStop(0, '#101f35');
+  wash.addColorStop(.56, '#183644');
+  wash.addColorStop(1, '#194751');
+  sky.fillStyle = wash;
+  sky.fillRect(0, 0, width, height);
+
+  const air = sky.createRadialGradient(width * .52, height * .74, 1, width * .52, height * .74, width * .57);
+  air.addColorStop(0, '#4c8c8a33');
+  air.addColorStop(1, '#4c8c8a00');
+  sky.fillStyle = air;
+  sky.fillRect(0, 0, width, height);
+
+  // Soft distant shapes use broad curves, never target-sized spots or seams.
+  sky.fillStyle = '#112b3b52';
+  sky.beginPath();
+  sky.moveTo(0, 228);
+  sky.bezierCurveTo(52, 211, 99, 243, 143, 255);
+  sky.bezierCurveTo(244, 284, 341, 232, 480, 212);
+  sky.lineTo(width, height);
+  sky.lineTo(0, height);
+  sky.closePath();
+  sky.fill();
+
+  sky.fillStyle = '#10283764';
+  sky.beginPath();
+  sky.moveTo(0, 278);
+  sky.bezierCurveTo(77, 261, 145, 296, 214, 293);
+  sky.bezierCurveTo(346, 278, 420, 287, 480, 258);
+  sky.lineTo(width, height);
+  sky.lineTo(0, height);
+  sky.closePath();
+  sky.fill();
+
+  const floor = sky.createLinearGradient(0, height - 16, 0, height);
+  floor.addColorStop(0, '#203c47');
+  floor.addColorStop(1, '#142b37');
+  sky.fillStyle = floor;
+  sky.fillRect(0, height - 16, width, 16);
+  sky.fillStyle = '#71968e38';
+  sky.fillRect(0, height - 16, width, 1);
+  return art;
+}
 
 const heldKeys = new Set();
 const movementKeys = ['arrowleft', 'a', 'arrowright', 'd'];
@@ -129,34 +178,54 @@ function drawBall({ x, y, type }) {
 }
 
 function drawBasket() {
-  const bottom = basketY + basketHeight;
+  const x = basketX;
+  const y = basketY;
+  const bottom = y + basketHeight;
+  const half = basketHalfWidth;
   const hit = elapsed < flashUntil;
+  const clay = context.createLinearGradient(x - half, y, x + half, bottom);
+  clay.addColorStop(0, hit ? '#963c50' : '#733f37');
+  clay.addColorStop(.37, hit ? '#e57976' : '#bd7352');
+  clay.addColorStop(.72, hit ? '#b84f61' : '#a15842');
+  clay.addColorStop(1, hit ? '#763149' : '#653631');
+
+  // The mouth still starts at basketY with the same span as the catch plane.
   context.beginPath();
-  context.moveTo(basketX - basketHalfWidth, basketY);
-  context.lineTo(basketX + basketHalfWidth, basketY);
-  context.lineTo(basketX + basketHalfWidth - 10, bottom);
-  context.lineTo(basketX - basketHalfWidth + 10, bottom);
+  context.moveTo(x - half, y + 4);
+  context.lineTo(x + half, y + 4);
+  context.bezierCurveTo(x + half - 2, y + 13, x + half - 5, bottom, x + half - 12, bottom);
+  context.lineTo(x - half + 12, bottom);
+  context.bezierCurveTo(x - half + 5, bottom, x - half + 2, y + 13, x - half, y + 4);
   context.closePath();
-  context.fillStyle = hit ? '#ea6b79' : '#d47b62';
+  context.fillStyle = clay;
   context.fill();
 
-  context.fillStyle = hit ? '#ffcad2' : '#ffe0a4';
-  context.fillRect(basketX - basketHalfWidth, basketY, basketHalfWidth * 2, 6);
-  context.fillStyle = hit ? '#ffc1b8' : '#ffb07a';
-  for (let x = basketX - 22; x < basketX + 24; x += 10) {
-    context.fillRect(x, basketY + 8, 4, 14);
-  }
+  context.beginPath();
+  context.moveTo(x - half + 8, bottom - 5);
+  context.quadraticCurveTo(x - 4, bottom + 1, x + half - 9, bottom - 5);
+  context.strokeStyle = '#311e2b55';
+  context.lineWidth = 1.5;
+  context.stroke();
+
+  context.beginPath();
+  context.ellipse(x, y + 4.5, half, 4.5, 0, 0, Math.PI * 2);
+  context.fillStyle = hit ? '#ffc4cd' : '#f2c491';
+  context.fill();
+  context.beginPath();
+  context.ellipse(x, y + 4.4, half - 3.2, 2.55, 0, 0, Math.PI * 2);
+  context.fillStyle = hit ? '#532737' : '#38272b';
+  context.fill();
+
+  context.beginPath();
+  context.moveTo(x - half + 2.8, y + 6.6);
+  context.quadraticCurveTo(x, y + 11.5, x + half - 2.8, y + 6.6);
+  context.strokeStyle = hit ? '#ffe5eb' : '#ffe2b5';
+  context.lineWidth = 1.8;
+  context.stroke();
 }
 
 function draw() {
-  context.fillStyle = backdrop;
-  context.fillRect(0, 0, width, height);
-  context.fillStyle = '#a9ede522';
-  for (let x = 60; x < width; x += 60) {
-    context.fillRect(x, 0, 1, height - 15);
-  }
-  context.fillStyle = '#193d4d';
-  context.fillRect(0, height - 15, width, 15);
+  context.drawImage(backdrop, 0, 0);
   drawBasket();
   for (const ball of balls) drawBall(ball);
 }
