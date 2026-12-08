@@ -1,37 +1,6 @@
 .doan-quoc-gia-cover {
-  position: relative;
-  display: block;
-  width: min(42%, 7rem);
-  aspect-ratio: 1;
-  border: 2px solid var(--arcade-head);
-  border-radius: 50%;
-  color: var(--arcade-head);
-  background: radial-gradient(circle at 36% 30%, #275e67, var(--arcade) 80%);
-  rotate: -18deg;
-}
-
-.doan-quoc-gia-cover i {
   position: absolute;
-  border: 1px solid currentColor;
-  border-radius: 50%;
+  inset: 0;
+  background: url("/assets/images/games/covers/doan-quoc-gia.svg") center / cover no-repeat;
 }
-
-.doan-quoc-gia-cover i:nth-child(1) { inset: 0 27%; }
-.doan-quoc-gia-cover i:nth-child(2) { inset: 30% 0; }
-.doan-quoc-gia-cover i:nth-child(3) {
-  inset: 48% 0 auto;
-  border-width: 1px 0 0;
-  border-radius: 0;
-}
-
-.doan-quoc-gia-cover i:nth-child(4) {
-  top: 14%;
-  right: 17%;
-  width: 24%;
-  aspect-ratio: 1;
-  border: 0;
-  border-radius: 50% 50% 50% 0;
-  background: var(--arcade-food);
-  rotate: -45deg;
-  box-shadow: 0 0 0 2px var(--arcade);
-}
+.doan-quoc-gia-cover > i { display: none; }

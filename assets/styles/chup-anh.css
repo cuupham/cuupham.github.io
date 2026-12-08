@@ -75,43 +75,11 @@
 }
 
 .chup-anh-cover {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: min(64%, 12rem);
-  aspect-ratio: 16 / 9;
-  background:
-    repeating-linear-gradient(90deg, var(--arcade-grid) 0 1px, transparent 1px 25%),
-    repeating-linear-gradient(var(--arcade-grid) 0 1px, transparent 1px 33.33%);
-}
-
-.chup-anh-cover i:first-child,
-.chup-anh-cover i:nth-child(2) {
   position: absolute;
-  width: 24%;
-  height: 42%;
-  border: 3px solid var(--arcade-head);
+  inset: 0;
+  background: url("/assets/images/games/covers/chup-anh.svg") center / cover no-repeat;
 }
-
-.chup-anh-cover i:first-child {
-  top: 0;
-  left: 0;
-  border-width: 3px 0 0 3px;
-}
-
-.chup-anh-cover i:nth-child(2) {
-  right: 0;
-  bottom: 0;
-  border-width: 0 3px 3px 0;
-}
-
-.chup-anh-cover i:last-child {
-  width: 27%;
-  aspect-ratio: 1;
-  border: 3px solid var(--arcade-head);
-  border-radius: 50%;
-  background: radial-gradient(circle, var(--arcade-food) 0 20%, var(--arcade) 23%);
-}
+.chup-anh-cover > i { display: none; }
 
 .chup-anh-game {
   --game-stage-center: 43rem;

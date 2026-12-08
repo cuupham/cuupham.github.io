@@ -87,17 +87,8 @@
 .hung-mua-area[data-phase="playing"] #game-status { font-size: var(--font-xs); }
 
 .hung-mua-cover {
-  --bucket-rim: 69%;
-  --bucket-width: 31%;
-  position: relative;
-  display: block;
-  width: 66%;
-  height: 71%;
-  border-bottom: 1px solid var(--arcade-grid);
-  background: repeating-linear-gradient(90deg, transparent 0 19%, var(--arcade-grid) 19% 20%);
+  position: absolute;
+  inset: 0;
+  background: url("/assets/images/games/covers/hung-mua.svg") center / cover no-repeat;
 }
-
-.hung-mua-cover .hung-mua-drop:nth-child(1) { top: 48%; left: 27%; }
-.hung-mua-cover .hung-mua-drop:nth-child(2) { top: 38%; left: 54%; }
-.hung-mua-cover .hung-mua-bolt { top: 58%; left: 77%; }
-.hung-mua-cover .hung-mua-bucket { height: 26%; }
+.hung-mua-cover > i { display: none; }
