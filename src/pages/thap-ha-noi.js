@@ -12,6 +12,9 @@ const PEG_NAMES = ['Cọc trái', 'Cọc giữa', 'Cọc phải'];
 const GOAL = 2;
 const STORAGE_KEY = 'tobirift:thap-ha-noi:best';
 
+const game = document.querySelector('.thap-ha-noi-game');
+const deck = game.querySelector('.thap-ha-noi-deck');
+const siteHeader = document.querySelector('.site-header');
 const board = document.querySelector('#hanoi-board');
 const pegs = Array.from(board.querySelectorAll('.thap-ha-noi-peg'));
 const stacks = pegs.map(peg => peg.querySelector('.thap-ha-noi-stack'));
@@ -144,6 +147,19 @@ function renderHud() {
   undoButton.disabled = board.inert || history.length === 0;
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge - .25 && bottom <= window.innerHeight + .25) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startGame() {
   clearInterval(timer);
   endPointer();
@@ -155,6 +171,7 @@ function startGame() {
   selected = undefined;
   suggestedMove = undefined;
   timeOutput.value = '0:00';
+  deck.dataset.phase = 'playing';
   overlay.hidden = true;
   board.inert = false;
   restartButton.hidden = false;
@@ -162,6 +179,7 @@ function startGame() {
   renderHud();
   showFeedback('Đang chơi. Chọn cọc có đĩa để bắt đầu.');
   pegs[0].focus({ preventScroll: true });
+  showPlayDeck();
   startedAt = performance.now();
   timer = setInterval(updateTime, 200);
 }
@@ -170,15 +188,17 @@ function finishGame() {
   clearInterval(timer);
   updateTime();
   saveBest();
+  deck.dataset.phase = 'won';
   board.inert = true;
   restartButton.hidden = true;
   renderHud();
   showFeedback('');
   status.textContent = 'Bạn thắng!';
-  summary.textContent = `Hoàn thành trong ${history.length} nước, thời gian ${timeOutput.value}. ${scoreFor(history.length)} điểm. Kỷ lục ${bestText()}.`;
+  summary.textContent = `${history.length} nước · ${timeOutput.value} · ${scoreFor(history.length)} điểm`;
   startButton.textContent = 'Chơi lại';
   overlay.hidden = false;
   startButton.focus({ preventScroll: true });
+  showPlayDeck();
   beep(660, 0.1);
   beep(880, 0.2);
 }
@@ -385,6 +405,19 @@ startButton.addEventListener('click', startGame);
 restartButton.addEventListener('click', startGame);
 hintButton.addEventListener('click', showHint);
 undoButton.addEventListener('click', undoMove);
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  const changed = fullscreen !== wasFullscreen;
+  wasFullscreen = fullscreen;
+  if (!changed) return;
+
+  requestAnimationFrame(() => {
+    if (deck.dataset.phase === 'playing' ||
+        (deck.dataset.phase === 'won' && (fullscreen || deck.contains(document.activeElement)))) showPlayDeck();
+  });
+});
 
 bestOutput.value = bestText();
 renderBoard();

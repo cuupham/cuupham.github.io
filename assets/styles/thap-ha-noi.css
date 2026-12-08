@@ -1,4 +1,202 @@
-.thap-ha-noi-game { width: min(100%, 45rem); }
+.thap-ha-noi-page { padding-block-start: .5rem; }
+
+.game.thap-ha-noi-game {
+  --game-inline-limit: 66rem;
+  --game-cta-height: var(--touch);
+  --hanoi-field: 36rem;
+  --hanoi-height: clamp(13.75rem, 65vw, 17rem);
+  --hanoi-gap: clamp(.375rem, 1vw, .875rem);
+}
+
+.thap-ha-noi-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+
+.thap-ha-noi-deck {
+  grid-template: "name" auto "stats" auto "board" auto "side" auto "tools" auto / minmax(0, 1fr);
+  width: min(100%, var(--hanoi-field));
+  margin-inline: auto;
+  gap: var(--hanoi-gap);
+  overflow: visible;
+  border-radius: 0;
+}
+
+.thap-ha-noi-deck[data-phase="won"] {
+  grid-template: "name" auto "stats" auto "board" auto "result" auto "tools" auto / minmax(0, 1fr);
+}
+
+.game.thap-ha-noi-game .game-heading { grid-area: name; justify-content: center; margin: 0; text-align: center; }
+
+.thap-ha-noi-deck .thap-ha-noi-hud {
+  grid-area: stats;
+  align-self: start;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  border-radius: var(--control-radius);
+}
+
+.thap-ha-noi-hud .stat-chip {
+  min-width: 0;
+  min-height: 4rem;
+  align-content: center;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.thap-ha-noi-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.thap-ha-noi-hud .stat-chip > span { letter-spacing: normal; }
+.thap-ha-noi-hud output {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.thap-ha-noi-hud .hud-best output { font-size: .8125rem; line-height: 1.2; }
+
+.thap-ha-noi-side { grid-area: side; align-self: start; min-width: 0; }
+.thap-ha-noi-deck[data-phase="won"] .thap-ha-noi-side { display: none; }
+
+.thap-ha-noi-side .game-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+  margin: 0;
+  gap: var(--hanoi-gap);
+}
+
+.thap-ha-noi-side .game-actions .button {
+  width: 100%;
+  min-height: var(--touch);
+  justify-content: center;
+  padding: .25rem;
+  text-align: center;
+  touch-action: manipulation;
+}
+
+.thap-ha-noi-side .game-actions .button:disabled { opacity: .55; cursor: default; }
+.thap-ha-noi-side .game-guide { margin: var(--hanoi-gap) 0 0; padding: 0; border: 0; background: transparent; }
+.thap-ha-noi-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.thap-ha-noi-side .game-hint { margin: 0; font-size: .875rem; line-height: 1.35; }
+
+.thap-ha-noi-game .thap-ha-noi-feedback {
+  min-block-size: 2.7em;
+  margin: var(--hanoi-gap) 0 0;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.thap-ha-noi-deck .game-toolbar {
+  grid-area: tools;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+.thap-ha-noi-deck[data-phase="playing"] .game-toolbar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.thap-ha-noi-deck .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+
+.thap-ha-noi-deck .game-overlay {
+  grid-area: board;
+  position: relative;
+  inset: auto;
+  align-self: stretch;
+  width: min(100%, var(--hanoi-field));
+  justify-self: center;
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+  border-radius: var(--control-radius);
+}
+.thap-ha-noi-deck .overlay-panel { padding: .625rem; gap: .375rem; }
+.thap-ha-noi-deck .game-end-record { display: none; }
+
+.thap-ha-noi-deck[data-phase="won"] .game-overlay {
+  grid-area: result;
+  align-self: start;
+  padding: 0;
+  background: transparent;
+  color: var(--ink);
+}
+
+.game.thap-ha-noi-game .thap-ha-noi-deck[data-phase="won"] .overlay-panel {
+  --hanoi-action-width: min(100%, 10rem);
+  padding: .5rem;
+  gap: .375rem;
+  border-color: var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.game.thap-ha-noi-game .thap-ha-noi-deck[data-phase="won"] :is([data-game-cta], .game-end-links) {
+  width: var(--hanoi-action-width);
+  min-width: 0;
+}
+
+.thap-ha-noi-deck[data-phase="won"] .game-end-links > a { width: 100%; padding-inline: .25rem; white-space: nowrap; }
+
+@media (max-width: 39.99rem) {
+  .thap-ha-noi-page { --gutter: .75rem; }
+  .thap-ha-noi-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (max-width: 23.99rem) {
+  .thap-ha-noi-deck .thap-ha-noi-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thap-ha-noi-hud .stat-chip { min-height: 3.5rem; }
+  .thap-ha-noi-hud .stat-chip:nth-child(odd) { border-inline-start: 0; }
+  .thap-ha-noi-hud .stat-chip:nth-child(n+3) { border-block-start: 1px solid var(--line); }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .thap-ha-noi-page { padding-block-start: 1.25rem; }
+  .game.thap-ha-noi-game { --hanoi-field: 41rem; --hanoi-height: 21rem; --hanoi-rail: 10rem; }
+  .thap-ha-noi-deck {
+    grid-template: "name name name" auto "stats board side" auto "stats tools side" auto / var(--hanoi-rail) minmax(0, 1fr) var(--hanoi-rail);
+    width: min(100%, calc(var(--hanoi-field) + 2 * (var(--hanoi-rail) + var(--hanoi-gap))));
+    align-items: start;
+  }
+  .thap-ha-noi-deck[data-phase="won"] {
+    grid-template: "name name name" auto "stats board result" auto "stats tools result" auto / var(--hanoi-rail) minmax(0, 1fr) var(--hanoi-rail);
+  }
+  .thap-ha-noi-deck .thap-ha-noi-hud { grid-template-columns: minmax(0, 1fr); }
+  .thap-ha-noi-hud .stat-chip { padding-block: .625rem; }
+  .thap-ha-noi-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .thap-ha-noi-game .thap-ha-noi-feedback { min-block-size: 5.4em; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .thap-ha-noi-page { --gutter: .5rem; padding-block-start: .5rem; }
+  .game.thap-ha-noi-game {
+    --hanoi-field: 30rem;
+    --hanoi-height: clamp(12rem, calc(100svh - 8rem), 16rem);
+    --hanoi-rail: clamp(7.5rem, 21.25vw, 8.5rem);
+    --game-cta-width: 8rem;
+  }
+
+  .thap-ha-noi-deck {
+    grid-template: "name board side" 1.25rem "stats board side" minmax(0, calc(var(--hanoi-height) - 1.25rem - var(--hanoi-gap))) "stats tools side" var(--touch) / var(--hanoi-rail) minmax(0, 1fr) var(--hanoi-rail);
+  }
+  .thap-ha-noi-deck[data-phase="won"] {
+    grid-template: "name board result" 1.25rem "stats board result" minmax(0, calc(var(--hanoi-height) - 1.25rem - var(--hanoi-gap))) "stats tools result" var(--touch) / var(--hanoi-rail) minmax(0, 1fr) var(--hanoi-rail);
+  }
+  .thap-ha-noi-game .game-heading h1 { font-size: 1rem; line-height: 1.25; }
+  .thap-ha-noi-hud .stat-chip { min-height: 3.5rem; padding-block: .25rem; }
+  .thap-ha-noi-hud .stat-chip > span { font-size: .75rem; line-height: 1.25; }
+  .thap-ha-noi-hud output { font-size: 1.125rem; }
+  .thap-ha-noi-side .game-actions { gap: .25rem; }
+  .thap-ha-noi-side .game-actions .button {
+    padding-inline: .125rem;
+    font-size: .75rem;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  .thap-ha-noi-side .game-hint { font-size: .8125rem; }
+  .thap-ha-noi-deck[data-phase="won"] .game-overlay p { font-size: .9375rem; }
+}
+
+.game.thap-ha-noi-game:fullscreen { padding-block: .5rem; }
 
 .thap-ha-noi-board,
 .thap-ha-noi-cover {
@@ -14,10 +212,14 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(.25rem, 1.4vw, .75rem);
-  min-height: 16rem;
+  grid-area: board;
+  width: min(100%, var(--hanoi-field));
+  height: var(--hanoi-height);
+  justify-self: center;
   padding: clamp(.5rem, 2vw, 1rem);
   border: 1px solid var(--line);
-  border-radius: inherit;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
   touch-action: none;
   user-select: none;
 }
@@ -36,6 +238,7 @@
   font-size: var(--font-sm);
   font-weight: 700;
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .thap-ha-noi-peg[aria-pressed="true"],
@@ -107,15 +310,6 @@
 .thap-ha-noi-cover i:nth-child(3) { --disc-width: 73%; --disc-color: var(--hanoi-disc-3); }
 .thap-ha-noi-disc[data-size="4"],
 .thap-ha-noi-cover i:nth-child(4) { --disc-width: 88%; --disc-color: var(--hanoi-disc-4); }
-
-.thap-ha-noi-game .thap-ha-noi-feedback {
-  min-height: 3.2em;
-  color: var(--muted);
-}
-
-@media (min-width: 40rem) {
-  .thap-ha-noi-game .hud { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.65fr); }
-}
 
 .thap-ha-noi-cover {
   position: absolute;
