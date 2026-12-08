@@ -19,6 +19,8 @@ const AIM_PREVIEW = { classic: { step: .029, maxDots: 7 }, practice: { step: .07
 const RIM_CENTER = (RIM_LEFT + RIM_RIGHT) / 2;
 const THROW_POSITIONS = [54, 79, 104, 129, 154, 179, 204, 229, 254, 279, 304];
 
+const deck = document.querySelector('#basket-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#court');
 const context = canvas.getContext('2d');
@@ -61,6 +63,7 @@ let flight;
 let animationFrame;
 let practice = false;
 let completedShots = 0;
+let aimDotRadius = 2.5;
 
 function validRecord(value) {
   return Number.isInteger(value) && value >= 0 && value <= SHOT_COUNT * 3;
@@ -220,7 +223,12 @@ function render(seconds = 0) {
       if (dot.x > width || dot.y >= FLOOR_Y) break;
       if (dot.y < 0) continue;
       context.beginPath();
-      context.arc(dot.x, dot.y, 2.5, 0, Math.PI * 2);
+      context.arc(dot.x, dot.y, aimDotRadius, 0, Math.PI * 2);
+      if (aimDotRadius > 2.5) {
+        context.strokeStyle = '#142842';
+        context.lineWidth = 1.5;
+        context.stroke();
+      }
       context.fill();
     }
   }
@@ -248,6 +256,21 @@ function beginShot(message = '') {
   render();
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  // Keep the score, court, and controls together, even if Start was clicked
+  // after scrolling. If the viewport is extremely short, keep the deck top.
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) fullscreen.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startGame() {
   unlockAudio();
   best = Math.max(best, loadBest());
@@ -270,6 +293,7 @@ function startGame() {
   beginShot(practice ? 'Đang luyện, không ghi kỷ lục.' : 'Đang chơi.');
   updateAim();
   canvas.focus({ preventScroll: true });
+  showPlayDeck();
 }
 
 function finishGame(message) {
@@ -381,6 +405,15 @@ finishPracticeButton.addEventListener('click', () => {
   render();
   finishGame('Đã dừng ván luyện.');
 });
+
+// Keep preview dots discernible on a small court without changing their
+// centres, spacing, or how far the classic/practice previews reach.
+new ResizeObserver(([entry]) => {
+  const displayedWidth = entry.contentRect.width;
+  if (!displayedWidth) return;
+  aimDotRadius = Math.max(2.5, 2 * width / displayedWidth);
+  if (!flight) render();
+}).observe(canvas);
 
 bestOutput.value = best;
 drawCourt();
