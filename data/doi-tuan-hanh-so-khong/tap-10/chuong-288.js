@@ -16,10 +16,10 @@ export const CHUONG = {
     "Bản giờ độc lập được đối chiếu sau bài, không kết bằng cái gật ngay khi thẻ cuối tới ghế. Trắc xác nhận đạt phạm vi đã xét: hỗ trợ dẫn khách đi bộ không chiến đấu trên chặng kho công tới trạm được mô tả, trong đội có người đủ quyền chỉ huy và giám sát trực tiếp.",
     "“Chặng thật vẫn phải được chấp thuận, kiểm tình trạng, lựa chọn, hiện trường cùng người nhận trước phân việc,” Trắc nói. Không có quyền dùng xung, vận hành cứu hiệu, xử lý thú giáp hay dẫn đường độc lập.",
     "“Nếu đổi lối thì sao?” Đan hỏi. Anh được chỉ rõ phải xin xét phù hợp thay vì mang giấy đi mọi nơi.",
-    "Phần cộng đồng có thể nhận mới là một vai có giới hạn, gắn với người chịu các phần khác đang có chứng nhận. Một vai như thế không đứng một mình.",
-    "“Một vai có giới hạn, gắn với người chịu các phần khác,” Bền nói khi nhận kết quả để đầu quản lý xét bước tiếp, không gọi Đan là người thay cả đội. Phần cộng đồng có thể nhận mới là phần ấy.",
+    "Bền nhận bản kết quả từ Trắc, đọc lại phạm vi đã xét trước khi chuyển cho đầu quản lý xét bước tiếp.",
+    "“Một vai có giới hạn, gắn với người chịu các phần khác,” Bền nói, không gọi Đan là người thay cả đội.",
     "Ngoài đường, người chuyên trách nhận sửa máng cùng vệt nước sau kiểm độc lập mặt đi, lối thoát và điều kiện chặng, ghi giới hạn đường đi bộ cùng chỗ nghỉ, chưa cho xe lớn hay mở mạng tín hiệu mới. Đầu vận hành tiếp tục kiểm nước, nhân viên, người nhận và khoảng thời gian trước khi xét dùng Đan; Vi chỉ nhận phần hành chính của mình. Chứng nhận của người học và chấp thuận nơi thật tới từ các việc khác nhau, còn phải gặp nhau ở một lịch có người.",
-    "Rào nhận tin ngắn sau nghỉ, gửi lời mừng bằng chữ, không được thêm vai đánh giá hay giám sát Đan, lịch ngắn dưới Sầm vẫn cần kiểm gót, mắt, đồng ý và người thay trước rời; Khiết hoàn thành ghi nhận dưới Mẫn, bảng tuyển cùng ngôi cũ của Cầu Bắc không đổi.",
+    "Bền đưa tin ngắn bằng chữ trên bảng trong tầm nhìn của Rào sau khoảng nghỉ; cô gật xác nhận đã thấy rồi gửi lời mừng bằng chữ, không được thêm vai đánh giá hay giám sát Đan, lịch ngắn dưới Sầm vẫn cần kiểm gót, mắt, đồng ý và người thay trước rời; Khiết hoàn thành ghi nhận dưới Mẫn, bảng tuyển cùng ngôi cũ của Cầu Bắc không đổi.",
     "Đan mang bản của mình về kho, hỏi chủ kho khung nào có thể giảm việc nếu anh chọn lần thực hành có giám sát, chưa xin xóa cả tuần; tối ăn bữa bình thường, tờ giấy mới làm rõ phần mình được hỏi nhận và phần phải gọi người khác khi điều kiện chưa đủ. Chủ kho tìm người thay có công, hẹn xác nhận trước khi anh trả lời trạm; anh chưa nhận ngay một ngày chưa biết điều kiện."
   ]
 };
