@@ -18,6 +18,6 @@ export const CHUONG = {
     "“Lót có đang nhận quy trình sửa hay chưa?” Yên chợt hỏi khi nghe chuyện người mới tập sai mà không bị đẩy ra điểm giữa. Người tư vấn giữ câu hỏi để gửi đúng nơi; cuộc gặp riêng cậu chưa muốn vẫn không được sắp bất ngờ nhân mùa bận.",
     "Sầm đề nghị lưu hình điểm bị bạt che cùng giờ đã đổi. Mai bạt có thể lại kéo ra, người nhận ca không nên phải khám phá lỗi từ đầu. Chủ kho nhận một bản, chỉ rõ chỗ hàng cần mái. Hai bên thống nhất trước khi đóng đinh móc bạt mới.",
     "Chiều, Rào viết Lưu rằng chuyến thăm nên hoãn, không yêu cầu anh bỏ hợp đồng về làm người chuyển cờ. Anh trả lời sẽ đợi tin, gửi hình chiếc bàn vừa hoàn tất khi khách cho phép. Ở trạm, nhân viên sốt có người thay và địa chỉ khám, phần ca mất được ghi theo chế độ đang áp dụng.",
-    "“Lá cờ giữa hai đầu lại đọc được, không nhờ một người nhìn xuyên cây.” Khiết khép sổ học, giữ nguyên dòng đã chậm vì thiếu người, bên dưới là tên người hôm nay đã được nghỉ. Cậu đọc lại dòng ấy một lần, rồi mới cất sổ vào ngăn của trạm."
+    "“Lá cờ giữa hai đầu lại đọc được, không nhờ một người nhìn xuyên cây.” Khiết viết câu ấy vào sổ học, giữ nguyên dòng đã chậm vì thiếu người, bên dưới là tên người hôm nay đã được nghỉ. Cậu đọc lại dòng vừa viết một lần, rồi mới khép sổ cất vào ngăn của trạm."
 ]
 };

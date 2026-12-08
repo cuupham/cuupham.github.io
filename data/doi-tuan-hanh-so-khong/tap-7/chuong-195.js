@@ -19,6 +19,6 @@ export const CHUONG = {
     "Chiều, Khiết phải trả một lời nhờ đi kiểm kho vì đã hết phần học được nhận trong ngày. Cậu đề nghị chuyển tới người có quyền phân ca, không tự chỉ Vạc thay mình. Vạc còn giờ đọc và cuộc hẹn riêng.",
     "Mẫn nhận yêu cầu, tìm nhân viên phù hợp theo lịch trạm. Khiết quay lại bàn, thấy người thay đã ghi giờ nhận việc bằng nét chữ khác. Cậu không quen việc tên mình vắng ở ô tiếp, nhưng sự vắng ấy không làm bàn ngừng hoạt động.",
     "Rào về trước bữa tối, mang một bản đăng ký xét tới nhà để cất cùng giấy cá nhân. Cô không đề nghị Dực hay Yên điền vào chỗ còn trắng; hai người vẫn giữ lịch chăm riêng. Yên ra dấu hỏi lượt hôm nay có ai quên ăn không. Rào ra dấu kể họ đã dừng đủ lâu để người giữ thẻ ăn phần cơm còn ấm.",
-    "“Ai giữ bảng đêm nay?” Dực hỏi, nhìn chiếc bảng không còn trong tay cô. Cô viết tên người đã nhận, rồi gấp giấy lại. Tương lai chưa có dấu chứng nhận, nhưng buổi tập đã có người được về."
+    "“Ai giữ bảng đêm nay?” Dực ra dấu hỏi, nhìn chiếc bảng không còn trong tay cô. Cô viết tên người đã nhận, rồi gấp giấy lại. Tương lai chưa có dấu chứng nhận, nhưng buổi tập đã có người được về."
   ]
 };

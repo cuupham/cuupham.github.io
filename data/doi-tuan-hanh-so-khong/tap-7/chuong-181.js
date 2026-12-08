@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-07",
   "noiDung": [
     "Tờ tin sáng tới có một vệt bùn đã khô trên mép. Vi đặt nó cạnh bản chiều trước, không chồng kín những chỗ còn để trống. Trạm Đá Nhám báo đàn thú giáp đổi hướng về dải đất thấp; trạm phía bắc ghi dấu chân mới cắt ngang đường xe muối. Hai người quan sát đã ký riêng, giờ đi và giờ trở về đều còn đó.",
-    "Dực nhìn tên đường quen, muốn kéo giấy gần hơn. Người hỗ trợ kê lại chân cho cậu trước khi Vi bắt đầu đọc, Sự sốt ruột hiện rõ ở cách cậu cứ nhìn mép giấy, nhưng chân được kê xong thì cậu không với nữa.",
+    "Dực nhìn tên đường quen, muốn kéo giấy gần hơn. Người hỗ trợ kê lại chân cho cậu trước khi Vi bắt đầu đọc; sự sốt ruột hiện rõ ở cách cậu cứ nhìn mép giấy, nhưng chân được kê xong thì cậu không với nữa.",
     "“Chưa ai đếm được cả đàn.” Vi đọc chậm, rồi gạch con số người chép tin tự cộng từ hai trạm. Một hàng dấu lớn không có nghĩa chỉ một con, dấu nhỏ cũng chưa đủ để gọi là thú non nếu chưa thấy. Hai trạm có thể đang nhìn cùng một nhóm di chuyển.",
     "Bản xác minh giữ hướng, thời điểm, chỗ quan sát và điều chưa biết. Cơ quan tuyến đã cử người coi thú cùng tổ khảo sát chuyên trách, không yêu cầu ba người trong nhà trọ tìm lời giải thay họ. Vi để cột tổng số trống, không lấp bằng một con số nghe cho yên tâm.",
     "Rào nhận bản chữ với hình địa hình. Cô chỉ đoạn nền đá đứt ở khe nước, rồi viết câu hỏi lên bảng nhỏ, đưa vào tầm nhìn của Vi. Người phụ tá đứng cạnh đọc lại đúng dòng chữ ấy để cả bàn cùng theo dõi được.",
