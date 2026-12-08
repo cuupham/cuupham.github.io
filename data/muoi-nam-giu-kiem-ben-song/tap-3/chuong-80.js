@@ -22,7 +22,7 @@ export const CHUONG = {
     "“Còn bản xét việc trình chậm ở Vạc chưa có kết quả,” Lưu nhắc. Hai người không cãi, cũng không nói chuyện ấy xong vì đã cùng làm được việc cảng. Kha kê lại chân, ngồi chờ suất đò thường để người có giờ học xuống trước.",
     "Miên qua lúc đầu chiều, hết phần học và có bài mang về. Cô thấy Lưu ngồi đọc cho bà bán trứng nghe bảng tuần, đợi cậu hết đoạn mới gọi. Cậu đứng chậm, để người được thuê đỡ, không thử thêm bài vì muốn tới gần cô nhanh.",
     "“Ngày nghỉ ra chợ, không ghép cuộc hỏi chứng nào vào,” Miên nói khi họ mua cơm ở quán. Cô muốn kim khâu mới; cậu muốn giấy dễ viết tay trái. Những món ấy không giúp quốc kiếm hiện ra, nhưng là đời sống họ phải giữ khi vẫn tìm nó.",
-    "Cuối ngày, Lưu gửi bản đối hạn chế về Thu Thủy, kèm bảng chi, lời hỏi thầy về đường hồ sơ kế tiếp. Cậu không gửi chìa khóa cảng, vì chưa từng có. Ở bến, người trực ca cuối tự đọc điều phải dừng, khách biết hỏi quầy nào, Miên có giờ học sáng mai do cô chọn.",
+    "Cuối ngày, Lưu gửi bản đối hạn chế về Thu Thủy, kèm bảng chi, lời hỏi thầy về đường hồ sơ kế tiếp. Cậu không gửi chìa khóa cảng, vì chưa từng có. Ở bến, người trực ca cuối tự đọc điều phải dừng, khách biết hỏi quầy nào, ngày mai hai người giữ buổi nghỉ ra chợ đã hẹn.",
     "Cậu bước về trọ bên cô, tay vẫn kê. Sau dòng nhận hòm, một lần bàn giao còn chờ được đọc; lần này cậu có thể chờ đúng hẹn mà không thấy mình đã bỏ rơi thanh kiếm."
   ]
 };
