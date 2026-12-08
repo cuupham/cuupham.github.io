@@ -19,6 +19,9 @@ const ARROWS = {
 const board = document.querySelector('#board');
 const ctx = board.getContext('2d');
 const { width, height } = board;
+const game = document.querySelector('.ban-bong-bay-game');
+const deck = document.querySelector('.balloon-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const overlay = document.querySelector('#game-overlay');
 const status = document.querySelector('#game-status');
@@ -131,7 +134,7 @@ function drawTarget({ bomb, x, y, radiusX, radiusY, color }) {
     ctx.stroke();
     ellipse(x + 20, y - radiusY - 11, 4, 4, '#ffbe73');
     ellipse(x, y, radiusX, radiusY, '#121320');
-    ctx.strokeStyle = '#a5b1c9';
+    ctx.strokeStyle = '#d4ddf6';
     ctx.stroke();
     ellipse(x - 8, y - 9, 5, 4, '#59617a');
   } else {
@@ -146,6 +149,12 @@ function drawTarget({ bomb, x, y, radiusX, radiusY, color }) {
     ctx.lineTo(x + 5, y + radiusY + 6);
     ctx.fill();
     ellipse(x, y, radiusX, radiusY, color);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = '#1a2345';
+    ctx.stroke();
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = '#fff9eb';
+    ctx.stroke();
     ellipse(x - radiusX * .32, y - radiusY * .4, radiusX * .21, radiusY * .19, '#fff9ebaa');
   }
 }
@@ -209,6 +218,19 @@ function animate() {
   frameId = requestAnimationFrame(animate);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function startRound() {
   if (playing) return;
   openAudio();
@@ -226,7 +248,8 @@ function startRound() {
   overlay.hidden = true;
   board.tabIndex = 0;
   board.focus({ preventScroll: true });
-  roundStatus.textContent = 'Đang chơi. Bắn bóng bay và tránh bom!';
+  roundStatus.textContent = 'Bắn bóng bay và tránh bom!';
+  showPlayDeck();
 
   lastFrame = performance.now();
   deadline = lastFrame + ROUND_MS;
@@ -276,12 +299,12 @@ function shoot({ x, y }) {
   if (target.bomb) {
     lives -= 1;
     beep(220, 92, .26);
-    roundStatus.textContent = `Bấm phải bom. Còn ${lives} mạng.`;
+    roundStatus.textContent = `Trúng bom · Còn ${lives} mạng.`;
   } else {
     score += BALLOON_POINTS;
     updateBest();
     beep(620, 1050, .13);
-    roundStatus.textContent = `Bóng đã nổ. Bạn có ${score} điểm.`;
+    roundStatus.textContent = `Trúng bóng · +${BALLOON_POINTS} điểm.`;
   }
 
   updateHud();
@@ -291,6 +314,9 @@ function shoot({ x, y }) {
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+document.addEventListener('fullscreenchange', () => {
+  if (playing) requestAnimationFrame(showPlayDeck);
+});
 
 function trackPointer(event) {
   if (event.pointerType === 'touch') return;
