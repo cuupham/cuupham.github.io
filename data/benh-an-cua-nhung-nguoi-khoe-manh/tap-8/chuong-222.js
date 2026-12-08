@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Cột giấy chưa điền",
   "arc": "arc-08",
   "noiDung": [
-    "“Đọc dòng nơi đã sao trước đã,” Hảo nói, lấy cái kẹp khỏi tờ đối chiếu. Một góc giấy bật lên, che mất dòng ấy. Bà chờ Tâm đọc xong mới để anh đưa bản lên bàn có đèn.",
+    "“Đọc dòng nơi đã sao trước đã,” Hảo nói, giữ góc giấy cho dòng ấy còn hiện dưới mắt Tâm. Bà chờ Tâm đọc xong mới thả tay, để góc giấy bật lên che dòng ấy, rồi để anh đưa bản lên bàn có đèn.",
     "Tâm đang sửa cách trình bày cho lần có người khác đọc phần nguồn. Anh đã kẻ một cột cho những chuyện cần hỏi lại. Bên dưới có một dòng trống dài hơn những dòng khác, chỗ anh tưởng sau này sẽ ghi tên người có thể nói rõ.",
     "“Trên giấy này, người đọc được biết điều gì?” Hảo hỏi, đặt bản sao dưới đèn. Tâm chỉ tới hàng có nét xám rồi chỉ phần đầu cột còn thấy được. Từ đó có thể tìm lại tờ đã dùng để đối, còn nét bút chéo do ai viết thì chưa.",
     "“Vậy cột kia để cho ai đọc?” bà hỏi.",

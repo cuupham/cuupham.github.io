@@ -6,7 +6,7 @@ export const CHUONG = {
   "noiDung": [
     "Đứa cháu lật tấm bìa sang chữ nghỉ ngay khi một khách vừa đi khỏi. Nó gói mấy đồng tiền thối vào khăn, để dưới nong, rồi đẩy chiếc xe chở tre ra khỏi sân. Nó làm đúng phần giờ đã nhận, không giữ sạp thêm nửa buổi còn lại.",
     "Người đàn bà lúc ấy còn ngồi ở quầy huyện. Bà đã đến bằng chuyến sớm và ngồi ở bên có mái ngoài đường cho tới khi nhìn rõ cả hai chiều. Tờ mang theo nằm trong giỏ, cạnh cái rổ nhỏ bà định giao trên đường về.",
-    "“Khi tới lượt, chị ra hiệu bằng tay nếu nhìn thấy tôi,” bà nói với người ở quầy. Người ấy đưa bà tới chỗ đợi, hỏi bà muốn được báo ra sao. Khi một người ở xã khác tới hỏi ghế, bà dịch giỏ để người ấy ngồi được.",
+    "“Chị ngồi ở chỗ đợi này nhé. Chị muốn được báo ra sao?” người ở quầy hỏi khi đưa bà tới chỗ đợi. “Khi tới lượt, chị ra hiệu bằng tay nếu nhìn thấy tôi,” bà nói. Khi một người ở xã khác tới hỏi ghế, bà dịch giỏ để người ấy ngồi được.",
     "Người khám mở cửa vào đúng lúc người khách bên cạnh cúi buộc dây dép. Bà nhìn thấy quầy giơ tay, dùng tay mình đáp rồi xách giỏ vào. Tờ giấy lại được mở trên bàn trước khi bà kể điều muốn kể.",
     "Người khám có phần An Bờ đã gửi. Bà bổ sung chuyện đang chọn tre phải dừng lại, nghe ông hỏi rồi làm phần xem đã hẹn. Ông ghi điều nhận thấy trong buổi, hẹn lại theo nhu cầu còn phải theo dõi và hỏi bà muốn đi đường nào cho lượt kế.",
     "“Tôi chọn buổi bên huyện này,” bà nói sau khi nghiên cứu hai mốc trên tờ. Bên huyện có thể gặp lại bà vào một buổi đã biết người nhận. Xe dừng ở đường lớn cả hai chiều, bà xin hỏi lại trước hôm đi để khỏi phải gọi cháu về giữa việc.",
