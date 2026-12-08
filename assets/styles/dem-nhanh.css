@@ -1,26 +1,156 @@
-.dem-nhanh-game { width: min(100%, 36rem); }
-.dem-nhanh-hud .stat-chip { padding-inline: .5rem; }
+.count-page { padding-block-start: .5rem; }
+
+.game[data-game-id="dem-nhanh"] {
+  --game-inline-limit: 42rem;
+  --game-cta-height: var(--touch);
+  --count-gap: clamp(.375rem, 1vw, .875rem);
+  --count-field: min(100%, 34rem);
+}
+
+.game[data-game-id="dem-nhanh"] :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+.game[data-game-id="dem-nhanh"] .game-heading { justify-content: center; }
+
+.count-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  width: min(100%, var(--count-field));
+  margin-inline: auto;
+  align-items: start;
+  gap: var(--count-gap);
+}
+
+.count-deck .play-area {
+  grid-area: board;
+  min-width: 0;
+  border-radius: var(--control-radius);
+  box-shadow: var(--shadow-game);
+}
+
+.count-deck .dem-nhanh-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.dem-nhanh-hud .stat-chip {
+  align-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .125rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.dem-nhanh-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.dem-nhanh-hud .stat-chip > span { letter-spacing: normal; }
+.dem-nhanh-hud .stat-chip output { font-size: clamp(1rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
+
+.count-side { grid-area: tools; min-width: 0; }
+.count-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  margin: 0;
+}
+.count-side .game-toolbar > :is(a, button) { width: 100%; min-width: var(--touch); margin: 0; }
+.count-side .game-guide {
+  padding: 0;
+  margin: .5rem 0 0;
+  border: 0;
+  background: transparent;
+}
+.count-side .game-guide h2 { margin: 0; font-size: .875rem; }
+.count-side .game-hint { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+
+.count-deck .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.count-deck .overlay-panel { padding: .625rem; gap: .375rem; }
+.count-deck .game-end-record { display: none; }
+.count-deck .game-end-links { gap: .25rem; }
+.count-deck .game-end-links > a { padding-inline: .4375rem; }
+
+@media (max-width: 39.99rem) {
+  .count-page { --gutter: .75rem; }
+  .dem-nhanh-hud .stat-chip > span { font-size: .6875rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .count-page { padding-block-start: 1.25rem; }
+  .game[data-game-id="dem-nhanh"] {
+    --game-inline-limit: 68rem;
+    --count-rail: clamp(7rem, 14vw, 10rem);
+    --count-field: 46rem;
+  }
+
+  .count-deck {
+    grid-template: "stats board tools" auto / var(--count-rail) minmax(0, 1fr) var(--count-rail);
+    width: min(100%, calc(var(--count-field) + 2 * (var(--count-rail) + var(--count-gap))));
+  }
+  .count-deck .dem-nhanh-hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+  .dem-nhanh-hud .stat-chip { padding-block: .625rem; }
+  .dem-nhanh-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .count-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .count-page { --gutter: .75rem; padding-block-start: .5rem; }
+  .game[data-game-id="dem-nhanh"] {
+    --count-rail: clamp(5.625rem, 14vw, 8.5rem);
+    --count-field: min(30rem, calc(100svw - 13rem));
+    --game-cta-width: 8rem;
+  }
+
+  .game[data-game-id="dem-nhanh"] .game-heading { position: absolute; clip-path: inset(50%); }
+  .dem-nhanh-hud .stat-chip { padding-block: .375rem; }
+  .dem-nhanh-hud .stat-chip > span { font-size: .6875rem; }
+  .dem-nhanh-hud .stat-chip output { font-size: 1rem; }
+  .count-side .game-toolbar { gap: .25rem; }
+  .count-side .game-hint { font-size: .8125rem; }
+}
+
+.game[data-game-id="dem-nhanh"]:fullscreen { padding-block: .5rem; }
 
 .dem-nhanh-board {
   display: grid;
-  gap: var(--space-2);
-  padding: var(--space-2);
+  grid-template: "clock" max-content "objects" max-content "answers" max-content "feedback" auto / minmax(0, 1fr);
+  gap: var(--count-gap);
+  padding: clamp(.4375rem, 1.2vw, .875rem);
   background: #241c40;
   color: #fff1e6;
 }
 
 .dem-nhanh-clock {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: .25rem var(--space-1);
+  grid-area: clock;
+  display: grid;
+  grid-template: "question question" auto "meter time" auto / minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .1875rem .5rem;
+  font-size: .875rem;
+}
+
+.dem-nhanh-clock #question { grid-area: question; line-height: 1.25; }
+.dem-nhanh-clock #timer { grid-area: time; text-align: end; white-space: nowrap; }
+.dem-nhanh-board #round-status {
+  grid-area: feedback;
+  align-self: start;
+  margin: 0;
+  min-block-size: 2.7em;
+  font-size: .875rem;
+  line-height: 1.35;
+  font-weight: 650;
 }
 
 .dem-nhanh-clock p { margin: 0; font-weight: 750; }
 .dem-nhanh-clock [role="timer"] { color: #f7cd6f; font-variant-numeric: tabular-nums; }
 .dem-nhanh-clock [data-urgent] { color: #ffada9; }
 .dem-nhanh-clock progress {
+  grid-area: meter;
   width: 100%;
   height: .5rem;
   border: 0;
@@ -34,10 +164,11 @@
 .dem-nhanh-clock progress::-moz-progress-bar { border-radius: 999px; background: #f7cd6f; }
 
 .dem-nhanh-objects {
+  grid-area: objects;
   display: grid;
   grid-template: repeat(4, minmax(0, 1fr)) / repeat(4, minmax(0, 1fr));
   place-items: center;
-  height: clamp(11rem, 48vw, 15rem);
+  height: clamp(13.25rem, 56vw, 14.25rem);
   padding: .25rem;
   border: 1px solid #70598f;
   border-radius: var(--control-radius);
@@ -45,7 +176,7 @@
 }
 
 .dem-nhanh-objects :is(img, .dem-nhanh-object-fallback) {
-  width: clamp(1.75rem, 8vw, 3.25rem);
+  width: min(78%, clamp(2rem, 8vw, 4.25rem));
   height: auto;
   aspect-ratio: 1;
   user-select: none;
@@ -59,14 +190,14 @@
 }
 
 .dem-nhanh-answers {
+  grid-area: answers;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-1);
+  grid-template: repeat(2, minmax(var(--touch), 1fr)) / repeat(2, minmax(0, 1fr));
+  gap: clamp(.375rem, 1vw, .625rem);
 }
 
 .dem-nhanh-answers button {
   display: flex;
-  flex-wrap: wrap-reverse;
   align-items: center;
   justify-content: center;
   gap: .25rem .5rem;
@@ -78,9 +209,11 @@
   color: #fff1e6;
   font-weight: 750;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .dem-nhanh-answers kbd {
+  order: 1;
   min-width: 1.15rem;
   border-radius: .25rem;
   background: #554171;
@@ -94,6 +227,19 @@
 .dem-nhanh-answers [aria-disabled] { cursor: default; }
 .dem-nhanh-answers [data-result="correct"] { border-color: #a4eac2; background: #25533e; }
 .dem-nhanh-answers [data-result="wrong"] { border-color: #ffada9; background: #702f46; }
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .dem-nhanh-board {
+    grid-template: "objects clock" max-content "objects answers" max-content "objects feedback" 1fr / minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+  .dem-nhanh-objects {
+    align-self: start;
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .dem-nhanh-clock #question { min-block-size: 2.5em; }
+  .dem-nhanh-answers button { font-size: 1.125rem; }
+}
 
 .dem-nhanh-cover {
   position: absolute;
