@@ -10,7 +10,7 @@ export const CHUONG = {
     "Người xếp chuyến mang ra cuốn sổ có góc gập. Chị phải để lại một buổi kê dây cho người cùng bàn, nên xin nghe ngay việc trước lúc gọi tên. Người mới nhận việc đưa mẩu chữ chờ, giữ ngón tay trên mép cho khỏi bị gió bứt.",
     "“Hôm ấy tôi cần biết trước khi tới,” họ nói. “Tôi hỏi giấy gì và ai nhận. Người nghe máy nói chị chưa ra khỏi sân.” Họ không nhắc tới tờ ở đáy túi, chỉ giữ mẩu chờ trước mặt chị.",
     "Chị mở sổ, lấy ra phần giấy người nghe máy đã kẹp ở chỗ buổi hôm trước. Trên đó có số quầy huyện ở dưới một câu hỏi về giấy. Chị chỉ cho họ xem. Tờ nhắn đến tay chị sau khi người trực ở huyện đã giao máy.",
-    "“Quầy ghi tôi có mặt trong buổi. Hôm qua anh giữ cổng dặn cứ mang giấy,” họ nói, rồi đưa tờ xác nhận có mặt. Chị đọc ngày và buổi, hỏi họ muốn tờ ấy dùng để làm gì, mắt họ quay về phía người giữ cổng.",
+    "“Quầy ghi tôi có mặt trong buổi. Hôm xin ra, anh giữ cổng dặn cứ mang giấy,” họ nói, rồi đưa tờ xác nhận có mặt. Chị đọc ngày và buổi, hỏi họ muốn tờ ấy dùng để làm gì, mắt họ quay về phía người giữ cổng.",
     "Ông nghe tới đó, dựng ghế hẳn vào tường rồi quay lại. Ông đã dặn cứ mang giấy vì từng phải tìm một người không báo lúc quay về. Khi chị giao ca sáng, ông thấy tên này trong nhóm chờ hỏi nên giữ lại để chị gặp.",
     "Chị đặt cuốn sổ lên ghế. Cột chị dùng để xem ai sẵn sàng sáng hôm sau lấy nguyên nhóm người đã rời sân mà chưa có giờ trở lại. Trong số đó có tên người mới nhận việc, dù mảnh giờ tập trung đã được phát.",
     "“Lần ấy tôi đã đưa giờ tập trung cho anh,” chị nói. “Đến chiều tôi chuyển một dòng khác sang mà bỏ nguyên cả dấu ở cạnh tên anh.” Chị giữ ngón tay dưới dấu ấy, không lật trang đi.",
