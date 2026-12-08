@@ -4,7 +4,7 @@ import {
   createGame, startGame, resetGame, advanceLevel, pauseGame, resumeGame,
   stepGame, dropHook, useDynamite, buyItem, canBuyItem, ITEM_TYPES, SHOP_ITEMS,
 } from '../features/gold-miner/engine.js';
-import { renderMine } from '../features/gold-miner/renderer.js';
+import { renderMine } from '../features/gold-miner/renderer.js?v=48e950280ec6';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY } from '../features/gold-miner/records.js';
 
 initThemeToggle();
@@ -227,7 +227,10 @@ function displayPhase(phase, focus) {
     $('game-summary').textContent = 'Bấm Tiếp tục, P hoặc Esc để đào tiếp.';
   } else if (over) {
     $('game-status').textContent = `Chưa qua ải ${state.level}`;
-    $('game-summary').textContent = `Đã kiếm ${cash(state.cash)} / ${cash(state.target)} · Kéo trúng ${numbers.format(state.totalHits)} lần.`;
+    const shortfall = Math.max(0, state.target - state.cash);
+    $('game-summary').textContent =
+      `${cash(state.cash)} / ${cash(state.target)} · Thiếu ${cash(shortfall)}. `
+      + `Kéo trúng ${numbers.format(state.totalHits)} lần. Qua ải để mở cửa hàng.`;
   } else if (phase === 'ready') {
     $('game-status').textContent = 'Đến giờ xuống mỏ!';
     $('game-summary').textContent = 'Thả móc, kéo vàng và đạt chỉ tiêu trước khi hết giờ.';
