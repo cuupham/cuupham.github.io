@@ -1,4 +1,5 @@
 import { BEST_LADDER_KEY } from '../quiz-ladder/records.js';
+import { BEST_O_AN_QUAN_KEY } from '../o-an-quan/records.js';
 import { bestKey, lastPlayedKey, readGameRecord } from '../shared/game-common.js';
 import { releaseTime } from './dates.js';
 import { BEST_CASH_KEY as GOLD_MINER_CASH_KEY } from '../gold-miner/records.js';
@@ -12,7 +13,6 @@ const legacyRecords = {
   'dap-chuot': ['tobirift-dap-chuot-scores', 'best', ''],
   'simon': ['tobirift:simon:best-round', null, 'vòng'],
   'doan-chu': ['tobirift:doan-chu:best', 'best', 'lượt'],
-  'o-an-quan': ['tobirift:o-an-quan:best', 'wins', 'ván thắng'],
   'xep-mau': ['tobirift:xep-mau:best', null, 'nước'],
   'xep-bong': ['tobirift:xep-bong:best', null, 'nước đi'],
   'xoay-hinh': ['tobirift:xoay-hinh:best', null, 'lần xoay'],
@@ -34,6 +34,10 @@ function getBest(game) {
     // The ladder and the older timed streak are not the same scoring system.
     const score = readGameRecord(BEST_LADDER_KEY);
     return isNumber(score) ? { value: score, unit: 'điểm' } : null;
+  }
+  if (game === 'o-an-quan') {
+    const wins = readGameRecord(BEST_O_AN_QUAN_KEY)?.wins;
+    return isNumber(wins) ? { value: wins, unit: 'ván thắng' } : null;
   }
   if (game === 'dao-vang') {
     const cash = readGameRecord(GOLD_MINER_CASH_KEY);
