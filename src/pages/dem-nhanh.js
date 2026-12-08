@@ -10,7 +10,16 @@ const STORAGE_KEY = 'tobirift:dem-nhanh:best';
 const QUESTION_COUNT = 10;
 const QUESTION_MS = 10_000;
 const FEEDBACK_MS = 850;
-const OBJECTS = ['apple', 'star', 'flower', 'butterfly', 'strawberry'].map(id => GAME_OBJECTS[id]);
+// Recognizable silhouettes stay countable even if the shared SVG files cannot load.
+const FALLBACK_ART = {
+  apple: ['#ff9a90', 'M31 24C24 16 8 18 8 32c0 10 7 24 15 24 4 0 5-3 9-3s6 3 10 3c8 0 14-14 14-24 0-14-16-16-23-8V15h-4l2 9ZM34 18c0-8 6-13 16-12-1 8-7 13-16 12Z'],
+  star: ['#ffdc7c', 'm32 4 8 17 19 3-14 13 3 19-16-9-17 9 4-19L5 24l19-3Z'],
+  flower: ['#ffaac8', 'M30 35C11 41 7 28 17 23 6 12 18 4 25 14c1-14 15-14 16 0 9-10 20 0 10 10 12 6 4 20-15 11v10c6-6 14-7 19-4-4 8-11 12-19 11v7h-6V35Zm8-11a6 6 0 1 0-12 0 6 6 0 1 0 12 0Z'],
+  butterfly: ['#bfb0ff', 'M31 30 24 16l2-2 6 11 6-11 2 2-7 14C46 9 59 8 59 20c0 9-7 15-15 17 11 3 9 16 1 16-5 0-8-4-11-12l-2 12-2-12c-3 8-6 12-11 12-8 0-10-13 1-16C12 35 5 29 5 20 5 8 18 9 31 30Z'],
+  strawberry: ['#ff91ae', 'M28 13c-1-6 2-10 6-12l3 3c-3 3-4 6-4 9 5-4 12-4 18 1l-9 4c8 1 13 5 13 13 0 12-17 28-23 28S9 43 9 31c0-8 5-12 13-13l-9-4c5-4 10-5 15-1Zm6 13a2 2 0 1 0-4 0 2 2 0 1 0 4 0Zm-11 8a2 2 0 1 0-4 0 2 2 0 1 0 4 0Zm22 0a2 2 0 1 0-4 0 2 2 0 1 0 4 0Zm-11 9a2 2 0 1 0-4 0 2 2 0 1 0 4 0Z'],
+};
+const OBJECTS = Object.entries(FALLBACK_ART).map(([id, fallback]) => ({ ...GAME_OBJECTS[id], fallback }));
+const SVG_NS = 'http://www.w3.org/2000/svg';
 warmGameObjectArt(OBJECTS);
 
 const playArea = document.querySelector('#play-area');
@@ -83,20 +92,52 @@ function renderTimer(seconds) {
   timerOutput.toggleAttribute('data-urgent', seconds <= 3);
 }
 
+function createFallbackObject({ name, fallback: [color, outline] }, cell) {
+  const icon = document.createElementNS(SVG_NS, 'svg');
+  icon.classList.add('dem-nhanh-object-fallback');
+  icon.setAttribute('viewBox', '0 0 64 64');
+  icon.setAttribute('role', 'img');
+  icon.setAttribute('aria-label', name);
+  icon.style.gridArea = `${Math.floor(cell / 4) + 1} / ${cell % 4 + 1}`;
+  icon.style.setProperty('--dem-nhanh-fallback-color', color);
+
+  const path = document.createElementNS(SVG_NS, 'path');
+  path.setAttribute('fill', 'currentColor');
+  path.setAttribute('fill-rule', 'evenodd');
+  path.setAttribute('d', outline);
+  icon.append(path);
+  return icon;
+}
+
+async function upgradeObjectArt({ src, name }, placeholders) {
+  try {
+    const images = await Promise.all(placeholders.map(async placeholder => {
+      const image = createGameObjectImage(name);
+      image.style.gridArea = placeholder.style.gridArea;
+      image.src = src;
+      await image.decode();
+      return image;
+    }));
+
+    // The old cells may already be gone, or the answer may be locked for feedback.
+    if (!placeholders[0].isConnected || performance.now() >= round.deadline) return;
+    placeholders.forEach((placeholder, index) => placeholder.replaceWith(images[index]));
+  } catch {
+    // Keep the complete, countable fallback if the shared art cannot be decoded.
+  }
+}
+
 function showQuestion() {
   const count = round.counts[round.index];
-  const { src, name } = OBJECTS[round.index % OBJECTS.length];
+  const art = OBJECTS[round.index % OBJECTS.length];
   const distractors = shuffle([-2, -1, 1, 2, 3]).slice(0, 3);
   round.answers = shuffle([count, ...distractors.map(offset => count + offset)]);
-  question.textContent = `Có bao nhiêu ${name}?`;
+  question.textContent = `Có bao nhiêu ${art.name}?`;
 
   const cells = shuffle(Array.from({ length: 16 }, (_, index) => index)).slice(0, count);
-  objects.replaceChildren(...cells.sort((a, b) => a - b).map(cell => {
-    const object = createGameObjectImage(name);
-    object.src = src;
-    object.style.gridArea = `${Math.floor(cell / 4) + 1} / ${cell % 4 + 1}`;
-    return object;
-  }));
+  const placeholders = cells.sort((a, b) => a - b).map(cell => createFallbackObject(art, cell));
+  objects.replaceChildren(...placeholders);
+  void upgradeObjectArt(art, placeholders);
 
   for (const [index, button] of buttons.entries()) {
     button.lastElementChild.textContent = round.answers[index];

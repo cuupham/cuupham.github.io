@@ -44,11 +44,18 @@
   background: radial-gradient(ellipse at 48% 38%, #50386a, #302448 82%);
 }
 
-.dem-nhanh-objects img {
+.dem-nhanh-objects :is(img, .dem-nhanh-object-fallback) {
   width: clamp(1.75rem, 8vw, 3.25rem);
   height: auto;
+  aspect-ratio: 1;
   user-select: none;
   pointer-events: none;
+}
+
+.dem-nhanh-object-fallback { color: var(--dem-nhanh-fallback-color); }
+
+@media (forced-colors: active) {
+  .dem-nhanh-object-fallback { color: CanvasText; }
 }
 
 .dem-nhanh-answers {
