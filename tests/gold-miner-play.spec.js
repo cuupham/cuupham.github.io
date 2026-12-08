@@ -118,21 +118,83 @@ test('native controls collect real gold, finish a timed mine, buy gear, and ente
 
 test.describe('Gold Miner touch viewport', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
-  test('opens with canvas and thumb controls visible, pauses and continues', async ({ page }) => {
+
+  async function rawTap(page, selector) {
+    const target = page.locator(selector);
+    await expect(target).toBeInViewport({ ratio: 1 });
+    const point = await target.evaluate(el => {
+      const r = el.getBoundingClientRect();
+      const x = r.x + r.width / 2;
+      const y = r.y + r.height / 2;
+      return { x, y, hit: el.contains(document.elementFromPoint(x, y)) };
+    });
+    expect(point.hit, selector).toBe(true);
+    await page.touchscreen.tap(point.x, point.y);
+  }
+
+  async function expectPlayVisible(page) {
+    for (const selector of ['#gold-mine-hud', '#gold-canvas', '#target', '#time', '#drop-hook', '#use-dynamite', '#gold-pause']) {
+      await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
+    }
+    const view = await page.evaluate(() => ({
+      mine: document.querySelector('#play-area').getBoundingClientRect().top,
+      header: document.querySelector('.site-header').getBoundingClientRect().bottom,
+      actionBottom: document.querySelector('#game-actions').getBoundingClientRect().bottom,
+      height: innerHeight,
+      scrollY,
+    }));
+    expect(view.mine).toBeGreaterThanOrEqual(view.header);
+    expect(view.actionBottom).toBeLessThanOrEqual(view.height);
+    return view.scrollY;
+  }
+
+  async function open(page) {
     await page.goto(path);
+    await page.evaluate(() => document.fonts.ready.then(() => undefined));
+    await expect(page.locator('main[data-reveal]')).toHaveClass(/\bis-visible\b/);
+  }
+
+  test('opens with canvas and thumb controls visible, pauses and continues', async ({ page }) => {
+    await open(page);
     for (const selector of ['#gold-canvas', '#start', '#gold-opening-guide']) {
       await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
     }
-    await page.getByRole('button', { name: 'Bắt đầu', exact: true }).tap();
-    for (const selector of ['#gold-canvas', '#target', '#time', '#drop-hook', '#use-dynamite', '#gold-pause']) {
-      await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
-    }
-    await page.locator('#drop-hook').tap();
+    await rawTap(page, '#start');
+    expect(await expectPlayVisible(page)).toBe(0);
+    await rawTap(page, '#drop-hook');
     await expect(page.locator('#drop-hook')).toHaveAttribute('data-reeling', '');
-    await page.locator('#gold-pause').tap();
+    await rawTap(page, '#gold-pause');
     await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'paused');
-    await page.locator('#gold-resume').tap();
+    await rawTap(page, '#gold-resume');
     await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+    expect(await expectPlayVisible(page)).toBe(0);
+  });
+
+  test('restores the whole mine and controls when Start or Resume is tapped after scrolling', async ({ page }) => {
+    await open(page);
+    // Reproduce a partially scrolled opening whose Start button is still touchable.
+    await page.evaluate(() => scrollTo({ top: 196, behavior: 'instant' }));
+    expect(await page.evaluate(() => scrollY)).toBe(196);
+    await rawTap(page, '#start');
+    await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+    expect(await expectPlayVisible(page)).toBeLessThan(196);
+    await expect(page.locator('#drop-hook')).toBeFocused();
+
+    await rawTap(page, '#gold-pause');
+    await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'paused');
+    const beforeResume = await page.evaluate(() => {
+      const resume = document.querySelector('#gold-resume').getBoundingClientRect();
+      const sticky = document.querySelector('.site-header').getBoundingClientRect().bottom;
+      const clipped = Math.floor(scrollY + resume.top - sticky - 12);
+      scrollTo({ top: clipped, behavior: 'instant' });
+      return scrollY;
+    });
+    const clippedMine = await page.locator('#play-area').boundingBox();
+    expect(clippedMine.y).toBeLessThan(60);
+    await rawTap(page, '#gold-resume');
+    await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+    expect(await expectPlayVisible(page)).toBeLessThan(beforeResume);
+    await expect(page.locator('#drop-hook')).toBeFocused();
   });
 });
 
