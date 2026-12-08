@@ -19,6 +19,6 @@ export const CHUONG = {
     "Chiều, Tầm xem sơ đồ lối bằng từ phòng, đồng ý tham dự một đoạn ngắn nếu sau tái khám vẫn được phép. Cậu không hứa tự đi từ cổng. Khuê ghi mạng vẫn tạm nghỉ, giờ học tiếp tục dùng bài khô, không biến lịch hội đồng thành giấy phép vận hành.",
     "“Ba câu hỏi này cần ba nguồn riêng,” Lệ nói khi mang ghi chú của đoàn ngoài về. Cô thấy nhẹ hơn khi công việc nhỏ lại thành từng phần kiểm được, dù phòng họp lớn đang chờ ngay bên kia sân và bảy biển vẫn chưa lật.",
     "Đêm ấy gió đổi làm rèm cửa phập phồng. Lệ đặt bảng những điều đã kiểm cạnh bảng chưa rõ, để người mở hồ sơ thấy cả hai ngay. Tầm bảo bàn nhỏ của họ sẽ hết chỗ; cô cười, xếp chúng sát nhau.",
-    "Bàn dài của hội đồng đủ chỗ cho bảy phiếu. Bàn của họ, ít nhất, đủ chỗ cho một câu chưa được trả lời và một người bạn không phải leo bậc để được nghe. Ngày mai hội đồng mới mở; hôm nay chưa điều gì được quyết thay nó."
+    "Bàn dài của hội đồng đủ chỗ cho bảy phiếu. Bàn của họ, ít nhất, đủ chỗ cho một câu chưa được trả lời và một người bạn không phải leo bậc để được nghe. Hội đồng chưa mở; hôm nay chưa điều gì được quyết thay nó."
   ]
 };

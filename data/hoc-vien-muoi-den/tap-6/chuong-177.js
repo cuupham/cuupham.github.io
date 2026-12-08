@@ -17,7 +17,7 @@ export const CHUONG = {
     "“Kinh nghiệm phải kiểm phù hợp vai,” Lệ đáp. Buổi nghỉ, đại biểu Vành Lửa hỏi cô có cho rằng gia đình mình vô dụng không. Lệ nhớ bàn tay mẹ chỉ cách buộc găng, nhớ kinh nghiệm của mẹ được trình bằng việc đã làm.",
     "Cô thấy mình muốn một câu hòa thuận hơn, rồi để ông đi với ý kiến còn nguyên. Một cuộc bỏ phiếu đủ rõ không cần biến người bỏ phiếu chống thành người đã bí mật nghĩ giống mình. Phản đối về bảo đảm huyết thống và trách nhiệm của Vành Lửa được giữ nguyên trong biên bản.",
     "“Khoản bản dễ đọc còn không?” Tầm hỏi. Tầm chỉ dự phần ngắn có chỗ nghỉ, nhận tin kết quả sau khi đã rời sảnh. Lệ mở đúng trang cho xem, không chỉ nói thắng rồi.",
-    "Chu nhận, dặn người phụ trách ảnh ghi những người có mặt thật. Lệ cùng Tầm ăn bánh ngoài sân, gió thổi tờ sáu một làm mép giấy chạm chiếc chân kê. Cậu giữ tờ giấy bằng tay, đọc lại giới hạn khay khô và ngày kiểm quỹ trước hết hạn pilot.",
+    "Ngạn phải về ca trước buổi chụp chung, xin giữ tên vai trong biên bản nhưng không ghép hình cậu vào hàng người. Chu nhận, dặn người phụ trách ảnh ghi những người có mặt thật. Lệ cùng Tầm ăn bánh ngoài sân, gió thổi tờ sáu một làm mép giấy chạm chiếc chân kê. Cậu giữ tờ giấy bằng tay, đọc lại giới hạn khay khô và ngày kiểm quỹ trước hết hạn pilot.",
     "Tối, thông báo mới được so hai người trước gửi. Câu cuối nêu ngày kiểm quỹ trước hết hạn, địa chỉ phản ánh và giới hạn khay khô. Lệ tự đọc dòng thí điểm thêm lần nữa.",
     "Cô đặt bản đúng cạnh bản cũ đã hết dùng, cùng giữ lịch sử. Bên ngoài, đèn sảnh tắt sớm vì khoản thuê đèn đã nhường cho giấy hướng dẫn. Pilot ba tháng bắt đầu trong giới hạn đã bỏ phiếu, không phải một luật phổ quát cho mọi nơi và mọi cấu hình."
   ]
