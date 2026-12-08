@@ -4,12 +4,20 @@ export const CHUONG = {
   "tieuDe": "Xe không chở người mắc nợ",
   "arc": "arc-02",
   "noiDung": [
-    "Sáng sau ngày nghỉ, vòng Kha đã về không. Mộc thuê họ phụ chuyển bưu kiện sang xe mới vì bánh cũ nứt vành. Một người quản đoàn đến đòi Nhạn đi theo xe hàng khác: quầy ứng công đã bán phần hạn còn lại của anh cho một xưởng ở thành treo.",
-    "Nhạn đứng giữa hai chiếc xe, tay giữ thùng. Miên yêu cầu xem giấy điều động. Trên giấy, thời hạn còn mười bảy tháng; Nhạn nói đã làm gần hết. Người quản chỉ chữ gia hạn tự động khi đổi nơi, bảo phần chênh chưa tính tiền đường.",
-    "Kha bước tới rồi dừng cách người ấy một cánh tay. Chuyển tải không thể sửa hợp đồng, càng không được dùng lên người. Du mời cả hai vào quầy trạm, trình việc Nhạn đã đăng ký làm chứng. Yêu cầu điều động không đồng nghĩa quyền trói người đưa đi.",
-    "Cuộc chờ kéo tới trưa. Mộc mất một chuyến nối tuyến, gắt rằng hòm thư không ăn bánh nhưng người kéo xe thì có. Miên lấy tiền công sửa móc bù bữa cho đoàn. Cô không xin Mộc chịu thiệt vì câu chuyện nhà mình; ông nhận tiền rồi dọn chỗ ngủ thêm.",
-    "Người coi trạm cho Nhạn hoãn điều động ba ngày để lấy lời khai và xin xem lại hạn. Anh phải tự ký đã nhận, không được biến mất theo đường mây. Miên hít sâu rồi gật. Ba ngày chưa đủ giải thoát, nhưng đủ để anh tự bước lên chiếc xe mình chọn hôm nay.",
-    "Kha phụ kê hàng bằng đòn gỗ, không dùng phép. Trước khi xe đi, Nhạn lấy bút ghi tên mình lên thùng dụng cụ. Đó là món duy nhất trên biên kê anh không phải hỏi người quản xem còn được mang theo không."
+    "Sáng sau ngày nghỉ, vòng nợ trên cổ tay Kha đã về không. Mộc thuê nhóm phụ chuyển bưu kiện sang xe mới vì bánh xe cũ nứt vành sau chặng cầu. Nhạn giữ thùng dụng cụ của mình, Miên kiểm dây buộc từng kiện, Kha kê hàng bằng đòn gỗ theo chỉ dẫn của Mộc.",
+    "Một người quản đoàn đến sân trạm, đòi Nhạn đi theo xe hàng khác ngay trong buổi sáng. Ông ta nói quầy ứng công đã bán phần hạn còn lại của anh cho một xưởng ở thành treo, và xe của xưởng chỉ chờ tới trưa. Nhạn đứng giữa hai chiếc xe, tay giữ chặt thùng dụng cụ.",
+    "Miên yêu cầu xem giấy điều động trước khi ai bước lên xe nào. Trên giấy, thời hạn còn mười bảy tháng; Nhạn nói mình đã làm gần hết phần hạn ấy ở kho và các bến dọc tuyến. Người quản chỉ dòng chữ gia hạn tự động khi đổi nơi làm, bảo phần chênh chưa tính tiền đường.",
+    "“Mười bảy tháng này tính từ ngày nào?” Miên hỏi. Người quản lật giấy, chỉ ngày ký ban đầu, không chỉ được bảng trừ những tháng Nhạn đã làm. Ông ta bảo sổ trừ tháng nằm ở quầy, còn giấy điều động chỉ cần ghi phần hạn còn lại theo sổ của quầy bán hạn.",
+    "Kha bước tới rồi dừng cách người quản một cánh tay. Cậu nghĩ tới phép chuyển tải, rồi tự gạt đi: chuyển tải không thể sửa hợp đồng, càng không được dùng lên người. Du mời cả hai phía vào quầy trạm, trình việc Nhạn đã đăng ký làm chứng trong vụ lô neo Bãi Vành.",
+    "“Yêu cầu điều động không đồng nghĩa quyền trói người đưa đi.” Du nói với người quản đoàn. Anh yêu cầu ghi biên bản buổi làm việc, ghi rõ Nhạn đang chờ lấy lời khai và xin xem lại hạn. Người quản không đồng ý ngay, nhưng cũng không dám kéo Nhạn lên xe trước mặt trạm.",
+    "Cuộc chờ kéo tới trưa trong phòng trạm chật người. Mộc mất một chuyến nối tuyến vì xe thư phải chờ nhóm, gắt rằng hòm thư không ăn bánh nhưng người kéo xe thì có. Ông nói thẳng phần thiệt của đoàn thư, không vòng vo, và Miên nghe hết không cãi lại câu nào.",
+    "Miên lấy tiền công sửa móc của mình bù bữa ăn cho đoàn thư. Cô không xin Mộc chịu thiệt vì câu chuyện nhà mình, cũng không lấy tiền mua đồng hay tiền cước hội thợ ra bù. Mộc nhận tiền, đếm đủ, rồi dọn thêm chỗ ngủ trên xe cho Nhạn nếu anh được ở lại.",
+    "“Ba ngày chưa đủ giải thoát.” Nhạn nói khi người coi trạm cho anh hoãn điều động ba ngày để lấy lời khai và xin xem lại hạn. Anh phải tự ký đã nhận quyết định hoãn, cam kết không biến mất theo đường mây trong ba ngày ấy. Miên hít sâu rồi gật đầu thay cho lời hứa của anh.",
+    "Nhạn ký tên mình dưới quyết định hoãn, chữ ký chậm nhưng rõ. Anh hỏi người coi trạm nếu ba ngày sau hạn vẫn chưa xem lại xong thì sao. Người coi trạm đáp anh phải quay lại trình diện đúng hạn, việc xem lại có thể xin gia hạn bằng giấy mới, không tự kéo dài.",
+    "Kha phụ kê các kiện thư lên xe mới bằng đòn gỗ, không dùng phép. Cậu đặt đòn dưới kiện nặng, Miên giữ đầu còn lại, hai người nâng theo nhịp Mộc đếm. Vai Kha mỏi vì sức thường, nhưng vòng nợ trên cổ tay vẫn trắng và không ai phải trả giá cho việc chuyển hàng này.",
+    "“Kê thấp thôi, đừng nâng quá vai.” Mộc nói, chỉnh lại vị trí đòn gỗ dưới kiện thư lớn nhất. Ông bảo đòn gỗ tốt ở chỗ nó cho người ta thấy rõ sức nặng đang đi đâu, không giấu nó vào cổ tay ai. Kha nghe, nhớ tới túi đá kê cạnh trụ cầu hôm qua.",
+    "“Buộc lại dây thùng đã.” Miên nói trước khi xe đi, còn Nhạn lấy bút ghi tên mình lên thùng dụng cụ bằng chữ lớn. Đó là món duy nhất trên biên kê hàng anh không phải hỏi người quản xem còn được mang theo không. Miên nhìn tên anh trên thùng, không nói gì, chỉ buộc lại dây thùng cho chắc hơn.",
+    "Xe thư lăn bánh khỏi sân trạm lúc nắng đã xế. Nhạn ngồi cạnh thùng dụng cụ, giấy hoãn điều động gấp trong túi áo ngực. Ba ngày là khoảng thời gian ngắn, nhưng đủ để anh tự bước lên chiếc xe mình chọn hôm nay thay vì bị đưa đi theo giấy của quầy."
   ]
 };
 
@@ -25,5 +33,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 6
+  "sauDoan": 11
 };
