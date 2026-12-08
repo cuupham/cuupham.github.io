@@ -19,7 +19,7 @@ export const CHUONG = {
     "Yên nhận lịch khám Mơ rồi viết cho em một ngày thăm có thể giữ, sau buổi khám và quãng nghỉ. Cậu nói muốn em mang một giỏ nhỏ nếu tiện, không cần bỏ đơn hàng đã hẹn.",
     "Dực ngồi kê chân đọc thư dì Thoan trong thời gian ngắn, nhờ người hỗ trợ xếp lại đồ phục hồi theo hướng dẫn. Gối cậu có buổi còn sưng, cổ chân cũ chưa hết hạn chế; khi Yên hỏi chuyện bột bánh tăng giá, cậu vui vì được kể một chuyện mình vừa biết mà không phải xin thêm việc tuyến.",
     "Cuối ngày, một người coi quỹ gửi yêu cầu xác minh khoản giữ mười bốn giường. Vi cho đối chiếu hợp đồng cùng số người chưa tới, giữ bản tên trong phần hạn chế truy cập; người kiểm nhận đủ bằng chứng về chỗ đang chờ mà không cần công bố tên trẻ.",
-    "“Sau hạn này phải xét mới,” người coi quỹ nói. Khoản sau hạn hiện tại vẫn phải xét mới, chưa ai hứa giữ vô thời hạn. Sậy nhận giờ cập nhật kế rồi về nấu phần gạo đã đong, không ngồi trước bảng chờ một chữ mở chưa có.",
+    "“Sau hạn này phải xét mới,” người coi quỹ nói. Chưa ai hứa giữ vô thời hạn. Sậy nhận giờ cập nhật kế rồi về nấu phần gạo đã đong, không ngồi trước bảng chờ một chữ mở chưa có.",
     "Trong mái cửa trong, Chằm xin một góc vá lưới để trả khách đúng hẹn, được chỉ chỗ không chắn lối thoát. Ông viết cho Sậy rằng cái gáo vẫn khô; ca đêm nhận đủ mười bốn người cùng điều kiện phải kiểm nước, ca trong thành nhận tám người đã tới, hai tờ sổ không nhập vào nhau.",
     "Khiết bàn giao khay giấy rồi rời bàn đúng giờ. Giữa hai đầu con đường, những chiếc giường được để nguyên, đủ rộng cho người vẫn còn quyền chậm lại."
   ]
