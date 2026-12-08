@@ -22,8 +22,8 @@ export const CHUONG = {
     "Bà Sồi nhận giấy bằng hai tay. Chưa có người chết nào được đưa về, chưa có kẻ giết Bồng nào nhận tội, nhưng từ nay bà có thứ để đặt trước bàn thờ thay lời xin người khác tin. Độ đứng dậy xin lỗi.",
     "“Ông đến công đường ngày mai,” bà Sồi nói. “Đừng chỉ xin ở đây.”",
     "Đêm xuống, nhà Thu Thủy nhận một thanh đoản kiếm của người buôn gốm gửi qua sông. Lưu làm biên nhận bằng tay trái, hỏi đủ tên người nhận thay và giữ bản giấy ủy. Nghiêm đứng bên, không sửa chữ xấu. Miên ngồi ở ngưỡng cửa sắp thuốc, Nứa đọc thành tiếng những dòng mình mới học.",
-    "Giữa công việc ấy, người đưa tin trạm bắc đến với một bọc vải của Bồng gửi trước khi chết, hẹn chỉ trao sau khi thẻ đồng được tìm thấy. Bên trong là chìa khóa hòm và tên một bến chưa ai trong nhà từng đến.",
-    "Lưu ghi ngày nhận, đóng sổ. Cậu nhìn bọc vải lâu hơn cần thiết, rồi đặt bút xuống thay vì mở ra lần nữa. Sáng mai họ sẽ kiểm người gửi trước khi chọn chuyến đò."
+    "Giữa lúc ấy, người đưa tin trạm bắc đến với một bọc vải của Bồng gửi trước khi chết, hẹn chỉ trao sau khi thẻ đồng được tìm thấy. Lưu mở bọc trước mặt người đưa tin: bên trong là chìa khóa hòm và tên một bến chưa ai trong nhà từng đến.",
+    "Lưu ghi ngày nhận, buộc lại bọc vải và giữ tại Thu Thủy, rồi đóng sổ. Cậu nhìn bọc một lúc, rồi đặt bút xuống. Sáng mai họ sẽ kiểm người gửi trước khi chọn chuyến đò."
   ]};
 
 CHUONG.minhHoa = {

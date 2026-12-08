@@ -15,8 +15,7 @@ export const CHUONG = {
     "Lưu sốt ruột vì từng việc nhỏ đều lấy thời gian. Nhưng khi chum được nhấc lên, lộ sáp niêm đã cạo và một đinh quay mũ bẹt vào trong, cậu hiểu chậm như thế mới giữ được cái họ tìm. Bà Vẹn được mời vào xem.",
     "“Cách sửa đúng tay tôi,” bà nói. “Nhưng tôi không dám nhận cả hòm chỉ bằng một chiếc đinh.”",
     "Dưới đáy hòm có vết nỉ trắng dính nhựa, song không còn vũ khí. Cát nói mua lại đồ cũ ở chợ Sậy, không có giấy vì đã qua nhiều chủ. Kha đang cúi nhìn thì cửa hông bật mở.",
-    "Người áo nâu lao ra từ gác xép, tay cầm dao róc cá, thẳng hướng Nứa. Miên đẩy em vào sau bức tường thấp. Lưu gần nhất, không có kiếm, chỉ kịp xoay tấm nắp hòm chống trước lối.",
-    "Lưu giơ nắp hòm chắn lưỡi dao róc cá. Lưỡi dao cắm vào gỗ. Cú va dội đến khuỷu phải khiến cậu tối mắt; cậu buông tay ấy, dùng vai ghì tấm ván, nghe thầy quát đừng đẩy.",
+    "Người áo nâu lao ra từ gác xép, tay cầm dao róc cá, thẳng hướng Nứa. Miên đẩy em vào sau bức tường thấp. Lưu gần nhất, không có kiếm, chỉ kịp xoay tấm nắp hòm chống trước lối; lưỡi dao cắm vào gỗ. Cú va dội đến khuỷu phải khiến cậu tối mắt; cậu buông tay ấy, dùng vai ghì tấm ván, nghe thầy quát đừng đẩy.",
     "Kha đã vòng qua cột, dùng vỏ kiếm đánh gập cổ tay cầm dao. Một lính đè gối lên lưng kẻ chạy, người còn lại kéo Nứa ra khỏi cửa. Mọi chuyện xong trước khi Lưu lấy lại hơi. Cậu tựa vào thùng muối, tay phải tê đến đầu ngón.",
     "Miên tháo băng ngay, thấy vết sưng chưa rách nhưng phải bắt đầu lại thời gian nghỉ. Cậu định bảo không còn cách khác. Cô nhìn tấm ván cậu giữ, không trách cậu đã chắn dao.",
     "“Cậu chọn vật chắn rất đúng,” Miên nói. “Giữ bằng tay đau sau khi dao mắc lại là phần có thể sửa.”",
@@ -43,5 +42,5 @@ CHUONG.minhHoa = {
       "height": 360
     }
   ],
-  "sauDoan": 12
+  "sauDoan": 11
 };
