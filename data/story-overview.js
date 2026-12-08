@@ -74,6 +74,20 @@ const storiesByGenre = genreList.map(genre => ({
 
 const htmlEntities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
 const escapeHtml = text => text.replace(/[&<>"]/g, character => htmlEntities[character]);
+
+// Show a small selection from the catalog. Reuse the same names and cover
+// variants as the story cards rather than maintaining a second asset list.
+const featuredCoverIds = ['doi-chong', 'muoi-nam-giu-kiem-ben-song', 'lang-khong-duoc-goi-ten-nguoi-chet'];
+const featuredCovers = featuredCoverIds.map(id => {
+  const story = STORIES.find(entry => entry.id === id);
+  const cover = story?.biaMeta?.variants?.find(variant => variant.width === 256);
+  return cover
+    ? `<img src="/${escapeHtml(cover.path)}" width="${cover.width}" height="${cover.height}" loading="lazy" decoding="async" alt="Bìa truyện ${escapeHtml(story.tieuDe)}">`
+    : '';
+}).filter(Boolean);
+const coverFigure = featuredCovers.length
+  ? `<figure class="image-slot article-cover-figure"><div class="article-cover-figure-grid">${featuredCovers.join('')}</div><figcaption>Một số bìa truyện trong kho sáng tác Tobirift.</figcaption></figure>`
+  : '';
 const storiesByChapterCount = storyList.filter(story => story.chapters > 0)
   .sort((a, b) => a.chapters - b.chapters);
 const shortestStory = storiesByChapterCount[0];
@@ -109,7 +123,7 @@ export const STORY_OVERVIEW = {
   chaptersByStory,
   "loadLede": loadOverviewLede,
   "body": [
-    '<figure class="image-slot" data-image-topic="Fantasy novel covers in a row, varied genres, bookshelf"><figcaption>Kho truyện Tobirift.</figcaption></figure>',
+    coverFigure,
     `<aside class="callout">${overviewCallout}.</aside>`,
     "<h2>Chọn truyện hợp gu</h2>",
     `<p>${storyCount} truyện thuộc ${genreCount} thể loại.</p>`,

@@ -55,3 +55,24 @@ for (const width of [1440, 390]) for (const theme of ['light', 'dark']) {
     await expect(page).toHaveURL(new URL(href, page.url()).href);
   });
 }
+
+test('story overview reuses three readable cover images at 390px', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/bai-viet/bai-viet.html?bai=9-truyen-tren-tobirift');
+
+  const figure = page.locator('.article-body > .article-cover-figure');
+  await expect(figure.locator('figcaption')).toHaveText('Một số bìa truyện trong kho sáng tác Tobirift.');
+  const covers = figure.getByRole('img', { name: /^Bìa truyện / });
+  await expect(covers).toHaveCount(3);
+  await figure.scrollIntoViewIfNeeded();
+  await expect.poll(() => covers.evaluateAll(images => images.filter(image =>
+    image.complete && image.naturalWidth === 256 && image.naturalHeight === 384).length)).toBe(3);
+
+  for (const cover of await covers.all()) {
+    const title = (await cover.getAttribute('alt')).replace(/^Bìa truyện /, '');
+    await expect(page.locator('.article-body ul').getByRole('link', { name: title, exact: true })).toHaveCount(1);
+  }
+  expect(await figure.evaluate(element => element.scrollWidth)).toBeLessThanOrEqual(
+    await figure.evaluate(element => element.clientWidth));
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+});
