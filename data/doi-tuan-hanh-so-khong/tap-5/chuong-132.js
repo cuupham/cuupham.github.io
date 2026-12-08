@@ -5,9 +5,9 @@ export const CHUONG = {
   "arc": "arc-05",
   "noiDung": [
     "Bền tới Bến Lau sau ba ngày chuẩn bị, mang theo thước, phấn và một túi mẫu đế giày. Ông không treo bảng bậc mới ngay. Sân sau kho lẫn sỏi nhọn, độ dốc thoát nước khiến một đầu thấp hơn đầu kia. Yên nhìn mặt sân, tưởng chỉ cần quét sạch là đủ.",
-    "“Quét sạch chưa phải là nền đã kiểm,” Bền nói. Ông yêu cầu người quản sân xác nhận nền và tách khu luyện khỏi lối xe. Rào quỳ xem một khe gạch rồi giơ dấu không liên tục; ông ghi vị trí, chuyển vùng bài tập tới phần nền liền đã kiểm.",
+    "“Quét sạch chưa phải là nền đã kiểm,” Bền nói, viết lên bảng cho Rào đọc. Ông yêu cầu người quản sân xác nhận nền và tách khu luyện khỏi lối xe. Rào quỳ xem một khe gạch rồi giơ dấu không liên tục; ông ghi vị trí, chuyển vùng bài tập tới phần nền liền đã kiểm.",
     "Khả năng đọc rung của Rào không bị giả định trên mọi tấc đất được quét đẹp. Người khám đánh giá riêng chân, khớp và sức chịu vận động của hai học viên trước khi cho học phần tương ứng. Yên được cho bài giữ trụ nhẹ, không ném người; Rào phải đổi một miếng đế đã mòn trước lượt nhận lực.",
-    "“Hồ sơ cũ không chứng nhận thay cơ thể hôm nay,” người khám nói. Yên nghe vậy thì bớt háo hức, tự kiểm lại cổ chân và vai. Rào tháo miếng đế mòn, đặt cạnh mẫu mới để nhìn rõ phần đã vẹt.",
+    "“Hồ sơ cũ không chứng nhận thay cơ thể hôm nay,” người khám nói, viết cho Rào đọc. Yên nghe vậy thì bớt háo hức, tự kiểm lại cổ chân và vai. Rào tháo miếng đế mòn, đặt cạnh mẫu mới để nhìn rõ phần đã vẹt.",
     "Bền giải thích Dựng Thế là giữ cách đặt chân và hướng tiếp xúc trong một vùng đã chuẩn bị, có đường thoát, không dựng một bức tường vô hình. Ra khỏi vùng, mất nền hay mất xác nhận thì bài đóng. Yên nhìn ba dấu chân phấn nhỏ, ngạc nhiên vì thứ từng nghe lớn lại bắt đầu bằng chỗ không được bước.",
     "Họ tập bằng gậy thường, không giữ xung. Yên dễ đứng sâu quá, khi lùi thì gối bị xoắn; Rào nhìn người truyền lâu quá nên bàn chân chạm mép ô. Bền cho từng người sửa riêng, không buộc họ khớp một nhịp khi nền cá nhân chưa ổn.",
     "“Đừng lấy nhịp của người kia làm thước cho chân mình,” Bền nhắc. Một người phụ tá đủ nghề tên Trúc giữ đệm và bảng giờ, chỉ nhận vai trong bài dưới quyền thầy. Khi đổi người giữ bảng, lượt tập quay lại từ đầu để xác nhận góc nhìn.",

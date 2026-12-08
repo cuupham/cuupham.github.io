@@ -16,7 +16,7 @@ export const CHUONG = {
     "“Cháu trả tiền vá quai túi được không?” Yên hỏi. Bà đáp được và báo giá như với khách khác. Cậu đưa túi, ngồi chờ. Rào mua một nút áo gỗ cho anh, hỏi có dễ bung không. Tơ kéo thử đường chỉ trên mẫu, bảo món nào cũng cần khâu lại khi sờn, không có nút giữ người mãi trên một chiếc áo.",
     "Chiều, tin Cúc gửi tới xác nhận cả bốn người vẫn ở nhà trú bên tây, một con bắt đầu học lớp chung, chỗ làm của chồng đang thử nên thu nhập chưa chắc. Bên đông, mười ba người nhận được lịch y tế và nơi xin gia hạn trú, chưa ai được hứa nhà lâu dài.",
     "Rào đặt hai tin trong phần kết đợt, không gọi đủ mười bảy là hết nhu cầu. Yên giữ phần quỹ cho băng, giày, ăn và chữa gối theo thỏa thuận, chia riêng sau khi mọi người được đọc. Lời cảm ơn nếu có không được dùng đổi tỷ lệ công để người nào thấy mình ít cứu hơn phải tự phạt.",
-    "“Cảm ơn cậu,” Yên đáp, cất thư riêng khỏi hồ sơ thanh toán. Tối, Khiết gửi bản tin đường thuốc của Hổ Phách đã xong với một xe phải sửa hãm, không có chiến thắng kỳ diệu để đem so.",
+    "“Đường thuốc đã xong, một xe phải sửa hãm,” Khiết gửi bản tin tối ấy, không có chiến thắng kỳ diệu để đem so. “Cảm ơn cậu,” Yên đáp, cất thư riêng khỏi hồ sơ thanh toán.",
     "Rào ngồi khâu lại dây cờ theo mẫu cũ, ngón tay mỏi thì dừng. Bảng cuối ghi mười bảy người ban đầu, bốn nơi tây và mười ba nơi đông đã nhận, các nhu cầu tiếp có người phụ trách.",
     "Không phải ai cũng vui cùng lúc. Tơ đã về bàn may, người khác đi ngủ, tiền công được nhận mà chẳng cần một câu cảm ơn xuất hiện đúng hạn để nó thành chính đáng."
   ]

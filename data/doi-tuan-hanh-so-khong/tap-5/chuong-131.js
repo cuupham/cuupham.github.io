@@ -7,7 +7,7 @@ export const CHUONG = {
     "Ngày kế, bốn người của hộ xin ở lại được mời xem nhà trú bên này cùng cán bộ dân sự. Người mẹ tên Cúc đi qua từng phòng, chồng bà nhìn góc sửa đồ đồng, hai con bám tay áo mẹ. Tơ đi cùng theo lời nhờ, không mang quyền đại diện ép họ giữ đoàn hay rời đoàn.",
     "“Tôi muốn xin làm thuê tại bếp, còn nhà tôi cần một chỗ sửa đồ đồng,” Cúc nói với người nhận. Bà không hỏi như thể hai việc ấy đã được hứa.",
     "Yên đợi ngoài sân nhà trú, xem đường xe có bậc và hỏi người nhận về giờ cấp nước. Rào dùng bảng hình chỉ phòng ngủ cho hai đứa trẻ, đứng nơi chúng nhìn rõ.",
-    "“Bao giờ những người khác tới?” một đứa trẻ hỏi. Rào chỉ vào hai chiếc giường cạnh nhau mà chúng vừa chọn, rồi viết lên bảng: “Không phải ai cũng ở nơi này.” Đứa trẻ im lặng, tay vẫn giữ mép giường.",
+    "“Bao giờ những người khác tới?” một đứa trẻ hỏi. Tơ viết lại câu hỏi lên bảng phụ trong tầm nhìn của Rào; Rào chỉ vào hai chiếc giường cạnh nhau mà chúng vừa chọn, rồi viết lên bảng: “Không phải ai cũng ở nơi này.” Đứa trẻ im lặng, tay vẫn giữ mép giường.",
     "Cúc đọc điều kiện lưu trú, biết tiền công chưa chắc đủ thuê nhà riêng và thời gian hỗ trợ có hạn xét lại. Bà không ký ngay. Chồng bà tự đọc phần quyền lấy lại đồ bên đông trước khi gật với vợ.",
     "“Phần đồ bên đông vẫn được lấy lại theo giấy này chứ?” ông hỏi. Người nhận chỉ đúng dòng đã in, không thêm lời hứa ngoài văn bản. Cúc nhìn chồng, rồi mới đặt bút ký lựa chọn ở lại.",
     "Bốn mã người chuyển nơi nhận cùng một thời điểm; đoàn chờ đi tiếp còn mười ba người thuộc năm hộ. Yên ghi phép trừ lên sổ công khai không tên, giữ bảng gốc mười bảy người. Khi người nhận đưa biên bản có đủ chữ ký, cậu mới bỏ dòng chờ trong ô bốn người ấy.",
