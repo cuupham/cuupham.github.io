@@ -16,8 +16,8 @@ export const CHUONG = {
     "“Mai anh tự đến xem hồ sơ ứng công.” Nhạn nói, cầm giấy hẹn Oánh đã cho. Anh tự trả tiền chỗ ngủ bằng một ca sửa giàn quay cho trạm, không lấy tiền ăn của nhóm. Miên ngồi cùng chủ trọ chép thư cho mẹ theo lời anh đọc, chỉ chép đúng câu anh nói.",
     "Kha không ở lại nghe chuyện nhà họ, mang sổ kiểm dây ra sân thử đã đặt lịch. Cậu tự nhắc mình lá thư ấy là của Nhạn gửi mẹ, không phải tài liệu của nhóm. Ngoài sân, giá kê khô đã dựng sẵn, đoạn dây hai thước nằm thẳng trên mặt gỗ chờ buổi đo lại.",
     "Oánh chờ bên bàn kiểm có bốn thước dây đồng thẳng hàng. Bà yêu cầu Kha đọc số niêm trên thùng dây trước khi chạm nguồn hay vật nhận. Kha đọc chậm từng số, tay trái run nhẹ nhưng không giấu dưới bàn. Oánh ghi số niêm vào sổ kiểm rồi mới gật đầu cho cậu bước vào vạch sân.",
-    "“Hòm thư đã đến nơi, bài học chưa kết thúc ở cổng trạm.” Oánh nói. Bà nhắc kỳ kiểm chính thức còn bốn hôm, phạm vi dây dẫn vẫn tăng từng nấc theo buổi đo. Kha nhìn bốn thước dây trên bàn, không chạm vào đoạn dài nhất khi chưa được phép thử tới đó.",
-    "Miên tới sân kiểm sau khi chép thư xong, mang theo biên nhận mẫu dây chưa mở để Kha xem. Cô bảo mẫu dây nằm riêng trong kho trạm, có số biên nhận rõ ràng, không ai được mở khi chưa có người chứng kiến. Kha cất bản sao biên nhận vào bìa hồ sơ của mình."
+    "“Hòm thư đã đến nơi, bài học chưa kết thúc ở cổng trạm.” Oánh nói. Bà nhắc kỳ kiểm chính thức còn ba hôm, phạm vi dây dẫn vẫn tăng từng nấc theo buổi đo. Kha nhìn bốn thước dây trên bàn, không chạm vào đoạn dài nhất khi chưa được phép thử tới đó.",
+    "Miên tới sân kiểm sau khi chép thư xong, mang theo bản sao biên nhận mẫu dây chưa mở, sao từ tờ Du giữ sau khi ký giao, để Kha xem. Cô bảo mẫu dây nằm riêng trong kho trạm, có số biên nhận rõ ràng, không ai được mở khi chưa có người chứng kiến. Kha cất bản sao ấy vào bìa hồ sơ của mình."
   ]
 };
 

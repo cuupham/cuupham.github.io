@@ -5,7 +5,7 @@ export const CHUONG = {
   "arc": "arc-02",
   "noiDung": [
       "Nhà trú nằm sau lò bánh, có ba giường kê sát vách và một cửa chỉ chốt được từ bên trong. Sậy đi dọc căn phòng, chạm nhẹ mép từng chiếc rồi chọn giường sát tường cho mình và con. Chị đặt túi giấy dưới đầu giường, nơi tay với tới được.",
-      "“Túi này để đây hay tao chuyển sang ghế?” Miên hỏi, hai tay vẫn giữ góc chăn chưa trải. Sậy nhìn chiếc ghế gần cửa, lắc đầu: “Để cạnh tôi. Giấy của tôi thì tôi phải biết nó ở đâu.” Miên gật đầu, trải chăn ở phía còn lại, không chạm vào túi.",
+      "“Túi này để đây hay em chuyển sang ghế, chị?” Miên hỏi, hai tay vẫn giữ góc chăn chưa trải. Sậy nhìn chiếc ghế gần cửa, lắc đầu: “Để cạnh tôi. Giấy của tôi thì tôi phải biết nó ở đâu.” Miên gật đầu, trải chăn ở phía còn lại, không chạm vào túi.",
       "Người coi nhà mang sổ tới, hỏi tiền ăn và tiền giường tuần tới tính từ khoản nào. Du lấy tiền dành cho đường về, đếm trước mặt mọi người rồi nói chỉ đủ bốn ngày. Sau bốn ngày vẫn phải có cách khác.",
       "“Tôi sửa giàn cho lò bánh, đổi phần ăn của mình,” Nhạn nói. Người coi nhà hỏi anh có nhận sửa cả mái che không. Nhạn nhìn ngón út trái cong cứng của mình rồi đáp chỉ nhận phần giàn thấp, làm theo ngày và ghi công riêng, không nhận việc trên cao.",
       "Kha tính lại tiền còn sau khi mua đồng. Cậu có thể giúp hai bữa, không hơn nếu vẫn giữ cước đưa vật liệu về đảo. Nói con số nhỏ ấy trước mặt Sậy khiến cậu xấu hổ, nhưng cậu đặt tiền xuống bàn thay vì hứa một khoản chưa có.",

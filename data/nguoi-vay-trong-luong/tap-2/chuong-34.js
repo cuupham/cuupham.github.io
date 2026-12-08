@@ -16,7 +16,7 @@ export const CHUONG = {
     "Kha mua bát nước cho Nhạn bằng tiền của mình, đặt lên ghế đá bên quầy trạm. Nhạn uống chậm, tay vẫn giữ túi tiền công như sợ đặt xuống là bị trừ thêm một khoản nữa. Miên ghi địa chỉ chỗ trợ giúp của hội thợ lên mảnh gỗ nhỏ, đặt cạnh ghế của bà già nếu bà muốn lấy.",
     "Bà già nhìn mảnh gỗ một lúc rồi quay mặt đi, không nhận cũng không đẩy ra. Miên không ép, cũng không ghi tên bà vào sổ của nhóm. Kha hiểu địa chỉ trợ giúp chỉ có nghĩa khi người ta tự chọn lấy nó; ép bà thành nhân chứng giữa quầy đông người là một cách điều động khác.",
     "“Hợp đồng chưa lấy được, nhưng đơn bảo toàn đã có số.” Du nói vào buổi chiều, đưa Nhạn xem số đơn ghi trên phiếu nhận. Anh giải thích đơn ấy buộc quầy giữ nguyên tài liệu liên quan, không được hủy hay sửa thêm, trong lúc chờ nơi có thẩm quyền xem xét.",
-    "Nhạn đặt túi tiền công vào tay em gái, bảo cô giữ hộ phần mua đồng. Miên đẩy lại một nửa, giữ đúng phần anh đã hứa góp từ trước. Cô nói đồng mua chân neo không thể đến từ việc anh hết tiền ăn trên đường làm chứng, rồi bắt anh cất nửa còn lại vào túi áo trong.",
+    "Nhạn đặt túi tiền công vào tay em gái, bảo cô giữ hộ phần mua đồng. Miên đẩy lại một nửa, giữ đúng một nửa anh vừa nói muốn góp. Cô nói đồng mua chân neo không thể đến từ việc anh hết tiền ăn trên đường làm chứng, rồi bắt anh cất nửa còn lại vào túi áo trong.",
     "Kha ghi vào sổ tuyến ba việc riêng rẽ: quầy từ chối cho sao hợp đồng, đơn bảo toàn đã có số, trang phụ có lỗ chỉ không trùng. Cậu không ghi kết luận quầy đã gian lận, vì điều đó chưa được nơi nào xét. Nhưng cậu ghi cả câu người quầy nói về bán năm sống."
   ]
 };

@@ -4,7 +4,7 @@ export const CHUONG = {
   "tieuDe": "Lá thư mang mùi bếp",
   "arc": "arc-02",
   "noiDung": [
-    "Thư Sen tới khi Kha đang trả phần nợ cuối của buổi kiểm bốn thước. Người đưa thư chờ cậu ký nhận. Kha tháo túi đúng giờ, uống nước rồi mới cầm phong bì bằng tay phải. Phong bì còn mùi bếp và khói củi, mép giấy mềm vì đường dài.",
+    "Thư Sen tới sau khi Kha đã trả xong phần nợ của buổi kiểm bốn thước. Người đưa thư chờ cậu ký nhận. Kha uống nước rồi mới cầm phong bì bằng tay phải. Phong bì còn mùi bếp và khói củi, mép giấy mềm vì đường dài.",
     "“Bãi Vành đã đón lại phần lớn nhà sơ tán,” bác Sen viết bằng tay trái, chữ nghiêng về cuối dòng. Một cột dẫn tạm cần thay chèn sau mỗi đợt gió. Bà nuôi chim đang góp bữa cho đội thợ trực đêm. Những tin ấy cho thấy người ở nhà vẫn đang giữ đảo từng ngày.",
     "Ở góc thư là bảng ngày: neo tạm còn bảy mươi sáu ngày lúc bác viết. Kha đếm lại theo ngày rời đảo, nhận ra thư đã chậm hai ngày chờ dấu bưu trạm. Cậu ghi cả ngày viết và ngày nhận vào sổ. Cậu không sửa con số bảy mươi sáu trong thư, chỉ ghi ngày nhận bên cạnh.",
     "Kha muốn ra xưởng ngay, như thể đi nhanh hơn sẽ bù được hai ngày thư nằm chờ. Miên giữ vai áo cậu, chỉ túi cát vừa tháo và bát nước chưa uống hết.",
