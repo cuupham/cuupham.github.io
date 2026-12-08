@@ -14,7 +14,9 @@ const keys = new Map([
   ['4', 3], ['ArrowDown', 3],
 ]);
 
-const game = document.querySelector('.game');
+const game = document.querySelector('[data-game-id="simon"]');
+const siteHeader = document.querySelector('.site-header');
+const deck = game.querySelector('.simon-deck');
 const board = game.querySelector('.simon-board');
 const pads = [...board.querySelectorAll('.simon-pad')];
 const roundOutput = game.querySelector('#round');
@@ -85,11 +87,24 @@ function setInputEnabled(enabled) {
   pads.forEach(pad => pad.setAttribute('aria-disabled', String(!enabled)));
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 async function nextRound() {
   sequence.push(Math.floor(Math.random() * pads.length));
   inputPosition = 0;
   roundOutput.value = sequence.length;
-  turnStatus.textContent = 'Quan sát dãy màu…';
+  turnStatus.textContent = 'Quan sát dãy…';
   const duration = Math.max(200, 440 - (sequence.length - 1) * 15);
 
   await wait(550);
@@ -98,7 +113,7 @@ async function nextRound() {
     await wait(duration + 150);
   }
 
-  turnStatus.textContent = 'Đến lượt bạn lặp lại dãy màu.';
+  turnStatus.textContent = 'Đến lượt bạn.';
   setInputEnabled(true);
 }
 
@@ -110,11 +125,12 @@ async function choosePad(index) {
     setInputEnabled(false);
     await wait(180);
     board.inert = true;
-    turnStatus.textContent = '';
+    turnStatus.textContent = 'Ván đã kết thúc.';
     gameStatus.textContent = `Sai thứ tự rồi! Bạn đã hoàn thành ${sequence.length - 1} vòng.`;
     startButton.textContent = 'Chơi lại';
     overlay.hidden = false;
-    startButton.focus();
+    startButton.focus({ preventScroll: true });
+    showPlayDeck();
     return;
   }
 
@@ -139,8 +155,13 @@ startButton.addEventListener('click', () => {
   sequence = [];
   overlay.hidden = true;
   board.inert = false;
-  game.focus();
+  game.focus({ preventScroll: true });
+  showPlayDeck();
   nextRound();
+});
+
+document.addEventListener('fullscreenchange', () => {
+  if (sequence.length) requestAnimationFrame(showPlayDeck);
 });
 
 pads.forEach((pad, index) => {
