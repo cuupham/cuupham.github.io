@@ -721,7 +721,7 @@ export const ARTICLE_META = [
     "title": "Cách theo dõi truyện đang ra trên Tobirift",
     "date": "2026-12-02",
     "category": "Tin Tobirift",
-    "excerpt": "Trong Kho truyện, chọn “Đang ra” để tìm Làng Không Được Gọi Tên Người Chết. Trên thẻ truyện, xem ngày “Cập nhật khung” và số chương có nội dung.",
+    "excerpt": "Trong Kho truyện, chọn “Đang ra” để xem các truyện còn cập nhật. So số chương trên thẻ với chương bạn đã đọc rồi bấm tên truyện để mở mục lục.",
     "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra"
   },
   {

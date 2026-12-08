@@ -39,12 +39,6 @@ export function loadSettings() {
     const raw = localStorage.getItem(SETTINGS_KEY);
     if (!raw) return macDinhTheoManHinh();
     const saved = JSON.parse(raw);
-    // Bộ mặc định cũ (18px/sans/trắng) đã lưu nguyên vẹn thì coi như chưa
-    // từng chọn, để người đọc nhận mặc định mới; lựa chọn khác giữ nguyên.
-    if (saved.fontSize === 18 && saved.lineHeight === 1.7
-      && saved.fontFamily === 'sans' && saved.theme === 'trang') {
-      return macDinhTheoManHinh();
-    }
     const settings = {};
     for (const [key, spec] of Object.entries(SETTING_SPECS)) {
       settings[key] = spec.allowed.includes(saved[key]) ? saved[key] : spec.default;
