@@ -14,6 +14,9 @@ const bubbleTypes = {
 };
 const endSound = [370, 185, .32];
 
+const game = document.querySelector('.dap-bong-bong-game');
+const deck = document.querySelector('#bubble-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const board = document.querySelector('#bubble-board');
 const overlay = document.querySelector('#game-overlay');
@@ -37,6 +40,9 @@ let lastLane;
 let secondsLeft;
 let frame;
 let audio;
+let logicalHeight;
+let boardHeight;
+let diameter;
 
 function loadBest() {
   try {
@@ -72,6 +78,24 @@ function beep([from, to, duration]) {
   oscillator.stop(endTime);
 }
 
+function readBoardSizes() {
+  const reference = getComputedStyle(board, '::before');
+  boardHeight = board.clientHeight;
+  diameter = Math.round(parseFloat(reference.width));
+  return Math.round(parseFloat(reference.height));
+}
+
+function visualOffset({ y, size }) {
+  if (boardHeight === logicalHeight && diameter === size) return y;
+  const distance = -y;
+  // Keep the first and last diameter at the original speed. A shorter
+  // board compresses only the fully visible portion of the path, leaving
+  // the enter, fully visible, and exit times as in the original layout.
+  if (distance <= size) return -distance * diameter / size;
+  if (distance >= logicalHeight) return -boardHeight - (distance - logicalHeight) * diameter / size;
+  return -diameter - (distance - size) * (boardHeight - diameter) / (logicalHeight - size);
+}
+
 function showTime(remaining) {
   const seconds = Math.ceil(Math.max(0, remaining) / 1000);
   if (seconds === secondsLeft) return;
@@ -94,8 +118,8 @@ function finishGame() {
 
   beep(endSound);
   gameStatus.textContent = 'Hết giờ!';
-  summary.textContent = `${score} điểm · Đã đập ${popped} bong bóng · Kỷ lục ${best} điểm`;
-  status.textContent = `Hết giờ! ${summary.textContent}.`;
+  summary.textContent = `${score} điểm · Đã đập ${popped} bong bóng`;
+  status.textContent = `Hết giờ! ${summary.textContent}. Kỷ lục ${best} điểm.`;
   start.textContent = 'Chơi lại';
   overlay.hidden = false;
   start.focus({ preventScroll: true });
@@ -108,7 +132,8 @@ function popBubble(bubble) {
     return;
   }
 
-  const { button, kind, y } = bubble;
+  const { button, kind } = bubble;
+  const y = visualOffset(bubble);
   const { points, sound } = bubbleTypes[kind];
   bubbles.delete(bubble);
   button.remove();
@@ -143,7 +168,7 @@ function spawnBubble() {
   button.dataset.kind = kind;
   button.setAttribute('aria-label', bubbleTypes[kind].label);
   button.style.left = `${(lane + .5) / lanes.length * 100}%`;
-  const bubble = { button, kind, y: 0, speedFactor: .9 + Math.random() * .2 };
+  const bubble = { button, kind, size: diameter, y: 0, speedFactor: .9 + Math.random() * .2 };
 
   button.addEventListener('click', () => popBubble(bubble));
   bubbles.add(bubble);
@@ -160,17 +185,16 @@ function tick(now) {
   showTime(DURATION_MS - elapsed);
   const progress = elapsed / DURATION_MS;
   const travel = (105 + 125 * progress) * (now - lastFrame) / 1000;
-  const height = board.clientHeight;
   lastFrame = now;
 
   for (const bubble of bubbles) {
     bubble.y -= travel * bubble.speedFactor;
-    if (bubble.y <= -height && bubble.y + bubble.button.offsetHeight <= -height) {
+    if (bubble.y + bubble.size <= -logicalHeight) {
       bubble.button.remove();
       bubbles.delete(bubble);
       continue;
     }
-    bubble.button.style.setProperty('--bubble-y', `${bubble.y}px`);
+    bubble.button.style.setProperty('--bubble-y', `${visualOffset(bubble)}px`);
   }
 
   if (now >= nextSpawn) {
@@ -178,6 +202,19 @@ function tick(now) {
     nextSpawn = now + 850 - 560 * progress;
   }
   frame = requestAnimationFrame(tick);
+}
+
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
 }
 
 start.addEventListener('click', () => {
@@ -192,11 +229,24 @@ start.addEventListener('click', () => {
   showTime(DURATION_MS);
 
   lastLane = undefined;
-  startedAt = lastFrame = nextSpawn = performance.now();
   playArea.dataset.phase = 'playing';
   overlay.hidden = true;
+  board.focus({ preventScroll: true });
+  // Restore the board and HUD together before any countdown or spawn.
+  showPlayDeck();
+  logicalHeight = readBoardSizes();
+  startedAt = lastFrame = nextSpawn = performance.now();
   status.textContent = 'Đang chơi. Hãy đập bong bóng thường và bong bóng vàng.';
   frame = requestAnimationFrame(tick);
 });
 
 bestOutput.value = best;
+
+new ResizeObserver(readBoardSizes).observe(board);
+
+let wasFullscreen = false;
+document.addEventListener('fullscreenchange', () => {
+  const fullscreen = document.fullscreenElement === game;
+  if (playArea.dataset.phase === 'playing' && (fullscreen || wasFullscreen)) requestAnimationFrame(showPlayDeck);
+  wasFullscreen = fullscreen;
+});
