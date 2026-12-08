@@ -124,6 +124,13 @@ html, body { background: var(--reader-bg) !important; }
 .reader-content p { margin: 0 0 .65em; overflow-wrap: break-word; text-align: justify; }
 .reader-content h2 { font-size: 1em; font-weight: 700; line-height: 1.4; margin: 1.1em 0 .65em; }
 .reader-content strong { font-weight: 700; }
+/* Constrain only chapter prose; artwork and reader controls keep the wider frame. */
+@media (min-width: 64rem) {
+  #chapter-body > :is(p, h2) {
+    max-inline-size: 62ch;
+    margin-inline: auto;
+  }
+}
 .reader-content .chapter-eyebrow {
   font-family: var(--font);
   margin: 0 0 var(--space-1);
