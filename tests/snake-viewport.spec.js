@@ -67,7 +67,7 @@ async function enter(page, width, minSize, touch) {
   await boardInView(page, width, minSize);
   await activate(page, overlay.getByRole('button', { name: 'Bắt đầu', exact: true }), touch);
   await expect(page.locator('#game-status')).toHaveText('3');
-  await page.clock.runFor(1_000);
+  await page.clock.runFor(3_100);
   await expect(overlay).toBeHidden();
   await expect(page.locator('#score')).toHaveText('0');
   await boardInView(page, width, minSize);
