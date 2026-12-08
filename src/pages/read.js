@@ -56,20 +56,19 @@ const settingsPanel = document.querySelector('#reader-settings');
 const navBottomInner = document.querySelector('#chapter-nav-bottom-inner');
 
 const settings = loadSettings();
-function apDungCaiDat() {
-  document.documentElement.dataset.readerTheme = settings.theme;
-  applySettings(readerEl, settings);
-}
-// Nền đọc luôn khớp giao diện chung: tối → đen, sáng → không để đen sót lại
-// từ phiên tối trước (trắng/sepia đã chọn thì giữ nguyên).
+// Nền đen khi site ở chế độ tối chỉ là trạng thái hiển thị.
+// Không ghi đè lựa chọn đọc đã lưu khi chuyển giao diện hoặc đổi cỡ chữ.
 function dongBoNenDoc() {
   const toi = document.documentElement.dataset.theme === 'dark';
-  if (toi) settings.theme = 'den';
-  else if (settings.theme === 'den') settings.theme = 'sepia';
-  apDungCaiDat();
+  const theme = toi ? 'den' : settings.theme;
+  document.documentElement.dataset.readerTheme = theme;
+  applySettings(readerEl, { ...settings, theme });
   settingsPanel.querySelectorAll('[data-reader-theme-option]').forEach((button) => {
-    button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === settings.theme));
+    button.disabled = toi;
+    button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === theme));
   });
+  const hint = settingsPanel.querySelector('.reader-theme-hint');
+  if (hint) hint.hidden = !toi;
 }
 dongBoNenDoc();
 new MutationObserver(dongBoNenDoc)
@@ -344,7 +343,7 @@ function taoNhomTuyChon(nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
 function capNhatCaiDat(patch) {
   Object.assign(settings, patch);
   saveSettings(settings);
-  apDungCaiDat();
+  dongBoNenDoc();
 }
 
 settingsPanel.append(
@@ -353,6 +352,11 @@ settingsPanel.append(
   taoNhomTuyChon('Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
   taoNhomTuyChon('Nền đọc', READER_THEMES, settings.theme, (v) => capNhatCaiDat({ theme: v }), (v) => READER_THEME_LABELS[v]),
 );
+const nenDocHint = document.createElement('p');
+nenDocHint.className = 'reader-theme-hint';
+nenDocHint.textContent = 'Chuyển giao diện sang sáng để chọn nền đọc.';
+settingsPanel.append(nenDocHint);
+dongBoNenDoc();
 
 settingsBtn.addEventListener('click', () => {
   const mo = settingsPanel.hidden;
