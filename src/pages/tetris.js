@@ -270,10 +270,10 @@ document.addEventListener('keydown', event => {
   const key = event.key.toLowerCase();
   const action = KEY_ACTIONS[key];
   if (!action) return;
-  // The pause overlay moves focus to Resume; P must still resume from there.
-  const pausingFromOverlay = paused && key === 'p' && event.target === overlayButton;
-  if (!pausingFromOverlay && event.target instanceof Element &&
-      event.target.closest('a, button, input, textarea, select, [contenteditable]')) return;
+  // Only the focused board owns gameplay keys. P also works on the
+  // two controls that explicitly pause or resume.
+  const onPauseControl = event.target === pauseButton || (paused && event.target === overlayButton);
+  if (event.target !== canvas && !(key === 'p' && onPauseControl)) return;
   if (event.repeat && key === 'p') return;
   event.preventDefault();
   action();

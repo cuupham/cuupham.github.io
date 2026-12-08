@@ -111,16 +111,19 @@ function move(direction) {
     new Set(spawned ? [spawned.tile.id] : []),
     new Set(result.merged),
   );
+  const hasNextMove = canMove(board);
   if (!won && hasTileAtLeast(board, WIN_TILE_VALUE)) {
     won = true;
-    awaitingContinue = true;
+    awaitingContinue = hasNextMove;
+    over = !hasNextMove;
     controls.disabled = true;
-    statusEl.textContent = `Bạn đã đạt ${WIN_TILE_VALUE}!`;
+    const end = hasNextMove ? '' : ' Bàn đã hết nước đi.';
+    statusEl.textContent = `Bạn đã đạt ${WIN_TILE_VALUE}!${end}`;
     overlay.dataset.gameState = 'result';
-    gameOverlay.show('Bạn thắng!', `Bạn đã ghép được ô ${WIN_TILE_VALUE} với ${score} điểm.`, 'Chơi lại', 'Chơi tiếp');
+    gameOverlay.show('Bạn thắng!', `Bạn đã ghép được ô ${WIN_TILE_VALUE} với ${score} điểm.${end}`, 'Chơi lại', hasNextMove ? 'Chơi tiếp' : null);
     return;
   }
-  if (!canMove(board)) {
+  if (!hasNextMove) {
     over = true;
     controls.disabled = true;
     statusEl.textContent = `Hết nước đi. Điểm của bạn: ${score}.`;
@@ -139,9 +142,7 @@ document.addEventListener('keydown', event => {
   const direction = KEY_DIRECTIONS[event.key.toLowerCase()];
   if (!direction || event.altKey || event.ctrlKey || event.metaKey) return;
   if (!started || over || awaitingContinue) return;
-  if (event.target instanceof Element &&
-      event.target.closest('a, button, input, textarea, select, [contenteditable]') &&
-      !controls.contains(event.target)) return;
+  if (event.target !== boardEl && !controls.contains(event.target)) return;
   event.preventDefault();
   move(direction);
 });

@@ -85,7 +85,7 @@
       </div>
       <div class="play-area">
         <canvas id="board" role="img" aria-label="Bàn chơi rắn săn mồi"></canvas>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
+        <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
           <div class="overlay-panel">
             <p id="game-status" role="status">Sẵn sàng săn mồi nào!</p>
             <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
@@ -100,12 +100,14 @@
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
         <a class="game-toolbar-library" href="/games/">Về thư viện</a>
         <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+        <button id="snake-pause" type="button" disabled>Tạm dừng</button>
         <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Tắt âm thanh">♪ Âm thanh: Bật</button>
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng phím mũi tên hoặc WASD để đổi hướng.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt trên bàn chơi để đổi hướng.</span>
+        <span class="game-control-line"><strong>Bàn phím</strong> Rắn tự tiến. Dùng phím mũi tên hoặc WASD để đổi hướng.</span>
+        <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt trên bàn chơi hoặc chạm một nút mũi tên.</span>
+        <span class="game-hint-detail">Ăn mồi để dài thêm và ghi điểm; đụng tường hoặc thân thì hết ván. Đổi tab sẽ tạm dừng, quay lại bấm Tiếp tục.</span>
       </p>
       <fieldset class="direction-pad" aria-label="Điều khiển hướng" disabled>
         <legend class="sr-only">Điều khiển hướng</legend>

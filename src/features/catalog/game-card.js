@@ -14,6 +14,8 @@ const legacyRecords = {
   'xep-mau': ['tobirift:xep-mau:best', null, 'nước'],
   'xep-bong': ['tobirift:xep-bong:best', null, 'nước đi'],
   'xoay-hinh': ['tobirift:xoay-hinh:best', null, 'lần xoay'],
+  'keo-co': ['tobirift:keo-co:best', null, 'trận thắng'],
+  'nhay-vuot': [bestKey('nhay-vuot'), null, 'm'],
 };
 const timeRecords = {
   'do-min': ['de', 'vua', 'kho'].map(level => `tobirift-do-min-best-${level}`),

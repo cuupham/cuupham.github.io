@@ -1,3 +1,4 @@
+import { restoreLibraryReturn } from '../catalog/return-link.js';
 import { GAMES } from '../../../data/games.js';
 
 // Hằng dùng chung giữa các game — mỗi giá trị chỉ định nghĩa ở đây.
@@ -96,6 +97,7 @@ function initGamePage(game) {
   const endRecord = overlay.querySelector('.game-end-record');
   const next = endLinks.querySelector('[data-game-next]');
   const toolbar = game.querySelector('.game-toolbar');
+  restoreLibraryReturn(toolbar?.querySelector('.game-toolbar-library'));
 
   // Each game already supplies its own record format, including time and streaks.
   const best = [...game.querySelectorAll('.hud [id^="best"]')];
