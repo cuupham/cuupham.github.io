@@ -275,6 +275,7 @@ function startRound() {
 }
 
 function finishRound(timedOut) {
+  const revealResult = document.fullscreenElement === game || deck.contains(document.activeElement);
   playing = false;
   cancelAnimationFrame(frameId);
   clearAim();
@@ -288,7 +289,10 @@ function finishRound(timedOut) {
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (revealResult) {
+    restartButton.focus({ preventScroll: true });
+    showPlayDeck();
+  }
 }
 
 function catchInsect({ x, y }) {
@@ -354,7 +358,14 @@ window.addEventListener('blur', clearAim);
 let wasFullscreen = false;
 document.addEventListener('fullscreenchange', () => {
   const fullscreen = document.fullscreenElement === game;
-  if (playing && (fullscreen || wasFullscreen)) requestAnimationFrame(showPlayDeck);
+  const exiting = wasFullscreen && !fullscreen;
   wasFullscreen = fullscreen;
+  if (!fullscreen && !exiting) return;
+  // Native exit can restore an old document scroll after leaving the
+  // fullscreen layout. Refit once on the next frame, without moving focus.
+  requestAnimationFrame(() => {
+    if (playing || (exiting && playArea.dataset.phase === 'finished' &&
+        deck.contains(document.activeElement))) showPlayDeck();
+  });
 });
 updateHud();
