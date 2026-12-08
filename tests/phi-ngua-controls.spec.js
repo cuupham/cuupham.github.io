@@ -150,6 +150,27 @@ for (const [width, height] of [[667, 375], [640, 360]]) {
           expect(hitHeight).toBeGreaterThanOrEqual(48);
           await expect(button).toBeInViewport({ ratio: 1 });
         }
+
+        await page.clock.runFor(10000);
+        await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'finished');
+        const overlay = page.locator('#game-overlay');
+        const replay = overlay.getByRole('button', { name: 'Chơi lại', exact: true });
+        await expect(replay).toBeInViewport({ ratio: 1 });
+        const resultOverlayScroll = await overlay.evaluate(element => element.scrollTop);
+        expect(resultOverlayScroll).toBe(0);
+
+        // A locator click can scroll the result panel to a clipped CTA.
+        // Prove that the untouched center is already tappable before replaying.
+        const replayCenter = await replay.evaluate(button => {
+          const box = button.getBoundingClientRect();
+          const x = box.x + box.width / 2;
+          const y = box.y + box.height / 2;
+          return { x, y, hit: button.contains(document.elementFromPoint(x, y)) };
+        });
+        expect(replayCenter.hit).toBe(true);
+        await page.touchscreen.tap(replayCenter.x, replayCenter.y);
+        await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+        await expect(overlay).toBeHidden();
       });
     }
   });

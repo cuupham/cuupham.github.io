@@ -21,10 +21,13 @@
     max-width: calc((100svh - 13rem) / .59375);
     margin-inline: auto;
   }
-  .phi-ngua-game .game-overlay[data-game-opening] { padding: .25rem; }
-  .phi-ngua-game [data-game-opening] .overlay-panel { padding: .5rem; gap: .25rem; }
-  .phi-ngua-game [data-game-opening] #game-status { font-size: 1rem; line-height: 1.25; }
-  .phi-ngua-game [data-game-opening] .overlay-sub { font-size: .875rem; line-height: 1.3; }
+  .phi-ngua-game .game-overlay:is([data-game-opening], [data-game-end]) { padding: .25rem; }
+  .game.phi-ngua-game :is([data-game-opening], [data-game-end]) .overlay-panel { padding: .5rem; gap: .25rem; }
+  .phi-ngua-game :is([data-game-opening], [data-game-end]) #game-status { font-size: 1rem; line-height: 1.25; }
+  .phi-ngua-game :is([data-game-opening], [data-game-end]) .overlay-sub { font-size: .875rem; line-height: 1.3; }
+
+  /* Keep the replay button in view even if the result details need scrolling. */
+  .phi-ngua-game [data-game-end] :is(#game-summary, .game-end-record) { order: 2; }
 }
 
 .phi-ngua-game canvas {
