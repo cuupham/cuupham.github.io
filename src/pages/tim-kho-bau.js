@@ -124,6 +124,27 @@ function markCell(index, state, label, text = '') {
   cell.setAttribute('aria-disabled', String(state !== 'covered'));
 }
 
+function markProximity(index) {
+  const distance = Math.min(...Array.from(hiddenChests, chest =>
+    Math.abs(row(chest) - row(index)) + Math.abs(column(chest) - column(index))
+  ));
+  const state = distance === 1 ? 'hot' : distance === 2 ? 'warm' : 'cold';
+  if (cells[index].dataset.state !== state) {
+    const hint = HINTS[state];
+    markCell(index, state, `${hint.label}. ${hint.detail}`, hint.label);
+  }
+  return state;
+}
+
+function refreshDugHints() {
+  let changed = false;
+  cells.forEach((cell, index) => {
+    const previous = cell.dataset.state;
+    if (Object.hasOwn(HINTS, previous) && markProximity(index) !== previous) changed = true;
+  });
+  return changed;
+}
+
 function resetBoard() {
   cells.forEach((cell, index) => {
     markCell(index, 'covered', 'Chưa đào.');
@@ -162,6 +183,12 @@ function finishRound(won) {
   }
 
   if (won) {
+    // There is no remaining chest to measure. Keep the dig visible but neutral.
+    cells.forEach((cell, index) => {
+      if (Object.hasOwn(HINTS, cell.dataset.state)) {
+        markCell(index, 'dug', 'Đã đào. Không còn rương chưa tìm thấy.', '—');
+      }
+    });
     beep(780, 1320, .35, .16);
     gameStatus.textContent = 'Bạn thắng!';
     summary.textContent = `Bạn tìm đủ ${CHEST_COUNT} rương và ghi ${found * CHEST_POINTS} điểm.`;
@@ -185,16 +212,14 @@ function dig(index) {
     found += 1;
     updateBest();
     markCell(index, 'found', 'Đã tìm thấy rương.');
-    roundStatus.textContent = `Tìm được rương! +${CHEST_POINTS} điểm. Đã tìm ${found} / ${CHEST_COUNT} rương.`;
+    if (hiddenChests.size > 0) {
+      const update = refreshDugHints() ? ' Gợi ý đã cập nhật.' : '';
+      roundStatus.textContent = `Tìm được rương! +${CHEST_POINTS} điểm. Đã tìm ${found} / ${CHEST_COUNT} rương.${update}`;
+    }
     beep(540, 910, .14);
   } else {
     digs -= 1;
-    const distance = Math.min(...Array.from(hiddenChests, chest =>
-      Math.abs(row(chest) - row(index)) + Math.abs(column(chest) - column(index))
-    ));
-    const state = distance === 1 ? 'hot' : distance === 2 ? 'warm' : 'cold';
-    const hint = HINTS[state];
-    markCell(index, state, `${hint.label}. ${hint.detail}`, hint.label);
+    const hint = HINTS[markProximity(index)];
     roundStatus.textContent = `${hint.label}! ${hint.detail} Còn ${digs} lượt đào.`;
     beep(280, 170, .14);
   }
