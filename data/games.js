@@ -523,7 +523,7 @@ export const GAMES = [
     id: "o-an-quan",
     releasedAt: "2026-12-02T22:30:45+00:00",
     title: "Ô ăn quan",
-    description: "Chọn ô dân và hướng rải để ăn nhiều quân hơn máy.",
+    description: "Chọn hướng rải, ăn quân qua ô trống và tính đường bổ sung dân để ghi nhiều điểm hơn máy.",
     category: "Trí tuệ",
     href: "/games/o-an-quan.html",
     cover: `

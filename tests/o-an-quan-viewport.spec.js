@@ -40,7 +40,7 @@ for (const [width, height] of [[390, 844], [320, 700], [667, 375]]) {
     test.use({ viewport: { width, height }, hasTouch: true, isMobile: true });
     test('chooses a pit and scatters without scrolling or shrinking touch targets', async ({ page }) => {
       await page.addInitScript(() => {
-        localStorage.setItem('tobirift:o-an-quan:best', JSON.stringify({ wins: 3, margin: 11 }));
+        localStorage.setItem('tobirift:o-an-quan:dan-gian:best', JSON.stringify({ wins: 3, margin: 11 }));
       });
       await page.clock.install({ time: 0 });
       await page.clock.pauseAt(1000);
@@ -63,7 +63,7 @@ for (const [width, height] of [[390, 844], [320, 700], [667, 375]]) {
       await expect(page.locator('button[data-pit="1"] strong')).toHaveText('6');
       await page.locator('[data-game-restart="restart"]').tap();
       await expect(page.locator(pit).locator('strong')).toHaveText('5');
-      await expect(page.locator('#best-score')).toHaveText('3 ván thắng · Hiệu quân +11');
+      await expect(page.locator('#best-score')).toHaveText('3 ván thắng · Hiệu điểm +11');
     });
   });
 }
