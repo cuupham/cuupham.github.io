@@ -58,7 +58,6 @@
   color: var(--muted);
   line-height: 1.45;
 }
-.dua-thuyen-mode select,
 .dua-thuyen-game .lane-control-deck button {
   min-width: 0;
   min-height: var(--touch);

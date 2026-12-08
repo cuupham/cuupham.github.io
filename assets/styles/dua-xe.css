@@ -62,7 +62,6 @@
 .dua-xe-mode { display: grid; grid-template-columns: minmax(0, 1fr); gap: .25rem; font-size: var(--font-sm); }
 .dua-xe-mode label { font-weight: 700; }
 .dua-xe-mode p { margin: 0; color: var(--muted); }
-.dua-xe-mode select,
 .dua-xe-controls button {
   min-height: var(--touch);
   min-width: 0;

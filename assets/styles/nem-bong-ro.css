@@ -122,16 +122,6 @@
   font-size: var(--font-sm);
 }
 .nem-bong-ro-mode label { font-weight: 700; }
-.nem-bong-ro-mode select {
-  min-height: var(--touch);
-  width: 100%;
-  color: var(--ink);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  padding-inline: var(--space-1);
-  font: inherit;
-}
 .nem-bong-ro-mode p { margin: 0; }
 .nem-bong-ro-court canvas:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
 .nem-bong-ro-controls .nem-bong-ro-finish { grid-column: 1 / -1; justify-self: start; }
