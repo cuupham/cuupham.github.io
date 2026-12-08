@@ -22,6 +22,9 @@ const OBJECTS = Object.entries(FALLBACK_ART).map(([id, fallback]) => ({ ...GAME_
 const SVG_NS = 'http://www.w3.org/2000/svg';
 warmGameObjectArt(OBJECTS);
 
+const game = document.querySelector('[data-game-id="dem-nhanh"]');
+const siteHeader = document.querySelector('.site-header');
+const deck = game.querySelector('.count-deck');
 const playArea = document.querySelector('#play-area');
 const board = document.querySelector('#board');
 const overlay = document.querySelector('#game-overlay');
@@ -127,6 +130,19 @@ async function upgradeObjectArt({ src, name }, placeholders) {
   }
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function showQuestion() {
   const count = round.counts[round.index];
   const art = OBJECTS[round.index % OBJECTS.length];
@@ -147,6 +163,7 @@ function showQuestion() {
 
   updateHud();
   status.textContent = `Đang chơi. Câu ${round.index + 1}/${QUESTION_COUNT}.`;
+  showPlayDeck();
   round.deadline = performance.now() + QUESTION_MS;
   tick();
 }
@@ -182,11 +199,12 @@ function finishRound() {
   board.inert = true;
   gameStatus.textContent = 'Hết ván!';
   summary.textContent = `Tổng điểm ${round.score}. Đúng ${round.correct}/${QUESTION_COUNT} câu. Kỷ lục ${best} điểm.`;
-  status.textContent = `Hết ván. ${summary.textContent}`;
+  status.textContent = 'Hết ván.';
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
   restartButton.focus({ preventScroll: true });
+  showPlayDeck();
 }
 
 function settleAnswer(selected, seconds) {
@@ -249,6 +267,9 @@ function chooseAnswer(index) {
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+document.addEventListener('fullscreenchange', () => {
+  if (round) requestAnimationFrame(showPlayDeck);
+});
 buttons.forEach((button, index) => button.addEventListener('click', () => chooseAnswer(index)));
 
 document.addEventListener('keydown', event => {

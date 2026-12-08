@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/dem-tien.css">
-  <script type="module" src="/src/pages/dem-tien.js"></script>
+  <link rel="stylesheet" href="/assets/styles/dem-tien.css?v=6e03aaa55abb">
+  <script type="module" src="/src/pages/dem-tien.js?v=eb6566aac923"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page cash-page" data-reveal>
     <section class="game dem-tien-game" aria-labelledby="game-title" data-game-id="dem-tien" data-same-category="co-caro dem-nhanh dem-sao do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -79,47 +79,51 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div role="group" class="hud dem-tien-hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Vòng hiện tại</span><output id="round" aria-live="off">1/10</output></p>
-        <p class="stat-chip"><span>Thời gian còn lại</span><output id="time" aria-live="off">20 giây</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-      </div>
-      <div class="play-area dem-tien-area" id="play-area" data-phase="ready">
-        <div class="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <div role="status" aria-atomic="true">
-              <p id="game-status">Bạn có đếm đúng số tiền không?</p>
-              <p class="overlay-sub" id="game-summary">Có 10 vòng, mỗi vòng 20 giây.</p>
+      <div class="cash-deck">
+        <div role="group" class="hud dem-tien-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Vòng hiện tại</span><output id="round" aria-live="off">1/10</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+        </div>
+        <div class="play-area cash-stage" id="play-area" data-phase="ready">
+          <div class="game-overlay" data-game-overlay data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <div role="status" aria-atomic="true">
+                <p id="game-status">Bạn có đếm đúng số tiền không?</p>
+                <p class="overlay-sub" id="game-summary">Có 10 vòng, mỗi vòng 20 giây.</p>
+              </div>
+              <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
-            <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+          </div>
+          <div class="dem-tien-quiz" id="quiz" inert>
+            <ul id="money" class="dem-tien-money" aria-label="Tiền cần đếm"></ul>
+            <div class="cash-prompt">
+              <div class="cash-clock"><span>Còn lại</span><output id="time" role="timer" aria-label="Thời gian còn lại">20 giây</output></div>
+              <p class="cash-question">Tổng cộng bao nhiêu tiền?</p>
+              <div class="dem-tien-answers" id="answers" role="group" aria-label="Đáp án" aria-describedby="game-hint">
+                <button class="button" type="button" aria-keyshortcuts="1"><span class="dem-tien-key" aria-hidden="true">1</span><span></span></button>
+                <button class="button" type="button" aria-keyshortcuts="2"><span class="dem-tien-key" aria-hidden="true">2</span><span></span></button>
+                <button class="button" type="button" aria-keyshortcuts="3"><span class="dem-tien-key" aria-hidden="true">3</span><span></span></button>
+                <button class="button" type="button" aria-keyshortcuts="4"><span class="dem-tien-key" aria-hidden="true">4</span><span></span></button>
+              </div>
+              <p id="round-feedback" role="status"></p>
             </div>
           </div>
         </div>
-        <div class="dem-tien-quiz" id="quiz" hidden>
-          <ul id="money" class="dem-tien-money" aria-label="Tiền cần đếm"></ul>
-          <div class="dem-tien-answers" id="answers" role="group" aria-label="Đáp án" aria-describedby="game-hint">
-            <button class="button" type="button" aria-keyshortcuts="1"><span class="dem-tien-key" aria-hidden="true">1</span><span></span></button>
-            <button class="button" type="button" aria-keyshortcuts="2"><span class="dem-tien-key" aria-hidden="true">2</span><span></span></button>
-            <button class="button" type="button" aria-keyshortcuts="3"><span class="dem-tien-key" aria-hidden="true">3</span><span></span></button>
-            <button class="button" type="button" aria-keyshortcuts="4"><span class="dem-tien-key" aria-hidden="true">4</span><span></span></button>
+        <div class="cash-side">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
+          <p class="game-hint" id="game-hint">Cộng các mệnh giá, chạm đáp án hoặc bấm 1–4. Đúng được 10 điểm.</p>
         </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm phím 1–4 để chọn đáp án.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào đáp án.</span>
-        <span class="game-hint-detail">Cộng số tiền trên các tờ tiền và đồng xu. Mỗi vòng có 20 giây, đoán đúng được 10 điểm.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

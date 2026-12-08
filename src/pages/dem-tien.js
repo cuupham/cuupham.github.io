@@ -14,7 +14,12 @@ const notes = [10000, 20000, 50000];
 const denominations = [...coins, ...notes];
 const formatter = new Intl.NumberFormat('vi-VN');
 
-const playArea = document.querySelector('#play-area');
+const game = document.querySelector('[data-game-id="dem-tien"]');
+const header = document.querySelector('.site-header');
+const deck = game.querySelector('.cash-deck');
+const playArea = game.querySelector('#play-area');
+const overlay = game.querySelector('[data-game-overlay]');
+const feedback = game.querySelector('#round-feedback');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const start = document.querySelector('#start');
@@ -95,6 +100,19 @@ function makeMoneyCard(value) {
   return card;
 }
 
+function fitPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : header.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge, Math.max(0, bottom - innerHeight)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function finishGame() {
   const score = correctCount * 10;
   best = Math.max(score, best ?? 0, readBest() ?? 0);
@@ -104,12 +122,14 @@ function finishGame() {
 
   bestOutput.value = best;
   playArea.dataset.phase = 'finished';
-  quiz.hidden = true;
+  quiz.inert = true;
   status.textContent = 'Kết thúc ván chơi';
   summary.textContent = `Tổng điểm ${score} · Số vòng đúng ${correctCount}/${ROUND_COUNT} · Kỷ lục ${best} điểm`;
   start.textContent = 'Chơi lại';
   start.hidden = false;
+  overlay.hidden = false;
   start.focus({ preventScroll: true });
+  fitPlayDeck();
 }
 
 function resolveRound(choice) {
@@ -122,15 +142,15 @@ function resolveRound(choice) {
 
   if (expired) {
     timeOutput.value = '0 giây';
-    status.textContent = `Hết giờ! Đáp án là ${answer}.`;
+    feedback.textContent = `Hết giờ! Đáp án là ${answer}.`;
     beep(330);
   } else if (choice === correctIndex) {
     correctCount++;
     scoreOutput.value = correctCount * 10;
-    status.textContent = 'Chính xác! +10 điểm';
+    feedback.textContent = 'Chính xác! +10 điểm';
     beep(880);
   } else {
-    status.textContent = `Chưa đúng! Đáp án là ${answer}.`;
+    feedback.textContent = `Chưa đúng! Đáp án là ${answer}.`;
     beep(165);
   }
 
@@ -174,7 +194,7 @@ function beginRound() {
   const options = shuffled([total, ...shuffled(distractors).slice(0, 3)]);
   correctIndex = options.indexOf(total);
   roundOutput.value = `${roundIndex + 1}/${ROUND_COUNT}`;
-  status.textContent = `Vòng ${roundIndex + 1} · Tổng cộng bao nhiêu tiền?`;
+  feedback.textContent = '';
 
   money.replaceChildren(...values.map(makeMoneyCard));
   answerButtons.forEach((button, index) => {
@@ -183,6 +203,7 @@ function beginRound() {
     delete button.dataset.correct;
   });
 
+  fitPlayDeck();
   deadline = performance.now() + ROUND_SECONDS * 1000;
   updateClock();
 }
@@ -197,12 +218,16 @@ function beginGame() {
   summary.textContent = '';
   playArea.dataset.phase = 'playing';
   start.hidden = true;
-  quiz.hidden = false;
+  overlay.hidden = true;
+  quiz.inert = false;
   beginRound();
   answerButtons[0].focus({ preventScroll: true });
 }
 
 start.addEventListener('click', beginGame);
+document.addEventListener('fullscreenchange', () => {
+  if (playArea.dataset.phase !== 'ready') requestAnimationFrame(fitPlayDeck);
+});
 answerButtons.forEach((button, index) => {
   button.addEventListener('click', () => resolveRound(index));
 });
