@@ -120,11 +120,11 @@ test.describe('Gold Miner touch viewport', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   test('opens with canvas and thumb controls visible, pauses and continues', async ({ page }) => {
     await page.goto(path);
-    for (const selector of ['#gold-canvas', '#start', '#target', '#time']) {
+    for (const selector of ['#gold-canvas', '#start', '#gold-opening-guide']) {
       await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
     }
     await page.getByRole('button', { name: 'Bắt đầu', exact: true }).tap();
-    for (const selector of ['#gold-canvas', '#drop-hook', '#use-dynamite', '#gold-pause']) {
+    for (const selector of ['#gold-canvas', '#target', '#time', '#drop-hook', '#use-dynamite', '#gold-pause']) {
       await expect(page.locator(selector), selector).toBeInViewport({ ratio: 1 });
     }
     await page.locator('#drop-hook').tap();
