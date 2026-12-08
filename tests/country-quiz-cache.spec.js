@@ -9,6 +9,11 @@ test('both country category links work with the game scripts unavailable', async
     await page.goto(country);
     const link = page.locator(selector).getByRole('link', { name: 'Trí tuệ', exact: true });
     await expect(link).toHaveAttribute('href', /^\/games\/\?cat=.+#game-library-title$/);
+    await expect(link).toHaveCSS('text-decoration-line', 'none');
+    await link.hover();
+    await expect(link).toHaveCSS('text-decoration-line', 'none');
+    await link.focus();
+    await expect(link).toBeFocused();
     // The landing library still runs its normal scripts.
     await page.unroute(gameScripts);
     await link.click();
