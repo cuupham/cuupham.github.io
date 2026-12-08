@@ -64,13 +64,18 @@ test('classic timing and record stay intact and shortcuts do not capture toolbar
   await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
   await page.clock.runFor(3_030);
   await expect(page.locator('#round')).toHaveText('1/10');
-  await page.clock.fastForward(1_490);
+  // Keep intermediate RAF callbacks and strike near the middle of the early
+  // window rather than close to the ±80 ms on-beat boundary.
+  await page.clock.runFor(1_450);
   await sound.press('d');
   await expect(page.locator('#score')).toHaveText('0');
 
   await d.press('d');
   await expect(d).toContainText('Hơi sớm +5');
   await expect(page.locator('#score')).toHaveText('5');
+  await d.press('d');
+  await expect(page.locator('#score')).toHaveText('5');
+  await expect(page.locator('#hits')).toHaveText('1');
   for (let round = 1; round <= 10; round++) await page.clock.fastForward(8_000);
   await expect(page.locator('#game-status')).toHaveText('Đã hết 10 lượt nhịp!');
   await expect(page.locator('#best')).toHaveText('5');

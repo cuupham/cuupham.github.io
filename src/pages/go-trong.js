@@ -42,6 +42,8 @@ const PRACTICE = new Map([
 
 const game = document.querySelector('.go-trong-game');
 const find = selector => game.querySelector(selector);
+const deck = find('.drum-deck');
+const siteHeader = document.querySelector('.site-header');
 const playArea = find('#play-area');
 const board = find('#drum-board');
 const overlay = find('#game-overlay');
@@ -197,7 +199,7 @@ function finishGame() {
   summary.textContent = `${score} điểm · ${hits}/${mode.rounds * NOTES_PER_ROUND} nốt đúng. ${mode.practice
     ? 'Điểm luyện không ghi vào kỷ lục.'
     : `Kỷ lục: ${best} điểm.`}`;
-  status.textContent = `${gameStatus.textContent} ${summary.textContent}`;
+  status.textContent = `Đã xong · ${score} điểm · ${hits} nốt đúng.`;
   start.textContent = mode.practice ? 'Chơi thử thách' : 'Chơi lại';
   practice.textContent = mode.practice ? 'Luyện lại' : 'Luyện chậm';
   overlay.dataset.gameState = 'result';
@@ -227,6 +229,17 @@ function pauseGame() {
 function resumeGame() {
   if (!pausedRun || document.hidden) return;
   const { phase, at, focus } = pausedRun;
+  pausedRun = null;
+  pauseScreen.hidden = true;
+  pause.disabled = false;
+  board.inert = false;
+  playArea.dataset.phase = phase;
+  countIn.hidden = phase !== 'count-in';
+  status.textContent = phase === 'count-in'
+    ? `${mode.label} · Chuẩn bị.`
+    : `${mode.label} · Lượt nhịp ${round}/${mode.rounds}.`;
+  focus.focus({ preventScroll: true });
+  showPlayDeck();
   const elapsed = performance.now() - at;
   // Freeze the game clock, not just the animation. Preserve the remaining
   // count-in, time to each strike, between-round wait, and feedback expiry.
@@ -239,16 +252,6 @@ function resumeGame() {
     }
     roundEndsAt += elapsed;
   }
-  pausedRun = null;
-  pauseScreen.hidden = true;
-  pause.disabled = false;
-  board.inert = false;
-  playArea.dataset.phase = phase;
-  countIn.hidden = phase !== 'count-in';
-  status.textContent = phase === 'count-in'
-    ? `${mode.label} · Chuẩn bị.`
-    : `${mode.label} · Lượt nhịp ${round}/${mode.rounds}.`;
-  focus.focus({ preventScroll: true });
   unlockAudio();
   tick();
 }
@@ -305,6 +308,19 @@ function tick() {
   frame = requestAnimationFrame(tick);
 }
 
+function showPlayDeck() {
+  const fullscreen = document.fullscreenElement === game;
+  const topEdge = fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom;
+  const { top, bottom } = deck.getBoundingClientRect();
+  if (top >= topEdge && bottom <= window.innerHeight) return;
+  const scroll = {
+    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    behavior: 'instant',
+  };
+  if (fullscreen) game.scrollBy(scroll);
+  else window.scrollBy(scroll);
+}
+
 function beginGame(selectedMode) {
   cancelAnimationFrame(frame);
   pausedRun = null;
@@ -329,10 +345,10 @@ function beginGame(selectedMode) {
   overlay.hidden = true;
   countIn.hidden = false;
   lastCountInBeat = 0;
-  countInEndsAt = performance.now() + COUNT_IN_BEATS * COUNT_IN_BEAT_MS;
   status.textContent = `${mode.label} · Chuẩn bị.`;
   lanes[0].button.focus({ preventScroll: true });
-  board.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  showPlayDeck();
+  countInEndsAt = performance.now() + COUNT_IN_BEATS * COUNT_IN_BEAT_MS;
   tick();
 }
 
@@ -350,6 +366,9 @@ resume.addEventListener('click', resumeGame);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) pauseGame();
   else if (pausedRun) resume.focus({ preventScroll: true });
+});
+document.addEventListener('fullscreenchange', () => {
+  if (playArea.dataset.phase !== 'ready') requestAnimationFrame(showPlayDeck);
 });
 sound.addEventListener('click', () => {
   soundEnabled = !soundEnabled;
