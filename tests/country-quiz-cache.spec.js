@@ -30,13 +30,14 @@ for (const width of [390, 1560]) {
     await page.getByRole('button', { name: 'Luyện tập', exact: true }).click();
     const buttons = page.getByRole('group', { name: 'Đáp án', exact: true }).getByRole('button');
     await expect(buttons).toHaveCount(4);
+    // The lower row may start just below the fold on a narrow screen.
+    await buttons.last().scrollIntoViewIfNeeded();
     const sizes = await buttons.evaluateAll(items => items.map(button => {
       const { x, y, width, height } = button.getBoundingClientRect();
       const hit = document.elementFromPoint(x + width - 5, y + height / 2);
       return { width, height, hit: hit?.closest('button') === button };
     }));
-    expect(sizes.every(b => Math.abs(b.width - sizes[0].width) <= 1
-      && Math.abs(b.height - sizes[0].height) <= 1 && b.hit)).toBe(true);
+    expect(sizes, 'all four actual hit boxes').toEqual(sizes.map(() => ({ ...sizes[0], hit: true })));
     expect(sizes[0].width).toBeGreaterThan(width === 1560 ? 200 : 80);
     expect(sizes[0].height).toBeGreaterThanOrEqual(44);
   });
