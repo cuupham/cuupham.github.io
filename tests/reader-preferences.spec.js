@@ -81,6 +81,54 @@ test('selecting Đen switches the site to dark and keeps the previous light pape
   await expect(reader).toHaveAttribute('data-reader-theme', 'trang');
 });
 
+test('restored chapter refreshes reading preferences without saving or replacing the focused control', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto(chapter);
+  const reader = page.locator('#reader');
+  const aa = page.getByRole('button', { name: 'Aa', exact: true });
+  const paper = page.getByRole('button', { name: 'Sepia', exact: true });
+  await aa.click();
+  await page.getByRole('button', { name: 'Trắng', exact: true }).click();
+  await paper.focus();
+  const saved = await page.evaluate(() => {
+    const raw = JSON.stringify({ theme: 'sepia', fontSize: 18, lineHeight: 1.9, fontFamily: 'sans' }, null, 2);
+    localStorage.setItem('tobirift:settings', raw);
+    // CI simulates a document retained by the browser's back/forward cache.
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+    return raw;
+  });
+  await expect(paper).toBeFocused();
+  await expect(paper).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: '18px', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: '1.9', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: 'Sans', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(reader).toHaveAttribute('data-reader-theme', 'sepia');
+  await expect(reader).toHaveAttribute('data-reader-font', 'sans');
+  await expect.poll(() => reader.evaluate(el => el.style.getPropertyValue('--reader-font-size'))).toBe('18px');
+  expect(await page.evaluate(() => localStorage.getItem('tobirift:settings'))).toBe(saved);
+  await page.getByRole('button', { name: '22px', exact: true }).click();
+  await page.reload();
+  await expect(reader).toHaveAttribute('data-reader-theme', 'sepia');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('tobirift:settings'))))
+    .toEqual({ theme: 'sepia', fontSize: 22, lineHeight: 1.9, fontFamily: 'sans' });
+});
+
+test('a stale chapter editing only font size keeps the newer saved light paper', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto(chapter);
+  await page.getByRole('button', { name: 'Aa', exact: true }).click();
+  await page.getByRole('button', { name: 'Trắng', exact: true }).click();
+  await page.evaluate(() => {
+    const saved = JSON.parse(localStorage.getItem('tobirift:settings'));
+    localStorage.setItem('tobirift:settings', JSON.stringify({ ...saved, theme: 'sepia' }));
+  });
+  await page.getByRole('button', { name: '22px', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Sepia', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#reader')).toHaveAttribute('data-reader-theme', 'sepia');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('tobirift:settings'))))
+    .toMatchObject({ theme: 'sepia', fontSize: 22 });
+});
+
 test('light mode falls back to Sepia when legacy reader settings saved Đen', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('tobirift-theme', 'light');
