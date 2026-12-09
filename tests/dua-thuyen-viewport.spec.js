@@ -75,8 +75,10 @@ function expectFold(s, extraTargets = []) {
     expect(rect.left, id).toBeGreaterThanOrEqual(0);
     expect(rect.right, id).toBeLessThanOrEqual(s.width);
     if ([...targets, ...extraTargets].includes(id)) {
-      expect(rect.width, id).toBeGreaterThanOrEqual(44);
-      expect(rect.height, id).toBeGreaterThanOrEqual(44);
+      // A 44px control at a fractional offset can report 43.99998px from
+      // getBoundingClientRect(); allow only that sub-pixel rounding.
+      expect(rect.width, id).toBeGreaterThanOrEqual(43.99);
+      expect(rect.height, id).toBeGreaterThanOrEqual(43.99);
       expect(rect.hits, id).toEqual([true, true, true, true, true]);
     }
   }
@@ -463,8 +465,8 @@ for (const [width, height, largeFont] of [[320, 700, true], [640, 300, false]]) 
 
       await page.locator(pause).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
       const control = await page.locator(pause).boundingBox();
-      expect(control.width).toBeGreaterThanOrEqual(44);
-      expect(control.height).toBeGreaterThanOrEqual(44);
+      expect(control.width).toBeGreaterThanOrEqual(43.99);
+      expect(control.height).toBeGreaterThanOrEqual(43.99);
       await raw(page, pause, true);
       await expect(page.getByRole('button', { name: 'Tiếp tục', exact: true })).toHaveCount(1);
       await page.locator(pause).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
