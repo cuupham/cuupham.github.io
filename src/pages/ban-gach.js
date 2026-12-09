@@ -11,6 +11,7 @@ const context = board.getContext('2d');
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const startButton = game.querySelector('#start');
+const toolbarRestart = game.querySelector('.game-toolbar > [data-game-restart="start"]');
 const pauseButton = game.querySelector('#pause');
 const soundToggle = game.querySelector('#sound-toggle');
 const scoreOutput = game.querySelector('#score');
@@ -136,7 +137,35 @@ function draw() {
   context.fill();
 }
 
+function focusPlayTarget(target) {
+  target.focus({ preventScroll: true });
+  // Only the stacked layout can put a focused action and the board on different screens.
+  if (getComputedStyle(overlay).position !== 'static') return;
+  const fullscreen = document.fullscreenElement === game;
+  const viewport = window.visualViewport;
+  const viewportTop = viewport?.offsetTop ?? 0;
+  const headerBottom = fullscreen ? 0 : document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+  const top = Math.max(viewportTop, headerBottom);
+  const bottom = viewportTop + (viewport?.height ?? innerHeight);
+  if (bottom <= top) return;
+
+  const playing = target === game;
+  const bounds = (playing ? board : target).getBoundingClientRect();
+  const room = bottom - top;
+  const seen = Math.min(bounds.bottom, bottom) - Math.max(bounds.top, top);
+  const middle = (bounds.top + bounds.bottom) / 2;
+  const required = playing && bounds.height > room ? room * .7 : Math.min(bounds.height, room) - 1;
+  if (seen >= required && middle >= top && middle <= bottom) return;
+
+  const spare = room - bounds.height;
+  const offset = playing && spare >= 0 ? Math.min(8, spare) : spare / 2;
+  (fullscreen ? game : window).scrollBy({ top: bounds.top - top - offset, behavior: 'instant' });
+}
+
 function showOverlay(nextState, message, actionLabel) {
+  const active = document.activeElement;
+  const ownsFocus = active === game || active === startButton || active === pauseButton
+    || (nextState === 'finished' && active === toolbarRestart);
   state = nextState;
   keys.clear();
   if (frameId !== undefined) cancelAnimationFrame(frameId);
@@ -145,9 +174,7 @@ function showOverlay(nextState, message, actionLabel) {
   status.textContent = message;
   startButton.textContent = actionLabel;
   overlay.hidden = false;
-  if (game.contains(document.activeElement) || document.activeElement === document.body) {
-    startButton.focus({ preventScroll: true });
-  }
+  if (ownsFocus) focusPlayTarget(startButton);
 }
 
 function loseLife() {
@@ -263,7 +290,7 @@ function play() {
   previousTime = undefined;
   overlay.hidden = true;
   pauseButton.disabled = false;
-  game.focus({ preventScroll: true });
+  focusPlayTarget(game);
   frameId = requestAnimationFrame(frame);
 }
 
