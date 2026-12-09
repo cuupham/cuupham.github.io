@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh nhắn thầy xin cùng đứng ở cửa kho sáng mai, báo mình có hai bản phiếu cần đối. Trong túi anh là bản sao, trong tiệm Nam giữ gốc. Lần đầu tiên từ lúc nhận ứng, một phần kế hoạch quan trọng nằm ở người không đi cùng họ, và Dư hiểu mình phải để nó ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong tiệm in, Bùi Nam kéo tờ phiếu về phía mình; Dư đặt điện thoại úp xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
