@@ -11,49 +11,12 @@ concurrency:
   group: ${{ github.event_name == 'pull_request' && format('ci-pr-{0}', github.event.pull_request.number) || format('ci-run-{0}', github.run_id) }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-permissions:
-  contents: read
-
 jobs:
-  static:
-    name: Static checks
+  test:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
-        with:
-          persist-credentials: false
-
-      - name: Set up Node.js
-        uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
-        with:
-          node-version: "24"
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Catalog checks
-        run: npm run check:catalog
-
-      - name: Cover checks
-        run: npm run check:covers
-
-      - name: Site checks
-        run: npm run check:site
-
-      - name: HTML validation
-        run: npm run check:html
-
-  playwright:
-    name: Playwright (${{ matrix.shard }})
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: ['1/2', '2/2']
+    permissions:
+      contents: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
@@ -72,25 +35,17 @@ jobs:
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: Playwright tests
-        env:
-          PLAYWRIGHT_SHARD: ${{ matrix.shard }}
-        run: npx playwright test --shard="$PLAYWRIGHT_SHARD"
+      - name: Catalog checks
+        run: npm run check:catalog
 
-  # Preserve the existing public CI job name and fail even if a dependency
-  # fails, is skipped or is cancelled. Pages publishing is a separate workflow.
-  test:
-    name: test
-    runs-on: ubuntu-latest
-    timeout-minutes: 2
-    if: ${{ always() }}
-    needs: [static, playwright]
-    steps:
-      - name: Require static checks and every Playwright shard
-        shell: bash
-        env:
-          STATIC_RESULT: ${{ needs.static.result }}
-          PLAYWRIGHT_RESULT: ${{ needs.playwright.result }}
-        run: |
-          printf 'Static checks: %s\nPlaywright shards: %s\n' "$STATIC_RESULT" "$PLAYWRIGHT_RESULT"
-          [[ "$STATIC_RESULT" == success && "$PLAYWRIGHT_RESULT" == success ]]
+      - name: Cover checks
+        run: npm run check:covers
+
+      - name: Site checks
+        run: npm run check:site
+
+      - name: HTML validation
+        run: npm run check:html
+
+      - name: Playwright tests
+        run: npx playwright test
