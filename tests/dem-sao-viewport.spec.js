@@ -277,3 +277,134 @@ for (const [width, height, colorScheme] of [[1560, 918, 'dark'], [1560, 918, 'li
     });
   });
 }
+
+async function tabTo(page, target, direction = 'Tab') {
+  for (let i = 0; i < 14 && !await target.evaluate(el => el === document.activeElement); i++) {
+    await page.keyboard.press(direction);
+  }
+  await expect(target).toBeFocused();
+}
+
+for (const [width, height, colorScheme] of [[320, 700, 'dark'], [640, 360, 'light'], [1560, 918, 'dark']]) {
+  const touch = width < 800;
+  test.describe(`Đếm sao keyboard ownership at ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, colorScheme, isMobile: touch, hasTouch: touch });
+
+    test('outside focus and digit survive the real preview boundary; Tab reentry accepts the same answer', async ({ page }) => {
+      const errors = await openGame(page);
+      await rawCenter(page, '#start', touch);
+      await expect(page.locator('#round-status')).toBeFocused();
+      const theme = page.locator('.theme-toggle');
+      await tabTo(page, theme, 'Shift+Tab');
+      const startScroll = await page.evaluate(() => scrollY);
+      await page.clock.runFor(2999);
+      await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'watching');
+      await expect(page.locator('#time')).toHaveText('0,1 giây');
+      await expect(theme).toBeFocused();
+      await page.clock.runFor(1);
+      await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'guessing');
+      await expect(theme).toBeFocused();
+      const key = String(await answerIndex(page, value => value === 4));
+      await page.evaluate(() => {
+        window.outsideGuessDigits = [];
+        window.addEventListener('keydown', event => {
+          if (event.target.matches('.theme-toggle') && /^[1-4]$/.test(event.key)) {
+            window.outsideGuessDigits.push([event.key, event.defaultPrevented]);
+          }
+        });
+      });
+
+      await page.keyboard.press(key);
+      await expect(theme).toBeFocused();
+      await expect(page.locator('#score')).toHaveText('0');
+      await expect(page.locator('#answer-panel')).toBeVisible();
+      await expect(page.locator('#time')).toHaveText('—');
+      expect(await page.evaluate(() => window.outsideGuessDigits)).toEqual([[key, false]]);
+      expect(await page.evaluate(() => scrollY)).toBe(startScroll);
+
+      // Guessing is intentionally untimed, even if the player left the game.
+      await page.clock.runFor(20_000);
+      await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'guessing');
+      await expect(theme).toBeFocused();
+      await tabTo(page, page.locator(choicesSelector).first());
+      await page.keyboard.press(key);
+      await expect(page.locator('#score')).toHaveText('10');
+      await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'feedback');
+      await expect(page.locator('#start')).toHaveText('Vòng tiếp theo');
+      await expect(page.locator('#start')).toBeFocused();
+      expect(await page.evaluate(() => scrollY)).toBe(startScroll);
+      expect(errors).toEqual([]);
+    });
+  });
+}
+
+test('status only takes live digits while focused; consumed, composing, repeated and modified keys cannot score', async ({ page }) => {
+  await openGame(page);
+  await rawCenter(page, '#start', false);
+  await page.clock.runFor(3000);
+  const status = page.locator('#round-status');
+  await expect(status).toBeFocused();
+  const key = String(await answerIndex(page, value => value === 4));
+
+  const results = await status.evaluate((el, key) => {
+    const dispatch = init => {
+      const event = new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true, ...init });
+      el.dispatchEvent(event);
+      return event.defaultPrevented;
+    };
+    const untouched = [
+      dispatch({ isComposing: true }), dispatch({ repeat: true }), dispatch({ altKey: true }),
+      dispatch({ ctrlKey: true }), dispatch({ metaKey: true }),
+    ];
+    el.addEventListener('keydown', event => event.preventDefault(), { capture: true, once: true });
+    return { untouched, consumed: dispatch({}) };
+  }, key);
+  expect(results).toEqual({ untouched: [false, false, false, false, false], consumed: true });
+  await expect(page.locator('#score')).toHaveText('0');
+
+  await status.evaluate(el => el.blur());
+  expect(await page.evaluate(() => document.activeElement === document.body)).toBe(true);
+  await page.keyboard.press(key);
+  await expect(page.locator('#score')).toHaveText('0');
+  await tabTo(page, page.locator('.game-toolbar-library'));
+  await page.keyboard.press(key);
+  await expect(page.locator('.game-toolbar-library')).toBeFocused();
+  await expect(page.locator('#score')).toHaveText('0');
+
+  // Verify that routing a key to the status is not enough when it doesn't own focus.
+  const canceled = await status.evaluate((el, key) => !el.dispatchEvent(
+    new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }),
+  ), key);
+  expect(canceled).toBe(false);
+  await expect(page.locator('#score')).toHaveText('0');
+  await status.focus();
+  await page.keyboard.press(key);
+  await expect(page.locator('#score')).toHaveText('10');
+  await expect(page.locator('#start')).toBeFocused();
+});
+
+test('number field keeps digits until native Enter submits, and option Enter/Space activate their own choices', async ({ page }) => {
+  await openGame(page);
+  await rawCenter(page, '#start', false);
+  await page.clock.runFor(3000);
+  const input = page.locator('#guess');
+  await tabTo(page, input);
+  await page.keyboard.press('4');
+  await expect(input).toHaveValue('4');
+  await expect(page.locator(phaseSelector)).toHaveAttribute('data-phase', 'guessing');
+  await expect(page.locator('#score')).toHaveText('0');
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#score')).toHaveText('10');
+  await expect(page.locator('#start')).toBeFocused();
+
+  for (const [gameRound, buttonKey, total] of [[2, 'Enter', '20'], [3, 'Space', '30']]) {
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#round-status')).toBeFocused();
+    await page.clock.runFor(3000 - (gameRound - 1) * 150);
+    const index = await answerIndex(page, value => value === gameRound + 3);
+    await tabTo(page, page.locator(`${choicesSelector}:nth-of-type(${index})`));
+    await page.keyboard.press(buttonKey);
+    await expect(page.locator('#score')).toHaveText(total);
+    await expect(page.locator('#start')).toBeFocused();
+  }
+});
