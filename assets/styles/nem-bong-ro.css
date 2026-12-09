@@ -10,9 +10,12 @@
 .nem-bong-ro-mode .game-guide-link { margin-block: 0; padding-inline: .5rem; font-size: var(--font-sm); }
 
 .nem-bong-ro-mode select {
+  display: inline-flex;
+  align-items: center;
   width: max-content;
   max-width: 100%;
   min-height: var(--touch);
+  padding-block: .1875rem;
   font-size: var(--font-sm);
 }
 
@@ -115,18 +118,49 @@
 }
 
 .nem-bong-ro-slider output { font-variant-numeric: tabular-nums; color: var(--muted); }
-.nem-bong-ro-slider input {
+.nem-bong-ro-stepper {
   grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: var(--touch) minmax(0, 1fr) var(--touch);
+  align-items: center;
+  gap: .25rem;
+}
+
+.nem-bong-ro-slider input {
   width: 100%;
+  min-width: 0;
   min-height: var(--touch);
   margin: 0;
   accent-color: var(--accent);
   touch-action: pan-y;
 }
 
-.nem-bong-ro-controls button,
-.nem-bong-ro-controls .nem-bong-ro-finish {
+.nem-bong-ro-stepper button {
+  min-inline-size: var(--touch);
+  min-block-size: var(--touch);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--paper);
+  color: var(--ink);
+  font: 750 1.25rem/1 system-ui, sans-serif;
+  touch-action: manipulation;
+}
+
+.nem-bong-ro-stepper button:not([aria-disabled="true"]):hover:not(:disabled) { border-color: var(--accent); }
+.nem-bong-ro-stepper button[aria-disabled="true"],
+.nem-bong-ro-stepper button:disabled { color: var(--muted); cursor: default; }
+.nem-bong-ro-stepper :is(button, input):focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+.nem-bong-ro-actions {
   grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .25rem;
+}
+.nem-bong-ro-actions:has(.nem-bong-ro-finish:not([hidden])) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.nem-bong-ro-actions button {
   align-self: center;
   width: 100%;
   min-width: var(--touch);
@@ -143,11 +177,20 @@
 .nem-bong-ro-controls .nem-bong-ro-finish:hover { background: var(--quiet-hover); }
 
 .nem-bong-ro-aim #round-status {
-  min-height: 2.6em;
+  display: grid;
+  gap: .125rem;
   margin: .375rem 0 0;
   color: var(--muted);
   font-size: var(--font-sm);
   line-height: 1.3;
+}
+
+#shot-feedback,
+#shot-context { margin: 0; min-height: 1lh; }
+#shot-feedback { min-height: 2lh; color: var(--ink); font-weight: 700; }
+
+@media (max-width: 40rem) {
+  .nem-bong-ro-controls { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 39.99rem) {
@@ -171,7 +214,6 @@
   .nem-bong-ro-hud .stat-chip:nth-child(n+3) { border-block-start: 1px solid var(--line); }
   .nem-bong-ro-controls { grid-template-columns: minmax(0, 1fr); }
   .nem-bong-ro-aim { padding: .75rem; }
-  .nem-bong-ro-aim #round-status { min-height: 3.9em; }
 }
 
 @media (orientation: landscape) and (35rem <= width < 64rem),
@@ -193,6 +235,7 @@
   .nem-bong-ro-hud .stat-chip { padding-block: .1875rem; }
   .nem-bong-ro-hud .stat-chip > span { font-size: .6875rem; }
   .nem-bong-ro-hud .stat-chip output { font-size: 1rem; }
+  .nem-bong-ro-actions .nem-bong-ro-finish { padding-inline: .1875rem; font-size: .75rem; }
   .nem-bong-ro-controls { grid-template-columns: minmax(0, 1fr); }
   .nem-bong-ro-court .overlay-sub,
   .nem-bong-ro-aim #round-status { font-size: .8125rem; }
