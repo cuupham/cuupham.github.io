@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tín ghi phương án ấy vào nhật trình để hành khách xem. Kha ký phần việc kiểm móc, không ký thay sự đồng ý của con. An lau đoạn phấn đi dưới chân bàn, để lại một mũi tên ngắn tới ga trước mặt. Chừng ấy đường, ít nhất, đã có người nhận họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An dịch ghế để mọi người nhìn hai hướng vẽ bằng phấn; một hành khách dùng va li giữ góc bảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
