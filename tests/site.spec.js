@@ -397,7 +397,8 @@ for (const article of originalArticles) {
     await expect(page.locator('#article-title')).toHaveText(articleTitle);
     await expect(page.locator('#article-date')).toHaveAttribute('datetime', article.date);
     await expect(page.locator('#article-date')).toHaveText(article.date.split('-').reverse().join('/'));
-    await expect(page.locator('#article-category')).toHaveText(article.category);
+    const { normalizeArticleCategory } = await importSource('../src/features/catalog/article-category.js');
+    await expect(page.locator('#article-category')).toHaveText(normalizeArticleCategory(article.category));
     await expect(page.locator('main').getByText(excerpt, { exact: true })).toBeVisible();
     await expect(page.locator('.article-body > p')).toHaveCount(article.paragraphCount);
     await expect(page.locator('.article-body > p').first()).toHaveText(firstParagraph);

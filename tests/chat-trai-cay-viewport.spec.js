@@ -104,8 +104,9 @@ async function raw(page, target, touch, edge = false) {
   }, edge);
   expect(hit, target).toBe(true);
   if (touch) {
-    // Playwright's page clock does not advance the browser's real multi-tap gesture window.
-    await new Promise(resolve => setTimeout(resolve, 360));
+    // Virtual round time does not advance Chromium's native touch gesture window.
+    // Separate physical taps from the preceding swipe or tap in wall time (including loaded CI).
+    await new Promise(resolve => setTimeout(resolve, 750));
     await page.touchscreen.tap(x,y);
   } else await page.mouse.click(x,y);
 }
