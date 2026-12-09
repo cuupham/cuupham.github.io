@@ -56,6 +56,7 @@
   color: var(--gold-panel-ink);
 }
 .dao-vang-game .gold-mine-hud .stat-chip {
+  color: var(--gold-panel-ink);
   min-inline-size: 0;
   min-block-size: 0;
   padding: .125rem;

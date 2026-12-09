@@ -13,8 +13,8 @@ const SCREENS = [
   { width: 640, height: 360, minMine: 220, touch: true },
 ];
 
-async function ready(page) {
-  await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
+async function ready(page, colorScheme = 'dark') {
+  await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
   await page.clock.install({ time: 0 });
   await page.clock.pauseAt(1_000);
   await page.addInitScript(({ oldKey, classicKey }) => {
@@ -148,4 +148,73 @@ for (const screen of SCREENS) {
       ], { oldKey: LEGACY_BEST, classicKey: CLASSIC_BEST })).toEqual(['99999', '1250']);
     });
   });
+}
+
+for (const width of [320, 640, 1560]) {
+  const { height, touch = false } = SCREENS.find(screen => screen.width === width);
+  for (const theme of ['light', 'dark']) {
+    test.describe(`Gold Miner HUD contrast at ${width}×${height}, ${theme}`, () => {
+      test.use({ viewport: { width, height }, isMobile: touch, hasTouch: touch });
+
+      test('all active HUD copy meets text contrast, including the urgent timer', async ({ page }) => {
+        await ready(page, theme);
+        await press(page, '#start', touch);
+        const hud = page.locator('#gold-mine-hud');
+        const timer = hud.locator('#time');
+        const color = () => timer.evaluate(el => getComputedStyle(el).color);
+        async function checkContrast() {
+          const values = await hud.evaluate(el => {
+            // Relative luminance in sRGB per WCAG 2.2, against the actual
+            // mine panel, not the browser's light/dark document background.
+            const luminance = css => css.match(/\d+/g).slice(0, 3).map(channel => {
+              const n = Number(channel) / 255;
+              return n <= .04045 ? n / 12.92 : ((n + .055) / 1.055) ** 2.4;
+            }).reduce((sum, n, i) => sum + n * [.2126, .7152, .0722][i], 0);
+            return [...el.querySelectorAll('.stat-chip > :is(span, output)')].map(node => {
+              const inkColor = getComputedStyle(node).color;
+              // Find the nearest actual background (currently the dark panel).
+              let background = getComputedStyle(node).backgroundColor;
+              let layer = node;
+              while (background === 'rgba(0, 0, 0, 0)' && layer.parentElement) {
+                layer = layer.parentElement;
+                background = getComputedStyle(layer).backgroundColor;
+              }
+              const ink = luminance(inkColor);
+              const fill = luminance(background);
+              return { field: node.id || node.textContent, ratio: (Math.max(ink, fill) + .05) / (Math.min(ink, fill) + .05) };
+            });
+          });
+          expect(values).toHaveLength(10);
+          for (const { field, ratio } of values) expect(ratio, field).toBeGreaterThanOrEqual(4.5);
+        }
+
+        await expect(timer).toHaveText('60 giây');
+        const normalColor = await color();
+        await checkContrast();
+        await page.clock.fastForward(49_100);
+        await expect(timer).toHaveText('11 giây');
+        await expect(timer).not.toHaveAttribute('data-time-low');
+        expect(await color()).toBe(normalColor);
+        await page.clock.runFor(1_000);
+        await expect(timer).toHaveText('10 giây');
+        await expect(timer).toHaveAttribute('data-time-low', '');
+        const urgentColor = await color();
+        expect(urgentColor).not.toBe(normalColor);
+        await checkContrast();
+        await page.clock.runFor(5_000);
+        for (let seconds = 5; seconds > 0; seconds--) {
+          await expect(timer).toHaveText(`${seconds} giây`);
+          await expect(timer).toHaveAttribute('data-time-low', '');
+          expect(await color()).toBe(urgentColor);
+          await checkContrast();
+          await page.clock.runFor(1_000);
+        }
+        await expect(timer).toHaveText('0 giây');
+        await expect(timer).not.toHaveAttribute('data-time-low');
+        expect(await color()).toBe(normalColor);
+        await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'over');
+        await expect(hud).toBeHidden();
+      });
+    });
+  }
 }
