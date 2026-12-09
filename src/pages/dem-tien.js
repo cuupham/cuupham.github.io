@@ -114,6 +114,7 @@ function fitPlayDeck() {
 }
 
 function finishGame() {
+  const restoreFocus = quiz.contains(document.activeElement);
   const score = correctCount * 10;
   best = Math.max(score, best ?? 0, readBest() ?? 0);
   try {
@@ -128,16 +129,19 @@ function finishGame() {
   start.textContent = 'Chơi lại';
   start.hidden = false;
   overlay.hidden = false;
-  start.focus({ preventScroll: true });
-  fitPlayDeck();
+  if (restoreFocus) {
+    start.focus({ preventScroll: true });
+    fitPlayDeck();
+  }
 }
 
-function resolveRound(choice) {
+function resolveRound(choice, focusTarget) {
   if (deadline === null) return;
 
   const expired = performance.now() >= deadline;
   deadline = null;
   cancelAnimationFrame(clockFrame);
+  if (!expired) focusTarget?.focus({ preventScroll: true });
   const answer = formatMoney(total);
 
   if (expired) {
@@ -176,7 +180,7 @@ function updateClock() {
   clockFrame = requestAnimationFrame(updateClock);
 }
 
-function beginRound() {
+function beginRound(refit = quiz.contains(document.activeElement)) {
   const extraCount = 1 + Math.floor(roundIndex / 3);
   const extra = Array.from({ length: extraCount }, () => pick(denominations));
   const values = shuffled([pick(coins), pick(notes), ...extra]);
@@ -203,7 +207,7 @@ function beginRound() {
     delete button.dataset.correct;
   });
 
-  fitPlayDeck();
+  if (refit) fitPlayDeck();
   deadline = performance.now() + ROUND_SECONDS * 1000;
   updateClock();
 }
@@ -220,7 +224,7 @@ function beginGame() {
   start.hidden = true;
   overlay.hidden = true;
   quiz.inert = false;
-  beginRound();
+  beginRound(true);
   answerButtons[0].focus({ preventScroll: true });
 }
 
@@ -229,17 +233,20 @@ document.addEventListener('fullscreenchange', () => {
   if (playArea.dataset.phase !== 'ready') requestAnimationFrame(fitPlayDeck);
 });
 answerButtons.forEach((button, index) => {
-  button.addEventListener('click', () => resolveRound(index));
+  button.addEventListener('click', event => {
+    // A native click or tap may not focus its button (e.g. Safari).
+    resolveRound(index, event.isTrusted ? button : undefined);
+  });
 });
 
 const answerKeys = ['1', '2', '3', '4'];
-document.addEventListener('keydown', event => {
-  if (deadline === null || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+quiz.addEventListener('keydown', event => {
+  if (event.defaultPrevented || event.repeat || event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== document.activeElement || deadline === null) return;
   const index = answerKeys.indexOf(event.key);
   if (index < 0) return;
-
   event.preventDefault();
-  if (!event.repeat) resolveRound(index);
+  resolveRound(index);
 });
 
 bestOutput.value = best ?? 0;

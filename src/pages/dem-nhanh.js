@@ -143,7 +143,7 @@ function showPlayDeck() {
   else window.scrollBy(scroll);
 }
 
-function showQuestion() {
+function showQuestion(refit = board.contains(document.activeElement)) {
   const count = round.counts[round.index];
   const art = OBJECTS[round.index % OBJECTS.length];
   const distractors = shuffle([-2, -1, 1, 2, 3]).slice(0, 3);
@@ -163,7 +163,7 @@ function showQuestion() {
 
   updateHud();
   status.textContent = `Đang chơi. Câu ${round.index + 1}/${QUESTION_COUNT}.`;
-  showPlayDeck();
+  if (refit) showPlayDeck();
   round.deadline = performance.now() + QUESTION_MS;
   tick();
 }
@@ -181,11 +181,12 @@ function startRound() {
   playArea.dataset.phase = 'playing';
   overlay.hidden = true;
   board.inert = false;
-  showQuestion();
+  showQuestion(true);
   buttons[0].focus({ preventScroll: true });
 }
 
 function finishRound() {
+  const restoreFocus = board.contains(document.activeElement);
   const saved = loadBest();
   best = Math.max(saved, best, round.score);
   if (best > saved) {
@@ -203,13 +204,16 @@ function finishRound() {
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
-  showPlayDeck();
+  if (restoreFocus) {
+    restartButton.focus({ preventScroll: true });
+    showPlayDeck();
+  }
 }
 
-function settleAnswer(selected, seconds) {
+function settleAnswer(selected, seconds, focusTarget) {
   clearTimeout(timerId);
   round.deadline = 0;
+  focusTarget?.focus({ preventScroll: true });
   renderTimer(seconds);
 
   const count = round.counts[round.index];
@@ -255,14 +259,14 @@ function tick() {
   timerId = setTimeout(tick, remaining - (seconds - 1) * 1_000);
 }
 
-function chooseAnswer(index) {
+function chooseAnswer(index, focusTarget) {
   if (!round?.deadline) return;
   const remaining = round.deadline - performance.now();
   if (remaining <= 0) {
     settleAnswer(null, 0);
     return;
   }
-  settleAnswer(index, Math.ceil(remaining / 1_000));
+  settleAnswer(index, Math.ceil(remaining / 1_000), focusTarget);
 }
 
 startButton.addEventListener('click', startRound);
@@ -270,11 +274,14 @@ restartButton.addEventListener('click', startRound);
 document.addEventListener('fullscreenchange', () => {
   if (round) requestAnimationFrame(showPlayDeck);
 });
-buttons.forEach((button, index) => button.addEventListener('click', () => chooseAnswer(index)));
+buttons.forEach((button, index) => button.addEventListener('click', event => {
+  // A native click or tap may not focus its button (e.g. Safari).
+  chooseAnswer(index, event.isTrusted ? button : undefined);
+}));
 
-document.addEventListener('keydown', event => {
-  if (!round?.deadline || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
-  if (!/^[1-4]$/.test(event.key)) return;
+board.addEventListener('keydown', event => {
+  if (event.defaultPrevented || event.repeat || event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== document.activeElement || !round?.deadline || !/^[1-4]$/.test(event.key)) return;
   event.preventDefault();
   chooseAnswer(Number(event.key) - 1);
 });
