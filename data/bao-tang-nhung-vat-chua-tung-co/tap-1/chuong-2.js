@@ -31,3 +31,18 @@ export const CHUONG = {
     "Anh gửi Hạnh hai ảnh cạnh nhau, chỉ hỏi chị còn giữ thứ tự sáu món đã chụp không. Chị trả lời có. Lần này anh không sửa nét vẽ. Anh bắt đầu đánh số những thứ mình thực sự đã nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong kho gốm, Trần Dư đối chiếu ảnh trên điện thoại với đồ sau tủ kính, còn Đinh Hạnh ghi số đo của thùng vận chuyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
