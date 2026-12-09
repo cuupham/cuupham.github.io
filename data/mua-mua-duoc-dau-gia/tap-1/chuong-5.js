@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghi uống nước, hai tay phải giữ mới khỏi làm đổ. Ngoài cửa, những bể vườn vẫn đầy dần. Cô không xóa lượng nước cứu được khỏi bảng, cũng không xóa tên Lộc khỏi tờ giấy kê dưới lệnh chạy của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi giữ cốc nước bằng hai tay bên những tờ ghi chép ở trạm, sau khi nhận tin từ tuyến dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};
