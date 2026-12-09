@@ -44,7 +44,7 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/game-library-refresh.css">
+  <link rel="stylesheet" href="/assets/styles/game-library-refresh.css?v=7051f1959c77">
   <script type="module" src="/src/pages/games.js"></script>
   <script>
     // If the module graph fails, the page script never runs: show the retry
@@ -72,30 +72,19 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell games-page">
-    <div class="game-library-overview">
-      <header class="game-library-intro">
-        <p class="game-library-kicker">Tobirift · Game</p>
-        <h1>Thư viện game</h1>
-        <p class="games-intro">Từ giải đố nhẹ nhàng đến thử thách phản xạ. Chọn một trò và chơi ngay trên trình duyệt, không cần cài đặt.</p>
-      </header>
-      <section class="game-featured" id="game-featured" aria-labelledby="game-featured-title" hidden>
-        <div id="game-featured-art" aria-hidden="true"></div>
-        <div class="game-featured-copy">
-          <p class="game-library-kicker">Nổi bật hôm nay</p>
-          <h2 id="game-featured-title">Trò chơi nổi bật</h2>
-          <p id="game-featured-description"></p>
-          <a class="game-library-action" id="game-featured-link" href="/games/">Chơi ngay</a>
-        </div>
-      </section>
-    </div>
+    <header class="game-library-intro">
+      <h1>Thư viện game</h1>
+      <p class="games-intro">Chơi ngay trên trình duyệt, không cần cài đặt.</p>
+    </header>
     <section class="game-library-controls" aria-labelledby="game-library-title" hidden>
-      <h2 id="game-library-title">Tìm game để chơi</h2>
+      <h2 class="sr-only" id="game-library-title">Tìm game để chơi</h2>
       <div class="game-library-toolbar">
         <div class="game-library-search" role="search" aria-label="Tìm trong thư viện game">
-          <label for="game-search">Tìm trò chơi</label>
-          <input id="game-search" type="search" placeholder="Ví dụ: rắn, sudoku…" autocomplete="off">
+          <label class="sr-only" for="game-search">Tìm trò chơi</label>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="game-search" type="search" placeholder="Tìm game…" autocomplete="off">
         </div>
-        <label class="game-library-sort">Sắp xếp
+        <label class="game-library-sort"><span class="sr-only">Sắp xếp</span>
           <select class="site-select" id="game-sort">
             <option value="newest">Mới nhất</option>
             <option value="oldest">Cũ nhất</option>
@@ -121,6 +110,15 @@
       <p>Không tải được thư viện game. <button type="button" onclick="location.reload()">Thử tải lại</button></p>
     </div>
     <ul class="game-list"></ul>
+    <section class="game-featured" id="game-featured" aria-labelledby="game-featured-title" hidden>
+      <div id="game-featured-art" aria-hidden="true"></div>
+      <div class="game-featured-copy">
+        <p class="game-library-kicker">Nổi bật hôm nay</p>
+        <h2 id="game-featured-title">Trò chơi nổi bật</h2>
+        <p id="game-featured-description"></p>
+        <a class="game-library-action" id="game-featured-link" href="/games/">Chơi ngay</a>
+      </div>
+    </section>
   </main>
   <footer class="site-footer shell">
     <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
