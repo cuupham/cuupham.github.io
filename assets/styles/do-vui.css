@@ -255,3 +255,124 @@ html[data-theme="dark"] .do-vui {
 }
 
 .do-vui-cover i:nth-child(3)::before { content: "✓"; }
+
+/* Wide enough for touch-size rails, but short enough that a stacked page
+   would put Start below the fold. Browser text enlargement keeps the stack. */
+@media (min-width: 38rem) and (max-width: 73.99rem) and (min-height: 21rem) and (max-height: 27rem) and (orientation: landscape) {
+  .shell.game-page:has(> .game.do-vui) {
+    width: min(100% - 1.5rem, 54rem);
+    padding-block-start: .5rem;
+  }
+
+  .game.do-vui[data-game-shell="center"] { --game-inline-limit: 54rem; }
+  .do-vui .game-breadcrumb { display: none; }
+
+  .do-vui .game-stage {
+    grid-template:
+      "identity play secondary" max-content
+      "primary play tools" max-content
+      ". play tools" 1fr
+      "guide guide guide" auto
+      / minmax(6.5rem, 17fr) minmax(16rem, 66fr) minmax(6.5rem, 17fr);
+    gap: .375rem;
+  }
+
+  .do-vui[data-game-id] .game-heading { margin: 0; }
+  .do-vui .game-meta { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; gap: .25rem; }
+  .do-vui .game-meta [data-game-played] { display: none; }
+  .do-vui .game-meta > a {
+    justify-content: center;
+    padding-inline: .25rem;
+    text-align: center;
+  }
+
+  .do-vui .game-stage-stats.hud {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    min-block-size: 0;
+    padding: 0;
+  }
+
+  .do-vui .game-stage-stats .stat-chip {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: .225rem .25rem;
+    border: 0;
+    border-radius: 0;
+  }
+  .do-vui .game-stage-stats .stat-chip + .stat-chip { border-block-start: 1px solid var(--line); }
+  .do-vui .game-stage-stats .stat-chip span {
+    font-size: .75rem;
+    line-height: 1.25;
+    text-transform: none;
+  }
+  .do-vui .game-stage-stats .stat-chip output {
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+
+  .do-vui .game-stage > [data-stage-slot="guide"] { display: contents; }
+  .do-vui .game-stage > [data-stage-slot="guide"] > :is(.game-guide, .game-hint) { grid-area: guide; }
+  .do-vui .game-stage .game-toolbar {
+    grid-area: tools;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .do-vui .game-stage .game-toolbar > :is(a, button) {
+    width: 100%;
+    margin: 0;
+    padding-inline: .25rem;
+    white-space: normal;
+    text-align: center;
+  }
+  .do-vui .quiz-ladder-rail summary {
+    padding: .375rem;
+    font-size: .9375rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .do-vui .quiz-ladder-rail summary span { display: block; margin: 0; }
+
+  /* Reveal the levels within the existing space above the tools, without
+     changing the left HUD, center or tool positions when toggled. */
+  .do-vui .quiz-ladder-rail #quiz-ladder[open] {
+    max-block-size: 7.25rem;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+  }
+  .do-vui .quiz-ladder-rail #quiz-ladder[open] summary {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    background: var(--surface);
+    outline-offset: -3px;
+  }
+  /* Once expanded, give space to the actual levels. Keep the current-level
+     description available to the sticky summary's accessible name. */
+  .do-vui .quiz-ladder-rail #quiz-ladder[open] summary span {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .do-vui #ladder-list { padding-inline: .25rem; }
+  .do-vui #ladder-list li {
+    grid-template-columns: 2ch minmax(0, 1fr);
+    column-gap: .1875rem;
+    padding-inline: .1875rem;
+  }
+  .do-vui #ladder-list li > span { overflow-wrap: anywhere; }
+  .do-vui #ladder-list .quiz-ladder-label { grid-column: 1 / -1; }
+  .do-vui #ladder-list .quiz-ladder-label:empty { display: none; }
+
+  .do-vui-play { min-height: 16rem; }
+  .do-vui-board { padding: .3125rem .5rem; gap: .25rem; }
+  .do-vui-board h2 { font-size: clamp(1.1rem, 3vw, 1.375rem); line-height: 1.2; }
+  .do-vui-answers { grid-auto-rows: 1fr; gap: .375rem; }
+  .do-vui-answers button { min-height: max(44px, var(--touch)); }
+  .do-vui-play .game-overlay { padding: .375rem; }
+  .do-vui-play .overlay-panel { gap: .375rem; padding: .625rem; }
+  .do-vui-play .quiz-emblem { inline-size: 2rem; block-size: 2rem; }
+}

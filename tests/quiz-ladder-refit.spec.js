@@ -94,11 +94,17 @@ async function correctOption(page) {
   });
 }
 
-for (const [width, height, scroll] of [[390,844,400],[390,844,450],[320,700,447],[640,360,422]]) {
-  test(`Đố vui physically opens the question after wheel ${scroll} at ${width}×${height}`, async ({ browser }) => {
+for (const [width, height, originalScroll] of [[390,844,400],[390,844,450],[320,700,447],[640,360,null]]) {
+  test(`Đố vui physically opens the question after wheel ${originalScroll ?? 'near the sticky header'} at ${width}×${height}`, async ({ browser }) => {
     const page = await browser.newPage({ viewport:{width,height}, isMobile:true, hasTouch:true, reducedMotion:'reduce' });
     try {
       await open(page);
+      // In short landscape Start moved into the first fold. Reproduce the same
+      // partial-CTA entry near the sticky header instead of wheeling past it.
+      const initial = originalScroll === null ? await snapshot(page) : null;
+      const cta = initial?.metrics[kickoff];
+      const scroll = originalScroll ?? Math.round(cta.y + cta.height / 2 - initial.top - 24);
+      expect(scroll).toBeGreaterThan(0);
       await wheel(page, scroll);
       const before = await snapshot(page);
       expect(before.metrics[kickoff].hits[0]).toBe(true);
