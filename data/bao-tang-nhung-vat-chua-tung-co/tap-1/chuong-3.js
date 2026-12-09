@@ -32,3 +32,18 @@ export const CHUONG = {
     "Trước khi về, Hạnh để lại miếng mút đã khoét sai, ghi ngày lên mặt cắt. Dư đặt nó trên giá, cạnh bát thử còn nguyên. Một cái hốc không dùng nữa đã giữ cho hai người khỏi phải nhận điều mình chưa làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong xưởng gốm, Dư dùng hai tay đỡ chiếc bát đất thử đang chao trên hai gờ mút khi Hạnh nhấc tấm kê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
