@@ -20,6 +20,12 @@ const FENCE_HEIGHT = 42;
 const FENCE_WIDTH = 22;
 
 const actionSurface = document.querySelector('.phi-ngua-action-surface');
+const game = actionSurface.closest('.phi-ngua-game');
+// A mixed-cache page with legacy CSS keeps the legacy scroll behavior.
+const layout = getComputedStyle(game).getPropertyValue('--phi-ngua-layout').trim() === 'ready';
+const siteHeader = document.querySelector('.site-header');
+const toolbarRestart = game.querySelector('[data-game-restart]');
+const hud = game.querySelector('.phi-ngua-hud');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#track');
 const context = canvas.getContext('2d');
@@ -99,9 +105,41 @@ function setPhase(phase) {
   speedUpButton.disabled = jumpButton.disabled = !isPlaying();
 }
 
+function revealRace(primary, ...companions) {
+  const fullscreen = document.fullscreenElement === game;
+  const viewport = window.visualViewport;
+  const offset = viewport?.offsetTop ?? 0;
+  const top = Math.max(offset, fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom);
+  const bottom = offset + (viewport?.height ?? window.innerHeight);
+  const available = bottom - top;
+  if (available <= 0) return;
+  const rect = primary.getBoundingClientRect();
+  const all = companions.map(element => element.getBoundingClientRect());
+  let first = Math.min(rect.top, ...all.map(box => box.top));
+  let last = Math.max(rect.bottom, ...all.map(box => box.bottom));
+  const scroller = fullscreen ? game : window;
+  if (last - first > available) {
+    // Short/zoomed layouts remain scrollable. If even the board is too tall,
+    // reveal the horse and the fence line, not just the decorative sky.
+    if (primary === canvas && rect.height > available) {
+      const horse = rect.top + rect.height * (GROUND - JUMP_HEIGHT / 2) / height;
+      const inset = Math.min(32, available / 5);
+      if (horse < top + inset || horse > bottom - inset) {
+        scroller.scrollBy({ top: horse - (top + available / 2), behavior: 'instant' });
+      }
+      return;
+    }
+    first = rect.top;
+    last = rect.bottom;
+  }
+  const delta = first < top ? first - top : Math.max(0, last - bottom);
+  if (delta) scroller.scrollBy({ top: delta, behavior: 'instant' });
+}
+
 function focusActionSurface() {
   canvas.focus({ preventScroll: true });
-  actionSurface.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+  if (layout) revealRace(canvas, speedUpButton, jumpButton, rhythm, status, hud);
+  else actionSurface.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
 }
 
 function addFence() {
@@ -133,6 +171,7 @@ function startRound() {
   pointer = null;
   setPhase('playing');
   overlay.hidden = true;
+  if (layout) status.classList.remove('sr-only');
   status.textContent = 'Đang phi ngựa.';
   focusActionSurface();
   render();
@@ -168,15 +207,22 @@ function score() {
 }
 
 function finishRound() {
+  const ownedFocus = [canvas, speedUpButton, jumpButton, toolbarRestart].includes(document.activeElement);
   saveBest();
   setPhase('finished');
   gameStatus.textContent = 'Hết ván!';
   gameSummary.textContent = `Bạn đã chạy ${Math.floor(round.distance)} m và ghi ${score()} điểm.`;
+  if (layout) status.classList.add('sr-only');
   status.textContent = `${gameStatus.textContent} ${gameSummary.textContent}`;
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (ownedFocus) {
+    restartButton.focus({ preventScroll: true });
+    if (layout) requestAnimationFrame(() => {
+      if (document.activeElement === restartButton) revealRace(restartButton);
+    });
+  }
   beep(260, 85, .35, .18);
 }
 
@@ -360,6 +406,7 @@ jumpButton.addEventListener('click', jump);
 window.addEventListener('pagehide', saveBest);
 document.addEventListener('fullscreenchange', () => {
   if (isPlaying()) focusActionSurface();
+  else if (layout && document.activeElement === restartButton) revealRace(restartButton);
 });
 
 document.addEventListener('keydown', event => {
