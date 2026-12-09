@@ -1,6 +1,6 @@
-import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js';
-import { gameThumb } from '../features/catalog/game-card.js';
-import { mountLibrary } from '../features/catalog/library-controls.js';
+import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js?v=ea033475a1c9';
+import { gameThumb } from '../features/catalog/game-card.js?v=8162ebca0c6c';
+import { mountLibrary } from '../features/catalog/library-controls.js?v=990f2098d393';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 
 initThemeToggle();

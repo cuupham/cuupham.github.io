@@ -262,7 +262,7 @@ test('320px sort fits its longest selected label without clipping or moving the 
   const before = await geometry(page);
   const sort = page.getByRole('combobox', { name: 'Sắp xếp' });
   await sort.selectOption('score');
-  await expect(sort.locator('option:checked')).toHaveText('Điểm cao nhất');
+  await expect(sort.locator('option:checked')).toHaveText('Có kỷ lục trước');
   await expect(page).toHaveURL(url => url.searchParams.get('sort') === 'score');
   const fit = await sort.evaluate(element => ({
     content: [element.scrollWidth, element.scrollHeight],
@@ -288,14 +288,25 @@ test('20px and 32px browser default text stack controls without clipping at 320p
       await open(page, 'dark');
       expect(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize)).toBe(`${standard}px`);
       const sort = page.getByRole('combobox', { name: 'Sắp xếp' });
+      if (standard === 32) {
+        // Reproduce fallback glyph metrics that wrap the selected label in Chromium.
+        await page.addStyleTag({ content: '#game-sort { font-family: monospace; letter-spacing: .1em; }' });
+      }
       await sort.selectOption('score');
+      await expect(sort.locator('option:checked')).toHaveText('Có kỷ lục trước');
       const found = await geometry(page);
       expect(found.overflow).toBe(320);
       expect(found.search.width).toBeGreaterThanOrEqual(280);
       expect(found.sort.width).toBe(found.search.width);
       expect(found.sort.top).toBeGreaterThanOrEqual(found.search.bottom);
       expect(found.chips[0].top).toBeGreaterThanOrEqual(found.sort.bottom);
-      expect(await sort.evaluate(el => el.scrollHeight <= el.clientHeight && el.scrollWidth <= el.clientWidth)).toBe(true);
+      const fit = await sort.evaluate(el => ({
+        available: [el.clientWidth, el.clientHeight],
+        actual: [el.scrollWidth, el.scrollHeight],
+        lineHeight: parseFloat(getComputedStyle(el).lineHeight),
+      }));
+      expect(fit.actual).toEqual(fit.available);
+      if (standard === 32) expect(fit.available[1]).toBeGreaterThanOrEqual(2 * fit.lineHeight);
     }
   } finally {
     await client.detach();
