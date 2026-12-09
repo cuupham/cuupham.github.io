@@ -4,8 +4,8 @@ import { readGameScore, writeGameRecord } from '../features/shared/game-common.j
 import { QUESTIONS } from '../features/quiz-ladder/questions.js';
 import { BEST_LADDER_KEY } from '../features/quiz-ladder/records.js';
 import {
-  LADDER, createRun, startRun, selectAnswer, confirmAnswer, nextQuestion, walkAway, useAid,
-} from '../features/quiz-ladder/engine.js';
+  LADDER, createQuestionHistory, createRun, startRun, selectAnswer, confirmAnswer, nextQuestion, walkAway, useAid,
+} from '../features/quiz-ladder/engine.js?v=e5b1164cbb38';
 
 initThemeToggle();
 initReveal();
@@ -35,6 +35,7 @@ const pollList = byId('poll-list');
 const ladder = byId('quiz-ladder');
 const desktop = matchMedia('(min-width: 74rem)');
 
+const questionHistory = createQuestionHistory();
 let run = createRun(QUESTIONS);
 let best = readGameScore(BEST_LADDER_KEY);
 let pendingStop = false;
@@ -186,7 +187,7 @@ function render() {
 }
 
 function startGame() {
-  run = createRun(QUESTIONS);
+  run = createRun(QUESTIONS, { history: questionHistory });
   pendingStop = saving = false;
   aidStatus.textContent = '';
   if (!startRun(run)) return;
