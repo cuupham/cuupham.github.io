@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân nhìn mẩu phấn nhỏ đi trong tay. Cô viết mũi tên trên viên gạch khô ở cổng, rồi trả phần còn lại cho chủ nhà. Vạch trắng không ngăn được đất sạt. Nó chỉ giúp người đến sau biết chỗ người trước đã quyết định dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân vạch phấn trên nền sân khô để giữ mọi người cách xa vết nứt trên đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

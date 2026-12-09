@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh ngồi cạnh quạt cho tới khi nét mực khô. Ngoài cửa sổ, đèn báo của Ga Mười Hai đã hiện trên đường dẫn. Họ có một cuộc hẹn và một khoản phải trả ở đó; lần đầu sau khi rời Bến Tro, buổi sáng của An có cả một việc đã làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự viết bài bên cửa sổ toa tàu, còn Đào Kha chỉ giữ một góc tờ giấy giúp cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
