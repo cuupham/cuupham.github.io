@@ -3,7 +3,7 @@ import { createChapterHighlighter, namesFromInfo, appendHighlightedText } from '
 import { PROPER_NAME_SEEDS } from '../features/novel/proper-name-seeds.js?v=20261204-techniques-1';
 import { STORIES } from '../../data/stories.js';
 import {
-  SETTINGS_KEY,
+  DEFAULT_SETTINGS,
   loadSettings,
   saveSettings,
   applySettings,
@@ -22,9 +22,9 @@ import {
   maChuong,
 } from '../features/novel/progress.js';
 import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlDocChuong, storySearchParams, nhanTap, soChuongTuId } from '../features/novel/story-data.js';
-import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { initThemeToggle } from '../features/theme/theme-toggle.js?v=20261209-reader-theme-sync';
 
-initThemeToggle();
+const setSiteTheme = initThemeToggle();
 
 // Trì hoãn lưu vị trí sau mỗi lần cuộn.
 const PROGRESS_SAVE_DELAY_MS = 500;
@@ -59,15 +59,12 @@ const settings = loadSettings();
 // Không ghi đè lựa chọn đọc đã lưu khi chuyển giao diện hoặc đổi cỡ chữ.
 function dongBoNenDoc() {
   const toi = document.documentElement.dataset.theme === 'dark';
-  const theme = toi ? 'den' : settings.theme;
+  const theme = toi ? 'den' : settings.theme === 'den' ? DEFAULT_SETTINGS.theme : settings.theme;
   document.documentElement.dataset.readerTheme = theme;
   applySettings(readerEl, { ...settings, theme });
   settingsPanel.querySelectorAll('[data-reader-theme-option]').forEach((button) => {
-    button.disabled = toi;
     button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === theme));
   });
-  const hint = settingsPanel.querySelector('.reader-theme-hint');
-  if (hint) hint.hidden = !toi;
 }
 dongBoNenDoc();
 new MutationObserver(dongBoNenDoc)
@@ -347,15 +344,24 @@ function capNhatCaiDat(patch) {
   dongBoNenDoc();
 }
 
+function chonNenDoc(theme) {
+  const nenToi = theme === 'den';
+  const giaoDien = nenToi ? 'dark' : 'light';
+  if (document.documentElement.dataset.theme !== giaoDien) setSiteTheme(giaoDien);
+  // Chế độ tối lưu ở cài đặt giao diện; giữ lại nền sáng lần trước.
+  if (nenToi) dongBoNenDoc();
+  else capNhatCaiDat({ theme });
+}
+
 settingsPanel.append(
   taoNhomTuyChon('font-size', 'Cỡ chữ', FONT_SIZES, settings.fontSize, (v) => capNhatCaiDat({ fontSize: v }), (v) => `${v}px`),
   taoNhomTuyChon('line-height', 'Giãn dòng', LINE_HEIGHTS, settings.lineHeight, (v) => capNhatCaiDat({ lineHeight: v })),
   taoNhomTuyChon('font-family', 'Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
-  taoNhomTuyChon('theme', 'Nền đọc', READER_THEMES, settings.theme, (v) => capNhatCaiDat({ theme: v }), (v) => READER_THEME_LABELS[v]),
+  taoNhomTuyChon('theme', 'Nền đọc', READER_THEMES, settings.theme, chonNenDoc, (v) => READER_THEME_LABELS[v]),
 );
 const nenDocHint = document.createElement('p');
 nenDocHint.className = 'reader-theme-hint';
-nenDocHint.textContent = 'Chuyển giao diện sang sáng để chọn nền đọc.';
+nenDocHint.textContent = 'Trắng và Sepia dùng giao diện sáng. Đen dùng giao diện tối.';
 settingsPanel.append(nenDocHint);
 dongBoNenDoc();
 

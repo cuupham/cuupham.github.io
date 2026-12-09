@@ -14,7 +14,8 @@ test('returning to light mode restores the saved reader paper after a font chang
   await page.getByRole('button', { name: 'Chuyển sang giao diện tối' }).click();
   await expect(reader).toHaveAttribute('data-reader-theme', 'den');
   await page.getByRole('button', { name: 'Aa', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Trắng', exact: true })).toBeDisabled();
+  await expect(page.getByRole('button', { name: 'Trắng', exact: true })).toBeEnabled();
+  await page.getByRole('button', { name: 'Đen', exact: true }).click();
   await page.getByRole('button', { name: '22px', exact: true }).click();
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('tobirift:settings'))))
     .toMatchObject({ theme: 'trang', fontSize: 22 });
@@ -25,6 +26,73 @@ test('returning to light mode restores the saved reader paper after a font chang
   await page.getByRole('button', { name: 'Aa', exact: true }).click();
   await expect(page.getByRole('button', { name: '22px', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByRole('button', { name: 'Trắng', exact: true })).toHaveAttribute('aria-pressed', 'true');
+});
+
+for (const [name, value] of [['Trắng', 'trang'], ['Sepia', 'sepia']]) {
+  test(`selecting ${name} in dark mode switches to light and saves reader paper`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.goto(chapter);
+    const root = page.locator('html');
+    const reader = page.locator('#reader');
+    await expect(reader).toHaveAttribute('data-reader-theme', 'den');
+    await page.getByRole('button', { name: 'Aa', exact: true }).click();
+    await page.getByRole('button', { name: '22px', exact: true }).click();
+    const option = page.getByRole('button', { name, exact: true });
+    await expect(option).toBeEnabled();
+    await option.press('Enter');
+    await expect(option).toBeFocused();
+    await expect(option).toHaveAttribute('aria-pressed', 'true');
+    await expect(root).toHaveAttribute('data-theme', 'light');
+    await expect(root).toHaveAttribute('data-reader-theme', value);
+    await expect(reader).toHaveAttribute('data-reader-theme', value);
+    const toggle = page.getByRole('button', { name: 'Chuyển sang giao diện tối' });
+    await expect(toggle).toHaveAttribute('aria-pressed', 'false');
+    await page.reload();
+    await expect(root).toHaveAttribute('data-theme', 'light');
+    await expect(reader).toHaveAttribute('data-reader-theme', value);
+    await page.getByRole('button', { name: 'Aa', exact: true }).click();
+    await expect(page.getByRole('button', { name: '22px', exact: true })).toHaveAttribute('aria-pressed', 'true');
+    await expect(option).toHaveAttribute('aria-pressed', 'true');
+  });
+}
+
+test('selecting Đen switches the site to dark and keeps the previous light paper', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto(chapter);
+  const root = page.locator('html');
+  const reader = page.locator('#reader');
+  const aa = page.getByRole('button', { name: 'Aa', exact: true });
+  await expect(reader).toHaveAttribute('data-reader-theme', 'sepia');
+  await aa.click();
+  await page.getByRole('button', { name: 'Trắng', exact: true }).click();
+  const den = page.getByRole('button', { name: 'Đen', exact: true });
+  await den.press('Enter');
+  await expect(den).toBeFocused();
+  await expect(den).toHaveAttribute('aria-pressed', 'true');
+  await expect(root).toHaveAttribute('data-theme', 'dark');
+  await expect(root).toHaveAttribute('data-reader-theme', 'den');
+  await expect(reader).toHaveAttribute('data-reader-theme', 'den');
+  const light = page.getByRole('button', { name: 'Chuyển sang giao diện sáng' });
+  await expect(light).toHaveAttribute('aria-pressed', 'true');
+  await page.reload();
+  await expect(root).toHaveAttribute('data-theme', 'dark');
+  await expect(reader).toHaveAttribute('data-reader-theme', 'den');
+  await light.click();
+  await expect(reader).toHaveAttribute('data-reader-theme', 'trang');
+});
+
+test('light mode falls back to Sepia when legacy reader settings saved Đen', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('tobirift-theme', 'light');
+    localStorage.setItem('tobirift:settings', JSON.stringify({ theme: 'den', fontSize: 22 }));
+  });
+  await page.goto(chapter);
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  await expect(page.locator('html')).toHaveAttribute('data-reader-theme', 'sepia');
+  await expect(page.locator('#reader')).toHaveAttribute('data-reader-theme', 'sepia');
+  await page.getByRole('button', { name: 'Aa', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Sepia', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: '22px', exact: true })).toHaveAttribute('aria-pressed', 'true');
 });
 
 test('narrow reader honors explicitly saved 18px settings and retains defaults for a fresh reader', async ({ page }) => {

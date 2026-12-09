@@ -43,18 +43,20 @@ export function initThemeToggle() {
     });
   }
 
+  function setTheme(next) {
+    root.dataset.theme = next;
+    try {
+      localStorage.setItem(STORAGE_KEY, next);
+    } catch {
+      // Bộ nhớ cục bộ không dùng được thì vẫn đổi chủ đề cho phiên hiện tại.
+    }
+    sync();
+  }
+
   buttons.forEach(button => {
-    button.addEventListener('click', () => {
-      const next = (THEMES[root.dataset.theme] || THEMES.light).next;
-      root.dataset.theme = next;
-      try {
-        localStorage.setItem(STORAGE_KEY, next);
-      } catch {
-        // Bộ nhớ cục bộ không dùng được thì vẫn đổi chủ đề cho phiên hiện tại.
-      }
-      sync();
-    });
+    button.addEventListener('click', () => setTheme((THEMES[root.dataset.theme] || THEMES.light).next));
   });
 
   sync();
+  return setTheme;
 }
