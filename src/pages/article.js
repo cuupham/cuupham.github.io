@@ -1,6 +1,7 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import * as ArticleCatalog from '../../data/article-meta.js';
 import { articleCard } from '../features/catalog/article-card.js';
+import { normalizeArticleCategory } from '../features/catalog/article-category.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -100,8 +101,13 @@ function createShareButton() {
 
 // 3 bài liên quan cuối bài: cùng chuyên mục trước, rồi tới bài mới.
 function renderRelated(current) {
-  const sameCategory = ARTICLE_META.filter(article => article.id !== current.id && article.category === current.category);
-  const others = ARTICLE_META.filter(article => article.id !== current.id && article.category !== current.category);
+  const category = normalizeArticleCategory(current.category);
+  const sameCategory = [];
+  const others = [];
+  for (const article of ARTICLE_META) {
+    if (article.id === current.id) continue;
+    (normalizeArticleCategory(article.category) === category ? sameCategory : others).push(article);
+  }
   const related = [...sameCategory, ...others].slice(0, 3);
   if (!related.length) return;
   const section = document.createElement('section');
@@ -159,7 +165,7 @@ if (!meta) {
   document.head.append(publication);
 
   document.querySelector('#article-title').textContent = meta.title;
-  document.querySelector('#article-category').textContent = meta.category;
+  document.querySelector('#article-category').textContent = normalizeArticleCategory(meta.category);
   const date = document.querySelector('#article-date');
   date.dateTime = meta.date;
   date.textContent = meta.date.split('-').reverse().join('/');
