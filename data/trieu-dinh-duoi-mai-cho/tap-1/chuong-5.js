@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khuê ngồi bên cửa, chùi vết bùn trên cái thúng chưa đựng hàng. Từ chỗ cậu nhìn ra vẫn thấy bậc nhuộm. Nhạn đưa cho cậu miếng vải đã thấm mùi gạo, nhờ sáng đem trả mẹ. Lối qua sông hôm nay dùng được. Cô muốn sáng mai, khi chẳng còn bao nào chờ, hỏi Hà Côi xem bà muốn giữ cho riêng mình những buổi nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Khuê và người gánh nhấc bao gạo đầu tiên từ thuyền nan của Hà Côi lên bậc đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

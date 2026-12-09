@@ -99,7 +99,7 @@ async function expire(page) {
   await expect(page.locator(cta)).toHaveText('Chơi lại');
 }
 
-async function resultAndReplay(page, viewport, expected, touch, atTop = true) {
+async function resultAndReplay(page, context, viewport, expected, touch, atTop = true) {
   await expect(page.locator('#overlay-title')).toHaveText('Hết giờ!');
   await expect(page.locator('#overlay-sub')).toHaveText(`Điểm ${expected} · Kỷ lục ${expected}`);
   await expect(page.locator(cta)).toBeFocused();
@@ -107,7 +107,27 @@ async function resultAndReplay(page, viewport, expected, touch, atTop = true) {
   expect((await measure(page, cta)).height).toBeGreaterThanOrEqual(44);
   expect(await page.evaluate(key => localStorage.getItem(key), bestKey)).toBe(String(expected));
   await fullBoard(page, viewport, { atTop });
-  await press(page, cta, touch);
+  if (touch) {
+    await expect(page.locator('#game-overlay')).toHaveAttribute('data-game-end', '');
+    // The virtual 90 s do not advance Chromium's native gesture clock.
+    // Separate Replay from the prior swipe/wheel in wall time, keeping
+    // game time paused and preserving the immediate layout checks above.
+    await new Promise(resolve => setTimeout(resolve, 400));
+    const bounds = await measure(page, cta);
+    expect(bounds.inView && bounds.hit).toBe(true);
+    const session = await context.newCDPSession(page);
+    try {
+      await session.send('Input.dispatchTouchEvent', {
+        type: 'touchStart', touchPoints: [{ x: bounds.x, y: bounds.y }],
+      });
+      await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    } finally {
+      await session.detach();
+    }
+  } else {
+    await press(page, cta);
+  }
+  await expect(page.locator('#game-overlay')).toBeHidden();
   await expect(page.locator(cell(0))).toBeFocused();
   await expect(page.locator('#score')).toHaveText('0');
   await expect(page.locator('#remaining')).toHaveText('90 giây');
@@ -154,7 +174,7 @@ for (const [width, height] of [[320,700],[390,844],[640,360],[844,390],[1560,918
       expect((await colors(page)).every(color => /^[0-5]$/.test(color))).toBe(true);
       await fullBoard(page, viewport, { playing: true });
       await expire(page);
-      await resultAndReplay(page, viewport, 30, touch);
+      await resultAndReplay(page, context, viewport, 30, touch);
     });
   });
 }
@@ -176,7 +196,7 @@ test.describe('Nối ba focus and initial reported movement', () => {
     await expect(page.locator(cell(51))).toBeFocused();
     await expire(page);
     expect(await page.evaluate(() => scrollY)).toBeLessThan(40);
-    await resultAndReplay(page, viewport, 30, true, false);
+    await resultAndReplay(page, context, viewport, 30, true, false);
   });
 
   test('normal-motion bottom-row swipe still runs the real cascade, time and record', async ({ page, context }) => {
