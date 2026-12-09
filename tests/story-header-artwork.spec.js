@@ -48,6 +48,8 @@ const illustrated = [
   ['ga-cuoi-khong-co-trai-dat', 2],
   ['bao-tang-nhung-vat-chua-tung-co', 2],
   ['benh-an-cua-nhung-nguoi-khoe-manh', 2],
+  ['buu-cuc-cua-ngay-mai-da-huy', 2],
+  ['lang-khong-duoc-goi-ten-nguoi-chet', 2],
 ];
 for (const [id, chapter] of illustrated) {
   test(`chapter ${chapter} art for ${id} follows the verified scene and loads the mobile image`, async ({ page }) => {
