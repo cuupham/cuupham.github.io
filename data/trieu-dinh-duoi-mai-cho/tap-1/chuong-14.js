@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đỗ Nhạn về sau, nghe anh kể từ chỗ xin giở trang. Cô hỏi người thu có dời bàn đến trong lúc đợi không. Vân nói đề nghị còn đó, anh mới xin tra một tờ. Lúc cô đưa tay đón ống, anh mở nắp cho cô tự nhìn bản sao rồi mới xỏ lại dây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân kéo ghế sát bàn xem mặt sau của trang sổ, một tay giữ ống đựng giấy khỏi lăn vào nghiên mực.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

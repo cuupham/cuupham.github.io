@@ -29,3 +29,18 @@ export const CHUONG = {
     "Vân gạch dòng “đối sổ với quầy”, để nguyên dòng thư chưa có người nhận. Ở cuối trang, cô viết thêm điều phải hỏi tại trường, bằng nét chữ đủ chậm để không biến một người vợ thành mẹ mình chỉ vì cô cần công việc chạy nhanh hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở chỗ bàn khô, Phạm Vân đặt ống nghe xuống mép bàn và mở túi thư để đối địa chỉ trên những phong bì còn niêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
