@@ -17,6 +17,8 @@ const board = byId('board');
 const question = byId('question');
 const overlay = byId('game-overlay');
 const playArea = overlay.parentElement;
+const game = board.closest('[data-game-id]');
+const stickyHeader = document.querySelector('.site-header');
 const start = byId('restart');
 const confirm = byId('confirm-answer');
 const next = byId('next-question');
@@ -186,13 +188,41 @@ function render() {
   hintResult.textContent = hintResult.hidden ? '' : `Gợi ý: ${run.visibleHint}`;
 }
 
+function focusQuestionInView() {
+  question.focus({ preventScroll: true });
+
+  const fullscreen = document.fullscreenElement === game;
+  const viewport = window.visualViewport;
+  const viewportTop = viewport?.offsetTop ?? 0;
+  const top = Math.max(viewportTop, fullscreen ? 0 : stickyHeader?.getBoundingClientRect().bottom ?? 0);
+  const bottom = viewportTop + (viewport?.height ?? window.innerHeight);
+  const room = bottom - top;
+  if (room <= 0) return;
+
+  const first = question.getBoundingClientRect().top;
+  const answers = answerButtons.map(button => button.getBoundingClientRect());
+  const decisionEnd = Math.max(confirm.getBoundingClientRect().bottom, ...answers.map(rect => rect.bottom));
+  // On a very short or enlarged-text viewport, reveal the prompt and first answer
+  // rather than scrolling the prompt back underneath the header to fit the CTA.
+  const last = decisionEnd - first <= room ? decisionEnd : answers[0].bottom;
+  if (first >= top && last <= bottom) return;
+
+  const height = last - first;
+  const inset = Math.min(8, Math.max(0, (room - height) / 2));
+  const upper = Math.floor(first - top - inset);
+  const lower = Math.ceil(last - bottom + inset);
+  // If both bounds cannot fit in the visual viewport, prefer the focused prompt.
+  const delta = Math.min(upper, Math.max(0, lower));
+  (fullscreen ? game : window).scrollBy({ top: delta, behavior: 'instant' });
+}
+
 function startGame() {
   run = createRun(QUESTIONS, { history: questionHistory });
   pendingStop = saving = false;
   aidStatus.textContent = '';
   if (!startRun(run)) return;
   render();
-  question.focus({ preventScroll: true });
+  focusQuestionInView();
 }
 
 function choose(index) {
@@ -223,7 +253,7 @@ next.addEventListener('click', () => {
   aidStatus.textContent = '';
   render();
   if (run.stage === 'finished') start.focus();
-  else question.focus({ preventScroll: true });
+  else focusQuestionInView();
 });
 stop.addEventListener('click', () => {
   if (run.stage !== 'question') return;
