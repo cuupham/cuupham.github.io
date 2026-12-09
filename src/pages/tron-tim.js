@@ -221,8 +221,9 @@ spots.forEach(button => {
   button.addEventListener('click', () => resolveRound(button));
 });
 
-document.addEventListener('keydown', event => {
-  if (playArea.dataset.phase !== 'playing' ||
+actions.addEventListener('keydown', event => {
+  if (event.target !== document.activeElement || !spots.includes(event.target) ||
+      playArea.dataset.phase !== 'playing' || event.defaultPrevented || event.isComposing ||
       event.altKey || event.ctrlKey || event.metaKey || event.repeat ||
       !/^[1-6]$/.test(event.key)) return;
   event.preventDefault();
