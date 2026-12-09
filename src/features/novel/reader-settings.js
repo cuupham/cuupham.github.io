@@ -34,10 +34,10 @@ function macDinhTheoManHinh() {
   return { ...DEFAULT_SETTINGS, fontSize: hep ? 20 : DEFAULT_SETTINGS.fontSize };
 }
 
-export function loadSettings() {
+export function loadSettings(fallback) {
   try {
     const raw = localStorage.getItem(SETTINGS_KEY);
-    if (!raw) return macDinhTheoManHinh();
+    if (!raw) return fallback ?? macDinhTheoManHinh();
     const saved = JSON.parse(raw);
     const settings = {};
     for (const [key, spec] of Object.entries(SETTING_SPECS)) {
@@ -45,7 +45,7 @@ export function loadSettings() {
     }
     return settings;
   } catch {
-    return macDinhTheoManHinh();
+    return fallback ?? macDinhTheoManHinh();
   }
 }
 
