@@ -93,6 +93,11 @@ function spawnDrop(now, progress) {
   drops.push({ element, x, isBolt, bornAt: now, travelMs: 2050 - 1270 * progress });
 }
 
+function dropIntervalAt(time) {
+  const progress = 1 - (deadline - time) / GAME_MS;
+  return 540 - 345 * progress;
+}
+
 function catchDrop(isBolt) {
   if (isBolt) {
     strikes++;
@@ -167,9 +172,12 @@ function tick(now) {
   }
 
   if (frameTime >= nextDropAt) {
-    const progress = 1 - remaining / GAME_MS;
-    spawnDrop(frameTime, progress);
-    nextDropAt = frameTime + 540 - 345 * progress;
+    const followingDropAt = nextDropAt + dropIntervalAt(nextDropAt);
+    // Keep the scheduled beat through ordinary frame delays, but after a
+    // missed interval resume from this frame rather than replaying unseen rain.
+    nextDropAt = frameTime < followingDropAt ? followingDropAt : frameTime + dropIntervalAt(frameTime);
+    // A drop always begins its original flight on the frame that shows it.
+    spawnDrop(frameTime, 1 - remaining / GAME_MS);
   }
   requestAnimationFrame(tick);
 }
