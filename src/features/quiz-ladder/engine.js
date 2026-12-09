@@ -51,22 +51,55 @@ function prepareBank(bank) {
   return groups;
 }
 
-function assembleDeck(bank, random) {
-  const groups = prepareBank(bank);
-  const deck = TIERS.flatMap(tier => {
-    const mixed = shuffle(groups.get(tier), random);
-    const byCategory = [];
-    const seen = new Set();
-    const rest = [];
-    for (const question of mixed) {
-      const category = key(question.category);
-      if (seen.has(category)) rest.push(question);
-      else byCategory.push(question);
-      seen.add(category);
+function preferDifferentCategories(questions, picked = []) {
+  const used = new Set(picked.map(question => key(question.category)));
+  const distinct = [];
+  const rest = [];
+  for (const question of questions) {
+    const category = key(question.category);
+    if (used.has(category)) rest.push(question);
+    else distinct.push(question);
+    used.add(category);
+  }
+  return [...distinct, ...rest];
+}
+
+function chooseTier(mixed, history) {
+  // Keep the original distribution and ordering before any question has been opened.
+  if (!history?.lastShown.size) return preferDifferentCategories(mixed).slice(0, TIER_SIZE);
+
+  const unseen = [];
+  const older = [];
+  const previous = [];
+  const { lastShown, latestRun } = history;
+  for (const question of mixed) {
+    const shown = lastShown.get(question.id);
+    if (!shown) unseen.push(question);
+    else if (shown.run === latestRun) previous.push(question);
+    else older.push(question);
+  }
+  const oldestFirst = (a, b) => lastShown.get(a.id).order - lastShown.get(b.id).order;
+  older.sort(oldestFirst);
+  previous.sort(oldestFirst);
+
+  const picked = [];
+  for (const group of [unseen, older, previous]) {
+    const room = TIER_SIZE - picked.length;
+    if (group.length <= room) picked.push(...group);
+    else {
+      // Earlier groups are mandatory. In the last group, prefer new subjects
+      // and show the chosen questions in freshness order. Sparse banks still fill the tier.
+      const chosen = new Set(preferDifferentCategories(group, picked).slice(0, room));
+      picked.push(...group.filter(question => chosen.has(question)));
     }
-    // Prefer a varied set of subjects; still allow sparse banks to produce all 15 questions.
-    return [...byCategory, ...rest].slice(0, TIER_SIZE);
-  });
+    if (picked.length === TIER_SIZE) break;
+  }
+  return picked;
+}
+
+function assembleDeck(bank, random, history) {
+  const groups = prepareBank(bank);
+  const deck = TIERS.flatMap(tier => chooseTier(shuffle(groups.get(tier), random), history));
 
   return Object.freeze(deck.map(({ choices, ...question }) => {
     const order = shuffle([...OPTION_INDICES], random);
@@ -79,11 +112,17 @@ function assembleDeck(bank, random) {
   }));
 }
 
+// One caller-owned history per open page. Creating a deck leaves this untouched.
+export function createQuestionHistory() {
+  return { lastShown: new Map(), latestRun: 0, sequence: 0 };
+}
+
 // No DOM, timer or storage: callers supply the bank and own presentation and persistence.
-export function createRun(bank, { random = Math.random } = {}) {
+export function createRun(bank, { random = Math.random, history } = {}) {
   if (typeof random !== 'function') throw new TypeError('Nguồn ngẫu nhiên phải là hàm.');
   return {
-    random, deck: assembleDeck(bank, random), stage: 'ready', index: 0, current: null,
+    random, history, runNumber: null, deck: assembleDeck(bank, random, history),
+    stage: 'ready', index: 0, current: null,
     selectedIndex: null, hiddenIndices: [], poll: null, visibleHint: null,
     usedAids: { fifty: false, poll: false, hint: false },
     earnedPoints: 0, safePoints: 0, finalPoints: null, result: null,
@@ -94,6 +133,10 @@ export function createRun(bank, { random = Math.random } = {}) {
 function openQuestion(state) {
   state.stage = 'question';
   state.current = state.deck[state.index];
+  const { history, runNumber } = state;
+  if (history) {
+    history.lastShown.set(state.current.id, { run: runNumber, order: ++history.sequence });
+  }
   state.selectedIndex = null;
   state.hiddenIndices = [];
   state.poll = null;
@@ -103,6 +146,7 @@ function openQuestion(state) {
 
 export function startRun(state) {
   if (state.stage !== 'ready') return false;
+  if (state.history) state.runNumber = ++state.history.latestRun;
   openQuestion(state);
   return true;
 }
