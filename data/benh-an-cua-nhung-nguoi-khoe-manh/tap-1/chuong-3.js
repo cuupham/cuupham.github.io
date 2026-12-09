@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi Thu ra cửa, anh mới nhớ mình muốn hỏi chị có về ăn sáng không. Chị đã đi xuống đến bậc dưới cùng. Anh gọi, chị bảo còn tùy lúc giao ca và kéo túi lên vai cho đỡ đập vào hộp canh. Tâm đứng đó thêm một lúc, đợi nghe tiếng hộp thôi cộp vào khóa túi rồi mới khép cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau bữa tối, Bùi Thu chép số điện thoại lên mẩu giấy gói tô canh có vết nước, còn Bùi Tâm cầm phiếu đọc cho chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
