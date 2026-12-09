@@ -13,7 +13,7 @@ const THEMES = {
  * Chủ đề đang dùng nằm ở document.documentElement.dataset.theme, được đặt
  * sớm bởi đoạn script inline trong <head> để chống FOUC.
  */
-export function initThemeToggle() {
+export function initThemeToggle({ restoreOnHistory = false } = {}) {
   const root = document.documentElement;
   const buttons = [...document.querySelectorAll('.theme-toggle')];
 
@@ -56,6 +56,21 @@ export function initThemeToggle() {
   buttons.forEach(button => {
     button.addEventListener('click', () => setTheme((THEMES[root.dataset.theme] || THEMES.light).next));
   });
+
+  if (restoreOnHistory) {
+    window.addEventListener('pageshow', (event) => {
+      if (!event.persisted) return;
+      let saved;
+      try {
+        saved = localStorage.getItem(STORAGE_KEY);
+      } catch {
+        return;
+      }
+      if (saved !== 'light' && saved !== 'dark') return;
+      root.dataset.theme = saved;
+      sync();
+    });
+  }
 
   sync();
   return setTheme;
