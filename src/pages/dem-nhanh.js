@@ -1,13 +1,14 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { shuffle } from '../features/shared/shuffle.js';
-import { createGameObjectImage, GAME_OBJECTS, warmGameObjectArt } from '../features/shared/game-object-art.js?v=9bdc8dd07895';
+import { createGameObjectImage, GAME_OBJECTS } from '../features/shared/game-object-art.js?v=9bdc8dd07895';
 
 initThemeToggle();
 initReveal();
 
 const STORAGE_KEY = 'tobirift:dem-nhanh:best';
 const QUESTION_COUNT = 10;
+const CELL_COUNT = 16;
 const QUESTION_MS = 10_000;
 const FEEDBACK_MS = 850;
 // Recognizable silhouettes stay countable even if the shared SVG files cannot load.
@@ -20,7 +21,7 @@ const FALLBACK_ART = {
 };
 const OBJECTS = Object.entries(FALLBACK_ART).map(([id, fallback]) => ({ ...GAME_OBJECTS[id], fallback }));
 const SVG_NS = 'http://www.w3.org/2000/svg';
-warmGameObjectArt(OBJECTS);
+const preparedArt = new Map();
 
 const game = document.querySelector('[data-game-id="dem-nhanh"]');
 const siteHeader = document.querySelector('.site-header');
@@ -48,6 +49,7 @@ let timerId;
 let audio;
 let best = loadBest();
 bestOutput.value = best;
+void prepareObjectArt(OBJECTS[0]);
 
 function loadBest() {
   try {
@@ -95,13 +97,12 @@ function renderTimer(seconds) {
   timerOutput.toggleAttribute('data-urgent', seconds <= 3);
 }
 
-function createFallbackObject({ name, fallback: [color, outline] }, cell) {
+function createFallbackObject({ name, fallback: [color, outline] }) {
   const icon = document.createElementNS(SVG_NS, 'svg');
   icon.classList.add('dem-nhanh-object-fallback');
   icon.setAttribute('viewBox', '0 0 64 64');
   icon.setAttribute('role', 'img');
   icon.setAttribute('aria-label', name);
-  icon.style.gridArea = `${Math.floor(cell / 4) + 1} / ${cell % 4 + 1}`;
   icon.style.setProperty('--dem-nhanh-fallback-color', color);
 
   const path = document.createElementNS(SVG_NS, 'path');
@@ -112,21 +113,25 @@ function createFallbackObject({ name, fallback: [color, outline] }, cell) {
   return icon;
 }
 
-async function upgradeObjectArt({ src, name }, placeholders) {
-  try {
-    const images = await Promise.all(placeholders.map(async placeholder => {
-      const image = createGameObjectImage(name);
-      image.style.gridArea = placeholder.style.gridArea;
-      image.src = src;
-      await image.decode();
-      return image;
-    }));
+async function prepareObjectArt({ src, name }) {
+  if (preparedArt.has(src)) return;
+  preparedArt.set(src, null);
 
-    // The old cells may already be gone, or the answer may be locked for feedback.
-    if (!placeholders[0].isConnected || performance.now() >= round.deadline) return;
-    placeholders.forEach((placeholder, index) => placeholder.replaceWith(images[index]));
+  async function decodedImage() {
+    const image = createGameObjectImage(name);
+    image.src = src;
+    await image.decode();
+    return image;
+  }
+
+  try {
+    // Probe each source once before preparing its other detached nodes. A
+    // broken or unavailable source keeps its fallback without more decodes.
+    const first = await decodedImage();
+    const rest = await Promise.all(Array.from({ length: CELL_COUNT - 1 }, decodedImage));
+    preparedArt.set(src, [first, ...rest]);
   } catch {
-    // Keep the complete, countable fallback if the shared art cannot be decoded.
+    // Leave the whole source unavailable for this page; no live DOM to update.
   }
 }
 
@@ -150,10 +155,16 @@ function showQuestion(refit = board.contains(document.activeElement)) {
   round.answers = shuffle([count, ...distractors.map(offset => count + offset)]);
   question.textContent = `Có bao nhiêu ${art.name}?`;
 
-  const cells = shuffle(Array.from({ length: 16 }, (_, index) => index)).slice(0, count);
-  const placeholders = cells.sort((a, b) => a - b).map(cell => createFallbackObject(art, cell));
-  objects.replaceChildren(...placeholders);
-  void upgradeObjectArt(art, placeholders);
+  const cells = shuffle(Array.from({ length: CELL_COUNT }, (_, index) => index)).slice(0, count);
+  // Take one complete snapshot. Decode completion can only affect a later
+  // question, never the stimuli the player is already counting.
+  const images = preparedArt.get(art.src);
+  const stimuli = cells.sort((a, b) => a - b).map((cell, index) => {
+    const stimulus = images ? images[index] : createFallbackObject(art);
+    stimulus.style.gridArea = `${Math.floor(cell / 4) + 1} / ${cell % 4 + 1}`;
+    return stimulus;
+  });
+  objects.replaceChildren(...stimuli);
 
   for (const [index, button] of buttons.entries()) {
     button.lastElementChild.textContent = round.answers[index];
@@ -166,6 +177,9 @@ function showQuestion(refit = board.contains(document.activeElement)) {
   if (refit) showPlayDeck();
   round.deadline = performance.now() + QUESTION_MS;
   tick();
+  if (round.index + 1 < QUESTION_COUNT) {
+    void prepareObjectArt(OBJECTS[(round.index + 1) % OBJECTS.length]);
+  }
 }
 
 function startRound() {
@@ -173,7 +187,7 @@ function startRound() {
   unlockAudio();
   best = Math.max(best, loadBest());
   round = {
-    counts: shuffle(Array.from({ length: 14 }, (_, index) => index + 3)).slice(0, QUESTION_COUNT),
+    counts: shuffle(Array.from({ length: CELL_COUNT - 2 }, (_, index) => index + 3)).slice(0, QUESTION_COUNT),
     index: 0,
     score: 0,
     correct: 0,

@@ -1,7 +1,7 @@
 const { expect, test } = require('@playwright/test');
+const { objectArt, observeArt, expectWarm } = require('./count-fast-art-fixture');
 
 const sizes = [[320, 700, 'dark'], [390, 844, 'light'], [640, 360, 'dark'], [844, 390, 'light'], [1560, 918, 'dark']];
-const assetUrl = /\/assets\/images\/games\/game-objects\/[a-z-]+\.svg(?:\?.*)?$/;
 const bestKey = 'tobirift:dem-nhanh:best';
 
 async function openGame(browser, baseURL, width, height, colorScheme, fallback = false) {
@@ -13,7 +13,8 @@ async function openGame(browser, baseURL, width, height, colorScheme, fallback =
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  if (fallback) await page.route(assetUrl, route => route.abort());
+  if (fallback) await page.route(objectArt, route => route.abort());
+  else await observeArt(page);
   await page.addInitScript(() => {
     let calls = 0;
     Math.random = () => calls++ === 0 ? 0 : .999;
@@ -146,8 +147,9 @@ for (const [w, h, scheme] of sizes) {
     try {
       const ready = await snapshot(page);
       assertDeck(ready, 'ready');
+      if (!fallback) await expectWarm(page, 'apple');
       await raw(page, touch, '#start');
-      if (!fallback) await expect(page.locator('#objects > img')).toHaveCount(16);
+      await expect(page.locator(fallback ? '#objects > svg' : '#objects > img')).toHaveCount(16);
       const first = await snapshot(page);
       assertDeck(first, 'playing', ready);
       expect(first.time.text).toBe('10 giây');
@@ -161,8 +163,9 @@ for (const [w, h, scheme] of sizes) {
       await expect(page.locator('#score')).toHaveText('20');
       await page.clock.runFor(849);
       await expect(page.locator('#question-number')).toHaveText('1/10');
+      if (!fallback) await expectWarm(page, 'star');
       await page.clock.runFor(1);
-      if (!fallback) await expect(page.locator('#objects > img')).toHaveCount(4);
+      await expect(page.locator(fallback ? '#objects > svg' : '#objects > img')).toHaveCount(4);
       const second = await snapshot(page);
       assertDeck(second, 'playing', ready);
       expect(second.time.text).toBe('10 giây');
