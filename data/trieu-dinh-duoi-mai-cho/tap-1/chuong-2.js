@@ -29,3 +29,18 @@ export const CHUONG = {
     "Duy dùng gót chân gạt một mảnh ngói khỏi đường đi. Ông đưa Nhạn giấy giá mua gỗ, hẹn giữ lời tới lúc thuế kỳ đầu được nộp. Mặt dưới có thêm một hàng giá thuê lại thợ cân. Nhạn đọc tên mình dưới hàng ấy. Lương được tính cả trong những ngày kho đóng cửa vì mưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau khi ba anh em ký giấy, Phạm Sử cất tờ nhận việc vào ống tre bên chiếc chum úp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

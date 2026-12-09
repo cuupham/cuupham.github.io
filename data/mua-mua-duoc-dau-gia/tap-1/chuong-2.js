@@ -34,3 +34,18 @@ export const CHUONG = {
     "Cô gửi ông lời hẹn gọi lại sau lượt đo, không kèm lời hứa đưa về. Lần đầu từ khi nhận chức, Nghi hiểu có những người cô phải tính tới mà không có quyền đặt vào phương án của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở bậc thềm trạm gió, Duyên đưa nửa ổ bánh cho Hà Nghi trước khi hai người lên dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 26
+};
