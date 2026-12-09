@@ -1,32 +1,268 @@
-.xep-mau .game-actions[hidden] { display: none; }
+.xep-mau-page { padding-block-start: .5rem; }
+
+.game.xep-mau {
+  --game-inline-limit: 76rem;
+  --xm-gap: .375rem;
+  --xm-cols: 4;
+  --xm-ball: 1.25rem;
+  --xm-glyph: .75rem;
+  --game-cta-height: var(--touch);
+  --game-cta-width: var(--touch);
+}
+
+.xep-mau :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+
+.game .xep-mau-deck {
+  grid-template: "name tools" auto "stats stats" auto "board board" auto "side side" auto / minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--xm-gap);
+  overflow: visible;
+}
+
+.game.xep-mau .game-heading { grid-area: name; align-self: center; margin: 0; }
+.game.xep-mau h1 { font-size: clamp(1.125rem, 4vw, 2rem); line-height: 1.4; }
+
+.xep-mau-deck .game-toolbar {
+  grid-area: tools;
+  display: grid;
+  grid-template-columns: minmax(var(--touch), 1fr) var(--touch);
+  gap: var(--xm-gap);
+  margin: 0;
+}
+
+.xep-mau-deck .game-toolbar > :is(a, button) { margin: 0; min-height: var(--touch); padding-inline: .375rem; font-size: .75rem; }
+.xep-mau-deck[data-phase="finished"] .game-toolbar { grid-template-columns: var(--touch); justify-self: end; }
+.xep-mau-deck[data-phase="finished"] .game-toolbar-library { display: none; }
+
+.xep-mau-deck .xep-mau-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.xep-mau-hud .stat-chip {
+  grid-column: auto;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  min-height: 0;
+  gap: .0625rem;
+  padding: .25rem .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.xep-mau-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.xep-mau-hud .stat-chip > span { font-size: .625rem; line-height: 1.25; letter-spacing: 0; }
+.xep-mau-hud .stat-chip output { color: var(--ink); font-size: 1rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
 
 .xep-mau #board {
+  grid-area: board;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  justify-items: center;
-  gap: clamp(.5rem, 2vw, 1rem);
-  padding: clamp(.5rem, 3vw, 1.25rem);
-  background: var(--arcade);
-  touch-action: manipulation;
+  grid-template-columns: repeat(var(--xm-cols), minmax(var(--touch), 1fr));
+  grid-auto-rows: 1fr;
+  gap: var(--xm-gap);
+  min-width: 0;
+  padding: var(--xm-gap);
+  border: 1px solid #526b85;
+  border-radius: var(--control-radius);
+  background: radial-gradient(ellipse at top, #203c59, #102340 80%);
 }
 
 .xep-mau-tube {
   display: grid;
+  grid-template-rows: auto auto;
+  align-content: center;
   justify-items: center;
-  gap: .3rem;
-  width: min(100%, 4.5rem);
-  padding: .4rem .25rem .15rem;
-  border: 1px solid transparent;
+  gap: .1875rem;
+  width: 100%;
+  min-width: var(--touch);
+  min-height: var(--touch);
+  padding: .1875rem .125rem;
+  border: 1px solid #516b85;
+  border-radius: var(--control-radius);
+  background: #132945;
+  color: #eef5ff;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.xep-mau #board[inert] .xep-mau-tube { cursor: default; }
+.xep-mau-tube[aria-pressed="true"] { border-color: #ffdb8e; box-shadow: inset 0 0 0 1px #ffdb8e; background: #263a4b; }
+.xep-mau-tube:focus-visible { outline: 2px solid #9cf1ee; outline-offset: -4px; }
+.xep-mau-tube[aria-pressed="true"] .xep-mau-glass { border-color: #ffdb8e; }
+
+@media (hover: hover) {
+  .xep-mau-tube:hover .xep-mau-glass { border-color: #e8faff; }
+}
+
+.xep-mau-tube .xep-mau-number {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: .25rem;
+  min-inline-size: 2.5rem;
+  font-size: .6875rem;
+  font-weight: 750;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.xep-mau-tube .xep-mau-count { padding-inline-start: .25rem; border-inline-start: 1px solid #60788f; color: #b7cce2; font-size: .625rem; }
+.xep-mau-tube[aria-pressed="true"] .xep-mau-number::before { content: "✓" / ""; color: #ffdb8e; }
+
+.xep-mau-side { grid-area: side; display: grid; gap: var(--xm-gap); min-width: 0; }
+.xep-mau-panel {
+  position: relative;
+  display: grid;
+  min-height: 6.375rem;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+}
+
+.xep-mau-panel #move-status {
+  display: grid;
+  align-self: stretch;
+  place-content: center;
+  margin: 0;
+  padding: .375rem;
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.xep-mau-panel #move-status[data-tone="invalid"] { color: var(--muted); }
+
+.xep-mau-deck:not([data-phase="playing"]) #move-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.xep-mau-panel .game-overlay {
+  position: static;
+  grid-template-columns: minmax(0, min(100%, 27rem));
+  padding: 0;
   border-radius: var(--control-radius);
   background: transparent;
-  color: var(--cover-letter-color);
+}
+
+.game.xep-mau .xep-mau-panel .overlay-panel {
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  gap: .25rem;
+  width: 100%;
+  padding: .25rem;
+  border: 0;
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.xep-mau-panel .overlay-panel p { grid-column: 1 / -1; line-height: 1.4; }
+.xep-mau-panel #game-status { font-size: .9375rem; }
+.xep-mau-panel #game-summary { font-size: .8125rem; }
+.xep-mau-panel .overlay-panel [data-game-cta] { grid-column: 1 / -1; width: min(100%, 11rem); min-height: var(--touch); padding: .125rem .25rem; }
+.xep-mau-panel [data-game-end] #start { grid-column: 1; width: 100%; font-size: .8125rem; }
+.xep-mau-panel .game-end-record { display: none; }
+.xep-mau-panel .game-end-links:not([hidden]) { display: contents; }
+.xep-mau-panel .game-end-links a { order: 2; width: 100%; min-height: var(--touch); padding: .125rem .25rem; font-size: .6875rem; text-align: center; }
+
+.xep-mau-panel .game-overlay :is(.button, a):focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+.xep-mau-deck .game-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  gap: var(--xm-gap);
+  margin: 0;
+}
+
+.xep-mau-deck[data-phase="finished"] .game-actions { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
+.xep-mau-deck .game-actions[hidden] { display: none; }
+.xep-mau-deck .game-actions .button {
+  min-height: var(--touch);
+  width: 100%;
+  padding: .125rem .25rem;
+  border-radius: var(--control-radius);
+  font-size: .6875rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.xep-mau-deck .game-actions .button:disabled {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: default;
+}
+
+.xep-mau-guide summary {
+  min-height: var(--touch);
+  padding: .5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  font-size: .75rem;
+  line-height: 1.35;
   cursor: pointer;
 }
 
-.xep-mau-tube[aria-pressed="true"] {
-  border-color: var(--arcade-food);
-  background: #ffffff14;
+.xep-mau-guide summary span { margin-inline-start: .25rem; color: var(--muted); }
+.xep-mau-guide .game-guide { padding: .5rem; margin: .25rem 0 0; }
+.xep-mau-guide .game-guide h2 { display: none; }
+.xep-mau-guide .game-hint { margin: 0; font-size: .8125rem; }
+
+@media (max-width: 40rem) {
+  .xep-mau-page { --gutter: .5rem; }
 }
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .xep-mau-page { --gutter: .5rem; }
+  .game.xep-mau { --xm-gap: .25rem; --xm-ball: 1.0625rem; --xm-glyph: .6875rem; }
+  .game .xep-mau-deck {
+    grid-template: "name stats tools" auto "board board side" auto / minmax(5rem, 1fr) minmax(12rem, 2.25fr) minmax(10rem, 1.65fr);
+  }
+  .game.xep-mau h1 { font-size: 1.125rem; }
+  .xep-mau-deck .xep-mau-hud { align-self: center; }
+  .xep-mau-hud .stat-chip { padding-block: .125rem; }
+  .xep-mau-deck .game-toolbar > :is(a, button) { padding-inline: .125rem; font-size: .6875rem; }
+  .xep-mau-guide summary { padding: .375rem; }
+  .xep-mau-guide summary span { display: block; margin-inline-start: 0; }
+  .xep-mau-panel .game-end-links a { font-size: .625rem; }
+}
+
+@media (min-width: 56rem) and (min-height: 31.01rem) {
+  .xep-mau-page { padding-block-start: 1.25rem; }
+  .game.xep-mau { --xm-gap: .625rem; --xm-cols: 8; --xm-ball: clamp(1.625rem, 2.2vw, 2.125rem); --xm-glyph: 1rem; }
+  .game .xep-mau-deck {
+    grid-template: "name name name" auto "stats board tools" auto "stats board side" 1fr
+      / minmax(10rem, .9fr) minmax(0, 3fr) minmax(10rem, .9fr);
+  }
+  .game.xep-mau .game-heading { justify-content: center; }
+  .xep-mau-deck .xep-mau-hud { grid-template-columns: minmax(0, 1fr); }
+  .xep-mau-hud .stat-chip { padding-block: .625rem; }
+  .xep-mau-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .xep-mau-hud .stat-chip > span { font-size: .75rem; }
+  .xep-mau-hud .stat-chip output { font-size: 1.25rem; }
+  .xep-mau-tube { padding: .375rem .1875rem; }
+  .xep-mau-tube .xep-mau-number { font-size: .8125rem; }
+  .xep-mau-tube .xep-mau-count { font-size: .6875rem; }
+  .xep-mau-guide summary span { display: block; margin-inline-start: 0; }
+}
+
+.game.xep-mau:fullscreen { padding-block: .5rem; }
 
 .xep-mau-glass,
 .xep-mau-cover i {
@@ -37,23 +273,15 @@
 }
 
 .xep-mau-glass {
-  --ball-size: clamp(1.175rem, 5.5vw, 1.625rem);
+  --ball-size: var(--xm-ball);
   display: flex;
   flex-direction: column-reverse;
   align-items: center;
-  gap: .15rem;
-  width: calc(var(--ball-size) + .8rem);
-  height: calc(var(--ball-size) * 4 + 1.2rem);
-  padding-bottom: .25rem;
+  gap: .125rem;
+  width: calc(var(--ball-size) + .875rem);
+  height: calc(var(--ball-size) * 4 + .875rem);
+  padding-bottom: .1875rem;
 }
-
-.xep-mau-tube[aria-pressed="true"] .xep-mau-glass { border-color: var(--arcade-food); }
-
-@media (hover: hover) {
-  .xep-mau-tube:hover .xep-mau-glass { border-color: var(--cover-letter-color); }
-}
-
-.xep-mau-number { font-size: var(--font-sm); font-weight: 700; line-height: 1.125rem; }
 
 .xep-mau-ball {
   display: grid;
@@ -65,8 +293,9 @@
   background: var(--ball-color);
   box-shadow: inset 0 2px #ffffff48, inset 0 -2px #00000033;
   color: #142336;
-  font-size: var(--font-sm);
-  line-height: 1;
+  font-size: var(--xm-glyph);
+  line-height: 1.25;
+  font-weight: 750;
 }
 
 .xep-mau-ball[data-color="0"] { --ball-color: #ff8581; }
