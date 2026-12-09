@@ -27,6 +27,10 @@ export const STORIES = [
       { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/trieu-dinh-duoi-mai-cho-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/trieu-dinh-duoi-mai-cho.webp', width: 1280, height: 460,
+      alt: "Mái chợ Đại Nham, cân hàng và sổ thuế.", variants: [
+        { path: 'assets/images/headers/trieu-dinh-duoi-mai-cho-640.webp', width: 640, height: 230 },
+      ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.DANG_RA,
   "cacTap": [
@@ -51,6 +55,10 @@ export const STORIES = [
       { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/benh-an-cua-nhung-nguoi-khoe-manh-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/benh-an-cua-nhung-nguoi-khoe-manh.webp', width: 1280, height: 460,
+      alt: "Kỹ thuật viên và điều dưỡng đối chiếu kết quả xét nghiệm.", variants: [
+        { path: 'assets/images/headers/benh-an-cua-nhung-nguoi-khoe-manh-640.webp', width: 640, height: 230 },
+      ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -83,6 +91,10 @@ export const STORIES = [
       { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/buu-cuc-cua-ngay-mai-da-huy-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/buu-cuc-cua-ngay-mai-da-huy.webp', width: 1280, height: 460,
+      alt: "Bưu tá trên đường núi sạt lở lúc bình minh.", variants: [
+        { path: 'assets/images/headers/buu-cuc-cua-ngay-mai-da-huy-640.webp', width: 640, height: 230 },
+      ] },
   "capNhat": "2026-12-07",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -115,6 +127,10 @@ export const STORIES = [
       { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/bao-tang-nhung-vat-chua-tung-co-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/bao-tang-nhung-vat-chua-tung-co.webp', width: 1280, height: 460,
+      alt: "Thợ phục chế kiểm tra đồ gốm trong bảo tàng.", variants: [
+        { path: 'assets/images/headers/bao-tang-nhung-vat-chua-tung-co-640.webp', width: 640, height: 230 },
+      ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -147,6 +163,10 @@ export const STORIES = [
       { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/lang-khong-duoc-goi-ten-nguoi-chet-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/lang-khong-duoc-goi-ten-nguoi-chet.webp', width: 1280, height: 460,
+      alt: "Người phụ nữ ôm sổ trước bàn thờ tổ tiên trong làng về đêm.", variants: [
+        { path: 'assets/images/headers/lang-khong-duoc-goi-ten-nguoi-chet-640.webp', width: 640, height: 230 },
+      ] },
   "capNhat": "2026-12-06",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -179,6 +199,10 @@ export const STORIES = [
       { path: 'assets/images/covers/mua-mua-duoc-dau-gia-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/mua-mua-duoc-dau-gia-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/mua-mua-duoc-dau-gia.webp', width: 1280, height: 460,
+      alt: "Đội kỹ sư quan sát hệ thống điều phối mưa trên cao nguyên.", variants: [
+        { path: 'assets/images/headers/mua-mua-duoc-dau-gia-640.webp', width: 640, height: 230 },
+      ] },
   "capNhat": "2026-12-05T23:25:41+00:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -211,6 +235,10 @@ export const STORIES = [
       { path: 'assets/images/covers/ga-cuoi-khong-co-trai-dat-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/ga-cuoi-khong-co-trai-dat-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/ga-cuoi-khong-co-trai-dat.webp', width: 1280, height: 460,
+      alt: "Thợ ghép toa và con gái nuôi tại ga vũ trụ.", variants: [
+        { path: 'assets/images/headers/ga-cuoi-khong-co-trai-dat-640.webp', width: 640, height: 230 },
+      ] },
   "capNhat": "2026-12-05T06:21:09+07:00",
   "trangThai": TRANG_THAI.HOAN_THANH,
   "cacTap": [
@@ -239,6 +267,10 @@ export const STORIES = [
       { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-256.webp', width: 256, height: 384 },
       { path: 'assets/images/covers/ho-khau-cua-nguoi-chua-sinh-512.webp', width: 512, height: 768 },
     ] },
+    anhDauTrang: { path: 'assets/images/headers/ho-khau-cua-nguoi-chua-sinh.webp', width: 1280, height: 460,
+      alt: "Nhân viên hộ tịch trước những hồ sơ kỳ lạ.", variants: [
+        { path: 'assets/images/headers/ho-khau-cua-nguoi-chua-sinh-640.webp', width: 640, height: 230 },
+      ] },
   "highlightProperNames": true,
   "tieuDe": "Hộ Khẩu Của Người Chưa Sinh",
   "theLoai": "Đô thị huyền huyễn",
