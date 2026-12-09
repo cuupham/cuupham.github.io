@@ -70,7 +70,12 @@ for (const [id, chapter] of illustrated) {
     const body = page.locator('#chapter-body');
     const image = body.locator('.novel-artwork img');
     await expect(image).toHaveAttribute('alt', art.alt);
-    await expect(image).toHaveAttribute('loading', 'lazy');
+    // Above-the-fold illustrations load eagerly; later scenes stay lazy.
+    // Check the initial layout before scrolling to trigger a deferred image.
+    const initiallyVisible = await image.evaluate(im =>
+      im.parentElement.getBoundingClientRect().top < window.innerHeight
+    );
+    await expect(image).toHaveAttribute('loading', initiallyVisible ? 'eager' : 'lazy');
     expect(await image.evaluate(im => {
       let count = 0;
       for (let node = im.parentElement.previousElementSibling; node; node = node.previousElementSibling) {

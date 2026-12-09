@@ -29,6 +29,9 @@ const athletes = {
 };
 const motions = new Map();
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+const portraits = Object.values(athletes).flat().flatMap(athlete => (
+  ['ready', 'brace'].map(pose => athlete.querySelector(`img[data-tug-pose="${pose}"]`))
+));
 const pullButton = document.querySelector('#pull');
 const restartButton = document.querySelector('#restart-match');
 const roundOutput = document.querySelector('#round');
@@ -86,6 +89,29 @@ function resetTugs() {
   rig.removeAttribute('data-moving');
 }
 
+async function loadTugArt() {
+  // Opt in only when one whole roster and the matching CSS are available.
+  // Older cached markup/styles, or any missing portrait, keep the drawn silhouettes.
+  if (!portraits.length || portraits.some(portrait => !portrait) ||
+      typeof globalThis.CSS?.registerProperty !== 'function' ||
+      getComputedStyle(rig).getPropertyValue('--keo-co-chibi').trim() !== '1') return;
+  try {
+    await Promise.all(portraits.map(portrait => portrait.decode()));
+  } catch {
+    return;
+  }
+  // Don't switch the artwork underneath a pull already in progress.
+  for (let active = [...motions.values()].filter(animation => animation.playState === 'running');
+    active.length;
+    active = [...motions.values()].filter(animation => animation.playState === 'running')) {
+    await Promise.allSettled(active.map(animation => animation.finished));
+  }
+  for (const animation of motions.values()) animation.cancel();
+  motions.clear();
+  rig.setAttribute('data-tug-art', '');
+  for (const portrait of portraits) portrait.hidden = false;
+}
+
 function pulseTeam(side) {
   rig.setAttribute('data-moving', '');
   if (motionPreference.matches) return;
@@ -101,12 +127,20 @@ function pulseTeam(side) {
       return;
     }
     if (!athlete.animate) return;
-    motions.set(athlete, athlete.animate([
+    // Both hand-drawn poses share the same hand/boot anchors. Animate their
+    // visibility, never skew the chibi itself; the rig still carries actual travel.
+    const keyframes = rig.hasAttribute('data-tug-art') ? [
+      { '--keo-co-brace': '0' },
+      { '--keo-co-brace': '1', offset: .28 },
+      { '--keo-co-brace': '1', offset: .68 },
+      { '--keo-co-brace': '0' },
+    ] : [
       { transform: 'skewX(7deg)' },
       { transform: `skewX(${index === 0 ? 23 : 26}deg)`, offset: .28 },
       { transform: 'skewX(11deg)', offset: .68 },
       { transform: 'skewX(7deg)' },
-    ], { duration, easing: 'ease-out' }));
+    ];
+    motions.set(athlete, athlete.animate(keyframes, { duration, easing: 'ease-out' }));
   });
 }
 
@@ -308,3 +342,5 @@ document.addEventListener('keydown', event => {
 
 motionPreference.addEventListener('change', resetTugs);
 bestOutput.value = `${best} trận`;
+
+void loadTugArt();
