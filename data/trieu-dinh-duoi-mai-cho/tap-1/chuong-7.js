@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cậu ngập ngừng nhìn ô đã kẻ sẵn. Vân tự lấy bút ghi xuống lề phần đường còn lại, rồi ký tên vào ngay cạnh. Nhạn đặt sọt về chỗ người bán cá. Khi Vân cuộn thước lên đường, cô đưa anh luôn đòn gánh, bảo mang qua cửa công đường nếu có người muốn ướm thử."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn thử đưa đòn gánh qua lối hẹp, phải gỡ một sọt xuống trong lúc Đỗ Vân và người tập việc đo lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

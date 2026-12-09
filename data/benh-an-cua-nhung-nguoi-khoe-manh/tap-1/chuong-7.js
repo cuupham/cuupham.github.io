@@ -21,3 +21,18 @@ export const CHUONG = {
     "Ông khoác áo lên vai, giữ vạt bên có tờ hẹn sát vào người. Trước lúc ra cửa, ông nói sáng mai cháu mình có thể đi bộ vì sẽ có ông dẫn. Chỗ làm thì ông phải chờ điện thoại. Cả hai chị em đều nghe phần chờ ấy, trong khi cánh cửa từ từ tự khép. Không ai gọi ông quay lại để hứa một ngày chưa có căn cứ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đội trưởng gấp tờ lịch ca rồi nhận từ ông Lý tờ xác nhận của trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều đó, Miên mua giấy than, và mua cả một cái bìa đủ cứng để cuốn sổ của Túc không cong khi cậu để trong cặp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương kéo cuốn sổ của Túc lại gần để kể chuyện mình đã thấy; Miên đứng nghe ngoài mái hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

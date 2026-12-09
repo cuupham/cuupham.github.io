@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi đi, cô đánh dấu chỗ bản đồ cũ bỏ dở. Nó không phải bí mật ai chôn dưới đất; nó đã nằm trong hai tập hồ sơ mà hai đội tưởng không cần đọc chung. Nghi gấp cả hai vào một bìa, để đường nước không biến mất thêm lần nữa ở mép giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đưa thước từ bậc đá ổn định về phía miệng cống, còn Hà Nghi đối chiếu hồ sơ tuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

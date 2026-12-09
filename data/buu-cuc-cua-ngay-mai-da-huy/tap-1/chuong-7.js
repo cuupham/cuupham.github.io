@@ -32,3 +32,18 @@ export const CHUONG = {
     "Vân chia việc theo lời họ, không sửa thành bản danh sách mình đoán. Cô vẫn muốn ngoái nhìn cha mỗi lần quay lưng. Lần này cô nói rõ sẽ tới trường rồi quay về cùng nhóm sau, và ông chỉ nhắc cô mang theo áo mưa đang để dưới chân ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân và một người dân dịch bao cát vướng rãnh, vừa đủ để nước chảy khỏi mặt dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
