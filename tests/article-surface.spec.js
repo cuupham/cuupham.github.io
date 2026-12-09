@@ -190,3 +190,48 @@ for (const [width, theme] of [[1440, 'dark'], [320, 'light']]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   });
 }
+
+test('article TOC follows fast forward and reverse scroll jumps', async ({ page }) => {
+  await page.setViewportSize({ width: 1363, height: 936 });
+  await page.goto('/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra');
+  const toc = page.getByRole('navigation', { name: 'Mục lục bài viết' });
+  await expect(toc.getByRole('link')).toHaveCount(5);
+  const active = toc.locator('a[aria-current="true"]');
+  await expect(active).toHaveCount(0);
+  await page.evaluate(() => document.fonts.ready);
+
+  async function jumpToHeading(id) {
+    await page.locator(`#${id}`).evaluate(heading => {
+      const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+      const margin = parseFloat(getComputedStyle(heading).scrollMarginTop) || 0;
+      scrollTo({ top: scrollY + heading.getBoundingClientRect().top - padding - margin + 20, behavior: 'instant' });
+    });
+    await expect(active).toHaveCount(1);
+    await expect(active).toHaveAttribute('href', `#${id}`);
+  }
+
+  await jumpToHeading('xem-ngay-va-so-chuong');
+  await jumpToHeading('doc-lai-va-chinh-trang-doc');
+  await jumpToHeading('xem-ngay-va-so-chuong');
+  await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
+  await expect(active).toHaveCount(0);
+  expect(new URL(page.url()).hash).toBe('');
+});
+
+test('article TOC keeps native fragment navigation and highlights deep links', async ({ page }) => {
+  const guide = '/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra';
+  await page.setViewportSize({ width: 1363, height: 936 });
+  await page.goto(guide + '#doc-lai-va-chinh-trang-doc');
+  const toc = page.getByRole('navigation', { name: 'Mục lục bài viết' });
+  const active = toc.locator('a[aria-current="true"]');
+  await expect(page.locator('#doc-lai-va-chinh-trang-doc')).toBeInViewport();
+  await expect(active).toHaveAttribute('href', '#doc-lai-va-chinh-trang-doc');
+
+  await toc.getByRole('link', { name: 'Mở mục lục từ thẻ truyện' }).press('Enter');
+  await expect(page).toHaveURL(/#xem-ngay-va-so-chuong$/);
+  await expect(active).toHaveAttribute('href', '#xem-ngay-va-so-chuong');
+
+  await page.goBack();
+  await expect(page).toHaveURL(/#doc-lai-va-chinh-trang-doc$/);
+  await expect(active).toHaveAttribute('href', '#doc-lai-va-chinh-trang-doc');
+});

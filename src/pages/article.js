@@ -122,6 +122,42 @@ function renderRelated(current) {
   document.querySelector('.article-page').append(section);
 }
 
+function trackArticleSections(body, sectionLinks) {
+  if (!sectionLinks.length) return;
+  let activeLink = null;
+  let frame = null;
+  const update = () => {
+    frame = null;
+    // Mốc cuộn khớp vị trí của fragment gốc: padding trang + margin đề mục.
+    const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const margin = parseFloat(getComputedStyle(sectionLinks[0].heading).scrollMarginTop) || 0;
+    const readingLine = Math.min(innerHeight, padding + margin + 1);
+    let nextLink = null;
+    for (const { heading, link } of sectionLinks) {
+      if (heading.getBoundingClientRect().top > readingLine) break;
+      nextLink = link;
+    }
+    if (activeLink === nextLink) return;
+    if (activeLink) {
+      activeLink.classList.remove('is-active');
+      activeLink.removeAttribute('aria-current');
+    }
+    if (nextLink) {
+      nextLink.classList.add('is-active');
+      nextLink.setAttribute('aria-current', 'true');
+    }
+    activeLink = nextLink;
+  };
+  const queue = () => {
+    if (frame === null) frame = requestAnimationFrame(update);
+  };
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  // Nội dung có thể đổi chiều cao khi font hoặc ảnh tải xong.
+  if (typeof ResizeObserver === 'function') new ResizeObserver(queue).observe(body);
+  update();
+}
+
 function revealRequestedSection(body) {
   if (!location.hash) return;
   let id;
@@ -183,6 +219,7 @@ if (!meta) {
     // for long articles (4+ sections, max 12 items); heading ids are
     // slugified for anchors.
     const headings = Array.from(body.querySelectorAll('h2'));
+    const sectionLinks = [];
     if (headings.length >= 4) {
       const slugify = text => text.normalize('NFD').replace(/[̀-ͯ]/g, '')
         .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase()
@@ -201,33 +238,12 @@ if (!meta) {
         const link = document.createElement('a');
         link.href = `#${heading.id}`;
         link.textContent = heading.textContent;
+        sectionLinks.push({ heading, link });
         item.append(link);
         list.append(item);
       });
       nav.append(list);
       body.before(nav);
-
-      // Scroll-spy: tô sáng mục đang đọc (IntersectionObserver, không
-      // dùng scroll listener thô). Sau khi bấm TOC thì khoá active ~400ms.
-      const links = Array.from(nav.querySelectorAll('a'));
-      let spyLockedUntil = 0;
-      const setActive = id => links.forEach(link => {
-        const active = link.getAttribute('href') === `#${id}`;
-        link.classList.toggle('is-active', active);
-        if (active) link.setAttribute('aria-current', 'true');
-        else link.removeAttribute('aria-current');
-      });
-      links.forEach(link => link.addEventListener('click', () => {
-        spyLockedUntil = Date.now() + 400;
-        setActive(link.getAttribute('href').slice(1));
-      }));
-      const spy = new IntersectionObserver(entries => {
-        if (Date.now() < spyLockedUntil) return;
-        const visible = entries.filter(entry => entry.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible.length) setActive(visible[0].target.id);
-      }, { rootMargin: '-96px 0px -65% 0px' });
-      headings.forEach(heading => spy.observe(heading));
     }
 
     if (body.firstElementChild?.textContent !== meta.excerpt) {
@@ -257,7 +273,10 @@ if (!meta) {
     renderRelated(meta);
     document.querySelector('#article-error').hidden = true;
     document.querySelector('#article-content').hidden = false;
-    requestAnimationFrame(() => revealRequestedSection(body));
+    requestAnimationFrame(() => {
+      revealRequestedSection(body);
+      trackArticleSections(body, sectionLinks);
+    });
   } catch {
     document.querySelector('#article-error').hidden = false;
   } finally {
