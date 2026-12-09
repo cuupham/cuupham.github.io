@@ -32,3 +32,18 @@ export const CHUONG = {
     "An đặt hộp lên xe. Cô nhận việc ghi số đo từ Lụa, không nhận lệnh sang toa bếp. Khi ba người đẩy chiếc nôi tới móc ghép, Kha để trống trên bảng một ô người kiểm thứ hai. Lần này anh chưa ký thay ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào Kha soi vết rạn ở móc ghép, còn An đứng sau vạch an toàn; ngoài cửa kính là hai toa khách mắc neo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

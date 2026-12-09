@@ -417,10 +417,13 @@
 }
 .story-cover-img[hidden] { display: none; }
 
-/* Compact mobile entry: one recognition image, then the existing synopsis/actions. */
+/* Mobile keeps the cover, synopsis and reading actions ahead of the wide banner. */
 .tap, .character-card, .timeline-list li, .relation-list li { border-radius: var(--story-card-radius); border-color: var(--story-card-line); }
 @media (max-width: 47.99rem) {
-  #story-content > .novel-artwork { display: none; }
+  #story-content:has(> .novel-artwork) { display: flex; flex-direction: column; }
+  #story-content > .story-hero { order: -2; }
+  #story-content > .resume-banner { order: -1; }
+  #story-content > .novel-artwork { margin-block: 0 var(--space-4); }
   .story-hero { grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; }
   .story-hero-body { display: contents; }
   .story-hero > .story-cover--lon { grid-column: 1; grid-row: 1 / span 2; width: 100%; align-self: start; }
