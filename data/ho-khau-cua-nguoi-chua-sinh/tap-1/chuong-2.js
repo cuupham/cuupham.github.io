@@ -30,3 +30,18 @@ export const CHUONG = {
     "Hạnh xin tự dẫn đường. Lần đầu từ khi bước vào quầy, chị chủ động lấy túi giấy của mình lên. Miên theo chị ra cửa, mang bản sao đường biên sai, còn bản phân bổ ở lại trong phong bì niêm nhận của Định. Họ đã biết cần chứng minh điều gì; đến căn phòng, họ còn phải tìm người dám nói điều đó thành lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh dẫn đường ra khỏi phòng đối chiếu, Lê Miên theo sau với bản sao sơ đồ; Định ở lại giữ bản gốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};
