@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô chưa thoát được ngày này. Cô vừa biết người nhận không phải một ô trống cần điền cho hết tuyến. Khi khoác túi lên vai, cô cũng hiểu điều đó sẽ làm việc giao chậm hơn, và cô phải tính cả khoảng chậm ấy vào con đường mình chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An đặt phong bì còn niêm vào túi thư của Phạm Vân, quay mặt ghi tên vào trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

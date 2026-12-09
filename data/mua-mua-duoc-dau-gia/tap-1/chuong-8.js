@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi về, cha đưa phiếu đã sửa cho cô xem, cười vì cuối cùng phần thùng được cân riêng. Nghi gấp bản thỏa thuận dữ liệu vào túi khác. Hai tờ giấy cùng đi qua một cái bàn, nhưng mỗi người đã tự giành lấy chữ ký cho việc của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới tán lê, Hà Nghi phụ cha buộc dây quanh thùng hàng trước chuyến giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

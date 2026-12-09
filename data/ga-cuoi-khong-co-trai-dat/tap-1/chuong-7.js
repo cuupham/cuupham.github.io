@@ -28,3 +28,18 @@ export const CHUONG = {
     "Máy phụ lại sáng. Gói tin thứ hai bắt đầu bằng cùng tiếng rè. Kha không đưa tay tắt nó lần này. Anh bấm ghi cạnh bản thứ nhất, đánh dấu thời điểm nhận riêng; giữa hai giọng nói giống nhau, anh muốn tìm thứ không thể do nỗi nhớ của mình tạo ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An giữ lại bài viết của mình, còn Kha lấy tờ giấy mới ghi những điều đã nghe và chưa biết ở máy phụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
