@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/keo-co.css?v=7db30b3dc3f0">
-  <script type="module" src="/src/pages/keo-co.js?v=a11dd3dd5555"></script>
+  <link rel="stylesheet" href="/assets/styles/keo-co.css?v=8fff07e7f30a">
+  <script type="module" src="/src/pages/keo-co.js?v=e5b392294c71"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -105,8 +105,26 @@
             <div class="keo-co-court" aria-hidden="true">
               <div class="keo-co-rig" id="rope">
                 <div class="keo-co-rope"></div>
-                <div class="keo-co-team keo-co-player" data-pull-side="player"><i></i><i></i></div>
-                <div class="keo-co-team keo-co-rival" data-pull-side="rival"><i></i><i></i></div>
+                <div class="keo-co-team keo-co-player" data-pull-side="player">
+                  <i>
+                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/teal-lead-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/teal-lead-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                  </i>
+                  <i>
+                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/teal-mate-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/teal-mate-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                  </i>
+                </div>
+                <div class="keo-co-team keo-co-rival" data-pull-side="rival">
+                  <i>
+                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/clay-lead-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/clay-lead-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                  </i>
+                  <i>
+                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/clay-mate-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/clay-mate-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                  </i>
+                </div>
               </div>
             </div>
           </div>
