@@ -40,3 +40,26 @@ test('legacy article category keeps search, sort and unrelated URL state', async
   await expect(page).toHaveURL(url => url.searchParams.get('cat') === canonical &&
     url.searchParams.get('page') === '1' && url.searchParams.get('keep') === 'yes' && url.hash === '#top');
 });
+
+const detailURL = bai => `/bai-viet/bai-viet.html?${new URLSearchParams({ bai })}`;
+const related = page => page.getByRole('region', { name: 'Bài viết liên quan' });
+const relatedIds = page => related(page).locator('[data-item-id]').evaluateAll(cards =>
+  cards.map(card => card.dataset.itemId));
+
+test('legacy guide labels and related articles use the catalog category', async ({ page }) => {
+  await page.goto(detailURL('huong-dan-doc-truyen'));
+  await expect(page.locator('#article-category')).toHaveText(canonical);
+  await expect(related(page).getByRole('link')).toHaveCount(3);
+  expect(await relatedIds(page)).toEqual([
+    'choi-sudoku-tren-tobirift', 'tim-truyen-da-doc-do', 'tim-truyen-theo-the-loai',
+  ]);
+  await expect(related(page).locator('.article-card-category')).toHaveText(Array(3).fill(canonical));
+});
+
+test('related articles fill a short category after its peers and exclude the current article', async ({ page }) => {
+  await page.goto(detailURL('tin-cong-nghe'));
+  await expect(related(page).getByRole('link')).toHaveCount(3);
+  expect(await relatedIds(page)).toEqual([
+    'tin-cong-nghe-cuoi-thang-12', 'tin-cong-nghe-giua-thang-12', 'chon-o-di-mua',
+  ]);
+});
