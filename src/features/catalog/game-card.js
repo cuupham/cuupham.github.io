@@ -97,13 +97,13 @@ export function gameThumb(game) {
   return thumb;
 }
 
-export function gameCard(game) {
+export function gameCard(game, readRecord = gameRecord) {
   const item = document.createElement('li');
   const link = document.createElement('a');
   link.className = 'card game-card';
   link.href = game.href;
 
-  const record = gameRecord(game.id);
+  const record = readRecord(game.id);
   const status = createSpan('game-card-status', record.label);
   status.dataset.played = String(record.played);
   const meta = createSpan('game-card-meta');
@@ -131,7 +131,9 @@ export function gameRecord(id) {
   const best = getBest(id);
   const lastPlayed = getLastPlayed(id);
   return {
+    // Old cached collections still read score to implement their original sort.
     score: best && !best.unit ? best.value : -Infinity,
+    hasBest: best !== null,
     lastPlayed,
     played: lastPlayed > 0 || best !== null,
     label: best

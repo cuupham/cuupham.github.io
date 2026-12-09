@@ -2,7 +2,7 @@ import { assertReleaseDate } from './dates.js';
 const collator = new Intl.Collator('vi', { numeric: true });
 export const normalize = text => text.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('đ', 'd');
 
-export function sortedItems(config, items = config.source, order = 'newest') {
+export function sortedItems(config, items = config.source, order = 'newest', context = config.createRenderContext?.()) {
   for (const item of items) assertReleaseDate(config.date(item), item.id);
   const comparisons = {
     newest: (a, b) => Date.parse(config.date(b)) - Date.parse(config.date(a)),
@@ -10,7 +10,9 @@ export function sortedItems(config, items = config.source, order = 'newest') {
     title: (a, b) => collator.compare(a.title ?? a.tieuDe, b.title ?? b.tieuDe),
     ...config.compare,
   };
-  return [...items].sort((a, b) => (comparisons[order] ?? comparisons.newest)(a, b) || a.id.localeCompare(b.id, 'en'));
+  const compare = comparisons[order] ?? comparisons.newest;
+  const compareItems = context === undefined ? compare : (a, b) => compare(a, b, context);
+  return [...items].sort((a, b) => compareItems(a, b) || a.id.localeCompare(b.id, 'en'));
 }
 export function paginate(items, pageSize, requested) {
   if (!Number.isInteger(pageSize) || pageSize < 1) throw new Error('Invalid page size');
@@ -47,11 +49,15 @@ export async function mountCollection(config, { results, empty, filter = () => t
   function render({ reset = false, push = false, scroll = false } = {}) {
     const url = new URL(location.href);
     urlState?.write?.(url);
-    state = paginate(sortedItems(config, items.filter(filter), order()), config.pageSize, reset ? 1 : url.searchParams.get('page'));
+    // Optional shared snapshot for a single sort + card render, never kept
+    // across changes, Back/Forward or the pageshow refresh.
+    const context = config.createRenderContext?.();
+    const ordered = sortedItems(config, items.filter(filter), order(), context);
+    state = paginate(ordered, config.pageSize, reset ? 1 : url.searchParams.get('page'));
     url.searchParams.set('page', String(state.page));
     if (url.href !== location.href) history[push ? 'pushState' : 'replaceState'](null, '', url);
     list.replaceChildren(...state.items.map(item => {
-      const card = config.card(item);
+      const card = context === undefined ? config.card(item) : config.card(item, context);
       card.dataset.itemId = item.id;
       return card;
     }));

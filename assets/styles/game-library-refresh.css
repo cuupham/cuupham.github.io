@@ -263,6 +263,12 @@
 @media (max-width: 18rem) {
   .game-library-toolbar,
   .games-page .game-featured { grid-template-columns: minmax(0, 1fr); }
+
+  /* Give a wrapped selected label its full height, including in wide fallback fonts. */
+  .games-page .game-library-toolbar select {
+    block-size: auto;
+    overflow-wrap: anywhere;
+  }
 }
 @media (forced-colors: active) {
   .games-page .game-library-filters button[aria-pressed="true"] { border-color: Highlight; }
