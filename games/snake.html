@@ -46,8 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/game-stage.css">
-  <link rel="stylesheet" href="/assets/styles/snake.css?v=7c8dba805da8">
-  <script type="module" src="/src/pages/snake.js?v=33d19ece03b8"></script>
+  <link rel="stylesheet" href="/assets/styles/snake.css?v=e5de1a82b98a">
+  <script type="module" src="/src/pages/snake.js?v=1418d6fc051d"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -92,6 +92,10 @@
           <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
             <div class="overlay-panel">
               <p id="game-status" role="status">Sẵn sàng săn mồi nào!</p>
+              <div class="snake-opening" id="snake-opening" hidden>
+                <p>Hướng đầu: <strong id="snake-opening-label"></strong></p>
+                <p>Chọn bằng nút hướng hoặc phím mũi tên.</p>
+              </div>
               <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
               <p class="game-end-record" hidden></p>
               <div class="game-end-links" hidden>
@@ -103,7 +107,7 @@
         </div>
         <div class="snake-rail">
           <div class="snake-controls" data-stage-slot="secondary">
-            <p class="snake-touch-hint" id="snake-touch-hint">Vuốt trên bàn hoặc chạm mũi tên.</p>
+            <p class="snake-touch-hint" id="snake-touch-hint">Khi chơi, vuốt hoặc chạm mũi tên.</p>
             <fieldset class="direction-pad" aria-describedby="snake-touch-hint" disabled>
               <legend class="sr-only">Điều khiển hướng</legend>
               <button type="button" data-direction="up" aria-label="Lên">↑</button>

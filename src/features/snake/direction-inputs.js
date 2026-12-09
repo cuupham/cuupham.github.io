@@ -16,7 +16,7 @@ export class KeyboardDirections {
       // Chỉ giữ phím hướng khi bàn chơi hoặc nút hướng có focus.
       if (event.target !== this.root && !event.target.matches?.('[data-direction]')) return;
       const direction = KeyboardDirections.keys.get(event.key.toLowerCase());
-      if (direction && sendDirection(direction)) event.preventDefault();
+      if (direction && sendDirection(direction, event.repeat)) event.preventDefault();
     });
   }
 }
