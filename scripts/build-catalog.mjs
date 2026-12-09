@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
-import { STORIES } from '../data/stories.js';
+import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from '../data/stories.js';
 import { layCacTap } from '../src/features/novel/story-data.js';
 
 // Story-meta regeneration (L1-P1-4) must run BEFORE anything that imports
@@ -102,7 +102,8 @@ if (checkOnly) {
 } else writeFileSync(path, next);
 console.log(`Article fallback: ${items.length} records, page size ${config.pageSize}`);
 
-// SEO counts are a build artifact from the same registry and chapter metadata.
+// Keep the native story filter and its status labels in sync with the registry.
+// SEO counts are also a build artifact from the same registry and chapter metadata.
 const storyPath = new URL('../truyen/index.html', import.meta.url);
 const storyHTML = readFileSync(storyPath, 'utf8');
 const description = `Khám phá ${COLLECTIONS.stories.source.length} truyện với ${STORY_OVERVIEW.chapterTotal} chương trên Tobirift. Tìm truyện theo tên và lọc theo thể loại, trạng thái.`;
@@ -112,7 +113,26 @@ const descriptionMatches = [...storyHTML.matchAll(/(<meta (?:name="description"|
 if (descriptionMatches.length !== 2) {
   throw new Error(`Expected 2 story description tags in truyen/index.html, found ${descriptionMatches.length}`);
 }
-const storyNext = storyHTML.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g, `$1${description}$2`);
+const statusBlock = /<!-- story-status-options:start -->[\s\S]*?<!-- story-status-options:end -->/g;
+if ([...storyHTML.matchAll(statusBlock)].length !== 1) {
+  throw new Error('Expected one story status options block in truyen/index.html');
+}
+const escapeLabel = label => label.replace(/[&<>]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char]);
+const statusOptions = Object.values(TRANG_THAI).map(value => {
+  const label = TRANG_THAI_LABEL[value];
+  if (!/^[a-z][a-z0-9-]*$/.test(value) || value === 'tat-ca' || typeof label !== 'string' || !label.trim()) {
+    throw new Error(`Invalid story status option: ${value}`);
+  }
+  return `          <option value="${value}">${escapeLabel(label)}</option>`;
+});
+const generatedStatusBlock = ['<!-- story-status-options:start -->', ...statusOptions,
+  '          <!-- story-status-options:end -->'].join('\n');
+const storyWithStatuses = storyHTML.replace(statusBlock, () => generatedStatusBlock);
+if (checkOnly && storyWithStatuses !== storyHTML) {
+  throw new Error('Stale story status options: npm run build:catalog');
+}
+
+const storyNext = storyWithStatuses.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g, `$1${description}$2`);
 if (checkOnly) {
   if (storyNext !== storyHTML) throw new Error('Stale story SEO totals: npm run build:catalog');
 } else writeFileSync(storyPath, storyNext);

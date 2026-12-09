@@ -1,5 +1,20 @@
 const { test, expect } = require('@playwright/test');
 
+const importSource = require('./import-source.js');
+
+test('story status picker matches the registry and preserves existing deep links', async ({ page }) => {
+  const { TRANG_THAI, TRANG_THAI_LABEL } = await importSource('../data/stories.js');
+  const statuses = Object.values(TRANG_THAI);
+  await page.goto(`/truyen/?trang-thai=${TRANG_THAI.DANG_RA}&keep=1`);
+  await expect(page.locator('html')).toHaveAttribute('data-catalog-mounted', 'true');
+  const select = page.locator('#loc-trang-thai');
+  expect(await select.locator('option').evaluateAll(options => options.map(({ value, text }) => [value, text])))
+    .toEqual([['tat-ca', 'Tất cả trạng thái'], ...statuses.map(value => [value, TRANG_THAI_LABEL[value]])]);
+  await expect(select).toHaveValue(TRANG_THAI.DANG_RA);
+  await select.selectOption('tat-ca');
+  await expect(page).toHaveURL(url => !url.searchParams.has('trang-thai') && url.searchParams.get('keep') === '1');
+});
+
 test('story picker uses site colors, and Escape leaves the filter unchanged', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('tobirift-theme', 'dark'));
   await page.goto('/truyen/');
