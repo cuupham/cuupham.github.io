@@ -31,3 +31,18 @@ export const CHUONG = {
     "Bội đã để đủ cả bộ trong túi. Cô đặt từng quả lên tấm vải mẹ vừa gấp, trừ quả cần dùng. Buổi cân đầu tiên sau khi bán khuôn, cô giữ tiền công trong một cái bát riêng, sát khuỷu tay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong lò cũ, Trịnh Bội áp hai nửa khuôn đúc cân vào nhau, còn Đỗ Nhạn đỡ lấy đáy khuôn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

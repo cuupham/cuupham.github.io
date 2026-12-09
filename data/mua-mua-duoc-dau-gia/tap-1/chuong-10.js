@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống, bản nhận mây của lượt kế tiếp tới hộp thư. An Kha chưa rút giá, và Bờ Tây vẫn mang khoản nước đã bán. Nghi chuyển bản cho Duyên cùng Tuân, đặt điều kiện chung lên trang đầu. Trước khi tranh cửa gió tiếp theo, họ sẽ phải thống nhất chỗ cho những người dưới mây đứng đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên cất bản đồ mới vào tủ và giữ lại chiếc chìa khóa đỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

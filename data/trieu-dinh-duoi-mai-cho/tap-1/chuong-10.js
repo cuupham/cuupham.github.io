@@ -31,3 +31,18 @@ export const CHUONG = {
     "Chìa chợ cấn vào đùi khi cô nhích sang nhường anh mình một chỗ. Cô lấy chìa ra, đặt trên ván giữa hai bát cơm. Đến lúc dọn mâm, cô mới cầm lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thu thuế trao tờ biên nhận cho Đỗ Nhạn ngay trên nắp hòm, khi người bán rau đứng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

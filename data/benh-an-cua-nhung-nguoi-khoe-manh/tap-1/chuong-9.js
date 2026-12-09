@@ -19,3 +19,18 @@ export const CHUONG = {
     "Trên đường xuống cầu thang, Hảo đưa anh giữ bản sao. Những gì có thể mang ra khỏi phòng gói trong một trang giấy mỏng. Ở giữa nó là dòng dẫn đến một bảng theo dõi, và bên cạnh dòng ấy vẫn thiếu người để hỏi bảng đã đi đâu. Anh giữ trang giấy phẳng trong tay, không gấp nó thành một đáp án."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Hảo giữ hộc gỗ thấp bằng hai tay để Bùi Tâm xem tấm thẻ mục lục bị cong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

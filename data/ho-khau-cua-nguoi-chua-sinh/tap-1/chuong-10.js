@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bữa tối có trứng, canh và một cuộc gọi ngắn báo Định đã xuống đúng trạm. Miên để điện thoại ngửa trên bàn, cạnh bản hướng dẫn chưa ký. Ngoài hành lang, vòi nước nhà ai mở rồi khép; trong phòng này, hai người vẫn ngồi ăn đến khi hết bữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đứa bé dùng chiếc ca nhỏ tưới chậu hành bên tay vặn vừa được buộc thẻ dịch vụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

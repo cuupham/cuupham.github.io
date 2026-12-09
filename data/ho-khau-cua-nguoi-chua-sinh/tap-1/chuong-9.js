@@ -29,3 +29,18 @@ export const CHUONG = {
     "Túc gật, rồi tự ghi việc ấy vào lịch của mình. Miên không biết cậu có qua được cổng lớp ngày mai. Nhưng tối nay, người chọn thử vẫn là cậu, với tên mình nằm ở mặt trong cuốn sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc khâu túi giấy vào mặt trong bìa sổ, còn Miên giữ mép bìa cho đường chỉ khỏi lệch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
