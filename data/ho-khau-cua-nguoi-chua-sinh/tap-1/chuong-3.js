@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên đường về, Hạnh mua cho cô một chiếc bánh bao nóng. Miên định từ chối rồi nhận với lời hứa sẽ trả tiền sau. Cô đã giữ được nước qua một đêm, chưa giữ được căn phòng. Lần này cô biết rõ hai việc ấy khác nhau, và ghi cả hạn sáng mai lên mặt ngoài hồ sơ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh mở vòi cho nước chảy vào thùng ở phòng mười hai, đứa bé bên cạnh giơ tay đón nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -32,3 +32,18 @@ export const CHUONG = {
     "Khi tấm bàn qua được khớp nối, con gái anh không nhìn về phía anh để chờ khen. Cô cúi xuống sửa dấu mũi tên trên giấy. Kha đặt cờ lê vào khay, thấy sáu phút ngồi ăn vừa rồi đã không làm mất chuyến tàu của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong toa bếp, An đẩy nắp hộp đựng bánh về phía Lụa đang chấm bánh vào bát canh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
