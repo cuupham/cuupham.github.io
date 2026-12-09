@@ -32,7 +32,7 @@ for (const width of [390, 1440]) {
   });
 }
 
-for (const id of [
+const chapterOne = [
   'ho-khau-cua-nguoi-chua-sinh',
   'ga-cuoi-khong-co-trai-dat',
   'bao-tang-nhung-vat-chua-tung-co',
@@ -41,12 +41,18 @@ for (const id of [
   'lang-khong-duoc-goi-ten-nguoi-chet',
   'mua-mua-duoc-dau-gia',
   'trieu-dinh-duoi-mai-cho',
-]) {
-  test(`chapter art for ${id} follows the verified scene and loads the mobile image`, async ({ page }) => {
+];
+const illustrated = [
+  ...chapterOne.map(id => [id, 1]),
+  ['ho-khau-cua-nguoi-chua-sinh', 2],
+  ['ga-cuoi-khong-co-trai-dat', 2],
+];
+for (const [id, chapter] of illustrated) {
+  test(`chapter ${chapter} art for ${id} follows the verified scene and loads the mobile image`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    const { CHUONG } = await importSource(`../data/${id}/tap-1/chuong-1.js`);
+    const { CHUONG } = await importSource(`../data/${id}/tap-1/chuong-${chapter}.js`);
     const art = CHUONG.minhHoa;
-    await page.goto(`/truyen/read.html?story=${id}&tap=tap-1&chuong=chuong-1`);
+    await page.goto(`/truyen/read.html?story=${id}&tap=tap-1&chuong=chuong-${chapter}`);
     const body = page.locator('#chapter-body');
     const image = body.locator('.novel-artwork img');
     await expect(image).toHaveAttribute('alt', art.alt);

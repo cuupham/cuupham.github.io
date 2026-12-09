@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kha chuyển ô người kiểm thứ hai tới chỗ Tín. Trưởng lái ký nhận nhiệm vụ chứng kiến thử tải, không ký cho phương án thành công. Khoảng trống còn lại trên giấy nhỏ hơn, nhưng lần này Kha biết rõ ai sẽ điền nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An thử đếm hành khách ở đầu toa chờ bằng những chiếc vòng giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
