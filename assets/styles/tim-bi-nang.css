@@ -1,16 +1,239 @@
-@media (max-width: 30rem) {
-  .tim-bi-nang-board .tim-bi-nang-status { min-block-size: 3em; }
+/* A central tabletop with one live HUD and the existing game controls. */
+.tim-bi-nang-page { padding-block-start: .25rem; }
+.tim-bi-nang-game[data-game-id] {
+  --game-inline-limit: 42rem;
+  --game-cta-height: var(--touch);
+  --bi-gap: clamp(.3125rem, 1vw, .625rem);
+  --bi-ball-size: max(var(--touch), 3rem);
+  --bi-scale-height: 8.125rem;
+  --bi-beam-top: 2.25rem;
+}
+/* The opening panel explains the objective; keep one category link and the
+   shared jump-to-guide link. Only show the chip when the crumb is absent. */
+.tim-bi-nang-game :is(.game-objective, .game-meta > :not(.game-guide-link)) { display: none; }
+.tim-bi-nang-game .game-meta { margin: 0; }
+.tim-bi-nang-game .game-meta .game-guide-link {
+  justify-content: center;
+  margin: 0;
+  padding-inline: .5rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tim-bi-nang-game .game-breadcrumb { margin-block-end: .25rem; }
+.tim-bi-nang-game[data-game-id] .game-heading { margin: 0; }
+.tim-bi-nang-game .game-heading h1 { font-size: clamp(1.5rem, 3.75vw, 2.5rem); }
+
+.tim-bi-nang-deck,
+.tim-bi-nang-setup,
+.tim-bi-nang-guide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  min-width: 0;
+  gap: var(--bi-gap);
+}
+.tim-bi-nang-guide :is(.game-toolbar, .game-guide, .game-hint) { margin: 0; }
+.tim-bi-nang-guide .game-guide { padding: .5rem .625rem; }
+
+.tim-bi-nang-setup {
+  grid-template: "title links" auto "stats stats" auto / minmax(0, 1fr) auto;
+  align-items: center;
+}
+.tim-bi-nang-setup .game-heading { grid-area: title; }
+.tim-bi-nang-setup .game-meta { grid-area: links; justify-content: end; }
+.tim-bi-nang-setup .tim-bi-nang-hud { grid-area: stats; }
+
+.tim-bi-nang-game .tim-bi-nang-hud {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: .25rem;
+  gap: .25rem;
+}
+.tim-bi-nang-game .tim-bi-nang-hud .stat-chip {
+  min-width: 0;
+  min-height: 0;
+  align-content: center;
+  padding: .25rem .125rem;
+  gap: .125rem;
+  text-align: center;
+}
+.tim-bi-nang-hud .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+.tim-bi-nang-hud output {
+  font-size: clamp(.875rem, 2.4vw, 1.375rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
 }
 
-.tim-bi-nang-hud {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
+.tim-bi-nang-game #play-area {
+  gap: var(--bi-gap);
+  overflow: visible;
+}
+/* Let opening and result determine their own size rather than centering over
+   inert controls far below the first viewport. Keep the original overlay hook. */
+.tim-bi-nang-game .game-overlay {
+  position: static;
+  grid-template-columns: minmax(0, min(100%, 31rem));
+  padding: .375rem;
+  border-radius: var(--panel-radius);
+}
+.tim-bi-nang-game .overlay-panel {
+  min-width: 0;
+  padding: .625rem;
+  gap: .375rem;
+}
+.tim-bi-nang-game .overlay-sub { font-size: .875rem; line-height: 1.4; }
+.tim-bi-nang-game .overlay-panel .game-end-links {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+}
+.tim-bi-nang-game .overlay-panel .game-end-links > a {
+  min-width: 0;
+  padding: .375rem .25rem;
+  text-align: center;
+  white-space: normal;
+}
+
+.tim-bi-nang-board {
+  display: grid;
+  grid-template: "scale" auto "selection" auto "status" auto "history" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--bi-gap);
+  min-width: 0;
+  padding: .375rem;
+}
+.tim-bi-nang-board > * { min-width: 0; }
+.tim-bi-nang-scale-area { grid-area: scale; }
+.tim-bi-nang-scale-status,
+.tim-bi-nang-board .tim-bi-nang-status,
+.tim-bi-nang-history { font-size: .8125rem; line-height: 1.35; }
+
+.tim-bi-nang-scale-status { margin: .25rem 0 0; text-align: center; }
+.tim-bi-nang-selection {
+  grid-area: selection;
+  display: grid;
+  gap: var(--bi-gap);
+  min-width: 0;
+}
+/* The engine copies this prompt into the visible live status when guessing. */
+.tim-bi-nang-answer-hint { display: none; }
+.tim-bi-nang-board .tim-bi-nang-status {
+  grid-area: status;
+  min-block-size: 2.7em;
+  margin: 0;
+  padding: .25rem .375rem;
+  text-align: center;
+}
+.tim-bi-nang-history {
+  grid-area: history;
+  margin: 0;
+  padding: .25rem .375rem .25rem 1.375rem;
+  border-top: 1px solid var(--line);
+}
+
+.tim-bi-nang-board .game-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--bi-gap);
+  margin: 0;
+}
+.tim-bi-nang-board .game-actions .button {
+  width: 100%;
+  justify-content: center;
+  min-width: 0;
+  min-height: var(--touch);
+  padding: .25rem;
+  font-size: .8125rem;
+  text-align: center;
+  touch-action: manipulation;
+}
+.tim-bi-nang-board .game-actions:has(#cancel-answer:not([hidden])) #weigh { display: none; }
+
+.tim-bi-nang-game #play-area[data-phase="ready"] .tim-bi-nang-board { grid-template: "scale" auto / minmax(0, 1fr); }
+.tim-bi-nang-game #play-area[data-phase="ready"] .tim-bi-nang-board :is(.tim-bi-nang-selection, #scale-status, #round-status),
+.tim-bi-nang-game #play-area[data-phase="finished"] .tim-bi-nang-board { display: none; }
+
+@media (max-width: 30rem) {
+  .tim-bi-nang-page { --gutter: .75rem; }
+  .tim-bi-nang-game[data-game-id] { --bi-scale-height: 7.5rem; }
+  .tim-bi-nang-game .game-breadcrumb [aria-current="page"] { display: none; }
+}
+@media (min-width: 60rem) {
+  .tim-bi-nang-game[data-game-id] {
+    --bi-table: 49rem;
+    --bi-rail: clamp(9rem, 14vw, 13rem);
+    --bi-scale-height: 13rem;
+    --bi-beam-top: 3.25rem;
+    --game-inline-limit: calc(var(--bi-table) + 2 * (var(--bi-rail) + var(--bi-gap)));
+  }
+  .tim-bi-nang-deck { grid-template-columns: var(--bi-rail) minmax(0, var(--bi-table)) var(--bi-rail); }
+  .tim-bi-nang-setup { grid-template: "title" auto "links" auto "stats" auto / minmax(0, 1fr); }
+  .tim-bi-nang-setup .game-meta { justify-content: start; }
+  .tim-bi-nang-game .tim-bi-nang-hud { grid-template-columns: minmax(0, 1fr); }
+  .tim-bi-nang-guide .game-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--touch);
+    gap: .25rem;
+  }
+  .tim-bi-nang-guide .game-toolbar-library { grid-column: 1 / -1; margin: 0; }
+  .tim-bi-nang-board {
+    grid-template:
+      "scale selection" auto
+      "status selection" auto
+      "history selection" 1fr / minmax(0, 1.15fr) minmax(0, 1fr);
+    padding: .625rem;
+  }
+  .tim-bi-nang-game #play-area[data-phase="ready"] { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .tim-bi-nang-page { --gutter: .5rem; padding-block-start: .375rem; }
+  .tim-bi-nang-game[data-game-id] {
+    --game-inline-limit: 62rem;
+    --bi-ball-size: var(--touch);
+    --bi-scale-height: 7.5rem;
+    --bi-beam-top: 2rem;
+  }
+  .tim-bi-nang-game .game-breadcrumb { display: none; }
+  .tim-bi-nang-deck {
+    grid-template: "setup play" auto "guide guide" auto / clamp(6rem, 15vw, 8rem) minmax(0, 1fr);
+    gap: .375rem;
+  }
+  .tim-bi-nang-setup {
+    grid-area: setup;
+    grid-template: "title" auto "links" auto "stats" auto / minmax(0, 1fr);
+  }
+  .tim-bi-nang-game .game-meta {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+    gap: .125rem;
+  }
+  .tim-bi-nang-game .game-meta .game-category-link {
+    display: inline-flex;
+    justify-content: center;
+    padding: .25rem;
+  }
+  .tim-bi-nang-game #play-area { grid-area: play; }
+  .tim-bi-nang-guide { grid-area: guide; }
+  .tim-bi-nang-game .game-heading h1 { font-size: 1.125rem; }
+  .tim-bi-nang-game .tim-bi-nang-hud { grid-template-columns: minmax(0, 1fr); }
+  .tim-bi-nang-board {
+    grid-template:
+      "scale selection" auto
+      "status selection" auto
+      "history selection" 1fr / minmax(0, .95fr) minmax(0, 1.25fr);
+  }
+  .tim-bi-nang-game #play-area[data-phase="ready"] { grid-template-columns: minmax(0, .95fr) minmax(0, 1.25fr); }
+  .tim-bi-nang-game #play-area[data-phase="finished"] { grid-template-columns: minmax(0, 1fr); }
+  .tim-bi-nang-history { max-block-size: 3.9rem; overflow: auto; }
 }
 
 .tim-bi-nang-scale {
   --angle: 0deg;
   --metal: #ecd28d;
   position: relative;
-  height: 9rem;
+  height: var(--bi-scale-height);
   border-radius: var(--control-radius);
   background:
     linear-gradient(#ecd28d18 1px, transparent 1px) center / 1rem 1rem,
@@ -23,7 +246,7 @@
 
 .tim-bi-nang-scale::before {
   position: absolute;
-  inset: 2.7rem 40% .75rem;
+  inset: var(--bi-beam-top) 40% .625rem;
   background: var(--metal);
   clip-path: polygon(50% 0, 64% 88%, 100% 88%, 100% 100%, 0 100%, 0 88%, 36% 88%);
   content: "";
@@ -31,7 +254,7 @@
 
 .tim-bi-nang-beam {
   position: absolute;
-  inset: 2.75rem 10% auto;
+  inset: var(--bi-beam-top) 10% auto;
   height: .35rem;
   border-radius: 999px;
   background: var(--metal);
@@ -87,48 +310,38 @@
   .tim-bi-nang-pan { transition: transform .2s ease; }
 }
 
-.tim-bi-nang-scale-status { margin-block: var(--space-1) var(--space-2); }
-.tim-bi-nang-answer-hint { margin-block: 0 var(--space-2); }
-
 .tim-bi-nang-sides {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-1);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--bi-gap);
   min-width: 0;
-  margin: 0 0 var(--space-2);
+  margin: 0;
   padding: 0;
   border: 0;
-}
-
-.tim-bi-nang-sides legend {
-  margin-bottom: var(--space-xs);
-  font-size: var(--font-sm);
-  font-weight: 700;
 }
 
 .tim-bi-nang-sides label {
   display: flex;
   align-items: center;
-  gap: .35rem;
+  justify-content: center;
+  gap: .25rem;
   min-height: var(--touch);
-  padding-inline: .65rem;
+  padding-inline: .25rem;
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
+  font-size: .875rem;
   cursor: pointer;
+  touch-action: manipulation;
 }
-
-.tim-bi-nang-sides input { accent-color: var(--accent); }
+.tim-bi-nang-sides input { margin: 0; accent-color: var(--accent); }
 .tim-bi-nang-sides label:has(:checked) { background: var(--accent-soft); }
+.tim-bi-nang-sides:disabled label { opacity: .6; cursor: default; }
 
 .tim-bi-nang-balls {
   display: grid;
-  grid-template-columns: repeat(3, var(--touch));
-  justify-content: start;
-  gap: var(--space-1);
-}
-
-@media (min-width: 36rem) {
-  .tim-bi-nang-balls { grid-template-columns: repeat(9, var(--touch)); }
+  grid-template-columns: repeat(3, var(--bi-ball-size));
+  justify-content: center;
+  gap: var(--bi-gap);
 }
 
 .tim-bi-nang-ball {
@@ -139,6 +352,8 @@
   font: inherit;
   font-weight: 800;
   aspect-ratio: 1;
+  min-height: var(--touch);
+  padding: 0;
   cursor: pointer;
   touch-action: manipulation;
 }
@@ -167,12 +382,6 @@
 }
 
 .tim-bi-nang-board .button--secondary:enabled:hover { background: var(--accent-soft); }
-
-.tim-bi-nang-history {
-  margin: var(--space-2) 0 0;
-  padding: var(--space-1) 0 0 1.5rem;
-  border-top: 1px solid var(--line);
-}
 
 .tim-bi-nang-cover {
   position: absolute;
