@@ -127,7 +127,11 @@ function keepDeckInView() {
   scroll.scrollBy({ top: bounds.top - top - 8, behavior: 'instant' });
 }
 
-function beginRound() {
+function choiceOwnsFocus() {
+  return spots.includes(document.activeElement);
+}
+
+function beginRound(reveal = choiceOwnsFocus()) {
   hidingSpot = spots[Math.floor(Math.random() * spots.length)];
   const hints = clues[hidingSpot.dataset.spot];
   const hint = hints[Math.floor(Math.random() * hints.length)];
@@ -141,8 +145,8 @@ function beginRound() {
   summary.textContent = '';
   updateHud();
   timeOutput.value = `${ROUND_SECONDS} giây`;
-  // The board may have been scrolled away while the previous verdict was shown.
-  keepDeckInView();
+  // Refit the next clue only when the player is still using the choice controls.
+  if (reveal) keepDeckInView();
   deadline = performance.now() + ROUND_SECONDS * 1000;
   timer = window.setInterval(updateTimer, 100);
 }
@@ -153,11 +157,12 @@ function beginGame() {
   correct = 0;
   start.hidden = true;
   actions.hidden = false;
-  beginRound();
+  beginRound(true);
   spots[0].focus({ preventScroll: true });
 }
 
 function finishGame() {
+  const reveal = choiceOwnsFocus();
   const score = correct * POINTS_PER_CORRECT;
   best = Math.max(score, best ?? 0, readBest() ?? 0);
   try {
@@ -170,8 +175,10 @@ function finishGame() {
   summary.textContent = `Tổng điểm ${score} · Đoán đúng ${correct}/${TOTAL_ROUNDS} vòng.`;
   start.textContent = 'Chơi lại';
   start.hidden = false;
-  keepDeckInView();
-  start.focus({ preventScroll: true });
+  if (reveal) {
+    keepDeckInView();
+    start.focus({ preventScroll: true });
+  }
 }
 
 function resolveRound(selectedSpot) {
