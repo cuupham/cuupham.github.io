@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc trở lại trạm, anh không sửa giờ hẹn cũ. Ở dòng dành cho lần gọi kế tiếp, anh nhờ quầy để người bệnh nói được cả giờ mình có thể rời nhà. Mùi cơm trong túi xe đã lẫn mùi nắng nóng. Anh mang phần của mình vào, ngồi ăn khi còn kịp nghe chuông mà không cần đoán máy sẽ đổ ở phòng nào. Dòng lỡ chuyến vẫn ở đó, không bị xóa để buổi sáng trông gọn hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý gấp tờ hẹn cũ làm dấu trang trong cuốn vở của cháu tại quán nước bên đê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

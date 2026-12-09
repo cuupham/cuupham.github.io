@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên chưa lật trang kế. Cô hỏi Bách sáng mai ai sẽ trực nhận việc. Ông ghi tên mình bên cạnh giờ hẹn. Vệt đỏ trên máy vẫn còn, nhưng lần đầu cô có một người chịu mở cửa đúng giờ để làm nốt phần không thể nhờ máy quyết định."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên sửa nét ranh đã được xác minh trên bản đồ giấy, còn bản đồ trên màn hình vẫn bị khóa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

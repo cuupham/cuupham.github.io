@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ở chỗ Nhạn đã dẹp rổ, nền khô một khoảnh nhỏ. Cô cúi quét số vảy cá đọng ở đó, bỏ trống khoảng nền cho phiên mai, khi sẽ có người đến hỏi thuê lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới mái vừa vá, hai người gánh nhường nhau qua lối trống cạnh băng ghế nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

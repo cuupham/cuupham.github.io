@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu gật, đọc lại cho chị nghe để chắc không sót chữ. Cô từng định chỉ hỏi một chứng nhân rồi về. Bây giờ chiếc ghế phải mang xuống bến có chỗ trong tay cô, bên cạnh tờ giấy về một món nợ chưa được ai nhận thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch008.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu gấp tấm vải theo nếp Đào chỉ rồi trao qua quầy cân sợi cho bà Nhiêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch008-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
