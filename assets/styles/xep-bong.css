@@ -1,5 +1,3 @@
-.xep-bong-game { width: min(100%, 36rem); }
-
 .xep-bong-game,
 .xep-bong-cover {
   --ball-red: #f87c89;
@@ -8,55 +6,118 @@
   --ball-blue: #82baff;
 }
 
-.xep-bong-area { background: var(--arcade); color: var(--cover-letter-color); }
+.xep-bong-page { padding-block-start: .5rem; }
 
-.xep-bong-board {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  justify-content: center;
-  gap: .5rem;
-  padding: var(--space-2);
+.game.xep-bong-game {
+  --game-inline-limit: 76rem;
+  --xb-gap: .375rem;
+  --xb-cols: 3;
+  --xb-ball: 1.375rem;
+  --xb-glyph: .75rem;
+  --game-cta-width: var(--touch);
+  --game-cta-height: var(--touch);
 }
 
-@media (min-width: 34rem) {
-  .xep-bong-board {
-    grid-template-columns: repeat(6, minmax(0, 4.75rem));
-    padding: var(--space-3);
-  }
+.xep-bong-game :is(.game-breadcrumb, .game-meta, .game-objective) { display: none; }
+
+.game .xep-bong-area {
+  grid-template: "name tools" auto "stats stats" auto "board board" auto "side side" auto / minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--xb-gap);
+  overflow: visible;
+}
+
+.game.xep-bong-game .game-heading { grid-area: name; align-self: center; margin: 0; }
+.game.xep-bong-game h1 { font-size: clamp(1.125rem, 4vw, 2rem); line-height: 1.4; }
+
+.xep-bong-area .game-toolbar {
+  grid-area: tools;
+  display: grid;
+  grid-template-columns: minmax(var(--touch), 1fr) var(--touch);
+  gap: var(--xb-gap);
+  margin: 0;
+}
+
+.xep-bong-area .game-toolbar > :is(a, button) { margin: 0; min-height: var(--touch); padding-inline: .375rem; font-size: .75rem; }
+.xep-bong-area[data-phase="won"] .game-toolbar { grid-template-columns: var(--touch); justify-self: end; }
+.xep-bong-area[data-phase="won"] .game-toolbar-library { display: none; }
+
+.xep-bong-area .xep-bong-hud {
+  grid-area: stats;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.xep-bong-hud .stat-chip {
+  grid-column: auto;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  min-height: 0;
+  gap: .0625rem;
+  padding: .25rem .125rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.xep-bong-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.xep-bong-hud .stat-chip > span { font-size: .625rem; line-height: 1.25; letter-spacing: 0; }
+.xep-bong-hud .stat-chip output { color: var(--ink); font-size: 1rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+
+.xep-bong-board {
+  grid-area: board;
+  display: grid;
+  grid-template-columns: repeat(var(--xb-cols), minmax(var(--touch), 1fr));
+  grid-auto-rows: 1fr;
+  gap: var(--xb-gap);
+  min-width: 0;
+  padding: var(--xb-gap);
+  border: 1px solid #526b85;
+  border-radius: var(--control-radius);
+  background: radial-gradient(ellipse at top, #294358, var(--arcade) 80%);
+  color: #eef5ff;
 }
 
 .xep-bong-tube {
   display: grid;
+  grid-template-rows: auto auto;
+  align-content: center;
   justify-items: center;
   gap: .25rem;
-  min-width: 0;
+  width: 100%;
+  min-width: var(--touch);
   min-height: var(--touch);
-  padding: .375rem;
-  border: 2px solid transparent;
+  padding: .3125rem .125rem;
+  border: 1px solid #536d85;
   border-radius: var(--control-radius);
-  background: transparent;
+  background: #192e49;
   color: inherit;
   font-weight: 750;
+  cursor: pointer;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .xep-bong-tube:disabled { cursor: default; }
-.xep-bong-tube:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
-.xep-bong-tube[aria-pressed="true"] { border-color: var(--arcade-head); }
+.xep-bong-tube:focus-visible { outline: 2px solid #ffde90; outline-offset: -4px; }
+.xep-bong-tube[aria-pressed="true"] { border-color: var(--arcade-head); box-shadow: inset 0 0 0 1px var(--arcade-head); background: #243c55; }
 
 @media (hover: hover) {
-  .xep-bong-tube:enabled:hover { background: var(--arcade-grid); }
+  .xep-bong-tube:enabled:hover .xep-bong-stack { border-color: #edf8ff; }
 }
 
 .xep-bong-stack {
-  --ball-size: 1.625rem;
+  --ball-size: var(--xb-ball);
   display: flex;
   flex-direction: column-reverse;
   align-items: center;
-  width: min(100%, 2.75rem);
-  height: calc(var(--ball-size) * 4 + .75rem);
+  width: calc(var(--ball-size) + .875rem);
+  height: calc(var(--ball-size) * 4 + 1rem);
   gap: .125rem;
-  padding: .125rem;
+  padding: .1875rem .125rem;
   border: 2px solid #9fb8d2;
   border-top: 0;
   border-radius: 0 0 1.25rem 1.25rem;
@@ -72,8 +133,8 @@
   border-radius: 50%;
   background: radial-gradient(circle at 30% 20%, #ffffff75, transparent 52%), var(--ball-color);
   color: #142842;
-  font-size: .875rem;
-  line-height: 1;
+  font-size: var(--xb-glyph);
+  line-height: 1.25;
   box-shadow: inset 0 -.125rem .1875rem #0004;
 }
 
@@ -85,7 +146,143 @@
 .xep-bong-tube[aria-pressed="true"] .xep-bong-ball:last-child {
   outline: 2px solid var(--arcade-head);
   outline-offset: 1px;
+  transform: translateY(-.125rem);
 }
+
+.xep-bong-number {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: .25rem;
+  font-size: .75rem;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.xep-bong-count { padding-inline-start: .25rem; border-inline-start: 1px solid #6983a0; color: #bdcee2; font-size: .6875rem; }
+.xep-bong-tube[aria-pressed="true"] .xep-bong-number::before { content: "✓" / ""; color: var(--arcade-head); }
+
+.xep-bong-side { grid-area: side; display: grid; gap: var(--xb-gap); min-width: 0; }
+.xep-bong-panel {
+  position: relative;
+  display: grid;
+  min-height: 6.125rem;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+}
+
+.xep-bong-panel #round-status {
+  display: grid;
+  align-self: stretch;
+  place-content: center;
+  margin: 0;
+  padding: .375rem;
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.xep-bong-area:not([data-phase="playing"]) #round-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.xep-bong-panel .game-overlay {
+  position: static;
+  grid-template-columns: minmax(0, min(100%, 27rem));
+  padding: 0;
+  border-radius: var(--control-radius);
+  background: transparent;
+}
+
+.game.xep-bong-game .xep-bong-panel .overlay-panel {
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  gap: .25rem;
+  width: 100%;
+  padding: .25rem;
+  border: 0;
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.xep-bong-panel .overlay-panel p { grid-column: 1 / -1; line-height: 1.4; }
+.xep-bong-panel #game-status { font-size: .9375rem; }
+.xep-bong-panel #game-summary { font-size: .8125rem; }
+.xep-bong-panel .overlay-panel [data-game-cta] { min-height: var(--touch); padding: .125rem .25rem; }
+.xep-bong-panel #start { grid-column: 1 / -1; width: min(100%, 11rem); }
+.xep-bong-panel #result-replay { width: 100%; font-size: .8125rem; }
+.xep-bong-panel .game-end-record { display: none; }
+.xep-bong-panel .game-end-links:not([hidden]) { display: contents; }
+.xep-bong-panel .game-end-links a { order: 2; width: 100%; min-height: var(--touch); padding: .125rem .25rem; font-size: .6875rem; text-align: center; }
+.xep-bong-panel .game-overlay :is(.button, a):focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+.xep-bong-area .game-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+  gap: var(--xb-gap);
+  margin: 0;
+}
+
+.xep-bong-area[data-phase="won"] .game-actions { grid-template-columns: minmax(var(--touch), 1fr); }
+.xep-bong-area .game-actions[hidden] { display: none; }
+.xep-bong-area .game-actions > .button { min-height: var(--touch); width: 100%; padding: .125rem .25rem; border-radius: var(--control-radius); font-size: .75rem; text-align: center; }
+
+.xep-bong-guide summary { min-height: var(--touch); padding: .5rem; border: 1px solid var(--line); border-radius: var(--control-radius); background: var(--surface); font-size: .75rem; line-height: 1.35; cursor: pointer; }
+.xep-bong-guide summary span { margin-inline-start: .25rem; color: var(--muted); }
+.xep-bong-guide .game-guide { padding: .5rem; margin: .25rem 0 0; }
+.xep-bong-guide .game-guide h2 { display: none; }
+.xep-bong-guide .game-hint { margin: 0; font-size: .8125rem; }
+
+@media (max-width: 40rem) {
+  .xep-bong-page { --gutter: .5rem; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .xep-bong-page { --gutter: .5rem; }
+  .game.xep-bong-game { --xb-gap: .25rem; --xb-cols: 6; --xb-ball: clamp(1.4375rem, 3.5vw, 1.75rem); }
+  .game .xep-bong-area {
+    grid-template: "name stats tools" auto "board board side" auto / minmax(5rem, 1fr) minmax(12rem, 2.25fr) minmax(10rem, 1.65fr);
+  }
+  .game.xep-bong-game h1 { font-size: 1.125rem; }
+  .xep-bong-area .xep-bong-hud { align-self: center; }
+  .xep-bong-hud .stat-chip { padding-block: .125rem; }
+  .xep-bong-area .game-toolbar > :is(a, button) { padding-inline: .125rem; font-size: .6875rem; }
+  .xep-bong-board { min-height: 10.875rem; }
+  .xep-bong-guide summary { padding: .375rem; }
+  .xep-bong-guide summary span { display: block; margin-inline-start: 0; }
+  .xep-bong-panel .game-end-links a { font-size: .625rem; }
+}
+
+@media (min-width: 56rem) and (min-height: 31.01rem) {
+  .xep-bong-page { padding-block-start: 1.25rem; }
+  .game.xep-bong-game { --xb-gap: .625rem; --xb-cols: 6; --xb-ball: clamp(1.875rem, 2.7vw, 2.5rem); --xb-glyph: 1.125rem; }
+  .game .xep-bong-area {
+    grid-template: "name name name" auto "stats board tools" auto "stats board side" 1fr
+      / minmax(10rem, .9fr) minmax(0, 3fr) minmax(10rem, .9fr);
+  }
+  .game.xep-bong-game .game-heading { justify-content: center; }
+  .xep-bong-area .xep-bong-hud { grid-template-columns: minmax(0, 1fr); }
+  .xep-bong-hud .stat-chip { padding-block: .625rem; }
+  .xep-bong-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .xep-bong-hud .stat-chip > span { font-size: .75rem; }
+  .xep-bong-hud .stat-chip output { font-size: 1.25rem; }
+  .xep-bong-tube { padding: .5rem .25rem; }
+  .xep-bong-number { font-size: .875rem; }
+  .xep-bong-count { font-size: .75rem; }
+  .xep-bong-guide summary span { display: block; margin-inline-start: 0; }
+}
+
+.game.xep-bong-game:fullscreen { padding-block: .5rem; }
 
 .xep-bong-cover {
   display: grid;
