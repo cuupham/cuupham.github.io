@@ -46,8 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/game-stage.css?v=427d408d6357">
-  <link rel="stylesheet" href="/assets/styles/chup-anh.css?v=cbe754c89dd5">
-  <script type="module" src="/src/pages/chup-anh.js"></script>
+  <link rel="stylesheet" href="/assets/styles/chup-anh.css?v=9bf95e97060b">
+  <script type="module" src="/src/pages/chup-anh.js?v=678bbe09d28e"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -62,7 +62,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page chup-anh-page" data-reveal>
     <section class="game chup-anh-game" aria-labelledby="game-title" data-game-id="chup-anh" data-game-shell="center" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -94,16 +94,17 @@
         <div data-stage-slot="play">
           <div class="play-area chup-anh-area" id="play-area" data-phase="ready">
             <div class="chup-anh-viewfinder" aria-hidden="true">
+              <span class="chup-anh-frame" aria-hidden="true"></span>
               <span class="chup-anh-reticle"></span>
               <img class="chup-anh-animal" id="animal" src="/assets/images/games/game-objects/rabbit.svg" alt="" width="64" height="64" draggable="false">
             </div>
-            <div class="game-overlay" data-game-overlay data-start="start" data-replay="start">
+            <div class="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
               <div class="overlay-panel">
-                <div role="status" aria-atomic="true">
-                  <p id="game-status">Sẵn sàng chụp ảnh?</p>
-                  <p class="overlay-sub" id="game-summary">Canh khoảnh khắc chú thỏ chạy qua trong 10 lượt.</p>
+                <div>
+                  <p id="game-intro">Sẵn sàng chụp ảnh?</p>
+                  <p class="overlay-sub" id="game-summary">Canh lúc chú thỏ chạy qua tâm ngắm.</p>
                 </div>
-                <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+                <button class="button" id="start" type="button" aria-describedby="game-intro game-summary" data-game-cta>Bắt đầu</button>
                 <p class="game-end-record" hidden></p>
                 <div class="game-end-links" hidden>
                   <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
@@ -113,18 +114,19 @@
             </div>
           </div>
           <div class="game-actions" id="game-actions" hidden>
-            <button class="button chup-anh-shutter" id="capture" type="button" aria-describedby="game-hint" aria-keyshortcuts="Space Enter">Chụp</button>
+            <button class="button chup-anh-shutter" id="capture" type="button" aria-describedby="game-hint" aria-keyshortcuts="Space Enter"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Chụp</button>
           </div>
+          <p id="game-status" data-verdict="ready" role="status" aria-atomic="true">10 lượt · Mỗi lượt chụp một lần</p>
         </div>
         <div data-stage-slot="guide">
           <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
             <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-            <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+            <button type="button" data-game-restart="start" data-restart-requires-overlay hidden>Chơi lại</button>
             <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
           <p class="game-hint" id="game-hint">
-            <span class="game-control-line"><strong>Canh chú thỏ:</strong> Chụp lúc thỏ qua tâm khung ngắm. Mỗi lượt chỉ chụp một lần, tối đa 10 điểm.</span>
-            <span class="game-control-line"><strong>Chụp:</strong> Bấm Chụp, Space hoặc Enter.</span>
+            <span class="game-control-line"><strong>Sát tâm:</strong> Tối đa 10 điểm.</span>
+            <span class="game-control-line"><strong>Phím chụp:</strong> Space / Enter.</span>
           </p>
         </div>
       </div>

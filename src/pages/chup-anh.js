@@ -12,9 +12,13 @@ const FEEDBACK_DURATION = 650;
 
 const playArea = document.querySelector('#play-area');
 const animal = document.querySelector('#animal');
+const game = playArea.closest('.chup-anh-game');
+const overlay = playArea.querySelector('[data-game-overlay]');
+const intro = document.querySelector('#game-intro');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const start = document.querySelector('#start');
+const restart = game.querySelector('[data-game-restart]');
 const actions = document.querySelector('#game-actions');
 const capture = document.querySelector('#capture');
 const scoreOutput = document.querySelector('#score');
@@ -79,14 +83,19 @@ function finishGame() {
     localStorage.setItem(STORAGE_KEY, String(best));
   } catch {}
 
+  const active = document.activeElement;
+  const returnFocus = active === capture || active === restart || playArea.contains(active);
   updateHud();
   playArea.dataset.phase = 'finished';
   actions.hidden = true;
-  status.textContent = 'Kết thúc ván chơi';
-  summary.textContent = `Tổng điểm ${score}/100 · Lượt trúng ${hits}/${TOTAL_ROUNDS} · Kỷ lục ${best} điểm`;
+  restart.hidden = true;
+  intro.textContent = 'Kết thúc ván chơi';
+  summary.textContent = `Tổng điểm ${score}/${TOTAL_ROUNDS * MAX_POINTS} · Lượt trúng ${hits}/${TOTAL_ROUNDS}`;
   start.textContent = 'Chơi lại';
   start.hidden = false;
-  start.focus({ preventScroll: true });
+  overlay.dataset.gameState = 'result';
+  overlay.hidden = false;
+  if (returnFocus) start.focus({ preventScroll: true });
 }
 
 function takeShot() {
@@ -107,9 +116,11 @@ function resolveShot(points, photographed) {
     score += points;
     hits++;
     updateHud();
+    status.dataset.verdict = 'hit';
     status.textContent = `Chụp trúng! +${points} điểm`;
     beep(560, 900, .17, .045);
   } else {
+    status.dataset.verdict = photographed ? 'miss' : 'passed';
     status.textContent = photographed ? 'Chụp trượt!' : 'Chú thỏ đã chạy qua!';
     beep(260, 135, .2, photographed ? .045 : 0);
   }
@@ -148,6 +159,7 @@ function beginRound() {
   shotTaken = false;
   delete playArea.dataset.shot;
   updateHud();
+  status.dataset.verdict = 'aim';
   status.textContent = 'Canh tâm rồi chụp!';
   capture.removeAttribute('aria-disabled');
   animal.dataset.direction = leftToRight ? 'right' : 'left';
@@ -156,29 +168,32 @@ function beginRound() {
 }
 
 function beginGame() {
+  if (playArea.dataset.phase === 'playing') return;
+  const moveFocus = document.activeElement === document.body || game.contains(document.activeElement);
   unlockAudio();
   round = 1;
   score = 0;
   hits = 0;
   playArea.dataset.phase = 'playing';
   summary.textContent = '';
+  overlay.hidden = true;
+  overlay.dataset.gameState = 'running';
   start.hidden = true;
   actions.hidden = false;
+  restart.hidden = false;
   beginRound();
-  capture.focus({ preventScroll: true });
+  if (moveFocus) capture.focus({ preventScroll: true });
 }
 
 start.addEventListener('click', beginGame);
 capture.addEventListener('click', takeShot);
 
-document.addEventListener('keydown', event => {
+game.addEventListener('keydown', event => {
   if ((event.key !== ' ' && event.key !== 'Enter') || event.altKey ||
       event.ctrlKey || event.metaKey || event.defaultPrevented) return;
 
   if (event.target === start && event.repeat) event.preventDefault();
-  if (playArea.dataset.phase !== 'playing') return;
-  if (event.target !== capture &&
-      event.target.closest('button, a, input, select, textarea, [contenteditable]')) return;
+  if (event.target !== capture) return;
 
   event.preventDefault();
   if (!event.repeat) takeShot();
