@@ -1,4 +1,4 @@
-import { SnakeRound, POINTS_PER_FOOD, ROUND_RESULT } from './snake-round.js';
+import { SnakeRound, POINTS_PER_FOOD, ROUND_RESULT } from './snake-round.js?v=b7856236beb4';
 import { SnakeSounds } from './sound.js';
 import { bestKey } from '../shared/game-common.js';
 
@@ -86,6 +86,9 @@ export class SnakeGame {
     this.bestScore = root.querySelector('#best-score');
     this.soundToggle = root.querySelector('#sound-toggle');
     this.directionPad = root.querySelector('.direction-pad');
+    this.directionButtons = [...this.directionPad.querySelectorAll('[data-direction]')];
+    this.opening = root.querySelector('#snake-opening');
+    this.openingLabel = root.querySelector('#snake-opening-label');
     this.#reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
     this.#decor = this.#makeDecor();
     this.#best = this.#readBest();
@@ -120,7 +123,7 @@ export class SnakeGame {
         if (this.#sounds.enabled) this.#sounds.click();
       });
     }
-    inputs.forEach(input => input.connect(direction => this.#turn(direction)));
+    inputs.forEach(input => input.connect((direction, repeat) => this.#turn(direction, repeat)));
 
     this.#lastTime = performance.now();
     const loop = now => {
@@ -143,7 +146,7 @@ export class SnakeGame {
 
   #start() {
     if (this.#state === 'playing' || this.#state === 'countdown') return;
-    this.#round = new SnakeRound();
+    this.#round = new SnakeRound({ countdown: true });
     this.#prevSnake = cloneSnake(this.#round.snake);
     this.#particles = [];
     this.#floaters = [];
@@ -159,12 +162,16 @@ export class SnakeGame {
     this.overlay.hidden = false;
     this.directionPad.disabled = false;
     if (this.pauseButton) this.pauseButton.disabled = false;
-    this.root.focus();
+    this.#syncOpening();
+    this.root.focus({ preventScroll: true });
   }
 
   #pause() {
     if (this.#pausedAt !== null || (this.#state !== 'playing' && this.#state !== 'countdown')) return;
     this.#pausedAt = performance.now();
+    if (document.hidden && this.#ownsDisabledControl(document.activeElement)) {
+      this.root.focus({ preventScroll: true });
+    }
     this.overlay.dataset.gameState = 'interstitial';
     this.status.classList.remove('is-countdown');
     this.status.textContent = 'Đã tạm dừng';
@@ -174,6 +181,7 @@ export class SnakeGame {
     if (!document.hidden) this.startButton.focus({ preventScroll: true });
     this.directionPad.disabled = true;
     if (this.pauseButton) this.pauseButton.disabled = true;
+    this.#syncOpening();
   }
 
   #resume() {
@@ -192,17 +200,44 @@ export class SnakeGame {
     this.root.focus({ preventScroll: true });
     this.directionPad.disabled = false;
     if (this.pauseButton) this.pauseButton.disabled = false;
+    this.#syncOpening();
   }
 
-  #turn(direction) {
+  #syncOpening() {
+    const direction = this.#pausedAt === null ? this.#round.openingDirection : null;
+    const selected = this.directionButtons.find(button => button.dataset.direction === direction);
+    this.opening.hidden = !selected;
+    if (selected) this.openingLabel.textContent = selected.getAttribute('aria-label');
+    this.directionButtons.forEach(button => {
+      if (selected) button.setAttribute('aria-pressed', String(selected === button));
+      else button.removeAttribute('aria-pressed');
+    });
+  }
+
+  #turn(direction, repeat = false) {
     if (this.#pausedAt !== null || (this.#state !== 'playing' && this.#state !== 'countdown')) return false;
     this.#sounds.unlock();
-    this.#round.turn(direction);
+    if (this.#state === 'countdown') {
+      if (repeat) return true; // A held older key must not overwrite a newer planned turn.
+      const before = this.#round.openingDirection;
+      this.#round.planOpening(direction);
+      if (this.#round.openingDirection !== before) this.#syncOpening();
+    } else {
+      this.#round.turn(direction);
+    }
+    // Even a rejected reversal should not scroll the focused play surface.
     return true;
+  }
+
+  #ownsDisabledControl(active) {
+    return active === this.pauseButton || this.directionPad.contains(active);
   }
 
   #finishRound(result, now) {
     this.#state = 'dying';
+    // Keep focus in the game only if its focused control is about to become
+    // unavailable. This also lets the player leave during the loss animation.
+    if (this.#ownsDisabledControl(document.activeElement)) this.root.focus({ preventScroll: true });
     this.directionPad.disabled = true;
     if (this.pauseButton) this.pauseButton.disabled = true;
     this.#endAt = now + DYING_MS;
@@ -235,7 +270,7 @@ export class SnakeGame {
     this.status.textContent = this.#endMessage;
     this.startButton.hidden = false;
     this.startButton.textContent = 'Chơi lại';
-    this.startButton.focus();
+    if (document.activeElement === this.root) this.startButton.focus({ preventScroll: true });
   }
 
   #eatEffects(now) {
@@ -279,6 +314,8 @@ export class SnakeGame {
       }
       if (remaining <= 0) {
         this.#state = 'playing';
+        this.#round.finishCountdown();
+        this.#syncOpening();
         this.status.classList.remove('is-countdown');
         this.status.textContent = '';
         this.overlay.hidden = true;

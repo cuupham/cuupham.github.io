@@ -150,9 +150,28 @@
 .snake-game [data-direction] {
   min-inline-size: var(--touch);
   min-block-size: var(--touch);
+  position: relative;
   padding: 0;
   font-size: 1.25rem;
   touch-action: manipulation;
+}
+
+.snake-game .direction-pad [aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.snake-game .direction-pad [aria-pressed="true"]::after {
+  position: absolute;
+  inset-block-start: .125rem;
+  inset-inline-end: .25rem;
+  color: var(--ink);
+  font: 800 .6875rem/1 system-ui, sans-serif;
+  content: "✓" / "";
+}
+
+@media (forced-colors: active) {
+  .snake-game .direction-pad [aria-pressed="true"] { border-color: Highlight; }
 }
 
 .snake-game .direction-pad [data-direction="up"] { grid-area: 1 / 2; }
@@ -268,3 +287,11 @@
   .snake-game .game-overlay p:not(.is-countdown) { font-size: .9375rem; }
   .snake-game .game-end-links > a { padding-inline: .375rem; }
 }
+
+/* Keep the help lower in the countdown panel from competing with the numeral. */
+.snake-game .game-overlay .snake-opening p {
+  font-size: .875rem;
+  line-height: 1.35;
+  font-weight: 650;
+}
+.snake-game .game-overlay .snake-opening p + p { margin-block-start: .1875rem; font-size: .75rem; }

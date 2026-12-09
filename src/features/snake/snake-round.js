@@ -8,6 +8,8 @@ export const ROUND_RESULT = {
   PLAYING: 'playing',
 };
 
+const INITIAL_DIRECTION = 'right';
+
 const DIRECTIONS = {
   up: { x: 0, y: -1 },
   down: { x: 0, y: 1 },
@@ -19,7 +21,17 @@ function sameCell(first, second) {
   return first.x === second.x && first.y === second.y;
 }
 
+function vectorFor(name) {
+  return Object.hasOwn(DIRECTIONS, name) ? DIRECTIONS[name] : null;
+}
+
+function alignment(first, second) {
+  return first.x * second.x + first.y * second.y;
+}
+
 export class SnakeRound {
+  #openingDirection;
+
   static size = 20;
 
   // Tốc độ tăng dần theo điểm: bắt đầu 135ms/ô, nhanh dần tới 70ms/ô.
@@ -35,23 +47,43 @@ export class SnakeRound {
     );
   }
 
-  constructor() {
+  constructor({ countdown = false } = {}) {
     const center = Math.floor(SnakeRound.size / 2);
     this.snake = Array.from({ length: SnakeRound.INITIAL_LENGTH }, (_, index) => ({ x: center - index, y: center }));
-    this.direction = DIRECTIONS.right;
+    this.direction = DIRECTIONS[INITIAL_DIRECTION];
+    this.#openingDirection = countdown ? INITIAL_DIRECTION : null;
     this.nextDirection = null;
     this.points = 0;
     this.food = this.#placeFood();
   }
 
+  get openingDirection() {
+    return this.#openingDirection;
+  }
+
+  planOpening(name) {
+    const next = vectorFor(name);
+    // The snake stays still during the countdown. Judge every replacement
+    // against the original heading, never against a tentative choice.
+    if (this.#openingDirection === null || !next || alignment(this.direction, next) < 0) return;
+    this.#openingDirection = name;
+  }
+
+  finishCountdown() {
+    if (this.#openingDirection === null) return;
+    const planned = this.#openingDirection;
+    this.#openingDirection = null;
+    this.turn(planned);
+  }
+
   turn(name) {
-    if (this.nextDirection) return;
-    const next = DIRECTIONS[name];
-    if (!next) return;
-    if (this.direction.x * next.x + this.direction.y * next.y === 0) this.nextDirection = next;
+    if (this.#openingDirection !== null || this.nextDirection) return;
+    const next = vectorFor(name);
+    if (next && alignment(this.direction, next) === 0) this.nextDirection = next;
   }
 
   step() {
+    this.finishCountdown();
     this.direction = this.nextDirection ?? this.direction;
     this.nextDirection = null;
     const [currentHead] = this.snake;
