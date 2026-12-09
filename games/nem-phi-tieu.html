@@ -45,8 +45,9 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/nem-phi-tieu.css">
-  <script type="module" src="/src/pages/nem-phi-tieu.js"></script>
+  <link rel="stylesheet" href="/assets/styles/game-stage.css?v=427d408d6357">
+  <link rel="stylesheet" href="/assets/styles/nem-phi-tieu.css?v=db4a0ba37c80">
+  <script type="module" src="/src/pages/nem-phi-tieu.js?v=80c81fad7cd1"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,8 +62,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="nem-phi-tieu" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
+  <main class="shell game-page nem-phi-tieu-page" data-reveal>
+    <section class="game nem-phi-tieu-game" data-game-shell="center" aria-labelledby="game-title" tabindex="-1" data-game-id="nem-phi-tieu" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,52 +72,61 @@
           <li aria-current="page">Ném phi tiêu</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Ném phi tiêu</h1>
-      </div>
-      <div class="game-meta">
-        <span>Phản xạ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div role="group" class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip"><span>Lượt còn lại</span><output id="throws-left">10</output></p>
-        <p class="stat-chip"><span>Trúng tâm</span><output id="bullseyes">0</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best-score">0</output></p>
-      </div>
-      <div class="play-area nem-phi-tieu-arena">
-        <div class="nem-phi-tieu-controls" id="controls" inert>
-          <canvas id="dartboard" aria-hidden="true"></canvas>
-          <ul class="nem-phi-tieu-rings" aria-label="Điểm các vòng từ tâm ra ngoài">
-            <li>Tâm 100</li><li>50</li><li>25</li><li>10</li>
-          </ul>
-          <button class="button" id="throw" type="button" aria-keyshortcuts="Space" aria-describedby="game-hint">Ném</button>
-          <p id="round-result" class="nem-phi-tieu-result" role="status">Điểm lượt vừa ném: —</p>
-        </div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng ném phi tiêu?</p>
-            <p class="overlay-sub" id="game-summary">10 lượt ném, bia nhanh dần sau mỗi lượt.</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
-            </div>
+      <div class="game-stage">
+        <div data-stage-slot="identity">
+          <div class="game-heading">
+            <h1 id="game-title">Ném phi tiêu</h1>
+          </div>
+          <div class="game-meta">
+            <span>Phản xạ</span>
+            <span data-game-record></span>
+            <span data-game-played hidden>Đã chơi</span>
           </div>
         </div>
+        <div role="group" class="hud game-stage-stats" data-stage-slot="primary" aria-label="Điểm và lượt ném">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Lượt còn</span><output id="throws-left" aria-live="off">10</output></p>
+        </div>
+        <div role="group" class="hud game-stage-stats" data-stage-slot="secondary" aria-label="Trúng tâm và kỷ lục">
+          <p class="stat-chip"><span>Trúng tâm</span><output id="bullseyes" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best-score" aria-live="off">0</output></p>
+        </div>
+        <div class="nem-phi-tieu-deck" data-stage-slot="play">
+          <div class="play-area nem-phi-tieu-arena" id="play-area">
+            <span class="nem-phi-tieu-reference" aria-hidden="true"></span>
+            <canvas id="dartboard" aria-hidden="true"></canvas>
+            <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
+              <div class="overlay-panel">
+                <p id="game-status" role="status">Sẵn sàng ném phi tiêu?</p>
+                <p class="overlay-sub" id="game-summary">10 lượt ném, bia nhanh dần sau mỗi lượt.</p>
+                <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="nem-phi-tieu-controls" id="controls" hidden>
+            <button class="button" id="throw" type="button" aria-keyshortcuts="Space" aria-describedby="game-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 11 7-7m-2 2 1-3 2 2zm-7 7-7 7m0-4v4h4"></path><circle cx="12" cy="12" r="5"></circle></svg>Ném
+            </button>
+          </div>
+          <ul class="nem-phi-tieu-rings" id="ring-legend" aria-label="Điểm các vòng từ tâm ra ngoài"></ul>
+          <p id="round-result" class="nem-phi-tieu-result" data-outcome="ready" role="status" aria-atomic="true">10 lượt · Không giới hạn thời gian</p>
+        </div>
+        <div data-stage-slot="guide">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" data-game-restart="start" data-restart-requires-overlay hidden>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="game-hint nem-phi-tieu-hint" id="game-hint">
+            <span class="game-control-line"><strong>Ngắm:</strong> Canh bia qua dấu +.</span>
+            <span class="game-control-line"><strong>Ném:</strong> Chạm sân hoặc Space.</span>
+          </p>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint nem-phi-tieu-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm Ném hoặc nhấn phím cách (Space).</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào sân chơi để ném.</span>
-        <span class="game-hint-detail">Canh lúc bia đi qua tâm ngắm giữa màn hình.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

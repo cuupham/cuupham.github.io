@@ -4,76 +4,6 @@
   color: #f4f8fe;
 }
 
-.nem-phi-tieu-controls {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
-  gap: var(--space-1);
-  padding: var(--space-2);
-}
-
-.nem-phi-tieu-controls canvas {
-  display: block;
-  width: 100%;
-  height: clamp(8.75rem, 45vw, 13rem);
-  border-radius: var(--control-radius);
-  background: #15273a;
-  cursor: crosshair;
-  touch-action: manipulation;
-}
-
-.nem-phi-tieu-rings {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: .25rem 1rem;
-  margin: 0;
-  padding: .25rem 0;
-  list-style: none;
-  font-size: var(--font-sm);
-}
-
-.nem-phi-tieu-rings li {
-  display: inline-flex;
-  align-items: center;
-  gap: .375rem;
-}
-
-.nem-phi-tieu-rings li::before {
-  width: .65em;
-  height: .65em;
-  border-radius: 50%;
-  background: #ffd166;
-  content: "";
-}
-
-.nem-phi-tieu-rings li:nth-child(2)::before { background: #ed777f; }
-.nem-phi-tieu-rings li:nth-child(3)::before { background: #f2eee2; }
-.nem-phi-tieu-rings li:nth-child(4)::before { background: #5cb8b0; }
-
-.nem-phi-tieu-controls .button {
-  width: min(100%, 13rem);
-  background: var(--overlay-btn-bg);
-  color: var(--overlay-btn-ink);
-  touch-action: manipulation;
-}
-
-.nem-phi-tieu-controls .button:hover { background: var(--overlay-btn-bg-hover); }
-
-.nem-phi-tieu-controls .button[aria-disabled="true"] {
-  background: var(--overlay-btn-bg);
-  opacity: .65;
-  cursor: default;
-}
-
-.nem-phi-tieu-result {
-  margin: 0;
-  min-height: 1.5em;
-  text-align: center;
-  font-size: var(--font-sm);
-  font-weight: 700;
-}
-
 .nem-phi-tieu-cover {
   position: absolute;
   inset: 0;
@@ -110,3 +40,186 @@
   transform: rotate(-32deg);
   transform-origin: left center;
 }
+
+.nem-phi-tieu-page { padding-block-start: .625rem; }
+
+.game.nem-phi-tieu-game {
+  --game-stage-compact: 48rem;
+  --game-stage-center: 49rem;
+  --dart-canvas-height: clamp(10.75rem, 48vw, 19rem);
+}
+
+.nem-phi-tieu-game .game-meta,
+.nem-phi-tieu-game .game-objective { display: none; }
+.nem-phi-tieu-game .game-breadcrumb { margin-block-end: .375rem; }
+.nem-phi-tieu-game .game-toolbar > [hidden] { display: none; }
+
+.nem-phi-tieu-deck {
+  display: grid;
+  grid-template:
+    "arena arena" auto
+    "throw throw" auto
+    "rings verdict" auto / minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: .375rem;
+}
+.nem-phi-tieu-deck:has(#controls[hidden]) {
+  grid-template:
+    "arena arena" auto
+    "rings verdict" auto / minmax(0, 1fr) minmax(0, 1.15fr);
+}
+
+.nem-phi-tieu-arena { grid-area: arena; }
+.nem-phi-tieu-reference {
+  /* Old shell gutter, game cap and arena padding, before projecting to a
+     larger display. This measurement never occupies layout or intercepts input. */
+  --legacy-gutter: clamp(var(--space-2), 4vw, var(--space-4));
+  --legacy-game: clamp(34rem, calc(100svh - 13rem), 40rem);
+  position: absolute;
+  width: max(1px, calc(min(var(--dart-viewport-width, 100vw) - 2 * var(--legacy-gutter), var(--shell), var(--legacy-game)) - 2 * var(--space-2)));
+  height: clamp(8.75rem, 45vw, 13rem);
+  visibility: hidden;
+  pointer-events: none;
+}
+.nem-phi-tieu-arena canvas {
+  display: block;
+  width: 100%;
+  height: var(--dart-canvas-height);
+  background: radial-gradient(ellipse at top, #203b53, #15273a 75%);
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.nem-phi-tieu-arena .game-overlay { padding: .375rem; }
+.nem-phi-tieu-arena .overlay-panel { gap: .375rem; padding: .5rem; }
+.nem-phi-tieu-arena #game-status { font-size: 1.0625rem; line-height: 1.3; }
+.nem-phi-tieu-arena #game-summary { font-size: .8125rem; line-height: 1.35; }
+.nem-phi-tieu-arena .game-end-record { font-size: .75rem; line-height: 1.3; }
+.nem-phi-tieu-arena [data-game-end] .overlay-panel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.nem-phi-tieu-arena [data-game-end] .overlay-panel p { grid-column: 1 / -1; }
+.nem-phi-tieu-arena .game-end-links:not([hidden]) { display: contents; }
+.nem-phi-tieu-arena .game-end-links > a,
+.game.nem-phi-tieu-game [data-game-end] #start {
+  width: 100%;
+  min-width: var(--touch);
+  min-height: var(--touch);
+  padding: .1875rem .25rem;
+  font-size: .875rem;
+}
+.nem-phi-tieu-arena .game-end-links > a { order: 2; }
+
+.nem-phi-tieu-controls { grid-area: throw; }
+.nem-phi-tieu-controls .button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  width: 100%;
+  min-height: var(--touch);
+  padding-block: .375rem;
+  border-radius: var(--control-radius);
+  background: var(--overlay-btn-bg);
+  color: var(--overlay-btn-ink);
+  touch-action: manipulation;
+}
+.nem-phi-tieu-controls .button:hover { background: var(--overlay-btn-bg-hover); }
+.nem-phi-tieu-controls .button[aria-disabled="true"] { cursor: default; filter: saturate(.32); }
+
+.nem-phi-tieu-rings,
+.nem-phi-tieu-result {
+  display: grid;
+  min-height: 2.5rem;
+  margin: 0;
+  padding: .25rem .375rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .8125rem;
+  line-height: 1.25;
+}
+.nem-phi-tieu-rings {
+  grid-area: rings;
+  grid-template-columns: repeat(4, auto);
+  align-items: center;
+  justify-content: space-evenly;
+  gap: .1875rem;
+  list-style: none;
+}
+.nem-phi-tieu-rings li {
+  display: inline-flex;
+  align-items: center;
+  gap: .1875rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.nem-phi-tieu-rings li::before {
+  width: .6em;
+  height: .6em;
+  border: 1px solid #354c63;
+  border-radius: 50%;
+  background: var(--ring-paint);
+  content: "";
+}
+.nem-phi-tieu-result {
+  grid-area: verdict;
+  place-items: center;
+  font-weight: 700;
+  text-align: center;
+}
+.nem-phi-tieu-result[data-outcome="bullseye"] { border-color: var(--ink); background: var(--paper); }
+
+.nem-phi-tieu-game .game-guide { padding: .5rem .625rem; }
+.nem-phi-tieu-game .game-guide h2 { font-size: .875rem; }
+.nem-phi-tieu-game .game-hint { font-size: .8125rem; line-height: 1.35; }
+
+@media (max-width: 40rem) {
+  .nem-phi-tieu-page { --gutter: .5rem; }
+  .nem-phi-tieu-game .game-breadcrumb { display: none; }
+  .nem-phi-tieu-game .game-stage-stats .stat-chip > span { font-size: .6875rem; }
+}
+@media (max-width: 29.99rem) {
+  .nem-phi-tieu-deck { grid-template: "arena" auto "throw" auto "verdict" auto "rings" auto / minmax(0, 1fr); }
+  .nem-phi-tieu-deck:has(#controls[hidden]) { grid-template: "arena" auto "verdict" auto "rings" auto / minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .nem-phi-tieu-page { --gutter: .5rem; padding-block-start: .5rem; }
+  .game.nem-phi-tieu-game { --game-stage-compact: 53rem; --dart-canvas-height: clamp(10.5rem, calc(100svh - 11rem), 15rem); }
+  .nem-phi-tieu-game .game-breadcrumb { display: none; }
+  .nem-phi-tieu-game .game-stage {
+    grid-template:
+      "play identity" auto
+      "play primary" auto
+      "play secondary" auto
+      "play guide" 1fr / minmax(0, 1fr) clamp(11.5rem, 28vw, 13rem);
+    gap: .25rem .4375rem;
+  }
+  .nem-phi-tieu-game h1 { font-size: 1.25rem; line-height: 1.2; }
+  .nem-phi-tieu-game .game-stage-stats.hud { padding: .1875rem; }
+  .nem-phi-tieu-game .game-stage-stats .stat-chip { padding: .0625rem .125rem; gap: 0; }
+  .nem-phi-tieu-game .game-stage-stats .stat-chip output { font-size: 1rem; }
+  .nem-phi-tieu-game .game-toolbar { display: grid; grid-template-columns: 1fr 1fr var(--touch); gap: .1875rem; }
+  .nem-phi-tieu-game .game-toolbar:has(> [data-game-restart][hidden]) { grid-template-columns: 1fr var(--touch); }
+  .nem-phi-tieu-game .game-toolbar > :is(a, button) {
+    width: 100%;
+    padding-inline: .1875rem;
+    font-size: .6875rem;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+  }
+  .nem-phi-tieu-game .game-guide { padding: .375rem; }
+  .nem-phi-tieu-game .game-guide h2 { margin-block-end: .125rem; font-size: .75rem; }
+  .nem-phi-tieu-game .game-hint { font-size: .75rem; }
+}
+
+@media (min-width: 74rem) and (min-height: 31.01rem) {
+  .nem-phi-tieu-page { padding-block-start: 1.25rem; }
+  .game.nem-phi-tieu-game { --dart-canvas-height: clamp(20rem, 39svh, 24rem); }
+  .nem-phi-tieu-game .game-meta { display: flex; }
+  .nem-phi-tieu-game .game-objective { display: block; }
+  .nem-phi-tieu-controls .button { min-height: 3rem; }
+  .nem-phi-tieu-rings, .nem-phi-tieu-result { min-height: 2.75rem; font-size: .875rem; }
+}
+
+.game.nem-phi-tieu-game:fullscreen { padding-block: .5rem; }
