@@ -24,18 +24,25 @@
   height: 7rem;
   overflow: hidden;
   border-bottom: 2px solid var(--arcade-grid);
+  border-radius: .375rem .375rem 0 0;
+  background:
+    linear-gradient(to bottom, transparent 0 78%, #b37854 79% 83%, #92553d 84% 100%),
+    linear-gradient(163deg, color-mix(in srgb, #61ccb8 33%, var(--arcade)) 0 25%, transparent 26%) left top / 48% 100% no-repeat,
+    linear-gradient(197deg, color-mix(in srgb, #ef9b70 35%, var(--arcade)) 0 25%, transparent 26%) right top / 48% 100% no-repeat,
+    linear-gradient(to bottom, color-mix(in srgb, #8ea3cf 22%, var(--arcade)), var(--arcade));
 }
 
 .keo-co-court::before {
   position: absolute;
   inset: .5rem auto 0 50%;
   border-inline-start: 2px dashed var(--arcade-head);
-  opacity: .65;
+  opacity: .8;
   content: "";
 }
 
 /* The rope, ribbon and both teams share one physical translation. */
 .keo-co-rig {
+  --keo-co-chibi: 1;
   position: absolute;
   inset: 0;
   translate: var(--rope-shift, 0%) 0;
@@ -58,7 +65,7 @@
   position: relative;
   width: clamp(1.5rem, 6vw, 2.5rem);
   height: var(--keo-co-person-height);
-  /* Skew about the grip: palms stay on the rope and feet stay planted. */
+  /* Legacy silhouettes pivot at the rope when artwork is unavailable. */
   transform-origin: 100% calc(var(--keo-co-grip) * 100%);
   transform: skewX(7deg);
 }
@@ -89,6 +96,8 @@
   width: 150%;
   height: var(--keo-co-rope-thickness);
   background: repeating-linear-gradient(120deg, #a66f3c 0 3px, var(--keo-co-rope-color) 3px 8px);
+  border-radius: .25rem;
+  box-shadow: inset 0 1px 1px #fff3, inset 0 -1px 1px #432925ba;
 }
 
 .keo-co-rope::after {
@@ -100,6 +109,30 @@
   transform: translateX(-50%);
   content: "";
 }
+
+/* Inked, fixed-anchor portraits. The HTML images stay hidden unless all eight
+   SVGs decode and the page script opts in; the silhouettes are the fallback. */
+@property --keo-co-brace {
+  syntax: "<integer>";
+  inherits: true;
+  initial-value: 0;
+}
+
+.keo-co-rig[data-tug-art] .keo-co-team i { transform: none; }
+.keo-co-rig[data-tug-art] .keo-co-team i::before,
+.keo-co-rig[data-tug-art] .keo-co-team i::after { content: none; }
+
+.keo-co-rig[data-tug-art] .keo-co-portrait {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.keo-co-portrait[data-tug-pose="ready"] { opacity: calc(1 - var(--keo-co-brace, 0)); }
+.keo-co-portrait[data-tug-pose="brace"] { opacity: var(--keo-co-brace, 0); }
 
 .keo-co-area .game-overlay {
   position: static;
