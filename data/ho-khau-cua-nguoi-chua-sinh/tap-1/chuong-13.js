@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi ra về, Miên cúi xuống nhặt miếng kê lăn gần giường. Đầu ngón tay vẫn tê, cô cầm trượt một lần. Vân đưa kẹp gắp chỉ cho cô dùng, không hỏi tại sao. Họ đưa chân bàn về chỗ cũ bằng hai dụng cụ tầm thường, rồi mới mở đường cho chiếc ghế qua bếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đánh dấu hai đầu vệt bánh xe dưới bàn may; Miên đo khoảng cách mà không chắn lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nó gõ rất nhẹ, đủ để cô đang nhìn thấy tay nó mỉm cười. Chiếc chuông không còn, mẹ chưa nói lại, khăn phải chờ người nhận xét. Nhưng lúc chiều xuống, Thêu biết tiếng gõ tiếp theo có thể mang một việc cần đến mình; cô sẽ nhìn trước khi bảo nó chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chạm nhẹ vào cánh tay Đào; chị đặt kim yên trên mảnh vải rồi mới quay lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
