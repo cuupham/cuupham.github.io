@@ -55,7 +55,8 @@
   gap: var(--space-1);
 }
 
-.sudoku-rail { display: contents; }
+.sudoku-rail, .sudoku-board-pan { display: contents; }
+.sudoku-pan-tip { display: none; }
 
 .sudoku-head {
   grid-area: intro;
@@ -315,4 +316,116 @@
     white-space: normal;
     text-align: center;
   }
+}
+
+/* Short landscape: leave the full logical grid intact and move only its
+   viewport. The result overlay remains anchored outside the panning surface. */
+@media (min-width: 38rem) and (max-width: 71.999rem) and (min-height: 22rem)
+    and (max-height: 28rem) and (orientation: landscape) {
+  .shell.game-page:has(> .sudoku[data-sudoku-landscape]) { width: calc(100% - 1rem); }
+  .game.sudoku[data-sudoku-landscape] { --game-inline-limit: 57rem; }
+  .game.sudoku[data-sudoku-landscape]:fullscreen { padding-inline: .5rem; }
+  .sudoku[data-sudoku-landscape] .game-breadcrumb { display: none; }
+
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-stage {
+    grid-template:
+      "intro      board input" auto
+      "difficulty board input" auto
+      "metrics    board input" auto
+      "pan        board input" 1fr
+      "guide      guide guide" auto /
+      minmax(8.625rem, 1fr) min(var(--sudoku-board-min), 100% - 18rem) minmax(8.625rem, 1fr);
+    gap: .375rem;
+    align-items: start;
+  }
+
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-head { flex-wrap: wrap; gap: .125rem; }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-head .game-heading h1 { font-size: clamp(1.375rem, 4vw, 2rem); }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-head .game-meta { flex: 0 0 100%; }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-head .game-guide-link { margin-inline-start: 0; }
+
+  :where(.sudoku[data-sudoku-landscape]) :is(.sudoku-difficulties, .sudoku-actions) { gap: .1875rem; }
+  .sudoku[data-sudoku-landscape] .hud {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    border-radius: var(--control-radius);
+  }
+  .sudoku[data-sudoku-landscape] .hud .stat-chip {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: center;
+    gap: .25rem;
+    padding: .1875rem .375rem;
+    border: 0;
+    border-radius: 0;
+  }
+  .sudoku[data-sudoku-landscape] .hud .stat-chip + .stat-chip { border-block-start: 1px solid var(--line); }
+  .sudoku[data-sudoku-landscape] .hud .stat-chip > :first-child {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .sudoku[data-sudoku-landscape] .play-area {
+    justify-self: stretch;
+    width: 100%;
+    overflow: hidden;
+  }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-board-pan {
+    display: block;
+    width: 100%;
+    max-block-size: calc(100svh - 5.625rem);
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: var(--surface);
+  }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-board {
+    width: var(--sudoku-board-min);
+    min-width: var(--sudoku-board-min);
+  }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-pan-tip {
+    display: block;
+    grid-area: pan;
+    margin: 0;
+    color: var(--muted);
+    font-size: .75rem;
+    line-height: 1.35;
+  }
+
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-input {
+    display: grid;
+    grid-area: input;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: .25rem;
+  }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-stage .sudoku-input > * { grid-area: auto; }
+  .sudoku[data-sudoku-landscape] .game-toolbar {
+    --game-cta-width: var(--touch);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+    gap: .1875rem;
+  }
+  .sudoku[data-sudoku-landscape] .game-toolbar > :is(a, button) {
+    justify-content: center;
+    width: auto;
+    margin: 0;
+    padding-inline: .1875rem;
+    text-align: center;
+    white-space: normal;
+  }
+  .sudoku[data-sudoku-landscape] .game-toolbar > .game-fullscreen { width: auto; }
+  .sudoku[data-sudoku-landscape] .game-toolbar > #sound-toggle { width: auto; }
+  .sudoku[data-sudoku-landscape] .game-toolbar > :is(a, button),
+  .game.sudoku[data-sudoku-landscape] .game-toolbar > [data-game-cta],
+  .sudoku[data-sudoku-landscape] .sudoku-actions > button {
+    font-size: .75rem;
+    line-height: 1.3;
+  }
+  :where(.sudoku[data-sudoku-landscape]) .sudoku-pad { grid-template-columns: repeat(3, minmax(var(--touch), 1fr)); gap: .1875rem; }
+  .sudoku[data-sudoku-landscape] .sudoku-actions { gap: .1875rem; }
+  .sudoku[data-sudoku-landscape] .sudoku-actions button { min-width: var(--touch); padding-inline: .0625rem; }
+
+  .sudoku[data-sudoku-landscape] .game-overlay { padding: .375rem; }
+  .sudoku[data-sudoku-landscape] .game-overlay .overlay-panel { gap: .375rem; padding: .5rem; }
 }
