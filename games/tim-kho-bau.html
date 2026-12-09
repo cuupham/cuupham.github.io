@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/tim-kho-bau.css">
-  <script type="module" src="/src/pages/tim-kho-bau.js?v=38341c5c47b9"></script>
+  <link rel="stylesheet" href="/assets/styles/tim-kho-bau.css?v=b018e0596f13">
+  <script type="module" src="/src/pages/tim-kho-bau.js?v=5469e8891b10"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,7 +61,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page tim-kho-bau-page" data-reveal>
     <section class="game tim-kho-bau-game" aria-labelledby="game-title" data-game-id="tim-kho-bau" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -71,48 +71,63 @@
           <li aria-current="page">Tìm kho báu</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Tìm kho báu</h1>
-      </div>
-      <div class="game-meta">
-        <span>Trí tuệ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div role="group" class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Rương đã tìm</span><output id="found" aria-live="off">0 / 5</output></p>
-        <p class="stat-chip"><span>Lượt đào còn lại</span><output id="digs" aria-live="off">20</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-      </div>
-      <p class="tim-kho-bau-legend" id="game-legend">Đếm bước ngang và dọc đến rương chưa tìm thấy gần nhất: Nóng 1 ô, Ấm 2 ô, Lạnh từ 3 ô. Gợi ý đổi theo rương còn lại.</p>
-      <div class="play-area" id="play-area" data-phase="ready">
-        <div class="tim-kho-bau-board" id="board" role="group" aria-label="Lưới kho báu 8 × 8" aria-describedby="game-hint game-legend"></div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status">Sẵn sàng tìm kho báu?</p>
-            <p class="overlay-sub" id="game-summary">Tìm đủ 5 rương trước khi hết lượt đào.</p>
-            <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
-            <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden data-game-cta>Chơi lại</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="tim-kho-bau-deck">
+        <div class="tim-kho-bau-setup">
+          <div class="game-heading">
+            <h1 id="game-title">Tìm kho báu</h1>
+          </div>
+          <div class="game-meta">
+            <span>Trí tuệ</span>
+            <span data-game-record></span>
+            <span data-game-played hidden>Đã chơi</span>
+          </div>
+          <div role="group" class="hud tim-kho-bau-hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Rương</span><output id="found" aria-live="off">0 / 5</output></p>
+            <p class="stat-chip"><span>Lượt còn</span><output id="digs" aria-live="off">20</output></p>
+            <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+          </div>
+        </div>
+        <div class="play-area" id="play-area" data-phase="ready">
+          <div class="tim-kho-bau-board" id="board" role="group" aria-label="Lưới kho báu 8 × 8" aria-describedby="game-hint game-legend"></div>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
+            <div class="overlay-panel">
+              <p id="game-status">Sẵn sàng tìm kho báu?</p>
+              <p class="overlay-sub" id="game-summary">Tìm đủ 5 rương trước khi hết lượt đào.</p>
+              <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
+              <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden data-game-cta>Chơi lại</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
+        <div class="tim-kho-bau-side">
+          <div class="tim-kho-bau-result"></div>
+          <p class="tim-kho-bau-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
+          <div class="tim-kho-bau-legend" id="game-legend">
+            <p>Rương gần nhất</p>
+            <ul>
+              <li data-distance="hot"><strong>Nóng</strong> 1 ô</li>
+              <li data-distance="warm"><strong>Ấm</strong> 2 ô</li>
+              <li data-distance="cold"><strong>Lạnh</strong> từ 3 ô</li>
+            </ul>
+            <p class="tim-kho-bau-legend-detail">Đếm ngang/dọc. Gợi ý tự đổi.</p>
+          </div>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" data-game-restart="restart">Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="game-hint" id="game-hint">
+            <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm ô để đào, hoặc chọn bằng phím mũi tên rồi nhấn Enter hay phím cách.</span>
+            <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào ô để đào.</span>
+            <span class="game-hint-detail">Mỗi rương được 100 điểm, mỗi lần đào trượt mất một lượt.</span>
+          </p>
+        </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="restart">Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm ô để đào, hoặc chọn bằng phím mũi tên rồi nhấn Enter hay phím cách.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào ô để đào.</span>
-        <span class="game-hint-detail">Mỗi rương được 100 điểm, mỗi lần đào trượt mất một lượt.</span>
-      </p>
-      <p class="tim-kho-bau-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

@@ -24,6 +24,8 @@ const DIRECTIONS = {
 const board = document.querySelector('#board');
 const playArea = document.querySelector('#play-area');
 const overlay = document.querySelector('#game-overlay');
+const resultRail = document.querySelector('.tim-kho-bau-result');
+const siteHeader = document.querySelector('.site-header');
 const gameStatus = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const roundStatus = document.querySelector('#round-status');
@@ -152,11 +154,22 @@ function resetBoard() {
   });
 }
 
-function selectCell(index) {
+function revealIfClipped(element) {
+  const frame = document.fullscreenElement;
+  const visibleTop = frame ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
+  const visibleBottom = frame?.clientHeight ?? document.documentElement.clientHeight;
+  const { top, bottom } = element.getBoundingClientRect();
+  if (top < visibleTop || bottom > visibleBottom) {
+    element.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+  }
+}
+
+function selectCell(index, reveal = false) {
   cells[selected].tabIndex = -1;
   selected = index;
   cells[selected].tabIndex = 0;
   cells[selected].focus({ preventScroll: true });
+  if (reveal) revealIfClipped(cells[selected]);
 }
 
 function startRound() {
@@ -171,8 +184,24 @@ function startRound() {
   playArea.dataset.phase = 'playing';
   board.inert = false;
   overlay.hidden = true;
+  if (overlay.parentElement !== playArea) playArea.append(overlay);
   roundStatus.textContent = 'Đang chơi. Chọn một ô để đào.';
   selectCell(0);
+  revealIfClipped(board);
+}
+
+function placeFinishedResult() {
+  // The shared game controls first discover this node inside the play area.
+  // Their end marker confirms they have attached before we move that same node.
+  if (!resultRail || overlay.parentElement === resultRail ||
+      playArea.dataset.phase !== 'finished' || !overlay.hasAttribute('data-game-end')) return;
+  const active = document.activeElement;
+  resultRail.append(overlay);
+  if (overlay.contains(active)) {
+    active.focus({ preventScroll: true });
+    revealIfClipped(board);
+    revealIfClipped(active);
+  }
 }
 
 function finishRound(won) {
@@ -201,7 +230,13 @@ function finishRound(won) {
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus();
+  restartButton.focus({ preventScroll: true });
+  // A slow or unavailable shared module leaves the legacy result after the map.
+  // Normally its mutation observer moves the panel before this frame paints.
+  requestAnimationFrame(() => {
+    if (playArea.dataset.phase === 'finished' && overlay.parentElement === playArea &&
+        document.activeElement === restartButton) revealIfClipped(restartButton);
+  });
 }
 
 function dig(index) {
@@ -251,9 +286,16 @@ board.addEventListener('keydown', event => {
   const nextRow = row(selected) + vertical;
   const nextColumn = column(selected) + horizontal;
   if (nextRow >= 0 && nextRow < SIZE && nextColumn >= 0 && nextColumn < SIZE) {
-    selectCell(nextRow * SIZE + nextColumn);
+    selectCell(nextRow * SIZE + nextColumn, true);
   }
 });
+
+if (resultRail) {
+  new MutationObserver(placeFinishedResult).observe(overlay, {
+    attributes: true,
+    attributeFilter: ['data-game-end'],
+  });
+}
 
 resetBoard();
 board.inert = true;
