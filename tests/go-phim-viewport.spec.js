@@ -173,6 +173,7 @@ test('Tab can leave and return to a native letter; the real finish clock reaches
   await page.clock.runFor(400);
   await expect(page.locator('#time')).toHaveText('0 giây');
   await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
+  await expect(page.locator('#start')).toBeFocused();
   await expect(page.locator('#game-overlay .game-end-record')).toHaveText('Kỷ lục: 10');
   await rawCenter(page, '#start', false);
   await expect(page.locator('#time')).toHaveText('60 giây');
@@ -199,4 +200,163 @@ test.describe('Gõ phím in fullscreen landscape', () => {
     await expect(page.locator('#time')).toHaveText('60 giây');
     await assertDeck(page, 640, 360);
   });
+});
+
+for (const [width, height, colorScheme, hasTouch] of [[320, 700, 'dark', true], [640, 360, 'light', true], [1560, 918, 'dark', false]]) {
+  test.describe(`Gõ phím keyboard ownership ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, colorScheme, hasTouch, isMobile: hasTouch });
+
+    test('outside keys are untouched; Tab and a real blank lane tap/click re-enter the board', async ({ page }) => {
+      await openGame(page);
+      const board = page.locator('#letter-board');
+      const library = page.locator('.game-toolbar-library');
+      await rawCenter(page, '#start', hasTouch);
+      await expect(board).toBeFocused();
+      await page.keyboard.press('Tab');
+      await expect(page.locator(letter).first()).toBeFocused();
+      await page.keyboard.press('Tab');
+      await expect(library).toBeFocused();
+      await page.evaluate(() => {
+        window.outsideKeys = [];
+        window.addEventListener('keydown', event => window.outsideKeys.push([event.key, event.defaultPrevented]));
+      });
+      await page.keyboard.press('n');
+      await page.keyboard.press('z');
+      await expect(page.locator('#score')).toHaveText('0');
+      await expect(page.locator('#round-status')).toHaveText('Đang chơi.');
+      expect(await page.evaluate(() => window.outsideKeys)).toEqual([['n', false], ['z', false]]);
+
+      await page.keyboard.press('Shift+Tab');
+      await expect(page.locator(letter).first()).toBeFocused();
+      await page.keyboard.press('Shift+n');
+      await expect(board).toBeFocused(); // The owned native tile was removed.
+      await expect(page.locator('#score')).toHaveText('10');
+      await expect(page.locator(letter)).toHaveCount(0);
+      await page.keyboard.press('Tab');
+      await expect(library).toBeFocused();
+      await page.keyboard.press('Shift+Tab');
+      await expect(board).toBeFocused(); // Tab re-entry also works between spawns.
+      await page.keyboard.press('Tab');
+      await expect(library).toBeFocused();
+      const before = await page.evaluate(() => scrollY);
+      await rawCenter(page, '.go-phim-lane', hasTouch);
+      await expect(board).toBeFocused();
+      expect(await page.evaluate(() => scrollY)).toBe(before);
+      await page.clock.runFor(1300);
+      await expect(page.locator(letter)).toHaveCount(1);
+      await page.keyboard.press('n');
+      await expect(page.locator('#score')).toHaveText('20');
+      await expect(page.locator('#lives')).toHaveText('3');
+    });
+  });
+}
+
+test('ignores consumed, composing, repeat and modified input without taking a native key over', async ({ page }) => {
+  await openGame(page);
+  await rawCenter(page, '#start', false);
+  const board = page.locator('#letter-board');
+  await expect(board).toBeFocused();
+  const cancellations = await board.evaluate(element => {
+    const dispatch = init => {
+      const event = new KeyboardEvent('keydown', { key: 'n', bubbles: true, cancelable: true, ...init });
+      element.dispatchEvent(event);
+      return event.defaultPrevented;
+    };
+    const untouched = [
+      dispatch({ isComposing: true }), dispatch({ repeat: true }), dispatch({ altKey: true }),
+      dispatch({ ctrlKey: true }), dispatch({ metaKey: true }),
+    ];
+    element.addEventListener('keydown', event => event.preventDefault(), { capture: true, once: true });
+    return { untouched, consumed: dispatch({}) };
+  });
+  expect(cancellations).toEqual({ untouched: [false, false, false, false, false], consumed: true });
+  await expect(page.locator('#score')).toHaveText('0');
+  await expect(page.locator('#round-status')).toHaveText('Đang chơi.');
+  await page.keyboard.press('n');
+  await expect(page.locator('#score')).toHaveText('10');
+});
+
+test('loss preserves outside focus but restores Replay when an expiring letter owned focus', async ({ page }) => {
+  await openGame(page);
+  const board = page.locator('#letter-board');
+  const start = page.locator('#start');
+  const library = page.locator('.game-toolbar-library');
+  const status = page.locator('#game-status');
+  await rawCenter(page, '#start', false);
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Tab');
+  await expect(library).toBeFocused();
+  const scroll = await page.evaluate(() => scrollY);
+  await page.clock.runFor(8500);
+  await expect(status).toHaveText('Hết mạng!');
+  await expect(library).toBeFocused();
+  expect(await page.evaluate(() => scrollY)).toBe(scroll);
+
+  await rawCenter(page, '#start', false);
+  await page.keyboard.press('Tab');
+  await expect(page.locator(letter).first()).toBeFocused();
+  await page.clock.runFor(5650);
+  await expect(page.locator('#lives')).toHaveText('2');
+  await expect(board).toBeFocused(); // Natural fall, not an intentional hit.
+  await page.clock.runFor(2500);
+  await expect(status).toHaveText('Hết mạng!');
+  await expect(start).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(board).toBeFocused();
+  await expect(page.locator('#time')).toHaveText('60 giây');
+});
+
+test('a full unskipped 60 game seconds keep header focus on timeout and save earned hits', async ({ page }) => {
+  await openGame(page);
+  await rawCenter(page, '#start', false);
+  const board = page.locator('#letter-board');
+  const tiles = page.locator(letter);
+  const clock = page.locator('#time');
+  await expect(board).toBeFocused();
+  let hits = 0;
+  for (let elapsed = 0; elapsed <= 59_200; elapsed += 800) {
+    if (elapsed) await page.clock.runFor(800);
+    const letters = await tiles.count();
+    for (let i = 0; i < letters; i++) await page.keyboard.press('n');
+    hits += letters;
+  }
+  expect(hits).toBeGreaterThan(60);
+  await expect(page.locator('#lives')).toHaveText('3');
+  await expect(page.locator('#score')).toHaveText(String(hits * 10));
+  await expect(clock).toHaveText('1 giây');
+  const header = page.locator('.theme-toggle');
+  await rawCenter(page, '.theme-toggle', false);
+  await expect(header).toBeFocused();
+  const before = await page.evaluate(() => scrollY);
+  await page.clock.runFor(799);
+  await expect(clock).toHaveText('1 giây');
+  await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+  await page.clock.runFor(17); // One animation frame beyond the 60,000 ms deadline.
+  await expect(clock).toHaveText('0 giây');
+  await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
+  await expect(header).toBeFocused();
+  expect(await page.evaluate(() => scrollY)).toBe(before);
+  await expect(page.locator('#lives')).toHaveText('3');
+  expect(await page.evaluate(() => localStorage.getItem('tobirift:go-phim:best'))).toBe(String(hits * 10));
+});
+
+test('typing still hits the oldest matching letter without stealing a newer tile’s focus', async ({ page }) => {
+  await openGame(page);
+  await rawCenter(page, '#start', false);
+  const tiles = page.locator(letter);
+  await page.clock.runFor(1300);
+  await expect(tiles).toHaveText(['N', 'N']);
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Tab');
+  const newer = await tiles.nth(1).elementHandle();
+  expect(await newer.evaluate(tile => document.activeElement === tile)).toBe(true);
+  await page.keyboard.press('n');
+  await expect(page.locator('#score')).toHaveText('10');
+  await expect(tiles).toHaveCount(1);
+  expect(await newer.evaluate(tile => document.activeElement === tile)).toBe(true);
+  await page.keyboard.press('Space');
+  await expect(page.locator('#score')).toHaveText('20');
+  await expect(tiles).toHaveCount(0);
+  await expect(page.locator('#letter-board')).toBeFocused();
+  await newer.dispose();
 });

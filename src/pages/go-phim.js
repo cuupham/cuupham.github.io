@@ -77,6 +77,10 @@ function beep(kind) {
   oscillator.stop(end);
 }
 
+function ownsLetterFocus(element) {
+  return element === board || tiles.some(tile => tile.button === element);
+}
+
 function removeTile(tile) {
   tiles.splice(tiles.indexOf(tile), 1);
   if (document.activeElement === tile.button) board.focus({ preventScroll: true });
@@ -129,6 +133,7 @@ function updateClock(now) {
 }
 
 function finishGame(reason) {
+  const restoreFocus = ownsLetterFocus(document.activeElement);
   playArea.dataset.phase = 'finished';
   cancelAnimationFrame(frame);
   board.inert = true;
@@ -147,7 +152,7 @@ function finishGame(reason) {
   status.textContent = 'Ván chơi đã kết thúc.';
   start.textContent = 'Chơi lại';
   overlay.hidden = false;
-  start.focus({ preventScroll: true });
+  if (restoreFocus) start.focus({ preventScroll: true });
   if (reason === 'timeout') beep('timeout');
 }
 
@@ -226,8 +231,15 @@ start.addEventListener('click', () => {
   frame = requestAnimationFrame(tick);
 });
 
-document.addEventListener('keydown', event => {
-  if (event.repeat || event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+board.addEventListener('click', event => {
+  if (playArea.dataset.phase === 'playing' && (event.target === board || lanes.includes(event.target))) {
+    board.focus({ preventScroll: true });
+  }
+});
+
+board.addEventListener('keydown', event => {
+  if (event.defaultPrevented || event.repeat || event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== document.activeElement || !ownsLetterFocus(event.target)) return;
   if (!/^[a-z]$/i.test(event.key) || !advanceGame(performance.now())) return;
   event.preventDefault();
   const letter = event.key.toUpperCase();
