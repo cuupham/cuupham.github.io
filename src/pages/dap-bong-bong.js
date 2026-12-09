@@ -104,6 +104,7 @@ function showTime(remaining) {
 }
 
 function finishGame() {
+  const ownedFocus = board.contains(document.activeElement);
   cancelAnimationFrame(frame);
   bubbles.clear();
   board.replaceChildren();
@@ -122,7 +123,22 @@ function finishGame() {
   status.textContent = `Hết giờ! ${summary.textContent}. Kỷ lục ${best} điểm.`;
   start.textContent = 'Chơi lại';
   overlay.hidden = false;
-  start.focus({ preventScroll: true });
+  if (ownedFocus) {
+    start.focus({ preventScroll: true });
+    requestAnimationFrame(() => {
+      if (document.activeElement === start && playArea.dataset.phase === 'finished') revealReplay();
+    });
+  }
+}
+
+function removeBubble(bubble) {
+  const { button } = bubble;
+  const ownedFocus = document.activeElement === button;
+  bubbles.delete(bubble);
+  button.remove();
+  // Park focus at the natural start of the board's tab order, not on a
+  // moving target. A following Tab can enter a new bubble or leave the game.
+  if (ownedFocus) board.focus({ preventScroll: true });
 }
 
 function popBubble(bubble) {
@@ -135,8 +151,7 @@ function popBubble(bubble) {
   const { button, kind } = bubble;
   const y = visualOffset(bubble);
   const { points, sound } = bubbleTypes[kind];
-  bubbles.delete(bubble);
-  button.remove();
+  removeBubble(bubble);
 
   score += points;
   popped++;
@@ -190,8 +205,7 @@ function tick(now) {
   for (const bubble of bubbles) {
     bubble.y -= travel * bubble.speedFactor;
     if (bubble.y + bubble.size <= -logicalHeight) {
-      bubble.button.remove();
-      bubbles.delete(bubble);
+      removeBubble(bubble);
       continue;
     }
     bubble.button.style.setProperty('--bubble-y', `${visualOffset(bubble)}px`);
@@ -215,6 +229,24 @@ function showPlayDeck() {
   };
   if (fullscreen) game.scrollBy(scroll);
   else window.scrollBy(scroll);
+}
+
+function revealReplay() {
+  const fullscreen = document.fullscreenElement === game;
+  const viewport = window.visualViewport;
+  const offset = viewport?.offsetTop ?? 0;
+  const top = Math.max(offset, fullscreen ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0));
+  const bottom = offset + (viewport?.height ?? window.innerHeight);
+  if (bottom <= top) return;
+  const replay = start.getBoundingClientRect();
+  if (replay.top >= top && replay.bottom <= bottom) return;
+
+  const gameDeck = deck.getBoundingClientRect();
+  // Restore the whole result deck if it fits; on very short or enlarged
+  // viewports give priority to the focused Replay without hiding content.
+  const box = gameDeck.height <= bottom - top ? gameDeck : replay;
+  const delta = box.top < top ? Math.floor(box.top - top) : Math.ceil(Math.max(0, box.bottom - bottom));
+  if (delta) (fullscreen ? game : window).scrollBy({ top: delta, behavior: 'instant' });
 }
 
 start.addEventListener('click', () => {
