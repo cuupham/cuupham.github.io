@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trên sổ hành trình, anh ghi bến đỗ ba ngày; ô địa chỉ lâu dài vẫn còn để cả hai cùng tìm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ra hiệu dừng đầu dò có dây ở đường dẫn, còn Tín giữ bộ điều khiển tại trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

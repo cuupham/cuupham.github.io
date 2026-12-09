@@ -31,3 +31,18 @@ export const CHUONG = {
     "Vân gạch bỏ dòng “đưa bà An khỏi bếp” trong sổ. Bên dưới, cô viết việc kế tiếp: chăn, kính, người còn đợi. Đồng hồ vẫn đi về trưa. Cô chưa biết giữ được ngày này tới đâu, nhưng lần đầu không cần gọi nó quay lại để làm rõ một việc vừa hoàn thành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong gian nghỉ sát cổng trường, người mẹ cho bà An mượn khăn khô, còn Phạm Vân ghi lại vào sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

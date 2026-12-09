@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra tới ngõ, anh mới thả cánh cửa. Hạnh đang trả tiền buổi sáng cho tài xế. Thầy đứng bên túi dụng cụ chưa dùng, nhỏ đi như người vừa trở về từ một việc không có công. Dư biết họ đã ngăn được một lần ký sai. Anh không biết sau cánh cửa kia, Kính sẽ gọi đội xe nào tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư tháo tay khỏi mép biên nhận, để thầy Tấn tự ký ở bàn cạnh chiếc tủ còn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

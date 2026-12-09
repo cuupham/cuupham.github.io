@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trong máy phụ, giọng Uyên nằm yên ở một tệp đã có ngày, lần đầu tiên không cần phát lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng cạnh túi hạt giống trong toa khách, báo cho mọi người điều vừa xác minh về bản thu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Vân cất vành cong sát tường để khỏi chắn lối. Chiếc xe của cô vẫn không chạy. Bù lại, ghế được giữ đúng cách, một người đã tự đứng được, và không có chuyến thuốc nào bị cô lấy mất bánh xe để đổi lấy một lời hứa chở người chưa làm nổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà cụ tì tay vịn để tự đứng lên; Phạm Vân đỡ khuỷu tay bà, còn Lê Tần chèn chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

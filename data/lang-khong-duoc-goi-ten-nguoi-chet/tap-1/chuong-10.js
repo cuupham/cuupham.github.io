@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài cửa, Tín bấm chuông một tiếng cho mẹ nhìn cuộn sợi vừa buộc nút. Đào quay lại ngay. Trên xà, tờ bao khẽ động mà không bật mở. Thêu đặt bút cạnh chỗ ghi người giữ: từ ngày mai, cô sẽ hỏi từng nhà muốn giữ điều gì, trước khi hỏi tên người đã chết của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín bấm chuông để Đào nhìn cuộn sợi vừa buộc; trên xà là tờ giấy bọc bản chép của gia đình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
