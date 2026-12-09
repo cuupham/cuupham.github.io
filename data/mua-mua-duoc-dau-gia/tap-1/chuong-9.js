@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối buổi, Nghi đứng cạnh vệt phấn chưa bị nước xóa. Chỉ một đoạn ngắn của nét vẽ còn nguyên; phần còn lại đã cho họ biết nước tới muộn hơn thao tác khóa. Cô chụp nó cùng giờ đo, rồi đề nghị bản dự báo sau phải có cả khoảng đợi mà hôm trước cô đã nghĩ người dưới đường tự hiểu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi chụp phần vệt phấn còn lại bên mương sau khi nước thử đã rút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

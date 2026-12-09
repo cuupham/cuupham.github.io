@@ -19,3 +19,18 @@ export const CHUONG = {
     "Trưa hôm ấy, khi gọi về nhà xem còn canh rau trong tủ không, Tâm để chuông đổ thêm một hồi trước khi cất máy. Chị anh đang làm việc. Anh xuống quán mua hai phần cơm, nhờ người bán khoan buộc túi phần thứ hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu trả ống nghe cho người trực quầy huyện để đọc lại số chậm hơn cho ông Lý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

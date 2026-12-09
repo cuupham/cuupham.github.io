@@ -29,3 +29,18 @@ export const CHUONG = {
     "Họ chưa lấy được món thật nào. Nhưng thay vì chờ một chuyến xe mới xuất hiện, Dư đã chọn đường đi có thể kiểm được: tìm vật nào được chào bán, đối với sáu món đã thấy, rồi cùng người có quyền tổ chức đưa chúng về trước lúc búa gõ. Anh ghi dưới dòng đó khoản còn phải trả, cả tiền lẫn lời. Không ai trong ba người ký thay người còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch010.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cất bớt một chiếc cốc ở bàn xưởng, để lại ba chiếc cho những người sẽ có mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch010-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

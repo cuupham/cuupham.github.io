@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đào gấp giấy thành nếp, viết lên mặt ngoài rằng nhà mình giữ lời kể này. Miệng chị mấp máy câu cảm ơn vẫn không thành tiếng. Lần này, bà Nhiêu nhìn thấy, gật đầu trước khi chị cần tìm bút. Thêu xách ghế lên, đi chậm cùng bà về khỏi bến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch009.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên bậc đá ở bến cũ, Vũ Thêu chép lời bà Nhiêu, còn Đào giữ mép giấy khỏi gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch009-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
