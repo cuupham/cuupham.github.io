@@ -125,6 +125,7 @@ initThemeToggle();
 initReveal();
 
 const board = document.querySelector('#board');
+const boardPan = board.closest('.sudoku-board-pan');
 const difficultyButtons = [...document.querySelectorAll('[data-difficulty]')];
 const numberPad = document.querySelector('#number-pad');
 const numberButtons = [...numberPad.querySelectorAll('button')];
@@ -149,7 +150,10 @@ const cells = positions.map((_, index) => {
   const cell = document.createElement('button');
   cell.type = 'button';
   cell.className = 'sudoku-cell';
-  cell.addEventListener('focus', () => selectCell(index));
+  cell.addEventListener('focus', () => {
+    selectCell(index);
+    revealCell(cell);
+  });
   // A pointer click does not focus buttons on every browser. Keep the visible
   // selection and keyboard focus on the same cell without scrolling a touch board.
   cell.addEventListener('click', () => {
@@ -274,6 +278,32 @@ function selectCell(index) {
   renderControls();
 }
 
+function hasInnerPan() {
+  // The old layout (including cached CSS) must use its native focus scrolling.
+  return boardPan?.clientWidth > 0 && getComputedStyle(boardPan).overflowY === 'auto';
+}
+
+function revealCell(cell) {
+  if (!hasInnerPan()) return;
+  const windowRect = boardPan.getBoundingClientRect();
+  const rect = cell.getBoundingClientRect();
+  const right = windowRect.left + boardPan.clientWidth;
+  const bottom = windowRect.top + boardPan.clientHeight;
+  const left = rect.left < windowRect.left ? Math.floor(rect.left - windowRect.left)
+    : rect.right > right ? Math.ceil(rect.right - right) : 0;
+  const top = rect.top < windowRect.top ? Math.floor(rect.top - windowRect.top)
+    : rect.bottom > bottom ? Math.ceil(rect.bottom - bottom) : 0;
+  if (left || top) boardPan.scrollBy({ left, top, behavior: 'instant' });
+}
+
+function focusCell(index) {
+  const cell = cells[index];
+  const alreadyFocused = cell === document.activeElement;
+  if (hasInnerPan()) cell.focus({ preventScroll: true });
+  else cell.focus();
+  if (alreadyFocused) revealCell(cell);
+}
+
 function startRound(difficulty, focusBoard = false) {
   window.clearInterval(timerId);
   const { puzzle, solution } = generatePuzzle(difficulty);
@@ -299,7 +329,7 @@ function startRound(difficulty, focusBoard = false) {
   board.inert = false;
   positions.forEach((_, index) => renderCell(index));
   selectCell(round.selected);
-  if (focusBoard) cells[round.selected].focus();
+  if (focusBoard) focusCell(round.selected);
 }
 
 function finishRound(won) {
@@ -374,7 +404,7 @@ function useHint() {
   selectCell(index);
   checkWin();
   if (!round.finished) {
-    cells[index].focus();
+    focusCell(index);
     beep(659);
   }
 }
@@ -395,7 +425,7 @@ board.addEventListener('keydown', event => {
     const current = positions[round.selected];
     const row = current.row + move[0];
     const column = current.column + move[1];
-    if (row >= 0 && row < SIZE && column >= 0 && column < SIZE) cells[row * SIZE + column].focus();
+    if (row >= 0 && row < SIZE && column >= 0 && column < SIZE) focusCell(row * SIZE + column);
   } else if (/^[1-9]$/.test(event.key)) {
     event.preventDefault();
     if (!event.repeat) enterNumber(Number(event.key));
@@ -411,16 +441,16 @@ for (const button of difficultyButtons) {
 numberPad.addEventListener('click', event => {
   if (!event.target.matches('[data-number]')) return;
   enterNumber(Number(event.target.dataset.number));
-  if (event.detail && !round.finished) cells[round.selected].focus();
+  if (event.detail && !round.finished) focusCell(round.selected);
 });
 erase.addEventListener('click', event => {
   enterNumber(0);
-  if (event.detail && !round.finished) cells[round.selected].focus();
+  if (event.detail && !round.finished) focusCell(round.selected);
 });
 notes.addEventListener('click', event => {
   round.notesMode = !round.notesMode;
   renderControls();
-  if (event.detail) cells[round.selected].focus();
+  if (event.detail) focusCell(round.selected);
 });
 hint.addEventListener('click', useHint);
 document.querySelector('#new-game').addEventListener('click', () => startRound(round.difficulty, true));

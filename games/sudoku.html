@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/sudoku.css?v=6ceeaff36892">
-  <script type="module" src="/src/pages/sudoku.js"></script>
+  <link rel="stylesheet" href="/assets/styles/sudoku.css?v=b0ea5eddea95">
+  <script type="module" src="/src/pages/sudoku.js?v=b10a1c7c1ad9"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -62,7 +62,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game sudoku" aria-labelledby="game-title" tabindex="-1" data-game-id="sudoku" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+    <section class="game sudoku" data-sudoku-landscape aria-labelledby="game-title" tabindex="-1" data-game-id="sudoku" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -93,6 +93,7 @@
             <p class="stat-chip hud-best"><span>Kỷ lục</span><span class="sudoku-stat" id="best-time">—</span></p>
             <p class="stat-chip"><span>Số lỗi</span><output id="mistakes" aria-label="Số lỗi">0/3</output></p>
           </div>
+          <p class="sudoku-pan-tip">Cuộn bàn hoặc dùng phím mũi tên.</p>
           <p class="game-hint" id="game-hint">
             <span class="game-control-line"><strong>Bàn phím / chuột</strong> Chọn ô, nhập 1–9; dùng mũi tên để di chuyển, Backspace/Delete để xóa.</span>
             <span class="game-control-line"><strong>Cảm ứng</strong> Chạm ô, rồi chạm số. Nếu bàn bị cắt ở cạnh phải, vuốt ngang để xem đủ 9 cột.</span>
@@ -100,7 +101,9 @@
           </p>
         </div>
         <div class="play-area sudoku-play-area">
-          <div class="sudoku-board" id="board" role="group" aria-label="Bàn Sudoku 9 hàng, 9 cột" aria-describedby="game-hint"></div>
+          <div class="sudoku-board-pan">
+            <div class="sudoku-board" id="board" role="group" aria-label="Bàn Sudoku 9 hàng, 9 cột" aria-describedby="game-hint"></div>
+          </div>
           <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="restart" data-replay="restart">
             <div class="overlay-panel">
               <p id="game-status" role="status"></p>
