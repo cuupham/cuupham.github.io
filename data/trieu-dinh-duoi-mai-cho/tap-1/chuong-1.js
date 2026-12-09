@@ -30,3 +30,18 @@ export const CHUONG = {
     "Vân treo chìa cổng lên sợi thừng. Chìa vẫn còn vòng đồng cha họ uốn để đeo vào thắt lưng. Nhạn tháo nó xuống. Cô đi dọc bên ngoài bức vách, xem còn đoạn mái nào mở được cho một người đi qua. Chìa cổng nằm nặng trong túi áo cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân hạ chân cây chống lên tấm ván sạp mắm mà Nhạn và Khuê vừa đẩy vào dưới xà chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

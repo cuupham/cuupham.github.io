@@ -34,3 +34,18 @@ export const CHUONG = {
     "Tâm xoay bìa lại cho ông có chỗ kê tay. Lần đầu từ lúc thấy vệt xám, anh có một câu hỏi mà chiếc máy trong phòng không trả lời được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kỹ thuật viên Bùi Tâm xoay bìa hồ sơ về phía ông Lê Lý, người công nhân mang hai túi bánh tới phòng khám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 28
+};

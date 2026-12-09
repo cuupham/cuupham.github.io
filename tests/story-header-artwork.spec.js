@@ -32,7 +32,16 @@ for (const width of [390, 1440]) {
   });
 }
 
-for (const id of ['ho-khau-cua-nguoi-chua-sinh', 'ga-cuoi-khong-co-trai-dat']) {
+for (const id of [
+  'ho-khau-cua-nguoi-chua-sinh',
+  'ga-cuoi-khong-co-trai-dat',
+  'bao-tang-nhung-vat-chua-tung-co',
+  'benh-an-cua-nhung-nguoi-khoe-manh',
+  'buu-cuc-cua-ngay-mai-da-huy',
+  'lang-khong-duoc-goi-ten-nguoi-chet',
+  'mua-mua-duoc-dau-gia',
+  'trieu-dinh-duoi-mai-cho',
+]) {
   test(`chapter art for ${id} follows the verified scene and loads the mobile image`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     const { CHUONG } = await importSource(`../data/${id}/tap-1/chuong-1.js`);

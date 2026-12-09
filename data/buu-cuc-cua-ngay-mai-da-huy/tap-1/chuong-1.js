@@ -33,3 +33,18 @@ export const CHUONG = {
     "Vân nắm tay ông quá chặt. Cha nhìn xuống những ngón tay mình, chờ cô buông. Cô thả ra, rồi đặt đoạn dây đứt giữa hai bát cháo. Lần này, trước khi đi giao thư, cô sẽ đưa ông ra khỏi ngôi nhà dưới chân núi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân đứng trước hộp thư ở ngôi nhà cuối dốc, dưới chiếc chuông đồng có dây kéo vùi trong bùn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
