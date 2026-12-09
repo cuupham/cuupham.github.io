@@ -1,5 +1,5 @@
 // Original vector art. The engine owns all coordinates; this module only draws.
-import { ITEM_TYPES, WORLD, hookPoint } from './engine.js';
+import { ITEM_TYPES, WORLD, hookPoint } from './engine.js?v=b5df5fb489e2';
 
 const PALETTES = [
   { sky: '#f7d596', horizon: '#e6a36a', hills: '#bf7655', rim: '#ffca75', crust: '#bd7445', soil: '#975639', deep: '#593548', grains: '#ffd19b' },

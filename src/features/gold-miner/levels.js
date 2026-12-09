@@ -47,6 +47,39 @@ const OPENING = [
   ],
 ];
 
+const LATE_GRIDS = [
+  ['goldMedium', 'goldSmall', 'goldLarge', 'rockLarge', 'goldMedium', 'rockSmall', 'diamond', 'goldGiant', 'bag', 'goldLarge', 'diamond', 'goldMedium', 'goldGiant', 'bag', 'diamond'],
+  ['goldSmall', 'goldLarge', 'goldMedium', 'rockSmall', 'diamond', 'rockLarge', 'goldGiant', 'bag', 'rockSmall', 'diamond', 'bag', 'goldMedium', 'goldGiant', 'diamond', 'goldLarge'],
+  ['goldMedium', 'goldLarge', 'bag', 'goldMedium', 'rockLarge', 'diamond', 'goldGiant', 'rockSmall', 'goldLarge', 'diamond', 'rockSmall', 'diamond', 'bag', 'goldGiant', 'goldMedium'],
+];
+
+const lateGrid = types => types.map((type, i) => {
+  const row = Math.floor(i / 5);
+  const col = i % 5;
+  const lanes = row === 0 ? [215, 307, 400, 493, 585] : [125, 263, 400, 537, 675];
+  return [type, lanes[col], 226 + row * 109];
+});
+
+const LATE_LAYOUTS = [
+  ...LATE_GRIDS.map(lateGrid),
+  [
+    // Cửa đá: a heavy gate covers the inner seam; the opposite flank stays open.
+    ['rockLarge', 347, 225], ['diamond', 314, 294], ['goldLarge', 252, 414],
+    ['goldSmall', 180, 225], ['diamond', 181, 261], ['goldMedium', 174, 398],
+    ['rockSmall', 391, 434], ['goldMedium', 403, 265], ['goldMedium', 500, 203],
+    ['goldLarge', 531, 287], ['diamond', 466, 344], ['goldGiant', 510, 457],
+    ['goldGiant', 103, 274], ['bag', 721, 328], ['bag', 749, 455],
+  ],
+  [
+    // Hai mạch: the shallow spread is fast to clear; bigger pulls sit deeper on the other side.
+    ['goldMedium', 224, 220], ['goldLarge', 287, 231], ['goldMedium', 350, 250],
+    ['goldSmall', 385, 212], ['rockSmall', 218, 307], ['diamond', 183, 368],
+    ['bag', 121, 433], ['goldLarge', 272, 390], ['rockLarge', 352, 386],
+    ['goldGiant', 505, 445], ['diamond', 490, 338], ['goldGiant', 582, 386],
+    ['diamond', 577, 313], ['goldMedium', 559, 218], ['bag', 725, 337],
+  ],
+];
+
 export function randomUnit(rng) {
   const n = rng();
   return Number.isFinite(n) ? Math.max(0, Math.min(1 - Number.EPSILON, n)) : .5;
@@ -122,20 +155,8 @@ export function layoutForLevel(level, rng) {
     const anchors = OPENING[level - 1].map(([type, x, y]) => ({ type, x, y }));
     items = scatter(anchors, rng, 16, 12);
   } else {
-    // Slots are spaced for the largest authored sprites and keep valuables
-    // inside the sweep. Even later levels retain more than one plausible aim.
-    const templates = [
-      ['goldMedium', 'goldSmall', 'goldLarge', 'rockLarge', 'goldMedium', 'rockSmall', 'diamond', 'goldGiant', 'bag', 'goldLarge', 'diamond', 'goldMedium', 'goldGiant', 'bag', 'diamond'],
-      ['goldSmall', 'goldLarge', 'goldMedium', 'rockSmall', 'diamond', 'rockLarge', 'goldGiant', 'bag', 'rockSmall', 'diamond', 'bag', 'goldMedium', 'goldGiant', 'diamond', 'goldLarge'],
-      ['goldMedium', 'goldLarge', 'bag', 'goldMedium', 'rockLarge', 'diamond', 'goldGiant', 'rockSmall', 'goldLarge', 'diamond', 'rockSmall', 'diamond', 'bag', 'goldGiant', 'goldMedium'],
-    ];
-    const types = templates[Math.floor(randomUnit(rng) * templates.length)];
-    const anchors = types.map((type, i) => {
-      const row = Math.floor(i / 5);
-      const col = i % 5;
-      const lanes = row === 0 ? [215, 307, 400, 493, 585] : [125, 263, 400, 537, 675];
-      return { type, x: lanes[col], y: 226 + row * 109 };
-    });
+    const slots = LATE_LAYOUTS[Math.floor(randomUnit(rng) * LATE_LAYOUTS.length)];
+    const anchors = slots.map(([type, x, y]) => ({ type, x, y }));
     items = scatter(anchors, rng, 14, 10);
   }
   if (level >= 3) addMole(items, rng, level);

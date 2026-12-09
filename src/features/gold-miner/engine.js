@@ -1,7 +1,7 @@
 import {
   ITEM_TYPES, SHOP_ITEMS, WORLD, MAX_ANGLE, ROUND_SECONDS,
   layoutForLevel, targetForLevel, randomUnit,
-} from './levels.js';
+} from './levels.js?v=de5d458dcdf4';
 
 export { ITEM_TYPES, SHOP_ITEMS, WORLD, MAX_ANGLE, ROUND_SECONDS, targetForLevel };
 
