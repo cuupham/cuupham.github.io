@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cô nhờ dì gọi Đào, tự ngồi canh mép giấy. Trên bàn, hai tên khác họ cùng mang một ngày chết. Lần này, không tên nào cần được đọc ra để khiến người sống khó chịu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong từ đường, Vũ Thêu lật lá giấy dán ngược còn dì Bến đỡ bìa gia phả, để lộ bảng tiền công cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

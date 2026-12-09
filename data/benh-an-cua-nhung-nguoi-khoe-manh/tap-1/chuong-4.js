@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trước khi trả tập, Tâm nhìn lần cuối vào mặt sau. Người xưa đã giữ một dấu gạch ở nơi người sau ít lật tới. Anh gửi yêu cầu xác định tờ phụ lục thuộc bộ nào và đối chiếu được đến đâu. Anh không chép hai chữ ấy lên bìa ngoài. Phần chưa rõ vẫn nằm trong tập, không theo anh ra hành lang. Ô dùng cho kết luận của anh còn để trống, lần này có chủ ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong phòng lưu hồ sơ, Hảo đỡ tập giấy cũ và lật mặt sau cho Bùi Tâm xem dấu bên một vệt xám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

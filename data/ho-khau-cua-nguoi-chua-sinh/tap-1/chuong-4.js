@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô hỏi được đọc không. Túc lật về trang đầu, đưa sang phía chị. Họ ngồi dưới bóng đèn bếp, ghi thêm việc vừa trả hai suất tiền rác. Đĩa trứng đã hết, còn cái chảo sạch được Túc dựng sát cửa sổ cho khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bên mâm cơm trong phòng trọ, Túc tự ghi tên bằng bút chì vào phiếu kê hai người, còn Miên ngồi đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Dư hâm lại mì bằng chiếc nồi nhỏ. Hai thầy trò ăn trong bếp, không mang hợp đồng vào. Khi thầy đưa nửa quả trứng sang bát anh như mọi tối, Dư nhận, rồi đặt tiền ứng vào một phong bì khác. Tiền ấy chưa thuộc về xưởng. Anh cần giữ nó đủ nguyên để lời từ chối ngày mai vẫn còn là một lựa chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư kéo tờ hợp đồng tránh bát mì mà thầy Tấn vừa đặt xuống mặt bàn trong xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
