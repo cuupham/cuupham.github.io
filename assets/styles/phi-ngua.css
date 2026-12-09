@@ -30,6 +30,161 @@
   .phi-ngua-game [data-game-end] :is(#game-summary, .game-end-record) { order: 2; }
 }
 
+.game-page:has(> .phi-ngua-layout) { padding-block-start: .5rem; }
+
+.game.phi-ngua-layout {
+  width: min(100%, 40rem);
+  --game-cta-width: min(10rem, 100%);
+  --phi-ngua-layout: ready;
+}
+
+.phi-ngua-layout .game-heading h1 { margin: 0; }
+.phi-ngua-layout .game-meta { margin-block-end: .625rem; }
+.phi-ngua-layout .game-meta :is([data-game-record], [data-game-played]) { display: none; }
+
+.phi-ngua-layout .phi-ngua-hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .25rem;
+  padding: .25rem;
+  margin: 0 0 .5rem;
+}
+.phi-ngua-layout .phi-ngua-hud .stat-chip {
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+  gap: .125rem;
+  padding: .25rem .125rem;
+}
+.phi-ngua-layout .stat-chip > span {
+  font-size: .6875rem;
+  line-height: 1.15;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.phi-ngua-layout .stat-chip output {
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.phi-ngua-layout .phi-ngua-action-surface {
+  max-width: none;
+  min-width: 0;
+  margin-inline: 0;
+}
+.phi-ngua-layout .play-area { display: grid; }
+.phi-ngua-layout .play-area > :is(canvas, .game-overlay) {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.phi-ngua-layout canvas { align-self: center; }
+
+/* Opening/result copy and controls size together, never inside a scroll trap. */
+.game.phi-ngua-layout .game-overlay[data-game-overlay] {
+  position: relative;
+  inset: auto;
+  grid-template-columns: minmax(0, 1fr);
+  overflow: visible;
+  min-block-size: 0;
+  padding: .375rem;
+}
+.game.phi-ngua-layout .overlay-panel {
+  width: min(100%, 23rem);
+  padding: .375rem .625rem;
+  gap: .25rem;
+}
+.phi-ngua-layout .game-overlay #game-status {
+  font-size: clamp(1.125rem, 2.4vw, 1.5rem);
+  line-height: 1.2;
+}
+.phi-ngua-layout .game-overlay .overlay-sub {
+  max-inline-size: 32ch;
+  font-size: .875rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.phi-ngua-layout [data-game-end] [data-game-cta],
+.phi-ngua-layout [data-game-end] :is(#game-summary, .game-end-record) { order: 0; }
+.phi-ngua-layout .game-end-links { margin-block-start: .125rem; }
+.phi-ngua-layout .game-end-links a { min-block-size: max(44px, var(--touch)); }
+.phi-ngua-layout:has(.play-area[data-phase="finished"]) :is(
+  .phi-ngua-controls, .phi-ngua-rhythm, .game-toolbar [data-game-restart]
+) { display: none; }
+
+.phi-ngua-layout .phi-ngua-rhythm { margin-block-start: .375rem; }
+.phi-ngua-layout .phi-ngua-side { min-width: 0; }
+.phi-ngua-layout #round-status:not(.sr-only) {
+  min-block-size: calc(2 * 1.35em + .75rem);
+  margin: .375rem 0 0;
+  padding: .3125rem .625rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .875rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.game.phi-ngua-layout:fullscreen {
+  display: grid;
+  align-content: start;
+  overflow: auto;
+  padding: .5rem;
+}
+
+@media (max-width: 42rem) {
+  .phi-ngua-layout .game-breadcrumb { display: none; }
+}
+
+@media (orientation: portrait) and (max-width: 42rem) {
+  .game.phi-ngua-layout { width: min(calc(100% + 1rem), 40rem); }
+  .phi-ngua-layout .game-objective { margin-block-end: .375rem; line-height: 1.4; }
+}
+
+@media (max-width: 18rem) {
+  .site-header:has(+ .game-page > .phi-ngua-layout) { flex-wrap: wrap; }
+  .phi-ngua-layout .phi-ngua-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .phi-ngua-layout ~ .game-related .game-list { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (orientation: landscape) and (min-width: 36rem) and (min-height: 21rem) and (max-height: 28rem),
+       (min-width: 80rem) and (min-height: 46rem) {
+  .game.phi-ngua-layout {
+    display: grid;
+    align-items: start;
+    width: min(100%, 88rem);
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(70.5%, 62rem, calc((100svh - 16rem) / .59375))) minmax(0, 1fr);
+    column-gap: .625rem;
+  }
+
+  .phi-ngua-layout .game-breadcrumb,
+  .phi-ngua-layout .game-guide,
+  .phi-ngua-layout noscript { grid-column: 1 / -1; }
+  .phi-ngua-layout .phi-ngua-stats { grid-column: 1; min-width: 0; }
+  .phi-ngua-layout .phi-ngua-action-surface { grid-column: 2; }
+  .phi-ngua-layout .phi-ngua-side { grid-column: 3; align-self: end; }
+  .phi-ngua-layout .phi-ngua-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .phi-ngua-layout .game-toolbar > :is(a, button) { white-space: normal; text-align: center; }
+  .phi-ngua-layout .game-toolbar-library { margin-inline-end: 0; }
+}
+
+@media (orientation: landscape) and (min-width: 36rem) and (min-height: 21rem) and (max-height: 28rem) {
+  .game.phi-ngua-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(53%, calc((100svh - 10.75rem) / .59375))) minmax(0, 1fr);
+    column-gap: .375rem;
+  }
+  .phi-ngua-layout .game-breadcrumb { display: none; }
+  .phi-ngua-layout .game-heading h1 { font-size: 1.375rem; }
+  .phi-ngua-layout .game-meta { gap: .25rem; margin-block-end: .25rem; font-size: .8125rem; }
+  .phi-ngua-layout .game-meta .game-guide-link { margin: 0; padding-inline: .375rem; }
+  .phi-ngua-layout .game-meta .game-category-link { padding-inline: .25rem; }
+  /* The opening card already states both actions; prioritize the racing HUD. */
+  .phi-ngua-layout .game-objective { display: none; }
+  .phi-ngua-layout .phi-ngua-hud .stat-chip { padding-block: .1875rem; }
+  .phi-ngua-layout #round-status:not(.sr-only) { margin-block-start: 0; min-block-size: calc(3 * 1.35em + .75rem); }
+  .phi-ngua-layout .game-toolbar > :is(a, button) { min-block-size: max(44px, var(--touch)); }
+}
+
 .phi-ngua-game canvas {
   display: block;
   width: 100%;

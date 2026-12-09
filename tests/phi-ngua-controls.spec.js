@@ -95,8 +95,10 @@ test('Phi ngựa disables race actions at the finish and retains the existing re
   await start(page);
   await page.clock.runFor(10000);
   await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'finished');
-  await expect(page.getByRole('button', { name: 'Tăng tốc', exact: true })).toBeDisabled();
-  await expect(page.getByRole('button', { name: 'Nhảy', exact: true })).toBeDisabled();
+  for (const control of ['#speed-up', '#jump']) {
+    await expect(page.locator(control)).toBeDisabled();
+    await expect(page.locator(control)).toBeHidden();
+  }
   expect(Number(await page.evaluate(() => localStorage.getItem('tobirift:phi-ngua:best'))))
     .toBe(Number.parseInt(await page.locator('#distance').textContent(), 10));
 });
@@ -105,26 +107,36 @@ for (const [width, height] of [[667, 375], [640, 360]]) {
   test.describe(`Phi ngựa in short landscape at ${width}×${height}`, () => {
     test.use({ viewport: { width, height }, hasTouch: true, isMobile: true });
 
-    for (const initialTop of [48, 120]) {
-      test(`keeps the whole track and controls visible after starting with the track at y=${initialTop}`, async ({ page }) => {
+    for (const wheel of [false, true]) {
+      test(`keeps the whole track and controls visible after starting ${wheel ? "past the sticky header" : "from page top"}`, async ({ page }) => {
         await page.emulateMedia({ reducedMotion: 'reduce' });
         await ready(page);
         await page.evaluate(() => document.fonts.ready.then(() => undefined));
 
-        // Put the Start button in view while testing both branches of nearest
-        // scrolling: the action surface begins above or below the header inset.
         const track = page.locator('#track');
-        await track.evaluate((canvas, top) => {
-          window.scrollBy({ top: canvas.getBoundingClientRect().top - top, behavior: 'instant' });
-        }, initialTop);
-        const before = await track.boundingBox();
-        expect(Math.abs(before.y - initialTop)).toBeLessThanOrEqual(1);
+        const fresh = await track.boundingBox();
+        const headerBottom = await page.locator('.site-header').evaluate(header => header.getBoundingClientRect().bottom);
+        if (wheel) {
+          await page.mouse.move(3, 120);
+          await page.mouse.wheel(0, Math.round(fresh.y - headerBottom + 12));
+          await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(0);
+          expect((await track.boundingBox()).y).toBeLessThan(headerBottom);
+        } else {
+          expect(await page.evaluate(() => window.scrollY)).toBe(0);
+          expect(fresh.y).toBeGreaterThanOrEqual(headerBottom);
+        }
         const startButton = page.getByRole('button', { name: 'Bắt đầu', exact: true });
         await expect(startButton).toBeInViewport({ ratio: 1 });
         const overlayScroll = await page.locator('#game-overlay').evaluate(overlay => overlay.scrollTop);
         expect(overlayScroll).toBe(0);
-        expect(Math.abs((await track.boundingBox()).y - initialTop)).toBeLessThanOrEqual(1);
-        await start(page);
+        const point = await startButton.evaluate(button => {
+          const box = button.getBoundingClientRect();
+          const x = box.x + box.width / 2;
+          const y = box.y + box.height / 2;
+          return { x, y, hit: button.contains(document.elementFromPoint(x, y)) };
+        });
+        expect(point.hit).toBe(true);
+        await page.touchscreen.tap(point.x, point.y);
         await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
 
         const board = await track.boundingBox();
@@ -190,8 +202,13 @@ test.describe('Phi ngựa on a roomy desktop', () => {
     expect(board.width).toBeGreaterThanOrEqual(960);
     expect(board.width).toBeLessThanOrEqual(992);
     expect(board.height / board.width).toBeCloseTo(380 / 640, 3);
-    expect(Math.abs(hud.x - board.x)).toBeLessThan(1);
-    expect(Math.abs(hud.width - board.width)).toBeLessThan(1);
+    const rail = await page.locator('.phi-ngua-side').boundingBox();
+    expect(Math.abs(board.x + board.width / 2 - 780)).toBeLessThan(1);
+    expect(hud.x + hud.width).toBeLessThan(board.x);
+    expect(rail.x).toBeGreaterThan(board.x + board.width);
+    expect(Math.abs(hud.width - rail.width)).toBeLessThan(1);
+    expect(hud.y + hud.height).toBeLessThanOrEqual(918);
+    expect(rail.y + rail.height).toBeLessThanOrEqual(918);
     expect(Math.abs(controls.x - board.x)).toBeLessThan(1);
     expect(Math.abs(controls.width - board.width)).toBeLessThan(1);
     expect(board.y).toBeGreaterThanOrEqual(0);
