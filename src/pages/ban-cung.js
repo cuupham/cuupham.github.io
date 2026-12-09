@@ -16,6 +16,12 @@ const TARGET_RINGS = [
 
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#range');
+const game = playArea.closest('.ban-cung-game');
+const siteHeader = document.querySelector('.site-header');
+const hud = game.querySelector('.ban-cung-hud');
+const toolbarRestart = game.querySelector('[data-game-restart]');
+// Cached legacy CSS never opts into the new deliberate refit.
+const deck = getComputedStyle(game).getPropertyValue('--ban-cung-deck').trim() === 'ready';
 const context = canvas.getContext('2d');
 const { width, height } = canvas;
 const overlay = document.querySelector('#game-overlay');
@@ -93,6 +99,40 @@ function updateHud() {
   bestOutput.value = best;
 }
 
+function revealRange(control) {
+  const fullscreen = document.fullscreenElement === game;
+  const viewport = window.visualViewport;
+  const offset = viewport?.offsetTop ?? 0;
+  const top = Math.max(offset, fullscreen ? 0 : siteHeader.getBoundingClientRect().bottom);
+  const bottom = offset + (viewport?.height ?? window.innerHeight);
+  const available = bottom - top;
+  if (available <= 0) return;
+  const bounds = control.getBoundingClientRect();
+  const scroller = fullscreen ? game : window;
+  let first = bounds.top;
+  let last = bounds.bottom;
+  if (control === canvas) {
+    const hudBounds = hud.getBoundingClientRect();
+    const deckTop = Math.min(first, hudBounds.top);
+    const deckBottom = Math.max(last, hudBounds.bottom);
+    if (deckBottom - deckTop <= available) {
+      first = deckTop;
+      last = deckBottom;
+    } else if (bounds.height > available) {
+      // In the natural large-text fallback, keep the target and bow together
+      // when possible; when not, expose the interactive bow area first.
+      const bow = bounds.top + bounds.height * BOW_Y / height;
+      const target = bounds.top + bounds.height * TARGET_Y / height;
+      const inset = Math.min(20, available / 8);
+      first = bow - inset;
+      last = bow + inset;
+      if (last - target + inset <= available) first = target - inset;
+    }
+  }
+  const delta = first < top ? first - top : Math.max(0, last - bottom);
+  if (delta) scroller.scrollBy({ top: delta, behavior: 'instant' });
+}
+
 function startRound() {
   if (isPlaying()) return;
   unlockAudio();
@@ -117,10 +157,12 @@ function startRound() {
   status.textContent = 'Đang chơi. Giữ để kéo cung.';
   updateHud();
   paint(now);
+  if (deck) revealRange(canvas);
   requestAnimationFrame(tick);
 }
 
 function finishRound() {
+  const ownedFocus = [canvas, toolbarRestart].includes(document.activeElement);
   playArea.dataset.phase = 'finished';
   canvas.tabIndex = -1;
   gameStatus.textContent = 'Đã bắn hết 10 lượt!';
@@ -129,7 +171,12 @@ function finishRound() {
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (ownedFocus) {
+    restartButton.focus({ preventScroll: true });
+    if (deck) requestAnimationFrame(() => {
+      if (document.activeElement === restartButton) revealRange(restartButton);
+    });
+  }
 }
 
 function travelAt(now) {
@@ -330,6 +377,11 @@ function cancelDraw() {
 
 startButton.addEventListener('click', startRound);
 restartButton.addEventListener('click', startRound);
+
+if (deck) document.addEventListener('fullscreenchange', () => {
+  const control = document.activeElement;
+  if ((isPlaying() && control === canvas) || control === restartButton) revealRange(control);
+});
 
 canvas.addEventListener('keydown', event => {
   if (!isPlaying() || event.altKey || event.ctrlKey || event.metaKey) return;
