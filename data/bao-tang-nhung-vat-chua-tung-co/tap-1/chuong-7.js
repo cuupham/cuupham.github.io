@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư cất máy. Hôm qua anh muốn một người có chức trách nói mọi việc đều ổn. Hôm nay anh mang về một chữ ký chỉ rõ những gì chưa ổn và những gì người ký chưa biết. Tờ giấy mỏng hơn một lời bảo lãnh, nhưng anh không phải giả vờ nó chịu được toàn bộ sức nặng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Võ Liên ký tờ ghi chú tiếp nhận tại bàn gần cửa, còn Dư giữ bản hợp đồng trong túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
