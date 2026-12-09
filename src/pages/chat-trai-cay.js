@@ -30,6 +30,8 @@ const summary = document.querySelector('#game-summary');
 const feedback = document.querySelector('#round-status');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
+const game = board.closest('[data-game-id]');
+const toolbarRestart = game.querySelector('[data-game-restart]');
 
 const sky = context.createLinearGradient(0, 0, 0, height);
 sky.addColorStop(0, '#102b2b');
@@ -287,7 +289,31 @@ function stopPointer() {
   resetCombo();
 }
 
+function focusPlayTarget(target) {
+  target.focus({ preventScroll: true });
+  if (getComputedStyle(overlay).position !== 'static') return;
+
+  // In the stacked fallback, only deliberate play or owned focus can reveal a target.
+  const fullscreen = document.fullscreenElement === game;
+  const viewport = window.visualViewport;
+  const topEdge = viewport?.offsetTop ?? 0;
+  const headerBottom = fullscreen ? 0 : document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+  const top = Math.max(topEdge, headerBottom);
+  const bottom = topEdge + (viewport?.height ?? innerHeight);
+  if (bottom <= top) return;
+
+  const rect = target.getBoundingClientRect();
+  const room = bottom - top;
+  const visible = Math.min(rect.bottom, bottom) - Math.max(rect.top, top);
+  if (visible >= Math.min(rect.height, room) - 1) return;
+
+  const offset = Math.min(8, room - rect.height) / 2;
+  (fullscreen ? game : window).scrollBy({ top: rect.top - top - offset, behavior: 'instant' });
+}
+
 function finish(message) {
+  const focus = document.activeElement;
+  const ownsFocus = focus === canvas || (focus === toolbarRestart && game.hasAttribute('data-fruit-slice-deck'));
   board.dataset.phase = 'finished';
   cancelAnimationFrame(frameId);
   stopPointer();
@@ -296,9 +322,14 @@ function finish(message) {
   canvas.tabIndex = -1;
   feedback.textContent = '';
   status.textContent = message;
-  summary.textContent = `Điểm: ${score} · Trái đã chém: ${fruitCount} · Kỷ lục: ${best}`;
+  summary.textContent = `Điểm: ${score} · Trái đã chém: ${fruitCount}`;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (ownsFocus) {
+    // Shared result details become visible in a mutation observer before the fallback measures Replay.
+    queueMicrotask(() => {
+      if (!overlay.hidden) focusPlayTarget(restartButton);
+    });
+  }
 }
 
 function startRound() {
@@ -325,7 +356,7 @@ function startRound() {
   restartButton.hidden = false;
   setFeedback('Đang chơi', startedAt);
   draw(startedAt);
-  canvas.focus({ preventScroll: true });
+  focusPlayTarget(canvas);
   frameId = requestAnimationFrame(animate);
 }
 
