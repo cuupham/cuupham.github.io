@@ -29,6 +29,14 @@ async function clickVisible(page, locator, touch) {
   await (touch ? page.touchscreen.tap(hit.x, hit.y) : page.mouse.click(hit.x, hit.y));
 }
 
+async function returnToChoices(page) {
+  for (let i = 0; i < 8; i++) {
+    if (await page.evaluate(selector => document.activeElement.matches(selector), choices)) return;
+    await page.keyboard.press('Shift+Tab');
+  }
+  expect(await page.evaluate(selector => document.activeElement.matches(selector), choices)).toBe(true);
+}
+
 async function checkDeck(page, scroll = 0) {
   const facts = await page.evaluate(() => {
     const fullscreen = document.fullscreenElement;
@@ -171,15 +179,31 @@ test('pre-scrolled start, key shortcuts, native fullscreen and replay preserve t
   await clickVisible(page, fullscreen, false);
   await expect(fullscreen).toHaveAttribute('aria-pressed', 'true');
   await checkDeck(page, null);
-
+  await expect(fullscreen).toBeFocused();
+  await page.evaluate(() => {
+    window.fullscreenDigit = undefined;
+    window.addEventListener('keydown', event => {
+      if (event.key === '1') window.fullscreenDigit = event.defaultPrevented;
+    }, { once:true });
+  });
+  await page.keyboard.press('1');
+  expect(await page.evaluate(() => fullscreenDigit)).toBe(false);
+  await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+  await expect(page.locator('#game-summary')).toBeEmpty();
+  await returnToChoices(page);
   await page.keyboard.press('1');
   await expect(page.locator('#score')).toHaveText('0');
   await expect(page.locator('#game-summary')).toHaveText('Đoán sai. Chỗ trốn là Dưới gầm bàn.');
   await expect(page.locator('[data-spot="wardrobe"]')).toHaveAttribute('data-result', 'wrong');
   await clickVisible(page, fullscreen, false);
   await expect(fullscreen).toHaveAttribute('aria-pressed', 'false');
+  await expect(fullscreen).toBeFocused();
   await checkDeck(page, null);
   await page.clock.runFor(1400);
+  await page.keyboard.press('6');
+  await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+  await expect(page.locator('#score')).toHaveText('0');
+  await returnToChoices(page);
 
   for (let round = 2; round <= 10; round++) {
     await expect(page.locator('#round')).toHaveText(`${round}/10`);
