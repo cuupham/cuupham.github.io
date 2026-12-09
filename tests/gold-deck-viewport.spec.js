@@ -9,8 +9,9 @@ const SCREENS = [
   { width: 2048, height: 780, minMine: 820 },
   { width: 390, height: 844, minMine: 300, touch: true },
   { width: 320, height: 700, minMine: 240, touch: true },
-  { width: 667, height: 375, minMine: 220, touch: true },
-  { width: 640, height: 360, minMine: 220, touch: true },
+  { width: 844, height: 390, minMine: 330, minActiveMine: 440, touch: true },
+  { width: 667, height: 375, minMine: 220, minActiveMine: 400, touch: true },
+  { width: 640, height: 360, minMine: 220, minActiveMine: 380, touch: true },
 ];
 
 async function ready(page, colorScheme = 'dark') {
@@ -38,20 +39,22 @@ async function fullBox(page, selector) {
   const element = page.locator(selector);
   await expect(element, selector).toBeInViewport({ ratio: 1 });
   const box = await element.boundingBox();
-  const header = await page.locator('.site-header').boundingBox();
-  expect(box.y, `${selector} below the visible header`).toBeGreaterThanOrEqual(header.y + header.height);
+  const headerBottom = await page.evaluate(() => document.fullscreenElement
+    ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom);
+  expect(box.y, `${selector} below the visible header`).toBeGreaterThanOrEqual(headerBottom);
   return box;
 }
 
-async function press(page, selector, touch) {
+async function press(page, selector, touch, edge = false) {
   const element = page.locator(selector);
   await expect(element, selector).toBeEnabled();
   await fullBox(page, selector);
-  const center = await element.evaluate(button => {
+  const center = await element.evaluate((button, edge) => {
     const box = button.getBoundingClientRect();
-    const x = box.left + box.width / 2, y = box.top + box.height / 2;
+    const x = box.left + (edge ? box.width - 6 : box.width / 2);
+    const y = box.top + (edge ? box.height - 6 : box.height / 2);
     return { x, y, hit: button.contains(document.elementFromPoint(x, y)) };
-  });
+  }, edge);
   // Unlike a locator click these coordinate events cannot hide an
   // off-screen control by automatically scrolling it into view.
   expect(center.hit, `${selector} receives the raw pointer`).toBe(true);
@@ -61,7 +64,7 @@ async function press(page, selector, touch) {
   await noScroll(page, `after ${selector}`);
 }
 
-async function testCanvas(page, { width, minMine, touch }) {
+async function testCanvas(page, { width, minMine }) {
   const canvas = page.locator('#gold-canvas');
   expect(await canvas.evaluate(mine => Math.abs(mine.height - mine.width * 520 / 800)))
     .toBeLessThanOrEqual(1);
@@ -81,6 +84,37 @@ async function testActionSizes(page) {
     expect(Math.abs(box.height - boxes[0].height)).toBeLessThanOrEqual(1);
     expect(Math.abs(box.width - boxes[0].width)).toBeLessThanOrEqual(1);
   }
+}
+
+async function testRails(page, screen) {
+  const hud = await fullBox(page, '#play-area > #gold-mine-hud');
+  const tools = await fullBox(page, '.game-toolbar');
+  const canvas = await fullBox(page, '#gold-canvas');
+  const actions = await fullBox(page, '#game-actions');
+  const feedback = await fullBox(page, '#gold-event');
+  expect(canvas.width).toBeGreaterThanOrEqual(screen.minActiveMine);
+  expect(hud.width).toBeCloseTo(actions.width, 1);
+  expect(hud.x + hud.width).toBeLessThan(canvas.x);
+  expect(canvas.x + canvas.width).toBeLessThan(actions.x);
+  expect(actions.x).toBeCloseTo(feedback.x, 1);
+  expect(actions.y + actions.height).toBeLessThan(feedback.y);
+  expect(tools.y + tools.height).toBeLessThan(hud.y);
+  expect(tools.x).toBeGreaterThanOrEqual(hud.x - 1);
+  expect(tools.x + tools.width).toBeLessThanOrEqual(hud.x + hud.width + 1);
+  const targets = await page.locator('.game-toolbar > button, #game-actions > button').evaluateAll(buttons =>
+    buttons.map(button => {
+      const r = button.getBoundingClientRect();
+      const hits = [[6,6],[r.width-6,6],[6,r.height-6],[r.width-6,r.height-6]].every(([x,y]) =>
+        button.contains(document.elementFromPoint(r.left+x,r.top+y)));
+      return { width: r.width, height: r.height, hits };
+    }),
+  );
+  expect(targets).toHaveLength(6);
+  for (const { width, height, hits } of targets) {
+    expect(Math.min(width, height)).toBeGreaterThanOrEqual(44);
+    expect(hits).toBe(true);
+  }
+  return canvas;
 }
 
 for (const screen of SCREENS) {
@@ -108,22 +142,27 @@ for (const screen of SCREENS) {
       await testActionSizes(page);
       const hud = await fullBox(page, '#play-area > #gold-mine-hud');
       const canvas = await fullBox(page, '#gold-canvas');
-      expect(Math.abs(hud.width - canvas.width)).toBeLessThanOrEqual(1);
-      expect(Math.abs(hud.y + hud.height - canvas.y)).toBeLessThanOrEqual(1);
+      if (screen.minActiveMine) await testRails(page, screen);
+      else {
+        expect(Math.abs(hud.width - canvas.width)).toBeLessThanOrEqual(1);
+        expect(Math.abs(hud.y + hud.height - canvas.y)).toBeLessThanOrEqual(1);
+      }
       for (const stat of ['#level', '#score', '#target', '#time', '#dynamite-count']) await fullBox(page, stat);
       await expect(page.locator('#drop-hook')).toHaveAccessibleName('Thả móc');
       await expect(page.locator('#use-dynamite')).toBeDisabled();
-      await press(page, '#drop-hook', touch);
+      await press(page, '#drop-hook', touch, Boolean(screen.minActiveMine));
       await expect(page.locator('#drop-hook')).toHaveAttribute('data-reeling', '');
-      await press(page, '#gold-pause', touch);
+      await press(page, '#gold-pause', touch, Boolean(screen.minActiveMine));
       await expect(playArea).toHaveAttribute('data-phase', 'paused');
+      if (screen.minActiveMine) expect(await testRails(page, screen)).toEqual(canvas);
       await fullBox(page, '#gold-opening-guide');
       const remaining = await timer.textContent();
       await page.clock.fastForward(4_000);
       await expect(timer).toHaveText(remaining);
       await expect(page.locator('#gold-resume')).toHaveAccessibleName('Tiếp tục');
-      await press(page, '#gold-resume', touch);
+      await press(page, '#gold-resume', touch, Boolean(screen.minActiveMine));
       await expect(playArea).toHaveAttribute('data-phase', 'playing');
+      if (screen.minActiveMine) expect(await testRails(page, screen)).toEqual(canvas);
 
       if (touch) {
         // A single timed-out shot cannot meet the first mine's quota.
@@ -150,7 +189,7 @@ for (const screen of SCREENS) {
   });
 }
 
-for (const width of [320, 640, 1560]) {
+for (const width of [320, 640, 844, 1560]) {
   const { height, touch = false } = SCREENS.find(screen => screen.width === width);
   for (const theme of ['light', 'dark']) {
     test.describe(`Gold Miner HUD contrast at ${width}×${height}, ${theme}`, () => {
@@ -217,4 +256,98 @@ for (const width of [320, 640, 1560]) {
       });
     });
   }
+}
+
+for (const width of [640, 844]) {
+  const screen = SCREENS.find(size => size.width === width);
+  test.describe(`Gold Miner native fullscreen rails at ${width}×${screen.height}`, () => {
+    test.use({ viewport: { width, height: screen.height }, isMobile: true, hasTouch: true });
+    test('edge controls remain reachable, tab order stays intact, and fullscreen does not reset the mine', async ({ page }) => {
+      await ready(page, 'light');
+      await press(page, '#start', true);
+      const original = await testRails(page, screen);
+      await expect(page.locator('#drop-hook')).toBeFocused();
+      await page.keyboard.press('Shift+Tab');
+      await expect(page.locator('.game-fullscreen')).toBeFocused();
+      await page.keyboard.press('Shift+Tab');
+      await expect(page.locator('#gold-sound')).toBeFocused();
+      await page.keyboard.press('Shift+Tab');
+      await expect(page.locator('#gold-reset')).toBeFocused();
+      await page.keyboard.press('Tab');
+      await page.keyboard.press('Tab');
+      await page.keyboard.press('Tab');
+      await expect(page.locator('#drop-hook')).toBeFocused();
+      await page.keyboard.press('Tab');
+      await expect(page.locator('#gold-pause')).toBeFocused(); // Disabled TNT doesn't take Tab.
+      await page.clock.runFor(1800);
+      await expect(page.locator('#time')).toHaveText('59 giây');
+      await press(page, '.game-fullscreen', true, true);
+      await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'true');
+      await expect.poll(() => page.evaluate(() => document.fullscreenElement?.dataset.gameId)).toBe('dao-vang');
+      const wider = await testRails(page, screen);
+      expect(wider.width).toBeGreaterThanOrEqual(original.width - 1);
+      await expect(page.locator('#time')).toHaveText('59 giây');
+      await press(page, '.game-fullscreen', true, true);
+      await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'false');
+      expect(await testRails(page, screen)).toEqual(original);
+      await expect(page.locator('#time')).toHaveText('59 giây');
+    });
+  });
+}
+
+test.describe('Gold Miner short landscape at 640×320', () => {
+  test.use({ viewport: { width: 640, height: 320 }, isMobile: true, hasTouch: true });
+  test('the equal rails and complete board fit even near the minimum supported height', async ({ page }) => {
+    await ready(page);
+    // The existing extra-short opening has its own scroller. Use that
+    // without moving the document; the active rail layout then fits whole.
+    await page.locator('.gold-mine-overlay').evaluate(overlay => { overlay.scrollTop = overlay.scrollHeight; });
+    await press(page, '#start', true);
+    await testRails(page, { minActiveMine: 330 });
+    await noScroll(page, 'whole low landscape view');
+  });
+});
+
+for (const font of [20, 32]) {
+  test(`Gold Miner enlarged ${font}px browser default falls back to scrollable, nonoverlapping controls`, async ({ page }) => {
+    await page.setViewportSize({ width: 640, height: 360 });
+    const cdp = await page.context().newCDPSession(page);
+    try {
+      await cdp.send('Page.setFontSizes', { fontSizes: { standard: font } });
+      await ready(page);
+      expect(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize)).toBe(`${font}px`);
+      await page.locator('#start').click();
+      await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'playing');
+      const stage = page.locator('.game-stage');
+      await expect(stage).toHaveCSS('display', 'flex');
+      const { overflow, box, stats } = await stage.evaluate(el => {
+        const get = e => e.getBoundingClientRect();
+        const hull = get(el);
+        return {
+          overflow: document.documentElement.scrollWidth - innerWidth,
+          box: { left: hull.left, right: hull.right },
+          stats: [...el.querySelectorAll('.gold-mine-hud .stat-chip > *')].map(e => {
+            const range = document.createRange();
+            range.selectNodeContents(e);
+            const rect = range.getBoundingClientRect(), outer = get(e.closest('.stat-chip'));
+            return { left: rect.left - outer.left, right: outer.right - rect.right };
+          }),
+        };
+      });
+      expect(overflow).toBe(0);
+      expect(box.left).toBeGreaterThanOrEqual(0);
+      expect(box.right).toBeLessThanOrEqual(640);
+      expect(stats).toHaveLength(10);
+      expect(stats.every(({ left, right }) => left >= -1 && right >= -1)).toBe(true);
+      for (const selector of ['#drop-hook', '#gold-pause']) {
+        const control = page.locator(selector);
+        await control.evaluate(button => button.scrollIntoView({ block: 'center', behavior: 'instant' }));
+        await expect(control).toBeInViewport({ ratio: 1 });
+        const bounds = await control.boundingBox();
+        expect(Math.min(bounds.width, bounds.height)).toBeGreaterThanOrEqual(44);
+      }
+    } finally {
+      await cdp.detach();
+    }
+  });
 }
