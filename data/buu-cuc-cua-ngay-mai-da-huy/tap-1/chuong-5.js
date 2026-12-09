@@ -30,3 +30,18 @@ export const CHUONG = {
     "Vân gật đầu. Cô chạy xuống dốc nhẹ tay hơn lúc sáng, nhưng túi thư trên vai chưa hề nhẹ đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân và cha đỡ bà An lên bậc cuối dẫn tới mái hiên nhà bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
