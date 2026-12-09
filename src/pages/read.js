@@ -13,7 +13,7 @@ import {
   READER_THEMES,
   FONT_FAMILY_LABELS,
   READER_THEME_LABELS,
-} from '../features/novel/reader-settings.js';
+} from '../features/novel/reader-settings.js?v=20261209-reader-history';
 import {
   saveProgress,
   getProgress,
@@ -55,20 +55,27 @@ const settingsPanel = document.querySelector('#reader-settings');
 const navBottomInner = document.querySelector('#chapter-nav-bottom-inner');
 
 const settings = loadSettings();
+const nutCaiDat = [];
 // Nền đen khi site ở chế độ tối chỉ là trạng thái hiển thị.
 // Không ghi đè lựa chọn đọc đã lưu khi chuyển giao diện hoặc đổi cỡ chữ.
-function dongBoNenDoc() {
+function dongBoCaiDatDoc() {
   const toi = document.documentElement.dataset.theme === 'dark';
   const theme = toi ? 'den' : settings.theme === 'den' ? DEFAULT_SETTINGS.theme : settings.theme;
+  const hienThi = { ...settings, theme };
   document.documentElement.dataset.readerTheme = theme;
-  applySettings(readerEl, { ...settings, theme });
-  settingsPanel.querySelectorAll('[data-reader-theme-option]').forEach((button) => {
-    button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === theme));
-  });
+  applySettings(readerEl, hienThi);
+  for (const { button, khoa, giaTri } of nutCaiDat) {
+    button.setAttribute('aria-pressed', String(hienThi[khoa] === giaTri));
+  }
 }
-dongBoNenDoc();
-new MutationObserver(dongBoNenDoc)
+dongBoCaiDatDoc();
+new MutationObserver(dongBoCaiDatDoc)
   .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+window.addEventListener('pageshow', (event) => {
+  if (!event.persisted) return;
+  Object.assign(settings, loadSettings(settings));
+  dongBoCaiDatDoc();
+});
 
 const story = STORIES.find((s) => s.id === storyId);
 let thongTinTruyen = null;
@@ -311,12 +318,12 @@ document.querySelector('#chapter-nav-bottom').hidden = !truoc && !sau;
 
 // ---------- Cài đặt đọc (Aa) ----------
 
-function taoNhomTuyChon(khoa, nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) {
+function taoNhomTuyChon(khoa, nhan, cacGiaTri, onChon, dinhDang) {
   const group = document.createElement('div');
   group.className = 'setting-group';
   group.setAttribute('role', 'group');
   const label = document.createElement('span');
-  label.id = `reader-setting-${khoa}`;
+  label.id = `reader-setting-${khoa.replace(/[A-Z]/g, (chu) => `-${chu.toLowerCase()}`)}`;
   label.textContent = nhan;
   group.setAttribute('aria-labelledby', label.id);
   const row = document.createElement('div');
@@ -324,14 +331,9 @@ function taoNhomTuyChon(khoa, nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) 
   for (const giaTri of cacGiaTri) {
     const btn = document.createElement('button');
     btn.type = 'button';
-    if (READER_THEMES.includes(giaTri)) btn.dataset.readerThemeOption = giaTri;
     btn.textContent = dinhDang ? dinhDang(giaTri) : String(giaTri);
-    btn.setAttribute('aria-pressed', String(giaTri === giaTriHienTai));
-    btn.addEventListener('click', () => {
-      onChon(giaTri);
-      row.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', 'false'));
-      btn.setAttribute('aria-pressed', 'true');
-    });
+    nutCaiDat.push({ button: btn, khoa, giaTri });
+    btn.addEventListener('click', () => onChon(giaTri));
     row.append(btn);
   }
   group.append(label, row);
@@ -339,9 +341,10 @@ function taoNhomTuyChon(khoa, nhan, cacGiaTri, giaTriHienTai, onChon, dinhDang) 
 }
 
 function capNhatCaiDat(patch) {
-  Object.assign(settings, patch);
+  // Chỉ sửa lựa chọn vừa bấm, kể cả khi tab này giữ bản cài đặt cũ.
+  Object.assign(settings, loadSettings(settings), patch);
   saveSettings(settings);
-  dongBoNenDoc();
+  dongBoCaiDatDoc();
 }
 
 function chonNenDoc(theme) {
@@ -349,21 +352,24 @@ function chonNenDoc(theme) {
   const giaoDien = nenToi ? 'dark' : 'light';
   if (document.documentElement.dataset.theme !== giaoDien) setSiteTheme(giaoDien);
   // Chế độ tối lưu ở cài đặt giao diện; giữ lại nền sáng lần trước.
-  if (nenToi) dongBoNenDoc();
+  if (nenToi) {
+    Object.assign(settings, loadSettings(settings));
+    dongBoCaiDatDoc();
+  }
   else capNhatCaiDat({ theme });
 }
 
 settingsPanel.append(
-  taoNhomTuyChon('font-size', 'Cỡ chữ', FONT_SIZES, settings.fontSize, (v) => capNhatCaiDat({ fontSize: v }), (v) => `${v}px`),
-  taoNhomTuyChon('line-height', 'Giãn dòng', LINE_HEIGHTS, settings.lineHeight, (v) => capNhatCaiDat({ lineHeight: v })),
-  taoNhomTuyChon('font-family', 'Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
-  taoNhomTuyChon('theme', 'Nền đọc', READER_THEMES, settings.theme, chonNenDoc, (v) => READER_THEME_LABELS[v]),
+  taoNhomTuyChon('fontSize', 'Cỡ chữ', FONT_SIZES, (v) => capNhatCaiDat({ fontSize: v }), (v) => `${v}px`),
+  taoNhomTuyChon('lineHeight', 'Giãn dòng', LINE_HEIGHTS, (v) => capNhatCaiDat({ lineHeight: v })),
+  taoNhomTuyChon('fontFamily', 'Font chữ', FONT_FAMILIES, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
+  taoNhomTuyChon('theme', 'Nền đọc', READER_THEMES, chonNenDoc, (v) => READER_THEME_LABELS[v]),
 );
 const nenDocHint = document.createElement('p');
 nenDocHint.className = 'reader-theme-hint';
 nenDocHint.textContent = 'Trắng và Sepia dùng giao diện sáng. Đen dùng giao diện tối.';
 settingsPanel.append(nenDocHint);
-dongBoNenDoc();
+dongBoCaiDatDoc();
 
 settingsBtn.addEventListener('click', () => {
   const mo = settingsPanel.hidden;
