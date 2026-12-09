@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên cất giấy vào bìa riêng. Căn phòng đã có ba ngày yên nước. Để nó không biến mất vào ngày thứ tư, cô cần biết thứ gì được thanh toán mỗi khi một người bị máy coi là không còn ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đóng dấu ở mép sổ tiếp nhận trong khi Miên giữ giấy và Định đặt tay lên nắp hộp chưa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

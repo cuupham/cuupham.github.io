@@ -29,3 +29,18 @@ export const CHUONG = {
     "Không có vạch nào lệch. Phía sau, cổng Bến Tro tắt hẳn; phía trước chỉ còn đường ray ánh sáng dẫn tới ga kế. Kha ghi giờ rời bến vào ô đầu của hành trình, để trống ô nơi ở lâu dài. An đặt chiếc đĩa nhỏ cạnh ô ấy, không giục anh điền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cầm nửa chiếc nắp hộp sạch đứng cạnh Đào Kha, nhìn sân ga Bến Tro lùi dần qua ô kính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

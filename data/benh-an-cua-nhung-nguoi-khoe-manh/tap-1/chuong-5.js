@@ -22,3 +22,18 @@ export const CHUONG = {
     "Buồng đã có người nhận ông Lý. Tâm vào phòng xét nghiệm, mở lại tờ hẹn của ngày mai. Lượt đầu ngày mang tên một người đã thu xếp nghỉ làm từ tuần trước. Anh vừa tính chèn ông Lý vào đầu sổ thì nghe tiếng bánh xe của cô hộ lý đẩy qua khe cửa, đều và chậm. Anh không chèn tên chỉ để tờ giấy trông đã có người lo. Anh để tên người kia ở nguyên dòng cũ, gọi sang phòng khám hỏi xem buổi sáng ai sẽ thực sự có mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở cửa buồng theo dõi, ông Lý tự trao chiếc áo khoác cho người đội trưởng nhờ mang về cho cháu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

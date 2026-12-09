@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, anh nặn phần chân mẫu đầu tiên, cố ý giữ nét khắc sâu đủ còn sau khi tráng men. Hạnh mang trả cuộn mút chưa dùng để giảm tiền treo. Trước khi đi, chị đặt bản in của mình cạnh bản mới: cùng một hình ghép, hai mục đích khác nhau. Họ chưa có lời giải cho tờ cũ. Ít nhất, từ hôm nay, không ai trong xưởng sẽ vô tình làm cho nó thành sự thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư chồng lệch hai tờ giấy can, để lộ chân bình và miệng bát đến từ hai hiện vật khác nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Thêu nhìn về phía buồng cũ bên kia sân. Cô đã hỏi tại sao dì không ngăn mình. Bây giờ mới có người chỉ ra rằng câu hỏi ấy còn thiếu một đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch005.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ôm Tín trước cửa nhà; cậu bé vẫn cầm chiếc thoi vừa mài nhẵn cho mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch005-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
