@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ngoài hành lang, anh lấy ba tờ khai úp mặt lên bàn. Trên tờ của ông Lý, kho cũ bên kia đê vừa thành một địa chỉ có thể tìm. Hai tờ còn lại vẫn chỉ có tên xưởng. Tâm ghi lời mời gọi lại riêng, rồi gạch bỏ câu mở đầu anh đã định dùng sẵn về dãy mái tôn, để lời mời không dẫn người đọc tới một nơi họ chưa chọn kể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lê Lý dùng sợi thun đỏ buộc bản kê và bản chép bổ sung; Bùi Tâm ngồi cạnh túi bánh đã mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
