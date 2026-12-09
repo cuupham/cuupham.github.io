@@ -33,3 +33,18 @@ export const CHUONG = {
     "Cô trả chiếc chìa đỏ về tay người thợ, giữ chiếc mở tủ. Ngoài hành lang, người chờ tưới bắt đầu gọi tên vị chỉ huy mới. Nghi đem máy đo đi qua họ, mang theo một phương án nhỏ hơn lời hứa và một cửa gió vẫn chưa thuộc về ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đọc các vườn bị loại khỏi lượt nhận mưa vào máy ghi âm, bên tờ phương án đã thu hẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
