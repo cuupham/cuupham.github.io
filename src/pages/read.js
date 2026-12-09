@@ -24,7 +24,7 @@ import {
 import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlDocChuong, storySearchParams, nhanTap, soChuongTuId } from '../features/novel/story-data.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 
-initThemeToggle();
+const setSiteTheme = initThemeToggle();
 
 // Trì hoãn lưu vị trí sau mỗi lần cuộn.
 const PROGRESS_SAVE_DELAY_MS = 500;
@@ -63,7 +63,6 @@ function dongBoNenDoc() {
   document.documentElement.dataset.readerTheme = theme;
   applySettings(readerEl, { ...settings, theme });
   settingsPanel.querySelectorAll('[data-reader-theme-option]').forEach((button) => {
-    button.disabled = toi;
     button.setAttribute('aria-pressed', String(button.dataset.readerThemeOption === theme));
   });
   const hint = settingsPanel.querySelector('.reader-theme-hint');
@@ -347,15 +346,24 @@ function capNhatCaiDat(patch) {
   dongBoNenDoc();
 }
 
+function chonNenDoc(theme) {
+  if (document.documentElement.dataset.theme === 'dark') {
+    // Đen đang hiển thị. Bấm lại không xóa nền sáng đã lưu.
+    if (theme === 'den') return;
+    setSiteTheme('light');
+  }
+  capNhatCaiDat({ theme });
+}
+
 settingsPanel.append(
   taoNhomTuyChon('font-size', 'Cỡ chữ', FONT_SIZES, settings.fontSize, (v) => capNhatCaiDat({ fontSize: v }), (v) => `${v}px`),
   taoNhomTuyChon('line-height', 'Giãn dòng', LINE_HEIGHTS, settings.lineHeight, (v) => capNhatCaiDat({ lineHeight: v })),
   taoNhomTuyChon('font-family', 'Font chữ', FONT_FAMILIES, settings.fontFamily, (v) => capNhatCaiDat({ fontFamily: v }), (v) => FONT_FAMILY_LABELS[v]),
-  taoNhomTuyChon('theme', 'Nền đọc', READER_THEMES, settings.theme, (v) => capNhatCaiDat({ theme: v }), (v) => READER_THEME_LABELS[v]),
+  taoNhomTuyChon('theme', 'Nền đọc', READER_THEMES, settings.theme, chonNenDoc, (v) => READER_THEME_LABELS[v]),
 );
 const nenDocHint = document.createElement('p');
 nenDocHint.className = 'reader-theme-hint';
-nenDocHint.textContent = 'Chuyển giao diện sang sáng để chọn nền đọc.';
+nenDocHint.textContent = 'Chọn Trắng hoặc Sepia sẽ chuyển giao diện sang sáng.';
 settingsPanel.append(nenDocHint);
 dongBoNenDoc();
 
