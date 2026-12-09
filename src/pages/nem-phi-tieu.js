@@ -15,12 +15,15 @@ const RINGS = [
 ];
 
 const game = document.querySelector('.game');
+const reference = game.querySelector('.nem-phi-tieu-reference');
 const controls = game.querySelector('#controls');
 const canvas = game.querySelector('#dartboard');
 const ctx = canvas.getContext('2d');
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const summary = game.querySelector('#game-summary');
+const legend = game.querySelector('#ring-legend');
+const restart = game.querySelector('[data-game-restart]');
 const startButton = game.querySelector('#start');
 const throwButton = game.querySelector('#throw');
 const scoreOutput = game.querySelector('#score');
@@ -38,6 +41,8 @@ let roundStartedAt = 0;
 let boardPosition = 0.5;
 let dartOffset = null;
 let frame;
+let board;
+let referenceWidth;
 let audio;
 
 function loadBest() {
@@ -85,13 +90,33 @@ function beep(frequency, delay = 0) {
   } catch {}
 }
 
-function boardGeometry() {
+// Sample the former canvas dimensions, independent of the visible arena.
+// Uniformly project both radius and rail to keep time inside every ring intact.
+function resizeBoard() {
+  const available = document.fullscreenElement === game
+    ? game.clientWidth
+    : document.documentElement.clientWidth;
+  if (available !== referenceWidth) {
+    referenceWidth = available;
+    reference.style.setProperty('--dart-viewport-width', `${available}px`);
+  }
   const width = canvas.clientWidth;
   const height = canvas.clientHeight;
-  const radius = Math.min(height * 0.33, width * 0.18);
-  const margin = radius + 8;
-  const boardX = margin + boardPosition * (width - 2 * margin);
-  return { width, height, radius, boardX };
+  const logicalWidth = reference.clientWidth;
+  const logicalRadius = Math.min(reference.clientHeight * .33, logicalWidth * .18);
+  const margin = logicalRadius + 8;
+  const scale = Math.min(width / logicalWidth, height / (2 * margin));
+  board = {
+    width,
+    height,
+    radius: logicalRadius * scale,
+    span: (logicalWidth - 2 * margin) * scale,
+  };
+  draw();
+}
+
+function boardGeometry() {
+  return { ...board, boardX: board.width / 2 + (boardPosition - .5) * board.span };
 }
 
 function drawDart(tipX, tipY, radius) {
@@ -187,13 +212,15 @@ function startRound() {
   animate(roundStartedAt);
 }
 
-function endGame(points) {
+function endGame() {
   phase = 'finished';
-  const focusWasOnGame = game.contains(document.activeElement);
+  const focusWasOnGame = [throwButton, restart].includes(document.activeElement);
   status.textContent = 'Đã ném đủ 10 lượt!';
-  summary.textContent = `Tổng điểm: ${score} · Trúng tâm: ${bullseyes} · Kỷ lục: ${best} · Lượt cuối: ${points} điểm`;
+  summary.textContent = `Tổng điểm: ${score} · Trúng tâm: ${bullseyes}`;
   startButton.textContent = 'Chơi lại';
-  controls.inert = true;
+  controls.hidden = true;
+  restart.hidden = true;
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
   if (focusWasOnGame) startButton.focus({ preventScroll: true });
 }
@@ -217,38 +244,61 @@ function throwDart() {
   draw();
 
   const outcome = points === 100 ? 'Trúng tâm' : points ? 'Trúng bia' : 'Trượt';
-  result.textContent = `${outcome} · Lượt vừa ném: ${points} điểm`;
+  result.dataset.outcome = points === 100 ? 'bullseye' : points ? 'hit' : 'miss';
+  result.textContent = `${outcome} · ${points} điểm`;
   beep(420);
   if (points) beep(points === 100 ? 880 : 620, 0.1);
 
   setTimeout(() => {
     if (throwsLeft > 0) startRound();
-    else endGame(points);
+    else endGame();
   }, RESULT_DURATION);
 }
 
 startButton.addEventListener('click', () => {
+  if (phase !== 'ready' && phase !== 'finished') return;
+  const active = document.activeElement;
   score = 0;
   throwsLeft = TOTAL_THROWS;
   bullseyes = 0;
   best = Math.max(best, loadBest());
   renderHud();
-  result.textContent = 'Đang chơi · Điểm lượt vừa ném: —';
+  result.dataset.outcome = 'aim';
+  result.textContent = 'Canh bia qua tâm ngắm!';
   overlay.hidden = true;
-  controls.inert = false;
-  throwButton.focus({ preventScroll: true });
+  overlay.dataset.gameState = 'running';
+  controls.hidden = false;
+  restart.hidden = false;
+  if (active === document.body || game.contains(active)) throwButton.focus({ preventScroll: true });
   startRound();
 });
 
 throwButton.addEventListener('click', throwDart);
-canvas.addEventListener('click', throwDart);
-document.addEventListener('keydown', event => {
-  if (event.code !== 'Space' || event.altKey || event.ctrlKey || event.metaKey ||
-      (phase !== 'playing' && phase !== 'result')) return;
-  if (event.target !== throwButton && event.target.closest('a, button, input, select, textarea, [contenteditable]')) return;
+canvas.addEventListener('click', () => {
+  if (phase !== 'playing' && phase !== 'result') return;
+  throwButton.focus({ preventScroll: true });
+  if (phase === 'playing') throwDart();
+});
+game.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+  if (event.target === startButton && event.repeat && ['Space', 'Enter'].includes(event.code)) {
+    event.preventDefault();
+  }
+  if (event.target !== throwButton || event.code !== 'Space') return;
   event.preventDefault();
   if (!event.repeat) throwDart();
 });
 
-new ResizeObserver(draw).observe(canvas);
+legend.replaceChildren(...RINGS.map((ring, index) => {
+  const item = document.createElement('li');
+  item.style.setProperty('--ring-paint', ring.color);
+  item.textContent = index === 0 ? `Tâm ${ring.points}` : ring.points;
+  return item;
+}));
+const observer = new ResizeObserver(resizeBoard);
+observer.observe(canvas);
+observer.observe(reference);
+observer.observe(document.documentElement);
+document.addEventListener('fullscreenchange', resizeBoard);
+resizeBoard();
 renderHud();
