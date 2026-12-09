@@ -28,7 +28,7 @@
       try {
         var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
         document.documentElement.dataset.readerTheme = tobiriftTheme === 'dark' ? 'den'
-          : ['trang', 'sepia', 'den'].includes(readerTheme) ? readerTheme : 'sepia';
+          : ['trang', 'sepia'].includes(readerTheme) ? readerTheme : 'sepia';
       } catch (e) {}
     }
   </script>
@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/read.css?v=20261208-reader-measure">
-  <script type="module" src="/src/pages/read.js?v=20261208-settings-group"></script>
+  <script type="module" src="/src/pages/read.js?v=20261209-reader-theme-sync"></script>
 </head>
 <body>
   <header class="site-header shell">
