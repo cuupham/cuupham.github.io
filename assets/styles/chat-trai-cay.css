@@ -114,3 +114,192 @@
 @media (pointer: coarse) {
   .chat-trai-cay-keys { display: none; }
 }
+
+.shell.fruit-slice-page {
+  width: min(100% - 1.5rem, 76rem);
+  padding-block-start: .5rem;
+}
+
+.chat-trai-cay-game[data-fruit-slice-deck] {
+  --game-inline-limit: 76rem;
+  --fruit-gap: .375rem;
+  --fruit-stage: 25rem;
+  width: min(100%, var(--game-inline-limit));
+}
+
+.chat-trai-cay-game[data-fruit-slice-deck]:fullscreen {
+  padding-block: .5rem;
+  padding-inline: max(.75rem, (100% - var(--game-inline-limit)) / 2);
+}
+
+.fruit-slice-deck,
+.fruit-slice-summary,
+.fruit-slice-side {
+  display: grid;
+  align-content: start;
+  gap: var(--fruit-gap);
+  min-width: 0;
+}
+
+.fruit-slice-deck {
+  width: min(100%, var(--fruit-stage));
+  margin: 0 auto var(--space-2);
+}
+
+.chat-trai-cay-game[data-fruit-slice-deck] .game-heading { margin: 0; }
+.fruit-slice-deck h1 { font-size: clamp(1.375rem, 4vw, 2.5rem); }
+
+.fruit-slice-summary .hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.fruit-slice-summary .hud .stat-chip {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  padding: .25rem .1875rem;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.fruit-slice-summary .hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+
+.fruit-slice-summary .hud .stat-chip > span {
+  font-size: .75rem;
+  line-height: 1.3;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.fruit-slice-summary .hud .stat-chip output {
+  color: var(--ink);
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+}
+
+.fruit-slice-deck .chat-trai-cay-board { min-width: 0; align-self: start; }
+.fruit-slice-deck #game-canvas { min-height: 0; aspect-ratio: 600 / 460; }
+
+.fruit-slice-feedback {
+  display: grid;
+  align-content: center;
+  min-block-size: calc(3.75em + .5rem + 2px);
+  margin: 0;
+  padding: .25rem .375rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .8125rem;
+  font-weight: 750;
+  line-height: 1.25;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.fruit-slice-feedback:empty { background: transparent; border-color: transparent; }
+
+.fruit-slice-guide {
+  display: grid;
+  gap: .25rem;
+  color: var(--muted);
+  font-size: .75rem;
+  line-height: 1.35;
+}
+
+.fruit-slice-guide :is(h2,p) { margin: 0; }
+.fruit-slice-guide h2 { color: var(--ink); font-size: .875rem; }
+
+.fruit-slice-deck .game-toolbar {
+  display: grid;
+  grid-template-columns: minmax(var(--touch), 1fr) var(--touch) minmax(var(--touch), 1fr);
+  gap: .25rem;
+  margin: 0;
+}
+
+.fruit-slice-deck .game-toolbar > :is(a,button) {
+  margin: 0;
+  padding-inline: .25rem;
+  font-size: .75rem;
+  white-space: normal;
+  text-align: center;
+}
+
+.chat-trai-cay-game[data-fruit-slice-deck]:not(:has(.chat-trai-cay-board[data-phase="playing"])) .game-toolbar > [data-game-restart] {
+  visibility: hidden;
+}
+
+.fruit-slice-deck .game-overlay {
+  padding: .375rem;
+  background: #102b2b61;
+}
+
+.fruit-slice-deck .game-overlay [data-game-cta] { touch-action: manipulation; }
+.fruit-slice-deck .overlay-panel { gap: .25rem; padding: .375rem; }
+.fruit-slice-deck .game-overlay p { font-size: .9375rem; line-height: 1.35; }
+.fruit-slice-deck .game-overlay .game-end-record { font-size: .8125rem; }
+
+@media (min-width: 38rem) and (min-height: 21rem) and (orientation: landscape),
+       (min-width: 64rem) and (min-height: 42rem) {
+  .chat-trai-cay-game[data-fruit-slice-deck] {
+    --fruit-stage: min(41rem, (100svh - 6rem) * 600 / 460);
+  }
+
+  .chat-trai-cay-game[data-fruit-slice-deck]:fullscreen {
+    --fruit-stage: min(49rem, (100svh - 1.25rem) * 600 / 460);
+  }
+
+  .fruit-slice-deck {
+    width: 100%;
+    grid-template-columns: minmax(8rem, 1fr) minmax(0, var(--fruit-stage)) minmax(8rem, 1fr);
+  }
+
+  .fruit-slice-summary, .fruit-slice-side { width: min(100%, 14rem); justify-self: center; }
+
+  .fruit-slice-summary .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fruit-slice-summary .hud .stat-chip:nth-child(n + 3) { border-block-start: 1px solid var(--line); }
+  .fruit-slice-summary .hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+
+  .fruit-slice-deck .game-toolbar { grid-template-columns: minmax(var(--touch), 1fr) var(--touch); }
+  .fruit-slice-deck .game-toolbar > [data-game-restart] { grid-column: 1 / -1; grid-row: 2; }
+  .fruit-slice-deck .game-toolbar > .game-fullscreen { grid-column: 2; }
+}
+
+@media (min-width: 38rem) and (max-width: 51.999rem) and (min-height: 21rem) and (orientation: landscape) {
+  /* Reserve two timer lines when the rail wraps “60 giây” but not “0 giây”. */
+  .fruit-slice-summary .hud #time-left { min-block-size: 2.7em; font-size: .9375rem; }
+  .fruit-slice-guide { gap: .125rem; }
+  .fruit-slice-guide p > span { display: block; }
+  .fruit-slice-feedback { min-block-size: calc(2.5em + .5rem + 2px); padding-inline: .25rem; font-size: .75rem; }
+}
+
+@media (min-width: 64rem) and (min-height: 42rem) {
+  .fruit-slice-deck { align-items: center; }
+  .fruit-slice-feedback { min-block-size: calc(2.5em + .5rem + 2px); }
+}
+
+@media (max-width: 18rem) {
+  .site-header.fruit-slice-header { flex-wrap: wrap; }
+  .fruit-slice-page .game-related .game-list { grid-template-columns: minmax(0, 1fr); }
+  .fruit-slice-summary .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fruit-slice-summary .hud .stat-chip:nth-child(n + 3) { border-block-start: 1px solid var(--line); }
+  .fruit-slice-summary .hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+  .fruit-slice-deck .game-toolbar { grid-template-columns: minmax(var(--touch), 1fr) var(--touch); }
+  .fruit-slice-deck .game-toolbar > [data-game-restart] { grid-column: 1 / -1; grid-row: 2; }
+  .fruit-slice-deck .game-toolbar > .game-fullscreen { grid-column: 2; }
+}
+
+@media (max-height: 20.999rem) and (orientation: landscape) {
+  .chat-trai-cay-game[data-fruit-slice-deck] {
+    --fruit-stage: min(25rem, max(14rem, (100svh - 4.75rem) * 600 / 460));
+  }
+}
+
+@media (max-width: 18rem), (max-height: 20.999rem) and (orientation: landscape) {
+  .fruit-slice-deck .game-overlay { position: static; background: var(--arcade); }
+}
