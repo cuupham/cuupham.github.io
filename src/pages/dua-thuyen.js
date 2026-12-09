@@ -27,7 +27,7 @@ const summary = document.querySelector('#game-summary');
 const roundStatus = document.querySelector('#round-status');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
-const resumeButton = document.querySelector('#boat-resume');
+const toolbarRestartButton = game.querySelector('.game-toolbar > [data-game-restart="restart"]');
 const modeSelect = document.querySelector('#boat-mode');
 const modeNote = document.querySelector('#boat-mode-note');
 const scoreOutput = document.querySelector('#score');
@@ -315,9 +315,9 @@ function draw() {
 function updateModeNote() {
   const selectedMode = MODE[modeSelect.value] ?? MODE.classic;
   const detail = selectedMode.record
-    ? 'dòng nước nhanh dần. Có ghi kỷ lục.'
-    : 'dòng chậm và ít vật cản hơn. Không ghi kỷ lục.';
-  modeNote.textContent = `${selectedMode.lives} mạng, ${detail}`;
+    ? 'Nước nhanh dần. Có ghi kỷ lục.'
+    : 'Nước chậm, ít vật cản. Không ghi kỷ lục.';
+  modeNote.textContent = `${selectedMode.lives} mạng. ${detail}`;
 }
 
 function setPhase(next) {
@@ -327,7 +327,6 @@ function setPhase(next) {
   modeSelect.disabled = next === 'playing' || next === 'paused';
   startButton.hidden = next !== 'idle';
   restartButton.hidden = next !== 'over';
-  resumeButton.hidden = next !== 'paused';
   overlay.hidden = next === 'playing';
   controls.sync(next);
 }
@@ -338,7 +337,34 @@ function stopLoop() {
   previousTime = undefined;
 }
 
+function focusRaceAction(target) {
+  target.focus({ preventScroll: true });
+  // Only the stacked fallback can put the controls and river on different screens.
+  if (getComputedStyle(overlay).position !== 'static') return;
+  const fullscreen = document.fullscreenElement === game;
+  const viewport = window.visualViewport;
+  const viewportTop = viewport?.offsetTop ?? 0;
+  const headerBottom = fullscreen ? 0 : document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+  const top = Math.max(viewportTop, headerBottom);
+  const bottom = viewportTop + (viewport?.height ?? innerHeight);
+  if (bottom <= top) return;
+  const bounds = target.getBoundingClientRect();
+  const room = bottom - top;
+  const visible = Math.min(bounds.bottom, bottom) - Math.max(bounds.top, top);
+  const middle = (bounds.top + bounds.bottom) / 2;
+  const isBoard = target === canvas;
+  const required = isBoard ? Math.min(bounds.height, room) * .7 : Math.min(bounds.height, room) - 1;
+  if (visible >= required && middle >= top && middle <= bottom) return;
+  // On a tall-enough screen leave room below the river for the steering pad.
+  const spare = room - bounds.height;
+  const offset = isBoard && spare >= 0 ? Math.min(8, spare) : spare / 2;
+  (fullscreen ? game : window).scrollBy({ top: bounds.top - top - offset, behavior: 'instant' });
+}
+
 function finish() {
+  const active = document.activeElement;
+  const raceHadFocus = active === canvas || active === toolbarRestartButton
+    || (game.contains(active) && active?.matches('button:is([data-lane-step], [data-lane-pause])'));
   stopLoop();
   saveBest();
   beep(120, 52, .36);
@@ -347,7 +373,7 @@ function finish() {
   summary.textContent = mode.record ? result : `${result} Ván luyện không ghi kỷ lục.`;
   setPhase('over');
   roundStatus.textContent = 'Đã hết mạng. Ván chơi kết thúc.';
-  restartButton.focus({ preventScroll: true });
+  if (raceHadFocus) focusRaceAction(restartButton);
 }
 
 function tick(time) {
@@ -383,7 +409,7 @@ function start() {
   updateHud();
   spawnRows();
   draw();
-  canvas.focus({ preventScroll: true });
+  focusRaceAction(canvas);
   frame = requestAnimationFrame(tick);
 }
 
@@ -403,7 +429,7 @@ function resume() {
   openAudio();
   setPhase('playing');
   roundStatus.textContent = mode.record ? 'Đang xuôi dòng.' : 'Đang luyện lái.';
-  canvas.focus({ preventScroll: true });
+  focusRaceAction(canvas);
   frame = requestAnimationFrame(tick);
 }
 
@@ -430,7 +456,6 @@ const controls = bindLaneControls({
 
 startButton.addEventListener('click', start);
 restartButton.addEventListener('click', start);
-resumeButton.addEventListener('click', resume);
 modeSelect.addEventListener('change', updateModeNote);
 window.addEventListener('pagehide', () => {
   saveBest();
