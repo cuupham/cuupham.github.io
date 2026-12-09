@@ -237,12 +237,18 @@ guessForm.addEventListener('submit', event => {
   if (Number.isInteger(guessInput.valueAsNumber)) submitGuess(guessInput.valueAsNumber);
 });
 
-document.addEventListener('keydown', event => {
-  if (playArea.dataset.phase !== 'guessing' || event.target === guessInput) return;
-  if (event.repeat || event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+function handleChoiceShortcut(event) {
+  if (playArea.dataset.phase !== 'guessing' || event.defaultPrevented || event.repeat ||
+      event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== document.activeElement || (event.target !== status && !answerButtons.includes(event.target))) return;
   if (!/^[1-4]$/.test(event.key)) return;
   event.preventDefault();
   submitGuess(Number(answerButtons[Number(event.key) - 1].value));
-});
+}
+
+// Keep the default keyboard path from the focused status, and the native
+// number field and navigation separate from the four answer shortcuts.
+status.addEventListener('keydown', handleChoiceShortcut);
+choices.addEventListener('keydown', handleChoiceShortcut);
 
 bestOutput.value = best;
