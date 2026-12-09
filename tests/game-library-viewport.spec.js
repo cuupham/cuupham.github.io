@@ -262,7 +262,7 @@ test('320px sort fits its longest selected label without clipping or moving the 
   const before = await geometry(page);
   const sort = page.getByRole('combobox', { name: 'Sắp xếp' });
   await sort.selectOption('score');
-  await expect(sort.locator('option:checked')).toHaveText('Điểm cao nhất');
+  await expect(sort.locator('option:checked')).toHaveText('Có kỷ lục trước');
   await expect(page).toHaveURL(url => url.searchParams.get('sort') === 'score');
   const fit = await sort.evaluate(element => ({
     content: [element.scrollWidth, element.scrollHeight],
