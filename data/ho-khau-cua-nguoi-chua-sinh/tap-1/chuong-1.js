@@ -31,3 +31,18 @@ export const CHUONG = {
     "Hạnh vẫn ngồi ngoài quầy, lấy khăn lau mồ hôi cho con. Miên quay lại, đưa chị phiếu hẹn có số tiếp nhận và tên mình. Rồi cô mang căn phòng đã có người sống vào nơi người ta cất những bản đồ cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lê Miên giữ tờ giấy úp trên bản đồ dưới kính quầy hộ tịch; phía đối diện, Hạnh bế con đang ngủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -21,7 +21,11 @@ for(const [name,path,ready] of surfaces) for(const width of [1440,390]) for(cons
   }
   if(name==='detail' && width===390) {
    expect((await page.locator('#story-title').boundingBox()).y).toBeLessThan(260);
-   await expect(page.locator('#story-content > .novel-artwork')).toBeHidden();
+   const art = page.locator('#story-content > .novel-artwork');
+   if (await art.count()) {
+    await expect(art).toBeVisible();
+    expect((await art.boundingBox()).y).toBeGreaterThan((await page.locator('#link-doc-dau').boundingBox()).y);
+   }
    await expect(page.locator('#link-doc-dau')).toBeInViewport();
    await expect(page.locator('#story-hero .story-cover')).toBeVisible();
   }

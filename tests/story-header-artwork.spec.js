@@ -1,0 +1,56 @@
+const { test, expect } = require('@playwright/test');
+const importSource = require('./import-source.js');
+
+for (const width of [390, 1440]) {
+  test(`story banners use canonical responsive assets at ${width}px`, async ({ page, request }) => {
+    test.setTimeout(90_000);
+    const { STORIES } = await importSource('../data/stories.js');
+    const withBanner = STORIES.filter(story => story.anhDauTrang);
+    expect(withBanner.length).toBeGreaterThanOrEqual(18);
+    await page.setViewportSize({ width, height: 900 });
+    for (const story of withBanner) {
+      const art = story.anhDauTrang;
+      const result = await page.goto('/' + story.trangChiTiet);
+      expect(result.ok()).toBe(true);
+      const banner = page.locator('#story-content > .novel-artwork');
+      const image = banner.locator('img');
+      const action = page.locator('#link-doc-dau');
+      await expect(action).toBeVisible();
+      await expect(image).toBeVisible();
+      await expect(image).toHaveAttribute('alt', art.alt);
+      await expect(image).toHaveAttribute('width', String(art.width));
+      const variant = width === 390 ? art.variants[0] : art;
+      await expect.poll(async () => image.evaluate(im => im.complete && im.naturalWidth > 0 ? new URL(im.currentSrc).pathname : null))
+        .toBe('/' + variant.path);
+      const response = await request.get('/' + variant.path);
+      expect(response.ok()).toBe(true);
+      expect(response.headers()['content-type']).toMatch(/^image\/webp\b/);
+      const [bannerBox, actionBox] = await Promise.all([banner.boundingBox(), action.boundingBox()]);
+      if (width === 390) expect(bannerBox.y).toBeGreaterThan(actionBox.y + actionBox.height);
+      else expect(bannerBox.y + bannerBox.height).toBeLessThanOrEqual(actionBox.y);
+    }
+  });
+}
+
+for (const id of ['ho-khau-cua-nguoi-chua-sinh', 'ga-cuoi-khong-co-trai-dat']) {
+  test(`chapter art for ${id} follows the verified scene and loads the mobile image`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    const { CHUONG } = await importSource(`../data/${id}/tap-1/chuong-1.js`);
+    const art = CHUONG.minhHoa;
+    await page.goto(`/truyen/read.html?story=${id}&tap=tap-1&chuong=chuong-1`);
+    const body = page.locator('#chapter-body');
+    const image = body.locator('.novel-artwork img');
+    await expect(image).toHaveAttribute('alt', art.alt);
+    await expect(image).toHaveAttribute('loading', 'lazy');
+    expect(await image.evaluate(im => {
+      let count = 0;
+      for (let node = im.parentElement.previousElementSibling; node; node = node.previousElementSibling) {
+        if (node.tagName === 'P') count++;
+      }
+      return count;
+    })).toBe(art.sauDoan);
+    await image.scrollIntoViewIfNeeded();
+    await expect.poll(async () => image.evaluate(im => im.complete && im.naturalWidth > 0 ? new URL(im.currentSrc).pathname : null))
+      .toBe('/' + art.variants[0].path);
+  });
+}
