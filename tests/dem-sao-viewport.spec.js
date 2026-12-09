@@ -29,11 +29,13 @@ function metrics(page) {
 }
 
 function expectSameStage(actual, expected) {
-  const { y, top, bottom, ...geometry } = actual;
-  const { y: expectedY, top: expectedTop, bottom: expectedBottom, ...expectedGeometry } = expected;
+  const { y, top, bottom, height, ...geometry } = actual;
+  const { y: expectedY, top: expectedTop, bottom: expectedBottom, height: expectedHeight, ...expectedGeometry } = expected;
   expect(geometry).toEqual(expectedGeometry);
-  // Chromium reports tiny fractional vertical offsets during phase changes.
-  // Keep dimensions and horizontal placement exact; reject vertical movement of 1/32 CSS px or more.
+  // Chromium may report 220px as 220 ± 2^-16 during phase changes. Preserve
+  // horizontal geometry exactly and keep the height bound below a 1/64px layout step.
+  expect(Math.abs(height - expectedHeight), 'play area height delta in CSS px').toBeLessThan(1 / 1024);
+  // Keep rejecting vertical movement of 1/32 CSS px or more.
   const verticalTolerance = 1 / 32;
   for (const [edge, value, reference] of [['y', y, expectedY], ['top', top, expectedTop], ['bottom', bottom, expectedBottom]]) {
     expect(Math.abs(value - reference), 'play area ' + edge + ' offset in CSS px').toBeLessThan(verticalTolerance);
@@ -49,6 +51,13 @@ test('stage comparison accepts measured subpixel noise but rejects real movement
   expect(() => expectSameStage(withOffset(1 / 32), stage)).toThrow();
   expect(() => expectSameStage(withOffset(1), stage)).toThrow();
   expect(() => expectSameStage({ ...stage, width: stage.width - 1 }, stage)).toThrow();
+
+  const shortStage = { ...stage, height: 220, bottom: stage.top + 220 };
+  const withHeight = height => ({ ...shortStage, height, bottom: shortStage.top + height });
+  expectSameStage(withHeight(219.99998474121094), shortStage);
+  expectSameStage(withHeight(220.00001525878906), shortStage);
+  expect(() => expectSameStage(withHeight(220 + 1 / 1024), shortStage)).toThrow();
+  expect(() => expectSameStage(withHeight(220 - 1 / 64), shortStage)).toThrow();
 });
 
 function expectInView(rect, width, height, topEdge) {
