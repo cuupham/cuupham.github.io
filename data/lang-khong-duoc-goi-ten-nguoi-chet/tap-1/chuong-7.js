@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài ngưỡng, người ta ăn trong tiếng bát. Cuốn phả nằm sau cánh cửa khép, không nằm giữa mâm. Tín nhai chậm, thỉnh thoảng chạm tay vào cổ. Thêu kéo đĩa rau lại gần nó. Bữa ăn không trả tiếng cho ai, nhưng đến cuối, không người nào phải bỏ bát vì chưa được đọc tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch007.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến chia cơm ngoài ngưỡng từ đường; Đào và Tín đứng cạnh chiếc giỏ đựng bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch007-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
