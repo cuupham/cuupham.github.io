@@ -31,3 +31,18 @@ export const CHUONG = {
     "Dư đặt điện thoại xuống cạnh giấy can. Anh chưa mất khoản tiền nào ngoài buổi chiều, vẫn có thể trả ứng và từ chối. Anh viết thêm vào phiếu việc một yêu cầu chưa được khách nhận: bản sao phải mang dấu ở đáy. Sáng mai, trước khi nặn chiếc bát, anh sẽ hỏi lại điều đó trước mặt thầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch001.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong xưởng gốm, Trần Dư và thầy Lê Tấn đối chiếu đường cong của chiếc bát trên ảnh in bằng giấy can và một góc giẻ ẩm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch001-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
