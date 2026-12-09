@@ -3,8 +3,8 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-rows: repeat(4, minmax(0, 1fr));
   aspect-ratio: 1;
-  gap: clamp(.25rem, 1.5vw, .625rem);
-  padding: clamp(.5rem, 2vw, 1rem);
+  gap: clamp(.25rem, 1vw, .625rem);
+  padding: clamp(.375rem, 1.25vw, .875rem);
   background: var(--arcade);
   touch-action: manipulation;
 }
@@ -53,3 +53,171 @@
 
 .truot-so-cover i:empty { background: var(--arcade-grid); }
 .truot-so-cover i:last-child { background: var(--arcade-food); }
+
+/* Local opt-in deck. The rails mirror each other so the square stays centered. */
+.truot-so-page {
+  --gutter: clamp(.75rem, 2vw, 1.25rem);
+  padding-block-start: .375rem;
+}
+.truot-so[data-game-id] {
+  --truot-gap: clamp(.25rem, 1vw, .75rem);
+  --truot-size: clamp(12.75rem, calc(100svh - 21rem), 30rem);
+  --game-inline-limit: min(42rem, max(20rem, var(--truot-size)));
+  --game-cta-height: var(--touch);
+}
+.truot-so .game-breadcrumb { display: none; margin-block-end: .25rem; }
+.truot-so[data-game-id] .game-heading { margin: 0; }
+.truot-so .game-heading h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+.truot-so :is(.game-objective, [data-game-record], [data-game-played]) { display: none; }
+
+.truot-so-layout,
+.truot-so-setup,
+.truot-so-support {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  align-content: start;
+  min-width: 0;
+  gap: var(--truot-gap);
+}
+.truot-so-identity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem;
+}
+.truot-so .game-meta {
+  display: flex;
+  justify-content: end;
+  gap: .25rem;
+  margin: 0;
+}
+.truot-so .game-meta :is(.game-guide-link, .truot-so-guide-fallback) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch);
+  margin: 0;
+  padding: .25rem .5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.truot-so .truot-so-guide-fallback:hover { background: var(--accent-soft); }
+.truot-so .game-meta:has(.game-guide-link) .truot-so-guide-fallback { display: none; }
+
+.truot-so .hud {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: .25rem;
+  gap: .25rem;
+}
+.truot-so .hud .stat-chip {
+  min-width: 0;
+  min-height: 0;
+  align-content: center;
+  container-type: inline-size;
+  padding: .25rem .125rem;
+  gap: .125rem;
+  text-align: center;
+}
+.truot-so .hud .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+.truot-so .hud output {
+  font-size: clamp(.875rem, 2.5vw, 1.375rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+/* Fit the seven clock characters to the actual stat cell instead of the viewport. */
+.truot-so .hud :is(#time, #best-time) { font-size: clamp(.75rem, 20cqi, 1.375rem); }
+
+.truot-so-stage {
+  width: min(100%, var(--truot-size));
+  justify-self: center;
+  background: var(--arcade);
+}
+.truot-so #board:focus-visible { outline: 2px solid white; outline-offset: -3px; }
+/* A raised edge marks a legal tile in addition to the existing amber fill. */
+.truot-so-tile[aria-disabled="false"] { box-shadow: inset 0 -3px #8d501b; }
+
+.truot-so .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 22rem));
+  padding: .375rem;
+}
+.truot-so .overlay-panel {
+  min-width: 0;
+  padding: .5rem;
+  gap: .375rem;
+}
+.truot-so .game-overlay[data-game-end] .overlay-panel { gap: .375rem; }
+.truot-so #game-status { font-size: clamp(.875rem, 3vw, 1.25rem); line-height: 1.25; }
+.truot-so .game-end-record { font-size: .75rem; }
+.truot-so #start:disabled { opacity: .65; cursor: default; }
+.truot-so .game-end-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+.truot-so .game-end-links > a { min-width: 0; padding: .25rem; text-align: center; white-space: normal; }
+
+.truot-so .game-actions:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  gap: var(--truot-gap);
+}
+.truot-so .game-actions > button {
+  width: 100%;
+  min-height: var(--touch);
+  min-width: 0;
+  padding: .25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 700;
+}
+.truot-so .game-actions > button:hover { border-color: var(--accent); color: var(--accent); }
+.truot-so .game-actions:has(#replay[hidden]) #shuffle { grid-column: 1 / -1; }
+.truot-so-support :is(.game-toolbar, .game-guide, .game-hint) { margin: 0; }
+.truot-so-support .game-guide { padding: .5rem .625rem; }
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) {
+  .truot-so[data-game-id] {
+    --truot-size: clamp(12.75rem, calc(100svh - 8rem), 30rem);
+    --truot-rail: clamp(10.25rem, 22vw, 17rem);
+    --truot-rail-min: 9.25rem;
+    --game-inline-limit: calc(var(--truot-size) + 2 * (var(--truot-rail) + var(--truot-gap)));
+  }
+  .truot-so-layout {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, min(var(--truot-size), calc(100% - 2 * (var(--truot-rail-min) + var(--truot-gap)))))
+      minmax(0, 1fr);
+  }
+  .truot-so-identity { display: grid; justify-content: stretch; }
+  .truot-so .game-meta { justify-content: start; flex-wrap: wrap; }
+  .truot-so-support .game-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) var(--touch); }
+  .truot-so-support .game-toolbar-library { margin: 0; }
+}
+@media (min-width: 56rem) and (min-height: 31.01rem) {
+  .truot-so .game-breadcrumb { display: block; }
+  .truot-so .game-meta .game-category-link { display: none; }
+}
+@media (orientation: landscape) and (35rem <= width < 56rem),
+       (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .truot-so-page { --gutter: .5rem; }
+  .truot-so[data-game-id] {
+    --truot-size: clamp(12.75rem, calc(100svh - 5rem), 30rem);
+    --truot-rail: clamp(9rem, 27vw, 15rem);
+    --game-cta-width: min(100%, 8rem);
+  }
+  .truot-so .game-heading h1 { font-size: 1.375rem; }
+  .truot-so .game-meta :is(.game-category-link, .game-guide-link, .truot-so-guide-fallback) {
+    padding-inline: .375rem;
+    font-size: .8125rem;
+  }
+  .truot-so .hud output { font-size: .8125rem; }
+  .truot-so #board { gap: .375rem; padding: .5rem; }
+  .truot-so-support .game-toolbar-library { padding-inline: .25rem; }
+  .truot-so-support .game-hint { font-size: .8125rem; line-height: 1.45; }
+}

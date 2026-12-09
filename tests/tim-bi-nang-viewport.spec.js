@@ -123,12 +123,43 @@ test.describe('640×360 navigation links', () => {
     await expect(page.locator('#game-guide')).toContainText('đổi đĩa không tính lần mới');
   });
 
-  test('the metadata category opens the matching games library filter', async ({ page }) => {
-    await openGame(page);
-    await press(page, '.game-meta .game-category-link', true);
-    await expect(page).toHaveURL(/\/games\/\?cat=Tr%C3%AD\+tu%E1%BB%87#game-library-title$/);
-    await expect(page.locator('#game-library-title')).toBeVisible();
-  });
+  for (const delayed of [false, true]) {
+    test(`the metadata category opens and filters the games library (${delayed ? 'delayed' : 'normal'} mount)`, async ({ page }) => {
+      await openGame(page);
+      const name = 'Trí tuệ';
+      const category = page.locator('.game-meta .game-category-link');
+      await expect(category).toHaveAttribute('href', '/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title');
+      const destination = url => url.pathname === '/games/' &&
+        url.searchParams.get('cat') === name && url.hash === '#game-library-title';
+      const root = page.locator('html');
+      let release;
+      if (delayed) {
+        const hold = new Promise(resolve => { release = resolve; });
+        await page.route(url => url.pathname === '/src/pages/games.js', async request => {
+          await hold;
+          await request.continue();
+        });
+      }
+      try {
+        await press(page, '.game-meta .game-category-link', true);
+        if (delayed) {
+          await page.waitForURL(url => destination(url) && !url.searchParams.has('page'), { waitUntil: 'commit' });
+          await expect(page.locator('#game-loading')).toBeVisible();
+        }
+      } finally {
+        release?.();
+      }
+
+      // Mount renders page one and canonically adds page=1 without changing the linked filter or anchor.
+      await expect(root).toHaveAttribute('data-catalog-mounted', 'true');
+      await expect(page).toHaveURL(url => destination(url) && url.searchParams.get('page') === '1');
+      await expect(page.locator('#game-library-title')).toBeVisible();
+      await expect(page.getByRole('button', { name: /^Trí tuệ \(\d+\)$/ })).toHaveAttribute('aria-pressed', 'true');
+      const cards = page.locator('.game-list > li');
+      await expect(cards.first()).toBeVisible();
+      await expect(cards.locator('.game-card-genre')).toHaveText(Array(await cards.count()).fill(name));
+    });
+  }
 });
 
 test('fullscreen keeps the original start, keyboard controls and toolbar', async ({ page }) => {

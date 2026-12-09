@@ -189,3 +189,5 @@ board.addEventListener('keydown', event => {
 
 renderBest();
 renderBoard();
+status.textContent = 'Xếp 1–15, chừa ô trống ở góc dưới phải.';
+start.disabled = false;
