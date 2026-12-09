@@ -278,7 +278,10 @@ test.describe('Tìm kho báu short-landscape edge cases', () => {
       await expect(page.locator('#play-area #game-overlay')).toBeVisible();
       await expect(page.locator('.tim-kho-bau-result')).toBeEmpty();
       await expect(page.locator('#restart')).toBeFocused();
-      expect((await measure(page, '#restart')).hit).toBe(true);
+      // The fallback keeps the result in the stage and reveals Restart on the
+      // next animation frame. Keep the shared controls blocked until it fits.
+      await expect.poll(() => measure(page, '#restart'), { timeout: 1500 })
+        .toMatchObject({ inView: true, hit: true });
     } finally {
       release();
     }
