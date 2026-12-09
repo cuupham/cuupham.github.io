@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const { observeArt, expectWarm } = require('./count-fast-art-fixture');
 
 const objectBase = '/assets/images/games/game-objects/';
 
@@ -68,7 +69,9 @@ test.describe('local SVG object games on a narrow touch screen', () => {
   });
 
   test('Đếm nhanh serves the shared illustrations with countable cells and accessible names', async ({ page }) => {
+    await observeArt(page);
     await openGame(page, 'dem-nhanh');
+    await expectWarm(page, 'apple');
     await page.locator('#start').tap();
     const objects = page.locator('#objects');
     const images = objects.locator('img');
@@ -78,7 +81,7 @@ test.describe('local SVG object games on a narrow touch screen', () => {
 
     for (const [index, name] of labels.entries()) {
       await expect(page.locator('#question')).toHaveText(`Có bao nhiêu ${name}?`);
-      // Visible fallback tokens yield to the decoded art as an atomic batch.
+      // The originals were ready before this question and render immediately.
       await expect(images.first()).toBeVisible();
       await expectDecoded(images);
       const count = await objects.getByRole('img', { name, exact: true }).count();
@@ -90,6 +93,7 @@ test.describe('local SVG object games on a narrow touch screen', () => {
       const numbers = await answers.evaluateAll(buttons => buttons.map(button => button.lastElementChild.textContent));
       await answers.nth(numbers.indexOf(String(count))).tap();
       await expect(page.locator('#correct')).toHaveText(String(index + 1));
+      if (artIds[index + 1]) await expectWarm(page, artIds[index + 1]);
       await page.clock.runFor(851);
     }
   });

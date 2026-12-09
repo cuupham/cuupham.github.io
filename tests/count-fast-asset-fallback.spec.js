@@ -1,23 +1,30 @@
 const { test, expect } = require('@playwright/test');
+const { objectArt, sources, observeArt, artState, expectWarm } = require('./count-fast-art-fixture');
 
 const pagePath = '/games/dem-nhanh.html';
-const objectArt = /\/assets\/images\/games\/game-objects\/([a-z-]+)\.svg(?:\?.*)?$/;
 const apple = { name: 'quả táo', spots: ['1 / 2', '1 / 3', '1 / 4', '2 / 1'] };
 const star = { name: 'ngôi sao', spots: [...apple.spots, '2 / 2'] };
 
 test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' });
 
-async function start(page) {
+async function start(page, { dense = false, beforeStart } = {}) {
   await page.clock.install({ time: 0 });
   await page.clock.pauseAt(1_000);
-  // Fisher–Yates with a zero pick gives four apples then five stars at fixed distinct spots.
-  await page.addInitScript(() => { Math.random = () => 0; });
+  // First pick zero with later end-picks gives 16 apples, then four stars.
+  // All-zero picks retain the existing 4-apples/5-stars fixture.
+  await page.addInitScript(dense => {
+    let calls = 0;
+    Math.random = () => dense && calls++ > 0 ? .999 : 0;
+  }, dense);
   await page.goto(pagePath, { waitUntil: 'domcontentloaded' });
+  await page.evaluate(() => document.fonts.ready);
+  if (beforeStart) await beforeStart();
   const button = page.getByRole('button', { name: 'Bắt đầu', exact: true });
   await expect(button).toBeInViewport({ ratio: 1 });
   const { x, y, width, height } = await button.boundingBox();
   // Raw touch, not locator.tap(): don't scroll the board into place as a side effect.
-  await page.touchscreen.tap(x + width / 2, y + height / 2);
+  if (await page.evaluate(() => navigator.maxTouchPoints > 0)) await page.touchscreen.tap(x + width / 2, y + height / 2);
+  else await page.mouse.click(x + width / 2, y + height / 2);
   await expect(page.locator('#timer')).toHaveText('10 giây');
   await expect(page.locator('#question-number')).toHaveText('1/10');
 }
@@ -107,12 +114,131 @@ test('Đếm nhanh stays countable and keeps scoring and timing when every SVG r
   await expect(page.locator('#correct')).toHaveText('1');
 });
 
-test('Đếm nhanh ignores art from the previous question and replaces current silhouettes in the same slots', async ({ page }) => {
+async function rememberStimuli(page) {
+  await page.locator('#objects').evaluate(el => {
+    window.countStableWatch?.disconnect();
+    window.countStableNodes = [...el.children];
+    window.countStableChanges = 0;
+    window.countStableWatch = new MutationObserver(records => { window.countStableChanges += records.length; });
+    window.countStableWatch.observe(el, { childList: true, subtree: true, attributes: true });
+  });
+}
+
+async function expectSameStimuli(page) {
+  expect(await page.locator('#objects').evaluate(el => ({
+    changes: window.countStableChanges,
+    same: window.countStableNodes.length === el.children.length &&
+      window.countStableNodes.every((node, i) => node === el.children[i]),
+  }))).toEqual({ changes: 0, same: true });
+}
+
+const allCells = Array.from({ length: 16 }, (_, index) => `${Math.floor(index / 4) + 1} / ${index % 4 + 1}`);
+const fromTop = (name, count) => ({ name, spots: allCells.slice(0, count) });
+
+async function expectSource(page, file, count) {
+  const result = await page.locator('#objects > img').evaluateAll(images => images.map(img => [
+    new URL(img.currentSrc).pathname.split('/').at(-1), img.complete && img.naturalWidth > 0,
+  ]));
+  expect(result).toEqual(Array.from({ length: count }, () => [`${file}.svg`, true]));
+}
+
+async function advance(page, number) {
+  const count = await page.locator('#objects > *').count();
+  await answerCount(page, count);
+  await page.clock.runFor(850);
+  await expect(page.locator('#question-number')).toHaveText(`${number}/10`);
+}
+
+for (const [width, height] of [[320, 700], [640, 360], [1560, 918]]) {
+  test.describe(`Đếm nhanh art snapshot at ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, isMobile: width < 1000, hasTouch: width < 1000 });
+
+    test('successful art at 8 seconds cannot repaint the board or its verdict; actual images return on Q6 and Replay', async ({ page }) => {
+      const held = deferred();
+      const requests = await observeArt(page);
+      await page.route(/\/game-objects\/apple\.svg$/, async route => {
+        await held.wait;
+        await route.continue();
+      });
+
+      try {
+        await start(page, { dense: true, beforeStart: async () => {
+          await expect.poll(() => requests.slice()).toEqual(['apple']);
+          expect((await artState(page)).calls).toEqual(['apple']);
+        } });
+        await expect.poll(() => requests.slice()).toEqual(['apple', 'star']);
+        const opening = fromTop(apple.name, 16);
+        const centers = await expectOccupied(page, opening, 'fallback');
+        await rememberStimuli(page);
+        await page.clock.runFor(2_500);
+        await expect(page.locator('#timer')).toHaveText('8 giây');
+        const pixels = await page.locator('#objects').screenshot();
+
+        const successful = page.waitForResponse(response => objectArt.exec(response.url())?.[1] === 'apple' && response.ok());
+        held.release();
+        await expectWarm(page, 'apple');
+        await (await successful).finished();
+        expect(await expectOccupied(page, opening, 'fallback')).toEqual(centers);
+        await expectSameStimuli(page);
+        expect((await page.locator('#objects').screenshot()).equals(pixels)).toBe(true);
+        await expect(page.locator('#timer')).toHaveText('8 giây');
+
+        await answerCount(page, 16);
+        await expect(page.locator('#round-status')).toHaveText('Chính xác! +18 điểm.');
+        await expect(page.locator('#score')).toHaveText('18');
+        await expectWarm(page, 'star');
+        await page.clock.runFor(849);
+        await expect(page.locator('#question-number')).toHaveText('1/10');
+        await expectSameStimuli(page);
+        await page.clock.runFor(1);
+        await expect(page.locator('#question-number')).toHaveText('2/10');
+        await expectOccupied(page, fromTop(star.name, 4), 'loaded');
+        await expectSource(page, 'star', 4);
+        await expect(page.locator('#timer')).toHaveText('10 giây');
+
+        for (let next = 3; next <= 6; next++) {
+          await expectWarm(page, sources[(next - 1) % sources.length]);
+          await advance(page, next);
+        }
+        await expectOccupied(page, fromTop(apple.name, 8), 'loaded');
+        await expectSource(page, 'apple', 8);
+        await page.locator('#objects').evaluate(el => { window.countWarmApples = [...el.children]; });
+        for (let next = 7; next <= 10; next++) await advance(page, next);
+        await expectWarm(page, 'strawberry');
+        await rememberStimuli(page);
+        await answerCount(page, 12);
+        await page.clock.runFor(850);
+        await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'finished');
+        await expect(page.locator('#best')).toHaveText('198');
+        await expectSameStimuli(page);
+
+        const replay = page.locator('#restart');
+        const { x, y, width: w, height: h } = await replay.boundingBox();
+        if (width < 1000) await page.touchscreen.tap(x + w / 2, y + h / 2);
+        else await page.mouse.click(x + w / 2, y + h / 2);
+        await expectOccupied(page, fromTop(apple.name, 3), 'loaded');
+        await expectSource(page, 'apple', 3);
+        expect(await page.locator('#objects').evaluate(el => [...el.children].every((node, i) =>
+          node === window.countWarmApples[i]))).toBe(true);
+        const ready = await artState(page);
+        expect(ready.rejected).toEqual([]);
+        for (const art of sources) {
+          expect(ready.calls.filter(source => source === art)).toHaveLength(16);
+          expect(ready.decoded.filter(source => source === art)).toHaveLength(16);
+        }
+        expect(requests.slice().sort()).toEqual(sources.slice().sort());
+      } finally {
+        held.release();
+      }
+    });
+  });
+}
+
+test('Đếm nhanh skips art decoded after a different question started and never swaps that question’s fallback', async ({ page }) => {
   const pending = { apple: deferred(), star: deferred() };
-  const requested = new Set();
+  await observeArt(page);
   await page.route(objectArt, async route => {
     const [, type] = route.request().url().match(objectArt);
-    requested.add(type);
     if (pending[type]) await pending[type].wait;
     await route.continue();
   });
@@ -120,36 +246,81 @@ test('Đếm nhanh ignores art from the previous question and replaces current s
   try {
     await start(page);
     await expectOccupied(page, apple, 'fallback');
-    await expect.poll(() => requested.has('apple')).toBe(true);
-    await answerCount(page, apple.spots.length);
-    await expect(page.locator('#score')).toHaveText('20');
-    await page.clock.runFor(850);
-    await expect(page.locator('#question-number')).toHaveText('2/10');
-    const starCenters = await expectOccupied(page, star, 'fallback');
-    await expect.poll(() => requested.has('star')).toBe(true);
+    await advance(page, 2);
+    await expectOccupied(page, star, 'fallback');
+    await rememberStimuli(page);
     await page.clock.runFor(1_000);
     await expect(page.locator('#timer')).toHaveText('9 giây');
 
-    const staleApple = page.waitForResponse(response => objectArt.exec(response.url())?.[1] === 'apple' && response.ok());
     pending.apple.release();
-    await (await staleApple).finished();
+    await expectWarm(page, 'apple');
+    await expectSameStimuli(page);
     await expectOccupied(page, star, 'fallback');
-    await expect(page.locator('#objects').getByRole('img', { name: apple.name, exact: true })).toHaveCount(0);
-
-    const currentStar = page.waitForResponse(response => objectArt.exec(response.url())?.[1] === 'star' && response.ok());
     pending.star.release();
-    await (await currentStar).finished();
-    expect(await expectOccupied(page, star, 'loaded')).toEqual(starCenters);
-    const sources = await page.locator('#objects > img').evaluateAll(images =>
-      images.map(image => new URL(image.currentSrc).pathname.split('/').pop()));
-    expect(sources).toEqual(Array(star.spots.length).fill('star.svg'));
+    await expectWarm(page, 'star');
+    await expectSameStimuli(page);
+    await expectOccupied(page, star, 'fallback');
     await expect(page.locator('#timer')).toHaveText('9 giây');
     await answerCount(page, star.spots.length);
     await expect(page.locator('#round-status')).toHaveText('Chính xác! +19 điểm.');
     await expect(page.locator('#score')).toHaveText('39');
     await expect(page.locator('#correct')).toHaveText('2');
+    await expectSameStimuli(page);
   } finally {
     pending.apple.release();
     pending.star.release();
+  }
+});
+
+test('Đếm nhanh keeps the complete fallback when one detached copy rejects decoding', async ({ page }) => {
+  const requests = await observeArt(page, true);
+  await start(page, { beforeStart: async () => {
+    await expect.poll(async () => (await artState(page)).rejected).toEqual(['apple']);
+    await expect.poll(async () => (await artState(page)).decoded.filter(source => source === 'apple').length).toBe(15);
+  } });
+  await expectOccupied(page, apple, 'fallback');
+  for (let next = 2; next <= 6; next++) await advance(page, next);
+  const cells = Array.from({ length: 9 }, (_, index) => allCells[index + 1]);
+  await expectOccupied(page, { name: apple.name, spots: cells }, 'fallback');
+  expect((await artState(page)).calls.filter(art => art === 'apple')).toHaveLength(16);
+  expect(requests.filter(source => source === 'apple')).toEqual(['apple']);
+});
+
+test('Đếm nhanh does not rewrite locked feedback or the result when a pending source finally decodes', async ({ page }) => {
+  const pending = { apple: deferred(), strawberry: deferred() };
+  await observeArt(page);
+  await page.route(objectArt, async route => {
+    const [, type] = route.request().url().match(objectArt);
+    if (pending[type]) await pending[type].wait;
+    await route.continue();
+  });
+
+  try {
+    await start(page);
+    await expectOccupied(page, apple, 'fallback');
+    await rememberStimuli(page);
+    await answerCount(page, 4);
+    await page.clock.runFor(400);
+    pending.apple.release();
+    await expectWarm(page, 'apple');
+    await expectSameStimuli(page);
+    await expect(page.locator('#round-status')).toHaveText('Chính xác! +20 điểm.');
+    await expect(page.locator('#question-number')).toHaveText('1/10');
+    await page.clock.runFor(450);
+    for (let next = 3; next <= 10; next++) await advance(page, next);
+    await expect(page.locator('#objects > img')).toHaveCount(0);
+    await expect(page.locator('#objects > svg').first()).toBeVisible();
+    await rememberStimuli(page);
+    await answerCount(page, await page.locator('#objects > *').count());
+    await page.clock.runFor(850);
+    await expect(page.locator('#play-area')).toHaveAttribute('data-phase', 'finished');
+    await expect(page.locator('#restart')).toBeFocused();
+    pending.strawberry.release();
+    await expectWarm(page, 'strawberry');
+    await expect(page.locator('#restart')).toBeFocused();
+    await expect(page.locator('#best')).toHaveText('200');
+    await expectSameStimuli(page);
+  } finally {
+    Object.values(pending).forEach(gate => gate.release());
   }
 });
