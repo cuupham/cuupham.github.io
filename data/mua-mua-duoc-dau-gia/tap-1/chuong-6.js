@@ -30,3 +30,18 @@ export const CHUONG = {
     "Người hỏi không gật. Anh đứng nép sang cho người kế tiếp đọc bảng, để câu trả lời nằm nguyên giữa họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước cổng trạm, Hà Nghi kê sổ lên chiếc ghế người dân kéo tới để ghi thông tin bể nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

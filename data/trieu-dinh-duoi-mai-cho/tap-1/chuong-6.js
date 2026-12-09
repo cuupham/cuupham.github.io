@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trước khi Khuê ra bến, Nhạn hỏi cậu có bằng lòng giữ lời báo cô trước nếu muốn bán phần mình không. Cậu gật, tay đã chạm then cửa. Cô định nhắc lại rằng mình sẽ mua. Lần này lời đến miệng, cô nuốt xuống, lấy bút cộng giá hai phần lên mép giấy riêng. Tám mươi tám quan. Cô gấp mảnh giấy lại, bỏ vào túi có chìa chợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn dùng hạt gạo trên chiếu để tính phần tăng giá của từng người từ những xâu tiền còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
