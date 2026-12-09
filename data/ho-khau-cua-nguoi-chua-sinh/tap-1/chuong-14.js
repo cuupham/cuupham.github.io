@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối đó, chiếc hộp cơm được rửa và để úp cạnh bát. Miên thấy túi trong cuốn sổ vẫn mở, nhưng cậu không vá nhỏ lại để che chỗ trống. Ngày mai nó có thể chứa một lời chứng khác; cũng có thể không. Cậu buộc dây hộp cơm, chuẩn bị cho một buổi học nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương giữ lại trang giấy của mình, đặt miếng bìa kẹp trống về phía Túc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

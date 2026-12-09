@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước giờ giao, anh mở lại phần lời kể để xóa chỗ chữ kho còn đọc được dưới nét gạch. Anh chép đúng câu đã được đồng ý lên phiếu giữ, ký phần mình là người nghe, rồi gập tờ nháp lại. Hành lang sau giờ khám vắng tiếng xe. Anh nhớ bên kia máy, người ấy đã phải chờ hai chuyến qua mới nói hết một việc ngắn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bùi Tâm đọc lại phần ghi chép qua điện thoại sau khi gạch địa điểm mình đã vội suy đoán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

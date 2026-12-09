@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tâm trở về mở bàn trước giờ nhận. Anh dùng mảnh giấy riêng ghi việc cần đem theo, chỉ có số văn bản và số theo dõi. Khi người đầu tiên đẩy cửa, anh luồn mảnh giấy xuống dưới cuốn lịch. Trên bàn đã đủ chỗ để người ấy đặt vật đang nâng bằng cả hai tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người văn thư xoay tờ phản hồi, chỉ vào phần giới hạn phạm vi tìm kiếm để Tâm đọc lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
