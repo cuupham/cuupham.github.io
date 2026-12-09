@@ -43,8 +43,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/dua-xe.css">
-  <script type="module" src="/src/pages/dua-xe.js"></script>
+  <link rel="stylesheet" href="/assets/styles/dua-xe.css?v=ad15ece7d471">
+  <script type="module" src="/src/pages/dua-xe.js?v=e797c8ab1266"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -59,40 +59,49 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page dua-xe-page">
     <section class="game dua-xe" aria-labelledby="game-title" tabindex="-1" data-game-id="dua-xe" data-game-layout="wide" data-same-category="ban-bong-bay ban-cung ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li>Phản xạ</li>
+          <li><a class="game-category-link" href="/games/?cat=Ph%E1%BA%A3n+x%E1%BA%A1#game-library-title">Phản xạ</a></li>
           <li aria-current="page">Đua xe</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Đua xe</h1>
-      </div>
-      <div class="game-meta">
-        <span>Phản xạ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
       <div class="dua-xe-play-layout">
-        <div class="dua-xe-mode">
-          <label for="race-mode">Chế độ ván mới</label>
-          <select class="site-select" id="race-mode" aria-describedby="race-mode-help">
-            <option value="classic">Cổ điển · lưu kỷ lục</option>
-            <option value="practice">Luyện tập · chạy chậm hơn</option>
-          </select>
-          <p id="race-mode-help">Đường đua chậm hơn để làm quen điều khiển. Ván luyện không ghi kỷ lục.</p>
+        <div class="dua-xe-setup">
+          <div class="dua-xe-identity">
+            <div class="game-heading">
+              <h1 id="game-title">Đua xe</h1>
+            </div>
+            <div class="game-meta">
+              <a class="game-category-link" href="/games/?cat=Ph%E1%BA%A3n+x%E1%BA%A1#game-library-title">Phản xạ</a>
+              <span data-game-record></span>
+              <span data-game-played hidden>Đã chơi</span>
+              <a class="dua-xe-guide-fallback" href="#race-guide-copy">Cách chơi</a>
+            </div>
+          </div>
+          <div class="dua-xe-mode">
+            <label class="sr-only" for="race-mode">Chế độ ván mới</label>
+            <select class="site-select" id="race-mode" aria-describedby="race-mode-help">
+              <option value="classic">Cổ điển · có kỷ lục</option>
+              <option value="practice">Luyện tập · chậm hơn</option>
+            </select>
+            <p id="race-mode-help">Đường đua chậm hơn để làm quen điều khiển. Ván luyện không ghi kỷ lục.</p>
+          </div>
+          <div role="group" class="hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Xu</span><output id="coins" aria-live="off">0</output></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score" aria-live="off">0</output></p>
+          </div>
         </div>
-
         <div class="play-area dua-xe-track">
           <canvas role="img" id="board" tabindex="0" width="384" height="448" aria-label="Đường đua ba làn"></canvas>
           <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
             <div class="overlay-panel">
-              <p id="game-status" role="status">Sẵn sàng đua xe!</p>
-              <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
+              <p id="game-status" role="status">Đang tải đường đua…</p>
+              <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta disabled>Bắt đầu</button>
               <button class="button" id="resume-race" type="button" hidden>Tiếp tục đua</button>
               <p class="game-end-record" hidden></p>
               <div class="game-end-links" hidden>
@@ -109,23 +118,18 @@
             <button type="button" data-lane-step="1" aria-label="Đổi sang làn phải" disabled>Phải →</button>
             <button type="button" data-lane-pause disabled>Tạm dừng</button>
           </div>
-          <div role="group" class="hud" aria-label="Thông tin ván chơi">
-            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-            <p class="stat-chip"><span>Xu</span><output id="coins" aria-live="off">0</output></p>
-            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score" aria-live="off">0</output></p>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
+          <p class="game-hint" id="race-guide-copy" tabindex="-1">
+            <span class="game-control-line"><strong>Mục tiêu</strong> Đổi làn để né xe và cọc tiêu. Một lần va chạm sẽ kết thúc ván.</span>
+            <span class="game-control-line"><strong>Điều khiển</strong> Bấm Trái/Phải, dùng ←/→ hoặc A/D, vuốt ngang hay chạm một làn để chuyển sang làn đó. Bấm Tạm dừng hoặc phím P để nghỉ.</span>
+            <span class="game-hint-detail">Đi xa hơn để ghi điểm. Mỗi xu cộng 25 điểm và làm xe chạy nhanh hơn một lúc. Dùng chế độ Luyện tập để học đường đua chậm hơn, không ghi kỷ lục.</span>
+          </p>
         </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint">
-        <span class="game-control-line"><strong>Mục tiêu</strong> Đổi làn để né xe và cọc tiêu. Một lần va chạm sẽ kết thúc ván.</span>
-        <span class="game-control-line"><strong>Điều khiển</strong> Bấm Trái/Phải, dùng ←/→ hoặc A/D, vuốt ngang hay chạm một làn để chuyển sang làn đó. Bấm Tạm dừng hoặc phím P để nghỉ.</span>
-        <span class="game-hint-detail">Đi xa hơn để ghi điểm. Mỗi xu cộng 25 điểm và làm xe chạy nhanh hơn một lúc. Dùng chế độ Luyện tập để học đường đua chậm hơn, không ghi kỷ lục.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

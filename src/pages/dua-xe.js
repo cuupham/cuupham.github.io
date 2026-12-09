@@ -316,3 +316,7 @@ resume.addEventListener('click', togglePause);
 
 bestOutput.value = best;
 draw();
+// The native start action is armed only after the shared input bindings and
+// first frame exist, including when the module graph takes time to load.
+status.textContent = 'Sẵn sàng đua xe!';
+start.disabled = false;

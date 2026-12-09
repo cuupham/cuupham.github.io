@@ -47,56 +47,213 @@
   background: #f6b94c;
 }
 
-.dua-xe-play-layout {
-  /* The canvas aspect stays 6:7. The height budget leaves room for its header. */
-  --car-board-width: clamp(13rem, calc((100svh - 17rem) * .8571), 30rem);
-  display: grid;
-  justify-items: center;
-  gap: var(--space-2);
+/* Keep the native 6:7 road centered; free inline space belongs to the rails.
+   The canvas has no CSS border or padding, so its touch coordinates stay exact. */
+.dua-xe-page {
+  --gutter: clamp(.75rem, 2vw, 1.25rem);
+  padding-block-start: .375rem;
 }
-.dua-xe-track { width: min(100%, var(--car-board-width)); align-self: start; }
-.dua-xe-control-panel,
-.dua-xe-mode { width: 100%; min-width: 0; }
-.dua-xe-control-panel { display: grid; align-content: start; gap: var(--space-2); }
-.dua-xe-control-panel .hud { margin: 0; }
-.dua-xe-mode { display: grid; grid-template-columns: minmax(0, 1fr); gap: .25rem; font-size: var(--font-sm); }
-.dua-xe-mode label { font-weight: 700; }
-.dua-xe-mode p { margin: 0; color: var(--muted); }
-.dua-xe-controls button {
-  min-height: var(--touch);
+
+.dua-xe[data-game-id] {
+  --race-gap: clamp(.375rem, 1vw, .75rem);
+  --race-ui-height: 23rem;
+  --race-road-width: clamp(13rem, calc((100svh - var(--race-ui-height)) * 6 / 7), 32rem);
+  --game-inline-limit: min(42rem, max(20rem, var(--race-road-width)));
+  --game-cta-height: var(--touch);
+}
+
+.dua-xe .game-breadcrumb { display: none; margin-block-end: .25rem; }
+.dua-xe[data-game-id] .game-heading { margin: 0; }
+.dua-xe .game-heading h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+.dua-xe :is(.game-objective, .game-meta > :is([data-game-record], [data-game-played])) { display: none; }
+
+.dua-xe-play-layout,
+.dua-xe-setup,
+.dua-xe-control-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  align-content: start;
+  gap: var(--race-gap);
   min-width: 0;
+}
+
+.dua-xe-identity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem;
+}
+
+.dua-xe .game-meta {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: .25rem;
+  margin: 0;
+}
+
+.dua-xe .game-meta :is(.game-guide-link, .dua-xe-guide-fallback) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch);
+  margin: 0;
+  padding: .25rem .5rem;
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
-  padding-inline: var(--space-1);
-  background: var(--surface);
-  color: var(--ink);
-  font: inherit;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
 }
-.dua-xe-controls {
+.dua-xe .game-meta .dua-xe-guide-fallback:hover { background: var(--accent-soft); }
+.dua-xe .game-meta:has(.game-guide-link) .dua-xe-guide-fallback { display: none; }
+
+.dua-xe-mode { display: grid; min-width: 0; gap: .25rem; font-size: var(--font-sm); }
+.dua-xe-mode select { width: 100%; }
+.dua-xe-mode p { display: none; margin: 0; color: var(--muted); }
+
+.dua-xe .hud {
+  margin: 0;
+  padding: .25rem;
+  gap: .25rem;
+}
+.dua-xe .hud .stat-chip {
+  min-width: 0;
+  min-height: 0;
+  align-content: center;
+  padding: .25rem .125rem;
+  gap: .125rem;
+  text-align: center;
+}
+.dua-xe .hud .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+.dua-xe .hud output {
+  font-size: clamp(.875rem, 2.4vw, 1.375rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.dua-xe-track {
+  width: min(100%, var(--race-road-width));
+  justify-self: center;
+  align-self: start;
+  background: var(--arcade);
+}
+
+.dua-xe .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 24rem));
+  padding: .375rem;
+}
+.dua-xe .overlay-panel {
+  min-width: 0;
+  padding: .625rem;
+  gap: .375rem;
+}
+.dua-xe #game-status { font-size: clamp(.875rem, 3vw, 1.25rem); line-height: 1.25; }
+.dua-xe #start:disabled { opacity: .65; cursor: default; }
+.dua-xe .game-overlay button { min-height: var(--touch); }
+.dua-xe .game-end-links {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-1);
-  padding: var(--space-1);
+  width: 100%;
+}
+.dua-xe .game-end-links > a {
+  min-width: 0;
+  padding: .25rem;
+  text-align: center;
+  white-space: normal;
+}
+
+.dua-xe-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--race-gap);
+  padding: .375rem;
   border: 1px solid var(--line);
   border-radius: var(--panel-radius);
   background: var(--surface);
 }
-.dua-xe-controls p { grid-column: 1 / -1; margin: 0; font-weight: 750; }
-.dua-xe-controls button { cursor: pointer; touch-action: manipulation; }
+
+.dua-xe-controls p {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: .875rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.dua-xe-controls button {
+  min-height: var(--touch);
+  min-width: 0;
+  padding: .25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: .875rem;
+  line-height: 1.2;
+  cursor: pointer;
+  touch-action: manipulation;
+}
 .dua-xe-controls button:enabled:hover { border-color: var(--accent); }
 .dua-xe-controls button:disabled { opacity: .6; cursor: default; }
-.dua-xe-controls [data-lane-pause] { grid-column: 1 / -1; }
 
-@media (min-width: 48rem) {
-  .dua-xe-play-layout {
-    grid-template-columns: minmax(0, var(--car-board-width)) minmax(12rem, 1fr);
-    grid-template-rows: auto 1fr;
-    grid-template-areas: "track mode" "track panel";
-    align-items: start;
+.dua-xe-control-panel :is(.game-toolbar, .game-guide, .game-hint) { margin: 0; }
+.dua-xe-control-panel .game-guide { padding: .5rem .625rem; }
+
+@media (orientation: portrait) and (max-width: 24rem) {
+  .dua-xe[data-game-id] { --race-gap: .25rem; --race-ui-height: 22rem; }
+  .dua-xe .hud { padding: .1875rem; }
+  .dua-xe-controls { padding: .3125rem; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) {
+  .dua-xe[data-game-id] {
+    --race-road-width: clamp(14rem, calc((100svh - 9.5rem) * 6 / 7), 32rem);
+    --race-rail: clamp(10.25rem, 21vw, 17rem);
+    --race-rail-min: calc(3 * var(--touch) + 2 * var(--race-gap) + .875rem);
+    --game-inline-limit: calc(var(--race-road-width) + 2 * (var(--race-rail) + var(--race-gap)));
   }
-  .dua-xe-track { grid-area: track; }
-  .dua-xe-mode { grid-area: mode; }
-  .dua-xe-control-panel { grid-area: panel; }
+  .dua-xe-play-layout {
+    /* Leave room for three native-sized buttons on the right, mirrored on the left. */
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, min(var(--race-road-width), calc(100% - 2 * (var(--race-rail-min) + var(--race-gap)))))
+      minmax(0, 1fr);
+  }
+  .dua-xe-identity { display: grid; justify-content: stretch; }
+  .dua-xe .game-meta { justify-content: start; }
+  .dua-xe-mode p { display: block; }
+  .dua-xe-control-panel .game-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--touch);
+    gap: .25rem;
+  }
+  .dua-xe-control-panel .game-toolbar-library { grid-column: 1 / -1; margin: 0; }
+}
+
+@media (min-width: 56rem) and (min-height: 31.01rem) {
+  .dua-xe .game-breadcrumb { display: block; }
+  .dua-xe .game-meta .game-category-link { display: none; }
+}
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem),
+       (orientation: landscape) and (35rem <= width < 56rem) {
+  .dua-xe-page { --gutter: .5rem; }
+  .dua-xe[data-game-id] {
+    --race-road-width: clamp(11.5rem, calc((100svh - 5rem) * 6 / 7), 24rem);
+    --race-rail: clamp(10rem, 28vw, 16rem);
+    --race-rail-min: calc(3 * var(--touch) + 1.375rem);
+    --game-cta-width: min(100%, 8rem);
+  }
+  .dua-xe .game-heading h1 { font-size: 1.375rem; }
+  .dua-xe .game-meta { justify-content: space-between; }
+  .dua-xe .game-meta :is(.game-guide-link, .dua-xe-guide-fallback) { font-size: .8125rem; }
+  .dua-xe-mode p { display: none; }
+  .dua-xe-mode select { padding-inline: .375rem; font-size: .8125rem; }
+  .dua-xe-controls { gap: .25rem; }
+  .dua-xe-controls button { font-size: .8125rem; }
 }
 
 .dua-xe #board:focus-visible { outline: 2px solid white; outline-offset: -3px; }
