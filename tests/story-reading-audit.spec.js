@@ -39,6 +39,55 @@ test('story details read one progress snapshot and keep chapter marks', async ({
   expect(await page.evaluate(() => window.chapterSnapshotCount)).toBe(1);
 });
 
+test('a restored story detail adopts the reader theme without another storage write or lost focus', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto('/truyen/trieu-dinh-duoi-mai-cho.html');
+  const title = page.getByRole('heading', { name: 'Triều Đình Dưới Mái Chợ', exact: true });
+  await expect(title).toBeVisible();
+  const root = page.locator('html');
+  const toggle = page.locator('.theme-toggle');
+  const read = page.getByRole('link', { name: 'Đọc chương 1 →', exact: true });
+  await expect(root).toHaveAttribute('data-theme', 'light');
+  await read.focus();
+  const restore = (saved, persisted) => page.evaluate(({ saved, persisted }) => {
+    const key = 'tobirift-theme';
+    if (saved === null) localStorage.removeItem(key);
+    else localStorage.setItem(key, saved);
+    const originalSetItem = Storage.prototype.setItem;
+    let writes = 0;
+    Storage.prototype.setItem = function(name, value) {
+      if (name === key) writes++;
+      return originalSetItem.call(this, name, value);
+    };
+    try {
+      window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted }));
+    } finally {
+      Storage.prototype.setItem = originalSetItem;
+    }
+    return writes;
+  }, { saved, persisted });
+
+  // Simulate a retained document; normal fresh loads read theme in the HTML head.
+  expect(await restore('dark', false)).toBe(0);
+  await expect(root).toHaveAttribute('data-theme', 'light');
+  expect(await restore('dark', true)).toBe(0);
+  await expect(root).toHaveAttribute('data-theme', 'dark');
+  await expect(toggle).toHaveAccessibleName('Chuyển sang giao diện sáng');
+  await expect(toggle).toHaveAttribute('aria-pressed', 'true');
+  await expect(toggle.locator('.theme-toggle-icon')).toHaveText('☀');
+  await expect(read).toBeFocused();
+
+  for (const bad of [null, 'constructor']) {
+    expect(await restore(bad, true)).toBe(0);
+    await expect(root).toHaveAttribute('data-theme', 'dark');
+  }
+  expect(await restore('light', true)).toBe(0);
+  await expect(root).toHaveAttribute('data-theme', 'light');
+  await expect(toggle).toHaveAccessibleName('Chuyển sang giao diện tối');
+  await expect(toggle).toHaveAttribute('aria-pressed', 'false');
+  await expect(read).toBeFocused();
+});
+
 test('story details return to the same filtered library view', async ({ page }) => {
   await page.goto('/truyen/');
   await expect(page.locator('html')).toHaveAttribute('data-catalog-mounted', 'true');
