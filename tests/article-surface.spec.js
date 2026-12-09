@@ -127,6 +127,25 @@ for (const theme of ['light', 'dark']) {
   });
 }
 
+test('reader help articles match the current font choices and linked light and dark themes', async ({ page }) => {
+  const guide = '/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen';
+  await page.goto(guide + '#chinh-trang-doc');
+  await expect(page.getByRole('heading', { name: 'Chỉnh trang đọc', exact: true })).toBeInViewport();
+  const body = page.locator('article');
+  await expect(body).toContainText('16, 18, 20, 22 hoặc 24 px');
+  await expect(body).toContainText('màn hình hẹp mặc định 20 px, màn hình rộng 24 px');
+  await expect(body).toContainText('chọn Đen để chuyển sang giao diện tối');
+  await expect(body).toContainText('chọn Trắng hoặc Sepia để chuyển sang giao diện sáng');
+  await expect(body).toContainText('Không cần cuộn lên đầu trang');
+  await expect(body).toContainText('Nếu chưa chọn nền sáng, trang dùng Sepia.');
+  await expect(body.locator('img[src="/assets/images/articles/huong-dan-doc-truyen.svg"]')).toBeVisible();
+
+  await page.goto('/bai-viet/bai-viet.html?bai=tobirift-duoc-lam-nhu-the-nao');
+  await expect(body).toContainText('giao diện tối dùng nền Đen');
+  await expect(body).toContainText('giao diện sáng khôi phục Trắng hoặc Sepia đã chọn gần nhất');
+  await expect(body).not.toContainText('cho tới khi bạn chọn nền đọc riêng');
+});
+
 test('legacy reader guide preserves a section bookmark without accepting a different article id', async ({ page }) => {
   await page.goto('/bai-viet-huong-dan-doc-truyen.html?bai=theo-doi-truyen-dang-ra#chinh-trang-doc');
   await expect(page).toHaveURL(/\/bai-viet\/bai-viet\.html\?bai=huong-dan-doc-truyen#chinh-trang-doc$/);
