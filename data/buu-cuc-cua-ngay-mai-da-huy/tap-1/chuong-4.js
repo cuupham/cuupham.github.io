@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cha lấy ghế cho bà ngồi chỉ việc. Vân chuyển bó đầu tiên, thấy có một khoảng sáng dưới thanh cửa. Phong bì cuối vẫn chưa giao, nhưng lần này sự chờ đợi đã mở ra một việc khác cần làm: tạo được lối đi trước khi xin ai bước vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân chuyển bó củi đầu tiên khỏi lối sau bếp trong khi bà An ngồi chỉ phần củi cần giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 26
+};

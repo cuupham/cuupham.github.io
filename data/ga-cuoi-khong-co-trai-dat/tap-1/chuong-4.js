@@ -29,3 +29,18 @@ export const CHUONG = {
     "An mang tin cho hai toa. Kha nghe cô nói cả giới hạn trước khi nói họ có thể đi. Anh ngồi xuống sàn để bàn tay hết run; trên bảng, lượt rời cổng của họ bắt đầu nhấp nháy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở bến, Đào Kha dùng đèn và kính soi hai vạch sơn trên khung toa đã dừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
