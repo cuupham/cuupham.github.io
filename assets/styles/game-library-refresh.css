@@ -4,6 +4,7 @@
   --library-card-pad: .75rem;
   --library-action-radius: .75rem;
   --library-filter-columns: 4;
+  --library-sort-width: clamp(9.75rem, 25%, 12.5rem);
   padding-block-start: .75rem;
 }
 
@@ -15,23 +16,16 @@
   margin-block-end: var(--library-gap);
 }
 .games-page h1 { margin: 0; font-size: clamp(1.5rem, 3.5vw, 2.75rem); line-height: 1.15; }
-.games-page .games-intro { margin: 0; max-inline-size: var(--measure); font-size: .9375rem; line-height: 1.4; }
+#game-library-title { margin: 0; color: var(--muted); font-size: .9375rem; font-weight: 650; line-height: 1.4; }
 
 .games-page .game-library-controls {
-  position: relative;
   display: grid;
   gap: var(--library-gap);
   margin-block-end: .375rem;
 }
-#game-library-title {
-  inset-block-start: 0;
-  inset-inline-start: 0;
-  scroll-margin-block-start: 6rem;
-}
-
 .game-library-toolbar {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(9.75rem, 25%, 12.5rem);
+  grid-template-columns: minmax(0, 1fr) var(--library-sort-width);
   gap: var(--library-gap);
 }
 .games-page .game-library-search,
@@ -185,7 +179,7 @@
     --library-thumb: clamp(5.25rem, 17vw, 7.5rem);
     padding-block-start: .5rem;
   }
-  .games-page .games-intro { font-size: .875rem; }
+  #game-library-title { font-size: .875rem; }
   .games-page .game-library-filters button { font-size: .8125rem; }
   .games-page .game-list { grid-template-columns: minmax(0, 1fr); }
   .games-page .game-card {
@@ -237,8 +231,25 @@
   .games-page { --library-gap: .25rem; --library-thumb: 6rem; padding-block-start: .375rem; }
   .game-library-intro { margin-block-end: .25rem; }
   .games-page h1 { font-size: 1.4375rem; }
-  .games-page .games-intro { font-size: .8125rem; }
-  .games-page .game-library-controls { margin-block-end: .25rem; }
+  #game-library-title { font-size: .8125rem; }
+  .games-page .game-library-controls {
+    grid-template:
+      "toolbar toolbar" auto
+      "filters summary" auto / minmax(0, 1fr) var(--library-sort-width);
+    margin-block-end: .25rem;
+  }
+  .game-library-toolbar { grid-area: toolbar; }
+  .games-page .game-library-filters { grid-area: filters; }
+  .games-page .game-library-summary {
+    grid-area: summary;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    min-block-size: 0;
+    text-align: center;
+  }
+  .games-page .game-library-results { font-size: .8125rem; }
+  .game-library-reset { min-inline-size: 0; padding-inline: .25rem; }
 }
 
 @media (min-width: 64rem) {

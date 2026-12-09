@@ -32,9 +32,11 @@ async function geometry(page) {
         underline: getComputedStyle(button).textDecorationLine,
         border: getComputedStyle(button).borderColor,
       })),
+      heading: rectOf(document.querySelector('#game-library-title')),
       search: rectOf(document.querySelector(selectors.search)),
       sort: rectOf(document.querySelector(selectors.sort)),
       result: rectOf(document.querySelector(selectors.result)),
+      reset: rectOf(document.querySelector(selectors.reset)),
       card: rectOf(card),
       thumb: rectOf(cover),
       description: rectOf(card?.querySelector('.game-card-desc')),
@@ -112,7 +114,7 @@ for (const [width, height, columns] of fits) {
         expect(starting.search.height).toBeCloseTo(starting.sort.height, 1);
         expect(starting.overflow).toBe(width);
         expect(starting.scroll).toEqual([0, 0]);
-        for (const key of ['search', 'sort', 'result', 'card', 'thumb', 'description']) whole(starting[key], starting, key);
+        for (const key of ['heading', 'search', 'sort', 'result', 'card', 'thumb', 'description']) whole(starting[key], starting, key);
         expect(starting.thumb.width).toBeGreaterThanOrEqual(width === 1560 ? 285 : 80);
         expect(starting.artwork).toEqual({
           id: await page.locator('.game-list > li').first().getAttribute('data-item-id'),
@@ -211,6 +213,7 @@ test('accented deep link preserves page/back/forward, sort, empty state and reco
   await expect(intelligence).toHaveAttribute('aria-pressed', 'true');
   await expectTotal(page, intellectual);
   let layout = await geometry(page);
+  whole(layout.heading, layout, 'visible category breadcrumb destination');
   whole(layout.chips[1], layout, 'deep-linked Trí tuệ chip');
   await rawTarget(intelligence);
   const nav = page.getByRole('navigation', { name: 'Phân trang trò chơi' });
@@ -309,4 +312,48 @@ test('selected category retains a distinct border in system forced colors', asyn
   const info = await geometry(page);
   whole(info.chips.find(chip => chip.pressed === 'true'), info, 'selected chip');
   expect(info.chips.find(chip => chip.pressed === 'true').border).not.toBe(info.chips[0].border);
+});
+
+test('short landscape keeps the full first card with wider text, long descriptions and a featured badge', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 360 });
+  const { GAMES } = await importSource('../data/games.js');
+  const goldIndex = GAMES.findIndex(game => game.id === 'dao-vang');
+  const dateBase = Math.floor(Date.UTC(2026, 11, 9) / 86_400_000 / GAMES.length) * GAMES.length;
+  await page.clock.setFixedTime(new Date((dateBase + goldIndex) * 86_400_000 + 43_200_000));
+  await open(page, 'dark');
+  const desc = page.locator(selectors.first).first().locator('.game-card-desc');
+  // This exact increase turns the default short description into two lines
+  // under the measured CI-style metrics, without changing its content.
+  await page.addStyleTag({ content: '.games-page .game-card-desc { letter-spacing: .35px; }' });
+  const first = await geometry(page);
+  const lineHeight = await desc.evaluate(el => parseFloat(getComputedStyle(el).lineHeight));
+  expect(first.description.height).toBeGreaterThanOrEqual(2 * lineHeight - .1);
+  whole(first.card, first, 'default first card with two description lines');
+  expect(first.card.bottom).toBeLessThanOrEqual(first.page[1] - 20);
+  await evidence(page, 640, 'dark', 'wider-description');
+
+  // Try longer authored strings in the result with the interactive reset
+  // present, including the game with two independent featured placements.
+  await page.addStyleTag({ content: '.games-page .game-card-desc { font-family: monospace; }' });
+  const longest = [...GAMES].sort((a, b) => b.description.length - a.description.length).slice(0, 3);
+  const search = page.getByRole('searchbox', { name: 'Tìm trò chơi' });
+  for (const game of longest) {
+    await search.fill(game.id);
+    const card = page.locator(selectors.first).first();
+    await expect(card).toHaveAttribute('href', game.href);
+    await expect(card.locator('.game-card-desc')).toHaveText(game.description);
+    const result = await geometry(page);
+    expect(result.scroll).toEqual([0, 0]);
+    whole(result.reset, result, 'reset beside chips');
+    whole(result.result, result, 'result count beside chips');
+    whole(result.card, result, `unclipped ${game.title} with wider font`);
+    whole(result.description, result, `${game.title} description`);
+    expect(result.description.height).toBeGreaterThanOrEqual(2 * lineHeight - .1);
+    expect(result.card.bottom).toBeLessThanOrEqual(result.page[1] - 15);
+    await rawTarget(page.locator(selectors.reset));
+    if (game.id === 'dao-vang') {
+      await expect(card.locator('.game-card-featured')).toBeVisible();
+      await evidence(page, 640, 'dark', 'long-featured');
+    }
+  }
 });
