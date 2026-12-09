@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trên phiếu, ô kết quả không còn là không gặp. Nó ghi người đang ở muốn được nghe trước khi người khác viết về nhà mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đứng ngoài cửa sắt ngõ Lò Vôi khi một bàn tay đẩy chiếc bát rỗng qua ô vuông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

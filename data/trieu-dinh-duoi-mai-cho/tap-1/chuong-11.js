@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khuê đẩy thúng vào sát chân vách. Cậu biết chị còn phải kiếm lượt cân ấy trước phiên, cũng biết đưa mấy đồng của mình qua thì cô có thể trả ngay. Cậu đặt tiền vào thúng, lấy bó đay xuống lật mặt còn ẩm ra ngoài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở bờ bên kia, người chằm lưới mở ba bó dây đay trên chiếu để kiểm tra, Đỗ Khuê ngồi bên chiếc thúng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
