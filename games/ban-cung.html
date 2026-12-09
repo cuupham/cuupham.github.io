@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/ban-cung.css">
-  <script type="module" src="/src/pages/ban-cung.js"></script>
+  <link rel="stylesheet" href="/assets/styles/ban-cung.css?v=b72680d732e6">
+  <script type="module" src="/src/pages/ban-cung.js?v=c87bbe9ec26b"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -62,7 +62,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page" data-reveal>
-    <section class="game ban-cung-game" aria-labelledby="game-title" data-game-id="ban-cung" data-same-category="ban-bong-bay ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
+    <section class="game ban-cung-game ban-cung-layout" aria-labelledby="game-title" data-game-id="ban-cung" data-same-category="ban-bong-bay ban-gach bat-bong bat-buom cau-ca chat-trai-cay chup-anh dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,18 +71,20 @@
           <li aria-current="page">Bắn cung</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Bắn cung</h1>
-      </div>
-      <div class="game-meta">
-        <span>Phản xạ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div role="group" class="hud ban-cung-hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Lượt bắn còn lại</span><output id="shots-left" aria-live="off">10</output></p>
-        <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+      <div class="ban-cung-stats">
+        <div class="game-heading">
+          <h1 id="game-title">Bắn cung</h1>
+        </div>
+        <div class="game-meta">
+          <span>Phản xạ</span>
+          <span data-game-record></span>
+          <span data-game-played hidden>Đã chơi</span>
+        </div>
+        <div role="group" class="hud ban-cung-hud" aria-label="Thông tin ván chơi">
+          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+          <p class="stat-chip"><span>Lượt bắn còn lại</span><output id="shots-left" aria-live="off">10</output></p>
+          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+        </div>
       </div>
       <div class="play-area" id="play-area" data-phase="ready">
         <canvas id="range" width="640" height="440" tabindex="-1" role="application" aria-label="Sân bắn cung" aria-describedby="game-hint">Sân bắn cung</canvas>
@@ -95,16 +97,22 @@
             <p class="game-end-record" hidden></p>
             <div class="game-end-links" hidden>
               <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
             </div>
           </div>
         </div>
         <p id="round-status" role="status">Đang chờ bắt đầu.</p>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+      <div class="ban-cung-tools">
+        <p class="ban-cung-quick">
+          <strong>Giữ để kéo cung</strong>
+          <span>Rê ngang để ngắm. Thả để bắn.</span>
+          <span>Phím: giữ Space · ←/→ · thả.</span>
+        </p>
+        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+        </div>
       </div>
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Bàn phím / chuột</strong> Giữ và rê chuột, hoặc giữ Space rồi dùng ←/→ để ngắm. Thả để bắn.</span>
