@@ -47,6 +47,7 @@
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/doan-con-vat.css">
   <link rel="stylesheet" href="/assets/styles/clue-quiz.css?v=72f457b420c0">
+  <link rel="stylesheet" href="/assets/styles/clue-quiz-viewport.css?v=fb8d2602">
   <script type="module" src="/src/pages/doan-con-vat.js?v=8ff389c32347"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -62,8 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
-    <section class="game doan-con-vat-game clue-quiz-game" aria-labelledby="game-title" data-game-id="doan-con-vat" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+  <main class="shell game-page clue-quiz-page" data-reveal>
+    <section class="game doan-con-vat-game clue-quiz-game clue-quiz-viewport" aria-labelledby="game-title" data-game-id="doan-con-vat" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -72,59 +73,65 @@
           <li aria-current="page">Đoán con vật</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Đoán con vật</h1>
-      </div>
-      <div class="game-meta">
-        <a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="play-area doan-con-vat-area" id="play-area" data-phase="ready">
-        <div role="group" class="hud quiz-stats doan-con-vat-hud" aria-label="Thông tin ván chơi">
-          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-          <p class="stat-chip"><span>Câu</span><output id="round" aria-live="off">1/10</output></p>
-          <p class="stat-chip quiz-stat-time"><span>Thời gian</span><output id="time" aria-live="off">15 giây</output></p>
-          <p class="stat-chip quiz-stat-best"><span>Kỷ lục</span><output id="best" aria-live="off">—</output></p>
+      <div class="clue-quiz-deck">
+        <div class="clue-quiz-deck-setup">
+          <div class="game-heading">
+            <h1 id="game-title">Đoán con vật</h1>
+          </div>
+          <div class="game-meta">
+            <a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a>
+            <span data-game-record></span>
+            <span data-game-played hidden>Đã chơi</span>
+          </div>
+          <div role="group" class="hud quiz-stats doan-con-vat-hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Câu</span><output id="round" aria-live="off">1/10</output></p>
+            <p class="stat-chip quiz-stat-time"><span>Thời gian</span><output id="time" aria-live="off">15 giây</output></p>
+            <p class="stat-chip quiz-stat-best"><span>Kỷ lục</span><output id="best" aria-live="off">—</output></p>
+          </div>
         </div>
-        <div class="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <img class="quiz-intro-art" src="/assets/images/games/doan-con-vat/intro.svg" width="160" height="104" alt="">
-            <div role="status" aria-atomic="true">
-              <div class="quiz-status-line"><p id="game-status">Bạn đoán được bao nhiêu con vật?</p></div>
-              <p class="overlay-sub" id="game-summary">Đọc ba gợi ý và chọn một trong bốn đáp án.</p>
+        <div class="play-area doan-con-vat-area" id="play-area" data-phase="ready">
+          <div class="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
+            <div class="overlay-panel">
+              <img class="quiz-intro-art" src="/assets/images/games/doan-con-vat/intro.svg" width="160" height="104" alt="">
+              <div role="status" aria-atomic="true">
+                <div class="quiz-status-line"><p id="game-status">Bạn đoán được bao nhiêu con vật?</p></div>
+                <p class="overlay-sub" id="game-summary">Đọc ba gợi ý và chọn một trong bốn đáp án.</p>
+              </div>
+              <button class="button quiz-start" id="start" type="button" aria-describedby="game-summary quiz-rules" data-game-cta>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
-            <button class="button quiz-start" id="start" type="button" aria-describedby="game-summary quiz-rules" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+          </div>
+          <div class="doan-con-vat-quiz" id="quiz" hidden>
+            <ul id="clues" class="doan-con-vat-clues" aria-label="Gợi ý" aria-live="polite" aria-atomic="true">
+              <li></li>
+              <li></li>
+              <li></li>
+            </ul>
+            <div class="doan-con-vat-answers" id="answers" role="group" aria-label="Đáp án" aria-describedby="game-hint">
+              <button class="button" type="button" aria-keyshortcuts="1"><span class="doan-con-vat-key" aria-hidden="true">1</span><span></span></button>
+              <button class="button" type="button" aria-keyshortcuts="2"><span class="doan-con-vat-key" aria-hidden="true">2</span><span></span></button>
+              <button class="button" type="button" aria-keyshortcuts="3"><span class="doan-con-vat-key" aria-hidden="true">3</span><span></span></button>
+              <button class="button" type="button" aria-keyshortcuts="4"><span class="doan-con-vat-key" aria-hidden="true">4</span><span></span></button>
             </div>
           </div>
         </div>
-        <div class="doan-con-vat-quiz" id="quiz" hidden>
-          <ul id="clues" class="doan-con-vat-clues" aria-label="Gợi ý" aria-live="polite" aria-atomic="true">
-            <li></li>
-            <li></li>
-            <li></li>
-          </ul>
-          <div class="doan-con-vat-answers" id="answers" role="group" aria-label="Đáp án" aria-describedby="game-hint">
-            <button class="button" type="button" aria-keyshortcuts="1"><span class="doan-con-vat-key" aria-hidden="true">1</span><span></span></button>
-            <button class="button" type="button" aria-keyshortcuts="2"><span class="doan-con-vat-key" aria-hidden="true">2</span><span></span></button>
-            <button class="button" type="button" aria-keyshortcuts="3"><span class="doan-con-vat-key" aria-hidden="true">3</span><span></span></button>
-            <button class="button" type="button" aria-keyshortcuts="4"><span class="doan-con-vat-key" aria-hidden="true">4</span><span></span></button>
+        <div class="clue-quiz-deck-tools">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
+          <p class="game-hint" id="game-hint">
+            <span class="game-control-line"><strong>Điều khiển:</strong> Chọn đáp án bằng chuột, bằng chạm hoặc phím 1–4 khi đang chơi.</span>
+            <span class="game-hint-detail" id="quiz-rules"><strong>Luật chơi:</strong> <span data-quiz-rule="rounds">10</span> câu, <span data-quiz-rule="seconds">15</span> giây mỗi câu; đúng +<span data-quiz-rule="points">10</span> điểm, sai hoặc hết giờ 0 điểm.</span>
+          </p>
         </div>
       </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Điều khiển:</strong> Chọn đáp án bằng chuột, bằng chạm hoặc phím 1–4 khi đang chơi.</span>
-        <span class="game-hint-detail" id="quiz-rules"><strong>Luật chơi:</strong> <span data-quiz-rule="rounds">10</span> câu, <span data-quiz-rule="seconds">15</span> giây mỗi câu; đúng +<span data-quiz-rule="points">10</span> điểm, sai hoặc hết giờ 0 điểm.</span>
-      </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
