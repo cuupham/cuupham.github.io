@@ -32,3 +32,18 @@ export const CHUONG = {
     "Còn dưới đất, con đường Tuân sắp đóng trông mảnh như sợi dây cô vừa giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên yên núi, Hà Nghi đạp cần hãm cuộn dây bóng đo còn Duyên ghì chiếc giá trước luồng gió mạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
