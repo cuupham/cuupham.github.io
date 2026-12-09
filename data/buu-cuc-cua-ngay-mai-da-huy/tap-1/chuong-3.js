@@ -32,3 +32,18 @@ export const CHUONG = {
     "Qua khỏi ngôi nhà thứ ba, cha dừng cạnh rãnh nước. Ông chỉ một vệt rễ trồi, bảo buổi trưa đi ngang phải tránh đặt chân lên. Vân lấy bút đánh dấu trong sổ. Cô chưa biết còn bao nhiêu điều phải bỏ khỏi trí nhớ nếu ngày trở lại; hôm nay, ít nhất, cô có thể nghe hết một câu của ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở tiệm sửa xe đầu ngõ, Lê Tần chỉ cho Phạm Vân vết gập trên vành bánh trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

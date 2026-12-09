@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nhạn dọn đĩa. Cô chấm nốt chút mắm đọng ở vành, rồi lấy chén thuốc đặt trước mặt mẹ. Tờ giá mua gỗ khô dần, nếp gấp vẫn hằn giữa hai hàng tiền. Cô để nó nằm chỗ mẹ với tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch003.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ Hạnh chỉ vệt sẫm trên tấm vải cũ để Nhạn cắt một phần che gạo và chừa mảnh nhỏ phủ rá cá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch003-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
