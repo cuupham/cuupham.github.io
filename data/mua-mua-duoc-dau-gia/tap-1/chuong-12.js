@@ -31,3 +31,18 @@ export const CHUONG = {
     "Chị gói tai cũ vào túi có nhãn. Nghi bưng ba bát nước uống ra bàn, phần nước lấy đúng từ bình sinh hoạt, không đụng bể thử đang thiếu. Họ ngồi chờ lớp dầu trên tay trôi hết mùi, nghe người thợ phụ kể sáng mai còn phải đưa con đi học."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi giữ đầu thước bên tai đỡ mới; Duyên chỉ chị thợ phụ nhìn ngang vạch đo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Mũi may chưa đều, nhưng hai mép vải đã nằm sát. Thêu giữ đuôi chỉ trong lúc chị thắt nút. Tiếng chuông gọi mẹ sẽ phải trả; công việc vừa nhận sẽ phải giao. Trong căn nhà còn lặng, ngày mai bắt đầu có những việc họ tự thu xếp được, cùng những chỗ trống chưa ai lấp hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Nhiêu tự vá đường rách dưới nách áo, còn Vũ Thêu giữ mép vải theo chỗ bà chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

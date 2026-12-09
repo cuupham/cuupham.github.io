@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc ra về, cô thấy Vân tự mở ô cửa nhỏ, đưa cha một bát cháo còn nóng. Chị không cảm ơn vì một việc chưa xong. Miên nhận ra mình đã thôi chờ lời ấy; hôm nay điều cần mang về là một sự cho phép đủ hẹp để không làm hại người vừa ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên hạ điện thoại để chỉ chụp lịch giao cơm ở góc rửa, sau khi được Vân đồng ý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

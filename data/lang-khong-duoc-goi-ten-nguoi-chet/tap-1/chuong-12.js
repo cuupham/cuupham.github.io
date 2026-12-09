@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô chép hai chữ ngoài lề vào sổ, kèm chỗ nhìn thấy và phần còn che. Khi về, Đào đặt mảnh giấy hỏi dưới túi thư, không bỏ vào trong. Người cha chưa có thêm một ngày chết chắc chắn. Người con đã có cách ngăn người giữ sách nói chắc thay nhà mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu xoay cuốn gia phả về phía cửa để xem mép gấp, rồi đánh dấu chỗ đó bằng một tờ giấy rời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

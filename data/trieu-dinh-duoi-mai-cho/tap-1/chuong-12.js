@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối phiên, Hạnh lấy con cá nhỏ nấu canh với một nắm rau thừa. Nhạn đặt giấy trả hết nợ dưới đáy bát tiền công rỗng để mẹ tự đọc. Bát nhẹ đến mức lúc bà dịch mâm, nó trượt theo một quãng dài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn chia khoai luộc lên lá, người bán khoai cúi nhìn kim cân trước khi gói lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

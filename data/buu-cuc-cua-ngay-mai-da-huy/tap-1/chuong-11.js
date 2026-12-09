@@ -32,3 +32,18 @@ export const CHUONG = {
     "Trước khi đi, cô hỏi ông có cần đổi chỗ ngồi. Ông muốn ngồi gần cửa như cũ, chỉ nhờ đưa hộp cơm lên mặt ghế bên cạnh. Cô làm, chừa lối cho người chống gậy. Tấm khăn đã về với em bé; chiếc kính chưa về với bà An. Hai điều ấy nằm trên hai dòng khác nhau, và cô mang phần chưa làm xuống dốc mà không hứa sẽ xóa nó ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân ôm túi chăn trên phần đường khô, chờ một người đi xuống qua khỏi khe bao cát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

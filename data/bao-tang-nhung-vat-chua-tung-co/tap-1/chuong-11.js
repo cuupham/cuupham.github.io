@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh đặt nó cạnh bản đặt mẫu. Hai hình chưa được phép nối thành một. Việc chiều ấy khép bằng một địa chỉ có thể hỏi và một yêu cầu đã gửi, không bằng sáu vật đã tìm thấy. Dư gấp vé xe vào sổ; lượt về này vẫn do anh trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên xe buýt, Dư mở tờ giới thiệu giữa hai đầu gối và ghi chú vào sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
