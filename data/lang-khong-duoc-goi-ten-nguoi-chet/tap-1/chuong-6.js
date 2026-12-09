@@ -31,3 +31,18 @@ export const CHUONG = {
     "Thêu đưa dì chiếc rá. Qua khoảng sân nắng, bóng bà ngắn hơn buổi sáng, không còn che kín cả bậc cửa. Cô quay lại bếp, gạt củi đang cháy khỏi mép nồi. Bữa tối vẫn phải có; chuyện vừa nói sẽ cùng ngồi ở mâm, không vì thế mà được nuốt xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đưa tờ giấy cho Vũ Thêu và dì Bến; dì đặt ngón tay dưới dòng cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

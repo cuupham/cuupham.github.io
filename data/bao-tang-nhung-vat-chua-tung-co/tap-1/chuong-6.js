@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước lúc ra ngoài, anh và thầy mới ăn phần cơm đã phải hâm nóng. Tờ hẹn nợ nằm trong sổ, chiếc hũ đã về với khách. Dư không mở điện thoại cho tới khi rửa xong cả hai bát."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lau vệt keo trên hũ trà dưới đèn, còn thầy Tấn giữ hũ xoay sao cho đường ghép vẫn thấy rõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
