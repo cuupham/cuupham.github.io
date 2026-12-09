@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tuân không nói ngay. Đầu dây có tiếng người đập vào cửa xe, sau đó là tiếng anh bảo tất cả lùi khỏi mép đường. Nghi đứng dậy nhanh đến mức ghế đổ. Trên màn hình, giờ khóa tuyến chưa hết, còn mực nước dưới khe đã vượt mép đo cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Mưa phủ mặt kính trạm khi Duyên ngắt cấp hạt, còn Hà Nghi báo kết thúc lượt rải qua bộ đàm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

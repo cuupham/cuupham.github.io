@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khuê hỏi lúc nào sông mới rảnh. Hà Côi đưa mái chèo về phía khúc cong khuất sau kho muối. Chuyến thuyền cậu vừa rút tên đã lên thêm một ngọn đèn. Phía trên nó, còn những ngọn khác đang xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch004.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Khuê cầm tờ hẹn trên bậc đá của hàng nhuộm, còn Hà Côi đứng trong thuyền nan bên chân bậc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch004-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
