@@ -33,3 +33,18 @@ export const CHUONG = {
     "Bên dưới, chị viết tiếp bằng nét mạnh đến thủng giấy: Ông không mang họ trong sách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch002.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở quán gạo, Đào giơ hai ngón tay để nhắc người bán số gạo, còn Vũ Thêu im lặng đứng cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch002-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
