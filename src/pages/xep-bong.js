@@ -15,6 +15,8 @@ const COLORS = [
 
 const game = document.querySelector('.xep-bong-game');
 const playArea = document.querySelector('#play-area');
+const siteHeader = document.querySelector('.site-header');
+const tubeBoard = document.querySelector('#board');
 const tubes = [...document.querySelectorAll('.xep-bong-tube')];
 const overlay = document.querySelector('#game-overlay');
 const gameStatus = document.querySelector('#game-status');
@@ -23,6 +25,7 @@ const status = document.querySelector('#round-status');
 const actions = document.querySelector('#game-actions');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
+const resultReplay = document.querySelector('#result-replay');
 const shuffleButton = document.querySelector('#shuffle');
 const movesOutput = document.querySelector('#moves');
 const timeOutput = document.querySelector('#time');
@@ -161,6 +164,7 @@ function renderBoard() {
       return ball;
     });
     stack.replaceChildren(...balls);
+    button.querySelector('.xep-bong-count').textContent = `${tube.length}/${CAPACITY}`;
     const contents = tube.length
       ? `${tube.length}/${CAPACITY} bóng, từ trên xuống: ${tube.slice().reverse().map(color => COLORS[color].name).join(', ')}`
       : 'trống';
@@ -177,6 +181,19 @@ function updateTime() {
   timeOutput.value = `${minutes}:${seconds}`;
 }
 
+function fitDeck() {
+  const rect = playArea.getBoundingClientRect();
+  if (document.fullscreenElement === game) {
+    if (rect.height + 8 <= innerHeight && (rect.top < 0 || rect.bottom > innerHeight)) game.scrollTop = 0;
+    return;
+  }
+  const headerBottom = Math.max(0, siteHeader.getBoundingClientRect().bottom);
+  if (rect.height > innerHeight - headerBottom) return;
+  if (rect.top < headerBottom || rect.bottom > innerHeight) {
+    window.scrollBy({ top: rect.top - headerBottom - 4, behavior: 'instant' });
+  }
+}
+
 function beginGame(message) {
   unlockAudio();
   clearInterval(timer);
@@ -191,12 +208,16 @@ function beginGame(message) {
   playArea.dataset.phase = 'playing';
   overlay.hidden = true;
   actions.hidden = false;
+  restartButton.hidden = false;
+  resultReplay.hidden = true;
   status.textContent = message;
   renderBoard();
+  fitDeck();
   tubes[0].focus({ preventScroll: true });
 }
 
 function finishGame() {
+  const focusWasInBoard = tubeBoard.contains(document.activeElement);
   clearInterval(timer);
   updateTime();
   saveBest();
@@ -205,9 +226,12 @@ function finishGame() {
   summary.textContent = `${moves} nước đi · ${timeOutput.value}`;
   status.textContent = `Bạn đã thắng sau ${moves} nước đi. Kỷ lục: ${best} nước đi.`;
   startButton.hidden = true;
+  restartButton.hidden = true;
+  resultReplay.hidden = false;
+  overlay.dataset.gameState = 'result';
   overlay.hidden = false;
   renderBoard();
-  restartButton.focus({ preventScroll: true });
+  if (focusWasInBoard) resultReplay.focus({ preventScroll: true });
   beep(520, 660, .13, .12);
   beep(660, 940, .22, .25);
 }
@@ -268,9 +292,8 @@ tubes.forEach((button, index) => {
   button.addEventListener('click', () => selectTube(index));
 });
 
-document.addEventListener('keydown', event => {
+playArea.addEventListener('keydown', event => {
   if (playArea.dataset.phase !== 'playing' || event.altKey || event.ctrlKey || event.metaKey) return;
-  if (event.target !== document.body && !game.contains(event.target)) return;
   if (event.key === 'Escape') {
     cancelSelection();
     return;
@@ -284,13 +307,20 @@ document.addEventListener('keydown', event => {
 });
 
 startButton.addEventListener('click', () => beginGame('Đang chơi. Chọn một ống có bóng.'));
-restartButton.addEventListener('click', () => {
+function restartGame() {
   board = createBoard();
   beginGame('Ván mới. Chọn một ống có bóng.');
-});
+}
+
+restartButton.addEventListener('click', restartGame);
+resultReplay.addEventListener('click', restartGame);
 shuffleButton.addEventListener('click', () => {
   board = createBoard();
   beginGame('Đã xáo bóng. Chọn một ống có bóng.');
+});
+
+document.addEventListener('fullscreenchange', () => {
+  if (playArea.contains(document.activeElement)) requestAnimationFrame(fitDeck);
 });
 
 showBest();
