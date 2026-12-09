@@ -138,6 +138,18 @@ function focusTile(index) {
   tiles[index].focus({ preventScroll: true });
 }
 
+function refitBoard() {
+  const area = boardEl.parentElement;
+  const frame = document.fullscreenElement;
+  const header = document.querySelector('.site-header');
+  const top = frame ? 0 : (header?.getBoundingClientRect().bottom ?? 0);
+  const height = frame?.clientHeight ?? document.documentElement.clientHeight;
+  const bounds = area.getBoundingClientRect();
+  if (bounds.top < top || bounds.bottom > height) {
+    area.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+  }
+}
+
 function updateClock() {
   if (!deadline) return false;
   const remaining = Math.max(0, Math.ceil((deadline - performance.now()) / 1000));
@@ -149,10 +161,17 @@ function updateClock() {
   deadline = 0;
   selected = -1;
   gesture = null;
+  const ownsFocus = boardEl.contains(document.activeElement);
   boardEl.inert = true;
   statusEl.textContent = '';
   render();
-  overlay.show('Hết giờ!', `Điểm ${score} · Kỷ lục ${best}`, 'Chơi lại');
+  overlay.show('Hết giờ!', `Điểm ${score} · Kỷ lục ${best}`, 'Chơi lại', null, { focus: false });
+  // A timeout in a background or scrolled-away game must not pull the
+  // player out of the toolbar, library links, or another page control.
+  if (ownsFocus) {
+    refitBoard();
+    startButton.focus({ preventScroll: true });
+  }
   return false;
 }
 
@@ -356,6 +375,7 @@ startButton.addEventListener('click', () => {
   overlay.hide();
   boardEl.inert = false;
   focusTile(0);
+  refitBoard();
   void enableAudio();
   deadline = performance.now() + ROUND_MS;
   updateClock();

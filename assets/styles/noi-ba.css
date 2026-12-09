@@ -1,3 +1,119 @@
+/* Keep the timed board square and centered, not squeezed into the utility rails. */
+.noi-ba-page {
+  --gutter: clamp(.75rem, 2vw, 1.25rem);
+  padding-block-start: .5rem;
+}
+
+.noi-ba[data-game-id] {
+  --noi-ba-gap: clamp(.375rem, 1vw, .75rem);
+  --noi-ba-edge: clamp(14rem, calc(100svh - 12rem), 40rem);
+  --game-inline-limit: var(--noi-ba-edge);
+  --game-cta-height: var(--touch);
+}
+
+.noi-ba-deck,
+.noi-ba-setup,
+.noi-ba-side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--noi-ba-gap);
+  align-content: start;
+  min-width: 0;
+}
+
+.noi-ba-deck { align-items: start; }
+.noi-ba .game-breadcrumb { margin-block-end: .25rem; }
+.noi-ba[data-game-id] .game-heading { margin: 0; }
+.noi-ba .game-heading h1 { margin: 0; font-size: clamp(1.5rem, 3.5vw, 2.5rem); }
+.noi-ba :is(.game-meta, .game-objective) { display: none; }
+
+.noi-ba .noi-ba-area {
+  align-self: start;
+  scroll-margin-block: 5rem .375rem;
+}
+
+.noi-ba-area .overlay-panel { gap: .375rem; padding: .75rem; }
+.noi-ba-area .overlay-sub { font-size: .875rem; }
+
+.noi-ba .noi-ba-hud {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: .25rem;
+  gap: .25rem;
+}
+
+.noi-ba .noi-ba-hud .stat-chip {
+  min-width: 0;
+  min-height: 0;
+  padding: .375rem .25rem;
+  gap: .125rem;
+  text-align: center;
+  align-content: center;
+}
+
+.noi-ba .noi-ba-hud .stat-chip > span { letter-spacing: normal; white-space: nowrap; }
+.noi-ba .noi-ba-hud output {
+  font-size: clamp(.875rem, 2.2vw, 1.25rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.noi-ba-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) var(--touch);
+  gap: .25rem;
+  margin: 0;
+}
+
+.noi-ba-side .game-toolbar-library { margin: 0; }
+.noi-ba-side .game-toolbar > :is(a, button) {
+  width: 100%;
+  padding-inline: .25rem;
+  font-size: .8125rem;
+}
+.noi-ba-side .game-guide { margin: 0; padding: .5rem .625rem; }
+.noi-ba-side .game-hint { margin: 0; font-size: .8125rem; line-height: 1.4; }
+
+.noi-ba #game-status {
+  min-block-size: 2.7em;
+  display: grid;
+  align-content: center;
+  margin: 0;
+  padding: .25rem .5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  font-size: .8125rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.noi-ba #game-status:empty { border-color: transparent; background: transparent; }
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 33rem) {
+  .noi-ba[data-game-id] {
+    --noi-ba-rail: clamp(8.25rem, 17vw, 12rem);
+    --game-inline-limit: calc(var(--noi-ba-edge) + 2 * var(--noi-ba-rail) + 2 * var(--noi-ba-gap));
+  }
+
+  .noi-ba-deck { grid-template-columns: var(--noi-ba-rail) minmax(0, 1fr) var(--noi-ba-rail); }
+  .noi-ba .noi-ba-hud { grid-template-columns: minmax(0, 1fr); }
+  .noi-ba-side .game-toolbar { grid-template-columns: minmax(0, 1fr) var(--touch); }
+  .noi-ba-side .game-toolbar-library { grid-column: 1 / -1; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 33rem) {
+  .noi-ba-page { --gutter: .5rem; padding-block-start: .375rem; }
+  .noi-ba[data-game-id] { --noi-ba-edge: clamp(13rem, calc(100svh - 5.25rem), 40rem); }
+  .noi-ba .game-breadcrumb { display: none; }
+  .noi-ba .noi-ba-board { gap: 1.5px; padding: .25rem; }
+  .noi-ba .noi-ba-tile { font-size: clamp(.875rem, 5vh, 1.5rem); }
+  .noi-ba .game-heading h1 { font-size: 1.375rem; }
+}
+
+.noi-ba:fullscreen .noi-ba-area { scroll-margin-block-start: .5rem; }
+
 .noi-ba-board {
   display: grid;
   grid-template: repeat(8, minmax(0, 1fr)) / repeat(8, minmax(0, 1fr));
@@ -25,7 +141,7 @@
    columns unreachable by touch — so at 320px tiles are ~39px, still
    reachable rather than clipped. */
 @media (max-width: 23.99rem) {
-  .noi-ba .play-area {
+  .noi-ba:not(:fullscreen) .noi-ba-area {
     margin-inline: calc(-1 * var(--gutter));
     width: calc(100% + 2 * var(--gutter));
   }
@@ -83,8 +199,4 @@
 .noi-ba-tile::before,
 .noi-ba-cover i::before {
   content: var(--tile-symbol, "");
-}
-
-.noi-ba #game-status {
-  min-block-size: 1.6em;
 }
