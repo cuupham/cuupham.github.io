@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài sân, chiếc ghế vẫn chếch về phía cổng. Ông kéo nó sát tường để người khiêng hàng có lối đi. Trên tờ đem về, ông gấp phần có hai số điện thoại ra ngoài. Lúc mở cửa nhà, ông có thể đặt nó cạnh vở của cháu mà vẫn đọc được số mình cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý nhìn xuống bậc xe trước cổng dưới, rồi đặt cả hai chân xuống đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "“Cậu có đón được chuyến về để mở bàn buổi sau không?” Tâm nhìn giờ hai đầu, dời việc nhận sổ sang trước chuyến đi. Lượt chuyển khay đã hứa giữ nguyên. Muốn có thêm người xem giấy, anh phải đến sớm hơn một buổi, và người có thể đến sớm lần này là anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo đậy hộp phiếu chờ trả, còn Bùi Tâm tháo chiếc kẹp đã kéo giãn khỏi bìa hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

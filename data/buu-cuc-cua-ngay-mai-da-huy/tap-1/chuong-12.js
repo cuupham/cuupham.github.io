@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc cô quay xuống tiệm báo chỗ gửi, Tần đang xếp phần đồ nặng lên ván. Anh không hỏi cờ lê có trôi vào đâu nữa. Cô nói rõ một thùng đã được chuyển, phần còn lại vẫn ở tiệm. Anh gật đầu, lau tay lên chiếc quần ướt. Cứu được chừng ấy không bù chiếc cờ lê mất, nhưng chừng ấy đã có một chỗ khô thật, không còn nằm trong lời hẹn của ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ thùng nhỏ ở chỗ khô trước tiệm. Tần đã đứng dậy, bỏ thanh gỗ lại bên rãnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha đứng dọn bàn nhưng để nguyên hai bản lựa chọn. Bữa phát đầu tiên vắng quản kho đã kết thúc bằng một dấu sửa có người chứng kiến. Anh đem chiếc bút trở lại chỗ An, cạnh nhánh rau chưa hồi lá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt gói súp chưa mở cạnh cốc có nhánh rau héo để dành phần cho người ngủ ca ngày.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

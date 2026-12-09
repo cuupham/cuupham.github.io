@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trước lúc về, Tuân cài bộ đàm trở lại thắt lưng. “Tôi không trả lời thì giữ,” anh nói. Nghi đọc lại câu ấy cho người gác cổng, chờ nghe chính người đó nhắc đủ rồi mới đóng sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gác giữ thanh chắn trước chiếc xe thử, còn Hà Nghi chờ xác nhận từ đầu tuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

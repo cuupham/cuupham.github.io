@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh đóng màn hình, trả mặt bàn cho thầy buộc nốt đơn hàng. Đích nhận mới đã được đối bằng giấy. Ảnh nhỏ vẫn chưa có nguồn rõ. Hai việc nằm cạnh nhau mà không kéo nhau thành lời giải; anh để khoảng trắng giữa chúng đủ rộng để ngày mai còn sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch012.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư, Hạnh và thầy Tấn đối chiếu mép hai tờ ảnh đã che phần giữa dưới đèn bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch012-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha mang câu hỏi ấy trở lại bàn trực trước giờ đóng. Trong ô người nhận việc, cuối cùng đã có một chữ ký; ngay bên dưới là một khoảng trống mới, dành cho giá của lần thử tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch011.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa và Kha căng thước dây trước ngăn khẩu phần để chừa lối cho người đến nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch011-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
