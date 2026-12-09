@@ -28,8 +28,14 @@ const answerButton = (page, index) => page.locator(`[data-answer="${index + 1}"]
 async function start(page) {
   await observeRealRun(page);
   await page.goto(path);
+  // The ladder is built by the page module in the same task that attaches the
+  // start listener; waiting for it prevents clicking the static opening button
+  // before the game can respond. The placeholder question text alone does not
+  // prove that a run started.
+  await expect(page.locator('#ladder-list [data-step]')).toHaveCount(15);
   await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click();
-  await expect(page.locator('#question')).not.toBeEmpty();
+  await expect(page.locator('#game-overlay')).toBeHidden();
+  await expect(page.locator('#question')).not.toHaveText('Câu hỏi');
 }
 
 async function answer(page, correct, index) {
