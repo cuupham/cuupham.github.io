@@ -32,7 +32,9 @@ context.scale(canvas.width / width, canvas.height / height);
 const overlay = document.querySelector('#game-overlay');
 const gameStatus = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
-const status = document.querySelector('#round-status');
+const shotFeedback = document.querySelector('#shot-feedback');
+const shotContext = document.querySelector('#shot-context');
+const aimAnnouncement = document.querySelector('#aim-announcement');
 const shotValue = document.querySelector('#shot-value');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
@@ -44,6 +46,9 @@ const angle = document.querySelector('#angle');
 const angleOutput = document.querySelector('#angle-value');
 const power = document.querySelector('#power');
 const powerOutput = document.querySelector('#power-value');
+const aimSteppers = [...controls.querySelectorAll('[data-aim-step]')].map(button => ({
+  button, slider: document.getElementById(button.dataset.aim), step: Number(button.dataset.aimStep),
+}));
 const scoreOutput = document.querySelector('#score');
 const roundOutput = document.querySelector('#round');
 const hitsOutput = document.querySelector('#hits');
@@ -236,11 +241,22 @@ function render(seconds = 0) {
 }
 
 function updateAim() {
+  if (aimAnnouncement.textContent) aimAnnouncement.textContent = '';
   angleOutput.value = `${angle.value}°`;
   angle.setAttribute('aria-valuetext', `${angle.value} độ`);
   powerOutput.value = `${power.value}%`;
   power.setAttribute('aria-valuetext', `${power.value} phần trăm`);
+  for (const { button, slider, step } of aimSteppers) {
+    const limit = step > 0 ? Number(slider.max) : Number(slider.min);
+    button.setAttribute('aria-disabled', String(slider.valueAsNumber === limit));
+  }
   if (!flight) render();
+}
+
+function stepAim(slider, step) {
+  if (step > 0) slider.stepUp();
+  else slider.stepDown();
+  updateAim();
 }
 
 function beginShot(message = '') {
@@ -251,7 +267,8 @@ function beginShot(message = '') {
   const round = practice ? String(shotNumber) : `${shotNumber}/${SHOT_COUNT}`;
   roundOutput.value = round;
   shotValue.textContent = `Vị trí ném ${points} điểm`;
-  status.textContent = `${message} Lượt ${round}. Ném trúng từ đây được ${points} điểm.`.trimStart();
+  shotFeedback.textContent = message;
+  shotContext.textContent = `Lượt ${round} · Rổ ${points} điểm`;
   shootButton.removeAttribute('aria-disabled');
   render();
 }
@@ -296,7 +313,12 @@ function startGame() {
   showPlayDeck();
 }
 
-function finishGame(message) {
+function finishGame(message, explicitFinish = false) {
+  // Disabling the aim controls can drop their focus to the document body.
+  // A user-activated Finish is also owned by the game even on browsers that
+  // do not move focus to a button on click.
+  const previousFocus = document.activeElement;
+  const returnFocus = explicitFinish || previousFocus === canvas || controls.contains(previousFocus);
   saveBest();
   playArea.dataset.phase = 'finished';
   controls.disabled = true;
@@ -305,21 +327,25 @@ function finishGame(message) {
   gameStatus.textContent = practice ? 'Đã kết thúc luyện tập!' : `Đã ném hết ${SHOT_COUNT} lượt!`;
   const record = practice ? 'Không ghi kỷ lục' : `Kỷ lục ${best}`;
   summary.textContent = `Tổng điểm ${score} · Trúng ${hits}/${completedShots} · ${record}`;
-  status.textContent = `${message} ${gameStatus.textContent} ${summary.textContent}.`;
+  shotFeedback.textContent = message;
+  shotContext.textContent = `Kết quả · ${score} điểm`;
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.dataset.gameState = 'result';
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  const currentFocus = document.activeElement;
+  if (returnFocus && [previousFocus, document.body, document.documentElement].includes(currentFocus)) {
+    restartButton.focus({ preventScroll: true });
+  }
   beep(460, 700, .14, .2);
   beep(700, 920, .18, .34);
 }
 
 function resolveShot() {
-  const points = flight.points;
+  const { points, miss } = flight;
   completedShots++;
   flight = undefined;
-  const message = points ? `Ném trúng! +${points} điểm.` : 'Ném trượt.';
+  const message = points ? `Cú trước · Ném trúng! +${points} điểm.` : `Cú trước · Ném trượt: ${miss}.`;
   if (points) {
     score += points;
     hits++;
@@ -355,7 +381,17 @@ function shoot() {
   // Chỉ tính điểm khi cả bóng lọt qua miệng rổ trên nhánh đi xuống.
   const rimTime = descendingTime(aim.vy, RIM_Y);
   const rimX = aim.x + aim.vx * rimTime;
-  const insideRim = rimX >= RIM_LEFT + BALL_RADIUS && rimX <= RIM_RIGHT - BALL_RADIUS;
+  const nearEdge = RIM_LEFT + BALL_RADIUS;
+  const farEdge = RIM_RIGHT - BALL_RADIUS;
+  // Use the same descending crossing and clearance for scoring and feedback.
+  // A miss reason describes this path; it does not imply a simulated rim bounce.
+  const insideRim = rimX >= nearEdge && rimX <= farEdge;
+  let miss = '';
+  if (!insideRim) {
+    if (!Number.isFinite(rimTime)) miss = 'bóng thấp hơn vành';
+    else if (rimX >= RIM_LEFT && rimX <= RIM_RIGHT) miss = 'sát vành, chưa lọt';
+    else miss = rimX < nearEdge ? 'bóng rơi trước rổ' : 'bóng bay quá xa';
+  }
   const groundTime = descendingTime(aim.vy, FLOOR_Y - BALL_RADIUS);
   const exitTime = (width + BALL_RADIUS - aim.x) / aim.vx;
   flight = {
@@ -363,9 +399,10 @@ function shoot() {
     launchedAt: performance.now(),
     endTime: Math.min(groundTime, exitTime),
     points: insideRim ? pointsForPosition(aim.x) : 0,
+    miss,
   };
   shootButton.setAttribute('aria-disabled', 'true');
-  status.textContent = 'Bóng đang bay…';
+  shotFeedback.textContent = 'Bóng đang bay…';
   animationFrame = requestAnimationFrame(animate);
 }
 
@@ -387,23 +424,28 @@ document.addEventListener('keydown', event => {
   const adjustment = arrowControls[event.key];
   if (!Array.isArray(adjustment)) return;
   event.preventDefault();
-  const [slider, step] = adjustment;
-  if (step > 0) slider.stepUp();
-  else slider.stepDown();
-  updateAim();
+  stepAim(...adjustment);
 });
+
+for (const { button, slider, step } of aimSteppers) {
+  button.addEventListener('click', () => {
+    if (button.getAttribute('aria-disabled') === 'true') return;
+    stepAim(slider, step);
+    aimAnnouncement.textContent = `${slider.labels[0].textContent}: ${slider.getAttribute('aria-valuetext')}.`;
+  });
+}
 
 angle.addEventListener('input', updateAim);
 power.addEventListener('input', updateAim);
 shootButton.addEventListener('click', shoot);
 startButton.addEventListener('click', startGame);
 restartButton.addEventListener('click', startGame);
-finishPracticeButton.addEventListener('click', () => {
+finishPracticeButton.addEventListener('click', event => {
   if (!practice || playArea.dataset.phase !== 'playing') return;
   if (animationFrame !== undefined) cancelAnimationFrame(animationFrame);
   flight = undefined;
   render();
-  finishGame('Đã dừng ván luyện.');
+  finishGame('Đã dừng ván luyện.', event.isTrusted);
 });
 
 // Keep preview dots discernible on a small court without changing their

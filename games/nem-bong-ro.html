@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/nem-bong-ro.css?v=4151a31a6ee9">
-  <script type="module" src="/src/pages/nem-bong-ro.js?v=7792e2948510"></script>
+  <link rel="stylesheet" href="/assets/styles/nem-bong-ro.css?v=71504aff1da1">
+  <script type="module" src="/src/pages/nem-bong-ro.js?v=373d6e42f221"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -118,17 +118,31 @@
             <div class="nem-bong-ro-slider">
               <label for="angle">Góc ném</label>
               <output id="angle-value" for="angle" aria-live="off">55°</output>
-              <input id="angle" type="range" min="30" max="70" value="55" aria-valuetext="55 độ">
+              <div class="nem-bong-ro-stepper">
+                <button id="angle-down" type="button" aria-describedby="angle-value" data-aim="angle" data-aim-step="-1" aria-label="Giảm góc ném 1 độ">−</button>
+                <input id="angle" type="range" min="30" max="70" step="1" value="55" aria-valuetext="55 độ">
+                <button id="angle-up" type="button" aria-describedby="angle-value" data-aim="angle" data-aim-step="1" aria-label="Tăng góc ném 1 độ">+</button>
+              </div>
             </div>
             <div class="nem-bong-ro-slider">
               <label for="power">Lực ném</label>
               <output id="power-value" for="power" aria-live="off">70%</output>
-              <input id="power" type="range" min="0" max="100" value="70" aria-valuetext="70 phần trăm">
+              <div class="nem-bong-ro-stepper">
+                <button id="power-down" type="button" aria-describedby="power-value" data-aim="power" data-aim-step="-1" aria-label="Giảm lực ném 1 phần trăm">−</button>
+                <input id="power" type="range" min="0" max="100" step="1" value="70" aria-valuetext="70 phần trăm">
+                <button id="power-up" type="button" aria-describedby="power-value" data-aim="power" data-aim-step="1" aria-label="Tăng lực ném 1 phần trăm">+</button>
+              </div>
             </div>
-            <button class="button" id="shoot" type="button">Ném</button>
-            <button class="button nem-bong-ro-finish" id="finish-practice" type="button" hidden>Kết thúc luyện tập</button>
+            <div class="nem-bong-ro-actions">
+              <button class="button" id="shoot" type="button">Ném</button>
+              <button class="button nem-bong-ro-finish" id="finish-practice" type="button" hidden>Kết thúc luyện tập</button>
+            </div>
           </fieldset>
-          <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+          <p id="aim-announcement" class="sr-only" role="status" aria-atomic="true"></p>
+          <div id="round-status" role="status" aria-atomic="true">
+            <p id="shot-feedback">Đang chờ bắt đầu.</p>
+            <p id="shot-context"></p>
+          </div>
         </div>
       </div>
       <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
@@ -138,7 +152,7 @@
       </div>
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Mục tiêu</strong> Ném bóng lọt vào rổ khi bóng đang đi xuống. Vị trí càng xa, ném trúng càng được nhiều điểm.</span>
-        <span class="game-control-line"><strong>Điều khiển</strong> Chỉnh Góc ném và Lực ném, xem đường chấm rồi bấm Ném. Khi tập trung vào sân, dùng ←/→ chỉnh góc, ↑/↓ chỉnh lực, Space hoặc Enter để ném.</span>
+        <span class="game-control-line"><strong>Điều khiển</strong> Kéo thanh để chỉnh nhanh, bấm − hoặc + để chỉnh từng độ hoặc từng phần trăm. Xem đường chấm rồi bấm Ném. Khi tập trung vào sân, dùng ←/→ chỉnh góc, ↑/↓ chỉnh lực, Space hoặc Enter để ném.</span>
         <span class="game-hint-detail" id="basket-mode-help">Thử thách có 10 lượt và lưu kỷ lục. Ván luyện không giới hạn lượt, hiển thị đường bay dài hơn và không ghi kỷ lục.</span>
       </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
