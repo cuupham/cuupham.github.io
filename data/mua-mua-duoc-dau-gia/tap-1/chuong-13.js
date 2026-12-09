@@ -35,3 +35,18 @@ export const CHUONG = {
     "Khi Nghi ra cổng, ông gọi lại vì cô quên gói muối đã mở trên bàn. Cô bảo để cha dùng. Ông gật, hỏi lần sau muốn ăn canh gì. Cô chọn canh bầu, ghi nhớ câu hỏi ấy mà không đặt nó vào lịch vận hành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ăn cơm với cha bên nồi canh gừng, giấy tờ đã được cất lên kệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

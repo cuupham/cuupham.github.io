@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuốn sổ trở về tủ cùng người giữ chìa chiều ấy. Tờ đối chiếu ở lại nhà, không thay tờ công trên xà. Đào lấy tiền viền khăn ra đếm trước Tín, chừa khoản mua gạo riêng. Một món nhỏ đã thanh toán được; chính việc ấy làm món lớn chưa thanh toán có hình dạng rõ hơn, không phải cái bóng phủ lên mọi đồng tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đếm tiền viền khăn trước mặt Tín, tách riêng phần tiền mua gạo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

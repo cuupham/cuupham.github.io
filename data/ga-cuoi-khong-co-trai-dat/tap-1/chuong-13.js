@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha chụp vị trí khóa cơ, xin người thợ xác nhận ai tiếp nhận ca sau. Anh về tàu với tay không, còn đường tiếp cận vẫn chưa thông. Lần này anh biết chính xác thứ gì đang giữ nó lại, và sẽ phải xin ai cho phép trả thêm tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng chờ ngoài vạch cùng người phụ việc; khay bu lông đã được đặt xuống ở chỗ an toàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

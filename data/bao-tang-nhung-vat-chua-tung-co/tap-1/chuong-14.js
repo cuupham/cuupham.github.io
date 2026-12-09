@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ đi riêng như lần đầu, Hạnh bằng xe máy, Dư lên tuyến xe buýt cùng Tấn. Lần này anh không dùng thời gian trên xe để tính cách lấy lại tiền ứng. Anh mở trang mới, ghi cuộc xem ngày thứ năm. Dưới đó là một dòng còn bỏ trống cho điều thật sự nhìn được, không cho điều anh muốn dùng để bù công."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đếm lại tiền ứng bên chiếc phong bì, còn thầy Tấn ngừng tay rót nước ở tờ cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

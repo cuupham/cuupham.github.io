@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh ngồi giữ kho thêm cho bà ăn hết. Trên bàn, phiếu kiểm điện nằm cạnh bài học về một nhánh cây chưa bén rễ; cả hai đều đã được trả bằng một ngày chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch014.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An dời chiếc cốc có nhánh rau khỏi luồng gió. Kha chừa một góc bàn cạnh sổ kho cho bản ghi của cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch014-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

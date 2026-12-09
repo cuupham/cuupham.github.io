@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô ghi lồng thứ hai đã tới hiên trường, xe vẫn dưới nhà. Người mẹ ôm bé hỏi còn ai ở cổng vườn. Vân trả lời có người chờ lượt sau và chủ sân, không nói hết rồi. Bên chân cô, con gà thôi đập cánh. Một thứ đã được mang ra bằng hai bàn tay mỏi; một thứ khác vẫn phải để lại, không vì lồng này tới nơi mà tự biến thành phần có thể lấy tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên hiên trường, người vợ giữ nút cửa lồng gà, còn chồng uống nước bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà nhờ cậu bỏ một đoạn dây bên trong rổ để bà đem cho người vá ngắm thử. Khuê chọn đoạn đủ khô, nói rõ giá bà có thể nhận nếu người ta hỏi. Tối đó cậu cất tiền vào túi riêng, để thúng rỗng ở ngoài cho hai mặt nan cùng ráo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ Hạnh xoay nút vải ra ngoài quai rổ mắm, còn Đỗ Khuê dừng tay để bà tự làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

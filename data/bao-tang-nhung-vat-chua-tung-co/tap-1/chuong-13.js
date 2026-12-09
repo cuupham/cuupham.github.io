@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối ấy, anh xếp tờ giới thiệu vào bìa trong, cạnh hai ảnh đã ghi nguồn. Lần đầu từ lúc nghe lịch bán, việc tiếp theo không phải ngồi đợi một bản giấy. Sáng mai họ có thể nhìn lại sáu món. Quyền mở tủ vẫn ở chủ kho; Dư đặt đồng hồ báo thức rồi tắt máy, không gọi quyền ấy là của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch013.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư bẻ đôi miếng đậu trong bữa tối khi thầy Tấn lắng nghe giới hạn anh đặt ra cho buổi xem đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch013-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
