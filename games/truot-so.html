@@ -43,8 +43,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/truot-so.css">
-  <script type="module" src="/src/pages/truot-so.js"></script>
+  <link rel="stylesheet" href="/assets/styles/truot-so.css?v=29db9d5effdc">
+  <script type="module" src="/src/pages/truot-so.js?v=ec756a3e7803"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -59,57 +59,63 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page truot-so-page">
     <section class="game truot-so" aria-labelledby="game-title" tabindex="-1" data-game-id="truot-so" data-same-category="noi-ba noi-ong tetris xep-domino xep-mau">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li>Xếp hình</li>
+          <li><a href="/games/?cat=X%E1%BA%BFp+h%C3%ACnh#game-library-title">Xếp hình</a></li>
           <li aria-current="page">Trượt số</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Trượt số</h1>
-      </div>
-      <div class="game-meta">
-        <span>Xếp hình</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div role="group" class="hud" aria-label="Thông tin lượt chơi">
-        <p class="stat-chip"><span>Số bước</span><output id="score" aria-live="off">0</output></p>
-        <p class="stat-chip"><span>Thời gian</span><output id="time" aria-live="off">00:00,0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục ít bước</span><output id="best-score">—</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục nhanh nhất</span><output id="best-time">—</output></p>
-      </div>
-      <div class="play-area">
-        <div id="board" role="group" tabindex="0" aria-label="Bàn trượt số 4 × 4" aria-describedby="game-hint" inert></div>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng chưa?</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/noi-ba.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+      <div class="truot-so-layout">
+        <div class="truot-so-setup">
+          <div class="truot-so-identity">
+            <div class="game-heading"><h1 id="game-title">Trượt số</h1></div>
+            <div class="game-meta">
+              <a class="game-category-link" href="/games/?cat=X%E1%BA%BFp+h%C3%ACnh#game-library-title">Xếp hình</a>
+              <span data-game-record></span>
+              <span data-game-played hidden>Đã chơi</span>
+              <a class="truot-so-guide-fallback" href="#game-hint">Cách chơi</a>
+            </div>
+          </div>
+          <div role="group" class="hud" aria-label="Thông tin lượt chơi và kỷ lục">
+            <p class="stat-chip"><span>Số bước</span><output id="score" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Thời gian</span><output id="time" aria-live="off">00:00,0</output></p>
+            <p class="stat-chip hud-best"><span>Ít bước nhất</span><output id="best-score">—</output></p>
+            <p class="stat-chip hud-best"><span>Nhanh nhất</span><output id="best-time">—</output></p>
+          </div>
+        </div>
+        <div class="play-area truot-so-stage">
+          <div id="board" role="group" tabindex="0" aria-label="Bàn trượt số 4 × 4" aria-describedby="game-hint" inert></div>
+          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start" data-game-opening>
+            <div class="overlay-panel">
+              <p id="game-status" role="status">Đang tải bàn trượt…</p>
+              <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta disabled>Bắt đầu</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/noi-ba.html">Trò chơi khác</a>
+                <a href="/games/">Về thư viện</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="replay">Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Bấm ô kề ô trống hoặc nhấn phím mũi tên theo hướng muốn trượt ô số.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm ô kề ô trống để trượt.</span>
-        <span class="game-hint-detail">Xếp các số từ 1 đến 15 theo từng hàng, để ô trống ở góc dưới bên phải.</span>
-      </p>
-      <div class="game-actions" hidden>
-        <button class="button" id="shuffle" type="button">Trộn lại</button>
-        <button class="button" id="replay" type="button">Chơi lại</button>
+        <div class="truot-so-support">
+          <div class="game-actions" role="group" aria-label="Bàn chơi" hidden>
+            <button class="button" id="shuffle" type="button">Trộn lại</button>
+            <button class="button" id="replay" type="button">Chơi lại</button>
+          </div>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="game-hint" id="game-hint" tabindex="-1">
+            <span class="game-control-line">Xếp 1–15 theo hàng, ô trống ở góc dưới phải.</span>
+            <span class="game-control-line">Chạm ô kề ô trống. Phím mũi tên đi theo hướng ô trượt.</span>
+            <span class="game-hint-detail"><strong>Trộn lại:</strong> đổi bàn. <strong>Chơi lại:</strong> làm lại cùng bàn.</span>
+          </p>
+        </div>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
