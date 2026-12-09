@@ -1,14 +1,14 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { STORY_HEADER_SIZES, taoMinhHoa } from '../features/novel/artwork.js';
 import { STORIES, TRANG_THAI_LABEL } from '../../data/stories.js';
-import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { initThemeToggle } from '../features/theme/theme-toggle.js?v=20261209-story-theme-restore';
 import { initReveal } from '../features/reveal/reveal.js';
 import { taoBiaTruyen } from '../features/cover/cover.js';
 import { genreToneClass } from '../features/catalog/genre-tone.js';
 import { getResume, clearProgress, getReadChapters, maChuong } from '../features/novel/progress.js';
 import { loadStoryInfo, layCacTap, timTap, urlTruyen, urlNhanVat, urlDocChuong, storySearchParams, nhanTap, nhanChuong } from '../features/novel/story-data.js';
 
-initThemeToggle();
+initThemeToggle({ restoreOnHistory: true });
 initReveal();
 
 const params = storySearchParams('/story.html');
