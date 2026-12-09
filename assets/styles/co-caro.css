@@ -33,48 +33,229 @@
 .co-caro-cover i:nth-child(5) { grid-column-start: 5; }
 .co-caro-cover i:nth-child(6) { grid-column-start: 6; }
 
-.co-caro .hud { margin-bottom: var(--space-1); }
-.co-caro .hud .stat-chip > span { letter-spacing: normal; }
-
-@media (min-width: 32rem) {
-  .co-caro .hud { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.75fr); }
+.shell.co-caro-page {
+  width: min(100% - 1rem, 76rem);
+  padding-block-start: .5rem;
 }
 
-.game.co-caro { width: min(100%, 44rem); }
+.game.co-caro {
+  --game-inline-limit: 76rem;
+  --caro-gap: .375rem;
+  --caro-view-width: 22rem;
+  --caro-view-height: 18rem;
+}
 
-.co-caro .play-area { background: var(--arcade); }
+.game.co-caro:fullscreen { padding-block: .5rem; }
 
-.co-caro-board-nav {
-  display: flex;
+.co-caro-deck,
+.co-caro-summary,
+.co-caro-side {
+  display: grid;
+  align-content: start;
+  gap: var(--caro-gap);
+  min-width: 0;
+}
+
+.co-caro-deck {
+  width: min(100%, var(--caro-view-width));
+  margin: 0 auto var(--space-2);
+}
+
+.game.co-caro .game-heading { margin: 0; }
+.co-caro .game-heading h1 { font-size: clamp(1.375rem, 4vw, 2.5rem); }
+
+.co-caro .hud {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+
+.co-caro .hud .stat-chip {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .25rem .75rem;
-  margin-block-end: var(--space-1);
+  padding: .25rem .125rem;
+  gap: 0;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
 }
 
-.co-caro-center {
-  min-block-size: var(--touch);
-  padding: .375rem .75rem;
+.co-caro .hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.co-caro .hud .stat-chip > span { font-size: .75rem; line-height: 1.3; letter-spacing: 0; text-transform: none; }
+.co-caro .hud .stat-chip output { font-size: 1rem; line-height: 1.3; }
+
+.co-caro-turn {
+  margin: 0;
+  padding: .3125rem .5rem;
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
+  background: var(--accent-soft);
   color: var(--accent);
-  background: var(--surface);
+  font-size: .875rem;
+  font-weight: 750;
+  line-height: 1.4;
 }
 
-.co-caro > .co-caro-turn { margin: 0 0 var(--space-1); font-weight: 650; }
-
-.co-caro-pan-hint {
-  margin: 0;
-  color: var(--muted);
-  font-size: var(--font-sm);
+.co-caro .play-area {
+  min-width: 0;
+  align-self: start;
+  background: var(--arcade);
+  box-shadow: var(--shadow-game);
 }
 
 .co-caro-board-scroll {
   width: 100%;
-  max-height: min(66dvh, 44rem);
+  max-block-size: var(--caro-view-height);
   overflow: auto;
   overscroll-behavior: contain;
+}
+
+.co-caro .game-overlay { padding: .375rem; }
+/* Keep the winning line legible outside the opaque result panel. */
+.co-caro .game-overlay[data-game-end] {
+  background: color-mix(in srgb, var(--arcade) 25%, transparent);
+}
+.co-caro .game-overlay[data-game-end] #restart:focus-visible { outline-color: var(--sky); }
+.co-caro .overlay-panel { gap: .375rem; padding: .5rem; }
+.co-caro .game-overlay p { font-size: 1rem; line-height: 1.3; }
+.co-caro .game-overlay .game-end-record { font-size: .875rem; }
+.co-caro .game-end-links > a { font-size: .8125rem; }
+
+.co-caro .co-caro-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .25rem;
+  margin: 0;
+}
+
+.co-caro .co-caro-actions button {
+  min-width: var(--touch);
+  min-height: var(--touch);
+  padding: .125rem .1875rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .8125rem;
+  font-weight: 700;
+}
+
+.co-caro .co-caro-actions button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  box-shadow: inset 0 -.1875rem var(--accent);
+}
+
+@media (forced-colors: active) {
+  .co-caro .co-caro-actions button[aria-pressed="true"] { border-style: double; border-width: 3px; }
+}
+
+.co-caro-difficulty {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .25rem;
+}
+
+.co-caro .game-toolbar {
+  display: grid;
+  grid-template-columns: minmax(var(--touch), 1fr) var(--touch) var(--touch);
+  gap: .25rem;
+  margin: 0;
+}
+
+.co-caro .game-toolbar > :is(a, button) {
+  margin: 0;
+  padding-inline: .25rem;
+  font-size: .75rem;
+  text-align: center;
+  white-space: normal;
+}
+
+.co-caro .game-toolbar > #sound-toggle {
+  width: var(--touch);
+  padding: 0;
+  font-size: 0;
+}
+
+.co-caro .game-toolbar > #sound-toggle::before { content: "♪" / ""; font-size: 1.25rem; }
+.co-caro .game-toolbar > #sound-toggle[aria-pressed="false"]::before { text-decoration: line-through; }
+.game.co-caro .game-toolbar > #new-game { grid-column: 1 / -1; grid-row: 1; justify-self: stretch; }
+
+/* Use the real return URL in the toolbar even at result; hide only duplicate Replay. */
+.co-caro:has(#game-overlay[data-game-end]:not([hidden])) .game-toolbar > #new-game { visibility: hidden; }
+
+.co-caro-pan-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: .75rem;
+  line-height: 1.35;
+}
+
+@media (min-width: 23rem) {
+  .game.co-caro { --caro-view-height: 22rem; }
+}
+
+@media (min-width: 38rem) and (min-height: 21rem) and (orientation: landscape),
+       (min-width: 64rem) and (min-height: 42rem) {
+  .game.co-caro {
+    --caro-view-width: min(41.25rem, 100svh - 5rem);
+    --caro-view-height: var(--caro-view-width);
+  }
+
+  .co-caro-deck {
+    width: 100%;
+    grid-template-columns: minmax(10rem, 1fr) minmax(0, var(--caro-view-width)) minmax(10rem, 1fr);
+    align-items: start;
+  }
+
+  .co-caro-summary, .co-caro-side {
+    width: min(100%, 14rem);
+    justify-self: center;
+  }
+
+  .co-caro .hud { grid-template-columns: minmax(0, 1fr); }
+  .co-caro .hud .stat-chip {
+    grid-template-columns: minmax(0, 1fr) minmax(3ch, auto);
+    grid-template-rows: auto;
+    gap: .25rem;
+    padding-inline: .375rem;
+    text-align: start;
+  }
+  .co-caro .hud .stat-chip + .stat-chip {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--line);
+  }
+  .co-caro .hud .stat-chip output { text-align: end; }
+  .co-caro .co-caro-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 64rem) and (min-height: 42rem) {
+  .co-caro-deck { align-items: center; }
+}
+
+@media (min-width: 38rem) and (max-height: 29rem) and (orientation: landscape) {
+  .game.co-caro { --caro-view-width: min(18.75rem, 100svh - 5rem); }
+  .game.co-caro .game-toolbar > #new-game { min-width: var(--touch); }
+}
+
+@media (max-width: 18rem) {
+  .site-header.co-caro-header { flex-wrap: wrap; }
+  .co-caro-page .game-related .game-list { grid-template-columns: minmax(0, 1fr); }
+  .co-caro .hud, .co-caro .co-caro-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .co-caro .hud .stat-chip:nth-child(n + 3) { border-block-start: 1px solid var(--line); }
+  .co-caro .game-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .co-caro .game-toolbar-library { grid-column: 1 / -1; }
+}
+
+@media (max-height: 20.999rem) and (orientation: landscape) {
+  .game.co-caro {
+    --caro-view-width: 32rem;
+    --caro-view-height: clamp(12rem, 70svh, 18rem);
+  }
 }
 
 .co-caro-board {
@@ -107,13 +288,12 @@
   touch-action: manipulation;
 }
 
-@media (min-width: 48rem) {
-  .co-caro-board-scroll { max-height: min(75dvh, 44rem); }
-}
-
 .co-caro-cell[data-stone="O"] { color: var(--arcade-food); }
-.co-caro-cell.is-latest { background: var(--arcade-grid); }
-.co-caro-cell.is-winning[data-stone="O"] { background: var(--arcade-food); }
+.co-caro-cell.is-latest:not(.is-winning) { background: var(--arcade-grid); }
+.co-caro-cell.is-winning[data-stone="O"] {
+  background: var(--arcade-food);
+  color: var(--arcade);
+}
 
 @media (hover: hover) {
   .co-caro-cell:not([aria-disabled]):hover { background: var(--arcade-grid); }
@@ -122,22 +302,4 @@
 .co-caro-cell:focus-visible {
   outline: 2px solid var(--sky);
   outline-offset: -2px;
-}
-
-.co-caro-difficulty { display: flex; gap: .25rem; }
-
-.co-caro-actions button {
-  min-width: var(--touch);
-  min-height: var(--touch);
-  padding: .25rem .65rem;
-  border: 1px solid var(--line);
-  border-radius: var(--control-radius);
-  background: var(--surface);
-  color: var(--accent);
-  font-weight: 700;
-}
-
-@media (max-width: 26rem) {
-  .co-caro-actions { gap: .25rem; }
-  .co-caro-actions button { padding-inline: .375rem; font-size: var(--font-sm); }
 }

@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/co-caro.css">
+  <link rel="stylesheet" href="/assets/styles/co-caro.css?v=0efb302efa3e">
   <script type="module" src="/src/pages/co-caro.js"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
-  <header class="site-header shell">
+  <header class="site-header shell co-caro-header">
     <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
     <nav class="site-nav" aria-label="Điều hướng chính">
       <a href="/">Trang chủ</a>
@@ -59,8 +59,54 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
+  <main class="shell game-page co-caro-page" data-reveal>
     <section class="game co-caro" aria-labelledby="game-title" tabindex="-1" data-game-id="co-caro" data-game-layout="wide" data-same-category="dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+      <div class="co-caro-deck">
+        <div class="co-caro-summary">
+          <div class="game-heading">
+            <h1 id="game-title">Cờ caro</h1>
+          </div>
+          <div class="hud" role="group" aria-label="Thành tích">
+            <p class="stat-chip"><span>Thắng</span><output id="wins">0</output></p>
+            <p class="stat-chip"><span>Thua</span><output id="losses">0</output></p>
+            <p class="stat-chip"><span>Hòa</span><output id="draws">0</output></p>
+            <p class="stat-chip"><span>Chuỗi thắng dài nhất</span><output id="best-streak">0</output></p>
+          </div>
+          <p class="co-caro-turn" id="turn" role="status">Lượt bạn (X).</p>
+        </div>
+        <div class="play-area">
+          <div class="co-caro-board-scroll">
+            <div class="co-caro-board" id="board" role="grid" aria-label="Bàn cờ caro" aria-describedby="co-caro-pan-hint game-hint"></div>
+          </div>
+          <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="restart" data-replay="restart">
+            <div class="overlay-panel">
+              <p id="game-status" role="status"></p>
+              <button class="button" id="restart" type="button" aria-describedby="game-status" data-game-cta>Ván mới</button>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden>
+                <a data-game-next href="/games/dem-nhanh.html">Trò chơi khác</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="co-caro-side">
+          <div class="game-actions co-caro-actions">
+            <button type="button" id="undo" disabled>Đi lại</button>
+            <button type="button" id="board-center">Về giữa bàn</button>
+            <div class="co-caro-difficulty" role="group" aria-label="Độ khó">
+              <button type="button" data-difficulty="easy" aria-pressed="true">Dễ</button>
+              <button type="button" data-difficulty="medium" aria-pressed="false">Vừa</button>
+            </div>
+          </div>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <button type="button" id="new-game" data-toolbar-native data-game-cta>Ván mới</button>
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button type="button" id="sound-toggle" aria-pressed="true" aria-label="Âm thanh">Âm thanh</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p class="co-caro-pan-hint" id="co-caro-pan-hint">Vuốt để xem các cạnh. Nối 5 quân X để thắng.</p>
+        </div>
+      </div>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -69,59 +115,16 @@
           <li aria-current="page">Cờ caro</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Cờ caro</h1>
-      </div>
       <div class="game-meta">
         <span>Trí tuệ</span>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="hud" role="group" aria-label="Thành tích">
-        <p class="stat-chip"><span>Thắng</span><output id="wins">0</output></p>
-        <p class="stat-chip"><span>Thua</span><output id="losses">0</output></p>
-        <p class="stat-chip"><span>Hòa</span><output id="draws">0</output></p>
-        <p class="stat-chip"><span>Chuỗi thắng dài nhất</span><output id="best-streak">0</output></p>
-      </div>
-      <p class="co-caro-turn" id="turn" role="status">Lượt bạn (X).</p>
-      <div class="co-caro-board-nav">
-        <p class="co-caro-pan-hint" id="co-caro-pan-hint">Trên màn hình nhỏ, vuốt bàn cờ để xem các cạnh.</p>
-        <button class="co-caro-center" type="button" id="board-center">Về giữa bàn</button>
-      </div>
-      <div class="play-area">
-        <div class="co-caro-board-scroll">
-          <div class="co-caro-board" id="board" role="grid" aria-label="Bàn cờ caro" aria-describedby="co-caro-pan-hint game-hint"></div>
-        </div>
-        <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-start="restart" data-replay="restart">
-          <div class="overlay-panel">
-            <p id="game-status" role="status"></p>
-            <button class="button" id="restart" type="button" aria-describedby="game-status" data-game-cta>Ván mới</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/dem-nhanh.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" id="new-game" data-toolbar-native data-game-cta>Ván mới</button>
-        <button type="button" id="sound-toggle" aria-pressed="true" aria-label="Âm thanh">Âm thanh</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Bàn phím / chuột</strong> Nhấp vào ô trống, hoặc dùng phím mũi tên để chọn ô rồi nhấn Enter hay phím cách.</span>
         <span class="game-control-line"><strong>Cảm ứng</strong> Vuốt để xem bàn cờ; chạm vào ô trống để đánh X.</span>
         <span class="game-hint-detail">Bạn cầm X, máy cầm O. Nối ít nhất năm quân X theo hàng ngang, dọc hoặc chéo để thắng. Dùng “Đi lại” để lấy lại lượt vừa đánh.</span>
       </p>
-      <div class="game-actions co-caro-actions">
-        <button type="button" id="undo" disabled>Đi lại</button>
-        <div class="co-caro-difficulty" role="group" aria-label="Độ khó">
-          <button type="button" data-difficulty="easy" aria-pressed="true">Dễ</button>
-          <button type="button" data-difficulty="medium" aria-pressed="false">Vừa</button>
-        </div>
-      </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
