@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô nhận lời như nhận một giới hạn công việc. Buổi trưa ấy, hai người ăn cơm nguội bên một phong bì đã được giữ đúng hạn, và một câu hỏi đã nhỏ đi đủ để tìm câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định vuốt phẳng ba vé xe buýt cạnh hộp cơm; mặt sau tấm mới nhất có hình một cánh cửa xanh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -19,3 +19,18 @@ export const CHUONG = {
     "Từ cửa phòng xét nghiệm, Tâm thấy ông Lý tự tra chìa khóa vào vòng sắt. Ông thử xoay một vòng, nghe nó kêu, rồi bỏ cả chùm vào túi. Người phụ nữ ở lượt đầu đi ngang ông, đội nón từ trong hành lang. Hai người né nhau vừa đủ chỗ để đi. Tâm quay vào làm sổ, để cuộc gọi hẹn nằm ở đúng bàn đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch006.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tiếp nhận ngồi ngang tầm ông Lý, trao tờ hẹn đã ký nháy; Bùi Tâm đứng lùi để hai người nói chuyện trực tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch006-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
