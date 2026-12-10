@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi ký sau khi đọc lại tên những người sẽ ở ngoài gió. Cuối trang, cô viết số liên hệ của người nhận việc thật; lần này không có ai phải tiếp tục trực bằng một cái tên còn sót từ hôm qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân gạch bỏ mũi tên trên bản nháp khi An Kha giải thích giới hạn của trạm Đông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

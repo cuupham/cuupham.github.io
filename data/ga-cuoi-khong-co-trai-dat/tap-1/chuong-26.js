@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tín khoanh phần còn thiếu trước khi xin một cuộc họp. Kha nhìn dấu khoanh, lần này không thấy nó như thứ ngăn đường. Câu trả lời vừa nhận đã cho họ lý do khảo sát tiếp, còn chỗ trắng chỉ ra công việc phải làm trước khi bất cứ ai đưa tám trăm người qua cổng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tại bàn tín hiệu, người trực ga đối chiếu yêu cầu vừa gửi với bản lưu cũ trước mặt Đào Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

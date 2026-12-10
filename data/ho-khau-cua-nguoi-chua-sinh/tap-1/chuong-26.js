@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai chị em ăn khi canh còn nóng. Cô kể đã có bữa cơm tới đúng cửa bằng nguồn được duyệt, không kể tên hay chuyện riêng của người nhận. Túc nghe xong, hỏi lịch chiều mai có cần chừa giờ lấy giấy ở trường không. Miên đặt bát xuống, mở lịch trước khi trả lời. Cô đang học cách dành cho người nhà một cuộc hẹn rõ ràng như những cuộc hẹn mình cố giữ ở quầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lê Miên cúi nhặt chiếc dép tuột của đứa bé đang ngủ trên vai Hạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
