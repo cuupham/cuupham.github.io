@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 
 initThemeToggle();
 initReveal();
@@ -10,6 +11,7 @@ const GOAL = 5;
 const POINTS_PER_CONSTELLATION = 100;
 const POINTS_PER_SECOND = 5;
 const HIT_RADIUS = 44;
+const LINK_CUE_MS = 144;
 const DIRECTIONS = {
   ArrowUp: [0, -1],
   ArrowDown: [0, 1],
@@ -36,15 +38,22 @@ const timeOutput = document.querySelector('#time-left');
 const bestOutput = document.querySelector('#best');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
-const sky = context.createRadialGradient(430, 330, 16, 330, 230, 460);
-sky.addColorStop(0, '#2c3a69');
-sky.addColorStop(1, '#0b1129');
+// Keep the original pre-game RNG stream. Only flecks on the frame are painted.
 const backgroundStars = Array.from({ length: 95 }, () => ({
   x: Math.random() * width,
   y: Math.random() * height,
   size: .6 + Math.random() * 2,
   opacity: .22 + Math.random() * .55,
 }));
+const backdrop = buildBackdrop();
+const starFace = new Path2D('M0-33L10-16Q11-13 15-12L33 0L16 10Q13 11 12 15L0 33L-10 16Q-11 13-15 12L-33 0L-16-10Q-13-11-12-15Z');
+const starFacet = new Path2D('M-29 0L-14-10L0-31L-4-13L-11-5Z M29 0L14 10L0 31L4 13L11 5Z');
+const starInset = new Path2D('M-15-16Q0-22 15-16Q22 0 15 16Q0 22-15 16Q-22 0-15-16Z');
+const palettes = {
+  ready: ['#eab875', '#fff1c9', '#18243d', '#fff1c9'],
+  linked: ['#66bed4', '#c3f3f2', '#a6e5ea', '#142945'],
+  wrong: ['#df7f98', '#ffe1e8', '#42213e', '#ffe1e8'],
+};
 
 let round;
 let best = loadBest();
@@ -115,6 +124,7 @@ function nextConstellation() {
   round.linked = 0;
   round.selected = round.stars[0];
   round.nextAt = 0;
+  round.pulseUntil = 0;
 }
 
 function isPlaying() {
@@ -167,9 +177,7 @@ function finishRound(won, now) {
   playArea.dataset.phase = 'finished';
   canvas.tabIndex = -1;
   gameStatus.textContent = won ? 'Bạn thắng!' : 'Hết giờ!';
-  summary.textContent = won
-    ? `Bạn được ${round.score} điểm, gồm ${bonus} điểm thưởng thời gian.`
-    : `Bạn đã nối ${round.completed}/${GOAL} chòm sao và ghi ${round.score} điểm.`;
+  summary.textContent = won ? `${bonus} điểm thưởng thời gian.` : '';
   status.textContent = `${gameStatus.textContent} ${round.score} điểm.`;
   startButton.hidden = true;
   restartButton.hidden = false;
@@ -200,11 +208,23 @@ function tick(now) {
     nextConstellation();
     status.textContent = `Chòm sao ${round.completed + 1}. Hãy nối sao số 1.`;
     draw(now);
-  } else if (round.stars.some(star => star.wrongUntil)) {
+  } else {
+    let shouldDraw = false;
     for (const star of round.stars) {
-      if (star.wrongUntil <= now) star.wrongUntil = 0;
+      if (star.wrongUntil && star.wrongUntil <= now) {
+        star.wrongUntil = 0;
+        shouldDraw = true;
+      }
     }
-    draw(now);
+    if (round.pulseUntil) {
+      if (now >= round.pulseUntil) {
+        round.pulseUntil = 0;
+        shouldDraw = true;
+      } else if (!reducedMotion.matches) {
+        shouldDraw = true;
+      }
+    }
+    if (shouldDraw) draw(now);
   }
   frameId = requestAnimationFrame(tick);
 }
@@ -222,6 +242,7 @@ function connectStar(star, now) {
   } else {
     star.wrongUntil = 0;
     round.linked += 1;
+    round.pulseUntil = now + LINK_CUE_MS;
     if (round.linked === round.stars.length) {
       round.completed += 1;
       round.score += POINTS_PER_CONSTELLATION;
@@ -254,68 +275,132 @@ function updateClock(seconds) {
   if (timeOutput.value !== label) timeOutput.value = label;
 }
 
-function draw(now) {
-  context.fillStyle = sky;
-  context.fillRect(0, 0, width, height);
-  context.fillStyle = '#d4e2ff';
-  for (const star of backgroundStars) {
-    context.globalAlpha = star.opacity;
-    context.fillRect(star.x, star.y, star.size, star.size);
+function buildBackdrop() {
+  // Static cel-painted observatory frame: cache once, never repaint on a tick.
+  const layer = document.createElement('canvas');
+  layer.width = width;
+  layer.height = height;
+  const art = layer.getContext('2d');
+  const sky = art.createLinearGradient(0, 0, width, height);
+  sky.addColorStop(0, '#152641');
+  sky.addColorStop(.6, '#24365d');
+  sky.addColorStop(1, '#182a46');
+  art.fillStyle = sky;
+  art.fillRect(0, 0, width, height);
+  function region(path, fill) {
+    art.fillStyle = fill;
+    art.fill(new Path2D(path));
   }
-  context.globalAlpha = 1;
-  if (!round) return;
 
+  // An instrument ring and cel-shaded foreground remain outside the play lanes.
+  region('M0 108V0H131Q56 20 38 83L19 119V370L0 413Z M640 108V0H509Q584 20 602 83L621 119V370L640 413Z', '#314768');
+  region('M0 109V0H87Q33 20 18 83L8 128V360L0 387Z M640 109V0H553Q607 20 622 83L632 128V360L640 387Z', '#0e2038');
+  region('M0 447L96 426L180 449L279 442L343 453L445 436L512 446L640 421V480H0Z', '#304565');
+  region('M0 464L149 451L241 464L351 459L424 469L520 452L640 452V480H0Z', '#13263e');
+  region('M0 480V449H13V438H26Q30 416 48 411Q66 413 73 438H84V449H99V480Z', '#11243b');
+  region('M23 441Q26 420 46 415Q59 417 64 429L62 436H42L34 444Z', '#435776');
+  region('M45 428L53 416L81 404L87 410L58 423L51 437Z', '#5a647d');
+  region('M514 480V466L542 452L557 457V468H577V444L589 435H620V455H640V480Z', '#0f2138');
+
+  art.strokeStyle = '#8292b34c';
+  art.lineWidth = 1.4;
+  art.beginPath();
+  art.moveTo(104, 18);
+  art.lineTo(536, 18);
+  art.moveTo(106, 463);
+  art.lineTo(490, 463);
+  for (let x = 112; x <= 528; x += 16) {
+    art.moveTo(x, 18);
+    art.lineTo(x, x % 32 ? 24 : 28);
+  }
+  art.stroke();
+  art.fillStyle = '#8b9dbd';
+  for (const { x, y, size, opacity } of backgroundStars) {
+    if (x > 18 && x < width - 18 && y > 18 && y < height - 16) continue;
+    art.globalAlpha = opacity * .6;
+    art.fillRect(Math.round(x), Math.round(y), Math.min(1.4, size), Math.min(1.4, size));
+  }
+  return layer;
+}
+
+function draw(now) {
+  context.drawImage(backdrop, 0, 0);
+  if (!round) return;
   if (round.linked > 1) {
-    context.strokeStyle = '#9ed8ff';
-    context.lineWidth = 4;
+    context.lineJoin = context.lineCap = 'round';
     context.beginPath();
     context.moveTo(round.stars[0].x, round.stars[0].y);
-    for (const star of round.stars.slice(1, round.linked)) context.lineTo(star.x, star.y);
+    for (let index = 1; index < round.linked; index += 1) {
+      const { x, y } = round.stars[index];
+      context.lineTo(x, y);
+    }
+    context.strokeStyle = '#4a789c';
+    context.lineWidth = 8;
+    context.stroke();
+    context.strokeStyle = '#bfeefa';
+    context.lineWidth = 3;
     context.stroke();
   }
   for (const star of round.stars) drawStar(star, now);
+  drawLinkCue(now);
 }
 
 function drawStar(star, now) {
   const { x, y, number, wrongUntil } = star;
   const linked = number <= round.linked;
   const selected = isPlaying() && !round.nextAt && star === round.selected;
-  const wrong = wrongUntil > now && (reducedMotion.matches || Math.ceil((wrongUntil - now) / 120) % 2 === 0);
-  const color = wrong ? '#ff9ba8' : linked ? '#a9dcff' : '#ffdfa0';
+  const wrong = wrongUntil > now;
+  const [body, shine, center, lettering] = palettes[wrong ? 'wrong' : linked ? 'linked' : 'ready'];
 
-  context.fillStyle = color;
-  context.beginPath();
-  context.moveTo(x, y - 34);
-  context.lineTo(x + 11, y - 11);
-  context.lineTo(x + 34, y);
-  context.lineTo(x + 11, y + 11);
-  context.lineTo(x, y + 34);
-  context.lineTo(x - 11, y + 11);
-  context.lineTo(x - 34, y);
-  context.lineTo(x - 11, y - 11);
-  context.fill();
-
-  context.beginPath();
-  context.arc(x, y, 22, 0, Math.PI * 2);
-  context.fillStyle = linked && !wrong ? color : '#172243';
-  context.fill();
+  context.save();
+  context.translate(x, y);
+  context.fillStyle = body;
+  context.fill(starFace);
+  context.strokeStyle = '#142036';
   context.lineWidth = 2;
-  context.strokeStyle = color;
-  context.stroke();
-
+  context.stroke(starFace);
+  context.fillStyle = shine;
+  context.fill(starFacet);
+  context.fillStyle = center;
+  context.fill(starInset);
+  context.strokeStyle = shine;
+  context.lineWidth = 1.5;
+  context.stroke(starInset);
   if (selected || wrong) {
     context.beginPath();
-    context.arc(x, y, 38, 0, Math.PI * 2);
-    context.lineWidth = 3;
-    context.strokeStyle = wrong ? color : '#fff4d8';
+    context.arc(0, 0, 38, 0, Math.PI * 2);
+    context.lineWidth = 2.5;
+    context.strokeStyle = wrong ? '#ff9eaf' : '#fff1d2';
     context.stroke();
   }
+  if (wrong) {
+    context.beginPath();
+    context.moveTo(26, -30);
+    context.lineTo(34, -22);
+    context.moveTo(34, -30);
+    context.lineTo(26, -22);
+    context.stroke();
+  }
+  context.restore();
 
-  context.fillStyle = linked && !wrong ? '#172243' : color;
-  context.font = 'bold 28px system-ui, sans-serif';
+  context.fillStyle = lettering;
+  context.font = '750 31px system-ui, sans-serif';
   context.textAlign = 'center';
   context.textBaseline = 'middle';
   context.fillText(String(number), x, y);
+}
+
+function drawLinkCue(now) {
+  if (!isPlaying() || !round.pulseUntil || now >= round.pulseUntil) return;
+  const star = round.stars[round.linked - 1];
+  const previous = round.stars[round.linked - 2];
+  const progress = reducedMotion.matches ? .82 : 1 - (round.pulseUntil - now) / LINK_CUE_MS;
+  const x = previous ? previous.x + (star.x - previous.x) * progress : star.x;
+  const y = previous ? previous.y + (star.y - previous.y) * progress : star.y - 34;
+  context.beginPath();
+  context.arc(x, y, 3.5, 0, Math.PI * 2);
+  context.fillStyle = '#f8ffeb';
+  context.fill();
 }
 
 function moveSelection(horizontal, vertical) {
@@ -382,5 +467,6 @@ document.addEventListener('fullscreenchange', () => {
   });
 });
 
+restoreLibraryReturn(game.querySelector('.noi-sao-return'));
 updateHud(ROUND_SECONDS);
 draw(0);

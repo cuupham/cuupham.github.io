@@ -1,23 +1,29 @@
 const { expect, test } = require('@playwright/test');
 
-const sizes = [[320,700],[390,844],[640,360],[844,390],[1560,918]];
+async function evidence(page, label) {
+  if (process.env.TOBI_NOI_SAO_EVIDENCE) {
+    await page.screenshot({ path: `${process.env.TOBI_NOI_SAO_EVIDENCE}/${label}.png` });
+  }
+}
+
+const sizes = [[320,700],[390,844],[568,320],[640,360],[844,390],[1067,815],[1560,918]];
 const bestKey = 'tobirift:noi-sao:best';
 
-async function open(browser, baseURL, width, height, colorScheme) {
+async function open(browser, baseURL, width, height, colorScheme, reducedMotion = 'reduce') {
   const touch = width < 1000;
   const context = await browser.newContext({
     baseURL, viewport: {width,height}, isMobile: touch, hasTouch: touch, colorScheme,
-    reducedMotion: 'reduce', serviceWorkers: 'block',
+    reducedMotion, serviceWorkers: 'block',
   });
   await context.addInitScript(() => {
     let samples = 0;
     Math.random = () => ++samples === 394 ? .999 : 0;
     const drawLabel = CanvasRenderingContext2D.prototype.fillText;
-    const fill = CanvasRenderingContext2D.prototype.fillRect;
+    const drawImage = CanvasRenderingContext2D.prototype.drawImage;
     window.testStarLabels = {};
-    CanvasRenderingContext2D.prototype.fillRect = function(x,y,w,h) {
-      if (this.canvas.id === 'sky' && x === 0 && y === 0 && w === 640 && h === 480) window.testStarLabels = {};
-      return fill.call(this,x,y,w,h);
+    CanvasRenderingContext2D.prototype.drawImage = function(...args) {
+      if (this.canvas.id === 'sky') window.testStarLabels = {};
+      return drawImage.apply(this,args);
     };
     CanvasRenderingContext2D.prototype.fillText = function(text,x,y,...args) {
       if (this.canvas.id === 'sky' && /^[1-8]$/.test(text)) window.testStarLabels[text] = [x,y];
@@ -30,6 +36,7 @@ async function open(browser, baseURL, width, height, colorScheme) {
   await page.goto('/games/noi-sao.html');
   await page.evaluate(() => document.fonts.ready);
   await expect(page.locator('main')).toHaveClass(/is-visible/);
+  await expect(page.locator('main')).toHaveCSS('transform', 'none');
   await page.clock.install({time:0});
   await page.clock.pauseAt(1000);
   return {context,page,touch,errors};
@@ -51,7 +58,7 @@ async function measure(page) {
       };
     };
     const one = s => box(document.querySelector(s));
-    const all = s => [...document.querySelectorAll(s)].map(box);
+    const all = s => [...document.querySelectorAll(s)].filter(el => getComputedStyle(el).visibility !== 'hidden').map(box).filter(p => p.w && p.h);
     const canvas = document.querySelector('#sky');
     const r = canvas.getBoundingClientRect();
     const styles = getComputedStyle(canvas);
@@ -84,7 +91,8 @@ function assertFit(state, phase, before, fresh = true) {
     expect(action.fit && action.hit, 'Start and Replay physically in the viewport').toBe(true);
     expect(Math.min(action.w,action.h)).toBeGreaterThanOrEqual(44);
   }
-  expect(state.board.fit && state.status.fit && state.status.textFit && state.guide.fit).toBe(true);
+  for (const part of ['board','status','guide']) expect(state[part].fit, part).toBe(true);
+  expect(state.status.textFit).toBe(true);
   expect(state.board.x + state.board.w/2).toBeCloseTo(state.center,1);
   expect(state.board.h).toBeCloseTo(state.board.w*.75,1);
   expect(state.size).toEqual([640,480]);
@@ -139,19 +147,24 @@ const connect = async (page,touch,first=1) => {
 
 for (const [width,height] of sizes) for (const theme of ['dark','light']) {
   test(`seeded first row, live feedback and actual win/bonus fit at ${width}×${height} (${theme})`, async ({browser,baseURL}) => {
-    const {context,page,touch,errors} = await open(browser,baseURL,width,height,theme);
+    const motion = theme === 'light' ? 'reduce' : 'no-preference';
+    const {context,page,touch,errors} = await open(browser,baseURL,width,height,theme,motion);
+    const stamp = `${width}x${height}-${theme}`;
     try {
       const ready = await measure(page);
       expect(ready.start.fit && ready.start.hit).toBe(true);
       assertFit(ready,'ready');
+      await evidence(page, `${stamp}-ready`);
       await raw(page,touch,'#start');
       const first = await measure(page);
       assertFit(first,'playing',ready);
       expect(first.stars.map(s => s.nativeY)).toEqual([65,65,65,65,357]);
       await expect(page.locator('#time-left')).toHaveText('90 giây');
+      await evidence(page, `${stamp}-playing`);
       await hit(page,touch,2);
       await expect(page.locator('#round-status')).toHaveText('Sao 2 sai thứ tự. Hãy nối sao số 1.');
       assertFit(await measure(page),'playing',ready);
+      await evidence(page, `${stamp}-wrong`);
       await hit(page,touch,1,45);
       await expect(page.locator('#round-status')).toHaveText('Sao 2 sai thứ tự. Hãy nối sao số 1.');
       await hit(page,touch,1,43);
@@ -160,6 +173,7 @@ for (const [width,height] of sizes) for (const theme of ['dark','light']) {
       await expect(page.locator('#round-status')).toContainText('Thêm 100 điểm');
       await expect(page.locator('#score')).toHaveText('100');
       assertFit(await measure(page),'playing',ready);
+      await evidence(page, `${stamp}-connected`);
 
       await page.clock.runFor(419);
       await expect(page.locator('#round-status')).toContainText('Thêm 100 điểm');
@@ -177,11 +191,16 @@ for (const [width,height] of sizes) for (const theme of ['dark','light']) {
       await expect(page.locator('#game-summary')).toContainText('440 điểm thưởng thời gian');
       await expect(page.locator('#time-left')).toHaveText('88 giây');
       await expect(page.locator('#restart')).toBeFocused();
+      await expect(page.getByRole('button', { name: 'Chơi lại', exact: true })).toHaveCount(1);
+      await expect(page.getByRole('link', { name: /thư viện/i })).toHaveCount(1);
+      await expect(page.locator('.game-end-record')).toBeHidden();
       expect(await page.evaluate(key => localStorage.getItem(key),bestKey)).toBe('940');
+      await evidence(page, `${stamp}-result`);
       await raw(page,touch,'#restart');
       assertFit(await measure(page),'playing',ready);
       await expect(page.locator('#score')).toHaveText('0');
       await expect(page.locator('#best')).toHaveText('940');
+      await evidence(page, `${stamp}-replay`);
       expect(errors).toEqual([]);
     } finally { await context.close(); }
   });
@@ -288,3 +307,76 @@ for (const [width,height] of [[640,360],[844,390]]) {
     } finally { await context.close(); }
   });
 }
+
+async function paintFingerprint(page, rgb) {
+  return page.locator('#sky').evaluate((sky, [r,g,b]) => {
+    const { data } = sky.getContext('2d').getImageData(0, 0, sky.width, sky.height);
+    let pixels = 0, sum = 0;
+    for (let i = 0; i < data.length; i += 4) {
+      if (data[i] === r && data[i + 1] === g && data[i + 2] === b && data[i + 3] === 255) {
+        pixels++;
+        sum += (i / 4) % sky.width;
+      }
+    }
+    return { pixels, x: pixels ? sum / pixels : null };
+  }, rgb);
+}
+
+for (const motion of ['reduce', 'no-preference']) {
+  test(`Nối sao has a true accepted-link cue and non-blinking wrong cue (${motion})`, async ({ browser, baseURL }) => {
+    const { context, page, touch } = await open(browser,baseURL,640,360,'dark',motion);
+    try {
+      const wrong = [255,158,175], pulse = [248,255,235];
+      await raw(page,touch,'#start');
+      expect((await paintFingerprint(page,pulse)).pixels).toBe(0);
+      expect((await paintFingerprint(page,wrong)).pixels).toBe(0);
+      await hit(page,touch,2);
+      const initialWrong = await paintFingerprint(page,wrong);
+      expect(initialWrong.pixels).toBeGreaterThan(25);
+      expect((await paintFingerprint(page,pulse)).pixels).toBe(0);
+      await page.clock.runFor(470);
+      expect(await paintFingerprint(page,wrong)).toEqual(initialWrong);
+      await page.clock.runFor(26);
+      expect((await paintFingerprint(page,wrong)).pixels).toBe(0);
+      await expect(page.locator('#constellations')).toHaveText('0/5');
+      await hit(page,touch,1);
+      await hit(page,touch,2);
+      const initial = await paintFingerprint(page,pulse);
+      expect(initial.pixels).toBeGreaterThan(8);
+      await page.clock.runFor(64);
+      const later = await paintFingerprint(page,pulse);
+      expect(later.pixels).toBeGreaterThan(8);
+      if (motion === 'reduce') expect(later).toEqual(initial);
+      else expect(later.x).toBeGreaterThan(initial.x + 35);
+      await evidence(page, `640x360-${motion}-pulse`);
+      await page.clock.runFor(104);
+      expect((await paintFingerprint(page,pulse)).pixels).toBe(0);
+      await expect(page.locator('#round-status')).toContainText('Đã nối sao 2');
+      await expect(page.locator('#score')).toHaveText('0');
+    } finally { await context.close(); }
+  });
+}
+
+test('Nối sao single result library link restores the exact live catalog state', async ({browser,baseURL}) => {
+  const {context,page,touch}=await open(browser,baseURL,640,360,'dark');
+  try {
+    await page.goto('/games/?cat=Tr%C3%AD+tu%E1%BB%87&q=n%E1%BB%91i+sao&sort=score');
+    await expect(page.locator('html')).toHaveAttribute('data-catalog-mounted','true');
+    await expect(page).toHaveURL(url=>url.searchParams.get('page')==='1');
+    const catalog=page.url();
+    await page.locator('.game-list a[href="/games/noi-sao.html"]').tap();
+    await expect(page.locator('.game-toolbar-library')).toHaveAttribute('href',catalog);
+    await expect(page.locator('#game-overlay')).toHaveAttribute('data-game-opening','');
+    await raw(page,touch,'#start');
+    await connect(page,touch);
+    await page.clock.fastForward(90_032);
+    await expect(page.locator('#restart')).toBeFocused();
+    const back=page.getByRole('link',{name:'Về thư viện',exact:true});
+    await expect(back).toHaveCount(1);
+    await expect(back).toHaveAttribute('href',catalog);
+    await raw(page,touch,'.noi-sao-return');
+    await expect(page).toHaveURL(catalog);
+    await expect(page.locator('html')).toHaveAttribute('data-catalog-mounted','true');
+    await expect(page.locator('#game-search')).toHaveValue('nối sao');
+  } finally { await context.close(); }
+});
