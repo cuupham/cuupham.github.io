@@ -6,53 +6,6 @@
   background: var(--surface);
 }
 
-.doan-so-form {
-  grid-area: 1 / 1;
-  display: grid;
-  align-content: center;
-  gap: var(--space-1);
-  min-height: 11rem;
-  padding: var(--space-2);
-}
-
-.doan-so-form label { font-weight: 700; }
-
-.doan-so-entry {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--space-1);
-}
-
-.doan-so-entry input {
-  min-width: 0;
-  padding: var(--space-1) .75rem;
-  border: 1px solid var(--muted);
-  border-radius: var(--control-radius);
-  background: var(--paper);
-  color: var(--ink);
-  font: inherit;
-}
-
-.doan-so-form [role="status"] {
-  min-height: 1.5em;
-  margin: 0;
-  color: var(--muted);
-  font-weight: 700;
-}
-
-.doan-so-arena .game-overlay {
-  position: static;
-  grid-area: 1 / 1;
-}
-
-.doan-so-arena .overlay-panel { gap: var(--space-1); }
-
-.doan-so-range,
-.doan-so-history {
-  margin-bottom: var(--space-2);
-  padding: var(--space-2);
-}
-
 .doan-so-range h2,
 .doan-so-history h2 {
   margin: 0 0 var(--space-1);
@@ -133,3 +86,209 @@
 }
 
 .doan-so-cover i:nth-child(3)::before { content: "?"; }
+
+/* One deck for the real range and form. Equal side rails preserve the center line. */
+.doan-so-page {
+  --gutter: clamp(.75rem, 2vw, 1.25rem);
+  padding-block-start: .375rem;
+}
+.doan-so-game[data-game-id] {
+  --doan-gap: clamp(.25rem, 1vw, .75rem);
+  --doan-arena-height: 11.5rem;
+  --game-inline-limit: 40rem;
+  --game-cta-height: var(--touch);
+}
+.doan-so-game .game-breadcrumb { display: none; margin-block-end: .25rem; }
+.doan-so-game[data-game-id] .game-heading { margin: 0; }
+.doan-so-game .game-heading h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+.doan-so-game :is(.game-objective, [data-game-record], [data-game-played]) { display: none; }
+
+.doan-so-layout, .doan-so-setup, .doan-so-play, .doan-so-support {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  gap: var(--doan-gap);
+  min-inline-size: 0;
+}
+.doan-so-layout { grid-template-areas: "setup" "play" "support" "history"; }
+.doan-so-setup { grid-area: setup; }
+.doan-so-play { grid-area: play; }
+.doan-so-support { grid-area: support; }
+.doan-so-history { grid-area: history; }
+
+.doan-so-identity { display: flex; align-items: center; justify-content: space-between; gap: .25rem; }
+.doan-so-game .game-meta { display: flex; gap: .25rem; margin: 0; }
+.doan-so-game .game-meta :is(.game-guide-link, .doan-so-guide-fallback) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch);
+  margin: 0;
+  padding: .25rem .5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.doan-so-game .doan-so-guide-fallback:hover { background: var(--accent-soft); }
+.doan-so-game .game-meta:has(.game-guide-link) .doan-so-guide-fallback { display: none; }
+
+.doan-so-game .hud {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: .25rem;
+  padding: .25rem;
+  margin: 0;
+}
+.doan-so-game .hud .stat-chip {
+  min-width: 0;
+  min-block-size: 3rem;
+  grid-template-rows: auto 1fr;
+  gap: .125rem;
+  padding: .25rem .125rem;
+  text-align: center;
+}
+.doan-so-game .hud .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+.doan-so-game .hud output {
+  font-size: clamp(.875rem, 2vw, 1.375rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.doan-so-game .hud-best output { font-size: .8125rem; line-height: 1.25; }
+
+.doan-so-range,
+.doan-so-history {
+  margin: 0;
+  padding: .5rem .625rem;
+}
+.doan-so-range h2 { align-items: baseline; margin-block-end: .25rem; }
+.doan-so-range h2 span { font-size: 1.125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.doan-so-scale { height: .5rem; }
+.doan-so-scale-labels { margin-block-start: 0; }
+
+.doan-so-arena { min-block-size: var(--doan-arena-height); }
+.doan-so-form {
+  grid-area: 1 / 1;
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  gap: .375rem;
+  padding: .625rem;
+}
+.doan-so-form label { font-weight: 700; line-height: 1.3; }
+.doan-so-arena:has(.game-overlay:not([hidden])) .doan-so-form { visibility: hidden; }
+.doan-so-entry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(5.25rem, .42fr); gap: var(--doan-gap); }
+.doan-so-entry :is(input, button) {
+  min-inline-size: 0;
+  inline-size: 100%;
+  min-block-size: 3rem;
+  padding: .25rem .625rem;
+}
+/* A native tap can reveal the result before Chromium's tap tint has faded. */
+.doan-so-entry button { -webkit-tap-highlight-color: transparent; }
+.doan-so-entry input {
+  border: 1px solid var(--muted);
+  border-radius: var(--control-radius);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+}
+.doan-so-form #round-result {
+  min-block-size: 4em;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-sm);
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.doan-so-entry input[aria-invalid="true"] { border-color: var(--accent); }
+
+.doan-so-arena .game-overlay {
+  position: static;
+  grid-area: 1 / 1;
+  grid-template-columns: minmax(0, min(100%, 23rem));
+  padding: .25rem;
+}
+.doan-so-arena .overlay-panel { min-width: 0; padding: .375rem; gap: .3125rem; }
+.doan-so-game .game-overlay[data-game-end] .overlay-panel { gap: .3125rem; }
+.doan-so-game #game-status { font-size: clamp(.875rem, 3vw, 1.25rem); line-height: 1.25; }
+.doan-so-game .overlay-sub { font-size: .8125rem; line-height: 1.25; }
+.doan-so-game #start:disabled { opacity: .65; cursor: default; }
+.doan-so-game .game-end-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+.doan-so-game .game-end-links > a { min-width: 0; padding: .25rem; text-align: center; white-space: normal; }
+/* The HUD already exposes the result's best score, and the end panel has the library link. */
+.doan-so-game .game-overlay[data-game-end] .game-end-record,
+.doan-so-game:has(#game-overlay[data-game-end]) .game-toolbar-library { display: none; }
+
+.doan-so-support :is(.game-toolbar, .game-guide, .game-hint) { margin: 0; }
+.doan-so-support .game-guide { padding: .5rem .625rem; }
+.doan-so-game .game-toolbar { gap: var(--doan-gap); }
+.doan-so-game .game-toolbar-library { margin: 0 0 0 auto; }
+.doan-so-game:has(#game-overlay:not([hidden])) .doan-so-restart { display: none; }
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) {
+  .doan-so-game[data-game-id] {
+    --doan-deck: clamp(17rem, 60vw, 40rem);
+    --doan-rail: clamp(8rem, 20vw, 17rem);
+    --doan-min-rail: 7.75rem;
+    --game-inline-limit: calc(var(--doan-deck) + 2 * (var(--doan-rail) + var(--doan-gap)));
+  }
+  .doan-so-layout {
+    grid-template:
+      "setup play support" auto "setup history support" auto
+      / minmax(0, 1fr) minmax(0, min(var(--doan-deck), calc(100% - 2 * (var(--doan-min-rail) + var(--doan-gap))))) minmax(0, 1fr);
+  }
+  .doan-so-identity { display: grid; align-content: start; justify-content: stretch; }
+  .doan-so-game .game-meta { justify-content: start; }
+  .doan-so-game .game-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) var(--touch); }
+  .doan-so-game .game-toolbar-library {
+    grid-column: 1 / -1;
+    margin: 0;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+  }
+  .doan-so-game .game-fullscreen { grid-column: 2; grid-row: 1; }
+  .doan-so-game:has(#game-overlay:not([hidden])) .game-toolbar-library { grid-column: 1; grid-row: 1; }
+}
+@media (min-width: 56rem) and (min-height: 32rem) {
+  .doan-so-game .game-breadcrumb { display: block; }
+  .doan-so-game .game-meta .game-category-link { display: none; }
+}
+@media (orientation: landscape) and (35rem <= width < 56rem),
+       (orientation: landscape) and (min-width: 35rem) and (max-height: 32rem) {
+  .doan-so-page { --gutter: .5rem; }
+  .doan-so-game[data-game-id] { --game-cta-width: min(100%, 8rem); }
+  .doan-so-game .game-heading h1 { font-size: 1.375rem; }
+  .doan-so-game .game-meta :is(.game-category-link, .game-guide-link, .doan-so-guide-fallback) {
+    padding-inline: .375rem;
+    font-size: .8125rem;
+  }
+  .doan-so-game .hud .stat-chip > span { font-size: .625rem; }
+  .doan-so-game .hud output { font-size: .8125rem; }
+  .doan-so-game .hud-best output { font-size: .75rem; }
+  .doan-so-range { padding-block: .3125rem; }
+  .doan-so-range h2 { line-height: 1.25; }
+  .doan-so-scale-labels { line-height: 1.2; }
+  .doan-so-support .game-guide { padding: .375rem .5rem; }
+  .doan-so-support .game-hint { font-size: .8125rem; line-height: 1.4; }
+  .doan-so-game .game-toolbar > :is(button, a) { padding-inline: .25rem; font-size: .8125rem; }
+}
+
+@media (orientation: landscape) and (35rem <= width < 42rem) and (max-height: 22rem) {
+  /* Keep an extra HUD line available for longer saved records without shrinking text. */
+  .doan-so-game .game-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .doan-so-game .game-meta :is(.game-category-link, .game-guide-link, .doan-so-guide-fallback) {
+    justify-content: center;
+    min-inline-size: 0;
+    padding-inline: .25rem;
+    text-align: center;
+    line-height: 1.2;
+    white-space: normal;
+  }
+}
