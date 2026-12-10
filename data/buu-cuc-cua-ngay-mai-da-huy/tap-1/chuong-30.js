@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cha nhấc chai nước tới cho cô. Vân uống, đặt chai lại trong tầm tay ông rồi kéo ghế mình khỏi lối cửa. Cô sẽ phải xuống xem đường lần nữa trước chuyến tiếp. Lúc này cô ngồi hết một khoảng nghỉ bên cha, để một lối ngắn có thật tồn tại cùng những phần của ngày cô chưa cứu được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân đặt chai nước trong tầm tay cha khi hai người ngồi nghỉ bên lối cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

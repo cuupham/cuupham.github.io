@@ -18,3 +18,18 @@ export const CHUONG = {
     "Bà bán rau cho bó cuối vào rổ để đem về. Hai chị em Nhạn và Khuê đứng lên theo thói quen để đỡ bà đi qua cửa. Bà nâng rổ, bước qua nơi trước kia kê ghế bán hàng. Lần này cả hai chỉ cần đứng yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rau tự mang rổ qua cửa, còn Đỗ Nhạn và Đỗ Khuê đứng hai bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
