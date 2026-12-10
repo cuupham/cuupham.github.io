@@ -517,8 +517,14 @@ for (const [width, height, colorScheme, reducedMotion] of [
     const name = `${width}x${height}-${colorScheme}`;
     try {
       await openGame(page, { reducedMotion });
+      // Measure gameplay layout after the shared entrance transition, not mid-transform.
+      const main = page.locator('main');
+      await expect(main).toHaveClass(/\bis-visible\b/);
+      await expect(main).toHaveCSS('transform', 'none');
       const initial = await boxes(page);
       const board = page.locator('#board');
+      await expect(board).toHaveCSS('background-image', 'none');
+      await expect(board).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
       const guideLink = page.getByRole('link', { name: 'Cách chơi' });
       const dialog = page.getByRole('dialog', { name: 'Cách chơi' });
       const stage = initial['#board'];
@@ -637,7 +643,12 @@ test('Bắt bướm results keep the actual filtered catalog link after three re
   await hit(bee);
   await hit(lowBee);
   await expect(page.locator('#lives')).toHaveText('1');
-  await page.clock.runFor(560); // Replenishment at 550ms, using the next seeded bee.
+  // Replenishment is checked on a frame after 550ms, not at a fixed timer tick.
+  const beeTint = [255, 200, 93];
+  await page.clock.runFor(500);
+  expect(await impactPixels(page, bee.x, bee.y, beeTint)).toBe(0);
+  await page.clock.runFor(100);
+  expect(await impactPixels(page, bee.x, bee.y, beeTint)).toBeGreaterThan(0);
   await hit(bee);
   await expect(page.locator('#lives')).toHaveText('0');
   await expect(page.locator('#game-status')).toHaveText('Bạn đã hết mạng!');

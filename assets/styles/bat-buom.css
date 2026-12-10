@@ -285,6 +285,7 @@
 .bat-buom-help #game-hint { color: var(--garden-muted); }
 .bat-buom-help #game-hint strong { color: var(--garden-ink); }
 
+.bat-buom-board,
 .bat-buom-cover {
   background:
     radial-gradient(ellipse 85% 40% at 5% 106%, #2a695c 98%, transparent),
