@@ -41,8 +41,13 @@ export const ARTICLE_META = [
     "title": "Chăm sóc giày da: cách làm sạch, dưỡng và đánh xi",
     "date": "2026-12-03",
     "category": "Thời trang & phong cách",
-    "excerpt": "Xem cách làm sạch, dưỡng và đánh xi giày da trơn theo số lần mang. Bài viết cũng hướng dẫn hong giày bị ướt và làm sạch da lộn bằng bàn chải khô.",
-    "href": "/bai-viet/bai-viet.html?bai=cham-soc-giay-da"
+    "excerpt": "Xem cách làm sạch, dưỡng và đánh xi theo tình trạng da và hướng dẫn sản phẩm. Bài viết cũng hướng dẫn hong giày bị ướt và làm sạch da lộn bằng bàn chải khô.",
+    "href": "/bai-viet/bai-viet.html?bai=cham-soc-giay-da",
+    "thumbnail": {
+      "path": "/assets/images/articles/cham-soc-giay-da-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "che-do-toi-dien-thoai",
@@ -50,7 +55,12 @@ export const ARTICLE_META = [
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Chế độ tối giúp điện thoại bớt chói trong phòng thiếu sáng. Xem cách bật trên iPhone và Android, rồi tập nghỉ mắt theo quy tắc 20-20-20.",
-    "href": "/bai-viet/bai-viet.html?bai=che-do-toi-dien-thoai"
+    "href": "/bai-viet/bai-viet.html?bai=che-do-toi-dien-thoai",
+    "thumbnail": {
+      "path": "/assets/images/articles/che-do-toi-dien-thoai-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "nau-com-toi-30-phut",
@@ -554,7 +564,12 @@ export const ARTICLE_META = [
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
     "excerpt": "Mistral mở trọng số Clipstral để tìm ảnh và video. Waymo chọn chip AMD, Amazon ra mắt eero Enterprise và djay Pro 6 thêm TrackSense.",
-    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-cuoi-thang-12"
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-cuoi-thang-12",
+    "thumbnail": {
+      "path": "/assets/images/articles/tin-cong-nghe-cuoi-thang-12-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "tim-truyen-theo-the-loai",
@@ -618,7 +633,12 @@ export const ARTICLE_META = [
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
     "excerpt": "Bản tin ngày 2/12 điểm qua mô hình Ergo của Amazon, bộ nhớ cho robot của MIT và Carnegie Mellon, cùng mục Yêu thích mới của Google.",
-    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12"
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe-giua-thang-12",
+    "thumbnail": {
+      "path": "/assets/images/articles/tin-cong-nghe-giua-thang-12-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "tu-do-mua-lanh",
@@ -714,7 +734,12 @@ export const ARTICLE_META = [
     "date": "2026-12-02",
     "category": "Tin tức & xu hướng",
     "excerpt": "Codex tiếp tục chạy khi người dùng tắt máy, còn Android mở rộng tính năng chia sẻ và điều khiển bằng giọng nói. NVIDIA đưa Vera Rubin lên AWS, trong khi Anthropic lùi lịch tiền huấn luyện mô hình kế tiếp.",
-    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe"
+    "href": "/bai-viet/bai-viet.html?bai=tin-cong-nghe",
+    "thumbnail": {
+      "path": "/assets/images/articles/tin-cong-nghe-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "theo-doi-truyen-dang-ra",

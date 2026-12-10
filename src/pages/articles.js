@@ -42,5 +42,6 @@ if (controls && list) {
     results,
     empty,
     resetControls: [reset, emptyReset],
+    revealSelectedCategory: true,
   });
 }

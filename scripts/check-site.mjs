@@ -1,3 +1,4 @@
+import { toArticleListing } from '../data/article-listing.js';
 import { syncClueQuizPages } from './build-clue-quiz-pages.mjs';
 import { syncGameSharedStyles } from './build-game-shared-styles.mjs';
 import { validateStoryTechniques } from '../tools/proper-names/validate-techniques.mjs';
@@ -107,8 +108,7 @@ async function checkTotals() {
   const { GAMES } = await import('../data/games.js');
   const { STORIES } = await import('../data/stories.js');
   const { STORY_OVERVIEW } = await import('../data/story-overview.js');
-  assert.deepEqual(ARTICLE_META, ARTICLES.map(({ id, title, date, category, excerpt, href }) =>
-    ({ id, title, date, category, excerpt, href })), 'Article index metadata must match ARTICLES in registry order');
+  assert.deepEqual(ARTICLE_META, ARTICLES.map(toArticleListing), 'Article index metadata must match ARTICLES in registry order');
   const { storyCount, chapterTotal, chaptersByStory, gameCount } = STORY_OVERVIEW;
   assert.equal(storyCount, STORIES.length, 'Overview story count must match the stories registry');
   assert.equal(chapterTotal, Object.values(chaptersByStory).reduce((total, count) => total + count, 0),

@@ -18,7 +18,7 @@ function indexLibrary(config) {
   }));
 }
 
-export async function mountLibrary(config, { controls, search, sort, filters, results, empty, resetControls = [] }) {
+export async function mountLibrary(config, { controls, search, sort, filters, results, empty, resetControls = [], revealSelectedCategory = false }) {
   // A page can load a library script without library markup (404.html loads
   // articles.js): with no list or controls there is nothing to mount, so
   // return instead of throwing on the missing elements.
@@ -53,6 +53,16 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     if (sort.value !== defaultSort) url.searchParams.set('sort', sort.value);
     else url.searchParams.delete('sort');
   }
+  function revealCategory() {
+    if (!revealSelectedCategory || filters.scrollWidth <= filters.clientWidth) return;
+    const selected = filters.querySelector('[aria-pressed="true"]');
+    if (!selected) return;
+    const bounds = filters.getBoundingClientRect();
+    const chip = selected.getBoundingClientRect();
+    // Scroll this rail only, never move the document or steal focus.
+    if (chip.left < bounds.left) filters.scrollLeft += chip.left - bounds.left;
+    else if (chip.right > bounds.right) filters.scrollLeft += chip.right - bounds.right;
+  }
   function syncControls() {
     query = normalize(search.value).trim();
     if (searchIndex) {
@@ -68,6 +78,7 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     for (const chip of filters.children) {
       chip.setAttribute('aria-pressed', String(chip.dataset.category === category));
     }
+    revealCategory();
   }
   restoreFromUrl(new URLSearchParams(location.search));
   const catalog = await mountCollection(config, {
@@ -117,6 +128,7 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   }
   window.addEventListener('pageshow', event => { if (event.persisted) catalog.refresh(); });
   controls.hidden = false;
+  revealCategory();
   mountedLibraries.set(controls, catalog);
   return catalog;
 }
