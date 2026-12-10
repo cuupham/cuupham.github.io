@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô cất mẩu bánh còn lại cho bữa sau. Kha mang các tấm lót đã được cho mượn tới cửa, gắn tên chủ lên từng chiếc. Một chỗ ngồi tạm tối nay vẫn đáng được chuẩn bị tử tế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bát súp giữa bàn, chừa chỗ cho Kha đọc xong tờ hóa đơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

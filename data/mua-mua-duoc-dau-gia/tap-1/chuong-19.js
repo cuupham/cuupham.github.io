@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, Duyên cất chìa đỏ vào chỗ trực, bàn giao tên người giữ. Nghi ở lại tắt đèn phòng họp. Cô không còn nghe lệnh dừng như một tiếng ngắt lời mình, dù sáng mai vẫn phải giải trình khoản điện đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đọc nhiệt bằng đầu kiểm riêng khi quạt giảm tốc; Hà Nghi đứng ngoài vạch sàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

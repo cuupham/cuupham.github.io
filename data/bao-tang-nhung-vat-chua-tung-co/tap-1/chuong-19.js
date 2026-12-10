@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hạnh ăn xong mang phiếu về. Tấn ngồi tính giờ bỏ dở, không đổi buổi thử thành công có khách trả. Dư lưu tờ đề nghị bên ảnh mới, tách khỏi ghi nhận ở kho. Chỉ một cái bát được đặt xuống an toàn; phần khó của bộ thật vẫn phải có chỗ, có người và có sự đồng ý thật sự."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhấc chiếc bát cơm mới khỏi miếng mút bằng hai tay; Hạnh chờ chụp lại chỗ kê trong xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
