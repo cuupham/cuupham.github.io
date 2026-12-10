@@ -3,7 +3,7 @@ const { expect, test } = require('@playwright/test');
 const sizes = [[320, 700, 'dark'], [390, 844, 'light'], [640, 360, 'dark'], [844, 390, 'light'], [1560, 918, 'dark']];
 const bestKey = 'tobirift:nho-so:best';
 
-async function openGame(browser, baseURL, width, height, colorScheme) {
+async function openGame(browser, baseURL, width, height, colorScheme, { wallClock = false } = {}) {
   const touch = width < 1000;
   const context = await browser.newContext({
     baseURL, viewport: { width, height }, colorScheme,
@@ -12,12 +12,18 @@ async function openGame(browser, baseURL, width, height, colorScheme) {
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  await page.addInitScript(() => { Math.random = () => 0; });
+  await page.addInitScript(useDistinctDigits => {
+    let i = 0;
+    const values = [.35, .76, .46];
+    Math.random = () => useDistinctDigits ? values[i++ % values.length] : 0;
+  }, wallClock);
   await page.goto('/games/nho-so.html');
   await page.evaluate(() => document.fonts.ready);
   await expect(page.locator('main')).toHaveClass(/is-visible/);
-  await page.clock.install({ time: 0 });
-  await page.clock.pauseAt(1000);
+  if (!wallClock) {
+    await page.clock.install({ time: 0 });
+    await page.clock.pauseAt(1000);
+  }
   return { page, context, touch, errors };
 }
 
@@ -140,9 +146,16 @@ for (const [w, h, scheme] of sizes) {
       await raw(page, touch, '[data-digit="0"]');
       await expect(page.locator('#progress')).toHaveText('Đã nhập 1 / 3 chữ số');
       await expect(page.locator('#digits')).toBeEmpty();
-      await page.keyboard.press('0');
+      await page.keyboard.down('0');
+      await page.keyboard.down('0');
       await expect(page.locator('#progress')).toHaveText('Đã nhập 2 / 3 chữ số');
-      await page.keyboard.press('0');
+      await page.keyboard.up('0');
+      await tabTo(page, '[data-digit="0"]');
+      await page.keyboard.down('Space');
+      await page.keyboard.down('Space');
+      await expect(page.locator('#progress')).toHaveText('Đã nhập 2 / 3 chữ số');
+      // Space still uses the native single keyup click and earns the record.
+      await page.keyboard.up('Space');
       assertDeck(await snapshot(page), 'between', ready);
       await expect(page.locator('#score')).toHaveText('1');
       await expect(page.locator('#best')).toHaveText('1');
@@ -268,3 +281,105 @@ test('Nhớ số: a real 20-digit round wraps at spaces without moving the keypa
     await context.close();
   }
 });
+
+
+async function tabTo(page, selector, reverse = false) {
+  const target = page.locator(selector);
+  for (let i = 0; i < 20 && !await target.evaluate(el => el === document.activeElement); i++) {
+    await page.keyboard.press(reverse ? 'Shift+Tab' : 'Tab');
+  }
+  await expect(target).toBeFocused();
+}
+
+for (const [width, height, theme] of [[390, 844, 'light'], [640, 360, 'dark'], [1067, 815, 'light']]) {
+  for (const shift of [false, true]) {
+    test(`Nhớ số: held ${shift ? 'Shift+' : ''}Enter never repeats a digit or jumps past a result at ${width}×${height}`, async ({ browser, baseURL }) => {
+      const { page, context, errors } = await openGame(browser, baseURL, width, height, theme, { wallClock: true });
+      try {
+        await page.evaluate(() => {
+          window.enterEvents = [];
+          for (const type of ['keydown', 'click']) window.addEventListener(type, event => {
+            if (!event.isTrusted || (type === 'keydown' && event.key !== 'Enter')) return;
+            const { target } = event;
+            window.enterEvents.push({
+              type, target: target.id || target.dataset.digit || (target.dataset.gameRestart ? 'toolbar-replay' : 'board'),
+              repeat: !!event.repeat, shift: event.shiftKey, canceled: event.defaultPrevented,
+              at: performance.now(),
+            });
+          });
+        });
+        const events = () => page.evaluate(() => window.enterEvents);
+        const key = digit => `[data-digit="${digit}"]`;
+        const root = page.locator('[data-game-id="nho-so"]');
+        const start = page.locator('#start');
+        const progress = page.locator('#progress');
+
+        await tabTo(page, '#start');
+        if (shift) await page.keyboard.down('Shift');
+        await page.keyboard.down('Enter');
+        await expect(root).toBeFocused();
+        await expect(progress).toHaveText('Còn 3 giây');
+        const [first, second, third] = (await page.locator('#digits').textContent()).trim().split(/\s+/);
+        expect(new Set([first, second, third]).size).toBe(3);
+        // Keep the key physically down through the original real-clock preview.
+        await page.keyboard.down('Enter');
+        await expect(progress).toHaveText('Đã nhập 0 / 3 chữ số', { timeout: 5000 });
+        const previewedAt = await page.evaluate(() => performance.now());
+        const openedAt = (await events()).find(event => event.type === 'click' && event.target === 'start').at;
+        expect(previewedAt - openedAt).toBeGreaterThanOrEqual(2900);
+
+        // Shift is released for forward Tab; Enter is still physically held.
+        if (shift) await page.keyboard.up('Shift');
+        await tabTo(page, key(first));
+        if (shift) await page.keyboard.down('Shift');
+        await page.keyboard.down('Enter');
+        await page.keyboard.up('Enter');
+        await expect(progress).toHaveText('Đã nhập 0 / 3 chữ số');
+
+        // One fresh activation enters one digit; even several native repeats
+        // must not submit the now-wrong digit or fire the result button.
+        await page.keyboard.down('Enter');
+        await expect(progress).toHaveText('Đã nhập 1 / 3 chữ số');
+        await page.keyboard.down('Enter');
+        await page.keyboard.down('Enter');
+        await expect(progress).toHaveText('Đã nhập 1 / 3 chữ số');
+        await expect(page.locator(key(first))).toBeFocused();
+        await page.keyboard.up('Enter');
+
+        // A deliberate new key press on that same digit still loses normally.
+        await page.keyboard.down('Enter');
+        await expect(page.locator('#game-status')).toHaveText('Sai chữ số rồi!');
+        await expect(start).toBeFocused();
+        await page.keyboard.down('Enter');
+        await page.keyboard.down('Enter');
+        await expect(start).toBeVisible();
+        await expect(start).toHaveText('Chơi lại');
+        await expect(page.locator('#score')).toHaveText('0');
+        expect(await page.evaluate(key => localStorage.getItem(key), bestKey)).toBeNull();
+        if (shift) await page.keyboard.up('Shift');
+        const toolbarReplay = '[data-game-restart="start"]';
+        await tabTo(page, toolbarReplay);
+        if (shift) await page.keyboard.down('Shift');
+        await page.keyboard.down('Enter');
+        await expect(start).toBeVisible();
+        await page.keyboard.up('Enter');
+
+        if (shift) await page.keyboard.up('Shift');
+        await tabTo(page, '#start', true);
+        await page.keyboard.press(shift ? 'Shift+Enter' : 'Enter');
+        await expect(progress).toHaveText('Còn 3 giây');
+        await expect(root).toBeFocused();
+        const observed = await events();
+        expect(observed.filter(event => event.type === 'click').map(event => event.target)).toEqual(['start', first, first, 'start']);
+        const repeated = observed.filter(event => event.repeat);
+        expect(repeated.map(event => [event.target, event.shift, event.canceled])).toEqual([
+          ['board', shift, false], [first, shift, true], [first, shift, true], [first, shift, true],
+          ['start', shift, true], ['start', shift, true], ['toolbar-replay', shift, true],
+        ]);
+        expect(errors).toEqual([]);
+      } finally {
+        await context.close();
+      }
+    });
+  }
+}

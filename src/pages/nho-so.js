@@ -18,6 +18,8 @@ const turnStatus = game.querySelector('#turn-status');
 const digits = game.querySelector('#digits');
 const progress = game.querySelector('#progress');
 const keypad = game.querySelector('.nho-so-keypad');
+const digitButtons = Array.from(keypad.querySelectorAll('button[data-digit]'));
+const toolbarReplay = deck.querySelector('button[data-game-restart="start"]');
 const overlay = game.querySelector('#game-overlay');
 const gameStatus = game.querySelector('#game-status');
 const result = game.querySelector('#game-result');
@@ -162,12 +164,20 @@ document.addEventListener('fullscreenchange', () => {
   if (phase !== 'idle') requestAnimationFrame(showPlayDeck);
 });
 
-for (const button of keypad.querySelectorAll('button')) {
+for (const button of digitButtons) {
   button.addEventListener('click', () => chooseDigit(button.dataset.digit));
 }
 
 game.addEventListener('keydown', event => {
-  if (phase !== 'input' || !/^[0-9]$/.test(event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  // A held Enter would click again even after focus moves to the replay button.
+  if (event.key === 'Enter' && event.repeat) {
+    if (event.target === startButton || event.target === toolbarReplay || digitButtons.includes(event.target)) {
+      event.preventDefault();
+    }
+    return;
+  }
+  if (phase !== 'input' || !/^[0-9]$/.test(event.key)) return;
   event.preventDefault();
   if (!event.repeat) chooseDigit(event.key);
 });
