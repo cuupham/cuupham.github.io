@@ -35,6 +35,7 @@ async function measure(page) {
         x,y,w:r.width,h:r.height,text:el.textContent.trim(),key:el.dataset.key,mark:el.dataset.mark,
         fit:r.width>0 && r.height>0 && r.left>=-.25 && r.right<=innerWidth+.25 && r.top>=sticky-.25 && r.bottom<=innerHeight+.25,
         textFit:!t.width || (t.left>=r.left-.25 && t.right<=r.right+.25 && t.top>=r.top-.25 && t.bottom<=r.bottom+.25),
+        textVisible:!t.width || (t.left>=-.25 && t.right<=innerWidth+.25 && t.top>=sticky-.25 && t.bottom<=innerHeight+.25),
         hit:el.contains(document.elementFromPoint(x,y)),
         edges:[[x,r.top+2],[x,r.bottom-2],[r.left+2,y],[r.right-2,y]]
           .every(([edgeX,edgeY])=>el.contains(document.elementFromPoint(edgeX,edgeY))),
@@ -179,10 +180,11 @@ for(const size of sizes) for(const theme of ['dark','light']) {
       await expect(page.locator('#attempts')).toHaveText('0/6');
       await expect(page.locator('#best')).toHaveText('2');
       await expect(page.locator('#streak')).toHaveText('3');
-      for(let i=1;i<=6;i++){
-        await page.keyboard.type('QQQQQ');
+      const distinctWrong = ['QQQQQ', 'ZZZZZ', 'XXXXX', 'VVVVV', 'JJJJJ', 'MMMMM'];
+      for (const [index, guess] of distinctWrong.entries()) {
+        await page.keyboard.type(guess);
         await page.keyboard.press('Enter');
-        await expect(page.locator('#attempts')).toHaveText(`${i}/6`);
+        await expect(page.locator('#attempts')).toHaveText(`${index + 1}/6`);
       }
       const lost=await measure(page);
       fit(lost,'finished'); stable(first,lost);
@@ -218,6 +220,83 @@ test('unrelated focused navigation keeps its input, focus and scroll',async({bro
     expect(cells.slice(0,5)).toEqual(['N','G','','','']);
   } finally { await context.close(); }
 });
+
+for (const size of [[320, 700], [390, 844], [568, 320], [640, 360], [1067, 815], [1560, 918]]) {
+  for (const theme of ['dark', 'light']) {
+    test(`Đoán chữ keeps a duplicate editable, free and fully visible at ${size.join('×')} ${theme}`, async ({ browser, baseURL }) => {
+      const { context, page, touch, errors } = await open(browser, baseURL, size, theme);
+      try {
+        const message = page.locator('#message'), attempts = page.locator('#attempts'), board = page.locator('#board');
+        const type = word => touch ? typeOnScreen(page, true, word) : page.keyboard.type(word);
+        const submit = () => touch ? raw(page, true, keyButton('Enter')) : page.keyboard.press('Enter');
+        await raw(page, touch, '#start');
+        await type('KHOAI');
+        await submit();
+        await expect(attempts).toHaveText('1/6');
+        const scored = await measure(page);
+        expect(scored.tiles.slice(0, 5).map(tile => tile.mark)).toEqual(['absent', 'absent', 'correct', 'correct', 'absent']);
+        await type('ANNNA');
+        await submit();
+        await expect(attempts).toHaveText('2/6');
+        const known = await measure(page);
+        expect(known.tiles.slice(5, 10).map(tile => tile.mark)).toEqual(['present', 'present', 'present', 'absent', 'absent']);
+
+        // Compare raw touch uppercase keys to lowercase physical input on the
+        // same round; the match must still refer to the first scored row.
+        if (touch) await page.keyboard.type('khOai');
+        else await typeOnScreen(page, false, 'KHOAI');
+        const draft = await measure(page);
+        expect(draft.tiles.slice(10, 15).map(tile => tile.text).join('')).toBe('KHOAI');
+        await submit();
+        await expect(attempts).toHaveText('2/6');
+        await expect(message).toHaveText('Đã đoán KHOAI ở lượt 1. Không mất lượt.');
+        await expect(message).toHaveAttribute('role', 'status');
+        await expect(message).toHaveAttribute('aria-atomic', 'true');
+        await expect(board).toBeFocused();
+        const rejected = await measure(page);
+        stable(draft, rejected);
+        expect(rejected.scroll).toBe(draft.scroll);
+        expect(rejected.gameScroll).toBe(draft.gameScroll);
+        expect(rejected.overflow).toBe(false);
+        // Short landscape may put empty lines of the existing reserved status
+        // box below the fold; the full rendered correction itself must fit.
+        expect(rejected.message.textVisible && rejected.message.textFit, JSON.stringify(rejected.message)).toBe(true);
+        expect(rejected.keyboard.fit && rejected.board.fit).toBe(true);
+        expect(rejected.tiles).toEqual(draft.tiles);
+        expect(rejected.rows).toEqual(draft.rows);
+        await submit();
+        await expect(attempts).toHaveText('2/6');
+        await expect(message).toHaveText('Đã đoán KHOAI ở lượt 1. Không mất lượt.');
+        expect(await record(page)).toEqual({ best: 5, streak: 2 });
+
+        if (touch) await raw(page, true, keyButton('Backspace'));
+        else await page.keyboard.press('Backspace');
+        await type('Z');
+        await expect(message).toBeEmpty();
+        await submit();
+        await expect(attempts).toHaveText('3/6');
+        const edited = await measure(page);
+        expect(edited.tiles.slice(10, 15).map(tile => tile.text).join('')).toBe('KHOAZ');
+        expect(edited.tiles.slice(10, 15).map(tile => tile.mark)).toEqual(['absent', 'absent', 'correct', 'correct', 'absent']);
+        stable(rejected, edited);
+
+        await type('NGOAN');
+        await submit();
+        await expect(page.locator('#game-status')).toHaveText('Bạn thắng sau 4 lượt!');
+        await expect(page.locator('#start')).toBeFocused();
+        expect(await record(page)).toEqual({ best: 4, streak: 3 });
+        await raw(page, touch, '#start');
+        await expect(attempts).toHaveText('0/6');
+        await expect(board).toBeFocused();
+        await type('KHOAI'); // This replay's solution appeared in the prior round.
+        await submit();
+        await expect(page.locator('#game-status')).toHaveText('Bạn thắng sau 1 lượt!');
+        expect(await record(page)).toEqual({ best: 1, streak: 4 });
+        expect(errors).toEqual([]);
+      } finally { await context.close(); }
+    });
+  }
+}
 
 for (const size of [[640,360],[844,390]]) {
   test(`native fullscreen preserves board + keyboard and returns to a hittable result at ${size.join('×')}`,async({browser,baseURL})=>{

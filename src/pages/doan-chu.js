@@ -88,6 +88,7 @@ const streak = document.querySelector('#streak');
 const AudioContext = window.AudioContext || window.webkitAudioContext;
 
 const wordList = Object.keys(WORDS);
+const submittedGuesses = new Map();
 let audioContext;
 let solution;
 let record = readRecord();
@@ -202,6 +203,7 @@ function startRound() {
   solution = choices[Math.floor(Math.random() * choices.length)];
   guess = '';
   used = 0;
+  submittedGuesses.clear();
   renderHud();
 
   for (const row of cells) {
@@ -268,6 +270,11 @@ function submitGuess() {
     message.textContent = 'Hãy nhập đủ 5 chữ cái.';
     return;
   }
+  const previousTurn = submittedGuesses.get(guess);
+  if (previousTurn !== undefined) {
+    message.textContent = `Đã đoán ${guess} ở lượt ${previousTurn}. Không mất lượt.`;
+    return;
+  }
 
   const marks = scoreGuess(guess, solution);
   for (const [index, mark] of marks.entries()) {
@@ -286,6 +293,7 @@ function submitGuess() {
 
   const won = guess === solution;
   used++;
+  submittedGuesses.set(guess, used);
   guess = '';
   beep(won ? 784 : 220, won || used === MAX_ATTEMPTS ? 0.3 : 0.13);
   if (won || used === MAX_ATTEMPTS) {
