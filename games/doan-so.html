@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
-  <link rel="stylesheet" href="/assets/styles/doan-so.css">
-  <script type="module" src="/src/pages/doan-so.js?v=aa1b990f92d5"></script>
+  <link rel="stylesheet" href="/assets/styles/doan-so.css?v=f520bc5993ee">
+  <script type="module" src="/src/pages/doan-so.js?v=60753053b790"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -61,70 +61,79 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="doan-so" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+  <main class="shell game-page doan-so-page is-visible" data-reveal>
+    <section class="game doan-so-game" aria-labelledby="game-title" tabindex="-1" data-game-id="doan-so" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li>Trí tuệ</li>
+          <li><a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a></li>
           <li aria-current="page">Đoán số</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Đoán số</h1>
-      </div>
-      <div class="game-meta">
-        <span>Trí tuệ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div role="group" class="hud" aria-label="Thông tin ván chơi">
-        <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-        <p class="stat-chip"><span>Lượt còn lại</span><output id="guesses-left">7</output></p>
-        <p class="stat-chip"><span>Ván thắng</span><output id="wins">0</output></p>
-        <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0 điểm · — lượt</output></p>
-      </div>
-      <div class="play-area doan-so-arena">
-        <form class="doan-so-form" id="guess-form" novalidate inert>
-          <label for="guess">Số bạn đoán</label>
-          <div class="doan-so-entry">
-            <input id="guess" type="number" min="1" max="100" step="1" inputmode="numeric" required aria-describedby="game-hint" aria-errormessage="round-result">
-            <button class="button" type="submit">Đoán</button>
+      <div class="doan-so-layout">
+        <div class="doan-so-setup">
+          <div class="doan-so-identity">
+            <div class="game-heading"><h1 id="game-title">Đoán số</h1></div>
+            <div class="game-meta">
+              <a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a>
+              <span data-game-record></span>
+              <span data-game-played hidden>Đã chơi</span>
+              <a class="doan-so-guide-fallback" href="#game-hint">Cách chơi</a>
+            </div>
           </div>
-          <p id="round-result" role="status"></p>
-        </form>
-        <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-          <div class="overlay-panel">
-            <p id="game-status" role="status">Sẵn sàng đoán số?</p>
-            <p class="overlay-sub" id="game-summary">Bạn có 7 lượt để tìm số bí mật.</p>
-            <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-            <p class="game-end-record" hidden></p>
-            <div class="game-end-links" hidden>
-              <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-              <a href="/games/">Về thư viện</a>
+          <div role="group" class="hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+            <p class="stat-chip"><span>Lượt còn lại</span><output id="guesses-left">7</output></p>
+            <p class="stat-chip"><span>Ván thắng</span><output id="wins">0</output></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">0 điểm · — lượt</output></p>
+          </div>
+        </div>
+        <div class="doan-so-play">
+          <section class="doan-so-range" aria-labelledby="range-title">
+            <h2 id="range-title">Khoảng số còn lại <span id="possible-range">1–100</span></h2>
+            <div class="doan-so-scale" aria-hidden="true">
+              <span class="doan-so-scale-fill" id="range-fill"></span>
+            </div>
+            <div class="doan-so-scale-labels" aria-hidden="true"><span>1</span><span>100</span></div>
+          </section>
+          <div class="play-area doan-so-arena">
+            <form class="doan-so-form" id="guess-form" novalidate inert>
+              <label for="guess">Số bạn đoán</label>
+              <div class="doan-so-entry">
+                <input id="guess" type="number" min="1" max="100" step="1" inputmode="numeric" required aria-describedby="game-hint" aria-errormessage="round-result">
+                <button class="button" type="submit">Đoán</button>
+              </div>
+              <p id="round-result" role="status"></p>
+            </form>
+            <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start" data-game-opening>
+              <div class="overlay-panel">
+                <p id="game-status" role="status">Đang tải trò chơi…</p>
+                <p class="overlay-sub" id="game-summary">Bạn có 7 lượt để tìm số bí mật.</p>
+                <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta disabled>Bắt đầu</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-        <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-        <button type="button" data-game-restart="start">Chơi lại</button>
-        <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-      </div>
-      <p class="game-hint" id="game-hint">Nhập số nguyên trong khoảng còn lại, rồi bấm Đoán hoặc nhấn Enter. Số đã thử hoặc bị loại không tính lượt.</p>
-      <section class="doan-so-range" aria-labelledby="range-title">
-        <h2 id="range-title">Khoảng số còn lại <span id="possible-range">1–100</span></h2>
-        <div class="doan-so-scale" aria-hidden="true">
-          <span class="doan-so-scale-fill" id="range-fill"></span>
+        <div class="doan-so-support">
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <button class="doan-so-restart" type="button" data-game-restart="start">Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+          </div>
+          <p class="game-hint" id="game-hint" tabindex="-1">Nhập số nguyên trong khoảng còn lại, rồi bấm Đoán hoặc nhấn Enter. Dựa vào gợi ý cao hơn/thấp hơn để thu hẹp khoảng. Số đã thử hoặc bị loại không tính lượt.</p>
         </div>
-        <div class="doan-so-scale-labels" aria-hidden="true"><span>1</span><span>100</span></div>
-      </section>
-      <section class="doan-so-history" aria-labelledby="history-title">
-        <h2 id="history-title">Lịch sử đoán</h2>
-        <p id="empty-history">Chưa có lượt đoán.</p>
-        <ol id="guess-history"></ol>
-      </section>
+        <section class="doan-so-history" aria-labelledby="history-title">
+          <h2 id="history-title">Lịch sử đoán</h2>
+          <p id="empty-history">Chưa có lượt đoán.</p>
+          <ol id="guess-history"></ol>
+        </section>
+      </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
