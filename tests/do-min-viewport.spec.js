@@ -479,13 +479,14 @@ test.describe('Dò mìn fair Easy victory and real fullscreen', () => {
   });
 });
 
-for (const [width, height, compact] of [
-  [320, 700, true], [390, 844, true], [568, 320, true], [640, 360, true],
-  [896, 546, true], [1067, 815, false],
+for (const [width, height, compact, colorScheme] of [
+  [320, 700, true, 'light'], [390, 844, true, 'dark'], [568, 320, true, 'dark'], [640, 360, true, 'light'],
+  [896, 546, true, 'light'], [1067, 705, false, 'dark'], [1067, 815, false, 'dark'],
+  [1082, 815, false, 'light'], [1560, 918, false, 'dark'],
 ]) {
   test.describe('Dò mìn in-place help at ' + width + '×' + height, () => {
     const touch = width < 700;
-    test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch, reducedMotion: 'reduce' });
+    test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch, colorScheme, reducedMotion: 'reduce' });
 
     test('opens help without scrolling and resumes the same board', async ({ page }) => {
       await open(page);
@@ -496,6 +497,11 @@ for (const [width, height, compact] of [
       const frame = await page.locator('.mine-play-area').boundingBox();
 
       await tap(page, '.mine-identity .game-guide-link', touch);
+      const hint = guide.locator('#game-hint');
+      await expect(hint).toBeVisible();
+      await expect(hint).toContainText('Lần mở đầu luôn an toàn');
+      await expect(hint).toContainText('Dùng Mở ô hoặc Cắm / gỡ cờ khi nhấp, chạm hay nhấn Enter/phím cách.');
+      await expect(hint).toContainText('Chơi lại giữ chế độ.');
       if (compact) {
         const dialog = page.getByRole('dialog', { name: 'Cách chơi', exact: true });
         const close = dialog.getByRole('button', { name: 'Đóng', exact: true });
@@ -509,7 +515,7 @@ for (const [width, height, compact] of [
         expect(inViewport).toBe(true);
         await pointAt(page, '.mine-guide-dialog button');
         await targets(page, '.mine-guide-dialog button');
-        await expect(dialog.locator('#game-hint')).toContainText('Lần mở đầu luôn an toàn');
+        expect(await dialog.evaluate(el => el.scrollHeight - el.clientHeight)).toBeLessThanOrEqual(1);
         await noPageScroll(page, width);
         if (touch) await tap(page, '.mine-guide-dialog button', true);
         else await page.keyboard.press('Escape');
@@ -528,6 +534,26 @@ for (const [width, height, compact] of [
       await expect(page.locator(cell(0))).toHaveAttribute('data-state', 'open');
       await page.clock.runFor(1250);
       await expect(page.locator('#timer')).toHaveText('1 giây');
+
+      const flagMode = '[data-mine-action="flag"]';
+      await tap(page, flagMode, touch);
+      await tap(page, '[data-game-restart]', touch);
+      await expect(page.locator(flagMode)).toHaveAttribute('aria-pressed', 'true');
+      await expect(page.locator('#mine-count')).toHaveText('0/10');
+      await expect(page.locator(cell(0))).toHaveAttribute('data-state', 'hidden');
+      if (touch) {
+        await tap(page, cell(0), true);
+      } else {
+        await expect(page.locator(cell(0))).toBeFocused();
+        await page.keyboard.press('Enter');
+        await expect(page.locator('#mine-count')).toHaveText('1/10');
+        await page.keyboard.press('Space');
+        await expect(page.locator('#mine-count')).toHaveText('0/10');
+        await page.keyboard.press('Enter');
+      }
+      await expect(page.locator(cell(0))).toHaveAttribute('data-state', 'flag');
+      await expect(page.locator('#mine-count')).toHaveText('1/10');
+      await expect(page.locator('#timer')).toHaveText('0 giây');
       expect(await page.locator('.mine-play-area').boundingBox()).toEqual(frame);
       await noPageScroll(page, width);
     });
