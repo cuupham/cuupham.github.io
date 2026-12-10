@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi gửi bản sao cho kho trước tối. Tin trả về chỉ có xác nhận đã nhận, không có lời cảm ơn. Cô đặt máy xuống, đậy nồi cháo còn một phần cho người trực tới muộn. Lần này cô ghi tên người giữ phần ấy trên nắp, để một bữa ăn không trở thành việc ai cũng tưởng người khác đã lo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và Tuân cùng chủ kho đối chiếu hai phiếu nhập có thể ghi cùng một chuyến xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

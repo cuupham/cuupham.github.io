@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến ngăn kho bên, anh đặt điện thoại vào túi để nhường mắt cho chỗ đang đứng. Bóng thầy còn trong tệp, đáy bình còn chưa thấy. Buổi sáng tiếp tục với một giới hạn đã được giữ qua lúc khó nhất, và mười phút dành cho những chiếc thùng rỗng chưa được gọi là kiện hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn khép túi dụng cụ, Dư giữ tay trên bìa sổ. Chiếc bình vẫn nằm nguyên trong tủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

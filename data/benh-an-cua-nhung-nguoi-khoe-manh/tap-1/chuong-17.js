@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến lúc Thu vào phòng, máy reo thêm một lần. Chị nghe số đầu đọc rõ, rồi nghe người tiếp xin người gọi chờ để kiểm bàn. Chị khép cửa và để cuộc gọi ở lại với người vừa nhận nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu chỉ phần lề bị che khi gấp sổ; người giữ bàn kẻ một chỗ ghi rõ hơn trên trang đang dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

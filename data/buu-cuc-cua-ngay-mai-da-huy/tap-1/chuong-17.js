@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi rời quầy, cô xin đổ đầy phần nước đã uống từ bình chị chỉ. Hạnh nhắc còn người dùng, cô chỉ lấy vừa chai, đậy nắp bình. Ngoài cửa, người đợi đứng dậy. Quầy ở lại có một người; đường lên có thêm một người đi cùng, chưa có thêm người trực ghế. Vân mang hai sự thật ấy ra mưa để tìm cách làm phần tiếp, không gọi cuộc trao đổi là đã đủ người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh giữ cuốn sổ quầy khỏi lật trang, còn Phạm Vân khép bớt cửa nhưng vẫn chừa một khe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
