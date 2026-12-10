@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=5535c0e9b2e4">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/dua-thuyen.css?v=e7dc6dbf98a9">
-  <script type="module" src="/src/pages/dua-thuyen.js?v=d2bb21a7e468"></script>
+  <link rel="stylesheet" href="/assets/styles/dua-thuyen.css?v=d759539ee7f4">
+  <script type="module" src="/src/pages/dua-thuyen.js?v=74020395169f"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -80,7 +80,7 @@
               <option value="classic">Cổ điển</option>
               <option value="practice">Luyện lái</option>
             </select>
-            <p id="boat-mode-note">3 mạng. Nước nhanh dần. Có ghi kỷ lục.</p>
+            <p id="boat-mode-note">3 mạng. Nhanh dần. Có kỷ lục.</p>
           </div>
         </div>
         <div class="play-area" id="river" data-phase="idle">
@@ -88,7 +88,7 @@
           <div class="game-overlay" id="game-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="restart">
             <div class="overlay-panel">
               <p id="game-status">Sẵn sàng xuống sông?</p>
-              <p class="overlay-sub" id="game-summary">Đổi làn để né vật cản và nhặt phao. Hãy nhìn làn trống phía trước.</p>
+              <p class="overlay-sub" id="game-summary">Đổi làn để né vật cản. Nhặt phao để được 20 điểm.</p>
               <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
               <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden data-game-cta>Chơi lại</button>
               <p class="game-end-record" hidden></p>
@@ -113,7 +113,12 @@
             <button type="button" data-game-restart="restart">Chơi lại</button>
             <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
-          <p class="dua-thuyen-quick-guide">←/→, A/D, chạm làn hoặc vuốt ngang.</p>
+          <p class="dua-thuyen-quick-guide">←/→ hoặc A/D. Chạm làn hoặc vuốt ngang.</p>
+          <div class="game-meta">
+            <a class="game-category-link" href="/games/?cat=%C4%90ua#game-library-title">Đua</a>
+            <span data-game-record></span>
+            <span data-game-played hidden>Đã chơi</span>
+          </div>
         </div>
       </div>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
@@ -124,15 +129,10 @@
           <li aria-current="page">Đua thuyền</li>
         </ol>
       </nav>
-      <div class="game-meta">
-        <span>Đua</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím / chuột</strong> Dùng ←/→ hoặc A/D để chuyển một làn. Nhấn P hoặc dùng nút Tạm dừng khi cần.</span>
-        <span class="game-control-line"><strong>Cảm ứng</strong> Chạm vào làn muốn đến, vuốt ngang, hoặc dùng hai nút Trái và Phải.</span>
-        <span class="game-hint-detail">Né đá, khúc gỗ và xoáy nước để giữ mạng. Mỗi 10 m được 1 điểm, mỗi phao được 20 điểm. Kỷ lục tính theo quãng đường ở chế độ Cổ điển.</span>
+        <span class="game-control-line"><strong>Bàn phím:</strong> ←/→ hoặc A/D đổi làn; P tạm dừng.</span>
+        <span class="game-control-line"><strong>Chuột và cảm ứng:</strong> Chọn làn trên sông, vuốt ngang hoặc dùng nút Trái/Phải.</span>
+        <span class="game-hint-detail"><strong>Tính điểm:</strong> 10 m +1 điểm, mỗi phao +20. Né đá, gỗ và xoáy nước. Kỷ lục tính theo quãng đường Cổ điển.</span>
       </p>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>

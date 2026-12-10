@@ -10,6 +10,10 @@ const pause = '[data-lane-pause]';
 const lane = '[data-lane-status]';
 const stage = '#board';
 const restart = '.game-toolbar [data-game-restart]';
+const help = '.game-meta .game-guide-link';
+const category = '.game-meta .game-category-link';
+const library = '.game-toolbar-library';
+const fullscreen = '.game-fullscreen';
 const targets = ['#boat-mode', left, pause, right, '.game-toolbar-library', restart, '.game-fullscreen'];
 const visible = [
   stage, '#game-title', '#score', '#distance', '#lives', '#best',
@@ -17,7 +21,7 @@ const visible = [
 ];
 const sizes = [
   [320, 680, 300], [320, 700, 300], [390, 844, 370], [608, 336, 285],
-  [640, 360, 315], [844, 390, 335], [1560, 918, 620],
+  [568, 320, 245], [640, 360, 315], [844, 390, 335], [1067, 815, 665], [1560, 918, 665],
 ];
 
 async function fixture(page, random = .5) {
@@ -84,6 +88,15 @@ function expectFold(s, extraTargets = []) {
   }
 }
 
+function equalRow(s, items) {
+  const first = s.metrics[items[0]];
+  for (const id of items.slice(1)) {
+    for (const dimension of ['top', 'bottom', 'height', 'width']) {
+      expect(s.metrics[id][dimension], `${id} ${dimension}`).toBeCloseTo(first[dimension], 1);
+    }
+  }
+}
+
 function box(s, selector = stage) {
   const { x, y, width, height } = s.metrics[selector];
   return { x, y, width, height };
@@ -119,8 +132,11 @@ for (const colorScheme of ['light', 'dark']) {
       try {
         await open(page);
         expect(await page.locator('html').getAttribute('data-theme')).toBe(colorScheme);
-        const idle = await snapshot(page, ['#start']);
-        expectFold(idle, ['#start']);
+        const foldedHelp = [390,568,640,844,1067,1560].includes(width) ? [help, category] : [];
+        const idle = await snapshot(page, ['#start', ...foldedHelp]);
+        expectFold(idle, ['#start', ...foldedHelp]);
+        equalRow(idle, [library, restart, fullscreen]);
+        if (foldedHelp.length) equalRow(idle, foldedHelp);
         expect(idle.metrics[stage].width).toBeGreaterThanOrEqual(minRiver);
         expect(idle.metrics[stage].width * 352 / 400).toBeCloseTo(idle.metrics[stage].height, 1);
         expect(idle.metrics[stage].left + idle.metrics[stage].width / 2).toBeCloseTo(width / 2, 1);
@@ -132,8 +148,9 @@ for (const colorScheme of ['light', 'dark']) {
         await raw(page, '#start', touch, 1);
         await expect(page.locator(stage)).toBeFocused();
         await expect(page.locator('#boat-mode')).toBeDisabled();
-        const playing = await snapshot(page);
-        expectFold(playing);
+        const playing = await snapshot(page, foldedHelp);
+        expectFold(playing, foldedHelp);
+        equalRow(playing, [library, restart, fullscreen]);
         expect(playing.metrics[stage].hits).toEqual([true, true, true, true, true]);
         expect(box(playing)).toEqual(box(idle));
         expect(playing.lane).toBe('Làn 3/5');
@@ -164,8 +181,9 @@ for (const colorScheme of ['light', 'dark']) {
         await expect(page.locator(pause)).toHaveText('Tiếp tục');
         await expect(page.locator(left)).toBeDisabled();
         await page.clock.runFor(900);
-        const held = await snapshot(page);
-        expectFold(held);
+        const held = await snapshot(page, foldedHelp);
+        expectFold(held, foldedHelp);
+        equalRow(held, [library, restart, fullscreen]);
         expect(box(held)).toEqual(box(live));
         expect(held.distance).toBe(live.distance);
         expect(held.lives).toBe(live.lives);
@@ -274,9 +292,9 @@ test('Đua thuyền real adjacent hazards wait through the original .6s damage p
   await evidence(page, 'protection-640', { ...await snapshot(page), separation, events });
 });
 
-for (const width of [320, 640, 844, 1560]) {
+for (const width of [320, 390, 568, 640, 844, 1067, 1560]) {
   test(`Đua thuyền seeded result is visible, preserves native Theme focus and replays at ${width}`, async ({ browser }) => {
-    const height = { 320: 700, 640: 360, 844: 390, 1560: 918 }[width];
+    const height = { 320: 700, 390: 844, 568: 320, 640: 360, 844: 390, 1067: 815, 1560: 918 }[width];
     const touch = width < 1000;
     const page = await browser.newPage({
       viewport: { width, height }, hasTouch: touch, isMobile: touch, reducedMotion: 'reduce',
@@ -292,6 +310,8 @@ for (const width of [320, 640, 844, 1560]) {
       const endActions = ['#restart', '[data-game-next]'];
       const result = await snapshot(page, endActions, [restart]);
       expectFold(result, endActions);
+      equalRow(result, [library, fullscreen]);
+      await expect(page.locator('.game-end-record')).toBeHidden();
       expect(result.distance).toBe('121 m');
       expect(result.score).toBe('12');
       expect(result.lives).toBe('0');
@@ -417,14 +437,15 @@ test('Đua thuyền actual native fullscreen and exit keep lane, score, lives an
 });
 
 test('Đua thuyền alternate font metrics and existing practice hint fit small first folds', async ({ page }) => {
-  for (const [width, height] of [[320, 700], [608, 336], [640, 360]]) {
+  for (const [width, height] of [[320, 700], [568, 320], [608, 336], [640, 360]]) {
     await page.setViewportSize({ width, height });
     await page.goto(race);
     await ready(page);
     await page.addStyleTag({ content: '.dua-thuyen-game :is(#boat-mode-note, .dua-thuyen-quick-guide) { font-family: system-ui, sans-serif; letter-spacing: .035em; }' });
     await page.locator('#boat-mode').selectOption('practice');
     await expect(page.locator('#boat-mode-note')).toContainText('Không ghi kỷ lục');
-    expectFold(await snapshot(page, ['#start']), ['#start']);
+    const foldedHelp = width > 320 ? [help, category] : [];
+    expectFold(await snapshot(page, ['#start', ...foldedHelp]), ['#start', ...foldedHelp]);
   }
 });
 
@@ -511,3 +532,124 @@ test('Đua thuyền stacked automatic finish does not reveal Replay or move an o
     await page.close();
   }
 });
+
+for (const [width,height,reducedMotion] of [[640,360,'no-preference'],[1067,815,'reduce']]) {
+  test(`Đua thuyền paints the paddler on its physical trajectory at ${width}×${height}, motion ${reducedMotion}`, async ({ page }) => {
+    await page.setViewportSize({ width,height });
+    await page.emulateMedia({ reducedMotion });
+    await page.addInitScript(() => {
+      const originalTranslate = CanvasRenderingContext2D.prototype.translate;
+      const originalRotate = CanvasRenderingContext2D.prototype.rotate;
+      window.boatPoses = [];
+      CanvasRenderingContext2D.prototype.translate = function(x,y) {
+        if (this.canvas.id === 'board' && y === 276) window.boatPoses.push({ x, angles:[] });
+        return originalTranslate.call(this,x,y);
+      };
+      CanvasRenderingContext2D.prototype.rotate = function(angle) {
+        if (this.canvas.id === 'board') window.boatPoses.at(-1)?.angles.push(angle);
+        return originalRotate.call(this,angle);
+      };
+    });
+    await open(page);
+    const pose = () => page.evaluate(() => window.boatPoses.at(-1));
+    await raw(page, '#start', false);
+    expect(await pose()).toEqual({ x:200, angles:[0,0] });
+    await page.keyboard.press('ArrowRight');
+    await expect(page.locator(lane)).toHaveText('Làn 4/5');
+    expect(await pose()).toEqual({ x:200, angles:[0,0] });
+    await page.clock.runFor(72);
+    const middle = await pose();
+    expect(middle.x).toBeGreaterThan(215);
+    expect(middle.x).toBeLessThan(250);
+    expect(middle.angles[0]).toBeGreaterThan(0); // Hull banks.
+    expect(middle.angles[1]).toBeGreaterThan(middle.angles[0]); // Paddle plants farther.
+    const painted = await page.locator(stage).evaluate((canvas, x) => {
+      // Warm pixels at the actual hull, not at its requested destination.
+      const slice = left => {
+        const {data} = canvas.getContext('2d').getImageData(left,252,20,43);
+        let count = 0;
+        for (let i=0; i<data.length; i+=4) {
+          if (data[i] === 229 && data[i+1] === 163 && data[i+2] === 94) count++;
+        }
+        return count;
+      };
+      return [slice(Math.round(x)-10),slice(256)];
+    }, middle.x);
+    expect(painted[0]).toBeGreaterThan(20);
+    expect(painted[1]).toBe(0);
+    await evidence(page, `turn-${width}-${reducedMotion}`, { ...await snapshot(page), pose:middle, painted });
+    await page.clock.runFor(128);
+    expect(await pose()).toEqual({ x:266, angles:[0,0] });
+    await page.keyboard.press('ArrowLeft');
+    await page.clock.runFor(48);
+    const leftward = await pose();
+    expect(leftward.x).toBeLessThan(266);
+    expect(leftward.x).toBeGreaterThan(200);
+    expect(leftward.angles.every(angle => angle < 0)).toBe(true);
+    await page.keyboard.press('p');
+    const paused = await pose();
+    await page.clock.runFor(300);
+    expect(await pose()).toEqual(paused);
+    await raw(page, pause, false);
+    await page.clock.runFor(180);
+    expect(await pose()).toEqual({ x:200, angles:[0,0] });
+  });
+}
+
+for (const [width,height] of [[568,320],[640,360]]) for (const colorScheme of ['light','dark']) {
+  test(`Đua thuyền first-fold Cách chơi shows the full real guide at ${width}×${height} ${colorScheme}`, async ({ browser }) => {
+    const page = await browser.newPage({ viewport:{width,height},isMobile:true,hasTouch:true,colorScheme,
+      reducedMotion:colorScheme === 'light' ? 'reduce' : 'no-preference' });
+    try {
+      await open(page);
+      expectFold(await snapshot(page, ['#start', help, category]), ['#start', help, category]);
+      await expect(page.locator(help)).toHaveAttribute('href','#game-guide');
+      await expect(page.locator(category)).toHaveAttribute('href', /^\/games\/\?cat=.+#game-library-title$/);
+      await raw(page, help, true);
+      await expect(page).toHaveURL(/#game-guide$/);
+      await expect(page.locator('#game-guide')).toBeFocused();
+      const fullGuide = () => page.locator('#game-guide').evaluate(guide => {
+        const bounds = guide.getBoundingClientRect();
+        const header = document.querySelector('.site-header').getBoundingClientRect();
+        const scrollPadding = Number.parseFloat(getComputedStyle(document.documentElement).scrollPaddingBlockStart);
+        return { top:bounds.top, bottom:bounds.bottom, sticky:header.bottom, viewport:innerHeight,
+          full: bounds.top >= header.bottom && bounds.bottom <= innerHeight,
+          settled: Math.abs(bounds.top - scrollPadding) <= 1 };
+      });
+      await expect.poll(fullGuide).toMatchObject({ full:true, settled:true });
+      await expect(page.locator('#game-hint')).toHaveCount(1);
+      await expect(page.locator('#game-hint')).toContainText('mỗi phao +20');
+      await evidence(page, `help-${width}-${height}-${colorScheme}`, await fullGuide());
+    } finally {
+      await page.close();
+    }
+  });
+}
+
+for (const [name,random,x,color] of [
+  ['rock',0,68,[201,212,194]], ['log',.5,200,[188,128,91]], ['whirlpool',.8,332,[198,244,223]],
+]) {
+  test(`Đua thuyền: painted ${name} arrives in its own lane and causes exactly one real collision`, async ({ page }) => {
+    await page.setViewportSize({ width:640,height:360 });
+    await open(page,random);
+    await raw(page,'#start',false);
+    await raw(page,stage,false,x / 400,.7);
+    await page.clock.runFor(700);
+    const painted = await page.locator(stage).evaluate((board, {x,color}) => {
+      const {data} = board.getContext('2d').getImageData(x-33,15,66,100);
+      let count = 0;
+      for(let i=0;i<data.length;i+=4) {
+        if (data[i]===color[0] && data[i+1]===color[1] && data[i+2]===color[2]) count++;
+      }
+      return count;
+    }, {x,color});
+    expect(painted).toBeGreaterThan(4);
+    await evidence(page,`hazard-${name}-approach`,{...await snapshot(page),painted});
+    await page.clock.runFor(2800);
+    const contact = await snapshot(page);
+    expect(contact.lives).toBe('2');
+    expect(contact.score).toBe(String(Math.floor(Number.parseInt(contact.distance)/10)));
+    expect(contact.verdict).toBe('Va chạm. Còn 2 mạng.');
+    await evidence(page,`hazard-${name}-contact`,contact);
+  });
+}
