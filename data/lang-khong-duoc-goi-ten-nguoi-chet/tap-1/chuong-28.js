@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ ăn bữa tối muộn. Ngoài sân, nước còn nhỏ từ đầu mái; trong nhà, khoảng khung vừa trả giúp áo ướt có chỗ hong. Không ai lấy một chỗ trống mới thành điều may hoàn toàn. Đào xê rổ kim khỏi giọt từ vạt áo, chừa lối để sáng mai mang giấy đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu đưa giấy trên bàn chép ra hiên khô, còn ông Sản giữ chìa cạnh chiếc tủ và chậu hứng nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

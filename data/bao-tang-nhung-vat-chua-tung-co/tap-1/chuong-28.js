@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đợi chuyến kế, Dư nhắn Tấn rằng câu hỏi tiếp nên tách theo buổi có mặt, không suy từ một chùm khóa ra toàn kho. Người thầy đã đi trước không trả lời ngay. Dư đứng một mình trong bóng râm, thấy đường tìm vật cuối cùng có hình của thời gian và người thật, dù chưa một cánh tủ nào thuộc quyền anh mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư sửa dòng ghi chép trước mặt người làm công dưới bóng cây ở trạm xe, để nguyên vết gạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
