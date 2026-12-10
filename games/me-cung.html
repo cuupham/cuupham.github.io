@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=5535c0e9b2e4">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/me-cung.css?v=7f91b9496957">
-  <script type="module" src="/src/pages/me-cung.js"></script>
+  <link rel="stylesheet" href="/assets/styles/me-cung.css?v=edf6c6af03ec">
+  <script type="module" src="/src/pages/me-cung.js?v=b088194b8555"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -79,6 +79,11 @@
             <button type="button" data-size="17" aria-pressed="false">Vừa</button>
             <button type="button" data-size="25" aria-pressed="false">Lớn</button>
           </fieldset>
+          <div class="game-meta">
+            <a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a>
+            <span data-game-record></span>
+            <span data-game-played hidden>Đã chơi</span>
+          </div>
         </div>
         <div class="play-area">
           <canvas id="board" width="512" height="512" role="img" aria-label="Mê cung từ ô xuất phát ở góc trên bên trái đến lối ra ở góc dưới bên phải"></canvas>
@@ -103,12 +108,12 @@
             <button type="button" data-direction="right" aria-label="Phải">→</button>
           </fieldset>
           <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <button class="button" id="new-maze" type="button" data-toolbar-native>Mê cung mới</button>
+            <button class="button" id="new-maze" type="button" data-toolbar-native>Ván mới</button>
             <a class="game-toolbar-library" href="/games/">Về thư viện</a>
             <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
           <p class="game-hint">
-            <span class="game-control-line">Chấm hồng → đích ◇.</span>
+            <span class="game-control-line">Đến cổng vàng.</span>
             <span class="game-control-line">Nút hướng · Vuốt · Mũi tên · WASD.</span>
           </p>
         </div>
@@ -121,11 +126,6 @@
           <li aria-current="page">Mê cung</li>
         </ol>
       </nav>
-      <div class="game-meta">
-        <span>Trí tuệ</span>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

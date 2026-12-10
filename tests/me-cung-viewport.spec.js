@@ -5,9 +5,11 @@ const path = require('node:path');
 const viewports = [
   [320, 700, 300],
   [390, 844, 365],
+  [568, 320, 240],
   [608, 336, 252],
   [640, 360, 270],
   [844, 390, 290],
+  [1067, 815, 665],
   [1560, 918, 620],
 ];
 const location = '/games/me-cung.html';
@@ -84,6 +86,14 @@ function expectContained(snapshot) {
   }
 }
 
+function expectEqualTools(snapshot) {
+  const library = snapshot.elements['.game-toolbar-library'];
+  const fullscreen = snapshot.elements['.game-fullscreen'];
+  for (const dimension of ['top', 'bottom', 'width', 'height']) {
+    expect(library[dimension],dimension).toBeCloseTo(fullscreen[dimension],1);
+  }
+}
+
 const stats = ['#elapsed', '#steps', '#best-time'];
 const utilities = ['#new-maze', '.game-toolbar-library', '.game-fullscreen'];
 const difficulties = [11, 17, 25].map(size => `[data-size="${size}"]`);
@@ -108,22 +118,36 @@ for (const colorScheme of ['light', 'dark']) {
       try {
         await open(page);
         expect(await page.locator('html').getAttribute('data-theme')).toBe(colorScheme);
-        const readyTargets = ['#start', ...utilities, ...difficulties];
+        const category = width >= 568 ? ['.game-meta .game-category-link'] : [];
+        const readyTargets = ['#start', ...utilities, ...difficulties, ...category];
         const ready = await rectangles(page, [...visible, ...readyTargets], readyTargets);
         expectContained(ready);
+        expectEqualTools(ready);
+        if (width >= 568 && height <= 352) {
+          const lines = await page.locator('#new-maze').evaluate(button => {
+            const range = document.createRange();
+            range.selectNodeContents(button);
+            return range.getClientRects().length;
+          });
+          expect(lines).toBeLessThanOrEqual(2);
+        }
         const board = ready.elements['#board'];
         expect(board.width).toBeGreaterThanOrEqual(minBoard);
         expect(board.height).toBeCloseTo(board.width, 1);
         expect(board.left + board.width / 2).toBeCloseTo(width / 2, 1);
         await expect(page.locator(rawSelector('down'))).toBeDisabled();
+        await expect(page.getByRole('heading',{name:'Cách chơi',exact:true})).toHaveCount(1);
+        await expect(page.locator('.game-guide-link')).toBeHidden();
+        await expect(page.locator('.game-breadcrumb .game-category-link')).toHaveAttribute('href', /\?cat=.+#game-library-title$/);
         await evidence(page, `ready-${width}-${colorScheme}`, ready);
 
         await activate(page, '#start', touch);
         await expect(page.locator('section.game')).toBeFocused();
         await expect(page.locator(rawSelector('down'))).toBeEnabled();
-        const liveTargets = [...utilities, ...difficulties, ...pad];
+        const liveTargets = [...utilities, ...difficulties, ...pad, ...category];
         const active = await rectangles(page, [...visible, ...liveTargets], liveTargets);
         expectContained(active);
+        expectEqualTools(active);
         expect(active.elements['#board']).toEqual(board);
         // The spatial pad follows its visible and DOM order, not a legend offset.
         const { x: upX, y: upY } = active.elements[rawSelector('up')];
@@ -196,10 +220,12 @@ async function swipeDown(page) {
   await client.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
 }
 
-for (const size of [11, 17, 25]) {
-  test(`Mê cung completes a real ${size}×${size} rendered route, reveals replay and isolates real records`, async ({ browser }) => {
+for (const [size, width, height, colorScheme] of [
+  [11,640,360,'light'], [17,640,360,'dark'], [25,640,360,'light'], [25,568,320,'dark'],
+]) {
+  test(`Mê cung completes a real ${size}×${size} route, reveals replay and isolates records at ${width}×${height}`, async ({ browser }) => {
     const page = await browser.newPage({
-      viewport: { width: 640, height: 360 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce',
+      viewport: { width, height }, hasTouch: true, isMobile: true, reducedMotion: 'reduce', colorScheme,
     });
     try {
       await page.addInitScript(() => {
@@ -245,11 +271,13 @@ for (const size of [11, 17, 25]) {
       const resultTargets = ['#start', '.game-end-links [data-game-next]', '.game-toolbar-library', '.game-fullscreen'];
       const won = await rectangles(page, [...visible, '#game-status', '#game-result', ...resultTargets], resultTargets);
       expectContained(won);
+      expectEqualTools(won);
+      await expect(page.locator('.game-end-record')).toBeHidden();
       expect(won.elements['#board']).toEqual(playable.elements['#board']);
       expect(won.elements['.game-fullscreen']).toEqual(playable.elements['.game-fullscreen']);
       await expect(page.locator(rawSelector('down'))).toBeDisabled();
       await expect(page.locator('[data-game-next]')).toHaveAttribute('href', /^\/games\/[^/]+\.html$/);
-      await evidence(page, `won-${size}-640`, { ...won, steps: route.length, storage });
+      await evidence(page, `won-${size}-${width}`, { ...won, steps: route.length, storage });
 
       await activate(page, '#start', true, 'edge');
       await expect(page.locator('#new-maze')).toBeVisible();
@@ -262,6 +290,7 @@ for (const size of [11, 17, 25]) {
       await expect(page.locator('section.game')).toBeFocused();
       await activate(page, rawSelector('down'), true);
       expect(await output(page, 'steps')).toBe('1');
+      await evidence(page, `replay-${size}-${width}`, await rectangles(page, ['#board','.game-guide']));
       await activate(page, '#new-maze', true);
       expect(await output(page, 'steps')).toBe('0');
       expect(await output(page, 'best-time')).toBe(elapsed);
@@ -354,13 +383,13 @@ test('Mê cung native fullscreen keeps state, ignores external keys and preserve
 });
 
 test('Mê cung keeps full first-fold guidance with wider browser font metrics', async ({ page }) => {
-  for (const [width, height] of [[320, 700], [640, 360]]) {
+  for (const [width, height] of [[320, 700], [568, 320], [640, 360]]) {
     await page.setViewportSize({ width, height });
     await page.goto(location);
     await page.evaluate(() => document.fonts.ready);
     await page.addStyleTag({ content: '.me-cung-game .game-guide { font-family: system-ui, sans-serif; letter-spacing: .04em; }' });
     const guide = page.locator('.me-cung-game .game-guide');
-    await expect(guide).toContainText('Chấm hồng');
+    await expect(guide).toContainText('Đến cổng vàng.');
     await expect(guide).toContainText('Mũi tên · WASD');
     expectContained(await rectangles(page, ['#board', '.game-guide', '.game-guide .game-hint', '#start'], ['#start']));
   }
@@ -397,3 +426,119 @@ test('Mê cung reflows at a 200% default font and remains naturally reachable on
     }
   }
 });
+
+for (const [size, width, height, colorScheme, motion] of [
+  [11, 640, 360, 'dark', 'no-preference'],
+  [25, 568, 320, 'light', 'no-preference'],
+  [25, 568, 320, 'dark', 'reduce'],
+  [25, 640, 360, 'dark', 'no-preference'],
+  [25, 640, 360, 'light', 'reduce'],
+]) {
+  test(`Mê cung ${size}: the lantern stays inside the real cell on blocked and legal input (${width} ${colorScheme} ${motion})`, async ({ browser }) => {
+    const page = await browser.newPage({ viewport: { width, height }, colorScheme, reducedMotion: motion, deviceScaleFactor: 2 });
+    try {
+      await open(page);
+      await expect(page.locator('main')).toHaveCSS('transform','none');
+      await activate(page,size === 11 ? '#start' : `[data-size="${size}"]`,false);
+      const readPaint = (wanted) => page.locator('#board').evaluate((canvas,{size,wanted}) => {
+        const physicalScale = canvas.width / 512;
+        const margin = 12 * physicalScale;
+        const cell = (canvas.width - 2 * margin) / size;
+        const span = Math.ceil(margin + 3 * cell);
+        const {data} = canvas.getContext('2d').getImageData(0,0,span,span);
+        const rows = new Set(), columns = new Set();
+        let pixels = 0;
+        for(let i=0;i<data.length;i+=4) {
+          if(data[i]!==wanted[0] || data[i+1]!==wanted[1] || data[i+2]!==wanted[2]) continue;
+          const x = (i/4) % span;
+          const y = Math.floor(i/4/span);
+          columns.add(Math.floor((x-margin)/cell));
+          rows.add(Math.floor((y-margin)/cell));
+          pixels++;
+        }
+        return {rows:[...rows],columns:[...columns],pixels};
+      }, {size,wanted});
+      const normal = size === 25 ? [255,162,206] : [238,142,128];
+      const hit = size === 25 ? [255,193,220] : [251,181,151];
+      const label = `${size}-${width}-${colorScheme}-${motion}`;
+      const readCompact = () => page.locator('#board').evaluate(board => {
+        // Downsample the actual game surface to one pixel per CSS pixel to
+        // catch glints that are obvious at the 1024px backing resolution only.
+        const surface = document.createElement('canvas');
+        surface.width = surface.height = Math.round(board.getBoundingClientRect().width);
+        const ctx = surface.getContext('2d');
+        ctx.drawImage(board, 0, 0, surface.width, surface.height);
+        const { data } = ctx.getImageData(0, 0, surface.width, surface.height);
+        const margin = 12 / 512 * surface.width;
+        const cell = (surface.width - 2 * margin) / 25;
+        const occurrences = { marker: [], gate: [] };
+        const luminance = channels => channels.reduce((sum, n, i) => {
+          const v = n / 255;
+          return sum + [.2126, .7152, .0722][i] * (v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+        }, 0);
+        const neighborCenter = Math.floor(margin + 1.5 * cell);
+        const corridor = (neighborCenter * surface.width + neighborCenter) * 4;
+        const corridorLight = luminance(Array.from(data.slice(corridor, corridor + 3)));
+        let strongest = 0;
+        for (let i = 0; i < data.length; i += 4) {
+          const [r, g, b] = [data[i], data[i + 1], data[i + 2]];
+          const x = (i / 4) % surface.width;
+          const y = Math.floor(i / 4 / surface.width);
+          if (r > 170 && b > g + 23 && r > b + 22) {
+            occurrences.marker.push([x, y]);
+            strongest = Math.max(strongest, (luminance([r,g,b]) + .05) / (corridorLight + .05));
+          }
+          if (r > 165 && g > 110 && g > b + 35) occurrences.gate.push([x, y]);
+        }
+        const bounds = points => {
+          if (!points.length) return null;
+          const xs = points.map(([x]) => x);
+          const ys = points.map(([,y]) => y);
+          return {
+            pixels: points.length,
+            width: Math.max(...xs) - Math.min(...xs) + 1,
+            height: Math.max(...ys) - Math.min(...ys) + 1,
+            cells: Array.from(new Set(points.map(([x,y]) => `${Math.floor((x - margin) / cell)},${Math.floor((y - margin) / cell)}`))),
+          };
+        };
+        return { marker: bounds(occurrences.marker), gate: bounds(occurrences.gate), strongest };
+      });
+      expect(await readPaint(normal)).toMatchObject({rows:[0],columns:[0]});
+      await page.keyboard.down('ArrowUp');
+      await page.keyboard.down('ArrowUp');
+      await page.keyboard.up('ArrowUp');
+      await page.clock.runFor(56);
+      const blocked = await readPaint(hit);
+      expect(blocked.pixels).toBeGreaterThan(6);
+      expect(blocked).toMatchObject({rows:[0],columns:[0]});
+      expect(await output(page,'steps')).toBe('0');
+      expect(await output(page,'elapsed')).toBe('0:00,0');
+      await evidence(page,`bump-${label}`,blocked);
+      await page.clock.runFor(150);
+      expect(await readPaint(hit)).toMatchObject({rows:[],columns:[]});
+      expect(await readPaint(normal)).toMatchObject({rows:[0],columns:[0]});
+
+      await page.keyboard.press('ArrowDown');
+      await page.clock.runFor(50);
+      const moved = await readPaint(normal);
+      expect(moved.pixels).toBeGreaterThan(6);
+      expect(moved).toMatchObject({rows:[1],columns:[0]});
+      expect(await output(page,'steps')).toBe('1');
+      if (size === 25) {
+        const rendered = await readCompact();
+        expect(rendered.marker).toMatchObject({ cells: ['0,1'] });
+        expect(rendered.marker.width).toBeGreaterThanOrEqual(5);
+        expect(rendered.marker.height).toBeGreaterThanOrEqual(5);
+        expect(rendered.marker.pixels).toBeGreaterThanOrEqual(14);
+        expect(rendered.gate).toMatchObject({ cells: ['24,24'] });
+        expect(rendered.gate.pixels).toBeGreaterThanOrEqual(8);
+        expect(rendered.strongest).toBeGreaterThanOrEqual(4.5);
+        await evidence(page, `walker-${label}`, rendered);
+      } else await evidence(page,`walker-${label}`,moved);
+      await page.clock.runFor(50);
+      expect(await output(page,'elapsed')).toBe('0:00,1');
+    } finally {
+      await page.close();
+    }
+  });
+}

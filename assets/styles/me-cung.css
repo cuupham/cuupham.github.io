@@ -5,7 +5,7 @@
 
 .game.me-cung-game {
   --game-inline-limit: 76rem;
-  --game-cta-width: var(--touch);
+  --game-cta-width: min(11rem, 100%);
   --game-cta-height: var(--touch);
   --maze-gap: .375rem;
   --maze-square: 30rem;
@@ -101,7 +101,7 @@
 .me-cung-game .play-area {
   min-width: 0;
   align-self: start;
-  background: #102340;
+  background: #102d39;
   box-shadow: var(--shadow-game);
 }
 
@@ -113,7 +113,10 @@
   touch-action: none;
 }
 
-.me-cung-game .game-overlay { padding: .375rem; }
+.me-cung-game .game-overlay {
+  padding: .375rem;
+  background: rgb(16 33 48 / .55);
+}
 .me-cung-game .overlay-panel {
   gap: .375rem;
   padding: .5rem;
@@ -149,7 +152,8 @@
 
 .me-cung-game .game-toolbar {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) var(--touch);
+  grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+  align-items: stretch;
   gap: .1875rem;
   width: min(100%, 14rem);
   margin: 0;
@@ -158,6 +162,8 @@
 .me-cung-game #new-maze { grid-column: 1 / -1; }
 .me-cung-game .game-toolbar > :is(a, button) {
   justify-self: stretch;
+  width: 100%;
+  min-height: max(44px, var(--touch));
   margin: 0;
   padding-inline: .1875rem;
   font-size: .75rem;
@@ -184,7 +190,7 @@
 .me-cung-game .game-guide .game-hint { padding: 0; }
 .me-cung-game .game-control-line + .game-control-line { margin: 0; }
 
-@media (min-width: 38rem) and (min-height: 21rem) and (orientation: landscape),
+@media (min-width: 35rem) and (min-height: 19rem) and (orientation: landscape),
        (min-width: 64rem) and (min-height: 42rem) {
   .game.me-cung-game {
     --maze-square: min(42rem, 100svh - 5rem);
@@ -225,8 +231,17 @@
   .game.me-cung-game { --maze-square: min(18.75rem, 100svh - 5rem); }
 }
 
-@media (min-width: 38rem) and (min-height: 21rem) and (max-height: 22rem) and (orientation: landscape) {
-  .me-cung-game .game-guide { padding-block: .125rem; }
+@media (min-width: 35rem) and (min-height: 19rem) and (max-height: 22rem) and (orientation: landscape) {
+  .me-cung-game .game-toolbar {
+    grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+    gap: .125rem;
+  }
+  .me-cung-game .game-toolbar > :is(a, button) { padding-inline: .125rem; }
+  .me-cung-game #new-maze { grid-column: auto; }
+  .me-cung-game .game-guide {
+    padding-block: .125rem;
+    scroll-margin-block-start: 0;
+  }
 }
 
 @media (max-width: 18rem) {
@@ -240,7 +255,7 @@
   }
 }
 
-@media (max-width: 18rem), (max-height: 20.999rem) and (orientation: landscape) {
+@media (max-width: 18rem), (max-height: 18.999rem) and (orientation: landscape) {
   /* Enlarged text / very short viewports can scroll naturally; keep all actions
      in flow rather than cropping them inside the square board's overlay. */
   .game.me-cung-game { --maze-square: 30rem; }
@@ -249,6 +264,108 @@
     position: static;
     background: var(--arcade);
   }
+}
+
+/* Quiet evening stone, warm lantern paper and a cedar-red primary action. */
+.me-cung-game {
+  --maze-paper: #f2f1e1;
+  --maze-plate: #fff9e9;
+  --maze-ink: #223f41;
+  --maze-muted: #4a5d54;
+  --maze-edge: #738982;
+  --maze-seam: #99ae96;
+  --maze-selected: #e8dcad;
+  --maze-primary: #854c45;
+  --maze-primary-ink: #fff2d8;
+  --maze-focus: #7d4238;
+}
+
+[data-theme="dark"] .me-cung-game {
+  --maze-paper: #1f373d;
+  --maze-plate: #263f45;
+  --maze-ink: #fff1d4;
+  --maze-muted: #ccdcd4;
+  --maze-edge: #759891;
+  --maze-seam: #86a69b;
+  --maze-selected: #455348;
+  --maze-primary: #874c46;
+  --maze-primary-ink: #fff2d8;
+  --maze-focus: #ffcf8d;
+}
+
+.me-cung-game .game-heading h1 { color: var(--maze-ink); }
+.me-cung-game :is(.me-cung-hud, .game-guide, .overlay-panel) {
+  border: 1px solid var(--maze-edge);
+  background: var(--maze-paper);
+  color: var(--maze-ink);
+  box-shadow: inset 0 2px var(--maze-seam);
+}
+.me-cung-game :is(.stat-chip > span, .game-guide .game-hint, .game-overlay .overlay-sub, .me-cung-difficulty legend) {
+  color: var(--maze-muted);
+}
+.me-cung-game :is(.stat-chip output, .game-overlay #game-status) { color: var(--maze-ink); }
+.me-cung-game .me-cung-hud .stat-chip + .stat-chip { border-color: var(--maze-edge); }
+
+.me-cung-game :is(.me-cung-difficulty button, .direction-pad button, .game-toolbar > *, .game-end-links a) {
+  border-color: var(--maze-edge);
+  background: var(--maze-plate);
+  color: var(--maze-ink);
+  text-decoration: none;
+}
+.me-cung-game :is(.me-cung-difficulty button, .direction-pad button, .game-toolbar > *, .game-end-links a, [data-game-cta]) {
+  -webkit-tap-highlight-color: transparent;
+}
+.me-cung-game .me-cung-difficulty button { font-weight: var(--weight-ui, 600); }
+.me-cung-game .me-cung-difficulty button[aria-pressed="true"],
+.me-cung-game .game-toolbar > .game-fullscreen[aria-pressed="true"] {
+  background: var(--maze-selected);
+  color: var(--maze-ink);
+  box-shadow: inset 0 -.1875rem var(--maze-focus);
+}
+.me-cung-game :is(.me-cung-difficulty button, .direction-pad button:enabled, .game-toolbar > *, .game-end-links a):hover {
+  border-color: var(--maze-focus);
+}
+.me-cung-game :is(.me-cung-difficulty button, .direction-pad button:enabled, .game-toolbar > *, .game-end-links a):active {
+  background: var(--maze-ink);
+  color: var(--maze-paper);
+}
+.game.me-cung-game :is([data-game-opening], [data-game-end]) [data-game-cta] {
+  border-color: var(--maze-edge);
+  background: var(--maze-primary);
+  color: var(--maze-primary-ink);
+}
+.game.me-cung-game :is([data-game-opening], [data-game-end]) [data-game-cta]:hover {
+  background: color-mix(in srgb, var(--maze-primary), black 12%);
+  color: var(--maze-primary-ink);
+}
+.game.me-cung-game :is([data-game-opening], [data-game-end]) [data-game-cta]:active {
+  background: var(--maze-ink);
+  color: var(--maze-paper);
+}
+.game.me-cung-game :is(button, a, .game-guide):focus-visible {
+  outline: 2px solid var(--maze-focus);
+  outline-offset: -2px;
+}
+
+/* The inline guide and HUD are already visible. Keep the category breadcrumb,
+   the real library tool, and the guide section itself without repeated UI. */
+.me-cung-game .game-meta { display: none; }
+.me-cung-game :is(.game-meta .game-guide-link, .game-meta [data-game-record], .game-meta [data-game-played], .game-objective, .game-end-record) {
+  display: none;
+}
+@media (min-width: 35rem) and (min-height: 19rem) and (orientation: landscape),
+       (min-width: 64rem) and (min-height: 42rem) {
+  .me-cung-game .game-meta { display: flex; margin: 0; }
+  .me-cung-game .game-meta .game-category-link {
+    min-height: max(44px, var(--touch));
+    padding: .25rem .625rem;
+    border: 1px solid var(--maze-edge);
+    border-radius: var(--control-radius);
+    background: var(--maze-plate);
+    color: var(--maze-ink);
+    text-decoration: none;
+  }
+  .me-cung-game .game-meta .game-category-link:hover { border-color: var(--maze-focus); }
 }
 
 .me-cung-cover {
