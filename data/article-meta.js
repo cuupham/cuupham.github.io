@@ -97,7 +97,12 @@ export const ARTICLE_META = [
     "date": "2026-12-03",
     "category": "Công nghệ",
     "excerpt": "Sao lưu và khôi phục tin nhắn khi đổi điện thoại. Xem cách chuyển SMS giữa iPhone và Android và kiểm tra đoạn chat cũ trước khi xóa máy.",
-    "href": "/bai-viet/bai-viet.html?bai=sao-luu-tin-nhan-dien-thoai"
+    "href": "/bai-viet/bai-viet.html?bai=sao-luu-tin-nhan-dien-thoai",
+    "thumbnail": {
+      "path": "/assets/images/articles/sao-luu-tin-nhan-dien-thoai-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "di-cho-cuoi-tuan",
@@ -322,8 +327,13 @@ export const ARTICLE_META = [
     "title": "Đồng bộ ảnh điện thoại: sao lưu sao cho không mất",
     "date": "2026-12-02",
     "category": "Công nghệ",
-    "excerpt": "Bật đồng bộ ảnh, giữ thêm bản gốc trên ổ rời và thử tải ảnh từ thiết bị khác trước khi xóa bản trên điện thoại.",
-    "href": "/bai-viet/bai-viet.html?bai=dong-bo-anh-dien-thoai"
+    "excerpt": "Kiểm tra ảnh đã sao lưu, giữ bản gốc trên ổ rời và giải phóng dung lượng mà không xóa ảnh khỏi thư viện đồng bộ.",
+    "href": "/bai-viet/bai-viet.html?bai=dong-bo-anh-dien-thoai",
+    "thumbnail": {
+      "path": "/assets/images/articles/dong-bo-anh-dien-thoai-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "xem-trien-lam-lan-dau",

@@ -95,3 +95,37 @@ for (const [id, , sources] of foodSources) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   });
 }
+
+for (const [id, query, sources] of [
+  ['sao-luu-tin-nhan-dien-thoai', 'sao luu tin nhan', [
+    'https://support.google.com/android/answer/13626960?hl=en',
+    'https://support.apple.com/vi-vn/118670',
+    'https://support.google.com/android/answer/2819582',
+  ]],
+  ['dong-bo-anh-dien-thoai', 'dong bo anh dien thoai', [
+    'https://support.apple.com/en-us/108782',
+    'https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&hl=en',
+    'https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&hl=vi',
+  ]],
+]) {
+  test(`Phone data guide ${id} keeps verified references and both image placements`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/bai-viet/?cat=C%C3%B4ng+ngh%E1%BB%87');
+    await page.getByRole('searchbox', { name: 'Tìm bài viết' }).fill(query);
+    const card = page.locator(`[data-item-id="${id}"] .article-card`);
+    const thumb = card.locator('img.article-card-image');
+    await expect(thumb).toHaveAttribute('src', `/assets/images/articles/${id}-640.webp`);
+    await thumb.scrollIntoViewIfNeeded();
+    await expect.poll(() => thumb.evaluate(i => i.complete && i.naturalWidth > 0)).toBe(true);
+    await card.click();
+    const body = page.locator('.article-body');
+    for (const source of sources) await expect(body.locator(`a[href="${source}"]`).first()).toBeVisible();
+    const figure = body.locator('.article-editorial-figure');
+    const image = figure.getByRole('img');
+    await expect(image).toHaveAttribute('alt', /\S/);
+    await expect(figure.locator('figcaption')).toContainText('Minh họa AI');
+    await image.scrollIntoViewIfNeeded();
+    await expect.poll(() => image.evaluate(i => i.complete && i.naturalWidth > 0)).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  });
+}
