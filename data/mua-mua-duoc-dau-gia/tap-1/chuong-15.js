@@ -30,3 +30,18 @@ export const CHUONG = {
     "Đèn báo từ Tuân sáng: các đầu kho đã nhận, một chuyến thuốc phải dời. Nghi ghi món chậm giao cạnh dự báo. Cô vừa gửi bản cuối thì mái tôn vang lên từng tiếng nặng, thưa; ở khoảng tối phía khe, những tiếng ấy nhập dần thành một dải liền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi vừa gửi bản cảnh báo cuối thì những hạt mưa đầu tiên gõ lên mái tôn trạm Bờ Tây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

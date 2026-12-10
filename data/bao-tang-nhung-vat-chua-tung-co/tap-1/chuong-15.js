@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra tới ngõ, họ gặp Hạnh với chiếc cặp mỏng, không phải cuộn mút. Buổi sáng có ít đồ phải mang hơn những lần trước: phần mẫu đã khép, khoản ứng đã về chủ, tiền công của hai người khác chưa về. Trên giá, mảnh chữ MỚI tiếp tục khô mà không ai đặt lịch nung. Dư khóa cửa, theo thầy ra bến để nhìn thứ chưa từng ở trong tay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thầy Tấn đặt mảnh đất thử chưa nung lên giá thoáng; Dư cất chiếc hộp đã rỗng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

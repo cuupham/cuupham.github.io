@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người ấy đồng ý, nhưng tới giờ giao cần Thu đợi nhận lại vì còn chuyến đưa con về. Hai người ghi hai đầu giờ bằng tên của chính mình. Thu đem phần đã hẹn xuống bàn và đọc lại với người sẽ ngồi đó. Buổi sau chiếc sổ vẫn mở ở trang cũ, còn dòng nhận máy đã có người trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu che phần tên trên tờ hẹn rồi đặt cạnh cuốn sổ để người trực bàn dò lại giờ nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

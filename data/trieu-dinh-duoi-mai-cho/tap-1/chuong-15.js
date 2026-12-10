@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cả nhà dậy khỏi phản. Nhạn buộc lại túi chìa, xếp tiền lượt cân vào bát, tách mảnh giá ra để dưới một nếp vải. Hạnh bưng đĩa xuống bếp, mắng yêu Khuê quên vét phần cơm dính đáy nồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn đặt bát rỗng xuống phản, mở lòng bàn tay cho Đỗ Vân xem tiền vừa kiếm từ một lượt cân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
