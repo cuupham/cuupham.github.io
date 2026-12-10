@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cửa, người làm công đứng giữ lối cho họ. Dư cảm ơn vì câu trả lời lúc nãy, không kéo anh vào một lời khai. Anh ấy chỉ gật, mắt còn nhìn trong kho. Họ mang được thêm một đoạn của đường dự kiến: từ vỏ thùng ở nhà Kính tới điểm xem trước trên nhãn. Đoạn đường đã đi của vật thật vẫn chưa hiện ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh chụp các nhãn rời trên một bàn riêng; chiếc thùng gỗ mở nằm ngoài khung chụp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chiều xuống, tiền cân đấu gạo nằm cạnh hai đồng của người bán rau trong cái bát. Nhạn úp nắp lên. Cô đã hẹn với cả hai bà mai đến sớm, lúc bóng ngoài mái chưa chạm vào chỗ chân bàn phải đặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn sàng gạo bằng rá; hai viên sạn nằm riêng trên mặt ván.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi cất túi, Vân để phần thư chưa giao phía trong, mặt tên quay cùng chiều cho dễ kiểm lần sau. Không có vật nào được phục hồi bằng một buổi sáng khác; chỉ có một góc giấy đã mất, hai tên được hỏi lại và cách đi chậm hơn từ đây. Cô trả chỗ bàn cho người đặt nước, mang túi đã che kỹ ra cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha giữ góc bìa sổ cho Phạm Vân lật trang; hai cha con cùng làm phẳng tờ ghi khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

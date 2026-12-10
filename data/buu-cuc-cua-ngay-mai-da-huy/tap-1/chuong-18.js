@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô xuống tới sân, tiếng tôn còn gõ trong gió. Lần này cô nhìn đúng chỗ mép mái đang động, chờ nó ngừng rồi bước tiếp. Cô đã phân biệt được một âm thanh trong buổi trưa này; nguồn chuông cũ, ý nghĩa giờ 18:10 và điều kiện thoát vẫn chưa có lời đáp. Chừng ấy sự chưa biết không cho cô lý do bỏ mặc người đang chờ một chiếc ghế thật giữa dốc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đứng dưới sân nhìn người chủ dùng sào đẩy miếng tôn lỏng ở mép mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

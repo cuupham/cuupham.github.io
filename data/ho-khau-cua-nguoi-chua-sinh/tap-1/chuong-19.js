@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên chỉ trên phiếu, nhờ chị gọi quầy chứ đừng chờ riêng mình. Vân gấp giấy, lần đầu đưa phong bì tiền ăn cho cô giữ hộ trong lúc cài lại túi áo. Sự tin cậy chỉ kéo dài vài giây và có việc phải làm rõ ràng; Miên giữ nó bằng cả hai tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân lấy phiếu mua cơm từ phong bì và đặt xuống bàn đối chiếu, trước mặt Miên và Bách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
