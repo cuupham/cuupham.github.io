@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên đặt nhắc gọi lại, kể cả khi chưa có tin mới. Cô ăn phần cơm đã nguội, thấy việc cứu một bữa trưa lần đầu có cả ngày mai nằm trong đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đưa Vân xem dòng ghi chú cạnh máy may, sau khi phần cơm đã được giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

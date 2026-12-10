@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai tay cô đều có việc khi rời phố. Một tay ôm giấy, một tay giữ giỏ. Chìa khóa không còn đập vào đùi theo nhịp bước. Khi về tới làng, việc đầu tiên cô phải nói sẽ là mình đã trả phòng; việc ấy không buộc ai mở thêm một cửa cho cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu rời phố, một tay ôm giấy, một tay giữ giỏ sau khi đã trả phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

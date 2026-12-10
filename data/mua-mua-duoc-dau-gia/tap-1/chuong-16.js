@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy, cô tô gạch phần sân sau kho, chừa bãi cao ở trạng thái tạm. Tuân nhận bản sửa, ký quyết định bỏ dãy kê ngoài. Anh không chờ ai gọi sự lựa chọn ấy là đúng mới ghi tiền công đã nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân và người làm kho đã lùi vào nền khô; ngoài cửa sổ, bốn bao bột vẫn nằm lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

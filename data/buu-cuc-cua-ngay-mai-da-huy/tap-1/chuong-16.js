@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi bà lên tới nền phẳng, người đàn ông quay xuống lấy gánh. Vân đợi anh trở lên rồi mới nhờ chủ sân mang tin lượt đã qua. Cô ghi ghế vẫn chỗ cũ, có người giữ trong một lượt; dòng phía sau để trống, vì chiều chưa có ai nhận đứng đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên dốc ướt, người phụ nữ vịn ghế nghỉ. Phạm Vân đứng cạnh, người gánh đồ chờ ở phía dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
