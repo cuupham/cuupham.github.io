@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi Hạnh cất xong phong bì cuối của phần nhận lại, Vân khép túi. Cô còn thư bà An, kìm mẻ, sổ trong ngày; đoạn dây ngắn đã ở lồng gà trên hiên. Cô nhắc hai người đang đợi đi cùng tới cổng, nhìn họ thu đồ rồi mới bước. Quầy tiếp tục có người để hỏi, còn cô trở lại con dốc với phần việc ít hơn nhưng rõ hơn, không còn dùng sức nặng của cả túi làm thước đo trách nhiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh xếp những phong bì chưa giao vào chỗ khô trong quầy, còn Phạm Vân giữ túi thư bên mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

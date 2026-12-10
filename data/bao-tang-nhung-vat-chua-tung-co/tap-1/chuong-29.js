@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh hẹn sẽ gửi câu hỏi theo buổi cho người tự nhận trả lời, không đặt lịch thay họ. Hạnh nhận phần việc giữ bản đội xe; Tấn giữ việc đòi và giải thích phí. Dư đóng sổ, để chữ bị gạch vẫn nhìn được. Nó nhắc anh không phải điều chưa chứng minh hôm trước sẽ tự thành thật sau một tuần cố gắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong bữa trưa ở xưởng, thầy Tấn thả vỏ bánh mì vào cốc, Hạnh gói nửa ổ còn lại để mang theo, Dư ngồi cùng bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
