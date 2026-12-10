@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tâm lên phòng với câu hỏi mới viết lên một tờ trắng. Hảo nhìn, hỏi có thể biết qua đó ai đã vào kho chưa. Tâm bảo chưa, vì cả người đứng chờ ngoài đường cũng thuộc phạm vi cần nghe. Bà bảo giữ chữ chờ ở chính câu mời. Anh lật tờ giấy, viết nháp một cách hỏi mà người chỉ tới rồi được bảo về vẫn có thể nhận ra mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm trả tờ phác cho ông Lý; ông vuốt nếp gập rồi luồn tờ giấy xuống dưới sợi thun đỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

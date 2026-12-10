@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ra ngõ, anh nghe máy lại ngừng một lượt để Nam chỉnh giấy. Tờ xác nhận trong bìa không khiến anh biết thêm ai cầm chìa khóa, nhưng nó làm nguồn dòng đổi nhãn đứng được bằng người giữ bản, thay vì bằng lời anh kể hộ. Sáng mai, ở quầy nhận câu hỏi, anh có thể đưa đúng phần ấy khi cần mà không mang theo cả cuộc đời người thợ in."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong tiệm in, Nam mở bản lưu trên máy để đối chiếu với bản Dư mang tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

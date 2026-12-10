@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha đặt bản cũ vào bìa, để ngày ghi lộ ra ngoài. Trước khi trở lại ca kiểm, anh thêm dưới câu hỏi về phía bên kia một dòng: chưa có trả lời hiện tại. Khoảng trống ấy sẽ ở trên bảng đoàn cho đến lúc có dữ liệu đủ để thay nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt ảnh đầu dò lên bản sơ đồ cũ để che đoạn ray liền nét chưa được khảo sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
