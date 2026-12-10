@@ -30,3 +30,18 @@ export const CHUONG = {
     "Kha giữ yên tờ giấy cho bà chép thêm giới hạn. Khi dấu nhận của bếp đặt xuống, xe bát mới được đẩy qua cửa. Đoàn có bữa sáng; trên bảng, ngay bên dưới giờ phát, Lụa treo cả số công phải trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa mở sổ tại bàn tiếp tế để tách nhu cầu ăn khỏi danh sách người có thể nhận ca.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

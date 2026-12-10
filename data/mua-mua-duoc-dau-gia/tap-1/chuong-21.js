@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô gửi cả hai tờ cho quỹ, kèm tiền công đã tiêu. Chỗ trống trên lịch mây ngày mai không biến mất. Nhưng lần đầu, nó có tên người quyết định để trống và một lý do mà cả đối thủ cũng có thể kiểm lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đưa tay ngăn người ghi giờ khi máy liên lạc đọc tên người đã hết ca.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

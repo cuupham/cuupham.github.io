@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh không gạch ngày hôm nay thành ngày mất trắng. Đội Hạnh đã tách được khỏi một chuyến chưa rõ đồ; anh có giờ gặp quầy ngày mai. Bộ gốm có thể vẫn ở kho như hôm qua, cũng có thể kế hoạch đã đổi. Khoảng chưa biết ấy giờ có câu hỏi cụ thể, thay vì một lời giục chị tìm xe theo giúp mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đinh Hạnh chỉ chỗ cần sửa trong sổ của Dư ở quán đầu ngõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đào châm thêm dầu vừa đủ cho rổ việc. Cô để phần tiền ăn vào chỗ hai người đã hẹn, cất phần còn lại trong túi dì từng đưa. Tờ ghi khoản công mới không nằm cạnh bản ba chuyến gạch; mỗi việc có một chỗ để được nhớ đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Sản đặt tiền công cạnh nghiên mực sau khi đối chiếu sổ chép mua ngói với Vũ Thêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

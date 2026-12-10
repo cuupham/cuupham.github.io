@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cạnh vách, người gánh đã buộc xong sọt cho lượt về. Ông để tấm ván lại, dùng bàn chân đẩy nó ra khỏi chỗ nước rỏ. Nhạn mua một bó cải non trước lúc bà bán rau thu rổ. Bà cho thêm mấy lá to, dặn về cắt bỏ chỗ dập, vẫn nấu được một bát canh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn hạ đầu tấm ván sát vách, còn người gánh hàng giữ đòn ngang hông và ra hiệu độ cao vừa sức.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
