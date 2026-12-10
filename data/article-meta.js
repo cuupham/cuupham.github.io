@@ -68,7 +68,12 @@ export const ARTICLE_META = [
     "date": "2026-12-03",
     "category": "Đời sống",
     "excerpt": "Ba món dưới đây mất khoảng 25–30 phút nếu cơm đã chín hoặc kịp chín song song. Xem thứ tự hấp đậu hũ trứng, nấu canh và xào bò, cùng cách chuẩn bị sẵn cho những tối bận.",
-    "href": "/bai-viet/bai-viet.html?bai=nau-com-toi-30-phut"
+    "href": "/bai-viet/bai-viet.html?bai=nau-com-toi-30-phut",
+    "thumbnail": {
+      "path": "/assets/images/articles/nau-com-toi-30-phut-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "choi-sudoku-tren-tobirift",
@@ -100,7 +105,12 @@ export const ARTICLE_META = [
     "date": "2026-12-03",
     "category": "Đời sống",
     "excerpt": "Lên thực đơn theo số bữa ăn ở nhà rồi ghi những món còn thiếu. Ưu tiên rau lá và cá tươi cho đầu tuần, dành rau củ cứng và đồ đông lạnh cho các bữa sau.",
-    "href": "/bai-viet/bai-viet.html?bai=di-cho-cuoi-tuan"
+    "href": "/bai-viet/bai-viet.html?bai=di-cho-cuoi-tuan",
+    "thumbnail": {
+      "path": "/assets/images/articles/di-cho-cuoi-tuan-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "tim-truyen-da-doc-do",
@@ -204,7 +214,12 @@ export const ARTICLE_META = [
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Rửa rau củ dưới vòi nước sạch, tách nhẹ từng lá và dùng bàn chải sạch cho củ vỏ cứng. Nếu rau lá bám cát, ngâm trong tô sạch rồi xả lại và thấm khô.",
-    "href": "/bai-viet/bai-viet.html?bai=rua-rau-cu-dung-cach"
+    "href": "/bai-viet/bai-viet.html?bai=rua-rau-cu-dung-cach",
+    "thumbnail": {
+      "path": "/assets/images/articles/rua-rau-cu-dung-cach-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "sao-luu-danh-ba-dien-thoai",
@@ -396,7 +411,12 @@ export const ARTICLE_META = [
     "date": "2026-12-02",
     "category": "Đời sống",
     "excerpt": "Kiểm tra hạn dùng và ngày nấu để biết món nào nên bỏ, món nào cần ăn sớm. Xếp đồ sống xuống kệ dưới cùng và lau ngay chỗ có nước rỉ.",
-    "href": "/bai-viet/bai-viet.html?bai=don-tu-lanh-cuoi-tuan"
+    "href": "/bai-viet/bai-viet.html?bai=don-tu-lanh-cuoi-tuan",
+    "thumbnail": {
+      "path": "/assets/images/articles/don-tu-lanh-cuoi-tuan-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "man-hinh-dien-thoai-nut",
