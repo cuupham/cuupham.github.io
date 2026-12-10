@@ -178,10 +178,12 @@ for (const [width, height, stack, minWidth, preScroll] of [
   });
 }
 
-for (const [width, height] of [[390,844], [640,360], [1067,815]]) {
-  test(`Tìm điểm khác preserves native shortcuts and the real round at ${width}×${height}`, async ({ browser }) => {
+for (const [width, height, colorScheme] of [
+  [390, 844, 'light'], [640, 360, 'light'], [640, 360, 'dark'], [1067, 815, 'light'],
+]) {
+  test(`Tìm điểm khác preserves native shortcuts and the real round at ${width}×${height} ${colorScheme}`, async ({ browser }) => {
     const touch = width < 1000;
-    const page = await browser.newPage({ viewport:{width,height},hasTouch:touch,isMobile:touch });
+    const page = await browser.newPage({ viewport:{width,height},hasTouch:touch,isMobile:touch,colorScheme });
     try {
       await openGame(page);
       await start(page,touch);
@@ -248,13 +250,9 @@ for (const [width, height] of [[390,844], [640,360], [1067,815]]) {
 
       await page.clock.runFor(1_000);
       await expect(timer).toHaveText('89 giây');
-      // A native browser shortcut can scroll on compact screens; return by user input.
-      const nativeScroll = await page.evaluate(() => scrollY);
-      if (nativeScroll !== viewAtStart) {
-        await page.mouse.move(3,Math.round(height * .7));
-        await page.mouse.wheel(0, viewAtStart - nativeScroll);
-        await expect.poll(() => page.evaluate(() => scrollY)).toBe(viewAtStart);
-      }
+      // Uncanceled browser shortcuts may pan the page. Reset only the test view
+      // before checking real pointer targets, without depending on wheel acceleration.
+      await page.evaluate(top => window.scrollTo({ top, behavior:'instant' }),viewAtStart);
       for (const point of [{ x:66,y:62 },{ x:367,y:75 },{ x:91,y:301 },flower]) {
         await chooseSpot(page,point,touch);
       }
