@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đêm ấy anh chuẩn bị bút, giấy nháp và bản sơ đồ chưa đủ. Không có dây đo dành cho đáy vật, không túi mang gốm. Tờ ghi giờ Hạnh phải rời nằm trên cùng. Buổi sáng sắp tới đã có một giới hạn anh chọn giữ trước cả khi tới cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư quay khỏi giá sau khi nhìn mảnh đất thử còn nguyên cùng tờ ghi chú kẹp ở mép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
