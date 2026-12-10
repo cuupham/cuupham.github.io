@@ -219,6 +219,25 @@ for (const [width, height, colorScheme] of [
   });
 }
 
+test('closing help never steals a newer court focus', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 360 });
+  await page.goto(route);
+  await expect(page.locator('#start')).toBeEnabled();
+  await tap(page, '#start');
+  await tap(page, '.game-guide-link');
+  const closed = await page.locator('#basket-help').evaluate(dialog => new Promise(resolve => {
+    dialog.addEventListener('close', () => resolve(document.activeElement.id), { once: true });
+    dialog.querySelector('button').click();
+    document.querySelector('#court').focus({ preventScroll: true });
+  }));
+  expect(closed).toBe('court');
+  await expect(page.locator('#court')).toBeFocused();
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('#angle')).toHaveValue('56');
+  await page.keyboard.press('ArrowLeft');
+  await expect(page.locator('#angle')).toHaveValue('55');
+});
+
 test('native help contains backdrop gestures and keeps its own scroll after resize and 200% text', async ({ browser, baseURL }) => {
   const context = await browser.newContext({ baseURL, viewport: { width: 520, height: 800 }, hasTouch: true, isMobile: true });
   try {
