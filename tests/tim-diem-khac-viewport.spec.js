@@ -4,8 +4,8 @@ const path = '/games/tim-diem-khac.html';
 const bestKey = 'tobirift:tim-diem-khac:best';
 const flower = { x: 408, y: 298 };
 
-async function openGame(page) {
-  await page.emulateMedia({ reducedMotion: 'reduce' });
+async function openGame(page, reducedMotion = 'reduce') {
+  await page.emulateMedia({ reducedMotion });
   await page.clock.install({ time: 0 });
   await page.clock.pauseAt(1_000);
   await page.addInitScript(key => {
@@ -178,24 +178,29 @@ for (const [width, height, stack, minWidth, preScroll] of [
   });
 }
 
-for (const [width, height, colorScheme] of [
-  [390, 844, 'light'], [640, 360, 'light'], [640, 360, 'dark'], [1067, 815, 'light'],
+for (const [width, height, colorScheme, motion] of [
+  [390, 844, 'light', 'reduce'], [640, 360, 'light', 'no-preference'],
+  [640, 360, 'dark', 'reduce'], [1067, 815, 'light', 'no-preference'],
 ]) {
-  test(`Tìm điểm khác preserves native shortcuts and the real round at ${width}×${height} ${colorScheme}`, async ({ browser }) => {
+  test.describe(`Tìm điểm khác keyboard regression at ${width}×${height} ${colorScheme}`, () => {
     const touch = width < 1000;
-    const page = await browser.newPage({ viewport:{width,height},hasTouch:touch,isMobile:touch,colorScheme });
-    try {
-      await openGame(page);
+    test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch, colorScheme });
+
+    async function startFresh(page) {
+      await openGame(page,motion);
+      await expect(page.locator('main')).toHaveCSS('transform','none');
       await start(page,touch);
+    }
+
+    test('trusted browser shortcuts and pre-canceled keys leave the game and cursor unchanged', async ({ page }) => {
+      await startFresh(page);
       const picture = page.locator('#changed-picture');
       const score = page.locator('#score');
       const found = page.locator('#found-count');
-      const timer = page.locator('#time-left');
       const verdict = page.locator('#round-status');
       const paint = () => picture.evaluate(canvas => canvas.toDataURL());
       const initial = await paint();
       const openingVerdict = await verdict.textContent();
-      const viewAtStart = await page.evaluate(() => scrollY);
       await page.evaluate(() => {
         window.spotKeyTimeline = [];
         window.addEventListener('keydown', e => {
@@ -229,18 +234,35 @@ for (const [width, height, colorScheme] of [
         .toEqual(['ArrowDown',false,false,false,false,true,true]);
       expect(await paint()).toBe(initial);
       await expect(score).toHaveText('0');
+      await expect(found).toHaveText('0/5');
+      await expect(verdict).toHaveText(openingVerdict);
       await expect(picture).toBeFocused();
+    });
 
-      // Ordinary Space still checks the cursor and applies the original penalty.
+    // This test has its own page/context: browser shortcut scrolling from the
+    // prior interaction cannot race real pointer hit-testing in this round.
+    test('ordinary and Shift keys plus raw pointer hits still win and replay a real round', async ({ page }) => {
+      await startFresh(page);
+      const picture = page.locator('#changed-picture');
+      const score = page.locator('#score');
+      const found = page.locator('#found-count');
+      const timer = page.locator('#time-left');
+      const verdict = page.locator('#round-status');
+      const paint = () => picture.evaluate(canvas => canvas.toDataURL());
+
       await page.keyboard.press('Space');
       await expect(score).toHaveText('-5');
       await expect(found).toHaveText('0/5');
       await expect(verdict).toContainText('Sai (−5 điểm)');
       const wrong = await paint();
+      await page.evaluate(() => window.addEventListener('keydown', function observe(event) {
+        if (event.key !== 'ArrowLeft') return;
+        window.spotShift = [event.key,event.shiftKey,event.isTrusted,event.defaultPrevented];
+        window.removeEventListener('keydown',observe);
+      }));
       await page.keyboard.press('Shift+ArrowLeft');
       expect(await paint()).not.toBe(wrong);
-      expect(await page.evaluate(() => window.spotKeyTimeline.at(-1)))
-        .toEqual(['ArrowLeft',false,false,false,true,true,true]);
+      expect(await page.evaluate(() => window.spotShift)).toEqual(['ArrowLeft',true,true,true]);
       await page.keyboard.press('ArrowLeft');
       for (let step = 0; step < 8; step++) await page.keyboard.press('ArrowUp');
       await page.keyboard.press('Enter');
@@ -250,9 +272,6 @@ for (const [width, height, colorScheme] of [
 
       await page.clock.runFor(1_000);
       await expect(timer).toHaveText('89 giây');
-      // Uncanceled browser shortcuts may pan the page. Reset only the test view
-      // before checking real pointer targets, without depending on wheel acceleration.
-      await page.evaluate(top => window.scrollTo({ top, behavior:'instant' }),viewAtStart);
       for (const point of [{ x:66,y:62 },{ x:367,y:75 },{ x:91,y:301 },flower]) {
         await chooseSpot(page,point,touch);
       }
@@ -268,8 +287,6 @@ for (const [width, height, colorScheme] of [
       await expect(found).toHaveText('0/5');
       await expect(page.locator('#best-score')).toHaveText('184');
       await expect(picture).toBeFocused();
-    } finally {
-      await page.close();
-    }
+    });
   });
 }
