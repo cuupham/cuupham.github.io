@@ -66,7 +66,8 @@ async function finished(page) {
   await expect(page.getByRole('status').and(page.locator('#round-status'))).toContainText('Hết ván!');
   await expect(page.locator('#game-summary')).toHaveText(/Bạn đã chạy \d+ m và ghi \d+ điểm\./);
   const currentBest = Number.parseInt(await page.locator('#distance').textContent(), 10);
-  await expect(page.locator('.game-end-record')).toHaveText(`Kỷ lục: ${currentBest} m`);
+  await expect(page.locator('.game-end-record')).toBeHidden();
+  await expect(page.locator('.phi-ngua-hud #best')).toHaveText(`${currentBest} m`);
   expect(await page.evaluate(key => localStorage.getItem(key), storageKey)).toBe(String(currentBest));
   const overlay = await page.locator('#game-overlay').evaluate(element =>
     ({ height: element.clientHeight, scroll: element.scrollHeight, scrollTop: element.scrollTop }));
@@ -77,7 +78,18 @@ async function finished(page) {
   return currentBest;
 }
 
-for (const [width, height] of [[320, 700], [640, 360], [844, 390], [1560, 918]]) {
+async function equalToolRow(page, partner) {
+  const library = '.game-toolbar-library';
+  const boxes = await bounds(page, [library, partner]);
+  const [first, second] = [boxes[library], boxes[partner]];
+  expect(first.w).toBeGreaterThanOrEqual(44);
+  expect(first.h).toBeGreaterThanOrEqual(44);
+  for (const dimension of ['top', 'bottom', 'w', 'h']) {
+    expect(first[dimension], dimension).toBeCloseTo(second[dimension], 1);
+  }
+}
+
+for (const [width, height] of [[320, 700], [390, 844], [568, 320], [640, 360], [640, 497], [800, 600], [844, 390], [1067, 815], [1560, 918]]) {
   for (const colorScheme of ['light', 'dark']) {
     test(`Phi ngựa fresh opening, active beat and full result at ${width}×${height} ${colorScheme}`, async ({ browser }) => {
       const touch = width < 900;
@@ -88,6 +100,15 @@ for (const [width, height] of [[320, 700], [640, 360], [844, 390], [1560, 918]])
         await ready(page);
         await expect(page.locator('html')).toHaveAttribute('data-theme', colorScheme);
         await bounds(page, ['#start', '#game-summary', '.game-guide-link', '.phi-ngua-hud']);
+        await equalToolRow(page, '.game-toolbar [data-game-restart]');
+        if (width === 1067 || width === 1560) {
+          await bounds(page, ['.game-guide']);
+          const left = await hit(page, '.phi-ngua-hud');
+          const track = await hit(page, '#track', { full: false });
+          const guide = await hit(page, '.game-guide');
+          expect(left.right).toBeLessThan(track.left);
+          expect(track.right).toBeLessThan(guide.left);
+        }
         expect(await page.evaluate(() => scrollY)).toBe(0);
         await raw(page, '#start', touch);
         await expect(page.locator(phase)).toHaveAttribute('data-phase', 'playing');
@@ -96,7 +117,7 @@ for (const [width, height] of [[320, 700], [640, 360], [844, 390], [1560, 918]])
         const track = trackBefore['#track'];
         expect(track.x).toBeCloseTo(width / 2, 0);
         expect(track.h / track.w).toBeCloseTo(380 / 640, 3);
-        const minWidth = { 320: 296, 640: 300, 844: 365, 1560: 960 }[width];
+        const minWidth = { 320: 296, 390: 360, 568: 240, 640: 300, 800: 460, 844: 365, 1067: 665, 1560: 960 }[width];
         expect(track.w).toBeGreaterThanOrEqual(minWidth);
         const first = trackBefore['#speed-up'];
         const second = trackBefore['#jump'];
@@ -119,7 +140,8 @@ for (const [width, height] of [[320, 700], [640, 360], [844, 390], [1560, 918]])
         const best = await finished(page);
         expect(best).toBeGreaterThanOrEqual(100);
         await expect(page.locator('#restart')).toBeFocused();
-        await bounds(page, [...resultControls, '#game-summary', '.game-end-record']);
+        await bounds(page, [...resultControls, '#game-summary', '.phi-ngua-hud #best']);
+        await equalToolRow(page, '.game-fullscreen');
         expect(await page.evaluate(() => scrollY)).toBe(0);
         const [replay] = Object.values(await bounds(page, ['#restart']));
         await raw(page, '#restart', touch);
@@ -129,6 +151,7 @@ for (const [width, height] of [[320, 700], [640, 360], [844, 390], [1560, 918]])
         await expect(page.locator('#distance')).toHaveText('0 m');
         await expect(page.locator('#best')).toHaveText(`${best} m`);
         await bounds(page, raceItems);
+        await equalToolRow(page, '.game-toolbar [data-game-restart]');
       } finally {
         await context.close();
       }
@@ -250,5 +273,42 @@ for (const [width, height] of [[320, 700], [640, 360]]) {
     await raw(page, '#restart', false);
     await expect(page.locator('#track')).toBeFocused();
     expect(await horseIsHittable()).toBe(true);
+  });
+}
+
+for (const reducedMotion of ['no-preference', 'reduce']) {
+  test(`Phi ngựa art follows the real gallop and clears the original fence with ${reducedMotion} motion`, async ({ page }) => {
+    await page.setViewportSize({ width: 640, height: 360 });
+    await page.emulateMedia({ reducedMotion });
+    await ready(page);
+    await raw(page, '#start', false);
+    const canvas = page.locator('#track');
+    const horsePixels = () => canvas.evaluate(track => {
+      const x0 = 48, width = 120, height = 296;
+      const { data } = track.getContext('2d').getImageData(x0, 0, width, height);
+      // Track, scenery and actual fences do not use the horse's ink color.
+      const found = [];
+      for (let i = 0; i < data.length; i += 4) {
+        if (data[i] === 43 && data[i + 1] === 41 && data[i + 2] === 58) found.push(i / 4);
+      }
+      return { top: Math.floor(found[0] / width), detail: found };
+    });
+    const starting = await horsePixels();
+    expect(starting.detail.length).toBeGreaterThan(100);
+    const strideChanges = [];
+    for (let frame = 0; frame < 3; frame++) {
+      await page.clock.runFor(112);
+      strideChanges.push(JSON.stringify((await horsePixels()).detail) !== JSON.stringify(starting.detail));
+    }
+    expect(strideChanges.some(Boolean)).toBe(reducedMotion === 'no-preference');
+    await page.clock.runFor(1664);
+    await raw(page, '#jump', false);
+    await page.clock.runFor(340);
+    const midair = await horsePixels();
+    expect(midair.top).toBeLessThan(starting.top - 72);
+    await page.clock.runFor(160);
+    await expect(page.locator('#round-status')).toContainText('Qua rào');
+    await expect(page.locator('#lives')).toHaveText('3');
+    expect(Number(await page.locator('#score').textContent())).toBeGreaterThanOrEqual(13);
   });
 }
