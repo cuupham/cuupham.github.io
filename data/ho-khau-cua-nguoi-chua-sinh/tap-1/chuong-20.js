@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối ấy, Miên và Túc rửa hai hộp cơm. Cậu móc dải buộc còn lại lên đinh cạnh cửa. Ngày mai cô sẽ bắt đầu bảng nguồn thay thế; trên bàn, phần thiếu vẫn còn nguyên, nhưng không bị viết thành tên một người chưa sinh để làm nó biến mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên và Túc rửa hai hộp cơm; Túc treo dải vải buộc hộp lên đinh cạnh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

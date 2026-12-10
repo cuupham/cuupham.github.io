@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi em đi, Nhạn lấy viên phấn từng đánh dấu chân ghế, vạch một nét ngắn ở mỗi đầu nơi bàn đã đặt. Tới xế, cô trở lại thấy một nét bị gót guốc xóa gần hết, nét kia còn trắng dưới chỗ người ngồi thu. Cô đặt chiếc ghế về sát vách để phiên tới ai cần nghỉ vẫn có thể kéo ra từ đầu lối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người tập việc thử ngồi sau chiếc bàn trống, một người gánh hàng phải dừng lại vì lối qua bị hẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

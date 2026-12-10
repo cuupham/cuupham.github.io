@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi đèn khu chờ hạ, bản đồ mới vẫn để mở. Đường quay về của đầu dò đã được vẽ bằng những ảnh có giờ. Phần còn trắng bên kia cổng chờ một hồ sơ khác, còn tám trăm bữa sáng phải được tính trước khi họ nghĩ tới lượt đi tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt hai bản đồ ở đầu bàn khu chờ rồi chỉ chỗ trống cho Kha ngồi xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

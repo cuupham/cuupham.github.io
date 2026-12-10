@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu nhấc nồi lên giúp Tín đổ nước rửa. Tiếng gõ cửa nhỏ kéo cô khỏi bàn đúng lúc. Tờ giấy mới đã có chỗ giữ ở từ đường; trong nhà, người gọi vẫn cần một người quay lại. Cô đứng cạnh thằng bé đến khi nước hết, rồi mới lau tay cất bút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Sản đặt tờ kèm vào bao ngoài cuốn phả rồi buộc lại, Vũ Thêu đứng nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
