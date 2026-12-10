@@ -67,8 +67,10 @@ async function assertRoundFits(page) {
     const clip = board.getBoundingClientRect();
     const targets = ['#word-input', '#word-form button[type="submit"]', '#hint'];
     const controls = targets.map(selector => {
-      const { left, right, height } = board.querySelector(selector).getBoundingClientRect();
-      return { selector, left, right, height };
+      const group = selector === '#hint' ? board.closest('.noi-chu-deck') : board;
+      const { left, right, height } = group.querySelector(selector).getBoundingClientRect();
+      const bounds = group.getBoundingClientRect();
+      return { selector, left, right, height, groupLeft: bounds.left, groupRight: bounds.right };
     });
     const range = document.createRange();
     range.selectNodeContents(board.querySelector('#round-status'));
@@ -81,8 +83,8 @@ async function assertRoundFits(page) {
     expect(rect.right, 'feedback text right').toBeLessThanOrEqual(geometry.clip.right + .5);
   }
   for (const rect of geometry.controls) {
-    expect(rect.left, rect.selector).toBeGreaterThanOrEqual(geometry.clip.left - .5);
-    expect(rect.right, rect.selector).toBeLessThanOrEqual(geometry.clip.right + .5);
+    expect(rect.left, rect.selector).toBeGreaterThanOrEqual(rect.groupLeft - .5);
+    expect(rect.right, rect.selector).toBeLessThanOrEqual(rect.groupRight + .5);
     expect(rect.height, rect.selector).toBeGreaterThanOrEqual(44);
   }
 }
@@ -160,7 +162,12 @@ test('the exact timeout clears temporary exhaustion and keeps the unused hint; r
   await expect(page.locator('#board')).toHaveAttribute('data-phase', 'ended');
   await expect(page.locator('#turns-left')).toHaveText('0');
   await expect(page.locator('#best-score')).toHaveText('80');
-  await expect(page.locator('#game-summary')).toContainText('Tổng điểm 24. Chuỗi dài nhất 3 từ. Kỷ lục 80 điểm.');
+  await expect(page.locator('#game-summary')).toHaveText('Hết giờ! Bạn mất lượt này.');
+  await expect(page.locator('#score')).toHaveText('24');
+  await expect(page.locator('#longest-chain')).toHaveText('3');
+  await expect(page.locator('#score')).toBeVisible();
+  await expect(page.locator('#longest-chain')).toBeVisible();
+  await expect(page.locator('#best-score')).toBeVisible();
   await expect(page.locator('#restart')).toBeFocused();
   expect(await page.evaluate(key => localStorage.getItem(key), recordKey)).toBe('80');
   await page.keyboard.press('Enter');

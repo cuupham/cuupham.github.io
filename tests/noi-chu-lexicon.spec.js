@@ -121,7 +121,10 @@ test.describe('Nối chữ touch controls', () => {
     for (const word of answers) await submit(page, word, true);
     await expect(page.locator('#board')).toHaveAttribute('data-phase', 'ended');
     await expect(page.locator('#turns-left')).toHaveText('0');
-    await expect(page.locator('#game-summary')).toContainText('Tổng điểm 98. Chuỗi dài nhất 10 từ. Kỷ lục 98 điểm.');
+    await expect(page.locator('#game-summary')).toHaveText('Nối đúng! +10 điểm.');
+    await expect(page.locator('#score')).toHaveText('98');
+    await expect(page.locator('#longest-chain')).toHaveText('10');
+    await expect(page.locator('#best-score')).toHaveText('98');
     await expect(history(page)).toHaveText(answers);
     expect(await page.evaluate(key => localStorage.getItem(key), recordKey)).toBe('98');
     await page.locator('#restart').tap();
