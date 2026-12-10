@@ -34,3 +34,18 @@ export const CHUONG = {
     "Miên ghi đúng câu ấy vào phần hẹn. Vết dầu trên tay vịn đã chỉ cho cô một việc có thể kiểm, không kể hộ cả đời người sống phía trên. Cô ra về với số phiếu sửa bóng và hai lượt mở cửa, biết lần sau phải mang tới một người thực sự có giờ làm được trả, chứ không chỉ mang thêm mong muốn của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh đứng ở bậc đầu, đặt bàn tay dính dầu lên đoạn tay vịn đã mòn; Miên dừng phía ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
