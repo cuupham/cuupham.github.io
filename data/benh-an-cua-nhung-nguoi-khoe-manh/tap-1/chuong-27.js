@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khoảng đầu tiên đã có giờ và người nhận. Chưa ai phải nói tên mới được đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực hạ tờ lời mời xuống vừa tầm tay người ngồi, còn Tâm đứng bên cửa quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

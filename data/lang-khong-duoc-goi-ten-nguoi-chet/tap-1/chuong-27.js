@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nhà không còn tiếng khung từ trước lúc khung rời đi, nhưng hôm nay cái im có thêm một vật thiếu. Thêu ngồi vá cạnh chị, không nói đã nhẹ nợ. Phần phải trả đã ngừng tăng theo ngày; phần sinh kế vừa mất thì cả nhà còn phải sống qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu và Đào cùng hạ thanh gỗ rời của khung cửi, còn Tín đặt miếng lót bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
