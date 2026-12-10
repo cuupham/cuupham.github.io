@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra khỏi khoảng tủ, Dư mới nhận thấy mình vẫn nắm quai túi tới đau tay. Anh đã nhìn gần hơn, không chạm bình, không vượt qua nỗi sợ bằng một cử chỉ đẹp. Trên trang sáng ấy có sáu vị trí với mặt nhìn được, có những ô trắng giữ nguyên. Đó là phần mới họ mang ra, cùng quyền sở hữu bộ gốm vẫn để lại trong kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đặt thẻ giấy ở mép kệ trước sáu món gốm; Dư quan sát, không chạm vào hiện vật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

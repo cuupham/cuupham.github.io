@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha nhìn phần chiều dài chưa đo. Anh tự tay ghi dừng trước rãnh, để người sau không tưởng máy đã tới được nơi biển chỉ. Lượt kiểm có tiền trả đã tìm ra giới hạn đầu tiên của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bút cạnh tay cha khi tổ kiểm tra dừng đầu dò trước đoạn ray chưa quan sát hết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
