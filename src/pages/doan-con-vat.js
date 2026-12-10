@@ -1,4 +1,4 @@
-import { initClueQuiz } from '../features/quiz/clue-quiz.js?v=b0816b6b02f6';
+import { initClueQuiz } from '../features/quiz/clue-quiz.js?v=6c677edef482';
 
 const animals = [
   { name: 'Voi', art: 'voi', clues: ['Có vòi dài.', 'Tai to như chiếc quạt.', 'Dùng vòi để hút nước rồi đưa lên miệng.'] },

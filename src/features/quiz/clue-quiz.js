@@ -23,6 +23,7 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
   const status = find('#game-status');
   const summary = find('#game-summary');
   const start = find('#start');
+  const toolbarReplay = find('[data-game-restart="start"]');
   const quiz = find('#quiz');
   const clueItems = [...game.querySelectorAll('#clues li')];
   const answerButtons = [...game.querySelectorAll('#answers button')];
@@ -272,8 +273,14 @@ export function initClueQuiz({ questions: questionPool, subject, emptyRecord = 0
   });
 
   game.addEventListener('keydown', event => {
-    if (stage !== 'answering' || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented
-        || event.target.matches('input, select, textarea, [contenteditable]')) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+    // A held native Enter must not follow game focus into a new question or replay.
+    if (event.key === 'Enter' && event.repeat
+        && (event.target === start || event.target === toolbarReplay || answerButtons.includes(event.target))) {
+      event.preventDefault();
+      return;
+    }
+    if (stage !== 'answering' || event.target.matches('input, select, textarea, [contenteditable]')) return;
     const index = answerButtons.findIndex(button => button.getAttribute('aria-keyshortcuts') === event.key);
     if (index < 0) return;
     event.preventDefault();
