@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối buổi, người ở quầy chuyển chiếc ghế về hàng. Một người đang đợi lấy giấy kéo nó ra cho người đi cùng ngồi. Lượt mới chưa đưa ai tới cửa. Nó cho một người ở nhà biết mình có thể thu xếp trong bao lâu, và cho người ở quầy một giờ phải có mặt để nghe họ quyết định."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối buổi, một người chờ lấy giấy kéo chiếc ghế vừa được đưa về hàng cho người đi cùng ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

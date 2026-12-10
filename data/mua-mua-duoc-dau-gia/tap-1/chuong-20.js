@@ -24,3 +24,18 @@ export const CHUONG = {
     "Nghi ghi cuộc hẹn, rồi ký bản đề nghị quan sát chung gửi Đông. Trên mây, lượt ưu tiên vẫn thuộc An Kha; dưới mây, phiếu chưa đạt nằm trước chữ ký của cô, và lượt sớm ngày mai có thể mất vì nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kéo phiếu kiểm chưa đạt về trước chỗ ký trong cuộc họp có An Kha tham dự từ trạm Đông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
