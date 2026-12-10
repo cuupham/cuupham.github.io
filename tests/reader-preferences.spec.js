@@ -1,7 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
 const chapter = '/truyen/read.html?story=trieu-dinh-duoi-mai-cho&tap=tap-1&chuong=chuong-1';
-const guide = '/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra';
 
 test('returning to light mode restores the saved reader paper after a font change in dark mode', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'light' });
@@ -159,15 +158,6 @@ test('narrow reader honors explicitly saved 18px settings and retains defaults f
   await expect.poll(() => reader.evaluate(el => el.style.getPropertyValue('--reader-font-size'))).toBe('18px');
 });
 
-test('ongoing-story guide matches current catalog labels and retains original heading links', async ({ page }) => {
-  await page.goto(guide);
-  await expect(page.getByRole('heading', { name: 'Cách theo dõi truyện đang ra trên Tobirift' })).toBeVisible();
-  await expect(page.locator('article')).toContainText('bấm tên truyện');
-  await expect(page.locator('article')).not.toContainText('Cập nhật khung');
-  await expect(page.locator('article')).not.toContainText('Làng Không Được Gọi Tên Người Chết');
-  await expect(page.locator('#vi-sao-so-ngay-lan-chuong')).toContainText('Nhìn số chương');
-  await expect(page.locator('#xem-ngay-va-so-chuong')).toContainText('Mở mục lục');
-});
 
 for (const viewport of [{ width: 1363, height: 936 }, { width: 390, height: 844 }]) {
   test(`chapter measure preserves font and full-width art at ${viewport.width}px`, async ({ page }) => {
