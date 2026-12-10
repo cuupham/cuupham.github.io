@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const articleURL = '/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra';
+const articleURL = '/bai-viet/bai-viet.html?bai=giay-di-mua';
 const bodyChunk = '**/data/articles/articles-dec-02.js';
 
 test('article clears the watchdog error when a slow body arrives', async ({ page }) => {
@@ -26,7 +26,7 @@ test('article clears the watchdog error when a slow body arrives', async ({ page
   } finally {
     releaseBody();
   }
-  await expect(page.getByRole('heading', { name: 'Cách theo dõi truyện đang ra trên Tobirift' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Giày đi mưa: chọn sao cho đỡ trơn, ít bị ướt?' })).toBeVisible();
   await expect(error).toBeHidden();
   await expect(page.locator('#article-loading')).toBeHidden();
 });
