@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước lúc xuống dốc, cô ghi đoạn dây đã để lại buộc cửa lồng, không còn trong túi. Người vợ nhắc sẽ trả nếu tháo được mà còn dùng. Vân không ghi lời ấy thành dây đã về; cô chỉ mang kìm mẻ và túi thư đi tiếp, bớt một vật nhỏ đã có người cần thật, cùng một tiếng bát vỡ không thể xóa bằng ý định tốt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ ôm giữ con gà, còn chồng buộc đoạn dây ngắn vào cửa lồng tre dưới mái hiên trường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều ấy, Nghi thu nhỏ vùng được dùng mà không thu nhỏ vùng còn nghi ngờ. Ở mép giấy, nét đứt đi lên khỏi mái kho. Cô đính yêu cầu khảo sát vào đó, để đường nước chưa biết không biến mất chỉ vì đã hết trang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đứng trên nền khô ngoài ngưỡng cửa, nhìn vệt bùn trên mặt trong bức tường kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh đồng ý rồi đi bộ ra bến. Buổi sáng bớt một cách dùng tên người thợ để nối hình ghép với sáu vật. Nó không bớt những câu hỏi về nguồn hình, cũng chưa đưa vật về đâu cả. Trong túi anh là điều đã làm và điều đã từ chối, đủ cho cuộc hẹn ở quầy mà không cần một danh xưng lớn hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lau nước trên giá cạnh mảnh đất thử chưa nung, không nhấc mảnh đất khỏi chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

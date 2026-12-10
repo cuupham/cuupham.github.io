@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh cúi giúp ông lấy miếng gỗ nằm sát sợi dây. Lúc bàn đứng vững, họ đặt tay lên hai mép thử sức. Một chồng bìa ngày sau có thể nằm mở ở đây đủ lâu cho hai người cùng đọc. Tâm mang về một chỗ sẽ mở, và phải trở lại mới biết nó chứa gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm và người giữ kho đặt tay ở hai mép bàn để thử độ vững sau khi chèn chân bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
