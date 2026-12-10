@@ -167,7 +167,7 @@ for (const [width,height] of [[320,700],[640,360],[1560,918]]) {
       await expect(page.locator('#score')).toHaveText(score);
       await expect(page.locator('#round')).toHaveText('10/10');
       await expect(page.locator('#best')).toHaveText(score);
-      await expect(page.locator('#game-summary')).toHaveText(`Tổng điểm ${score} · Đoán đúng ${Number(score)/10}/10 vòng.`);
+      await expect(page.locator('#game-summary')).toHaveText(`Đoán đúng ${Number(score)/10}/10 vòng.`);
       expect(await page.evaluate(key => localStorage.getItem(key),bestKey)).toBe(score);
       const finished = await park(page);
       // Native scroll anchoring may adjust document y at result since the game

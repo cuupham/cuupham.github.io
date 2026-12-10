@@ -165,7 +165,7 @@ for (const [width,height] of [[320,700],[640,360],[1560,918]]) {
         expect(final.phase).toBe('finished');
         expect(final.score).toBe('100');
         expect(final.stored).toBe('100');
-        expect(final.verdict).toBe('Tổng điểm 100 · Đoán đúng 10/10 vòng.');
+        expect(final.verdict).toBe('Đoán đúng 10/10 vòng.');
         await expect(page.locator('#start')).toBeFocused();
         await tap(page,'#start',false);
         const replay = await state(page);
