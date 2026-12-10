@@ -215,3 +215,129 @@
   .game-2048 .hud output { font-size: 1.5rem; }
   .game-2048 .game-guide { padding: var(--space-2); }
 }
+
+
+/* The short landscape deck keeps its square and both rails in the first view.
+   Preserve the existing portrait and roomy desktop layouts. */
+@media (orientation: landscape) and (35rem <= width < 56rem),
+       (orientation: landscape) and (min-width: 56rem) and (max-height: 34rem) {
+  .game-page:has(> .game-2048) {
+    --gutter: .5rem;
+    padding-block-start: .375rem;
+  }
+  .game-2048 {
+    --stage-2048-gap: clamp(.25rem, 1vw, .75rem);
+    --board-2048-max: clamp(13rem, calc(100svh - 5rem), 36rem);
+    --rail-2048-size: clamp(8rem, 21vw, 16rem);
+    --rail-2048-min: 7rem;
+    --game-inline-limit: calc(var(--board-2048-max) + 2 * (var(--rail-2048-size) + var(--stage-2048-gap)));
+    --game-cta-height: var(--touch);
+    --game-cta-width: min(100%, 8rem);
+  }
+  .game-2048-stage {
+    grid-template:
+      "identity board moves" auto
+      "scores   board tools" auto
+      "status   board guide" 1fr
+      / minmax(0, 1fr)
+        minmax(0, min(var(--board-2048-max), calc(100% - 2 * (var(--rail-2048-min) + var(--stage-2048-gap)))))
+        minmax(0, 1fr);
+    gap: var(--stage-2048-gap);
+  }
+  .game-2048-stage > * { min-inline-size: 0; }
+  .game-2048 .game-breadcrumb,
+  .game-2048 .game-meta [data-game-played] { display: none; }
+  .game-2048-head { display: grid; gap: .25rem; }
+  .game-2048-head h1 { font-size: 1.375rem; }
+  .game-2048 .game-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .game-2048 .game-meta :is(.game-category-link, .game-guide-link) {
+    justify-content: center;
+    justify-self: stretch;
+    margin: 0;
+    padding: .25rem;
+    font-size: .8125rem;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    white-space: normal;
+  }
+  .game-2048 .hud { gap: .25rem; padding: .25rem; }
+  .game-2048 .hud .stat-chip { padding: .25rem; text-align: center; }
+  .game-2048 .hud .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+  .game-2048 .hud output { font-size: 1rem; overflow-wrap: anywhere; }
+
+  .game-2048 .controls-2048 {
+    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+    gap: var(--stage-2048-gap);
+  }
+  .game-2048 .game-toolbar {
+    display: grid;
+    grid-template-columns: minmax(var(--touch), 1fr) var(--touch);
+    gap: var(--stage-2048-gap);
+  }
+  .game-2048 .game-toolbar-library {
+    grid-column: 1 / -1;
+    margin: 0;
+    text-align: center;
+    white-space: normal;
+  }
+  .game-2048 .game-toolbar > :is(button, a) { padding-inline: .25rem; }
+  /* The result already has these actions. Keep fullscreen's grid slot intact. */
+  .game-2048:has(.game-overlay[data-game-end]:not([hidden])) .game-toolbar :is(#restart, .game-toolbar-library) {
+    visibility: hidden;
+  }
+  .game-2048 .game-guide { padding: .375rem .5rem; }
+  .game-2048 :is(.game-guide .game-hint, #game-status) { font-size: .8125rem; line-height: 1.35; }
+
+  .game-2048 .game-overlay {
+    grid-template-columns: minmax(0, min(100%, 23rem));
+    padding: .25rem;
+  }
+  .game-2048 .game-overlay .overlay-panel,
+  .game-2048 .game-overlay[data-game-end] .overlay-panel {
+    min-inline-size: 0;
+    padding: .375rem;
+    gap: .3125rem;
+  }
+  .game-2048 .game-overlay [role="status"] { font-size: 1rem; line-height: 1.25; }
+  .game-2048 .game-overlay .overlay-sub { font-size: .8125rem; line-height: 1.25; }
+  .game-2048 .game-overlay[data-game-end] .overlay-panel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-2048 .game-overlay[data-game-end] .overlay-panel > :not(button),
+  .game-2048 .game-overlay[data-game-end] .overlay-panel:has(#overlay-secondary[hidden]) #overlay-action {
+    grid-column: 1 / -1;
+  }
+  .game-2048 .game-overlay[data-game-end] .overlay-panel > button {
+    min-inline-size: 0;
+    min-block-size: var(--touch);
+    inline-size: 100%;
+    padding: .25rem;
+    font-size: .875rem;
+  }
+  .game-2048 .game-overlay[data-game-end] .overlay-panel:has(#overlay-secondary[hidden]) #overlay-action {
+    inline-size: min(100%, 8rem);
+  }
+  .game-2048 .game-overlay[data-game-end] .game-end-record { display: none; }
+  .game-2048 .game-end-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: .25rem;
+  }
+  .game-2048 .game-end-links > a {
+    min-inline-size: 0;
+    padding: .25rem;
+    font-size: .8125rem;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+  }
+
+  /* Do not leave a stale platform tap tint over a newly revealed board/result. */
+  .game-2048 :is(.controls-2048 button, #overlay-action, #overlay-secondary, #restart) {
+    -webkit-tap-highlight-color: transparent;
+  }
+  .game-2048 .controls-2048 button:active:not(:disabled) { background: var(--accent-soft); }
+}
