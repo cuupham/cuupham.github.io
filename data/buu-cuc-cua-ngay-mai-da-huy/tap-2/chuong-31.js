@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông nhìn lên móc bên cửa, rồi đứng dậy lấy chiếc túi vải vẫn dùng đi chợ. Lần này, trước khi chạm vào xe, ông trải túi ấy lên mặt bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nuôi gà trải túi vải lên bàn bếp, còn Phạm Vân đứng bên chiếc rổ không đựng được gạo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

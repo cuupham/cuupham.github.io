@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cậu đặt xấp giấy xuống. Miên nhìn khoảng cách từ cửa tới chiếc ghế: ngắn đến mức cô vẫn tưởng ai cũng bước qua được. Hôm nay một người phải đổi cả buổi làm chỉ để giữ quyền leo vài bậc thang; cô ghi giờ gọi sáng mai trước khi đóng quầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh đặt chìa khóa lên mẫu còn trống trước mặt Miên ở bàn tiếp dân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

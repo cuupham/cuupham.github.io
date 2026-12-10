@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khuê lấy mảnh tre cậu vẫn để đánh dấu dây đay, ghi giờ phải gặp người gánh. Cậu để trống ngày chở. Từ lúc vào phiên đến giờ, đó là chỗ đầu tiên trên mảnh tre cậu biết chắc có thể điền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rau chỉ vào quai mới bện trên chiếc rổ rỗng để Đỗ Khuê xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

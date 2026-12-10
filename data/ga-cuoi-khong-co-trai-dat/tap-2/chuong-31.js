@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh về rửa nốt dãy ghế trước khi hết giờ nhận công. Nước trong xô đục dần; tờ cấp điện nằm khô trên bậu cao. Khi người ga ký đủ ca, Kha có một khoản công thực nhận và một lượt đo hữu hạn. Cổng vẫn chưa được cấp điện, nhưng bữa tối của tám trăm người không còn nằm trên tờ giấy anh suýt đổi đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha lau nốt dãy ghế ở khu chờ, tờ cấp điện được giữ khô trên bậu cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

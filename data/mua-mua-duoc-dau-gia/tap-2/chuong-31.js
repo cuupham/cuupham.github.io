@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trên giá ngoài phòng, người nhận khoán đã mang cuốc về. Nghi để nguyên chỗ trống của nó, chờ một phương án có đủ người thực sự nhận việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận khoán cầm phiếu công khảo sát, bên chiếc cuốc vẫn khô sau ca.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
