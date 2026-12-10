@@ -6,7 +6,11 @@ import { pathToFileURL } from 'node:url';
 import { GAMES } from '../data/games.js';
 import { gameCategoryUrl } from '../src/features/catalog/category-url.js';
 
-const SLUGS = ['doan-mon-an', 'doan-quoc-gia', 'doan-con-vat'];
+const PAGES = [
+  { id: 'doan-mon-an' },
+  { id: 'doan-quoc-gia', localStyle: 'doan-quoc-gia.css' },
+  { id: 'doan-con-vat' },
+];
 const STYLES = ['clue-quiz.css'];
 
 function escapeHtml(value) {
@@ -23,7 +27,7 @@ export function syncClueQuizPages(root, { check = false } = {}) {
   const versions = new Map(STYLES.map(name => [
     name, revision(readFileSync(join(root, 'assets/styles', name))),
   ]));
-  for (const id of SLUGS) {
+  for (const { id, localStyle } of PAGES) {
     const game = GAMES.find(item => item.id === id);
     assert.ok(game, `Missing quiz ${id} in data/games.js`);
     const category = escapeHtml(game.category);
@@ -46,7 +50,10 @@ export function syncClueQuizPages(root, { check = false } = {}) {
       html = html.replace(pattern, replacement);
     };
 
-    for (const [name, revision] of versions) {
+    const pageVersions = localStyle
+      ? [...versions, [localStyle, revision(readFileSync(join(root, 'assets/styles', localStyle)))]]
+      : versions;
+    for (const [name, revision] of pageVersions) {
       const href = `/assets/styles/${name}`;
       const pattern = new RegExp(`href="${href.replace('.', '\\.')}(?:\\?v=[a-f0-9]+)?"`);
       replaceRequired(pattern, `href="${href}?v=${revision}"`);
