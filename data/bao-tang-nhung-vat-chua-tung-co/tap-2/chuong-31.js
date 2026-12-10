@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư đặt tờ câu hỏi dưới chiếc chặn, chừa giờ sáng mai cho cuộc gặp có thể không xảy ra. Phần đã rõ hôm nay nằm ở câu Hạnh vừa sửa: chị thấy trao chìa, chưa thấy mở ổ. Anh viết nguồn ấy vào lề, rồi phụ thầy dọn bàn cho đơn đang làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mở tay cho Hạnh xem mẩu giấy vừa xé khi chị nhận lại túi ở cổng chủ hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
