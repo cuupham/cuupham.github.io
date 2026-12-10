@@ -165,3 +165,16 @@ test('Automatic app update guidance distinguishes app stores from operating syst
   await expect(body.getByRole('link', { name: 'Google Play', exact: true })).toHaveAttribute('href', 'https://support.google.com/googleplay/answer/113412');
   await expect(body).toContainText('không điều khiển cập nhật iOS hay Android');
 });
+
+test('The phone backup guide links to device restore limitations and a separate photo sync guide', async ({ page }) => {
+  await page.goto('/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai');
+  await expect(page.getByRole('heading', { level: 1, name: 'Sao lưu điện thoại: kiểm tra khôi phục trước khi đổi máy' })).toBeVisible();
+  const body = page.locator('.article-body');
+  await expect(body.locator('a[href="https://support.apple.com/en-us/108770"]')).toBeVisible();
+  await expect(body.locator('a[href="https://support.google.com/android/answer/2819582?hl=en"]')).toBeVisible();
+  const sync = body.getByRole('link', { name: 'dọn dung lượng mà không xóa ảnh đã đồng bộ' });
+  await expect(sync).toHaveAttribute('href', '/bai-viet/bai-viet.html?bai=dong-bo-anh-dien-thoai');
+  await sync.click();
+  await expect(page).toHaveURL(/bai=dong-bo-anh-dien-thoai$/);
+  await expect(page.locator('.article-body')).toBeVisible();
+});
