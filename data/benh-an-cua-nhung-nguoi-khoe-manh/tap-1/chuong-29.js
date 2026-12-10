@@ -29,3 +29,18 @@ export const CHUONG = {
     "Hảo đặt bản trả lời vào ngăn ngoài để ca sau tìm được, nhắc Tâm đọc giờ nhận máy với người ở bàn trước khi về. Anh xuống quầy. Chiếc ghế dành cho người vừa khám đã có người khác ngồi. Người giữ máy đọc lại ngày hẹn và phần phải gọi nếu giờ đó đổi. Anh nghe tới cuối, rồi mang tờ dành cho người tra giấy trở lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đặt tờ giấy xuống bàn tiếp nhận và lắng nghe người vừa khám kể chuyện từng phải quay đầu ở chỗ đón.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

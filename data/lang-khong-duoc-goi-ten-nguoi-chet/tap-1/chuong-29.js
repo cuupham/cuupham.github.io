@@ -27,3 +27,18 @@ export const CHUONG = {
     "Mực khô chậm vì hơi mưa. Họ chờ bên hiên, nói chuyện chỗ kê tủ thay vì đọc tên thử. Đến khi mỗi người cầm phần mình, Đào chạm lên chữ ngày hẹn đã qua; lần đầu một buổi đối có người đến trả lời cả điều chưa tìm được, không để nhà chị chờ vì mình chưa có tin hay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bên hiên từ đường, Đào chạm tay vào dòng ngày hẹn trên tờ giấy sau buổi đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

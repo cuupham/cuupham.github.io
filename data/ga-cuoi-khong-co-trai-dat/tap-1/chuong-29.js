@@ -28,3 +28,18 @@ export const CHUONG = {
     "Hai tên họ nằm ở hai dòng ca khác nhau trên bảng. Kha nhìn chúng trong lúc con đọc. Anh vẫn thấy lo mỗi khi giờ của cô nằm ngoài giờ mình, nhưng hôm nay đã không sửa hai dòng thành một, và hai người vẫn ngồi cùng bàn khi hết việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An giữ riêng tấm lót mất nhãn và hỏi người nhận về chỗ vá trước khi trao; Kha đứng phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
