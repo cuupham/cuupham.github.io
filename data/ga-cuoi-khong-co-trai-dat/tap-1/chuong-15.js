@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha trở về, nghe các cửa khoang lần lượt khép. Bên bàn học, An đang gấp bản ảnh cũ cho khỏi đè lên cốc rau. Anh giúp cô dọn một chỗ phẳng cho ảnh mới. Giữa hai tờ giấy, vật cản đã thực sự biến mất; trưa nay anh không cần kể nó thành một chuyến vượt cổng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và Tín đối chiếu hai dải ray trên màn hình với bản vẽ ga.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

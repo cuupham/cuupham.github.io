@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dì Bến luồn chỉ qua kim, đưa cho thằng bé nhìn. Ngoài sân không có người chờ bà mở tủ hay châm đèn. Thêu xếp bản lời dặn riêng với bản ngày giỗ, để lại một bản cho Đào. Cô đi khi việc hỏi đã dừng, không phải khi mọi điều được tha. Trên đầu gối dì, đường chỉ bị rút đang được tháo từng mũi để may lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Bến đưa Vũ Thêu chiếc túi nhỏ để đựng tiền đi đường, không bỏ thêm tiền vào túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

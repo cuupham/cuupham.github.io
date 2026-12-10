@@ -32,3 +32,18 @@ export const CHUONG = {
     "Bà gật đầu, giữ mép chăn trên đùi. Vân nghe một lời hứa nhỏ vừa trở nên cụ thể đến mức phải giữ bằng hành động. Cô trở lại thu hộp cơm cho cha, xin người nhận gian nghỉ chỗ rửa rồi đặt hộp sạch về cạnh ghế ông. Trước lúc đi, cô ngồi thêm một chút. Cha không nhớ hết điều vừa kể, nhưng bữa trưa này không cần ông nhớ thay cô mới thực sự xảy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân đặt bát cơm trước mặt cha; chiếc hộp cơm cũ đã nằm sang bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

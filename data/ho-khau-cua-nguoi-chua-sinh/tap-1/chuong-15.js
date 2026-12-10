@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên nhìn tấm ảnh rồi tắt màn hình, cất vào phụ lục có sự cho phép. Một căn nhà chưa được giải hết nghĩa vụ đã được nhìn thấy có người sống. Cái được trả lại hôm nay chỉ bằng một vòng quay của chiếc ghế, nhưng đủ để ngày mai không phải bỏ một người đói bên trong chữ kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch015.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát đo khoảng quay đầu ở cửa bếp, bên cạnh bánh xe và các dấu trên nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch015-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

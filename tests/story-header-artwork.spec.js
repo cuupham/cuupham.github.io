@@ -148,6 +148,14 @@ const illustrated = [
   ['lang-khong-duoc-goi-ten-nguoi-chet', 14],
   ['mua-mua-duoc-dau-gia', 14],
   ['trieu-dinh-duoi-mai-cho', 14],
+  ['bao-tang-nhung-vat-chua-tung-co', 15],
+  ['benh-an-cua-nhung-nguoi-khoe-manh', 15],
+  ['ho-khau-cua-nguoi-chua-sinh', 15],
+  ['ga-cuoi-khong-co-trai-dat', 15],
+  ['buu-cuc-cua-ngay-mai-da-huy', 15],
+  ['lang-khong-duoc-goi-ten-nguoi-chet', 15],
+  ['mua-mua-duoc-dau-gia', 15],
+  ['trieu-dinh-duoi-mai-cho', 15],
 ];
 for (const [id, chapter] of illustrated) {
   test(`chapter ${chapter} art for ${id} follows the verified scene and loads the mobile image`, async ({ page }) => {
