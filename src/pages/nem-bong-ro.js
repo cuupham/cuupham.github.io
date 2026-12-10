@@ -525,6 +525,9 @@ if (guide && guideTrigger && typeof helpDialog?.showModal === 'function') {
   helpDialog.addEventListener('touchmove', containBackdrop, { passive: false });
   function openGuide() {
     if (helpDialog.open) return;
+    // Let the native dialog restore its opener synchronously on close.
+    // An async close handler must not steal a newer focus on the court.
+    guideTrigger.focus({ preventScroll: true });
     helpDialog.showModal();
     document.addEventListener('wheel', containBackdrop, { capture: true, passive: false });
     helpDialog.scrollTop = 0;
@@ -535,8 +538,7 @@ if (guide && guideTrigger && typeof helpDialog?.showModal === 'function') {
     openGuide();
   });
   helpDialog.addEventListener('close', () => {
-    document.removeEventListener('wheel', containBackdrop, true);
-    guideTrigger.focus({ preventScroll: true });
+    if (!helpDialog.open) document.removeEventListener('wheel', containBackdrop, true);
   });
   if (location.hash === '#game-guide') openGuide();
 }
