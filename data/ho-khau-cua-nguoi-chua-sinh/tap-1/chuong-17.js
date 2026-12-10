@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người ấy bảo mình chỉ nghe lại, rồi nhận lời sẽ sửa khi có ai hỏi. Miên không biết câu nói đi được tới đâu. Nhưng lần đầu cô không chạy theo nó bằng một câu chắc chắn hơn; cô cầm tờ hẹn, chấp nhận để khoảng chưa biết nằm nguyên ở giữa hai người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định dừng cạnh dãy tủ đã đổi chỗ; Miên đưa bảng vị trí sau khi anh hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
