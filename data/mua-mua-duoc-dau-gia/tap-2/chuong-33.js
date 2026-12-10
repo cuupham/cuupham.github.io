@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra về, cô thấy sợi dây đã được cuộn lại bên bộ đo. Nó vẫn giúp chỉ đúng hướng rãnh; hôm nay, lần đầu cô không bực vì nó không cho mình một con đường đi tắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên kéo dây khỏi mép bùn khi cọc phía bên kia nghiêng; Hà Nghi đứng trên lối cao quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
