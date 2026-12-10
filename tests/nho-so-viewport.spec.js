@@ -151,6 +151,8 @@ for (const [w, h, scheme] of sizes) {
       await expect(page.locator('#progress')).toHaveText('Đã nhập 2 / 3 chữ số');
       await page.keyboard.up('0');
       await tabTo(page, '[data-digit="0"]');
+      // Let Chromium release the preceding tap's :active state before native Space activation.
+      await expect(page.locator('[data-digit="0"]:active')).toHaveCount(0);
       await page.keyboard.down('Space');
       await page.keyboard.down('Space');
       await expect(page.locator('#progress')).toHaveText('Đã nhập 2 / 3 chữ số');
