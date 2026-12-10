@@ -1,4 +1,4 @@
-import { initClueQuiz } from '../features/quiz/clue-quiz.js?v=b0816b6b02f6';
+import { initClueQuiz } from '../features/quiz/clue-quiz.js?v=6c677edef482';
 
 const dishes = [
   { name: 'Phở bò', art: 'pho-bo', clues: ['Bánh phở sợi dẹt.', 'Nước dùng thơm mùi quế và hoa hồi.', 'Ăn cùng thịt bò tái hoặc chín.'] },
