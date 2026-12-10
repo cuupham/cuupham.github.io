@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lượt thứ hai đã có người tới và ngồi xuống. Cùng lúc, người giữ ghế và người giữ cổng hết phần mình nhận. Vân ghi cả hai dòng, uống nốt phần nước trong chai rồi ngồi cạnh cha. Tuyến ngắn vừa thành công thêm một lần, nhưng muốn đi tiếp phải kiếm người thực sự nhận việc, không thể lấy sự thành công này thay cho đôi tay đang nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân đỡ khuỷu tay người phụ nữ trong khi người phụ trách kéo ghế có tựa tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

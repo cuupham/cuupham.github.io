@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tấn cười ngắn, rồi đưa anh cái nắp vừa khớp. Họ đã mất một khoản thu dự kiến, giữ được sáu vị trí không bị đổi tên, có câu trả lời đầu tiên từ điểm nhận. Tối ngày thứ năm, Dư đóng sổ sau khi ghi việc ngày mai có thể làm ở xưởng. Không phải mọi giờ còn lại trước phiên bán đều được tiêu trước vào một chuyến đi chưa được hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch020.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thầy Tấn đưa Dư chiếc nắp hũ vừa khớp bên cuốn sổ ở xưởng gốm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch020-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
