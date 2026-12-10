@@ -386,3 +386,67 @@ test.describe('Dò mìn fair Easy victory and real fullscreen', () => {
     await noPageScroll(page, 568);
   });
 });
+
+for (const [width, height, compact] of [
+  [320, 700, true], [390, 844, true], [568, 320, true], [640, 360, true],
+  [896, 546, true], [1067, 815, false],
+]) {
+  test.describe('Dò mìn in-place help at ' + width + '×' + height, () => {
+    const touch = width < 700;
+    test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch, reducedMotion: 'reduce' });
+
+    test('opens help without scrolling and resumes the same board', async ({ page }) => {
+      await open(page);
+      const guide = page.locator('#game-guide');
+      const link = page.locator('.mine-identity .game-guide-link');
+      await expect(link).toHaveAttribute('href', '#game-guide');
+      await expect(page.locator('#board')).toHaveAttribute('aria-describedby', 'game-hint');
+      const frame = await page.locator('.mine-play-area').boundingBox();
+
+      await tap(page, '.mine-identity .game-guide-link', touch);
+      if (compact) {
+        const dialog = page.getByRole('dialog', { name: 'Cách chơi', exact: true });
+        const close = dialog.getByRole('button', { name: 'Đóng', exact: true });
+        await expect(dialog).toBeVisible();
+        await expect(close).toBeFocused();
+        // Native dialogs are in the top layer, in front of the sticky header.
+        const inViewport = await dialog.evaluate(el => {
+          const r = el.getBoundingClientRect();
+          return r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight;
+        });
+        expect(inViewport).toBe(true);
+        await pointAt(page, '.mine-guide-dialog button');
+        await targets(page, '.mine-guide-dialog button');
+        await expect(dialog.locator('#game-hint')).toContainText('Lần mở đầu luôn an toàn');
+        await noPageScroll(page, width);
+        if (touch) await tap(page, '.mine-guide-dialog button', true);
+        else await page.keyboard.press('Escape');
+        await expect(dialog).toBeHidden();
+        await expect(link).toBeFocused();
+      } else {
+        await expect(guide).toBeFocused();
+        await fits(page, ['#game-guide']);
+        await expect(page.locator('.mine-guide-dialog')).toBeHidden();
+      }
+      await expect(page.locator('#game-hint')).toHaveCount(1);
+      expect(await page.locator('.mine-play-area').boundingBox()).toEqual(frame);
+      await noPageScroll(page, width);
+      await tap(page, '#start', touch);
+      await tap(page, cell(0), touch);
+      await expect(page.locator(cell(0))).toHaveAttribute('data-state', 'open');
+      await page.clock.runFor(1250);
+      await expect(page.locator('#timer')).toHaveText('1 giây');
+      expect(await page.locator('.mine-play-area').boundingBox()).toEqual(frame);
+      await noPageScroll(page, width);
+    });
+  });
+}
+
+test('Dò mìn compact help preserves direct links to the inline guide', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(path + '#game-guide');
+  await expect(page.locator('#game-guide')).toBeVisible();
+  await expect(page.locator('#game-hint')).toHaveCount(1);
+  await expect(page.locator('.mine-guide-dialog')).toBeHidden();
+  await expect(page).toHaveURL(/#game-guide$/);
+});
