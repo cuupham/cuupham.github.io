@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm ấy ánh đèn trên bàn không hạ đi. Kha đọc được vết dầu ở ngón tay con lúc cô ký bàn giao ca, và bỗng hiểu rõ giá trị của phần sáng không ai bán cho anh. Họ chưa mua được đường qua cổng, nhưng đã giữ đúng phần điện phải để lại cho người còn ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới ánh đèn vẫn sáng ở khu chờ, Kha nhìn An ký bàn giao ca với vết dầu còn trên ngón tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
