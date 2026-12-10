@@ -7,7 +7,7 @@ import { GAMES } from '../data/games.js';
 import { gameCategoryUrl } from '../src/features/catalog/category-url.js';
 
 const SLUGS = ['doan-mon-an', 'doan-quoc-gia', 'doan-con-vat'];
-const STYLES = ['games.css', 'clue-quiz.css'];
+const STYLES = ['clue-quiz.css'];
 
 function escapeHtml(value) {
   return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')

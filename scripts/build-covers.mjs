@@ -25,6 +25,7 @@
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { GAMES } from '../data/games.js';
+import { planGameSharedStyles } from './build-game-shared-styles.mjs';
 
 const coversPath = new URL('../assets/styles/covers.css', import.meta.url);
 const stylesDir = new URL('../assets/styles/', import.meta.url);
@@ -196,6 +197,8 @@ if (process.argv.includes('--check')) {
     throw new Error('Stale covers.css: npm run build:covers');
   }
 } else {
+  const sharedLinks = planGameSharedStyles(new URL('..', import.meta.url), { coversCss: generated });
   writeFileSync(coversPath, generated);
+  sharedLinks.write();
 }
 console.log(`Covers: ${extracted.reduce((sum, section) => sum + section.rules.length, 0)} rules from ${extracted.length} games, ${preserved.length} preserved`);

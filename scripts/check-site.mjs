@@ -1,4 +1,5 @@
 import { syncClueQuizPages } from './build-clue-quiz-pages.mjs';
+import { syncGameSharedStyles } from './build-game-shared-styles.mjs';
 import { validateStoryTechniques } from '../tools/proper-names/validate-techniques.mjs';
 import '../tools/proper-names/techniques-regression.mjs';
 import assert from 'node:assert/strict';
@@ -466,6 +467,7 @@ async function main() {
   });
 
   await check('Quiz category anchors and CSS revisions', () => syncClueQuizPages(root, { check: true }));
+  await check('Game shared stylesheet revisions', () => syncGameSharedStyles(root, { check: true }));
   console.log('Site checks passed.');
 }
 
