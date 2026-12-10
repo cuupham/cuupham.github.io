@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chuyến mới có một người giữ ghế bằng đúng sức anh vừa nhận, không có chiếc xe chạy thay chân. Vân bước lên kiểm chỗ ghế trước, nghe Tần hỏi người cần nghỉ có muốn ngồi thử ở sân đã không. Lời hẹn trưa đã được sửa bằng một sự thật khó chịu; việc anh giúp tiếp bắt đầu từ chỗ ấy, không xóa nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân xoay tay lái chiếc xe hỏng sát tường, trong khi Lê Tần giữ khung xe khỏi đổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

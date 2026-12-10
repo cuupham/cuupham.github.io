@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh đưa bà chiếc bát chưa thêm muối. Trên bảng, dòng ứng bữa sáng đã có dấu tất toán, dòng lưu bến kết thúc vào tối mai. An lấy một mảnh giấy nhỏ che góc bản vẽ khỏi giọt nước, rồi ngồi xuống ăn phần vẫn còn ấm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đặt bản hợp đồng lưu bến vào túi treo ở toa đầu để ca trực sau cùng xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
