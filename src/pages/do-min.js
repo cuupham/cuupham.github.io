@@ -384,6 +384,8 @@ board.addEventListener('contextmenu', event => {
 });
 
 board.addEventListener('keydown', event => {
+  // Leave browser and system shortcuts (such as Ctrl+F) alone.
+  if (event.ctrlKey || event.metaKey || event.altKey) return;
   const cell = getCell(event);
   if (!cell) return;
 
