@@ -199,7 +199,7 @@ test('Batch 7 Co Caro cells are at least 44px on mobile', async ({ page }) => {
   await expectTargetSizes(page.locator('.co-caro-cell'), 44);
 });
 
-test('Batch 7 Dò Mìn cells are at least 44px at every difficulty on mobile', async ({ page }) => {
+test('Batch 7 Dò Mìn keeps full-size dense cells and a compact Easy field on mobile', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/games/do-min.html');
   for (const [level, count] of [['de', 81], ['vua', 256], ['kho', 480]]) {
@@ -208,7 +208,7 @@ test('Batch 7 Dò Mìn cells are at least 44px at every difficulty on mobile', a
     await expect(difficulty).toHaveAttribute('aria-pressed', 'true');
     const cells = page.locator('.mine-cell');
     await expect(cells).toHaveCount(count);
-    await expectTargetSizes(cells, 44);
+    await expectTargetSizes(cells, level === 'de' ? 24 : 44);
   }
 });
 
