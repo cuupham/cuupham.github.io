@@ -292,7 +292,7 @@ export const ARTICLE_META = [
   },
   {
     "id": "doi-mat-khau-dinh-ky",
-    "title": "Đổi mật khẩu định kỳ: đổi khi nào, nhớ thế nào?",
+    "title": "Khi nào cần đổi mật khẩu?",
     "date": "2026-12-02",
     "category": "Công nghệ",
     "excerpt": "Đổi ngay mật khẩu bị lộ và thay những mật khẩu dùng trùng. Dùng trình quản lý, cụm từ dài và xác thực hai yếu tố để giảm việc phải nhớ.",
