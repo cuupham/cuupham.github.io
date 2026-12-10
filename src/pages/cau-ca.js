@@ -1,5 +1,6 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
+import '../features/shared/game-common.js';
 
 initThemeToggle();
 initReveal();
@@ -174,3 +175,5 @@ document.addEventListener('keydown', event => {
 });
 
 bestOutput.value = best ?? 'Chưa có';
+status.textContent = 'Sẵn sàng câu cá?';
+startButton.disabled = false;
