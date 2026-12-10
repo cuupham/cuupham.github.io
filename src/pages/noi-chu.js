@@ -21,7 +21,7 @@ const WORDS = [
   'lá', 'lúa', 'lạnh', 'lợn',
   'mèo', 'mưa', 'mây', 'mũ', 'mắm', 'màu', 'mực', 'mặt trời',
   'nắng', 'núi', 'ngựa', 'nhà', 'nho', 'nước', 'nồi', 'nằm',
-  'ong', 'ổi', 'ốc', 'ô tô',
+  'ong', 'ổi', 'ốc', 'ô tô', 'ô mai', 'ốc sên', 'ong mật', 'ống hút',
   'phở', 'phim', 'pin', 'phấn',
   'quạt', 'quả', 'quần',
   'rau', 'rồng', 'rừng',
@@ -250,7 +250,15 @@ form.addEventListener('submit', event => {
   if (key[0] !== nextLetter) {
     endTurn(null, `Từ phải bắt đầu bằng chữ ${nextLetter.toUpperCase()}. Bạn mất lượt này.`);
   } else if (!word || (entry !== word && entry !== key)) {
-    endTurn(null, 'Từ này không có trong kho từ. Bạn mất lượt này.');
+    feedback.textContent = `Chưa có từ này trong kho. Thử từ khác bắt đầu bằng ${nextLetter.toUpperCase()}.`;
+    input.focus();
+    const { top, bottom } = feedback.getBoundingClientRect();
+    const visibleTop = window.visualViewport?.offsetTop ?? 0;
+    const visibleBottom = visibleTop + (window.visualViewport?.height ?? window.innerHeight);
+    if (top < visibleTop || bottom > visibleBottom) {
+      feedback.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+    }
+    return;
   } else if (used.has(word)) {
     endTurn(null, 'Từ này đã được dùng. Bạn mất lượt này.');
   } else {
