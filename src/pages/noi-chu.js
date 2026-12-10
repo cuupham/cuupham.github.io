@@ -146,6 +146,8 @@ function beginTurn(word) {
 }
 
 function finish(message) {
+  const focus = document.activeElement;
+  const ownedFocus = round.contains(focus) || focus === hintButton;
   clearInterval(timer);
   best = Math.max(best ?? -Infinity, loadBest() ?? -Infinity, score);
   try {
@@ -154,12 +156,22 @@ function finish(message) {
   board.dataset.phase = 'ended';
   updateHud();
   status.textContent = 'Kết thúc ván!';
-  summary.textContent = `${message} Tổng điểm ${score}. Chuỗi dài nhất ${longest} từ. Kỷ lục ${best} điểm.`;
+  summary.textContent = message;
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus();
   round.hidden = true;
+  if (!ownedFocus) return;
+
+  restartButton.focus({ preventScroll: true });
+  const viewport = window.visualViewport;
+  const top = viewport?.offsetTop ?? 0;
+  const bottom = top + (viewport?.height ?? window.innerHeight);
+  const header = document.fullscreenElement ? 0 : (document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0);
+  const rect = restartButton.getBoundingClientRect();
+  if (rect.top < Math.max(top, header) || rect.bottom > bottom) {
+    restartButton.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
+  }
 }
 
 function endTurn(word, message) {

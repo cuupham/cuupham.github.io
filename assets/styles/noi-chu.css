@@ -1,59 +1,185 @@
-.noi-chu-game { width: min(100%, 40rem); }
-
-.noi-chu-board {
-  min-height: 19rem;
-  border: 1px solid var(--line);
-  background: var(--surface);
+.noi-chu-game[data-game-id] {
+  --game-inline-limit: 70rem;
+  --noi-gap: clamp(.375rem, 1vw, .75rem);
+  --noi-stage: 16rem;
+  --noi-space: clamp(.625rem, 1.8vw, 1.25rem);
 }
 
-.noi-chu-board .game-overlay { position: relative; }
+/* Keep the active page's header usable when browser text alone doubles. */
+.noi-chu-header {
+  --touch: max(44px, min(2.75rem, 15vw));
+  gap: min(var(--space-2), 2vw);
+}
 
-.noi-chu-round {
+.noi-chu-deck {
+  display: grid;
+  grid-template: "stats" auto "board" auto "actions" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--noi-gap);
+  width: min(100%, 42rem);
+  margin-inline: auto;
+}
+
+.noi-chu-stats { grid-area: stats; min-width: 0; }
+.noi-chu-game :is(.game-meta, .game-objective) { display: none; }
+
+.noi-chu-game .noi-chu-hud {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .25rem;
+  margin: 0;
+  padding: .25rem;
+}
+
+.noi-chu-hud .stat-chip {
   min-inline-size: 0;
-  padding: clamp(1rem, 4vw, 1.5rem);
+  min-block-size: 0;
+  padding: .25rem;
+  gap: .125rem;
+  align-content: center;
+  text-align: center;
+}
+.noi-chu-hud .stat-chip > span {
+  font-size: .6875rem;
+  letter-spacing: normal;
+}
+.noi-chu-hud .stat-chip output {
+  font-size: clamp(.9375rem, 3.6vw, 1.375rem);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.noi-chu-board {
+  grid-area: board;
+  min-inline-size: 0;
+  min-block-size: var(--noi-stage);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: inset 0 3px var(--accent-soft);
+}
+
+.noi-chu-board .game-overlay {
+  position: static;
+  grid-template-columns: minmax(0, min(100%, 30rem));
+  align-content: center;
+  padding: var(--noi-space);
+  background: transparent;
+}
+.noi-chu-board .overlay-panel { padding: .625rem var(--noi-space); gap: .375rem; }
+.noi-chu-board .game-end-links > a { text-align: center; }
+.noi-chu-board :is(.game-end-record, .noi-chu-library-duplicate) { display: none; }
+
+.noi-chu-round:not([hidden]) {
+  display: grid;
+  align-content: start;
+  gap: .5rem;
+  min-inline-size: 0;
+  padding: var(--noi-space);
 }
 
 .noi-chu-prompt {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(4.75rem, 20%, 6.25rem);
   align-items: start;
-  justify-content: space-between;
-  gap: var(--space-2);
-  margin-bottom: var(--space-2);
+  gap: .375rem;
 }
-
 .noi-chu-prompt p { margin: 0; }
 .noi-chu-prompt p > span { color: var(--muted); }
+.noi-chu-prompt #prompt { line-height: 1.35; }
+.noi-chu-prompt #prompt > span { font-size: .875rem; }
 .noi-chu-prompt strong {
   display: block;
   color: var(--ink);
-  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
   line-height: 1.2;
+  font-weight: var(--weight-heading, 700);
+  overflow-wrap: anywhere;
 }
 .noi-chu-prompt b { color: var(--accent); }
-.noi-chu-prompt output { font-variant-numeric: tabular-nums; }
+.noi-chu-prompt .stat-chip {
+  display: grid;
+  min-inline-size: 0;
+  min-block-size: 0;
+  padding: .3125rem .1875rem;
+  gap: .125rem;
+  text-align: center;
+}
+.noi-chu-prompt .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+.noi-chu-prompt output { font-size: clamp(1rem, 4vw, 1.375rem); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
-.noi-chu-form label { display: block; margin-bottom: .25rem; font-weight: 650; }
-.noi-chu-entry { display: flex; gap: var(--space-1); }
+.noi-chu-form label { display: block; margin-bottom: .125rem; font-size: .875rem; font-weight: var(--weight-ui, 600); }
+.noi-chu-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .375rem; }
+.noi-chu-entry :is(button, input), .noi-chu-side button { min-block-size: var(--touch); min-inline-size: var(--touch); }
 .noi-chu-entry input {
-  flex: 1;
-  min-width: 0;
-  padding: var(--space-1);
+  padding: .375rem .5rem;
   border: 1px solid var(--line);
   border-radius: var(--control-radius);
   background: var(--paper);
   color: var(--ink);
   font: inherit;
-  font-size: 1rem;
+  font-size: max(1rem, 16px);
 }
+.noi-chu-entry button {
+  padding-inline: clamp(.6875rem, 2.5vw, 1.5rem);
+  background: var(--game-cta-bg);
+  color: #fff;
+  border-color: transparent;
+}
+.noi-chu-entry button:hover { background: var(--game-cta-hover); color: #fff; }
+.noi-chu-entry button:active { background: var(--game-cta-active); }
 
 .noi-chu-feedback {
-  min-height: 1.5em;
-  margin: var(--space-1) 0 0;
-  color: var(--muted);
+  min-block-size: 3lh;
+  margin: 0;
+  padding: .3125rem .5rem;
+  border-left: 2px solid var(--accent);
+  border-radius: 0 var(--control-radius) var(--control-radius) 0;
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: .875rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  box-sizing: content-box;
 }
+/* Keep the empty live region in the accessibility tree before the first verdict. */
+.noi-chu-feedback:empty { background: transparent; border-color: transparent; }
 
-.noi-chu-history { margin-top: var(--space-2); }
+.noi-chu-side {
+  grid-area: actions;
+  display: grid;
+  gap: .25rem;
+  min-inline-size: 0;
+}
+.noi-chu-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(var(--touch), 4rem)), 1fr));
+  align-items: stretch;
+  gap: .25rem;
+  margin: 0;
+}
+.noi-chu-deck:not(:has([data-phase="playing"])) .noi-chu-side :is(#hint, [data-game-restart]) { display: none; }
+.noi-chu-side :is(.game-toolbar > *, #hint) {
+  inline-size: 100%;
+  margin: 0;
+  padding: .1875rem .25rem;
+  line-height: 1.2;
+  white-space: normal;
+  text-align: center;
+}
+.noi-chu-side #hint {
+  display: block;
+  min-block-size: var(--touch);
+  border: 1px solid var(--line);
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: .875rem;
+}
+.noi-chu-side #hint:disabled { opacity: .72; }
+.noi-chu-side #hint-state:not(:empty) { display: block; font-size: .69rem; }
+.noi-chu-game :is(.noi-chu-entry, .noi-chu-side, .overlay-panel) :is(button, a) { -webkit-tap-highlight-color: transparent; }
+
+.noi-chu-game #game-hint { scroll-margin-block-start: 0; }
+.noi-chu-game .game-guide, .noi-chu-history { margin-inline: auto; width: min(100%, 42rem); }
+.noi-chu-history { margin-block-start: var(--space-2); }
 .noi-chu-history h2 { margin: 0 0 var(--space-1); font-size: 1.125rem; }
 .noi-chu-history p { margin: 0; color: var(--muted); }
 .noi-chu-history ol {
@@ -62,6 +188,52 @@
   gap: var(--space-1) calc(var(--space-2) + 1.5rem);
   margin: 0;
   padding-inline-start: 1.5rem;
+}
+
+@media (max-width: 39.99rem) {
+  .noi-chu-page { --gutter: .75rem; }
+  .noi-chu-game[data-game-id] { --game-cta-height: var(--touch); }
+  .noi-chu-game .game-breadcrumb [aria-current="page"] { display: none; }
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) {
+  .noi-chu-game[data-game-id] {
+    --noi-rail: clamp(7.25rem, 14vw, 11rem);
+    --noi-stage: 17.75rem;
+  }
+  .noi-chu-deck {
+    width: min(100%, calc(42rem + 2 * (var(--noi-rail) + var(--noi-gap))));
+    grid-template: "stats board actions" auto / var(--noi-rail) minmax(0, 1fr) var(--noi-rail);
+  }
+  .noi-chu-deck .noi-chu-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .noi-chu-game .noi-chu-hud { grid-template-columns: minmax(0, 1fr); }
+  .noi-chu-hud .stat-chip { padding: .3125rem; }
+  .noi-chu-game .game-hint { scroll-margin-block-start: 0; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 33rem) {
+  .noi-chu-page { padding-block-start: .5rem; }
+  .noi-chu-game[data-game-id] {
+    --noi-stage: 15.5rem;
+    --noi-space: .625rem;
+    --game-cta-width: 8.5rem;
+    --game-cta-height: var(--touch);
+  }
+  .noi-chu-game .game-breadcrumb { display: none; }
+  .noi-chu-game .game-heading { position: absolute; clip-path: inset(50%); }
+  .noi-chu-game .game-meta { display: flex; margin: .25rem 0 0; }
+  .noi-chu-game .game-meta > :not(.game-category-link) { display: none; }
+  .noi-chu-game .game-meta > .game-category-link {
+    width: 100%;
+    justify-content: center;
+    border-radius: var(--control-radius);
+    text-decoration: none;
+  }
+  .noi-chu-game .noi-chu-hud { gap: 0; }
+  .noi-chu-hud .stat-chip { padding: .1875rem .125rem; }
+  .noi-chu-hud .stat-chip output { font-size: 1rem; }
+  .noi-chu-prompt strong { font-size: 1.625rem; }
+  .noi-chu-prompt output { font-size: 1rem; }
 }
 
 .game-thumb:has(.noi-chu-cover) {
