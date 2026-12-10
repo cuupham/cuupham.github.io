@@ -265,6 +265,20 @@
   .article-body { grid-column: 1; grid-row: 2; }
   .article-share--end { grid-column: 1; grid-row: 3; }
 }
+/* Without a rail, desktop uses just the reading column. */
+@media (min-width: 75rem) {
+  #article-content:not(:has(> .article-toc)) { grid-template-columns: minmax(0, 36rem); }
+}
+/* Once the shell fits, balance its side tracks so the article itself is centered.
+   Keep the right navigation in flow and the existing readable prose measure. */
+@media (min-width: 80rem) {
+  #article-content:has(> .article-toc) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 36rem) minmax(0, 1fr);
+    column-gap: var(--space-4);
+  }
+  #article-content:has(> .article-toc) > :is(.article-head, .article-body, .article-share--end) { grid-column: 2; }
+  #article-content:has(> .article-toc) > .article-toc { grid-column: 3; }
+}
 /* Dưới 75rem: cột đơn căn giữa (kiểu Medium), TOC là hộp inline như cũ. */
 @media (max-width: 74.99rem) {
   .article-head, .article-excerpt, .article-body, .article-toc { margin-inline: auto; }
