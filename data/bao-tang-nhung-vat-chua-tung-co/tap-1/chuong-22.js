@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư đi qua cửa sảnh đã mở từ bên trong, lần này không thấy mình bị từ chối. Anh có một giới hạn được xác nhận tới thời điểm cụ thể, có lời chủ về mục đích giới thiệu. Anh còn phải tới quầy ngày mai để hỏi đường đi, thay vì dùng cái bút Liên vừa đặt xuống làm quyền đi qua mọi cửa kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ra ghế chờ ở sảnh bảo tàng trong khi Võ Liên gọi điện hỏi lịch tiếp nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

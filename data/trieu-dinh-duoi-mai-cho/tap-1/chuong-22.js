@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đến giờ rót thuốc, Nhạn mang giấy trắng còn nguyên ra khỏi túi. Hạnh kéo nó tới, nhờ cô viết một câu muốn hỏi trước khi đi: tờ trong ngăn có ghi người nhận tiền để sửa hay ghi người có quyền lấy tiền. Cô viết xong, bà đặt tờ hỏi cạnh vạt áo, cách bản son một lớp bìa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gánh hàng chạm góc bậc đá đã mòn rồi chỉ sang phiến khác sau rễ cỏ; Đỗ Nhạn đứng cạnh quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

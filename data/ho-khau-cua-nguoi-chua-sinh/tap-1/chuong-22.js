@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trong túi cô là bản trích có những mảng che ngay ngắn. Lần đầu Miên thấy chúng không chỉ cản mình: phía sau đó còn có những gia đình chưa từng đồng ý cho cô đọc. Cô cất giấy, giữ câu hỏi về chữ ký ở ngoài phần đời chưa được mời vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực chỉ danh mục ở quầy trích lục, còn Miên dừng tay trước trang có phần che.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
