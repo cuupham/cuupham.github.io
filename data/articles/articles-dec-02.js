@@ -469,10 +469,10 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "nghe-nhac-lofi-khi-lam-viec",
-    "title": "Nghe nhạc lofi khi làm việc: chọn sao cho tập trung",
+    "title": "Cách thử nhạc lofi khi làm việc",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
-    "excerpt": "Chọn lofi không lời, nhịp đều, mở nhỏ khi làm việc lặp lại. Thử cùng một loại việc có nhạc và trong yên lặng để biết lúc nào nên tắt.",
+    "excerpt": "Thử có nhạc và không nhạc trong hai lượt tương đương. Ghi việc đã xong và lỗi thay vì chỉ dựa vào cảm giác.",
     "slug": "bai-viet-nghe-nhac-lofi-khi-lam-viec",
     "href": "/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec",
     "body": [
@@ -490,7 +490,7 @@ export const ARTICLES_DEC_02 = [
       "<ol><li>Khi muốn thử nhạc nền, hãy chọn một việc có nhiều phần tương đương, chẳng hạn kiểm tra hai nhóm mục trong cùng một bảng.</li><li>Trước khi bắt đầu lượt đầu, hãy quyết định bạn sẽ ghi gì sau mỗi lượt. Với bảng dữ liệu, hãy đếm số mục đã kiểm và số lỗi phát hiện khi rà lại.</li><li>Làm một lượt trong yên lặng và một lượt với danh sách đã chọn, mỗi lượt cùng thời lượng.</li><li>Khi thử lần thứ hai, hãy đổi thứ tự để xem kết quả có lặp lại khi bạn nghe nhạc trước không.</li><li>Sau khi hoàn thành cả hai lượt, hãy so số mục hoàn thành, số lỗi phải sửa và mức dễ chịu bạn ghi lại sau mỗi lượt.</li></ol>",
       "<p>Nếu thấy dễ chịu hơn khi nghe nhưng phải sửa nhiều lỗi hơn, hãy làm việc đó trong yên lặng. Nếu kết quả hai lượt gần nhau, chọn cách bạn thấy thoải mái hơn. Thử lại khi đổi loại việc.</p>",
       "<h2>Giữ danh sách hợp việc</h2>",
-      "<p>Nếu muốn dùng lại danh sách, hãy lưu nó cùng tên việc đã thử. Nếu muốn hiểu thêm về nhạc nền và sự chú ý, hãy đọc <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc lofi có thật sự giúp tập trung?</a> hoặc xem các hướng dẫn trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
+      "<p>Nếu muốn dùng lại danh sách, hãy lưu nó cùng tên việc đã thử. Nếu muốn hiểu thêm về nhạc nền và sự chú ý, hãy đọc <a href=\"/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung\">Nhạc nền và tập trung: nghiên cứu nói gì?</a> hoặc xem các hướng dẫn trong <a href=\"/bai-viet/\">danh sách bài viết Tobirift</a>.</p>"
     ]
   },
   {
@@ -1944,27 +1944,25 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "nhac-lofi-tap-trung",
-    "title": "Nhạc lofi giúp tập trung vào những việc nào?",
+    "title": "Nhạc nền và tập trung: nghiên cứu nói gì?",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
-    "excerpt": "Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.",
+    "excerpt": "Các tổng hợp nghiên cứu không cho thấy lợi ích chung của nhạc nền. Kết quả thay đổi theo độ khó của việc, lời hát và thứ được đo.",
     "slug": "bai-viet-nhac-lofi-tap-trung",
     "href": "/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung",
     "body": [
-      "<p>Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.</p>",
+      "<p>Cảm thấy dễ chịu hơn khi có nhạc không đồng nghĩa với đọc hiểu tốt hơn hoặc ít sai hơn. Các tổng hợp dưới đây chủ yếu nghiên cứu nhạc nền nói chung, không kiểm định riêng thể loại lofi.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Overhead illustration of a desk with headphones, an open notebook, and a phone showing a low volume slider for instrumental lofi music\"><figcaption>Tai nghe bên cuốn sổ đang mở.</figcaption></figure>",
       "<h2>Nhạc nền tùy việc</h2>",
-      "<p>Kämpfe và cộng sự tổng hợp 97 nghiên cứu về nhạc nền. Kết quả cho thấy lợi ích nhỏ với việc đơn giản hoặc lặp lại và tác động bất lợi nhỏ với việc phức tạp. Bạn có thể thử bật nhạc khi đổi tên tệp theo mẫu và thử tắt khi viết một đoạn lập luận.</p>",
-      "<p>Theo giả thuyết của Thompson và cộng sự, lợi ích có thể đến từ việc nhạc giúp bạn tỉnh táo hơn hoặc cải thiện tâm trạng. Cách giải thích này áp dụng cho nhạc nền nói chung. Tác dụng riêng của lofi vẫn là câu hỏi mở.</p>",
+      "<p><a href=\"https://journals.sagepub.com/doi/10.1177/0305735610376261\">Tổng hợp của Kämpfe và cộng sự</a> không thấy hiệu ứng chung khi gộp nhiều dạng kết quả. Các kết quả riêng không giống nhau; phát hiện đó không chứng minh rằng nhạc nền giúp làm việc lặp lại hiệu quả hơn.</p>",
+      "<p><a href=\"https://journals.sagepub.com/doi/full/10.1177/20592043221134392\">Tổng quan của Cheah và cộng sự</a> xem 95 bài báo với 154 thí nghiệm. Phần lớn phép so sánh không tìm thấy khác biệt. Xu hướng bất lợi rõ hơn ở các bài kiểm tra trí nhớ, một số tác vụ ngôn ngữ và việc khó. Tổng quan phân loại theo hướng kết quả, không ước tính bạn sẽ tốt lên hay kém đi bao nhiêu.</p>",
       "<h2>Lời hát dễ làm xao nhãng</h2>",
-      "<ul><li>Nếu cứ phải quay lại đầu câu, hãy thử tắt nhạc để xem bạn có đọc liền mạch hơn không.</li></ul>",
-      "<p>Khi bạn đọc hoặc viết, lời hát khiến bạn phải xử lý thêm câu chữ cùng lúc. Sự cạnh tranh đó phù hợp với hiệu ứng lời nói không liên quan mà Salamé và Baddeley nghiên cứu.</p>",
+      "<p>Tổng quan cũng ghi nhận xu hướng nhạc có lời làm xao nhãng hơn nhạc không lời. Điều đó không chứng minh mọi bản không lời đều giúp tập trung; ngay cả chúng cũng có thể bất lợi ở một số việc khó.</p>",
+      "<p>Với đọc hiểu và ghi nhớ, im lặng là một mốc đối chiếu hợp lý. Nếu bạn vẫn muốn nghe nhạc, hãy tách hai câu hỏi: mình có thấy dễ chịu hơn không, và kết quả làm việc có thực sự tốt hơn không?</p>",
       "<h2>Thử lofi trên việc đang làm</h2>",
-      "<ol><li>Nếu muốn thử, hãy chọn một việc bạn làm thường xuyên và chia thành hai phần có độ khó tương đương.</li><li>Làm một phần trong yên lặng và một phần có nhạc, với cùng khoảng thời gian.</li></ol>",
-      "<ul><li>Nếu thử nhạc khi đọc hoặc viết, chọn bản không lời để tránh phải nghe thêm câu chữ khi làm việc.</li><li>Khi chọn nhạc cho lượt thử, chọn bản đều và dễ đoán, ít đoạn đổi đột ngột.</li><li>Khi bắt đầu lượt có nhạc, để âm lượng thấp, vừa đủ nghe.</li></ul>",
-      "<p>Sau mỗi lượt, ghi lại phần đã làm xong và chỗ phải sửa hoặc đọc lại. Bạn có thể thấy bật nhạc dễ chịu hơn mà vẫn bỏ sót nhiều lỗi hơn. Nếu định bật nhạc cho việc khác, thử lại với chính việc đó trước.</p>",
+      "<p>Muốn đối chiếu trên việc của mình? Bài <a href=\"/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec\">Cách thử nhạc lofi khi làm việc</a> có quy trình hai lượt thực hành và cách ghi lỗi để so.</p>",
       "<h2>Chọn lúc bật nhạc</h2>",
-      "<p>Nếu thử lofi trong buổi <a href=\"/bai-viet/bai-viet.html?bai=doc-moi-ngay-20-phut\">đọc 20 phút</a>, hãy ghi lại chỗ bạn phải đọc lại, nếu có, để đối chiếu với lượt đọc trong yên lặng. Để dành một khoảng yên tĩnh, thử cách trong bài <a href=\"/bai-viet/bai-viet.html?bai=lam-viec-tap-trung\">Làm việc tập trung trong thời đại thông báo</a>.</p>"
+      "<p>Nếu đang đọc tài liệu khó hoặc cần ghi nhớ, đừng coi playlist là công cụ tăng hiệu suất mặc định. Nếu chọn nghe cho dễ chịu, đó là một mục đích khác và không cần gọi là tăng tập trung.</p>"
     ]
   },
   {
