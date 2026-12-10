@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=5535c0e9b2e4">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/bat-buom.css?v=763fe6118a50">
-  <script type="module" src="/src/pages/bat-buom.js?v=8c1d821ccfaa"></script>
+  <link rel="stylesheet" href="/assets/styles/bat-buom.css?v=fa786dbfd423">
+  <script type="module" src="/src/pages/bat-buom.js?v=0107f8f4ef01"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -87,36 +87,62 @@
           <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
         </div>
         <div class="play-area" id="play-area" data-phase="ready">
+          <svg class="bat-buom-garden" viewBox="0 0 480 400" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="butterfly-sky" x1="0%" x2="0%" y1="0%" y2="100%">
+                <stop stop-color="#315b67"></stop>
+                <stop offset=".64" stop-color="#254653"></stop>
+                <stop offset="1" stop-color="#193c47"></stop>
+              </linearGradient>
+              <path id="butterfly-frond" d="M0 0C-5-24-2-44 3-62C9-53 7-43 3-34C13-42 20-43 24-41C22-28 14-25 3-23C15-27 23-24 25-21C20-12 12-10 3-10L3 0Z"></path>
+            </defs>
+            <path fill="url(#butterfly-sky)" d="M0 0H480V400H0Z"></path>
+            <path fill="#46717a" d="M0 124V0H120Q89 12 71 39Q35 52 29 95Z M480 107V0H362Q397 13 417 44Q450 46 458 79Z"></path>
+            <path fill="#315765" d="M0 134V0H78Q57 18 53 38Q29 48 22 87L16 108Z M480 137V0H429Q440 22 437 39Q466 54 464 98Z"></path>
+            <path fill="#2c565e" d="M0 313Q53 344 117 339Q165 348 193 377Q249 395 309 371Q390 336 480 325V400H0Z"></path>
+            <path fill="#213f48" d="M0 354Q35 368 83 376Q149 370 191 394Q244 386 292 397Q373 368 439 376L480 352V400H0Z"></path>
+            <g fill="#426c6a">
+              <use href="#butterfly-frond" transform="translate(6 383) scale(.88 1.04) rotate(-8)"></use>
+              <use href="#butterfly-frond" transform="translate(36 399) scale(1.15 .83) rotate(-16)"></use>
+              <use href="#butterfly-frond" transform="translate(471 386) scale(-.98 1.16) rotate(-8)"></use>
+              <use href="#butterfly-frond" transform="translate(436 400) scale(-.81 .69) rotate(-7)"></use>
+            </g>
+            <path fill="none" stroke="#59817a" stroke-width="1.5" stroke-linecap="round" d="M5 365Q15 371 21 375M34 389Q43 390 51 385M472 369Q460 375 455 375M438 391Q429 393 423 387"></path>
+          </svg>
           <canvas class="bat-buom-board" id="board" width="480" height="400" tabindex="-1" aria-label="Sân bắt bướm" aria-describedby="game-hint" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Enter Space"></canvas>
           <span class="bat-buom-aim" id="keyboard-aim" aria-hidden="true" hidden></span>
           <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
             <div class="overlay-panel">
-              <p id="game-status">Sẵn sàng bắt bướm?</p>
-              <p class="overlay-sub" id="game-summary">Bạn có 60 giây và 3 mạng.</p>
+              <p id="game-status">Bắt bướm, tránh ong</p>
+              <p class="overlay-sub" id="game-summary">Mỗi bướm +10 điểm.</p>
               <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
               <button class="button" id="restart" type="button" aria-describedby="game-summary" hidden data-game-cta>Chơi lại</button>
               <p class="game-end-record" hidden></p>
               <div class="game-end-links" hidden>
                 <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
-                <a href="/games/">Về thư viện</a>
+                <a class="bat-buom-return" href="/games/">Về thư viện</a>
               </div>
             </div>
           </div>
         </div>
         <div class="bat-buom-side">
           <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <a class="game-toolbar-library" href="/games/">Thư viện</a>
             <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
+            <a class="bat-buom-help-link" href="#game-hint">Cách chơi</a>
             <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
-          <p class="bat-buom-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
+          <p class="bat-buom-status" id="round-status" role="status">Sẵn sàng.</p>
         </div>
       </div>
       <p class="game-hint" id="game-hint">
-        <span class="game-control-line"><strong>Bàn phím:</strong> Dùng phím mũi tên để di chuyển tâm ngắm, rồi nhấn Enter hoặc phím cách để bắt.</span>
-        <span class="game-control-line"><strong>Chuột và cảm ứng:</strong> Nhấp hoặc chạm trực tiếp vào bướm.</span>
-        <span class="game-hint-detail">Bắt mỗi con bướm được 10 điểm. Chạm vào ong mất một mạng.</span>
+        <span class="game-control-line"><strong>Chuột hoặc chạm:</strong> Chọn thẳng vào bướm.</span>
+        <span class="game-control-line"><strong>Bàn phím:</strong> Mũi tên để ngắm, Enter hoặc Space để bắt.</span>
+        <span class="game-hint-detail">Bắt bướm +10 điểm. Chạm ong mất 1 mạng. Ván kéo dài 60 giây.</span>
       </p>
+      <dialog class="bat-buom-help" id="butterfly-help" aria-labelledby="game-guide-heading">
+        <header><form method="dialog"><button type="submit" autofocus>Đóng</button></form></header>
+      </dialog>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

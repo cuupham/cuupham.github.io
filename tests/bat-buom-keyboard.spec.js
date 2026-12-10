@@ -6,8 +6,8 @@ const butterfly = { x: 204, y: 182 };
 const bee = { x: 294, y: 200 };
 const lowBee = { x: 416, y: 344 };
 
-async function openGame(page, { fakeClock = true } = {}) {
-  await page.emulateMedia({ reducedMotion: 'reduce' });
+async function openGame(page, { fakeClock = true, reducedMotion = 'reduce' } = {}) {
+  await page.emulateMedia({ reducedMotion });
   if (fakeClock) {
     await page.clock.install({ time: 0 });
     await page.clock.pauseAt(1_000);
@@ -86,7 +86,7 @@ test.describe('Bắt bướm on desktop', () => {
     await page.keyboard.press('Space');
     await expect(page.locator('#score')).toHaveText('10');
     await expect(page.locator('#lives')).toHaveText('3');
-    await expect(page.locator('#round-status')).toContainText('Bắt được bướm');
+    await expect(page.locator('#round-status')).toHaveText('Bướm · +10 điểm');
 
     for (let i = 0; i < 5; i += 1) await page.keyboard.press('ArrowRight');
     await page.keyboard.press('ArrowDown');
@@ -94,7 +94,7 @@ test.describe('Bắt bướm on desktop', () => {
     await page.keyboard.press('Enter');
     await expect(page.locator('#score')).toHaveText('10');
     await expect(page.locator('#lives')).toHaveText('2');
-    await expect(page.locator('#round-status')).toContainText('Chạm vào ong');
+    await expect(page.locator('#round-status')).toHaveText('Ong · −1 mạng');
 
     await page.keyboard.down('ArrowLeft');
     await page.clock.runFor(100);
@@ -349,7 +349,7 @@ async function tapInView(page, locator) {
 
 async function expectResultInView(page, width, height) {
   const rects = await page.evaluate(() => {
-    const visibleParts = ['#game-status', '#game-summary', '#restart', '.game-end-record', '.game-end-links > a'];
+    const visibleParts = ['#game-status', '#game-summary', '#restart', '#best', '.game-end-links > a'];
     const topEdge = document.fullscreenElement ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom;
     return {
       topEdge,
@@ -362,6 +362,7 @@ async function expectResultInView(page, width, height) {
     };
   });
   expect(rects.result).toHaveLength(6);
+  await expect(page.locator('.game-end-record')).toBeHidden();
   for (const rect of rects.result) {
     expectInView(rect, width, height, rects.topEdge);
     expect(rect.hit).toBe(true);
@@ -448,4 +449,220 @@ test('a timed result leaves outside focus and scroll alone', async ({ page }) =>
   await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
   await expect(outside).toBeFocused();
   expect(await page.evaluate(() => scrollY)).toBe(oldScroll);
+});
+
+async function activateAtCenter(page, target, touch) {
+  const point = await target.evaluate(element => {
+    const { x, y, width, height } = element.getBoundingClientRect();
+    const cx = x + width / 2, cy = y + height / 2;
+    return { x: cx, y: cy, hit: element.contains(document.elementFromPoint(cx, cy)) };
+  });
+  expect(point.hit).toBe(true);
+  if (touch) await page.touchscreen.tap(point.x, point.y);
+  else await page.mouse.click(point.x, point.y);
+}
+
+async function captureArt(page, name) {
+  const dir = process.env.TOBI_BUTTERFLY_EVIDENCE;
+  if (!dir) return;
+  await page.screenshot({ path: `${dir}/${name}.png` });
+}
+
+async function expectToolsInView(page, phase) {
+  const state = await page.evaluate(() => {
+    const overlay = document.querySelector('#play-area');
+    const toolbar = document.querySelector('.bat-buom-side .game-toolbar');
+    const headerBottom = document.fullscreenElement ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom;
+    const boxes = [...toolbar.children].filter(el => el.getBoundingClientRect().width).map(el => {
+      const { left, top, right, bottom, width, height } = el.getBoundingClientRect();
+      const points = [[left+2,(top+bottom)/2],[right-2,(top+bottom)/2],[(left+right)/2,top+2],[(left+right)/2,bottom-2]];
+      return { left, top, right, bottom, width, height, hit: points.every(([x, y]) => el.contains(document.elementFromPoint(x, y))) };
+    });
+    return { phase: overlay.dataset.phase, boxes, headerBottom, width: innerWidth, height: innerHeight, scroll: scrollY };
+  });
+  expect(state.phase).toBe(phase);
+  expect(state.boxes).toHaveLength(phase === 'finished' ? 2 : 4);
+  expect(state.scroll).toBe(0);
+  for (const box of state.boxes) {
+    expectInView(box, state.width, state.height, state.headerBottom);
+    expect(Math.min(box.height, box.width)).toBeGreaterThanOrEqual(44);
+    expect(box.hit).toBe(true);
+    expect(box.height).toBeCloseTo(state.boxes[0].height, 1);
+    expect(box.width).toBeCloseTo(state.boxes[0].width, 1);
+  }
+}
+
+async function impactPixels(page, x, y, rgb) {
+  return page.locator('#board').evaluate((board, { x, y, rgb }) => {
+    const { data } = board.getContext('2d').getImageData(x - 23, y - 23, 46, 46);
+    let count = 0;
+    for (let i = 0; i < data.length; i += 4) {
+      if (data[i] === rgb[0] && data[i + 1] === rgb[1] && data[i + 2] === rgb[2] && data[i + 3] > 150) count++;
+    }
+    return count;
+  }, { x, y, rgb });
+}
+
+for (const [width, height, colorScheme, reducedMotion] of [
+  [320, 700, 'dark', 'reduce'],
+  [390, 844, 'light', 'no-preference'],
+  [568, 320, 'light', 'reduce'],
+  [640, 360, 'dark', 'no-preference'],
+  [1067, 815, 'dark', 'reduce'],
+  [1560, 918, 'light', 'no-preference'],
+]) {
+  test(`Bắt bướm garden, guide, live hit cues and one result at ${width}×${height} ${colorScheme}`, async ({ browser, baseURL }) => {
+    const touch = width < 1000;
+    const page = await browser.newPage({ baseURL, viewport: { width, height }, hasTouch: touch, isMobile: touch, colorScheme });
+    const name = `${width}x${height}-${colorScheme}`;
+    try {
+      await openGame(page, { reducedMotion });
+      // Measure gameplay layout after the shared entrance transition, not mid-transform.
+      const main = page.locator('main');
+      await expect(main).toHaveClass(/\bis-visible\b/);
+      await expect(main).toHaveCSS('transform', 'none');
+      const initial = await boxes(page);
+      const board = page.locator('#board');
+      await expect(board).toHaveCSS('background-image', 'none');
+      await expect(board).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+      const guideLink = page.getByRole('link', { name: 'Cách chơi' });
+      const dialog = page.getByRole('dialog', { name: 'Cách chơi' });
+      const stage = initial['#board'];
+      expectInView(stage, width, height, initial['.site-header'].bottom);
+      expect(stage.width / stage.height).toBeCloseTo(6 / 5, 3);
+      expect(stage.left + stage.width / 2).toBeCloseTo(width / 2, 0);
+      await expectToolsInView(page, 'ready');
+      await expect(page.locator('.bat-buom-garden')).toHaveAttribute('aria-hidden', 'true');
+      await expect(page.locator('.bat-buom-garden')).toHaveCSS('pointer-events', 'none');
+      await captureArt(page, `${name}-ready`);
+      await activateAtCenter(page, page.locator('#start'), touch);
+      await expect(board).toBeFocused();
+      await expect(page.locator('#time')).toHaveText('60 giây');
+      expect((await boxes(page))['#board']).toEqual(stage);
+      await expectToolsInView(page, 'playing');
+      await captureArt(page, `${name}-playing`);
+
+      const catchColor = [234, 248, 202], mistakeColor = [255, 174, 146];
+      const hit = async point => {
+        const { x, y, targetsBoard } = await pointerPosition(page, point);
+        expect(targetsBoard).toBe(true);
+        if (touch) await page.touchscreen.tap(x, y);
+        else await page.mouse.click(x, y);
+      };
+      await hit({ x: butterfly.x - 34, y: butterfly.y });
+      expect(await impactPixels(page, butterfly.x, butterfly.y, catchColor)).toBe(0);
+      await expect(page.locator('#score')).toHaveText('0');
+      await hit(butterfly);
+      await expect(page.locator('#score')).toHaveText('10');
+      await expect(page.locator('#lives')).toHaveText('3');
+      expect(await impactPixels(page, butterfly.x, butterfly.y, catchColor)).toBeGreaterThan(8);
+      await captureArt(page, `${name}-catch`);
+      await page.clock.runFor(160);
+      expect(await impactPixels(page, butterfly.x, butterfly.y, catchColor)).toBe(0);
+      await hit(bee);
+      await expect(page.locator('#score')).toHaveText('10');
+      await expect(page.locator('#lives')).toHaveText('2');
+      expect(await impactPixels(page, bee.x + 8, bee.y, mistakeColor)).toBeGreaterThan(8);
+      await captureArt(page, `${name}-bee`);
+      const status = await page.locator('#round-status').boundingBox();
+      expect(status.y + status.height).toBeLessThanOrEqual(height);
+      await page.clock.runFor(160);
+      expect(await impactPixels(page, bee.x + 8, bee.y, mistakeColor)).toBe(0);
+
+      await activateAtCenter(page, guideLink, touch);
+      await expect(dialog).toBeVisible();
+      await expect(dialog.getByRole('button', { name: 'Đóng' })).toBeFocused();
+      await expect(dialog).toContainText('Mũi tên để ngắm, Enter hoặc Space để bắt.');
+      await expect(dialog).toContainText('Chạm ong mất 1 mạng.');
+      await captureArt(page, `${name}-help`);
+      await page.evaluate(() => {
+        window.backdropWheelPrevented = false;
+        window.addEventListener('wheel', event => { window.backdropWheelPrevented = event.defaultPrevented; }, { once: true });
+      });
+      await page.mouse.move(1, height / 2);
+      await page.mouse.wheel(0, 160);
+      await expect.poll(() => page.evaluate(() => window.backdropWheelPrevented)).toBe(true);
+      await page.clock.runFor(1100);
+      await expect(page.locator('#time')).toHaveText('59 giây');
+      await page.keyboard.press('Escape');
+      await expect(dialog).toBeHidden();
+      await expect(guideLink).toBeFocused();
+      expect((await boxes(page))['#board']).toEqual(stage);
+
+      await page.clock.fastForward(60_000);
+      await expect(page.locator('#game-status')).toHaveText('Hết giờ!');
+      await expect(page.locator('#restart')).toBeFocused();
+      await expect(page.locator('#best')).toHaveText('10');
+      await expect(page.locator('.bat-buom-deck').getByRole('button', { name: 'Chơi lại', exact: true })).toHaveCount(1);
+      await expect(page.locator('.bat-buom-deck').getByRole('link', { name: /thư viện/i })).toHaveCount(1);
+      await expectResultInView(page, width, height);
+      await expectToolsInView(page, 'finished');
+      expect((await boxes(page))['#board']).toEqual(stage);
+      await captureArt(page, `${name}-result`);
+
+      await activateAtCenter(page, page.locator('#restart'), touch);
+      await expect(board).toBeFocused();
+      await expect(page.locator('#score')).toHaveText('0');
+      await expect(page.locator('#time')).toHaveText('60 giây');
+      await expect(page.locator('#lives')).toHaveText('3');
+      await expect(page.locator('#best')).toHaveText('10');
+      await expectToolsInView(page, 'playing');
+      expect(await page.evaluate(key => localStorage.getItem(key), bestKey)).toBe('10');
+      await captureArt(page, `${name}-replay`);
+    } finally {
+      await page.close();
+    }
+  });
+}
+
+test('Bắt bướm results keep the actual filtered catalog link after three real bee hits', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 360 });
+  await page.goto('/games/?cat=Ph%E1%BA%A3n+x%E1%BA%A1&q=b%C6%B0%E1%BB%9Bm&sort=score');
+  await expect(page.locator('html')).toHaveAttribute('data-catalog-mounted', 'true');
+  await expect(page).toHaveURL(url => url.searchParams.get('page') === '1');
+  const catalog = page.url();
+  // Use the real card and resulting referrer, then seed only the game's layout.
+  await page.clock.install({ time: 0 });
+  await page.clock.pauseAt(1_000);
+  const points = [bee, lowBee, butterfly, { x: 90, y: 69 }, { x: 383, y: 86 }, { x: 97, y: 311 }];
+  await page.addInitScript(points => {
+    const rand = points.flatMap(({ x, y }) => [(x - 28) / 424, (y - 28) / 344, 0, 0, 0, .5, 0]);
+    let i = 0;
+    Math.random = () => rand[i++ % rand.length];
+  }, points);
+  await page.locator('.game-list a[href="/games/bat-buom.html"]').click();
+  expect(await page.evaluate(() => document.referrer)).toBe(catalog);
+  await expect(page.locator('.game-toolbar-library')).toHaveAttribute('href', catalog);
+  await activateAtCenter(page, page.locator('#start'), false);
+  async function hit(point) {
+    const pos = await pointerPosition(page, point);
+    expect(pos.targetsBoard).toBe(true);
+    await page.mouse.click(pos.x, pos.y);
+  }
+  await hit(butterfly);
+  await hit(bee);
+  await hit(lowBee);
+  await expect(page.locator('#lives')).toHaveText('1');
+  // Replenishment is checked on a frame after 550ms, not at a fixed timer tick.
+  const beeTint = [255, 200, 93];
+  await page.clock.runFor(500);
+  expect(await impactPixels(page, bee.x, bee.y, beeTint)).toBe(0);
+  await page.clock.runFor(100);
+  expect(await impactPixels(page, bee.x, bee.y, beeTint)).toBeGreaterThan(0);
+  await hit(bee);
+  await expect(page.locator('#lives')).toHaveText('0');
+  await expect(page.locator('#game-status')).toHaveText('Bạn đã hết mạng!');
+  await expect(page.locator('#game-summary')).toHaveText('Bạn ghi được 10 điểm.');
+  await expect(page.locator('#restart')).toBeFocused();
+  await expect(page.locator('#best')).toHaveText('10');
+  await expect(page.locator('.game-toolbar-library')).toBeHidden();
+  const back = page.getByRole('link', { name: 'Về thư viện', exact: true });
+  await expect(back).toHaveCount(1);
+  await expect(back).toHaveAttribute('href', catalog);
+  await activateAtCenter(page, back, false);
+  await expect(page).toHaveURL(catalog);
+  await expect(page.locator('html')).toHaveAttribute('data-catalog-mounted', 'true');
+  await expect(page.locator('#game-search')).toHaveValue('bướm');
+  await expect(page.getByRole('button', { name: /^Phản xạ \(/ })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.game-list a[href="/games/bat-buom.html"]')).toBeVisible();
 });
