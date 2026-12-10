@@ -9,14 +9,16 @@ const initial = ['9', '5', '1', '4', '', '6', '2', '8', '13', '10', '3', '11', '
 const solve = [0, 1, 2, 6, 10, 14, 13, 12, 8, 4, 0, 1, 2, 6, 10, 11, 15];
 const arrows = new Map([[-4, 'ArrowDown'], [4, 'ArrowUp'], [-1, 'ArrowRight'], [1, 'ArrowLeft']]);
 
-async function seed(page, savedRecord = true) {
+async function seed(page, { savedRecord = true, virtualClock = true } = {}) {
   await page.addInitScript(({ key, save }) => {
     let state = 15;
     Math.random = () => ((state = (Math.imul(state, 1664525) + 1013904223) >>> 0) / 4294967296);
     if (save) localStorage.setItem(key, '{"moves":15,"elapsed":5999900}');
   }, { key: recordKey, save: savedRecord });
-  await page.clock.install({ time: 0 });
-  await page.clock.pauseAt(1000);
+  if (virtualClock) {
+    await page.clock.install({ time: 0 });
+    await page.clock.pauseAt(1000);
+  }
 }
 
 async function inside(page, selectors) {
@@ -189,7 +191,8 @@ test.describe('Trượt số short landscape', () => {
   });
 
   test('real mobile-layout fullscreen and exit preserve focusable, usable board', async ({ page }) => {
-    await seed(page, false);
+    // Fullscreen and native touch dispatch use the browser clock, not the game's test timer.
+    await seed(page, { savedRecord: false, virtualClock: false });
     await page.goto(route);
     await tap(page, '.game-fullscreen', true);
     await expect(page.getByRole('button', { name: 'Thoát toàn màn hình' })).toBeVisible();
@@ -199,9 +202,19 @@ test.describe('Trượt số short landscape', () => {
     await expect(page.locator('#score')).toHaveText('1');
     await tap(page, '.game-fullscreen', true);
     await expect(page.getByRole('button', { name: 'Toàn màn hình' })).toBeVisible();
+    await page.waitForFunction(() => document.fullscreenElement === null);
+    // Once the DOM has exited, let the browser present the restored touch viewport.
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
     await inside(page, ['#board', '#shuffle', '#replay', '.game-fullscreen', ...stats]);
     await verifyTiles(page, 568);
+    const replay = page.locator('#replay');
+    await replay.evaluate(button => {
+      button.addEventListener('click', event => {
+        button.dataset.trustedTap = String(event.isTrusted && event.pointerType === 'touch');
+      }, { once: true });
+    });
     await tap(page, '#replay', true);
+    await expect(replay).toHaveAttribute('data-trusted-tap', 'true');
     await expect(page.locator('#board')).toBeFocused();
     await expect(page.locator('#score')).toHaveText('0');
     expect(await page.evaluate(() => scrollY)).toBe(0);
