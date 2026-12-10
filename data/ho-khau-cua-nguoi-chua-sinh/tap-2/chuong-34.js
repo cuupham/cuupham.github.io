@@ -34,3 +34,18 @@ export const CHUONG = {
     "Tối ấy cậu mang về một cuốn sách mượn được và trang giấy vẽ chưa xong. Miên không hỏi bản đồ có dùng cho tổ được không. Cô hâm khoai bằng chút nước, để cậu kể về một chiếc cầu trong sách; lần đầu cả buổi, một con đường chỉ dẫn đến nơi người nhà muốn tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên hâm khoai trong bếp, nghe Túc kể về chiếc cầu trong cuốn sách mới mượn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 28
+};
