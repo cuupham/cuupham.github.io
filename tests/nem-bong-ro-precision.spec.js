@@ -5,7 +5,7 @@ const path = require('node:path');
 const key = 'tobirift:nem-bong-ro:best';
 const route = '/games/nem-bong-ro.html';
 const buttons = ['#angle-down', '#angle-up', '#power-down', '#power-up'];
-const parts = ['.nem-bong-ro-hud', '#court', '#angle', '#power', ...buttons, '#shoot', '#round-status', '#shot-feedback', '#shot-context'];
+const parts = ['.nem-bong-ro-hud', '#court', '#angle', '#power', ...buttons, '#shoot', '#round-status', '#shot-feedback'];
 
 async function open(page, seed = 0, best = 12) {
   await page.emulateMedia({ reducedMotion: 'reduce' });
@@ -137,7 +137,9 @@ for (const [width, height, expectedCourtWidth] of [[320, 700, 296], [640, 360, 3
         await expect(page.locator('#score')).toHaveText('3');
         await expect(page.locator('#hits')).toHaveText('1');
         await expect(page.locator('#shot-feedback')).toHaveText('Cú trước · Ném trúng! +3 điểm.');
-        await expect(page.locator('#shot-context')).toHaveText('Lượt 2/10 · Rổ 3 điểm');
+        await expect(page.locator('#shot-context')).toHaveText('Vị trí mới: 3 điểm.');
+        await expect(page.locator('#shot-context')).toHaveClass('sr-only');
+        await expect(page.locator('#shot-value')).toHaveAttribute('aria-hidden', 'true');
         await expect(page.locator('#best')).toHaveText('12');
         const after = await measureAim(page, touch, expectedCourtWidth);
         expect(after.boxes['#court']).toEqual(before.boxes['#court']);
@@ -164,7 +166,7 @@ for (const [power, reason] of [
       await expect(page.locator('#score')).toHaveText('0');
       await expect(page.locator('#round')).toHaveText('2/10');
       await expect(page.locator('#shot-feedback')).toHaveText(`Cú trước · Ném trượt: ${reason}.`);
-      await expect(page.locator('#shot-context')).toHaveText('Lượt 2/10 · Rổ 3 điểm');
+      await expect(page.locator('#shot-context')).toHaveText('Vị trí mới: 3 điểm.');
       const after = await measureAim(page, true, 372.390625);
       expect(after.boxes['#court']).toEqual(before.boxes['#court']);
       expect(after.boxes['#round-status']).toEqual(before.boxes['#round-status']);
