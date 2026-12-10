@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tấn trở lại, không hỏi khách khai được gì. Ông hỏi có cần giữ bàn trống sáng mai không. Dư bảo chưa có hẹn, cứ đặt việc thường. Một người vừa mang lời của mình về; đó là điều cuộc gặp đã làm được, không phải một buổi trực kho được dựng lại trọn vẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người làm công chỉ chỗ cần bỏ một chữ trên bản chép, Dư gạch sửa ngay trước mặt anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

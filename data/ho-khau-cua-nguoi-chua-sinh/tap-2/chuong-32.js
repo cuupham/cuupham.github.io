@@ -33,3 +33,18 @@ export const CHUONG = {
     "Trước khi nộp, cô đọc lại câu yêu cầu thành tiếng: xin căn cứ và đường giao nhận của phần quyền được dùng cho hai số hồ sơ, theo số dẫn trên bản trích. Cô ký phần mình hỏi, để ô trả lời trống. Lần này, chỗ trống có một địa chỉ để đi đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định giữ thẻ đường về, Miên chỉ về phía cửa tiệm đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
