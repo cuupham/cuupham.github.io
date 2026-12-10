@@ -43,6 +43,8 @@ let audio;
 let logicalHeight;
 let boardHeight;
 let diameter;
+let visibleWidth;
+let visibleHeight;
 
 function loadBest() {
   try {
@@ -81,7 +83,9 @@ function beep([from, to, duration]) {
 function readBoardSizes() {
   const reference = getComputedStyle(board, '::before');
   boardHeight = board.clientHeight;
-  diameter = Math.round(parseFloat(reference.width));
+  visibleWidth = parseFloat(reference.width);
+  visibleHeight = board.getBoundingClientRect().height;
+  diameter = Math.round(visibleWidth);
   return Math.round(parseFloat(reference.height));
 }
 
@@ -94,6 +98,23 @@ function visualOffset({ y, size }) {
   if (distance <= size) return -distance * diameter / size;
   if (distance >= logicalHeight) return -boardHeight - (distance - logicalHeight) * diameter / size;
   return -diameter - (distance - size) * (boardHeight - diameter) / (logicalHeight - size);
+}
+
+function renderBubble(bubble) {
+  const { button } = bubble;
+  const y = visualOffset(bubble);
+  button.style.setProperty('--bubble-y', `${y}px`);
+
+  // The button starts at the board's bottom edge. Cache sizes on resize,
+  // not in the animation loop, and expose only centers in the clipped board.
+  const center = y + visibleWidth / 2;
+  const keyboardVisible = center >= -visibleHeight && center < 0;
+  if (keyboardVisible === bubble.keyboardVisible) return;
+  bubble.keyboardVisible = keyboardVisible;
+  if (!keyboardVisible && document.activeElement === button) board.focus({ preventScroll: true });
+  button.tabIndex = keyboardVisible ? 0 : -1;
+  if (keyboardVisible) button.removeAttribute('aria-hidden');
+  else button.setAttribute('aria-hidden', 'true');
 }
 
 function showTime(remaining) {
@@ -185,7 +206,16 @@ function spawnBubble() {
   button.style.left = `${(lane + .5) / lanes.length * 100}%`;
   const bubble = { button, kind, size: diameter, y: 0, speedFactor: .9 + Math.random() * .2 };
 
-  button.addEventListener('click', () => popBubble(bubble));
+  // A half-visible edge is still a valid pointer hit; keyboard and other
+  // semantic click activation have no pointer position to validate.
+  button.addEventListener('click', event => {
+    if (event.detail === 0 && !bubble.keyboardVisible) return;
+    popBubble(bubble);
+  });
+  button.addEventListener('focus', () => {
+    if (!bubble.keyboardVisible) board.focus({ preventScroll: true });
+  });
+  renderBubble(bubble);
   bubbles.add(bubble);
   board.append(button);
 }
@@ -208,7 +238,7 @@ function tick(now) {
       removeBubble(bubble);
       continue;
     }
-    bubble.button.style.setProperty('--bubble-y', `${visualOffset(bubble)}px`);
+    renderBubble(bubble);
   }
 
   if (now >= nextSpawn) {
@@ -274,7 +304,10 @@ start.addEventListener('click', () => {
 
 bestOutput.value = best;
 
-new ResizeObserver(readBoardSizes).observe(board);
+new ResizeObserver(() => {
+  readBoardSizes();
+  for (const bubble of bubbles) renderBubble(bubble);
+}).observe(board);
 
 let wasFullscreen = false;
 document.addEventListener('fullscreenchange', () => {
