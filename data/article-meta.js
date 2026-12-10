@@ -777,7 +777,12 @@ export const ARTICLE_META = [
     "date": "2026-12-02",
     "category": "Tin Tobirift",
     "excerpt": "Trong Kho truyện, chọn “Đang ra” để xem các truyện còn cập nhật. So số chương trên thẻ với chương bạn đã đọc rồi bấm tên truyện để mở mục lục.",
-    "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra"
+    "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra",
+    "thumbnail": {
+      "path": "/assets/images/articles/theo-doi-truyen-dang-ra-640.webp",
+      "width": 640,
+      "height": 360
+    }
   },
   {
     "id": "lam-viec-tap-trung",

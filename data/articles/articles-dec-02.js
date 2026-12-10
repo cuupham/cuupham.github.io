@@ -2024,6 +2024,20 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "theo-doi-truyen-dang-ra",
+    "illustration": {
+      "path": "/assets/images/articles/theo-doi-truyen-dang-ra.webp",
+      "width": 1152,
+      "height": 648,
+      "alt": "Cuốn sách mở có dải đánh dấu trang, cạnh vài cuốn tiểu thuyết trên bàn.",
+      "caption": "Dải đánh dấu gợi lại chương đọc dở.",
+      "variants": [
+        {
+          "path": "/assets/images/articles/theo-doi-truyen-dang-ra-640.webp",
+          "width": 640,
+          "height": 360
+        }
+      ]
+    },
     "title": "Cách theo dõi truyện đang ra trên Tobirift",
     "date": "2026-12-02",
     "category": "Tin Tobirift",
@@ -2043,7 +2057,8 @@ export const ARTICLES_DEC_02 = [
       "<h2>Đọc lại và chỉnh trang đọc</h2>",
       "<ul><li>Nếu muốn đọc lại từ đầu, bấm “Đọc từ đầu” để xóa vị trí đã lưu và mở thẳng chương 1.</li><li>Nếu cần đổi cỡ chữ, giãn dòng, font chữ hoặc nền đọc, bấm “Aa” trong trang đọc. Trình duyệt sẽ nhớ các lựa chọn.</li></ul>",
       "<p>Một lỗi là bấm “Đọc từ đầu” khi đang tìm chương đọc dở. Vị trí trình duyệt đã lưu sẽ bị xóa. Nếu lần trước dừng giữa chương, hãy bấm “Đọc tiếp”.</p>",
-      `<details><summary>Cập nhật ngày 04/12/2026</summary><p>Trong đợt ngày 03/12, chương 411–420 khép tập 14 của Học Viện Muối Đen, Đội Tuần Hành Số Không và Người Vay Trọng Lượng.</p><ul><li>Học Viện Muối Đen: ${STORY_OVERVIEW.volumesByStory['hoc-vien-muoi-den']} tập, ${STORY_OVERVIEW.chaptersByStory['hoc-vien-muoi-den']} chương.</li><li>Đội Tuần Hành Số Không: ${STORY_OVERVIEW.volumesByStory['doi-tuan-hanh-so-khong']} tập, ${STORY_OVERVIEW.chaptersByStory['doi-tuan-hanh-so-khong']} chương.</li><li>Người Vay Trọng Lượng: ${STORY_OVERVIEW.volumesByStory['nguoi-vay-trong-luong']} tập, ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương.</li></ul><p>Số chương của các truyện hoàn thành khác trong kho lúc đó: Đổi chồng (${STORY_OVERVIEW.chaptersByStory['doi-chong']}), Kiếp Này Ta Dựng Lại Bình Minh (${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']}), Sân Trường Thiếu Một Nhịp Tim (${STORY_OVERVIEW.chaptersByStory['sieu-nang-hoc-duong']}), Tàn Chung Vấn Đạo (${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']}), Thành Phố Còn Một Người Đợi (${STORY_OVERVIEW.chaptersByStory['do-thi-hien-dai']}) và Khoản Chi Cho Người Chết (${STORY_OVERVIEW.chaptersByStory['trinh-tham-bi-an']}).</p></details>`,
+      `<details><summary>Cập nhật ngày 04/12/2026</summary><p>Trong đợt ngày 03/12, chương 411–420 khép tập 14 của Học Viện Muối Đen, Đội Tuần Hành Số Không và Người Vay Trọng Lượng.</p></details>`,
+      `<details><summary>Số chương của các truyện hoàn thành hiện tại</summary><ul><li>Học Viện Muối Đen: ${STORY_OVERVIEW.volumesByStory['hoc-vien-muoi-den']} tập, ${STORY_OVERVIEW.chaptersByStory['hoc-vien-muoi-den']} chương.</li><li>Đội Tuần Hành Số Không: ${STORY_OVERVIEW.volumesByStory['doi-tuan-hanh-so-khong']} tập, ${STORY_OVERVIEW.chaptersByStory['doi-tuan-hanh-so-khong']} chương.</li><li>Người Vay Trọng Lượng: ${STORY_OVERVIEW.volumesByStory['nguoi-vay-trong-luong']} tập, ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương.</li></ul><p>Số chương của các truyện hoàn thành khác trong kho hiện tại: Đổi chồng (${STORY_OVERVIEW.chaptersByStory['doi-chong']}), Kiếp Này Ta Dựng Lại Bình Minh (${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']}), Sân Trường Thiếu Một Nhịp Tim (${STORY_OVERVIEW.chaptersByStory['sieu-nang-hoc-duong']}), Tàn Chung Vấn Đạo (${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']}), Thành Phố Còn Một Người Đợi (${STORY_OVERVIEW.chaptersByStory['do-thi-hien-dai']}) và Khoản Chi Cho Người Chết (${STORY_OVERVIEW.chaptersByStory['trinh-tham-bi-an']}).</p></details>`,
       "<h2>Bắt đầu từ kho truyện</h2>",
       "<p>Khi đã đọc hết chương cuối của một truyện đang ra, hãy mở <a href=\"/truyen/\">Kho truyện Tobirift</a>. So số chương có nội dung trên thẻ với số chương bạn đã đọc. Nếu muốn chỉnh trang đọc trước khi vào chương, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
     ]
