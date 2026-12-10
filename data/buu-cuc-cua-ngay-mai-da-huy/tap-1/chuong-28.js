@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cha gọi cô tới uống nước. Cô kiểm miệng túi khép, phủ vạt áo mưa rồi ngồi xuống cạnh ông. Phong bì vẫn chưa sang tay, bản nháp vẫn chưa gửi, nhưng giữa bà và người cháu đã bớt một điều bị nói thay. Ngày chưa mở cửa cho cô đi ra; trong gian trường này, một cuộc nói chuyện đã có chỗ cho người nhận tự giữ câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân giữ phong bì trên lòng bàn tay để bà An xem địa chỉ mà chưa trao thư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi xe hiện ra, ông đứng lên từ từ, giữ tờ có giờ mới trong túi. Hôm nay không ai phải gọi ông quay lại buộc nốt bó hàng. Trên chuyền, người nhận đã có phiếu và giờ của mình. Ông bước lên xe, hỏi người lái xem buổi sau cũng có thể xuống chỗ vừa đi qua không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý giao đầu dây buộc bó hàng cho người nhận ca sau, tờ phiếu giao đã đặt xuống bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
