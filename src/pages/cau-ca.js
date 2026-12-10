@@ -150,7 +150,12 @@ function finishGame() {
   saveBest();
   status.textContent = 'Hết 10 lượt!';
   const counts = FISH_TYPES.map(({ name }, index) => `${name} ${catches[index]}`);
-  summary.textContent = `${score} điểm · Kỷ lục ${best} điểm. ${counts.join(' · ')}.`;
+  // The side HUD already shows these visually; include them when Replay
+  // receives focus so the result is still complete without seeing the HUD.
+  const totals = document.createElement('span');
+  totals.className = 'sr-only';
+  totals.textContent = `${score} điểm · Kỷ lục ${best} điểm. `;
+  summary.replaceChildren(totals, counts.join(' · ') + '.');
   startButton.textContent = 'Chơi lại';
   overlay.hidden = false;
   startButton.focus({ preventScroll: true });
