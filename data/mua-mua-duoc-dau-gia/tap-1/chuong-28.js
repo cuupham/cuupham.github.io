@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bản gửi hai trạm chiều ấy có một đường nối mới, phần chưa nhìn được vẫn đứt. Kèm theo là yêu cầu khảo sát sửa rãnh, phải có quyền đất, phương án đưa nước xuống và đánh giá tuyến. Nghi ghi ngày hẹn xét, để lời giải vừa tìm thấy bắt đầu một việc cụ thể thay vì kết thúc mọi câu hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đối chiếu ảnh từ lối cao, nhìn xuống rãnh ngang có cành gãy và đá nhỏ chắn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

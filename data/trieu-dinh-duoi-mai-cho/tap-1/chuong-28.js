@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi trở lên, ông nhờ người tập việc giữ bản đo sạch để trình cùng lời đã xem. Ông hẹn phiên sau mang cách ghi phần lối ra đọc, để người bán và người gánh nghe tại chỗ. Nhạn lấy rổ từ tay ông, trả bà bán rau. Bà nhấc rổ đặt lên đầu như mọi hôm. Lúc ra cửa bà đi đúng qua chỗ đường phấn vừa được vạch lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người coi thu cầm chiếc rổ mượn, nhích sang bên đường phấn để tránh người mang mắm đi ngược chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
