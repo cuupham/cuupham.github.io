@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tâm lên lầu với hai động tác để giữ trong đầu. Một người đã tì tay ở dưới dốc. Một người đã đi lên trước. Chỉ người đứng dưới kể lại, và phần chắc chắn của họ dừng ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang tờ mời gấp mặt có địa chỉ vào trong, còn Tâm đặt bút xuống và dời tờ giấy trắng sang bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
