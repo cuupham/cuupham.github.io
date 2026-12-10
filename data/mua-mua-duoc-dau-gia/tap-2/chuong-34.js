@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô rửa bát rồi trở về trạm. Ngoài vườn, những chiếc giỏ đã nằm đúng lô của ngày mai; buổi hái vẫn thuộc về cha, và phần việc của cô đã có một lối khác để tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi giữ đáy giỏ, còn Hà Lâm tháo lại quai vừa buộc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

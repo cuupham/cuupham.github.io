@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người đàn bà khép miệng, tay siết mảnh vải. Rồi bà chỉ phần hiên bên cạnh, nơi nước chưa che hết đường gạch. Vân đi vòng trên nền còn thấy được tới đó. Họ đứng gần hơn, đủ nói chuyện mà không hét qua một khoảng nước đã biến tiếng hỏi thăm thành tiếng gọi giao thư."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân đứng trên phần hiên còn thấy gạch, nói chuyện với người phụ nữ áo nâu bên cửa sắt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
