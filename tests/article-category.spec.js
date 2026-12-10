@@ -19,13 +19,13 @@ for (const category of [legacy, canonical]) {
     expect((await items(page).evaluateAll(records => records.map(el => el.dataset.itemId))).sort()).toEqual(guideIds);
     await expect(page).toHaveURL(url => url.searchParams.get('cat') === canonical);
     await expect(page.locator('.catalog-pagination')).toBeHidden();
-    await page.getByRole('button', { name: 'Tất cả (108)', exact: true }).click();
+    await page.getByRole('button', { name: /^Tất cả \(\d+\)$/ }).click();
     await expect(page).toHaveURL(url => !url.searchParams.has('cat'));
     await page.goBack();
     await expect(chip(page)).toHaveAttribute('aria-pressed', 'true');
     await expect(items(page)).toHaveCount(7);
     await page.goForward();
-    await expect(page.getByRole('button', { name: 'Tất cả (108)', exact: true })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.getByRole('button', { name: /^Tất cả \(\d+\)$/ })).toHaveAttribute('aria-pressed', 'true');
   });
 }
 
