@@ -192,6 +192,7 @@ function createTile(index) {
   button.addEventListener('keydown', event => {
     const direction = DIRECTIONS.find(({ key }) => key === event.key);
     if (direction) {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
       event.preventDefault();
       const next = neighbor(index, direction);
       if (next !== -1) selectTile(next);
