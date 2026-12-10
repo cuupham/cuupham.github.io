@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hạnh chọn gửi ý kiến sau ca; Vân chọn đến. Tờ giấy trước mắt vẫn nhạt, nhưng phía người giữ nó đã thay đổi: không còn ai được dùng vết mực ấy để nói một người sống tự ý quay lưng với lời mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi ở hành lang sáng, tạm dừng kiểm hồ sơ và chờ Định mang phiếu giao ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

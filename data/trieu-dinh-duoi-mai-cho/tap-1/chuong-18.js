@@ -22,3 +22,18 @@ export const CHUONG = {
     "Nhạn lấy chiếc rá úp lên rổ. Khi buông tay, cô nghe tiếng rá rung vì gió và tiếng viên ngói lành chạm vào viên kế trong tay người thợ. Phần mái còn dùng được đã nhẹ đi. Chỗ bày hàng cũng ít đi bằng một khoảng trời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thợ mộc gia cố mái chợ đã dỡ vài hàng ngói, Khuê chuyển ngói còn bà Từ Hạnh đứng sau ranh tre.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

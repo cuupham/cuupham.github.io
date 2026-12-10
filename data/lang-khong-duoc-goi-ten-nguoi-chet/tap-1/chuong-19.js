@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bữa cơm chậm một chút, nồi đã thôi bốc hơi. Thêu hâm lại phần canh trong lúc mẹ con rửa tay. Trên mảnh giấy mới treo có tên người ông và một khuôn mặt chưa biết. Tín nhìn nó rồi ngồi vào ăn, không đợi khoảng trống ấy được lấp mới nhận đây là chuyện nhà mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào chép tên ông ngoại từ lá thư; Tín dò từng nét bên tờ nháp có hình mặt tròn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

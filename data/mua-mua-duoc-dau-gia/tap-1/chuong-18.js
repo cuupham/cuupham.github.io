@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ở cổng vườn, cha đưa Nghi túi bầu non cho bữa canh đã hẹn lần sau. Cô nhận bằng tay không cầm hồ sơ. Hai bản đo vẫn khác nhau trong bìa, nhưng giờ cô biết đoạn nào mình không được phép nối liền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên ngắm từ lối cao, đối chiếu chân đế thước nước bị lún với dấu mốc trên trụ đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

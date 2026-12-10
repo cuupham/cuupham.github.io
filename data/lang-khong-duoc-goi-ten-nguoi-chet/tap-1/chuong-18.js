@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô từng lấy việc đọc được làm phần chắc nhất của nghề. Buổi sáng này, dòng quan trọng nhất trong sổ lại là dòng cô ghi mình chưa đọc được. Nó không trả công cho Đào, cũng không mở mép bồi. Nó giữ cho một khoảng thiếu chưa bị lấp bằng tay người đang nóng lòng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu, Đào và ông Sản đối chiếu cuốn gia phả với sổ tiền cơm dưới ánh sáng bên cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

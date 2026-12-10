@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến khách sau lưng họ tắt dải đèn của lượt thuê cũ. Kha quay nhìn một lần rồi bước tới đường bảo dưỡng. Đoàn đã trả được bến bằng một lượt chuyển đúng phép; từ ngày mai, chỗ nằm mới sẽ cần một thỏa thuận khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng sau lan can quan sát khi toa sáu lăn chậm qua đoạn đường bảo dưỡng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

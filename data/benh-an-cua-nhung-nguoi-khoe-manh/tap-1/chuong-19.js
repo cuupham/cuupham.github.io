@@ -25,3 +25,18 @@ export const CHUONG = {
     "“Nếu người ta bỏ qua dòng này thì đánh dấu ở đâu?” người giữ bàn hỏi. Tâm chỉ chỗ ghi đã báo, rồi để người ấy tự chọn cách gạch giờ còn trống. Người cần khám vừa giữ được lượt của mình. Trong lịch của Tâm, nửa giờ ấy lại trắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch019.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bùi Tâm đưa tờ hẹn mới tới quầy; người tiếp nhận đặt bút cạnh dòng giờ thứ hai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch019-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
