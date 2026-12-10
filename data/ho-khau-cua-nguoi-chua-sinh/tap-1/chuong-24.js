@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy, lúc nhặt rau, Miên nghe Túc hẹn giờ lấy giày với người thợ qua điện thoại. Cậu đọc rõ tên mình, người bên kia đọc lại rồi dặn mang phiếu. Không có máy nào xác nhận cậu là ai; ngày mai vẫn còn tiết thể dục, và một người đã nhận sẽ trả cậu đôi giày đúng hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc mang dép, gửi đôi giày hở đế cho người thợ sửa; Miên trả tiền phần sửa đã hứa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

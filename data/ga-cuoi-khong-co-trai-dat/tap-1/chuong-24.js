@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đường kho mở lại. Kha đẩy xe rỗng về chậm hơn buổi đi, nghe bánh vừa sửa quay đều. Họ đã giao hết hàng, nhưng phí sao hồ sơ phải chờ cộng nốt ca phân loại; không ai còn lấy công dự tính để trả cho việc chưa đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha quỳ ngoài xe đã chèn bánh, nhìn dải vải quấn sát trục bánh trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
