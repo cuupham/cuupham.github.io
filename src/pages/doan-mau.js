@@ -20,6 +20,7 @@ const overlay = document.querySelector('#game-overlay');
 const gameStatus = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const start = document.querySelector('#start');
+const toolbarReplay = deck.querySelector('[data-game-restart="start"]');
 const status = document.querySelector('#round-status');
 const scoreOutput = document.querySelector('#score');
 const roundOutput = document.querySelector('#round');
@@ -193,6 +194,14 @@ start.addEventListener('click', () => {
 
 choices.forEach(button => {
   button.addEventListener('click', () => endRound(button.dataset.color));
+});
+
+deck.addEventListener('keydown', event => {
+  if (event.key !== 'Enter' || !event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
+  // Native Enter clicks on every keydown, including repeats after this game moves focus.
+  if (event.target === start || event.target === toolbarReplay || choices.includes(event.target)) {
+    event.preventDefault();
+  }
 });
 
 playArea.addEventListener('keydown', event => {
