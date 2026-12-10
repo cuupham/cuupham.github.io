@@ -48,6 +48,8 @@ let turnResolved;
 let frameId;
 let pausedAt;
 let audio;
+let shortcutSpaceHeld = false;
+let shortcutSpaceRelease;
 
 const sky = ctx.createLinearGradient(0, 0, 0, GROUND);
 sky.addColorStop(0, '#122c3a');
@@ -294,13 +296,43 @@ function start() {
 
 startButton.addEventListener('click', start);
 restartButton.addEventListener('click', start);
-jumpButton.addEventListener('click', jump);
+jumpButton.addEventListener('click', event => {
+  if (shortcutSpaceRelease && event.detail === 0) {
+    shortcutSpaceRelease = undefined;
+    return;
+  }
+  jump();
+});
+jumpButton.addEventListener('keyup', event => {
+  if (event.code !== 'Space' || !shortcutSpaceHeld) return;
+  shortcutSpaceHeld = false;
+  // Only this Space release can generate the click to ignore. While it is
+  // held, other native actions (such as Enter) must still work.
+  shortcutSpaceRelease = event;
+  setTimeout(() => {
+    if (shortcutSpaceRelease === event) shortcutSpaceRelease = undefined;
+  }, 0);
+});
+jumpButton.addEventListener('blur', () => {
+  shortcutSpaceHeld = false;
+  shortcutSpaceRelease = undefined;
+});
 court.addEventListener('pointerdown', event => {
   if (event.isPrimary && event.button === 0) jump();
 });
 document.addEventListener('keydown', event => {
-  if (event.code !== 'Space' || board.dataset.phase !== 'playing' ||
+  if (event.target === jumpButton && event.code === 'Enter') shortcutSpaceRelease = undefined;
+  if (event.code !== 'Space' || board.dataset.phase !== 'playing' || event.defaultPrevented ||
       event.target.closest('button:not(#jump), a, input, textarea, select, [contenteditable]')) return;
+  if (event.ctrlKey || event.altKey || event.metaKey) {
+    // Releasing the modifier before Space can produce a click with no modifier
+    // flags. Remember the keydown without canceling the browser's shortcut.
+    if (event.target === jumpButton) shortcutSpaceHeld = true;
+    return;
+  }
+  if (event.repeat && shortcutSpaceHeld) return;
+  shortcutSpaceHeld = false;
+  shortcutSpaceRelease = undefined;
   event.preventDefault();
   if (!event.repeat) jump();
 });
