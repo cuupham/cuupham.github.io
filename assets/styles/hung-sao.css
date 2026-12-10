@@ -4,6 +4,18 @@
   --game-inline-limit: 42rem;
   --star-gap: clamp(.375rem, 1vw, .875rem);
   --star-field: min(100%, calc(max(12rem, 100svh - 12rem) * 21 / 19));
+  --star-paper: light-dark(#fff5e3, #232d48);
+  --star-ink: light-dark(#25354e, #fff0d6);
+  --star-muted: light-dark(#555d6c, #c5cbdc);
+  --star-edge: light-dark(#77667f, #8590aa);
+  --star-seam: light-dark(#b66e62, #da9a8d);
+  --star-wash: light-dark(#f2e2d6, #334161);
+  --star-shadow: light-dark(#77667f36, #0d172cba);
+  --star-urgent: light-dark(#8e421f, #ffcc88);
+  --focus: light-dark(#315d7a, #ffcead);
+  --game-cta-bg: #a23937;
+  --game-cta-hover: #8d2f34;
+  --game-cta-active: #76272d;
 }
 
 .hung-sao-game .game-heading { margin-block-end: .625rem; }
@@ -22,7 +34,7 @@
   grid-area: board;
   min-inline-size: 0;
   border-radius: var(--control-radius);
-  box-shadow: var(--shadow-game);
+  box-shadow: 0 0 0 1px var(--star-edge), 0 3px var(--star-shadow);
 }
 
 .hung-sao-deck .hung-sao-hud {
@@ -32,6 +44,9 @@
   padding: 0;
   margin: 0;
   border-radius: var(--control-radius);
+  border-color: var(--star-edge);
+  background: var(--star-paper);
+  box-shadow: inset 0 2px var(--star-seam), 0 2px var(--star-shadow);
 }
 
 .hung-sao-hud .stat-chip {
@@ -43,11 +58,12 @@
   border-radius: 0;
   align-content: center;
   text-align: center;
+  background: transparent;
 }
 
-.hung-sao-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
-.hung-sao-hud .stat-chip > span { letter-spacing: normal; }
-.hung-sao-hud .stat-chip output { font-size: clamp(.9375rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
+.hung-sao-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--star-edge); }
+.hung-sao-hud .stat-chip > span { color: var(--star-muted); letter-spacing: normal; }
+.hung-sao-hud .stat-chip output { color: var(--star-ink); font-size: clamp(.9375rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
 .hung-sao-hud #timer { white-space: nowrap; }
 
 .hung-sao-side { grid-area: actions; min-width: 0; }
@@ -65,18 +81,60 @@
 .hung-sao-side .hung-sao-guide {
   min-height: 2.7em;
   margin: .375rem 0 0;
-  color: var(--muted);
+  color: var(--star-muted);
   font-size: var(--font-sm);
   line-height: 1.35;
 }
+.hung-sao-guide span { display: block; }
+.hung-sao-guide strong { color: var(--star-ink); font-weight: var(--weight-ui, 600); }
+.hung-sao-guide kbd { font: inherit; white-space: nowrap; }
 
 .hung-sao-deck .game-overlay {
   grid-template-columns: minmax(0, min(100%, 26rem));
   padding: .375rem;
+  background: #12193175;
 }
-.hung-sao-deck .overlay-panel { padding: .625rem; gap: .375rem; }
-.hung-sao-deck .game-end-links { gap: .25rem; }
-.hung-sao-deck .game-end-links > a { padding-inline: .4375rem; }
+.hung-sao-deck .overlay-panel {
+  padding: .625rem;
+  gap: .375rem;
+  border-color: var(--star-edge);
+  background: var(--star-paper);
+  color: var(--star-ink);
+  box-shadow: inset 0 2px var(--star-seam), 0 3px var(--star-shadow);
+}
+.hung-sao-deck .overlay-sub { color: var(--star-muted); }
+.hung-sao-deck .game-end-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 14rem);
+  gap: .25rem;
+}
+.hung-sao-deck .game-end-links > a { min-width: 0; padding-inline: .375rem; }
+
+/* The HUD and existing screen-reader status already present the record. */
+.hung-sao-game [data-game-end] .game-end-record { display: none; }
+.hung-sao-game:has(#game-overlay[data-game-end]:not([hidden]))
+  .game-toolbar > :is(.game-toolbar-library, [data-game-restart]) { visibility: hidden; }
+.hung-sao-game :is(.game-toolbar > :is(button, a), .game-end-links > a) {
+  border-color: var(--star-edge);
+  background: var(--star-paper);
+  color: var(--star-ink);
+}
+.hung-sao-game :is(.game-toolbar > :is(button, a), .game-end-links > a):hover {
+  border-color: var(--star-edge);
+  background: var(--star-wash);
+  color: var(--star-ink);
+}
+.hung-sao-game .game-toolbar > .game-fullscreen[aria-pressed="true"] {
+  border-color: var(--star-seam);
+  background: var(--star-wash);
+  color: var(--star-ink);
+}
+.hung-sao-game :is(#start, #restart, #sky) { -webkit-tap-highlight-color: transparent; }
+.hung-sao-game .overlay-panel :is(button, a):focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
 
 @media (max-width: 39.99rem) {
   .hung-sao-page { --gutter: .75rem; }
@@ -99,15 +157,16 @@
 
   .hung-sao-deck .hung-sao-hud { grid-template-columns: minmax(0, 1fr); }
   .hung-sao-hud .stat-chip { padding-block: .625rem; }
-  .hung-sao-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .hung-sao-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--star-edge); }
 
   .hung-sao-side .game-toolbar { display: grid; grid-template-columns: minmax(0, 1fr); }
   .hung-sao-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
   .hung-sao-side .hung-sao-guide {
     padding: .5rem;
-    border: 1px solid var(--line);
+    border: 1px solid var(--star-edge);
     border-radius: var(--control-radius);
-    background: var(--surface);
+    background: var(--star-paper);
+    box-shadow: inset 0 2px var(--star-seam), 0 2px var(--star-shadow);
   }
 }
 
@@ -135,6 +194,10 @@
   .hung-sao-game[data-game-id] { --star-reserve: 5.5rem; }
 }
 
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 21rem) {
+  .hung-sao-side .hung-sao-guide { padding-block: .375rem; }
+}
+
 .hung-sao-game[data-game-id]:fullscreen { padding-block: .5rem; }
 .hung-sao-game[data-game-id]:fullscreen .hung-sao-deck { margin-block-start: .25rem; }
 
@@ -142,20 +205,14 @@
   .hung-sao-game[data-game-id]:fullscreen { --star-reserve: 1.5rem; }
 }
 
-.hung-sao-game .hung-sao-hud [data-urgent] { color: var(--accent); }
+.hung-sao-game .hung-sao-hud [data-urgent] { color: var(--star-urgent); }
 
 .hung-sao-sky {
   display: block;
   width: 100%;
   height: auto;
-  background:
-    radial-gradient(circle at 13% 14%, #a7bcdf 1px, transparent 2px),
-    radial-gradient(circle at 79% 12%, #adc4eb 1px, transparent 2px),
-    radial-gradient(circle at 33% 32%, #8ea5ce 1px, transparent 2px),
-    radial-gradient(circle at 65% 46%, #8ea5ce 1px, transparent 2px),
-    radial-gradient(circle at 18% 66%, #7e95c0 1px, transparent 2px),
-    radial-gradient(circle at 89% 74%, #7e95c0 1px, transparent 2px),
-    linear-gradient(#0c1530, #1c3359);
+  background: url(/assets/images/games/hung-sao/sky.svg?v=01679b967954) center / 100% 100% no-repeat,
+    linear-gradient(#11172f, #3c3b61);
 }
 
 .hung-sao-sky:focus-visible { outline: 2px solid #b7e7ff; outline-offset: -3px; }

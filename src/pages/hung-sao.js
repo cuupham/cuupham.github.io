@@ -33,6 +33,7 @@ let round;
 let audio;
 let best = loadBest();
 bestOutput.value = best;
+const basketSprite = createBasketSprite();
 
 function loadBest() {
   try {
@@ -118,26 +119,60 @@ function drawRock(radius) {
   context.fill();
 }
 
-function drawBasket(x) {
-  const left = x - BASKET_WIDTH / 2;
-  const right = x + BASKET_WIDTH / 2;
-  context.fillStyle = '#304972';
-  context.fillRect(0, basketY + 29, sky.width, 2);
-
-  context.beginPath();
-  context.moveTo(left, basketY);
-  context.lineTo(right, basketY);
-  context.lineTo(right - 9, basketY + 25);
-  context.lineTo(left + 9, basketY + 25);
-  context.closePath();
-  context.fillStyle = '#65b1dc';
-  context.fill();
-  context.fillStyle = '#4c97c4';
-  for (let offset = 16; offset < BASKET_WIDTH - 12; offset += 12) {
-    context.fillRect(left + offset, basketY + 5, 3, 18);
+function createBasketSprite() {
+  // Paint once in logical pixels. Its first row is the real catch rim, so
+  // no art extends beyond the original collision width or above basketY.
+  const sprite = document.createElement('canvas');
+  sprite.width = BASKET_WIDTH;
+  sprite.height = 25;
+  const ink = sprite.getContext('2d');
+  const right = sprite.width;
+  const bottom = sprite.height;
+  ink.beginPath();
+  ink.moveTo(1, 4);
+  ink.lineTo(right - 1, 4);
+  ink.lineTo(right - 8, bottom - 7);
+  ink.quadraticCurveTo(right - 10, bottom, right - 17, bottom);
+  ink.lineTo(17, bottom);
+  ink.quadraticCurveTo(10, bottom, 8, bottom - 7);
+  ink.closePath();
+  ink.fillStyle = '#315971';
+  ink.fill();
+  ink.save();
+  ink.clip();
+  ink.fillStyle = '#498ba1';
+  ink.fillRect(0, 4, right, 11);
+  ink.fillStyle = '#417689';
+  ink.fillRect(0, 15, right, 6);
+  ink.lineWidth = 1.5;
+  ink.strokeStyle = '#244c65';
+  ink.beginPath();
+  for (let x = 8; x < right; x += 8) {
+    ink.moveTo(x, 6);
+    ink.lineTo(x + (right / 2 - x) * .29, bottom);
   }
-  context.fillStyle = '#b7e7ff';
-  context.fillRect(left, basketY, BASKET_WIDTH, 5);
+  ink.stroke();
+  ink.strokeStyle = '#77acb7';
+  ink.beginPath();
+  ink.moveTo(0, 10);
+  ink.quadraticCurveTo(right / 2, 15, right, 10);
+  ink.moveTo(0, 16);
+  ink.quadraticCurveTo(right / 2, 22, right, 16);
+  ink.stroke();
+  ink.restore();
+  ink.fillStyle = '#28445f';
+  ink.fillRect(0, 2, right, 4);
+  ink.fillStyle = '#cdeee6';
+  ink.fillRect(0, 0, right, 2);
+  ink.fillStyle = '#73aab9';
+  ink.fillRect(2, 3, right - 4, 2);
+  return sprite;
+}
+
+function drawBasket(x) {
+  context.fillStyle = '#455176';
+  context.fillRect(0, basketY + 29, sky.width, 2);
+  context.drawImage(basketSprite, x - BASKET_WIDTH / 2, basketY);
 }
 
 function draw() {
