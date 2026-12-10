@@ -44,10 +44,6 @@ const distanceOutput = document.querySelector('#distance');
 const livesOutput = document.querySelector('#lives');
 const bestOutput = document.querySelector('#best');
 
-const sky = context.createLinearGradient(0, 0, 0, GROUND);
-sky.addColorStop(0, '#234451');
-sky.addColorStop(1, '#9db698');
-
 let round;
 let lastFrame;
 let pointer;
@@ -133,7 +129,8 @@ function revealRace(primary, ...companions) {
     last = rect.bottom;
   }
   const delta = first < top ? first - top : Math.max(0, last - bottom);
-  if (delta) scroller.scrollBy({ top: delta, behavior: 'instant' });
+  // Native scrolling can round to whole pixels at enlarged text sizes.
+  if (delta) scroller.scrollBy({ top: delta < 0 ? Math.floor(delta) : Math.ceil(delta), behavior: 'instant' });
 }
 
 function focusActionSurface() {
@@ -266,115 +263,177 @@ function tick(now) {
   if (isPlaying()) requestAnimationFrame(tick);
 }
 
-function fillEllipse(color, x, y, rx, ry) {
-  context.fillStyle = color;
-  context.beginPath();
-  context.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
-  context.fill();
+function paintShape(ctx, path, fill, stroke, weight = 2) {
+  if (fill) {
+    ctx.fillStyle = fill;
+    ctx.fill(path);
+  }
+  if (stroke) {
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = weight;
+    ctx.stroke(path);
+  }
 }
 
-function drawHills(color, base, size, scroll) {
-  context.fillStyle = color;
-  context.beginPath();
-  context.moveTo(0, GROUND);
-  for (let x = 0; x <= width; x += 8) {
-    const offset = x + scroll;
-    const rise = Math.sin(offset / 87) + .45 * Math.sin(offset / 37);
-    context.lineTo(x, base + rise * size);
-  }
-  context.lineTo(width, GROUND);
-  context.fill();
+function artLayer(layerWidth, layerHeight, draw) {
+  const layer = document.createElement('canvas');
+  layer.width = layerWidth;
+  layer.height = layerHeight;
+  const ctx = layer.getContext('2d');
+  ctx.lineJoin = 'round';
+  ctx.lineCap = 'round';
+  draw(ctx);
+  return layer;
 }
+
+function createTrackArt() {
+  const sky = artLayer(width, GROUND, ctx => {
+    const dawn = ctx.createLinearGradient(0, 0, 0, GROUND);
+    dawn.addColorStop(0, '#465373');
+    dawn.addColorStop(.56, '#c88480');
+    dawn.addColorStop(1, '#efbc96');
+    ctx.fillStyle = dawn;
+    ctx.fillRect(0, 0, width, GROUND);
+    ctx.fillStyle = '#fbd7a5';
+    ctx.beginPath();
+    ctx.arc(473, 99, 47, 0, Math.PI * 2);
+    ctx.fill();
+    paintShape(ctx, new Path2D('M0 81Q95 57 220 73Q261 75 319 69Q285 92 187 91L0 104Z M547 120Q583 107 640 109V128Q595 124 547 120Z'), '#d0a1a1');
+    paintShape(ctx, new Path2D('M0 178Q62 147 111 160L170 127L220 177Q276 169 315 190L380 152L428 164L486 132L557 166Q597 145 640 157V295H0Z'), '#9b7c88');
+    paintShape(ctx, new Path2D('M109 163L170 127L206 162L171 150L154 155Z M427 166L487 132L524 149L489 146L468 157Z'), '#c89a99');
+  });
+  // Edge profiles match so each small layer loops without clipping or a seam.
+  const ridges = artLayer(width, GROUND, ctx => {
+    paintShape(ctx, new Path2D('M0 226 C62 222 81 168 142 185 S234 243 293 227 S347 182 411 204 S501 219 547 210 S603 225 640 226 V295 H0Z'), '#6c7385');
+    paintShape(ctx, new Path2D('M39 211Q105 177 144 185Q168 191 191 214Q133 196 105 207Z M308 220Q364 192 411 204Q440 214 469 215Q399 213 372 219Z'), '#8e818c');
+  });
+  const bank = artLayer(width, GROUND - 220, ctx => {
+    paintShape(ctx, new Path2D('M0 46Q37 45 70 31Q105 20 152 33Q207 48 259 36Q302 27 339 38Q388 50 430 35Q477 21 525 34Q590 44 640 46V75H0Z'), '#566d66');
+    paintShape(ctx, new Path2D('M0 63Q70 65 125 51Q174 42 229 52Q299 69 355 58Q401 50 435 62Q485 69 530 56Q572 44 640 63V75H0Z'), '#394d4b');
+    paintShape(ctx, new Path2D('M18 65L13 55L21 59L24 49L29 63Z M153 57L150 46L157 52L166 45L163 54Z M482 64L478 50L487 58L490 51L495 64Z M566 62L561 51L570 57L574 48L578 62Z'), '#394d4b');
+  });
+  const dirt = artLayer(width, height - GROUND, ctx => {
+    ctx.fillStyle = '#a76e59';
+    ctx.fillRect(0, 0, width, height - GROUND);
+    ctx.fillStyle = '#daa581';
+    ctx.fillRect(0, 0, width, 4);
+    paintShape(ctx, new Path2D('M0 34Q130 20 265 40T515 42Q585 36 640 41V67Q563 57 494 60T244 59Q122 44 0 62Z'), '#bd8065');
+    ctx.fillStyle = '#996354';
+    ctx.fillRect(0, 75, width, height - GROUND - 75);
+  });
+  return { sky, ridges, bank, dirt };
+}
+
+const horseInk = '#2b293a';
+const horseCoat = '#d18956';
+const horseShadow = '#9f543f';
+const horseMane = '#523748';
+
+function drawCelLeg(ctx, x, stride, tuck, far) {
+  const front = x > 0;
+  const footX = x + stride + tuck * (front ? -13 : 14);
+  const footY = -2 - tuck * (front ? 20 : 13) - Math.max(0, stride) * .28;
+  const path = new Path2D();
+  path.moveTo(x, -39);
+  path.quadraticCurveTo(x + stride * .31 + tuck * (front ? 11 : -6), -20, footX, footY);
+  paintShape(ctx, path, null, horseInk, far ? 9 : 10);
+  paintShape(ctx, path, null, far ? horseShadow : horseCoat, far ? 5 : 6);
+  ctx.fillStyle = horseInk;
+  ctx.fillRect(footX - 3, footY - 1, 8, 4);
+}
+
+function createHorseArt() {
+  const body = new Path2D('M-33-46C-28-55-20-56-12-53L9-50Q18-62 24-72L30-86L36-80L39-85L42-77L52-68Q58-63 51-56L45-55L35-59Q35-40 24-32C14-24 2-27-6-29L-20-28Q-35-29-35-39Z');
+  const undercoat = new Path2D('M-34-40Q-26-40-20-34Q-7-40 9-38Q23-38 35-59Q34-40 24-32Q14-25-6-29L-20-28Q-34-30-34-40Z');
+  const lit = new Path2D('M-27-47Q-20-55-9-50Q2-47 8-47Q-17-44-25-39Z M14-49Q24-63 29-72L37-76Q33-68 30-60L23-51Z');
+  const mane = new Path2D('M37-77L30-79Q24-77 20-69Q14-70 11-64L15-62Q3-60 0-53L12-54L7-46Q17-47 25-56Q26-64 35-71L41-73Z');
+  const blaze = new Path2D('M40-75L45-73L46-68L52-64Q54-60 50-58L45-59L43-65Z');
+  const band = new Path2D('M27-61L30-60L34-52L31-46L28-51Z M29-49Q24-47 19-42L20-48L15-49Q21-53 28-53Z');
+  const eye = new Path2D('M40-70Q43-72 45-69Q44-66 41-67Z');
+  const glint = new Path2D('M43-70a1 1 0 1 0 .01 0Z');
+  const nostril = new Path2D('M51-63a1.4 1.25 0 1 0 .01 0Z');
+  const innerEar = new Path2D('M31-82L34-79L30-76Z');
+  return artLayer(120 * 8, 96 * 2, ctx => {
+    for (let pose = 0; pose < 16; pose++) {
+      // Frame 0 is planted; the next eight cycle the stride; seven tuck into the real jump.
+      const isJump = pose >= 9;
+      const step = isJump || pose === 0 ? 0 : Math.sin((pose - 1) * Math.PI / 4) * 13;
+      const tuck = isJump ? (pose - 8) / 7 : 0;
+      const sway = isJump ? tuck * 5 : step * .28;
+      ctx.save();
+      ctx.translate((pose % 8) * 120 + 60, Math.floor(pose / 8) * 96 + 90);
+      drawCelLeg(ctx, -21, -step, tuck, true);
+      drawCelLeg(ctx, 19, step, tuck, true);
+      const tail = new Path2D(
+        `M-28-45Q-39-53-49 ${-46 + sway}L-58 ${-47 + sway}L-51 ${-40 + sway}
+         L-57 ${-36 + sway}L-47 ${-37 + sway}L-51 ${-31 + sway}Q-40-34-29-37Z`
+      );
+      paintShape(ctx, tail, horseMane, horseInk, 2.5);
+      paintShape(ctx, body, horseCoat, horseInk, 2.5);
+      paintShape(ctx, undercoat, horseShadow);
+      paintShape(ctx, lit, '#efb679');
+      drawCelLeg(ctx, -18, step, tuck, false);
+      drawCelLeg(ctx, 21, -step, tuck, false);
+      paintShape(ctx, mane, horseMane, horseInk, 1.35);
+      paintShape(ctx, blaze, '#ffe5b8');
+      paintShape(ctx, innerEar, '#f6bd92');
+      paintShape(ctx, band, '#548788', horseInk, 1.2);
+      paintShape(ctx, eye, horseInk);
+      paintShape(ctx, glint, '#fff9dd');
+      paintShape(ctx, nostril, horseMane);
+      ctx.restore();
+    }
+  });
+}
+
+const trackArt = createTrackArt();
+const horseArt = createHorseArt();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 function drawTrack(distance) {
   const scroll = distance * PIXELS_PER_METER;
-  context.fillStyle = sky;
-  context.fillRect(0, 0, width, height);
-  fillEllipse('#ffe2a1', 483, 88, 37, 37);
-  drawHills('#648e85', 190, 33, scroll * .12);
-  drawHills('#407268', 245, 23, scroll * .25);
-
-  context.fillStyle = '#496d48';
-  context.fillRect(0, GROUND - 12, width, 12);
-  context.fillStyle = '#b77547';
-  context.fillRect(0, GROUND, width, height - GROUND);
-  context.fillStyle = '#d49a63';
-  context.fillRect(0, GROUND, width, 6);
-  for (let x = -(scroll % 84); x < width; x += 84) {
-    context.fillRect(x, GROUND + 35, 29, 3);
-    context.fillRect(x + 30, GROUND + 64, 42, 3);
+  const midOffset = reducedMotion.matches ? 0 : Math.floor(scroll * .13) % width;
+  const nearOffset = reducedMotion.matches ? 0 : Math.floor(scroll * .33) % width;
+  context.drawImage(trackArt.sky, 0, 0);
+  context.drawImage(trackArt.ridges, -midOffset, 0);
+  if (midOffset) context.drawImage(trackArt.ridges, width - midOffset, 0);
+  context.drawImage(trackArt.bank, -nearOffset, 220);
+  if (nearOffset) context.drawImage(trackArt.bank, width - nearOffset, 220);
+  context.drawImage(trackArt.dirt, 0, GROUND);
+  context.fillStyle = '#c78d72';
+  for (let x = -(scroll % 122); x < width; x += 122) {
+    context.fillRect(x, GROUND + 21, 24, 2);
+    context.fillRect(x + 49, GROUND + 62, 34, 2);
   }
 }
 
 function drawFence(fence) {
   const x = HOOF_X + fenceOffset(fence);
   if (x + FENCE_WIDTH < 0 || x > width) return;
-  context.fillStyle = fence.hit ? '#7e5141' : '#633e33';
-  context.fillRect(x, GROUND - FENCE_HEIGHT, 5, FENCE_HEIGHT);
-  context.fillRect(x + FENCE_WIDTH - 5, GROUND - FENCE_HEIGHT, 5, FENCE_HEIGHT);
-  context.fillStyle = fence.hit ? '#c89e7c' : '#fff1ce';
-  context.fillRect(x, GROUND - FENCE_HEIGHT, FENCE_WIDTH, 9);
-  context.fillRect(x, GROUND - FENCE_HEIGHT + 16, FENCE_WIDTH, 7);
-  context.fillStyle = '#a34737';
-  context.fillRect(x + 6, GROUND - FENCE_HEIGHT, 5, 9);
-  context.fillRect(x + 14, GROUND - FENCE_HEIGHT, 5, 9);
-}
-
-function drawLeg(x, stride, lift, color) {
-  context.strokeStyle = color;
-  context.lineWidth = 6;
-  context.lineCap = 'round';
-  context.beginPath();
-  context.moveTo(x, -30);
-  context.lineTo(x + stride * .4 + lift * 3, -15);
-  context.lineTo(x + stride, -3 - lift * 11);
-  context.stroke();
+  const top = GROUND - FENCE_HEIGHT;
+  context.fillStyle = fence.hit ? '#75504a' : '#3a2d3a';
+  context.fillRect(x, top, 5, FENCE_HEIGHT);
+  context.fillRect(x + FENCE_WIDTH - 5, top, 5, FENCE_HEIGHT);
+  context.fillRect(x, top, FENCE_WIDTH, 11);
+  context.fillRect(x, top + 16, FENCE_WIDTH, 8);
+  context.fillStyle = fence.hit ? '#b39179' : '#ffdfa9';
+  context.fillRect(x + 1, top + 1, FENCE_WIDTH - 2, 8);
+  context.fillRect(x + 2, top + 17, FENCE_WIDTH - 4, 5);
+  context.fillStyle = '#9d4948';
+  context.fillRect(x + 6, top + 1, 4, 8);
+  context.fillRect(x + 14, top + 1, 4, 8);
 }
 
 function drawHorse(distance, elevation) {
-  const stride = round ? Math.sin(distance * 1.35) * 14 : 0;
-  fillEllipse('rgba(64, 42, 34, .3)', HORSE_X, GROUND + 4, 42 - elevation * .2, 5);
-  context.save();
-  context.translate(HORSE_X, GROUND - elevation);
-
-  const coat = '#d5874e';
-  const mane = '#57362d';
-  const tuck = elevation / JUMP_HEIGHT;
-  drawLeg(-21, -stride + tuck * 13, tuck, mane);
-  drawLeg(20, stride - tuck * 15, tuck, mane);
-
-  context.strokeStyle = mane;
-  context.lineWidth = 7;
-  context.lineCap = 'round';
+  const pose = elevation > 1
+    ? 8 + Math.ceil(7 * elevation / JUMP_HEIGHT)
+    : round && !reducedMotion.matches ? 1 + Math.floor(distance * 1.35 * 4 / Math.PI) % 8 : 0;
+  context.fillStyle = '#583c46';
   context.beginPath();
-  context.moveTo(-24, -43);
-  context.quadraticCurveTo(-41, -48, -49, -27 + stride * .3);
-  context.stroke();
-
-  fillEllipse(coat, -2, -37, 31, 15);
-  context.fillStyle = mane;
-  context.beginPath();
-  context.moveTo(8, -47);
-  context.quadraticCurveTo(12, -69, 29, -74);
-  context.lineTo(33, -56);
+  context.ellipse(HORSE_X, GROUND + 5, 40 - elevation * .17, 4, 0, 0, Math.PI * 2);
   context.fill();
-  context.fillStyle = coat;
-  context.beginPath();
-  context.moveTo(12, -43);
-  context.lineTo(28, -73);
-  context.lineTo(29, -83);
-  context.lineTo(36, -74);
-  context.lineTo(50, -63);
-  context.quadraticCurveTo(53, -57, 46, -56);
-  context.lineTo(34, -61);
-  context.lineTo(27, -39);
-  context.fill();
-  fillEllipse(mane, 37, -68, 2.2, 2.2);
-  fillEllipse('#f5d3a0', 46, -61, 4.5, 3);
-
-  drawLeg(-19, stride + tuck * 13, tuck, coat);
-  drawLeg(19, -stride - tuck * 15, tuck, coat);
-  context.restore();
+  context.drawImage(horseArt, (pose % 8) * 120, Math.floor(pose / 8) * 96, 120, 96,
+    HORSE_X - 60, GROUND - elevation - 90, 120, 96);
 }
 
 function render() {
