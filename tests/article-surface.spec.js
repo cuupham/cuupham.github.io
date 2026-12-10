@@ -91,7 +91,6 @@ test('story overview reuses three readable cover images at 390px', async ({ page
 
 for (const [id, height, alt] of [
   ['huong-dan-doc-truyen', 328, /Cài đặt đọc/],
-  ['theo-doi-truyen-dang-ra', 320, /Lọc theo trạng thái/],
   ['tim-truyen-theo-the-loai', 328, /Lọc theo thể loại/],
 ]) {
   test(`article guide renders the ${id} diagram without overflow at 320px`, async ({ page }) => {
@@ -117,7 +116,7 @@ for (const theme of ['light', 'dark']) {
   test(`article keyboard focus ring stays inside the desktop TOC in ${theme}`, async ({ page }) => {
     await page.setViewportSize({ width: 1363, height: 936 });
     await page.addInitScript(value => localStorage.setItem('tobirift-theme', value), theme);
-    await page.goto('/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra');
+    await page.goto('/bai-viet/bai-viet.html?bai=cham-soc-giay-da');
     const links = page.locator('.article-toc a');
     await links.first().press('Tab');
     const focused = links.nth(1);
@@ -159,7 +158,7 @@ test('reader help articles match the current font choices and linked light and d
 });
 
 test('legacy reader guide preserves a section bookmark without accepting a different article id', async ({ page }) => {
-  await page.goto('/bai-viet-huong-dan-doc-truyen.html?bai=theo-doi-truyen-dang-ra#chinh-trang-doc');
+  await page.goto('/bai-viet-huong-dan-doc-truyen.html?bai=cham-soc-giay-da#chinh-trang-doc');
   await expect(page).toHaveURL(/\/bai-viet\/bai-viet\.html\?bai=huong-dan-doc-truyen#chinh-trang-doc$/);
   await expect(page.getByRole('heading', { name: 'Chỉnh trang đọc', exact: true })).toBeInViewport();
 });
@@ -205,9 +204,9 @@ for (const [width, theme] of [[1440, 'dark'], [320, 'light']]) {
 
 test('article TOC follows fast forward and reverse scroll jumps', async ({ page }) => {
   await page.setViewportSize({ width: 1363, height: 936 });
-  await page.goto('/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra');
+  await page.goto('/bai-viet/bai-viet.html?bai=cham-soc-giay-da');
   const toc = page.getByRole('navigation', { name: 'Mục lục bài viết' });
-  await expect(toc.getByRole('link')).toHaveCount(5);
+  await expect(toc.getByRole('link')).toHaveCount(6);
   const active = toc.locator('a[aria-current="true"]');
   await expect(active).toHaveCount(0);
   await page.evaluate(() => document.fonts.ready);
@@ -222,28 +221,28 @@ test('article TOC follows fast forward and reverse scroll jumps', async ({ page 
     await expect(active).toHaveAttribute('href', `#${id}`);
   }
 
-  await jumpToHeading('xem-ngay-va-so-chuong');
-  await jumpToHeading('doc-lai-va-chinh-trang-doc');
-  await jumpToHeading('xem-ngay-va-so-chuong');
+  await jumpToHeading('da-tron-sach-qua-bon-buoc');
+  await jumpToHeading('giay-uot-can-hong-tu-nhien');
+  await jumpToHeading('da-tron-sach-qua-bon-buoc');
   await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
   await expect(active).toHaveCount(0);
   expect(new URL(page.url()).hash).toBe('');
 });
 
 test('article TOC keeps native fragment navigation and highlights deep links', async ({ page }) => {
-  const guide = '/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra';
+  const guide = '/bai-viet/bai-viet.html?bai=cham-soc-giay-da';
   await page.setViewportSize({ width: 1363, height: 936 });
-  await page.goto(guide + '#doc-lai-va-chinh-trang-doc');
+  await page.goto(guide + '#giay-uot-can-hong-tu-nhien');
   const toc = page.getByRole('navigation', { name: 'Mục lục bài viết' });
   const active = toc.locator('a[aria-current="true"]');
-  await expect(page.locator('#doc-lai-va-chinh-trang-doc')).toBeInViewport();
-  await expect(active).toHaveAttribute('href', '#doc-lai-va-chinh-trang-doc');
+  await expect(page.locator('#giay-uot-can-hong-tu-nhien')).toBeInViewport();
+  await expect(active).toHaveAttribute('href', '#giay-uot-can-hong-tu-nhien');
 
-  await toc.getByRole('link', { name: 'Mở mục lục từ thẻ truyện' }).press('Enter');
-  await expect(page).toHaveURL(/#xem-ngay-va-so-chuong$/);
-  await expect(active).toHaveAttribute('href', '#xem-ngay-va-so-chuong');
+  await toc.getByRole('link', { name: 'Da trơn sạch qua bốn bước' }).press('Enter');
+  await expect(page).toHaveURL(/#da-tron-sach-qua-bon-buoc$/);
+  await expect(active).toHaveAttribute('href', '#da-tron-sach-qua-bon-buoc');
 
   await page.goBack();
-  await expect(page).toHaveURL(/#doc-lai-va-chinh-trang-doc$/);
-  await expect(active).toHaveAttribute('href', '#doc-lai-va-chinh-trang-doc');
+  await expect(page).toHaveURL(/#giay-uot-can-hong-tu-nhien$/);
+  await expect(active).toHaveAttribute('href', '#giay-uot-can-hong-tu-nhien');
 });

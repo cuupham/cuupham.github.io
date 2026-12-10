@@ -2023,47 +2023,6 @@ export const ARTICLES_DEC_02 = [
     ]
   },
   {
-    "id": "theo-doi-truyen-dang-ra",
-    "illustration": {
-      "path": "/assets/images/articles/theo-doi-truyen-dang-ra.webp",
-      "width": 1152,
-      "height": 648,
-      "alt": "Cuốn sách mở có dải đánh dấu trang, cạnh vài cuốn tiểu thuyết trên bàn.",
-      "caption": "Dải đánh dấu gợi lại chương đọc dở.",
-      "variants": [
-        {
-          "path": "/assets/images/articles/theo-doi-truyen-dang-ra-640.webp",
-          "width": 640,
-          "height": 360
-        }
-      ]
-    },
-    "title": "Cách theo dõi truyện đang ra trên Tobirift",
-    "date": "2026-12-02",
-    "category": "Tin Tobirift",
-    "excerpt": "Trong Kho truyện, chọn “Đang ra” để xem các truyện còn cập nhật. So số chương trên thẻ với chương bạn đã đọc rồi bấm tên truyện để mở mục lục.",
-    "slug": "bai-viet-theo-doi-truyen-dang-ra",
-    "href": "/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra",
-    "body": [
-      "<p>Trong Kho truyện, chọn “Đang ra” để xem các truyện còn cập nhật. So số chương trên thẻ với chương bạn đã đọc rồi bấm tên truyện để mở mục lục.</p>",
-      "<figure class=\"image-slot article-guide-figure\"><img src=\"/assets/images/articles/theo-doi-truyen-dang-ra.svg\" width=\"480\" height=\"320\" alt=\"Ba bước: mở Kho truyện, tìm Lọc theo trạng thái, chọn Đang ra.\" loading=\"lazy\" decoding=\"async\"><figcaption>Minh họa: Chọn Đang ra để lọc truyện còn cập nhật.</figcaption></figure>",
-      "<h2 id=\"vi-sao-so-ngay-lan-chuong\">Nhìn số chương để biết có phần mới</h2>",
-      "<p>Ngày “Ra mắt” trên thẻ là ngày truyện được giới thiệu, không phải ngày cập nhật chương. Để biết có phần mới, so số chương trên thẻ với chương cuối bạn đã đọc. Trong mục lục, dấu “Đã đọc” giúp nhận ra các chương đã xem hết.</p>",
-      "<h2 id=\"xem-ngay-va-so-chuong\">Mở mục lục từ thẻ truyện</h2>",
-      "<aside class=\"callout\"><p>Trong Kho truyện, chọn “Đang ra”, rồi bấm tên truyện để xem danh sách tập và chương. Nếu truyện đã kết thúc, chuyển bộ lọc sang “Hoàn thành” hoặc tìm theo tên.</p></aside>",
-      `<p>Kho truyện hiện có ${STORY_OVERVIEW.storyCount} truyện với tổng cộng ${STORY_OVERVIEW.chapterTotal} chương. Hiện có ${STORY_OVERVIEW.statusCounts.dangRa} truyện đang ra và ${STORY_OVERVIEW.statusCounts.hoanThanh} truyện hoàn thành.</p>`,
-      "<h2>Tìm chương chưa đọc</h2>",
-      "<ol><li>Nếu lần trước dừng giữa chương, bấm “Đọc tiếp” để về vị trí trình duyệt đã lưu.</li><li>Nếu đã đọc hết một chương, mở danh sách chương của tập tương ứng và tìm dấu “Đã đọc”.</li><li>Nếu lần trước đọc liền mạch và đã hết chương, hãy mở chương ngay sau chương cuối bạn đã đọc. Ví dụ, nếu đã đọc hết chương 30 của Mùa Mưa Được Đấu Giá, mở tập 2 và chọn chương 31.</li></ol>",
-      "<h2>Đọc lại và chỉnh trang đọc</h2>",
-      "<ul><li>Nếu muốn đọc lại từ đầu, bấm “Đọc từ đầu” để xóa vị trí đã lưu và mở thẳng chương 1.</li><li>Nếu cần đổi cỡ chữ, giãn dòng, font chữ hoặc nền đọc, bấm “Aa” trong trang đọc. Trình duyệt sẽ nhớ các lựa chọn.</li></ul>",
-      "<p>Một lỗi là bấm “Đọc từ đầu” khi đang tìm chương đọc dở. Vị trí trình duyệt đã lưu sẽ bị xóa. Nếu lần trước dừng giữa chương, hãy bấm “Đọc tiếp”.</p>",
-      `<details><summary>Cập nhật ngày 04/12/2026</summary><p>Trong đợt ngày 03/12, chương 411–420 khép tập 14 của Học Viện Muối Đen, Đội Tuần Hành Số Không và Người Vay Trọng Lượng.</p></details>`,
-      `<details><summary>Số chương của các truyện hoàn thành hiện tại</summary><ul><li>Học Viện Muối Đen: ${STORY_OVERVIEW.volumesByStory['hoc-vien-muoi-den']} tập, ${STORY_OVERVIEW.chaptersByStory['hoc-vien-muoi-den']} chương.</li><li>Đội Tuần Hành Số Không: ${STORY_OVERVIEW.volumesByStory['doi-tuan-hanh-so-khong']} tập, ${STORY_OVERVIEW.chaptersByStory['doi-tuan-hanh-so-khong']} chương.</li><li>Người Vay Trọng Lượng: ${STORY_OVERVIEW.volumesByStory['nguoi-vay-trong-luong']} tập, ${STORY_OVERVIEW.chaptersByStory['nguoi-vay-trong-luong']} chương.</li></ul><p>Số chương của các truyện hoàn thành khác trong kho hiện tại: Đổi chồng (${STORY_OVERVIEW.chaptersByStory['doi-chong']}), Kiếp Này Ta Dựng Lại Bình Minh (${STORY_OVERVIEW.chaptersByStory['chuyen-sinh-di-gioi']}), Sân Trường Thiếu Một Nhịp Tim (${STORY_OVERVIEW.chaptersByStory['sieu-nang-hoc-duong']}), Tàn Chung Vấn Đạo (${STORY_OVERVIEW.chaptersByStory['tien-hiep-huyen-huyen']}), Thành Phố Còn Một Người Đợi (${STORY_OVERVIEW.chaptersByStory['do-thi-hien-dai']}) và Khoản Chi Cho Người Chết (${STORY_OVERVIEW.chaptersByStory['trinh-tham-bi-an']}).</p></details>`,
-      "<h2>Bắt đầu từ kho truyện</h2>",
-      "<p>Khi đã đọc hết chương cuối của một truyện đang ra, hãy mở <a href=\"/truyen/\">Kho truyện Tobirift</a>. So số chương có nội dung trên thẻ với số chương bạn đã đọc. Nếu muốn chỉnh trang đọc trước khi vào chương, xem <a href=\"/bai-viet/bai-viet.html?bai=huong-dan-doc-truyen\">hướng dẫn đọc truyện trên Tobirift</a>.</p>"
-    ]
-  },
-  {
     "id": "lam-viec-tap-trung",
     "title": "Làm việc tập trung trong thời đại thông báo",
     "date": "2026-12-02",

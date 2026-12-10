@@ -130,23 +130,22 @@ for (const [id, query, sources] of [
   });
 }
 
-test('Ongoing stories guide separates dated events and live totals, keeps its original diagram, and has a list cover', async ({ page }) => {
-  const id = 'theo-doi-truyen-dang-ra';
+test('unpublished story guide cannot appear in search or by its former URL', async ({ page }) => {
   await page.goto('/bai-viet/?q=theo+doi+truyen+dang+ra');
-  const image = page.locator(`[data-item-id="${id}"] img.article-card-image`);
-  await expect(image).toHaveAttribute('src', '/assets/images/articles/theo-doi-truyen-dang-ra-640.webp');
-  await image.scrollIntoViewIfNeeded();
-  await expect.poll(() => image.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
-  await page.locator(`[data-item-id="${id}"] a`).click();
-  const body = page.locator('.article-body');
-  await expect(body.locator('figure img[src$="/theo-doi-truyen-dang-ra.svg"]')).toHaveCount(1);
-  await expect(body.locator('.article-editorial-figure')).toHaveCount(0);
-  const archive = body.locator('details').filter({ has: page.locator('summary', { hasText: 'Cập nhật ngày 04/12/2026' }) });
-  await archive.locator('summary').click();
-  await expect(archive).toContainText('chương 411–420 khép tập 14');
-  await expect(archive.locator('li')).toHaveCount(0);
-  const now = body.locator('details').filter({ has: page.locator('summary', { hasText: 'Số chương của các truyện hoàn thành hiện tại' }) });
-  await now.locator('summary').click();
-  await expect(now.locator('li')).toHaveCount(3);
-  await expect(now).toContainText('truyện hoàn thành khác trong kho hiện tại');
+  await expect(page.locator('.article-library-results')).toContainText('0 bài viết');
+  await expect(page.locator('.article-list [data-item-id="theo-doi-truyen-dang-ra"]')).toHaveCount(0);
+  await page.goto('/bai-viet/bai-viet.html?bai=theo-doi-truyen-dang-ra');
+  await expect(page.getByRole('heading', { name: 'Không tìm thấy bài viết' })).toBeVisible();
+  await expect(page.locator('#article-content')).toBeHidden();
+  await expect(page.locator('.article-page .back-link')).toHaveAttribute('href', '/bai-viet/');
+});
+
+test('unpublished story guide is absent from the static catalog without JavaScript', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  try {
+    const page = await context.newPage();
+    await page.goto('/bai-viet/');
+    await expect(page.getByRole('link', { name: 'Cách theo dõi truyện đang ra trên Tobirift', exact: true })).toHaveCount(0);
+    await expect(page.locator('noscript a[href*="theo-doi-truyen-dang-ra"]')).toHaveCount(0);
+  } finally { await context.close(); }
 });
