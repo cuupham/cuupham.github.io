@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau ca ngắn, Kha trở lại dây phơi. Áo đã khô phần lớn, đường may còn mát. Anh để nó nguyên trên mắc và nhắn An giờ có thể lấy. Một ngày chỉ trả về dụng cụ và đủ nước giặt chẳng cho họ địa chỉ lâu dài; dẫu vậy, chiếc áo được khô đúng chỗ đã cho con anh một điều bình thường tự chọn được giữa cuộc chờ đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhắn An giờ có thể lấy áo, chiếc áo vẫn treo nguyên trên mắc trong khu giặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

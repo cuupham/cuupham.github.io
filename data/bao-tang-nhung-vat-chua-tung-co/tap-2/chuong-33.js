@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về xưởng, anh đặt sơ đồ dưới trang ghi buổi sáng năm, không dưới bản phiếu Nam. Tấn hỏi vì sao không xin thêm bản in cho rõ. Dư nói phần chưa nhớ không rõ hơn bằng giấy đẹp. Họ để nguyên cạnh trắng, rồi cùng mở đơn hũ đang chờ trả cho khách thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong tiệm in, Nam giữ chồng bìa mỏng nghiêng vì gió, Dư phụ giữ mép trên sau khi chặn cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

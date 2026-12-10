@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đến lúc về, dì nhận tay Thêu đỡ qua bậc. Bà không xách nồi hay gạo còn lại về như phần mình đã góp. Trên ghế chỉ còn sợi chỉ thừa; Thêu nhặt nó, cất cạnh kim, chuẩn bị cho lần vá sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín kéo ghế chừa chỗ cho dì Bến duỗi chân trái rồi đặt chiếc bát lành bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
