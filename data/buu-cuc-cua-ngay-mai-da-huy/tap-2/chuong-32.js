@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân đợi ông tự đứng. Họ còn một đoạn dốc phải lên, và lần này thứ cần đưa tới nơi không phải cái xe ông đã quyết định bỏ lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân giữ một bên khung xe khi tay lái chạm cột trái của lối ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
