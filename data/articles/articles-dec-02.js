@@ -443,7 +443,7 @@ export const ARTICLES_DEC_02 = [
   },
   {
     "id": "doi-mat-khau-dinh-ky",
-    "title": "Đổi mật khẩu định kỳ: đổi khi nào, nhớ thế nào?",
+    "title": "Khi nào cần đổi mật khẩu?",
     "date": "2026-12-02",
     "category": "Công nghệ",
     "excerpt": "Đổi ngay mật khẩu bị lộ và thay những mật khẩu dùng trùng. Dùng trình quản lý, cụm từ dài và xác thực hai yếu tố để giảm việc phải nhớ.",
@@ -453,7 +453,7 @@ export const ARTICLES_DEC_02 = [
       "<p>Đổi ngay khi mật khẩu có dấu hiệu bị lộ và thay mật khẩu đang dùng chung cho nhiều tài khoản. Với tài khoản cá nhân dùng mật khẩu dài, riêng, bạn không cần đổi chỉ vì đến ngày. Hãy để trình quản lý lưu từng mật khẩu và dùng một cụm từ dài để mở kho.</p>",
       "<figure class=\"image-slot\" data-image-topic=\"Minh họa nằm ngang, laptop hiển thị kho mật khẩu với các dòng ký tự được che, điện thoại bên cạnh hiện biểu tượng xác thực, ánh sáng tự nhiên, không chữ và không logo\"><figcaption>Kho mật khẩu và điện thoại dùng để xác thực.</figcaption></figure>",
       "<h2>Vì sao không đổi theo lịch?</h2>",
-      "<p>Đổi theo lịch không cho biết mật khẩu nào đã rơi vào tay người khác. Dấu hiệu lộ, mật khẩu dùng chung và quyền truy cập đã chia sẻ mới chỉ ra tài khoản cần xử lý.</p>",
+      "<p>Hướng dẫn danh tính số của <a href=\"https://pages.nist.gov/800-63-4/sp800-63b.html\">NIST</a> không yêu cầu đổi mật khẩu theo lịch, nhưng yêu cầu đổi nếu có bằng chứng mật khẩu đã bị lộ. Dấu hiệu lộ, mật khẩu dùng chung và quyền truy cập đã chia sẻ mới chỉ ra tài khoản cần xử lý.</p>",
       "<p>Mật khẩu riêng giới hạn phạm vi khi một mật khẩu bị lộ. Kho mật khẩu giúp giữ từng chuỗi riêng. Xác thực hai yếu tố thêm một bước kiểm tra khi đăng nhập.</p>",
       "<h2>Đổi mật khẩu khi có lý do</h2>",
       "<ul><li>Nếu dịch vụ báo mật khẩu của bạn bị lộ, hãy mở ứng dụng hoặc trang chính thức để đổi ngay.</li><li>Nếu nhiều tài khoản dùng trùng mật khẩu, đặt mật khẩu riêng cho từng tài khoản, kể cả tài khoản chưa có dấu hiệu bị truy cập.</li><li>Nếu từng chia sẻ mật khẩu, hãy đổi khi người nhận không còn cần truy cập. Nếu giữ nguyên mật khẩu, người nhận vẫn có thể đăng nhập khi bạn không còn muốn họ dùng tài khoản. Cấp quyền riêng nếu dịch vụ hỗ trợ.</li></ul><p>NIST khuyến cáo dịch vụ không buộc người dùng đổi mật khẩu theo lịch. Khi có bằng chứng thông tin đăng nhập đã bị lộ, dịch vụ cần yêu cầu đổi. Nếu muốn đặt lời nhắc định kỳ, hãy dùng nó để rà các mật khẩu trùng và kiểm tra thông tin khôi phục.</p>",

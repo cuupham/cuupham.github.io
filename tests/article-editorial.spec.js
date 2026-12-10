@@ -149,3 +149,19 @@ test('unpublished story guide is absent from the static catalog without JavaScri
     await expect(page.locator('noscript a[href*="theo-doi-truyen-dang-ra"]')).toHaveCount(0);
   } finally { await context.close(); }
 });
+
+test('Password guidance keeps its legacy URL and explains when to rotate', async ({ page }) => {
+  await page.goto('/bai-viet/bai-viet.html?bai=doi-mat-khau-dinh-ky');
+  await expect(page.getByRole('heading', { level: 1, name: 'Khi nào cần đổi mật khẩu?' })).toBeVisible();
+  const body = page.locator('.article-body');
+  await expect(body.getByRole('link', { name: 'NIST', exact: true })).toHaveAttribute('href', 'https://pages.nist.gov/800-63-4/sp800-63b.html');
+  await expect(body).toContainText('không yêu cầu đổi mật khẩu theo lịch');
+});
+
+test('Automatic app update guidance distinguishes app stores from operating systems', async ({ page }) => {
+  await page.goto('/bai-viet/bai-viet.html?bai=tat-tu-dong-cap-nhat-ung-dung');
+  const body = page.locator('.article-body');
+  await expect(body.getByRole('link', { name: 'Apple', exact: true })).toHaveAttribute('href', 'https://support.apple.com/en-us/102629');
+  await expect(body.getByRole('link', { name: 'Google Play', exact: true })).toHaveAttribute('href', 'https://support.google.com/googleplay/answer/113412');
+  await expect(body).toContainText('không điều khiển cập nhật iOS hay Android');
+});
