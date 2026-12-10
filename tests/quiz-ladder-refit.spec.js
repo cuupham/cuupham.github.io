@@ -73,7 +73,8 @@ function allInView(s) {
     expect(r.top, id).toBeGreaterThanOrEqual(s.top - .05);
     expect(r.bottom, id).toBeLessThanOrEqual(s.bottom + .05);
     expect(r.hits, id).toEqual([true,true,true,true,true]);
-    if (id !== question) expect(r.height, id).toBeGreaterThanOrEqual(44);
+    // DOMRect subtraction can report a 44px target as 43.99997px; reject a real layout step below 44.
+    if (id !== question) expect(r.height, id).toBeGreaterThanOrEqual(44 - 0.0001);
   }
   const [a,b,c,d] = choices.map(id => s.metrics[id]);
   expect(a.top).toBe(b.top);
