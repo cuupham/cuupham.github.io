@@ -278,3 +278,84 @@ test('longest ink verdict fits on the smallest phones and the next color cannot 
     } finally { await context.close(); }
   }
 });
+
+for (const size of [[390,844],[640,360],[1067,815]]) {
+  test(`holding Enter cannot answer or replay across focus changes at ${size.join('×')}`, async ({browser,baseURL}) => {
+    const {context,page,touch,errors} = await open(browser,baseURL,size,'dark',20);
+    try {
+      const start = page.locator('#start');
+      const round = page.locator('#round');
+      const phase = page.locator('#play-area');
+      const score = page.locator('#score');
+      const toolbarReplay = page.locator('[data-game-restart="start"]');
+      const focusedInk = async () => page.locator(option(await inkIndex(page)));
+      const repeatEnter = async () => {
+        for (let i=0;i<12;i++) await page.keyboard.down('Enter');
+      };
+
+      // Enter's initial native click starts; held-key repeats are delivered to the focused answer.
+      await start.focus();
+      await page.keyboard.down('Enter');
+      await expect(page.locator(option(0))).toBeFocused();
+      await repeatEnter();
+      await expect(round).toHaveText('1/10');
+      await expect(score).toHaveText('0');
+      // An actual timeout can advance even when the key is still held; repeats on the next question cannot.
+      await page.clock.runFor(10000);
+      await repeatEnter();
+      await expect(round).toHaveText('2/10');
+      await expect(page.locator('#round-status')).toContainText('Vòng 1 hết giờ');
+      await page.keyboard.up('Enter');
+
+      // On round two, a fresh native Enter answers once even though the answer stays focused.
+      const second = await focusedInk();
+      await second.focus();
+      await page.keyboard.down('Enter');
+      await expect(round).toHaveText('3/10');
+      await expect(second).toBeFocused();
+      await repeatEnter();
+      await expect(round).toHaveText('3/10');
+      await expect(score).toHaveText('10');
+      await page.keyboard.up('Enter');
+
+      await page.keyboard.press(String((await inkIndex(page))+1)); // Number shortcut.
+      await (await focusedInk()).focus();
+      await page.keyboard.press('Space'); // Independent native Space activation.
+      await correct(page,touch); // Independent native pointer or touch.
+      for(let i=6;i<10;i++) await correct(page,touch);
+      await expect(round).toHaveText('10/10');
+
+      await (await focusedInk()).focus();
+      await page.keyboard.down('Enter');
+      await expect(start).toBeFocused();
+      await expect(phase).toHaveAttribute('data-phase','finished');
+      await repeatEnter();
+      await expect(phase).toHaveAttribute('data-phase','finished');
+      await expect(score).toHaveText('90');
+      await expect(page.locator('#best')).toHaveText('90');
+      expect(await page.evaluate(key=>localStorage.getItem(key),key)).toBe('90');
+
+      // Toolbar is a second native replay control. Moving there while still holding cannot activate it.
+      await toolbarReplay.focus();
+      await repeatEnter();
+      await expect(phase).toHaveAttribute('data-phase','finished');
+      await page.keyboard.up('Enter');
+      await page.keyboard.press('Enter');
+      await expect(phase).toHaveAttribute('data-phase','playing');
+      await expect(round).toHaveText('1/10');
+      await expect(score).toHaveText('0');
+      await expect(page.locator('#best')).toHaveText('90');
+
+      // Shift+Enter also has native activation: keep its first press, not the held repeats.
+      await (await focusedInk()).focus();
+      await page.keyboard.down('Shift');
+      await page.keyboard.down('Enter');
+      await repeatEnter();
+      await expect(round).toHaveText('2/10');
+      await expect(score).toHaveText('10');
+      await page.keyboard.up('Enter');
+      await page.keyboard.up('Shift');
+      expect(errors).toEqual([]);
+    } finally { await context.close(); }
+  });
+}
