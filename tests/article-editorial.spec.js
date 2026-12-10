@@ -54,3 +54,44 @@ for (const id of ['cham-soc-giay-da', 'che-do-toi-dien-thoai']) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   });
 }
+
+const foodSources = [
+  ['rua-rau-cu-dung-cach', 'rua rau cu', ['/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely']],
+  ['di-cho-cuoi-tuan', 'di cho cuoi tuan', ['/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely']],
+  ['don-tu-lanh-cuoi-tuan', 'don tu lanh', ['/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely', '/government/publications/home-food-fact-checker/home-food-fact-checker']],
+  ['nau-com-toi-30-phut', 'nau com toi', ['/food-safety-charts/safe-minimum-internal-temperatures', '/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely']],
+];
+
+test('Food article cards show their own thumbnail through category and unaccented search', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/bai-viet/?cat=%C4%90%E1%BB%9Di+s%E1%BB%91ng');
+  const search = page.getByRole('searchbox', { name: 'Tìm bài viết' });
+  for (const [id, searchText] of foodSources) {
+    await search.fill(searchText);
+    const thumb = page.locator(`[data-item-id="${id}"] .article-card-image`);
+    await expect(thumb).toHaveAttribute('src', `/assets/images/articles/${id}-640.webp`);
+    await thumb.scrollIntoViewIfNeeded();
+    await expect.poll(() => thumb.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+  }
+});
+
+for (const [id, , sources] of foodSources) {
+  test(`Food article ${id} has checked sources and responsive original art`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(`/bai-viet/bai-viet.html?bai=${id}`);
+    const body = page.locator('.article-body');
+    for (const source of sources) {
+      await expect(body.locator(`a[href$="${source}"]`).first()).toBeVisible();
+    }
+    await expect(body.locator('figure[data-image-topic]')).toHaveCount(0);
+    const figure = body.locator('.article-editorial-figure');
+    const image = figure.getByRole('img');
+    await expect(image).toHaveAttribute('alt', /\S/);
+    await expect(image).toHaveAttribute('loading', 'lazy');
+    await expect(image).toHaveAttribute('srcset', `/assets/images/articles/${id}-640.webp 640w, /assets/images/articles/${id}.webp 1152w`);
+    await expect(figure.locator('figcaption')).toContainText('Minh họa AI');
+    await image.scrollIntoViewIfNeeded();
+    await expect.poll(() => image.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  });
+}
