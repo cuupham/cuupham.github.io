@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi cửa phòng đóng, Nghi sửa thư gửi An Kha: Tây xin bàn một lượt duy nhất với nguồn đã xác nhận, không xin cả chuỗi. Cơ hội trên mây nhỏ đi, nhưng dưới đất nó thôi mang theo tiền của những người đã nói không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua đếm phần tiền được hoàn tại bàn tiếp nhận; Hà Nghi đứng bên phiếu đã duyệt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
