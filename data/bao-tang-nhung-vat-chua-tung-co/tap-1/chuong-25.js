@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hai lịch vẫn ở cùng một địa chỉ, nhưng không còn thay thế nhau trong sổ anh. Anh đã đến được bàn có người chịu trả lời, nộp phần chênh lệch bằng tên mình, có một khoảng được phép nhìn chiều nay. Chưa một dòng nào cho anh quyền nói chiếc bình đã đi qua cửa ấy; đó là điều anh phải mang theo cả khi cánh cửa mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngoái nhìn tấm biển chưa dựng được mang qua cửa bên, rồi quay lại phía quầy phòng xem trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

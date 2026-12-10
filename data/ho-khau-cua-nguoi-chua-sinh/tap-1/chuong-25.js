@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi tối, Vân nhắn cha đã ăn phần cơm được thanh toán đúng tuyến. Tin thứ hai đến ngay sau: chị dùng tiền giữ lại mua chỉ cho đơn tuần sau. Miên đọc xong, đặt điện thoại xuống; lần này một khoảng thiếu đã được lấp bằng tiền thật, và trên lịch vẫn còn ngày phải bắt đầu lo lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên và người trực chuyển chiếc ghế lung chân vào góc có dây chắn, tách khỏi hàng ghế chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

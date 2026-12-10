@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi mặt bàn đã trống đi một việc đang chờ, Tâm lấy tờ có ba chữ tại chỗ từ trong bìa ra. Anh đặt phiếu mới bên cạnh. Giữa hai tờ có số dẫn người giữ kho vừa kiểm. Chừng ấy đủ để anh gọi đúng một bàn vào ngày mai; chiếc hộp dành cho bảng theo dõi vẫn chưa có gì để đặt vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho nhấc một đầu tập hồ sơ, Tâm kéo tấm kê để nhìn rõ số dẫn ở mép giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
