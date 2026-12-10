@@ -357,7 +357,7 @@ boardEl.addEventListener('click', event => {
 });
 
 boardEl.addEventListener('keydown', event => {
-  if (!Object.hasOwn(DIRECTIONS, event.key)) return;
+  if (!Object.hasOwn(DIRECTIONS, event.key) || event.ctrlKey || event.metaKey || event.altKey) return;
   event.preventDefault();
   const next = neighbor(focused, ...DIRECTIONS[event.key]);
   if (next >= 0) focusTile(next);

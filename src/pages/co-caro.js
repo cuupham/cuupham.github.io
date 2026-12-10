@@ -342,7 +342,7 @@ boardElement.addEventListener('click', event => {
 
 boardElement.addEventListener('keydown', event => {
   const direction = ARROWS[event.key];
-  if (!direction) return;
+  if (!direction || event.ctrlKey || event.metaKey || event.altKey) return;
   event.preventDefault();
   const [dr, dc] = direction;
   const row = Math.floor(selected / SIZE) + dr;
