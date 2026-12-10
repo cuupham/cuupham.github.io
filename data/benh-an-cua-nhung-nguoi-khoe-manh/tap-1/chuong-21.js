@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tâm quay lên lấy sổ trước buổi giao. Anh gạch khỏi việc cần làm dòng dự phòng về một tờ xác nhận chung, thêm chỗ ghi ai thực sự nhận phần việc khi có giờ vắng. Khi nhìn xuống sân lần nữa, anh thấy đội trưởng che tờ giờ nghe máy dưới ngực áo để nó khỏi dính mưa. Anh có hai chỗ để dán giấy và một người đã đồng ý nhận phần sau trên chuyền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội trưởng mở góc tờ giấy, vẽ hai vạch mô tả chỗ hàng dồn để Bùi Tâm xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

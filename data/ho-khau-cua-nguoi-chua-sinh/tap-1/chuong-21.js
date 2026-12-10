@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh ghi lên mặt sau phiếu giao còn khô. Miên nhìn vòng nước trên bản nháp trong túi: hôm nay cô giữ được một phần thiếu khỏi biến thành lời hứa. Ngày mai, cô phải chứng minh phần đủ đã tính đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch021.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhấc bảng chi có vệt nước, còn Bách đưa khăn lau qua bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch021-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
