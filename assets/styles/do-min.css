@@ -310,7 +310,13 @@
 }
 
 @media (min-width: 56rem) and (min-height: 34.01rem) {
-  .do-min[data-difficulty]:not([data-difficulty="de"]) { --mine-center: min(48rem, 58vw); }
+  /* All levels share one frame. Reserve a footer for dense-board panning
+     instead of inserting controls above the board on a difficulty change. */
+  .do-min { --mine-center: clamp(15rem, calc(100svh - 12rem), 36rem); }
+  .mine-field { grid-template-rows: auto var(--touch); }
+  .mine-play-area { grid-row: 1; }
+  .do-min .mine-board-nav { grid-row: 2; }
+  .do-min .mine-board-scroll { max-block-size: none; aspect-ratio: 1; }
   .do-min .game-breadcrumb { display: block; }
   .do-min .game-meta .game-category-link { display: none; }
   .do-min .game-meta { grid-template-columns: minmax(0, 1fr); }
