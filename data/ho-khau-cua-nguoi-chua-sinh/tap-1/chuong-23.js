@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy cô báo Vân phương án được nhận, chưa được duyệt. Chị nhờ đọc lại số suất kỳ tới, rồi cúp máy để đưa cha ăn. Miên nhìn tờ phiếu trùng đã gạch chú thích: họ chưa mua được bữa ngày mai, nhưng đã thôi dùng bữa hôm qua để xin tiền lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới mái che gần bếp, Vân bọc lại phiếu gốc cạnh xấp vải mới; Miên đứng ăn bên chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

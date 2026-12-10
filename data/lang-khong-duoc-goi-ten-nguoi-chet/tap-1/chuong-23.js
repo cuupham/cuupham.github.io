@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều ấy hai mẹ con mất một chuyến đi thử, Thêu chậm đường may. Đổi lại, thằng bé vẫn giữ việc mua dầu của mình. Nó treo chai lên móc thấp, đặt tờ mua hàng bên cạnh, đủ gần để sáng mai mẹ con còn sửa được điều hôm nay chưa nghĩ tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín cầm chai dầu và vạch một góc vuông trên nền bụi để chỉ cho Vũ Thêu chỗ rẽ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
