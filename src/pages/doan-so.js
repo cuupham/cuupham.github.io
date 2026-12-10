@@ -30,7 +30,7 @@ let record = loadRecord();
 let secret = null;
 let low = MIN_NUMBER;
 let high = MAX_NUMBER;
-let used = 0;
+const acceptedGuesses = new Set();
 let score = 0;
 let audio;
 
@@ -50,21 +50,29 @@ function saveWin() {
   record = {
     wins: Math.max(record.wins, saved.wins) + 1,
     bestScore: Math.max(record.bestScore, saved.bestScore, score),
-    fewestGuesses: Math.min(record.fewestGuesses, saved.fewestGuesses, used),
+    fewestGuesses: Math.min(record.fewestGuesses, saved.fewestGuesses, acceptedGuesses.size),
   };
   writeGameRecord(STORAGE_KEY, record);
 }
 
 function renderHud() {
   scoreOutput.value = score;
-  guessesLeftOutput.value = TOTAL_GUESSES - used;
+  guessesLeftOutput.value = TOTAL_GUESSES - acceptedGuesses.size;
   winsOutput.value = record.wins;
   const fewest = record.wins ? record.fewestGuesses : '—';
   bestOutput.value = `${record.bestScore} điểm · ${fewest} lượt`;
 }
 
+function rangeLabel() {
+  return low === high ? String(low) : `${low}–${high}`;
+}
+
+function rangePrompt() {
+  return low === high ? `Chỉ còn số ${low}.` : `Chọn số từ ${rangeLabel()}.`;
+}
+
 function renderRange() {
-  range.textContent = low === high ? String(low) : `${low}–${high}`;
+  range.textContent = rangeLabel();
   const rangeSize = MAX_NUMBER - MIN_NUMBER + 1;
   rangeFill.style.insetInlineStart = `${(low - MIN_NUMBER) / rangeSize * 100}%`;
   rangeFill.style.width = `${(high - low + 1) / rangeSize * 100}%`;
@@ -98,7 +106,7 @@ function startGame() {
   secret = next;
   low = MIN_NUMBER;
   high = MAX_NUMBER;
-  used = 0;
+  acceptedGuesses.clear();
   score = 0;
   const saved = loadRecord();
   if (saved.wins > record.wins) record = saved;
@@ -108,7 +116,7 @@ function startGame() {
   emptyHistory.hidden = false;
   form.reset();
   input.removeAttribute('aria-invalid');
-  result.textContent = 'Đang chơi · Hãy đoán một số.';
+  result.textContent = `Hãy đoán một số từ ${MIN_NUMBER} đến ${MAX_NUMBER}.`;
   overlay.hidden = true;
   form.inert = false;
   input.focus({ preventScroll: true });
@@ -118,13 +126,19 @@ function endGame(won) {
   form.inert = true;
   status.textContent = won ? 'Bạn thắng!' : 'Bạn thua!';
   summary.textContent = won
-    ? `Bạn đoán đúng số ${secret} sau ${used} lượt và ghi được ${score} điểm.`
-    : `Bạn đã hết 7 lượt. Số bí mật là ${secret}.`;
+    ? `Bạn đoán đúng số ${secret} sau ${acceptedGuesses.size} lượt và ghi được ${score} điểm.`
+    : `Bạn đã hết ${TOTAL_GUESSES} lượt. Số bí mật là ${secret}.`;
   startButton.textContent = 'Chơi lại';
   overlay.hidden = false;
   startButton.focus({ preventScroll: true });
   beep(won ? 660 : 310, 0.1);
   beep(won ? 880 : 190, 0.2);
+}
+
+function rejectGuess(message) {
+  input.setAttribute('aria-invalid', 'true');
+  result.textContent = message;
+  input.focus({ preventScroll: true });
 }
 
 form.addEventListener('submit', event => {
@@ -133,13 +147,18 @@ form.addEventListener('submit', event => {
 
   const guess = input.valueAsNumber;
   if (!Number.isInteger(guess) || guess < MIN_NUMBER || guess > MAX_NUMBER) {
-    input.setAttribute('aria-invalid', 'true');
-    result.textContent = 'Hãy nhập một số nguyên từ 1 đến 100.';
-    input.focus({ preventScroll: true });
+    rejectGuess(`Hãy nhập một số nguyên từ ${MIN_NUMBER} đến ${MAX_NUMBER}.`);
     return;
   }
 
-  used += 1;
+  if (guess < low || guess > high) {
+    const reason = acceptedGuesses.has(guess) ? `Đã đoán ${guess}.` : `Số ${guess} đã bị loại.`;
+    rejectGuess(`${reason} ${rangePrompt()} Không mất lượt.`);
+    return;
+  }
+
+  acceptedGuesses.add(guess);
+  const used = acceptedGuesses.size;
   const won = guess === secret;
   let hint = 'Chính xác!';
   if (won) {
@@ -147,10 +166,10 @@ form.addEventListener('submit', event => {
     score = (TOTAL_GUESSES + 1 - used) * 10;
     saveWin();
   } else if (guess < secret) {
-    low = Math.max(low, guess + 1);
+    low = guess + 1;
     hint = 'Cao hơn';
   } else {
-    high = Math.min(high, guess - 1);
+    high = guess - 1;
     hint = 'Thấp hơn';
   }
 
@@ -165,7 +184,7 @@ form.addEventListener('submit', event => {
   if (won || used === TOTAL_GUESSES) {
     endGame(won);
   } else {
-    result.textContent = `${guess} · ${hint}`;
+    result.textContent = `Số bí mật ${hint.toLowerCase()} ${guess}. ${rangePrompt()}`;
     form.reset();
     input.removeAttribute('aria-invalid');
     input.focus({ preventScroll: true });
