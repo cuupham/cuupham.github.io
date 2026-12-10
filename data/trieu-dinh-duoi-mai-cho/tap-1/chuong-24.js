@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân luồn ống qua khuỷu tay để đỡ rổ. Lúc qua cửa, gió lại hất vạt áo của anh lên. Bà giữ tập bìa sát người, bước tiếp trên chỗ sân còn nắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ dịch hòn chặn để Từ Hạnh nhìn rõ hai dấu son cùng khuyết một góc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

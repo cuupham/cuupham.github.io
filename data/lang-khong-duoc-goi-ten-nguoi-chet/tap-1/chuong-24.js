@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra sân, dì bước chậm qua bậc. Đào chờ bà rồi mới đi cùng. Thêu theo sau, mang bản có ngày hẹn thật; trên giấy không có con số mới, chỉ có một người phải gặp lại nhà chị khi đến hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch024.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Sản rút tay khỏi bọc tiền giỗ, trong khi Đào vẫn để nguyên tờ giấy hỏi trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch024-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
