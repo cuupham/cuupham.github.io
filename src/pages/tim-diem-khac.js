@@ -541,6 +541,7 @@ const directions = {
 };
 
 picture.addEventListener('keydown', event => {
+  if (event.defaultPrevented || event.ctrlKey || event.altKey || event.metaKey) return;
   const direction = directions[event.key];
   if (!direction && event.key !== 'Enter' && event.key !== ' ') return;
   if (!canPlay()) return;

@@ -4,8 +4,8 @@ const path = '/games/tim-diem-khac.html';
 const bestKey = 'tobirift:tim-diem-khac:best';
 const flower = { x: 408, y: 298 };
 
-async function openGame(page) {
-  await page.emulateMedia({ reducedMotion: 'reduce' });
+async function openGame(page, reducedMotion = 'reduce') {
+  await page.emulateMedia({ reducedMotion });
   await page.clock.install({ time: 0 });
   await page.clock.pauseAt(1_000);
   await page.addInitScript(key => {
@@ -175,5 +175,118 @@ for (const [width, height, stack, minWidth, preScroll] of [
         await expect(page.locator('#time-left')).toHaveText('89 giây');
       });
     }
+  });
+}
+
+for (const [width, height, colorScheme, motion] of [
+  [390, 844, 'light', 'reduce'], [640, 360, 'light', 'no-preference'],
+  [640, 360, 'dark', 'reduce'], [1067, 815, 'light', 'no-preference'],
+]) {
+  test.describe(`Tìm điểm khác keyboard regression at ${width}×${height} ${colorScheme}`, () => {
+    const touch = width < 1000;
+    test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch, colorScheme });
+
+    async function startFresh(page) {
+      await openGame(page,motion);
+      await expect(page.locator('main')).toHaveCSS('transform','none');
+      await start(page,touch);
+    }
+
+    test('trusted browser shortcuts and pre-canceled keys leave the game and cursor unchanged', async ({ page }) => {
+      await startFresh(page);
+      const picture = page.locator('#changed-picture');
+      const score = page.locator('#score');
+      const found = page.locator('#found-count');
+      const verdict = page.locator('#round-status');
+      const paint = () => picture.evaluate(canvas => canvas.toDataURL());
+      const initial = await paint();
+      const openingVerdict = await verdict.textContent();
+      await page.evaluate(() => {
+        window.spotKeyTimeline = [];
+        window.addEventListener('keydown', e => {
+          if (e.target.id === 'changed-picture') window.spotKeyTimeline.push([e.key,e.ctrlKey,e.altKey,e.metaKey,e.shiftKey,e.isTrusted,e.defaultPrevented]);
+        });
+      });
+      const shortcuts = [
+        ['Control+Enter',['Enter',true,false,false]],
+        ['Alt+Enter',['Enter',false,true,false]],
+        ['Meta+Space',[' ',false,false,true]],
+        ['Control+ArrowRight',['ArrowRight',true,false,false]],
+        ['Alt+ArrowUp',['ArrowUp',false,true,false]],
+        ['Meta+ArrowDown',['ArrowDown',false,false,true]],
+      ];
+      for (const [shortcut, [key,ctrl,alt,meta]] of shortcuts) {
+        await page.keyboard.press(shortcut);
+        await expect(score,shortcut).toHaveText('0');
+        await expect(found,shortcut).toHaveText('0/5');
+        expect(await verdict.textContent(),shortcut).toBe(openingVerdict);
+        expect(await paint(),shortcut).toBe(initial);
+        expect(await page.evaluate(() => window.spotKeyTimeline.at(-1)),shortcut)
+          .toEqual([key,ctrl,alt,meta,false,true,false]);
+      }
+
+      // Another handler can reserve a bare key earlier in the native event path.
+      await page.evaluate(() => document.addEventListener('keydown', event => {
+        if (event.key === 'ArrowDown') event.preventDefault();
+      }, { capture:true, once:true }));
+      await page.keyboard.press('ArrowDown');
+      expect(await page.evaluate(() => window.spotKeyTimeline.at(-1)))
+        .toEqual(['ArrowDown',false,false,false,false,true,true]);
+      expect(await paint()).toBe(initial);
+      await expect(score).toHaveText('0');
+      await expect(found).toHaveText('0/5');
+      await expect(verdict).toHaveText(openingVerdict);
+      await expect(picture).toBeFocused();
+    });
+
+    // This test has its own page/context: browser shortcut scrolling from the
+    // prior interaction cannot race real pointer hit-testing in this round.
+    test('ordinary and Shift keys plus raw pointer hits still win and replay a real round', async ({ page }) => {
+      await startFresh(page);
+      const picture = page.locator('#changed-picture');
+      const score = page.locator('#score');
+      const found = page.locator('#found-count');
+      const timer = page.locator('#time-left');
+      const verdict = page.locator('#round-status');
+      const paint = () => picture.evaluate(canvas => canvas.toDataURL());
+
+      await page.keyboard.press('Space');
+      await expect(score).toHaveText('-5');
+      await expect(found).toHaveText('0/5');
+      await expect(verdict).toContainText('Sai (−5 điểm)');
+      const wrong = await paint();
+      await page.evaluate(() => window.addEventListener('keydown', function observe(event) {
+        if (event.key !== 'ArrowLeft') return;
+        window.spotShift = [event.key,event.shiftKey,event.isTrusted,event.defaultPrevented];
+        window.removeEventListener('keydown',observe);
+      }));
+      await page.keyboard.press('Shift+ArrowLeft');
+      expect(await paint()).not.toBe(wrong);
+      expect(await page.evaluate(() => window.spotShift)).toEqual(['ArrowLeft',true,true,true]);
+      await page.keyboard.press('ArrowLeft');
+      for (let step = 0; step < 8; step++) await page.keyboard.press('ArrowUp');
+      await page.keyboard.press('Enter');
+      await expect(found).toHaveText('1/5');
+      await expect(score).toHaveText('15');
+      await expect(verdict).toHaveText('Tìm đúng! +20 điểm.');
+
+      await page.clock.runFor(1_000);
+      await expect(timer).toHaveText('89 giây');
+      for (const point of [{ x:66,y:62 },{ x:367,y:75 },{ x:91,y:301 },flower]) {
+        await chooseSpot(page,point,touch);
+      }
+      await expect(found).toHaveText('5/5');
+      await expect(page.locator('#game-status')).toHaveText('Bạn thắng!');
+      await expect(score).toHaveText('184');
+      await expect(page.locator('#game-summary')).toContainText('89 điểm thưởng thời gian');
+      expect(await page.evaluate(key => localStorage.getItem(key),bestKey)).toBe('184');
+      await expect(page.locator('#restart')).toBeFocused();
+      await rawPress(page.locator('#restart'),touch);
+      await expect(timer).toHaveText('90 giây');
+      await expect(score).toHaveText('0');
+      await expect(found).toHaveText('0/5');
+      await expect(page.locator('#best-score')).toHaveText('184');
+      await expect(picture).toBeFocused();
+    });
   });
 }
