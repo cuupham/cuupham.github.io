@@ -1,3 +1,4 @@
+import { toArticleListing } from '../data/article-listing.js';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from '../data/stories.js';
@@ -63,8 +64,7 @@ const articleMeta = `// GENERATED — do not edit by hand. Regenerate with: npm 
 // article/game/story libraries read listings from here instead of loading
 // every data/articles/*.js body module; check-site asserts this matches
 // ARTICLES, so a new article without a rebuild fails loudly.
-export const ARTICLE_META = ${JSON.stringify(ARTICLES.map(({ id, title, date, category, excerpt, href }) =>
-  ({ id, title, date, category, excerpt, href })), null, 2)};
+export const ARTICLE_META = ${JSON.stringify(ARTICLES.map(toArticleListing), null, 2)};
 export const ARTICLE_BODY_MODULES = ${JSON.stringify({ [pilotId]: `/data/articles/${pilotName}` })};
 `;
 const articleMetaPath = new URL('../data/article-meta.js', import.meta.url);
