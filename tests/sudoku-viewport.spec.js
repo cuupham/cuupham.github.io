@@ -80,13 +80,15 @@ test.describe('Sudoku touch layout', () => {
     await page.setViewportSize({ width: 320, height: 700 });
     await page.goto(path);
     const frame = page.locator('.sudoku-play-area');
+    const pan = frame.locator('.sudoku-board-pan');
     const last = page.locator('#board .sudoku-cell:nth-child(9)');
     await expect(page.locator('#board .sudoku-cell')).toHaveCount(81);
     expect((await rect(frame)).bottom).toBeLessThanOrEqual(700);
     expect((await rect(last)).right).toBeGreaterThan(320);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
-    await frame.evaluate(node => { node.scrollLeft = node.scrollWidth; });
+    await pan.evaluate(node => { node.scrollLeft = node.scrollWidth; });
     expect((await rect(last)).right).toBeLessThanOrEqual(320);
+    expect(await frame.evaluate(node => node.scrollLeft)).toBe(0);
     expect((await rect(last)).width).toBeGreaterThanOrEqual(44);
   });
 });

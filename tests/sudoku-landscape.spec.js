@@ -29,7 +29,8 @@ async function open(page) {
   await page.evaluate(() => document.fonts.ready);
 }
 
-async function snapshot(page, more = []) {
+async function snapshot(page, more = [], portrait = false) {
+  const fields = portrait ? visible.map(selector => selector === '.sudoku-pan-tip' ? '.sudoku-compact-tip' : selector) : visible;
   return page.evaluate(({ keys, visible, more, pan, roll }) => {
     const header = document.querySelector('.site-header').getBoundingClientRect();
     const scroller = document.querySelector(pan);
@@ -66,7 +67,7 @@ async function snapshot(page, more = []) {
       selection: all.indexOf(document.querySelector(roll)),
       active: document.activeElement.id || document.activeElement.className,
     };
-  }, { keys, visible, more, pan, roll });
+  }, { keys, visible: fields, more, pan, roll });
 }
 
 function expectFirstFold(state, resultButtons = []) {
@@ -435,6 +436,231 @@ test('Sudoku mixed-cache old markup or stylesheet never traps the lower grid or 
       });
       expect(focused).toEqual({ width: 44, height: 44, hit: true });
       await evidence(page, `mixed-stale-${stale}`, focused);
+    } finally {
+      await page.close();
+    }
+  }
+});
+
+for (const [width, height, colorScheme, reducedMotion] of [
+  [320, 700, 'dark', 'no-preference'],
+  [320, 700, 'light', 'reduce'],
+  [351, 700, 'light', 'reduce'],
+  [352, 700, 'dark', 'reduce'],
+  [375, 667, 'light', 'reduce'],
+]) {
+  test(`Sudoku ${width}×${height} ${colorScheme} first touch reaches the full keypad and pans only its board`, async ({ browser }) => {
+    const page = await browser.newPage({ viewport: { width,height }, hasTouch: true, isMobile: true, colorScheme });
+    try {
+      await page.emulateMedia({ reducedMotion });
+      await open(page);
+      await expect(page.locator('main')).toHaveClass(/is-visible/);
+      await expect(page.locator('main')).toHaveCSS('transform', 'none');
+      const state = async (extra = []) => snapshot(page, extra, true);
+      const ready = await state();
+      expectFirstFold(ready);
+      expect(frame(ready).height).toBeGreaterThanOrEqual(width === 375 ? 245 : 264);
+      expect(ready.fullCells.length).toBeGreaterThanOrEqual(width === 375 ? 40 : 42);
+      for (const number of digits) {
+        expect(ready.elements[number].width).toEqual(ready.elements[digits[0]].width);
+        expect(ready.elements[number].height).toEqual(ready.elements[digits[0]].height);
+      }
+      expect(ready.offsets.maxX).toBeGreaterThan(0);
+      expect(ready.offsets.maxY).toBeGreaterThan(0);
+      await expect(page.locator('#game-overlay')).toBeHidden();
+      await expect(page.locator('.sudoku-compact-tip')).toHaveText('Vuốt ngang và dọc để xem thêm ô.');
+      await evidence(page, `portrait-ready-${width}-${colorScheme}`, ready);
+
+      const solution = await actualSolution(page);
+      const entries = ready.fullCells.filter(index => solution.grid[index] === 0).slice(0, 2);
+      expect(entries).toHaveLength(2);
+      for (const index of entries) {
+        await raw(page, cell(index), true);
+        const selected = await state([cell(index)]);
+        expectFirstFold(selected);
+        expect(selected.fullCells).toContain(index);
+        expect(selected.selection).toBe(index);
+        expect(selected.timer).toBe(index === entries[0] ? '00:00' : '00:01');
+        if (colorScheme === 'dark' && width === 320 && index === entries[0]) {
+          const sequence = ['.game-toolbar-library', '#new-game', '#sound-toggle', '.game-fullscreen', digit(1)];
+          for (const stop of sequence) {
+            await page.keyboard.press('Tab');
+            await expect(page.locator(stop)).toBeFocused();
+          }
+          for (let i = sequence.length; i > 0; i--) await page.keyboard.press('Shift+Tab');
+          await expect(page.locator(cell(index))).toBeFocused();
+          expect(await page.evaluate(() => scrollY)).toBe(0);
+        }
+        await raw(page, digit(solution.solved[index]), true);
+        await expect(page.locator(cell(index))).toHaveText(String(solution.solved[index]));
+        await expect(page.locator(cell(index))).toBeFocused();
+        await expect(page.locator('#mistakes')).toHaveText('0/3');
+        const scored = await state([cell(index)]);
+        expectFirstFold(scored);
+        expect(frame(scored)).toEqual(frame(ready));
+        if (index === entries[0]) {
+          await page.clock.runFor(1000);
+          await expect(page.locator('#timer')).toHaveText('00:01');
+        }
+      }
+      await evidence(page, `portrait-two-entries-${width}-${colorScheme}`, await state());
+      const cdp = await page.context().newCDPSession(page);
+      await panByGesture(page, cdp, 'x');
+      await panByGesture(page, cdp, 'y');
+      const panned = await state([cell(79), cell(80)]);
+      expectFirstFold(panned);
+      expect(panned.fullCells).toEqual(expect.arrayContaining([79,80]));
+      expect(panned.selection).toBe(entries[1]);
+      expect(panned.timer).toBe('00:01');
+      expect(frame(panned)).toEqual(frame(ready));
+      expect(solution.grid[79]).toBe(0);
+      await raw(page, cell(79), true, true);
+      await raw(page, '#notes', true);
+      await raw(page, digit(solution.solved[79]), true);
+      await expect(page.locator(cell(79))).toHaveAccessibleName(/ghi chú/);
+      await raw(page, '#erase', true);
+      await expect(page.locator(cell(79))).toHaveAccessibleName(/ô trống$/);
+      await raw(page, '#notes', true);
+      await raw(page, '#hint', true);
+      await expect(page.locator(cell(79))).toHaveAccessibleName(/số gợi ý$/);
+      await expect(page.locator('#hint')).toHaveText('Gợi ý (1)');
+      await expect(page.locator('#mistakes')).toHaveText('0/3');
+      await page.keyboard.press('ArrowRight');
+      await expect(page.locator(cell(80))).toBeFocused();
+      for (let step = 0; step < 8; step++) {
+        await page.keyboard.press('ArrowLeft');
+        await page.keyboard.press('ArrowUp');
+      }
+      await expect(page.locator(cell(0))).toBeFocused();
+      const corner = await state([cell(0)]);
+      expectFirstFold(corner);
+      expect(corner.fullCells).toContain(0);
+      expect(corner.elements[cell(0)].hits.every(Boolean)).toBe(true);
+      for (let step = 0; step < 8; step++) {
+        await page.keyboard.press('ArrowRight');
+        await page.keyboard.press('ArrowDown');
+      }
+      await expect(page.locator(cell(80))).toBeFocused();
+      const far = await state([cell(80)]);
+      expectFirstFold(far);
+      expect(far.fullCells).toContain(80);
+      expect(far.elements[cell(80)].hits.every(Boolean)).toBe(true);
+      await evidence(page, `portrait-arrow-corner-${width}-${colorScheme}`, far);
+    } finally {
+      await page.close();
+    }
+  });
+}
+
+test('Sudoku narrow fallback reaches real entries at shorter height or 200% text', async ({ browser }) => {
+  for (const [height, font] of [[568,16],[700,32]]) {
+    const page = await browser.newPage({ viewport: { width: 320,height }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' });
+    try {
+      if (font === 32) {
+        const cdp = await page.context().newCDPSession(page);
+        await cdp.send('Page.setFontSizes', { fontSizes: { standard: font } });
+      }
+      await open(page);
+      expect(await page.locator('html').evaluate(el => getComputedStyle(el).fontSize)).toBe(`${font}px`);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+      const solution = await actualSolution(page);
+      const index = solution.grid.findIndex(value => value === 0);
+      // At higher zoom and ultra-short heights the user may scroll, but the
+      // whole interactive area retains its real sized targets and never traps them.
+      await page.locator(cell(index)).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+      await raw(page, cell(index), true);
+      await expect(page.locator(cell(index))).toBeFocused();
+      await expect(page.locator('#timer')).toHaveText('00:00');
+      const selected = await page.locator(cell(index)).boundingBox();
+      expect(Math.min(selected.width, selected.height)).toBeGreaterThanOrEqual(44);
+      const number = digit(solution.solved[index]);
+      await page.locator(number).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+      const scroll = await page.evaluate(() => scrollY);
+      const bounds = await page.locator(number).boundingBox();
+      expect(Math.min(bounds.width, bounds.height)).toBeGreaterThanOrEqual(44);
+      await raw(page, number, true);
+      await expect(page.locator(cell(index))).toHaveText(String(solution.solved[index]));
+      expect(await page.evaluate(() => scrollY)).toBe(scroll);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+      await expect(page.locator('#mistakes')).toHaveText('0/3');
+      await evidence(page, `portrait-fallback-${height}-font${font}`, await snapshot(page, [], true));
+    } finally {
+      await page.close();
+    }
+  }
+});
+
+test('Sudoku narrow result stays outside its pan and real fullscreen preserves entries', async ({ browser }) => {
+  const page = await browser.newPage({ viewport: { width: 320,height: 700 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' });
+  try {
+    await open(page);
+    const solution = await actualSolution(page);
+    const first = await snapshot(page, [], true);
+    const [index, second] = first.fullCells.filter(index => solution.grid[index] === 0);
+    await raw(page, cell(index), true);
+    await raw(page, digit(solution.solved[index]), true);
+    await page.clock.runFor(1000);
+    await raw(page, '.game-fullscreen', true);
+    await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'true');
+    expect(await page.evaluate(() => document.fullscreenElement?.matches('.sudoku'))).toBe(true);
+    expectFirstFold(await snapshot(page, [], true));
+    await expect(page.locator('#timer')).toHaveText('00:01');
+    await expect(page.locator(cell(index))).toHaveText(String(solution.solved[index]));
+    await raw(page, '.game-fullscreen', true);
+    await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'false');
+    await expect(page.locator(cell(index))).toHaveText(String(solution.solved[index]));
+    expect(frame(await snapshot(page, [], true))).toEqual(frame(first));
+
+    await raw(page, cell(second), true);
+    for (const bad of [1,2,3,4].filter(n => n !== solution.solved[second]).slice(0,3)) {
+      await raw(page, digit(bad), true);
+    }
+    const reset = page.locator('#restart');
+    await expect(reset).toBeFocused();
+    await expect(page.locator('#game-status')).toHaveText('Bạn đã mắc 3 lỗi.');
+    await expect(page.locator('#mistakes')).toHaveText('3/3');
+    const result = await snapshot(page, ['#restart','[data-game-next]'], true);
+    expectFirstFold(result, ['#restart','[data-game-next]']);
+    expect(frame(result)).toEqual(frame(first));
+    await evidence(page, 'portrait-320-result', result);
+    await raw(page, '#restart', true);
+    await expect(page.locator('#game-overlay')).toBeHidden();
+    await expect(page.locator(roll)).toBeFocused();
+    const replay = await snapshot(page, [], true);
+    expectFirstFold(replay);
+    expect(replay.timer).toBe('00:00');
+    expect(replay.mistakes).toBe('0/3');
+    expect(replay.fullCells).toContain(replay.selection);
+  } finally {
+    await page.close();
+  }
+});
+
+test('Sudoku skips the compact window exactly where standard mobile controls already fit', async ({ browser }) => {
+  for (const [width, height, compact] of [
+    [360,640,true], [390,799,true], [390,800,true], [390,831,true],
+    [390,832,false], [390,844,false], [391,844,false], [393,844,false],
+  ]) {
+    const page = await browser.newPage({ viewport: { width,height }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' });
+    try {
+      await open(page);
+      const boardFrame = page.locator(pan);
+      await expect(boardFrame).toHaveCSS('display', compact ? 'block' : 'contents');
+      const state = await snapshot(page, [], compact);
+      expect(state.scroll).toBe(0);
+      expect(state.width).toBe(state.scrollWidth);
+      expect(state.logical).toEqual([400,400,44]);
+      for (const selector of [...digits,'#notes','#hint','#erase','#timer','#mistakes','#best-time']) {
+        const rect = state.elements[selector];
+        expect(rect.top, `${width}×${height} ${selector}`).toBeGreaterThanOrEqual(state.header);
+        expect(rect.bottom, `${width}×${height} ${selector}`).toBeLessThanOrEqual(height);
+        expect(rect.hits.every(Boolean), `${width}×${height} ${selector}`).toBe(true);
+      }
+      if (compact) {
+        const tip = page.locator('.sudoku-compact-tip');
+        await expect(tip).toBeVisible();
+        await expect(tip.locator('span')).toHaveCSS('display', height >= 812 ? 'none' : 'inline');
+      }
     } finally {
       await page.close();
     }
