@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tới chiều cậu đem thúng về dựng dưới giàn. Cái quai đã giữ được khi thúng rỗng, hôm khác có tải mới biết. Cậu lấy một viên sỏi đặt trong thúng để khỏi bị gió lật, rồi đi hỏi người bán rau thường có mấy rổ cần chở lúc nước thấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Khuê đặt một viên sỏi vào chiếc thúng rỗng dưới giàn để gió không lật thúng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
