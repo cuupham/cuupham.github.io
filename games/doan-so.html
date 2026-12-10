@@ -46,7 +46,7 @@
   <link rel="stylesheet" href="/assets/styles/games.css">
   <link rel="stylesheet" href="/assets/styles/covers.css">
   <link rel="stylesheet" href="/assets/styles/doan-so.css">
-  <script type="module" src="/src/pages/doan-so.js"></script>
+  <script type="module" src="/src/pages/doan-so.js?v=aa1b990f92d5"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -89,7 +89,7 @@
         <form class="doan-so-form" id="guess-form" novalidate inert>
           <label for="guess">Số bạn đoán</label>
           <div class="doan-so-entry">
-            <input id="guess" type="number" min="1" max="100" step="1" inputmode="numeric" required aria-describedby="game-hint">
+            <input id="guess" type="number" min="1" max="100" step="1" inputmode="numeric" required aria-describedby="game-hint" aria-errormessage="round-result">
             <button class="button" type="submit">Đoán</button>
           </div>
           <p id="round-result" role="status"></p>
@@ -112,7 +112,7 @@
         <button type="button" data-game-restart="start">Chơi lại</button>
         <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
       </div>
-      <p class="game-hint" id="game-hint">Nhập một số nguyên từ 1 đến 100, rồi bấm Đoán hoặc nhấn Enter.</p>
+      <p class="game-hint" id="game-hint">Nhập số nguyên trong khoảng còn lại, rồi bấm Đoán hoặc nhấn Enter. Số đã thử hoặc bị loại không tính lượt.</p>
       <section class="doan-so-range" aria-labelledby="range-title">
         <h2 id="range-title">Khoảng số còn lại <span id="possible-range">1–100</span></h2>
         <div class="doan-so-scale" aria-hidden="true">
