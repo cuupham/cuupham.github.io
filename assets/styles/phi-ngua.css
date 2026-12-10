@@ -40,7 +40,7 @@
 
 .phi-ngua-layout .game-heading h1 { margin: 0; }
 .phi-ngua-layout .game-meta { margin-block-end: .625rem; }
-.phi-ngua-layout .game-meta :is([data-game-record], [data-game-played]) { display: none; }
+.phi-ngua-layout :is(.game-meta [data-game-record], .game-meta [data-game-played], .game-objective) { display: none; }
 
 .phi-ngua-layout .phi-ngua-hud {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -85,6 +85,7 @@
   grid-template-columns: minmax(0, 1fr);
   overflow: visible;
   min-block-size: 0;
+  background: rgb(47 32 48 / .39);
   padding: .375rem;
 }
 .game.phi-ngua-layout .overlay-panel {
@@ -147,28 +148,32 @@
   .phi-ngua-layout ~ .game-related .game-list { grid-template-columns: minmax(0, 1fr); }
 }
 
-@media (orientation: landscape) and (min-width: 36rem) and (min-height: 21rem) and (max-height: 28rem),
-       (min-width: 80rem) and (min-height: 46rem) {
+@media (orientation: landscape) and (min-width: 35rem), (min-width: 56rem) {
   .game.phi-ngua-layout {
     display: grid;
     align-items: start;
     width: min(100%, 88rem);
-    grid-template-columns: minmax(0, 1fr) minmax(0, min(70.5%, 62rem, calc((100svh - 16rem) / .59375))) minmax(0, 1fr);
+    grid-template-columns: minmax(6.5rem, 1fr) minmax(0, min(70.5%, 62rem, calc((100svh - 13.5rem) / .59375), calc(100% - clamp(17rem, 31vw, 23rem)))) minmax(6.5rem, 1fr);
     column-gap: .625rem;
   }
 
-  .phi-ngua-layout .game-breadcrumb,
-  .phi-ngua-layout .game-guide,
+  .phi-ngua-layout .game-breadcrumb { grid-column: 1 / -1; grid-row: 1; }
   .phi-ngua-layout noscript { grid-column: 1 / -1; }
-  .phi-ngua-layout .phi-ngua-stats { grid-column: 1; min-width: 0; }
-  .phi-ngua-layout .phi-ngua-action-surface { grid-column: 2; }
-  .phi-ngua-layout .phi-ngua-side { grid-column: 3; align-self: end; }
+  .phi-ngua-layout .phi-ngua-stats { grid-column: 1; grid-row: 2 / 4; min-width: 0; }
+  .phi-ngua-layout .game-heading h1 { font-size: clamp(1.5rem, 2.8vw, 2.125rem); line-height: 1.16; }
+  .phi-ngua-layout .phi-ngua-action-surface { grid-column: 2; grid-row: 2 / 4; }
+  .phi-ngua-layout .phi-ngua-side { grid-column: 3; grid-row: 2; }
+  .phi-ngua-layout > :is(.game-guide, .game-hint) { grid-column: 3; grid-row: 3; }
   .phi-ngua-layout .phi-ngua-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .phi-ngua-layout .game-toolbar > :is(a, button) { white-space: normal; text-align: center; }
   .phi-ngua-layout .game-toolbar-library { margin-inline-end: 0; }
 }
 
-@media (orientation: landscape) and (min-width: 36rem) and (min-height: 21rem) and (max-height: 28rem) {
+@media (orientation: landscape) and (min-width: 35rem) and (max-width: 55.999rem) {
+  .phi-ngua-layout > :is(.game-guide, .game-hint) { grid-column: 1 / -1; grid-row: 4; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 28rem) {
   .game.phi-ngua-layout {
     grid-template-columns: minmax(0, 1fr) minmax(0, min(53%, calc((100svh - 10.75rem) / .59375))) minmax(0, 1fr);
     column-gap: .375rem;
@@ -178,11 +183,9 @@
   .phi-ngua-layout .game-meta { gap: .25rem; margin-block-end: .25rem; font-size: .8125rem; }
   .phi-ngua-layout .game-meta .game-guide-link { margin: 0; padding-inline: .375rem; }
   .phi-ngua-layout .game-meta .game-category-link { padding-inline: .25rem; }
-  /* The opening card already states both actions; prioritize the racing HUD. */
-  .phi-ngua-layout .game-objective { display: none; }
   .phi-ngua-layout .phi-ngua-hud .stat-chip { padding-block: .1875rem; }
-  .phi-ngua-layout #round-status:not(.sr-only) { margin-block-start: 0; min-block-size: calc(3 * 1.35em + .75rem); }
   .phi-ngua-layout .game-toolbar > :is(a, button) { min-block-size: max(44px, var(--touch)); }
+  .phi-ngua-layout .phi-ngua-hud { margin-block-end: .25rem; }
 }
 
 .phi-ngua-game canvas {
@@ -268,6 +271,146 @@
 
 .phi-ngua-meter[data-hit] i { box-shadow: 0 0 8px 3px #baffaa; }
 
+@media (min-width: 56rem) {
+  /* Keep the waiting horse to the left of the centered opening card. */
+  .game.phi-ngua-layout [data-game-opening] .overlay-panel { max-width: 19rem; }
+}
+
+/* Dawn track, field notes and scoreboard use the same plum ink and warm paper. */
+.phi-ngua-layout {
+  --horse-paper: #fff2db;
+  --horse-plate: #fffbef;
+  --horse-paper-ink: #362b3b;
+  --horse-muted: #65515d;
+  --horse-edge: #866875;
+  --horse-seam: #ce9872;
+  --horse-action: #744b59;
+  --horse-action-ink: #fff5e3;
+  --horse-focus: #663f58;
+  --horse-meter: #29283a;
+  --horse-window: #388a6c;
+}
+
+[data-theme="dark"] .phi-ngua-layout {
+  --horse-paper: #302638;
+  --horse-plate: #392e42;
+  --horse-paper-ink: #fff1d6;
+  --horse-muted: #e0c9c3;
+  --horse-edge: #987b8c;
+  --horse-seam: #bc8673;
+  --horse-action: #793f50;
+  --horse-action-ink: #fff4dd;
+  --horse-focus: #ffda9c;
+  --horse-meter: #1d2235;
+}
+
+.phi-ngua-layout .game-heading h1 { color: var(--horse-paper-ink); }
+
+.phi-ngua-layout :is(.overlay-panel, .phi-ngua-hud, .game-guide, #round-status:not(.sr-only)) {
+  border: 1px solid var(--horse-edge);
+  background: var(--horse-paper);
+  color: var(--horse-paper-ink);
+  box-shadow: inset 0 2px var(--horse-seam);
+}
+
+.phi-ngua-layout :is(.stat-chip, .game-toolbar > *, .game-end-links a, .game-meta > .game-category-link, .game-meta > .game-guide-link, .phi-ngua-controls button) {
+  border: 1px solid var(--horse-edge);
+  border-radius: var(--control-radius);
+  background: var(--horse-plate);
+  color: var(--horse-paper-ink);
+  text-decoration: none;
+}
+
+.phi-ngua-layout :is(.stat-chip > span, .game-guide .game-hint, .game-objective, .overlay-sub, .phi-ngua-rhythm) {
+  color: var(--horse-muted);
+}
+
+.phi-ngua-layout :is(.stat-chip output, .game-guide strong, #game-status) { color: var(--horse-paper-ink); }
+.phi-ngua-layout .stat-chip output { font-variant-numeric: tabular-nums; }
+.phi-ngua-layout canvas { background: #80677b; }
+.phi-ngua-layout .play-area { border-color: var(--horse-edge); }
+
+.phi-ngua-layout .game-toolbar {
+  display: grid;
+  align-items: stretch;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .25rem;
+}
+
+.phi-ngua-layout .game-toolbar > :is(a, button) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  text-align: center;
+  white-space: normal;
+}
+
+.phi-ngua-layout:has([data-phase="finished"]) .game-toolbar {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* The single HUD record remains visible, not a second generated result line. */
+.phi-ngua-layout .game-end-record { display: none; }
+
+.game.phi-ngua-layout :is([data-game-opening], [data-game-end]) [data-game-cta],
+.phi-ngua-layout .phi-ngua-controls button:not(:disabled) {
+  border-color: var(--horse-edge);
+  background: var(--horse-action);
+  color: var(--horse-action-ink);
+  font-weight: var(--weight-ui, 600);
+}
+
+.phi-ngua-layout :is(.game-toolbar > *, .game-end-links a, .game-meta > a, .phi-ngua-controls button, [data-game-cta]) {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.phi-ngua-layout :is(.game-toolbar > *, .game-end-links a, .game-meta > a):hover {
+  border-color: var(--horse-focus);
+  background: var(--horse-paper);
+  color: var(--horse-paper-ink);
+}
+
+.game.phi-ngua-layout :is([data-game-opening], [data-game-end]) [data-game-cta]:hover,
+.phi-ngua-layout .phi-ngua-controls button:not(:disabled):hover {
+  background: color-mix(in srgb, var(--horse-action), black 13%);
+  color: var(--horse-action-ink);
+}
+
+.game.phi-ngua-layout :is([data-game-opening], [data-game-end]) [data-game-cta]:active,
+.phi-ngua-layout :is(.game-toolbar > *, .game-end-links a, .game-meta > a, .phi-ngua-controls button:not(:disabled)):active {
+  background: var(--horse-paper-ink);
+  color: var(--horse-paper);
+}
+
+.phi-ngua-layout .phi-ngua-controls button:disabled {
+  background: var(--horse-plate);
+  border-color: var(--horse-edge);
+  color: var(--horse-muted);
+}
+
+.phi-ngua-layout :is(.game-toolbar > *, .game-end-links a, .game-meta > a, .phi-ngua-controls button, [data-game-cta], .game-guide):focus-visible {
+  outline: 2px solid var(--horse-focus);
+  outline-offset: 2px;
+}
+.phi-ngua-layout .phi-ngua-meter {
+  border-color: var(--horse-edge);
+  background: linear-gradient(90deg,
+    var(--horse-meter) var(--target-start),
+    var(--horse-window) var(--target-start) var(--target-end),
+    var(--horse-meter) var(--target-end));
+}
+
+.phi-ngua-layout .game-guide { margin-block: .375rem 0; }
+.phi-ngua-layout .game-guide h2 { margin-block-end: .25rem; }
+.phi-ngua-layout .game-guide .game-hint { line-height: 1.4; }
+
+@media (orientation: landscape) and (min-width: 35rem), (min-width: 56rem) {
+  .phi-ngua-layout .game-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .phi-ngua-layout .game-toolbar > .game-fullscreen { grid-column: 1 / -1; }
+  .phi-ngua-layout:has([data-phase="finished"]) .game-toolbar > .game-fullscreen { grid-column: auto; }
+  .phi-ngua-layout #round-status:not(.sr-only) { margin-block-start: 0; min-block-size: calc(3 * 1.35em + .75rem); }
+}
 .phi-ngua-cover {
   position: absolute;
   inset: 0;
