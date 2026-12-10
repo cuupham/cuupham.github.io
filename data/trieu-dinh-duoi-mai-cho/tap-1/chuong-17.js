@@ -25,3 +25,18 @@ export const CHUONG = {
     "Buổi ấy Hạnh để cái hũ con ở sát cửa nhà. Khi trời mát hơn, bà rửa gáo và xếp hai chiếc bát mình vẫn dùng sang bên. Phần mắm rót buổi tới sẽ ít hơn một gáo, vừa đủ để bà tự xách từ nhà ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngoài mép mái chợ, Từ Hạnh buộc nắp hũ mắm; người bán cá đặt rổ dọc theo lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

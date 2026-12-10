@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bữa cơm tối đủ cho từng người một bát đầy. Chiếc hòm ở vách không chặn lối; trên khung chưa có tấm vải mới. Thêu đặt tờ trả phòng vào trong hòm, ngồi xuống chỗ Đào vừa để bát. Cô có một chỗ ăn hôm nay và khoản phải tính cho ngày sau, không còn gọi hai việc ấy bằng một lời ở nhờ nhẹ tênh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu ngồi vào bữa cơm cùng Đào và Tín; chiếc hòm kê sát vách, không chắn lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

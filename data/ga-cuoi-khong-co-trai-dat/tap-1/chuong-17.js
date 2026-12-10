@@ -27,3 +27,18 @@ export const CHUONG = {
     "An đưa cha bảng đã giữ khô. Cô không nói họ may mắn; cô chỉ hỏi có thể đem ảnh khe dây về bảng hành khách không. Anh gật đầu. Ngoài hành lang, biển giới hạn vẫn đứng nguyên sau một lần máy đã trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch017.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đưa tấm bảng đã giữ khô cho Kha ngoài hành lang trạm, ở phía an toàn của vạch giới hạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch017-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
