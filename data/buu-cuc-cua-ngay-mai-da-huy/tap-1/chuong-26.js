@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên trường, cô nói ngay chuyến đang dừng và ghế chưa dùng được, nhờ người phụ trách nhắc người xuống. Mái trường vẫn gần sân như buổi sáng. Khoảng cách không dài thêm, nhưng điều kiện đã đổi; người đang chờ xứng đáng được nghe điều ấy trước khi được gọi đứng dậy lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ lưng chiếc ghế còn trống khi nước từ rãnh tràn ngang lối dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

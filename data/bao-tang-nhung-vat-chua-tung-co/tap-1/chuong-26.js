@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh kéo ghế khỏi lối thêm lần nữa. Khoảng trống trước cửa được trả cho người làm việc, còn trang sổ của anh giữ đúng hai lần nắp thùng mở. Chiếc bình cao vẫn nằm ngoài trang ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn từ phía khách qua cửa hé, thấy người làm công mang lại chiếc thùng gỗ đang mở, bên trong trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

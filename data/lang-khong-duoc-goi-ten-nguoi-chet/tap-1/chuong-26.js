@@ -31,3 +31,18 @@ export const CHUONG = {
     "Thêu về khi còn nhìn rõ mặt đường. Nhà Đào có Tín ngồi gỡ chỉ gần cổng; nó giơ tay khi thấy cô, không phải gõ. Cô bước vào đúng giờ đã hẹn, đem theo chiếc kim còn dùng được và một bữa tối chưa biến thành lời hứa lớn hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch026.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu dừng mũi kim trên gấu áo, dì Bến ngồi bên cạnh nhìn đường chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch026-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
