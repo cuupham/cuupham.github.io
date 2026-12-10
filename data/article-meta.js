@@ -300,10 +300,10 @@ export const ARTICLE_META = [
   },
   {
     "id": "nghe-nhac-lofi-khi-lam-viec",
-    "title": "Nghe nhạc lofi khi làm việc: chọn sao cho tập trung",
+    "title": "Cách thử nhạc lofi khi làm việc",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
-    "excerpt": "Chọn lofi không lời, nhịp đều, mở nhỏ khi làm việc lặp lại. Thử cùng một loại việc có nhạc và trong yên lặng để biết lúc nào nên tắt.",
+    "excerpt": "Thử có nhạc và không nhạc trong hai lượt tương đương. Ghi việc đã xong và lỗi thay vì chỉ dựa vào cảm giác.",
     "href": "/bai-viet/bai-viet.html?bai=nghe-nhac-lofi-khi-lam-viec"
   },
   {
@@ -744,10 +744,10 @@ export const ARTICLE_META = [
   },
   {
     "id": "nhac-lofi-tap-trung",
-    "title": "Nhạc lofi giúp tập trung vào những việc nào?",
+    "title": "Nhạc nền và tập trung: nghiên cứu nói gì?",
     "date": "2026-12-02",
     "category": "Văn hóa & giải trí",
-    "excerpt": "Nhạc lofi có thể giúp bạn làm việc lặp lại dễ hơn, nhưng cũng có thể làm bạn mất tập trung khi đọc hoặc viết. Hãy thử nhạc không lời, mở nhỏ và so với lúc làm trong yên lặng.",
+    "excerpt": "Các tổng hợp nghiên cứu không cho thấy lợi ích chung của nhạc nền. Kết quả thay đổi theo độ khó của việc, lời hát và thứ được đo.",
     "href": "/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung"
   },
   {

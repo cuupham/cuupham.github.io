@@ -178,3 +178,17 @@ test('The phone backup guide links to device restore limitations and a separate 
   await expect(page).toHaveURL(/bai=dong-bo-anh-dien-thoai$/);
   await expect(page.locator('.article-body')).toBeVisible();
 });
+
+test('Music research and practical lofi guides keep distinct purposes and their published URLs', async ({ page }) => {
+  await page.goto('/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung');
+  const title = 'Nhạc nền và tập trung: nghiên cứu nói gì?';
+  await expect(page.getByRole('heading', { level: 1, name: title, exact: true })).toBeVisible();
+  const prose = page.locator('.article-body');
+  await expect(prose.locator('a[href*="10.1177/0305735610376261"]')).toBeVisible();
+  await expect(prose.locator('a[href*="10.1177/20592043221134392"]')).toBeVisible();
+  await expect(prose).toContainText('không kiểm định riêng thể loại lofi');
+  await prose.getByRole('link', { name: 'Cách thử nhạc lofi khi làm việc', exact: true }).click();
+  await expect(page).toHaveURL(/bai=nghe-nhac-lofi-khi-lam-viec$/);
+  await expect(page.getByRole('heading', { level: 1, name: 'Cách thử nhạc lofi khi làm việc', exact: true })).toBeVisible();
+  await expect(prose.getByRole('link', { name: title, exact: true })).toHaveAttribute('href', '/bai-viet/bai-viet.html?bai=nhac-lofi-tap-trung');
+});
