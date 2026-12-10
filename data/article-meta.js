@@ -696,10 +696,10 @@ export const ARTICLE_META = [
   },
   {
     "id": "sao-luu-anh-dien-thoai",
-    "title": "Sao lưu ảnh và dữ liệu trên điện thoại trước khi quá muộn",
+    "title": "Sao lưu điện thoại: kiểm tra khôi phục trước khi đổi máy",
     "date": "2026-12-02",
     "category": "Công nghệ",
-    "excerpt": "Bật sao lưu tự động và giữ thêm một bản ảnh quan trọng ngoài điện thoại. Thử mở dữ liệu từ thiết bị khác trước khi xóa máy cũ.",
+    "excerpt": "Kiểm tra dữ liệu thực sự nằm ở đâu, có đăng nhập được từ máy khác không và thứ gì còn thiếu trước khi bàn giao máy cũ.",
     "href": "/bai-viet/bai-viet.html?bai=sao-luu-anh-dien-thoai"
   },
   {
