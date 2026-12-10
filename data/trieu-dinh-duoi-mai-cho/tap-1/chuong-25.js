@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khuê nhìn chỗ nước đọng nơi người khuân vừa đứng. Cậu dịch hai rổ rỗng lên cao hơn, rút một nhánh cỏ khỏi khe đá, để lộ vũng nông đang phản chiếu mặt dưới thuyền. Côi chống sào rời bậc. Lúc nước táp lại, cậu đã lên chỗ khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch025.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Côi chống sào đưa thuyền nan rời bậc đá, còn Đỗ Khuê đứng trên chỗ khô cạnh hai chiếc rổ đã dời lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch025-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
