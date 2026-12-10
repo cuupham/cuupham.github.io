@@ -38,7 +38,7 @@
   border-radius: var(--control-radius);
   background: var(--surface);
   color: var(--ink);
-  font-weight: 750;
+  font-weight: var(--weight-ui, 600);
 }
 
 .mine-difficulty button[aria-pressed="true"] {
@@ -71,7 +71,7 @@
   border-radius: var(--control-radius);
   color: var(--ink);
   background: var(--surface);
-  font-weight: 650;
+  font-weight: var(--weight-ui, 600);
 }
 
 .mine-input-mode button[aria-pressed="true"] {
@@ -134,7 +134,7 @@
   border-radius: .25rem;
   background: var(--arcade-grid);
   color: var(--arcade-head);
-  font-weight: 750;
+  font-weight: var(--weight-title, 700);
   line-height: 1;
 }
 
@@ -336,4 +336,31 @@
   .do-min .mine-input-mode button { font-size: .8125rem; }
   .mine-support .game-guide { padding: .375rem .5rem; }
   .mine-support .game-hint { font-size: .8125rem; line-height: 1.4; }
+}
+
+/* On smaller screens, read help in place without moving the field. */
+.do-min[data-compact-guide] .mine-support > .game-guide:not(:target) { display: none; }
+.mine-guide-dialog {
+  box-sizing: border-box;
+  inline-size: min(28rem, calc(100% - 1rem));
+  max-block-size: calc(100% - 1rem);
+  padding: .5rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  color: var(--ink);
+  background: var(--surface);
+}
+.mine-guide-dialog::backdrop { background: rgb(0 0 0 / .55); }
+.mine-guide-dialog .game-guide {
+  margin: 0;
+  padding: .5rem;
+  border: 0;
+  font-size: .875rem;
+}
+.mine-guide-dialog form { margin: .25rem .5rem .5rem; }
+.mine-guide-dialog form button {
+  min-block-size: var(--touch);
+  inline-size: 100%;
 }

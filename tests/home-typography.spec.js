@@ -13,7 +13,7 @@ for (const [width, height, colorScheme] of [[2048, 809, 'dark'], [375, 667, 'lig
     await expect(greeting).toHaveCSS('font-family', /Be Vietnam Pro/);
     await expect(greeting).toHaveCSS('font-weight', '700');
     await expect(page.locator('#welcome-note')).toHaveCSS('font-weight', '400');
-    await expect(primary).toHaveCSS('font-weight', '700');
+    await expect(primary).toHaveCSS('font-weight', '600');
     await expect(direct).toBeInViewport();
     await expect(direct).toHaveCSS('font-weight', '600');
     await expect(direct).toHaveCSS('text-decoration-line', 'underline');
