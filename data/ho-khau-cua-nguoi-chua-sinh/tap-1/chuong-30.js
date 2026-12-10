@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cửa nhà khép lại sau lưng cô. Hôm nay họ chưa trả xong thứ thành phố đã vay, chưa trả lại tên Túc cho mọi chiếc máy. Nhưng hai gia đình không còn phải bắt đầu mỗi lượt kiểm bằng việc chứng minh mình đáng được mở cửa, và trên bàn đã có cách để người tiếp theo tự chọn bước vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ở ngoài lối đi, nhìn cha Vân tự xoay xe lăn về phía ô giao cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

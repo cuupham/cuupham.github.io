@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiều, hai trạm nhận cùng một bản phân lượt. Trên sườn, rãnh nghẹt còn chờ phương án được phép sửa; dưới kho, hồ sơ Lộc vẫn nằm ở phần chưa kết luận. Nghi ghim giấy mới cạnh những hồ sơ ấy, rồi gửi yêu cầu khảo sát tiếp. Cửa gió sau chưa thuộc về cô, nhưng điều phải làm trước khi bước tới nó đã có người cùng ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ký phần của trạm Tây, còn ô giờ chạy đầu tiên vẫn để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

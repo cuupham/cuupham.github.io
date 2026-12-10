@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiều lọt qua ô cửa, chiếu lên chỗ trống mảnh thử vừa rời. Không có bộ gốm được cứu về đặt vào đó. Chỗ trống chỉ thôi bị một hình chưa từng có chiếm giữ. Dư đặt cái nắp khớp xuống, nghe tiếng thầy ghi việc đã làm, rồi kéo trang câu hỏi lại bên mình cho buổi sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư kẹp tờ ghi chú vào mép giá, tách khỏi mảnh đất thử chưa nung trên tấm lót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

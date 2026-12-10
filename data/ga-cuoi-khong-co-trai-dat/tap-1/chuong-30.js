@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi rời bàn, Kha dán sơ đồ lên cạnh danh sách tám trăm người. Dưới nhãn Trái Đất là ngày hồ sơ cũ; dưới đường đèn là vạch dừng mới. Họ chưa có địa chỉ để ở lâu, nhưng đã chọn một hành lang để khảo sát mà không xóa lối trở lại. Kha đi nhận ca tối, để bản đồ ở chỗ người không đồng ý cũng có thể đọc và sửa điều kiện cùng anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt bản đề nghị bên ô kính; bên ngoài, dải đèn dừng ở vạch trước cổng phụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

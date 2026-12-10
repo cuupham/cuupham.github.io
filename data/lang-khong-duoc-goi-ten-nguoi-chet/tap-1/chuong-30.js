@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên vách, tên ông ngoại nằm nguyên trong tờ giấy có khoảng mặt chưa vẽ. Dưới nó, một gia đình ăn bữa trưa của mình. Thêu đặt bút sang bên khô, đưa tay giữ nồi cho chị múc nốt, rồi ngồi xuống khi phần việc ấy xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu đỡ mép tờ giấy để Tín treo lại; phần vẽ mặt ông ngoại vẫn để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -32,3 +32,18 @@ export const CHUONG = {
     "Tâm chỉnh xấp giấy để số ở cuối trang lộ ra. Ngoài đường chiếc xe vừa chạy qua, tiếng máy đẩy vào tận vách. Người ở quầy đợi nó đi xa rồi nghe lại câu người đến sau đang nói. Tâm giữ cửa cho người ấy vào. Anh thấy ông Lý và cháu ở phía cổng trường, hai người đã đi cùng nhau. Trong bàn, cuốn sổ còn mở ở ngày hẹn tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch030.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm giữ cửa cho người đến quầy; ngoài đường, ông Lý đi cùng cháu phía cổng trường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch030-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 26
+};
