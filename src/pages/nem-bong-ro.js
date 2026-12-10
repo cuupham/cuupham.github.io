@@ -5,6 +5,8 @@ import { readGameScore, writeGameRecord } from '../features/shared/game-common.j
 initThemeToggle();
 initReveal();
 
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
 // Giữ nguyên khóa cũ để không làm mất kỷ lục đã có.
 const STORAGE_KEY = 'tobirift:nem-bong-ro:best';
 const SHOT_COUNT = 10;
@@ -18,8 +20,10 @@ const RIM_Y = 128;
 const AIM_PREVIEW = { classic: { step: .029, maxDots: 7 }, practice: { step: .075, maxDots: 30 } };
 const RIM_CENTER = (RIM_LEFT + RIM_RIGHT) / 2;
 const THROW_POSITIONS = [54, 79, 104, 129, 154, 179, 204, 229, 254, 279, 304];
+const RELEASE_SECONDS = .22;
 
 const deck = document.querySelector('#basket-deck');
+const intro = document.querySelector('.nem-bong-ro-intro');
 const siteHeader = document.querySelector('.site-header');
 const playArea = document.querySelector('#play-area');
 const canvas = document.querySelector('#court');
@@ -30,8 +34,10 @@ canvas.width = Math.round(width * density);
 canvas.height = Math.round(height * density);
 context.scale(canvas.width / width, canvas.height / height);
 const overlay = document.querySelector('#game-overlay');
+const toolbarRestart = document.querySelector('[data-game-restart="restart"]');
 const gameStatus = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
+const challengeOpening = summary.textContent;
 const shotFeedback = document.querySelector('#shot-feedback');
 const shotContext = document.querySelector('#shot-context');
 const aimAnnouncement = document.querySelector('#aim-announcement');
@@ -53,6 +59,12 @@ const scoreOutput = document.querySelector('#score');
 const roundOutput = document.querySelector('#round');
 const hitsOutput = document.querySelector('#hits');
 const bestOutput = document.querySelector('#best');
+const guide = document.querySelector('#game-guide');
+const guideTrigger = document.querySelector('.nem-bong-ro-mode .game-guide-link');
+const guideHome = guideTrigger?.parentElement;
+const guideRail = document.querySelector('#basket-help-rail');
+const guideStrip = document.querySelector('.nem-bong-ro-hud');
+const helpDialog = document.querySelector('#basket-help');
 
 const court = document.createElement('canvas');
 court.width = canvas.width;
@@ -69,6 +81,8 @@ let animationFrame;
 let practice = false;
 let completedShots = 0;
 let aimDotRadius = 2.5;
+let art;
+let pendingArt;
 
 function validRecord(value) {
   return Number.isInteger(value) && value >= 0 && value <= SHOT_COUNT * 3;
@@ -147,6 +161,10 @@ function strokeLine(ctx, x1, y1, x2, y2) {
 function drawCourt() {
   const ctx = court.getContext('2d');
   ctx.setTransform(court.width / width, 0, 0, court.height / height, 0, 0);
+  if (art) {
+    art.drawMangaCourt(ctx, { width, height, floorY: FLOOR_Y, rimLeft: RIM_LEFT, rimRight: RIM_RIGHT, rimY: RIM_Y });
+    return;
+  }
   const wall = ctx.createLinearGradient(0, 0, 0, FLOOR_Y);
   wall.addColorStop(0, '#142842');
   wall.addColorStop(1, '#294662');
@@ -195,7 +213,13 @@ function drawCourt() {
   strokeLine(ctx, RIM_LEFT, RIM_Y, RIM_RIGHT, RIM_Y);
 }
 
-function drawBall({ x, y }) {
+function drawBall({ x, y }, seconds) {
+  if (art) {
+    art.drawMangaBall(context, {
+      x, y, radius: BALL_RADIUS, rotation: reducedMotion.matches ? 0 : seconds * 7,
+    });
+    return;
+  }
   context.save();
   context.translate(x, y);
   context.beginPath();
@@ -218,6 +242,12 @@ function drawBall({ x, y }) {
 function render(seconds = 0) {
   context.drawImage(court, 0, 0, width, height);
   const x = THROW_POSITIONS[positionIndex];
+  if (art) {
+    art.drawMangaPlayer(context, {
+      x, floorY: FLOOR_Y, throwY: THROW_Y, seconds, reducedMotion: reducedMotion.matches,
+      phase: flight ? (seconds < RELEASE_SECONDS ? 'release' : 'follow') : 'ready',
+    });
+  }
   context.fillStyle = '#ffe0aa';
   context.fillRect(x - 12, FLOOR_Y - 3, 24, 3);
   if (!flight && playArea.dataset.phase === 'playing') {
@@ -229,7 +259,7 @@ function render(seconds = 0) {
       if (dot.y < 0) continue;
       context.beginPath();
       context.arc(dot.x, dot.y, aimDotRadius, 0, Math.PI * 2);
-      if (aimDotRadius > 2.5) {
+      if (art || aimDotRadius > 2.5) {
         context.strokeStyle = '#142842';
         context.lineWidth = 1.5;
         context.stroke();
@@ -237,7 +267,15 @@ function render(seconds = 0) {
       context.fill();
     }
   }
-  drawBall(flight ? ballAt(flight, seconds) : { x, y: THROW_Y });
+  drawBall(flight ? ballAt(flight, seconds) : { x, y: THROW_Y }, seconds);
+}
+
+function applyPendingArt() {
+  if (flight || !pendingArt) return;
+  art = pendingArt;
+  pendingArt = undefined;
+  drawCourt();
+  render();
 }
 
 function updateAim() {
@@ -268,7 +306,7 @@ function beginShot(message = '') {
   roundOutput.value = round;
   shotValue.textContent = `Vị trí ném ${points} điểm`;
   shotFeedback.textContent = message;
-  shotContext.textContent = `Lượt ${round} · Rổ ${points} điểm`;
+  shotContext.textContent = `Vị trí mới: ${points} điểm.`;
   shootButton.removeAttribute('aria-disabled');
   render();
 }
@@ -280,12 +318,38 @@ function showPlayDeck() {
   if (top >= topEdge && bottom <= window.innerHeight) return;
   // Keep the score, court, and controls together, even if Start was clicked
   // after scrolling. If the viewport is extremely short, keep the deck top.
+  const spaceNeeded = Math.max(0, bottom - window.innerHeight + 4);
+  const tuckIntro = compactGuidePlacement() && spaceNeeded > 0
+    ? intro.getBoundingClientRect().bottom - topEdge + 2 : 0;
   const scroll = {
-    top: Math.min(top - topEdge - 4, Math.max(0, bottom - window.innerHeight + 4)),
+    top: Math.min(top - topEdge - 4, Math.max(spaceNeeded, tuckIntro)),
     behavior: 'instant',
   };
   if (fullscreen) fullscreen.scrollBy(scroll);
   else window.scrollBy(scroll);
+}
+
+function compactGuidePlacement() {
+  return getComputedStyle(deck).getPropertyValue('--basket-compact-guide').trim();
+}
+
+function placeGuideTrigger() {
+  if (!guideTrigger || !guideHome) return;
+  const compactGuide = playArea.dataset.phase !== 'ready' && compactGuidePlacement();
+  const compactContainer = compactGuide === 'strip' ? guideStrip :
+    compactGuide === 'rail' ? guideRail : null;
+  const container = compactContainer ?? guideHome;
+  if (guideTrigger.parentElement === container) return;
+  const wasFocused = document.activeElement === guideTrigger;
+  container.append(guideTrigger);
+  if (wasFocused) guideTrigger.focus({ preventScroll: true });
+}
+
+function updateOpeningMode() {
+  if (playArea.dataset.phase !== 'ready') return;
+  summary.textContent = modeSelect.value === 'practice'
+    ? 'Ném không giới hạn. Kết quả không lưu kỷ lục.'
+    : challengeOpening;
 }
 
 function startGame() {
@@ -309,6 +373,7 @@ function startGame() {
   finishPracticeButton.hidden = !practice;
   beginShot(practice ? 'Đang luyện, không ghi kỷ lục.' : 'Đang chơi.');
   updateAim();
+  placeGuideTrigger();
   canvas.focus({ preventScroll: true });
   showPlayDeck();
 }
@@ -328,7 +393,7 @@ function finishGame(message, explicitFinish = false) {
   const record = practice ? 'Không ghi kỷ lục' : `Kỷ lục ${best}`;
   summary.textContent = `Tổng điểm ${score} · Trúng ${hits}/${completedShots} · ${record}`;
   shotFeedback.textContent = message;
-  shotContext.textContent = `Kết quả · ${score} điểm`;
+  shotContext.textContent = '';
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.dataset.gameState = 'result';
@@ -358,10 +423,12 @@ function resolveShot() {
 
   if (!practice && shotNumber === SHOT_COUNT) {
     finishGame(message);
+    applyPendingArt();
     return;
   }
   shotNumber++;
   beginShot(message);
+  applyPendingArt();
 }
 
 function animate(now) {
@@ -403,6 +470,7 @@ function shoot() {
   };
   shootButton.setAttribute('aria-disabled', 'true');
   shotFeedback.textContent = 'Bóng đang bay…';
+  shotContext.textContent = '';
   animationFrame = requestAnimationFrame(animate);
 }
 
@@ -440,12 +508,46 @@ power.addEventListener('input', updateAim);
 shootButton.addEventListener('click', shoot);
 startButton.addEventListener('click', startGame);
 restartButton.addEventListener('click', startGame);
+modeSelect.addEventListener('change', updateOpeningMode);
+if (guide && guideTrigger && typeof helpDialog?.showModal === 'function') {
+  helpDialog.querySelector('header').prepend(guide.querySelector('h2'));
+  helpDialog.append(guide);
+  guideTrigger.setAttribute('aria-haspopup', 'dialog');
+  guideTrigger.setAttribute('aria-controls', helpDialog.id);
+  function containBackdrop(event) {
+    // Native backdrop events can still scroll the document. Limit only
+    // gestures outside the panel, without trapping pinch or browser zoom.
+    if (event.target !== helpDialog || event.ctrlKey || event.metaKey || event.touches?.length > 1) return;
+    const { clientX, clientY } = event.touches?.[0] ?? event;
+    const { left, top, right, bottom } = helpDialog.getBoundingClientRect();
+    if (clientX < left || clientX > right || clientY < top || clientY > bottom) event.preventDefault();
+  }
+  helpDialog.addEventListener('touchmove', containBackdrop, { passive: false });
+  function openGuide() {
+    if (helpDialog.open) return;
+    helpDialog.showModal();
+    document.addEventListener('wheel', containBackdrop, { capture: true, passive: false });
+    helpDialog.scrollTop = 0;
+  }
+  guideTrigger.addEventListener('click', event => {
+    if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    openGuide();
+  });
+  helpDialog.addEventListener('close', () => {
+    document.removeEventListener('wheel', containBackdrop, true);
+    guideTrigger.focus({ preventScroll: true });
+  });
+  if (location.hash === '#game-guide') openGuide();
+}
+window.addEventListener('resize', placeGuideTrigger);
 finishPracticeButton.addEventListener('click', event => {
   if (!practice || playArea.dataset.phase !== 'playing') return;
   if (animationFrame !== undefined) cancelAnimationFrame(animationFrame);
   flight = undefined;
   render();
   finishGame('Đã dừng ván luyện.', event.isTrusted);
+  applyPendingArt();
 });
 
 // Keep preview dots discernible on a small court without changing their
@@ -460,3 +562,13 @@ new ResizeObserver(([entry]) => {
 bestOutput.value = best;
 drawCourt();
 render();
+updateOpeningMode();
+startButton.disabled = false;
+toolbarRestart.disabled = false;
+
+// Paint the playable original court first. Apply the optional anime scene
+// between throws, so a slow or failed request cannot block or interrupt play.
+void import('./nem-bong-ro-art.js?v=cda7d1e53135').then(scene => {
+  pendingArt = scene;
+  applyPendingArt();
+}).catch(() => {});
