@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm đó, bìa thun đỏ vẫn ở chỗ cũ. Ông kẹp mẩu số vào mép tờ hẹn dự phòng, đặt cả hai gần tay. Trong vở cháu, ở trang tờ cũ từng làm dấu, có thêm cái cổng với một vạch ngắn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ ngoài cổng, ông Lý nhìn thấy cặp sách của cháu ở chỗ chờ bên trong sân trường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lúc dưới dốc có tiếng mái chèo, Nhạn đóng hộp thử. Bà bán rau đang đứng cạnh, tự nhấc hai rá ra cho người gánh đi. Nhạn xuống được ba bước mà trên bàn cân chỉ còn mẩu giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn đóng hộp quả cân; bà bán rau tự nhấc hai rá để người gánh đi qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

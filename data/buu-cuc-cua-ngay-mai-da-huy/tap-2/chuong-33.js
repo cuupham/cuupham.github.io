@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cửa lồng yên dưới tay người chồng. Vân kéo giày về cạnh chân, nhìn bàn tay trống của người vợ lần đầu từ lúc xuống dốc. Chị dùng nó vuốt tóc khỏi trán rồi ngồi xuống. Cái xe vẫn ở dưới, nhưng một người đã được thay tay và một túi gạo đã có chỗ đặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch033.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ vuốt tóc khỏi trán khi chồng đã giữ cửa lồng; Phạm Vân ngồi bên đôi giày ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch033-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
