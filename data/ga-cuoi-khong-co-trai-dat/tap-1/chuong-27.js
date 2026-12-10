@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha ở lại cùng người phản đối kiểm hai chiếc đồng hồ trên bảng. Họ lệch nhau một ít vì một chiếc chưa được chỉnh; anh dùng giờ ga xác nhận, chép lên cả bản gửi lẫn bản treo. Lần đầu, lời không đồng ý của một hành khách đã đổi điều kiện trong kế hoạch thay vì chỉ nằm dưới nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và người hành khách phản đối ở lại đối chiếu hai chiếc đồng hồ trên bảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

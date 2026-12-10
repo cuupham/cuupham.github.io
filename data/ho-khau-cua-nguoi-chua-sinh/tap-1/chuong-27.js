@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi về, anh hỏi bản đề xuất đã bỏ chữ thường trực chưa. Miên đưa trang cuối. Anh ký đúng phần đã nhận, để phần ngoài ca trống. Lần đầu cô thấy một chỗ không có chữ ký cũng có thể giữ được người đồng nghiệp ở lại với công việc, mà không buộc anh trao cả đời mình cho chiếc chìa khóa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự treo chìa khóa kho trở lại móc; Miên đứng bên cạnh, không nhận lấy chìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tin cuối từ Tuân tới lúc trời sáng thêm. Nước mới vẫn chảy ngang lối xe, trong khi thước ngoài bãi bắt đầu xuống. Nghi mở lại yêu cầu khảo sát trên sườn: chỗ chưa có đường nối trên giấy đã tìm được đường tới chân họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân hạ thanh chắn trước chiếc xe đang dừng, khi một dòng nước nhỏ cắt ngang lối vào kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

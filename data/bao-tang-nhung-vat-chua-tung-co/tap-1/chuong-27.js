@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tấn uống hết nước trước, bảo chờ xe ở bóng râm. Dư gấp bản tự ghi cho ông, trả đúng tay người ký. Chiều ấy họ không lấy được vật, không lĩnh được phí, nhưng cũng không mượn chữ của nhau để mạnh hơn điều mình thật sự có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư và thầy Tấn đứng cạnh quầy nước, mỗi người cầm một cốc; thầy giữ lại vé của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
