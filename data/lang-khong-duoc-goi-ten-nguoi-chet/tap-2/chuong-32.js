@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bữa trưa có đúng bó rau đã chọn. Mẹ con vẫn không có giọng, tiền chẳng nhiều hơn; nhưng khi Đào đẩy đĩa đậu về phía con, nó đếm phần bằng tay, lần này không cần vội trước một người sắp quay lưng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào chỉ hai ngón tay trên mảnh giấy mua hàng để người bán lấy đúng hai cây kim.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
