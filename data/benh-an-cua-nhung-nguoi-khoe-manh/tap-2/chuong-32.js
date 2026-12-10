@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tâm gập tờ giấy theo chiều dốc thật, để hai chỗ đứng nằm ở hai mặt. Ngày mai anh có thể chỉ vì sao từ một chỗ thấy mái mà từ chỗ kia không thấy cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm lùi lên bậc trên đê để nhường lối cho người đi xe đạp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

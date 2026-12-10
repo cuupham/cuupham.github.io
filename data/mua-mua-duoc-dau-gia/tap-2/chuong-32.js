@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tuân đóng đúng dòng ấy. Dưới nó vẫn còn những kiện khác, ngày chờ khác và khoản công vừa tiêu. Nghi mang phần cơm chưa ăn hết về trạm, để Duyên được rời ca đúng lời cô hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người gánh dừng ở chỗ đổi vai trong lượt thử với thùng nhỏ, người dẫn chờ trên lối cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

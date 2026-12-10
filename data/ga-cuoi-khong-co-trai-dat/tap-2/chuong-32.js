@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đầu dây đã nằm đủ trong hòm trả. Ở góc sổ, Kha giữ vệt rung cùng chữ dừng, thấy nó hữu ích hơn một tấm ảnh phẳng lặng không nói cách trở về. Lượt đo đầu tiên kết thúc tại vạch đã hứa, và cả người chờ tin cũng được biết chính xác họ đã đi xa tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch032.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giơ tay ra hiệu dừng thu dây kiểm khi hình từ đầu kiểm rung nhẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch032-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
