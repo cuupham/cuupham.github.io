@@ -177,3 +177,101 @@ for (const [width, height, stack, minWidth, preScroll] of [
     }
   });
 }
+
+for (const [width, height] of [[390,844], [640,360], [1067,815]]) {
+  test(`Tìm điểm khác preserves native shortcuts and the real round at ${width}×${height}`, async ({ browser }) => {
+    const touch = width < 1000;
+    const page = await browser.newPage({ viewport:{width,height},hasTouch:touch,isMobile:touch });
+    try {
+      await openGame(page);
+      await start(page,touch);
+      const picture = page.locator('#changed-picture');
+      const score = page.locator('#score');
+      const found = page.locator('#found-count');
+      const timer = page.locator('#time-left');
+      const verdict = page.locator('#round-status');
+      const paint = () => picture.evaluate(canvas => canvas.toDataURL());
+      const initial = await paint();
+      const openingVerdict = await verdict.textContent();
+      const viewAtStart = await page.evaluate(() => scrollY);
+      await page.evaluate(() => {
+        window.spotKeyTimeline = [];
+        window.addEventListener('keydown', e => {
+          if (e.target.id === 'changed-picture') window.spotKeyTimeline.push([e.key,e.ctrlKey,e.altKey,e.metaKey,e.shiftKey,e.isTrusted,e.defaultPrevented]);
+        });
+      });
+      const shortcuts = [
+        ['Control+Enter',['Enter',true,false,false]],
+        ['Alt+Enter',['Enter',false,true,false]],
+        ['Meta+Space',[' ',false,false,true]],
+        ['Control+ArrowRight',['ArrowRight',true,false,false]],
+        ['Alt+ArrowUp',['ArrowUp',false,true,false]],
+        ['Meta+ArrowDown',['ArrowDown',false,false,true]],
+      ];
+      for (const [shortcut, [key,ctrl,alt,meta]] of shortcuts) {
+        await page.keyboard.press(shortcut);
+        await expect(score,shortcut).toHaveText('0');
+        await expect(found,shortcut).toHaveText('0/5');
+        expect(await verdict.textContent(),shortcut).toBe(openingVerdict);
+        expect(await paint(),shortcut).toBe(initial);
+        expect(await page.evaluate(() => window.spotKeyTimeline.at(-1)),shortcut)
+          .toEqual([key,ctrl,alt,meta,false,true,false]);
+      }
+
+      // Another handler can reserve a bare key earlier in the native event path.
+      await page.evaluate(() => document.addEventListener('keydown', event => {
+        if (event.key === 'ArrowDown') event.preventDefault();
+      }, { capture:true, once:true }));
+      await page.keyboard.press('ArrowDown');
+      expect(await page.evaluate(() => window.spotKeyTimeline.at(-1)))
+        .toEqual(['ArrowDown',false,false,false,false,true,true]);
+      expect(await paint()).toBe(initial);
+      await expect(score).toHaveText('0');
+      await expect(picture).toBeFocused();
+
+      // Ordinary Space still checks the cursor and applies the original penalty.
+      await page.keyboard.press('Space');
+      await expect(score).toHaveText('-5');
+      await expect(found).toHaveText('0/5');
+      await expect(verdict).toContainText('Sai (−5 điểm)');
+      const wrong = await paint();
+      await page.keyboard.press('Shift+ArrowLeft');
+      expect(await paint()).not.toBe(wrong);
+      expect(await page.evaluate(() => window.spotKeyTimeline.at(-1)))
+        .toEqual(['ArrowLeft',false,false,false,true,true,true]);
+      await page.keyboard.press('ArrowLeft');
+      for (let step = 0; step < 8; step++) await page.keyboard.press('ArrowUp');
+      await page.keyboard.press('Enter');
+      await expect(found).toHaveText('1/5');
+      await expect(score).toHaveText('15');
+      await expect(verdict).toHaveText('Tìm đúng! +20 điểm.');
+
+      await page.clock.runFor(1_000);
+      await expect(timer).toHaveText('89 giây');
+      // A native browser shortcut can scroll on compact screens; return by user input.
+      const nativeScroll = await page.evaluate(() => scrollY);
+      if (nativeScroll !== viewAtStart) {
+        await page.mouse.move(3,Math.round(height * .7));
+        await page.mouse.wheel(0, viewAtStart - nativeScroll);
+        await expect.poll(() => page.evaluate(() => scrollY)).toBe(viewAtStart);
+      }
+      for (const point of [{ x:66,y:62 },{ x:367,y:75 },{ x:91,y:301 },flower]) {
+        await chooseSpot(page,point,touch);
+      }
+      await expect(found).toHaveText('5/5');
+      await expect(page.locator('#game-status')).toHaveText('Bạn thắng!');
+      await expect(score).toHaveText('184');
+      await expect(page.locator('#game-summary')).toContainText('89 điểm thưởng thời gian');
+      expect(await page.evaluate(key => localStorage.getItem(key),bestKey)).toBe('184');
+      await expect(page.locator('#restart')).toBeFocused();
+      await rawPress(page.locator('#restart'),touch);
+      await expect(timer).toHaveText('90 giây');
+      await expect(score).toHaveText('0');
+      await expect(found).toHaveText('0/5');
+      await expect(page.locator('#best-score')).toHaveText('184');
+      await expect(picture).toBeFocused();
+    } finally {
+      await page.close();
+    }
+  });
+}
