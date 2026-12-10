@@ -2,8 +2,30 @@
 
 .bat-buom-game[data-game-id] {
   --game-inline-limit: 42rem;
+  --garden-paper: #fff5e7;
+  --garden-panel: #f3e5d7;
+  --garden-ink: #263747;
+  --garden-muted: #4e6168;
+  --garden-edge: #798f87;
+  --garden-print: #ab7563;
+  --garden-focus: #753851;
+  --garden-wash: #e6e6d0;
+  --game-cta-bg: #9b3f59;
+  --game-cta-hover: #7d3048;
+  --game-cta-active: #68263a;
   --butterfly-gap: clamp(.375rem, 1vw, .875rem);
   --butterfly-field: min(100%, calc(max(12rem, 100svh - 12rem) * 6 / 5));
+}
+
+[data-theme="dark"] .bat-buom-game[data-game-id] {
+  --garden-paper: #20363f;
+  --garden-panel: #29464e;
+  --garden-ink: #fff1df;
+  --garden-muted: #c8d7d0;
+  --garden-edge: #708d86;
+  --garden-print: #e09a87;
+  --garden-focus: #ffe0a1;
+  --garden-wash: #38565a;
 }
 
 .bat-buom-game .game-heading { margin-block-end: .625rem; }
@@ -22,7 +44,9 @@
   grid-area: board;
   min-inline-size: 0;
   border-radius: var(--control-radius);
-  box-shadow: var(--shadow-game);
+  isolation: isolate;
+  background: #254653;
+  box-shadow: 0 0 0 1px var(--garden-edge), 0 3px 0 var(--garden-edge);
 }
 
 .bat-buom-deck .bat-buom-hud {
@@ -32,6 +56,9 @@
   padding: 0;
   margin: 0;
   border-radius: var(--control-radius);
+  border-color: var(--garden-edge);
+  background: var(--garden-paper);
+  box-shadow: inset 0 2px var(--garden-print);
 }
 
 .bat-buom-hud .stat-chip {
@@ -43,25 +70,77 @@
   border-radius: 0;
   align-content: center;
   text-align: center;
+  background: transparent;
+  color: var(--garden-ink);
 }
 
-.bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
-.bat-buom-hud .stat-chip > span { letter-spacing: normal; }
+.bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--garden-edge); }
+.bat-buom-hud .stat-chip > span { letter-spacing: normal; color: var(--garden-muted); }
 .bat-buom-hud .stat-chip output { font-size: clamp(.9375rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
 .bat-buom-hud #time { white-space: nowrap; }
 
 .bat-buom-side { grid-area: actions; min-width: 0; }
-.bat-buom-side .game-toolbar { margin: 0; }
+.bat-buom-side .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: .25rem;
+  margin: 0;
+}
 .bat-buom-side .game-toolbar > :is(a, button) {
   min-height: var(--touch);
   min-width: var(--touch);
+  width: 100%;
+  margin: 0;
+  padding: .1875rem .25rem;
+  text-align: center;
   text-decoration: none;
+  white-space: normal;
+  line-height: 1.2;
+}
+
+.bat-buom-game :is(.game-toolbar > :is(a, button), .game-end-links > a, .bat-buom-help button) {
+  border-color: var(--garden-edge);
+  background: var(--garden-paper);
+  color: var(--garden-ink);
+}
+.bat-buom-game :is(.game-toolbar > :is(a, button), .game-end-links > a, .bat-buom-help button):is(:hover, :active, [aria-pressed="true"]) {
+  border-color: var(--garden-edge);
+  background: var(--garden-wash);
+  color: var(--garden-ink);
+}
+.bat-buom-game :is(.game-toolbar > :is(a, button), .game-end-links > a, .bat-buom-help button, [data-game-cta]):focus-visible {
+  outline: 2px solid var(--garden-focus);
+  outline-offset: 2px;
+}
+.bat-buom-game :is(.game-toolbar > :is(a, button), .game-end-links > a, .bat-buom-help button, [data-game-cta]) {
+  -webkit-tap-highlight-color: transparent;
+}
+.bat-buom-game :is(.game-toolbar > :is(a, button), .game-end-links > a, .bat-buom-help button):active {
+  background: var(--garden-panel);
+  box-shadow: inset 0 2px var(--garden-edge);
+}
+
+.bat-buom-deck:has([data-phase="finished"]) {
+  .game-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-toolbar > :is(.game-toolbar-library, [data-game-restart]),
+  .game-end-record { display: none; }
+  /* Leave the final live text for assistive tech; the result already says it visually. */
+  .bat-buom-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
 }
 
 .bat-buom-side .bat-buom-status {
   min-height: 2.7em;
   margin: .375rem 0 0;
-  color: var(--muted);
+  color: var(--garden-muted);
   font-size: var(--font-sm);
   line-height: 1.35;
 }
@@ -69,9 +148,25 @@
 .bat-buom-deck .game-overlay {
   grid-template-columns: minmax(0, min(100%, 26rem));
   padding: .375rem;
+  background: #17343a6b;
 }
-.bat-buom-deck .overlay-panel { padding: .625rem; gap: .375rem; }
-.bat-buom-deck .game-end-links { gap: .25rem; }
+.bat-buom-deck .overlay-panel {
+  padding: .625rem;
+  gap: .375rem;
+  border-color: var(--garden-edge);
+  background: var(--garden-paper);
+  color: var(--garden-ink);
+  box-shadow: inset 0 3px var(--garden-print), 0 3px 0 #0d253b73;
+}
+.bat-buom-deck .overlay-panel [data-game-cta]:focus-visible { outline-color: var(--garden-focus); }
+.bat-buom-deck .overlay-panel .overlay-sub { color: var(--garden-muted); }
+.bat-buom-deck .game-end-links:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: .25rem;
+}
+.bat-buom-deck .game-end-links > a { line-height: 1.2; text-align: center; }
 .bat-buom-deck .game-end-links > a { padding-inline: .4375rem; }
 
 @media (max-width: 39.99rem) {
@@ -95,15 +190,17 @@
 
   .bat-buom-deck .bat-buom-hud { grid-template-columns: minmax(0, 1fr); }
   .bat-buom-hud .stat-chip { padding-block: .625rem; }
-  .bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--garden-edge); }
 
-  .bat-buom-side .game-toolbar { display: grid; grid-template-columns: minmax(0, 1fr); }
-  .bat-buom-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+  .bat-buom-deck .bat-buom-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .bat-buom-deck:has([data-phase="finished"]) .game-toolbar > .bat-buom-help-link { grid-row: 3; }
+  .bat-buom-deck:has([data-phase="finished"]) .game-toolbar > .game-fullscreen { grid-row: 4; }
+  .bat-buom-side .game-toolbar { grid-auto-rows: minmax(var(--touch), auto); }
   .bat-buom-side .bat-buom-status {
     padding: .5rem;
-    border: 1px solid var(--line);
+    border: 1px solid var(--garden-edge);
     border-radius: var(--control-radius);
-    background: var(--surface);
+    background: var(--garden-paper);
   }
 }
 
@@ -138,7 +235,56 @@
   .bat-buom-game[data-game-id]:fullscreen { --butterfly-reserve: 1.5rem; }
 }
 
-.bat-buom-board,
+.bat-buom-garden {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.bat-buom-deck .bat-buom-board { background: transparent; }
+
+.bat-buom-help {
+  width: min(29rem, calc(100% - 1.5rem));
+  max-height: calc(100% - 1.5rem);
+  padding: clamp(.75rem, 2.5vw, 1.25rem);
+  border: 1px solid var(--garden-edge);
+  border-radius: var(--panel-radius);
+  background: var(--garden-paper);
+  color: var(--garden-ink);
+  overscroll-behavior: contain;
+  box-shadow: inset 0 3px var(--garden-print), 0 4px #122c347a;
+}
+.bat-buom-help::backdrop { background: #11283592; }
+.bat-buom-help header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  background: var(--garden-paper);
+}
+.bat-buom-help header h2 { margin: 0; font-size: 1.125rem; }
+.bat-buom-help button {
+  min-height: var(--touch);
+  padding-inline: .875rem;
+  border: 1px solid var(--garden-edge);
+  border-radius: var(--control-radius);
+  font-weight: var(--weight-ui, 600);
+}
+.bat-buom-game .bat-buom-help .game-guide {
+  padding: 0;
+  margin: .5rem 0 0;
+  border: none;
+  background: none;
+  box-shadow: none;
+}
+.bat-buom-help #game-hint { color: var(--garden-muted); }
+.bat-buom-help #game-hint strong { color: var(--garden-ink); }
+
 .bat-buom-cover {
   background:
     radial-gradient(ellipse 85% 40% at 5% 106%, #2a695c 98%, transparent),
