@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tờ làm rõ được đặt cạnh bản cũ, chưa buộc lại. Đào dùng hai ngón tay chặn hai tờ ngang nhau. Chỗ trống về người đổi họ rộng hơn sáng nay, nhưng từ đây họ biết nó rộng vì thiếu một người chứng kiến, không phải vì dì chưa chịu kể thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu chép lời dì Bến, còn Đào giữ mép giấy khỏi cuộn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

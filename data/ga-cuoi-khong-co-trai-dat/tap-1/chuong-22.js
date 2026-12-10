@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ngoài cửa, ca chuyển bàn bắt đầu gọi người. Kha ăn nốt phần dưới đáy, thấy vị muối rõ hơn khi hơi nóng đã tan. Anh không hứa bữa sau sẽ ngon hơn; anh hỏi Lụa giờ nào được biết số công thực nhận, rồi cùng bà rửa ba chiếc bát còn trên bàn trước khi đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bên xe phát cháo, An giữ hai bát, còn Kha giúp giữ nắp một bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
