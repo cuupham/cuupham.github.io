@@ -254,6 +254,96 @@ for (const [width, height] of [[568, 320], [640, 360], [640, 365], [640, 370], [
   });
 }
 
+for (const [width, height, colorScheme] of [
+  [896, 546, 'light'], [1067, 815, 'dark'], [1082, 815, 'dark'], [1560, 918, 'light'],
+]) {
+  const touch = width === 896;
+  test.describe('Dò mìn stable desktop at ' + width + '×' + height, () => {
+    test.use({ viewport: { width, height }, colorScheme, hasTouch: touch });
+
+    test('switching levels holds frame, rails and controls still; dense pan remains usable', async ({ page }) => {
+      await open(page);
+      // Ignore the unrelated, one-time page reveal before measuring click geometry.
+      await expect(page.locator('main.mine-page')).toHaveCSS('transform', 'none');
+      const activate = selector => tap(page, selector, touch);
+      const fixed = ['.mine-layout', '.mine-nav', '.mine-stats', '.mine-field', '.mine-play-area',
+        '.mine-board-scroll', '.mine-difficulty button', '.mine-hud .stat-chip',
+        '.mine-input-mode button', '.game-toolbar a', '.game-toolbar button'];
+      const layout = () => page.evaluate(list => list.flatMap(selector =>
+        [...document.querySelectorAll(selector)].map(el => {
+          const { x, y, width, height } = el.getBoundingClientRect();
+          return { selector, x, y, width, height };
+        })), fixed);
+      const ready = await layout();
+      const start = await page.locator('#start').boundingBox();
+      const easy = await easyBoard(page, width, false);
+      if (height >= 815) expect(easy.width).toBeGreaterThanOrEqual(576);
+      await activate('#start');
+      await easyBoard(page, width, true);
+      const active = await layout();
+
+      const pane = page.locator('.mine-board-scroll');
+      const pan = page.locator('.mine-board-nav');
+      const right = pan.getByRole('button', { name: 'Xem các cột bên phải' });
+      for (const [level, columns, seconds] of [['vua', 16, 31], ['kho', 30, 72]]) {
+        const difficulty = '[data-level="' + level + '"]';
+        await activate(difficulty);
+        await expect(page.locator(difficulty)).toHaveAttribute('aria-pressed', 'true');
+        await expect(page.locator('#best-time')).toHaveText(seconds + ' giây');
+        await expect(page.locator('.mine-cell')).toHaveCount(16 * columns);
+        await expect(right).toHaveAttribute('aria-disabled', 'false');
+        expect(await layout()).toEqual(ready);
+        expect(await page.locator('#start').boundingBox()).toEqual(start);
+        const nav = await pan.boundingBox();
+        expect(nav.y).toBeGreaterThanOrEqual(easy.y + easy.height);
+        await fits(page, ['.mine-play-area', '.mine-board-nav', '.mine-board-nav button', '#start', ...approach, ...tools]);
+        await targets(page, '.mine-cell');
+        await targets(page, '.mine-board-nav button');
+
+        await activate('#start');
+        await expect(page.locator(cell(0))).toBeFocused();
+        expect(await layout()).toEqual(active);
+        await page.keyboard.press('Shift+Tab');
+        await expect(right).toBeFocused();
+        expect(await right.evaluate(el => el.matches(':focus-visible'))).toBe(true);
+        await page.keyboard.press('Enter');
+        expect(await pane.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
+        await page.keyboard.press('Tab');
+        await expect(page.locator(cell(0))).toBeFocused();
+        // Native focus exposes the first cell; let the existing scroll listener
+        // publish the new pan-button state before clicking it with a pointer.
+        await expect(right).toHaveAttribute('aria-disabled', 'false');
+        for (let i = 0; i < columns && await right.getAttribute('aria-disabled') !== 'true'; i++) {
+          await activate('.mine-board-nav button:last-child');
+        }
+        await expect(right).toHaveAttribute('aria-disabled', 'true');
+        await expect(pan.locator('span')).toContainText('–' + columns + ' / ' + columns);
+        expect(await pane.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
+        expect(await layout()).toEqual(active);
+        await noPageScroll(page, width);
+        await activate('[data-game-restart]');
+        await expect(page.locator(cell(0))).toBeFocused();
+        await expect.poll(() => pane.evaluate(el => [el.scrollLeft, el.scrollTop])).toEqual([0, 0]);
+        for (let row = 1; row < 16; row++) await page.keyboard.press('ArrowDown');
+        for (let col = 1; col < columns; col++) await page.keyboard.press('ArrowRight');
+        const lastCell = cell(16 * columns - 1);
+        await expect(page.locator(lastCell)).toBeFocused();
+        await pointAt(page, lastCell);
+        await page.keyboard.press('f');
+        await expect(page.locator(lastCell)).toHaveAttribute('data-state', 'flag');
+        await expect(page.locator('#timer')).toHaveText('0 giây');
+        expect(await layout()).toEqual(active);
+        await noPageScroll(page, width);
+      }
+      await activate('[data-level="de"]');
+      await easyBoard(page, width, false);
+      expect(await layout()).toEqual(ready);
+      expect(await page.locator('#start').boundingBox()).toEqual(start);
+      await noPageScroll(page, width);
+    });
+  });
+}
+
 test.describe('Dò mìn fair Easy victory and real fullscreen', () => {
   test.use({ viewport: { width: 568, height: 320 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
 
