@@ -46,7 +46,12 @@ for (const width of [1440, 390]) for (const theme of ['light', 'dark']) {
     for (const card of await cards.all()) {
       await expect(card.locator('.article-card-category')).toBeVisible();
       await expect(card.locator('time')).toBeVisible();
-      await expect(card.locator('button, .button, img')).toHaveCount(0);
+      await expect(card.locator('button, .button')).toHaveCount(0);
+      const thumbnail = card.locator('.article-card-image');
+      if (await thumbnail.count()) {
+        await expect(thumbnail).toHaveAttribute('alt', '');
+        await expect(thumbnail).toHaveAttribute('loading', 'lazy');
+      }
     }
     await audit(page,'articles',width,theme);
     const first=cards.first(), href=await first.getAttribute('href');

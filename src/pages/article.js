@@ -1,7 +1,7 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import * as ArticleCatalog from '../../data/article-meta.js';
 import { articleCard } from '../features/catalog/article-card.js';
-import { normalizeArticleCategory } from '../features/catalog/article-category.js';
+import { articleCategoryTone, normalizeArticleCategory } from '../features/catalog/article-category.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -202,6 +202,7 @@ if (!meta) {
 
   document.querySelector('#article-title').textContent = meta.title;
   document.querySelector('#article-category').textContent = normalizeArticleCategory(meta.category);
+  document.querySelector('#article-content').dataset.articleTone = articleCategoryTone(meta.category);
   const date = document.querySelector('#article-date');
   date.dateTime = meta.date;
   date.textContent = meta.date.split('-').reverse().join('/');
@@ -213,7 +214,27 @@ if (!meta) {
     if (!entry) throw new Error(`Article body not found for "${meta.id}"`);
     const body = document.querySelector('.article-body');
     body.innerHTML = (await loadArticleBody(entry)).join('\n');
-    for (const slot of body.querySelectorAll('.image-slot:not(:has(img, svg, video, iframe))')) slot.remove();
+    const placeholders = body.querySelectorAll('.image-slot:not(:has(img, svg, video, iframe))');
+    if (entry.illustration && placeholders.length === 1) {
+      const slot = placeholders[0];
+      const { path, width, height, variants, alt, caption } = entry.illustration;
+      const image = document.createElement('img');
+      image.width = width;
+      image.height = height;
+      image.alt = alt;
+      image.decoding = 'async';
+      image.loading = 'lazy';
+      image.sizes = '(max-width: 39rem) calc(100vw - 2rem), 36rem';
+      image.srcset = [...variants, { path, width }].map(candidate => `${candidate.path} ${candidate.width}w`).join(', ');
+      image.src = path;
+      const figcaption = document.createElement('figcaption');
+      figcaption.textContent = caption;
+      slot.replaceChildren(image, figcaption);
+      slot.classList.add('article-editorial-figure');
+      slot.removeAttribute('data-image-topic');
+    } else {
+      for (const slot of placeholders) slot.remove();
+    }
 
     // Auto table of contents from H2s (ARTICLE-STANDARD.md §2): shown only
     // for long articles (4+ sections, max 12 items); heading ids are
