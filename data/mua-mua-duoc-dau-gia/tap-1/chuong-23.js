@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước hết ca, chị hỏi thợ phụ có muốn đăng ký lượt học tiếp theo không. Người ấy hỏi ngay có tính công, rồi mới gật khi thấy khoản được duyệt. Nghi khóa sổ chi hôm ấy, nghe tiếng máy đã tắt từ lâu mà lần đầu không cần tưởng tượng nó đang chạy để thấy một việc đã tiến lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dải vải báo gió căng lên; Duyên giữ mọi người ngoài dây chằng, còn Hà Nghi đối chiếu ảnh ở lối cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

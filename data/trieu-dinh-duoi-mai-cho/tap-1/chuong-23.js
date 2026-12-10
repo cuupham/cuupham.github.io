@@ -23,3 +23,18 @@ export const CHUONG = {
     "Từ ngoài sân có người gọi đóng cửa vì gió. Người giữ sổ chèn một viên gạch dưới chân cánh cửa, vẫn để ánh sáng vào bàn. Hạnh đặt tờ hỏi ngay cạnh tay mình. Bà đã đem giấy tới cho người ta xem, và bà còn ngồi đủ gần để nghe họ bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Qua sân có gió, Từ Hạnh giữ gói giấy giữa hai miếng bìa, còn Đỗ Vân cầm giúp rổ thuốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

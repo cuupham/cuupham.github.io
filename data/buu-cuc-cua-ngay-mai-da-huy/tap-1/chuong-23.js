@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân xếp vạt áo mưa để khỏi nhỏ nước xuống lối vừa mở. Ngoài dốc, ghế nghỉ vẫn chưa có người giữ cho chuyến mới. Cô cần xuống tìm người, nhưng trước hết cô chờ người phụ trách đi qua cửa với thùng nước, giữ cho khoảng trống vừa dành ra không lại bị chính túi mình chặn mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch023.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân vén vạt áo mưa, nhường lối cửa vừa mở cho người phụ trách mang thùng nước đi qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch023-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
