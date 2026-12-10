@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đặt thước xuống, tự vẽ mép cuối thay vì kéo dài nét cho cân trang. Kha giữ góc giấy. Sau lưng họ, lối tiếp cận đã có chỗ dừng dùng được cho thiết bị, còn cổng vẫn yên; một phần đường được nhận đúng giới hạn trước khi bất cứ bánh xe nào đi xa thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ dừng dây kiểm ở mép còn nhìn thấy của máng; Kha quan sát từ phía sau rào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, dì Sương nhắn đã chọn được giờ tới quầy. Miên chuyển lịch theo đúng người phụ trách, không gửi cả đoạn trao đổi. Túc thấy màn hình chỉ còn một ô giờ, mỉm cười rồi kéo vở bài tập lại. Một người nhận nghe đã được giữ nguyên là người nhận nghe; ngày mai, nếu dì chọn nói thêm, lời ấy mới bắt đầu thuộc về buổi làm chứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch028.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương lật úp tờ dự kiến tham gia trước khi Miên đặt bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch028-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
