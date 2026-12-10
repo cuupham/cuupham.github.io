@@ -23,7 +23,7 @@ const boardScroller = board.parentElement;
 const overlay = game.querySelector('#game-overlay');
 const status = game.querySelector('#game-status');
 const start = game.querySelector('#start');
-const mineCount = game.querySelector('#mine-count');
+const flagCount = game.querySelector('#mine-count');
 const timer = game.querySelector('#timer');
 const bestTime = game.querySelector('#best-time');
 const soundToggle = game.querySelector('#sound-toggle');
@@ -153,6 +153,10 @@ function updateTimer() {
   return seconds;
 }
 
+function updateFlagCount() {
+  flagCount.value = flags + '/' + levels[level].mines;
+}
+
 function resetBoard() {
   clearInterval(timerId);
   cancelTouchPress();
@@ -166,7 +170,7 @@ function resetBoard() {
   game.dataset.difficulty = level;
   board.style.setProperty('--columns', columns);
   board.inert = true;
-  mineCount.value = mines;
+  updateFlagCount();
   timer.value = secondsLabel(0);
   updateBest();
 
@@ -299,7 +303,7 @@ function toggleFlag(cell) {
   const add = cell.state === 'hidden';
   renderCell(cell, add ? 'flag' : 'hidden');
   flags += add ? 1 : -1;
-  mineCount.value = levels[level].mines - flags;
+  updateFlagCount();
   beep(add ? 740 : 420);
 }
 
@@ -323,7 +327,8 @@ function finish(won) {
       updateBest();
     }
     cells.filter(cell => cell.mine).forEach(cell => renderCell(cell, 'flag'));
-    mineCount.value = 0;
+    flags = levels[level].mines;
+    updateFlagCount();
     status.textContent = `Bạn thắng! Hoàn thành trong ${secondsLabel(time)}.`;
   } else {
     cells.forEach(cell => {

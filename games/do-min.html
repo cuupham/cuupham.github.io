@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=5535c0e9b2e4">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/do-min.css?v=0f0ba24b9541">
-  <script type="module" src="/src/pages/do-min.js?v=5e59974f4310"></script>
+  <link rel="stylesheet" href="/assets/styles/do-min.css?v=fd7d387dc6fe">
+  <script type="module" src="/src/pages/do-min.js?v=7af652b997b5"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -92,7 +92,14 @@
         </div>
         <div class="mine-stats">
           <div role="group" class="hud mine-hud" aria-label="Thông tin ván chơi">
-            <p class="stat-chip"><label for="mine-count">Mìn còn lại</label><output id="mine-count" aria-live="off">10</output></p>
+            <p class="stat-chip mine-flag-stat">
+              <label for="mine-count">
+                <span class="mine-flag-compact" aria-hidden="true">Cờ / mìn</span>
+                <span class="mine-flag-wide" aria-hidden="true">Cờ / tổng mìn</span>
+                <span class="sr-only">Cờ đã cắm trên tổng số mìn</span>
+              </label>
+              <output id="mine-count" aria-live="off">0/10</output>
+            </p>
             <p class="stat-chip"><label for="timer">Thời gian</label><output id="timer" aria-live="off">0 giây</output></p>
             <p class="stat-chip"><label for="best-time">Kỷ lục</label><output id="best-time" aria-live="off">—</output></p>
           </div>

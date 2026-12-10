@@ -216,6 +216,13 @@
 }
 .do-min .mine-hud label { font-size: .6875rem; }
 .do-min .mine-hud output { font-size: .875rem; overflow-wrap: anywhere; }
+.mine-flag-stat { container: mine-flag / inline-size; }
+.do-min .mine-flag-stat output { font-size: clamp(.75rem, 24cqi, .875rem); }
+.mine-flag-wide { display: none; }
+@container mine-flag (min-width: 4.875rem) {
+  .mine-flag-compact { display: none; }
+  .mine-flag-wide { display: inline; }
+}
 .do-min .mine-input-mode {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
