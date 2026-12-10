@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lúc cô về, ông đưa phần đậu còn lại trong chiếc hộp phải trả. Cô ghi ngày mang trả lên nắp bằng mảnh giấy nhỏ. Đêm ấy, cuộc hẹn tiếp theo giữa hai cha con chỉ là trả một chiếc hộp, không kèm việc đứng gác cho bất cứ trạm nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đọc giúp cha một dòng trên tờ giao hàng có góc ướt, bên những bát canh bầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

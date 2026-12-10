@@ -32,3 +32,18 @@ export const CHUONG = {
     "Người cháu xin đọc lại tờ nháp. Vân xoay sổ, ngồi cạnh đủ để chỉ chỗ chữ khó, rồi đợi bà nghe xong sửa thêm. Một lời thật về căn bếp đã được nói trước người nhà mà không cần thư mở ra ép nó. Khi cất bút, Vân ghi nháp chưa gửi trên mép trang. Bà An nhìn cô gấp sổ và tự kéo túi thuốc về gần mình, còn người cháu ở lại trên chiếc ghế đối diện."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân xoay cuốn sổ nháp về phía người cháu để đọc lại, còn bà An chờ bên túi thuốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 26
+};

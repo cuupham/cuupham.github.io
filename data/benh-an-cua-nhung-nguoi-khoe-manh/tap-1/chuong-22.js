@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hồi đi ngủ ông nhớ bàn tay mình đã từng buông mép bạt vì có người khác tới nắm. Ông ra bàn, nhìn tờ phác nằm dưới thun rồi thôi không sửa. Người ấy đã đứng ở đó. Muốn viết người ấy đến từ đâu, ông sẽ cần nhìn thấy xa hơn cái khoảng sáng đêm ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch022.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý nhấc bút chì, để hở đầu đường trên tờ phác dưới đèn học cháu vừa kéo sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch022-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
