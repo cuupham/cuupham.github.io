@@ -3,7 +3,7 @@ const { test, expect } = require('@playwright/test');
 const path = '/games/do-min.html';
 const recordKey = 'tobirift-do-min-best-de';
 const cell = (page, index) => page.locator(`[data-cell="${index}"]`);
-const remaining = page => page.locator('#mine-count');
+const flagCount = page => page.locator('#mine-count');
 const timer = page => page.locator('#timer');
 const start = page => page.getByRole('button', { name: 'Bắt đầu', exact: true });
 
@@ -35,7 +35,7 @@ test('Dò mìn leaves modified keyboard shortcuts to the browser', async ({ page
     await expect(first).toBeFocused();
     await expect(first).toHaveAttribute('tabindex', '0');
     await expect(page.locator('.mine-cell[data-state="hidden"]')).toHaveCount(81);
-    await expect(remaining(page)).toHaveText('10');
+    await expect(flagCount(page)).toHaveText('0/10');
     await expect(timer(page)).toHaveText('0 giây');
   }
 });
@@ -59,17 +59,17 @@ test('Dò mìn keeps arrows, flagging, native button activation and replay recor
 
   await page.keyboard.press('f');
   await expect(second).toHaveAttribute('data-state', 'flag');
-  await expect(remaining(page)).toHaveText('9');
+  await expect(flagCount(page)).toHaveText('1/10');
   await page.keyboard.press('Shift+F');
   await expect(second).toHaveAttribute('data-state', 'hidden');
-  await expect(remaining(page)).toHaveText('10');
+  await expect(flagCount(page)).toHaveText('0/10');
 
   // Right-click uses contextmenu rather than the keyboard handler.
   await second.click({ button: 'right' });
   await expect(second).toHaveAttribute('data-state', 'flag');
   await second.click({ button: 'right' });
   await expect(second).toHaveAttribute('data-state', 'hidden');
-  await expect(remaining(page)).toHaveText('10');
+  await expect(flagCount(page)).toHaveText('0/10');
   await page.clock.runFor(1250);
   await expect(timer(page)).toHaveText('0 giây');
 
@@ -91,7 +91,7 @@ test('Dò mìn keeps arrows, flagging, native button activation and replay recor
   await page.keyboard.press('Enter');
   await expect(cell(page, 0)).toBeFocused();
   await expect(page.locator('.mine-cell[data-state="hidden"]')).toHaveCount(81);
-  await expect(remaining(page)).toHaveText('10');
+  await expect(flagCount(page)).toHaveText('0/10');
   await expect(timer(page)).toHaveText('0 giây');
   await expect(page.locator('#best-time')).toHaveText('17 giây');
   expect(await page.evaluate(key => localStorage.getItem(key), recordKey)).toBe('17');
@@ -113,12 +113,12 @@ test.describe('Dò mìn on touch', () => {
     const touch = { x: x + width / 2, y: y + height / 2 };
     const client = await context.newCDPSession(page);
 
-    for (const [state, count] of [['flag', '9'], ['hidden', '10']]) {
+    for (const [state, count] of [['flag', '1/10'], ['hidden', '0/10']]) {
       await client.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [touch] });
       await page.clock.runFor(550);
       await client.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
       await expect(first).toHaveAttribute('data-state', state);
-      await expect(remaining(page)).toHaveText(count);
+      await expect(flagCount(page)).toHaveText(count);
       await expect(timer(page)).toHaveText('0 giây');
     }
     await first.tap();

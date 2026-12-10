@@ -128,9 +128,9 @@ for (const [width, height, colorScheme] of [
       await tap(page, '[data-mine-action="flag"]', touch);
       await tap(page, cell(80), touch);
       await expect(page.locator(cell(80))).toHaveAttribute('data-state', 'flag');
-      await expect(page.locator('#mine-count')).toHaveText('9');
+      await expect(page.locator('#mine-count')).toHaveText('1/10');
       await tap(page, cell(80), touch);
-      await expect(page.locator('#mine-count')).toHaveText('10');
+      await expect(page.locator('#mine-count')).toHaveText('0/10');
       await tap(page, '[data-mine-action="reveal"]', touch);
 
       if (touch) {
@@ -184,7 +184,7 @@ for (const [width, height] of [[568, 320], [640, 360], [640, 365], [640, 370], [
         await open(page);
         await tap(page, `[data-level="${level}"]`);
         await expect(page.locator(`[data-level="${level}"]`)).toHaveAttribute('aria-pressed', 'true');
-        await expect(page.locator('#mine-count')).toHaveText(mines);
+        await expect(page.locator('#mine-count')).toHaveText('0/' + mines);
         await expect(page.locator('#best-time')).toHaveText(`${saved} giây`);
         await expect(page.locator('.mine-cell')).toHaveCount(total);
         await fits(page, ['#start', '.mine-board-nav', '.mine-board-scroll', ...approach, ...tools]);
@@ -344,6 +344,97 @@ for (const [width, height, colorScheme] of [
   });
 }
 
+for (const [width, height] of [[320, 700], [568, 320], [1067, 815]]) {
+  const touch = width < 800;
+  test.describe('Dò mìn flag tally at ' + width + '×' + height, () => {
+    test.use({ viewport: { width, height }, isMobile: touch, hasTouch: touch, colorScheme: 'dark', reducedMotion: 'reduce' });
+
+    test('over-marking stays possible, visible and truthful before and after a loss', async ({ page }) => {
+      await open(page);
+      const count = page.locator('#mine-count');
+      const board = page.locator('#board');
+      await expect(count).toHaveAccessibleName('Cờ đã cắm trên tổng số mìn');
+      await expect(count).toHaveAttribute('aria-live', 'off');
+      await expect(board).toHaveAttribute('inert', '');
+      await expect(count).toHaveText('0/10');
+      await tap(page, '#start', touch);
+      await tap(page, '[data-mine-action="flag"]', touch);
+      const geometry = () => page.evaluate(() => ['.mine-hud', '.mine-flag-stat', '#board', '.mine-input-mode']
+        .map(selector => {
+          const { x, y, width, height } = document.querySelector(selector).getBoundingClientRect();
+          return [x, y, width, height];
+        }));
+      const before = await geometry();
+      await expect(page.locator(width === 568 ? '.mine-flag-compact' : '.mine-flag-wide')).toBeVisible();
+
+      for (let i = 0; i < 10; i++) await tap(page, cell(i), touch);
+      await expect(count).toHaveText('10/10');
+      await page.keyboard.press('ArrowRight');
+      await expect(page.locator(cell(10))).toBeFocused();
+      await page.keyboard.press('f');
+      await expect(count).toHaveText('11/10');
+      await expect(page.locator(cell(10))).toHaveAttribute('data-state', 'flag');
+      for (let i = 11; i < 21; i++) await tap(page, cell(i), touch);
+      await expect(count).toHaveText('21/10');
+      await expect(page.locator('.mine-cell[data-state="flag"]')).toHaveCount(21);
+      expect(await geometry()).toEqual(before);
+      await fits(page, ['.mine-hud', 'label[for="mine-count"]', '#mine-count', ...approach, ...tools]);
+      await noPageScroll(page, width);
+      await page.clock.runFor(1250);
+      await expect(page.locator('#timer')).toHaveText('0 giây');
+
+      // Keep the pre-loss tally, including flags rendered as wrong at reveal.
+      await tap(page, cell(19), touch);
+      await expect(count).toHaveText('20/10');
+      await tap(page, '[data-mine-action="reveal"]', touch);
+      await tap(page, cell(80), touch);
+      await expect(page.locator(cell(80))).toHaveAttribute('data-state', 'open');
+      await page.clock.runFor(1250);
+      await expect(page.locator('#timer')).toHaveText('1 giây');
+      await tap(page, cell(19), touch);
+      await expect(page.locator('#game-status')).toHaveText('Bạn đã mở trúng mìn!');
+      await expect(board).toHaveAttribute('inert', '');
+      await expect(count).toHaveText('20/10');
+      expect(await page.locator('.mine-cell:is([data-state="flag"], [data-state="wrong"])').count()).toBe(20);
+      await page.keyboard.press('f');
+      await expect(count).toHaveText('20/10');
+      await expect(page.locator('#best-time')).toHaveText('187 giây');
+
+      await tap(page, '#start', touch);
+      await expect(count).toHaveText('0/10');
+      await expect(page.locator(cell(0))).toBeFocused();
+      await page.keyboard.press('f');
+      await expect(count).toHaveText('1/10');
+      await tap(page, '[data-level="vua"]', touch);
+      await expect(count).toHaveText('0/40');
+      await expect(board).toHaveAttribute('inert', '');
+      await tap(page, '[data-level="kho"]', touch);
+      await expect(count).toHaveText('0/99');
+      const maxText = await count.evaluate(output => {
+        // Measure the maximum-width value only; game state is not changed.
+        const old = output.value;
+        const before = output.parentElement.getBoundingClientRect().height;
+        try {
+          output.value = '480/99';
+          const box = output.getBoundingClientRect();
+          const range = document.createRange();
+          range.selectNodeContents(output);
+          const lines = [...range.getClientRects()];
+          return {
+            lines: lines.length,
+            fits: lines.every(line => line.left >= box.left && line.right <= box.right),
+            sameHeight: output.parentElement.getBoundingClientRect().height === before,
+          };
+        } finally {
+          output.value = old;
+        }
+      });
+      expect(maxText).toEqual({ lines: 1, fits: true, sameHeight: true });
+      await expect(count).toHaveText('0/99');
+    });
+  });
+}
+
 test.describe('Dò mìn fair Easy victory and real fullscreen', () => {
   test.use({ viewport: { width: 568, height: 320 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
 
@@ -357,7 +448,8 @@ test.describe('Dò mìn fair Easy victory and real fullscreen', () => {
       if (!seededMines.has(i) && await page.locator(cell(i)).getAttribute('data-state') === 'hidden') await tap(page, cell(i));
     }
     await expect(page.locator('#game-status')).toHaveText('Bạn thắng! Hoàn thành trong 2 giây.');
-    await expect(page.locator('#mine-count')).toHaveText('0');
+    await expect(page.locator('#mine-count')).toHaveText('10/10');
+    await expect(page.locator('.mine-cell[data-state="flag"]')).toHaveCount(10);
     await expect(page.locator('#best-time')).toHaveText('2 giây');
     await fits(page, ['#start', '#game-status', '.game-end-links a', ...approach]);
     await expect(page.locator('#start')).toBeFocused();
