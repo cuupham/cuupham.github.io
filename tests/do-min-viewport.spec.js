@@ -1,0 +1,298 @@
+const { test, expect } = require('@playwright/test');
+
+const path = '/games/do-min.html';
+const cell = n => `.mine-cell[data-cell="${n}"]`;
+const stats = ['.mine-hud', '.mine-hud .stat-chip', '#mine-count', '#timer', '#best-time'];
+const approach = ['#game-title', '.game-guide-link', '.mine-difficulty button', '.mine-input-mode button', '#sound-toggle', '.game-fullscreen', ...stats];
+const tools = ['.game-toolbar-library', '[data-game-restart]'];
+const seededMines = new Set([7, 16, 19, 21, 25, 33, 55, 68, 74, 78]); // Seed 41, first reveal in the last cell.
+
+async function open(page, { stoppedClock = true } = {}) {
+  await page.addInitScript(() => {
+    let n = 41;
+    Math.random = () => ((n = (Math.imul(n, 1664525) + 1013904223) >>> 0) / 2 ** 32);
+    for (const [level, time] of [['de', 187], ['vua', 31], ['kho', 72]]) {
+      localStorage.setItem(`tobirift-do-min-best-${level}`, String(time));
+    }
+  });
+  if (stoppedClock) {
+    await page.clock.install({ time: 0 });
+    await page.clock.pauseAt(1000);
+  }
+  await page.goto(path);
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
+  await expect(page.locator('#start')).toBeEnabled();
+}
+
+async function fits(page, selectors) {
+  const offscreen = await page.evaluate(list => {
+    const stick = document.fullscreenElement ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom;
+    return list.flatMap(selector => {
+      const found = [...document.querySelectorAll(selector)];
+      if (!found.length) return [selector];
+      return found.flatMap(el => {
+        const { left, right, top, bottom, width, height } = el.getBoundingClientRect();
+        return width > 0 && height > 0 && left >= -.5 && right <= innerWidth + .5 && top >= stick - .5 && bottom <= innerHeight + .5
+          ? []
+          : [`${selector}: ${[left, top, right, bottom].map(Math.round).join(', ')}; sticky ${stick}`];
+      });
+    });
+  }, selectors);
+  expect(offscreen, 'field, mode, difficulty and all live stats and controls fit the first view').toEqual([]);
+}
+
+async function pointAt(page, selector) {
+  const point = await page.locator(selector).evaluate(el => {
+    const { x, y, width, height } = el.getBoundingClientRect();
+    const cx = x + width / 2;
+    const cy = y + height / 2;
+    return { x: cx, y: cy, hit: el.contains(document.elementFromPoint(cx, cy)) };
+  });
+  expect(point.hit, selector).toBe(true);
+  return { x: point.x, y: point.y };
+}
+
+async function tap(page, selector, touch = true) {
+  const { x, y } = await pointAt(page, selector);
+  if (touch) await page.touchscreen.tap(x, y);
+  else await page.mouse.click(x, y);
+}
+
+async function targets(page, selector, { equal = false, floor = 44 } = {}) {
+  const sizes = await page.locator(selector).evaluateAll(list =>
+    list.map(el => [el.getBoundingClientRect().width, el.getBoundingClientRect().height]));
+  expect(sizes.length).toBeGreaterThan(0);
+  expect(sizes.every(([w, h]) => w >= floor - .0001 && h >= floor - .0001)).toBe(true);
+  if (equal) for (const axis of [0, 1]) {
+    expect(Math.max(...sizes.map(a => a[axis])) - Math.min(...sizes.map(a => a[axis]))).toBeLessThan(.25);
+  }
+}
+
+async function easyBoard(page, width, active) {
+  await fits(page, ['#board', '.mine-cell']);
+  const board = await page.locator('#board').boundingBox();
+  expect(Math.abs(board.x + board.width / 2 - width / 2)).toBeLessThan(1);
+  expect(Math.abs(board.width - board.height)).toBeLessThan(.3);
+  expect(board.width).toBeGreaterThanOrEqual(width === 568 ? 240 : width === 640 ? 280 : 288);
+  await targets(page, '.mine-cell', { equal: true, floor: 24 });
+  const tc = await page.locator('.mine-cell').evaluateAll(list => list.map(el => {
+    const r = el.getBoundingClientRect();
+    return el === document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+  }));
+  expect(tc).toEqual(Array(81).fill(active));
+  await expect(page.locator('.mine-board-nav')).toBeHidden();
+  expect(await page.locator('.mine-board-scroll').evaluate(el => [el.scrollWidth - el.clientWidth, el.scrollHeight - el.clientHeight])).toEqual([0, 0]);
+  return board;
+}
+
+async function noPageScroll(page, width) {
+  expect(await page.evaluate(() => [scrollX, scrollY, document.documentElement.scrollWidth])).toEqual([0, 0, width]);
+}
+
+async function checkControls(page) {
+  await targets(page, '.mine-difficulty button', { equal: true });
+  await targets(page, '.mine-input-mode button', { equal: true });
+  await targets(page, '.game-toolbar a, .game-toolbar button');
+}
+
+for (const [width, height, colorScheme] of [
+  [320, 700, 'dark'], [390, 844, 'light'], [568, 320, 'dark'], [640, 360, 'light'],
+  [600, 700, 'dark'], [640, 497, 'light'], [844, 390, 'dark'], [896, 512, 'light'], [1560, 918, 'dark'],
+]) {
+  const touch = width < 1000;
+  test.describe(`Dò mìn Dễ ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, colorScheme, isMobile: touch, hasTouch: touch, reducedMotion: 'reduce' });
+
+    test('fits 81 actual targets at start, keeps the timer fair, loses and replays', async ({ page, context }) => {
+      await open(page);
+      await fits(page, ['#start', ...approach, ...tools]);
+      await checkControls(page);
+      await expect(page.locator('.do-min').getByRole('link', { name: 'Trí tuệ', exact: true })).toHaveAttribute('href', '/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title');
+      const overlay = page.locator('#game-overlay');
+      const ready = await easyBoard(page, width, false);
+      await noPageScroll(page, width);
+      await tap(page, '#sound-toggle', touch);
+      await expect(page.locator('#sound-toggle')).toHaveAttribute('aria-pressed', 'false');
+      await tap(page, '#start', touch);
+      await expect(page.locator(cell(0))).toBeFocused();
+      expect(await easyBoard(page, width, true)).toEqual(ready);
+      await fits(page, [...approach, ...tools]);
+
+      await page.keyboard.press('ArrowRight');
+      await expect(page.locator(cell(1))).toBeFocused();
+      await page.keyboard.press('f');
+      await expect(page.locator(cell(1))).toHaveAttribute('data-state', 'flag');
+      await page.keyboard.press('f');
+      await expect(page.locator(cell(1))).toHaveAttribute('data-state', 'hidden');
+
+      await tap(page, '[data-mine-action="flag"]', touch);
+      await tap(page, cell(80), touch);
+      await expect(page.locator(cell(80))).toHaveAttribute('data-state', 'flag');
+      await expect(page.locator('#mine-count')).toHaveText('9');
+      await tap(page, cell(80), touch);
+      await expect(page.locator('#mine-count')).toHaveText('10');
+      await tap(page, '[data-mine-action="reveal"]', touch);
+
+      if (touch) {
+        const point = await pointAt(page, cell(80));
+        const cdp = await context.newCDPSession(page);
+        try {
+          for (const state of ['flag', 'hidden']) {
+            await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [point] });
+            await page.clock.runFor(550);
+            await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+            await expect(page.locator(cell(80))).toHaveAttribute('data-state', state);
+          }
+        } finally { await cdp.detach(); }
+      }
+      await page.clock.runFor(1250);
+      await expect(page.locator('#timer')).toHaveText('0 giây');
+      await tap(page, cell(80), touch);
+      await expect(page.locator(cell(80))).toHaveAttribute('data-state', 'open');
+      await page.clock.runFor(1250);
+      await expect(page.locator('#timer')).toHaveText('1 giây');
+
+      await tap(page, cell(19), touch);
+      await expect(page.locator('#game-status')).toHaveText('Bạn đã mở trúng mìn!');
+      await expect(page.locator(cell(19))).toHaveAttribute('data-state', 'mine');
+      await expect(overlay.getByRole('button', { name: 'Chơi lại', exact: true })).toBeFocused();
+      await expect(page.getByRole('button', { name: 'Chơi lại', exact: true })).toHaveCount(1);
+      await expect(page.getByRole('link', { name: 'Về thư viện', exact: true })).toHaveCount(1);
+      await fits(page, ['#start', '#game-status', '.game-end-links a', ...approach]);
+      await targets(page, '.game-end-links a');
+      await pointAt(page, '.game-end-links a:last-child');
+      await pointAt(page, '.game-end-links a:first-child');
+      await tap(page, '#start', touch);
+      await expect(page.locator(cell(0))).toBeFocused();
+      await expect(page.locator('.mine-cell[data-state="hidden"]')).toHaveCount(81);
+      await expect(page.locator('#timer')).toHaveText('0 giây');
+      await expect(page.locator('#best-time')).toHaveText('187 giây');
+      expect(await page.evaluate(() => localStorage.getItem('tobirift-do-min-best-de'))).toBe('187');
+      await fits(page, [...approach, ...tools]);
+      await easyBoard(page, width, true);
+      await noPageScroll(page, width);
+    });
+  });
+}
+
+for (const [width, height] of [[568, 320], [640, 360], [640, 365], [640, 370], [640, 375], [640, 380], [844, 390], [896, 546]]) {
+  test.describe(`Dò mìn dense boards at ${width}×${height}`, () => {
+    test.use({ viewport: { width, height }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
+
+    for (const [level, columns, total, mines, saved] of [['vua', 16, 256, '40', '31'], ['kho', 30, 480, '99', '72']]) {
+      test(`${level}: actual nav and keyboard reach last row/column with 44px cells and no page scrolling`, async ({ page }) => {
+        await open(page);
+        await tap(page, `[data-level="${level}"]`);
+        await expect(page.locator(`[data-level="${level}"]`)).toHaveAttribute('aria-pressed', 'true');
+        await expect(page.locator('#mine-count')).toHaveText(mines);
+        await expect(page.locator('#best-time')).toHaveText(`${saved} giây`);
+        await expect(page.locator('.mine-cell')).toHaveCount(total);
+        await fits(page, ['#start', '.mine-board-nav', '.mine-board-scroll', ...approach, ...tools]);
+        await targets(page, '.mine-cell');
+        await targets(page, '.mine-board-nav button');
+        await tap(page, '#start');
+        await expect(page.locator(cell(0))).toBeFocused();
+        const right = '.mine-board-nav button:last-child';
+        await expect(page.locator(right)).toHaveAttribute('aria-disabled', 'false');
+        for (let i = 0; i < columns && await page.locator(right).getAttribute('aria-disabled') !== 'true'; i++) {
+          await tap(page, right);
+        }
+        await expect(page.locator(right)).toHaveAttribute('aria-disabled', 'true');
+        await expect(page.locator('.mine-board-nav span')).toContainText(`–${columns} / ${columns}`);
+        const panel = page.locator('.mine-board-scroll');
+        await expect.poll(() => panel.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
+        await noPageScroll(page, width);
+
+        await tap(page, '[data-game-restart]');
+        await expect(page.locator(cell(0))).toBeFocused();
+        await expect.poll(() => panel.evaluate(el => [el.scrollLeft, el.scrollTop])).toEqual([0, 0]);
+        for (let row = 1; row < 16; row++) await page.keyboard.press('ArrowDown');
+        for (let col = 1; col < columns; col++) await page.keyboard.press('ArrowRight');
+        await expect(page.locator(cell(total - 1))).toBeFocused();
+        await pointAt(page, cell(total - 1));
+        const wholeLastCell = await panel.evaluate((el, selector) => {
+          const frame = el.getBoundingClientRect();
+          const tile = el.querySelector(selector);
+          const b = tile.getBoundingClientRect();
+          const x = frame.left + el.clientLeft;
+          const y = frame.top + el.clientTop;
+          const hits = [[b.left + 3, b.top + 3], [b.left + 3, b.bottom - 3], [b.right - 3, b.top + 3],
+            [b.right - 3, b.bottom - 3], [b.left + b.width / 2, b.top + b.height / 2]];
+          return el.scrollTop > 0 && el.scrollLeft > 0 && b.top >= y && b.bottom <= Math.min(frame.bottom, y + el.clientHeight) &&
+            b.left >= x && b.right <= Math.min(frame.right, x + el.clientWidth) &&
+            hits.every(([hitX, hitY]) => document.elementFromPoint(hitX, hitY) === tile);
+        }, cell(total - 1));
+        expect(wholeLastCell).toBe(true);
+        const atEnd = await panel.evaluate(el => [el.scrollLeft, el.scrollTop]);
+        await page.keyboard.press('ArrowLeft');
+        await expect(page.locator(cell(total - 2))).toBeFocused();
+        await page.keyboard.press('ArrowUp');
+        await expect(page.locator(cell(total - 2 - columns))).toBeFocused();
+        expect(await panel.evaluate(el => [el.scrollLeft, el.scrollTop])).toEqual(atEnd);
+        await page.keyboard.press('ArrowDown');
+        await page.keyboard.press('ArrowRight');
+        await expect(page.locator(cell(total - 1))).toBeFocused();
+        await fits(page, [...approach, '.mine-board-nav', '.mine-board-scroll', ...tools]);
+        await page.keyboard.press('f');
+        await expect(page.locator(cell(total - 1))).toHaveAttribute('data-state', 'flag');
+        await page.keyboard.press('f');
+        await expect(page.locator(cell(total - 1))).toHaveAttribute('data-state', 'hidden');
+        await page.clock.runFor(1250);
+        await expect(page.locator('#timer')).toHaveText('0 giây');
+        await tap(page, cell(total - 1));
+        await expect(page.locator(cell(total - 1))).toHaveAttribute('data-state', 'open');
+        await page.clock.runFor(1250);
+        await expect(page.locator('#timer')).toHaveText('1 giây');
+        await expect(page.locator('#best-time')).toHaveText(`${saved} giây`);
+        await noPageScroll(page, width);
+        await tap(page, '[data-level="de"]');
+        await expect(page.locator('#best-time')).toHaveText('187 giây');
+        await easyBoard(page, width, false);
+        await noPageScroll(page, width);
+      });
+    }
+  });
+}
+
+test.describe('Dò mìn fair Easy victory and real fullscreen', () => {
+  test.use({ viewport: { width: 568, height: 320 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
+
+  test('native safe cells win and write only the active difficulty record', async ({ page }) => {
+    await open(page);
+    await tap(page, '#sound-toggle');
+    await tap(page, '#start');
+    await tap(page, cell(80));
+    await page.clock.runFor(2250);
+    for (let i = 0; i < 80; i++) {
+      if (!seededMines.has(i) && await page.locator(cell(i)).getAttribute('data-state') === 'hidden') await tap(page, cell(i));
+    }
+    await expect(page.locator('#game-status')).toHaveText('Bạn thắng! Hoàn thành trong 2 giây.');
+    await expect(page.locator('#mine-count')).toHaveText('0');
+    await expect(page.locator('#best-time')).toHaveText('2 giây');
+    await fits(page, ['#start', '#game-status', '.game-end-links a', ...approach]);
+    await expect(page.locator('#start')).toBeFocused();
+    for (const selector of ['[data-game-next]', '.game-end-links a:last-child', '#sound-toggle', '.game-fullscreen']) {
+      await page.keyboard.press('Tab');
+      await expect(page.locator(selector)).toBeFocused();
+    }
+    expect(await page.evaluate(() => ['de', 'vua', 'kho'].map(l => localStorage.getItem('tobirift-do-min-best-' + l)))).toEqual(['2', '31', '72']);
+    await noPageScroll(page, 568);
+  });
+
+  test('fullscreen exit returns the same fully tappable board and utility controls', async ({ page }) => {
+    await open(page, { stoppedClock: false });
+    await tap(page, '.game-fullscreen');
+    await expect(page.getByRole('button', { name: 'Thoát toàn màn hình' })).toBeVisible();
+    await tap(page, '#start');
+    await easyBoard(page, 568, true);
+    await tap(page, '.game-fullscreen');
+    await expect(page.getByRole('button', { name: 'Toàn màn hình' })).toBeVisible();
+    await page.waitForFunction(() => document.fullscreenElement === null);
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    await easyBoard(page, 568, true);
+    await fits(page, [...approach, ...tools]);
+    await tap(page, cell(80));
+    await expect(page.locator(cell(80))).toHaveAttribute('data-state', 'open');
+    await noPageScroll(page, 568);
+  });
+});

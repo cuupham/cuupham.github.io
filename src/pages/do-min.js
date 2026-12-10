@@ -238,6 +238,33 @@ function setCursor(index) {
   cells[cursor].button.tabIndex = 0;
 }
 
+function focusArrowTarget(button) {
+  if (level === 'de') {
+    button.focus();
+    return;
+  }
+  button.focus({ preventScroll: true });
+  if (document.activeElement !== button ||
+      (boardScroller.scrollWidth <= boardScroller.clientWidth &&
+       boardScroller.scrollHeight <= boardScroller.clientHeight)) return;
+
+  // Native focus can leave a dense tile partly clipped. Move only the inner
+  // viewport by the smallest whole-pixel delta that exposes the target.
+  const tile = button.getBoundingClientRect();
+  const frame = boardScroller.getBoundingClientRect();
+  // Keep the existing board inset so the rounded panel does not mask the focus ring.
+  const inset = Number.parseFloat(getComputedStyle(board).paddingLeft) || 0;
+  const x = frame.left + boardScroller.clientLeft;
+  const y = frame.top + boardScroller.clientTop;
+  const right = Math.min(frame.right, x + boardScroller.clientWidth) - inset;
+  const bottom = Math.min(frame.bottom, y + boardScroller.clientHeight) - inset;
+  const left = tile.left < x + inset ? Math.floor(tile.left - x - inset) :
+    Math.ceil(Math.max(0, tile.right - right));
+  const top = tile.top < y + inset ? Math.floor(tile.top - y - inset) :
+    Math.ceil(Math.max(0, tile.bottom - bottom));
+  if (left || top) boardScroller.scrollBy({ left, top, behavior: 'instant' });
+}
+
 function revealCell(cell) {
   if (board.inert || cell.state !== 'hidden') return;
   if (startedAt === null) {
@@ -402,7 +429,7 @@ board.addEventListener('keydown', event => {
   const row = cell.row + rowStep;
   const column = cell.column + columnStep;
   if (row >= 0 && row < rows && column >= 0 && column < columns) {
-    cells[row * columns + column].button.focus();
+    focusArrowTarget(cells[row * columns + column].button);
   }
 });
 
