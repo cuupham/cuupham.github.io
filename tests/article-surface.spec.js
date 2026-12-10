@@ -55,8 +55,15 @@ for (const width of [1440, 390]) for (const theme of ['light', 'dark']) {
     }
     await audit(page,'articles',width,theme);
     const first=cards.first(), href=await first.getAttribute('href');
-    const r=await first.boundingBox();
-    await page.mouse.click(r.x+r.width/2,r.y+r.height-8);
+    await first.scrollIntoViewIfNeeded();
+    const point = await first.evaluate(card => {
+      const rect = card.getBoundingClientRect();
+      const x = rect.x + rect.width / 2;
+      const y = rect.bottom - 8;
+      return { x, y, hit: card.contains(document.elementFromPoint(x, y)) };
+    });
+    expect(point.hit).toBe(true);
+    await page.mouse.click(point.x, point.y);
     await expect(page).toHaveURL(new URL(href, page.url()).href);
   });
 }

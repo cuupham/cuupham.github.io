@@ -22,12 +22,12 @@ test('desktop library, article and story cards have calm type without changing s
   await fitsWidth(page, 1366);
 
   await page.goto('/bai-viet/');
-  await weight(page, '.article-card-title', 600);
+  await weight(page, '.article-card-title', 400);
   await weight(page, '.article-card-excerpt', 400);
   await page.goto('/bai-viet/bai-viet.html?bai=tobirift-co-gi');
   await weight(page, '.article-toc-title', 600);
   await weight(page, '.article-body p', 400);
-  await weight(page, '.article-body h2', 700);
+  await weight(page, '.article-body h2', 600);
   await fitsWidth(page, 1366);
 
   await page.goto('/truyen/');
@@ -101,7 +101,7 @@ test('new feature CSS still uses readable weights when a cached base lacks the r
   await page.goto('/games/dua-xe.html');
   await weight(page, '[data-lane-status]', 600);
   await page.goto('/bai-viet/');
-  await weight(page, '.article-card-title', 600);
+  await weight(page, '.article-card-title', 400);
   await page.goto('/truyen/');
   await weight(page, '.story-card-body h2', 600);
   await page.goto('/truyen/read.html?story=doi-chong&tap=tap-1&chuong=chuong-1');
