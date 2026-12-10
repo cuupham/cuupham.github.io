@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hà Lâm đứng dậy đúng giờ phải về phân lô sau. Nghi không giữ ông lại để cùng xem bản thỏa thuận cô sắp nhận. Cô gói phần quả ăn dở, trở vào phòng quỹ, nơi khoản tiền đã trả nằm cạnh những dòng còn chưa đóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm đưa Hà Nghi một quả lê còn vết xước; chiếc hộp đã rửa nằm trong giỏ của ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

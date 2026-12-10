@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước giờ đóng cửa, hệ thống trả số nhận yêu cầu gia hạn, hẹn phản hồi sáng sau. Chưa có dòng chấp thuận. Miên báo đúng tình trạng, cất hai phiếu vào hai ngăn khác nhau. Trên lịch, cô để nguyên dấu đỏ và nét chì; ngày mai cô sẽ chỉ xóa nét nào đã có văn bản thay, không dùng một tin tốt để tẩy cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch029.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhìn hai mốc cạnh nhau trên lịch quầy: một vòng đỏ và một nét chì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch029-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
