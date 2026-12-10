@@ -329,7 +329,22 @@ test('a direct #game-guide bookmark remains an inline destination', async ({ pag
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(path + '#game-guide');
   await expect(page).toHaveURL(/#game-guide$/);
-  await expect(page.locator('.clue-quiz-deck-tools #game-guide')).toBeInViewport();
+  const guide = page.locator('.clue-quiz-deck-tools #game-guide');
+  await expect(guide).toBeVisible();
+  // The guide can already be visible before the native smooth fragment scroll.
+  // Wait for the actual anchor position, including the sticky-header spacing.
+  await expect.poll(() => guide.evaluate(el => {
+    const rect = el.getBoundingClientRect();
+    const header = document.querySelector('.site-header').getBoundingClientRect();
+    const { scrollTop, scrollHeight, clientHeight } = document.scrollingElement;
+    const inset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+    const target = Math.min(scrollHeight - clientHeight, Math.max(0, scrollTop + rect.top - inset - margin));
+    return {
+      scrolled: scrollTop > 0,
+      atAnchor: Math.abs(scrollTop - target) <= 1,
+      fullyVisible: rect.top >= header.bottom - .5 && rect.bottom <= innerHeight + .5,
+    };
+  })).toEqual({ scrolled: true, atAnchor: true, fullyVisible: true });
   await expect(page.locator(dialog)).toBeHidden();
-  expect((await scene(page)).scroll[1]).toBeGreaterThan(0);
 });
