@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người chủ buổi ký phần có thể xác nhận rồi trả lại tờ hướng dẫn vào ngăn. Tâm cất bản chép, nhấc hộp từ đáy như đã tập ở huyện. Trên đường ra, anh nhìn thấy trên cửa có hai tờ lịch đặt lệch nhau. Lần này anh đọc tên cột trước, thấy một tờ ghi giờ nhận giấy, tờ kia ghi giờ trả. Anh gọi Hảo quay lại để ký dòng trả hộp cho đúng buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch018.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bùi Tâm dò theo dải giấy mỏng trên tờ mẫu cũ; bà Hảo ngồi sát để cùng xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch018-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
