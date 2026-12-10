@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô vuốt bàn tay trên khoảng không bên cạnh, không đụng mặt vải. Góc ấy nằm yên. Một phần công đã thành tiền, một phần còn chờ nhận; chị cất riêng chúng, rồi tự đứng dậy vo gạo cho bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch031.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào trải chiếc khăn lên phản để kiểm tra góc viền sau vài mũi khâu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch031-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
