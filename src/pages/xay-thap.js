@@ -267,6 +267,7 @@ document.addEventListener('fullscreenchange', () => {
 });
 window.addEventListener('keydown', event => {
   if (event.code !== 'Space' || (state !== 'swinging' && state !== 'dropping')) return;
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
   if (event.target.closest('button, a, input, textarea, select, [contenteditable]')) return;
   event.preventDefault();
   if (!event.repeat) drop();

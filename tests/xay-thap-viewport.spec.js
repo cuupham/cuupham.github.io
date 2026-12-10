@@ -195,6 +195,79 @@ test('Xếp tháp: pre-scrolled Start lifts the entire play deck into view and a
   }
 });
 
+for (const [width, height, scheme] of [[1067, 815, 'light'], [640, 360, 'dark']]) {
+  test(`Xếp tháp leaves browser Space shortcuts alone, then scores a real drop at ${width}×${height}`, async ({ browser, baseURL }) => {
+    const { page, context, touch, errors } = await openGame(browser, baseURL, width, height, scheme);
+    try {
+      await page.evaluate(() => {
+        window.towerKeyTrace = [];
+        for (const type of ['keydown', 'keyup']) {
+          window.addEventListener(type, event => {
+            if (event.code !== 'Space') return;
+            window.towerKeyTrace.push({
+              type, trusted: event.isTrusted, prevented: event.defaultPrevented, repeat: event.repeat,
+              ctrl: event.ctrlKey, alt: event.altKey, meta: event.metaKey, shift: event.shiftKey,
+            });
+          });
+        }
+      });
+      if (touch) await raw(page, true, '#start');
+      else {
+        await page.locator('#start').focus();
+        await page.keyboard.press('Enter');
+      }
+      const game = page.locator('.xay-thap-game');
+      await expect(game).toBeFocused();
+      let before = await snapshot(page);
+      expect(before.blocks.at(-1).x).toBe(18);
+      const modifiers = [['Control', 'ctrl'], ['Alt', 'alt'], ['Meta', 'meta']];
+      for (const [key, flag] of modifiers) {
+        await page.keyboard.press(`${key}+Space`);
+        await page.clock.runFor(96);
+        const after = await snapshot(page);
+        // A failed guard freezes the block's x and sends it down even while
+        // the score still reads zero and the eventual loss overlay is hidden.
+        expect(after.blocks.at(-1).x).toBeGreaterThan(before.blocks.at(-1).x + 8);
+        expect(after.blocks.at(-1).y).toBe(before.blocks.at(-1).y);
+        expect(after.guide).toEqual(before.guide);
+        expect(after.phase).toBe('playing');
+        await expect(page.locator('#score')).toHaveText('0');
+        await expect(page.locator('#tower-feedback')).toHaveText('Canh theo khung nét đứt.');
+        await expect(game).toBeFocused();
+        const trace = await page.evaluate(() => window.towerKeyTrace.splice(0));
+        expect(trace).toEqual(['keydown', 'keyup'].map(type => ({
+          type, trusted: true, prevented: false, repeat: false,
+          ctrl: flag === 'ctrl', alt: flag === 'alt', meta: flag === 'meta', shift: false,
+        })));
+        before = after;
+      }
+
+      await page.clock.runFor(492); // 780ms: same original, real perfect alignment.
+      const aligned = await snapshot(page);
+      expect(aligned.blocks.at(-1).x).toBeCloseTo(130.52, 1);
+      if (touch) await page.keyboard.down('Shift');
+      await page.keyboard.down('Space');
+      await page.keyboard.down('Space'); // A held key does not drop twice.
+      await page.keyboard.up('Space');
+      if (touch) await page.keyboard.up('Shift');
+      const accepted = await page.evaluate(() => window.towerKeyTrace.splice(0));
+      expect(accepted.map(({ type, trusted, prevented, repeat, shift }) => [type, trusted, prevented, repeat, shift]))
+        .toEqual([['keydown', true, true, false, touch], ['keydown', true, true, true, touch], ['keyup', true, false, false, touch]]);
+      await page.clock.runFor(130);
+      await expect(page.locator('#score')).toHaveText('0');
+      await page.clock.runFor(30);
+      await expect(page.locator('#score')).toHaveText('1');
+      await expect(page.locator('#tower-feedback')).toHaveText('Khớp chuẩn · +1 tầng.');
+      await expect(page.locator('#best-score')).toHaveText('1');
+      expect(await page.evaluate(() => localStorage.getItem('tobirift-xay-thap-best'))).toBe('1');
+      expect((await snapshot(page)).phase).toBe('playing');
+      expect(errors).toEqual([]);
+    } finally {
+      await context.close();
+    }
+  });
+}
+
 test('Xếp tháp: native fullscreen exit restores the current board without resetting the block', async ({ browser, baseURL }) => {
   const { page, context, touch } = await openGame(browser, baseURL, 844, 390, 'dark');
   try {
