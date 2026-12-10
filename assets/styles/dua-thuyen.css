@@ -91,7 +91,7 @@
 .dua-thuyen-game .play-area {
   min-width: 0;
   align-self: start;
-  background: #10536b;
+  background: #205d62;
   box-shadow: var(--shadow-game);
 }
 .dua-thuyen-game #board {
@@ -106,7 +106,10 @@
   outline-offset: -2px;
 }
 
-.dua-thuyen-game .game-overlay { padding: .375rem; }
+.dua-thuyen-game .game-overlay {
+  padding: .375rem;
+  background: rgb(21 46 46 / .47);
+}
 .dua-thuyen-game .overlay-panel { gap: .375rem; padding: .625rem; }
 .dua-thuyen-game .game-overlay p { font-size: 1rem; line-height: 1.35; }
 .dua-thuyen-game .game-overlay :is(.overlay-sub, .game-end-record) { font-size: .875rem; }
@@ -164,11 +167,13 @@
 
 .dua-thuyen-game .game-toolbar {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) var(--touch);
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  align-items: stretch;
   gap: .1875rem;
   margin: 0;
 }
 .dua-thuyen-game .game-toolbar > :is(a, button) {
+  width: 100%;
   margin: 0;
   padding-inline: .1875rem;
   font-size: .75rem;
@@ -176,10 +181,14 @@
   white-space: normal;
 }
 /* The result's Replay is sufficient; the toolbar Library retains filters and sort. */
-.dua-thuyen-game:has(#river[data-phase="over"]) .game-toolbar > [data-game-restart] { visibility: hidden; }
+.dua-thuyen-game:has(#river[data-phase="over"]) .game-toolbar {
+  grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+}
+.dua-thuyen-game:has(#river[data-phase="over"]) .game-toolbar > [data-game-restart],
+.dua-thuyen-game .game-end-record { display: none; }
 .dua-thuyen-game .dua-thuyen-quick-guide { color: var(--muted); }
 
-@media (min-width: 38rem) and (min-height: 21rem) and (orientation: landscape),
+@media (min-width: 35rem) and (min-height: 19rem) and (orientation: landscape),
        (min-width: 64rem) and (min-height: 42rem) {
   .game.dua-thuyen-game { --river-span: min(42rem, (100svh - var(--river-clearance)) * 25 / 22); }
   .game.dua-thuyen-game:fullscreen {
@@ -211,7 +220,7 @@
 }
 
 @media (min-width: 64rem) and (min-height: 42rem) {
-  .dua-thuyen-layout { align-items: center; }
+  .dua-thuyen-game .game-heading h1 { font-size: clamp(1.375rem, 2.55vw, 2.125rem); }
   .dua-thuyen-game .lane-control-deck button { font-size: .875rem; }
 }
 
@@ -229,16 +238,138 @@
   .dua-thuyen-mode, .dua-thuyen-feedback { grid-template-columns: minmax(0, 1fr); }
   .dua-thuyen-mode .site-select { height: auto; }
   .dua-thuyen-game .game-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .dua-thuyen-game .game-toolbar-library { grid-column: 1 / -1; }
+  .dua-thuyen-game:not(:has(#river[data-phase="over"])) .game-toolbar-library { grid-column: 1 / -1; }
 }
 
-@media (max-width: 18rem), (max-height: 20.999rem) and (orientation: landscape) {
+@media (max-width: 18rem), (max-height: 18.999rem) and (orientation: landscape) {
   /* Keep all copy and actions in ordinary flow when enlarged text can't fit
      inside the overlaid river. The full canvas still keeps its native ratio. */
   .dua-thuyen-game .game-overlay {
     position: static;
     background: var(--arcade);
   }
+}
+
+/* Jade water, reed-edged paper and warm canoe accents belong to this race only. */
+.dua-thuyen-game {
+  --boat-paper: #f4f1df;
+  --boat-plate: #fff9e9;
+  --boat-ink: #223e3b;
+  --boat-muted: #485c52;
+  --boat-edge: #798672;
+  --boat-seam: #a4ad7c;
+  --boat-primary: #89503d;
+  --boat-primary-ink: #fff4da;
+  --boat-focus: #7a422d;
+}
+
+[data-theme="dark"] .dua-thuyen-game {
+  --boat-paper: #1c3335;
+  --boat-plate: #263f3f;
+  --boat-ink: #fff2d6;
+  --boat-muted: #d1ddd1;
+  --boat-edge: #798f81;
+  --boat-seam: #87a386;
+  --boat-primary: #8a4d3d;
+  --boat-primary-ink: #fff4da;
+  --boat-focus: #ffcc86;
+}
+
+.dua-thuyen-game .game-heading h1 { color: var(--boat-ink); }
+.dua-thuyen-game :is(.hud, .dua-thuyen-mode, .dua-thuyen-feedback, .overlay-panel, .game-guide) {
+  border: 1px solid var(--boat-edge);
+  background: var(--boat-paper);
+  color: var(--boat-ink);
+  box-shadow: inset 0 2px var(--boat-seam);
+}
+.dua-thuyen-game :is(.hud .stat-chip, .game-guide .game-hint-detail) { border-color: var(--boat-edge); }
+.dua-thuyen-game :is(.hud .stat-chip > span, .dua-thuyen-mode p, .dua-thuyen-quick-guide, .game-overlay .overlay-sub, .game-guide .game-hint) {
+  color: var(--boat-muted);
+}
+.dua-thuyen-game :is(.hud .stat-chip output, [data-lane-status], #round-status, .game-guide strong, #game-status) { color: var(--boat-ink); }
+
+.dua-thuyen-game :is(.lane-control-deck button, .game-toolbar > *, .game-end-links a, .game-meta > a, .dua-thuyen-mode .site-select) {
+  border: 1px solid var(--boat-edge);
+  border-radius: var(--control-radius);
+  background: var(--boat-plate);
+  color: var(--boat-ink);
+  text-decoration: none;
+}
+.dua-thuyen-game :is(.lane-control-deck button, .game-toolbar > *, .game-end-links a, .game-meta > a, [data-game-cta]) {
+  -webkit-tap-highlight-color: transparent;
+}
+.dua-thuyen-game .lane-control-deck button { font-weight: var(--weight-ui, 600); }
+.dua-thuyen-game .lane-control-deck button:disabled { opacity: .78; }
+.dua-thuyen-game .dua-thuyen-mode label { font-weight: var(--weight-ui, 600); }
+.dua-thuyen-game .dua-thuyen-mode .site-select {
+  min-block-size: max(44px, var(--touch));
+}
+@supports (appearance: base-select) and selector(select::picker(select)) {
+  .dua-thuyen-game .site-select::picker(select) {
+    border-color: var(--boat-edge);
+    background: var(--boat-plate);
+    color: var(--boat-ink);
+  }
+  .dua-thuyen-game .site-select::picker-icon { color: var(--boat-muted); }
+  .dua-thuyen-game .site-select option:checked {
+    background: var(--boat-paper);
+    color: var(--boat-ink);
+  }
+}
+
+.dua-thuyen-game .game-meta {
+  display: grid;
+  align-items: stretch;
+  grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+  gap: .25rem;
+  margin: 0;
+}
+.dua-thuyen-game :is(.game-objective, .game-meta [data-game-record], .game-meta [data-game-played]) { display: none; }
+.dua-thuyen-game .game-meta > a {
+  min-width: max(44px, var(--touch));
+  min-height: max(44px, var(--touch));
+  justify-content: center;
+  margin: 0;
+  padding-inline: .3125rem;
+  font-size: .75rem;
+}
+.dua-thuyen-game .game-meta .game-guide-link { margin: 0; }
+
+.game.dua-thuyen-game :is([data-game-opening], [data-game-end]) [data-game-cta],
+.dua-thuyen-game :is([data-lane-pause]:enabled, .game-toolbar > .game-fullscreen[aria-pressed="true"]) {
+  border-color: var(--boat-edge);
+  background: var(--boat-primary);
+  color: var(--boat-primary-ink);
+}
+.game.dua-thuyen-game :is([data-game-opening], [data-game-end]) [data-game-cta]:hover,
+.dua-thuyen-game [data-lane-pause]:enabled:hover {
+  background: color-mix(in srgb, var(--boat-primary), black 12%);
+  color: var(--boat-primary-ink);
+}
+.dua-thuyen-game :is(.lane-control-deck button:enabled, .game-toolbar > *, .game-end-links a, .game-meta > a):hover {
+  border-color: var(--boat-focus);
+}
+.dua-thuyen-game :is(.lane-control-deck button:enabled, .game-toolbar > *, .game-end-links a, .game-meta > a):active,
+.game.dua-thuyen-game :is([data-game-opening], [data-game-end]) [data-game-cta]:active {
+  background: var(--boat-ink);
+  color: var(--boat-paper);
+}
+.game.dua-thuyen-game :is(button, a, select, .game-guide):focus-visible {
+  outline: 2px solid var(--boat-focus);
+  outline-offset: -2px;
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (min-height: 19rem) and (max-height: 28rem) {
+  /* The document already offsets its anchor scroll for the sticky header. */
+  .dua-thuyen-game .game-guide { scroll-margin-block-start: 0; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 21rem) {
+  .game.dua-thuyen-game { --river-gap: .25rem; }
+  .dua-thuyen-layout .hud .stat-chip { padding-block: .125rem; }
+  .dua-thuyen-layout .hud .stat-chip > span { line-height: 1.14; }
+  .dua-thuyen-mode { gap: .125rem; padding-block: .125rem; }
+  .dua-thuyen-mode label { line-height: 1.15; }
 }
 
 .dua-thuyen-cover {

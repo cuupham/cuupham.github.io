@@ -34,10 +34,6 @@ const scoreOutput = document.querySelector('#score');
 const distanceOutput = document.querySelector('#distance');
 const livesOutput = document.querySelector('#lives');
 const bestOutput = document.querySelector('#best');
-const water = ctx.createLinearGradient(30, 0, 370, 0);
-water.addColorStop(0, '#127b87');
-water.addColorStop(.48, '#10536b');
-water.addColorStop(1, '#14818f');
 
 let mode = MODE.classic;
 let phase = 'idle';
@@ -169,154 +165,184 @@ function update(dt) {
   updateHud();
 }
 
-function ellipse(x, y, rx, ry, color) {
-  ctx.fillStyle = color;
-  ctx.beginPath();
-  ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
-  ctx.fill();
+function inkPath(context, path, fill, stroke, width = 2) {
+  if (fill) {
+    context.fillStyle = fill;
+    context.fill(path);
+  }
+  if (stroke) {
+    context.strokeStyle = stroke;
+    context.lineWidth = width;
+    context.stroke(path);
+  }
 }
 
-function line(points, color, width) {
-  ctx.strokeStyle = color;
-  ctx.lineWidth = width;
-  ctx.beginPath();
-  ctx.moveTo(...points[0]);
-  for (const point of points.slice(1)) ctx.lineTo(...point);
-  ctx.stroke();
+function artTile(width, height, paint) {
+  const image = document.createElement('canvas');
+  image.width = width;
+  image.height = height;
+  const pen = image.getContext('2d');
+  pen.lineCap = pen.lineJoin = 'round';
+  paint(pen);
+  return image;
 }
+
+function makeRiverArt() {
+  const water = artTile(canvas.width, canvas.height, pen => {
+    const gradient = pen.createLinearGradient(0, 0, canvas.width, 0);
+    gradient.addColorStop(0, '#235d59');
+    gradient.addColorStop(.28, '#286c69');
+    gradient.addColorStop(.56, '#205d62');
+    gradient.addColorStop(1, '#2b716b');
+    pen.fillStyle = gradient;
+    pen.fillRect(0, 0, canvas.width, canvas.height);
+    // Long, low-contrast reflections are deliberately unlike any game object.
+    inkPath(pen, new Path2D('M38 0H122Q112 116 122 201Q128 294 109 352H43Q67 260 49 176Q34 81 38 0Z M275 0H331Q312 84 330 159Q348 245 334 352H281Q303 284 287 188Q269 99 275 0Z'), '#a4d7a30e');
+    pen.strokeStyle = '#c6f2d83b';
+    pen.lineWidth = 1;
+    pen.setLineDash([7, 12]);
+    pen.beginPath();
+    for (let i = 1; i < LANES.length; i++) {
+      const x = (LANES[i - 1] + LANES[i]) / 2;
+      pen.moveTo(x, 0);
+      pen.lineTo(x, canvas.height);
+    }
+    pen.stroke();
+  });
+
+  // A short quiet border repeats; all foliage stops outside the playable centers.
+  const shore = artTile(48, 176, pen => {
+    inkPath(pen, new Path2D('M0 0H28Q38 27 28 54Q22 77 32 101Q42 135 28 176H0Z'), '#2a4e48');
+    inkPath(pen, new Path2D('M0 0H20Q32 23 20 54Q12 78 23 101Q34 139 20 176H0Z'), '#638064');
+    inkPath(pen, new Path2D('M0 0H11Q20 35 12 53Q4 74 13 103Q19 133 11 176H0Z'), '#386050');
+    inkPath(pen, new Path2D('M2 19Q7 6 20 17Q15 28 2 28Z M4 65Q10 49 21 54Q21 66 9 72Z M0 103Q8 85 19 97Q16 111 1 115Z M1 148Q12 131 23 142Q18 158 3 156Z'), '#8c9c6d');
+    inkPath(pen, new Path2D('M1 29Q11 19 21 17 M1 74Q11 63 22 54 M1 116Q9 106 21 96 M2 158Q11 151 24 142'), null, '#3c6555', 1.5);
+    inkPath(pen, new Path2D('M30 22Q31 35 28 46 M29 61Q27 69 29 78 M36 108Q40 124 36 138 M35 150L32 163'), null, '#a7d9b078', 1.5);
+  });
+  return { water, shore };
+}
+
+const artInk = '#26383d';
+const objectDrawings = {
+  rock: pen => {
+    inkPath(pen, new Path2D('M-19 8L-14-7L-2-15L12-10L19 5L10 12H-10Z'), '#597179', artInk, 2.4);
+    inkPath(pen, new Path2D('M-14-7L-2-15L12-10L8-2L-3 1Z'), '#c9d4c2');
+    inkPath(pen, new Path2D('M8-2L12-10L19 5L10 12L-3 1Z'), '#405861');
+  },
+  log: pen => {
+    pen.rotate(-.23);
+    inkPath(pen, new Path2D('M-24-7H19Q28-6 27 2Q26 9 19 9H-22Q-28 8-27 2Q-27-4-24-7Z'), '#8c5744', artInk, 2.4);
+    inkPath(pen, new Path2D('M-23-5H19L17-1H-24Z'), '#bc805b');
+    inkPath(pen, new Path2D('M-19 5H12 M-14 0L3-1 M8 3L15 1'), null, '#65453b', 1.3);
+    inkPath(pen, new Path2D('M26 1a6 7 0 1 1-12 0a6 7 0 1 1 12 0Z'), '#e2a26d', '#6d493e', 1.2);
+    inkPath(pen, new Path2D('M23 1a3 4 0 1 1-6 0a3 4 0 1 1 6 0Z'), null, '#9d614b', 1);
+  },
+  whirlpool: pen => {
+    inkPath(pen, new Path2D('M-23 0Q-18-15 4-15Q25-13 22 4Q17 16-5 14Q-22 11-23 0Z'), '#174852', '#24484d', 2);
+    inkPath(pen, new Path2D('M19-5C9-17-18-14-21-2C-25 9-4 15 10 7C21 0 9-7-3-5C-13-4-14 3-6 5C1 7 8 3 7 1'), null, '#c6f4df', 2.6);
+    inkPath(pen, new Path2D('M-10-13Q-6-14-1-14 M14 11L17 9'), null, '#85c5bf', 1.3);
+  },
+  buoy: pen => {
+    const ring = new Path2D('M10 0a10 10 0 1 1-20 0a10 10 0 1 1 20 0Z');
+    inkPath(pen, ring, null, artInk, 9);
+    inkPath(pen, ring, null, '#f47d64', 6);
+    pen.strokeStyle = '#fff5ce';
+    pen.lineWidth = 6;
+    for (let i = 0; i < 4; i++) {
+      const angle = Math.PI * i / 2;
+      pen.beginPath();
+      pen.arc(0, 0, 10, angle - .18, angle + .18);
+      pen.stroke();
+    }
+  },
+};
+
+const riverArt = makeRiverArt();
+const objectArt = Object.fromEntries(Object.entries(objectDrawings).map(([type, paint]) =>
+  [type, artTile(68, 42, pen => {
+    pen.translate(34, 21);
+    inkPath(pen, new Path2D('M-19 7Q0-2 19 7Q15 17 0 17Q-15 17-19 7Z'), '#224b5066');
+    paint(pen);
+  })]));
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+const hull = new Path2D('M0-25C10-20 13-8 12 2Q12 16 0 22Q-12 16-12 2C-13-8-10-20 0-25Z');
+const shellLight = new Path2D('M0-22Q-10-13-10 0Q-10 11-3 16Q-6 7-5-1Q-4-12 0-22Z');
+const shellShade = new Path2D('M1-23Q12-14 11 1Q11 16 0 20Q7 10 7-1Q7-15 1-23Z');
+const seat = new Path2D('M0-13Q7-9 8-1L6 12Q0 16-6 12L-8-1Q-7-9 0-13Z');
+const vest = new Path2D('M-6-2Q0-6 6-2L6 5Q0 10-6 5Z');
+const hood = new Path2D('M-5-10Q-4-15 0-14Q5-15 6-9Q5-5 0-5Q-5-6-5-10Z');
+const fringe = new Path2D('M-5-10Q-5-15 0-15Q4-15 6-10L3-11L1-9L-2-11Z');
+const sleeves = new Path2D('M-5-2L-8 1L-10-1 M5-2L8 0L10-2');
+const oar = new Path2D('M-19 4L19-4');
+const blades = new Path2D('M-17 3Q-23 0-27 4L-27 7Q-23 11-17 6Z M17-3Q23 0 27-4L27-7Q23-11 17-6Z');
 
 function drawRiver() {
-  const { width, height } = canvas;
-  const scroll = distance * PIXELS_PER_METER;
-  ctx.fillStyle = water;
-  ctx.fillRect(0, 0, width, height);
-
-  for (let i = 0; i < 34; i += 1) {
-    const x = 40 + (i * 107) % 319;
-    const y = (i * 53 + scroll) % (height + 52) - 26;
-    line([[x, y], [x - 1, y + 8 + i % 15]], '#c4fcf536', 1 + i % 2);
-  }
-
-  for (const side of [0, 1]) {
-    ctx.save();
-    if (side) {
-      ctx.translate(width, 0);
-      ctx.scale(-1, 1);
-    }
-    ctx.fillStyle = '#163f43';
-    ctx.fillRect(0, 0, 28, height);
-    ctx.fillStyle = '#518e71';
-    ctx.fillRect(0, 0, 17, height);
-    for (let i = -1; i < 10; i += 1) {
-      const y = 40 * i + (scroll + side * 24) % 40;
-      ellipse(4, y, 15, 19, '#306b57');
-      ellipse(12, y + 14, 9, 12, '#407d63');
-      line([[29, y], [32, y + 10], [30, y + 18]], '#8adfd3a6', 2);
-    }
-    ctx.restore();
-  }
-}
-
-function drawObject({ x, type }, y) {
+  ctx.drawImage(riverArt.water, 0, 0);
+  const shore = riverArt.shore;
+  const offset = reducedMotion.matches ? 0 : Math.floor(distance * PIXELS_PER_METER * .7) % shore.height;
   ctx.save();
-  ctx.translate(x, y);
-  ellipse(0, 5, HIT_WIDTHS[type] + 6, 14, '#062f4666');
-
-  switch (type) {
-    case 'rock':
-      ctx.fillStyle = '#273c4a';
-      ctx.beginPath();
-      ctx.moveTo(-19, 8);
-      ctx.lineTo(-14, -7);
-      ctx.lineTo(-2, -15);
-      ctx.lineTo(12, -10);
-      ctx.lineTo(19, 5);
-      ctx.lineTo(10, 12);
-      ctx.lineTo(-10, 12);
-      ctx.closePath();
-      ctx.fill();
-      line([[-14, -5], [-2, -13], [11, -8]], '#b1c5c5', 4);
-      break;
-    case 'log':
-      ctx.rotate(-.23);
-      line([[-21, 0], [21, 0]], '#543830', 17);
-      line([[-20, -3], [17, -3]], '#bd8158', 6);
-      ellipse(20, 0, 6, 8, '#edae73');
-      ellipse(20, 0, 2, 4, '#996144');
-      break;
-    case 'whirlpool':
-      ctx.strokeStyle = '#abf1ef';
-      ctx.lineWidth = 2.5;
-      ctx.beginPath();
-      ctx.ellipse(0, 0, 22, 13, 0, -.6, 4.8);
-      ctx.stroke();
-      ctx.beginPath();
-      ctx.ellipse(1, 0, 13, 7, 0, 3.1, 8.5);
-      ctx.stroke();
-      ellipse(2, 0, 5, 3, '#102b48');
-      break;
-    case 'buoy':
-      ctx.lineWidth = 6;
-      ctx.strokeStyle = '#ff8060';
-      ctx.beginPath();
-      ctx.arc(0, 0, 10, 0, Math.PI * 2);
-      ctx.stroke();
-      ctx.strokeStyle = '#fff2ca';
-      for (let i = 0; i < 4; i += 1) {
-        const angle = Math.PI * i / 2;
-        ctx.beginPath();
-        ctx.arc(0, 0, 10, angle - .22, angle + .22);
-        ctx.stroke();
-      }
-      break;
-  }
-
+  for (let y = offset - shore.height; y < canvas.height; y += shore.height) ctx.drawImage(shore, 0, y);
+  ctx.translate(canvas.width, 0);
+  ctx.scale(-1, 1);
+  const right = (offset + 64) % shore.height;
+  for (let y = right - shore.height; y < canvas.height; y += shore.height) ctx.drawImage(shore, 0, y);
   ctx.restore();
 }
 
 function drawBoat() {
+  const turning = Math.max(-1, Math.min(1, (LANES[lane] - boatX) / (LANES[1] - LANES[0])));
+  const reduced = reducedMotion.matches;
+  const bank = turning * (reduced ? .075 : .18);
+  const wake = reduced ? 0 : 3 * Math.sin(distance / 7);
   ctx.save();
   ctx.translate(boatX, BOAT_Y);
-  const wake = 4 * Math.sin(distance / 6);
-  line([[-8, 9], [-13, 24], [-19 - wake, 38]], '#a4efe2a8', 2);
-  line([[8, 9], [13, 24], [19 + wake, 38]], '#a4efe2a8', 2);
-  ctx.globalAlpha = protection > 0 && Math.floor(protection * 16) % 2 ? .45 : 1;
-  ctx.rotate((LANES[lane] - boatX) * .002);
-  ctx.fillStyle = '#ffb55f';
-  ctx.strokeStyle = '#552f2b';
-  ctx.lineWidth = 2.5;
+  ctx.strokeStyle = '#c8f2d58a';
+  ctx.lineWidth = 1.8;
   ctx.beginPath();
-  ctx.moveTo(0, -25);
-  ctx.bezierCurveTo(15, -16, 15, 14, 0, 22);
-  ctx.bezierCurveTo(-15, 14, -15, -16, 0, -25);
-  ctx.closePath();
-  ctx.fill();
+  ctx.moveTo(-8, 14);
+  ctx.quadraticCurveTo(-11 - turning * 4, 26, -16 - wake - turning * 7, 38);
+  ctx.moveTo(8, 14);
+  ctx.quadraticCurveTo(12 - turning * 4, 26, 17 + wake - turning * 7, 36);
   ctx.stroke();
-  ellipse(0, -1, 7, 13, '#804a3b');
-  line([[-15, 9], [15, -4]], '#fff1cb', 3);
-  ellipse(0, -5, 4, 4, '#e9faf0');
+  if (protection > 0) ctx.globalAlpha = reduced ? .75 : Math.floor(protection * 16) % 2 ? .45 : 1;
+  ctx.rotate(bank);
+  inkPath(ctx, hull, '#e5a35e', '#493635', 2.5);
+  inkPath(ctx, shellLight, '#fff0be');
+  inkPath(ctx, shellShade, '#a96046');
+  inkPath(ctx, seat, '#70483c', '#5b3a39', 1.1);
+  inkPath(ctx, vest, '#62a39d', artInk, 1.25);
+  inkPath(ctx, hood, '#e9b085', artInk, 1.25);
+  inkPath(ctx, fringe, '#3b3442');
+
+  const plant = turning * (reduced ? .13 : .38);
+  ctx.save();
+  ctx.translate(turning * 3, turning * 2 + 3);
+  ctx.rotate(plant);
+  inkPath(ctx, oar, null, '#533e42', 3.4);
+  inkPath(ctx, oar, null, '#e2c294', 1.6);
+  inkPath(ctx, blades, '#fff0c8', artInk, 1.2);
+  ctx.restore();
+  inkPath(ctx, sleeves, null, '#c5e2cf', 2.1);
   ctx.restore();
 }
 
 function draw() {
   ctx.lineCap = 'round';
   drawRiver();
-  ctx.save();
-  ctx.setLineDash([8, 14]);
-  for (let index = 1; index < LANES.length; index += 1) {
-    const divider = (LANES[index - 1] + LANES[index]) / 2;
-    line([[divider, 0], [divider, canvas.height]], '#bcf7eb4a', 1);
+  for (const object of objects) {
+    const art = objectArt[object.type];
+    const y = objectY(object);
+    if (y >= -21 && y < canvas.height + 21) ctx.drawImage(art, object.x - 34, y - 21);
   }
-  ctx.restore();
-  for (const object of objects) drawObject(object, objectY(object));
   drawBoat();
 }
 
 function updateModeNote() {
   const selectedMode = MODE[modeSelect.value] ?? MODE.classic;
   const detail = selectedMode.record
-    ? 'Nước nhanh dần. Có ghi kỷ lục.'
-    : 'Nước chậm, ít vật cản. Không ghi kỷ lục.';
+    ? 'Nhanh dần. Có kỷ lục.'
+    : 'Chậm, ít vật cản. Không ghi kỷ lục.';
   modeNote.textContent = `${selectedMode.lives} mạng. ${detail}`;
 }
 
