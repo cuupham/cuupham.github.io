@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khuê đi về qua nhà người nhận đậu. Cô đã treo cái giỏ không lên vách gần cửa, để sáng ra nhớ mang đi. Cậu nhìn được cái giỏ ấy từ đường, lần đầu thấy một lời hẹn có chỗ để tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Khuê nhìn thấy chiếc giỏ rỗng treo cạnh cửa nhà người nhận đậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

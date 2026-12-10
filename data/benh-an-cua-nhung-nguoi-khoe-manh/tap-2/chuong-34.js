@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống, anh đặt tờ có hình dốc vào tập đường hiện trạng. Khoảng trắng ở chân dốc rộng bằng hai đốt tay, đủ chỗ cho một vật khác nếu anh tìm được căn cứ đặt nó vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch034.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang tờ mời tự gạch nhánh vừa vẽ trên bản phác con dốc, Tâm chờ bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch034-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
