@@ -467,3 +467,44 @@ for (const eventName of ['pointerup', 'pointercancel']) {
 
 resetBoard();
 start.disabled = false;
+
+function setupCompactGuide() {
+  const guide = game.querySelector('#game-guide');
+  const link = game.querySelector('.game-guide-link');
+  const dialog = document.createElement('dialog');
+  if (!guide || !link || typeof dialog.showModal !== 'function') return;
+
+  const tight = matchMedia('(max-width: 55.99rem), (max-height: 44rem)');
+  const place = document.createComment('inline guide');
+  guide.before(place);
+  dialog.className = 'mine-guide-dialog';
+  dialog.setAttribute('aria-labelledby', 'game-guide-heading');
+  dialog.innerHTML = '<form method="dialog"><button type="submit" class="button" autofocus>Đóng</button></form>';
+  game.append(dialog);
+
+  const sync = () => {
+    if (!tight.matches && dialog.open) dialog.close();
+    game.toggleAttribute('data-compact-guide', tight.matches);
+    if (tight.matches) link.setAttribute('aria-haspopup', 'dialog');
+    else link.removeAttribute('aria-haspopup');
+  };
+  tight.addEventListener('change', sync);
+  sync();
+
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (!tight.matches) {
+      const { top, bottom } = guide.getBoundingClientRect();
+      const header = document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+      if (top >= Math.max(0, header) && bottom <= innerHeight + .5) {
+        guide.focus({ preventScroll: true });
+        return;
+      }
+    }
+    dialog.prepend(guide);
+    dialog.showModal();
+  });
+  dialog.addEventListener('close', () => place.after(guide));
+}
+document.addEventListener('DOMContentLoaded', setupCompactGuide, { once: true });

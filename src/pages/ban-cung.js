@@ -130,7 +130,8 @@ function revealRange(control) {
     }
   }
   const delta = first < top ? first - top : Math.max(0, last - bottom);
-  if (delta) scroller.scrollBy({ top: delta, behavior: 'instant' });
+  // Round towards the exposed edge so pixel scroll snapping cannot clip the control.
+  if (delta) scroller.scrollBy({ top: delta < 0 ? Math.floor(delta) : Math.ceil(delta), behavior: 'instant' });
 }
 
 function startRound() {

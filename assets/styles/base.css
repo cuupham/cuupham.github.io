@@ -18,6 +18,11 @@
   --arcade-food: #ffc17b;
   --font-display: "Be Vietnam Pro", system-ui, sans-serif;
   --font: var(--font-display);
+  /* UI roles use the faces we ship. Feature sheets mirror these values as
+     fallbacks when an older base.css is still cached. */
+  --weight-regular: 400;
+  --weight-ui: 600;
+  --weight-title: 700;
   --space-1: .5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
@@ -170,6 +175,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font);
+  font-weight: var(--weight-regular);
   line-height: 1.5;
 }
 
@@ -215,7 +221,7 @@ a { color: inherit; text-decoration: none; }
   border-radius: var(--radius-pill);
   color: var(--muted);
   font-size: .9375rem;
-  font-weight: 600;
+  font-weight: var(--weight-regular);
   text-decoration: none;
   white-space: nowrap;
 }
@@ -230,7 +236,7 @@ a { color: inherit; text-decoration: none; }
 .site-nav a[aria-current] {
   background: var(--accent-soft);
   color: var(--accent);
-  font-weight: 700;
+  font-weight: var(--weight-ui);
   border-radius: var(--radius-pill);
   padding: var(--quiet-padding);
   text-decoration: none;
@@ -262,7 +268,7 @@ a { color: inherit; text-decoration: none; }
 .library-section > h2 {
   margin: 0 0 var(--space-2);
   font-size: clamp(1.5rem, 3.5vw, 2rem);
-  font-weight: 800;
+  font-weight: var(--weight-title);
   letter-spacing: -.04em;
   line-height: 1.15;
 }
@@ -330,7 +336,7 @@ a { color: inherit; text-decoration: none; }
 
 .wordmark img { display: block; flex-shrink: 0; }
 
-h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
+h1 { margin: 0; font-weight: var(--weight-title); line-height: 1.07; letter-spacing: -.065em; }
 
 .button {
   min-height: calc(var(--touch) + var(--space-1));
@@ -340,7 +346,7 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
   border-radius: var(--control-radius);
   background: var(--accent);
   color: var(--surface);
-  font-weight: 700;
+  font-weight: var(--weight-ui);
 }
 
 .button:hover { background: var(--accent-hover); }
@@ -381,7 +387,7 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
   background: transparent;
   color: var(--muted);
   font-size: var(--font-xs);
-  font-weight: 600;
+  font-weight: var(--weight-ui);
   line-height: 1.4;
 }
 
@@ -395,18 +401,19 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
 .stat-chip > span {
   color: var(--muted);
   font-size: var(--font-sm);
-  font-weight: 600;
+  font-weight: var(--weight-regular);
   text-transform: uppercase;
   letter-spacing: .08em;
 }
+.stat-chip > label { font-weight: var(--weight-regular); }
 .stat-chip output {
   color: var(--ink);
   font-size: 1.5rem;
-  font-weight: 800;
+  font-weight: var(--weight-ui);
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
-.stat-chip.hud-best output { color: var(--muted); font-weight: 700; }
+.stat-chip.hud-best output { color: var(--muted); }
 
 .stat-chip--accent {
   border-color: var(--accent);
@@ -485,7 +492,7 @@ h1 { margin: 0; font-weight: 800; line-height: 1.07; letter-spacing: -.065em; }
 .not-found-panel h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.25; }
 .not-found-panel p { max-width: var(--measure); color: var(--muted); }
 .recovery-links { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; list-style: none; padding: 0; margin: 1.5rem 0 0; }
-.recovery-links .card { padding: 1rem; border-radius: 1rem; font-weight: 700; }
+.recovery-links .card { padding: 1rem; border-radius: 1rem; font-weight: var(--weight-ui); }
 @media (max-width: 39.99rem) { .recovery-links { grid-template-columns: minmax(0,1fr); } }
 
 /* Short collection introductions should wrap as a group, not strand a word.
@@ -544,7 +551,7 @@ select.site-select {
   select.site-select option:checked {
     background: var(--accent-soft);
     color: var(--accent);
-    font-weight: 700;
+    font-weight: var(--weight-ui);
   }
 
   select.site-select option:hover,

@@ -56,7 +56,7 @@
   --chip-top: color-mix(in srgb, var(--accent) 8%, var(--surface));
   --chip-face: color-mix(in srgb, var(--accent) 15%, var(--surface));
   color: var(--accent);
-  font-weight: 700;
+  font-weight: var(--weight-ui, 600);
 }
 .article-library-filters button:active {
   box-shadow: inset 0 2px 4px rgb(0 0 0 / .2);
@@ -84,7 +84,7 @@
 .article-card-meta { grid-row: 3; align-self: end; }
 .article-card-category { display: inline-block; padding: .125rem .5rem; border-radius: var(--radius-pill); background: var(--accent-soft); color: var(--accent); font-size: var(--font-sm); }
 
-.article-card-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 1.125rem; font-weight: 750; line-height: 1.5; }
+.article-card-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 1.125rem; font-weight: var(--weight-ui, 600); line-height: 1.5; }
 .article-card-meta { color: var(--muted); font-size: .9375rem; line-height: 1.55; }
 .article-card-excerpt {
   margin: 0;
@@ -190,12 +190,12 @@
   background: var(--surface);
   font-size: 1rem;
 }
-.article-toc-title { margin: 0 0 var(--space-1); font-weight: 750; }
+.article-toc-title { margin: 0 0 var(--space-1); font-weight: var(--weight-ui, 600); }
 .article-toc ul { margin: 0; padding-left: 1.25rem; line-height: 1.7; }
 .article-toc li { margin-bottom: .25rem; }
 .article-toc li:last-child { margin-bottom: 0; }
 .article-toc a { display: flex; align-items: center; min-height: var(--touch); }
-.article-toc a.is-active { color: var(--accent); font-weight: 700; }
+.article-toc a.is-active { color: var(--accent); font-weight: var(--weight-ui, 600); }
 
 /* Desktop ≥75rem (1.200px): cột bài 65ch + TOC thành rail sticky bên phải,
    cả cụm căn giữa trong shell. */
