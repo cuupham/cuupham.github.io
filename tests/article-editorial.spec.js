@@ -129,3 +129,24 @@ for (const [id, query, sources] of [
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   });
 }
+
+test('Ongoing stories guide separates dated events and live totals, keeps its original diagram, and has a list cover', async ({ page }) => {
+  const id = 'theo-doi-truyen-dang-ra';
+  await page.goto('/bai-viet/?q=theo+doi+truyen+dang+ra');
+  const image = page.locator(`[data-item-id="${id}"] img.article-card-image`);
+  await expect(image).toHaveAttribute('src', '/assets/images/articles/theo-doi-truyen-dang-ra-640.webp');
+  await image.scrollIntoViewIfNeeded();
+  await expect.poll(() => image.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+  await page.locator(`[data-item-id="${id}"] a`).click();
+  const body = page.locator('.article-body');
+  await expect(body.locator('figure img[src$="/theo-doi-truyen-dang-ra.svg"]')).toHaveCount(1);
+  await expect(body.locator('.article-editorial-figure')).toHaveCount(0);
+  const archive = body.locator('details').filter({ has: page.locator('summary', { hasText: 'Cập nhật ngày 04/12/2026' }) });
+  await archive.locator('summary').click();
+  await expect(archive).toContainText('chương 411–420 khép tập 14');
+  await expect(archive.locator('li')).toHaveCount(0);
+  const now = body.locator('details').filter({ has: page.locator('summary', { hasText: 'Số chương của các truyện hoàn thành hiện tại' }) });
+  await now.locator('summary').click();
+  await expect(now.locator('li')).toHaveCount(3);
+  await expect(now).toContainText('truyện hoàn thành khác trong kho hiện tại');
+});
