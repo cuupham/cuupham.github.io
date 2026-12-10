@@ -194,3 +194,5 @@ form.addEventListener('submit', event => {
 input.addEventListener('input', () => input.removeAttribute('aria-invalid'));
 startButton.addEventListener('click', startGame);
 renderHud();
+status.textContent = 'Sẵn sàng đoán số?';
+startButton.disabled = false;
