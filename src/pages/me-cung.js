@@ -9,6 +9,7 @@ initReveal();
 const BOARD_SIZE = 512;
 const MARGIN = 12;
 const BUMP_MS = 140;
+const STEP_MS = 100;
 const directions = {
   up: { dx: 0, dy: -1, wall: 1, opposite: 4 },
   right: { dx: 1, dy: 0, wall: 2, opposite: 8 },
@@ -21,6 +22,7 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const game = document.querySelector('.me-cung-game');
 const board = game.querySelector('#board');
 const context = board.getContext('2d');
+const terrain = document.createElement('canvas');
 const elapsedOutput = game.querySelector('#elapsed');
 const stepsOutput = game.querySelector('#steps');
 const bestOutput = game.querySelector('#best-time');
@@ -59,7 +61,9 @@ let playerY;
 let steps;
 let startTime;
 let timer;
-let bumpFrame;
+let motionFrame;
+let bumpEnd;
+let facing = 1;
 let audio;
 
 function generateMaze(size) {
@@ -109,36 +113,139 @@ function buildWallPath() {
   return path;
 }
 
-function render(offsetX = 0, offsetY = 0, bumped = false) {
-  context.fillStyle = '#102340';
-  context.fillRect(0, 0, BOARD_SIZE, BOARD_SIZE);
+function paint(target, path, fill, stroke, weight = 2.2) {
+  if (fill) {
+    target.fillStyle = fill;
+    target.fill(path);
+  }
+  if (stroke) {
+    target.strokeStyle = stroke;
+    target.lineWidth = weight;
+    target.stroke(path);
+  }
+}
 
-  const markerSize = cellSize * 0.24;
+const landmark = {
+  stone: new Path2D('M-26-14L0-27L26-14V16L0 27L-26 16Z'),
+  stoneLine: new Path2D('M-16 6L0-6L16 6M0-6V15'),
+  gate: new Path2D('M-27 24V-3Q-25-24 0-30Q25-24 27-3V24Z'),
+  arch: new Path2D('M-17 23V-2Q-14-15 0-19Q14-15 17-2V23Z'),
+  gateLine: new Path2D('M-31 25H31M-20-18L0-30L20-18'),
+};
+
+function drawBoardArt() {
+  terrain.width = board.width;
+  terrain.height = board.height;
+  const ground = terrain.getContext('2d');
+  ground.setTransform(scale, 0, 0, scale, 0, 0);
+  ground.lineCap = ground.lineJoin = 'round';
+
+  ground.fillStyle = '#102d39';
+  ground.fillRect(0, 0, BOARD_SIZE, BOARD_SIZE);
+  const light = ground.createLinearGradient(0, 0, BOARD_SIZE, BOARD_SIZE);
+  light.addColorStop(0, '#234f58');
+  light.addColorStop(.5, '#193e49');
+  light.addColorStop(1, '#204952');
+  const span = size * cellSize;
+  ground.fillStyle = light;
+  ground.fillRect(MARGIN, MARGIN, span, span);
+
+  for (let y = 0; y < size; y += 1) {
+    for (let x = (y + 1) % 2; x < size; x += 2) {
+      ground.fillStyle = '#9ec9ad09';
+      ground.fillRect(MARGIN + x * cellSize, MARGIN + y * cellSize, cellSize, cellSize);
+    }
+  }
+
   const start = MARGIN + cellSize / 2;
-  context.fillStyle = '#5484b2';
-  context.fillRect(start - markerSize, start - markerSize, markerSize * 2, markerSize * 2);
+  const exit = BOARD_SIZE - start;
+  ground.save();
+  ground.translate(start, start);
+  ground.scale(cellSize / 100, cellSize / 100);
+  paint(ground, landmark.stone, '#577f83', '#204652', 4);
+  paint(ground, landmark.stoneLine, null, '#abd0c3', 2.6);
+  ground.restore();
 
-  const exit = MARGIN + (size - 0.5) * cellSize;
-  context.beginPath();
-  context.moveTo(exit, exit - markerSize * 1.45);
-  context.lineTo(exit + markerSize * 1.45, exit);
-  context.lineTo(exit, exit + markerSize * 1.45);
-  context.lineTo(exit - markerSize * 1.45, exit);
-  context.closePath();
-  context.fillStyle = '#72e3bb';
-  context.fill();
+  ground.save();
+  ground.translate(exit, exit);
+  ground.scale(cellSize / 100, cellSize / 100);
+  paint(ground, landmark.gate, '#e4aa56', '#483d3b', 5);
+  paint(ground, landmark.arch, '#a96144', '#fff0ad', 3);
+  paint(ground, landmark.gateLine, null, '#f7cd80', 4);
+  ground.restore();
 
-  context.strokeStyle = '#9cb9d7';
-  context.lineWidth = 2.5;
-  context.lineCap = 'round';
-  context.stroke(wallPath);
+  // The same topology is stroked once per maze, never during a walk or bump.
+  ground.strokeStyle = '#112f3c';
+  ground.lineWidth = 5;
+  ground.stroke(wallPath);
+  ground.strokeStyle = '#9ccabc';
+  ground.lineWidth = 2.8;
+  ground.stroke(wallPath);
 
-  const x = MARGIN + (playerX + 0.5 + offsetX) * cellSize;
-  const y = MARGIN + (playerY + 0.5 + offsetY) * cellSize;
-  context.beginPath();
-  context.arc(x, y, cellSize * 0.22, 0, Math.PI * 2);
-  context.fillStyle = bumped ? '#ffd0e3' : '#ff82b2';
-  context.fill();
+  // Quiet embossed dashes outside the entrance and exit paths.
+  ground.fillStyle = '#5d8c8b';
+  for (let x = 31; x < BOARD_SIZE - 30; x += 28) {
+    ground.fillRect(x, 5, 8, 1.5);
+    ground.fillRect(x, BOARD_SIZE - 6.5, 8, 1.5);
+  }
+}
+
+const ink = '#382c3d';
+const walker = {
+  shadow: new Path2D('M-24 26Q0 16 24 26Q21 34 0 34Q-21 34-24 26Z'),
+  cloak: new Path2D('M-7-5Q-15 0-14 10L-18 23Q-7 30 8 24L13 18L10 0Z'),
+  light: new Path2D('M-9 0L-11 17Q-4 21 2 18L2 4Z'),
+  head: new Path2D('M-16-19Q-15-32-1-33Q12-33 17-23Q20-8 6-5Q-5-2-12-8Z'),
+  hair: new Path2D('M-15-23Q-12-34 0-34Q12-33 17-23L12-16L7-23L3-16L-2-21L-9-13L-15-18Z'),
+  scarf: new Path2D('M-12-9L-6-5L10-7L11-2L-3 1L-17 7L-11-1Z'),
+  face: new Path2D('M-7-16v2m11-3v2'),
+  arm: new Path2D('M9 1Q15 8 21 1'),
+  lanternHandle: new Path2D('M19-3Q23-9 27-3'),
+  lantern: new Path2D('M19-4H27L30 2L28 11H18L16 2Z'),
+  flame: new Path2D('M21 3Q22-1 25-1Q27 3 25 7H21Z'),
+  tiny: new Path2D('M-15-30H15L30-15V15L15 30H-15L-30 15V-15Z'),
+  tinyGlint: new Path2D('M-13-13L-8-18H7'),
+};
+
+function drawWalker(offsetX, offsetY, bumped, stride) {
+  const x = MARGIN + (playerX + .5 + offsetX) * cellSize;
+  const y = MARGIN + (playerY + .5 + offsetY) * cellSize;
+  context.save();
+  context.translate(x, y);
+  context.scale(cellSize / 100, cellSize / 100);
+  context.lineCap = context.lineJoin = 'round';
+  const coat = bumped ? '#fbb597' : '#ee8e80';
+
+  if (size === 25) {
+    // A pink silhouette, not a second gold glint. Its edge clears the wall
+    // stroke even at the peak of a blocked step.
+    paint(context, walker.tiny, bumped ? '#ffc1dc' : '#ffa2ce', '#5f2548', 4);
+    paint(context, walker.tinyGlint, null, '#fff1f4', 5);
+    context.restore();
+    return;
+  }
+
+  paint(context, walker.shadow, '#1028398c');
+  context.rotate(facing * stride * .085);
+  context.fillStyle = ink;
+  context.fillRect(-11, 18 - 3 * stride, 7, 10);
+  context.fillRect(2, 18 + 3 * stride, 7, 10);
+  paint(context, walker.cloak, coat, ink, 3.5);
+  paint(context, walker.light, '#ffb697');
+  paint(context, walker.arm, null, ink, 4);
+  paint(context, walker.lanternHandle, null, ink, 3);
+  paint(context, walker.lantern, '#ffcb6b', ink, 3);
+  paint(context, walker.flame, '#fff5c4');
+  paint(context, walker.head, '#ffe0b5', ink, 3.5);
+  paint(context, walker.hair, '#59404d', ink, 1.7);
+  paint(context, walker.face, null, ink, 3.2);
+  paint(context, walker.scarf, '#a34e58', ink, 1.8);
+  context.restore();
+}
+
+function render(offsetX = 0, offsetY = 0, bumped = false, stride = 0) {
+  context.drawImage(terrain, 0, 0, BOARD_SIZE, BOARD_SIZE);
+  drawWalker(offsetX, offsetY, bumped, stride);
 }
 
 function formatTime(milliseconds) {
@@ -154,15 +261,17 @@ function updateRecord() {
 
 function resetMaze(nextSize) {
   clearInterval(timer);
-  cancelAnimationFrame(bumpFrame);
+  stopMotion();
   size = nextSize;
   steps = 0;
   startTime = undefined;
   playerX = 0;
   playerY = 0;
+  facing = 1;
   cellSize = (BOARD_SIZE - 2 * MARGIN) / size;
   maze = generateMaze(size);
   wallPath = buildWallPath();
+  drawBoardArt();
 
   for (const button of sizeButtons) {
     button.setAttribute('aria-pressed', Number(button.dataset.size) === size);
@@ -201,6 +310,7 @@ function beep() {
 function play() {
   unlockAudio();
   state = 'playing';
+  overlay.dataset.gameState = 'playing';
   overlay.hidden = true;
   directionPad.disabled = false;
   game.focus({ preventScroll: true });
@@ -234,6 +344,7 @@ function finish(now) {
   }
 
   state = 'won';
+  overlay.dataset.gameState = 'result';
   directionPad.disabled = true;
   status.textContent = 'Bạn đã tìm được lối ra!';
   result.textContent = `Thời gian ${formatTime(elapsed)} · ${steps} bước`;
@@ -244,24 +355,39 @@ function finish(now) {
   beep();
 }
 
-function bump(dx, dy, now) {
-  function animate(frameTime) {
-    const progress = Math.max(0, Math.min(1, (frameTime - now) / BUMP_MS));
-    const offset = reducedMotion.matches ? 0 : Math.sin(progress * Math.PI) * 0.16;
-    render(dx * offset, dy * offset, progress < 1);
-    if (progress < 1) bumpFrame = requestAnimationFrame(animate);
-  }
+function stopMotion() {
+  cancelAnimationFrame(motionFrame);
+  clearTimeout(bumpEnd);
+}
 
-  bumpFrame = requestAnimationFrame(animate);
+function showMove(dx, dy, now, bumped) {
+  if (reducedMotion.matches) {
+    render(0, 0, bumped);
+    if (bumped) bumpEnd = setTimeout(render, BUMP_MS);
+    return;
+  }
+  const duration = bumped ? BUMP_MS : STEP_MS;
+  // A legal step is already committed. The destination cell owns its animation;
+  // a blocked step only leans from the current center, never through a wall.
+  function animate(frameTime) {
+    const progress = Math.max(0, Math.min(1, (frameTime - now) / duration));
+    const impulse = Math.sin(progress * Math.PI);
+    const offset = bumped ? impulse * .105 : impulse * .065;
+    const stride = bumped ? 0 : impulse * (steps % 2 === 0 ? -1 : 1);
+    render(dx * offset, dy * offset, bumped && progress < 1, stride);
+    if (progress < 1) motionFrame = requestAnimationFrame(animate);
+  }
+  render(0, 0, bumped);
+  motionFrame = requestAnimationFrame(animate);
 }
 
 function move(direction) {
   if (state !== 'playing') return false;
   const { dx, dy, wall } = directions[direction];
   const now = performance.now();
-  cancelAnimationFrame(bumpFrame);
+  stopMotion();
   if (maze[playerY][playerX] & wall) {
-    bump(dx, dy, now);
+    showMove(dx, dy, now, true);
     return true;
   }
 
@@ -275,8 +401,11 @@ function move(direction) {
   playerY += dy;
   steps += 1;
   stepsOutput.value = steps;
-  render();
-  if (playerX === size - 1 && playerY === size - 1) finish(now);
+  if (dx) facing = dx;
+  if (playerX === size - 1 && playerY === size - 1) {
+    render();
+    finish(now);
+  } else showMove(dx, dy, now, false);
   return true;
 }
 
@@ -298,4 +427,5 @@ sizeButtons.forEach(button => {
   button.addEventListener('click', () => newMaze(Number(button.dataset.size)));
 });
 
+overlay.dataset.gameState = 'opening';
 resetMaze(size);
