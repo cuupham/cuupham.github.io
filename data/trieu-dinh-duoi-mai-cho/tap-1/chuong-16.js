@@ -23,3 +23,18 @@ export const CHUONG = {
     "Hạnh đón lấy hũ, nhìn vào chỗ từng đặt sạp của mình. Bây giờ từ ngoài đường có thể nhìn xuyên qua ô trống tới vách sau. Bà bảo Nhạn đưa ghế lại đây để bà tự tìm chỗ đặt hũ vào sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Khuê đưa chiếc bát cho thợ mộc xem lớp bụi, cả hai đứng ngoài vùng chân chống dưới mái chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

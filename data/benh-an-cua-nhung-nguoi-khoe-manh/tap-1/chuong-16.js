@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuối buổi, ông Lý đem về một mảnh giấy chỉ ghi giờ rời xưởng. Ở nhà, ông đặt nó cạnh tờ khám để thấy hai giờ có ăn nhau. Còn khoản tiền hụt, ông mở cuốn chi trong ngăn bàn, bớt phần định mua cho mình trước khi để tiền đi xe riêng ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch016.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội trưởng ghi giờ bàn giao cho ông Lý và người đứng thay, bên chiếc bàn gần cửa xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch016-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
