@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người ấy nhìn người cùng đi, chọn đứng lên thử ngay trên nền sân trước. Tần đứng giữ ghế dưới tay bác; Vân đợi bác tự báo chân đã vững. Chuyến sắp mở lại có cả phía nhận, có ghế vừa đặt lại và một điều kiện dừng nhìn được. Nó chưa là đường hứa cho mọi người, nhưng đã khác lời mời vội lúc trước bằng những việc có người làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Phạm Vân quay lên dốc sau khi người gánh đồ đi qua nền gạch dưới cổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

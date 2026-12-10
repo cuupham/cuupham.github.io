@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô đặt nó dưới mép tấm ván hạ sọt cho khỏi cuốn. Trên giấy có hơn một chỗ vừa cái bàn. Những nét dành cho người đứng đợi kéo dài ra ngoài cả mép gấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch027.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lý Duy dùng mũi guốc gạt bùn, để lộ vết bánh xe cũ cạnh vệt mới nơi Đỗ Nhạn định đứng ghi sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch027-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
