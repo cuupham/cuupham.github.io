@@ -35,6 +35,8 @@ To add a story, register it in `data/stories.js`, set `trangChiTiet` to `truyen/
 
 Add a record to `data/games.js` with the game ID, release time, Vietnamese title and description, category, canonical path, and cover. The library renders its cards from this registry; do not add a separate card to `games/index.html`.
 
+Run `npm run build:game-styles` after editing `assets/styles/games.css` or adding a game page with the two shared stylesheet links. `npm run build:covers` updates those links after generating `covers.css`. `npm run check:site` checks that the library and all games reference the same revisions.
+
 Add `games/<id>.html` with its matching controller under `src/pages/` and a root legacy redirect stub. Keep authored instructions accurate for every supported input device, reuse the shared player shell, and keep practice results out of classic records. Add an absolute sitemap entry and update the home game count and affected assertions. See the [game UX and architecture audit](docs/games/ux-audit-2026-12-08.md) for the player contracts and verification matrix.
 
 ## Legacy URLs
