@@ -296,7 +296,9 @@
   .xep-domino-board .game-toolbar > :is(a, button) { padding-inline: .25rem; font-size: .6875rem; }
 }
 
-@media (min-width: 37rem) {
+/* Every opening tile fits on a single line in the short landscape deck too. */
+@media (min-width: 37rem),
+       (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
   .game.xep-domino-game { --domino-hand-cols: 7; --domino-hand-rows: 1; }
   .xep-domino-hand-frame { grid-template-columns: auto minmax(0, 1fr); align-items: center; }
 }
