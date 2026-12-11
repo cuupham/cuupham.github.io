@@ -124,6 +124,8 @@ html, body { background: var(--reader-bg) !important; }
 .reader-content p { margin: 0 0 .65em; overflow-wrap: break-word; text-align: justify; }
 .reader-content h2 { font-size: 1em; font-weight: 700; line-height: 1.4; margin: 1.1em 0 .65em; }
 .reader-content strong { font-weight: 700; }
+/* In chapter prose, the renderer emits strong only for proper names. */
+:root[data-reader-theme="den"] #chapter-body > :is(p, h2) > strong { color: var(--reader-accent); }
 /* Constrain only chapter prose; artwork and reader controls keep the wider frame. */
 @media (min-width: 64rem) {
   #chapter-body > :is(p, h2) {
