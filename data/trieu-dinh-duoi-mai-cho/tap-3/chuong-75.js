@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc hai người ra về, xe chở gạo đi qua đường cao, tiếng hạt dồn trong bao nghe như rơm bị vò. Ông cơm đứng nép cùng bà, giữ rá ngang giữa hai đầu gối. Xe qua hẳn, bà mới đi, hai bàn tay nhẹ tênh đong đưa dọc vạt áo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông bán cơm gom mấy hạt gạo rơi vào lòng bàn tay rồi trả cho bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

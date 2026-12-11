@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiều, nhóm nghe kết quả, chọn xin đánh giá thử kéo nội bộ trong đường ga đã kiểm thay vì đặt ca cổng. Mức biên mười một phần trăm vẫn chỉ ở hồ sơ tám toa trước đây; cấu hình chín toa chưa có biên chạy được nhận. Kha tự đọc phần ấy, rồi mang cốc đi rửa. Tiếng chốt đã khép được một việc, còn tên chiếc toa được để mở tới khi có người đủ quyền nhận phần đường tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An ngồi cạnh cha ở bậc được phép và lấy bút từ túi ra ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
