@@ -30,3 +30,18 @@ export const CHUONG = {
     "Sau khi gửi, ông kéo ghế trở về chỗ cũ. Sân chưa rộng hơn, rổ chưa nhiều lên. Chỉ có một khoảng đủ để sáng mai ông vẫn chăm phần hạt của mình mà không phải bước qua đồ của người đang cân nhắc mua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm dịch chiếc ghế khi mấy thùng rỗng chiếm chỗ trong sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

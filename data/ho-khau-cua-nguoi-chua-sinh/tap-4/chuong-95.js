@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối ca, cô nhận số biên bản và xác nhận danh sách tổng hợp đã dẫn đúng bản mới. Cô ghi việc cổng còn chờ ở đường riêng, giao người trực tiếp theo. Khi về, Miên thấy Liễu đang thử bung một chiếc ô dưới mái hiên; lần này người ngoài sân biết phải gọi bà ở cửa nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu buộc dải vải vào tay nắm cửa để người khảo sát dễ nhận ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

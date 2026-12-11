@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cửa, phần ghế khuất vẫn ở đâu đó giữa trường và sân. Vân để nó ở ngoài tầm tay, không kéo gần bằng nét bút. Trong gian, lần đầu Tần hỏi mình có thể ngồi chỗ nào để nghe mà khỏi đứng cạnh cửa nữa. Người phụ trách chỉ một chỗ đang trống thật, anh ngồi xuống, mặt vẫn hướng về mưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân hỏi bà thợ may có muốn đổi chỗ; bà giữ bọc áo trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
