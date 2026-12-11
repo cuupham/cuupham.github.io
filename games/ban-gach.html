@@ -62,7 +62,7 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page ban-gach-page" data-reveal>
-    <section class="game ban-gach" aria-labelledby="game-title" tabindex="-1" data-game-id="ban-gach" data-same-category="ban-bong-bay bat-bong bat-buom cau-ca chat-trai-cay dao-vang dap-bong-bong dap-chuot dua-xe flappy go-phim go-trong hung-mua hung-sao keo-co nem-bong-ro nem-phi-tieu nhay-day nhay-lo-co nhay-vuot oan-tu-ti snake xay-thap">
+    <section class="game ban-gach" aria-labelledby="game-title" tabindex="-1" data-game-id="ban-gach">
       <div class="ban-gach-deck">
         <div class="ban-gach-summary">
           <div class="game-heading">
@@ -83,7 +83,7 @@
               <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
               <p class="game-end-record" hidden></p>
               <div class="game-end-links" hidden>
-                <a data-game-next href="/games/ban-bong-bay.html">Trò chơi khác</a>
+                <a data-game-next href="/games/flappy.html">Trò chơi khác</a>
               </div>
             </div>
           </div>
@@ -105,12 +105,12 @@
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li>Phản xạ</li>
+          <li><a class="game-category-link" href="/games/?cat=arcade_classic#game-library-title">Arcade &amp; Cổ Điển</a></li>
           <li aria-current="page">Bắn gạch</li>
         </ol>
       </nav>
       <div class="game-meta">
-        <span>Phản xạ</span>
+        <a class="game-category-link" href="/games/?cat=arcade_classic#game-library-title">Arcade &amp; Cổ Điển</a>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
@@ -132,7 +132,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắt bóng</span>
           <span class="game-card-desc">Di chuyển giỏ để hứng bóng ghi điểm và né bom khi bóng rơi ngày càng nhanh.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Kỹ Năng</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/bat-buom.html">
@@ -144,7 +144,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắt bướm</span>
           <span class="game-card-desc">Bắt bướm ghi điểm và tránh chạm vào ong trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Kỹ Năng</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/cau-ca.html">
@@ -156,7 +156,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Câu cá</span>
           <span class="game-card-desc">Canh lúc phao chìm để câu cá và ghi nhiều điểm nhất trong 10 lượt.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Kỹ Năng</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/chat-trai-cay.html">
@@ -168,7 +168,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Chặt trái cây</span>
           <span class="game-card-desc">Vuốt chém trái cây đang bay và tránh bom để ghi điểm trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Kỹ Năng</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/ban-bong-bay.html">
@@ -180,7 +180,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Bắn bóng bay</span>
           <span class="game-card-desc">Bắn bóng bay để ghi điểm và tránh bom trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Bắn Nhau</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/dao-vang.html">
@@ -190,7 +190,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đào vàng</span>
           <span class="game-card-desc">Canh móc để kéo vàng, kim cương và túi bí ẩn. Kiếm đủ tiền trong 60 giây, mua đồ giữa ải rồi xuống mỏ mới.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Arcade &amp; Cổ Điển</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/dap-bong-bong.html">
@@ -202,7 +202,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đập bong bóng</span>
           <span class="game-card-desc">Đập bong bóng thường và bong bóng vàng, tránh bong bóng gai trong 60 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Kỹ Năng</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/dap-chuot.html">
@@ -219,7 +219,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đập chuột</span>
           <span class="game-card-desc">Đập chuột khi chúng trồi lên khỏi lỗ và ghi càng nhiều điểm càng tốt trong 30 giây.</span>
-          <span class="game-card-meta"><span>Phản xạ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Kỹ Năng</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       </ul>

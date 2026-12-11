@@ -18,7 +18,7 @@ function indexLibrary(config) {
   }));
 }
 
-export async function mountLibrary(config, { controls, search, sort, filters, results, empty, resetControls = [], revealSelectedCategory = false }) {
+export async function mountLibrary(config, { controls, search, sort, filters, results, empty, resetControls = [], revealSelectedCategory = false, onFilterChange }) {
   // A page can load a library script without library markup (404.html loads
   // articles.js): with no list or controls there is nothing to mount, so
   // return instead of throwing on the missing elements.
@@ -27,19 +27,33 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   const defaultSort = sort.value;
   const [activeReset] = resetControls;
   const sortValues = new Set([...sort.options].map(option => option.value));
-  const categories = new Set(config.source.map(item => item.category).filter(Boolean));
+  const counts = new Map([['', config.source.length]]);
+  for (const { category: id } of config.source) {
+    if (id) counts.set(id, (counts.get(id) ?? 0) + 1);
+  }
+  const options = [{ id: '', label: 'Tất cả' }, ...(config.categoryOptions ??
+    [...counts.keys()].filter(Boolean).map(id => ({ id, label: id })))];
+  const categories = new Set(options.map(({ id }) => id));
+  // Historic links can have a selected cohort without advertising an extra
+  // category in the current navigation.
+  const legacyChip = config.selectCategory ? document.createElement('button') : null;
+  if (legacyChip) legacyChip.type = 'button';
   const searchIndex = indexLibrary(config);
   let category = '';
   let query = '';
   let matches = null;
-  const inCategory = item => !category || item.category === category;
+  const inCategory = item => config.matchesCategory
+    ? config.matchesCategory(item, category)
+    : !category || item.category === category;
   // Khôi phục bộ lọc/tìm kiếm/sắp xếp từ URL (L2-P1-13). Giá trị lạ thì bỏ
   // qua để không kẹt ở một khung nhìn trống.
   function restoreFromUrl(params) {
     search.value = params.get('q') ?? '';
     const requestedCategory = params.get(CATEGORY_PARAM);
     const canonicalCategory = config.categoryAliases?.get(requestedCategory) ?? requestedCategory;
-    category = categories.has(canonicalCategory) ? canonicalCategory : '';
+    category = config.selectCategory
+      ? config.selectCategory(canonicalCategory)
+      : categories.has(canonicalCategory) ? canonicalCategory : '';
     const requestedSort = params.get('sort');
     sort.value = sortValues.has(requestedSort) ? requestedSort : defaultSort;
     syncControls();
@@ -74,10 +88,20 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
       matches = terms.length ? new Set((direct.length ? direct : entries.filter(({ names, details }) =>
         wordsStartWith([...names, ...details], terms))).map(({ item }) => item.id)) : null;
     }
+    const legacy = Boolean(legacyChip && category && !categories.has(category));
+    const categoryCount = legacy ? config.source.filter(inCategory).length : counts.get(category) ?? 0;
+    if (legacy) {
+      legacyChip.dataset.category = category;
+      legacyChip.textContent = category + ' (danh mục cũ · ' + categoryCount + ')';
+      if (!legacyChip.isConnected) filters.append(legacyChip);
+    } else {
+      legacyChip?.remove();
+    }
     if (activeReset) activeReset.hidden = !(search.value.trim() || category || sort.value !== defaultSort);
     for (const chip of filters.children) {
       chip.setAttribute('aria-pressed', String(chip.dataset.category === category));
     }
+    onFilterChange?.({ category, categoryCount, query });
     revealCategory();
   }
   restoreFromUrl(new URLSearchParams(location.search));
@@ -91,17 +115,16 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
     order: () => sort.value,
     urlState: { restore: restoreFromUrl, write: writeToUrl },
   });
-  const counts = new Map([['', config.source.length]]);
-  for (const { category: name } of config.source) counts.set(name, (counts.get(name) ?? 0) + 1);
+  legacyChip?.addEventListener('click', () => catalog.update());
   filters.replaceChildren();
-  for (const [name, count] of counts) {
+  for (const { id, label } of options) {
+    const count = counts.get(id) ?? 0;
     const button = document.createElement('button');
     button.type = 'button';
-    button.dataset.category = name;
-    button.setAttribute('aria-pressed', String(name === category));
-    button.textContent = `${name || 'Tất cả'} (${count})`;
+    button.dataset.category = id;
+    button.textContent = `${label} (${count})`;
     button.addEventListener('click', () => {
-      category = name;
+      category = id;
       syncControls();
       catalog.update();
     });
@@ -128,7 +151,7 @@ export async function mountLibrary(config, { controls, search, sort, filters, re
   }
   window.addEventListener('pageshow', event => { if (event.persisted) catalog.refresh(); });
   controls.hidden = false;
-  revealCategory();
+  syncControls();
   mountedLibraries.set(controls, catalog);
   return catalog;
 }

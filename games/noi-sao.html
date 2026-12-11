@@ -62,17 +62,17 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page noi-sao-page" data-reveal>
-    <section class="game noi-sao-game" aria-labelledby="game-title" data-game-id="noi-sao" data-same-category="co-caro dem-nhanh dem-sao do-min do-vui doan-chu doan-hinh doan-mau doan-nghe doan-so me-cung noi-chu o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+    <section class="game noi-sao-game" aria-labelledby="game-title" data-game-id="noi-sao">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li>Trí tuệ</li>
+          <li><a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a></li>
           <li aria-current="page">Nối sao</li>
         </ol>
       </nav>
       <div class="game-meta">
-        <span>Trí tuệ</span>
+        <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
@@ -96,7 +96,7 @@
               <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
               <p class="game-end-record" hidden></p>
               <div class="game-end-links" hidden>
-                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                <a data-game-next href="/games/tim-bi-nang.html">Trò chơi khác</a>
                 <a class="noi-sao-return" href="/games/">Về thư viện</a>
               </div>
             </div>
@@ -127,7 +127,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Ô ăn quan</span>
           <span class="game-card-desc">Chọn hướng rải, ăn quân qua ô trống và tính đường bổ sung dân để ghi nhiều điểm hơn máy.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/sudoku.html">
@@ -137,7 +137,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Sudoku</span>
           <span class="game-card-desc">Điền số từ 1 đến 9 sao cho mỗi hàng, cột và khối 3×3 đều đủ chín số.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/thap-ha-noi.html">
@@ -149,7 +149,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tháp Hà Nội</span>
           <span class="game-card-desc">Chuyển bốn đĩa từ cọc trái sang cọc phải mà không đặt đĩa lớn lên đĩa nhỏ.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/tim-bi-nang.html">
@@ -161,7 +161,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm bi nặng</span>
           <span class="game-card-desc">Dùng tối đa hai lần cân để tìm viên bi nặng hơn trong chín viên bi.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/tim-chu.html">
@@ -173,7 +173,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm chữ</span>
           <span class="game-card-desc">Tìm từ tiếng Việt trên ba bàn 8×8, từ hàng thẳng đến chữ chéo và ngược. Dùng một gợi ý nếu cần, đổi lại mất 15 giây.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/tim-diem-khac.html">
@@ -185,7 +185,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm điểm khác</span>
           <span class="game-card-desc">So sánh hai bức tranh và tìm đủ năm điểm khác nhau trong 90 giây.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/tim-kho-bau.html">
@@ -197,7 +197,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm kho báu</span>
           <span class="game-card-desc">Dựa vào gợi ý nóng, ấm, lạnh để tìm năm rương kho báu trên lưới 8 × 8.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/tim-so-khac.html">
@@ -210,7 +210,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tìm số khác</span>
           <span class="game-card-desc">Tìm số khác trong lưới 5×5 trước khi hết 15 giây mỗi vòng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       </ul>

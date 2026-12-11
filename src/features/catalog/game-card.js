@@ -1,3 +1,4 @@
+import { gameCategoryLabel } from '../../../data/game-categories.js?v=92c7901d6709';
 import { BEST_TIM_CHU_KEY } from '../tim-chu/records.js';
 import { BEST_LADDER_KEY } from '../quiz-ladder/records.js';
 import { BEST_O_AN_QUAN_KEY } from '../o-an-quan/records.js';
@@ -107,7 +108,7 @@ export function gameCard(game, readRecord = gameRecord) {
   const status = createSpan('game-card-status', record.label);
   status.dataset.played = String(record.played);
   const meta = createSpan('game-card-meta');
-  meta.append(createSpan('game-card-genre', game.category), status);
+  meta.append(createSpan('game-card-genre', gameCategoryLabel(game.category)), status);
 
   const body = createSpan('game-card-body');
   body.append(

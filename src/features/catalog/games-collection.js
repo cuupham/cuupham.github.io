@@ -1,6 +1,7 @@
 // The game library imports its own registry, never the story or article data.
-import { LISTED_GAMES } from '../../../data/games.js?v=18eca6b5a00b';
-import { gameCard, gameRecord } from './game-card.js?v=8162ebca0c6c';
+import { GAME_CATEGORIES, gameCategoryLabel, gameMatchesCategory, selectGameCategory } from '../../../data/game-categories.js?v=92c7901d6709';
+import { LISTED_GAMES } from '../../../data/games.js?v=a2f668c12dac';
+import { gameCard, gameRecord } from './game-card.js?v=cca5af41efef';
 
 export function featuredGame(items, now = new Date()) {
   if (!items.length) return undefined;
@@ -23,7 +24,10 @@ export const GAMES_COLLECTION = {
     const featured = featuredGame(items);
     return items.map(item => ({ ...item, featured: item === featured }));
   },
-  searchText: item => `${item.description} ${item.category}`,
+  categoryOptions: GAME_CATEGORIES,
+  selectCategory: id => selectGameCategory(id, LISTED_GAMES),
+  matchesCategory: gameMatchesCategory,
+  searchText: item => `${item.description} ${gameCategoryLabel(item.category)}`,
   createRenderContext: createRecordSnapshot,
   // Older cached engines omit the render context. Both compare modes still work.
   compare: {
