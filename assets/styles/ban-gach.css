@@ -125,14 +125,14 @@
   visibility: hidden;
 }
 
-@media (min-width: 38rem) and (min-height: 21rem) and (orientation: landscape),
+@media (min-width: 35rem) and (min-height: 20rem) and (orientation: landscape),
        (min-width: 64rem) and (min-height: 42rem) {
   .game.ban-gach { --brick-span: min(43rem, (100svh - 6.25rem) * 4 / 3); }
   .game.ban-gach:fullscreen { --brick-span: min(48rem, (100svh - 1.25rem) * 4 / 3); }
 
   .ban-gach-deck {
     width: 100%;
-    grid-template-columns: minmax(8rem, 1fr) minmax(0, var(--brick-span)) minmax(8rem, 1fr);
+    grid-template-columns: minmax(var(--brick-rail-min, 8rem), 1fr) minmax(0, var(--brick-span)) minmax(var(--brick-rail-min, 8rem), 1fr);
     align-items: start;
   }
 
@@ -144,6 +144,12 @@
   .ban-gach .game-toolbar { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
   .ban-gach .game-toolbar > :is(.game-toolbar-library, [data-game-restart]) { grid-column: 1 / -1; }
   .ban-gach .game-toolbar > .game-fullscreen { width: auto; }
+}
+
+/* Keep the side controls reachable without taking space from the centered 4:3 board. */
+@media (orientation: landscape) and (min-width: 35rem) and (min-height: 20rem) and (width < 38rem),
+       (orientation: landscape) and (min-width: 35rem) and (min-height: 20rem) and (height < 21rem) {
+  .game.ban-gach { --brick-rail-min: 6rem; }
 }
 
 @media (min-width: 64rem) and (min-height: 42rem) {
@@ -160,11 +166,13 @@
   .ban-gach .game-toolbar > :is(.game-toolbar-library, [data-game-restart]) { grid-column: 1 / -1; }
 }
 
-@media (max-height: 20.999rem) and (orientation: landscape) {
+@media (orientation: landscape) and (height < 20rem),
+       (orientation: landscape) and (width < 35rem) and (height < 21rem) {
   .game.ban-gach { --brick-span: min(26rem, max(14rem, (100svh - 5rem) * 4 / 3)); }
+  .ban-gach .game-overlay { position: static; background: var(--arcade); }
 }
 
-@media (max-width: 18rem), (max-height: 20.999rem) and (orientation: landscape) {
+@media (max-width: 18rem) {
   /* Keep the full-size action in flow instead of clipping it inside the board. */
   .ban-gach .game-overlay { position: static; background: var(--arcade); }
 }
