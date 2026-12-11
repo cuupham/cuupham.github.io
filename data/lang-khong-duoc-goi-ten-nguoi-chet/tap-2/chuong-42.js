@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài hiên, Tín mặc áo đã sửa lại, giơ cánh tay gọi mắt mẹ nhìn. Chị nhìn thật lâu rồi cười không thành tiếng. Sáng ấy một chiếc khăn ở lại nhà người khác, nhưng trong nhà, chiếc áo đã được mặc đi lấy củi khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu trao tiền công phần khăn đã viền cho Đào; chiếc khăn lỗi vẫn để riêng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

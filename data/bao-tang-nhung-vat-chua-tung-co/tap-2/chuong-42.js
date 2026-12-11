@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về xưởng, Tấn hỏi có câu trả lời chưa. Dư nói đã nghe thêm nhưng đang có giới hạn chuyển; anh chỉ có thể hỏi chủ về các chìa và buổi mở bằng nguồn riêng. Thầy gật, quay lại việc mình, không đòi biết tên một người để tính hết những chỗ học trò còn chưa nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mở sổ ghi lời người làm công trong quán nước, giữa bàn có hai cốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
