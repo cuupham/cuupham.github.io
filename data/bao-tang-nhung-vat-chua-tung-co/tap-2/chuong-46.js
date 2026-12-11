@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư khép cánh cửa cho khỏi gió, lên đường một mình. Buổi kiểm sắp tới bớt một người anh muốn có, nhưng lần đầu anh không cần biến sự vắng mặt của thầy thành một món nợ tình cảm để đòi sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngoảnh lại từ cửa xưởng, nhìn thầy Tấn tiếp tục nắn thân hũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

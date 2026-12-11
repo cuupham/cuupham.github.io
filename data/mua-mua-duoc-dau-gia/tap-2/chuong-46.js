@@ -28,3 +28,18 @@ export const CHUONG = {
     "Duyên thu găng xuống trước cơn gió bụi. Chị đưa Nghi chiếc còn mắc dưới dây, nhờ cất giúp. Nghi mang vào tủ, nghe tiếng chuông hết ca; lần này tiếng chuông không khiến ai phải ở lại vì tên mình chưa được gạch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đưa Hà Nghi chiếc găng còn mắc dưới dây khi tiếng chuông hết ca vang lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
