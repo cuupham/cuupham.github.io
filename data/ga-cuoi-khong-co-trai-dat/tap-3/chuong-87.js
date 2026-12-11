@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bà không nhận ca chuyển hàng bổ sung để nâng giá bằng công tay đang hạn chế. Người phụ sẽ chứng kiến kiểm mã cùng tổ ga; bà đọc và ký từ phần có thể xác nhận. Kha đưa bảng vật tư cho bà, lần đầu không hỏi có cách nào giữ hộ lâu hơn không. Bên ngoài, giá phôi vẫn nguyên sáu chiếc. Chúng chưa rời quyền sở hữu đoàn, nhưng lời đồng ý hôm nay đã thôi giấu một chuyến trở lại không ai hứa được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa bảng vật tư cho Lụa để bà đọc và ký phần có thể xác nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
