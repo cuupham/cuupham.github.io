@@ -21,6 +21,7 @@ const $ = id => document.getElementById(id);
 
 const canvas = $('gold-canvas');
 const playArea = $('play-area');
+const playFrame = playArea.closest('.game-frame');
 const actions = $('game-actions');
 const siteHeader = document.querySelector('.site-header');
 const hud = $('gold-mine-hud');
@@ -359,11 +360,11 @@ function stop() {
 // A player can start or resume while the menu is partly scrolled.
 // Put the active HUD, mine and controls in view before the game clock runs.
 function keepPlayInView() {
-  const top = playArea.getBoundingClientRect().top;
+  const top = playFrame.getBoundingClientRect().top;
   const bottom = actions.getBoundingClientRect().bottom;
   const stickyBottom = document.fullscreenElement ? 0 : (siteHeader?.getBoundingClientRect().bottom ?? 0);
   if (top < stickyBottom || bottom > window.innerHeight) {
-    playArea.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'instant' });
+    playFrame.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'instant' });
   }
 }
 
