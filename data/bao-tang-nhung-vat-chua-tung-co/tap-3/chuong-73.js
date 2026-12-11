@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi thầy rửa gương bằng khăn riêng ở chậu ngoài, Dư nhìn vệt nước trên mặt kính. Một đường biến mất khi lau không nói gì về đường dưới hũ. Anh gấp trang ảnh lại, lần này không cảm thấy phải vắt một câu trả lời từ chỗ vốn chưa từng được chụp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt ảnh chủ gửi cạnh trang ghi và chỉ ra phần chân hũ không hiện trong ảnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

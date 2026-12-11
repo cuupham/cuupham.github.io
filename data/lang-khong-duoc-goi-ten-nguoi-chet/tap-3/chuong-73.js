@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi Hựu trở lại chỗ ván, Đào đứng cùng con ở ngõ, nhìn xuống đôi dép lấm. Thêu tưởng chị sẽ xin ghé một lối khác, nhưng chị chỉ ra hiệu về nhà. Buổi đi đã mất công mà không mang về bến của cha; chị vẫn chọn mang con về trước bữa, giữ vết đất hôm nay khỏi thành bằng chứng cho cái chết ngày xưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đứng ở chỗ rộng chờ Đào và Tín đi qua đoạn lối chỉ đủ một người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

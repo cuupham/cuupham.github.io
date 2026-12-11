@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài kia, cổng khép. Một góc bạt đã bớt nước, còn đồ trong thùng vẫn cần lần kiểm thật. Tần ngồi xuống, để cả hai điều ấy cùng tồn tại; anh biết thêm một chút về đồ của mình, và vừa dừng được một lời chỉ tay có thể làm hỏng đồ người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ sân buông mép bạt về lại chỗ che thùng, không mở nắp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
