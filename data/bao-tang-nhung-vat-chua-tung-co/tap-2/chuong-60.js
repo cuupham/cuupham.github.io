@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư cất các buổi cạnh nhau, không ghim chúng thành một sợi liền. Câu hỏi ai giữ mọi chìa đã khép ở điều nhóm không còn có quyền khẳng định. Trước mắt họ là việc khác có thể kiểm: nếu nhóm vật rời kho, phải tìm đúng nơi nó được đặt xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liên đưa lại bìa hồ sơ cho Dư sau khi hai người trao đổi về nhóm đồ gốm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

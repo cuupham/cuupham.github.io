@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở ngoài, chiếc ghế trên nền liền còn trống. Nó đã giúp người nghỉ trong những lượt qua thật, rồi trở thành nơi phải quay đầu khi bùn che gạch. Vân khép sổ, để ngày này giữ cả hai điều. Những người đã lên không phải đi xuống lần nữa chỉ để làm phần kết của một báo cáo trông đầy đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân khép sổ trong gian trú mưa, ngoài hiên chiếc ghế trên nền cao vẫn để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
