@@ -45,7 +45,9 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
-  <link rel="stylesheet" href="/assets/styles/go-phim.css?v=d2f734f8b9eb">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/reaction-dom-frame.css?v=6e2f4a7b5ecc">
+  <link rel="stylesheet" href="/assets/styles/go-phim.css?v=6dbe54885e67">
   <script type="module" src="/src/pages/go-phim.js?v=327808a64ad4"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,8 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page go-phim-page" data-reveal>
-    <section class="game go-phim-game" aria-labelledby="game-title" data-game-id="go-phim">
+  <main class="shell game-page go-phim-page" data-game-frame-page data-reveal>
+    <section class="game go-phim-game reaction-dom-game" data-game-frame aria-labelledby="game-title" data-game-id="go-phim">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,19 +73,11 @@
           <li aria-current="page">Gõ phím</li>
         </ol>
       </nav>
-      <div class="game-meta">
-        <a class="game-category-link" href="/games/?cat=skill#game-library-title">Kỹ Năng</a>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="go-phim-deck" id="letter-deck">
-        <div class="go-phim-identity">
-          <div class="game-heading">
-            <h1 id="game-title">Gõ phím</h1>
-          </div>
-          <p class="game-hint" id="game-hint">Gõ hoặc chạm chữ (+10). Chữ tới vạch: −1 mạng.</p>
+      <div class="game-frame go-phim-deck" id="letter-deck">
+        <div class="game-heading">
+          <h1 id="game-title">Gõ phím</h1>
         </div>
-        <div role="group" class="hud go-phim-hud" aria-label="Thông tin ván chơi">
+        <div role="group" class="hud dom-stats dom-stats-five" aria-label="Thông tin ván chơi">
           <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
           <p class="stat-chip"><span>Đúng</span><output id="hits" aria-live="off">0</output></p>
           <p class="stat-chip"><span>Mạng</span><output id="lives" aria-live="off">3</output></p>
@@ -111,14 +105,24 @@
             </div>
           </div>
         </div>
-        <div class="go-phim-controls">
+        <div class="dom-tools">
           <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
             <a class="game-toolbar-library" href="/games/">Về thư viện</a>
             <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
             <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
-          <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+          <p class="dom-feedback" id="round-status" role="status">Đang chờ bắt đầu.</p>
         </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Gõ đúng những chữ đang rơi trên năm làn. Giữ mạng và ghi điểm trong tối đa 60 giây.</p>
+        <div class="game-meta">
+          <a class="game-category-link" href="/games/?cat=skill#game-library-title">Kỹ Năng</a>
+          <span data-game-record></span>
+          <span data-game-played hidden>Đã chơi</span>
+        </div>
+        <p class="game-hint" id="game-hint">Gõ hoặc chạm chữ (+10). Chữ tới vạch: −1 mạng.</p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
