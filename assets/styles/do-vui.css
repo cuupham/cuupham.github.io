@@ -1,5 +1,5 @@
 .do-vui {
-  --game-stage-center: clamp(34rem, 49vw, 50rem);
+  --game-frame-max: 68rem;
   --quiz-accent: #176653;
   --quiz-accent-soft: #e5f2eb;
   --quiz-pending: #543d08;
@@ -17,20 +17,35 @@ html[data-theme="dark"] .do-vui {
   --quiz-ban-soft: #532d37;
 }
 
-.do-vui .game-stage {
+.do-vui[data-game-frame] > .game-frame {
   grid-template:
     "identity identity" auto
     "primary primary" auto
     "play play" auto
     "secondary secondary" auto
-    "guide guide" auto / minmax(0, 1fr) minmax(0, 1fr);
+    "tools tools" auto / minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
 }
 
+.do-vui [data-frame-slot="identity"] { grid-area: identity; }
+.do-vui [data-frame-slot="primary"] { grid-area: primary; }
+.do-vui [data-frame-slot="secondary"] { grid-area: secondary; }
+.do-vui [data-frame-slot="play"] { grid-area: play; }
+.do-vui [data-frame-slot="tools"] { grid-area: tools; }
+.do-vui .game-frame .game-objective,
+.do-vui .game-frame [data-game-record] { display: none; }
+.do-vui .game-frame-stats.hud { margin: 0; padding: .25rem; gap: .25rem; }
+.do-vui .game-frame-stats .stat-chip {
+  min-inline-size: 0;
+  padding: .2rem;
+  text-align: center;
+}
+.do-vui .game-frame-stats output { font-variant-numeric: tabular-nums; }
 .do-vui .game-heading h1 { margin: 0; font-size: clamp(1.25rem, 3.5vw, 2rem); }
 .do-vui .game-meta { justify-content: flex-start; gap: var(--space-1); }
-.do-vui .game-stage-stats.hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.do-vui .game-stage-stats .stat-chip { min-block-size: 0; }
-.do-vui .game-stage-stats .stat-chip output { font-size: clamp(.9rem, 3vw, 1.125rem); }
+.do-vui .game-frame-stats.hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.do-vui .game-frame-stats .stat-chip { min-block-size: 0; }
+.do-vui .game-frame-stats .stat-chip output { font-size: clamp(.9rem, 3vw, 1.125rem); }
 
 .do-vui-play {
   min-height: 18rem;
@@ -69,6 +84,7 @@ html[data-theme="dark"] .do-vui {
 }
 
 .do-vui-answers {
+  grid-auto-rows: 1fr;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(.3rem, 1vw, .8rem);
@@ -192,19 +208,34 @@ html[data-theme="dark"] .do-vui {
 
 @media (max-width: 73.99rem) {
   .do-vui .game-objective { display: none; }
-  .do-vui .game-stage .game-meta .game-guide-link { margin: 0; }
+  .do-vui .game-frame .game-meta .game-guide-link { margin: 0; }
 }
 
-@media (min-width: 74rem) {
-  .do-vui .game-stage {
-    grid-template:
-      "identity play secondary" auto
-      "primary play secondary" auto
-      "guide play secondary" 1fr
-      / minmax(0, 1fr) minmax(0, var(--game-stage-center)) minmax(0, 1fr);
+@media (max-width: 40rem) and (orientation: portrait) {
+  .do-vui .game-breadcrumb { display: none; }
+  .do-vui [data-frame-slot="identity"] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .25rem;
   }
-  .do-vui .game-stage-stats.hud { grid-template-columns: minmax(0, 1fr); }
-  .do-vui .game-stage-stats .stat-chip output { font-size: 1.5rem; }
+  .do-vui .game-meta { gap: .25rem; }
+  .do-vui .game-meta [data-game-played] { display: none; }
+  .do-vui .game-meta > a { padding-inline: .375rem; }
+  .do-vui .game-frame-stats .stat-chip { min-block-size: 0; }
+}
+@media (min-width: 74rem) {
+  .do-vui[data-game-frame] > .game-frame {
+    grid-template:
+      "identity tools" auto
+      "primary primary" auto
+      "play secondary" auto
+      / minmax(0,1fr) clamp(12rem, 23vw, 17rem);
+  }
+  .do-vui [data-frame-slot="identity"] { display: flex; align-items: center; gap: .75rem; }
+  .do-vui [data-frame-slot="tools"] { justify-content: end; }
+  .do-vui #ladder-list { max-block-size: 21rem; overflow-y: auto; overscroll-behavior-y: contain; }
+  .do-vui .game-frame-stats .stat-chip output { font-size: 1.5rem; }
 }
 
 .do-vui-cover {
@@ -256,69 +287,71 @@ html[data-theme="dark"] .do-vui {
 
 .do-vui-cover i:nth-child(3)::before { content: "✓"; }
 
-/* Wide enough for touch-size rails, but short enough that a stacked page
-   would put Start below the fold. Browser text enlargement keeps the stack. */
-@media (min-width: 38rem) and (max-width: 73.99rem) and (min-height: 21rem) and (max-height: 27rem) and (orientation: landscape) {
+/* Short landscape keeps play and its five touch actions in view. At enlarged
+   text sizes the existing stacked layout still has room for the full labels. */
+@media (min-width: 35rem) and (max-width: 73.99rem) and (min-height: 19rem) and (max-height: 27rem) and (orientation: landscape) {
   .shell.game-page:has(> .game.do-vui) {
-    width: min(100% - 1.5rem, 54rem);
+    width: min(100% - 1rem, 54rem);
     padding-block-start: .5rem;
   }
 
-  .game.do-vui[data-game-shell="center"] { --game-inline-limit: 54rem; }
+  .game.do-vui[data-game-frame] { --game-frame-max: 54rem; --game-frame-padding: .25rem; }
   .do-vui .game-breadcrumb { display: none; }
 
-  .do-vui .game-stage {
+  .do-vui[data-game-frame] > .game-frame {
     grid-template:
-      "identity play secondary" max-content
-      "primary play tools" max-content
-      ". play tools" 1fr
-      "guide guide guide" auto
-      / minmax(6.5rem, 17fr) minmax(16rem, 66fr) minmax(6.5rem, 17fr);
-    gap: .375rem;
+      "play tools" min-content
+      "play identity" min-content
+      "play secondary" min-content
+      "play primary" 1fr / minmax(0, 1fr) minmax(8.25rem, 26%);
+    gap: .25rem;
   }
 
   .do-vui[data-game-id] .game-heading { margin: 0; }
-  .do-vui .game-meta { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; gap: .25rem; }
+  .do-vui .game-meta { display: flex; flex-wrap: nowrap; justify-content: start; gap: .1875rem; }
   .do-vui .game-meta [data-game-played] { display: none; }
   .do-vui .game-meta > a {
     justify-content: center;
-    padding-inline: .25rem;
+    padding-inline: .1875rem;
+    font-size: .75rem;
     text-align: center;
   }
 
-  .do-vui .game-stage-stats.hud {
+  .do-vui .game-frame-stats.hud {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
     min-block-size: 0;
     padding: 0;
   }
 
-  .do-vui .game-stage-stats .stat-chip {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
-    padding: .225rem .25rem;
+  .do-vui .game-frame-stats .stat-chip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-block-size: 1.125rem;
+    gap: .25rem;
+    padding: .0625rem .25rem;
     border: 0;
+    text-align: start;
     border-radius: 0;
   }
-  .do-vui .game-stage-stats .stat-chip + .stat-chip { border-block-start: 1px solid var(--line); }
-  .do-vui .game-stage-stats .stat-chip span {
-    font-size: .75rem;
-    line-height: 1.25;
+  .do-vui .game-frame-stats .stat-chip + .stat-chip { border-block-start: 1px solid var(--line); }
+  .do-vui .game-frame-stats .stat-chip span {
+    font-size: .6875rem;
+    line-height: 1.15;
     text-transform: none;
   }
-  .do-vui .game-stage-stats .stat-chip output {
-    font-size: 1rem;
-    line-height: 1.25;
+  .do-vui .game-frame-stats .stat-chip output {
+    font-size: .8125rem;
+    line-height: 1.15;
+    white-space: nowrap;
   }
 
-  .do-vui .game-stage > [data-stage-slot="guide"] { display: contents; }
-  .do-vui .game-stage > [data-stage-slot="guide"] > :is(.game-guide, .game-hint) { grid-area: guide; }
-  .do-vui .game-stage .game-toolbar {
-    grid-area: tools;
+  .do-vui .game-frame .game-toolbar {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) var(--touch);
   }
-  .do-vui .game-stage .game-toolbar > :is(a, button) {
+  .do-vui .game-frame .game-toolbar > :is(a, button) {
     width: 100%;
     margin: 0;
     padding-inline: .25rem;
@@ -326,17 +359,16 @@ html[data-theme="dark"] .do-vui {
     text-align: center;
   }
   .do-vui .quiz-ladder-rail summary {
-    padding: .375rem;
+    padding: .1875rem .25rem;
     font-size: .9375rem;
-    line-height: 1.25;
+    line-height: 1.15;
     overflow-wrap: anywhere;
   }
   .do-vui .quiz-ladder-rail summary span { display: block; margin: 0; }
 
-  /* Reveal the levels within the existing space above the tools, without
-     changing the left HUD, center or tool positions when toggled. */
+  /* The ladder can scroll independently without moving the answers. */
   .do-vui .quiz-ladder-rail #quiz-ladder[open] {
-    max-block-size: 7.25rem;
+    max-block-size: min(7.25rem, calc(100svh - 15rem));
     overflow-y: auto;
     overscroll-behavior-y: contain;
   }
@@ -367,12 +399,82 @@ html[data-theme="dark"] .do-vui {
   .do-vui #ladder-list .quiz-ladder-label { grid-column: 1 / -1; }
   .do-vui #ladder-list .quiz-ladder-label:empty { display: none; }
 
-  .do-vui-play { min-height: 16rem; }
-  .do-vui-board { padding: .3125rem .5rem; gap: .25rem; }
-  .do-vui-board h2 { font-size: clamp(1.1rem, 3vw, 1.375rem); line-height: 1.2; }
-  .do-vui-answers { grid-auto-rows: 1fr; gap: .375rem; }
-  .do-vui-answers button { min-height: max(44px, var(--touch)); }
+  .do-vui-play { min-height: 14.5rem; }
   .do-vui-play .game-overlay { padding: .375rem; }
   .do-vui-play .overlay-panel { gap: .375rem; padding: .625rem; }
   .do-vui-play .quiz-emblem { inline-size: 2rem; block-size: 2rem; }
+
+  .do-vui-board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: .1875rem .5rem;
+    gap: .1875rem .25rem;
+  }
+  .do-vui-board .quiz-question-meta { font-size: .75rem; line-height: 1.2; }
+  .do-vui-board > * { grid-column: 1 / -1; }
+  .do-vui-board h2 { font-size: 1rem; line-height: 1.2; }
+  .do-vui-answers { gap: .25rem; }
+  .do-vui-answers button {
+    display: block;
+    min-height: max(44px, var(--touch));
+    align-content: center;
+    padding: .1875rem .25rem;
+    font-size: .875rem;
+    line-height: 1.2;
+  }
+  /* Keep the shortcut badge without indenting every wrapped answer line. */
+  .do-vui-answers button span:first-child {
+    display: inline-grid;
+    inline-size: 1.125rem;
+    min-block-size: 1.125rem;
+    margin-inline-end: .25rem;
+  }
+
+  .do-vui-board :is(.quiz-decision, .quiz-aids) { grid-row: 4; gap: .1875rem; align-items: stretch; }
+  .do-vui-board .quiz-decision {
+    grid-column: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(44px, 1fr));
+  }
+  .do-vui-board .quiz-decision > button { inline-size: 100%; }
+  .do-vui-board #next-question { grid-column: 1 / -1; }
+  .do-vui-board .quiz-aids { grid-column: 2; }
+  .do-vui-board :is(.quiz-decision, .quiz-aids) > button {
+    min-inline-size: 44px;
+    padding-inline: .125rem;
+    white-space: normal;
+    font-size: .75rem;
+    line-height: 1.2;
+  }
+
+  /* Preserve the question/answer rows and reuse the dock for each phase.
+     The only active review button stays visible while long feedback can scroll. */
+  .do-vui-play[data-phase="feedback"] .do-vui-board { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .do-vui-play[data-phase="feedback"] .quiz-decision { grid-column: 2; }
+  .do-vui-play[data-phase="feedback"] .quiz-aids { display: none; }
+  .do-vui-board .do-vui-feedback {
+    grid-area: 4 / 1;
+    block-size: 44px;
+    min-inline-size: 0;
+    padding: .125rem .25rem;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    font-size: .75rem;
+    line-height: 1.2;
+  }
+  .do-vui-board .do-vui-feedback:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .do-vui-board .do-vui-feedback #explanation { margin-top: .125rem; }
+
+  .do-vui-board:has(.quiz-walk-panel:not([hidden])) :is(.quiz-aids, .quiz-decision) { display: none; }
+  .do-vui-board .quiz-walk-panel:not([hidden]) {
+    grid-area: 4 / 1 / auto / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .25rem;
+    padding: 0 .25rem 0 .375rem;
+    font-size: .75rem;
+    line-height: 1.2;
+  }
+  .do-vui-board .quiz-walk-panel p { margin: 0; }
+  .do-vui-board .quiz-walk-panel button { padding-inline: .375rem; font-size: .75rem; }
 }

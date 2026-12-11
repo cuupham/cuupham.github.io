@@ -44,11 +44,40 @@
 .nem-phi-tieu-page { padding-block-start: .625rem; }
 
 .game.nem-phi-tieu-game {
-  --game-stage-compact: 48rem;
-  --game-stage-center: 49rem;
+  --game-frame-max: 62rem;
   --dart-canvas-height: clamp(10.75rem, 48vw, 19rem);
 }
 
+/* Backdrop and the live controls are in the same frame. The dart legacy
+   reference below is intentionally independent from the visual layout. */
+.nem-phi-tieu-game[data-game-frame] > .game-frame {
+  grid-template:
+    "identity tools" auto
+    "primary secondary" auto
+    "play play" auto / minmax(0,1fr) minmax(0,1fr);
+  align-items: start;
+}
+.nem-phi-tieu-game [data-frame-slot="identity"] { grid-area: identity; }
+.nem-phi-tieu-game [data-frame-slot="primary"] { grid-area: primary; }
+.nem-phi-tieu-game [data-frame-slot="secondary"] { grid-area: secondary; }
+.nem-phi-tieu-game [data-frame-slot="play"] { grid-area: play; }
+.nem-phi-tieu-game [data-frame-slot="tools"] { grid-area: tools; justify-content: end; }
+.nem-phi-tieu-game .game-frame-stats.hud {
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  margin: 0;
+  padding: .25rem;
+  gap: .25rem;
+}
+.nem-phi-tieu-game .game-frame-stats .stat-chip {
+  min-inline-size: 0;
+  padding: .2rem;
+  text-align: center;
+}
+.nem-phi-tieu-game .game-frame-stats output { font-variant-numeric: tabular-nums; }
+@media (max-width: 40rem) and (orientation: portrait) {
+  .nem-phi-tieu-game[data-game-frame] > .game-frame { grid-template-areas: "identity identity" "primary secondary" "play play" "tools tools"; }
+  .nem-phi-tieu-game [data-frame-slot="tools"] { justify-content: start; }
+}
 .nem-phi-tieu-game .game-meta,
 .nem-phi-tieu-game .game-objective { display: none; }
 .nem-phi-tieu-game .game-breadcrumb { margin-block-end: .375rem; }
@@ -175,7 +204,7 @@
 @media (max-width: 40rem) {
   .nem-phi-tieu-page { --gutter: .5rem; }
   .nem-phi-tieu-game .game-breadcrumb { display: none; }
-  .nem-phi-tieu-game .game-stage-stats .stat-chip > span { font-size: .6875rem; }
+  .nem-phi-tieu-game .game-frame-stats .stat-chip > span { font-size: .6875rem; }
 }
 @media (max-width: 29.99rem) {
   .nem-phi-tieu-deck { grid-template: "arena" auto "throw" auto "verdict" auto "rings" auto / minmax(0, 1fr); }
@@ -184,20 +213,20 @@
 
 @media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
   .nem-phi-tieu-page { --gutter: .5rem; padding-block-start: .5rem; }
-  .game.nem-phi-tieu-game { --game-stage-compact: 53rem; --dart-canvas-height: clamp(10.5rem, calc(100svh - 11rem), 15rem); }
+  .game.nem-phi-tieu-game { --game-frame-padding: .25rem; --dart-canvas-height: clamp(10.5rem, calc(100svh - 11rem), 15rem); }
   .nem-phi-tieu-game .game-breadcrumb { display: none; }
-  .nem-phi-tieu-game .game-stage {
+  .nem-phi-tieu-game[data-game-frame] > .game-frame {
     grid-template:
       "play identity" auto
       "play primary" auto
       "play secondary" auto
-      "play guide" 1fr / minmax(0, 1fr) clamp(11.5rem, 28vw, 13rem);
+      "play tools" 1fr / minmax(0, 1fr) clamp(11.5rem, 28vw, 13rem);
     gap: .25rem .4375rem;
   }
   .nem-phi-tieu-game h1 { font-size: 1.25rem; line-height: 1.2; }
-  .nem-phi-tieu-game .game-stage-stats.hud { padding: .1875rem; }
-  .nem-phi-tieu-game .game-stage-stats .stat-chip { padding: .0625rem .125rem; gap: 0; }
-  .nem-phi-tieu-game .game-stage-stats .stat-chip output { font-size: 1rem; }
+  .nem-phi-tieu-game .game-frame-stats.hud { padding: .1875rem; }
+  .nem-phi-tieu-game .game-frame-stats .stat-chip { padding: .0625rem .125rem; gap: 0; }
+  .nem-phi-tieu-game .game-frame-stats .stat-chip output { font-size: 1rem; }
   .nem-phi-tieu-game .game-toolbar { display: grid; grid-template-columns: 1fr 1fr var(--touch); gap: .1875rem; }
   .nem-phi-tieu-game .game-toolbar:has(> [data-game-restart][hidden]) { grid-template-columns: 1fr var(--touch); }
   .nem-phi-tieu-game .game-toolbar > :is(a, button) {
@@ -213,11 +242,38 @@
   .nem-phi-tieu-game .game-hint { font-size: .75rem; }
 }
 
+/* On short landscape the live verdict shares a dock with the throw
+   control and its scoring legend, instead of falling below the viewport. */
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 21rem) {
+  .nem-phi-tieu-deck {
+    grid-template:
+      "arena arena arena" auto
+      "throw rings verdict" minmax(var(--touch), auto)
+      / minmax(4rem, .85fr) minmax(6rem, 1fr) minmax(0, 1.25fr);
+    gap: .25rem;
+  }
+  .nem-phi-tieu-deck:has(#controls[hidden]) {
+    grid-template:
+      "arena arena" auto
+      "rings verdict" minmax(var(--touch), auto)
+      / minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+  .nem-phi-tieu-rings {
+    grid-template-columns: repeat(2, max-content);
+    padding: .125rem;
+    gap: 0 .1875rem;
+    font-size: .6875rem;
+  }
+  .nem-phi-tieu-result { padding: .1875rem; font-size: .75rem; }
+  .nem-phi-tieu-controls .button { padding-inline: .1875rem; font-size: .8125rem; }
+}
+
 @media (min-width: 74rem) and (min-height: 31.01rem) {
   .nem-phi-tieu-page { padding-block-start: 1.25rem; }
   .game.nem-phi-tieu-game { --dart-canvas-height: clamp(20rem, 39svh, 24rem); }
   .nem-phi-tieu-game .game-meta { display: flex; }
-  .nem-phi-tieu-game .game-objective { display: block; }
+  .nem-phi-tieu-game [data-frame-slot="identity"] { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+  .nem-phi-tieu-game .game-meta [data-game-record] { display: none; }
   .nem-phi-tieu-controls .button { min-height: 3rem; }
   .nem-phi-tieu-rings, .nem-phi-tieu-result { min-height: 2.75rem; font-size: .875rem; }
 }

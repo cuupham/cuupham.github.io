@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
-  <link rel="stylesheet" href="/assets/styles/game-stage.css?v=427d408d6357">
-  <link rel="stylesheet" href="/assets/styles/cau-ca.css?v=36ecd51042ad">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/cau-ca.css?v=6eefc2ad5048">
   <script type="module" src="/src/pages/cau-ca.js?v=773873537183"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -62,8 +62,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page cau-ca-page is-visible" data-reveal>
-    <section class="game cau-ca-game" aria-labelledby="game-title" tabindex="-1" data-game-id="cau-ca" data-game-shell="center">
+  <main class="shell game-page cau-ca-page is-visible" data-game-frame-page data-reveal>
+    <section class="game cau-ca-game" aria-labelledby="game-title" tabindex="-1" data-game-id="cau-ca" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -72,8 +72,8 @@
           <li aria-current="page">Câu cá</li>
         </ol>
       </nav>
-      <div class="game-stage">
-        <div class="cau-ca-identity" data-stage-slot="identity">
+      <div class="game-frame">
+        <div class="cau-ca-identity" data-frame-slot="identity">
           <div class="game-heading">
             <h1 id="game-title">Câu cá</h1>
           </div>
@@ -84,18 +84,15 @@
             <a class="cau-ca-guide-fallback" href="#game-hint">Cách chơi</a>
           </div>
         </div>
-        <div class="cau-ca-primary" data-stage-slot="primary">
-          <div role="group" class="hud game-stage-stats" aria-label="Điểm và lượt còn lại">
-            <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-            <p class="stat-chip"><span>Lượt</span><output id="turns-left">10</output></p>
-          </div>
-          <p class="cau-ca-quick-tip">Phao chìm: bấm <strong>Câu</strong>.</p>
+        <div role="group" class="hud game-frame-stats" data-frame-slot="primary" aria-label="Điểm và lượt còn lại">
+          <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+          <p class="stat-chip"><span>Lượt</span><output id="turns-left">10</output></p>
         </div>
-        <div role="group" class="hud game-stage-stats" data-stage-slot="secondary" aria-label="Số cá và kỷ lục">
+        <div role="group" class="hud game-frame-stats" data-frame-slot="secondary" aria-label="Số cá và kỷ lục">
           <p class="stat-chip"><span>Cá đã câu</span><output id="fish-caught">0</output></p>
           <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score">Chưa có</output></p>
         </div>
-        <div data-stage-slot="play">
+        <div data-frame-slot="play">
           <div class="play-area">
             <div class="cau-ca-pond" id="pond" data-phase="ready">
               <div class="cau-ca-scene" aria-hidden="true">
@@ -117,21 +114,23 @@
               </div>
             </div>
           </div>
-          <div class="game-actions">
-            <button class="button" id="cast" type="button" aria-describedby="game-hint" disabled>Câu</button>
-          </div>
         </div>
-        <div data-stage-slot="guide">
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <button class="cau-ca-restart" type="button" data-game-restart="start">Chơi lại</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-          </div>
-          <p class="game-hint" id="game-hint" tabindex="-1">
-            <span class="game-control-line"><strong>Canh phao:</strong> Thấy “Cá cắn câu!”, bấm Câu, Space hoặc chạm mặt nước. Sớm hay muộn đều mất lượt.</span>
-            <span class="game-hint-detail"><strong>Điểm cá:</strong> Thường 10 · Vàng 30 · Hiếm 50.</span>
-          </p>
+        <div class="game-actions" data-frame-slot="actions">
+          <button class="button" id="cast" type="button" aria-describedby="game-hint" disabled>Câu</button>
         </div>
+        <div class="game-toolbar" data-frame-slot="tools" role="group" aria-label="Công cụ trò chơi">
+          <button class="cau-ca-restart" type="button" data-game-restart="start">Chơi lại</button>
+          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+        </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Canh lúc phao chìm để câu cá và ghi điểm. Bạn có 10 lượt để thử bắt đủ ba loại cá.</p>
+        <p class="game-hint" id="game-hint" tabindex="-1">
+          <span class="game-control-line"><strong>Canh phao:</strong> Thấy “Cá cắn câu!”, bấm Câu, Space hoặc chạm mặt nước. Sớm hay muộn đều mất lượt.</span>
+          <span class="game-hint-detail"><strong>Điểm cá:</strong> Thường 10 · Vàng 30 · Hiếm 50.</span>
+        </p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
