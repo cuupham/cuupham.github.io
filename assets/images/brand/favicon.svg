@@ -1,4 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="gate-light" x2="1" y2="1">
+      <stop stop-color="#75eed7"/>
+      <stop offset=".48" stop-color="#b5a0fa"/>
+      <stop offset="1" stop-color="#fa98ad"/>
+    </linearGradient>
+    <linearGradient id="rift-light" x2=".8" y2="1">
+      <stop stop-color="#ffcb7e"/>
+      <stop offset="1" stop-color="#fa98ad"/>
+    </linearGradient>
+  </defs>
   <rect width="128" height="128" rx="24" fill="#10213f"/>
-  <path fill="#f5f7fb" d="M18 111V65C18 40 36 23 67 9C99 20 112 39 112 64V94L86 112H65L78 95L95 83V65C95 49 86 37 67 29C47 40 35 52 35 69V94H61L51 111Z M70 44L79 60L73 69L79 74L65 91L56 73L60 64L55 58Z"/>
+  <path fill="url(#gate-light)" d="M18 111V65C18 40 36 23 67 9C99 20 112 39 112 64V94L86 112H65L78 95L95 83V65C95 49 86 37 67 29C47 40 35 52 35 69V94H61L51 111Z"/>
+  <path fill="url(#rift-light)" d="M70 44L79 60L73 69L79 74L65 91L56 73L60 64L55 58Z"/>
 </svg>
