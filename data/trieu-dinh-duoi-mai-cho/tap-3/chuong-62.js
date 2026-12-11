@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khuê ghi là hỏi. Nhạn đóng hộp, thấy đĩa cân còn một vệt cám mỏng. Cô chùi bằng góc giẻ, còn ông bán cơm gõ nhẹ cái đấu vào tay, như thử tiếng cái nồi khi đã vét gần hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua gạt ngang miệng đấu, để lộ phần gạo chênh giữa hai lần đong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
