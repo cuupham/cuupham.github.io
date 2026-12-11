@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi sáng cho họ một ngăn khóa đã mở trước mắt, một phần tủ chỉ nhìn được và một người thầy tự gọi tên chỗ mình chậm. Dư không xếp ba thứ thành lời giải. Anh đặt nắp xuống, giữ tay chờ thầy xem độ khớp, để việc có thể làm xong hôm nay được làm đến nơi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn cầm tờ giấy bằng hai tay, Dư ngồi cạnh thầy trên bậc thấp ngoài cổng kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
