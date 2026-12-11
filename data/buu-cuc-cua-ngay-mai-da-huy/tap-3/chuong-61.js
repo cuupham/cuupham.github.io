@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân đặt cốc lên bàn, quên cả câu giải thích mình chỉ định dời hai ghế. Ghế đã dời, người đã tránh được mưa, lối vẫn qua được. Còn lời gọi quay lại mà ông chờ thì cô chưa hề làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân quay lại, tay còn cầm cốc, thấy cha đã ngồi xuống sát chân cột.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

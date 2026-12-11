@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ đi tiếp theo nhịp chân bà. Căn nhà sau lưng đã có một buổi sáng mồng một để trở về tính lại; phía trước chỉ là bến hôm nay, chưa phải chỗ quá khứ chịu đứng nguyên cho họ nhìn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đưa mảnh giấy tận tay bà Nhiêu khi bà dừng nghỉ dưới bóng gần bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

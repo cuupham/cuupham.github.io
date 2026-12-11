@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến chiều có người ghé hỏi sao băng ghế rộng thế. Nhạn nhích cho người ấy hạ quang. Cô dời chiếc bát sang bậu trong tầm mắt, rồi ngồi trên chỗ bà cá từng ngồi để vá một mép khăn lót hộp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn chỉ đường sang kho gạo, người mua mang chiếc bát mẻ đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

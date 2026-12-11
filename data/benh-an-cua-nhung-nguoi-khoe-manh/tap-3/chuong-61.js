@@ -30,3 +30,18 @@ export const CHUONG = {
     "Lúc rời bàn, anh thấy có người tự lấy một tờ mà không dừng nói. Trên trang đang đợi ở trong, chữ dưới mái đã thành một chỗ để hỏi tiếp, đủ rộng cho người đó tự đặt việc của mình vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đến hỏi giờ khám nhấc ghế, để Thu lau chân ghế bị mưa tạt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
