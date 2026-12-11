@@ -1,3 +1,4 @@
+import './check-an-kiem.mjs';
 import { syncGameCategoryPages } from './build-game-category-pages.mjs';
 import { toArticleListing } from '../data/article-listing.js';
 import { syncGameSharedStyles } from './build-game-shared-styles.mjs';

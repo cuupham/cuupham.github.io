@@ -18,6 +18,13 @@ const provenance = JSON.parse(readFileSync(
 const pendingBootstrap = new Set(stories.filter(story =>
   !Object.hasOwn(provenance, story.id) && /^\d{4}-\d{2}-\d{2}$/.test(story.releasedAt)
 ).map(story => story.id));
+// A brand-new game may use its intended publication day until main supplies
+// the exact first integration receipt. Existing receipts may never regress.
+for (const game of GAMES.filter(item => item.pendingRelease === true)) {
+  assert.ok(!Object.hasOwn(provenance, game.id), `${game.id}: finalized receipt already exists`);
+  assert.match(game.releasedAt, /^\d{4}-\d{2}-\d{2}$/, `${game.id}: use only the publication day before main integration`);
+  pendingBootstrap.add(game.id);
+}
 for (const story of stories) {
   if (pendingBootstrap.has(story.id)) continue;
   assert.ok(story.releasedAt.length > 10,
