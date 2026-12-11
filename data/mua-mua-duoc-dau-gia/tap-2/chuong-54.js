@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi rời đầu lối lúc tải thử được cất. Cô có thể báo một lựa chọn mới thật sự dùng được, nhỏ hơn chuyến họ muốn và đắt hơn mỗi gói. Tuân ở lại đối giờ người gánh; bậc vòng không rộng thêm, nhưng lần này kế hoạch đã chịu thu mình vừa với nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tổ kiểm mang tải thử ngắn qua đoạn vòng, còn người quản tuyến giữ mọi người tránh bậc bùn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
