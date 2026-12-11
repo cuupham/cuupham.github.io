@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối, Kha trở về nôi toa sáu, đọc vạch chứng như mọi ngày. Mười một phần trăm vẫn nằm đó. Anh ghi xong rồi cất bút, lần đầu thấy đủ đường quay trên một tờ thử không làm mình phải vẽ thêm một đoạn tiến. Máy đã hoàn tất hình ô nhỏ; ngày mai họ sẽ quyết có trả giá để kiểm ô thật hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn xe thử đã dừng trong vạch, còn Tín đối lại mốc giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

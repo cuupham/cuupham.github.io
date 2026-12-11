@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, Đào lau rá rỗng rồi úp lên chỗ khô. Chị lấy áo nhà ra vá, giữ phần tiền còn lại cho những ngày chưa có việc. Thêu đi sang dì với một tay không; món nợ ghe vẫn ở túi riêng, không đi cùng cô vào bữa cơm đã hỏi trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ngồi nghỉ trên ghế Nhiêu mời, hai tay để yên và chiếc rá rỗng cạnh chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

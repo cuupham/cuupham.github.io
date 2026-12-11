@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô quay lại nhìn mặt nước trải mỏng. Câu hỏi từ hôm mép đất bong đã có câu trả lời nhỏ: ở lưu lượng đang thấy, có thể đưa dòng trở lên đá mà không kê vào đất yếu. Cô gửi ảnh cho Duyên đang thu đồ, lần này cho phép mình mỉm cười trước khi ghi ngay bên dưới: còn chờ qua mưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dòng nước rỉ tách mỏng qua hai viên đá rồi trải xuống mặt đá cứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
