@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân để trang sổ khô trên đùi. Nét cong cha vẽ bằng tay đã mất, câu nói còn nằm riêng trong chữ. Giữa việc nhớ một lối và phải đưa người khác qua lối ấy, cô vừa trả lại cho ông một khoảng nghỉ; gót chân cô cũng được nghỉ trong khoảng ấy, vẫn rát mỗi khi chạm mép giày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân vẽ một đường cong trên đùi khi nhớ lại lối sau bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
