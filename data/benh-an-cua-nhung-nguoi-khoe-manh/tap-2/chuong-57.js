@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối buổi, Tâm đi qua hai cánh cửa. Phòng nhỏ đã khóa, còn bác sĩ đang tiễn người cuối. Anh nghe người ở quầy đọc cách gọi nếu cần sửa lượt, vừa đủ cho người trước mặt mang về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm nhấc chồng giấy khỏi ghế, chừa chỗ cho người vừa ra khỏi phòng khám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

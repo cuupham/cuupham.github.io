@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nghi mang bản trạng thái lên phòng, ô nhiệt hiện tại để trống rất rõ. Cô gửi đúng bản ấy đi. Trạm chưa chạy lại, nhưng một chỗ trống đã được một người đủ tỉnh táo giữ khỏi biến thành bằng chứng giả; chiều nay Duyên có thể về mà không phải mang cả cuốn sổ theo mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên vuốt phẳng nếp gập trên tờ ghi để chỉ ô nhiệt độ cần để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

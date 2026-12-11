@@ -29,3 +29,18 @@ export const CHUONG = {
     "Họ cùng mang khay sạch tới cửa bảo dưỡng rồi rời nó cho ca được giao. Kha không mở niêm để nhìn trước. Giá của việc đi tiếp đã hiện ra dưới dạng một vật còn nguyên, đang chờ quyết định của họ trở thành điều không thể cất lại như cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kiểm đặt bộ lọc còn niêm cạnh lõi đang dùng, chừa một khay sạch ở giữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

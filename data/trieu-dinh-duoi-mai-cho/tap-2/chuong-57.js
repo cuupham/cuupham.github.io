@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khuê qua hàng gói bánh xin lá bỏ, hẹn lấy xẻng khi rau đã vào mái. Cậu nhìn vệt bùn đứng yên trong khe hòn chèn, nhận ra từ chỗ giữ cửa vẫn thấy rõ nó. Cậu đứng thử thêm một lát, quay mặt lên mái để chắc mình nghe được tiếng Nhạn gọi khi phiến trống. Cậu cũng nhìn về phía người bán cơm, tự nhắc phải báo việc bỏ buổi hỏi thóc trước khi họ chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đưa đoạn tre cho người xem bậc bên khe đá dưới mái chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
