@@ -46,6 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/tim-bi-nang.css?v=8c4d8fa10222">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/visual-quiz-frame.css?v=45ca17ea7e84">
   <script type="module" src="/src/pages/tim-bi-nang.js?v=2ac796d40cfe"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,8 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page tim-bi-nang-page" data-reveal>
-    <section class="game tim-bi-nang-game" aria-labelledby="game-title" data-game-id="tim-bi-nang">
+  <main class="shell game-page tim-bi-nang-page" data-reveal data-game-frame-page>
+    <section class="game tim-bi-nang-game visual-quiz-frame-game" aria-labelledby="game-title" data-game-id="tim-bi-nang" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,87 +73,93 @@
           <li aria-current="page">Tìm bi nặng</li>
         </ol>
       </nav>
-      <div class="tim-bi-nang-deck">
-        <div class="tim-bi-nang-setup">
-          <div class="game-heading">
-            <h1 id="game-title">Tìm bi nặng</h1>
+      <div class="game-frame">
+        <div class="tim-bi-nang-deck">
+          <div class="tim-bi-nang-setup">
+            <div class="game-heading">
+              <h1 id="game-title">Tìm bi nặng</h1>
+            </div>
+            <div class="game-meta">
+              <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
+              <span data-game-record></span>
+              <span data-game-played hidden>Đã chơi</span>
+            </div>
+            <div role="group" class="hud tim-bi-nang-hud" aria-label="Thông tin ván chơi">
+              <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+              <p class="stat-chip"><span>Đã cân</span><output id="weighings" aria-live="off">0 / 2</output></p>
+              <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+            </div>
           </div>
-          <div class="game-meta">
-            <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
-            <span data-game-record></span>
-            <span data-game-played hidden>Đã chơi</span>
-          </div>
-          <div role="group" class="hud tim-bi-nang-hud" aria-label="Thông tin ván chơi">
-            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-            <p class="stat-chip"><span>Đã cân</span><output id="weighings" aria-live="off">0 / 2</output></p>
-            <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-          </div>
-        </div>
-        <div class="play-area" id="play-area" data-phase="ready">
-          <div class="tim-bi-nang-board" id="board" aria-describedby="game-hint" inert>
-            <div class="tim-bi-nang-scale-area">
-              <div class="tim-bi-nang-scale" id="scale" data-tilt="level" aria-hidden="true">
-                <div class="tim-bi-nang-beam">
-                  <span class="tim-bi-nang-pan" id="left-pan"></span>
-                  <span class="tim-bi-nang-pan" id="right-pan"></span>
+          <div class="play-area" id="play-area" data-phase="ready">
+            <div class="tim-bi-nang-board" id="board" aria-describedby="game-hint" inert>
+              <div class="tim-bi-nang-scale-area">
+                <div class="tim-bi-nang-scale" id="scale" data-tilt="level" aria-hidden="true">
+                  <div class="tim-bi-nang-beam">
+                    <span class="tim-bi-nang-pan" id="left-pan"></span>
+                    <span class="tim-bi-nang-pan" id="right-pan"></span>
+                  </div>
+                </div>
+                <p class="tim-bi-nang-scale-status" id="scale-status">Cân chưa có bi.</p>
+              </div>
+              <div class="tim-bi-nang-selection">
+                <fieldset class="tim-bi-nang-sides" id="sides">
+                  <legend class="sr-only">Chọn đĩa cân</legend>
+                  <label><input type="radio" name="pan" value="left" checked> Đĩa trái</label>
+                  <label><input type="radio" name="pan" value="right"> Đĩa phải</label>
+                </fieldset>
+                <p class="tim-bi-nang-answer-hint" id="answer-hint" hidden>Chọn viên bi nặng rồi bấm Trả lời để chốt.</p>
+                <div class="tim-bi-nang-balls" role="group" aria-label="Chín viên bi">
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 1" aria-pressed="false">1</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 2" aria-pressed="false">2</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 3" aria-pressed="false">3</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 4" aria-pressed="false">4</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 5" aria-pressed="false">5</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 6" aria-pressed="false">6</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 7" aria-pressed="false">7</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 8" aria-pressed="false">8</button>
+                  <button class="tim-bi-nang-ball" type="button" aria-label="Bi 9" aria-pressed="false">9</button>
+                </div>
+                <div class="game-actions">
+                  <button class="button" id="weigh" type="button">Cân</button>
+                  <button class="button button--secondary" id="cancel-answer" type="button" hidden>Quay lại cân</button>
+                  <button class="button button--secondary" id="reset-selection" type="button" aria-label="Đặt lại lựa chọn">Đặt lại</button>
+                  <button class="button" id="answer" type="button" disabled>Trả lời</button>
                 </div>
               </div>
-              <p class="tim-bi-nang-scale-status" id="scale-status">Cân chưa có bi.</p>
+              <p class="tim-bi-nang-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
+              <ol class="tim-bi-nang-history" id="history" aria-label="Kết quả các lần cân" hidden></ol>
             </div>
-            <div class="tim-bi-nang-selection">
-              <fieldset class="tim-bi-nang-sides" id="sides">
-                <legend class="sr-only">Chọn đĩa cân</legend>
-                <label><input type="radio" name="pan" value="left" checked> Đĩa trái</label>
-                <label><input type="radio" name="pan" value="right"> Đĩa phải</label>
-              </fieldset>
-              <p class="tim-bi-nang-answer-hint" id="answer-hint" hidden>Chọn viên bi nặng rồi bấm Trả lời để chốt.</p>
-              <div class="tim-bi-nang-balls" role="group" aria-label="Chín viên bi">
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 1" aria-pressed="false">1</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 2" aria-pressed="false">2</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 3" aria-pressed="false">3</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 4" aria-pressed="false">4</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 5" aria-pressed="false">5</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 6" aria-pressed="false">6</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 7" aria-pressed="false">7</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 8" aria-pressed="false">8</button>
-                <button class="tim-bi-nang-ball" type="button" aria-label="Bi 9" aria-pressed="false">9</button>
-              </div>
-              <div class="game-actions">
-                <button class="button" id="weigh" type="button">Cân</button>
-                <button class="button button--secondary" id="cancel-answer" type="button" hidden>Quay lại cân</button>
-                <button class="button button--secondary" id="reset-selection" type="button" aria-label="Đặt lại lựa chọn">Đặt lại</button>
-                <button class="button" id="answer" type="button" disabled>Trả lời</button>
+            <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
+              <div class="overlay-panel">
+                <p id="game-status">Bạn tìm được viên bi nặng?</p>
+                <p class="overlay-sub" id="game-summary">Đặt cùng số bi vào hai đĩa, cân tối đa hai lần rồi chọn viên nặng.</p>
+                <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
+                <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/noi-ong.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
+                </div>
               </div>
             </div>
-            <p class="tim-bi-nang-status" id="round-status" role="status">Đang chờ bắt đầu.</p>
-            <ol class="tim-bi-nang-history" id="history" aria-label="Kết quả các lần cân" hidden></ol>
           </div>
-          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
-            <div class="overlay-panel">
-              <p id="game-status">Bạn tìm được viên bi nặng?</p>
-              <p class="overlay-sub" id="game-summary">Đặt cùng số bi vào hai đĩa, cân tối đa hai lần rồi chọn viên nặng.</p>
-              <button class="button" id="start" type="button" aria-describedby="game-summary" data-game-cta>Bắt đầu</button>
-              <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
-              <p class="game-end-record" hidden></p>
-              <div class="game-end-links" hidden>
-                <a data-game-next href="/games/noi-ong.html">Trò chơi khác</a>
-                <a href="/games/">Về thư viện</a>
-              </div>
+          <div class="tim-bi-nang-guide">
+            <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+              <a class="game-toolbar-library" href="/games/" aria-label="Về thư viện">Thư viện</a>
+              <button type="button" data-game-restart="restart">Chơi lại</button>
+              <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
             </div>
           </div>
         </div>
-        <div class="tim-bi-nang-guide">
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-            <button type="button" data-game-restart="restart">Chơi lại</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-          </div>
-          <p class="game-hint" id="game-hint">
-            <span class="game-control-line"><strong>Bàn phím / chuột</strong> Chọn đĩa rồi bấm vào bi. Khi chọn bi, dùng phím 1–9 để chọn, Enter để cân, phím cách để trả lời.</span>
-            <span class="game-control-line"><strong>Cảm ứng</strong> Chọn đĩa rồi chạm vào bi để đặt lên cân.</span>
-            <span class="game-hint-detail">Hai đĩa cần cùng số bi. Cân tối đa hai cặp nhóm khác nhau; đổi đĩa không tính lần mới. Bấm Trả lời, chọn bi nặng rồi bấm lần nữa. Tìm đúng được 300 điểm sau một lần cân, 200 điểm sau hai lần.</span>
-          </p>
-        </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Dùng cân đĩa để tìm một viên bi nặng hơn tám viên còn lại.</p>
+        <p class="game-hint" id="game-hint">
+          <span class="game-control-line"><strong>Bàn phím / chuột</strong> Chọn đĩa rồi bấm vào bi. Khi chọn bi, dùng phím 1–9 để chọn, Enter để cân, phím cách để trả lời.</span>
+          <span class="game-control-line"><strong>Cảm ứng</strong> Chọn đĩa rồi chạm vào bi để đặt lên cân.</span>
+          <span class="game-hint-detail">Hai đĩa cần cùng số bi. Cân tối đa hai cặp nhóm khác nhau; đổi đĩa không tính lần mới. Bấm Trả lời, chọn bi nặng rồi bấm lần nữa. Tìm đúng được 300 điểm sau một lần cân, 200 điểm sau hai lần.</span>
+        </p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
