@@ -135,6 +135,11 @@
     radial-gradient(ellipse at 45% 80%, #e8a76c 0 9%, transparent 12%);
 }
 
+/* One seed marks the piece type; the number below gives the count. */
+.o-an-quan-table .o-an-quan-seeds {
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 16%22%3E%3Cpath fill=%22%23edb875%22 d=%22M6 9c2-4 8-7 14-6.5 4 .3 7 2.2 6.5 4.8-.5 3.4-6 6.8-12 6.9C9 14.5 4 12.2 6 9Z%22/%3E%3Cpath fill=%22%23ad6741%22 d=%22M6 9.5c6 1.5 14.5-.3 20.4-4 .4.6.4 1.2.2 1.8-.5 3.4-6 6.8-12 6.9C9 14.5 4 12.1 6 9.5Z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23ffe8ad%22 stroke-linecap=%22round%22 d=%22M8 8.1c2.7-2.3 6.5-3.7 10-3.8%22/%3E%3Cpath fill=%22none%22 stroke=%22%232c1c1a%22 stroke-width=%221.2%22 d=%22M6 9c2-4 8-7 14-6.5 4 .3 7 2.2 6.5 4.8-.5 3.4-6 6.8-12 6.9C9 14.5 4 12.2 6 9Z%22/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
 .o-an-quan-feedback {
   min-height: 2.8em;
   margin: 0;
