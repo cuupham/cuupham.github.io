@@ -45,7 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=5535c0e9b2e4">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/xoay-hinh.css?v=4de016e631be">
+  <link rel="stylesheet" href="/assets/styles/game-page-tiles.css?v=cd23c2dbc19d">
+  <link rel="stylesheet" href="/assets/styles/xoay-hinh.css?v=3270706820df">
   <script type="module" src="/src/pages/xoay-hinh.js?v=32d9a70d360c"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,7 +62,7 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page xoay-hinh-page" data-reveal>
+  <main class="shell game-page xoay-hinh-page game-page-with-tiles" data-reveal>
     <section class="game xoay-hinh-game" aria-labelledby="game-title" data-game-id="xoay-hinh" data-same-category="co-caro dem-nhanh dem-sao dem-tien do-min do-vui doan-chu doan-con-vat doan-hinh doan-mau doan-mon-an doan-nghe doan-quoc-gia doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
@@ -77,13 +78,20 @@
         <span data-game-played hidden>Đã chơi</span>
       </div>
       <div class="play-area xoay-hinh-area xoay-hinh-deck" id="play-area" data-phase="ready">
-        <div class="game-heading">
-          <h1 id="game-title">Xoay hình</h1>
-        </div>
-        <div role="group" class="hud xoay-hinh-hud" aria-label="Thông tin ván chơi">
-          <p class="stat-chip"><span>Lượt xoay</span><output id="moves" aria-live="off">0</output></p>
-          <p class="stat-chip"><span>Thời gian</span><output id="time" aria-live="off">0:00</output></p>
-          <p class="stat-chip"><span>Ít lượt nhất</span><output id="best" aria-live="off">—</output></p>
+        <div class="xoay-hinh-bar">
+          <div class="game-heading">
+            <h1 id="game-title">Xoay hình</h1>
+          </div>
+          <div role="group" class="hud xoay-hinh-hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Lượt xoay</span><output id="moves" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Thời gian</span><output id="time" aria-live="off">0:00</output></p>
+            <p class="stat-chip"><span>Ít lượt nhất</span><output id="best" aria-live="off">—</output></p>
+          </div>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/" aria-label="Về thư viện" title="Về thư viện"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect></svg></a>
+            <button id="shuffle" type="button" aria-label="Xáo lại" title="Xáo lại" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h3l5 5m3 3 4 4m-4 0h5v-5M3 17h3L18 5m-4 0h5v5"></path></svg></button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
         </div>
         <div class="xoay-hinh-board" id="board" role="group" aria-label="Bức tranh chín mảnh" aria-describedby="game-hint">
           <button class="xoay-hinh-tile" type="button" disabled aria-label="Ô hàng 1, cột 1"><canvas width="120" height="120" aria-hidden="true"></canvas></button>
@@ -107,17 +115,15 @@
             </div>
           </div>
         </div>
-        <div class="xoay-hinh-tools">
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Thư viện</a>
-            <button id="shuffle" type="button" hidden>Xáo lại</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-          </div>
-          <p class="game-hint" id="game-hint">Chọn ô để xoay 90° theo chiều kim đồng hồ. Bàn phím: mũi tên, Enter hoặc Space.</p>
-          <p class="sr-only" id="puzzle-status" role="status"></p>
-        </div>
+        <p class="sr-only" id="puzzle-status" role="status"></p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+    <section class="game-page-intro" aria-labelledby="game-intro-title">
+      <h2 id="game-intro-title">Giới thiệu</h2>
+      <p>Ghép lại một bức tranh bị xoay thành chín mảnh. Kỷ lục được tính theo số lượt xoay ít nhất.</p>
+      <h3>Cách chơi</h3>
+      <p class="game-hint" id="game-hint">Chọn ô để xoay 90° theo chiều kim đồng hồ. Bàn phím: mũi tên, Enter hoặc Space.</p>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
       <h2 id="game-related-title">Trò chơi liên quan</h2>
@@ -201,6 +207,18 @@
           <span class="game-card-title">Đoán con vật</span>
           <span class="game-card-desc">Dựa vào ba gợi ý để đoán đúng con vật trong mỗi vòng.</span>
           <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+        </span>
+      </a></li>
+        <li><a class="card game-card" href="/games/xep-mau.html">
+        <span class="game-thumb" aria-hidden="true">
+          <span class="xep-mau-cover">
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </span>
+        <span class="game-card-body">
+          <span class="game-card-title">Xếp màu</span>
+          <span class="game-card-desc">Chuyển bóng giữa các ống để gom màu với ít nước đi nhất.</span>
+          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       </ul>
