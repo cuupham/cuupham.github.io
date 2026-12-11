@@ -131,6 +131,10 @@ html, body { background: var(--reader-bg) !important; }
     margin-inline: auto;
   }
 }
+/* Use the extra space on wide screens without expanding to the full reader frame. */
+@media (min-width: 80rem) {
+  #chapter-body > :is(p, h2) { max-inline-size: 78ch; }
+}
 .reader-content .chapter-eyebrow {
   font-family: var(--font);
   margin: 0 0 var(--space-1);
