@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân ngồi xuống, nghe bà An nhờ cháu đọc câu cuối thêm một lần, ngay tại gian này. Người cần nghe nhất lúc ấy đang trước mặt tờ giấy. Cô không tìm ra đường gửi khác trong khoảng ngồi im, nhưng cũng không lấy lời từ chối làm bằng chứng chẳng còn ai chịu giúp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An giữ tờ nhắn ở phía nền khô, còn Vân nhắc cô đừng bước thêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, bản riêng trở lại tay đầu liên hệ theo cách gia đình đã chọn. Nghi chỉ giữ phần được phép trong tập nghĩa vụ. Ở báo cáo sửa rãnh, cô bỏ ô định đính lời gia đình, thay bằng phạm vi công trình và trách nhiệm còn mở. Tên Lộc vẫn ở trang của anh, không bị dùng làm dòng cuối cho câu chuyện hai viên đá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân tách trang được phép chuyển ra khỏi thư riêng trước mặt Hà Nghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

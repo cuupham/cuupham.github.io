@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô ghi buổi nghỉ ở chỗ dành cho chi phí, để cạnh khoản mua lá lót nếu phải thay. Khi đóng hòm cô nghe có người đi từ cửa trên tới đầu dốc với chiếc giỏ tre rỗng. Một lúc lâu sau, tiếng giỏ chạm tường mới khuất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn ngồi nghỉ với hai tay áo lấm đất khi Khuê quay lại lấy khăn sạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

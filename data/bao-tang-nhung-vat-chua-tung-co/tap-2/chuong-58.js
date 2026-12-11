@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh dừng ở bên đường, gửi đầu mối phần câu hỏi về lịch tiếp nhận dự kiến bằng danh nghĩa cá nhân. Ở dòng cuối, anh nhận sẵn mình chưa từng kiểm đủ bộ thật. Câu hỏi đi trước chuyến xe, để chiếc xe chưa phải trả giá cho điều anh đoán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam chỉ khoảng trắng trên bản in mới để Dư giữ riêng hai nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
