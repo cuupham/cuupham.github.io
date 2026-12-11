@@ -28,3 +28,18 @@ export const CHUONG = {
     "Mảnh giấy đi huyện được đặt cạnh lịch giao khăn. Tối xuống, Đào nấu ít gạo hơn cho ngày cô vắng, còn Thêu thử gói giấy vào hòm rồi lấy ra bớt. Một cửa chưa mở không chấm dứt việc tìm nguồn; cũng không giữ được cả ba người sống chờ bên nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu gọi ông Sản khi ông dừng ngoài ngõ với mảnh giấy trắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

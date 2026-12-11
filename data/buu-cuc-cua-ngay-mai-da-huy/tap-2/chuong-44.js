@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bên kia cổng vườn, chiếc xe chỉ còn áo cũ trên thùng. Ở đây bạt đã nằm đúng nơi được mượn, vẫn còn ướt và thủng. Hai đầu công việc ấy không cân nhau, nhưng từ giờ ít nhất cả hai chủ sẽ biết vật của mình đang chịu điều gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần trải chiếc áo cũ trên phần đáy thùng xe còn ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
