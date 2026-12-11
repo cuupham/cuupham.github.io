@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi khóa bàn, cô đặt bản rõ lên trên bản in hỏng để người sau không dùng nhầm. Hai mã đã được kiểm chéo bằng mắt và nguồn, không bằng một lần Đọc Chồng. Câu hỏi được gửi đi có thể chậm hơn một lời tố trọn thành phố, nhưng nó chỉ đúng hành động cần người chịu trách nhiệm trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước khi khóa bàn, Miên đặt bản rõ lên trên bản in hỏng để người sau không dùng nhầm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
