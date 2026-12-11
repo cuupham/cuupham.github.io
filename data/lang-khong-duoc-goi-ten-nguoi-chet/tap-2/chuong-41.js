@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy Tín mặc thử áo, kéo cánh tay rồi chỉ vào miếng vá chưa cộm. Đào tháo ghim cuối, đặt vào hộp. Chiếc khăn chờ ngoài rá; chiếc áo đã trở lại trên vai con, và chị tắt bớt ngọn đèn trước khi đường chỉ bắt đầu lẫn vào bóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào lật góc khăn để Tín thấy đường chỉ căng ở mặt sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

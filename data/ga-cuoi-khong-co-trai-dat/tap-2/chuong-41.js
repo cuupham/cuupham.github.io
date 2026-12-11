@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, họ mang biên bản về khu chờ. Khoản kiểm đã chi, máy vẫn thuộc ga, chưa có ca cổng. Nhưng hình cuộn dây bị gạch đã được thay bằng một chuỗi việc cụ thể: có mặt sàn biết trước, lịch trình thử đủ và phần nguồn về. Kha treo cả mục trượt cạnh mục đạt; lần đứng yên của chiếc máy đã chỉ cho họ một việc phải hỏi đầu kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc bánh của máy kiểm đứng yên trước miếng giẻ đỏ trong sân kiểm của ga.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
