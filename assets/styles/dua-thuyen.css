@@ -335,6 +335,37 @@
 }
 .dua-thuyen-game .game-meta .game-guide-link { margin: 0; }
 
+.dua-thuyen-guide-dialog[open] {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: .5rem;
+  inline-size: min(30rem, calc(100% - 1rem));
+  max-block-size: calc(100% - 1rem);
+  padding: .625rem;
+  border: 1px solid var(--boat-edge);
+  border-radius: var(--panel-radius);
+  background: var(--boat-paper);
+  color: var(--boat-ink);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.dua-thuyen-guide-dialog::backdrop { background: rgb(0 0 0 / .55); }
+.dua-thuyen-guide-scroll { min-block-size: 0; overflow: auto; overscroll-behavior: contain; }
+.dua-thuyen-guide-scroll > p { margin: 0 0 .5rem; }
+.dua-thuyen-game .dua-thuyen-guide-scroll .game-guide {
+  margin: 0;
+  padding: .375rem;
+  border: 0;
+  box-shadow: none;
+}
+.dua-thuyen-guide-dialog form .button {
+  inline-size: 100%;
+  min-block-size: var(--touch);
+  border-color: var(--boat-edge);
+  background: var(--boat-primary);
+  color: var(--boat-primary-ink);
+}
+
 .game.dua-thuyen-game :is([data-game-opening], [data-game-end]) [data-game-cta],
 .dua-thuyen-game :is([data-lane-pause]:enabled, .game-toolbar > .game-fullscreen[aria-pressed="true"]) {
   border-color: var(--boat-edge);

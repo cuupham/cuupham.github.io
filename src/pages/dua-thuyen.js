@@ -25,6 +25,8 @@ const overlay = document.querySelector('#game-overlay');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const roundStatus = document.querySelector('#round-status');
+const pauseButton = game.querySelector('[data-lane-pause]');
+const guideDialog = game.querySelector('.dua-thuyen-guide-dialog');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
 const toolbarRestartButton = game.querySelector('.game-toolbar > [data-game-restart="restart"]');
@@ -37,6 +39,7 @@ const bestOutput = document.querySelector('#best');
 
 let mode = MODE.classic;
 let phase = 'idle';
+let syncGuideTrigger;
 let frame;
 let best = loadBest();
 let distance = 0;
@@ -355,6 +358,7 @@ function setPhase(next) {
   restartButton.hidden = next !== 'over';
   overlay.hidden = next === 'playing';
   controls.sync(next);
+  syncGuideTrigger?.();
 }
 
 function stopLoop() {
@@ -363,10 +367,10 @@ function stopLoop() {
   previousTime = undefined;
 }
 
-function focusRaceAction(target) {
+function focusRaceAction(target, checkOverlayBounds = false) {
   target.focus({ preventScroll: true });
-  // Only the stacked fallback can put the controls and river on different screens.
-  if (getComputedStyle(overlay).position !== 'static') return;
+  // An explicit resume may follow document scrolling even with an overlaid river.
+  if (!checkOverlayBounds && getComputedStyle(overlay).position !== 'static') return;
   const fullscreen = document.fullscreenElement === game;
   const viewport = window.visualViewport;
   const viewportTop = viewport?.offsetTop ?? 0;
@@ -451,11 +455,11 @@ function pause(automatic = false) {
 }
 
 function resume() {
-  if (phase !== 'paused' || document.hidden) return;
+  if (phase !== 'paused' || document.hidden || guideDialog?.open) return;
   openAudio();
   setPhase('playing');
   roundStatus.textContent = mode.record ? 'Đang xuôi dòng.' : 'Đang luyện lái.';
-  focusRaceAction(canvas);
+  focusRaceAction(canvas, true);
   frame = requestAnimationFrame(tick);
 }
 
@@ -480,6 +484,84 @@ const controls = bindLaneControls({
   togglePause,
 });
 
+function setupGuide() {
+  const link = game.querySelector('.game-guide-link[href="#game-guide"]');
+  const guide = game.querySelector('#game-guide');
+  if (!link || !guide) return;
+
+  const modalSupported = typeof guideDialog?.showModal === 'function';
+  const scroll = guideDialog?.querySelector('.dua-thuyen-guide-scroll');
+  const close = guideDialog?.querySelector('button');
+  const placeholder = document.createElement('div');
+  placeholder.hidden = true;
+  placeholder.setAttribute('aria-hidden', 'true');
+  guide.before(placeholder);
+
+  syncGuideTrigger = () => {
+    if (modalSupported && (phase === 'playing' || phase === 'paused')) {
+      link.setAttribute('aria-haspopup', 'dialog');
+    } else {
+      link.removeAttribute('aria-haspopup');
+    }
+  };
+  syncGuideTrigger();
+
+  function containBackdrop(event) {
+    if (event.target !== guideDialog || event.ctrlKey || event.metaKey || event.touches?.length > 1) return;
+    const { clientX, clientY } = event.touches?.[0] ?? event;
+    const { left, top, right, bottom } = guideDialog.getBoundingClientRect();
+    if (clientX < left || clientX > right || clientY < top || clientY > bottom) event.preventDefault();
+  }
+
+  function restoreGuide() {
+    if (guideDialog?.open) return;
+    document.removeEventListener('wheel', containBackdrop, true);
+    placeholder.after(guide);
+    placeholder.hidden = true;
+  }
+
+  guideDialog?.addEventListener('close', () => {
+    if (guideDialog.open) return;
+    restoreGuide();
+    if (phase === 'paused' && document.activeElement === pauseButton) {
+      focusRaceAction(pauseButton, true);
+    }
+  });
+  guideDialog?.addEventListener('touchmove', containBackdrop, { passive: false });
+  guideDialog?.addEventListener('keydown', event => {
+    if (event.key.toLowerCase() === 'p') event.stopPropagation();
+  });
+  link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+    if (phase !== 'playing' && phase !== 'paused') return;
+    pause();
+    // Browsers without dialog still get the original instructions, now safely paused.
+    if (!modalSupported) return;
+
+    if (guideDialog.contains(guide)) restoreGuide();
+    const style = getComputedStyle(guide);
+    placeholder.style.blockSize = guide.getBoundingClientRect().height + 'px';
+    placeholder.style.marginBlock = style.marginBlock;
+    placeholder.hidden = false;
+    scroll.append(guide);
+    // Return to the available next action after reading, without resuming by itself.
+    pauseButton.focus({ preventScroll: true });
+    try {
+      guideDialog.showModal();
+    } catch {
+      restoreGuide();
+      link.focus({ preventScroll: true });
+      return;
+    }
+    event.preventDefault();
+    document.addEventListener('wheel', containBackdrop, { capture: true, passive: false });
+    if (scroll.scrollHeight > scroll.clientHeight + 1) guide.focus({ preventScroll: true });
+    else close.focus({ preventScroll: true });
+    scroll.scrollTop = 0;
+  });
+}
+
+document.addEventListener('DOMContentLoaded', setupGuide, { once: true });
 startButton.addEventListener('click', start);
 restartButton.addEventListener('click', start);
 modeSelect.addEventListener('change', updateModeNote);
