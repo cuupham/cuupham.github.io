@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cha gọi hỏi cô còn ngồi đó không. Cô đáp có, nói đúng chỗ mình ở. Ông bảo nghe rồi, không gọi cô về. Cô thả lưng vào ghế, nhận một lượt nghỉ có người biết, còn bên bàn những việc chưa có người làm vẫn được hỏi bằng tên việc, không mặc nhiên gọi tên cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi xuống ở ghế phía trong để gót chân được nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đóng ngăn, ra sảnh nhận lượt đang chờ. Câu hỏi ấy giờ có hai nơi phải trả tin và một ca sau đủ giấy để tiếp tục. Đến tối, cô vẫn sẽ về ăn canh với người em chưa chọn nộp tờ hỏi của mình; việc giữ đường đi cho cậu bắt đầu bằng để quyết định ấy còn nằm trong tay cậu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đưa mẫu trống cho Túc; cậu xếp lại rồi chừa một khoảng trên giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

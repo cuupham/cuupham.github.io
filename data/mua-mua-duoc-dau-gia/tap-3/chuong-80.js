@@ -29,3 +29,18 @@ export const CHUONG = {
     "Duyên hỏi đã xong để ăn chưa. Nghi kiểm giờ bàn giao của mình rồi gật. Trên bảng còn khoản nước phải trả và vùng chưa biết; dưới bàn, hai chiếc ghế được kéo ra cho một bữa ăn đúng giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đóng sổ riêng rồi để tập nguồn chung ở bàn nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

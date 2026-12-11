@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước lúc ra khỏi bến kiểm, Tín treo lịch xin xét cấu hình với đầu nhận, chưa có ngày rời ga. Sinh hoạt cùng chỗ đỗ đã được trả riêng, bằng phần quỹ được duyệt và công tự nguyện ga nhận trước hạn hôm qua, tới hết ngày ba mươi sáu; tối nay nhóm phải bàn kỳ tiếp. Kha khóa toa, mang chìa về đúng nơi đã nhận giữ. Chín toa ở lại bên tám trăm người, còn con đường qua cổng phải được xin bằng một hồ sơ mới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha khép ngăn sau khi chọn để chỗ đó cho đồ dùng chung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

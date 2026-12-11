@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bát nằm trong thùng, khoảng bàn riêng được trả lại sau khi người phụ trách đối chỗ. Dư nhặt miếng chèn thừa mang ra ngoài. Thứ bỏ đi hôm nay không là phí vô ích; chính khoảng rỗng được sửa trước lúc đặt đã cho họ đóng một món mà không phải thử lòng can đảm bằng gốm thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh và người phụ trách đối tình trạng bên ngoài thùng trước khi để chờ lượt lấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

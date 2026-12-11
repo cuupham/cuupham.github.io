@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trời chưa tối khi Thêu ra cửa. Cô mang về một câu hỏi có giới hạn, không mang lời giải. Sau lưng, Bến tự kéo áo vào lòng; trước mặt cô là bữa đã góp phần và mặt bàn phải giữ trống. Nỗi thương vẫn nặng, nhưng chiều nay nó không buộc trí nhớ dì phải trả thêm một điều chưa có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt chiếc áo thấp xuống chỗ dì Bến có thể tự với.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
