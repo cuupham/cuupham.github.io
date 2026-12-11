@@ -9,7 +9,7 @@
 }
 .game-page-with-tiles .game-page-intro {
   width: min(100%, var(--game-page-core));
-  margin-block: var(--space-3) 0;
+  margin-block: clamp(2rem, 4vw, 3.5rem) 0;
 }
 .game-page-intro :is(h2, h3) { margin: 0 0 .25rem; }
 .game-page-intro h2 { font-size: 1.25rem; }
@@ -62,10 +62,12 @@
 .game-page-with-tiles .game-related :is(.game-card-desc, .game-card-meta) { display: none; }
 
 @media (min-width: 70rem) and (min-height: 44rem) {
+  .game-page-with-tiles { --game-page-core: 44rem; }
   .game-page-with-tiles .game-related {
+    --game-page-rail-space: clamp(2.5rem, 4vw, 3.75rem);
     position: absolute;
     inset: 4rem auto auto 50%;
-    width: min(100%, calc(var(--game-page-core) + 2 * (var(--game-page-tile-max) + 1.25rem)));
+    width: min(100%, calc(var(--game-page-core) + 2 * (var(--game-page-tile-max) + var(--game-page-rail-space))));
     transform: translateX(-50%);
     margin: 0;
     pointer-events: none;
