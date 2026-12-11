@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kha đặt bình nước dưới chiếc ghế ấy sau khi cô đi. Yêu cầu sơ đồ đã nhận dấu giờ; câu trả lời còn chờ, bến chỉ được trả tới hết ngày mai. Anh ngồi cạnh chỗ trống, nghe tiếng một mũi chỉ sột soạt trong túi vá áo. Tối nay con cần một chiếc ghế có thật, và anh có thể giữ đúng thứ ấy cho cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự khâu gót giày; Kha chỉ lớp vải còn chắc rồi rút tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

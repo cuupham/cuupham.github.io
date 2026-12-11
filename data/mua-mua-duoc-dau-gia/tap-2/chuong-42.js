@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô bật cười. Trước lúc ra cổng, cô quay lại lấy chiếc hộp đã khô; lần này không để cha phải mang theo chuyến giao hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau bữa cơm, Hà Lâm và Hà Nghi ngồi lựa hạt trên một chiếc nia nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

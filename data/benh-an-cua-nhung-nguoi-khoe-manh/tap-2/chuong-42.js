@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hảo viết đường dẫn mới ở đầu tập của ngày hôm ấy. Bên cạnh tập có xác nhận quãng sổ thiếu, bà để một khoảng ngăn: hai số không dẫn tới cùng một câu hỏi. Tâm xuống cầu thang với số tờ được phép dẫn, mường tượng chiếc xe phải lùi dưới dốc thật chậm để đổ được hàng. Sau chuyến xe ấy, ai dựng cái bệ và nó nằm ở đâu vẫn phải tìm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chở vật liệu đưa tờ phiếu cũ ra sát cửa sổ để nhìn dấu tháng ở gần nếp gấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
