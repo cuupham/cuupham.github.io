@@ -117,7 +117,18 @@
   .balloon-hud .stat-chip { padding-block: .375rem; }
   .balloon-hud .stat-chip > span { font-size: .6875rem; }
   .balloon-hud .stat-chip output { font-size: 1rem; }
-  .balloon-side .game-toolbar { gap: .25rem; }
+  .balloon-side { display: flex; flex-direction: column; }
+  .balloon-side .game-toolbar {
+    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+    gap: .25rem;
+  }
+  .balloon-side .game-toolbar-library { grid-column: 1 / -1; }
+  .balloon-side .game-toolbar > :is(a, button) {
+    padding-inline: .125rem;
+    font-size: .8125rem;
+  }
+  .balloon-side .game-guide { order: 1; }
+  .balloon-side .ban-bong-bay-status { min-block-size: 4.05em; }
   .balloon-side :is(.game-hint, .ban-bong-bay-status) { font-size: .8125rem; }
   .balloon-deck .game-overlay .overlay-sub { font-size: .875rem; }
 }
