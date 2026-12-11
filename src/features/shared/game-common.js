@@ -1,5 +1,5 @@
 import { restoreLibraryReturn } from '../catalog/return-link.js';
-import { GAMES } from '../../../data/games.js';
+import { GAMES, LISTED_GAMES } from '../../../data/games.js?v=b3c2d9ed08e4';
 import { gameCategoryUrl } from '../catalog/category-url.js';
 
 // Hằng dùng chung giữa các game — mỗi giá trị chỉ định nghĩa ở đây.
@@ -213,14 +213,18 @@ function initGamePage(game) {
     else location.reload();
   });
 
-  const categoryGames = metadata ? GAMES.filter(entry => entry.category === metadata.category) : [];
+  const categoryGames = metadata ? LISTED_GAMES.filter(entry => entry.category === metadata.category) : [];
   const upcoming = categoryGames.length > 1
     ? categoryGames[(categoryGames.indexOf(metadata) + 1) % categoryGames.length]?.href
     : null;
-  const legacy = (sameCategory || nearbyGames || '').split(' ').find(slug => slug && slug !== gameId);
+  const legacy = (sameCategory || nearbyGames || '').split(' ')
+    .find(slug => slug !== gameId && LISTED_GAMES.some(entry => entry.id === slug));
   // Assign a real URL up front for keyboard, context-menu and new-tab use.
   // Do not sample Math.random() here: it can change the actual game's opening.
   if (upcoming || legacy) next.href = upcoming ?? `/games/${legacy}.html`;
+  else if (GAMES.some(entry => entry.listed === false && entry.href === next.getAttribute('href'))) {
+    next.href = '/games/';
+  }
 
   // Keep touch controls outside the board reachable in fullscreen.
   const fullscreen = toolbar.querySelector('.game-fullscreen');

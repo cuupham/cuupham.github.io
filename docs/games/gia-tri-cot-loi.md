@@ -13,6 +13,12 @@
 
 **Đố vui**: học từ lời giải, nhưng vẫn phải cân nhắc chốt câu trả lời, dùng quyền trợ giúp có giới hạn hay dừng để giữ điểm. Tham khảo nhịp 15 câu và các mốc trong [mô tả Ai là triệu phú của VTV](https://vtv.vn/truyen-hinh/ai-la-trieu-phu-tuyen-nguoi-choi-tai-ha-noi-20200814143431251.htm). Tobirift dùng câu hỏi, hình, âm và thang điểm riêng; không có giải tiền thật.
 
+## Mốc tham chiếu Y8
+
+- [Slope](https://vi.y8.com/games/slope): chỉ hai hướng điều khiển, nhưng tốc độ, đường và chướng ngại buộc người chơi thích nghi. Game phản xạ không bắt buộc chia ải nếu ván mới đã có biến số và mục tiêu phá kỷ lục.
+- [Fireboy and Watergirl: Forest Temple](https://vi.y8.com/games/fireboy_and_watergirl_forest_temple): mỗi phòng thêm một bài toán về phối hợp, công tắc và đường đi. Tiến triển bằng cơ chế, không chỉ đổi nền hoặc tăng điểm.
+- Giữ game ngắn nếu có thử thách, lựa chọn và lý do chơi lại; hình dễ thương không phải tiêu chí loại. Game chỉ lặp nhận diện đáp án dễ đoán, như Đoán nghề, không còn được giới thiệu trong thư viện. Giữ đường dẫn cũ và kỷ lục; không sao chép mã, nhân vật hay tài nguyên của game tham chiếu.
+
 ## Một vòng làm và kiểm chứng
 
 1. Chơi thử cả màn mở và vài lượt thật ở desktop/điện thoại; ghi rõ lỗi hoặc lựa chọn hiện còn nông.
