@@ -17,6 +17,8 @@ for (const [path, id] of controls) {
     await page.goto(path);
     const control = page.locator(`select.site-select#${id}`);
     await expect(control).toBeVisible();
+    // Measure the native target after any page reveal translation has ended.
+    await expect(page.locator('main')).toHaveCSS('transform', 'none');
     const { x, width, height } = await control.boundingBox();
     expect(x).toBeGreaterThanOrEqual(-1);
     expect(x + width).toBeLessThanOrEqual(391);

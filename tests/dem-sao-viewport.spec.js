@@ -18,6 +18,10 @@ async function openGame(page, seed = 0) {
   await page.goto(path);
   await page.evaluate(() => document.fonts.ready.then(() => undefined));
   await expect(page.locator('#game-overlay')).toHaveAttribute('data-game-opening', '');
+  // Compare game phases, not movement from the initial page reveal.
+  const main = page.locator('main');
+  await expect(main).toHaveClass(/is-visible/);
+  await expect(main).toHaveCSS('transform', 'none');
   return errors;
 }
 
