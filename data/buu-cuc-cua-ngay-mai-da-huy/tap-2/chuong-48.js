@@ -22,3 +22,18 @@ export const CHUONG = {
     "Người vợ nuôi gà đặt tay lên vai chồng một thoáng rồi rút về cửa lồng. Ông đã nhìn vật mình cho mượn và trở lại như lời báo. Vân bước ra cổng với hai chân vẫn chưa khô hẳn, mang theo tin mới về một khoảng dốc, không mang sự chắc chắn của lượt người vừa đi qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần và người chủ bạt dừng ở mép hiên, gạt bùn khỏi đế giày trước khi bước vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
