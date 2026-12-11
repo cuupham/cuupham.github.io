@@ -186,53 +186,143 @@
   color: var(--muted);
 }
 
+.dao-vang-game:has(#play-area[data-phase="shop"]) { --gold-mine-width: min(100%, 51rem); }
+
 .gold-shop {
-  padding: clamp(.75rem, 3vw, 1.25rem);
-  background: var(--gold-panel);
-  color: var(--gold-panel-ink);
+  --stall-wall: #3a2a20;
+  --stall-beam: #493225;
+  --stall-ink: #fff3d7;
+  --stall-wood: #6d4930;
+  --stall-tray: #e7c89c;
+  --stall-tray-ink: #32261e;
+  --stall-line: #a67750;
+  --stall-muted: #f0d8b9;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, auto) auto;
+  gap: .5rem;
+  padding: clamp(.625rem, 2.5vw, 1.25rem);
+  color: var(--stall-ink);
+  background:
+    repeating-linear-gradient(90deg, var(--stall-wall) 0 4.625rem, var(--stall-beam) 4.625rem 4.75rem);
+}
+[data-theme="light"] .gold-shop {
+  --stall-wall: #6b4831;
+  --stall-beam: #785238;
+  --stall-tray: #f8e2b8;
+  --stall-wood: #513526;
 }
 .gold-shop-heading {
+  grid-row: 1;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: baseline;
-  gap: .375rem;
+  align-items: center;
+  gap: .375rem .75rem;
 }
-.gold-shop-heading h2 { margin: 0; color: var(--gold-accent); font-size: clamp(1.125rem, 4vw, 1.65rem); }
-.gold-shop-heading p { margin: 0; font-size: .875rem; }
-.gold-shop-help { margin: .375rem 0 .625rem; font-size: .875rem; }
-.gold-shop-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: .5rem;
-  padding: 0;
+.gold-shop-heading h2 {
   margin: 0;
+  color: #ffe39a;
+  font-size: clamp(1rem, 2.8vw, 1.5rem);
+  font-weight: 700;
+  text-wrap: balance;
+}
+.gold-shop-heading p {
+  margin: 0;
+  padding: .25rem .5rem;
+  inline-size: min(100%, 10rem);
+  text-align: center;
+  line-height: 1.25;
+  border: 1px solid #cea168;
+  border-radius: .375rem;
+  background: var(--stall-wood);
+  color: var(--stall-ink);
+  font-size: .8125rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.gold-shop-heading p strong { font-weight: 700; white-space: nowrap; }
+.gold-shop-help {
+  grid-row: 2;
+  margin: 0;
+  color: var(--stall-muted);
+  font-size: .8125rem;
+}
+.gold-shop:has(#shop-reserve:not([hidden])) .gold-shop-help:not(#shop-reserve) { display: none; }
+.gold-shop-list {
+  grid-row: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  grid-auto-rows: 1fr;
+  gap: .375rem;
+  margin: 0;
+  padding: .125rem .125rem .25rem;
   list-style: none;
 }
 .gold-shop-card {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template: "art copy" 1fr "actions actions" auto / 2.5rem minmax(0, 1fr);
+  gap: .375rem;
+  padding: .375rem;
+  border: 1px solid var(--stall-line);
+  border-block-end: 3px solid var(--stall-wood);
+  border-radius: .5rem;
+  background: var(--stall-tray);
+  color: var(--stall-tray-ink);
+  scroll-margin: .25rem;
+}
+.gold-shop-icon {
+  grid-area: art;
+  inline-size: 100%;
+  aspect-ratio: 1;
+  padding: .1875rem;
+  border-radius: .375rem;
+  background: var(--stall-wood);
+}
+.gold-shop-copy { grid-area: copy; min-inline-size: 0; overflow-wrap: anywhere; }
+.gold-shop-card h3 { font-size: .875rem; font-weight: 700; line-height: 1.25; margin: 0; }
+.gold-shop-card p { font-size: .75rem; line-height: 1.3; margin: .125rem 0 0; }
+.gold-shop-card-actions {
+  grid-area: actions;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(4.5rem, 1fr);
   align-items: center;
-  gap: .5rem;
-  background: rgb(255 250 235 / .09);
-  border-radius: .625rem;
-  padding: .45rem .55rem;
+  gap: .25rem;
 }
-.gold-shop-card h3 { font-size: .95rem; margin: 0; }
-.gold-shop-card p { font-size: .78rem; line-height: 1.35; margin: .2rem 0 0; }
+.gold-shop-price { text-align: center; font-size: .875rem; font-weight: 650; font-variant-numeric: tabular-nums; }
 .gold-shop-card .button {
-  min-width: 4.75rem;
+  inline-size: 100%;
+  min-width: 0;
+  min-height: var(--touch);
+  padding: .125rem .25rem;
   font-size: .75rem;
-  background: #ffc563;
-  color: #281708;
+  line-height: 1.2;
+  white-space: normal;
+  background: #254a40;
+  color: #fff4de;
+  -webkit-tap-highlight-color: transparent;
 }
-.gold-shop-card .button:disabled { background: #334240; color: var(--gold-panel-ink); cursor: default; }
+.gold-shop-card .button:active:not(:disabled) { background: #163c34; }
+.gold-shop-card .button:disabled { background: #57463d; color: #fff4de; cursor: default; }
+.gold-shop-card[data-offer-state="sold"] .button:disabled { background: #4b5743; }
+.gold-shop-card:focus, .gold-shop-card .button:focus-visible { outline: 2px solid #432e22; outline-offset: -3px; }
+.gold-shop-card .button:focus-visible { outline-color: #fff2b7; }
 .gold-shop-message {
-  margin: .5rem 0;
-  min-height: 1.25rem;
-  font-size: .875rem;
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
-.gold-shop #next-level { min-width: 11rem; }
+.gold-shop #next-level {
+  grid-row: 4;
+  justify-self: end;
+  min-width: min(100%, 11rem);
+  min-height: var(--touch);
+  background: #ffd477;
+  color: #322416;
+}
+.gold-shop #next-level:active { background: #f4be69; }
+.gold-shop #next-level:focus-visible { outline: 2px solid #fff3d7; outline-offset: 2px; }
 
 /* Show play controls only while a round is running or paused. */
 .gold-mine-area:is([data-phase="ready"], [data-phase="shop"], [data-phase="over"]) ~ .gold-actions { display: none; }
@@ -340,38 +430,31 @@
 
 @media (max-width: 29rem), (orientation: landscape) and (max-height: 31rem) {
   .gold-shop:not([hidden]) {
-    display: grid;
-    grid-template-rows: auto auto auto minmax(3rem, 1fr) auto auto;
-    gap: .375rem;
-    block-size: var(--gold-compact-shop-height);
+    grid-template-rows: auto auto minmax(5rem, 1fr) auto;
+    gap: .3rem;
+    block-size: max(13rem, calc(100svh - 8rem));
     padding: .5rem;
   }
-  .gold-shop-heading { grid-row: 1; }
-  .gold-shop-help:not(#shop-reserve) { grid-row: 2; }
-  .gold-shop #shop-reserve { grid-row: 3; }
   .gold-shop-list {
-    grid-row: 4;
     overflow-y: auto;
     overscroll-behavior-block: contain;
     scrollbar-gutter: stable;
   }
-  .gold-shop-message { grid-row: 5; margin: 0; min-height: 0; }
-  .gold-shop #next-level {
-    grid-row: 6;
-    min-width: 0;
-    inline-size: 100%;
-    min-height: var(--touch);
+  .gold-shop .gold-shop-help { font-size: .75rem; line-height: 1.25; }
+  .gold-shop #next-level { inline-size: 100%; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 23rem) {
+  .gold-shop:not([hidden]) {
+    grid-template: "heading shelf" auto "help shelf" 1fr "advance shelf" auto /
+      minmax(0, 9.25rem) minmax(0, 1fr);
+    block-size: max(12rem, calc(100svh - 7.75rem));
   }
-  .gold-shop .gold-shop-help { margin: 0; font-size: .75rem; line-height: 1.35; }
-  .gold-shop-heading h2 { font-size: 1.0625rem; }
-}
-
-@media (max-width: 29rem) {
-  .gold-shop { --gold-compact-shop-height: clamp(18rem, calc(100svh - 19rem), 26rem); }
-}
-
-@media (orientation: landscape) and (max-height: 31rem) {
-  .gold-shop { --gold-compact-shop-height: max(12rem, calc(100svh - 8.25rem)); }
+  .gold-shop-heading { grid-area: heading; }
+  .gold-shop-heading p strong { display: block; }
+  .gold-shop-help { grid-area: help; }
+  .gold-shop-list { grid-area: shelf; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gold-shop #next-level { grid-area: advance; }
 }
 
 .gold-actions [data-reeling] { opacity: .7; cursor: default; }
