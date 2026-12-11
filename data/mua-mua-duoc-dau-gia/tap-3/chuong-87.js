@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi gỡ ô dự kiến đo còn nằm trong sổ riêng của mình. Không có lượt mới để điền; không có ai bị bỏ quên ở sườn. Trên giá nhận, tập nguồn vẫn mở được, kể cả khi người từng tổ chức cuộc đo đã khép lịch của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ nguồn cất lịch đã tháo vào hồ sơ khi Tuân và Hà Nghi rời đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

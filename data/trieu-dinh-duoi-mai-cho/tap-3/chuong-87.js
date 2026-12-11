@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cậu chèn nó vào chân ghế. Ghế hết kênh, Nhạn đặt túi cân lên để cất. Hai chị em ngồi lại đọc mẩu hẹn cũ, khoanh đúng dòng khiến người đỡ biết hôm nay mình có thể về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê chèn sỏi dưới chân ghế, Nhạn đặt túi cân lên ghế đã vững.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

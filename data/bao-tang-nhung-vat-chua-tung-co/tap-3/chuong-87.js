@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi Tấn đứng trở lại cạnh bàn, ông nói mình nhận lượt chuyển theo bố trí hiện tại, với quyền dừng trước khi nhấc nếu điều kiện thay. Dư mở trang mới, ghi câu ấy rồi gấp bìa để giữ lối. Vệt dưới hũ vẫn chưa có tên khác, nhưng những chỗ đỡ vừa chuẩn bị đã thôi bắt nó trả giá cho một kết luận mà họ chưa có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt vật liệu mới trên bàn ngoài; Tấn gạt mẫu kê đầu sang một bên vì thiếu chỗ rút tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
