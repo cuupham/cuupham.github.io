@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm ấy mưa chưa tới. Thêu trải mảnh vải Tín cho xuống cạnh chỗ ngủ, đặt bút lên; tiền dành chờ lời về chiếc bát nằm riêng trong túi. Cô tắt đèn sau khi kiểm lối đi không vướng rá, để người thức dậy trước có thể bước qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vũ Thêu dùng hai miếng gỗ gạt mảnh bát nhỏ vào rá, giữ lối sân trống cho người qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Khi anh lên xe, cô quay vào gửi yêu cầu nhật ký hẹp hơn, bỏ câu hứa báo nguyên nhân trong tuần. Hạnh sẽ nhận một câu trả lời chưa đủ, nhưng ít nhất phần đủ của nó không được dựng bằng sự nóng ruột của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự gọi người đón dưới mái hiên; Miên đứng đợi cùng anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
