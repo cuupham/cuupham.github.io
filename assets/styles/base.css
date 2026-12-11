@@ -479,6 +479,23 @@ h1 { margin: 0; font-weight: var(--weight-title); line-height: 1.07; letter-spac
   .site-header .wordmark { font-size: 1rem; gap: .375rem; }
   .site-header .site-nav { gap: 0; }
   .site-header .site-nav a { padding-inline: .375rem; font-size: .8125rem; }
+
+  /* The two game shortcuts can share the space left by the wordmark at
+     larger text sizes, without reducing their minimum touch target. */
+  .site-header:has(> .game-header-search):has(+ main.game-page):not(:has(
+    + main[data-game-id="an-kiem-tran-phong"], + main [data-game-id="an-kiem-tran-phong"]
+  )) > :is(.game-header-search, .theme-toggle) {
+    flex: 1 1 0;
+    min-inline-size: 44px;
+    max-inline-size: var(--touch);
+    min-block-size: 44px;
+    block-size: auto;
+    aspect-ratio: 1;
+  }
+  /* Match Search's border box so both shortcuts receive equal flex space. */
+  .site-header:has(> .game-header-search):has(+ main.game-page):not(:has(
+    + main[data-game-id="an-kiem-tran-phong"], + main [data-game-id="an-kiem-tran-phong"]
+  )) > .theme-toggle { border: 1px solid transparent; }
 }
 @media (max-width: 23rem) {
   .site-header:not(:has(+ :is(.game-page, .games-page))) .wordmark {
