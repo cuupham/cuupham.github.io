@@ -62,12 +62,12 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page mine-page" data-reveal>
-    <section class="game do-min" data-difficulty="de" aria-labelledby="game-title" tabindex="-1" data-game-id="do-min" data-same-category="co-caro dem-nhanh dem-sao do-vui doan-chu doan-hinh doan-mau doan-nghe doan-so me-cung noi-chu noi-sao o-an-quan sudoku thap-ha-noi tim-bi-nang tim-chu tim-diem-khac tim-kho-bau tim-so-khac tinh-nhanh tron-tim xep-bong xep-chu xoay-hinh">
+    <section class="game do-min" data-difficulty="de" aria-labelledby="game-title" tabindex="-1" data-game-id="do-min">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li><a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a></li>
+          <li><a class="game-category-link" href="/games/?cat=arcade_classic#game-library-title">Arcade &amp; Cổ Điển</a></li>
           <li aria-current="page">Dò mìn</li>
         </ol>
       </nav>
@@ -78,7 +78,7 @@
               <h1 id="game-title">Dò mìn</h1>
             </div>
             <div class="game-meta">
-              <a class="game-category-link" href="/games/?cat=Tr%C3%AD+tu%E1%BB%87#game-library-title">Trí tuệ</a>
+              <a class="game-category-link" href="/games/?cat=arcade_classic#game-library-title">Arcade &amp; Cổ Điển</a>
               <span data-game-record></span>
               <span data-game-played hidden>Đã chơi</span>
             </div>
@@ -119,7 +119,7 @@
                 <button class="button" id="start" type="button" aria-describedby="game-status" disabled data-game-cta>Bắt đầu</button>
                 <p class="game-end-record" hidden></p>
                 <div class="game-end-links" hidden>
-                  <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                  <a data-game-next href="/games/snake.html">Trò chơi khác</a>
                   <a href="/games/">Về thư viện</a>
                 </div>
               </div>
@@ -154,7 +154,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đố vui</span>
           <span class="game-card-desc">Vượt 15 câu đố tiếng Việt từ dễ đến khó. Cân nhắc quyền trợ giúp, mốc an toàn và lúc dừng để giữ điểm.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/doan-chu.html">
@@ -167,7 +167,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán chữ</span>
           <span class="game-card-desc">Đoán từ tiếng Việt gồm 5 chữ cái trong 6 lượt dựa vào màu gợi ý.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/co-caro.html">
@@ -177,7 +177,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Cờ caro</span>
           <span class="game-card-desc">Đấu với máy trên bàn 15×15 và xếp năm quân liên tiếp để thắng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/doan-hinh.html">
@@ -189,7 +189,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán hình</span>
           <span class="game-card-desc">Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/doan-mau.html">
@@ -201,7 +201,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán màu</span>
           <span class="game-card-desc">Chọn màu mực của từ đang hiện trong mười vòng đếm ngược.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/dem-sao.html">
@@ -213,7 +213,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đếm sao</span>
           <span class="game-card-desc">Đếm số sao trước khi bầu trời tối đi và thử trí nhớ qua 10 vòng.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/doan-so.html">
@@ -225,7 +225,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Đoán số</span>
           <span class="game-card-desc">Tìm số bí mật từ 1 đến 100 trong 7 lượt dựa vào gợi ý cao hơn hoặc thấp hơn.</span>
-          <span class="game-card-meta"><span>Trí tuệ</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       </ul>

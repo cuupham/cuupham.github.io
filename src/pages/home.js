@@ -1,7 +1,7 @@
-import { STORY_OVERVIEW } from '../../data/story-overview.js';
+import { STORY_OVERVIEW } from '../../data/story-overview.js?v=b973d27f556b';
 import { ARTICLE_META } from '../../data/article-meta.js';
-import { LISTED_GAMES } from '../../data/games.js?v=18eca6b5a00b';
-import { gameRecord } from '../features/catalog/game-card.js';
+import { LISTED_GAMES } from '../../data/games.js?v=a2f668c12dac';
+import { gameRecord } from '../features/catalog/game-card.js?v=cca5af41efef';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js';

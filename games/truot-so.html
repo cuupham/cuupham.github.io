@@ -60,12 +60,12 @@
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
   <main class="shell game-page truot-so-page">
-    <section class="game truot-so" aria-labelledby="game-title" tabindex="-1" data-game-id="truot-so" data-same-category="noi-ba noi-ong tetris xep-domino xep-mau">
+    <section class="game truot-so" aria-labelledby="game-title" tabindex="-1" data-game-id="truot-so">
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
           <li><a href="/games/">Trò chơi</a></li>
-          <li><a href="/games/?cat=X%E1%BA%BFp+h%C3%ACnh#game-library-title">Xếp hình</a></li>
+          <li><a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a></li>
           <li aria-current="page">Trượt số</li>
         </ol>
       </nav>
@@ -74,7 +74,7 @@
           <div class="truot-so-identity">
             <div class="game-heading"><h1 id="game-title">Trượt số</h1></div>
             <div class="game-meta">
-              <a class="game-category-link" href="/games/?cat=X%E1%BA%BFp+h%C3%ACnh#game-library-title">Xếp hình</a>
+              <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
               <span data-game-record></span>
               <span data-game-played hidden>Đã chơi</span>
               <a class="truot-so-guide-fallback" href="#game-hint">Cách chơi</a>
@@ -95,7 +95,7 @@
               <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta disabled>Bắt đầu</button>
               <p class="game-end-record" hidden></p>
               <div class="game-end-links" hidden>
-                <a data-game-next href="/games/noi-ba.html">Trò chơi khác</a>
+                <a data-game-next href="/games/me-cung.html">Trò chơi khác</a>
                 <a href="/games/">Về thư viện</a>
               </div>
             </div>
@@ -133,7 +133,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nối ba</span>
           <span class="game-card-desc">Đổi chỗ các ô kề nhau để nối ba ô cùng màu trở lên và ghi điểm trong 90 giây.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/noi-ong.html">
@@ -145,7 +145,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Nối ống</span>
           <span class="game-card-desc">Xoay các đoạn ống để dẫn nước từ nguồn đến đích trong 60 giây.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/tetris.html">
@@ -156,7 +156,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Tetris</span>
           <span class="game-card-desc">Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Arcade &amp; Cổ Điển</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/xep-domino.html">
@@ -168,7 +168,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xếp domino</span>
           <span class="game-card-desc">Nối các đầu domino có cùng số chấm và đánh hết quân trước máy.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/xep-mau.html">
@@ -180,7 +180,7 @@
         <span class="game-card-body">
           <span class="game-card-title">Xếp màu</span>
           <span class="game-card-desc">Chuyển bóng giữa các ống để gom màu với ít nước đi nhất.</span>
-          <span class="game-card-meta"><span>Xếp hình</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
         <li><a class="card game-card" href="/games/2048.html">
@@ -191,7 +191,7 @@
         <span class="game-card-body">
           <span class="game-card-title">2048</span>
           <span class="game-card-desc">Trượt các ô số để ghép hai số giống nhau thành số lớn hơn, chạm mốc 2048 để thắng.</span>
-          <span class="game-card-meta"><span>Xếp số</span><span class="game-card-play">Chơi</span></span>
+          <span class="game-card-meta"><span>Cân Não</span><span class="game-card-play">Chơi</span></span>
         </span>
       </a></li>
       </ul>

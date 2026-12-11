@@ -1,14 +1,26 @@
-import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js?v=c92933dc4ca1';
-import { gameThumb } from '../features/catalog/game-card.js?v=8162ebca0c6c';
-import { mountLibrary } from '../features/catalog/library-controls.js?v=990f2098d393';
+import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js?v=8f7e9e35c519';
+import { gameThumb } from '../features/catalog/game-card.js?v=cca5af41efef';
+import { mountLibrary } from '../features/catalog/library-controls.js?v=1471eb756667';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 
 initThemeToggle();
 
 const find = selector => document.querySelector(selector);
+const empty = find('#game-empty');
+const emptyTitle = empty.querySelector('h2');
+const emptyDescription = empty.querySelector('p');
+const searchEmptyTitle = emptyTitle.textContent;
+const searchEmptyDescription = emptyDescription.textContent;
+const spotlight = find('#game-featured');
+const featured = featuredGame(GAMES_COLLECTION.source);
+function updateFilterMessage({ category, categoryCount, query }) {
+  const categoryEmpty = Boolean(category && categoryCount === 0);
+  emptyTitle.textContent = categoryEmpty ? 'Danh mục này chưa có trò chơi' : searchEmptyTitle;
+  emptyDescription.textContent = categoryEmpty ? 'Chọn danh mục khác hoặc xem toàn bộ thư viện.' : searchEmptyDescription;
+  spotlight.hidden = !featured || Boolean(category || query);
+}
 
 function showFeatured() {
-  const featured = featuredGame(GAMES_COLLECTION.source);
   if (!featured) return;
   const link = find('#game-featured-link');
   link.href = featured.href;
@@ -16,21 +28,21 @@ function showFeatured() {
   find('#game-featured-title').textContent = featured.title;
   find('#game-featured-description').textContent = featured.description;
   find('#game-featured-art').replaceChildren(gameThumb(featured));
-  find('#game-featured').hidden = false;
 }
 
 // Don't leave an empty list and hidden controls when the catalog fails to mount.
 try {
+  showFeatured();
   await mountLibrary(GAMES_COLLECTION, {
     controls: find('.game-library-controls'),
     search: find('#game-search'),
     sort: find('#game-sort'),
     filters: find('.game-library-filters'),
     results: find('.game-library-results'),
-    empty: find('#game-empty'),
+    empty,
+    onFilterChange: updateFilterMessage,
     resetControls: [find('#game-reset'), find('#game-empty-reset')],
   });
-  showFeatured();
 } catch {
   find('#game-error').hidden = false;
 } finally {
