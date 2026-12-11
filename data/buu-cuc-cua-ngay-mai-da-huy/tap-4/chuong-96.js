@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trên đùi bà áo nâu, nút bọc đã buộc gọn hơn. Một món đồ chưa tới tay khách vừa cho cả gian thấy nó chiếm chỗ bằng những gì: vải, công dở và quyền của một người không có mặt. Không phần nào trong đó biến thành đồ dư chỉ vì mưa ngoài cửa đang lớn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà thợ may nhận lại bọc áo; người phụ trách thử đi qua khoảng trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

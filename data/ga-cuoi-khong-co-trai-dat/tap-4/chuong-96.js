@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha giúp người phụ treo hai tờ ngang nhau, không lấp thông báo đóng ngày bốn mươi tám. Một lượt tiền đã tiêu, một phần việc đã rõ, và một phần khác chưa có câu trả lời. Trước khi về bữa, anh nhìn ô chưa đánh dấu lần cuối. Hôm nay một bàn tay khác đã chặn anh kịp; anh để tên người ghi trong phần chứng kiến, không gom việc dừng đúng ấy thành kinh nghiệm riêng mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cùng người phụ treo hai tờ giấy ngang nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

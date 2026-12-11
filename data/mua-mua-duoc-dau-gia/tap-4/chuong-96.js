@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trước khi cất sổ, ông gạch lời chào cũ, giữ nó đọc được bên dưới. Ngày mai ông có một cuộc nhận hàng nhỏ hơn điều từng tính, cùng khoảng sân đã lấy lại. Khoảng trống trong thùng chưa mang tiền về; ít nhất ông đã quyết được mình chịu bán thứ gì để đổi lấy nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm cất sổ sau khi gạch lời chào cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

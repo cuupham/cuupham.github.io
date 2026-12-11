@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra về, cô đi qua nhà Đào mà không kể tên người mới cho Tín đang đứng cửa. Chị hỏi cô có ăn tối không; cô gật, phụ lấy rau. Trong bữa, cô chỉ báo mai có người tự tới hỏi sách, chưa ai giao câu chuyện của nhà ấy cho cô mang về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản tiễn Lành tới bậc cửa; chị rời đi một mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
