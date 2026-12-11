@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=5535c0e9b2e4">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/go-trong.css?v=ef47adc68d27">
-  <script type="module" src="/src/pages/go-trong.js?v=3d5eba466acc"></script>
+  <link rel="stylesheet" href="/assets/styles/go-trong.css?v=bacec82fe123">
+  <script type="module" src="/src/pages/go-trong.js?v=56404170e5fd"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -153,13 +153,21 @@
           <a class="game-toolbar-library" href="/games/">Thư viện</a>
           <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
         </div>
-        <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+        <div class="drum-status-slot">
+          <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+          <a class="game-guide-link drum-guide-link" href="#game-hint">Cách chơi</a>
+        </div>
       </div>
       <p class="game-hint" id="game-hint">
         <span class="game-control-line"><strong>Mục tiêu:</strong> Gõ đúng làn khi tâm nốt chạm vạch trắng.</span>
         <span class="game-control-line"><strong>Điều khiển:</strong> Khi đang ở bàn chơi, nhấn D, F, J hoặc K. Cũng có thể bấm hoặc chạm thẳng vào làn.</span>
         <span class="game-hint-detail"><strong>Tính điểm:</strong> Đúng nhịp +10; hơi sớm hoặc trễ +5; ngoài nhịp, sai làn hoặc bỏ lỡ +0. Luyện chậm không ghi kỷ lục. Ván tự dừng khi chuyển thẻ trình duyệt.</span>
       </p>
+      <dialog class="drum-help" id="drum-help" aria-labelledby="game-guide-heading">
+        <form method="dialog">
+          <button class="button" type="submit" autofocus>Đóng</button>
+        </form>
+      </dialog>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">

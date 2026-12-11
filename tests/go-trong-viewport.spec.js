@@ -1,6 +1,6 @@
 const { expect, test } = require('@playwright/test');
 
-const sizes = [[320, 700, 'dark'], [390, 844, 'light'], [640, 360, 'dark'], [844, 390, 'light'], [1560, 918, 'dark']];
+const sizes = [[568, 320, 'light'], [320, 700, 'dark'], [390, 844, 'light'], [640, 360, 'dark'], [844, 390, 'light'], [1560, 918, 'dark']];
 const bestKey = 'tobirift:go-trong:best';
 const dPad = '.go-trong-lane[aria-keyshortcuts="D"] kbd';
 const fPad = '.go-trong-lane[aria-keyshortcuts="F"] kbd';
@@ -61,6 +61,7 @@ async function snapshot(page) {
       stats: all('.go-trong-hud .stat-chip'), controls: all('.game-toolbar > *'),
       start: one('#start'), tempo: one('#drum-tempo'), practice: one('#drum-practice'),
       count: one('#drum-count-in'), resume: one('#drum-resume'), status: one('#round-status'),
+      guide: one('.drum-guide-link'),
       links: all('.game-end-links > a'),
     };
   });
@@ -71,7 +72,13 @@ function assertDeck(state, phase, baseline, fresh = true) {
   expect(state.board.full).toBe(true);
   expect(state.board.x + state.board.width / 2).toBeCloseTo(state.width / 2, 0);
   expect(state.overflow).toBe(false);
-  expect(state.status.full).toBe(true);
+  if (state.guide.width > 0) {
+    expect(state.guide.full && state.guide.hit, 'short landscape keeps Cách chơi in reach').toBe(true);
+    expect(state.guide.h).toBeGreaterThanOrEqual(44);
+    expect(state.status.text).not.toBe('');
+  } else {
+    expect(state.status.full).toBe(true);
+  }
   if (fresh) expect(state.scroll).toBe(0);
   if (baseline) {
     expect(state.board.width).toBeCloseTo(baseline.board.width, 1);
@@ -118,8 +125,8 @@ for (const [w, h, scheme] of sizes) {
     try {
       const ready = await snapshot(page);
       assertDeck(ready, 'ready');
-      expect(ready.board.width).toBeGreaterThanOrEqual(({ 320: 294, 390: 364, 640: 380, 844: 450, 1560: 770 })[w]);
-      expect(ready.board.h).toBeGreaterThanOrEqual(({ 320: 288, 390: 350, 640: 253, 844: 273, 1560: 448 })[w]);
+      expect(ready.board.width).toBeGreaterThanOrEqual(({ 568: 322, 320: 294, 390: 364, 640: 380, 844: 450, 1560: 770 })[w]);
+      expect(ready.board.h).toBeGreaterThanOrEqual(({ 568: 242, 320: 288, 390: 350, 640: 253, 844: 273, 1560: 448 })[w]);
       await raw(page, touch, '#start');
       for (const [ms, beat] of [[0, 3], [1020, 2], [1000, 1]]) {
         await page.clock.runFor(ms);
@@ -282,3 +289,115 @@ for (const [w, h] of [[640, 360], [844, 390]]) {
     }
   });
 }
+
+for (const [w, h, theme] of [[568, 320, 'light'], [640, 360, 'dark']]) {
+  test(`Gõ trống: compact guide opens in place and freezes the existing beat at ${w}×${h}`, async ({ browser, baseURL }) => {
+    const { page, context, touch, errors } = await openGame(browser, baseURL, w, h, theme);
+    const trigger = page.getByRole('link', { name: 'Cách chơi' });
+    const modal = page.getByRole('dialog', { name: 'Cách chơi' });
+    const phase = page.locator('#play-area');
+    const count = page.locator('#drum-count-in');
+    const score = page.locator('#score');
+    const board = page.locator('#drum-board');
+    try {
+      const opening = await snapshot(page);
+      assertDeck(opening, 'ready');
+      await raw(page, touch, '.drum-guide-link');
+      await expect(modal).toBeVisible();
+      await expect(modal.getByRole('button', { name: 'Đóng' })).toBeFocused();
+      await expect(modal).toContainText('tâm nốt chạm vạch trắng');
+      await expect(modal).toContainText('hơi sớm hoặc trễ +5');
+      expect(await board.boundingBox()).toMatchObject({ x: opening.board.x, y: opening.board.y });
+      await page.mouse.move(3, 3);
+      await page.mouse.wheel(0, 360);
+      expect(await page.evaluate(() => scrollY)).toBe(opening.scroll);
+      await page.keyboard.press('Escape');
+      await expect(modal).toHaveCount(0);
+      await expect(trigger).toBeFocused();
+      await expect(page.locator('#game-guide')).toHaveCount(1);
+
+      await raw(page, touch, '#start');
+      await page.clock.runFor(1020);
+      await expect(count).toHaveText('Đếm vào: 2');
+      await raw(page, touch, '.drum-guide-link');
+      await expect(modal).toBeVisible();
+      await expect(phase).toHaveAttribute('data-phase', 'paused');
+      await page.clock.fastForward(12000);
+      await modal.getByRole('button', { name: 'Đóng' }).click();
+      await expect(trigger).toBeFocused();
+      await expect(phase).toHaveAttribute('data-phase', 'paused');
+      await raw(page, touch, '#drum-resume');
+      await expect(count).toHaveText('Đếm vào: 2');
+
+      await page.clock.runFor(2010);
+      await page.clock.runFor(1560);
+      const note = page.locator('[aria-keyshortcuts="D"] .go-trong-note').first();
+      const position = () => note.evaluate(el => Number.parseFloat(el.style.top));
+      await raw(page, touch, '.drum-guide-link');
+      const before = await position();
+      await page.clock.fastForward(12000);
+      expect(await position()).toBe(before);
+      await expect(score).toHaveText('0');
+      await page.keyboard.press('Escape');
+      await expect(trigger).toBeFocused();
+      await raw(page, touch, '#drum-resume');
+      await raw(page, touch, dPad);
+      await expect(score).toHaveText('10');
+      await expect(page.locator('[aria-keyshortcuts="D"]')).toHaveAttribute('data-hit', 'yes');
+      expect(await board.boundingBox()).toMatchObject({ x: opening.board.x, y: opening.board.y });
+      expect(errors).toEqual([]);
+    } finally {
+      await context.close();
+    }
+  });
+}
+
+test('Gõ trống: fullscreen guide fits enlarged instructions and returns to the opener', async ({ browser, baseURL }) => {
+  const { page, context, touch } = await openGame(browser, baseURL, 640, 360, 'dark');
+  try {
+    await page.clock.resume();
+    await raw(page, touch, '.game-fullscreen');
+    await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'true');
+    const trigger = page.getByRole('link', { name: 'Cách chơi' });
+    const dialog = page.getByRole('dialog', { name: 'Cách chơi' });
+    await raw(page, touch, '.drum-guide-link');
+    await expect(dialog).toBeVisible();
+    await page.addStyleTag({ content: '#drum-help .game-guide p { font-size: 2rem; line-height: 1.45; }' });
+    const geometry = await dialog.evaluate(el => ({
+      topLayer: el.matches(':modal'),
+      inside: document.fullscreenElement.contains(el),
+      scroll: el.scrollHeight > el.clientHeight,
+      noHorizontal: el.scrollWidth <= el.clientWidth + 1,
+      full: el.getBoundingClientRect().bottom <= innerHeight,
+    }));
+    expect(geometry).toEqual({ topLayer: true, inside: true, scroll: true, noHorizontal: true, full: true });
+    await expect(dialog.getByRole('button', { name: 'Đóng' })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(dialog).toHaveCount(0);
+    await expect(trigger).toBeFocused();
+    await expect(page.locator('.game-fullscreen')).toHaveAttribute('aria-pressed', 'true');
+  } finally {
+    await context.close();
+  }
+});
+
+test('Gõ trống: changing orientation with the guide open keeps a useful keyboard destination', async ({ browser, baseURL }) => {
+  const { page, context, touch } = await openGame(browser, baseURL, 640, 360, 'light');
+  const modal = page.getByRole('dialog', { name: 'Cách chơi' });
+  try {
+    await raw(page, touch, '#start');
+    await page.clock.runFor(1020);
+    await raw(page, touch, '.drum-guide-link');
+    await expect(modal).toBeVisible();
+    await page.setViewportSize({ width: 390, height: 844 });
+    await expect(page.locator('.drum-guide-link')).toBeHidden();
+    await page.keyboard.press('Escape');
+    await expect(modal).toHaveCount(0);
+    await expect(page.locator('#drum-resume')).toBeFocused({ timeout: 1500 });
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#drum-count-in')).toHaveText('Đếm vào: 2');
+    await expect(page.locator('[aria-keyshortcuts="D"]')).toBeFocused();
+  } finally {
+    await context.close();
+  }
+});

@@ -55,8 +55,9 @@
 }
 .drum-deck .game-toolbar > :is(a, button) { width: 100%; min-width: var(--touch); margin: 0; }
 .drum-deck .game-toolbar > button:disabled { opacity: .55; cursor: default; }
+.drum-status-slot { grid-area: status; min-width: 0; }
+.go-trong-game .drum-guide-link { display: none; }
 .drum-deck #round-status {
-  grid-area: status;
   margin: 0;
   min-block-size: 2.7em;
   color: var(--muted);
@@ -98,6 +99,32 @@
   .go-trong-game .game-heading { position: absolute; clip-path: inset(50%); }
   .drum-deck { width: min(100%, var(--drum-deck-inline, 46rem)); margin-inline: auto; }
   .drum-deck .game-toolbar { gap: .25rem; }
+  .go-trong-game .drum-guide-link {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: var(--touch);
+    padding: .25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--control-radius);
+    color: var(--ink);
+    background: var(--surface);
+    font-size: .8125rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .go-trong-game .drum-guide-link:hover { border-color: var(--accent); }
+  .drum-deck #round-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-block-size: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   .go-trong-hud .stat-chip { padding-block: .25rem; }
   .go-trong-hud .stat-chip > span { font-size: .6875rem; }
   .go-trong-hud output { font-size: 1rem; }
@@ -163,18 +190,23 @@
   min-width: var(--touch);
   min-height: var(--touch);
   padding: .2rem .4rem;
-  border: 1px solid currentColor;
-  border-radius: .375rem;
-  background: #161b31;
-  font: 750 1rem/1.25 system-ui, sans-serif;
+  border: 2px solid #261d2b;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 40% 30%, #fff1d3 0 43%, #efc98e 70% 100%);
+  box-shadow: inset 0 0 0 2px #74453e, inset 0 0 0 4px var(--note-color),
+    0 3px 0 #6c434e, 0 4px 0 #211b2d;
+  color: #302336;
+  font: 700 1rem/1.25 system-ui, sans-serif;
 }
 
 .go-trong-lane[data-hit="yes"] kbd {
   background: var(--note-color);
-  color: #161b31;
+  color: #261d2b;
+  box-shadow: inset 0 0 0 2px #74453e, inset 0 0 0 4px #fff1d3, 0 0 0 2px var(--note-color);
 }
 
-.go-trong-lane[data-hit="no"] kbd { color: #ffb8b8; }
+.go-trong-lane[data-hit="no"] kbd { color: #7c263e; }
 
 .go-trong-feedback {
   position: absolute;
@@ -327,3 +359,20 @@
   outline: 2px solid #fff;
   outline-offset: 3px;
 }
+
+
+.go-trong-game .drum-help {
+  box-sizing: border-box;
+  width: min(31rem, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  overscroll-behavior: contain;
+  padding: .75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+.drum-help::backdrop { background: #171b3290; }
+.drum-help form { display: flex; justify-content: end; margin-block-end: .25rem; }
+.drum-help form .button { min-height: var(--touch); }
+.go-trong-game .drum-help .game-guide { margin: 0; }

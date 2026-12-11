@@ -59,6 +59,9 @@ const resume = find('#drum-resume');
 const restart = find('#drum-restart');
 const sound = find('#drum-sound');
 const status = find('#round-status');
+const guide = find('#game-guide');
+const guideLink = find('.drum-guide-link');
+const guideDialog = find('#drum-help');
 const scoreOutput = find('#score');
 const roundOutput = find('#round');
 const hitsOutput = find('#hits');
@@ -196,9 +199,9 @@ function finishGame() {
   }
 
   gameStatus.textContent = mode.practice ? 'Hoàn thành lượt luyện!' : `Đã hết ${mode.rounds} lượt nhịp!`;
-  summary.textContent = `${score} điểm · ${hits}/${mode.rounds * NOTES_PER_ROUND} nốt đúng. ${mode.practice
-    ? 'Điểm luyện không ghi vào kỷ lục.'
-    : `Kỷ lục: ${best} điểm.`}`;
+  summary.textContent = `${score} điểm · ${hits}/${mode.rounds * NOTES_PER_ROUND} nốt đúng.${mode.practice
+    ? ' Điểm luyện không ghi vào kỷ lục.'
+    : ''}`;
   status.textContent = `Đã xong · ${score} điểm · ${hits} nốt đúng.`;
   start.textContent = mode.practice ? 'Chơi thử thách' : 'Chơi lại';
   practice.textContent = mode.practice ? 'Luyện lại' : 'Luyện chậm';
@@ -370,6 +373,44 @@ document.addEventListener('visibilitychange', () => {
 document.addEventListener('fullscreenchange', () => {
   if (playArea.dataset.phase !== 'ready') requestAnimationFrame(showPlayDeck);
 });
+if (guide && guideLink && typeof guideDialog?.showModal === 'function') {
+  const inlineSlot = document.createComment('Gõ trống: vị trí hướng dẫn');
+  guide.before(inlineSlot);
+  guideLink.setAttribute('aria-haspopup', 'dialog');
+  guideLink.setAttribute('aria-controls', guideDialog.id);
+
+  function containGuideBackdrop(event) {
+    if (event.target !== guideDialog || event.ctrlKey || event.metaKey || event.touches?.length > 1) return;
+    const { clientX, clientY } = event.touches?.[0] ?? event;
+    const { left, top, right, bottom } = guideDialog.getBoundingClientRect();
+    if (clientX < left || clientX > right || clientY < top || clientY > bottom) event.preventDefault();
+  }
+  guideDialog.addEventListener('touchmove', containGuideBackdrop, { passive: false });
+  guideDialog.addEventListener('close', () => {
+    if (guideDialog.open) return;
+    inlineSlot.after(guide);
+    document.removeEventListener('wheel', containGuideBackdrop, true);
+    // A resize can hide the short-landscape opener while the guide is open.
+    const active = document.activeElement;
+    if (!guideLink.getClientRects().length && (active === document.body || guideDialog.contains(active))) {
+      const primary = mode.practice && playArea.dataset.phase === 'finished' ? practice : start;
+      (pausedRun ? resume : primary).focus({ preventScroll: true });
+    }
+  });
+  guideLink.addEventListener('click', event => {
+    if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    if (guideDialog.open) return;
+    // The dialog makes the pads inert; pause the existing clock until explicit resume.
+    pauseGame();
+    guideLink.focus({ preventScroll: true });
+    guideDialog.append(guide);
+    guideDialog.showModal();
+    document.addEventListener('wheel', containGuideBackdrop, { capture: true, passive: false });
+    guideDialog.scrollTop = 0;
+  });
+}
+
 sound.addEventListener('click', () => {
   soundEnabled = !soundEnabled;
   sound.setAttribute('aria-pressed', String(soundEnabled));
