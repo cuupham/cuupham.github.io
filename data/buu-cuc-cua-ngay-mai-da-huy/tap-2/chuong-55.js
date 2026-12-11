@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bà An nghe được câu ấy, gật. Bản nhắn đã có lời sửa do chính bà chọn và một cách chuyển được bà cho phép thử. Nó vẫn nằm trong túi cháu. Vân trở về chỗ ngồi, thấy cha để nguyên phần ghế mình vừa rời; lần này một việc chưa làm xong không chiếm mất chỗ nghỉ của cả hai người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô cháu đọc lại bản nhắn cho bà An nghe, còn Vân đứng cạnh lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

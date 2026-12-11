@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi tắt bếp nhà, Khuê lấy lá gói phần cắt bỏ ra cho người hàng xóm. Người ấy lắc thử, nghe lá sột soạt rồi mang đi. Rá dưới mái còn vương một hơi ấm mà sáng mai mới hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn chờ bên chiếc cân khi bà bán rau lựa những mớ sẽ bán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
