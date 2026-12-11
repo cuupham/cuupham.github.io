@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hạnh giục anh về khi mưa ngớt, không giữ lại bàn kho. Anh cất trang góc ướt trong bìa mở hé cho khô. Đằng sau, chị quay vào đối thùng còn chờ kiểm; một chuyến hàng được dừng đúng chỗ chưa chắc đã hết thiệt, nhưng ít nhất không ai ký cho nước biến mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ cánh cửa trước gió, Hạnh chuyển thùng hàng lên chỗ kê cao dưới mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

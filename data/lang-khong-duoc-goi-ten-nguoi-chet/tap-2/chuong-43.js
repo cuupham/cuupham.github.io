@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đào xới phần cơm đã giữ cho cô theo lời báo trước bữa. Tín lấy áo xuống, chọn chỗ treo cao hơn khỏi nước tạt. Ngoài kia mái từ đường còn một vệt dột đã được thấy, trong này chiếc áo còn ẩm được để qua đêm, không ai đem gần lửa cho mau khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt thau thứ hai chỗ tường còn dột, còn ông Sản kéo chiếc ghế ra khỏi vệt nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
