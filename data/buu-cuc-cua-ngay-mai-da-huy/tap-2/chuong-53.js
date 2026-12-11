@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người vợ uống hết ngụm đầu mới ngồi lại bên lồng. Vân tháo giày, lần này không đặt sát cửa như sắp bị gọi lập tức. Tin dừng đã thực sự tới quầy. Nó không mang người mẹ về, nhưng đã ngăn một lời chỉ đường cũ tiếp tục được trao như còn đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đợi người vợ nhận cốc nước rồi mới mở sổ cho người phụ trách xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

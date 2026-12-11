@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà để mẹt đậy chén, sắp một phần cơm nhỏ cho buổi tối. Việc dọn mái còn phải đợi người thợ. Bữa hôm ấy bà đã chọn được đường cho khách tới nhà và cái chén dùng để bán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn chèn vải dưới hũ nhỏ để hũ đứng vững, còn Từ Hạnh lau vành hũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
