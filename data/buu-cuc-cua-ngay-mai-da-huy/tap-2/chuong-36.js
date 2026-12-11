@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chủ sân nhường chỗ cho bà bước lên, rồi khép cổng vườn vừa đủ để khỏi va chậu. Người áo nâu đứng dưới mái, cởi chiếc dép đầy nước. Trong tay bà còn chìa nhà. Nó không chứng minh ngôi nhà đã được giữ, nhưng cũng không nằm lại trên chiếc bàn khiến bà phải quay xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới mái cổng vườn, người phụ nữ áo nâu giữ chìa nhà trong tay, bên chiếc dép vừa cởi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

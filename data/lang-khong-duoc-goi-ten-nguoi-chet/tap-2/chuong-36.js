@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đào đi ngủ sớm hơn mọi bữa. Ngày mai chị phải tới bếp đúng giờ, nhưng đêm nay không cần ngồi trước một mâm mời để giữ chỗ kiếm công. Chị cuộn chiếc áo vá lại, chừa bút và tờ việc ở nơi sáng ra cầm được ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đặt mảnh vải vụn cạnh tờ tính việc để mang theo lúc chờ mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
