@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô rời cơ quan cùng người trực, tờ chỉ đường nằm ở túi ngoài. Khoảng trắng đã có cách kiểm tiếp. Bàn tay tê nhắc cô rằng việc tìm đúng một cửa không cho phép bỏ quên đường về nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên rời cơ quan cùng người trực, tờ chỉ đường cất ở túi ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

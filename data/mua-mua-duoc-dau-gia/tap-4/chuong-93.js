@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông hạ máy, mở dây để kiểm phần trên trước khi cất. Một chữ sau dấu phẩy đã được bỏ ra khỏi cuộc mua này. Vườn vẫn chưa bán thêm được rổ nào, nhưng sáng mai ông còn quyền chào thứ thực sự nằm trong tay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm hạ máy, mở dây để kiểm phần trên của rổ trước khi cất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

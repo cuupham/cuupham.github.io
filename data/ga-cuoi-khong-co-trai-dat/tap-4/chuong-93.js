@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tờ giấy không còn phép chia gọn gàng. Nó có một người muốn đi tiếp mà không xuống phòng, có câu hỏi về người khó qua bậc, có chữ không ngủ lại buộc mọi người tiếp tục tìm một nơi khác. Bên kia đã mở đúng một cửa để bàn. Kha thôi cố kê tám trăm chiếc giường tưởng tượng vào khoảng sáng ấy, và giữ hai trang cạnh nhau cho người tới sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kéo ghế cho người đến hỏi ngồi xem hai trang giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

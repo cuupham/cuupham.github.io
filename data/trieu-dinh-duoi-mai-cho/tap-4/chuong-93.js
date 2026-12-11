@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tấm chiếu gấp gọn vừa đủ đặt dưới thúng. Khuê cúi chào, nhặt hòn sỏi từ mép nước bỏ vào túi áo. Lúc kể đường cho người gửi, cậu muốn có một vật đã nằm ngay nơi người lái chịu hạ hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê nhặt một hòn sỏi cạnh mép nước sau khi chào người lái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sản khép sách từ phía lành, bao lại sau khi lấy hết giấy rời ra. Thêu còn ngồi một lúc nhìn nét chép bị ngắt. Lần này khoảng đứt trên tờ không được chữa cho đẹp; nó giữ đúng nơi bàn tay họ đã phải dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản dùng mảnh giấy trắng hứng riêng vụn giấy trên khăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
