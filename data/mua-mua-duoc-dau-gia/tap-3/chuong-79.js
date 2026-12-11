@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi trả lại bản nháp có đường nối mình vừa định vẽ. Cô bỏ đường nối, giữ hai đoạn thấy rõ và khoảng trắng giữa chúng. Lần này khoảng trắng nằm cạnh một vệt nước thật, khó chịu hơn và cũng hữu ích hơn chỗ trống cô từng muốn lấp bằng lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi xem lại bản nháp và giữ khoảng trắng giữa hai phần nhìn thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

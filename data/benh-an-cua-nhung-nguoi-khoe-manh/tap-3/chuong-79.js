@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trong phòng xét nghiệm, anh báo Hảo rằng lời chưa đủ để mở phần đối vị trí. Người vừa tới sẽ tự quyết định lần sau có xem hình hay không; Hảo ghi lượt đã dùng vào chỗ giữ giờ và đưa anh cuốn sổ đang chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm kéo hai ghế về chỗ cũ để giữ trống lối đi trong phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

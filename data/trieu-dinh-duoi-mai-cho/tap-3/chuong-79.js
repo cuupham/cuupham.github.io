@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tối đó, Nhạn đặt tờ công thử xe cạnh tờ thuê sân. Một tờ đã gấp vì có người cầm đi lĩnh tiền. Tờ kia mùi cám vẫn còn. Cô tháo nút túi tiền, đếm phần thực sự có thể để tới ngày người buôn quay lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gánh buộc tiền công vào khăn rồi đứng ra khỏi lối xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

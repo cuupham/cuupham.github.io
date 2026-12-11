@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cha tựa lưng, hộp cơm sạch ở chân. Cô đứng cạnh một lúc rồi hỏi ông có muốn nói chuyện nữa không. Ông bảo muốn nghỉ mắt, cô thôi hỏi. Lần này sự im lặng có người chọn, và khi Vân rời sang bàn báo mình cần ngồi, cha đã biết cô đi đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhích túi sang bên để cha có khoảng trống đặt chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
