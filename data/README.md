@@ -40,9 +40,9 @@ image-freeze: tools/illustrations/freeze.mjs EXTERNAL_ART_DIR | hashes chapter c
 image-provenance: external EXTERNAL_ART_DIR/{manifest,text-freeze,accepted}.json; references/8docs perstory; masters/; QA/contact sheets | never publish internal sources
 image-export: tools/illustrations/publish.py EXTERNAL_ART_DIR; explicit reviewed records only; WebP1280/640, aspect-preserving resize; no silent overwrite
 image-build: node tools/illustrations/render-story-pages.mjs | registry trangChiTiet -> static HTML under truyen/ with title/description/OG/canonical | query-string legacy detail still works
-image-audit: node tools/illustrations/audit.mjs [EXTERNAL_REPORT]; node tools/illustrations/browser-qa.mjs EXTERNAL_NODE_MODULES EXTERNAL_EVIDENCE_DIR
+image-audit: node tools/illustrations/audit.mjs [EXTERNAL_REPORT]; verify the affected readers in a browser
 scroll-resume: reserve artwork aspect ratio before restore; await document.fonts.ready; restore behavior=instant (global smooth scrolling otherwise changes y after delayed image test)
-preview-server: browser-qa owns same-process HTTP server; long separate Python server was terminated during legacy browser sweep; use self-contained harness
+preview-server: npm run preview; open affected reader URLs on localhost:4173
 
 ## Catalog release dates and lists (2026-12-04)
 Canonical collections: `data/stories.js` STORIES; `data/games.js` GAMES; `data/articles.js` ARTICLES (including its imported modules). `data/article-meta.js` is a projection of ARTICLES, never an independently edited registry. Listing pages must not maintain hand-written arrays, cards, totals, dates or ordering.

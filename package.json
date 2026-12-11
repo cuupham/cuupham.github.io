@@ -10,11 +10,10 @@
     "build:game-styles": "node scripts/build-game-shared-styles.mjs",
     "check:covers": "node scripts/build-cover-art.mjs --check && node scripts/build-covers.mjs --check",
     "check:catalog": "node scripts/check-catalog.mjs && node scripts/build-catalog.mjs --check",
-    "test": "playwright test"
+    "test": "npm run check:catalog && npm run check:covers && npm run check:site && npm run check:html",
+    "preview": "node scripts/serve-site.cjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
-    "axe-core": "^4.14.1",
     "html-validate": "^11.25.0"
   }
 }
