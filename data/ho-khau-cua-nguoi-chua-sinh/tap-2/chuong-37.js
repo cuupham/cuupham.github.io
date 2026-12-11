@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên thấy lần này họ đã để một khoản thiếu đứng nguyên trước người có quyền quyết định, thay vì kéo nó đi tìm một người dễ nhường thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cúi nhặt tờ đề nghị vừa trượt xuống khi Bách kéo ngăn bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
