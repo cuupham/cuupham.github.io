@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lúc cô đi qua đầu càng, đứa cháu ôm thùng nước đi đường vòng, dùng đầu gối đỡ đáy cho nước khỏi sóng ra. Nó tự đi nốt vào bóng kho, còn mâm cá ở lại đúng chỗ bà đã chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán cá lấy chiếc bát mẻ đè lên góc giấy khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

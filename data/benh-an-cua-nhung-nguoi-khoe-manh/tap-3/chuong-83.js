@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tâm ghi vào chỗ xem lại rằng lần này đối được mục giữa hai bản, còn sự liên hệ với buổi làm chưa đủ mốc. Anh để khoảng trống sau chữ đêm. Bên ngoài người giữ hai bản giấy đã tự đi tới chỗ hỏi lịch của mình, mang theo cả điều đã rõ lẫn điều chưa ai được phép kết luận thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đi buộc hai tờ giấy bằng một sợi thun trước khi rời quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

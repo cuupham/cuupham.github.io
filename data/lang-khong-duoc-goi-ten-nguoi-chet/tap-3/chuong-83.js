@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chị đọc tờ ghi khoản còn sau ăn đường, không gọi số tiền ấy đủ cho bất cứ quãng ở nào chưa bàn. Cô ngồi nghỉ bên hòm, chân còn mỏi thật, nhìn đường chỉ trên áo tiến thêm một chút dưới tay chị. Cả hai người đều đã làm việc hôm nay, và tối nay họ vẫn phải dành cho nhau một chỗ vừa đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dừng ở ngưỡng cửa, cởi túi xuống rồi báo Đào đã về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

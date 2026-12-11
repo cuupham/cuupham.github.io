@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ga gửi gói bổ sung qua đúng kênh công vụ, yêu cầu đầu nhận xác nhận phiên bản cần dùng. Đến chiều, phiếu hồi ghi đã nhận bản mới và bỏ tổng sai trong lượt xem tiếp, không kèm phép chạy. Kha đưa lời xác nhận cho người phụ lưu, tự giữ bản sai ở tập mình. Anh vẫn muốn làm chiếc má kẹp, nhưng từ hôm nay trước mỗi hình vẽ trong lề sẽ có một khoảng dành cho người khác đối số. Khoảng ấy lấy của anh vài phút, trả lại cho đoàn một hồ sơ không phải xin ai đoán hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhường ghế để người phụ tự đối lại phần cô chép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

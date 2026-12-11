@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bách ký phần bổ sung, nhận thêm giờ đối vào ca. Trên bảng báo gia đình, Miên giữ một câu đủ hẹp để chịu trách nhiệm: tới thời điểm kiểm, nơi thực hiện chưa ghi nhận lượt chuyển mới của hai mã. Việc bảo đảm cũ còn đó, và chính vì còn đó mà đề nghị ngăn phát sinh phải tiếp tục được xét."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt tờ giấy xuống và giữ chỗ bằng kẹp khi cổ tay tê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

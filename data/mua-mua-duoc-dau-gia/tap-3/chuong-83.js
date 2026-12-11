@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô thử mở bản dài một lần cuối. Khoảng trắng giữa hai góc nhìn nằm ngay trước mắt, không cần lật mặt sau. Lần này, thứ giữ tờ giấy rộng ra cũng là điều cô không còn được phép thu nhỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi mở bản gấp dài, để khoảng trắng giữa hai góc nhìn hiện cùng lúc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
