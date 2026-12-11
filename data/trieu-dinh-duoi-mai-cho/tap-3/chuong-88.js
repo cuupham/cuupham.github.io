@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cả hai đứng hai phía lối trống, đọc sang cho nhau cùng một giờ. Điều khoản công chờ nằm ngay trên tờ của mỗi nhà, không còn là chỗ trống để tới nơi mới tính; ai đổi ý cũng phải nói trước khi hàng được nhấc lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người đứng hai bên lối, đọc đối chiếu cùng một giờ từ tờ riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

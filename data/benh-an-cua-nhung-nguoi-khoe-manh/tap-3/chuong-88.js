@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lúc đi, người cùng ca báo ngày mai mình phải rời đúng giờ. Thu đọc lại từ tờ giao việc, giữ nguyên quãng người ấy đã nói có thể bàn. Hai người cùng ra ngoài, khóa cửa sau khi kiểm xong phần đã nhận trong ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu kê ghế sát tường trước khi lấy bảng giờ xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Người vá dép xin ngồi nốt một lúc, Kha dọn bản vẽ riêng sang túi áo và nhường khoảng sáng. Hôm nay chẳng có vật liệu nào trở lại đoàn, không một phép cổng nào được cấp thêm. Chiếc túi của An có một ngăn mới theo ý cô, còn tay anh được rời mép vải đúng lúc cô bảo xong. Anh đứng dậy đi trả thước, thấy mình vẫn có thể giúp một việc trọn vẹn mà không giữ lại quyền quyết nó sẽ thành hình gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An thử đường khâu ở mép túi khi Kha ngồi đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

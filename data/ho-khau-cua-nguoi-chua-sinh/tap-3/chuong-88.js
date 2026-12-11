@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên để cậu cầm giấy, ngồi cạnh đúng phần cậu hỏi. Khi đọc xong, cô thu bát trên bàn còn cậu cất bản hướng dẫn. Không có tên nào trở lại máy lúc đóng ngăn, nhưng chỗ đầu mối chăm sóc đã có một đường hỏi không giả huyết thống. Túc đặt hộp cơm đã rửa lên giá, tự chọn tiếp tục mang nó ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bạn Túc chia nửa quả dưa trong lúc hai người ăn dưới mái hành lang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

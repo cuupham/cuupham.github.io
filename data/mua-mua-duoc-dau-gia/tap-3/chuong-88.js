@@ -30,3 +30,18 @@ export const CHUONG = {
     "Một bản đang được dùng ở kho, bản khác vừa sang tay người kiếm sống bằng cách đọc cho người khác. Nghi dọn chỗ của mình, lần đầu để mẫu đã làm xong đi cạnh một nghề cạnh tranh mà không kèm theo người canh nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi thu dọn bàn sau khi bản thứ hai đã sang tay người mua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

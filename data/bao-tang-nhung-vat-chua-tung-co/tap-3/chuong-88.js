@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đặt cốc xuống, trở vào đọc trang mới với người phụ trách. Hũ đã ở trong kiện chờ chuyến riêng, kê cũ ở lại có người giữ, vệt chưa có kết luận. Buổi này khép bằng một lượt đặt được hoàn thành, không bằng lời tha hay buộc lỗi mà cả thầy trò đều có lúc muốn nhận cho xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt cốc xuống, trở vào đọc trang mới cùng người phụ trách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
