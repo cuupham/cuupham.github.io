@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra cổng, anh hiểu một câu có nguồn không làm ai an toàn ngay. Nó chỉ khiến từ nay không thể nói rằng lời ấy đã tới chủ bằng một bản thuật lại vô danh. Phần lo mất việc vẫn treo ở người vừa đứng bên vòi nước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt hai trang riêng lên bàn để ghi lời của Kính và người làm công.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

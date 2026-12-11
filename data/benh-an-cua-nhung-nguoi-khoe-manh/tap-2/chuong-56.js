@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra tới cửa ngoài, họ phải nghiêng người tránh một người đang ôm thùng đi lên. Tâm thấy họ nhấc tay về bên sườn. Khi hai người đã qua nhau, bàn tay ấy mở ra, cầm lấy mép gỗ cho khỏi tuột."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm giữ miếng gỗ khỏi trượt khi người kể thử kê một chân lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
