@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trên bàn, Miên cất trang giao nhận vào đúng ngăn, giữ số tập ở phiếu theo dõi: giờ họ có một việc kiểm được tại Bến Cạn, và chưa có lý do nào để gọi phần còn lại là đã biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt bản trích mới cạnh số dẫn ở quầy, để lộ nửa dấu mực ở mép trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

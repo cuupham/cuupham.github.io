@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi mở bản đơn hôm trước, gạch từ sửa ở dòng đầu. Cô chỉ có đủ dữ kiện để xin một buổi xem cùng người có trách nhiệm thiết kế và quản đất tại đó. Ba trạng thái đã ký vẫn nằm trên phiếu, còn dải trời sáng trên mái vẫn rộng thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đưa điện thoại lên trước phiếu kiểm, bên ngoài một dải trời sáng mở giữa hai mảng mây xám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
