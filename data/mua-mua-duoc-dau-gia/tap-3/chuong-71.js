@@ -29,3 +29,18 @@ export const CHUONG = {
     "Buổi trưa, Nghi dọn bàn cho việc trạm. Trên lịch, một ô ngắn đã có công thực và giờ kết thúc. Những ô còn lại vẫn trống. Cô thôi kéo dài nét bút qua chúng để trông như một ngày đủ việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khách trở lại, lấy bản kê từ túi ra khi Hà Nghi ghi phạm vi buổi đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

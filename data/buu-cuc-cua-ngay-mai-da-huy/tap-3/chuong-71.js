@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô ngồi lại thật. Người vợ đã ăn; người chồng vẫn chờ; bàn tay cô còn ê, gót còn rát. Một bữa tới được miệng cần người nhận đúng việc, và phần chưa làm vẫn nằm rõ trước mắt họ, không bị che bằng câu cả nhà đã có cơm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vừa có người giữ lồng thay, người vợ ngồi xuống, ôm bát cơm nóng bằng cả hai tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
