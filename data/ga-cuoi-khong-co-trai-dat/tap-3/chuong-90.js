@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh khóa cửa toa rồi giao chìa đúng người kế ca, nhìn qua đường sang kho nơi sáu phôi đã mang mã của ga. Chúng ở lại thật, không phải một lời hẹn anh giấu dưới tên ký gửi. Anh vẫn muốn dựng xưởng, vẫn muốn tìm nơi An có thể tự chọn ở lâu dài. Ngày mai anh sẽ hỏi người giữ cửa họ nhận trách nhiệm tới đâu; hôm nay, trước bữa tối còn nóng, anh đi cùng con mà không kéo một nửa kho kim loại vào lời hứa của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cất thước vào ngăn chung rồi hỏi Kha giờ ăn tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

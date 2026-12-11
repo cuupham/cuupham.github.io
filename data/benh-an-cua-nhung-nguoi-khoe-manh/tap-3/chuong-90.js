@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thu đợi người tìm ghế được chỉ chỗ rồi mới đi. Về đến An Bờ, chị hẹn người cùng ca gặp trước giờ giao, mở sẵn tờ có từng việc cần xếp. Dòng người còn ở bàn khi cửa mở muộn vẫn để dành cho người thực sự nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu gấp tờ giấy làm đôi, giữ phần giờ hẹn ở mặt trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

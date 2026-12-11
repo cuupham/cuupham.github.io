@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân không phải đứng dậy. Ở đầu này đã có người biết phần mình để trả lời; cô ngồi nghe câu đáp đi tới người hỏi, giữa một buổi chiều còn nhiều việc chưa làm mà không việc nào cần được hứa bằng cả một con người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân báo cha sẽ về ghế phía trong để nghỉ chân, ông vẫn ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

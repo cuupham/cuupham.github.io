@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, Túc chia cơm vào hộp ngày mai rồi hỏi chị muốn ăn ngay không. Miên nhận bát, kể đúng một việc: quầy đã nhận kết quả cho hai mã, phần cũ còn tiếp. Cậu không phải mang tin ấy qua mạng. Bản hướng dẫn của cậu vẫn ở ngăn riêng; tối nay hai người chọn ăn khi canh còn nóng, trong căn nhà chưa sửa xong giấy nhưng có người tự mở cửa về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc chia cơm vào hộp ngày mai; Miên nhận bát ăn tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

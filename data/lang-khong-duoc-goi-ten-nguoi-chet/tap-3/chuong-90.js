@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tín đưa tay kéo đĩa tới gần mẹ. Đào chặn lại cho khỏi đổ rồi đẩy vào giữa, đặt phần mình cạnh phần con. Bờ sông chưa thành tọa độ trong tờ ghi; trên bàn, mỗi người đã có một chỗ và một phần ăn không cần đổi bằng lời nhận họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đứng bên hàng thức ăn và nhận lại tiền thừa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
