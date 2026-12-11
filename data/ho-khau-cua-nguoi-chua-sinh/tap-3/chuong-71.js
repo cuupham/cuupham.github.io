@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đầu dây xác nhận đã nhận yêu cầu bổ sung. Cô chép mã nhận, để nguyên dòng chưa đủ, rồi đứng lên nhận ca. Lần này đường hỏi đã hẹp hơn: từ người giữ danh mục tới người cho phép đem nó đi bảo đảm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kê thước dưới dòng cần đối chiếu trong bản hồi đáp, còn Bách ngồi chờ ở phía đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
