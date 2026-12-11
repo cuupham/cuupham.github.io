@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiều xuống, cậu trở lại quán mới nhớ thìa còn trong lòng bát. Chủ quán hỏi mai có ghé ăn sớm, Khuê nhìn giờ vừa chép rồi gọi hai phần, nhờ để riêng bát người gánh để ông tự đến ăn trước giờ xe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê ngồi xuống trước bát canh nhỏ, chưa trải tờ giấy giờ lên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

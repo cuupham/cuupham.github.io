@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô đọc lại, xin phép chuyển đúng câu trả lời đó ngày sau. Đào gật rồi trả bàn cho đồ trong nhà. Tín đẩy ghế sát mẹ, không có tiếng gọi nào trở lại sau buổi nghe. Thêu giữ một việc nhỏ để làm tiếp: báo quyền hỏi đã được nhận, trước khi có thêm bất cứ lời nào được mang tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đẩy ghế sát mẹ khi Thêu đọc lại đúng lời Đào cho phép chuyển.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
