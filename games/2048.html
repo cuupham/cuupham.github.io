@@ -46,6 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/game-2048.css?v=81af950ff1bd">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/puzzle-frame.css?v=2603fa57dda9">
   <script type="module" src="/src/pages/game-2048.js"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,8 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page" data-reveal>
-    <section class="game game-2048" aria-labelledby="game-title" tabindex="-1" data-game-id="2048">
+  <main class="shell game-page" data-reveal data-game-frame-page>
+    <section class="game game-2048 puzzle-frame-game" aria-labelledby="game-title" tabindex="-1" data-game-id="2048" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,58 +73,64 @@
           <li aria-current="page">2048</li>
         </ol>
       </nav>
-      <div class="game-2048-stage">
-        <div class="game-2048-head">
-          <div class="game-heading">
-            <h1 id="game-title">2048</h1>
+      <div class="game-frame">
+        <div class="game-2048-stage">
+          <div class="game-2048-head">
+            <div class="game-heading">
+              <h1 id="game-title">2048</h1>
+            </div>
+            <div class="game-meta">
+              <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
+              <span data-game-record></span>
+              <span data-game-played hidden>Đã chơi</span>
+            </div>
           </div>
-          <div class="game-meta">
-            <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
-            <span data-game-record></span>
-            <span data-game-played hidden>Đã chơi</span>
+          <div role="group" class="hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
           </div>
-        </div>
-        <div role="group" class="hud" aria-label="Thông tin ván chơi">
-          <p class="stat-chip"><span>Điểm</span><output id="score">0</output></p>
-          <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best">0</output></p>
-        </div>
-        <div class="play-area">
-          <div class="board-2048" id="board-2048" role="group" aria-label="Bàn chơi 2048, 4 nhân 4" aria-describedby="board-description" tabindex="0">
-            <div class="board-2048-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <div class="board-2048-tiles" id="tiles-2048" aria-hidden="true"></div>
-            <p class="sr-only" id="board-description"></p>
-          </div>
-          <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-game-state="opening" data-start="overlay-action" data-replay="overlay-action">
-            <div class="overlay-panel">
-              <p id="overlay-title" role="status"></p>
-              <p class="overlay-sub" id="overlay-sub"></p>
-              <button class="button" id="overlay-action" type="button" data-game-cta>Bắt đầu</button>
-              <button class="button" id="overlay-secondary" type="button" hidden>Chơi tiếp</button>
-              <p class="game-end-record" hidden></p>
-              <div class="game-end-links" hidden>
-                <a data-game-next href="/games/xoay-hinh.html">Trò chơi khác</a>
-                <a href="/games/">Về thư viện</a>
+          <div class="play-area">
+            <div class="board-2048" id="board-2048" role="group" aria-label="Bàn chơi 2048, 4 nhân 4" aria-describedby="board-description" tabindex="0">
+              <div class="board-2048-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="board-2048-tiles" id="tiles-2048" aria-hidden="true"></div>
+              <p class="sr-only" id="board-description"></p>
+            </div>
+            <div class="game-overlay" id="game-overlay" hidden data-game-overlay data-game-state="opening" data-start="overlay-action" data-replay="overlay-action">
+              <div class="overlay-panel">
+                <p id="overlay-title" role="status"></p>
+                <p class="overlay-sub" id="overlay-sub"></p>
+                <button class="button" id="overlay-action" type="button" data-game-cta>Bắt đầu</button>
+                <button class="button" id="overlay-secondary" type="button" hidden>Chơi tiếp</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/xoay-hinh.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
+                </div>
               </div>
             </div>
           </div>
+          <fieldset class="controls-2048" id="controls-2048" aria-label="Di chuyển các ô 2048" disabled>
+            <legend class="sr-only">Di chuyển các ô 2048</legend>
+            <button type="button" data-move="left" aria-label="Trượt sang trái">←</button>
+            <button type="button" data-move="up" aria-label="Trượt lên">↑</button>
+            <button type="button" data-move="down" aria-label="Trượt xuống">↓</button>
+            <button type="button" data-move="right" aria-label="Trượt sang phải">→</button>
+          </fieldset>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+            <button id="restart" type="button" data-toolbar-native>Chơi lại</button>
+            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          </div>
+          <p id="game-status" role="status"></p>
         </div>
-        <fieldset class="controls-2048" id="controls-2048" aria-label="Di chuyển các ô 2048" disabled>
-          <legend class="sr-only">Di chuyển các ô 2048</legend>
-          <button type="button" data-move="left" aria-label="Trượt sang trái">←</button>
-          <button type="button" data-move="up" aria-label="Trượt lên">↑</button>
-          <button type="button" data-move="down" aria-label="Trượt xuống">↓</button>
-          <button type="button" data-move="right" aria-label="Trượt sang phải">→</button>
-        </fieldset>
-        <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-          <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-          <button id="restart" type="button" data-toolbar-native>Chơi lại</button>
-          <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-        </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Gộp hai ô bằng nhau, từng bước tạo ô 2048.</p>
         <p class="game-hint">
           <span class="game-control-line"><strong>Mục tiêu:</strong> Gộp các ô cùng số để tạo ô 2048.</span>
           <span class="game-control-line"><strong>Di chuyển:</strong> Vuốt bàn, bấm nút mũi tên hoặc dùng phím mũi tên/WASD.</span>
         </p>
-        <p id="game-status" role="status"></p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
