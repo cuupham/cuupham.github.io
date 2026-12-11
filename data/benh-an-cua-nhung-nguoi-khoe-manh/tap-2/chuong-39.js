@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối đó, ông cất tờ theo dõi bên tờ dự phòng có số quầy, mặt có dòng mới quay ra ngoài. Giấy về kho vẫn nằm dưới thun đỏ. Trước khi tắt đèn, ông kéo ghế lại gần cửa, để có chỗ ngồi nếu phải gọi từ đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý ngồi trên ghế gần bàn của Thu, tay giữ tờ hẹn với mặt trắng hướng ra ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

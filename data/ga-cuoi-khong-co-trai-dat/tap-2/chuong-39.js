@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy anh đối nôi và vạch sơn như mọi ca, ghi biên vẫn mười một phần trăm theo tải chứng nhận cũ. Không một số nào trên đoàn tàu tăng vì máy kiểm đã có lịch. Trên bàn họp, phần điện dành về còn để trắng giá chờ duyệt, nhưng nó đã có một chỗ riêng không ai được cộng vào phần đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đưa bình nước cho Kha trên ghế ngoài ga, tập hồ sơ vẫn nằm bên Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

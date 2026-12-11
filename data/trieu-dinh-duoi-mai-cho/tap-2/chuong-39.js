@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy có người định để đồng tiền công lên ván vì người gánh đang kéo quang. Bà bán rau gọi ông ấy lại nhận tận tay. Nhạn ở phía trong nghe đủ tên món hàng và số lượt trước khi nghe tiếng đồng chạm vào nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn trả đồng tiền nhặt được cho người đánh rơi, cạnh tấm ván nghỉ gánh ở đầu dốc chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
