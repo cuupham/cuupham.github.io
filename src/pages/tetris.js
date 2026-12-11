@@ -266,8 +266,17 @@ const KEY_ACTIONS = {
 
 document.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey) return;
-  if (!started || over) return;
   const key = event.key.toLowerCase();
+  // Native button activation can also repeat. When a drop ends the game,
+  // the same held key must not activate the newly focused result button.
+  if (event.repeat && (
+    (event.target === hardDropButton && key === 'enter') ||
+    (over && event.target === overlayButton && (key === 'enter' || key === ' '))
+  )) {
+    event.preventDefault();
+    return;
+  }
+  if (!started || over) return;
   const action = KEY_ACTIONS[key];
   if (!action) return;
   // Only the focused board owns gameplay keys. P also works on the
@@ -276,6 +285,7 @@ document.addEventListener('keydown', event => {
   if (event.target !== canvas && !(key === 'p' && onPauseControl)) return;
   if (event.repeat && key === 'p') return;
   event.preventDefault();
+  if (event.repeat && action === doHardDrop) return;
   action();
 });
 
