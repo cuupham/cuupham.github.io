@@ -1,0 +1,177 @@
+/* Frame for a genuine DOM play surface or the butterfly garden. The original
+   deck remains the controller's viewport/focus boundary. */
+.game-page:has(> .reaction-dom-game) { padding-block-start: .5rem; }
+.reaction-dom-game[data-game-frame] {
+  --dom-height-limit: max(12rem, calc(100svh - 17.25rem));
+  --dom-board: var(--dom-board-max);
+  --game-frame-max: calc(var(--dom-board-max) + 14rem);
+  --game-cta-height: var(--touch);
+}
+.reaction-dom-game[data-game-frame] > .game-frame {
+  --game-frame-width: calc(var(--dom-board) + 2 * (.375rem + 1px));
+  grid-template-areas: "title" "stats" "board" "tools";
+  align-items: start;
+}
+.reaction-dom-game .game-frame > .game-heading { grid-area: title; margin: 0; }
+.reaction-dom-game h1 {
+  font-size: clamp(1.125rem, 3vw, 2rem);
+  font-weight: var(--weight-ui, 600);
+  letter-spacing: normal;
+}
+.reaction-dom-game :is(.game-meta, .game-objective) { display: none; }
+.reaction-dom-game .game-frame > .play-area { grid-area: board; }
+.reaction-dom-game .play-area > canvas { display: block; inline-size: 100%; block-size: auto; }
+
+.reaction-dom-game .dom-stats {
+  grid-area: stats;
+  grid-template-columns: repeat(var(--dom-stat-count, 4), minmax(0, 1fr));
+  border-radius: var(--control-radius);
+  gap: 0;
+  padding: 0;
+  margin: 0;
+}
+.dom-stats-five { --dom-stat-count: 5; }
+.dom-stats .stat-chip {
+  min-inline-size: 0;
+  min-block-size: 0;
+  padding: .375rem .0625rem;
+  gap: .125rem;
+  border: 0;
+  border-radius: 0;
+  align-content: center;
+  text-align: center;
+  background: transparent;
+}
+.dom-stats .stat-chip + .stat-chip { border-inline-start: 1px solid var(--dom-stat-divider, var(--line)); }
+.dom-stats .stat-chip > span { font-size: .6875rem; letter-spacing: normal; }
+.dom-stats .stat-chip output {
+  font-size: clamp(.8125rem, 3.65vw, 1.375rem);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dom-tools, .dom-tools-direct { grid-area: tools; }
+.dom-tools { display: grid; gap: .1875rem; }
+.reaction-dom-game .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(var(--dom-controls, 3), minmax(var(--touch), 1fr));
+  align-items: stretch;
+  gap: .1875rem;
+  margin: 0;
+}
+.reaction-dom-game .game-toolbar > :is(button, a) {
+  min-inline-size: var(--touch);
+  inline-size: 100%;
+  margin: 0;
+  padding-inline: .125rem;
+  font-size: .8125rem;
+  text-align: center;
+  white-space: normal;
+}
+.dom-feedback {
+  min-block-size: calc(2lh + .25rem);
+  padding: .125rem .25rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.reaction-dom-game .game-overlay {
+  grid-template-columns: minmax(0, min(100%, 25rem));
+  padding: .375rem;
+}
+.reaction-dom-game .overlay-panel { gap: .375rem; padding: .625rem; }
+.reaction-dom-game .game-end-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  inline-size: min(100%, 15rem);
+  gap: .25rem;
+}
+.reaction-dom-game .game-end-links > a {
+  min-inline-size: 0;
+  min-block-size: var(--touch);
+  padding-inline: .25rem;
+  text-align: center;
+}
+.reaction-dom-game [data-game-end] .game-end-record { display: none; }
+.reaction-dom-game:has([data-game-end]:not([hidden]))
+  .game-toolbar > :is(.game-toolbar-library, [data-game-restart]) { visibility: hidden; }
+/* The overlay already displays the verdict. Retain the status for AT. */
+.bat-buom-game:has([data-phase="finished"]) .dom-feedback {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  min-block-size: 0;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.reaction-dom-game .game-frame-intro > h2 { margin-block: 0 .25rem; }
+.reaction-dom-game .game-frame-intro > p { margin-block: 0 1rem; }
+
+@media (max-width: 39.99rem) {
+  .game-page:has(> .reaction-dom-game) { --gutter: .75rem; }
+  .reaction-dom-game .game-breadcrumb [aria-current="page"] { display: none; }
+}
+
+@media (min-width: 42rem) and (min-height: 50.01rem), (orientation: portrait) and (min-width: 42rem) {
+  .reaction-dom-game[data-game-frame] > .game-frame {
+    grid-template-areas: "title stats" "board board" "tools tools";
+    grid-template-columns: minmax(10rem, 1fr) minmax(0, 2fr);
+    align-items: center;
+  }
+  .dom-tools { grid-template-columns: 21rem minmax(0, 1fr); align-items: center; }
+  .dom-tools-direct { max-inline-size: 21rem; }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 50rem) {
+  .reaction-dom-game[data-game-frame] {
+    --dom-height-limit: max(10rem, calc(100svh - var(--dom-reserve-landscape, 5rem)));
+    --game-cta-width: 8.5rem;
+  }
+  .reaction-dom-game .game-breadcrumb { display: none; }
+  .reaction-dom-game[data-game-frame] > .game-frame {
+    --game-frame-gap: .25rem;
+    --game-frame-padding: .25rem;
+    --game-frame-width: calc(var(--dom-board) + 16rem);
+    grid-template-areas: "title board tools" "stats board tools";
+    grid-template-columns: minmax(0, 1fr) min(calc(100% - 12rem), var(--dom-board)) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .reaction-dom-game h1 { font-size: 1.125rem; }
+  .reaction-dom-game .dom-stats { grid-template-columns: minmax(0, 1fr); }
+  .dom-stats .stat-chip { padding-block: .25rem; }
+  .dom-stats .stat-chip + .stat-chip {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--dom-stat-divider, var(--line));
+  }
+  .dom-stats .stat-chip output { font-size: 1rem; }
+  .dom-stats-five .stat-chip {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    gap: .25rem;
+    padding: .3125rem .1875rem;
+    text-align: start;
+  }
+  .dom-stats-five .stat-chip output { justify-self: end; font-size: .9375rem; }
+  /* Full Vietnamese labels and a two-digit clock share narrow companions
+     without intersecting or abbreviating the time remaining. */
+  .dom-stats-five .stat-chip:has(#time) {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+    gap: .125rem;
+  }
+  .dom-stats-five #time { justify-self: center; }
+  .reaction-dom-game .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .dom-feedback { min-block-size: calc(3lh + .25rem); }
+  .reaction-dom-game .overlay-panel { gap: .25rem; padding: .375rem; }
+  .reaction-dom-game .overlay-sub { font-size: .875rem; }
+  .reaction-dom-game[data-game-frame]:fullscreen { --dom-height-limit: max(10rem, calc(100svh - 1.75rem)); }
+}
+
+@media (min-width: 48rem) {
+  .reaction-dom-game[data-game-frame] { --dom-reserve-landscape: 5.75rem; }
+}

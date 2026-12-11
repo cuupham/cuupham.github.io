@@ -1,7 +1,9 @@
-.bat-buom-page { padding-block-start: .5rem; }
-
-.bat-buom-game[data-game-id] {
-  --game-inline-limit: 42rem;
+/* Manga garden palette, scenery, canvas and native help dialog. */
+.bat-buom-game[data-game-frame] {
+  --dom-board-max: 45rem;
+  --dom-board: min(var(--dom-board-max), calc(var(--dom-height-limit) * 6 / 5));
+  --dom-controls: 4;
+  --game-frame-border: var(--garden-edge);
   --garden-paper: #fff5e7;
   --garden-panel: #f3e5d7;
   --garden-ink: #263747;
@@ -13,8 +15,6 @@
   --game-cta-bg: #9b3f59;
   --game-cta-hover: #7d3048;
   --game-cta-active: #68263a;
-  --butterfly-gap: clamp(.375rem, 1vw, .875rem);
-  --butterfly-field: min(100%, calc(max(12rem, 100svh - 12rem) * 6 / 5));
 }
 
 [data-theme="dark"] .bat-buom-game[data-game-id] {
@@ -28,20 +28,7 @@
   --garden-wash: #38565a;
 }
 
-.bat-buom-game .game-heading { margin-block-end: .625rem; }
-.bat-buom-game :is(.game-meta, .game-objective) { display: none; }
-
-.bat-buom-deck {
-  display: grid;
-  grid-template: "stats" auto "board" auto "actions" auto / minmax(0, 1fr);
-  width: min(100%, var(--butterfly-field));
-  margin-inline: auto;
-  align-items: start;
-  gap: var(--butterfly-gap);
-}
-
 .bat-buom-deck .play-area {
-  grid-area: board;
   min-inline-size: 0;
   border-radius: var(--control-radius);
   isolation: isolate;
@@ -50,54 +37,16 @@
 }
 
 .bat-buom-deck .bat-buom-hud {
-  grid-area: stats;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  padding: 0;
-  margin: 0;
-  border-radius: var(--control-radius);
+  --dom-stat-divider: var(--garden-edge);
   border-color: var(--garden-edge);
   background: var(--garden-paper);
   box-shadow: inset 0 2px var(--garden-print);
 }
 
-.bat-buom-hud .stat-chip {
-  min-inline-size: 0;
-  min-block-size: 0;
-  padding: .375rem .125rem;
-  gap: .125rem;
-  border: 0;
-  border-radius: 0;
-  align-content: center;
-  text-align: center;
-  background: transparent;
-  color: var(--garden-ink);
-}
 
-.bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--garden-edge); }
-.bat-buom-hud .stat-chip > span { letter-spacing: normal; color: var(--garden-muted); }
-.bat-buom-hud .stat-chip output { font-size: clamp(.9375rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
-.bat-buom-hud #time { white-space: nowrap; }
-
-.bat-buom-side { grid-area: actions; min-width: 0; }
-.bat-buom-side .game-toolbar {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  align-items: stretch;
-  gap: .25rem;
-  margin: 0;
-}
-.bat-buom-side .game-toolbar > :is(a, button) {
-  min-height: var(--touch);
-  min-width: var(--touch);
-  width: 100%;
-  margin: 0;
-  padding: .1875rem .25rem;
-  text-align: center;
-  text-decoration: none;
-  white-space: normal;
-  line-height: 1.2;
-}
+.bat-buom-hud .stat-chip { color: var(--garden-ink); }
+.bat-buom-hud .stat-chip > span { color: var(--garden-muted); }
+.bat-buom-status { color: var(--garden-muted); }
 
 .bat-buom-game :is(.game-toolbar > :is(a, button), .game-end-links > a, .bat-buom-help button) {
   border-color: var(--garden-edge);
@@ -121,38 +70,8 @@
   box-shadow: inset 0 2px var(--garden-edge);
 }
 
-.bat-buom-deck:has([data-phase="finished"]) {
-  .game-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .game-toolbar > :is(.game-toolbar-library, [data-game-restart]),
-  .game-end-record { display: none; }
-  /* Leave the final live text for assistive tech; the result already says it visually. */
-  .bat-buom-status {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    min-height: 0;
-    padding: 0;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-}
-
-.bat-buom-side .bat-buom-status {
-  min-height: 2.7em;
-  margin: .375rem 0 0;
-  color: var(--garden-muted);
-  font-size: var(--font-sm);
-  line-height: 1.35;
-}
-
-.bat-buom-deck .game-overlay {
-  grid-template-columns: minmax(0, min(100%, 26rem));
-  padding: .375rem;
-  background: #17343a6b;
-}
+.bat-buom-deck .game-overlay { background: #17343a6b; }
 .bat-buom-deck .overlay-panel {
-  padding: .625rem;
-  gap: .375rem;
   border-color: var(--garden-edge);
   background: var(--garden-paper);
   color: var(--garden-ink);
@@ -160,80 +79,7 @@
 }
 .bat-buom-deck .overlay-panel [data-game-cta]:focus-visible { outline-color: var(--garden-focus); }
 .bat-buom-deck .overlay-panel .overlay-sub { color: var(--garden-muted); }
-.bat-buom-deck .game-end-links:not([hidden]) {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: stretch;
-  gap: .25rem;
-}
-.bat-buom-deck .game-end-links > a { line-height: 1.2; text-align: center; }
-.bat-buom-deck .game-end-links > a { padding-inline: .4375rem; }
-
-@media (max-width: 39.99rem) {
-  .bat-buom-page { --gutter: .75rem; }
-  .bat-buom-game[data-game-id] { --game-cta-height: var(--touch); }
-  .bat-buom-game .game-breadcrumb [aria-current="page"] { display: none; }
-  .bat-buom-hud .stat-chip > span { font-size: .6875rem; white-space: nowrap; }
-}
-
-@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .bat-buom-game[data-game-id] {
-    --game-inline-limit: 70rem;
-    --butterfly-rail: clamp(7rem, 14vw, 11.5rem);
-    --butterfly-field: min(45rem, calc(max(13rem, 100svh - 11.75rem) * 6 / 5));
-  }
-
-  .bat-buom-deck {
-    grid-template: "stats board actions" auto / var(--butterfly-rail) minmax(0, 1fr) var(--butterfly-rail);
-    width: min(100%, calc(var(--butterfly-field) + 2 * (var(--butterfly-rail) + var(--butterfly-gap))));
-  }
-
-  .bat-buom-deck .bat-buom-hud { grid-template-columns: minmax(0, 1fr); }
-  .bat-buom-hud .stat-chip { padding-block: .625rem; }
-  .bat-buom-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--garden-edge); }
-
-  .bat-buom-deck .bat-buom-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
-  .bat-buom-deck:has([data-phase="finished"]) .game-toolbar > .bat-buom-help-link { grid-row: 3; }
-  .bat-buom-deck:has([data-phase="finished"]) .game-toolbar > .game-fullscreen { grid-row: 4; }
-  .bat-buom-side .game-toolbar { grid-auto-rows: minmax(var(--touch), auto); }
-  .bat-buom-side .bat-buom-status {
-    padding: .5rem;
-    border: 1px solid var(--garden-edge);
-    border-radius: var(--control-radius);
-    background: var(--garden-paper);
-  }
-}
-
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .bat-buom-game[data-game-id] {
-    --game-cta-height: var(--touch);
-    --game-cta-width: 8.5rem;
-    --butterfly-rail: clamp(6.75rem, 16vw, 9rem);
-    --butterfly-reserve: 4.75rem;
-    --butterfly-field: calc(max(11rem, 100svh - var(--butterfly-reserve)) * 6 / 5);
-  }
-
-  /* Native 6:5 board uses the stable viewport; retracting browser bars
-     must not change the position of a moving target under a finger. */
-  .bat-buom-game .game-breadcrumb { display: none; }
-  .bat-buom-game .game-heading { position: absolute; clip-path: inset(50%); }
-  .bat-buom-hud .stat-chip { padding-block: .375rem; }
-  .bat-buom-hud .stat-chip > span { font-size: .6875rem; }
-  .bat-buom-hud .stat-chip output { font-size: 1rem; }
-  .bat-buom-side .bat-buom-status { font-size: .8125rem; }
-  .bat-buom-deck .game-overlay .overlay-sub { font-size: .875rem; }
-}
-
-@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
-  .bat-buom-game[data-game-id] { --butterfly-reserve: 5.5rem; }
-}
-
-.bat-buom-game[data-game-id]:fullscreen { padding-block: .5rem; }
-.bat-buom-game[data-game-id]:fullscreen .bat-buom-deck { margin-block-start: .25rem; }
-
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .bat-buom-game[data-game-id]:fullscreen { --butterfly-reserve: 1.5rem; }
-}
+.bat-buom-deck .game-end-links > a { line-height: 1.2; }
 
 .bat-buom-garden {
   position: absolute;
