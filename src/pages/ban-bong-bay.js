@@ -8,6 +8,8 @@ const STORAGE_KEY = 'tobirift:ban-bong-bay:best';
 const ROUND_MS = 60000;
 const MAX_LIVES = 3;
 const BALLOON_POINTS = 10;
+const BURST_MS = 220;
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const COLORS = ['#ff6888', '#49d8ca', '#ffca59', '#bb9cff', '#6cb6ff'];
 const ARROWS = {
   ArrowLeft: [-1, 0],
@@ -162,16 +164,43 @@ function drawTarget({ bomb, x, y, radiusX, radiusY, color }) {
 function draw(now) {
   ctx.clearRect(0, 0, width, height);
   for (const target of targets) drawTarget(target);
-  for (const { x, y, color, until } of bursts) {
-    const remaining = Math.max(0, (until - now) / 220);
-    ctx.globalAlpha = remaining;
+  for (const { x, y, color, bomb, until } of bursts) {
+    const remaining = Math.max(0, (until - now) / BURST_MS);
+    const staticCue = reducedMotion.matches;
+    const radius = staticCue ? 21 : 14 + 27 * (1 - remaining);
+    ctx.save();
+    ctx.globalAlpha = staticCue ? 1 : Math.min(1, remaining * 2);
     ctx.beginPath();
-    ctx.arc(x, y, 14 + 27 * (1 - remaining), 0, Math.PI * 2);
+    if (bomb) {
+      // A broken angular mark reads differently even without the color.
+      ctx.moveTo(x - radius, y - radius * .45);
+      ctx.lineTo(x - radius * .56, y - radius);
+      ctx.lineTo(x - radius * .2, y - radius * .62);
+      ctx.moveTo(x + radius * .2, y + radius * .62);
+      ctx.lineTo(x + radius * .56, y + radius);
+      ctx.lineTo(x + radius, y + radius * .45);
+    } else {
+      ctx.arc(x, y, radius, 0, Math.PI * 2);
+    }
     ctx.lineWidth = 3;
     ctx.strokeStyle = color;
     ctx.stroke();
+
+    const label = bomb ? '−1 mạng' : `+${BALLOON_POINTS}`;
+    const inset = bomb ? 63 : 31;
+    const labelX = Math.max(inset, Math.min(width - inset, x));
+    const labelY = Math.max(22, Math.min(height - 22, y - 27));
+    ctx.font = '700 24px system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = 5;
+    ctx.strokeStyle = '#19263d';
+    ctx.fillStyle = '#fff9eb';
+    ctx.strokeText(label, labelX, labelY);
+    ctx.fillText(label, labelX, labelY);
+    ctx.restore();
   }
-  ctx.globalAlpha = 1;
   if (keyboardAim) {
     const { x, y } = keyboardAim;
     ctx.beginPath();
@@ -262,6 +291,10 @@ function startRound() {
 function finishRound(timedOut) {
   playing = false;
   cancelAnimationFrame(frameId);
+  if (bursts.length) {
+    bursts = [];
+    draw(performance.now());
+  }
   if (timedOut) beep(460, 145, .43);
 
   playArea.dataset.phase = 'finished';
@@ -294,7 +327,7 @@ function shoot({ x, y }) {
   if (index === -1) return;
 
   const [target] = targets.splice(index, 1);
-  bursts.push({ x: target.x, y: target.y, color: target.color, until: now + 220 });
+  bursts.push({ x: target.x, y: target.y, color: target.color, bomb: target.bomb, until: now + BURST_MS });
   openAudio();
   if (target.bomb) {
     lives -= 1;
