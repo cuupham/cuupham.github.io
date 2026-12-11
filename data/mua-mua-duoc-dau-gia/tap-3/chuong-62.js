@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy, cô gấp mẫu màu vào hồ sơ chi chưa thực hiện. Bản đồ trên tường vẫn nhạt như cũ. Phần kinh phí không nhìn thấy trên tường đã có một người khác nhận trách nhiệm giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi trả lại mẫu bản đồ màu trước khi quyết định không in lô mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

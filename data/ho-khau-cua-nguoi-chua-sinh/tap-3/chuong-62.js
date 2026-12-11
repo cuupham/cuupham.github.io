@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cậu dịch dấu trả sách sang bên để hai nét không chồng nhau. Miên nhìn khoảng giấy vừa trống, lần đầu thấy một hạn được giữ mà không cần ai trong nhà phải để cả ngày của mình ở chế độ chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên treo lịch bếp cạnh hũ gạo, còn Túc đánh dấu ngày trả sách của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trưa, An nhìn tấm ảnh hai lỗ bắt. Cô hỏi đó có phải chỗ gắn ghế không. Anh đáp chưa biết, rồi nhờ Tín gửi ảnh cùng mã toa để xin bản vẽ đúng đời. An kéo ngón tay khỏi ảnh, mở vở riêng. Kha nhận ra mình có thể để một câu hỏi nằm yên qua bữa, thay vì bắt cả nhà sống trong lời đoán của anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn hai lỗ bắt trên vách, còn Tín chụp lại cùng một chiếc thước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
