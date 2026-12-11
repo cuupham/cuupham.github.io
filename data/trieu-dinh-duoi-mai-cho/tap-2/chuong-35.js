@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nhạn nghe em kể tiền bù lúc chợ vãn. Cô chừa cho cậu một khoảng trên mặt bàn để tự ghi túi riêng đã bớt bao nhiêu. Trên dòng giá ghé thuyền, Khuê gạch đi chữ “đều”, để nguyên giá của lượt hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Khuê nâng quai rá rau từ phiến đá ráo để bà bán rau nhận và xoay về phía đường cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

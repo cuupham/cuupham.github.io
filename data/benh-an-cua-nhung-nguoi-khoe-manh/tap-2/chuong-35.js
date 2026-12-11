@@ -28,3 +28,18 @@ export const CHUONG = {
     "Qua cọc, Tâm treo bút vào gáy sổ. Trang dành cho ảnh còn sạch. Anh đã có chỗ gửi yêu cầu và một cái hẹn trả lời, còn người giữ chìa đã trở về với xe dọn kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người quản kho gạt hòn đá khỏi rãnh, Tâm lùi tránh chỗ bùn khi nước bắt đầu chảy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
