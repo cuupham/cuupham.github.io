@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở đầu trang anh chừa khoảng để người tới tự chỉ đường. Một số người có thể đưa câu chuyện đến sát bệ, một số chỉ đến chỗ được bảo quay về. Kể từ giờ cả hai đều có chỗ để bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đứng nép bên cửa để người chờ lượt nghe riêng đi vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

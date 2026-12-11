@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cậu chọn canh cà chua, đưa chị hai quả đã mua trên đường. Miên lấy nồi, nhờ cậu nhặt phần cuống khi rảnh. Chìa nhà treo ở chiếc móc lệch vẫn chia đủ chỗ cho hai người; mỗi người có thể ra ngoài làm việc của mình, rồi tự mở cửa trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương chỉ góc bàn khô cho Túc đặt tờ hướng dẫn và mẫu trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

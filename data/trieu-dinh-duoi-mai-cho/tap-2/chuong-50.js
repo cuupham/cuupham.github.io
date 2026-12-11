@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu xách bao nhẹ tênh tới đầu đường, dừng lại để một người mang quang rỗng qua cửa. Nhạn đợi anh ta hạ đòn lên ván rồi đặt ghế vào trong. Một lúc sau, người ấy nhấc quang đi, và mặt ván lại trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua đặt bao gạo buộc dây đỏ vào rá rồi nhường lối ở đầu dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
