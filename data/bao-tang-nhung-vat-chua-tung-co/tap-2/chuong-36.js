@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh cùng người làm công đặt thùng thường lại nơi chủ chỉ, chừa lối vào ngăn. Chưa có tủ gốm nào mở. Nhưng đường tới ổ khóa không còn nằm trên nét bút liền của anh; nó có cạnh cửa, đồ cản và một người đã phải đi làm đúng giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi theo hướng Hạnh chỉ; qua khe cửa thấy sân, còn chỗ ổ khóa bị mép cửa che.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hảo ghi nguồn chép và phần che, bảo ngày mai bà sẽ xin tìm cuống theo nơi phát hành trước. Tâm mở tờ hình đường, thêm một câu hỏi về đường xe xuống, chừa nguyên khoảng trống ở chân dốc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang giấy đặt túi vải che dòng địa chỉ và giữ quai túi để Hảo, Tâm chỉ xem hàng giao vật liệu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

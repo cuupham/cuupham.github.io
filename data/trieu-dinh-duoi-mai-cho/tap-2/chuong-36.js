@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhạn nhặt chiếc lá rơi dưới ghế khi hai người đã đi. Trên bàn cân còn một giọt nước hình tròn, cô thấm khô bằng góc giẻ rồi đợi mặt bàn ráo mới đặt hộp lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rau lựa lá trên mẹt đặt ở đầu gối, để riêng lá úa vào rá bên ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

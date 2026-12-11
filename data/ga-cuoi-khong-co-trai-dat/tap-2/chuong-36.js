@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đèn hành lang bật theo ca tối. Kha về toa kiểm nôi như thường lệ, nghe tiếng bút Tín ghi bàn giao phía sau. Vạch kim đã trở lại đúng mức, nhưng lần này anh để nó ở trong sổ điện, không kéo nó thành đường chạy trên bản đồ. Họ đã sửa được một chỗ hỏng và giữ nguyên quyền chờ khi chưa trả nổi phần tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong lượt thử lại nhánh điện, Kha quan sát người trực công tắc dừng từ vùng quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
