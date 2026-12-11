@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy, một nhóm chốt đủ công và phí để nhận điều kiện bến tới ngày hai mươi; bàn ga xác nhận, giờ cùng khoản phải trả nằm trên phiếu. Kha treo nó sau bản đang dùng. Lối ở lại đã được trả giá và giữ chỗ thật. Từ đó, bất kỳ quyết định dùng bộ lọc nào cũng phải đáng làm, không thể nấp sau câu họ chẳng còn lựa chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đọc rồi ký phần đối phiếu, còn Kha ghi đúng công việc bà nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

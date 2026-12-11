@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô để cậu viết hết rồi mới nhờ xem nồi nước. Một cái ghế đã mất ở buổi đọc không lấy lại được, nhưng khoảng bàn tối nay còn chừa được. Túc gấp sách khi tự thấy đủ, cùng chị dọn bữa ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc nghe dì Sương trả lời bên rổ rau ở quán, không ghi thêm số của dì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
