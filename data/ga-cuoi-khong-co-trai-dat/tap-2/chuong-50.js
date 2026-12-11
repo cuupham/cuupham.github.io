@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở toa sáu, anh kiểm vạch chứng, khóa tủ dụng cụ rồi ngồi xuống cạnh con. Tám toa vẫn ở đây, biên ghép không tăng, món nợ Bến Tro còn nguyên. Trên ảnh, ô sáng phía bên kia không còn là một căn nhà tưởng tượng; nó là chỗ họ đã tới bằng máy, từ đó bắt đầu hỏi điều kiện cho người. An đặt bình nước giữa hai cha con. Kha rót tới vạch cho cô, phần còn lại để nguyên trong bình, đợi ngày mai được trả lời bằng những thứ có thể chia thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha rót nước cho An khi hai cha con ngồi cạnh nhau trong toa sáu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

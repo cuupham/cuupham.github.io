@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến bữa, ba chiếc bát được đặt quanh mâm nhà Đào. Túi giấy cũ nằm đúng chỗ chị cất, tờ việc hôm nay ở phần riêng, hòm Thêu còn mốc tính lại ngày mười bảy. Cô ngồi xuống khi cơm vừa xới; tối này có phần mình đã hỏi, còn các chỗ trống trên giấy được để qua đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu gỡ chỗ vạt áo mắc ở nút sau khi dì Bến đưa áo về phía cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
