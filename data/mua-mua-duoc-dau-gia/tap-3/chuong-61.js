@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước giờ về, cô cất bản chào nhận định sớm chưa gửi vào ngăn dưới. Trên bàn còn bản đề nghị có nhiều người được quyền nói không hơn hôm qua. Lần đầu tiên, đó chính là phần khiến nó có thể dùng được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cất bản chào chưa gửi xuống ngăn bàn và để bản đề nghị mới trên mặt bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
