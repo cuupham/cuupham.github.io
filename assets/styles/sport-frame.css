@@ -1,0 +1,198 @@
+/* Keep the controller's original play-area, canvas and measured deck intact. */
+.sport-frame-game[data-game-frame] > .game-frame {
+  --game-frame-padding: .25rem;
+  --game-frame-gap: .25rem;
+}
+.sport-frame-game .game-breadcrumb { display: none; }
+.sport-frame-game .game-frame-intro > :is(h2, p) { margin-block: 0 .625rem; }
+.sport-frame-game .game-frame-intro > .game-meta { margin-block: 0 .625rem; }
+.sport-frame-game .game-frame-intro > .game-objective,
+.sport-frame-game .game-frame-intro > .game-meta > :is([data-game-record], [data-game-played], .game-guide-link) { display: none; }
+.sport-frame-game .sport-frame-cue {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.35;
+}
+.sport-frame-game .game-toolbar > :is(a, button) {
+  min-inline-size: var(--touch);
+  min-block-size: var(--touch);
+  padding-inline: .25rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+
+/* Basketball: opening mode and the actual angle/power fieldset share a frame
+   with the court. Short landscapes prioritize the readable court and aim. */
+.nem-bong-ro-game[data-game-frame] > .game-frame {
+  --game-frame-background: var(--basket-inset);
+  --game-frame-border: var(--basket-edge);
+  position: relative;
+}
+.nem-bong-ro-game .game-frame > .nem-bong-ro-intro { margin: 0; }
+.nem-bong-ro-game .game-frame .game-heading { margin: 0; }
+.nem-bong-ro-game .game-frame .game-heading h1 { font-size: clamp(1.25rem, 3.8vw, 2.25rem); }
+.nem-bong-ro-game .game-frame .nem-bong-ro-mode { margin: 0; }
+.nem-bong-ro-game .game-frame > .game-toolbar { gap: .25rem; }
+.nem-bong-ro-game .game-frame-intro .nem-bong-ro-guide { width: 100%; }
+
+@media (orientation: portrait), (width < 35rem) {
+  .nem-bong-ro-game .game-frame > .nem-bong-ro-intro { display: grid; gap: .25rem; }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height > 25rem) {
+  .nem-bong-ro-game .game-frame > .nem-bong-ro-intro {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .375rem 1rem;
+  }
+}
+@media (orientation: landscape) and (width >= 48rem) and (height > 31rem) {
+  .nem-bong-ro-game[data-game-frame] { --game-frame-max: 82rem; }
+  .nem-bong-ro-game .game-frame > .nem-bong-ro-intro { justify-content: center; }
+  .nem-bong-ro-game .nem-bong-ro-deck {
+    --basket-compact-guide: initial;
+    --basket-outer-rail: clamp(10rem, 14vw, 13rem);
+    grid-template: "stats court aim" auto / var(--basket-outer-rail) minmax(0, 1fr) var(--basket-outer-rail);
+    width: 100%;
+  }
+  .nem-bong-ro-game .nem-bong-ro-deck .nem-bong-ro-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nem-bong-ro-game .nem-bong-ro-hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+  .nem-bong-ro-game .nem-bong-ro-hud .stat-chip:nth-child(n + 3) { border-block-start: 1px solid var(--basket-edge); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 25rem) {
+  .nem-bong-ro-game[data-game-frame] {
+    --basket-viewport-reserve: 8.375rem;
+  }
+  .nem-bong-ro-game .game-frame > .nem-bong-ro-intro { grid-row: 2; }
+  .nem-bong-ro-game .game-frame > .nem-bong-ro-deck { grid-row: 1; }
+  .nem-bong-ro-game .game-frame > .game-toolbar { grid-row: 3; }
+  .nem-bong-ro-game .game-frame > .nem-bong-ro-intro .game-heading h1 { font-size: 1.25rem; }
+  .nem-bong-ro-game:has(#play-area[data-phase="ready"]) .game-frame > .nem-bong-ro-intro {
+    position: absolute;
+    display: grid;
+    gap: .5rem;
+    width: var(--basket-controls-width);
+    padding: .5rem;
+    border: 1px solid var(--basket-edge);
+    border-radius: var(--control-radius);
+    background: var(--basket-paper);
+    color: var(--basket-ink);
+    box-shadow: inset 0 2px var(--basket-seam), 0 3px var(--basket-shadow);
+    grid-row: auto;
+    inset-block-start: .3125rem;
+    inset-inline-end: calc((100% - var(--basket-deck-width)) / 2 + .3125rem);
+    z-index: 1;
+  }
+  .nem-bong-ro-game:has(#play-area[data-phase="ready"]) .nem-bong-ro-mode { display: grid; width: 100%; min-width: 0; }
+  .nem-bong-ro-game:has(#play-area[data-phase="ready"]) #basket-mode { width: 100%; min-width: 0; padding-inline: .4375rem; font-size: .75rem; }
+  .nem-bong-ro-game:has(#play-area[data-phase="ready"]) .nem-bong-ro-aim { display: none; }
+  .nem-bong-ro-game .nem-bong-ro-deck {
+    --basket-compact-guide: strip;
+    gap: var(--basket-gap);
+  }
+  .nem-bong-ro-game .nem-bong-ro-hud > .game-guide-link { min-height: var(--touch); }
+  .nem-bong-ro-game .nem-bong-ro-aim { padding: .375rem; }
+  .nem-bong-ro-game .nem-bong-ro-controls { gap: .25rem; }
+  .nem-bong-ro-game .nem-bong-ro-actions { align-items: stretch; }
+  .nem-bong-ro-game .nem-bong-ro-actions button { align-self: stretch; }
+}
+
+/* The opening mode panel leaves room for tools below it. During play the
+   toolbar uses the same rail only when the round feedback can fit above it. */
+@media (orientation: landscape) and (width >= 35rem) and (height <= 25rem) {
+  .nem-bong-ro-game:has(#play-area[data-phase="ready"]) .game-frame > .game-toolbar {
+    position: absolute;
+    grid-row: auto;
+    inset-block-start: 11.75rem;
+    inset-inline-end: calc((100% - var(--basket-deck-width)) / 2 + .3125rem);
+    width: var(--basket-controls-width);
+  }
+}
+@media (orientation: landscape) and (width >= 35rem) and (22.5rem <= height <= 25rem) {
+  .nem-bong-ro-game:not(:has(#play-area[data-phase="ready"])) .game-frame > .game-toolbar {
+    position: absolute;
+    grid-row: auto;
+    inset-block-start: 15rem;
+    inset-inline-end: calc((100% - var(--basket-deck-width)) / 2 + .3125rem);
+    width: var(--basket-controls-width);
+  }
+}
+
+/* Fruit: narrow landscape now uses the same balanced rails as 640px.
+   The height is a viewport budget rather than a new canvas size. */
+.chat-trai-cay-game[data-game-frame] { --game-cta-height: var(--touch); }
+.chat-trai-cay-game[data-game-frame] > .game-frame { --game-frame-width: calc(var(--fruit-stage) + .625rem); }
+.chat-trai-cay-game .fruit-slice-deck { width: 100%; margin: 0; }
+.chat-trai-cay-game .fruit-slice-summary .game-heading h1 { font-size: clamp(1.25rem, 3.7vw, 2.25rem); }
+.chat-trai-cay-game .fruit-slice-side .game-toolbar { grid-template-columns: repeat(3, minmax(var(--touch), 1fr)); }
+.chat-trai-cay-game .fruit-slice-side .game-toolbar > .game-fullscreen { width: 100%; }
+.chat-trai-cay-game .fruit-slice-side .sport-frame-cue span { display: block; }
+.chat-trai-cay-game .fruit-slice-side .fruit-slice-feedback { min-block-size: calc(2.5em + .5rem + 2px); }
+.chat-trai-cay-game .game-frame-intro .fruit-slice-guide {
+  padding: .625rem;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  font-size: .875rem;
+}
+@media (orientation: landscape) and (width >= 35rem), (width >= 64rem) and (height >= 42rem) {
+  .chat-trai-cay-game[data-game-frame] {
+    --fruit-stage: min(45rem, (100svh - 5.25rem) * 600 / 460);
+    --fruit-rail: clamp(6.75rem, 17vw, 13rem);
+  }
+  .chat-trai-cay-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--fruit-stage) + 2 * (var(--fruit-rail) + var(--fruit-gap) + .3125rem));
+  }
+  .chat-trai-cay-game .fruit-slice-deck {
+    grid-template-columns: var(--fruit-rail) minmax(0, 1fr) var(--fruit-rail);
+    align-items: start;
+  }
+  .chat-trai-cay-game .fruit-slice-deck .game-overlay { position: absolute; background: #102b2b61; }
+  .chat-trai-cay-game .fruit-slice-summary .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chat-trai-cay-game .fruit-slice-summary .hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+  .chat-trai-cay-game .fruit-slice-summary .hud .stat-chip:nth-child(n + 3) { border-block-start: 1px solid var(--line); }
+  .chat-trai-cay-game .fruit-slice-side .game-toolbar { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
+  .chat-trai-cay-game .fruit-slice-side .game-toolbar > [data-game-restart] { grid-column: 1 / -1; grid-row: 2; }
+  .chat-trai-cay-game .fruit-slice-side .game-toolbar > .game-fullscreen { grid-column: 2; }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 25rem) {
+  .chat-trai-cay-game .fruit-slice-summary .game-heading h1 { font-size: 1.125rem; }
+  .chat-trai-cay-game .fruit-slice-summary .hud .stat-chip > span { font-size: .6875rem; }
+  .chat-trai-cay-game .fruit-slice-summary .hud #time-left { min-block-size: 0; font-size: .8125rem; }
+}
+.chat-trai-cay-game[data-game-frame]:fullscreen { --fruit-stage: min(49rem, (100svh - 2rem) * 600 / 460); }
+
+/* Tower: a single play frame keeps the original 9:10 board
+   and its geometry entirely separate from the left/right UI. */
+.xay-thap-game[data-game-frame] > .game-frame {
+  --game-frame-width: calc(var(--tower-field) + .625rem);
+}
+.xay-thap-game .game-frame > .tower-deck { width: 100%; }
+.xay-thap-game .game-frame .game-heading h1 { font-size: clamp(1.25rem, 3.8vw, 2.25rem); }
+.xay-thap-game .tower-side .sport-frame-cue { margin-block-start: .375rem; }
+.xay-thap-game .game-frame-intro .game-meta { display: flex; }
+.xay-thap-game:has(#game-overlay[data-game-end]:not([hidden]))
+  .tower-side .game-toolbar > :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .xay-thap-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--tower-field) + 2 * (var(--tower-rail) + var(--tower-gap) + .3125rem));
+  }
+  .xay-thap-game .game-frame > .tower-deck {
+    grid-template: "stats board tools" max-content "feedback board tools" 1fr /
+      var(--tower-rail) minmax(0, 1fr) var(--tower-rail);
+  }
+  .xay-thap-game .tower-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .xay-thap-game[data-game-frame] { --tower-reserve: 5.5rem; }
+}
+@media (orientation: landscape) and (35rem <= width < 56rem) and (height > 31rem) {
+  .xay-thap-game[data-game-frame] {
+    --tower-field: min(32rem, calc((100svh - 8.875rem) * 9 / 10));
+    --tower-rail: 7rem;
+  }
+  .xay-thap-game .tower-deck .tower-hud { grid-template-columns: minmax(0, 1fr); }
+  .xay-thap-game .tower-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+}

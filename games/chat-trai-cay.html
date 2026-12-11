@@ -46,6 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/chat-trai-cay.css?v=b9dec93c4cbd">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/sport-frame.css?v=1b62609d8f92">
   <script type="module" src="/src/pages/chat-trai-cay.js?v=4c0452e82eb3"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,49 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page fruit-slice-page" data-reveal>
-    <section class="game chat-trai-cay-game" aria-labelledby="game-title" data-game-id="chat-trai-cay" data-fruit-slice-deck>
-      <div class="fruit-slice-deck">
-        <div class="fruit-slice-summary">
-          <div class="game-heading">
-            <h1 id="game-title">Chặt trái cây</h1>
-          </div>
-          <div role="group" class="hud" aria-label="Thông tin ván chơi">
-            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-            <p class="stat-chip"><span>Thời gian</span><output id="time-left" role="timer" aria-live="off">60 giây</output></p>
-            <p class="stat-chip"><span>Mạng</span><output id="lives" aria-live="off">3</output></p>
-            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score" aria-live="off">0</output></p>
-          </div>
-        </div>
-        <div class="play-area chat-trai-cay-board" data-phase="ready">
-          <canvas id="game-canvas" width="600" height="460" tabindex="-1" aria-label="Sân chặt trái cây" aria-describedby="game-hint game-rules"></canvas>
-          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
-            <div class="overlay-panel">
-              <p id="game-status" role="status">Sẵn sàng chơi?</p>
-              <p class="overlay-sub" id="game-summary">Bạn có 60 giây và 3 mạng.</p>
-              <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-              <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
-              <p class="game-end-record" hidden></p>
-              <div class="game-end-links" hidden>
-                <a data-game-next href="/games/cau-ca.html">Trò chơi khác</a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="fruit-slice-side">
-          <p class="fruit-slice-feedback" id="round-status" role="status"></p>
-          <section class="fruit-slice-guide" id="game-guide" tabindex="-1" aria-labelledby="game-guide-heading">
-            <h2 id="game-guide-heading">Cách chơi</h2>
-            <p id="game-hint"><span>Vuốt/kéo để chém.</span> <span>Giữ Space + <span aria-hidden="true">←↑↓→</span><span class="sr-only">phím mũi tên</span></span></p>
-            <p id="game-rules"><span>Trái: +10 điểm.</span> <span>3 trái nhanh +30.</span> <span>Bom: −1 mạng.</span></p>
-          </section>
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-            <button type="button" data-game-restart="restart">Chơi lại</button>
-          </div>
-        </div>
-      </div>
+  <main class="shell game-page fruit-slice-page" data-game-frame-page data-reveal>
+    <section class="game chat-trai-cay-game sport-frame-game" aria-labelledby="game-title" data-game-frame data-game-id="chat-trai-cay" data-fruit-slice-deck>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -112,11 +73,59 @@
           <li aria-current="page">Chặt trái cây</li>
         </ol>
       </nav>
-      <div class="game-meta">
-        <a class="game-category-link" href="/games/?cat=skill#game-library-title">Kỹ Năng</a>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-        <a class="game-guide-link" href="#game-guide">Cách chơi</a>
+      <div class="game-frame">
+        <div class="fruit-slice-deck">
+          <div class="fruit-slice-summary">
+            <div class="game-heading">
+              <h1 id="game-title">Chặt trái cây</h1>
+            </div>
+            <div role="group" class="hud" aria-label="Thông tin ván chơi">
+              <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+              <p class="stat-chip"><span>Thời gian</span><output id="time-left" role="timer" aria-live="off">60 giây</output></p>
+              <p class="stat-chip"><span>Mạng</span><output id="lives" aria-live="off">3</output></p>
+              <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-score" aria-live="off">0</output></p>
+            </div>
+          </div>
+          <div class="play-area chat-trai-cay-board" data-phase="ready">
+            <canvas id="game-canvas" width="600" height="460" tabindex="-1" aria-label="Sân chặt trái cây" aria-describedby="game-hint game-rules"></canvas>
+            <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
+              <div class="overlay-panel">
+                <p id="game-status" role="status">Sẵn sàng chơi?</p>
+                <p class="overlay-sub" id="game-summary">Bạn có 60 giây và 3 mạng.</p>
+                <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+                <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/cau-ca.html">Trò chơi khác</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fruit-slice-side">
+            <p class="fruit-slice-feedback" id="round-status" role="status"></p>
+            <p class="sport-frame-cue"><span>Vuốt/kéo để chém; tránh bom.</span> <span>Giữ Space + mũi tên.</span></p>
+            <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+              <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+              <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+              <button type="button" data-game-restart="restart">Chơi lại</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Chém trái cây để ghi điểm trong 60 giây. Tránh bom để giữ ba mạng.</p>
+        <div class="game-meta">
+          <a class="game-category-link" href="/games/?cat=skill#game-library-title">Kỹ Năng</a>
+          <span data-game-record></span>
+          <span data-game-played hidden>Đã chơi</span>
+          <a class="game-guide-link" href="#game-guide">Cách chơi</a>
+        </div>
+        <section class="fruit-slice-guide" id="game-guide" tabindex="-1" aria-labelledby="game-guide-heading">
+          <h2 id="game-guide-heading">Cách chơi</h2>
+          <p id="game-hint"><span>Vuốt/kéo để chém.</span> <span>Giữ Space + <span aria-hidden="true">←↑↓→</span><span class="sr-only">phím mũi tên</span></span></p>
+          <p id="game-rules"><span>Trái: +10 điểm.</span> <span>3 trái nhanh +30.</span> <span>Bom: −1 mạng.</span></p>
+        </section>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
