@@ -33,3 +33,18 @@ export const CHUONG = {
     "Cô nghĩ tới bức ảnh Oanh đã không gửi: một chỗ ngủ vẫn được giữ ở phía sau cánh cửa, trong khi hồ sơ tiếp tục đi. Buổi chiều này không có thêm bằng chứng ấy, và cô thấy mình vẫn có đủ việc cụ thể để làm ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch036.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh nhúng săm xe vào chậu nước, Miên đợi bên cạnh khi bọt khí nổi lên từ chỗ thủng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch036-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
