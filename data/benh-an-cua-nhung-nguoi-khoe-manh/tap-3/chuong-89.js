@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tâm cất tờ sửa cùng chỗ đọc lại. Hôm trước điều có được là biết một cặp giấy đối đến đâu. Hôm nay việc đó còn dùng được theo lời người đã tự đem giấy. Anh khép ngăn đựng bìa rồi lên bàn nhận khay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đặt bút xuống để người đến đọc từng câu trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

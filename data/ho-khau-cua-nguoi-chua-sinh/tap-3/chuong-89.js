@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi khóa bàn, cô thấy trên bản trình có vết gấp mỏng chạy qua dòng xin chấp thuận. Đã trình và đã được phép cuối cùng không còn nằm chung một câu trong báo cáo quầy. Cô xếp bản trả sau đúng trang ấy, để ngày mai người xét phải đọc cả hai trước khi đặt bút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhìn vết gấp mỏng trên bản trình trước khi khóa bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

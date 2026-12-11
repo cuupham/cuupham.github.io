@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh đặt phiếu cũ vào sau, không sửa tay thành con số dễ chịu hơn. Cuối buổi, hồ sơ cân được ga gửi cùng yêu cầu xác nhận phạm vi tiếp nhận; phiếu đã gửi nằm trên bảng, ô trả lời để trống. Kha về ăn trước khi bữa hết lượt, nghe người phụ kể cái hòm vẫn ở đúng chỗ. Hôm nay họ đã biết chính xác hơn điều mình mang. Cánh cửa phía trước vẫn cần người có trách nhiệm mở, và anh không còn phải đẩy một con số vào chỗ bàn tay ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha lùi phiếu cũ ra phía sau mà không sửa lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
