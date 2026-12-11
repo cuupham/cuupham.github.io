@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trên lịch, cô đánh dấu đã nhận bản xác thực, để mũi tên kế tiếp dừng ở xin trích nội dung. Dòng về nguồn nước vẫn mở cạnh đó. Chiều nay cô sẽ gọi đúng người có quyền duyệt tiền, mang theo bảng thiếu chứ không mang tên một kho để trấn an gia đình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ký nhận bản sao khi người trực lưu trữ đưa phiếu bàn giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
