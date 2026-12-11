@@ -24,3 +24,18 @@ export const CHUONG = {
     "Áo được trải lên dây, nhỏ nước từng giọt. Trong nhà, Đào đưa kim qua phần vải đã lấy vào, miệng túi hẹp dần nhưng giữ được chỗ lành. Mốc ngủ mới cũng chỉ vừa từng ấy ngày; Thêu thôi kéo nó rộng hơn bằng điều mình chưa có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Áo còn nhỏ nước trên dây, Đào ngồi bên trong vá phần vải đã lấy vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

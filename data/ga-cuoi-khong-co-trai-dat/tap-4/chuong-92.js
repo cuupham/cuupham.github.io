@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh sửa ngay lời ghi hẹn thành đề nghị, để bà nhận sau khi thấy việc. Tối ấy, kho ga sáng đèn ở phía bên kia vách, người khác làm ca mà đoàn đã bỏ. Lụa ngồi nghỉ cạnh lối thoáng, bàn tay không phải nắm vật gì. Kha đem thông báo sáng mai lên bảng, nhận tiếng hỏi của từng người; sự thiếu hụt còn đó, nhưng nó không cần mang hình một người đã hứa quá sức."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An nhờ Kha giữ túi trước khi đi lấy nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
