@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đêm xuống, bìa có thêm mốc đến cụ thể và một đầu nhận để hỏi. Nó chưa có đường quay về. Lần đầu nhóm vật được chủ báo đã ở ngoài kho trong ngày Dư tận mắt thấy thùng tới, anh thôi hỏi ai có thể mở cửa và bắt đầu hỏi ai sẽ chịu phần mở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngẩng lên từ bàn khách khi ba thùng hàng được đưa xuống lối bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

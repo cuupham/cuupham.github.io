@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cất điện thoại, Miên thấy băng đã giữ được máu. Cô thay giấy lót, giữ bản trả sạch trong bì công vụ. Lần này cô không cần tìm một nét chữ biến mất. Cô cần buộc một nét chữ còn nguyên trả lời đúng việc người ta định dùng nó để chứng minh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kê thước dưới dòng chức danh để đối chữ ký với yêu cầu đã gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

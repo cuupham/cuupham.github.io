@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều, Kha đi làm ca kho đã ký. Anh khiêng từng thùng tới đúng vạch giao, nghe bánh xe đẩy rít trên sàn mà nghĩ tới bánh toa lâu ngày đứng yên. Khi về, Tín đưa anh bản ghi sơ bộ: cửa mở được dưới giám sát, chưa cho người xuống gầm. Không có ảnh một bộ lọc mới, chỉ có lịch xem sáng mai. Kha gấp bản vẽ mình đã thêm toa, để mặt trống ra ngoài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch061.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha tô lại lối vào nhánh công vụ, bỏ nét nối từng vẽ tới đuôi tàu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch061-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
