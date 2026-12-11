@@ -1,0 +1,118 @@
+/* Keep the existing input deck as the controller's geometry boundary. The
+   shared outer frame groups it with the title and any local score history. */
+.form-frame-game[data-game-frame] > .game-frame {
+  --game-frame-padding: .25rem;
+  --game-frame-gap: .25rem;
+  --game-frame-width: calc(var(--form-frame-deck, var(--game-inline-limit)) + .625rem);
+}
+.form-frame-game.doan-mau-game { --form-frame-deck: var(--mau-field); }
+.form-frame-game.xep-chu-game { --form-frame-deck: var(--word-field); }
+.form-frame-game.doan-chu { --form-frame-deck: 34rem; }
+.form-frame-game.noi-chu-game { --form-frame-deck: 42rem; }
+.form-frame-game .game-breadcrumb { display: none; }
+.form-frame-game .game-frame > .game-heading { margin: 0; }
+.form-frame-game .game-frame-intro > :is(h2, h3) { margin-block: 0 .25rem; }
+.form-frame-game .game-frame-intro > p { margin-block: 0 .625rem; }
+.form-frame-game .game-frame-intro > .game-meta { display: flex; margin: 0 0 .5rem; }
+.form-frame-game .game-frame-intro > .game-objective { display: none; }
+.form-frame-game .game-frame-intro > .game-meta > :not(.game-category-link) { display: none; }
+.form-frame-game .noi-chu-stats > .game-heading { margin-block-end: .375rem; }
+.form-frame-game .noi-chu-history {
+  inline-size: 100%;
+  margin-block: .375rem 0;
+  padding: .375rem .5rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.form-frame-game .xep-chu-board { container-type: inline-size; }
+.form-frame-game .xep-chu-letters { grid-template-columns: repeat(7, minmax(44px, 1fr)); }
+.form-frame-game .xep-chu-letters > button { grid-column: auto; min-inline-size: 44px; }
+@container (width < 23rem) {
+  .form-frame-game .xep-chu-letters { grid-template-columns: repeat(4, minmax(44px, 1fr)); }
+}
+
+/* Preserve the play deck's measured size and the existing column budgets.
+   Only the opt-in variants assign the enclosing frame the matching width. */
+@media (orientation: landscape) and (min-width: 35rem), (min-width: 56rem) {
+  .form-frame-game.noi-chu-game { --form-frame-deck: calc(42rem + 2 * (var(--noi-rail) + var(--noi-gap))); }
+  .form-frame-game.doan-chu { --form-frame-deck: var(--game-inline-limit); }
+}
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .form-frame-game.doan-mau-game { --form-frame-deck: calc(var(--mau-field) + 2 * (var(--mau-rail) + var(--mau-gap))); }
+  .form-frame-game.xep-chu-game { --form-frame-deck: calc(var(--word-field) + 2 * (var(--word-rail) + var(--word-gap))); }
+}
+@media (max-width: 22rem) {
+  .form-frame-game.doan-chu .doan-chu-area {
+    grid-template-areas: "name tools tools" "stats stats stats" "board board board" "input input input";
+  }
+}
+
+@media (orientation: landscape) and (35rem <= width < 59rem) and (min-height: 31.01rem) {
+  .tinh-nhanh.form-frame-game[data-game-frame] {
+    --game-inline-limit: 62rem;
+    --math-rail: clamp(5.75rem, 14vw, 8rem);
+  }
+  .form-frame-game .math-deck {
+    grid-template: "stats board tools" auto / var(--math-rail) minmax(0, 1fr) var(--math-rail);
+  }
+  .form-frame-game .math-deck .hud { grid-template-columns: minmax(0, 1fr); }
+  .form-frame-game .math-deck .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .form-frame-game .math-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .form-frame-game .tinh-nhanh-board { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+}
+
+@media (orientation: landscape) and (35rem <= width < 56rem) {
+  .form-frame-game.doan-chu { --form-frame-deck: 50rem; }
+  .game.doan-chu.form-frame-game .doan-chu-area {
+    width: 100%;
+    max-width: 50rem;
+    grid-template: "name input" auto "stats input" auto "board input" auto "tools input" auto /
+      minmax(9.5rem, 30%) minmax(0, 1fr);
+  }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .form-frame-game.doan-chu {
+    --form-frame-deck: 50rem;
+    --chu-tile: 1.25rem;
+    --chu-row-gap: .125rem;
+  }
+  .game.doan-chu.form-frame-game .doan-chu-area {
+    grid-template: "name input" auto "stats input" auto "board input" auto "tools input" auto /
+      minmax(9.5rem, 28%) minmax(0, 1fr);
+    gap: .1875rem;
+  }
+  .form-frame-game.doan-chu .doan-chu-hud .stat-chip > span { font-size: .625rem; }
+  .form-frame-game.doan-chu .game-frame > .doan-chu-area .game-heading h1 { font-size: 1rem; line-height: 1.15; }
+  .form-frame-game .doan-mau-word { min-block-size: 5.25rem; }
+  .form-frame-game .doan-mau-deck .doan-mau-area { padding: .4375rem; }
+  .form-frame-game:is(.xep-chu-game, .doan-chu)[data-game-frame] > .game-frame {
+    --game-frame-padding: .125rem;
+  }
+  .form-frame-game .doan-chu-message {
+    min-block-size: calc(2lh + .125rem);
+    margin-block-start: .25rem;
+  }
+  .form-frame-game.tinh-nhanh .game-frame > .game-heading {
+    position: static;
+    clip-path: none;
+    justify-content: start;
+  }
+  .form-frame-game.tinh-nhanh .game-frame > .game-heading h1 { font-size: 1.125rem; line-height: 1.15; }
+  .form-frame-game.noi-chu-game[data-game-id] { --noi-stage: 15rem; }
+  .form-frame-game.doan-so-game[data-game-id] { --doan-arena-height: 11.125rem; }
+
+  .form-frame-game .noi-chu-stats > .game-heading {
+    position: static;
+    clip-path: none;
+  }
+  .form-frame-game .noi-chu-stats h1 { font-size: 1.125rem; line-height: 1.2; }
+  .form-frame-game .xep-chu-board { gap: .25rem; padding: .25rem; }
+  .form-frame-game .xep-chu-word { min-block-size: 2.5rem; padding-block: .1875rem; }
+  .form-frame-game .xep-chu-word output { font-size: 1.25rem; }
+  .form-frame-game .xep-chu-board #round-status { min-block-size: 2lh; font-size: .8125rem; line-height: 1.3; }
+  .form-frame-game .xep-chu-letters > button { min-block-size: var(--touch); }
+}
+.form-frame-game:fullscreen {
+  overflow: auto;
+}
