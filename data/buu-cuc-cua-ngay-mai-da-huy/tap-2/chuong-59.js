@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đưa nước khi ông hỏi, chờ ông uống rồi mới nhận cốc. Ghế bà An đã thoát mép chăn, cha vẫn ngồi bên với gối mình. Không ai vừa được chữa khỏi. Một người đã gọi trước khi cố sức, và lần này Vân đã tới mà không phải kéo ông ra khỏi một việc quá phần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi xuống bên cha sau khi bà An đã ngồi lại và mép chăn được sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhóm gốm chưa đi trong phần sáng anh chứng kiến. Nhưng từ một câu nói cần chọn nhóm, nay đã có ba dòng và ý định trong ngày. Điều kiện đã đổi đủ để hỏi điểm nhận ngay, chưa đủ để viết sẵn một cuộc cứu về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đứng ở khoảng được chỉ, chỉ nhìn các mặt trước của đồ gốm sau cánh kính vẫn đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
