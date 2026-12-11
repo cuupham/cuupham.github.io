@@ -24,3 +24,18 @@ export const CHUONG = {
     "Về chợ, người mua tấm hỏi bao giờ cân cho bà. Nhạn đặt tờ tính xuống dưới hòm, mở nắp lấy quả. Tới lúc bà đem túi về, cô còn ngồi lại một lát, chà vệt cám trên mặt bàn bằng cạnh ngón tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người buôn dùng hai hạt gạo đánh dấu trên tờ giấy rồi dịch một hạt sang phải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

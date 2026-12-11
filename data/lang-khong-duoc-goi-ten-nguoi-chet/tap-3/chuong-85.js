@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô bước ra lúc còn sáng. Trong túi có mốc ở mới và một kết quả hỏi đã báo đúng người. Chuyện bến chưa có nhân chứng độc lập nhận lời; cô sẽ không gọi Hựu hay Nhiêu tới lặp chỉ để lấp khoảng ấy. Tối nay, cô về đúng bữa đã báo, với số tiền ít hơn và một câu hỏi đã được đặt xuống khỏi vai dì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu hỏi dì Bến muốn đặt chiếc áo ở đâu để dễ với.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

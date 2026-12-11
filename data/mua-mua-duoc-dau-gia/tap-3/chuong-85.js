@@ -30,3 +30,18 @@ export const CHUONG = {
     "Duyên rủ cô ra khỏi bàn trước khi chị về. Nghi tắt đèn góc làm riêng, giữ đèn phần trực theo ca. Một bản đã được trả tiền đang dùng ở kho; tại trạm, chỗ trống dành cho những bản chưa ai đặt vẫn là chỗ trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi bọc phần giấy còn lại, để dành cho lúc có đơn thật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
