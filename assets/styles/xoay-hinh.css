@@ -107,6 +107,12 @@
   .xoay-hinh-bar .game-toolbar { justify-self: end; }
 }
 
+/* In-between landscape viewports still reserve room for the top control
+   strip; otherwise the last row starts outside the first viewport. */
+@media (orientation: landscape) and (35rem <= width < 70rem) and (31rem < height < 45rem) {
+  .game.xoay-hinh-game { --puzzle-field: min(30rem, 100%, calc(100svh - 10rem)); }
+}
+
 /* More space on wide desks without shrinking the short-screen board. */
 @media (min-width: 70rem) and (min-height: 44rem) {
   .game.xoay-hinh-game {

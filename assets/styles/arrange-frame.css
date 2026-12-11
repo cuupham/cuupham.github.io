@@ -1,0 +1,84 @@
+/* Opt-in frames for the sorting and arrangement games. Keep the original
+   play area (and its overlay/gesture handling) inside the visual frame. */
+.g6-frame-game[data-game-frame] > .game-frame { --game-frame-width: var(--g6-frame-width, 100%); --game-frame-padding: .25rem; }
+.g6-frame-game[data-game-frame] > .game-breadcrumb { display: none; }
+.g6-frame-game .game-frame-intro > :is(h2, p) { margin: 0 0 .625rem; }
+.g6-frame-game .g6-quick { margin: 0; color: var(--muted); font-size: .8125rem; line-height: 1.35; }
+.g6-frame-game .game-toolbar > :is(a, button) { white-space: normal; text-align: center; line-height: 1.2; }
+
+.xep-bong-game.g6-frame-game[data-game-frame],
+.xep-mau.g6-frame-game[data-game-frame],
+.xep-domino-game.g6-frame-game[data-game-frame] {
+  --g6-frame-width: 46rem;
+  --game-frame-max: 76rem;
+}
+.xep-domino-game.g6-frame-game .g6-quick { grid-area: guide; text-align: center; }
+
+.thap-ha-noi-game.g6-frame-game[data-game-frame] { --g6-frame-width: calc(var(--hanoi-field) + .625rem); --game-frame-max: 66rem; }
+.thap-ha-noi-game.g6-frame-game .thap-ha-noi-deck { width: 100%; }
+
+.truot-so.g6-frame-game[data-game-frame] {
+  --g6-frame-width: min(42rem, max(20rem, calc(var(--truot-size) + .625rem)));
+}
+.truot-so.g6-frame-game .game-meta .game-category-link { display: inline-flex; }
+.truot-so.g6-frame-game .game-frame-intro .game-guide { margin-block-start: .625rem; }
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .xep-bong-game.g6-frame-game[data-game-frame],
+  .xep-mau.g6-frame-game[data-game-frame],
+  .xep-domino-game.g6-frame-game[data-game-frame] { --g6-frame-width: 76rem; }
+  .truot-so.g6-frame-game[data-game-frame] {
+    --g6-frame-width: calc(var(--truot-size) + 2 * (var(--truot-rail) + var(--truot-gap)) + .625rem);
+  }
+  .thap-ha-noi-game.g6-frame-game[data-game-frame] {
+    --g6-frame-width: calc(var(--hanoi-field) + 2 * (var(--hanoi-rail) + var(--hanoi-gap)) + .625rem);
+  }
+}
+/* An intermediate landscape must not fall back to stacked phone chrome. */
+@media (orientation: landscape) and (35rem <= width < 56rem) and (height > 31rem) {
+  .game.xep-bong-game.g6-frame-game { --xb-cols: 6; --xb-ball: clamp(1.375rem, 3vw, 1.875rem); }
+  .game.xep-mau.g6-frame-game { --xm-cols: 8; --xm-ball: clamp(1.0625rem, 2.75vw, 1.375rem); }
+  .game.g6-frame-game :is(.xep-bong-area, .xep-mau-deck) {
+    grid-template: "name name name" auto "stats board tools" auto "stats board side" 1fr /
+      minmax(9.75rem, 1fr) minmax(0, 3.5fr) minmax(9.75rem, 1fr);
+  }
+  .game.g6-frame-game :is(.xep-bong-hud, .xep-mau-hud) { grid-template-columns: minmax(0, 1fr); }
+  .game.g6-frame-game :is(.xep-bong-hud, .xep-mau-hud) .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .thap-ha-noi-game.g6-frame-game[data-game-frame] { --hanoi-rail: 8rem; --hanoi-height: clamp(12rem, 100svh - 13rem, 21rem); }
+  .thap-ha-noi-game.g6-frame-game .thap-ha-noi-deck {
+    grid-template: "name name name" auto "stats board side" auto "stats tools side" auto / var(--hanoi-rail) minmax(0, 1fr) var(--hanoi-rail);
+  }
+  .thap-ha-noi-game.g6-frame-game .thap-ha-noi-deck[data-phase="won"] {
+    grid-template: "name name name" auto "stats board result" auto "stats tools result" auto / var(--hanoi-rail) minmax(0, 1fr) var(--hanoi-rail);
+  }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .game.g6-frame-game :is(.xep-bong-area, .xep-mau-deck) {
+    --g6-sort-rail: minmax(9.5rem, 1fr);
+    grid-template: "name board tools" auto "stats board side" 1fr /
+      var(--g6-sort-rail) minmax(0, 1.8fr) var(--g6-sort-rail);
+  }
+  .game.xep-bong-game.g6-frame-game { --xb-cols: 3; --xb-ball: clamp(1rem, 5svh, 1.375rem); }
+  .game.xep-mau.g6-frame-game { --xm-cols: 4; --xm-ball: clamp(1rem, 5svh, 1.375rem); }
+  .game.g6-frame-game :is(.xep-bong-hud, .xep-mau-hud) { grid-template-columns: minmax(0, 1fr); align-self: start; }
+  .game.g6-frame-game :is(.xep-bong-hud, .xep-mau-hud) .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .game.g6-frame-game :is(.xep-bong-tube, .xep-mau-tube) { gap: .25rem; padding-block: .125rem; }
+  .game.g6-frame-game :is(.xep-bong-area, .xep-mau-deck) .game-heading { align-self: end; }
+  .game.g6-frame-game :is(.xep-bong-panel, .xep-mau-panel) .overlay-panel {
+    grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+    gap: .1875rem;
+    padding-inline: .1875rem;
+  }
+  .game.g6-frame-game :is(.xep-bong-side, .xep-mau-side) .g6-quick { font-size: .75rem; }
+  .xep-domino-game.g6-frame-game .g6-quick { display: none; }
+  .xep-domino-game.g6-frame-game .xep-domino-feedback { min-height: 2.6em; }
+  .thap-ha-noi-game.g6-frame-game[data-game-frame] { --hanoi-height: clamp(12rem, 100svh - 8.25rem, 16rem); }
+  .truot-so.g6-frame-game .game-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .truot-so.g6-frame-game .game-meta > :is(a, .game-guide-link) {
+    min-width: 0;
+    padding-inline: .1875rem;
+    text-align: center;
+    line-height: 1.2;
+  }
+  .truot-so.g6-frame-game[data-game-frame] { --truot-size: clamp(12.75rem, 100svh - 5.25rem, 30rem); }
+}
