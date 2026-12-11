@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tâm cầm hai chiếc rổ rỗng đem trả. Trên bàn không còn chỗ nào tự biến một lượt khám thành một lời kể, hay một lời kể thành một kết quả để so."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm cầm hai chiếc rổ rỗng đem trả sau khi đã tách riêng hai lượt việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

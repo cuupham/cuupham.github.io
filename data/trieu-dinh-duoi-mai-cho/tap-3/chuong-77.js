@@ -33,3 +33,18 @@ export const CHUONG = {
     "Lúc người kéo nhận mẩu của mình, Vân đã thôi đưa tay giữ góc giấy. Tờ chép buộc chỉ nằm riêng trong tay áo, không thêm được quyền thu nào cho chợ. Điều còn lại chỉ là một dòng chữ đã đọc đúng và một khoảng trống không ai được tự điền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân buộc tờ mới bằng một sợi chỉ riêng, còn Phạm Sử giữ ống bản chép cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
