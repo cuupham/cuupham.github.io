@@ -36,6 +36,18 @@ const hintResult = byId('hint-result');
 const pollList = byId('poll-list');
 const ladder = byId('quiz-ladder');
 const desktop = matchMedia('(min-width: 74rem)');
+const compactAid = matchMedia('(min-width: 35rem) and (max-width: 73.99rem) and (min-height: 19rem) and (max-height: 27rem) and (orientation: landscape)');
+const aidDialog = byId('quiz-aid-dialog');
+const aidTitle = byId('quiz-aid-title');
+const aidContent = aidDialog?.querySelector('.quiz-aid-dialog-content');
+const reviewAidButtons = [...board.querySelectorAll('[data-show-aid]')];
+const aidOrigin = document.createComment('original quiz aid result position');
+const aidPanels = { poll: pollResult, hint: hintResult };
+const aidTitles = { poll: 'Thăm dò mô phỏng', hint: 'Gợi ý' };
+pollResult.before(aidOrigin);
+let aidReturn = null;
+let aidDialogUsable = true;
+
 
 const questionHistory = createQuestionHistory();
 let run = createRun(QUESTIONS);
@@ -186,6 +198,76 @@ function render() {
   }
   hintResult.hidden = !asking || !run.visibleHint;
   hintResult.textContent = hintResult.hidden ? '' : `Gợi ý: ${run.visibleHint}`;
+  renderAidReviewButtons();
+}
+
+function aidPresentationEnabled() {
+  return aidDialogUsable && compactAid.matches && typeof aidDialog?.showModal === 'function' && !!aidContent;
+}
+
+function renderAidReviewButtons() {
+  const enabled = aidPresentationEnabled();
+  game.toggleAttribute('data-compact-aid-dialog', enabled);
+  for (const button of reviewAidButtons) {
+    const result = aidPanels[button.dataset.showAid];
+    button.hidden = !enabled || run.stage !== 'question' || pendingStop || !result || result.hidden;
+  }
+}
+
+function containAidBackdrop(event) {
+  if (event.target !== aidDialog || event.ctrlKey || event.metaKey || event.touches?.length > 1) return;
+  const { clientX, clientY } = event.touches?.[0] ?? event;
+  const { left, top, right, bottom } = aidDialog.getBoundingClientRect();
+  if (clientX < left || clientX > right || clientY < top || clientY > bottom) event.preventDefault();
+}
+
+function closeAidResult() {
+  if (aidDialog?.open) return;
+  document.removeEventListener('wheel', containAidBackdrop, true);
+  aidOrigin.after(pollResult, hintResult);
+  const returnTarget = aidReturn;
+  aidReturn = null;
+  renderAidReviewButtons();
+  const focusTarget = returnTarget && !returnTarget.hidden && !returnTarget.disabled
+    ? returnTarget : answerButtons[run.selectedIndex] ?? question;
+  focusTarget.focus({ preventScroll: true });
+}
+
+function openAidResult(id, returnTarget) {
+  const panel = aidPanels[id];
+  if (!aidPresentationEnabled() || !panel || panel.hidden || aidDialog.open) return false;
+  aidReturn = returnTarget;
+  aidTitle.textContent = aidTitles[id];
+  aidContent.append(panel);
+  try {
+    aidDialog.showModal();
+  } catch {
+    aidOrigin.after(pollResult, hintResult);
+    aidReturn = null;
+    aidDialogUsable = false;
+    renderAidReviewButtons();
+    return false;
+  }
+  document.addEventListener('wheel', containAidBackdrop, { capture: true, passive: false });
+  aidDialog.scrollTop = 0;
+  return true;
+}
+
+aidDialog?.addEventListener('close', closeAidResult);
+aidDialog?.addEventListener('touchmove', containAidBackdrop, { passive: false });
+compactAid.addEventListener('change', () => {
+  if (aidDialog?.open && !compactAid.matches) {
+    aidDialog.close();
+    return;
+  }
+  const focusedReview = reviewAidButtons.includes(document.activeElement);
+  renderAidReviewButtons();
+  if (focusedReview && !aidPresentationEnabled()) {
+    (answerButtons[run.selectedIndex] ?? question).focus({ preventScroll: true });
+  }
+});
+for (const button of reviewAidButtons) {
+  button.addEventListener('click', () => openAidResult(button.dataset.showAid, button));
 }
 
 function focusQuestionInView() {
@@ -270,9 +352,14 @@ confirmStop.addEventListener('click', () => {
 });
 for (const button of aidButtons) {
   button.addEventListener('click', () => {
-    if (!useAid(run, button.dataset.aid)) return;
+    const id = button.dataset.aid;
+    if (!useAid(run, id)) return;
     render();
-    if (button.dataset.aid === 'fifty') {
+    if (openAidResult(id, answerButtons[run.selectedIndex] ?? question)) {
+      aidStatus.textContent = id === 'poll' ? 'Đã dùng quyền thăm dò mô phỏng.' : 'Đã dùng quyền gợi ý.';
+      return;
+    }
+    if (id === 'fifty') {
       aidStatus.textContent = `Đã loại hai phương án sai: ${run.hiddenIndices.map(i => i + 1).join(', ')}.`;
     } else if (button.dataset.aid === 'poll') {
       aidStatus.textContent = 'Kết quả thăm dò mô phỏng hiện sau các nút trợ giúp.';
@@ -282,7 +369,7 @@ for (const button of aidButtons) {
 }
 
 document.addEventListener('keydown', event => {
-  if (run.stage !== 'question' || event.altKey || event.ctrlKey || event.metaKey
+  if (aidDialog?.open || run.stage !== 'question' || event.altKey || event.ctrlKey || event.metaKey
       || event.repeat || event.target.closest('input, select, textarea, [contenteditable]')) return;
   if (event.key === 'Escape' && pendingStop) {
     event.preventDefault();

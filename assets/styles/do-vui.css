@@ -478,3 +478,42 @@ html[data-theme="dark"] .do-vui {
   .do-vui-board .quiz-walk-panel p { margin: 0; }
   .do-vui-board .quiz-walk-panel button { padding-inline: .375rem; font-size: .75rem; }
 }
+
+
+/* Short landscape has room for the tools but not every optional result.
+   Keep the original panels visible on the larger inline layout. */
+.do-vui[data-compact-aid-dialog] .quiz-aids > :is([data-aid], [data-show-aid]) { grid-row: 1; }
+.do-vui[data-compact-aid-dialog] .quiz-aids [data-aid="fifty"] { grid-column: 1; }
+.do-vui[data-compact-aid-dialog] .quiz-aids :is([data-aid="poll"], [data-show-aid="poll"]) { grid-column: 2; }
+.do-vui[data-compact-aid-dialog] .quiz-aids :is([data-aid="hint"], [data-show-aid="hint"]) { grid-column: 3; }
+.do-vui[data-compact-aid-dialog] .quiz-aids [data-aid]:has(+ [data-show-aid]:not([hidden])),
+.do-vui .quiz-aids [data-show-aid][hidden],
+.do-vui[data-compact-aid-dialog] .do-vui-board > .quiz-aid-result { display: none; }
+
+.quiz-aid-dialog {
+  inline-size: min(28rem, calc(100% - 1rem));
+  max-block-size: calc(100svh - 1rem);
+  padding: .75rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+.quiz-aid-dialog::backdrop { background: rgb(15 12 34 / .62); }
+.quiz-aid-dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-block-end: .5rem;
+}
+.quiz-aid-dialog-heading h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.quiz-aid-dialog-heading .button { min-block-size: max(44px, var(--touch)); }
+.quiz-aid-dialog-content #poll-result > p > :is(strong, br) { display: none; }
