@@ -89,7 +89,8 @@ button.dap-chuot-hole:focus-visible {
     radial-gradient(ellipse 30% 28% at 50% 72%, var(--mole-muzzle) 96%, transparent),
     var(--mole-fur);
   box-shadow: inset -.25rem -.12rem 0 rgb(76 47 25 / .28);
-  transform: translateY(105%);
+  /* Hidden by visibility; the first rising pose already shows ears and eyes. */
+  transform: translateY(42%);
   visibility: hidden;
   --mole-fur: #bb825c;
   --mole-muzzle: #f3c59d;
