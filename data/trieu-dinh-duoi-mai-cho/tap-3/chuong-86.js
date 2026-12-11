@@ -29,3 +29,18 @@ export const CHUONG = {
     "Buổi xe bên kho còn kéo dài. Cậu nghe tiếng một bao thả xuống khi nhìn tờ có lời hỏi chuyến xa, gạch dưới chữ người nhận và để trống chỗ dành cho tên người lái, không điền một lời hứa chưa ai nhận thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê gỡ nút cũ và xỏ sợi dây vào đáy giỏ đay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

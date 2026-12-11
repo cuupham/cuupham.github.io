@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ông nhìn cửa. “Tôi còn ngồi hết cốc nước này rồi thôi.” Cô nhận mốc ấy, không đổi thành cả chiều. Người phụ trách chưa ra, cha vẫn muốn rửa tay, còn trong nhà dưới sân tờ đáp được cất khô theo một lời nhận có giới hạn. Vân về ghế, biết lần tới tiếng gọi vang lên sẽ có người báo mình, và cũng biết một khoảng không có ai nhận là điều phải nói ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ngồi ở bàn chỉ nhận trông thêm đến khi uống hết cốc nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

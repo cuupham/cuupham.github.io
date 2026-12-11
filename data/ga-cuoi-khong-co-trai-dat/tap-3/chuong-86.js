@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tín nhận hồ sơ cấu hình vừa thay đổi, treo trạng thái chờ đánh giá lại trước mọi vận hành. Tám phần trăm trên phiếu cũ vẫn thuộc cấu hình cũ, không tự mọc thêm vì ngăn nhẹ đi. Kha ra khỏi khu thao tác khi người ga khép rào. Trong toa, sáu khoảng bụi đã được lau theo lượt cho phép; ngoài sàn, sáu phôi còn tên chủ cũ. Giữa hai nơi là một quyết định chưa ký, và lần này anh để nó ở nguyên chỗ chờ mọi người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha bước ra hành lang khi người phụ trách khép lối phía sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
