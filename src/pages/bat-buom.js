@@ -252,7 +252,8 @@ function updateHud() {
 
 function checkClock(now) {
   const remaining = Math.max(0, deadline - now);
-  const label = `${Math.ceil(remaining / 1000)} giây`;
+  // The first animation timestamp may precede the start click.
+  const label = `${Math.ceil(Math.min(remaining, ROUND_MS) / 1000)} giây`;
   if (timeOutput.value !== label) timeOutput.value = label;
   if (remaining === 0) finishRound(true);
   return remaining > 0;
