@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến lượt giữ khay, một người làm cùng nhìn chỗ nét vừa tẩy trên tờ anh đã úp xuống. Tâm đưa họ đúng tờ giao khay. Hai bên so số đến khi khớp rồi anh mới trở lại cất phần việc kho. Cuối buổi nét cũ vẫn còn ánh lên khi nghiêng giấy. Anh lấy tờ sạch chép hai dòng đứng riêng, giữ bản có nét tẩy trong nháp. Người dùng tờ mới sẽ phải đọc từng điểm dừng trước khi tìm một chỗ để nối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo đưa cục tẩy cho Tâm sau khi chỉ nét nối trên bản nháp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về tới cửa, Tín buông tay mẹ để cởi áo ngoài. Đào để con tự xoay vạt, không cần dọn bàn tìm thêm lời cho người ở sân. Tờ ngắn đã sang Sản; các lời riêng ở lại. Lần đầu sau nhiều buổi đi bờ, nhà chị đã đặt được một việc mình sẽ không phải làm tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín dắt mẹ ra phía nắng ngoài cổng sau khi Đào giao tờ ngắn cho Sản.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
