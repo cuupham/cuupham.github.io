@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chỗ trắng ấy không còn mang tên một người được tưởng là giữ mọi chìa. Nó vừa đủ chỗ cho người thực sự có mặt ở buổi kế tiếp tự nói phần mình, còn Dư quay lại chiếc hũ trên bàn, làm nốt việc đã nhận trước khi chiều khép cửa xưởng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dọn cốc, để ba trang ghi ba buổi nằm riêng dưới vật chặn giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
