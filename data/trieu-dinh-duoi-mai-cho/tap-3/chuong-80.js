@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người gửi gói mớ còn lại đem vào bếp. Bà chừa khăn ngoài, vuốt phẳng cho Khuê có chỗ viết quãng nhận. Cậu viết lên giấy đặt trên khăn, giữ đầu bút lại tới lúc bà đọc xong giờ sẽ mang rổ về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê ôm túi rau trên gối trong lúc phải nhường chỗ đôn cho nhà chủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
