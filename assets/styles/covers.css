@@ -361,7 +361,6 @@
     radial-gradient(ellipse 48% 14% at 88% 64%, #abc9ed24 98%, transparent),
     linear-gradient(165deg, #242b54, #385e86 65%, #577da0);
 }
-.ban-cung-cover i { position: absolute; display: block; }
 .dem-nhanh-cover i:nth-child(2n) { background: #ffada9; transform: rotate(12deg); }
 .tim-so-khac-cover i:nth-child(8) {
   background: var(--arcade-head);
@@ -526,64 +525,7 @@
   border-top: 0;
   border-radius: 0 0 50% 50%;
 }
-.doan-mon-an-cover i:nth-child(-n+2) {
-  top: 18%;
-  left: 26%;
-  width: 13%;
-  height: 24%;
-  border-left: 2px solid currentColor;
-  border-radius: 50%;
-  rotate: 18deg;
-}
-.doan-mon-an-cover i:nth-child(n+3) {
-  top: 28%;
-  right: 0;
-  width: 42%;
-  height: 4%;
-  border-radius: 999px;
-  background: var(--arcade-food);
-  rotate: -36deg;
-}
-.dem-tien-cover i:nth-child(-n+2) {
-  inset: 20% 20% 30% 5%;
-  border: 2px solid #194c38;
-  border-radius: .375rem;
-  background: #9dd6b4;
-  box-shadow: inset 0 0 0 .25rem #9dd6b4, inset 0 0 0 .375rem #194c38;
-  rotate: -16deg;
-}
-.dem-tien-cover i:nth-child(n+3) {
-  width: 29%;
-  aspect-ratio: 1;
-  border: 4px double #765020;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #ffefba, #dbac58);
-}
 /* Preserved rules: end */
-
-/* dem-tien */
-.dem-tien-cover {
-  position: absolute;
-  inset: 0;
-  background: url("/assets/images/games/covers/dem-tien.svg") center / cover no-repeat;
-}
-.dem-tien-cover > i { display: none; }
-
-/* doan-mon-an */
-.doan-mon-an-cover {
-  position: absolute;
-  inset: 0;
-  background: url("/assets/images/games/covers/doan-mon-an.svg") center / cover no-repeat;
-}
-.doan-mon-an-cover > i { display: none; }
-
-/* doan-quoc-gia */
-.doan-quoc-gia-cover {
-  position: absolute;
-  inset: 0;
-  background: url("/assets/images/games/covers/doan-quoc-gia.svg") center / cover no-repeat;
-}
-.doan-quoc-gia-cover > i { display: none; }
 
 /* hung-mua */
 .hung-mua-cover {
@@ -600,22 +542,6 @@
   background: url("/assets/images/games/covers/keo-co.svg") center / cover no-repeat;
 }
 .keo-co-cover > i { display: none; }
-
-/* doan-con-vat */
-.doan-con-vat-cover {
-  position: absolute;
-  inset: 0;
-  background: url("/assets/images/games/covers/doan-con-vat.svg") center / cover no-repeat;
-}
-.doan-con-vat-cover > i { display: none; }
-
-/* chup-anh */
-.chup-anh-cover {
-  position: absolute;
-  inset: 0;
-  background: url("/assets/images/games/covers/chup-anh.svg") center / cover no-repeat;
-}
-.chup-anh-cover > i { display: none; }
 
 /* tron-tim */
 .tron-tim-cover {
@@ -1160,50 +1086,6 @@
   background: repeating-linear-gradient(135deg, #71484b 0 20%, #ac6259 20% 40%);
 }
 
-/* ban-cung */
-.ban-cung-cover {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 28% 20%, #416367, transparent 65%),
-    linear-gradient(135deg, #24484c, #102d32);
-}
-.ban-cung-cover i:nth-child(1) {
-  left: 56%;
-  top: 14%;
-  height: 72%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(circle closest-side, #ffe19b 29%, #d3856b 30% 60%, #a23e42 61% 92%, #ffe8c5 93%);
-  box-shadow: .35rem .45rem 0 #092428;
-}
-.ban-cung-cover i:nth-child(2) {
-  left: 21%;
-  top: 59%;
-  width: 46%;
-  height: 5%;
-  background: #fff1d3;
-  transform: rotate(-20deg);
-}
-.ban-cung-cover i:nth-child(3) {
-  left: 63%;
-  top: 43%;
-  width: 8%;
-  height: 13%;
-  background: #fff1d3;
-  clip-path: polygon(0 0, 100% 50%, 0 100%, 24% 50%);
-  transform: rotate(-20deg);
-}
-.ban-cung-cover i:nth-child(4) {
-  left: 17%;
-  top: 68%;
-  width: 12%;
-  height: 17%;
-  background: #e1a27d;
-  clip-path: polygon(20% 0, 100% 22%, 79% 100%, 0 77%, 22% 52%, 0 29%);
-  transform: rotate(-20deg);
-}
-
 /* noi-sao */
 .noi-sao-cover {
   position: absolute;
@@ -1605,79 +1487,6 @@
   border-radius: 50%;
   box-shadow: inset .3em -.18em #236f6b;
   transform: rotate(-25deg);
-}
-
-/* dua-thuyen */
-.dua-thuyen-cover {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  background:
-    radial-gradient(ellipse at 4% 28%, #3c7557 0 12%, transparent 12.5%),
-    radial-gradient(ellipse at 98% 78%, #4d8562 0 14%, transparent 14.5%),
-    repeating-linear-gradient(112deg, transparent 0 12%, #a3ebdc29 12.3% 13%, transparent 13.3% 24%),
-    linear-gradient(90deg, #295d50 12%, #7aac83 12.5% 15%, #16898e 15.5%, #12536e 52%, #178b8e 84%, #80b490 84.5% 87%, #295d50 87.5%);
-}
-.dua-thuyen-cover i {
-  position: absolute;
-}
-.dua-thuyen-cover i:nth-child(1) {
-  z-index: 1;
-  left: 45%;
-  top: 40%;
-  width: 12%;
-  height: 41%;
-  border: 2px solid #713b2d;
-  border-radius: 52% 52% 47% 47% / 70% 70% 30% 30%;
-  background: linear-gradient(90deg, #f38248, #ffd489 48%, #ffc068 49% 82%, #eb8147 83%);
-  transform: rotate(14deg);
-}
-.dua-thuyen-cover i:nth-child(1)::after {
-  content: "";
-  position: absolute;
-  inset: 49% -30% auto;
-  height: .2rem;
-  border-radius: 1rem;
-  background: #fff2c4;
-  transform: rotate(-16deg);
-}
-.dua-thuyen-cover i:nth-child(2) {
-  left: 22%;
-  top: 36%;
-  width: 15%;
-  height: 18%;
-  background: linear-gradient(145deg, #aabcb7, #394f58 72%);
-  clip-path: polygon(4% 72%, 21% 28%, 51% 3%, 83% 27%, 98% 81%, 75% 99%, 22% 97%);
-}
-.dua-thuyen-cover i:nth-child(3) {
-  left: 66%;
-  top: 17%;
-  width: 9%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: conic-gradient(#fff0c6 0 12%, #fd8064 12% 25%, #fff0c6 25% 37%, #fd8064 37% 50%, #fff0c6 50% 62%, #fd8064 62% 75%, #fff0c6 75% 87%, #fd8064 87%);
-  mask-image: radial-gradient(transparent 39%, #000 42%);
-}
-.dua-thuyen-cover i:nth-child(4) {
-  left: 66%;
-  bottom: 18%;
-  width: 13%;
-  height: 15%;
-  border: 2px solid #acf2e0;
-  border-bottom-color: transparent;
-  border-radius: 50%;
-  box-shadow: inset 0 .2rem #0b536e;
-  transform: rotate(-13deg);
-}
-.dua-thuyen-cover i:nth-child(5) {
-  left: 43%;
-  top: 69%;
-  width: 15%;
-  height: 27%;
-  border: 2px solid #b0f3e2a6;
-  border-block-color: transparent;
-  border-radius: 40%;
-  transform: rotate(14deg);
 }
 
 /* xep-domino */
@@ -2892,7 +2701,6 @@
 :is(.game-thumb[data-cover-id="xep-chu"], .game-card[href="/games/xep-chu.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/xep-chu.svg?v=20ba15f27eac"); }
 :is(.game-thumb[data-cover-id="dem-nhanh"], .game-card[href="/games/dem-nhanh.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/dem-nhanh.svg?v=4bf7e12c4ff3"); }
 :is(.game-thumb[data-cover-id="nhay-lo-co"], .game-card[href="/games/nhay-lo-co.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/nhay-lo-co.svg?v=49479d0ee31c"); }
-:is(.game-thumb[data-cover-id="ban-cung"], .game-card[href="/games/ban-cung.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/ban-cung.svg?v=0ed9c8a6b1ba"); }
 :is(.game-thumb[data-cover-id="noi-sao"], .game-card[href="/games/noi-sao.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/noi-sao.svg?v=bb61e91fedc6"); }
 :is(.game-thumb[data-cover-id="phi-ngua"], .game-card[href="/games/phi-ngua.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/phi-ngua.svg?v=35ba99ef5363"); }
 :is(.game-thumb[data-cover-id="tim-bi-nang"], .game-card[href="/games/tim-bi-nang.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/tim-bi-nang.svg?v=017c2e1e2ecf"); }
@@ -2901,7 +2709,6 @@
 :is(.game-thumb[data-cover-id="tim-kho-bau"], .game-card[href="/games/tim-kho-bau.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/tim-kho-bau.svg?v=89f101dd1f7c"); }
 :is(.game-thumb[data-cover-id="bat-buom"], .game-card[href="/games/bat-buom.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/bat-buom.svg?v=5216c81292c2"); }
 :is(.game-thumb[data-cover-id="nho-hinh"], .game-card[href="/games/nho-hinh.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/nho-hinh.svg?v=4f1d3d04b8a1"); }
-:is(.game-thumb[data-cover-id="dua-thuyen"], .game-card[href="/games/dua-thuyen.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/dua-thuyen.svg?v=4e8eb16566ef"); }
 :is(.game-thumb[data-cover-id="xep-domino"], .game-card[href="/games/xep-domino.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/xep-domino.svg?v=818974c2eb44"); }
 :is(.game-thumb[data-cover-id="doan-hinh"], .game-card[href="/games/doan-hinh.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/doan-hinh.svg?v=19e163f3ee6c"); }
 :is(.game-thumb[data-cover-id="nhay-day"], .game-card[href="/games/nhay-day.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/nhay-day.svg?v=cf567197bf6d"); }

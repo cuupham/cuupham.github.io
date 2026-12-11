@@ -1,44 +1,5 @@
 export const GAMES = [
   {
-    id: "dem-tien",
-    releasedAt: "2026-12-03T08:01:41+00:00",
-    title: "Đếm tiền",
-    description: "Cộng mệnh giá các tờ tiền và đồng xu rồi chọn đúng tổng số tiền trước khi hết giờ.",
-    category: "Trí tuệ",
-    href: "/games/dem-tien.html",
-    cover: `
-      <span class="dem-tien-cover">
-        <i></i><i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
-    id: "doan-mon-an",
-    releasedAt: "2026-12-03T07:50:35+00:00",
-    title: "Đoán món ăn",
-    description: "Dựa vào ba gợi ý để đoán đúng món ăn trước khi hết giờ.",
-    category: "Trí tuệ",
-    href: "/games/doan-mon-an.html",
-    cover: `
-      <span class="doan-mon-an-cover">
-        <i></i><i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
-    id: "doan-quoc-gia",
-    releasedAt: "2026-12-03T07:35:27+00:00",
-    title: "Đoán quốc gia",
-    description: "Dựa vào ba gợi ý để đoán đúng quốc gia trước khi hết giờ.",
-    category: "Trí tuệ",
-    href: "/games/doan-quoc-gia.html",
-    cover: `
-      <span class="doan-quoc-gia-cover">
-        <i></i><i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
     id: "hung-mua",
     releasedAt: "2026-12-03T07:20:05+00:00",
     title: "Hứng mưa",
@@ -65,19 +26,6 @@ export const GAMES = [
     `,
   },
   {
-    id: "doan-con-vat",
-    releasedAt: "2026-12-03T06:46:58+00:00",
-    title: "Đoán con vật",
-    description: "Dựa vào ba gợi ý để đoán đúng con vật trong mỗi vòng.",
-    category: "Trí tuệ",
-    href: "/games/doan-con-vat.html",
-    cover: `
-      <span class="doan-con-vat-cover">
-        <i></i><i></i><i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
     id: "dao-vang",
     releasedAt: "2026-12-03T06:31:57+00:00",
     title: "Đào vàng",
@@ -86,19 +34,6 @@ export const GAMES = [
     href: "/games/dao-vang.html",
     cover: `
       <img class="game-thumb-img" src="/assets/images/games/dao-vang-classic/cover.svg" alt="" width="320" height="220" loading="lazy">
-    `,
-  },
-  {
-    id: "chup-anh",
-    releasedAt: "2026-12-03T06:17:53+00:00",
-    title: "Chụp ảnh",
-    description: "Canh đúng lúc chú thỏ chạy qua tâm khung ngắm để ghi điểm trong 10 lượt.",
-    category: "Phản xạ",
-    href: "/games/chup-anh.html",
-    cover: `
-      <span class="chup-anh-cover">
-        <i></i><i></i><i></i>
-      </span>
     `,
   },
   {
@@ -315,19 +250,6 @@ export const GAMES = [
     `,
   },
   {
-    id: "ban-cung",
-    releasedAt: "2026-12-03T02:26:35+00:00",
-    title: "Bắn cung",
-    description: "Canh bia di động và thả tên đúng lúc để ghi điểm trong 10 lượt bắn.",
-    category: "Phản xạ",
-    href: "/games/ban-cung.html",
-    cover: `
-      <span class="ban-cung-cover">
-        <i></i><i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
     id: "noi-sao",
     releasedAt: "2026-12-03T02:11:05+00:00",
     title: "Nối sao",
@@ -428,19 +350,6 @@ export const GAMES = [
     cover: `
       <span class="nho-hinh-cover">
         <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      </span>
-    `,
-  },
-  {
-    id: "dua-thuyen",
-    releasedAt: "2026-12-03T00:29:10+00:00",
-    title: "Đua thuyền",
-    description: "Chèo thuyền xuôi dòng, né đá, khúc gỗ và xoáy nước để đi xa và nhặt phao ghi điểm.",
-    category: "Đua",
-    href: "/games/dua-thuyen.html",
-    cover: `
-      <span class="dua-thuyen-cover">
-        <i></i><i></i><i></i><i></i><i></i>
       </span>
     `,
   },

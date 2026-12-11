@@ -18,7 +18,6 @@
 :is(.game-thumb[data-cover-id="xep-chu"], .game-card[href="/games/xep-chu.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/xep-chu.svg?v=20ba15f27eac"); }
 :is(.game-thumb[data-cover-id="dem-nhanh"], .game-card[href="/games/dem-nhanh.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/dem-nhanh.svg?v=4bf7e12c4ff3"); }
 :is(.game-thumb[data-cover-id="nhay-lo-co"], .game-card[href="/games/nhay-lo-co.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/nhay-lo-co.svg?v=49479d0ee31c"); }
-:is(.game-thumb[data-cover-id="ban-cung"], .game-card[href="/games/ban-cung.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/ban-cung.svg?v=0ed9c8a6b1ba"); }
 :is(.game-thumb[data-cover-id="noi-sao"], .game-card[href="/games/noi-sao.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/noi-sao.svg?v=bb61e91fedc6"); }
 :is(.game-thumb[data-cover-id="phi-ngua"], .game-card[href="/games/phi-ngua.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/phi-ngua.svg?v=35ba99ef5363"); }
 :is(.game-thumb[data-cover-id="tim-bi-nang"], .game-card[href="/games/tim-bi-nang.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/tim-bi-nang.svg?v=017c2e1e2ecf"); }
@@ -27,7 +26,6 @@
 :is(.game-thumb[data-cover-id="tim-kho-bau"], .game-card[href="/games/tim-kho-bau.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/tim-kho-bau.svg?v=89f101dd1f7c"); }
 :is(.game-thumb[data-cover-id="bat-buom"], .game-card[href="/games/bat-buom.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/bat-buom.svg?v=5216c81292c2"); }
 :is(.game-thumb[data-cover-id="nho-hinh"], .game-card[href="/games/nho-hinh.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/nho-hinh.svg?v=4f1d3d04b8a1"); }
-:is(.game-thumb[data-cover-id="dua-thuyen"], .game-card[href="/games/dua-thuyen.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/dua-thuyen.svg?v=4e8eb16566ef"); }
 :is(.game-thumb[data-cover-id="xep-domino"], .game-card[href="/games/xep-domino.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/xep-domino.svg?v=818974c2eb44"); }
 :is(.game-thumb[data-cover-id="doan-hinh"], .game-card[href="/games/doan-hinh.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/doan-hinh.svg?v=19e163f3ee6c"); }
 :is(.game-thumb[data-cover-id="nhay-day"], .game-card[href="/games/nhay-day.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/nhay-day.svg?v=cf567197bf6d"); }

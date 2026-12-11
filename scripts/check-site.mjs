@@ -1,5 +1,4 @@
 import { toArticleListing } from '../data/article-listing.js';
-import { syncClueQuizPages } from './build-clue-quiz-pages.mjs';
 import { syncGameSharedStyles } from './build-game-shared-styles.mjs';
 import { validateStoryTechniques } from '../tools/proper-names/validate-techniques.mjs';
 import '../tools/proper-names/techniques-regression.mjs';
@@ -466,7 +465,6 @@ async function main() {
     assert.equal((await marked([text], ['Tạ Lưu']))[0].length, 2);
   });
 
-  await check('Quiz category anchors and CSS revisions', () => syncClueQuizPages(root, { check: true }));
   await check('Game shared stylesheet revisions', () => syncGameSharedStyles(root, { check: true }));
   console.log('Site checks passed.');
 }

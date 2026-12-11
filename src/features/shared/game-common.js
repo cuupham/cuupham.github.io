@@ -1,5 +1,5 @@
 import { restoreLibraryReturn } from '../catalog/return-link.js';
-import { GAMES, LISTED_GAMES } from '../../../data/games.js?v=21714a743be3';
+import { GAMES, LISTED_GAMES } from '../../../data/games.js?v=18eca6b5a00b';
 import { gameCategoryUrl } from '../catalog/category-url.js';
 
 // Hằng dùng chung giữa các game — mỗi giá trị chỉ định nghĩa ở đây.

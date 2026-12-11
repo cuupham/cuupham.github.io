@@ -152,30 +152,6 @@ export default {
     ${spark(205,153,11)}${spark(420,184,12)}
   `),
 
-  'ban-cung': scene(['#f5bd79','#91596a','#b48572','#654d69','#fbe6a2'], `
-    <path d="M0 185q50-54 95-49 49-31 108-6 52-42 100-16 79 30 127-4 84-32 210 43v48H0Z" fill="#788b82" opacity=".7"/>
-    <path d="M0 188q76-29 161-18 86-21 165-12 151-8 314 43v159H0Z" fill="#8a9a79" opacity=".54"/>
-    <path d="M0 258q156-74 327-57 139-7 313 70v89H0Z" fill="#ca936d"/>
-    <path d="M37 347 284 206m304 141L368 206M166 315q157-23 309-3" stroke="#eac798" fill="none" stroke-width="3" opacity=".72"/>
-    <path d="M73 214v-83m492 86v-87" stroke="#684d61" stroke-width="4"/>
-    <path d="m74 132 57 8-58 17Zm491-1-56 9 55 17Z" fill="#eaa370" stroke="#a36266" stroke-width="2"/>
-    <ellipse cx="319" cy="290" rx="141" ry="23" fill="#6a4f61" opacity=".3"/>
-    <g filter="url(#shadow)">
-      <path d="m281 203-31 83 15 5 39-86m38-1 42 86 12-5-35-89" fill="#ad7761" stroke="#614b59" stroke-width="4" stroke-linejoin="round"/>
-      <path d="M261 266h124" stroke="#634d57" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="321" cy="164" r="102" fill="#674d63" stroke="#5d455c" stroke-width="3"/>
-      <circle cx="316" cy="160" r="98" fill="#f5db9d" stroke="#e5ac74" stroke-width="4"/>
-      <circle cx="316" cy="160" r="80" fill="#c86d69" stroke="#fff2b4" stroke-width="2"/>
-      <circle cx="316" cy="160" r="62" fill="#435b75" stroke="#ec9a75" stroke-width="2"/>
-      <circle cx="316" cy="160" r="47" fill="#6aa198" stroke="#f0cb9a" stroke-width="2.5"/>
-      <circle cx="316" cy="160" r="28" fill="#ea8d65" stroke="#e8d69b" stroke-width="2.5"/>
-      <circle cx="316" cy="160" r="13" fill="#ffe49a" stroke="#b96f62" stroke-width="3"/>
-      <path d="M249 99q25-34 68-37c25 0 49 11 61 22" fill="none" stroke="#fff1c2" stroke-width="3.1" opacity=".82" stroke-linecap="round"/>
-    </g>
-    ${spark(321,159,8,'#fff5bf')}${spark(438,115,12,'#ffe8a9')}${spark(189,157,13,'#ffe8a9')}
-    <path d="M176 176h27m235-11h31m-20 12h20" stroke="#ffdcab" fill="none" opacity=".66" stroke-width="2.5" stroke-linecap="round"/>
-  `),
-
   'noi-sao': scene(['#5c6ba6','#18254b','#4c567c','#263253','#96dae0'], `
     <path d="M0 233l80-48 62 24 58-33 72 46 60-56 56 49 62-42 54 34 57-34 79 51v136H0Z" fill="#3c546e" opacity=".69"/>
     <path d="M0 273q63-46 138-32 75-23 158 5 84-33 144 2 99-65 200-8v120H0Z" fill="#243e55"/>

@@ -14,10 +14,7 @@ Bìa tốt giúp nhận ra trò chơi trước khi đọc tên. Bìa không ph�
 
 | Mẫu | Chi tiết đáng học | Tránh |
 | --- | --- | --- |
-| [Đoán món ăn](../../assets/images/games/covers/doan-mon-an.svg) | Tô phở đủ lớn để thấy mì, rau và hơi nóng trên mặt bàn | Một nét hình tô, hoặc món ăn không nhận ra |
-| [Đoán quốc gia](../../assets/images/games/covers/doan-quoc-gia.svg) | Địa cầu có lục địa, điểm ghim nổi và vòng quỹ đạo dẫn mắt | Quả cầu lưới trống hoặc ký hiệu quá nhỏ |
 | [Hứng mưa](../../assets/images/games/covers/hung-mua.svg) | Xô, vệt nước và tia bắn cho thấy hành động đang xảy ra | Chỉ vạch lưới với vài chấm rơi |
-| [Chụp ảnh](../../assets/images/games/covers/chup-anh.svg) | Thỏ đang nhảy là chủ thể; khung ngắm chỉ bổ trợ | Tâm ngắm trống hoặc trang trí che thỏ |
 | [Đào vàng](../../assets/images/games/covers/dao-vang.svg) | Dây móc nối người thợ với khối vàng; các lớp đất làm rõ hướng kéo | Nhồi đồng hồ, shop vào ảnh hoặc cắt đầu nhân vật |
 
 ## Kiểm tra trước khi merge
