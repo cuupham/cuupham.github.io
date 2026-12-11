@@ -203,9 +203,11 @@ document.addEventListener('fullscreenchange', () => {
   if (roundEndsAt) window.requestAnimationFrame(showMoleDeck);
 });
 
-document.addEventListener('keydown', event => {
-  if (!roundEndsAt || event.repeat || event.altKey || event.ctrlKey || event.metaKey ||
-      !/^[1-9]$/.test(event.key)) return;
+game.addEventListener('keydown', event => {
+  if (event.defaultPrevented || !roundEndsAt || event.repeat ||
+      event.altKey || event.ctrlKey || event.metaKey || !/^[1-9]$/.test(event.key)) return;
+  // Start focuses the game; a focused hole also owns the number shortcuts.
+  if (event.target !== game && !board.contains(event.target)) return;
   event.preventDefault();
   whack(Number(event.key) - 1);
 });
