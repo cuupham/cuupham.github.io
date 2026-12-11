@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người bán cá nhấc bát nước khỏi ghế trả bà lúc vãn. Bà kê mẹt, ngồi ăn một miếng cơm nhỏ. Qua vai người đợi cân cuối, bà vẫn nhìn thấy Khuê lên báo phía bên kia xin dời sang phiên sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn chuyển ghế sang đầu hàng ngồi để bà bán rau nhìn ra mà vẫn chừa lối qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
