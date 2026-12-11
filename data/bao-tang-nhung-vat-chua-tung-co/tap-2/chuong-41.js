@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đóng cửa, anh nhìn chỗ chiếc hũ vừa nằm. Hôm nay có một vật rời xưởng đúng tên, có người nhận và tiền công của nó. Anh mang sự rõ ràng nhỏ ấy về bàn, bắt đầu bằng câu mình có thể tự chịu: tôi đã để tên bảo tàng làm người nghe yên tâm quá phần được phép."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đỡ thân chiếc hũ mới bằng cả hai tay trên bàn, bên chiếc hộp đã kiểm đáy và lớp lót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi ký giờ khảo sát, đề nghị tính quãng đi vòng vào công. Cô từng mong tìm ra một câu trả lời đủ mạnh để mọi người thôi chờ. Hôm nay thứ cô mang về nhỏ hơn: một chỗ tựa nhìn thấy được, đủ để người khác bắt đầu tính mà không phải tin cô bằng lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và người thiết kế dừng sau dây giới hạn, nhìn xuống phần bờ đá từ nền cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -23,3 +23,18 @@ export const CHUONG = {
     "Khi Vân đứng lên, người đàn ông đã gói lại phần chăn thành bọc nhỏ. Ông xin ở thêm dưới mái để buộc thùng cho gọn, chưa rời quầy. Vân chào ông rồi đi theo đường mình vừa tới, tới sân xem Tần. Phía sau, Hạnh xoay tờ chỉ đường về phía người đang hỏi. Mũi tên giờ dừng ở một nơi cần gặp người thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh dừng đầu bút ở khoảng sân trên sơ đồ trong khi Vân quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

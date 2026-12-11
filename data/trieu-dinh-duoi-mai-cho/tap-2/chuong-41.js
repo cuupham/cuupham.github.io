@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu tới gặp bà bán rau khi bà đang chờ mớ cuối. Cậu nói mình đi lâu hơn tính, tự mang mớ ấy lên. Bà đưa rổ cho cậu, trong rổ còn chỗ đúng bằng cái túi đậu con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán cơm đong một bát đậu khô cạnh hai nồi, Đỗ Khuê đứng nhìn để nhớ cữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

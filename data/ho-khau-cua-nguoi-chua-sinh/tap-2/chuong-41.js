@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô rót nốt nước trong ấm, gọi đầu mối tài vụ trước giờ đóng máy, không để một địa chỉ vừa tìm được che mất bữa cơm đang đến hạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên rời tay khỏi quai ấm nước và mở thư đến ở quầy trước khi rót trà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
