@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân rửa hộp cơm với cha theo chỗ được hướng dẫn, mang về đặt bên ghế ông. Nó sạch lần nữa vì có bữa đã ăn và nước đã dùng, không phải vì ngày vừa lùi về sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi thấp cạnh cha, để chân nghỉ trên nền khô và xoay giày ra hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ đi xuống, tay vẫn giữ túi riêng. Tâm đứng lại cho một người khác lên trước. Anh lên phòng, duy trì chỗ hẹn khám ở đúng bàn đang giữ và không đặt giờ nghe lời kể. Hảo hỏi ca trực sau có cần cố giữ thêm phòng nhỏ không; anh báo chỉ giữ phần đã có người muốn dùng. Bà lấy bút bỏ một quãng phòng để bàn khám dùng cho người cần nói riêng. Tâm nhìn khoảng vừa trả lại trên bảng giờ. Tờ hình cống nằm một góc bàn, còn nguyên chỗ cho một đường đi khác. Hôm nay điều người ấy chọn mang về chỉ là giờ xem lại của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đến khám đưa tay xin lại túi để tự bước qua bậc, còn Tâm đứng bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

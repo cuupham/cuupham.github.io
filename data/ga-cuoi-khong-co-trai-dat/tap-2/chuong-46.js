@@ -28,3 +28,18 @@ export const CHUONG = {
     "Phần điện về được đối sổ trước khi giải phóng số chưa dùng theo quy định ca. Tiền bảo đảm vẫn giữ cho tới lúc chủ máy kiểm xong; lượt trở về chưa xóa mọi chi phí. Kha đi cạnh Tín về bàn nhận, không đòi mở hộp ghi ngay trong lối cổng. Một máy nhỏ đã qua và về bằng điều kiện họ chuẩn bị; tám trăm người vẫn cần một câu trả lời lớn hơn, nhưng hôm nay họ đã có vật thật để đặt lên bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch046.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc xe thử trở lại điểm dừng, còn Kha khựng bước sau rào đang khóa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch046-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
