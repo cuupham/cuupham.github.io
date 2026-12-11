@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bọc áo qua cửa lần nữa vẫn ở tay chủ. Một người gửi đồ đã nghe việc còn dở từ chính người nhận may; bà không nhận tiền, không hứa giờ, và không phải cắt bỏ một đường lành để chứng minh mình đáng được giữ chỗ khô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà thợ may ngồi nghỉ trên nền cao, giữ bọc áo trên đùi; Vân ở bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư tiễn chị ra sân. Một lượt thùng trống đã làm kế hoạch mất cách nhấc góc cho nhanh, đồng thời có một hướng quay khả thi để tiếp tục đo. Nhóm vật vẫn ở nơi giới thiệu, nhưng đường về bắt đầu có điều kiện vật chất đủ thật để người làm xe có thể nói chưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh dừng lượt thử sau khi chiếc thùng trống qua góc hành lang mà không cần kê nghiêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

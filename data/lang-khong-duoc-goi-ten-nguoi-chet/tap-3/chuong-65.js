@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi đi, cô kiểm lại túi: giấy trắng và bút, không có thư, bản đầy đủ hay bản cơm ngắn. Buổi chiều chỉ được bắt đầu từ lời Hựu chịu kể; cánh tủ vẫn đóng trong phần ghi sáng nay, không theo cô tới nhà người khác thành một kết luận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản chỉ góc đặt tủ vẫn đóng, còn Thêu đứng trên nền khô ghi điều cô nhìn thấy bên ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
