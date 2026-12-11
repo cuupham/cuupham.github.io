@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi đóng ngăn, Nghi nhìn nét chữ cũ lần nữa. Lần này cô không xấu hổ vì có người nhìn thấy nó. Cô sợ hơn viễn cảnh không ai lật mặt sau và cô sẽ mang nhầm lẫn ấy ra ngoài dưới tên một kết quả độc lập."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên lật tấm ảnh ở bàn trạm để kiểm ghi chú mặt sau, khi Hà Nghi đang chuẩn bị bản giải thích.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

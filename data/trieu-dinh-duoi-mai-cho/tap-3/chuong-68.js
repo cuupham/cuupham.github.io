@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cái rá bà rau đem tới sáng ấy được Khuê xách về hộ. Bà bỏ vào rá mấy lá héo để đem cho gà. Tới cửa, cậu nhường một người đi ngang, lần này nghe tiếng cái rá khẽ chạm vào chân mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn đưa chiếc sọt còn trống sát vách, chừa lại chỗ trên ván để cân phần tấm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
