@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về tới nhà, chị xếp tờ giảm nợ cạnh giấy công, cất cả hai khỏi bàn. Chỗ vừa trả cho áo nay có thể dùng cắt phần rau mua về. Thêu ngồi xuống nhặt cùng, thấy một buổi giao hàng đã hết mà nỗi tiếc vẫn còn nguyên; chị được trả đúng công, và vẫn chưa có việc kế tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào dọn giấy khỏi bàn rồi cùng Thêu nhặt rau cho bữa nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
