@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha ngồi bên, kiểm lại giờ sân với Tín. Phần thiếu trên bảng không nhỏ đi nhờ ai chịu đau hoặc nhờ một lời hứa làm gấp. Đến chiều họ sẽ có một lượt thử đã trả được, và quyền dừng còn nguyên. Anh treo bảng mới, để khoảng trắng tiền bảo đảm nằm giữa những con số có thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đẩy sổ lại phía Kha, giữ ngón tay trên dòng công chưa nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

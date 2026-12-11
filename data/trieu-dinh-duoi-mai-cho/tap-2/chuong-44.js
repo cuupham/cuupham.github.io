@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cậu đặt tờ giấy cạnh mảnh tre rồi đếm số tiền bán đay còn lại. Đủ hẹn chắc một lần nữa, cậu nghĩ. Cậu gấp túi lại, dùng một cái chặn để giữ tờ giấy khỏi bay trong lúc đi trả rá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn đếm đồng vào bát trong lúc Khuê nói chuyện tiền giữ giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
