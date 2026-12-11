@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi anh về, bà đang lấy một tờ rời cho người vừa đến hỏi chuyến. Người ấy đọc giờ liên hệ ở mặt sau, lấy cả tờ về; bà quay lại rót nước, để câu hỏi họ định dùng cho nơi sẽ nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch080.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm giữ mép tờ mời để bà bán nước buộc vào mặt trong chân cột.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch080-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
