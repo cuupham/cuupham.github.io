@@ -118,7 +118,8 @@ function renderBubble(bubble) {
 }
 
 function showTime(remaining) {
-  const seconds = Math.ceil(Math.max(0, remaining) / 1000);
+  // The first animation timestamp may precede the start click.
+  const seconds = Math.ceil(Math.min(DURATION_MS, Math.max(0, remaining)) / 1000);
   if (seconds === secondsLeft) return;
   secondsLeft = seconds;
   timeOutput.value = `${seconds} giây`;
