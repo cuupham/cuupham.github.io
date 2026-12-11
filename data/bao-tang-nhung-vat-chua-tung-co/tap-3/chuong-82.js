@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi họ rời điểm xem, hai kiện ở chỗ chờ có người trực nhận, hũ trên kê riêng. Trong điện thoại Dư có một giờ xe vừa được chốt bằng điều kiện hiện tại. Nó nhỏ hơn lời hứa đưa cả nhóm về, nhưng sáng mai sẽ có người thật tới làm đúng phần đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư hỏi Tấn ở hiên; ông chưa nhận làm hũ chiều mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

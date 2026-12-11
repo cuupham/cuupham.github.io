@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối giờ người trực quầy đọc thử lời sẽ nói nếu bị hỏi chuyện dụng cụ, tự bỏ câu đầu vì nó nhắc người đã tới. Tâm đặt tay lên ngăn bàn cho họ khép chắc rồi mang khay rỗng lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tờ dùng chung được ghim vào mặt trong ngăn bàn để người trực dễ lấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
