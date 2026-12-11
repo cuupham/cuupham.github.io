@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư nhìn bát và bình đứng riêng trên những phần tựa thật. Anh đã muốn khoảnh khắc trở về có một câu nhẹ nhõm lớn hơn, nhưng điều đến trước là tiếng thầy nhắc cất dụng cụ khỏi lối. Anh làm ngay; đó là cách giữ kết quả vừa có khỏi bị chính người mừng nó làm chật lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính dời chồng đồ khỏi cửa kho khi Dư tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

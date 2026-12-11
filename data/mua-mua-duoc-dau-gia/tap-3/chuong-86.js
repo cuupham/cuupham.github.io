@@ -30,3 +30,18 @@ export const CHUONG = {
     "Sau bữa, tờ đề nghị nằm khép trong tập nháp, không thêm một khách hay một địa điểm. Điện thoại đã im. Lần này, chuyện ở vườn được ở lại với người đang làm vườn; điều cô mang về chỉ là một cách nấu cần thử lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi tự nấu bữa tối, thử bớt nước theo lời cha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô thôi nhìn hai ô ấy như một việc phải chạy cho xong cùng lúc. Quyết định đã thay điều các nơi được phép làm trong kỳ; ngày mai quầy phải xem thay đổi ấy có tới sổ thực hiện không. Cô đánh dấu người nhận việc, ra khỏi bàn với một câu có thể báo chắc hơn hôm qua và một giới hạn vẫn phải nói đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch086.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đang kẹp lại bảng cơm thì bì văn bản mới tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch086-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
