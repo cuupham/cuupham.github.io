@@ -30,3 +30,18 @@ export const CHUONG = {
     "Dầu nóng kêu một tiếng khi rau chạm đáy. Tờ hướng dẫn nằm khô trên giá, chưa là hồ sơ được nhận, chưa là bữa ăn được cấp. Túc tự nếm rồi thêm muối, đưa chị đĩa đầu tiên, và cô đón lấy bằng cả hai tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đặt tờ hướng dẫn cạnh giỏ rau, chờ Miên rửa tay xong rồi mới nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

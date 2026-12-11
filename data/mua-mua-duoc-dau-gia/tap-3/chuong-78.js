@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô trả lời lại câu hỏi ban sáng trước khi đóng cửa: không ai mua được ngày mưa đã qua. Hai người đang trả cho một cơ hội nhìn có giới hạn sau nó, có cả khả năng nhận lại phần tiền chưa dùng và vẫn không có ảnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt bút xuống khi người góp phí xin ngừng cuộc gọi để tính lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

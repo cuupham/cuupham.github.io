@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài mái vẫn có nước rơi. Người chồng giữ cửa ở vị trí mới, vợ anh nhìn vệt ướt ở chỗ cũ. Vân đứng đủ gần nghe cha hỏi, thấy một việc vừa làm được có hình dáng rất rõ: chiếc lồng đã khô hơn, còn món nợ một chỗ ngồi vẫn đang do người thật trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhấc túi để nhường ghế cho Tần, còn cha cô vẫn ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
