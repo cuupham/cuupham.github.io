@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người giữ lịch gỡ cái kẹp ở đầu tờ, đem cài lại vào vạt áo. Thu chép giờ giao tủ vào cạnh tên việc. Chỗ trống trên lịch mất đi, nhưng lần tới chị biết phải đứng ở đâu để xem một người có thực sự rời tay được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bác sĩ gài mẩu giấy vào tập việc, Thu nhìn đầu giấy khuất dưới bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối ấy, cô mang về đúng túi rau Túc nhắn. Tờ sơ đồ ở lại quầy. Nhưng lúc rửa rau, Miên nhận ra mình còn nhớ rất rõ tiếng biển bến xe đổ xuống đất; mai cô sẽ phải đi kiểm một địa chỉ, không thể lấy tiếng động ấy làm câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà đưa Miên tờ thông báo, chiếc ô đặt cạnh chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
