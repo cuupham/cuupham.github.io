@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi đi, cậu mở tờ ghi có hai đầu đường. Cậu thêm dưới dòng đường bằng khoản đã bỏ ra ăn dọc lối, rồi ghi người nhận tự lấy ở cửa cao. Chữ vừa đủ chỗ, cậu vẫn phải lấy tờ khác dành cho chuyến xuôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai anh em dàn đậu sang hai bên mẹt; Khuê lùi ghế nhường chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Buổi bàn kết thúc bằng một bản phân việc có người nhận từng phần. Chưa có giấy chạy mới, ca điện chưa đặt, nhưng lần đầu đoạn gạch chéo có hai đầu cùng chịu trách nhiệm thử. Kha mang bản ra ngoài cho người chờ đọc, thấy An đã đi khỏi ghế. Anh không nhờ ai gọi lại; chiều nay sẽ có một cuộc diễn tập thật sự có thể thất bại, và anh cần có mặt đúng phần mình thay vì giữ mọi người trong tầm mắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cất vở và tự đứng dậy khi đến giờ lớp; Kha nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
