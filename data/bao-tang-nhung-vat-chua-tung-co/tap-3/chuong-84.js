@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tấn giục anh ra chỗ xe họ gọi tới. Hai người rời sau lượt bàn giao, không theo dõi được trong xe hàng. Hạnh đi cùng chuyến vận chuyển với đội trong phần bố trí đã nhận; lời báo tiếp theo sẽ là nguồn của chị, không phải mắt Dư xuyên qua nắp kiện."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đi sau đội chuyển kiện, giữ khoảng cách để quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

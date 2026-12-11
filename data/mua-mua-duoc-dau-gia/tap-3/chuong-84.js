@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô ăn hết bữa rồi mới sửa. Trên ô cuối, chữ mới không dài hơn bao nhiêu, nhưng chỗ đứng của cô đã lùi ra sau ghế người dùng. Bản được nhận đầu tiên bắt đầu làm việc ngay ở nơi cô không bán thêm được giờ nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt tập nháp xuống khi kể Duyên nghe về buổi thử ở kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

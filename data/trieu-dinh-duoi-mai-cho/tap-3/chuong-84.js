@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi nó tuột, cả hai nhìn thấy chỗ tre đã mòn. Ông chọn chỗ khác để luồn. Khuê thả tay, cuộn tờ giờ của mình lại cho gọn. Tờ rau đã theo bà tới quán cơm, nằm dưới cái rổ bà tự đi lấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gánh kéo nhẹ quai quang để Khuê thấy chỗ sợi mây bị xổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

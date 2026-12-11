@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới bữa, Miên không mang lịch công vụ ra bàn. Định đã mua được gì cô chưa biết; không có tin nhắn nào thì cũng không cần gọi kiểm một chuyến đi đã có người nhận. Cô bẻ củ khoai nóng, chia phần theo ý Túc, để tối nay kết thúc bằng một việc họ đã cùng làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đưa Miên gói muối nhỏ dì Sương gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

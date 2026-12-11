@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đọc phần nơi ở vẫn bỏ trống, trả giấy cho cha mà không hỏi sao chưa đi. Kha muốn giải thích thêm mình chưa bỏ lời hứa, nhưng con chỉ hỏi tối có thể lấy lại chiếc thước không. Anh chỉ ngăn chung. Trong lúc cô tìm thước, anh viết lên đầu bảng lựa chọn: giảm khối lượng không đồng nghĩa có chỗ ở. Dưới dòng ấy còn đủ chỗ cho tên những thứ anh sẽ phải nghe người khác đề nghị bỏ lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An trả tờ giấy cho cha sau khi đọc phần nơi ở còn bỏ trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

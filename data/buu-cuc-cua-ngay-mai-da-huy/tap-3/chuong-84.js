@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi cốc tới tay cháu, bà An chạm mu bàn tay cô một thoáng. Bà chưa thể biết con sẽ giận hay thôi lo. Bà cũng chưa nghe nội dung trong phong bì cuối. Nhưng lời sửa về căn nhà đã nằm đúng ở bản chưa gửi tiếp, không còn lẫn với lời quầy đã nhận; bà có thể nghỉ mà không để người khác kể nhanh hơn sự thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An chạm nhẹ mu bàn tay cháu khi cô mang cốc nước về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
