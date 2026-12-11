@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối, bản kiểm ngày mai tới: thử phanh trên đường riêng, phí phải xác nhận trước. Kha đọc rồi để nó dưới tờ sinh hoạt còn hạn, không đánh thức ai để bàn lập tức. Anh trả chiếc bút mượn về bàn trực. Trong sổ kho, chiếc toa vẫn chưa hiện như một tài sản của đoàn. Lần này khoảng trống đó giúp một người được ăn hết bữa mà không gánh hộ anh những món chưa từng nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đặt bát cạnh danh mục rồi xoay tờ giấy về phía Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
