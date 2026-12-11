@@ -157,7 +157,8 @@ function startRound() {
   }, 50);
 }
 
-function settleAnswer(selected, remaining) {
+// Capture ownership before the final overlay can make the board inert.
+function settleAnswer(selected, remaining, restoreFocus = board.contains(document.activeElement)) {
   let message;
   if (selected === round.solution) {
     const points = 10 + Math.round(remaining / QUESTION_MS * 5);
@@ -188,14 +189,16 @@ function settleAnswer(selected, remaining) {
       `${round.score} điểm · ${round.correct} câu đúng · Kỷ lục ${best} điểm`,
       'Chơi lại', null, { focus: false },
     );
-    restart.focus({ preventScroll: true });
-    fitPlayDeck();
+    if (restoreFocus) {
+      restart.focus({ preventScroll: true });
+      fitPlayDeck();
+    }
     return;
   }
 
   feedback.textContent = message;
   showQuestion();
-  answer.focus({ preventScroll: true });
+  if (restoreFocus) answer.focus({ preventScroll: true });
 }
 
 function editAnswer(digit) {
@@ -225,8 +228,8 @@ board.addEventListener('submit', event => {
   if (!deadline) return;
 
   const remaining = Math.max(0, deadline - performance.now());
-  if (remaining === 0) settleAnswer(null, 0);
-  else if (answer.value !== '') settleAnswer(Number(answer.value), remaining);
+  if (remaining === 0) settleAnswer(null, 0, true);
+  else if (answer.value !== '') settleAnswer(Number(answer.value), remaining, true);
 });
 
 document.querySelector('#number-pad').addEventListener('click', event => {
