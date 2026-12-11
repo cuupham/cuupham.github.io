@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân trở về ghế, thấy cha vẫn ôm hộp. Cô hỏi ông có muốn đặt xuống không. Ông đưa cho cô kê lại dưới chân, rồi thở ra. Trong gian đã giữ được con gà; phần gạo đã rắc không còn, giấc ngủ đứa bé bị ngắt, và hai bàn tay của vợ chồng vẫn chưa được trả tự do."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ khép cửa lồng khi con gà đã vào, còn chồng giữ phía dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

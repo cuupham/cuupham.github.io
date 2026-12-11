@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi người cuối rời điểm quan sát, ca tiếp nhận báo đã nhận ảnh và việc. Nghi đứng lại ở đầu cao đủ lâu để nghe câu ấy trọn vẹn, rồi đi. Phía dưới, nước nhỏ vẫn qua đá mà không cần cô ở đó; đó là điều họ đã làm được, cùng một người khác đã nhận việc nhìn nó sau khi cô về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đứng ở điểm cao chụp mốc dòng nước rỉ qua đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

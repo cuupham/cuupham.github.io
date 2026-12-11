@@ -31,3 +31,18 @@ export const CHUONG = {
     "Nhạn rửa chén, úp cạnh hộp quả nơi tay với tới. Sáng sau bà rau đến trước, mang khăn lau tay riêng và một rá đủ nhẹ để tự nhấc. Bà đứng đúng chỗ đã thử, không gọi ai đỡ phần mình đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rau và người gánh thử chuyền chiếc rá rỗng ngay chỗ kê ván.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy, cô chờ ráo mồ hôi mới mở hòm. Phần giấy không dùng vẫn trắng. Một dòng không đoán đã được điền, một phần việc không nhận đã ở lại huyện; cô còn tiền sau chuyến đi, cùng một buổi tối mình thật sự có mặt như đã nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt bản chép mới cạnh tờ cũ để người thuê xem lại dòng vừa sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

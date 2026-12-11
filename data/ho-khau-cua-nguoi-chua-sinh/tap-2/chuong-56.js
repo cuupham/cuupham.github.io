@@ -31,3 +31,18 @@ export const CHUONG = {
     "Túc bảo phải trả vào buổi tới. Hai chị em tính đường ghé thư viện cuối tuần, không ghép nó thành chuyến mang giấy. Ngoài cửa, nước vẫn nhỏ từ gấu áo; trong bếp, Miên ăn chậm tới khi hết phần cơm đã được chừa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự hỏi người lái về điểm xuống, còn Miên đứng bên lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
