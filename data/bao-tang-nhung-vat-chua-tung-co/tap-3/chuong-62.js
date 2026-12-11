@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi sáng trả được nơi ba dòng giấy đang trỏ tới theo lời người gửi và phần nhận đã xem. Nó cũng đặt ra một ranh giới mới: tìm được điểm đặt không có nghĩa người tìm có quyền lấy. Dư bước vào quầy với ranh giới ấy, trước khi bước tới bất kỳ món gốm nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ghi lại câu hỏi về chỗ đặt đồ khi trở về kho, không tự vẽ vị trí trong tủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

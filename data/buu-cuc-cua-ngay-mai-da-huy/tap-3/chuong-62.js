@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô đặt túi ngay chân mình, nơi có thể giữ bằng tay mà không lấy ghế. Bên cột, Tần vẫn đứng. Một lời xin lỗi đã được nói, một chỗ ngồi đã được trả; phần công người khác phải bỏ ra để làm được thế còn hiện ngay trước mắt cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ôm túi bưu tá khỏi ghế rồi chỉ chỗ vừa trống cho cha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

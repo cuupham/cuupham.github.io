@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh tắt đèn phòng nhỏ. Chiếc ghế gần bàn đã bị đẩy lùi lúc người kia dựng hai cánh tay. Tâm đưa ghế về bên cửa, để lần tới vẫn chừa chỗ đứng nếu người kể cần tự làm lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kể đặt hai tay ở hai độ cao để chỉ cách từng giữ bạt, còn Tâm lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
