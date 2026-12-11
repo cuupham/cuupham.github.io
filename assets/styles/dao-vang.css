@@ -553,3 +553,64 @@
   .dao-vang-game .gold-mine-hud :is(.stat-chip > span, output) { white-space: normal; }
   .dao-vang-game .gold-mine-hud .stat-chip { overflow-wrap: anywhere; }
 }
+
+/* In portrait, the canvas and menu share a grid cell. The canvas usually
+   sizes it; a taller menu can grow the frame instead of being clipped. */
+@media (orientation: portrait) {
+  .dao-vang-game { container: gold-large-type / inline-size; }
+  .gold-mine-area { grid-template-columns: minmax(0, 1fr); }
+  .gold-mine-area > #gold-canvas { grid-area: 1 / 1; align-self: start; }
+  .dao-vang-game[data-game-id] .gold-mine-overlay:not([hidden]) {
+    grid-area: 1 / 1;
+    position: relative;
+    inset: auto;
+    overflow: visible;
+  }
+
+  /* When the frame is narrow for its type, put controls before help. */
+
+  @container gold-large-type (width < 16rem) {
+    .dao-vang-game > .game-frame { scroll-margin-block-start: 3.75rem; }
+    .dao-vang-game:fullscreen > .game-frame { scroll-margin-block-start: 0; }
+
+    .gold-deck-header { --gold-tool-size: clamp(44px, 15cqi, var(--touch)); }
+    .gold-deck-header .game-toolbar { gap: .25rem; }
+    .dao-vang-game .gold-deck-header .game-toolbar > button {
+      flex: 0 0 var(--gold-tool-size);
+      inline-size: var(--gold-tool-size);
+      min-inline-size: var(--gold-tool-size);
+      min-block-size: var(--gold-tool-size);
+      block-size: var(--gold-tool-size);
+    }
+    .dao-vang-game .gold-mine-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .dao-vang-game .gold-mine-hud .stat-chip:nth-child(4) { border-inline-start: 0; }
+
+    .gold-mine-area[data-phase="ready"] #gold-canvas { display: none; }
+    .dao-vang-game[data-game-id] .gold-mine-overlay:not([hidden]) {
+      position: static;
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: stretch;
+      padding: 0;
+      overflow: visible;
+    }
+    .gold-mine-overlay .overlay-panel {
+      inline-size: 100%;
+      min-inline-size: 0;
+      gap: .5rem;
+      padding: .5rem;
+    }
+    .gold-mine-overlay .overlay-panel > :is(#start, #gold-resume) {
+      inline-size: 100%;
+      min-inline-size: 0;
+      min-block-size: var(--touch);
+      padding-inline: .375rem;
+    }
+    .gold-mine-overlay .gold-opening-guide { order: 2; }
+
+    .gold-shop:not([hidden]) {
+      block-size: auto;
+      grid-template-rows: auto auto auto auto;
+    }
+    .gold-shop-list { overflow: visible; }
+  }
+}
