@@ -46,6 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/noi-sao.css?v=faab9a9d8a91">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/board-frame.css?v=03405e2c3a94">
   <script type="module" src="/src/pages/noi-sao.js?v=0dcfc243bd2e"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,8 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page noi-sao-page" data-reveal>
-    <section class="game noi-sao-game" aria-labelledby="game-title" data-game-id="noi-sao">
+  <main class="shell game-page noi-sao-page" data-reveal data-game-frame-page>
+    <section class="game noi-sao-game c5-board-game" aria-labelledby="game-title" data-game-id="noi-sao" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,46 +73,53 @@
           <li aria-current="page">Nối sao</li>
         </ol>
       </nav>
-      <div class="game-meta">
-        <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
-        <span data-game-record></span>
-        <span data-game-played hidden>Đã chơi</span>
-      </div>
-      <div class="noi-sao-deck">
-        <div class="game-heading">
-          <h1 id="game-title">Nối sao</h1>
-        </div>
-        <div role="group" class="hud noi-sao-hud" aria-label="Thông tin ván chơi">
-          <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
-          <p class="stat-chip"><span>Chòm sao</span><output id="constellations" aria-live="off">0/5</output></p>
-          <p class="stat-chip"><span>Còn lại</span><output id="time-left" aria-live="off">90 giây</output></p>
-          <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
-        </div>
-        <div class="play-area" id="play-area" data-phase="ready">
-          <canvas id="sky" width="640" height="480" tabindex="-1" role="application" aria-label="Bầu trời sao" aria-describedby="game-hint" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter">Bầu trời sao</canvas>
-          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
-            <div class="overlay-panel">
-              <p id="game-status">Sẵn sàng nối sao?</p>
-              <p class="overlay-sub" id="game-summary">5 chòm sao · 90 giây · 100 điểm mỗi chòm</p>
-              <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
-              <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
-              <p class="game-end-record" hidden></p>
-              <div class="game-end-links" hidden>
-                <a data-game-next href="/games/tim-bi-nang.html">Trò chơi khác</a>
-                <a class="noi-sao-return" href="/games/">Về thư viện</a>
+      <div class="game-frame">
+        <div class="noi-sao-deck">
+          <div class="game-heading">
+            <h1 id="game-title">Nối sao</h1>
+          </div>
+          <div role="group" class="hud noi-sao-hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Điểm</span><output id="score" aria-live="off">0</output></p>
+            <p class="stat-chip"><span>Chòm sao</span><output id="constellations" aria-live="off">0/5</output></p>
+            <p class="stat-chip"><span>Còn lại</span><output id="time-left" aria-live="off">90 giây</output></p>
+            <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0</output></p>
+          </div>
+          <div class="play-area" id="play-area" data-phase="ready">
+            <canvas id="sky" width="640" height="480" tabindex="-1" role="application" aria-label="Bầu trời sao" aria-describedby="game-hint" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter">Bầu trời sao</canvas>
+            <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="restart">
+              <div class="overlay-panel">
+                <p id="game-status">Sẵn sàng nối sao?</p>
+                <p class="overlay-sub" id="game-summary">5 chòm sao · 90 giây · 100 điểm mỗi chòm</p>
+                <button class="button" id="start" type="button" aria-describedby="game-status game-summary" data-game-cta>Bắt đầu</button>
+                <button class="button" id="restart" type="button" aria-describedby="game-status game-summary" hidden data-game-cta>Chơi lại</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/tim-bi-nang.html">Trò chơi khác</a>
+                  <a class="noi-sao-return" href="/games/">Về thư viện</a>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="noi-sao-tools">
-          <p id="round-status" role="status">Đang chờ bắt đầu.</p>
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Thư viện</a>
-            <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          <div class="noi-sao-tools">
+            <p class="c5-quick-tip">Chạm số · Mũi tên + Enter.</p>
+            <p id="round-status" role="status">Đang chờ bắt đầu.</p>
+            <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+              <a class="game-toolbar-library" href="/games/">Thư viện</a>
+              <button type="button" data-game-restart="restart" data-restart-requires-overlay>Chơi lại</button>
+              <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+            </div>
           </div>
-          <p class="game-hint" id="game-hint">Nối từ số 1. Mũi tên chọn, Enter nối.</p>
         </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Nối các ngôi sao theo số thứ tự để hoàn thành năm chòm sao.</p>
+        <div class="game-meta">
+          <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
+          <span data-game-record></span>
+          <span data-game-played hidden>Đã chơi</span>
+        </div>
+        <p class="game-hint" id="game-hint">Nối từ số 1. Mũi tên chọn, Enter nối.</p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
