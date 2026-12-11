@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chị trả giấy. Tờ mới ở lại trong túi Thêu, nặng hơn một câu “chưa biết” nhưng chưa thành lời giải đêm đầu. Cô rửa tay, ngồi xuống chỗ ăn đã góp, để câu về chiếc muôi được giữ đúng buổi chiều nó thuộc về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản gỡ chân ghế vướng mép ván để Thêu bước ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

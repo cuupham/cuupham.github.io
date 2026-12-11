@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở bàn, người phụ trách đặt cốc trong tầm tay người mới tới sau khi hỏi ông có uống không. Ông nhận, uống chậm. Việc chờ đã có một chỗ ngồi và một câu gọi khi cần; phần đồ chưa lấy vẫn còn nguyên nỗi lo, không bị đổi tên thành đồ ông đã bằng lòng bỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đặt cốc nước trong tầm tay người mới tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

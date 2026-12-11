@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khuê nhặt phấn đưa chị, rồi xách ván phụ cất đi. Trước mặt họ chỉ còn một chỗ được phép hạ vai, và chỗ ấy chỉ dùng được khi người trước đã rời khỏi đường quay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn nhìn mẩu phấn vừa rơi xuống cạnh hòm ở lối vào chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

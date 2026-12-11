@@ -30,3 +30,18 @@ export const CHUONG = {
     "Đơn đặt thử còn trên bàn. Số tiền nhỏ hơn không khiến quyết định vừa rồi cao đẹp hay dễ chịu. Nó chỉ giữ đúng điều cô muốn làm: nếu tờ giấy có ích, người kho sau cũng có thể mua nó mà không chờ kho trước cho phép."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi xếp giấy nháp, còn Duyên chào về từ cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
