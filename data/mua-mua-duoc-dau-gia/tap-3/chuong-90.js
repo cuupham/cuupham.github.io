@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô dọn hai chiếc ghế khỏi chỗ chắn giá hồ sơ, để người tới sau có thể mở tập mà không chờ mình. Trên bàn làm riêng còn bản mẫu đủ giá, bên bàn nhận là nguồn mọi người có quyền dùng. Lần này, Nghi khép cửa sau một ngày không phải cuộc đọc nào cũng đi qua cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi dọn hai ghế khỏi lối tới giá hồ sơ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

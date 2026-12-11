@@ -28,3 +28,18 @@ export const CHUONG = {
     "Phía sau, ba vật đã trở lại kho chủ, từng món có chỗ đặt và lượt nhận. Phía trước còn ngày bán cùng việc cần đối đúng người. Dư cất bìa, đi với Tấn về xưởng thu đồ; buổi lấy nhóm kết thúc ở đó, đủ rõ để sáng sau không phải bắt đầu bằng câu hỏi chúng đang nằm ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch090.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cất bìa rồi đi cùng Tấn về xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch090-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
