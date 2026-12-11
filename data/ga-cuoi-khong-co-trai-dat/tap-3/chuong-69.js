@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tín ghi cả hai câu rồi xác nhận cuộc đo khối lượng sáng sau. Phiếu sinh hoạt mới đã được nộp tối qua, trước hạn ngày hai mươi sáu: phí được nhóm duyệt và ca tự nguyện nhận đủ cho bến, bữa cùng khu chờ tới hết ngày hai mươi chín. Kha về tàu, nhìn cuộn cáp còn nguyên trong kho. Chiếc toa cứu được đã bớt sáng trong đầu anh, nhưng dự phòng của tám trăm người không bị tiêu để giữ một bức hình đẹp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín ghi hai ý vào sổ và xác nhận lịch đo sáng hôm sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

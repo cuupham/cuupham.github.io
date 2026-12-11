@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô mang tập về bằng lối đã dùng, không ghé kho lấy thêm số người quan tâm. Chiều ở bàn trạm, cô phải bắt đầu bản phân tích trên cùng những trang người khác đang có. Khoảng thời gian đi trước đã mất; câu hỏi cô có thể trả lời vẫn còn để làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khảo sát xếp ảnh theo góc nhìn và đặt tờ mốc, giới hạn ở giữa trước khi phát bản.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

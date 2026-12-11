@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thêu lấy áo xuống, đặt thau sang bên như bà chỉ. Tiền công nằm trong túi, hình đứa trẻ ở căn nhà kia. Cả hai đều là phần hôm nay có thể giữ đúng, không phải vật trao đổi lấy mặt người đã quên hay câu nói chưa tìm được nguồn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt bút xuống khi Hựu chỉ lại tấm ván vừa tính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bách ghim bản ấy lên tập theo dõi. Mũi tên trên tờ trả lời giờ có nơi đến cụ thể, nhưng chưa được tô thành đường đã đi hết. Miên cất phần sao được phép dùng, để chỗ trống cho câu trả lời phải tới sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách kẹp bản báo cáo vào tập theo dõi, còn Miên cất phần sao được phép dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
