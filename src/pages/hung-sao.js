@@ -242,7 +242,7 @@ function updateItems(seconds) {
 }
 
 function renderTimer(remaining) {
-  const seconds = Math.ceil(remaining / 1_000);
+  const seconds = Math.ceil(Math.min(ROUND_MS, remaining) / 1_000);
   const label = `${seconds} giây`;
   if (timerOutput.value !== label) timerOutput.value = label;
   timerOutput.toggleAttribute('data-urgent', seconds <= 10);
