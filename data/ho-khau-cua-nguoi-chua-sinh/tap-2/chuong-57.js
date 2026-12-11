@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô tắt màn hình đúng giờ bàn giao. Ngoài sảnh có người đang chờ hỏi giấy khai sinh; cô bước ra gọi lượt ấy, mang theo một kết quả đủ nhỏ để nói thật mà không làm nó thành lời bảo đảm cả thành phố."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt thước ngang bản trích để lần theo từng cột của cùng một lượt xử lý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
