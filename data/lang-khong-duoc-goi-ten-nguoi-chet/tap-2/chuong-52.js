@@ -28,3 +28,18 @@ export const CHUONG = {
     "Áo ráo hơn khi cô gỡ xuống. Cô đưa vào tay bà, hẹn hôm sau nếu ghé sẽ báo. Về tới nhà Đào, chỗ hòm mới vẫn chừa lối đi; Tín lách qua dễ dàng, mang chiếc áo của nó tới cất mà không phải gọi ai nhường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu và Đào đẩy chiếc hòm gỗ vào trong để chừa lối tới giường của Tín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -32,3 +32,18 @@ export const CHUONG = {
     "Anh ngồi lại đủ lâu để chép rõ đâu là chỗ người kể nghe tiếng, đâu là điều chính mình vừa hình dung."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kể chống tay lên đầu gối đứng dậy, còn Tâm dừng bút bên cuốn sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

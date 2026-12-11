@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tờ ghi đồ kê đã trả được một phần câu hỏi: Kính đang dựa vào thứ gì. Nó chưa trả được buổi mở bằng một chiếc đồng hồ khác trí nhớ ông. Dư giữ khoảng thiếu ấy trên trang, mang về xưởng cả điều đọc được lẫn điều không có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cho Kính xem ảnh vừa chụp, trong đó có cả lề tờ ghi đồ kê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

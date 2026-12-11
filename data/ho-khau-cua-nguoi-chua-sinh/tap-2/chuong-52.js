@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ở bên trong, Oanh lật khăn sạch phủ lên thẻ. Chị chưa mở được cổng bằng nó, nhưng chỗ ký trắng cuối trang cũng chưa lấy đi tiếng nói của chị về buổi cửa từng đóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh gạch bỏ chỗ ký trên phiếu cũ, còn người quản cổng viết lên một mẩu giấy riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

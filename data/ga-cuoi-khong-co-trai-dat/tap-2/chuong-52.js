@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, bàn ga nhận xác nhận phạm vi: bảo trì phía nhận tự làm phần của họ, báo kết quả nền trước; kiểm sinh hoạt thêm chỉ tiến hành khi hai bên chốt việc và phí. Đoàn chưa chi khoản ấy. Kha ghi mốc chờ lên thông báo, cạnh hạn bến ngày mười tám. Dưới ảnh bụi, anh để nguyên dòng đóng với hành khách. Họ đã trả được một câu hỏi bằng sự thật, đủ để ngày mai không gửi người vào một căn phòng chỉ sáng trên ảnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt hai trang kết quả cạnh nhau trước người đang gấp áo ở khu chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cháu quay về bà, bản giấy nguyên trong túi. Vân ngồi lại, ghi riêng việc cần hỏi nếu có lượt chuyển tiếp. Cô không gạch nó thành đã gửi chung. Một người đã ra khỏi sân bằng đôi chân của họ; hai lời mang theo có giới hạn, và tờ giấy bỏ lỡ vẫn ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ghi riêng lời nhắn chưa gửi, còn cô cháu quay về chỗ bà An với tờ giấy trong túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
