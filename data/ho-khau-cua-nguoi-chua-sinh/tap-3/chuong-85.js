@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên cất bản mới vào bì đúng thứ tự. Chỗ trống sau câu ai quyết giờ có một địa chỉ phải trả, và người chịu báo cáo chưa được phép gạch câu hỏi ấy đi. Cô ghi mốc tiếp theo trên lịch, rồi ra nhận lượt cư trú đang đợi trước cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên mở bì hai ngăn để chỉ người kế ca đâu là bản trình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

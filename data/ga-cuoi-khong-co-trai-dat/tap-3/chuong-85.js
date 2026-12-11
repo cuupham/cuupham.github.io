@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha mở nắp bát, thấy hơi đã tan nhưng phần củ vẫn riêng trong đĩa sạch. Anh đưa cho con rồi ngồi ăn nốt, không kể ngay sáu phôi có thể mất. Lụa nhờ người phụ đem câu hỏi báo giá sang ga; bà ở lại đối số bữa kỳ này, không nhận thêm ca nặng để mua lại mơ ước của ai. Kha cất hình má kẹp vào tập riêng. Chiều nay đoàn mới chọn cách biết mình có thể bỏ gì; anh đã có thể để con ăn mà không bắt con phải tiếc cùng mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha mở nắp bát và đưa phần củ hầm đã để riêng cho An.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
