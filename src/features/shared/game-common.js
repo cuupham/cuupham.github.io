@@ -123,6 +123,9 @@ function initGamePage(game) {
   const next = endLinks.querySelector('[data-game-next]');
   const toolbar = game.querySelector('.game-toolbar');
   restoreLibraryReturn(toolbar?.querySelector('.game-toolbar-library'));
+  // The result may offer a separate library link. Keep its destination in
+  // sync with the toolbar without changing the next-game recommendation.
+  restoreLibraryReturn(endLinks.querySelector('a[href="/games/"]:not([data-game-next])'));
 
   // Each game already supplies its own record format, including time and streaks.
   const best = [...game.querySelectorAll('.hud [id^="best"]')];
