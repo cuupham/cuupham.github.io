@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh ghi điều có thể bảo vệ bằng mắt người đã xem, rồi bỏ dấu nối mình vẽ sẵn giữa hai hàng. Khi Hảo lên nhận lại các khay, trên bàn chỉ còn hai dòng mốc và một khoảng để lần sau xin lại ý kiến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo luồn một tấm bìa dưới nếp giấy để người mang tờ tự giữ và xem lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

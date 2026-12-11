@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối ngày, chị gấp giấy theo nếp cũ, cất vào ngăn khô. Buổi nghỉ tới sẽ ngắn hơn một ca. Chị đã chọn nhận nó, nhưng trên tờ ghi của riêng mình, phần tiền chưa được trả vẫn còn, không bị gọi thành đã tự thu xếp xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối ngày, Nghi gấp tờ trả lời theo nếp cũ rồi cất vào ngăn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
