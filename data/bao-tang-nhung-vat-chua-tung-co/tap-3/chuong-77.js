@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ra cửa, Dư đọc lại câu nhận làm mẫu dưới tên mình. Những trang mới khiến câu ấy rõ hơn, không nhẹ hơn. Anh mang chúng về điểm xem để tự nói, còn nguồn của Nam nằm trong đúng phần người in đã chọn chịu, không kéo theo một chữ ký nhận hàng mà anh chưa từng được nhìn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam xếp những bản in vừa đặt theo số đã hỏi rồi để giấy thừa trở lại chồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghi kẹp tin ấy cạnh bản kê kho. Cô không ghi tránh được mọi tổn thất. Dưới mái trạm, phần cơm trong hộp đã hết; ở vườn bên kia, cha cũng không còn phải giữ một bát chờ cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên mang hộp cơm ra bàn trạm để ăn cùng Hà Nghi trong giờ nghỉ khi ngoài mái còn mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
