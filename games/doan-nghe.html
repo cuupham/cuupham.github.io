@@ -47,6 +47,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/doan-nghe.css?v=c07d8310baea">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/legacy-quiz-frame.css?v=d90865160ce7">
   <script type="module" src="/src/pages/doan-nghe.js?v=de14a2c61f3b"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -62,8 +64,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page doan-nghe-page" data-reveal>
-    <section class="game doan-nghe-game" aria-labelledby="game-title" data-game-id="doan-nghe">
+  <main class="shell game-page doan-nghe-page" data-reveal data-game-frame-page>
+    <section class="game doan-nghe-game" aria-labelledby="game-title" data-game-id="doan-nghe" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -77,7 +79,7 @@
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div class="doan-nghe-deck">
+      <div class="doan-nghe-deck game-frame">
         <div class="game-heading">
           <h1 id="game-title">Đoán nghề</h1>
         </div>
@@ -123,8 +125,11 @@
             <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
             <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
           </div>
-          <p class="game-hint" id="game-hint">Chọn A–D hoặc nhấn 1–4. Đúng được 10 điểm.</p>
         </div>
+      </div>
+      <div class="game-frame-intro">
+        <p>Đọc ba gợi ý để đoán nghề trong 15 giây.</p>
+        <p class="game-hint" id="game-hint">Chọn A–D hoặc nhấn 1–4. Đúng được 10 điểm.</p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>

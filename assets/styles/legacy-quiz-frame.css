@@ -1,0 +1,111 @@
+/* Legacy direct routes share the play-frame presentation, not their rules.
+   Keep each existing measured deck and its game controls intact. */
+.game[data-game-frame]:is(.tron-tim-game, .doan-nghe-game, .dem-nhanh-game) {
+  --game-frame-max: 68rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+.game[data-game-frame] > :is(.count-deck, .doan-nghe-deck).game-frame {
+  --game-frame-width: 44rem;
+  grid-template-areas: "name" "stats" "board" "tools";
+  grid-template-rows: repeat(4, auto);
+}
+.count-deck > .game-heading { grid-area: name; }
+.tron-tim-game[data-game-frame] > .game-frame {
+  --game-frame-width: 46rem;
+  --game-frame-background: var(--hide-deck);
+  --game-frame-border: var(--hide-line);
+}
+.game[data-game-frame]:is(.tron-tim-game, .doan-nghe-game, .dem-nhanh-game) .game-frame .game-toolbar {
+  grid-area: auto;
+  grid-template: auto / repeat(3, minmax(var(--touch), 1fr));
+}
+.game[data-game-frame]:is(.tron-tim-game, .doan-nghe-game, .dem-nhanh-game) .game-frame .game-toolbar > :is(button, a) {
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+  justify-self: stretch;
+  text-align: center;
+  white-space: normal;
+}
+.game[data-game-frame]:is(.tron-tim-game, .doan-nghe-game, .dem-nhanh-game)
+  .game-frame:has(.game-end-links:not([hidden])) .game-toolbar > :is(.game-toolbar-library, [data-game-restart]):not(:focus) { display: none; }
+.tron-tim-game[data-game-frame] .game-frame-intro .game-hint-detail { display: block; }
+/* Before the shared result observer runs, do not let stale links push the
+   next round off screen during the existing synchronous deck measurement. */
+.tron-tim-game[data-game-frame] .tron-tim-area:not([data-phase="finished"]) .game-end-links {
+  display: none;
+}
+
+@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) {
+  .game[data-game-frame] > :is(.count-deck, .doan-nghe-deck).game-frame {
+    --game-frame-width: 68rem;
+    --legacy-quiz-rail: clamp(5.125rem, 13vw, 10rem);
+    grid-template: "name name name" auto "stats board tools" auto / var(--legacy-quiz-rail) minmax(0, 1fr) var(--legacy-quiz-rail);
+  }
+  .tron-tim-game[data-game-frame] > .game-frame {
+    --game-frame-width: 68rem;
+    --legacy-quiz-rail: clamp(4.5rem, 12vw, 9.5rem);
+    grid-template: "name board tools" auto / var(--legacy-quiz-rail) minmax(0, 1fr) var(--legacy-quiz-rail);
+    align-items: start;
+  }
+  .tron-tim-game[data-game-frame] .tron-tim-identity { display: flex; grid-area: name; flex-direction: column; align-items: start; }
+  .tron-tim-game[data-game-frame] .tron-tim-deck { grid-area: board; }
+  .tron-tim-game[data-game-frame] .tron-tim-rail { display: block; grid-area: tools; }
+  .game[data-game-frame]:is(.tron-tim-game, .doan-nghe-game, .dem-nhanh-game) .game-frame .game-toolbar {
+    grid-template: none / minmax(0, 1fr);
+  }
+  .game[data-game-frame]:is(.doan-nghe-game, .dem-nhanh-game) .game-frame .hud {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
+  }
+  .game[data-game-frame]:is(.doan-nghe-game, .dem-nhanh-game) .game-frame .hud .stat-chip + .stat-chip {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--line);
+  }
+  /* Keep all 16 distinct positions. The board stays square at every size. */
+  .game[data-game-frame] .dem-nhanh-board {
+    grid-template: "objects clock" max-content "objects answers" max-content "objects feedback" 1fr
+                   / minmax(0, 1.25fr) minmax(0, 1fr);
+  }
+  .game[data-game-frame] .dem-nhanh-objects { height: auto; aspect-ratio: 1; }
+  .game[data-game-frame] .dem-nhanh-clock #question { min-block-size: 2.5em; }
+  .game[data-game-frame] .doan-nghe-board {
+    --job-option-row: 4.375rem;
+    grid-template-areas: "clues answers" "clues verdict";
+    grid-template-rows: calc(2 * var(--job-option-row) + var(--job-gap)) minmax(4.375rem, auto);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .game[data-game-frame] .doan-nghe-clues li { min-height: calc(3.9em + .625rem); }
+}
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .game[data-game-frame] > :is(.count-deck, .doan-nghe-deck).game-frame {
+    --game-frame-padding: .25rem;
+    grid-template-areas: "name board tools" "stats board tools";
+    grid-template-rows: auto 1fr;
+  }
+  .game[data-game-frame] .count-deck > .game-heading {
+    position: static;
+    clip-path: none;
+    margin: 0;
+    text-align: center;
+  }
+  .game[data-game-frame] .game-frame h1 { font-size: 1rem; line-height: 1.25; }
+  .game[data-game-frame] .count-deck h1 { font-size: .875rem; }
+  .game[data-game-frame]:is(.doan-nghe-game, .dem-nhanh-game) .game-frame .stat-chip { padding-block: .25rem; }
+  .game[data-game-frame] .doan-nghe-board { --job-option-row: 4.125rem; }
+  .game[data-game-frame] .tron-tim-identity .game-category-link { min-height: var(--touch); }
+  .game[data-game-frame] .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) {
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  }
+  .game[data-game-frame] .doan-nghe-clues li { min-height: calc(3.9em + .5rem); padding-block: .25rem; }
+  .game[data-game-frame] .dem-nhanh-board { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+  .game[data-game-frame]:is(.tron-tim-game, .doan-nghe-game, .dem-nhanh-game) [data-phase="finished"] .game-end-links:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+    inline-size: min(100%, 16rem);
+  }
+  .game[data-game-frame]:is(.tron-tim-game, .doan-nghe-game, .dem-nhanh-game) .game-end-links > a {
+    min-inline-size: var(--touch);
+    min-block-size: var(--touch);
+  }
+}
