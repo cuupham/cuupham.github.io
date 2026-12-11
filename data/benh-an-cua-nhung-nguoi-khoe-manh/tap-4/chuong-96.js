@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chị về khi người cùng ca đang lau mặt bàn. Họ nhấc máy để chị kê lại tờ hẹn, vừa đủ xa mép nước. Lần trước Thu đã thu một mẩu giấy về túi. Lần này người ngồi ở ghế ngoài tự lấy tờ giờ, đọc cho chị nghe lúc họ sẽ thay tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bác sĩ đặt tờ lịch trên ghế để Thu ngồi đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
