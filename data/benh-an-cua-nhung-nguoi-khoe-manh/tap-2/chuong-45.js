@@ -26,3 +26,18 @@ export const CHUONG = {
     "“Chi tiết nào có thể cho người từng tới chờ xem mà không đặt hộ chỗ đứng cho họ?” Hảo hỏi khi Tâm trở về phòng, đưa bà hai mốc có thể đối với vùng còn phải chừa. Bà giữ dẫn chiếu. Tâm lấy tờ trắng vẽ cống và hai độ cao; anh dành tờ có vùng khoanh để sau, nếu có người muốn đọc căn cứ, còn tờ đơn giản hơn còn chỗ cho đường đi họ tự vẽ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm ngồi trên bậc đá, đặt hai tờ cùng chiều để đối vị trí miệng cống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

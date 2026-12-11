@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô đậy hộp khi gió đưa bụi vào bàn. Mẩu vải vẫn nằm ngoài, đợi ráo. Cô giữ quả nhỏ trong lòng tay đến khi lấy được một miếng khô khác ở trong nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn giữ quả cân nhỏ trong lòng bàn tay, còn Bội chỉ vết mới ở đáy hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

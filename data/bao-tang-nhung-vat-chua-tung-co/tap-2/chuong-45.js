@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư gửi câu hỏi, giữ nguyên lời người làm công trong bìa riêng. Anh chưa có quyền kể chỗ đối nghịch ấy cho mọi người. Nhưng câu cần hỏi đã đi được bằng một nguồn được phép dùng, và một ngăn thùng thôi không còn tự được coi là có đúng một chìa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn cất trang tính phí, còn Dư tiếp tục đọc dưới đèn bàn trong xưởng đã đóng cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

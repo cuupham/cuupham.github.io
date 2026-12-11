@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân lấy sổ ghi lời đồng ý mới. Bạt vẫn mượn, nay có phần hỏng do thao tác của Tần, không chỉ một khoản ơn. Người phụ trách gọi anh vào nhận nước trong lúc chờ bữa. Anh đi sau lời mời ấy, còn người vợ nhìn ra dốc, bàn tay giữ cửa lồng siết chặt rồi mới thả lỏng trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch045.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần và Vân nhấc bạt lên khỏi góc thùng; nước còn đọng rơi từ nếp cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch045-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
