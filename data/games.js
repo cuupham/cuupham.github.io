@@ -103,6 +103,7 @@ export const GAMES = [
   },
   {
     id: "tron-tim",
+    listed: false,
     releasedAt: "2026-12-03T06:08:53+00:00",
     title: "Trốn tìm",
     description: "Đọc gợi ý và tìm đúng chỗ trốn trong 15 giây mỗi vòng.",
@@ -288,6 +289,7 @@ export const GAMES = [
   },
   {
     id: "dem-nhanh",
+    listed: false,
     releasedAt: "2026-12-03T02:50:36+00:00",
     title: "Đếm nhanh",
     description: "Đếm đồ vật và chọn đáp án đúng trong 10 giây mỗi câu.",
