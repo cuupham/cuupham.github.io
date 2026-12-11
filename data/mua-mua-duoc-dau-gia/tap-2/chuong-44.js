@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh uống, rồi sửa bản báo thành số kiện thực nhận. Tới chiều, bếp sẽ nấu ít loại hơn, những người đi gánh sẽ có giờ về, và phần còn ở kho vẫn có tên người chịu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt một cốc nước ngoài chỗ để phiếu khi Tuân kiểm hàng còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

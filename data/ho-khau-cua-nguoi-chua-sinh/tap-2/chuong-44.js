@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cô cười, treo khăn rồi xin cậu chừa nửa mặt bàn cho bữa tối. Phong bì ở quán không tới nhà họ. Lần này sự chậm trễ nằm đúng nơi phải nhận trách nhiệm, còn quyển sách được mở tiếp cạnh nồi cháo đã nguội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc kéo quyển sách khỏi chỗ cháo vừa trào trong lúc đưa khăn cho Miên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

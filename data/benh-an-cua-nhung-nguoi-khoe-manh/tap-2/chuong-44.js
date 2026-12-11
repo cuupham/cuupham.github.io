@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà giữ lại trên mặt bàn một mẩu chép dòng dẫn sang phụ trang chưa tìm được. Nó có ích ngay cả khi hình chưa về: ca sau gặp một sơ đồ cùng tên đường sẽ biết phải tìm số và chỗ dẫn trước, khỏi mang sang cho Tâm như thể đã tìm đúng. Dưới sân, người mang cân vật vã buộc dây giữ mặt kim lên xe. Tâm đỡ một đầu tấm ván họ định kê vào bánh. Khi xe đi, anh trở lên đặt giờ xem cống xuống dưới giờ nhận bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo dời ghế để hai người khiêng chiếc cân qua cửa phòng giữ sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

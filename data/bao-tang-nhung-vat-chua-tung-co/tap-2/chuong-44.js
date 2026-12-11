@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khách rời xưởng trước khi trời tối. Mảnh đất vẫn ở ngăn cũ, một ảnh mới đã được phép có phạm vi, không có công làm mẫu được khôi phục. Dư kiểm chiếc kẹp lần nữa rồi tắt đèn giá; anh không thể kiểm mọi bản gửi tương lai, nhưng đã không để một hình rõ hôm nay đi thay sáu vật chưa được xác nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch044.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lùi lại để Kính chụp mảnh đất chưa nung cùng chiếc kẹp nhãn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch044-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
