@@ -271,7 +271,7 @@ function updateHud(seconds) {
 }
 
 function updateClock(seconds) {
-  const label = `${seconds} giây`;
+  const label = `${Math.min(ROUND_SECONDS, seconds)} giây`;
   if (timeOutput.value !== label) timeOutput.value = label;
 }
 
