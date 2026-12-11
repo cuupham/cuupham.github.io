@@ -249,6 +249,8 @@ function startRound() {
 }
 
 function finishRound(won) {
+  // A timeout can arrive after the player has tabbed to the guide or library.
+  const boardHadFocus = board.contains(document.activeElement);
   window.clearTimeout(previewTimer);
   window.clearInterval(clockTimer);
   window.clearTimeout(mismatchTimer);
@@ -263,7 +265,14 @@ function finishRound(won) {
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  if (won) {
+    restartButton.focus({ preventScroll: true });
+  } else if (boardHadFocus) {
+    // A wheel or swipe can move the page away while the board still has focus.
+    const { top, bottom } = restartButton.getBoundingClientRect();
+    const topEdge = document.fullscreenElement === game ? 0 : siteHeader.getBoundingClientRect().bottom;
+    if (top >= topEdge && bottom <= window.innerHeight) restartButton.focus({ preventScroll: true });
+  }
   if (won) {
     beep(660, 880, .13);
     beep(880, 1320, .24, .15);
