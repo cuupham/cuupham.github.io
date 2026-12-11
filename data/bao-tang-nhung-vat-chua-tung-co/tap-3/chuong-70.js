@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhóm chưa về kho và lô chưa rút. Trong phòng, hũ ở trên kê có người nhận giữ, hai món kia còn trên giá, một vệt mảnh đã được ghi mà chưa bị gọi sai tên. Dư khép bìa ở chỗ ấy, để việc tiếp theo bắt đầu từ vật đang nằm yên, không từ một kết luận cần xe chạy cho kịp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ghi lại diễn tiến khi chiếc hũ đã nằm yên trên kê và Tấn đã rời tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
