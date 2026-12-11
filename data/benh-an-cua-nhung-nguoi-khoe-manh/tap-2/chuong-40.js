@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông Lý qua cổng, xốc lại cái bìa trong tay. Sợi thun đã kéo vào đúng nếp cũ. Về sau nếu mở ra hỏi thêm, ông vẫn thấy cái đầu hở do tay mình để lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đặt sợi thun đỏ gần chỗ hở trên hình phác, Tâm để tờ hiện trạng nằm riêng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh tắt đèn bàn đúng giờ đã nói. Ở khu chờ, An tự chọn chỗ nằm và đặt báo thức cho ca của mình. Sáng mai chỉ tới sân kiểm, anh nhắc trong đầu, lần này không thấy chữ chỉ làm nhỏ công sức đã bỏ ra. Nó giữ lời hẹn trong phần họ thực sự có thể làm, để khi bước tiếp còn biết ai đã đồng ý và đường nào chưa được phép vượt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ghim bản thông báo cạnh sổ kiểm tải cũ trong toa tàu đang đứng ở ga.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
