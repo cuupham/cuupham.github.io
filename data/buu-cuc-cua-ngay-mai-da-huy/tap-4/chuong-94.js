@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở cửa, vệt nâu còn trong tầm nhìn. Không ai chờ nghe một tiếng ầm để cho nó quyền thay đổi kế hoạch. Người phụ trách gọi người đàn ông đang muốn ra xem lại, chỉ chỗ dừng mới từ nền khô trong gian, và lần này ông không cần lấy ký ức của Vân làm lý do duy nhất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần ngồi lại ở gian nhà, Vân để anh có khoảng riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

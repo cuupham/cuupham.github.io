@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi học bài, cậu đặt tờ hướng dẫn suất ăn trở vào ngăn, vẫn chưa nộp đơn. Miên không nhân cuộc nói chuyện để giục sửa luôn quan hệ. Họ đã nói được một điều khó mà chưa lấy nó đổi lấy chữ ký tiếp theo; tối ấy, phần còn lại thuộc về bát cơm và bài tập của cậu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đưa đĩa trứng sang cho Miên trong bữa tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

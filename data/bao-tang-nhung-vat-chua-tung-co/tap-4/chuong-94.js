@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi bàn đã gọn, Dư đem giẻ đi giặt. Nước chảy khỏi bụi đất mang theo cảm giác phải khiến mọi thứ khớp ngay trong một đêm. Hai tờ giấy vẫn khác nhau, và lần này sự khác ấy được giữ nguyên để làm việc tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đem giẻ đi giặt sau khi đã dọn gọn bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
