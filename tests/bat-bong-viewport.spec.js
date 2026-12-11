@@ -29,6 +29,8 @@ for (const [width, height, colorScheme] of [[320, 700, 'dark'], [390, 844, 'ligh
       await page.clock.pauseAt(500);
       await page.goto('/games/bat-bong.html');
       await page.evaluate(() => document.fonts.ready);
+      // Measure stable geometry after the reveal translation, not an interpolated frame.
+      await expect(page.locator('main')).toHaveCSS('transform', 'none');
       const board = page.locator('#board');
       await expect(board).toHaveAttribute('width', '480');
       await expect(board).toHaveAttribute('height', '360');
