@@ -197,6 +197,49 @@
   .game-2048 .game-meta [data-game-played] { display: none; }
 }
 
+/* Reflow the arrows when four touch targets and their gaps cannot fit.
+   The portrait board remains square and the controls keep their DOM order. */
+@media (orientation: portrait) and (width < 48rem) {
+  .game-2048-stage { container: moves-2048 / inline-size; }
+
+  @container moves-2048 (width < 12.5rem) {
+    .game-2048 .controls-2048 {
+      min-inline-size: 0;
+      grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+    }
+
+    /* At larger text sizes, instructions and result actions can use the
+       normal page scroll rather than a clipped panel inside the board. */
+    .game-2048 .play-area:has(> .game-overlay[data-game-state="opening"]:not([hidden])) > .board-2048 {
+      display: none;
+    }
+    .game-2048[data-game-id] .game-overlay:not([hidden]) {
+      position: static;
+      grid-template-columns: minmax(0, 1fr);
+      align-content: start;
+      padding: 0;
+      overflow: visible;
+    }
+    .game-2048[data-game-id] .game-overlay .overlay-panel {
+      width: 100%;
+      min-inline-size: 0;
+      gap: var(--space-1);
+      padding: var(--space-1);
+    }
+    .game-2048[data-game-id] .game-overlay .overlay-panel > button {
+      inline-size: 100%;
+      min-inline-size: 0;
+      min-block-size: var(--touch);
+      padding-inline: .25rem;
+    }
+    .game-2048 .game-overlay[data-game-state="opening"] #overlay-action { grid-row: 2; }
+    .game-2048 .game-overlay[data-game-state="opening"] #overlay-sub { grid-row: 3; }
+  }
+  @container moves-2048 (width < 6rem) {
+    .game-2048 .controls-2048 { grid-template-columns: minmax(var(--touch), 1fr); }
+  }
+}
+
 @media (min-width: 56rem), (min-width: 48rem) and (orientation: landscape) {
   .game-2048 {
     --game-inline-limit: calc(var(--board-2048-max) + var(--rail-2048-max) + var(--space-3));
