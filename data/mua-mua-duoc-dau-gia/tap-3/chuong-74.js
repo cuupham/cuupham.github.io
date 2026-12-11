@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ngày làm việc kết thúc mà tên người viết bên kia vẫn chưa được biết. Nghi không đi hỏi. Sáng mai, cô sẽ phải làm cho lời giải thích của mình đáng giá mà không cần tìm một người để thắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn tờ giá buổi đối chiếu khi khách hỏi có cần trả thêm không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

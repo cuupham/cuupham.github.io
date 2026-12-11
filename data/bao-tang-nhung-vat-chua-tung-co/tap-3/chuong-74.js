@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra khỏi bàn, anh gặp lại khoảng tường trống. Anh đã mất một thứ rất nhỏ mà lâu nay không chịu gọi tên: khả năng để người khác tưởng mình chỉ là người phát hiện mẫu sai. Bây giờ phần nhận làm mẫu đi cùng tên anh, ngay tại nơi nhóm vật cần được lấy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách tháo tấm biển khỏi lối vào sau khi Kính đồng ý không trưng nó trong lượt này.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
