@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nhạn mang ghế về chỗ khô. Cô để cái gáo úp cạnh chân ghế cho buổi sau. Qua quãng hổng dưới ván đã nhấc, nước có đường chạy xuống, mang theo từng hạt đất mà lúc ở trên cao cô chỉ tưởng là bọt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà rau lật khăn phủ rổ và nhấc một mớ rau lên xem cuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ông gật, đặt phiếu trên cùng. Miên ra cửa, đầu ngón tay tê khi kéo quai làn nên đổi sang tay kia. Cuộc gọi không mang về thêm tiền, nhưng Vân còn buổi tối để quyết mua bao nhiêu gạo mà không bị một bảng đủ số nói rằng chị đã đồng ý chịu hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra cửa khi quầy đóng, Miên đỡ chiếc làn để đổi tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
