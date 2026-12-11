@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bách đặt bản vào ngăn nguồn, để tập đại diện suất tương lai ở ngăn riêng. Hai câu hỏi không chữa được nhau. Miên ghi ngày kiểm dịch vụ mới lên lịch, thấy một ô đã có người nhận trách nhiệm trước khi đến hạn, rồi tắt đèn bàn khi ca của mình kết thúc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dùng kẹp giữ những tờ đã gửi để đối lại khi đầu ngón tay khó nắm mép giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
