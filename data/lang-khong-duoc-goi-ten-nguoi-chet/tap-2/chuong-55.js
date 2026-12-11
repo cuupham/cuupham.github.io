@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đem nước tới. Tín tự kéo ghế cạnh mẹ. Một lời phủ nhận đã được nghe ở từ đường, khoản công còn nguyên chỗ chưa rõ; trưa nay chị được về mà không mang thêm món ơn nào trên giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản ra hiệu chờ để Đào viết hết câu, còn Thêu ngồi bên lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
