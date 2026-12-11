@@ -14,6 +14,7 @@ const FISH_TYPES = [
 ];
 
 const pond = document.querySelector('#pond');
+const playFrame = pond.closest('.game-frame, .cau-ca-game');
 const fish = pond.querySelector('.cau-ca-fish');
 const scoreOutput = document.querySelector('#score');
 const turnsOutput = document.querySelector('#turns-left');
@@ -138,13 +139,17 @@ function finishTurn(result) {
   renderHud();
 
   if (turnsLeft === 0) {
-    finishGame();
+    finishGame(result);
   } else {
     timer = setTimeout(startTurn, 850);
   }
 }
 
-function finishGame() {
+function finishGame(result) {
+  const focused = document.activeElement;
+  // Only the cast and the duplicate toolbar actions lose their targets on result.
+  const focusReplay = result !== 'late' || focused === castButton || pond.contains(focused) ||
+    (playFrame.contains(focused) && focused.matches('[data-game-restart], .game-toolbar-library'));
   pond.dataset.phase = 'finished';
   castButton.disabled = true;
   saveBest();
@@ -158,7 +163,7 @@ function finishGame() {
   summary.replaceChildren(totals, counts.join(' · ') + '.');
   startButton.textContent = 'Chơi lại';
   overlay.hidden = false;
-  startButton.focus({ preventScroll: true });
+  if (focusReplay) startButton.focus({ preventScroll: true });
 }
 
 function cast() {
