@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ở An Bờ, Thu chỉ giữ giờ xem lại và số bàn đang nhận câu hỏi. Chị đem tờ giao cất ở chỗ người vào ca có thể tìm. Khi mở ngăn ra, chị thấy mẩu giờ người đến lúc kéo cửa vẫn nằm chờ cạnh đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu lấy tờ giấy khác để ghi những điều cần hỏi cho chuyến sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

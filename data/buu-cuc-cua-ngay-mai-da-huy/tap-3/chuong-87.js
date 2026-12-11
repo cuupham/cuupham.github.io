@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân tới phía cột sau khi cha đã có chỗ nghỉ thật. Cô vẫn nghe tiếng việc khác trong lúc đi cùng ông, nhưng lần này không bỏ tay ông giữa lối để chạy theo. Một người ở bàn chỉ gọi đúng tên đã đủ nối việc tới người khác; phần cô đã nhận được làm tới chỗ kết, không lấy sự sốt ruột của cả gian làm lý do để cha đứng chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đứng cạnh cha khi ông rửa từng tay, tay còn lại vịn cẳng tay cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

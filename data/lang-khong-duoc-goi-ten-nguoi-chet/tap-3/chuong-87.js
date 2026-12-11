@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về nhà, cô báo Đào đúng phần đã thấy: một đoạn ván được sửa, tiền đã trả, không có lối cũ mới được chỉ. Chị nghe xong quay lại chia thức ăn. Cái gánh qua được trưa nay đã tới nơi của nó; món công ghe năm trước vẫn nằm nguyên ở phần chưa rõ trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu báo Đào chuyện tấm ván; Đào quay lại chia thức ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

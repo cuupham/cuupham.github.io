@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bữa tối không có tin nào tuyên khoản cũ đã mất. Có một xác nhận hai mã không nhận lượt dùng mới trong kỳ, một bảng thiếu phải đi tiếp và một bát đậu còn nóng. Miên ăn khi gừng vẫn thơm, thấy mình có thể giữ cả phần làm được lẫn phần chưa đủ mà không bắt người ngồi cùng bàn gánh hộ bản báo cáo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch087.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt hộp cơm có nắp cài kín xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch087-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
