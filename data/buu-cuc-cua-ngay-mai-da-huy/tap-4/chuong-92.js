@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô mở sổ, thêm một dấu ở gian sát cổng: nước tạt, chỗ ngồi thay đổi. Đó không phải mực nước ngoài dốc. Khi chị vợ gọi chồng đổi góc khuỷu tay, Vân còn nghe sự bực mỏi trong giọng chị; một dấu trên giấy vừa có được cái giá bằng lưng người, chứ chưa thành cách sửa nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân dời túi bưu tá sát chân ghế, kiểm ngăn rồi khép lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

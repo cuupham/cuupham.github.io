@@ -31,3 +31,18 @@ export const CHUONG = {
     "Hà Lâm buộc riêng phần đã xong. Rổ mới nhẹ đi dưới tay, nhưng lần này ông có thể nhấc nó mà không nghĩ tới những quả chưa xem đang được dùng để làm đầy một lời hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm buộc riêng chiếc rổ đựng phần lê đã chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 25
+};

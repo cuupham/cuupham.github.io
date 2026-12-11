@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến lúc giao ca, người cùng ca đọc nhầm giờ phải rời thành một giờ có thể nhận. Thu xoay tờ lại, chỉ chỗ chị vừa ghi thêm chữ. Họ đọc lần nữa rồi để khoảng ở bảng trống đủ rộng cho cả hai đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đến xin đặt túi rau dưới ghế; Thu nhìn chiếc túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

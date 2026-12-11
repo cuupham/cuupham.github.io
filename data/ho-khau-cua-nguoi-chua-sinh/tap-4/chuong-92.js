@@ -26,3 +26,18 @@ export const CHUONG = {
     "Qua cổng phụ, cô còn nghe tiếng nan ô bật vào khớp. Căn phòng chưa có chỗ trên máy, nhưng trong bản ghi vừa trao, người ở đó đã tự nói được lúc nào mở cửa và lúc nào đóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu mở cửa, Miên hạ tờ ghi phạm vi cho bà đọc lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

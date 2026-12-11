@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sau cuộc gọi, Dư dọn sạch vụn đất dưới bàn. Anh không thấy nhẹ nhõm như sau một chuyến hàng đặt xuống; lần này không có một vật đứng yên để báo việc đã qua. Dẫu vậy, hai thầy trò vẫn còn một mặt bàn dùng được, và lời từ chối của mỗi người chưa bị bán cùng lô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch092.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau cuộc gọi, Dư dọn những vụn đất khô dưới bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch092-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
