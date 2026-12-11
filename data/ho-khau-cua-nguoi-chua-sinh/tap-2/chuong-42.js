@@ -31,3 +31,18 @@ export const CHUONG = {
     "Vân ký xác nhận đúng lịch, cất bản của mình rồi về kịp mở nồi. Miên gửi báo giá mới lên tài vụ. Cô đã giảm được con số phải xin, nhưng lần này không gọi phần giảm ấy là khoản tiết kiệm không có người trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi đọc kỹ bản lịch bếp vừa xác nhận, Miên chờ ở phía bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

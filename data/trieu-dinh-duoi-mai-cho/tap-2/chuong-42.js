@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối về, Khuê nhớ câu đó, lấy một cái rá của mình đặt cạnh cửa. Lượt sau có ai gửi phần cậu nhận, cậu sẽ đem rá theo. Cái rá có quai lỏng, cậu ngồi lại buộc cho chắc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch042.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gửi đậu sờ đường vá mới, thử lồng hai chiếc bao rỗng cùng cỡ lên đòn gánh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch042-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
