@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiếc ghế bị bỏ khỏi phòng đứng sát tường, không ai ngồi. Dư đi ngang nó và hiểu lần dừng này đã có giá: một chỗ khách, một lượt trực, một khoản chủ phải nhận. Hũ chưa đi thêm bước nào, nhưng nó không còn nằm trong một lời giữ tạm vô thời hạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đi ngang chiếc ghế khách bỏ trống, sát tường ngoài phòng đang giữ hũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

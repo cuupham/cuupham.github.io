@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chỗ ở đã được nhận tới một mốc mới bằng phần tiền thật. Ra tới đầu ngõ, Thêu quay nhìn căn cửa rồi đi tiếp, lần đầu trong buổi sáng không phải nghĩ cách xin thêm một khoảng bàn. Câu hỏi cô mang theo cũng nhỏ hơn một tấm bản đồ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào vuốt chiếc áo trên khoảng bàn vừa lấy lại rồi kiểm đường chỉ ở nách áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi tối, nhóm duyệt khoản xem bộ chuyển trong hạn rõ, chưa duyệt mua. Lụa đòi tách tiền giữ toa khỏi sinh hoạt đang tới hạn; người phụ lập hai cột, chuyển phiếu cho Tín kiểm. Kha không đem quyết định ấy tới giường An như một tin phải đánh thức con. Anh cất giũa sâu lại trong túi, để đầu dưỡng không lọt nằm trong hồ sơ sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ăn ở đầu ghế dài, để trống bàn học cạnh chiếc túi vải đang hong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

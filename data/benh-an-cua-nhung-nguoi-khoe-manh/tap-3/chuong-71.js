@@ -31,3 +31,18 @@ export const CHUONG = {
     "Người gọi chưa lấy được cuộc hẹn. Trước khi giao nốt phần hàng, họ viết tên bến lớn vào mặt sau mẩu giấy tính tiền, để khi hỏi giá về còn đọc đúng chỗ cần xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giao hàng ghi tên bến lớn lên mặt sau mẩu giấy tính tiền để hỏi giá chuyến về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 25
+};

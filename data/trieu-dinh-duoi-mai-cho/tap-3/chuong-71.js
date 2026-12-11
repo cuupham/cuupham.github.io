@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bà già vác túi nhẹ hơn lên vai. Bà đi chậm qua cửa vừa đủ cho một người gánh ngược chiều. Người gửi đi theo, lần này mang hộ bà phần tiền người xay sẽ nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch071.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn đưa phễu giấy cho bà bán gạo rót phần đã đong vào túi mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch071-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
