@@ -1,147 +1,9 @@
-.balloon-page { padding-block-start: .5rem; }
-
-.ban-bong-bay-game[data-game-id] {
-  --game-inline-limit: 47rem;
-  --game-cta-height: var(--touch);
-  --balloon-gap: clamp(.375rem, 1vw, .875rem);
-  --balloon-field: min(100%, calc(max(12rem, 100svh - 16rem) * 6 / 5));
+/* Keep aim coordinates proportional to the original 480×400 surface. */
+.ban-bong-bay-game[data-game-frame] {
+  --reaction-ratio: 6 / 5;
+  --reaction-max: 44rem;
 }
-
-.ban-bong-bay-game :is(.game-meta, .game-objective) { display: none; }
-
-.balloon-deck {
-  display: grid;
-  grid-template: "stats" auto "board" auto "actions" auto / minmax(0, 1fr);
-  width: min(100%, var(--balloon-field));
-  margin-inline: auto;
-  align-items: start;
-  gap: var(--balloon-gap);
-}
-
-.balloon-deck .play-area {
-  grid-area: board;
-  min-inline-size: 0;
-  border-radius: var(--control-radius);
-  box-shadow: var(--shadow-game);
-}
-
-.balloon-deck .balloon-hud {
-  grid-area: stats;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  padding: 0;
-  margin: 0;
-  border-radius: var(--control-radius);
-}
-
-.balloon-hud .stat-chip {
-  min-inline-size: 0;
-  min-block-size: 0;
-  padding: .375rem .125rem;
-  gap: .125rem;
-  border: 0;
-  border-radius: 0;
-  align-content: center;
-  text-align: center;
-}
-
-.balloon-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
-.balloon-hud .stat-chip > span { letter-spacing: normal; }
-.balloon-hud .stat-chip output { font-size: clamp(.9375rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
-.balloon-hud #time { white-space: nowrap; }
-
-.balloon-side { grid-area: actions; min-width: 0; }
-.balloon-side .game-toolbar {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
-  margin: 0;
-}
-.balloon-side .game-toolbar > :is(a, button) { width: 100%; min-width: var(--touch); margin: 0; }
-.balloon-side .game-guide {
-  padding: 0;
-  margin: .5rem 0 0;
-  border: 0;
-  background: transparent;
-}
-.balloon-side .game-guide h2 { margin: 0; font-size: .875rem; }
-.balloon-side :is(.game-hint, .ban-bong-bay-status) { color: var(--muted); font-size: .875rem; line-height: 1.35; }
-.balloon-side .ban-bong-bay-status {
-  min-height: 2.7em;
-  margin: .375rem 0 0;
-}
-.balloon-side .game-hint { margin: 0; }
-
-.balloon-deck .game-overlay {
-  grid-template-columns: minmax(0, min(100%, 26rem));
-  padding: .375rem;
-}
-.balloon-deck .overlay-panel { padding: .625rem; gap: .375rem; }
-.balloon-deck .game-end-links { gap: .25rem; }
-.balloon-deck .game-end-links > a { padding-inline: .4375rem; }
-
-@media (max-width: 39.99rem) {
-  .balloon-page { --gutter: .75rem; }
-  .ban-bong-bay-game .game-breadcrumb [aria-current="page"] { display: none; }
-  .balloon-hud .stat-chip > span { font-size: .6875rem; white-space: nowrap; }
-}
-
-@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .ban-bong-bay-game[data-game-id] {
-    --game-inline-limit: 70rem;
-    --balloon-rail: clamp(7rem, 14vw, 11.5rem);
-    --balloon-field: min(44rem, calc(max(13rem, 100svh - 12rem) * 6 / 5));
-  }
-
-  .balloon-deck {
-    grid-template: "stats board actions" auto / var(--balloon-rail) minmax(0, 1fr) var(--balloon-rail);
-    width: min(100%, calc(var(--balloon-field) + 2 * (var(--balloon-rail) + var(--balloon-gap))));
-  }
-
-  .balloon-deck .balloon-hud { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
-  .balloon-hud .stat-chip { padding-block: .625rem; }
-  .balloon-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
-
-  .balloon-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
-}
-
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .ban-bong-bay-game[data-game-id] {
-    --balloon-rail: clamp(7rem, 16vw, 9rem);
-    --balloon-reserve: 5rem;
-    --balloon-field: calc(max(11rem, 100svh - var(--balloon-reserve)) * 6 / 5);
-  }
-
-  /* Stable viewport sizing and intrinsic 6:5 keep target coordinates predictable. */
-  .ban-bong-bay-game .game-breadcrumb { display: none; }
-  .ban-bong-bay-game .game-heading { position: absolute; clip-path: inset(50%); }
-  .balloon-hud .stat-chip { padding-block: .375rem; }
-  .balloon-hud .stat-chip > span { font-size: .6875rem; }
-  .balloon-hud .stat-chip output { font-size: 1rem; }
-  .balloon-side { display: flex; flex-direction: column; }
-  .balloon-side .game-toolbar {
-    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
-    gap: .25rem;
-  }
-  .balloon-side .game-toolbar-library { grid-column: 1 / -1; }
-  .balloon-side .game-toolbar > :is(a, button) {
-    padding-inline: .125rem;
-    font-size: .8125rem;
-  }
-  .balloon-side .game-guide { order: 1; }
-  .balloon-side .ban-bong-bay-status { min-block-size: 4.05em; }
-  .balloon-side :is(.game-hint, .ban-bong-bay-status) { font-size: .8125rem; }
-  .balloon-deck .game-overlay .overlay-sub { font-size: .875rem; }
-}
-
-@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
-  .ban-bong-bay-game[data-game-id] { --balloon-reserve: 5.5rem; }
-}
-
-.ban-bong-bay-game[data-game-id]:fullscreen { padding-block: .5rem; }
-
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .ban-bong-bay-game[data-game-id]:fullscreen { --balloon-reserve: 1.5rem; }
-}
+.ban-bong-bay-status { color: var(--muted); }
 
 .ban-bong-bay-board,
 .ban-bong-bay-cover {
@@ -237,4 +99,15 @@
   border-left: 2px solid #ffbe73;
   border-top: 2px solid #ffbe73;
   border-radius: 65% 0 0 0;
+}
+
+/* Keep the title with its short final word in the compact in-frame column. */
+@media (orientation: landscape) and (min-width: 30rem) and (max-width: 42rem) and (max-height: 27rem) {
+  .ban-bong-bay-game .game-heading h1 {
+    font-size: clamp(.875rem, 2.82vw, 1rem);
+    text-wrap: balance;
+  }
+}
+@media (orientation: landscape) and (min-width: 30rem) and (max-width: 35rem) and (max-height: 27rem) {
+  .ban-bong-bay-game .game-frame > .game-heading { margin-inline: -.125rem; }
 }

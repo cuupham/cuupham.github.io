@@ -1,9 +1,8 @@
-.hung-sao-page { padding-block-start: .5rem; }
-
-.hung-sao-game[data-game-id] {
-  --game-inline-limit: 42rem;
-  --star-gap: clamp(.375rem, 1vw, .875rem);
-  --star-field: min(100%, calc(max(12rem, 100svh - 12rem) * 21 / 19));
+/* Keep the original manga sky and HUD palette in the reaction frame. */
+.hung-sao-game[data-game-frame] {
+  --reaction-ratio: 21 / 19;
+  --reaction-max: 42rem;
+  --game-frame-border: var(--star-edge);
   --star-paper: light-dark(#fff5e3, #232d48);
   --star-ink: light-dark(#25354e, #fff0d6);
   --star-muted: light-dark(#555d6c, #c5cbdc);
@@ -18,82 +17,24 @@
   --game-cta-active: #76272d;
 }
 
-.hung-sao-game .game-heading { margin-block-end: .625rem; }
-.hung-sao-game :is(.game-meta, .game-objective) { display: none; }
-
-.hung-sao-deck {
-  display: grid;
-  grid-template: "stats" auto "board" auto "actions" auto / minmax(0, 1fr);
-  width: min(100%, var(--star-field));
-  margin-inline: auto;
-  align-items: start;
-  gap: var(--star-gap);
-}
-
 .hung-sao-deck .play-area {
-  grid-area: board;
-  min-inline-size: 0;
-  border-radius: var(--control-radius);
   box-shadow: 0 0 0 1px var(--star-edge), 0 3px var(--star-shadow);
 }
 
 .hung-sao-deck .hung-sao-hud {
-  grid-area: stats;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  padding: 0;
-  margin: 0;
-  border-radius: var(--control-radius);
+  --reaction-stat-rule: var(--star-edge);
   border-color: var(--star-edge);
   background: var(--star-paper);
   box-shadow: inset 0 2px var(--star-seam), 0 2px var(--star-shadow);
 }
-
-.hung-sao-hud .stat-chip {
-  min-inline-size: 0;
-  min-block-size: 0;
-  padding: .375rem .125rem;
-  gap: .125rem;
-  border: 0;
-  border-radius: 0;
-  align-content: center;
-  text-align: center;
-  background: transparent;
-}
-
-.hung-sao-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--star-edge); }
-.hung-sao-hud .stat-chip > span { color: var(--star-muted); letter-spacing: normal; }
-.hung-sao-hud .stat-chip output { color: var(--star-ink); font-size: clamp(.9375rem, 3.65vw, 1.5rem); font-variant-numeric: tabular-nums; }
-.hung-sao-hud #timer { white-space: nowrap; }
-
-.hung-sao-side { grid-area: actions; min-width: 0; }
-.hung-sao-side .game-toolbar { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 0; }
-.hung-sao-side .game-toolbar > :is(a, button) {
-  min-height: var(--touch);
-  min-width: var(--touch);
-  text-decoration: none;
-  width: 100%;
-  margin: 0;
-  padding-inline: .375rem;
-  text-align: center;
-}
-
-.hung-sao-side .hung-sao-guide {
-  min-height: 2.7em;
-  margin: .375rem 0 0;
-  color: var(--star-muted);
-  font-size: var(--font-sm);
-  line-height: 1.35;
-}
+.hung-sao-hud .stat-chip > span { color: var(--star-muted); }
+.hung-sao-hud .stat-chip output { color: var(--star-ink); }
+.hung-sao-guide { color: var(--star-muted); }
 .hung-sao-guide span { display: block; }
 .hung-sao-guide strong { color: var(--star-ink); font-weight: var(--weight-ui, 600); }
 .hung-sao-guide kbd { font: inherit; white-space: nowrap; }
 
-.hung-sao-deck .game-overlay {
-  grid-template-columns: minmax(0, min(100%, 26rem));
-  padding: .375rem;
-  background: #12193175;
-}
+.hung-sao-deck .game-overlay { background: #12193175; }
 .hung-sao-deck .overlay-panel {
   padding: .625rem;
   gap: .375rem;
@@ -103,18 +44,7 @@
   box-shadow: inset 0 2px var(--star-seam), 0 3px var(--star-shadow);
 }
 .hung-sao-deck .overlay-sub { color: var(--star-muted); }
-.hung-sao-deck .game-end-links {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: min(100%, 14rem);
-  gap: .25rem;
-}
-.hung-sao-deck .game-end-links > a { min-width: 0; padding-inline: .375rem; }
 
-/* The HUD and existing screen-reader status already present the record. */
-.hung-sao-game [data-game-end] .game-end-record { display: none; }
-.hung-sao-game:has(#game-overlay[data-game-end]:not([hidden]))
-  .game-toolbar > :is(.game-toolbar-library, [data-game-restart]) { visibility: hidden; }
 .hung-sao-game :is(.game-toolbar > :is(button, a), .game-end-links > a) {
   border-color: var(--star-edge);
   background: var(--star-paper);
@@ -134,75 +64,6 @@
 .hung-sao-game .overlay-panel :is(button, a):focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
-}
-
-@media (max-width: 39.99rem) {
-  .hung-sao-page { --gutter: .75rem; }
-  .hung-sao-game[data-game-id] { --game-cta-height: var(--touch); }
-  .hung-sao-game .game-breadcrumb [aria-current="page"] { display: none; }
-  .hung-sao-hud .stat-chip > span { font-size: .6875rem; white-space: nowrap; }
-}
-
-@media (min-width: 56rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .hung-sao-game[data-game-id] {
-    --game-inline-limit: 70rem;
-    --star-rail: clamp(7rem, 14vw, 11.5rem);
-    --star-field: min(42rem, calc(max(13rem, 100svh - 11.75rem) * 21 / 19));
-  }
-
-  .hung-sao-deck {
-    grid-template: "stats board actions" auto / var(--star-rail) minmax(0, 1fr) var(--star-rail);
-    width: min(100%, calc(var(--star-field) + 2 * (var(--star-rail) + var(--star-gap))));
-  }
-
-  .hung-sao-deck .hung-sao-hud { grid-template-columns: minmax(0, 1fr); }
-  .hung-sao-hud .stat-chip { padding-block: .625rem; }
-  .hung-sao-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--star-edge); }
-
-  .hung-sao-side .game-toolbar { display: grid; grid-template-columns: minmax(0, 1fr); }
-  .hung-sao-side .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
-  .hung-sao-side .hung-sao-guide {
-    padding: .5rem;
-    border: 1px solid var(--star-edge);
-    border-radius: var(--control-radius);
-    background: var(--star-paper);
-    box-shadow: inset 0 2px var(--star-seam), 0 2px var(--star-shadow);
-  }
-}
-
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .hung-sao-game[data-game-id] {
-    --game-cta-height: var(--touch);
-    --game-cta-width: 8.5rem;
-    --star-rail: clamp(6.75rem, 16vw, 9rem);
-    --star-reserve: 4.75rem;
-    --star-field: calc(max(11rem, 100svh - var(--star-reserve)) * 21 / 19);
-  }
-
-  /* Native 420×380 board uses the stable viewport; retracting browser bars
-     must not change the position of a moving target under a finger. */
-  .hung-sao-game .game-breadcrumb { display: none; }
-  .hung-sao-game .game-heading { position: absolute; clip-path: inset(50%); }
-  .hung-sao-hud .stat-chip { padding-block: .375rem; }
-  .hung-sao-hud .stat-chip > span { font-size: .6875rem; }
-  .hung-sao-hud .stat-chip output { font-size: 1rem; }
-  .hung-sao-side .hung-sao-guide { font-size: .8125rem; }
-  .hung-sao-deck .game-overlay .overlay-sub { font-size: .875rem; }
-}
-
-@media (orientation: landscape) and (min-width: 48rem) and (max-height: 31rem) {
-  .hung-sao-game[data-game-id] { --star-reserve: 5.5rem; }
-}
-
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 21rem) {
-  .hung-sao-side .hung-sao-guide { padding-block: .375rem; }
-}
-
-.hung-sao-game[data-game-id]:fullscreen { padding-block: .5rem; }
-.hung-sao-game[data-game-id]:fullscreen .hung-sao-deck { margin-block-start: .25rem; }
-
-@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
-  .hung-sao-game[data-game-id]:fullscreen { --star-reserve: 1.5rem; }
 }
 
 .hung-sao-game .hung-sao-hud [data-urgent] { color: var(--star-urgent); }
