@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về tới trạm, cô gửi cha một câu rằng buổi đối đã kết thúc, ông không phải dời chuyến hàng. Tin trả lời tới muộn: một tấm ảnh sọt lê đã đóng, không có lời bình về bản đồ. Nghi xem xong, cất máy và sửa chỗ hẹn sáng mai. Có một cánh cửa cha mở cho cô ngồi nghỉ; đường khảo sát phải tự tìm được cánh cửa của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm giữ tấm kính cạnh những sọt lê để Hà Nghi đặt bản đồ lên xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

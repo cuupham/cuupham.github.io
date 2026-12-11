@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nhạn đem ghế ra cho người gánh củi lúc ông quay về. Ông đặt một đầu bó củi lên ván để buộc lại sợi lạt. Qua cửa rồi, ông còn ngoái nhìn xuống, nơi có một mép đá sáng lên vì thiếu hòn chèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch052.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gánh đứng trên phiến đá rộng, dùng đầu đòn gánh chỉ cho Nhạn thấy khe rỗng cạnh hòn chèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch052-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
