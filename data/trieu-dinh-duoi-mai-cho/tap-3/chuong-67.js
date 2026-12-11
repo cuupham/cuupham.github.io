@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở chỗ băng ghế, bà rau đem một mẩu lá lau đáy rá. Cậu xắn tay giúp bà giữ quai lúc bà xoay. Khi buông tay, cậu thấy trong túi mình tờ giờ hơi nhàu, còn mấy đồng vốn riêng vẫn nằm ở chỗ cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lý Duy đẩy mấy đồng ứng trên mép bàn để Khuê nhìn rõ từng đồng, chưa trao tiền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
