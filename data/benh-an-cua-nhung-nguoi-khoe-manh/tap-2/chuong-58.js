@@ -28,3 +28,18 @@ export const CHUONG = {
     "Hảo tháo kẹp, đưa anh thêm một cái. Tâm trước đó vẫn nghĩ giữ chung cho người sau đỡ phải lật giấy. Anh dùng mỗi kẹp cho một phần và xếp sao cho số trang còn đọc được ngay khi mở bìa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kể dùng mép bàn để chỉ chỗ mình từng đứng thấp hơn lối xe, còn Tâm ngồi nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Oanh cất thẻ vào ngăn riêng, quay lại vá nốt bánh xe. Khi chị lên gác lấy bình nước, không ai phải chạy ra kéo chốt hộ. Tiếng cổng khép sau lưng đủ nhỏ để cuộc nói chuyện ngoài cửa tiếp tục như một buổi chiều thường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh bước qua cánh cổng sau lượt thử thứ hai và kéo lại để kiểm nó khép đúng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
