@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc gửi biên nhận công, cô để tiêu đề lượt thử không đạt nguyên vẹn. Người khảo sát nhận lại ngay. Một ngày không tạo được chuỗi số đã kết thúc bằng khoản công không bị giữ làm điều kiện cho lần sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ghi lại thời điểm theo nguồn, bên cạnh tấm ảnh hai viên đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

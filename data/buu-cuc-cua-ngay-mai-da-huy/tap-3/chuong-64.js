@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân chờ bà đứng bằng phần ghế chắc, không giục vì chủ sân chỉ nhận đứng một lát. Bà thử chân, bảo đi được tới cửa rồi sẽ tự xem tiếp. Không có món công được thu ngay để bù máy bỏ lại; mới có một người thật ở phía dưới, và lần này bà được hỏi trước khi chuyện riêng của mình trở thành tin cả sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ đặt cốc nước xuống bàn rồi quay về phía lồng gà; Vân đứng cạnh và không cầm cốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
