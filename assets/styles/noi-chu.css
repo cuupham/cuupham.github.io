@@ -179,6 +179,25 @@
 
 .noi-chu-game #game-hint { scroll-margin-block-start: 0; }
 .noi-chu-game .game-guide, .noi-chu-history { margin-inline: auto; width: min(100%, 42rem); }
+/* The same inline instructions move here only when opening them would scroll the game away. */
+.noi-chu-guide-dialog[open] {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: .5rem;
+  inline-size: min(30rem, calc(100% - 1rem));
+  max-block-size: calc(100% - 1rem);
+  padding: .625rem;
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  background: var(--surface);
+  color: var(--ink);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.noi-chu-guide-dialog::backdrop { background: rgb(0 0 0 / .55); }
+.noi-chu-guide-scroll { min-block-size: 0; overflow: auto; overscroll-behavior: contain; }
+.noi-chu-game .noi-chu-guide-scroll .game-guide { margin: 0; padding: .375rem; border: 0; }
+.noi-chu-guide-dialog form .button { inline-size: 100%; min-block-size: var(--touch); }
 .noi-chu-history { margin-block-start: var(--space-2); }
 .noi-chu-history h2 { margin: 0 0 var(--space-1); font-size: 1.125rem; }
 .noi-chu-history p { margin: 0; color: var(--muted); }

@@ -302,3 +302,75 @@ hintButton.addEventListener('click', () => {
 startButton.addEventListener('click', start);
 restartButton.addEventListener('click', start);
 bestOutput.value = best ?? 0;
+
+function setupGuide() {
+  const game = document.querySelector('.noi-chu-game');
+  const link = game?.querySelector('.noi-chu-guide-link');
+  const guide = game?.querySelector('#game-guide');
+  const dialog = game?.querySelector('.noi-chu-guide-dialog');
+  if (!link || !guide || typeof dialog?.showModal !== 'function') return;
+
+  const scroll = dialog.querySelector('.noi-chu-guide-scroll');
+  const close = dialog.querySelector('button');
+  const placeholder = document.createElement('div');
+  placeholder.hidden = true;
+  placeholder.setAttribute('aria-hidden', 'true');
+  guide.before(placeholder);
+
+  function containBackdrop(event) {
+    if (event.target !== dialog || event.ctrlKey || event.metaKey || event.touches?.length > 1) return;
+    const { clientX, clientY } = event.touches?.[0] ?? event;
+    const { left, top, right, bottom } = dialog.getBoundingClientRect();
+    if (clientX < left || clientX > right || clientY < top || clientY > bottom) event.preventDefault();
+  }
+
+  function restoreGuide() {
+    if (dialog.open) return;
+    document.removeEventListener('wheel', containBackdrop, true);
+    placeholder.after(guide);
+    placeholder.hidden = true;
+  }
+
+  dialog.addEventListener('close', restoreGuide);
+  dialog.addEventListener('touchmove', containBackdrop, { passive: false });
+  link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+    // Native close is asynchronous; handle a rapid reopen before its event arrives.
+    if (dialog.contains(guide)) restoreGuide();
+    const rect = guide.getBoundingClientRect();
+    const viewport = window.visualViewport;
+    const top = viewport?.offsetTop ?? 0;
+    const left = viewport?.offsetLeft ?? 0;
+    const bottom = top + (viewport?.height ?? innerHeight);
+    const right = left + (viewport?.width ?? innerWidth);
+    const header = document.fullscreenElement ? 0 : document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+    if (rect.width > 0 && rect.height > 0 &&
+        rect.top >= Math.max(top, header) && rect.bottom <= bottom + .5 &&
+        rect.left >= left && rect.right <= right + .5) {
+      event.preventDefault();
+      guide.focus({ preventScroll: true });
+      return;
+    }
+
+    const style = getComputedStyle(guide);
+    placeholder.style.blockSize = rect.height + 'px';
+    placeholder.style.marginBlock = style.marginBlock;
+    placeholder.hidden = false;
+    scroll.append(guide);
+    // Return focus to the trigger, not the text field, after closing on touch.
+    link.focus({ preventScroll: true });
+    try {
+      dialog.showModal();
+    } catch {
+      restoreGuide();
+      return; // Keep the ordinary fragment link as a fallback.
+    }
+    event.preventDefault();
+    document.addEventListener('wheel', containBackdrop, { capture: true, passive: false });
+    if (scroll.scrollHeight > scroll.clientHeight + 1) guide.focus({ preventScroll: true });
+    else close.focus({ preventScroll: true });
+    scroll.scrollTop = 0;
+  });
+}
+
+document.addEventListener('DOMContentLoaded', setupGuide, { once: true });
