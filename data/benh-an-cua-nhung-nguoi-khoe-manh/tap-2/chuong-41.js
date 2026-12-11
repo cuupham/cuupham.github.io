@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tâm đồng ý, nhắc không cần đi vào kho và không hẹn ngày gọi theo. Người kia giữ cuộc hẹn xem lại ở quầy, tự chọn lúc nói thêm về đèn, rồi bảo đã sắp tới lúc nhà có người về. Anh gác máy, lấy tay giữ tờ lời kể khỏi chạm mép sơ đồ mới. Đốm nước nghe rất gần với miệng rãnh anh vừa nhìn, nhưng một bên có ánh đèn người ấy nhớ, một bên có đường nước ngày nay. Tâm giữ nguyên khoảng cách giữa hai tờ; dưới dòng chờ, anh thêm câu do chính người cầm đèn cho giữ: dọc theo lối đi ấy, trong phần ánh sáng họ nhìn được, còn có một chỗ phải tránh đặt chân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch041.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau khi gác máy, Tâm giữ tờ lời kể tách khỏi sơ đồ hiện trạng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch041-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
