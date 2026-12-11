@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh nhắc lại để chuyển cho kho. Trên giấy Nghi mang về, hai nét nước đã tách nhau trước một khoảng khuất. Lần này khoảng trống có vị trí cụ thể và một giả định vừa bị bỏ; cô biết rõ hơn phải giữ thứ gì, dù chưa biết cách giữ toàn sườn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và người khảo sát đặt hai ảnh cạnh nhau để so hai vệt ẩm trên sườn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
