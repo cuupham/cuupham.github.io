@@ -1,5 +1,15 @@
 export const GAMES = [
   {
+    id: "an-kiem-tran-phong",
+    releasedAt: "2026-12-11",
+    pendingRelease: true,
+    title: "Ấn Kiếm: Trấn Phong",
+    description: "Đi qua ba hồi, nối đòn và chọn bí thuật đưa mảnh ấn trở về đỉnh núi.",
+    category: "action_fighting",
+    href: "/games/an-kiem-tran-phong.html",
+    cover: `<img class="game-thumb-img" src="/assets/images/games/covers/an-kiem-tran-phong.svg?v=f0793f981e05" alt="" width="640" height="360" loading="lazy">`,
+  },
+  {
     id: "hung-mua",
     releasedAt: "2026-12-03T07:20:05+00:00",
     title: "Hứng mưa",
