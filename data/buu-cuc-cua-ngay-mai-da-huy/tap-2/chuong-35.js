@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân gật, không điền một cái tên đoán vào trang sổ. Người đàn bà đứng dậy, nhìn lại mặt bàn vừa phủ. Bà chưa ra khỏi nhà, nhưng ngăn kéo đã thôi giữ bà bên một chiếc máy không ai ở đây đủ cách mang đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ áo nâu giữ cuốn sổ và hai tờ biên nhận trên mảnh vải khô, cạnh ngăn kéo vừa hé.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

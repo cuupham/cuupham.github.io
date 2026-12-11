@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến giờ bàn giao, cô nhận bản công có một dòng việc hoàn tất và một dòng dừng. Một khe nước đã được mở bằng đúng phần họ được phép chạm vào. Cô ký cả hai dòng, rồi cùng Duyên ngồi ăn cơm mang theo trên nền cao, nhìn chiếc khay còn thừa chỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi chụp lại chiếc khay mới đầy một góc cành lá trước khi người làm chuyển đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

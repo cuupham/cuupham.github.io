@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ vào sân với phần việc đã hẹn. Chưa có ai được biến thành nhân chứng cho cả ngôi nhà; nhưng đoạn lời cần giữ riêng vẫn nằm yên trong túi Dư, và chính anh đã giữ được điều đó khi cánh cổng mở ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư tháo nút dây giày vừa buộc khi nghe điện thoại; thầy Tấn đứng chờ bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

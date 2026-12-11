@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lần này ô trống không giả làm một lời bảo đảm. Nó thành câu hỏi đã gửi tới đúng nơi, có bản lưu và người đợi đọc. Kha khép hòm dụng cụ trước bữa trưa, để phần mình chưa biết ở ngoài nắp hòm, nơi cả đoàn còn nhìn thấy được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chừa cuộn dây chưa có nhãn trong khay chờ xác nhận tại bàn phân loại vật tư cùng Lụa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

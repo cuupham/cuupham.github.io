@@ -33,3 +33,18 @@ export const CHUONG = {
     "Khi xe hàng lăn qua, tiếng ổ khóa khép sau lưng chị đã khác: vẫn là cánh cổng cũ, nhưng tối nay chị có cách tự mở nó mà không phải bỏ một người khách ngoài tiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh dùng chìa cơ mở cổng bằng một tay, tay kia vẫn xách thùng vá xe; Miên đứng chờ bên ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
