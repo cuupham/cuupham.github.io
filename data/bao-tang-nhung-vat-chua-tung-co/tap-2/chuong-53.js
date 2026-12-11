@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy, Hạnh báo xe đã tới điểm giao, chưa có chuyện kho gốm trong tin. Dư đặt máy xuống, hoàn tất phần mài của đơn thường. Kế hoạch ngày mai hẹp lại còn một người nhìn, một chủ mở và những vật chưa được chạm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhặt cuộn dây và hỏi Hạnh trước khi đặt lại lên giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

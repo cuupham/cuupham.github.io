@@ -26,3 +26,18 @@ export const CHUONG = {
     "“Khi đem đi thì dùng miếng lót cứng,” Hảo dặn. Bà tự tay ấn phẳng chỗ giấy mới bị cong. Lúc thôi ấn, ở cuối mặt cắt vẫn còn nguyên khoảng trống phía kho. Khoảng trống ấy không bị lấp bằng ảnh miệng cống của hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo kê thước lên bản chép, giữ nét vẽ dừng đúng chỗ trên mặt cắt cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
