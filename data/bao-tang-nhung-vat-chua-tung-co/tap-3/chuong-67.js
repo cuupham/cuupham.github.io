@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhưng dưới chỗ giá cũ vẫn cần bàn tay người chuẩn bị nền. Đường về không kết ở địa chỉ kho, cũng như đường tới không kết ở số thùng. Dư mang điều chưa sẵn ấy về cho thầy, để buổi đối ngày mai khỏi biến thành chuyến xe chờ không biết đặt xuống đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh chụp khoảng nền vừa dọn và lối đi, còn Dư đứng tránh khung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

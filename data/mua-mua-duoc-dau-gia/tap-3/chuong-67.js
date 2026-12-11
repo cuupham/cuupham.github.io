@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tuân đóng cửa kho sau lượt kiểm cuối. Những dây buộc chưa dùng nằm trong hộp, không thành dấu của một chuyến thất bại. Nghi mang về một bản kê thấp hơn dự kiến và một cách hiểu rõ hơn về cái giá của một ngày chờ chưa thể dự báo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân khép cửa kho sau lượt kiểm cuối, còn những sợi dây chưa dùng nằm trong hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
