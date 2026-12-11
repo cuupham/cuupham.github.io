@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { GAMES, LISTED_GAMES } from '../data/games.js';
 import { COLLECTIONS } from '../src/features/catalog/collections.js';
 import { sortedItems, paginate } from '../src/features/catalog/engine.js';
 import { assertReleaseDate, formatReleaseDate } from '../src/features/catalog/dates.js';
@@ -49,7 +50,7 @@ assert.match(formatReleaseDate('2026-12-03T18:12:00Z'), /04\/12\/2026.*01:12/);
 // R-01: every registry releasedAt must equal the provenance record, so a
 // mistyped date fails loudly instead of silently changing sort order.
 // Articles use `date`, not `releasedAt`, and are not covered here.
-const dated = [...COLLECTIONS.stories.source, ...COLLECTIONS.games.source];
+const dated = [...COLLECTIONS.stories.source, ...GAMES];
 const provenanceIds = new Set(Object.keys(provenance));
 for (const item of dated) {
   if (pendingBootstrap.has(item.id)) continue;
@@ -61,3 +62,18 @@ for (const id of provenanceIds) {
   assert.ok(dated.some(item => item.id === id), `provenance: orphan entry ${id}`);
 }
 console.log(`provenance: ${dated.length - pendingBootstrap.size} receipts match; ${pendingBootstrap.size} bootstrap publication days await main integration`);
+
+assert.deepEqual(COLLECTIONS.games.source, LISTED_GAMES, 'Library must use listed games only');
+const sitemap = readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8');
+const linkedGames = LISTED_GAMES.map(game => [
+  game.id,
+  readFileSync(new URL(`..${game.href}`, import.meta.url), 'utf8'),
+]);
+for (const game of GAMES.filter(entry => entry.listed === false)) {
+  const page = readFileSync(new URL(`..${game.href}`, import.meta.url), 'utf8');
+  assert.match(page, /<meta name="robots" content="noindex">/, `${game.id}: unlisted direct page must be noindex`);
+  assert(!sitemap.includes(`https://cuupham.github.io${game.href}<`), `${game.id}: unlisted game in sitemap`);
+  for (const [id, html] of linkedGames) {
+    assert(!html.includes(`href="${game.href}"`), `${id}: links to unlisted game ${game.id}`);
+  }
+}
