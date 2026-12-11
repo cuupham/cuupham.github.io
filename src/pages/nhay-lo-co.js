@@ -146,6 +146,7 @@ function startRound() {
 }
 
 function finishRound() {
+  const ownedFocus = document.activeElement === canvas;
   playArea.dataset.phase = 'finished';
   canvas.tabIndex = -1;
   gameStatus.textContent = 'Hết ván!';
@@ -154,7 +155,11 @@ function finishRound() {
   startButton.hidden = true;
   restartButton.hidden = false;
   overlay.hidden = false;
-  restartButton.focus({ preventScroll: true });
+  // A natural result should not interrupt navigation away from the canvas.
+  if (ownedFocus) {
+    showPlayDeck();
+    restartButton.focus({ preventScroll: true });
+  }
   beep(280, 82, .38);
 }
 
