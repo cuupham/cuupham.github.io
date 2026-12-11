@@ -161,13 +161,36 @@
   text-align: center;
 }
 .gold-opening-guide p.gold-opening-pause { margin: .5rem 0 0; font-size: .75rem; font-weight: 400; line-height: 1.4; }
+.gold-mine-overlay[data-game-state="opening"] .gold-opening-guide { margin-block-start: .25rem; }
 .dao-vang-game[data-game-id] .gold-mine-overlay[data-game-state="opening"] #start {
-  inline-size: 100%;
+  position: relative;
+  justify-self: start;
+  inline-size: min(100%, 11.5rem);
   background: var(--gold-accent);
   color: #281708;
 }
 .dao-vang-game[data-game-id] .gold-mine-overlay[data-game-state="opening"] #start:hover {
   background: #ffde9a;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gold-mine-overlay[data-game-state="opening"] #start::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 0 .875rem .1875rem rgb(255 205 102 / .48);
+    opacity: 0;
+    pointer-events: none;
+    animation: gold-start-halo 2.2s ease-in-out 2;
+  }
+  .gold-mine-overlay[data-game-state="opening"] #start:is(:hover, :focus-visible, :active)::after {
+    visibility: hidden;
+  }
+}
+@keyframes gold-start-halo {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
 }
 
 .gold-opening-guide p.gold-guide-goal { margin: .375rem 0 0; font-size: .75rem; font-weight: 400; line-height: 1.4; }
@@ -374,6 +397,7 @@
   .gold-mine-overlay[data-game-state="opening"] .overlay-panel {
     justify-items: start;
     gap: clamp(.5rem, 1.45svh, .875rem);
+    margin-block-start: .375rem;
     padding: 0;
     border: 0;
     background: none;
@@ -384,6 +408,7 @@
   .gold-mine-overlay[data-game-state="opening"] .overlay-sub { font-size: clamp(.875rem, 1.25vw, 1.125rem); }
   .gold-mine-overlay[data-game-state="opening"] .gold-opening-guide {
     order: 2;
+    margin-block-start: clamp(.5rem, calc(4.4svh - 1.6rem), .875rem);
     padding: .75rem .875rem;
   }
 
@@ -393,8 +418,9 @@
 
   .dao-vang-game[data-game-id] .gold-mine-overlay[data-game-state="opening"] #start {
     order: 1;
-    justify-self: start;
-    min-block-size: clamp(3.25rem, 7svh, 4.75rem);
+    inline-size: min(100%, 15rem);
+    min-block-size: clamp(3rem, 6svh, 3.625rem);
+    margin-block-start: .5rem;
     border-color: #ffde9e;
     background: linear-gradient(160deg, #ffe091, #ffc45a 67%, #e6a642);
     color: #281708;
