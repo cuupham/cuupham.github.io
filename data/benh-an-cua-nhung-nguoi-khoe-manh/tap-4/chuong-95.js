@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sau lưng ông, người giữ lịch hỏi có ghi vào tờ đang xếp tối một người vừa hỏi giờ muộn không. Thu nhớ ông đã hỏi về chuyến về trước khi nhận lời nào; ghi ông vào đó sẽ biến một câu hỏi thành nhu cầu ông chưa chọn. Chị ghi vào lịch chăm sóc giờ sáng ông chọn và để tờ xếp tối cho trường hợp đang cần quãng ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đứng dưới mái ở An Bờ trước khi tới bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Xưởng tắt đèn bàn cuối cùng. Kính nhận giữ các vị trí trong đêm theo phần vừa báo, Tấn về nghỉ trước buổi nói chuyện sáng. Dư khóa cửa, để việc chưa biết ở trong tập giấy chứ không ở lại một mình trong đầu. Hũ có chỗ đứng cho đêm nay; vệt vẫn chưa có ngày sinh để họ kể thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gọi Tấn lại xem cùng bức ảnh trước khi trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

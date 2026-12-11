@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thêu lau mặt bàn sau bữa. Không có tên ai được trả giọng, không ai được nhận thêm một đời cha bằng giấy trắng. Nhưng lần đầu một tờ của nhà Đào dừng đúng chỗ họ muốn dừng, thay vì ở chỗ người giữ sách cho phép viết tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch095.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín vẽ thêm mái nhà trên tờ giấy; Đào nhường cho con một góc riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch095-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
