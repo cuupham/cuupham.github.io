@@ -1,0 +1,166 @@
+/* Keep the existing input regions, scenes and overlays intact. Only the
+   enclosing frame and its grid of status, stage and tools are new. */
+.rhythm-frame-game[data-game-frame] > .game-frame {
+  --game-frame-width: var(--rhythm-frame-width, 100%);
+  --game-frame-padding: .25rem;
+}
+.rhythm-frame-game[data-game-frame] > .game-breadcrumb { display: none; }
+.rhythm-frame-game .game-frame-intro > :is(h2, p) { margin: 0 0 .625rem; }
+.rhythm-frame-game .game-frame .game-heading { grid-area: title; justify-content: center; margin: 0; }
+.rhythm-frame-game .game-toolbar > :is(a, button) { white-space: normal; text-align: center; line-height: 1.2; }
+.rhythm-frame-game .game-frame:has(.game-overlay[data-game-end]:not([hidden]) .game-end-links:not([hidden]) a:not([data-game-next]))
+  .game-toolbar-library:not(:focus),
+.rhythm-frame-game .game-frame:has(.game-overlay[data-game-end]:not([hidden]))
+  .game-toolbar [data-game-restart]:not(:focus),
+.keo-co-game.rhythm-frame-game .game-frame:has(.game-overlay[data-game-end]:not([hidden]))
+  .game-toolbar #restart-match:not(:focus) { visibility: hidden; }
+
+.keo-co-game.rhythm-frame-game[data-game-id] { --rhythm-frame-width: 46.625rem; --game-frame-max: 73rem; }
+.go-trong-game.rhythm-frame-game[data-game-id] { --rhythm-frame-width: 48.625rem; --game-frame-max: 70rem; }
+.dap-chuot-game.rhythm-frame-game[data-game-id] {
+  --rhythm-frame-width: min(40.625rem, calc(var(--mole-field) + .625rem));
+  --game-frame-max: 69rem;
+}
+.rhythm-frame-game[data-game-id="simon"] {
+  --rhythm-frame-width: min(42.625rem, calc(var(--simon-field) + .625rem));
+  --game-frame-max: 68rem;
+}
+.rhythm-frame-game .keo-co-deck {
+  grid-template: "title" auto "setup" auto "board" auto "tools" auto / minmax(0, 1fr);
+}
+.rhythm-frame-game .keo-co-setup { grid-area: setup; }
+.rhythm-frame-game .keo-co-area { grid-area: board; }
+.rhythm-frame-game .keo-co-area #pull { -webkit-tap-highlight-color: transparent; }
+.rhythm-frame-game .keo-co-area #pull:active { filter: brightness(.88); }
+.rhythm-frame-game .keo-co-side { grid-area: tools; }
+.rhythm-frame-game .drum-deck { grid-template-areas: "title" "hud" "board" "toolbar" "status"; width: 100%; }
+.rhythm-frame-game button.dap-chuot-hole { -webkit-tap-highlight-color: transparent; }
+.rhythm-frame-game button.dap-chuot-hole:active {
+  border-color: #ffdf82;
+  box-shadow: inset 0 0 0 1px #ffdf82;
+}
+.rhythm-frame-game .dap-chuot-deck { grid-template-areas: "title" "stats" "board" "side"; width: 100%; }
+.rhythm-frame-game .simon-deck { grid-template-areas: "title" "stats" "feedback" "board" "tools"; width: 100%; }
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .keo-co-game.rhythm-frame-game[data-game-id],
+  .go-trong-game.rhythm-frame-game[data-game-id] { --rhythm-frame-width: 100%; }
+  .dap-chuot-game.rhythm-frame-game[data-game-id] {
+    --rhythm-frame-width: calc(var(--mole-field) + 2 * (var(--mole-rail) + var(--mole-gap)) + .625rem);
+  }
+  .rhythm-frame-game[data-game-id="simon"] {
+    --rhythm-frame-width: calc(var(--simon-field) + 2 * (var(--simon-rail) + var(--simon-gap)) + .625rem);
+  }
+  .rhythm-frame-game .keo-co-deck {
+    grid-template: "title title title" auto "setup board tools" 1fr /
+      var(--tug-rail) minmax(0, 1fr) var(--tug-rail);
+  }
+  .rhythm-frame-game .drum-deck {
+    grid-template: "title title title" auto "hud board toolbar" max-content "status board toolbar" 1fr /
+      var(--drum-rail) minmax(0, 1fr) var(--drum-rail);
+  }
+  .rhythm-frame-game .dap-chuot-deck {
+    grid-template: "title title title" auto "stats board side" 1fr /
+      var(--mole-rail) minmax(0, 1fr) var(--mole-rail);
+  }
+  .rhythm-frame-game .simon-deck {
+    grid-template: "title title title" auto "stats board tools" max-content "feedback board tools" 1fr /
+      var(--simon-rail) minmax(0, 1fr) var(--simon-rail);
+  }
+}
+@media (orientation: landscape) and (35rem <= width < 56rem) and (height > 31rem) {
+  .keo-co-game.rhythm-frame-game[data-game-id] { --tug-rail: 8.5rem; }
+  .go-trong-game.rhythm-frame-game[data-game-id] {
+    --drum-rail: 8rem;
+    --drum-height: clamp(17.5rem, 100svh - 11rem, 28rem);
+  }
+  .dap-chuot-game.rhythm-frame-game[data-game-id] {
+    --mole-rail: 7.75rem;
+    --mole-field: clamp(13rem, 100svh - 9.5rem, 40rem);
+  }
+  .rhythm-frame-game[data-game-id="simon"] {
+    --simon-rail: 7.75rem;
+    --simon-field: clamp(13rem, 100svh - 9.5rem, 34rem);
+  }
+  .rhythm-frame-game .game-frame .hud,
+  .rhythm-frame-game .game-frame .game-toolbar,
+  .rhythm-frame-game .keo-co-deck .keo-co-mode { grid-template-columns: minmax(0, 1fr); }
+  .rhythm-frame-game .game-frame .hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+}
+@media (width < 56rem) and (orientation: portrait), (width < 35rem) {
+  .rhythm-frame-game .game-frame .game-heading h1 { font-size: clamp(1.375rem, 4vw, 1.875rem); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .go-trong-game.rhythm-frame-game[data-game-id] {
+    --rhythm-frame-width: min(100%, calc(var(--drum-deck-inline, 46rem) + .625rem));
+    --drum-height: clamp(14.875rem, 100svh - var(--drum-reserve) - .5rem, 23rem);
+  }
+  .dap-chuot-game.rhythm-frame-game[data-game-id]:not(:fullscreen) {
+    --mole-reserve: 5.25rem;
+  }
+  .rhythm-frame-game .game-frame .game-heading { position: static; clip-path: none; min-width: 0; }
+  .rhythm-frame-game .game-frame .game-heading h1 { margin: 0; font-size: 1.125rem; text-align: center; }
+  .rhythm-frame-game .keo-co-deck {
+    grid-template: "title board tools" auto "setup board tools" 1fr /
+      var(--tug-rail) minmax(0, 1fr) var(--tug-rail);
+  }
+  .rhythm-frame-game .drum-deck {
+    grid-template: "title board toolbar" auto "hud board toolbar" max-content "status board toolbar" 1fr /
+      var(--drum-rail) minmax(0, 1fr) var(--drum-rail);
+  }
+  .rhythm-frame-game .dap-chuot-deck {
+    grid-template: "title board side" auto "stats board side" 1fr /
+      var(--mole-rail) minmax(0, 1fr) var(--mole-rail);
+  }
+  .rhythm-frame-game .simon-deck {
+    grid-template: "title board tools" auto "stats board tools" max-content "feedback board tools" 1fr /
+      var(--simon-rail) minmax(0, 1fr) var(--simon-rail);
+  }
+  .rhythm-frame-game .drum-deck .go-trong-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rhythm-frame-game .go-trong-hud .stat-chip { padding-block: .1875rem; border: 0; }
+  .rhythm-frame-game .go-trong-hud .stat-chip:nth-child(even) { border-inline-start: 1px solid var(--line); }
+  .rhythm-frame-game .go-trong-hud .stat-chip:nth-child(n+3) { border-block-start: 1px solid var(--line); }
+  .rhythm-frame-game .keo-co-deck .keo-co-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rhythm-frame-game .keo-co-hud .stat-chip {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: .125rem;
+    padding: .1875rem .125rem;
+    border: 0;
+  }
+  .rhythm-frame-game .keo-co-hud .stat-chip > span { white-space: normal; }
+  .rhythm-frame-game .keo-co-hud .stat-chip:nth-child(even) { border-inline-start: 1px solid var(--line); }
+  .rhythm-frame-game .keo-co-hud .stat-chip:nth-child(n+3) { border-block-start: 1px solid var(--line); }
+  .rhythm-frame-game .keo-co-deck .keo-co-mode p { font-size: .75rem; }
+  .rhythm-frame-game .keo-co-deck .keo-co-field { padding-block-start: .25rem; }
+  .rhythm-frame-game .keo-co-deck .keo-co-court { height: 5.25rem; }
+  .rhythm-frame-game .keo-co-deck .keo-co-area { gap: .125rem; }
+  .rhythm-frame-game .keo-co-deck .keo-co-feedback { grid-template-rows: repeat(2, 1.125em); line-height: 1.125; padding-block-start: .125rem; }
+  .rhythm-frame-game .keo-co-deck .overlay-panel { grid-template-rows: 2.125rem auto; gap: .25rem; }
+  .rhythm-frame-game .keo-co-deck .overlay-panel > [role="status"] p { font-size: .8125rem; line-height: 1.2; }
+  .rhythm-frame-game .keo-co-deck .game-overlay { padding-block-end: .25rem; }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] .keo-co-feedback,
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] .game-end-record { display: none; }
+  .rhythm-frame-game .game-overlay .game-end-links:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+  .rhythm-frame-game .game-end-links > a { min-width: 0; min-height: var(--touch); padding-inline: .25rem; white-space: normal; text-align: center; }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] .overlay-panel {
+    grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+    align-items: stretch;
+  }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] .overlay-panel > [role="status"] { grid-column: 1 / -1; }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] .game-end-links:not([hidden]) { display: contents; }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] #pull {
+    --game-cta-width: var(--touch);
+    grid-area: 2 / 1;
+  }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] .game-end-links > a:first-child { grid-area: 2 / 2; }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] .game-end-links > a:last-child { grid-area: 2 / 3; }
+  .rhythm-frame-game .keo-co-area[data-phase="finished"] :is(#pull, .game-end-links > a) {
+    width: 100%;
+    min-width: var(--touch);
+    min-height: var(--touch);
+    padding-inline: .1875rem;
+    font-size: .75rem;
+  }
+}

@@ -46,6 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/keo-co.css?v=8fff07e7f30a">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/rhythm-frame.css?v=3a9495c92b00">
   <script type="module" src="/src/pages/keo-co.js?v=e5b392294c71"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,8 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page keo-co-page" data-reveal>
-    <section class="game keo-co-game" aria-labelledby="game-title" data-game-id="keo-co">
+  <main class="shell game-page keo-co-page" data-reveal data-game-frame-page>
+    <section class="game keo-co-game rhythm-frame-game" aria-labelledby="game-title" data-game-id="keo-co" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,93 +73,99 @@
           <li aria-current="page">Kéo co</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Kéo co</h1>
-      </div>
       <div class="game-meta">
         <a class="game-category-link" href="/games/?cat=sports#game-library-title">Thể thao</a>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div class="keo-co-deck">
-        <div class="keo-co-setup">
-          <div role="group" class="hud keo-co-hud" aria-label="Thông tin trận đấu">
-            <p class="stat-chip"><span>Hiệp</span><output id="round" aria-live="off">1/3</output></p>
-            <p class="stat-chip"><span>Hiệp thắng</span><output id="score" aria-live="off">0</output></p>
-            <p class="stat-chip"><span>Còn lại</span><output id="time" role="timer" aria-live="off">10 giây</output></p>
-            <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0 trận</output></p>
+      <div class="game-frame">
+        <div class="keo-co-deck">
+          <div class="game-heading">
+            <h1 id="game-title">Kéo co</h1>
           </div>
-          <div class="keo-co-mode">
-            <label for="keo-co-mode">Cách kéo</label>
-            <select class="site-select" id="keo-co-mode" aria-describedby="keo-co-mode-help">
-              <option value="classic">Cổ điển</option>
-              <option value="paced">Theo nhịp</option>
-            </select>
-            <p id="keo-co-mode-help">Kéo hoặc Space. Cổ điển bấm nhanh, Theo nhịp bấm một lần khi sẵn sàng.</p>
-          </div>
-        </div>
-        <div class="play-area keo-co-area" id="play-area" data-phase="ready">
-          <div class="keo-co-field">
-            <div class="keo-co-teams">
-              <span class="keo-co-player">Đội bạn</span>
-              <span class="keo-co-rival">Đội máy</span>
+          <div class="keo-co-setup">
+            <div role="group" class="hud keo-co-hud" aria-label="Thông tin trận đấu">
+              <p class="stat-chip"><span>Hiệp</span><output id="round" aria-live="off">1/3</output></p>
+              <p class="stat-chip"><span>Hiệp thắng</span><output id="score" aria-live="off">0</output></p>
+              <p class="stat-chip"><span>Còn lại</span><output id="time" role="timer" aria-live="off">10 giây</output></p>
+              <p class="stat-chip"><span>Kỷ lục</span><output id="best" aria-live="off">0 trận</output></p>
             </div>
-            <div class="keo-co-court" aria-hidden="true">
-              <div class="keo-co-rig" id="rope">
-                <div class="keo-co-rope"></div>
-                <div class="keo-co-team keo-co-player" data-pull-side="player">
-                  <i>
-                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/teal-lead-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
-                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/teal-lead-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
-                  </i>
-                  <i>
-                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/teal-mate-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
-                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/teal-mate-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
-                  </i>
+            <div class="keo-co-mode">
+              <label for="keo-co-mode">Cách kéo</label>
+              <select class="site-select" id="keo-co-mode" aria-describedby="keo-co-mode-help keo-co-modes">
+                <option value="classic">Cổ điển</option>
+                <option value="paced">Theo nhịp</option>
+              </select>
+              <p id="keo-co-mode-help">Space hoặc Kéo.</p>
+            </div>
+          </div>
+          <div class="play-area keo-co-area" id="play-area" data-phase="ready">
+            <div class="keo-co-field">
+              <div class="keo-co-teams">
+                <span class="keo-co-player">Đội bạn</span>
+                <span class="keo-co-rival">Đội máy</span>
+              </div>
+              <div class="keo-co-court" aria-hidden="true">
+                <div class="keo-co-rig" id="rope">
+                  <div class="keo-co-rope"></div>
+                  <div class="keo-co-team keo-co-player" data-pull-side="player">
+                    <i>
+                      <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/teal-lead-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                      <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/teal-lead-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    </i>
+                    <i>
+                      <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/teal-mate-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                      <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/teal-mate-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    </i>
+                  </div>
+                  <div class="keo-co-team keo-co-rival" data-pull-side="rival">
+                    <i>
+                      <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/clay-lead-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                      <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/clay-lead-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    </i>
+                    <i>
+                      <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/clay-mate-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
+                      <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/clay-mate-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
+                    </i>
+                  </div>
                 </div>
-                <div class="keo-co-team keo-co-rival" data-pull-side="rival">
-                  <i>
-                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/clay-lead-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
-                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/clay-lead-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
-                  </i>
-                  <i>
-                    <img class="keo-co-portrait" data-tug-pose="ready" src="/assets/images/games/keo-co/chibi-v1/clay-mate-ready.svg" alt="" width="40" height="100" decoding="async" hidden>
-                    <img class="keo-co-portrait" data-tug-pose="brace" src="/assets/images/games/keo-co/chibi-v1/clay-mate-brace.svg" alt="" width="40" height="100" decoding="async" hidden>
-                  </i>
+              </div>
+            </div>
+            <div class="keo-co-feedback">
+              <p id="rope-position" aria-live="off">Dây ở giữa sân</p>
+              <p id="pace-status" aria-live="polite" hidden></p>
+            </div>
+            <div class="game-overlay" data-game-overlay data-game-state="opening" data-start="pull" data-replay="pull">
+              <div class="overlay-panel">
+                <div role="status" aria-atomic="true">
+                  <p id="game-status">Sẵn sàng kéo co?</p>
+                  <p class="overlay-sub" id="game-summary"></p>
+                </div>
+                <button class="button" id="pull" type="button" aria-describedby="rope-position" data-game-cta>Bắt đầu</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/nem-bong-ro.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="keo-co-feedback">
-            <p id="rope-position" aria-live="off">Dây ở giữa sân</p>
-            <p id="pace-status" aria-live="polite" hidden></p>
-          </div>
-          <div class="game-overlay" data-game-overlay data-game-state="opening" data-start="pull" data-replay="pull">
-            <div class="overlay-panel">
-              <div role="status" aria-atomic="true">
-                <p id="game-status">Sẵn sàng kéo co?</p>
-                <p class="overlay-sub" id="game-summary"></p>
-              </div>
-              <button class="button" id="pull" type="button" aria-describedby="rope-position" data-game-cta>Bắt đầu</button>
-              <p class="game-end-record" hidden></p>
-              <div class="game-end-links" hidden>
-                <a data-game-next href="/games/nem-bong-ro.html">Trò chơi khác</a>
-                <a href="/games/">Về thư viện</a>
-              </div>
+          <div class="keo-co-side">
+            <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+              <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+              <button type="button" id="restart-match" data-toolbar-native>Chơi lại</button>
+              <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
             </div>
           </div>
         </div>
-        <div class="keo-co-side">
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-            <button type="button" id="restart-match" data-toolbar-native>Chơi lại</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
-          </div>
-          <p class="game-hint" id="game-hint">
-            <span class="game-control-line"><strong>Thắng 2 hiệp.</strong> Hết giờ, dây ở bên nào thì đội đó thắng hiệp.</span>
-            <span class="game-hint-detail">Theo nhịp không ghi kỷ lục cổ điển.</span>
-          </p>
-        </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Kéo dây về phía đội bạn. Thắng hai hiệp để thắng trận.</p>
+        <p class="game-hint" id="game-hint">
+          <span class="game-control-line"><strong>Thắng 2 hiệp.</strong> Hết giờ, dây ở bên nào thì đội đó thắng hiệp.</span>
+          <span class="game-hint-detail" id="keo-co-modes"><strong>Cổ điển:</strong> bấm nhanh. <strong>Theo nhịp:</strong> bấm một lần khi sẵn sàng; không tính kỷ lục cổ điển.</span>
+        </p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
