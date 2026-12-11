@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trong phòng, ba món không biết tờ giấy vừa bị chia. Nhưng ngoài bàn, một lời hứa chở hết đã mất đi, thay bằng những người có thể nhận hoặc từ chối phần việc. Dư cất dự trù đã sửa, để buổi chiều bắt đầu bằng bát trên giá, không bằng chiếc xe tưởng tượng đang đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh tách báo xe và nhân công thành từng lượt khi đối dự trù với Kính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

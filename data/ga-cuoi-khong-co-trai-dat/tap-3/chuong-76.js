@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuối chiều, phiếu lưu bến được đối sớm cho kỳ kế. Nhóm dành khoản đã thuận, ga nhận lịch việc tự nguyện cùng phí để giữ sinh hoạt qua ngày ba mươi lăm, trước khi hạn hôm nay hết; tiền thử kéo phải trình riêng. Kha mang bản ký lên bảng, thấy đôi dép đã về dưới ghế người phụ. Bậc toa còn chưa mở, nhưng không ai mất chỗ ăn vì đã nghĩ tới nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đẩy cốc sang chỗ sạch trên bàn khu chờ để Kha uống tại đó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

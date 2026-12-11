@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối, Tuân xác nhận kho đã thay dòng cập nhật. Không có ai gọi tới khen cách báo thiếu ấy. Nghi ăn phần cơm nguội rồi kiểm ca trạm, để khoảng trống trên bảng hiện nguyên qua đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người quan sát trao sổ theo dõi cho người quản bờ sau khi báo phần đã thấy và phần chưa thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

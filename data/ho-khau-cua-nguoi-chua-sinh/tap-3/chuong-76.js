@@ -30,3 +30,18 @@ export const CHUONG = {
     "Hai người ăn muộn hơn ý định một chút vì rau còn đất ở gốc. Miên nhặt chậm, không giấu ngón tay tê, Túc đợi cơm chín rồi tự chia phần. Ở chỗ khác trong thành phố, một hộp cơm đã được nhận đúng lịch. Cô nghĩ tới ô kiểm đã điền, để những ô còn trắng ở lại trong bảng, rồi đưa bát cho em xới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc lau tay rồi tháo nút túi rau cho Miên trước khi quay lại bồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về tới chợ họ gặp một người mang rá đặt yên trên ván ở chỗ cao, ôm quang rời khỏi vai rồi nhấc đi ngay. Khuê đứng tránh cho người ấy bước. Lúc cậu gỡ nốt cám khỏi tay, chỗ ván đã trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê rửa tay bằng gáo nước chị chủ đưa sau khi quét sạch cám ở ngạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
