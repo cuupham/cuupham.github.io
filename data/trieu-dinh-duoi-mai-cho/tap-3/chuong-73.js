@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài mái, cô đổi lời trên tờ chỉ chỗ cân, thêm quãng khách còn tìm được hũ mắm. Sau đó cô nhờ người đến cân cuối tự đợi một chút, về nhà ăn nốt phần cơm u đã úp cho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối buổi, Nhạn đỡ cánh cửa khi Từ Hạnh mang bát đi rửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

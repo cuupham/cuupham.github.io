@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị treo chìa lại, quay vào bàn vá, nhận phần mất buổi làm không ai hoàn trả. Miên cất bản ghi đã được cho dùng, không lấy thêm ảnh nhà. Lúc ra cổng, cô chờ Oanh rửa tay thay vì tự đưa tay lấy chùm khóa trên móc. Một lối vào có thể mở bằng dụng cụ người khác giữ; quyền cầm dụng cụ ấy vẫn cần người giữ nó đồng ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Oanh dời chiếc xe vừa vá khỏi lối vào rồi giữ cổng cho người mang thùng dụng cụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
