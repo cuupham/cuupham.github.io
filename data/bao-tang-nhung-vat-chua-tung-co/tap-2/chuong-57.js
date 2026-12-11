@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngày ấy không có một món nợ được xóa. Nhưng lời hứa việc sau đã bị trả về đúng dạng lời hứa, không còn đứng lẫn với khoản công cũ trong quyết định của xưởng. Hai người sửa xong chiếc quai, nhận phần công nhỏ mình thực sự đang làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn thử đặt nắp lên hũ mới và chỉ cho Dư chỗ vành cần chỉnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

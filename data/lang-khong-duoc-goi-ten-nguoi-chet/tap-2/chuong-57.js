@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tín đặt bát đã ráo lên kệ thấp chờ trả. Không có tờ nhận nào nhét bên trong. Nó quay sang đống áo, đưa mẹ chiếc đang làm dở; chị nhận, ngồi lại chỗ đủ sáng sau một bữa được ăn cùng người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch057.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào xới một phần cơm nhỏ, còn Thêu nhích ghế để Tín ngồi gần mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch057-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
