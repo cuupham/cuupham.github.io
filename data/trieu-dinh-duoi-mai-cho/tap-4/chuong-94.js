@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cậu trả hòn sỏi xuống vũng vào lần qua sau. Khi kể với người lái rằng phần đậu ăn có đường khác, cậu sẽ còn chuyện để hỏi về quãng xuôi. Hôm nay cậu mở lối cho chị đi, nghe tiếng dép nhẹ ngoài cửa, khác hẳn tiếng người đang khuân một túi đầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đặt hòn sỏi lên thành liếp khi kể cho người nhận đậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

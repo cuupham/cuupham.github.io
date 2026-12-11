@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tới giờ ăn, người ở quầy nhận điện thoại từ An Bờ hỏi có thể đọc giờ nào cho người cần đi xe. Họ đọc các giờ đang nhận và cách hỏi lịch, giữ chuyện chuyến đi trong lời hẹn với người có tờ giá. Trong sổ mới đã có một nơi cho câu trả lời tới, còn trên tờ của người đi vẫn thiếu giá về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đưa tập lịch xuống quầy, để riêng khỏi tờ người đi đang giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

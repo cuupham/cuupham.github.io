@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ông đưa tay vuốt bản mô tả nhưng dừng trước mực. Cái ghế cuối cùng được kéo vào bóng mát. Thêu thấy một lời sửa đã đi ra khỏi bàn kín, có người nghe và có thể nhắc lại; từ nay ông khó quay về câu nhận cả dễ dàng như trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đặt ghế xuống ở hiên rồi đứng đáp lời người khách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trên màn hình, tên người gửi là cha. Cô giữ cuộc trao đổi ở đó, không chuyển sang nơi lưu ý kiến chuyên môn. Hôm nay sự giúp đỡ của cô ít hơn điều cả hai từng mong, và họ vẫn có thể gọi nhau vào ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt điện thoại xuống sau khi bỏ dòng cuối của tin chưa gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

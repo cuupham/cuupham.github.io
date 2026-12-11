@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài sân, cổng không phát ra tiếng động khác thường nào. Tờ lịch vẫn treo thẳng, và tàu vẫn đứng yên dù giờ cuối đã có tên. Kha cùng Tín chuẩn bị ba câu hỏi cho buổi sáng: ai được đổi lịch, điều gì phải đủ trước khi chuyển, và khi không đủ thì ai báo dừng. Lần này anh mang nỗi sợ tới đúng bàn, không biến nó thành một lệnh chạy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch094.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tới sau lớp đọc thông báo, Kha đứng cạnh nghe cô hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch094-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
