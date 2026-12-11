@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khuê về nhà lúc mái đã có bóng chiều. Gói đay còn nguyên, mất một dịp đưa hàng cho người xem. Cậu mở ra cho thoáng rồi ghi hai dòng riêng trên mảnh giấy giá. Dưới dòng đay, chỗ ghi ngày giao vẫn trắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Khuê gỡ cọng đay mắc ở kẽ tấm nan còn sẫm nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

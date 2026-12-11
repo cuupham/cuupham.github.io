@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi An hết bài chiều tới gọi, anh đã ngủ được một khoảng. Cô kể người giám sát ký đúng phần thực hành vừa làm, chưa phải giấy điều phối. Họ đi ăn, để ngăn dụng cụ vẫn khóa. Hôm nay không món dự phòng nào biến mất để mua cảm giác tiến nhanh; đổi lại, ngày mai họ còn phải trả lời công khai số tiền chưa có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kéo ghế ngồi đợi để Lụa ăn hết bát trong giờ nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

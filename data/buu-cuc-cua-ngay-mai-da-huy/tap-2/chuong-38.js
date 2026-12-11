@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bọc áo nằm trên hai đầu gối đã thôi run. Vân tháo túi bưu tá xuống cạnh chân, giữ quai trong tay. Cô đã đưa một người cùng phần đồ chọn được qua cửa trường; chiếc máy, cửa chưa khóa và một chiếc dép bong vẫn thuộc về đoạn đường vừa bỏ lại, không nằm gọn trong câu báo tới nơi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ áo nâu nới dây bọc áo trên đùi khi đã ngồi ở hiên trường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
