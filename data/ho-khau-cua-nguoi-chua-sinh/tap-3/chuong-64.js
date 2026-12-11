@@ -31,3 +31,18 @@ export const CHUONG = {
     "Miên lau khô mảnh đánh dấu, đưa lại. Trên phần giấy trắng không có tên ai để hỏi hộ, chỉ có một vệt nước còn nhạt. Cô để điện thoại trên kệ, ngồi vá quai túi trong lúc Túc lật trang tiếp. Tối nay không thêm được người chứng nào. Đổi lại, cô đã biết câu trả lời sáng mai phải bắt đầu từ quyền của người đang đứng một mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên lau mẩu đánh dấu còn vệt nước nhạt rồi đưa lại cho Túc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 25
+};

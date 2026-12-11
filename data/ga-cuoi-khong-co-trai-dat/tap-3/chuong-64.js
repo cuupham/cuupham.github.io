@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tại kho, Kha đếm dụng cụ trả về trong ánh đèn thấp. Anh biết rõ sáng mai mình sẽ muốn đứng gần bánh nhất để nghe mọi tiếng lạ. Nhưng vị trí được giao nằm sau tấm che, nơi chỉ thấy dấu và nghe lệnh đáp. Muốn mang một xưởng đi cùng đoàn, việc đầu tiên anh phải làm là chấp nhận có những chuyển động không do tay mình giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đếm lại dụng cụ đã trả tại kho ga dưới ánh đèn thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

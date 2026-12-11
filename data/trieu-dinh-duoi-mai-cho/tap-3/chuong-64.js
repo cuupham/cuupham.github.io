@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khuê về ăn cơm ở nhà. Sau bữa, cậu lấy mảnh giấy trong túi, gấp đường chia hai phía cho thẳng. Bên ngoài còn in lằn chiếc rá cậu đã mang đi và đem về rỗng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau bữa, Khuê gấp mảnh giấy theo đường chia hai phía, bên ngoài còn in lằn chiếc rá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

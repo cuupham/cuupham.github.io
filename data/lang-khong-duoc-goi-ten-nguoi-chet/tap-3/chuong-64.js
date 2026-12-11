@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cái túi sẽ đi đường sông ngày mai với giới hạn người dùng đã nghe. Người vá ở lại căn nhà không có tiếng gọi, đã nhận đủ một phần công, và còn quyền không mang việc xuống bến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào tháo vài mũi ở mép bị xổ để đặt miếng vá rộng hơn lên đáy túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

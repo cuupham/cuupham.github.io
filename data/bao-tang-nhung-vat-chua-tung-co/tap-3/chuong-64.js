@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh cất bản đã nhận vào ngăn riêng. Buổi đối chưa được cấp, tiền chưa về, quyền chạm chưa có. Nhưng trong đề nghị đầu tiên để tìm đường lấy nhóm lại, người làm mẫu đã hiện đúng tên và phần lợi ích của mình, không đứng khuất sau một bảo tàng chưa hề thuê anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đưa khăn sạch cho Dư bên chậu rửa ở xưởng gốm, trước khi hai người sửa đơn mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
