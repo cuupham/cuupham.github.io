@@ -21,5 +21,5 @@ AA: OK | axe WCAG2A/2AA/2.1AA28pagevariants,0violations incl contrast body4.5/la
 filters: search each3newtitles→1card; status completed→empty; OK | additional8screenshots
 visual-evidence: external screenshots, with browser results in docs/story-batch-2026-12-01/browser-verification.json | initial28viewport+8fullpage+8additional screenshots | newcovers readable on Bento cards; no text clipping/extra layout gaps observed
 cover-generation: builtin image_gen__imagegen; promptset+sourcefiles=docs/story-batch-2026-12-01/COVERS.md; finalassets committed under assets/images/covers/
-reproduction: external QA deps NODE_MODULES={playwright,@axe-core/playwright,esbuild}; server127.0.0.1:8765 rawstatic; browsercmd=node tools/story-batch/browser-verify.mjs NODE_MODULES EVIDENCE_DIR; data/browser JSON alongside report
+reproduction: archived browser evidence is in data/browser alongside this report; the original test harness is available in Git history. To spot-check today, run npm run preview and open the affected chapters in a browser.
 unfinished-batch: none | chapters31-240futurecontinuation by design | deployment intentionally excluded by owner no-push/no-merge directive

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ nhìn những vật chưa được cầm. Chuyện tiền không được giải quyết, nhưng đã rời khỏi khoảng ngầm sau mặt kính. Buổi xem tiếp tục với một điều kiện thay đổi: Tấn không còn để sự có mặt của mình bị dùng thành bằng lòng làm nốt mà chưa hỏi công."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính bật đèn tủ, sáu món gốm hiện ra sau kính; Dư vẫn đứng ở ranh giới được chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
