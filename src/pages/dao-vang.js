@@ -166,11 +166,57 @@ function announceEvent(event) {
   }
 }
 
+// Original equipment silhouettes, keyed by the engine's stable offer IDs.
+const shopArt = {
+  dynamite: [
+    ['#b34a3a', 'M9 19h30v23H9z'], ['#ea7954', 'M7 17h11v27H7zM20 15h10v30H20zM32 18h10v25H32z'],
+    ['#6b382a', 'M8 25h34v7H8z'], ['#fff1b1', 'M26 15c0-6 7-3 7-8l3 1c0 6-7 6-7 8zM34 5l5-3-1 5z'],
+  ],
+  strength: [
+    ['#f3a961', 'M16 9h16v10l6 8v15l-5 4H15l-5-4V27l6-8z'],
+    ['#835331', 'M15 6h18v6H15z'], ['#ffe7ac', 'M12 27h24v12H12z'],
+    ['#b45039', 'M26 25l-8 10h6l-2 7 9-12h-6z'],
+  ],
+  clover: [
+    ['#4d9560', 'M22 26h4c0 9 3 13 8 16l-2 4c-7-5-10-10-10-20z'],
+    ['#77bc73', 'M24 22C8 21 8 6 17 7c4 0 7 4 7 8 0-7 8-12 13-7 7 8-5 13-12 14 10-2 16 5 11 12-6 6-11 0-12-9-1 9-9 13-14 7-5-6 3-12 14-10z'],
+    ['#c5e898', 'M14 14c4 0 8 3 10 7l1-2c-4-6-8-8-11-8z'],
+  ],
+  rockBook: [
+    ['#793f36', 'M8 10l27-5 7 4v32l-28 6-6-4z'],
+    ['#f5ce88', 'M14 39l25-5v7l-25 5z'], ['#cf7650', 'M8 10l27-5 4 4v26l-25 6-6-4z'],
+    ['#ffe4a9', 'M17 26l3-8 8-4 6 7-5 8-9 2z'], ['#a96e50', 'M20 18l8-4-3 9-8 3z'],
+  ],
+  polish: [
+    ['#5a9a9a', 'M11 19h26l4 6v16l-5 4H12l-5-4V25z'],
+    ['#f1ce87', 'M11 12h26v8H11z'], ['#d4f2de', 'M9 26h30v13H9z'],
+    ['#427882', 'M18 30l6-5 6 5-6 8z'], ['#fff1bd', 'M39 5l2 5 5 2-5 2-2 5-2-5-5-2 5-2z'],
+  ],
+};
+const svgNs = 'http://www.w3.org/2000/svg';
+
+function makeShopIcon(id) {
+  const svg = document.createElementNS(svgNs, 'svg');
+  svg.setAttribute('viewBox', '0 0 48 48');
+  svg.setAttribute('class', 'gold-shop-icon');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  for (const [fill, d] of shopArt[id] ?? []) {
+    const path = document.createElementNS(svgNs, 'path');
+    path.setAttribute('fill', fill);
+    path.setAttribute('d', d);
+    svg.append(path);
+  }
+  return svg;
+}
+
 function rebuildShop() {
   const rows = state.shop.map(offer => {
     const card = document.createElement('li');
     card.className = 'gold-shop-card';
+    card.tabIndex = -1;
     const copy = document.createElement('div');
+    copy.className = 'gold-shop-copy';
     const name = document.createElement('h3');
     name.textContent = offer.name;
     const desc = document.createElement('p');
@@ -182,7 +228,13 @@ function rebuildShop() {
     buy.className = 'button';
     buy.dataset.buyItem = offer.id;
     buy.setAttribute('aria-describedby', desc.id);
-    card.append(copy, buy);
+    const footer = document.createElement('div');
+    footer.className = 'gold-shop-card-actions';
+    const price = document.createElement('span');
+    price.className = 'gold-shop-price';
+    price.textContent = cash(offer.price);
+    footer.append(price, buy);
+    card.append(makeShopIcon(offer.id), copy, footer);
     return card;
   });
   shopList.replaceChildren(...rows);
@@ -192,21 +244,24 @@ function rebuildShop() {
 }
 
 function updateOffers() {
-  $('shop-cash').textContent = `Tiền của bạn: ${cash(state.cash)}`;
+  const wallet = $('shop-cash');
+  const amount = document.createElement('strong');
+  amount.textContent = cash(state.cash);
+  wallet.replaceChildren('Tiền của bạn: ', amount);
   const reserve = $('shop-reserve');
   reserve.hidden = state.minCashAfterShop <= 0;
   if (!reserve.hidden) {
-    reserve.textContent = `Giữ ít nhất ${cash(state.minCashAfterShop)} để còn đủ cơ hội qua ải sau.`;
+    reserve.textContent = `Giữ ${cash(state.minCashAfterShop)} cho ải sau.`;
   }
   for (const offer of state.shop) {
     const buy = shopList.querySelector(`[data-buy-item="${offer.id}"]`);
     if (!buy) continue;
     buy.disabled = !canBuyItem(state, offer.id);
-    const why = state.cash < offer.price ? 'Thiếu tiền' : 'Cần giữ tiền';
-    buy.textContent = offer.sold ? 'Đã mua' : cash(offer.price);
-    buy.title = !offer.sold && buy.disabled ? why : '';
-    buy.setAttribute('aria-label', offer.sold ? `Đã mua ${offer.name}` :
-      `Mua ${offer.name} với ${cash(offer.price)}${buy.disabled ? `, ${why.toLowerCase()}` : ''}`);
+    const reason = state.cash < offer.price ? 'Thiếu tiền' : 'Giữ vốn';
+    const label = offer.sold ? 'Đã mua' : buy.disabled ? reason : 'Mua';
+    buy.textContent = label;
+    buy.closest('li').dataset.offerState = offer.sold ? 'sold' : buy.disabled ? 'unavailable' : 'open';
+    buy.setAttribute('aria-label', `${label}: ${offer.name} · ${cash(offer.price)}`);
   }
 }
 
@@ -364,7 +419,8 @@ shopList.addEventListener('click', event => {
   if (!button || !buyItem(state, button.dataset.buyItem)) return;
   $('shop-status').textContent = `Đã mua ${SHOP_ITEMS[button.dataset.buyItem].name}.`;
   updateOffers();
-  next.focus({ preventScroll: true });
+  // Keep keyboard context at the purchased item instead of jumping to Sang ải.
+  if (event.detail === 0) button.closest('li').focus({ preventScroll: true });
   sync();
 });
 next.addEventListener('click', () => {
