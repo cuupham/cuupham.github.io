@@ -184,7 +184,6 @@
 }
 
 @media (min-width: 30rem) {
-  .chup-anh-hud,
   .dao-vang-hud,
   .doan-nghe-hud,
   .lac-xi-ngau-hud,
@@ -203,10 +202,6 @@
 
 @media (min-width: 32rem) {
   .dem-nhanh-hud,
-  .dem-tien-hud,
-  .doan-con-vat-hud,
-  .doan-mon-an-hud,
-  .doan-quoc-gia-hud,
   .hung-mua-hud,
   .keo-co-hud,
   .nhay-lo-co-hud {
@@ -216,7 +211,6 @@
 
 @media (min-width: 36rem) {
   .doan-hinh-game .hud,
-  .dua-thuyen-game .hud,
   .hung-sao-hud,
   .nem-bong-ro-hud,
   .phi-ngua-hud,
@@ -352,56 +346,13 @@
 .game-overlay .button:active { background: var(--overlay-btn-bg-active); }
 .game-overlay .button:focus-visible { outline: 2px solid var(--surface); outline-offset: 2px; }
 
-/* Khung câu hỏi và đáp án dùng chung. */
-:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area) {
-  min-height: 15rem;
-  border: 1px solid var(--line);
-  background: var(--arcade);
-}
-:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area) .game-overlay { grid-template-columns: minmax(0, 26rem); }
-:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area) .overlay-sub:not(:empty) { margin-top: var(--space-1); }
-:is(.doan-mon-an-area, .doan-quoc-gia-area) #start[hidden] { display: none; }
-:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] {
-  align-content: start;
-  background: var(--surface);
-}
-:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] .game-overlay {
-  position: static;
-  padding: var(--space-2) var(--space-2) 0;
-  background: transparent;
-}
-:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] .overlay-panel { padding: var(--space-1); }
-:is(.dem-tien-area, .doan-con-vat-area, .doan-mon-an-area, .doan-quoc-gia-area)[data-phase="playing"] #game-status { font-size: var(--font-sm); }
-:is(.dem-tien-quiz, .doan-con-vat-quiz, .doan-mon-an-quiz, .doan-quoc-gia-quiz) { padding: var(--space-2); }
-:is(.doan-con-vat-clues, .doan-mon-an-clues, .doan-quoc-gia-clues) {
-  margin: 0 0 var(--space-2);
-  padding-inline-start: 1.5rem;
-  line-height: 1.55;
-}
-:is(.doan-con-vat-clues, .doan-mon-an-clues, .doan-quoc-gia-clues) li + li { margin-top: var(--space-xs); }
-:is(.doan-con-vat-clues, .doan-mon-an-clues, .doan-quoc-gia-clues) li::marker { color: var(--accent); }
-.dem-tien-answers,
-.doan-con-vat-answers,
-.doan-mon-an-answers,
-.doan-quoc-gia-answers,
 .do-vui-answers,
 .doan-mau-choices {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-1);
 }
-:is(.dem-tien-answers, .doan-con-vat-answers, .doan-mon-an-answers, .doan-quoc-gia-answers) .button {
-  justify-content: flex-start;
-  gap: var(--space-xs);
-  min-height: 3rem;
-  padding: var(--space-1);
-  text-align: start;
-  touch-action: manipulation;
-}
-:is(.dem-tien-answers, .doan-con-vat-answers, .doan-mon-an-answers, .doan-quoc-gia-answers) .button[aria-disabled="true"] { cursor: default; }
-.noi-chu-entry input:focus-visible,
-:is(.dem-tien-answers, .doan-con-vat-answers, .doan-mon-an-answers, .doan-quoc-gia-answers) .button[data-correct] { outline: 2px solid var(--accent); outline-offset: 2px; }
-:is(.doan-con-vat-key, .doan-mon-an-key, .doan-quoc-gia-key) { opacity: .8; font-size: var(--font-sm); }
+.noi-chu-entry input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .game-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-2); align-items: stretch; }
 .game-hint { color: var(--muted); font-size: var(--font-sm); }
@@ -409,7 +360,6 @@
 /* Trạng thái */
 .ban-bong-bay-game .ban-bong-bay-status,
 .bat-buom-game .bat-buom-status,
-.dua-thuyen-game .dua-thuyen-status,
 .nho-hinh-game .nho-hinh-status,
 .noi-ong-game .noi-ong-status {
   min-height: 1.6em;
@@ -429,14 +379,12 @@
   font-size: var(--font-sm);
 }
 
-.chup-anh-area[data-phase="playing"] .game-overlay,
 .dao-vang-area[data-phase="playing"] .game-overlay {
   align-content: start;
   background: transparent;
   pointer-events: none;
 }
 
-.chup-anh-area[data-phase="playing"] .overlay-panel,
 .dao-vang-area[data-phase="playing"] .overlay-panel {
   width: auto;
   padding: var(--space-xs) var(--space-2);
@@ -502,7 +450,6 @@
   gap: var(--space-1);
 }
 
-.chup-anh-shutter,
 .dao-vang-dig {
   width: 100%;
   min-height: 3.5rem;
@@ -510,7 +457,6 @@
   touch-action: manipulation;
 }
 
-.ban-cung-game [data-phase="playing"] canvas,
 .chat-trai-cay-board[data-phase="playing"] canvas {
   cursor: crosshair;
   touch-action: none;
@@ -565,7 +511,6 @@
   outline-offset: 2px;
 }
 
-.ban-cung-game canvas:focus-visible,
 .noi-sao-game canvas:focus-visible {
   outline: 3px solid #ffdf9a;
   outline-offset: -5px;

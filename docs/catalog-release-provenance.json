@@ -83,30 +83,6 @@
       "data/ga-cuoi-khong-co-trai-dat/info.js"
     ]
   },
-  "dem-tien": {
-    "commit": "f58429a2ff349390975db95db113b6df9c810639",
-    "releasedAt": "2026-12-03T08:01:41+00:00",
-    "paths": [
-      "dem-tien.html",
-      "games/dem-tien.html"
-    ]
-  },
-  "doan-mon-an": {
-    "commit": "d71bfced7b7d96380b20cfd7164a394e0329c565",
-    "releasedAt": "2026-12-03T07:50:35+00:00",
-    "paths": [
-      "doan-mon-an.html",
-      "games/doan-mon-an.html"
-    ]
-  },
-  "doan-quoc-gia": {
-    "commit": "d8e4a92ff416edceb05566fabd0b3e05df8c3182",
-    "releasedAt": "2026-12-03T07:35:27+00:00",
-    "paths": [
-      "doan-quoc-gia.html",
-      "games/doan-quoc-gia.html"
-    ]
-  },
   "hung-mua": {
     "commit": "4f9431e30039ff09204992523699d9bfc8c4adf8",
     "releasedAt": "2026-12-03T07:20:05+00:00",
@@ -123,28 +99,12 @@
       "games/keo-co.html"
     ]
   },
-  "doan-con-vat": {
-    "commit": "49e24baf7a9c88ca403229ae24bffd0ae29763de",
-    "releasedAt": "2026-12-03T06:46:58+00:00",
-    "paths": [
-      "doan-con-vat.html",
-      "games/doan-con-vat.html"
-    ]
-  },
   "dao-vang": {
     "commit": "8a8e594d080b53252ff1d537381a5e4aec12fc98",
     "releasedAt": "2026-12-03T06:31:57+00:00",
     "paths": [
       "dao-vang.html",
       "games/dao-vang.html"
-    ]
-  },
-  "chup-anh": {
-    "commit": "3783a813205230c320d108a3b964528c24b6c37c",
-    "releasedAt": "2026-12-03T06:17:53+00:00",
-    "paths": [
-      "chup-anh.html",
-      "games/chup-anh.html"
     ]
   },
   "tron-tim": {
@@ -275,14 +235,6 @@
       "games/nhay-lo-co.html"
     ]
   },
-  "ban-cung": {
-    "commit": "de00a71a2edbd1e52d1339fe40dcb2aab7d1fec8",
-    "releasedAt": "2026-12-03T02:26:35+00:00",
-    "paths": [
-      "ban-cung.html",
-      "games/ban-cung.html"
-    ]
-  },
   "noi-sao": {
     "commit": "7e86b7d92fadf8554a59e38d88991f1df7e39b4c",
     "releasedAt": "2026-12-03T02:11:05+00:00",
@@ -345,14 +297,6 @@
     "paths": [
       "nho-hinh.html",
       "games/nho-hinh.html"
-    ]
-  },
-  "dua-thuyen": {
-    "commit": "897502c7b9971fa1f2c7eaecf833c92a711634cb",
-    "releasedAt": "2026-12-03T00:29:10+00:00",
-    "paths": [
-      "dua-thuyen.html",
-      "games/dua-thuyen.html"
     ]
   },
   "xep-domino": {

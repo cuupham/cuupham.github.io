@@ -4,7 +4,7 @@ import { GAMES } from '../data/games.js';
 
 const designDir = new URL('./game-cover-designs/', import.meta.url);
 const assetDir = new URL('../assets/images/games/covers/', import.meta.url);
-const curated = new Set(['dem-tien', 'doan-mon-an', 'doan-quoc-gia', 'hung-mua', 'keo-co', 'doan-con-vat', 'chup-anh']);
+const curated = new Set(['hung-mua', 'keo-co']);
 const designs = new Map();
 const preview = process.argv.includes('--preview');
 const check = process.argv.includes('--check');

@@ -78,27 +78,6 @@ export default {
       ${glint(324,76,12,'#c5f8d0')}${glint(144,139,8,'#d9c7f7')}${glint(490,127,8,'#e7c3ff')}${circles([[145,230,4],[503,218,5],[333,263,4]],'#ad9eec')}
     `,
   },
-  'dua-thuyen': {
-    palette: ['#6bd1cd','#19546c','#278d9a','#123a60','#ffcf78'],
-    art: `
-      <defs>${lit('canoe','#ffca67','#c26350')}${lit('river','#6dc7cc','#1f86ad')}</defs>
-      <path d="M79 226q145-40 218-103 45-39 109-48 44-7 147 15l-7 62q-65 18-121 47-60 32-107 108H109z" fill="url(#river)" opacity=".95"/>
-      <path d="M68 187q78 9 141-16 71-28 135-77l-63 19-51-25-84 24-32 19zm466-85-12 43q-58 11-130 51 33-48 73-60z" fill="#27626a"/>
-      <path d="M112 218q105-15 169-59m-126 100q69-21 149-71m59 66q33-39 112-61m-76 5q53-32 110-38m-71-29 68-19" fill="none" stroke="#b0f2dc" stroke-width="4" stroke-linecap="round" opacity=".64"/>
-      <path d="M119 279l33-46 48-1 29 31-30 25zM441 234l32-25 41 8 24 38-59 11z" fill="#34546b" stroke="#72949b" stroke-width="4"/>
-      <path d="M130 270l31-28 32-1 15 14m245-18 27-19 30 6 17 21" fill="none" stroke="#9eb6a4" stroke-width="4" opacity=".57"/>
-      <path d="M211 285q76-23 114-100m-102 97q53-12 80-47m85-26q41-15 58-36" fill="none" stroke="#f1ffe7" stroke-width="6" stroke-linecap="round" opacity=".83"/>
-      <g transform="translate(326 182) rotate(34)" filter="url(#shadow)">
-        <path d="M0-118Q44-69 44 6 42 66 2 102-38 68-41 8-45-67 0-118Z" fill="#713e4b"/>
-        <path d="M0-123Q43-73 41 2 39 57 1 91-37 56-39 3-41-67 0-123Z" fill="url(#canoe)" stroke="#fff0b7" stroke-width="4"/>
-        <path d="M0-96C37-56 30 34 2 66-26 36-35-56 0-96Z" fill="#543c52"/>
-        <path d="M-14-65 15-65m-24 103h20" stroke="#bf7853" stroke-width="5" stroke-linecap="round"/>
-        <ellipse cy="10" rx="20" ry="25" fill="#298a87"/><ellipse cy="-16" rx="17" ry="15" fill="#fff0a4"/>
-        <path d="M-72 13 72-18" stroke="#edc7a0" stroke-width="7" stroke-linecap="round"/><path d="M-70 6Q-105 7-96 21-80 26-66 20zm140-33q35-8 35 7-16 13-31 9z" fill="#c0e5df"/>
-      </g>
-      ${glint(192,171,7,'#ffee98')}${glint(473,172,9,'#e5ffe0')}
-    `,
-  },
   'xep-domino': {
     palette: ['#539b8a','#153c4c','#30645c','#143248','#b6ffd4'],
     art: `
