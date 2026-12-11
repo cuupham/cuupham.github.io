@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở An Bờ, Thu kéo cửa xuống hết. Tờ giờ vẫn ở vị trí người vừa đến đã cúi đọc. Chị nhấc nó lên một chút cho hôm khác ai đi tới cũng có thể nhìn thấy số gọi trước khi đến tận cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu giữ cửa để khách dắt xe ra sau khi hỏi giờ khám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

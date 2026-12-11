@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bàn được dọn trước bữa tối. Thêu cất tờ về chìa vào hòm, dành sáng mai tính chỗ ở trước khi qua dì báo lại. Cô nhấc bát nhẹ trong khả năng chân đã đỡ mỏi, đặt tới chỗ Tín với được. Chiếc áo ở trên người nó, đường vá còn đó, không đòi ai gọi nó thành một cách chữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch084.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín giữ mép chiếc áo đang vá cùng Đào và Thêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch084-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
