@@ -46,8 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
-  <link rel="stylesheet" href="/assets/styles/do-vui.css?v=5eb57826234d">
-  <script type="module" src="/src/pages/do-vui.js?v=f9fae49eb53c"></script>
+  <link rel="stylesheet" href="/assets/styles/do-vui.css?v=4e846206d6a3">
+  <script type="module" src="/src/pages/do-vui.js?v=5b2251612ca8"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -121,7 +121,9 @@
               <div class="quiz-aids" role="group" aria-label="Quyền trợ giúp">
                 <button type="button" data-aid="fifty" aria-label="50:50: bỏ hai đáp án sai">50:50</button>
                 <button type="button" data-aid="poll" aria-label="Thăm dò mô phỏng">Thăm dò</button>
+                <button type="button" data-show-aid="poll" aria-label="Xem lại thăm dò mô phỏng" aria-controls="quiz-aid-dialog" aria-haspopup="dialog" hidden>Kết quả</button>
                 <button type="button" data-aid="hint">Gợi ý</button>
+                <button type="button" data-show-aid="hint" aria-label="Đọc lại gợi ý" aria-controls="quiz-aid-dialog" aria-haspopup="dialog" hidden>Đọc lại</button>
               </div>
               <p id="aid-status" class="sr-only" role="status"></p>
               <div id="poll-result" class="quiz-aid-result" hidden>
@@ -166,6 +168,13 @@
           <span class="game-control-line"><strong>Chơi lại:</strong> Ưu tiên câu chưa gặp kể từ khi mở trang.</span>
         </p>
       </div>
+      <dialog class="quiz-aid-dialog" id="quiz-aid-dialog" aria-labelledby="quiz-aid-title">
+        <header class="quiz-aid-dialog-heading">
+          <h2 id="quiz-aid-title">Kết quả trợ giúp</h2>
+          <form method="dialog"><button class="button" type="submit" autofocus>Đóng</button></form>
+        </header>
+        <div class="quiz-aid-dialog-content"></div>
+      </dialog>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
