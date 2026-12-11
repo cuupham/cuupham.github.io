@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu ngồi sửa đầu bút. Cô đã từng mong người giao sổ mang theo tất cả lời đáp; giờ người ấy có một buổi dọn đồ, một lần nhận cần kiểm, và quyền không biết việc nằm trước mình nhiều năm. Cô chuốt vừa đủ rồi dừng, giữ phần giấy cho những câu thật sự được nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt khăn xuống khi ông Sản ghé báo tin, còn Thêu ngồi nghe bên đống củi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

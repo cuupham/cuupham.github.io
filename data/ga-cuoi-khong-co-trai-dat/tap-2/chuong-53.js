@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đưa Kha xem một trang đã làm xong, không phải trang ghi thông gió. Anh đọc bài phân ca, hỏi vì sao cô chừa một khoảng nghỉ giữa hai lượt. Cô chỉ giờ bàn giao, giải thích mình cần người tới trước khi người cũ rời chỗ. Kha nghe hết, rồi kể ngắn việc ngày mai sẽ kiểm, đủ để cô biết chỗ ngủ được trông coi. Chiếc ca trở về cạnh gối. Lần này, nó không phải giữ giấy thay cho luồng gió họ chưa sửa được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An viết bên chiếc ca rỗng, trong khi Kha nhìn mẩu chỉ cạnh khe gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

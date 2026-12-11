@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô đi khỏi Bến Cạn với một địa chỉ trong kho, không phải địa chỉ của người để trách. Lần này đường về ngắn hơn đường vừa mở trên giấy, và cô chịu để câu trả lời tới sau mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch053.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giám sát chỉnh miếng đỡ dưới gáy phụ lục để Miên đối lại ký hiệu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch053-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
