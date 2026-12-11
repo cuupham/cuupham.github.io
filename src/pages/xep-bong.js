@@ -1,3 +1,4 @@
+import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -14,6 +15,7 @@ const COLORS = [
 ];
 
 const game = document.querySelector('.xep-bong-game');
+restoreLibraryReturn(game.querySelector('.xep-bong-return'));
 const playArea = document.querySelector('#play-area');
 const siteHeader = document.querySelector('.site-header');
 const tubeBoard = document.querySelector('#board');
