@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tần đứng gần cột nhìn ra mưa. Không ai có thêm ghế, nhưng lượt vừa rồi đã kết thúc khi người nhường nói đủ. Vân ngồi cạnh cha bằng một chỗ được trả rõ, không bằng việc giành nó từ một người im lặng hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà thợ may ngồi vững rồi nhận lại bọc áo từ Vân, cạnh chỗ cha Vân đang đứng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
