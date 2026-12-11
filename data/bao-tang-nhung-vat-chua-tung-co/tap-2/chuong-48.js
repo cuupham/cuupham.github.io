@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chìa trở về tay chủ. Dư ra sân, chào người làm công mà không kể lời trưa hôm trước trước mặt Kính. Một khả năng đã được kiểm: chiếc chủ đang giữ mở được ngăn. Đường đi của sáu món vẫn chưa bước ra cùng nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đặt chìa lên bàn, còn người làm công dừng ở cửa với tấm kê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

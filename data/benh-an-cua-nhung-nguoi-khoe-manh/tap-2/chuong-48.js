@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hôm ấy anh mang bản thử về để in lời hẹn đúng giờ người trực đã xác nhận. Phần từ hai bàn tay giữ cái đèn còn nằm ở huyện. Phần ngoài quầy sẽ có đủ chỗ cho một người chỉ đi tới rồi quay về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán nước dựng tờ mời cạnh bình nước để người qua đường có thể tự lấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

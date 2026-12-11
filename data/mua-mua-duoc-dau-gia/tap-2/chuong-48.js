@@ -24,3 +24,18 @@ export const CHUONG = {
     "Nghi ngồi xuống khi cuộc bàn giao kết thúc. Kết quả nhỏ không bị mưa xóa sạch; nó vừa tìm thấy giới hạn của mình, ở một hõm cỏ cô chưa có quyền vẽ kín."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt ảnh dòng nước ban đêm cạnh ảnh thử ban ngày và sửa lại ghi chú.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

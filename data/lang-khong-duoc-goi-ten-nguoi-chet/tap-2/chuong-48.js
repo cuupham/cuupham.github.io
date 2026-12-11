@@ -28,3 +28,18 @@ export const CHUONG = {
     "Về nhà, cô nói bữa mai còn phải hỏi chị có đi hay gửi lời. Đào cất nắp hũ, lấy giấy hỏi mục đích buổi xem. Nồi cơm đã có phần Thêu; còn giấy nhà chị thì phải biết đi tới đâu trước khi rời chỗ cất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu đưa Thêu sợi chỉ vừa gỡ khỏi tay áo cô ở bên cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
