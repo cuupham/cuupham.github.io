@@ -393,7 +393,7 @@ grid.addEventListener('keydown', event => {
     return;
   }
   const direction = ARROWS[event.key];
-  if (!direction) return;
+  if (!direction || event.defaultPrevented || event.ctrlKey || event.altKey || event.metaKey) return;
   event.preventDefault();
   const [dr, dc] = direction;
   const row = Math.floor(focusedCell / SIZE) + dr;
