@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người giữ bản phản đối hỏi đã đủ để chuyển người chưa. Anh chỉ hai dòng còn chờ: khí và phép vận chuyển. Rồi anh chỉ phần vừa làm xong, nơi dụng cụ cùng đầu nhận được ghi rõ. Lần này người ấy không phải hỏi thay cho một chiếc bình sẽ bị bỏ quên. Anh gấp phiếu, mang nó về chỗ nằm; một việc nhỏ đã có đường đi và đường về, đủ rõ để ngày mai không đổ trách nhiệm lên người cầm sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đặt hai phiếu khác màu cách xa nhau trong lượt đối dụng cụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

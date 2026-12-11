@@ -28,3 +28,18 @@ export const CHUONG = {
     "Về nhà ông cất tờ hẹn cạnh bìa thun đỏ. Bìa nằm yên trong ngăn. Ông lấy một mẩu giấy khác chép giờ giao việc, gài vào mép túi sẽ mặc ngày đi, để tới lúc xe vào chỉ cần rút đúng giờ ra đối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý và người thay ca ghi lại giờ đếm hàng trên cuốn sổ mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

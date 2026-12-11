@@ -28,3 +28,18 @@ export const CHUONG = {
     "Câu hỏi giữ chìa đã dẫn tới một người từng đứng gần tủ, nhưng hai buổi không nhập làm một. Dư đặt trang mới cạnh ảnh sáng nay, chừa khoảng cho cuộc tự nói chưa diễn ra. Khoảng trống ấy có người giữ quyền mở, không phải tác giả của tờ sơ đồ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư trả bản cũ cùng trang vừa đọc để người làm công tự giữ lời kể của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

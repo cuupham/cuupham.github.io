@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều, Tuân dán bản khối lượng thực giao lên cửa kho, che bản dự tính bằng đúng tờ sửa. Bên cạnh là thông báo giữ xe. Nghi mang biên nhận về trạm; lần này chiếc lối hẹp trên bản đồ có một chuyến hàng đi hết, cùng phần hàng còn lại được ghi rõ nơi đang nằm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch055.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân dán bản khối lượng đã giao lên cửa kho, còn Hà Nghi giữ biên nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch055-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
