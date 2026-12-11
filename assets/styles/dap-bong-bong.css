@@ -63,6 +63,8 @@
   background: transparent;
   cursor: pointer;
   touch-action: manipulation;
+  /* Native focus need not reveal the clipped half below an eligible center. */
+  scroll-margin-block-end: calc(var(--bubble-diameter) / -2);
   translate: -50% var(--bubble-y, 0px);
 }
 
