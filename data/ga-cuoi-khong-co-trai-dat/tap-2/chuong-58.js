@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh xin người phụ trách kiểm hộp sạch và bỏ nhãn vật tư trước khi đưa, để nó không quay lại kho như đồ còn niêm. Cô ôm tấm bìa đi. Kha nhìn ô trống trên giá: công việc chưa đủ để chở người, nhưng bộ dự phòng đã rời đó thật rồi. Chiều nay, họ phải trả lời bằng phép đo, không bằng một chiếc hộp được cất cho đỡ lo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt bát xuống để đọc dòng ghi bộ lọc đã xuất kho nhưng chưa đạt kiểm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

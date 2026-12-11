@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy, mặt bàn nhà Đào có áo đã ghim và những chiếc bát. Xấp giấy trắng nằm gọn trong hòm. Thêu đợi chị ăn xong mới lấy tờ lịch, đánh dấu buổi sáng đi bến; lần này việc cần giữ chỗ trước hết là đường đi và chỗ ngồi của người sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch058.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt chiếc áo lên bàn để xem đường vải, còn Thêu thu xấp giấy trắng lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch058-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
