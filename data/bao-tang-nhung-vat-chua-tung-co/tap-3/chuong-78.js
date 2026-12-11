@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư thu trang nháp có ô cũ, giữ cùng bản sửa. Anh đã đưa được tên mình ra khỏi chỗ xác nhận độc lập, nhưng mất quyền giả vờ chỉ là người ngoài cuộc. Khi bước trở lại cạnh giá, anh thấy khoảng trống ấy nặng vừa đủ để buổi đối tiếp theo phải làm bằng mắt và tay thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đẩy bút về phía Dư để anh tự ghi ngày vào bản vừa đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

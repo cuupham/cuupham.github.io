@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiếc ghế người giữ khoản thử ngồi buổi sáng còn bị khuất sau mấy thùng. Hôm tới người ấy sẽ đứng ở cửa bán vé; trên mẩu vẽ ở quầy, nét bút chỉ chỗ đó đậm vì họ đã khoanh lại khi gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ khoản ngồi thử ở ghế khu bến và thấy dãy thùng đã che chỗ hẹn cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

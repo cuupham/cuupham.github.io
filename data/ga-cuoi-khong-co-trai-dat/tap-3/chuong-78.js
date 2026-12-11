@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh đứng dậy trả bàn, thấy người quan sát giữa đang cùng đồng nghiệp đối lại ca trực. Không ai trong họ là phần nối dài của tay anh, có thể đặt xuống rồi nhấc lên tùy hứng. Trên sơ đồ mới, mỗi mũi tên dừng ở một cái tên chức trách riêng. Kha gấp bản của mình theo nếp, để những chỗ dừng ấy còn nhìn thấy khi mở ra sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch078.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng dậy nhường bàn khi hai người cùng ca tiếp tục đối lịch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch078-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
