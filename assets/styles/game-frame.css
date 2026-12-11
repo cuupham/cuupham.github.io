@@ -1,0 +1,59 @@
+/* A play frame includes its HUD, gameplay surface and tools. A play surface
+   remains a separate interaction region; its edges are never covered by controls. */
+.game[data-game-frame] {
+  --game-inline-limit: var(--game-frame-max, 74rem);
+}
+.game[data-game-frame] > .game-frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--game-frame-gap, .375rem);
+  inline-size: var(--game-frame-width, 100%);
+  max-inline-size: 100%;
+  margin-inline: auto;
+  padding: var(--game-frame-padding, .375rem);
+  background: var(--game-frame-background, var(--surface));
+  border: 1px solid var(--game-frame-border, var(--line));
+  border-radius: var(--game-frame-radius, var(--control-radius));
+}
+.game-frame > * { min-inline-size: 0; }
+.game-frame :is(.game-heading, .game-toolbar, .game-meta) { margin: 0; }
+.game-frame .game-objective { margin: 0; }
+.game-frame .game-toolbar > :is(button, a) { min-block-size: var(--touch); }
+.game-frame + .game-frame-intro {
+  width: min(100%, var(--game-frame-intro-max, 62rem));
+  margin: clamp(1.75rem, 4vh, 3rem) auto 0;
+}
+.game-frame-intro .game-guide { margin: 0; }
+
+/* Related games are navigation, not a side rail of player controls. */
+[data-game-frame-page] .game-related .game-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(6.5rem, 100%), 8rem));
+  justify-content: center;
+}
+[data-game-frame-page] .game-related .game-card {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 2.4em;
+  gap: .25rem;
+  padding: .35rem;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 1;
+}
+[data-game-frame-page] .game-related .game-thumb {
+  align-self: center;
+  inline-size: 100%;
+}
+[data-game-frame-page] .game-related .game-card-body {
+  display: grid;
+  place-items: center;
+  min-inline-size: 0;
+  padding: 0;
+}
+[data-game-frame-page] .game-related .game-card-title {
+  font-size: var(--font-sm);
+  line-height: 1.18;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+[data-game-frame-page] .game-related :is(.game-card-desc, .game-card-meta) { display: none; }

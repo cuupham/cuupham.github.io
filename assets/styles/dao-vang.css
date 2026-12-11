@@ -1,7 +1,8 @@
 .dao-vang-game {
-  --game-stage-wide: 104rem;
-  --game-stage-compact: 104rem;
-  --gold-deck-chrome: 15.125rem;
+  --game-frame-max: 104rem;
+  --game-frame-width: var(--gold-mine-width);
+  --game-frame-padding: .25rem;
+  --gold-deck-chrome: 16.25rem;
   --gold-mine-width: min(74rem, 100%, max(14rem, calc((100svh - var(--gold-deck-chrome)) * 800 / 520)));
   --gold-panel: #182321;
   --gold-panel-ink: #fff5df;
@@ -15,21 +16,13 @@
   padding-block-start: .5rem;
 }
 
-.dao-vang-game .game-stage {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: .375rem;
-  inline-size: var(--gold-mine-width);
-  max-inline-size: 100%;
-  margin-inline: auto;
-}
 .gold-deck-header {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
   align-items: center;
-  justify-content: space-between;
   gap: .375rem;
 }
+.gold-deck-header > .gold-mine-hud { grid-column: 1 / -1; }
 .gold-deck-header .game-heading h1 { font-size: clamp(1.125rem, 2vw, 1.875rem); }
 .gold-deck-header .game-toolbar { flex: 0 0 auto; flex-wrap: nowrap; }
 .gold-deck-header .game-toolbar button {
@@ -462,7 +455,7 @@
   .gold-mine-overlay .overlay-sub,
   .gold-mine-overlay .game-end-record { font-size: .75rem; line-height: 1.25; }
   .gold-mine-overlay[data-game-state="opening"] .overlay-sub { display: none; }
-  .gold-mine-overlay .game-end-links > a { min-height: 2.25rem; font-size: .75rem; }
+  .gold-mine-overlay .game-end-links > a { min-height: var(--touch); font-size: .75rem; }
   .gold-opening-guide { padding: .25rem; }
   .gold-opening-guide p.gold-opening-guide-title,
   .gold-opening-guide p.gold-opening-pause { margin-block: .125rem; font-size: .6875rem; }
@@ -505,115 +498,52 @@
 
 .gold-actions [data-reeling] { opacity: .7; cursor: default; }
 
-/* On short, wide screens, put the live controls beside the fixed-ratio mine.
-   Smaller or text-zoomed viewports keep the original stacked navigation. */
-@media (orientation: landscape) and (min-width: 35rem) and (min-height: 20rem) and (max-height: 27rem) {
-  .dao-vang-game .game-stage:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) {
-    --gold-rail-width: clamp(6.5rem, 16vw, 8rem);
-    --gold-rail-gap: .5rem;
-    --gold-rail-control-gap: .375rem;
-    --gold-rail-hud-top: calc(2 * var(--touch) + 2.5rem);
-    --gold-field-width: calc((100svh - 5.75rem) * 800 / 520);
-    display: grid;
-    grid-template: auto / var(--gold-rail-width) minmax(0, 1fr) var(--gold-rail-width);
-    gap: 0 var(--gold-rail-gap);
-    align-items: start;
-    min-block-size: calc(var(--gold-rail-hud-top) + 8rem);
-    inline-size: min(100%, calc(var(--gold-field-width) + 2 * (var(--gold-rail-width) + var(--gold-rail-gap))));
+/* Keep HUD and actions inside the frame on short landscape too. */
+@media (orientation: landscape) and (min-width: 34rem) and (max-height: 31rem) {
+  .dao-vang-game[data-game-frame] {
+    --game-frame-width: min(100%, 34rem);
+    --game-frame-gap: .25rem;
+    --game-frame-background: color-mix(in srgb, var(--surface) 92%, #70533c);
+    --gold-deck-chrome: 10.75rem;
   }
-
-  .dao-vang-game:fullscreen:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) {
-    padding-inline: .5rem;
+  .dao-vang-game[data-game-frame]:fullscreen { --gold-deck-chrome: 8rem; }
+  .gold-deck-header { grid-template-columns: max-content minmax(0, 1fr) max-content; }
+  .gold-deck-header .game-toolbar { grid-area: 1 / 3; }
+  .gold-deck-header > .gold-mine-hud { grid-area: 1 / 2; border-radius: .5rem; }
+  .gold-frame-body { display: grid; justify-items: center; }
+  .gold-frame-body > :is(.gold-mine-area, .gold-actions, .gold-game-event) {
+    inline-size: var(--gold-mine-width);
+    max-inline-size: 100%;
   }
-
-  .dao-vang-game .game-stage:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) .gold-deck-header {
-    grid-area: 1 / 1;
-    flex-direction: column;
-    align-items: stretch;
-    gap: .25rem;
-    text-align: center;
-  }
-
-  .dao-vang-game .game-stage:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) .game-heading {
-    justify-content: center;
-  }
-
-  .dao-vang-game .game-stage:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) .gold-deck-header .game-toolbar {
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: var(--gold-rail-control-gap);
-  }
-
-  .dao-vang-game .game-stage:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) > [data-stage-slot="play"] {
-    position: relative;
-    grid-area: 1 / 2;
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) {
-    /* The one live HUD moves outside the field; its source/focus order stays put. */
-    overflow: visible;
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) :is(#gold-canvas, .gold-mine-overlay) {
-    border-radius: inherit;
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) .gold-mine-hud {
-    position: absolute;
-    inset-block-start: var(--gold-rail-hud-top);
-    inset-inline-end: calc(100% + var(--gold-rail-gap) + 1px);
-    inline-size: var(--gold-rail-width);
-    grid-template-columns: minmax(0, 1fr);
-    padding: .25rem;
-    gap: 0;
-    border: 1px solid rgb(255 212 119 / .34);
-    border-radius: var(--control-radius);
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) .stat-chip {
-    grid-template-columns: max-content minmax(0, 1fr);
-    align-items: baseline;
-    justify-items: stretch;
-    gap: .25rem;
-    padding: .25rem .125rem;
-    text-align: start;
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) .stat-chip + .stat-chip {
-    border-inline-start: 0;
-    border-block-start: 1px solid rgb(255 212 119 / .22);
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) .gold-mine-hud output {
-    white-space: normal;
-    text-align: end;
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) ~ :is(.gold-actions, .gold-game-event) {
-    position: absolute;
-    inset-inline-start: calc(100% + var(--gold-rail-gap));
-    inline-size: var(--gold-rail-width);
-    margin: 0;
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) ~ .gold-actions {
-    inset-block-start: 0;
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--gold-rail-control-gap);
-  }
-
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) ~ .gold-game-event {
-    inset-block-start: calc(3 * (var(--touch) + var(--gold-rail-control-gap)));
-    min-block-size: 2lh;
-    line-height: 1.35;
-    overflow-wrap: anywhere;
-  }
+  .gold-game-event { margin-block-start: .125rem; min-block-size: 1lh; }
 }
 
-/* A localized money value can add a line; keep that space on the shortest rails. */
-@media (orientation: landscape) and (min-width: 35rem) and (min-height: 20rem) and (max-height: 22rem) {
-  .dao-vang-game .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) .stat-chip {
-    padding-block: .0625rem;
+/* Keep live feedback in the same in-frame dock, rather than adding another
+   row below the visible action buttons on desktop and short landscape. */
+@media (orientation: landscape) and (min-width: 34rem) {
+  .gold-frame-body:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    column-gap: .5rem;
+  }
+  .gold-frame-body:has(.gold-mine-area:is([data-phase="playing"], [data-phase="paused"])) .gold-mine-area {
+    grid-column: 1 / -1;
+    justify-self: center;
+    inline-size: var(--gold-mine-width);
+    max-inline-size: 100%;
+  }
+  .gold-frame-body .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) ~ :is(.gold-actions, .gold-game-event) {
+    inline-size: 100%;
+    min-inline-size: 0;
+    align-self: stretch;
+    margin-block: .25rem 0;
+  }
+  .gold-frame-body .gold-mine-area:is([data-phase="playing"], [data-phase="paused"]) ~ .gold-game-event {
+    display: grid;
+    place-items: center;
+    padding: .125rem .375rem;
+    overflow-wrap: anywhere;
   }
 }
 
