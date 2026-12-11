@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khuê buộc rổ vào đầu dây đã sạch đất. Từ vách bếp nhìn ra, chiếc rổ che vừa một miếng trời nhỏ. Cậu nhớ tiếng phên đập sáng nay, rồi dời nó ra khỏi cửa trước khi cánh cửa khép vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê cầm chiếc rổ ngoài cùng trong lều và xem vành dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

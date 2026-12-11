@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc ra cửa, Dư nhìn mặt lưng trắng của tờ thử còn trên bàn. Bản sạch mới có thể bắt đầu từ đó, nhưng việc mình viết sai đã có người nhận. Anh đem cả câu sửa về cùng bảng, nhẹ hơn một tập hồ sơ dày mà khó cầm hơn một tờ không tì vết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra cửa, Dư ngoái nhìn mặt lưng trắng của tờ in thử còn trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

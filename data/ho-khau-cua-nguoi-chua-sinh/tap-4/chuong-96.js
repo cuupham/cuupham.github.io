@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiều muộn, Liễu báo đã phơi xong phần còn dùng được, chưa nhận tin đường mở ngày mai. Miên xác nhận đề nghị đã tới nơi nhận, giữ nguyên câu chưa có phương án mới. Cô không yêu cầu bà cảm thấy yên tâm vì quầy đang theo dõi; bà có quyền lo, còn việc của quầy là đừng để nỗi lo ấy thay cho một lượt kiểm thực hiện."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch096.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà Liễu đặt túi gạo lên ghế dưới mái quán để đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch096-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
