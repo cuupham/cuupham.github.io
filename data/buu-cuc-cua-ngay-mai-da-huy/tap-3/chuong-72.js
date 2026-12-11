@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông dựa lưng. Cô cũng dựa, không kéo hộp ra xem lại cho chắc. Trong tiếng bát chạm nhau ở bàn, chiếc hộp rỗng thôi là một việc cô phải mang đi giải quyết. Nó có chỗ của nó, do người giữ nó chọn, và cô đã trở về trước khi cha cần tìm cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ hộp cơm đã đậy, để cha tự xê lại tư thế trên ghế rồi chỉ chỗ đặt hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
