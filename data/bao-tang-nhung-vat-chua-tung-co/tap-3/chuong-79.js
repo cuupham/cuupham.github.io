@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi chiều chưa trả về một món nào, nhưng đã lấy bát ra khỏi sự đồng loạt của ba dòng trên giấy. Nó nằm riêng với mặt đã nhìn, mặt chưa nhìn và người nhận giữ. Dư cất đồng hồ vào túi sâu hơn, lần đầu không cần nhìn lại trước khi viết hết trang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đem phần đỡ sạch mới tới và đặt ở ngoài khoảng thao tác của thầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

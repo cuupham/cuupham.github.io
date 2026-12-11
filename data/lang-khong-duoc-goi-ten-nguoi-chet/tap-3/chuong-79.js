@@ -25,3 +25,18 @@ export const CHUONG = {
     "Về nhà Đào, cô dọn bút vào túi trước bữa, chừa mặt bàn như đã tính. Mồng sáu đã có chỗ ngủ tới sáng chín và một phần tiền vơi đi. Việc tìm bến còn mở ở những người chưa được hỏi, còn cô phải giữ buổi chiều đã hẹn và một chuyến đi kiếm ăn chưa chắc thành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch079.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ quai giúp Thêu xoay hòm vào chỗ đã chừa, còn Tín đứng tránh lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch079-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
