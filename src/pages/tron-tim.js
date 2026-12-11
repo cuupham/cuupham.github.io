@@ -1,3 +1,4 @@
+import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -56,6 +57,8 @@ const scoreOutput = document.querySelector('#score');
 const roundOutput = document.querySelector('#round');
 const timeOutput = document.querySelector('#time');
 const bestOutput = document.querySelector('#best');
+const libraryLink = playArea.querySelector('.game-end-links a:not([data-game-next])');
+const toolbar = game.querySelector('.game-toolbar');
 
 let best = readBest();
 let round = 1;
@@ -140,6 +143,7 @@ function beginRound(reveal = choiceOwnsFocus()) {
     delete button.dataset.result;
     button.removeAttribute('aria-disabled');
   });
+  delete playArea.dataset.verdict;
   playArea.dataset.phase = 'playing';
   status.textContent = hint;
   summary.textContent = '';
@@ -163,21 +167,34 @@ function beginGame() {
 
 function finishGame() {
   const reveal = choiceOwnsFocus();
+  const focused = document.activeElement;
+  const replacement = toolbar?.contains(focused)
+    ? focused.matches('.game-toolbar-library') ? libraryLink
+      : focused.matches('[data-game-restart]') ? start : null
+    : null;
   const score = correct * POINTS_PER_CORRECT;
   best = Math.max(score, best ?? 0, readBest() ?? 0);
   try {
     localStorage.setItem(STORAGE_KEY, String(best));
   } catch {}
   updateHud();
+  delete playArea.dataset.verdict;
   playArea.dataset.phase = 'finished';
   actions.hidden = true;
   status.textContent = 'Kết thúc ván chơi';
-  summary.textContent = `Tổng điểm ${score} · Đoán đúng ${correct}/${TOTAL_ROUNDS} vòng.`;
+  summary.textContent = `Đoán đúng ${correct}/${TOTAL_ROUNDS} vòng.`;
   start.textContent = 'Chơi lại';
   start.hidden = false;
   if (reveal) {
     keepDeckInView();
     start.focus({ preventScroll: true });
+  } else if (replacement) {
+    // The shared overlay reveals these links in its mutation observer.
+    queueMicrotask(() => {
+      if (document.activeElement === focused && !replacement.closest('[hidden]')) {
+        replacement.focus({ preventScroll: true });
+      }
+    });
   }
 }
 
@@ -193,14 +210,17 @@ function resolveRound(selectedSpot) {
   spots.forEach(button => button.setAttribute('aria-disabled', 'true'));
 
   if (remaining === 0 || !selectedSpot) {
+    playArea.dataset.verdict = 'miss';
     summary.textContent = `Hết giờ! Chỗ trốn là ${spotName}.`;
     beep(420, 170, .3);
   } else if (selectedSpot === hidingSpot) {
+    playArea.dataset.verdict = 'found';
     correct++;
     updateHud();
     summary.textContent = 'Đoán đúng! +10 điểm.';
     beep(520, 780, .2);
   } else {
+    playArea.dataset.verdict = 'miss';
     selectedSpot.dataset.result = 'wrong';
     summary.textContent = `Đoán sai. Chỗ trốn là ${spotName}.`;
     beep(280, 150, .2);
@@ -238,3 +258,4 @@ actions.addEventListener('keydown', event => {
 });
 
 updateHud();
+restoreLibraryReturn(libraryLink);
