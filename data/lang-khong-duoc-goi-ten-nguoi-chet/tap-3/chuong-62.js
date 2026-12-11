@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tín kéo ghế về vị trí bên bàn khi chân ghế đã được lau. Lần này Thêu không nhìn nó như vật chờ chuyến kế. Đào cần ngồi vá áo chiều nay; ghế trở lại dưới tay chị, vững trên nền nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch062.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngồi ở bậc cao, bà Nhiêu chỉ một đoạn ngắn trên mặt nước rồi hạ tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch062-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
