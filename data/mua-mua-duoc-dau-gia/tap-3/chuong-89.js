@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô để giấy chưa dùng nguyên trong bọc. Ở một bàn khác, tập nguồn dài đã mở được mà không cần người làm mẫu kéo ghế vào. Tờ gấp có thể nằm sang bên; việc nó được làm ra để giúp vẫn tiếp tục."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên bàn giao ca và nhắc giờ Hà Nghi nhận ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

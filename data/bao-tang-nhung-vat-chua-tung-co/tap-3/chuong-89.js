@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư nhìn chiếc hũ nằm yên, rồi gấp trang cuối lượt vận chuyển. Ở nơi khác, chiếc bàn thấp đã được trả cho công việc thường. Ở đây, việc lấy nhóm đã tới một điểm đặt thật; điều còn chưa biết không còn phải ngồi chung với lời hứa rằng rồi sẽ có người chở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gấp trang cuối của lượt vận chuyển khi chiếc hũ đã nằm yên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

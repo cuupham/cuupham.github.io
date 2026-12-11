@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở ghế mình, cô nghe người chồng gọi vợ đổi ngón tay, nghe cháu hỏi bà có muốn uống nước. Không tiếng chuông nào cho thêm nguồn về sự lặp. Có một lời từ chối vừa được giữ nguyên mà quan hệ vẫn còn chỗ ngồi cạnh; cô đặt chân bớt tì gót, nhận phần mệt của mình về đúng người phải học cách dùng nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi xuống chiếc ghế gần bà An để nghe bà hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
