@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở đầu bàn, người áo nâu nhấc được một góc biên nhận đã ráo hơn rồi lại đặt xuống khi thấy mép còn dính. Vân thấy hai việc chờ ở cùng một gian mà không thể đẩy nhanh bằng một lời bảo yên tâm. Bà An đã giao một tờ nhắn cho người mình chọn; thư con trai gửi bà vẫn nằm kín trong túi bưu tá. Ngoài hiên, người phụ trách gọi hỏi bữa gạo sau, và cháu gái cất bản chép vào chỗ khô trước khi đứng lên giúp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An đưa chiếc túi khô cho cháu gái giữ tờ nhắn đã gấp, còn Vân đứng bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

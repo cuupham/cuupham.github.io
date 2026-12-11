@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy có tiếng kéo cắt chỉ trong căn nhà không còn khung. Đào đặt khoản nợ thuê còn lại dưới bìa, khoản công ghe chưa rõ ở túi khác—hai khoản, hai chỗ. Khi cúi xuống mũi kim đầu tiên, chị biết mình làm cho chiếc khăn nào và sẽ được trả phần nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngoài hiên, Đào chọn những chiếc khăn vừa sức để viền và để lại chiếc rách giữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

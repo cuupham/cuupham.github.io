@@ -32,3 +32,18 @@ export const CHUONG = {
     "Miên thử lấy phần chìa của mình, thấy vừa tay, bảo cứ để vậy; ngày mai cậu có thể đổi nếu muốn. Cô treo chìa lên, bước vào bếp bằng một lối không cần cậu đứng giữ cửa suốt đời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên treo lại chìa của mình lên chiếc móc hơi lệch, cạnh chiếc chìa còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 26
+};

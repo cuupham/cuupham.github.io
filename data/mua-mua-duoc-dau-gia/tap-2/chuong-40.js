@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô cất máy, ghim bản khảo sát mới ở đầu việc ngày mai. Một khay cành đã ra khỏi rãnh, một món nước vay đã vơi và một chuyến thuốc đã tới. Đường xe còn đóng. Nghi tắt đèn bàn sau khi người nhận ca đọc lại đủ phần ấy, rồi mang chiếc hộp rỗng đi ăn cơm với cha."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch040.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt cạnh nhau hai tấm ảnh: khay cành còn chỗ trống và mép đất lộ rễ cỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch040-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
