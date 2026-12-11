@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cuối lượt chia nước, hai tờ vẫn dính một mép. Người áo nâu xin ngồi gần, tự nhìn góc giấy thay vì gọi Vân đứng chờ. Cô trở lại ghế cha, để sổ khép cạnh túi. Một lời chứng hẹp đã được viết; phần số nhòe vẫn nhòe, và người chủ giấy vẫn có quyền chờ nó khô mà không phải kể món nợ cho cả gian nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân và người phụ nữ áo nâu nhìn hai tờ biên nhận ướt đặt cạnh hai chiếc cốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

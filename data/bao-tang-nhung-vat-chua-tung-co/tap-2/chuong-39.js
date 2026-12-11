@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra sân, Dư thấy trong ảnh mình có cả bóng vai mờ. Anh giữ nó, ghi vị trí chụp bên cạnh. Lần này anh đem về một cái nhìn có biên, không phải chiếc tủ được bỏ vào túi bằng một tấm hình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư chụp toàn bộ tủ gốm từ chỗ được phép đứng, giữ nguyên vệt phản sáng trên kính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

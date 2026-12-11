@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy Tín treo mảnh khâu thử cạnh chỗ ngồi của nó, cách tờ tên ông ngoại một khoảng. Trên vách có thêm một thứ do tay nó làm, còn khoảng mặt trong tờ tên vẫn trắng; Thêu nhìn cả hai rồi dọn bát, để chúng ở đúng chỗ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch039.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu mang chiếc khăn Đào đã sửa tới cho bà Nhiêu, bà xem lại hai chỗ đã khâu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch039-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
