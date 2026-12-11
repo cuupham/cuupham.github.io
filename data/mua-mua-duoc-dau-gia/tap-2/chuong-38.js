@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cha về theo lịch giao thùng rỗng. Duyên rửa dao, đưa Nghi nửa quả cuối trước khi nhận ca kiểm chiều. Cô ăn ngay ngoài sân, nghe dưới mái bể tiếng giọt nước chậm dần, không chờ món nợ phải hết mới thấy vị ngọt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên rót nước uống từ bình dùng trong ca, cạnh chiếc ghế ngoài sân trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

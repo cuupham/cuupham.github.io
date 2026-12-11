@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đội trưởng gọi ông lại để đọc điều vừa ghi. Ông nghe hết hai đoạn có người nhận, sửa một chữ chỉ bàn giao sau xe. Đến lúc ra cổng lần nữa, ông đã biết mình đang dành tiền và dành giờ cho việc gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch038.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đưa thời điểm giao việc cho người thay đọc, giữ phần giờ khám khuất trong lòng bàn tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch038-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
