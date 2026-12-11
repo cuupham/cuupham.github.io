@@ -26,3 +26,18 @@ export const CHUONG = {
     "Mưa đã hết. Dưới chân xe ở kho còn hai vệt bánh in liền tới cánh cửa. Ở chợ, người nhà cô chủ hàng gấp cái bao đã vơi lại, tự xốc lên vai, lần này đi qua cửa không phải xoay người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đặt viên sỏi trên bàn giả làm bao đang chờ, còn Nhạn cầm hộp quả bước vòng qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

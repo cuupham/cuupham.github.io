@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, Kha làm xong phần đối dụng cụ ở kho trước khi trở về. Trên bàn là chiếc túi vải An đổi được, còn nguyên một vệt vá cũ nhưng miệng buộc kín. Cô đã cất vở vào đó. Anh đặt hồ sơ kiểm toa sang ghế mình, chừa mặt bàn trống. Một ngăn kéo chưa có chủ không còn là thứ anh phải hứa để con chịu chờ thêm một ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha dời tập giấy xuống đùi, để hộp bìa và chỗ học của An không bị che.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

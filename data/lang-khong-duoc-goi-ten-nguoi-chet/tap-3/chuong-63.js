@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, khi đem thau sạch trả chỗ, cô thấy dưới đế dép mình còn một dăm nhỏ. Cô lấy nó ra trước khi vào nền nhà Đào. Người cạo ván đã cho cô một đường đi vòng; phần đường về quá khứ vẫn chưa ai nhận dẫn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hựu cạo một dăm dài khỏi cạnh ván, còn Thêu nhấc ghế đi vòng theo lối trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
