@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Đi qua ba hồi, nối đòn và chọn bí thuật đưa mảnh ấn trở về đỉnh núi.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Ấn Kiếm: Trấn Phong | Tobirift">
+  <meta property="og:description" content="Đi qua ba hồi, nối đòn và chọn bí thuật đưa mảnh ấn trở về đỉnh núi.">
+  <meta property="og:url" content="https://cuupham.github.io/games/an-kiem-tran-phong.html">
+  <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>Ấn Kiếm: Trấn Phong | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+    if (document.documentElement.hasAttribute('data-reader')) {
+      try {
+        var readerTheme = JSON.parse(localStorage.getItem('tobirift:settings'))?.theme;
+        if (['trang', 'sepia', 'den'].includes(readerTheme)) {
+          document.documentElement.dataset.readerTheme = readerTheme;
+        }
+      } catch (e) {}
+    }
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    html { background: #f4f3ef; color-scheme: light; }
+    html[data-theme="dark"] { background: #141414; color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) { background: #141414; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
+  <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/an-kiem-tran-phong.css?v=1bb934703cd2">
+  <script type="module" src="/src/pages/an-kiem-tran-phong.js?v=641ecca8b865"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/">Trang chủ</a>
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="shell game-page an-kiem-page" data-game-frame-page data-reveal>
+    <section class="game an-kiem-game" data-game-id="an-kiem-tran-phong" data-game-frame aria-labelledby="game-title">
+      <div class="game-frame" id="an-kiem-frame">
+        <header class="an-kiem-head">
+          <div class="game-heading"><h1 id="game-title">Ấn Kiếm: Trấn Phong</h1></div>
+          <div class="game-meta" hidden><a class="game-category-link" href="/games/?cat=action_fighting#game-library-title">Hành động và đối kháng</a><span data-game-record></span><span data-game-played hidden>Đã chơi</span></div>
+          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+            <button type="button" id="an-kiem-pause" disabled>Tạm dừng</button>
+            <button type="button" id="an-kiem-sound" aria-pressed="true">Âm thanh bật</button>
+            <button type="button" id="an-kiem-help-open">Cách chơi</button>
+            <button type="button" class="game-fullscreen" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+            <a class="game-toolbar-library" href="/games/">Thư viện</a>
+          </div>
+        </header>
+        <div class="an-kiem-hud" role="group" aria-label="Thông số hành trình">
+          <div class="an-kiem-progress">
+            <p id="an-kiem-chapter">1/3 · Làng Sương</p>
+            <p class="an-kiem-event" id="an-kiem-event" role="status"></p>
+          </div>
+          <div class="an-kiem-meter"><label for="an-kiem-hp">Sinh lực</label><progress id="an-kiem-hp" value="106" max="106"></progress><span id="an-kiem-hpn">106/106</span></div>
+          <div class="an-kiem-meter"><label for="an-kiem-sp">Khí lực</label><progress id="an-kiem-sp" value="100" max="100"></progress><span id="an-kiem-spn">100/100</span></div>
+          <p id="an-kiem-gate">0/4 cửa</p>
+        </div>
+        <div class="play-area an-kiem-area" id="play-area">
+          <canvas id="an-kiem-canvas" width="1120" height="588" tabindex="-1" aria-label="Đường lên Trấn Phong" aria-describedby="an-kiem-control-hint">Bạn cần trình duyệt hỗ trợ canvas để chơi.</canvas>
+          <div class="game-overlay an-kiem-overlay" id="an-kiem-overlay" data-game-overlay data-game-state="opening" data-start="start" data-replay="start">
+            <div class="overlay-panel" role="group" aria-labelledby="game-status">
+              <h2 id="game-status">Ấn Kiếm: Trấn Phong</h2>
+              <p class="overlay-sub" id="game-summary">Ba hồi. Một lời thề giữ gió.</p>
+              <button class="button" type="button" id="start" data-game-cta>Bắt đầu</button>
+              <button class="button" type="button" id="an-kiem-continue" hidden>Tiếp tục</button>
+              <div class="an-kiem-upgrades" id="an-kiem-upgrades" aria-label="Chọn bí thuật" role="group" hidden>
+                <button class="button" type="button" data-art="blade">Bền sức <small>+24 HP tối đa</small></button>
+                <button class="button" type="button" data-art="breath">Tụ khí <small>Hồi khí nhanh hơn</small></button>
+                <button class="button" type="button" data-art="wind">Lướt gió <small>Hồi lướt nhanh hơn</small></button>
+              </div>
+              <p class="game-end-record" hidden></p>
+              <div class="game-end-links" hidden><a data-game-next href="/games/dao-vang.html">Trò chơi khác</a><a href="/games/">Về thư viện</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="an-kiem-dock" id="an-kiem-touch" role="group" aria-label="Điều khiển cảm ứng" inert data-disabled>
+          <div class="an-kiem-directions" role="group" aria-label="Di chuyển">
+            <button type="button" data-act="left" aria-label="Đi trái">←</button><button type="button" data-act="right" aria-label="Đi phải">→</button>
+            <button type="button" data-act="up" aria-label="Đi lên">↑</button><button type="button" data-act="down" aria-label="Đi xuống">↓</button>
+          </div>
+          <div class="an-kiem-actions" role="group" aria-label="Hành động">
+            <button type="button" data-act="attack">Đánh</button><button type="button" data-act="jump">Nhảy</button>
+            <button type="button" data-act="dash">Lướt</button><button type="button" data-act="guard">Đỡ</button>
+            <button type="button" data-act="skill">Ấn gió</button>
+          </div>
+        </div>
+        <p class="an-kiem-keys" id="an-kiem-control-hint">WASD hoặc phím mũi tên để đi · J đánh · K nhảy · L lướt · U đỡ · I ấn gió</p>
+      </div>
+      <div class="game-frame-intro an-kiem-intro">
+        <h2>Giới thiệu</h2>
+        <p>Hộ Linh giữ gió nơi đỉnh núi. Khi ấn tắt, Linh đi qua Làng Sương và Cầu Nguyệt để khôi phục đường gió, trước khi bóng mây phủ kín thung lũng.</p>
+      </div>
+      <dialog class="an-kiem-help" id="an-kiem-help" aria-labelledby="an-kiem-help-title">
+        <h2 id="an-kiem-help-title">Cách chơi</h2>
+        <p>Đi ngang và đổi làn để áp sát. Dùng J để nối ba đòn. Giữ U để đỡ đòn từ phía trước; lướt hoặc nhảy khi thấy vệt báo đỏ.</p>
+        <p>Ấn gió cần 40 khí, lướt cần 10. Khí tự hồi. Sau mỗi hồi, chọn bí thuật để lưu tiến độ ở hồi tiếp theo.</p>
+        <form method="dialog"><button type="submit" class="button" autofocus>Đóng</button></form>
+      </dialog>
+      <noscript>Cần bật JavaScript để chơi.</noscript>
+    </section>
+    <section class="game-related" aria-labelledby="game-related-title">
+      <h2 id="game-related-title">Trò chơi liên quan</h2>
+      <ul class="game-list">
+        <li><a class="card game-card" href="/games/dao-vang.html">
+          <span class="game-thumb" aria-hidden="true"><img class="game-thumb-img" src="/assets/images/games/dao-vang-classic/cover.svg" alt="" width="320" height="220" loading="lazy"></span>
+          <span class="game-card-body"><span class="game-card-title">Đào vàng</span>
+            <span class="game-card-desc">Canh móc để kéo vàng, kim cương và túi bí ẩn. Kiếm đủ tiền trong 60 giây, mua đồ giữa ải rồi xuống mỏ mới.</span>
+            <span class="game-card-meta"><span>Arcade &amp; Cổ Điển</span><span class="game-card-play">Chơi</span></span>
+          </span></a></li>
+        <li><a class="card game-card" href="/games/flappy.html">
+          <span class="game-thumb" aria-hidden="true"><span class="flappy-cover"><i></i><i></i><i></i></span></span>
+          <span class="game-card-body"><span class="game-card-title">Flappy</span>
+            <span class="game-card-desc">Chạm hoặc nhấn phím để bay qua khe ống, càng bay xa càng khó.</span>
+            <span class="game-card-meta"><span>Arcade &amp; Cổ Điển</span><span class="game-card-play">Chơi</span></span>
+          </span></a></li>
+        <li><a class="card game-card" href="/games/nem-phi-tieu.html">
+          <span class="game-thumb" aria-hidden="true"><span class="nem-phi-tieu-cover">
+        <i></i><i></i><i></i>
+      </span></span>
+          <span class="game-card-body"><span class="game-card-title">Ném phi tiêu</span>
+            <span class="game-card-desc">Canh lúc bia chạy ngang qua tâm ngắm để ghi điểm trong 10 lượt ném.</span>
+            <span class="game-card-meta"><span>Thể thao</span><span class="game-card-play">Chơi</span></span>
+          </span></a></li>
+        <li><a class="card game-card" href="/games/tetris.html">
+          <span class="game-thumb" aria-hidden="true"><span class="tetris-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <img class="game-thumb-img" src="/assets/images/games/tetris.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()"></span>
+          <span class="game-card-body"><span class="game-card-title">Tetris</span>
+            <span class="game-card-desc">Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.</span>
+            <span class="game-card-meta"><span>Arcade &amp; Cổ Điển</span><span class="game-card-play">Chơi</span></span>
+          </span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/#ve">Về Tobirift</a>
+    </nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
