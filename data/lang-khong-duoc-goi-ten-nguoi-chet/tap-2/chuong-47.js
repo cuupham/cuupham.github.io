@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều, khi dì đã về, nó mang cọng khô đặt cạnh mảnh khâu, không mang tới tờ tên trên vách. Đào nhìn con cúi xuống buộc lại sợi chỉ. Chị để cửa mở vừa đủ thấy sân và ngồi vá áo ở phía có thể ngẩng lên nhìn nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau khi giặt xong, Đào nắm tay Tín đi ra ngõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

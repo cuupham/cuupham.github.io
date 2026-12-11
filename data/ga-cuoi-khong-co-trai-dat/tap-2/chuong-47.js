@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đêm, Kha mang bản ảnh về toa mà không treo trên ô cửa của An. Cô đã ngủ sau ca, một chân đặt ngoài chăn cho gót nghỉ. Anh ghim ảnh cạnh hồ sơ kỹ thuật, để chiếc cửa còn trống cho địa chỉ con chưa chọn. Hôm nay họ đã mang về một mảnh bằng chứng; anh có thể vui vì đúng phần ấy, rồi tắt đèn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đối lại hai cột giờ trên tờ ghi, chiếc giày vá ở dưới ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

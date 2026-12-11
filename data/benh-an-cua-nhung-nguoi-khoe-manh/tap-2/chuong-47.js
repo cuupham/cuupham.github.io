@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tâm làm theo. Nét ấy nằm dưới con đường họ vừa tự vẽ, cách hình cống một đoạn trắng. Khi chuẩn bị tờ cho buổi nghe kế tiếp, anh giữ nguyên cả đoạn trắng ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đến kể chuyện tự đẩy tờ hình cống ra xa, để tờ giấy có nét ngang nằm lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

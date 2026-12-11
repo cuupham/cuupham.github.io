@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư tới trạm xe với đủ thời gian ăn nốt bánh. Cái lối bên phòng xem ở lại trong sổ như một câu hỏi cho buổi cụ thể sau này, không một tuyến đường đã phát hiện. Còn ảnh mảnh đất lần đầu có chỗ đứng riêng, không cần tự nhận mang hình của cả bộ gốm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực quầy xoay tờ chú thích về phía Dư, cạnh tấm ảnh có chiếc kẹp nhãn ở mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
