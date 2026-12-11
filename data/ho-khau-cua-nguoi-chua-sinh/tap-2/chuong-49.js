@@ -32,3 +32,18 @@ export const CHUONG = {
     "Cuối buổi, Miên đóng bản nhật ký bằng tờ ghi giới hạn ở trên cùng. Họ sẽ hỏi đúng loại sự kiện còn thiếu, giữ việc quan sát mực thành một câu hỏi khác. Lần này câu hỏi hẹp hơn đã chỉ được nơi phải gửi, dù chưa cho cô một nguyên nhân để mang về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kéo thước xuống bản nhật ký rồi dừng ở dòng không có mục ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

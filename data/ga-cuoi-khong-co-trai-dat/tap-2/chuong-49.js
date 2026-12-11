@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha ghi nguyên điều kiện, không biến câu có thể thành tên dưới ô phân phối. Buổi bàn máy đã mất, nhưng bản hỏi nước lần này có đầu giao và đầu nhận. Anh gửi phần bổ sung qua Tín rồi về khu chờ; Lụa đang ăn bằng tay còn khỏe, bát đặt chắc trên bàn, không cần ai kể sự lựa chọn của bà thành một món hy sinh chưa được hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa dùng khuỷu tay chặn khay phiếu đang trượt, còn Kha đỡ đầu kia.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
