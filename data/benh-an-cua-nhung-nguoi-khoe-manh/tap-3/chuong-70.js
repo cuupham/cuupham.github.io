@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh lên bàn xét nghiệm nhận phần việc cuối. Bên cửa sổ, chồng phiếu sạch đã được Hảo dời khỏi chỗ nắng chiếu. Tờ trên hết còn một dòng để trống, đủ cho người đến sau viết từ nơi họ thực sự bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm cất bản có mặt cắt vào bìa, để sẵn tờ trắng cho lần nghe sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
