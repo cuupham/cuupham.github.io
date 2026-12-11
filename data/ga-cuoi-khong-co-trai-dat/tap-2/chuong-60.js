@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh về toa kiểm tủ dụng cụ với người trực. Giá lọc trống đã được dán nhãn xuất, không bị che bằng hộp cũ. Qua cửa gió, tờ chỉ đứng đúng hướng dưới luồng đều. Kha nhìn nó một lúc rồi đóng tủ, mang hồ sơ chặng kế tới Tín. Họ đã giữ được khí để xin đi tiếp, bằng một phần không thể mang theo làm dự phòng nữa. Anh đặt tay lên chỗ trống trong bản kho, để lần ghép sau bắt đầu từ đúng những gì đoàn còn có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An mang tấm bìa sạch tới chỗ ngồi học trong khu chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

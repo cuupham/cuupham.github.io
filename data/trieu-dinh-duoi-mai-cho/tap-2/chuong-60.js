@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi tiếng đòn đi xa, cô lấy tiền thường trong hòm ra đếm. Sang ngăn giữ bậc, cô để lại đủ đồng vừa đọc cho bà rau nghe. Cái gáo sáng mai sẽ nằm bên cạnh sọt, ở trên chỗ nước tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rau bọc khăn khô quanh chiếc giỏ đã trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
