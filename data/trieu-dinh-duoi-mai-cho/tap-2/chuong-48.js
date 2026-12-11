@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên bàn, mảnh giấy giá cũ nặng dưới cái chặn. Cô đặt tờ giá mới ở bên cạnh, giữ riêng chỗ phải hỏi tiếp. Hết ngày, cô còn phải đối tiền cân với sổ và ghi rõ tiền xem xà đã trả cho người thợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn đứng ngoài dây tre trong lúc người thợ mộc nhìn chỗ đầu xà ăn vào tường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

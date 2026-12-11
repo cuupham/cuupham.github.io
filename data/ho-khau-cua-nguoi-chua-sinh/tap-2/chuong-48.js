@@ -31,3 +31,18 @@ export const CHUONG = {
     "Miên rửa tay, ngồi xuống. Chuyện kỳ sau còn đó, nhưng bữa này không cần em trai làm người chứng cho mọi việc đã được giữ lại trong ngày. Cậu đưa cô miếng trứng giòn hơn, đổi lấy phần mềm mình thích, và cả hai ăn khi thức ăn còn nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đưa Miên miếng trứng giòn hơn khi hai chị em ngồi ăn cơm nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 25
+};

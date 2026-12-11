@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi chiều, yêu cầu được chuyển cùng bảng nhu cầu đã đối. Anh đứng cạnh cửa khu chờ nhìn An trở về ca học, bước chậm vì giày vá. Một ô sáng phía bên kia đã đưa họ tới câu hỏi về khí và nước. Lần này, anh gửi số người trước khi gửi mong muốn của mình; câu trả lời phải đủ chỗ cho cả những người đang nói không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch048.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bút xuống và nhận bát cơm có nắp trong lúc sổ được đối ở bàn bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch048-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
