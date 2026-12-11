@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi trở về ghế phía trong, cô thấy dấu gạch ngang đã làm trang sổ khó nhìn hơn. Ngoài trời chưa có đường mới. Trong gian, người phụ trách vừa từ chối chỉ lối bằng nét nối cũ; đó là thay đổi nhỏ đầu tiên mà tờ giấy thực sự làm được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân kê sổ trên đầu gối, còn cha nhìn hộp cơm đặt dưới chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

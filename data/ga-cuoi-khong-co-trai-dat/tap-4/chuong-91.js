@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến trưa, xác nhận chuyển yêu cầu tới bàn điều hành bên nhận về tới ga. Nó chỉ nói hồ sơ đã tới đúng nơi, không báo một chuyến tàu được nhận. Kha ăn phần của mình khi còn nóng, để túi dụng cụ dưới ghế. Trên bảng, lần đầu ô trống có một câu hỏi rõ và người được yêu cầu trả lời; anh không phải lấp nó bằng tên mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ăn phần cơm khi tin xác nhận tới ga vào buổi trưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

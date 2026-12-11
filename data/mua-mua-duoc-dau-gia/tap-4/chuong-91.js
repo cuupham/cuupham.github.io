@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ở vườn, Hà Lâm cất máy rồi quay một quả lê dưới đèn. Ông chưa bán nó cho người vừa hỏi, chưa để dành nó cho con. Trước khi ai được chọn trước, ông còn phải tự biết trong rổ mình có gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm cất máy rồi xoay một quả lê dưới đèn ở vườn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô phụ úp chiếc bát cuối. Trên bàn chưa có một tổ tiên mới hay một nhánh phả được gỡ ra. Nhưng cái bìa sẽ dẫn người đọc tới đúng lời của Đào, thay vì dẫn họ qua một sự đồng ý chị chưa từng cho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu phụ úp chiếc bát cuối bên Đào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

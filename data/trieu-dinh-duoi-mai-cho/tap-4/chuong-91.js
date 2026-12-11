@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trên đầu thứ nhất cậu viết chỗ hạ gánh ở cửa cao. Đầu thứ hai cậu viết đường bằng. Cậu đặt mẩu than giữa hai dòng, rồi mang ghế ra cửa ngồi gỡ đất khỏi dây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà gọi Khuê từ triền, mang theo đòn quang có mẹt trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

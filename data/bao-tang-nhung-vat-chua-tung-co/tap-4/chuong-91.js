@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư gấp riêng thư lịch, để mặt bàn lại cho công việc xưởng. Họ đã tìm được người chịu phần danh mục, cùng một đường đưa yêu cầu tới đó. Còn quyết định phải có chủ nhận; đêm trước phiên không thể làm thay phần im lặng ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch091.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư vừa kéo cửa xưởng thì điện thoại của Tấn sáng lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch091-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
