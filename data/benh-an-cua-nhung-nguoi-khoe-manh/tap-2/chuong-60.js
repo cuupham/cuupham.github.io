@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tâm lau tay trước khi nhận việc ở bàn xét nghiệm. Ngoài quầy có người đang tự đọc giờ gặp. Trên bản dựng, phần đã biết thấp hơn lối xe giữ nguyên ở đó, cách chỗ bệ được ghi một khoảng chưa có đường nối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đỡ chồng cốc cho bà bán nước khi một người vừa lấy tờ mời rời quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

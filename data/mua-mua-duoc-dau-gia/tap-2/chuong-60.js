@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi rời phòng, Nghi treo bản nước đã sửa lên chỗ người ca sau nhìn thấy. Một đoạn liền kết thúc ở đúng lòng nhận cũ, bên cạnh nét đứt lên sườn. Cô tắt đèn, để khoảng chưa biết ở nguyên dưới tên người đang chịu trách nhiệm tìm hiểu nó, rồi về ăn cơm với cha."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cuối ca, Hà Nghi treo lại bản đồ nước đã cập nhật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

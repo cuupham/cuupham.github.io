@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô đóng ngăn hồ sơ. Tối nay có thể về nấu mì, còn sáng tới đã biết phải hỏi đúng cửa nào. Ô người nhận trong sổ nguồn vẫn trống; lần đầu, khoảng trống ấy nằm trong một câu hỏi có địa chỉ chịu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch060.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên xếp các bản đã đối theo thứ tự, từ biên nhận tới bản đăng ký phát hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch060-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
