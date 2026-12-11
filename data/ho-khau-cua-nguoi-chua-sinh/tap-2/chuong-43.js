@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô đặt báo thức cho giờ về, cất phiếu xin bản vào ngăn riêng. Phần chờ xác thực sẽ đi bằng số nhận, không bằng trí nhớ cô mang khỏi kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thủ kho xoay chiếc hộp còn buộc dây ra ánh sáng; Miên giữ hai tay trên đầu gối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

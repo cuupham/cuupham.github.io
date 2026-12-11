@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bản vẽ được gấp lại bên hai mẫu đá. Nghi chọn làm phần nhỏ, mất khoản chọn mẫu nhưng giữ được người ở đúng chỗ. Lần đầu sau nhiều ngày, chữ ký của cô dẫn tới một việc có thể hoàn tất trong một ca, với cả cách rút lui được trả tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên ngồi xổm cạnh hai mẫu đá trên sân khô, không chạm vào đường phấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

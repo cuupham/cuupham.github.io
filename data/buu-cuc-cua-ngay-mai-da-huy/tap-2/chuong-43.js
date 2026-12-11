@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân nhấc sổ cất lại. Một vật sắp đổi nơi dùng với lời đồng ý của cả hai chủ, có chỗ cần trả và một chiếc xe chịu phần thiếu. Cô đi sau Tần qua cổng vườn, không gọi đó là tìm được bạt thừa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân dùng hai tay chỉ kích thước chiếc thùng nhỏ khi đôi vợ chồng hỏi chuyện mượn bạt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

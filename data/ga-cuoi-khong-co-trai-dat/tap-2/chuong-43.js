@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha đóng bản thiết kế cũ, đánh dấu chỉ dùng đối lịch sử. Tờ mới chưa có một tên ga dễ gọi, chỉ ô sàn, rào và phần người khác nhận trách nhiệm. Anh mang nó xuống sân hẹn lượt thử tiếp, bỏ nét vẽ tới xa hơn. Tối ấy họ đã chọn được nơi chiếc máy phải quay đầu; muốn đi xa, trước hết phải mang được bằng chứng từ chỗ gần trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt bản cũ cạnh sơ đồ mới có một góc gạch đậm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

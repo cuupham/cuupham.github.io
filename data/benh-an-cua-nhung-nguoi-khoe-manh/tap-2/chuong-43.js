@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tâm nhờ người quản kho cho anh xem vị trí đứng lúc họ từng vá. Họ đưa anh tới sát đầu mái rồi chỉ, vì đoạn này hôm nay cũng trơn. Anh thêm một vạch cho tầm nhìn của người đã làm, để không biến lời chỉ thành một lần mình đã đi qua đó. Mưa tạnh, anh lần theo đầu dòng nước mình vừa hiểu nhầm. Hai vũng ở chân dốc vẫn còn sáng; anh đứng từ xa để thấy chúng cản hai đường khác nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ dưới mái che, Tâm nhìn chiếc lá mắc ở ụ gạch giữa hai lối nước mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

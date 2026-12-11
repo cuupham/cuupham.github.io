@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người gánh lấy đòn về đi giao đậu. Ông nhờ Khuê nhấc riêng cái rá không đặt lại cho bà. Cậu đưa được bằng một tay trên nền bằng, giữ tay kia rảnh để dời ghế cho người đi qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch043.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn nhặt miếng gỗ vừa rơi khỏi rá khi Khuê và người gánh đặt đòn xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch043-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
