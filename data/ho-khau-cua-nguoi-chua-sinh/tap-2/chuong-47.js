@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên đóng bì quyết định, để bảng thiếu ở trên cùng. Hôm nay đã có một kỳ được ký bằng nguồn thật. Ngày mai cô sẽ hỏi cơm có tới, và sau đó vẫn phải hỏi ai trả phần còn để ngoài bảng cấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên khép bì quyết định và giữ bảng phần thiếu ở trên cùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

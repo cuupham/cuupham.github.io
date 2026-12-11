@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khuê xuống đầu dốc mang mảnh tre cho người gánh xem giá đã ghi. Vân ở trên cất tờ có dấu vào chỗ giấy chợ, để ngoài đúng mẩu nhắc người giữ sổ sẽ báo. Sử nhìn thấy anh viết hết câu mới đứng lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ Hạnh hé khăn lấy tờ giấy nhận để Vân và Sử xem trước khi gấp lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

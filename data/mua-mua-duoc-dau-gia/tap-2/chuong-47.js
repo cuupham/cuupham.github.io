@@ -22,3 +22,18 @@ export const CHUONG = {
     "Đầu dây thứ hai sáng lên: người quan sát vừa thấy dòng qua cửa nhận tăng, trong khi khung máy ngày mai còn chưa tới. Mưa tự nhiên đã đi trước bản hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gửi cảnh báo khi dải mây tự nhiên đang tới sớm hơn lịch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

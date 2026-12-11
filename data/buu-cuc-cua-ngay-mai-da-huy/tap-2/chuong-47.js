@@ -22,3 +22,18 @@ export const CHUONG = {
     "Khi ngồi xuống, người đàn bà nhìn ra cổng lâu hơn trước. Máy vẫn không ở đây, nhưng một trang kê đồ đã có, không thêm món tiền đoán. Bà đưa bọc áo về đùi, tự chọn giữ nó trong tay thay vì đem nghề của mình đổi lấy một lời hứa vá bạt chưa có kim."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch047.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà áo nâu mở bọc trên đầu bàn, nhấc từng lớp áo để Vân nhận đường may.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch047-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
