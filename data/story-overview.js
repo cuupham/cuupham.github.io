@@ -1,6 +1,6 @@
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from './stories.js';
 import { STORY_CHAPTERS } from './story-meta.js';
-import { GAMES } from './games.js';
+import { LISTED_GAMES } from './games.js?v=b3c2d9ed08e4';
 import { urlTruyen } from '../src/features/novel/story-data.js';
 
 // The 9-truyen ID and slug are frozen for existing links.
@@ -109,7 +109,7 @@ export const STORY_OVERVIEW = {
   "slug": "bai-viet-9-truyen-tren-tobirift",
   "href": `/bai-viet/bai-viet.html?bai=${overviewId}`,
   storyCount,
-  gameCount: GAMES.length,
+  gameCount: LISTED_GAMES.length,
   genreCount,
   genreList,
   storyList,

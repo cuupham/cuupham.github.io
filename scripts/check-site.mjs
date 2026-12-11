@@ -105,7 +105,7 @@ function hasClass(attrs, name) {
 async function checkTotals() {
   const { ARTICLES, loadArticleBody } = await import('../data/articles.js');
   const { ARTICLE_META } = await import('../data/article-meta.js');
-  const { GAMES } = await import('../data/games.js');
+  const { LISTED_GAMES } = await import('../data/games.js');
   const { STORIES } = await import('../data/stories.js');
   const { STORY_OVERVIEW } = await import('../data/story-overview.js');
   assert.deepEqual(ARTICLE_META, ARTICLES.map(toArticleListing), 'Article index metadata must match ARTICLES in registry order');
@@ -116,7 +116,7 @@ async function checkTotals() {
   for (const { id } of STORIES) {
     assert.ok(Object.hasOwn(chaptersByStory, id), `Overview chapter count is missing for ${id}`);
   }
-  assert.equal(gameCount, GAMES.length, 'Overview game count must match the games registry');
+  assert.equal(gameCount, LISTED_GAMES.length, 'Overview game count must match the public library');
   const home = stripNonContent(readFileSync(join(root, 'index.html'), 'utf8'));
   const storyGateway = 'index.html: story gateway';
   const about = 'index.html: #ve';

@@ -1,6 +1,6 @@
 import { STORY_OVERVIEW } from '../../data/story-overview.js';
 import { ARTICLE_META } from '../../data/article-meta.js';
-import { GAMES } from '../../data/games.js';
+import { LISTED_GAMES } from '../../data/games.js?v=b3c2d9ed08e4';
 import { gameRecord } from '../features/catalog/game-card.js';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
@@ -10,7 +10,8 @@ import { watchLocalLisa } from '../features/welcome/gift/lisa-player.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
-const { storyCount, chapterTotal, gameCount } = STORY_OVERVIEW;
+const { storyCount, chapterTotal } = STORY_OVERVIEW;
+const gameCount = LISTED_GAMES.length;
 const storyChip = document.querySelector('.gateway-card[href="/truyen/"] .stat-chip');
 if (storyChip) storyChip.textContent = `${storyCount} truyện · ${chapterTotal} chương`;
 
@@ -81,7 +82,7 @@ async function showResume() {
       if (!Number.isFinite(time)) continue;
       candidates.push({ time, kind: 'story', story, tap: saved.tap, chuong: saved.chuong });
     }
-    for (const game of GAMES) {
+    for (const game of LISTED_GAMES) {
       const lastPlayed = gameRecord(game.id).lastPlayed;
       if (lastPlayed > 0) candidates.push({ time: lastPlayed, kind: 'game', game });
     }

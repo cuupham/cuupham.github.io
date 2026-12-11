@@ -116,6 +116,7 @@ export const GAMES = [
   },
   {
     id: "doan-nghe",
+    listed: false,
     releasedAt: "2026-12-03T05:54:21+00:00",
     title: "Đoán nghề",
     description: "Đọc ba gợi ý và chọn đúng nghề trong 15 giây mỗi vòng.",
@@ -898,3 +899,6 @@ export const GAMES = [
     `,
   },
 ];
+
+// Unlisted games retain their metadata, direct links and records but aren't promoted.
+export const LISTED_GAMES = GAMES.filter(game => game.listed !== false);
