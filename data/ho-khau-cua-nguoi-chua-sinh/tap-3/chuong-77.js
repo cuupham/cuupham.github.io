@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô kẹp hai trang theo thứ tự, không viết thêm lên bản xác thực. Bách đặt lịch đối trạng thái vào ca có người nhận. Chỗ câu từng đứt ở mép giấy đã được nối, và chính phần nối ấy buộc họ hỏi tiếp một quyết định riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên tách riêng hai việc cần đối tiếp, mỗi việc một phần giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

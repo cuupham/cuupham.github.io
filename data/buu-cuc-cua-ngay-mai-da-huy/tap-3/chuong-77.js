@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà về ghế, đặt sổ lên bọc. Trong sổ có một quyết định mới; trên tay vẫn có món đồ phải trả thật. Bà nhìn khoảng cửa đã khép, thôi tính đường chỉ chưa có kim, bắt đầu nghĩ lần tới người ta hỏi áo ở đâu thì mình phải chỉ được đúng bàn tay đang giữ nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ bọc áo một lúc để bà thợ may chỉnh lại quai dép mượn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

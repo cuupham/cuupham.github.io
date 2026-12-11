@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh ghi vị trí không nghe được, lời đã mất và thời điểm dừng. Lần kiểm chưa đạt phải cho người mai biết họ đang sửa gì, không bị rút thành hôm nay vướng ít việc. Trước giờ ăn, Tín đặt cạnh anh sơ đồ cho ga xét lại. Kha ký đúng người báo hiện tượng; khoảng im đầu dây đã lấy một ca, nhưng chưa lấy của họ một người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch077.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cất bản vừa nhận bàn giao vào tập chung khi người cùng ca rời đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch077-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
