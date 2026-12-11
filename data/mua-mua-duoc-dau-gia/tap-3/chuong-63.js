@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đi hết lối ra đã quen, Nghi mới mở túi kiểm tập giấy. Nó còn nguyên như lúc tới, không thêm tên cha vào danh sách người ủng hộ. Trong lòng bàn tay kia là một quả lê mềm cần ăn sớm, một việc đủ nhỏ để tối nay cô làm trọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm xoay quả lê có vết nâu dưới đèn, còn Hà Nghi đứng cạnh rổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
