@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy người gọi phải đi qua nhà đã nhận mở cửa hộ. Họ đứng nói ở bậc ngoài để người trong nhà khỏi phải dịch mâm; tờ giờ cũ gấp vào túi, chuyện nhờ mở cửa đã được trả lại ngay trong buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối, người gọi đứng ngoài bậc cửa nói với người đã nhận mở cửa hộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

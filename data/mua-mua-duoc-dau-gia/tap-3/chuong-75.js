@@ -31,3 +31,18 @@ export const CHUONG = {
     "Trên tờ khách mang đi, nét chì sai vẫn còn trong ô giả định. Nghi không thấy xấu hổ thay ông. Ông đã tự biết chỗ nào cần dừng bút; đó là phần công cô ghi vào sổ hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đổi thứ tự hai ảnh, che phần nhận xét để người học tự tìm lại điểm tựa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
