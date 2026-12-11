@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến cuối phần chuẩn bị, chưa một đáy gốm nào hiện ra. Nhưng chiếc bàn đã thôi bập bênh, người ghi đã rời đường tay và người giữ lối biết mình không nhận nâng. Buổi đối có thể bắt đầu bằng những điều đã làm, thay vì một câu cứ cẩn thận là đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn ấn thử một góc bàn thấp còn trống sau khi dời bàn sang phần nền bằng hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

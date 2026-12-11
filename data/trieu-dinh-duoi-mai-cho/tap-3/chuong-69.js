@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khuê giữ đầu quai đến khi anh đứng vững. Chỗ hạ quang trống lại; người nhận đậu gọi cậu lấy mẩu dây, bảo giữ để buộc tờ hẹn khỏi bay. Mẩu dây nhỏ nằm lại trên bàn, nhắc lần hẹn sau phải bắt đầu bằng lời của Côi chứ không bằng hy vọng thuyền sẽ ghé."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận đậu so nút dây trên miệng túi với mẩu dây đay đã để trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
