@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi Hạnh dọn đèn, bà sờ đầu mẩu dăm nhọn, xoay nó về vách. Nhạn nhìn dấu thước trên giấy rồi đặt một đầu ngón tay vào khoảng còn thiếu. Giấy gập lại vừa đủ che khoảng ấy, không che ngày người thợ đã đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn giữ một đầu thước trên mặt cây gỗ, còn người thợ nhìn phần mặt cắt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

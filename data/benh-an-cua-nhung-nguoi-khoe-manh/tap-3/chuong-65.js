@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người vừa khám đã xuống bậc ngoài cùng. Tâm nhìn qua cửa sổ thấy họ chuyển cốc nước sang tay kia để lấy tờ hẹn. Lúc người bên cạnh hỏi đi đâu về, họ trả lời vừa đi khám rồi gài tờ còn lại sâu vào bìa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đi khám đặt hai tờ giấy cách nhau và chỉ vào tờ lịch, còn Tâm chờ họ tự cất lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
