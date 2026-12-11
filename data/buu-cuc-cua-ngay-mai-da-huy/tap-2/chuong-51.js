@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người vợ nhíu mày ở chữ chưa, nhưng lần này kéo ghế cho cô ngồi. Chị bảo câu vừa nhờ đã đúng, không sửa thành phải tìm mẹ cho bằng được. Vân đặt chân ra chỗ khô, thấy giày vẫn cấn đúng nơi cũ. Qua khoảng bùn không đi được, lời đã sang một người có thể từ chối; nó chưa sang tới quầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đọc lời nhắn từ nền phía trên, còn chủ sân nghe ở bên cổng dưới dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Duyên khóa ngăn sổ, trả bút cho cô. Một phần tiền đã tới tay, một phần còn nợ, và một người vẫn được về làm việc mình đã chọn. Nghi mang chiếc lịch có ô trống lên cầu thang, lần đầu không thấy cần che nó bằng một lời hẹn có mưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên khép ngăn sổ rồi trả bút cho Hà Nghi, người đang cầm tờ lịch còn ô trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai chị em gấp tờ hỏi vào sổ. Chỗ ghi người nhận còn trắng. Ra tới cửa Khuê tháo mảnh dây đỏ trên quai rá, cất vào trong rá để sáng mai đem đi mua rau cho nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gửi lộn và rũ chiếc bao đã trả lên bàn, chỉ còn một hạt gạo và vỏ trấu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
