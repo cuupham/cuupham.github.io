@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô đặt tờ giấy vào mặt trong cánh hòm, mỗi lần mở cân có thể đưa người thuê đọc. Bà rau đứng lên, nhường ghế cho một người khác buộc lại miệng bao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rau kéo ghế lại gần để đọc giá và dừng tay ở dòng cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

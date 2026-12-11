@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha cất ảnh cũ có bụi dưới bản mới, giữ cả hai. Phía bên kia đã có một cửa được phép mở có điều kiện. Nó không đủ rộng để anh gọi là nhà; nhưng người sau này bước vào sẽ biết lúc nào phải ra, ai cấp nước, và ai có trách nhiệm nhận lại chiếc bình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An xem ảnh khu chờ và hỏi Kha liệu sau này có chỗ ngồi học ở đó không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
