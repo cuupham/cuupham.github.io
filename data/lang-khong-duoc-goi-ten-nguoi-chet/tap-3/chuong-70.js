@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sáng mồng một còn một cuộc tính chỗ ngủ, bờ cũ còn hai tờ chưa nối. Chiều nay, một phần trách nhiệm đã ra khỏi ô chờ tìm nguồn. Thêu về ăn bữa của mình, mang theo nỗi thương dì chưa nhẹ và một việc đã làm đến nơi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngoài ngõ, Tín giơ mảnh giấy có nét vá cho Bến xem trước khi theo mẹ về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

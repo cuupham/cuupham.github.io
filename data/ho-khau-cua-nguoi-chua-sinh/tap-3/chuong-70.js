@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu cất mẫu, bảo lần này sẽ mua quả nhỏ để khỏi ăn ba bữa. Miên đóng bì sao, nghe tiếng cười của cậu lẫn trong tiếng gọi lượt ngoài sảnh. Thành phố vẫn còn đang dùng một phần tương lai chưa ai trả lời được. Nhưng trong một mục cụ thể, lời không của một người đã được ghi mà không bị đổi thành sự quên lãng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi khép cửa khu đóng gói rồi dừng một lúc để nghe Miên qua điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

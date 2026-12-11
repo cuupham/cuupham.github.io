@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhạn cân xong, nhấc đĩa vào hòm. Cô đặt ghế vào chỗ ông bán cơm đã ngồi; bốn chân đứng trên đất khô, ngoài ghế vẫn còn lối cho người mang quang. Góc chiếu đã cuộn đi, nhưng mốc chờ của buổi sáng vẫn nằm trong cách mọi người hẹn nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê gọi khi thuyền đã đứng hẳn; người bán cơm cuộn chiếu, đặt đấu vào rá rồi đi theo lối trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ăn xong, họ mở tập trên bàn đã dọn. Nghi chỉ đúng hai góc và khoảng thời gian được nhận, dừng ở đoạn khuất. Cha giữ bản của ông, còn cô mang bản của mình về trạm; lần này việc cùng có một nguồn không khiến ai phải giao quyền quyết định cho người kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau bữa, Hà Nghi chỉ hai góc ảnh đã được xác nhận cho cha trên chiếc bàn vừa dọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

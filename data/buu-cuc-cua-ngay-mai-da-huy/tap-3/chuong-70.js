@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân tựa lưng, nghe cha nhắc chỗ đặt chân cho khỏi vướng người qua. Lần này cô nhích túi ngay. Trong gian chưa có người làm được mọi việc. Nhưng cốc tới đúng tay, lồng có người nhận, lời chờ đã tìm được mẹ, và cô có thể ngồi xuống mà không phải để một người khác đứng đợi câu gọi mình quên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân cho bà An thấy ngăn thư vẫn khô rồi khép túi lại, không lấy phong bì ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

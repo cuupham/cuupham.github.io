@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, Kha trả bản cân về tập chung rồi đi kiểm nôi đỡ trên tàu khách theo lịch. Dấu chứng cũ còn đúng chỗ; kết quả không chữa móc nứt, chỉ giữ họ ở trong điều kiện hiện có. Qua cửa, chiếc toa công vụ đứng yên dưới đèn, cách đoàn một đường khóa. Anh để khoảng hở ấy nguyên đến hết ca, mang về bữa tối một đề nghị có thể bị từ chối mà không cần giấu phần công đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch070.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha trả bản cân vào tập hồ sơ chung trước khi rời bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch070-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
