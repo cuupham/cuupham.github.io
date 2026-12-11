@@ -99,7 +99,7 @@ function showMole(now) {
   const index = Math.floor(Math.random() * holes.length);
   const golden = Math.random() < BONUS_CHANCE;
   const { element, label } = holes[index];
-  activeMole = { index, points: golden ? 3 : 1 };
+  activeMole = { index, points: golden ? 3 : 1, ready: false };
   element.dataset.mole = golden ? 'gold' : 'normal';
   element.setAttribute('aria-label', `${label}, ${golden ? 'có chuột vàng' : 'có chuột'}`);
   nextChangeAt = now + scaledDelay(now, 880, 1140);
@@ -148,13 +148,18 @@ function tick() {
     } else {
       showMole(now);
     }
+  } else if (activeMole && !activeMole.ready) {
+    // The spawn frame had a chance to show the cue. Open input on this
+    // next frame without changing the spawn or expiration schedule.
+    activeMole.ready = true;
   }
   window.requestAnimationFrame(tick);
 }
 
 function whack(index) {
   const now = performance.now();
-  if (!roundEndsAt || now >= roundEndsAt || now >= nextChangeAt || activeMole?.index !== index) return;
+  if (!roundEndsAt || now >= roundEndsAt || now >= nextChangeAt ||
+      !activeMole?.ready || activeMole.index !== index) return;
 
   const { points } = activeMole;
   hideMole();
