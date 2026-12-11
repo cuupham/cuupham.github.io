@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư nhận ra mình không còn nhìn đồng hồ hộ Kính. Anh đứng ở lối vừa dọn, tay giữ hộp đồ thường, thấy việc giúp thầy hôm nay rõ tới mức không cần giả làm người nâng. Trên mặt đặt, chiếc bình đã rời giá bằng đường tay của chính nó, còn hũ không bị ai mượn thành bằng chứng rằng cả ba đều dễ như nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính mở cửa rộng thêm theo phần được phép rồi lùi khỏi lối thử thùng rỗng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
