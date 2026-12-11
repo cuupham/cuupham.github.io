@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { GAMES, LISTED_GAMES } from '../data/games.js';
+import { GAME_CATEGORIES, gameCategoryLabel, gameMatchesCategory, nextGameInCategory, selectGameCategory } from '../data/game-categories.js';
+import { gameCategoryUrl } from '../src/features/catalog/category-url.js';
 import { COLLECTIONS } from '../src/features/catalog/collections.js';
 import { sortedItems, paginate } from '../src/features/catalog/engine.js';
 import { assertReleaseDate, formatReleaseDate } from '../src/features/catalog/dates.js';
@@ -64,6 +66,34 @@ for (const id of provenanceIds) {
 console.log(`provenance: ${dated.length - pendingBootstrap.size} receipts match; ${pendingBootstrap.size} bootstrap publication days await main integration`);
 
 assert.deepEqual(COLLECTIONS.games.source, LISTED_GAMES, 'Library must use listed games only');
+
+const officialCategoryIds = ['driving_racing', 'shooting', 'girls', 'thinking', 'sports', 'adventure_rpg',
+  'skill', 'action_fighting', 'strategy_defense', 'management', 'fun', 'arcade_classic', 'kids_educational'];
+assert.deepEqual(GAME_CATEGORIES.map(({ id }) => id), officialCategoryIds);
+assert.deepEqual(COLLECTIONS.games.categoryOptions, GAME_CATEGORIES);
+for (const { id, label } of GAME_CATEGORIES) {
+  assert.ok(label.trim(), id);
+  assert.equal(selectGameCategory(id, []), id, 'Known categories survive even when empty');
+  assert.equal(new URL(gameCategoryUrl(id), 'https://tobirift.com').searchParams.get('cat'), id);
+}
+assert.equal(selectGameCategory('unknown-category', LISTED_GAMES), '');
+for (const game of GAMES) {
+  assert.ok(gameCategoryLabel(game.category), game.id + ': expected one valid category');
+  assert.equal(gameMatchesCategory(game, game.category), true);
+}
+const firstTwo = [
+  { id: 'a', href: '/games/a.html', category: 'thinking', legacyCategory: 'Trí tuệ' },
+  { id: 'b', href: '/games/b.html', category: 'thinking', legacyCategory: 'Xếp số' },
+];
+const historicCategory = selectGameCategory('Trí tuệ'.normalize('NFD'), firstTwo);
+assert.equal(historicCategory, 'Trí tuệ');
+assert.deepEqual(firstTwo.filter(game => gameMatchesCategory(game, historicCategory)).map(({ id }) => id), ['a']);
+assert.deepEqual(firstTwo.filter(game => gameMatchesCategory(game, 'thinking')).map(({ id }) => id), ['a', 'b']);
+assert.equal(nextGameInCategory({ ...firstTwo[0] }, firstTwo)?.id, 'b');
+assert.equal(nextGameInCategory(firstTwo[1], firstTwo)?.id, 'a');
+assert.equal(nextGameInCategory({ id: 'c', category: 'sports' }, firstTwo, '/games/a.html')?.id, 'a');
+assert.equal(nextGameInCategory({ id: 'c', category: 'sports' }, firstTwo, '/games/retired.html'), undefined);
+
 const sitemap = readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8');
 const linkedGames = LISTED_GAMES.map(game => [
   game.id,

@@ -1,3 +1,4 @@
+import { syncGameCategoryPages } from './build-game-category-pages.mjs';
 import { toArticleListing } from '../data/article-listing.js';
 import { syncGameSharedStyles } from './build-game-shared-styles.mjs';
 import { validateStoryTechniques } from '../tools/proper-names/validate-techniques.mjs';
@@ -465,6 +466,7 @@ async function main() {
     assert.equal((await marked([text], ['Tạ Lưu']))[0].length, 2);
   });
 
+  await check('Game category labels, links and cache pins', () => syncGameCategoryPages(root, { check: true }));
   await check('Game shared stylesheet revisions', () => syncGameSharedStyles(root, { check: true }));
   console.log('Site checks passed.');
 }

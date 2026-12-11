@@ -4,7 +4,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T07:20:05+00:00",
     title: "Hứng mưa",
     description: "Di chuyển xô để hứng mưa và tránh tia sét trong 60 giây.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/hung-mua.html",
     cover: `
       <span class="hung-mua-cover">
@@ -17,7 +18,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T07:02:33+00:00",
     title: "Kéo co",
     description: "Kéo dây về phía đội bạn để thắng hai hiệp. Chọn bấm nhanh hoặc kéo theo nhịp, mỗi đợt chỉ cần một lần bấm.",
-    category: "Phản xạ",
+    category: "sports",
+    legacyCategory: "Phản xạ",
     href: "/games/keo-co.html",
     cover: `
       <span class="keo-co-cover">
@@ -30,7 +32,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T06:31:57+00:00",
     title: "Đào vàng",
     description: "Canh móc để kéo vàng, kim cương và túi bí ẩn. Kiếm đủ tiền trong 60 giây, mua đồ giữa ải rồi xuống mỏ mới.",
-    category: "Phản xạ",
+    category: "arcade_classic",
+    legacyCategory: "Phản xạ",
     href: "/games/dao-vang.html",
     cover: `
       <img class="game-thumb-img" src="/assets/images/games/dao-vang-classic/cover.svg" alt="" width="320" height="220" loading="lazy">
@@ -42,7 +45,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T06:08:53+00:00",
     title: "Trốn tìm",
     description: "Đọc gợi ý và tìm đúng chỗ trốn trong 15 giây mỗi vòng.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/tron-tim.html",
     cover: `
       <span class="tron-tim-cover">
@@ -56,7 +60,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T05:54:21+00:00",
     title: "Đoán nghề",
     description: "Đọc ba gợi ý và chọn đúng nghề trong 15 giây mỗi vòng.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/doan-nghe.html",
     cover: `
       <span class="doan-nghe-cover">
@@ -69,7 +74,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T05:37:32+00:00",
     title: "Lắc xí ngầu",
     description: "Đoán tổng điểm của ba viên xí ngầu là Tài hay Xỉu trong 10 lượt.",
-    category: "May rủi",
+    category: "arcade_classic",
+    legacyCategory: "May rủi",
     href: "/games/lac-xi-ngau.html",
     cover: `
       <span class="lac-xi-ngau-cover">
@@ -82,7 +88,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T05:22:32+00:00",
     title: "Xoay hình",
     description: "Xoay từng mảnh của lưới 3×3 để ghép lại bức tranh phong cảnh.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/xoay-hinh.html",
     cover: `
       <span class="xoay-hinh-cover">
@@ -95,7 +102,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T05:10:45+00:00",
     title: "Đếm sao",
     description: "Đếm số sao trước khi bầu trời tối đi và thử trí nhớ qua 10 vòng.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/dem-sao.html",
     cover: `
       <span class="dem-sao-cover">
@@ -108,7 +116,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T04:54:56+00:00",
     title: "Gõ phím",
     description: "Gõ hoặc chạm vào chữ cái đang rơi trước khi chúng chạm đáy trong ván chơi 60 giây.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/go-phim.html",
     cover: `
       <span class="go-phim-cover">
@@ -121,7 +130,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T04:40:11+00:00",
     title: "Gõ trống",
     description: "Gõ nốt đúng nhịp trên bốn làn. Luyện chậm có đếm nhịp vào hoặc thử thách 10 lượt tăng tốc.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/go-trong.html",
     cover: `
       <span class="go-trong-cover">
@@ -134,7 +144,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T04:20:18+00:00",
     title: "Đập bong bóng",
     description: "Đập bong bóng thường và bong bóng vàng, tránh bong bóng gai trong 60 giây.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/dap-bong-bong.html",
     cover: `
       <span class="dap-bong-bong-cover">
@@ -147,7 +158,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T04:05:29+00:00",
     title: "Đoán màu",
     description: "Chọn màu mực của từ đang hiện trong mười vòng đếm ngược.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/doan-mau.html",
     cover: `
       <span class="doan-mau-cover">
@@ -160,7 +172,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T03:51:08+00:00",
     title: "Xếp bóng",
     description: "Chuyển bóng giữa sáu ống để gom những quả cùng màu vào từng ống.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/xep-bong.html",
     cover: `
       <span class="xep-bong-cover">
@@ -173,7 +186,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T03:42:45+00:00",
     title: "Ném bóng rổ",
     description: "Chỉnh góc và lực để ném bóng vào rổ từ nhiều vị trí trong 10 lượt.",
-    category: "Phản xạ",
+    category: "sports",
+    legacyCategory: "Phản xạ",
     href: "/games/nem-bong-ro.html",
     cover: `
       <span class="nem-bong-ro-cover">
@@ -186,7 +200,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T03:32:42+00:00",
     title: "Tìm số khác",
     description: "Tìm số khác trong lưới 5×5 trước khi hết 15 giây mỗi vòng.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/tim-so-khac.html",
     cover: `
       <span class="tim-so-khac-cover">
@@ -200,7 +215,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T03:22:10+00:00",
     title: "Hứng sao",
     description: "Di chuyển giỏ để hứng sao và tránh đá rơi trong 60 giây.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/hung-sao.html",
     cover: `
       <span class="hung-sao-cover">
@@ -213,7 +229,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T03:07:40+00:00",
     title: "Xếp chữ",
     description: "Xếp từ tiếng Việt từ bảy chữ cái và ghi điểm trong 60 giây.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/xep-chu.html",
     cover: `
       <span class="xep-chu-cover">
@@ -228,7 +245,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T02:50:36+00:00",
     title: "Đếm nhanh",
     description: "Đếm đồ vật và chọn đáp án đúng trong 10 giây mỗi câu.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/dem-nhanh.html",
     cover: `
       <span class="dem-nhanh-cover">
@@ -241,7 +259,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T02:34:48+00:00",
     title: "Nhảy lò cò",
     description: "Canh nhịp nhảy qua ô trống và chướng ngại để đi xa nhất có thể.",
-    category: "Phản xạ",
+    category: "arcade_classic",
+    legacyCategory: "Phản xạ",
     href: "/games/nhay-lo-co.html",
     cover: `
       <span class="nhay-lo-co-cover">
@@ -254,7 +273,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T02:11:05+00:00",
     title: "Nối sao",
     description: "Bấm các ngôi sao theo thứ tự tăng dần để nối 5 chòm sao trong 90 giây.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/noi-sao.html",
     cover: `
       <span class="noi-sao-cover">
@@ -267,7 +287,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T01:56:11+00:00",
     title: "Phi ngựa",
     description: "Giữ nhịp phi nước đại và nhảy qua rào để lập kỷ lục quãng đường.",
-    category: "Đua",
+    category: "sports",
+    legacyCategory: "Đua",
     href: "/games/phi-ngua.html",
     cover: `
       <span class="phi-ngua-cover">
@@ -280,7 +301,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T01:47:02+00:00",
     title: "Tìm bi nặng",
     description: "Dùng tối đa hai lần cân để tìm viên bi nặng hơn trong chín viên bi.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/tim-bi-nang.html",
     cover: `
       <span class="tim-bi-nang-cover">
@@ -293,7 +315,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T01:30:39+00:00",
     title: "Nối ống",
     description: "Xoay các đoạn ống để dẫn nước từ nguồn đến đích trong 60 giây.",
-    category: "Xếp hình",
+    category: "thinking",
+    legacyCategory: "Xếp hình",
     href: "/games/noi-ong.html",
     cover: `
       <span class="noi-ong-cover">
@@ -306,7 +329,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T01:19:10+00:00",
     title: "Bắn bóng bay",
     description: "Bắn bóng bay để ghi điểm và tránh bom trong 60 giây.",
-    category: "Phản xạ",
+    category: "shooting",
+    legacyCategory: "Phản xạ",
     href: "/games/ban-bong-bay.html",
     cover: `
       <span class="ban-bong-bay-cover">
@@ -319,7 +343,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T01:09:41+00:00",
     title: "Tìm kho báu",
     description: "Dựa vào gợi ý nóng, ấm, lạnh để tìm năm rương kho báu trên lưới 8 × 8.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/tim-kho-bau.html",
     cover: `
       <span class="tim-kho-bau-cover">
@@ -332,7 +357,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T00:58:07+00:00",
     title: "Bắt bướm",
     description: "Bắt bướm ghi điểm và tránh chạm vào ong trong 60 giây.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/bat-buom.html",
     cover: `
       <span class="bat-buom-cover">
@@ -345,7 +371,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T00:40:53+00:00",
     title: "Nhớ hình",
     description: "Ghi nhớ vị trí các hình rồi lật thẻ để tìm đủ tám cặp trước khi hết giờ.",
-    category: "Trí nhớ",
+    category: "thinking",
+    legacyCategory: "Trí nhớ",
     href: "/games/nho-hinh.html",
     cover: `
       <span class="nho-hinh-cover">
@@ -358,7 +385,8 @@ export const GAMES = [
     releasedAt: "2026-12-03T00:14:48+00:00",
     title: "Xếp domino",
     description: "Nối các đầu domino có cùng số chấm và đánh hết quân trước máy.",
-    category: "Xếp hình",
+    category: "thinking",
+    legacyCategory: "Xếp hình",
     href: "/games/xep-domino.html",
     cover: `
       <span class="xep-domino-cover">
@@ -371,7 +399,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T23:47:53+00:00",
     title: "Đoán hình",
     description: "Nhìn từng mảnh ghép hiện ra và đoán hình trong 15 giây để ghi điểm.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/doan-hinh.html",
     cover: `
       <span class="doan-hinh-cover">
@@ -384,7 +413,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T23:35:34+00:00",
     title: "Nhảy dây",
     description: "Canh lúc dây chạm đất để nhảy qua, ghi điểm và theo kịp nhịp dây ngày càng nhanh.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/nhay-day.html",
     cover: `
       <span class="nhay-day-cover">
@@ -397,7 +427,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T23:23:18+00:00",
     title: "Nối chữ",
     description: "Nối từ tiếng Việt theo chữ cái cuối và ghi điểm trong 10 lượt, mỗi lượt 20 giây.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/noi-chu.html",
     cover: `
       <span class="noi-chu-cover">
@@ -410,7 +441,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T23:08:01+00:00",
     title: "Chặt trái cây",
     description: "Vuốt chém trái cây đang bay và tránh bom để ghi điểm trong 60 giây.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/chat-trai-cay.html",
     cover: `
       <span class="chat-trai-cay-cover">
@@ -423,7 +455,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T22:54:08+00:00",
     title: "Tìm điểm khác",
     description: "So sánh hai bức tranh và tìm đủ năm điểm khác nhau trong 90 giây.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/tim-diem-khac.html",
     cover: `
       <span class="tim-diem-khac-cover">
@@ -436,7 +469,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T22:30:45+00:00",
     title: "Ô ăn quan",
     description: "Chọn hướng rải, ăn quân qua ô trống và tính đường bổ sung dân để ghi nhiều điểm hơn máy.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/o-an-quan.html",
     cover: `
       <span class="o-an-quan-cover">
@@ -450,7 +484,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T22:19:44+00:00",
     title: "Câu cá",
     description: "Canh lúc phao chìm để câu cá và ghi nhiều điểm nhất trong 10 lượt.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/cau-ca.html",
     cover: `
       <span class="cau-ca-cover">
@@ -463,7 +498,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T22:02:53+00:00",
     title: "Tháp Hà Nội",
     description: "Chuyển bốn đĩa từ cọc trái sang cọc phải mà không đặt đĩa lớn lên đĩa nhỏ.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/thap-ha-noi.html",
     cover: `
       <span class="thap-ha-noi-cover">
@@ -476,7 +512,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T21:54:52+00:00",
     title: "Tìm chữ",
     description: "Tìm từ tiếng Việt trên ba bàn 8×8, từ hàng thẳng đến chữ chéo và ngược. Dùng một gợi ý nếu cần, đổi lại mất 15 giây.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/tim-chu.html",
     cover: `
       <span class="tim-chu-cover">
@@ -489,7 +526,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T21:44:55+00:00",
     title: "Đoán số",
     description: "Tìm số bí mật từ 1 đến 100 trong 7 lượt dựa vào gợi ý cao hơn hoặc thấp hơn.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/doan-so.html",
     cover: `
       <span class="doan-so-cover">
@@ -502,7 +540,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T21:36:47+00:00",
     title: "Ném phi tiêu",
     description: "Canh lúc bia chạy ngang qua tâm ngắm để ghi điểm trong 10 lượt ném.",
-    category: "Phản xạ",
+    category: "sports",
+    legacyCategory: "Phản xạ",
     href: "/games/nem-phi-tieu.html",
     cover: `
       <span class="nem-phi-tieu-cover">
@@ -515,7 +554,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T21:05:37+00:00",
     title: "Oẳn tù tì",
     description: "Chọn Búa, Kéo hoặc Bao trong 3 giây để đấu với máy và nối chuỗi thắng.",
-    category: "Phản xạ",
+    category: "fun",
+    legacyCategory: "Phản xạ",
     href: "/games/oan-tu-ti.html",
     cover: `
       <span class="oan-tu-ti-cover">
@@ -528,7 +568,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T20:58:42+00:00",
     title: "Xếp màu",
     description: "Chuyển bóng giữa các ống để gom màu với ít nước đi nhất.",
-    category: "Xếp hình",
+    category: "thinking",
+    legacyCategory: "Xếp hình",
     href: "/games/xep-mau.html",
     cover: `
       <span class="xep-mau-cover">
@@ -541,7 +582,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T20:51:09+00:00",
     title: "Tính nhanh",
     description: "Tính nhẩm các phép cộng, trừ và nhân trong 10 giây mỗi câu để lập kỷ lục.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/tinh-nhanh.html",
     cover: `
       <span class="tinh-nhanh-cover">
@@ -554,7 +596,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T20:38:56+00:00",
     title: "Đố vui",
     description: "Vượt 15 câu đố tiếng Việt từ dễ đến khó. Cân nhắc quyền trợ giúp, mốc an toàn và lúc dừng để giữ điểm.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/do-vui.html",
     cover: `
       <span class="do-vui-cover">
@@ -567,7 +610,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T20:31:23+00:00",
     title: "Nối ba",
     description: "Đổi chỗ các ô kề nhau để nối ba ô cùng màu trở lên và ghi điểm trong 90 giây.",
-    category: "Xếp hình",
+    category: "thinking",
+    legacyCategory: "Xếp hình",
     href: "/games/noi-ba.html",
     cover: `
       <span class="noi-ba-cover">
@@ -582,7 +626,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T20:20:07+00:00",
     title: "Đoán chữ",
     description: "Đoán từ tiếng Việt gồm 5 chữ cái trong 6 lượt dựa vào màu gợi ý.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/doan-chu.html",
     cover: `
       <span class="doan-chu-cover">
@@ -596,7 +641,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T20:07:45+00:00",
     title: "Bắt bóng",
     description: "Di chuyển giỏ để hứng bóng ghi điểm và né bom khi bóng rơi ngày càng nhanh.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/bat-bong.html",
     cover: `
       <span class="bat-bong-cover">
@@ -609,7 +655,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T19:55:23+00:00",
     title: "Nhớ số",
     description: "Ghi nhớ dãy số rồi nhập lại đúng thứ tự khi dãy dài thêm qua mỗi vòng.",
-    category: "Trí nhớ",
+    category: "thinking",
+    legacyCategory: "Trí nhớ",
     href: "/games/nho-so.html",
     cover: `
       <span class="nho-so-cover">
@@ -622,7 +669,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T18:57:07+00:00",
     title: "Trượt số",
     description: "Trượt các ô trên lưới 4×4 để xếp đúng thứ tự từ 1 đến 15 với ít bước nhất.",
-    category: "Xếp hình",
+    category: "thinking",
+    legacyCategory: "Xếp hình",
     href: "/games/truot-so.html",
     cover: `
       <span class="truot-so-cover">
@@ -638,7 +686,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T18:47:23+00:00",
     title: "Nhảy vượt",
     description: "Canh nhịp nhảy qua chướng ngại vật và chạy xa nhất có thể khi tốc độ tăng dần.",
-    category: "Phản xạ",
+    category: "arcade_classic",
+    legacyCategory: "Phản xạ",
     href: "/games/nhay-vuot.html",
     cover: `
       <span class="nhay-vuot-cover"><i></i><i></i><i></i></span>
@@ -649,7 +698,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T18:40:18+00:00",
     title: "Đua xe",
     description: "Lái xe qua ba làn đường, né chướng ngại và nhặt xu để tăng điểm và tăng tốc.",
-    category: "Phản xạ",
+    category: "driving_racing",
+    legacyCategory: "Phản xạ",
     href: "/games/dua-xe.html",
     cover: `
       <span class="dua-xe-cover"><i></i><i></i><i></i></span>
@@ -660,7 +710,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T18:30:09+00:00",
     title: "Mê cung",
     description: "Tìm đường ra khỏi mê cung và thử phá kỷ lục thời gian ở từng độ khó.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/me-cung.html",
     cover: `
       <span class="me-cung-cover"><i></i><i></i><i></i><i></i><i></i></span>
@@ -671,7 +722,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T18:17:23+00:00",
     title: "Xếp tháp",
     description: "Canh đúng lúc thả từng khối để xây tháp cao nhất có thể.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/xay-thap.html",
     cover: `
       <span class="xay-thap-cover"><i></i><i></i><i></i><i></i></span>
@@ -682,7 +734,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T18:07:12+00:00",
     title: "Simon",
     description: "Ghi nhớ và lặp lại dãy màu và âm thanh dài dần qua từng vòng.",
-    category: "Trí nhớ",
+    category: "thinking",
+    legacyCategory: "Trí nhớ",
     href: "/games/simon.html",
     cover: `
       <span class="simon-cover"><i data-color="green"></i><i data-color="red"></i><i data-color="yellow"></i><i data-color="blue"></i></span>
@@ -693,7 +746,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T18:01:14+00:00",
     title: "Đập chuột",
     description: "Đập chuột khi chúng trồi lên khỏi lỗ và ghi càng nhiều điểm càng tốt trong 30 giây.",
-    category: "Phản xạ",
+    category: "skill",
+    legacyCategory: "Phản xạ",
     href: "/games/dap-chuot.html",
     cover: `
       <span class="dap-chuot-cover">
@@ -711,7 +765,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T17:52:00+00:00",
     title: "Cờ caro",
     description: "Đấu với máy trên bàn 15×15 và xếp năm quân liên tiếp để thắng.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/co-caro.html",
     cover: `
       <span class="co-caro-cover"><i>O</i><i>X</i><i>X</i><i>X</i><i>X</i><i>X</i><i>O</i></span>
@@ -722,7 +777,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T17:45:00+00:00",
     title: "Sudoku",
     description: "Điền số từ 1 đến 9 sao cho mỗi hàng, cột và khối 3×3 đều đủ chín số.",
-    category: "Trí tuệ",
+    category: "thinking",
+    legacyCategory: "Trí tuệ",
     href: "/games/sudoku.html",
     cover: `
       <span class="sudoku-cover"><i>5</i><i>7</i><i>3</i><i>9</i><i>2</i><i>4</i></span>
@@ -733,7 +789,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T17:37:55+00:00",
     title: "Bắn gạch",
     description: "Đỡ bóng bằng thanh trượt để phá hết gạch trên màn.",
-    category: "Phản xạ",
+    category: "arcade_classic",
+    legacyCategory: "Phản xạ",
     href: "/games/ban-gach.html",
     cover: `
       <span class="ban-gach-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
@@ -744,7 +801,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T17:21:30+00:00",
     title: "Flappy",
     description: "Chạm hoặc nhấn phím để bay qua khe ống, càng bay xa càng khó.",
-    category: "Phản xạ",
+    category: "arcade_classic",
+    legacyCategory: "Phản xạ",
     href: "/games/flappy.html",
     cover: `
       <span class="flappy-cover"><i></i><i></i><i></i></span>
@@ -755,7 +813,8 @@ export const GAMES = [
     releasedAt: "2026-12-02T17:11:06+00:00",
     title: "Dò mìn",
     description: "Mở các ô an toàn, tránh mìn và cắm cờ để đánh dấu những ô nghi có mìn.",
-    category: "Trí tuệ",
+    category: "arcade_classic",
+    legacyCategory: "Trí tuệ",
     href: "/games/do-min.html",
     cover: `
       <span class="mine-cover"><i></i><i>1</i><i>⚑</i><i></i><i></i><i>2</i><i>1</i><i></i><i>1</i><i>⚑</i><i></i><i></i></span>
@@ -766,7 +825,8 @@ export const GAMES = [
     releasedAt: "2026-11-27T23:17:48+07:00",
     title: "Rắn săn mồi",
     description: "Điều khiển rắn ăn mồi để dài ra, càng ăn nhiều điểm càng cao — đừng cắn phải chính mình.",
-    category: "Phản xạ",
+    category: "arcade_classic",
+    legacyCategory: "Phản xạ",
     href: "/games/snake.html",
     cover: `
       <span class="cover-grid"><span class="cover-tail"></span><span class="cover-head"></span><span class="cover-food"></span></span>
@@ -778,7 +838,8 @@ export const GAMES = [
     releasedAt: "2026-11-30T10:05:17+00:00",
     title: "Lật thẻ nhớ",
     description: "Lật hai thẻ một lúc để tìm 8 cặp hình giống nhau, càng ít lượt và càng nhanh càng tốt.",
-    category: "Trí nhớ",
+    category: "thinking",
+    legacyCategory: "Trí nhớ",
     href: "/games/memory.html",
     cover: `
       <span class="memory-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
@@ -790,7 +851,8 @@ export const GAMES = [
     releasedAt: "2026-11-30T10:05:17+00:00",
     title: "2048",
     description: "Trượt các ô số để ghép hai số giống nhau thành số lớn hơn, chạm mốc 2048 để thắng.",
-    category: "Xếp số",
+    category: "thinking",
+    legacyCategory: "Xếp số",
     href: "/games/2048.html",
     cover: `
       <span class="tile-cover"><i>2</i><i>4</i><i>8</i><i>16</i></span>
@@ -802,7 +864,8 @@ export const GAMES = [
     releasedAt: "2026-11-30T12:07:39+00:00",
     title: "Tetris",
     description: "Xếp các khối rơi thành hàng ngang đầy để xóa hàng và ghi điểm, đừng để khối chạm nóc.",
-    category: "Xếp hình",
+    category: "arcade_classic",
+    legacyCategory: "Xếp hình",
     href: "/games/tetris.html",
     cover: `
       <span class="tetris-cover"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>

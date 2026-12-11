@@ -1,5 +1,6 @@
+import { gameCategoryLabel, nextGameInCategory } from '../../../data/game-categories.js?v=92c7901d6709';
 import { restoreLibraryReturn } from '../catalog/return-link.js';
-import { GAMES, LISTED_GAMES } from '../../../data/games.js?v=18eca6b5a00b';
+import { GAMES, LISTED_GAMES } from '../../../data/games.js?v=a2f668c12dac';
 import { gameCategoryUrl } from '../catalog/category-url.js';
 
 // Hằng dùng chung giữa các game — mỗi giá trị chỉ định nghĩa ở đây.
@@ -46,8 +47,10 @@ export function recordGamePlay(game) {
   if (played) played.hidden = false;
 }
 
-function linkCategory(game, meta, category) {
-  const href = gameCategoryUrl(category);
+function linkCategory(game, meta, id) {
+  const category = gameCategoryLabel(id);
+  if (!category) return;
+  const href = gameCategoryUrl(id);
   const categoryLink = () => {
     const anchor = document.createElement('a');
     anchor.href = href;
@@ -55,20 +58,19 @@ function linkCategory(game, meta, category) {
     anchor.className = 'game-category-link';
     return anchor;
   };
+  const reconcile = (element, replace) => {
+    if (element?.matches('a.game-category-link')) {
+      // Keep the static anchor in place, including its focus.
+      if (element.getAttribute('href') !== href) element.href = href;
+      if (element.textContent !== category) element.textContent = category;
+    } else {
+      replace(categoryLink());
+    }
+  };
   const chip = meta.firstElementChild;
-  if (chip?.matches('a.game-category-link')) {
-    // Preserve the static element and its focus while reconciling registry data.
-    if (chip.getAttribute('href') !== href) chip.href = href;
-    if (chip.textContent !== category) chip.textContent = category;
-  } else {
-    chip?.replaceWith(categoryLink());
-  }
-
-  // Each game's last crumb is the current page. Leave the other navigation
-  // intact; only upgrade the category crumb that is plain text.
-  const current = game.querySelector('.game-breadcrumb li[aria-current="page"]');
-  const crumb = current?.previousElementSibling;
-  if (crumb?.matches('li') && !crumb.querySelector('a')) crumb.replaceChildren(categoryLink());
+  if (chip) reconcile(chip, link => chip.replaceWith(link));
+  const crumb = game.querySelector('.game-breadcrumb li[aria-current="page"]')?.previousElementSibling;
+  if (crumb?.matches('li')) reconcile(crumb.firstElementChild, link => crumb.replaceChildren(link));
 }
 
 function addGameGuide(game, metadata) {
@@ -103,7 +105,7 @@ function addGameGuide(game, metadata) {
 }
 
 function initGamePage(game) {
-  const { gameId, sameCategory, nearbyGames } = game.dataset;
+  const { gameId } = game.dataset;
   const metadata = GAMES.find(entry => entry.id === gameId);
   const playArea = game.querySelector('.play-area');
   const canvas = playArea?.querySelector(':scope > canvas[width][height]');
@@ -216,18 +218,7 @@ function initGamePage(game) {
     else location.reload();
   });
 
-  const categoryGames = metadata ? LISTED_GAMES.filter(entry => entry.category === metadata.category) : [];
-  const upcoming = categoryGames.length > 1
-    ? categoryGames[(categoryGames.indexOf(metadata) + 1) % categoryGames.length]?.href
-    : null;
-  const legacy = (sameCategory || nearbyGames || '').split(' ')
-    .find(slug => slug !== gameId && LISTED_GAMES.some(entry => entry.id === slug));
-  // Assign a real URL up front for keyboard, context-menu and new-tab use.
-  // Do not sample Math.random() here: it can change the actual game's opening.
-  if (upcoming || legacy) next.href = upcoming ?? `/games/${legacy}.html`;
-  else if (GAMES.some(entry => entry.listed === false && entry.href === next.getAttribute('href'))) {
-    next.href = '/games/';
-  }
+  if (metadata) next.href = nextGameInCategory(metadata, LISTED_GAMES, next.getAttribute('href'))?.href ?? '/games/';
 
   // Keep touch controls outside the board reachable in fullscreen.
   const fullscreen = toolbar.querySelector('.game-fullscreen');
