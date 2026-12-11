@@ -335,13 +335,13 @@ function finish(now) {
   }
   if (!records.has(size) || elapsed < records.get(size)) {
     records.set(size, elapsed);
-    updateRecord();
     try {
       localStorage.setItem(recordKey(size), String(elapsed));
     } catch {
       // Kỷ lục vẫn được giữ trong phiên chơi.
     }
   }
+  updateRecord();
 
   state = 'won';
   overlay.dataset.gameState = 'result';
