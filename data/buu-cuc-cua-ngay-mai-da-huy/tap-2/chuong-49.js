@@ -22,3 +22,18 @@ export const CHUONG = {
     "Người vợ hỏi mẹ mình nếu tới quầy có bị chỉ đi không. Vân nói cô chưa báo được, không biết Hạnh đang nói với ai. Câu trả lời làm chị lo hơn, nhưng cô không đổi nó thành một lời yên tâm sai. Họ nhờ người phụ trách giữ việc cần chuyển ấy ở bàn đang có người, chờ kênh thật mở lại. Ngoài cửa, ghế vẫn nhìn thấy từ trường; hôm nay một chỗ ngồi có thật đã trở thành chỗ phải quay về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân dừng trên nền phía trường khi thấy dải gạch đã bị bùn che mất một đoạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

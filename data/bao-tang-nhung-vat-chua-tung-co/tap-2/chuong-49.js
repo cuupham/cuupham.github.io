@@ -28,3 +28,18 @@ export const CHUONG = {
     "Họ đối nắp của đơn mới. Khi Tấn hỏi có khớp chưa, Dư không đáp từ xa. Anh nhìn đúng mép, thử trong điều kiện của vật mới rồi nói phần mình thấy. Lời sửa mang tên anh đã đi; bàn tay anh trở lại một công việc cũng phải chịu được câu hỏi cụ thể như thế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn chỉ một chỗ giữa trang, còn Dư sửa lại lời dẫn để đứng tên mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
