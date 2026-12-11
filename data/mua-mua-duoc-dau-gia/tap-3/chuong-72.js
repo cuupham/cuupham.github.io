@@ -30,3 +30,18 @@ export const CHUONG = {
     "Duyên dựng chiếc ghế người đọc sát bàn thay vì sát cửa khu máy. Chị hỏi có vướng lối không; Nghi dịch tập sổ sang để chừa đường. Chiều khép lại bằng một chỗ ngồi dùng được, không bằng một ca làm kéo dài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên dựng ghế sát bàn; Hà Nghi dịch tập sổ để lối đi không bị vướng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

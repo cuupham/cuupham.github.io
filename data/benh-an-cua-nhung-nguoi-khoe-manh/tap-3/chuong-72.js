@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi anh quay lên bảng giao khay, Hảo đã đứng đúng chỗ mọi hôm. Anh nói lần sau muốn xin xem tiếp phải đặt giờ khác. Bà đưa bút ký, nghe xong mới nhấc tay khỏi cuốn sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra cửa kho, Tâm giữ bản chép bằng hai tay cho khỏi gió, còn Hảo cài lại dây bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

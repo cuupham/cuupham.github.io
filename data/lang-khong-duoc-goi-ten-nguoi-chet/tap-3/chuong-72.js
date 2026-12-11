@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sáng mai có giờ và điểm dừng, chưa có tọa độ cũ. Hựu được trở về ván của mình, Đào được quay lại cùng con bất cứ lúc nào. Thêu buộc túi bút, thấy chuyến đi ít hứa hẹn hơn điều cô từng muốn đem tới cho chị, nhưng đủ rõ để thực sự đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hựu chặn tờ nhắn bằng miếng gỗ rồi thu mạt ván; Thêu đứng chờ ngoài tầm chổi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

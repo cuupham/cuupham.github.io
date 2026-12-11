@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối, An xin cha giữ giúp chỗ phơi túi tới sáng; cô còn phần bài đọc lịch. Anh buộc lại đầu dây phơi cho khỏi trượt, không nhận thêm việc của con. Trong bìa, phiếu bộ chuyển vẫn chưa có dấu thanh toán. Ngoài bảng, ngày ba mươi hai đã được ga ký, và không ai phải ngủ dưới một đề nghị mua toa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và người giữ bản phản đối sửa mép tờ giấy bị quăn rồi né sang để bà cụ xem lịch phát phần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

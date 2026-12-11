@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi Dư khép cửa ngăn chứa phần thử, tấm lót vẫn ở nguyên chỗ. Đất chưa nung, chữ MỚI chưa thành một món đem đi giải thích cho hũ thật. Anh tắt đèn, để công mới trong cuốn ghi và câu hỏi ảnh trong điện thoại, không lấy việc này trả hộ việc kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch072.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đưa chiếc bát thường cuối cùng cho Dư trong lúc hai người rửa bát ở xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch072-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
