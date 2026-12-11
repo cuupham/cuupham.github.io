@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi người phụ trách trở ra, ông thấy hai cửa vẫn có người giữ. Vân báo điều đã đổi cùng điều chưa giải, Tần nói lượt của mình đã kết. Không con gà nào thoát trong lần chuyển này, nhưng cái giá còn trên ngón tê, lưng ngồi lệch và khoảng khô đang hẹp; họ đã giữ được hai chiếc cửa mà không cần một người bỏ việc đang làm để chạy tới cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chồng ngồi xoa ngón tay sau khi Tần giữ cửa lồng thay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

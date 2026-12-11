@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu đặt tờ cạnh bản không có mũi tên, thấy hai chỗ trống khác nhau. Một chỗ không có quan hệ đủ chứng; một chỗ không có sự đồng ý mới. Cô giữ cả hai, rồi đứng dậy nhường bàn cho mẹ con chị ăn bữa đã nấu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch088.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đẩy cây bút tới khi nhờ Nhiêu đọc bản chép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch088-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
