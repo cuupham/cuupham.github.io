@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở nhà, người vừa đi về lấy tờ hẹn cũ ra khỏi bìa rồi thử gấp tờ mới theo nếp khác để dễ phân biệt. Mẩu vé còn nằm dưới đáy túi. Họ cất nó ở chỗ có thể lấy ra nếu lần tới cần nhắc đúng chuyến đã đi về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đi khám đặt lại tờ mời trên quầy, giữ tờ hẹn chăm sóc để kịp chuyến về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

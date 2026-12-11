@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chủ sân cho họ nói nốt rồi khép bớt cánh cổng. Người mẹ chào con, rời phần sân nhìn được về hướng quầy với người khách may cũng nói về đó. Vân và chị đứng tới khi không còn thấy, không ghi đã tới quầy. Hai mẹ con đã nghe nhau, và mỗi người vẫn phải chịu phần đường không thể bước hộ người kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch069.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần đưa hai tay giữ cửa lồng trong khi người chồng vẫn chưa buông tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch069-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
