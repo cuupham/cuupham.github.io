@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tới giờ tiếp, họ đem hai cái ghế vào phòng nhỏ. Một chỗ cho người kể, một chỗ để họ đặt giấy nếu muốn tự mở. Ngoài cửa, người ở quầy lật mặt có số ra cho người đi ngang thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm và Hảo mang hai ghế vào phòng nhỏ, chừa một chỗ cho người kể và một chỗ đặt giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

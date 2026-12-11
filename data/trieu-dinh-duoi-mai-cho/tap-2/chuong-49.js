@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khuê ghi người đứng nhận gạo trước khi về. Cậu giữ lại một mảnh dây đỏ bà gửi, buộc ở quai rá mình. Nếu sáng mai phải đem rá không về nhà, cậu vẫn biết cái túi nào đang đợi bên kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gửi lấy gạo từ trong túi đã mở, còn người bán cơm xem hạt trong lòng tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

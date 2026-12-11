@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu theo sau, để bàn cho Sản thu giấy. Cô đã định tìm câu giải thích đủ dài khiến không ai hiểu lầm nữa. Ông chỉ có thể giữ cách ghi và câu trả lời của mình; từ ngày mai, đó mới là việc họ có thể xem ông làm được hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch049.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt tờ nhận công của mình cạnh phần chi bữa đưa ngói để ông Sản đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch049-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
