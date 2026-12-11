@@ -27,3 +27,18 @@ export const CHUONG = {
     "Gói xôi rỗng nằm trong túi rác ngoài hiên. Dư khép bản nhòe vào cuối bìa, giữ vết lỗi nhỏ ấy cùng bản rõ. Một buổi lấy bắt đầu bằng người thật tới đúng phần, và lần này anh không cần ai ký thêm vào ngày họ chưa có mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mang hai gói xôi và trao một gói cho Tấn dưới hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

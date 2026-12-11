@@ -23,3 +23,18 @@ export const CHUONG = {
     "Chồng chị thở mạnh, cười một tiếng ngắn. Không ai ghép phong bì ấy với thư cuối còn trong ngăn túi Vân. Một người đã nhận thư của mình; một quầy đã nhận lời nhắn; người con bà An chưa được báo. Nói rõ từng phần, họ biết tin vui vừa tới dừng chính xác ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch083.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu báo với bà An rằng lời nhắn đã tới quầy nhưng chưa tới người con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch083-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
