@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nhạn lấy chổi quét vệt giữa lối, giữ lại đầu vạch dưới vách. Cô ghi khoảng cách vào sổ rồi cất tờ đo; chưa có cây thật, chưa ai phải nhường cửa cho nó, và tiền kéo vẫn chờ một cây đủ dài, không nứt thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Nhạn đặt mẩu dăm cũ vào lòng bàn tay người thợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

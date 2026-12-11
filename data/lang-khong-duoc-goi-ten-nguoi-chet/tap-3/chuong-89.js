@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối xuống ngoài cửa. Cô cất giấy rồi ăn cùng hai mẹ con, không nhắc phải gấp trước khi ai đó quyết định hộ. Tờ của Đào đã có lời đủ rõ cho hôm nay; phần chưa biết còn đó, không được phép lấy quyền chị đang giữ làm vật đặt cọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch089.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đặt tờ ngắn xuống bên ngoài bao phả khi Thêu tới báo việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch089-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
