@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha nhận bản sao, bàn tay nặng sau ca kho vì đã siết dụng cụ suốt buổi. Anh giao phần khiêng túi cho người còn ca, nghỉ trước lúc về khu chờ. Phanh giữ được đã lấy đi số công có thể đổi thành một buổi nghỉ; anh mang về bữa đã trả riêng, không mang thêm một người phải mắc nợ vì không theo mình sửa. Trên nhãn mới vẫn còn dòng chưa chấp thuận ghép đoàn, nằm ngay dưới phần đạt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kiểm đặt hai bản kết quả cạnh nhau để trả đúng phạm vi kiểm tra cho Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

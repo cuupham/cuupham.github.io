@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đứng khi khoảng chân đã thoáng, nhường đúng ghế của mình. Tần ngồi xuống với cốc đã trả, không mang thêm món nào được sửa. Vân ở gần cha, để khoảng im sau lời không hẹn tồn tại. Một buổi chiều bớt lời hứa vẫn còn người phải chịu trách nhiệm với những lời cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ghi nguồn vào sổ, còn Tần nhắc cô không ghi rằng anh sẽ trực cổng cả buổi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

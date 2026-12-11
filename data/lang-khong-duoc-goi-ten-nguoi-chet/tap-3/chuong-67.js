@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bàn được lau trước bữa trưa. Tờ nháp có đường cong vẫn ở tay Thêu; cô ghi chữ nháp lên rồi cất riêng. Hai lời kể đã gặp nhau và không nhập thành một. Khoảng trống giữa chúng đủ rộng cho người còn sống đứng vững, chưa phải quãng sông đã được đo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt hai tờ giấy trắng riêng trước Hựu và Nhiêu để mỗi người giữ lời kể của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

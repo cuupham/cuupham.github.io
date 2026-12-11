@@ -25,3 +25,18 @@ export const CHUONG = {
     "“Người thay chưa nhận, sổ công chưa ghi,” họ nói lúc gác máy, đặt mẩu giờ cạnh chỗ người nhà hay để chìa. Mẩu giấy nằm riêng, không lẫn với tờ lịch khám họ chưa nhận. Bây giờ họ có cái để đem hỏi, đủ rõ cho mọi người cùng hiểu sẽ phải nhường nhau phần nào cho rõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở nhà, hai người đặt mẩu giờ làm cạnh tờ lịch để so phần thời gian còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

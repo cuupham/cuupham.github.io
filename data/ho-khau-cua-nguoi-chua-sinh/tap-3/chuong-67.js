@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên ghi việc cần trả: bản nguồn, cách chuyển nghĩa và người có quyền xác nhận kết quả. Cô đã biết chỗ phải hỏi cụ thể hơn. Không còn chỉ hỏi người ký ở đâu, mà hỏi một hành động nhỏ của người sống đã bị đưa sang cột nghĩa nào trước khi tới chỗ ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch067.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách chỉ dòng dùng để ghi việc đã phát thư rồi mở trang dự thảo cho Miên đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch067-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
