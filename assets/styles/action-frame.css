@@ -1,0 +1,202 @@
+/* Opt-in layout for the five action canvases. The inner play surface and
+   canvas keep their games' original input boundaries and intrinsic ratios. */
+.game-page:has(> .action-frame-game) { padding-block-start: .5rem; }
+.game.action-frame-game[data-game-frame] {
+  --game-frame-max: 74rem;
+  --game-inline-limit: var(--game-frame-max);
+  --action-viewport-room: calc(16rem + var(--action-extra, 0px));
+  --action-height: max(var(--action-min-height, 12rem), calc(100svh - var(--action-viewport-room)));
+  --action-board: min(var(--action-limit, 52rem), calc(var(--action-height) * var(--action-ratio)));
+  --game-cta-height: var(--touch);
+  display: block;
+  inline-size: min(100%, var(--game-frame-max));
+}
+.action-frame-game.nhay-day-game { --action-ratio: 52 / 31; }
+.action-frame-game.nhay-lo-co-game { --action-ratio: 32 / 19; }
+.action-frame-game.nhay-vuot { --action-ratio: 2; --action-stats: 3; }
+.action-frame-game.phi-ngua-game {
+  --action-ratio: 32 / 19;
+  --action-extra: 4.5rem;
+  --game-frame-border: var(--horse-edge);
+  --game-frame-background: var(--horse-plate);
+}
+.action-frame-game.flappy { --action-ratio: 20 / 23; --action-stats: 2; --action-tools: 4; --action-limit: 36rem; }
+
+.game.action-frame-game[data-game-frame] > .game-frame {
+  --game-frame-width: calc(var(--action-board) + 2 * (var(--game-frame-padding, .375rem) + 1px));
+  grid-template: "title" auto "stats" auto "board" auto "tools" auto / minmax(0, 1fr);
+  align-items: start;
+  gap: var(--game-frame-gap, .375rem);
+  inline-size: min(100%, var(--game-frame-width));
+}
+.action-frame-game .game-breadcrumb { display: none; }
+.action-frame-game .game-frame > .game-heading {
+  clip-path: none;
+  position: static;
+  grid-area: title;
+  min-inline-size: 0;
+  justify-content: start;
+}
+.action-frame-game .game-heading h1 {
+  margin: 0;
+  font-size: clamp(1.125rem, 3.1vw, 2rem);
+  line-height: 1.15;
+  font-weight: var(--weight-ui, 600);
+  letter-spacing: normal;
+}
+.action-frame-game .game-frame > .action-board {
+  grid-area: board;
+  min-inline-size: 0;
+  max-inline-size: none;
+  margin: 0;
+}
+.action-frame-game .play-area > canvas { display: block; inline-size: 100%; block-size: auto; }
+
+.action-frame-game .game-frame > .action-stats {
+  grid-area: stats;
+  grid-template-columns: repeat(var(--action-stats, 4), minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--control-radius);
+}
+.action-frame-game .action-stats .stat-chip {
+  min-inline-size: 0;
+  min-block-size: 0;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  gap: .125rem;
+  padding: .375rem .125rem;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: center;
+}
+.action-frame-game .action-stats .stat-chip + .stat-chip { border-inline-start: 1px solid var(--game-frame-border, var(--line)); }
+.action-frame-game .action-stats .stat-chip > span {
+  font-size: .6875rem;
+  letter-spacing: normal;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.action-frame-game .action-stats output { font-variant-numeric: tabular-nums; line-height: 1.2; overflow-wrap: anywhere; }
+.action-frame-game .action-tools { grid-area: tools; display: grid; gap: .25rem; min-inline-size: 0; }
+.action-frame-game .game-toolbar {
+  grid-area: auto;
+  display: grid;
+  grid-template-columns: repeat(var(--action-tools, 3), minmax(var(--touch), 1fr));
+  align-items: stretch;
+  gap: .25rem;
+  margin: 0;
+}
+.action-frame-game .game-frame > .action-tools { grid-area: tools; }
+.action-frame-game .game-toolbar > :is(a, button) {
+  width: 100%;
+  min-inline-size: var(--touch);
+  min-block-size: var(--touch);
+  margin: 0;
+  padding: .125rem .25rem;
+  font-size: .8125rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+.nhay-day-game.action-frame-game .action-tools #jump { grid-area: auto; }
+.nhay-lo-co-game.action-frame-game #round-status {
+  grid-area: auto;
+  min-block-size: calc(2lh + .25rem);
+  margin: 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.action-frame-game .overlay-panel { max-inline-size: 100%; }
+.action-frame-game .game-end-record { display: none; }
+.action-frame-game .game-end-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  inline-size: min(100%, 16rem);
+  gap: .25rem;
+}
+.action-frame-game .game-end-links > a {
+  min-inline-size: 0;
+  min-block-size: var(--touch);
+  padding-inline: .25rem;
+  line-height: 1.2;
+  text-align: center;
+}
+.action-frame-game:not(.phi-ngua-game):has([data-game-end]:not([hidden]))
+  .game-toolbar > :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+
+.action-frame-game .game-frame-intro > :is(h2, h3) { margin-block: 0 .25rem; }
+.action-frame-game .game-frame-intro > p { margin-block: 0 .625rem; }
+.action-frame-game .game-frame-intro > .game-meta {
+  display: flex;
+  margin-block: 0 .5rem;
+}
+.action-frame-game .game-frame-intro > .game-meta > :not(.game-category-link),
+.action-frame-game .game-frame-intro > .game-objective { display: none; }
+
+@media (max-width: 39.99rem) {
+  .game-page:has(> .action-frame-game) { --gutter: .75rem; }
+  .action-frame-game.flappy .game-toolbar { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
+}
+
+@media (orientation: landscape) and (min-width: 35rem), (min-width: 60rem) {
+  .game.action-frame-game[data-game-frame] {
+    --action-rail: clamp(5.25rem, 14vw, 9.5rem);
+    --action-viewport-room: calc(5rem + var(--action-extra, 0px));
+    --game-cta-width: 8.5rem;
+  }
+  .game.action-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--action-board) + 2 * (var(--action-rail) + var(--game-frame-gap) + var(--game-frame-padding) + 1px));
+    --game-frame-gap: .25rem;
+    --game-frame-padding: .25rem;
+    grid-template: "title board tools" auto "stats board tools" 1fr /
+      var(--action-rail) minmax(0, 1fr) var(--action-rail);
+  }
+  .action-frame-game .game-frame > .action-stats { grid-template-columns: minmax(0, 1fr); }
+  .action-frame-game .action-stats .stat-chip + .stat-chip {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--game-frame-border, var(--line));
+  }
+  .action-frame-game .game-toolbar,
+  .action-frame-game.flappy .game-toolbar,
+  .action-frame-game.phi-ngua-layout:has([data-phase="finished"]) .game-toolbar {
+    grid-template-columns: minmax(var(--touch), 1fr);
+  }
+  .action-frame-game.phi-ngua-layout .game-toolbar > .game-fullscreen { grid-column: auto; }
+  .game.action-frame-game[data-game-frame]:fullscreen {
+    --action-viewport-room: calc(1.5rem + var(--action-extra, 0px));
+  }
+}
+
+@media (orientation: landscape) and (min-width: 48rem) {
+  .game.action-frame-game[data-game-frame]:not(:fullscreen) {
+    --action-viewport-room: calc(5.75rem + var(--action-extra, 0px));
+  }
+}
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .action-frame-game .game-heading h1 { font-size: 1.125rem; }
+  .action-frame-game .action-stats .stat-chip { padding-block: .25rem; }
+  .action-frame-game .action-stats output { font-size: 1rem; }
+  .action-frame-game .game-overlay { padding: .25rem; }
+  .action-frame-game .overlay-panel { gap: .25rem; padding: .375rem; }
+  .action-frame-game .game-overlay #game-status { font-size: 1rem; line-height: 1.2; }
+  .action-frame-game .game-overlay .overlay-sub { font-size: .8125rem; line-height: 1.25; }
+  .action-frame-game .game-end-links > a { font-size: .75rem; }
+  .action-frame-game.phi-ngua-game {
+    --action-extra: 5.75rem;
+    --action-min-height: 10rem;
+  }
+  .action-frame-game .phi-ngua-controls { margin-block-start: .25rem; }
+  .action-frame-game .phi-ngua-controls button { min-block-size: var(--touch); padding: .1875rem .25rem; font-size: .8125rem; }
+  .action-frame-game .phi-ngua-rhythm { gap: .375rem; margin-block-start: .25rem; font-size: .75rem; }
+  .action-frame-game.phi-ngua-layout #round-status:not(.sr-only) { padding: .25rem; font-size: .75rem; }
+}
+.game.action-frame-game[data-game-frame]:fullscreen {
+  overflow: auto;
+  padding: .5rem;
+}
