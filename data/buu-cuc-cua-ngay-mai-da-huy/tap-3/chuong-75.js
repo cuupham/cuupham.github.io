@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà An nhìn theo cháu tới cửa gian rồi thả tay khỏi vạt áo. Bà chưa nhận phong bì trong túi bưu tá. Nhưng lời về căn bếp của chính bà đã bớt đi một điều giấu, và lần này bà biết chính xác người mang nó chỉ được nhờ đưa tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu gái đọc bản nhắn cho bà An, còn Vân đứng lùi để hai bà cháu nhìn nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

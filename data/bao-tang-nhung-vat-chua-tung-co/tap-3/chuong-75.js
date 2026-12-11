@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi rời, anh nhìn khoảng sàn được giữ trống. Nó nhỏ hơn điều anh tưởng khi nghe hai chữ về kho, nhưng có chân giá không chòng chành trong lượt thử, lối đã đi và người chủ nhận chờ. Lần đầu ý định trả nhóm có một nơi đặt nhìn thấy được, dù hũ còn ở phòng bên kia thành phố."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đánh dấu chỗ dừng cạnh lối thử bằng thùng rỗng, còn Dư đứng ngoài lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

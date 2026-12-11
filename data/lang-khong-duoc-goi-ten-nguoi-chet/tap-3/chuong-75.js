@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối xuống, bàn được trả cho đường viền. Hai tờ vị trí vẫn rời nhau, nhưng không còn nằm chờ một cuộc ép nhớ tiếp. Thêu cất phần mình chép, nghe kim đi qua vải cạnh tiếng bếp; ngày mai một người giữ sổ sẽ được biết giới hạn của lời bến, chứ không được giao thêm chuyện của nhà này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch075.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tối xuống, Đào làm tiếp đường viền còn Thêu cất phần ghi chép của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch075-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
