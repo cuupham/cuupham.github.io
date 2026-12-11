@@ -232,7 +232,7 @@
 
 /* In phone landscape use the same rails, but protect cell legibility and
    fit both the topic and all six words alongside the square. */
-@media (orientation: landscape) and (min-width: 37rem) and (max-width: 51.99rem) and (max-height: 31rem) {
+@media (orientation: landscape) and (min-width: 35rem) and (max-width: 51.99rem) and (max-height: 31rem) {
   .tim-chu-game { --game-stage-compact: 51rem; }
 
   .tim-chu-game .game-stage {
@@ -249,7 +249,7 @@
   .tim-chu-game .game-stage-stats .stat-chip:nth-child(3) { border-inline-start: 0; }
 }
 
-@media (orientation: landscape) and (min-width: 37rem) and (max-height: 31rem) {
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
   .tim-chu-game .game-stage {
     grid-template:
       "identity play secondary" auto
@@ -266,6 +266,119 @@
   .tim-chu-game .overlay-panel,
   .tim-chu-game .game-overlay { gap: .375rem; padding: .5rem; }
   .tim-chu-game .game-overlay .overlay-sub { font-size: .875rem; }
+}
+
+/* The breadcrumb alone spends 52px here. Its category and help stay available
+   on the side while the board can use the short viewport instead. */
+@media (orientation: landscape) and (min-width: 35rem) and (max-width: 51.99rem) and (max-height: 21.5rem) {
+  .tim-chu-game { container-type: inline-size; }
+
+  @container (min-width: 29rem) {
+    .tim-chu-game .game-breadcrumb { display: none; }
+    .tim-chu-game .game-stage {
+      --tim-chu-board: clamp(194px, calc(100svh - 6rem), 15rem);
+      grid-template:
+        "identity play secondary" auto
+        "primary  play secondary" auto
+        "status   play secondary" 1fr
+        "status   play tools" auto
+        "guide    guide guide" auto
+        "legacy   legacy legacy" auto
+        / minmax(8.625rem, 1fr) minmax(0, var(--tim-chu-board)) minmax(8.625rem, 1fr);
+      gap: .25rem .375rem;
+    }
+
+    .tim-chu-game .game-heading h1 { font-size: 1.375rem; }
+    .tim-chu-game .game-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .1875rem;
+      margin: .125rem 0 0;
+    }
+    .tim-chu-game .game-meta > :not(:first-child, .game-guide-link) { display: none; }
+    .tim-chu-game .game-meta :is(.game-category-link, .game-guide-link) {
+      justify-content: center;
+      margin: 0;
+      padding: 0 .125rem;
+      text-align: center;
+      font-size: .75rem;
+      line-height: 1.15;
+      text-decoration: none;
+    }
+
+    .tim-chu-game .game-stage-stats.hud { padding: .25rem; gap: .125rem; }
+    .tim-chu-game .game-stage-stats .stat-chip { padding: .125rem; }
+    .tim-chu-game .game-stage-stats .stat-chip span { font-size: .6875rem; line-height: 1.25; }
+    .tim-chu-game .game-stage-stats .stat-chip output { font-size: 1rem; line-height: 1.25; }
+
+    .tim-chu-game .play-area { inline-size: 100%; }
+    .tim-chu-cell { font-size: clamp(1rem, 3.25vw, 1.375rem); line-height: 1; }
+    .tim-chu-words { padding: .375rem; }
+    .tim-chu-words-heading { display: grid; gap: .25rem; }
+    .tim-chu-words-heading h2 { font-size: .875rem; line-height: 1.2; }
+    .tim-chu-words-heading .tim-chu-hint { inline-size: 100%; padding: .125rem; font-size: .75rem; }
+    .tim-chu-game :is(.tim-chu-cell, #show-hint, #start) { -webkit-tap-highlight-color: transparent; }
+    .tim-chu-hint:not(:disabled):active { background: var(--accent-soft); }
+    .tim-chu-context { margin-block-start: .125rem; font-size: .75rem; overflow-wrap: anywhere; }
+    .tim-chu-words ul { gap: .1875rem; margin-block-start: .1875rem; }
+    .tim-chu-words li { min-block-size: 1.5rem; padding: .125rem; font-size: .75rem; }
+
+    .tim-chu-game .game-stage > [data-stage-slot="guide"] { display: contents; }
+    .tim-chu-game #round-result {
+      grid-area: status;
+      min-block-size: calc(4lh + .5rem);
+      padding: .25rem .375rem;
+      font-size: .75rem;
+      overflow-wrap: anywhere;
+    }
+    .tim-chu-game #legacy-record { grid-area: legacy; }
+    .tim-chu-game .game-guide { grid-area: guide; scroll-margin-block-start: 4.25rem; }
+    .tim-chu-game .game-toolbar {
+      grid-area: tools;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(44px, 1fr));
+      align-items: stretch;
+      gap: .1875rem;
+    }
+    .tim-chu-game .game-toolbar > :is(button, a) {
+      inline-size: 100%;
+      min-block-size: 44px;
+      margin: 0;
+      padding: .125rem;
+      font-size: .6875rem;
+      line-height: 1.2;
+      text-align: center;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+    .tim-chu-game:has(#game-overlay[data-game-state="result"]:not([hidden])) .game-toolbar [data-game-restart] {
+      visibility: hidden;
+    }
+
+    .tim-chu-game .game-overlay,
+    .tim-chu-game .overlay-panel { gap: .25rem; padding: .375rem; }
+    .tim-chu-game .overlay-panel { inline-size: 100%; }
+    .tim-chu-game #game-status { font-size: 1rem; line-height: 1.25; }
+    .tim-chu-game .game-overlay .overlay-sub { font-size: .75rem; line-height: 1.3; }
+    .tim-chu-game .game-overlay { --game-cta-height: 44px; }
+    .tim-chu-game #start { min-block-size: 44px; }
+    .tim-chu-game .game-end-record { display: none; }
+    .tim-chu-game .game-end-links a:not([data-game-next]) { display: none; }
+    .tim-chu-game .game-end-links > a { padding: .125rem .625rem; text-align: center; font-size: .75rem; }
+  }
+
+  /* At enlarged root text, fall back to normal flow rather than squeezing letters. */
+  @container (max-width: 28.99rem) {
+    .tim-chu-game .game-stage {
+      grid-template:
+        "identity" auto
+        "primary" auto
+        "secondary" auto
+        "play" auto
+        "guide" auto / minmax(0, 1fr);
+    }
+    .tim-chu-game .play-area { inline-size: 100%; }
+  }
 }
 
 .tim-chu-cover {
