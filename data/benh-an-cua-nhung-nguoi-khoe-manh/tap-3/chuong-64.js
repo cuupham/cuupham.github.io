@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi về nhà, Thu thấy có ít tiền lẻ ở đáy túi. Chị đặt lên bàn để sáng mai đi chợ. Hai đồng chạm nhau nghe rất rõ trong bếp vắng, đủ cho chị nhớ người kia đã phải ra tận bến chỉ để hỏi một con số."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch064.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Về nhà, Thu đặt hai đồng tiền lẻ lên bàn trong căn bếp vắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch064-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
