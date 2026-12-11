@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bản trả lời được ghim phẳng dưới tờ chẩn đoán cũ. Nó không mở cổng, nhưng đã trả một món nợ câu hỏi: có một bên nhận bàn việc, với ranh giới rõ. Phần việc kế tiếp của Kha nằm ở chỗ ranh giới ấy cắt ngang nét bút của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gạch đoạn vượt cổng trên bản kế hoạch, trước mặt người trực ga.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

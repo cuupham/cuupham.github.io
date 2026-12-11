@@ -23,3 +23,18 @@ export const CHUONG = {
     "Đi được mấy bước, bà hỏi có phải bỏ dép hỏng ở đấy là thêm việc cho chủ sân không. Vân đáp bà đã hỏi và được nhận chỗ để, nhưng không nhận chỗ mãi mãi. Người đàn bà gật, cầm chặt túi sổ. Bước chân kế tiếp của bà ngắn hơn; nó vừa với chiếc dép mượn và đoạn đường đang thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ nữ áo nâu chỉnh quai chiếc dép mượn khi đi thử trên nền khô dưới mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

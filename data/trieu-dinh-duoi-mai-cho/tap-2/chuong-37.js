@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi chiều người mua gõ lên cánh cửa ngoài. Hạnh đứng dậy lấy bát, nghe phía đường cao có tiếng Khuê nói với người khác rằng giờ ở mái và giờ ở nhà do hai người hẹn riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ Hạnh đưa miếng vải gấp vuông qua cửa trong để Đỗ Nhạn đặt cạnh bát đong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

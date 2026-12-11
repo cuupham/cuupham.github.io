@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh gấp bản giờ về túi, không nhận lời ấy thành khoản thanh toán. Lần này hai người rời phòng với hai mục tiêu khác nhau được viết rõ, thay vì cùng giữ một chỗ trống rồi chờ người kia tự nhường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt máy ở chế độ loa để An Kha cùng nghe Duyên nói về giới hạn ca kiểm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

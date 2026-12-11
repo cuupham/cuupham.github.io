@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lên đến đê, anh phải đứng chờ chiếc xe vừa qua để nghe lại tiếng xe đạp dưới dốc. Trên lưng tờ giấy, anh vẽ bằng hai nét bỏ dở đúng chỗ một người có thể biến mất khỏi tầm mắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đã đứng ngoài cạnh cọc trong khi người quản kho buộc dây lại và thử nút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
