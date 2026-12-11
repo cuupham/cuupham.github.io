@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chị đi trước khi xưởng tắt đèn. Dư tiễn tới ngõ, không nhờ thêm một vòng giao giấy miễn phí. Tiếng xe rời đi nghe bình thường hơn mọi chuyến trong ngày, nhưng một lời hứa treo đã thành tiền thật; những khoản còn lại nhờ vậy cũng không thể trốn sau chữ cảm ơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch093.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh rời xưởng trước giờ tắt đèn, Dư tiễn chị ra ngõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch093-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};
