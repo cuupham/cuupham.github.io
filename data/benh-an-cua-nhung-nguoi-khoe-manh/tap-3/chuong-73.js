@@ -29,3 +29,18 @@ export const CHUONG = {
     "Về đến nhà, ông lấy tờ hẹn ra khỏi túi áo. Mép giấy có vết tròn nhỏ nơi hòn sỏi đè; ông đặt nó cạnh chỗ để chìa khóa để lần tới còn nhớ hỏi trước việc gì phải giao bằng mắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thấy cháu đứng sau cổng, ông Lý đổi túi sang tay kia để nhận chiếc cặp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

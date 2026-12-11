@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài sân, người mua đã tự lo việc của mình. Trong kho, khoảng vừa trống chưa đủ rộng để đổi cả cách xếp. Họ dịch lại đúng một thùng theo giới hạn chồng đã có, rồi dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân cất nhãn nơi đến cũ vào hồ sơ, còn phần hàng đã niêm vẫn ở nguyên chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

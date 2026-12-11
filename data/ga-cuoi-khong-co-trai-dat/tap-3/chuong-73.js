@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiều, bộ chuyển được đặt lịch kiểm cho sáng sau. Kha mang tin về, bắt gặp An đang lấy bút khỏi ngăn mới để ghi giờ học. Cô không cần mở cả túi, cũng không hỏi anh đã dành tủ nào. Anh ngồi cạnh, chờ cô viết xong rồi mới xin mượn bút để chép lịch của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch073.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự khâu ngăn bút, còn Kha chỉ giữ mép chiếc túi theo lời con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch073-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
