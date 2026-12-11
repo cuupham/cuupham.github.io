@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô đóng bì, giữ ô ngày trắng nguyên như nguồn trả. Điều làm được trong ngày là đưa khoảng chưa biết tới đúng nơi phải đối, có người nhận ca để hỏi tiếp. Trước khi rời bàn, cô ghi mốc xem lại, không tự điền vào chỗ trống bằng một lời hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chờ người ca sau đọc hết phiếu bàn giao rồi mới cất bì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

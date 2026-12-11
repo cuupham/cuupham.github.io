@@ -25,3 +25,18 @@ export const CHUONG = {
     "Sáng hôm sau Nhạn tới mái với hộp quả dưới tay. Người chờ cân đầu tiên đem một bọc nhẹ, phải mở hai lớp khăn mới thấy một nắm đậu. Cô lấy quả vừa tay, đặt xuống đĩa, đọc số đủ cho người đứng bên kia nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn mở hộp quả cân ở nhà và chỉnh lại một quả vừa bị lệch chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

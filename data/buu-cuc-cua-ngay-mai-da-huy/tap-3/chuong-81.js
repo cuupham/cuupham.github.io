@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi ngồi lại, cô thấy gót đau hơn vì lượt vừa đứng. Người đàn ông đang tự nói với người phụ trách đồ mình chưa lấy được. Cô đã đưa được ông tới chỗ nhìn thấy giới hạn, còn phần muốn cứu từ dưới nhà vẫn là việc ông chưa có cách làm, không bị một câu trấn an lấy mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân gọi ở cổng còn đóng rồi đứng chờ chủ sân đáp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

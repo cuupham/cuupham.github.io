@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi cô ra cửa, hai người ở lại cùng giữ mép giấy lần cuối. Rồi người trực tìm được chỗ đặt tập nguồn nằm phẳng. Ông chủ thả tay, quay sang kiện hàng của mình; tờ ảnh không cuộn lại nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi chuyển ghế sang bên để người trực kho tự thử đọc lại tập nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
