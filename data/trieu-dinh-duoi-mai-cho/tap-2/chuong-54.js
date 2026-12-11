@@ -27,3 +27,18 @@ export const CHUONG = {
     "Mấy hạt sỏi có nét đen bị guốc người đi qua đẩy lẫn vào các hạt khác. Viên trên bậu còn ở đó. Khuê lấy nó chặn tờ ghi giá công đang viết dở, sát mép bàn bên trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn đặt hai viên sỏi xuống để đánh dấu hai vị trí cạnh cửa chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

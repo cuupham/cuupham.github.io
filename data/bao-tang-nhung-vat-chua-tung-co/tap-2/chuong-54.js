@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bàn tay anh dần thả khỏi mép bìa. Anh đã đứng trước một cánh tủ mở mà không nhận quá việc, cũng chưa vượt được nỗi sợ để cầm gốm cũ. Chỉ có một điều thay đổi chắc chắn: sáng nay anh thấy ai mở chính cánh tủ ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính mở cánh tủ kính, còn Dư giữ bìa sát người nhìn sáu dáng gốm từ khoảng đã định.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

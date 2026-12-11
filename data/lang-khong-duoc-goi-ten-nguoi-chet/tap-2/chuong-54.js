@@ -28,3 +28,18 @@ export const CHUONG = {
     "Về đến nhà trước bữa trưa, Đào cất bản hỏi cạnh tờ đối cũ. Chị lấy thư cha ra nhìn rồi cất lại nguyên chỗ. Không tìm được người trả tiền không khiến thư thành đủ mọi chứng; biết người cuối mang sổ cũng chưa đưa cha chị về tới bờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch054.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đỡ bìa cuốn sổ cũ trong khi chủ nhà nghiêng tờ đối ra phía có sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch054-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
