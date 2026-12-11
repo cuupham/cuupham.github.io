@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô nói mình đứng được một lát, chỉ đúng ghế của cô. Anh nhận và ngồi. Túi thư ở tay Vân, không bị đặt trở lại lên ghế nào khác. Gian vẫn chật; điều thay đổi là không ai cần đoán một lời giúp ngắn sẽ bị kéo dài tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đứng cầm túi thư, nhường đúng ghế của mình để Tần ngồi nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

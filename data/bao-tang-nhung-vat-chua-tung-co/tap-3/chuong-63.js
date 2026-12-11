@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh rời cửa khi trong phòng ánh vẫn dịu hơn. Không có món nào được mang theo, không có hư hại nào được anh kết luận. Một chiếc đèn đã tắt trong quãng nhìn, và ba chỗ khuất trở thành việc phải chuẩn bị đủ trước lần gặp sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi đầu ngoài vạch để nhìn chiếc hũ thấp dưới luồng đèn rọi; chân hũ vẫn khuất sau mép giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

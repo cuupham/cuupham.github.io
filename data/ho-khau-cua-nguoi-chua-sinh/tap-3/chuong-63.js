@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ra tới cửa, Nghi quay về lấy chiếc kẹp tóc rơi dưới ghế. Chị cười ngượng, bảo lúc đọc thư đã tưởng quên một việc rất lớn mà mọi người khác đều biết. Miên trả chiếc kẹp, không bảo chị đừng sợ. Cô đưa tờ nhận có đúng câu chị đã chọn, để ít nhất hôm nay nỗi sợ ấy không phải ký sang tên một lời đồng ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên xoay tờ thông báo trước mặt Nghi để chỉ hai người đọc được, cạnh chiếc phong bì vàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

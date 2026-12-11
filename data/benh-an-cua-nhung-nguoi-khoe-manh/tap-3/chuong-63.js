@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tờ hẹn cũ đã về theo chủ. Thu xếp mẩu giờ chưa dùng ra khỏi những lịch đã nhận. Đến lúc khóa bàn, chị còn nhớ hai ngón tay người ấy giữ nếp gấp, đúng chỗ tờ giấy từng bị vò lúc phải quay về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch063.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở bến, người đi khám tự gạch trên mẩu giấy khoảng giờ không thể tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch063-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
