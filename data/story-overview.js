@@ -1,6 +1,6 @@
 import { STORIES, TRANG_THAI, TRANG_THAI_LABEL } from './stories.js';
 import { STORY_CHAPTERS } from './story-meta.js';
-import { LISTED_GAMES } from './games.js?v=b3c2d9ed08e4';
+import { LISTED_GAMES } from './games.js?v=21714a743be3';
 import { urlTruyen } from '../src/features/novel/story-data.js';
 
 // The 9-truyen ID and slug are frozen for existing links.
