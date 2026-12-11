@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh chỉ khoảng hở vẫn còn nguyên, kể mình đã học đứng đúng một chỗ và chờ người khác nói xong. Cô nhìn lịch rồi bảo sáng mai sẽ tới sau buổi học. Anh ghi giờ của cô cạnh giờ kiểm, không đổi một giờ nào để hai dòng phải trùng nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gặp An ngoài bàn lớp khi cô hỏi chuyện buổi sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

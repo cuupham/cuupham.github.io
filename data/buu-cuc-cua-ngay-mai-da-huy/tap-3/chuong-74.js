@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô gật. Tin mẹ tới nơi đã có người mang về; bản nhắn khác vẫn chưa gửi. Ở dưới sân ông khách còn cầm giấy, còn trên này bà An đang chọn lời, hai việc gần nhau mà chưa thể nối bằng sự sốt ruột của Vân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch074.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đọc lại từ sổ ở nền trên, còn ông khách đối với tờ nhắn của mình từ phía sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch074-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
