@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiều, Nhiêu chưa nhắn. Đào không ra ngõ chờ. Chị lấy chiếc áo mình sờn cổ ra vá, làm một việc không đem bán được nhưng ngày mai vẫn phải mặc; Thêu ngồi cạnh, để khoảng rá trống yên như nó đang có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch035.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào chỉ vết rách ăn vào mặt khăn để bà Nhiêu tách chiếc ấy khỏi rá khăn chỉ cần sửa viền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch035-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
