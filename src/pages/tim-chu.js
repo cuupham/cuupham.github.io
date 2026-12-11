@@ -24,6 +24,7 @@ const overlay = document.querySelector('#game-overlay');
 const status = document.querySelector('#game-status');
 const summary = document.querySelector('#game-summary');
 const startButton = document.querySelector('#start');
+const game = startButton.closest('[data-game-id]');
 const restartButton = document.querySelector('#restart');
 const scoreOutput = document.querySelector('#score');
 const foundOutput = document.querySelector('#words-found');
@@ -50,6 +51,7 @@ let deadline = 0;
 let timer;
 let anchor;
 let pointer;
+let startPress;
 let audio;
 
 bestOutput.value = best;
@@ -188,6 +190,7 @@ function startGame() {
 }
 
 function startStage() {
+  startPress = undefined;
   clearInterval(timer);
   clearSelection();
   awaitingNext = false;
@@ -229,6 +232,7 @@ function showHint() {
 }
 
 function endGame(won, bonus = 0) {
+  startPress = undefined;
   clearInterval(timer);
   clearSelection();
   grid.inert = true;
@@ -400,13 +404,42 @@ grid.addEventListener('keydown', event => {
   if (anchor !== undefined) preview(pathBetween(anchor, index));
 });
 
-startButton.addEventListener('click', () => {
+game.addEventListener('pointerdown', event => {
+  if (!event.isPrimary) return;
+  startPress = event.button === 0 && !overlay.hidden && startButton.contains(event.target)
+    ? { id: event.pointerId, released: false }
+    : undefined;
+}, true);
+
+game.addEventListener('pointerup', event => {
+  if (event.pointerId !== startPress?.id) return;
+  if (startButton.contains(event.target)) startPress.released = true;
+  else startPress = undefined;
+}, true);
+
+game.addEventListener('pointercancel', event => {
+  if (event.pointerId === startPress?.id) startPress = undefined;
+}, true);
+
+startButton.addEventListener('click', event => {
+  const press = startPress;
+  startPress = undefined;
+  const fromPointer = event.detail !== 0 || !!event.pointerType;
+  // A touch released on the board can click the newly shown button. Require
+  // a fresh press on the button, without changing native keyboard/AT clicks.
+  // Legacy MouseEvent clicks lack pointerId but still have a pointer sequence.
+  const matchesPointer = press?.released && (event.pointerId === undefined || event.pointerId === press.id);
+  if (overlay.hidden || (fromPointer && !matchesPointer)) {
+    event.preventDefault();
+    event.stopImmediatePropagation(); // Do not report a rejected game entry.
+    return;
+  }
   if (!awaitingNext) {
     startGame();
   } else {
     stageIndex += 1;
     startStage();
   }
-});
+}, true);
 hintButton.addEventListener('click', showHint);
 restartButton.addEventListener('click', startGame);
