@@ -66,6 +66,16 @@
   .hung-mua-game #time { font-size: 1rem; }
 }
 
+@media (orientation: portrait) and (max-width: 35rem) {
+  .hung-mua-game [data-stage-slot="guide"] {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+  }
+
+  .hung-mua-game .game-toolbar { order: -1; }
+}
+
 @media (max-width: 22.5rem) {
   .hung-mua-game .game-breadcrumb [aria-current="page"] { display: none; }
 }
@@ -112,7 +122,8 @@
   .hung-mua-game .game-stage {
     grid-template:
       "identity play ." auto
-      "primary play secondary" 1fr
+      "primary play secondary" auto
+      "primary play tools" 1fr
       "guide guide guide" auto
       / minmax(0, 1fr) minmax(0, var(--game-stage-center)) minmax(0, 1fr);
     gap: .5rem;
@@ -125,7 +136,26 @@
     grid-template-columns: minmax(0, 1fr);
     grid-auto-rows: 1fr;
   }
-  .hung-mua-game .hung-mua-hud .stat-chip { min-block-size: 4.25rem; text-align: center; }
+  .hung-mua-game .hung-mua-hud .stat-chip {
+    min-block-size: 3.25rem;
+    padding-block: .25rem;
+    text-align: center;
+  }
+
+  .hung-mua-game [data-stage-slot="guide"] { display: contents; }
+  .hung-mua-game .game-guide { grid-area: guide; }
+  .hung-mua-game .game-toolbar {
+    grid-area: tools;
+    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+    gap: .25rem;
+    align-self: start;
+  }
+  .hung-mua-game .game-toolbar > [data-game-restart] {
+    padding-inline: 0;
+    font-size: .75rem;
+  }
+  .hung-mua-game .game-toolbar-library { grid-column: 1 / -1; }
+  .hung-mua-game .hung-mua-area { align-self: start; }
   .hung-mua-game .hung-mua-hud .stat-chip + .stat-chip {
     border-inline-start: 0;
     border-block-start: 1px solid var(--rain-line);
