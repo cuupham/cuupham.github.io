@@ -1,3 +1,4 @@
+import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -5,6 +6,7 @@ initThemeToggle();
 initReveal();
 
 const game = document.querySelector('.xep-mau');
+restoreLibraryReturn(game.querySelector('.xep-mau-return'));
 const board = game.querySelector('#board');
 const deck = game.querySelector('.xep-mau-deck');
 const siteHeader = document.querySelector('.site-header');
