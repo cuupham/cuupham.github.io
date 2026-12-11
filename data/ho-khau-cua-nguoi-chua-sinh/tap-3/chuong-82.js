@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc trứng chín, cậu chia sẵn một miếng cho hộp sáng mai. Số nhận nằm khô trong ngăn, tên vẫn chưa trở lại máy, quan hệ chưa được sửa. Nhưng câu hỏi đã tới nơi bằng lời của cậu, và ngày mai dưới mái hành lang đã có một chỗ cậu tự hẹn với bạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đập trứng vào bát, còn Miên rửa rau cho bữa cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

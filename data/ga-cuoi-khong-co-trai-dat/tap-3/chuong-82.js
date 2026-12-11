@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh gật, cất bản đã nhận lên bảng trước giờ hết hạn. Sau khi ăn, An mang túi về chỗ mới; Kha đứng lại dọn ghế mình, không đi theo sửa cách cô đặt đồ. Đèn khu chờ hạ sáng đúng giờ, những người có ca rời đi theo lối đã chừa. Trên lịch, ô ca đêm vẫn chưa có tên Lụa. Trong bóng tối vừa đủ ngủ, khoảng trống ấy không còn giống một món nợ ai đó phải lấy thân mình trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch082.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự mang túi về chỗ ngủ mới, còn Kha ở lại dọn ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch082-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
