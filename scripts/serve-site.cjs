@@ -26,12 +26,8 @@ const mimeTypes = {
 };
 
 const server = createServer(async (request, response) => {
-  // A browser that navigates away mid-download aborts the socket. Without
-  // these guards the resulting stream 'error' is unhandled and kills the
-  // process (L1-P2-8: the suite server died near the end of a long parallel
-  // run, and the tail failed with ERR_CONNECTION_REFUSED). Swallowing the
-  // socket error keeps the server alive; the pipeline catch below still
-  // reports genuine streaming failures.
+  // Keep serving after a browser navigates away mid-download. The pipeline
+  // catch below still reports genuine streaming failures.
   request.on('error', () => {});
   response.on('error', () => {});
 
@@ -80,4 +76,4 @@ server.on('clientError', (error, socket) => {
   socket.end('HTTP/1.1 400 Bad Request\r\n\r\n');
 });
 
-server.listen(Number(process.env.TOBIRIFT_TEST_PORT ?? 4173), '127.0.0.1');
+server.listen(Number(process.env.TOBIRIFT_PREVIEW_PORT ?? 4173), '127.0.0.1');
