@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đặt tờ hẹn vào túi, nhấc áo bằng hai tay. Gói vải nhẹ hơn những thứ cô đã tưởng mình cần mang sáng nay. Ra tới ngõ, Đào đưa tay cho Tín trước rồi mới bước. Thêu đi cạnh họ, tới một việc đã có giờ trả, để buổi nghe ngày mai được nằm yên ở ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đứng tránh lối để Sản đi; hai người đã hẹn giờ nghe phần được phép nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

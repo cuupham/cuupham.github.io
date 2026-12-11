@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bà bán nước sau đó thay cốc đã sứt và xếp chúng lùi khỏi mép bậc. Người đem tờ mời về đi ngang qua, tự nhấc một chiếc lên uống; khi xe qua họ đợi một lát rồi mới trả cốc vào chỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán nước xếp các cốc lành lùi khỏi mép bậc để khách tự lấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

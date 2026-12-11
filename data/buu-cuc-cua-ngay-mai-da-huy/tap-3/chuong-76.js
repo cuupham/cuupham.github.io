@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tờ giấy ngắn đã ở một bàn tay khác, còn những điều chưa viết vẫn ở hai bà cháu. Bà An không nhìn túi thư để xin đổi lấy một bảo đảm. Bà đặt tay lên chăn, đợi một tin có thể chậm, biết lần này sự thật về căn bếp đã rời gian bằng đúng lời mình chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch076.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ sân gấp lời nhắn rồi trao cho ông khách ngay dưới mái, không chuyền qua bùn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch076-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
