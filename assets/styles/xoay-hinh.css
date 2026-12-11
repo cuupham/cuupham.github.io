@@ -2,7 +2,7 @@
 .xoay-hinh-page { padding-block-start: .5rem; }
 
 .game.xoay-hinh-game {
-  --game-inline-limit: 38rem;
+  --game-inline-limit: var(--game-page-core, 38rem);
   --game-cta-height: var(--touch);
   --puzzle-field: min(30rem, 100%);
   --puzzle-gap: .5rem;
@@ -105,6 +105,13 @@
     grid-template: "title stats tools" auto / minmax(5.5rem, 1fr) minmax(0, 2fr) 8.75rem;
   }
   .xoay-hinh-bar .game-toolbar { justify-self: end; }
+}
+
+/* More space on wide desks without shrinking the short-screen board. */
+@media (min-width: 70rem) and (min-height: 44rem) {
+  .game.xoay-hinh-game {
+    --puzzle-field: min(36rem, 100%, calc(100svh - 11rem));
+  }
 }
 
 @media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
