@@ -25,6 +25,9 @@ const actions = $('game-actions');
 const siteHeader = document.querySelector('.site-header');
 const hud = $('gold-mine-hud');
 const overlay = playArea.querySelector('[data-game-overlay]');
+const status = $('game-status');
+const summary = $('game-summary');
+const openingText = { status: status.textContent, summary: summary.textContent };
 const start = $('start');
 const resume = $('gold-resume');
 const reset = $('gold-reset');
@@ -278,17 +281,17 @@ function displayPhase(phase, focus) {
   resume.hidden = !paused;
   start.textContent = over ? 'Chơi lại' : 'Bắt đầu';
   if (paused) {
-    $('game-status').textContent = 'Đã tạm dừng';
-    $('game-summary').textContent = 'Bấm Tiếp tục, P hoặc Esc để đào tiếp.';
+    status.textContent = 'Đã tạm dừng';
+    summary.textContent = 'Bấm Tiếp tục, P hoặc Esc để đào tiếp.';
   } else if (over) {
-    $('game-status').textContent = `Chưa qua ải ${state.level}`;
+    status.textContent = `Chưa qua ải ${state.level}`;
     const shortfall = Math.max(0, state.target - state.cash);
-    $('game-summary').textContent =
+    summary.textContent =
       `${cash(state.cash)} / ${cash(state.target)} · Thiếu ${cash(shortfall)}. `
       + `Kéo trúng ${numbers.format(state.totalHits)} lần. Qua ải để mở cửa hàng.`;
   } else if (phase === 'ready') {
-    $('game-status').textContent = 'Đến giờ xuống mỏ!';
-    $('game-summary').textContent = 'Thả móc, kéo vàng và đạt chỉ tiêu trước khi hết giờ.';
+    status.textContent = openingText.status;
+    summary.textContent = openingText.summary;
     eventText.textContent = '';
   }
   if (shopping) rebuildShop();
