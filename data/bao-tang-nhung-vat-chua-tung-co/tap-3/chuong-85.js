@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi bước tới cổng, anh thấy Hạnh đứng ngoài khoảng mang và một chỗ sàn vừa trống. Những gì diễn ra trước lúc anh tới vẫn thuộc lời người có mặt. Anh mở bìa từ dòng mới, để cuộc trở về tiếp tục ở cửa kho thật, không trong bản vẽ đã không thể chở hộ một chiếc kiện nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nghe Tấn nhắc cất điện thoại trong lúc xe còn chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

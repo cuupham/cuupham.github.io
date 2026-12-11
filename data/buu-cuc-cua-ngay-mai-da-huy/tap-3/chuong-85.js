@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh ngồi lại, tờ ghi ở bên mình. Bạt chưa được vá, xe gà chưa được phủ lại, áo cũ vẫn dưới nhà. Nhưng khi người vợ nhắc chiếc bạt, anh không còn nghe thành lời gọi mình đứng lên làm bất kỳ việc gì; anh nghe đúng món đã làm rách, đúng phần cần hỏi, và một khoản nợ vẫn chưa trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần gấp tờ ghi rồi hỏi hai vợ chồng muốn ai giữ lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc cháu về, ông mở cửa trước khi người ngoài gọi tới. Ông đặt nồi xuống, dặn cháu lấy tờ ở cạnh chìa khóa. Khi An Bờ gọi lại, ông có sẵn tờ hẹn để nghe quãng bác sĩ muốn ông thu xếp và chọn ngày sẽ hỏi tiếp trong khoảng bác sĩ đã nêu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch085.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đặt nồi xuống và nhờ cháu lấy tờ giấy cạnh chùm chìa khóa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch085-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
