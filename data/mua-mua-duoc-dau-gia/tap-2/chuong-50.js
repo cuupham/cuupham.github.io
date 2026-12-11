@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi cất ảnh hai viên đá sau tờ đã ký, để nét đứt mới ở trên. Cô nhắn cha giờ về sau bàn giao rồi đứng lên gửi đơn. Sáng nay họ giữ được một đoạn nước trên đá; đoạn tiếp theo sẽ bắt đầu bằng việc hỏi người ở phía trên, thay vì mặc nhiên cho rằng mọi dòng đều thuộc lệnh của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch050.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đối chiếu nét đứt trên bản đồ khi người bên bàn cập nhật mốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch050-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
