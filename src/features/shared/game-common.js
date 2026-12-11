@@ -227,16 +227,60 @@ function initGamePage(game) {
     fullscreen.setAttribute('aria-pressed', String(active));
     fullscreen.setAttribute('aria-label', active ? 'Thoát toàn màn hình' : 'Toàn màn hình');
   };
+  // Restore only the affected decks, where the fullscreen scroller can move
+  // the outer document away from the still-focused button when it closes.
+  const restoreFullscreenView = gameId === '2048' || gameId === 'tetris';
+  let fullscreenView = null;
+  const fullscreenButtonVisible = () => {
+    const { top, bottom, left, right, width, height } = fullscreen.getBoundingClientRect();
+    const viewport = window.visualViewport;
+    const viewportTop = viewport?.offsetTop ?? 0;
+    const viewportLeft = viewport?.offsetLeft ?? 0;
+    const headerBottom = document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0;
+    return width > 0 && height > 0 &&
+      top >= Math.max(viewportTop, headerBottom) && bottom <= viewportTop + (viewport?.height ?? window.innerHeight) &&
+      left >= viewportLeft && right <= viewportLeft + (viewport?.width ?? window.innerWidth);
+  };
+  if (restoreFullscreenView) {
+    document.addEventListener('focusin', event => {
+      if (fullscreenView && document.fullscreenElement === game) {
+        fullscreenView.ownsFocus = event.target === fullscreen;
+      }
+    });
+  }
+
   fullscreen.disabled = !document.fullscreenEnabled;
   fullscreen.addEventListener('click', async () => {
+    const exiting = document.fullscreenElement === game;
+    const entry = !exiting && restoreFullscreenView && !fullscreenView && fullscreenButtonVisible()
+      ? { left: window.scrollX, top: window.scrollY, entered: false, ownsFocus: false }
+      : null;
+    if (entry) fullscreenView = entry;
     try {
-      if (document.fullscreenElement === game) await document.exitFullscreen();
+      if (exiting) await document.exitFullscreen();
       else await game.requestFullscreen();
     } catch {
+      if (fullscreenView === entry) fullscreenView = null;
       updateFullscreen();
     }
   });
-  document.addEventListener('fullscreenchange', updateFullscreen);
+  document.addEventListener('fullscreenchange', () => {
+    updateFullscreen();
+    if (!fullscreenView) return;
+    if (document.fullscreenElement === game) {
+      fullscreenView.entered = true;
+      fullscreenView.ownsFocus = document.activeElement === fullscreen;
+      return;
+    }
+    if (!fullscreenView.entered) return;
+
+    const { left, top, ownsFocus } = fullscreenView;
+    fullscreenView = null;
+    if (ownsFocus && document.hasFocus() && document.activeElement === fullscreen &&
+        (window.scrollX !== left || window.scrollY !== top) && !fullscreenButtonVisible()) {
+      window.scrollTo({ left, top, behavior: 'instant' });
+    }
+  });
 }
 
 const gamePage = globalThis.document?.querySelector('.game[data-game-id]');
