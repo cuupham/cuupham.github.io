@@ -12,6 +12,7 @@ initReveal();
 const sideNames = ['Bạn', 'Máy'];
 
 const table = document.querySelector('.o-an-quan-table');
+const board = table.querySelector('.o-an-quan-board');
 const pits = Array.from({ length: PIT_COUNT });
 for (const pit of table.querySelectorAll('[data-pit]')) {
   pits[Number(pit.dataset.pit)] = pit;
@@ -154,6 +155,11 @@ function selectPit(index) {
 }
 
 function playMove(move, message) {
+  const active = document.activeElement;
+  // Keep a focus target while the chosen pit and direction controls are unavailable.
+  if (directionButtons.includes(active) || board.contains(active)) {
+    board.focus({ preventScroll: true });
+  }
   selected = null;
   table.dataset.phase = 'moving';
   renderControls();
@@ -233,7 +239,7 @@ function finishMove(move) {
   const message = points ? `${sideNames[mover]} ăn được ${points} điểm.` : `${sideNames[mover]} vừa rải quân.`;
   const refill = refillMessage(result.refill);
   if (game.turn === PLAYER) {
-    playerTurn(`${message}${refill} Đến lượt bạn.`, document.activeElement === document.body);
+    playerTurn(`${message}${refill} Đến lượt bạn.`, document.hasFocus() && document.activeElement === board);
     return;
   }
 
@@ -249,6 +255,8 @@ const endMessages = {
 };
 
 function finishGame() {
+  const focusReplay = !rulesDialog.open && document.hasFocus() &&
+    [board, restartButton].includes(document.activeElement);
   const [playerScore, computerScore] = scores(game);
   const margin = playerScore - computerScore;
   const result = margin > 0 ? 'Bạn thắng!' : margin < 0 ? 'Bạn thua!' : 'Hòa!';
@@ -271,7 +279,7 @@ function finishGame() {
   startButton.textContent = 'Chơi lại';
   restartButton.hidden = true;
   overlay.hidden = false;
-  if (!rulesDialog.open) startButton.focus({ preventScroll: true });
+  if (focusReplay) startButton.focus({ preventScroll: true });
   beep(440);
   beep(margin > 0 ? 660 : margin < 0 ? 260 : 440, 0.12);
 }
