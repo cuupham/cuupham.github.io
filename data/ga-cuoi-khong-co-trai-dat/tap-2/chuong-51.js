@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài hành lang, người cuộn lót trải lại chỗ nằm. Tiếng dép chạm sàn nhỏ và quen, khiến Kha thở chậm được lần đầu từ cuộc họp tối. Anh đem bản sao hạn bến treo cả hai mặt, kê một góc để ai đi ca sáng cũng đọc được. Sáng mai họ còn được hỏi điều kiện bên kia; đêm nay, không ai phải giữ dép trong tay để ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha xoay chụp đèn để bớt sáng cạnh chỗ An ngủ rồi gom giấy về một góc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

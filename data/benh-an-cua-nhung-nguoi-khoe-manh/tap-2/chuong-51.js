@@ -32,3 +32,18 @@ export const CHUONG = {
     "Tâm đi ngang bàn, nghe người ở quầy đọc lại mỗi giờ hẹn. Ngoài chỗ bà bán nước, tờ mới vẫn ở dưới đĩa. Tờ có chữ chiều đã theo người giữ nó qua hết chuyến hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán nước giữ xấp giấy dưới chiếc đĩa khi người lấy tờ hôm trước đưa bản đã quăn tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

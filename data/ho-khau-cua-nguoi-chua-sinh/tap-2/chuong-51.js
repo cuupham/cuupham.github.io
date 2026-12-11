@@ -31,3 +31,18 @@ export const CHUONG = {
     "Cô khóa ngăn bản gốc, trao chìa theo sổ ca rồi ra sân. Tiếng bình nước lăn đã hết. Trong túi chỉ có những thứ cô được mang, cùng một câu hỏi đủ hẹp để người giữ cửa có thể trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt vé xe cạnh giấy cử và kiểm lại cả chiều về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

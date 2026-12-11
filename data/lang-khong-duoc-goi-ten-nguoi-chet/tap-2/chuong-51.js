@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tín đang đói, kéo ghế tới gần mâm chưa dọn. Mẹ chạm vai nó, chỉ nồi còn trên bếp. Thêu ngồi xuống nhặt nốt rau; cô có thể giúp bữa trưa kịp giờ mà không buộc bữa cơm cũ phải trả thêm một lời giải."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu đưa bát và đôi đũa cho Thêu, nhờ cô rửa rồi để lên kệ thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

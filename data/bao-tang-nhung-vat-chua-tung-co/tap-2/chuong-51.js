@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến lúc đóng cửa, anh đã gửi xong lời sửa. Không có tin xác nhận từ tất cả những nơi từng nghe anh nói; cũng chưa mất một đơn hàng cụ thể nào. Nhưng từ nay, ở lượt tài liệu Liên giữ, người hỏi sẽ tìm đúng người đã viết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch051.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lau vết mực dưới đáy chiếc cốc, dừng tay trước khi nước bắn sang đồ gốm đang hong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch051-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
