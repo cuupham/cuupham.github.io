@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cuối ca, Lụa nhờ người mang bình nước tới đúng bàn ngoài rào. Kha ngồi xuống uống, lần đầu nhìn được trọn cửa toa dưới đèn đường thử. Chiếc bàn gập vẫn khóa, tủ khí vẫn trống. Anh vui vì chúng đã ở nơi có thể kiểm thật, rồi trả lại phiếu nhận toa còn để trắng phần chủ mới. Đêm nay không có ai phải ngủ trong một món đồ vừa được cứu khỏi đường tháo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt đèn lên giá ngoài khu thao tác rồi mở bàn tay đeo găng để nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chị gấp bản nhận, lần này để nó riêng khỏi phong bì vàng. Miên nhìn khung ký vẫn trắng trên tờ thư trước khi trả lại. Một chỗ bỏ trống cuối cùng đã có nghĩa do người cầm bút chọn. Nó chưa xóa được khoản nào của thành phố, nhưng từ hôm nay cũng không thể bị kể gọn thành chuyện Nghi quên ký."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi gấp bản nhận riêng khỏi phong bì vàng, còn Miên trả tờ thông báo chưa ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

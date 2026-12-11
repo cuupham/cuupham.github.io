@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hai ảnh được treo cách nhau một khoảng đủ rộng cho tờ giới hạn. Nghi đứng nhìn rồi nhường chỗ cho người ca sau. Lần đầu họ có một cặp ảnh biết cách đặt cạnh nhau; khoảng không thể nối vẫn ở giữa, nhìn rõ hơn trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch065.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn hai ảnh treo cách nhau, chừa khoảng giữa cho tờ ghi giới hạn quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch065-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
