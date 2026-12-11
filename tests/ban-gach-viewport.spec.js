@@ -14,7 +14,7 @@ const tools = {
   restart: '.game-toolbar > [data-game-restart]',
 };
 const visible = [board, '#game-title', '#score', '#lives', '#best-score', '#level', '.ban-gach-quick-guide'];
-const dimensions = [[320,700,296], [390,844,366], [608,336,312], [640,360,346], [844,390,386], [1560,918,688]];
+const dimensions = [[320,700,296], [390,844,366], [560,320,284], [568,320,292], [607,336,312], [608,336,312], [640,360,346], [844,390,386], [1560,918,688]];
 
 async function open(page) {
   await page.clock.install({ time: 0 });
@@ -207,7 +207,7 @@ async function sacrifice(page, lives, touch, afterPointer) {
   await expect(page.locator('#lives')).toHaveText(String(lives - 1));
 }
 
-for (const [width, height] of [[320,700], [640,360], [844,390], [1560,918]]) {
+for (const [width, height] of [[320,700], [568,320], [640,360], [844,390], [1560,918]]) {
   test(`Bắn gạch physical Phát bóng, loss and Replay stay visible at ${width}`, async ({ browser }) => {
     const touch = width < 1000;
     const page = await browser.newPage({
@@ -301,7 +301,7 @@ test('Bắn gạch clears all 18 real bricks, then Next Level fits and preserves
   expect(clear.current).toBe('start');
   await evidence(page, 'real-level2-900', clear);
 
-  for (const [width, height] of [[320,700],[640,360],[844,390],[1560,918],[640,360]]) {
+  for (const [width, height] of [[320,700],[568,320],[640,360],[844,390],[1560,918],[568,320]]) {
     await page.setViewportSize({ width, height });
     expectFold(await snapshot(page, [primary]), [primary]);
   }
@@ -313,7 +313,7 @@ test('Bắn gạch clears all 18 real bricks, then Next Level fits and preserves
   expectFold(full, [primary]);
   expect(full.metrics[board].width).toBeGreaterThanOrEqual(before.metrics[board].width);
   expect([full.level, full.score, full.lives]).toEqual(['2','180','3']);
-  await evidence(page, 'real-level2-fullscreen-640', full);
+  await evidence(page, 'real-level2-fullscreen-568', full);
   await raw(page, tools.fullscreen, false);
   await expect(page.locator(tools.fullscreen)).toHaveAttribute('aria-pressed', 'false');
   await raw(page, primary, false, 1);
@@ -346,7 +346,7 @@ test('Bắn gạch keeps the real filtered library link after the last ball', as
   await expect(page.getByRole('button', { name: /^Phản xạ \(/ })).toHaveAttribute('aria-pressed', 'true');
 });
 
-for (const [width, height, enlarged] of [[320,700,true], [640,300,false]]) {
+for (const [width, height, enlarged] of [[320,700,true], [559,320,false], [568,319,false], [640,300,false]]) {
   test(`Bắn gạch fallback ${width}×${height} reveals real Pause, Resume and launch without shrinking physics`, async ({ browser }) => {
     const page = await browser.newPage({
       viewport: { width, height }, isMobile: true, hasTouch: true, reducedMotion: 'reduce',
