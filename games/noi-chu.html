@@ -45,8 +45,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=5535c0e9b2e4">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=3f487c634807">
-  <link rel="stylesheet" href="/assets/styles/noi-chu.css?v=f39817a0d416">
-  <script type="module" src="/src/pages/noi-chu.js?v=295931071785"></script>
+  <link rel="stylesheet" href="/assets/styles/noi-chu.css?v=4b3dbe9388bc">
+  <script type="module" src="/src/pages/noi-chu.js?v=d84f5f2b9eb2"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body>
@@ -140,6 +140,12 @@
         <p id="empty-history">Chưa có từ nào.</p>
         <ol id="word-history"></ol>
       </section>
+      <dialog class="noi-chu-guide-dialog" aria-label="Cách chơi">
+        <div class="noi-chu-guide-scroll"></div>
+        <form method="dialog">
+          <button class="button" type="submit">Đóng</button>
+        </form>
+      </dialog>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
     <section class="game-related" aria-labelledby="game-related-title">
