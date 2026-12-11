@@ -144,15 +144,22 @@ function trackMotion(memo, state) {
   }
 }
 
+const WINCH_X = -9;
+const WINCH_Y = -25;
+const CRANK_R = 10;
+const crankX = turn => WINCH_X - CRANK_R * Math.cos(turn);
+const crankY = turn => WINCH_Y - CRANK_R * Math.sin(turn);
+const RELEASE_GRIP = [-33, -26];
+
 function minerPose(memo, state, cargo, reduced) {
   const { elapsed, hook, phase } = state;
   if (phase !== 'playing') {
-    return { body: 0, lift: 0, tilt: 0, reach: [-36, -25], mood: 'alert', turn: 0 };
+    return { body: 0, lift: 0, tilt: 0, reach: RELEASE_GRIP, mood: 'alert', turn: 0 };
   }
   if (hook.mode === 'extend') {
     // A shove at release gives way to following the hook with their eyes.
     const release = reduced ? .65 : 1 - easeOut((elapsed - (memo.launchedAt ?? elapsed)) / .31);
-    return { body: 6 + 8 * release, lift: 2, tilt: .18, reach: [-24 + 16 * release, -29 + 10 * release], mood: 'release', turn: 0 };
+    return { body: 3 + 6 * release, lift: 2, tilt: .18, reach: [-30 + 7 * release, -26 + 2 * release], mood: 'release', turn: 0 };
   }
   if (hook.mode === 'retract' && (cargo || memo.reaction?.type !== 'miss' ||
       elapsed - memo.reaction.at >= REACTION_SECONDS.miss)) {
@@ -161,10 +168,10 @@ function minerPose(memo, state, cargo, reduced) {
     const turn = reduced ? 0 : -hook.length / 15;
     const sway = reduced ? 0 : Math.sin(turn);
     return {
-      body: -6 - 10 * load + sway * (2 + 2 * load),
+      body: 5 - 4 * load + sway,
       lift: (sway - 1) * (1 + load),
       tilt: -.08 - .22 * load,
-      reach: [-20 + Math.cos(turn) * 8, -25 + Math.sin(turn) * 8],
+      reach: [crankX(turn), crankY(turn)],
       mood: load > .3 ? 'strain' : 'alert',
       turn,
     };
@@ -181,30 +188,34 @@ function minerPose(memo, state, cargo, reduced) {
       };
     }
     return {
-      body: 7 * settle, lift: -6 * settle, tilt: .3 * settle,
+      body: 4 * settle, lift: -4 * settle, tilt: .3 * settle,
       reach: [-36, -25 - 29 * settle], mood: 'miss', turn: 0,
     };
   }
 
   const breathe = reduced ? 0 : Math.sin(elapsed * 3.4);
-  return { body: 2 * breathe, lift: breathe, tilt: .04 * breathe, reach: [-36, -25], mood: 'alert', turn: 0 };
+  return { body: 2 * breathe, lift: breathe, tilt: .04 * breathe, reach: RELEASE_GRIP, mood: 'alert', turn: 0 };
 }
 
 function drawMiner(ctx, pose, reduced) {
   const { body, lift, tilt, reach, mood, cheer } = pose;
-  // Fixed boots anchor the silhouette; leans read as effort, not sliding.
-  for (const [fromX, toX] of [[-68, -81], [-57, -48]]) {
-    const leg = [[fromX + body * .4, -17 - lift * .25], [toX, -5]];
-    stroke(ctx, leg, INK, 10);
-    stroke(ctx, leg, '#35475d', 6);
-    stroke(ctx, [[toX - 4, -4], [toX + 5, -4]], '#3a2a35', 6);
-    stroke(ctx, [[toX - 1, -5], [toX + 4, -5]], '#90654a', 2);
-  }
+  // The waist shifts with effort, but both soles stay planted on the platform.
+  polygon(ctx, [[-79, -15], [-68, -15], [-67, -9], [-70, -8], [-89, -8], [-90, -10], [-86, -14]],
+    '#76533e', INK, 2.5);
+  polygon(ctx, [[-52, -15], [-42, -15], [-40, -12], [-34, -10], [-35, -8], [-53, -8], [-55, -10]],
+    '#93684b', INK, 2.5);
+  const hipX = body * .65;
+  const hipY = -lift * .65;
+  polygon(ctx, [[-72 + hipX, -26 + hipY], [-51 + hipX, -26 + hipY], [-46 + hipX, -22 + hipY],
+    [-41, -15], [-54, -15], [-60 + hipX, -19 + hipY], [-69, -15], [-80, -16]],
+    '#555468', INK, 2.5);
+  stroke(ctx, [[-77, -17], [-70, -16]], '#9992a6', 1.5);
+  stroke(ctx, [[-52, -16], [-43, -16]], '#a19bae', 1.5);
 
-  const shoulder = [-53 + body, -34 - lift];
+  const shoulder = [-52 + body, -34 - lift];
   const raised = mood === 'happy' || mood === 'miss';
-  const elbow = [raised ? reach[0] - 10 : shoulder[0] + (mood === 'strain' ? 16 : 9),
-    raised ? Math.min(-35, reach[1] + 13) : (mood === 'release' ? -32 : -15) - lift * .45];
+  const elbow = [(shoulder[0] + reach[0]) * .5 - (raised ? 4 : 1),
+    (shoulder[1] + reach[1]) * .5 + (raised ? 5 : mood === 'release' ? 4 : 12)];
   if (mood === 'happy') {
     // Second fist peeks out behind the helmet, a different silhouette from the miss.
     stroke(ctx, [[-72 + body, -33 - lift], [-81 + body, -44 - lift], [-87 + body, -54 - lift - 7 * cheer]], INK, 10);
@@ -214,9 +225,10 @@ function drawMiner(ctx, pose, reduced) {
 
   ctx.save();
   ctx.translate(body, -lift);
-  polygon(ctx, [[-76, -10], [-73, -35], [-58, -42], [-49, -31], [-46, -11]], '#377a77', INK, 3);
-  polygon(ctx, [[-73, -10], [-71, -27], [-54, -27], [-49, -11]], '#283f58', INK, 2);
-  stroke(ctx, [[-68, -33], [-67, -24]], '#efc571', 3);
+  polygon(ctx, [[-75, -21], [-73, -35], [-58, -42], [-49, -32], [-45, -22], [-56, -18], [-72, -18]], '#397c72', INK, 3);
+  stroke(ctx, [[-71, -23], [-51, -23]], '#8a6148', 3.5);
+  stroke(ctx, [[-68, -33], [-67, -24]], '#dbaf72', 3);
+  stroke(ctx, [[-58, -31], [-56, -24]], '#b88759', 2.5);
 
   ctx.translate(-62, -40);
   ctx.rotate(tilt);
@@ -240,8 +252,19 @@ function drawMiner(ctx, pose, reduced) {
   ellipse(ctx, '#ace9d9', -48, -57, 3.4, 2.6);
   ctx.restore();
 
-  stroke(ctx, [shoulder, elbow, reach], INK, 10);
-  stroke(ctx, [shoulder, elbow, reach], '#3d9185', 6.5);
+  // Ease the sleeve around the elbow instead of drawing a sharp corner.
+  const wrist = [reach[0] + (elbow[0] - reach[0]) * .12, reach[1] + (elbow[1] - reach[1]) * .12];
+  ctx.beginPath();
+  ctx.moveTo(...shoulder);
+  ctx.lineTo(shoulder[0] * .28 + elbow[0] * .72, shoulder[1] * .28 + elbow[1] * .72);
+  ctx.quadraticCurveTo(...elbow, wrist[0] * .3 + elbow[0] * .7, wrist[1] * .3 + elbow[1] * .7);
+  ctx.lineTo(...wrist);
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 10;
+  ctx.stroke();
+  ctx.strokeStyle = '#6cb4a1';
+  ctx.lineWidth = 6.5;
+  ctx.stroke();
   ellipse(ctx, INK, ...reach, 5.6, 4.9);
   ellipse(ctx, '#f3c08e', ...reach, 4, 3.5);
   if (!reduced && cheer > .3) {
@@ -254,18 +277,24 @@ function drawRig(ctx, pose, reduced) {
   const { pivotX: x, pivotY: y } = WORLD;
   ctx.save();
   ctx.translate(x, y);
-  ellipse(ctx, '#73442e', -10, 5, 86, 6);
+  ellipse(ctx, '#73442e', -24, 5, 84, 6);
   // The anchor and rope contact are fixed independently of the miner's pose.
-  polygon(ctx, [[-65, 3], [-65, -8], [36, -8], [36, 3]], '#8d593d', INK, 3);
-  stroke(ctx, [[-58, -5], [28, -5]], '#e9a359', 2);
+  polygon(ctx, [[-94, 3], [-94, -8], [36, -8], [36, 3]], '#8d593d', INK, 3);
+  stroke(ctx, [[-89, -5], [28, -5]], '#e9a359', 2);
   polygon(ctx, [[-29, -7], [-29, -32], [7, -32], [20, -7]], '#526367', INK, 4);
-  ellipse(ctx, INK, -9, -25, 17);
-  ellipse(ctx, '#779497', -9, -25, 13);
+  ellipse(ctx, INK, WINCH_X, WINCH_Y, 17);
+  ellipse(ctx, '#779497', WINCH_X, WINCH_Y, 13);
   for (let i = 0; i < 6; i++) {
     const angle = pose.turn + i * Math.PI / 3;
-    stroke(ctx, [[-9, -25], [-9 + 9 * Math.cos(angle), -25 + 9 * Math.sin(angle)]], '#45595e', 2);
+    stroke(ctx, [[WINCH_X, WINCH_Y], [WINCH_X + 9 * Math.cos(angle), WINCH_Y + 9 * Math.sin(angle)]],
+      '#45595e', 2);
   }
-  ellipse(ctx, '#f3ba68', -9, -25, 4);
+  stroke(ctx, [[WINCH_X, WINCH_Y], [crankX(pose.turn), crankY(pose.turn)]], '#493e3e', 3.5);
+  ellipse(ctx, '#f3ba68', WINCH_X, WINCH_Y, 4);
+  ellipse(ctx, INK, crankX(pose.turn), crankY(pose.turn), 4);
+  ellipse(ctx, '#cd9664', crankX(pose.turn), crankY(pose.turn), 2.7);
+  stroke(ctx, [[-30, -23], RELEASE_GRIP], INK, 4);
+  ellipse(ctx, '#b4774c', ...RELEASE_GRIP, 3.2, 2.5);
   ellipse(ctx, INK, 0, 0, 8);
   ellipse(ctx, '#dac18e', 0, 0, 5);
   drawMiner(ctx, pose, reduced);

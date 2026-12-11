@@ -4,7 +4,7 @@ import {
   createGame, startGame, resetGame, advanceLevel, pauseGame, resumeGame,
   stepGame, dropHook, useDynamite, buyItem, canBuyItem, ITEM_TYPES, SHOP_ITEMS,
 } from '../features/gold-miner/engine.js?v=b5df5fb489e2';
-import { renderMine } from '../features/gold-miner/renderer.js?v=d5c988078580';
+import { renderMine } from '../features/gold-miner/renderer.js?v=41d8dd447676';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY } from '../features/gold-miner/records.js';
 
 initThemeToggle();
