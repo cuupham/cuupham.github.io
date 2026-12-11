@@ -44,6 +44,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/simon.css?v=323e79dc08b6">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/rhythm-frame.css?v=3a9495c92b00">
   <script type="module" src="/src/pages/simon.js?v=c6e66734a4c6"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -59,8 +61,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page simon-page" data-reveal>
-    <section class="game" aria-labelledby="game-title" tabindex="-1" data-game-id="simon">
+  <main class="shell game-page simon-page" data-reveal data-game-frame-page>
+    <section class="game rhythm-frame-game" aria-labelledby="game-title" tabindex="-1" data-game-id="simon" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -69,47 +71,53 @@
           <li aria-current="page">Simon</li>
         </ol>
       </nav>
-      <div class="game-heading">
-        <h1 id="game-title">Simon</h1>
-      </div>
       <div class="game-meta">
         <a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a>
         <span data-game-record></span>
         <span data-game-played hidden>Đã chơi</span>
       </div>
-      <div class="simon-deck">
-        <div role="group" class="hud simon-hud" aria-label="Thông tin ván chơi">
-          <p class="stat-chip"><span>Vòng</span><output id="round">0</output></p>
-          <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-round">0</output></p>
-        </div>
-        <div class="play-area">
-          <div class="simon-board" role="group" aria-label="Bốn ô màu" aria-describedby="game-hint" inert>
-            <button class="simon-pad" type="button" data-color="green" aria-label="Xanh lá, phím 1 hoặc mũi tên lên" aria-disabled="true">1 ↑</button>
-            <button class="simon-pad" type="button" data-color="red" aria-label="Đỏ, phím 2 hoặc mũi tên phải" aria-disabled="true">2 →</button>
-            <button class="simon-pad" type="button" data-color="yellow" aria-label="Vàng, phím 3 hoặc mũi tên trái" aria-disabled="true">3 ←</button>
-            <button class="simon-pad" type="button" data-color="blue" aria-label="Xanh dương, phím 4 hoặc mũi tên xuống" aria-disabled="true">4 ↓</button>
+      <div class="game-frame">
+        <div class="simon-deck">
+          <div class="game-heading">
+            <h1 id="game-title">Simon</h1>
           </div>
-          <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-            <div class="overlay-panel">
-              <p id="game-status">Xem, nhớ rồi lặp lại</p>
-              <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
-              <p class="game-end-record" hidden></p>
-              <div class="game-end-links" hidden>
-                <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
-                <a href="/games/">Về thư viện</a>
+          <div role="group" class="hud simon-hud" aria-label="Thông tin ván chơi">
+            <p class="stat-chip"><span>Vòng</span><output id="round">0</output></p>
+            <p class="stat-chip hud-best"><span>Kỷ lục</span><output id="best-round">0</output></p>
+          </div>
+          <div class="play-area">
+            <div class="simon-board" role="group" aria-label="Bốn ô màu" aria-describedby="game-hint" inert>
+              <button class="simon-pad" type="button" data-color="green" aria-label="Xanh lá, phím 1 hoặc mũi tên lên" aria-disabled="true">1 ↑</button>
+              <button class="simon-pad" type="button" data-color="red" aria-label="Đỏ, phím 2 hoặc mũi tên phải" aria-disabled="true">2 →</button>
+              <button class="simon-pad" type="button" data-color="yellow" aria-label="Vàng, phím 3 hoặc mũi tên trái" aria-disabled="true">3 ←</button>
+              <button class="simon-pad" type="button" data-color="blue" aria-label="Xanh dương, phím 4 hoặc mũi tên xuống" aria-disabled="true">4 ↓</button>
+            </div>
+            <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
+              <div class="overlay-panel">
+                <p id="game-status">Xem, nhớ rồi lặp lại</p>
+                <button class="button" id="start" type="button" aria-describedby="game-status" data-game-cta>Bắt đầu</button>
+                <p class="game-end-record" hidden></p>
+                <div class="game-end-links" hidden>
+                  <a data-game-next href="/games/co-caro.html">Trò chơi khác</a>
+                  <a href="/games/">Về thư viện</a>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="simon-side">
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Thư viện</a>
-            <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          <div class="simon-side">
+            <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+              <a class="game-toolbar-library" href="/games/">Thư viện</a>
+              <button type="button" data-game-restart="start" data-restart-requires-overlay>Chơi lại</button>
+              <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+            </div>
           </div>
-          <p class="game-hint" id="game-hint">Xem thứ tự các ô hiện viền kép, rồi chạm lại. Dùng được phím 1–4 hoặc mũi tên.</p>
+          <p id="turn-status" role="status">Chọn Bắt đầu để xem dãy.</p>
         </div>
-        <p id="turn-status" role="status">Chọn Bắt đầu để xem dãy.</p>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Nhớ và lặp lại dãy tín hiệu. Mỗi vòng thêm một ô.</p>
+        <p class="game-hint" id="game-hint">Xem thứ tự các ô hiện viền kép, rồi chạm lại. Dùng được phím 1–4 hoặc mũi tên.</p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
