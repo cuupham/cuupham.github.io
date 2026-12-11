@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bữa trưa họ nấu ít hơn phần ở từ đường. Đào đưa Thêu rửa nắm rau nhà còn, tự nhấc rá gạo; sau buổi được trả công, chị vẫn phải làm bếp nhà mình, nhưng bàn tay đã được nghỉ một quãng trước khi bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch037.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào để rổ rau sạch trên ván khô, đánh dấu rổ còn đất dưới thấp bằng một chiếc lá bỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch037-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
