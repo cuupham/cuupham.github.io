@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhạn bỏ một mẩu lá mới vào sọt. Vân cất ống giấy, đưa chiếc bát mắm vừa mua cho người đang loay hoay buộc quang. Ở nhà, Hạnh đã cất gói bìa xong và mở cửa để khách nhìn thấy hũ con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ Hạnh xếp lại hai bìa ở nhà, giữ tờ nhận cạnh gói giấy chưa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

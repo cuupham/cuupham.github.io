@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô cất biên nhận buổi ngắn vào sổ thu, không viết nó bù đủ phần mất. Ngoài cửa, người giữ hàng đang đếm giấy gói với người kho. Một quyết định đã rời bàn dự báo để trở lại tay người sẽ trả tiền và chờ hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt hai bản chào cạnh nhau trên bàn để đối chiếu phần việc sẽ tính phí.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

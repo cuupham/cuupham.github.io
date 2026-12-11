@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở xưởng, chiếc hũ thường chờ đúng công đoạn đang dở. Hai người làm tiếp tới khi kịp hẹn mới. Không ai độc lập hơn chỉ vì đã nói thật, nhưng lần này thầy đã tự mang quan hệ của mình vào căn phòng, và không để học trò đứng tên thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn ngồi trước trang đề nghị, túi nghề còn khép giữa hai đầu gối; Dư ngồi chếch bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Miên cất phiếu đề nghị xác nhận vào đường việc thông thường. Cô không gọi Túc hỏi xem có ai từng mất ca như vậy; phần cần làm trước mắt đã đủ rõ, là xác nhận đúng một người đã tới, không biến thời gian mất của chị thành ví dụ tiện dùng cho người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi đặt bản nhận cạnh bát, che phần số liên hệ trước khi đưa người cùng nhà đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

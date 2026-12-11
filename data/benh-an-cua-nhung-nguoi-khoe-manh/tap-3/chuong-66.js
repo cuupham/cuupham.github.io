@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hảo kéo sổ lại và hỏi giờ nhận khay. Anh nhìn đồng hồ, đưa bà tờ giao trước khi chuyển việc. Trên tờ dùng để so, chỗ chưa hỏi vẫn trắng, có một đường kẻ để người đọc khỏi điền tiếp từ hàng trên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm và Hảo đặt bản nháp cạnh trang đã dùng, giữ trắng phần chưa được phép xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

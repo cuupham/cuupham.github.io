@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô đi báo Hựu lần cuối khi trời còn sáng. Về tới nhà, chân mỏi vì quãng đi thêm, cô ngồi rửa bụi, không trách những lời nhận riêng đã làm thành nhiều lượt. Trên bàn ngày mai sẽ có hai người giữ hai buổi khác nhau; lần đầu cô không cần chúng khớp trước khi bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch066.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hựu đặt hai mảnh gỗ cách nhau một gang tay, còn Thêu kéo ghế lùi để nghe ông kể.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch066-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
