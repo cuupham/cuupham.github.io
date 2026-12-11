@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều còn ở phía trước. Cô không luyện sẵn lời thú nhận cho Sản, chỉ kiểm tờ giấy đủ chỗ ghi câu ông thực sự nói. Trên bàn, chiếc áo của Tín đã được lấy đi; khoảng trống còn lại thuộc về công việc của Đào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau bữa, Đào vuốt vạt chiếc áo vừa mặc thử cho Tín để kiểm chỗ vá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

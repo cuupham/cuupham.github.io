@@ -29,3 +29,18 @@ export const CHUONG = {
     "Về bến, họ vẫn đủ tiền chiều về. Xe chưa quay đầu nên họ đợi thêm, nhìn chỗ hàng quen người nhận thay đang giữ. Phần công cuối buổi sẽ tính như đã giao, không tự quay lại tay họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đi xin ngồi gần cửa xe vì sẽ xuống ở đường lớn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

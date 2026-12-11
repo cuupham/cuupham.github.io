@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh nói xong mới nhận ra đã muốn trả lời bằng chuyện phân bố lại cho khéo. Chưa có giới hạn đầu nhận, cũng chưa có kết quả cân mới, không thể hứa một cách xếp đồ sẽ cứu được mọi thứ. Tín nhận tập để gửi qua kênh công vụ của ga, kèm yêu cầu trả lời đúng phạm vi. Kha ra khỏi toa, để mười hai phôi sau cánh cửa đã khóa. Lần đầu anh thấy chiếc xưởng mình mong cũng có trọng lượng trên đoàn tàu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch081.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đợi ngoài cửa, Kha mang chiếc thước dùng chung trả lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch081-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
