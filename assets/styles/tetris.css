@@ -220,6 +220,54 @@
   .tetris-mode select { padding-inline: .375rem; }
 }
 
+/* Short portrait: keep both links on the heading line without shrinking the
+   board or the touch targets. Larger text may wrap the links naturally. */
+@media (orientation: portrait) and (width <= 24rem) and (height <= 39rem) {
+  .tetris-game .game-frame { container: tetris-frame / inline-size; }
+  .tetris-game .tetris-game-head { column-gap: .375rem; }
+  .tetris-game .tetris-game-head .game-meta {
+    flex: 1 1 11.625rem;
+    gap: .25rem;
+    min-inline-size: 0;
+  }
+  .tetris-game .game-meta .game-category-link {
+    flex: 1 1 4.5rem;
+    justify-content: center;
+    min-inline-size: 0;
+    padding-inline: .25rem;
+    line-height: 1.15;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .tetris-game .game-meta .game-guide-link {
+    flex: 0 0 auto;
+    margin-inline-start: 0;
+  }
+  /* If the frame is narrow relative to the font, let the board and tools
+     stack instead of taking space away from the cells or touch targets. */
+  @container tetris-frame (width < 16.5rem) {
+    .tetris-game.c5-board-game .game-frame .tetris-stage {
+      grid-template:
+        "identity" auto "scores" auto "mode" auto "board" auto
+        "controls" auto "tools" auto "status" auto / minmax(0, 1fr);
+    }
+    .tetris-game.c5-board-game .tetris-stage .hud {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .tetris-game .hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+    .tetris-game .tetris-mode { grid-template-columns: minmax(0, 1fr); }
+    .tetris-game .tetris-mode select { min-inline-size: 0; }
+    .tetris-game .game-frame .game-toolbar {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .tetris-game.c5-board-game .game-frame .game-toolbar > :is(a, button) {
+      padding-inline: .25rem;
+      white-space: normal;
+    }
+  }
+}
+
 /* A phone held sideways can keep the 20 rows without sacrificing touch size. */
 @media (min-width: 34rem) and (max-width: 47.99rem) and (orientation: landscape) and (min-height: 22.5rem) and (max-height: 32rem) {
   .tetris-game .game-breadcrumb { display: none; }
