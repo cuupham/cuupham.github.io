@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, đầu nhận báo đã nhận hồ sơ kích thước và yêu cầu kết quả cân trước khi xét tiếp; chưa cấp lối vào hay ca người. Tín ghim lời trả ở mặt ngoài tập, không giấu dưới bản vẽ mới. Kha mang ảnh hai lỗ bắt trả vào đúng hồ sơ, khép được một câu hỏi nhỏ. Trên bàn trực, thước vẫn nằm cho người đến sau mượn. Anh thấy điều đó đủ tốt cho hết buổi hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đem chiếc thước dùng chung trả lại bàn trực sau khi dùng xong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

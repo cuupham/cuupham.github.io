@@ -28,3 +28,18 @@ export const CHUONG = {
     "Người giữ khoản đã trở về quầy, kịp nhận máy khi chuông reo. Trên bàn, tờ ký nhận còn để mở đến lúc bàn giao. Khoản dùng được đã có người giữ và có người cầm đi, cùng một số tiền vừa tới tay trước khi cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngồi phía trong xe vừa rời bến, người đi khám lấy tờ hẹn ra kiểm lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

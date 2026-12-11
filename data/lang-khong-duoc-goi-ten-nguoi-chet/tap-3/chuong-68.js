@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đêm ấy, Đào dọn hai tờ vào chỗ kín trước khi trải áo. Một lời ngoài đường đã bị trả lại ngay nơi nó xuất hiện; phần giấy trong nhà không phải tung hết ra để làm việc ấy. Mẹ con chị ngủ cạnh nhau, không có tiếng nào trở về theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt riêng hai tờ lời kể rồi ghi lời nhắc bên ngoài bọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

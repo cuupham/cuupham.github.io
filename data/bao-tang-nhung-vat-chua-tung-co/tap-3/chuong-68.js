@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư trả lời tin Hạnh lần cuối: đã ghi nhận đúng khoản công mới, phần cũ còn. Một khoản được trả đã làm nhẹ một việc thật mà không làm đường về ngắn giả. Anh mang theo cách tách ấy, vì lát nữa những chữ đúng hay chưa đúng cũng cần được dùng đúng phần như tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đỡ chiếc bát thử mới cạnh miếng mút sạch trên bàn thấp, dưới sự quan sát của Tấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

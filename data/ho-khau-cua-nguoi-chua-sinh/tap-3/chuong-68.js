@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cậu đưa chị nửa mảnh giấy gói sạch để lau tay, chạy sang đường khi đèn cho đi. Miên đứng chờ lượt của mình, ngón tay còn dính chút đường. Lời hẹn nhỏ đã được giữ bằng một bảng giao ca đủ rõ, không cần thêm ai ở nhà học cách chấp nhận bánh nguội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên và Túc ăn bánh rán còn nóng ở đầu phố; Túc đặt bánh xuống giấy rồi bật cười.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

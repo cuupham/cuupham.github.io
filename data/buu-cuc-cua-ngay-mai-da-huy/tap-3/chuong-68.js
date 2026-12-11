@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bà nhìn lên, thở chậm. Khoảng bùn vẫn ở giữa họ, nhưng lời chờ đã làm được việc của nó: người mẹ đã tìm đến đúng sân để gọi, và lần đầu trong buổi chiều, câu hỏi mẹ đang đâu có một người đang đứng đó trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch068.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân dừng cạnh ghế trên nền liền, để người vợ gọi mẹ ở sân phía dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch068-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
