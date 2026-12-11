@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông tháo dây buộc gói đồ để cháu lấy phần của mình. Tờ hẹn vẫn nằm trên bàn, dưới mẩu giấy đã mềm vì theo ông cả chuyến đi. Ông lấy chiếc vé đã dùng đặt lên trên cho khỏi gió."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý gặp cháu trước cổng trường, tay vẫn cầm gói đồ nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

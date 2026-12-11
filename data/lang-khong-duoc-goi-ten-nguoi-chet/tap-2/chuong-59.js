@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô chép riêng hai câu hỏi về chỗ đứng và hướng ghe rời, đưa chị giữ. Ngoài cửa, Tín đặt dép đã lau lên cao. Bùn hôm nay được rửa khỏi chân, còn mép nước cũ trên giấy vẫn chưa có đường liền để nối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt ghế trên bậc cao khô, còn Đào giữ Tín tránh xa vệt trơn bên bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

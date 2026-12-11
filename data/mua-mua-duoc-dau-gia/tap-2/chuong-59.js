@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra ngoài, Tuân đi về kho, cô trở lại trạm. Mỗi người mang một bản chưa khép hết. Đoạn nước đã sửa được nhận mà không cần nhận thêm công lao cho nó; những món còn nợ cũng vừa có chỗ đứng riêng, khó xóa hơn trong lần đối sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ký riêng phần dữ liệu mình xác nhận rồi đưa bảng đã sửa cho Tuân xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

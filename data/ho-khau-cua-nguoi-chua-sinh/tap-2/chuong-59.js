@@ -31,3 +31,18 @@ export const CHUONG = {
     "Xe về tới, cô đứng lên theo người đi cùng. Bản đồ trong túi vẫn chỉ đường tới quầy; thứ vừa tìm được không chỉ một ngôi nhà khác, mà chỉ một đầu mối phải chịu trả lời trước khi thành phố tiếp tục dùng khoảng trống ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch059.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi nghỉ dưới mái che với cốc nước, còn người đi cùng báo giờ về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch059-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
