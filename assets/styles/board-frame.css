@@ -1,0 +1,202 @@
+/* Opt in per page: the existing canvas and measured gameplay decks stay in
+   place. Play controls are in the frame; full instructions may flow below. */
+.c5-board-game[data-game-frame] > .game-frame {
+  --game-frame-padding: .25rem;
+  --game-frame-gap: .25rem;
+}
+.c5-board-game[data-game-frame] > .game-breadcrumb { display: none; }
+.c5-board-game .game-frame-intro > :is(h2, p, .game-meta) { margin-block: 0 .625rem; }
+.c5-board-game .game-frame-intro > .game-meta { display: flex; }
+.c5-board-game .game-frame-intro > .game-objective,
+.c5-board-game .game-frame-intro > .game-meta > :is([data-game-record], [data-game-played], .game-guide-link) { display: none; }
+.c5-board-game .c5-quick-tip {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.35;
+}
+.c5-board-game .game-frame .game-toolbar > :is(a, button) {
+  min-inline-size: var(--touch);
+  min-block-size: var(--touch);
+  padding-inline: .25rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+.c5-board-game .game-frame .game-toolbar > .game-fullscreen { width: 100%; }
+
+/* Road: keep the approach, side pads, and two genuine overlay CTAs. */
+.dua-xe.c5-board-game[data-game-frame] {
+  --race-ui-height: 17.5rem;
+  --game-frame-max: 70rem;
+}
+.dua-xe.c5-board-game[data-game-frame] > .game-frame {
+  --game-frame-width: min(100%, calc(max(20rem, var(--race-road-width)) + .625rem));
+}
+.dua-xe.c5-board-game .dua-xe-mode select,
+.tetris-game.c5-board-game .tetris-mode select { min-height: var(--touch); }
+.dua-xe.c5-board-game .dua-xe-controls button { min-width: var(--touch); }
+.dua-xe.c5-board-game:has(#game-overlay[data-game-end]:not([hidden]))
+  .game-toolbar > :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .dua-xe.c5-board-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--race-road-width) + 2 * (var(--race-rail) + var(--race-gap) + .3125rem));
+  }
+  .dua-xe.c5-board-game .dua-xe-control-panel .game-toolbar { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .dua-xe.c5-board-game[data-game-frame] { --race-road-width: clamp(11rem, calc((100svh - 5.5rem) * 6 / 7), 24rem); }
+}
+@media (width >= 56rem) and (height > 31rem) {
+  .dua-xe.c5-board-game .game-meta .game-category-link { display: inline-flex; }
+}
+
+/* Brick and maze retain native-size controls and a mirrored center column. */
+.ban-gach.c5-board-game[data-game-frame] { --game-frame-max: 76rem; }
+.me-cung-game.c5-board-game[data-game-frame] { --game-frame-max: 76rem; }
+.ban-gach.c5-board-game[data-game-frame] > .game-frame { --game-frame-width: calc(var(--brick-span) + .625rem); }
+.me-cung-game.c5-board-game[data-game-frame] > .game-frame { --game-frame-width: calc(var(--maze-square) + .625rem); }
+.c5-board-game :is(.ban-gach-deck, .me-cung-deck) { width: 100%; margin: 0; }
+.me-cung-game.c5-board-game .me-cung-difficulty { grid-template-columns: repeat(3, minmax(var(--touch), 1fr)); }
+.me-cung-game.c5-board-game .c5-quick-tip { grid-column: 1 / -1; }
+
+@media (orientation: landscape) and (width >= 35rem) and (height >= 20rem),
+       (width >= 64rem) and (height >= 42rem) {
+  .ban-gach.c5-board-game[data-game-frame] {
+    --brick-span: min(46rem, (100svh - 5.5rem) * 4 / 3);
+    --brick-rail: clamp(var(--brick-rail-min, 8rem), 16vw, 13rem);
+  }
+  .ban-gach.c5-board-game[data-game-frame]:fullscreen { --brick-span: min(49rem, (100svh - 2rem) * 4 / 3); }
+  .ban-gach.c5-board-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--brick-span) + 2 * (var(--brick-rail) + var(--brick-gap) + .3125rem));
+  }
+  .ban-gach.c5-board-game .ban-gach-deck {
+    grid-template-columns: var(--brick-rail) minmax(0, 1fr) var(--brick-rail);
+    align-items: start;
+  }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height >= 19rem),
+       (width >= 64rem) and (height >= 42rem) {
+  .me-cung-game.c5-board-game[data-game-frame] {
+    --maze-square: min(43rem, 100svh - 5.5rem);
+    --maze-rail: clamp(8.625rem, 16vw, 13rem);
+  }
+  .me-cung-game.c5-board-game[data-game-frame]:fullscreen { --maze-square: min(46rem, 100svh - 2rem); }
+  .me-cung-game.c5-board-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--maze-square) + 2 * (var(--maze-rail) + var(--maze-gap) + .3125rem));
+  }
+  .me-cung-game.c5-board-game .me-cung-deck {
+    grid-template-columns: var(--maze-rail) minmax(0, 1fr) var(--maze-rail);
+    align-items: start;
+  }
+}
+@media (width < 18rem) {
+  .me-cung-game.c5-board-game .me-cung-difficulty { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--touch)), 1fr)); }
+}
+
+/* The observatory keeps numbered targets readable at their true 4:3 ratio.
+   The rails are deliberately smaller in compact landscape, not the canvas. */
+.noi-sao-game.c5-board-game[data-game-frame] > .game-frame {
+  --game-frame-width: calc(var(--star-field) + .625rem);
+  --game-frame-background: var(--observatory-paper);
+  --game-frame-border: var(--observatory-edge);
+}
+.noi-sao-game.c5-board-game .noi-sao-deck { width: 100%; }
+.noi-sao-game.c5-board-game .c5-quick-tip { color: var(--observatory-muted); margin-block-end: .25rem; }
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .noi-sao-game.c5-board-game[data-game-frame] {
+    --star-field: min(48rem, max(17rem, (100svh - 8.25rem) * 4 / 3));
+    --star-rail: clamp(6.375rem, 15vw, 10rem);
+  }
+  .noi-sao-game.c5-board-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--star-field) + 2 * (var(--star-rail) + var(--star-gap) + .3125rem));
+  }
+  .noi-sao-game.c5-board-game .noi-sao-deck {
+    grid-template: "name name name" auto "stats board tools" auto / var(--star-rail) minmax(0, 1fr) var(--star-rail);
+  }
+  .noi-sao-game.c5-board-game .noi-sao-deck .noi-sao-hud { grid-template-columns: minmax(0, 1fr); }
+  .noi-sao-game.c5-board-game .noi-sao-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--observatory-edge); }
+  .noi-sao-game.c5-board-game .noi-sao-tools .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .noi-sao-game.c5-board-game[data-game-frame] { --star-field: min(38rem, max(17rem, (100svh - 4.875rem) * 4 / 3)); }
+  .noi-sao-game.c5-board-game .noi-sao-deck {
+    grid-template: "name board tools" auto "stats board tools" 1fr / var(--star-rail) minmax(0, 1fr) var(--star-rail);
+  }
+  .noi-sao-game.c5-board-game .noi-sao-hud .stat-chip { padding-block: .25rem; }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 21rem) {
+  .noi-sao-game.c5-board-game .c5-quick-tip { font-size: .75rem; }
+  .noi-sao-game.c5-board-game .noi-sao-tools #round-status { min-block-size: calc(2.6lh + .5rem); }
+}
+
+/* The 10×20 field is never stretched. Portrait puts pads beside the field;
+   with horizontal room the two functional rails are exactly balanced. */
+.c5-tetris-page { padding-block-start: .5rem; }
+.tetris-game.c5-board-game[data-game-frame] {
+  --game-frame-max: 75rem;
+  --tetris-board-width: clamp(9rem, (100svh - 22.5rem) / 2, 20rem);
+  --game-cta-height: var(--touch);
+}
+.tetris-game.c5-board-game[data-game-frame] > .game-frame { --game-frame-width: 34rem; }
+.tetris-game.c5-board-game .tetris-stage { min-width: 0; }
+.tetris-game.c5-board-game .game-frame .game-toolbar { width: 100%; }
+.tetris-game.c5-board-game .game-frame .game-guide-link { min-block-size: var(--touch); }
+.tetris-game.c5-board-game #game-status { min-height: 1lh; }
+.tetris-game.c5-board-game:has(#game-overlay[data-game-end]:not([hidden]))
+  .game-toolbar > :is(.game-toolbar-library, #restart):not(:focus) { visibility: hidden; }
+
+@media (width < 48rem) {
+  .tetris-game.c5-board-game .tetris-stage {
+    grid-template:
+      "identity identity" auto "scores scores" auto "mode mode" auto
+      "board controls" auto "tools tools" auto "status status" auto /
+      minmax(0, 1fr) minmax(6.25rem, 28%);
+  }
+}
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .tetris-game.c5-board-game[data-game-frame] {
+    --tetris-board-width: clamp(7.25rem, (100svh - 5.75rem) / 2, 24rem);
+    --c5-tetris-rail: clamp(9.375rem, 23vw, 22rem);
+  }
+  .tetris-game.c5-board-game[data-game-frame]:fullscreen {
+    --tetris-board-width: clamp(7.25rem, (100svh - 2rem) / 2, 24rem);
+  }
+  .tetris-game.c5-board-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--tetris-board-width) + 2 * (var(--c5-tetris-rail) + .625rem));
+  }
+  .tetris-game.c5-board-game .tetris-stage {
+    grid-template: "summary board tools" auto / minmax(0, 1fr) var(--tetris-board-width) minmax(0, 1fr);
+    gap: .375rem;
+  }
+  .tetris-game.c5-board-game :is(.tetris-summary, .tetris-tools) { display: grid; align-content: start; gap: .375rem; }
+  .tetris-game.c5-board-game .tetris-summary { grid-area: summary; grid-template-areas: "identity" "scores" "mode"; }
+  .tetris-game.c5-board-game .tetris-tools {
+    grid-area: tools;
+    grid-template-areas: "controls" "toolbar" "status";
+    container-type: inline-size;
+  }
+  .tetris-game.c5-board-game .tetris-tools .game-toolbar { grid-area: toolbar; display: grid; grid-template-columns: repeat(3, minmax(var(--touch), 1fr)); gap: .25rem; }
+}
+@container (width < 12.875rem) {
+  .tetris-game.c5-board-game .tetris-control-deck #direction-pad {
+    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+  }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 27rem) {
+  .tetris-game.c5-board-game .tetris-tools .game-toolbar > :is(a, button) { font-size: .75rem; }
+  .tetris-game.c5-board-game .tetris-game-head { gap: .25rem; }
+  .tetris-game.c5-board-game .game-heading h1 { font-size: 1.25rem; }
+  .tetris-game.c5-board-game .game-meta > .game-category-link { display: none; }
+  .tetris-game.c5-board-game .tetris-stage .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; }
+  .tetris-game.c5-board-game .tetris-mode { grid-template-columns: minmax(0, 1fr); align-items: start; padding: .25rem; }
+  .tetris-game.c5-board-game .tetris-mode select { inline-size: 100%; min-inline-size: 0; font-size: .75rem; }
+  .tetris-game.c5-board-game .tetris-stage .overlay-panel { padding: .25rem; gap: .25rem; }
+  .tetris-game.c5-board-game .game-overlay #overlay-action { min-height: var(--touch); padding: .25rem .375rem; }
+  .tetris-game.c5-board-game .game-overlay :is(#overlay-title, #overlay-sub) { font-size: .75rem; line-height: 1.28; }
+  .tetris-game.c5-board-game .game-overlay .game-end-record { display: none; }
+  .tetris-game.c5-board-game .game-end-links { width: 100%; display: grid; gap: .125rem; }
+  .tetris-game.c5-board-game .game-end-links > a { padding: .125rem; min-height: var(--touch); font-size: .75rem; }
+}
