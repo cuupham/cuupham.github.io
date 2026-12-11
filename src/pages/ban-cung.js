@@ -399,6 +399,10 @@ canvas.addEventListener('keydown', event => {
 
 canvas.addEventListener('keyup', event => {
   if (event.code !== 'Space' || round?.draw?.pointerId !== null) return;
+  if (event.altKey || event.ctrlKey || event.metaKey) {
+    cancelDraw();
+    return;
+  }
   event.preventDefault();
   releaseArrow();
 });
