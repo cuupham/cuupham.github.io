@@ -46,6 +46,8 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/do-min.css?v=fd7d387dc6fe">
+  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
+  <link rel="stylesheet" href="/assets/styles/puzzle-frame.css?v=2603fa57dda9">
   <script type="module" src="/src/pages/do-min.js?v=7af652b997b5"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
@@ -61,8 +63,8 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page mine-page" data-reveal>
-    <section class="game do-min" data-difficulty="de" aria-labelledby="game-title" tabindex="-1" data-game-id="do-min">
+  <main class="shell game-page mine-page" data-reveal data-game-frame-page>
+    <section class="game do-min puzzle-frame-game" data-difficulty="de" aria-labelledby="game-title" tabindex="-1" data-game-id="do-min" data-game-frame>
       <nav class="game-breadcrumb" aria-label="Đường dẫn">
         <ol>
           <li><a href="/">Trang chủ</a></li>
@@ -71,74 +73,80 @@
           <li aria-current="page">Dò mìn</li>
         </ol>
       </nav>
-      <div class="mine-layout">
-        <div class="mine-nav">
-          <div class="mine-identity">
-            <div class="game-heading">
-              <h1 id="game-title">Dò mìn</h1>
+      <div class="game-frame">
+        <div class="mine-layout">
+          <div class="mine-nav">
+            <div class="mine-identity">
+              <div class="game-heading">
+                <h1 id="game-title">Dò mìn</h1>
+              </div>
+              <div class="game-meta">
+                <a class="game-category-link" href="/games/?cat=arcade_classic#game-library-title">Arcade &amp; Cổ Điển</a>
+                <span data-game-record></span>
+                <span data-game-played hidden>Đã chơi</span>
+              </div>
             </div>
-            <div class="game-meta">
-              <a class="game-category-link" href="/games/?cat=arcade_classic#game-library-title">Arcade &amp; Cổ Điển</a>
-              <span data-game-record></span>
-              <span data-game-played hidden>Đã chơi</span>
+            <fieldset class="mine-difficulty">
+              <legend class="sr-only">Độ khó</legend>
+              <button type="button" data-level="de" aria-pressed="true">Dễ <small>9 × 9 · 10 mìn</small></button>
+              <button type="button" data-level="vua" aria-pressed="false">Vừa <small>16 × 16 · 40 mìn</small></button>
+              <button type="button" data-level="kho" aria-pressed="false">Khó <small>16 × 30 · 99 mìn</small></button>
+            </fieldset>
+          </div>
+          <div class="mine-stats">
+            <div role="group" class="hud mine-hud" aria-label="Thông tin ván chơi">
+              <p class="stat-chip mine-flag-stat">
+                <label for="mine-count">
+                  <span class="mine-flag-compact" aria-hidden="true">Cờ / mìn</span>
+                  <span class="mine-flag-wide" aria-hidden="true">Cờ / tổng mìn</span>
+                  <span class="sr-only">Cờ đã cắm trên tổng số mìn</span>
+                </label>
+                <output id="mine-count" aria-live="off">0/10</output>
+              </p>
+              <p class="stat-chip"><label for="timer">Thời gian</label><output id="timer" aria-live="off">0 giây</output></p>
+              <p class="stat-chip"><label for="best-time">Kỷ lục</label><output id="best-time" aria-live="off">—</output></p>
+            </div>
+            <div class="mine-input-mode" role="group" aria-label="Thao tác khi chọn ô">
+              <button type="button" data-mine-action="reveal" aria-controls="board" aria-pressed="true">Mở ô</button>
+              <button type="button" data-mine-action="flag" aria-controls="board" aria-pressed="false">Cắm / gỡ cờ</button>
             </div>
           </div>
-          <fieldset class="mine-difficulty">
-            <legend class="sr-only">Độ khó</legend>
-            <button type="button" data-level="de" aria-pressed="true">Dễ <small>9 × 9 · 10 mìn</small></button>
-            <button type="button" data-level="vua" aria-pressed="false">Vừa <small>16 × 16 · 40 mìn</small></button>
-            <button type="button" data-level="kho" aria-pressed="false">Khó <small>16 × 30 · 99 mìn</small></button>
-          </fieldset>
-        </div>
-        <div class="mine-stats">
-          <div role="group" class="hud mine-hud" aria-label="Thông tin ván chơi">
-            <p class="stat-chip mine-flag-stat">
-              <label for="mine-count">
-                <span class="mine-flag-compact" aria-hidden="true">Cờ / mìn</span>
-                <span class="mine-flag-wide" aria-hidden="true">Cờ / tổng mìn</span>
-                <span class="sr-only">Cờ đã cắm trên tổng số mìn</span>
-              </label>
-              <output id="mine-count" aria-live="off">0/10</output>
-            </p>
-            <p class="stat-chip"><label for="timer">Thời gian</label><output id="timer" aria-live="off">0 giây</output></p>
-            <p class="stat-chip"><label for="best-time">Kỷ lục</label><output id="best-time" aria-live="off">—</output></p>
-          </div>
-          <div class="mine-input-mode" role="group" aria-label="Thao tác khi chọn ô">
-            <button type="button" data-mine-action="reveal" aria-controls="board" aria-pressed="true">Mở ô</button>
-            <button type="button" data-mine-action="flag" aria-controls="board" aria-pressed="false">Cắm / gỡ cờ</button>
-          </div>
-        </div>
-        <div class="mine-field">
-          <div class="play-area mine-play-area">
-            <div class="mine-board-scroll">
-              <div class="mine-board" id="board" role="group" aria-label="Bàn dò mìn" aria-describedby="game-hint" inert></div>
-            </div>
-            <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
-              <div class="overlay-panel">
-                <p id="game-status" role="status">Sẵn sàng dò mìn?</p>
-                <button class="button" id="start" type="button" aria-describedby="game-status" disabled data-game-cta>Bắt đầu</button>
-                <p class="game-end-record" hidden></p>
-                <div class="game-end-links" hidden>
-                  <a data-game-next href="/games/snake.html">Trò chơi khác</a>
-                  <a href="/games/">Về thư viện</a>
+          <div class="mine-field">
+            <div class="play-area mine-play-area">
+              <div class="mine-board-scroll">
+                <div class="mine-board" id="board" role="group" aria-label="Bàn dò mìn" aria-describedby="game-hint" inert></div>
+              </div>
+              <div class="game-overlay" id="game-overlay" data-game-overlay data-start="start" data-replay="start">
+                <div class="overlay-panel">
+                  <p id="game-status" role="status">Sẵn sàng dò mìn?</p>
+                  <button class="button" id="start" type="button" aria-describedby="game-status" disabled data-game-cta>Bắt đầu</button>
+                  <p class="game-end-record" hidden></p>
+                  <div class="game-end-links" hidden>
+                    <a data-game-next href="/games/snake.html">Trò chơi khác</a>
+                    <a href="/games/">Về thư viện</a>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="mine-support">
-          <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
-            <a class="game-toolbar-library" href="/games/">Về thư viện</a>
-            <button type="button" data-game-restart="start">Chơi lại</button>
-            <button class="sound-toggle" id="sound-toggle" type="button" aria-label="Âm thanh" aria-pressed="true">♪ Âm thanh: Bật</button>
-            <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+          <div class="mine-support">
+            <div class="game-toolbar" role="group" aria-label="Công cụ trò chơi">
+              <a class="game-toolbar-library" href="/games/">Về thư viện</a>
+              <button type="button" data-game-restart="start">Chơi lại</button>
+              <button class="sound-toggle" id="sound-toggle" type="button" aria-label="Âm thanh" aria-pressed="true">♪ Âm thanh: Bật</button>
+              <button class="game-fullscreen" type="button" aria-label="Toàn màn hình" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></svg></button>
+            </div>
           </div>
-          <p class="game-hint" id="game-hint">
-            <span class="game-control-line"><strong>Luật:</strong> Mở hết ô an toàn để thắng. Số cho biết số mìn xung quanh. Lần mở đầu luôn an toàn.</span>
-            <span class="game-control-line"><strong>Thao tác:</strong> Dùng Mở ô hoặc Cắm / gỡ cờ khi nhấp, chạm hay nhấn Enter/phím cách. Mũi tên để di chuyển.</span>
-            <span class="game-control-line"><strong>Cờ nhanh:</strong> Chuột phải, F hoặc nhấn giữ. Chơi lại giữ chế độ.</span>
-          </p>
         </div>
+      </div>
+      <div class="game-frame-intro">
+        <h2>Giới thiệu</h2>
+        <p>Dò và mở các ô an toàn. Dùng số manh mối để tránh mìn.</p>
+        <p class="game-hint" id="game-hint">
+          <span class="game-control-line"><strong>Luật:</strong> Mở hết ô an toàn để thắng. Số cho biết số mìn xung quanh. Lần mở đầu luôn an toàn.</span>
+          <span class="game-control-line"><strong>Thao tác:</strong> Dùng Mở ô hoặc Cắm / gỡ cờ khi nhấp, chạm hay nhấn Enter/phím cách. Mũi tên để di chuyển.</span>
+          <span class="game-control-line"><strong>Cờ nhanh:</strong> Chuột phải, F hoặc nhấn giữ. Chơi lại giữ chế độ.</span>
+        </p>
       </div>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>

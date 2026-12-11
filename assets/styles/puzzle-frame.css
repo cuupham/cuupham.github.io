@@ -1,0 +1,264 @@
+/* The frame groups controls with the original board, never with an added
+   interaction layer. Keep each game's internal panning surface unmodified. */
+.puzzle-frame-game[data-game-frame] > .game-frame {
+  --game-frame-padding: .25rem;
+  --game-frame-gap: .25rem;
+}
+.puzzle-frame-game[data-game-frame] > .game-breadcrumb { display: none; }
+.puzzle-frame-game .game-frame-intro > :is(h2, p, .game-meta) { margin-block: 0 .625rem; }
+.puzzle-frame-game .game-frame-intro > .game-meta { display: flex; }
+.puzzle-frame-game .game-frame-intro > .game-objective,
+.puzzle-frame-game .game-frame-intro > .game-meta > :is([data-game-record], [data-game-played], .game-guide-link) { display: none; }
+.puzzle-frame-game .puzzle-frame-tip {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.35;
+}
+.puzzle-frame-game .game-frame .game-toolbar > :is(a, button) {
+  min-inline-size: var(--touch);
+  min-block-size: var(--touch);
+  white-space: normal;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* Nine Easy cells fit from edge to edge. For higher difficulties only the
+   existing scroll well pans; it keeps its full-size cells and nav footer. */
+.do-min.puzzle-frame-game[data-game-frame] { --game-frame-max: 74rem; }
+.do-min.puzzle-frame-game[data-game-frame] > .game-frame { --game-frame-width: calc(var(--mine-center) + .625rem); }
+.do-min.puzzle-frame-game .mine-nav .game-meta .game-category-link { display: inline-flex; }
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .do-min.puzzle-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--mine-center) + 2 * (var(--mine-rail) + var(--mine-gap) + .3125rem));
+  }
+}
+@media (width >= 56rem) and (height > 34rem) {
+  .do-min.puzzle-frame-game .mine-nav .game-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .do-min.puzzle-frame-game[data-game-frame] {
+    --mine-gap: .375rem;
+    --mine-min-rail: 7rem;
+  }
+}
+
+@media (orientation: landscape) and (35rem <= width < 56rem) and (height > 31rem) {
+  .do-min.puzzle-frame-game[data-game-frame] { --mine-center: clamp(15rem, 100svh - 5.5rem, 36rem); }
+}
+
+/* Sudoku keeps mouse, keyboard and touch on the same 9×9 board. Short
+   landscapes reserve the right rail for the keypad, not the toolbar. */
+.sudoku.puzzle-frame-game[data-game-frame] { --game-frame-max: 75rem; }
+.sudoku.puzzle-frame-game[data-game-frame] > .game-frame { --game-frame-width: 40.625rem; }
+@media (width <= 27.1875rem) {
+  .sudoku.puzzle-frame-game .sudoku-stage > .play-area { margin-inline: 0; width: 100%; }
+}
+@media (orientation: portrait) and (width <= 390px) and (height <= 831px) {
+  .sudoku.puzzle-frame-game:not(:fullscreen) { --sudoku-portrait-chrome: 26.25rem; }
+}
+@media (orientation: landscape) and (width >= 35rem), (width >= 72rem) {
+  .sudoku.puzzle-frame-game[data-game-frame] {
+    --f6-sudoku-rail: clamp(8.75rem, 18vw, 16rem);
+    --sudoku-board-width: clamp(var(--sudoku-board-min), 100svh - 6rem, 40rem);
+  }
+  .sudoku.puzzle-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--sudoku-board-width) + 2 * (var(--f6-sudoku-rail) + .625rem));
+  }
+  .sudoku.puzzle-frame-game[data-game-frame] .sudoku-stage {
+    grid-template: "intro board numbers" auto "difficulty board numbers" auto
+      "metrics board numbers" auto "tools board actions" auto "pan board actions" 1fr /
+      minmax(var(--f6-sudoku-rail), 1fr) minmax(0, var(--sudoku-board-width)) minmax(var(--f6-sudoku-rail), 1fr);
+    gap: .375rem;
+  }
+  .sudoku.puzzle-frame-game .sudoku-rail { display: contents; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-head { grid-area: intro; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-difficulties { grid-area: difficulty; }
+  .sudoku.puzzle-frame-game .sudoku-stage .hud { grid-area: metrics; }
+  .sudoku.puzzle-frame-game .sudoku-stage .game-toolbar {
+    grid-area: tools;
+    --game-cta-width: var(--touch);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(var(--touch), 1fr));
+    gap: .1875rem;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage .game-toolbar > :is(a, button) {
+    width: 100%;
+    margin: 0;
+    padding-inline: .1875rem;
+    font-size: .75rem;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage #number-pad {
+    grid-area: numbers;
+    grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+    gap: .1875rem;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-actions { grid-area: actions; gap: .1875rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-actions button { min-width: var(--touch); padding-inline: .125rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .play-area { justify-self: stretch; width: 100%; overflow: hidden; }
+  .sudoku.puzzle-frame-game .sudoku-board-pan {
+    display: block;
+    width: 100%;
+    max-block-size: calc(100svh - 5.5rem);
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: var(--surface);
+  }
+  .sudoku.puzzle-frame-game .sudoku-board {
+    width: 100%;
+    min-width: var(--sudoku-board-min);
+  }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 28rem) {
+  .sudoku.puzzle-frame-game[data-game-frame] { --f6-sudoku-rail: 8.75rem; }
+  .game-page:has(> .sudoku.puzzle-frame-game) { --gutter: .5rem; padding-block-start: .25rem; }
+  .sudoku.puzzle-frame-game[data-game-frame] .sudoku-stage { grid-template-rows: auto auto auto auto 1fr; gap: .1875rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-head { flex-wrap: nowrap; gap: .1875rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-head h1 { font-size: 1.125rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-head .game-meta { flex: 0 1 auto; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-head .game-guide-link { min-height: var(--touch); font-size: .6875rem; padding-inline: .1875rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-difficulties button { min-width: var(--touch); padding-inline: .125rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .hud { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0; gap: 0; }
+  .sudoku.puzzle-frame-game .sudoku-stage .hud .stat-chip {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 3rem;
+    gap: .125rem;
+    padding: .125rem;
+    text-align: center;
+    border: 0;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage .hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+  .sudoku.puzzle-frame-game .sudoku-stage .hud .stat-chip > :first-child { font-size: .625rem; letter-spacing: normal; line-height: 1.15; }
+  .sudoku.puzzle-frame-game .sudoku-stage .hud .stat-chip > :is(output, .sudoku-stat) { font-size: .8125rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-actions button { font-size: .6875rem; line-height: 1.2; }
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-pan-tip { display: block; grid-area: pan; margin: 0; font-size: .6875rem; }
+}
+
+/* Caro retains the 44px 15×15 board. A viewport window never changes the
+   scrollable geometry, status, or actual place/undo buttons. */
+.co-caro.puzzle-frame-game[data-game-frame] { --game-frame-max: 76rem; }
+.co-caro.puzzle-frame-game[data-game-frame] > .game-frame { --game-frame-width: calc(var(--caro-view-width) + .625rem); }
+.co-caro.puzzle-frame-game .co-caro-deck { width: 100%; margin: 0; }
+@media (orientation: landscape) and (width >= 35rem), (width >= 64rem) and (height >= 42rem) {
+  .co-caro.puzzle-frame-game[data-game-frame] {
+    --caro-view-width: min(41.25rem, 100svh - 5.5rem);
+    --caro-view-height: var(--caro-view-width);
+    --f6-caro-rail: clamp(7.75rem, 17vw, 13rem);
+  }
+  .co-caro.puzzle-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--caro-view-width) + 2 * (var(--f6-caro-rail) + var(--caro-gap) + .3125rem));
+  }
+  .co-caro.puzzle-frame-game .co-caro-deck {
+    grid-template-columns: var(--f6-caro-rail) minmax(0, 1fr) var(--f6-caro-rail);
+    align-items: start;
+  }
+  .co-caro.puzzle-frame-game .co-caro-actions,
+  .co-caro.puzzle-frame-game .co-caro-side .game-toolbar { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
+  .co-caro.puzzle-frame-game .co-caro-side .game-toolbar {
+    --game-cta-width: var(--touch);
+    --game-cta-height: var(--touch);
+  }
+  .co-caro.puzzle-frame-game .co-caro-side .game-toolbar > :is(a, button, #new-game) {
+    min-width: var(--touch);
+    grid-column: auto;
+    margin: 0;
+    width: 100%;
+  }
+  .co-caro.puzzle-frame-game .co-caro-side .game-toolbar > :is(a, button) { padding-inline: .1875rem; }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 22.5rem) {
+  .co-caro.puzzle-frame-game .co-caro-summary h1 { font-size: 1.125rem; }
+  .co-caro.puzzle-frame-game .co-caro-summary .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .co-caro.puzzle-frame-game .co-caro-summary .hud .stat-chip { grid-template: auto 1fr / minmax(0, 1fr); padding: .1875rem; text-align: center; }
+  .co-caro.puzzle-frame-game .co-caro-summary .hud .stat-chip output { text-align: center; }
+  .co-caro.puzzle-frame-game .co-caro-side :is(.game-toolbar > *, .co-caro-actions button) { font-size: .75rem; }
+}
+
+/* Square match boards stay centered and use their existing slots and score. */
+.noi-ba.puzzle-frame-game[data-game-frame] > .game-frame { --game-frame-width: calc(var(--noi-ba-edge) + .625rem); }
+.noi-ba.puzzle-frame-game:not(:fullscreen) .game-frame .noi-ba-area { width: 100%; margin-inline: 0; }
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .noi-ba.puzzle-frame-game[data-game-frame] {
+    --noi-ba-edge: clamp(13rem, 100svh - 5.5rem, 40rem);
+    --noi-ba-rail: clamp(8.25rem, 17vw, 12rem);
+  }
+  .noi-ba.puzzle-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--noi-ba-edge) + 2 * (var(--noi-ba-rail) + var(--noi-ba-gap) + .3125rem));
+  }
+  .noi-ba.puzzle-frame-game .noi-ba-deck { grid-template-columns: var(--noi-ba-rail) minmax(0, 1fr) var(--noi-ba-rail); }
+}
+
+/* The pipe frame retains its corner markers while fitting all 25 tiles;
+   the original panel is adjacent to the board in sideways layouts. */
+.noi-ong-game.puzzle-frame-game .noi-ong-deck > .puzzle-frame-tip { grid-area: tip; }
+.noi-ong-game.puzzle-frame-game .game-frame-intro .noi-ong-guide { margin: 0; }
+.noi-ong-game.puzzle-frame-game .game-frame-intro .noi-ong-guide summary { min-height: var(--touch); }
+.noi-ong-game.puzzle-frame-game[data-game-frame] > .game-frame { --game-frame-width: 42rem; }
+.noi-ong-game.puzzle-frame-game .noi-ong-deck {
+  grid-template: "name tools" auto "stats stats" auto "board board" auto "legend legend" auto "panel panel" auto "tip tip" auto /
+    minmax(0, 1fr) auto;
+}
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .noi-ong-game.puzzle-frame-game[data-game-frame] {
+    --noi-board-size: min(36rem, 100svh - 11rem);
+    --f6-pipe-rail: clamp(8rem, 17vw, 13.5rem);
+  }
+  .noi-ong-game.puzzle-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--noi-board-size) + 2 * (var(--f6-pipe-rail) + var(--noi-gap) + .3125rem));
+  }
+  .noi-ong-game.puzzle-frame-game .noi-ong-deck {
+    grid-template: "name name name" auto "stats board tools" auto "legend board panel" auto "tip board panel" 1fr /
+      minmax(var(--f6-pipe-rail), 1fr) minmax(0, var(--noi-board-size)) minmax(var(--f6-pipe-rail), 1fr);
+  }
+  .noi-ong-game.puzzle-frame-game .game-heading { justify-content: center; }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .noi-ong-page:has(> .puzzle-frame-game) { padding-block-start: .25rem; }
+  .noi-ong-game.puzzle-frame-game[data-game-frame] {
+    --noi-board-size: max(14.75rem, 100svh - 5.5rem);
+    --noi-marker-band: .4375rem;
+  }
+  .noi-ong-game.puzzle-frame-game .noi-ong-deck {
+    grid-template: "name board tools" auto "stats board panel" auto "legend board panel" auto "tip board panel" 1fr /
+      minmax(var(--f6-pipe-rail), 1fr) minmax(0, var(--noi-board-size)) minmax(var(--f6-pipe-rail), 1fr);
+  }
+  .noi-ong-game.puzzle-frame-game .noi-ong-board { padding: .1875rem; }
+  .noi-ong-game.puzzle-frame-game .noi-ong-marker { padding-block: 0; font-size: .625rem; line-height: 1.15; }
+  .noi-ong-game.puzzle-frame-game .noi-ong-source .noi-ong-marker { bottom: 100%; }
+  .noi-ong-game.puzzle-frame-game .noi-ong-destination .noi-ong-marker { top: 100%; }
+}
+@media (orientation: landscape) and (35rem <= width < 56rem) and (height > 31rem) {
+  .noi-ong-game.puzzle-frame-game .noi-ong-panel .overlay-panel { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
+  .noi-ong-game.puzzle-frame-game .noi-ong-panel #restart { grid-column: 1 / -1; }
+}
+
+/* The 4×4 board is centered even on wide screens, with real pads at right. */
+.game-2048.puzzle-frame-game[data-game-frame] { --game-frame-max: 76rem; }
+.game-2048.puzzle-frame-game[data-game-frame] > .game-frame { --game-frame-width: 34.625rem; }
+.game-2048.puzzle-frame-game .game-2048-stage { min-width: 0; }
+.game-2048.puzzle-frame-game .game-meta [data-game-played] { display: none; }
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .game-2048.puzzle-frame-game[data-game-frame] {
+    --stage-2048-gap: clamp(.25rem, 1vw, .75rem);
+    --f6-2048-rail: clamp(7.5rem, 16vw, 13rem);
+  }
+  .game-2048.puzzle-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--board-2048-max) + 2 * (var(--f6-2048-rail) + var(--stage-2048-gap) + .3125rem));
+  }
+  .game-2048.puzzle-frame-game .game-2048-stage {
+    grid-template: "identity board moves" auto "scores board tools" auto "status board ." 1fr /
+      minmax(var(--f6-2048-rail), 1fr) minmax(0, var(--board-2048-max)) minmax(var(--f6-2048-rail), 1fr);
+    gap: var(--stage-2048-gap);
+  }
+  .game-2048.puzzle-frame-game .controls-2048 { grid-template-columns: repeat(2, minmax(var(--touch), 1fr)); }
+  .game-2048.puzzle-frame-game .game-toolbar {
+    display: grid;
+    grid-template-columns: minmax(var(--touch), 1fr) var(--touch);
+    gap: .25rem;
+  }
+  .game-2048.puzzle-frame-game .game-toolbar > a { grid-column: 1 / -1; }
+  .game-2048.puzzle-frame-game .game-toolbar > :is(a, button) { margin: 0; width: 100%; padding-inline: .25rem; }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 34rem) {
+  .game-2048.puzzle-frame-game[data-game-frame] { --board-2048-max: max(13rem, 100svh - 5.5rem); }
+}

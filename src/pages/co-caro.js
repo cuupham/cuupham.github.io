@@ -224,6 +224,30 @@ function selectCell(index, focus = false) {
   if (focus) cells[selected].focus();
 }
 
+function focusArrowCell(index) {
+  selectCell(index);
+  const cell = cells[index];
+  if (boardScroller.scrollWidth <= boardScroller.clientWidth &&
+      boardScroller.scrollHeight <= boardScroller.clientHeight) {
+    cell.focus();
+    return;
+  }
+
+  // On a cropped board, only pan the inner viewport. Native focus can leave
+  // most of the next cell behind the edge, or scroll the whole page.
+  cell.focus({ preventScroll: true });
+  if (document.activeElement !== cell) return;
+  const target = cell.getBoundingClientRect();
+  const panel = boardScroller.getBoundingClientRect();
+  const x = panel.left + boardScroller.clientLeft;
+  const y = panel.top + boardScroller.clientTop;
+  const right = Math.min(panel.right, x + boardScroller.clientWidth);
+  const bottom = Math.min(panel.bottom, y + boardScroller.clientHeight);
+  const left = target.left < x ? Math.floor(target.left - x) : Math.ceil(Math.max(0, target.right - right));
+  const top = target.top < y ? Math.floor(target.top - y) : Math.ceil(Math.max(0, target.bottom - bottom));
+  if (left || top) boardScroller.scrollBy({ left, top, behavior: 'instant' });
+}
+
 function finish(result, line = []) {
   saveStats(current => {
     const streak = result === 'wins' ? current.streak + 1 : 0;
@@ -347,7 +371,7 @@ boardElement.addEventListener('keydown', event => {
   const [dr, dc] = direction;
   const row = Math.floor(selected / SIZE) + dr;
   const column = selected % SIZE + dc;
-  if (inBoard(row, column)) selectCell(row * SIZE + column, true);
+  if (inBoard(row, column)) focusArrowCell(row * SIZE + column);
 });
 
 game.querySelector('#new-game').addEventListener('click', newGame);
