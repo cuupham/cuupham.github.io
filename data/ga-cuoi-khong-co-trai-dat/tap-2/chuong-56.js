@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều, anh tới bàn ga đúng lượt hẹn xác nhận kiểm sáng sau. Giá đã trả từ phần bảo dưỡng được duyệt, bến vẫn giữ tới hết ngày hai mươi. Không có ai bị gọi rời lớp để cùng anh ngồi đợi. Trên bảng sinh hoạt, tên người phản đối còn nguyên cạnh phần công kho; ô đồng ý chuyển tuyến để trống. Kha nhìn nó trước khi về. Lần đầu, một ô trống trong kế hoạch không làm anh muốn tìm bút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch056.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cùng Kha xếp lại hai chiếc ghế trước khi trả bàn học ở khu chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch056-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
