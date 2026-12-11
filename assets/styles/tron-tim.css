@@ -3,10 +3,67 @@
 .tron-tim-game[data-game-id] {
   --game-inline-limit: 82rem;
   --game-cta-height: 44px;
+  --game-cta-bg: #993a45;
+  --game-cta-hover: #87313b;
+  --game-cta-active: #762b34;
+  --hide-paper: #fff6e7;
+  --hide-plate: #fbefd9;
+  --hide-deck: #ead9d8;
+  --hide-ink: #2d2740;
+  --hide-muted: #60495c;
+  --hide-line: #9e7789;
+  --hide-seam: #b97378;
+  --hide-focus: #753e61;
+  --hide-icon: #573b59;
+  --hide-found: #d6eddf;
+  --hide-found-ink: #214c42;
+  --hide-miss: #f4d8da;
+  --hide-miss-ink: #733742;
   display: grid;
   align-items: start;
   gap: .625rem;
 }
+
+[data-theme="dark"] .tron-tim-game[data-game-id] {
+  --hide-paper: #28273e;
+  --hide-plate: #302b46;
+  --hide-deck: #1e2036;
+  --hide-ink: #fff1da;
+  --hide-muted: #d5c3cd;
+  --hide-line: #8c768e;
+  --hide-seam: #d18790;
+  --hide-focus: #ffd0a4;
+  --hide-icon: #e7c3ce;
+  --hide-found: #254c48;
+  --hide-found-ink: #d9f5e2;
+  --hide-miss: #563343;
+  --hide-miss-ink: #ffe0de;
+}
+
+.tron-tim-game :is(.tron-tim-hud.hud, .game-guide, .overlay-panel, .game-toolbar > :is(a, button), .game-end-links > a) {
+  border-color: var(--hide-line);
+  background: var(--hide-paper);
+  color: var(--hide-ink);
+}
+
+.tron-tim-game :is(.tron-tim-hud, .game-guide, .overlay-panel) {
+  box-shadow: inset 0 2px var(--hide-seam);
+}
+
+.tron-tim-game .game-hint { color: var(--hide-muted); }
+.tron-tim-game :is(.game-toolbar > *, .game-end-links > *, .tron-tim-actions .button, #start) {
+  -webkit-tap-highlight-color: transparent;
+}
+.tron-tim-game :is(.game-toolbar > *, .game-end-links > *, .tron-tim-actions .button, #start):focus-visible {
+  outline: 2px solid var(--hide-focus);
+  outline-offset: -3px;
+}
+.tron-tim-game :is(.game-toolbar > *, .game-end-links > *):is(:hover, :active) {
+  border-color: var(--hide-focus);
+  background: var(--hide-plate);
+  color: var(--hide-ink);
+}
+.tron-tim-game #start:focus-visible { outline-color: #fff4db; }
 
 .tron-tim-game :is(.tron-tim-identity, .tron-tim-deck, .tron-tim-rail) { min-inline-size: 0; }
 .tron-tim-identity { display: flex; align-items: center; justify-content: space-between; gap: .375rem; }
@@ -16,7 +73,7 @@
 .tron-tim-game .game-meta > :not(:first-child),
 .tron-tim-game :is(.game-objective, .game-breadcrumb) { display: none; }
 .tron-tim-game .game-meta .game-category-link { padding: .125rem .5rem; white-space: nowrap; }
-.tron-tim-deck { display: grid; gap: .5rem; }
+.tron-tim-deck { display: grid; gap: .5rem; container-type: inline-size; }
 
 .tron-tim-game .tron-tim-hud.hud {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -34,16 +91,23 @@
   text-align: center;
 }
 
-.tron-tim-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--line); }
+.tron-tim-hud .stat-chip + .stat-chip { border-inline-start: 1px solid var(--hide-line); }
 .tron-tim-hud .stat-chip span { font-size: .7rem; letter-spacing: 0; }
 .tron-tim-hud .stat-chip output { font-size: 1.0625rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
 
+/* Reflow the HUD when enlarged type no longer fits four real columns. */
+@container (max-width: 17rem) {
+  .tron-tim-game .tron-tim-hud.hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tron-tim-hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+  .tron-tim-hud .stat-chip:nth-child(n + 3) { border-block-start: 1px solid var(--hide-line); }
+}
+
 .tron-tim-area {
-  --hide-ink: var(--cover-letter-color);
   padding: .625rem;
   gap: .5rem;
-  background: var(--arcade);
+  background: var(--hide-deck);
   color: var(--hide-ink);
+  box-shadow: inset 0 0 0 1px var(--hide-line);
 }
 
 .tron-tim-game[data-game-id] .tron-tim-area .game-overlay {
@@ -62,6 +126,7 @@
   padding: .75rem .625rem;
 }
 
+.tron-tim-status { position: relative; }
 .tron-tim-status #game-status {
   font-size: clamp(1.0625rem, 2vw, 1.375rem);
   line-height: 1.35;
@@ -77,11 +142,49 @@
 
 .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) .overlay-panel { text-align: start; }
 .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) .tron-tim-status { width: 100%; }
-.tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-status { min-block-size: 4.05em; }
+.tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-status { min-block-size: 3lh; }
 .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-summary {
   display: block;
-  min-block-size: 2.8em;
-  color: #ffe7ae;
+  min-block-size: 2lh;
+  padding-inline-end: 2.2rem;
+  color: var(--hide-muted);
+}
+
+.tron-tim-area[data-verdict] .tron-tim-status::after {
+  position: absolute;
+  inset: auto .1875rem .05rem auto;
+  width: 1.9rem;
+  height: 1px;
+  background: var(--hide-line);
+  content: "";
+  pointer-events: none;
+}
+.tron-tim-reaction {
+  position: absolute;
+  inset: auto .1875rem .125rem auto;
+  display: none;
+  width: 1.9rem;
+  height: 1.9rem;
+  stroke: #402b42;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  pointer-events: none;
+}
+.tron-tim-reaction-hair { fill: #be7186; }
+.tron-tim-reaction-face { fill: #ffdfb7; }
+.tron-tim-reaction :is(.tron-tim-reaction-glee, .tron-tim-reaction-anxious) { display: none; }
+.tron-tim-area[data-verdict="found"] .tron-tim-reaction-glee,
+.tron-tim-area[data-verdict="miss"] .tron-tim-reaction-anxious { display: inline; }
+.tron-tim-area[data-verdict] .tron-tim-reaction { display: block; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tron-tim-area[data-verdict] .tron-tim-reaction { animation: tron-tim-ink-in 120ms ease-out both; }
+}
+@keyframes tron-tim-ink-in {
+  from { opacity: .45; transform: translateY(2px); }
+  to { opacity: 1; transform: none; }
 }
 
 .tron-tim-area .tron-tim-actions:not([hidden]) {
@@ -92,7 +195,7 @@
 
 .tron-tim-area .tron-tim-actions .button {
   display: grid;
-  grid-template-columns: 1.25rem minmax(0, 1fr);
+  grid-template-columns: .9rem 1.25rem minmax(0, 1fr);
   justify-content: start;
   align-items: center;
   gap: .25rem;
@@ -102,13 +205,41 @@
   font-size: .875rem;
   line-height: 1.25;
   white-space: normal;
+  color: var(--hide-ink);
+  border: 1px solid var(--hide-line);
+  background: var(--hide-plate);
+  box-shadow: inset 0 -2px color-mix(in srgb, var(--hide-line) 32%, transparent);
+  text-align: start;
 }
+.tron-tim-area .tron-tim-actions .button:not([data-result]):is(:hover, :active) {
+  background: var(--hide-paper);
+  border-color: var(--hide-focus);
+}
+.tron-tim-area .tron-tim-actions .button[data-result="correct"] {
+  color: var(--hide-found-ink);
+  background: var(--hide-found);
+}
+.tron-tim-area .tron-tim-actions .button[data-result="wrong"] {
+  color: var(--hide-miss-ink);
+  background: var(--hide-miss);
+}
+.tron-tim-room-icon {
+  width: 100%;
+  aspect-ratio: 1;
+  fill: none;
+  stroke: var(--hide-icon);
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.tron-tim-actions .button[data-result] .tron-tim-room-icon { stroke: currentColor; }
 
 .tron-tim-key { position: relative; font-variant-numeric: tabular-nums; font-size: .8125rem; }
 .tron-tim-actions .button[data-result] .tron-tim-key { color: transparent; }
-.tron-tim-actions .button[data-result] .tron-tim-key::after { position: absolute; inset: 0; color: var(--arcade); }
-.tron-tim-actions .button[data-result="correct"] .tron-tim-key::after { content: "✓"; }
-.tron-tim-actions .button[data-result="wrong"] .tron-tim-key::after { content: "✕"; }
+.tron-tim-actions .button[data-result] .tron-tim-key::after { position: absolute; inset: 0; }
+.tron-tim-actions .button[data-result="correct"] .tron-tim-key::after { color: var(--hide-found-ink); content: "✓"; }
+.tron-tim-actions .button[data-result="wrong"] .tron-tim-key::after { color: var(--hide-miss-ink); content: "✕"; }
 .tron-tim-actions .button[aria-disabled="true"] { cursor: default; }
 
 .tron-tim-game .game-toolbar {
@@ -121,9 +252,24 @@
   min-inline-size: 44px;
   min-block-size: 44px;
   justify-content: center;
-  padding-inline: .375rem;
+  padding-inline: .25rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+  font-size: .8125rem;
+  line-height: 1.25;
 }
 .tron-tim-game .game-toolbar-library { margin-inline-end: 0; }
+.tron-tim-game:has(.game-end-links:not([hidden])) .game-toolbar > :is(.game-toolbar-library, [data-game-restart]) {
+  visibility: hidden;
+}
+.tron-tim-game .tron-tim-area .game-end-record { display: none; }
+.tron-tim-game .game-end-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  text-align: center;
+}
+.tron-tim-game .game-end-links > a { min-inline-size: 44px; overflow-wrap: anywhere; }
 .tron-tim-game .game-guide { margin: .5rem 0 0; padding: .625rem .75rem; }
 .tron-tim-game .game-guide h2 { margin-bottom: .25rem; font-size: .9375rem; }
 .tron-tim-game .game-hint { font-size: .875rem; line-height: 1.4; }
@@ -137,7 +283,8 @@
   }
   .tron-tim-identity, .tron-tim-game .game-breadcrumb { display: block; }
   .tron-tim-game .game-meta { display: none; }
-  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-status { min-block-size: 2.7em; }
+  .tron-tim-status #game-status { line-height: 1.875rem; }
+  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-status { min-block-size: 2lh; }
   .tron-tim-game .game-breadcrumb li[aria-current] { display: none; }
   .tron-tim-area { padding: 1rem; gap: .75rem; }
   .tron-tim-area .overlay-panel { padding: 1rem; }
@@ -187,9 +334,43 @@
   .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) .game-overlay { align-content: stretch; }
   .tron-tim-area .overlay-panel { padding-inline: .5rem; }
   .tron-tim-status #game-status { font-size: 1rem; }
-  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-status { min-block-size: 5.4em; }
-  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-summary { min-block-size: 4.2em; }
-  .tron-tim-area .tron-tim-actions .button { padding-inline: .25rem; font-size: .8125rem; }
+  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-status { min-block-size: 4lh; }
+  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-summary { min-block-size: 3lh; }
+  .tron-tim-area .tron-tim-actions .button {
+    grid-template-columns: .75rem 1rem minmax(0, 1fr);
+    padding-inline: .25rem;
+    gap: .1875rem;
+    font-size: .8125rem;
+  }
+}
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 21rem) {
+  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) {
+    grid-template-columns: minmax(0, .78fr) minmax(0, 1fr);
+  }
+  .tron-tim-deck { gap: .375rem; }
+  .tron-tim-hud.hud .stat-chip { padding-block: .125rem; }
+  .tron-tim-area .overlay-panel { padding: .3125rem .5rem; }
+  .tron-tim-game .game-guide { padding-block: .125rem; }
+  .tron-tim-area .tron-tim-actions .button {
+    grid-template-columns: 1.125rem minmax(0, 1fr);
+    grid-template-rows: repeat(2, min-content);
+    align-content: center;
+    row-gap: 0;
+  }
+  .tron-tim-key { grid-area: 1 / 1; justify-self: center; line-height: 1; }
+  .tron-tim-room-icon { grid-area: 2 / 1; width: .875rem; justify-self: center; }
+  .tron-tim-actions .button > span:last-child { grid-area: 1 / 2 / 3; }
+  .tron-tim-status #game-status { font-size: .875rem; line-height: 1.0625rem; }
+  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-status { min-block-size: 5lh; }
+  .tron-tim-area:is([data-phase="playing"], [data-phase="feedback"]) #game-summary {
+    font-size: .75rem;
+    line-height: 1rem;
+    min-block-size: 3lh;
+    padding-inline-end: 1.75rem;
+  }
+  .tron-tim-area[data-verdict] .tron-tim-status::after, .tron-tim-reaction { width: 1.5rem; }
+  .tron-tim-reaction { height: 1.5rem; }
 }
 
 .tron-tim-cover {
