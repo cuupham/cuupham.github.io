@@ -1,0 +1,257 @@
+/* Game-local opt-ins: the measured decks, active board and overlay parents
+   remain intact. Long instructions and catalog context sit below the frame. */
+.visual-quiz-frame-game[data-game-frame] > .game-frame {
+  --game-frame-padding: .25rem;
+  --game-frame-gap: .25rem;
+}
+.visual-quiz-frame-game[data-game-frame] > .game-breadcrumb { display: none; }
+.visual-quiz-frame-game .game-frame-intro > :is(h2, p, .game-meta) { margin-block: 0 .625rem; }
+.visual-quiz-frame-game .game-frame-intro > .game-meta { display: flex; }
+.visual-quiz-frame-game .game-frame-intro > .game-objective,
+.visual-quiz-frame-game .game-frame-intro > .game-meta > :is([data-game-record], [data-game-played], .game-guide-link) { display: none; }
+.visual-quiz-frame-game .visual-quiz-tip {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.35;
+}
+.visual-quiz-frame-game .game-frame .game-toolbar > :is(a, button) {
+  min-inline-size: var(--touch);
+  min-block-size: var(--touch);
+  padding-inline: .25rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+
+/* Four real choices stay as a 2×2 grid. The numeric form is independent. */
+.dem-sao-game.visual-quiz-frame-game[data-game-frame] { --game-frame-max: 74rem; }
+.dem-sao-game.visual-quiz-frame-game[data-game-frame] > .game-frame { --game-frame-width: 48.625rem; }
+.dem-sao-game.visual-quiz-frame-game .dem-sao-deck { width: 100%; }
+.dem-sao-game.visual-quiz-frame-game .dem-sao-deck #round-status { min-height: 2.7em; }
+.dem-sao-game.visual-quiz-frame-game:has([data-game-end]:not([hidden])) .game-toolbar >
+  :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .dem-sao-game.visual-quiz-frame-game[data-game-frame] {
+    --dem-sao-target: min(49rem, 60vw);
+    --dem-sao-rail: clamp(5.5rem, 13vw, 10rem);
+  }
+  .dem-sao-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--dem-sao-target) + 2 * (var(--dem-sao-rail) + var(--dem-sao-gap) + .3125rem));
+  }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-deck {
+    grid-template: "title sky tools" auto "stats sky tools" auto "status sky tip" auto /
+      var(--dem-sao-rail) minmax(0, 1fr) var(--dem-sao-rail);
+  }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-identity { display: contents; }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-identity .game-heading { grid-area: title; }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-identity h1 { font-size: clamp(1.125rem, 2.1vw, 1.625rem); }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-identity .visual-quiz-tip { grid-area: tip; }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-deck .dem-sao-hud,
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-deck .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-hud .stat-chip + .stat-chip { box-shadow: inset 0 1px var(--line); }
+  .dem-sao-game.visual-quiz-frame-game .dem-sao-deck #round-status { min-height: 3.6em; font-size: .8125rem; }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .dem-sao-game.visual-quiz-frame-game[data-game-frame] {
+    --dem-sao-target: clamp(24rem, 64vw, 32rem);
+    --dem-sao-height: clamp(12rem, calc(100svh - 5.5rem), 18rem);
+  }
+}
+
+/* A square number grid can grow into the same center column on tablets. */
+.tim-so-khac-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+  --game-frame-width: calc(var(--number-field) + .625rem);
+}
+.tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-deck { width: 100%; }
+.tim-so-khac-game.visual-quiz-frame-game .visual-quiz-tip { margin-block-start: .375rem; }
+.tim-so-khac-game.visual-quiz-frame-game:has([data-game-end]:not([hidden])) .game-toolbar >
+  :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .tim-so-khac-game.visual-quiz-frame-game[data-game-frame] {
+    --number-field: min(32rem, max(14.5rem, 100svh - 8.75rem));
+    --number-rail: clamp(7rem, 16vw, 10rem);
+  }
+  .tim-so-khac-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--number-field) + 2 * (var(--number-rail) + var(--number-gap) + .3125rem));
+  }
+  .tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-deck {
+    grid-template: "name name name" auto "stats board tools" auto /
+      var(--number-rail) minmax(0, 1fr) var(--number-rail);
+  }
+  .tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-deck .hud,
+  .tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-side .game-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-hud .stat-chip + .stat-chip { border-inline-start: none; border-block-start: 1px solid var(--line); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .tim-so-khac-game.visual-quiz-frame-game[data-game-frame] { --number-field: max(14.5rem, 100svh - 5.5rem); }
+  .tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-deck {
+    grid-template: "name board tools" auto "stats board tools" 1fr /
+      var(--number-rail) minmax(0, 1fr) var(--number-rail);
+  }
+  .tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-grid { gap: .125rem; padding: .125rem; }
+  .tim-so-khac-game.visual-quiz-frame-game .tim-so-khac-hud .stat-chip { padding-block: .25rem; }
+  .tim-so-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] .overlay-panel { padding: .4375rem; gap: .25rem; }
+  .tim-so-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] #game-status { font-size: 1rem; line-height: 1.2; }
+  .tim-so-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] #game-summary { font-size: .8125rem; line-height: 1.25; }
+  .tim-so-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] .game-end-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+  .tim-so-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] .game-end-links > a {
+    min-width: var(--touch);
+    padding-inline: .25rem;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* The two pans and all nine real balls remain one tableau; no copied HUD. */
+.tim-bi-nang-game.visual-quiz-frame-game[data-game-frame] > .game-frame { --game-frame-width: 42.625rem; }
+.tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-deck { width: 100%; }
+.tim-bi-nang-game.visual-quiz-frame-game .game-end-record { display: none; }
+.tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-setup .game-meta .game-category-link { display: inline-flex; }
+.tim-bi-nang-game.visual-quiz-frame-game:has([data-game-end]:not([hidden])) .game-toolbar >
+  :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+@media (orientation: portrait) and (width < 35rem) {
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-setup .game-meta .game-category-link { display: none; }
+}
+@media (orientation: landscape) and (width >= 35rem), (width >= 60rem) {
+  .tim-bi-nang-game.visual-quiz-frame-game[data-game-frame] {
+    --bi-table: 49rem;
+    --bi-rail: clamp(5.5rem, 13vw, 12rem);
+  }
+  .tim-bi-nang-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--bi-table) + 2 * (var(--bi-rail) + var(--bi-gap) + .3125rem));
+  }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-deck {
+    grid-template: "setup play tools" auto / var(--bi-rail) minmax(0, 1fr) var(--bi-rail);
+  }
+  .tim-bi-nang-game.visual-quiz-frame-game :is(.tim-bi-nang-setup, #play-area, .tim-bi-nang-guide) { min-width: 0; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-setup {
+    grid-area: setup;
+    grid-template: "title" auto "links" auto "stats" auto / minmax(0, 1fr);
+  }
+  .tim-bi-nang-game.visual-quiz-frame-game #play-area { grid-area: play; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-guide { grid-area: tools; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-setup .game-meta { justify-content: start; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-hud { grid-template-columns: minmax(0, 1fr); }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-guide .game-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .25rem;
+  }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-guide .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-board {
+    grid-template: "scale selection" auto "status selection" auto "history selection" 1fr / minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-setup .game-meta { justify-content: stretch; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-board { --bi-gap: .25rem; padding-block: .25rem; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-board :is(.tim-bi-nang-sides, .tim-bi-nang-balls, .game-actions) { gap: .25rem; }
+}
+
+@media (orientation: landscape) and (width >= 35rem) and (height <= 22.5rem) {
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-setup .game-heading h1 { font-size: .9375rem; line-height: 1.15; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-setup { gap: .25rem; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-hud .stat-chip { padding-block: .125rem; gap: 0; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-hud .stat-chip > span { font-size: .625rem; line-height: 1.2; }
+  .tim-bi-nang-game.visual-quiz-frame-game .tim-bi-nang-hud output { font-size: .9375rem; line-height: 1.2; }
+}
+
+/* Keep the temperature legend with the live dig clues. The finished result
+   continues to occupy the existing sibling well, not a second overlay. */
+.tim-kho-bau-game.visual-quiz-frame-game[data-game-frame] > .game-frame { --game-frame-width: calc(var(--treasure-edge) + .625rem); }
+.tim-kho-bau-game.visual-quiz-frame-game:not(:fullscreen) .game-frame #play-area { width: 100%; margin-inline: 0; }
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .tim-kho-bau-game.visual-quiz-frame-game[data-game-frame] {
+    --treasure-edge: clamp(13rem, 100svh - 5.5rem, 40rem);
+    --treasure-rail: clamp(8.25rem, 17vw, 12rem);
+  }
+  .tim-kho-bau-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--treasure-edge) + 2 * (var(--treasure-rail) + var(--treasure-gap) + .3125rem));
+  }
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-deck { grid-template-columns: var(--treasure-rail) minmax(0, 1fr) var(--treasure-rail); }
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-side .game-toolbar { grid-template-columns: minmax(0, 1fr) var(--touch); }
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-side .game-toolbar-library { grid-column: 1 / -1; }
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-legend ul { grid-template-columns: minmax(0, 1fr); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 22.5rem) {
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-legend { padding: .25rem; line-height: 1.2; }
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-legend ul { margin-block: .1875rem; gap: .125rem; }
+  .tim-kho-bau-game.visual-quiz-frame-game .tim-kho-bau-result .game-end-record { display: none; }
+}
+
+/* Paired pictures stay at their native aspect; at narrow portrait the full
+   panels stack rather than masking a part of either picture. */
+.tim-diem-khac-game.visual-quiz-frame-game[data-game-frame] { --game-frame-max: 76rem; }
+.tim-diem-khac-game.visual-quiz-frame-game .game-frame > .game-heading { margin: 0; }
+.tim-diem-khac-game.visual-quiz-frame-game .game-frame .tim-diem-khac-deck { width: 100%; }
+.tim-diem-khac-game.visual-quiz-frame-game .game-end-record { display: none; }
+.tim-diem-khac-game.visual-quiz-frame-game .game-frame > .game-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--touch), 1fr));
+  gap: .25rem;
+  width: min(100%, 22rem);
+  margin: 0 auto;
+}
+.tim-diem-khac-game.visual-quiz-frame-game .game-frame > .game-toolbar > :is(a, button) { width: 100%; margin: 0; }
+.tim-diem-khac-game.visual-quiz-frame-game:has([data-game-end]:not([hidden])) .game-toolbar >
+  :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+@media (orientation: portrait) and (width < 40rem) {
+  .tim-diem-khac-game.visual-quiz-frame-game .game-frame > .game-heading h1 { font-size: 1.25rem; }
+  .tim-diem-khac-game.visual-quiz-frame-game .tim-diem-khac-deck { --comparison-gap: .25rem; }
+  .tim-diem-khac-game.visual-quiz-frame-game .tim-diem-khac-tools { min-height: var(--touch); }
+}
+@media (orientation: landscape) and (height <= 31rem) {
+  .tim-diem-khac-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc((100svh - 9.5rem) * 8 / 3 + .375rem + .625rem);
+  }
+  .tim-diem-khac-game.visual-quiz-frame-game .tim-diem-khac-tools { min-height: var(--touch); }
+  .tim-diem-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] .overlay-panel { padding: .375rem; gap: .25rem; }
+  .tim-diem-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] #game-status { font-size: 1rem; line-height: 1.2; }
+  .tim-diem-khac-game.visual-quiz-frame-game .game-overlay[data-game-end] #game-summary { font-size: .8125rem; line-height: 1.25; }
+}
+
+/* The answer panel remains independent of the 20:13 timed image. */
+.doan-hinh-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+  --game-frame-width: calc(var(--picture-stage) + .625rem);
+}
+.doan-hinh-game.visual-quiz-frame-game .doan-hinh-deck { width: 100%; }
+.doan-hinh-game.visual-quiz-frame-game:has([data-game-end]:not([hidden])) .game-toolbar >
+  :is(.game-toolbar-library, [data-game-restart]):not(:focus) { visibility: hidden; }
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-board {
+    grid-template: "picture console" auto / minmax(0, 1.3fr) minmax(0, 1fr);
+  }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height > 31rem), (width >= 56rem) {
+  .doan-hinh-game.visual-quiz-frame-game[data-game-frame] { --picture-stage: 54rem; --picture-rail: clamp(7.5rem, 13vw, 10rem); }
+  .doan-hinh-game.visual-quiz-frame-game[data-game-frame] > .game-frame {
+    --game-frame-width: calc(var(--picture-stage) + 2 * (var(--picture-rail) + var(--picture-gap) + .3125rem));
+  }
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-deck {
+    grid-template: "name name name" auto "stats board tools" auto /
+      var(--picture-rail) minmax(0, 1fr) var(--picture-rail);
+  }
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-deck .hud,
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-deck .doan-hinh-tools { grid-template-columns: minmax(0, 1fr); }
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-hud .stat-chip + .stat-chip { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 31rem) {
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-board {
+    grid-template-columns: minmax(0, min(53%, (100svh - 10.875rem) * 20 / 13)) minmax(0, 1fr);
+  }
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-deck .doan-hinh-tools { align-self: start; }
+}
+@media (width >= 56rem) and (height > 31rem) {
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-board { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); }
+}
+@media (orientation: landscape) and (width >= 35rem) and (height <= 22.5rem) {
+  .doan-hinh-game.visual-quiz-frame-game .doan-hinh-hud .stat-chip > span { font-size: .625rem; }
+}
