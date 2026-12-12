@@ -516,3 +516,200 @@
   }
   .sudoku .sudoku-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* The 9×9 grid owns its scroll. Fit the controls to the current text size
+   without taking a rail's rem minimum out of the board or the document. */
+.sudoku[data-game-frame] > .game-frame { container: sudoku-frame / inline-size; }
+.sudoku {
+  --sudoku-reflow-cell: max(44px, 1.75rem);
+  --sudoku-reflow-board: calc(9 * var(--sudoku-reflow-cell) + 4px);
+  --sudoku-reflow-target: clamp(44px, 1.5rem, var(--touch));
+}
+
+@container sudoku-frame (width < 16.5rem) {
+  .sudoku.puzzle-frame-game[data-game-frame] .game-frame .sudoku-stage {
+    grid-template:
+      "intro" auto "difficulty" auto "metrics" auto "pan" auto
+      "board" auto "numbers" auto "actions" auto "tools" auto / minmax(0, 1fr);
+    gap: .25rem;
+  }
+  .sudoku .sudoku-stage :is(.sudoku-info, .sudoku-input) { display: contents; }
+  .sudoku.puzzle-frame-game .sudoku-stage > .play-area {
+    justify-self: stretch;
+    inline-size: 100%;
+    margin-inline: 0;
+    overflow: hidden;
+  }
+  .sudoku .sudoku-board-pan {
+    display: block;
+    grid-area: 1 / 1;
+    align-self: start;
+    inline-size: 100%;
+    max-block-size: min(var(--sudoku-reflow-board), max(168px, 100svh - 13rem));
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: var(--surface);
+  }
+  .sudoku.puzzle-frame-game .game-frame .sudoku-board {
+    inline-size: 100%;
+    min-inline-size: var(--sudoku-reflow-board);
+  }
+  .sudoku .sudoku-pencil { font-size: min(.875rem, var(--sudoku-reflow-cell) / 3.4); line-height: 1; }
+  .sudoku .sudoku-stage .sudoku-pan-tip { display: none; }
+  .sudoku .sudoku-stage .sudoku-compact-tip {
+    display: block;
+    grid-area: pan;
+    margin: 0;
+    color: var(--muted);
+    font-size: .625rem;
+    line-height: 1.25;
+    text-align: start;
+  }
+  .sudoku .sudoku-compact-tip span { display: inline; }
+
+  .sudoku.puzzle-frame-game .sudoku-stage .sudoku-head { flex-wrap: wrap; }
+  .sudoku.puzzle-frame-game .sudoku-stage .hud {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .1875rem;
+    padding: .1875rem;
+  }
+  .sudoku .sudoku-stage .hud .stat-chip { min-inline-size: 0; padding: .125rem; }
+  .sudoku.puzzle-frame-game .sudoku-stage :is(.sudoku-difficulties, .sudoku-actions) button {
+    min-inline-size: 44px;
+    min-block-size: var(--sudoku-reflow-target);
+    padding: .125rem;
+    font-size: .6875rem;
+    line-height: 1.2;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage #number-pad {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(44px, 1fr));
+    gap: .1875rem;
+  }
+  .sudoku .sudoku-stage #number-pad button {
+    min-inline-size: 44px;
+    min-block-size: var(--sudoku-reflow-target);
+    padding: .0625rem;
+    line-height: 1;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage .game-toolbar:has(> [data-game-cta]) {
+    --game-cta-width: 0;
+    --game-cta-height: var(--sudoku-reflow-target);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(44px, 1fr));
+    gap: .1875rem;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage .game-toolbar > :is(a, button) {
+    grid-area: auto;
+    inline-size: 100%;
+    min-inline-size: 44px;
+    min-block-size: var(--sudoku-reflow-target);
+    margin: 0;
+    padding-inline: .1875rem;
+    white-space: normal;
+    font-size: .6875rem;
+    line-height: 1.2;
+  }
+  .sudoku.puzzle-frame-game .sudoku-stage .game-overlay:not([hidden]) {
+    grid-area: 1 / 1;
+    position: relative;
+    inset: auto;
+    overflow: visible;
+  }
+}
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 46rem) {
+  @container sudoku-frame (width < 31rem) {
+    .sudoku.puzzle-frame-game[data-game-frame] .game-frame .sudoku-stage {
+      --sudoku-reflow-target: 44px;
+      grid-template:
+        "intro intro" auto "difficulty difficulty" auto "metrics metrics" auto
+        "pan pan" auto "board numbers" auto "board actions" 1fr
+        "tools tools" auto / minmax(0, 1fr) minmax(0, 41%);
+      align-items: start;
+      gap: 4px;
+    }
+    .sudoku.puzzle-frame-game .sudoku-stage :is(.sudoku-info, .sudoku-input) { display: contents; }
+    .sudoku.puzzle-frame-game .sudoku-stage > .play-area {
+      justify-self: stretch;
+      inline-size: 100%;
+      margin-inline: 0;
+      overflow: hidden;
+    }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-board-pan {
+      display: block;
+      grid-area: 1 / 1;
+      align-self: start;
+      inline-size: 100%;
+      max-block-size: min(var(--sudoku-reflow-board), max(136px, 100svh - 4.25rem));
+      overflow: auto;
+      overscroll-behavior: contain;
+      background: var(--surface);
+    }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-board {
+      inline-size: 100%;
+      min-inline-size: var(--sudoku-reflow-board);
+    }
+    .sudoku .sudoku-pencil { font-size: min(.875rem, var(--sudoku-reflow-cell) / 3.4); line-height: 1; }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-stage .sudoku-pan-tip { display: none; }
+    .sudoku.puzzle-frame-game .sudoku-stage .sudoku-compact-tip {
+      display: block;
+      grid-area: pan;
+      margin: 0;
+      color: var(--muted);
+      font-size: .625rem;
+      line-height: 1.25;
+      text-align: start;
+    }
+    .sudoku .sudoku-compact-tip span { display: inline; }
+    .sudoku.puzzle-frame-game .sudoku-stage .sudoku-head { flex-wrap: wrap; }
+    .sudoku.puzzle-frame-game .sudoku-stage .hud .stat-chip { min-inline-size: 0; }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-stage :is(.sudoku-difficulties, .sudoku-actions) button {
+      min-inline-size: 44px;
+      min-block-size: var(--sudoku-reflow-target);
+      padding: .125rem;
+      font-size: .6875rem;
+      line-height: 1.2;
+    }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-stage .sudoku-actions button {
+      padding-block: 0;
+      line-height: 1.05;
+    }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-stage #number-pad {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(44px, 1fr));
+      gap: 4px;
+    }
+    .sudoku .sudoku-stage #number-pad button {
+      min-inline-size: 44px;
+      min-block-size: var(--sudoku-reflow-target);
+      padding: .0625rem;
+      line-height: 1;
+    }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-stage .game-toolbar {
+      grid-area: tools;
+      --game-cta-width: 0;
+      --game-cta-height: var(--sudoku-reflow-target);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(44px, 1fr));
+      gap: .1875rem;
+    }
+    .sudoku.puzzle-frame-game .game-frame .sudoku-stage .game-toolbar > :is(a, button) {
+      grid-area: auto;
+      inline-size: 100%;
+      min-inline-size: 44px;
+      min-block-size: var(--sudoku-reflow-target);
+      margin: 0;
+      padding-inline: .1875rem;
+      white-space: normal;
+      font-size: .6875rem;
+      line-height: 1.2;
+    }
+    .sudoku.puzzle-frame-game .sudoku-stage .game-overlay:not([hidden]) {
+      grid-area: 1 / 1;
+      position: relative;
+      inset: auto;
+      overflow: visible;
+    }
+  }
+}
