@@ -4,7 +4,7 @@ import {
   INITIAL_HINTS, INITIAL_SHUFFLES, LAYOUTS, STAGES, RULESET_VERSION, ROUND_MS,
   createGame, reduceGame, remainingMs, formatClock,
   buildShuffle, readCampaignRecords, writeCampaignResult,
-} from '../features/noi-cap/index.js?v=bfaf85c0221f';
+} from '../features/noi-cap/index.js?v=9143da1bd268';
 import { getTileArt, NOI_CAP_SOUNDS, TILE_ART } from '../features/noi-cap/art.js';
 import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
@@ -750,19 +750,21 @@ document.addEventListener('fullscreenchange', () => {
   }
   drawRoute();
 });
-function suspendVisiblePlay() {
-  cancelPendingStart();
-  if (state.phase === 'playing') command({ type: 'PAUSE', reason: 'hidden' });
+function refreshClock() {
+  if (state.phase === 'playing') command({ type: 'TICK' });
+  setClock();
 }
+
+// A background tab can have its interval throttled, but the deadline still
+// runs. Refresh on return rather than changing the player's pause state.
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) suspendVisiblePlay();
+  if (document.hidden) cancelPendingStart();
+  else refreshClock();
 });
-window.addEventListener('pagehide', suspendVisiblePlay);
+window.addEventListener('pagehide', cancelPendingStart);
+window.addEventListener('pageshow', refreshClock);
 new ResizeObserver(drawRoute).observe(field);
 
 frame.dataset.ruleset = RULESET_VERSION;
 render();
-setInterval(() => {
-  if (state.phase === 'playing') command({ type: 'TICK' });
-  setClock();
-}, 150);
+setInterval(refreshClock, 150);

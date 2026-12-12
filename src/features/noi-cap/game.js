@@ -1,5 +1,5 @@
 import { findLink, findPair, removePair, verifyWitness } from './board.js';
-import { generateBoard, normalizeSeed, sameTiles, seedHash } from './generator.js';
+import { generateBoard, normalizeSeed, sameTiles, seedHash } from './generator.js?v=d330adddd48d';
 import {
   INITIAL_HINTS, INITIAL_SHUFFLES, LAYOUTS, PAIR_POINTS, ROUND_MS, STAGES, isBoard, isBoardIndex,
 } from './rules.js';

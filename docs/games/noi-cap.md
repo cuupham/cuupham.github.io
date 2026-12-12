@@ -22,4 +22,6 @@ Lưới, điểm, đồng hồ, gợi ý và đổi là trạng thái của engi
 
 Một cặp ban đầu hợp lệ không đủ chứng minh bàn có thể giải. Các bàn và phương án đổi phải phát lại được đường giải dưới chính luật dồn; với xáo giữa ván, phải giữ nguyên số còn lại của từng loại quân. Không phát hành nếu một bàn có đường giải mà người chơi không thực hiện được qua giao diện, nếu có lỗi giờ/điểm, hoặc không vào tới ô cuối bằng chạm/bàn phím.
 
+Bàn đầu 16×9 dùng hai vùng với trục ghép khác nhau để hạn chế đối xứng cả hàng. Bàn mới Gọn ở chặng 7–9 chỉ tách 1–3 dải theo seed sau khi bảo đảm đường giải. Hai thay đổi này không áp dụng cho thao tác Đổi ô, không đổi luật/đồng hồ và không tách sổ kỷ lục.
+
 Chạy `npm test` cho kiểm tra repo, các test Node riêng cho engine, và kiểm URL preview bằng trình duyệt bên ngoài CI. Không dùng Playwright trong CI. Kiểm chơi đủ chín bàn, hết giờ thật, kẹt/hết lượt, xáo, quay lại, nhập sai, lỗi lưu, bàn phím, toàn màn hình, chữ lớn và các khung nhìn ngắn.
