@@ -132,12 +132,19 @@ function updateShop() {
 }
 
 function keepMineInView() {
-  const bounds = area.getBoundingClientRect();
-  const header = document.fullscreenElement ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom;
-  const lastControl = elements['game-actions'].getBoundingClientRect().bottom;
-  if (bounds.top < header + 4 || (lastControl > innerHeight && lastControl - bounds.top + header <= innerHeight)) {
-    area.scrollIntoView({ block: 'start', behavior: 'instant' });
-  }
+  const alignPlayer = () => {
+    if (run.phase !== 'playing') return;
+    const bounds = area.getBoundingClientRect();
+    const full = document.fullscreenElement;
+    const safeTop = full ? 0 : Math.max(0, document.querySelector('.site-header').getBoundingClientRect().bottom);
+    const dockBottom = board.querySelector('.gold-dock').getBoundingClientRect().bottom;
+    const offset = bounds.top - safeTop - 4;
+    if (offset < 0 || (dockBottom > innerHeight - 4 && dockBottom - offset <= innerHeight - 4)) {
+      (full ?? window).scrollBy({ top: offset, behavior: 'instant' });
+    }
+  };
+  // Wait for the overlay and dock to switch layout before measuring the board.
+  requestAnimationFrame(alignPlayer);
 }
 
 function focusOverlayAction(reveal) {
@@ -158,7 +165,6 @@ function focusOverlayAction(reveal) {
 }
 
 function sync(revealOverlay = false) {
-
   collectEvents();
   const phase = run.phase;
   const inMine = phase === 'playing';
