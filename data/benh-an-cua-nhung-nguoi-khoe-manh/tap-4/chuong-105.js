@@ -23,3 +23,18 @@ export const CHUONG = {
     "Thu nghe bước chân dừng một lát ngoài sân. Người ấy tháo tờ giờ ra để khỏi tuột, cầm trong lòng bàn tay. Tới bậc cửa ở chỗ làm, họ còn phải nói phần kiểm cửa đáng bao nhiêu công trước khi cùng người kia nhận. Giờ khám đã có người giữ, nhưng phần công ở cửa hàng vẫn chưa được tính."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đến khám bọc lại chùm chìa, Thu đưa tờ hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

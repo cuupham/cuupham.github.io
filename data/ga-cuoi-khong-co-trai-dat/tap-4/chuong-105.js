@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thông báo mới được đưa tới những nơi đã đọc bản cũ, kể cả đầu khu chờ ít người qua. Kha nghe người giữ bảng nhắc lại phải đợi gọi theo nhóm; anh không chạy trước về tàu khi nghe tiếng còi từ sân khác. Đêm ấy vẫn có túi chưa kéo khóa, có người trở mình vì cổng ngày kia sẽ đóng. Nhưng tên của họ đã được đọc cùng điều kiện thật, và sáng mai sẽ bắt đầu bằng một lần hỏi đủ, không bằng nỗi sợ ai chậm chân sẽ bị bỏ lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và An ngồi ăn cháo ở bàn chung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

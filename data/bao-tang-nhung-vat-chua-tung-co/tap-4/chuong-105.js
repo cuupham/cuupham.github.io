@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh cất máy vào túi, không gọi Liên để xin thêm một câu mạnh hơn. Một người không có mặt đã giữ được phần công việc của mình mà vẫn giúp nguồn ở bàn rõ lên. Dư ngồi lại với phần tự thuật đã đọc trọn, biết lần này sự có mặt của mình không được xây bằng tên cơ quan nào ở phía sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lấy bản bổ sung ở đầu bìa khi Tấn hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

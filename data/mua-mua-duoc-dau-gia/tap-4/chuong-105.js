@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống, cái bát đựng phần quả đã nấu nằm cạnh sổ đang mở ở trang tiền ra. Ông rửa thìa, lau chỗ bàn dính một giọt ngọt, rồi đóng sổ ở dòng tổng còn trắng. Bữa trưa đã có một kết thúc tử tế ngay cả khi phép tính về vườn cần thêm một ngày khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm lau bàn cạnh bát lê đã nấu và cuốn sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

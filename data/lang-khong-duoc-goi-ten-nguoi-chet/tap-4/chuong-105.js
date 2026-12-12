@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bến không hỏi tên. Bà đưa bát để cô lấy phần gạo đã tính, rồi tự đi qua lối trống. Buổi sáng có một lá sách mở được và một điều đã bớt chắc sai; bữa trưa vẫn cần người đứng dậy nấu, không thể sống bằng phần vừa sửa trong lời kể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản mở cuốn sách cũ; Thêu giữ bìa, Lành chờ trang nằm yên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
