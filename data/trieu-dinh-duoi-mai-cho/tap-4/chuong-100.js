@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ông ngừng tay, hỏi cậu lấy sức đâu đi ngược đường về. Khuê nói cậu sẽ chừa một buổi, để ở nhà biết lúc nào có mặt. Cậu đặt rổ lại ở cạnh ghế theo chỗ hôm qua. Lần này cậu biết mình đang hỏi mua cả cái quyền có mặt khi rổ phải dời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đặt rổ cạnh ghế trong lúc nghe người lái hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
