@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh vuốt mép bìa cho phẳng trước khi nhường bàn. Hai tờ ghi giống nhau ở mấy chữ đưa đá vẫn trở về hai chỗ cũ. Trong bìa có thêm câu ghi thời điểm anh đọc, còn ngày giao và chữ “bậc” đều chưa được viết thành điều đã thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sử đặt tấm kê có nhiều vết xiên cạnh chén mực trên bàn dưới mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
