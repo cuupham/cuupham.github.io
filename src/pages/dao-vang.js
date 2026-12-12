@@ -140,7 +140,24 @@ function keepMineInView() {
   }
 }
 
-function sync() {
+function focusOverlayAction(reveal) {
+  const button = elements.start;
+  button.focus({ preventScroll: true });
+  if (!reveal) return;
+  const revealFocusedAction = () => {
+    if (document.activeElement !== button || overlay.hidden) return;
+    const top = document.fullscreenElement ? 0 : Math.max(0, document.querySelector('.site-header').getBoundingClientRect().bottom);
+    const { top: begin, bottom: end } = button.getBoundingClientRect();
+    if (begin < top + 4 || end > innerHeight - 4) {
+      button.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
+    }
+  };
+  revealFocusedAction();
+  // Shared result decoration adds links in a microtask and can move this row.
+  requestAnimationFrame(revealFocusedAction);
+}
+
+function sync(revealOverlay = false) {
   collectEvents();
   const phase = run.phase;
   const inMine = phase === 'playing';
@@ -186,15 +203,15 @@ function sync() {
     text('game-status', title);
     text('game-summary', summary);
     text('start', label);
-    if (phase !== 'ready') elements.start.focus({ preventScroll: true });
+    if (phase !== 'ready') focusOverlayAction(revealOverlay);
     if (phase === 'brief' || phase === 'failed') text('gold-event', '');
   }
 }
 
 function draw() { if (!area.hidden) render(run, reduced.matches); }
 
-function refresh() {
-  sync();
+function refresh(revealOverlay = false) {
+  sync(revealOverlay);
   draw();
 }
 
@@ -221,7 +238,7 @@ function act(action) {
   if (run.phase !== 'playing') return;
   advance(performance.now());
   if (run.phase === 'playing') action(run);
-  refresh();
+  refresh(action === togglePause || action === closeRound);
 }
 
 elements.start.addEventListener('click', () => {

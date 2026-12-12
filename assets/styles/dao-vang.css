@@ -177,3 +177,88 @@
   .gold-mine-overlay #game-summary { font-size: .78rem; }
   .gold-mine-hud p { font-size: .62rem; }
 }
+
+/* Short landscape still shows the whole 4:3 mine and its controls. Size the
+   surface from available height; don't trade away the 44px dock targets. */
+@media (orientation: landscape) and (max-height: 550px) and (max-width: 950px) {
+  .dao-vang-game .gold-frame-body:has(> .gold-shop[hidden]) {
+    container: gold-frame / inline-size;
+    --mine-short-chrome: 126px;
+    --mine-short-width: max(10.5rem, calc((100svh - var(--mine-short-chrome)) * 4 / 3));
+    inline-size: min(100%, max(360px, var(--mine-short-width)));
+    margin-inline: auto;
+  }
+  /* The regular site header is .75rem taller than the compact header. */
+  @media (width > 48rem) {
+    .dao-vang-game .gold-frame-body:has(> .gold-shop[hidden]) { --mine-short-chrome: 138px; }
+  }
+  .dao-vang-game .gold-mine-area {
+    inline-size: min(100%, var(--mine-short-width, 100%));
+    margin-inline: auto;
+    overflow: visible;
+  }
+  .dao-vang-game #gold-canvas { border-radius: inherit; }
+  .dao-vang-game .gold-mine-hud {
+    inset: 4px auto auto 50%;
+    transform: translateX(-50%);
+    inline-size: calc(100cqw - 8px);
+  }
+  .dao-vang-game .gold-mine-hud output { white-space: nowrap; }
+  .dao-vang-game .gold-mine-area:not([data-phase="playing"]) .gold-mine-hud { visibility: hidden; }
+  .dao-vang-game .gold-mine-overlay {
+    inset: 0 auto 0 50%;
+    inline-size: 100cqw;
+    transform: translateX(-50%);
+    padding: .25rem;
+    align-items: safe center;
+    border-radius: .6rem .6rem 0 0;
+  }
+  .dao-vang-game .gold-mine-overlay .overlay-panel { gap: .18rem; padding: .12rem .22rem; }
+  .dao-vang-game .gold-mine-overlay :is(#start, .game-end-links a) { min-block-size: 44px; padding-block: .2em; }
+  .gold-mine-overlay #game-summary { font-size: .84rem; margin-block-start: .12rem; }
+  .gold-mine-overlay #game-status { font-size: clamp(1rem, 3.2vw, 1.2rem); }
+  .gold-mine-overlay .gold-record-line { padding-top: .12rem; }
+  .dao-vang-game .gold-frame-body:has(> .gold-shop[hidden]) .gold-dock {
+    padding: .25rem .25rem .35rem;
+  }
+  .gold-actions { grid-template-columns: repeat(4, minmax(44px, 1fr)); }
+  .dao-vang-game .gold-actions > button { min-block-size: 44px; font-size: .78rem; padding: .12rem .18rem; }
+}
+
+/* Enlarging text can exceed any fixed overlay. Give the panel and HUD their
+   own rows inside the player so the page, never the mine overlay, scrolls. */
+.dao-vang-game.game[data-game-frame] > .game-frame { container: gold-frame / inline-size; }
+@container gold-frame (max-width: 16rem) {
+  .dao-vang-game .gold-mine-area {
+    inline-size: 100%;
+    aspect-ratio: auto;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+  }
+  .dao-vang-game #gold-canvas { grid-row: 3; height: auto; aspect-ratio: 4 / 3; }
+  .dao-vang-game .gold-mine-hud {
+    position: static;
+    visibility: visible;
+    grid-row: 2;
+    inline-size: 100%;
+    transform: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: .22rem;
+    gap: .15rem;
+  }
+  .dao-vang-game .gold-mine-hud p:nth-child(4) { grid-column: auto; }
+  .dao-vang-game .gold-mine-hud output { overflow-wrap: normal; white-space: normal; }
+  .dao-vang-game .gold-mine-area:not([data-phase="playing"]) .gold-mine-hud { visibility: visible; }
+  .dao-vang-game .gold-mine-overlay {
+    position: static;
+    grid-row: 1;
+    inline-size: 100%;
+    transform: none;
+    padding: .25rem;
+    overflow: visible;
+  }
+  .dao-vang-game .gold-mine-overlay .overlay-panel { width: 100%; }
+  .dao-vang-game #gold-event { position: static; grid-row: 4; margin-inline: .2rem; }
+  .dao-vang-game .gold-frame-body:has(> .gold-shop[hidden]) .gold-dock { display: grid; }
+  .dao-vang-game .gold-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

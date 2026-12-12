@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { GAMES } from '../../data/games.js';
@@ -12,8 +13,10 @@ test('the game stays at its listed canonical route and legacy alias', () => {
   assert.match(file('dao-vang.html'), /url=\/games\/dao-vang\.html/);
   const page = file('games/dao-vang.html');
   assert.match(page, /data-game-id="dao-vang"/);
-  assert.match(page, /\/src\/pages\/dao-vang\.js\?v=mine3/);
-  assert.match(page, /\/assets\/styles\/dao-vang\.css\?v=mine2wide/);
+  for (const path of ['src/pages/dao-vang.js', 'assets/styles/dao-vang.css']) {
+    const version = createHash('sha256').update(file(path)).digest('hex').slice(0, 12);
+    assert.ok(page.includes(`/${path}?v=${version}"`), `${path}: stale cache pin`);
+  }
   assert.match(page, /<canvas [^>]* width="640" height="480"/);
   assert.match(page, /id="play-area"[\s\S]*?<canvas[\s\S]*?class="gold-mine-hud hud"[\s\S]*?data-game-overlay/);
   assert.match(page, /id="game-hint" hidden/);
