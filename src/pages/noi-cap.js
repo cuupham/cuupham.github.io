@@ -502,13 +502,21 @@ function render() {
     displayed.forEach((kind, index) => renderTile(index, kind, state.selected, state.transition?.matched, state.hint));
     if (focusIndex < 0 || displayed[focusIndex] == null) moveFocusIndex(nearestTile(displayed, focusIndex));
   }
-  const playable = state.phase === 'playing' && !state.transition && !state.shuffleRequest && !menu;
-  hint.disabled = !playable || state.hintsLeft < 1;
-  shuffle.disabled = (state.phase !== 'playing' || Boolean(menu) || Boolean(state.transition) || state.shufflesLeft < 1);
+  const matchLocked = Boolean(state.transition);
+  const playing = state.phase === 'playing' && !menu;
+  const playable = playing && !state.shuffleRequest;
+  // Keep the native input lock without flashing the toolbar for each match.
+  const setControl = (button, unavailable) => {
+    button.disabled = unavailable || matchLocked;
+    button.toggleAttribute('data-match-locked', matchLocked && !unavailable);
+  };
+  setControl(hint, !playable || state.hintsLeft < 1);
+  setControl(shuffle, !playing || state.shufflesLeft < 1);
   changeText(shuffle.querySelector('.nc-tool-text'), state.shuffleRequest ? 'Hủy đổi' : 'Đổi ô');
-  pause.disabled = !playable;
-  records.disabled = help.disabled = Boolean(state.transition) || Boolean(state.shuffleRequest);
-  replay.disabled = ready || Boolean(state.transition);
+  setControl(pause, !playable);
+  setControl(records, Boolean(state.shuffleRequest));
+  setControl(help, Boolean(state.shuffleRequest));
+  setControl(replay, ready);
   shuffle.setAttribute('aria-busy', String(Boolean(state.shuffleRequest)));
   setStatus(pendingStart ? 'Đang tải hình linh thú…' : NOTICE[state.notice] ?? '');
 }
