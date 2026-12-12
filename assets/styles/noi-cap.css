@@ -115,12 +115,12 @@
   border-color: var(--nc-accent);
 }
 @media (hover: hover) {
-  .nc-frame :is(.nc-icon-button, .nc-action, .nc-tool):not(:disabled):hover {
+  .nc-frame :is(.nc-icon-button, .nc-action, .nc-tool):is(:not(:disabled), [data-match-locked]):hover {
     border-color: var(--nc-accent);
     background-color: #4a3567;
   }
 }
-.nc-frame :is(.nc-icon-button, .nc-action, .nc-tool):disabled { opacity: .64; cursor: not-allowed; }
+.nc-frame :is(.nc-icon-button, .nc-action, .nc-tool):disabled:not([data-match-locked]) { opacity: .64; cursor: not-allowed; }
 
 .nc-hud {
   display: grid;
