@@ -29,3 +29,18 @@ export const CHUONG = {
     "Hai người chia lối khi trời chưa tối. Không có giấy nào theo Thêu về nhà Đào, không có lời người mẹ được mang tới Sản. Buổi xem ngày mai mới chỉ chắc ở chỗ có người tự muốn tới; phần trên lá sách vẫn phải chờ ánh sáng thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đỡ mép tờ giấy Lành đưa ở ngã rẽ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
