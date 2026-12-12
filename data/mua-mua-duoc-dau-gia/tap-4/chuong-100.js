@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuộc gọi kết thúc khi mỗi người còn việc cất bữa của mình. Nghi đóng hồ sơ trạm, giữ cuộc nói chuyện ở máy riêng. Bên cha có một khoản thu đã nhận và một buổi chăm hạt đã dùng; bên cô có phần nợ chưa được trả thêm. Họ đã kể được cả hai mà không chuyển thứ của người này thành lời giải cho người kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi khép hồ sơ trạm sau cuộc gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

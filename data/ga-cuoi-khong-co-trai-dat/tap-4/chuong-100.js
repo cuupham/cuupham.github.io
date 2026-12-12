@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha đưa cả bản thay vì chỉ dòng dễ nghe. Cô đọc xong, hỏi có thể giữ một bản lịch công khai để tự sắp lớp không. Anh đưa bản đã chuẩn bị cho người cần, không nhờ cô bỏ buổi học ngày mai. Ngoài sân, chín toa vẫn nằm yên, nhưng khoảng chờ đã có người nhận việc và hạn nói thật. Anh đi cùng con qua cửa khu chờ, đem chiếc chìa về đúng ca, để lời hứa tìm nhà tiếp tục mà không biến một lịch chuyển thành địa chỉ của con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa An bản lịch công khai để cô tự sắp giờ lớp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

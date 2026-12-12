@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cậu khóa cửa, chọn hàng bánh còn mở ở đầu phố. Miên đi cạnh, để bàn tay tê nghỉ trong túi áo. Ở cuối dãy bên kia thành phố, Liễu đang nấu cơm; còn địa chỉ của hai chị em vẫn cần một đường hỏi trung thực, được bắt đầu khi người trong nhà biết mình đang đồng ý điều gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu tự cầm rau và giấy, ngoái nhìn cổng vừa khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

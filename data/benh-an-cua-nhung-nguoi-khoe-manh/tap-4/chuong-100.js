@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi xem lại kết thúc với một tờ lật được đúng nguồn và một dòng về giờ còn thiếu. Tâm đặt tờ ghi kết quả xem lại vào chỗ người giữ tập vừa thử tìm. Đến lượt mình, anh kéo khay lại gần, nghe Hảo đọc tên việc trước khi bàn tới mẻ sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo xoay hai tờ cho cùng chiều; Tâm kéo ghế lại để đọc đầu cột.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
