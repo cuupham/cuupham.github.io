@@ -6,6 +6,7 @@ export function createPortalScene(welcome) {
   const status = welcome.querySelector('#portal-status');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const portrait = matchMedia('(max-width: 980px) and (orientation: portrait)');
+  const shortTouch = matchMedia('(max-width: 980px) and (max-height: 500px) and (pointer: coarse)');
   const info = {
     gardenBase: [0, 0],
     gateStone: [0, 0],
@@ -344,7 +345,45 @@ export function createPortalScene(welcome) {
     return t < .12 ? t * ease(t / .12) : t;
   }
 
-  function cameraAt(elapsed, pose = walkingPose(elapsed)) {
+  function mobileCamera(elapsed, pose) {
+    if (elapsed < begin) return projectCamera(layout.view, layout.scale);
+
+    const head = headBounds(pose);
+    const feet = [stride(elapsed, legs.far), stride(elapsed, legs.near)];
+    const shoeSide = 125 * pose.scale;
+    const left = Math.min(head.left, ...feet.map(({contact}) => contact[0] - shoeSide));
+    const right = Math.max(head.right, bodyPoint(pose,[710,790])[0],
+      ...feet.map(({contact}) => contact[0] + shoeSide));
+    const bottom = Math.max(...feet.map(({contact,height}) => contact[1] - height)) + 42 * pose.scale;
+    const push = ease((elapsed - begin) / (closeAt - begin));
+    const scale = Math.min(layout.scale * (1 + .34 * push),
+      layout.width * .92 / (right - left), layout.height * .9 / (bottom - head.top));
+    const follow = ease(stepClock(elapsed) / 2);
+    const position = [lerp(layout.view[0], pose.base[0], follow),
+      lerp(layout.view[1], (head.top + bottom) / 2, follow)];
+
+    return projectCamera(keepInFrame(position, scale, {left, right, top: head.top, bottom}, .035), scale);
+  }
+
+  function keepInFrame([x,y], scale, bounds, padding = .045) {
+    const halfWidth = layout.width / (2 * scale);
+    const halfHeight = layout.height / (2 * scale);
+    const pad = Math.min(layout.width,layout.height) * padding / scale;
+    return [Math.max(bounds.right - halfWidth + pad, Math.min(bounds.left + halfWidth - pad, x)),
+      Math.max(bounds.bottom - halfHeight + pad, Math.min(bounds.top + halfHeight - pad, y))];
+  }
+
+  function projectCamera([x,y], scale) {
+    const halfWidth = layout.width / (2 * scale);
+    const halfHeight = layout.height / (2 * scale);
+    const centerX = Math.max(halfWidth, Math.min(1672 - halfWidth, x));
+    const centerY = Math.max(halfHeight, Math.min(941 - halfHeight, y));
+    return { x: layout.width / 2 - centerX * scale, y: layout.height / 2 - centerY * scale, scale };
+  }
+
+  function cameraAt(elapsed, pose) {
+    if (portrait.matches || shortTouch.matches) return mobileCamera(elapsed, pose);
+
     const t = stepClock(elapsed) / 2;
     const approach = ease(t);
     const follow = ease((t - .43) / .57);
@@ -360,34 +399,23 @@ export function createPortalScene(welcome) {
     if (close > 0) {
       // Keep space for the shoulders and the arch as the crossing light
       // carries through to the library. Limit the push on every aspect ratio.
-      const portraitWidth = portrait.matches ? .74 : .59;
       const portraitScale = Math.min(
         walkScale * 1.78,
-        layout.width * portraitWidth / (bounds.right - bounds.left),
+        layout.width * .59 / (bounds.right - bounds.left),
         layout.height * .32 / (bounds.bottom - bounds.top),
       );
       const face = bodyPoint(pose,faceCenter);
       const headX = (bounds.left + bounds.right) / 2;
-      const portraitY = portrait.matches ? .38 : .46;
       // Interpolate the smile's screen position separately from focal
       // length, so it doesn't arc up the frame as the camera approaches.
       const before = [(face[0]-position[0])*walkScale,(face[1]-position[1])*walkScale];
-      const after = [(face[0]-headX)*.75*portraitScale,(portraitY-.5)*layout.height];
+      const after = [(face[0]-headX)*.75*portraitScale,-layout.height*.04];
       const screenFace = point(before,after,close);
       scale = walkScale * (portraitScale / walkScale) ** close;
       position[0] = face[0] - screenFace[0] / scale;
       position[1] = face[1] - screenFace[1] / scale;
     }
-    const halfWidth = layout.width / (2 * scale);
-    const halfHeight = layout.height / (2 * scale);
-    if (bounds) {
-      const pad = Math.min(layout.width,layout.height) * .045 / scale;
-      position[0] = Math.max(bounds.right - halfWidth + pad, Math.min(bounds.left + halfWidth - pad, position[0]));
-      position[1] = Math.max(bounds.bottom - halfHeight + pad, Math.min(bounds.top + halfHeight - pad, position[1]));
-    }
-    const centerX = Math.max(halfWidth, Math.min(1672 - halfWidth, position[0]));
-    const centerY = Math.max(halfHeight, Math.min(941 - halfHeight, position[1]));
-    return { x: layout.width / 2 - centerX * scale, y: layout.height / 2 - centerY * scale, scale };
+    return projectCamera(bounds ? keepInFrame(position, scale, bounds) : position, scale);
   }
 
   function amberLight(x,y,radius,opacity) {
