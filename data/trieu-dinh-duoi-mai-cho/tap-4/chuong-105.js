@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tiếng gàu của người đi trước thưa dần trên nương. Khuê ở lại nhìn người lái gỡ dây, chờ đuôi qua khỏi gốc thấp. Cậu đã thử được chỗ của rổ và giờ có thể nói với người bán bánh rằng nếu gặp nước dạt, cùng một buổi ấy có thể phải đi qua mà chưa mang được gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê kê hai rổ lên chỗ khô và đặt lại miếng vải lót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

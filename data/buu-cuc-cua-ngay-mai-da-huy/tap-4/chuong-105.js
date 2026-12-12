@@ -25,3 +25,18 @@ export const CHUONG = {
     "Mưa trở lại đều. Cổng dưới đã hết người nhận nghe theo lời bà, bàn trên còn có người phụ trách. Vân ghi hai trạng thái ấy riêng, rồi khép sổ trước khi cha hỏi có thể ngồi cạnh con một lát không. Cô đáp mình đang ở đây, và lần này câu đó không mang theo một chuyến đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân khép sổ, cha hỏi có thể ngồi cạnh cô một lát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
