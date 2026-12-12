@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô hỏi sáu giờ có tính lúc mọi người còn đang đợi trên tàu không. Kha chỉ đúng dòng có, rồi nghe cô nhắc phải viết câu đó ở thông báo bằng chữ thường. Anh làm cùng người ghi trước khi ăn. Buổi kiểm cho đoàn một khoảng có thể dùng, và câu hỏi của con giữ nó khỏi biến thành một khoảng rộng hơn sự thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An nhắc Kha viết rõ câu trả lời vào thông báo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

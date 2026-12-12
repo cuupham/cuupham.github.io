@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối, ông nói với Hà Nghi rằng hôm nay mình đã trả lời một câu ngắn bằng gần cả buổi làm. Cô hỏi bên nhận có giận không. Ông đáp chưa biết họ nghĩ gì, chỉ biết họ đã nhận tới xem phần nhỏ. Ông gấp sổ, để ngày mai có một việc cụ thể phải làm thay vì một lời cố đủ đang treo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhấc cành cho khỏi vướng lối rồi buông, không hái quả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

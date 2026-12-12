@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bản trích nằm lại trong bì có số nhận. Trên phiếu gửi đi, câu hỏi mới chỉ dài hai dòng: xin phần nối mốc cho dải đã cấp và cách xác định bản nào dùng tại thời điểm khảo sát. Miên đọc lại, thấy nó nhỏ hơn điều mình muốn biết, nhưng đủ rõ để người khác có thể trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhấc chiếc thước khỏi vệt nước trước khi nhận bì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

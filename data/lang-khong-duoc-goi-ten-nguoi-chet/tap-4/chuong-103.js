@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lúc Thêu ra cổng, chị đã cầm áo lên làm tiếp. Con đường ngắn ra ngõ sáng nay tốn của Đào một quãng công, lượng sợi cũng chỉ mua vừa đủ. Nhưng món chị chọn đã về đúng tay, và Tín mang chiếc túi của mình vào nhà, không chờ một người có tiếng nói hộ cả chuyến đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chỉ cho mẹ lỗ rách sát miệng túi của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
