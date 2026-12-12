@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đêm tới, ông kiểm phần việc cần làm trước khi đóng cửa, không kéo đèn ra soi mầm cho cuộc vui dài thêm. Tin nhắn của con vẫn còn trong máy, chỉ một câu chúc ngủ ngon gửi sau cuộc gọi. Ông đọc rồi tắt màn hình. Trong góc sân có một điều mới, đủ nhỏ để ngày mai ông vẫn phải cúi xuống nhìn, đủ thật để tối nay ông thôi gọi mọi chờ đợi là chưa có gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm dịch ghế để nhìn mầm nhỏ ở mép khay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
