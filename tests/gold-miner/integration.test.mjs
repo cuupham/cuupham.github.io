@@ -12,9 +12,12 @@ test('the game stays at its listed canonical route and legacy alias', () => {
   assert.match(file('dao-vang.html'), /url=\/games\/dao-vang\.html/);
   const page = file('games/dao-vang.html');
   assert.match(page, /data-game-id="dao-vang"/);
-  assert.match(page, /\/src\/pages\/dao-vang\.js\?v=mine2/);
-  assert.match(page, /\/assets\/styles\/dao-vang\.css\?v=mine2/);
+  assert.match(page, /\/src\/pages\/dao-vang\.js\?v=mine2wide/);
+  assert.match(page, /\/assets\/styles\/dao-vang\.css\?v=mine2wide/);
   assert.match(page, /<canvas [^>]* width="640" height="480"/);
+  assert.match(page, /id="play-area"[\s\S]*?<canvas[\s\S]*?class="gold-mine-hud hud"[\s\S]*?data-game-overlay/);
+  assert.match(page, /id="game-hint" hidden/);
+  assert.doesNotMatch(page, /ARCADE TOBIRIFT|class="game-related"/);
   assert.match(file('src/pages/dao-vang.js'), /gold-miner\/records\.js\?v=mine2/);
 });
 
