@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị ghi câu ấy vào tờ mang đến buổi giao, rồi nhờ quầy chỉ khoảng không rời được máy trong lúc thử. Người phụ vẫn phải rời trước phần xếp ngăn cuối ngày, nhưng đợi người trong phòng ra lấy tờ, đưa tận tay rồi mới về. Khi dọn bàn, Thu kê lại chiếc khay trống cho khách có chỗ mở túi; trên kệ phía trong, người nhận giấy đã tự đến lấy phần của mình. Chị không ghi thêm một giờ tối cố định từ lần thử còn đủ người này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu bước ra sân gặp người đang cầm mẩu ghi giờ có thể đến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
