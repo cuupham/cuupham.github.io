@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, Miên chỉ nói với Túc kết quả công việc đủ để đối địa chỉ phòng Liễu; chưa có gì trả về hồ sơ hai chị em. Cậu hỏi cơm còn không. Cô lấy bát, giữ câu chuyện ở đúng chỗ vừa dừng, để điều đã tìm được không biến thành một lời gọi cậu quay lại nơi chưa muốn tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch105.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dừng đọc tấm chỉ đường ở sân rồi đi về quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch105-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
