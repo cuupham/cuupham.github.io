@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khuê kéo chiếc rổ ra một gang. Người lái nhìn theo đầu ngón cậu, rồi lấy chiếc ghế thấp trong thuyền đặt xuống cạnh vành. Cậu thấy rõ cái chỗ mình muốn mua ngay cả khi cả hai còn ở trên bờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà đan so miệng rổ mẫu với hai chiếc; Khuê đưa tay đỡ chiếc bị vướng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

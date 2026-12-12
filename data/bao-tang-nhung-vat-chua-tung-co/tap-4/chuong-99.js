@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tấn đi nghỉ. Dư tắt đèn, nằm lại trong căn phòng vẫn nóng như trước; không có giấc ngủ dễ dàng nào được trả ngay vì một bản viết bất lợi. Nhưng câu dễ khiến người ta tin anh nhất đã có phần giới hạn đặt cạnh, và sáng mai anh không phải che nó bằng việc mình đã làm đúng sau này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư bật đèn nhỏ rồi rút bản tự thuật khỏi bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
