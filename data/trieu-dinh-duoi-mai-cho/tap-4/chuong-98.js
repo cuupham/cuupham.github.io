@@ -23,3 +23,18 @@ export const CHUONG = {
     "Lúc ngang vũng, gót cậu bỏng ở chỗ mép dép cọ. Cậu ngồi xuống buộc lại, úp rổ lên đầu gối cho ráo vòng. Cậu có một người muốn xem hai chiếc giống nhau, một người có thể từ chối tấm, và cái chân đủ mỏi để không còn tính đường về bằng một nét than."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán bánh lót lá vào rổ mẫu rồi đặt hai miếng bánh nóng lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

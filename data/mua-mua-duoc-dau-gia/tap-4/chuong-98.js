@@ -29,3 +29,18 @@ export const CHUONG = {
     "Hà Lâm không nhận được mẩu ghi ấy. Tối đó ông tiếp tục cất phần giấy giao hàng ở nơi riêng trong nhà, không gửi thêm ảnh để bù cho con. Nghi tắt màn hình khi hết giờ mình dành; giữa hai cha con còn cuộc gọi vừa rồi, không kèm một câu chứng thực nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi dừng lại giữa tin nhắn đang gõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

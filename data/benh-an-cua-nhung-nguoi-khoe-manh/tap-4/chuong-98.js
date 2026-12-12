@@ -30,3 +30,18 @@ export const CHUONG = {
     "Thu kéo ngăn ra, thấy giờ của người vừa nghe máy ở mặt trước. Chị giữ tờ ngay ngắn để khỏi lẫn với tờ vào buổi tối. Khi người mang sổ khi nãy rời ghế, chị nghe người ở quầy chỉ cho họ cùng một lối tới bàn, dưới ánh sáng từ sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vừa khám đặt nắp nồi xuống trước khi đem máy ra bậc cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

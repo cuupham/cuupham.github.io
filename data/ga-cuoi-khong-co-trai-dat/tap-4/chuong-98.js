@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha treo kết quả mới dưới lịch đóng nhánh, để tờ chưa đạt hôm qua trong bìa lưu có đánh số. Một câu hỏi đã có lời đáp: hai bàn biết giữ đoàn cùng một phía khi lời đến muộn. Bên ngoài, tàu vẫn chưa được đi. Anh cùng Tín rời bàn tới cuộc bàn kỳ bến tiếp, mang theo bài học rằng hai chiếc đồng hồ gần nhau trên giấy chưa từng cho họ thêm một phút để sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha xin xem bản tình huống trước lượt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

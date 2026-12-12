@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô ngồi ăn tối như mốc đã góp, không kéo chuyện ở dài ra vì dì vừa giúp được một khoản. Tín đẩy bát nước tới, chạm vào chỗ hằn đỏ trên tay cô rồi buông. Ngày mai chưa có tiền công mới; ít nhất hòm không còn đợi một người phải đoán ngày cô về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong bữa tối, Tín đẩy bát nước về phía Thêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
