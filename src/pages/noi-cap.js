@@ -4,7 +4,7 @@ import {
   INITIAL_HINTS, INITIAL_SHUFFLES, LAYOUTS, STAGES, RULESET_VERSION, ROUND_MS,
   createGame, reduceGame, remainingMs, formatClock,
   buildShuffle, readCampaignRecords, writeCampaignResult,
-} from '../features/noi-cap/index.js?v=9143da1bd268';
+} from '../features/noi-cap/index.js?v=6787b8a85eba';
 import { getTileArt, NOI_CAP_SOUNDS, TILE_ART } from '../features/noi-cap/art.js';
 import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
@@ -84,7 +84,6 @@ const GRAVITY_TEXT = {
 };
 const NOTICE = {
   'invalid-pair': 'Cặp này chưa nối được.',
-  hint: 'Hai ô viền nét đứt có thể nối với nhau.',
   'hints-empty': 'Đã dùng hết gợi ý.',
   stuck: 'Không còn cặp nào để nối.',
   shuffling: 'Đang đổi vị trí…',
@@ -328,7 +327,11 @@ function renderTile(index, kind, selected, matched, hinted) {
     slot.button.setAttribute('aria-pressed', active);
   }
   if (slot.button.dataset.matched !== pair) slot.button.dataset.matched = pair;
-  if (slot.button.dataset.hint !== clue) slot.button.dataset.hint = clue;
+  if (slot.button.dataset.hint !== clue) {
+    slot.button.dataset.hint = clue;
+    if (clue === 'true') slot.button.setAttribute('aria-description', 'Ô được gợi ý');
+    else slot.button.removeAttribute('aria-description');
+  }
 }
 
 function drawRoute() {
@@ -518,7 +521,13 @@ function render() {
   setControl(help, Boolean(state.shuffleRequest));
   setControl(replay, ready);
   shuffle.setAttribute('aria-busy', String(Boolean(state.shuffleRequest)));
-  setStatus(pendingStart ? 'Đang tải hình linh thú…' : NOTICE[state.notice] ?? '');
+  const hintPosition = (index) => 'hàng ' + (Math.floor(index / cols) + 1) + ' cột ' + (index % cols + 1);
+  const hintStatus = state.notice === 'hint' && state.hint
+    ? (state.selected === null
+      ? 'Gợi ý: ' + state.hint.map(hintPosition).join(' và ') + '.'
+      : 'Nối với ' + hintPosition(state.hint.find((index) => index !== state.selected)) + '.')
+    : '';
+  setStatus(pendingStart ? 'Đang tải hình linh thú…' : hintStatus || NOTICE[state.notice] || '');
 }
 
 function settleRoute() {

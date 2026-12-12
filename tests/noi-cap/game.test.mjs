@@ -44,6 +44,29 @@ test('ready clock, invalid selection, cancellation, and hints are independent of
   assert.equal(formatClock(1234), '0:02');
 });
 
+test('a hint survives the first hinted click, but clears after a match or different choice', () => {
+  const state = fresh();
+  const [a, b] = state.witness[0];
+  const other = state.board.findIndex((kind, index) => index !== a && index !== b && kind !== state.board[a]);
+  const hinted = dispatch(click(state, other), 'HINT');
+  assert.equal(hinted.selected, null);
+  assert.deepEqual(hinted.hint, [a, b]);
+  const first = click(hinted, a);
+  assert.deepEqual(first.hint, [a, b]);
+  assert.equal(first.selected, a);
+  assert.equal(first.notice, 'hint');
+  assert.equal(click(first, a).selected, null);
+  assert.deepEqual(click(first, a).hint, [a, b]);
+  assert.equal(dispatch(first, 'CLEAR_SELECTION').hint, null);
+  assert.equal(click(first, other).hint, null);
+  const linked = click(first, b);
+  assert.equal(linked.hint, null);
+  assert.equal(linked.score, state.score + PAIR_POINTS);
+  assert.equal(linked.hintsLeft, state.hintsLeft - 1);
+  assert.equal(linked.deadlineMs, state.deadlineMs);
+  assert.equal(linked.shufflesLeft, state.shufflesLeft);
+});
+
 test('deadline -1/0/+1, once-only bonus, effect lock, and freeze/resume order', () => {
   const board = Array(48).fill(null);
   board[0] = board[1] = 0;
