@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tần ngồi xuống sau cùng. Một lồng vừa quay thêm góc, người chồng có lại chỗ đặt tay, cánh cửa giữ bớt nước tạt. Trong gian chưa hết chật, ngoài đó chưa có đường. Nhưng lần này họ đã thay được một điều bằng đôi tay mình tới được, rồi để những đôi tay ấy nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ cánh cửa đã khép khi cha hỏi vì sao tiếng mưa xa đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

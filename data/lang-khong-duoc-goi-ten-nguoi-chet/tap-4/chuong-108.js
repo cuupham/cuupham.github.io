@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cánh cửa còn mở khi cô đi. Tờ nhà riêng vẫn ở nơi Đào chọn giữ, khách vừa được giúp mà không được xem nó. Tín ngồi xuống khoảng nền trống, lấy một mảnh vải khỏi túi rồi cất lại, thử thêm lần nữa xem miệng túi có chịu mở bằng tay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ra tới ngưỡng chào Lành; Tín lùi ghế, quai túi vẫn trên vai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
