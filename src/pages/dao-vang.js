@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { beginRound, buy, closeRound, createClock, createRun, discard, drop, openRound, step, takeEvents, togglePause } from '../features/gold-miner/engine.js?v=mine3';
-import { ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine3';
-import { createRenderer } from '../features/gold-miner/renderer.js?v=mine3';
+import { ITEMS, ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine3';
+import { createRenderer } from '../features/gold-miner/renderer.js?v=mach-vang1';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../features/gold-miner/records.js?v=mine2';
 
 initThemeToggle();
@@ -12,7 +12,7 @@ const $ = id => document.getElementById(id);
 const elements = Object.fromEntries([
   'gold-canvas', 'play-area', 'gold-sound', 'level', 'score', 'target', 'time', 'dynamite-count', 'best', 'gold-legacy',
   'game-actions', 'game-status', 'game-summary', 'start', 'shop', 'shop-title', 'shop-cash', 'shop-goal', 'gold-shop-list',
-  'shop-status', 'next-level', 'drop-hook', 'use-dynamite', 'gold-pause', 'gold-close', 'gold-event',
+  'shop-status', 'gold-shop-open', 'gold-shop-close', 'gold-phase', 'gold-progress', 'gold-goal-score', 'gold-goal-target', 'gold-goal-note', 'next-level', 'drop-hook', 'use-dynamite', 'gold-pause', 'gold-close', 'gold-event',
 ].map(id => [id, $(id)]));
 const canvas = elements['gold-canvas'];
 const area = elements['play-area'];
@@ -23,7 +23,7 @@ const storage = readStore();
 const currency = new Intl.NumberFormat('vi-VN');
 const cash = value => '$' + currency.format(value);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-const render = createRenderer(canvas);
+const render = createRenderer(canvas, () => draw());
 const seed = () => crypto.getRandomValues(new Uint32Array(1))[0];
 let run = createRun(seed());
 const clock = createClock(() => step(run));
@@ -132,12 +132,19 @@ function updateShop() {
 }
 
 function keepMineInView() {
-  const bounds = area.getBoundingClientRect();
-  const header = document.fullscreenElement ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom;
-  const lastControl = elements['game-actions'].getBoundingClientRect().bottom;
-  if (bounds.top < header + 4 || (lastControl > innerHeight && lastControl - bounds.top + header <= innerHeight)) {
-    area.scrollIntoView({ block: 'start', behavior: 'instant' });
-  }
+  const alignPlayer = () => {
+    if (run.phase !== 'playing') return;
+    const bounds = area.getBoundingClientRect();
+    const full = document.fullscreenElement;
+    const safeTop = full ? 0 : Math.max(0, document.querySelector('.site-header').getBoundingClientRect().bottom);
+    const dockBottom = board.querySelector('.gold-dock').getBoundingClientRect().bottom;
+    const offset = bounds.top - safeTop - 4;
+    if (offset < 0 || (dockBottom > innerHeight - 4 && dockBottom - offset <= innerHeight - 4)) {
+      (full ?? window).scrollBy({ top: offset, behavior: 'instant' });
+    }
+  };
+  // Wait for the overlay and dock to switch layout before measuring the board.
+  requestAnimationFrame(alignPlayer);
 }
 
 function focusOverlayAction(reveal) {
@@ -161,7 +168,13 @@ function sync(revealOverlay = false) {
   collectEvents();
   const phase = run.phase;
   const inMine = phase === 'playing';
-  text('level', run.level || 1);
+  text('level', String(run.level || 1).padStart(2, '0'));
+  text('gold-goal-score', cash(run.money));
+  text('gold-goal-target', '/ ' + cash(run.goal));
+  text('gold-goal-note', run.money >= run.goal ? 'Đã đạt chỉ tiêu' : 'Còn thiếu ' + cash(run.goal - run.money));
+  const progress = elements['gold-progress'];
+  if (progress.max !== run.goal) progress.max = run.goal;
+  if (progress.value !== Math.min(run.money, run.goal)) progress.value = Math.min(run.money, run.goal);
   text('score', cash(run.money));
   text('target', cash(run.goal));
   text('dynamite-count', run.dynamite);
@@ -175,9 +188,10 @@ function sync(revealOverlay = false) {
 
   shownPhase = phase;
   area.dataset.phase = phase;
-  area.hidden = phase === 'shop';
+  text('gold-phase', { ready: 'Sẵn sàng', brief: 'Xuống mỏ', playing: 'Đang đào', paused: 'Tạm dừng', shop: 'Tiếp tế', failed: 'Kết thúc' }[phase]);
   overlay.hidden = inMine || phase === 'shop';
-  elements.shop.hidden = phase !== 'shop';
+  elements['gold-shop-open'].hidden = phase !== 'shop';
+  if (phase !== 'shop' && elements.shop.open) elements.shop.close();
   elements['game-actions'].hidden = !inMine;
   pointer = null;
 
@@ -185,7 +199,7 @@ function sync(revealOverlay = false) {
     shopOffers();
     updateShop();
     text('gold-event', '');
-    elements['shop-title'].focus({ preventScroll: true });
+    openShop();
   } else if (inMine) {
     overlay.dataset.gameState = 'playing';
     canvas.focus({ preventScroll: true });
@@ -256,6 +270,16 @@ elements.start.addEventListener('click', () => {
   refresh();
 });
 
+function openShop() {
+  if (run.phase !== 'shop' || elements.shop.open) return;
+  elements.shop.showModal();
+  elements['shop-title'].focus({ preventScroll: true });
+}
+elements['gold-shop-open'].addEventListener('click', openShop);
+elements['gold-shop-close'].addEventListener('click', () => elements.shop.close());
+elements.shop.addEventListener('close', () => {
+  if (run.phase === 'shop') elements['gold-shop-open'].focus({ preventScroll: true });
+});
 elements['next-level'].addEventListener('click', () => { openRound(run); refresh(); });
 elements['gold-shop-list'].addEventListener('click', event => {
   const button = event.target.closest('button[data-buy]');
@@ -310,6 +334,12 @@ document.addEventListener('visibilitychange', () => {
 });
 window.addEventListener('resize', draw);
 showSound();
+for (const output of board.querySelectorAll('[data-loot]')) {
+  const kind = output.dataset.loot;
+  const range = { gold: ['fleck', 'boulder'], rock: ['stone', 'rock'], diamond: ['diamond'] }[kind];
+  output.textContent = range.length === 1 ? '+' + cash(ITEMS[range[0]].value)
+    : '+' + cash(ITEMS[range[0]].value) + '–' + cash(ITEMS[range[1]].value);
+}
 const legacy = readScore(storage, LEGACY_CASH_KEY);
 if (legacy) {
   text('gold-legacy', `Kỷ lục bản trước: ${cash(legacy)}`);
