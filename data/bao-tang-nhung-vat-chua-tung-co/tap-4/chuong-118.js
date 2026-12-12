@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh đứng dậy dọn khoảng bàn đã hết dùng để thầy trở lại việc hẹn. Một khoản công được trả làm vai ông bớt căng, không biến ông thành người đứng ngoài câu chuyện. Dư để điều ấy nguyên vẹn, cùng tờ giấy công kiểm còn mở trong bìa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn rút trang giấy ra khỏi bìa để đọc từng lượt công, Dư ngồi cạnh nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

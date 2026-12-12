@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô gửi Liễu số nhận của bản chuyển. Bà nói mình đã kê xong chiếc giường, thùng chỉ vừa lọt chỗ trống. Miên nghe hết rồi kết thúc cuộc gọi theo ý bà; ở quầy, một dòng phòng đã có căn cứ để xin nối, còn căn phòng thật vừa có thêm chỗ cho người ở xoay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên gọi Liễu và đọc rõ phần đã được xác nhận cùng phần còn mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

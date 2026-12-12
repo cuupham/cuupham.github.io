@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra cửa, Lành nhìn lại tờ lần nữa. Chị chưa biết cha mình ở đâu trong hai dòng tra; chữ ở cửa không trả lời thay điều ấy. Nhưng người tới sau có thể hỏi từ đầu mà chưa phải đưa tên nhà vào một ô, còn chị mang giấy của mình về, không mang thêm một lời nhận vì đã ngồi đủ lâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành đứng ngoài cửa đọc tờ chỉ cách xin xem mà Sản vừa đặt ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
