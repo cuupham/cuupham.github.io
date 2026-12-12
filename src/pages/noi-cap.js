@@ -1,0 +1,699 @@
+import { initThemeToggle } from '../features/theme/theme-toggle.js';
+import { restoreLibraryReturn } from '../features/catalog/return-link.js';
+import {
+  LAYOUTS, STAGES, RULESET_VERSION, ROUND_MS, createGame, reduceGame, remainingMs, formatClock,
+  buildShuffle, readPersonalBest, writePersonalBest,
+} from '../features/noi-cap/index.js';
+import { getTileArt, NOI_CAP_SOUNDS } from '../features/noi-cap/art.js';
+
+const byId = (id) => document.getElementById(id);
+const game = document.querySelector('.nc-game');
+const frame = byId('game-frame');
+const area = byId('play-area');
+const board = byId('board');
+const field = byId('board-field');
+const scroll = byId('board-scroll');
+const line = byId('match-line');
+const panel = byId('game-panel');
+const layoutChoice = byId('layout-choice');
+const start = byId('game-start');
+const primary = byId('game-confirm');
+const secondary = byId('game-alternate');
+const help = byId('game-help');
+const sound = byId('game-sound');
+const fullscreen = byId('game-fullscreen');
+const shuffle = byId('game-shuffle');
+const hint = byId('game-hint');
+const pause = byId('game-pause');
+const replay = byId('game-replay');
+const status = byId('game-status');
+const header = document.querySelector('.site-header');
+const libraryReturn = document.querySelector('#library-return .game-category-link');
+const compactPicking = window.matchMedia('(orientation: landscape)');
+const compactDefault = window.matchMedia('(max-width: 790px), (max-height: 500px)');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const scoreFormatter = new Intl.NumberFormat('vi-VN');
+const cells = [];
+const recordCache = new Map();
+const memoryStorage = new Map();
+
+initThemeToggle();
+restoreLibraryReturn(libraryReturn);
+
+let state = createGame();
+let menu = null;
+let soundOn = true;
+let actionPrimary;
+let actionSecondary;
+let layoutChoiceMoved = false;
+let drawnLayout;
+let focusIndex = -1;
+let lastLine = null;
+let lineTimer = 0;
+let displayedLineToken = null;
+let displayedStatus;
+let worker;
+let workerJob = null;
+let fullscreenOrigin = null;
+
+const GRAVITY_TEXT = {
+  fixed: 'Đứng yên',
+  down: 'Dồn xuống',
+  up: 'Dồn lên',
+  left: 'Dồn sang trái',
+  right: 'Dồn sang phải',
+  'vertical-out': 'Dồn lên hai mép trên – dưới',
+  'vertical-in': 'Dồn vào giữa theo chiều dọc',
+  'horizontal-out': 'Dồn sang hai mép trái – phải',
+  'horizontal-in': 'Dồn vào giữa theo chiều ngang',
+};
+const NOTICE = {
+  'invalid-pair': 'Cặp này chưa nối được.',
+  hint: 'Hai ô viền nét đứt có thể nối với nhau.',
+  'hints-empty': 'Đã dùng hết gợi ý.',
+  stuck: 'Không còn cặp nào để nối.',
+  shuffling: 'Đang đổi vị trí…',
+  'shuffle-cancelled': 'Đã hủy đổi vị trí.',
+  'shuffle-failed': 'Không đổi được. Anh chưa mất lượt.',
+  'shuffle-empty': 'Đã hết lượt đổi.',
+  shuffled: 'Đã đổi vị trí. Bàn mới có lời giải.',
+  paused: 'Đã tạm dừng.',
+  timeout: 'Đã hết giờ.',
+  'stage-clear': 'Đã qua bàn.',
+  'campaign-complete': 'Đã vượt cả chín bàn.',
+  'no-moves': 'Không còn cặp nào để nối.',
+  abandoned: 'Đã dừng ván.',
+};
+
+function browserStorage() {
+  try { return window.localStorage; } catch { return null; }
+}
+
+function sessionStorageAdapter() {
+  return {
+    getItem(key) {
+      try { return memoryStorage.get(key) ?? browserStorage()?.getItem(key); } catch { return memoryStorage.get(key); }
+    },
+    setItem(key, value) {
+      memoryStorage.set(key, value);
+      try { browserStorage()?.setItem(key, value); } catch {}
+    },
+  };
+}
+
+const recordStorage = sessionStorageAdapter();
+
+function rememberResult() {
+  if (state.phase !== 'campaign-complete' && !state.phase.startsWith('lost-')) return;
+  const { layoutId, score, stagesCleared } = state;
+  recordCache.set(layoutId, writePersonalBest(recordStorage, layoutId, { score, stagesCleared }));
+}
+
+function bestFor(layoutId) {
+  if (!recordCache.has(layoutId)) recordCache.set(layoutId, readPersonalBest(recordStorage, layoutId));
+  return recordCache.get(layoutId);
+}
+
+function recordPlay() {
+  try { browserStorage()?.setItem('tobirift-noi-cap-last-played', String(Date.now())); } catch {}
+}
+
+function playSound(name) {
+  if (!soundOn || !NOI_CAP_SOUNDS[name]) return;
+  try {
+    const audio = new Audio(NOI_CAP_SOUNDS[name]);
+    audio.volume = 0.45;
+    void audio.play().catch(() => {});
+  } catch {}
+}
+
+function compactId() {
+  return compactPicking.matches ? 'compact-8x6' : 'compact-6x8';
+}
+
+function chosenLayout() {
+  return byId('layout-full').checked ? 'full-16x9' : compactId();
+}
+
+function refreshLayoutChoice() {
+  if (state.phase !== 'ready') return;
+  if (!layoutChoiceMoved) byId(compactDefault.matches ? 'layout-compact' : 'layout-full').checked = true;
+  const { cols, rows } = LAYOUTS[compactId()];
+  byId('compact-size').textContent = cols + ' × ' + rows;
+  board.dataset.layout = chosenLayout();
+  byId('best').textContent = scoreFormatter.format(bestFor(chosenLayout())?.score ?? 0);
+}
+
+function setStatus(message) {
+  if (message !== displayedStatus) {
+    status.textContent = message;
+    displayedStatus = message;
+  }
+}
+
+function setClock() {
+  const ms = state.phase === 'ready' ? ROUND_MS : remainingMs(state, performance.now());
+  const formatted = formatClock(ms);
+  if (byId('time').textContent !== formatted) byId('time').textContent = formatted;
+  byId('time-bar').style.transform = 'scaleX(' + Math.max(0, Math.min(1, ms / ROUND_MS)) + ')';
+  frame.dataset.urgent = String(state.phase === 'playing' && ms <= 30000);
+}
+
+function constructGrid(layoutId) {
+  if (layoutId === drawnLayout) return;
+  drawnLayout = layoutId;
+  cells.length = 0;
+  board.replaceChildren();
+  focusIndex = -1;
+  scroll.scrollTop = 0;
+  scroll.scrollLeft = 0;
+  const { rows, cols } = LAYOUTS[layoutId];
+  board.style.setProperty('--nc-columns', cols);
+  board.setAttribute('aria-rowcount', String(rows));
+  board.setAttribute('aria-colcount', String(cols));
+  board.setAttribute('aria-label', 'Bàn nối linh thú ' + cols + ' cột, ' + rows + ' hàng');
+  const rowsNode = document.createDocumentFragment();
+  for (let row = 0; row < rows; row += 1) {
+    const rowNode = document.createElement('div');
+    rowNode.className = 'nc-row';
+    rowNode.setAttribute('role', 'row');
+    for (let col = 0; col < cols; col += 1) {
+      const cell = document.createElement('div');
+      const button = document.createElement('button');
+      const image = document.createElement('img');
+      const fallback = document.createElement('span');
+      cell.className = 'nc-cell';
+      cell.setAttribute('role', 'gridcell');
+      button.className = 'nc-tile';
+      button.type = 'button';
+      button.tabIndex = -1;
+      button.dataset.index = String(row * cols + col);
+      button.dataset.row = String(row);
+      button.dataset.col = String(col);
+      image.alt = '';
+      image.draggable = false;
+      image.decoding = 'async';
+      fallback.className = 'nc-tile-fallback';
+      fallback.setAttribute('aria-hidden', 'true');
+      fallback.hidden = true;
+      image.addEventListener('error', () => {
+        image.hidden = true;
+        fallback.hidden = false;
+      });
+      image.addEventListener('load', () => {
+        image.hidden = false;
+        fallback.hidden = true;
+      });
+      button.append(image, fallback);
+      cell.append(button);
+      rowNode.append(cell);
+      cells.push({ cell, button, image, fallback, kind: undefined });
+    }
+    rowsNode.append(rowNode);
+  }
+  board.append(rowsNode);
+}
+
+function moveFocusIndex(index) {
+  if (index === focusIndex) return;
+  if (cells[focusIndex]) cells[focusIndex].button.tabIndex = -1;
+  focusIndex = index;
+  if (cells[index]) cells[index].button.tabIndex = 0;
+}
+
+function visibleBottom() { return window.visualViewport?.height ?? window.innerHeight; }
+function pageTop() {
+  return document.fullscreenElement === frame ? 0 : Math.max(0, header.getBoundingClientRect().bottom);
+}
+
+function visibleWithin(element, region = null) {
+  const rect = element.getBoundingClientRect();
+  if (rect.width < 1 || rect.height < 1) return false;
+  const clip = region?.getBoundingClientRect();
+  return rect.bottom > Math.max(pageTop(), clip?.top ?? 0) + 8 &&
+    rect.top < Math.min(visibleBottom(), clip?.bottom ?? Infinity) - 8 &&
+    rect.right > Math.max(0, clip?.left ?? 0) + 8 && rect.left < Math.min(innerWidth, clip?.right ?? Infinity) - 8;
+}
+
+function revealPageElement(element) {
+  const r = element.getBoundingClientRect();
+  const top = pageTop() + 5;
+  const bottom = visibleBottom() - 5;
+  if (r.top < top) {
+    (document.fullscreenElement === frame ? frame : window).scrollBy({ top: r.top - top, behavior: 'instant' });
+  } else if (r.bottom > bottom) {
+    (document.fullscreenElement === frame ? frame : window).scrollBy({ top: r.bottom - bottom, behavior: 'instant' });
+  }
+}
+
+function revealTile(button) {
+  // Use two explicit scroll owners; never pan the entire document sideways.
+  const item = button.getBoundingClientRect();
+  const own = scroll.getBoundingClientRect();
+  if (item.left < own.left + 3) scroll.scrollLeft -= own.left + 3 - item.left;
+  else if (item.right > own.left + scroll.clientWidth - 3) {
+    scroll.scrollLeft += item.right - (own.left + scroll.clientWidth - 3);
+  }
+  if (item.top < own.top + 3) scroll.scrollTop -= own.top + 3 - item.top;
+  else if (item.bottom > own.top + scroll.clientHeight - 3) {
+    scroll.scrollTop += item.bottom - (own.top + scroll.clientHeight - 3);
+  }
+  revealPageElement(button);
+}
+
+function focusButton(button, { reveal = true } = {}) {
+  if (!button || button.hidden || button.disabled) return;
+  button.focus({ preventScroll: true });
+  if (reveal) revealPageElement(button);
+}
+
+function focusTile(index, reveal) {
+  if (!state.board?.length) return;
+  const next = state.board[index] != null ? index : nearestTile(state.board, index);
+  if (next < 0 || !cells[next]) return;
+  moveFocusIndex(next);
+  const button = cells[next].button;
+  button.focus({ preventScroll: true });
+  if (reveal) revealTile(button);
+}
+
+function nearestTile(tiles, old) {
+  const { cols } = LAYOUTS[state.layoutId];
+  if (old < 0) return tiles.findIndex((tile) => tile != null);
+  const x = old % cols;
+  const y = Math.floor(old / cols);
+  let best = -1;
+  let distance = Infinity;
+  tiles.forEach((tile, index) => {
+    if (tile == null) return;
+    const d = Math.abs(index % cols - x) + Math.abs(Math.floor(index / cols) - y);
+    if (d < distance) { best = index; distance = d; }
+  });
+  return best;
+}
+
+function renderTile(index, kind, selected, matched, hinted) {
+  const slot = cells[index];
+  if (slot.kind !== kind) {
+    slot.kind = kind;
+    if (kind == null) {
+      slot.cell.setAttribute('aria-hidden', 'true');
+      slot.button.hidden = true;
+      delete slot.button.dataset.kind;
+    } else {
+      const { name, short, src } = getTileArt(kind + 1);
+      slot.cell.removeAttribute('aria-hidden');
+      slot.button.hidden = false;
+      slot.button.dataset.kind = String(kind);
+      slot.button.setAttribute('aria-label', name + ', hàng ' + (Number(slot.button.dataset.row) + 1) + ', cột ' + (Number(slot.button.dataset.col) + 1));
+      slot.fallback.textContent = short ?? name;
+      slot.image.hidden = false;
+      slot.fallback.hidden = true;
+      if (slot.image.getAttribute('src') !== src) slot.image.src = src;
+      else if (slot.image.complete && !slot.image.naturalWidth) {
+        slot.image.hidden = true;
+        slot.fallback.hidden = false;
+      }
+    }
+  }
+  const active = String(index === selected);
+  const pair = String(Boolean(matched?.includes(index)));
+  const clue = String(Boolean(hinted?.includes(index)));
+  if (slot.button.dataset.selected !== active) {
+    slot.button.dataset.selected = active;
+    slot.button.setAttribute('aria-pressed', active);
+  }
+  if (slot.button.dataset.matched !== pair) slot.button.dataset.matched = pair;
+  if (slot.button.dataset.hint !== clue) slot.button.dataset.hint = clue;
+}
+
+function drawRoute() {
+  if (!lastLine || scroll.hidden) {
+    line.hidden = true;
+    return;
+  }
+  const { cols, rows } = LAYOUTS[state.layoutId];
+  const outer = field.getBoundingClientRect();
+  const first = cells[0]?.cell.getBoundingClientRect();
+  const second = cells[1]?.cell.getBoundingClientRect();
+  const below = cells[cols]?.cell.getBoundingClientRect();
+  if (!first || !second || !below || outer.width === 0) return;
+  const dx = second.left - first.left;
+  const dy = below.top - first.top;
+  const x0 = first.left - outer.left + first.width / 2;
+  const y0 = first.top - outer.top + first.height / 2;
+  const edge = 3.75;
+  const coords = lastLine.path.map(({ x, y }) => [
+    x < 0 ? edge : x >= cols ? outer.width - edge : x0 + x * dx,
+    y < 0 ? edge : y >= rows ? outer.height - edge : y0 + y * dy,
+  ].join(',')).join(' ');
+  line.querySelectorAll('polyline').forEach((poly) => poly.setAttribute('points', coords));
+  line.hidden = false;
+}
+
+function viewFor() {
+  if (menu === 'help') return {
+    title: 'Cách chơi',
+    detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, có thể đi vòng ngoài mép. Dùng phím mũi tên và Enter để chơi bằng bàn phím.',
+    first: 'Đóng',
+    onFirst: closeMenu,
+  };
+  if (menu === 'confirm') return {
+    title: 'Chơi lại từ đầu?',
+    detail: 'Ván hiện tại sẽ kết thúc. Kỷ lục đã lưu vẫn được giữ.',
+    first: 'Chơi lại',
+    onFirst: restart,
+    other: 'Đóng',
+    onOther: closeMenu,
+  };
+  switch (state.phase) {
+    case 'ready': return {
+      title: 'Mở đường cho linh thú',
+      detail: 'Nối hai linh thú giống nhau qua tối đa hai góc. Vượt đủ chín bàn.',
+    };
+    case 'paused': return {
+      title: 'Tạm dừng',
+      detail: state.pauseReason === 'shuffle'
+        ? 'Đã đổi vị trí. Sẵn sàng thì bấm Tiếp tục.'
+        : 'Đồng hồ đang dừng. Ván chơi vẫn ở đây.',
+      first: 'Tiếp tục',
+      onFirst: () => command({ type: 'RESUME' }, 'board'),
+    };
+    case 'stuck': return {
+      title: state.shuffleRequest ? 'Đang đổi vị trí…' : 'Hết cặp để nối',
+      detail: state.shuffleRequest ? 'Đang tìm cách sắp lại những quân còn trên bàn.'
+        : 'Đổi vị trí để tiếp tục. Đồng hồ đang dừng.',
+      first: state.shuffleRequest ? null : 'Đổi ô',
+      onFirst: requestShuffle,
+      other: state.shuffleRequest ? 'Hủy đổi' : 'Kết thúc ván',
+      onOther: state.shuffleRequest ? cancelShuffle : () => command({ type: 'END_RUN' }, 'panel'),
+    };
+    case 'stage-clear': {
+      const nextRule = STAGES[state.stageIndex]?.gravityId;
+      return {
+        title: 'Qua bàn ' + state.stageIndex + '!',
+        detail: 'Thưởng +' + scoreFormatter.format(state.stageBonus) + ' điểm · Bàn tiếp: ' + (GRAVITY_TEXT[nextRule] ?? 'Dồn quân') + '.',
+        first: 'Bàn tiếp theo',
+        onFirst: () => command({ type: 'NEXT_STAGE' }, 'board'),
+      };
+    }
+    case 'campaign-complete': return resultView('Hoàn thành 9 bàn!');
+    case 'lost-timeout': return resultView('Hết giờ');
+    case 'lost-stuck': return resultView('Đã dừng ván');
+    default: return null;
+  }
+}
+
+function resultView(title) {
+  return {
+    title,
+    detail: 'Điểm: ' + scoreFormatter.format(state.score) + ' · Qua ' + state.stagesCleared + '/' + STAGES.length + ' bàn.',
+    first: 'Chơi lại',
+    onFirst: restart,
+    other: 'Về thư viện',
+    onOther: () => { location.href = libraryReturn.href; },
+  };
+}
+
+function changeText(el, text) {
+  if (el.textContent !== text) el.textContent = text;
+}
+
+function renderPanel(view) {
+  panel.hidden = !view;
+  if (!view) return;
+  const opening = state.phase === 'ready' && !menu;
+  changeText(byId('panel-title'), view.title);
+  changeText(byId('panel-detail'), view.detail);
+  layoutChoice.hidden = !opening;
+  start.hidden = !opening;
+  start.disabled = false;
+  primary.hidden = opening || !view.first;
+  secondary.hidden = opening || !view.other;
+  if (view.first) changeText(primary, view.first);
+  if (view.other) changeText(secondary, view.other);
+  actionPrimary = view.onFirst;
+  actionSecondary = view.onOther;
+}
+
+function render() {
+  const ready = state.phase === 'ready';
+  const view = state.transition && !menu ? null : viewFor();
+  const displayed = state.transition?.beforeBoard ?? state.board;
+  frame.dataset.phase = area.dataset.phase = board.dataset.phase = state.phase;
+  board.dataset.stage = String(state.stageIndex ?? 1);
+  refreshLayoutChoice();
+  if (!ready) board.dataset.layout = state.layoutId;
+  board.setAttribute('aria-busy', String(Boolean(state.transition || state.shuffleRequest)));
+  byId('stage').textContent = (state.stageIndex ?? 1) + '/' + STAGES.length;
+  byId('score').textContent = scoreFormatter.format(state.score ?? 0);
+  byId('best').textContent = scoreFormatter.format(bestFor(ready ? chosenLayout() : state.layoutId)?.score ?? 0);
+  byId('hints-left').textContent = String(state.hintsLeft);
+  byId('shuffles-left').textContent = String(state.shufflesLeft);
+  setClock();
+  renderPanel(view);
+  scroll.hidden = ready;
+  scroll.inert = Boolean(view);
+  scroll.dataset.blocked = String(Boolean(view));
+  byId('round-info').hidden = ready;
+  if (!ready && state.layoutId) {
+    constructGrid(state.layoutId);
+    const currentRule = STAGES[state.stageIndex - 1].gravityId;
+    changeText(byId('gravity-label'), GRAVITY_TEXT[currentRule]);
+    changeText(byId('pairs-left'), state.board.filter((tile) => tile != null).length / 2 + ' cặp');
+    displayed.forEach((kind, index) => renderTile(index, kind, state.selected, state.transition?.matched, state.hint));
+    if (focusIndex < 0 || displayed[focusIndex] == null) moveFocusIndex(nearestTile(displayed, focusIndex));
+  }
+  const playable = state.phase === 'playing' && !state.transition && !state.shuffleRequest && !menu;
+  hint.disabled = !playable || state.hintsLeft < 1;
+  shuffle.disabled = (state.phase !== 'playing' || Boolean(menu) || Boolean(state.transition) || state.shufflesLeft < 1);
+  changeText(shuffle.querySelector('.nc-tool-text'), state.shuffleRequest ? 'Hủy đổi' : 'Đổi ô');
+  pause.disabled = !playable;
+  help.disabled = Boolean(state.transition) || Boolean(state.shuffleRequest);
+  replay.disabled = ready || Boolean(state.transition);
+  shuffle.setAttribute('aria-busy', String(Boolean(state.shuffleRequest)));
+  if (!state.notice) setStatus('');
+  else {
+    if (state.notice === 'lost-stuck') setStatus('Không còn cặp để nối và đã hết lượt đổi.');
+    else setStatus(NOTICE[state.notice] ?? '');
+  }
+}
+
+function settleRoute() {
+  const effect = state.transition;
+  if (!effect) {
+    clearTimeout(lineTimer);
+    lastLine = displayedLineToken = null;
+    line.hidden = true;
+    return;
+  }
+  if (displayedLineToken === effect.token) return;
+  clearTimeout(lineTimer);
+  lastLine = effect;
+  displayedLineToken = effect.token;
+  drawRoute();
+  lineTimer = setTimeout(() => command({ type: 'TRANSITION_DONE', token: effect.token }), reducedMotion.matches ? 70 : 245);
+}
+
+function sameToken(a, b) {
+  return Boolean(a && b && a.runId === b.runId && a.stageId === b.stageId &&
+    a.revision === b.revision && a.transitionId === b.transitionId);
+}
+
+function finishShuffle(token, result) {
+  if (!sameToken(workerJob?.token, token)) return;
+  workerJob = null;
+  command({ type: 'SHUFFLE_COMMIT', token, result }, 'return-panel');
+}
+
+function startShuffle(request) {
+  if (!request || sameToken(workerJob?.token, request.token)) return;
+  workerJob = request;
+  try {
+    if (!worker) {
+      worker = new Worker(new URL('../features/noi-cap/shuffle-worker.js', import.meta.url), { type: 'module' });
+      worker.addEventListener('message', ({ data }) => finishShuffle(data.token, data.result));
+      worker.addEventListener('error', () => {
+        const token = workerJob?.token;
+        worker.terminate();
+        worker = null;
+        if (token != null) finishShuffle(token, null);
+      });
+    }
+    worker.postMessage(request);
+  } catch {
+    // Bounded engine fallback also handles browsers without module workers.
+    setTimeout(() => {
+      if (!sameToken(workerJob?.token, request.token)) return;
+      let result;
+      try { result = buildShuffle(request); } catch {}
+      finishShuffle(request.token, result);
+    }, 0);
+  }
+}
+
+function command(action, focus = null) {
+  const previous = state;
+  const active = document.activeElement;
+  const oldIndex = active?.matches('#board button') ? +active.dataset.index : -1;
+  const ownedVisibleTile = oldIndex >= 0 && visibleWithin(active, scroll);
+  const ownedVisible = active && frame.contains(active) && visibleWithin(active, oldIndex >= 0 ? scroll : null);
+  const priorOverlay = viewFor();
+  state = reduceGame(state, action, performance.now());
+  if (action.type === 'START' && previous.phase === 'ready' && state.phase === 'playing') recordPlay();
+  if (state === previous && !focus) return;
+  if (state.phase !== previous.phase) rememberResult();
+  if (action.type === 'SELECT') {
+    if (state.transition && state.transition !== previous.transition) {
+      playSound(state.phase === 'stage-clear' || state.phase === 'campaign-complete' ? 'clear' : 'link');
+    } else if (state.notice === 'invalid-pair' && state.selected !== previous.selected) playSound('miss');
+    else if (state.selected !== previous.selected && state.selected != null) playSound('select');
+  }
+  if (state.shuffleRequest == null && sameToken(workerJob?.token, previous.shuffleRequest?.token)) workerJob = null;
+  render();
+  settleRoute();
+  if (state.shuffleRequest && state.shuffleRequest !== previous.shuffleRequest) startShuffle(state.shuffleRequest);
+  const showingPanel = !panel.hidden;
+  if (focus === 'board' && !showingPanel && !scroll.hidden) {
+    focusTile(action.type === 'RESUME' ? focusIndex : -1, true);
+  } else if (focus === 'start' && state.phase === 'ready') focusButton(start);
+  else if (focus === 'panel' && showingPanel) focusButton(primary.hidden ? secondary : primary);
+  else if (focus === 'return-panel' && showingPanel && ownedVisible) focusButton(primary.hidden ? secondary : primary);
+  else if (showingPanel && !menu && (!priorOverlay || previous.transition) && ownedVisible) {
+    focusButton(primary.hidden ? secondary : primary);
+  } else if (!showingPanel && oldIndex >= 0 && !state.transition && state.board[oldIndex] == null && ownedVisibleTile) {
+    focusTile(oldIndex, true);
+  }
+}
+
+function closeMenu() {
+  menu = null;
+  render();
+  if (state.phase === 'ready') focusButton(start);
+  else if (!panel.hidden) focusButton(primary.hidden ? secondary : primary);
+  else focusButton(help);
+}
+
+function openMenu(next) {
+  if (state.transition || state.shuffleRequest) return;
+  menu = next;
+  if (state.phase === 'playing') command({ type: 'PAUSE', reason: next === 'help' ? 'guide' : 'manual' }, 'panel');
+  else {
+    render();
+    focusButton(primary);
+  }
+}
+
+function restart() {
+  menu = null;
+  command({ type: 'REPLAY' }, 'start');
+  scroll.scrollTop = 0;
+  scroll.scrollLeft = 0;
+}
+
+function requestShuffle() {
+  command({ type: 'SHUFFLE_REQUEST' });
+  if (!panel.hidden && state.shuffleRequest) focusButton(secondary);
+}
+
+function cancelShuffle() {
+  const token = state.shuffleRequest?.token;
+  if (token != null) command({ type: 'SHUFFLE_CANCEL', token }, 'panel');
+}
+
+board.addEventListener('click', (event) => {
+  const button = event.target.closest('.nc-tile');
+  if (!button || !board.contains(button) || state.phase !== 'playing' || state.transition || state.shuffleRequest) return;
+  const index = +button.dataset.index;
+  moveFocusIndex(index);
+  command({ type: 'SELECT', index });
+});
+board.addEventListener('focusin', (event) => {
+  if (event.target.matches('.nc-tile')) moveFocusIndex(+event.target.dataset.index);
+});
+board.addEventListener('keydown', (event) => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || state.phase !== 'playing') return;
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    command({ type: 'CLEAR_SELECTION' });
+    return;
+  }
+  const delta = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] }[event.key];
+  if (!delta || state.transition || state.shuffleRequest) return;
+  event.preventDefault();
+  const { cols, rows } = LAYOUTS[state.layoutId];
+  let x = focusIndex % cols + delta[0];
+  let y = Math.floor(focusIndex / cols) + delta[1];
+  while (x >= 0 && x < cols && y >= 0 && y < rows) {
+    const n = y * cols + x;
+    if (state.board[n] != null) { focusTile(n, true); return; }
+    x += delta[0];
+    y += delta[1];
+  }
+});
+
+start.addEventListener('click', () => {
+  const seed = typeof crypto?.getRandomValues === 'function'
+    ? crypto.getRandomValues(new Uint32Array(1))[0]
+    : Math.floor(Math.random() * 0x100000000);
+  command({ type: 'START', layoutId: chosenLayout(), seed }, 'board');
+});
+layoutChoice.addEventListener('change', () => {
+  layoutChoiceMoved = true;
+  refreshLayoutChoice();
+});
+[compactPicking, compactDefault].forEach((query) => query.addEventListener('change', refreshLayoutChoice));
+panel.addEventListener('keydown', (event) => {
+  if (menu && event.key === 'Escape' && !event.altKey && !event.ctrlKey && !event.metaKey) {
+    event.preventDefault();
+    closeMenu();
+  }
+});
+primary.addEventListener('click', () => actionPrimary?.());
+secondary.addEventListener('click', () => actionSecondary?.());
+help.addEventListener('click', () => openMenu('help'));
+hint.addEventListener('click', () => command({ type: 'HINT' }));
+shuffle.addEventListener('click', () => state.shuffleRequest ? cancelShuffle() : requestShuffle());
+pause.addEventListener('click', () => command({ type: 'PAUSE', reason: 'manual' }, 'panel'));
+replay.addEventListener('click', () => openMenu('confirm'));
+
+sound.addEventListener('click', () => {
+  soundOn = !soundOn;
+  sound.setAttribute('aria-pressed', String(soundOn));
+  sound.querySelector('use').setAttribute('href', soundOn ? '#nc-sound' : '#nc-muted');
+});
+fullscreen.hidden = !document.fullscreenEnabled || typeof frame.requestFullscreen !== 'function';
+fullscreen.addEventListener('click', async () => {
+  if (document.fullscreenElement === frame) {
+    await document.exitFullscreen?.().catch(() => {});
+    return;
+  }
+  fullscreenOrigin = { top: window.scrollY, buttonOwned: document.activeElement === fullscreen };
+  await frame.requestFullscreen().catch(() => { fullscreenOrigin = null; });
+});
+document.addEventListener('fullscreenchange', () => {
+  const active = document.fullscreenElement === frame;
+  fullscreen.setAttribute('aria-pressed', String(active));
+  fullscreen.setAttribute('aria-label', active ? 'Thoát toàn màn hình' : 'Toàn màn hình');
+  if (!active && fullscreenOrigin) {
+    if (fullscreenOrigin.buttonOwned && document.activeElement === fullscreen && !visibleWithin(fullscreen)) {
+      window.scrollTo({ top: fullscreenOrigin.top, behavior: 'instant' });
+    }
+    fullscreenOrigin = null;
+  }
+  drawRoute();
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && state.phase === 'playing') command({ type: 'PAUSE', reason: 'hidden' });
+});
+window.addEventListener('pagehide', () => {
+  if (state.phase === 'playing') command({ type: 'PAUSE', reason: 'hidden' });
+});
+new ResizeObserver(drawRoute).observe(field);
+
+frame.dataset.ruleset = RULESET_VERSION;
+render();
+setInterval(() => {
+  if (state.phase === 'playing') command({ type: 'TICK' });
+  setClock();
+}, 150);

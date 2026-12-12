@@ -882,6 +882,16 @@ export const GAMES = [
       <img class="game-thumb-img" src="/assets/images/games/tetris.webp" alt="" width="1254" height="1254" loading="lazy" onerror="this.remove()">
     `,
   },
+  {
+    id: "noi-cap",
+    releasedAt: "2026-12-12",
+    pendingRelease: true,
+    title: "Nối Linh Thú",
+    description: "Nối hai linh thú giống nhau qua tối đa hai góc, theo quân dồn qua chín bàn và giữ đủ lượt đổi cho chặng cuối.",
+    category: "thinking",
+    href: "/games/noi-cap.html",
+    cover: `<img class="game-thumb-img" src="/assets/images/games/covers/noi-cap.svg?v=392a301ff256" alt="" width="640" height="360" loading="lazy">`,
+  },
 ];
 
 // Unlisted games retain their metadata, direct links and records but aren't promoted.
