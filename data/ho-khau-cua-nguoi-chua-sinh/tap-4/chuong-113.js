@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên đem câu hỏi về quầy trong bì công vụ. Ô ngày trên bản Liễu giữ chưa có thêm chữ, nhưng sự trống ấy đã được gửi đi như một điều cần trả lời, thay vì nằm chờ người chủ căn phòng chịu tự điền ngày ra khỏi nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu đẩy tờ hướng dẫn về phía Miên và chỉ ô ngày bàn giao đang để trắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

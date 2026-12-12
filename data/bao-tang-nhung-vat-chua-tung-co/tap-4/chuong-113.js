@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư không hỏi đó là lời hứa giữ tới bao giờ. Việc trước mắt đã rõ: chỗ chỉ khách tới lô bán ở điểm xem được báo là đã đổi, còn đồ kê ở lại theo trách nhiệm giữ riêng. Họ không có thêm vật mang về, cũng không sinh thêm một chuyến hàng bằng lời nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư chỉ vào phần tin nhắn để Kính dừng trước khi báo đã tháo xong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

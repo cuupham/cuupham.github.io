@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha mang bản về bảng, thông báo khoản đã trả và việc chưa được cấp. Người từng phản đối tới xem dòng không hoàn; anh mở ngay trang có giá, để người ấy đọc hết trước khi cất bìa. Có một bàn còn nhận câu hỏi sau ca cuối của bàn cũ. Để biến nó thành cuộc hẹn thật, lượt kế họ phải tìm đủ thứ đang có, thay vì viết thêm điều chưa ai kiểm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt hai tờ hồi đáp cạnh nhau dưới đèn bàn điều hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

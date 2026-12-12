@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kết thúc cuộc gọi, Hà Lâm không mở lại lời hỏi mua. Ông lấy chiếc rổ đầu cho buổi ngắn đặt sẵn. Trong sân không có một chỗ trống nào bỗng thành tiền, nhưng cuối buổi mai đã bớt một người chờ ông giao thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm dừng ngón tay trước giờ hẹn trên điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

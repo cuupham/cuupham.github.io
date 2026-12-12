@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông đưa tờ ghi cho cô nhìn ngay tại bàn, rồi tự cất. Cô không mang nó về; chiều ấy không sinh thêm bản sao cần ai trả giấy. Khi cô đi, nắng đã rút khỏi cửa, và nét dẫn chưa đọc vẫn chưa biến thành lối đi chỉ nhờ họ đã dành một buổi cho nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản xoay nhẹ cuốn sách trên mặt đỡ để xem vệt nắng có làm rõ nét mòn không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
