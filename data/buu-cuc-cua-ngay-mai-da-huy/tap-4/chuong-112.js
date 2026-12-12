@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị vợ nhìn khoảng da vừa lộ thêm dưới gấu. Chị kéo vạt xuống theo thói quen, rồi bỏ tay vì nó không dài lại được. Dải vải nằm trong tay Tần, còn hai cửa vẫn cần người; cái giá đã có trước khi họ biết phép thử có thành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà thợ may nâng đoạn chỉ sờn trên gấu áo người vợ đang mặc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

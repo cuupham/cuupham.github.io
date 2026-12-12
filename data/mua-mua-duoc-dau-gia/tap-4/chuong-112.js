@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ông đặt giấy cạnh chỗ ghi công, nơi sáng mai sẽ phải nhìn thấy. Buổi ngắn đã được hai người đồng ý. Cách sống vừa với buổi ấy thì ông còn phải tự làm ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm ghi lại phần việc và giờ dừng của buổi chọn quả ngắn hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

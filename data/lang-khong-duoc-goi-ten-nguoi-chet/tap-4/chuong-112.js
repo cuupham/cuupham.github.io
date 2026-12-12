@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chỗ trên bàn đủ cho hai người ngồi. Mẹ đưa bát sang, chị nhận bằng cả hai tay. Cha vẫn chưa được tìm thấy trong hai chỗ dẫn, còn buổi chiều này chị đã giữ được quyền nói mình chưa nhận mà không đẩy mẹ ra làm chứng cho sự chờ đợi ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành nhấc chồng giấy khỏi chỗ đặt bát trước khi dọn bữa sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

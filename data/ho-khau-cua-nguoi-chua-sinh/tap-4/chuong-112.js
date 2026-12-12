@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô để cậu đi qua. Trong ngăn, tờ giấy chưa tìm ra một năm tháng chính xác, nhưng cũng không mượn sự im lặng của người khác làm lời xác nhận. Miên đóng ngăn trước lúc đèn bàn hắt sang chỗ Túc đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dùng cây bút có đệm để đối từng số trên biên nhận với bản gốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
