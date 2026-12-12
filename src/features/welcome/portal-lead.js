@@ -1,4 +1,4 @@
-import {paintTriangle} from './portal-pivot.js?v=96f81dfa1f88';
+import {paintTriangle} from './portal-pivot.js?v=3d1a1491cb2c';
 
 const clamp = value => Math.max(0,Math.min(1,value));
 const ease = value => { const t=clamp(value); return t*t*(3-2*t); };
@@ -7,9 +7,9 @@ const at = (a,b,t) => [mix(a[0],b[0],t),mix(a[1],b[1],t)];
 
 export const leadStart = 1.12;
 export const leadSteps = [
-  {foot:1,start:0,end:.64,point:[916,780]},
-  {foot:0,start:.64,end:1.30,point:[978,746]},
-  {foot:1,start:1.30,end:1.99,point:[1034,715]},
+  {foot:1,start:0,end:.64,point:[906,786]},
+  {foot:0,start:.64,end:1.30,point:[965,753]},
+  {foot:1,start:1.30,end:1.99,point:[1026,721]},
   {foot:0,start:1.99,end:2.62,point:[1067,697]},
 ];
 export const leadEnd = leadStart + leadSteps.at(-1).end;
@@ -22,7 +22,11 @@ const hips = [[448,787],[523,795]];
 const knees = [[440,1009],[515,1024]];
 const ankles = [[390,1306],[526,1343]];
 const soles = [[440,1425],[579,1489]];
-const heels = [[363,1437],[498,1504]];
+const farLegJoints = [[408,791],[390,1002],[332,1311],[409,1447]];
+const footArt = [
+  {cuff:farLegJoints[2],sole:farLegJoints[3],heel:[302,1461]},
+  {cuff:ankles[1],sole:soles[1],heel:[498,1504]},
+];
 const guideShoulder = [522,310];
 const guideElbow = [499,419];
 const guideWrist = [444,510];
@@ -52,13 +56,12 @@ core.addPath(heldArm);
 const shortHem = [[380,744],[410,769],[449,780],[451,786],[480,793],[540,792],[585,788],[615,782],[640,776]];
 const shorts = polygon([[387,520],[661,520],...shortHem.slice().reverse()]);
 const legTop = polygon([...shortHem.map(([x,y])=>[x,y-5]),[695,770],[695,1536],[311,1536],[311,764]]);
-const legMask = [
-  polygon([[397,751],[449,777],[452,855],[459,903],[472,949],[477,991],[474,1015],[458,1042],[445,1127],
-    [427,1215],[419,1295],[455,1364],[472,1394],[471,1418],[473,1435],[433,1462],[328,1462],[321,1287],[328,1065],[372,957]]),
-  polygon([[449,777],[638,761],[638,960],[594,1063],[559,1168],[568,1295],[579,1373],[664,1448],
+const farLeg = polygon([[382,766],[413,774],[448,781],[452,804],[453,856],[465,908],[454,950],[446,980],
+  [421,1025],[398,1110],[361,1225],[381,1320],[448,1415],[447,1476],[255,1476],[254,1305],
+  [267,1020],[347,963],[355,820],[369,790]]);
+const nearLeg = polygon([[449,777],[638,761],[638,960],[594,1063],[559,1168],[568,1295],[579,1373],[664,1448],
     [672,1529],[474,1529],[473,1435],[471,1418],[472,1394],[474,1365],[468,1286],[451,1210],[434,1129],[445,1060],
-    [458,1042],[474,1015],[477,991],[472,949],[459,903],[452,855]]),
-];
+    [458,1042],[474,1015],[477,991],[472,949],[459,903],[452,855]]);
 
 function limbPoint([x,y], [cx,cy], [ax,ay], angle) {
   return [ax+(x-cx)*Math.cos(angle)-(y-cy)*Math.sin(angle), ay+(x-cx)*Math.sin(angle)+(y-cy)*Math.cos(angle)];
@@ -116,16 +119,22 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
   let legs;
 
   function legTextures() {
-    return [[312,750,177,726],[430,750,253,786]].map(([x,y,width,height],index)=>{
+    const rear = art.leadFarLeg;
+    return [
+      {x:250,y:747,width:rear.width,height:rear.height,mask:farLeg,sheet:rear,
+        joints:farLegJoints,offset:[250,747]},
+      {x:430,y:750,width:253,height:786,mask:nearLeg,sheet:art.leadLisa,
+        joints:[hips[1],knees[1],ankles[1],soles[1]],offset:[0,0]},
+    ].map(({x,y,width,height,mask,sheet,joints,offset},index)=>{
       const image = document.createElement('canvas');
       image.width = width;
       image.height = height;
       const layer = image.getContext('2d');
       layer.translate(-x,-y);
-      layer.clip(legMask[index]);
-      layer.clip(legTop);
-      layer.drawImage(art.leadLisa,0,0);
-      return {image,x,y};
+      layer.clip(mask);
+      if (index === 1) layer.clip(legTop);
+      layer.drawImage(sheet,...offset);
+      return {image,x,y,joints};
     });
   }
 
@@ -154,8 +163,7 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
 
   function paintLeg(index, hip, knee, ankle, sole, hipRoll, pitch) {
     legs ??= legTextures();
-    const {image,x,y}=legs[index];
-    const root=hips[index], joint=knees[index], cuff=ankles[index], rest=soles[index];
+    const {image,x,y,joints:[root,joint,cuff,rest]}=legs[index];
     const cap=[root[0],root[1]-34];
     const shoeTop=[cuff[0],cuff[1]+34];
     const shoeBottom=[rest[0],rest[1]+62];
@@ -174,11 +182,13 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
       const dx=span*Math.cos(angles[i]),dy=span*Math.sin(angles[i]);
       return [[tx-dx,ty-dy],[tx+dx,ty+dy]];
     });
+    const transform=ctx.getTransform();
+    const overlap=1.4/Math.hypot(transform.a,transform.b);
     for (let i=1;i<input.length;i++) {
       const [a,b]=input[i-1], [c,d]=input[i];
       const [u,v]=output[i-1], [w,z]=output[i];
-      paintTriangle(ctx,image,[a,b,c],[u,v,w]);
-      paintTriangle(ctx,image,[b,d,c],[v,z,w]);
+      paintTriangle(ctx,image,[a,b,c],[u,v,w],overlap);
+      paintTriangle(ctx,image,[b,d,c],[v,z,w],overlap);
     }
   }
 
@@ -186,8 +196,7 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
     const {base,scale,feet,beat,gait,turn,hipAt,hipRoll,chestRoll,neckAt,headRoll,tail}=pose;
     shadow(base[0]-13,base[1]+11,90,19,.45,-.2);
     for (const [index,{contact:[x,y],lift}] of feet.entries()) {
-      const [hx,hy]=heels[index];
-      const [sx,sy]=soles[index];
+      const {heel:[hx,hy],sole:[sx,sy]}=footArt[index];
       shoeContact(x+(hx-sx)*scale,y+(hy-sy)*scale,scale,lift);
       shoeContact(x,y,scale,lift,true);
     }
@@ -206,7 +215,8 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
     for (const [i,{contact,lift,pitch}] of feet.entries()) {
       const sole=[floor[0]+(contact[0]-base[0])/scale,floor[1]+(contact[1]-base[1]-lift)/scale];
       const hip=limbPoint(hips[i],pelvis,hipAt,hipRoll);
-      const ankle=limbPoint(ankles[i],soles[i],sole,pitch);
+      const {cuff,sole:rest}=footArt[i];
+      const ankle=limbPoint(cuff,rest,sole,pitch);
       const knee=[knees[i][0]+.55*(hip[0]-hips[i][0])+.45*(ankle[0]-ankles[i][0])+(i===0?-1:1)*lift,
         knees[i][1]+.56*(hip[1]-hips[i][1])+.44*(ankle[1]-ankles[i][1])-.85*lift];
       paintLeg(i,hip,knee,ankle,sole,hipRoll,pitch);
