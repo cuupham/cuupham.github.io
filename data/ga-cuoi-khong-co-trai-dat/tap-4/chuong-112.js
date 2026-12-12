@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha đọc danh mục tuyến, An chép lại một bài cũ để mai mang đi. Khi anh đứng lên lấy nước, cô nhờ giữ ghế khỏi người đang tìm chỗ đặt thùng, chỉ tới lúc quay lại. Anh đặt bàn tay lên thành ghế, bỗng thấy việc nhỏ ấy rõ ràng hơn mọi lời hứa giữ con gần mình: một chỗ cô nhờ, một khoảng chờ có kết thúc, và cô sẽ tự trở lại khi xong việc của cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha và An dừng ở cửa tiếp nhận khi người phụ trách mời An vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
