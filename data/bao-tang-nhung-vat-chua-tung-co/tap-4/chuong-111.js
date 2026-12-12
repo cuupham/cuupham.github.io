@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cửa, người khách lúc nãy đã đi khỏi. Dư không biết người ấy có mang trang giới thiệu cũ hay không. Anh ghi phần còn phải hỏi cho nơi có quyền liên hệ, rồi khép bìa. Ở quầy này, hình cũ đã có một lời chặn đúng trước nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư bước ra quầy và thấy tờ giới thiệu bộ gốm vẫn mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

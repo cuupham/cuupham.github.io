@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô về ăn phần trưa đã tính rồi ngồi sửa đầu bút. Một ngày tìm việc chưa mang lại công, nhưng bữa tối và đêm hai mươi hai đã có giới hạn rõ. Sáng mai cô sẽ phải chọn lại bằng tiền còn trong tay, thay vì bằng hy vọng người khác ngại nói hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt nồi lên bếp rồi quay nghe dì hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

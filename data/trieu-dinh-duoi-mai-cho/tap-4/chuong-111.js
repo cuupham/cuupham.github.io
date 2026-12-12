@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cậu kéo hai chiếc rổ ra khỏi vách để kiểm quai. Tờ giấy dưới quai đã có buổi để báo cho hai đầu. Cậu ghi thêm giờ dọn miếng kê ở mặt sau, chỗ ngón tay sẽ chạm khi lật tờ giấy lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái và người trên bãi xoay ngang tấm phên cuối để đặt xuống sàn thuyền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
