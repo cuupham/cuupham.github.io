@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kính cất câu đề nghị, không chốt một giờ mới ép vào cuối buổi. Dư ngồi lại với bìa giấy mỏng hơn tối qua, biết mình đã mất một cơ hội nhận đơn và giữ được một lời hẹn cũ khỏi bị hứa chồng. Buổi sáng không trở lại, nhưng cũng chưa bị đem bán thêm lần nữa bằng câu cứ làm rồi tính."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư và Tấn đứng dưới ánh sáng hành lang sau cuộc gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

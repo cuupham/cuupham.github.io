@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tín chờ hai bàn đọc cùng trạng thái bằng chuỗi đã thử, rồi mới nhận quyền tách nguồn theo trình tự. Kha đứng vào vị trí bảo dưỡng được giao. Lần đầu tiên sau nhiều ngày, chữ chuyển không chỉ nằm trong một bài giấy; phía sau nó có đường vừa được người kiểm nhìn thấy, có ca đã trả, và có những người vẫn có thể nói giữ nếu sự thật đổi đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự mang vở và áo khô lên khi được gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

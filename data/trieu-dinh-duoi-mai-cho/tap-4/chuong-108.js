@@ -23,3 +23,18 @@ export const CHUONG = {
     "Hạnh đi qua, đặt ngón tay lên nút túi thử độ chặt. Bà xin cậu đem ra khỏi chỗ nước rửa sẽ chảy tới. Khuê đặt túi lên một tấm kê khô. Chỗ ghế của cặp rổ bên kia vẫn có cửa để luồn tay vào từng quai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê ngồi ghế thấp khâu lại miệng túi tấm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

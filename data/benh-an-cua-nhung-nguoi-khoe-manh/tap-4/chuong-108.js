@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ở cửa hàng, người vừa gọi nhét mẩu lịch vào phía sau chiếc khăn. Họ gọi người chung việc sang nhận một lượt giao đồ như hai bên đã hẹn. Chùm chìa chuyền qua tay rồi trở lại; ngày đến An Bờ sẽ được đọc cùng khi cả hai thấy lịch xe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu nhìn ngăn bàn nơi người trực đã tìm thấy tờ giao từ tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

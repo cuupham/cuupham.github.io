@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cánh cổng chưa có thêm một ngày được cấp. Nhưng lần này, trong bì trình không có chữ phối hợp đứng thay một người phải đến, và ở nhà Liễu không ai bị gọi đi ký để lấp chỗ trống của cơ quan."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch108.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt bản mới vào tập hồ sơ để người tiếp ca tìm lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch108-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
