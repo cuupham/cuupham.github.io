@@ -442,6 +442,7 @@ function changeText(el, text) {
 
 function renderPanel(view) {
   panel.hidden = !view;
+  panel.toggleAttribute('data-paused', Boolean(view && !menu && state.phase === 'paused'));
   // These panels don't lock the page. Give them a name and keep dismissal
   // available after a player tabs outside, without trapping other page tools.
   const namedDialog = Boolean(view && (menu || state.phase === 'paused'));
