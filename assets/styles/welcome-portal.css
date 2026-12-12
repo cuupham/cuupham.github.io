@@ -18,8 +18,8 @@
 .portal-landscape { object-fit: cover; object-position: center; }
 .portal-poster { inset: auto auto 14.5% 50%; width: auto; height: 55.5%; translate: -50% 0; object-fit: contain; }
 .portal-scene canvas { display: block; opacity: 0; }
-.has-art :is(.portal-landscape, .portal-poster) { visibility: hidden; }
-.has-art .portal-scene canvas { opacity: 1; }
+.portal-scene.has-art :is(.portal-landscape, .portal-poster) { visibility: hidden; }
+.portal-scene.has-art canvas { opacity: 1; }
 .portal-scene::after {
   position: absolute;
   inset: 0;
