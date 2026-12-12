@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ra khỏi sân, Hà Nghi quay lại nhìn một lần. Cha đang mang hai chiếc ghế vào gần cửa, không đứng cạnh khay để chờ cô nhìn thêm. Trong túi cô là phần thức ăn còn ấm; bữa đã kết thúc bằng thứ họ thực chia được hôm ấy, trước bất kỳ kết quả nào của hạt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi vào sân đúng lúc Hà Lâm đặt hai chiếc bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

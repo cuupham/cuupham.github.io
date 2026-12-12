@@ -26,3 +26,18 @@ export const CHUONG = {
     "Từ chỗ mới, cha không nhìn rõ vệt nước ngoài bàn nữa. Ông hỏi cô còn thấy không, cô nói thấy mép gần, xa hơn có bàn khuất. Họ đã đổi góc nhìn cùng với chỗ ngồi; cô không đem phần mắt vừa mất bù bằng khẳng định nước đã ngừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha chạm cẳng tay Vân, hai người đi chậm tới chỗ ngồi mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
