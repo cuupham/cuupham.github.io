@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tại cửa, tiếng gọi các mục khác vọng tới. Câu hỏi về ba món đã được trả về đúng người trả lời, với phạm vi không tách lô. Dư rời bàn mà không cầm thêm dữ liệu của ai; phần anh giữ lần này nhỏ hơn, nhưng không làm sai việc vừa được ngăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mở tập hồ sơ ở phần phạm vi đã đối, chỉ cho người hỏi chỗ liên quan.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

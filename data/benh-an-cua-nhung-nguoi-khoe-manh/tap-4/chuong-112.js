@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ trở vào chỉ đúng tên bàn, chưa gọi đó là một buổi trực. Người giữ lịch gấp tờ những ngày có thể hỏi. Mặt giấy có thêm khoảng phải chừa, còn chỗ dành cho câu trả lời của người giữ cửa vẫn đủ rộng để viết từ chối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch112.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cùng ca lấy hai đồng tiền xe chặn hai đầu tờ giao Thu mang tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch112-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
