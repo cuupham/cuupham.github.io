@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên bàn, tờ ghi nằm ở nơi một người còn có thể đọc và trả lời. Đường từ đó tới những ghế trong gian vẫn qua được bằng mắt và chân thật. Vân ở đầu đường ấy, với cha, trong một buổi chiều chưa mở hết lối mà cũng chưa lấy mất phần họ vừa giữ được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mở sổ ở ghế mình, ghi thêm chỗ bàn lùi và cửa đã khép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

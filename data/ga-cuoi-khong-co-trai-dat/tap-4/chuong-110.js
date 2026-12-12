@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thông báo không có dòng gia hạn, cũng chưa nói mọi cổng phía trước còn chờ đoàn. Kha nghe hết, nhận lịch bàn tiếp cho sáng hôm sau mà không gọi An trở lại khi cô đã đứng lên trả bát. Một chặng đã có người tiếp quản, một đêm đã có nguồn thật để ngủ trên tàu. Anh mở sổ ở phần hạn ngày bốn mươi chín, để câu hỏi kế tiếp mang tên và ngày phải trả lời, rồi ăn nốt phần bữa còn ấm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc thìa của An chạm thành bát trong lúc Kha ngồi chờ bên cửa toa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
