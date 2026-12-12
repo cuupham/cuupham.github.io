@@ -37,15 +37,8 @@ export function writeGameRecord(key, record, validateScore = Number.isSafeIntege
   }
 }
 
-export function recordGamePlay(game) {
-  try {
-    localStorage.setItem(lastPlayedKey(game.dataset.gameId), String(Date.now()));
-  } catch {
-    return;
-  }
-  const played = game.querySelector('[data-game-played]');
-  if (played) played.hidden = false;
-}
+// Some game controllers still import this legacy hook. Do not record visits.
+export function recordGamePlay() {}
 
 function linkCategory(game, meta, id) {
   const category = gameCategoryLabel(id);
@@ -138,21 +131,6 @@ function initGamePage(game) {
   function updateRecord() {
     metaRecord.textContent = summarize(best);
     if (!endRecord.hidden) endRecord.textContent = summarize([...best, ...progress]);
-  }
-
-  const played = game.querySelector('[data-game-played]');
-  const playedKey = lastPlayedKey(gameId);
-  try {
-    if (localStorage.getItem(playedKey)) played.hidden = false;
-  } catch {
-    // Game records and controls still work when storage is unavailable.
-  }
-
-  // These games record play on the first game action instead of a start control.
-  if (!['co-caro', 'keo-co', 'memory', 'sudoku'].includes(gameId)) {
-    const recordPlay = () => recordGamePlay(game);
-    start.addEventListener('click', recordPlay);
-    if (replay !== start) replay.addEventListener('click', recordPlay);
   }
 
   // Game-specific scripts own the overlay and can use it for pauses, countdowns,

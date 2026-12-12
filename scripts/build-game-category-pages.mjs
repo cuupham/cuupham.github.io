@@ -34,7 +34,7 @@ export function syncGameCategoryPages(root, { check = false } = {}) {
   pin('src/features/shared/game-common.js', ['data/games.js', 'data/game-categories.js']);
   pin('src/features/catalog/game-card.js', ['data/game-categories.js']);
   pin('src/features/catalog/games-collection.js', ['data/games.js', 'data/game-categories.js', 'src/features/catalog/game-card.js']);
-  pin('src/pages/home.js', ['data/games.js', 'data/story-overview.js', 'src/features/catalog/game-card.js', 'src/features/welcome/portal-scene.js']);
+  pin('src/pages/home.js', ['data/games.js', 'data/story-overview.js', 'src/features/welcome/portal-scene.js']);
   pin('src/pages/games.js', ['src/features/catalog/games-collection.js', 'src/features/catalog/game-card.js', 'src/features/catalog/library-controls.js']);
   pin('index.html', ['src/pages/home.js', 'assets/styles/welcome-portal.css']);
   pin('games/index.html', ['src/pages/games.js']);

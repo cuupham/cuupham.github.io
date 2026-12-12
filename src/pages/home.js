@@ -1,7 +1,6 @@
 import { STORY_OVERVIEW } from '../../data/story-overview.js?v=a7dbb5d89e17';
 import { ARTICLE_META } from '../../data/article-meta.js';
 import { LISTED_GAMES } from '../../data/games.js?v=c5c887fc3ae1';
-import { gameRecord } from '../features/catalog/game-card.js?v=c81695067b26';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js';
@@ -59,11 +58,7 @@ window.addEventListener('pageshow', event => {
   if (event.persisted && !showLibraryDeepLink()) gate.show();
 });
 
-// Resume (L1-P2-15, R1): link the most recent valid destination — the last
-// chapter with saved progress, or the last-played game. A saved chapter
-// counts only if it still exists in the story (same check as the story
-// detail resume banner); an invalid save falls through to the next most
-// recent candidate instead of linking nowhere.
+// Resume only the most recent valid chapter, leaving game visits untracked.
 const resumeSection = document.querySelector('#resume-banner');
 const resumeText = document.querySelector('#resume-text');
 const resumeLink = document.querySelector('#resume-tiep');
@@ -78,21 +73,10 @@ async function showResume() {
       if (!saved) continue;
       const time = Date.parse(saved.updatedAt);
       if (!Number.isFinite(time)) continue;
-      candidates.push({ time, kind: 'story', story, tap: saved.tap, chuong: saved.chuong });
-    }
-    for (const game of LISTED_GAMES) {
-      const lastPlayed = gameRecord(game.id).lastPlayed;
-      if (lastPlayed > 0) candidates.push({ time: lastPlayed, kind: 'game', game });
+      candidates.push({ time, story, tap: saved.tap, chuong: saved.chuong });
     }
     candidates.sort((a, b) => b.time - a.time);
     for (const candidate of candidates) {
-      if (candidate.kind === 'game') {
-        resumeText.textContent = `Bạn vừa chơi “${candidate.game.title}”.`;
-        resumeLink.href = candidate.game.href;
-        resumeLink.textContent = 'Chơi tiếp';
-        resumeSection.hidden = false;
-        return;
-      }
       const info = await loadStoryInfo(candidate.story.id);
       if (refresh !== resumeRefresh) return;
       if (!info || !timTap(info, candidate.tap)?.cacChuong.some(chuong => chuong.id === candidate.chuong)) continue;
