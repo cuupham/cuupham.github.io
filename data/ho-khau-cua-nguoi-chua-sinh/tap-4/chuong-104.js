@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ăn tối, cô cất tờ mẫu trắng vào ngăn riêng, ghi câu cần hỏi trên giấy nháp của mình. Túc đem hộp có nắp sang quán rồi về đúng lúc cơm chín. Kệ sách đứng dưới cửa sổ, không tên ai được thêm vào hồ sơ, và hai người vẫn có một việc nhỏ đã cùng làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc xếp sách lên kệ mới, chừa một ngăn cho hộp cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
