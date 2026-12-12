@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ông cất máy, khép phần đã chọn riêng. Việc còn lại đã có chỗ, có tên và có buổi sáng phải dành cho nó. Hà Lâm tắt đèn sân mà không quay lại lấy thêm một quả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm kéo rổ quả sát hơn dù đã tới giờ dừng ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

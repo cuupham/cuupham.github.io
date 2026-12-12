@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên để chiếc hộp cơm khô trên kệ thấp, Túc lấy được mà không phải chờ. Cậu nhìn chỗ ngồi cạnh cửa sổ trong trí nhớ, nghĩ tới dòng giờ còn thiếu trên nắp hộp; việc cần làm lần sau đã nhỏ hơn một lời hứa tìm lại mọi tờ giấy trong thành phố."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc lau vệt nước trên bàn dì Sương, cạnh cuốn sách cậu mang đến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cốc đã về bàn, người mẹ đã về ghế, một cửa vẫn do nút giữ và một cửa còn cần người. Gian có được vài kết thúc nhỏ mà không bắt bàn tay vừa rời nan phải thanh toán ngay tất cả những gì đã giúp nó nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ vẫn giữ mép cửa lồng; chiếc cốc còn ở bàn giữa hai người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

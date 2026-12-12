@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người lái đẩy sào, thân thuyền lùi ra một chút rồi chịu dòng. Khuê đặt hai bàn tay lên đầu gối. Từng lượt chân vừa dùng đã ở lại bờ, còn chỗ cậu được ngồi vừa đủ để đầu gối không đụng rổ khi thuyền xoay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê nhận chiếc rổ ngoài từ người gánh nước ở nét vạch trên bờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người phụ đem bát tới, hỏi có được ngồi cùng không. Bà nhích ghế, để cậu tự kể chỗ đã cất nhầm thay vì bắt cả bàn nghe một lời thú tội. Sau bữa họ làm lại cách ghi số trang lên bìa. Bàn tay bà không cần siết kiện cho người khác tin; tờ giấy đã có nguồn, và người làm sai vẫn còn một phần việc đủ rõ để ngày mai làm đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đưa tay chặn người phụ trước khi kiện hàng bị nhấc để nhìn nhãn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
