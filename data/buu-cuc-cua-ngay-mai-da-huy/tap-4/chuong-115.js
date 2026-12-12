@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cha hỏi chỗ mới được chưa. Cô đáp được lúc này, rồi chỉ hộp thật khi ông nhìn xuống tìm. Giọt chạm đất bên cạnh; họ nghe nó từ hai chiếc ghế đã xoay, với một nét chữ không còn nguyên và một chỗ ngồi còn dùng được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân che mép sổ vừa dính giọt nước rồi ngẩng nhìn mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -23,3 +23,18 @@ export const CHUONG = {
     "Người lái thấy cậu thả được vai, đưa bình nước sang. Cậu uống hai ngụm rồi trả bình, đặt nó vào đúng hõm ván ông vừa lấy ra. Phần đường còn lại, mùi tre ướt nhẹ đi, để lộ cả mùi đất từ phía các bãi thấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đặt bình nước trở lại hõm ván sau khi uống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
