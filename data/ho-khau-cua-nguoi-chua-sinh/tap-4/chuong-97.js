@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, cô nói với Túc đã có đường hỏi lịch sử phần bản đồ theo việc công; chuyện địa chỉ hai người, cô chưa nộp yêu cầu và sẽ tự tìm thủ tục đúng trước. Cậu chỉ gật, tiếp tục đọc sách. Miên để cái gật ở đúng chỗ của nó, không coi là lời cho phép đi tìm thay em."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định khép bút và nhường ghế khi tới giờ bàn giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
