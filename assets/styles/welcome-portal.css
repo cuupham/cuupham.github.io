@@ -175,10 +175,10 @@ body:has(.portal.crossing) { overflow: hidden; }
   }
 }
 @media (max-width: 365px) and (orientation: portrait) {
-  .portal-actions { column-gap: .35rem; }
-  .portal-enter { padding-inline: .55rem; font-size: .82rem; }
+  .portal-actions { flex-wrap: nowrap; column-gap: .35rem; }
+  .portal-enter { flex: none; padding-inline: .55rem; font-size: .82rem; }
   .portal-enter span { margin-inline-start: .3rem; }
-  .portal-skip { padding-inline: .3rem; }
+  .portal-skip { min-width: 0; padding-inline: .3rem; }
 }
 @media (max-width: 1150px) and (orientation: landscape) {
   .portal-copy { width: 31vw; margin-inline-start: 6vw; }
