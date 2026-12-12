@@ -1,5 +1,5 @@
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
-import * as ArticleCatalog from '../../data/article-meta.js';
+import * as ArticleCatalog from '../../data/article-meta.js?v=20261212-tin-tuc';
 import { articleCard } from '../features/catalog/article-card.js';
 import { articleCategoryTone, normalizeArticleCategory } from '../features/catalog/article-category.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
@@ -7,17 +7,6 @@ import { initReveal } from '../features/reveal/reveal.js';
 
 // A cached older metadata module has no override map; retain the batch path.
 const { ARTICLE_META, ARTICLE_BODY_MODULES = {} } = ArticleCatalog;
-
-// Article bodies live in per-date batch modules; the detail page loads only
-// the batch its article belongs to (L1-P2-16) instead of all three batches
-// (492 KB of static JS). The date in the lightweight metadata names the
-// batch; if the date ever points nowhere, the other batches are tried in
-// order before giving up, so a new batch cannot silently 404 an old article.
-const BATCHES = [
-  { dates: new Set(['2026-12-03']), load: () => import('../../data/articles/articles-dec-03.js').then(module => module.ARTICLES_DEC_03) },
-  { dates: new Set(['2026-12-02']), load: () => import('../../data/articles/articles-dec-02.js').then(module => module.ARTICLES_DEC_02) },
-  { dates: new Set(['2026-12-01', '2026-11-30']), load: () => import('../../data/articles/articles-nov-30-dec-01.js').then(module => module.ARTICLES_NOV_30_DEC_01) },
-];
 
 async function loadArticleEntry(meta) {
   if (Object.hasOwn(ARTICLE_BODY_MODULES, meta.id)) {
@@ -28,13 +17,8 @@ async function loadArticleEntry(meta) {
       // A stale or failed pilot asset must not make an existing article unavailable.
     }
   }
-  const dated = BATCHES.find(batch => batch.dates.has(meta.date));
-  const ordered = dated ? [dated, ...BATCHES.filter(batch => batch !== dated)] : BATCHES;
-  for (const batch of ordered) {
-    const entry = (await batch.load()).find(({ id }) => id === meta.id);
-    if (entry) return entry;
-  }
-  return null;
+  const { ARTICLES } = await import('../../data/articles.js?v=20261212-tin-tuc');
+  return ARTICLES.find(({ id }) => id === meta.id) ?? null;
 }
 
 // Block HTML is authored in the article registry (ARTICLE-STANDARD.md:
