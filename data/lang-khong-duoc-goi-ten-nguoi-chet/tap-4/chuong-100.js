@@ -24,3 +24,18 @@ export const CHUONG = {
     "Lành về tới ngã rẽ, dừng kéo giấy khỏi chỗ áo vừa bị ẩm mồ hôi rồi chuyển vào phần khô. Chị chưa tìm được dòng cha trong cuốn phả. Nhưng trên tờ mang về, chữ ký của chị ở dưới đúng lời mình muốn nói, và bản ông giữ phải chịu cùng một giới hạn ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tới ngã rẽ, Lành chuyển tờ giấy sang phần áo còn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

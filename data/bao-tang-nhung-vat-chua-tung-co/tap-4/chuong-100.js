@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi kết thúc, Dư mới ngồi xuống giường hẳn. Một đề nghị do đúng người gửi đã tới đúng luồng, đủ khác với mọi câu hỏi họ từng gửi. Nó còn cần một buổi đối để thành quyết định thật, và lần đầu chủ không nhờ tên người khác đứng ở chỗ phải ký của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đọc lại rồi gửi bản đề nghị có chữ ký của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

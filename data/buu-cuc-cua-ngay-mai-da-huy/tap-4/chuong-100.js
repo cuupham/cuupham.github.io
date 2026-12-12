@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân đặt sổ trong túi, tách khỏi ngăn thư cuối. Trang giấy bây giờ nhiều chữ, nhưng cô không cố nhìn nó thêm để tìm một lối còn sót. Cha ngồi cạnh, hôm nay cô biết chỗ ấy bằng sự hiện diện của ông, không phải bằng dấu hình vuông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch100.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông xoay ghế để nhìn vào chỗ Vân đang ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch100-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
