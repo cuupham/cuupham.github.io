@@ -132,12 +132,11 @@ function updateShop() {
 }
 
 function keepMineInView() {
-  const hud = board.querySelector('.gold-mine-hud');
-  const bounds = hud.getBoundingClientRect();
+  const bounds = area.getBoundingClientRect();
   const header = document.fullscreenElement ? 0 : document.querySelector('.site-header').getBoundingClientRect().bottom;
   const lastControl = elements['game-actions'].getBoundingClientRect().bottom;
   if (bounds.top < header + 4 || (lastControl > innerHeight && lastControl - bounds.top + header <= innerHeight)) {
-    hud.scrollIntoView({ block: 'start', behavior: 'instant' });
+    area.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
 }
 
