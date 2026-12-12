@@ -264,6 +264,8 @@
 }
 .nc-tile[data-hint="true"] {
   border: 2px dashed #165145;
+}
+.nc-tile[data-hint="true"]:not([data-selected="true"]) {
   box-shadow: inset 0 0 0 2px #eafdf8;
 }
 .nc-tile[data-matched="true"] {

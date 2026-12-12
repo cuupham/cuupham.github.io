@@ -110,8 +110,10 @@ function matched(state, index, path, nowMs) {
 
 function select(state, index, nowMs) {
   if (!isBoardIndex(index, state.board) || state.board[index] === null) return state;
-  if (state.selected === index) return { ...state, selected: null, hint: null, notice: null };
-  if (state.selected === null) return { ...state, selected: index, hint: null, notice: null };
+  const hint = state.hint?.includes(index) ? state.hint : null;
+  const notice = hint ? 'hint' : null;
+  if (state.selected === index) return { ...state, selected: null, hint, notice };
+  if (state.selected === null) return { ...state, selected: index, hint, notice };
   const path = findLink(state.board, state.layoutId, state.selected, index);
   return path ? matched(state, index, path, nowMs) : { ...state, selected: index, hint: null, notice: 'invalid-pair' };
 }
@@ -191,7 +193,8 @@ export function reduceGame(state, action, nowMs) {
       if (!state.hintsLeft) return { ...state, notice: 'hints-empty' };
       const pair = state.witness[0] ?? findPair(state.board, state.layoutId);
       if (!pair) return state;
-      return { ...state, hintsLeft: state.hintsLeft - 1, hint: pair.slice(), notice: 'hint' };
+      return { ...state, hintsLeft: state.hintsLeft - 1, hint: pair.slice(),
+        selected: pair.includes(state.selected) ? state.selected : null, notice: 'hint' };
     }
     default: return state;
   }
