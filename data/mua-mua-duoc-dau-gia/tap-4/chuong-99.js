@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ông kể phần hạt chưa có kết quả rõ và một chỗ vừa xếp lại. Nghi không hỏi khi nào đem chúng sang nơi khác. Ngoài cửa, ông còn nghe tiếng người thu dọn sân nhà bên; vườn mình vẫn ở chỗ cũ, với hợp đồng đang có và phần ngày mai chưa chào. Ông khép sổ khi kể xong, giữ được một buổi đã dùng đúng việc mình chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhìn số rổ còn ở sân sau khi mở phần ghi việc đã hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

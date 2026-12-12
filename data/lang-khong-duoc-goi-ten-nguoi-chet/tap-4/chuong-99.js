@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cô nhìn chỗ hòm đã dời trống. Một việc chưa xong vẫn có thể tiếp tục khi người giúp không ở đó, nếu tờ giấy không giữ mất quyền đọc chậm của người tự tới. Mai Lành sẽ phải nói bằng tiếng của mình; không ai được mượn mẹ chị làm câu trả lời dễ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành dừng ngoài cổng nhà Đào xin gặp Thêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

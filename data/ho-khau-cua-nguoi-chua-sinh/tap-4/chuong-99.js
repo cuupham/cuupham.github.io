@@ -24,3 +24,18 @@ export const CHUONG = {
     "Miên kết thúc ca bằng tin ngắn cho Liễu: giấy đã giao, nơi trực đã nhận, tối đối lần về theo điều bà chấp thuận. Lần này cửa còn phải mở bằng người chịu trách nhiệm; cô đã biết phải hỏi đúng người ấy, thay vì bảo bà áp thẻ thêm lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên vào quầy, thấy bì trả nằm cạnh sổ giao ca.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
