@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên gật. Túc lấy hai chiếc thìa, đặt một chiếc cạnh bát chị. Ở bên kia khu phố, Liễu ăn cơm sau cánh cổng vừa nhận đúng thẻ; trong căn phòng này, bì giấy vẫn có chỗ riêng, còn chỗ ngồi của Túc tối nay không cần một lời hứa mới để được giữ bên bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu đưa thẻ lên đầu đọc, tay kia vẫn cầm chiếc ô vừa thay cán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

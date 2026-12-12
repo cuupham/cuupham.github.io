@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy Hà Lâm cất chiếc thìa về chỗ cũ rồi ăn. Nghi ở bên mình, để hồ sơ đóng trong giờ nghỉ. Vườn vẫn thuộc cuộc sống cha đang chọn, phần trách nhiệm ở trạm vẫn theo cô; giữa hai nơi đã có một bữa họ đến được với nhau mà không ai phải giao quyền quyết định đời mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi mở hồ sơ rà soát ở trạm trước khi xem ảnh trên máy riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

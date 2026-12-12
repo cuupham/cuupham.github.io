@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngày mai, gốm vẫn cần một chỗ ở tạm có người chịu. Tối nay, anh có thể nghỉ mà không gọi sự nghỉ ấy là bỏ cuộc. Sau cánh cửa đã khóa là công việc còn tiếp, còn phiên bán vừa qua không cần anh thức để rút lại lần thứ hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đọc tin chốt lô đã rút tại bàn ngoài xưởng sau khi bữa cơm được dọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

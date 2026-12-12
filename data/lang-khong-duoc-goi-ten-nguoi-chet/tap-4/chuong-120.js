@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô lấy phần cơm mình đã góp, chừa lối bên ghế. Bến ăn trước khi canh nguội. Những tờ chưa buộc chung ở lại đúng chỗ của chúng, còn hai người trong bếp không phải đợi một dòng cha con chưa rõ mới được bắt đầu bữa trưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản đặt sợi dây trở lại hộp, giữ các tờ giấy của từng nhà riêng nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
