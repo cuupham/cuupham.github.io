@@ -5,8 +5,7 @@ import { gameRecord } from '../features/catalog/game-card.js?v=c81695067b26';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js';
-import { WelcomeScene } from '../features/welcome/welcome-scene.js';
-import { watchLocalLisa } from '../features/welcome/gift/lisa-player.js';
+import { createPortalScene } from '../features/welcome/portal-scene.js';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -37,7 +36,7 @@ if (aboutParagraph) {
 
 const welcome = document.querySelector('#welcome');
 const library = document.querySelector('#library');
-const scene = new WelcomeScene(welcome.querySelector('.welcome-scene'));
+const scene = createPortalScene(welcome);
 const gate = new WelcomeGate(welcome, library, scene);
 const about = document.querySelector('#ve');
 
@@ -56,7 +55,6 @@ window.addEventListener('hashchange', showLibraryDeepLink);
 
 initThemeToggle();
 initReveal();
-watchLocalLisa();
 window.addEventListener('pageshow', event => {
   if (event.persisted && !showLibraryDeepLink()) gate.show();
 });
