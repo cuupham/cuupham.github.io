@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cậu nghe người lái gọi đợi ông xem vũng. Cậu lên nói lại với anh gánh nước, rồi tự trở xuống tay không. Trên miếng kê, phần tiền chờ đã trả nằm trong áo người nhận, còn ba món chờ một tiếng gọi riêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê giữ mép vách trong khi hai người nâng phên vào chỗ khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

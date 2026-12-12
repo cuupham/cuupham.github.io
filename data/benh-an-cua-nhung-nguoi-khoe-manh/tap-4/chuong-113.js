@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi đã được xác nhận. Ông đi ra hiên, gọi sang cho người thay biết sẽ có mặt ở chỗ giao sớm. Người kia đáp lại giờ đã nói. Ông đứng nghe đến hết câu rồi mới đem bìa vào cất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đứng sát tường trường chờ cháu quay lại lấy vở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
