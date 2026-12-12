@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ở trang cuối, đường cong đã mất. Những cụm điểm còn lại ít đẹp hơn, nhưng lần đầu trong buổi ấy, cô thấy có thể đưa chúng cho một người đang bận mà không bắt người ấy tin vào tay vẽ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên xoay màn hình về phía Hà Nghi và chỉ đoạn cong vừa nối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Việc tiếp theo phải trả là chỗ ở, không phải một lần nhìn vội hơn. Trên ảnh, vạch trắng còn khuất, nhưng điểm máy đã dừng thì có thật và có người nhận ghi. Kha ghim cả ảnh thiếu bên cạnh sơ đồ nét ngắt; lần này anh để điều chưa thấy chiếm đúng phần của nó, rồi đi lấy bữa khi người trong toa vẫn còn ngồi cùng nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ghim ảnh quan sát chưa thấy đủ vạch trắng bên cạnh sơ đồ nét ngắt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

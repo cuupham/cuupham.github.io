@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về tới cửa nhà dì, Thêu chưa mở bản ghi nữa. Cô nhóm bếp cho phần cơm mình đã góp, để Bến tự chọn chỗ ngồi. Chuyện mẹ còn chưa rõ; bữa tối này cô biết mình đang nấu cho ai, và ai có thể đáp khi cô gọi gần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ra hiệu Thêu chờ ngoài hiên trong lúc giúp Tín gỡ mũi chỉ mắc trong áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
