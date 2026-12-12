@@ -24,3 +24,18 @@ export const CHUONG = {
     "Lúc về nhà, cậu lật hai chiếc xem miệng có xô khi cất tựa vách. Cậu đặt chiếc bà đã thử lên trên để đưa ra trước. Cái kia vừa khít ở dưới, chờ người mua tự đặt nó xuống nửa bàn còn trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê xem miệng hai rổ rồi đặt chiếc đã thử lên trên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

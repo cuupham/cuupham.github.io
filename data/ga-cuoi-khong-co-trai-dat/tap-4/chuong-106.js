@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha giữ bản hủy trong bìa có kết quả kiểm, để ngày mai người xét biết giới hạn nào vẫn còn và điều gì cần xác nhận lại. Nhánh cũ còn một ngày theo lịch đóng. Lần này anh không nhìn khoảng trống trên lịch như một thứ có thể lấp bằng quyết tâm; trước hết phải có người đứng được ở lối nhận và nói điều họ thật sự thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai mẹ con nghỉ lại trên ghế chờ thêm một lát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};
