@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khuê xin anh chỉ chỗ có thể đặt rổ khi chưa được gọi xuống. Anh nghiêng đầu về phiến đất ngay chỗ rẽ. Khuê đặt rổ ở đó để xem người gánh đi qua có vướng. Hai gàu đi lọt, còn cậu đứng được bên kia vai đòn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê giũ sợi dây ướt ở bậc đất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

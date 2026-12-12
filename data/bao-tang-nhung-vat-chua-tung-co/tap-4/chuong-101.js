@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai thầy trò ngồi xuống hết vào ghế. Buổi sáng bắt đầu bằng người có mặt và bản đang dùng đã được đối, ít hào hứng hơn một chuyến xe nhưng không còn khoảng trống để họ điền chữ “chắc vậy”."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ra ngõ cầm bìa giấy, Tấn đứng đợi bên xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

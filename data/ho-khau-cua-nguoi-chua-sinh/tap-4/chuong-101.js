@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bên kia điện thoại, Liễu đang tìm cuộn chỉ còn dùng được. Bà bảo mai tự về như thường, chỉ nhờ quầy giữ đúng giờ gọi đã hẹn. Miên đánh dấu giờ ấy, để lời bà cần nằm trên lịch công việc, không nằm trong trí nhớ riêng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu tìm cuộn chỉ còn dùng được trong lúc nghe điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
