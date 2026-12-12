@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài kia mưa chưa cho một thứ tự công bằng. Vân không biết ngăn gỗ kia có giữ nổi giấy, như không biết bên trong thùng Tần. Cô biết một người vừa chịu ngồi lại mà không từ bỏ quyền cần những gì còn ở nhà; tờ giấy trong tay cô phải giữ được khác biệt ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông xỏ lại dép cạnh ghế đã xoay; Vân ngước nhìn từ sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

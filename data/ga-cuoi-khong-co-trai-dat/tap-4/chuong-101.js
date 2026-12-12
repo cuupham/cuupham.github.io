@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha đem kết quả ra bảng, viết phần tĩnh đã khép cùng phần chạy còn thiếu, để nguyên hạn trả ngày mai. Một người hỏi có nên đóng túi; anh bảo chưa có thông báo chuẩn bị chuyển. Sau bữa, anh quay lại nhận bản cuối, thấy vệt chì đã lộ trọn dưới ánh đèn. Dấu nhỏ ấy không hứa đoàn sẽ qua cổng, chỉ khiến một người tới sau có thể nhìn và hỏi trước khi cho bánh lăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đem tờ kết quả ra bảng, người bên cạnh dừng lại hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
