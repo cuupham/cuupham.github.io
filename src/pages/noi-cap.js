@@ -5,6 +5,7 @@ import {
   buildShuffle, readCampaignRecords, writeCampaignResult,
 } from '../features/noi-cap/index.js';
 import { getTileArt, NOI_CAP_SOUNDS } from '../features/noi-cap/art.js';
+import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
 const byId = (id) => document.getElementById(id);
 const game = document.querySelector('.nc-game');
@@ -353,7 +354,7 @@ function viewFor() {
   }
   if (menu === 'help') return {
     title: 'Cách chơi',
-    detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, có thể đi vòng ngoài mép. Dùng phím mũi tên và Enter để chơi bằng bàn phím.',
+    detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, có thể đi vòng ngoài mép. Dùng phím mũi tên và Enter. Mũi tên trái/phải đi qua các ô còn lại theo thứ tự, kể cả sang hàng kế.',
     first: 'Đóng',
     onFirst: closeMenu,
   };
@@ -606,6 +607,11 @@ function cancelShuffle() {
   if (token != null) command({ type: 'SHUFFLE_CANCEL', token }, 'panel');
 }
 
+// The focused button may change from a tile to Next during one held key.
+frame.addEventListener('keydown', (event) => {
+  if (event.target.closest('button') && isRepeatedGameActivation(event)) event.preventDefault();
+}, { capture: true });
+
 board.addEventListener('click', (event) => {
   const button = event.target.closest('.nc-tile');
   if (!button || !board.contains(button) || state.phase !== 'playing' || state.transition || state.shuffleRequest) return;
@@ -623,18 +629,12 @@ board.addEventListener('keydown', (event) => {
     command({ type: 'CLEAR_SELECTION' });
     return;
   }
-  const delta = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] }[event.key];
-  if (!delta || state.transition || state.shuffleRequest) return;
+  if (!['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(event.key) ||
+      state.transition || state.shuffleRequest) return;
   event.preventDefault();
-  const { cols, rows } = LAYOUTS[state.layoutId];
-  let x = focusIndex % cols + delta[0];
-  let y = Math.floor(focusIndex / cols) + delta[1];
-  while (x >= 0 && x < cols && y >= 0 && y < rows) {
-    const n = y * cols + x;
-    if (state.board[n] != null) { focusTile(n, true); return; }
-    x += delta[0];
-    y += delta[1];
-  }
+  const { cols } = LAYOUTS[state.layoutId];
+  const index = nextOccupiedTile(state.board, cols, focusIndex, event.key);
+  if (index !== -1) focusTile(index, true);
 });
 
 start.addEventListener('click', () => {
