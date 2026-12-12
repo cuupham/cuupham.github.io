@@ -12,12 +12,23 @@ test('the game stays at its listed canonical route and legacy alias', () => {
   assert.match(file('dao-vang.html'), /url=\/games\/dao-vang\.html/);
   const page = file('games/dao-vang.html');
   assert.match(page, /data-game-id="dao-vang"/);
-  assert.match(page, /\/src\/pages\/dao-vang\.js\?v=mine3/);
-  assert.match(page, /\/assets\/styles\/dao-vang\.css\?v=mine2wide/);
+  assert.match(page, /\/src\/pages\/dao-vang\.js\?v=mach-vang1/);
+  assert.match(page, /\/assets\/styles\/dao-vang\.css\?v=mach-vang1/);
   assert.match(page, /<canvas [^>]* width="640" height="480"/);
-  assert.match(page, /id="play-area"[\s\S]*?<canvas[\s\S]*?class="gold-mine-hud hud"[\s\S]*?data-game-overlay/);
+  assert.match(page, /id="play-area"[\s\S]*?class="gold-mine-hud hud"[\s\S]*?<canvas[\s\S]*?data-game-overlay/);
   assert.match(page, /id="game-hint" hidden/);
   assert.match(page, /Thợ mỏ vận hành tời/);
+  assert.match(page, /Mạch <em>Vàng<\/em>/);
+  assert.match(page, /<progress id="gold-progress"/);
+  assert.match(page, /<dialog class="gold-shop" id="shop"/);
+  const controller = file('src/pages/dao-vang.js');
+  assert.match(controller, /engine\.js\?v=mine3/);
+  assert.match(controller, /ITEMS\[range\[0\]\]\.value/);
+  for (const image of ['mine', 'miner']) {
+    const bytes = readFileSync(new URL(`../../assets/images/games/mach-vang/${image}.webp`, import.meta.url));
+    assert.equal(bytes.subarray(0, 4).toString(), 'RIFF');
+    assert.equal(bytes.subarray(8, 12).toString(), 'WEBP');
+  }
   assert.match(file('src/features/gold-miner/renderer.js'), /rig-art\.js\?v=mine3/);
   assert.doesNotMatch(page, /ARCADE TOBIRIFT|class="game-related"/);
   assert.match(file('src/pages/dao-vang.js'), /gold-miner\/records\.js\?v=mine2/);

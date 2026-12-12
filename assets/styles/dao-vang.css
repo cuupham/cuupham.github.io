@@ -177,3 +177,226 @@
   .gold-mine-overlay #game-summary { font-size: .78rem; }
   .gold-mine-hud p { font-size: .62rem; }
 }
+
+/* Mạch Vàng mock, scoped to Đào vàng. The groups are inside the game,
+   but never cover the interactive canvas or its controls. */
+.mach-vang-page {
+  background: radial-gradient(ellipse at 48% -35%, #473020 0%, transparent 65%), #171310;
+  color: #f8e8d3;
+}
+.mach-vang-page .site-header, .mach-vang-page .site-footer {
+  color-scheme: dark;
+  --surface: #231b16;
+  --ink: #f8e8d3;
+  --muted: #d1bfa9;
+  --line: #604935;
+  --quiet-hover: #433123;
+}
+.gold-deck-page.shell {
+  width: min(calc(100% - clamp(1rem, 5vw, 5rem)), 84rem);
+  padding-block: 0 1.2rem;
+}
+.dao-vang-game {
+  --game-frame-max: 84rem;
+  --mine-panel: #251d18;
+  --mine-bar: #241c17;
+  --mine-border: #634a37;
+  --mine-mint: #a6dcad;
+  --mine-gold: #ffca73;
+  color-scheme: dark;
+  color: var(--mine-ink);
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+}
+.dao-vang-game .button {
+  --ink: var(--mine-ink);
+  --quiet-hover: #4a3528;
+  background: #31251d;
+  color: var(--mine-ink);
+  border: 1px solid var(--mine-border);
+  border-radius: .5rem;
+  min-height: 2.75rem;
+  font-weight: 700;
+}
+.dao-vang-game .button:hover:not([aria-disabled="true"]) { filter: brightness(1.12); }
+.dao-vang-game .button:focus-visible, .dao-vang-game .game-toolbar button:focus-visible {
+  outline: 2px solid var(--mine-gold);
+  outline-offset: 2px;
+}
+.gold-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: .6rem;
+  padding: clamp(.75rem, 2.3vw, 1.75rem) 0 clamp(.65rem, 1.7vw, 1.3rem);
+}
+.dao-vang-game .gold-hero h1 {
+  color: var(--mine-ink);
+  margin: 0;
+  font-size: clamp(2.25rem, 5.8vw, 4.6rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -.065em;
+}
+.gold-hero h1 em { color: var(--mine-gold); font-style: normal; }
+.gold-kicker { margin: 0 0 .3rem; color: var(--mine-gold); text-transform: uppercase; letter-spacing: .12em; font-size: .66rem; font-weight: 800; }
+.gold-best {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .55rem;
+  align-items: center;
+  padding: .4rem .65rem;
+  border: 1px solid var(--mine-border);
+  border-radius: .65rem;
+  color: var(--mine-muted);
+  font-size: .74rem;
+}
+.gold-best output { color: var(--mine-gold); font-weight: 800; font-variant-numeric: tabular-nums; }
+.gold-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(12rem, 20vw, 16rem);
+  align-items: start;
+  gap: clamp(.5rem, 1.3vw, 1rem);
+}
+.gold-frame-body { background: var(--mine-bar); border: 1px solid var(--mine-border); border-radius: .9rem; }
+.gold-mine-area { aspect-ratio: auto; width: 100%; border-radius: .85rem .85rem 0 0; background: var(--mine-bar); }
+.dao-vang-game .gold-mine-hud {
+  position: static;
+  grid-template-columns: .65fr 1.05fr 1.05fr .95fr .8fr auto;
+  align-items: center;
+  gap: clamp(.15rem, .8vw, .65rem);
+  min-height: 3.8rem;
+  padding: .25rem clamp(.4rem, 1.2vw, .9rem);
+  background: var(--mine-bar);
+}
+.gold-mine-hud p {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  min-width: 0;
+  font-size: clamp(.64rem, 1.3vw, 1.04rem);
+}
+.gold-mine-hud p + p { border-inline-start: 1px solid var(--mine-border); padding-inline-start: clamp(.2rem, .9vw, .8rem); }
+.gold-mine-hud p:nth-child(4) { grid-column: auto; }
+.gold-mine-hud p > span { color: var(--mine-muted); font-size: .58rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 800; }
+.gold-mine-hud p output { color: var(--mine-ink); }
+.gold-mine-hud p:nth-child(2) output { color: var(--mine-gold); }
+.gold-mine-hud #time[data-low] { color: #ffae9f; }
+.gold-phase {
+  padding: .27rem .52rem;
+  border: 1px solid var(--mine-border);
+  border-radius: 99px;
+  white-space: nowrap;
+  color: var(--mine-gold);
+  font: 700 .64rem/1.1 'Be Vietnam Pro', system-ui, sans-serif;
+}
+.gold-phase::before { content: '●'; margin-inline-end: .26rem; }
+[data-phase="playing"] .gold-phase { color: var(--mine-mint); border-color: #567754; }
+.gold-board {
+  position: relative;
+  height: clamp(19rem, min(38vw, calc(100svh - 14rem)), 32rem);
+  overflow: hidden;
+  background: #281916;
+}
+#gold-canvas { width: 100%; height: 100%; object-fit: fill; }
+.dao-vang-game .gold-mine-overlay { padding: .6rem; background: #170e0aa0; }
+.dao-vang-game .gold-mine-overlay .overlay-panel {
+  width: min(100%, 22rem);
+  text-align: center;
+  border-color: #805737;
+  background: #231a15;
+  box-shadow: 0 1rem 3rem #0009;
+}
+.dao-vang-game .gold-mine-overlay .button { justify-self: center; }
+.dao-vang-game :is(#start, #drop-hook, #next-level) {
+  background: var(--mine-gold);
+  border-color: #ffcc6e;
+  color: #2b190a;
+  box-shadow: 0 2px 0 #86542a;
+}
+#gold-event {
+  top: auto; left: 50%; bottom: .55rem;
+  transform: translateX(-50%);
+  border: 1px solid #815737;
+  border-radius: 1.5rem;
+  color: var(--mine-gold);
+  padding-inline: .6rem;
+}
+.gold-dock { padding: .6rem; gap: .42rem; }
+.gold-actions { grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); }
+.gold-actions > button { font-size: .81rem; min-width: 0; }
+#drop-hook { display: flex; align-items: center; justify-content: space-between; padding-inline: .65rem; }
+.dao-vang-game kbd { border: 1px solid currentColor; border-radius: .24rem; padding: .1rem .23rem; font-size: .65rem; white-space: nowrap; }
+.gold-dock .game-toolbar > button { background: #2c211a; border-color: var(--mine-border); }
+.gold-side { display: grid; gap: .6rem; min-width: 0; }
+.gold-card {
+  border: 1px solid var(--mine-border);
+  border-radius: .8rem;
+  background: var(--mine-panel);
+  padding: .7rem .85rem;
+}
+.gold-card h2 { margin: 0 0 .5rem; color: var(--mine-ink); font-size: .93rem; line-height: 1.25; }
+.gold-card > p { margin: .4rem 0 0; font-size: .71rem; color: var(--mine-muted); }
+.gold-progress-total { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .15rem; font-variant-numeric: tabular-nums; }
+.gold-progress-total strong { color: var(--mine-gold); font-size: 1.1rem; overflow-wrap: anywhere; }
+.gold-progress-total span { color: var(--mine-muted); font-size: .73rem; }
+#gold-progress { display: block; width: 100%; height: .42rem; border: 0; margin-block-start: .35rem; border-radius: 2rem; accent-color: var(--mine-gold); overflow: hidden; }
+#gold-progress::-webkit-progress-bar { background: #513c30; }
+#gold-progress::-webkit-progress-value { background: var(--mine-gold); }
+#gold-progress::-moz-progress-bar { background: var(--mine-gold); }
+.gold-loot ul, .gold-keys dl { list-style: none; padding: 0; margin: 0; }
+.gold-loot li { display: grid; grid-template-columns: 1.45rem 1fr auto; align-items: center; gap: .3rem; padding: .35rem 0; }
+.gold-loot li + li { border-top: 1px solid #50392d; }
+.gold-loot :is(b, small) { display: block; font-size: .72rem; line-height: 1.3; }
+.gold-loot small { color: var(--mine-muted); font-size: .58rem; }
+.gold-loot output { color: var(--mine-gold); font-size: .67rem; font-variant-numeric: tabular-nums; }
+.gold-loot i { width: 1.3rem; height: 1.1rem; background: conic-gradient(from 30deg,#d78b30,#9a5627,#f2ab45,#ffdf86,#d78b30); clip-path: polygon(4% 56%,24% 18%,52% 2%,83% 20%,98% 62%,70% 93%,24% 94%); }
+.gold-loot .gold-gem { background: conic-gradient(from 30deg,#62ddc9,#297b84,#4bb5b6,#d2fff1,#62ddc9); clip-path: polygon(0 35%,24% 10%,76% 10%,100% 35%,50% 100%); }
+.gold-loot .gold-rock { background: conic-gradient(from 30deg,#918088,#574750,#796875,#c9aeb1,#918088); }
+.gold-keys dl > div { display: flex; justify-content: space-between; align-items: center; gap: .25rem; padding-block: .2rem; font-size: .65rem; }
+.gold-keys dd { margin: 0; color: var(--mine-muted); text-align: end; }
+.dao-vang-game .gold-shop { border: 0; background: #251c17; }
+.gold-shop-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem),1fr)); }
+.gold-shop-item { background: linear-gradient(155deg,#3e2b1f,#2b211b 62%); }
+.gold-shop-item p { font-size: .76rem; color: var(--mine-muted); }
+.dao-vang-game:fullscreen { max-width: none; padding: .4rem 1rem; background: #171310; }
+.dao-vang-game:fullscreen > .game-frame { width: min(100%, 100rem); }
+.dao-vang-game:fullscreen .gold-hero { display: none; }
+.dao-vang-game:fullscreen .gold-board { height: max(18rem, calc(100dvh - 9rem)); }
+
+@media (max-width: 51rem) {
+  .gold-layout { grid-template-columns: minmax(0,1fr); }
+  .gold-side { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .gold-board { height: clamp(17rem, 55vw, 27rem); }
+}
+@media (max-width: 34rem) {
+  .gold-side { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .gold-side .gold-keys { grid-column: 1 / -1; }
+  .gold-loot li { grid-template-columns: 1.05rem 1fr; }
+  .gold-loot li output { grid-column: 2; }
+  .gold-hero { align-items: center; }
+  .gold-best { flex-direction: column; align-items: end; text-align: end; font-size: .63rem; gap: 0; }
+  .dao-vang-game .gold-mine-hud { grid-template-columns: .68fr 1fr 1fr .88fr .65fr; }
+  .gold-phase { display: none; }
+  .gold-mine-hud p > span { font-size: .53rem; letter-spacing: 0; }
+  .gold-dock { flex-wrap: wrap; padding: .35rem; gap: .3rem; }
+  .gold-actions { flex: 1 1 100%; grid-template-columns: repeat(3, minmax(0,1fr)); }
+  #drop-hook { grid-column: 1 / -1; }
+  .gold-dock .game-toolbar { margin-inline-start: auto; }
+}
+
+.dao-vang-game .gold-shop {
+  background: #251c17;
+  color: var(--mine-ink);
+  width: min(36rem, calc(100% - 1.2rem));
+  max-height: calc(100dvh - 1.2rem);
+  border: 1px solid #805737;
+  border-radius: .9rem;
+  box-shadow: 0 1.4rem 5rem #000b;
+}
+.gold-shop::backdrop { background: #130c09bd; }
+.gold-shop .gold-kicker { margin-block-end: .2rem; }
+.gold-shop-heading { padding-block-end: .45rem; border-bottom: 1px solid var(--mine-border); }
+.gold-shop-foot { display: flex; flex-wrap: wrap; justify-content: end; align-items: center; gap: .5rem; }
+.gold-shop-foot #next-level { margin: 0; }
+#gold-shop-open { margin-inline-end: auto; }
+.gold-dock:has(#gold-shop-open:not([hidden])) { justify-content: space-between; }

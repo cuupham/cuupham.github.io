@@ -93,7 +93,14 @@ function entity(ctx, item, x, y) {
   ctx.restore();
 }
 
-export function createRenderer(canvas) {
+function loadArt(name, onReady) {
+  const image = new Image();
+  image.addEventListener('load', onReady, { once: true });
+  image.src = new URL(`../../../assets/images/games/mach-vang/${name}.webp`, import.meta.url).href;
+  return image;
+}
+
+export function createRenderer(canvas, onReady = () => {}) {
   const ctx = canvas.getContext('2d');
   const backdrop = document.createElement('canvas');
   backdrop.width = W * 2;
@@ -101,6 +108,8 @@ export function createRenderer(canvas) {
   const cached = backdrop.getContext('2d');
   cached.scale(2, 2);
   frame(cached);
+  const mine = loadArt('mine', onReady);
+  const miner = loadArt('miner', onReady);
   let scale = 1;
   return (run, reduced = false) => {
     const dpr = Math.min(2, Math.max(1, window.devicePixelRatio || 1));
@@ -110,15 +119,22 @@ export function createRenderer(canvas) {
       canvas.height = Math.round(H * dpr);
     }
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
-    ctx.drawImage(backdrop, 0, 0, W, H);
+    if (mine.naturalWidth) ctx.drawImage(mine, 0, 0, W, H);
+    else ctx.drawImage(backdrop, 0, 0, W, H);
     for (const item of run.objects) entity(ctx, item, item.x, item.y);
-    drawOperator(ctx, X, Y, run.hook, reduced);
     if (run.hook) {
       const { angle, length, held } = run.hook;
       const point = tip(angle, length);
       if (held) entity(ctx, held, point.x, point.y + held.radius * .6);
       drawCableAndClaw(ctx, X, Y, point, angle, Boolean(held));
     }
+    if (miner.naturalWidth) {
+      // The painted winch feeds the live cable at the existing physics origin.
+      // Width/height compensate for the wider mock board without moving the origin.
+      const working = run.hook && ['out', 'in'].includes(run.hook.mode);
+      const shift = !reduced && working ? Math.sin(run.hook.length * .12) * 1.1 : 0;
+      ctx.drawImage(miner, X - 29, Y - 73 + shift, 138, 86);
+    } else drawOperator(ctx, X, Y, run.hook, reduced);
     for (const effect of run.effects) {
       const life = (run.tick - effect.tick) / 24;
       ctx.strokeStyle = `rgba(255,195,103,${.7 * (1 - life)})`;
