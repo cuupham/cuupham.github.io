@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi bác sĩ cầm khay đi, người phụ cửa trong tự dọn khoảng trống ở ngăn. Họ nhờ Thu để tờ giờ ở đó tới lúc chính mình đọc với người giữ bàn. Thời gian đã xếp vừa đủ cho một lượt; người sẽ dùng lượt đó chưa lên tiếng. Chiếc khay trống không còn là lời hứa, nhưng cũng chưa phải một buổi khám."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ cửa trong tự đặt tập vào ngăn, người cùng ca đứng nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

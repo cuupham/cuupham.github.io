@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha cất biên nhận bên tờ có chữ không hoàn, thấy cái giá của tiến lên nằm ở một chỗ có thể chỉ bằng ngón tay. Anh báo An phần việc xong rồi hỏi cô có muốn xem lịch mới. Cô nhận bản, tự đối buổi học, chưa cất vở. Đoàn đã mua một cơ hội hữu hạn; không ai bán cho họ lời hứa được ngủ yên ở bất cứ nơi nào cổng mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cất biên nhận, An mở lịch mới đối với buổi học.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

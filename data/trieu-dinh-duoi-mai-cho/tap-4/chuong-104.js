@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trước lúc thu hũ, bà thử nhấc cái thấp lên. Bà đưa nó cho Khuê, bảo cậu kê xuống chỗ cũ. Chỗ ấy vẫn là phần việc bà muốn nhờ những hôm cậu có mặt. Cậu kéo ghế lại gần để lần sau bà với tới nút mà khỏi phải đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh thử nhấc hũ thấp rồi đưa cho Khuê đặt lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trong gian, Vân đặt bút xuống sổ mà chưa viết chữ hỏng. Cô ghi điều đã nghe và lựa chọn không giao thêm việc. Khi ngẩng lên, Tần đang tự đổi cách ngồi, không có một lời hứa hồi phục nào nằm giữa anh với cơn mưa ngoài đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ghi lời vừa nghe, Tần đổi cách ngồi trong gian.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

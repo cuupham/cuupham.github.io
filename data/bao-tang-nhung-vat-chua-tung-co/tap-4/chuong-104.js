@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi đối tiếp tục với người đang có mặt. Một thao tác mở tủ vô ích đã không diễn ra, một người vắng mặt không bị dùng làm bảo đảm; ở kho chưa có bằng chứng mới, nhưng cũng không thêm một lần tiếp cận chỉ để làm cho cuộc họp trông đầy đủ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính gọi người ở kho, Dư ngồi nghe phần ông dặn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

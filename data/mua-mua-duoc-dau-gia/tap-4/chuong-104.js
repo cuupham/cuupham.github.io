@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đến lúc trở lại rổ, ông nhấc quả trên cùng và nhìn cả mặt dưới trước. Phần giao sớm đã khép, còn ngày của ông chưa khép. Trên chỗ cân trống, ông đặt chiếc rổ vừa phải với việc tiếp theo, nghe rõ tiếng đáy chạm gỗ thay cho tiếng máy hỏi giục từ buổi trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch104.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận đặt quả lê lại rổ kiểm; Hà Lâm kéo rổ về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch104-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
