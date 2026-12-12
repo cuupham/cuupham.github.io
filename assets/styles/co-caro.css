@@ -107,13 +107,18 @@
 }
 
 .co-caro-board-scroll {
+  grid-area: var(--caro-overlay-layer, auto);
   width: 100%;
   max-block-size: var(--caro-view-height);
   overflow: auto;
   overscroll-behavior: contain;
 }
 
-.co-caro .game-overlay { padding: .375rem; }
+.co-caro .game-overlay {
+  position: var(--caro-overlay-position, absolute);
+  grid-area: var(--caro-overlay-layer, auto);
+  padding: .375rem;
+}
 /* Keep the winning line legible outside the opaque result panel. */
 .co-caro .game-overlay[data-game-end] {
   background: color-mix(in srgb, var(--arcade) 25%, transparent);
@@ -121,7 +126,10 @@
 .co-caro .game-overlay[data-game-end] #restart:focus-visible { outline-color: var(--sky); }
 .co-caro .overlay-panel { gap: .375rem; padding: .5rem; }
 .co-caro .game-overlay p { font-size: 1rem; line-height: 1.3; }
-.co-caro .game-overlay .game-end-record { font-size: .875rem; }
+.co-caro .game-overlay .game-end-record { font-size: .875rem; order: var(--caro-record-order, 0); }
+.co-caro.game[data-game-id] [data-game-end] [data-game-replay-variant]::before {
+  content: var(--caro-replay-prefix, "Chơi lại · ");
+}
 .co-caro .game-end-links > a { font-size: .8125rem; }
 
 .co-caro .co-caro-actions {
@@ -302,4 +310,88 @@
 .co-caro-cell:focus-visible {
   outline: 2px solid var(--sky);
   outline-offset: -2px;
+}
+
+/* The four controls need four touch targets plus three gaps.
+   Reflow the controls rather than letting minimum widths overlap. */
+.co-caro[data-game-frame] > .game-frame {
+  container: caro-frame / inline-size;
+}
+
+
+@container caro-frame (width < 11.75rem) {
+  .game.co-caro.puzzle-frame-game .co-caro-deck {
+    --caro-overlay-position: relative;
+    --caro-overlay-layer: 1 / 1;
+    --caro-record-order: 2;
+    --caro-replay-prefix: none;
+    grid-template: "title" auto "turn" auto "board" auto "stats" auto "tools" auto / minmax(0, 1fr);
+  }
+  .game.co-caro.puzzle-frame-game .co-caro-summary { display: contents; }
+  .game.co-caro.puzzle-frame-game .game-heading { grid-area: title; }
+  .game.co-caro.puzzle-frame-game #turn { grid-area: turn; }
+  .game.co-caro.puzzle-frame-game .play-area { grid-area: board; }
+  .game.co-caro.puzzle-frame-game .hud { grid-area: stats; }
+  .game.co-caro.puzzle-frame-game .co-caro-side { grid-area: tools; }
+  .game.co-caro.puzzle-frame-game .co-caro-actions,
+  .game.co-caro.puzzle-frame-game .co-caro-side .game-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .game.co-caro.puzzle-frame-game .game-overlay #restart {
+    min-block-size: var(--touch);
+    padding: .25rem .5rem;
+    scroll-margin-block-start: calc(var(--touch) + 1.125rem);
+  }
+  .game.co-caro.puzzle-frame-game .game-toolbar-library { grid-column: 1 / -1; }
+  .game.co-caro.puzzle-frame-game .co-caro-summary .hud {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .game.co-caro.puzzle-frame-game .hud .stat-chip:last-child {
+    grid-column: 1 / -1;
+    grid-template: auto / minmax(0, 1fr) minmax(3ch, auto);
+    gap: .25rem;
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--line);
+  }
+  .game.co-caro.puzzle-frame-game .co-caro-board-scroll {
+    max-block-size: min(var(--caro-view-height), max(8.25rem, 53svh));
+  }
+}
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 64rem) and (height >= 42rem) {
+  @container caro-frame (width < 30rem) {
+    /* The original three columns cannot leave a full tile at large text.
+       Keep the board's two-axis panning in its own wider viewport. */
+    .game.co-caro.puzzle-frame-game .co-caro-deck {
+      --caro-overlay-position: relative;
+      --caro-overlay-layer: 1 / 1;
+      --caro-record-order: 2;
+      --caro-replay-prefix: none;
+      grid-template: "summary board" auto "tools board" 1fr /
+        minmax(min(42%, 11.75rem), 2fr) minmax(0, 3fr);
+    }
+    .game.co-caro.puzzle-frame-game .game-overlay #restart {
+      min-block-size: var(--touch);
+      padding: .25rem .5rem;
+      scroll-margin-block-start: calc(var(--touch) + 1.125rem);
+    }
+    .game.co-caro.puzzle-frame-game .co-caro-summary { grid-area: summary; width: 100%; }
+    .game.co-caro.puzzle-frame-game .play-area { grid-area: board; }
+    .game.co-caro.puzzle-frame-game .co-caro-side { grid-area: tools; width: 100%; }
+    .game.co-caro.puzzle-frame-game .co-caro-summary .hud {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .game.co-caro.puzzle-frame-game .co-caro-summary .hud .stat-chip {
+      grid-template: auto 1fr / minmax(0, 1fr);
+      padding: .1875rem;
+      text-align: center;
+    }
+    .game.co-caro.puzzle-frame-game .co-caro-summary .hud .stat-chip output { text-align: center; }
+    .game.co-caro.puzzle-frame-game .co-caro-side .game-toolbar {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .game.co-caro.puzzle-frame-game .co-caro-board-scroll {
+      max-block-size: max(5.5rem, 100svh - 4.5rem);
+    }
+  }
 }
