@@ -375,3 +375,100 @@
   right: 0;
   background: #ffe39d;
 }
+
+/* Reflow only when the frame is too narrow for its text-sized columns. */
+.noi-ong-game[data-game-frame] > .game-frame {
+  container: pipe-frame / inline-size;
+}
+
+@container pipe-frame (width < 16rem) {
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-deck {
+    --noi-reflow: 1;
+    --noi-marker-band: .75rem;
+    grid-template: "name" auto "stats" auto "panel" auto "board" auto
+      "tools" auto "legend" auto "tip" auto / minmax(0, 1fr);
+  }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-deck[data-phase="playing"] {
+    grid-template: "name" auto "stats" auto "board" auto "tools" auto
+      "legend" auto "panel" auto "tip" auto / minmax(0, 1fr);
+  }
+}
+
+@media (orientation: landscape) and (width < 35rem) {
+  @container pipe-frame (width < 16rem) {
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-deck {
+      --noi-board-size: max(8rem, 100svh - 2rem);
+    }
+  }
+}
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  @container pipe-frame (width < 31rem) {
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-deck {
+      --noi-reflow: 1;
+      --noi-board-size: min(54cqi, max(8rem, 100svh - 2rem));
+      --noi-marker-band: .75rem;
+      grid-template: "name board" auto "panel board" auto "stats board" auto
+        "tools board" auto "tip legend" auto / minmax(0, 1fr) minmax(0, var(--noi-board-size));
+    }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-deck[data-phase="playing"] {
+      grid-template: "name board" auto "stats board" auto "tools board" auto
+        "panel board" auto "tip legend" auto / minmax(0, 1fr) minmax(0, var(--noi-board-size));
+    }
+    .game.noi-ong-game.puzzle-frame-game .game-heading { min-block-size: 0; }
+  }
+}
+
+/* This query selects the reflowed deck, whose action row may need to wrap. */
+@container pipe-frame (width < 16rem) {
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-deck[data-phase="playing"] .game-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-deck .game-toolbar > :is(a, button) {
+    min-inline-size: 0;
+    padding-inline: .25rem;
+    white-space: normal;
+  }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-deck .noi-ong-hud {
+    grid-template-columns: minmax(0, 1fr) minmax(min(44%, 3.5rem), 1.45fr) minmax(0, 1fr);
+  }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-hud .stat-chip output { font-size: .75rem; }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-source .noi-ong-marker { left: 0; transform: none; }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-destination .noi-ong-marker { inset-inline: auto 0; transform: none; }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-panel { min-block-size: 0; }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-panel .overlay-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .game.noi-ong-game.puzzle-frame-game .noi-ong-panel #restart { grid-column: 1 / -1; }
+}
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 56rem) {
+  @container pipe-frame (16rem <= width < 31rem) {
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-deck[data-phase="playing"] .game-toolbar {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-deck .game-toolbar > :is(a, button) {
+      min-inline-size: 0;
+      padding-inline: .25rem;
+      white-space: normal;
+    }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-deck .noi-ong-hud {
+      grid-template-columns: minmax(0, 1fr) minmax(min(44%, 3.5rem), 1.45fr) minmax(0, 1fr);
+    }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-hud .stat-chip output { font-size: .75rem; }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-source .noi-ong-marker { left: 0; transform: none; }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-destination .noi-ong-marker { inset-inline: auto 0; transform: none; }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-panel { min-block-size: 0; }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-panel .overlay-panel {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-panel #restart { grid-column: 1 / -1; }
+  }
+}
+
+@media (orientation: landscape) and (width >= 35rem) {
+  @container pipe-frame (width < 31rem) {
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-panel #game-status { font-size: .8125rem; }
+    .game.noi-ong-game.puzzle-frame-game .noi-ong-panel #game-summary { font-size: .75rem; }
+  }
+}
