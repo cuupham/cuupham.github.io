@@ -750,19 +750,21 @@ document.addEventListener('fullscreenchange', () => {
   }
   drawRoute();
 });
-function suspendVisiblePlay() {
-  cancelPendingStart();
-  if (state.phase === 'playing') command({ type: 'PAUSE', reason: 'hidden' });
+function refreshClock() {
+  if (state.phase === 'playing') command({ type: 'TICK' });
+  setClock();
 }
+
+// A background tab can have its interval throttled, but the deadline still
+// runs. Refresh on return rather than changing the player's pause state.
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) suspendVisiblePlay();
+  if (document.hidden) cancelPendingStart();
+  else refreshClock();
 });
-window.addEventListener('pagehide', suspendVisiblePlay);
+window.addEventListener('pagehide', cancelPendingStart);
+window.addEventListener('pageshow', refreshClock);
 new ResizeObserver(drawRoute).observe(field);
 
 frame.dataset.ruleset = RULESET_VERSION;
 render();
-setInterval(() => {
-  if (state.phase === 'playing') command({ type: 'TICK' });
-  setClock();
-}, 150);
+setInterval(refreshClock, 150);
