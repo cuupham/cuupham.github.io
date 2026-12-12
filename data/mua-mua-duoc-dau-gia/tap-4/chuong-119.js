@@ -33,3 +33,18 @@ export const CHUONG = {
     "Lúc Nghi đứng dậy chào, cha đưa lại đồ đựng đã rửa. Cô nhận bằng hai tay. Đường về còn như lúc tới; trong sân, ông cất hai chiếc bát cạnh nhau, không cần giữ nguyên bàn ăn để chứng minh con vừa ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt món trứng lên bàn, Hà Lâm kéo ghế cho con ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

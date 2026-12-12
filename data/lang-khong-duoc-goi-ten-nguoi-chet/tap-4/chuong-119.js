@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trên đường về, cô nhớ nụ cười không tiếng của Đào trước ánh nhìn con. Người cha trong thư vẫn chưa có thêm một đời cha được xác định; con gái ông hôm nay đã được ngồi làm đứa con nhỏ một lúc, ngay trong nhà mình, mà không phải xin ai nhận lại họ cho phép điều ấy xảy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào giữ ngón tay ở một dòng trong thư khi mời Thêu ngồi đọc cùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

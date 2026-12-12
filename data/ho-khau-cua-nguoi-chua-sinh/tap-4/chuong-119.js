@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bách giữ lượt liên hệ thuộc giờ mình nhận. Miên tắt máy bàn, lấy chiếc bì cá nhân trong ngăn riêng. Trên đường ra, cô nhìn biển ngõ để chọn hướng; có những mục đã được sửa hôm nay, còn bước chân của cô vẫn cần chậm lại trước mỗi chỗ rẽ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách chuyển lệnh vận hành cho Miên sau khi đọc điều kiện kiểm thẻ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi khép sổ, cô thấy bản đồ bớt giống con đường hơn trước. Nó cho cô tìm đúng người để hỏi và nhận ra chỗ nào không còn người đứng ở đầu lời hẹn. Ông chờ giấy nhìn cô rồi ngồi lại; câu hỏi đã được trả đúng phần ông cần, dù dưới dốc chưa nhường ra một bước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mở sổ trên đùi và lật qua mép giấy từng bị loang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
