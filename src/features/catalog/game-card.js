@@ -2,6 +2,8 @@ import { gameCategoryLabel } from '../../../data/game-categories.js?v=92c7901d67
 import { BEST_TIM_CHU_KEY } from '../tim-chu/records.js';
 import { BEST_LADDER_KEY } from '../quiz-ladder/records.js';
 import { BEST_O_AN_QUAN_KEY } from '../o-an-quan/records.js';
+import { readCampaignRecords } from '../noi-cap/records.js';
+import { LAYOUTS as ONET_LAYOUTS } from '../noi-cap/rules.js';
 import { bestKey, lastPlayedKey, readGameRecord } from '../shared/game-common.js';
 import { releaseTime } from './dates.js';
 import { BEST_CASH_KEY as GOLD_MINER_CASH_KEY } from '../gold-miner/records.js';
@@ -128,7 +130,26 @@ export function gameCard(game, readRecord = gameRecord) {
 }
 
 
+function onetPlayed() {
+  try {
+    return Object.keys(ONET_LAYOUTS).some(layoutId => {
+      const { completed, unfinished } = readCampaignRecords(globalThis.localStorage, layoutId);
+      return completed !== null || unfinished !== null;
+    });
+  } catch {
+    // Access to the localStorage property itself can be denied.
+    return false;
+  }
+}
+
 export function gameRecord(id) {
+  if (id === 'noi-cap') {
+    const played = onetPlayed();
+    // The ledger has neither a last-played timestamp nor a comparable
+    // library score. Keep both rankings and all numbers inside the game.
+    return { score: -Infinity, hasBest: false, lastPlayed: 0, played,
+      label: played ? 'Đã chơi' : 'Chưa có kết quả' };
+  }
   const best = getBest(id);
   const lastPlayed = getLastPlayed(id);
   return {
