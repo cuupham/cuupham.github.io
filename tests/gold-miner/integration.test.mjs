@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { GAMES } from '../../data/games.js';
+import { sceneProjection } from '../../src/features/gold-miner/renderer.js';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../../src/features/gold-miner/records.js';
 
 const file = path => readFileSync(new URL('../../' + path, import.meta.url), 'utf8');
@@ -48,4 +49,18 @@ test('new records remain monotonic and separate from prior classic and dial, inc
   assert.equal(records.get(SOUND_KEY), 'off');
   assert.equal(readScore(null, BEST_CASH_KEY), 0);
   assert.equal(storeScore(null, BEST_CASH_KEY, 700), 700);
+});
+
+test('Mạch Vàng projects centers across the full board and does not stretch sprites', () => {
+  const wide = sceneProjection(960, 480);
+  assert.deepEqual([wide.sx, wide.sy], [1.5, 1]);
+  assert.equal(wide.scale, 1.15);
+  const tall = sceneProjection(320, 480);
+  assert.deepEqual([tall.sx, tall.sy], [.5, 1]);
+  assert.equal(tall.scale, Math.sqrt(.5));
+  const page = file('games/dao-vang.html');
+  const renderer = file('src/features/gold-miner/renderer.js');
+  assert.match(renderer, /createMockRig\(ctx, miner, onReady\)/);
+  assert.match(renderer, /rig\.drawHook\(x, y\)/);
+  assert.match(page, /id="gold-canvas"/);
 });

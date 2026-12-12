@@ -46,21 +46,19 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
-  <link rel="stylesheet" href="/assets/styles/dao-vang.css?v=c6817413c429">
-  <script type="module" src="/src/pages/dao-vang.js?v=0d89b217b7a6"></script>
+  <link rel="stylesheet" href="/assets/styles/dao-vang.css?v=54237f0f7cbd">
+  <script type="module" src="/src/pages/dao-vang.js?v=7a8f6a25a94c"></script>
   <script type="module" src="/src/features/shared/game-common.js"></script>
 </head>
 <body class="mach-vang-page">
-  <header class="site-header shell">
-    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
-    <nav class="site-nav" aria-label="Điều hướng chính">
-      <a href="/">Trang chủ</a>
-      <a href="/truyen/">Truyện</a>
-      <a href="/games/" aria-current="page">Game</a>
-      <a href="/bai-viet/">Bài viết</a>
-    </nav>
-    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
-    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  <header class="site-header gold-mock-header">
+    <div class="gold-mock-nav">
+      <a class="gold-mock-brand" href="/games/"><span aria-hidden="true">⛏</span>Tobirift <small aria-hidden="true">/</small><span class="gold-mock-crumb">Trò chơi</span></a>
+      <div class="gold-top-actions">
+        <button class="button" id="gold-top-shop" type="button" aria-haspopup="dialog">Cửa hàng</button>
+        <button class="button" id="gold-help-open" type="button" aria-haspopup="dialog">Cách chơi</button>
+      </div>
+    </div>
   </header>
   <main class="shell game-page gold-deck-page" data-game-frame-page data-reveal>
     <section class="game dao-vang-game" aria-labelledby="game-title" data-game-id="dao-vang" data-game-frame>
@@ -69,6 +67,7 @@
           <div>
             <p class="gold-kicker">Đào vàng · Trò chơi cổ điển</p>
             <h1 id="game-title">Mạch <em>Vàng</em></h1>
+            <p class="gold-intro">Canh nhịp móc, kéo khoáng vật và đạt chỉ tiêu trước khi hết giờ.</p>
           </div>
           <div class="gold-best"><span>Kỷ lục</span><output id="best" aria-live="off">—</output></div>
         </div>
@@ -80,10 +79,10 @@
         <div class="gold-frame-body">
           <div class="play-area gold-mine-area" id="play-area" data-phase="ready">
             <div class="gold-mine-hud hud" role="group" aria-label="Thông tin đào vàng">
-              <p><span>Lượt</span><output id="level" aria-live="off">01</output></p>
-              <p><span>Đã gom</span><output id="score" aria-live="off">$0</output></p>
+              <p><i aria-hidden="true">▱</i><span>Lượt</span><output id="level" aria-live="off">01</output></p>
+              <p><i aria-hidden="true">◆</i><span>Đã gom</span><output id="score" aria-live="off">$0</output></p>
               <p><span>Chỉ tiêu</span><output id="target" aria-live="off">$650</output></p>
-              <p><span>Thời gian</span><output id="time" aria-live="off">60 giây</output></p>
+              <p><i aria-hidden="true">◷</i><span>Thời gian</span><output id="time" aria-live="off">01:00</output></p>
               <p><span>Thuốc nổ</span><output id="dynamite-count" aria-live="off">0</output></p>
               <span class="gold-phase" id="gold-phase">Sẵn sàng</span>
             </div>
@@ -123,9 +122,9 @@
             </div>
           </dialog>
           <div class="gold-dock">
-            <button class="button" id="gold-shop-open" type="button" aria-haspopup="dialog" hidden>Cửa hàng</button>
-            <div class="gold-actions" id="game-actions" role="group" aria-label="Điều khiển đào vàng" hidden>
-              <button class="button" id="drop-hook" type="button" aria-keyshortcuts="ArrowDown Space" aria-describedby="game-hint"><span>Thả móc</span><kbd aria-hidden="true">Space</kbd></button>
+            <button class="button" id="gold-shop-reopen" type="button" aria-haspopup="dialog" hidden>Cửa hàng</button>
+            <div class="gold-actions" id="game-actions" role="group" aria-label="Điều khiển đào vàng">
+              <button class="button" id="drop-hook" type="button" aria-keyshortcuts="ArrowDown Space" aria-describedby="game-hint"><span id="gold-drop-label">Bắt đầu</span><kbd aria-hidden="true">Space</kbd></button>
               <button class="button" id="use-dynamite" type="button" aria-keyshortcuts="ArrowUp D" aria-disabled="true">Thuốc nổ</button>
               <button class="button" id="gold-pause" type="button" aria-keyshortcuts="P Escape">Tạm dừng</button>
               <button class="button" id="gold-close" type="button" aria-describedby="game-hint">Chốt màn</button>
@@ -164,19 +163,18 @@
         </aside>
         </div>
       </div>
+      <dialog class="gold-shop gold-help" id="gold-help" aria-labelledby="gold-help-title">
+        <h2 id="gold-help-title">Cách chơi</h2>
+        <p>Canh móc về phía khoáng vật rồi nhấn <strong>Thả móc</strong>, Space, ↓ hoặc chạm vào mỏ. Móc sẽ tự kéo vật lên.</p>
+        <p>Kim cương có giá trị cao và kéo nhanh. Đá kéo chậm. Khi đã mua thuốc nổ, dùng ↑ hoặc D để bỏ vật đang kéo.</p>
+        <button class="button" id="gold-help-close" type="button">Đóng</button>
+      </dialog>
       <noscript>Cần bật JavaScript để chơi.</noscript>
     </section>
   </main>
-  <footer class="site-footer shell">
-    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
-    <nav class="site-nav" aria-label="Điều hướng cuối trang">
-      <a href="/truyen/">Truyện</a>
-      <a href="/games/" aria-current="page">Game</a>
-      <a href="/bai-viet/">Bài viết</a>
-      <a href="/#ve">Về Tobirift</a>
-    </nav>
-    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
-    <p>© <span data-year>2026</span> Tobirift</p>
+  <footer class="gold-mock-footer">
+    <a href="/games/">Về thư viện trò chơi</a>
+    <a href="/">Tobirift ↗</a>
   </footer>
 </body>
 </html>

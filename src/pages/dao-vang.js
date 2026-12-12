@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 import { beginRound, buy, closeRound, createClock, createRun, discard, drop, openRound, step, takeEvents, togglePause } from '../features/gold-miner/engine.js?v=mine3';
 import { ITEMS, ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine3';
-import { createRenderer } from '../features/gold-miner/renderer.js?v=mach-vang1';
+import { createRenderer } from '../features/gold-miner/renderer.js?v=mockmotion1';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../features/gold-miner/records.js?v=mine2';
 
 initThemeToggle();
@@ -12,7 +12,7 @@ const $ = id => document.getElementById(id);
 const elements = Object.fromEntries([
   'gold-canvas', 'play-area', 'gold-sound', 'level', 'score', 'target', 'time', 'dynamite-count', 'best', 'gold-legacy',
   'game-actions', 'game-status', 'game-summary', 'start', 'shop', 'shop-title', 'shop-cash', 'shop-goal', 'gold-shop-list',
-  'shop-status', 'gold-shop-open', 'gold-shop-close', 'gold-phase', 'gold-progress', 'gold-goal-score', 'gold-goal-target', 'gold-goal-note', 'next-level', 'drop-hook', 'use-dynamite', 'gold-pause', 'gold-close', 'gold-event',
+  'shop-status', 'gold-top-shop', 'gold-shop-reopen', 'gold-shop-close', 'gold-phase', 'gold-help', 'gold-help-open', 'gold-help-close', 'gold-drop-label', 'gold-progress', 'gold-goal-score', 'gold-goal-target', 'gold-goal-note', 'next-level', 'drop-hook', 'use-dynamite', 'gold-pause', 'gold-close', 'gold-event',
 ].map(id => [id, $(id)]));
 const canvas = elements['gold-canvas'];
 const area = elements['play-area'];
@@ -178,9 +178,11 @@ function sync(revealOverlay = false) {
   text('score', cash(run.money));
   text('target', cash(run.goal));
   text('dynamite-count', run.dynamite);
+  elements['use-dynamite'].hidden = !run.dynamite;
   const seconds = Math.max(0, Math.ceil((ROUND_TICKS - run.tick) / TICKS));
-  text('time', `${seconds} giây`);
+  text('time', `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`);
   elements.time.toggleAttribute('data-low', inMine && seconds <= 10);
+  elements.time.setAttribute('aria-label', seconds + ' giây');
   text('best', best || bestClear ? `${cash(best)} · qua ${bestClear} màn` : '—');
   elements['use-dynamite'].setAttribute('aria-disabled', String(!(inMine && run.dynamite && run.hook.mode === 'in' && run.hook.held?.weight)));
   if (phase === 'shop' && phase === shownPhase) updateShop();
@@ -189,10 +191,13 @@ function sync(revealOverlay = false) {
   shownPhase = phase;
   area.dataset.phase = phase;
   text('gold-phase', { ready: 'Sẵn sàng', brief: 'Xuống mỏ', playing: 'Đang đào', paused: 'Tạm dừng', shop: 'Tiếp tế', failed: 'Kết thúc' }[phase]);
-  overlay.hidden = inMine || phase === 'shop';
-  elements['gold-shop-open'].hidden = phase !== 'shop';
+  overlay.hidden = inMine || phase === 'shop' || phase === 'ready';
+  elements['gold-shop-reopen'].hidden = phase !== 'shop';
+  text('gold-drop-label', phase === 'ready' ? 'Bắt đầu' : 'Thả móc');
+  elements['drop-hook'].disabled = !inMine && phase !== 'ready';
+  elements['gold-pause'].disabled = !inMine;
+  elements['gold-close'].disabled = !inMine;
   if (phase !== 'shop' && elements.shop.open) elements.shop.close();
-  elements['game-actions'].hidden = !inMine;
   pointer = null;
 
   if (phase === 'shop') {
@@ -238,7 +243,7 @@ function frame(now) {
   raf = 0;
   if (run.phase === 'playing') advance(now);
   refresh();
-  if (run.phase === 'playing') raf = requestAnimationFrame(frame);
+  if (run.phase === 'playing' || (run.phase === 'ready' && !document.hidden && !reduced.matches)) raf = requestAnimationFrame(frame);
 }
 
 function startClock() {
@@ -255,7 +260,7 @@ function act(action) {
   refresh(action === togglePause || action === closeRound);
 }
 
-elements.start.addEventListener('click', () => {
+function startOrResume() {
   enableAudio();
   if (run.phase === 'ready' || run.phase === 'failed') {
     if (run.phase === 'failed') run = createRun(seed());
@@ -268,24 +273,50 @@ elements.start.addEventListener('click', () => {
     startClock();
   }
   refresh();
-});
+}
 
+elements.start.addEventListener('click', startOrResume);
+let shopReturn;
 function openShop() {
-  if (run.phase !== 'shop' || elements.shop.open) return;
-  elements.shop.showModal();
+  const dialog = elements.shop;
+  if (dialog.open) return;
+  shopReturn = document.activeElement;
+  const supply = run.phase === 'shop';
+  elements['next-level'].hidden = !supply;
+  if (!supply) {
+    text('shop-cash', 'Tiền: ' + cash(run.money));
+    text('shop-goal', 'Vật phẩm dùng cho lượt tiếp theo.');
+    text('shop-status', 'Đạt chỉ tiêu để mua vật phẩm.');
+    elements['gold-shop-list'].replaceChildren();
+  }
+  dialog.showModal();
   elements['shop-title'].focus({ preventScroll: true });
 }
-elements['gold-shop-open'].addEventListener('click', openShop);
+elements['gold-top-shop'].addEventListener('click', () => {
+  if (run.phase === 'playing') act(togglePause);
+  openShop();
+});
+elements['gold-shop-reopen'].addEventListener('click', openShop);
 elements['gold-shop-close'].addEventListener('click', () => elements.shop.close());
 elements.shop.addEventListener('close', () => {
-  if (run.phase === 'shop') elements['gold-shop-open'].focus({ preventScroll: true });
+  if (run.phase === 'shop' || shopReturn === elements['gold-top-shop']) {
+    elements[run.phase === 'shop' ? 'gold-shop-reopen' : 'gold-top-shop'].focus({ preventScroll: true });
+  }
 });
+elements['gold-help-open'].addEventListener('click', () => {
+  if (run.phase === 'playing') act(togglePause);
+  elements['gold-help'].showModal();
+});
+elements['gold-help-close'].addEventListener('click', () => elements['gold-help'].close());
 elements['next-level'].addEventListener('click', () => { openRound(run); refresh(); });
 elements['gold-shop-list'].addEventListener('click', event => {
   const button = event.target.closest('button[data-buy]');
   if (button && buy(run, button.dataset.buy)) sync();
 });
-elements['drop-hook'].addEventListener('click', () => act(drop));
+elements['drop-hook'].addEventListener('click', () => {
+  if (run.phase === 'ready') startOrResume();
+  else act(drop);
+});
 elements['use-dynamite'].addEventListener('click', () => act(discard));
 elements['gold-close'].addEventListener('click', () => act(closeRound));
 elements['gold-pause'].addEventListener('click', () => act(togglePause));
@@ -325,6 +356,7 @@ const clearPointer = () => { pointer = null; };
 canvas.addEventListener('pointercancel', clearPointer);
 canvas.addEventListener('lostpointercapture', clearPointer);
 document.addEventListener('visibilitychange', () => {
+  if (run.phase === 'ready') animateReady();
   if (document.hidden && run.phase === 'playing') {
     togglePause(run);
     if (raf) cancelAnimationFrame(raf);
@@ -333,6 +365,10 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 window.addEventListener('resize', draw);
+function animateReady() {
+  if (!raf && run.phase === 'ready' && !document.hidden && !reduced.matches) raf = requestAnimationFrame(frame);
+}
+reduced.addEventListener('change', () => { draw(); animateReady(); });
 showSound();
 for (const output of board.querySelectorAll('[data-loot]')) {
   const kind = output.dataset.loot;
@@ -346,3 +382,4 @@ if (legacy) {
   elements['gold-legacy'].hidden = false;
 }
 refresh();
+animateReady();

@@ -293,11 +293,11 @@
 [data-phase="playing"] .gold-phase { color: var(--mine-mint); border-color: #567754; }
 .gold-board {
   position: relative;
-  height: clamp(19rem, min(38vw, calc(100svh - 14rem)), 32rem);
+  height: clamp(19rem, min(36vw, calc(100svh - 14rem)), 32rem);
   overflow: hidden;
   background: #281916;
 }
-#gold-canvas { width: 100%; height: 100%; object-fit: fill; }
+#gold-canvas { width: 100%; height: 100%; }
 .dao-vang-game .gold-mine-overlay { padding: .6rem; background: #170e0aa0; }
 .dao-vang-game .gold-mine-overlay .overlay-panel {
   width: min(100%, 22rem);
@@ -420,4 +420,69 @@
   #gold-canvas { height: auto; aspect-ratio: 4 / 3; }
   .dao-vang-game .gold-mine-overlay { position: static; grid-row: 1; padding: .3rem; overflow: visible; }
   .dao-vang-game .gold-mine-overlay .overlay-panel { width: 100%; }
+}
+
+/* The mock uses a quiet two-action header and a single wide mine surface. */
+.mach-vang-page .gold-mock-header {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  padding: 0;
+  display: block;
+  border: 0;
+  border-bottom: 1px solid #3c3026;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.gold-mock-nav, .gold-mock-footer {
+  width: min(calc(100% - clamp(1rem, 5vw, 5rem)), 91rem);
+  margin-inline: auto;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+}
+.gold-mock-nav {
+  min-height: 67px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem;
+}
+.gold-mock-brand, .gold-top-actions { display: flex; align-items: center; gap: .55rem; }
+.gold-mock-brand { color: #fff0d6; font-weight: 700; white-space: nowrap; font-size: .85rem; }
+.gold-mock-brand > span:first-child { display: grid; place-items: center; width: 33px; height: 33px; border-radius: 8px; background: #ffc459; color: #27190e; font-size: 20px; }
+.gold-mock-brand small, .gold-mock-crumb { color: #c8b59d; }
+.gold-top-actions .button {
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid #705238;
+  border-radius: 8px;
+  padding-inline: .8rem;
+  color: #fff0d6;
+  white-space: nowrap;
+}
+.gold-top-actions #gold-top-shop { color: #ffc459; }
+.gold-top-actions .button:focus-visible { outline-color: #ffc459; }
+.gold-mock-footer { display: flex; justify-content: space-between; gap: .5rem; padding: .55rem 0 1.45rem; color: #c8b59d; font-size: .7rem; }
+.gold-mock-footer a { text-decoration: underline; text-underline-offset: .18em; }
+.gold-intro { margin: .55rem 0 0; color: #c8b59d; font-size: .86rem; line-height: 1.45; }
+.gold-deck-page.shell { width: min(calc(100% - clamp(1rem, 5vw, 5rem)), 91rem); }
+.dao-vang-game { --game-frame-max: 91rem; --mine-gold: #ffc459; --mine-panel: #211a16; }
+.gold-mine-hud p:has(i) { grid-template-columns: auto minmax(0, 1fr); column-gap: .35rem; align-items: center; }
+.gold-mine-hud p i { grid-row: span 2; color: var(--mine-gold); font: normal 1.15rem/1 system-ui; }
+.gold-mine-hud p:has(i) output { grid-column: 2; }
+.gold-actions:has(#use-dynamite[hidden]) { grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); }
+.gold-actions button:disabled { opacity: .5; cursor: default; }
+.gold-help > p { color: #c8b59d; margin-block: .5rem 1rem; }
+@media (max-width: 38rem) {
+  .gold-mock-nav { min-height: 57px; }
+  .gold-mock-brand small, .gold-mock-crumb { display: none; }
+  .gold-top-actions { gap: .25rem; }
+  .gold-top-actions .button { padding-inline: .4rem; font-size: .72rem; }
+  .gold-intro { font-size: .75rem; }
+  .gold-mine-hud p:has(i) { grid-template-columns: minmax(0,1fr); }
+  .gold-mine-hud p i { display: none; }
+  .gold-mine-hud p:has(i) output { grid-column: 1; }
+}
+@container gold-frame (max-width: 18rem) {
+  .gold-actions:has(#use-dynamite[hidden]) { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
