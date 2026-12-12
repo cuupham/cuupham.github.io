@@ -31,9 +31,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
-  <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
-  <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=da029a7bd709">
-  <script type="module" src="/src/pages/noi-cap.js?v=108b0fd6cd08"></script>
+  <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=b1ed1f54c3b8">
+  <script type="module" src="/src/pages/noi-cap.js?v=f9a6281f5eb5"></script>
 </head>
 <body>
   <svg class="nc-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -45,6 +44,7 @@
     <symbol id="nc-muted" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 10l5 5m0-5-5 5"></path></symbol>
     <symbol id="nc-reset" viewBox="0 0 24 24"><path d="M3 12a8.5 8.5 0 1 1 2.5 6M3 12V5m0 7h7"></path></symbol>
     <symbol id="nc-fullscreen" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></symbol>
+    <symbol id="nc-medal" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"></circle><path d="m8 14-2 7 6-3 6 3-2-7"></path></symbol>
     <symbol id="nc-spark" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"></path></symbol>
   </svg>
   <header class="site-header shell">
@@ -58,23 +58,16 @@
     <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
     <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
   </header>
-  <main class="shell game-page nc-page" data-game-frame-page>
-    <section class="game nc-game" aria-labelledby="game-title" data-game-id="noi-cap" data-game-frame>
-      <nav class="game-breadcrumb" aria-label="Đường dẫn">
-        <ol>
-          <li><a href="/">Trang chủ</a></li>
-          <li><a href="/games/">Trò chơi</a></li>
-          <li><a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a></li>
-          <li aria-current="page">Nối Linh Thú</li>
-        </ol>
-      </nav>
-      <div class="game-frame nc-frame" id="game-frame">
+  <main class="nc-page">
+    <section class="nc-game" aria-labelledby="game-title">
+      <div class="nc-frame" id="game-frame">
         <header class="nc-top">
           <div class="nc-brand">
             <svg width="24" height="24" aria-hidden="true"><use href="#nc-spark"></use></svg>
             <h1 id="game-title">Nối Linh Thú</h1>
           </div>
           <div class="nc-quick" role="group" aria-label="Tùy chọn">
+            <button id="game-records" type="button" class="nc-icon-button" aria-label="Bảng thành tích" title="Bảng thành tích"><svg aria-hidden="true"><use href="#nc-medal"></use></svg></button>
             <button id="game-help" type="button" class="nc-icon-button" aria-label="Cách chơi" title="Cách chơi"><svg aria-hidden="true"><use href="#nc-info"></use></svg></button>
             <button id="game-sound" type="button" class="nc-icon-button" aria-label="Âm thanh" aria-pressed="true" title="Âm thanh"><svg aria-hidden="true"><use href="#nc-sound"></use></svg></button>
             <button id="game-fullscreen" type="button" class="nc-icon-button" aria-label="Toàn màn hình" aria-pressed="false" title="Toàn màn hình" hidden><svg aria-hidden="true"><use href="#nc-fullscreen"></use></svg></button>
@@ -83,8 +76,7 @@
         <div class="nc-hud" role="group" aria-label="Thông tin ván chơi">
           <div class="nc-stat"><span>Bàn</span><span id="stage">1/9</span></div>
           <div class="nc-stat"><span>Điểm</span><span id="score">0</span></div>
-          <div class="nc-stat"><span>Giờ</span><span id="time">9:36</span></div>
-          <div class="nc-stat"><span>Kỷ lục</span><span id="best">0</span></div>
+          <div class="nc-stat"><span>Còn</span><span id="time">9:36</span></div>
         </div>
         <div class="nc-time-track" aria-hidden="true"><span id="time-bar"></span></div>
         <div class="nc-tools" role="group" aria-label="Điều khiển ván chơi">
@@ -110,6 +102,13 @@
                 <span class="nc-panel-crest" aria-hidden="true"><svg><use href="#nc-spark"></use></svg></span>
                 <h2 id="panel-title">Mở đường cho linh thú</h2>
                 <p id="panel-detail">Nối hai linh thú giống nhau qua tối đa hai góc. Vượt đủ chín bàn.</p>
+                <div class="nc-ledger" id="game-ledger" hidden>
+                  <dl>
+                    <div><dt>Phá đảo</dt><dd id="best">Chưa có</dd></div>
+                    <div><dt>Ván thua xa nhất</dt><dd id="unfinished-best">Chưa có</dd></div>
+                  </dl>
+                  <p id="ledger-note">Chỉ lưu trên thiết bị này.</p>
+                </div>
                 <fieldset id="layout-choice" class="nc-layout-choice">
                   <legend>Cỡ bàn</legend>
                   <input type="radio" id="layout-compact" name="nc-layout" value="compact" checked>
@@ -130,10 +129,10 @@
           </div>
         </div>
       </div>
-      <div class="game-frame-intro nc-intro">
-        <h2>Cách chơi</h2>
+      <div class="nc-intro">
+        <h2>Giới thiệu</h2>
         <p>Chọn hai ô cùng hình. Đường nối được rẽ tối đa hai góc và có thể đi vòng ngoài mép bàn. Mỗi bàn có một hướng dồn quân khác nhau.</p>
-        <p>Chạm hoặc bấm vào ô để chọn. Với bàn phím, dùng phím mũi tên để di chuyển, Enter hoặc Space để chọn, Esc để bỏ chọn. Kỷ lục lưu trên thiết bị và tách riêng theo cỡ bàn.</p>
+        <p>Chạm hoặc bấm vào ô để chọn. Với bàn phím, dùng phím mũi tên để di chuyển, Enter hoặc Space để chọn, Esc để bỏ chọn. Bảng thành tích lưu trên thiết bị, riêng cho từng cỡ bàn.</p>
         <div class="game-meta" id="library-return"><a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a></div>
       </div>
       <noscript>Cần bật JavaScript để chơi Nối Linh Thú.</noscript>

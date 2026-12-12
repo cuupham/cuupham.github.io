@@ -1,6 +1,6 @@
 # Nối Linh Thú
 
-Một chiến dịch nối cặp gồm chín bàn. Hình và âm báo do Tobirift tạo cho trò chơi này. Không cần tài khoản; chỉ kỷ lục cá nhân được lưu trên thiết bị đang dùng.
+Một chiến dịch nối cặp gồm chín bàn. Hình và âm báo do Tobirift tạo cho trò chơi này. Không cần tài khoản. Khung chơi và thành tích cá nhân là hai phần viết riêng cho trò chơi này, không lấy khung chơi hoặc helper kỷ lục dùng chung làm nền.
 
 ## Luật người chơi
 
@@ -8,7 +8,13 @@ Một chiến dịch nối cặp gồm chín bàn. Hình và âm báo do Tobirif
 - Mỗi bàn có 9 phút 36 giây. Ghép một cặp được 10 điểm. Khi qua bàn, cộng số giây nguyên còn lại; sang bàn kế tiếp mới bắt đầu đồng hồ mới. Hết giờ không được thưởng.
 - Có ba lượt gợi ý cho cả ván và mười lượt đổi ban đầu. Qua bàn 1–8 được thêm một lượt đổi. Khi không còn cặp, đồng hồ dừng để người chơi quyết định; khi hết cả lượt đổi, ván kết thúc. Đổi không trừ lượt nếu không tạo được bàn đủ điều kiện.
 - Thứ tự dồn: đứng yên; xuống; lên; trái; phải; tách ra hai đầu theo cột; dồn vào giữa theo cột; tách ra hai đầu theo hàng; dồn vào giữa theo hàng. Khi tách/dồn về giữa không chuyển quân qua nửa còn lại, trục lẻ giữ riêng hàng/cột giữa.
-- Chọn cỡ trước khi chơi: 16×9, 6×8 hoặc 8×6. Xoay màn hình không đổi bàn. Cỡ bàn và phiên bản luật có kỷ lục riêng.
+- Chọn cỡ trước khi chơi: 16×9, 6×8 hoặc 8×6. Xoay màn hình không đổi bàn. Thành tích ở trên thiết bị hiện tại, tách theo đúng cỡ đã chơi và phiên bản luật.
+
+## Khung và sổ thành tích độc lập
+
+- Khung là giao diện chuyên biệt: ô hiện tại và bàn là trọng tâm; chỉ đặt số bàn, giờ, điểm, trạng thái và các lệnh chơi ở trong khung. Điều hướng chung của website không quản lý bàn, timer, overlay hay kỷ lục. Nền minh họa, trạng thái cặp và thao tác bàn phím/scroll nằm trong CSS/controller riêng.
+- Mục **Phá đảo** giữ điểm cao nhất trong các ván hoàn tất chín bàn. Mục **Ván thua xa nhất** giữ ván thua đi xa nhất (ưu tiên số bàn đã qua, rồi mới đến điểm). Không ghi giữa ván, không tính khi người chơi hủy/tự chọn kết thúc để chơi lại. Không nhập tên hay gửi thành tích. Nếu trình duyệt không cho lưu, vẫn chơi được, không giả báo đã lưu.
+- Sơ đồ lưu mới v2 theo layout/ruleset, không đọc hay nhập kỷ lục cũ. Các game khác giữ nguyên dữ liệu.
 
 ## Ranh giới thiết kế và kiểm thử
 

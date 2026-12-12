@@ -3,4 +3,4 @@ export { GENERATOR_VERSION, INITIAL_HINTS, INITIAL_SHUFFLES, LAYOUTS, PAIR_POINT
 export { applyGravity, findLink, findPair, removePair, verifyWitness } from './board.js';
 export { adjacentFallback, buildShuffle, generateBoard } from './generator.js';
 export { createGame, formatClock, reduceGame, remainingMs } from './game.js';
-export { personalBestKey, readPersonalBest, writePersonalBest } from './records.js';
+export { campaignRecordKey, readCampaignRecords, writeCampaignResult } from './records.js';

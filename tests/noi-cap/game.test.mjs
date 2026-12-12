@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  buildShuffle, createGame, findLink, findPair, formatClock, LAYOUTS, PAIR_POINTS, personalBestKey,
-  readPersonalBest, reduceGame, remainingMs, ROUND_MS, STAGES, writePersonalBest,
+  buildShuffle, createGame, findLink, findPair, formatClock, LAYOUTS, PAIR_POINTS,
+  reduceGame, remainingMs, ROUND_MS, STAGES,
 } from '../../src/features/noi-cap/index.js';
 
 const layoutId = 'compact-6x8';
@@ -204,32 +204,4 @@ test('no legal pair freezes a parity-valid board; recovery does not silently res
   assert.equal(dispatch(stuck, 'END_RUN', 1300).phase, 'lost-stuck');
   const stillPlayable = { ...fresh(), shufflesLeft: 0 };
   assert.equal(match(stillPlayable, stillPlayable.witness[0], 10).phase, 'playing');
-});
-
-test('personal best is local, strict, layout-scoped, score-first and safe on storage failures', () => {
-  const values = new Map([['tobirift-memory-best', '{"foreign":true}']]);
-  const storage = { getItem: k => values.get(k) ?? null, setItem: (k, v) => values.set(k, v) };
-  const id = layoutId;
-  const key = personalBestKey(id);
-  assert.equal(key, 'tobirift:noi-cap:best:v1:compact-6x8');
-  assert.equal(personalBestKey('invalid'), null);
-  for (const corrupted of ['wat', 'null', '"3"', '{"schemaVersion":2,"score":1,"stagesCleared":1}',
-    '{"schemaVersion":1,"score":9999999,"stagesCleared":1}', '{"schemaVersion":1,"score":-1,"stagesCleared":0}',
-    '{"schemaVersion":1,"score":1,"stagesCleared":10}', '{"schemaVersion":1,"score":1.2,"stagesCleared":0}']) {
-    values.set(key, corrupted);
-    assert.equal(readPersonalBest(storage, id), null);
-  }
-  const r = (score, stagesCleared) => ({ schemaVersion: 1, score, stagesCleared });
-  assert.deepEqual(writePersonalBest(storage, id, r(400, 5)), r(400, 5));
-  assert.deepEqual(writePersonalBest(storage, id, r(399, 9)), r(400, 5));
-  assert.deepEqual(writePersonalBest(storage, id, r(400, 6)), r(400, 6));
-  assert.deepEqual(writePersonalBest(storage, id, r(401, 4)), r(401, 4));
-  assert.deepEqual(readPersonalBest(storage, id), r(401, 4));
-  assert.equal(readPersonalBest(storage, 'compact-8x6'), null);
-  assert.equal(readPersonalBest(storage, 'full-16x9'), null);
-  assert.equal(values.get('tobirift-memory-best'), '{"foreign":true}');
-  const disabled = { getItem() { throw Error('security'); }, setItem() { throw Error('quota'); } };
-  assert.equal(readPersonalBest(disabled, id), null);
-  assert.equal(writePersonalBest(disabled, id, r(50, 1)), null);
-  assert.equal(writePersonalBest(storage, id, r(7345, 9)).score, 401);
 });

@@ -2,7 +2,7 @@ import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import {
   LAYOUTS, STAGES, RULESET_VERSION, ROUND_MS, createGame, reduceGame, remainingMs, formatClock,
-  buildShuffle, readPersonalBest, writePersonalBest,
+  buildShuffle, readCampaignRecords, writeCampaignResult,
 } from '../features/noi-cap/index.js';
 import { getTileArt, NOI_CAP_SOUNDS } from '../features/noi-cap/art.js';
 
@@ -20,6 +20,8 @@ const start = byId('game-start');
 const primary = byId('game-confirm');
 const secondary = byId('game-alternate');
 const help = byId('game-help');
+const ledger = byId('game-ledger');
+const records = byId('game-records');
 const sound = byId('game-sound');
 const fullscreen = byId('game-fullscreen');
 const shuffle = byId('game-shuffle');
@@ -34,14 +36,14 @@ const compactDefault = window.matchMedia('(max-width: 790px), (max-height: 500px
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const scoreFormatter = new Intl.NumberFormat('vi-VN');
 const cells = [];
-const recordCache = new Map();
-const memoryStorage = new Map();
+
 
 initThemeToggle();
 restoreLibraryReturn(libraryReturn);
 
 let state = createGame();
 let menu = null;
+let menuOrigin = null;
 let soundOn = true;
 let actionPrimary;
 let actionSecondary;
@@ -55,6 +57,7 @@ let displayedStatus;
 let worker;
 let workerJob = null;
 let fullscreenOrigin = null;
+let recordWriteStatus = null;
 
 const GRAVITY_TEXT = {
   fixed: 'Đứng yên',
@@ -89,35 +92,29 @@ function browserStorage() {
   try { return window.localStorage; } catch { return null; }
 }
 
-function sessionStorageAdapter() {
-  return {
-    getItem(key) {
-      try { return memoryStorage.get(key) ?? browserStorage()?.getItem(key); } catch { return memoryStorage.get(key); }
-    },
-    setItem(key, value) {
-      memoryStorage.set(key, value);
-      try { browserStorage()?.setItem(key, value); } catch {}
-    },
-  };
+const layoutNames = { 'full-16x9': 'Đầy đủ', 'compact-6x8': 'Gọn', 'compact-8x6': 'Gọn' };
+
+function rememberResult(action) {
+  if (action.type === 'START' || action.type === 'REPLAY') recordWriteStatus = null;
+  if (action.type === 'END_RUN' || !['campaign-complete', 'lost-timeout', 'lost-stuck'].includes(state.phase)) return;
+  const { layoutId, phase, score, stagesCleared } = state;
+  recordWriteStatus = writeCampaignResult(browserStorage(), layoutId, { phase, score, stagesCleared }).writeStatus;
 }
 
-const recordStorage = sessionStorageAdapter();
-
-function rememberResult() {
-  if (state.phase !== 'campaign-complete' && !state.phase.startsWith('lost-')) return;
-  const { layoutId, score, stagesCleared } = state;
-  recordCache.set(layoutId, writePersonalBest(recordStorage, layoutId, { score, stagesCleared }));
+function formatRecord(result) {
+  return result ? scoreFormatter.format(result.score) + ' điểm · ' + result.stagesCleared + '/' + STAGES.length + ' bàn' : 'Chưa có';
 }
 
-function bestFor(layoutId) {
-  if (!recordCache.has(layoutId)) recordCache.set(layoutId, readPersonalBest(recordStorage, layoutId));
-  return recordCache.get(layoutId);
+function displayRecords(layoutId) {
+  const snapshot = readCampaignRecords(browserStorage(), layoutId);
+  changeText(byId('best'), formatRecord(snapshot.completed));
+  changeText(byId('unfinished-best'), formatRecord(snapshot.unfinished));
+  changeText(byId('ledger-note'), snapshot.storageStatus === 'unavailable' || recordWriteStatus === 'unavailable'
+    ? 'Không thể lưu trên trình duyệt này.'
+    : snapshot.storageStatus === 'corrupt'
+      ? 'Dữ liệu cũ không đọc được. Ván mới vẫn lưu bình thường.'
+      : 'Chỉ lưu trên thiết bị này, riêng theo cỡ bàn.');
 }
-
-function recordPlay() {
-  try { browserStorage()?.setItem('tobirift-noi-cap-last-played', String(Date.now())); } catch {}
-}
-
 function playSound(name) {
   if (!soundOn || !NOI_CAP_SOUNDS[name]) return;
   try {
@@ -141,7 +138,7 @@ function refreshLayoutChoice() {
   const { cols, rows } = LAYOUTS[compactId()];
   byId('compact-size').textContent = cols + ' × ' + rows;
   board.dataset.layout = chosenLayout();
-  byId('best').textContent = scoreFormatter.format(bestFor(chosenLayout())?.score ?? 0);
+
 }
 
 function setStatus(message) {
@@ -352,6 +349,17 @@ function drawRoute() {
 }
 
 function viewFor() {
+  if (menu === 'records') {
+    const id = state.phase === 'ready' ? chosenLayout() : state.layoutId;
+    const { cols, rows } = LAYOUTS[id];
+    return {
+      title: 'Bảng thành tích',
+      detail: layoutNames[id] + ' · ' + cols + ' × ' + rows,
+      ledgerId: id,
+      first: 'Đóng',
+      onFirst: closeMenu,
+    };
+  }
   if (menu === 'help') return {
     title: 'Cách chơi',
     detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, có thể đi vòng ngoài mép. Dùng phím mũi tên và Enter để chơi bằng bàn phím.',
@@ -360,7 +368,7 @@ function viewFor() {
   };
   if (menu === 'confirm') return {
     title: 'Chơi lại từ đầu?',
-    detail: 'Ván hiện tại sẽ kết thúc. Kỷ lục đã lưu vẫn được giữ.',
+    detail: 'Ván hiện tại sẽ kết thúc. Thành tích đã lưu vẫn được giữ.',
     first: 'Chơi lại',
     onFirst: restart,
     other: 'Đóng',
@@ -407,7 +415,8 @@ function viewFor() {
 function resultView(title) {
   return {
     title,
-    detail: 'Điểm: ' + scoreFormatter.format(state.score) + ' · Qua ' + state.stagesCleared + '/' + STAGES.length + ' bàn.',
+    detail: 'Ván này · ' + scoreFormatter.format(state.score) + ' điểm · Qua ' + state.stagesCleared + '/' + STAGES.length + ' bàn',
+    ledgerId: state.layoutId,
     first: 'Chơi lại',
     onFirst: restart,
     other: 'Về thư viện',
@@ -425,6 +434,8 @@ function renderPanel(view) {
   const opening = state.phase === 'ready' && !menu;
   changeText(byId('panel-title'), view.title);
   changeText(byId('panel-detail'), view.detail);
+  ledger.hidden = !view.ledgerId;
+  if (view.ledgerId) displayRecords(view.ledgerId);
   layoutChoice.hidden = !opening;
   start.hidden = !opening;
   start.disabled = false;
@@ -447,7 +458,6 @@ function render() {
   board.setAttribute('aria-busy', String(Boolean(state.transition || state.shuffleRequest)));
   byId('stage').textContent = (state.stageIndex ?? 1) + '/' + STAGES.length;
   byId('score').textContent = scoreFormatter.format(state.score ?? 0);
-  byId('best').textContent = scoreFormatter.format(bestFor(ready ? chosenLayout() : state.layoutId)?.score ?? 0);
   byId('hints-left').textContent = String(state.hintsLeft);
   byId('shuffles-left').textContent = String(state.shufflesLeft);
   setClock();
@@ -469,7 +479,7 @@ function render() {
   shuffle.disabled = (state.phase !== 'playing' || Boolean(menu) || Boolean(state.transition) || state.shufflesLeft < 1);
   changeText(shuffle.querySelector('.nc-tool-text'), state.shuffleRequest ? 'Hủy đổi' : 'Đổi ô');
   pause.disabled = !playable;
-  help.disabled = Boolean(state.transition) || Boolean(state.shuffleRequest);
+  records.disabled = help.disabled = Boolean(state.transition) || Boolean(state.shuffleRequest);
   replay.disabled = ready || Boolean(state.transition);
   shuffle.setAttribute('aria-busy', String(Boolean(state.shuffleRequest)));
   if (!state.notice) setStatus('');
@@ -540,9 +550,8 @@ function command(action, focus = null) {
   const ownedVisible = active && frame.contains(active) && visibleWithin(active, oldIndex >= 0 ? scroll : null);
   const priorOverlay = viewFor();
   state = reduceGame(state, action, performance.now());
-  if (action.type === 'START' && previous.phase === 'ready' && state.phase === 'playing') recordPlay();
   if (state === previous && !focus) return;
-  if (state.phase !== previous.phase) rememberResult();
+  if (state.phase !== previous.phase) rememberResult(action);
   if (action.type === 'SELECT') {
     if (state.transition && state.transition !== previous.transition) {
       playSound(state.phase === 'stage-clear' || state.phase === 'campaign-complete' ? 'clear' : 'link');
@@ -567,16 +576,18 @@ function command(action, focus = null) {
 }
 
 function closeMenu() {
-  menu = null;
+  const origin = menuOrigin;
+  menu = menuOrigin = null;
   render();
-  if (state.phase === 'ready') focusButton(start);
+  if (state.phase === 'ready') focusButton(origin ?? start);
   else if (!panel.hidden) focusButton(primary.hidden ? secondary : primary);
   else focusButton(help);
 }
 
-function openMenu(next) {
+function openMenu(next, opener) {
   if (state.transition || state.shuffleRequest) return;
   menu = next;
+  menuOrigin = opener;
   if (state.phase === 'playing') command({ type: 'PAUSE', reason: next === 'help' ? 'guide' : 'manual' }, 'panel');
   else {
     render();
@@ -585,7 +596,7 @@ function openMenu(next) {
 }
 
 function restart() {
-  menu = null;
+  menu = menuOrigin = null;
   command({ type: 'REPLAY' }, 'start');
   scroll.scrollTop = 0;
   scroll.scrollLeft = 0;
@@ -651,11 +662,12 @@ panel.addEventListener('keydown', (event) => {
 });
 primary.addEventListener('click', () => actionPrimary?.());
 secondary.addEventListener('click', () => actionSecondary?.());
-help.addEventListener('click', () => openMenu('help'));
+help.addEventListener('click', () => openMenu('help', help));
+records.addEventListener('click', () => openMenu('records', records));
 hint.addEventListener('click', () => command({ type: 'HINT' }));
 shuffle.addEventListener('click', () => state.shuffleRequest ? cancelShuffle() : requestShuffle());
 pause.addEventListener('click', () => command({ type: 'PAUSE', reason: 'manual' }, 'panel'));
-replay.addEventListener('click', () => openMenu('confirm'));
+replay.addEventListener('click', () => openMenu('confirm', replay));
 
 sound.addEventListener('click', () => {
   soundOn = !soundOn;
