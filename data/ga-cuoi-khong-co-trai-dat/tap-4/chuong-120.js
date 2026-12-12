@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh đem bìa tuyến cất, để tờ của con lên bàn khi cô tự mở. Trong sơ đồ ngày mai vẫn chưa có nhà, Uyên vẫn không trở lại từ bản ghi, và tám trăm người còn một chặng dài phải chọn. Nhưng lịch đã có người mở; tối nay, phần còn lại trên bàn là tờ giấy của An, chờ chính tay cô mở ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cầm biên xác nhận giờ xét và chờ người trực kiểm lần cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

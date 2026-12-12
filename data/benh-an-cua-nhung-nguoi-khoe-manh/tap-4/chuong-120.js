@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thu tắt đèn ở bàn ngoài sau khi quầy đã ghi xong ngày mai. Chỗ dự phòng vẫn trống, và sự trống ấy là điều giữ cho lời hứa ngoài cửa không đi xa hơn người thực đứng sau nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu dán lại góc tờ thông báo ngoài cửa khi một người đến đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
