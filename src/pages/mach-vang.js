@@ -448,7 +448,6 @@ function render() {
   const seconds = Math.ceil(remaining);
   const goal = goals[round];
   $('round').textContent = String(round+1).padStart(2,'0');
-  $('best').textContent = money(best);
   $('score').textContent = money(score);
   $('clock').textContent = '00:' + String(seconds).padStart(2,'0');
   $('clock').dataset.low = seconds <= 10;
