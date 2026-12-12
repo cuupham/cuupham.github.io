@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thoa nhận nửa củ, tự cất tờ nháp. Chị chọn đường hỏi riêng về việc lời mình sẽ được dùng, còn Duyên giữ cả bản bất lợi để đem tới đúng nơi. Túc dọn bàn khi hết giờ, không giữ bản nào làm kỷ niệm buổi mạng người gọi tên bắt đầu có hình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thoa ghi những khoảng mình nhớ được, còn Miên chỉ chỗ phân biệt ngày chắc với ngày ước lượng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

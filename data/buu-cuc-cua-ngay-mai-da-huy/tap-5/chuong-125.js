@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô ngồi lại cạnh ông. Ba câu vẫn nguyên, nhưng một việc đã đổi: từ giờ khi đọc câu có tên cha, cô còn phải nghe người cha đang ở trước mặt đáp. Câu dặn chỉ giữ được quyền hỏi, không giữ sẵn một người để cô mang đi qua lần sáng nào khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi lại cạnh cha để nghe ông trả lời về lời dặn đã đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

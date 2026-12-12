@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh kéo tờ mới xuống thêm một hàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo đặt bút xuống rồi đẩy tờ đang viết sang trước mặt Tâm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

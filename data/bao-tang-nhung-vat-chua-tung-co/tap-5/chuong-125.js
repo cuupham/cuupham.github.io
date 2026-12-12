@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh nhìn lần cuối đoạn chân còn lộ. Không có một phép chữa nào được hứa, cũng không có người vừa bị quy lỗi để làm căn phòng dễ thở. Cái được giữ lại hôm nay là bề mặt chưa bị lau và đường đi tới lần quan sát kế tiếp; hũ không phải chịu thêm một bàn tay để đổi lấy câu kết rõ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch125.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư quan sát lần cuối phần chân hũ còn lộ, không chạm vào bề mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch125-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
