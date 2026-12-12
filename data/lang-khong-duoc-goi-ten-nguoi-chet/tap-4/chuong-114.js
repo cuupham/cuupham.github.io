@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra khỏi cửa, Thêu đếm phần công vừa nhận, cất riêng với khoản còn từ trước. Cô đã có thêm tiền thật và một mặt giấy chưa nhận. Cái mép cuối của buổi thuê khiến cô có thể bước về nhà Đào mà không để lại một lời sẽ chép hết cho ông giữ sổ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chép lại dòng vừa sửa trong khi Sản cùng đối với bản đang dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
