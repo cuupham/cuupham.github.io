@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị gấp giấy chậm hơn lúc đến. Trước khi ra, Duyên xin sửa buổi liên hệ vì nhớ hôm đó phải lấy lương. Miên đổi ngay trên hai bản. Việc đầu tiên căn phòng nhận được sáng ấy chưa phải một tên gọi mới, mà là lời hẹn không bắt người ở bỏ thêm tiền để chứng minh mình có mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên mời Duyên ngồi ở bàn tiếp nhận để nói rõ việc xin xác minh phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

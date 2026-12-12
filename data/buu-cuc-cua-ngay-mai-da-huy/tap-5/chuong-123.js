@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô cảm ơn. Khi anh xoay ghế về chỗ cũ sau khi nhìn khoảng chân, cái xe vẫn chưa có vành và lời kể vẫn chưa được chứng. Nhưng từ giờ, nếu cô gọi anh vì sợ một buổi sáng khác, anh đã biết để hỏi cô đang dựa vào điều gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần xoay ghế về chỗ cũ, chiếc xe chưa có vành vẫn nằm trong gian.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

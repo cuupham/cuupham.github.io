@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người chờ ở cửa bước vào. Hảo và Tâm nhường lối, mang theo một ví dụ có thể lần đủ từ chỗ cũ sang chỗ mới. Ví dụ ấy chứng minh một tờ có thể đi qua cửa, nhưng không tự nó đưa mục Đê Mù qua cùng cánh cửa. Trên bản sao mục đang tìm, họ còn cần chính đường nối ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo và Tâm nhường lối cho người chờ bước vào kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

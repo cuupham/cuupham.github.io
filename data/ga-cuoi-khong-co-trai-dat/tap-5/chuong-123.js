@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh hỏi cô có muốn xem sơ đồ sau bữa không. Cô nói hôm nay muốn ra góc cửa sổ cùng bạn học, mai sẽ nghe anh kể điều đã kiểm thật. Kha cất bản giá riêng khỏi bản đồ. Lần đầu trong buổi, anh không thấy mình cần biến một lời từ chối nhỏ thành nguy cơ cả chặng đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn ảnh tấm biển cạnh cửa sổ khi nghe phạm vi được phép quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

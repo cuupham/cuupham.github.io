@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô gửi lời xác nhận cuối rồi đóng cuộc gọi. Trên bàn, hai bản nguồn đứng cạnh nhau mà không nhập thành một. Khoảng trắng giữa chúng đã được cả hai nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kết thúc cuộc gọi, hai bản nguồn vẫn để riêng trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
