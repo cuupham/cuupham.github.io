@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa trạm, một vạt áo phơi của ai đó đổi mặt rồi nằm yên. Cô nhìn một lúc, không dùng nó để kết luận cho yên núi. Trong bản gửi kho, mũi tên đã bớt đi một lời hứa; những giờ đọc thật vẫn còn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn vạt áo phơi đổi mặt ngoài cửa trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

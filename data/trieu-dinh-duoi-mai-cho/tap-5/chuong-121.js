@@ -23,3 +23,18 @@ export const CHUONG = {
     "Vân chưa biết đồng ấy về tay ai. Anh bước tới một bước, hỏi người vừa nói có thấy chỗ trao tay. Người nọ chỉ nhớ chiếc sọt được đưa lên trước, sau đó có người đứng dưới tay đưa lên một đồng. Anh nhờ người ấy chỉ xem người có sọt đang đi về lối nào. Người nọ nhìn qua cửa, bảo hình như bà còn ngồi vá quai dưới mái. Anh đứng đợi người nọ đi rồi quay lại xin một dòng vào mép bản mình, đủ để nhớ câu đã nghe và chỗ cần hỏi. Anh vừa có được một đầu mục. Đồng tiền ở dưới bậc thuộc về một câu hỏi khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân nhấc bút trước khi nối dòng vừa đọc với câu cũ trên bản chép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

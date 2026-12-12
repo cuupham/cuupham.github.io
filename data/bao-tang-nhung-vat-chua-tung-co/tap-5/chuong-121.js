@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi họ ra ngoài, chồng hộp đã nằm ở nơi chủ chỉ. Chỗ đứng cạnh giá thấp được giữ trống cho lượt làm việc đã nhận, chưa có món nào di chuyển. Bảo quản tạm bắt đầu bằng một khoảng có người chịu giữ, cùng tiền chuẩn bị đã nhận thật, trước khi bắt đầu bằng bàn tay nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dừng ở cửa kho khi chồng hộp rỗng còn gần lối tới giá thấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
