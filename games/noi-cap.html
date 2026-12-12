@@ -20,7 +20,7 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
   <script>
-    var tobiriftTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var tobiriftTheme = 'dark';
     try {
       var savedTheme = localStorage.getItem('tobirift-theme');
       if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
@@ -32,9 +32,10 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=63482f902069">
-  <script type="module" src="/src/pages/noi-cap.js?v=540af6fd19fb"></script>
+  <link rel="stylesheet" href="/assets/styles/noi-cap-theme.css?v=6950ca39d867">
+  <script type="module" src="/src/pages/noi-cap.js?v=40dcc4605bd1"></script>
 </head>
-<body>
+<body class="noi-cap-theme">
   <svg class="nc-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="nc-bulb" viewBox="0 0 24 24"><path d="M10 19h4m-3 3h2m-4-6c0-2.6-3-3.5-3-7a6 6 0 1 1 12 0c0 3.5-3 4.4-3 7z"></path></symbol>
     <symbol id="nc-shuffle" viewBox="0 0 24 24"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c5 0 7-12 12-12h3m-4-4 4 4-4 4"></path></symbol>
@@ -50,7 +51,6 @@
   <header class="site-header shell">
     <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
     <nav class="site-nav" aria-label="Điều hướng chính">
-      <a href="/">Trang chủ</a>
       <a href="/truyen/">Truyện</a>
       <a href="/games/" aria-current="page">Game</a>
       <a href="/bai-viet/">Bài viết</a>
@@ -66,25 +66,28 @@
             <svg width="24" height="24" aria-hidden="true"><use href="#nc-spark"></use></svg>
             <h1 id="game-title">Nối Linh Thú</h1>
           </div>
+        </header>
+        <div class="nc-hud" role="group" aria-label="Thông tin ván chơi">
+          <div class="nc-stat"><span>Bàn</span><span id="stage">1/9</span></div>
+          <div class="nc-stat"><span>Điểm</span><span id="score">0</span></div>
+          <div class="nc-stat"><span>Thời gian</span><span id="time">9:36</span></div>
+        </div>
+        <div class="nc-time-track" aria-hidden="true"><span id="time-bar"></span></div>
+        <aside class="nc-controls">
+          <h2>Điều khiển</h2>
+          <div class="nc-tools" role="group" aria-label="Điều khiển ván chơi">
+            <button id="game-hint" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-bulb"></use></svg><span>Gợi ý</span><span class="nc-badge" id="hints-left">3</span></button>
+            <button id="game-shuffle" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-shuffle"></use></svg><span class="nc-tool-text">Đổi ô</span><span class="nc-badge" id="shuffles-left">10</span></button>
+            <button id="game-pause" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-pause"></use></svg><span>Tạm dừng</span></button>
+            <button id="game-replay" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-reset"></use></svg><span>Chơi lại</span></button>
+          </div>
           <div class="nc-quick" role="group" aria-label="Tùy chọn">
             <button id="game-records" type="button" class="nc-icon-button" aria-label="Bảng thành tích" title="Bảng thành tích"><svg aria-hidden="true"><use href="#nc-medal"></use></svg></button>
             <button id="game-help" type="button" class="nc-icon-button" aria-label="Cách chơi" title="Cách chơi"><svg aria-hidden="true"><use href="#nc-info"></use></svg></button>
             <button id="game-sound" type="button" class="nc-icon-button" aria-label="Âm thanh" aria-pressed="true" title="Âm thanh"><svg aria-hidden="true"><use href="#nc-sound"></use></svg></button>
             <button id="game-fullscreen" type="button" class="nc-icon-button" aria-label="Toàn màn hình" aria-pressed="false" title="Toàn màn hình" hidden><svg aria-hidden="true"><use href="#nc-fullscreen"></use></svg></button>
           </div>
-        </header>
-        <div class="nc-hud" role="group" aria-label="Thông tin ván chơi">
-          <div class="nc-stat"><span>Bàn</span><span id="stage">1/9</span></div>
-          <div class="nc-stat"><span>Điểm</span><span id="score">0</span></div>
-          <div class="nc-stat"><span>Còn</span><span id="time">9:36</span></div>
-        </div>
-        <div class="nc-time-track" aria-hidden="true"><span id="time-bar"></span></div>
-        <div class="nc-tools" role="group" aria-label="Điều khiển ván chơi">
-          <button id="game-hint" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-bulb"></use></svg><span>Gợi ý</span><span class="nc-badge" id="hints-left">3</span></button>
-          <button id="game-shuffle" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-shuffle"></use></svg><span class="nc-tool-text">Đổi ô</span><span class="nc-badge" id="shuffles-left">10</span></button>
-          <button id="game-pause" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-pause"></use></svg><span>Tạm dừng</span></button>
-          <button id="game-replay" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-reset"></use></svg><span>Chơi lại</span></button>
-        </div>
+        </aside>
         <div class="nc-surface" id="play-area" data-phase="ready">
           <div class="nc-round" id="round-info">
             <span id="gravity-label">Đứng yên</span>
@@ -102,7 +105,10 @@
             </div>
             <div class="nc-stage-panel" id="game-panel">
               <div class="nc-panel">
-                <span class="nc-panel-crest" aria-hidden="true"><svg><use href="#nc-spark"></use></svg></span>
+                <span class="nc-panel-crest" aria-hidden="true">
+                  <svg class="nc-crest-start"><use href="#nc-spark"></use></svg>
+                  <svg class="nc-crest-pause"><use href="#nc-pause"></use></svg>
+                </span>
                 <h2 id="panel-title">Mở đường cho linh thú</h2>
                 <p id="panel-detail">Nối hai linh thú giống nhau qua tối đa hai góc. Vượt đủ chín bàn.</p>
                 <div class="nc-ledger" id="game-ledger" hidden>
