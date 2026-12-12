@@ -6,7 +6,6 @@
 .articles-intro { margin: 0 0 var(--space-3); color: var(--muted); font-size: clamp(1.0625rem, 2vw, 1.25rem); line-height: 1.6; }
 
 .article-library-controls {
-  --library-accent: #23548c;
   margin-block-end: var(--space-3);
   padding: var(--space-2);
   border: 1px solid var(--story-card-line);
@@ -14,59 +13,31 @@
   background: var(--library-panel);
   box-shadow: var(--story-card-shadow);
 }
-[data-theme="dark"] .article-library-controls { --library-accent: #a3caff; }
-.article-library-search { max-width: 27.5rem; margin: 0 auto var(--space-2); }
-.article-library-search input,
-.article-library-filters button {
+.article-library-search { max-width: 27.5rem; margin: 0 0 var(--space-2); }
+.article-library-search input {
+  width: 100%;
   min-height: var(--touch);
+  padding-inline: .75rem;
   border: 1px solid var(--control-line);
+  border-radius: .75rem;
   background: var(--surface);
   color: var(--ink);
   font: inherit;
 }
-.article-library-search input { padding-inline: .75rem; border-radius: .75rem; }
-.article-library-search input { width: 100%; }
 .article-library-search input::placeholder { color: var(--muted); }
-.article-library-options,
-.article-library-filters,
-.article-library-sort {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-1);
-  font-size: .875rem;
-}
-.article-library-options { justify-content: space-between; gap: .75rem var(--space-2); }
-.article-library-category { min-width: 0; flex: 1 1 26rem; }
-#article-category-label { margin: 0 0 var(--space-1); color: var(--muted); font-weight: 400; }
-.article-library-filters button {
-  --chip-edge: color-mix(in srgb, var(--ink) 28%, var(--surface));
-  --chip-top: color-mix(in srgb, white 9%, var(--surface));
-  --chip-face: var(--surface);
-  padding: var(--chip-padding);
-  border-color: var(--chip-border, var(--control-line));
-  border-radius: var(--radius-pill);
-  background: var(--chip-face);
-  background-image: linear-gradient(var(--chip-top), var(--chip-face));
-  box-shadow: inset 0 1px rgb(255 255 255 / .22), 0 2px 0 var(--chip-edge), 0 4px 7px rgb(0 0 0 / .14);
-}
-@media (hover: hover) {
-  .article-library-filters button:hover { border-color: var(--accent); }
-}
-.article-library-filters button:focus-visible { outline-offset: -3px; }
-.article-library-filters button[aria-pressed="true"] {
-  --chip-edge: var(--library-accent);
-  --chip-border: var(--library-accent);
-  --chip-top: color-mix(in srgb, var(--library-accent) 8%, var(--surface));
-  --chip-face: color-mix(in srgb, var(--library-accent) 15%, var(--surface));
-  color: var(--library-accent);
-  font-weight: 400;
-}
-.article-library-filters button:active {
-  box-shadow: inset 0 2px 4px rgb(0 0 0 / .2);
-}
-.article-library-sort { color: var(--muted); }
 .article-library-results { margin: .75rem 0 0; color: var(--muted); font-size: .875rem; }
+.article-date-group + .article-date-group { margin-block-start: var(--space-4); }
+.article-date-heading {
+  margin: 0 0 var(--space-2);
+  padding-block-end: .5rem;
+  border-block-end: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: var(--weight-ui, 600);
+}
+@media (min-width: 80rem) {
+  .article-feed .article-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 
 .article-list {
   display: grid;
@@ -333,18 +304,6 @@
   .article-related .article-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .article-card-meta .release-date { display: inline; }
-
-.article-library-search { margin-inline: 0; }
-.article-library-options { align-items: start; }
-@media (max-width: 47.99rem) {
-  .article-library-options { display: grid; grid-template-columns: minmax(0, 1fr); }
-  .article-library-filters { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; padding: .25rem; margin: -.25rem; }
-  .article-library-filters button { flex: 0 0 auto; white-space: nowrap; }
-  .article-card-body { padding: 1.25rem; grid-template-rows: auto 1fr auto; }
-  .article-card-title { -webkit-line-clamp: 3; line-clamp: 3; }
-  .article-card-meta .release-date { display: block; margin-bottom: .375rem; }
-  .article-meta-separator { display: none; }
-}
 
 .article-library-summary {
   display: flex;

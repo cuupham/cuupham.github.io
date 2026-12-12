@@ -56,11 +56,15 @@ export async function mountCollection(config, { results, empty, filter = () => t
     state = paginate(ordered, config.pageSize, reset ? 1 : url.searchParams.get('page'));
     url.searchParams.set('page', String(state.page));
     if (url.href !== location.href) history[push ? 'pushState' : 'replaceState'](null, '', url);
-    list.replaceChildren(...state.items.map(item => {
-      const card = context === undefined ? config.card(item) : config.card(item, context);
-      card.dataset.itemId = item.id;
-      return card;
-    }));
+    if (config.renderItems) {
+      list.replaceChildren(...config.renderItems(state.items, context));
+    } else {
+      list.replaceChildren(...state.items.map(item => {
+        const card = context === undefined ? config.card(item) : config.card(item, context);
+        card.dataset.itemId = item.id;
+        return card;
+      }));
+    }
     const first = state.total ? (state.page - 1) * config.pageSize + 1 : 0;
     const last = Math.min(state.page * config.pageSize, state.total);
     status.textContent = state.total ? `${state.total} ${config.label} · Hiển thị ${first}–${last}` : `0 ${config.label}`;

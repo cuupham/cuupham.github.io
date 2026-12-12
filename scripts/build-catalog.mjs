@@ -40,7 +40,7 @@ console.log(`Story meta: ${STORIES.length} stories, ${Object.values(chapters).re
 // failure when the generated file goes stale.
 const { ARTICLES } = await import('../data/articles.js');
 // Pilot one static article only. The authored body above remains the source of truth.
-const pilotId = 'lam-viec-tap-trung';
+const pilotId = 'tin-cong-nghe';
 const pilot = ARTICLES.find(({ id }) => id === pilotId);
 if (!pilot || pilot.loadLede || !Array.isArray(pilot.body) || !pilot.body.length ||
     !pilot.body.every(block => typeof block === 'string')) {
@@ -79,17 +79,17 @@ console.log(`Article meta: ${ARTICLES.length} articles`);
 
 const { COLLECTIONS } = await import('../src/features/catalog/collections.js');
 const { sortedItems } = await import('../src/features/catalog/engine.js');
-const { articleMarkup } = await import('../src/features/catalog/article-card.js');
+const { articleFeedMarkup } = await import('../src/features/catalog/article-card.js');
 const { STORY_OVERVIEW } = await import('../data/story-overview.js');
 const path = new URL('../bai-viet/index.html', import.meta.url);
 const html = readFileSync(path, 'utf8');
 const config = COLLECTIONS.articles;
 const items = sortedItems(config);
 const output = `<!-- catalog-static:start -->
-    <ul class="article-list">${items.slice(0, config.pageSize).map(articleMarkup).join('\n')}</ul>
+    <div class="article-feed">${articleFeedMarkup(items.slice(0, config.pageSize))}</div>${items.length > config.pageSize ? `
     <noscript><p>Bật JavaScript để tìm kiếm và phân trang. Các bài viết còn lại:</p>
-      <ul class="article-list">${items.slice(config.pageSize).map(articleMarkup).join('\n')}</ul>
-    </noscript>
+    ${articleFeedMarkup(items.slice(config.pageSize))}
+    </noscript>` : ''}
     <!-- catalog-static:end -->`;
 const next = html.replace(/<!-- catalog-static:start -->[\s\S]*?<!-- catalog-static:end -->/, output);
 // L2-P2-17: nếu cặp marker biến mất, replace trên là no-op và --check vẫn
