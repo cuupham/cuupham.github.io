@@ -559,7 +559,10 @@ export function createPortalScene(welcome) {
     // On narrow screens, the foreground continues behind the controls.
     const viewY = portrait.matches ? 941 - halfHeight : Math.max(507, origin[1] - halfHeight + 24);
     const figureScale = Math.min(standingScale, (2 * halfHeight - 58) / frontFoot[1]);
-    const dpr = Math.min(devicePixelRatio,2);
+    // Bound the backing buffer when the full-height portrait scene is painted
+    // every frame on a high-density screen.
+    const maxDpr = portrait.matches ? Math.max(1, Math.sqrt(740_000 / (width * height))) : 2;
+    const dpr = Math.min(devicePixelRatio, 2, maxDpr);
     layout = { width,height,scale,figureScale,view:[origin[0],viewY],dpr };
     canvas.width = Math.round(width*dpr);
     canvas.height = Math.round(height*dpr);
