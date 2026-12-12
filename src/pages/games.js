@@ -1,5 +1,5 @@
-import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js?v=b50119af5c5d';
-import { gameThumb } from '../features/catalog/game-card.js?v=c81695067b26';
+import { GAMES_COLLECTION, featuredGame } from '../features/catalog/games-collection.js?v=ebae2d9d4d81';
+import { gameThumb } from '../features/catalog/game-card.js?v=47ef7bf8a44c';
 import { mountLibrary } from '../features/catalog/library-controls.js?v=1471eb756667';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 
