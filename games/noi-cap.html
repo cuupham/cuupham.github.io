@@ -31,8 +31,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
-  <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=5adb777340fd">
-  <script type="module" src="/src/pages/noi-cap.js?v=322770d5b59c"></script>
+  <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=63482f902069">
+  <script type="module" src="/src/pages/noi-cap.js?v=d98e58a39f97"></script>
 </head>
 <body>
   <svg class="nc-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -88,6 +88,9 @@
         <div class="nc-surface" id="play-area" data-phase="ready">
           <div class="nc-round" id="round-info">
             <span id="gravity-label">Đứng yên</span>
+            <div class="nc-feedback">
+              <p id="game-status" role="status"></p>
+            </div>
             <span id="pairs-left">Đang chờ</span>
           </div>
           <div class="nc-board-slot">
@@ -116,9 +119,6 @@
                 </div>
               </div>
             </div>
-          </div>
-          <div class="nc-feedback">
-            <p id="game-status" role="status"></p>
           </div>
         </div>
       </div>

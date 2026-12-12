@@ -16,6 +16,7 @@ const field = byId('board-field');
 const scroll = byId('board-scroll');
 const line = byId('match-line');
 const panel = byId('game-panel');
+const panelContent = panel.querySelector('.nc-panel');
 const start = byId('game-start');
 const primary = byId('game-confirm');
 const secondary = byId('game-alternate');
@@ -422,6 +423,18 @@ function changeText(el, text) {
 
 function renderPanel(view) {
   panel.hidden = !view;
+  // These panels don't lock the page. Give them a name and keep dismissal
+  // available after a player tabs outside, without trapping other page tools.
+  const namedDialog = Boolean(view && (menu || state.phase === 'paused'));
+  if (namedDialog) {
+    panelContent.setAttribute('role', 'dialog');
+    panelContent.setAttribute('aria-labelledby', 'panel-title');
+    panelContent.setAttribute('aria-describedby', 'panel-detail');
+  } else {
+    panelContent.removeAttribute('role');
+    panelContent.removeAttribute('aria-labelledby');
+    panelContent.removeAttribute('aria-describedby');
+  }
   if (!view) return;
   const opening = state.phase === 'ready' && !menu;
   changeText(byId('panel-title'), view.title);
@@ -644,11 +657,13 @@ start.addEventListener('click', () => {
   command({ type: 'START', layoutId: chosenLayout(), seed }, 'board');
 });
 window.addEventListener('resize', refreshReadyLayout);
-panel.addEventListener('keydown', (event) => {
-  if (menu && event.key === 'Escape' && !event.altKey && !event.ctrlKey && !event.metaKey) {
-    event.preventDefault();
-    closeMenu();
-  }
+document.addEventListener('keydown', (event) => {
+  if (!menu || event.defaultPrevented || event.key !== 'Escape' || event.altKey ||
+      event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const openDialog = event.target.closest?.('dialog[open], [role="dialog"], [role="alertdialog"]');
+  if (openDialog && openDialog !== panelContent) return;
+  event.preventDefault();
+  closeMenu();
 });
 primary.addEventListener('click', () => actionPrimary?.());
 secondary.addEventListener('click', () => actionSecondary?.());
