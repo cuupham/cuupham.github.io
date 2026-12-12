@@ -437,3 +437,64 @@
     width: min(100%, 23rem);
   }
 }
+
+/* A short landscape canvas needs height more than width. Keep the meter and
+   controls in one rail inside the game frame, alongside the unchanged 8×6. */
+@media (orientation: landscape) and (min-width: 568px) and (max-width: 850px) and (max-height: 500px) {
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) {
+    grid-template-columns: minmax(0, 1fr) 136px;
+    grid-template-rows: auto auto auto auto auto 1fr;
+    grid-template-areas: "surface title" "surface hud" "surface timer"
+      "surface tools" "surface quick" "surface .";
+    gap: 1px 6px;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) > .nc-top {
+    grid-column: 2;
+    min-height: 26px;
+    justify-content: center;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) .nc-brand h1 {
+    font-size: 1.05rem;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) > .nc-hud {
+    display: grid;
+    grid-template-columns: 54px minmax(0, 1fr);
+    min-height: 0;
+    padding: 2px;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) .nc-hud > .nc-stat {
+    min-height: 21px;
+    padding: 0 2px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3px;
+    border: 0;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) .nc-stat > span:last-child {
+    font-size: .9rem;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) .nc-hud > .nc-stat:last-child {
+    grid-column: 1 / -1;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) :is(.nc-tools, .nc-quick) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3px;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) .nc-tool {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 4px;
+    white-space: normal;
+    align-content: center;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) .nc-tool svg {
+    width: 13px;
+    height: 13px;
+  }
+  .noi-cap-theme .nc-frame:has(#board[data-layout="compact-8x6"]) .nc-scroll {
+    max-block-size: max(9.5rem, calc(100svh - 91px));
+  }
+  .noi-cap-theme .nc-frame:fullscreen:has(#board[data-layout="compact-8x6"]) .nc-scroll {
+    max-block-size: max(9.5rem, calc(100svh - 45px));
+  }
+}
