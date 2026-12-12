@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh đem thông báo tới từng đầu khu cùng người giữ bảng, không nhờ người đang nghỉ ra giải thích vì sao chậm. Một vài người thất vọng, Kha nhận phần nghe thay vì hứa trưởng lái sẽ cố thêm. Ngoài sân, giờ của khung sớm vẫn nằm trên tờ đề nghị đã từ chối. Đoàn mua thêm được những đêm hữu hạn; điều Tín giữ lại là quyền có mặt ở chuyến sau bằng một ca làm người ta thật sự nhận nổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cùng người giữ bảng đem thông báo tới từng đầu khu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

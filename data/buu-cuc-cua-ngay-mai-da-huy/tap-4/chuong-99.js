@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân về ghế khi hai người đã tự nói được với nhau. Lời chưa đi vẫn có thể làm một quan hệ thay đổi ngay tại chỗ; điều đó không xóa khoảng cách tới người con. Trong sổ cô, bản gốc còn nguyên phần sửa, bên ngoài là mưa và một kênh chuyển chưa có người nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An lấy bản dài ra khi bà bảo đọc, rồi nhìn về phía cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Họ nhìn Thu đang viết giờ công khai vào bảng. Chị để phần buổi mở thêm ở dưới tập lịch, nơi còn có thể đem ra bàn. Họ đặt cốc xuống, đi qua cửa đúng vào lúc người nhà bảo nhớ mua một mẩu đậu trên đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch099.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực về muộn đặt chìa khóa xuống cạnh bữa cơm để phần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch099-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
