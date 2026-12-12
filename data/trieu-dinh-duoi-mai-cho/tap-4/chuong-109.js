@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khuê trả miếng kê vào vách cho bà, trả rổ về nhà. Anh gánh nước mang quang qua đúng chỗ vừa dọn trống, hai chiếc gàu gõ một tiếng khi anh bước xuống rãnh rồi qua lọt; chỗ chờ chỉ còn là khoảng đất khô đã được hai người gọi đúng tên việc cần chuyển ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê kê chiếc rổ dọc vách khô và đặt viên đá đánh dấu khoảng trống cạnh bà đan.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chừng ấy ít hơn câu cô đã mong viết. Nó cũng đủ khiến bản mới không kéo một người qua khoảng trống chỉ vì ngòi bút của người chép có thể đi thẳng. Cô đi về trước bữa trưa, để đường kẻ dừng đúng nơi mắt mình đã thấy nó dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản giữ bìa sổ, còn Thêu chép đoạn đường ngắt quãng trên tờ giấy rời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
