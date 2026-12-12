@@ -31,8 +31,8 @@
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
-  <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=b1ed1f54c3b8">
-  <script type="module" src="/src/pages/noi-cap.js?v=f9a6281f5eb5"></script>
+  <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=5adb777340fd">
+  <script type="module" src="/src/pages/noi-cap.js?v=a2344e033855"></script>
 </head>
 <body>
   <svg class="nc-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -60,7 +60,7 @@
   </header>
   <main class="nc-page">
     <section class="nc-game" aria-labelledby="game-title">
-      <div class="nc-frame" id="game-frame">
+      <div class="nc-frame" id="game-frame" data-phase="ready">
         <header class="nc-top">
           <div class="nc-brand">
             <svg width="24" height="24" aria-hidden="true"><use href="#nc-spark"></use></svg>
@@ -86,12 +86,12 @@
           <button id="game-replay" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-reset"></use></svg><span>Chơi lại</span></button>
         </div>
         <div class="nc-surface" id="play-area" data-phase="ready">
-          <div class="nc-round" id="round-info" hidden>
+          <div class="nc-round" id="round-info">
             <span id="gravity-label">Đứng yên</span>
-            <span id="pairs-left">0 cặp</span>
+            <span id="pairs-left">Đang chờ</span>
           </div>
           <div class="nc-board-slot">
-            <div class="nc-scroll" id="board-scroll" hidden>
+            <div class="nc-scroll" id="board-scroll" inert data-blocked="true">
               <div class="nc-field" id="board-field">
                 <div id="board" class="nc-board" role="grid" aria-label="Bàn nối linh thú"></div>
                 <svg id="match-line" class="nc-line" aria-hidden="true" hidden><polyline class="nc-line-halo"></polyline><polyline class="nc-line-core"></polyline></svg>
@@ -109,13 +109,6 @@
                   </dl>
                   <p id="ledger-note">Chỉ lưu trên thiết bị này.</p>
                 </div>
-                <fieldset id="layout-choice" class="nc-layout-choice">
-                  <legend>Cỡ bàn</legend>
-                  <input type="radio" id="layout-compact" name="nc-layout" value="compact" checked>
-                  <label for="layout-compact"><span>Gọn</span><small id="compact-size">6 × 8</small></label>
-                  <input type="radio" id="layout-full" name="nc-layout" value="full">
-                  <label for="layout-full"><span>Đầy đủ</span><small>16 × 9</small></label>
-                </fieldset>
                 <div class="nc-panel-actions">
                   <button id="game-start" class="nc-action nc-action--main" type="button" disabled>Bắt đầu</button>
                   <button id="game-confirm" class="nc-action nc-action--main" type="button" hidden>Tiếp tục</button>

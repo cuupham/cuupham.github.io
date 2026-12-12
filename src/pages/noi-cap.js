@@ -15,7 +15,6 @@ const field = byId('board-field');
 const scroll = byId('board-scroll');
 const line = byId('match-line');
 const panel = byId('game-panel');
-const layoutChoice = byId('layout-choice');
 const start = byId('game-start');
 const primary = byId('game-confirm');
 const secondary = byId('game-alternate');
@@ -31,9 +30,7 @@ const replay = byId('game-replay');
 const status = byId('game-status');
 const header = document.querySelector('.site-header');
 const libraryReturn = document.querySelector('#library-return .game-category-link');
-const compactPicking = window.matchMedia('(orientation: landscape)');
-const compactDefault = window.matchMedia('(max-width: 790px), (max-height: 500px)');
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const MATCH_LINE_MS = 400;
 const scoreFormatter = new Intl.NumberFormat('vi-VN');
 const cells = [];
 
@@ -47,7 +44,6 @@ let menuOrigin = null;
 let soundOn = true;
 let actionPrimary;
 let actionSecondary;
-let layoutChoiceMoved = false;
 let drawnLayout;
 let focusIndex = -1;
 let lastLine = null;
@@ -124,21 +120,15 @@ function playSound(name) {
   } catch {}
 }
 
-function compactId() {
-  return compactPicking.matches ? 'compact-8x6' : 'compact-6x8';
-}
-
+// CSS selects the initial geometry before JavaScript boots. Lock it once Start dispatches.
 function chosenLayout() {
-  return byId('layout-full').checked ? 'full-16x9' : compactId();
+  const id = getComputedStyle(game).getPropertyValue('--nc-auto-layout').trim();
+  return Object.hasOwn(LAYOUTS, id) ? id : 'full-16x9';
 }
-
-function refreshLayoutChoice() {
+function refreshReadyLayout() {
   if (state.phase !== 'ready') return;
-  if (!layoutChoiceMoved) byId(compactDefault.matches ? 'layout-compact' : 'layout-full').checked = true;
-  const { cols, rows } = LAYOUTS[compactId()];
-  byId('compact-size').textContent = cols + ' × ' + rows;
-  board.dataset.layout = chosenLayout();
-
+  const id = chosenLayout();
+  if (board.dataset.layout !== id) render();
 }
 
 function setStatus(message) {
@@ -326,7 +316,7 @@ function renderTile(index, kind, selected, matched, hinted) {
 
 function drawRoute() {
   if (!lastLine || scroll.hidden) {
-    line.hidden = true;
+    line.setAttribute('hidden', '');
     return;
   }
   const { cols, rows } = LAYOUTS[state.layoutId];
@@ -345,7 +335,8 @@ function drawRoute() {
     y < 0 ? edge : y >= rows ? outer.height - edge : y0 + y * dy,
   ].join(',')).join(' ');
   line.querySelectorAll('polyline').forEach((poly) => poly.setAttribute('points', coords));
-  line.hidden = false;
+  // SVG elements do not reflect the HTML .hidden property.
+  line.removeAttribute('hidden');
 }
 
 function viewFor() {
@@ -436,7 +427,6 @@ function renderPanel(view) {
   changeText(byId('panel-detail'), view.detail);
   ledger.hidden = !view.ledgerId;
   if (view.ledgerId) displayRecords(view.ledgerId);
-  layoutChoice.hidden = !opening;
   start.hidden = !opening;
   start.disabled = false;
   primary.hidden = opening || !view.first;
@@ -453,8 +443,8 @@ function render() {
   const displayed = state.transition?.beforeBoard ?? state.board;
   frame.dataset.phase = area.dataset.phase = board.dataset.phase = state.phase;
   board.dataset.stage = String(state.stageIndex ?? 1);
-  refreshLayoutChoice();
-  if (!ready) board.dataset.layout = state.layoutId;
+  const layoutId = ready ? chosenLayout() : state.layoutId;
+  board.dataset.layout = layoutId;
   board.setAttribute('aria-busy', String(Boolean(state.transition || state.shuffleRequest)));
   byId('stage').textContent = (state.stageIndex ?? 1) + '/' + STAGES.length;
   byId('score').textContent = scoreFormatter.format(state.score ?? 0);
@@ -462,12 +452,16 @@ function render() {
   byId('shuffles-left').textContent = String(state.shufflesLeft);
   setClock();
   renderPanel(view);
-  scroll.hidden = ready;
   scroll.inert = Boolean(view);
   scroll.dataset.blocked = String(Boolean(view));
-  byId('round-info').hidden = ready;
-  if (!ready && state.layoutId) {
-    constructGrid(state.layoutId);
+  const { cols, rows } = LAYOUTS[layoutId];
+  constructGrid(layoutId);
+  if (ready) {
+    changeText(byId('gravity-label'), GRAVITY_TEXT[STAGES[0].gravityId]);
+    changeText(byId('pairs-left'), (cols * rows / 2) + ' cặp');
+    moveFocusIndex(-1);
+    cells.forEach((_, index) => renderTile(index, null, null, null, null));
+  } else {
     const currentRule = STAGES[state.stageIndex - 1].gravityId;
     changeText(byId('gravity-label'), GRAVITY_TEXT[currentRule]);
     changeText(byId('pairs-left'), state.board.filter((tile) => tile != null).length / 2 + ' cặp');
@@ -494,7 +488,7 @@ function settleRoute() {
   if (!effect) {
     clearTimeout(lineTimer);
     lastLine = displayedLineToken = null;
-    line.hidden = true;
+    line.setAttribute('hidden', '');
     return;
   }
   if (displayedLineToken === effect.token) return;
@@ -502,7 +496,7 @@ function settleRoute() {
   lastLine = effect;
   displayedLineToken = effect.token;
   drawRoute();
-  lineTimer = setTimeout(() => command({ type: 'TRANSITION_DONE', token: effect.token }), reducedMotion.matches ? 70 : 245);
+  lineTimer = setTimeout(() => command({ type: 'TRANSITION_DONE', token: effect.token }), MATCH_LINE_MS);
 }
 
 function sameToken(a, b) {
@@ -649,11 +643,7 @@ start.addEventListener('click', () => {
     : Math.floor(Math.random() * 0x100000000);
   command({ type: 'START', layoutId: chosenLayout(), seed }, 'board');
 });
-layoutChoice.addEventListener('change', () => {
-  layoutChoiceMoved = true;
-  refreshLayoutChoice();
-});
-[compactPicking, compactDefault].forEach((query) => query.addEventListener('change', refreshLayoutChoice));
+window.addEventListener('resize', refreshReadyLayout);
 panel.addEventListener('keydown', (event) => {
   if (menu && event.key === 'Escape' && !event.altKey && !event.ctrlKey && !event.metaKey) {
     event.preventDefault();
