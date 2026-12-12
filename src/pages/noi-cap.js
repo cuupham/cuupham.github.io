@@ -4,7 +4,7 @@ import {
   INITIAL_HINTS, INITIAL_SHUFFLES, LAYOUTS, STAGES, RULESET_VERSION, ROUND_MS,
   createGame, reduceGame, remainingMs, formatClock,
   buildShuffle, readCampaignRecords, writeCampaignResult,
-} from '../features/noi-cap/index.js?v=bfaf85c0221f';
+} from '../features/noi-cap/index.js?v=9143da1bd268';
 import { getTileArt, NOI_CAP_SOUNDS, TILE_ART } from '../features/noi-cap/art.js';
 import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
