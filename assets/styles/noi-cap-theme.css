@@ -498,3 +498,22 @@
     max-block-size: max(9.5rem, calc(100svh - 45px));
   }
 }
+
+
+/* Leave enough room for sixteen 44 px tiles before widening the tools rail. */
+@media (min-width: 1004px) and (max-width: 1125px) and (min-height: 501px) {
+  .noi-cap-theme .nc-frame { --nc-control-width: clamp(110px, calc(100vw - 933px), 192px); }
+  .noi-cap-theme .nc-tools { grid-template-columns: minmax(0, 1fr); }
+  .noi-cap-theme .nc-tool {
+    flex-wrap: wrap;
+    padding: 5px 6px;
+    gap: 4px 5px;
+    white-space: normal;
+  }
+  .noi-cap-theme .nc-tool svg { flex: none; }
+  .noi-cap-theme .nc-quick { grid-template-columns: repeat(2, minmax(44px, 1fr)); }
+}
+@media (max-width: 350px) and (orientation: portrait) {
+  .noi-cap-theme .nc-frame { padding-inline: 6px; }
+  .noi-cap-theme .nc-surface:has(#board[data-layout="compact-6x8"]) { --nc-gap: 2px; }
+}
