@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thu giúp dọn chỗ ở đầu khay, mang tờ có giờ người hỏi sang cạnh lịch để người giữ bàn tự kiểm từ chỗ ngồi. Lần này ngăn mở tới hết cỡ và họ tìm được hàng mình vừa nhận. Nhưng buổi sáng vẫn mất một quãng vì hai người phải đứng ở hai chỗ cần nhau; người nhận lại tập đã ngồi thêm, tự hỏi rồi vội ra cửa trước lượt xe. Thu đưa ghế vào trong để khỏi chắn lối. Chiếc ghế thôi chắn lối, nhưng khoảng ngồi thêm của người kia không vì thế mà mất đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực sáng gỡ tờ giấy mắc ở mép ngăn bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

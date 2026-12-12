@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô sửa giờ gọi của mình, không xin ảnh vết ướt đưa cho ai. Hà Lâm nhìn cuộc hẹn đổi trên máy rồi cất miếng lót hỏng vào một cái bát khô. Nó chiếm chỗ của một món nhỏ, nhưng đã lấy khỏi ông gần cả buổi; ngày mai ông sẽ phải bắt đầu từ phần còn dang ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm đặt chiếc rổ sau xuống khi việc chở quả còn dang dở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

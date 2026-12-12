@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đêm mười bảy, Thêu có chỗ nằm đã trả tiền và một phần đường về còn nguyên. Cô kéo bọc vào trong tầm tay, để cổ tay nghỉ. Trang kê đã giao ở lại huyện; ngày mai cô mang về đúng phần công còn lại sau một đêm sống bằng nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch101.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu kéo bọc lại gần trước khi nghỉ đêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch101-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
