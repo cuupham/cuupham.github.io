@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô ghi hai điều cạnh nhau. Cổng hoạt động trong kỳ được cấp không khiến chiếc thẻ trở lại biết tên chủ. Lúc hết ca, cô cất tập vào ngăn chung, giao rõ mốc rà tiếp; lần đầu tiên của kỳ mới đã thành một buổi tối có thật, còn sáu ngày làm việc phía trước vẫn cần người đến đúng ca."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu đặt tờ giấy mới cạnh tờ kỳ cũ để đối hai mốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

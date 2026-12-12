@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô nhờ anh tìm giấy học cũ khi có lượt rảnh rồi đi tới bàn hướng dẫn. Kha đem chăn vào, trải ghế cho người chăm mẹ vừa đổi ca. Đường về đã tắt thật; anh không có cách làm nó sáng lại. Nhưng đêm kế đã có phần nguồn được trả, và câu hỏi cần làm hôm nay đã nhỏ đủ để đặt tên người nhận, thay vì bắt cả đoàn đứng nhìn một vạch xám."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gấp chăn trên toa, ngoài cửa kính là đèn nhánh cũ đã tắt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

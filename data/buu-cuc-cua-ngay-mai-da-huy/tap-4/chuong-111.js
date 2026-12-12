@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân nhìn bàn tay ấy lâu hơn nhìn cái cửa. Một lượt nghỉ đã xảy ra trước khi có cách sửa. Nó cần một người thật trả thời gian của mình, và chưa thể biến thành lời rằng từ giờ hai vợ chồng đã được tự do."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần cúi bên ngoài cửa lồng, nhìn khoảng hở giữa hai nan còn nguyên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi đóng cửa, ông xếp chiếc rổ trống đầu tiên vào chỗ vừa dùng được. Sáng mai vẫn còn những lượt mang nhỏ, nhưng ông sẽ bắt đầu bằng việc lấy quả, không bằng quãng quay về tìm thứ đã để quên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch111.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm kéo rổ rỗng sát chỗ mình đứng, chừa lối mang hàng giữa sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch111-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
