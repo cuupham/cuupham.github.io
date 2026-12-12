@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi đứng dậy sau quãng nghỉ, anh dọn cốc trước, rồi mới mở trang hũ. Bình cao ở lại đúng tựa, ảnh mang đúng giới hạn. Phần còn thiếu đã trở thành một công việc cần điều kiện cụ thể, không còn là lời hứa rằng cứ xoay nhẹ rồi sẽ đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đổi chỗ đứng để nhìn sau bình cao mà không chạm vào bình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

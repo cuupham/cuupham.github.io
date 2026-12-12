@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người giữ sổ chỉ bàn giấy rời, nơi có thể biết tên loại dấu họ đang hỏi. Tâm nhận lại bản xác nhận quãng thiếu. Lần sau anh có một câu đủ hẹp để đem đến đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ đặt thước xuống để chỉ phần ghi việc cần làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

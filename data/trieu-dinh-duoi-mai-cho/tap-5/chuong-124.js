@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ra đường bà dừng ở chỗ có bậc thấp, sửa nút gói cho khỏi xa tay. Vân đưa cánh tay ra. Bà tựa khi bước xuống, vẫn ôm hai bìa ở phía còn lại. Tới nhà bà bảo anh mở cửa để bà đem giấy vào chỗ cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh tựa tay Vân để bước xuống bậc thấp, vẫn ôm hai bìa giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

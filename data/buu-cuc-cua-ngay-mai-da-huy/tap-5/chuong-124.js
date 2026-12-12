@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tần ngồi lại, bàn tay rỗng. Không có vật nào bị phá để đổi lấy một lời tin ngay. Lần thử đã được dừng trước khi bắt đầu, còn giữa Vân và người vợ có thêm một ranh giới nói rõ, hẹp và cứng như khoảng nan đang giữ con gà ở phía trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần ngồi lại tay không, để nguyên nút vải đang giữ cửa lồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
