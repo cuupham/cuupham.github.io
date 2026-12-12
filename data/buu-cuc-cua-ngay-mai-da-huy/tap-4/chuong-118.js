@@ -29,3 +29,18 @@ export const CHUONG = {
     "Một giọt nước rơi ngoài vai. Cha nhìn sang rồi nhìn về hộp, tự đặt hai tay trên đùi. Lần này cô để yên khoảng im đó, không nhắc ông vừa chọn gì để chắc rằng công sức của hai người sẽ được giữ lại đủ lâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha nhìn xuống hộp cơm Vân vừa dời vào phía trong chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

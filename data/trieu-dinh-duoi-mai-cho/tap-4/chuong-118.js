@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bà chuyển phần mua sang một thúng riêng, buộc miệng tấm che. Cậu nghe tiếng tấm trượt yên xuống đáy. Khi trả lại bàn trống cho bà, cậu chỉ phải nhấc một chiếc rổ và cái túi nhẹ đến mức vẫn còn giữ được nếp đã cuộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đặt túi có góc buộc lên bàn đong, bà chủ đặt chiếc lon ngửa xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
