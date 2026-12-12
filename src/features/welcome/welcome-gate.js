@@ -8,15 +8,15 @@ export class WelcomeGate {
     this.welcome = welcome;
     this.library = library;
     this.scene = scene;
-    this.enterButton = this.welcome.querySelector('.welcome-action [data-enter]');
-    this.giftTarget = this.welcome.querySelector('.gift-target');
-    [this.enterButton, this.giftTarget].forEach(control => {
+    this.enterButton = this.welcome.querySelector('.portal-actions [data-enter]');
+    this.handTarget = this.welcome.querySelector('.hand-target');
+    [this.enterButton, this.handTarget].forEach(control => {
       control.addEventListener('click', (event) => {
         event.preventDefault();
         this.#enter();
       });
     });
-    this.welcome.querySelector('.welcome-skip').addEventListener('click', event => {
+    this.welcome.querySelector('.portal-skip').addEventListener('click', event => {
       // Keep the browser’s open-in-new-tab/window shortcuts for this link.
       if (event.defaultPrevented || event.button !== 0 ||
           event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -51,14 +51,15 @@ export class WelcomeGate {
     if (this.#entering) return;
     const visit = this.#visitId;
     this.#setEntering(true);
-    const canOpen = await this.scene.prepare();
+    const canOpen = this.scene.prepare();
     if (visit !== this.#visitId) return;
 
     if (canOpen) {
+      window.scrollTo(0, 0);
       this.library.inert = true;
       this.library.classList.add(REVEALING_CLASS);
       this.library.hidden = false;
-      await this.scene.open((progress, origin) => this.#reveal(progress, origin));
+      await this.scene.open();
       if (visit !== this.#visitId) return;
     }
 
@@ -74,24 +75,15 @@ export class WelcomeGate {
     this.#resetReveal();
   }
 
-  #reveal(progress, origin) {
-    const rect = this.library.getBoundingClientRect();
-    const x = origin.x - rect.left;
-    const y = origin.y - rect.top;
-    const distance = Math.hypot(Math.max(x, rect.width - x), Math.max(y, rect.height - y));
-    this.library.style.clipPath = `circle(${distance * progress}px at ${x}px ${y}px)`;
-  }
-
   #setEntering(entering) {
     this.#entering = entering;
     this.enterButton.disabled = entering;
-    this.giftTarget.inert = entering;
+    this.handTarget.disabled = entering;
   }
 
   #resetReveal() {
     this.#setEntering(false);
     this.library.inert = false;
     this.library.classList.remove(REVEALING_CLASS);
-    this.library.style.removeProperty('clip-path');
   }
 }
