@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tấn mở bìa của mình, chia phần công đóng khỏi phần kiểm tra cũ. Dư kéo ghế lùi ra để thầy có bàn riêng. Một dòng nợ của đội đã khép bằng tiền người nhận kiểm thấy; khoảng trống còn lại trên bàn không thuộc Dư, và anh không điền nó bằng một lời hứa trả thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt điện thoại xuống bàn ngoài để Tấn cùng nghe cuộc gọi của Hạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

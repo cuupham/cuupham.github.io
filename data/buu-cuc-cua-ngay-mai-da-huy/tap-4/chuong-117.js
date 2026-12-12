@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân khép sổ khi mép trang không còn dính ướt vào đầu ngón. Trong gian vừa có một cuộc đổi người hoàn tất, không thêm một chuyến đi. Người đang chờ giấy ngồi xuống với việc nhà còn nặng, nhưng lời vừa nhận đã có lúc được trả xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân khép cuốn sổ khi mép trang đã khô, người đang chờ giấy vẫn ngồi trong gian.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

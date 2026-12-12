@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cuối buổi, ông khép cửa, mang tờ vào trong cho khỏi ẩm đêm. Ngày mai phải tự đặt nó ra lại, trả lời nếu có người hỏi. Cách xin xem đã có chỗ ở cửa, và sự bất tiện của việc giữ lời ấy ở lại với ông, thay vì được chia đều cho những người chưa thuận cho dùng tên mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản tự viết lại tờ chỉ cách xin xem, không dùng tên các nhà làm ví dụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
