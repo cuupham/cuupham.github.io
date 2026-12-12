@@ -548,29 +548,41 @@ function finishShuffle(token, result) {
   command({ type: 'SHUFFLE_COMMIT', token, result }, 'return-panel');
 }
 
+function fallbackShuffle(request) {
+  // Keep Cancel responsive before the bounded synchronous fallback begins.
+  setTimeout(() => {
+    if (!sameToken(workerJob?.token, request.token)) return;
+    let result;
+    try { result = buildShuffle(request); } catch {}
+    finishShuffle(request.token, result);
+  }, 0);
+}
+
 function startShuffle(request) {
   if (!request || sameToken(workerJob?.token, request.token)) return;
   workerJob = request;
   try {
     if (!worker) {
-      worker = new Worker(new URL('../features/noi-cap/shuffle-worker.js', import.meta.url), { type: 'module' });
-      worker.addEventListener('message', ({ data }) => finishShuffle(data.token, data.result));
-      worker.addEventListener('error', () => {
-        const token = workerJob?.token;
-        worker.terminate();
+      const instance = new Worker(new URL('../features/noi-cap/shuffle-worker.js', import.meta.url), { type: 'module' });
+      worker = instance;
+      const recover = () => {
+        if (worker !== instance) return;
+        instance.terminate();
         worker = null;
-        if (token != null) finishShuffle(token, null);
+        if (workerJob) fallbackShuffle(workerJob);
+      };
+      instance.addEventListener('message', ({ data }) => {
+        if (worker === instance) finishShuffle(data?.token, data?.result);
       });
+      instance.addEventListener('error', recover);
+      instance.addEventListener('messageerror', recover);
     }
     worker.postMessage(request);
   } catch {
-    // Bounded engine fallback also handles browsers without module workers.
-    setTimeout(() => {
-      if (!sameToken(workerJob?.token, request.token)) return;
-      let result;
-      try { result = buildShuffle(request); } catch {}
-      finishShuffle(request.token, result);
-    }, 0);
+    worker?.terminate();
+    worker = null;
+    // Some browsers reject module workers before the load event.
+    fallbackShuffle(request);
   }
 }
 
