@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tần trở về ghế, để người chồng tiếp tục ngồi canh nút. Không ai thu hồi cái áo đã rách khi phép thử xong. Khoảng nghỉ vừa có mang đúng màu của phần vải ấy, và họ đều nhìn thấy nó mỗi khi cửa rung."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch113.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần luồn dải vải qua nan ngoài khi người phụ trách giữ mép cửa lồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch113-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
