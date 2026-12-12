@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh nhận ra câu thầy không còn khiến mình hụt hẫng vì chưa được nói đã xong. Tờ giao việc đã bị dừng ở một tay người cụ thể; đó là thay đổi thật. Để nó thành rút lô được thực hiện, bước quyết định và xác nhận nhận việc vẫn còn nguyên, không được anh viết thay trong khoảng chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dời cốc ra xa tập giấy đã chặn mép, trong khi Tấn hé cửa phòng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

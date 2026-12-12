@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên bàn giao phần trả lời còn chờ cho người kế, không nhờ ông nhớ giúp. Cô cất hai tên lối trong tập công việc; bì cá nhân vẫn ở ngăn khác, chưa có nội dung trả. Đường về một hồ sơ đã bớt một ngã sai, còn đường nói thật trong nhà không vì thế được rút ngắn bằng bản đồ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau cuộc gọi, Miên ngồi lại với tờ giấy có hai cột tên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
