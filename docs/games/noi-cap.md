@@ -8,7 +8,7 @@ Một chiến dịch nối cặp gồm chín bàn. Hình và âm báo do Tobirif
 - Mỗi bàn có 9 phút 36 giây. Ghép một cặp được 10 điểm. Khi qua bàn, cộng số giây nguyên còn lại; sang bàn kế tiếp mới bắt đầu đồng hồ mới. Hết giờ không được thưởng.
 - Có ba lượt gợi ý cho cả ván và mười lượt đổi ban đầu. Qua bàn 1–8 được thêm một lượt đổi. Khi không còn cặp, đồng hồ dừng để người chơi quyết định; khi hết cả lượt đổi, ván kết thúc. Đổi không trừ lượt nếu không tạo được bàn đủ điều kiện.
 - Thứ tự dồn: đứng yên; xuống; lên; trái; phải; tách ra hai đầu theo cột; dồn vào giữa theo cột; tách ra hai đầu theo hàng; dồn vào giữa theo hàng. Khi tách/dồn về giữa không chuyển quân qua nửa còn lại, trục lẻ giữ riêng hàng/cột giữa.
-- Chọn cỡ trước khi chơi: 16×9, 6×8 hoặc 8×6. Xoay màn hình không đổi bàn. Thành tích ở trên thiết bị hiện tại, tách theo đúng cỡ đã chơi và phiên bản luật.
+- Khung mở ngay ở kích thước chơi. Cỡ bàn tự khớp màn hình trước khi bắt đầu: 16×9, 6×8 hoặc 8×6. Xoay màn hình giữa ván không đổi bàn. Thành tích ở trên thiết bị hiện tại, tách theo đúng cỡ đã chơi và phiên bản luật.
 
 ## Khung và sổ thành tích độc lập
 
