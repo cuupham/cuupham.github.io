@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cha đặt bàn tay lên cạnh ghế cô một thoáng. Ông không an ủi rằng mọi thứ rồi sẽ nguyên. Ông hỏi cô có ngồi thêm được không. Cô đáp được, và lần này từ ấy chỉ là sức của một người đang ngồi trong buổi chiều hiện tại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha đặt tay lên cạnh ghế Vân rồi hỏi cô có thể ngồi thêm không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 23
+};

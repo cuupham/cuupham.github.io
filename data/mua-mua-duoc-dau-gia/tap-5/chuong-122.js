@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi mọi người rời bàn, khoảng trống giữa hai dãy hàng vẫn đủ một người đi. Kho không rộng thêm; lượng hoàn tất không trở lại như đầu buổi. Tuân cất phiếu nhỏ hơn vào cùng hồ sơ làm hàng, để chỗ cho ngày sau bắt đầu từ phần thực còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân ghì chồng giấy bọc ở cửa kho khi người bên cạnh gấp mép vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
