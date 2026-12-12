@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy người quen qua trả hàng, bánh xe để lại hai đường ướt dưới mái. Người hỏi đưa tay giữ cửa cho họ. “Chỗ này nhìn thấy xe dừng,” người quen nói khi cả hai đi hết quãng từ cửa xuống đường để xem chỗ dễ đón, rồi trở vào nhận nốt phần việc đã giữ. Tờ giá vẫn nằm trong túi, hai con số úp vào nhau. Đường về đã có một đoạn nhìn thấy được, nhưng chuyến đi chưa thành chuyến đi chỉ vì người hỏi đã biết mình còn thiếu bao nhiêu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người hỏi vé chặn tờ giá bằng chiếc chén khi gió thổi ngoài bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

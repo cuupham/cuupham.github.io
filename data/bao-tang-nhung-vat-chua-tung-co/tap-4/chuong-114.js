@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chủ nghe được, không phản bác. Ông cất thông báo của mình vào bìa riêng, còn Dư giữ bản đã sửa để dùng về sau. Khoảng trống trong việc nhận vật vẫn ở đó, được gọi tên rõ ràng; nhờ vậy người đang giữ không thể bước ra khỏi trách nhiệm bằng một chữ về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch114.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đứng riêng ở hành lang, gọi cho Liên và nhìn lại câu trong bản nháp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch114-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
