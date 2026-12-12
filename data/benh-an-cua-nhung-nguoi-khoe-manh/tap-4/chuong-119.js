@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thu nhìn cái chặn giấy trong ngăn. Phần đã đếm được giữ lại bằng một vật nhỏ; phần chưa tới vẫn phải đợi đúng người mang nó ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu nhìn chiếc chặn giấy trong ngăn sau khi phần công đã được ghi lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ba đêm đã có giá, biên trả tiền nằm trong bìa khác với lịch tuyến. Kha cất từng thứ đúng ngăn, để bàn cho người cần kê bát. Ngày mai có thể lại cần lựa chọn khó, nhưng đêm nay không phải một món vay vào sức ngủ của con; anh đã có nơi đặt ngọn đèn xa chiếc ghế cô muốn nghỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chặn hai tờ giá bằng bát nước để gió trong toa không lật giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
