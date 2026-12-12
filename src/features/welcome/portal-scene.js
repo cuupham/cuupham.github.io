@@ -1,5 +1,5 @@
-import {paintPivotFace, paintPivotPose, pivotPoint, pivotRegistration} from './portal-pivot.js?v=96f81dfa1f88';
-import {createLeadRig, leadPose, leadProgress, leadEnd, leadSteps} from './portal-lead.js?v=b16e1330c614';
+import {paintPivotFace, paintPivotPose, pivotPoint, pivotRegistration} from './portal-pivot.js?v=3d1a1491cb2c';
+import {createLeadRig, leadPose, leadProgress, leadEnd, leadSteps} from './portal-lead.js?v=e785d11343fb';
 
 export function createPortalScene(welcome) {
   const scene = welcome.querySelector('.portal-scene');
@@ -27,6 +27,7 @@ export function createPortalScene(welcome) {
     idleRightShoe: [546, 1332],
     inviteSmile: [420, 124],
     leadLisa: [0, 0],
+    leadFarLeg: [250, 747],
     leadPivotEarly: [0, 0],
     leadPivot: [0, 0],
     leadPivotShoulder: [0, 0],
