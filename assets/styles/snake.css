@@ -273,3 +273,124 @@
   font-weight: 650;
 }
 .snake-game .game-overlay .snake-opening p + p { margin-block-start: .1875rem; font-size: .75rem; }
+
+/* Let taller menus fit in the document without shrinking the square canvas.
+   Text that fits remains centered over the board. */
+.snake-game { container: snake-frame / inline-size; }
+.snake-game .play-area {
+  container: snake-menu / inline-size;
+  grid-template-columns: minmax(0, 1fr);
+}
+.snake-game .play-area > #board { grid-area: 1 / 1; align-self: start; }
+.snake-game[data-game-id] .game-overlay:not([hidden]) {
+  grid-area: 1 / 1;
+  position: relative;
+  inset: auto;
+  overflow: visible;
+}
+
+@container snake-frame (width < 32rem) {
+  @container snake-menu (width < 15rem) {
+    .snake-game .game-overlay {
+      grid-template-columns: minmax(0, 1fr);
+      align-content: start;
+      justify-items: stretch;
+      gap: .25rem;
+      padding: min(.5rem, 3cqi);
+    }
+    .snake-game .overlay-panel {
+      inline-size: 100%;
+      min-inline-size: 0;
+      gap: .25rem;
+      padding: min(.5rem, 3cqi);
+      overflow-wrap: anywhere;
+    }
+    .snake-game .game-overlay #game-status:not(.is-countdown) {
+      font-size: .9375rem;
+      line-height: 1.3;
+      text-wrap: balance;
+    }
+    .snake-game[data-game-id] .game-overlay #start {
+      min-inline-size: min(100%, var(--game-cta-width));
+      max-inline-size: 100%;
+      min-block-size: max(44px, min(var(--touch), 27cqi));
+      padding-inline: .25rem;
+    }
+    .snake-game .game-overlay #start { order: -1; }
+    .snake-game .game-end-links > a { padding-inline: .375rem; }
+  }
+}
+
+/* Size the direction cells from their actual share of the controls, not the
+   root font alone, while keeping every arrow at least 44 CSS px square. */
+.snake-game .snake-controls {
+  container: snake-controls / inline-size;
+  --snake-pad-space: calc(50cqi - .25rem);
+}
+.snake-game .direction-pad {
+  --snake-dir-size: clamp(44px, calc((var(--snake-pad-space) - .5rem) / 3), var(--touch));
+  grid-template: repeat(2, var(--snake-dir-size)) / repeat(3, var(--snake-dir-size));
+}
+.snake-game [data-direction] {
+  min-inline-size: var(--snake-dir-size);
+  min-block-size: var(--snake-dir-size);
+}
+
+@media (min-width: 48rem), (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  .snake-game .snake-controls { --snake-pad-space: 100cqi; }
+}
+
+/* A narrow frame at the current text size cannot support three usable rails. */
+@media (min-width: 35rem) {
+  @container snake-frame (width < 32rem) {
+    .snake-game[data-game-frame] > .game-frame {
+      grid-template:
+        "head" auto
+        "primary" auto
+        "play" auto
+        "secondary" auto / minmax(0, 1fr);
+    }
+    .snake-game .play-area { inline-size: min(100%, max(8rem, var(--snake-board-size))); }
+  }
+}
+
+
+@media (orientation: landscape) and (min-width: 35rem) and (max-height: 31rem) {
+  @container snake-frame (width < 32rem) {
+    .snake-game[data-game-frame] > .game-frame {
+      grid-template:
+        "head head" auto
+        "primary primary" auto
+        "play secondary" auto / repeat(2, minmax(0, 1fr));
+    }
+    .snake-game .play-area {
+      inline-size: min(100%, max(176px, calc(100svh - 4rem)));
+    }
+  }
+}
+
+@container snake-frame (width < 16rem) {
+  .snake-game .snake-frame-head { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .snake-game .game-heading h1 { text-wrap: balance; }
+  .snake-game .snake-frame-head .game-toolbar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .25rem;
+  }
+  .snake-game .snake-frame-head .game-toolbar > :is(a, button) {
+    inline-size: 100%;
+    min-inline-size: 44px;
+    min-block-size: clamp(44px, 14cqi, var(--touch));
+    margin: 0;
+    font-size: .75rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .snake-game .game-frame-stats.hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .snake-game .snake-controls {
+    --snake-pad-space: 100cqi;
+    grid-template-areas: "hint" "directions" "pause";
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .snake-game #snake-pause { min-block-size: max(44px, 1.75rem); }
+}
