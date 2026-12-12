@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tờ giấy che được lấy ra trả phía người phụ trách, không mang theo những mục khác. Sáu dòng vẫn ở cùng một phạm vi để xử lý, không phải vì đội đã chứng minh được cả sáu mà vì chủ đã thôi dùng một vết cắt trên giấy làm lời giải cho phần chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ngước lên khi Tấn nhận phần việc của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
