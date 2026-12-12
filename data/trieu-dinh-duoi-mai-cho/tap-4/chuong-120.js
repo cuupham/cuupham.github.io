@@ -23,3 +23,18 @@ export const CHUONG = {
     "Nhạn đem cho cậu một mẩu giấy để ghi số đã nhận. Cậu đặt tiền còn lại lên giấy của mình, ghi món tấm ở một dòng riêng. Nhạn thấy cậu đặt một đồng nhầm phía tiền về, lấy móng tay giữ mép giấy để cậu lần lại bằng lời. Cậu nhớ mình đã ăn bánh bằng phần ấy, dời đồng về chỗ vốn có thể mang ra lần tới. Chỗ hụt của túi tấm vẫn đọc được trên giấy. Tới dòng công chở, cậu ghi đủ số rồi gấp giấy theo nếp, vừa đúng chỗ túi rỗng còn lành để cất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đi theo lối đất cao tới chỗ người lái đang cuộn dây trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

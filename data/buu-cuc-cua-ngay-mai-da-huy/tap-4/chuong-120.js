@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đoạn tới ghế dốc vẫn dừng. Trong gian, một bàn tay được đặt xuống, một chiếc hộp đã dễ nhìn, một lối chân còn qua. Vân ngồi với cha ở phần đường họ đã thật sự dùng, để những điều chưa tới không lấy mất tiếng ông đang nói ngay bên cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch120.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi nghe cha nói cạnh lối đi còn trống và chiếc hộp cơm đã dễ nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch120-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
