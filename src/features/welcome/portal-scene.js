@@ -1,5 +1,5 @@
-import {paintPivotPose, pivotRegistration} from './portal-pivot.js?v=af6950ffbd8c';
-import {createLeadRig, leadPose, leadProgress, leadEnd, leadSteps} from './portal-lead.js?v=8387e32e4440';
+import {paintPivotFace, paintPivotPose, pivotPoint, pivotRegistration} from './portal-pivot.js?v=96f81dfa1f88';
+import {createLeadRig, leadPose, leadProgress, leadEnd, leadSteps} from './portal-lead.js?v=b16e1330c614';
 
 export function createPortalScene(welcome) {
   const scene = welcome.querySelector('.portal-scene');
@@ -27,7 +27,10 @@ export function createPortalScene(welcome) {
     idleRightShoe: [546, 1332],
     inviteSmile: [420, 124],
     leadLisa: [0, 0],
+    leadPivotEarly: [0, 0],
     leadPivot: [0, 0],
+    leadPivotShoulder: [0, 0],
+    leadPivotLate: [0, 0],
     leadSmile: [486, 112],
   };
   const art = {};
@@ -63,7 +66,7 @@ export function createPortalScene(welcome) {
   const idleHairRoot = [552,81];
   const standingScale = .345;
   const turnFrom = .29;
-  const turnTo = .88;
+  const turnTo = 1.10;
   const thresholdAt = leadEnd;
   const closeStart = thresholdAt - .55;
   const closeAt = thresholdAt + 1.10;
@@ -363,23 +366,23 @@ export function createPortalScene(welcome) {
       }
     };
     const first = capture(()=>lisa(turnFrom,idle+turnFrom,invitationPose(turnFrom,idle+turnFrom)));
-    const middle = capture(()=>{
+    const painted = ['leadPivotEarly','leadPivot','leadPivotShoulder','leadPivotLate'].map(name=>capture(()=>{
       const scale = layout.figureScale;
       shadow(origin[0]-15,origin[1]+14,91,19,.43,-.19);
       shoeContact(origin[0]+(446-505)*scale,origin[1],scale,0,true);
       shoeContact(origin[0]+(656-505)*scale,origin[1]-8*scale,scale,0,true);
-      ctx.drawImage(art.leadPivot,origin[0]-505*scale,origin[1]-1504*scale,1024*scale,1536*scale);
-    });
+      ctx.drawImage(art[name],origin[0]-505*scale,origin[1]-1504*scale,1024*scale,1536*scale);
+    }));
     const last = capture(()=>createLeadRig(ctx,art,shoeContact,shadow)
       .draw(leadPose(turnTo,layout.figureScale,idle+turnTo),turnTo));
     const marks = pivotRegistration(layout.figureScale).map(pair=>pair.map(([x,y])=>[x*density,y*density]));
-    return {width,height,left,top,density,first,middle,last,marks,
+    return {width,height,left,top,density,first,last,frames:[first,...painted,last],marks,
       layer:makeLayer(),composite:makeLayer()};
   }
 
   function drawTurn(elapsed, idle) {
     turn ??= captureTurn(idle);
-    const {width,height,left,top,density,first,middle,last,marks,layer,composite} = turn;
+    const {width,height,left,top,density,first,last,frames,marks,layer,composite} = turn;
     const rasterWidth = width*density;
     const rasterHeight = height*density;
     const progress = clamp((elapsed-turnFrom)/(turnTo-turnFrom));
@@ -387,26 +390,24 @@ export function createPortalScene(welcome) {
       // The eyes, nose and mouth share a single turn phase. The waist and
       // feet follow later, so a moving seam never runs across the face.
       const delay = .28*clamp((y/density-142)/395);
-      return 2*ease((progress-delay)/(1-delay));
+      return (frames.length-1)*ease((progress-delay)/(1-delay));
     };
-    const target = marks.map(([a,b,c])=>{
-      const amount=amountAt(b[1]);
-      return amount<1 ? point(a,b,amount) : point(b,c,amount-1);
-    });
+    const target = marks.map(points=>pivotPoint(points,amountAt(points[2][1])));
     const headAngle = amountAt(0);
     const stops = Array.from({length:81},(_,i)=>{
       const row=i/80;
       const amount=amountAt(row*rasterHeight);
       const body=ease((row*height-135)/23);
-      // Keep one fully opaque set of facial features. The underlying eye
-      // and mouth landmarks already move together through the change.
-      const middleWeight=lerp(Number(headAngle>=.5),ease((amount-.473)/.054),body);
-      const lastWeight=lerp(Number(headAngle>=1.5),ease((amount-1.473)/.054),body);
-      return {row,weights:[1-middleWeight,middleWeight-lastWeight,lastWeight]};
+      // The entire face shares the same timing. Cross over briefly after
+      // the eye and mouth coordinates of the two paintings have aligned.
+      const edges = frames.slice(1).map((_,index)=>lerp(
+        ease((headAngle-index-.42)/.16),ease((amount-index-.385)/.23),body));
+      const weights=frames.map((_,index)=>(edges[index-1]??1)-(edges[index]??0));
+      return {row,weights};
     });
     composite.clearRect(0,0,rasterWidth,rasterHeight);
     composite.globalCompositeOperation = 'lighter';
-    for (const [index,{image}] of [first,middle,last].entries()) {
+    for (const [index,{image}] of frames.entries()) {
       if (stops.every(({weights})=>weights[index]===0)) continue;
       layer.clearRect(0,0,rasterWidth,rasterHeight);
       paintPivotPose(layer,image,marks,target,index);
@@ -417,6 +418,11 @@ export function createPortalScene(welcome) {
       layer.fillRect(0,0,rasterWidth,rasterHeight);
       layer.globalCompositeOperation = 'source-over';
       composite.drawImage(layer.canvas,0,0);
+    }
+    const facePose=Math.round(headAngle);
+    if (Math.abs(headAngle-facePose)>.42) {
+      composite.globalCompositeOperation = 'source-over';
+      paintPivotFace(composite,frames[facePose].image,marks,target,facePose);
     }
     ctx.drawImage(composite.canvas,left,top,width,height);
     return point(first.palm,last.palm,ease(progress));
@@ -670,7 +676,10 @@ export function createPortalScene(welcome) {
     turn = undefined;
     canvas.width = Math.round(width*dpr);
     canvas.height = Math.round(height*dpr);
-    if (state !== 'stopped') render(lastElapsed, motion.matches ? 1.25 : 1);
+    if (state !== 'stopped') {
+      const idle = ((state === 'crossing' ? crossingSince : performance.now())-waitingSince)/1000;
+      render(lastElapsed,motion.matches ? 1.25 : idle);
+    }
   }
 
 
@@ -720,6 +729,7 @@ export function createPortalScene(welcome) {
   }
 
   function open() {
+    if (layout) turn = captureTurn((performance.now()-waitingSince)/1000);
     state = 'crossing';
     crossingSince = performance.now();
     welcome.classList.add('crossing');
