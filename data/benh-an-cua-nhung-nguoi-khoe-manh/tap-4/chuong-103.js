@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người ở đó đưa lại chỗ cất đồ và nhắc giờ tới. Họ để tờ giá vào túi trên, nơi có thể lấy ra sau buổi làm. Điều họ giữ được cho hôm kế là giờ gọi và phần việc đã báo; chuyến đi vẫn phải xem lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người hỏi vé cất tờ giá vào túi trên để lấy ra sau buổi làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

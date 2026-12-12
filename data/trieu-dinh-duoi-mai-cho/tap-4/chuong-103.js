@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài cửa người sửa rá gọi anh khách quay lại nhận. Khuê ngồi nghe tiếng cười của anh, ăn nốt mẩu cơm đựng từ sáng. Cặp rổ ở nguyên trên ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê nhờ Nhạn ghi giá chiếc rổ thứ hai cạnh chiếc đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

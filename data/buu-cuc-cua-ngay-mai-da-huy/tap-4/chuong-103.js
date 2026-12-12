@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh nhận câu ấy. Vân nhìn người thợ đang đứng cách đồ nghề của mình bằng một khoảng không tới được, vừa có tin rõ hơn vừa ít chỗ để tự yên tâm hơn. Từ cổng dưới, bà vẫn đang đợi một lời thật có thể kết cuộc gọi, không phải một kế hoạch mà bà phải gánh hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch103.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần đứng trong gian nghe lời báo; Vân nhắc anh đừng tới mép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch103-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
