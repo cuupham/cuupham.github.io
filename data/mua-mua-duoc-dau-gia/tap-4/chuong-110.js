@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi đặt máy xuống, mở bữa của mình. Trong phần riêng có tấm ảnh cả khay, ở trạm còn dòng nước chưa trả thêm, bên Đông còn vườn cha và những việc ông đã nhận. Mỗi thứ đã có người giữ đúng phần. Tối ấy cô ăn hết trước khi mở ảnh xem lại, còn phần chưa giải quyết được để nguyên cho ngày có điều kiện thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi mở hồ sơ khoản nước vay trong buổi rà lại ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

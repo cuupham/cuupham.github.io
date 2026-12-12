@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở nhà Lành, chị đặt tờ hôm nay cạnh hai bản cũ rồi đi lấy bát. Chị chưa biết cha nằm ở đâu trong phả. Nhưng buổi chiều vừa qua không lấy mất cha khỏi chị vì chị chưa chọn một dòng, và bữa tối không phải chờ người giữ sách cho phép bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản mở sổ, Thêu đứng giữ bìa để Lành tự nhìn sang đầu cột bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
