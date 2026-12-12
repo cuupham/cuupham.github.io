@@ -29,3 +29,18 @@ export const CHUONG = {
     "Sau cuộc gọi, Hà Lâm rửa dao dùng ở bữa trưa, đặt khô rồi cất. Chỗ thùng vừa rời đi để lại một vệt bụi vuông; ông quét nó cùng phần rác chọn quả. Lô đã bán bớt đi một quả so với lúc chuẩn bị, tiền đã nhận ít hơn điều ông từng muốn. Lần này ông biết chính xác mình đã giao phần nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận nhấc riêng quả bị tì ở cạnh thùng để hỏi Hà Lâm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

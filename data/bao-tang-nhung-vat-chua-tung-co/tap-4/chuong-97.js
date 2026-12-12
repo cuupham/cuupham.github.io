@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đèn xưởng tắt sau tiếng nắp hộp khép. Dư không thấy mình được thầy bảo vệ bằng một chữ ký lớn nữa. Anh thấy hai người cùng phải tới sáng với phần lời riêng, và khoảng cách một bàn tay giữa hai tờ giấy đã được giữ đúng đến cuối buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn ngồi ở bàn xưởng với hai tờ giấy đặt riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi chị vợ cúi tới đầu lồng của mình, Vân mới đặt tay ở đầu kia. Trên trang sổ, chỗ trống chỉ cần một nét. Trong gian, để có nó, từng đầu gối đã phải được hỏi và từng người vẫn cần giữ một lối đứng lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đứng ngoài lối hỏi người mẹ đang bế con cần giúp gì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
