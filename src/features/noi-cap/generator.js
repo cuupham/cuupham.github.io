@@ -27,11 +27,11 @@ export function normalizeSeed(seed) {
   throw new TypeError('A finite integer or nonempty seed (up to 128 characters) is required');
 }
 
-function certificate(layoutId, stageIndex, seed, board, witness) {
+function certificate(layoutId, stageIndex, seed, board, witness, generatorVersion = GENERATOR_VERSION) {
   const digest = seedHash(JSON.stringify([
-    RULESET_VERSION, GENERATOR_VERSION, layoutId, stageIndex, seed, board, witness,
+    RULESET_VERSION, generatorVersion, layoutId, stageIndex, seed, board, witness,
   ])).toString(16).padStart(8, '0');
-  return { rulesetVersion: RULESET_VERSION, generatorVersion: GENERATOR_VERSION, layoutId, stageIndex,
+  return { rulesetVersion: RULESET_VERSION, generatorVersion, layoutId, stageIndex,
     seed, board, witness, digest };
 }
 
@@ -52,27 +52,46 @@ const range = (start, end) => Array.from({ length: end - start }, (_, i) => star
 // segment, fill bands from the packed edge and clear from the exposed edge.
 // Removing from that edge cannot move any uncleared band. A band may hold
 // nested pairs such as A B C C B A, with the inner pairs certified first.
-function construct(layoutId, stageIndex, pairs, random, nested) {
+function construct(layoutId, stageIndex, pairs, random, nested, variant = 'classic') {
   const { cols, rows } = getLayout(layoutId);
   const { vertical, segments } = gravityPlan(layoutId, getStage(stageIndex).gravityId);
   const cross = vertical ? cols : rows;
   const pairedCross = cross - cross % 2;
   const bands = [];
   const extra = [];
-  for (const { start, end, towardEnd } of segments) {
-    let positions = range(start, end);
-    if (towardEnd === false) positions = positions.reverse();
-    for (const pos of positions) {
-      const cells = range(0, pairedCross).map(line => vertical ? pos * cols + line : line * cols + pos);
-      bands.push({ cells, pairs: [] });
-    }
-    // Horizontal gravity on 16×9 leaves an unpaired last row. These pairs
-    // pack independently along that row and do not straddle split segments.
-    if (pairedCross !== cross) {
-      const evenEnd = end - (end - start) % 2;
-      const cells = range(start, evenEnd).map(pos => pairedCross * cols + pos);
-      if (towardEnd === false) cells.reverse();
-      extra.push({ cells, pairs: [] });
+  if (variant === 'mixed-opening') {
+    // Fixed gravity lets each of two uneven regions resolve independently.
+    // Nest horizontally on one side and vertically on the other so the
+    // opening is not a stack of full-width mirrored rows.
+    const centre = Math.floor(cols / 4) * 2;
+    const cuts = [centre - 2, centre, centre + 2];
+    const cut = cuts[Math.floor(random() * cuts.length)];
+    const verticalOnLeft = random() < .5;
+    const edgeOnTop = random() < .5;
+    const [vStart, vEnd] = verticalOnLeft ? [0, cut] : [cut, cols];
+    const [hStart, hEnd] = verticalOnLeft ? [cut, cols] : [0, cut];
+    const band = cells => bands.push({ cells, pairs: [] });
+    for (const y of range(0, rows)) band(range(hStart, hEnd).map(x => y * cols + x));
+    const yStart = edgeOnTop ? 1 : 0;
+    for (const x of range(vStart, vEnd)) band(range(yStart, yStart + rows - 1).map(y => y * cols + x));
+    const edgeY = edgeOnTop ? 0 : rows - 1;
+    band(range(vStart, vEnd).map(x => edgeY * cols + x));
+  } else {
+    for (const { start, end, towardEnd } of segments) {
+      let positions = range(start, end);
+      if (towardEnd === false) positions = positions.reverse();
+      for (const pos of positions) {
+        const cells = range(0, pairedCross).map(line => vertical ? pos * cols + line : line * cols + pos);
+        bands.push({ cells, pairs: [] });
+      }
+      // Horizontal gravity on 16×9 leaves an unpaired last row. These pairs
+      // pack independently along that row and do not straddle split segments.
+      if (pairedCross !== cross) {
+        const evenEnd = end - (end - start) % 2;
+        const cells = range(start, evenEnd).map(pos => pairedCross * cols + pos);
+        if (towardEnd === false) cells.reverse();
+        extra.push({ cells, pairs: [] });
+      }
     }
   }
 
@@ -86,7 +105,16 @@ function construct(layoutId, stageIndex, pairs, random, nested) {
 
   const board = Array(cols * rows).fill(null);
   const witness = [];
-  const splitChance = stageIndex <= 3 ? .19 : stageIndex <= 6 ? .11 : .045;
+  const splitChance = variant === 'mixed-opening' ? .025 : stageIndex <= 3 ? .19 : stageIndex <= 6 ? .11 : .045;
+  const splitBands = new Set();
+  if (variant === 'compact-finale') {
+    // Change up to three bands, just once per band: less repetition without
+    // turning the whole board into adjacent pairs.
+    const shuffledBands = shuffle(bands.slice(), random);
+    const p = random();
+    const size = p < .35 ? 1 : p < .85 ? 2 : 3;
+    for (const band of shuffledBands.slice(0, size)) splitBands.add(band);
+  }
 
   function neighbors(index) {
     const col = index % cols;
@@ -94,7 +122,8 @@ function construct(layoutId, stageIndex, pairs, random, nested) {
       index + cols, col > 0 ? index - 1 : -1];
   }
 
-  function placeBand(cells, pairs, start, trackCompaction = false) {
+  function placeBand(cells, pairs, start, trackCompaction = false, splitRoot = false) {
+    const originalCount = pairs.length;
     let used = range(start, start + pairs.length * 2);
     function takeType(a, b) {
       // Keep comparable silhouettes across the grid without creating an
@@ -115,7 +144,8 @@ function construct(layoutId, stageIndex, pairs, random, nested) {
 
     function fill(left, count) {
       if (!count) return;
-      const split = nested && count > 1 && random() < splitChance;
+      const split = nested && count > 1 && (variant === 'compact-finale'
+        ? splitRoot && count === originalCount : random() < splitChance);
       const depth = !nested ? 1 : split ? count - 1 - Math.floor(random() * Math.min(3, count - 1)) : count;
       const right = left + depth * 2 - 1;
       const a = cells[left];
@@ -134,11 +164,12 @@ function construct(layoutId, stageIndex, pairs, random, nested) {
     fill(start, pairs.length);
   }
 
-  for (const { cells, pairs: types } of bands) {
+  for (const band of bands) {
+    const { cells, pairs: types } = band;
     // Even offsets keep the adjacent fallback's paired lines aligned.
     const free = cells.length - types.length * 2;
     const start = 2 * Math.floor(random() * (free / 2 + 1));
-    placeBand(cells, types, start);
+    placeBand(cells, types, start, false, splitBands.has(band));
   }
 
   for (const { cells, pairs: types } of extra) {
@@ -154,11 +185,15 @@ function makeVerified(layoutId, stageIndex, seed, pairTypes, before = null) {
   // adjacent-pair fallback; no search failures can trigger unbounded retries.
   for (let candidate = 0; candidate < 3; candidate++) {
     const random = randomFrom(JSON.stringify([GENERATOR_VERSION, layoutId, stageIndex, seed, candidate]));
-    const result = construct(layoutId, stageIndex, pairTypes, random, candidate !== 2);
+    const variant = before || candidate === 2 ? 'classic'
+      : layoutId === 'full-16x9' && stageIndex === 1 ? 'mixed-opening'
+      : layoutId !== 'full-16x9' && stageIndex >= 7 ? 'compact-finale' : 'classic';
+    const result = construct(layoutId, stageIndex, pairTypes, random, candidate !== 2, variant);
     if (!result || (before && result.board.every((tile, i) => tile === before[i]))) continue;
     if (verifyWitness(layoutId, stageIndex, result.board, result.witness)) {
-      return { ...certificate(layoutId, stageIndex, seed, result.board, result.witness),
-        method: candidate === 2 ? 'adjacent-fallback' : 'nested-bands' };
+      const version = variant === 'classic' ? GENERATOR_VERSION : 'diverse-opening-v2';
+      return { ...certificate(layoutId, stageIndex, seed, result.board, result.witness, version),
+        method: candidate === 2 ? 'adjacent-fallback' : variant === 'classic' ? 'nested-bands' : variant };
     }
   }
   return null;
