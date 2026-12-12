@@ -14,6 +14,9 @@ test('the game stays at its listed canonical route and legacy alias', () => {
   assert.equal(item?.href, '/games/dao-vang.html');
   assert.match(file('dao-vang.html'), /url=\/games\/dao-vang\.html/);
   const page = file('games/dao-vang.html');
+  assert.match(page, /<title>Đào Vàng \| Tobirift<\/title>/);
+  assert.match(page, /<h1 class="sr">Đào Vàng<\/h1>/);
+  assert.doesNotMatch(page, /class="hero"|id="best"|Kỷ lục|Mạch Vàng/);
   assert.match(page, /data-game-id="dao-vang"/);
   for (const path of ['src/pages/mach-vang.js', 'assets/styles/mach-vang.css']) {
     const version = createHash('sha256').update(file(path)).digest('hex').slice(0, 12);
