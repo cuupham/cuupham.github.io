@@ -5,7 +5,7 @@ import { gameRecord } from '../features/catalog/game-card.js?v=c81695067b26';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js';
-import { createPortalScene } from '../features/welcome/portal-scene.js';
+import { createPortalScene } from '../features/welcome/portal-scene.js?v=39cc3e31d479';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 

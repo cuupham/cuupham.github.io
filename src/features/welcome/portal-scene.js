@@ -5,6 +5,7 @@ export function createPortalScene(welcome) {
   const hand = scene.querySelector('.hand-target');
   const status = welcome.querySelector('#portal-status');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const portrait = matchMedia('(max-width: 980px) and (orientation: portrait)');
   const info = {
     gardenBase: [0, 0],
     gateStone: [0, 0],
@@ -62,8 +63,8 @@ export function createPortalScene(welcome) {
   const walkTime = firstStep + slowStep;
   const thresholdAt = begin + walkTime;
   const closeStart = thresholdAt - .43;
-  const closeAt = thresholdAt + 1.10;
-  const dissolveAt = closeAt + .16;
+  const closeAt = thresholdAt + 1.37;
+  const dissolveAt = closeAt + .26;
   const finish = dissolveAt + .52;
   const walkHead = [[219,-17],[652,278]];
   const faceCenter = [545,155];
@@ -359,18 +360,19 @@ export function createPortalScene(welcome) {
     if (close > 0) {
       // Keep space for the shoulders and the arch as the crossing light
       // carries through to the library. Limit the push on every aspect ratio.
+      const portraitWidth = portrait.matches ? .74 : .59;
       const portraitScale = Math.min(
         walkScale * 1.78,
-        layout.width * .59 / (bounds.right - bounds.left),
+        layout.width * portraitWidth / (bounds.right - bounds.left),
         layout.height * .32 / (bounds.bottom - bounds.top),
       );
       const face = bodyPoint(pose,faceCenter);
-      const headCenter = [(bounds.left+bounds.right)/2,(bounds.top+bounds.bottom)/2];
-      const aim = [lerp(headCenter[0],face[0],.25),headCenter[1] + .13 * layout.height / portraitScale];
+      const headX = (bounds.left + bounds.right) / 2;
+      const portraitY = portrait.matches ? .38 : .46;
       // Interpolate the smile's screen position separately from focal
       // length, so it doesn't arc up the frame as the camera approaches.
       const before = [(face[0]-position[0])*walkScale,(face[1]-position[1])*walkScale];
-      const after = [(face[0]-aim[0])*portraitScale,(face[1]-aim[1])*portraitScale];
+      const after = [(face[0]-headX)*.75*portraitScale,(portraitY-.5)*layout.height];
       const screenFace = point(before,after,close);
       scale = walkScale * (portraitScale / walkScale) ** close;
       position[0] = face[0] - screenFace[0] / scale;
@@ -554,9 +556,13 @@ export function createPortalScene(welcome) {
     // Very wide windows crop more sky and foreground, so keep both her head
     // and planted heels inside the shorter visible world.
     const halfHeight = height / (2 * scale);
-    const viewY = Math.max(507, origin[1] - halfHeight + 24);
+    // On narrow screens, the foreground continues behind the controls.
+    const viewY = portrait.matches ? 941 - halfHeight : Math.max(507, origin[1] - halfHeight + 24);
     const figureScale = Math.min(standingScale, (2 * halfHeight - 58) / frontFoot[1]);
-    const dpr = Math.min(devicePixelRatio,2);
+    // Bound the backing buffer when the full-height portrait scene is painted
+    // every frame on a high-density screen.
+    const maxDpr = portrait.matches ? Math.max(1, Math.sqrt(740_000 / (width * height))) : 2;
+    const dpr = Math.min(devicePixelRatio, 2, maxDpr);
     layout = { width,height,scale,figureScale,view:[origin[0],viewY],dpr };
     canvas.width = Math.round(width*dpr);
     canvas.height = Math.round(height*dpr);
