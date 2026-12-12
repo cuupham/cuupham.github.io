@@ -99,15 +99,18 @@
 
 .nem-bong-ro-shot-value {
   position: absolute;
-  inset: .625rem auto auto .625rem;
+  inset: var(--basket-tag-inset, .625rem auto auto .625rem);
   margin: 0;
-  padding: .25rem .625rem;
-  border-radius: 999px;
+  padding: var(--basket-tag-padding, .25rem .625rem);
+  border-radius: var(--basket-tag-radius, 999px);
   border: 1px solid #a88a9e;
   background: #171b32;
   color: #fff1d2;
-  font-size: var(--font-xs);
+  font-size: var(--basket-tag-font, var(--font-xs));
   font-weight: var(--weight-ui, 600);
+  max-inline-size: 64%;
+  line-height: var(--basket-tag-height, inherit);
+  pointer-events: none;
 }
 
 .nem-bong-ro-aim {
@@ -536,4 +539,113 @@
     linear-gradient(115deg, transparent 47%, #542417 48% 52%, transparent 53%),
     radial-gradient(circle at 30% 25%, #ffbe78, #ee793e 68%, #b74522);
   box-shadow: -.65rem .5rem 0 -.5rem #ffc17b;
+}
+
+/* Let opening and result panels grow past the court when text needs room.
+   The game still draws and takes aim on the original 520:310 canvas. */
+.nem-bong-ro-game { container: basket-frame / inline-size; }
+.nem-bong-ro-court { grid-template-columns: minmax(0, 1fr); }
+.nem-bong-ro-court > #court { grid-area: 1 / 1; align-self: start; }
+.nem-bong-ro-game[data-game-id] .nem-bong-ro-court > .game-overlay:not([hidden]) {
+  grid-area: 1 / 1;
+  position: relative;
+  inset: auto;
+  overflow: visible;
+}
+.nem-bong-ro-court .overlay-panel { min-inline-size: 0; }
+.nem-bong-ro-court .overlay-panel > :is(#start, #restart) { max-inline-size: 100%; }
+
+@container basket-frame (width < 16rem) {
+  .nem-bong-ro-game .nem-bong-ro-deck {
+    --basket-tag-inset: .25rem auto auto .25rem;
+    --basket-tag-padding: .125rem .25rem;
+    --basket-tag-radius: .375rem;
+    --basket-tag-font: .625rem;
+    --basket-tag-height: 1.2;
+  }
+  .nem-bong-ro-game .game-frame > .nem-bong-ro-intro { grid-template-columns: minmax(0, 1fr); }
+  .nem-bong-ro-mode { min-inline-size: 0; }
+  .nem-bong-ro-mode select { max-inline-size: 100%; }
+  .nem-bong-ro-court .overlay-panel > :is(#start, #restart) {
+    inline-size: 100%;
+    padding-inline: .375rem;
+  }
+  .nem-bong-ro-court [data-game-state="opening"] .overlay-sub { order: 1; }
+  .nem-bong-ro-court #game-status { text-wrap: balance; }
+  .nem-bong-ro-deck .nem-bong-ro-hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nem-bong-ro-hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+  .nem-bong-ro-hud .stat-chip:nth-child(n + 3) { border-block-start: 1px solid var(--basket-edge); }
+  .nem-bong-ro-game .nem-bong-ro-help header { flex-wrap: wrap; }
+}
+
+.nem-bong-ro-hud .stat-chip > span { white-space: normal; }
+.nem-bong-ro-aim { container: basket-aim / inline-size; }
+
+/* Inline-size containment must not make the portrait deck shrink on Start. */
+@media (orientation: portrait) {
+  .nem-bong-ro-game .nem-bong-ro-deck { width: 100%; }
+}
+
+/* Keep the native sliders usable beside the two square step buttons. */
+@container basket-aim (width < 20rem) {
+  .nem-bong-ro-controls {
+    --basket-step-size: clamp(44px, calc((100cqi - .5rem) / 3), var(--touch));
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .nem-bong-ro-stepper { grid-template-columns: var(--basket-step-size) minmax(0, 1fr) var(--basket-step-size); }
+  .nem-bong-ro-stepper button {
+    min-inline-size: var(--basket-step-size);
+    min-block-size: var(--basket-step-size);
+  }
+  .nem-bong-ro-slider input { min-block-size: var(--basket-step-size); }
+}
+
+@container basket-frame (width < 29rem) {
+  .nem-bong-ro-game[data-game-id] .game-toolbar > :is(button, a) { min-inline-size: 44px; }
+  .nem-bong-ro-court .overlay-panel { overflow-wrap: anywhere; }
+}
+
+/* An enlarged root increases the rem rails and can otherwise collapse the
+   court. Keep two usable lanes at short widths; fit the wide rails to space. */
+@media (orientation: landscape) and (width >= 35rem) {
+  @container basket-frame (width < 29rem) {
+    .nem-bong-ro-game[data-game-id] .game-frame > .nem-bong-ro-deck {
+      --basket-tag-inset: .25rem auto auto .25rem;
+      --basket-tag-padding: .125rem .25rem;
+      --basket-tag-radius: .375rem;
+      --basket-tag-font: .625rem;
+      --basket-tag-height: 1.2;
+      --basket-compact-guide: initial;
+      grid-template: "stats stats" auto "court aim" auto / minmax(0, 1fr) minmax(0, 42%);
+      width: 100%;
+      grid-row: 2;
+    }
+    .nem-bong-ro-game[data-game-id]:has(#play-area[data-phase="ready"]) .game-frame > .nem-bong-ro-intro,
+    .nem-bong-ro-game[data-game-id] .game-frame > .nem-bong-ro-intro {
+      position: static;
+      grid-row: 1;
+      inset: auto;
+      width: auto;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      box-shadow: none;
+    }
+    .nem-bong-ro-game[data-game-frame][data-game-id]:has(#play-area) .game-frame > .game-toolbar {
+      position: static;
+      grid-row: 3;
+      inset: auto;
+      width: min(100%, 24rem);
+    }
+    .nem-bong-ro-game .nem-bong-ro-court [data-game-state="opening"] .overlay-sub { order: 1; }
+    .nem-bong-ro-game[data-game-id] .nem-bong-ro-court .overlay-panel > :is(#start, #restart) {
+      inline-size: 100%;
+      padding-inline: .375rem;
+    }
+    .nem-bong-ro-game[data-game-id]:has(#play-area[data-phase="ready"]) .game-frame .nem-bong-ro-mode {
+      width: fit-content;
+      max-inline-size: 100%;
+    }
+  }
 }
