@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài sân, gấu áo vừa khô vướng vào sợi phơi. Thêu gỡ xuống, gấp để ngày mai đi hỏi việc. Cô sửa một đường lộn ở mép bằng tay mình; động tác có người làm rõ ràng ấy kết thúc buổi chiều, không đợi ký ức phải sáng thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu gỡ gấu áo khỏi sợi phơi rồi gấp áo cho ngày mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

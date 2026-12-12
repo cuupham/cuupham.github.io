@@ -26,3 +26,18 @@ export const CHUONG = {
     "Một phía dưới đã có nguồn quan sát trực tiếp mới. Nó chưa làm thành đủ bộ, không xóa các vùng chưa xem và không trả lời đường đi cũ. Dư nhìn chiếc bát yên ở chỗ giữ, thấy mình có thể chịu được một trang còn khoảng thiếu khi phần đã biết trên đó thật sự thuộc về mắt mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn chiếc bát đã nằm yên trên tựa ở chỗ giữ, sau lượt quan sát đáy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

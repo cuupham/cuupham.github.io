@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi mang ghế trả Nhạn, anh thấy ở dưới bậc có người dừng lại hỏi đường lên. Ông ngồi bên gáo đưa ngón tay chỉ chỗ đá, bàn tay còn lại đặt yên trên đầu gối. Anh đứng đủ lâu để nghe bước chân qua, rồi lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch123.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông mở gói lá, đẩy đồng tiền về phía người em.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch123-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
