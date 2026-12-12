@@ -22,3 +22,18 @@ export const CHUONG = {
     "Khi ra lối xuống bãi, Khuê nghe sau lưng có người hỏi sao hôm nay bà trả hai đĩa sớm. Cậu không nghe trọn câu đáp. Cậu đang xỏ lại quai túi tiền ở phía trong áo, tay kia chỉ cầm mảnh vải cuộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê dùng hai tay nhấc chiếc rổ có bánh để thử lối đi rộng cùng bà bán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

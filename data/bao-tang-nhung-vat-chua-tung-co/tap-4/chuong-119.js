@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư treo khăn lên chỗ khô. Ngày mai đã có bờ, buổi chiều cũng có điểm khép. Anh tắt đèn bàn thường sau khi kiểm phần còn lại, không để ánh sáng cháy thay lời hứa rằng mình vẫn đang làm việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch119.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa tay về công tắc đèn bàn, khăn đã treo bên vách xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch119-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
