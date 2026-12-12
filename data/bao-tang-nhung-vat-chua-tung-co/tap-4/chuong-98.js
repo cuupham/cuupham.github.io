@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuộc gọi kết thúc đúng lúc đã hẹn. Dư đặt báo giờ để nhận bản trả lời, không đặt một kỳ vọng rằng Liên sẽ thức cùng mình. Anh đi rửa cốc, uống nước rồi nằm xuống; công việc sáng có một nguồn sẽ đối tiếp, còn đêm được trả lại cho người có phần đời không nằm trong lô bán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liên nghe cuộc gọi ngoài giờ để chốt việc sáng hôm sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
