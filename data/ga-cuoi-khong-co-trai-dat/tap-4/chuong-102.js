@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha nhìn trang chữ còn mở, lần đầu tối ấy thấy một việc chưa cất không nhất thiết là chưa sẵn sàng. Anh hỏi trước khi vặn nhỏ đèn, đợi con đánh dấu xong dòng cuối. Bên ngoài còn người so hành lý, còn tiếng hỏi mai đi chưa. Trong khoảng sáng họ giữ lại, An chuẩn bị cho lớp của mình, và cha cô học để một ngày có thể đổi mà không lấy mất hết hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đợi An đánh dấu dòng cuối rồi mới vặn nhỏ đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông đợi cháu nhặt xong mới giơ tay gọi. Trong khi nó kể chuyện từ đầu buổi, ông kéo dây thun ngay lại, để tờ cần đọc vào ngày quầy gọi vẫn nằm trên cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu chỉ ông Lý chiếc ghế chờ còn nhìn được quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
