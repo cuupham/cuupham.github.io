@@ -223,7 +223,6 @@
 /* Short portrait: keep both links on the heading line without shrinking the
    board or the touch targets. Larger text may wrap the links naturally. */
 @media (orientation: portrait) and (width <= 24rem) and (height <= 39rem) {
-  .tetris-game .game-frame { container: tetris-frame / inline-size; }
   .tetris-game .tetris-game-head { column-gap: .375rem; }
   .tetris-game .tetris-game-head .game-meta {
     flex: 1 1 11.625rem;
@@ -242,29 +241,6 @@
   .tetris-game .game-meta .game-guide-link {
     flex: 0 0 auto;
     margin-inline-start: 0;
-  }
-  /* If the frame is narrow relative to the font, let the board and tools
-     stack instead of taking space away from the cells or touch targets. */
-  @container tetris-frame (width < 16.5rem) {
-    .tetris-game.c5-board-game .game-frame .tetris-stage {
-      grid-template:
-        "identity" auto "scores" auto "mode" auto "board" auto
-        "controls" auto "tools" auto "status" auto / minmax(0, 1fr);
-    }
-    .tetris-game.c5-board-game .tetris-stage .hud {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .tetris-game .hud .stat-chip:nth-child(3) { border-inline-start: 0; }
-    .tetris-game .tetris-mode { grid-template-columns: minmax(0, 1fr); }
-    .tetris-game .tetris-mode select { min-inline-size: 0; }
-    .tetris-game .game-frame .game-toolbar {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .tetris-game.c5-board-game .game-frame .game-toolbar > :is(a, button) {
-      padding-inline: .25rem;
-      white-space: normal;
-    }
   }
 }
 
@@ -328,4 +304,141 @@
 
 @media (prefers-reduced-motion: reduce) {
   .tetris-game .game-overlay { transition: none; }
+}
+
+/* The menu and fixed-ratio canvas share a cell. If the menu needs more
+   height, the document grows instead of clipping the menu's action. */
+.tetris-game .game-frame { container: tetris-frame / inline-size; }
+.tetris-game .tetris-play-area { grid-template-columns: minmax(0, 1fr); }
+.tetris-game .tetris-play-area > #board-tetris { grid-area: 1 / 1; align-self: start; }
+.tetris-game.c5-board-game .tetris-play-area > .game-overlay:not([hidden]) {
+  grid-area: 1 / 1;
+  position: relative;
+  inset: auto;
+  overflow: visible;
+}
+.tetris-game.c5-board-game .tetris-play-area .overlay-panel {
+  min-inline-size: 0;
+  max-block-size: none;
+  overflow: visible;
+}
+
+.tetris-game.c5-board-game .tetris-control-deck #direction-pad button {
+  min-inline-size: var(--tetris-reflow-touch, var(--touch));
+  min-block-size: var(--tetris-reflow-touch, var(--touch));
+}
+.tetris-game.c5-board-game .tetris-control-deck .game-actions button {
+  min-block-size: var(--tetris-reflow-touch, var(--touch));
+}
+.tetris-game.c5-board-game .game-frame .game-toolbar > :is(a, button) {
+  min-inline-size: var(--tetris-reflow-touch, var(--touch));
+  min-block-size: var(--tetris-reflow-touch, var(--touch));
+}
+
+/* Reflow when there isn't enough room at the current text size, rather than
+   relying on the device's nominal width or putting the menu in a scroller. */
+@container tetris-frame (width < 16.5rem) {
+  .tetris-game.c5-board-game .game-frame .tetris-stage {
+    --tetris-reflow-touch: clamp(44px, 1.5rem, var(--touch));
+    grid-template:
+      "identity" auto "scores" auto "mode" auto "board" auto
+      "controls" auto "tools" auto "status" auto / minmax(0, 1fr);
+  }
+  .tetris-game.c5-board-game .tetris-stage .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tetris-game .hud .stat-chip:nth-child(3) { border-inline-start: 0; }
+  .tetris-game.c5-board-game .tetris-mode { grid-template-columns: minmax(0, 1fr); }
+  .tetris-game .tetris-mode select { min-inline-size: 0; }
+  .tetris-game.c5-board-game .tetris-play-area {
+    --tetris-board-width: max(96px, (100svh - 4rem) / 2);
+    width: 100%;
+  }
+  .tetris-game.c5-board-game .tetris-play-area .overlay-panel {
+    inline-size: 100%;
+    overflow-wrap: anywhere;
+  }
+  .tetris-game.c5-board-game .tetris-play-area .game-overlay {
+    align-content: start;
+  }
+  .tetris-game.c5-board-game [data-game-state="opening"] .overlay-sub { order: 1; }
+  .tetris-game.c5-board-game .tetris-play-area #overlay-action {
+    min-inline-size: min(100%, var(--game-cta-width));
+    max-inline-size: 100%;
+    padding-inline: .375rem;
+  }
+  .tetris-game.c5-board-game .tetris-control-deck #direction-pad {
+    grid-template-columns: repeat(4, minmax(44px, 1fr));
+    gap: .25rem;
+  }
+  .tetris-game.c5-board-game .tetris-control-deck .game-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tetris-game.c5-board-game .game-frame .game-toolbar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .25rem;
+  }
+  .tetris-game.c5-board-game .game-frame .game-toolbar > :is(a, button) {
+    padding-inline: .25rem;
+    white-space: normal;
+  }
+}
+
+@media (orientation: landscape) and (width >= 35rem), (width >= 48rem) {
+  @container tetris-frame (width < 26rem) {
+    .tetris-game.c5-board-game .game-frame .tetris-stage {
+      --tetris-reflow-touch: clamp(44px, 1.5rem, var(--touch));
+      grid-template:
+        "identity identity" auto "scores scores" auto "mode mode" auto
+        "board controls" auto "tools tools" auto "status status" auto /
+        minmax(0, 1fr) minmax(0, 41%);
+    }
+    .tetris-game.c5-board-game .tetris-stage :is(.tetris-summary, .tetris-tools) { display: contents; }
+    .tetris-game.c5-board-game .tetris-stage .hud { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tetris-game.c5-board-game .tetris-play-area {
+      --tetris-board-width: max(96px, (100svh - 4rem) / 2);
+      width: 100%;
+    }
+    .tetris-game.c5-board-game .tetris-play-area .game-overlay {
+      grid-template-columns: minmax(0, 1fr);
+      align-content: start;
+      justify-items: stretch;
+    }
+    .tetris-game.c5-board-game [data-game-state="opening"] .overlay-sub { order: 1; }
+    .tetris-game.c5-board-game .tetris-play-area #overlay-action {
+      min-inline-size: min(100%, var(--game-cta-width));
+      max-inline-size: 100%;
+      padding-inline: .375rem;
+    }
+    .tetris-game.c5-board-game .tetris-play-area .overlay-panel {
+      inline-size: 100%;
+      overflow-wrap: anywhere;
+    }
+    .tetris-game.c5-board-game .tetris-control-deck #direction-pad {
+      grid-template-columns: repeat(2, minmax(44px, 1fr));
+      gap: .25rem;
+    }
+    .tetris-game.c5-board-game .tetris-control-deck #direction-pad button {
+      padding: 0;
+      font-size: 1rem;
+      line-height: 1;
+    }
+    .tetris-game.c5-board-game .tetris-control-deck .game-actions {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .tetris-game.c5-board-game .tetris-control-deck .game-actions button {
+      padding: .1875rem;
+      font-size: .6875rem;
+      line-height: 1.2;
+    }
+    .tetris-game.c5-board-game .game-frame .tetris-stage .game-toolbar {
+      grid-area: tools;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .25rem;
+    }
+    .tetris-game.c5-board-game .game-frame .game-toolbar > :is(a, button) {
+      padding-inline: .25rem;
+      white-space: normal;
+    }
+  }
 }
