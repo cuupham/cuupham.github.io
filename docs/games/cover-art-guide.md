@@ -15,7 +15,7 @@ Bìa tốt giúp nhận ra trò chơi trước khi đọc tên. Bìa không ph�
 | Mẫu | Chi tiết đáng học | Tránh |
 | --- | --- | --- |
 | [Hứng mưa](../../assets/images/games/covers/hung-mua.svg) | Xô, vệt nước và tia bắn cho thấy hành động đang xảy ra | Chỉ vạch lưới với vài chấm rơi |
-| [Đào vàng](../../assets/images/games/covers/dao-vang.svg) | Dây móc nối người thợ với khối vàng; các lớp đất làm rõ hướng kéo | Nhồi đồng hồ, shop vào ảnh hoặc cắt đầu nhân vật |
+| [Đào vàng](../../assets/images/games/covers/dao-vang.webp) | Tay quay, dây và móc tạo một đường chéo đến khối vàng. Ở ảnh nhỏ vẫn thấy rõ mặt thợ mỏ và móc | Nhồi đồng hồ, shop vào ảnh hoặc cắt đầu nhân vật |
 
 ## Kiểm tra trước khi merge
 
