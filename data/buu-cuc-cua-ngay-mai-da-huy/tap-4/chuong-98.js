@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lồng thứ hai vẫn ở chỗ đã dời khỏi nước trước đó. Không ai sửa mái, không ai lấy thêm dây. Nhưng khi người vợ gọi chồng nhìn mình một chút, anh quay mặt được mà không phải xoắn cả vai theo cửa; khoảng tự do nhỏ ấy có thật, và chưa đủ để họ rời hai lồng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần ngồi ở chỗ mới khi người chồng ngỏ lời cảm ơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

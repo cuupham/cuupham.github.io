@@ -24,3 +24,18 @@ export const CHUONG = {
     "Liễu đóng một chiếc ô, vuốt vải cho khỏi kẹt vào nan. Chữ ký hôm nay không đưa bà ra khỏi nhà. Ngày mai bà vẫn cần qua được cổng, và bà muốn khi về có đủ giờ nấu nồi cơm của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch098.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu khép ô và vuốt vải để khỏi mắc vào nan.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch098-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
