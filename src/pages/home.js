@@ -4,7 +4,7 @@ import { LISTED_GAMES } from '../../data/games.js?v=c5c887fc3ae1';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js';
-import { createPortalScene } from '../features/welcome/portal-scene.js?v=897f7b2128c6';
+import { createPortalScene } from '../features/welcome/portal-scene.js?v=40aa8d1d0f74';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
