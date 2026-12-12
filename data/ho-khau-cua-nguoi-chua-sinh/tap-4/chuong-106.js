@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên về quầy, chuyển đề nghị trong ca đã giao. Trên phiếu, cô để phần thiệt hại chưa yêu cầu ở đúng trạng thái, không gọi nó là đã giải quyết. Tấm vải bỏ lại trên hiên còn một vệt rách; người đang dùng nó có quyền chọn đường nào cần may trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu giũ tấm vải trên hiên; Miên ngồi đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

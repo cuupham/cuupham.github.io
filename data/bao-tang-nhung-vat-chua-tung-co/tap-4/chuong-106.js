@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ đã bỏ khỏi dự thảo một nguyên nhân tưởng sẽ giúp việc nhanh hơn. Phần còn lại ít kịch tính nhưng chịu được khi đọc chậm: rút lô này chưa xét hết bộ gốm, và việc chưa xét hết không cho ai quyền dùng phiên bán để ép mọi câu hỏi phải có đáp án ngay sáng nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt tay lên bìa, ngồi lại khi tiếng thử âm thanh vọng vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

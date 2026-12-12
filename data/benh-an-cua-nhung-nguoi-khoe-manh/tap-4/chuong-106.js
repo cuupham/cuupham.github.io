@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người hẹn đã giao chìa, đang qua đoạn đường có mái hiên. Họ tính vẫn tới trước mốc bác sĩ vừa cho. Người trực chờ họ đặt máy, lấy tờ giờ khỏi ngăn và để phía mình có thể nhìn ngay khi có tiếng gõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực lấy tờ giờ khỏi ngăn sau khi cuộc gọi kết thúc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
