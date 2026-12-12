@@ -408,9 +408,14 @@ export function createPortalScene(welcome) {
     composite.clearRect(0,0,rasterWidth,rasterHeight);
     composite.globalCompositeOperation = 'lighter';
     for (const [index,{image}] of frames.entries()) {
-      if (stops.every(({weights})=>weights[index]===0)) continue;
+      const visible = ({weights})=>weights[index]>0;
+      const firstRow = stops.findIndex(visible);
+      if (firstRow<0) continue;
+      const lastRow = stops.findLastIndex(visible);
+      const rowHeight = rasterHeight/(stops.length-1);
       layer.clearRect(0,0,rasterWidth,rasterHeight);
-      paintPivotPose(layer,image,marks,target,index);
+      paintPivotPose(layer,image,marks,target,index,{left:0,right:rasterWidth,
+        top:(firstRow-1)*rowHeight,bottom:(lastRow+1)*rowHeight});
       const mask=layer.createLinearGradient(0,0,0,rasterHeight);
       for (const {row,weights} of stops) mask.addColorStop(row,`rgba(0,0,0,${weights[index]})`);
       layer.globalCompositeOperation = 'destination-in';
