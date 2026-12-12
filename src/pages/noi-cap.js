@@ -185,14 +185,9 @@ function constructGrid(layoutId) {
       fallback.className = 'nc-tile-fallback';
       fallback.setAttribute('aria-hidden', 'true');
       fallback.hidden = true;
-      image.addEventListener('error', () => {
-        image.hidden = true;
-        fallback.hidden = false;
-      });
-      image.addEventListener('load', () => {
-        image.hidden = false;
-        fallback.hidden = true;
-      });
+      const syncArtwork = () => syncTileArtwork(image, fallback);
+      image.addEventListener('error', syncArtwork);
+      image.addEventListener('load', syncArtwork);
       button.append(image, fallback);
       cell.append(button);
       rowNode.append(cell);
@@ -281,6 +276,13 @@ function nearestTile(tiles, old) {
   return best;
 }
 
+function syncTileArtwork(image, fallback) {
+  // Browsers may continue painting the last decoded image while a new src loads.
+  const ready = image.complete && image.naturalWidth > 0 && image.currentSrc === image.src;
+  image.hidden = !ready;
+  fallback.hidden = ready;
+}
+
 function renderTile(index, kind, selected, matched, hinted) {
   const slot = cells[index];
   if (slot.kind !== kind) {
@@ -296,13 +298,11 @@ function renderTile(index, kind, selected, matched, hinted) {
       slot.button.dataset.kind = String(kind);
       slot.button.setAttribute('aria-label', name + ', hàng ' + (Number(slot.button.dataset.row) + 1) + ', cột ' + (Number(slot.button.dataset.col) + 1));
       slot.fallback.textContent = short ?? name;
-      slot.image.hidden = false;
-      slot.fallback.hidden = true;
-      if (slot.image.getAttribute('src') !== src) slot.image.src = src;
-      else if (slot.image.complete && !slot.image.naturalWidth) {
-        slot.image.hidden = true;
-        slot.fallback.hidden = false;
+      // A previously failed resource can retry on a later assignment, not on each render.
+      if (slot.image.getAttribute('src') !== src || (slot.image.complete && !slot.image.naturalWidth)) {
+        slot.image.src = src;
       }
+      syncTileArtwork(slot.image, slot.fallback);
     }
   }
   const active = String(index === selected);
