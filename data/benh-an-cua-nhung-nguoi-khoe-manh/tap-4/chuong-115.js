@@ -26,3 +26,18 @@ export const CHUONG = {
     "“Lần tới đừng để tôi chọn giữa cửa và ngăn,” người thay nói. “Xếp một phần trước, tôi giữ phần còn lại.” Bác sĩ khép lượt giao bằng cách tự mang tờ trong ra. Thu đón ở cửa để biết ông đã ra được đến đâu. Hôm ấy tới được đúng chỗ người thay đứng; lần tới họ sẽ thử khi chỗ đó do một mình người thay giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu cầm tập thử chờ người cùng ca kéo ghế giữa hai bàn và nghe máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
