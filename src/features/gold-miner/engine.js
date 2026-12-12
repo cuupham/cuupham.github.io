@@ -1,305 +1,222 @@
-import {
-  ITEM_TYPES, SHOP_ITEMS, WORLD, MAX_ANGLE, ROUND_SECONDS,
-  layoutForLevel, targetForLevel, randomUnit,
-} from './levels.js?v=de5d458dcdf4';
+import { BANK_TICKS, FIELD, ITEMS, MAX_DYNAMITE, ROUND_TICKS, TICKS, drawBag, groupFor, makeLayout, makeOffers, randomStream, targetFor } from './levels.js?v=mine2';
 
-export { ITEM_TYPES, SHOP_ITEMS, WORLD, MAX_ANGLE, ROUND_SECONDS, targetForLevel };
+const REST = FIELD.rest;
+const DROP = 600 / TICKS;
+const LIMIT = FIELD.sweep;
+const STEP_ANGLE = (2 * LIMIT) / (2 * TICKS);
+const BLAST = 100;
+const STREAM = { layout: 1, bag: 2, shop: 3 };
+const S = TICKS;
 
-const HOOK_REST = 22;
-const HOOK_RADIUS = 8;
-const DROP_SPEED = 445;
-const REEL_SPEED = 470;
-const SWING_SPEED = 1.49;
-const STEP_MAX = 1 / 120;
-const EPSILON = 1e-8;
-
-const emptyBuffs = () => ({ strength: false, clover: false, rockBook: false, polish: false });
-const emptyHook = () => ({ mode: 'swing', angle: -.55, direction: 1, length: HOOK_REST, cargoId: null });
-
-function emit(state, type, details = {}) {
-  state.event = { id: ++state.eventId, type, ...details };
+export function createRun(seed) {
+  return { seed: seed >>> 0, phase: 'ready', level: 0, tick: 0, money: 0, dynamite: 0,
+    modifiers: {}, offers: [], objects: [], goal: targetFor(1), hook: null, effects: [], events: [] };
 }
 
-// All mutating exports only affect the supplied state and consume its injected
-// RNG. The caller owns frame timing, controls, audio, rendering and storage.
-export function createGame({ rng = Math.random, layoutFactory = layoutForLevel } = {}) {
-  return init({ rng, layoutFactory, eventId: 0 });
+function event(run, type, fields = {}) {
+  run.events.push({ type, level: run.level, tick: run.tick, ...fields });
 }
 
-function init(state) {
-  Object.assign(state, {
-    phase: 'ready', paused: false, level: 1, cash: 0, target: targetForLevel(1),
-    timeLeft: ROUND_SECONDS, roundHits: 0, totalHits: 0, dynamite: 0,
-    buffs: emptyBuffs(), nextBuffs: emptyBuffs(),
-    shop: [], nextLayout: null, minCashAfterShop: 0, event: null, elapsed: 0, hook: emptyHook(),
-  });
-  populate(state, 1);
-  return state;
-}
-
-export function resetGame(state) {
-  init(state);
-  emit(state, 'ready');
-  return true;
-}
-
-function populate(state, level, layout = state.layoutFactory(level, state.rng)) {
-  state.items = layout.map((obj, i) => ({
-    ...obj, id: i + 1, radius: ITEM_TYPES[obj.type].radius, caught: false, removed: false,
-  }));
-}
-
-function beginRound(state, level) {
-  // The ready screen shows the exact first field that Start will use.
-  if (level !== 1) populate(state, level, state.nextLayout ?? undefined);
-  state.nextLayout = null;
-  state.minCashAfterShop = 0;
-  state.phase = 'playing';
-  state.paused = false;
-  state.level = level;
-  state.target = targetForLevel(level);
-  state.timeLeft = ROUND_SECONDS;
-  state.roundHits = 0;
-  state.elapsed = 0;
-  state.hook = emptyHook();
-  state.shop = [];
-  state.buffs = state.nextBuffs;
-  state.nextBuffs = emptyBuffs();
-  emit(state, 'round-start', { level, target: state.target });
-}
-
-export function startGame(state) {
-  if (state.phase === 'over') init(state);
-  if (state.phase !== 'ready') return false;
-  beginRound(state, 1);
-  return true;
-}
-
-export function advanceLevel(state) {
-  if (state.phase !== 'shop') return false;
-  beginRound(state, state.level + 1);
-  return true;
-}
-
-export function pauseGame(state) {
-  if (state.phase !== 'playing' || state.paused) return false;
-  state.paused = true;
-  emit(state, 'pause');
-  return true;
-}
-
-export function resumeGame(state) {
-  if (state.phase !== 'playing' || !state.paused) return false;
-  state.paused = false;
-  emit(state, 'resume');
-  return true;
-}
-
-export function dropHook(state) {
-  if (state.phase !== 'playing' || state.paused || state.hook.mode !== 'swing') return false;
-  state.hook.mode = 'extend';
-  emit(state, 'drop');
-  return true;
-}
-
-export function hookPoint(state) {
-  const { angle, length } = state.hook;
-  return { x: WORLD.pivotX + Math.sin(angle) * length, y: WORLD.pivotY + Math.cos(angle) * length };
-}
-
-export function useDynamite(state) {
-  const { hook } = state;
-  if (state.phase !== 'playing' || state.paused || hook.mode !== 'retract' ||
-      hook.cargoId === null || state.dynamite <= 0) return false;
-  const item = state.items.find(i => i.id === hook.cargoId);
-  if (!item || item.removed) return false;
-
-  const point = hookPoint(state);
-  state.dynamite--;
-  item.caught = false;
-  item.removed = true;
-  hook.cargoId = null;
-  emit(state, 'blast', { ...point, itemId: item.id, itemType: item.type });
-  return true;
-}
-
-function openShop(state) {
-  state.nextLayout = state.layoutFactory(state.level + 1, state.rng);
-  // A player may buy several offers. Do not let purchases make the next
-  // target mathematically impossible even if all ordinary loot is recovered.
-  const ordinaryValue = state.nextLayout.reduce((sum, item) =>
-    sum + (item.type === 'mole' ? 0 : ITEM_TYPES[item.type].value), 0);
-  state.minCashAfterShop = Math.max(0, targetForLevel(state.level + 1) - ordinaryValue);
-  state.shop = Object.entries(SHOP_ITEMS).map(([id, { min, max, name, description }]) => {
-    const cost = min + randomUnit(state.rng) * (max - min) + Math.min(40, 3 * (state.level - 1));
-    return { id, name, description, price: Math.round(cost / 5) * 5, sold: false };
-  });
-}
-
-export function canBuyItem(state, id) {
-  if (state.phase !== 'shop') return false;
-  const item = state.shop.find(i => i.id === id);
-  return Boolean(item && !item.sold && state.cash - item.price >= state.minCashAfterShop);
-}
-
-export function buyItem(state, id) {
-  if (!canBuyItem(state, id)) return false;
-  const item = state.shop.find(i => i.id === id);
-  state.cash -= item.price;
-  item.sold = true;
-  if (id === 'dynamite') state.dynamite++;
-  else state.nextBuffs[id] = true;
-  emit(state, 'purchase', { shopId: id, amount: item.price });
-  return true;
-}
-
-function finishRound(state) {
-  state.timeLeft = 0;
-  const item = state.items.find(i => i.id === state.hook.cargoId);
-  if (item) item.caught = false;
-  state.hook = emptyHook();
-  if (state.cash >= state.target) {
-    state.phase = 'shop';
-    openShop(state);
-    emit(state, 'round-pass', { level: state.level, amount: state.cash, target: state.target });
-  } else {
-    state.phase = 'over';
-    emit(state, 'round-fail', { level: state.level, amount: state.cash, target: state.target });
+export function openRound(run) {
+  if (!['ready', 'shop'].includes(run.phase)) return false;
+  run.phase = 'brief';
+  run.level++;
+  run.tick = 0;
+  run.goal = targetFor(run.level);
+  const variant = Math.floor(randomStream(run.seed, run.level, STREAM.layout)() * 3);
+  const group = groupFor(run.level);
+  const bags = randomStream(run.seed, run.level, STREAM.bag);
+  run.objects = makeLayout(group, variant).map(item => item.kind === 'bag'
+    ? { ...item, ...drawBag(bags, run.modifiers.clover, run.dynamite) } : item);
+  if (group >= 3) {
+    const speed = 370 / (4.2 * S);
+    run.objects.push({ id: 80, kind: 'mole', ...ITEMS.mole, x: 320, y: 111, min: 135, max: 505, vx: variant === 1 ? -speed : speed });
   }
+  run.hook = { mode: 'swing', angle: 0, direction: 1, length: REST, held: null, pending: null };
+  run.effects = [];
+  run.offers = [];
+  run.result = null;
+  return true;
 }
 
-function bagReward(state) {
-  const roll = randomUnit(state.rng);
-  if (state.buffs.clover) {
-    if (roll < .14) return { reward: 'dynamite', amount: 0 };
-    if (roll < .26) return { reward: 'strength', amount: 0 };
-    return { reward: 'cash', amount: roll < .60 ? 200 : roll < .84 ? 400 : 800 };
-  }
-  if (roll < .12) return { reward: 'dynamite', amount: 0 };
-  if (roll < .20) return { reward: 'strength', amount: 0 };
-  return { reward: 'cash', amount: roll < .45 ? 40 : roll < .72 ? 100 : roll < .93 ? 200 : 500 };
+export function beginRound(run) {
+  if (run.phase !== 'brief') return false;
+  run.phase = 'playing';
+  event(run, 'roundOpened', { goal: run.goal, money: run.money });
+  return true;
 }
 
-function collect(state, item) {
-  const { family, value } = ITEM_TYPES[item.type];
-  let outcome = { reward: 'cash', amount: value };
-  if (family === 'bag') {
-    outcome = bagReward(state);
-    if (outcome.reward === 'dynamite') state.dynamite++;
-    if (outcome.reward === 'strength') state.buffs.strength = true;
-  }
-  if (family === 'rock' && state.buffs.rockBook) outcome.amount *= 3;
-  if (family === 'diamond' && state.buffs.polish) outcome.amount = 900;
-  if (family === 'gold') {
-    state.roundHits++;
-    state.totalHits++;
-  }
-  item.caught = false;
-  item.removed = true;
-  state.cash += outcome.amount;
-  emit(state, 'collect', { itemType: item.type, itemId: item.id, ...outcome });
+export function togglePause(run) {
+  if (run.phase === 'playing') run.phase = 'paused';
+  else if (run.phase === 'paused') run.phase = 'playing';
+  else return false;
+  return true;
 }
 
-function sweep(hook, dt) {
-  hook.angle += hook.direction * SWING_SPEED * dt;
-  if (hook.angle > MAX_ANGLE) {
-    hook.angle = 2 * MAX_ANGLE - hook.angle;
-    hook.direction = -1;
-  } else if (hook.angle < -MAX_ANGLE) {
-    hook.angle = -2 * MAX_ANGLE - hook.angle;
-    hook.direction = 1;
-  }
+export function tip(angle, length) {
+  return { x: FIELD.x + Math.sin(angle) * length, y: FIELD.y + Math.cos(angle) * length };
 }
 
-function extend(state, dt) {
-  const { hook } = state;
-  const dx = Math.sin(hook.angle);
-  const dy = Math.cos(hook.angle);
-  const edge = HOOK_RADIUS + 6;
-  const maxBottom = (WORLD.height - edge - WORLD.pivotY) / dy;
-  const maxSide = Math.abs(dx) > EPSILON
-    ? (dx > 0 ? WORLD.width - edge - WORLD.pivotX : WORLD.pivotX - edge) / Math.abs(dx)
-    : Infinity;
-  const maxLength = Math.min(maxBottom, maxSide);
-  const next = Math.min(maxLength, hook.length + DROP_SPEED * dt);
+// Nearest contact along this tick's ray segment, not merely the closest center.
+export function firstContact(a, b, objects) {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const span = Math.hypot(dx, dy);
+  if (!span) return null;
+  let hit = null;
+  for (const item of objects) {
+    const x = item.x - a.x, y = item.y - a.y;
+    const r = item.radius + 3;
+    const forward = (x * dx + y * dy) / span;
+    const sideways = (x * dy - y * dx) / span;
+    if (Math.abs(sideways) > r) continue;
+    const half = Math.sqrt(r * r - sideways * sideways);
+    const enter = Math.max(0, forward - half);
+    if (forward + half < 0 || enter > span) continue;
+    if (!hit || enter < hit.distance || (enter === hit.distance && item.id < hit.item.id)) hit = { item, distance: enter };
+  }
+  return hit;
+}
 
-  // Use the first circle intersection along the newly swept rope segment:
-  // high refresh/low refresh cannot skip a small diamond.
-  let contact = null;
-  let eventDistance = Infinity;
-  for (const item of state.items) {
-    if (item.removed || item.caught) continue;
-    const ix = item.x - WORLD.pivotX;
-    const iy = item.y - WORLD.pivotY;
-    const along = ix * dx + iy * dy;
-    const across = ix * dy - iy * dx;
-    const reach = item.radius + HOOK_RADIUS;
-    if (along < 0 || Math.abs(across) > reach) continue;
-    const halfChord = Math.sqrt(Math.max(0, reach * reach - across * across));
-    const enter = Math.max(hook.length, along - halfChord);
-    if (along + halfChord >= hook.length && enter <= next && enter < eventDistance) {
-      contact = item;
-      eventDistance = enter;
+function burst(run, x, y, radius) {
+  run.effects.push({ x, y, radius, tick: run.tick });
+}
+
+function barrelBlast(run, first) {
+  const chain = [first];
+  const removed = new Set([first.id]);
+  for (const center of chain) {
+    burst(run, center.x, center.y, BLAST);
+    for (const obj of run.objects) {
+      if (removed.has(obj.id) || (obj.x - center.x) ** 2 + (obj.y - center.y) ** 2 > BLAST ** 2) continue;
+      removed.add(obj.id);
+      if (obj.kind === 'barrel') chain.push(obj);
     }
   }
-
-  if (contact) {
-    contact.caught = true;
-    hook.length = eventDistance;
-    hook.mode = 'retract';
-    hook.cargoId = contact.id;
-    emit(state, 'catch', { itemId: contact.id, itemType: contact.type });
-  } else {
-    hook.length = next;
-    if (next >= maxLength) {
-      hook.mode = 'retract';
-      emit(state, 'miss');
-    }
-  }
+  run.objects = run.objects.filter(item => !removed.has(item.id));
+  event(run, 'blast', { count: removed.size });
 }
 
-function retract(state, dt) {
-  const { hook } = state;
-  const cargo = hook.cargoId === null ? null : state.items.find(i => i.id === hook.cargoId);
-  const weight = cargo ? ITEM_TYPES[cargo.type].weight : 0;
-  const speed = REEL_SPEED / (1 + weight * (state.buffs.strength ? .16 : .44));
-  hook.length = Math.max(HOOK_REST, hook.length - speed * dt);
-  if (hook.length === HOOK_REST) {
+export function drop(run) {
+  if (run.phase !== 'playing' || run.hook.mode !== 'swing') return false;
+  run.hook.mode = 'out';
+  return true;
+}
+
+export function discard(run) {
+  const hook = run.hook;
+  if (run.phase !== 'playing' || !run.dynamite || hook.mode !== 'in' || !hook.held?.weight) return false;
+  const { x, y } = tip(hook.angle, hook.length);
+  burst(run, x, y, 48);
+  event(run, 'blast', { id: hook.held.id });
+  run.dynamite--;
+  hook.held = null;
+  return true;
+}
+
+function payout(run, item) {
+  if (item.bonus === 'dynamite') run.dynamite = Math.min(MAX_DYNAMITE, run.dynamite + item.amount);
+  if (item.bonus === 'strength') run.modifiers.strength = (run.modifiers.strength ?? 0) + item.amount;
+  const base = item.bonus === 'cash' ? item.amount : item.value;
+  const value = base * (run.modifiers.book && ['rock', 'stone'].includes(item.kind) ? 3 : 1)
+    + (run.modifiers.polish && ['diamond', 'mole'].includes(item.kind) ? 300 : 0);
+  run.money += value;
+  event(run, 'cashCommitted', { id: item.id, kind: item.kind, value, bonus: item.bonus, balance: run.money });
+}
+
+export function closeRound(run, reason = 'stop') {
+  if (!['playing', 'paused'].includes(run.phase)) return false;
+  const passed = run.money >= run.goal;
+  run.result = { passed, reason, money: run.money };
+  run.phase = passed ? 'shop' : 'failed';
+  run.modifiers = {};
+  run.hook.held = null;
+  run.hook.pending = null;
+  run.offers = passed ? makeOffers(run.level, run.dynamite, randomStream(run.seed, run.level, STREAM.shop)) : [];
+  event(run, 'roundClosed', { ...run.result, goal: run.goal });
+  return true;
+}
+
+export function buy(run, id) {
+  if (run.phase !== 'shop') return false;
+  const item = run.offers.find(offer => offer.id === id);
+  if (!item || item.bought || item.price > run.money || (id === 'dynamite' && run.dynamite >= MAX_DYNAMITE)) return false;
+  run.money -= item.price;
+  item.bought = true;
+  if (id === 'dynamite') run.dynamite++;
+  else run.modifiers[id] = id === 'strength' ? 2 : true;
+  event(run, 'shopPurchase', { id, cost: item.price, money: run.money });
+  return true;
+}
+
+export function step(run) {
+  if (run.phase !== 'playing') return;
+  run.tick++;
+  // Deadline wins ties; only already banked money can close a round.
+  if (run.tick >= ROUND_TICKS) {
+    closeRound(run, 'time');
+    return;
+  }
+  for (const item of run.objects) {
+    if (!item.vx) continue;
+    item.x += item.vx;
+    if (item.x > item.max) { item.x = 2 * item.max - item.x; item.vx *= -1; }
+    if (item.x < item.min) { item.x = 2 * item.min - item.x; item.vx *= -1; }
+  }
+  if (run.effects.length) run.effects = run.effects.filter(effect => run.tick - effect.tick <= 24);
+  const hook = run.hook;
+  if (hook.mode === 'swing') {
+    hook.angle += hook.direction * STEP_ANGLE;
+    if (hook.angle >= LIMIT) { hook.angle = 2 * LIMIT - hook.angle; hook.direction = -1; }
+    if (hook.angle <= -LIMIT) { hook.angle = -2 * LIMIT - hook.angle; hook.direction = 1; }
+  } else if (hook.mode === 'out') {
+    const a = tip(hook.angle, hook.length);
+    const b = tip(hook.angle, hook.length + DROP);
+    const hit = firstContact(a, b, run.objects);
+    if (hit) {
+      hook.length += hit.distance;
+      hook.mode = 'in';
+      if (hit.item.kind === 'barrel') barrelBlast(run, hit.item);
+      else {
+        run.objects = run.objects.filter(item => item !== hit.item);
+        hook.held = hit.item;
+        event(run, 'captureStarted', { id: hit.item.id, kind: hit.item.kind });
+      }
+    } else {
+      hook.length += DROP;
+      if (b.x < 12 || b.x > FIELD.width - 12 || b.y >= FIELD.height - 12) hook.mode = 'in';
+    }
+  } else if (hook.mode === 'in') {
+    const weight = hook.held?.weight ?? 0;
+    hook.length = Math.max(REST, hook.length - Math.max(3, 11 + (run.modifiers.strength ?? 0) - weight));
+    if (hook.length === REST) {
+      hook.pending = hook.held;
+      hook.held = null;
+      hook.mode = hook.pending ? 'bank' : 'swing';
+      hook.bankAt = run.tick + BANK_TICKS;
+    }
+  } else if (hook.mode === 'bank' && run.tick >= hook.bankAt) {
+    const item = hook.pending;
+    hook.pending = null;
     hook.mode = 'swing';
-    hook.cargoId = null;
-    if (cargo) collect(state, cargo);
+    if (item) payout(run, item);
   }
 }
 
-function stepItems(state, dt) {
-  for (const item of state.items) {
-    if (item.type !== 'mole' || item.removed || item.caught || !Number.isFinite(item.speed)) continue;
-    item.x += item.facing * item.speed * dt;
-    if (item.x > item.maxX) {
-      item.x = 2 * item.maxX - item.x;
-      item.facing = -1;
-    } else if (item.x < item.minX) {
-      item.x = 2 * item.minX - item.x;
-      item.facing = 1;
-    }
-  }
+export function takeEvents(run) {
+  return run.events.splice(0);
 }
 
-export function stepGame(state, dtSeconds) {
-  if (!Number.isFinite(dtSeconds) || dtSeconds <= 0 || state.paused || state.phase !== 'playing') return;
-  // Fixed upper bound per collision step while accepting large fake-clock
-  // deltas in tests. There is never more than one level's worth of work here.
-  let left = Math.min(dtSeconds, state.timeLeft);
-  while (left > EPSILON) {
-    const dt = Math.min(STEP_MAX, left);
-    stepItems(state, dt);
-    const { hook } = state;
-    if (hook.mode === 'swing') sweep(hook, dt);
-    else if (hook.mode === 'extend') extend(state, dt);
-    else retract(state, dt);
-    state.elapsed += dt;
-    left -= dt;
-  }
-  state.timeLeft = Math.max(0, state.timeLeft - dtSeconds);
-  if (state.timeLeft <= EPSILON) finishRound(state);
+// Rendering can run at any refresh rate; simulation only sees integer ticks.
+export function createClock(stepTick) {
+  let remainder = 0;
+  return {
+    advance(ms) {
+      remainder += Math.min(Math.max(0, ms), ROUND_TICKS * 1000 / S) * S;
+      while (remainder >= 1000 - 1e-7) {
+        remainder -= 1000;
+        stepTick();
+      }
+    },
+    reset() { remainder = 0; },
+  };
 }
