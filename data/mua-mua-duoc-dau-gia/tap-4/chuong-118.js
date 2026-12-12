@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối, Hà Lâm ăn xong, rửa chiếc bát của mình rồi lấy thêm chiếc thứ hai xuống. Ông đặt cả hai lên chạn thấp cho bữa mai. Không có tiếng người gọi lấy hàng lúc ấy; ông đã dành được quãng yên này bằng những việc thật sự không nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm lấy chiếc bát thứ hai xuống và xếp cả hai lên chạn thấp cho bữa mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

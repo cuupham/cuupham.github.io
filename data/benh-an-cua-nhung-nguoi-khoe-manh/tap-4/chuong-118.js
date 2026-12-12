@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ gỡ mẩu báo xuống, gấp lại sau tờ giờ. Buổi sáng đã khám được, nhưng cái giá của nó vẫn còn ở món hàng không bán được và cánh cửa mở muộn hơn mọi ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán hạ tay khỏi then khi khách quen đẩy chiếc rổ tới cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

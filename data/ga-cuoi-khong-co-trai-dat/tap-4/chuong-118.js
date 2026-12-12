@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh dời bìa cho cô có chỗ mở vở. Trong lịch mới có người nhận cả khoảng giữa, còn trong toa có một chỗ được dọn bằng cách hỏi nhau. Kha để hai điều ấy đứng riêng, thấy nhẹ đi mà chưa được phép gọi mọi việc đã xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch118.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha dời bìa hồ sơ để An có chỗ mở vở trong toa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch118-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
