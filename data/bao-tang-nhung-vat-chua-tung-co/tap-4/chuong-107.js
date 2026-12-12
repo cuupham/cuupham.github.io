@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư nhấc cốc rỗng sang khay để bàn có chỗ mở giấy. Động tác nhỏ ấy làm anh nhận rõ buổi sáng vẫn đang tiếp, với người trả tiền đã gọi đúng tên và người chưa được trả công vẫn còn quyền giữ dòng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhấc cốc rỗng sang khay để bàn có chỗ mở giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

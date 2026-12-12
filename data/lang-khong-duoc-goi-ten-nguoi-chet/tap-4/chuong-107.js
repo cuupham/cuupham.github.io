@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước lúc ra về, cô nhìn tờ nhận tiền mới còn ở tay ông. Khoản góp đã vào đúng việc, người đưa không phải trả thêm một danh phận. Cuốn phả cũ chưa thay chữ nào; riêng chiều ấy, ít nhất có một nét ghép chưa kịp đi hết dưới đầu bút của người còn sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản dừng bút khi nghe người góp giỗ chỉ vào khoảng trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

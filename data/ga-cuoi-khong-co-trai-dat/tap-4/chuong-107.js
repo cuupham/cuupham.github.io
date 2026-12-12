@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha nhận thông báo bên nhận đang bố trí người kiểm lối, chưa có kết quả để gọi lên tàu. Anh đưa tin đúng mức rồi trở lại bàn đang còn ghế. Cháo đã hết, bát đã trả, phần phí mất vẫn nằm trong sổ. Nhưng Lụa đã ăn một bữa nóng, người phụ giữ được quyền chọn công của mình, và kế hoạch kế tiếp sẽ phải sống bằng phần còn lại thay vì bằng sức người chưa ai hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha dời bìa cho An đặt vở lên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
