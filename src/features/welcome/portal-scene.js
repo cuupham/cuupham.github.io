@@ -1,7 +1,10 @@
+import {paintPivotPose, pivotRegistration} from './portal-pivot.js?v=0bb679793472';
+import {createLeadRig, leadPose, leadProgress, leadEnd, leadSteps} from './portal-lead.js?v=8387e32e4440';
+
 export function createPortalScene(welcome) {
   const scene = welcome.querySelector('.portal-scene');
   const canvas = scene.querySelector('canvas');
-  const ctx = canvas.getContext('2d');
+  let ctx = canvas.getContext('2d');
   const hand = scene.querySelector('.hand-target');
   const status = welcome.querySelector('#portal-status');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -23,6 +26,8 @@ export function createPortalScene(welcome) {
     idleRightCalf: [522, 980],
     idleRightShoe: [546, 1332],
     inviteSmile: [420, 124],
+    leadLisa: [0, 0],
+    leadSmile: [486, 112],
   };
   const art = {};
   let loading;
@@ -55,17 +60,10 @@ export function createPortalScene(welcome) {
   const idleHip = [508,752];
   const idleNeck = [494,251];
   const idleHairRoot = [552,81];
-  const faceCenter = [489,161];
   const standingScale = .345;
-  const swingHeight = 13;
-  const begin = .82;
-  const steps = [
-    {foot:1, start:0, end:.68, at:[902,779]},
-    {foot:0, start:.68, end:1.34, at:[895,731]},
-    {foot:1, start:1.34, end:2.05, at:[997,714]},
-    {foot:0, start:2.05, end:2.76, at:[972,687]},
-  ];
-  const thresholdAt = begin + steps.at(-1).end;
+  const turnFrom = .29;
+  const turnTo = .88;
+  const thresholdAt = leadEnd;
   const closeStart = thresholdAt - .55;
   const closeAt = thresholdAt + 1.10;
   const dissolveAt = closeAt + .23;
@@ -104,6 +102,7 @@ export function createPortalScene(welcome) {
   let waitingSince = 0;
   let crossingSince = 0;
   let lastElapsed = 0;
+  let turn;
   const motes = Array.from({ length: 21 }, (_, i) => [
     695 + ((i * 211) % 827), 243 + ((i * 179) % 530), .9 + (i % 4) * .36,
   ]);
@@ -121,29 +120,6 @@ export function createPortalScene(welcome) {
     ctx.rotate(angle);
     ctx.drawImage(art[name], x - pivot[0], y - pivot[1]);
     ctx.restore();
-  }
-
-  function stepProgress(elapsed) {
-    return clamp((elapsed-begin)/(thresholdAt-begin));
-  }
-
-  function stride(elapsed, index) {
-    const {sole} = feet[index];
-    const start = [origin[0] + (sole[0]-frontFoot[0])*layout.figureScale,
-      origin[1] + (sole[1]-frontFoot[1])*layout.figureScale];
-    let contact = start;
-    let height = 0;
-    let tilt = 0;
-    for (const step of steps) {
-      if (step.foot !== index) continue;
-      const phase = clamp((elapsed-begin-step.start)/(step.end-step.start));
-      if (phase === 0) break;
-      const swing = Math.sin(Math.PI*phase) ** 2;
-      contact = point(contact,step.at,ease(phase));
-      height = swingHeight*swing;
-      tilt = .22*Math.sin(2*Math.PI*phase)*swing;
-    }
-    return {contact,height,tilt};
   }
 
   function smile(t, start, open) {
@@ -264,45 +240,20 @@ export function createPortalScene(welcome) {
     return jointPoint([pivot[0]+x*Math.cos(yaw),source[1]-.07*x*Math.sin(yaw)],pivot,at,roll);
   }
 
-  function walkingPose(elapsed, wait = 0) {
-    const t = stepProgress(elapsed);
-    const amount = ease(t);
-    const contacts = feet.map((_,index)=>stride(elapsed,index));
-    const weight = point(contacts[0].contact,contacts[1].contact,.5);
-    const rest = point(feet[0].sole,feet[1].sole,.5);
-    const base = [weight[0]-(rest[0]-frontFoot[0])*layout.figureScale,
-      weight[1]-(rest[1]-frontFoot[1])*layout.figureScale];
-    const scale = layout.figureScale * (1 - .20*amount);
+  function invitationPose(elapsed, wait) {
+    const beat = wait*1.49;
     const prepare = ease(elapsed/.57);
-    const hipTurn = ease((elapsed-.26)/.55);
-    const shoulderTurn = ease((elapsed-.12)/.55);
+    const hipTurn = ease((elapsed-.24)/.55);
+    const shoulderTurn = ease((elapsed-.10)/.56);
     const chestYaw = .61*shoulderTurn;
     const hipYaw = .43*hipTurn;
-    const gait = 2*Math.PI*(elapsed-begin)/1.28;
-    const walking = ease((elapsed-begin)/.34) * (1-ease((elapsed-thresholdAt+.28)/.45));
-    const beat = wait*1.49;
-    const hip = [idleHip[0] + (1-hipTurn)*15*Math.sin(beat) + 21*hipTurn*(1-amount)
-      + 16*walking*Math.sin(gait), idleHip[1]+7+walking*(9+12*Math.cos(2*gait))];
-    const hipAngle = (1-hipTurn)*(-.024*Math.sin(beat)) + .024*hipTurn*(1-amount)
-      + .021*walking*Math.sin(gait);
+    const hip = [idleHip[0]+(1-hipTurn)*15*Math.sin(beat)+15*hipTurn,idleHip[1]+7];
+    const hipAngle = (1-hipTurn)*(-.024*Math.sin(beat))+.024*hipTurn;
     const waistAt = projectedJoint(waist,idleHip,hip,hipAngle,hipYaw);
-    const lean = hipAngle + .052*shoulderTurn*(1-.58*amount) + .025*walking*Math.sin(gait-.5);
+    const lean = hipAngle+.058*shoulderTurn;
     const neck = projectedJoint(idleNeck,waist,waistAt,lean,chestYaw);
-    const headAngle = .16*lean + (1-prepare)*.031*Math.sin(beat*.87-.3)
-      + .021*walking*Math.sin(gait-.8);
-    return {base,scale,hip,hipAngle,hipYaw,chestYaw,waistAt,lean,neck,headAngle,prepare,walking,gait,contacts};
-  }
-
-  function bodyPoint(pose, source) {
-    const [x,y] = jointPoint(source,idleNeck,pose.neck,pose.headAngle);
-    return [pose.base[0]+(x-frontFoot[0])*pose.scale,pose.base[1]+(y-frontFoot[1])*pose.scale];
-  }
-
-  function headBounds(pose) {
-    const corners = [[316,-18],[749,-18],[316,299],[749,299]].map(source=>bodyPoint(pose,source));
-    const xs = corners.map(([x])=>x);
-    const ys = corners.map(([,y])=>y);
-    return {left:Math.min(...xs),right:Math.max(...xs),top:Math.min(...ys),bottom:Math.max(...ys)};
+    const headAngle = .16*lean+(1-prepare)*.031*Math.sin(beat*.87-.3);
+    return {base:origin,scale:layout.figureScale,hip,hipAngle,hipYaw,chestYaw,waistAt,lean,neck,headAngle,prepare};
   }
 
   function farArmPart(part, pivot, at, angle) {
@@ -318,13 +269,12 @@ export function createPortalScene(welcome) {
 
   function drawFarArm(pose, elapsed) {
     const shoulderAt = projectedJoint(farShoulder,waist,pose.waistAt,pose.lean,pose.chestYaw);
-    const swing = pose.walking*Math.sin(pose.gait-.62);
     const rest = ease((elapsed-.18)/.65);
-    const upperAngle = pose.lean-.035*rest+.055*swing;
+    const upperAngle = pose.lean-.035*rest;
     const elbowAt = jointPoint(farElbow,farShoulder,shoulderAt,upperAngle);
-    const lowerAngle = upperAngle+.06*rest+.07*swing;
+    const lowerAngle = upperAngle+.06*rest;
     const wristAt = jointPoint(farWrist,farElbow,elbowAt,lowerAngle);
-    farArmPart(farHand,farWrist,wristAt,lowerAngle+.04*rest+.04*swing);
+    farArmPart(farHand,farWrist,wristAt,lowerAngle+.04*rest);
     farArmPart(farForearm,farElbow,elbowAt,lowerAngle);
     farArmPart(farUpper,farShoulder,shoulderAt,upperAngle);
   }
@@ -344,43 +294,34 @@ export function createPortalScene(welcome) {
   }
 
   function lisa(elapsed, wait, pose) {
-    const {base,scale,hip,hipAngle,hipYaw,chestYaw,waistAt,lean,neck,headAngle,prepare,walking,gait,contacts} = pose;
+    const {base,scale,hip,hipAngle,hipYaw,chestYaw,waistAt,lean,neck,headAngle,prepare} = pose;
     const reach = ease((wait - .14) / .72);
     const beat = wait*1.49;
     const respond = ease(elapsed/.1)*(1-ease((elapsed-.1)/.20));
     const lower = ease((elapsed-.12)/.55);
     const armAt = projectedJoint(shoulder,waist,waistAt,lean,chestYaw);
     const armTurn = lean+(1-prepare)*(.084*(1-reach)+.024*Math.sin(beat-.45))
-      -.33*lower+.07*respond+.036*walking*Math.sin(gait+.9);
+      -.33*lower+.07*respond;
     const hairAt = jointPoint(idleHairRoot,idleNeck,neck,headAngle);
-    const tail = headAngle+(1-prepare)*(.045*Math.sin(beat-.8)+.02*Math.sin(beat*1.66))
-      + .055*walking*Math.sin(gait-1.05);
+    const tail = headAngle+(1-prepare)*(.045*Math.sin(beat-.8)+.02*Math.sin(beat*1.66))-.08*prepare;
     ctx.save();
     shadow(base[0]-22,base[1]+15,94,20,.43,-.19);
-    for (const {contact:[x,y],height} of contacts) {
-      shoeContact(x-40*scale,y,scale,height);
-      shoeContact(x,y,scale,height,true);
-    }
+    for (const {sole} of feet) shoeContact(base[0]+(sole[0]-frontFoot[0])*scale,base[1],scale,0,true);
     ctx.translate(...base);
     ctx.scale(scale,scale);
     ctx.translate(-frontFoot[0],-frontFoot[1]);
     drawLayer('inviteHair',idleHairRoot,hairAt,tail);
     drawFarArm(pose,elapsed);
-    // Paint the shoe farther into the scene first as the strides alternate.
-    const order = contacts[0].contact[1] > contacts[1].contact[1] ? [1,0] : [0,1];
-    for (const index of order) {
-      const foot = feet[index];
-      const {contact:[x,y],height,tilt} = contacts[index];
+    for (const [index,foot] of feet.entries()) {
       const hipAt = projectedJoint(foot.hip,idleHip,hip,hipAngle,hipYaw);
-      const soleAt = [frontFoot[0]+(x-base[0])/scale,frontFoot[1]+(y-base[1]-height)/scale];
       const heel = (1-prepare)*.064*ease(Math.max(0,(index===0?1:-1)*Math.sin(beat)-.38)/.62);
-      stepLeg(foot,hipAt,soleAt,tilt+heel,height/swingHeight);
+      stepLeg(foot,hipAt,foot.sole,heel,0);
     }
     torsoSection(idleHip,hip,hipAngle,hipYaw,540,850);
     torsoSection(waist,waistAt,lean,chestYaw,225,558);
     const [handX,handY] = inviteArm(armAt,armTurn,respond,lower);
     drawLayer('inviteHead',idleNeck,neck,headAngle);
-    const warmth = Math.max(smile(wait%7.8,.87,1.52)*(1-prepare),smile(elapsed,closeStart-.12,finish));
+    const warmth = smile(wait%7.8,.87,1.52)*(1-prepare);
     if (warmth > 0) {
       ctx.globalAlpha = warmth;
       drawLayer('inviteSmile',idleNeck,neck,headAngle);
@@ -389,24 +330,89 @@ export function createPortalScene(welcome) {
     return [base[0]+(handX-frontFoot[0])*scale,base[1]+(handY-frontFoot[1])*scale];
   }
 
+  const lead = ctx && createLeadRig(ctx,art,shoeContact,shadow);
+
+  function drawLead(pose, elapsed) {
+    return lead.draw(pose,elapsed);
+  }
+
+  function captureTurn(idle) {
+    const width = 350;
+    const height = 590;
+    const left = origin[0]-176;
+    const top = origin[1]-553;
+    const makeLayer = () => {
+      const image = document.createElement('canvas');
+      image.width = width;
+      image.height = height;
+      return image.getContext('2d');
+    };
+    const view = ctx;
+    const capture = draw => {
+      const layer = makeLayer();
+      ctx = layer;
+      try {
+        layer.translate(-left,-top);
+        const palm = draw();
+        return {image:layer.canvas,palm};
+      } finally {
+        ctx = view;
+      }
+    };
+    const first = capture(()=>lisa(turnFrom,idle+turnFrom,invitationPose(turnFrom,idle+turnFrom)));
+    const last = capture(()=>createLeadRig(ctx,art,shoeContact,shadow)
+      .draw(leadPose(turnTo,layout.figureScale,idle+turnTo),turnTo));
+    return {width,height,left,top,first,last,marks:pivotRegistration(layout.figureScale),
+      layer:makeLayer(),composite:makeLayer()};
+  }
+
+  function drawTurn(elapsed, idle) {
+    turn ??= captureTurn(idle);
+    const {width,height,left,top,first,last,marks,layer,composite} = turn;
+    const progress = clamp((elapsed-turnFrom)/(turnTo-turnFrom));
+    const amountAt = y => ease((progress-.50*ease((y-105)/430))/.49);
+    const target = marks.map(([a,b])=>point(a,b,amountAt((a[1]+b[1])/2)));
+    composite.clearRect(0,0,width,height);
+    composite.globalCompositeOperation = 'lighter';
+    for (const [index,{image}] of [first,last].entries()) {
+      layer.clearRect(0,0,width,height);
+      paintPivotPose(layer,image,marks,target,index);
+      const mask=layer.createLinearGradient(0,0,0,height);
+      for (let i=0;i<=18;i++) {
+        const row=i/18;
+        const weight=ease((amountAt(row*height)-.24)/.52);
+        mask.addColorStop(row,`rgba(0,0,0,${index ? weight : 1-weight})`);
+      }
+      layer.globalCompositeOperation = 'destination-in';
+      layer.fillStyle = mask;
+      layer.fillRect(0,0,width,height);
+      layer.globalCompositeOperation = 'source-over';
+      composite.drawImage(layer.canvas,0,0);
+    }
+    ctx.drawImage(composite.canvas,left,top);
+    return point(first.palm,last.palm,ease(progress));
+  }
+
+  function headBounds(pose) {
+    const xs = pose.headArea.map(([x])=>x);
+    const ys = pose.headArea.map(([,y])=>y);
+    return {left:Math.min(...xs),right:Math.max(...xs),top:Math.min(...ys),bottom:Math.max(...ys)};
+  }
+
   function mobileCamera(elapsed, pose) {
-    if (elapsed < begin) return projectCamera(layout.view, layout.scale);
-
     const head = headBounds(pose);
-    const {contacts} = pose;
-    const shoeSide = 125 * pose.scale;
-    const left = Math.min(head.left, ...contacts.map(({contact}) => contact[0] - shoeSide));
-    const right = Math.max(head.right, pose.base[0]+215*pose.scale,
-      ...contacts.map(({contact}) => contact[0] + shoeSide));
-    const bottom = Math.max(...contacts.map(({contact,height}) => contact[1] - height)) + 42 * pose.scale;
-    const push = ease((elapsed - begin) / (closeAt - begin));
-    const scale = Math.min(layout.scale * (1 + .34 * push),
-      layout.width * .92 / (right - left), layout.height * .9 / (bottom - head.top));
-    const follow = ease(stepProgress(elapsed));
-    const position = [lerp(layout.view[0], pose.base[0], follow),
-      lerp(layout.view[1], (head.top + bottom) / 2, follow)];
-
-    return projectCamera(keepInFrame(position, scale, {left, right, top: head.top, bottom}, .035), scale);
+    const left = Math.min(head.left,pose.base[0]-230*pose.scale,
+      ...pose.feet.map(({contact})=>contact[0]-105*pose.scale));
+    const right = Math.max(head.right,pose.base[0]+210*pose.scale,
+      ...pose.feet.map(({contact})=>contact[0]+105*pose.scale));
+    const bottom = Math.max(...pose.feet.map(({contact,lift})=>contact[1]-lift))+34*pose.scale;
+    const follow = ease(leadProgress(elapsed));
+    const push = ease((elapsed-turnTo)/(closeAt-turnTo));
+    const scale = Math.min(layout.scale*(1+.44*push),layout.width*.93/(right-left),
+      layout.height*.9/(bottom-head.top));
+    const position = [lerp(layout.view[0]+(pose.base[0]-origin[0])*.57,pose.base[0]+15,follow),
+      lerp(layout.view[1],(head.top+bottom)/2,follow)];
+    return projectCamera(keepInFrame(position,scale,{left,right,top:head.top,bottom},.03),scale);
   }
 
   function keepInFrame([x,y], scale, bounds, padding = .045) {
@@ -426,9 +432,10 @@ export function createPortalScene(welcome) {
   }
 
   function cameraAt(elapsed, pose) {
-    if (portrait.matches || shortTouch.matches) return mobileCamera(elapsed, pose);
+    if (!pose) return projectCamera(layout.view,layout.scale);
+    if (portrait.matches || shortTouch.matches) return mobileCamera(elapsed,pose);
 
-    const t = stepProgress(elapsed);
+    const t = leadProgress(elapsed);
     const approach = ease(t);
     const follow = ease((t - .43) / .57);
     const [x,y] = pose.base;
@@ -437,7 +444,7 @@ export function createPortalScene(welcome) {
     position[1] += 10 * Math.sin(Math.PI * t) ** 2;
     const walkScale = layout.scale * (1 + .31 * approach + .37 * follow);
     const close = ease((elapsed - closeStart) / (closeAt - closeStart));
-    const bounds = elapsed >= begin ? headBounds(pose) : null;
+    const bounds = headBounds(pose);
 
     let scale = walkScale;
     if (close > 0) {
@@ -448,7 +455,7 @@ export function createPortalScene(welcome) {
         layout.width * .59 / (bounds.right - bounds.left),
         layout.height * .32 / (bounds.bottom - bounds.top),
       );
-      const face = bodyPoint(pose,faceCenter);
+      const face = pose.face;
       const headX = (bounds.left + bounds.right) / 2;
       // Interpolate the smile's screen position separately from focal
       // length, so it doesn't arc up the frame as the camera approaches.
@@ -471,10 +478,9 @@ export function createPortalScene(welcome) {
     ctx.fillRect(x-radius,y-radius,radius*2,radius*2);
   }
 
-  function stepLight(elapsed, landing, foot) {
+  function stepLight(elapsed, landing, [x,y]) {
     const age = (elapsed - landing) / .67;
     if (age < 0 || age >= 1) return;
-    const [x,y] = stride(landing + .001,foot).contact;
     const spread = ease(age);
     const alpha = (1 - age) ** 1.6;
     ctx.save();
@@ -500,18 +506,18 @@ export function createPortalScene(welcome) {
 
   function entranceLight(elapsed, pose) {
     const entrance = ease(elapsed/.52);
-    const walk = stepProgress(elapsed);
+    const walk = leadProgress(elapsed);
     const close = ease((elapsed-closeStart)/(closeAt-closeStart));
     const dissolve = ease((elapsed-dissolveAt)/(finish-dissolveAt));
     ctx.save();
     ctx.globalCompositeOperation = 'screen';
     amberLight(doorway[0],doorway[1]+49,244,
       entrance*(.12 + .13*walk) + .23*dissolve);
-    for (const step of steps) stepLight(elapsed,begin+step.end,step.foot);
+    for (const step of leadSteps) stepLight(elapsed,leadEnd-leadSteps.at(-1).end+step.end,step.point);
 
     // The close-up halo is behind the painted head and eyes.
-    if (close > 0) {
-      const [x,y] = bodyPoint(pose,faceCenter);
+    if (pose && close > 0) {
+      const [x,y] = pose.face;
       amberLight(x+37,y-13,112,.39*close);
     }
 
@@ -583,7 +589,7 @@ export function createPortalScene(welcome) {
 
   function render(elapsed, idle) {
     if (!layout || !ready) return;
-    const pose = walkingPose(elapsed,idle+elapsed);
+    const pose = elapsed >= turnTo ? leadPose(elapsed,layout.figureScale,idle+elapsed) : null;
     const cam = cameraAt(elapsed,pose);
     ctx.setTransform(layout.dpr,0,0,layout.dpr,0,0);
     ctx.fillStyle = '#18152d';
@@ -601,7 +607,9 @@ export function createPortalScene(welcome) {
     }
     if (elapsed > 0) entranceLight(elapsed,pose);
 
-    const palmAt = lisa(elapsed,idle+elapsed,pose);
+    const palmAt = pose ? drawLead(pose,elapsed)
+      : elapsed >= turnFrom ? drawTurn(elapsed,idle)
+      : lisa(elapsed,idle+elapsed,invitationPose(elapsed,idle+elapsed));
     if (elapsed > 0 && state === 'crossing') {
       ctx.save();
       ctx.globalCompositeOperation = 'screen';
@@ -630,6 +638,7 @@ export function createPortalScene(welcome) {
     const maxDpr = portrait.matches ? Math.max(1, Math.sqrt(740_000 / (width * height))) : 2;
     const dpr = Math.min(devicePixelRatio, 2, maxDpr);
     layout = { width,height,scale,figureScale,view:[origin[0],viewY],dpr };
+    turn = undefined;
     canvas.width = Math.round(width*dpr);
     canvas.height = Math.round(height*dpr);
     if (state !== 'stopped') render(lastElapsed, motion.matches ? 1.25 : 1);
@@ -694,6 +703,7 @@ export function createPortalScene(welcome) {
     cancelAnimationFrame(frame);
     frame = 0;
     state = 'stopped';
+    turn = undefined;
     lastElapsed = 0;
     welcome.classList.remove('crossing');
     welcome.style.removeProperty('--cross');
