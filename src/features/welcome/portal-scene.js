@@ -1,7 +1,9 @@
+import { paintTurnPose, turnRegistration } from './portal-turn.js?v=afbf775e2816';
+
 export function createPortalScene(welcome) {
   const scene = welcome.querySelector('.portal-scene');
   const canvas = scene.querySelector('canvas');
-  const ctx = canvas.getContext('2d');
+  let ctx = canvas.getContext('2d');
   const hand = scene.querySelector('.hand-target');
   const status = welcome.querySelector('#portal-status');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -65,8 +67,8 @@ export function createPortalScene(welcome) {
   const pivotFloor = [510, 1511];
   const walkFloor = [515, 1510];
   const walkHip = [520, 772];
-  const turnAt = .56;
-  const begin = .88;
+  const turnStart = .43;
+  const begin = 1.24;
   const firstStep = .72;
   const slowStep = 1.16;
   const walkTime = firstStep + slowStep;
@@ -100,6 +102,7 @@ export function createPortalScene(welcome) {
   let waitingSince = 0;
   let crossingSince = 0;
   let lastElapsed = 0;
+  let turnLayers;
   const motes = Array.from({ length: 21 }, (_, i) => [
     695 + ((i * 211) % 827), 243 + ((i * 179) % 530), .9 + (i % 4) * .36,
   ]);
@@ -259,14 +262,15 @@ export function createPortalScene(welcome) {
     const reach = ease((wait - .14) / .72);
     const beat = wait * 1.49;
     const respond = ease(elapsed / .10) * (1 - ease((elapsed - .10) / .20));
-    const pose = ease((elapsed - .12) / (turnAt - .12));
+    const pose = ease((elapsed - .12) / (turnStart - .12));
+    const hipTurn = ease((elapsed - .24) / (turnStart - .24));
     const life = 1 - pose;
     const weight = Math.sin(beat);
     const breath = Math.sin(beat*1.28+.3);
     const footAt = [origin[0] + 6 * pose, origin[1]];
     const scale = layout.figureScale * (1 - .025 * pose);
-    const hips = [idleHip[0] + life*(15*weight + 4*Math.sin(beat*.62)) + 22*pose,
-      idleHip[1] + 4 + life*4*(.5+.5*breath) + 8*pose];
+    const hips = [idleHip[0] + life*(15*weight + 4*Math.sin(beat*.62)) + 22*hipTurn,
+      idleHip[1] + 4 + life*4*(.5+.5*breath) + 8*hipTurn];
     const lean = life*(-.024*weight + .008*breath) + .065*pose;
     const torsoPoint = source => {
       const [x,y] = rotate(source,idleHip,lean);
@@ -307,11 +311,10 @@ export function createPortalScene(welcome) {
     ];
   }
 
-  function turning(elapsed) {
-    const w = ease((elapsed - turnAt) / (begin - turnAt));
-    const footing = [origin[0] + 9 + w * 4, origin[1]];
+  function pivotPose() {
+    const footing = [origin[0] + 13, origin[1]];
     const scale = layout.figureScale * .986;
-    const angle = -.014 * (1 - w);
+    const angle = 0;
     shadow(footing[0] - 27, footing[1] + 16, 87, 22, .44, -.2);
     standingContacts([[397,1491,false],[476,1510,true],[527,1481,false],[605,1495,true]],pivotFloor,footing,scale,angle);
     ctx.save();
@@ -319,6 +322,77 @@ export function createPortalScene(welcome) {
     ctx.scale(scale,scale);
     drawLayer('pivot', pivotFloor, [0,0], angle);
     ctx.restore();
+  }
+
+  function captureTurn(idle) {
+    const left = origin[0] - 160;
+    const top = origin[1] - 570;
+    const width = 340;
+    const height = 620;
+    const density = 1.5;
+    function layer() {
+      const image = document.createElement('canvas');
+      image.width = width * density;
+      image.height = height * density;
+      return image.getContext('2d');
+    }
+
+    const view = ctx;
+    const poses = [() => invite(idle + turnStart,turnStart), pivotPose,
+      () => walker(begin,walkingPose(begin))].map(draw => {
+      const pose = layer();
+      pose.setTransform(density,0,0,density,-left*density,-top*density);
+      ctx = pose;
+      try {
+        draw();
+      } finally {
+        ctx = view;
+      }
+      return pose.canvas;
+    });
+    return {poses, marks:turnRegistration(layout.figureScale), work:layer(), mix:layer(),
+      left, top, width, height, density};
+  }
+
+  function turning(elapsed, idle) {
+    turnLayers ??= captureTurn(idle);
+    const {poses,marks,work,mix,left,top,width,height,density} = turnLayers;
+    // The turn travels down Lisa's body. The heel landmarks settle before
+    // begin, which is also the pose from which the walking rig lifts a foot.
+    function weightsAt(y, time = elapsed) {
+      const depth = ease((y-220)/650);
+      const pivot = ease((time-.43-.35*depth)/.21);
+      const walk = ease((time-.76-.26*depth)/.19);
+      return [1-pivot,pivot*(1-walk),pivot*walk];
+    }
+    const target = marks.map(points => {
+      const [x,y] = points[0];
+      // Let the foot that bears the weight finish the pivot first. A slight
+      // delay at the other shoe leaves it free to start the first stride.
+      const ankle = ease((y-660)/175);
+      const delay = lerp(.03,-.02,ease((x-220)/50))*ankle;
+      const weights = weightsAt(y,elapsed-delay);
+      return points.reduce(([x,y],[px,py],i)=>[x+px*weights[i],y+py*weights[i]],[0,0]);
+    });
+    const samples = Array.from({length:17},(_,i)=>weightsAt(i*height*density/16));
+
+    mix.clearRect(0,0,width*density,height*density);
+    mix.globalCompositeOperation = 'lighter';
+    for (const [index, pose] of poses.entries()) {
+      if (samples.every(weights=>weights[index] === 0)) continue;
+      work.clearRect(0,0,width*density,height*density);
+      paintTurnPose(work,pose,marks,target,index);
+      const mask = work.createLinearGradient(0,0,0,height*density);
+      for (const [i,weights] of samples.entries()) {
+        mask.addColorStop(i/16,`rgba(0,0,0,${weights[index]})`);
+      }
+      work.globalCompositeOperation = 'destination-in';
+      work.fillStyle = mask;
+      work.fillRect(0,0,width*density,height*density);
+      work.globalCompositeOperation = 'source-over';
+      mix.drawImage(work.canvas,0,0);
+    }
+    ctx.drawImage(mix.canvas,left,top,width,height);
   }
 
   function walkingPose(elapsed) {
@@ -605,11 +679,9 @@ export function createPortalScene(welcome) {
     }
     if (elapsed > 0) entranceLight(elapsed,pose);
 
-    // These are three painted orientations of a pivot. Show one cel at
-    // a time so an arm, face or foot is never doubled during the turn.
     let foot;
-    if (elapsed < turnAt) foot = invite(idle + elapsed,elapsed);
-    else if (elapsed < begin) turning(elapsed);
+    if (elapsed < turnStart) foot = invite(idle + elapsed,elapsed);
+    else if (elapsed < begin) turning(elapsed,idle);
     else walker(elapsed,pose);
     if (foot && elapsed > 0 && state === 'crossing') {
       ctx.save();
@@ -639,6 +711,7 @@ export function createPortalScene(welcome) {
     const maxDpr = portrait.matches ? Math.max(1, Math.sqrt(740_000 / (width * height))) : 2;
     const dpr = Math.min(devicePixelRatio, 2, maxDpr);
     layout = { width,height,scale,figureScale,view:[origin[0],viewY],dpr };
+    turnLayers = undefined;
     canvas.width = Math.round(width*dpr);
     canvas.height = Math.round(height*dpr);
     if (state !== 'stopped') render(lastElapsed, motion.matches ? 1.25 : 1);
@@ -703,6 +776,7 @@ export function createPortalScene(welcome) {
     frame = 0;
     state = 'stopped';
     lastElapsed = 0;
+    turnLayers = undefined;
     welcome.classList.remove('crossing');
     welcome.style.removeProperty('--cross');
     status.textContent = '';
