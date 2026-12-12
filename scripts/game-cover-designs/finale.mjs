@@ -11,7 +11,7 @@ const track = (x, y, color, pale, scale) =>
   </g>`;
 
 export default {
-  'dao-vang': { palette: ['#f8c487','#624455','#a96f55','#513049','#ffd46b'], art: `
+  'dao-vang': { raster: true, palette: ['#f8c487','#624455','#a96f55','#513049','#ffd46b'], art: `
     <path d="M0 105l74-36 48 23 66-45 65 56 87-48 82 41 66-60 84 60 68-38v103H0Z" fill="#9c6370" opacity=".59"/>
     <path d="M0 136q61-9 106-29t121 3q67 20 121-6t150 14q54 18 142-9v57H0Z" fill="#985b57"/>
     <path d="M0 141h640v219H0z" fill="#b47e5b"/><path d="M0 180q116-24 235 7t183 12 222-4v161H0z" fill="#9b6255"/><path d="M0 252q134-37 245 13t180 7 215 7v75H0z" fill="#774756"/><path d="M0 142H640" stroke="#f5ba78" stroke-width="6"/>
