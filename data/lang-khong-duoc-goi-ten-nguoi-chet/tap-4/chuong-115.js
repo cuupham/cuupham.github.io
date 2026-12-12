@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu trở lại nhìn chiếc ghế vừa được kéo gần. Hôm nay không một chữ khuất nào hiện ra, nhưng Đào đã tới, đã được trả lời, rồi mang con về theo giờ mình chọn. Cuộc tra còn thiếu; quyền chưa nhận không vì thế phải ngồi chờ thêm dưới tay người giữ sách."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt tờ mới viết lên bàn Sản ở từ đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -31,3 +31,18 @@ export const CHUONG = {
     "Hà Lâm nhìn bữa đã đặt ra, đáp lần này có. Trên giấy, buổi ngắn sắp tới đã nhỏ đi từ lúc còn chưa bắt đầu. Ông đặt máy xuống cạnh bát, để phần việc được bỏ thật sự vắng mặt trong tối của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm kéo rổ quả còn lại từ tối qua ra trước khi bắt đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

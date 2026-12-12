@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối về, Miên đặt bản trả trong ngăn riêng, kéo ghế cạnh bàn nhưng để mặt ghế trống. Túc còn đang tắm. Cô lấy hai bát, đợi tới khi cậu muốn hỏi; lần này điều đã viết không cần em mình nhớ lại giúp, và cô cũng không còn có thể đổ chỗ sai cho trí nhớ của một ngày quá sợ hãi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ chiếc bì có nội dung trả giữa hai bàn tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô gật, tiếp tục bài đang có người hướng dẫn nhận xét. Kha ngồi cạnh, nghe trong toa tiếng ai đó hong chiếc khăn và hỏi lượt nước tối. Anh đã từng giỏi tìm cách ghép thêm một thứ để cả đoàn đi được; hôm nay việc cần làm là giữ một khoảng chưa ghép, cho người khác thấy đúng chỗ phải kiểm. Tờ sơ đồ không đầy hơn, nhưng lần đầu từ lúc tới ga, câu hỏi tuyến trước không còn mượn chứng cứ của chuyến vừa qua để đứng vững."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chỉ ranh phần đã kiểm trên sơ đồ để Kha giữ nguyên khoảng trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

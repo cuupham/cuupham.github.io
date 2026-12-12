@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra tới cửa, anh nghe tên một mục khác được gọi chuẩn bị. Phiên tiếp tục trong lịch của nó. Lô sáu có đường thực hiện rút đã được đối trước lượt liên quan; Dư có một giờ xưởng phải giữ. Anh đi về phía giờ ấy, để người nhận vận hành làm nốt phần việc của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch115.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đối hai bản quyết định với tờ giao việc đã gạch đúng mục.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch115-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
