@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tấm che ngoài chỗ cũ được buộc thấp lại khi ông dọn. Nó chưa thành một cách giữ an toàn cho cả mùa; hôm nay nó chỉ thôi quệt vào rổ vì rổ đã được chuyển đi. Hà Lâm ngồi xuống ăn trước khi bắt đầu phần việc còn lại, để chiếc rổ bỏ bớt nằm đúng chỗ đã dành cho nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm hạ mép tấm che sau khi gió làm nó quệt vào miệng rổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bà ăn phần tối khi cơm còn ấm. Kha mang biên đặt ca ra bảng, ghi người vận hành là tổ ga, mục tiêu là mốc đầu đoạn chứ không phải tìm nhà. Trong kho còn một kiện chờ đối, trong sổ còn những khoản tiền được giữ riêng. Bức ảnh sáng mai đã có giá, và không ai phải trả bằng một lời đồng ý mà họ chưa nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đưa tay chặn người phụ chép khi thấy mép nhãn bong lộ số cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

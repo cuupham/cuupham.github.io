@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi hết buổi đã ghi, dì Sương kéo ghế vào. Túc giúp rửa đĩa, bỏ điện thoại vào túi để khỏi chờ hồi âm thay Duyên. Cậu mất một đoạn giờ đọc đã định, đổi lại chiếc hiên sáng mai vẫn là chỗ bán cơm của dì, và buổi gặp tiếp theo chỉ tồn tại nếu người được mời thật sự nói có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc mang hai tờ giờ tới hiên quán để hỏi dì Sương trước khi dùng chỗ gặp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

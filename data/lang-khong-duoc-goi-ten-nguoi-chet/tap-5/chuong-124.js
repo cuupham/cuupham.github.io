@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu cười, đưa lượng rau vừa mua cho bà xem. Họ bỏ phần đủ bữa vào rá, cất phần còn. Tờ giấy cũ nằm trong đồ dì, còn tiền công sáng nay được giữ cho những bữa tới; không thứ nào phải trả thay cho thứ nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch124.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa rau vừa mua cho dì xem và để phần đủ bữa vào rá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch124-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
