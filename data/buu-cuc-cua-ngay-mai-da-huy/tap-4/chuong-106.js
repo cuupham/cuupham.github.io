@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông gật rồi ngồi yên để cùng nhìn, không phải vì bị cấm đứng. Vệt nước ở chân bàn chưa tới ông, nhưng đã đổi thời điểm ông muốn chuyển. Vân thôi tính chỗ ngồi của cha như một dấu đã xong từ mấy trang trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ giấy trên mặt bàn khi Tần buông tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

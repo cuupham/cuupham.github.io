@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi vào nhà, ông nhìn hai chỗ đã trống. Chúng không phải toàn bộ khay, cũng không phải những chỗ có thể điền bằng một hạt mới ngay trong tối. Ông ghi đúng ngày lấy bỏ và điều đã thấy, khép phần ghi khi hết điều biết. Rồi ông lấy thêm một chiếc bát cho bữa mai, đặt cạnh bát của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm đặt hạt vừa kiểm lên mảnh giấy riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

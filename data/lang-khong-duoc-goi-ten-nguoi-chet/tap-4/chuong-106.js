@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc ấy chị vẫn muốn tìm cha trong sách. Nhưng mẹ ngồi trước mặt không còn là đoạn lời chưa thu được để điền vào việc tra. Chị xếp ghế sát lại cho đường đi thông, mang rổ cuống ra ngoài, để buổi trưa ở nhà có một việc được làm xong bằng cả hai bàn tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch106.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành ngồi cạnh mẹ nhặt rau, giấy để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch106-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
