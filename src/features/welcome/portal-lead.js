@@ -1,0 +1,207 @@
+const clamp = value => Math.max(0,Math.min(1,value));
+const ease = value => { const t=clamp(value); return t*t*(3-2*t); };
+const mix = (a,b,t) => a+(b-a)*t;
+const at = (a,b,t) => [mix(a[0],b[0],t),mix(a[1],b[1],t)];
+
+export const leadStart = .89;
+export const leadSteps = [
+  {foot:1,start:0,end:.64,point:[916,780]},
+  {foot:0,start:.64,end:1.30,point:[978,746]},
+  {foot:1,start:1.30,end:1.99,point:[1034,715]},
+  {foot:0,start:1.99,end:2.62,point:[1067,697]},
+];
+export const leadEnd = leadStart + leadSteps.at(-1).end;
+
+const floor = [508,1470];
+const pelvis = [515,750];
+const neck = [509,234];
+const ponytail = [421,102];
+const hips = [[448,787],[523,795]];
+const knees = [[440,1009],[515,1024]];
+const ankles = [[390,1306],[526,1343]];
+const soles = [[440,1425],[579,1489]];
+const heels = [[363,1437],[498,1504]];
+const guideShoulder = [522,310];
+const guideElbow = [499,419];
+const guideWrist = [444,510];
+const guidePalm = [432,553];
+const freeShoulder = [446,345];
+const freeElbow = [422,572];
+const freeWrist = [404,695];
+
+function polygon(points) {
+  const path = new Path2D();
+  for (const [x,y] of points) path.lineTo(x,y);
+  path.closePath();
+  return path;
+}
+
+const hair = polygon([[130,0],[497,0],[514,126],[472,180],[441,223],[428,279],[395,368],[322,449],[115,449]]);
+const head = polygon([[362,0],[650,0],[645,233],[567,234],[548,263],[470,280],[460,241],[439,196],[396,130]]);
+const body = polygon([[424,313],[471,250],[552,248],[600,286],[672,353],[659,451],[634,506],
+  [626,565],[619,610],[625,800],[456,825],[412,797],[395,721],[420,650],[454,582],[481,521],
+  [445,486],[428,425]]);
+const heldArm = polygon([[488,257],[546,250],[571,282],[580,331],[557,395],[530,447],[496,492],
+  [477,523],[493,592],[439,618],[375,612],[375,503],[415,491],[443,465],[457,408],[476,358]]);
+const freeArm = polygon([[432,286],[463,292],[463,472],[433,560],[438,593],[427,645],
+  [424,707],[428,785],[374,811],[364,758],[376,688],[387,624],[391,557],[418,471]]);
+const core = new Path2D(body);
+core.addPath(heldArm);
+const legMask = [
+  polygon([[397,751],[465,777],[455,881],[454,932],[476,989],[468,1036],[445,1127],
+    [427,1215],[419,1295],[455,1364],[472,1394],[471,1418],[473,1435],[433,1462],[328,1462],[321,1287],[328,1065],[372,957]]),
+  polygon([[451,764],[638,761],[638,960],[594,1063],[559,1168],[568,1295],[579,1373],[664,1448],
+    [672,1529],[474,1529],[473,1435],[471,1418],[472,1394],[474,1365],[468,1286],[451,1210],[434,1129],[445,1060],[467,1012],
+    [458,954],[445,879]]),
+];
+
+function limbPoint([x,y], [cx,cy], [ax,ay], angle) {
+  return [ax+(x-cx)*Math.cos(angle)-(y-cy)*Math.sin(angle), ay+(x-cx)*Math.sin(angle)+(y-cy)*Math.cos(angle)];
+}
+
+export function leadProgress(elapsed) {
+  return clamp((elapsed-leadStart)/(leadEnd-leadStart));
+}
+
+export function leadPose(elapsed, standingScale, idle) {
+  const progress=leadProgress(elapsed);
+  const turn=ease((elapsed-.12)/.70);
+  const hipsTurn=ease((elapsed-.28)/.59);
+  const lookBack=ease((elapsed-.34)/.53);
+  const travel=ease(progress);
+  const scale=standingScale*(1-.22*travel);
+  const start=[836,817];
+  const feet=soles.map((sole,index)=>{
+    let contact=[start[0]+(sole[0]-floor[0])*standingScale,start[1]+(sole[1]-floor[1])*standingScale];
+    let lift=0;
+    let pitch=0;
+    for (const step of leadSteps) {
+      if (step.foot!==index || elapsed<=leadStart+step.start) continue;
+      const phase=clamp((elapsed-leadStart-step.start)/(step.end-step.start));
+      contact=at(contact,step.point,ease(phase));
+      lift=12*Math.sin(Math.PI*phase)**2;
+      pitch=.16*Math.sin(2*Math.PI*phase)*Math.sin(Math.PI*phase)**2;
+    }
+    return {contact,lift,pitch};
+  });
+  // Follow the midpoint of the actual footsteps, so the pelvis advances
+  // with the planted foot and never races ahead of the other leg.
+  const midpoint=at(feet[0].contact,feet[1].contact,.5);
+  const rest=at(soles[0],soles[1],.5);
+  const base=[midpoint[0]-(rest[0]-floor[0])*standingScale+5*turn,
+    midpoint[1]-(rest[1]-floor[1])*standingScale];
+  const beat=(elapsed-leadStart)*Math.PI/.67;
+  const gait=ease(progress/.10)*(1-ease((progress-.88)/.12));
+  const stillness=1-turn;
+  const rock=Math.sin(idle*1.7);
+  const hipRoll=stillness*.012*rock+.019*hipsTurn+.029*gait*Math.sin(beat);
+  const chestRoll=-.053*stillness+.065*turn+.025*gait*Math.sin(beat-.6);
+  const hipAt=[pelvis[0]+9*stillness*rock+11*gait*Math.sin(beat),pelvis[1]+gait*(8+8*Math.cos(2*beat))];
+  const neckAt=limbPoint(neck,pelvis,hipAt,chestRoll);
+  const headRoll=.032*stillness*rock+.043*turn*(1-lookBack)-.047*lookBack
+    + .025*gait*Math.sin(beat-.9);
+  const face=limbPoint([553,158],neck,neckAt,headRoll);
+  const tail=stillness*.032*Math.sin(idle*2.15-.7)+.065*Math.sin(Math.PI*turn)+.055*gait*Math.sin(beat-1.1);
+  const toWorld=([x,y])=>[base[0]+(x-floor[0])*scale,base[1]+(y-floor[1])*scale];
+  const headArea=[[145,0],[646,0],[145,285],[646,285]].map(point=>toWorld(limbPoint(point,neck,neckAt,headRoll)));
+  return {base,scale,feet,beat,gait,turn,hipAt,hipRoll,chestRoll,neckAt,headRoll,tail,face:toWorld(face),headArea};
+}
+
+export function createLeadRig(ctx, art, shoeContact, shadow) {
+  function part(mask, pivot, at, angle, crop, cut) {
+    ctx.save();
+    ctx.translate(...at);
+    ctx.rotate(angle);
+    ctx.translate(-pivot[0],-pivot[1]);
+    ctx.clip(mask);
+    if (cut) ctx.clip(cut,'evenodd');
+    if (crop) {
+      const [x,y,w,h]=crop;
+      ctx.drawImage(art.leadLisa,x,y,w,h,x,y,w,h);
+    } else ctx.drawImage(art.leadLisa,0,0);
+    ctx.restore();
+  }
+
+  function arm(mask, shoulder, elbow, wrist, shoulderAt, upper, lower, hand, seams) {
+    const elbowAt=limbPoint(elbow,shoulder,shoulderAt,upper);
+    const wristAt=limbPoint(wrist,elbow,elbowAt,lower);
+    part(mask,wrist,wristAt,hand,seams[2]);
+    part(mask,elbow,elbowAt,lower,seams[1]);
+    part(mask,shoulder,shoulderAt,upper,seams[0]);
+    return limbPoint(guidePalm,wrist,wristAt,hand);
+  }
+
+  function legPart(index, from, to, start, end, crop) {
+    const original=Math.atan2(to[1]-from[1],to[0]-from[0]);
+    const angle=Math.atan2(end[1]-start[1],end[0]-start[0]);
+    const size=Math.hypot(end[0]-start[0],end[1]-start[1])/Math.hypot(to[0]-from[0],to[1]-from[1]);
+    ctx.save();
+    ctx.translate(...start);
+    ctx.rotate(angle);
+    ctx.scale(size,1);
+    ctx.rotate(-original);
+    ctx.translate(-from[0],-from[1]);
+    ctx.clip(legMask[index]);
+    const [x,y,w,h]=crop;
+    ctx.drawImage(art.leadLisa,x,y,w,h,x,y,w,h);
+    ctx.restore();
+  }
+
+  function draw(pose, elapsed) {
+    const {base,scale,feet,beat,gait,turn,hipAt,hipRoll,chestRoll,neckAt,headRoll,tail}=pose;
+    shadow(base[0]-13,base[1]+11,90,19,.45,-.2);
+    for (const [index,{contact:[x,y],lift}] of feet.entries()) {
+      const [hx,hy]=heels[index];
+      const [sx,sy]=soles[index];
+      shoeContact(x+(hx-sx)*scale,y+(hy-sy)*scale,scale,lift);
+      shoeContact(x,y,scale,lift,true);
+    }
+
+    ctx.save();
+    ctx.translate(...base);
+    ctx.scale(scale,scale);
+    ctx.translate(-floor[0],-floor[1]);
+    const hairAt=limbPoint(ponytail,neck,neckAt,headRoll);
+    part(hair,ponytail,hairAt,headRoll+tail);
+    const freeAt=limbPoint(freeShoulder,pelvis,hipAt,chestRoll);
+    const swing=.16*gait*Math.sin(beat-.5);
+    arm(freeArm,freeShoulder,freeElbow,freeWrist,freeAt,chestRoll+swing,
+      chestRoll+swing+.045*gait,chestRoll+swing,[[363,280,115,318],[361,554,106,165],[357,682,93,125]]);
+
+    for (const [i,{contact,lift,pitch}] of feet.entries()) {
+      const sole=[floor[0]+(contact[0]-base[0])/scale,floor[1]+(contact[1]-base[1]-lift)/scale];
+      const hip=limbPoint(hips[i],pelvis,hipAt,hipRoll);
+      const ankle=limbPoint(ankles[i],soles[i],sole,pitch);
+      const knee=[knees[i][0]+.55*(hip[0]-hips[i][0])+.45*(ankle[0]-ankles[i][0])+(i===0?-1:1)*lift,
+        knees[i][1]+.56*(hip[1]-hips[i][1])+.44*(ankle[1]-ankles[i][1])-.85*lift];
+      const x=i===0?320:431;
+      const width=i===0?164:242;
+      const ankleY=ankles[i][1];
+      legPart(i,knees[i],ankles[i],knee,ankle,[x,974,width,ankleY-953]);
+      legPart(i,hips[i],knees[i],hip,knee,[x,775,width,270]);
+      part(legMask[i],soles[i],sole,pitch,[x,ankleY-18,width,1536-ankleY+18]);
+    }
+
+    part(body,pelvis,hipAt,hipRoll,[392,529,265,302]);
+    part(body,pelvis,hipAt,chestRoll,[416,237,258,314],core);
+    const holdAt=limbPoint(guideShoulder,pelvis,hipAt,chestRoll);
+    const grip=ease(elapsed/.16)*(1-ease((elapsed-.17)/.36));
+    const give=.035*(1-turn)-.075*grip+.035*gait*Math.sin(beat-1);
+    const hand=arm(heldArm,guideShoulder,guideElbow,guideWrist,holdAt,chestRoll+give,
+      chestRoll+give-.055*turn,chestRoll+give-.085*turn,[[421,245,185,210],[404,398,179,137],[367,486,130,128]]);
+    part(head,neck,neckAt,headRoll);
+    const smile=ease((elapsed-leadEnd+.29)/.31);
+    if (art.leadSmile && smile > 0) {
+      ctx.save();
+      ctx.translate(...neckAt);
+      ctx.rotate(headRoll);
+      ctx.globalAlpha=smile;
+      ctx.drawImage(art.leadSmile,486-neck[0],112-neck[1]);
+      ctx.restore();
+    }
+    ctx.restore();
+    return [base[0]+(hand[0]-floor[0])*scale,base[1]+(hand[1]-floor[1])*scale];
+  }
+
+  return {draw};
+}
