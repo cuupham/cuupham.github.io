@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh đặt bìa xuống, thấy tay mình thôi muốn che nó bằng ngón cái khi có người nhìn. Khoảng trống lần này đã chặn một chữ hoàn tất giả trước khi phí và ngày chờ trở thành một món nợ khác. Chiều tới, họ phải có lời nhận thật để điền, hoặc giữ nguyên chỗ ấy cho mọi người cùng thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ghi dừng bút trước ô hoàn tất khi Kha nghe hai đầu bàn báo giờ khác nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

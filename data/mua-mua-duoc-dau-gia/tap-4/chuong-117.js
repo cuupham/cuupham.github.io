@@ -30,3 +30,18 @@ export const CHUONG = {
     "Sau cuộc gọi, Hà Lâm cất phần ghi vào chỗ dễ thấy. Hai chiếc bát vẫn trong chạn, nhưng người ngồi đối diện đã trả lời, còn giữa bàn đã có chỗ dành cho thứ ông không phải tự làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm cất tờ ghi sau cuộc gọi; hai chiếc bát vẫn nằm trong chạn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

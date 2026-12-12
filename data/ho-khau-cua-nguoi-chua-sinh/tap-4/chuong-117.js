@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà đẩy thử đầu giường, bảo Miên nhường lối. Cô bước ra hiên. Căn phòng vừa được ghi vào một lượt kiểm vẫn còn thuộc buổi sáng của người đang dùng nó, và bản chuyển đi sẽ phải chịu trách nhiệm về điều đã thấy thay vì bắt bà sống yên trong một bức ảnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu đẩy thử đầu giường và Miên bước ra hiên để nhường lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

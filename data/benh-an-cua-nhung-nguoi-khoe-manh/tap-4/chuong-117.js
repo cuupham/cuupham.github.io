@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cái giỏ không còn chặn lối dắt xe. Ngày bị từ chối vẫn nằm trên mẩu giấy, không bị biến thành một lời hứa chỉ vì hai người đã tìm được chỗ đặt giỏ. Thu không gọi lại để hỏi thêm. Câu trả lời đã đủ rõ: buổi ấy thiếu người ở đoạn cuối, và người trực không nhận thay phần đời sống ở nhà của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch117.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu đặt ghế xuống, bước ra xem ngày người trực chỉ trên mẩu giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch117-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
