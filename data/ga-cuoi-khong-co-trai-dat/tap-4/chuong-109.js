@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh hỏi lượt nước ở đâu, nhận phần theo bàn vừa mở rồi mang về. Ngoài cửa là một ga khác, không phải bằng chứng Trái Đất còn đợi hay lời hứa về nhà đã xong. Nhưng tám trăm người đã qua một chặng có người nhận; Kha ngồi xuống khi hết việc mình được giao, để con uống hết bát trước khi hỏi cô thấy nơi này thế nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bánh cuối đoàn tàu lăn qua vạch nhận, Kha quan sát từ mép sân ga.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
