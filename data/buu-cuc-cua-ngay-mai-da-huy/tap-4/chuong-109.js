@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cánh cửa, tiếng mưa đổi theo gió. Vân nghe nó mà không gán một đường nước trong đầu. Hôm nay có những điều phải để chưa biết; phần khó là còn ngồi cùng người cần mình sau khi đã nhận ra điều ấy, thay vì mang cái chưa biết ra làm lý do cho chuyến đi tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi lại bên cha, để riêng khoảng chân ông cần dựa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
