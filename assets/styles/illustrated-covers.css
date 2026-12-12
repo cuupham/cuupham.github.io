@@ -2,7 +2,7 @@
 .game-thumb { isolation: isolate; }
 .game-thumb::after { content: ""; position: absolute; inset: 0; z-index: 10; pointer-events: none; background: var(--game-cover-art, none) center / cover no-repeat; }
 :is(.game-thumb[data-cover-id="an-kiem-tran-phong"], .game-card[href="/games/an-kiem-tran-phong.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/an-kiem-tran-phong.svg?v=f0793f981e05"); }
-:is(.game-thumb[data-cover-id="dao-vang"], .game-card[href="/games/dao-vang.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/dao-vang.webp?v=48eb5e4b21ae"); }
+:is(.game-thumb[data-cover-id="dao-vang"], .game-card[href="/games/dao-vang.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/dao-vang.webp?v=a96580e5f6fe"); }
 :is(.game-thumb[data-cover-id="tron-tim"], .game-card[href="/games/tron-tim.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/tron-tim.svg?v=5b8cc6e7332e"); }
 :is(.game-thumb[data-cover-id="doan-nghe"], .game-card[href="/games/doan-nghe.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/doan-nghe.svg?v=af7a1382efb0"); }
 :is(.game-thumb[data-cover-id="lac-xi-ngau"], .game-card[href="/games/lac-xi-ngau.html"] > .game-thumb) { --game-cover-art: url("/assets/images/games/covers/lac-xi-ngau.svg?v=f10ee0e72315"); }
