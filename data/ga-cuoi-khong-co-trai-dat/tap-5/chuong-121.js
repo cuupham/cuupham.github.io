@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh dọn cốc, chừa chỗ cô đặt vở. An muốn kể bài nhận xét hôm qua, không muốn xem sơ đồ tối nay. Kha ngồi xuống nghe, vẫn nhớ ngoài cửa có một đầu đường chưa rõ, nhưng không kéo nó vào giữa hai người. Trên bảng, nét ngắt đã đủ rõ để anh có thể rời mắt khỏi nó một buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chặn góc sơ đồ bằng chiếc cốc rỗng khi gió thổi vào bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

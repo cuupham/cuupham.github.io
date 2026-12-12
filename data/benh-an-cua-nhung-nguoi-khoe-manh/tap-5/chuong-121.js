@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên đường sang bàn của mình, anh hiểu mình có thể hỏi được một ngày mà trước đây cứ tìm trong ô trống. Ngày ấy cần đứng ở nơi ban hành đã dặn dùng, bên cạnh lời của người phải đổi cách nhận giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm nhấc bút khỏi ô còn trống trong lúc Hảo đối đầu cột của quyển kê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
