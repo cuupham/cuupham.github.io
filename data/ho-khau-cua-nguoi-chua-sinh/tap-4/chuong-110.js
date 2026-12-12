@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô lấy hai bát, để hộp cơm sáng mai trên ngăn mới trượt. Túc ngồi xuống khi cơm còn nóng, kể chuyện cuốn sách mình đang đọc. Miên nghe hết câu, không tìm trong đó một lời cho phép. Ngoài kia, một kỳ cổng mới còn phải được kiểm bằng những lượt người thực sự qua; trong nhà, tối nay đủ chỗ cho hai người ăn và để câu hỏi chưa trả nằm yên tới ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Liễu đặt nồi cơm xuống khi điện thoại reo cạnh chiếc túi chưa xong quai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

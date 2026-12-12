@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bác sĩ mang tập về phòng. Thu gấp hai tờ cũ theo nếp sẵn rồi đưa người giữ lịch cất. Ngoài cửa, người trực đang đọc giờ có thể gọi cho một người đi ngang; tờ buổi sau trên bàn đã có chỗ ghi ai sẽ thực sự nhấc máy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu gấp hai tờ cũ theo nếp sẵn trước khi đưa người giữ lịch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

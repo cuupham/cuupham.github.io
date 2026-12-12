@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh khép bìa, để tay rảnh mở cửa cho thầy. Sau lưng, chữ rút đã có người quyết và người nhận thực hiện; phía trước là thông báo cần tới đúng nơi cùng những việc chưa trả. Họ bước ra khỏi bàn mà không mang theo vật nào, lần này đủ căn cứ để gọi đúng một việc đã thay đổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đưa quyết định rút mục để người vận hành đối lại với tập giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

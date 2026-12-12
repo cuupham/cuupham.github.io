@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cậu mở nút túi tiền lần cuối trước khi cất. Bên mẩu giấy ghi giá rổ, chỗ đồng vừa trao đã lép xuống; tờ báo giờ còn bỏ trống nằm dưới quai trên cùng, mỗi chiếc rổ vẫn chừa một chỗ để nhấc. Tiền cơm và tiền về vẫn nằm riêng, không bị lấy ra lấp khoảng lép ấy hay đổi thành một chỗ ngồi ngược chưa hẹn trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch110.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê lấy một đồng từ gói tiền chuyến, bên chiếc ghế đang chèn tấm phên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch110-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
