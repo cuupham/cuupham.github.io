@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   buildShuffle, createGame, findLink, findPair, formatClock, LAYOUTS, PAIR_POINTS,
-  reduceGame, remainingMs, ROUND_MS, STAGES,
+  reduceGame, remainingMs, ROUND_MS, STAGES, writeCampaignResult,
 } from '../../src/features/noi-cap/index.js';
 
 const layoutId = 'compact-6x8';
@@ -201,7 +201,26 @@ test('no legal pair freezes a parity-valid board; recovery does not silently res
   const noMoves = match({ ...base, shufflesLeft: 0 }, [17, 23], 1234);
   assert.equal(noMoves.phase, 'lost-stuck');
   assert.equal(noMoves.score, 10);
-  assert.equal(dispatch(stuck, 'END_RUN', 1300).phase, 'lost-stuck');
+  assert.equal(noMoves.notice, 'no-moves');
+  const abandoned = dispatch(stuck, 'END_RUN', 1300);
+  assert.equal(abandoned.phase, 'lost-stuck'); // Presentation and accounting, not a rules change.
+  assert.equal(abandoned.notice, 'abandoned');
+  assert.equal(abandoned.shufflesLeft, 10);
+  assert.equal(abandoned.score, noMoves.score);
+  assert.equal(abandoned.timeLeftMs, noMoves.timeLeftMs);
+  const storage = {
+    value: null,
+    getItem() { return this.value; },
+    setItem(_key, value) { this.value = value; },
+  };
+  function storeTerminal(result) {
+    return writeCampaignResult(storage, layoutId, { ...result, abandoned: result.notice === 'abandoned' });
+  }
+  assert.equal(storeTerminal(abandoned).writeStatus, 'ignored');
+  assert.equal(storage.value, null);
+  assert.equal(storeTerminal(noMoves).writeStatus, 'saved');
+  assert.equal(storeTerminal(abandoned).writeStatus, 'ignored');
+  assert.deepEqual(JSON.parse(storage.value).unfinished, { score: 10, stagesCleared: 0 });
   const stillPlayable = { ...fresh(), shufflesLeft: 0 };
   assert.equal(match(stillPlayable, stillPlayable.witness[0], 10).phase, 'playing');
 });

@@ -1,9 +1,10 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { restoreLibraryReturn } from '../features/catalog/return-link.js';
 import {
-  LAYOUTS, STAGES, RULESET_VERSION, ROUND_MS, createGame, reduceGame, remainingMs, formatClock,
+  INITIAL_HINTS, INITIAL_SHUFFLES, LAYOUTS, STAGES, RULESET_VERSION, ROUND_MS,
+  createGame, reduceGame, remainingMs, formatClock,
   buildShuffle, readCampaignRecords, writeCampaignResult,
-} from '../features/noi-cap/index.js';
+} from '../features/noi-cap/index.js?v=bfaf85c0221f';
 import { getTileArt, NOI_CAP_SOUNDS } from '../features/noi-cap/art.js';
 import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
@@ -82,8 +83,8 @@ const NOTICE = {
   timeout: 'Đã hết giờ.',
   'stage-clear': 'Đã qua bàn.',
   'campaign-complete': 'Đã vượt cả chín bàn.',
-  'no-moves': 'Không còn cặp nào để nối.',
-  abandoned: 'Đã dừng ván.',
+  'no-moves': 'Không còn cặp để nối và đã hết lượt đổi.',
+  abandoned: 'Đã dừng ván. Kết quả này không được ghi vào bảng thành tích.',
 };
 
 function browserStorage() {
@@ -94,7 +95,8 @@ const layoutNames = { 'full-16x9': 'Đầy đủ', 'compact-6x8': 'Gọn', 'comp
 
 function rememberResult(action) {
   if (action.type === 'START' || action.type === 'REPLAY') recordWriteStatus = null;
-  if (action.type === 'END_RUN' || !['campaign-complete', 'lost-timeout', 'lost-stuck'].includes(state.phase)) return;
+  if (action.type === 'END_RUN' || state.notice === 'abandoned' ||
+      !['campaign-complete', 'lost-timeout', 'lost-stuck'].includes(state.phase)) return;
   const { layoutId, phase, score, stagesCleared } = state;
   recordWriteStatus = writeCampaignResult(browserStorage(), layoutId, { phase, score, stagesCleared }).writeStatus;
 }
@@ -355,7 +357,9 @@ function viewFor() {
   }
   if (menu === 'help') return {
     title: 'Cách chơi',
-    detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, có thể đi vòng ngoài mép. Dùng phím mũi tên và Enter. Mũi tên trái/phải đi qua các ô còn lại theo thứ tự, kể cả sang hàng kế.',
+    detail: 'Chọn hai ô cùng hình. Đường nối tối đa hai góc, kể cả vòng mép. Mũi tên trái/phải đi qua hàng kế tiếp. Enter hoặc Space để chọn. ' +
+      `Có ${INITIAL_HINTS} gợi ý và ${INITIAL_SHUFFLES} lượt đổi khi bắt đầu. ` +
+      'Nếu còn ô mà không nối được, đồng hồ dừng. Đổi ô rồi bấm Tiếp tục.',
     first: 'Đóng',
     onFirst: closeMenu,
   };
@@ -383,10 +387,10 @@ function viewFor() {
     case 'stuck': return {
       title: state.shuffleRequest ? 'Đang đổi vị trí…' : 'Hết cặp để nối',
       detail: state.shuffleRequest ? 'Đang tìm cách sắp lại những quân còn trên bàn.'
-        : 'Đổi vị trí để tiếp tục. Đồng hồ đang dừng.',
+        : 'Đồng hồ đang dừng. Đổi ô để tiếp tục; nếu dừng ván, kết quả sẽ không được lưu.',
       first: state.shuffleRequest ? null : 'Đổi ô',
       onFirst: requestShuffle,
-      other: state.shuffleRequest ? 'Hủy đổi' : 'Kết thúc ván',
+      other: state.shuffleRequest ? 'Hủy đổi' : 'Dừng ván',
       onOther: state.shuffleRequest ? cancelShuffle : () => command({ type: 'END_RUN' }, 'panel'),
     };
     case 'stage-clear': {
@@ -400,15 +404,17 @@ function viewFor() {
     }
     case 'campaign-complete': return resultView('Hoàn thành 9 bàn!');
     case 'lost-timeout': return resultView('Hết giờ');
-    case 'lost-stuck': return resultView('Đã dừng ván');
+    case 'lost-stuck': return state.notice === 'abandoned'
+      ? resultView('Đã dừng ván', 'Kết quả này không được lưu.')
+      : resultView('Hết lượt đổi', 'Không còn cặp để nối.');
     default: return null;
   }
 }
 
-function resultView(title) {
+function resultView(title, reason = '') {
   return {
     title,
-    detail: 'Ván này · ' + scoreFormatter.format(state.score) + ' điểm · Qua ' + state.stagesCleared + '/' + STAGES.length + ' bàn',
+    detail: 'Ván này · ' + scoreFormatter.format(state.score) + ' điểm · Qua ' + state.stagesCleared + '/' + STAGES.length + ' bàn' + (reason ? '. ' + reason : ''),
     ledgerId: state.layoutId,
     first: 'Chơi lại',
     onFirst: restart,
@@ -490,11 +496,7 @@ function render() {
   records.disabled = help.disabled = Boolean(state.transition) || Boolean(state.shuffleRequest);
   replay.disabled = ready || Boolean(state.transition);
   shuffle.setAttribute('aria-busy', String(Boolean(state.shuffleRequest)));
-  if (!state.notice) setStatus('');
-  else {
-    if (state.notice === 'lost-stuck') setStatus('Không còn cặp để nối và đã hết lượt đổi.');
-    else setStatus(NOTICE[state.notice] ?? '');
-  }
+  setStatus(NOTICE[state.notice] ?? '');
 }
 
 function settleRoute() {

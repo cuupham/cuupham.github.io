@@ -154,7 +154,7 @@ export function reduceGame(state, action, nowMs) {
   if (action.type === 'REPLAY') return reset(state);
   if (action.type === 'END_RUN') {
     return state.phase === 'stuck'
-      ? finish(state, 'lost-stuck', 'no-moves', state.timeLeftMs) : reset(state, 'abandoned');
+      ? finish(state, 'lost-stuck', 'abandoned', state.timeLeftMs) : reset(state, 'abandoned');
   }
   if (action.type === 'TRANSITION_DONE') return { ...state, transition: null };
 
