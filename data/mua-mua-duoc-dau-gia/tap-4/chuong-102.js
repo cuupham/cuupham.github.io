@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông cất kìm thật rồi mới ngồi ăn. Nhánh tưới đã dùng lại được trong lần kiểm hôm nay, rổ chờ còn ở sân, tiền sửa đã chi. Cái bát từng đựng miếng lót hỏng được rửa sạch; ông lấy nó đựng phần canh của bữa muộn, không để cả ngày kết thúc ở chỗ nối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm ngồi ăn bữa muộn sau khi thu dọn sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

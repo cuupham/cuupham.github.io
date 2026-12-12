@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi bà bán lá gánh đi, cô đưa ván về đúng chỗ kê, lau phần bùn rơi từ chân quang. Khoản tiền dời cây vẫn bỏ trống, còn người tới sau có thể hạ vai ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn lau vệt bùn rồi đặt tấm ván lại đúng chỗ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
