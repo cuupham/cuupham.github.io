@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hảo giữ tờ chép trên cùng. Khi xếp vào bìa, bà để phần mặt sau ra ngoài, để lần mở sau không ai chỉ nhìn ngày khuyết mà quên mất đường tờ giấy đã đi. Dòng phát có thể đưa họ tới người từng phải đổi cách ghi. Chỗ dành cho xác nhận đã nhận được vẫn đợi lời từ phía bên kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo xếp tờ chép vào bìa, để phần chép mặt sau ra ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

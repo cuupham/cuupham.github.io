@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh trả tờ giấy, không ký vào góc như một lần nhận xét có quyền. Ánh đèn thấp giữ trang sáng mà không chạm mặt người ngủ bên cạnh. An bắt đầu thu vở đúng giờ mình định; Kha cất túi dụng cụ, thấy tối nay việc anh làm được là sửa một cái kẹp theo lời con, rồi để phần còn lại trong tay cô."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An thu vở dưới ngọn đèn đã hạ thấp, Kha cất túi dụng cụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

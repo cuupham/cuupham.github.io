@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bà có sọt dựng nó lên, thử quai mới khâu bằng sức nặng của một cánh tay. Chỗ lạt thừa chìa ra bà bẻ gập vào trong. Vân nhìn bà đi lên đầu dốc lấy em, rồi dời ghế bà vừa dùng vào sát vách cho quãng lối rộng thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà khâu lại quai sọt trong khi Đỗ Vân đứng bên nhường ánh sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh lau bàn, giữ phần tựa sạch trong túi riêng. Bài thử không cấp cho anh quyền nâng bộ gốm, nhưng để lại một điều có thể dùng: khi muốn rút tay vì sợ, anh đã biết phải dừng trước động tác đó. Đèn bàn tắt khi buổi chuẩn bị hết, không phải khi mọi lo lắng trong anh đã biến mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dừng tay khi mép chiếc bát đất thử khẽ chạm miếng lót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

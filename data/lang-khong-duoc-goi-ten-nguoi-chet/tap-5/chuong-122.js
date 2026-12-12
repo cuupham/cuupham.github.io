@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi trưa tới khi bếp cần đỏ lại. Bến nhờ cô đưa rá rau, không nhờ tiếp tục hỏi. Thêu đứng lên lấy, để bọc đồ ngoài vùng nước rửa. Họ đã lấy được một tờ ra xem và cất lại nguyên vẹn; phần còn khuất chưa bị biến thành một lời dặn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu xoay cạnh tờ giấy về phía sáng, giữ nguyên nếp cong để xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

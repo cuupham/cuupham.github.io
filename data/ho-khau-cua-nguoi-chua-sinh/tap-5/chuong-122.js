@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cậu chép địa chỉ vào sách, không nhận lời đi cùng. Miên cất giấy hướng dẫn cạnh bì của mình. Bữa cơm vẫn phải hâm lại; lần này cô đứng lên bật bếp mà không chờ một lời khen cho câu thật mình đã chịu nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch122.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt tờ nháp cạnh chìa khóa khi Túc hỏi chị định hỏi cho ai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch122-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
