@@ -140,13 +140,26 @@ function keepMineInView() {
   }
 }
 
+function viewportTop() {
+  return document.fullscreenElement ? 0 : Math.max(0, document.querySelector('.site-header').getBoundingClientRect().bottom);
+}
+
+function focusShop() {
+  const title = elements['shop-title'];
+  title.focus({ preventScroll: true });
+  const { top, bottom } = title.getBoundingClientRect();
+  if (top < viewportTop() + 4 || bottom > innerHeight - 4) {
+    elements.shop.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'instant' });
+  }
+}
+
 function focusOverlayAction(reveal) {
   const button = elements.start;
   button.focus({ preventScroll: true });
   if (!reveal) return;
   const revealFocusedAction = () => {
     if (document.activeElement !== button || overlay.hidden) return;
-    const top = document.fullscreenElement ? 0 : Math.max(0, document.querySelector('.site-header').getBoundingClientRect().bottom);
+    const top = viewportTop();
     const { top: begin, bottom: end } = button.getBoundingClientRect();
     if (begin < top + 4 || end > innerHeight - 4) {
       button.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
@@ -173,6 +186,9 @@ function sync(revealOverlay = false) {
   if (phase === 'shop' && phase === shownPhase) updateShop();
   if (shownPhase === phase) return;
 
+  // Read focus before hiding the active view. A timeout must not pull focus
+  // away from navigation or other page content.
+  const takeFocus = revealOverlay || board.contains(document.activeElement);
   shownPhase = phase;
   area.dataset.phase = phase;
   area.hidden = phase === 'shop';
@@ -185,7 +201,7 @@ function sync(revealOverlay = false) {
     shopOffers();
     updateShop();
     text('gold-event', '');
-    elements['shop-title'].focus({ preventScroll: true });
+    if (takeFocus) focusShop();
   } else if (inMine) {
     overlay.dataset.gameState = 'playing';
     canvas.focus({ preventScroll: true });
@@ -203,7 +219,7 @@ function sync(revealOverlay = false) {
     text('game-status', title);
     text('game-summary', summary);
     text('start', label);
-    if (phase !== 'ready') focusOverlayAction(revealOverlay);
+    if (phase !== 'ready' && (phase !== 'failed' || takeFocus)) focusOverlayAction(revealOverlay);
     if (phase === 'brief' || phase === 'failed') text('gold-event', '');
   }
 }
@@ -256,7 +272,7 @@ elements.start.addEventListener('click', () => {
   refresh();
 });
 
-elements['next-level'].addEventListener('click', () => { openRound(run); refresh(); });
+elements['next-level'].addEventListener('click', () => { openRound(run); refresh(true); });
 elements['gold-shop-list'].addEventListener('click', event => {
   const button = event.target.closest('button[data-buy]');
   if (button && buy(run, button.dataset.buy)) sync();

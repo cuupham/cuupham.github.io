@@ -262,3 +262,78 @@
   .dao-vang-game .gold-frame-body:has(> .gold-shop[hidden]) .gold-dock { display: grid; }
   .dao-vang-game .gold-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.gold-shop { scroll-margin-block-start: 4.65rem; }
+.dao-vang-game:fullscreen .gold-shop { scroll-margin-block-start: .25rem; }
+
+/* Keep the shop heading, wallet and exit visible regardless of offer count.
+   Only the illustrated offer list scrolls on short screens at normal text. */
+@media (orientation: landscape) and (max-height: 550px) and (max-width: 950px) {
+  .dao-vang-game .gold-frame-body:has(> .gold-shop:not([hidden])) {
+    container: gold-shop-frame / inline-size;
+    inline-size: min(100%, 650px);
+    margin-inline: auto;
+  }
+  .dao-vang-game .gold-shop {
+    --shop-room: 66px;
+    display: flex;
+    flex-direction: column;
+    gap: .22rem;
+    block-size: max(14rem, calc(100svh - var(--shop-room)));
+    padding: .4rem .55rem;
+  }
+  @media (width > 48rem) {
+    .dao-vang-game .gold-shop { --shop-room: 94px; }
+  }
+  .dao-vang-game:fullscreen .gold-shop { --shop-room: 18px; }
+  .gold-shop-heading h2 { font-size: 1.15rem; line-height: 1.25; }
+  .gold-shop #shop-goal { margin-block-start: 0; font-size: .84rem; line-height: 1.25; }
+  .gold-shop .gold-shop-list {
+    flex: 1 1 auto;
+    min-block-size: 44px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-content: start;
+    gap: .3rem;
+    margin: 0;
+    padding: .2rem .25rem .25rem .2rem;
+    overflow: auto;
+    scrollbar-gutter: stable;
+    scroll-padding-block: .3rem;
+  }
+  .gold-shop .gold-shop-item {
+    display: flex;
+    flex-direction: column;
+    gap: .15rem;
+    padding: .28rem;
+    font-size: .78rem;
+    line-height: 1.22;
+    overflow-wrap: anywhere;
+  }
+  .gold-shop .gold-shop-item .button {
+    margin-block-start: auto;
+    inline-size: 100%;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    padding: .15rem .25rem;
+    font-size: inherit;
+    scroll-margin-block: .25rem;
+    white-space: normal;
+  }
+  .gold-shop #shop-status { min-block-size: 1.2em; font-size: .78rem; line-height: 1.2; }
+  .gold-shop #next-level {
+    margin-block-start: 0;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    flex: none;
+    padding-block: .2em;
+    white-space: normal;
+  }
+}
+@container gold-shop-frame (max-width: 25rem) {
+  .dao-vang-game .gold-shop { block-size: auto; }
+  .gold-shop .gold-shop-list {
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+    padding: .15rem 0;
+  }
+}
