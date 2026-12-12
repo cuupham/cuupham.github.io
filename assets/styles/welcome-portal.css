@@ -1,0 +1,175 @@
+[hidden] { display: none !important; }
+.portal {
+  position: relative;
+  min-height: 100svh;
+  isolation: isolate;
+  background: #171629;
+  color: #fff7e9;
+  display: grid;
+  align-items: center;
+}
+.portal-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #211b35;
+}
+.portal-landscape, .portal-poster, .portal-scene canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.portal-landscape { object-fit: cover; object-position: center; }
+.portal-poster { inset: auto auto 14.5% 50%; width: auto; height: 55.5%; translate: -50% 0; object-fit: contain; }
+.portal-scene canvas { display: block; opacity: 0; }
+.has-art :is(.portal-landscape, .portal-poster) { visibility: hidden; }
+.has-art .portal-scene canvas { opacity: 1; }
+.portal-scene::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg, #151227ef 0%, #151227b8 24%, #15122722 42%, transparent 54%);
+  pointer-events: none;
+}
+.portal-top {
+  position: absolute;
+  z-index: 3;
+  inset: clamp(1rem, 3vw, 2.6rem) clamp(1rem, 4.6vw, 5rem) auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+.portal-top .wordmark { color: #fff2de; font-size: 1.22rem; }
+.portal-top .wordmark img { width: 2rem; height: 2rem; }
+.portal-copy {
+  position: relative;
+  z-index: 2;
+  width: min(25rem, 35vw);
+  margin-inline-start: clamp(2rem, 8vw, 9.5rem);
+  margin-block-start: 3vh;
+  color: #f8eedd;
+  pointer-events: none;
+}
+.portal-copy h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3.5rem, 6.4vw, 6.7rem);
+  letter-spacing: -.055em;
+  line-height: .94;
+  font-weight: 400;
+  color: #fff3dc;
+  text-shadow: 0 2px 32px #160b2c70;
+}
+.portal-copy p { margin: 1.25rem 0 1.6rem; max-width: 18rem; color: #e0d8e7; font-size: 1rem; line-height: 1.65; }
+.portal-actions { display: grid; justify-items: start; gap: .52rem; }
+.portal-enter {
+  pointer-events: auto;
+  color: #271c18;
+  background: #f5deb0;
+  padding: .85rem 1.1rem;
+  border: 1px solid #f8e6c5;
+  border-radius: .56rem;
+  min-height: 3.15rem;
+  font: 700 .9rem var(--font);
+  cursor: pointer;
+  box-shadow: 0 .3rem 1.6rem #0d071c54;
+}
+.portal-enter:hover { background: #fff0cb; }
+.portal-enter span { margin-inline-start: .5rem; }
+.portal-skip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  pointer-events: auto;
+  color: #f7eddb;
+  font-size: .84rem;
+  text-underline-offset: .23em;
+  text-decoration-color: #f7eddb80;
+}
+.portal-skip:hover { color: #ffdc98; }
+.portal :is(a,button):focus-visible { outline: 2px solid #ffe199; outline-offset: 4px; }
+.hand-target {
+  position: absolute;
+  z-index: 3;
+  left: var(--hand-x, 58%);
+  top: var(--hand-y, 54%);
+  width: 46px;
+  height: 46px;
+  border: 0;
+  padding: 0;
+  border-radius: 50%;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  cursor: pointer;
+  color: #fff1c9;
+}
+.hand-target::before {
+  content: "";
+  width: 12px;
+  aspect-ratio: 1;
+  border: 1px solid #ffefcdb8;
+  border-radius: 50%;
+  box-shadow: 0 0 10px 2px #ffd18960;
+}
+.hand-target :is(span) { display: none; }
+.hand-target:hover::before, .hand-target:focus-visible::before { background: #ffe7ac73; }
+.hand-target:hover span, .hand-target:focus-visible span {
+  position: absolute;
+  inset: auto auto 100% 50%;
+  translate: -50% 0;
+  display: block;
+  white-space: nowrap;
+  background: #1b1428;
+  color: #fff4df;
+  font-size: .78rem;
+  border-radius: .35rem;
+  padding: .36rem .52rem;
+}
+.portal.crossing { z-index: 4; opacity: calc(1 - var(--cross, 0)); }
+.portal.crossing .portal-scene::after { opacity: 0; transition: opacity .65s ease; }
+.portal.crossing :is(.portal-copy, .portal-top) {
+  opacity: 0;
+  transition: opacity .26s ease;
+  pointer-events: none;
+}
+.portal.crossing :is(.portal-copy, .portal-top) * { pointer-events: none; }
+.portal.crossing .hand-target { visibility: hidden; }
+body:has(.portal.crossing) { overflow: hidden; }
+.portal-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 980px) and (orientation: portrait) {
+  .portal { display: flex; flex-direction: column; align-items: stretch; }
+  .portal-scene { position: relative; inset: auto; height: min(62svh, 97vw, 660px); overflow: hidden; }
+  .portal-scene::after { background: linear-gradient(0deg,#171629 0%,#1716291a 21%,transparent 62%); }
+  .portal-top { inset: .8rem 1rem auto; }
+  .portal-copy {
+    display: grid;
+    flex: 1;
+    align-content: start;
+    width: auto;
+    margin: -1.1rem 0 0;
+    padding: clamp(2rem, 7svh, 3.65rem) 1.3rem 1.5rem;
+    pointer-events: none;
+  }
+  .portal-copy h1 { font-size: clamp(3.1rem, 12vw, 4.65rem); }
+  .portal-copy p { margin: .65rem 0 .9rem; max-width: none; font-size: .92rem; line-height: 1.52; }
+  .portal-actions { grid-template-columns: max-content 1fr; align-items: center; gap: .26rem .85rem; }
+  .portal-enter { padding-inline: .8rem; white-space: nowrap; }
+  .portal-skip { font-size: .78rem; }
+}
+@media (max-width: 365px) and (orientation: portrait) {
+  .portal-actions { grid-template-columns: 1fr; gap: .12rem; }
+}
+@media (max-width: 1150px) and (orientation: landscape) {
+  .portal-copy { width: 31vw; margin-inline-start: 6vw; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .portal-copy { margin-top: 3rem; }
+  .portal-copy h1 { font-size: clamp(2.6rem, 8vh, 4.4rem); }
+  .portal-copy p { margin-block: .65rem; }
+}

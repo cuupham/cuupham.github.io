@@ -25,7 +25,7 @@
       var welcomePreload = document.createElement('link');
       welcomePreload.rel = 'preload';
       welcomePreload.as = 'image';
-      welcomePreload.href = '/assets/images/welcome/background.webp';
+      welcomePreload.href = '/assets/images/welcome/portal/garden.webp';
       welcomePreload.fetchPriority = 'high';
       document.head.append(welcomePreload);
     }
@@ -57,7 +57,8 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/home.css">
-  <script type="module" src="/src/pages/home.js?v=6872e0989706"></script>
+  <link rel="stylesheet" href="/assets/styles/welcome-portal.css">
+  <script type="module" src="/src/pages/home.js?v=71f58738bdaa"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -69,25 +70,25 @@
 </head>
 <body>
   <main class="home-content">
-    <section class="welcome" id="welcome" aria-labelledby="welcome-title" hidden>
-      <div class="welcome-art">
-        <img class="gift-backdrop" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/images/welcome/background.webp" alt="" width="1536" height="1024" fetchpriority="high">
-        <div class="welcome-scene">
-          <div class="welcome-visual" aria-hidden="true">
-            <img class="welcome-poster" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/rig-lab/lisa-idle.webp" alt="" width="695" height="1024" fetchpriority="high">
-          </div>
-          <div class="gift-target" aria-hidden="true" data-enter></div>
-        </div>
+    <section class="portal" id="welcome" aria-labelledby="welcome-title" hidden>
+      <div class="portal-scene">
+        <img class="portal-landscape" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/images/welcome/portal/garden.webp" alt="" width="1672" height="941" fetchpriority="high">
+        <img class="portal-poster" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/images/welcome/portal/still.webp" alt="" width="550" height="1518">
+        <canvas aria-hidden="true"></canvas>
+        <button class="hand-target" type="button" aria-label="Nắm tay Lisa" data-enter hidden><span aria-hidden="true">Nắm tay Lisa</span></button>
       </div>
-      <div class="welcome-copy">
-        <span class="wordmark welcome-wordmark"><img src="/assets/images/brand/tobirift.svg" alt="" width="48" height="48">Tobirift</span>
+      <div class="portal-top">
+        <span class="wordmark"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</span>
+      </div>
+      <div class="portal-copy">
         <h1 id="welcome-title">Chào bạn</h1>
-        <div class="welcome-action">
-          <p id="welcome-note">Truyện, bài viết và trò chơi nhỏ do mình làm.</p>
-          <button class="button" type="button" aria-describedby="welcome-note" data-enter>Mở hộp quà</button>
-          <a class="welcome-skip" href="#library">Vào kho sáng tác →</a>
+        <p id="welcome-note">Truyện, bài viết và trò chơi nhỏ do mình làm.</p>
+        <div class="portal-actions">
+          <button class="portal-enter" type="button" aria-describedby="welcome-note" data-enter>Bước vào cùng Lisa <span aria-hidden="true">→</span></button>
+          <a class="portal-skip" href="#library">Vào kho sáng tác</a>
         </div>
       </div>
+      <div id="portal-status" class="portal-sr" aria-live="polite"></div>
     </section>
 
     <section class="library" id="library" aria-labelledby="library-title">
