@@ -1,10 +1,8 @@
-import { FIELD, TICKS } from './levels.js?v=mine3';
+import { FIELD } from './levels.js?v=mine3';
 import { tip } from './engine.js?v=mine3';
 import { drawCableAndClaw, drawOperator, drawRigBack } from './rig-art.js?v=mine3';
 
-import { createMockRig } from './mock-rig.js?v=mockmotion1';
-
-const { width: W, height: H, x: X, y: Y, rest: REST } = FIELD;
+const { width: W, height: H, x: X, y: Y } = FIELD;
 
 function polygon(ctx, points, fill, stroke) {
   ctx.beginPath();
@@ -56,44 +54,18 @@ function frame(ctx) {
   drawRigBack(ctx, X, Y);
 }
 
-const mineralColors = {
-  gold: ['#ffca58','#fff2a4','#f2a635','#bb6820','#8e481a'],
-  gem: ['#67e4df','#ceffed','#40afa9','#298585','#1c5c65'],
-  rock: ['#8c7779','#baa5a9','#715e62','#524449','#47353d'],
-};
-function mineral(c, kind, radius) {
-  const [base,bright,mid,dark,edge] = mineralColors[kind];
-  c.save();
-  c.scale(radius,radius);
-  c.fillStyle='#100a0b88';
-  c.beginPath();c.ellipse(0,.64,1.02,.25,0,0,Math.PI*2);c.fill();
-  if (kind === 'gem') {
-    polygon(c,[[-.96,-.16],[-.54,-.76],[.51,-.76],[.96,-.16],[0,.92]],edge);
-    polygon(c,[[-.85,-.17],[-.48,-.68],[.47,-.68],[.85,-.17],[0,.79]],base);
-    polygon(c,[[-.85,-.17],[-.48,-.68],[-.31,-.18]],bright);
-    polygon(c,[[-.48,-.68],[.47,-.68],[.31,-.18],[-.31,-.18]],bright);
-    polygon(c,[[.47,-.68],[.85,-.17],[.31,-.18]],mid);
-    polygon(c,[[-.85,-.17],[-.31,-.18],[0,.79]],mid);
-    polygon(c,[[.85,-.17],[.31,-.18],[0,.79]],dark);
-  } else {
-    const top = kind === 'gold' ? -.83 : -.68;
-    polygon(c,[[-.99,.22],[-.63,-.55],[.05,top],[.68,-.56],[.99,.24],[.5,.75],[-.54,.72]],edge);
-    polygon(c,[[-.90,.19],[-.57,-.48],[.05,top+.08],[.60,-.48],[.88,.21],[.45,.66],[-.51,.63]],base);
-    polygon(c,[[-.90,.19],[-.57,-.48],[.05,top+.08],[-.11,-.18],[-.45,.22]],bright);
-    polygon(c,[[.05,top+.08],[.60,-.48],[.30,-.16],[-.11,-.18]],mid);
-    polygon(c,[[.60,-.48],[.88,.21],[.45,.66],[.23,.37],[.30,-.16]],dark);
-    polygon(c,[[-.90,.19],[-.45,.22],[.23,.37],[.45,.66],[-.51,.63]],mid);
-  }
-  c.restore();
-}
-function entity(ctx, item, x, y, scale = 1) {
-  const { kind, radius: r } = item;
+function entity(ctx, item, x, y) {
+  const { kind, radius: r, id } = item;
   ctx.save();
   ctx.translate(x, y);
-  ctx.scale(scale, scale);
   ellipse(ctx, 1, r * .73, r * .88, r * .36, '#12101278');
   if (['fleck', 'nugget', 'gold', 'boulder', 'rock', 'stone'].includes(kind)) {
-    mineral(ctx, ['rock', 'stone'].includes(kind) ? 'rock' : 'gold', r);
+    const ore = !['rock', 'stone'].includes(kind);
+    const w = r * .92, d = (id % 4) * .06;
+    polygon(ctx, [[-w, .12*r], [-.6*r, -.64*r], [(-.16+d)*r, -.86*r], [.67*r, -.52*r], [w, .04*r], [.53*r, .72*r], [-.44*r, .68*r]],
+      ore ? '#f5b93d' : '#87939d', ore ? '#835024' : '#363844');
+    polygon(ctx, [[-w, .12*r], [(-.16+d)*r, -.86*r], [.45*r, -.2*r], [-.3*r, .32*r]], ore ? '#ffe180' : '#b4b8bc');
+    polygon(ctx, [[-.3*r, .32*r], [.45*r, -.2*r], [w, .04*r], [.53*r, .72*r], [-.44*r, .68*r]], ore ? '#d98727' : '#616c78');
   } else if (kind === 'diamond' || kind === 'mole') {
     if (kind === 'mole') {
       if (item.vx < 0) ctx.scale(-1, 1);
@@ -104,7 +76,9 @@ function entity(ctx, item, x, y, scale = 1) {
       ctx.translate(-6, -7);
       ctx.scale(.68, .68);
     }
-    mineral(ctx, 'gem', r);
+    polygon(ctx, [[-r, -r*.25], [-r*.55, -r*.75], [r*.56, -r*.75], [r, -r*.25], [0, r*.83]], '#5de0ef', '#244a68');
+    polygon(ctx, [[-r, -r*.25], [0,-r*.55], [r,-r*.25], [0,r*.83]], '#287eae');
+    polygon(ctx, [[-r, -r*.25], [0,-r*.55], [r,-r*.25], [0,-r*.06]], '#d4ffff');
   } else if (kind === 'bag') {
     polygon(ctx, [[-10, -16], [10, -16], [6, -9], [14, 1], [13, 11], [1, 15], [-13, 11], [-14, 1], [-7,-9]],
       '#a781cb', '#4a325d');
@@ -126,14 +100,6 @@ function loadArt(name, onReady) {
   return image;
 }
 
-// Keep positions attached to the whole playfield, but paint every sprite with
-// a single scale so a wide or tall board cannot skew the miner, claw or ore.
-export function sceneProjection(width, height) {
-  const sx = width / W, sy = height / H;
-  const scale = Math.max(.42, Math.min(1.15, Math.sqrt(sx * sy)));
-  return { sx, sy, scale };
-}
-
 export function createRenderer(canvas, onReady = () => {}) {
   const ctx = canvas.getContext('2d');
   const backdrop = document.createElement('canvas');
@@ -142,77 +108,40 @@ export function createRenderer(canvas, onReady = () => {}) {
   const cached = backdrop.getContext('2d');
   cached.scale(2, 2);
   frame(cached);
-
   const mine = loadArt('mine', onReady);
   const miner = loadArt('miner', onReady);
-  const rig = createMockRig(ctx, miner, onReady);
-  let before, lastFrame = 0;
-  let width = canvas.clientWidth, height = canvas.clientHeight;
-  const observer = new ResizeObserver(entries => {
-    const { width: w, height: h } = entries[0].contentRect;
-    width = w;
-    height = h;
-    onReady();
-  });
-  observer.observe(canvas);
-  const readyHook = { angle: 0, length: REST, mode: 'swing', held: null };
-
+  let scale = 1;
   return (run, reduced = false) => {
-    if (!width || !height) return;
     const dpr = Math.min(2, Math.max(1, window.devicePixelRatio || 1));
-    const dw = Math.round(width * dpr), dh = Math.round(height * dpr);
-    if (canvas.width !== dw) canvas.width = dw;
-    if (canvas.height !== dh) canvas.height = dh;
-    ctx.setTransform(dw / width, 0, 0, dh / height, 0, 0);
-    const { sx, sy, scale } = sceneProjection(width, height);
-    const x0 = sx * X, y0 = sy * Y;
-    const hook = run.hook ?? readyHook;
-    const point = tip(hook.angle, hook.length);
-    const x = point.x * sx, y = point.y * sy;
-    const display = Math.atan2(x - x0, y - y0);
-
-    const reset = before?.run !== run || before?.level !== run.level;
-    const now = performance.now();
-    const elapsed = Math.min(.05, (now - lastFrame) / 1000);
-    const dt = run.phase === 'ready' ? elapsed : run.phase === 'playing'
-      ? Math.min(.08, Math.max(0, (run.tick - (before?.tick ?? run.tick)) / TICKS)) : 0;
-    const lastEffect = run.effects.at(-1);
-    const blastAge = lastEffect ? (run.tick - lastEffect.tick) / TICKS : null;
-    const cue = reset ? null : lastEffect && before.effect !== lastEffect ? 'blast'
-      : run.money > before.money ? 'success'
-      : hook.held && before.held !== hook.held ? 'catch'
-      : hook.mode === 'in' && before.mode === 'out' ? 'miss' : null;
-    rig.update({ dt, hook, display, sceneScale: scale, reduce: reduced, cue, blastAge, reset });
-    before = { run, level: run.level, tick: run.tick, money: run.money, held: hook.held, mode: hook.mode, effect: lastEffect };
-    lastFrame = now;
-
-    // Like the mock, the scenic backplate fills the mine. It is painted
-    // independently of the scale of the actors, rope and collectible sprites.
-    ctx.drawImage(mine.naturalWidth ? mine : backdrop, 0, 0, width, height);
-    for (const item of run.objects) entity(ctx, item, item.x * sx, item.y * sy, scale);
-    if (hook.held) entity(ctx, hook.held, x, y + hook.held.radius * scale * .6, scale);
-    if (rig.ready()) {
-      rig.drawLine(x0, y0, x, y);
-      rig.drawMiningRig(x0, y0);
-      rig.drawHook(x, y);
-    } else {
-      ctx.save();
-      ctx.translate(x0, y0);
-      ctx.scale(scale, scale);
-      drawOperator(ctx, 0, 0, hook, reduced);
-      drawCableAndClaw(ctx, 0, 0, { x: (x - x0) / scale, y: (y - y0) / scale }, display, Boolean(hook.held));
-      ctx.restore();
+    if (dpr !== scale || canvas.width !== Math.round(W * dpr)) {
+      scale = dpr;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
     }
+    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    if (mine.naturalWidth) ctx.drawImage(mine, 0, 0, W, H);
+    else ctx.drawImage(backdrop, 0, 0, W, H);
+    for (const item of run.objects) entity(ctx, item, item.x, item.y);
+    if (run.hook) {
+      const { angle, length, held } = run.hook;
+      const point = tip(angle, length);
+      if (held) entity(ctx, held, point.x, point.y + held.radius * .6);
+      drawCableAndClaw(ctx, X, Y, point, angle, Boolean(held));
+    }
+    if (miner.naturalWidth) {
+      // The painted winch feeds the live cable at the existing physics origin.
+      // Width/height compensate for the wider mock board without moving the origin.
+      const working = run.hook && ['out', 'in'].includes(run.hook.mode);
+      const shift = !reduced && working ? Math.sin(run.hook.length * .12) * 1.1 : 0;
+      ctx.drawImage(miner, X - 29, Y - 73 + shift, 138, 86);
+    } else drawOperator(ctx, X, Y, run.hook, reduced);
     for (const effect of run.effects) {
-      const life = Math.min(1, (run.tick - effect.tick) / 24);
-      const radius = effect.radius * scale * (reduced ? .6 : .2 + life * .8);
-      const bx = effect.x * sx, by = effect.y * sy;
-      const dust = ctx.createRadialGradient(bx, by, 0, bx, by, radius);
-      dust.addColorStop(0, `rgba(255,213,157,${.8 * (1 - life)})`);
-      dust.addColorStop(.45, `rgba(184,132,103,${.55 * (1 - life)})`);
-      dust.addColorStop(1, 'rgba(151,94,64,0)');
-      ctx.fillStyle = dust;
-      ctx.fillRect(bx - radius, by - radius, radius * 2, radius * 2);
+      const life = (run.tick - effect.tick) / 24;
+      ctx.strokeStyle = `rgba(255,195,103,${.7 * (1 - life)})`;
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.arc(effect.x, effect.y, effect.radius * (reduced ? .76 : .2 + life * .8), 0, Math.PI * 2);
+      ctx.stroke();
     }
   };
 }
