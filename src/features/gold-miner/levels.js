@@ -1,7 +1,7 @@
 export const FIELD = Object.freeze({ width: 640, height: 480, x: 320, y: 77, rest: 32, sweep: Math.PI / 3 });
 export const TICKS = 60;
 export const ROUND_TICKS = 60 * TICKS;
-export const BANK_TICKS = 54;
+export const BANK_TICKS = 9; // 150 ms; brief feedback without holding the controls for a full beat.
 export const MAX_DYNAMITE = 5;
 export const ITEMS = Object.freeze(Object.fromEntries(Object.entries({
   fleck: [10, 3, 50], nugget: [15, 7, 100], gold: [22, 8, 250], boulder: [28, 9, 500],

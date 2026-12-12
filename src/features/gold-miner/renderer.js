@@ -1,5 +1,6 @@
-import { FIELD } from './levels.js?v=mine2';
-import { tip } from './engine.js?v=mine2';
+import { FIELD } from './levels.js?v=mine3';
+import { tip } from './engine.js?v=mine3';
+import { drawCableAndClaw, drawOperator, drawRigBack } from './rig-art.js?v=mine3';
 
 const { width: W, height: H, x: X, y: Y } = FIELD;
 
@@ -50,16 +51,7 @@ function frame(ctx) {
     const x = rand() * W, y = 113 + rand() * 367, w = 1 + rand() * 5;
     ellipse(ctx, x, y, w, w * .38, i % 5 ? '#ffe5ba18' : '#f2b88238');
   }
-  // Winch and timber frame.
-  polygon(ctx, [[268, 98], [284, 37], [294, 37], [277, 99]], '#683b25', '#2c2622');
-  polygon(ctx, [[367, 98], [350, 37], [360, 37], [375, 99]], '#683b25', '#2c2622');
-  ctx.fillStyle = '#9d6139';
-  ctx.fillRect(278, 32, 84, 10);
-  ctx.fillRect(300, 49, 40, 36);
-  ellipse(ctx, X, Y - 5, 17, 17, '#2e2824');
-  ellipse(ctx, X, Y - 5, 12, 12, '#d9964a');
-  ellipse(ctx, X, Y - 5, 5, 5, '#60402d');
-  for (const x of [280, 358]) ellipse(ctx, x, 37, 2.5, 2.5, '#f2cf97');
+  drawRigBack(ctx, X, Y);
 }
 
 function entity(ctx, item, x, y) {
@@ -120,18 +112,12 @@ export function createRenderer(canvas) {
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
     ctx.drawImage(backdrop, 0, 0, W, H);
     for (const item of run.objects) entity(ctx, item, item.x, item.y);
+    drawOperator(ctx, X, Y, run.hook, reduced);
     if (run.hook) {
       const { angle, length, held } = run.hook;
       const point = tip(angle, length);
       if (held) entity(ctx, held, point.x, point.y + held.radius * .6);
-      ctx.strokeStyle = '#e8c795'; ctx.lineWidth = 2.2;
-      ctx.beginPath(); ctx.moveTo(X, Y); ctx.lineTo(point.x, point.y); ctx.stroke();
-      ctx.save();
-      ctx.translate(point.x, point.y);
-      ctx.rotate(-angle);
-      ctx.strokeStyle = '#f6eed6'; ctx.lineWidth = 2.8;
-      ctx.beginPath(); ctx.moveTo(-7, 0); ctx.lineTo(-5, 7); ctx.lineTo(0, 9); ctx.lineTo(5, 7); ctx.lineTo(7, 0); ctx.stroke();
-      ctx.restore();
+      drawCableAndClaw(ctx, X, Y, point, angle, Boolean(held));
     }
     for (const effect of run.effects) {
       const life = (run.tick - effect.tick) / 24;

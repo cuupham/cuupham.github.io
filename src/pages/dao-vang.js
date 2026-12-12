@@ -1,8 +1,8 @@
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
-import { beginRound, buy, closeRound, createClock, createRun, discard, drop, openRound, step, takeEvents, togglePause } from '../features/gold-miner/engine.js?v=mine2';
-import { ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine2';
-import { createRenderer } from '../features/gold-miner/renderer.js?v=mine2';
+import { beginRound, buy, closeRound, createClock, createRun, discard, drop, openRound, step, takeEvents, togglePause } from '../features/gold-miner/engine.js?v=mine3';
+import { ROUND_TICKS, SHOP_ITEMS, TICKS, targetFor } from '../features/gold-miner/levels.js?v=mine3';
+import { createRenderer } from '../features/gold-miner/renderer.js?v=mine3';
 import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../features/gold-miner/records.js?v=mine2';
 
 initThemeToggle();

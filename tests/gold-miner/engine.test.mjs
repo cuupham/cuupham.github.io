@@ -82,6 +82,33 @@ test('miss, heavy catch and repeat input never award duplicate money', () => {
   assert.deepEqual(takeEvents(run).filter(event => event.type === 'cashCommitted').map(x => x.id), [3]);
 });
 
+test('150 ms bank pause accepts one queued shot without advancing the deadline or double-paying', () => {
+  assert.equal(BANK_TICKS, 9);
+  const run = playing([obj('diamond', 1, 320, 145)]);
+  assert.equal(drop(run), true);
+  while (run.hook.mode !== 'bank') step(run);
+  assert.equal(drop(run), true);
+  assert.equal(drop(run), false);
+  const arrival = run.tick;
+  ticks(run, BANK_TICKS - 1);
+  assert.equal(run.hook.mode, 'bank');
+  assert.equal(run.money, 0);
+  step(run);
+  assert.equal(run.tick - arrival, 9);
+  assert.equal(run.hook.mode, 'out');
+  assert.equal(run.money, 600);
+  assert.equal(takeEvents(run).filter(event => event.type === 'cashCommitted').length, 1);
+
+  const tie = playing([]);
+  tie.tick = ROUND_TICKS - 1;
+  Object.assign(tie.hook, { mode: 'bank', pending: obj('diamond', 1, 320, 145), bankAt: ROUND_TICKS });
+  assert.ok(drop(tie));
+  step(tie);
+  assert.equal(tie.money, 0);
+  assert.equal(tie.phase, 'failed');
+  assert.equal(tie.hook.queuedDrop, false);
+});
+
 test('deadline and stop at exact target, one dollar short and with an unbanked payload', () => {
   for (const amount of [649, 650]) for (const manual of [false, true]) {
     const run = playing();
