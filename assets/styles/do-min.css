@@ -114,9 +114,9 @@
 
 .mine-board {
   display: grid;
-  grid-template-columns: repeat(var(--columns, 9), minmax(var(--mine-cell-min, var(--touch)), 1fr));
+  grid-template-columns: repeat(var(--columns, 9), minmax(var(--mine-cell-min, var(--mine-cell-target, var(--touch))), 1fr));
   gap: 2px;
-  width: max(100%, calc(var(--columns, 9) * (var(--touch) + 2px) + 6px));
+  width: max(100%, calc(var(--columns, 9) * (var(--mine-cell-target, var(--touch)) + 2px) + 6px));
   padding: 4px;
   user-select: none;
   -webkit-touch-callout: none;
@@ -370,4 +370,103 @@
 .mine-guide-dialog form button {
   min-block-size: var(--touch);
   inline-size: 100%;
+}
+
+/* Let the menu expand with its text rather than clipping it at the grid.
+   Only the dense cell viewport remains a separate scroller. */
+.do-min[data-game-frame] > .game-frame { container: mine-frame / inline-size; }
+.do-min .mine-play-area { grid-template-columns: minmax(0, 1fr); }
+.do-min .mine-board-scroll { grid-area: 1 / 1; align-self: start; }
+.do-min.puzzle-frame-game .mine-play-area > .game-overlay:not([hidden]) {
+  grid-area: 1 / 1;
+  position: relative;
+  inset: auto;
+  overflow: visible;
+}
+
+/* Four tools can wrap without leaving the game frame. */
+@container mine-frame (width < 13rem) {
+  .do-min.puzzle-frame-game .mine-support .game-toolbar {
+    grid-template-columns: repeat(2, minmax(44px, 1fr));
+  }
+  .do-min.puzzle-frame-game .mine-support .game-toolbar > :is(a, button) {
+    inline-size: 100%;
+    min-inline-size: 44px;
+    min-block-size: clamp(44px, 1.5rem, var(--touch));
+  }
+  .do-min.puzzle-frame-game .mine-play-area #start {
+    min-inline-size: min(100%, var(--game-cta-width));
+    max-inline-size: 100%;
+    padding-inline: .375rem;
+  }
+}
+
+/* Short rails based on enlarged rem units can otherwise leave a 46px
+   column for the whole board. Keep the board and one useful rail instead. */
+@media (orientation: landscape) and (width >= 35rem) {
+  @container mine-frame (width < 29rem) {
+    .do-min.puzzle-frame-game .mine-layout {
+      --mine-cell-target: max(44px, 1.75rem);
+      --mine-reflow-touch: clamp(44px, 1.5rem, var(--touch));
+      grid-template:
+        "nav nav" auto "stats stats" auto "field mode" auto "field support" 1fr /
+        minmax(0, 1fr) minmax(0, 36%);
+    }
+    .do-min.puzzle-frame-game .mine-stats { display: contents; }
+    .do-min.puzzle-frame-game .mine-hud {
+      grid-area: stats;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .do-min.puzzle-frame-game .mine-hud .stat-chip:last-child {
+      grid-column: auto;
+      grid-template: auto 1fr / minmax(0, 1fr);
+      padding-inline: .125rem;
+      text-align: center;
+    }
+    .do-min.puzzle-frame-game .mine-hud .stat-chip:last-child output { text-align: center; }
+    .do-min.puzzle-frame-game .mine-input-mode { grid-area: mode; }
+    .do-min.puzzle-frame-game .mine-identity {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .do-min.puzzle-frame-game .mine-difficulty {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .do-min.puzzle-frame-game .mine-difficulty button {
+      min-block-size: var(--mine-reflow-touch);
+      padding: .125rem;
+      font-size: .6875rem;
+    }
+    .do-min.puzzle-frame-game .mine-difficulty small { font-size: .625rem; }
+    .do-min.puzzle-frame-game .mine-field {
+      justify-self: center;
+      inline-size: min(100%, max(260px, 100svh - 4rem));
+    }
+    .do-min.puzzle-frame-game[data-difficulty]:not([data-difficulty="de"]) .mine-board-scroll {
+      max-block-size: max(136px, 100svh - 4.25rem);
+      aspect-ratio: auto;
+    }
+    .do-min.puzzle-frame-game .mine-board-nav {
+      grid-template-columns: var(--mine-reflow-touch) minmax(0, 1fr) var(--mine-reflow-touch);
+      font-size: .625rem;
+    }
+    .do-min.puzzle-frame-game .mine-board-nav button { min-block-size: var(--mine-reflow-touch); }
+    .do-min.puzzle-frame-game .mine-support .game-toolbar {
+      grid-template-columns: repeat(2, minmax(44px, 1fr));
+    }
+    .do-min.puzzle-frame-game .mine-support .game-toolbar > :is(a, button),
+    .do-min.puzzle-frame-game .mine-input-mode button {
+      inline-size: 100%;
+      min-inline-size: 44px;
+      min-block-size: var(--mine-reflow-touch);
+      padding: .125rem;
+      font-size: .6875rem;
+    }
+    .do-min.puzzle-frame-game .mine-support .game-toolbar > #sound-toggle { font-size: 0; }
+    .do-min.puzzle-frame-game .mine-play-area #start {
+      min-inline-size: min(100%, var(--game-cta-width));
+      max-inline-size: 100%;
+      padding-inline: .375rem;
+    }
+  }
 }
