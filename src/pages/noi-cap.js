@@ -5,7 +5,7 @@ import {
   createGame, reduceGame, remainingMs, formatClock,
   buildShuffle, readCampaignRecords, writeCampaignResult,
 } from '../features/noi-cap/index.js?v=bfaf85c0221f';
-import { getTileArt, NOI_CAP_SOUNDS } from '../features/noi-cap/art.js';
+import { getTileArt, NOI_CAP_SOUNDS, TILE_ART } from '../features/noi-cap/art.js';
 import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
 const byId = (id) => document.getElementById(id);
@@ -34,6 +34,7 @@ const status = byId('game-status');
 const header = document.querySelector('.site-header');
 const libraryReturn = document.querySelector('#library-return .game-category-link');
 const MATCH_LINE_MS = 400;
+const ARTWORK_START_WAIT_MS = 2500;
 const scoreFormatter = new Intl.NumberFormat('vi-VN');
 const cells = [];
 
@@ -57,6 +58,18 @@ let worker;
 let workerJob = null;
 let fullscreenOrigin = null;
 let recordWriteStatus = null;
+let pendingStart = null;
+let artworkReady = false;
+// Keep the preloaded image objects alive for the page lifetime, so all stage
+// layouts can reuse the same 36 small local assets, not just the first board.
+const artwork = TILE_ART.map(({ src }) => {
+  const image = new Image();
+  image.src = src;
+  return image;
+});
+const artworkSettled = Promise.allSettled(artwork.map(image => image.decode())).then(() => {
+  artworkReady = true;
+});
 
 const GRAVITY_TEXT = {
   fixed: 'Đứng yên',
@@ -496,7 +509,7 @@ function render() {
   records.disabled = help.disabled = Boolean(state.transition) || Boolean(state.shuffleRequest);
   replay.disabled = ready || Boolean(state.transition);
   shuffle.setAttribute('aria-busy', String(Boolean(state.shuffleRequest)));
-  setStatus(NOTICE[state.notice] ?? '');
+  setStatus(pendingStart ? 'Đang tải hình linh thú…' : NOTICE[state.notice] ?? '');
 }
 
 function settleRoute() {
@@ -594,8 +607,16 @@ function closeMenu() {
   else focusButton(help);
 }
 
+function cancelPendingStart() {
+  if (!pendingStart) return;
+  pendingStart = null;
+  start.removeAttribute('aria-disabled');
+  setStatus('');
+}
+
 function openMenu(next, opener) {
   if (state.transition || state.shuffleRequest) return;
+  cancelPendingStart();
   menu = next;
   menuOrigin = opener;
   if (state.phase === 'playing') command({ type: 'PAUSE', reason: next === 'help' ? 'guide' : 'manual' }, 'panel');
@@ -652,11 +673,29 @@ board.addEventListener('keydown', (event) => {
   if (index !== -1) focusTile(index, true);
 });
 
-start.addEventListener('click', () => {
+start.addEventListener('click', async () => {
+  if (pendingStart || menu || state.phase !== 'ready') return;
+  if (!artworkReady) {
+    const request = {};
+    pendingStart = request;
+    start.setAttribute('aria-disabled', 'true');
+    setStatus('Đang tải hình linh thú…');
+    let timeout;
+    await Promise.race([
+      artworkSettled,
+      new Promise(resolve => { timeout = setTimeout(resolve, ARTWORK_START_WAIT_MS); }),
+    ]);
+    clearTimeout(timeout);
+    if (pendingStart !== request) return;
+    pendingStart = null;
+    start.removeAttribute('aria-disabled');
+  }
   const seed = typeof crypto?.getRandomValues === 'function'
     ? crypto.getRandomValues(new Uint32Array(1))[0]
     : Math.floor(Math.random() * 0x100000000);
-  command({ type: 'START', layoutId: chosenLayout(), seed }, 'board');
+  const active = document.activeElement;
+  const ownsFocus = (active === start || active === document.body) && visibleWithin(start);
+  command({ type: 'START', layoutId: chosenLayout(), seed }, ownsFocus ? 'board' : null);
 });
 window.addEventListener('resize', refreshReadyLayout);
 document.addEventListener('keydown', (event) => {
@@ -702,12 +741,14 @@ document.addEventListener('fullscreenchange', () => {
   }
   drawRoute();
 });
-document.addEventListener('visibilitychange', () => {
-  if (document.hidden && state.phase === 'playing') command({ type: 'PAUSE', reason: 'hidden' });
-});
-window.addEventListener('pagehide', () => {
+function suspendVisiblePlay() {
+  cancelPendingStart();
   if (state.phase === 'playing') command({ type: 'PAUSE', reason: 'hidden' });
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) suspendVisiblePlay();
 });
+window.addEventListener('pagehide', suspendVisiblePlay);
 new ResizeObserver(drawRoute).observe(field);
 
 frame.dataset.ruleset = RULESET_VERSION;
