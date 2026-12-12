@@ -1,4 +1,4 @@
-import { BANK_TICKS, FIELD, ITEMS, MAX_DYNAMITE, ROUND_TICKS, TICKS, drawBag, groupFor, makeLayout, makeOffers, randomStream, targetFor } from './levels.js?v=mine2';
+import { BANK_TICKS, FIELD, ITEMS, MAX_DYNAMITE, ROUND_TICKS, TICKS, drawBag, groupFor, makeLayout, makeOffers, randomStream, targetFor } from './levels.js?v=mine3';
 
 const REST = FIELD.rest;
 const DROP = 600 / TICKS;
@@ -32,7 +32,7 @@ export function openRound(run) {
     const speed = 370 / (4.2 * S);
     run.objects.push({ id: 80, kind: 'mole', ...ITEMS.mole, x: 320, y: 111, min: 135, max: 505, vx: variant === 1 ? -speed : speed });
   }
-  run.hook = { mode: 'swing', angle: 0, direction: 1, length: REST, held: null, pending: null };
+  run.hook = { mode: 'swing', angle: 0, direction: 1, length: REST, held: null, pending: null, queuedDrop: false };
   run.effects = [];
   run.offers = [];
   run.result = null;
@@ -97,8 +97,15 @@ function barrelBlast(run, first) {
 }
 
 export function drop(run) {
-  if (run.phase !== 'playing' || run.hook.mode !== 'swing') return false;
-  run.hook.mode = 'out';
+  if (run.phase !== 'playing') return false;
+  const { hook } = run;
+  if (hook.mode === 'bank') {
+    if (hook.queuedDrop) return false;
+    hook.queuedDrop = true;
+    return true;
+  }
+  if (hook.mode !== 'swing') return false;
+  hook.mode = 'out';
   return true;
 }
 
@@ -131,6 +138,7 @@ export function closeRound(run, reason = 'stop') {
   run.modifiers = {};
   run.hook.held = null;
   run.hook.pending = null;
+  run.hook.queuedDrop = false;
   run.offers = passed ? makeOffers(run.level, run.dynamite, randomStream(run.seed, run.level, STREAM.shop)) : [];
   event(run, 'roundClosed', { ...run.result, goal: run.goal });
   return true;
@@ -197,7 +205,8 @@ export function step(run) {
   } else if (hook.mode === 'bank' && run.tick >= hook.bankAt) {
     const item = hook.pending;
     hook.pending = null;
-    hook.mode = 'swing';
+    hook.mode = hook.queuedDrop ? 'out' : 'swing';
+    hook.queuedDrop = false;
     if (item) payout(run, item);
   }
 }
