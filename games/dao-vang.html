@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mạch Vàng: ba lượt đào, 45 giây mỗi lượt. Canh móc, gom khoáng vật và ghé cửa hàng giữa các lượt.">
+  <meta name="description" content="Đào Vàng: ba lượt đào, 45 giây mỗi lượt. Canh móc, gom khoáng vật và ghé cửa hàng giữa các lượt.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tobirift">
-  <meta property="og:title" content="Đào vàng | Tobirift">
-  <meta property="og:description" content="Mạch Vàng: ba lượt đào, 45 giây mỗi lượt. Canh móc, gom khoáng vật và ghé cửa hàng giữa các lượt.">
+  <meta property="og:title" content="Đào Vàng | Tobirift">
+  <meta property="og:description" content="Đào Vàng: ba lượt đào, 45 giây mỗi lượt. Canh móc, gom khoáng vật và ghé cửa hàng giữa các lượt.">
   <meta property="og:url" content="https://cuupham.github.io/games/dao-vang.html">
   <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <title>Mạch Vàng | Tobirift</title>
+  <title>Đào Vàng | Tobirift</title>
   <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
   <script>
@@ -44,13 +44,13 @@
   <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
   <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
   <link rel="stylesheet" href="/assets/styles/game-frame.css?v=6415702d0b37">
-  <link rel="stylesheet" href="/assets/styles/mach-vang.css?v=1abfcaa6aa02">
-  <script type="module" src="/src/pages/mach-vang.js?v=3286408a60f4"></script>
+  <link rel="stylesheet" href="/assets/styles/mach-vang.css?v=f316760a89b7">
+  <script type="module" src="/src/pages/mach-vang.js?v=5b1cbe232b7b"></script>
 </head>
 <body>
 <header class="header" aria-label="Tobirift"><div class="wrap nav"><a class="identity" href="/games/"><span class="mark" aria-hidden="true">⛏</span> Tobirift <span class="slash" aria-hidden="true">/</span><span class="crumb">Trò chơi</span></a><div class="nav-actions"><button type="button" id="shop-open" class="button quiet" aria-haspopup="dialog">Cửa hàng</button><button id="help-open" type="button" class="button quiet" aria-haspopup="dialog"><span class="info" aria-hidden="true">?</span> Cách chơi</button></div></div></header>
-<main class="wrap">
-  <div class="hero"><div><p class="eyebrow">Đào vàng</p><h1>Mạch <em>Vàng</em></h1><p>Canh nhịp móc, kéo khoáng vật và đạt chỉ tiêu trước khi hết giờ.</p></div><div class="best"><span>Kỷ lục</span><output id="best">0 đ</output></div></div>
+<main class="wrap game-main">
+  <h1 class="sr">Đào Vàng</h1>
   <div class="layout">
     <section class="mach-vang-game" data-game-id="dao-vang" aria-label="Khu vực chơi">
       <div class="game-meta" hidden><a class="game-category-link" href="/games/?cat=arcade_classic#game-library-title">Arcade &amp; Cổ Điển</a></div>
@@ -64,7 +64,7 @@
       <div class="mine" id="mine" data-phase="ready">
         <canvas id="field" width="640" height="480" tabindex="-1" role="img" aria-label="Thợ mỏ vận hành tời ở miệng mỏ, với dây móc và các khoáng vật bên dưới"></canvas>
         <div class="toast" id="toast" aria-hidden="true">Canh móc về phía khoáng vật.</div>
-        <div class="screen" id="screen" hidden><article aria-labelledby="screen-title"><h2 id="screen-title">Mạch Vàng</h2><p id="screen-note"></p><div class="screen-actions"><button type="button" class="button primary" id="screen-action"></button><button type="button" class="button quiet" id="replay" hidden>Chơi lại</button></div></article></div>
+        <div class="screen" id="screen" hidden><article aria-labelledby="screen-title"><h2 id="screen-title">Đào Vàng</h2><p id="screen-note"></p><div class="screen-actions"><button type="button" class="button primary" id="screen-action"></button><button type="button" class="button quiet" id="replay" hidden>Chơi lại</button></div></article></div>
       </div>
       <div class="dock" id="dock">
         <button type="button" id="drop" class="button primary" aria-keyshortcuts="Space ArrowDown"><span id="drop-label">Bắt đầu</span><kbd aria-hidden="true">Space</kbd></button>
