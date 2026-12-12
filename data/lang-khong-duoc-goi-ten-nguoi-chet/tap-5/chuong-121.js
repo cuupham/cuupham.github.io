@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu lùi khỏi lối. Sáng nay cô đã vào được buồng mà không gọi người chết, cũng chưa có câu trả lời cho đêm đầu. Cô đem ghế về cạnh bàn, chờ dì tự chọn lúc đứng lên; cánh cửa sau lưng vẫn mở cho ánh sáng đi vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đem ghế về cạnh bàn trong khi ánh sáng đi qua cánh cửa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};

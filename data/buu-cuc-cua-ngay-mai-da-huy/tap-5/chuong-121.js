@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiếc hộp vẫn ở dưới chân, nguyên phần đã chọn. Cha không cần đưa nó cho cô để nghe chuyện. Vân bắt đầu bằng điều mình có thể nói chắc về những câu đang mang, thay vì hứa sẽ có một ngày mai chỉ để câu hỏi đầu tiên được yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nói với cha bên chiếc hộp cơm vẫn nằm nguyên dưới chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

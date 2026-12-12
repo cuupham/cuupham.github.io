@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên gật, cầm hộp cơm đã nguội bớt. Cậu lấy sách khỏi mép bàn, trả chiếc ghế cho khách vừa tới. Mảnh giờ trên nắp đã nằm phẳng; buổi đầu tiên kết thúc đúng dòng chữ mới dán, còn ý định nối những người muốn gặp nhau được mang về trong đầu cậu, chưa mang tên ai theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch121.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc dùng cạnh cuốn sách ép mẩu giấy trên nắp hộp mẫu cho phẳng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch121-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
