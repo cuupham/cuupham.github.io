@@ -25,3 +25,18 @@ export const CHUONG = {
     "Buổi giao giấy kết thúc, người giữ bàn tắt đèn hành lang khi tất cả đã ra. Ở đầu dốc, người đi cùng vừa dắt được xe lên; người bệnh dừng đủ lâu dưới đèn ngoài sân để ghi số bàn vào mặt bìa mình dễ tìm, thay vì chỉ nhớ rằng cửa từng sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch109.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu vuốt phẳng góc tờ liên hệ ở cửa để người trực đọc thử dưới đèn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch109-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
