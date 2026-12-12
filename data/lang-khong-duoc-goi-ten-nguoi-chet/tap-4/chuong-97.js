@@ -24,3 +24,18 @@ export const CHUONG = {
     "Thêu cùng Sản lấy giấy tra ra trước khi khép sách. Ông giữ bản vị trí trong giấy việc riêng, không ghép vào phả hay trao cho người mang đồ. Hai chỗ còn đó chưa được nhìn hết, nhưng lời từng nói chắc nay đã có một người chịu sửa rõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu và Sản lấy mảnh giấy tra ra trước khi khép sách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

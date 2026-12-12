@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cậu về khi bà rau đã dọn xong. Nhạn đưa công xách và bảo rổ rau sau được để lại cho nhà gửi tự bán. Khuê mở tay cho chị xem đồng tiền, rồi cất nó cùng khoản đi đường. Cậu xin chị ghim tờ báo giờ dưới dây rổ lần tới. Hai chị em sẽ biết từ cửa việc nào cậu có thể nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn đặt thau dưới đầu quang còn nhỏ nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

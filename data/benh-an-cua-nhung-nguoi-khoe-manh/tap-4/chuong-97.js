@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc tắt đèn hành lang, Thu thấy chân ghế để lại hai vệt trên nền ẩm. Chị nhấc ghế lên thay vì kéo, mang nó vào chỗ người đến sáng mai có thể tìm thấy. Bên kia cửa bác sĩ đã cất tờ của buổi khám vào đúng tập theo dõi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Một người gõ nhẹ lên cửa kính khi đèn hành lang vừa bật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Không có tin mới từ cổng tối ấy. Con tàu ngoài sân chưa tiến thêm đoạn nào, nỗi lo ngày cuối vẫn theo anh qua từng tiếng dép. Nhưng khi An quay lại, anh không mở hồ sơ giữa đường để giữ con nán thêm. Hai cha con đi tới chỗ ngủ đã nhận, mỗi người mang một việc xong vừa đủ cho ngày của mình, và câu hỏi về nhà vẫn thuộc về cả hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch097.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An nhấc chiếc áo vừa khô khỏi lưng ghế khi có người tới ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch097-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
