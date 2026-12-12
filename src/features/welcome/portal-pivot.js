@@ -104,7 +104,18 @@ export function paintPivotFace(ctx,image,marks,target,pose) {
   ctx.restore();
 }
 
-export function paintTriangle(ctx,image,[[x,y],[u,v],[s,t]],destination) {
+function offsetCorner(previous,current,next,padding,winding) {
+  const normal = (a,b) => {
+    const dx=b[0]-a[0],dy=b[1]-a[1];
+    const length=Math.hypot(dx,dy);
+    return [winding*dy/length,-winding*dx/length];
+  };
+  const [ax,ay]=normal(previous,current), [bx,by]=normal(current,next);
+  const miter=padding/Math.max(.18,1+ax*bx+ay*by);
+  return [current[0]+(ax+bx)*miter,current[1]+(ay+by)*miter];
+}
+
+export function paintTriangle(ctx,image,[[x,y],[u,v],[s,t]],destination,seamOverlap=0) {
   const [[a,b],[c,d],[e,f]]=destination;
   const det = (u-x)*(t-y)-(s-x)*(v-y);
   const xx = ((c-a)*(t-y)-(e-a)*(v-y))/det;
@@ -122,13 +133,23 @@ export function paintTriangle(ctx,image,[[x,y],[u,v],[s,t]],destination) {
   // A slight overlap covers the subpixel antialiasing at shared edges.
   ctx.save();
   ctx.beginPath();
-  for (const [px,py] of destination) {
-    const radius = Math.hypot(px-cx,py-cy) || 1;
-    ctx.lineTo(px + .7*(px-cx)/radius,py + .7*(py-cy)/radius);
+  if (seamOverlap) {
+    // Move the edges out by a fixed distance. Expanding along rays from
+    // the centre barely moves the long edges of a narrow limb triangle.
+    const winding = Math.sign((c-a)*(f-b)-(e-a)*(d-b));
+    for (const [index,corner] of destination.entries()) {
+      ctx.lineTo(...offsetCorner(destination[(index+2)%3],corner,destination[(index+1)%3],seamOverlap,winding));
+    }
+  } else {
+    for (const [px,py] of destination) {
+      const radius = Math.hypot(px-cx,py-cy) || 1;
+      ctx.lineTo(px + .7*(px-cx)/radius,py + .7*(py-cy)/radius);
+    }
   }
   ctx.closePath();
   ctx.clip();
   ctx.transform(xx,yx,xy,yy,a-xx*x-xy*y,b-yx*x-yy*y);
-  ctx.drawImage(image,left,top,width,height,left,top,width,height);
+  if (seamOverlap) ctx.drawImage(image,0,0);
+  else ctx.drawImage(image,left,top,width,height,left,top,width,height);
   ctx.restore();
 }
