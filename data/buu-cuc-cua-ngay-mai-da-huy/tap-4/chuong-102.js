@@ -26,3 +26,18 @@ export const CHUONG = {
     "Phần công việc trong thùng vẫn ở dưới sân, chưa được mở để kiểm. Anh còn ở trong gian với những món nợ đã nói rõ, không có cách ngồi nào khiến chúng thôi tính thời gian. Khi bàn gọi có tiếng từ dưới, anh đứng dậy sau lời báo, lần này có một nguồn khác ngoài mong muốn của chính mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần xòe bàn tay rồi khép lại; Vân nhìn thấy khi đang nghỉ chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

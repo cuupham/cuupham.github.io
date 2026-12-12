@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đưa đúng tờ cậu hỏi. Túc đọc một lúc rồi để lại, lấy hộp cơm đi rửa. Miên không vội giảng hết điều đã nghe; tiếng nước trong chậu cho cô đủ thời gian chịu đựng một bước mới còn nhỏ, trong khi ô quan hệ sai vẫn chưa được đụng đến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đọc tờ mẫu, Miên ngồi đợi bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

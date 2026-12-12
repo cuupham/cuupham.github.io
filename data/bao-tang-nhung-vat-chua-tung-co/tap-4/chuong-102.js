@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi chuyển sang phạm vi lô, Kính hỏi xin lại tờ nháp không gửi do ông mang. Bà trả đúng tờ, các bản đã nhận vẫn ở tập. Trên bàn bớt giấy nhưng không trắng sạch; cả ba có thể nhìn thấy vì sao bản mới không được dùng để bảo rằng bản cũ chưa từng có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính nhận lại tờ nháp, các bản đã lưu vẫn nằm trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy không ai nhắc lại chìa cũ. Thêu nằm xuống chỗ vừa đo bằng thân mình, nghe dì trở vào buồng theo lối để trống. Hòm đã có nơi gửi; giờ cô có thêm một đêm được nhận rõ ràng, còn sáng mai vẫn phải mở túi tính tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch102.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu mang chiếu ra hiên phủi bụi trước khi trải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch102-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
