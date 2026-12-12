@@ -28,6 +28,7 @@ const summary = document.querySelector('#game-summary');
 const roundStatus = document.querySelector('#round-status');
 const startButton = document.querySelector('#start');
 const restartButton = document.querySelector('#restart');
+const hud = playArea.querySelector('.noi-ong-hud');
 const scoreOutput = document.querySelector('#score');
 const timeOutput = document.querySelector('#time');
 const bestOutput = document.querySelector('#best');
@@ -158,11 +159,41 @@ function reachesDestination(wet) {
   return wet.has(DESTINATION) && Boolean(pipes[DESTINATION] & SOUTH);
 }
 
-function selectTile(index) {
+function usesReflowLayout() {
+  return getComputedStyle(playArea).getPropertyValue('--noi-reflow').trim() === '1';
+}
+
+function revealReflowControl(control, context) {
+  if (!usesReflowLayout()) return;
+  const inFullscreen = document.fullscreenElement === game;
+  const top = inFullscreen ? 0 : Math.max(0, siteHeader.getBoundingClientRect().bottom);
+  let { top: controlTop, bottom: controlBottom } = control.getBoundingClientRect();
+  if (context === 'board') {
+    const { top: boardTop, bottom: boardBottom } = board.parentElement.getBoundingClientRect();
+    const hudTop = hud.getBoundingClientRect().top;
+    const first = Math.min(hudTop, boardTop);
+    controlTop = boardTop;
+    if (boardBottom - first <= innerHeight - top - 8) {
+      controlTop = first;
+      controlBottom = boardBottom;
+    }
+  }
+  if (context === 'result') {
+    const headingTop = status.getBoundingClientRect().top;
+    if (controlBottom - headingTop <= innerHeight - top - 8) controlTop = headingTop;
+  }
+  const offset = controlTop < top + 4 ? controlTop - top - 4
+    : Math.max(0, controlBottom - innerHeight + 4);
+  if (offset) (inFullscreen ? game : window).scrollBy({ top: offset, behavior: 'instant' });
+}
+
+function selectTile(index, reveal = false) {
   tiles[selected].button.tabIndex = -1;
   selected = index;
   tiles[selected].button.tabIndex = 0;
-  tiles[selected].button.focus({ preventScroll: true });
+  const { button } = tiles[selected];
+  button.focus({ preventScroll: true });
+  if (reveal) revealReflowControl(button);
 }
 
 function createTile(index) {
@@ -195,7 +226,7 @@ function createTile(index) {
       if (event.ctrlKey || event.metaKey || event.altKey) return;
       event.preventDefault();
       const next = neighbor(index, direction);
-      if (next !== -1) selectTile(next);
+      if (next !== -1) selectTile(next, true);
     } else if (event.repeat && (event.key === 'Enter' || event.key === ' ')) {
       event.preventDefault();
     }
@@ -275,13 +306,21 @@ function startRound() {
   board.inert = false;
   fitDeck();
   selectTile(SOURCE);
+  revealReflowControl(tiles[SOURCE].button, 'board');
   roundStatus.textContent = 'Đang chơi. Hãy dẫn nước từ nguồn đến đích.';
   deadline = performance.now() + ROUND_MS;
   tick();
 }
 
 function finishRound(won, now) {
-  const focusWasInBoard = board.contains(document.activeElement);
+  const focused = document.activeElement;
+  const focusWasInBoard = board.contains(focused);
+  const reflowTimeout = !won && focusWasInBoard && usesReflowLayout();
+  let revealResult = won;
+  if (reflowTimeout) {
+    const { x, y, width, height } = focused.getBoundingClientRect();
+    revealResult = focused.contains(document.elementFromPoint(x + width / 2, y + height / 2));
+  }
   playing = false;
   clearTimeout(timer);
   playArea.dataset.phase = 'finished';
@@ -292,8 +331,8 @@ function finishRound(won, now) {
     const score = Math.max(100, 1000 - 10 * seconds);
     scoreOutput.value = String(score);
     updateBest(score);
-    status.textContent = 'Bạn đã nối ống thành công!';
-    summary.textContent = `Bạn ghi được ${score} điểm.`;
+    status.textContent = 'Đã nối xong!';
+    summary.textContent = `${score} điểm.`;
     beep(660, 950, .12, .07);
     beep(784, 1175, .23, .2);
   } else {
@@ -307,7 +346,13 @@ function finishRound(won, now) {
   restartButton.hidden = false;
   overlay.dataset.gameState = 'result';
   overlay.hidden = false;
-  if (focusWasInBoard) restartButton.focus({ preventScroll: true });
+  if (focusWasInBoard && (!reflowTimeout || revealResult)) {
+    restartButton.focus({ preventScroll: true });
+    // The shared overlay observer adds its result styling after this handler.
+    if (revealResult) requestAnimationFrame(() => {
+      if (!playing && document.activeElement === restartButton) revealReflowControl(restartButton, 'result');
+    });
+  }
 }
 
 function turnTile(index) {
