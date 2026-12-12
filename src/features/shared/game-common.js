@@ -1,6 +1,6 @@
 import { gameCategoryLabel, nextGameInCategory } from '../../../data/game-categories.js?v=92c7901d6709';
 import { restoreLibraryReturn } from '../catalog/return-link.js';
-import { GAMES, LISTED_GAMES } from '../../../data/games.js?v=031953be9668';
+import { GAMES, LISTED_GAMES } from '../../../data/games.js?v=c5c887fc3ae1';
 import { gameCategoryUrl } from '../catalog/category-url.js';
 
 // Hằng dùng chung giữa các game — mỗi giá trị chỉ định nghĩa ở đây.

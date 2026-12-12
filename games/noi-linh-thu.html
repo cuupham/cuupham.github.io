@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nối Linh Thú: ghép hai linh thú giống nhau qua tối đa hai góc. Vượt chín bàn, mỗi bàn một cách dồn quân.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f3ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15191d">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tobirift">
+  <meta property="og:title" content="Nối Linh Thú | Tobirift">
+  <meta property="og:description" content="Ghép các cặp linh thú và vượt chín bàn với những hướng dồn quân khác nhau.">
+  <meta property="og:image" content="https://cuupham.github.io/assets/images/og-tobirift.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://cuupham.github.io/games/noi-linh-thu.html">
+  <link rel="canonical" href="https://cuupham.github.io/games/noi-linh-thu.html">
+  <title>Nối Linh Thú | Tobirift</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <script>
+    var tobiriftTheme = 'dark';
+    try {
+      var savedTheme = localStorage.getItem('tobirift-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') tobiriftTheme = savedTheme;
+    } catch (e) {}
+    document.documentElement.dataset.theme = tobiriftTheme;
+  </script>
+  <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
+  <link rel="stylesheet" href="/assets/styles/base.css">
+  <link rel="stylesheet" href="/assets/styles/games.css?v=bd6f32366f38">
+  <link rel="stylesheet" href="/assets/styles/covers.css?v=5c911a739734">
+  <link rel="stylesheet" href="/assets/styles/noi-cap.css?v=0c4efd52bdcb">
+  <link rel="stylesheet" href="/assets/styles/noi-cap-theme.css?v=6950ca39d867">
+  <script type="module" src="/src/pages/noi-cap.js?v=9ceed31cf852"></script>
+</head>
+<body class="noi-cap-theme">
+  <svg class="nc-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="nc-bulb" viewBox="0 0 24 24"><path d="M10 19h4m-3 3h2m-4-6c0-2.6-3-3.5-3-7a6 6 0 1 1 12 0c0 3.5-3 4.4-3 7z"></path></symbol>
+    <symbol id="nc-shuffle" viewBox="0 0 24 24"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c5 0 7-12 12-12h3m-4-4 4 4-4 4"></path></symbol>
+    <symbol id="nc-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"></path></symbol>
+    <symbol id="nc-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6m0-10h.01"></path></symbol>
+    <symbol id="nc-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9a4 4 0 0 1 0 6m2.8-8.5a7.5 7.5 0 0 1 0 11"></path></symbol>
+    <symbol id="nc-muted" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 10l5 5m0-5-5 5"></path></symbol>
+    <symbol id="nc-reset" viewBox="0 0 24 24"><path d="M3 12a8.5 8.5 0 1 1 2.5 6M3 12V5m0 7h7"></path></symbol>
+    <symbol id="nc-fullscreen" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"></path></symbol>
+    <symbol id="nc-medal" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"></circle><path d="m8 14-2 7 6-3 6 3-2-7"></path></symbol>
+    <symbol id="nc-spark" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"></path></symbol>
+  </svg>
+  <header class="site-header shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="/truyen/">Truyện</a>
+      <a href="/games/" aria-current="page">Game</a>
+      <a href="/bai-viet/">Bài viết</a>
+    </nav>
+    <a class="game-header-search" href="/games/" aria-label="Tìm trò chơi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg></a>
+    <button class="theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+  </header>
+  <main class="nc-page">
+    <section class="nc-game" aria-labelledby="game-title">
+      <div class="nc-frame" id="game-frame" data-phase="ready">
+        <header class="nc-top">
+          <div class="nc-brand">
+            <svg width="24" height="24" aria-hidden="true"><use href="#nc-spark"></use></svg>
+            <h1 id="game-title">Nối Linh Thú</h1>
+          </div>
+        </header>
+        <div class="nc-hud" role="group" aria-label="Thông tin ván chơi">
+          <div class="nc-stat"><span>Bàn</span><span id="stage">1/9</span></div>
+          <div class="nc-stat"><span>Điểm</span><span id="score">0</span></div>
+          <div class="nc-stat"><span>Thời gian</span><span id="time">9:36</span></div>
+        </div>
+        <div class="nc-time-track" aria-hidden="true"><span id="time-bar"></span></div>
+        <aside class="nc-controls">
+          <h2>Điều khiển</h2>
+          <div class="nc-tools" role="group" aria-label="Điều khiển ván chơi">
+            <button id="game-hint" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-bulb"></use></svg><span>Gợi ý</span><span class="nc-badge" id="hints-left">3</span></button>
+            <button id="game-shuffle" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-shuffle"></use></svg><span class="nc-tool-text">Đổi ô</span><span class="nc-badge" id="shuffles-left">10</span></button>
+            <button id="game-pause" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-pause"></use></svg><span>Tạm dừng</span></button>
+            <button id="game-replay" type="button" class="nc-tool" disabled><svg aria-hidden="true"><use href="#nc-reset"></use></svg><span>Chơi lại</span></button>
+          </div>
+          <div class="nc-quick" role="group" aria-label="Tùy chọn">
+            <button id="game-records" type="button" class="nc-icon-button" aria-label="Bảng thành tích" title="Bảng thành tích"><svg aria-hidden="true"><use href="#nc-medal"></use></svg></button>
+            <button id="game-help" type="button" class="nc-icon-button" aria-label="Cách chơi" title="Cách chơi"><svg aria-hidden="true"><use href="#nc-info"></use></svg></button>
+            <button id="game-sound" type="button" class="nc-icon-button" aria-label="Âm thanh" aria-pressed="true" title="Âm thanh"><svg aria-hidden="true"><use href="#nc-sound"></use></svg></button>
+            <button id="game-fullscreen" type="button" class="nc-icon-button" aria-label="Toàn màn hình" aria-pressed="false" title="Toàn màn hình" hidden><svg aria-hidden="true"><use href="#nc-fullscreen"></use></svg></button>
+          </div>
+        </aside>
+        <div class="nc-surface" id="play-area" data-phase="ready">
+          <div class="nc-round" id="round-info">
+            <span id="gravity-label">Đứng yên</span>
+            <div class="nc-feedback">
+              <p id="game-status" role="status"></p>
+            </div>
+            <span id="pairs-left">Đang chờ</span>
+          </div>
+          <div class="nc-board-slot">
+            <div class="nc-scroll" id="board-scroll" inert data-blocked="true">
+              <div class="nc-field" id="board-field">
+                <div id="board" class="nc-board" role="grid" aria-label="Bàn nối linh thú"></div>
+                <svg id="match-line" class="nc-line" aria-hidden="true" hidden><polyline class="nc-line-halo"></polyline><polyline class="nc-line-core"></polyline></svg>
+              </div>
+            </div>
+            <div class="nc-stage-panel" id="game-panel">
+              <div class="nc-panel">
+                <span class="nc-panel-crest" aria-hidden="true">
+                  <svg class="nc-crest-start"><use href="#nc-spark"></use></svg>
+                  <svg class="nc-crest-pause"><use href="#nc-pause"></use></svg>
+                </span>
+                <h2 id="panel-title">Mở đường cho linh thú</h2>
+                <p id="panel-detail">Nối hai linh thú giống nhau qua tối đa hai góc. Vượt đủ chín bàn.</p>
+                <div class="nc-ledger" id="game-ledger" hidden>
+                  <dl>
+                    <div><dt>Phá đảo</dt><dd id="best">Chưa có</dd></div>
+                    <div><dt>Ván thua xa nhất</dt><dd id="unfinished-best">Chưa có</dd></div>
+                  </dl>
+                  <p id="ledger-note">Chỉ lưu trên thiết bị này.</p>
+                </div>
+                <div class="nc-panel-actions">
+                  <button id="game-start" class="nc-action nc-action--main" type="button" disabled>Bắt đầu</button>
+                  <button id="game-confirm" class="nc-action nc-action--main" type="button" hidden>Tiếp tục</button>
+                  <button id="game-alternate" class="nc-action" type="button" hidden>Đóng</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nc-intro">
+        <h2>Giới thiệu</h2>
+        <p>Chọn hai ô cùng hình. Đường nối được rẽ tối đa hai góc và có thể đi vòng ngoài mép bàn. Mỗi bàn có một hướng dồn quân khác nhau.</p>
+        <p>Chạm hoặc bấm vào ô để chọn. Với bàn phím, dùng phím mũi tên để di chuyển. Trái/phải đi tuần tự qua các ô còn lại; Enter hoặc Space để chọn; Esc để bỏ chọn. Bảng thành tích lưu trên thiết bị, riêng cho từng cỡ bàn.</p>
+        <div class="game-meta" id="library-return"><a class="game-category-link" href="/games/?cat=thinking#game-library-title">Cân Não</a></div>
+      </div>
+      <noscript>Cần bật JavaScript để chơi Nối Linh Thú.</noscript>
+    </section>
+    <section class="game-related" aria-labelledby="game-related-title">
+      <h2 id="game-related-title">Trò chơi liên quan</h2>
+      <ul class="game-list">
+        <li><a class="card game-card" href="/games/memory.html"><span class="game-thumb" aria-hidden="true"><span class="memory-cover"><i></i><i></i><i></i><i></i></span></span><span class="game-card-body"><span class="game-card-title">Lật thẻ nhớ</span></span></a></li>
+        <li><a data-game-next href="/games/xoay-hinh.html" class="card game-card"><span class="game-thumb" aria-hidden="true"><span class="cover-grid"></span></span><span class="game-card-body"><span class="game-card-title">Xoay hình</span></span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
+    <nav class="site-nav" aria-label="Điều hướng cuối trang"><a href="/truyen/">Truyện</a><a href="/games/" aria-current="page">Game</a><a href="/bai-viet/">Bài viết</a><a href="/#ve">Về Tobirift</a></nav>
+    <p class="footer-tagline">Tobirift — Kho sáng tác cá nhân.</p>
+    <p>© <span data-year>2026</span> Tobirift</p>
+  </footer>
+</body>
+</html>
