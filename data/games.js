@@ -889,7 +889,7 @@ export const GAMES = [
     title: "Nối Linh Thú",
     description: "Nối hai linh thú giống nhau qua tối đa hai góc, theo quân dồn qua chín bàn và giữ đủ lượt đổi cho chặng cuối.",
     category: "thinking",
-    href: "/games/noi-cap.html",
+    href: "/games/noi-linh-thu.html",
     cover: `<img class="game-thumb-img" src="/assets/images/games/covers/noi-cap.svg?v=392a301ff256" alt="" width="640" height="360" loading="lazy">`,
   },
 ];
