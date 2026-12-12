@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cậu im một lúc, rồi bảo chị cất bì vào ngăn riêng, đừng để chung sách cậu. Miên làm theo. Tiếng ray gỗ vừa sửa trượt nhẹ khi cậu lấy hộp cơm, còn bì thư ở lại bên phần bàn của cô, đủ gần để không giả vờ mình chưa từng gửi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cất bì thư riêng khi Túc lấy hộp cơm ở kệ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

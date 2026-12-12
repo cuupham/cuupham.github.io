@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chiếc khay nằm ngay ngắn dưới ngăn sáng. Người phụ cửa trong cúi xuống một lần nữa, kéo tờ xác nhận lên đủ để người kế lấy bằng một tay. Rồi họ đi, để bác sĩ tự khóa cửa phòng đã trao xong việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu cầm ghế phía ngoài đưa vào khi đã bàn giao xong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

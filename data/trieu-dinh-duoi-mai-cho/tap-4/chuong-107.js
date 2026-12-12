@@ -24,3 +24,18 @@ export const CHUONG = {
     "Lần trước cậu đã vẽ một đường về như vẽ nét nối hai đầu. Lần này cậu ghé hàng cơm hỏi giá phần gói đem đi, rồi hỏi người sửa dép xem đường khâu gót có chịu nổi một lượt nương nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch107.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê ghé hàng hỏi giá phần cơm gói đem đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch107-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};
