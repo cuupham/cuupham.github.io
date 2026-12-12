@@ -1,19 +1,19 @@
-# Đào vàng cổ điển: bản chơi trên Tobirift
+# Đào vàng cổ điển trên Tobirift
 
-Thay hẳn màn canh kim. URL `/games/dao-vang.html` giữ nguyên; điểm của bản cũ không lẫn vào kỷ lục tiền hoặc ải mới. Không có nút hay chế độ canh kim.
+Bản viết mới thay bản Đào vàng trước tại `/games/dao-vang.html`. Đường dẫn cũ `/dao-vang.html`, mục trong danh sách Game và giao diện chung của Tobirift được giữ nguyên.
 
-## Tham chiếu và phạm vi
+## Phạm vi và khác biệt
 
-- [Bản Gold Miner GameVui do người chơi chọn](https://gamevui.vn/dao-vang-co-dien/game) xác nhận thả móc, chỉ tiêu khai thác theo thời gian và vật phẩm hỗ trợ. Iframe hiện yêu cầu đăng nhập để vào ván; không xác nhận từng giá và toàn bộ tọa độ của bản này.
-- [Hướng dẫn Gold Miner do CrazyGames công bố](https://www.crazygames.com/game/gold-miner) mô tả sức nặng vật, tiền cộng dồn và cửa hàng gồm thuốc nổ, nước tăng lực, cỏ bốn lá, sách đá và nước đánh bóng. [Bản Đào vàng của Game Tư Duy](https://gametuduy.com/dao-vang) là đối chiếu bổ sung cho mục tiêu mở 650, đồng hồ 60 giây và chuột chũi chạy ngang mang kim cương; đây không phải bằng chứng rằng mọi thông số của hai bản giống nhau.
-- Tobirift viết lại từ đầu theo cơ chế quan sát/mô tả. Không nhập mã, bản đồ, logo, âm thanh hoặc hình GameVui. Hình và tiếng phản hồi mới nằm cục bộ; không có quảng cáo, đăng nhập hay bảng điểm trực tuyến.
+Tham chiếu hành vi từ [Đào vàng cổ điển trên Game24h](https://game24h.net/1281-dao-vang-co-dien.html). Chơi trực tiếp thấy qua màn 13 và sang màn 14; màn 15 trở đi chưa trực tiếp chơi trên bản tham chiếu. Công thức và vòng lặp sau màn 10 cũng đối chiếu tĩnh riêng. Đây không phải bản sao của Game24h: mã game, bố cục, hình trong mỏ và âm thanh đều tự tạo. Ảnh bìa có sẵn của Tobirift vẫn được dùng trong danh sách game; game không cần iframe, đăng nhập hoặc request đến Game24h.
 
-## Cách chơi và độ sâu
+- Mỗi màn có 60 giây. Móc bắt vật chạm đầu tiên; vật nặng kéo lâu. Tiền chỉ tính khi đã đưa vật lên và ghi vào quỹ. Nếu đến hạn trong lúc đang ghi điểm, lượt hết trước; nút **Chốt màn** cũng chỉ xét tiền đã ghi.
+- Tiền cộng dồn trừ tiền mua đồ. Đủ chỉ tiêu thì mở cửa hàng, thiếu thì có thể chơi lại từ màn 1. Có 10 nhóm × 3 biến thể mỏ mới, không có màn chiến thắng giả ở màn 10. Chỉ tiêu dùng `5 × (27n² + 28n + 75)`; biến thể chọn riêng với tiền túi và hàng cửa tiệm.
+- Các món xuất hiện và đổi giá theo màn. Không cho mua quá số dư, không bắt giữ lại một khoản tiền tối thiểu. Thuốc nổ giữ qua màn, các hiệu ứng khác chỉ dùng trong một màn. Túi rút phần thưởng ngay khi dựng mỏ; TNT trên bản đồ phá các vật trong vùng, có thể kích nổ thùng TNT gần đó. Đây là luật của bản Tobirift, không khẳng định mọi biên trùng bản tham chiếu.
+- Chạm mỏ/↓/Space để thả móc; nút Thuốc nổ, vuốt lên hoặc ↑ để bỏ vật đang kéo. Có nút tạm dừng, Esc/P và tự dừng khi chuyển tab. Màn hình nhỏ dùng HUD và nút HTML; canvas chỉ vẽ sa bàn.
+- Kỷ lục bản mới lưu bằng khóa riêng. Kỷ lục classic cũ vẫn còn và được hiện riêng trên trang nếu có. Giữ tùy chọn âm thanh cũ; không lưu ván đang chơi.
 
-1. Móc đung đưa. Chạm sân, nút **Thả móc**, hoặc nhấn ↓/Space để kéo theo hướng hiện tại. Đường móc bị chặn bởi vật chạm trước, kể cả đá. Vàng nặng bán được nhiều nhưng kéo chậm; kim cương nhẹ và giá trị cao.
-2. Kiếm đủ chỉ tiêu trong 60 giây. Tiền cộng dồn qua các ải, trừ khoản tự chọn mua tại cửa hàng. Hết giờ chưa đạt thì chơi lại; qua ải được vào cửa hàng hoặc đi thẳng xuống mỏ tiếp theo.
-3. Năm món: thuốc nổ bỏ vật đang kéo; nước tăng lực tăng tốc kéo; cỏ bốn lá giúp mở túi bí ẩn; sách sưu tầm đá tăng giá đá; nước đánh bóng tăng giá kim cương. Thuốc nổ chưa dùng mang qua ải; các hỗ trợ còn lại áp dụng một ải. Cửa hàng không cho tiêu tới mức tổng giá trị mỏ kế tiếp chắc chắn không đủ chỉ tiêu.
-4. Mỗi lần chơi sinh vị trí mới, đổi hướng hoặc phối hợp vật theo nhóm mỏ; các ải sau tiếp tục sinh và tăng chỉ tiêu. Từ ải 3 có chuột chũi mang ngọc di chuyển trong một làn trống. Túi bí ẩn thay đổi phần thưởng. Những lựa chọn này tạo lý do ưu tiên vật khác nhau thay vì chỉ học thuộc tọa độ.
-5. Sân nằm giữa desktop, các chỉ số trên hai cột bên. Điện thoại thấy sân và ba nút ngang bằng; có tạm dừng, tự dừng khi đổi tab và công tắc tiếng. Kỷ lục tiền/ải lưu trên trình duyệt.
+## Kiểm tra
 
-Kiểm thử cả engine và thao tác thật: vật gần chặn vật xa, kéo nặng, dùng thuốc nổ, tiền/hiệu lực cửa hàng, mỏ sinh có khoảng cách và đủ giá trị, cùng pha cửa hàng sau khi chơi qua đồng hồ 60 giây.
+`npm run check:gold-miner` chạy kiểm thử Node: 30 bố cục, các mốc chỉ tiêu, chuyển nhóm, ưu tiên va chạm, nổ và hủy điểm, rút túi, tồn kho/giá cửa hàng, tạm dừng, replay ở 30/60/120 FPS và lượt mô phỏng hợp lệ qua màn 11. Mô phỏng có seed là kiểm engine, không thay cho người chơi thật trên trình duyệt.
+
+Chạy `npm ci && npm test` cho toàn bộ kiểm tra Tobirift. Sau đó mở đúng route bằng `npm run preview`: thử Bắt đầu → Xuống mỏ → kéo/ghi tiền → Tạm dừng/Tiếp tục → Chốt màn → chơi lại hoặc mua đồ/sang màn. Kiểm theme, bàn phím, hiển thị điện thoại và đường dẫn chuyển hướng. Không thêm Playwright.

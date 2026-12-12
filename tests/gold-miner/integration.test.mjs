@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { GAMES } from '../../data/games.js';
+import { BEST_CASH_KEY, BEST_LEVEL_KEY, LEGACY_CASH_KEY, SOUND_KEY, readScore, storeScore } from '../../src/features/gold-miner/records.js';
+
+const file = path => readFileSync(new URL('../../' + path, import.meta.url), 'utf8');
+
+test('the game stays at its listed canonical route and legacy alias', () => {
+  const item = GAMES.find(game => game.id === 'dao-vang');
+  assert.equal(item?.href, '/games/dao-vang.html');
+  assert.match(file('dao-vang.html'), /url=\/games\/dao-vang\.html/);
+  const page = file('games/dao-vang.html');
+  assert.match(page, /data-game-id="dao-vang"/);
+  assert.match(page, /\/src\/pages\/dao-vang\.js\?v=mine2/);
+  assert.match(page, /\/assets\/styles\/dao-vang\.css\?v=mine2/);
+  assert.match(page, /<canvas [^>]* width="640" height="480"/);
+  assert.match(file('src/pages/dao-vang.js'), /gold-miner\/records\.js\?v=mine2/);
+});
+
+test('new records remain monotonic and separate from prior classic and dial, including restricted storage', () => {
+  const records = new Map([[LEGACY_CASH_KEY, '5000'], ['tobirift:dao-vang:best', '100'], [SOUND_KEY, 'off']]);
+  const storage = { getItem: key => records.get(key), setItem: (key, value) => records.set(key, value) };
+  assert.equal(readScore(storage, BEST_CASH_KEY), 0);
+  assert.equal(storeScore(storage, BEST_CASH_KEY, 800), 800);
+  assert.equal(storeScore(storage, BEST_CASH_KEY, 750), 800);
+  assert.equal(storeScore(storage, BEST_LEVEL_KEY, 1), 1);
+  assert.equal(records.get(LEGACY_CASH_KEY), '5000');
+  assert.equal(records.get(SOUND_KEY), 'off');
+  assert.equal(readScore(null, BEST_CASH_KEY), 0);
+  assert.equal(storeScore(null, BEST_CASH_KEY, 700), 700);
+});
