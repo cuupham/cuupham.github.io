@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bến gạt chút gạo vương về rá, không nhận lời như một câu xin xét lại chuyện cũ của bà. Cô lấy nồi, đứng vào bếp. Hai mặt giấy đã được trả công, chỗ ăn nằm tới sáng hai mươi sáu đã được góp; phần trắng ở cuối bản chi vẫn do Sản chịu trách nhiệm, không phải khoản cô phải mang về lấp cho yên lòng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản mở nếp gấp trên bàn khô để Thêu xem cả phần phải chép ở mặt sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

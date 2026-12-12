@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tiếng dao lại gõ. Cậu ép hai rổ lồng vừa khít, để mẩu chèn khỏi tụt, rồi nhấc lên. Cậu đã có hàng ở bờ dưới. Trên phiến đá sau lưng, một góc túi từng vuông đang lép dần dưới vòng dây mới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê quấn lại dây quanh góc túi rách trên phiến đá ven bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

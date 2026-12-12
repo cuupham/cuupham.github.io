@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư gật đầu, đi lấy cơm. Điện thoại nằm im trên kệ ngoài bàn; lần này im không phải dấu một người đang trì hoãn trả lời. Việc rút lô đã có phần thực hiện được báo đúng nguồn. Anh có thể để nó ở đó, đủ yên để làm xong một việc nhỏ không mang tên bộ gốm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lau tay rồi đọc tin nhắn cạnh bàn dụng cụ trong xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

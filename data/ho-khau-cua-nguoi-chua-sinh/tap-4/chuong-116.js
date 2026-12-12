@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ uống cạnh cửa mở. Trong ngăn riêng, câu sai vẫn còn nguyên; trên kệ của Túc, đường hỏi riêng đã có chỗ. Miên không kéo hai thứ vào cùng một bì, và tối ấy cậu được đi ngủ mà chưa phải quyết định sẽ trả lại cho chị một lời gọi gia đình nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dừng tay trên mép bì thư khi Túc hỏi từ bên kia bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Mốc dừng không làm tờ giấy xong sớm hơn. Nó chỉ buộc người đang giữ nó phải trao lại đúng tay, trước khi cánh cửa mất người đứng cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu đặt hẳn tập giấy xuống bàn bác sĩ khi chuông bàn ngoài reo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

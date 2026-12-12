@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh còn muốn đứng ngay bàn cho người ta nhớ đoàn đang chờ. Nhưng giờ cập nhật đã có người nhận, bát đã ăn, việc bảo dưỡng thường lệ vẫn tới lượt. Kha đi kiểm phần được giao, để sự chờ đợi có một nơi ghi, một người báo và một bữa sáng trọn, thay vì trải nó lên mọi chiếc ghế trong toa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa bẻ bánh bên bàn ăn trong toa khi Kha đến sớm chờ tin về tuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

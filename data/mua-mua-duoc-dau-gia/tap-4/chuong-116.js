@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước lúc ăn, ông ngồi thử ở mặt bàn vừa dọn. Ghế đối diện trống, ngoài sân vẫn có đồ chưa gọn. Hà Lâm đặt một bát cho hôm nay, ăn ở chính chỗ ấy, thấy bữa mời chưa thành đã khiến mình bớt đứng ăn vội bên phần quả còn chờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm kéo ghế bên chiếc bàn vừa lau, chừa lối vào nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

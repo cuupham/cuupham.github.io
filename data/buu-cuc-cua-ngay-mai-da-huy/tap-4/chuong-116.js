@@ -27,3 +27,18 @@ export const CHUONG = {
     "Điều đã cứu được ở trang này là một động tác chưa xảy ra. Ngoài mái vẫn rơi từng giọt, còn người chồng đã thôi coi vệt mực như một lời chỉ. Cô nhìn khoảng gạch bỏ, lần đầu thấy nó dễ đọc hơn khi không cố chép lại mọi thứ đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch116.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân khoanh dòng mực bị loang rồi ghi lại phần cần canh ở chỗ giấy khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch116-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
