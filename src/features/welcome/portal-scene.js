@@ -1,4 +1,4 @@
-import {paintPivotPose, pivotRegistration} from './portal-pivot.js?v=0bb679793472';
+import {paintPivotPose, pivotRegistration} from './portal-pivot.js?v=af6950ffbd8c';
 import {createLeadRig, leadPose, leadProgress, leadEnd, leadSteps} from './portal-lead.js?v=8387e32e4440';
 
 export function createPortalScene(welcome) {
@@ -27,6 +27,7 @@ export function createPortalScene(welcome) {
     idleRightShoe: [546, 1332],
     inviteSmile: [420, 124],
     leadLisa: [0, 0],
+    leadPivot: [0, 0],
     leadSmile: [486, 112],
   };
   const art = {};
@@ -341,10 +342,11 @@ export function createPortalScene(welcome) {
     const height = 590;
     const left = origin[0]-176;
     const top = origin[1]-553;
+    const density = layout.dpr*layout.scale > 1.2 ? 1.5 : 1;
     const makeLayer = () => {
       const image = document.createElement('canvas');
-      image.width = width;
-      image.height = height;
+      image.width = width*density;
+      image.height = height*density;
       return image.getContext('2d');
     };
     const view = ctx;
@@ -352,7 +354,8 @@ export function createPortalScene(welcome) {
       const layer = makeLayer();
       ctx = layer;
       try {
-        layer.translate(-left,-top);
+        layer.setTransform(density,0,0,density,-left*density,-top*density);
+        layer.imageSmoothingQuality = 'high';
         const palm = draw();
         return {image:layer.canvas,palm};
       } finally {
@@ -360,36 +363,62 @@ export function createPortalScene(welcome) {
       }
     };
     const first = capture(()=>lisa(turnFrom,idle+turnFrom,invitationPose(turnFrom,idle+turnFrom)));
+    const middle = capture(()=>{
+      const scale = layout.figureScale;
+      shadow(origin[0]-15,origin[1]+14,91,19,.43,-.19);
+      shoeContact(origin[0]+(446-505)*scale,origin[1],scale,0,true);
+      shoeContact(origin[0]+(656-505)*scale,origin[1]-8*scale,scale,0,true);
+      ctx.drawImage(art.leadPivot,origin[0]-505*scale,origin[1]-1504*scale,1024*scale,1536*scale);
+    });
     const last = capture(()=>createLeadRig(ctx,art,shoeContact,shadow)
       .draw(leadPose(turnTo,layout.figureScale,idle+turnTo),turnTo));
-    return {width,height,left,top,first,last,marks:pivotRegistration(layout.figureScale),
+    const marks = pivotRegistration(layout.figureScale).map(pair=>pair.map(([x,y])=>[x*density,y*density]));
+    return {width,height,left,top,density,first,middle,last,marks,
       layer:makeLayer(),composite:makeLayer()};
   }
 
   function drawTurn(elapsed, idle) {
     turn ??= captureTurn(idle);
-    const {width,height,left,top,first,last,marks,layer,composite} = turn;
+    const {width,height,left,top,density,first,middle,last,marks,layer,composite} = turn;
+    const rasterWidth = width*density;
+    const rasterHeight = height*density;
     const progress = clamp((elapsed-turnFrom)/(turnTo-turnFrom));
-    const amountAt = y => ease((progress-.50*ease((y-105)/430))/.49);
-    const target = marks.map(([a,b])=>point(a,b,amountAt((a[1]+b[1])/2)));
-    composite.clearRect(0,0,width,height);
+    const amountAt = y => {
+      // The eyes, nose and mouth share a single turn phase. The waist and
+      // feet follow later, so a moving seam never runs across the face.
+      const delay = .28*clamp((y/density-142)/395);
+      return 2*ease((progress-delay)/(1-delay));
+    };
+    const target = marks.map(([a,b,c])=>{
+      const amount=amountAt(b[1]);
+      return amount<1 ? point(a,b,amount) : point(b,c,amount-1);
+    });
+    const headAngle = amountAt(0);
+    const stops = Array.from({length:81},(_,i)=>{
+      const row=i/80;
+      const amount=amountAt(row*rasterHeight);
+      const body=ease((row*height-135)/23);
+      // Keep one fully opaque set of facial features. The underlying eye
+      // and mouth landmarks already move together through the change.
+      const middleWeight=lerp(Number(headAngle>=.5),ease((amount-.473)/.054),body);
+      const lastWeight=lerp(Number(headAngle>=1.5),ease((amount-1.473)/.054),body);
+      return {row,weights:[1-middleWeight,middleWeight-lastWeight,lastWeight]};
+    });
+    composite.clearRect(0,0,rasterWidth,rasterHeight);
     composite.globalCompositeOperation = 'lighter';
-    for (const [index,{image}] of [first,last].entries()) {
-      layer.clearRect(0,0,width,height);
+    for (const [index,{image}] of [first,middle,last].entries()) {
+      if (stops.every(({weights})=>weights[index]===0)) continue;
+      layer.clearRect(0,0,rasterWidth,rasterHeight);
       paintPivotPose(layer,image,marks,target,index);
-      const mask=layer.createLinearGradient(0,0,0,height);
-      for (let i=0;i<=18;i++) {
-        const row=i/18;
-        const weight=ease((amountAt(row*height)-.24)/.52);
-        mask.addColorStop(row,`rgba(0,0,0,${index ? weight : 1-weight})`);
-      }
+      const mask=layer.createLinearGradient(0,0,0,rasterHeight);
+      for (const {row,weights} of stops) mask.addColorStop(row,`rgba(0,0,0,${weights[index]})`);
       layer.globalCompositeOperation = 'destination-in';
       layer.fillStyle = mask;
-      layer.fillRect(0,0,width,height);
+      layer.fillRect(0,0,rasterWidth,rasterHeight);
       layer.globalCompositeOperation = 'source-over';
       composite.drawImage(layer.canvas,0,0);
     }
-    ctx.drawImage(composite.canvas,left,top);
+    ctx.drawImage(composite.canvas,left,top,width,height);
     return point(first.palm,last.palm,ease(progress));
   }
 
