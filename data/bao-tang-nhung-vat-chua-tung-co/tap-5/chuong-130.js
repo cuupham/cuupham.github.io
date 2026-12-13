@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cửa kho khép sau phần chủ nhận lại. Bên trong có một góc được để nhìn, không có món gốm nào được hứa sẽ lành như chưa từng đi qua những bàn tay. Dư theo thầy ra ngoài, mang bản ghi của buổi đã khép và một việc kế tiếp có thể gọi đúng tên: xem tiếp trong điều kiện đã giữ được, trước khi quyết định có thể sửa gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ánh sáng xiên làm lộ thêm một đoạn chân hũ khi hũ nằm yên trên tựa mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

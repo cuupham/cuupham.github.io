@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà bảo đọc chậm chỗ ai giữ bản son. Vân đọc lại tới chữ u. Bà lấy hai tay nhấc chồng chén, chừa chỗ khô trên bậu cho anh đặt bản đã chép về. Lần này anh có một chỗ ở bàn thu để người khác tra câu anh vừa đọc, và bà vẫn tự giữ tờ đã đưa tên cha anh đến câu ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân lật từng mép giấy nhô khỏi tờ kê cho người coi thu xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

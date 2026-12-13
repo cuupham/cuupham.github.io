@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tâm đưa bản sao cuối tới chỗ Hảo. Anh để cạnh tờ có hai dòng ý kiến, rồi rút bàn tay ra cho bà xem cả mặt. Không dòng nào phải đứng một mình để mang toàn bộ câu chuyện; người đọc có thể đi từ mốc, qua lời dè dặt, tới đúng đầu mối còn nhận câu hỏi. Lần sau, người mở bìa có thể tìm tới đúng chỗ chứng cứ dừng và còn một nơi để nộp phần mình tìm được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm đặt bản sao cạnh tờ có hai ý kiến rồi rút tay để Hảo xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

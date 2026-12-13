@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu khép cửa, trở ra đặt bát cho hai người. Bọc giấy đã có chỗ cất vừa đủ, cái áo đã dùng được, câu hỏi về mẹ vẫn còn. Dì tự kéo ghế gần bàn; cô ngồi đối diện, nghe bà nói canh còn nóng rồi đưa tay nhận, không cần lấy một giọng đã mất để nghe trọn bữa này."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa Bến xem phần lót thử trong bọc giấy và hỏi muốn mở từ phía nào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
