@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối ngày, cô viết phần bàn giao bằng một câu ngắn: tin lối chỉ phục vụ chuyến người mang đang xét. Ở đầu bếp, bữa sớm đã có món khác; ở kho, bao lớn còn nguyên. Họ đã bỏ được một chuyến không vừa trước khi có ai phải ôm nó trên dốc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xem lối trở về kho tay không và báo Tuân rằng phải đổi kiểu tải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

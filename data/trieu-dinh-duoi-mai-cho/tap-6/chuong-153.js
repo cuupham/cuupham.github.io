@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bán xong, bà tự lấy lại túi tiền xe ở ngăn vẫn cất và dịch nó khỏi vách tạt. Nhạn nghe tiếng hũ đậy, thôi hỏi chuyện đem mắm lên chợ. Hạnh kéo gối ra, đặt tay lên chỗ phản khô trước khi nằm. Khuê ở đầu kia lật giấy thật nhẹ, còn chiếc đôn bên cửa hứng đúng một giọt từ mép áo người đi ngang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh kê muôi ngang miệng hũ khi người khách đặt thêm hai chiếc chén xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
