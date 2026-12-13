@@ -22,3 +22,18 @@ export const CHUONG = {
     "Hạnh bước ra, kéo ghế sát chân vách cho Nhạn đi qua cùng tờ giấy dài. Nhạn nhìn cái ghế đã dời, ghi bên cạnh khoản công kéo rằng phải giữ đủ quãng cho người có gánh. Cây còn ở chỗ cũ, với mặt vừa lật kê lên cho ráo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh kéo ghế sát vách để Nhạn đi qua cùng tờ giấy dài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

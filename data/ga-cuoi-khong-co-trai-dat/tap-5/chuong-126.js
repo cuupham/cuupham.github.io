@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh chỉ bát rỗng. Cô kể buổi mai muốn ngồi thêm ở góc cửa sổ để xem người ga đổi ca, sau khi được người hướng dẫn cho phép quan sát. Anh hỏi giờ cô về ăn, ghi nhớ lời đáp mà không so với giờ nhận tin biển. Đêm nay hai bữa tiếp theo đã được trả, và mỗi người được giữ một buổi sáng không chỉ dùng để chờ sơ đồ của anh sáng lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đẩy ảnh sang chỗ khô cạnh nồi canh khi người giữ quỹ tới bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

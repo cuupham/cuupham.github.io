@@ -28,3 +28,18 @@ export const CHUONG = {
     "Túc lấy cơm ra hộp cho ngày mai, chia phần trứng còn lại làm hai. Cậu để nguyên khoảng trống trên lịch, không lấp bằng một buổi Thoa chưa xin. Trong túi áo chị, đường rút được viết cạnh đường nộp; cả hai cùng có mặt trước khi có ai biết mình sẽ phải dùng tới cái nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thoa tháo găng ở bậc thềm, mang theo bản nháp của riêng mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

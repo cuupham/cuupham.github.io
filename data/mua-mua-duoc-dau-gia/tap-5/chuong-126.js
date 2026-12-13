@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc quay lại cất bút, Tuân nhìn thấy trên bàn hai đoạn dây vừa cắt nằm sát nhau. Lần này không có khuỷu tay đè lên giấy. Kho vẫn chỉ có từng ấy chỗ, nhưng người làm đã lấy lại được đôi tay của mình trong phần việc họ thật sự nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người làm buông cả hai tay, thấy mép giấy nằm yên trên bàn đã chuyển vào kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
