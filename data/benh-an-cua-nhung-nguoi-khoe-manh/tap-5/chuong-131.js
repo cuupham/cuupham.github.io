@@ -26,3 +26,18 @@ export const CHUONG = {
     "Hảo lấy một mảnh giấy, viết câu có thể đọc qua điện thoại trước khi người hỏi bỏ công tới. Bà đẩy sang để Tâm đọc thử. Anh đọc hết trong một hơi, rồi đặt mảnh ấy vào chỗ người trực có thể thấy trước khi lấy dấu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo đẩy mảnh giấy sang để Tâm đọc thử câu sẽ nói qua điện thoại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
