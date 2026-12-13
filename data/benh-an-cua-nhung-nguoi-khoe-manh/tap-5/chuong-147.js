@@ -24,3 +24,18 @@ export const CHUONG = {
         "Tới lúc khép cửa trong, Thu trở lại bàn ngày. Người trực đã đưa xong hai tờ về ngăn và còn một tờ phải chờ bác sĩ. Chị giữ khay trong khi họ kéo ngăn ra. Ngoài sân, chỗ chiếc xe đạp vừa đứng đã có người khác dựng xe, chừa đúng khoảng cửa cần mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhà giữ cửa hàng đang mở nửa chừng để người đi khám bước ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

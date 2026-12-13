@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tuân kết cuộc gọi để trở lại phần tuyến của mình. Tại kho, người mua đã đứng cạnh phần mình vừa nhận; người bán mang cuộn giấy đi khỏi bàn. Một lô không còn chờ người làm chịu thêm giờ, và cái giá của cách kết thúc ấy nằm trong số tiền thật người bán đã cầm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai bên cùng xem phần hàng còn nguyên trong kho; Tuân chỉ ranh giới với phần đã đóng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

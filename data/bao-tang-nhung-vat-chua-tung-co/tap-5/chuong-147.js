@@ -25,3 +25,18 @@ export const CHUONG = {
     "Điện thoại im sau đó. Dư từng thấy im lặng có nghĩa người khác vẫn đang sẵn sàng nếu anh cần; hôm nay anh biết một cuộc gọi khép có thể trả người ta về việc riêng. Ba món gốm vẫn ở kho chủ, và con đường chưa có xe không còn được vẽ trên giấy như một nơi đã đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nghe điện thoại của Hạnh khi bữa sáng còn dang dở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

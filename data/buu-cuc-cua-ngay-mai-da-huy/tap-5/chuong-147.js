@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân tựa lưng, bàn chân đặt yên. Có những thứ cần một câu mới để khỏi làm sai nữa, có những thứ chỉ cần nới chỗ cọ rồi chịu cho nó còn đau. Cô ngồi cạnh cha, không biến phút được chăm thành lời hứa cả hai sẽ lành lại vào một buổi sáng chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi nới giày để nhìn gót chân; túi thư vẫn sát bên ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
