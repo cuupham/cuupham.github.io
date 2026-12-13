@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha nghe từ cửa, không bước vào nhận phần giải thích. Lần đầu bản đồ có một hướng vành đai mà không cần mượn giọng Uyên, và cũng chưa ai dùng hướng ấy để hứa có một căn nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đặt phiếu lĩnh công cạnh tờ giá sao hồ sơ tuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

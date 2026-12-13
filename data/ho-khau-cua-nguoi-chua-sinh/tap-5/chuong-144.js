@@ -31,3 +31,18 @@ export const CHUONG = {
     "Đêm, cậu còn đọc được mấy trang. Chuyện của Duyên không nằm trên tờ giấy mới; khoảng trống ấy làm cậu khó chịu, nhưng lần đầu cậu để nó trống mà không tìm một gia đình khác lấp vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc đặt cuốn sách xuống cạnh hộp cơm vừa rửa trên bàn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
