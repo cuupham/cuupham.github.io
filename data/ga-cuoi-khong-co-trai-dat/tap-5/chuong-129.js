@@ -27,7 +27,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Hai đầu thước lần lượt chạm điểm khuyết trên nền và chân trụ cố định.",
   "variants": [

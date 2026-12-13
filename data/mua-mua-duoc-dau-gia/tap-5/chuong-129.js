@@ -29,7 +29,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Hà Nghi gập trang xuống sau dòng kết ngắn, giữ câu về mùa gió ở phần cần xét.",
   "variants": [

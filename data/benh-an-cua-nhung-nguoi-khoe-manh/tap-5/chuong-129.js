@@ -32,7 +32,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Người trực đặt bút xuống để nghe người đến hỏi về tờ theo dõi.",
   "variants": [

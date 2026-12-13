@@ -30,7 +30,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Thêu dịch ghế một chút rồi đứng đợi Bến thử lại chỗ ngồi.",
   "variants": [
