@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trên lối ra, Tâm mở tờ gập mà người tiếp cho mang về. Hai số nằm trên hai nửa, giữa là nếp gấp. Anh ghi thêm tên bàn vào mỗi nửa để lúc nhìn lại không tưởng chỉ cần đọc một nửa là đã đến được nơi bên kia. Nếp gấp vẫn ở đó, mỏng đến mức chỉ cần gấp lại là hai số chạm nhau; ngoài tờ giấy, quãng chờ giữa chúng vẫn phải có người giữ và một số đầu để lần tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm mở tờ gập, ghi tên từng bàn lên hai nửa giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

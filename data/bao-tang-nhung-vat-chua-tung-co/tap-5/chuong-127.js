@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư cất ảnh có chú thích buổi mới, tách khỏi ảnh hũ. Không có thủ phạm được chỉ tên, không có vệt được đổi thành vô hại. Sau lưng họ, kê cũ ở lại với người nhận giữ; phía trước, phương án giữ hũ đã mất một lối tắt nguy hiểm và có thêm một giới hạn rõ để bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt vật đối kích thước cạnh miếng kê cũ mà không ép lên bề mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

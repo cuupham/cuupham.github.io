@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi Bến đưa rá rau sang, Thêu tự nhận lấy. Bà nói tên cô trong câu nhờ rửa, lần này cô nghe đủ. Cô đi tới chậu, biết mình có thể hỏi lại nếu cần; lối giữa bàn và bếp vẫn dành cho người đang sống qua lại, không thành chỗ dựng một lần gọi cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nhận rá rau từ Bến và mang về phía chậu để rửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

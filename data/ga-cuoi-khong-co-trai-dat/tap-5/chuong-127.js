@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tín cười rất nhẹ, rồi nhắc họ vẫn cần bản có hai điểm cố định, không chỉ một mã giá. Kha chép yêu cầu ấy vào phiếu tiếp, giữ giới hạn ban đầu khỏi co lại thành điều vừa tìm được. Trên toa, anh đặt ảnh mới cạnh ảnh bị che; dấu bụi không còn là lời giải anh muốn đem về, mà thành một câu hỏi có vật thật để người khác kiểm cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt ảnh mới cạnh ảnh bị che để đối chiếu dấu ở chân giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

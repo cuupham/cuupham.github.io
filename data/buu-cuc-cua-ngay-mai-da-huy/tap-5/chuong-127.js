@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân khép trang suy nghĩ, đặt sổ xa ngăn thư. Cô chưa cứu được câu thứ tư bằng một cách viết khéo. Đổi lại, cô đã nhìn thấy cái giá trước khi chọn, và vẫn còn buổi chiều này để hỏi những người mà một dòng ghi không thể mang đi hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt bút xuống sau khi viết vài chữ đầu trên trang khô còn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
