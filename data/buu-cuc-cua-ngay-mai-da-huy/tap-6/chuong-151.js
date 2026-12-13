@@ -29,3 +29,18 @@ export const CHUONG = {
     "Vân ngồi cạnh cha, thấy cái đứng dậy đã làm được một việc khác với điều nó định làm. Chưa ai ra khỏi gian; một chỗ ngồi bắt đầu có thể đổi chủ, và người muốn đi vẫn còn nguyên điều muốn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách để sơ đồ trên bàn, chỉ lối trong gian tới cửa cho người muốn nhìn ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

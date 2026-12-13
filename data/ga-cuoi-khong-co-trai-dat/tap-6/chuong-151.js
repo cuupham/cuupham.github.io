@@ -30,3 +30,18 @@ export const CHUONG = {
     "“Mai con ngồi ghế người học,” cô nói. “Ba đừng đứng sau lưng nhé.” Kha đáp được. Lần đầu việc con đi tới một bàn khác có một yêu cầu dành cho anh rõ như vạch dừng; anh cất phần xác nhận của mình, để chiếc ghế ấy trống cho đúng người sẽ ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An lấy bát rỗng chặn mép bản lược rồi chỉ dòng hai đầu bàn giao cho Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
