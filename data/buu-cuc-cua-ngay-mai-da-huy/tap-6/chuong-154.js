@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ở bên kia, chị vợ còn bàn tay trên nan, nhưng lưng đã tựa được. Chị ngẩng lên nhìn chồng thay vì nhìn quanh tìm người kế. Người đàn ông ngồi lại ghế mình, mang theo dấu cấn sẽ còn phải tự chịu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ hộ đổi cách tì tay lên nan, người vợ nới từng ngón để thử cửa lồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

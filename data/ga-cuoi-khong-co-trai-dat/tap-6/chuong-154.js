@@ -27,3 +27,18 @@ export const CHUONG = {
     "“Con nghĩ mẫu trống còn dễ hỏi hơn,” cô nói. Kha ngồi xem khi được mời, không kể thêm để chứng minh nó từng có người thật. Ở toa bên, Lụa cất phiếu cũ bằng tay thuận; tờ sửa vẫn giữ đủ người chịu trách nhiệm và cả quyền không trở thành bài học cho người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa giữ góc phiếu ngay trên sổ khi Kha hỏi mượn cho bài sửa của An.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

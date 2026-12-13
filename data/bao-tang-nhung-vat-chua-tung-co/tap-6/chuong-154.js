@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài ngõ, ông đứng nghỉ dưới bóng tường, không phải vì mắt mờ hay tay yếu. Buổi chiều đã làm ông phải tự nghe mình nói một điều xấu trước người khác. Dư đứng cùng, không bảo thầy đã nói thế là đủ tốt. Khi ông hỏi còn kịp về làm nốt hũ không, anh nhận xách túi giấy, để thầy tự mang bìa của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn tự đọc lời mình viết, đối diện Kính tại bàn; Dư không đọc thay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

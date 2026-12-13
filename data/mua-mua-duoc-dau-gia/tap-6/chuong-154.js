@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô rời bàn đúng giờ bàn giao. Trong trí cô, bàn cân không có một đôi tay thừa xuất hiện cuối buổi. Số túi ít hơn đã được gọi đúng số; người phải nấu bữa sau biết phần mình có thể chờ, còn những người làm hôm nay được kết thúc công việc ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miệng túi vừa gấp bung trên bàn cân; người giữ kho chuyển phần đậu vào khay riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
