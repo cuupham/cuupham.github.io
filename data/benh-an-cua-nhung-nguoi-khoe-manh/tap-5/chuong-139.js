@@ -22,3 +22,18 @@ export const CHUONG = {
     "Lúc thu bàn, Thu đưa tờ cho người trực đọc giờ có thể báo lại. Họ đọc đúng giờ ban ngày. Chị cất chìa vào chỗ cũ, kéo khay giấy xong ra để hai người cùng chia nốt. Họ phải dời việc xếp ngăn sang phần còn lại trước khi đóng cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu kéo ghế cho người đến quầy đặt chiếc túi hàng còn lép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

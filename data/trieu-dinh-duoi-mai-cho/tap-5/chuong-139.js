@@ -25,3 +25,18 @@ export const CHUONG = {
     "Sử chờ bàn thu thưa người mới đọc lại bản của mình. Vân nghe tới chỗ ghi giờ, nhớ tờ hẹn qua kho và đặt tay lên tay áo. Ở cửa, người vừa giữ lại đồng thứ hai mua một nhúm củ, tự đếm tiền trong lòng bàn tay trước khi đem ra trả người bán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đồng tiền rơi vào đĩa gỗ, người mang rổ củ kéo rổ sát chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

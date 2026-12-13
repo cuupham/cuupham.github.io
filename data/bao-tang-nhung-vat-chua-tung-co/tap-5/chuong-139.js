@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trước khi ra cửa, anh nhìn chỗ giấy vừa được cất. Không có một phát hiện lớn nằm dưới tập giấy, chỉ có một bề mặt mà họ cần để trống mỗi lần mở chắn. Bình không đẹp lên và mép không đều vẫn còn. Kho đã có thêm một đường mở không phải đi ngang qua miệng vật, với chỗ hạ xuống ở cuối đường ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ mặt chắn ở ngoài kho trong lúc Kính dọn tập giấy khỏi chỗ cất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

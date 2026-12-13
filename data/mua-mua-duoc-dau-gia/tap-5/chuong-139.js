@@ -24,3 +24,18 @@ export const CHUONG = {
     "Nghi gập bản lại. Khoảng trắng ở giữa hai trạm vẫn hiện trong lớp lưu, nhưng ngoài đời không có ai đang được thuê đứng đó. Cô biết chính xác phần việc hôm nay kết thúc ở đâu. Tối ấy cô rời bàn khi đến giờ. Phần đối đã khép nằm lại trong ngăn nguồn, không còn chờ một bàn tay trực đêm để làm cho nó có vẻ đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi xóa dòng đề nghị đối tiếp mỗi ngày trước khi gửi bản kết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

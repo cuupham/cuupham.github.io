@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa sổ, mưa ngừng mà mái hiên vẫn nhỏ nước. Cô đặt thẻ đường vào túi rồi về, để lượt trả sáng mai thuộc người trực đã được bàn giao. Duyên sẽ tự tới nhận; muốn biết bản sửa có đi đủ xa hay chưa, họ còn phải hỏi đúng nơi đang giữ bản cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt lại chiếc kẹp để hai tờ giao thực hiện và bản đối nằm thẳng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
