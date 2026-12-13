@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô thu bút, để lời đáp ngắn ấy ở nguyên. Một phần trách nhiệm đã tới tay người hiện giữ sách, chưa trả tiếng cho mẹ con Đào, chưa đưa người tiền nhiệm ra ánh sáng. Bến tự lấy bát uống nước; cuộc gặp kết thúc ở một việc đã giao, không kéo dài tới khi ai nói mình thanh thản."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến đưa bản chỉ chép lời mình; ông Sản ngồi đối diện, Thêu chờ dì nhờ đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

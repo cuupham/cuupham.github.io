@@ -28,3 +28,18 @@ export const CHUONG = {
     "Họ ăn trước khi tối hẳn. Sáng chủ nhật đã có việc Túc chọn, buổi sau của Định chưa ai tự điền. Miên rửa bát của mình khi tay đỡ trượt, để cậu kịp giờ đọc; căn bếp không cần một người cần cứu xuất hiện thì buổi tối ấy mới đáng giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc nhặt hạt đậu nổi khỏi chậu nước khi Miên vừa về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

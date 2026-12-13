@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh đi về sau khi người cuối hạ gánh xong. Hạnh đã để dành cho anh một bát cơm úp đĩa. Anh kể chuyện đồng ướt. Bà hỏi người ấy có giữ lại được không. Anh đặt hai tay rỗng cạnh bát, đáp người ta đã cất vào túi từ lúc còn ở trên ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gánh đặt đồng tiền ướt vào tay Vân ở chỗ ghế mới trên dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
