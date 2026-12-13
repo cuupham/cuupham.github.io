@@ -30,3 +30,18 @@ export const CHUONG = {
     "Khi đèn riêng tắt, giỏ nằm gọn dưới chân giường. Ở toa bên, Lụa có thể mở túi lấy phiếu không cần gọi. Đoàn chưa có địa chỉ mới, nhưng tối ấy Kha để những khoảng nhỏ quanh mình thuộc về người đang sống trong đó, không cố lấp chúng bằng việc của con đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa đặt chiếc túi mới lên bàn, giữ mép và tự mở nắp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

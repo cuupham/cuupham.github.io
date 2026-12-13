@@ -29,3 +29,18 @@ export const CHUONG = {
     "Thoa đặt báo thức muộn cho buổi nghỉ. Chị chưa biết vì sao lịch cũ mất, chưa có lượt đổi mới và chưa muốn trở lại giúp hồ sơ. Duyên tắt đèn bếp, để bạn giữ cả ba điều chưa xong ấy mà vẫn được ngủ trong một buổi không ai tới xin lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đẩy đĩa cá vào giữa, thay vì gắp thêm vào bát Thoa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

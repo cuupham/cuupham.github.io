@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu mang rá đi, tay còn mỏi vì giữ gói. Một phần ngày đã được đổi thành tiền, một phần khác khiến người ở nhà phải đợi. Cô ghi khoản thu sau bữa, không lấy công ấy xóa quãng dì đã chờ; sáng mồng sáu có thể tính tiếp bằng tiền thật, còn lời hẹn về phải nói cẩn thận hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ mép giấy gói hàng khô dưới mái chợ trong lúc người bán chuẩn bị buộc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

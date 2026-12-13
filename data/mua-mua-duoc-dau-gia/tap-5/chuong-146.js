@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra tới cửa, Nghi quay nhìn miếng vá trên khuỷu áo khi cha giơ tay. Nó khác màu thật, còn đường sợi mới nằm ngay chỗ ông chọn. Cô mang về hình ảnh ấy bằng trí nhớ, không chụp. Hôm nay cha đã làm xong một việc của cha, và cô có mặt mà không trở thành người quyết định việc ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm tiếp tục vá khuỷu áo trên đầu gối sau khi Nghi kéo ghế tránh luồng sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

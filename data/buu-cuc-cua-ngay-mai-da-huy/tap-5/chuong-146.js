@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cha hỏi cuộc nói đã xong chưa. Cô đáp xong phần của con, rồi ngồi yên cạnh ông. Bên kia, giọng bà An hạ thấp; Vân không cố nghe để có thêm thứ đáng mang, lần này tên đúng đã dẫn cô tới một người có quyền giữ phần còn lại cho riêng mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ đọc câu đầu trong sổ; bà An nghe, tay đặt trên góc chăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
