@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra ngoài, Dư nghe Tấn hỏi anh đã ăn sáng chưa. Câu hỏi kéo anh khỏi khung ảnh còn đường mảnh. Buổi xem không sinh một cuộc cứu gấp hay một lời hết lo; nó đã cho họ đủ căn cứ để giữ việc chưa can thiệp bằng một lựa chọn có nguồn, trong khi người xem vẫn có thể dừng và đi ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn đường mảnh gần chân hũ trong vùng chiếu đã đối; Kính chờ ngoài luồng sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

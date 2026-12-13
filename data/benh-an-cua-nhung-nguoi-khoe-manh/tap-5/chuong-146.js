@@ -25,3 +25,18 @@ export const CHUONG = {
         "Lát sau anh qua quầy lấy khay. Trên mặt bàn là bản dành cho người đến đọc, không có thêm bản chép tờ ở nhà. Người trực gõ vào dòng ghi giờ nghe máy, nhắc anh rằng sáng mai đến lượt người thay nhận bàn. Anh kéo bản lại đủ gần mép để người thay vừa tới đã đọc được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực đặt tờ ghi giờ hẹn cạnh điện thoại, Tâm nhìn chỗ còn trống trên tờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
