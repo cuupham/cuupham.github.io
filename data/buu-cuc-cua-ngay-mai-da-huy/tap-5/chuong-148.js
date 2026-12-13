@@ -26,3 +26,18 @@ export const CHUONG = {
     "Mẹ em bé cúi nhìn con, người đàn ông mở mắt nhìn bàn. Giữa hai chỗ ngồi, lối chân vẫn trống. Đó là phần họ giữ được lúc này, đủ cho một người đi rửa tay, chưa đủ để lời muốn của bất kỳ ai biến thành đường cho tất cả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông chỉ chỗ cao trên sơ đồ; người phụ trách giữ mép tờ giấy khỏi cuộn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

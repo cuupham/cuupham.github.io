@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở kho, chỗ có thể tưởng thành bàn thứ hai đã trở lại việc riêng của kho. Tuân tiếp tục phần tuyến còn lại trong ngày. Anh không cần chiếm khoảng nền ấy để chứng minh mấy ngày qua đã tiến lên; thứ anh vừa giữ được là quyền của người khác đối với một chỗ thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân dừng người giữ kho bên khoảng vừa trống để khỏi ghi nhầm thành bàn đóng thứ hai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
