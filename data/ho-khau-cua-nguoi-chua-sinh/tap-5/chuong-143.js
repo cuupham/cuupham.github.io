@@ -28,3 +28,18 @@ export const CHUONG = {
     "Về bếp, Duyên đã hâm cháo thành cơm canh giản dị. Thoa tự cất phong bì trên kệ khô rồi nhận bát, nói hôm nay chị muốn ăn trước khi kể. Bạn kéo ghế, để hai chiếc biên nhận được yên trong phong bì; chúng đã đến nơi nhận, còn buổi nghỉ chưa trở lại thì vẫn là một buổi nghỉ chị mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đặt khăn khô cạnh bàn, không kéo tờ giấy của Thoa sang đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
