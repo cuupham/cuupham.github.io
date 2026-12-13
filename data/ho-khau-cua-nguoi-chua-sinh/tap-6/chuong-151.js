@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi rời bàn nhận hướng dẫn, Định xin được ngồi đọc rồi quay lại hỏi trong buổi nếu còn giờ. Ông không tìm ngay một người nhận thay cuộc đời mình. Lần này câu hỏi đã nhỏ đến mức ông có thể tự cầm, dù đường về vẫn cần hẹn một người đi cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định dừng ở hai miệng ngõ, cầm thẻ đường khi tiệm kính đã bị bạt xanh che kín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

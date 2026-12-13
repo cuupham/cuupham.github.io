@@ -24,3 +24,18 @@ export const CHUONG = {
     "Họ đọc chữ ấy hai lần. Nó đủ để ngày mai họ có thể nói mình đã đứng ở đâu, nhưng tiền chuyến sáng nay sẽ không có. Họ gấp mẩu vừa nhận cùng mảnh ghi giờ tập trung, cất vào ngăn ngoài để khỏi lẫn với tờ ở đáy túi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ cổng kê bảng lên gối để viết, người vừa tới lấy mảnh ghi giờ tập trung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Hòm vẫn ở chỗ cũ, lối chân trái của dì còn rộng. Thêu cất bản riêng rồi ngồi ăn phần mình vừa mua. Cô đã về trong đêm góp trước; sáng mồng tám vẫn phải tính tiếp. Chuyến huyện khép bằng bữa ăn có phần rõ, không bằng lời hứa rằng từ mai mọi việc sẽ dễ hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu né người khiêng tấm ván vào cửa hàng rồi hỏi việc chép ban ngày.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
