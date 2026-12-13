@@ -29,3 +29,18 @@ export const CHUONG = {
     "Túc mang nồi về quán, không kể hai người đã ngồi gần nhau thế nào. Dì Sương cần nồi để ngâm đậu, hỏi cậu rửa giúp được không; cậu nói rửa xong rồi phải về học. Ở bếp chung, chiếc túi chưa hoàn thành nằm trên ghế, cạnh điện thoại chưa có tin mới. Thoa lấy hộp ra ăn trước, để một điều đang chờ không chiếm cả buổi tối của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thoa đặt hộp cơm giữa miếng vải để Duyên xem phần mép còn thiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

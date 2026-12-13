@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đem ghế về bàn để dọn bữa chiều. Buồng bớt một chỗ mắc, đổi một chỗ để thúng; không có thêm lời về người viết giấy. Dì tự lấy được vải lần nữa trước khi khép cửa, còn Thêu nhìn cả động tác ấy, chịu để một góc mình muốn thuộc về việc dì cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến nhấc vải từ phản xuống lòng, Thêu giữ miệng thúng khỏi nghiêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
