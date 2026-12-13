@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tâm ra quầy sau khi người giữ sổ đi. Người trực đang ăn phần cơm đã nguội, tờ tập đọc nằm dưới cái chén úp. Anh đổi lấy bản đủ mặt. Lần này người trực đọc được giờ gọi mà vẫn ngồi nguyên trên ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm cầm tờ xén lỗi bằng hai góc, Hảo đã để riêng ba tờ trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

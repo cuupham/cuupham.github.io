@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư thu mép vật liệu rơi trước khi đóng túi. Khoảng bên cạnh đã có mục đích và phần chuẩn bị riêng, còn cái hộp của chủ đã được cất ở nơi ông chọn ngoài đường ra. Lần đầu anh thấy chi phí giữ một vật đứng yên nằm ngay trong những đồ khác buộc phải thôi chiếm chỗ của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đo khoảng trống quanh bình, giữ thước cách bề mặt men.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bà may tự vuốt nếp bọc, thôi ngó chiếc dép. Ngoài cửa chưa có người nhận áo. Trong chỗ ngồi, bà đã lấy lại một cách giữ nó ít chật vật hơn, và vẫn có quyền giữ phần việc dở của mình khỏi những bàn tay đang cần thứ khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may khép mép bọc lại rồi trao bọc áo cho Vân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

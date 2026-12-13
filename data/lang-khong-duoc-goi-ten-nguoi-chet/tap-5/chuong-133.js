@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bến đồng ý phần trống, dặn đừng che thúng bà còn lấy. Thêu dời tờ chi khỏi đó ngay khi ra ngoài. Căn buồng chưa thành chỗ làm nghề, nhưng cô đã tìm được một việc không bắt nó làm thay: cho mình ngồi với điều chưa rõ mà không bịa nốt người đang thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu quỳ bên mép phản để thử độ cao, trên mặt gỗ chỉ có tờ ghi việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

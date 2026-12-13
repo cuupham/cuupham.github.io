@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi người thu ra về, Duyên giữ cửa cho ông đi trước, không mời ông đổi lời. Bản trích đã vào hồ sơ bằng đường nhận riêng. Trên giấy của chị, chữ kho được khoanh lại để phản hồi, còn khoản điện vừa đối được để yên; lần đầu hai điều ấy không buộc phải thắng thua cùng nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đẩy giấy che tới để người thu tiền tự che phần sổ không liên quan.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
