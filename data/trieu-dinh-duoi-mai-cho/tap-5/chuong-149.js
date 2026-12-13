@@ -21,3 +21,18 @@ export const CHUONG = {
     "Vân chép giờ ghi trên mẩu kho sang một mảnh gọn để trong áo. Anh để đường kẻ đã thử bên tờ đối, luồn chỉ quanh sấp. Lúc đèn thấp, hai tờ có bề rộng gần bằng nhau. Anh rút tờ có đường kẻ ra, đặt úp bên chén của mình cho sáng mai còn thấy trước khi chạm tới cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh thử que tre vừa cạo nhẵn ở cửa; Vân trở về đúng lúc bà kéo thử cánh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

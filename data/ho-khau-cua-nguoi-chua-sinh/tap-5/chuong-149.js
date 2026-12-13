@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô cất phiếu vào ngăn công vụ, lấy thẻ đường của mình ra. Một người trực khác sẽ trả được bản mới; câu chuyện ở hiên không còn là chiếc chìa khóa buộc phải mang theo để mở hồ sơ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chờ bên bàn trong lúc người trực tra số hồ sơ thay vì tìm theo tên Duyên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

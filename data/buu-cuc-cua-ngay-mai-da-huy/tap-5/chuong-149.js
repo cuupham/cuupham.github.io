@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân nhìn chiếc túi của mình, không mở sổ bổ sung một giả thuyết. Bên kia, hai bà cháu đã ngồi yên hơn. Cô ở lại cạnh cha, với điều chưa được kể không biến thành lỗi phải sửa của bất kỳ ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân xoay về phía cha, cất sổ để bà An nói riêng với cháu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
