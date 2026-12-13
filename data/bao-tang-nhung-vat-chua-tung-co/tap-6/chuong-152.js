@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài sân có tiếng kéo ghế. Chủ nhìn ra rồi quay lại, đẩy chén nước xa hai bản hợp đồng. Tấn giữ trang cuối bằng mép bìa, mở lại dòng trả phí. Họ đã đi qua chữ ký mà chưa ai được giải thoát khỏi nó; bây giờ mới tới câu vì sao một người muốn được trả cho phần chưa hoàn tất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính và Tấn ngồi đối diện hai bìa hợp đồng, còn Dư mở bản chụp cũ ở phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

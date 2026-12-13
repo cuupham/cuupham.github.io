@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tuân gửi bản cuối, trên đó việc xem có người, tiền và điểm cuối. Chuyến đậu vẫn chưa được nhận. Nghi cất phần thuộc trạm, thấy một cái giá đã rõ không làm hàng đến gần hơn ngay, nhưng khiến ngày mai không phải bắt đầu bằng một món công không ai chịu nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở kho cao, người nhận việc chỉ dòng gộp công xem lối vào giá chuyến giao để Tuân sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

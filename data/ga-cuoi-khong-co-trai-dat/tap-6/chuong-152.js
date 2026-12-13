@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh hỏi cô có muốn kể ngay không. Cô lắc đầu, chỉ vào quai giỏ. Kha lấy kim lần nữa, ngồi giữ miếng vải theo hướng cô chọn. Hai người chưa biết bài mai sẽ ra sao, nhưng trước mắt cô muốn quai đủ chắc để tự mang vở; anh có thể giúp đúng việc ấy mà không biến buổi tối thành một lượt sát hạch nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đã có phần ăn trưa; Kha đặt hai phiếu cạnh nồi còn bốc hơi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

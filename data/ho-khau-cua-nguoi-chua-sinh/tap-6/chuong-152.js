@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên nhận chiếc mình đã trả phần tiền. Cô thôi nghĩ một tên người đại diện sẽ thu gọn hết nỗi lo vào đúng ô. Định còn nguyên ba hàng, có chỗ trống ông giữ lại, và một địa chỉ để tự hỏi tiếp khi quyết định đã chín."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định giữ hai tờ hướng dẫn riêng, Miên ngồi lệch để ông hỏi thẳng người trực.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
