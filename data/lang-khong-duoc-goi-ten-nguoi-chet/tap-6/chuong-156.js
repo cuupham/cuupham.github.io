@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô rửa đầu ngón tay có vệt hằn sợi chỉ, rồi cất kim dọc trong hộp. Ngày mai đã có khoản để tính tiếp, nhưng tiền chỉ tới sau một việc được làm đúng giới hạn. Chiếc áo ra khỏi tay cô vẫn có chỗ mỏng, và người mang nó đi đã được nhìn thấy chỗ ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu lật mặt trong chiếc áo và phát hiện đường bục kéo lên tới nách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

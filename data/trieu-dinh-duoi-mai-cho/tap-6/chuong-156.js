@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tối xuống chị trở lại chợ, tính xem có thể trông ngày thử đổi phiên từ đâu. Tới chỗ Khuê vừa lún chân, vết đã đầy nước. Chị kéo một cái sọt rỗng về phía trong để người đi nhìn rõ mép, rồi đứng hẳn lên đá, chờ một gánh rau đi qua trước khi sang cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn giữ một đầu tấm che để người thợ gạt nước trên mặt gỗ vẫn nằm trên kê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

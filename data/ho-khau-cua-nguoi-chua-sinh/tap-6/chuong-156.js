@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên khép cửa, để ông tự gài chốt. Rèm chưa treo, nỗi sợ mất việc chưa có câu trả lời. Trong nhà, ông kéo ghế ăn sang vùng râm, ngồi hết bữa mình đã chọn nấu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ một đầu thước dây giúp Định đo vải rèm sau khi đặt cuốn sách xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
