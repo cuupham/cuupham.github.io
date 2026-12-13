@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chỗ viết trống ra vừa đủ đặt một tập. Nghi để bản câu hỏi còn mở ở đó, không chồng thêm bản gió cho nó có vẻ dày. Hôm nay có người đã nhận tiền cho việc dừng trước máy; còn câu hỏi lớn vẫn phải chịu sự mỏng của bằng chứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt bút xuống và hỏi An Kha khoản tiền đã tới người làm chưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

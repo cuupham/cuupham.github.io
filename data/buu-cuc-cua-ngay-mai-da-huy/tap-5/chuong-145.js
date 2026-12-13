@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đặt bàn tay xuống đùi, thấy nó hết vết siết bút. Câu thứ ba đã được chọn, còn món nợ vẫn ở tay người thợ. Hai thứ không khép cùng lúc; hôm nay cô đã giúp một lời tới đúng chủ, rồi để lời ấy kết thúc mà không lấy nó chuộc phần có thể quên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần cầm tờ ghi bạt của mình, chưa đưa cho Vân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

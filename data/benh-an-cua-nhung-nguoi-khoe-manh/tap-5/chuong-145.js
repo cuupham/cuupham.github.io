@@ -25,3 +25,18 @@ export const CHUONG = {
         "Hảo thu chiếc giá thấp, bảo Tâm mang một bản sang bàn lập sổ lúc họ nhận ca. Bà muốn người giữ bản ở mỗi bàn biết bản ngày nào đã ra dùng. Anh cầm một tờ, đọc lại hai dòng đứng cạnh nhau dưới cùng một mặt, rồi đi lấy bìa để mang qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo chỉ hai chỗ ghi ngày, người đến khoanh ngày thi hành trên bản của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

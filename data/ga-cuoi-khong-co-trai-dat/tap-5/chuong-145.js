@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh tránh sang, nghe quai mới cọ nhẹ móc cửa. Sau lưng, con đường tới khung cổng đã có đầu cuối trong bản khảo sát; phía trước, bữa trưa của con vẫn cần một mặt bàn không trải đầy sơ đồ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai trụ cổng sẫm hiện ở cuối đoạn ray thẳng trên màn hình quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
