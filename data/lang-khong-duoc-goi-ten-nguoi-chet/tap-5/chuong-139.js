@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô đi với chiếc túi đã vá, nghe tiếng bà kéo rá gần mình phía sau. Dì chưa thôi muốn cháu ở, cô chưa hết muốn được ở lại. Nhưng lần này cả hai đã nói được điều ấy mà không buộc tờ giấy của người mất phải quyết định thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt chiếc túi đã vá xuống khi nói với Bến về chuyến lên huyện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
