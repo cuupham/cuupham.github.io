@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trên bảng, đoàn có thêm ba ngày đã trả để sống và thu xếp. Trong vở An, dòng người xin bài có một tên. Kha đi qua cả hai mà không thêm chữ của mình vào khoảng trống, dù sáng mai anh vẫn phải tập chịu một buổi chờ con kể lại sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự viết tên mình vào dòng người xin bài, bên cuốn vở mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tấn chờ bên cửa bếp, hỏi anh có ăn cùng không. Dư nhận lời mà không nghĩ bữa ăn đã làm mềm điều cần hỏi. Bản chụp có trang cuối vẫn ở máy, bìa của thầy ở chỗ thầy giữ; hai người có thể đi ăn trước khi chữ ký ấy được đối bằng một buổi đúng nghĩa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mở lại ảnh trang cuối hợp đồng; Tấn mang bìa công việc ra bàn ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

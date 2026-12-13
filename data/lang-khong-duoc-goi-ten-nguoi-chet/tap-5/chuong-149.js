@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối xuống sau khi giấy đã được cất. Thêu đặt túi ở chỗ sáng mai tự lấy, bước vào gian ngoài ngồi thêm với Bến; gian buồng vẫn ở đó mà không phải gói theo. Cô đã chọn đồ cho một người đi hỏi việc, giữ được những điều ít ỏi mà không nhận mình mang đủ một đời người mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu tách đồ nghề và giấy riêng trên ghế khô, trước khi chọn phần mang theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

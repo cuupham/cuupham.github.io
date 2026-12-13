@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kết cuộc gọi, Nghi cất lớp ghép đúng ngăn. Câu hỏi chưa đủ một mùa vẫn nằm trong bản giữ, nhưng chặng đối đã có câu kết. Cô nhìn chỗ tường không còn hình cũ. Sự trống ấy bây giờ không chờ được tô kín; người bước tới đã có một đường khác để tìm điều thực sự được ghi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đối hai chuỗi ghi gió, giữ nguyên khoảng trống giữa các mẫu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
