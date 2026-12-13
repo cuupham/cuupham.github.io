@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, Nghi đọc lại câu có chữ “mùa” ở phần câu hỏi. Nó vẫn đáng hỏi, chỉ thôi được hưởng chỗ của một điều đã biết. Cô gập trang xuống sau dòng kết ngắn, dành buổi rà ngày mai cho những khoản có nguồn và những khoản thật sự còn nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Hà Nghi gập trang xuống sau dòng kết ngắn, giữ câu về mùa gió ở phần cần xét.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

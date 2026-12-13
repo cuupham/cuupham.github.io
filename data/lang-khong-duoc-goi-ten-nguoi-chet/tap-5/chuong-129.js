@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà tự đặt chân lại, nhờ cô dịch ghế một chút. Thêu làm, đứng đợi bà thử rồi mới rời tay. Tờ cũ chưa đổi chủ, nhưng đã có cách để lần sau tìm nó mà không lục cả đồ; điều dì giữ được nói ra trong một bữa không ai bị bắt phải mừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Thêu dịch ghế một chút rồi đứng đợi Bến thử lại chỗ ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

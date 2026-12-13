@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bà cất bản của hai bàn vào bìa. Ngoài quầy, người vừa gặp bác sĩ trở ra, dừng trước máy đủ lâu để chép lại giờ. Tờ theo dõi vẫn ở tay họ; câu hỏi về tên cũ không đi theo họ vào phòng khám."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Người trực đặt bút xuống để nghe người đến hỏi về tờ theo dõi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

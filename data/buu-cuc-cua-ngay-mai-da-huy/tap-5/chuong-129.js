@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân chạm mép ngăn dụng cụ để chắc nó đóng riêng. Vết mẻ còn ở đó, không lớn thêm và không được chữa. Giữa cô với Tần cũng còn một chỗ chưa khép, nhưng từ giờ cô đã biết phải hỏi gì trước khi đưa sức nặng của một ngày khác vào tay anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Vân đưa cán kìm vào tay Tần và chờ anh nhận rồi mới rút ngón.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

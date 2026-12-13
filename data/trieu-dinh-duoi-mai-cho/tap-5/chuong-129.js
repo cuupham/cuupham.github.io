@@ -22,3 +22,18 @@ export const CHUONG = {
     "Vân ghi câu đó ở chỗ kể buổi trả. Anh khép tờ giấy khi đám người gánh thưa hẳn. Nhạn đem thúng về đầu ghế; giữa ván và bậc, khoảng dành cho người qua lại hiện ra đủ rộng khi chẳng ai để vật của mình ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Khuê xách chiếc thúng không từ dưới bậc lên chỗ khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh không có tín hiệu mới từ Uyên để thay chỗ trống, không có lời hẹn về Trái Đất. Nhưng hai điểm nền đã nằm trên cùng một bản có người đo và người nhận. Lần tới khi hỏi đường qua phần tối, anh sẽ bắt đầu từ chỗ ấy, thay vì từ một cái biển đã lặng lẽ đi theo công việc của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Hai đầu thước lần lượt chạm điểm khuyết trên nền và chân trụ cố định.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

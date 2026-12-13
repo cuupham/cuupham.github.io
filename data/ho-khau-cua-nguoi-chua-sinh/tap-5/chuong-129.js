@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa, nắng cũng đổ bóng kín một ô kính của quầy. Miên đứng sang bên cho người tới sau thấy biển giờ mở. Một mặt cửa trông tối chưa đủ để kể hết điều ở phía trong; ngày mai, điều ấy phải được giữ bằng cách đọc hồ sơ, chứ không chỉ bằng một câu cô thấy hay khi nhìn nắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Miên đứng sang bên cho người mới tới nhìn thấy biển giờ mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
