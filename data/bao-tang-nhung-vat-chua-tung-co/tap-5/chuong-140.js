@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi ra ngoài, Tấn không nói bình đã được cứu. Ông nói việc mới đã khép đúng phần, còn vùng bề mặt chưa có căn cứ chữa. Dư đi bên thầy, nghe cái giá của một buổi không nằm ở việc làm gốm trông lành hơn: người giữ đã tự mở, tự dừng và tự trả lại khoảng cách cần cho một mép còn nguyên điều chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đã cất mặt chắn vào chỗ trống; mép chân bình vẫn để nguyên, không chạm tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

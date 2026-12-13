@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều còn việc rửa nồi, tính bữa và xem tiền sáng sau. Cô làm cùng dì, giữ chuyến huyện ở đúng chỗ chưa quyết. Gian buồng đã cho cô một buổi ngồi với người còn sống; khi khép cửa theo lời Bến, cô không thấy mình vừa bỏ mẹ ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa ghế ra chỗ Bến chọn ngoài cửa, chừa lối cho chân bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

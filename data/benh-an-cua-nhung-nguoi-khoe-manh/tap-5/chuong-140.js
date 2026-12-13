@@ -24,3 +24,18 @@ export const CHUONG = {
     "Anh nhìn quãng trống còn lại, cất bìa và bưng khay đã chờ từ sáng ra. Mặt bàn vừa đủ để anh trải công việc của buổi sau, còn ô đêm trong bìa vẫn trắng như lúc bà mở nó ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm nhấc tờ mặt cắt để lộ ô đêm chưa điền trên tờ bên dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân đặt sổ vào ngăn riêng, chừa miệng túi thư khỏi giọt mái. Cô đã để một người mang đi mà không đòi người ấy mang hết. Chỗ trống sau lời chào còn làm cô sợ, nhưng từ giờ nó có một tên chính xác hơn sự thất bại: điều họ chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giữ sổ ngang ngực và nghe khách dưới sân đọc lại tin đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
