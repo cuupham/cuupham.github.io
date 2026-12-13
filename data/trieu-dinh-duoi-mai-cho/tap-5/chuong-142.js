@@ -21,3 +21,18 @@ export const CHUONG = {
     "Khi họ đi, người coi thu bảo bản đối phải có chỗ cho dòng ấy đứng riêng. Vân tìm một khoảng giữa hai món dễ đọc nhất, rồi dời hẳn tờ đang viết sang bên. Anh dành cho câu của bà một mặt sạch, đủ ghi lần sau bà có tin gì và cả quãng đường bà đã mất hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đưa ghế ra; cậu bé ngồi xổm cạnh mẹ, mắt vừa tầm vành rá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

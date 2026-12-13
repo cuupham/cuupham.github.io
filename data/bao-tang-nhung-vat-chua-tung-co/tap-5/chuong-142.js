@@ -27,3 +27,18 @@ export const CHUONG = {
     "Buổi sáng khép phần tập tại đó. Anh chưa chạm nâng gốm thật, chưa trả món nợ cũ và chưa hết sợ. Một lượt nhỏ đã được làm xong với tay của anh, có người nhìn đúng chỗ, không phải lời hứa rằng từ nay bàn tay sẽ luôn nghe lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư rút tay khỏi chiếc bình thử rồi sang bàn ngoài uống nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
