@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kính tự tắt chiếc đèn bổ sung sau khi họ ra bàn. Buổi quan sát khép mà hũ không phải qua thêm một lượt nâng. Dư cất hai ảnh còn khác nhau: từ hôm nay, sự khác biệt ấy có một điều kiện ánh sáng đã thử trực tiếp, không có thêm một thủ phạm hay một lời chữa lành."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính tắt chiếc đèn bổ sung sau buổi quan sát, hũ vẫn nằm yên trên tựa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

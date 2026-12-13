@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bàn tay người vợ đã trở lại công việc. Chỗ nghỉ ngắn vừa rồi không nằm trong ba câu và có thể chẳng đi qua một buổi sáng khác. Nó vẫn là một việc đã làm xong cho người đang ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân và người vợ cùng giữ cửa lồng tới khi Vân nhận giữ được.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

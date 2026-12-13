@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân đặt dấu đã trả cạnh đúng món đầu. Dưới dòng vừa gạch anh chừa một chỗ dài bằng bàn tay cho lần người nhận tới kể. Từ đó nhìn qua, chữ bị gạch chỉ còn là một nét mực mảnh chạy bên câu người em đã nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân chừa một khoảng dài trên giấy để người nhận còn chỗ kể.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
