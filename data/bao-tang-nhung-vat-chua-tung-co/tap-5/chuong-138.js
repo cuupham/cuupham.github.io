@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cuối buổi đối chỗ, tấm chắn chưa lắp. Kính đã mất thêm khoảng dùng và trả một việc dọn riêng, người làm công có lối đi không ép vai qua bình, còn Dư thôi coi căn kho là một cái nền bất động. Phương án chuẩn bị ở xưởng vừa đổi thêm một điều kiện thật trước khi được đặt cạnh gốm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người quét kho chỉ lối vòng thường dùng; Dư đứng sang một bên để nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

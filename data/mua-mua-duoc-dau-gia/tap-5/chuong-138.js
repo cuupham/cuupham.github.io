@@ -31,3 +31,18 @@ export const CHUONG = {
     "Khi đồ ăn được cất, cô xin về theo giờ hai người đã tính. Cha đưa phần dành riêng cho cô mang về, không gửi kèm phiếu vườn hay lời nhắn cho trạm. Trên đĩa đã rửa còn một vệt nước, Nghi lau nốt trước khi đặt xuống. Tối ấy cô giúp cha tách một góc trứng; phần còn lại của bữa, ông đã tự làm và cùng cô ăn hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhìn món trứng vừa úp hơi lệch trên đĩa, Hà Nghi lùi lại bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

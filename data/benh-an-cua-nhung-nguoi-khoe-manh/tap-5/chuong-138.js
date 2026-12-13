@@ -23,3 +23,18 @@ export const CHUONG = {
     "Anh về bàn và đứng ở nơi họ vừa thử nghiêng. Từ đó nhìn được cả mép bàn lẫn chỗ chân ghế mà không cần tì. Anh kéo ghế về đúng vệt cũ trên nền. Tờ hình nằm yên trong bìa, vẫn đủ đường để tìm khi có một lời chỉ được dùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm lùi lại để người khách tự thử nghiêng người cạnh mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
