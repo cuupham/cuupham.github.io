@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà chõ rút chiếc giẻ trong tay người mua, giũ bụi rồi đưa lại cho Nhạn. Bà sẽ mang ít đi một chiếc trong lượt bày muộn. Chị cất giẻ ở mé ván. Sáng mai ai tới trước sẽ thấy mặt ván trống, và phải để nó trống lại cho người đến sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn cùng người bán dời chiếc chõ nóng lên mặt ván phía trong mái chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

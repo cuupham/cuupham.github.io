@@ -24,3 +24,18 @@ export const CHUONG = {
     "“Ngày xem tờ cân là hôm nào?” người mới nhận việc hỏi ở chỗ rẽ. Hai người đi về theo đường dãy hàng, lần này chẳng ai phải chạy. Người có mẩu giấy nhắc lại ngày đã ghi, để hôm ấy họ có thể tự đi tới cổng bằng đường tắt đã biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người ở bàn cân chỉ hàng số trên tờ cân để người mang mẩu ghi số bao đọc lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
