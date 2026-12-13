@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh đi gặp người vận hành với bàn tay trống, đã ăn đủ bữa. Lúc quay về, nếu An muốn kể một lỗi, anh sẽ nghe lỗi ấy; còn cái bát, cô đã tìm được chỗ để từ trước khi anh định kiếm một chiếc khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bát cạnh trang vở ở cửa sổ khi Kha bước vào lấy áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
