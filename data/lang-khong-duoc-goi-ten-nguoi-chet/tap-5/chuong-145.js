@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi Thêu cất bản riêng, Bến nhờ chuẩn bị bữa tối. Cô đáp rồi mang bát ra, cổ tay áo lướt qua mép bàn không mắc. Một ngày không có công mới vẫn có lúc đọc xong, lúc thôi; tên cô đã được nghe trong nhà bằng giọng chính cô, và hai người cùng đi ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa bản chép hai mặt ra bàn, còn Bến kéo ghế tới chỗ thuận chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
