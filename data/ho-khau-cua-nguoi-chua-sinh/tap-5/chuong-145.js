@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên gật. Họ đã có kết luận được phép mang đi; bước tiếp là kiểm người nhận thực sự dùng nó, còn buổi công Duyên vừa mất vẫn không có dòng nào trả lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chủ trì đặt bản hiện trường cạnh ảnh cửa đóng để Duyên xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

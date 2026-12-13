@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kính nhận câu ấy rồi cất tệp trưa cùng nguồn của nó. Dư ra cửa sau khi chủ đã nhận giữ tới lượt sáng. Trong kho không có vật quý nào được dời để nhường chỗ cho một dáng ngồi tiện hơn; chiếc ghế đã có chỗ ngoài, và người giữ có một đường trở lại mà không cần bám vào đồ đỡ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ cửa kho, Dư thấy chiếc ghế thấp nằm ngay chỗ đứng nhìn hũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

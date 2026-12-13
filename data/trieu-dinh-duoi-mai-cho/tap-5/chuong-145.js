@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nhạn để lối trống trước mặt, nghe tiếng quang thật từ dưới dốc lên đều tới tận chỗ băng mà chẳng chậm nhịp. Vân đứng cạnh ghế, tờ nháp đã gấp nhỏ hơn, chờ người đầu tiên tự dừng lại hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch145.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn giữ lưng ghế ở đầu băng, Vân cầm tờ nháp và nhìn khoảng còn lại cho người đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch145-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
