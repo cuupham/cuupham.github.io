@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bìa thun đỏ để gần đĩa ăn, có tờ mới và góc tờ cũ lộ ra. Ông lấy mảnh ghi giờ xe ra khỏi bìa. Đến ngày cần gọi, ông sẽ hỏi đường đi của ngày ấy. Mảnh này ông đưa cháu dùng mặt sau để vẽ cái thùng xe vừa đi qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đứng cách đuôi xe, chỉ cho người thay chỗ mối dây hay trượt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
