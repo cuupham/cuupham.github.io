@@ -23,3 +23,18 @@ export const CHUONG = {
     "Khi Hạnh thức, bà hỏi có nhận việc rồi chưa. Khuê đáp mới hẹn quay lại nhìn hàng. Cậu tháo nút tạm, tìm dây lành để sửa quai trước. Cái chén đặt lọt trong túi, cậu thử đưa nó qua đầu gối mà tay kia vẫn đặt phẳng được lên nền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê nhìn người bán nhấc gáo tấm, thấy vài hạt bám dưới mép gáo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi người mới nhận việc rời sân, chị mang ghế ra vạch chỗ người chờ có thể đứng để cả hai đầu nhìn thấy. Mẩu chữ chờ về cùng họ. Trong sổ có một giờ đến được viết bên cạnh buổi phân công đã qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người làm lật ba chiếc sọt còn ướt đáy cho ráo trong lúc chờ chủ đếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

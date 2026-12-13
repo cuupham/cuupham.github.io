@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghi cất tin trong phần phối hợp dân sự mới. Bản dòng nước cũ nằm ở ngăn khác, vẫn thiếu đúng những nguồn trước đây thiếu. Cô đi ngang chỗ tường đã bỏ hình tổng hợp; lần này điều làm cô muốn dừng nhìn không phải một hướng gió, mà là dòng hàng đã tới đúng tay nhận, với toàn bộ phần chưa đủ còn nhìn thấy được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đối lại từng số trên bản xuất kho đang mở trước khi gạch dòng chuyến chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

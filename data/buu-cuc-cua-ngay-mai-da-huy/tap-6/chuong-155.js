@@ -29,3 +29,18 @@ export const CHUONG = {
     "Vân ngồi bên cha, nghe tiếng nan cựa ở một phía và tiếng em bé thở ở phía kia. Không điều nào đã thành một chuyến đi. Nhưng khi có người gọi, sẽ khó hơn để gom tất cả dưới một chữ sẵn sàng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ nói chưa bỏ gà; người chồng nhìn hai lồng, còn Vân lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
