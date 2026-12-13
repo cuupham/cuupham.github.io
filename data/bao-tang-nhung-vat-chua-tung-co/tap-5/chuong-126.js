@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh viết mục đích lên trang đầu buổi kê: ghi phần còn giữ và bề mặt tiếp xúc nhìn được, không xác định người gây hư hại. Hai mép ảnh nằm riêng ở cuối bìa, không liền nhau; nhờ vậy chuyến sáng mai không phải mang theo một kết luận cần được đồ vật xác nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư tách hai ảnh trên màn hình thay vì đặt hai mép liền nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

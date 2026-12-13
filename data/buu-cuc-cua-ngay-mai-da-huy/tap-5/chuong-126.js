@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô trả ghế trống về chỗ đã hỏi, giữ phần lối không bị nó nhô ra. Khi ngồi lại cạnh cha, túi thư nặng như trước; lời từ chối cũng như trước, nhưng từ giờ cô không thể giả rằng bà đang chọn mà chưa phải biết cô mong gì ở lựa chọn ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ góc chăn và vuốt chậm khi hỏi Vân về lời cô vừa đọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

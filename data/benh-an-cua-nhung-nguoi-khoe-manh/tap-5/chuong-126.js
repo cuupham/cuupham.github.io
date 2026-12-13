@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở nhà, ông Lý mở bìa đúng một lần để đưa tờ bác sĩ lên trên. Cháu gọi ông ra xem cái rổ đặt cạnh bậc. Ông cài sợi thun thật chặt, để bìa ở chỗ có thể lấy khi quầy gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý đặt tờ bác sĩ lên trên rồi cài lại sợi thun quanh bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
