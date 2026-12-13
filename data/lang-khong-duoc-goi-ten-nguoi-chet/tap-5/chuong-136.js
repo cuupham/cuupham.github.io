@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến đang ngồi gần cửa. Thêu đặt túi trên ghế, lấy đồ mua ra từng món. Đường chỉ mới vẫn giữ. Cô đưa tay đỡ đáy theo thói quen rồi thả ra, để cái túi làm việc vừa được sửa của nó, trong khi dì hỏi bữa trưa muốn nấu gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu lấy hộp kim ra sau khi thấy một đầu chỉ tuột khỏi miệng túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

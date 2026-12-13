@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư nói lại đại từ trước khi câu đi tiếp. Kính không cười lần này. Ông nhìn bình qua khoảng giữ, rồi gấp tờ yêu cầu mang ra bàn. Cả ba để mép chưa đều ở nguyên nơi vừa có nguồn quan sát; một công việc có thể làm được đã hiện ra bên ngoài nó, không đòi giả vờ tìm được mảnh còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt máy xuống bàn, trên màn hình là phần mép bình không đều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

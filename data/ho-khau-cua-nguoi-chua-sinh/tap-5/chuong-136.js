@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở bàn ăn, Duyên chia lại canh nóng. Thoa tự cất cuộc trao đổi trong điện thoại mình, đặt chiếc túi cơm lên nơi khô; ngày mai vẫn phải mang cơm tới ca chưa được đổi. Tờ xác nhận ở đầu bàn được Duyên cho vào ngăn riêng. Chị không dùng nó để nói tối nay đáng lẽ cả hai phải vui."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên ngồi bên bát canh đã nguội; điện thoại nằm yên cạnh túi cơm Thoa vừa may.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bên ngoài, hạn nguồn mới đã thay trên bảng, còn đường khảo sát vẫn ngắn như lúc chiều. Kha chưa yên về góc tối, cũng không cần đánh thức con để được nghe mình lo. Anh tắt đèn riêng sau khi An ngủ, giữ một đêm đã trả cho đúng việc của đêm ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn biên nhận mới đặt trên phần bàn khô, cách xa nồi canh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

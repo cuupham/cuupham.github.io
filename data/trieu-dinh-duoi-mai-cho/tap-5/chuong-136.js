@@ -22,3 +22,18 @@ export const CHUONG = {
     "Đêm đó Vân đem trang thử đặt lên tấm kê. Anh kẻ một đường trên giấy nháp, nới chỗ tên ra theo chiều ngang. Một tên dài vừa tới đầu đường thì hết. Anh đo lại bằng đốt ngón, gập mẩu thử vào tờ hẹn, để dành nét kẻ mình muốn dùng nếu bước được qua cửa kho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người coi thu chỉ cho Đỗ Vân đường kẻ đã nhạt trên trang thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
