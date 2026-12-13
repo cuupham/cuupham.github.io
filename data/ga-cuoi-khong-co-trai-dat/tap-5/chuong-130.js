@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha ra bảng xem chốt ghim, không sửa thêm đường nào. Nét liền dừng đúng chỗ tổ ga đã thấy, nét ngắt bắt đầu ngay sau đó. Lần này anh không cần kéo dài nó trước khi tắt đèn chỗ mình; ngày mai có một câu hỏi đã tới nơi nhận, còn tối nay anh biết chính xác phần bàn cần để trống cho con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha xem chốt ghim của sơ đồ, nơi nét liền dừng trước đoạn chưa quan sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

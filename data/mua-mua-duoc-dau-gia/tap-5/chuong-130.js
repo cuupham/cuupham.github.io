@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông kể bữa trưa, không gửi phiếu tiền hay ảnh mầm. Nghi nghe hết rồi đứng dậy lấy bữa mình. Mười ngày không làm hai trạm sở hữu thêm gió; trong kho, có những đôi tay đã được buông ra, còn trong cuộc gọi, cô không cần một kết quả tốt hơn mới có thể ngồi lại nghe cha."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đặt số kiện đã nhận cạnh số dự tính cũ để Hà Nghi đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
