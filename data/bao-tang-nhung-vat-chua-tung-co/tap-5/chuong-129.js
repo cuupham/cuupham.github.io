@@ -29,7 +29,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Dư ngồi uống nước cạnh Tấn ở bàn ngoài sau lượt chuyển hũ.",
   "variants": [

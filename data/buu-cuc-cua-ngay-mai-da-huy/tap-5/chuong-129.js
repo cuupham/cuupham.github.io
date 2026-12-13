@@ -30,7 +30,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Vân đưa cán kìm vào tay Tần và chờ anh nhận rồi mới rút ngón.",
   "variants": [

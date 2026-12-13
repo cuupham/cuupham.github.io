@@ -30,7 +30,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Miên đứng sang bên cho người mới tới nhìn thấy biển giờ mở.",
   "variants": [
