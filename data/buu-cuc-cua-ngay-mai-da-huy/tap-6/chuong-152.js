@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chị gật. Một việc nhỏ đã hoàn tất bằng hai người cùng chịu phần không tiện, chứ không phải một người được tuyên bố đã nhường hết. Em bé nằm trên tay chị, chưa được đặt xuống nơi nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ giữ mép bọc của con và nhìn chiếc ghế ở phía có tầm nhìn thoáng hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bến cúi xếp mép tờ. Thêu thương động tác chậm ấy, nhưng không đến đỡ phần giấy bà vẫn tự giữ được. Cô rửa bát rồi ra chợ hỏi việc, để người ở nhà có một quyết định thuộc về mình, chưa có lời tha nào nhận hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch152.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến tự lấy bản của mình, còn Thêu dời ghế khỏi lối chân trái của bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch152-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
