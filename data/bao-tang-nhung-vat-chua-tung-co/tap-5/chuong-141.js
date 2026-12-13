@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi đóng bản, anh nhìn vùng trống bên bát. Không có tập giấy, không có cốc và không thêm một miếng lót lạ. Bát vẫn ở tựa đã trả từ ngày hai mươi bốn. Chỗ giữ không trở thành tốt chỉ nhờ hôm nay có chữ; nó tốt hơn ở một việc đã thực hiện: người chủ tìm được đường tới từng món mà không phải dời chúng lại cho gần nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính nhìn chiếc bát nằm riêng trên giá thấp sau khi đã dời tập giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi cô đi, anh tháo mảnh thử khỏi vật mẫu, xếp lại chỗ vật liệu thừa. Cuộn mới còn nguyên dây. Việc hôm nay kết thúc bằng một điều chưa được mua, nhưng lần đầu sự chậm cần trả đã có chỗ đứng rõ ràng trên mặt bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân để cuộn giấy gói nguyên dây buộc trên bàn kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

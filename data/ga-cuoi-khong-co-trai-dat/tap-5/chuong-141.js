@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước bữa tối, lời nhận tới: sáng mai tổ ga sẽ mở cửa nhìn nếu kiểm tiếp cận đạt. Kha treo đúng câu ấy lên bảng, giữ nguyên điều kiện. Khoảng trắng dưới ảnh khe nối chưa được tô kín, nhưng đã có người nhận nhìn vào đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha để bản cắt cũ cạnh ảnh thực địa, chừa khoảng trống giữa hai nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
