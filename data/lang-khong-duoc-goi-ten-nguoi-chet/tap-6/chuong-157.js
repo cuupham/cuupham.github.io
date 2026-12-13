@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bến không cười cho cô đỡ ngượng. Bà nói mình cũng muốn như thế, nên tờ mới phải có cả câu sợ mất mặt. Thêu đặt nước xuống trong tầm tay bà. Đầu ghế xước chưa được sửa, lời khó chưa hết đau; tối nay, ít nhất hai người đã thôi nhận phần sốt ruột của mình là ý muốn của người kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ chân ghế ở chỗ sáng để Bến xem đầu gỗ bị xước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

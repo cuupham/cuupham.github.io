@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà đặt ngón tay lên đầu ván, chỗ ban sáng người mua tựa giỏ. Bà xin giữ đúng lượt muộn ngày mai, giờ tới sẽ tự nói nếu bếp tắt chậm. Nhạn xếp giẻ vào tay bà. Lúc ghế đổi vai về sát vách, một người qua đường đặt gánh xuống mà mắt vẫn nhìn được đầu dốc trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán tháo giẻ bọc chiếc chõ trên ván, ba người bước lên từ bậc dưới; Nhạn đứng tránh lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
