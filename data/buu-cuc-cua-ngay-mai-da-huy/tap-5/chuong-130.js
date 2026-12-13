@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cha ngồi bên cô, hộp ở trong tầm mắt. Cô không bắt ông nhắc lại lời về nghỉ để mình giữ nó lâu hơn. Buổi chiều vẫn còn, và lần đầu sau khi kể điều sợ nhất, cô để người đang ở cạnh có quyền không làm gì thêm cho nỗi sợ của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi cạnh cha, chiếc hộp vẫn ở trong tầm mắt ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi Duyên đi, Miên mang cơm tới, nhìn tờ lịch vừa sửa rồi hỏi còn chỗ ngồi ăn không. Túc kéo ghế ra. Bản hướng dẫn riêng của hai chị em vẫn ở nhà, chưa thành hồ sơ sửa quan hệ; trưa mai cậu vẫn mang hộp cơm tới trường. Cậu ăn trước giờ mở hộp, để một ô lịch trống nằm yên trên vách, không còn xem nó là một người mình chưa giữ nổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch130.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc tháo tờ lịch thử khỏi vách khi dì Sương đang gấp khăn lau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch130-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
