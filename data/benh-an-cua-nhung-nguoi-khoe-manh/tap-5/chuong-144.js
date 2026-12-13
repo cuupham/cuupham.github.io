@@ -25,3 +25,18 @@ export const CHUONG = {
         "Sau khi đội trưởng đi, người ấy ở lại trả ghế cho chỗ cân. Họ mất chuyến đã nhường ở buổi trước và phần công cũ còn treo. Tờ công hôm nay có phần họ vừa làm và người đã kéo dây cùng. Trên đường về họ gấp bản chép sao cho mặt có lời hẹn nằm ngoài, để vừa vào cửa đã thấy chỗ mình muốn tìm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đội trưởng gấp tờ phân chuyến làm tư, còn người đi hỏi giữ tờ được cho xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

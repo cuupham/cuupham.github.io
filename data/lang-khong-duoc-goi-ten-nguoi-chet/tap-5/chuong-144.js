@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu đặt lời dẫn cạnh hai bản chép, chưa gói để đi. Cô đã có cách mang điều vừa biết ra khỏi gian buồng mà không mang quyền của dì theo; lúc đưa vải cho bà, cô còn buồn vì chữ ấy ngắn, nhưng không còn cần kéo nó dài bằng một câu chưa thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dừng bút trên tờ mới, bản chép hai mặt vẫn nằm bên trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

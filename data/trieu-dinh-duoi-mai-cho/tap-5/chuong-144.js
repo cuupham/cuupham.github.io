@@ -20,3 +20,18 @@ export const CHUONG = {
     "Nhạn đi ra mang theo cọng rau người kia để rơi. Cô quệt vết vạch trước cửa cho nước thoát, vẫn nhớ cái gờ hai ngón ông đã chỉ. Trên phản nhà, tên cha cô nằm ở chỗ bìa khô. Cô nghĩ tới sáng mai, tay cô sẽ tìm một người biết đất trước khi đụng đến hòn kê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân chỉ chiếc ghế trống để người khách đặt gói rau còn ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi tối, Nghi đọc dòng ngắn mình ghi về kết quả. Cô thay chữ hoãn bằng bỏ ứng viên theo đúng lời anh, giữ phần chưa biết nguyên vẹn. Trước mặt cô không có một lượt mưa đã được cứu vãn, chỉ có một lệnh không được phát và những giờ chuẩn bị cần được trả bằng tiền thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nghe An Kha báo về phương án phía Đông đã dừng trước khi vận hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
