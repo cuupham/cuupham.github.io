@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau cuộc gọi, Nghi cập nhật ghi chú nội bộ và giữ bản xác nhận cũ sau nó. Câu ngày trước không bị xóa; nó cho biết đã có một quãng người làm phải chờ tiền sau khi giờ công được nhận. Cô đóng tập, không chuyển chuyện sang kho như một tin chung. Bên Đông có phần công đã được trả, và cũng có một phần chuẩn bị không thể đem dùng lần nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi khép màn hình để An Kha xử lý phần tiền giờ chờ trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

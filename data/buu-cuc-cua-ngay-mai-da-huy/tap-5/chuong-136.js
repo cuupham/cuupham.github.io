@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân lùi nửa bước cho bà có khoảng gọi. Cổng dưới có người thật, nhưng không có bàn tay nào từ đó vươn lên được. Lần này, điều đầu tiên họ làm với nguồn vừa trở lại là dành nó cho người đã gọi nó tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đứng ở cửa nhìn xuống cổng, túi thư vẫn đeo bên người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

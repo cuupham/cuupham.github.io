@@ -24,3 +24,18 @@ export const CHUONG = {
     "“Xếp tập vào khay ngay bây giờ được không?” người ở bàn ban ngày hỏi. Thu trả máy về chỗ cũ, gỡ mảnh giấy định dùng để giữ giờ đến. Chỗ trên xe chiều tới có lẽ đã có người khác ngồi, còn buổi theo dõi bằng máy đã diễn ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch136.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu áp ống nghe vào tai, lắng nghe người gọi tính lại quãng đường về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch136-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
