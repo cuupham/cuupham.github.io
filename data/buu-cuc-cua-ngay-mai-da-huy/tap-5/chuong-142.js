@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cái hộp đã khép. Cô chưa khép câu hỏi của mình, nhưng lần đầu cô nhìn việc bỏ một lời dặn mà không đồng nghĩa bỏ người cha đang ngồi cạnh, còn quyền giữ nguyên cái hộp và phần yên của ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân mở hộp cơm nhìn vào chỗ rỗng rồi hỏi cô có cần cất giấy không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

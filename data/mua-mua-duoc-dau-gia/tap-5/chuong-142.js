@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến khi Tuân báo chủ hàng đã nhận phần đóng xong tại kho, Nghi mới ghi kết quả ấy. Những miếng giấy vừa tay đã giữ được hàng trong phạm vi một lượt. Cái giá là phần còn nguyên chưa thành kiện, nằm đó cho một quyết định khác thay vì bị giấu dưới tốc độ dự kiến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đứng đầu bàn khi người làm giữ miếng giấy gói đầu tiên dưới hai bàn tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

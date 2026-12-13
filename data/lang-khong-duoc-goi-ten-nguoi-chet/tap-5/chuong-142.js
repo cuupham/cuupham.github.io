@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bến nhường chỗ cho cô đặt rá. Chiều ấy tiền đã vào túi bằng một phần việc có đầu cuối; Thêu rửa tay rồi cùng dì nấu, để những gói hàng tiếp tục đường của chúng mà không phải mang chuyện nhà mình theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu xin người bán chỉ riêng các gói chờ lấy và các gói sẽ được mang đi trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

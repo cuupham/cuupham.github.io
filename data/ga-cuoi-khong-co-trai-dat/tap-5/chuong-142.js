@@ -28,3 +28,18 @@ export const CHUONG = {
     "Biên thanh toán tới trước khi bàn ăn dọn xong: nguồn, nước và bữa tới hết ngày sáu mươi bảy đã nhận đủ tiền. Người giữ quỹ ghim bản sao lên bảng. Kha treo giỏ đã sửa vào móc An chọn; quai nằm yên, không cản lối đi, và buổi sáng còn đủ chỗ cho một việc nhỏ được làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha hạ giỏ xuống đúng tầm tay để An buộc nốt quai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ở bậc cửa, chị cất bức ảnh cùng bản giải thích nguồn vào một ngăn. Chị không còn muốn xé nó như buổi đầu. Cánh cửa đóng trong ảnh vẫn đóng, nhưng không được phép nói thay cả những đêm ngoài khung hình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đặt ảnh chụp cánh cửa đóng lên bàn, ngón tay để ngoài khung hình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
