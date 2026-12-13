@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cậu mang hộp ra vòi nước. Duyên chưa muốn nói thêm, Thoa chưa biết tuần tới thiếu bao nhiêu tiền; không có ai được cứu xong bởi cuộc gọi này. Nhưng câu đề nghị đã mang đúng việc người nộp muốn dừng, thay vì một lời nhận sai do sợ mà phải ký thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc mang hộp cơm ra vòi nước sau cuộc gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 24
+};

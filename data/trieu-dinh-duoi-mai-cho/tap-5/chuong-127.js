@@ -22,3 +22,18 @@ export const CHUONG = {
     "Vân ra cửa, gặp xe đi ngang qua dốc. Anh đứng nhìn người kéo giữ thừng bằng hai tay, mặt quay về đường cao. Từ chỗ đứng cạnh bánh xe, anh cũng chỉ thấy vai mấy người đang đi xuống dưới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch127.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kéo xe giữ thừng bằng hai tay khi xe đi ngang dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch127-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};
