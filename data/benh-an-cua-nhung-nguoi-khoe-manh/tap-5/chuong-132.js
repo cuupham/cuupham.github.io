@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tâm đợi họ khóa tập rồi mới thu bản của mình. Ra khỏi kho, anh cho bản rút vào giữa hai tấm bìa cứng. Hai ngày nằm ở hai chỗ, đủ chữ để lần về giấy đã xem. Anh đi vòng qua mái hiên dài, bỏ chuyến xe đang ghé ở đầu đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ kho dùng hai ngón tay đánh dấu nơi ghi ngày nhận và ngày thi hành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

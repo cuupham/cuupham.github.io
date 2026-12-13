@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu trả cả cuốn sổ, không xin giữ trang có chữ khác. Tiền nằm trong tay nặng vừa một buổi làm được trả. Trên đường về, cô nghĩ tới chỗ nhầm đơn vị, thấy mừng vì đã tìm ra trước khi một tấm vải bị thiếu chỉ trên giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chỉ các dòng trong sổ vải khi người bán kéo sổ về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
