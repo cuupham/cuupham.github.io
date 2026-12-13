@@ -23,3 +23,18 @@ export const CHUONG = {
     "Họ giữ tờ của bác sĩ ở chỗ cũ. Trước lúc nấu cơm, họ đặt phần tiền xe dưới chiếc đĩa úp, đem giỏ ra treo. Cái giỏ nhẹ tới mức rời tay rồi còn đung đưa một lúc trên móc, nhắc họ bữa chưa mua vẫn còn đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch154.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua đẩy cụm tiền nhỏ tới cân gạo và giữ nguyên phần tiền đi đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch154-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
