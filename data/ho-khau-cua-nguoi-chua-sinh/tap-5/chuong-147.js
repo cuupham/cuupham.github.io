@@ -29,3 +29,18 @@ export const CHUONG = {
     "Túc chưa thấy vui ngay. Nhưng khi dì Sương hỏi có ăn ở quán không, cậu có thể chọn về đọc sách mà không cần chứng minh buổi trực vừa rồi đủ đông. Chỗ trống trên lịch được giữ trống đến giờ đóng, không mang tên ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc treo tờ thông báo ở hiên khi người đàn ông đứng ngoài hỏi về cuộc hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

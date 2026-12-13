@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc về, Thêu để tờ chị viết lại nhà như chị muốn. Đào tiễn tới cửa, Tín đứng cạnh đủ gần để chạm. Cô đi qua sân bằng giọng mình còn có, không gọi một tiếng thử nào; sau lưng, hai mẹ con tiếp tục buổi chiều chưa được trả lại tiếng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào bước ra sân, chạm vai Tín rồi ra dấu; Thêu đứng lại ở cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

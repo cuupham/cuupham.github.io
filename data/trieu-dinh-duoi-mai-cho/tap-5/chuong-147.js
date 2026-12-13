@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh chừa quãng ấy cho ai đọc sau có thể đặt ngón tay ở nơi họ muốn hỏi tiếp. Trên tờ đối, câu thiếu chứng nối nằm ngay phía trên, không còn bị một đầu mục vật liệu che mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ dùng vật chặn đã mòn giữ dải ghi bó, còn Vân đợi hai người đối số.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

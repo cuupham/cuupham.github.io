@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối ca, bàn quản tuyến xác nhận đã nhận đúng yêu cầu và sẽ trả trong kỳ kế. Kha ghi lời nhận, giữ trống ô kết quả. Tối đó anh không mở lại giọng Uyên để nghe bù cho một câu trả lời chưa tới; anh viết riêng điều mình còn muốn hỏi, rồi đặt nó sau trang đang có người nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch147.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha bỏ chọn gói tín hiệu cũ, chỉ giữ thông tin cần để hỏi đầu cổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch147-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
