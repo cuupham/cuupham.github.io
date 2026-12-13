@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà may vuốt bọc một lần, rồi quay mặt vào trong. Người vợ không cần nhìn áo bà để tự nhắc rằng ở đó còn một cách cứu mình. Cửa vẫn phải giữ, nhưng việc khó đã thôi ăn dần vào những thứ chưa ai đồng ý cho mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ vẫn giữ tay trên cửa lồng khi Vân nói không nhờ chị cắt áo nữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

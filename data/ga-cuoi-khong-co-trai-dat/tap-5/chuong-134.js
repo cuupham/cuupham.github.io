@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi Kha ngồi lại, màn hình còn giữ hình dấu nền trong sân. Anh nhận ra mình đã chịu mất gần hết buổi chiều cho một lượt về ngắn. Điều đó chưa làm đường phía trước sáng lên, nhưng khiến câu quay lại trong kế hoạch có bánh xe thực chạy qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng quan sát chiếc máy ga đỗ giữa hai dấu nền trong sân công vụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

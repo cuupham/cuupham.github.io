@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư thu vật thường về phần ngoài theo thỏa thuận. Cây bút nằm trong túi, sơ đồ có một vòng bị gạch và đường thay thế mang buổi thử thật. Anh chưa đỡ được bình cao, chưa trả xong nợ cũ; anh đã nói dừng đúng lúc mà không cần một vật quý rơi xuống để lời nói ấy có trọng lượng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ra hiệu dừng, Tấn đặt bình thử xuống; chiếc bình thật vẫn đứng trên giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
