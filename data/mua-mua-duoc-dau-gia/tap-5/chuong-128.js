@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ông cất phiếu nhận tiền vào phần việc vườn. Chỗ của nó đã rõ, nhỏ hơn điều ông từng muốn có nhưng không còn nằm trong dự tính. Trên bàn ăn, chiếc bát đã rửa úp xuống; ngoài sân, chỗ đặt rổ chờ một công việc ông chưa nhận thay cho ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm lấy quả có vết ra khỏi rổ trước khi giao phần còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

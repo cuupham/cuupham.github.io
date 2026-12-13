@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô hỏi tối cùng ăn được không, anh nhận giờ ấy rồi đi sửa nhãn ảnh trước bữa. Trên bảng, chữ bản trích nhỏ nhưng đọc rõ, nguồn đầy đủ được chỉ bên cạnh. Anh không thấy con xa hơn vì cô không ký vào sơ đồ; cô vừa đặt một chỗ dừng cho lời nhờ của anh, rồi vẫn tự giữ chiếc ghế cạnh bàn ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bút ngang mép vở khi Kha kéo ghế tới nhờ xem ảnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
