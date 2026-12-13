@@ -25,3 +25,18 @@ export const CHUONG = {
         "Quầy gọi anh ra vì người trực muốn dùng nốt khoảng xếp giấy trước khi giao máy. Tâm lấy bản vừa cất trên bàn họ, dựng lên giá thấp. Bản ấy có thể được đọc khi anh ra khỏi phòng. Anh đứng đủ lâu để nghe người mới tới hỏi một câu, rồi nghe quầy chỉ đúng nơi đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch149.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo giữ góc bìa để người đến đọc đối chiếu hai mốc mà không phải cầm cả tập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch149-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
