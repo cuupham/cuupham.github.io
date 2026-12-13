@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến đặt lại bọc trên vùng khô. Thêu mang bản mới vào cạnh đồ mình, không kẹp vào phả hay thư nhà Đào. Mặt sau đã được nhìn, phần trông đợi một lời nhắn chưa có câu đáp; bữa sáng vẫn đợi hai người ngồi xuống sau một việc đã làm xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch126.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu vẽ mép khuyết vào bản chép thay vì đoán phần chữ đã mất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch126-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
