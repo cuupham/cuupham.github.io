@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi kết cuộc gọi, Duyên cất tập đúng chỗ tờ chỉ dẫn. Nghi lấy bữa của mình rồi ngồi xuống, nhớ chiếc đĩa cha tự úp. Có nguồn mới, có việc làm xong và có những món nợ chưa nhỏ đi. Lần này cô không cần một hình đầy tường để biết phần nào đã thật sự đổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt phần ghi gió ngày mới cạnh bản rà trước; Duyên đã tìm đúng tập Tây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

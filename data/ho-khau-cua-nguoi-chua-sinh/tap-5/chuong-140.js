@@ -32,3 +32,18 @@ export const CHUONG = {
     "Ở bếp chung, Thoa đọc lại tin về lịch đổi rồi tự ghi phần muốn hỏi thêm. Duyên không đọc qua vai, chỉ đưa bát canh sang khi chị ngẩng lên. Một bản hiện trạng đã đến đúng người tới nhận; ngày mai Duyên sẽ hỏi bản sửa còn đi tới đâu, còn tối nay chị để bạn mình được ăn mà không cần trở thành một nguồn chứng nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên thử nút buộc chiếc túi cơm mới vào ghi đông trước khi đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
