@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dải sáng đã rời khỏi góc quanh, nhưng không có bánh xe nào đi qua chỗ ấy trong ca bảo dưỡng. Anh không còn thấy hai việc phải diễn ra cùng lúc cho đáng công chờ. Ngày mai, nếu bài kiểm đầu lượt đạt, họ sẽ chỉ thử phần mình vừa có đủ điều kiện để nhìn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha xem hình dải kim loại trên màn hình từ bàn quan sát của ga.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

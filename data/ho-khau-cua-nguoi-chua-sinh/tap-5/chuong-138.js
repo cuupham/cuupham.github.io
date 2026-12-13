@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ở trường, máy nhận cơm vẫn không làm thay tờ kiểm tay. Túc ăn phần mang theo rồi tới phòng đọc, ngồi chiếc ghế đã hẹn với mình. Khi người bên cạnh hỏi chiều nay có trực không, cậu nói không, mở sách ở trang còn dang dở; ngoài quán, dì Sương trả tiền sửa bếp và tự chọn giờ bán lại, không ai phải có mặt khắp nơi để cái mạng ấy còn được gọi là đang giúp người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc xếp sách lên hộp cơm trong túi, dì Sương vẫn đang cạo nồi ngoài hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

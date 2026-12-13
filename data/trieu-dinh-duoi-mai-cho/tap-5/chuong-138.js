@@ -20,3 +20,18 @@ export const CHUONG = {
     "Hết buổi người coi thu hỏi có phải món ấy đã trả. Vân đem tờ có lời người bán chõ ra cạnh tờ mới. Ông nghe đủ hai câu kết rồi gấp một mép tờ mới lên để ngày khác tìm được ngay. Cái mép nhô dưới vật chặn, trắng đến tận đầu ngoài."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân cúi nhấc chiếc rá úp cạnh chân ghế lên bằng vành.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
