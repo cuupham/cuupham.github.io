@@ -29,3 +29,18 @@ export const CHUONG = {
     "Một cơn gió lật mép phong bì. Định vuốt phẳng, giữ nguyên nét gạch chưa giải thích được. Giấy ấy chưa đủ để đổi gì, nhưng đã cho ông một số nhận để hỏi đúng chỗ; ông cất nó cùng biên nhận mới, đem phần chưa rõ về bằng tên của chính mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định mở phong bì cũ để đối địa chỉ; Miên ngồi bên kia bàn và chưa chạm giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

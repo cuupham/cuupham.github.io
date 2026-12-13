@@ -28,3 +28,18 @@ export const CHUONG = {
     "Hai người trở về cùng đoạn hành lang rồi rẽ vào hai lối lấy nước. Trong túi Kha là một câu hỏi có người nhận và tiền chưa chi, chẳng có cánh cổng nào vừa mở. Anh vẫn thấy sốt ruột, nhưng khi gặp người hỏi bao giờ khởi hành, anh nói ngày cập nhật trước, rồi nói rõ đó chưa phải ngày tàu chạy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha tìm dòng thu hồi máy trên tờ điều kiện khảo sát trước khi xem giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
