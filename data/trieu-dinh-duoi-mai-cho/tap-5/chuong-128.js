@@ -22,3 +22,18 @@ export const CHUONG = {
     "Sử đi bên anh tới tận cửa. Ông đã ghi được câu riêng về điều người giữ xe nhận và điều ông chưa nhận ra trên giấy. Vân xin ông mang tờ đó về giữ tới lúc trình, vì anh vừa thấy một bản còn ở đúng tay người đã nghe có thể giữ cho buổi hỏi khỏi trượt sang một chuyện khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân dịch ghế cho người tới nhận chỗ ngồi, cạnh chén mực còn đọng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

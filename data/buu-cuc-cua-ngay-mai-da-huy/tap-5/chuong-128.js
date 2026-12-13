@@ -29,3 +29,18 @@ export const CHUONG = {
     "Vân đặt túi sát chân ở chỗ quai đã thu. Có một phần tin cậy còn lại trong việc bà giao, đủ để cô phải làm cẩn thận, chưa đủ để cô gọi mọi chuyện đã lành. Lần này cô để hai điều ấy ở cạnh nhau mà không kéo bà qua khoảng còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân buông tay khỏi quai túi khi nghe Bà An nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

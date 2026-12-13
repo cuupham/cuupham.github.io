@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô mang áo vào chỗ đồ khô. Đường chỉ hơi không đều nhưng mép đã kín. Khi mặc lại, cô cúi nhặt bát mà gấu không mắc; một cái áo dùng được đã trở về tay người mặc, còn tờ cũ vẫn được giữ nguyên cho câu hỏi khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu khâu gấu áo theo mép đang nằm, không để vải bị kéo căng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

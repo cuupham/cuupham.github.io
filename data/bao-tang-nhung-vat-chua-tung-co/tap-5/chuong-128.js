@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra cửa, anh thấy người làm công đang xếp nốt hộp tại chỗ mới do chủ chỉ. Khoảng cạnh hũ vẫn trống. Một chỗ khác đã được dành cho đồ của Kính, còn phần cần cho gốm không phải vay tạm bằng sự lơ đãng của người giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người làm công xếp hộp ở chỗ mới, để trống khoảng cạnh hũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

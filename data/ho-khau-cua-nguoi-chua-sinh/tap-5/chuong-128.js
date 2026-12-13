@@ -25,3 +25,18 @@ export const CHUONG = {
     "Về tới nhà, cậu kể Miên rằng Duyên chọn nguồn kiểm khác, còn phần thức ăn thì không kể. Miên hỏi cậu muốn cơm hay mì. Cậu chọn mì, tự rửa nồi. Lần đầu sau hai cuộc gọi, cậu chịu để một khoảng tối không biết người khác đang nói gì, mà không thấy cần chạy tới giữ họ khỏi rời mạng của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc tự rửa nồi sau khi chọn ăn mì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
