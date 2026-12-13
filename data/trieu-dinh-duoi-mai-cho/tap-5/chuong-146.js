@@ -22,3 +22,18 @@ export const CHUONG = {
     "Trên đường về, anh mua một đoạn chỉ để thay dây buộc tập của mình. Người bán quấn đủ một vòng vào ngón rồi cắt, hỏi anh có cần thêm phần giữ giấy ở kho. Vân xoa đoạn chỉ qua đầu ngón, nói hôm nay lấy từng ấy. Anh buộc tờ đối từ phía sống, kéo cho vừa đủ giữ mà vẫn có thể mở hết mặt giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch146.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi thử chiếc ghế thấp bên cửa kho, chỗ nắng hắt vào mặt bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch146-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
