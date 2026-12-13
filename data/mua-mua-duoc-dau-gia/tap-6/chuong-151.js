@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô đóng tập sau khi phần nguồn trong ca đã xong. Trong bản mới, dòng lượng giao còn trống, nhưng hạn trả lời có người giữ. Bữa tới thuộc quyền người nấu; việc của cô hôm nay là để họ không đặt nồi theo một lời chưa đủ sức mang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đặt bút xuống nghe cuộc gọi về phần đậu khô; Hà Nghi nghe cùng ở trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

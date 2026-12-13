@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối ấy họ ăn sớm để còn dọn phần công ngày mai. Bìa đóng lại ở chỗ Tấn giữ, lịch gặp đã có hai người ký nhận bằng lời. Dư không nhắn gọi thêm ai đến làm chứng cho sự can đảm của thầy. Anh chỉ giữ trống đúng khoảng giờ mình đã nhận có mặt, và để câu khó nằm nguyên trên trang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn cầm bìa chưa mở, hỏi Kính giờ gặp ngay ngoài cổng kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

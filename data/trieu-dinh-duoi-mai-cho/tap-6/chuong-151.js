@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhạn trả chỗ vách cho người đổi vai ngay khi bà gánh đi. Chị lật ghế cũ bên trong mái, để chỗ chân ngấm hướng lên. Đến chiều, Vân xuống nhìn lối từ đầu dốc. Vệt nước đã qua nơi họ đứng buổi sáng, nhưng trên nền cao vẫn nghe tiếng một người hạ gánh trọn vẹn rồi bước đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch151.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn và người bán rau cùng nhấc đòn gánh khi ghế trượt cạnh vệt nước trên dốc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch151-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
