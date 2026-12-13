@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trong kho, lô dải kim loại còn nguyên nhãn chờ kiểm. Ngoài bảng, khoản góp của bà thấp hơn tờ tính buổi sáng, nhưng không có một chữ an toàn nào được mua bằng cách làm nó cao lên. Kha gạch số dự kiến, để số thực nhận đứng một mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa giữ phiếu ở phía mình, chưa đưa lô dải kim loại sang ô hoàn tất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

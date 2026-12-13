@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối, Duyên nhận bản trả qua đường chính thức. Chị đánh dấu nơi nhận yêu cầu thực hiện, không gọi Thoa nhờ nhớ lại một tối khác. Chữ kho chưa rời đầu ra, nhưng lần đầu nó có một đường nối cụ thể để sửa, thay vì đứng trước chị như lời phán của cả thành phố."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách xoay màn hình để Duyên và Miên xem mục phòng số tám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân quay về phía cổng, chỉ mang tới câu hỏi cần gửi thật. Sau lưng cô, bà may đã ngồi lại với bọc của mình. Áo chưa đi một bước nào, nhưng lời hẹn giữ nó đã thôi đòi người khách đứng chờ trong một khoảng dốc không thể qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may gọi xuống dốc, hai tay vẫn giữ bọc áo trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
