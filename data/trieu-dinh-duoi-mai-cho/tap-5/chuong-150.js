@@ -20,3 +20,18 @@ export const CHUONG = {
     "Ngoài ngõ, Nhạn chỉ một người có gánh về phía nền cao để đổi vai. Khuê né vào cửa, cầm ghế một đầu cho chị dịch sát vách. Vân nghe tiếng hai chân ghế đặt xuống, rồi tiếng đòn gánh đi tiếp. Anh mở tờ ra ở nơi mẹ đã chừa, đọc họ tên mình bằng giọng đủ cho một người ngồi cạnh nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đứng giữa lối nhìn về hai mái, thấy người đàn bà ôm thước chờ bên ghế kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

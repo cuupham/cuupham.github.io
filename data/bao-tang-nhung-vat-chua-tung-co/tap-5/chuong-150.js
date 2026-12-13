@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chủ trở lại nhận cửa kho sau họ. Không có món nào lành như chưa từng qua tay người, cũng không có món nào vừa được gọi đủ thay cho phần vắng. Dư theo Tấn ra đường, để ba vật ở lại trên những chỗ đỡ đã có người giữ và mang về xưởng phần câu hỏi thuộc chữ ký của con người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính mở cửa kho vừa đủ và dẫn Dư vào theo lối ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

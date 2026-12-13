@@ -29,3 +29,18 @@ export const CHUONG = {
     "An đẩy nồi canh sang, nhắc anh ăn khi còn nóng. Kha kéo bát lại. Hành lang đã tìm thấy; nơi có thể sống lâu dài vẫn còn phải đi tìm, và trưa ấy anh để con kể trước về con đường cô vừa tự mở cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha xem hai lớp bản đồ dưới ánh đèn, tách đường ray đã thấy khỏi nét nối xa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
