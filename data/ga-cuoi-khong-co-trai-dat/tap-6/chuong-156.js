@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau bữa, An giặt vải còn Kha lau chỗ nước vương. Cô thử luồn tay qua quai đã khô, nhấc vừa đủ khỏi sàn rồi hạ xuống, hài lòng vì đường chỉ không kéo lệch. Bài kế vẫn chưa biết kết quả. Tối ấy, thứ cô mang được bằng sức mình là một chiếc giỏ gọn hơn, và anh để niềm vui ấy đủ trọn một buổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tháo dây, chỉ mép bản lỗi đã mềm; Kha đặt chiếc kẹp xuống bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

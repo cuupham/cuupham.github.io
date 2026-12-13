@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau cuộc gọi, cô giữ lại đúng tin đã chuyển. Chưa có thỏa thuận giữa hai liên minh, chưa có điều kiện chung về mưa. Nhưng một người mua phía Đông đã được hỏi bằng tư cách người mua, không phải đứng sau trạm của mình để chờ người chỉ huy xin hộ mọi câu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi mở tập nguồn khi nhận câu hỏi về điểm nhận hàng từ phía Đông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
