@@ -23,3 +23,18 @@ export const CHUONG = {
     "Họ hỏi tên người giữ khoản chi dự kiến có mặt hôm nào. Chị chỉ đúng buổi đã hẹn và dặn cứ đến chỗ cột. Họ đứng đó thêm một lúc, đủ để nhìn thấy bánh sau chiếc xe kế đi qua vệt phấn đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ba người xem chỗ lõm sau cột, nơi người chờ có thể đứng ngoài đường xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

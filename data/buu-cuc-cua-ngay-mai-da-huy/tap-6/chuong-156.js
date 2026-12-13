@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chị sửa bọc bằng mu tay, tránh phần vừa chạm ghế. Chưa sạch tay, chưa hết khát, nhưng lần đầu từ lúc đổi chỗ chị đã nói ra được một việc ngoài chuyện đi hay ở. Cô gái ngồi chờ bên bà, hai bàn tay mở trên đùi mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ dừng tay trước khi sửa mép bọc sát mặt con, nhận ra mình cần rửa tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

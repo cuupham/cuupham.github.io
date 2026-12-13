@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tờ kê được kẹp lại với dấu gạch còn nguyên. Nó chưa làm chủ đồng ý, chưa trả một khoản nào cho xưởng. Nhưng tối chờ tin đã được trả về đúng chỗ: một tối người thầy muốn có việc, phải tự chịu thời gian ấy, thay vì lặng lẽ đặt nó vào tay người sẽ bị đòi tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch156.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn gạch một buổi khỏi tờ kê; Dư dừng lật giấy ở bàn ngoài xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch156-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
