@@ -28,3 +28,18 @@ export const CHUONG = {
     "Kha tới sau, đặt bát ở phía cô chỉ. Cô không muốn tập thêm trong bữa, để cuốn vở dưới giỏ và hỏi hôm nay có thứ rau nào khác. Anh đi hỏi người chia phần, mang về đúng thứ còn trong suất. Một lời giữ đã tới nơi trong phòng tập; ngoài đó, cô được ăn một bữa mà không phải tiếp tục chứng minh mình đã học được gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đổi sang ghế bên gửi và nhìn mẫu trống để chuẩn bị lượt bàn giao mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

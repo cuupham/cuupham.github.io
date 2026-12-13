@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu nhìn chiếc ghế đã để riêng. Cô lấy mảnh vải buộc ngang mặt ghế để dì thấy chỗ chưa nên ngồi, rồi rửa bát nước khách. Bản nhận sáng nay nằm lại trong nhà, còn việc ngày mai vừa có người hẹn hỏi. Hai điều cùng tồn tại, không điều nào trả xong điều kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chỉ vũng nước trước cửa, rồi cùng mẹ Đào vòng qua mép khô khi Thêu nhìn ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
