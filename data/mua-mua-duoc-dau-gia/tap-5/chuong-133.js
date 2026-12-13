@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bức tường cuối ngày vẫn thiếu một hình. Tại bàn, người nhận ca đã mở đúng bản nguồn mà không gọi cô tới chỉ. Nghi thấy cả hai điều: phần tiện lợi bị mất còn hiện rõ, còn một cách làm ít dựa vào hình treo đã thực sự được dùng. Cô giữ chỗ trống ấy qua đêm, không lấp nó bằng giờ không ai nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận ca tìm bản hình gió ở chỗ tường còn trống rồi quay sang Hà Nghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

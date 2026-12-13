@@ -21,3 +21,18 @@ export const CHUONG = {
     "Sử mang bản nghe của mình đi hong ở cửa. Vân gấp mẩu dòng đưa đá theo nếp cũ. Anh đã để trống một quãng dưới nó, vừa bằng một câu; ra khỏi phòng sổ anh gập quãng trắng vào trong, như người cầm một bì thư còn đợi đúng người để gửi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch133.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân đọc mẩu chép, người giữ sổ đưa miếng kê tới gần đường gấp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch133-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
