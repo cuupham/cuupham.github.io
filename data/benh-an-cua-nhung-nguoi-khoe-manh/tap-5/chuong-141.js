@@ -29,3 +29,18 @@ export const CHUONG = {
         "Anh đặt tờ lên bìa để đi qua sân. Một người đứng ngoài hỏi xem có tìm được bảng chưa. Tâm dừng đủ lâu để trả lời rằng hôm nay họ tìm được cách một tờ khác đã đi vào nơi nhận. Người ấy hỏi vậy có thể mang số mình đang giữ tới đâu. Lần này anh chỉ được cả hai nơi, tùy số đó là số tiếp nhận lời hỏi hay số giao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ đặt dải bìa che phần tên trước khi Tâm và Hảo đối dòng bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

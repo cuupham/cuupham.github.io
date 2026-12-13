@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ăn xong, cô đặt túi ở chỗ dễ lấy cho buổi sau. Bến nhờ khép bớt cửa vì nắng tới chân ghế. Cô làm, giữ lối bên chân trái bà rộng; một ngày hỏi việc không đem tiền về đã có chỗ kết thúc, không cần biến thành lời hẹn kiếm đủ ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đẩy phần tiền vừa đếm qua bàn để góp thêm tới sáng mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

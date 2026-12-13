@@ -20,3 +20,18 @@ export const CHUONG = {
     "Đến lúc giọt cuối rời mái, Nhạn mang cái ghế trở lại dựa vách, giữ nó dùng ở quãng nền chắc. Dưới chỗ ván cũ, dòng nước đã mảnh bằng sợi chỉ. Cô để nguyên đất trống, chỗ bóng ván thường đổ hôm nay đầy ánh sáng, ai tới cũng nhìn rõ phải bước tránh ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn nhìn dòng nước mới vòng qua hòn kê rồi chỉ người gánh tới chỗ nền cao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
