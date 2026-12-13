@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô cất hình cũ cùng các nguồn làm ra nó. Khoảng tường mới ít màu hơn, phía dưới vẫn là những tập có chỗ trắng. Thay đổi nhỏ đã có người dùng thật: một lối tìm thay cho một hướng treo sẵn, với phần công từng bỏ ra còn nguyên trong ngày đã qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên cất bản hình gió cũ vào tập lưu trước mặt Hà Nghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

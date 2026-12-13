@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bữa trưa được nấu sau khi cả hai đã biết có gì trong nhà. Bến nếm, nhờ thêm một ít nước. Thêu làm ngay, rồi lấy hai bát; bên ngoài, buổi chợ tiếp tục mà không cần cô kể hộ phần đường mẹ con Đào vừa đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào nhấc riêng món muốn giữ, để món cần đổi trên mặt bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

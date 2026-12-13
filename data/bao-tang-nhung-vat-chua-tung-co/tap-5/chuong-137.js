@@ -25,3 +25,18 @@ export const CHUONG = {
     "Đến trưa, chiếc bình thường vẫn nguyên ở chỗ thử. Bản đầu nằm trong phần không dùng, không được mang đi như đồ dự phòng kín đáo. Dư rửa tay trước bữa ăn, thấy tay mình không run mà đầu vẫn muốn làm thêm; anh theo thầy ngồi xuống. Một thứ chưa đủ dùng đã được để lại xưởng, và buổi tới sẽ không phải trả giá cho việc giấu nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch137.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ tấm chắn đang nghiêng về phía chiếc bình thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch137-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
