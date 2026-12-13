@@ -25,3 +25,18 @@ export const CHUONG = {
     "Nghi đóng ngăn giấy khi đã xong việc hoãn. Bữa ăn nguội không khiến lựa chọn ra kho thành sai. Nó chỉ nhắc rằng việc có ích cũng lấy thời gian từ một nơi có thật, và người chọn phải trở về trả phần ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân nghe người giữ hàng nói sẽ trả công theo giờ đã nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

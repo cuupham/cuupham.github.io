@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân khép trang nợ hiện tại, mở lại trang chọn. Dòng gạch vẫn đọc được, giúp cô thấy mình đã thử làm sai ở đâu. Cô để nó là một vết gạch trong ngày, không biến nó thành mật mã mở lại những điều mình chưa thể mang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt bút ngang mép sổ và nghe bà may nói về bọc áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

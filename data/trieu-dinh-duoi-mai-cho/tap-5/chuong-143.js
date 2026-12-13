@@ -24,3 +24,18 @@ export const CHUONG = {
     "Qua bên kia bàn, cái ghế của Sử còn ấm khi anh ngồi xuống đọc phần giấy dành cho mình. Cuối tờ, khoảng giải trình vẫn trống, chờ đúng tên người phải chịu trách nhiệm về những câu nối trong đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đặt tờ ghi lần trao trả bên cạnh tờ đối để Sử xem, không kẹp hai tờ vào nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

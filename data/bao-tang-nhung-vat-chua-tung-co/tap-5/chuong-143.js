@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư nghĩ rồi lắc đầu ở phạm vi vừa đối. Anh dọn bàn, để sự khó chịu không hóa thành một công việc làm thêm lén sau lượt trả. Buổi chiều có một việc mới được trả đúng và một người rời xưởng chưa vui hẳn; xưởng vẫn mở, không có món gốm nào phải trả thêm bề mặt để đổi lấy lời khen."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người khách đặt đĩa xuống và chỉ phần trang trí đã bạc cho Dư xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

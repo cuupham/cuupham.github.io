@@ -25,3 +25,18 @@ export const CHUONG = {
         "Trước khi rời cửa, Tâm nghe lần đọc đầu của ca mới. Người đến bàn đem một số đã ghi trên mu bàn tay. Người thay hỏi số đó được cấp khi nào và ở đâu. Anh đi ra sân sau câu hỏi ấy, không nghe được phần người kia trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ sổ đặt ngón tay vào khoảng trắng dưới đoạn ghi ngày giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
