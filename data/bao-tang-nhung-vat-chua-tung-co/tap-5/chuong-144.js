@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư theo thầy đi, không nghe được lời giải nợ. Anh mang theo một câu khó hơn câu bình được cứu: thầy còn muốn khoản công ấy, đã nói trước người có thể trả, và vẫn tự nhận không làm điều mình chưa có điều kiện nhận. Mép bình trong kho không đổi để thưởng cho sự thành thật đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính hỏi về mép bình khi màn hình đặt giữa ông, Tấn và Dư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

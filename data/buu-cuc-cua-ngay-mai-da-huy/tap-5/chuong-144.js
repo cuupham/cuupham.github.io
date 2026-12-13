@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô ngồi sát lưng ghế, nghe mưa mà không tìm tiếng chuông trong từng nhịp. Câu thứ ba không còn chỉ cho cô một cửa. Nó để lại một khoảng thiếu thật, và từ khoảng ấy cô sẽ phải học hỏi người đang có mặt, với câu trả lời chưa thuộc về mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch144.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân để bút yên cạnh sổ, cha cô quay về phía chiếc hộp đã đóng nắp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch144-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
