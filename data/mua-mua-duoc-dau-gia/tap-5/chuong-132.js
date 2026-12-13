@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên chỗ treo, bản hình cũ vẫn có ngày cũ. Cô đặt thông báo dùng bản nguồn hiện hành cạnh nó. Khoảng trống dành cho hình mới khiến bức tường kém gọn, nhưng lần đầu đề nghị đối gió của cô có chỗ lấy thời gian thật. Cô thôi tính buổi tối của người khác như phần giấy còn trắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi xóa tên Duyên khỏi phần đọc kiểm trước khi đưa bản sang bàn thợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

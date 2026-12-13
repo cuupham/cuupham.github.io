@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô chưa thay được câu đang mang về cha. Nhưng chiều nay, khi ông hỏi phải làm gì, cô đã trả lời đúng một việc đang xảy ra, và để câu ấy kết thúc trước khi bắt đầu việc khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân nhấc bọc lên khỏi sàn, còn người mẹ vẫn tự bế con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

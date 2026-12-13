@@ -28,3 +28,18 @@ export const CHUONG = {
     "Quầy vãn, Miên cầm bản nháp đã gạch bỏ vào ngăn lưu công việc. Cô từng muốn dùng chữ đã sửa để làm Duyên bớt lo ngay. Giờ cô giữ hai mốc gửi và thay cách nhau một buổi, đủ để lần sau có người hỏi, câu trả lời không bắt họ tin vào việc giấy tự tới đúng bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kiểm sổ chuyển và thấy ô xác nhận người nhận vẫn trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
