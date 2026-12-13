@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà An nhắm mắt nghỉ, còn người cháu nhìn ra khoảng cửa. Vân đặt túi ở chỗ cha vẫn có lối đặt chân, quai gọn phía trong. Cô chưa có được điều mong muốn nhất; cô đã giữ được một việc có thật khỏi bị mong muốn ấy làm đổi tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mở đúng ngăn túi để nhìn phong bì còn kín mà không rút ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư nhìn bút nằm yên bên trang trước khi đóng sổ. Anh đã qua lượt chuyển mà không chạm gốm thật. Phần sau chiếc bình không còn hoàn toàn là một góc thiếu: nó có một mép cần giữ, một nguồn quan sát mới và một điều chưa biết không được đẩy sang lỗi của người vắng mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn lùi lại sau khi chiếc bình đã nằm yên trên phần đỡ mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

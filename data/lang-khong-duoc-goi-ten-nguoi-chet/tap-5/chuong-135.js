@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô cất bút khi còn thấy được miệng hộp kim. Giấy mẹ vẫn trong bọc Bến giữ; bản của cô ở chỗ riêng ngoài buồng. Đêm sắp tới chưa được giao việc trả lời. Hai người dọn bếp, để phần cửa khép và chiếc thúng vừa tầm tay ở lại với buổi sáng sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến chậm tay một lúc rồi rót nốt muôi canh vào bát khi nghe Thêu nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

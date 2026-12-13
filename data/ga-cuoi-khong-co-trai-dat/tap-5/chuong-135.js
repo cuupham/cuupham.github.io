@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bà không xóa khoản thuê để dành chỗ cho lần sau. Kha cũng không kéo đường liền qua vệt sáng. Anh ghi lời nhận kiểm của chủ đoạn vào dòng kế, cất bản hình rồi về ăn; phía sau khúc quanh vẫn tối, còn chiếc máy đã ở trong kho có người khóa cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên màn hình, máy ga đứng lại trước vệt sáng, mép ngoài của vật vẫn khuất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

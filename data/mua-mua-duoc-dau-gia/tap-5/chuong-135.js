@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô đóng lớp ghép, để hai bộ nguồn trở về hai ngăn riêng. Kết quả nhỏ hơn hình dung ban đầu, nhưng có thêm một điều thật để bỏ: lần này cô không chỉ thấy một mũi tên sai ở Tây. Cả hai trạm đã cùng đọc nguồn ngày mới và chấp nhận thôi dựa vào một hướng chung chưa có căn cứ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt phần ghi của trạm Đông và trạm Tây cạnh nhau, thấy hai hướng gió không giống nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

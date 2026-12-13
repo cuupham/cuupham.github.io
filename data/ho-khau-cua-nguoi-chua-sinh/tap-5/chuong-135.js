@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chị đi kịp buổi làm, vẫn mất tiền xe sáng và công đổi giờ hôm kiểm. Ở cửa, Miên chỉ lại đường ra vì mình vừa định quay nhầm phía hành lang quen. Duyên chờ cô nhìn thẻ đường rồi mới chia tay. Lần này người được xác nhận có chỗ về đã có thể đứng đợi một người khác, dù không ai trong hai người vừa được trả hết những gì đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên nhìn hai bản ảnh kiểm tra được đặt cạnh nhau trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
