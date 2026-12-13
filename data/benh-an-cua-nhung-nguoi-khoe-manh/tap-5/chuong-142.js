@@ -27,3 +27,18 @@ export const CHUONG = {
         "Người đi cùng xe còn đứng ở nơi buộc dây, lấy tay thử lại mối vừa kéo. Họ hỏi có muốn họ tới lần tới không. Người đi hỏi bảo hãy đợi tới khi có tờ cân. Họ ngồi xuống cạnh ghế, lần dây theo từng vòng, dành đủ giờ để đi hỏi bằng việc đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch142.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người giữ đầu dây ở đuôi xe; tấm bìa vừa đặt xuống chiếc ghế còn ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch142-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
