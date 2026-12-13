@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi thu giấy, Dư thấy trang trắng không còn khiến mình sợ như lúc đầu. Nó đã bớt một điều sai: không chứa lời nhận đủ thay cho tiền. Anh cất máy, nhường đường cho chủ lấy bản của mình. Buổi chiều còn một câu hỏi khó hơn, và Tấn chủ động để tờ về lời hứa phục chế ở trên cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính chỉ dòng trả phí, còn Tấn hỏi chuyến giao nào được tính là đã hoàn tất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

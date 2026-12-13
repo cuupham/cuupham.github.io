@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô nói bài đầu chưa đạt. Anh đáp đã nghe, hỏi muốn về ăn hay ghé chỗ lấy chỉ. An chọn ăn; kim chỉ đã có, còn buổi sáng khiến cô đói. Họ đi qua bảng hành lang tới vành đai, nơi nét đường đã được tách đúng nguồn. Trong vở cô vẫn có một ô trống, và lần này cô mang nó về nguyên dạng để ngày mai học cách giữ cho người khác cũng nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An kéo thẻ bài tập về phía mình, chờ bạn học xác nhận phần việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
