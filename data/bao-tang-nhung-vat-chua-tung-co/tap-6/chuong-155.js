@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh gật. Câu trả lời làm chỗ ngồi giữa họ bớt một lời dỗ, chưa làm quan hệ êm. Hũ thường vẫn ở tựa riêng, giấy đã được đưa khỏi vùng làm việc; ngày mai có một vật cần làm đúng và một khoản công phải kê đúng. Họ có thể trở lại cả hai mà không dùng điều này trả hộ điều kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn kéo chiếc hũ ra xa chỗ nước bắn lúc Dư rửa tay; bìa giấy nằm riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

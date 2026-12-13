@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông nhận phiếu giao đã kiểm, cất riêng với tờ hỏi cá nhân. Sáng nay không ai chữa được ký ức cho ông, nhưng một người chưa nghe chuyện ở hiên vẫn nhận được đúng ca. Ông rời bàn muộn hơn, mang theo phần công đã trả và nỗi sợ chưa hết, không để người sau trả tiếp bằng một lần chờ nhầm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch155.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đặt bản phân ca mới cạnh bản cũ để đối lại dòng thay người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch155-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
