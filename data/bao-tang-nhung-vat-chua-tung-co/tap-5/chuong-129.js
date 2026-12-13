@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ra bàn ngoài, Tấn ngồi xuống nghỉ. Hũ ở chỗ đỡ mới có chủ nhận, kê vừa rời được để riêng để còn ghi, chưa bỏ đi. Dư uống nước cạnh thầy, biết mình vừa đi qua một lượt tay thật mà không cần tự thêm bàn tay của mình vào để được có mặt trong kết quả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch129.webp",
+  "width": 1290,
+  "height": 720,
+  "alt": "Dư ngồi uống nước cạnh Tấn ở bàn ngoài sau lượt chuyển hũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch129-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
