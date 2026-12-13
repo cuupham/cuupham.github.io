@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô gập tập khi đến giờ nghỉ. Ngoài chỗ treo cũ, tờ đường tìm vẫn ở đó cho người cần mở đúng ngày. Chặng gió lệch khép lại; không phải vì mọi mũi tên đã cùng chiều, mà vì cô đã trả lại cho từng quyết định đúng phạm vi và cái giá của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đặt phần ghi chép phía Tây lên bàn để cùng Hà Nghi và Tuân rà lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

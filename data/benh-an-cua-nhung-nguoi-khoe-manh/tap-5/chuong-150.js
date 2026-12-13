@@ -24,3 +24,18 @@ export const CHUONG = {
         "Anh về phòng, nơi Hảo đang đặt bìa vào ô đã ghi. Bà đưa anh bản đã xếp xong để thấy lời của bàn lập sổ vẫn nằm nguyên cạnh phần đã đối. Anh trả bản ở đúng chỗ. Qua cửa, quầy vừa giao máy cho người tiếp việc, và người ấy đã kéo ghế ra cho lượt tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm giữ cửa để hai người cầm giấy hẹn tự vào quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
