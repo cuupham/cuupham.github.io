@@ -24,3 +24,18 @@ export const CHUONG = {
     "Về nhà ông đặt tờ hẹn cạnh chỗ để chìa. Giờ giao sau chuyến đầu có lẽ quá sát giờ đã hẹn. Ông đã có quãng nghe máy do mình chọn. Sáng mai, trước khi chốt người thay, ông sẽ gọi hỏi còn cách nào tới trong mốc bác sĩ đã ghi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý nhấc ca nước sang một bên để khỏi đổ lên mẩu giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

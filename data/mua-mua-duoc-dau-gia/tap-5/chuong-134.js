@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau cuộc gọi, cô ghi lời mời riêng vào phần chờ xác nhận trên lịch cá nhân. Không có phiếu tiền, ảnh mầm hay nguồn gió Đông đi kèm nó. Cô rửa đồ ăn của mình, nghĩ tới món trứng sắp làm. Điều chưa biết về ngày gặp còn đó, nhưng món cô muốn mang lần này đã có tên, và cha đã được nghe câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi bật cười khi cha nhắc cô chọn món cho buổi gặp tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

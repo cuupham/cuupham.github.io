@@ -21,3 +21,18 @@ export const CHUONG = {
     "Chiếc khăn nhẹ hơn một đồng khi người cạnh gáo buộc nó vào thắt lưng. Ông đứng tránh một người đang ôm hũ qua cửa. Người ấy đánh tiếng nhờ giữ cánh cửa cho khỏi bật, ông đưa khuỷu tay chặn lại, đứng yên tới khi cái hũ đã qua khỏi ngạch."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch134.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đỗ Vân nhấc xấp giấy, người cạnh gáo khép tay quanh góc khăn đựng tiền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch134-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
