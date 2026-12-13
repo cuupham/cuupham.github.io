@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bến gọi cô ăn đúng bữa, giọng ở ngay gian ngoài. Thêu đáp rồi bước ra. Ngày mai có một người được mời tới nhận đúng một phần lời; hôm nay, hai dì cháu đã thu xếp được chỗ ngồi và phần thời gian mình chịu dành, không gọi thêm ai vào làm cho cuộc gặp có vẻ đủ đầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chờ ông Sản đặt ghế xuống ngoài từ đường rồi ngỏ lời mời sáng mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ra đến bậc, họ bỏ tờ quầy vào ngăn ngoài rồi bước xuống thử xem nó có tuột khi đi nhanh. Tờ giấy cọ vào hai mẩu ngắn hơn, tiếng sột soạt đủ nghe. Họ quay lại hỏi giờ quầy đóng máy để còn tính đường về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới giữ mép mẩu giấy khỏi quăn, còn tờ bác sĩ vẫn gập trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

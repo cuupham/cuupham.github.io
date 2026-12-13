@@ -29,3 +29,18 @@ export const CHUONG = {
     "Vân để câu ấy thuộc về người mới thử, không biến nó thành tiếng gọi mình. Bàn chân trong chiếc giày nới vẫn rát, còn người cần đổi tư thế đã tìm được một bàn tay có quyền trả lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân dừng cạnh ghế khi gót cọ vào giày; Tần nhìn xuống chân cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

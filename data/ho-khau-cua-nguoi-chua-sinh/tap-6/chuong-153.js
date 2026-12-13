@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên chào trước. Định ngồi ở trạm thêm một phút, cất tấm thẻ mới cùng bản cũ, không thử đi trước người đang mua nước chỉ để xóa câu chưa làm được. Buổi tập khép lại ở một điểm dừng có tên; căn nhà vẫn ở xa hơn, và ông đã giữ được quyền nói hôm nay tới đây thôi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch153.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định dừng ở mép đường và ra hiệu cho Miên khoan bước tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch153-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
