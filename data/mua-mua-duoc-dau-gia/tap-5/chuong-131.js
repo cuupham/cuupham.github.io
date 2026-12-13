@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô chép câu hỏi nhỏ hơn vào đầu đề nghị mới. Hôm nay có thêm một đoạn nguồn thật, đủ làm một lời hứa về hướng ổn định khó giữ hơn. Nó chưa đủ mua cho cô một lời giải về mùa. Khi tắt góc làm việc, cô để ba lần đọc đứng riêng, không bắt hai lần giống nhau nuốt mất lần còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kéo tờ che ra để xem đủ ba lần đọc gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

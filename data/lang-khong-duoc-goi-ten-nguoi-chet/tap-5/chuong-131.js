@@ -27,3 +27,18 @@ export const CHUONG = {
     "Mấy dòng có dấu gạch ở mép. Cô chưa hiểu dấu đó tính vào phần còn hay phần đã giao. Người bán kéo ghế, ngồi xuống giải thích; Thêu đặt bọc dưới chân và nghe, buổi tìm việc đã chuyển thành một việc cần hiểu cho đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu tách phần tiền còn dùng cạnh rá khỏi phần tiền đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

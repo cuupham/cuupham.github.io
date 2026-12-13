@@ -30,3 +30,18 @@ export const CHUONG = {
     "Người thu nhận lịch trao đổi riêng ngày mai rồi về bộ. Duyên không giữ họ bằng một lời nhờ ở lại uống nước. Chị bưng cốc lên, thấy tay mình run sau cả buổi cố nói đủ. Căn phòng đã được nhìn khi có người trở về; chữ kho vẫn cần một người chịu giải thích bằng phần việc chính họ đã làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên tra chìa vào cửa phòng khi người kiểm đứng lùi một bước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -30,3 +30,18 @@ export const CHUONG = {
     "Anh ngồi xuống. Lần đầu từ khi xóa mũi tên, khoảng trắng có một nơi để gửi câu hỏi tới, dù chưa có một mét ray mới nào được phép tô liền. Trên bảng ngoài cửa, lời không cử người đoàn xuống đoạn khuất còn nguyên, đủ lớn để người đi lấy nước cũng đọc được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch131.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giữ ngón tay trước chỗ nét liền kết thúc khi hỏi ai sẽ nhận việc thu hồi máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch131-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
