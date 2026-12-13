@@ -25,7 +25,7 @@ export const CHUONG = {
 
 CHUONG.minhHoa = {
   "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch129.webp",
-  "width": 1290,
+  "width": 1280,
   "height": 720,
   "alt": "Khuê xách chiếc thúng không từ dưới bậc lên chỗ khô.",
   "variants": [
