@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư ghi lời hẹn rồi trả bình thường về giá xưởng bằng lượt tay mình làm được. Anh đã đỡ được vật ấy, nhưng cái sợ bên bình thật chưa vì thế hết. Điều mang tới kho sáng sau là một chỗ đứng đã bị loại và một câu hỏi có thể đo, không phải giấy chứng nhận rằng tay anh hay tay thầy chắc chắn sẽ đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lùi khỏi chỗ đứng khi miệng bình thử quét qua khoảng tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

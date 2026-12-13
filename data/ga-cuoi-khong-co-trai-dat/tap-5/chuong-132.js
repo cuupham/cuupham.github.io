@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kha cầm thìa lên. Lượt khảo sát đã có tiền thực trả, còn phần tối nay phải tính bằng một tờ khác. Anh ăn hết bát trước khi ra sân, để món nợ tiếp theo không bắt đầu bằng một bữa bỏ dở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha trả bó nhãn vừa rơi vào ô chưa đối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

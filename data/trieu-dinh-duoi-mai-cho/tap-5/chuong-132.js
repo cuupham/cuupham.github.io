@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ván đã trống khi Nhạn quay lên. Cô nhặt đầu dây đem ra thử về cuộn lại. Chỗ nan bị móc cắn vẫn nằm trong trí cô, vừa bằng một đoạn móng tay. Chịu phí một lượt có khi chỉ để cứu chỗ nhỏ ấy, còn bà đã tìm được cách giữ nó cho lượt về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch132.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn đỡ vành thúng để người bán tự rút chiếc móc sắt ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch132-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
