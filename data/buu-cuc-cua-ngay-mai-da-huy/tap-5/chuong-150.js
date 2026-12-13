@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cha gật, rồi nhắm mắt nghỉ. Hộp ở trong tầm ông vừa nhìn, lối chân trước mặt còn trống. Vân ở lại cùng một buổi chiều chưa hứa sang ngày khác, giữ ba câu vừa chọn và trả phần còn lại về những người vẫn có thể đáp lời cô hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân mang giày lại, ngồi yên bên cha và để lối đi thông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

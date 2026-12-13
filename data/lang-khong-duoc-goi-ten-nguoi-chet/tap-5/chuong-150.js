@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi rời lối quen, Thêu sờ bọc giấy qua lớp vải. Tên trên bản chép là tên mình, còn người cầm túi đang đi bằng buổi sáng của chính mình. Mẹ chưa bước ra từ một hàng chữ; dì ở lại với bữa đã tự tính. Cô mang phần biết được đi tiếp, để điều chưa biết còn nguyên chỗ, không ngoái về chờ tiếng nào cho phép."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến tự đứng dậy trước cửa buồng, Thêu đứng lệch lối để đỡ dì khi cần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

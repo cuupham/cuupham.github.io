@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ mở hộp cơm. Ở căn bếp khác, Duyên để ít canh như bạn muốn; ngoài hiên dì Sương đã thu ghế vào để đóng cửa. Những chỗ ngồi vẫn có thể được chọn lại, không ai phải để tên mình ở đó suốt đêm mới được tính là một người từng giúp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch150.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên để bó rau dưới chân bàn và đọc bản kết quả ở mặt bàn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch150-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
