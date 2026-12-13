@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi trưa, cô cất tiền thành những phần vừa tính và mang rá đi rửa. Chuyến huyện đã có một buổi định đi, một khoản chịu mất được nếu không tìm ra việc. Khi ngồi ăn cùng dì, cô không kể nó như một tin vui đã thành, nhưng thôi giấu lựa chọn ấy trong chữ nếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chia riêng tiền đường và khoản góp bữa ăn trên mặt bàn trước mặt Bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

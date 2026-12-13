@@ -20,3 +20,18 @@ export const CHUONG = {
     "Khi mấy người đi, chị bán cá còn ở lại hỏi mua gì trên đường về vừa một đồng. Người em chỉ phía rổ củ, rồi bước xuống đầu dốc cùng chị. Vân từ bàn nhìn họ tách nhau, người em đang đưa hai bàn tay rỗng lên sửa vai áo, qua đúng nơi khi trước anh đã phải giữ một đầu đòn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở đầu băng, người em rút một sợi lạt còn mềm đưa người bán chõ buộc lại biên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

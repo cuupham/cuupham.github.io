@@ -23,3 +23,18 @@ export const CHUONG = {
         "Mấy hôm trước anh đã phải chờ người quay lại để sửa một đoạn chữ. Hôm nay anh giao bản quầy từ tay này sang tay khác rồi về chỗ máy. Hảo ở lại đợi chính người bàn lập sổ xác nhận bản trích đã nằm ở chỗ vừa ghi, sau đó mới khép ngăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo trở về quầy chỉ với chiếc bìa rỗng, vừa lúc Tâm định đi tìm bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

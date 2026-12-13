@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ra cửa, họ đứng dưới bóng mái hiên. Người đã hẹn tới, Định tự nói hôm nay muốn đi thêm đoạn nào. Miên chào rồi dừng, để ông giữ cuộc thỏa thuận của mình. Tờ hỏi hướng dẫn còn ở túi cô, chưa có thủ tục nào biến ông thành người phải giao chìa khóa nhà cho người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định mở lại sổ bàn giao khi người nhận nhắc còn ô chưa ký và túi chìa chưa đối xong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
