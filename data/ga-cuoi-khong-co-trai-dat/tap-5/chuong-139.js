@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô muốn nghe lần này đã thấy gì, không hỏi có chỗ ở chưa. Kha kể khúc quanh và khe nối, rồi nói máy đã về kho. Cô đưa khăn khô cho anh, tự rửa bát mình; tiếng nước chảy lấp khoảng anh từng dùng để nói thêm những điều hình chưa chứng minh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn khe nối sẫm hiện ngang phần nền xám sau khúc quanh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

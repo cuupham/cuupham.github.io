@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa, khách nhắc mình không nhận lời thứ ba. Người phụ trách đáp đã nghe, cho các việc còn chờ trở lại bàn. Bà An ngả lưng, cháu giữ túi trên đùi, hai người cùng ở lại với những câu chưa gửi mà không lấy chúng làm lỗi của nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch139.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An nói nhỏ với cháu và Vân, không đọc tờ giấy ra cả sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch139-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
