@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ông gấp tờ rời vào trong bìa. Sau đó ông quay ra cửa lấy chiếc ghế vào trước khi nước từ mái bắn tới chỗ chân ghế. Ông để nó cạnh đôi dép đi quãng đường ngang, chừa một lối đủ rộng để sáng hôm ấy cầm cả bìa bước ra. Trước khi vào nhà, ông nhìn lại lối đi một lần nữa để sáng hôm ấy không phải dừng giữa cửa mà tìm dép."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lý vừa nghe máy vừa ghi lại giờ tới và hạn báo lại trên tờ rời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

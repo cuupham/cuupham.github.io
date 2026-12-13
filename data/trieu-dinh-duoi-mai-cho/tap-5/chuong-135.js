@@ -22,3 +22,18 @@ export const CHUONG = {
     "Cậu đem chỗ mẫu còn lại về, hỏi u khi nào được dùng bếp. Từ ngõ nhìn xuống, ván đổi vai vừa hửng một vệt nắng sau lưng người gánh nồi. Cậu đi xa thêm vài bước mới buộc lại gói, để người tiếp theo còn có cả quãng sáng ấy đặt chân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch135.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn giữ hai mẫu hạt Khuê vừa trao, mỗi mẫu một lòng bàn tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch135-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
