@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dì gật, nhờ cô lấy bát trước khi tay còn vướng vải. Thêu làm, đặt bát gần bên phải bà. Tối nay cô ở nhà với một phần tiền hữu hạn và một câu trả lời chưa dễ chịu, nhưng không có người nào đang đợi cô tới làm điều mình chưa từng nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nói với người tìm việc ở chợ rằng cô có thể xem bản chép lúc còn sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

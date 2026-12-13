@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô gật, cất sổ về phía khô. Tin đường đã có người nhận mang có điều kiện, chưa đến Hạnh. Phần thư của bà vẫn có chủ đang ngồi đó, và một kênh vừa tìm được không có quyền đổi tiếng riêng thành lời công cộng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch138.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ cửa gian, Vân hỏi người khách dưới cổng có nhận mang tin đường không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch138-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
