@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tâm cất bản nháp có chữ mất vào dưới. Anh đọc bản mới từ đầu, lần này không vấp ở chỗ hai người cùng dùng một chữ cho hai việc khác nhau. Câu của anh không còn gọn như trước, và chính sự kém gọn ấy làm anh yên tâm hơn: người đọc sau sẽ phải dừng lại đúng chỗ bằng chứng dừng, thay vì đi qua một chữ mất rồi tưởng mọi đường đều đã khép. Tới dòng cuối, cả hai đường về nguồn còn nằm trong tầm mắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch128.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm cất bản nháp xuống dưới rồi đọc bản mới từ đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch128-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
