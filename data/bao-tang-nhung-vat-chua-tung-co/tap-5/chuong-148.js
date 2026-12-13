@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trong xưởng, cửa ngăn mẫu chưa nung vẫn đóng. Ngoài kho chủ, bát, bình và hũ có những điều kiện ở tạm đã thực hiện, không có tên bảo tàng dán hộ trên giá. Dư thấy hồ sơ có thể làm đúng một việc nhỏ mà không mở cánh cửa lớn nào: giữ người đọc sau khỏi tưởng ba khoảng quan sát khác nhau đã là một bộ đầy đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đối riêng ảnh mép bình và ảnh vùng hũ trước khi gửi phần cập nhật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

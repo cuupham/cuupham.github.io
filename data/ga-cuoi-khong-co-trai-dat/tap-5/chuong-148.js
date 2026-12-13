@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha đứng trước nét nối mới, không gọi nó là đường về nhà. Lần đầu hành lang tới vành đai có cả một đầu nhìn được và một đầu hiện tại được nhận; bước kế không còn là đoán nó đi đâu, mà là tìm cách nhìn xem phía ấy có thể đón người như thế nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch148.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha dò bản tuyến trên bàn kế khi người trực đối mã.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch148-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
