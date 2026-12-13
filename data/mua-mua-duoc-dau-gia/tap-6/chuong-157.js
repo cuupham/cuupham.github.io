@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi viết phần tin được giữ rồi cất đi. Việc ngày mai chưa xong. Hôm nay, một giờ ở kho đã thôi được chào như thứ có thể mua hết bằng tên phía mình, và người chọn cách chào ấy biết chính khoản thu nào của mình sẽ ít đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đang tính giá việc mới thì nghe đề nghị giữ riêng một khung giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

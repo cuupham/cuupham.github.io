@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tin nhắn của Kính tới lúc hai người vừa ngồi xuống. Chủ nói có thể tìm một khoản thanh toán nếu ngày mai chốt việc cũ gọn. Tấn đọc chậm, không gửi lời nhận ngay. Chiếc hũ đã được trả về tay khách trong một cuộc giao đủ rõ; chính sự rõ ràng ấy khiến hai chữ “chốt gọn” trên màn hình cần được hỏi tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn chỉ chỗ đã sửa trên chiếc hũ cho khách xem; Dư giữ miếng lót khỏi xê.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

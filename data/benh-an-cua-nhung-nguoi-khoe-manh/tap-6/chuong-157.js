@@ -23,3 +23,18 @@ export const CHUONG = {
     "Họ khiêng xong khi đường đã vắng xe khách. Tiền phần ván nằm gọn trong một lòng bàn tay. Họ cầm theo tới đầu dãy hàng, đi bộ về bằng lối đã chỉ hôm trước. Hôm nay họ đã được hỏi về đúng chỗ cần người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ cổng ghi giờ, còn người mới đứng chờ bên cột ngoài lối xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

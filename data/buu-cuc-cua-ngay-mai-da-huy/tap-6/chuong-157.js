@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi cô gái ngồi ổn, chị mẹ đứng lên lần nữa. Chị nhìn quãng tới nước, rồi nhìn con: “Tôi rửa xong sẽ về đây.” Lời ấy có một nơi để trở lại, không còn chỉ là mong tay mình sạch hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch157.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ chỉ chỗ đỡ đầu và thân con; cô gái tập tư thế với hai tay không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch157-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
