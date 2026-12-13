@@ -29,3 +29,18 @@ export const CHUONG = {
     "Mảnh bao không còn dưới gối đỡ. Cái giá của buổi kiểm là giờ công bảo dưỡng đã dùng, không phải một bàn tay bị đưa vào chỗ tối. Kha gửi yêu cầu nhận lượt máy tới, lần này kèm được mặt dưới đường nối mà hôm qua hồ sơ còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa tay tới nút gọi nhưng chưa bấm khi thấy khoảng tối trên màn hình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

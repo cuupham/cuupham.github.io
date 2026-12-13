@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bà buông tay, quay về phần vải của mình. Thêu dọn chỗ kim còn sót trước bữa, để cổ tay áo ở đúng kích thước một người đang sống. Giấy cũ trong bọc không bị lấy làm số đo, còn giúp đỡ của dì đã có việc riêng để được nhớ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch143.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu cởi áo ngoài và ngồi ở gian sáng để khâu lại cổ tay áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch143-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
