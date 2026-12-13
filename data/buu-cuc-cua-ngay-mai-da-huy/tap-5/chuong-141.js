@@ -27,3 +27,18 @@ export const CHUONG = {
     "Vân tựa lưng, thôi nhìn bàn tay trống như một lời buộc tội. Cô đã từ chối một người đang cần và người ấy vẫn đang cần. Câu cô sẽ chọn mang qua sáng khác phải chịu được điều này, nếu nó còn muốn dùng cho người thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi lại, nói chưa thể giúp giữ lồng thêm một lượt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi khóa tủ, Miên đặt phiếu nhận cạnh bản đề nghị vừa chuyển. Cả hai cùng có ích: một tờ chứng minh giấy đã tới, một tờ giữ việc chưa xong khỏi bị đánh dấu xong. Cô kiểm thẻ đường trước khi ra bến, ngón tay vẫn vụng khi gài khóa. Sáng mai cô sẽ hỏi căn cứ đang được dùng, thay vì xin thêm một dấu nhận giống hệt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch141.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dùng kẹp giữ mép phiếu theo dõi; vệt giấy than lem sang kẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch141-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
