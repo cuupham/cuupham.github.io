@@ -29,3 +29,18 @@ export const CHUONG = {
     "Kha đem bản đồ tới bảng, đặt nét liền đúng điểm kết quả được nhận. Qua khe nối, nét ngắt còn nguyên. Anh ghi tên nơi đã nhận yêu cầu kiểm cạnh nó, rồi trở vào khi An gọi xem sợi chỉ có làm giỏ vướng giá không; tối nay câu hỏi ấy đã ở ngay trong tầm tay hai người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An nhích sang nhường chỗ cho Kha, bản khảo sát vẫn gấp dưới khuỷu tay anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

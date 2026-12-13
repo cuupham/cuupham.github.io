@@ -21,3 +21,18 @@ export const CHUONG = {
     "Buổi ấy không có cây nào qua cửa. Nhạn vẫn phải chèn miếng kê chân ghế vì sau lần dịch chỗ, ghế của u ngồi lắc. Cô thử sức trên mặt ghế một lần, đưa lại cho bà rồi xách mẩu giấy ra vách, đo bằng mắt chỗ người gánh đã đứng chờ mình cuốn dây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch140.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ đưa sợi dây vào dấu mộng trên cây gỗ để Nhạn nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch140-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
