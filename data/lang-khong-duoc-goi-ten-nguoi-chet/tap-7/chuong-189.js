@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tới lúc dọn bữa, Bến nhờ Thêu đọc lại đúng dòng chưa có ngày ghép. Cô đọc, bà gật rồi bảo thôi để đó. Buổi chiều khép bằng một lời chưa thuê được nói rõ, chiếc ghế vẫn xước, còn mong muốn của dì không bị xếp theo nó vào chỗ đồ bỏ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt chiếc rá đã vá xuống; Bến nhìn chiếc ghế xước cạnh tường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
