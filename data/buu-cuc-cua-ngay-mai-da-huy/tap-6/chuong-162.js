@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cha đang nhắm mắt nghỉ. Cô để ông nghỉ, nghe rõ tiếng người phụ trách đổi chân cạnh bàn. Giá của một chỗ khô tiếp tục được trả ở đó, không mất đi vì người ta đã nói đúng về nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đứng thử cạnh ghế, một tay đặt lên lưng ghế; người mẹ vẫn giữ con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
