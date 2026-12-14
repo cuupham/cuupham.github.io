@@ -13,10 +13,46 @@
   inset: 0;
   overflow: hidden;
   background: #211b35;
+  container-type: size;
+}
+.portal-scene:not(.has-art) {
+  background:
+    radial-gradient(ellipse 40% 5% at 50% 86%, #180d2f99, transparent),
+    radial-gradient(ellipse at 54% 52%, #a36449, #492e4b 44%, #211b35 82%);
 }
 .portal-landscape, .portal-poster, .portal-scene canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .portal-landscape { object-fit: cover; object-position: center; }
 .portal-poster { inset: auto auto 14.5% 50%; width: auto; height: 55.5%; translate: -50% 0; object-fit: contain; }
+/* Match the camera in portal-scene.resize even while the module is in flight.
+   The rig is registered at the planted foot (508,1515), on garden row 822. */
+@supports (width: 1cqw) {
+  .portal-scene:not(.has-art) > :is(img, .hand-target) {
+    --world: max(100cqw / 1672, 100cqh / 868);
+    --sky: min(50cqh - 507 * var(--world), 100cqh - 846 * var(--world));
+    --foot: calc(var(--sky) + 822 * var(--world));
+    --rig: min(.345 * var(--world), (100cqh - 58 * var(--world)) / 1515);
+  }
+  @media (max-width: 980px) and (orientation: portrait) {
+    .portal-scene:not(.has-art) > :is(img, .hand-target) {
+      --sky: calc(100cqh - 941 * var(--world));
+    }
+  }
+  .portal-scene .portal-landscape {
+    inset: var(--sky) auto auto 50%;
+    translate: -50% 0;
+    width: calc(1672 * var(--world));
+    height: calc(941 * var(--world));
+  }
+  .portal-scene .portal-poster {
+    inset: calc(var(--foot) - 1515 * var(--rig)) auto auto calc(50% - 301 * var(--rig));
+    translate: none;
+    height: calc(1518 * var(--rig));
+  }
+  .portal-scene:not(.has-art) .hand-target {
+    --hand-x: calc(50% - 244 * var(--rig));
+    --hand-y: calc(var(--foot) - 1031 * var(--rig));
+  }
+}
 .portal-scene canvas { display: block; opacity: 0; }
 .portal-scene.has-art :is(.portal-landscape, .portal-poster) { visibility: hidden; }
 .portal-scene.has-art canvas { opacity: 1; }
