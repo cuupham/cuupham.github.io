@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kha nhận phần lau bàn, để An cất bản của cô vào bìa. Cảng đã có một chỗ việc dành cho con với những điều kiện rõ; chuyến tàu của anh vẫn phải đi tìm đủ căn cứ cho tám trăm người. Trong bữa, anh không mở bản đồ lên cạnh tờ thỏa thuận. Hôm nay cô được nhận vì phần cô đã học và tự muốn làm; anh có thể vui cùng con mà chưa cần quyết định con sẽ ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người quản ca chỉ phần giờ làm ban ngày trên tờ điều kiện để An cân nhắc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
