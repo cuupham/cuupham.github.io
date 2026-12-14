@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ba bát nước đã vơi không bằng nhau. Thêu rót thêm cho khách sau khi hỏi, để câu hỏi còn đó trên một mặt bàn bình thường. Ba người đã nói ba phần không khớp thành một lời miễn lỗi; người nghe vẫn có quyền không hài lòng, và buổi gặp chưa vì thế phải sinh thêm một người có tội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nói phần mình đã đọc, trước mặt Bến, Sản và người khách, không mở sách hay giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

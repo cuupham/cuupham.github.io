@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tấn nhận phải bàn quyền chuyển phần liên quan, không để chủ duyệt lại cảm giác của mình. Dư thu ghi chú, thấy một khác biệt đã được giữ sống tới cuối buổi: chủ có câu của chủ, thầy có câu của thầy. Anh không phải ghép chúng thành một giọng thuận tai để tin rằng cuộc gặp đã tiến được một bước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn tờ giấy Tấn mang tới buổi đối ở bàn ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
