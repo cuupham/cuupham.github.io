@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô ngồi xuống, nghe dì nhẩm lại những phần đã chọn. Tiền chở lần trước vẫn mất, phí xem hôm nay cũng mất thật; không khoản nào bảo đảm ghế sẽ dùng được. Nhưng sáng mai nó có chỗ được nhận và giới hạn việc phải hỏi chủ trước khi làm tiếp, không còn là một mong muốn cháu phải tự đoán mỗi lần bước qua."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ xoay chỗ mộng ra sáng để Bến nhìn, còn Thêu chỉ giúp giữ ghế lúc cần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
       "Trên ghế xe, bà thử đưa tay tới chỗ chai nước sẽ để. Chị đi cùng hỏi bà muốn chai dựng ở đâu để khỏi lăn. Họ tìm được chỗ bà tự với tới trước khi người lái khép cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đi cùng ngồi xuống cạnh bà ở đầu dãy để nghe bà hỏi về chỗ xe tạm dừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
