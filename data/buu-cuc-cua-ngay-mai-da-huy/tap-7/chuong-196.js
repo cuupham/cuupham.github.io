@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hạnh nhường phần nền khô cạnh quầy. Cháu bước vào, lần đầu thả vai sau cổng trường. Tờ riêng chưa được trao, nhưng người nhận nó đã có mặt trước mắt; cô không còn phải gửi một câu hỏi vào hình người mờ sau kính."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giáo giữ chiếc cặp đã xước trước ngực, còn cháu bà An đứng đợi cạnh cổng sắt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

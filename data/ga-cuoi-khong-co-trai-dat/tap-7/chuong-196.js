@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước lúc đặt bát, Kha thấy khăn đã được vắt, dưới bồn không còn nước. Việc ấy nhỏ hơn một bản phương án, nhưng con đã tự làm trước khi đi. Anh để túi móc lại cạnh bìa của cô, không cần hỏi cô có nhớ tên người phụ trách vừa gặp không; cô đã biết câu tiếp theo mình muốn gửi cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi Kha đến bàn hỗ trợ, An tự đọc lại những điều người trực vừa giải thích.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
