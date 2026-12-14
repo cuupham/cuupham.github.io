@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chỗ chân cầu thang đã được trả lại cho người dùng hiện tại. Một người mang vừa nói không và được rời đi mà không mất phần đã làm. Với Hạnh, đó là kết quả đủ cụ thể để giữ, dù chiều hôm ấy chưa đem lại câu chuyện gọn hay món tiền chị muốn có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang dừng bên kiện đồ ở chân cầu thang, chưa nhấc kiện lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
