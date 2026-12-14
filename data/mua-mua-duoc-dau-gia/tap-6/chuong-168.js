@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đứng dậy nhường chiếc ghế cho Duyên nghỉ giữa phần việc đã xong. Lần đầu từ hôm nhận thư, nó được dùng đúng như một chiếc ghế, không phải bằng chứng rằng một trạm còn phải giữ nguyên mọi vai trò."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi xoay chiếc ghế về phía cửa khi nghe Tuân từ chối chuyển về trạm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

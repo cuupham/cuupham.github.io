@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bách mang phần tổng hợp sang bàn trong. Miên về đúng lịch quầy còn lại. Định chờ người đã nhận chuyến ở biển ngoài sân, nhìn tờ nhắc giờ về của mình. Một ô đã thôi mang tên người bị đoán là sẽ giúp; để giữ nó đúng, những người còn lại phải thật sự trả giờ và làm tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách gạch tên ghi tạm trên tờ phân việc rồi ký vào chỗ sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

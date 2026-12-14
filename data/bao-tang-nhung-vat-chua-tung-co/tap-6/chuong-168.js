@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đến trưa, họ trở lại bàn đồ thường. Dư làm phần đã nhận trong khi Tấn cất bìa chuẩn bị ngày mai. Anh vẫn có thể hỏi thầy thêm, vẫn có thể phải sửa một điều mình không thấy; sự vắng mặt ngày mai chưa miễn phần của anh. Nhưng lời tự nhận đã có đường tới hồ sơ bằng tay người viết, không cần đi qua học trò để trở thành lời có thể nói ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn tự viết tên người gửi trên bản tường trình, Dư ngồi ở bàn bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

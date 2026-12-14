@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô nhận rồi để yên. Những người tiền nhiệm vẫn chưa có phần việc được chứng mới, còn ba người sống đã bớt được một cách lẩn sau nhau. Buổi gặp kết thúc trong sáng chiều; không ai phải gọi thêm một tên khi tối tới để chứng rằng mình đã dám nói thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến nhấp nước rồi nói rằng lời mình nhớ chưa đủ để xác định thứ tự chuyện cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

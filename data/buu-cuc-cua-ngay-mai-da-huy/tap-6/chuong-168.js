@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người tới hỏi tiếp dừng ở đầu mở, gọi phụ trách trước khi kể. Ông ngồi cạnh bàn nhắm mắt lại. Lần này giọng đáp nhỏ hơn, đủ cho người hỏi, không bắt ông gánh cả gian chỉ vì đã tìm được nơi đặt ghế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách gấp lại phần giấy có các ghi chú riêng cạnh người đang ngồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
