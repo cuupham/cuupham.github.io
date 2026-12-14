@@ -25,3 +25,18 @@ export const CHUONG = {
     "Không có lời hẹn chắc sẽ lấy được biên nhận mất tích. Dư mang bản chép rời bàn, cảm thấy một đầu đường đã có chỗ đặt nhưng chưa có bánh xe nào nối vào. Việc hữu ích nhất sáng nay là chủ nhận đi hỏi từ lời mình đã gửi, thay vì để đội xe hiện tại mang hộ một quá khứ chưa nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính giữ điện thoại để Hạnh và Dư đọc yêu cầu nhận ba món; Hạnh hỏi ai đã được giao chở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến giờ ăn, Vân nhắn đã nhận đường theo dõi câu hỏi tiền, không cần cô gọi lại. Miên trả lời ngắn rồi đặt máy xuống. Trên phiếu nhận, phần trả lời có đầu mối nhưng chưa có ngày hẹn cụ thể. Cô soạn thêm câu hỏi qua đường nhận chính thức, giữ riêng khỏi đề nghị nguồn mới: tới mốc nào nơi đang giữ việc sẽ trả lời về khoản gia đình đã tự trả? Bữa cơm được cấp ngày mai không thể trả lời thay số tiền người ta bỏ ra hôm trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giúp cha mặc áo mới có đường chỉ xanh, còn Miên giữ mép rèm để lấy sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
