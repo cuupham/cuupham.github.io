@@ -32,8 +32,7 @@ const guideElbow = [499,419];
 const guideWrist = [444,510];
 const guidePalm = [432,553];
 const freeShoulder = [446,345];
-const freeElbow = [422,572];
-const freeWrist = [404,695];
+const freeWrist = [417,615];
 
 function polygon(points) {
   const path = new Path2D();
@@ -44,21 +43,25 @@ function polygon(points) {
 
 const hair = polygon([[130,0],[497,0],[514,126],[472,180],[441,223],[428,279],[395,368],[322,449],[115,449]]);
 const head = polygon([[362,0],[650,0],[645,233],[567,234],[548,263],[470,280],[460,241],[439,196],[396,130]]);
-const body = polygon([[424,313],[471,250],[552,248],[600,286],[672,353],[659,451],[634,506],
-  [626,565],[619,610],[625,800],[456,825],[412,797],[395,721],[420,650],[454,582],[481,521],
-  [445,486],[428,425]]);
-const heldArm = polygon([[488,257],[546,250],[571,282],[580,331],[557,395],[530,447],[496,492],
-  [477,523],[493,592],[439,618],[375,612],[375,503],[415,491],[443,465],[457,408],[476,358]]);
-const freeArm = polygon([[432,286],[463,292],[463,472],[433,560],[438,593],[427,645],
-  [424,707],[428,785],[374,811],[364,758],[376,688],[387,624],[391,557],[418,471]]);
-const core = new Path2D(body);
-core.addPath(heldArm);
-const shortHem = [[380,744],[410,769],[449,780],[451,786],[480,793],[540,792],[585,788],[615,782],[640,776]];
-const shorts = polygon([[387,520],[661,520],...shortHem.slice().reverse()]);
+// The source is a single painting. Follow the contours where the palm
+// overlaps the back arm and waistband so only the wrist carries the fingers.
+const body = polygon([[426,315],[471,250],[552,248],[600,286],[672,353],[659,451],[634,506],
+  [625,575],[550,556],[487,552],[497,526],[499,489],[512,478],[463,419],[430,385]]);
+const heldArm = polygon([[484,270],[547,251],[581,286],[588,327],[560,391],[536,432],
+  [526,463],[507,486],[489,508],[480,527],[482,548],[479,567],[488,569],
+  [487,578],[468,596],[449,605],[431,605],[424,602],[421,597],[403,594],[396,589],[394,579],
+  [402,550],[412,534],[377,537],[378,502],[415,508],[442,500],[453,480],
+  [460,441],[470,420],[481,404],[490,370]]);
+const freeArm = polygon([[426,312],[469,302],[474,429],[455,478],[444,500],[414,504],[418,471]]);
+const freeHand = polygon([[401,612],[435,612],[424,644],[416,660],
+  [411,673],[412,700],[419,732],[417,754],[409,756],[414,788],[399,802],[363,754],[370,695]]);
+const shortHem = [[380,744],[420,772],[449,780],[451,786],[480,793],[540,792],[585,788],[615,782],[640,776]];
+const shorts = polygon([[452,607],[472,596],[489,577],[486,550],[524,535],[661,546],
+  ...shortHem.slice(1).reverse(),[418,751],[419,732],[412,702],[411,675],[417,649],[432,624]]);
 const legTop = polygon([...shortHem.map(([x,y])=>[x,y-5]),[695,770],[695,1536],[311,1536],[311,764]]);
-const farLeg = polygon([[382,766],[413,774],[448,781],[452,804],[453,856],[465,908],[454,950],[446,980],
+const farLeg = polygon([[390,772],[413,774],[448,781],[452,804],[453,856],[465,908],[454,950],[446,980],
   [421,1025],[398,1110],[361,1225],[381,1320],[448,1415],[447,1476],[255,1476],[254,1305],
-  [267,1020],[347,963],[355,820],[369,790]]);
+  [267,1020],[347,963],[366,820],[376,791],[388,773]]);
 // Follow the overlap in the source drawing at the thigh and the pumps. Between
 // those points, stay in the transparent gap so no pixels of the far calf travel
 // with the near knee when the two legs separate.
@@ -142,13 +145,12 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
     });
   }
 
-  function part(mask, pivot, at, angle, crop, cut) {
+  function part(mask, pivot, at, angle, crop) {
     ctx.save();
     ctx.translate(...at);
     ctx.rotate(angle);
     ctx.translate(-pivot[0],-pivot[1]);
     ctx.clip(mask);
-    if (cut) ctx.clip(cut,'evenodd');
     if (crop) {
       const [x,y,w,h]=crop;
       ctx.drawImage(art.leadLisa,x,y,w,h,x,y,w,h);
@@ -156,13 +158,29 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
     ctx.restore();
   }
 
-  function arm(mask, shoulder, elbow, wrist, shoulderAt, upper, lower, hand, seams) {
-    const elbowAt=limbPoint(elbow,shoulder,shoulderAt,upper);
-    const wristAt=limbPoint(wrist,elbow,elbowAt,lower);
-    part(mask,wrist,wristAt,hand,seams[2]);
-    part(mask,elbow,elbowAt,lower,seams[1]);
-    part(mask,shoulder,shoulderAt,upper,seams[0]);
-    return limbPoint(guidePalm,wrist,wristAt,hand);
+  function drawFreeArm(shoulderAt, angle, wristRoll) {
+    part(freeArm,freeShoulder,shoulderAt,angle);
+    // Continue the occluded forearm behind the moving palm. Sampling the
+    // original pixels here would also copy the thumb and fingertips.
+    ctx.save();
+    ctx.translate(...shoulderAt);
+    ctx.rotate(angle);
+    ctx.translate(-freeShoulder[0],-freeShoulder[1]);
+    const skin=ctx.createLinearGradient(415,524,448,528);
+    skin.addColorStop(0,'#f9ad88');
+    skin.addColorStop(.18,'#d68563');
+    skin.addColorStop(.5,'#dc8b68');
+    skin.addColorStop(1,'#c47554');
+    ctx.fillStyle=skin;
+    ctx.beginPath();
+    ctx.moveTo(418,497);
+    ctx.quadraticCurveTo(412,525,405,618);
+    ctx.lineTo(434,618);
+    ctx.lineTo(445,495);
+    ctx.fill();
+    ctx.restore();
+    const wristAt=limbPoint(freeWrist,freeShoulder,shoulderAt,angle);
+    part(freeHand,freeWrist,wristAt,angle+wristRoll);
   }
 
   function paintLeg(index, hip, knee, ankle, sole, hipRoll, pitch) {
@@ -212,9 +230,8 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
     const hairAt=limbPoint(ponytail,neck,neckAt,headRoll);
     part(hair,ponytail,hairAt,headRoll+tail);
     const freeAt=limbPoint(freeShoulder,pelvis,hipAt,chestRoll);
-    const swing=.16*gait*Math.sin(beat-.5);
-    arm(freeArm,freeShoulder,freeElbow,freeWrist,freeAt,chestRoll+swing,
-      chestRoll+swing+.045*gait,chestRoll+swing,[[363,280,115,318],[361,554,106,165],[357,682,93,125]]);
+    const swing=.06*gait*Math.sin(beat-.5);
+    drawFreeArm(freeAt,chestRoll+swing,.03*gait*Math.sin(beat-.9));
 
     for (const [i,{contact,lift,pitch}] of feet.entries()) {
       const sole=[floor[0]+(contact[0]-base[0])/scale,floor[1]+(contact[1]-base[1]-lift)/scale];
@@ -227,12 +244,19 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
     }
 
     part(shorts,pelvis,hipAt,hipRoll,[392,529,265,302]);
-    part(body,pelvis,hipAt,chestRoll,[416,237,258,314],core);
+    part(body,pelvis,hipAt,chestRoll);
     const holdAt=limbPoint(guideShoulder,pelvis,hipAt,chestRoll);
     const grip=ease(elapsed/.16)*(1-ease((elapsed-.17)/.36));
     const give=.035*(1-turn)-.075*grip+.035*gait*Math.sin(beat-1);
-    const hand=arm(heldArm,guideShoulder,guideElbow,guideWrist,holdAt,chestRoll+give,
-      chestRoll+give-.055*turn,chestRoll+give-.085*turn,[[421,245,185,210],[404,398,179,137],[367,486,130,128]]);
+    const upper=chestRoll+give;
+    const lower=upper-.055*turn;
+    const elbowAt=limbPoint(guideElbow,guideShoulder,holdAt,upper);
+    const wristAt=limbPoint(guideWrist,guideElbow,elbowAt,lower);
+    const wristRoll=lower-.03*turn;
+    part(heldArm,guideShoulder,holdAt,upper,[421,245,185,210]);
+    part(heldArm,guideElbow,elbowAt,lower,[404,398,179,110]);
+    part(heldArm,guideWrist,wristAt,wristRoll,[367,486,130,128]);
+    const hand=limbPoint(guidePalm,guideWrist,wristAt,wristRoll);
     part(head,neck,neckAt,headRoll);
     const smile=ease((elapsed-leadEnd+.29)/.31);
     if (art.leadSmile && smile > 0) {
