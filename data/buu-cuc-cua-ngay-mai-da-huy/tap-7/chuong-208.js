@@ -26,3 +26,18 @@ export const CHUONG = {
     "Mảnh bìa nằm ở khoảng đã nhường, cong lên dần khi nước rời mặt ngoài. Không ai gọi nó là đồ khô mới. Trong gian, chuyến giấy đã đem về những lời khác nhau; phần còn lại được trả về đúng người đang cần, để họ nghỉ hoặc chờ mà không bị nhập thành một đoàn phải đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ vẫn giữ cửa lồng khi nhắc lại lời muốn gặp mẹ, còn cháu bà An ngồi cạnh bàn lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
