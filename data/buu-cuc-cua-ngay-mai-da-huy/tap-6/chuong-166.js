@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người đàn ông nhìn cạnh bàn sắp khép. “Tôi nghe rõ cái mất.” Ông vẫn chưa biết có ngồi thoải mái được ở đó không. Lần này ít nhất chỗ mới được tạo bằng một phần có thật người ta chịu bỏ, trong khi người cần nghỉ đã được ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách kéo giấy rủ lên bàn để nhìn khoảng nền cạnh chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

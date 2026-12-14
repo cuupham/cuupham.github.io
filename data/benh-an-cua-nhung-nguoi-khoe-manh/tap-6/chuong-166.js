@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chỗ chiếc móc cũ trên bảng còn vết hằn, đọc được khi đưa nghiêng ra sáng. Ông giữ cổng lật tấm bìa lót sang mặt sạch. Ông giữ ba chiếc kẹp nguyên chỗ, vì từ cổng tới cửa kho vẫn cần một tay trao tin."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị xếp chuyến nhấc bảng khỏi khe để xoay mặt ghi tên vào trong.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
