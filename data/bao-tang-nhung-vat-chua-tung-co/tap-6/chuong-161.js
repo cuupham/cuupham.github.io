@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiếc lót ngoài sân đã ráo bớt. Dư mang nó vào chỗ phơi, giữ cách xa bìa đang mở. Hôm nay có một khoản công tìm được tên riêng; nó chưa trả tiền điện, chưa sửa được mép bình, nhưng đã thôi cần mượn chữ kiểm đủ để có chỗ đứng trên giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư lau tay rồi cầm máy đọc đề nghị mới, Tấn ngồi ở bàn ngoài.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

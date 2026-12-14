@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới chỗ chia nước, cô đợi người trước nhận đủ rồi mới đưa bát của mình. Cô không dùng việc nhỏ ấy làm bằng chứng đã giỏi điều phối. Chỉ là tối nay cô có thể chờ hết một lượt, nghe một người nói trọn câu, và vẫn về kịp ăn món còn ấm cùng cha."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An rút tay khỏi mép sơ đồ để bạn học nói hết lượt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

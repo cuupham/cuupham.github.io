@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài cột, người giữ cổng đang hong tấm bảng bị ướt một góc. Người mới nhận việc buộc dây túi gọn vào quai, nói với ông ngày mai nếu có lượt dưới đất họ sẽ hỏi. Mẩu ghi ngày xem tiền nằm cùng mẩu ghi giờ chuyến đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xếp chuyến đọc giờ trên mẩu hẹn; người giữ khoản chi đối ngày trong hai cuốn sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
