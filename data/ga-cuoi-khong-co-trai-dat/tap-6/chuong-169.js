@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh ghi câu trả lời từ chối đã nhận, phía dưới mở yêu cầu quan sát từ đầu kia với trạng thái chưa có giá. Người đứng xem hỏi vậy có phải quay về cách cũ. Anh nói không, bản đồ có thêm một giới hạn và một nơi có quyền nhận câu hỏi. Tàu vẫn đứng, nhưng nhóm đã thôi chờ một lời cứu hộ không ai hứa sẽ cho."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nghe máy bàn, Tín mở bản giới hạn máy bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

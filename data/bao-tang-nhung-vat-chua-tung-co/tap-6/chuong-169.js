@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông kéo ghế đúng chỗ, chờ Dư trả vật thường về tựa rồi mới đưa tay làm tiếp. Không có cuộc thanh tẩy nào đi cùng xác nhận nhận hồ sơ. Có một việc nặng đã qua khỏi cửa xưởng bằng tên người chịu, và buổi chiều vẫn đòi người ấy giữ đúng điểm đỡ, đúng lời đã nhận, trước một học trò không còn cần gọi điều đó là được tha."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mở sổ ghi chú để đối lại mốc khi Liên gọi hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
