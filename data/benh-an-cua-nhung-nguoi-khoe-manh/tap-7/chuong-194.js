@@ -29,3 +29,18 @@ export const CHUONG = {
       "Đứa cháu đưa chai nước đã mở, đứng cạnh đĩa mà không chạm vào tờ giờ hay hỏi thêm điều bà chưa nói. Nó biết giờ có thể cần ra đầu ngõ. Tới hôm đó, việc ở trong phòng bà sẽ tự nói, và nếu xe chưa đủ người, cuộc gọi vẫn tìm đến được bà ở nhà, đúng giờ bà đã chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở phòng khám An Bờ, bà hỏi chỗ chờ xe rồi đưa tờ giấy qua bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

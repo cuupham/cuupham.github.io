@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tờ giấy nằm ngoài chỗ thao tác, khô và phẳng. Buổi sáng kết thúc bằng một phần công thường đã làm đúng giờ. Cuộc hỏi còn được giữ, nhưng không còn chiếm chiếc bàn mà xưởng cần để sống tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nhìn chiếc ghế trống rồi thu giấy để người phục vụ dọn bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
