@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lời nhận không làm ông yên ngay. Nhưng ông kéo cột không định giao về gần hơn, viết thêm phải hỏi mình khi không rõ. Hết khoảng hẹn, Miên ra về; bản nháp còn ở bàn, chưa có tên người đại diện. Định giữ được một câu hỏi rõ hơn và một người đã chịu nói thật về giới hạn của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên kéo ghế ngồi đối diện, để Định giữ tờ giấy ở phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

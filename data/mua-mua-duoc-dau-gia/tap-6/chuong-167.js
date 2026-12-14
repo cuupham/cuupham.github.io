@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi máy gọi lần nữa, Nghi nhìn phần việc trước mặt rồi nhận theo lượt của mình. Duyên tiếp tục được việc chị đang làm. Không ai phải diễn một sự cố để chứng minh bàn tay có giới hạn; họ vừa để người kia làm hết một dòng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đặt hai tập cách nhau trên bàn trống cạnh chiếc ghế thử việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

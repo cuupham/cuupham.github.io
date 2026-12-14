@@ -21,3 +21,18 @@ export const CHUONG = {
     "Khuê nhận công quãng về khi cả hai đã tới chỗ hẹn, cất vào phần riêng. Người có sọt quay về nhìn chiếc rá treo ở ngõ. Ông từng đợi chuyến thuyền để đưa hàng sang nhà em. Tối nay ông lấy được một chiếc xuống cho khách ngay từ cửa mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người có sọt lấy chiếc móc trong giỏ dây ra lau bằng mặt trong áo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
