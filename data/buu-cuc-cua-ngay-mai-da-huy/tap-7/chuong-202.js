@@ -26,3 +26,18 @@ export const CHUONG = {
     "Mảnh bìa cọ nhẹ trong áo khi cô qua khúc tường. Lần này cô không mang một hy vọng chưa có người nghe. Cô mang câu trả lời, và phải giữ cả những khoảng chưa được trả lời khỏi bị bước chân sốt ruột làm mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh chờ cháu bà An tự chỉnh chiếc túi nhỏ đựng hai tờ đáp đã được bìa gấp che mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

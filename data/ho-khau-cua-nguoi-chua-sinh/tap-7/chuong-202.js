@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều ấy, Miên gọi Vân theo giờ đã chọn để báo phần bữa ăn còn trong nguồn, không kể bản trích như chuyện về nhà chị. Vân đang may, chỉ muốn biết sau ngày cuối ai sẽ báo. Miên ghi đầu mối chính thức và mốc trả lời, nghe tiếng máy chạy lại. Thành phố có thể đang vay ngày mai; người ở đầu dây vẫn phải may xong chiếc áo hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên theo dõi người phụ trách sửa bản giải trình riêng, không sửa lên trang chứng từ nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

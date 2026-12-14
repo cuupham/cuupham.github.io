@@ -29,3 +29,18 @@ export const CHUONG = {
     "Anh chờ câu tiếp, không lấy hai điều ấy làm lý do kết thúc chuyện tìm chỗ ở. An bước bên anh, kể rằng bữa trưa không phải thi và sau bữa vẫn có một buổi chiều. Cô chưa gọi nơi ấy là nhà; nhưng lần đầu cô có thể nói mình thích nó mà không cần giấu điều làm mình lúng túng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An ăn chậm ở khu chung, chiếc ghế bên cạnh để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu gạch món nợ đã trả trên tờ của mình, giữ mốc sáng tám ở dòng dưới. Công hôm nay có chỗ cuối, chỗ ở vừa nối cũng có chỗ cuối. Cô cất tiền còn lại, tới bếp lấy rau rửa khi dì nhờ, lòng nhẹ đi bởi việc tối nay đã được nói rõ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ hàng lấy đúng tờ ở giữa chồng để giao, còn tờ rách Thêu vừa giữ lại vẫn ở trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
