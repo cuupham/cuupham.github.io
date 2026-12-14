@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người nhận báo chờ người trực đứng sang đầu hành lang rồi đọc to chỗ nào còn đóng. Người ấy nghe được cả câu từ phía dãy ghế, bước tới chỉ đúng thanh ngang. Tờ sẽ chuyển đi buổi chiều chỉ cần thêm chỗ họ đang chờ người coi rãnh; anh gập phần lời Thu lại trước khi mang tờ ra khỏi bàn. Trước lúc rời, người sửa nhặt cây que đánh dấu, đặt lại trên mép đất. Mặt nền dưới mái thiếu hẳn hai viên, từ cửa nhìn ra người ta thấy được chỗ cần tránh ngay cả khi nước đã rút."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người sửa cúi nhìn vệt nước đục chậm lại cạnh viên lát đã nhấc và lấy que đánh dấu bờ vệt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
