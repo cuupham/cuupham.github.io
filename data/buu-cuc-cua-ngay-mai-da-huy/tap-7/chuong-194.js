@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi đứng, cháu hỏi lại bà cần gì trong lúc cô vắng. Bà bảo muốn giữ ghế này và nghỉ, nếu có việc sẽ gọi phụ trách. Cô gật, kéo túi bản dài về chỗ bà chỉ, rồi mới rút chân khỏi khoảng ghế. Chuyến đi có một đầu còn ở lại, tự nói điều mình cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cháu ghi lời bà An lên tờ giấy riêng đặt trên bìa túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

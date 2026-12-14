@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghi cất điện thoại, đi hết quãng đường còn lại. Cô không cần gọi Duyên để nhờ chị nói lại chuyện hôm qua. Phần tiền giữ cho bữa tối đã có lý do của nó; phần thiếu tiền chở cũng phải được nhìn nguyên như thế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đối lại bản giá khi khoản chở tối thiểu vẫn chưa đủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh đưa bà xem cột đã sửa. Con số thấp hơn dự tính không ngăn họ hoàn tất việc hôm nay; nó ngăn anh gọi một sự im lặng là đồng ý. Bà nhận bản đối phần mình rồi đi lấy bữa, còn anh mang tập hồ sơ tới đúng bàn, không gọi với theo nhờ bà thêm một việc trên đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gạch số dự kiến và tính lại theo phiếu thực nhận, sau khi nghe Lụa nói rõ phần bà góp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

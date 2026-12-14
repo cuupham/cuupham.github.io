@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy cậu vẫn tới buổi đọc đã hẹn. Cậu mua cho Dì Sương một chiếc kẹp đúng số tiền bà gửi, trả phần thừa trước khi đi. Hiên mở bán như mọi ngày, có cơm và người được quyền ăn cơm mà không kể chuyện tên mình. Túc đi qua tờ hướng dẫn, lần này không dừng nhìn xem có ai đang chờ cậu cứu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương xếp rau dưới hiên khi Túc mang chiếc kẹp mới tới treo hướng dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

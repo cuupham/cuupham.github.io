@@ -29,3 +29,18 @@ export const CHUONG = {
     "Qua cửa, cô nghe tiếng kéo đầu tiên. Một việc mới đã được nhận với giờ và phần khâu rõ, đổi lại Đào sẽ mất buổi tay cho nó và chỉ được trả khi khách nhận. Chỗ mép sờn rơi xuống vẫn là vải của khách, nằm cạnh đoạn chỉ thử, không lẫn vào phần lót trong giỏ của chị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch194.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào nhìn người đặt rồi gập thử mảnh vải quanh gói đồ khô để họ thấy phần miệng túi còn lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch194-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
