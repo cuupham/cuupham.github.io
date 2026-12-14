@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra ngõ, cô nghe bà hát lại phần đầu một lần, dừng đúng khoảng chưa chắc. Không ai quay vào lấp hộ. Câu bỏ dở vẫn có nơi để học tiếp; khuôn mặt Cự và bài của chồng bà vẫn chưa trở lại, cũng chưa bị mang ra làm điều kiện cho niềm vui nhỏ vừa có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu dừng câu hát ở chữ chưa nhớ, trong khi Đào chỉ Tín cách gấp chiếc lá bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trên bàn chỉ để bản số dư và phần tiền có thể đem xét chuyến. Nghi khép cửa, không ngồi canh chúng. Khoản nợ chưa hết, còn việc mới đã kết thúc đủ để cô có một buổi tối không phải bán thêm cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua ghi nhận bản được giao, còn Hà Nghi đối khoản thanh toán với chứng từ trước khi ghi phần thu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
