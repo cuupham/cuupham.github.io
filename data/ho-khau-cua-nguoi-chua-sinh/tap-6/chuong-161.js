@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi về cùng người nhận chuyến chiều, ông bỏ thư vào bìa cá nhân. Dòng nhận thư trong tờ ba hàng được thêm hai chữ tự đọc. Dòng hỏi khi thiếu ngày vẫn mở. Tối đó ông đặt giấy trả lời cạnh mẫu chưa nộp, quyết hỏi nốt giới hạn ấy rồi mới chọn đổi địa chỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực đưa Định phong bì còn dán và đối giấy nhận; Miên không có mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
