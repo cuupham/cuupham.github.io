@@ -28,3 +28,18 @@ export const CHUONG = {
     "Một lúc sau, chỗ gót bớt bị ép khi để yên. Da còn đỏ. Cô không xỏ giày thử để kiểm phần bớt ấy có dùng được chưa; cô ngồi cùng cha cho tới hết khoảng nghỉ mình đang có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ngồi cạnh cha và xoay chiếc giày để ông thấy mép giày còn nguyên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

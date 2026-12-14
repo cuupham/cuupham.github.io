@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà ra về phía nền cao để tránh dòng nước nhỏ ở mé dốc. Cái rá đi nghiêng qua lối, không còn chạm vào bàn nữa. Vân gấp bản chép tới chỗ cũ, để lời hẹn mới ở bàn cho người tập việc tìm thấy. Lần sau bà tới, người ta đã có nhà để hỏi, còn chỗ tay nhận vẫn nhìn thấy rõ trên giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà đan rá xoay chiếc rá méo để chỉ chỗ đứng, Vân mở bản chép nghe bà kể.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
