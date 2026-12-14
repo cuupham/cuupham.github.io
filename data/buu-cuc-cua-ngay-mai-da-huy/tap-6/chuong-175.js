@@ -23,3 +23,18 @@ export const CHUONG = {
     "Vân để sổ yên. Hôm nay đã có một người nhận chỗ rồi đi tới, và chiếc ghế người ấy trả đã được cất thật. Cạnh bàn mở lại không xóa gấu quần ướt của ông, cũng không biến phần ở lại của những người khác thành một món nợ phải trả cho người đã đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần thử đặt chân vào khoảng khô sát tường rồi rút lại vì vướng chân bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

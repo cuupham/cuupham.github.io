@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cuối ngày, giá hong đã trở lại chỗ sạch. Không có món nào của bộ sáu được đưa về xưởng; mảnh mẫu chưa nung vẫn ở ngăn cũ. Dư treo khăn, nhìn Tấn cất hồ sơ bằng tay mình. Họ có một buổi làm đã xong, một cập nhật có người nhận và một ngày sau không còn phải chờ lệnh kiểm từ hợp đồng cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư chỉ vào một đầu khung giá hong đã dọn trống để cùng Tấn chuyển đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

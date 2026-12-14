@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dưới rèm, ông đặt phong bì kín mẫu ở một phía và câu hỏi của mình ở phía kia. Tiếng gọi ban sáng đã có trả lời bằng chữ, đủ để bỏ một dấu hỏi cũ. Định viết câu mới ngắn hơn: người mình nhờ có thật sự làm được phần này trong kỳ ấy không. Ông để câu đó chờ đúng người trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đặt điện thoại lên khăn, lau tay rồi đối số với tờ hướng dẫn khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
