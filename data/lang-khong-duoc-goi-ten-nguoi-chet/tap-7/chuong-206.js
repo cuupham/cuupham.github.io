@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối ấy, cô cất tờ tính bữa với dòng sáng mồng mười. Chỗ từng bọc tiền đường chỉ còn nếp giấy. Thêu vuốt nó phẳng, đặt lại trong túi: hai ngày ở đã được trả bằng một khả năng đi xa, và cô phải sống cho hết lựa chọn vừa làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến nhận phần tiền góp hai ngày rồi mới lấy bát, còn Thêu ngồi cạnh tờ tính bữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

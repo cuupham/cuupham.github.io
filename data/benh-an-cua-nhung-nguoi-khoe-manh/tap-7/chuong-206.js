@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài hành lang, nước còn chảy qua vệt đất chưa lấp. Ông quay lại kéo chiếc ghế thử vào sau vạch khô. Khi người ở cửa trong gọi, ông đứng đúng chỗ có thể trả lời và còn nhìn thấy cổng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người sửa và người coi rãnh nhìn nước tràn ngang phần nền còn mở, trước khi hẹn xem lại đường thoát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

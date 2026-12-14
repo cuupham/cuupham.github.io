@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới tối, cửa đóng được mà không cần nhét thêm khăn dưới món đồ nào. Dư đứng nghe tiếng mưa ngoài mái, nhận ra một ngày có thể kết ở việc người nhận đã đi và sàn đã khô. Anh chưa cần nối nó thành bằng chứng mình sẵn sàng cho bộ gốm đang ở nơi khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư mời người nhận chờ dưới mái, còn Tấn cất đồ khỏi mép nước mưa đang tạt vào xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

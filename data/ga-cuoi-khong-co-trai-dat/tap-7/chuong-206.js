@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đến khi người giữ quỹ nhận biên công thực tế, khoản chuẩn bị đã tiêu vẫn nằm đúng chỗ của nó. Không có tiền hoàn vì dấu cuối cùng không trượt. Kha rửa tay trước bữa muộn, thấy lòng bàn tay còn vệt cán đèn, một việc nhỏ đủ dùng trong ca này mà không cần chiếm luôn chữ ký cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng ngoài ranh giữ đèn theo lời người kiểm, trong khi con tàu vẫn dừng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
