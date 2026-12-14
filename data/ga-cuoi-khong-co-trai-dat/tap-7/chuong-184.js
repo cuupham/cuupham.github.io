@@ -25,3 +25,18 @@ export const CHUONG = {
     "“Có. Ba muốn có ảnh để nhìn.” Anh ngừng rồi nói thêm mình đã suýt coi mong muốn đó là lý do đủ để bỏ qua phần lắp lại. An không giảng cho anh nghe điều cô vừa học; cô kéo ghế để anh có chỗ ăn. Trên bàn bản đồ, khoảng dưới gối vẫn đen, nhưng chiếc ô trách nhiệm cạnh nó đã có một câu hỏi gửi đúng nơi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt bản cấu hình chín toa cạnh ảnh rộng về khu vực có gối đỡ bị che.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
