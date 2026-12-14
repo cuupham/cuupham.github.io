@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều đó, cậu đọc hết phần đã định trước khi về. Tên trong máy ở trường vẫn chưa trở lại, hộp cơm cho ngày tới vẫn cần rửa. Cậu mang cuốn sách về kể tiếp cho Miên; khoảng sáng nay không vào lịch giúp ai, và lần đầu cậu không thấy cần tìm một việc khác để trả lại nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương đặt chén nước cạnh sách, Túc xoay sách tránh vòng nước và để điện thoại bên ngoài mép trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

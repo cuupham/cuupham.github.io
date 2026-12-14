@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kính nhận sẽ gửi giờ sau, chưa hẹn xong hôm ấy. Dư đứng dậy theo thầy, để trang nhận còn một ô chờ hành động thật. Một bản giấy đã được ký mà vẫn chưa nói tiền có trong tay; khoảng trắng ấy giờ có công việc rõ ràng, không cần ai lấy lòng tin lấp hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đặt bản kê cạnh trang nhận để Tấn đối từng phần công.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

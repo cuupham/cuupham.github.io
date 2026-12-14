@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cuối buổi, bản báo hoàn tất chưa đến. Nghi để dòng nhận còn trống rồi bàn giao ca đúng phần đã biết. Lần này cô không ngồi kéo dài để đợi một dấu đủ làm mình yên lòng; chiếc rổ có người mang và người chờ, không cần thêm một người chỉ huy giả làm người giữ đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bếp chia rau thành hai lượt bằng đồ đang có vì rổ mượn chưa về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
