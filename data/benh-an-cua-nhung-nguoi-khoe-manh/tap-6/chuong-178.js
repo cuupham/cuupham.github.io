@@ -23,3 +23,18 @@ export const CHUONG = {
     "Họ đi hết đoạn đường cái trước khi xe khách đến. Trong tay, mấy đồng tiền lăn sang một phía khi họ đổi quai giỏ. Buổi ấy họ đã dành đúng quãng giờ đem hẹn ra giữ. Số tiền nhận về vừa thuộc quãng đó, và cuộc hẹn ở nhà còn nguyên giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người coi bó quay đồng hồ nhỏ về cửa kho trong lúc xe chở thùng rỗng chạy qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

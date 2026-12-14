@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô gật, cất kéo về hộp. Trong nhà có một vật nhỏ dùng tiếp được, một chiếc ghế vẫn phải để riêng, một bọc không ai mở; những thứ ở cạnh nhau không buộc phải cùng được sửa trong một ngày. Thêu nhìn đường vá một lúc rồi đứng dậy lo bữa chiều, để tiền chưa kiếm được ở ngoài số mình đã có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu gập thử mép vải sờn trong chỗ sáng để Bến thấy phần chiều rộng sẽ mất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

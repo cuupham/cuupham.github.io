@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông mở rèm một khe, nhìn khoảng sáng còn lại trên tường nơi người thợ đã đo lại trước khi khoan. Phong bì đã tới bằng một lời nhờ có giới hạn; căn phòng vẫn cần cơm nóng, đường về vẫn cần người đi cùng. Tối ấy Định giữ tờ trả lời cho mình đọc tiếp, không gọi ai trở lại chỉ để một kết quả tốt có thêm người chứng kiến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự rọc mép phong bì đã kiểm, còn Bách chờ phía đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
