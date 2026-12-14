@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô rời phòng máy sau người kiểm, nhờ chỉ lại lối ra quen khi đầu ngón tay bắt đầu lạnh. Không có lần đọc chồng nào vừa diễn ra; cơ thể cô vẫn mang phần tổn hại cũ. Bên ngoài, Bách đang chờ hồi đáp thẩm quyền. Trước khi rẽ về quầy, cô ghi rõ trên bản theo dõi: điều kiện gây rơi địa chỉ đã được xác nhận ở mẫu chung, biện pháp chung chưa được ban hành. Khoảng cách giữa hai dòng ấy không được một lời cảm ơn lấp hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên trải ba bản để tách căn cứ phục vụ, trạng thái khoản ứng và đề nghị trước khi khóa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

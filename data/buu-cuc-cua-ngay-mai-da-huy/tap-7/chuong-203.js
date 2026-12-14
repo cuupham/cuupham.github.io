@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi bảng trường hiện ra, cô không thấy ai đứng đón cổng. Cô đi chậm lại, tìm cánh mình đã thử đẩy. Cơ hội quay về gian còn ở trước mặt, và nó vẫn cần một lần đặt chân của hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dưới hiên tránh mưa, cháu bà An hé nếp bìa ướt để kiểm tra mép hai tờ đáp mà không mở thư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
