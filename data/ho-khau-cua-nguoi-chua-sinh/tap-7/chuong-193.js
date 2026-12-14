@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra khỏi phòng, cô thấy người quản dữ liệu đóng lớp che trên màn hình trước khi đón ca sau. Mười tám địa chỉ, sáu chênh lệch, bốn chưa được giữ: ba con số nằm đúng chỗ của chúng. Chừng ấy chưa phải một thành phố được trả lại tên, nhưng đã đủ để không ai được nói lỗi chỉ thuộc về hai nhà hay gọi nó là chuyện đã sửa xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người quản danh sách xoay màn hình và che phần chưa được phép xem trước khi Miên tiếp tục.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
