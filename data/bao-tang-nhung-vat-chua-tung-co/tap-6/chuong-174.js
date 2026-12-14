@@ -22,3 +22,18 @@ export const CHUONG = {
     "Trên giá, hồ sơ cũ đã khép bìa. Cách đó một khoảng bàn, đất mới vẫn chờ đủ thời gian. Hai việc cùng ở trong xưởng nhưng không được lấy kết thúc của việc này để thúc việc kia mau thành, và Tấn phải tự sống hết buổi chiều với sự khác nhau ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa tấm lót sạch để Tấn sửa lại miếng đất sét bị bẹt mép.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

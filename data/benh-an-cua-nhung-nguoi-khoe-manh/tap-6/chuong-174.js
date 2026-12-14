@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài bậc, chén nước đã nguội. Người cầm túi rỗng uống một ngụm rồi đi, đem theo mẩu hẹn đúng buổi mình chọn. Trên bàn, người giữ khoản chi cất hai lời yêu cầu vào hai nếp giấy. Ông để giờ gọi lại ở mặt trên để sáng mở bàn biết mình cần có mặt từ lúc nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới nhận việc giữ trang sổ phẳng, đặt ngón tay giữa giờ đến và giờ xe đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

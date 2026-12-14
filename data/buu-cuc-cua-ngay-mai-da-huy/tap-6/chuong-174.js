@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài kia, người đàn ông lấy giấy ra khỏi áo, kiểm mép không ướt rồi cất lại. Ông đã tới nơi mình nhận ở, với gấu quần ướt và một lối chưa dành cho mọi bàn chân. Lần này, rời đi là một việc có thể kết thúc mà không bắt những người còn ngồi phải đi theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông thử đặt dép lên phần nền nhám lộ ra cạnh dải nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
