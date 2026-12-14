@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dì nghe hết rồi mới xới cơm. Trên tờ giấy nhỏ, sáng mười bốn đã có chỗ đứng rõ ràng; trong tay Thêu là khoản vừa làm ra, chưa phải lời hứa nuôi được những ngày sau. Cô ăn trước khi nghĩ tiếp chuyện ghế, để bữa cơm hôm nay thực sự là một bữa đã có tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu gạch mốc cũ trên tờ chi sau khi Bến nhận khoản ở thêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

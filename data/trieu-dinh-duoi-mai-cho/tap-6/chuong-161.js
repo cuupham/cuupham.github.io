@@ -22,3 +22,18 @@ export const CHUONG = {
     "Người đầu tiên xuống tìm mua phải quay lên với giỏ rỗng. Bà bán đi cạnh chỉ luôn cửa mới, mang thúng phía trong. Nhạn nghe bà nói với người ấy hôm nay chỉ có một thúng trên cao. Ở dưới, hai mặt ván còn nguyên, cả hai đã nhẹ đi tới mức lần đầu nhìn rõ đường cong của thanh ngang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn quỳ trên phần đá, xin người bán đặt cành thăm bùn ngang chỗ vừa luồn dưới sạp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

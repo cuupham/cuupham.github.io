@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi tắt máy, anh báo bếp đã đổi thứ tự nhặt rau sáng mai, giữ việc khác làm trước trong khoảng họ có thể chịu. Đó là một lần đổi thật của người đang thiếu đồ, không phải lời đồng ý cho mượn thêm. Chiếc rổ vẫn phải trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi rút tay khỏi tập chuyến đã khép khi nghe Tuân báo về chiếc rổ mượn riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

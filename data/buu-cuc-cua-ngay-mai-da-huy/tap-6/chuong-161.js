@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người phụ trách đứng cạnh bàn, mở phần giấy đủ để nhìn. Một chỗ ngồi mới có thật, lấy từ chỗ nghỉ của ông; vệt nước chưa rút và không ai vừa dời được cả gian ra khỏi nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch161.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ ôm con cao hơn khi vệt ướt bò sát chân ghế.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch161-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
