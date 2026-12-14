@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô cười, tự đặt tờ lịch vào bìa. Kha nhìn chỗ giờ đã kín mà không thấy một địa chỉ mới hiện ra; con có một buổi việc, không phải một lời hứa phải ở lại. Anh dọn chiếc bát còn trên bàn để sáng mai không ai bắt đầu ngày của mình bằng việc người trước bỏ dở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cất tờ lịch vào bìa, còn Kha dọn chiếc bát trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
