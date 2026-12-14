@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lụa trả bản danh mục sau khi giữ bản mình được phép giữ, trở về nghỉ. Trên tờ của Kha có tên một bộ phận nhận câu hỏi, trên tờ của An có giờ một buổi tự đi nghe. Anh đặt chúng vào hai ngăn khác nhau để sáng mai khi mở túi, mình không tiện tay lấy việc của con bù vào khoảng trống còn lại của chuyến tàu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn bộ ảnh không thấy gối đỡ và đổi sang hỏi phần tài liệu còn thiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
