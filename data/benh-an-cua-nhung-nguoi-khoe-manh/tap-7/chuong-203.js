@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thu nói sẽ xem giờ có thể tới. Nếu chị ấy muốn thử lại một cuộc muộn, hai người đang ở bàn có thể đổi lượt và đọc mốc cho nhau. Chị đặt tờ thử xuống giữa họ để cả hai thấy mặt dùng cho cổng. Lúc chị qua cửa, chiếc ghế vừa vướng đã được đưa đi; người mới ngồi đúng nơi nghe được người ở đầu dãy, thử kéo tờ giờ lại gần bằng một ngón, rồi để bàn tay rảnh đợi cuộc gọi kế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới nhấc máy để tập hỏi về chiếc ghế, rồi nhìn Thu chờ câu trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

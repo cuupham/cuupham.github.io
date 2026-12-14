@@ -26,3 +26,18 @@ export const CHUONG = {
     "Dư trở về với một trang ít chính thức hơn bản nháp ban đầu. Đó lại là thứ anh dùng được: đủ chỗ để tự ghi mà không đặt sẵn người khác vào cuối câu. Lần đầu tiên hôm ấy, anh thấy việc bỏ một dòng có thể làm một vật hoàn tất đúng công dụng của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gạch dòng xác nhận khỏi tờ nháp, còn Nam chờ bên chồng giấy của lượt in đang làm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

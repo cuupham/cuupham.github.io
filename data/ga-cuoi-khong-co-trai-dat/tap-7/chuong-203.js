@@ -28,3 +28,18 @@ export const CHUONG = {
     "Anh hỏi con muốn gấp thế nào rồi đưa lại, không xếp sẵn vào túi đi ở. Trên bàn, ô người chăm sóc vẫn trắng nhưng đã có câu hỏi rõ ràng bên cạnh. An nhìn nó bớt giống một cái cửa khóa: nếu có người nhận, người ấy cần quyền từ chối từng phần, như cô đang cần quyền chọn một nơi để thử sống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An vừa treo khăn lên dây trong toa thì Kha đặt bát xuống nghe con nói vẫn muốn tìm cách ở lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

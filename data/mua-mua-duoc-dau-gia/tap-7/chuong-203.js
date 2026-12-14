@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến giờ ăn, Nghi dừng, gấp tờ đang làm để khỏi nhầm bản cuối. Tiền chưa có, nước chưa đặt. Nhưng lần đầu kể từ khi nghe giá chuyến riêng, cô có một việc hữu hạn đủ rõ để thử sức mà không hứa bán cả những ngày sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi xoay trang bài tập giả định lại khi người xem hỏi ô nào là giờ quan sát, ô nào là giờ nhận tin.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
