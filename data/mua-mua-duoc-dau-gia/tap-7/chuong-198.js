@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi gấp tờ tính cuối cùng. Một lượng ít hơn đã làm mất đi hình dung đẹp về hai buổi công đổi được bao nhiêu nước. Đổi lại, hôm nay cô biết khoản ấy có thể chịu được điều gì, và còn điều gì phải đợi trước khi đem tiền ra khỏi túi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đọc lại lượng nước mua thêm đã giảm, để người nhận đơn tính lại chi phí.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

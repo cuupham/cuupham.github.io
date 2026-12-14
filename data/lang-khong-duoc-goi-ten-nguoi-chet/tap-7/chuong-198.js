@@ -30,3 +30,18 @@ export const CHUONG = {
     "Hai người chia đường sau ngã rẽ. Thêu về báo buổi hỏi việc chưa có công, còn Nhiêu tự mang đồ về nhà. Sau lưng cô, bà ngân sai một tiếng rồi bật cười, sửa đúng chữ đã hỏi; cái giá của buổi học là quãng đi và phần việc lá đợi về, còn câu mới vẫn chưa buộc phải thành một bài thuộc trọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trên đường ra chợ, Nhiêu nhắc Thêu để bà nghe người bán hát trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

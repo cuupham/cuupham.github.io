@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy hai cha con ăn khi bữa còn nóng. Bên ngoài, bảng sinh hoạt đã có hạn mới, còn câu hỏi sống riêng chưa đủ phương án. Kha không thấy hai việc chống nhau nữa: có một đêm được trả đủ chính là khoảng để An nghĩ tiếp, mà không phải bán luôn giờ nghỉ của ngày mai cho điều cô còn đang tìm hiểu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau bữa trưa, An ngồi đối diện Lụa và nghe bà hỏi về thời gian nghỉ trong lịch học.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
