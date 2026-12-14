@@ -557,3 +557,52 @@
 @container (max-width: 10rem) {
   .nc-board-slot { min-block-size: 13rem; }
 }
+
+/* The mascot lives in the header, not in the game grid or its hit targets. */
+.nc-frame .nc-mascot {
+  display: block;
+  inline-size: clamp(2rem, 7vw, 3.2rem);
+  block-size: 1.85rem;
+  flex: 0 0 auto;
+  overflow: visible;
+  pointer-events: none;
+}
+.nc-mascot-spark { opacity: 0; }
+.nc-mascot-body, .nc-mascot-eyes { transform-box: fill-box; transform-origin: center; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .nc-mascot-eyes { animation: nc-mascot-blink 3.8s linear 1 both; }
+  .nc-mascot[data-cheer="0"] .nc-mascot-body { animation: nc-mascot-cheer 350ms ease-out both; }
+  .nc-mascot[data-cheer="1"] .nc-mascot-body { animation: nc-mascot-cheer-repeat 350ms ease-out both; }
+  .nc-mascot[data-cheer="0"] .nc-mascot-spark { animation: nc-mascot-spark 350ms ease-out both; }
+  .nc-mascot[data-cheer="1"] .nc-mascot-spark { animation: nc-mascot-spark-repeat 350ms ease-out both; }
+
+  /* Existing 400 ms match window owns removal and path; animate artwork only. */
+  .nc-tile[data-matched="true"] :is(img, .nc-tile-fallback) { animation: nc-pair-pop 190ms ease-out both; }
+}
+@keyframes nc-mascot-blink {
+  0%, 68%, 75%, 100% { transform: scaleY(1); }
+  71% { transform: scaleY(.22); }
+}
+@keyframes nc-mascot-cheer {
+  0%, 100% { transform: none; }
+  36% { transform: translateY(-5px) rotate(-7deg) scale(1.05); }
+  72% { transform: translateY(1px) scale(1.04, .94); }
+}
+@keyframes nc-mascot-cheer-repeat {
+  0%, 100% { transform: none; }
+  36% { transform: translateY(-5px) rotate(7deg) scale(1.05); }
+  72% { transform: translateY(1px) scale(1.04, .94); }
+}
+@keyframes nc-mascot-spark {
+  0%, 100% { opacity: 0; }
+  40% { opacity: 1; }
+}
+@keyframes nc-mascot-spark-repeat {
+  0%, 100% { opacity: 0; }
+  40% { opacity: 1; }
+}
+@keyframes nc-pair-pop {
+  0%, 100% { transform: none; }
+  41% { transform: translateY(-2px) scale(1.055); }
+}
