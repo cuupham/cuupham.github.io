@@ -21,3 +21,18 @@ export const CHUONG = {
     "Cuối buổi Nhạn cất từng khoản vào chỗ đã ghi. Hai buổi công kho của Vân không có mặt trên bàn, khoản lãi một chén tấm của Khuê cũng ở túi riêng. Họ để lại trên mặt gỗ một tờ có hai mục rõ ràng, chỗ còn phải hoàn và khoản thuế còn thiếu, để khi mở hòm ai cũng đọc cùng một số."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê tách các đồng thành từng phần trên mặt bàn khi Nhạn và Vân đối lại tờ ghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

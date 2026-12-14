@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thêu cất túi nghề vào phía mình. Một góc túi của nhà khác đã vá xong, còn hậu quả không vì ba người chịu nói mà thôi buộc mẹ con ấy chạm nhau. Cô thấy điều ấy rõ hơn khi không được kể hết điều mình đã chuẩn bị; sáng nay chị đã chọn xong việc của chị trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào kéo tờ giấy về phía mình để sửa một chữ, Thêu nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
