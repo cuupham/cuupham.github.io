@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối, cô cất bản đọc của khách theo phạm vi được phép giữ, trả phần phải trả. Một ô kết luận đã hẹp lại, đổi lấy khoản công thật. Lượng nước đặt mua lớn thêm một ít mà không cần ai mua lời bảo đảm cô không có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi đối từng câu kết với phần nguồn ở ngay bên cạnh, không thêm dữ liệu chưa có.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
