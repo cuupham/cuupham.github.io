@@ -24,3 +24,18 @@ export const CHUONG = {
     "Sau lưng họ, người giữ cổng nhấc chắn cho một chuyến rời sân. Vòng dây đã nằm gọn trong tay người giữ điểm gọi. Đến giờ chiều, chị xếp chuyến phải tự đi ra cổng như vừa ghi. Họ nghe chị nhắc người lái để mình xuống trước khi tới khúc lùi, rồi tiếng chị khuất trong mưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ điểm gọi ép tờ giấy ẩm lên cột khi tờ vừa rơi khỏi ghim.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

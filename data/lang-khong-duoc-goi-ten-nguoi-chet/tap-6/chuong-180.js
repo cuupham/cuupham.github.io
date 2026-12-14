@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến gọi lấy giúp phần khăn còn phơi. Thêu đáp rồi ra sân, mang vào đúng chiếc bà chỉ. Buổi cơm kết thúc bằng đồ dùng trở lại chỗ, một người tự nói điều cần và một người nghe được; tên còn thiếu trong chuyện cũ vẫn để thiếu, không ai phải nhận một vai mới cho ngôi nhà được qua đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu mang nước vào và ngồi xuống cạnh dì Bến, không đổi chỗ bà đã chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

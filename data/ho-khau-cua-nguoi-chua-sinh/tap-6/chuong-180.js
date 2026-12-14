@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở căn nhà có rèm, Định tự mở cửa cho người đã hẹn chuyến sáng mai, xác nhận giờ rồi đóng lại. Bản phạm vi cũ nằm trong bìa xong, thẻ đường nằm ở túi áo. Ông vẫn cần người đại diện cho những lần chưa tới; đêm ấy, phần cần giúp có thể được gọi đúng tên mà tên chủ nhà vẫn là của ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định để bản nháp chưa ký cạnh bát cháo và chờ đến giờ tiếp nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
