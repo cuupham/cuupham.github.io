@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bách tắt đèn bàn, chưa báo chiến thắng. Miên gọi Vân đúng giờ chị nhận tin, chỉ nói phần nguồn nối đã được duyệt và còn chờ lượt giao để kiểm. Chị nghe xong hỏi ngày trả lời khoản cũ. Cô mở bìa riêng: chữ ký hôm nay đã tới trước khóa, còn câu hỏi ấy vẫn cần một người trả lời bằng việc khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách trải phụ lục lên bàn dài, còn Miên dùng kẹp giữ tờ giấy mở đúng dòng hiệu lực.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

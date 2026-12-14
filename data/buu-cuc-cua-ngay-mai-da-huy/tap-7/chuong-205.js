@@ -27,3 +27,18 @@ export const CHUONG = {
     "Phụ trách trở lại bàn, sửa dòng chờ đáp thành đã báo tới người hỏi. Bà An kéo ghế cháu gần bằng lời nhờ, để cô tự dịch. Lần này một việc có chỗ kết rõ, còn lời người con vẫn nằm kín dưới mặt bìa, chờ đúng người cho mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An báo bìa đã bị nước hắt rồi trao tờ đáp cho người đàn ông đứng trong ngưỡng cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

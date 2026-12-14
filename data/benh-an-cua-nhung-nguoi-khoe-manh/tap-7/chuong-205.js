@@ -25,3 +25,18 @@ export const CHUONG = {
     "Đứa cháu đứng lên, đưa tay cho bà lúc bà cần. Ở ngưỡng cửa, bà chỉ nơi mình sẽ bảo nó quay xe buổi tới. Hai bà cháu đứng nhìn hết một lượt người đi qua rồi mới bước ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bác sĩ đọc tờ hẹn cùng người bệnh rồi gọi tới người đã ghi tên trên tờ, ngay trước mặt bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
