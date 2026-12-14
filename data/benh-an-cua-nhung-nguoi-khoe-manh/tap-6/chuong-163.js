@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ tách bản vừa chép khỏi tờ chia công hiện tại. Tờ mới thêm mỗi một lần xe, họ đọc thấy ngay khi mở bìa. Rồi họ đi nhận bó dây cho buổi sau, để người ngồi cùng biết sáng mai hai người lấy ở móc nào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người giữ góc bạt cạnh chiếc xe vừa về sân cân, không để bạt quét đất.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "An kể người ở bàn đã chỉ cô nghiêng ghế thay vì kéo cả bàn ra sáng. Kha kể hạn trả mới bằng một câu, không biến bữa ăn thành cuộc họp. Lụa ghé lấy nước rồi về nghỉ, chiếc túi tự mở nằm bên tay thuận. Ba ngày kế đã có giá và có người trả; trong phần thời gian hữu hạn ấy, họ để dành được một buổi tối không hỏi nhau làm thêm gì nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An gấp bớt sơ đồ và kê bìa lên giỏ, chừa nửa bàn cho người đang ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà cúi đầu trên bọc áo. Nền trước chân chưa có nước mới trong lượt nhìn ấy, áo chưa ướt vì lần đổi cách ôm, và nỗi tiếc cuối cùng được ở lại đúng nơi bà đặt nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần chỉ phần nền nhìn được trước chân ghế, bà may vẫn ôm bọc áo kín trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

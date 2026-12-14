@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối, Nghi lưu bản báo mới dưới việc trả rổ. Cô không mở lại giá đậu đã nhận, cũng không xóa sự cố vì một đồ vật đã được dọn trống. Hai việc cùng đứng đó, mỗi việc có người còn phải trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khi nhấc túi cuối khỏi rổ, người chuyển cất dừng tay vì thấy đậu rơi dưới quai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
