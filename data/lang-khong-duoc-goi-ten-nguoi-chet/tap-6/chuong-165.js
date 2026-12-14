@@ -27,3 +27,18 @@ export const CHUONG = {
     "Về nhà, cô báo Đào chưa nhận tới, không diễn thành chị thuận cho buổi gặp. Bến nhận rồi tự dời chỗ ngồi của mình, chân trái ở phía thoáng. Không chiếc bàn nào được phủ vải; trên mặt chỉ còn chỗ đặt nước cho những người sẽ phải nói bằng phần đời mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu trả chiếc bàn về chỗ ăn quen thay vì kê giữa sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

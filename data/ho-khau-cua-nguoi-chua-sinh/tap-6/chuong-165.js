@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chiều xuống, Định kéo rèm đúng khoảng mình muốn. Biên nhận giao thư nằm ở bìa xong, phiếu hẹn ở kẹp chờ, tờ ba hàng được lấy xuống để đọc tiếp. Ông ăn hết bát cơm, để buổi hướng dẫn còn ở phía trước; tối nay một phong bì đã tới đúng nhà mà không cần ai giữ chìa thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự ký nhận phong bì ở cửa nhà, sau tấm rèm mới lọc nắng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

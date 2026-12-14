@@ -25,3 +25,18 @@ export const CHUONG = {
     "Đến tối, Dư đi qua bình thường đã dùng tập, không thử thêm vì tâm trạng tốt. Bình cao vẫn ở tựa kho chủ với chắn có người nhận, mép chưa được chữa và chưa có phương án mới. Tiền đã vào là một điều thay đổi có thật; để nó chỉ thay đổi đúng phần được trả là lựa chọn hai thầy trò còn phải giữ bằng ngày làm tiếp theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn kiểm khoản thực vào trên điện thoại, cạnh bản giấy đã đối buổi sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
