@@ -1,6 +1,6 @@
-import { STORY_OVERVIEW } from '../../data/story-overview.js?v=a7dbb5d89e17';
+import { STORY_OVERVIEW } from '../../data/story-overview.js?v=8abceb88ae88';
 import { ARTICLE_META } from '../../data/article-meta.js';
-import { LISTED_GAMES } from '../../data/games.js?v=c5c887fc3ae1';
+import { LISTED_GAMES } from '../../data/games.js?v=d4bf979bf959';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
 import { WelcomeGate } from '../features/welcome/welcome-gate.js';
