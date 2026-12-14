@@ -23,3 +23,18 @@ export const CHUONG = {
     "Thu nghe họ đọc giờ cổng lớn lần cuối. Phần mái thấp còn đóng. Trên tờ ở nhà, chị gập câu về vết lún vào bên trong và để mặt số điện thoại ngửa lên. Lần tới ai xuống ở cổng lớn sẽ có người đứng sẵn; chuyến ấy vẫn phải tìm được người đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch188.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cùng ca trả chìa khóa vào tay bác sĩ ngay đầu quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch188-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

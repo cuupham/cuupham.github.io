@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối ấy cậu về đúng giờ đọc sách đã giữ. Miên không nhờ em đổi buổi sang tổng hợp phản hồi. Trên hiên, tờ chỉ đường còn đó, bên dưới không có hộp; ai muốn hỏi có thể tự chọn một đường đi mà không phải để lại câu chuyện của mình cho cậu trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch188.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương bảo Túc cất chiếc hộp khỏi chỗ dự định dán tờ chỉ đường.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch188-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
