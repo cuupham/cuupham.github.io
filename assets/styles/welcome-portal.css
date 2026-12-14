@@ -32,7 +32,7 @@
     --foot: calc(var(--sky) + 822 * var(--world));
     --rig: min(.345 * var(--world), (100cqh - 58 * var(--world)) / 1515);
   }
-  @media (max-width: 980px) and (orientation: portrait) {
+  @media (max-aspect-ratio: 6/5) {
     .portal-scene:not(.has-art) > :is(img, .hand-target) {
       --sky: calc(100cqh - 941 * var(--world));
     }
@@ -197,11 +197,11 @@ body:has(.portal.crossing) { overflow: hidden; }
   clip-path: inset(50%);
   white-space: nowrap;
 }
-@media (max-width: 980px) and (orientation: portrait),
+@media (max-aspect-ratio: 6/5),
        (max-width: 980px) and (max-height: 500px) and (pointer: coarse) {
   .portal { min-height: 100vh; min-height: 100dvh; }
 }
-@media (max-width: 980px) and (orientation: portrait) {
+@media (max-aspect-ratio: 6/5) {
   .portal { align-items: stretch; }
   .portal-landscape { inset: auto 0 0; height: 108.4%; }
   .portal-poster { bottom: 13.7%; height: 60%; }
@@ -209,7 +209,9 @@ body:has(.portal.crossing) { overflow: hidden; }
     background: linear-gradient(180deg, #151227a6 0%, #15122750 16%, transparent 32%);
   }
   .portal-top { inset: .8rem 1rem auto; }
+  .portal-top .wordmark { min-height: 0; }
   .portal-copy {
+    container-type: inline-size;
     display: grid;
     grid-template-rows: auto 1fr auto;
     align-items: start;
@@ -235,30 +237,54 @@ body:has(.portal.crossing) { overflow: hidden; }
     font-size: .78rem;
   }
 }
-@media (max-width: 375px) and (orientation: portrait), (max-width: 660px) and (orientation: landscape) {
+/* Compare available copy width to text size, including larger font preferences. */
+@container (max-width: 21.1rem) {
+  .portal-copy p { text-wrap: balance; }
+  .portal-actions { flex-wrap: nowrap; column-gap: .35rem; }
+  .portal-enter { flex: none; padding-inline: .55rem; font-size: .82rem; }
+  .portal-enter span { margin-inline-start: .3rem; }
+  .portal-skip { min-width: 0; padding-inline: .3rem; text-align: center; text-wrap: balance; }
+}
+@container (max-width: 18.85rem) {
+  .portal-enter span { display: none; }
+}
+@media (max-width: 825px) and (aspect-ratio > 6/5) {
   .portal-copy p { text-wrap: balance; }
   .portal-enter { padding-inline: .55rem; font-size: .82rem; }
   .portal-enter span { margin-inline-start: .3rem; }
 }
-@media (max-width: 375px) and (orientation: portrait) {
-  .portal-actions { flex-wrap: nowrap; column-gap: .35rem; }
-  .portal-enter { flex: none; }
-  .portal-skip { min-width: 0; padding-inline: .3rem; text-align: center; text-wrap: balance; }
-}
-@media (max-width: 335px) and (orientation: portrait), (max-width: 550px) and (orientation: landscape) {
+@media (max-width: 730px) and (aspect-ratio > 6/5) {
   .portal-enter span { display: none; }
 }
-@media (max-width: 1150px) and (orientation: landscape) {
+@media (max-width: 1150px) and (aspect-ratio > 6/5) {
   .portal-copy { width: 31vw; margin-inline-start: 6vw; }
 }
-@media (max-height: 500px) and (orientation: landscape) {
+@media (max-height: 560px) and (aspect-ratio > 6/5) {
   .portal-copy { margin-top: 3rem; }
   .portal-copy h1 { font-size: clamp(2.6rem, 8vh, 4.4rem); }
   .portal-copy p { margin-block: .65rem; }
 }
-@media (max-height: 320px) and (orientation: landscape) {
-  .portal-top { top: .5rem; }
-  .portal-copy h1 { font-size: 2.2rem; }
-  .portal-copy p { margin-block: .5rem; font-size: .88rem; line-height: 1.4; }
+@media (max-height: 440px) and (aspect-ratio > 6/5) {
   .portal-actions { gap: .25rem; }
+  .portal-copy { margin-top: 3.5rem; width: 34vw; margin-inline-start: 4vw; }
+  .portal-copy h1 { font-size: min(2.2rem, 7.5vw); }
+  .portal-copy p { margin-block: .4rem; font-size: min(.88rem, 3vw); line-height: 1.3; }
+  .portal-actions :is(button,a) { min-height: 44px; padding-block: .35rem; }
+  .portal-enter { font-size: min(.82rem, 3vw); padding-inline: .35rem; }
+  .portal-top { top: .25rem; }
+}
+@media (max-height: 650px) and (max-aspect-ratio: 6/5) {
+  .portal-top { top: .35rem; }
+  .portal-copy { padding-block: 3.1rem max(.45rem, env(safe-area-inset-bottom)); }
+  .portal-copy h1 { font-size: min(2.65rem, 7svh); }
+  .portal-copy p { margin-top: .25rem; font-size: min(.88rem, 2.7svh); line-height: 1.35; }
+  .portal-actions :is(button,a) { min-height: 44px; padding-block: .35rem; }
+}
+
+@media (max-height: 540px) and (max-aspect-ratio: 6/5) {
+  .portal-top { inset: .4rem 5vw auto; }
+  .portal-copy { padding-block: .6rem max(.2rem, env(safe-area-inset-bottom)); }
+  .portal-copy h1 { justify-self: end; font-size: min(8vw, 7svh); }
+  .portal-copy p { margin-top: 1rem; font-size: .75rem; line-height: 1.2; }
+  .portal-skip { padding-block: 0; line-height: 1.2; }
 }
