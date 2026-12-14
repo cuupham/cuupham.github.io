@@ -26,7 +26,7 @@
 /* Match the camera in portal-scene.resize even while the module is in flight.
    The rig is registered at the planted foot (508,1515), on garden row 822. */
 @supports (width: 1cqw) {
-  .portal-scene:not(.has-art) > :is(img, .hand-target) {
+  .portal-scene > :is(img, .hand-target) {
     --world: max(100cqw / 1672, 100cqh / 868);
     --sky: min(50cqh - 507 * var(--world), 100cqh - 846 * var(--world));
     --foot: calc(var(--sky) + 822 * var(--world));
@@ -47,6 +47,16 @@
     inset: calc(var(--foot) - 1515 * var(--rig)) auto auto calc(50% - 301 * var(--rig));
     translate: none;
     height: calc(1518 * var(--rig));
+  }
+  /* Keep the 46px palm target and include Lisa's fingers on larger displays. */
+  .hand-target::after {
+    content: "";
+    position: absolute;
+    top: calc(50% - 21 * var(--rig));
+    left: calc(50% - 60 * var(--rig));
+    width: calc(100 * var(--rig));
+    height: calc(86 * var(--rig));
+    border-radius: 16% 35% 44% 15%;
   }
   .portal-scene:not(.has-art) .hand-target {
     --hand-x: calc(50% - 244 * var(--rig));
