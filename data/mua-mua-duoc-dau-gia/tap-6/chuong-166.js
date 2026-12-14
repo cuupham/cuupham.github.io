@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối ca, hai ô trên đề nghị vẫn trắng. Nhưng dưới chúng đã có một cái tên được giữ khỏi việc chưa nhận, và một chiếc ghế được trả về chỗ không cản người làm. Lần này sự trống không ấy nói chính xác hơn điều cô đang có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đứng hỏi về người trực, chiếc ghế cạnh bàn liên lạc vẫn để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

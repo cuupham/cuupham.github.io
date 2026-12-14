@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở nhà Định, hai quả chanh vẫn nguyên, một quả để mai. Ông cất rau cho bữa sau, kéo rèm bớt sáng rồi mở cửa đổ rác đúng lối gần nhà. Chuyến chợ vẫn có người cùng đi. Cái cửa đóng lại sau lưng ông không giữ hộ tương lai, nhưng tối ấy ông đã ra ngoài một lần nữa mà không giao chìa cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đặt bớt một bó rau xuống quầy và chọn phần đủ nấu hai bữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

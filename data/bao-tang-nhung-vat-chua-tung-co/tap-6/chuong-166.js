@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư cất giấy chi vào phần thường, trả mặt bàn cho công việc. Chỗ trống trên giá bớt một khoảng vì vật liệu có nhu cầu thật, không đầy lên bằng mọi món người bán gợi. Khi thầy gọi anh tới xem điểm tựa trước lượt làm, anh bước lại, hai tay không còn giữ tiền hay một khoản trả nợ tưởng tượng. Buổi làm bắt đầu bằng đúng thứ đã mua và đúng phần họ nhận làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt tiền thừa cạnh giấy mua trên bàn ngoài để Tấn đối lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô cất hộp bút vào túi, không đặt giữa bàn. Buổi công sáng nay đã khép bằng tiền được lĩnh; buổi chiều chưa có tờ nào để đánh dấu xong. Khi tiếng chân người khách tới ngoài cổng, Bến tự lên tiếng mời, đúng chỗ bà đã chọn ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đưa hai gói ra chỗ sáng để cùng chủ hàng đối lại trước khi buộc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

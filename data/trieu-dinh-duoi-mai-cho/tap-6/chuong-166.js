@@ -21,3 +21,18 @@ export const CHUONG = {
     "Gần hết buổi, một gánh đi qua mà người mang nghiêng đòn về phía mái như thói quen. Nhạn gọi ông dựng đòn thẳng, chỉ đầu thanh đã trễ. Ông đứng lại nhìn khoảng sáng dưới cây que, rồi đi lên phía ghế. Tấm ván rời nằm dựng trong vách khô, còn phần chung vẫn ở nguyên chỗ người thợ đã dặn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn giữ đầu dây trên mặt đá để người thợ so với chỗ buộc cũ sau mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

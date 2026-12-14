@@ -28,3 +28,18 @@ export const CHUONG = {
     "An nhận lần sau sẽ giữ vải khác, rồi hỏi anh có muốn ăn phần rau còn lại không. Trên mặt bìa đã khô, bài làm đúng và bài từng cần nhắc nằm chung một xấp. Không trang nào được mở giữa bữa. Khi đèn giảm, cô gấp miếng lót mới vá một mép, chừa mép còn lại cho một buổi khác mà không thấy tối nay bị bỏ dở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch166.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tháo mấy mũi khâu vừa kéo dúm, Kha thả lỏng góc miếng lót.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch166-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
