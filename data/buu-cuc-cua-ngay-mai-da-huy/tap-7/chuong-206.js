@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cháu gấp tờ đáp, đặt nơi bà vừa chỉ rồi ngồi tựa lưng lần đầu từ lúc về. Bà hỏi một bên áo ướt đã lạnh quá chưa. Cô cười nhỏ, đáp bây giờ mới thấy lạnh, và dịch vai ra khỏi chỗ gió lùa theo lời bà nhắc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An dừng đọc lời nhắn khi bà đưa tay ra, giữ tờ giấy mở ngay cạnh đầu gối bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

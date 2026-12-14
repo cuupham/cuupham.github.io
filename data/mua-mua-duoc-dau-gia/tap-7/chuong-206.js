@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đặt điện thoại xuống, Nghi dọn chỗ bàn. Một khoản tiền đã đi hết phần đường của nó; đoạn còn lại thuộc chuyến chở, người giao và người nhận ngày mai. Cô có thể đợi kết quả mà không phải viết trước thay họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ bể chỉ lượng nước còn thiếu trên bản số dư để Hà Nghi đối lại với lượng đặt chuyến riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

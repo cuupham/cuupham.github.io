@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên đọc thông báo nhận trên máy chị, xác nhận đúng nơi nhận rồi trả máy. Chưa có lịch đổi được chấp thuận, chưa có tiền hoàn, chiếc áo cũng chưa xong. Nhưng khi tiếng máy may chạy lại, cô biết mình vừa rời một căn nhà có người tự sắp thứ tự việc của họ; hồ sơ không phải thứ duy nhất được phép quyết định ngày mai bắt đầu bằng gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch206.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt bản trả lời trong tầm tay Vân, cạnh chiếc áo xanh đang may dở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch206-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
