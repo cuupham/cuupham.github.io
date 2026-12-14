@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở nhà, Định đặt biên nhận trên bàn dưới cửa sổ. Rèm mới chưa tới ngày treo. Ông kê giấy xa vệt nắng, viết câu muốn hỏi về thư không giao được ngay bên mẫu trống, để lần tới mình không phải nhớ bằng sự sốt ruột."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đẩy trả túi hồ sơ chưa mở qua khe bàn vì số ngoài bì không khớp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
