@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tới giờ đóng cửa, thầy tự cất bìa ghi chú, anh treo túi rỗng. Một số dụng cụ đã quay về ngăn dùng thường, sẵn cho việc có thật trên bàn. Xưởng chưa hết khó, đồ trong kho chủ chưa được chữa, nhưng một cuộc kiểm không còn tồn tại đã thôi chiếm cả cách họ tìm một cây thước vào buổi sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn cất thước về ngăn dùng chung và để riêng khăn sạch với khăn đã dùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

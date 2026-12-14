@@ -31,3 +31,18 @@ export const CHUONG = {
     "Kha cùng cô về lấy bữa, không biến câu ấy thành lời hứa chịu đựng mọi công việc. Buổi chiều An viết đơn xin luyện bản phụ, để phần giờ học trống chờ đối lịch. Trên trang riêng của cô chỉ có những câu hỏi được phép mang đi; cô giữ được chúng mà không cần mang một mảnh công việc của người khác ra khỏi bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bút trên trang trắng ở chiếc ghế sau bàn ghi sổ, không ghi mã chuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

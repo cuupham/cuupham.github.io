@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi rửa bát, Thêu tính phần tiền thật còn đủ thêm được quãng nào, chưa đưa mốc mới cho dì trước lúc tính xong. Nước trên tay đã nguội. Một tổng được để thiếu đúng chỗ, một ngày công đã lĩnh, một buổi chiều không nhận việc ngoài lời nhờ: cô mang về những điều nhỏ ấy, đủ để ngày hôm nay không phải mượn của ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu xem dòng còn chưa rõ trên sổ hàng, tách nó khỏi các khoản đã đối được.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

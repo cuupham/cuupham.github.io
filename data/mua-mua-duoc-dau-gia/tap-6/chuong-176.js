@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô khóa phần cửa mình còn chịu giữ tới hết ngày theo biên nhận. Chìa đỏ đã nằm trong phần quỹ nhận; văn bản hiệu lực ở tay cô. Mỗi thứ có người giữ khác nhau, và lần này cô không được mang cả hai về để tiếp tục như cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi mở từng ngăn để Duyên chỉ vật theo bản kiểm, không bật công tắc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
