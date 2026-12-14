@@ -32,3 +32,18 @@ export const CHUONG = {
       "Lúc chị đi cùng chuẩn bị rời, phía dưới chân bà bây giờ là nền bằng. Chị đặt chai xuống vừa tầm, nói giờ mình phải ra xe, và để bà nghe người nhận tự nói phần anh sẽ ở lại bên ghế của bà, không phải nghe qua người sắp rời phòng hay đoán phần việc còn lại từ tiếng cửa khép phía sau lưng mình nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trong xe đang dừng, bà hỏi ai sẽ đón qua gờ nếu người đón phải quay vào; chị đi cùng xem tờ giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
