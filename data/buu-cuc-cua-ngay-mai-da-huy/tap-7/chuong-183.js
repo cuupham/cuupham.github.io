@@ -23,3 +23,18 @@ export const CHUONG = {
     "Dưới sân, Hạnh đặt nét cuối bên câu vừa nhận. Nó chưa tới tay người mẹ, chưa đổi một vị trí trên đường. Nhưng người vợ đã giữ được việc mẹ tự nhận thư của mẹ và việc mình muốn gặp mẹ đứng cạnh nhau, thay vì lấy điều thứ nhất làm quyền mở hết điều còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách tới gần lồng để người vợ nghe rõ lời Hạnh qua tiếng gà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
