@@ -29,3 +29,18 @@ export const CHUONG = {
     "Họ ăn món quen, chuyền bình nước tới người cần rồi trả nó về giữa. Khi đứng dậy, An tự mang giỏ; bìa giấy trong đó giữ cả lỗi cũ, phần đã làm được và chỗ còn phải học. Kha đi bên cạnh tới cửa toa, rồi để cô rẽ về giờ riêng đã chọn. Câu hỏi kế tiếp của con đã có người nhận dạy, và anh không cần đi trước để viết sẵn câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người hướng dẫn bổ sung dòng còn cần gợi hỏi; An nhìn lại hai dòng nhận xét.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ở ghế, ông đặt bàn tay đau lên đầu gối thay vì dưới đùi. Ông vẫn nhìn cửa. Hôm nay, ông có thể muốn một con đường cho mình và còn ngồi lại giữa những người chưa chọn đi, không phải trả chỗ bằng một lượt giữ nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ ôm con gọn lại, nhìn chiếc ghế trống khi người chờ giấy đã tới gần bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

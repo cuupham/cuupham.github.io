@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tới mốc giao, người giữ chìa bước ra đúng lối đã dọn và đi lấy hàng. Trong ngăn ban ngày còn một tờ đợi trả. Người trực vừa nhận máy biết tay phải đưa về đâu nếu người ấy gọi lại, và giờ tối vẫn chưa mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu mang chồng khay rỗng ra quầy, người trực chừa cho chị chỗ cạnh máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

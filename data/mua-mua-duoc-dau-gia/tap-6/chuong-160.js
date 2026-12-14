@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi gập bản rà, để dòng hoàn thành nằm nguyên cạnh những khoản còn mở. Chiều nay không có đoàn xe chờ lệnh cô, không có máy được mở nhờ một câu kết. Có hai bên từng nhận đúng phần mình dưới một mái, và từ đó cô biết rõ hơn việc còn phải làm nếu muốn những người giữ tuyến có thể nhận thêm một ngày khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đọc tờ kết chuyến mới trước; Tuân ngồi cạnh, tập nghĩa vụ cũ để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
