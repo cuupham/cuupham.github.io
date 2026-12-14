@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa có tiếng người đi ngang đoạn gần. Cha ngẩng lên, rồi nhìn cô trước khi hỏi. Cô vẫn ở đó. Lần này không ai phải chứng nhận một ngày trí nhớ đã khỏi; hai người chỉ tìm lại đúng người mình đang nói cùng, ngay giữa tiếng gọi chưa từng đưa cô sang phòng khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân lên tiếng ngay bên cạnh để cha dừng tay; chiếc hộp vẫn ở chỗ cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

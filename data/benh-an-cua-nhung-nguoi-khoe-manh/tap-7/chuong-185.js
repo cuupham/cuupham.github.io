@@ -24,3 +24,18 @@ export const CHUONG = {
     "Lúc được đưa qua mái, Thu ngoái lại. Tấm lát chỉ nghiêng một góc. Từ phía cửa nhìn ra, chỗ ấy vẫn giống con đường chị vừa thử đi bằng mắt. Trong lòng chị, bàn tay trái nằm im, cách hẳn chiếc túi mà mỗi lần xuống xe chị vẫn đón. Chị không thử nhích ngón tay nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Từ bậc xe, Thu nhìn chiếc ghế đã đặt chắc bốn chân trên nền lát trước mái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

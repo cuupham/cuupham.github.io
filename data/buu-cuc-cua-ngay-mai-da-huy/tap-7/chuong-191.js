@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà giáo đi lấy sổ. Cái cặp vẫn ở trước ngực bà, còn cửa gian được phụ trách khép bớt để chắn mưa. Trong khoảng sáng hẹp lại, cháu bà An đã quay sang hỏi bà có muốn gửi thêm một thứ chỉ Hạnh được đọc hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô giáo ôm cặp bìa và chỉ về phía bảng trường ở đầu hành lang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

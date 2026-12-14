@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà giáo đứng chờ ngoài khoảng cửa khô. Một tờ riêng đã có chỗ trong cặp, còn câu trả lời chưa có người mang. Khi phụ trách hỏi cháu trước mặt người đàn ông, cô nhận đem về nếu Hạnh trao tận tay, và nói rõ sẽ không mở tờ gấp giữa đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giáo đợi người đàn ông gấp kín tờ câu hỏi rồi mới nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

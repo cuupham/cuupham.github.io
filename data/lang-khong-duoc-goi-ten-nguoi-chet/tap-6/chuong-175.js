@@ -28,3 +28,18 @@ export const CHUONG = {
     "Sau bữa, Thêu đặt hộp bút gần túi nghề cho sáng mai. Không có lời chung mới để mang theo, không có phiên họp đã hẹn thay việc kiếm công. Ba người đã từng cùng ngồi một buổi; từ đó, mỗi người vẫn phải tự mở miệng khi tới đúng phần mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Trước cửa từ đường, Sản giữ tay yên, chưa đưa tới chỗ cất chìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

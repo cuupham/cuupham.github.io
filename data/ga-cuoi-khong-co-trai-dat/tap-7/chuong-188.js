@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lụa giữ bàn tay nghỉ trên khăn, bảo nếu có hỏi chỗ rửa thì hỏi cả ai lau khô sau cùng. An thêm câu ấy vào giấy, không ghi tên bà vào danh sách xin ở. Bốn phòng trong một mục giấy đã đem lại những việc nhỏ để hỏi; cô mang chúng theo, chưa gấp tờ điều kiện thành chiếc chìa khóa mà chưa ai giao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch188.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đưa An tờ điều kiện xem khu phòng, vẫn giữ kín hồ sơ người đang ở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch188-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

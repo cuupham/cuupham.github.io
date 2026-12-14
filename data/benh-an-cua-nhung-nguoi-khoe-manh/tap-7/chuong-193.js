@@ -28,3 +28,18 @@ export const CHUONG = {
       "“Nếu sân vẫn đầy, tôi ngồi ở chỗ xe dừng được và gọi đúng bàn trước khi tiến thêm.”"
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái giữ ngón tay ở dòng ghi quãng chờ xe, để người cùng ca đối lại giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

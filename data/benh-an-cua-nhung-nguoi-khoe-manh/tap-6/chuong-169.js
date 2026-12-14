@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài bậc, họ đặt một đồng vào tay cho khỏi phải mở túi trên xe. Hôm nay họ đã từ chối một chuyến nguyên buổi. Họ còn một giờ tập trung cho sáng mai, và tờ cần mở ở cổng chỉ có giờ ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới nhận việc gập mẩu giờ riêng lại trong lòng bàn tay khi nghe giờ xe đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

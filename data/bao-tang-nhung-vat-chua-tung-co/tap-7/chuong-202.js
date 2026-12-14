@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ngoài cửa, anh nhìn lịch xưởng trên máy mình trước khi nhận một hẹn khác. Phần giờ trống của anh cũng cần được đối thật. Anh bắt đầu ở đó, với người có quyền nhận nó, thay vì lại lấy lòng tốt của Hạnh đặt vào một ô chưa ai hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đưa bìa nguồn lại và hỏi Hạnh có tiếc lượt việc vừa từ chối không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

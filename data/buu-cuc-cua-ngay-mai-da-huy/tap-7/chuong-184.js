@@ -23,3 +23,18 @@ export const CHUONG = {
     "Dưới sân, Hạnh giữ bút thấp, chờ câu được chọn thay vì tự nối nó từ tin căn bếp. Bà An đã có một phần hiểu sai được gỡ bằng đúng người nhận tin. Phần chưa nói vẫn ở trong túi cháu, chưa bị một chuyến đi tới gần biến thành món phải giao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khách may chạm vành mũ khi nhắc lần mình đọc nhầm rồi được sửa trước lúc đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

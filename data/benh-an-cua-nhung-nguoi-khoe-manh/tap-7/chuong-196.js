@@ -29,3 +29,18 @@ export const CHUONG = {
       "Đến gần giờ chuyến sau, người giữ máy báo họ đã tìm được tờ rồi. Thu nhìn tờ giờ của mình, gấp mốc đầu vào. Buổi sáng tới An Bờ sẽ ngắn hơn dự tính. Chị ngồi đợi đến lúc tự nhìn thấy chỗ trống sát cửa, không đứng dậy theo tiếng xe từ xa hay gọi với theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu giơ điện thoại cho Tâm cùng xem giờ ở đầu dốc; gói đồ ăn nằm cạnh túi trên bờ gạch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

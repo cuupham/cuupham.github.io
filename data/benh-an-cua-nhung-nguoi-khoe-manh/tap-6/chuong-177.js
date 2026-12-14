@@ -25,3 +25,18 @@ export const CHUONG = {
     "Mẩu ngoài ghi cửa kho, người nhận và hai giờ. Họ gấp phần tên vào trong, đứng lên bỏ cả hai đồng vào túi. Trên giá đã được chọn, chị xếp chuyến đặt ngang một đoạn nẹp cũ để dành chỗ. Phần mái bên cạnh vẫn còn vướng số ván chưa chuyển."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới nhận việc đặt hai đồng tiền xe cạnh mẩu hẹn còn để trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

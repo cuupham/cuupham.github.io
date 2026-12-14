@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trên lịch làm việc, mốc khóa sổ vẫn ở phía trước. Miên đặt báo cáo hai trường hợp vào phần đã kiểm, để câu hỏi nguồn tiền ở phần đang chờ. Cô tắt đèn bàn đúng lúc Túc gọi lấy bát: nước đã tới một căn phòng, bữa ăn đã tới một người, còn điều chưa được trả lời sẽ có tên người chịu hỏi vào sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh vặn vòi và hứng nước vào nồi rửa rau trong lượt phục vụ đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

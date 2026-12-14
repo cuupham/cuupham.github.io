@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi về, Nghi đặt bản còn lại vào ngăn cần theo dõi. Trạm chưa bị rút, tuyến chưa có lịch dài, và cô không còn một đề nghị hứa giữ cả hai bằng người chưa nhận việc. Khoảng trống trên trang giấy cuối cùng đã có người chịu trách nhiệm về nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đọc phạm vi kỹ thuật ở bàn đối diện khi Hà Nghi vừa đặt bút xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

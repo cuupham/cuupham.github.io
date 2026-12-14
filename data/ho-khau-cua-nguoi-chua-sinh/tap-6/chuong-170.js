@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở căn nhà có rèm, Định cất giấy đổi địa chỉ vào bìa xong. Kẹp trước cửa giữ trả lời sắp lịch và bản nháp ba dòng, chờ đúng người nhận đúng phần. Ông vẫn cần giúp, vẫn giữ chìa trong túi áo. Trước khi tắt đèn, ông viết câu hỏi cho buổi tới ở đầu trang: người được nhờ phải dừng ở đâu để mình còn được nói tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên rửa bát sau bữa, Túc lau bàn trong khi điện thoại vẫn để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

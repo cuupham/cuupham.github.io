@@ -31,3 +31,18 @@ export const CHUONG = {
     "Ra cổng, cô quay vai chậm một lần rồi thả tay xuống. Hai buổi hữu hạn đã kết thúc, không thành công việc thường xuyên. Nghi đem về được tiền thật cùng khả năng nói đã hết giờ mà không phải giấu hàng chưa làm sau lưng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi dừng tay khi chỗ chờ kiểm tra đã đầy, để nguyên hàng can chưa xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

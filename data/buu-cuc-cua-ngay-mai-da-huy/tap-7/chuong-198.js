@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài đường, tiếng bánh xe xa dần. Cô đặt cốc đã uống xong vào chỗ Hạnh chỉ, rồi ngồi đợi câu trả lời đầu tiên. Máy điện thoại vẫn im, nhưng khoảng chờ vừa có điểm dừng do hai người chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người gửi cầm lại phong bì ở quầy, còn cháu bà An chờ Hạnh gọi lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

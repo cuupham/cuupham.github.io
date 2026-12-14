@@ -3,8 +3,8 @@ import { ARTICLE_META } from '../../data/article-meta.js';
 import { LISTED_GAMES } from '../../data/games.js?v=c5c887fc3ae1';
 import { getProgress } from '../features/novel/progress.js';
 import { loadStoryInfo, nhanChuong, nhanTap, timTap, urlDocChuong } from '../features/novel/story-data.js';
-import { WelcomeGate } from '../features/welcome/welcome-gate.js';
-import { createPortalScene } from '../features/welcome/portal-scene.js?v=82c40ed634fc';
+import { WelcomeGate } from '../features/welcome/welcome-gate.js?v=d1b325753991';
+import { createPortalScene } from '../features/welcome/portal-scene.js?v=3791c7e13b03';
 import { initThemeToggle } from '../features/theme/theme-toggle.js';
 import { initReveal } from '../features/reveal/reveal.js';
 
@@ -48,7 +48,8 @@ function showLibraryDeepLink() {
 }
 
 // The greeting is per visit; entry never writes a seen flag.
-if (!showLibraryDeepLink()) gate.show();
+if (!showLibraryDeepLink() && welcome.dataset.pending !== 'entered') gate.show();
+delete welcome.dataset.pending;
 
 window.addEventListener('hashchange', showLibraryDeepLink);
 

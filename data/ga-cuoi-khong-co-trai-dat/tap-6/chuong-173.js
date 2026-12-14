@@ -32,3 +32,18 @@ export const CHUONG = {
     "Kha nhìn miếng lót nằm phẳng trong đáy, không đem nó làm ví dụ cho sự kiên nhẫn cô cần ở bài thi. Anh trả kim vào vải, cất bát sạch lên kệ. Có một món đã xong vào hôm nay, trước khi biết việc lớn hơn sẽ ra sao; An có thể đi tới lớp mà không phải mang cả đời sống trên tàu vào để được chấm cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An luồn chỉ từ mặt vải để đường vá của miếng lót giỏ nằm phẳng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

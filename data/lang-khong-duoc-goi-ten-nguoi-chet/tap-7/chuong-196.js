@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy Bến không nhìn ghế nhiều. Bà lấy chỗ thấp ngồi cạnh bàn, bảo ngày mai để lối đủ rộng cho người thợ xem, không dọn hòm. Thêu gật, cất giấy tính bữa và giấy hẹn vào hai chỗ; một tờ giữ mốc đã trả, một tờ giữ cuộc tới đã đặt với khoản còn phải trả thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến nhắc Thêu rằng món nợ bữa sáng đã trả; Thêu vẫn nhìn vết gạch trên tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

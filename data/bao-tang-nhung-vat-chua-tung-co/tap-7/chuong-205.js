@@ -28,3 +28,18 @@ export const CHUONG = {
     "Dư trở về xưởng với chiếc bìa chưa mở và cảm giác hơi ngượng còn ở đó. Anh không được thêm nguồn trong buổi trưa. Nhưng hai người đã đi hết một bữa ăn mà chị không phải dùng cả thời gian nhai để canh phần nào của lời mình sẽ bị đưa vào câu chuyện chung."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh gắp phần cơm của mình, còn Dư rút tay khỏi khóa túi và để câu chuyện công việc lại sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

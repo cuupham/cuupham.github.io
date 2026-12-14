@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi Thêu đứng lên về, chị cũng bắt đầu gấp hàng. Hôm nay có một khoản đã nhận, một đề nghị trả chậm bị từ chối, mép thưa vẫn thuộc chị. Không còn đoạn chắc ấy cho lần tới; chị buộc giỏ nhẹ đi, nhìn khoảng bàn trống rồi tự kéo nó sát vào trong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào kéo phần vải còn lại về sau khi người mua đề nghị trả tiền lần sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

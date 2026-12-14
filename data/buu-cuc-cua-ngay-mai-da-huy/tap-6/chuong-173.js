@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân khép sổ đang để trên đùi. Cô chưa viết một đoàn hay một đường mới nối tới quầy. Khi cha bảo muốn ngồi thêm, cô gật và ngồi cùng; ngoài cửa, người trông phòng bắt đầu hỏi người chờ giấy mình sẽ đợi ông ở đâu trên đoạn sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ đặt chai nước sát đùi và ôm bé lại, chọn ở trong gian trú mưa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

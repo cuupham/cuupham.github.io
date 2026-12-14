@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bà dựa lại ghế, để cháu ngồi không bên cạnh. Lá thư cuối còn kín ở ngăn Vân giữ; bản dài còn chưa gửi. Nhưng giữa hai bà cháu, một khoảng ngồi cạnh đã thôi phải chứa thêm một lỗi chưa từng xảy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An tự thu góc chăn; cô cháu dừng tay rồi cùng bà bật cười.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

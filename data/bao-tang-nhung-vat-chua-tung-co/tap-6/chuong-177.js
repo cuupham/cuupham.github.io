@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trước khi nghỉ, Tấn ghi vào lịch riêng rằng chưa nhận lượt kiểm mới. Ông đặt bút xuống, không điền khoảng còn lại bằng một buổi dự phòng. Ngày mai vẫn có thể có lời gọi, nhưng đêm nay không có người thợ nào ở xưởng phải đợi công đã được nhận miệng thay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt cốc nước cạnh Tấn sau cuộc gọi chưa chốt việc xem lại bộ gốm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

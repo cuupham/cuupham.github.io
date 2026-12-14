@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ông bảo vậy cứ ngồi. Cô đáp được lúc này, cảm thấy sự tiếc không biến mất vì đã hiểu đúng. Một chiếc ghế ở phòng khác còn trống không phải thất bại của cả gian, nhưng cơ hội vừa hết người dẫn vẫn là một điều họ thật sự đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trông phòng xoa hai tay ngoài ngưỡng, không bước dép ướt vào gian trú.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

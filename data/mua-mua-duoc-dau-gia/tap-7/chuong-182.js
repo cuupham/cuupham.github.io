@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô đặt bản đã duyệt vào ngăn mua nước, giữ tờ chưa cấp ở ngoài. Ngăn đầu nhẹ hơn mong muốn, nhưng cô có thể mở nó trước người bán mà không phải mượn uy tín của một ca trạm đã hết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi giữ lại tờ phần chưa được cấp bên cạnh hồ sơ nghĩa vụ khi hai bên đối cách thanh toán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

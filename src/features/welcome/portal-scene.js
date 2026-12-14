@@ -8,7 +8,7 @@ export function createPortalScene(welcome) {
   const hand = scene.querySelector('.hand-target');
   const status = welcome.querySelector('#portal-status');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const portrait = matchMedia('(max-width: 980px) and (orientation: portrait)');
+  const portrait = matchMedia('(max-aspect-ratio: 6/5)');
   const shortTouch = matchMedia('(max-width: 980px) and (max-height: 500px) and (pointer: coarse)');
   const info = {
     gardenBase: [0, 0],
@@ -252,17 +252,25 @@ export function createPortalScene(welcome) {
   function invitationPose(elapsed, wait) {
     const beat = wait*1.49;
     const prepare = ease(elapsed/.57);
+    // Only the head and ponytail move while Lisa waits. Blend into the
+    // original invitation pose before the first registered turn frame.
+    const invitation = ease(elapsed/turnFrom);
+    const idle = motion.matches ? 0 : (1-invitation)*ease(wait/.85);
+    const idlePhase = 2*Math.PI*wait/4.2;
+    const hairSway = idle*(.040*Math.sin(idlePhase-.65)+.012*Math.sin(2*idlePhase-.9));
     const hipTurn = ease((elapsed-.24)/.55);
     const shoulderTurn = ease((elapsed-.10)/.56);
     const chestYaw = .61*shoulderTurn;
     const hipYaw = .43*hipTurn;
-    const hip = [idleHip[0]+(1-hipTurn)*15*Math.sin(beat)+15*hipTurn,idleHip[1]+7];
-    const hipAngle = (1-hipTurn)*(-.024*Math.sin(beat))+.024*hipTurn;
+    const hip = [idleHip[0]+invitation*(1-hipTurn)*15*Math.sin(beat)+15*hipTurn,idleHip[1]+7];
+    const hipAngle = invitation*(1-hipTurn)*(-.024*Math.sin(beat))+.024*hipTurn;
     const waistAt = projectedJoint(waist,idleHip,hip,hipAngle,hipYaw);
     const lean = hipAngle+.058*shoulderTurn;
     const neck = projectedJoint(idleNeck,waist,waistAt,lean,chestYaw);
-    const headAngle = .16*lean+(1-prepare)*.031*Math.sin(beat*.87-.3);
-    return {base:origin,scale:layout.figureScale,hip,hipAngle,hipYaw,chestYaw,waistAt,lean,neck,headAngle,prepare};
+    const headAngle = .16*lean+invitation*(1-prepare)*.031*Math.sin(beat*.87-.3)
+      +idle*.033*Math.sin(idlePhase);
+    return {base:origin,scale:layout.figureScale,hip,hipAngle,hipYaw,chestYaw,waistAt,
+      lean,neck,headAngle,prepare,invitation,hairSway};
   }
 
   function farArmPart(part, pivot, at, angle) {
@@ -303,16 +311,17 @@ export function createPortalScene(welcome) {
   }
 
   function lisa(elapsed, wait, pose) {
-    const {base,scale,hip,hipAngle,hipYaw,chestYaw,waistAt,lean,neck,headAngle,prepare} = pose;
+    const {base,scale,hip,hipAngle,hipYaw,chestYaw,waistAt,lean,neck,headAngle,prepare,invitation,hairSway} = pose;
     const reach = ease((wait - .14) / .72);
     const beat = wait*1.49;
     const respond = ease(elapsed/.1)*(1-ease((elapsed-.1)/.20));
     const lower = ease((elapsed-.12)/.55);
     const armAt = projectedJoint(shoulder,waist,waistAt,lean,chestYaw);
-    const armTurn = lean+(1-prepare)*(.084*(1-reach)+.024*Math.sin(beat-.45))
+    const armTurn = lean+invitation*(1-prepare)*(.084*(1-reach)+.024*Math.sin(beat-.45))
       -.33*lower+.07*respond;
     const hairAt = jointPoint(idleHairRoot,idleNeck,neck,headAngle);
-    const tail = headAngle+(1-prepare)*(.045*Math.sin(beat-.8)+.02*Math.sin(beat*1.66))-.08*prepare;
+    const tail = headAngle+hairSway
+      +invitation*(1-prepare)*(.045*Math.sin(beat-.8)+.02*Math.sin(beat*1.66))-.08*prepare;
     ctx.save();
     shadow(base[0]-22,base[1]+15,94,20,.43,-.19);
     for (const {sole} of feet) shoeContact(base[0]+(sole[0]-frontFoot[0])*scale,base[1],scale,0,true);
@@ -323,14 +332,14 @@ export function createPortalScene(welcome) {
     drawFarArm(pose,elapsed);
     for (const [index,foot] of feet.entries()) {
       const hipAt = projectedJoint(foot.hip,idleHip,hip,hipAngle,hipYaw);
-      const heel = (1-prepare)*.064*ease(Math.max(0,(index===0?1:-1)*Math.sin(beat)-.38)/.62);
+      const heel = invitation*(1-prepare)*.064*ease(Math.max(0,(index===0?1:-1)*Math.sin(beat)-.38)/.62);
       stepLeg(foot,hipAt,foot.sole,heel,0);
     }
     torsoSection(idleHip,hip,hipAngle,hipYaw,540,850);
     torsoSection(waist,waistAt,lean,chestYaw,225,558);
     const [handX,handY] = inviteArm(armAt,armTurn,respond,lower);
     drawLayer('inviteHead',idleNeck,neck,headAngle);
-    const warmth = smile(wait%7.8,.87,1.52)*(1-prepare);
+    const warmth = invitation*smile(wait%7.8,.87,1.52)*(1-prepare);
     if (warmth > 0) {
       ctx.globalAlpha = warmth;
       drawLayer('inviteSmile',idleNeck,neck,headAngle);
@@ -443,16 +452,21 @@ export function createPortalScene(welcome) {
       if (firstRow<0) continue;
       const lastRow = stops.findLastIndex(visible);
       const rowHeight = rasterHeight/(stops.length-1);
-      layer.clearRect(0,0,rasterWidth,rasterHeight);
+      // Composite only the strip whose blend weights are non-zero.
+      // Keep a guard pixel on each side of the interpolated gradient.
+      const y = Math.max(0,Math.floor((firstRow-1)*rowHeight)-1);
+      const bottom = Math.min(rasterHeight,Math.ceil((lastRow+1)*rowHeight)+1);
+      const h = bottom-y;
+      layer.clearRect(0,y,rasterWidth,h);
       paintPivotPose(layer,image,marks,target,index,{left:0,right:rasterWidth,
         top:(firstRow-1)*rowHeight,bottom:(lastRow+1)*rowHeight});
       const mask=layer.createLinearGradient(0,0,0,rasterHeight);
       for (const {row,weights} of stops) mask.addColorStop(row,`rgba(0,0,0,${weights[index]})`);
       layer.globalCompositeOperation = 'destination-in';
       layer.fillStyle = mask;
-      layer.fillRect(0,0,rasterWidth,rasterHeight);
+      layer.fillRect(0,y,rasterWidth,h);
       layer.globalCompositeOperation = 'source-over';
-      composite.drawImage(layer.canvas,0,0);
+      composite.drawImage(layer.canvas,0,y,rasterWidth,h,0,y,rasterWidth,h);
     }
     const facePose=Math.round(headAngle);
     if (Math.abs(headAngle-facePose)>.45) {

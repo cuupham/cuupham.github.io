@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người tiếp nhận ghi yêu cầu, hẹn báo lại phần sắp lịch; chưa có chuyến nào được đặt từ lời ấy. Định cất giấy ướt riêng, không viết đè cho trông đủ. Đêm đó ông bỏ dấu hỏi khỏi buổi sáng mai, giữ nguyên cái giá đã mất một người đi cùng. Số việc vẫn rõ, và ngày chưa rõ vẫn được để trống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch169.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định chụp lại tờ báo bị ướt trên khay để giữ nguyên hiện trạng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch169-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

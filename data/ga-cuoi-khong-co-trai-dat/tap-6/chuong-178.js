@@ -30,3 +30,18 @@ export const CHUONG = {
     "An không rút chúng ra. Khi hai người về toa, biên ngày tám mươi tám đang được người sau đọc trên bảng. Cô đi qua nó, biết có bữa ăn hôm nay dù câu trả lời việc làm chưa tới; lần đầu nghĩ về một ca hỗ trợ, cô có thể hỏi mình muốn nhận gì mà không phải nghe tiếng đói của cả đoàn trả lời thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt trang bổ sung cạnh bản phụ, giữ nguyên dòng cũ để báo người giám sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

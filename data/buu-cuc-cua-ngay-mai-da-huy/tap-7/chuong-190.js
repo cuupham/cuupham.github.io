@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cô ngồi lại, không biến các phần chưa xong thành cùng một thất bại. Phụ trách gọi người tiếp theo ở bàn, còn dòng vừa sửa để mở. Phía bên kia sân, người đàn ông giữ tập giấy riêng của mình và phần cần lấy dưới nhà vẫn chưa mất; lần này, ít nhất nó không bị gọi là đã được giải chỉ vì ông đã có một chỗ ngồi khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đứng trong ngưỡng phòng, gọi qua khoảng sân còn đọng nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

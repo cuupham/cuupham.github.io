@@ -30,3 +30,18 @@ export const CHUONG = {
     "Người xem nhận ra khe nối từ phía ngược lại, hỏi chỗ không có hình cần ai kiểm. Kha chỉ mục yêu cầu mới, chưa điền tên người nhận. Cuộc quan sát đã hoàn tất và tiền đã trả; nhờ giữ nguyên mép ảnh, câu hỏi tiếp cuối cùng chỉ vào một phần cụ thể của đường, thay vì bắt mọi người góp thêm tiền để đuổi theo một khoảng tối không có địa chỉ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha nhìn hai góc ảnh: mép khe nối hiện ra, nhưng phần gối phía dưới vẫn bị che.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

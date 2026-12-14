@@ -27,3 +27,18 @@ export const CHUONG = {
     "An nói muốn tự đi trả tờ nháp được mượn, rồi về cùng anh ăn. Kha nhận giờ hẹn. Cô quay lại cửa lớp, hỏi bạn có muốn đối phần chờ thêm vào buổi luyện tới không, chờ người ấy xem lịch trước. Hôm nay cô chưa được bước tới một bàn thật; cô vẫn có thể quay lại với người vừa giúp mình nhận ra chỗ bỏ sót, và để lời đồng ý của họ đến bằng thời gian của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An lắng nghe bạn học bên bàn, tấm thẻ vẫn ở chỗ giữ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

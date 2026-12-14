@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở dưới dốc vẫn còn những vết bánh cũ của thời xe qua được kè. Trên đường cao, vệt bánh mới vòng ra mép khô, đủ rõ để người sau biết chuyến xe này đã dừng ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ hàng mở nắp thùng và lấy tờ kê ra trước khi chuyển từng gói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

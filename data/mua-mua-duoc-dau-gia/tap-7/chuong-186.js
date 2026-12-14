@@ -27,3 +27,18 @@ export const CHUONG = {
     "Qua cổng, khoảng xe sẽ đỗ còn trống. Người nhận ngồi nghỉ trong giờ chờ thuộc công việc đã nhận, bản đo đặt ngoài nắng xiên. Nghi ngồi phía kia bàn, để điện thoại có chuông, không điền trước chữ đã giao vào dòng giấy trắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ bể đặt bản đo trên bàn để Hà Nghi đọc ngoài khoảng thao tác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

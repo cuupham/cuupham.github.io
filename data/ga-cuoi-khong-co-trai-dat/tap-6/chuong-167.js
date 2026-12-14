@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha kể mình đã tính nhầm phần tiền chưa được cho, không nhắc số riêng của Lụa. Cô hỏi đã sửa bảng chưa, anh nói chưa có khoản ấy trên bảng, chỉ có trong đầu anh. An bảo vậy thì đừng kể như đã trả một món nợ thật lớn. Anh bật cười, nhận bát. Sáng mai anh vẫn phải tìm một phương án có giá chịu được, nhưng từ bữa ấy nó không còn được chống bằng chữ ký và công chưa hứa của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ bản đầu ca, đề nghị tách phần đếm nhãn khỏi mục xác nhận hàng trong thùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

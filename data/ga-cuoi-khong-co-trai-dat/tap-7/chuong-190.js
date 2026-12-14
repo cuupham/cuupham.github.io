@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cửa, đoàn tàu còn nằm dưới nguồn đã trả. Trên hai tờ giấy khác nhau, một bên có nơi nhận xét tải, bên kia có câu hỏi về đời sống của An. Kha cất chúng vào đúng ngăn; lần này anh biết việc mình cần giữ không phải mọi người ở nguyên chỗ cũ, mà là để lời hẹn của từng người còn đủ thời gian được trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tách tờ điều kiện lưu trú ra khỏi hồ sơ đoàn khi Kha đưa lại bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

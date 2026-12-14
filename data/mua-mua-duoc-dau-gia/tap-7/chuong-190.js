@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều đó, Nghi dọn bàn trước bữa ăn. Cô cất hai biên nhận cạnh bản gốc, giữ được cả điều đã làm và điều chưa làm. Món nợ đã nhỏ đi; từ hôm nay cô phải chịu trách nhiệm cho số còn lại mà không trốn sau câu chưa từng có cách trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi xếp bản nhận mới lên trên lần trả cũ, để lộ hai mốc đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

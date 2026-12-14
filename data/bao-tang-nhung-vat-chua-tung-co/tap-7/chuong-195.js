@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ chia đường ở đầu ngõ. Hạnh gọi lại người mang bằng giờ công thực đang có, Dư mang bìa về xưởng. Một lời hỏi đã tới đúng người và có câu trả lời; một lời hỏi khác vừa được đặt đúng nơi có thể tìm. Không lời nào đủ sức đưa gốm chạy ngược qua những ngày chưa ai trong họ nhìn thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giải thích cho Kính rằng lời người lái không chứng minh chiếc xe nào đã chở ba món.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

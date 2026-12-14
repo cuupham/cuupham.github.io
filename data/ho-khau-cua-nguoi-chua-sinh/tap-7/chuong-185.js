@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, Bách tắt máy sau khi nhận xác nhận các nơi đã có quyết định. Miên còn ở bàn một lát, đặt tờ ký vào bìa chờ kiểm thực hiện. Cô đã tới được ô chốt đầu vào trước tên hai gia đình; ngày mai phải tới tận bản người ta dùng để mang nước và bữa ăn tới cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt bản xuất lỗi cạnh hai xác nhận cư trú còn hiệu lực để xin giữ phần phục vụ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

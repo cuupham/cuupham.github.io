@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi khép phần rà ngày hôm nay. Khoản vay vẫn còn, nhưng lần tới cô đã có một việc cụ thể để đi cùng người nhận tới kết quả. Cô để nguyên khoảng trống cho lượng nước chưa về, rồi đứng dậy làm phần sinh hoạt của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt chứng từ mua cạnh bản số dư, còn Tuân nghe cô phân biệt khoản đã chi với khoản đã trả nợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

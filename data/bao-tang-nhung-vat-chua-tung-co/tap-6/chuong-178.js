@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tối ấy, cơm được nấu bằng phần gạo đang có. Dư dọn hai chỗ ngồi, thấy thầy còn nhìn giấy nhưng đã thôi di bút vòng quanh số chưa đủ. Một khoản chi đã ra khỏi bàn, đổi thành việc thực trả có người nhận. Những khoản khác còn đó, không nhỏ đi vì ông đã nói đúng và cũng không được phép lớn lên thành lý do cho một chữ ký thiếu căn cứ nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn trải khoản tiền dành cho việc thường cạnh giấy chi và dừng lại tính món cần trả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

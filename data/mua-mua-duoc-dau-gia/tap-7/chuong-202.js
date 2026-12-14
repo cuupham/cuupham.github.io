@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy cô cất báo giá sơ bộ, để bản số dư ở trên. Cổng bể không còn là chỗ cô sẽ tới để chờ. Khoản phải trả đã có kích thước đủ rõ để cô thôi nhầm một cách ghép thành con đường vô hạn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch202.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và người giữ bể nhấc ghế vào trong để nhường lối, bản tính vẫn mở trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch202-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
