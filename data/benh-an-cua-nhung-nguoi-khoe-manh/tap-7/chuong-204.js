@@ -25,3 +25,18 @@ export const CHUONG = {
     "Mũi tên trên tờ nháp đã bị gạch. Thu quay chiếc cốc dựng lên để người giữ máy dùng, nhìn thấy chữ ở dòng cửa vẫn còn trống. Người trực ngày hôm sau sẽ nhận tờ ấy và biết mình còn phải tìm ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bác sĩ giữ mép tờ lịch đang cong, còn người xếp ca đặt chiếc cốc rỗng ở đầu kia để cùng xem giờ thiếu người.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
