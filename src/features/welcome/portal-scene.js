@@ -35,7 +35,11 @@ export function createPortalScene(welcome) {
     leadSmile: [486, 112],
   };
   const art = {};
+  const idleArt = Object.keys(info).filter(name => !name.startsWith('lead'));
+  const crossingArt = Object.keys(info).filter(name => name.startsWith('lead'));
   let loading;
+  let loadingCrossing;
+  let crossingReady = false;
   const clamp = value => Math.max(0, Math.min(1, value));
   const lerp = (a, b, w) => a + (b - a) * w;
   const ease = x => { const t = clamp(x); return t * t * (3 - 2 * t); };
@@ -453,7 +457,24 @@ export function createPortalScene(welcome) {
       layout.height*.9/(bottom-head.top));
     const position = [lerp(layout.view[0]+(pose.base[0]-origin[0])*.57,pose.base[0]+15,follow),
       lerp(layout.view[1],(head.top+bottom)/2,follow)];
-    return projectCamera(keepInFrame(position,scale,{left,right,top:head.top,bottom},.03),scale);
+    const walk = projectCamera(keepInFrame(position,scale,{left,right,top:head.top,bottom},.03),scale);
+    if (elapsed <= thresholdAt) return walk;
+
+    // Keep the last footfall visible, then move towards the smile. Blending
+    // screen transforms keeps the head inside both framing limits throughout.
+    const close = ease((elapsed-thresholdAt)/(closeAt-thresholdAt));
+    const zoom = Math.max(scale,Math.min(
+      scale*2.08,
+      layout.width*.88/(head.right-head.left),
+      layout.height*.36/(head.bottom-head.top),
+    ));
+    const center = [lerp(head.left,head.right,.62),pose.face[1]+layout.height*.12/zoom];
+    const smile = projectCamera(keepInFrame(center,zoom,head),zoom);
+    return {
+      x: lerp(walk.x,smile.x,close),
+      y: lerp(walk.y,smile.y,close),
+      scale: lerp(walk.scale,smile.scale,close),
+    };
   }
 
   function keepInFrame([x,y], scale, bounds, padding = .045) {
@@ -693,7 +714,7 @@ export function createPortalScene(welcome) {
     frame = 0;
     if (state === 'crossing') {
       lastElapsed = (now - crossingSince) / 1000;
-      if (lastElapsed >= finish) {
+      if (motion.matches || lastElapsed >= finish) {
         welcome.style.setProperty('--cross', '1');
         complete?.();
         return;
@@ -711,18 +732,31 @@ export function createPortalScene(welcome) {
     if (!motion.matches && !frame) frame = requestAnimationFrame(animate);
   }
 
+  async function loadImage(name) {
+    if (art[name]) return;
+    const image = new Image();
+    image.src = `/assets/images/welcome/portal/${name}.webp`;
+    await image.decode();
+    art[name] = image;
+  }
+
+  function loadCrossing() {
+    if (motion.matches || !ctx) return;
+    loadingCrossing ??= Promise.all(crossingArt.map(loadImage)).then(() => {
+      crossingReady = true;
+    }).catch(() => {
+      // Keep the invitation interactive and retry missing art on the next visit.
+      loadingCrossing = undefined;
+    });
+  }
+
   function play() {
     stop();
     state = 'waiting';
     waitingSince = performance.now();
     if (!ctx) return;
-    if (ready) return startRendering();
-    loading ??= Promise.all(Object.keys(info).map(name => {
-      const image = new Image();
-      art[name] = image;
-      image.src = `/assets/images/welcome/portal/${name}.webp`;
-      return image.decode();
-    })).then(() => {
+    if (ready) startRendering();
+    loading ??= Promise.all(idleArt.map(loadImage)).then(() => {
       prepareKnees();
       ready = true;
       scene.classList.add('has-art');
@@ -731,7 +765,9 @@ export function createPortalScene(welcome) {
       if (state === 'waiting') startRendering();
     }).catch(() => {
       // The static poster and the entrance button are usable without canvas art.
+      loading = undefined;
     });
+    loadCrossing();
   }
 
   function open() {
@@ -758,6 +794,7 @@ export function createPortalScene(welcome) {
   }
 
   motion.addEventListener('change', () => {
+    if (state === 'waiting') loadCrossing();
     if (state === 'crossing' && motion.matches) complete?.();
     else if (state === 'waiting' && ready) {
       cancelAnimationFrame(frame);
@@ -766,5 +803,5 @@ export function createPortalScene(welcome) {
     }
   });
 
-  return { play, prepare: () => ready && !motion.matches, open, stop };
+  return { play, prepare: () => ready && crossingReady && !motion.matches, open, stop };
 }
