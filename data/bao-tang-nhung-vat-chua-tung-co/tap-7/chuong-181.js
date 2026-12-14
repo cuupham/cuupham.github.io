@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tới giờ về, anh chỉ mang một hẹn có người nhận và một phạm vi đủ nhỏ để người tới có thể trả lời bằng kinh nghiệm của mình. Chuyến xe cũ chưa mở ra hết. Nhưng chiếc ghế trống đã có công dụng rõ: dành cho một người kể phần mình, không dành cho Dư ngồi đó rồi nói trọn một quãng đường anh chưa đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh nhìn chiếc ghế trống đã dời sang cạnh bàn để chờ người lái xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

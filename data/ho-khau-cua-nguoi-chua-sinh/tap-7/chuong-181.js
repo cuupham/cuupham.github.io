@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chiều ấy cô nhận số tiếp nhận yêu cầu hai mã, chưa nhận dữ liệu. Trên lịch, cô khoanh thêm mốc chốt đầu vào sớm hơn ngày khóa. Mười hai ô giấy vẫn còn nguyên; từ giờ, cô biết phải tới được ô nào trước, và phải mang theo bằng chứng gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhặt tờ lịch vừa in và thấy ô chạy thử được đóng khung trước ngày khóa sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

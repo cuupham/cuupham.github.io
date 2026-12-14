@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi quay lại chén cơm, chị thấy người cùng ca vừa kê hộ một cốc nước. Ngoài cửa có người hỏi xe đến chưa. Thu cầm cốc lên uống hết rồi mới đứng dậy, để chén cơm lại phía trong bàn. Trên tờ giữ bàn, tên chị nằm cạnh đoạn sẽ theo xe. Ô giờ về còn trắng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu đã đậy chén cơm khi nghe tiếng gọi; chiếc thìa còn nằm dưới nắp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

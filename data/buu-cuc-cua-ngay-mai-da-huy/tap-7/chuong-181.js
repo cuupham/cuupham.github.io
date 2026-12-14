@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân báo cho phụ trách để ông gọi bà An theo phần bà muốn nghe. Ở ghế, cha nhìn thấy lưng con gần cửa, không phải tìm một bóng đã mất sang phòng khác. Cô quay lại nhìn ông một lần, rồi đứng đổi chân, để cuộc gặp thật bắt đầu trong chính khoảng cách chưa thể vượt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân đứng phía khô trong cửa, chạm tay vào tường khi Hạnh ngẩng lên từ cổng sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
