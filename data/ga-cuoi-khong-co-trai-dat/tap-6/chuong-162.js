@@ -29,3 +29,18 @@ export const CHUONG = {
     "Có người hỏi nếu kết luận không dùng được thì sao. Anh đáp đoàn vẫn phải trả bến để ở hoặc tìm phương án khác trong quyền hiện có; bản giấy ấy không nuôi tám trăm người. Anh để câu trả lời ở đó đủ lâu, nghe tiếng thở dài mà không thêm một lời bảo đảm cho dễ chịu hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đưa Lụa xem biên nhận; bà ngồi chỉnh lại quai túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

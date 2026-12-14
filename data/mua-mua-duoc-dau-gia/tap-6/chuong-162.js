@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi gạch chữ sẵn sàng khỏi dòng mình vừa ghi, thay bằng chỗ bàn đã có. Chỉ thay vài tiếng, nhưng cô không còn đưa người chưa nhận ca vào căn phòng ấy bằng một câu viết quá nhanh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn chiếc cốc trên bàn khi nghe báo chưa thể dùng thùng để chứa đậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
