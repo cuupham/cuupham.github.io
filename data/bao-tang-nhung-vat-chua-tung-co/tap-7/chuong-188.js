@@ -24,3 +24,18 @@ export const CHUONG = {
     "Họ rời đúng đoạn đã nhận. Một bất tiện đã được trả lại cho người quyết định xử lý nó, không biến thành chứng phá đồ hay khoản đòi mới. Hạnh còn bực nhưng không cần mượn lời người lái hoặc tay Dư để làm sự bực ấy thành một sự kiện khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch188.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh gặp ông Kính ở bàn ngoài; Dư chỉ dự phần đối thời điểm mình tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch188-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
