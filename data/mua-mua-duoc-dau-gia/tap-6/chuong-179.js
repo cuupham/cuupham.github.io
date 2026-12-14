@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra về, cô để bản làm việc trong tay Tuân. Bản của cô chỉ ghi phần được giữ cùng đầu liên hệ đúng phạm vi. Tuyến dân sự còn một cách để người hai phía tìm đến và tự nhận điều kiện chung, không còn cần một chiếc ghế ở Tây giả làm người đã nhận tất cả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân chỉ dòng khung giờ đã nhận khi Hà Nghi hỏi về trường hợp một bên đến muộn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

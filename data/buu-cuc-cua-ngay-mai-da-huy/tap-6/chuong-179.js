@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài sân trường, phòng vừa nhận một người vẫn ở phía kia. Trong gian, một món đồ không đi theo không còn bị coi là vì chủ của nó chưa biết tận dụng cơ hội. Bà may giữ bọc bằng hai tay của mình, với nỗi sợ thật và một địa điểm chưa bị người khác đổi hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may xoay rồi đặt bọc áo lại ngang đùi, không để chạm nền.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ra ngõ, anh dừng dưới ánh đèn một lần rồi đi tiếp. Có lời chưa nói hết được giữ cho một cuộc đối riêng, không bị kéo vào buổi tối chỉ vì hợp đồng khác đã kết thúc. Trong xưởng, Tấn tắt đèn bàn ăn sau khi cất bát cuối cùng; bữa cơm đã xong mà không làm mất tên của món nợ còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư xới thêm cơm cho Tấn rồi dừng tay khi ông nói đủ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

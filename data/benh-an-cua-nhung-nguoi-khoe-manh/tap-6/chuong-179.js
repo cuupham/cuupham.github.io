@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ngoài sân, tấm bạt đang được gập thành một dải dài. Họ đi sang nhấc đầu thế cho người vừa cúi buộc dây giày, giữ đó tới lúc người kia đứng lên rồi trao lại. Người kia cảm ơn bằng cách đợi họ rút hẳn tay khỏi nếp vải mới kéo. Họ đứng nhìn bàn tay ấy một thoáng, rồi trở lại lấy tờ hẹn của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người có mẩu ghi số bao đỡ đầu thấp của bảng cũ để nó khỏi trượt khỏi tấm ván.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

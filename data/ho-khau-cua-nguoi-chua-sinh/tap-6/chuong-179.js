@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông đặt đồng hồ cho cuộc hỏi sáng sau, không nhờ Bách nhớ hộ. Những cuộc gọi hết chuông đã làm việc chậm thêm một tối, nhưng một phong bì ngoài phạm vi vẫn tới được chính tay ông. Trên bàn, bản ghi của người giúp và ý kiến tự viết nằm riêng; sự chậm không mua thêm quyền cho bất cứ ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đối lại phạm vi và không ký nhận; người giao vẫn giữ phong bì bổ sung.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
