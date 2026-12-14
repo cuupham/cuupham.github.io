@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước lúc ra cửa, ô cuối nhận được phản hồi kiểm đầy đủ. Người quản danh sách xác nhận các đầu ra thuộc phạm vi đã qua đối hoặc chuyển có kiểm soát theo quyết định, còn trạng thái khoản ứng giữ nguyên. Miên không mang lời ấy thẳng lên bảng tin. Cô đặt nó cạnh lịch kiểm bữa ăn đầu nguồn nối: tờ dùng đã qua bàn người giao, ngày mai của người nhận còn cần một việc xảy ra ngoài giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên xin người nhận ca dừng chia tuyến khi thấy tờ giao vẫn mang số phiên cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

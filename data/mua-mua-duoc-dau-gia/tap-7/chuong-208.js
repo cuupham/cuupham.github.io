@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi cất tờ biên nhận sau cùng vào túi, không xóa các tờ trước. Một khoản đã trả đủ bằng nhiều lần có nước thực, không phải bằng câu cô muốn viết sớm. Cô đứng dậy rời cổng trước khi biến sự nhẹ nhõm của mình thành một việc người khác phải tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt đơn mới cạnh bản số dư cũ khi người giữ bể ghi đã nhận đủ phần nước hoàn trả.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

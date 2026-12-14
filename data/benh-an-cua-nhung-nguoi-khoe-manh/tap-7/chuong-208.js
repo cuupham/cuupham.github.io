@@ -23,3 +23,18 @@ export const CHUONG = {
     "Sau lưng, người ở cửa đọc giờ cho người vừa tới. Thu nghe rõ tới mốc cuối, lúc chị đã đặt túi xuống cạnh mình và tay phải thôi giữ quai. Câu sau chìm dưới tiếng xe, và chị để nó ở phía bên kia đường, không quay lại nhận phần vừa được người khác giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu chỉ vào tờ giờ của mình và giải thích với người mới rằng việc đổi lịch phải hỏi lại ở mốc đã hẹn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

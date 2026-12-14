@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối xuống, hai người đóng phần việc trong ngày. Thầy không cầm trang của anh về cất, anh cũng không nhờ ông giữ để khỏi phải chọn lúc dùng. Chiếc bìa theo Dư, còn quan hệ thầy trò đi tiếp trong những việc thường đã làm cùng, không cần một chữ ký mới để giữ chặt người kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt tay bên trang giấy hai cột của Dư khi hai thầy trò ngồi lại ở bàn xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

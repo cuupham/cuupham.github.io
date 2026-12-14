@@ -27,3 +27,18 @@ export const CHUONG = {
     "Kha bật cười rồi nghe con cười theo, không dùng sự nhẹ đi ấy làm câu trả lời thay. Họ về tàu theo ba lịch còn riêng. Phòng đã có điều kiện và một ngày kết thúc; chính giới hạn ấy cho An chỗ để nghĩ mình muốn bước vào, thay vì phải nhận một ngôi nhà hoàn hảo mà không ai đủ sức giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ra khỏi bàn hồ sơ, Lụa nói với An rằng bà vẫn muốn kiểm chỗ đặt túi, còn Kha đứng cạnh lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

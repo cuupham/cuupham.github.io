@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thêu mang giỏ mình đi, trả khoảng bàn cho hai mẹ con. Cô không lĩnh công giữ áo, cũng không lấy bữa của họ. Từ cửa, cô thấy Đào ngồi ăn muộn, thỉnh thoảng ngẩng nhìn con; chiếc áo đã ra khỏi nhà, còn sự im lặng của chị vẫn ở lại trong từng lần phải đặt tay xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch208.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ mép tay áo theo lời Đào, còn Đào vuốt phần vải gấp để tìm chỗ mặc bị cấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch208-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
