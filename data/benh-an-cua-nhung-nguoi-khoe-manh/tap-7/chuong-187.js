@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tâm mở nắp chén cơm, đẩy về phía chị. Thu nhìn khoảng trống bên trái chỗ trước kia chị hay đặt đũa. Chị xin chiếc thìa. Em đứng dậy lấy, quay lại đặt đúng phía chị vừa nhấc cốc. Đến khi em ngồi xuống, chị đã tự kéo chén tới gần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu đưa túi cho Tâm trước khi bước xuống xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

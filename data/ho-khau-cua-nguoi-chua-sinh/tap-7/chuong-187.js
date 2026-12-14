@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô xin đổi sang khoảng ông thực sự nhận được, không lấy sự hiểu chuyện của ông làm giờ chờ miễn phí. Khi ông rời đi, Miên nhìn chỗ ghi nguồn chưa có quyết định thay thế. Nó đã có đường hỏi và người nhận, còn khoản tiền thì vẫn chưa có; ngày mai cô phải nói cả hai điều ấy với người đang mong được yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên yêu cầu đối riêng dòng nguồn khi người phụ trách khép tập chứng từ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

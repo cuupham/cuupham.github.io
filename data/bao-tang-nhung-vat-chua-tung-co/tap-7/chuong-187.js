@@ -25,3 +25,18 @@ export const CHUONG = {
     "Dư ra khỏi chỗ ngồi, thấy chị gom các trang riêng mà không kẹp tất cả thành một bản cho nhanh. Một buổi tối không sinh thêm bằng chứng về gốm đã làm đổi cách một người sẵn sàng chịu trách nhiệm: Hạnh giữ lại chữ tôi, chịu viết chậm và để những người khác còn chỗ nói bằng giọng của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh lấy trang mới để ghi phần việc của chính mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

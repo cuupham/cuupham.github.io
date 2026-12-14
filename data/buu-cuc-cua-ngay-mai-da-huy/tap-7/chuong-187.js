@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bà đặt tay ngoài bọc, nhìn dép quai lỏng, không cúi sửa ngay. Khách dưới sân đứng dậy chậm. Họ vừa gần nhau đủ để một dấu phấn được báo thật, chưa gần đủ để chiếc áo đổi chủ giữ; cả hai điều ấy được để nguyên khi ông rời chỗ ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà may xoay phần áo chưa khâu xong về phía ánh cửa để xem vết phấn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
