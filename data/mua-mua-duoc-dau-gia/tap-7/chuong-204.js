@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới tối, bộ cuối nằm trong bìa riêng, còn bộ thử có dấu được giữ để đối. Nghi đọc chữ giả định trên từng đề rồi tắt đèn bàn. Ngày mai người mua sẽ có thể nhận hoặc chỉ ra chỗ chưa đúng; hôm nay cô đã thôi nhầm sự hiểu của mình với thứ người khác thực sự được đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gạch đáp án và ghi lại lỗi bản thử ngay trước mặt người học và bên mua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

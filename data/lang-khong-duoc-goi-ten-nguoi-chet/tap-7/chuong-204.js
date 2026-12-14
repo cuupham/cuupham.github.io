@@ -24,3 +24,18 @@ export const CHUONG = {
     "Trở về, người khách khi nãy chưa quay lại. Đào mở chỗ ngồi, đặt giỏ cạnh con ở khoảng vừa dọn; Thêu chào để về. Từ ngoài lối nhìn vào, cô thấy mẹ lại bận, còn Tín đang ngồi đủ gần để đặt bàn tay lên đầu gối chị."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ra hiệu để Thêu chờ, rồi cúi xuống nhìn Tín dùng tay diễn tả món con muốn mua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

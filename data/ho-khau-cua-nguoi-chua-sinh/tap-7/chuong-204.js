@@ -26,3 +26,18 @@ export const CHUONG = {
     "Miên về nhà gặp Túc đang hâm cơm. Cậu muốn nghe chị đọc một đoạn sách sau bữa ăn, không hỏi có thêm giấy nào cần treo. Cô nhận đúng một đoạn, đặt túi ngoài tầm với. Hôm nay Định đã giữ được chuyến về; cô cũng cần tập giữ một giờ có mặt mà không gọi sự chờ đợi của em là khoảng trống để làm thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách mang lịch in xuống, còn Miên nhìn những trang ghi chú nhưng không đề nghị dùng chúng thay tài liệu chính thức.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

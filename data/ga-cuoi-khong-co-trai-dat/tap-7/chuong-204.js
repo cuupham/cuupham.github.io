@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bà đi với chiếc túi ở tay thuận, người giúp mang phần nặng vẫn có lịch riêng đã được trả đúng công. Kha nhìn đường bà chọn về, nhận ra một phương án đứng được cần chứa cả lý do người lớn muốn ở, chứ không chỉ sự hy sinh khiến anh dễ gật đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa nói với An và Kha rằng lịch của mình phải phù hợp phần chăm sóc bà nhận, chưa phù hợp thì chưa ký.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

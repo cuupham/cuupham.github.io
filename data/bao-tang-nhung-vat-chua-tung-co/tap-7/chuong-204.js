@@ -26,3 +26,18 @@ export const CHUONG = {
     "Không có chữ ký chung buổi chiều ấy. Nhưng câu chuyện không còn chỉ kể những người mang đã làm gì rồi hỏi tại sao chủ chưa có đủ tin. Một câu có chủ ngữ đã đổi nơi phải tìm phần còn thiếu, và giữ người khác khỏi bị dùng làm chủ ngữ thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đặt đoạn tin về phía mình và nói rõ với Hạnh, Dư rằng ông chỉ xác nhận yêu cầu đã gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
