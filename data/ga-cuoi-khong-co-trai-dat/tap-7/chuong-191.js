@@ -27,3 +27,18 @@ export const CHUONG = {
     "An đặt bút xuống, không cố gọi tên Lụa hay người dạy học vào đó. Kha úp hai bát cho ráo rồi để chiếc ghế ở chỗ con đã dời. Khi tắt đèn, tờ nhu cầu nằm trong bìa riêng, có tên người cha ở phần anh thực sự nhận; khoảng chưa biết được mang theo tới bàn hỏi, thay vì giấu dưới một chữ ký rất rộng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tờ giấy An chia hai phần nằm giữa hai chiếc bát đã rửa, bên cạnh cây bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

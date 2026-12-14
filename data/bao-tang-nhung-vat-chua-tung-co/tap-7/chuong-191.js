@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi ra ngoài, anh mang một tờ câu hỏi đã gạch nhiều hơn viết. Người của buổi khảo sát ngày bốn cuối cùng có một khoảng để tự kể. Chiếc xe trong câu chuyện vẫn chưa chạy thêm mét nào chỉ vì họ đã tìm được người lái."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gạch câu hỏi về chiếc xe, Hạnh chỉ vào phần lịch xác nhận buổi khảo sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
