@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ở cạnh bàn, một phần lối đã mất thật. Người tới hỏi đứng ở đầu còn mở, phụ trách quay giấy về phía họ. Ghế đã có chỗ bằng cách ấy, và điều chưa tiện sẽ còn ở lại sau tiếng cảm ơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch167.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần dừng lúc mang ghế qua để chân ghế không quệt vào người mẹ đang ôm con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch167-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
