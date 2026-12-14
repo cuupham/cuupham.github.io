@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tới giờ nghỉ, Tấn khóa ngăn hồ sơ rồi tự mang chìa theo thói quen xưởng. Dư rửa tay, chào thầy. Khoảng tường cạnh bàn còn trống, không lập tức ghim một lời hứa mới vào chỗ lịch cũ. Một phần quan hệ công việc đã thực sự khép; từ sáng sau, anh sẽ phải nghe những người khác bằng chính chỗ trống vừa giữ được trong ngày mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn lấy mảnh hẹn kiểm cũ khỏi chỗ ghim và cất cùng bản kết thúc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

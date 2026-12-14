@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân nhìn giày, chưa xỏ. Cô đã không dẫn được một đoàn khỏi gian, và cũng không phải giữ cả gian để người chưa đi bớt lẻ loi. Ở phía bên kia sân có một người ngồi nơi mình nhận; ở đây, những người còn lại vẫn có quyền đổi ý khi một điều kiện thật thay đổi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách ghi thêm nhu cầu chỗ đặt bé; chai đã vặn nắp vẫn sát đùi người mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
