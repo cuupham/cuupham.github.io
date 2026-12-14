@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tối ấy, Nghi hoàn tất tờ giao nhận trước khi ăn. Ở hai đầu mua, đậu đã thuộc về những người trả tiền; ở trạm, một buổi khác vẫn phải diễn ra. Lần đầu cô để hai việc đi về hai hướng mà không cố kéo chúng trở lại cùng một bàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ điểm xoay quai gập để hai bên thấy dấu túi mà không cần nhấc lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
