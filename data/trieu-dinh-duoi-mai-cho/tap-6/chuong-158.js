@@ -23,3 +23,18 @@ export const CHUONG = {
     "Về tới nhà, Khuê ghi lời cần nói cho chén tấm sắp xem. Cậu giữ giờ bếp đã hẹn báo, thêm cửa sẽ gặp nếu người mua muốn lấy tận tay. Ba hạt đậu lấm đất, cậu gạt vào chỗ tro nguội. Cậu rửa tay rồi mới cầm chén lên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê đỡ đáy rổ đậu khi người mang quay lại vì tiếng gọi giữa lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Đêm ấy giấy nằm trong ngăn, tiền đơn hũ ở phần việc thường. Tấn tắt đèn bàn sớm hơn Dư tưởng. Khoản có thể nhận vẫn chưa thuộc xưởng, và ngày mai đã mất sự thuận tiện của một cái gật; đổi lại, câu ở cuối trang đã được nhìn thấy trước lúc bút chạm vào nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt máy giữa bàn cho Dư đọc phần dự kiến Kính vừa gửi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi không còn đứng nghĩ tới chiếc ghế như một vật được kéo ra là xong. Ở bếp, ghế vẫn thuộc người dùng nó. Sáng mai sẽ có một người khác nhận công đứng ở điểm đã cho; chính sự có mặt được trả giá ấy mới khiến những túi hàng có thể dừng lại mà không kéo người nấu khỏi bếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nấu kéo ghế vào trong cửa bếp đúng lúc Tuân tới hỏi chỗ bàn giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

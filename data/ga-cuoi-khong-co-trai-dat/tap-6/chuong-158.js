@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trở ra, An không trông nhẹ nhõm hẳn, nhưng cô đã bỏ bản ghi vào cùng bìa hai bài trước. Một lời giữ nói đúng chưa khiến cô tự xử được mọi thay đổi. Cô mang về thêm một điều người khác đã giúp mình thấy, và không xóa tên người ấy khỏi câu chuyện chỉ để bài của mình đẹp hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người hướng dẫn đặt miếng bìa lên ô điểm nhận ngay khi An vừa thả thẻ qua vạch giữa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
