@@ -20,3 +20,18 @@ export const CHUONG = {
     "Nhạn đem đĩa về sau khi hai mẹ con trút bát ở nhà. Hạnh đã nằm, chị để đĩa ráo cạnh chén mà không gọi. Buổi muộn còn đủ thời gian để người khác tới hỏi chỗ. Chị ra mé ván, mời người đang bưng mớ lá cứ đặt giỏ xuống nghỉ tay trước khi nói chuyện bán."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ xê chiếc chõ rỗng để con đặt bát cơm ở chỗ khuất gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
