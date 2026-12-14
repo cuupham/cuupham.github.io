@@ -25,3 +25,18 @@ export const CHUONG = {
     "Buổi trưa qua với một lần sửa tưởng rất nhỏ. Tiền vẫn chưa chuyển, chủ còn phải gửi bản đúng để hai người ký đối. Dư cất cây bút mình vừa đặt xuống, mang hai cốc nước ra bàn. Anh vẫn ngồi lại trong cuộc việc, có tên và có phần không biết; chỗ ngồi ấy chật hơn một người chứng cho tất cả, nhưng đủ thật để không cần mượn chữ của ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn gạch dòng xác nhận quá rộng trong bản làm việc sau khi Dư đặt bút xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

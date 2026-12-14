@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông bảo được, một buổi tới uống nước, không phải kiểm. Cuộc gọi ngắn hơn ông mong nhưng không bị kéo dài bằng câu hỏi mới. Định hâm canh, kéo rèm còn một khoảng sáng. Dưới nền, vệt nắng đã khác buổi trước; đường về vẫn cần người cùng đi, thư mới chưa tới, còn chỗ ăn thì chiều nay đúng ý ông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định kéo rèm, chừa lại một vệt nắng trên nền nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 22
+};
