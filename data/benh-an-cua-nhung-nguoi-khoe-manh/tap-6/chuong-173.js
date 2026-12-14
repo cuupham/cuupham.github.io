@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người giữ khoản chi hẹn buổi kế ở cửa bên, trước lúc mở bàn cho hàng người chờ. Họ tự đưa tờ gấp vào tay ông, chờ ông đọc giờ rồi xin giữ lại phần mình vừa viết. Khi đi ra, họ biết có hai chỗ để tới, tùy việc mình đến nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị xếp chuyến kéo ghế ra chỗ cửa sáng; người chờ ngồi ôm túi rỗng trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

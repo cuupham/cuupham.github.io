@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông viết vào bản nháp: Miên chỉ nhận đọc cùng theo hẹn. Tên cô được đặt đúng một dòng, không bị gạch khỏi đời ông và cũng không đi xuống ô đại diện. Định ăn xong mới xem lại hướng dẫn chung, giữ câu hỏi chưa trả lời ở đầu trang để ngày mai hỏi tiếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên mở lịch riêng trước khi trả lời Định về việc nhận thông báo giúp ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

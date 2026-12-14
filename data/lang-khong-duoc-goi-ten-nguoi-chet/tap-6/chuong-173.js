@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bà nhìn cô rồi cúi nhặt cọng rau rơi. Thêu ngồi xuống cùng nhặt, không xin dì khen mình đã sửa. Người ngoài có thể còn kể gọn cho dễ nghe; trong nhà này, cô vừa bỏ đi một chỗ trốn vốn vẫn mở sẵn cho mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán ngừng gói thức ăn, để lại mảnh lá gập dở bên mép thúng khi Thêu chờ câu trả lời.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
