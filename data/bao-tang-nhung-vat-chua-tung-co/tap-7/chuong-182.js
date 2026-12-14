@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi chìa khóa được nhấc lên, Hạnh đứng dậy trả ghế cho lối. Cuộc gặp kết thúc đúng khoảng người lái đã nhận. Dư mang về hai lần đợi đã được tách nguồn, không mang một chứng nhận cả hành trình an toàn; đoạn đường đã bớt mơ hồ mà không có ai phải nhớ nhiều hơn điều mình còn nhớ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái đặt chìa khóa cạnh cốc nước rồi kéo ghế vào bóng râm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
