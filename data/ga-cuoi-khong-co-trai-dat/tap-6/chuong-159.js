@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh ngồi phía cô chỉ, kể ngày đã trả khi cô hỏi kế hoạch sáng mai. Cô có thể dự buổi nhận xét mà không lo đang học giữa lúc cả đoàn mất bữa, nhưng khoản trả ấy không phải phần thưởng cho kết quả của cô. Tối xuống, Kha treo phiếu hạn mới cạnh bảng chung rồi trở về ghế của mình, để chuyện con chưa làm được nằm lại trong lời con tự kể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha ngồi sau vạch vàng, chỉ nhìn thấy mép tờ bài của An từ ghế khách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
