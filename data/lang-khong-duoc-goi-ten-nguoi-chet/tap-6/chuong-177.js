@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thêu múc nước rửa tay, chỉ lấy phần cần. Tiếng gọi người ngoài đường vẫn đi qua cửa, gần rồi xa. Cô đã cùng mang được một lượt; buổi chiều và những lượt sau còn thuộc về một nhà không vì cô tới mà được trả lại tiếng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt hai thùng xuống và ra dấu trong lúc đợi tới lượt lấy nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

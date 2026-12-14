@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối ấy cô về chậm hơn giờ ăn chung, theo lời đã hẹn báo qua bàn nhận tin có người phụ trách. Kha đã ăn phần mình, để bát sạch ở nơi cô thường lấy. Cô ngồi xuống mà không phải xin lỗi một nồi canh bị giữ; ô trắng ở buổi luyện đã có nguồn riêng, và phần chờ giữa hai cha con cũng có người được nghe rõ trước khi ai tự đoán hộ ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt bút xuống trước ô cuối khi chưa biết hai dòng có cùng một việc hay không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

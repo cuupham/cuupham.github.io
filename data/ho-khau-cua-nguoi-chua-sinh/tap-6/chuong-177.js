@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở nhà, ông để bản xác nhận trong bìa riêng, ghi ngày kết thúc lên lịch và đầu mối chấm dứt ở mặt sau. Chiếc chìa vẫn nằm ở túi áo. Định chưa nhận được phong bì nào qua người khác, nhưng giờ đã có một phạm vi thật để biết khi nào phải nói dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định giữ tay ở dòng nhận phong bì kín khi người tiếp nhận làm lại bản nháp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

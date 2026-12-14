@@ -30,3 +30,18 @@ export const CHUONG = {
     "Bước xuống bậc, Nghi nhận ra mình còn đủ thời gian ăn trước khi làm phần giấy riêng. Khoảng rảnh không có cảm giác được thưởng. Cô đi mua phần ăn mình trả, chấp nhận một ngày không ai cần cô nhìn về máy để quyết định có bắt đầu hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch177.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gọi An Kha đúng giờ để báo trạng thái mới của trạm Tây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch177-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
