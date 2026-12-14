@@ -32,3 +32,18 @@ export const CHUONG = {
     "Ra ngoài, họ đứng dưới mái đợi người trước dắt xe xong. Duyên hỏi cô có đường về chưa. Nghi đáp có, rồi chào chị đi theo lối của mình. Cô mang theo tin vui nhỏ đã được nghe, không mang thêm một lời nhận việc nào từ bữa ăn ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch188.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đẩy ghế đối diện ra bằng chân khi thấy Hà Nghi tới quán.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch188-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
