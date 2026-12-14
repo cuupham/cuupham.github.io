@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tới giờ về xưởng, Dư cất sổ. Hạnh nhận sẽ hỏi người đã dự cuối buổi đóng hai kiện về phần người ấy thật sự chứng kiến, chưa hẹn thay khi chưa được trả lời. Con đường hôm nay đã đem lại một giới hạn nhìn có thể kiểm, không giải đường cũ. Nhưng từ giờ họ phải hỏi người kể đã đứng đâu và biết bằng cách nào, trước khi một mũi tên được phép nối thêm qua cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư và Hạnh lùi về góc an toàn để xe giao đồ rẽ trước lối vào kho.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

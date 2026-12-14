@@ -26,3 +26,18 @@ export const CHUONG = {
     "Họ ăn phần đã trả tới hết ngày chín mươi mốt. An kê giỏ dưới ghế, hỏi nếu một ngày có chỗ ở riêng thì có được để giỏ ngoài lối không. Kha nói phải xem lối ấy dành cho ai rồi cùng con cười. Chưa ai chọn địa chỉ, nhưng câu hỏi về căn phòng đã bắt đầu có kích thước của một việc có thể đi xem."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người quản ca gạch lượt An chưa nhận, giữ nguyên buổi ngắn đã chốt với cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
