@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới lúc thu bàn, hai tờ giấy vẫn được cất khác chỗ. Khoảng hở không theo họ thành một vật cần che. Nó ở lại trong câu hỏi đã đặt đúng nơi, còn những người có công ngày mai được rời cuộc đối hôm nay mà không bị bắt ngồi đợi một mũi tên chưa có nguồn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đặt hai nguồn thông tin tách nhau, còn Dư chỉ ghi lại câu hỏi về quãng chưa có nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

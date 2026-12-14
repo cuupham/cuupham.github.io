@@ -29,3 +29,18 @@ export const CHUONG = {
     "Chăn vẫn ở trên ghế, giỏ cây vẫn ở chỗ cũ. Khi cô gọi đã thẳng, anh mới siết phần được phép, không thử trước bằng mắt mình rồi bảo con đo lại. Một vật nhỏ có chỗ đứng vững trong đêm ấy; ngày thử ở cảng còn phía trước, đủ gần để chuẩn bị và đủ mở để cô chưa phải gọi nó là nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An bỏ ý định mang giỏ cây xuống, sau khi người quản khu chỉ chỗ ngồi tạm trên sơ đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

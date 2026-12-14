@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi dọn bữa, Thêu không thấy buổi rà đem về được một đáp án. Cô vẫn lấy đủ bát cho bữa đã góp, ngồi cạnh dì, để sáng mai có hai cuộc nói rõ đang chờ: một cuộc cho món đồ người chủ đã chọn gửi đi, một cuộc cho chính chỗ cô còn muốn ở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nói với Bến rằng sáng mai phải tính lại tiền ăn ở; khoản tiền ghế vẫn để riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

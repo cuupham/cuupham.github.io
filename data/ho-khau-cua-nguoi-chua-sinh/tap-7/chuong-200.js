@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô cất túi công việc rồi mới lấy bát. Tên em vẫn cần giấy kiểm thủ công ở trường, quan hệ chị em ruột sai vẫn chưa khai sửa, Định vẫn cần người cùng đường và quyền tự chọn người giúp. Nhưng hôm nay một phần tiền đã đi bằng con đường có người chịu trả, còn phần chưa biết được để sáng rõ. Miên ngồi xuống ăn, giữ giờ nhà như một việc cũng đã nhận làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc kẹp bản thông báo lên cột ở hiên bán cơm sau khi dì Sương đọc phạm vi và đồng ý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
