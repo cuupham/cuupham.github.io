@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà An kéo tờ đáp sát hơn về phía mình. Vân khép sổ, giữ nguyên phong bì trong ngăn riêng. Hai người đã biết thêm một điều có thật về nỗi sợ của bà; chưa ai phải trả bằng chữ đồng ý cho điều mình chưa chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An đọc đúng hai câu được chọn, còn Vân ghi vào sổ điều bà An mới biết và nguồn của lời nhắn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
