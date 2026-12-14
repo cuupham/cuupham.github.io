@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chai nước đã mở nằm chắc trên đùi người mẹ. Còn căn phòng có hai ghế vẫn ở phía bên kia một đoạn đường chưa xem. Trong gian lần đầu có cả một phần cần đã được nhận vào tay lẫn một cách rời đi đủ cụ thể để người ta có thể hỏi giá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách dời giấy để đặt hai chai nước còn niêm lên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

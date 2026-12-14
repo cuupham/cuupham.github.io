@@ -30,3 +30,18 @@ export const CHUONG = {
     "Đầu dây bên kia nhận lời báo, không nhận chuyến nào qua câu ấy. Nghi đứng cạnh chiếc ghế trống thêm một lúc rồi đi lấy bữa của mình, để nó trống mà không tìm người lấp vào."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi hỏi ai sẽ nhận giữ hồ sơ và máy khi nghe phương án thu hẹp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

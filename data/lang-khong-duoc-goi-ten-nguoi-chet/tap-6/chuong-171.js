@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bữa chiều được nấu theo phần đã nhận. Mốc sáng mười chín không còn đợi một lời hứa tiền công để đi qua. Thêu ăn chậm, để bàn tay thôi giữ dáng cầm bút; sáng mai cô sẽ trở lại bàn hàng vì một việc có giới hạn, không vì muốn mua thêm quyền hỏi chuyện cũ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chỉ ngoài dòng chưa hiểu dấu, chưa chép sang sổ mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

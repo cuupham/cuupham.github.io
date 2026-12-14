@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông kéo rèm, giữ khe sáng đủ nhìn đường từ giường ra cửa. Một buổi hỏi đã có giờ thật và đường về đã có người nhận; cả hai vẫn có thể đổi, nên số liên hệ được đặt cùng phiếu. Ông thôi gọi thêm để xin ai bảo đảm mọi việc sẽ trôi, ngồi xuống ăn phần cơm trước khi nguội."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định đặt phiếu cũ và bản trả lời mới thành hai hàng để đối đúng số việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

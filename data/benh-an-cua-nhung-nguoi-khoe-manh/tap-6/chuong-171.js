@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi đi, họ thêm vào giấy một câu về vị trí mình đã đứng. Đầu ngón tay miết lên chỗ để trống trước khi gấp. Tờ mới đủ để người ở cửa kho tra đúng lần mở, còn chỗ người trên thùng phải đợi người từng ở đó lên tiếng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ cửa lật trang sổ có vệt bùn khi người đến hỏi đứng bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
