@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cháu lau mắt bằng mu tay không cầm giấy. Bà bảo ngồi gần, cô gái ngồi xuống với túi trên đùi. Dòng muốn nghe đã rời hai người bằng tiếng nói được chọn; cả trang dài chưa đi, nhưng lần này điều còn ở lại không che mất phần thật sự đã tới một người nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An đặt tay lên mép bản dài để cháu dừng đọc, giữ tờ giấy ngay trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
