@@ -25,3 +25,18 @@ export const CHUONG = {
     "“Em kéo giúp chị một đoạn,” chị gọi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu nghe người cùng ca đọc tờ bàn giao ở đầu bàn, túi đặt phía tay phải.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

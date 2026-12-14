@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô ngồi. Hai người làm xong phần chuẩn bị bữa trong khoảng sáng còn lại, tờ giá vẫn để riêng, giấy nguồn đã trở về túi cô. Thêu không có trang mới cho lịch sử hôm nay, nhưng khoản đã trả và điều chưa trả đều nằm đúng chỗ; lúc dì gọi lấy bát, cô nghe được và đưa tới, không đứng lên nhận một vai khác để lấp ngày chưa kiếm ra tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu gấp tờ tính bữa theo nếp mới để tránh vệt mực đã nhòe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

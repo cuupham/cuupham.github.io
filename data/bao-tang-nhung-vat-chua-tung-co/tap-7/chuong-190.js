@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tới điểm dừng, anh khép bìa. Tấn đang giữ lượt thường ở xưởng; không có việc nào của thầy phải được quyết hộ ở đây. Hạnh cất bản đã gửi bên cạnh nguồn gốc từng đoạn, để phần chờ ở chỗ chờ. Bản đường đi còn trắng nhiều chỗ, nhưng những người đã nói không còn bị một mũi tên kéo qua quãng mình chưa đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch190.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang trả lại bản trích và chỉ vào câu cuối của phần mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch190-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
