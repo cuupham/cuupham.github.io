@@ -29,3 +29,18 @@ export const CHUONG = {
       "Từ hành lang Thu nghe có người hỏi cửa hôm nay đóng lúc nào. Lời từ bàn trả ra vừa đủ nghe. Chị đợi người hỏi bước qua, cúi chào rồi đi tiếp, còn tờ gọi cổng ở trên bàn đã có người cầm, không nằm lại giữa hai bàn trong hành lang đông người."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cùng ca đứng ngoài cửa báo rằng chị nghe rõ cả câu thứ hai trong lượt gọi thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

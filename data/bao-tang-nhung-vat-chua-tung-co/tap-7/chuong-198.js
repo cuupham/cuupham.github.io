@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị cất phần việc mới riêng khỏi bìa khảo sát rồi đứng dậy đi ăn. Buổi sáng có một việc đến được nơi nó được phép đến. Không ai phải ở lại bên cửa để chứng rằng mình đã chịu đủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh lùi khỏi chỗ quay để người mang đưa đồ qua cửa tầng dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
