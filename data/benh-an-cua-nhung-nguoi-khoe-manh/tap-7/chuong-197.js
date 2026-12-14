@@ -28,3 +28,18 @@ export const CHUONG = {
       "Đứa trẻ chạy tới, đứng cạnh hộp cơm sạch. Nó cầm hộp cơm bằng cả hai tay trên đường về. Chị đọc giờ trên tờ, nói buổi này vẫn là mẹ, rồi cầm tờ giờ để lát còn hỏi xem buổi được giúp có đúng là buổi mình cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người cùng ca nói chuyện đón trẻ ở bậc cửa, bên hộp cơm vừa mang sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

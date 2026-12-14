@@ -25,3 +25,18 @@ export const CHUONG = {
     "Hạnh đặt tờ liên hệ cạnh máy. Cháu nhìn bàn tay chị, thấy cả hai tờ mình theo tới đã nằm ở đúng người. Từ đây có được câu trả lời hay không thuộc vào những việc còn phải làm, chứ không còn thuộc vào sức cô giữ khô giấy giữa đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà giáo trao tờ giấy gấp cho Hạnh tại quầy, còn cháu bà An đợi bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi gật đầu. Trên đường về, cô thấy cái khó đã có hình khác: phải mua phần của mình mà không chiếm phần người giữ bể cần để tiếp tục công việc. Bản hỏi hôm nay chưa cho cô nước, nhưng đã loại một cách trả sẽ bắt chủ nợ chịu thiếu thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau khi phần mua của bể đã rõ, Hà Nghi trình tờ ghi lượng nước cô muốn mua riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh khép bút. Ở đầu cửa bên kia, một người đã rời máy để về công của mình. Cửa ấy cuối cùng có tiếng người kể từ nơi họ từng đứng, chứ không còn chỉ là đích trên giấy của chủ. Quãng giữa hai nơi vẫn trống; họ giữ nó trống mà không làm mất lời vừa có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đặt bút xuống nghe đầu bên kia nói, còn Dư ngồi cạnh trong cuộc gọi đã được đồng ý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
