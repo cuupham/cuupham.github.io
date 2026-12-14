@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh rời trước khi Hạnh gọi người khác. Dư không đem cảm giác khó chịu vừa nghe biến thành dấu hiệu người ấy từng làm sai với gốm. Họ đã có một phần hành động rõ: người tới sau không thấy đóng, có mặt ở lượt mang, muốn đi nhanh nhưng thực tế dừng. Ba điều ở cạnh nhau được mà không buộc một người nhận thêm đêm anh chưa ở đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mang kiện ngồi xuống, tay còn dấu bẩn từ công thường; Dư chưa mở bản tóm tắt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

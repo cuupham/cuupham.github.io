@@ -25,3 +25,18 @@ export const CHUONG = {
     "Buổi chiều cô tới học bằng cây bút vừa thay ruột, không mang túi tiền vào bàn nguồn. Trong lúc chờ cửa mở, An nghĩ buổi làm đầu đã đem về ít hơn cô tưởng, nhưng bữa sáng của tám trăm người không đứng trên một lời hứa về buổi làm thứ hai. Cô ngồi xuống, lần đầu không phải tính câu trả lời ấy trong lúc nghe người hướng dẫn nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự đếm khoản công vừa nhận, cất biên riêng và không ứng trước cho lượt sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

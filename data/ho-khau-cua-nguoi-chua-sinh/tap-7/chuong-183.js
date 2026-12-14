@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi trở lại, cô gọi Hạnh đúng khoảng đã hẹn. Cô nói nước hôm nay chưa đổi, thử chuyển kỳ có lỗi liên quan hồ sơ nhà chị, đã dừng bản ấy và đang xin giữ qua kỳ. Hạnh im một lúc rồi hỏi có phải mua thùng không. Miên chưa thể trả lời bằng một lời hứa; cô xin kiểm đầu mối nước trước khi chị tiêu số tiền ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vận hành rời tay khỏi chuột để lưu lại bản thử đang thiếu địa chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

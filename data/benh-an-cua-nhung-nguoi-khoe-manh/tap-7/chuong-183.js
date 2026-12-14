@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ông sẽ hỏi trước khi qua lại đoạn này, nhất là lúc có xe chở đồ che chỗ vào. Thu chép tên cửa có mái và đoạn cần người ra đón. Chị chừa chỗ cổng lớn ở trang sau. Họ đã giao được người; họ còn phải tính cả lần về và lần tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Xe dừng trước mái thấp khi thùng hàng còn chiếm hơn nửa lối lát dẫn tới cửa nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

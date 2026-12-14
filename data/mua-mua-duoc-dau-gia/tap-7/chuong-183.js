@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi cảm ơn rồi ngừng trước câu nhờ ông cố giúp thêm. Cô gửi khoảng giờ đi, giữ bản báo giá chưa ký. Lần đầu trong chuyến mua này, lượng nước có thể trả đã nhỏ tới mức cô hình dung được, thay vì lớn vừa bằng nỗi muốn hết nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bên bán đặt một đoạn ống đầu giao và một can nhỏ có nắp lên bàn cho Nghi xem.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
