@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, người giữ bể xác nhận đã bỏ hẹn cũ. Nghi gạch nó trên bản của mình bằng một nét đơn, vẫn đọc được ngày. Đầu nối đã kín trong lượt kiểm, còn lời hẹn phải được sửa bằng một người thực sự nhận lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ đặt vòng đệm vừa tháo vào khay riêng rồi lấy vòng thay từ hộp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
