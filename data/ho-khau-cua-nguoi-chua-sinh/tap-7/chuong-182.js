@@ -30,3 +30,18 @@ export const CHUONG = {
     "Miên đặt điện thoại xuống, bớt một ý nghĩ rằng muốn cứu được nhiều người thì trước hết phải khiến họ cùng sốt ruột. Ngày mai cô sẽ đối một cột trống; đêm nay, căn phòng ấy được để yên cho một đứa trẻ ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên giữ tay trên kẹp giấy và đợi người phụ trách đọc hết phần hướng dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

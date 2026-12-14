@@ -25,3 +25,18 @@ export const CHUONG = {
     "Câu trả lời khiến anh nhìn chiếc túi dụng cụ đang giữ. Ngày trước, anh thường coi người ở lại muộn nhất là người có trách nhiệm nhất. Hôm nay con nhận xong phần của mình rồi rời đi, để người có quyền thực sự cầm lại công việc. Anh nhường lối, không giữ cô để nghe thêm một bài học mà cô chưa nhờ anh rút ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đậy bút và giữ bản đang chép trong khay riêng khi chưa có người thay giám sát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
