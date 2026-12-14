@@ -31,3 +31,18 @@ export const CHUONG = {
     "Nghi ra cổng, không đứng lại nhìn qua khe cửa khu sửa. Cô có kết quả do đúng người báo và một khả năng mua đang được phép hỏi. Điều khiến cô bớt nặng bước không phải bể đã trở về như cũ, mà là lần này câu hỏi có một chỗ để đưa tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch196.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhận tờ báo về phần bể được dùng lại có giới hạn, còn túi đặt trên ghế cạnh cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch196-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
