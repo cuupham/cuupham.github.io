@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghi đặt tờ tin vào ngăn phối hợp. Dưới cùng mái bếp, người tới trước đã chờ người giữ việc đếm đúng phần của mình. Không ai mang về đủ lượng từng muốn, nhưng cũng không có người vắng mặt nào phải mất phần để chuyến được gọi là thành công."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bàn giao đưa danh mục cho khách Bến Thấp, giữ hai nhóm túi tách nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bàn nhà Kính ở cuối chuyến đi, chưa có khoản nào chờ sẵn trong tay. Dư tới cùng thầy như một người có phần lời riêng phải giữ, mang theo một bữa sáng đã trả bằng tiền thật. Điều nhỏ ấy không cứu xưởng, nhưng giúp anh bước qua cổng mà không ứng trước cả kết quả buổi gặp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt hai phần ăn ở bàn riêng, trong khi Tấn xếp hợp đồng và tờ kê vào túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

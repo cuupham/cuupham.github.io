@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cậu tới nhà lúc Hạnh vừa gài cửa nghỉ. Cậu đặt chén đã thử túi lên tấm kê dưới phản, ngồi ngoài chờ bà thức mới nhắc giờ hẹn đong. Trong túi cậu, tiền công mới nằm cùng vốn của cậu. Sọt rá thì đang ở trên sân, dưới mắt đúng người đã nhận trông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Khuê giữ sọt trên bậc khô, chờ ông Côi dưới thuyền báo chỗ đặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
