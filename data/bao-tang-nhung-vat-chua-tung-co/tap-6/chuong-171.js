@@ -24,3 +24,18 @@ export const CHUONG = {
     "Tờ nháp cuối cùng nằm trong túi ông. Dư quét nốt vệt hồ dưới bàn, thấy ghế mình đã được trả lại đúng công dụng. Sáng mai anh có thể có mặt để nói phần đã thấy; đêm nay anh không mang về một lời kết thúc cần được viết bằng tay người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt tờ nháp lên ghế trống, Dư vẫn làm món đất thường ở bàn bên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
