@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ăn xong, cô sửa mốc trên giấy tính bữa. Dòng nợ sáng được gạch sau khi trả, dưới nó là ngày phải tính tiếp; hai dấu bút cách nhau một khoảng nhỏ. Cô gấp giấy, ra rửa chiếc bát mình vừa dùng, lần này không phải đứng ở cửa chờ một câu nhận bữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chỉ hai dòng mờ trên tờ kê cạnh chồng bát để chủ hàng kiểm lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
