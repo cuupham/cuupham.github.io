@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ông phụ trách gật, gọi người gần phần lối nhìn cùng mình. Không ai được hứa sẽ tìm ra. Mẹ bé ôm con trên chiếc ghế vừa nhận, người đứng đã báo hạn bằng cơ thể thật, và lần đầu câu chuyện buộc phải rời khỏi việc ai sẵn lòng nhường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách tì tay lên mép bàn xin ngồi, người mẹ ngẩng lên mà vẫn giữ con.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Mưa ngớt khi họ tới đầu rẽ. Chuyến xe qua đường An Bờ chạy phía bên kia, nước từ mái xe xối xuống thành từng sợi. Họ đứng chờ chiếc đi đường huyện. Hôm nay họ mang về một đường có thể hỏi và vẫn giữ buổi đã thu xếp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người trực đưa máy cho người đến hỏi đường, khi mưa vẫn tạt ngoài quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

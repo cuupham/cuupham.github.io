@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô bảo khi anh xong thì muốn kể chuyện khác buổi học. Kha nhận lời, cất mũi tên còn điều kiện vào túi hồ sơ. Nó không ngắn đường hơn, nhưng từ tối ấy không ai trong nhóm được dùng nó như bằng chứng chiếc máy đã có sẵn đường về. Anh đi treo bản tóm tắt, rồi trở lại nghe con kể chuyện chiếc ghế gần cửa sáng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha kéo bản đồ hành lang ra đối với bản xem cấu hình trước mặt Tín.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

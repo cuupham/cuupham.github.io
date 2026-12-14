@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi cất bản kết bên chuyến hàng chung, không chèn vào cùng một biên nhận. Trong bếp, chủ rổ đã lấy lại vật dùng của mình. Ở trạm, cô cũng lấy lại khoảng giờ của ca, để việc hoàn thành được kết thúc mà không kéo người làm đứng chờ một lời cảm ơn nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch165.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bếp xoay đáy rổ về phía sáng để xem lúc nhận lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch165-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
