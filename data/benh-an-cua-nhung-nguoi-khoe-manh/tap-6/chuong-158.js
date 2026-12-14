@@ -22,3 +22,18 @@ export const CHUONG = {
     "Qua khung xe, dãy hàng chỉ còn một sọt úp ở mép. Họ ngồi sâu vào ghế, lấy tay giữ quai túi cho khỏi vướng lối lên xuống. Lần hẹn kế đã có ngày để tính, và lần này họ biết cần dành cả quãng đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người làm buộc dải vải quanh quai túi trước khi đi bộ tới huyện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

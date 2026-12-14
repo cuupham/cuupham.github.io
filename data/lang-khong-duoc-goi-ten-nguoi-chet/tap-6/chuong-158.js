@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bến ngồi im một lúc. Thêu không thêm rằng ai cũng đã hiểu, cũng không đề nghị từ nay dì tránh gặp người lạ. Bà có thể được giữ riêng bản lời và vẫn gặp những câu hỏi ngoài bản ấy. Sáng nay cho hai dì cháu biết một việc cần tự trả lời khi nó tới, thay vì sống theo một cuộc xét hỏi chưa ai thực sự mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản dừng tay khi đang thu tờ giấy ngoài từ đường để hỏi khách cần việc gì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

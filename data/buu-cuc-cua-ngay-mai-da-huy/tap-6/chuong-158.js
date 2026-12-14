@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông đáp được. Chị sửa bọc sát má con bằng những ngón vừa sạch, lần đầu không phải dừng giữa chừng. Cổ họng còn khô; việc vừa xong nhỏ đến khó kể, nhưng nó nằm trên bàn tay chị, không nằm trong một dòng nhu cầu chờ người khác đọc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch158.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mẹ ngoái nhìn con rồi cúi xuống chỗ nước rửa; cô gái vẫn ngồi đỡ bọc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch158-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
