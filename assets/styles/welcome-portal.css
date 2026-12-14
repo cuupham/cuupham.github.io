@@ -174,11 +174,18 @@ body:has(.portal.crossing) { overflow: hidden; }
     font-size: .78rem;
   }
 }
+@media (max-width: 365px) and (orientation: portrait), (max-width: 660px) and (orientation: landscape) {
+  .portal-copy p { text-wrap: balance; }
+  .portal-enter { padding-inline: .55rem; font-size: .82rem; }
+  .portal-enter span { margin-inline-start: .3rem; }
+}
 @media (max-width: 365px) and (orientation: portrait) {
   .portal-actions { flex-wrap: nowrap; column-gap: .35rem; }
-  .portal-enter { flex: none; padding-inline: .55rem; font-size: .82rem; }
-  .portal-enter span { margin-inline-start: .3rem; }
-  .portal-skip { min-width: 0; padding-inline: .3rem; }
+  .portal-enter { flex: none; }
+  .portal-skip { min-width: 0; padding-inline: .3rem; text-align: center; text-wrap: balance; }
+}
+@media (max-width: 335px) and (orientation: portrait) {
+  .portal-enter span { display: none; }
 }
 @media (max-width: 1150px) and (orientation: landscape) {
   .portal-copy { width: 31vw; margin-inline-start: 6vw; }
