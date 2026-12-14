@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô cất tờ tính bữa ở chỗ đồ dùng của mình, tách túi giấy cũ. Hai ngày có thể ăn và ngủ đã được trả bằng việc sáng nay; còn cảm giác một nét chữ quen tay cũng không bảo đảm một bữa mai sau, cô mang nó vào lúc ngồi vo gạo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt phần tiền còn lại xuống bàn trước khi dì Bến mở nắp nồi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
