@@ -22,6 +22,13 @@ const hips = [[448,787],[523,795]];
 const knees = [[440,1009],[515,1024]];
 const ankles = [[390,1306],[526,1343]];
 const soles = [[440,1425],[579,1489]];
+const legShape = knees.map(([x,y],i)=>{
+  const [hx,hy]=hips[i], [ax,ay]=ankles[i];
+  const thigh=Math.hypot(x-hx,y-hy);
+  const shin=Math.hypot(ax-x,ay-y);
+  const fraction=thigh/(thigh+shin);
+  return {fraction,restBend:x-mix(hx,ax,fraction)};
+});
 const farLegJoints = [[408,791],[390,1002],[332,1311],[409,1447]];
 const footArt = [
   {cuff:farLegJoints[2],sole:farLegJoints[3],heel:[302,1461]},
@@ -105,18 +112,28 @@ export function leadPose(elapsed, standingScale, idle) {
   const rest=at(soles[0],soles[1],.5);
   const base=[midpoint[0]-(rest[0]-floor[0])*standingScale+5*turn,
     midpoint[1]-(rest[1]-floor[1])*standingScale];
-  const beat=(elapsed-leadStart)*Math.PI/.67;
+  // One half-cycle per actual step keeps the weight shift on each landing.
+  const time=elapsed-leadStart;
+  const stepIndex=leadSteps.findIndex(step=>time<=step.end);
+  const step=leadSteps[stepIndex];
+  const beat=Math.PI*(step ? stepIndex+clamp((time-step.start)/(step.end-step.start)) : leadSteps.length);
   const gait=ease(progress/.10)*(1-ease((progress-.88)/.12));
   const stillness=1-turn;
   const rock=Math.sin(idle*1.7);
   const hipRoll=stillness*.012*rock+.019*hipsTurn+.029*gait*Math.sin(beat);
-  const chestRoll=-.053*stillness+.065*turn+.025*gait*Math.sin(beat-.6);
+  // Settle through the shoulders, then let the head and ponytail follow.
+  const settle = elapsed-leadEnd;
+  const shoulderEase = ease((settle+.18)/.62)-ease((settle-.44)/.92);
+  const nod = ease((settle+.1)/.64)-ease((settle-.54)/.91);
+  const hairSwing = ease((settle-.05)/.65)-ease((settle-.7)/.97);
+  const chestRoll=-.053*stillness+.065*turn+.025*gait*Math.sin(beat-.6)-.009*shoulderEase;
   const hipAt=[pelvis[0]+9*stillness*rock+11*gait*Math.sin(beat),pelvis[1]+gait*(8+8*Math.cos(2*beat))];
   const neckAt=limbPoint(neck,pelvis,hipAt,chestRoll);
   const headRoll=.032*stillness*rock+.043*turn*(1-lookBack)-.047*lookBack
-    + .025*gait*Math.sin(beat-.9);
+    + .025*gait*Math.sin(beat-.9)+.038*nod;
   const face=limbPoint([553,158],neck,neckAt,headRoll);
-  const tail=stillness*.032*Math.sin(idle*2.15-.7)+.065*Math.sin(Math.PI*turn)+.055*gait*Math.sin(beat-1.1);
+  const tail=stillness*.032*Math.sin(idle*2.15-.7)+.065*Math.sin(Math.PI*turn)
+    +.055*gait*Math.sin(beat-1.1)-.052*hairSwing;
   const toWorld=([x,y])=>[base[0]+(x-floor[0])*scale,base[1]+(y-floor[1])*scale];
   const headArea=[[145,0],[646,0],[145,285],[646,285]].map(point=>toWorld(limbPoint(point,neck,neckAt,headRoll)));
   return {base,scale,feet,beat,gait,turn,hipAt,hipRoll,chestRoll,neckAt,headRoll,tail,face:toWorld(face),headArea};
@@ -136,7 +153,7 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
       const image = document.createElement('canvas');
       image.width = width;
       image.height = height;
-      const layer = image.getContext('2d');
+      const layer = image.getContext('2d', {willReadFrequently:true});
       layer.translate(-x,-y);
       layer.clip(mask);
       if (index === 1) layer.clip(legTop);
@@ -238,8 +255,15 @@ export function createLeadRig(ctx, art, shoeContact, shadow) {
       const hip=limbPoint(hips[i],pelvis,hipAt,hipRoll);
       const {cuff,sole:rest}=footArt[i];
       const ankle=limbPoint(cuff,rest,sole,pitch);
-      const knee=[knees[i][0]+.55*(hip[0]-hips[i][0])+.45*(ankle[0]-ankles[i][0])+(i===0?-1:1)*lift,
-        knees[i][1]+.56*(hip[1]-hips[i][1])+.44*(ankle[1]-ankles[i][1])-.85*lift];
+      // Keep the painted thigh/shin split along the projected leg. Both
+      // knees flex towards the doorway as the ankle lifts, in local units.
+      const {fraction,restBend}=legShape[i];
+      const knee=at(hip,ankle,fraction);
+      const bend=mix(restBend,12,gait)+.55*lift/scale;
+      const dx=ankle[0]-hip[0],dy=ankle[1]-hip[1];
+      const length=Math.hypot(dx,dy);
+      knee[0]+=bend*dy/length;
+      knee[1]-=bend*dx/length;
       paintLeg(i,hip,knee,ankle,sole,hipRoll,pitch);
     }
 
