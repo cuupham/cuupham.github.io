@@ -28,3 +28,18 @@ export const CHUONG = {
     "Phần quỹ đã đổi thành một công việc có người chịu trách nhiệm, còn phần đường vẫn chưa đổi màu. Anh nhìn khoảng trắng trên bản đồ, thấy mình ít muốn tô nó bằng phỏng đoán hơn lúc sáng. Tới ngày hẹn, điều họ cần nhận là cả mép ảnh; một vùng không thấy được cũng phải về cùng thứ đã thấy, nguyên vẹn và có giá đã trả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha gạch phương án thuê máy qua cổng trong khi Tín đối lại nguồn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

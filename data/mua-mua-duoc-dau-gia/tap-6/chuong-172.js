@@ -30,3 +30,18 @@ export const CHUONG = {
     "Duyên đã về. Nghi để mặt bàn đủ trống cho người tới ngày mai, hai phía hồ sơ vẫn phân biệt được. Công việc chưa hết, nhưng phần đã xong không phải mở lại từ đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Duyên đọc mã, Hà Nghi lấy từng tập nguồn Tây ra để cùng đối ngày.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

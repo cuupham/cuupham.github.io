@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ đi qua chắn với tờ của quầy vẫn nằm dưới khăn. Chỗ đầu dây đã làm giỏ lệch sang một bên. Họ đổi tay xách và tính sáng mai dành ngăn ngoài riêng cho giấy ở sân, để lúc người đứng sau tới gần, tay mình rút đúng một tờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới nhận việc lấy lại tờ gấp và mở ngăn ngoài của giỏ tìm đúng mẩu giờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi Bến muốn vào, Thêu dọn lối trước rồi mới đưa tay. Chỗ thấp trở về trong nhà, ghế xước vẫn nguyên vải báo ở lưng. Ngoài sân còn một vệt bóng mát chưa hết; ngày mai có dùng nó không vẫn là điều dì được tự chọn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu thử đặt bát nước vừa tầm ở chỗ ngồi thấp dưới mái trước khi dì Bến ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

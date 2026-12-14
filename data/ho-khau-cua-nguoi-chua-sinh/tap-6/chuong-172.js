@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tới nhà, ông đặt mẫu hướng dẫn lên bàn dưới rèm. Ba dòng cũ còn đó, nhưng không còn đứng chung một nghĩa. Định khoanh phần mình giữ: mở thư, nói ý mình, đổi hoặc dừng việc nhờ. Lần đầu ông thấy khoảng trống tên người nhận không phải một lỗi cần lấp ngay; nó đang giữ một lời mời chưa ai nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định kéo bản nháp lại và gạch một nét qua chữ xác nhận chưa rõ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
