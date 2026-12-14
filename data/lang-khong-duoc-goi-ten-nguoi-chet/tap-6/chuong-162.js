@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi chiều, vệt nắng tới chân ghế rồi rút. Thêu để tờ giá cạnh khoản chở, không viết chữ đã sửa. Ngày mai có một lượt đi được đặt thật, có cả khả năng mang thất bại về; lần này khả năng ấy đã nằm trong số tiền hai dì cháu chịu được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dọn chiếc thúng khỏi lối ra cổng để hôm sau người chở đưa ghế đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

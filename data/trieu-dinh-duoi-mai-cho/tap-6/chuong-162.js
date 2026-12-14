@@ -23,3 +23,18 @@ export const CHUONG = {
     "Cậu ghi tiền thực trả, phần người mua đưa và quãng đi bộ trên dòng đã chừa. Chén rỗng được úp cạnh tấm kê. Cậu rút lá ra phơi, giữ lại sợi dây vừa buộc qua miệng. Trước cửa, bếp nhà hàng xóm lên khói, và chén của cậu đã kịp rời khỏi túi trước đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mua tháo lá che và xem một nhúm tấm trong chiếc chén Khuê mang tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

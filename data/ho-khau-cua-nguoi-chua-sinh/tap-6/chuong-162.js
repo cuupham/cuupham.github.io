@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô ngồi lại tới hết phần giờ còn nhận được. Ông uống nước, không hỏi thêm một ngoại lệ cuối. Lúc đứng dậy, Định tự kiểm chiếc chìa vẫn ở mình, biên nhận nằm chỗ chờ. Lần này ông mang về một yêu cầu đã nộp và một lời từ chối được giữ nguyên; cả hai đều giúp ông biết cửa nhà sẽ mở bởi ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ngoài sân, Định cất chìa dự phòng vào túi sau khi Miên từ chối giữ hộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

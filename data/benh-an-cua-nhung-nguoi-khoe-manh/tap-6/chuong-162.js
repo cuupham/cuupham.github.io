@@ -26,3 +26,18 @@ export const CHUONG = {
     "Sáng đó chị xếp chuyến ở đúng chỗ tới lúc người cuối được giao việc. Khi xe đi, chị ra xóa giờ đã qua. Buổi sau còn bỏ trống, để tới khi biết tay ai sẽ nhận mẩu, người giữ cổng mới có tên mà chỉ. Chị chạm vào khoảng trống ấy rồi rút tay lại; ghi một cái tên cho đủ mặt bảng sẽ dễ hơn, nhưng người tới sẽ tin vào điều chưa ai nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đếm dây tháo một đầu bó để chị xếp chuyến nhìn các vòng cần đếm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
