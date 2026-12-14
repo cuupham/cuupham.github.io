@@ -22,3 +22,18 @@ export const CHUONG = {
     "Tiếng nhỏ ngoài hiên vẫn đều. Tiếng chạm gỗ đã mất từ lúc họ đổi chỗ hũ. Hạnh bảo Khuê ngủ đi, mai nếu bếp người mua đổi giờ thì phải hỏi lại. Cậu đặt chiếc túi rỗng lên tấm kê, luồn dây qua quai để sáng tìm được ngay trong tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn lau giọt trên nắp hũ, Khuê hạ thấp đèn để soi chỗ kê sát cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

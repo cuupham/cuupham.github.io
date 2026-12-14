@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô nhận, bắt đầu dọn bữa tối. Ngày hôm nay không có người tiền nhiệm nào được gọi tên, cũng không có quyền đứng lễ mới được trao. Chỉ có một người ở phía trong cửa tự đáp việc mình còn nhận, và người cháu đã để bà nói hết câu ấy bằng giọng của chính bà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến tự trả lời người hỏi ngoài cổng, còn Thêu dừng bút và lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

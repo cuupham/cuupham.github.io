@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi ra, thầy hỏi lại chủ có nhận làm bản giới hạn khoản công để bàn tiếp không. Kính đáp có, khi ông xem xong phần kê. Tấn nhận câu trả lời đúng bằng độ dài ấy. Cây bút chưa có chữ ký, nhưng đã được dời khỏi một tờ buộc người cần tiền nhận thêm điều mình chưa làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính đẩy tờ dự kiến vào giữa bàn, còn Tấn mở tờ kê của mình trước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

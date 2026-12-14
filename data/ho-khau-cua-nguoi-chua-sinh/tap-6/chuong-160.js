@@ -26,3 +26,18 @@ export const CHUONG = {
     "Nắng rọi qua miếng rèm còn đặt trên ghế. Định kéo ghế ăn vào bóng mát, mở hộp cơm đã chuẩn bị. Tờ ba hàng ở bên bàn, dòng nhận thư bớt một khoảng trống nhưng chưa gạch khỏi phần cần giúp. Ông còn phải chờ trả lời, còn phải chọn ai nếu có một việc thật sự cần đại diện. Tối nay, giấy hỏi đã tới đúng nơi nhận; người mang nó về cũng đã tới đúng cửa nhà mình, cùng một người nhận đi hết chuyến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch160.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định cầm biên nhận mới dưới mái chờ và gọi báo cho Miên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch160-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
