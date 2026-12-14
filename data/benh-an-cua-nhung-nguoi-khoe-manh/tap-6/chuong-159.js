@@ -23,3 +23,18 @@ export const CHUONG = {
     "Họ nhận giờ, nhét mẩu hẹn cũ vào dưới ghim. Bảng ở cột còn tên một người đã đi về. Người giữ cổng gạch dưới giờ tới rồi hỏi chị xếp chuyến phải nói thế nào với người kế nếu thấy tên chị đứng một mình ở mặt trước."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người mới lùi nửa bước sau cột để người cầm túi rỗng không phải kể thêm trước mặt mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

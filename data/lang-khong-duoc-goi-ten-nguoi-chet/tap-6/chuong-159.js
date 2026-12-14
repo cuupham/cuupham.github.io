@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến chiều, Bến bảo mai mình muốn ngồi ở cửa một lúc khi trời sáng, như vẫn có thể ngồi ở nhà mình. Thêu kéo chỗ thấp lại gần để mai dễ lấy, không xếp sẵn giấy lên bàn. Câu trả lời thuộc về dì đã có chỗ để cất trong miệng người sẽ nói, chưa cần được cháu viết thành một lời vừa ý hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu kéo rá lại ngồi đối diện Bến; bà dừng nhặt rau, còn cầm một cọng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

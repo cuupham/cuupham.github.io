@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước cửa, Định nói vẫn muốn nộp câu hỏi hẹp về đường tự nhận và thông báo vắng nhà. Đổi địa chỉ sẽ chờ câu trả lời ấy. Miên từng mong cuộc thử kết thúc bằng một việc đã sửa xong; giờ cô nhìn chiếc phong bì chưa dùng, hiểu vì sao ông giữ nó trống. Ngày mai, người nhận yêu cầu chỉ cần hiểu câu ông viết, không cần biết hôm nay ai đã ngồi cạnh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định tự ghi nơi nhận lên phong bì thử; Miên ngồi bên, không viết thay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

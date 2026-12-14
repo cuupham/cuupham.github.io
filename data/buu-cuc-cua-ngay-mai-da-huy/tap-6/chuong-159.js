@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nhưng khi chị hỏi “anh còn nghe không”, chồng đáp ngay, mắt đã trở lại mặt chị. Cửa vẫn cần giữ. Lần này, ít nhất tiếng gọi không phải chen qua tên một cái nút mới tới được người sống cạnh mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch159.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ giữ tay trên nan cửa lồng, xin chồng quay nhìn mình một lát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch159-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
