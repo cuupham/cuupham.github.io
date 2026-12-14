@@ -8,7 +8,7 @@ export function createPortalScene(welcome) {
   const hand = scene.querySelector('.hand-target');
   const status = welcome.querySelector('#portal-status');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const portrait = matchMedia('(max-width: 980px) and (orientation: portrait)');
+  const portrait = matchMedia('(max-aspect-ratio: 6/5)');
   const shortTouch = matchMedia('(max-width: 980px) and (max-height: 500px) and (pointer: coarse)');
   const info = {
     gardenBase: [0, 0],
@@ -443,16 +443,21 @@ export function createPortalScene(welcome) {
       if (firstRow<0) continue;
       const lastRow = stops.findLastIndex(visible);
       const rowHeight = rasterHeight/(stops.length-1);
-      layer.clearRect(0,0,rasterWidth,rasterHeight);
+      // Composite only the strip whose blend weights are non-zero.
+      // Keep a guard pixel on each side of the interpolated gradient.
+      const y = Math.max(0,Math.floor((firstRow-1)*rowHeight)-1);
+      const bottom = Math.min(rasterHeight,Math.ceil((lastRow+1)*rowHeight)+1);
+      const h = bottom-y;
+      layer.clearRect(0,y,rasterWidth,h);
       paintPivotPose(layer,image,marks,target,index,{left:0,right:rasterWidth,
         top:(firstRow-1)*rowHeight,bottom:(lastRow+1)*rowHeight});
       const mask=layer.createLinearGradient(0,0,0,rasterHeight);
       for (const {row,weights} of stops) mask.addColorStop(row,`rgba(0,0,0,${weights[index]})`);
       layer.globalCompositeOperation = 'destination-in';
       layer.fillStyle = mask;
-      layer.fillRect(0,0,rasterWidth,rasterHeight);
+      layer.fillRect(0,y,rasterWidth,h);
       layer.globalCompositeOperation = 'source-over';
-      composite.drawImage(layer.canvas,0,0);
+      composite.drawImage(layer.canvas,0,y,rasterWidth,h,0,y,rasterWidth,h);
     }
     const facePose=Math.round(headAngle);
     if (Math.abs(headAngle-facePose)>.45) {
