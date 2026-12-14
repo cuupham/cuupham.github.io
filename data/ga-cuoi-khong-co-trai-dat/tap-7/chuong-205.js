@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kha định mang một kiện đồ khỏi toa để dọn chỗ, rồi để lại tới lúc được đối đúng thay đổi. Một việc tiện tay cũng có thể làm hai bản ngày mai nói về hai đoàn khác nhau. Anh đóng cửa kho, đi ăn bữa đã trả, chấp nhận rằng lần này tiến thêm được là mua đúng một câu trả lời có giới hạn, chưa mua quyền đưa ai rời cảng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch205.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha mang bản kê hiện trạng tới bàn, nơi Lụa và Tín đang đối hai sơ đồ kiểm riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch205-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
