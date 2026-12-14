@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người cầm túi rỗng qua cổng khi nước dưới bánh xe đã trong dần. Họ gập miệng túi xuống để quai ráo trước lúc về. Một buổi đã làm đủ từ đầu; họ vẫn nhẩm giờ mình sẽ gọi về buổi đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ cổng chặn trang ghi giờ đến bằng một viên đá trước khi chạy đi gọi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};
