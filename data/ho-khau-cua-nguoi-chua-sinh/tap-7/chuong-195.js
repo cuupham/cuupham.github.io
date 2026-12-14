@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy Miên đặt phần đã ký vào bìa công việc, không mang sáu mã ra bữa cơm kể cho Túc nghe như sáu người mình đã cứu. Cô chỉ nói ngày mai có một lượt phải kiểm lại, còn em bảo nồi cơm đủ cho hai chị em. Lần đầu trong ngày, cô ngồi trước một con số không cần mở thêm hồ sơ để biết nó dành cho ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt quyết định bên bảng đối chiếu trước khi bàn giao ca.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

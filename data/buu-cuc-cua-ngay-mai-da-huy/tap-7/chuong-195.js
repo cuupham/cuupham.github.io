@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trong gian, bà An kéo chăn thêm một chút rồi nhắm mắt. Câu muốn nghe con đã bắt đầu có người đi hỏi cách thực hiện; bà vẫn ngồi ở nơi mình chọn, không bị đặt lên một chuyến đi cùng tờ giấy của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông dặn người phụ trách gọi ông từ cửa trước khi có hồi âm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

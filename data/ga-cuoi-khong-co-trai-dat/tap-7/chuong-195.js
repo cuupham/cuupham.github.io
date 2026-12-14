@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lịch hỏi phần hỗ trợ tại chỗ được nhận cho sáng ngày mai, cô mời anh tới đoạn giám hộ, không cần dự hết cuộc trao đổi đầu. Anh ghi mình nhận lời, thêm câu tuyến chưa có lịch chạy để con biết. Hai lời báo nằm cạnh nhau; chỗ dừng của đoàn vừa rõ hơn trên giấy, còn buổi sáng của An vẫn giữ nguyên quyền bắt đầu khi cha chưa tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín nhắc Kha đọc phần điều kiện trước khi xem kết quả đánh giá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

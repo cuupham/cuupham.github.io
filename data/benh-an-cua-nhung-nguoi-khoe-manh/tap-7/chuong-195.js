@@ -28,3 +28,18 @@ export const CHUONG = {
       "Họ ra ghế chờ. Chiếc áo đã thẳng trên vai, nhưng cái cúc ở sát nẹp còn để mở. Thu đưa tay phải tới đó, chạm thử, nhận ra đoạn ấy chưa cần cố, rồi để nguyên và tự kéo khóa túi ở phía còn lại bằng tay phải."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu chỉ đường may mặt trong chiếc áo để người hướng dẫn xem chỗ vải bắt đầu kéo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
