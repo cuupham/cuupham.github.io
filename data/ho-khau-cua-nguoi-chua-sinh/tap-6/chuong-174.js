@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy thông báo giờ mới tới được chỗ dì Sương sau khi dì nhận cho thay tờ cũ. Túc chỉ gửi tờ giờ trống, không gửi câu chuyện của người làm ca. Trở về, cậu cất sách vào túi cho buổi riêng đã giữ; ở bếp, phần đậu còn cứng được nấu thêm, chẳng ai vì vội mà gọi nó đã mềm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đong đậu bên bàn, cạnh sách và hộp cơm Túc đã rửa sẵn cho ngày mai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
