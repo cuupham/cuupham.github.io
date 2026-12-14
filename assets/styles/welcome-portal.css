@@ -298,3 +298,17 @@ body:has(.portal.crossing) { overflow: hidden; }
   .portal-copy p { margin-top: 1rem; font-size: .75rem; line-height: 1.2; }
   .portal-skip { padding-block: 0; line-height: 1.2; }
 }
+/* Reflow landscape copy when the user's font takes most of the column. */
+@media (aspect-ratio > 6/5) and (min-height: 561px) {
+  .portal { container-type: inline-size; }
+  .portal-copy p { text-wrap: balance; }
+  @container (max-width: 44rem) {
+    .portal-top { top: .6rem; }
+    .portal-copy { margin-top: 4rem; }
+    .portal-copy h1 { font-size: min(3.5rem, 8.8vw); }
+    .portal-copy p { margin-block: .55rem; line-height: 1.35; }
+    .portal-enter { padding: .4rem; min-height: max(44px, 2.35rem); }
+    .portal-enter span { display: none; }
+    .portal-skip { min-height: max(44px, 2rem); }
+  }
+}
