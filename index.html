@@ -98,23 +98,23 @@
       <script>
         // Show the invitation before the module graph finishes loading.
         // Without JavaScript the library remains the default.
+        // Keep image recovery available if a restored deep link returns to the gate.
+        for (const image of document.querySelectorAll('#welcome img[data-src]')) {
+          image.addEventListener('error', () => { image.hidden = true; });
+          image.addEventListener('load', () => {
+            image.hidden = false;
+            if (image.matches('.portal-poster') && image.naturalWidth > 1 && CSS.supports('width', '1cqw')) {
+              document.querySelector('#welcome .hand-target').hidden = false;
+            }
+          });
+        }
         if (location.hash !== '#ve' && location.hash !== '#library') {
           const gate = document.getElementById('welcome');
           const library = document.getElementById('library');
           gate.hidden = false;
           library.hidden = true;
           gate.dataset.pending = 'waiting';
-          const hand = gate.querySelector('.hand-target');
-          for (const image of gate.querySelectorAll('img[data-src]')) {
-            image.addEventListener('error', () => { image.hidden = true; });
-            image.addEventListener('load', () => {
-              image.hidden = false;
-              if (image.matches('.portal-poster') && image.naturalWidth > 1 && CSS.supports('width', '1cqw')) {
-                hand.hidden = false;
-              }
-            });
-            image.src = image.dataset.src;
-          }
+          for (const image of gate.querySelectorAll('img[data-src]')) image.src = image.dataset.src;
 
           const revealLibrary = () => {
             gate.hidden = true;
