@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài cửa, tàu chín toa vẫn đứng tại ga nhận, tám trăm người còn chờ con đường đủ căn cứ để đi. Trong toa, An kể mình đã nộp một đề nghị học tiếp. Kha nghe nó như việc của con, không như một bộ phận mới vừa được ghép vào chuyến tàu; khi cô đứng dậy rửa bát, anh cất phần hồ sơ của mình về đúng túi rồi nhận phần lau bàn đã hẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An chỉ lại đoạn trong bản của mình khi đọc cùng người hướng dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

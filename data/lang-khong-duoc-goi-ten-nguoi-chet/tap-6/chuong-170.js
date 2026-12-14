@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai người dọn chỗ ăn trước khi tối. Không người tiền nhiệm nào được chỉ ra trong buổi chiều ấy, không người kế tiếp nào được nhận sẵn. Nhưng khi Bến nhờ Thêu kéo cửa bớt gió, cô nghe một lời nhờ hiện tại và làm đúng việc đó, để khoảng còn thiếu trong chuyện cũ nguyên chỗ của nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến hỏi chuyện buổi hôm trước khi Thêu vừa úp chiếc bát cuối cùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

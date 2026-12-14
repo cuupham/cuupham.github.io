@@ -30,3 +30,18 @@ export const CHUONG = {
     "Nghi làm như vừa nói rồi trả khoảng bàn cho ca tiếp. Một vật dùng đã về tay chủ; một phương án giữ trạm đã bị chính cô bỏ khỏi phần có người sẵn. Hai điều ấy đều có thật, và cô không cần gọi cái nào lớn hơn để nhận trách nhiệm với điều còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt bản trả rổ và giấy báo nhận đề nghị trạm ở hai bên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

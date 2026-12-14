@@ -20,3 +20,18 @@ export const CHUONG = {
     "Trước lúc thu mái, Nhạn kéo mảnh vải về phía trong dãy để người qua đường nhìn thấy mép nguy hiểm mà bước tránh. Chị xê ghế sát vách cao, thử hạ đầu đòn với người bán vừa qua. Quang chạm đất gọn trước khi hàng đi tiếp. Phía chân kè không còn tiếng ván nhận sức nặng. Trên nền cao, cái ghế được trả về chỗ trống sau lượt cuối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ kéo quai giỏ tới mép sạp, Nhạn đón giỏ từ phần đá.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

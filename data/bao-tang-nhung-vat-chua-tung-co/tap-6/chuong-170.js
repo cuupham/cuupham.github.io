@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh chào chủ rồi ra ngõ. Trước khi khuất bàn, Dư nhìn lại: ghế thầy ở đúng phía người ký, bìa của ông mở trước tay ông. Buổi gặp chưa thanh lý hợp đồng, nhưng không còn chỗ ngồi giữa để học trò chịu hộ một chữ. Dư mang phần mình về xưởng, để lời đề nghị kết thúc phải được viết từ phía người còn ở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn kéo ghế về phía Kính trước khi mở bìa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
