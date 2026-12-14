@@ -31,3 +31,18 @@ export const CHUONG = {
     "Người trực ghi nơi nhận lại; Tín biết lịch ấy, đoàn không thiếu người lái vì Kha rời ghế hồ sơ. Anh đi cùng An tới bữa trưa, lần đầu thấy bàn giao đúng giúp mình tới một cuộc hẹn khác mà không mang cả đoàn trong tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đánh dấu chỗ nối trách nhiệm giữ lối với quyền giữ của người lái, khi Tín và người trực đang đối bản sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

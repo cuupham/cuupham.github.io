@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc đóng phần bàn thấp, Dư thấy lòng bàn tay mình còn khô. Anh không hết sợ; điều ấy vẫn nguyên sau một ngày người khác giao được đồ. Nhưng chiếc bình thường đã được trả về mà anh không cần người thầy cứu lén ở nửa đường. Buổi tập có chỗ kết, và công thường buổi sau còn một mặt bàn trống để bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đặt chiếc bình tập xuống chỗ đỡ ở bàn thấp, trong khi thầy Tấn đứng cạnh mà không kéo tay anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

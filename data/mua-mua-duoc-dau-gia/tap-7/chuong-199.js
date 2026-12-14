@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô khép sổ, giữ ô biên nhận chưa điền. Việc hôm nay đã xong ở chữ ký đặt mua; biết dừng ở đó giúp cô khỏi tiêu trước một kết quả mà người ở đầu bể chưa có để trao."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi và người giữ bể nhận hai chứng từ riêng tại bàn, chưa có nước giao tới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
