@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dì ngồi xuống chỗ thấp quen dùng, chân trái chưa đổi. Bà đưa mắt về khoảng trống rồi quay sang xin bát nước. Thêu lấy cho bà, thấy buổi sáng đã đưa chiếc ghế tới một bước sửa có người nhận, còn chỗ ngồi hôm nay vẫn phải chăm bằng đôi tay đang có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến chạm vết xước cũ trên mặt ghế sau khi người thợ chỉ phần gỗ phải thay, còn Thêu đứng cạnh chờ bà hỏi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

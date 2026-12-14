@@ -23,3 +23,18 @@ export const CHUONG = {
     "Tờ nhỏ nhăn một góc vì bà cầm lúc đứng. Bà vuốt nó trên mặt túi, nhớ người hỏi đường thường đứng bán ở đầu dãy, nơi trước kia có thể nhìn thấy xe rẽ vào. Bà có thể chỉ rõ lối nào mình vừa đi, còn giờ xe từ bên ấy tới thì người kia phải nói với bàn bằng đường của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người cùng ca đặt ghế cạnh tường ở cổng An Bờ để bà nhìn cháu quay xe ở phía đường khô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

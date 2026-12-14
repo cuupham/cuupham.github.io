@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bên kia hành lang có tiếng thu đèn sau ca kiểm. Anh không cần quay lại: đã có người nhận đồ, người giữ biên và người biết anh đang ở đâu. Lần đầu khoảng đợi ấy không giống anh bỏ tàu để theo chuyện riêng; anh đang có mặt ở một phần trách nhiệm khác, nơi chữ ký của mình cũng cần nghe đủ trước khi đặt xuống."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An mở nắp bát cơm đã nguội khi Kha hỏi chuyện buổi học, trước khi họ nói tiếp về đường tàu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
