@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cửa, bà giáo dừng ở cổng chính. Trong gian, chuyến đi vừa có thêm một giá phải trả: bà An cần chọn người có thể gọi khi cháu vắng, trước cả khi chọn tờ giấy nào được mang đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cô giáo ép cuốn sổ dày vào cặp rồi buộc lại dây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Dư rời khi hai người đang xếp lại đồ dùng thường. Không có kiện hàng nào được mang, nhưng lối đi đã thôi phụ thuộc vào sự nhượng bộ của người từ chối hôm trước. Đó là thay đổi đủ thật để anh kể ở xưởng mà không cần tô buổi chiều thành một chuyến đã hoàn tất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận mở rộng cửa tầng dưới để người mang vào xem lối giao đồ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

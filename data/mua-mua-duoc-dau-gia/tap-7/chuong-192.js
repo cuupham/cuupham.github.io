@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trên đường về, cô đổi túi sang tay kia cho vai nghỉ. Tiền hôm nay là thật. Muốn dùng nó trả nước, cô còn phải đi hết quãng đường từ một buổi lao động được nhận đến một lượng nước có người ký nhận ở bể."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt chiếc can có vệt sẫm sát đáy sang chỗ chờ kiểm tra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

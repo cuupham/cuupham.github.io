@@ -29,3 +29,18 @@ export const CHUONG = {
     "Lúc Thêu đứng dậy, chị đang thử xếp vật nặng ở giữa đáy. Buổi chiều không đem thêm tiền, lại mất một dải cho việc thử; đổi lại, giỏ có lớp lót do chị chọn giữ. Cô buông góc cuối khi chị gật, để hai mẹ con tự quyết phần đồ sẽ mang ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chiếc giỏ vẫn sát mặt phản khi mép vải giãn và nút buộc lỏng ra.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
