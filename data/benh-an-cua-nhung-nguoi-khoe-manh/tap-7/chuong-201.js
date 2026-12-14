@@ -25,3 +25,18 @@ export const CHUONG = {
     "Thu nhận tin mọi việc đã trả xong khi Tâm đang dời móc thấp xuống ngang lưng ghế. Chị bảo em khoan gắn, thử cho chị chạm quai trong lúc ngồi; em đặt túi lên ghế ở chính chỗ đó trước. Chị lấy tờ hẹn ra được mà túi không nghiêng. Chiếc móc trên tường còn trống, đến chiều túi vẫn ở ghế, trong ngăn ngoài chỉ có phần giấy chị đã quyết định mang."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu gọi trả lại giờ tới bàn, còn chiếc túi vừa buông vẫn treo trên móc cạnh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

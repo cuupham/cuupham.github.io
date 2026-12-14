@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô không nói vậy thì mình thôi lượt sinh hoạt để ở cạnh anh. Cô chỉ đối giờ anh cần có mặt rồi tự cất bìa của mình. Tối ấy Kha nhìn ô lịch trống thêm lần nữa. Nó vẫn làm anh sốt ruột; bên cạnh, cuộc hẹn của con có người nhận rõ ràng, không cần bị gạch đi để bù cho phần đường chưa mở."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ quỹ đặt hai sổ cạnh nhau để Tín, Lụa và Kha thấy khoản nào còn thiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

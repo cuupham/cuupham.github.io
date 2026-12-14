@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi cô đứng dậy, xe đang rời lối cổng theo người hướng dẫn. Nghi không đi theo. Trong túi có một tờ đã ký sau khi nước tới; phía trước còn khoản thiếu, nhưng chuyến này không còn ở thì sắp làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đứng ngoài lối giao và nhìn nước chảy sau khi hai bên đã đối mốc bắt đầu cho phần mua thêm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

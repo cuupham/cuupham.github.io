@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi sáng có một điều đã kết thúc mà không cần đợi toàn bộ vụ việc: người dự cuối buổi đóng đã được hỏi tới nơi, đọc đủ đoạn, nhận cho dẫn và biết nó đã đi đúng chỗ. Phần công anh từng làm không còn phải đứng dưới một câu chờ vô hạn của những người muốn biết nhiều hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đọc câu dẫn trong cuộc gọi, còn Dư mở bản đã sửa để đối đúng phạm vi người mang đồng ý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

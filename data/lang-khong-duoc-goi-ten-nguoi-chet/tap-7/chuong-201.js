@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiếc ghế đi rồi, chỗ trống cạnh tường trông rộng hơn, nhưng hòm vẫn nằm ở nơi cũ. Thêu không kéo nó sang lấp chỗ. Cô ăn trước mặt dì, nhớ rõ một món đã giao được và một bữa vẫn còn nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến ra cửa tự xác nhận chiếc ghế cần mang, còn Thêu dời chiếc rá để chừa lối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

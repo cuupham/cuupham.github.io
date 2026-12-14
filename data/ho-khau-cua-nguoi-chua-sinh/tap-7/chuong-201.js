@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cuối ca, đầu mối nguồn xác nhận đã nhận yêu cầu rộng hơn và hẹn trả trước lượt khóa theo lịch hiện hành. Bách ghi người theo dõi trong ca ngày mai, không ghi tên Túc vào phần liên lạc. Miên đóng bìa, mang về một tờ lịch nhà riêng: giờ ăn tối em đã chọn vẫn còn đó, nằm ngoài vòng khoanh đỏ mà cô vừa học cách không kéo dài bằng lời hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên khoanh ngày cuối của phần bữa ăn đã có nguồn, còn Bách kéo ghế ngồi xuống để bàn tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
