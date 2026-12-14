@@ -30,3 +30,18 @@ export const CHUONG = {
     "Họ đi về toa với bản hẹn chưa phải kết quả. Lần trước, chờ đợi đã làm cô quên người giữ thẻ. Hôm nay cô đã giữ được tiếng người ấy trong khoảng im của người quyết định; phần học tiếp có thể bắt đầu từ một việc đã tự làm, không cần giả vờ rằng mọi khoảng chờ sau này đều sẽ dễ như nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch171.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bạn học giữ mép thẻ khỏi trượt, An hỏi lại xem trạng thái có đổi không.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch171-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
