@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra khỏi trạm, cô nhìn ngón tay vẫn tê trên cán túi, chọn chuyến xe đã thuộc thay vì băng qua ngõ tắt. Hai địa chỉ đã đi qua được chiếc cầu giữa giấy ký và bản dùng. Ngày mai vẫn phải có người ở đầu kia mở cửa nhận phần của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt quyết định cạnh màn hình đang hiển thị phiên bản cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

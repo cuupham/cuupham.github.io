@@ -28,3 +28,18 @@ export const CHUONG = {
     "Nghi ra về sau khi nhận bản đối. Lượt bị xóa không phải thiệt hại mới được tự cộng vào số nước cô vay; nó là lựa chọn người giữ bể đã phải làm trong phần dự trữ còn hụt. Cô giữ nó trong lời báo, để lần trả thật không che mất phần việc đã không diễn ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ bể dùng khăn ẩm xóa một lượt dùng nước trên bảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

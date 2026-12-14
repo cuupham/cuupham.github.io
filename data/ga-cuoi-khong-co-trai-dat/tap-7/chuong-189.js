@@ -25,3 +25,18 @@ export const CHUONG = {
     "Kha bảo anh cũng chưa biết. Họ đối lượt đã kết thúc, ra đúng lối và để căn phòng trống lại, không đặt một hòn đá hay mảnh giấy lên vách giữ tên. Trên đường về, An hỏi giá một móc treo được phép dùng trong phòng. Anh không mua ngay; hai người cùng ghi thêm vào trang còn nhiều chỗ trắng, rồi trở về bữa tối trên tàu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đứng cạnh vách ước chỗ để giỏ, chừa lối ra và ô thông gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

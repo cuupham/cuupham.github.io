@@ -22,3 +22,18 @@ export const CHUONG = {
     "Thu chỉ cái ghế nhìn ra cửa. Chị đi tới đó rồi đặt túi xuống bằng tay phải. Trước khi em đi, chị mở khóa cho em thấy tờ có giờ kế tiếp, nhờ em giữ ngày ấy trong đầu tới lúc chị biết xe đi. Chị khép túi, ngồi lại một lát với cái áo vẫn còn mặc. Chị để túi yên bên tay phải."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu đưa giấy hẹn bằng tay phải; người ở quầy đặt sẵn khay cho túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Vân quay sang cha khi ông nhìn mình. Cô bảo chưa có chuyện phải đi đâu, người ở phòng đang giận vì được gọi muộn. Ông nghe rồi ngồi yên. Ngoài khoảng cửa đã im, điều bỏ sót không biến thành một lời hứa lần sau chắc chắn sẽ tốt hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch189.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách đứng ở cửa gọi sang bên kia sân; Hạnh đợi ở lối cổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch189-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
