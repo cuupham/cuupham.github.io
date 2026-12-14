@@ -26,3 +26,18 @@ export const CHUONG = {
     "Thêu về khi chị còn ngồi đó. Cô không biết lượt sau có bán được không. Cái bàn đã đổi hướng giấy, còn khoảng trống để người chủ chọn không bán vẫn được giữ, giữa một buổi chợ phải kiếm tiền mà chưa có thêm khoản nào từ những lượt cô vừa thấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đặt tờ mời xem nằm phẳng hướng về phía khách, chặn một góc để trống giữa bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Lúc xe nổ máy, người ở quầy quay chìa cho Thu thấy đã nhận. Chị theo bậc lên, nghe người cùng ca gọi vọng rằng tờ còn dở để ở khay trong, bác sĩ sẽ tới lấy. Đến đoạn rẽ, mái phòng khám khuất hẳn. Thu đặt cả hai chân xuống sàn để khỏi trượt theo cú nghiêng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái chỉ cho Thu xem tờ giờ đã gập khi xe vừa qua vệt phấn đầu sân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Miên gật, chấp nhận một lời từ chối làm kế hoạch bớt rộng. Cô giữ quai túi cho em kéo chỉ, đầu ngón tay vẫn tê nên chỉ nhận việc đỡ vải. Ngoài sân ai đó dội nước rửa rau; trong bữa tối, hai chị em nói tới món canh ngày mai, để một gia đình chưa cần thành chứng nhân vẫn được chọn điều mình muốn ăn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên và Hạnh kê thùng lên miếng vải để thử; nước từ đường nứt rịn xuống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

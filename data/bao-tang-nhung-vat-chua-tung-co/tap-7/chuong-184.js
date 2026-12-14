@@ -24,3 +24,18 @@ export const CHUONG = {
     "Phiếu được cất vào đúng bìa khảo sát, công đã trả nằm đúng chỗ công. Một dòng không có chuyến hàng đã giữ được công dụng của nó: ngăn những người đang muốn tìm đường cũ dùng tên đội để tự tạo ra chiếc xe họ chưa có nguồn chứng kiến."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch184.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đặt phiếu khảo sát cũ cạnh tờ ghi công, tách khỏi bản kể chuyến hai kiện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch184-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
