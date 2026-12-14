@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hạnh gấp đoạn được cho dẫn riêng ra. Buổi khảo sát ngày bốn giờ có lời của người bên xe, bên cạnh lời những người ở trong. Nó hẹp hơn điều họ muốn tìm, nhưng không còn thiếu người lái chỉ vì anh đã được thanh toán từ lâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái đặt cốc xuống trước tờ câu hỏi Dư chưa mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
