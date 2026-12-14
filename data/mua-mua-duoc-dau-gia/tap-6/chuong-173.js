@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cô trở về phần dụng cụ còn dở. Một việc mới đã có tiền cho bước đầu và người nhận bước đầu, dù căn trạm chưa có quyết định cuối. Nó nhỏ hơn điều cô từng muốn giữ, nhưng không phải một ô trống do cô tự điền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ hàng mở bao cho đại diện hai nhóm nhìn phần đậu khô có thể chia.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

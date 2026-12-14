@@ -25,3 +25,18 @@ export const CHUONG = {
     "Buổi trưa ở xưởng phải dành cho công thường. Trước khi rửa tay, ông đặt bản kết thúc vào chỗ hồ sơ cũ, không đưa Dư cất hộ. Một nghĩa vụ đã dừng thật trong buổi sáng; cái giá của nó là ông không còn được sống bằng sự chờ đợi rằng nghĩa vụ ấy rồi sẽ đưa tới món tiền mong sẵn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch173.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn và Kính trao tận tay hai bản vừa ký sau khi đối lại từng trang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch173-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
