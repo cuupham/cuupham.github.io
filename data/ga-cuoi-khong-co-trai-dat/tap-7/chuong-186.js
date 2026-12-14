@@ -23,3 +23,18 @@ export const CHUONG = {
     "Kha cất bút, nhìn đường tàu vẫn đứng nguyên trên sơ đồ. Hôm nay mặt dưới gối đã có ảnh truy nguồn và khu vực đã được hoàn trả, một câu hỏi lâu ngày được khép thật. Anh không cần che phần tiền đã mất để gọi đó là tiến triển, cũng không cần thêm chữ an toàn chạy vào chỗ chưa ai ký. Anh mang tờ quyết toán về bảng chung trước khi đi tìm bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấm che kim loại được giữ yên sau khi tháo để tổ kết cấu ghi hình mặt dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

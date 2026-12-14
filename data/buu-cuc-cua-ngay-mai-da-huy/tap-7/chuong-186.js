@@ -23,3 +23,18 @@ export const CHUONG = {
     "Bà An ngả lưng, tay rời mép túi cháu. Một lần nhận đã có dấu nằm trên giấy cũ ở dưới sân. Bà chưa cầm được nó, nhưng cũng không phải gửi cả trang riêng của mình đi để phần muốn được nghe con có một nơi được giữ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chủ sân mở tờ gấp dưới mái rồi chuyển cho Hạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

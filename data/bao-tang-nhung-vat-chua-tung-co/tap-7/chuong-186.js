@@ -26,3 +26,18 @@ export const CHUONG = {
     "Người mang trở lại công đang chờ. Hạnh dọn cốc, tự để lại ghế ngoài lối. Buổi chiều đã trả cho họ một giới hạn mới rõ ở người tới sớm: anh có mặt, có làm, có nhìn phần được nhìn, và không vì những điều ấy mà mang thêm cả gốm lên vai mình lần thứ hai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận kiện đứng ngoài quan sát khi Tấn nâng bát gốm bên thùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên trả lời đã nhận đúng phần ấy, rồi đóng cuộc trao đổi. Một giờ không gọi thêm cũng là thứ cô có thể giữ được ngay, trong khi chờ những người có quyền sửa bảng làm xong phần của họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân kéo ghế cho Miên rồi mở hộp cơm bên chỗ may.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

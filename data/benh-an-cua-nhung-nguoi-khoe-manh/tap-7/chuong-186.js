@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài đường, người lái bắt đầu nói giờ có thể tới chỗ gặp Tâm. Thu lấy tờ hẹn ra, nhìn ánh sáng chạy qua hàng chữ. Chị nhờ ông đọc chậm tên chỗ dừng. Hai giờ, một để xe gặp người đón, một để chị quay lại khám, lần này chị ghi mỗi giờ lên một mặt giấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái đặt túi lên ghế cạnh Thu trước phòng khám.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

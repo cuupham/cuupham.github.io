@@ -23,3 +23,18 @@ export const CHUONG = {
     "Thêu rửa tay ở chỗ được chỉ, xách túi về. Ngoài ngõ có người gọi nhau từ đầu này sang đầu kia, câu tới đủ khiến chân đổi hướng ngay. Cô không đưa tiếng mình theo để bù khoảng xa ấy, chỉ nhớ sáng nay một lời nhờ đã được nghe đúng sau khi người mẹ đặt việc xuống và người con bước tới gần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch186.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín chạm nhẹ khuỷu tay mẹ rồi đưa bát ra để mẹ thấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch186-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
