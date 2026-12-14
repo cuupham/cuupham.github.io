@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi về, cô thấy Bách ghi lịch phát tài liệu sau vào cùng trang theo dõi nguồn. Ba ngày bữa ăn đã có căn cứ bằng tiền thật; người phải đợi tài liệu cũng có một mốc để hỏi. Cả hai dòng đều ở lại, không có tên một đứa trẻ chưa sinh nào đứng giữa để làm phần thiếu bớt giống một món nợ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách yêu cầu ghi cả bất tiện khi hoãn in, trong lúc người phụ trách tài chính mở bản thuyết minh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

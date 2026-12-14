@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh nhận, để con đi gửi. Sự yên tâm chưa tới theo câu nói ấy; anh vẫn nhìn quai bìa cho tới khi cô rẽ cửa. Nhưng bàn tay anh đang giữ bản thiếu sót của chính mình, đủ nhắc rằng bảo vệ một người không phải giành mọi tờ giấy trước khi họ được hỏi, mà là có mặt ở phần mình thực sự được mời nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín dừng bút trên sơ đồ, còn Kha gạch mục chưa đủ điều kiện ở bàn giấy trong cảng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
