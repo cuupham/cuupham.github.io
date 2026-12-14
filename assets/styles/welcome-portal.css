@@ -84,7 +84,11 @@
   text-decoration-color: #f7eddb80;
 }
 .portal-skip:hover { color: #ffdc98; }
-.portal :is(a,button):focus-visible { outline: 2px solid #ffe199; outline-offset: 4px; }
+.portal :is(a,button):focus-visible {
+  outline: 2px solid #ffe199;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #171629;
+}
 .hand-target {
   position: absolute;
   z-index: 3;
@@ -133,6 +137,21 @@
 }
 .portal.crossing :is(.portal-copy, .portal-top) * { pointer-events: none; }
 .portal.crossing .hand-target { visibility: hidden; }
+.portal-fast-forward {
+  position: absolute;
+  z-index: 3;
+  top: max(.8rem, env(safe-area-inset-top));
+  right: max(1rem, env(safe-area-inset-right));
+  min-height: 2.75rem;
+  padding: .5rem 1rem;
+  border: 1px solid #f8e6c566;
+  border-radius: 2rem;
+  color: #fff3dc;
+  background: #151227cc;
+  font: 600 .84rem var(--font);
+  cursor: pointer;
+}
+.portal-fast-forward:hover { background: #151227; }
 body:has(.portal.crossing) { overflow: hidden; }
 .portal-sr {
   position: absolute;
@@ -164,7 +183,13 @@ body:has(.portal.crossing) { overflow: hidden; }
       max(.9rem, env(safe-area-inset-bottom));
   }
   .portal-copy h1 { font-size: clamp(2.65rem, min(11vw, 7svh), 4.65rem); }
-  .portal-copy p { margin: .5rem 0 0; max-width: 28rem; font-size: .88rem; line-height: 1.45; }
+  .portal-copy p {
+    margin: .5rem 0 0;
+    max-width: 28rem;
+    font-size: .88rem;
+    line-height: 1.45;
+    text-shadow: 0 0 1px #10091f, 0 0 3px #10091f;
+  }
   .portal-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem .85rem; }
   .portal-enter { padding-inline: .8rem; white-space: nowrap; }
   .portal-skip {
@@ -184,7 +209,7 @@ body:has(.portal.crossing) { overflow: hidden; }
   .portal-enter { flex: none; }
   .portal-skip { min-width: 0; padding-inline: .3rem; text-align: center; text-wrap: balance; }
 }
-@media (max-width: 335px) and (orientation: portrait) {
+@media (max-width: 335px) and (orientation: portrait), (max-width: 550px) and (orientation: landscape) {
   .portal-enter span { display: none; }
 }
 @media (max-width: 1150px) and (orientation: landscape) {
@@ -194,4 +219,10 @@ body:has(.portal.crossing) { overflow: hidden; }
   .portal-copy { margin-top: 3rem; }
   .portal-copy h1 { font-size: clamp(2.6rem, 8vh, 4.4rem); }
   .portal-copy p { margin-block: .65rem; }
+}
+@media (max-height: 320px) and (orientation: landscape) {
+  .portal-top { top: .5rem; }
+  .portal-copy h1 { font-size: 2.2rem; }
+  .portal-copy p { margin-block: .5rem; font-size: .88rem; line-height: 1.4; }
+  .portal-actions { gap: .25rem; }
 }
