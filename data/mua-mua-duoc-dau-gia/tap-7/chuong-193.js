@@ -31,3 +31,18 @@ export const CHUONG = {
     "Tối đó Nghi mua bữa của mình như đã tính. Ăn xong, cô cất khoản dành lại vào chỗ riêng cùng tờ tính đã sửa. Cô chưa trả thêm được nước, nhưng đã thôi dùng một con số lớn hơn tiền thật để tự an ủi trước khi ngủ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi chia tiền trên bàn rồi kéo phần nhỏ giữ cho bữa ăn về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bà trả tiền của bà, không xin ghép khoản ấy vào hồ sơ sống riêng của An. Cô ghi riêng hai món cùng người trả, thấy việc nhỏ này mình làm được ngay mà không phải chờ mọi câu hỏi đều xong. Tối ấy chiếc giỏ còn dưới ghế; trên bìa, ô hỗ trợ tại chỗ đã có nơi để hỏi, vẫn chưa có tên người bị quyết thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tiền công vừa nhận được đếm lại bên phiếu xác nhận ở mép bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
