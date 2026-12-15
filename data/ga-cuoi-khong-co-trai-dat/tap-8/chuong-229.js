@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối đó ở cảng, An viết câu chuyện khi học xong, không rút tiền trong ngăn ra xem lần nữa. Chiếc khay còn là điều để chờ, nhưng cô đã có một khoản của mình và một người chịu nghe trước khi chọn giúp. Cô gửi thư rồi về ăn, để phần cuối của cuộc trò chuyện được tới sau bữa nếu cần."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An đặt hai xấp tiền cách nhau trên bàn; Lụa ngồi bên trái nhìn cô.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

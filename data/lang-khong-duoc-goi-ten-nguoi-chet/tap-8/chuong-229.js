@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ra cổng, Thêu nghe người khách đọc lại dòng cuối cho người đi cùng. Cô đi chậm đủ để nghe hết câu, rồi rẽ về nhà. Chừng ấy là một lần câu giới hạn được nói trọn, chưa phải tin mọi nhà đã hiểu; lần này cô cũng không phải bỏ một lượt công đã hẹn để đứng chờ xác nhận thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản kéo tờ giấy trắng lại gần; Thêu đứng sau ông, người khách ngồi đối diện.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
