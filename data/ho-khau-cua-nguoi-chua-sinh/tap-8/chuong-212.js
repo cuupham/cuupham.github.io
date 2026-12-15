@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên rời bếp qua cửa giao hàng. Một nồi canh đang được nhấc khỏi bếp lửa, hai người cùng giữ quai. Lần tới cô sẽ hỏi văn bản lựa chọn ở đâu; hôm nay cô đã thôi bắt bàn tay đang nâng nồi phải trả lời thay bàn tay ký quyết định."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên rời bếp qua cửa giao hàng khi hai người cùng nhấc nồi canh khỏi bếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

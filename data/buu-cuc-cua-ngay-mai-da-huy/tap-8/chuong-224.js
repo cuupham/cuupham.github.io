@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ông tựa lưng, để chân trong khoảng đã thử vừa sức. Hộp còn nguyên ở nền khô mới, không biến thành công cụ. Vân ngồi cạnh, giữ trong mắt một thay đổi nhỏ do cha nói trước, chứ không do cô quyết hộ cho nhanh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ông Lâm nhận chiếc hộp lên đùi rồi tự chỉnh lại chỗ đặt hai chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

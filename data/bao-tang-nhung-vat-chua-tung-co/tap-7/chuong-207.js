@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh để máy xuống, quay lại công trước mặt. Không có tiếng xe cũ chạy rõ hơn trong đầu, nhưng một câu của chính anh đã bớt gây hiểu lầm ở nơi nó tới. Việc ấy nhỏ và có đích; anh không cần bắt nó chở thêm bộ gốm về bảo tàng mới gọi là đã làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư gọi cho Liên để đính chính phần mình từng nói, không gửi lời người lái hay bìa đường xe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai đầu trắng nằm trên bàn. Vân không nhớ được màu của sợi đã đứt trong ngày đầu, nhưng biết đây là một mất mát mới trong lượt C. Đoạn vừa thử không được quay thành cả cuộn nguyên bằng cách cuốn gọn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách dừng tay khi đoạn dây trắng vừa đứt, còn Vân nhìn từ ngoài vùng cánh cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

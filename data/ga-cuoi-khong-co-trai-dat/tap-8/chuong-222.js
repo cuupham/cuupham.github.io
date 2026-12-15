@@ -28,3 +28,18 @@ export const CHUONG = {
     "Lụa nói muốn ngồi yên một lát rồi ăn, không muốn tranh thủ ghé kho. An ngồi xuống cạnh bà, để túi dưới chân. Ở đầu xa, Kha còn phải chờ bản đối phần nghe thiếu; hai người không cần đứng cạnh bàn tin cho tới khi anh xong mới được bắt đầu bữa trưa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An nhìn chiếc ghế trống và tự trả lời qua bàn liên hệ rằng cô muốn ở tiếp nhưng đổi giờ giúp Lụa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

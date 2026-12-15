@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô gấp bản có nguồn Đông vào bìa riêng, để tờ câu hỏi ngoài bàn. Hai tờ chưa được phép đi cùng nhau tới bất cứ đầu tuyến nào. Nghi viết rõ điều ấy trên bìa trước khi rời bàn, để sáng mai khỏi phải nhớ bằng thiện ý."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhìn hai mép vừa chép, để hở đoạn chưa có dữ liệu thay vì tự nối nét.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

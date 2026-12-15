@@ -25,3 +25,18 @@ export const CHUONG = {
     "Chiều ấy An gửi một tờ bài có hai chỗ sửa bằng mực khác. Kha định kể thùng hàng, sau cùng chỉ viết đã nhận và hỏi cô muốn anh xem phần nào. Hai cái tên trên bảng đoàn còn nguyên; hai chỗ ngồi trong bản tải đã có cách ghi đúng. Anh bắt đầu hiểu ở lại cũng là một thay đổi cần được cả đoàn làm thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha dừng để hỏi người kê còn thiếu dữ liệu nào, thay vì gọi An rời buổi học.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

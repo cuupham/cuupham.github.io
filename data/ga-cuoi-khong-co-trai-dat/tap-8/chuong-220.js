@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước lúc đi nhận ca, anh gấp thư theo nếp vừa tay túi. Ở bến mới, chiếc ghế đối diện chưa có người ngồi quen; ở cảng cũ, con gái anh đã biết phơi khăn và khâu quai túi. Anh uống cạn nước còn ấm, đứng lên khi tới giờ của mình, để lá thư nằm yên mà không cần một lời hứa khác giữ hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cầm quai túi vừa khâu, đường chỉ còn lệch nhưng đã chắc tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trên bàn, dấu chờ vẫn còn. Nó không bị mạng làm mất, cũng không bị ai giấu. Chính cô đã đọc thấy nó rồi gửi. Nghi để nguyên dấu ấy cạnh giờ chuyển, để việc sửa bắt đầu từ hành động đã xảy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi giữ nguyên dấu chờ bên giờ đã gửi để ghi nhận mình chuyển bản trước khi An Kha đồng ý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

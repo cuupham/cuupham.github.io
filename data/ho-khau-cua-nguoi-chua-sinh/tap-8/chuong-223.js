@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều xuống trên vệt gỉ chưa được phủ. Cô đi lối vòng mà hôm thi công người dân sẽ dùng, đếm những bậc cần ghi trong hướng dẫn, rồi xin người phụ trách kiểm lại thay vì tự gọi đó là một đường ai cũng đi được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nhìn vệt gỉ dưới lan can trong khi người bảo trì đọc phần phải xử lý.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

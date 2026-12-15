@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bìa nằm yên, thôi nhỏ xuống gần dép. Chỗ chân cháu được giữ trống. Đó là việc họ làm được với nó lúc này, trước khi tìm một công dụng khác chỉ để khỏi phải gọi tên thứ đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần đỡ một góc bìa đã ngấm nước, còn Vân và cháu bà An nhìn cạnh giấy vừa tách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

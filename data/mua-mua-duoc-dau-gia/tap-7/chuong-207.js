@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, Nghi tắt đèn bàn. Cô vẫn mong sáng mai tới nhanh, nhưng không đặt thêm một món hàng nào lên phần mong ấy. Ngày hôm nay đã cho cô đủ việc để kết thúc ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi đặt điện thoại úp xuống sau khi trả lời rằng việc ngoài bộ bài đã giao sẽ được hỏi riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

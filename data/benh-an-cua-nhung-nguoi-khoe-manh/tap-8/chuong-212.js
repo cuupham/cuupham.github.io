@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước khi mở hàng bà mang tờ vé đặt lên trên bó tre cũ. Ngày mai bà sẽ phải lấy phần tre gần tay nhất để làm tiếp. Phần hàng thiếu sáng nay nằm ngay ở chỗ trống phía trong bó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán rổ lật mặt sau tờ vé để ghi hai điểm dừng và giờ xe khi tài xế gọi khách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

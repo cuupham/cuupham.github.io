@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước lúc về, cô tách tiền bữa khỏi công sáng nay, giữ phần còn cho mốc ở sắp hết. Khoản ấy chưa thành chuyến huyện. Cô đã có thêm một buổi công thật, cùng một câu sai cần rút trước những người mình không thể gọi về đủ mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu chặn mép tờ giấy bị gió đẩy vào gói hàng khi Sản kể lại đã có người đọc thông báo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

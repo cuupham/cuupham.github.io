@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nghi cất bản phạm vi đã sửa vào cùng thư mời. Cái ghế tại quỹ không trở thành ghế chỉ huy của cô; nó đã giúp cô đứng dậy với một việc ít hơn, đủ rõ để người khác còn biết nên nhận hay không."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau cuộc hẹn với quỹ, Hà Nghi gọi cho Duyên và kể về lời mời đọc phần điều kiện kỹ thuật.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

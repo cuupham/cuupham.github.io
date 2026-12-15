@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ngoài cổng, người giao cơm đi ngang với giỏ đã rỗng. Cô không gọi anh lại làm chứng cho một con số. Lượt giao hôm nay có đường kiểm riêng; đường tiền vừa mở cần những giấy khác, những người chịu trả lời khác, và một khoảng chờ đã được gọi đúng tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách nhận bản kết quả Miên mang tới quầy và để riêng phần yêu cầu cần hỏi tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

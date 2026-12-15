@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh nghe chị kể người tập cùng đã phải tự nghĩ một câu khi đầu dây bên kia hỏi vậy tôi ngồi ở đâu bây giờ. Câu hỏi ấy ở lại trên bàn, giữa hai cốc nước chưa ai chạm tới."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu đặt máy rồi kéo ghế trống bằng chân cho Tâm, tay phải vẫn giữ mép túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Một khoản đã hết bằng nước thực và công đã trả. Những câu hỏi còn lại ở lại cùng đúng người, đúng giới hạn. Cô ăn trước khi trời tối, để ngày hôm nay kết thúc với dòng đã khép và sức còn phải giữ cho những việc chưa xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gửi cho người giữ bể thông báo xác nhận khoản nước thử đã khép, không kèm hồ sơ khác.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
