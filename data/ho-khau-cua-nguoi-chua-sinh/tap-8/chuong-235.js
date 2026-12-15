@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người cùng ca đóng phần đối hôm nay, để mốc rà kế tiếp trên bảng còn mở. Miên nhìn dòng hoàn tất có số dẫn thực hiện, thôi muốn giữ nó ở trạng thái chờ chỉ vì giải pháp lâu dài chưa tới. Ngoài sân, Hạnh đi ngang với túi đồ giặt; cô chào rồi đi làm, không phải quay vào ký thêm một lần cho niềm tin của quầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch235.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đứng phía sau, nhìn người phụ trách dùng chuột để đối bản trên máy quầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch235-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
