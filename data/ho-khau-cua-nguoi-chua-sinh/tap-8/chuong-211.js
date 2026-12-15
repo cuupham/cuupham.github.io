@@ -24,3 +24,18 @@ export const CHUONG = {
     "Miên cất tờ ấy sau bản công bố. Mặt trước đã nói thành phố vay bằng gì; mặt sau giờ có một điểm dừng thật trên đường tiền. Cô để khoảng trống còn nguyên, mang nó về cho người tiếp nhận cùng biết mình phải hỏi ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên dùng thước giữ đúng dòng được phép đọc trong trích sổ thanh toán, chưa suy ra khoản chi của từng nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở xã xa, người đàn bà nhấc tấm bìa úp hàng lên. Bà treo nó vào chiếc đinh ngay tầm tay, chỗ sáng mai có thể lấy xuống mà không cần mở hết sạp. Tấm liếp vẫn thả quá nửa, che được chiếc ghế con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán rổ ở xã xa kéo tấm liếp xuống để nghe điện thoại riêng sau sạp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

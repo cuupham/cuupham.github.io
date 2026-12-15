@@ -27,3 +27,18 @@ export const CHUONG = {
     "Lúc về, Kha dừng ngoài cửa kho tàu. Người nhận ca mới đang tự đối chìa với người cùng ca, không chờ anh đứng trên đầu. Anh chỉ nơi để bản Lụa vừa trả rồi đi rửa bát của mình. Tiếng kim loại trong kho tiếp tục sau lưng, lạ tai hơn trước, nhưng không còn là tiếng đòi anh gọi ai về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ cho Kha hai nhãn dễ lẫn trong bản kho rồi trả lại tờ giấy, không nhận thay ca sáng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
