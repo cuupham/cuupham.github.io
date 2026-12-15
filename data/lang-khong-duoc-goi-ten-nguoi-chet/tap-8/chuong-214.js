@@ -25,3 +25,18 @@ export const CHUONG = {
     "Bến hỏi ông có sửa câu không. Cô nói chưa, kể cả lời đề nghị đã bị dừng. Bà gật, cất bản ở nhà. Lần này Thêu thấy nhẹ vì mình đã đem về được một câu còn nguyên giới hạn, chứ không vì đã làm cho mọi người nghĩ tốt về dì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu viết bản thứ hai trước mặt Bến, rồi hai dì cháu đối lại từng chữ trước khi đem đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

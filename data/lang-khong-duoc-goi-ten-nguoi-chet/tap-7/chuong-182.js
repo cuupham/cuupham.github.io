@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ra khỏi chợ, Thêu đi cùng mẹ con một đoạn rồi rẽ. Cô không mang theo tờ nào. Sau lưng, Đào dừng để buộc lại quai giỏ; một người mua đã đi mất, còn chị tự chọn lần sau sẽ đưa điều gì ra trước mặt họ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào hạ tay cùng mảnh vải khi người khách đã quay lưng đi khỏi hàng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

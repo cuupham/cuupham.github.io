@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến bữa, các tờ lại ở chỗ cũ, không thêm giấy chung. Cô đã muốn có một trang mới để đánh dấu quãng ngày này đi tới đâu; thay vào đó, cô dọn bàn, nghe dì tự hỏi phần ăn của mình. Người đang ngồi trước mặt vẫn có câu trả lời hôm nay, còn chuyện xưa được giữ chỗ mà chưa bị lấp bằng một người cô đoán ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch179.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nhìn bàn tay dì Bến đặt trên miếng vải vừa vá, cạnh tờ ghi mốc của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch179-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

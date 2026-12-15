@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chị đi trước với cuộn vải nhẹ hơn, giấy và tiền tự giữ. Thêu về tay không về công, song vẫn còn phần ăn ở đã góp tới sáng hai mươi bảy. Cô không kể hôm nay mình giúp bán vải như một khoản đã kiếm được cho bữa của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch183.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhiêu thả nếp gấp để lộ mép vải thưa trong ánh sáng cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch183-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

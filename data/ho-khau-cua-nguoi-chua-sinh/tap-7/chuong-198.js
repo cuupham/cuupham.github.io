@@ -28,3 +28,18 @@ export const CHUONG = {
     "Miên ra hành lang nghe một cuộc gọi đang được nhận đúng giờ. Người trực không hứa tất cả đã ổn, chỉ hỏi người kia muốn kiểm việc của mình theo đường nào. Cô đi qua, thấy điều mình vừa từ chối có giá thật: quầy còn phải nghe, và cô chưa được phép coi sự yên tĩnh là kết quả của việc giữ tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch198.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt bảng đã che thông tin cá nhân cạnh bản thông báo nháp để người viết đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch198-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

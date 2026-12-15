@@ -30,3 +30,18 @@ export const CHUONG = {
     "Chiếc áo được vắt sẵn trên ghế. Ngày mai không phải một lần trở lại chức cũ. Nó có một khoảng giờ, một người chỉ việc và một việc cô có thể làm xong mà không cần ai tin vào lời dự báo của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nhấc chiếc can vừa lăn khỏi hàng bằng quai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -22,3 +22,18 @@ export const CHUONG = {
     "Lúc xe tới, chị bỏ túi lên ghế bằng tay phải và ngồi xuống. Gió từ cửa xe lùa qua chỗ cúc còn mở. Chị giữ vạt phía bên kia, chờ người lái hỏi đã ngồi được chưa rồi mới đáp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu dừng tập áo và đặt tay xuống ghế khi cánh tay bắt đầu rung, người hướng dẫn ngồi bên chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

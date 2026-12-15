@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đứng bên vòi nước, anh đọc xong trả lại, không mở lớp giấy phía sau. An gấp bìa, nhận bình đã đầy rồi tự xách về. Cô chưa có chỗ tại bàn cảng, nhưng lần đầu phần giữa bàn trong trí nhớ không còn chỉ là khoảnh khắc bạn phải ngăn tay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An báo điểm nhận đã mất, còn bạn học giữ thẻ nguyên tại chỗ trong bài tập.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

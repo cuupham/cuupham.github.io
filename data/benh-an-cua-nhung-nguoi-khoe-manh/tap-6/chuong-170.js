@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới đầu ngõ, họ dừng cho người có mẩu ghi số bao qua với một bó dây. Hai người đổi vài tiếng về chuyến vừa về, rồi mỗi người đi tiếp. Về tới nhà, họ treo giỏ lên móc. Lần này họ đỡ đáy giỏ cho tới khi quai nằm chắc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đỡ dưới sân giơ tay gọi dừng khi thấy vị trí đứng vướng mép bùn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

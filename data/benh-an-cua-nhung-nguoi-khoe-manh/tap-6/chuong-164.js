@@ -27,3 +27,18 @@ export const CHUONG = {
     "Họ về với tiền của hai phần ngắn. Phần ván được ghi rõ, và họ biết hỏi gì vào hôm có chuyến sang bến. Hai việc ghép lại vừa đủ cho chỗ gạo đã bớt hôm trước. Họ đếm riêng số dành cho đường đi khám."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai người hạ tấm ván để nhường lối; người giữ bó đẩy miếng kê về chỗ phẳng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

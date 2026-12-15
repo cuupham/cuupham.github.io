@@ -30,3 +30,18 @@ export const CHUONG = {
     "Tới chỗ ở, Nghi đặt bản biên nhận cạnh hồ sơ rà ngày mai. Khoản nước thử đã hết, còn cha vẫn là người cô có thể tới thăm khi hai người nhận giờ. Cô thấy hai điều ấy đứng cạnh nhau mà không điều nào phải làm phần thưởng cho điều kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm để Hà Nghi ngồi yên bên bát cơm sau khi nghe cô báo đã trả đủ khoản nước thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cháu đặt gói xuống mặt kê, vẫn giữ tay trên dấu hai tờ. Chuyến về chưa được kể xong, nhưng nó đã tới người đang chờ. Cô có thể thả bớt sức ở vai mà không phải thả cả phần riêng vào tiếng hỏi của gian đông."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch204.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An dùng vai áo đẩy cổng sắt, một tay giữ túi đựng thư sát ngực.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch204-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

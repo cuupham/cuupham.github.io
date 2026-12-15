@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô nhận lời. Bước ra ngoài, cô thấy chiếc giỏ lót vải ở cạnh phản, vẫn dùng quai cũ. Đào đã giao đi một vật không phải vải nhà mình, lấy đủ công cho phần tay đã làm; khi Tín kéo tay áo lần nữa, chị quay hẳn sang con, đầu kim đã cất khỏi chỗ hai mẹ con ngồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch197.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đưa đường chỉ dưới ánh sáng để cắt đầu thừa, còn khách và Thêu nhìn chiếc túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch197-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

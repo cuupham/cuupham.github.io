@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc hết quãng hẹn, chị gấp tờ ghi trả anh. Không tấm ảnh mới nào qua tay, nhưng anh đã bỏ được tên gọi quá rộng khiến các vùng thiếu biến mất. Anh về với việc nhỏ đủ làm vào ngày sau: đối nét mình từng vẽ, để câu hỏi về người khác bắt đầu sau phần mình đã thực hiện."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư xem lại nét đỏ mình đã vẽ sát chân bình và ghi rõ đó chỉ là dấu đối chiếu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

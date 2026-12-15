@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô báo Bách có thể dùng kết quả thực hiện cho bản công bố trong đúng phạm vi, không báo đã khóa xong sổ. Trên máy, tin Vân nhắc khoản cũ nằm ngay dưới tin cơm đã tới. Cô giữ cả hai: một bữa ăn có nguồn thực đã thành bữa ăn, và thứ còn nợ người sống không được phép mất đi vì hôm nay cuối cùng có một việc làm đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người nhận ca tự mở bảng tại máy sát cửa, còn Miên đứng cách màn hình một bước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

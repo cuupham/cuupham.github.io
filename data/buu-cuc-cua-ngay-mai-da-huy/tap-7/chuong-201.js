@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cháu đọc lại lần nữa, lần này không nhảy qua khoảng khác nhau ấy. Hạnh ký tên dưới phần ghi cuộc gọi, để tờ liên hệ riêng lại cạnh mình. Một cuộc nói chuyện đã kết thúc; điều đem về là những lời đủ giới hạn để bà còn được tự chọn câu trả lời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch201.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh ghi lời người con rồi đọc lại qua máy, còn cháu bà An nhìn hai lời nhắn đặt cạnh nhau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch201-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

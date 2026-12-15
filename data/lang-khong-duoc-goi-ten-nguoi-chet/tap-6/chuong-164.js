@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô đem tờ báo công cất với phần chi ghế của dì, tách khỏi tờ góp ở. Hôm nay có một món đồ được mang về nguyên và một cuộc gặp có giờ thật. Cả hai đều buộc cô thôi gọi điều mình mong xong là điều đã làm được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch164.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt ghế hỏng sát tường, buộc vải sau lưng ghế để Bến vẫn nhìn thấy vệt xước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch164-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bên bàn, phụ trách trả lời câu hỏi đang chờ mình. Phần uống kết thúc cùng chân ông rời lồng; sự khát đã bớt một phần, còn lựa chọn ở lại vừa được vợ chồng nói với nhau bằng cả bàn tay vẫn chưa thể rời."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách hạ chai ngay khi chị bảo dừng, còn tay chị vẫn giữ nan lồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

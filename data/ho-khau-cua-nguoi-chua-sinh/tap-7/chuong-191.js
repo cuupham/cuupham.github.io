@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông im một nhịp rồi sửa dòng báo cáo mình đang viết. Miên nghe tiếng bàn phím bên kia, thấy nhẹ đi vì không phải một mình giữ câu chưa biết. Khi rời bàn, cô mang theo lịch đối cùng tên người chịu trách nhiệm, để chiếc máy còn nguyên bản chưa sửa. Ngày mai muốn giữ thêm một cửa nhà, trước hết họ phải chỉ được dòng nào đã đánh rơi nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đọc tờ cho phép rà soát có dấu nhận còn ướt trước khi mở máy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

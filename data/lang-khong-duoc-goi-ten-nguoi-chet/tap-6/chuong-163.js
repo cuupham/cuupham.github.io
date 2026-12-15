@@ -30,3 +30,18 @@ export const CHUONG = {
     "Thêu nhận lời mang câu hỏi ấy đi sau lượt ghế sáng mai. Cô quay vào lau bàn, để dì gấp xong phần vải còn dang. Buổi sáng chưa cho họ một cách làm chắc chắn; nó đã lấy mất chỗ nấp trong câu cứ theo lệ cũ, và để lại một lời mời chưa ai được quyền nhận hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đẩy bát nước về phía Bến khi bà giải thích chuyện cũ với người khách.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

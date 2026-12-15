@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân ở lại bên cha, nghe người phía bàn yêu cầu nhắc lại vì phải đứng chờ xa hơn. Cạnh bàn đã bỏ đi vẫn đang được trả giá từng lượt hỏi. Nhưng người đàn ông có ghế để tựa, người mẹ không còn phải đứng trên mép ướt, và không ai cần giả vờ những điều ấy đã đủ cho ngày mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch170.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Ở đầu bàn còn mở, người phụ trách ra hiệu đã nghe gọi trong khi người sau vẫn đợi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch170-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

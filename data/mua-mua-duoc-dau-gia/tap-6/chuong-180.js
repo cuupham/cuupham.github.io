@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cuối ngày, cô mang phần giấy phải giữ đi. Ngoài kia người mua có thể hỏi một chuyến khác, có thể không; câu trả lời sẽ thuộc những người nhận việc khi ấy. Còn hôm nay, cô đã thôi đợi trong một ca không còn tồn tại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch180.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi dừng bút; bản xác nhận việc rút trạm Tây nằm cạnh tay cô trong buổi rà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch180-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

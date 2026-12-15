@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông mang nó về, thấy nhẹ ở vai mà nặng trong bụng. Người được hỏi đã nói có, đồng thời nói những phần không nhận đủ rõ để ông còn có thể đổi ý. Ông nhắn Miên rằng đã có lời nhận có điều kiện và buổi nộp, chưa có đại diện được ghi nhận. Cô trả lời đúng phần đã nghe; tối ấy không ai chúc mừng như thể trí nhớ đường về của ông vừa được trả lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch176.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách đóng bìa công vụ trước khi nghe Định hỏi về việc nhận một thông báo cá nhân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch176-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

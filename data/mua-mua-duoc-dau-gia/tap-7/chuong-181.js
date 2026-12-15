@@ -29,3 +29,18 @@ export const CHUONG = {
     "Nghi bước xuống bậc khô, mang theo tờ trích đã đối. Sau lưng, nắp bể nằm kín trên giá. Khoản nợ không vừa phát sinh hôm nay; hôm nay người cho vay đã chỉ rõ khoảng xoay xở ông không còn thể để dành cho nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch181.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi đứng ngoài lan can nhìn ngăn bể vừa mở, mực nước thấp hơn vạch cũ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch181-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

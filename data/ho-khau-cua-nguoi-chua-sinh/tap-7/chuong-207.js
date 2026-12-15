@@ -26,3 +26,18 @@ export const CHUONG = {
     "Bách cầm bản được phép đăng, đọc lại câu thiếu nguồn thay. Ông không sửa nó thành khó khăn tạm thời. Cửa phòng mở ra, tiếng người hỏi ở hành lang tràn vào; lần này tiếng ấy đi cùng một tờ giấy đã có chỗ đứng tên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch207.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách gạch cách gọi mơ hồ trong dự thảo, còn Bách và Miên đối lại nội dung trước khi công bố.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch207-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

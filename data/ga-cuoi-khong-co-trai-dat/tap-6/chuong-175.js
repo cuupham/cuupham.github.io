@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khoảng tối dưới khe nối vẫn còn đó. An dừng đọc, rồi đi tiếp khi người khác cần chỗ. Tối ấy cô tự mở bìa cho Lụa xem dòng kết quả được phép chia sẻ, sau đó cất đi để lấy bát. Có một phần học đã hoàn tất, đủ thật để vui trong một bữa, đủ hẹp để ngày mai cô vẫn phải hỏi trước khi bước qua cửa một bàn làm việc đang có người chịu trách nhiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An mở bản đánh giá, xem lại chỗ thẻ đã dừng ở vạch mô hình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

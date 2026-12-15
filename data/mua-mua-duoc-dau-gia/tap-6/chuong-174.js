@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trước giờ về, Duyên đưa cô bản kiểm đã ký phạm vi. Nghi đặt nó cạnh danh mục giao nhận, để khoảng chưa biết đúng chỗ. Một ngày có hai lượng công việc được nhận nhỏ hơn ý muốn ban đầu, và cả hai đều đủ thật để ngày mai có thể bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân kéo cả hai túi đậu thêm về cùng một phía bàn khi hai nhóm còn cân nhắc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

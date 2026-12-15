@@ -21,3 +21,18 @@ export const CHUONG = {
     "Nhạn gật đầu. Chị trở về nhắc người giữ chỗ thôi gọi bà vào buổi muộn. Ông hỏi nếu có khách tìm thì chỉ đâu. Chị quay mặt về phía cửa bà vừa mở, nói hôm nay người ấy bán ở nhà. Tiền đã về đúng tay, còn mặt ván sau lượt chõ vẫn để trống cho tới khi có người thực sự hỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch163.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nhạn trao tiền hoàn tận tay người bán; bà đếm bên thúng rau trước cửa nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/trieu-dinh-duoi-mai-cho/ch163-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};

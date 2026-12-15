@@ -24,3 +24,18 @@ export const CHUONG = {
     "Thu gấp tờ giờ sao cho mở được ngay chỗ số điện thoại. Chặng đường đã đổi, cửa nhận vẫn có người, còn người đi cùng phải chờ tới nơi mới biết sẽ về bằng cách nào. Chị giữ tờ giấy trong lòng bàn tay đến khúc xe có thể dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái dùng viên phấn chặn chỗ cầu trên tấm bìa, cạnh đường vòng dài hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

@@ -22,12 +22,14 @@
     // #ve and #library deep links skip the gate and never preload the hero art.
     // First-visit priority is kept for every other visit.
     if (location.hash !== '#ve' && location.hash !== '#library') {
-      var welcomePreload = document.createElement('link');
-      welcomePreload.rel = 'preload';
-      welcomePreload.as = 'image';
-      welcomePreload.href = '/assets/images/welcome/portal/garden.webp';
-      welcomePreload.fetchPriority = 'high';
-      document.head.append(welcomePreload);
+      for (const name of ['garden', 'still']) {
+        const preload = document.createElement('link');
+        preload.rel = 'preload';
+        preload.as = 'image';
+        preload.href = '/assets/images/welcome/portal/' + name + '.webp';
+        preload.fetchPriority = 'high';
+        document.head.append(preload);
+      }
     }
   </script>
   <script>
@@ -57,8 +59,8 @@
   <link rel="stylesheet" href="/assets/styles/novel-fonts.css">
   <link rel="stylesheet" href="/assets/styles/base.css">
   <link rel="stylesheet" href="/assets/styles/home.css">
-  <link rel="stylesheet" href="/assets/styles/welcome-portal.css?v=000f408785fd">
-  <script type="module" src="/src/pages/home.js?v=1220116ebc57"></script>
+  <link rel="stylesheet" href="/assets/styles/welcome-portal.css?v=54900a6422a4">
+  <script type="module" src="/src/pages/home.js?v=e6e0a7c210b7"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,7 +75,7 @@
     <section class="portal" id="welcome" aria-labelledby="welcome-title" hidden>
       <div class="portal-scene">
         <img class="portal-landscape" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/images/welcome/portal/garden.webp" alt="" width="1672" height="941" fetchpriority="high">
-        <img class="portal-poster" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/images/welcome/portal/still.webp" alt="" width="550" height="1518">
+        <img class="portal-poster" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/images/welcome/portal/still.webp" alt="" width="527" height="1518" fetchpriority="high">
         <canvas aria-hidden="true"></canvas>
         <button class="hand-target" type="button" aria-label="Nắm tay Lisa" data-enter hidden><span aria-hidden="true">Nắm tay Lisa</span></button>
       </div>
@@ -81,17 +83,61 @@
         <span class="wordmark"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</span>
       </div>
       <div class="portal-copy">
-        <h1 id="welcome-title">Chào bạn</h1>
-        <p id="welcome-note">Truyện, bài viết và trò chơi nhỏ do mình làm.</p>
+        <div class="portal-heading">
+          <span class="portal-eyebrow">Kho sáng tác cá nhân</span>
+          <h1 id="welcome-title">Ghé vào <em>chơi nhé.</em></h1>
+        </div>
+        <p id="welcome-note">Đọc một câu chuyện, xem vài bài viết hoặc chơi một ván.</p>
         <div class="portal-actions">
           <button class="portal-enter" type="button" aria-describedby="welcome-note" data-enter>Bước vào cùng Lisa <span aria-hidden="true">→</span></button>
-          <a class="portal-skip" href="#library">Vào kho sáng tác</a>
+          <a class="portal-skip" href="#library">Vào ngay kho sáng tác</a>
         </div>
       </div>
+      <button class="portal-fast-forward" type="button" aria-keyshortcuts="Escape" hidden>Bỏ qua</button>
       <div id="portal-status" class="portal-sr" aria-live="polite"></div>
     </section>
 
     <section class="library" id="library" aria-labelledby="library-title">
+      <script>
+        // Show the invitation before the module graph finishes loading.
+        // Without JavaScript the library remains the default.
+        // Keep image recovery available if a restored deep link returns to the gate.
+        for (const image of document.querySelectorAll('#welcome img[data-src]')) {
+          image.addEventListener('error', () => { image.hidden = true; });
+          image.addEventListener('load', () => {
+            image.hidden = false;
+            if (image.matches('.portal-poster') && image.naturalWidth > 1 && CSS.supports('width', '1cqw')) {
+              document.querySelector('#welcome .hand-target').hidden = false;
+            }
+          });
+        }
+        if (location.hash !== '#ve' && location.hash !== '#library') {
+          const gate = document.getElementById('welcome');
+          const library = document.getElementById('library');
+          gate.hidden = false;
+          library.hidden = true;
+          gate.dataset.pending = 'waiting';
+          for (const image of gate.querySelectorAll('img[data-src]')) image.src = image.dataset.src;
+
+          const revealLibrary = () => {
+            gate.hidden = true;
+            library.hidden = false;
+          };
+          const enterEarly = event => {
+            if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey ||
+                event.shiftKey || event.altKey || !event.target.closest('.portal-skip, [data-enter]')) return;
+            event.preventDefault();
+            revealLibrary();
+            gate.dataset.pending = 'entered';
+            document.getElementById('library-title')?.focus();
+          };
+          gate.addEventListener('click', enterEarly);
+          document.addEventListener('DOMContentLoaded', () => {
+            gate.removeEventListener('click', enterEarly);
+            if (gate.dataset.pending === 'waiting') revealLibrary();
+          }, { once: true });
+        }
+      </script>
       <header class="site-header shell">
         <a class="wordmark" href="/"><img src="/assets/images/brand/tobirift.svg" alt="" width="32" height="32">Tobirift</a>
         <nav class="site-nav" aria-label="Điều hướng chính">

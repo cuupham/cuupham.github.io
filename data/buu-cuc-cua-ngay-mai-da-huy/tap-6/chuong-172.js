@@ -25,3 +25,18 @@ export const CHUONG = {
     "Vân nhìn đôi dép ông đặt dưới ghế. Một mẩu bùn đã rời, một đoạn chân đã đi thật, còn bậc vẫn chưa tới. Cách rời gian vừa mất vẻ dễ dàng của hai chiếc ghế trống, nhưng cũng thôi là một lời vẽ trên giấy không ai biết đặt chân ở đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người chờ giấy thử một bước sát ngưỡng, chân sau vẫn ở nền gian.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

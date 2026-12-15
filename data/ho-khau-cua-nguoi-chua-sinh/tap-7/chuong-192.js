@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cuối buổi, Miên gửi tin cho Hạnh và Vân theo đường đã chọn, chỉ báo câu trả lời nguồn và việc đang xin. Vân nhắn đừng gọi tối nay vì chị dành giờ may áo. Miên đánh dấu giữ giờ ấy, cất điện thoại. Một phương án chưa được ký sẽ ở lại quầy; nó không được bước vào nhà người ta dưới hình dạng một lời bảo cứ yên tâm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người phụ trách tài chính đẩy tờ trả lời về khoản ứng qua bàn cho Miên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

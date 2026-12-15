@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trở về, bà lật đầu bó trên miếng gỗ để nước chảy ra phía sân. Cháu bà hỏi đã biết giờ đi chưa. Bà bảo mới có giờ người ta sẽ trả lời. Nó nhấc chiếc cưa lên, bà ngồi xuống giữ đầu tre khô cho nó cắt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán rổ ngồi giữ đầu tre khô để cháu cắt sau khi bà trở về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

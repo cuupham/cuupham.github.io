@@ -25,3 +25,18 @@ export const CHUONG = {
     "Trước giờ nghỉ, Tấn bảo giữ chỗ trống trên giá cho tới khi có việc được nhận rõ. Dư lau nó, để khô. Một chỗ không có món nào đứng chưa hẳn là thất bại; sáng nay nó là phần xưởng còn đủ sức không hứa quá tay, trong lúc chờ một khoản công cũ đi hết đường từ lời tới tiền."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch162.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dừng tay trước khi nhấc bình; Tấn dọn khoảng trống cạnh khuỷu tay anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch162-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

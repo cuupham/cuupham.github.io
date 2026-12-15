@@ -26,3 +26,18 @@ export const CHUONG = {
     "Về tới nhà, cô thấy dì đã để bát ở chỗ thấp cũ. Thêu ngồi xuống cùng bà. Chiếc ghế vẫn ở thợ; lời hứa ngày mai cũng phải đủ nhỏ để một người có thể thực hiện bằng thời gian đang có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dừng ngoài chỗ để đồ khi người thợ nói chiếc ghế chưa thể cho Bến ngồi thử.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

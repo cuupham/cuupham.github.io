@@ -23,3 +23,18 @@ export const CHUONG = {
     "Vân khép trang đường, vẫn đứng bằng chân rát; Hạnh vẫn ở bên dưới. Chữ đã nghe không còn là dự đoán cô viết để bớt lo: chính người giữ quầy vừa nói điều mình nhận, cùng điều mình chưa nhận làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch182.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh gạch một nét trên giấy dưới sân rồi đọc lại phần mình vừa sửa cho Vân nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch182-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

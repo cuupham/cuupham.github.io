@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người nghe xin chờ. Hạnh giữ ống nghe, ngẩng lên nhìn cháu rồi đưa ngón tay ra hiệu vẫn chưa nói được với con bà. Trong quầy, khoảng chỗ khô dưới kệ vẫn bỏ mở; một câu hỏi đã có câu đáp hữu hạn, còn câu hỏi thứ hai vừa có một người đi tìm người nghe."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch199.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đứng lên sau khi đo và xem mặt dưới tấm kê; cháu bà An đợi ngoài khoảng chân chị cần cúi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch199-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

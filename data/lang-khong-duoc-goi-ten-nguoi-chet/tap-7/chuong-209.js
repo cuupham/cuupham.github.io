@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bến nhắc xế mai hỏi thợ rồi thôi, không giục cô chạy tìm thêm buổi tối. Thêu cất tờ tính bữa, giữ mốc mới cùng khoản chưa đủ đường. Cô còn lo ngày sau, nhưng tối nay không cần đọc nốt chuyện một người khác đã muốn gấp lại để đổi lấy một ngày chắc chắn hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch209.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu dừng đọc khi người đàn bà đặt ngón tay vào cuối dòng rồi rút tờ thứ hai về.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch209-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

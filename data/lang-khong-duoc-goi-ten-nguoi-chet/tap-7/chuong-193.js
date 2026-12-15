@@ -30,3 +30,18 @@ export const CHUONG = {
     "Ra ngõ, cô còn nghe bà nói với người qua đường rằng câu ấy hay ở đoạn sau mà bà chưa thuộc. Giọng nói có chút bực, chút vui. Buổi sáng của bà còn một điều muốn học, đủ cụ thể để chờ người bán trả lời; nó không cần trở thành tin lành về khuôn mặt đã mất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch193.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu kéo chiếc ghế thấp tới ngồi bên bà Nhiêu đang nhặt lá trước cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch193-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

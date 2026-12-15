@@ -22,3 +22,18 @@ export const CHUONG = {
     "Bà hẹn người khách sáng mai rồi vào nhà. Trên nong còn một viên gạch chặn tiền thối. Bà dùng nó chặn mảnh giấy có mốc gọi An Bờ, giữ tờ khám lại trong giỏ. Lúc nhóm bếp bà nghe tiếng xe chạy ngang, lần đầu trong ngày chẳng cần nhìn giờ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán rổ ngồi dưới mái chợ, ngẩng nhìn ra đường đợi chuyến xe chiều.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

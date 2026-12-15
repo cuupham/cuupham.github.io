@@ -30,3 +30,18 @@ export const CHUONG = {
       "Lời dặn được ghi ở mặt trong tờ giao chìa. Người giữ cửa rút thử tờ ra mà thanh ngang vẫn nằm yên. Bên dưới nó, nước đi qua cái khe vừa lộ, mang theo một hạt đất nữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch191.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người xem nền đặt thước qua hai viên đá và dùng bút chì kiểm khe đá bị đội lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch191-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

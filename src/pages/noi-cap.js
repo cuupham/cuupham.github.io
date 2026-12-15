@@ -8,9 +8,12 @@ import {
 import { getTileArt, NOI_CAP_SOUNDS, TILE_ART } from '../features/noi-cap/art.js';
 import { isRepeatedGameActivation, nextOccupiedTile } from '../features/noi-cap/navigation.js';
 
+import { createMascotFeedback } from '../features/noi-cap/mascot.js?v=8de8d5cf4c65';
+
 const byId = (id) => document.getElementById(id);
 const game = document.querySelector('.nc-game');
 const frame = byId('game-frame');
+const mascot = createMascotFeedback(byId('game-mascot'));
 const area = byId('play-area');
 const board = byId('board');
 const field = byId('board-field');
@@ -602,11 +605,15 @@ function command(action, focus = null) {
   const ownedVisibleTile = oldIndex >= 0 && visibleWithin(active, scroll);
   const ownedVisible = active && frame.contains(active) && visibleWithin(active, oldIndex >= 0 ? scroll : null);
   const priorOverlay = viewFor();
-  state = reduceGame(state, action, performance.now());
+  const now = performance.now();
+  state = reduceGame(state, action, now);
   if (state === previous && !focus) return;
   if (state.phase !== previous.phase) rememberResult(action);
+  const linkedPair = action.type === 'SELECT' && state.transition && state.transition !== previous.transition;
+  if (linkedPair) mascot.match(now);
+  else if (state.phase !== previous.phase || state.stageIndex !== previous.stageIndex) mascot.reset();
   if (action.type === 'SELECT') {
-    if (state.transition && state.transition !== previous.transition) {
+    if (linkedPair) {
       playSound(state.phase === 'stage-clear' || state.phase === 'campaign-complete' ? 'clear' : 'link');
     } else if (state.notice === 'invalid-pair' && state.selected !== previous.selected) playSound('miss');
     else if (state.selected !== previous.selected && state.selected != null) playSound('select');

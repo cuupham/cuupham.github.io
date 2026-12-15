@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tới mốc đã ghi, xe cuối rời sân. Người giữ cổng đem tờ giờ lại, để người đếm dây gạch phần đã giữ xong. Người cầm túi rỗng đã chuyển đủ phần của mình và đứng đợi trả công. Hôm chị xếp chuyến đi vắng, một người khác đã thực sự có mặt để giao việc."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch168.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đếm dây nhận mẩu nháp từ người giữ cổng rồi tới chỗ cột.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch168-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

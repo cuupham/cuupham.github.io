@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối ấy, tờ ghi của anh chỉ thêm một câu hỏi, nhưng câu hỏi đã đổi hình. Nó không đòi ai chỉ ra người xấu từ một mép cắt. Nó đòi nhìn đủ khoảng giấy mà người đọc cũ từng nhìn, trước khi anh nói họ đã được cho biết điều gì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư xoay tờ giấy để khách xem hai mặt, rồi họ chọn hình nhỏ có chú thích cùng phía.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

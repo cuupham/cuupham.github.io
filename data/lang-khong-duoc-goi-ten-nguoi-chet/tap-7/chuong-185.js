@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu ngồi xuống. Tiếng khách gọi lấy gói còn vướng trong đầu, nhưng ở đây dì đang hỏi có lấy giúp chiếc rá đã vá được không. Cô mang nó tới, ngồi gỡ hạt mắc ở đường nối; buổi chép khép ở đúng số tờ, sự tiếc nuối không cần được sửa thành một quyết định khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch185.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nhìn các gói đã buộc và chờ chủ hàng quay lại để hỏi ai sẽ giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch185-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

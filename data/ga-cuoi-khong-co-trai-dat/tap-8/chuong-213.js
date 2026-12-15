@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối đó Tín nhận bản hỏi vào mục việc có thể xét sau chặng chuyển người, tách khỏi hồ sơ vận hành đang chờ. Kha báo lại đúng phần ấy. An đọc rồi tự ghi mốc hỏi tiếp; một yêu cầu đã có nơi giữ, đủ để ngày hôm sau cô không phải đứng bên cửa đợi ba nhớ hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An chỉ vị trí đặt giỏ cây cũ, rồi cô, Kha và Lụa cùng nhìn chiếc lá nhỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

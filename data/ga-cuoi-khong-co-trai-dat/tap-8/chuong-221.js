@@ -28,3 +28,18 @@ export const CHUONG = {
     "Bên cạnh dòng hỏi quy cách, anh đánh dấu việc xét kỳ ở trước ngày một trăm mười hai. Chiếc khay có thể đợi câu trả lời; trách nhiệm người giám hộ thì không. Anh gửi đề nghị hẹn giờ tham gia cuộc xét từ bến mới, trước khi mình có thêm một lý do bận khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha hỏi người giữ kho những mục cần xác nhận, chưa tự chọn chiếc khay cho An.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

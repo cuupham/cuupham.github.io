@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tối về, giấy tháo đã trả nằm ngoài bọc mẹ như giấy cũ. Bến tự gấp chúng cùng nhau, nói chiếc ghế lúc này còn chưa ngồi được. Thêu nhìn khoảng tường trống, hiểu lần mang đi đã làm thay đổi vật thật, và dì vẫn còn quyền quyết định bước chưa làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch203.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thợ chỉ mộng gỗ đã tháo khỏi chiếc ghế để Thêu nhìn phần hỏng trước khi báo lại cho Bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch203-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

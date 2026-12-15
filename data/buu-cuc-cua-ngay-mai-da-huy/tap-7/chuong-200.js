@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cháu nhìn tờ nhắn mới, phần lời mẹ và phần lời con nằm cách nhau một khoảng bàn. Khoảng cách ấy đã có người đi qua một lần, nhưng chưa có ai được xóa nó bằng câu hai người đã nói chuyện với nhau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch200.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh đọc nguyên lời bà An qua điện thoại và ra hiệu cho cháu đợi trong khoảng im.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch200-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

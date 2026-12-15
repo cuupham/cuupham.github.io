@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh nhận, treo khăn ở chỗ cũ. Đêm ấy An cất xác nhận công vào bìa và để giỏ dưới ghế, vẫn ngủ trên tàu. Hai cha con không giải quyết địa chỉ trước giờ tắt đèn; họ chỉ biết sáng mai ai sẽ đi hỏi câu đầu tiên, và người còn lại đã nghe rõ mà không điền tiếp hộ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch187.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt bát xuống bàn lúc An kéo ghế ngồi và lau vết mực trên tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch187-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

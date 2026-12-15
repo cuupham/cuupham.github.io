@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ngoài cửa, nước còn nhỏ đều từ mái. Cô nhìn tay đã sạch mực, tiếc phần chưa làm được mà không phải quay lại nhận nó. Lần đầu trong buổi chiều, khoảng giấy trống trước mặt không đợi cô cố chép cho đầy; nó đợi một phép tính đủ nhỏ để sáng mai nói được thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch195.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu tách tờ kê bị mưa làm nhòe rồi chỉ vệt nước để dời gói hàng ướt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch195-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

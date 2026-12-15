@@ -30,3 +30,18 @@ export const CHUONG = {
     "Trước lúc về, Nghi tự đẩy ghế sát bàn. Cha nhắc lần sau hãy hỏi ông còn muốn ăn món nào rồi mới mua. Cô đáp sẽ hỏi; ngày sau chưa được giữ bằng một lời mời rộng, nhưng bữa hôm nay đã có đủ hai người và đã ăn xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch178.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm kéo ghế cạnh bàn và chỉ chỗ đã đặt bát cho Hà Nghi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch178-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

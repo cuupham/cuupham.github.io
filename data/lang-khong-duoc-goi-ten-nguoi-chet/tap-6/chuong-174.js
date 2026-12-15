@@ -30,3 +30,18 @@ export const CHUONG = {
     "Cuộc nói dừng khi Bến muốn nghỉ. Thêu dọn bát, lần này để khăn xuống ngay khi mặt bàn khô. Cô có thể chăm dì mà vẫn bực, có thể nhận việc mình làm mà chưa được ai làm nhẹ lòng; buổi chiều không vì thế phải mở lại một phiên hỏi khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch174.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu nhặt cọng rau rơi ngoài rá và rửa riêng trước khi nhìn vào nhà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch174-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

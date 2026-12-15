@@ -25,3 +25,18 @@ export const CHUONG = {
     "Họ đợi ông nói muốn kéo phía nào. Đầu dây đi qua tay hai người, căng vừa tới chỗ phải giữ. Việc cũ đã có người đứng cạnh nói được mình từng làm gì. Phần tiền vẫn nằm ở một câu hỏi khác, và họ vừa biết vì sao phải tìm cả người đứng đó trước mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch175.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kéo bạt gõ lên thành xe để xin chuyền đầu dây.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch175-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

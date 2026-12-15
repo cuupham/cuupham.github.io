@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô đang cầm bìa nhu cầu, hỏi anh có kịp tới bàn quản lý chiều không. Anh nhìn lịch: phần hỏi tuyến đã có nơi nhận, chưa cần anh ngồi canh màn hình. Anh nói kịp, rồi báo rõ hôm nay vẫn chưa có lịch tàu. Hai cha con đi lấy bữa; câu hỏi về chỗ dừng ở lại đúng bàn, không đi theo anh để chiếm luôn cuộc hẹn của con."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch192.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đặt hai sơ đồ cạnh nhau để đối chiếu phần đường đã xét với phần còn bỏ ngỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch192-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

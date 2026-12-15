@@ -24,3 +24,18 @@ export const CHUONG = {
     "Kính trở lại với giấy mới. Câu miễn chung không được chép sang. Buổi hẹn chưa kết ở chữ ký, nhưng đã có một thay đổi không thể giấu trong cách kể: để dừng hợp đồng kiểm, cả chủ lẫn thầy đều phải chịu một bản kết thúc không thay họ giải hết chuyện còn lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch172.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đưa bản đề nghị qua để Kính đọc phần không dành trước công sửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch172-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
