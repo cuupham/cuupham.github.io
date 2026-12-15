@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy, Dư thôi sửa trang cho đẹp hơn. Cái cần giữ đã ở trên cùng một mặt: ai nói, nói vào lúc nào, nói cho tờ nào. Phần chưa được nhận vẫn chưa được nhận; giấy đã in không mua quyền để anh đặt nó vào bìa của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam chỉ khoảng trắng giữa hai đoạn in; Dư cúi nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

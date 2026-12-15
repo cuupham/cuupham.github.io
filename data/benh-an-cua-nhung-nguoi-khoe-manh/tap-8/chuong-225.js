@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngồi trong xe, bà giữ tờ vé mới trên lòng bàn tay. Vé cũ còn dấu bút chỉ một bậc cửa dùng được một hôm. Bà để cả hai vào giỏ, lần này thêm một mẩu giấy ghi chỗ ghế dài, đủ để lần tới còn hỏi ghế có ở đấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán hàng cầm tấm thẻ trên ghế dài, giỏ đặt bên cạnh, mắt nhìn ra lối chợ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};
