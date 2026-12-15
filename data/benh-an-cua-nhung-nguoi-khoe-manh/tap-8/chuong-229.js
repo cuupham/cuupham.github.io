@@ -24,3 +24,18 @@ export const CHUONG = {
     "Đứa cháu đưa bà con dao đã nhấc khỏi nong. Nó hỏi chỗ nan bỏ dở có cần cắt lại không. Bà đưa nó xem phần còn đủ dài, đặt lưỡi dao xuống đúng vết cũ rồi nhờ nó giữ đầu tre ở bên kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà nghe điện thoại, một ngón tay giữ nếp tờ giấy cạnh giỏ tre.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

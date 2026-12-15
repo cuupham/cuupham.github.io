@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà giữ góc tờ, tựa lưng nghỉ. Cái muốn nghe giọng đã có lời của chính bà, với chữ chưa chặn một chuyến đi tưởng sẵn. Ngoài cửa không có người được cử đến đón; trong gian, bà được giữ một ý muốn mà không phải đứng lên thực hiện ngay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An viết trên tờ giấy kê trên túi; bà kê tay trên chăn và cúi nhìn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

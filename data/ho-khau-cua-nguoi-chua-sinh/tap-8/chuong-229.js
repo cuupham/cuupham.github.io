@@ -28,3 +28,18 @@ export const CHUONG = {
     "Chiều, khi đi qua điểm giao, cô thấy hộp rỗng đã được xếp lại. Một bữa ăn đã thành thức ăn được dùng, một yêu cầu rà đã tới nơi cần trả lời; cô biết cả phần đã xong lẫn phần chưa xong mà không phải bắt một bên đứng thay cho bên kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch229.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân hé nắp hộp để xem phần cơm; Miên đứng sau quầy nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch229-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
