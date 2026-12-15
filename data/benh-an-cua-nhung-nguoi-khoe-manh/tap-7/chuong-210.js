@@ -23,3 +23,18 @@ export const CHUONG = {
     "Em giữ đúng chỗ ấy, không kéo thêm phần vải Thu chưa nhờ. Cái cúc cạnh nẹp còn để mở. Khi đứng lên, Thu cầm túi bằng tay phải, nghe từ bàn trong vọng ra tiếng người giữ máy xác nhận giờ gọi lại. Chị đi hết bậc, đặt chân xuống nền bằng trước khi bảo Tâm mình đã xuống được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tâm giữ đúng chỗ vai áo Thu đã nhờ; chiếc cúc cạnh nẹp vẫn để mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
