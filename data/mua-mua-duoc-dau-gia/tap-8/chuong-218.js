@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cô ăn phần đã mua từ trước, để bữa tối nằm trong khoản sinh hoạt đã tách. Sửa sai không đòi bỏ ăn rồi gọi sức mất là thanh toán. Ngày mai còn phải nghe Đông quyết định họ sẽ tiếp tục tin cô tới đâu, và cô chưa có câu trả lời cho điều đó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi ghi rằng Tuân chưa chuyển tiếp tờ giấy, nhưng đã đọc nó.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

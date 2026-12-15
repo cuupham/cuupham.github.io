@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài hiên, mưa bắt đầu. Khoản chưa quyết toán đã có kết luận hẹp, một phần thực trả và một phần còn phải về, không thành nguồn cứu thành phố trong một chiều. Miên đứng đợi bớt mưa, lần đầu có thể để câu hỏi ấy ở lại bàn của một người đã nhận nó, cùng đúng loại giấy còn thiếu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên nói với Bách rằng báo phần đã chốt trước, còn kết quả thực hiện cập nhật sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
