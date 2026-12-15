@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chiều ấy có người hỏi ngày kia sạp mở đến mấy giờ. Đứa cháu nhìn bà trước. Bà để nó nói giờ đóng, rồi thêm rằng sau đó khách cứ sang ngày kế. Một người lấy luôn chiếc rổ định để dành tới buổi ấy, trả bằng đúng tiền. Bà nhìn chỗ trống vừa mở trên sạp, biết buổi đi đã bắt đầu đòi phần của nó từ hôm nay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hai bác cháu thử xếp rổ lên xe đạp rồi để chiếc rổ to ở lại vì cạ chân chống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

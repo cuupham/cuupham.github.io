@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cuối ca, Tín nhận lịch đối hai đầu cho sáng hôm sau, chưa phải ca chuyển. Anh giao Kha kiểm danh sách đồ cần mang theo trong phạm vi đã kê, dặn thay đổi phải báo trước khi chốt. Kha nhận phần đó rồi về toa. Chiếc ghế của An vẫn trống; lần đầu anh để lên đó một tờ việc của mình, không đặt một lời gọi con trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đặt tờ việc của mình lên chiếc ghế An từng ngồi, sau khi nhận lịch đối hai đầu cho sáng hôm sau.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};

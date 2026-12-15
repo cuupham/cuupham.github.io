@@ -24,3 +24,18 @@ export const CHUONG = {
     "Sản nhìn khoảng trắng dưới bản sạch, không viết thêm lời giải thích hộ. Ông nhận sáng mai sẽ đặt câu được giao cạnh lời rút của mình, chưa gọi là mọi nhà đã thông qua. Thêu về trả tờ nhờ; Đào tự cất, rồi kéo việc đang dở lại gần, không phải đi lấy thư ra cho một người chưa tới đòi xem."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch215.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào ngừng đối giấy để chỉ cho Tín cách gấp tránh mép lá rách, còn Thêu ngồi chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch215-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
