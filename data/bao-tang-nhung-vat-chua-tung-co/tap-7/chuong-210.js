@@ -27,3 +27,18 @@ export const CHUONG = {
     "Hai thầy trò đóng phần bàn cuối, ra ngoài ăn khi việc đã dừng. Ở những nơi khác, người lái và người mang có lịch của họ, Hạnh có công phải tính, Kính giữ nguồn mình đã nhận tìm. Con đường chưa liền, nhưng những người đã kể không còn bị giữ trên đó để đợi một người khác vẽ xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư và thầy Tấn xếp đồ nghề vào chỗ khô khi cuối ngày trở lại xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

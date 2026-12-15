@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bà nghe, chưa nhận cho thêm ngày. Sáng mười một vẫn là mốc mới đã góp tới, không phải chỗ ở lâu dài. Thêu gom bát, để dì tự giữ tờ ghế bên đồ dùng; khoảng tường còn trống, nhưng bữa tối này đủ chỗ cho hai người ngồi mà chưa ai phải nói rằng mọi món nợ đã xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến tự đưa bát sang, còn Thêu múc thêm món ăn cho dì trong bữa tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tín hỏi có cần ngồi một lúc trước khi đối việc ngày mai không. Kha nói có, ngồi xuống chiếc ghế trống mà không gọi con. Trong túi anh là một địa chỉ chưa phải vĩnh viễn, nhưng lần đầu nó được viết từ nơi An tự chọn. Anh sẽ tiếp tục con đường của đoàn, để địa chỉ ấy có quyền lớn lên ngoài tầm tay mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An tự viết địa chỉ mới trên mặt bàn thấp trước khi đưa tờ giấy cho Kha.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
