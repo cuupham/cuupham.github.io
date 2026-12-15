@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi trở lại bản giải thích riêng, anh bỏ cả câu dự định nhắc chị đã giúp xem ảnh. Đoạn văn ngắn đi mà không thiếu phần anh phải nhận. Trên bàn còn một vệt tròn của đáy cốc; anh lau nó trước khi đem bìa ra, để bữa ăn kết thúc ở đúng chỗ đã có người ngồi ăn cùng mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư rót nước vào ly; Hạnh cầm đũa, mỉm cười nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

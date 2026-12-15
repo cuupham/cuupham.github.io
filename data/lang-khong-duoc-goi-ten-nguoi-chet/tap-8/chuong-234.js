@@ -28,3 +28,18 @@ export const CHUONG = {
     "Buổi trưa ấy cô vẫn chưa có thu mới. Trong túi Đào có khoản vừa lĩnh, còn ở áo người khách một vùng mỏng chưa sửa. Thêu mang sự phân biệt ấy về tới bếp dì, cùng đôi tay vừa được rảnh khỏi quai rá."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào và Thêu cùng giữ chiếc rá, chiếc áo đã gấp nằm trên cùng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

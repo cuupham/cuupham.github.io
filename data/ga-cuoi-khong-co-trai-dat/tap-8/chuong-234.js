@@ -25,3 +25,18 @@ export const CHUONG = {
     "Đêm, Tín khóa phần lịch đã nhận, để dòng kiểm trước cam kết còn mở cho người sáng mai ký. Kha kiểm phần bàn giao của mình lần cuối rồi đi ngủ. Số tiền có thể mất đã được gọi đúng tên; sáng mai họ vẫn còn quyền nói chưa đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đại diện cầm tờ giấy đọc lại; Tín ngồi bên bàn, Kha đứng phía sau khoanh tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

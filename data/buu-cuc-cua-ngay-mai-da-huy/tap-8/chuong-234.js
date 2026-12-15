@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trong gian, khoảng tay vừa thoát khỏi gỗ trở lại những đầu gối mỏi. Vân thấy một việc được kết bằng sự rút lui có trật tự, không phải bằng kín cửa. Tiếng gió vẫn lọt qua, và lần này không ai chờ nút dây sửa hộ tiếng ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân xoa bàn tay vừa buông giấy; cha cô ngồi gần và nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
