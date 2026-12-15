@@ -29,3 +29,18 @@ export const CHUONG = {
     "Dọn bữa xong, cô đặt hai bát cạnh nhau ở chậu, rửa riêng từng chiếc vì mép chậu hẹp. Dì gọi lấy khăn, cô thấy bà ngồi ngay trước cửa bếp rồi mới đáp. Chiều nay cô sẽ ra tìm công, còn trong nhà, lời gọi ấy có người đang chờ chiếc khăn thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch235.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu kéo ghế bên bàn, để khoảng trống trước chân trái của Bến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch235-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

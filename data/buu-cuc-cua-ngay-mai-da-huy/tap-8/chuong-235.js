@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô ngồi yên. Một mặt bàn đã mất, một cách may phải thôi, một chiếc áo vẫn thuộc khách. Bà may tựa được khuỷu sát sườn, giữ phần việc chưa giao bằng tư thế vừa chọn, không có nếp gấp nào làm đường chỉ dở trở thành hoàn tất."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch235.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà thợ may giữ mép vải sẫm trên đùi; Tần ngồi bên, nhìn theo mà không chạm vào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch235-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

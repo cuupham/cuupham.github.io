@@ -27,3 +27,18 @@ export const CHUONG = {
     "Nó tính buổi đó theo lần giao tre sắp tới. Bà bảo còn phải gọi xem xe. Tối ấy, khi nó cầm mẩu giấy ra tìm người mua, bà rút hai tấm vé mới khỏi giỏ, đặt xuống cạnh tờ ngày để tính chuyến sau."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch235.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn bà mở tờ hẹn, giỏ tre khoác trên tay; chị ở quầy chỉ về dãy ghế chờ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch235-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
