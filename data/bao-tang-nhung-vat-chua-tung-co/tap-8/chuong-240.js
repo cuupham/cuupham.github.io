@@ -31,3 +31,18 @@ export const CHUONG = {
     "Dư đặt tờ ghi yêu cầu mới vào ngăn công chưa nhận. Bìa tư liệu vẫn khép ở chỗ của nó. Hình cũ ở trong khung đã được đối, lời bổ sung ở cạnh nó; đêm nay anh không mang cả hai sang che chỗ thiếu của một việc khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư ăn chậm bên bàn xưởng; Tấn ngồi đối diện với bát của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
