@@ -29,3 +29,18 @@ export const CHUONG = {
     "Bát cơm tới tay cô còn ấm. Thêu hỏi dì món bên cạnh có cần chia thêm không, rồi đợi câu trả lời. Sáng mai thiếu khoản góp vẫn là việc thật; trong bữa này, cô chưa phải tìm một lời của mẹ để thay cho người dì đang ngồi trước mặt."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến gác chân lên ghế đẩu; Thêu ngồi bên bàn, quay mặt sang nhìn bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

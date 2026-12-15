@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, anh cất bản hồ sơ vào bìa chung, lá thư vào túi riêng. Bến còn hạn, hàng còn người giữ, con còn một câu chuyện ngày mai có thể kể tiếp. Anh tắt đèn ở chỗ mình; công việc chưa xong vẫn ở đúng nơi, không cần anh gọi ai trở về để giữ nó qua đêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch230.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tín đưa tay về bìa hồ sơ xanh; Kha chống cằm bên tập giấy đang mở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch230-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
