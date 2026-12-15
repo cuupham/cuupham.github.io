@@ -24,3 +24,18 @@ export const CHUONG = {
     "Chiều, Túc về với chiếc bảng nhẹ hơn và ít giờ có người hơn. Miên hỏi cậu cần gì, cậu nhờ mua dây buộc vì mép bảng sắp bung. Cô nhận việc nhỏ ấy, không ca ngợi lời sửa như một thắng lợi đã trả đủ cho người vừa rút ca. Buổi gặp chưa có, người mệt vẫn mệt; ít nhất không ai còn phải ngồi vào chiếc ghế ấy để được chỉ một con đường."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc gỡ tờ mời ở mép bảng, Miên cầm tờ thông báo đứng bên hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trên đường về, Thêu nhớ cách ngón tay bà dừng giữa nhịp. Cô từng tưởng giúp là nối nốt cho người kia đỡ hụt; trưa nay phần giúp chỉ dài bằng đoạn bà đã chỉ. Câu mới còn chưa thuộc hết, nhưng Nhiêu đã giữ được buổi học của mình ở đúng chỗ bà muốn dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu ngẩng lên khỏi tờ giấy khi bà Nhiêu tập nhắc lại câu vừa nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
