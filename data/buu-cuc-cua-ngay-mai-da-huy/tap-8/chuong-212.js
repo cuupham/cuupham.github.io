@@ -29,3 +29,18 @@ export const CHUONG = {
     "Khi ngăn dụng cụ khép, Vân đặt sổ lên đùi. Chiếc kìm vẫn còn đó, với phần dùng được chưa biết hết và phần hỏng đã nhìn thấy. Cô bỏ hẳn mũi tên bẻ chốt khỏi trang, để chỗ trống ấy trống thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần xoay chiếc kìm dưới ánh cửa để Vân nhìn chỗ hai mép hàm khép lệch.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
