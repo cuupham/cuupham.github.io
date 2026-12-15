@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh ghi giờ hỏi lại vào tờ chuẩn bị. Công việc chiều nay khép ở chỗ một người khác có thể tìm đến đúng bàn. Lúc đứng lên, anh nhìn khoảng trống Hảo vừa để giữa hai tờ. Anh giữ nguyên mặt bàn cho bà xem nốt đường đi của từng bìa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hảo tách hai tờ giấy ra trên bàn, Tâm nhìn theo khoảng trống giữa chúng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

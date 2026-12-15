@@ -25,3 +25,18 @@ export const CHUONG = {
     "Khi ra cổng, một người nhìn tờ tổng kết rồi hỏi bao giờ thành phố thôi dùng ngày mai trả hôm nay. Miên không chỉ chiếc tủ hay số bữa ăn thay câu trả lời. Cô chỉ nơi nhận câu hỏi dài hạn và bản giới hạn vừa ký; câu hỏi ấy bây giờ có địa chỉ phải trả lời, còn đáp án vẫn chưa được phép hứa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đặt tay bên hai tờ phương án dưới kính, quay sang người tổng hợp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
