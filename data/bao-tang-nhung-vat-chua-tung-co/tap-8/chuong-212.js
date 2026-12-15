@@ -26,3 +26,18 @@ export const CHUONG = {
     "Trước khi đóng máy, anh nhìn hai vùng ảnh thêm lần cuối. Chúng không liền nhau hơn hôm qua. Thay đổi nằm ở lối người khác sẽ nhìn: họ có thể bắt đầu bằng vùng không có nét đỏ, rồi mới hỏi anh đã vẽ gì lên đó. Anh cất bản nháp với tên mình, chịu trách nhiệm cho phần mực chưa từng nằm trên chiếc bình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch212.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đặt cơm xuống chỗ nghỉ và Dư rời màn hình để ngồi ăn cùng thầy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch212-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
