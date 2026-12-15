@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô đã hoàn thành một việc và được trả cho việc ấy. Bước còn lại đòi một người khác nói có; phần tiền nằm trong tay không thể nói thay. Trước khi tắt đèn, Nghi nhìn dấu chờ thêm lần nữa, biết rõ điều mình đang đợi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi mang phần ăn về, để việc đang chờ xác nhận lại đúng chỗ trước giờ nghỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};

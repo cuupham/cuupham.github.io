@@ -25,3 +25,18 @@ export const CHUONG = {
     "Tâm thấy chị quay tờ lịch về phía đèn. Chị đánh dấu ngày xem tay trước, rồi mới ghi buổi sẽ nghe bàn kể. Giữa hai dấu còn một khoảng chị vẫn có thể để dành cho việc của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch216.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thu quay tờ lịch về phía đèn, đánh dấu ngày xem tay trước khi ghi buổi nghe bàn giao.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch216-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};
