@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh về toa cất địa chỉ vào túi khô, bên cạnh bản lịch liên hệ. Chiếc ghế đối diện vẫn làm anh muốn quay đầu. Anh kéo túi dụng cụ lên vai, để ghế trống và đi nhận phần việc đã có người đợi mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An cất tờ giờ học vào bìa và nói với Kha qua bàn liên hệ rằng cô sợ lần đầu ba đi mà mình không đi theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh làm tiếp công buổi sáng với chiếc túi vẫn nhẹ. Cái nhẹ ấy có giá: lượt hỏi nơi nhận sẽ không được dùng ảnh gốc như lối tắt. Nhưng Hạnh đã về công chị đúng giờ, còn anh biết chính xác phần nào mình có thể đứng ra nói mà không mang máy của chị theo."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hạnh tự mở ảnh trên điện thoại để Dư đối vùng đã dùng, không chuyển ảnh sang máy xưởng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
