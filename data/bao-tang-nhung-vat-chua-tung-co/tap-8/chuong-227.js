@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông không bảo đó là tiến bộ lớn, chỉ nhấc hộp sau khi anh dọn xong. Dư cầm phần giấy về chỗ riêng. Anh đã tới gặp Hạnh với ý muốn xin một đôi mắt đứng sau lời mình, rồi về với phần việc của đôi mắt chính mình. Chị không bị giữ trên trang như một người lúc nào cũng sẵn để xác nhận thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cúi sửa tờ nháp; Hạnh khoanh tay trên bàn và nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

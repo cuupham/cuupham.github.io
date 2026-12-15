@@ -26,3 +26,18 @@ export const CHUONG = {
     "Ở cửa quầy, dây sơn vẫn giữ nguyên. Bách luồn bản quyết định vào ngăn trên cho dễ lấy, hẹn người sửa cánh dưới như lịch. Thành phố vừa thôi đem một phần ngày mai ra cầm trong một kỳ cụ thể; cái tủ cũ và ngày hết nguồn nhắc họ điều ấy có giá, có hạn, và cần người thực hiện đến cùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách rút bìa hồ sơ khỏi tủ gỗ; Miên cúi xuống nhìn bên vai ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};
