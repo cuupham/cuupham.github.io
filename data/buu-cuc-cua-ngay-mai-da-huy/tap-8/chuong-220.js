@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bàn dừng, cửa còn khe, vệt nước nhìn được. Một phần chỗ khô được giữ bằng việc nhấc, hỏi và dừng đúng lúc. Vân ngồi với chỗ của mình, thôi coi mỗi khoảng trống mới có là một lời mời nhận thêm việc ngoài gian."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An gấp tờ giấy theo nếp cũ, bà giữ góc ở chỗ khô đã chọn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

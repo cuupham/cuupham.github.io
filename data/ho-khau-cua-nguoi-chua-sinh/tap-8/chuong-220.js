@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên mở đúng trang. Ở quầy, kỳ sau đã có một câu hỏi có nơi nhận; trong nhà, chỗ ngồi bên em không cần chờ câu trả lời ấy mới được dùng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc và Miên đối bản mới với dì Sương trước khi kẹp tờ chỉ đường ở hiên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

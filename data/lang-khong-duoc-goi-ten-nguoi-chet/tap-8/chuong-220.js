@@ -24,3 +24,18 @@ export const CHUONG = {
     "Bà đưa bát ra, Thêu nhận múc rồi đặt nồi về khoảng không chắn chân ghế. Những tờ giấy được cất ở từng người, có câu đối nhau còn phải để đối nhau. Trong bữa tối, cô có thể ngồi cùng dì mà không cần gom chúng thành một lời mọi người đều đã nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến tự đối khoản tiền ghế rồi cất tờ giấy riêng, không nhập vào bọc mẹ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

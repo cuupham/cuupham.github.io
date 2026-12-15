@@ -28,3 +28,18 @@ export const CHUONG = {
     "Trước khi ngủ, Dư đọc tờ hỏi một lần bằng ánh đèn đủ rõ. Không tấm hình nào trên đó có thể bị cắt khỏi lời. Ngày mai người giữ giấy sẽ đưa ra thứ họ có, nếu có; phần anh đem theo chỉ đủ làm người đọc biết mình đang hỏi từ đâu, và không đòi họ trả lời thay ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam chỉ dòng cuối sát mép trên bản in thử để Dư xem lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

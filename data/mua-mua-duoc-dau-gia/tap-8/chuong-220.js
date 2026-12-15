@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cuối ngày, cô dọn hai tờ khỏi chỗ ăn, giữ bản cũ trong bìa đối chiếu chứ không bỏ đi. Một tờ đã được thay đúng trạng thái, một lần gửi vẫn thuộc trách nhiệm của cô. Cả hai đủ chỗ trên bàn, và phần trống còn lại đủ cho bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cất bản gửi sớm vào bìa đối chiếu, dọn hai tờ khỏi chỗ ăn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 18
+};

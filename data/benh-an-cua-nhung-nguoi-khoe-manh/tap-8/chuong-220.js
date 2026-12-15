@@ -23,3 +23,18 @@ export const CHUONG = {
     "Ở xã, người đàn bà mở chiếc ghế gấp cạnh bó tre. Đứa cháu đem tới một nắm nan đã cắt. Bà ngồi xuống chỗ có bóng, chọn cái nan thẳng nhất đưa cho nó. Hôm ấy chiếc ghế ở nguyên trong sân."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch220.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người lái chỉ đoạn dốc cạnh cửa xe, nơi người bước xuống sẽ thiếu chỗ đặt chân.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch220-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
