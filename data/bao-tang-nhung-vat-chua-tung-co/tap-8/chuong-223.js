@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chiều, anh xin Kính một lượt bàn ngoài về đoạn được dẫn và cách lưu lời giải thích cạnh giấy cũ. Chủ nhận sáng hôm sau, chưa hứa đồng ý. Dư cất tờ nháp bằng tên mình, để chỗ cuối không có ô ai phải ký hộ. Tờ không có tên anh ở quầy ngày trước vẫn không có; điều anh làm hôm nay là đặt phần mình đã nhận vào đúng tiếng nói."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư dừng tay trước khi nâng chiếc bát đất tập, khi nhận ra mình vẫn đang nín thở.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
