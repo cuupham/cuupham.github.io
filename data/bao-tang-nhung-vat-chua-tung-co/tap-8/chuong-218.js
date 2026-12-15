@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cái bàn ở xưởng hôm nay được trả về đủ sớm cho công thật. Dư thấy mình mất một buổi tiện tay làm hồ sơ, nhưng không mất phần đã biết. Điều phải đổi là cách dành chỗ và giờ cho câu hỏi, trước khi nó chiếm tiếp những thứ người khác chưa cho anh."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tấn đọc chậm tờ Dư đưa và chỉ vào chữ chứng minh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 15
+};

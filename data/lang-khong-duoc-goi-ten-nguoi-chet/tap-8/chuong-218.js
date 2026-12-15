@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở nhà, cô kể dì rằng người đọc đã chép thêm lời rút trước mặt mình. Chỉ điều ấy đã xảy ra. Bến nghe, dịch bát khỏi lối ghế; căn nhà không cần một câu mọi người đều hiểu rồi để bắt đầu bữa tối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đọc liền hai phần sau khi tự chép thêm lời rút trước mặt Sản và Thêu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

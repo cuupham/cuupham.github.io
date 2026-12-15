@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tần thả lỏng bàn tay vừa làm nút. Vân thấy vết đỏ nơi dây ép trên da anh, không gọi thành thương tích mới kéo dài. Cô gạch lần thử đầu khỏi phần được tính dùng. Nút đang giữ là nút đã sửa sau một lần trượt có người kịp nhận lực."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần và người phụ trách quan sát nút đã sửa giữ cánh cửa hé trong nhịp gió.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

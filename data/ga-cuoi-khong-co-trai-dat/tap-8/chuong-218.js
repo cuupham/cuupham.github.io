@@ -26,3 +26,18 @@ export const CHUONG = {
     "Chưa có bánh nào vượt dấu khi Kha trả lời. Anh thấy rõ sự khác nhau giữa muốn đi và được đi, giữa cả hai điều ấy với việc mình có thể làm. Lúc quyền kéo cuối cùng thuộc về Tín, anh giữ tay khỏi những cần không phải của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch218.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng ngoài lối kiểm khi tổ kiểm nhận đối lại phiếu thu đèn trước lúc tàu chạy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch218-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
