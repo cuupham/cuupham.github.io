@@ -24,3 +24,18 @@ export const CHUONG = {
     "Người ấy đứng lại chép số. Bà vén một góc liếp cho ánh sáng lọt vào tay họ, rồi quay về buộc nẹp cho chiếc rổ đang bán. Tờ hẹn của bà buổi đó ở trong giỏ, dưới cuộn dây vẫn còn nguyên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán rổ đưa tay chỉ lối; người mua ôm chiếc rổ và nhìn bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

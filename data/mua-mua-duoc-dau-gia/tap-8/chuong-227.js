@@ -29,3 +29,18 @@ export const CHUONG = {
     "Trước khi ra về, cô cảm ơn cha đã dành giờ. Ông bảo lần sau cứ hỏi trước như hôm nay. Nghi chào, bước theo lối đã nhận, mang về một phần ăn và một buổi gặp đã kết thúc trước hạn giao sáng mai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch227.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Lâm nhìn sang Nghi khi cô gắp rau vào bát, cả hai vẫn ngồi bên mâm cơm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch227-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
