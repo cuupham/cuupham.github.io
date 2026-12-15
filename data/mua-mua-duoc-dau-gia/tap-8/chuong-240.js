@@ -20,3 +20,18 @@ export const CHUONG = {
     "Ngoài kia, đường chia vẫn còn dừng trước mặt đất. Trong căn phòng này, Nghi đã thôi kéo nó xuống bằng bút. Cô ăn phần cơm của ngày hai trăm mười sáu khi còn nóng, với vệt gạch còn nằm trong bìa và những điều chưa biết cùng được để yên."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi bên trang rà, kéo một nét bút đậm ngang dòng vừa viết.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

@@ -24,3 +24,18 @@ export const CHUONG = {
     "Túc hỏi ngày mai có thể mua cuốn vở bìa trơn không. Cô hỏi cậu chọn màu gì, không hỏi dùng cho mạng hay trường. Một kỳ đã có người đứng tên lựa chọn và chịu trách nhiệm phần chờ; tối nay cậu vẫn được mua một cuốn vở chỉ vì muốn có chỗ viết của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch240.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên đứng cạnh bảng niêm yết, nghe người trực chỉ một dòng trên tờ công bố.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch240-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
