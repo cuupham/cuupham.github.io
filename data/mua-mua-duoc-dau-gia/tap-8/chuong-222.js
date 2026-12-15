@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô thay bằng tên người soạn và phạm vi trang giấy. Chiếc ghế của cô ở buổi sau đã có giá, có giờ kết thúc, có phần không được mở. Nghi thấy vừa nhẹ vừa hụt; cô giữ cả hai cảm giác mà vẫn gửi đúng bản nháp nội bộ đã được nhận làm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kể với Duyên rằng mình nhận soạn một trang để ba người cùng hiểu đúng tình trạng công việc.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Phụ trách đặt tờ sổ còn khô của mình sang một góc, chừa phần bàn cho chồng vừa cứu khỏi đáy ẩm. Vân nhìn nơi ấy, hiểu rằng mở tủ không làm họ có thêm kho; nó vừa lấy mất một chỗ cất mà trước đó mọi người còn tưởng đang dùng được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần chỉ đỡ chồng giấy phía trên, còn người phụ trách dừng khi tờ dưới bị dính.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

@@ -28,3 +28,18 @@ export const CHUONG = {
     "Khi về quầy, Miên chỉ cập nhật kết quả đối cùng mốc chờ quyết định. Chị chưa nhận tiền, khoản ngoài kỳ vẫn riêng. Lần này cô để cuộc hẹn kết thúc ở giờ người tới đã chọn, không thêm một dòng người dân phấn khởi mà chẳng ai nhờ cô ghi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân tự chỉ dòng xác nhận mình sẽ ký; Miên ngồi bên và không chỉ hộ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};
