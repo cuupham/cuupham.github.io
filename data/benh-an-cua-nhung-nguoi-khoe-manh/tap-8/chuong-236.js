@@ -27,3 +27,18 @@ export const CHUONG = {
     "Thu đã rời ghế từ trước. Đến lúc người giữ sổ mang tờ dở đến, người nhận bàn mở đúng mặt giao nhận. Người vừa đi theo xe nhận lại phần việc còn trong giờ. Dòng việc đã chuyển sang người giữ sổ vẫn để ở khay bên kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Chị đón xe áp điện thoại bên tai; người giữ sân đứng phía đối diện, tay đặt trên cánh cổng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
