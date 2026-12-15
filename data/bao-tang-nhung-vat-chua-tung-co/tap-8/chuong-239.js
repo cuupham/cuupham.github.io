@@ -24,3 +24,18 @@ export const CHUONG = {
     "Dư khép bìa, đặt ở chỗ khô. Trang câu hỏi vẫn chưa sạch, và anh đã thôi bắt nó phải sạch thì xưởng mới được dùng lại ngày của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư xếp lại giấy trên ghế, Tấn đặt một chiếc hộp khô cạnh bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};
