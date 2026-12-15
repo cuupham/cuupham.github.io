@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ngoài bến, Kha gấp thư sau bữa. Họ chưa có cuộc gặp nào được nhận, nhưng một ngày không bị bỏ trống để đợi đã thành ngày có bữa ăn, buổi học và một kỳ bến thật. Anh tắt đồng hồ báo thư phụ, giữ đầu liên hệ chung hoạt động đúng ca."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch233.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ vào tờ lịch; An ngồi bên hai phần cơm và lá thư.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch233-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
