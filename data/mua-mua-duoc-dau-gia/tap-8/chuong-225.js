@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trước khi tắt đèn, Nghi đọc lại câu của Tuân trên bản giữ. Cô không thêm chữ phối hợp vào dòng kết. Bên dưới còn khoảng trống cho việc sau, nhưng hôm nay trang giấy đã có một chỗ dừng tử tế."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi tựa vào ghế, áp điện thoại bên tai, mắt nhìn xuống trong lúc lắng nghe.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 16
+};

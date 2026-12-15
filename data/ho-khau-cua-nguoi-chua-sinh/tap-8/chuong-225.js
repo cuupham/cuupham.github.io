@@ -27,3 +27,18 @@ export const CHUONG = {
     "Miên về qua lan can đã căng dây báo lịch sơn. Trong túi là bản nhận đủ phụ lục, chưa phải lệnh chi. Lần đầu của kỳ tới, câu hỏi sẽ phải chọn thế nào đã tới đúng người trước khi nó bị biến thành chuyện đã rồi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách chỉ vào trang hồ sơ; Miên nhìn sang ông, tay vẫn cầm bút.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
