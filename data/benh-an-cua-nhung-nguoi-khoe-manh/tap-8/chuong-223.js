@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ở mép mái, chiếc ghế rỗng được trả vào chỗ cũ. Người xem nền gom lá đã vớt, để chúng trên miếng bìa hỏng cho ráo trước khi đem đổ. Ông nhìn từng hạt cát lăn xuống, biết mẻ đất mới phải đặt tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sau mưa, người xem nền đánh lại vạch phấn ở phần sân chắc và ghi nơi nước lách qua.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

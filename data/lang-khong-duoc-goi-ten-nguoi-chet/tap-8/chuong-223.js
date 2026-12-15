@@ -29,3 +29,18 @@ export const CHUONG = {
     "Ở nhà, Thêu thấy tờ tính của mình đã có mốc mới. Nó chỉ bảo đảm phần ăn ở tới sáng mười chín. Cô cất nó trước khi đỡ bát dì đưa, không xếp cái ngày đủ tiền cạnh chuyện trả giấy như hai việc cùng có thể gạch xong."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch223.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Đào đối tờ Sản trả với bản đầu chị giữ, rồi kéo cả hai tờ về phía mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch223-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
