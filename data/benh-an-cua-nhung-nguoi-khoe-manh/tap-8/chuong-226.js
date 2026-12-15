@@ -24,3 +24,18 @@ export const CHUONG = {
     "Khi đèn bên cửa sổ được bật, hai ô cuối buổi mới hiện đủ để đọc. Ông ký vào phần mình vừa xem. Người giữ sổ đứng chờ ngay cửa, nhìn ông đậy nắp bút rồi mới đưa hai tay ra nhận."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người thay ca đặt thước ngang sổ, còn chị đi cùng cúi ghi mốc giao chuyến.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
