@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân khép sổ nguồn, đặt tay lên đầu gối thay vì lên ngăn thư. Ngoài cổng chính không có ai nhận dẫn chuyến tiếp. Trong gian, hai câu hỏi đã trở về với hai người đặt ra chúng, và mọi người có thể ngồi hết một khoảng im mà không cần gọi nó là đang bỏ lỡ đường đi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cháu bà An kéo ghế lại gần và đọc cho bà nghe câu cuối người con nhắn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

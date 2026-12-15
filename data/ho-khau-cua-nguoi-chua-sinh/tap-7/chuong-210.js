@@ -26,3 +26,18 @@ export const CHUONG = {
     "Buổi tối, Miên về trước giờ đọc. Túc đã dành trang sách bằng mảnh giấy trắng, không lấy bản thông báo làm dấu. Cô rửa tay, ngồi vào ghế cậu chừa; ngoài hiên xa, tờ công bố vẫn treo đúng giờ người bán đã nhận. Trong nhà, tên em được gọi để hỏi muốn đọc từ dòng nào, và Túc tự chọn chỗ bắt đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch210.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi vào ghế Túc chừa sẵn, để cậu chọn dòng bắt đầu buổi đọc tối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch210-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};
