@@ -29,3 +29,18 @@ export const CHUONG = {
     "Phụ trách nói đã trả lượt. Người đàn ông chưa nói tin ông như trước. Nhưng tập vừa được đặt xuống, giữ nguyên và lấy lên ở một chỗ có người chịu trách nhiệm; câu chưa có chỗ cho giấy dưới nhà không còn nuốt mất khả năng giúp một việc nhỏ ở đây."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông đặt tập riêng xuống mặt bàn khô và chỉ chỗ sẽ cầm khi lấy lại.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

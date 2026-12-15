@@ -25,3 +25,18 @@ export const CHUONG = {
     "Ngoài cửa, trời tối dần mà không có tin trả lời từ Tuân. Nghi ăn phần đã để riêng. Lần này, chờ không còn là giữ sẵn một phong thư cho người khác; cô có thể buông tay khỏi nó mà công việc vẫn có người chịu trách nhiệm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi nói An Kha cứ hỏi trực tiếp và chỉ báo cô phần cần biết sau khi người trả lời nhận.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
