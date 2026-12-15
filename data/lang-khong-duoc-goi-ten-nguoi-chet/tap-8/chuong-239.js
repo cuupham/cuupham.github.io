@@ -28,3 +28,18 @@ export const CHUONG = {
     "Thêu cất bút sau khi lau. Khoảng ngày trống của người khách đã đi cùng lời nhờ tới nơi khác, không nằm lại ở đầu bút cô. Cô còn tiếc một tờ giấy không đẹp như người ta mong, nhưng tối ấy không có một ngày bịa nào phải chờ cô tìm cách sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu để tờ nháp giữa bàn, người thuê chép giữ ngón tay ở khoảng giấy bỏ trống.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

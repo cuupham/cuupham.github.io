@@ -28,3 +28,18 @@ export const CHUONG = {
     "Vân nhìn bà An thôi giữ góc tờ. Bà vẫn có điều muốn nói với con, nhưng đã cắt khỏi nó một mệnh lệnh chưa từng dành cho cháu. Phần nháp được ở lại, còn đôi chân người viết được ngồi yên, chưa mắc vào một chuyến đi chỉ tồn tại trong mong mỏi."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà An giữ mép tờ giấy đã mở, người cháu ngồi bên chờ bà nói tiếp.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

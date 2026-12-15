@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sau đó anh tới điểm gặp theo lối được phép, còn giữ vài phút trước giờ An xong lớp. Anh không gọi giục. Qua cửa khu chung, anh nhìn chiếc bàn trống được chỉ cho hai người, nghĩ tới cái khay còn chưa mua rồi thôi; có một câu chuyện về dòng thứ hai cần kể, nhưng trước hết anh muốn nghe con bước tới bằng nhịp chân của chính nó."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch239.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha giơ điện thoại ngoài vạch vàng, hai kiện còn nằm trên xe đẩy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch239-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
