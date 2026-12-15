@@ -24,3 +24,18 @@ export const CHUONG = {
     "Dì Sương múc thêm một suất mang đi, hỏi Miên ăn hay đem về. Cô mua phần của mình, đứng tránh lối khách tới. Chiếc ghế đã được kéo vào cho người bán ngồi nghỉ; tờ tin vẫn ở đó, vừa đủ để đọc mà không hứa giữ hộ đời ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dì Sương nắm lưng ghế cạnh bàn cơm; Miên đứng bên lối vào, hai tay giữ quai túi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

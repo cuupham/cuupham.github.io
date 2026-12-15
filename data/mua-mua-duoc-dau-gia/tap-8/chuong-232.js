@@ -27,3 +27,18 @@ export const CHUONG = {
     "Trên lịch của Nghi chỉ có một đoạn được đánh dấu. Phần còn lại vẫn trắng, thuộc về những việc khác. Lần đầu nhìn một lịch chưa phủ kín, cô thấy đó là điều sản phẩm của mình phải chịu được, không phải một chỗ cần lấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đưa tay khi nói; An Kha nhìn sang, Hà Nghi giữ tờ giấy trước mặt.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

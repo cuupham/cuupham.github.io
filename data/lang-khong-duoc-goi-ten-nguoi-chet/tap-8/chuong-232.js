@@ -29,3 +29,18 @@ export const CHUONG = {
     "Đến bữa, Bến đẩy món cháu mua về gần hơn. Thêu ăn thấy ngon sau buổi phải giữ lời giữa hai người đang muốn giao cho nhanh. Cô đã có chỗ qua đêm nay và đêm sau, có một khoản nợ vừa hết; không cần biến chúng thành vé đi của chuyến chưa thuê."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch232.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người bán đặt tiền cạnh bút của Thêu, gói vải nhỏ vẫn nằm trên phản.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch232-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
