@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cô về ngang hàng rau, mua bó hành Túc đã nhắn nhờ. Chỗ cửa tủ nhẹ đi giúp một ca làm bớt đau; câu hỏi của người đàn ông vẫn nặng như lúc tới. Miên mang cả hai điều trong đầu, bước tiếp theo đường quen thay vì cố tìm một kết thúc dễ chịu hơn cho ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đàn ông mở tờ trả lời trước quầy; Miên ngồi nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

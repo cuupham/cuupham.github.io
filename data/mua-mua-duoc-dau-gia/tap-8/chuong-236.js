@@ -29,3 +29,18 @@ export const CHUONG = {
     "Cô ghi giờ cạnh phần mua thêm ngày mai, rồi cất bút. Khi nồi bắt đầu sôi, trên bàn không còn chỗ chờ một người xét kết quả. Chỗ ấy để chiếc bát của cô, và tối nay cô ăn khi thức ăn còn nóng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cúi sửa đường may miệng túi; Duyên ngồi bên chén nước.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

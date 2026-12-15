@@ -29,3 +29,18 @@ export const CHUONG = {
     "Mặt bàn trống được dùng cho việc đang có. Khi Tấn đặt đồ xuống, Dư đứng lên nhường hẳn chỗ rồi dọn phần mình có thể làm ở cạnh khác. Anh vẫn muốn có công in. Mong muốn ấy chưa biến anh thành người bỏ dòng dừng, cũng không được lời từ chối gột sạch những lần anh từng nhận làm quá phần mình biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư nghe điện thoại, mắt nhìn bản phác đặt trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

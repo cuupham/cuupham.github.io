@@ -26,3 +26,18 @@ export const CHUONG = {
     "Phía trước, ánh đèn tiếp cận hiện rõ dần sau ô kính nhỏ. Kha nhìn nó qua phần cửa được phép đứng, rồi quay lại chỗ kiểm của mình. Lần này ánh sáng không phải một lời gọi kéo con về; nó là nơi có người vừa nhận rằng họ đã sẵn sàng đón cả đoàn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha đứng nhìn đồng hồ treo tường; Tín ngồi bên bộ đàm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

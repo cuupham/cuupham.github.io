@@ -25,3 +25,18 @@ export const CHUONG = {
     "Người vợ tự xoa ngón vừa rút được bằng ngón cái, trong khi phần tay khác vẫn giữ lực. Động tác nhỏ không chữa hết tê. Nhưng mắt chị đã thôi canh tủ; khi con gà động, chị nhìn đúng cửa trước mặt, gọi chồng đúng việc anh còn nhận được."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ giữ cửa lồng bằng lòng bàn tay, chồng chị cúi nhìn từ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};
