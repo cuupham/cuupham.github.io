@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến giờ ngủ, cậu tự xếp sách cạnh chiếc ghế chắc. Chiếc ghế hỏng vẫn ở tường, không được giấu dưới áo để sáng mai ai đó ngồi nhầm. Miên tắt đèn bếp, thấy chỗ bên cửa sổ đã được dùng hết một buổi tối, không phải dành chờ ngày tên của cả nhà được viết đúng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên chỉ vào trang sách; Túc nhìn sang cô dưới ánh đèn bên cửa sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 21
+};
