@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ra cửa lần nữa, cô mang theo bút mà để giấy riêng ở nhà. Tấm hẹp còn ở hàng, người mua chưa quay lại, bữa nợ vẫn chưa trả. Nhưng đầu chiều đã có một việc cô biết mình phải làm, cùng một lúc rõ ràng được phép dừng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt ngón tay cạnh mép tấm vải hẹp; người bán nhấc góc tấm vải rộng hơn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tối đó, anh nhắn An rằng đã biết nơi tàu có thể được đón nếu đủ điều kiện. Anh không hẹn giờ gặp. Lá thư có một câu hỏi con muốn kể tiếp chuyện gì, còn bản chung có người nhận chặng cùng hạn lưu kho; lần này không có dòng nào phải sống nhờ dòng kia."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch231.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha chuyển tờ hồi âm qua bàn cho Tín, bữa sáng vẫn đặt cạnh anh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch231-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
