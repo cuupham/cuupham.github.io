@@ -26,3 +26,18 @@ export const CHUONG = {
     "Kính nói sẽ đọc kỹ đoạn khi gặp, chưa nhận mọi lời Dư kể thành kết luận. Anh cất máy, tự trả lượt về bằng khoản đã để. Những dòng được mang đi ít hơn anh mong, nhưng một nhầm lẫn đã được chặn ở chỗ nó nảy ra: ngoài đường cắt của trang không có chữ nào đủ gọi tên người ghép hình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch222.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đứng né lối xe chở giấy rồi nhắn Kính đúng đoạn được phép dẫn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch222-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 17
+};
