@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến cuối đoạn, điện thoại báo đã nhận yêu cầu sửa nháp. Miên tắt màn hình sau khi kiểm đúng việc, chưa có thông báo mới để cô mang đi kể. Túc đặt miếng giấy trắng vào trang kế, hỏi mai còn khoai có rán được không. Cô bảo được, và ghi mua thêm dầu vào mảnh giấy riêng, dưới một khoảng giờ không dành cho quầy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Túc bẻ củ khoai làm đôi, còn Miên ngồi ăn và chờ cậu nói muốn dành buổi tối cho việc gì.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
