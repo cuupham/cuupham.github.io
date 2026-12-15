@@ -28,3 +28,18 @@ export const CHUONG = {
     "Cô ngồi yên, chấp nhận câu trả lời ngắn. Phần mũi tên bị gạch trong sổ làm chuyến dự định nghèo đi thật: không xe, không người kéo, không đường chở được suy ra. Tần xoa tay một lần rồi thả xuống, và không ai biến khoảng nghỉ ấy thành một buổi hẹn sửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân cầm bút trên nét mũi tên trong sổ, Tần đeo kính cúi nhìn từ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

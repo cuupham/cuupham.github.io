@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tấn gọi anh dọn lối trước khi khép cửa. Dư đứng dậy ngay. Hai cửa sổ trên máy đã đóng, nhưng lần này anh không cần mở lại chúng để chắc mình vừa nói được một câu có thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư giữ một tờ giấy cạnh bàn xưởng, ngước lên khi Tấn nói.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};

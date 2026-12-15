@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi đèn toa chuyển sang giờ nghỉ, Kha vẫn nghe tiếng nguồn ngoài đều bên vách. Tiếng ấy được phép làm anh yên tâm từ lúc có kết quả kiểm, không sớm hơn. Anh kéo bát rỗng khỏi mép bàn, nhường ghế cho người vừa hết ca sau mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cầm bảng kẹp giấy, ngước nhìn hai đồng hồ chỉ báo bên trong toa tàu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

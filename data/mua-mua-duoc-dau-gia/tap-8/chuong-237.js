@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đi được một đoạn, cô mới nhận ra tối nay mình nhớ vị món ăn rõ hơn câu đã nói về công việc. Bát canh cô tự múc đã hết trước khi cuộc trò chuyện xong. Phần đủ ấy không cần một kết quả ở trạm nào tới xác nhận thêm."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi cầm muôi trên bát mình; Hà Lâm ngồi bên với bát đã múc sẵn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

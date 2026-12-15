@@ -24,3 +24,18 @@ export const CHUONG = {
     "Cuối cuộc, nơi nhận xác nhận phần bổ sung và lịch xem, chưa nhận chi. Miên sửa câu thông báo dự thảo thành đang đánh giá phương án, giữ việc một kỳ đã có nguồn ở dòng riêng. Cánh cửa nhiều năm vừa mở cho một câu hỏi đúng thẩm quyền; phía sau nó chưa có số tiền nào được phép đem đi đặt bữa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bách gom hai bìa chứng từ trên bàn; Miên ôm sổ, nhìn sang ông.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

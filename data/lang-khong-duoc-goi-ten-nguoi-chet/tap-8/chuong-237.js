@@ -27,3 +27,18 @@ export const CHUONG = {
     "Cô ra cổng không có bản nào mới trong túi. Ở phía trong, Sản còn phải trông chỗ giấy và đáp người sau bằng chính lời ông. Việc đổi chỗ bàn đã xong, khoảng trống trên mặt gỗ không đòi một câu của nhà khác tới lấp."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch237.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản bên trái và Thêu bên phải cùng hạ tấm gỗ kê xuống sàn, mỗi người giữ một đầu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch237-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 7
+};
