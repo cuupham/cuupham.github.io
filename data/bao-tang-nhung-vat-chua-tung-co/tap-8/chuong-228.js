@@ -26,3 +26,18 @@ export const CHUONG = {
     "Lúc cất bìa, anh thấy câu mình giữ lại không mạnh bằng chữ độc lập mà Kính muốn. Nó đứng được nhờ đúng phần đã làm, không nhờ đứng xa mọi người. Anh để nó như thế, chấp nhận người đọc sẽ biết anh cũng có một chỗ trong việc đang xin được giải thích."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư cầm điện thoại bên tai, tay kia giữ mép bìa hồ sơ trên bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

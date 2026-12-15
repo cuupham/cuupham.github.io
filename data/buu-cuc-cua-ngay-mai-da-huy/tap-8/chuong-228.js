@@ -27,3 +27,18 @@ export const CHUONG = {
     "Bọc áo trở về hình nhỏ ngang đùi bà, với dấu phấn mờ được tránh cọ chứ chưa được khôi phục. Căn phòng không có thêm áo khô để chia, chỉ giữ được phần chưa mất bằng cách khép nó trước khi mong vá xong một chuyện lớn hơn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà thợ may nâng mép chiếc áo lên gần mắt, bọc vải vẫn đặt trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

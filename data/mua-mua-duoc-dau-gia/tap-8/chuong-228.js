@@ -25,3 +25,18 @@ export const CHUONG = {
     "Buổi chiều, cô đánh lại từ bản có dấu, bỏ các câu đã giải thích cùng một điều hai lần. Tờ cuối ngắn hơn, chữ vẫn đọc được. Khoảng trống còn lại không phải để giấu phần chưa biết; nó đủ cho người nhận viết một câu từ chối nguyên vẹn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tuân đứng cạnh bàn cầm một tờ giấy; Hà Nghi giữ tờ còn lại, An Kha ngồi nhìn sang.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 1
+};

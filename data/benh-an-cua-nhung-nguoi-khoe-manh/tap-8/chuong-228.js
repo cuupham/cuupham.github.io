@@ -24,3 +24,18 @@ export const CHUONG = {
     "Ngoài sân, người giữ sân lấy thùng rỗng đem trả chỗ cũ. Ông xem nền ghé tới kéo rào khép lại, để một mẩu bìa khô dưới chân cột. Nếu đêm có mưa, sáng mai họ sẽ có thêm chỗ để nhìn nước đã lên tới đâu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đứng cửa đẩy chiếc ghế có bánh qua vạch phấn, người giữ sân đứng cạnh rào.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

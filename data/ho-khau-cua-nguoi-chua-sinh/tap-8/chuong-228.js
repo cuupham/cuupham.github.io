@@ -29,3 +29,18 @@ export const CHUONG = {
     "Buổi trưa, cô thấy Vân đi ngang cửa kính với túi chỉ. Chị không nhìn vào quầy nữa, đang gọi người nhận hàng để báo giờ tới. Miên ngồi lại trước bản cập nhật ngắn, lần đầu thấy một dòng đã hoàn tất có thể kết thúc ở đó, nhường người ở phía sau nó trở lại công việc đang nuôi cả căn nhà."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch228.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân giơ cuộn chỉ xám cạnh mảnh vải sẫm; Miên nghiêng người nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch228-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};
