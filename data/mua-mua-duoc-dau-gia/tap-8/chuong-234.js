@@ -26,3 +26,18 @@ export const CHUONG = {
     "Cô cất riêng hai thông báo mới để đối đúng việc này. Đường mây ngoài kia không chờ bản kết của cô; trên bàn, điều đã biết đủ rõ để không biến sự chưa biết thành một lời đồng ý muộn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch234.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi gõ trên máy tính, cuốn sổ vẫn gấp bên tay trái.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch234-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
