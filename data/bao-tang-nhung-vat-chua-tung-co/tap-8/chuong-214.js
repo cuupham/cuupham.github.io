@@ -27,3 +27,18 @@ export const CHUONG = {
     "Tấn hỏi anh ngày mai có vào kho không. Anh đáp chỉ bàn ngoài, rồi đặt dụng cụ thường lại chỗ sáng mai dùng. Phần việc mới không bắt đầu bằng chìa khóa. Nó bắt đầu từ người đã gửi phải tự mở phần mình chịu, trong lúc những chiếc máy khác vẫn được chạy cho công của người khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch214.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nam tách hai mảnh giấy để giải thích cho Dư vì sao một bản in có thể mất phần lời đi kèm.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch214-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
