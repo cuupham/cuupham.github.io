@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối đó, Nghi để lời mời trong ngăn việc chưa nhận, cạnh một tờ giấy trống dành cho câu trả lời của quỹ. Lần đầu sau khoản nước đã khép, cô thấy một việc mới đủ đáng làm mà chưa cần gọi nó là đường trở về."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch211.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Hà Nghi kéo tấm bản đồ cũ lại gần khi nghe An Kha nhắc đến nơi cần báo tin ở phía dưới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch211-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
