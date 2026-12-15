@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối xuống, bản báo kỳ bến mới được treo ở chỗ mọi người xem. Kha ngồi xa nó, cầm lá thư nói chưa cần mua khay và đọc lại câu con vẫn thích. Không phải mọi khoảng trống đều đòi anh lập tức lấp vào. Một khoảng trên kệ có thể đợi; chỗ ngủ của người đi tàu hôm nay đã được giữ bằng tiền thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kha cầm phiếu cạnh bàn; nhân viên nghiêng thùng, để lộ vết lõm ở đáy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

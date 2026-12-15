@@ -29,3 +29,18 @@ export const CHUONG = {
     "Gần trưa, cô đi qua hàng vừa chép giá hôm trước. Mặt có dòng tiền buộc vẫn hướng ra phía khách. Cô không dừng kiểm tra mọi người đã hiểu; trong buổi vừa qua, một khoảng trắng đã được đọc đúng là phần bị lược, còn người đang tìm vẫn chưa được gọi thành cha chỉ bằng chỗ giấy ấy."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành rút tay khỏi tờ giấy; Sản đặt bút xuống, còn Thêu chống cằm nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};

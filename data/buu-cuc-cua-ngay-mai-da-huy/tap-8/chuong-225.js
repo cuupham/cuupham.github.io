@@ -28,3 +28,18 @@ export const CHUONG = {
     "Ông về ngưỡng phòng, chưa khép hết cánh. Lỗi gọi muộn còn đó; hai lượt tập nguyên không được đổi thành lời tha. Nhưng giờ ông có một điều kiện cụ thể để hỏi trước chuyến sau, thay vì chờ giấy đã nằm giữa gian mới biết không có chỗ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch225.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần chỉ vệt ẩm trên mặt bàn; người phụ trách ôm quyển sổ, nhìn theo.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch225-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
