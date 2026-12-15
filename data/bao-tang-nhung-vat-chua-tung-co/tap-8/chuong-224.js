@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh nhắn đầu liên hệ xin hỏi cách lưu hai phần riêng cạnh giấy đã xem. Chưa gửi ảnh, chưa đặt in. Phương án nhỏ đã có người chịu phần mình, còn quyền nhận vẫn nằm đúng phía bàn mà anh sẽ phải trở lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Kính tự viết phần ông đã cung cấp hình để giới thiệu, còn Dư giữ lời trình bày của mình riêng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 11
+};
