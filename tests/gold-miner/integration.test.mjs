@@ -9,6 +9,18 @@ import { duration, goals, kinds, maps, supplies } from '../../src/features/gold-
 
 const file = path => readFileSync(new URL('../../' + path, import.meta.url), 'utf8');
 
+test('the Đào Vàng catalog describes the released rules, not the classic game', () => {
+  const description = GAMES.find(game => game.id === 'dao-vang')?.description;
+  assert.match(description, new RegExp(`\\b${goals.length} lượt, mỗi lượt ${duration} giây`, 'u'));
+  const lower = description.toLocaleLowerCase('vi');
+  for (const { name } of Object.values(kinds)) {
+    assert.ok(lower.includes(name.toLocaleLowerCase('vi')), `Catalog omits ${name}`);
+  }
+  assert.match(lower, /đạt chỉ tiêu/);
+  assert.match(lower, /mua vật phẩm giữa các lượt/);
+  assert.doesNotMatch(lower, /túi bí ẩn|kim cương/);
+});
+
 test('the game stays at its listed canonical route and legacy alias', () => {
   const item = GAMES.find(game => game.id === 'dao-vang');
   assert.equal(item?.href, '/games/dao-vang.html');

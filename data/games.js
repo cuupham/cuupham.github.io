@@ -41,7 +41,7 @@ export const GAMES = [
     id: "dao-vang",
     releasedAt: "2026-12-03T06:31:57+00:00",
     title: "Đào vàng",
-    description: "Canh móc để kéo vàng, kim cương và túi bí ẩn. Kiếm đủ tiền trong 60 giây, mua đồ giữa ải rồi xuống mỏ mới.",
+    description: "Canh móc kéo vàng, pha lê và đá để đạt chỉ tiêu qua 3 lượt, mỗi lượt 45 giây. Có thể mua vật phẩm giữa các lượt.",
     category: "arcade_classic",
     legacyCategory: "Phản xạ",
     href: "/games/dao-vang.html",
