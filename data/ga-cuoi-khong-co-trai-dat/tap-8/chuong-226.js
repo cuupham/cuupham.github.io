@@ -29,3 +29,18 @@ export const CHUONG = {
     "Tối, thư trả của anh được nhận lưu. Bên cảng, An gấp miếng vải khô vào ngăn, để nguyên chỗ trống dưới chậu. Cô không cần nhắn thêm rằng mình đã ngoan; Kha cũng không gửi thêm lời kiểm xem buổi trưa có diễn ra đúng từng dòng. Hai bản lịch được giữ ở hai nơi, đủ để ngày mai còn có thể hỏi nhau chuyện khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa và An nhìn nhau qua mâm cơm bốc hơi, mỗi người cầm một bát.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};

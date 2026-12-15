@@ -27,3 +27,18 @@ export const CHUONG = {
     "Người thi công giữ dây chắn qua hết thời gian cần thiết, không tháo để quầy chụp ảnh hoàn thành. Miên đứng ở sân, nghe người trực ngoài cổng nhắc lối mới cho lượt khách tới sau; một sai sót đã làm người trước mất công, nhưng ít nhất nó được sửa trước khi trở thành đường đi của cả ngày."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch226.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên cúi xem giấy hẹn; người đàn ông vẫn giữ phong bì riêng trong tay.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch226-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
