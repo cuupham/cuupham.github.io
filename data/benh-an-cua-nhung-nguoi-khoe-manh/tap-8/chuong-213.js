@@ -25,3 +25,18 @@ export const CHUONG = {
     "Một đứa bé ở ghế trước quay xuống xem cái rổ. Bà chỉ cho nó mối nan đã gài được, để nó thử đếm từ mối đầu đến mối cuối. Đi hết dãy hàng cá, nó đếm thiếu hai. Bà bảo cứ đếm lại."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đứng cửa giữ lưng ghế khi người bán rổ xoay ghế chếch vào vách, vẫn chừa lối đi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

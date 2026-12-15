@@ -27,3 +27,18 @@ export const CHUONG = {
     "Sản đặt tờ mới ở chỗ có thể đọc từ ngoài, tự đứng cạnh khi người kế tiếp tới. Thêu không đợi đủ người để gọi là xong. Buổi ấy đã có một người nghe lời sửa từ chính người viết, còn con đường câu cũ đi xa đến đâu vẫn chưa biết."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Sản cầm tờ cũ ở cửa từ đường và nói với người từng đọc rằng ông đã rút câu cuối.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -27,3 +27,18 @@ export const CHUONG = {
     "Chuyến sau nhận bảng bằng số mới. Câu hỏi còn lại cũng đổi: không phải ai lấy hai lần cùng một khoản, mà phần chưa quyết toán đang được giữ theo căn cứ nào. Miên ghi câu ấy vào yêu cầu kế, không mang một sai số đã sửa đi nuôi một nghi ngờ khác."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Miên ngồi ăn chiếc bánh ở bậc cầu thang sau khi cùng người kiểm sửa số bị cộng hai lần.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 19
+};

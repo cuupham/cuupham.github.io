@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tần về ghế, tờ bạt vẫn trong áo anh. Anh không được cộng một khoản trả nợ vì vừa ngăn thử dây. Vân đặt bút xuống sau khi ghi một câu ngắn, nghe trong gian tiếng người đang tự giữ phần của mình, chưa ai có thêm bàn tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch213.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Tần duỗi nhẹ đoạn dây cũ giữa hai tay để người chồng nhìn, không móc dây vào lồng.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch213-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};
