@@ -28,3 +28,18 @@ export const CHUONG = {
     "Tối ấy, cô rửa vệt mực trên tay. Màu nhạt bớt sau nước, vẫn còn ở nếp da. Cô nhìn nó một lúc rồi lau khô, lấy bát dì nhờ cất: sáng mai có chỗ ở, còn chuyện đi xa vẫn phải đợi những câu trả lời cô chưa có."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch236.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu đặt tờ giấy nhỏ lên gói đồ khô; người bán giữ sợi dây ở đầu bàn.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch236-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 9
+};
