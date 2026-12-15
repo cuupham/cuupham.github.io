@@ -26,3 +26,18 @@ export const CHUONG = {
     "Tin gửi cho cảng đi qua đầu liên hệ được phân, báo đoàn đã khởi hành chứ chưa đến. Trong phần thư riêng chưa gửi, Kha chỉ viết sẽ báo sau khi bàn giao. Anh cất bút, nghe tiếng bánh đổi qua mối ray đã được nhận; phía trước không phải một cuộc đoàn tụ có sẵn, mà là một chặng đường vừa bắt đầu mang trách nhiệm thật."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch235.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người kho cúi xem hai kiện bên vạch vàng; Kha đứng phía sau cầm sổ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch235-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 2
+};

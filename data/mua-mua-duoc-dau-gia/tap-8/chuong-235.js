@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô tháo tờ lịch của buổi đã xong khỏi mép bàn. Chỗ bên dưới nhạt màu hơn phần còn lại. Từ ngày mai khoảng giờ ấy lại thuộc từng người, không nằm sẵn trong một lời hứa làm chung."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch235.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "An Kha giữ tờ biên nhận bằng hai tay; Hà Nghi nhìn sang tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch235-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
