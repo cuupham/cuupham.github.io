@@ -27,3 +27,18 @@ export const CHUONG = {
     "Anh về tới bàn với hai tay rảnh, không có sợi dây mang theo. Phần thừa vẫn bên cửa, phần tốt vẫn đang làm việc. Vân nhìn người vợ đổi được thế tay, hiểu họ vừa mua một khoảng nghỉ bằng người, trong căn phòng đã dùng gần hết vật có thể thử."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người vợ tự xoa các ngón tay sau khi Tần nhận giữ cửa lồng giúp chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 13
+};

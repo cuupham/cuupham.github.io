@@ -26,3 +26,18 @@ export const CHUONG = {
     "Anh đặt tờ ấy vào hộp, để đầu liên hệ mới ở đúng chỗ của việc hình. Lần đầu trong đợt này có một nơi nhận lời cho xem phần giấy họ giữ. Điều ấy chưa làm giấy thành đủ, nhưng đã thay câu hỏi gửi vào khoảng không bằng một giờ, một chỗ ngồi và một người có thể nói phần của mình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư đọc lại câu Kính cho phép trích qua điện thoại rồi đặt tờ ấy riêng với lời hỏi của mình.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 6
+};

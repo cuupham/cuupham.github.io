@@ -27,3 +27,18 @@ export const CHUONG = {
     "Đến bữa, Bến tự đưa bát ra, bảo món còn lại để Thêu ăn chứ đừng chuyển hết sang phía mình. Cô để phần ấy ở chỗ mình với được. Chiếc ghế đã làm căn nhà đổi lối đi, còn bữa cơm lần này không buộc một người phải luôn ngồi chờ và một người phải luôn đứng."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch219.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu giữ tay dì Bến khi bà thử ngồi, sau khi cả hai chừa một lối đứng lên.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch219-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
