@@ -29,3 +29,18 @@ export const CHUONG = {
     "Thêu cất tiền khô riêng. Cô đã có một khoản thực để tới mốc ấy, không có việc nối. Ngoài chợ, tờ mặt sau còn phải quay đúng về phía khách mới nói được hết giá; ở nhà, cô đặt bát lên bàn sau khi kéo túi mực ra xa tay dì."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Thêu quay mặt giấy trắng lên và chừa riêng dòng tiền buộc gói trên tờ giá mới.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 12
+};

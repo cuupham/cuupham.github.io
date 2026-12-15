@@ -25,3 +25,18 @@ export const CHUONG = {
     "Anh nhìn khoảng bàn trống vừa được trả lại. Lần này thứ đứng giữa anh và câu trả lời không phải một cái tủ đóng. Đó là một tờ giấy được người có quyền tự lật, đủ để anh nhìn thấy một bước bố trí mà không được tưởng mình đã cầm cả lịch sử của hình."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch221.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người giữ tư liệu đổi góc túi trong để Dư đọc phần chữ bị lóa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch221-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};
