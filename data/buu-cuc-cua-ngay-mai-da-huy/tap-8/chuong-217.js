@@ -26,3 +26,18 @@ export const CHUONG = {
     "Vân viết trong sổ: giữ hé là mục tiêu đang thử. Cô không viết đóng cửa. Ngoài khe, nước còn đọng trên bậu; trong gian, câu chữ ngắn đi đã chừa chỗ cho một giải pháp nhỏ hơn điều cô muốn lúc đầu."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Vân ghi lại mục tiêu giữ cửa hé, trong khi nước vẫn đọng trên bậu.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 20
+};

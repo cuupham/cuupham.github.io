@@ -26,3 +26,18 @@ export const CHUONG = {
     "Khi quay lại lấy cơm, ông bước qua vệt phấn từ phía sân. Lần này chị chỉ cần chỉ bằng tay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Người đứng cửa lấy phấn đánh dấu phần sân còn nguyên, theo hướng người xem nền vừa chỉ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

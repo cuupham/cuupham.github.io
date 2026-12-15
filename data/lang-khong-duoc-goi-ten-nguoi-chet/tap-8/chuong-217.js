@@ -25,3 +25,18 @@ export const CHUONG = {
     "Lành đi khỏi cửa với giấy của mình còn trong tay mình. Khoảng cạnh lời Đào vẫn trống, nhưng từ chiều ấy Sản đã có một việc phải làm khi người ta chỉ vào đó: nói rằng người không gửi câu cũng không bị tờ của ông nhận thay."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lành nói với người ghé đọc rằng mẹ chị chưa cho dùng lời làm chứng, còn câu vừa đáp là của chị.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 14
+};

@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô gấp danh sách theo đường cũ. Trong ô của Định có chữ đã nhận, cạnh nó là mục việc hữu hạn cho ca sau. Hai dòng đứng riêng, đủ chỗ để một người tiếp tục làm việc mà không phải ký rằng mình đã hết cần giúp đỡ."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch217.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Định xin mở lại tờ dính mép để đối đủ số trang với người đọc thứ hai.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ho-khau-cua-nguoi-chua-sinh/ch217-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
