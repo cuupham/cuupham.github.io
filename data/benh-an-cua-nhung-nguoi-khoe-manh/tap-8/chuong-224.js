@@ -22,3 +22,18 @@ export const CHUONG = {
     "Người cùng ca đợi bà đặt giỏ xuống mới giao lại giờ mình cần quay về. Bà xòe bàn tay đã giữ thanh vịn, nhìn những vết in ở gốc ngón. Đến lúc người lái dắt xe ra, bàn tay ấy đã mở hẳn trên đầu gối."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bà bán hàng bám tay vịn bước lên xe; người cùng ca đứng bên cạnh giữ giỏ.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/benh-an-cua-nhung-nguoi-khoe-manh/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 8
+};

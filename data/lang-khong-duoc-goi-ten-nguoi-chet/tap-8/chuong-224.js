@@ -28,3 +28,18 @@ export const CHUONG = {
     "Đến tối, không ai đi báo với Sản để đổi giấy. Câu Bến đã giao tiếp tục được dùng đúng phần ấy; người ngoài ngõ đã nhận một câu từ chối khác, chỉ cho buổi chiều này. Thêu đóng cửa khi dì nhờ, để hai việc ở đúng hai nơi chúng vừa xảy ra."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Bến giơ tay từ chối; người khách vẫn đứng ngoài ngưỡng cửa.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/lang-khong-duoc-goi-ten-nguoi-chet/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};

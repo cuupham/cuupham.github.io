@@ -25,3 +25,18 @@ export const CHUONG = {
     "Cô dọn những bản nháp khỏi vùng làm việc, chỉ giữ tờ đang chờ đối trước mắt. Cảm giác muốn làm nó đẹp hơn còn đó. Nhưng lần này cô không kéo nét đứt cho liền chỉ để người khác đỡ khó chịu khi nhìn."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch224.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Nghi cúi ghi chú, còn An Kha ngồi đối diện theo dõi tờ giấy.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/mua-mua-duoc-dau-gia/ch224-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 10
+};
