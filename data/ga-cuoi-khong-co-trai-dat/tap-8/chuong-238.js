@@ -27,3 +27,18 @@ export const CHUONG = {
     "Khi đóng cửa phòng, An sờ tờ lịch vừa thay. Căn phòng không rộng hơn buổi sáng, quyền ở có ngày hết rõ ràng hơn, mà cô thấy mình đứng vững hơn. Ngày mai ba sẽ tới trong một cuộc hẹn của hai người; hôm nay cô đã giữ được chỗ mình chọn mà không đợi ông bước qua cửa."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Lụa chỉ vào tờ lịch nghỉ, An ngừng bút nhìn sang bà.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/ga-cuoi-khong-co-trai-dat/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 5
+};

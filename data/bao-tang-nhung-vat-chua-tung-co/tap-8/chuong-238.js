@@ -30,3 +30,18 @@ export const CHUONG = {
     "Đến lúc dọn, Dư thấy bìa nhẹ nhưng không rỗng. Trong đó có những câu chịu được việc đọc lại và có những khoảng chưa ai trả lời. Anh không cần làm chúng giống nhau để cất bìa. Chủ đã có lời của chủ; phần còn lại không phải một câu Dư có quyền nói thay cho tất cả."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Dư áp điện thoại vào tai, bìa hồ sơ vẫn khép trên đùi.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/bao-tang-nhung-vat-chua-tung-co/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 3
+};

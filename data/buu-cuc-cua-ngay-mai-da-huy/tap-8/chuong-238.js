@@ -27,3 +27,18 @@ export const CHUONG = {
     "Ông thả tay xuống bên đùi, chạm nhẹ mép ghế. Vân ngồi cùng ông qua khoảng im ấy, không đi tìm công dụng cho bàn tay trống. Chiếc hộp được trả về làm chiếc hộp, và cha không phải trả chỗ ngồi bằng một việc giúp ai."
   ]
 };
+
+CHUONG.minhHoa = {
+  "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch238.webp",
+  "width": 1280,
+  "height": 720,
+  "alt": "Cha Vân mở chiếc hộp rỗng trên đùi, cô nhìn vào từ bên cạnh.",
+  "variants": [
+    {
+      "path": "assets/images/illustrations/buu-cuc-cua-ngay-mai-da-huy/ch238-640.webp",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "sauDoan": 4
+};
